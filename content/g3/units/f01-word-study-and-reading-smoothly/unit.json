@@ -40,7 +40,7 @@
     {
       "id": "g3-f01-check-04",
       "prompt": "Show six cards one at a time: although, through, enough, people, island, ocean. 'Read each card.'",
-      "lookFor": "Each word read correctly within about three seconds, without sounding out the tricky part.",
+      "lookFor": "Each word started within about three seconds and read correctly, without sounding out the tricky part.",
       "ifNotYet": "Revisit g3-f01-l05. Play Tricky word go fish and read the missed words three times a day for about a week, then redo this standard's items on a new day.",
       "standards": ["RF.3.3.d"],
       "milestone": "Secure: both items for this standard right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",

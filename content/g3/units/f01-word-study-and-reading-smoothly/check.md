@@ -36,7 +36,7 @@ as shiny as shiny can be!
 1. Write: unsafe, preheat, misbehave, underwater. "Read each word. Show me the prefix and tell me what the word means." **Answer:** not safe, heat before, behave wrongly, under the water (RF.3.3.a)
 2. Write: vacation, television, mission, famous, washable. "Read these words to me." **Answer:** all five read correctly, endings as chunks (RF.3.3.b)
 3. Write: September, hospital, invitation, remarkable. "Read these words to me." **Answer:** all four read correctly (RF.3.3.c)
-4. Show cards: although, through, enough, people, island, ocean. "Read each card." **Answer:** each read correctly within about three seconds (RF.3.3.d)
+4. Show cards: although, through, enough, people, island, ocean. "Read each card." **Answer:** each started within about three seconds and read correctly (RF.3.3.d)
 5. Show Beaver Builders. "Read to find out: why does a beaver build a dam?" **Answer:** to hold back the water and make a deep pond, where the beavers build their lodge; with the proof (RF.3.4.a)
 6. "Now read Beaver Builders aloud to me, as if you were reading it on the radio." **Answer:** accurate, at a talking speed, in phrases, with expression (RF.3.4.b)
 7. Write: "Please close the door." "We live close to the park." "I will record a song." "This is a record of my reading." "Read these. How did you know how to say close and record each time?" **Answer:** each said the right way, explained by the rest of the sentence (RF.3.4.c)
