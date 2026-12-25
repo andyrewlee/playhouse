@@ -18,6 +18,7 @@ import { missedInGame, reviewState } from "../../engine/mastery"
 import { warmupGame, warmupSummary, type WarmupRecord } from "../../engine/warmup"
 import { isExtra, isExtraUnit } from "../../parent/extras"
 import { levelSeeds } from "../../parent/plan"
+import { unitCheckPath } from "../../parent/year"
 import { Attempts, Log, Played, Settings, Warmups } from "../atoms"
 import { Crumbs } from "../shared/Crumbs"
 import { FamilyNote } from "../shared/FamilyNote"
@@ -210,7 +211,20 @@ export const UnitPage = Html.component({
 					),
 					"words",
 				),
-			unit.checks.length > 0 && titled("Unit check", Checks(h, unit.checks, name), "checks"),
+			unit.checks.length > 0 &&
+				titled(
+					"Unit check",
+					[
+						h.p
+							.key("mark")
+							.children(
+								h.a.attr("href", `#/${unitCheckPath(unit.id)}`).children("Give it and mark it"),
+								": each question has a place to note what your child did.",
+							),
+						Checks(h, unit.checks, name),
+					],
+					"checks",
+				),
 			unit.manipulativePdfs.length > 0 &&
 				titled(
 					"Manipulatives to print",

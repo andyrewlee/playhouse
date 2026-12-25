@@ -372,9 +372,17 @@ export const hasScreens = (step: Step): boolean =>
 	(courseLesson(step.lessonId ?? "")?.interactive?.screens.length ?? 0) > 0
 
 /** Where a step is taught: its lesson at that day, or the unit's check. */
+/** Where a unit's check is given and what the child did is marked. */
+export function unitCheckPath(unitId: string): string {
+	const unit = courseUnit(unitId)
+	return unit
+		? `check/${unit.level}/${unit.number}`
+		: `unit/${encodeURIComponent(unitId)}?at=checks`
+}
+
 export function stepPath(step: Step): string {
 	if (step.ready) return `check/${step.ready}`
-	if (!step.lessonId) return `unit/${encodeURIComponent(step.unitId)}?at=checks`
+	if (!step.lessonId) return unitCheckPath(step.unitId)
 	const lesson = `lesson/${encodeURIComponent(step.lessonId)}`
 	return step.sessions > 1 ? `${lesson}?at=day-${step.session}` : lesson
 }

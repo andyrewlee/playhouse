@@ -39,7 +39,7 @@ describe("a unit the child may know already", () => {
 					const on = withCatchUp(ready, { math: true })
 					const s = yield* scene(on)
 					s.expect(HtmlLocator.role("link", { name: "Give its check first" }))
-						.toHaveAttribute("href", "#/unit/g4-m01?at=checks")
+						.toHaveAttribute("href", "#/check/g4/1")
 						.click(past)
 					expect(s.pending[0]?.command.args).toMatchObject({
 						value: { day: today, key: "g4-m01:check" },

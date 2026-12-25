@@ -98,7 +98,7 @@ export function checkOf(props: CheckPageProps) {
 	const back = week
 		? `practice/level/${level.id}/unit/${unit!.number}/week/${week.inUnit}`
 		: unit
-			? `practice/level/${level.id}/unit/${unit.number}`
+			? `unit/${encodeURIComponent(unit.id)}`
 			: `practice/level/${level.id}`
 	return { level, unit, place, items, title, back }
 }
@@ -140,11 +140,22 @@ export const CheckPage = Html.component({
 		if (!check) return NotFoundView(h, CheckPageMessage.ClickedPage({ path: "" }))
 		const { level, unit, place, items, title, back } = check
 		const progress = h.reads.progress
-		const crumbs: Array<[string, string]> = [
-			["Practice games", "practice"],
-			[level.name, `practice/level/${level.id}`],
-		]
-		if (unit) crumbs.push([`Unit ${unit.number}`, `practice/level/${level.id}/unit/${unit.number}`])
+		// A unit's check is a day of the course; a week's belongs to the practice games.
+		const ofUnit = unit !== undefined && place.week === 0
+		const crumbs: Array<[string, string]> = ofUnit
+			? [
+					["All lessons", "library"],
+					[level.name, `level/${level.id}`],
+				]
+			: [
+					["Practice games", "practice"],
+					[level.name, `practice/level/${level.id}`],
+				]
+		if (unit)
+			crumbs.push([
+				`Unit ${unit.number}`,
+				ofUnit ? back : `practice/level/${level.id}/unit/${unit.number}`,
+			])
 		crumbs.push(["Check", ""])
 		const course = courseLevel(level.id)
 		const days = daysOf(check)
@@ -210,7 +221,9 @@ export const CheckPage = Html.component({
 				sx(h.p, undefined, ps.muted).children(
 					days.length > 0
 						? `One day at a time, side by side. Ask as it is written and give one small hint at most, so you find out what stuck. ${days.some((d) => /\balone\b/.test(d.about)) ? "On the days your child works alone, print the pages from the guide, don't help, and mark the paper afterward. " : ""}Tap what you saw. You can change it any time. Only your family and the agents you connect can see it.`
-						: "Do these in play, a few at a time, never as a test. Tap what you saw today. You can change it any time. Only your family and the agents you connect can see it.",
+						: ofUnit && !["k1", "k2"].includes(level.id)
+							? "Ask each question as it is written and give one small hint at most, so you find out what stuck. Tap what you saw. You can change it any time. Only your family and the agents you connect can see it."
+							: "Do these in play, a few at a time, never as a test. Tap what you saw today. You can change it any time. Only your family and the agents you connect can see it.",
 				),
 			),
 			items.length === 0 && sx(h.p, undefined, ps.muted).children("No checks here yet."),

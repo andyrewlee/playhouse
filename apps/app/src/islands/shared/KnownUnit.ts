@@ -19,7 +19,7 @@ import { Html } from "effect/ui/html"
 import { ps } from "../../components/parentStyles"
 import { courseUnit } from "../../course/data"
 import { addDays } from "../../engine/mastery"
-import { levelTracks, startsOf, touchedBefore, type Family } from "../../parent/year"
+import { levelTracks, startsOf, touchedBefore, unitCheckPath, type Family } from "../../parent/year"
 import { Attempts, Log, Played, Settings, ToggleLog } from "../atoms"
 import { sx } from "../sx"
 
@@ -111,9 +111,7 @@ export const KnownUnit = Html.component({
 					.children(
 						h.p.children(
 							`Do they know "${title(unit)}" already? `,
-							h.a
-								.attr("href", `#/unit/${encodeURIComponent(unit)}?at=checks`)
-								.children("Give its check first"),
+							h.a.attr("href", `#/${unitCheckPath(unit)}`).children("Give its check first"),
 							". If they pass, leave out its lessons.",
 						),
 						Button(h, { size: "sm", style: styles.press })

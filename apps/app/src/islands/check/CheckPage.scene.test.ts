@@ -14,6 +14,7 @@ import { findLevel } from "../../data"
 import { emptyProgress, recordCheck, type Progress } from "../../engine/progress"
 import { DEFAULT_SETTINGS } from "../../engine/settings"
 import { checkDays } from "../../parent/checkDays"
+import { levelTracks, stepPath } from "../../parent/year"
 import { ProgressNotes, RecordCheck, Settings } from "../atoms"
 import { CheckPage, CheckPageEvents } from "./CheckPage"
 
@@ -91,6 +92,27 @@ describe("Check page view (HtmlScene)", () => {
 				)
 				expect(labels.length).toBeGreaterThan(5)
 				expect(labels.filter((l) => /g2-[a-z]\d\d|\]\(/.test(l))).toEqual([])
+			}),
+		))
+
+	test("Today's unit check opens where its answers are marked, and goes back to the unit", () =>
+		run(
+			Effect.gen(function* () {
+				const step = levelTracks("g4")
+					.flatMap((t) => t.steps)
+					.find((s) => !s.lessonId && !s.ready)!
+				const [, at, number] = stepPath(step).split("/")
+				expect(stepPath(step)).toBe(`check/${at}/${number}`)
+				const of = courseLevel("g4")!.units.find((u) => u.number === Number(number))!
+				expect(of.id).toBe(step.unitId)
+				const s = yield* HtmlScene.make(CheckPage, { level: "g4", unit: of.number, week: null })
+				s.shared(Settings, DEFAULT_SETTINGS).shared(ProgressNotes, emptyProgress("g4"))
+				expect(Locator.all(s.root, button("Not yet"))).toHaveLength(of.checks.length)
+				expect(Locator.textOf(s.root)).toContain("Ask each question as it is written")
+				s.expect(HtmlLocator.role("link", { name: "All lessons" }))
+					.toHaveAttribute("href", "#/library")
+					.click(button("Back"))
+					.emitted(CheckPageEvents.RequestedPage({ path: `unit/${of.id}` }))
 			}),
 		))
 
