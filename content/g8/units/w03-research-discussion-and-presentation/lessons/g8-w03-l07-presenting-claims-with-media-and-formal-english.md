@@ -92,7 +92,7 @@ My sources are listed on my Works Cited page.
 
 ## Day 2: Practice
 
-Your child answers on the printed page with the model beside them. Items 7 and 8 are your child's own presentation; record item 8 and watch it back together.
+Your child answers on the printed page with the model beside them. Items 1 to 6 are one sitting. Items 7 and 8 are your child's own presentation: give them another day, record item 8 and watch it back together. If your child hates being filmed, record only the sound.
 
 1. Write the model's claim in one sentence, and name the three parts of its preview.
 2. Which detail in the model would you cut, and why? Which detail is the best chosen, and why?

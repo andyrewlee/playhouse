@@ -104,7 +104,7 @@ Scientists now watch the Sun every day. A satellite called SOLAR-1 sits about a 
 
 ## Day 2: Practice
 
-Your child answers on the printed page, with the three sources beside them. Items 7 and 8 start your child's own project, which carries on in lessons 2 and 7. Sit with them for any online search.
+Your child answers on the printed page, with the three sources beside them. Items 1 to 6 are one sitting. Items 7 and 8 start your child's own project, which carries on in lessons 2 and 7: give them a day or two of their own, and sit with your child for any online search.
 
 1. Kofi has one week for a science club project and wrote three possible questions. Is each one ready for a short research project? Why or why not? (a) "What is the Sun?" (b) "On what date did Carrington see the flare?" (c) "How did the 1989 storm cause Quebec's power grid to collapse?"
 2. Write one sentence about the Carrington Event that synthesizes facts from Source 1 and Source 2, with the source numbers in brackets.

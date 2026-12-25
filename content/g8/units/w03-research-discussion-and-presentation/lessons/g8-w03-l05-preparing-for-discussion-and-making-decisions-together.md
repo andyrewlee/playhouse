@@ -91,7 +91,7 @@ About 15 minutes.
 
 ## Day 2: Practice
 
-Your child answers on the printed page, with the article beside them. Items 7 and 8 use the article you found for day 2; item 8 is a real discussion.
+Your child answers on the printed page, with the article beside them. Items 1 to 6 are one sitting. Items 7 and 8 use the article you found for day 2; item 8 is a real discussion, so give them another day.
 
 1. Turn each into a probing question: (a) "Do you like daylight saving time?" (b) "The 1974 experiment ended."
 2. Paragraph 4 says fatal car crashes rose about 6 percent in the week after the spring change. Does that evidence support permanent daylight time, permanent standard time, or neither? Explain.

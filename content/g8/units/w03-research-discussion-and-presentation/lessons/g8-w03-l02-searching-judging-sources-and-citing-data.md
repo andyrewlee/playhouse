@@ -99,7 +99,7 @@ my uncle worked for the power company back then and he said the blackout was rea
 
 ## Day 2: Practice
 
-Your child answers on the printed page, with the four sources beside them. Items 7 and 8 use your child's own project from lesson 1. Sit with them for any online search.
+Your child answers on the printed page, with the four sources beside them. Items 1 to 6 are one sitting. Give items 7 and 8, on your child's own project from lesson 1, another day, and sit with them for any online search.
 
 1. Ingrid typed these three searches for a report on solar storms and got pages of junk. Improve each so it gives more precise results: (a) storm (b) the sun did something bad to computers (c) auroras.
 2. Name two reasons Source B is credible, and one question you would still ask about it.
@@ -154,7 +154,7 @@ Your child is building a pretend space weather app from four borrowed parts: a g
 - **Trusting a source because it sounds sure.** Confidence is not evidence. Put the source's claim beside a trusted source and have your child read both aloud; if they don't match, the loud one loses its coins.
 - **Citing words but not numbers.** Many children think only copied sentences need credit. Circle every number in your child's draft and ask "Who measured this?" Each circle needs a citation.
 - **Patchwriting.** Swapping a few words keeps the author's sentence. Turn the page over, have your child say the idea aloud, write it, then compare shapes. Same shape means try again.
-- **Keeping the first search.** Ask "Which one word could you change?" and run both searches side by side.
+- **Taking the answer at the top.** Many search pages now open with a summary written by AI. It has no author to credit, and it can be wrong. Use it only as a list of pages to open, and cite the page where you found the fact.
 - **Mixing up the MLA order.** Lay the pattern card above the entry and check it piece by piece: last name, first name, title in quotation marks, publication, date.
 
 ## Quick check
