@@ -776,7 +776,10 @@
 	}
 	/* A graph to read above answers has the room there is on a tablet. */
 	@media (min-width: 700px) {
-		.sp:has(.sp-n4, .sp-n5, .sp-n6):not(:has(.sp-model, .sp-bins, .sp-slots)) .sp-look .pic > .pic-model {
+		.sp:has(.sp-n4, .sp-n5, .sp-n6):not(:has(.sp-model, .sp-bins, .sp-slots))
+			.sp-look
+			.pic
+			> .pic-model {
 			max-height: 32vh;
 		}
 	}
@@ -831,7 +834,9 @@
 		display: flex;
 		justify-content: center;
 	}
-	.sp .sp-show:has(> :nth-child(3) .pic-model):not(:has(.pic-wide)) > span:has(> .pic > .pic-model) {
+	.sp
+		.sp-show:has(> :nth-child(3) .pic-model):not(:has(.pic-wide))
+		> span:has(> .pic > .pic-model) {
 		width: 30%;
 	}
 	/* Six steps to put in order, their places and Help fit on a phone. */
