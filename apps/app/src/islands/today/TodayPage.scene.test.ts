@@ -119,6 +119,10 @@ describe("Today page view (HtmlScene)", () => {
 					.toBeAbsent()
 				s.click(rest).expect(science).toExist()
 
+				// Kindergarten's books lesson waits too: a math lesson, a phonics lesson and a story.
+				const k3 = yield* scene(setUp("k3"))
+				k3.expect(Locator.text("0 of 3 done", { exact: false })).toExist()
+
 				const later = yield* scene(setUp("g2"))
 				later
 					.shared(Log, [{ day: "2026-12-01", key: "read-aloud", minutes: 20 }])

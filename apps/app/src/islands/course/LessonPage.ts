@@ -29,7 +29,13 @@ import { Icon } from "../../components/Icon"
 import { ps } from "../../components/parentStyles"
 import { courseLesson, courseLevel, courseUnit } from "../../course/data"
 import { personalize } from "../../course/personalize"
-import { PARENT_MARKS, parentAttempt, reviewState, type Attempt } from "../../engine/mastery"
+import {
+	missedInGame,
+	PARENT_MARKS,
+	parentAttempt,
+	reviewState,
+	type Attempt,
+} from "../../engine/mastery"
 import { isExtra } from "../../parent/extras"
 import { levelSeeds } from "../../parent/plan"
 import { isQuestionsSection, questionsToAsk } from "../../parent/questions"
@@ -341,16 +347,18 @@ function ParentLog(
 					.on("change", ({ checked }) => LessonPageMessage.ToggledEveryday({ checked })),
 				" I saw it in everyday life, unprompted",
 			),
-			h.p
-				.attr("aria-live", "polite")
-				.children(
-					model.saved && h.span.children(`Saved "${model.saved}". `),
-					"Now: ",
-					MasteryChip(h, st.mastery),
-					st.due && note(` · next review ${reviewOn(st.due, today)}`),
-					st.reteach && note(" · try the re-teach in the guide"),
-					seed && !attempts.some((a) => a.skill_id === lesson.id) && note(` · ${seed.why}`),
+			h.p.attr("aria-live", "polite").children(
+				model.saved && h.span.children(`Saved "${model.saved}". `),
+				"Now: ",
+				MasteryChip(
+					h,
+					st.mastery,
+					attempts.some((a) => a.skill_id === lesson.id && !missedInGame(a)),
 				),
+				st.due && note(` · next review ${reviewOn(st.due, today)}`),
+				st.reteach && note(" · try the re-teach in the guide"),
+				seed && !attempts.some((a) => a.skill_id === lesson.id) && note(` · ${seed.why}`),
+			),
 		)
 }
 

@@ -155,8 +155,11 @@ const MASTERY_TONE: Record<MasteryState, Tone> = {
 	"not-started": "neutral",
 }
 
-export const MasteryChip = <M>(h: Html.H<M>, state: MasteryState) =>
-	Badge(h, { tone: MASTERY_TONE[state], pill: true }).children(MASTERY_LABEL[state])
+/** `tried`: something was answered, so a lesson with nothing right so far isn't called "Not started". */
+export const MasteryChip = <M>(h: Html.H<M>, state: MasteryState, tried = false) =>
+	Badge(h, { tone: MASTERY_TONE[state], pill: true }).children(
+		tried && state === "not-started" ? "Not yet" : MASTERY_LABEL[state],
+	)
 
 /** The mark on an optional computing extra: done whenever the child is keen, never behind. */
 export const ExtraChip = <M>(h: Html.H<M>, inNote = false) =>

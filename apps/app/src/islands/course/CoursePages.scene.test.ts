@@ -143,6 +143,31 @@ describe("Lesson page view (HtmlScene)", () => {
 			.shared(Log, [])
 	})
 
+	test("a lesson that was tried is never called not started, and its next review is a day in words", () =>
+		run(
+			Effect.gen(function* () {
+				const marked = (mark: "own" | "not-yet", days: string[]) =>
+					days.map((day) =>
+						parentAttempt({
+							skill: id,
+							standard: null,
+							mark,
+							now: new Date(`${day}T12:00:00`),
+						}),
+					)
+				const s = yield* scene()
+				expect(Locator.textOf(s.root)).toContain("Now: Not started")
+				s.shared(Attempts, marked("not-yet", ["2026-12-16"]))
+				expect(Locator.textOf(s.root)).toContain("Now: Not yet")
+				expect(Locator.textOf(s.root)).not.toContain("Not started")
+				s.shared(
+					Attempts,
+					marked("own", ["2026-11-20", "2026-11-25", "2026-12-01", "2026-12-08", "2026-12-16"]),
+				)
+				expect(Locator.textOf(s.root)).toMatch(/next review on (January|December) \d+/)
+			}),
+		))
+
 	test("the header, the questions, the screen part and the teacher's edition", () =>
 		run(
 			Effect.gen(function* () {

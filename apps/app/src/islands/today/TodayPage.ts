@@ -490,7 +490,7 @@ export const TodayPageNoDeps = Html.component({
 			),
 			AgainNote(h, day, { attempts, played, log }, name, today),
 			// The first evening is for the list itself. This one starts once something is done.
-			untouched ? null : Tonight(h, day, name, model.open, firstWeek),
+			untouched ? null : Tonight(h, day, level, name, model.open, firstWeek),
 
 			waiting.length > 0
 				? Fold(h, model.open, "ten-minutes", `When you have ten minutes: ${inWords(waiting)}`, [
@@ -632,15 +632,20 @@ const inFirstWeek = (family: Family, today: string): boolean => {
 	return first === undefined || first > addDays(today, -7)
 }
 
-/** The tracks a first week is made of. Science and history can wait. */
-const inFirstTracks = (track: string): boolean => track !== "world"
+/**
+ * The tracks a first week is made of. Science and history can wait, and in Kindergarten the lessons on
+ * books too, which come beside phonics there.
+ */
+const inFirstTracks = (track: string, level: LevelId): boolean =>
+	track !== "world" && !(level === "k3" && track === "english")
 
 /** What a day of the first week asks for: the first lesson of each main subject, and the story. */
-function firstThings(blocks: readonly Block[]): readonly Block[] {
+function firstThings(blocks: readonly Block[], level: LevelId): readonly Block[] {
 	const tracks = new Set<string>()
 	return blocks.filter((b) => {
 		if (b.kind === "habit") return b.habit.id === "read-aloud"
-		if (b.kind !== "step" || !inFirstTracks(b.track.id) || tracks.has(b.track.id)) return false
+		if (b.kind !== "step" || !inFirstTracks(b.track.id, level) || tracks.has(b.track.id))
+			return false
 		tracks.add(b.track.id)
 		return true
 	})
@@ -762,7 +767,7 @@ function AgainNote(
 		const lesson = courseLesson(id)
 		return lesson === undefined
 			? null
-			: sx(h.p, "do-again", ps.small)
+			: sx(h.p, "do-again", ps.small, styles.hardDay)
 					.key("do-again")
 					.children(
 						h.a
@@ -849,7 +854,7 @@ function DayList(
 	/** In the first week, which closed lines are open: the list is short, and the rest is behind one. */
 	firstWeek: readonly string[] | null,
 ) {
-	const first = firstWeek ? firstThings(day.plan.blocks) : []
+	const first = firstWeek ? firstThings(day.plan.blocks, level) : []
 	const blocks = first.length > 0 ? first : day.plan.blocks
 	const rest = day.plan.blocks.filter((b) => !blocks.includes(b))
 	const done = blocks.filter((b) => b.done).length
@@ -914,7 +919,7 @@ function DayList(
 				: null,
 			rest.length > 0 &&
 				off === undefined &&
-				sx(h.p, undefined, ps.muted)
+				sx(h.p, undefined, ps.muted, styles.hardDay)
 					.key("first-week")
 					.children(
 						"In your first week, this is enough. Starting tomorrow? It will still be here.",
@@ -1117,12 +1122,13 @@ const SoonList = (h: H, find: readonly Soon[], name: string) =>
 function Tonight(
 	h: H,
 	day: SchoolDay,
+	level: LevelId,
 	name: string,
 	opened: readonly string[],
 	firstWeek: boolean,
 ) {
 	const wanted = (steps: readonly Step[]) =>
-		firstWeek ? steps.filter((step) => inFirstTracks(step.track)) : steps
+		firstWeek ? steps.filter((step) => inFirstTracks(step.track, level)) : steps
 	const next = wanted(day.next.steps)
 	const units = day.tonight
 		.filter((id) => !firstWeek || next.some((step) => step.unitId === id))
