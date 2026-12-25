@@ -71,7 +71,7 @@ About 10 minutes.
 
 ## Day 2: Practice
 
-For each story on the printed page, your child draws, writes an equation with a box for the unknown and answers in a sentence.
+For each story on the printed page, your child draws, writes an equation with a box for the unknown and answers in a sentence. Five stories done this way is a full day's work. Keep the other five for tomorrow if they slow down.
 
 1. Joon used 2/5 of a bag of soil in the morning and 1/5 of the same bag in the afternoon. How much of the bag did he use?
 2. A lasagna was cut into 12 equal pieces. 11/12 of it is left after dinner. The family eats 4/12 more for lunch the next day. How much of the lasagna is left?
