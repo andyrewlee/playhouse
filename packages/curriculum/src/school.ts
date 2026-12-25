@@ -4,6 +4,7 @@
  * year's plan (year.ts). Pure functions over the course's outline and what is kept of a child.
  */
 import type { CourseLesson, CourseLevel } from "./course"
+import { catchUpOf, levelOfId, levelsUpTo, standsUnder, type CatchUp } from "./catchup"
 import { LEVEL_IDS, LEVEL_NAMES } from "./levels"
 import { isDay, momentOf, ticked, type LogEntry } from "./log"
 import type { LevelId } from "./types"
@@ -14,6 +15,7 @@ import {
 	planDay,
 	tracksOf,
 	weekdayOf,
+	YEAR_WEEKS,
 	type Block,
 	type DayPlan,
 	type Step,
@@ -178,6 +180,9 @@ export function changeDaysOff(
 export interface Child {
 	/** The outline of each subject's own grade, where it isn't `level`. */
 	readonly apart?: Partial<Record<SubjectApart, CourseLevel>> | undefined
+	/** How the family is catching up, if it is, and the outlines of the grades that takes from. */
+	readonly catchUp?: CatchUp | undefined
+	readonly levels?: readonly CourseLevel[] | undefined
 	readonly level: LevelId
 	/** The unit the family chose to start each level at. */
 	readonly units: Partial<Record<LevelId, string>>
@@ -198,7 +203,77 @@ const TRACK_OF: Record<PlacementStrand, TrackId> = {
 }
 
 /** The level's tracks, without the optional extras, from where a placement put each strand. */
-export function childTracks(level: CourseLevel, child: Pick<Child, "strands" | "apart">): Track[] {
+export function childTracks(
+	level: CourseLevel,
+	child: Pick<Child, "strands" | "apart" | "catchUp" | "levels">,
+): Track[] {
+	return catchingUp(level, child, gradeTracks(level, child))
+}
+
+/** The tracks with the lower grades' math units and word lessons in them, for a family that is catching up. */
+function catchingUp(
+	level: CourseLevel,
+	{ apart, catchUp, levels = [] }: Pick<Child, "apart" | "catchUp" | "levels">,
+	tracks: Track[],
+): Track[] {
+	const below = (from: LevelId, id: TrackId, keep: (unitId: string) => boolean): Step[] =>
+		levelsUpTo(from, level.id).flatMap((l) => {
+			const lower = levels.find((each) => each.id === l)
+			const track = lower && tracksIn(lower, {}).find((t) => t.id === id)
+			return track?.steps.filter((s) => !s.ready && keep(s.unitId)) ?? []
+		})
+	const isWords = (unitId: string) => /^[^-]+-f\d/.test(unitId)
+	let out = tracks
+	const math = catchUp?.math && apart?.math?.id
+	const own = math && tracksIn(level, {}).find((t) => t.id === "math")
+	if (math && own) {
+		const under = new Set(levels.flatMap((l) => l.units.filter(standsUnder).map((u) => u.id)))
+		const track: Track = {
+			...own,
+			steps: [...below(math, "math", (id) => under.has(id)), ...own.steps],
+			perWeek: catchUp.extraMath ? 9 : 5,
+			catchUp: level.id,
+		}
+		out = out.map((t) => (t.id === "math" ? track : t))
+	}
+	const from = catchUp?.reading
+	if (from) {
+		const mine = tracksIn(level, {})
+			.flatMap((t) => (t.id === "english" ? t.steps : []))
+			.filter((s) => !s.ready && isWords(s.unitId))
+		const steps = [
+			...below(from, "phonics", isWords),
+			...below(from, "english", isWords),
+			...mine,
+		].map((s): Step => ({ ...s, track: "phonics" }))
+		const taken = new Set(steps.map((s) => s.key))
+		const words: Track = {
+			id: "phonics",
+			name: "Reading words",
+			steps,
+			perWeek: 5,
+			catchUp: level.id,
+		}
+		out = out
+			.filter((t) => t.id !== "phonics")
+			.flatMap((t): Track[] => {
+				if (t.id !== "english") return [t]
+				const rest = t.steps.filter((s) => !taken.has(s.key))
+				return [
+					words,
+					{
+						...t,
+						steps: rest,
+						perWeek: Math.max(1, Math.ceil(rest.length / YEAR_WEEKS)),
+					},
+				]
+			})
+	}
+	return out
+}
+
+/** Each subject's tracks, from its own grade. */
+function gradeTracks(level: CourseLevel, child: Pick<Child, "strands" | "apart">): Track[] {
 	const own = tracksIn(level, child)
 	if (!SUBJECTS_APART.some((s) => child.apart?.[s])) return own
 	return SUBJECTS_APART.flatMap((s) => {
@@ -288,6 +363,9 @@ export function childStarts(
 		for (const strand of PLACEMENT_STRANDS) {
 			const lesson = child.strands[strand]
 			const track = tracks.find((t) => t.id === TRACK_OF[strand])
+			// A family that chose another grade to catch up from since the check starts there.
+			const first = track?.catchUp && levelOfId(track.steps[0]?.unitId ?? "")
+			if (first && lesson && levelOfId(lesson) !== first) continue
 			if (lesson && track?.steps.some((s) => s.lessonId === lesson)) out[track.id] = lesson
 		}
 		return out
@@ -448,13 +526,22 @@ export function childOf(
 ): Child {
 	const setup = (
 		state.settings as
-			| { setup?: { starts?: unknown; strands?: unknown; from?: unknown } }
+			| {
+					setup?: {
+						starts?: unknown
+						strands?: unknown
+						from?: unknown
+						subjects?: unknown
+						catchUp?: unknown
+					}
+			  }
 			| undefined
 	)?.setup
 	const object = (x: unknown) => (typeof x === "object" && x !== null ? x : {})
 	return {
 		level,
 		units: object(setup?.starts) as Child["units"],
+		catchUp: catchUpOf(level, subjectLevelsOf(level, setup?.subjects).math, setup?.catchUp),
 		from: setup?.from ? (object(setup.from) as Child["from"]) : undefined,
 		strands: setup?.strands ? (object(setup.strands) as StrandStarts) : undefined,
 		log: state.log ?? [],

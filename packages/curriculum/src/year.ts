@@ -14,6 +14,7 @@ import type { CourseLesson, CourseLevel, CourseUnit } from "./course"
 import { gradeOfLevel, isElementary, LEVEL_IDS, LEVEL_NAMES } from "./levels"
 import { againKey, againNotes, counting, momentOf, type LogEntry } from "./log"
 import type { LevelId } from "./types"
+import { levelOfId, passedOver } from "./catchup"
 
 export const YEAR_WEEKS = 36
 export const YEAR_DAYS = 180
@@ -44,6 +45,8 @@ export interface Track {
 	readonly steps: readonly Step[]
 	/** Steps a week, so the track ends within the year. */
 	readonly perWeek: number
+	/** The child's own grade, on a track that starts in a lower one to catch up to it (catchup.ts). */
+	readonly catchUp?: LevelId | undefined
 }
 
 export const SUBJECT_IDS = [
@@ -394,6 +397,22 @@ export function doneKeys(
 	log: readonly LogEntry[],
 	touched: Touched = new Set(),
 ): Set<string> {
+	const out = keysDone(tracks, log, touched)
+	// A unit passed over by its check is done with, but for a lesson the family put back.
+	const notes = againNotes(log)
+	for (const { unitId } of passedOver(tracks, out))
+		for (const t of tracks)
+			for (const s of t.steps)
+				if (s.unitId === unitId && !(s.lessonId && notes.has(s.lessonId))) out.add(s.key)
+	return out
+}
+
+/** `doneKeys` without the lessons of a unit passed over. */
+function keysDone(
+	tracks: readonly Track[],
+	log: readonly LogEntry[],
+	touched: Touched = new Set(),
+): Set<string> {
 	const notes = againNotes(log)
 	const played = (id: string) => {
 		const note = notes.get(id)
@@ -454,7 +473,9 @@ export function nextSteps(
 	const { steps } = track
 	const start = Math.max(0, from ? steps.findIndex((s) => s.lessonId === from) : 0)
 	let furthest = start - 1
-	for (let i = start; i < steps.length; i++) if (done.has(steps[i]!.key)) furthest = i
+	// Catching up goes strictly in order: work already done in the child's own grade doesn't jump the lower ones.
+	if (!track.catchUp)
+		for (let i = start; i < steps.length; i++) if (done.has(steps[i]!.key)) furthest = i
 	// Go back for the rest of a lesson that was begun before going on.
 	const begun = steps.findIndex(
 		(s, i) =>
@@ -594,7 +615,10 @@ export function habitsOf(
 	/** Whether Kindergarten's math is past `FACTS_BEGIN`. */
 	facts = false,
 	/** Whether the weekly math mix and the weekly book talk are for this day. */
-	{ mix, book } = { mix: weekday === 4, book: weekday === 3 },
+	{ mix, book, words = true }: { mix: boolean; book: boolean; words?: boolean } = {
+		mix: weekday === 4,
+		book: weekday === 3,
+	},
 ): Habit[] {
 	const grade = gradeOfLevel(level) ?? 0
 	if (!isElementary(level)) {
@@ -691,7 +715,7 @@ export function habitsOf(
 							? "The Review game, then a round of math facts. Mixing old and new is what makes it stick."
 							: "The Review game, with questions from earlier units mixed up on purpose, then a round of math facts.",
 				},
-		...(isElementary(english)
+		...(isElementary(english) && words
 			? [
 					{
 						...WORD_WORK,
@@ -904,9 +928,16 @@ export function planDay(input: PlanInput): DayPlan {
 		if (!log.some((e) => e.day === today && mine.has(e.key) && momentOf(e) <= momentOf(note)))
 			fresh.add(note)
 	}
+	// A unit passed over today makes room for the next one today.
+	const soFar = log.filter((e) => e.day <= today)
+	const over = new Set(
+		passedOver(tracks, keysDone(tracks, soFar, input.touched)).flatMap((u) =>
+			u.checks.map((s) => s.key),
+		),
+	)
 	const before = doneKeys(
 		tracks,
-		log.filter((e) => e.day < today || fresh.has(e)),
+		log.filter((e) => e.day < today || fresh.has(e) || (e.day === today && over.has(e.key))),
 		input.touched,
 	)
 	const now = new Set(log.filter((e) => e.day === today).map((e) => e.key))
@@ -918,9 +949,15 @@ export function planDay(input: PlanInput): DayPlan {
 		const past = log.filter((e) => e.day < today && e.day >= daysBefore(today, days))
 		return new Set(past.map((e) => e.day)).size >= 3 && !past.some((e) => habitKind(e.key) === kind)
 	}
-	const weekly = habitsOf(level, weekday, input.english, input.math, facts, {
-		mix: weekday === 4 || (weekday === 0 && missed(6, "mix")),
+	// Catching up in math, the mix waits for the child's own grade: a lower grade's asks for units left out.
+	// Catching up in reading, the word lesson is the word work.
+	const catching = math?.catchUp !== undefined
+	const mathNow = math && nextSteps(math, before, 1, input.starts?.math)[0]
+	const inGrade = !catching || !mathNow || levelOfId(mathNow.unitId) === level
+	const weekly = habitsOf(level, weekday, input.english, catching ? level : input.math, facts, {
+		mix: inGrade && (weekday === 4 || (weekday === 0 && missed(6, "mix"))),
 		book: weekday === 3 || (weekday === 4 && missed(4, "book")),
+		words: !tracks.some((t) => t.id === "phonics" && t.catchUp),
 	})
 	const lessons = tracks.flatMap((track): Block[] => {
 		// A track starts on whatever day a family does.
@@ -1038,8 +1075,9 @@ export function weeksLeft(
 ): number {
 	const left = track.steps.slice(startOf(track, from)).filter((s) => !done.has(s.key)).length
 	// Math and English have practice days, which make room for the lessons of a day off.
-	const pace =
-		track.id === "math" || (track.id === "english" && track.perWeek > 3)
+	const pace = track.catchUp
+		? (track.perWeek * days) / 5
+		: track.id === "math" || (track.id === "english" && track.perWeek > 3)
 			? Math.min(track.perWeek, days)
 			: (track.perWeek * days) / 5
 	return Math.ceil(left / pace)

@@ -1,7 +1,6 @@
 /** How far the child's math has come, whatever grade it is from: what opens each set of math facts. */
 import {
 	behindStrands,
-	childOf,
 	childStarts,
 	childTracks,
 	doneKeys,
@@ -10,10 +9,10 @@ import {
 	type LevelId,
 } from "@playhouse/curriculum"
 import { courseLevel } from "../course/data"
-import { addDays, dayOf } from "../engine/mastery"
+import { addDays } from "../engine/mastery"
 import type { Settings } from "../engine/settings"
 import { setupOf } from "../state/setup"
-import { subjectsApart, type Family } from "./year"
+import { childFor, type Family } from "./year"
 
 /** The grade the child does math in. */
 export const mathLevel = (settings: Settings): LevelId =>
@@ -23,16 +22,11 @@ export const mathLevel = (settings: Settings): LevelId =>
  * Whether the child's math is past a lesson by the end of `today`: done, skipped, or before where a
  * placement or the family started.
  */
-export function pastInMath(
-	{ settings, attempts, played, log }: Family,
-	today: string,
-): (lessonId: string) => boolean {
+export function pastInMath(family: Family, today: string): (lessonId: string) => boolean {
+	const { settings, log } = family
 	const own = courseLevel(settings.current.level)
 	if (!own) return () => true
-	const child = {
-		...childOf(own.id, { settings: { setup: setupOf(settings) }, attempts, played, log }, dayOf),
-		apart: subjectsApart(settings),
-	}
+	const child = childFor(family)
 	const tracks = childTracks(own, child)
 	const math = tracks.find((t) => t.id === "math")
 	const from = childStarts(child, tracks).math

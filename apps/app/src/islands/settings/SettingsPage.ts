@@ -40,6 +40,7 @@ import { Done, Settings } from "../atoms"
 import { GoalSettings } from "../shared/GrownUpWeek"
 import { SettingCheck } from "../shared/SettingCheck"
 import { sx } from "../sx"
+import { CatchUpCard, lowerGrades } from "./CatchUpCard"
 
 export const PACES: { id: Pace; label: string; help: string }[] = [
 	{ id: "gentle", label: "Gentle", help: "5 questions, easiest numbers" },
@@ -238,6 +239,8 @@ export const SettingsPageNoDeps = Html.component({
 				"setup",
 			),
 			SUBJECT_LEVELS.includes(settings.current.level) && SubjectCard(h, settings),
+			lowerGrades(settings.current.level).length > 0 &&
+				CatchUpCard(h, { key: "catch-up", props: { today: h.props.today } }),
 			LinkCard(
 				h,
 				"Record the letter sounds",

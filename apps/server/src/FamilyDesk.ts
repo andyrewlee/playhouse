@@ -1,6 +1,7 @@
 import {
 	applyFamily,
 	applyFamilyToTogether,
+	catchUpOf,
 	SUBJECT_LEVELS,
 	SUBJECTS_APART,
 	subjectLevelsOf,
@@ -38,6 +39,9 @@ export interface DeskParts {
 	readonly screenTypes: () => Promise<string>
 	readonly now: () => Date
 }
+
+/** The grades with word lessons. */
+const WORD_LEVELS: ReadonlyArray<Level> = ["k3", "g1", "g2", "g3", "g4", "g5"]
 
 const levelOf = (asked: string): Level => {
 	const wanted = asked.trim().toLowerCase()
@@ -168,6 +172,9 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 									),
 								}
 							: {}),
+						...(Object.keys(store.catchUpFor(kid)).length > 0
+							? { catchUp: store.catchUpFor(kid) }
+							: {}),
 						...(store.timersOf(kid.id) ? {} : { timers: "off: put no clock on their work" }),
 					}
 				}),
@@ -200,6 +207,32 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 						throw new NotSaved("A subject's grade is Kindergarten or higher.")
 			}
 			const had = subjectLevelsOf(kid.level, store.subjectsOf(kid.id))
+			const caught = store.catchUpFor(kid)
+			const asks = change.catchUp && {
+				math: change.catchUp.math ?? caught.math,
+				extraMath: change.catchUp.extraMath ?? caught.extraMath,
+				reading:
+					change.catchUp.reading === undefined
+						? caught.reading
+						: change.catchUp.reading === "none"
+							? undefined
+							: levelOf(change.catchUp.reading),
+			}
+			const catchUp =
+				asks && catchUpOf(level, subjectLevelsOf(level, { ...had, ...given }).math, asks)
+			if (asks && catchUp) {
+				if ((change.catchUp?.math || change.catchUp?.extraMath) && !catchUp.math)
+					throw new NotSaved(
+						"To catch up in math, also give the grade it starts from, below the kid's own level: subjects: { math }. extraMath needs math: true.",
+					)
+				if (
+					(asks.reading && !WORD_LEVELS.includes(asks.reading)) ||
+					asks.reading !== catchUp.reading
+				)
+					throw new NotSaved(
+						"Word lessons come from Kindergarten to Grade 5, and from below the kid's own level.",
+					)
+			}
 			const timers = store.timersOf(kid.id)
 			store.updateKid(
 				kid.id,
@@ -213,6 +246,7 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 							}
 						: {}),
 					...(change.timers === undefined ? {} : { timers: change.timers }),
+					...(catchUp ? { catchUp } : {}),
 				},
 				caller.by,
 			)
@@ -228,6 +262,8 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 						`${subject}: ${LEVEL_NAMES[before]}`
 					)
 				}),
+				catchUp !== undefined &&
+					`catchUp: ${Object.keys(caught).length > 0 ? JSON.stringify(caught) : "not catching up"}`,
 				change.timers !== undefined &&
 					change.timers !== timers &&
 					`timers: ${timers ? "on" : "off"}`,

@@ -7,6 +7,7 @@ import {
 	againKey,
 	childStarts,
 	changeDaysOff,
+	checksToTry,
 	childBy,
 	childOf,
 	cleanLog,
@@ -16,9 +17,11 @@ import {
 	hoursOf,
 	ideaWeek,
 	isDay,
+	LEVEL_NAMES,
 	mergeLogs,
 	MOST_MINUTES,
 	minutesOf,
+	nextSteps,
 	schoolDayOf,
 	schoolWeekOf,
 	schoolYearOf,
@@ -38,6 +41,7 @@ import {
 	recorded,
 	standing,
 	weekAfter,
+	weeksToGrade,
 	YEAR_WEEKS,
 	type Block,
 	type Book,
@@ -51,6 +55,7 @@ import {
 	type SubjectApart,
 	type SubjectId,
 	type Together,
+	type Track,
 } from "@playhouse/curriculum"
 import { NotSaved } from "./session"
 
@@ -108,7 +113,11 @@ const read = (course: Course, kid: SchoolKid) => {
 		units,
 		lessons,
 		log,
-		child: { ...childOf(kid.level, { ...kid.state, log }), apart: apartOf(course, kid) },
+		child: {
+			...childOf(kid.level, { ...kid.state, log }),
+			apart: apartOf(course, kid),
+			levels: course.levels,
+		},
 		nameOf: (s: Step) => stepName(s, lessons.get(s.lessonId ?? ""), units.get(s.unitId)),
 		strandOf: (id: string) => lessons.get(id)?.strand ?? units.get(id)?.lessons[0]?.strand,
 	}
@@ -121,7 +130,9 @@ export const weeklyLevelsOf = (kid: SchoolKid): { english: LevelId; math: LevelI
 		kid.level,
 		settings?.setup?.subjects,
 	)
-	return { english, math }
+	// catching up, the mix waits for the kid's own grade
+	const { catchUp } = childOf(kid.level, kid.state)
+	return { english, math: catchUp?.math ? kid.level : math }
 }
 
 /** Today's list, the week, how far the year has got, and what the parent reads tonight. */
@@ -199,15 +210,38 @@ export function planFor(
 			of: YEAR_WEEKS,
 			stepsDone: t.steps.filter((s) => really.has(s.key)).length,
 			steps: t.steps.length,
+			...(t.catchUp ? catchingUp(t, really, starts[t.id], kid) : {}),
 		})),
 		...(together
-			? besideLessons(together, day === undefined, ideaWeek(school.tracks, done), {
-					words: daysOf(wordKey(weekly.english), child.log, today),
-					mix: daysOf(mixKey(weekly.math), child.log, today),
-					book: daysOf(bookKey(weekly.english), child.log, today),
-				})
+			? besideLessons(
+					child.catchUp?.reading ? { ...together, words: undefined } : together,
+					day === undefined,
+					ideaWeek(school.tracks, done),
+					{
+						words: daysOf(wordKey(weekly.english), child.log, today),
+						mix: daysOf(mixKey(weekly.math), child.log, today),
+						book: daysOf(bookKey(weekly.english), child.log, today),
+					},
+				)
 			: {}),
 		link: `${appUrl}/#/today`,
+	}
+}
+
+/** How far a subject has to go to the kid's own grade, and the check that would pass over the unit about to begin. */
+function catchingUp(
+	track: Track,
+	done: ReadonlySet<string>,
+	from: string | undefined,
+	kid: SchoolKid,
+) {
+	const goal = (kid.state["settings"] as { weeklyGoal?: unknown } | undefined)?.weeklyGoal
+	const days = typeof goal === "number" && goal > 0 ? goal : 5
+	const checks = checksToTry(track, nextSteps(track, done, 1, from)[0])
+	return {
+		catchingUpTo: LEVEL_NAMES[kid.level],
+		weeksUntilThere: weeksToGrade(track, done, days, from),
+		...(checks.length > 0 ? { passOver: checks.map((s) => s.key) } : {}),
 	}
 }
 

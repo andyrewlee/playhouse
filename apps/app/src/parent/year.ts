@@ -13,6 +13,7 @@ import {
 	schoolWeekOf,
 	stepName,
 	SUBJECTS_APART,
+	weeksToGrade,
 	ticked,
 	wasDone,
 	type Child,
@@ -24,10 +25,12 @@ import {
 	type Step,
 	type SubjectApart,
 	type Track,
+	type TrackId,
 } from "@playhouse/curriculum"
+import { taughtDays, type Taught } from "@playhouse/curriculum/reviews"
 import { COURSE, courseLesson, courseLevel, courseUnit } from "../course/data"
 import { fillText } from "../course/personalize"
-import { dayOf, type Attempt } from "../engine/mastery"
+import { addDays, dayOf, type Attempt } from "../engine/mastery"
 import type { Played } from "../engine/played"
 import type { Settings } from "../engine/settings"
 import { setupOf } from "../state/setup"
@@ -54,7 +57,13 @@ export const subjectsApart = (settings: Settings): Child["apart"] => {
 	return out
 }
 
-const childFor = ({ settings, attempts, played, log }: Family): Child => ({
+/** What catching up changes of the year: the choice, and every grade's outline to take it from. */
+const catchingUp = (settings: Settings): Pick<Child, "catchUp" | "levels"> => {
+	const { catchUp } = setupOf(settings)
+	return catchUp ? { catchUp, levels: [...COURSE.levels.values()] } : {}
+}
+
+export const childFor = ({ settings, attempts, played, log }: Family): Child => ({
 	...childOf(
 		settings.current.level,
 		{
@@ -66,6 +75,7 @@ const childFor = ({ settings, attempts, played, log }: Family): Child => ({
 		dayOf,
 	),
 	apart: subjectsApart(settings),
+	...catchingUp(settings),
 })
 
 /** The course's level the family is on. */
@@ -82,7 +92,9 @@ export function levelTracks(level: LevelId, settings?: Settings): Track[] {
 	if (!settings) return childTracks(found, {})
 	return childTracks(found, {
 		strands: setupOf(settings).strands,
-		apart: level === settings.current.level ? subjectsApart(settings) : undefined,
+		...(level === settings.current.level
+			? { apart: subjectsApart(settings), ...catchingUp(settings) }
+			: {}),
 	})
 }
 
@@ -119,7 +131,7 @@ export function englishShare(
 
 /** The lessons of the child's year when a subject comes from another grade; undefined when none does. */
 export const yearLessons = (settings: Settings): CourseLesson[] | undefined => {
-	if (!subjectsApart(settings)) return undefined
+	if (!subjectsApart(settings) && !setupOf(settings).catchUp) return undefined
 	const ids = new Set(
 		levelTracks(settings.current.level, settings).flatMap((t) =>
 			t.steps.flatMap((s) => s.lessonId ?? []),
@@ -131,6 +143,10 @@ export const yearLessons = (settings: Settings): CourseLesson[] | undefined => {
 /** The lessons a child has this year, each subject from its own grade: what the reviews draw on. */
 export const childLessons = (settings: Settings): CourseLesson[] =>
 	yearLessons(settings) ?? planOrder(settings.current.level)
+
+/** The lessons of the child's year the family finished by ticking them, and when: reviewed soon after. */
+export const taughtLessons = (settings: Settings, log: readonly LogEntry[]): Taught =>
+	taughtDays(levelTracks(settings.current.level, settings), log)
 
 /** Lessons of a level the family marked done on every one of their days. */
 export const markedLessons = (
@@ -183,6 +199,26 @@ export const schoolDay = (family: Family, today: string): SchoolDay =>
 /** The lesson each subject starts at, for a family that didn't begin at the beginning. */
 export const startsOf = (family: Family, tracks: readonly Track[]) =>
 	childStarts(childFor(family), tracks)
+
+/** A day so many weeks on, in words. */
+export const dateIn = (today: string, weeks: number): string =>
+	new Date(`${addDays(today, weeks * 7)}T12:00:00`).toLocaleDateString("en-US", {
+		month: "long",
+		day: "numeric",
+		year: "numeric",
+	})
+
+/** When a catching-up track reaches the child's own grade, if every lesson is done on its day; null once there. */
+export function gradeReached(family: Family, id: TrackId, today: string): string | null {
+	const { settings, attempts, played, log } = family
+	const tracks = levelTracks(settings.current.level, settings)
+	const track = tracks.find((t) => t.id === id && t.catchUp)
+	if (!track) return null
+	const done = doneKeys(tracks, log, touchedBefore(attempts, played, addDays(today, 1)))
+	const days = settings.weeklyGoal > 0 ? settings.weeklyGoal : 5
+	const weeks = weeksToGrade(track, done, days, startsOf(family, tracks)[id])
+	return weeks > 0 ? dateIn(today, weeks) : null
+}
 
 /** How far a family is through a track. */
 export interface Reached {

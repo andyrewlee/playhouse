@@ -7,9 +7,11 @@
  * day it placed into. Choosing a unit by hand clears those, so the family's own choice wins.
  */
 import {
+	catchUpOf,
 	LEVEL_IDS,
 	SUBJECT_LEVELS,
 	subjectLevelsOf,
+	type CatchUp,
 	type LevelId,
 	type SubjectApart,
 	type SubjectLevels,
@@ -28,6 +30,8 @@ export interface Setup {
 	from?: Partial<Record<TrackId, string>>
 	/** Subjects taken from another grade than the child's own. */
 	subjects?: SubjectLevels
+	/** How the family is catching up to the child's own grade, if it is (curriculum catchup.ts). */
+	catchUp?: CatchUp
 	/** From the placement check: a starting lesson per strand. */
 	strands?: StrandStarts
 	/** The level the placement check placed into. */
@@ -50,6 +54,8 @@ export function setupOf(s: Settings): Setup {
 	const out: Setup = { done: raw?.done === true, age: raw?.age, starts: raw?.starts ?? {} }
 	const subjects = subjectLevelsOf(s.current.level, raw?.subjects)
 	if (Object.keys(subjects).length > 0) out.subjects = subjects
+	const catchUp = catchUpOf(s.current.level, subjects.math, raw?.catchUp)
+	if (Object.keys(catchUp).length > 0) out.catchUp = catchUp
 	if (raw?.from) out.from = raw.from
 	if (raw?.strands && raw.placedLevel && raw.placedOn) {
 		out.strands = raw.strands
@@ -83,6 +89,7 @@ export function withSetup(
 		from?: Setup["from"]
 		strands?: StrandStarts | undefined
 		placedOn?: string | undefined
+		catchUp?: CatchUp | undefined
 	},
 ): Settings {
 	const prev = setupOf(s)
@@ -95,15 +102,18 @@ export function withSetup(
 		setup.strands = choice.strands
 		setup.placedLevel = choice.level
 		setup.placedOn = choice.placedOn
-		setup.subjects = placedSubjects(choice.level, choice.strands)
+		setup.subjects = placedSubjects(choice.level, choice.strands, choice.catchUp)
+		if (choice.catchUp) setup.catchUp = choice.catchUp
 	} else if (!choice.unitId && prev.strands) {
 		setup.strands = prev.strands
 		setup.placedLevel = prev.placedLevel
 		setup.placedOn = prev.placedOn
 	}
 	// Only opening the same level again keeps the subjects' own grades.
-	if (!choice.strands && !choice.unitId && choice.level === s.current.level && prev.subjects)
-		setup.subjects = prev.subjects
+	if (!choice.strands && !choice.unitId && choice.level === s.current.level) {
+		if (prev.subjects) setup.subjects = prev.subjects
+		if (prev.catchUp) setup.catchUp = prev.catchUp
+	}
 	const next: WithSetup = { ...s, current: { ...s.current, level: choice.level }, setup }
 	return next
 }
@@ -111,16 +121,57 @@ export function withSetup(
 /**
  * The grades a placement found apart from its level: math by its lesson, English by the lower of its
  * two. A start before Kindergarten is Kindergarten's beginning, the first grade a subject can come from.
+ * With word lessons of their own to catch up by, reading words doesn't hold the rest of English back.
  */
-export function placedSubjects(level: LevelId, strands: StrandStarts): SubjectLevels {
-	const of = (lesson: string | undefined) => {
-		const at = LEVEL_IDS.find((l) => lesson?.startsWith(`${l}-`))
-		return at && !SUBJECT_LEVELS.includes(at) ? SUBJECT_LEVELS[0] : at
-	}
-	const english = [of(strands.phonics), of(strands.language)]
+export function placedSubjects(
+	level: LevelId,
+	strands: StrandStarts,
+	catchUp: CatchUp = {},
+): SubjectLevels {
+	const english = [
+		catchUp.reading ? undefined : gradeOf(strands.phonics),
+		gradeOf(strands.language),
+	]
 		.filter((l) => l !== undefined)
 		.sort((a, b) => LEVEL_IDS.indexOf(a) - LEVEL_IDS.indexOf(b))[0]
-	return subjectLevelsOf(level, { math: of(strands.math), english })
+	return subjectLevelsOf(level, { math: gradeOf(strands.math), english })
+}
+
+/** The grade a subject comes from when it starts at a lesson. */
+function gradeOf(lesson: string | undefined): LevelId | undefined {
+	const at = LEVEL_IDS.find((l) => lesson?.startsWith(`${l}-`))
+	return at && !SUBJECT_LEVELS.includes(at) ? SUBJECT_LEVELS[0] : at
+}
+
+/**
+ * What the starting check offers a child who is well behind their usual grade: math from Grade 2 when it is two
+ * grades back or more, word lessons from Grade 3 when reading words is behind at all. Null when neither is.
+ */
+export function catchUpFor(
+	usual: LevelId,
+	placed: LevelId,
+	strands: StrandStarts,
+): { readonly level: LevelId; readonly catchUp: CatchUp } | null {
+	const at = (l: LevelId) => LEVEL_IDS.indexOf(l)
+	const level = at(placed) > at(usual) ? placed : usual
+	const behind = (lesson: string | undefined) => {
+		const from = gradeOf(lesson)
+		return from && SUBJECT_LEVELS.includes(level) ? at(level) - at(from) : 0
+	}
+	const math = behind(strands.math)
+	const words = at(level) >= at("g3") && behind(strands.phonics) > 0
+	if (math < 2 && !words) return null
+	const catchUp = catchUpOf(level, gradeOf(strands.math), {
+		math: true,
+		...(words ? { reading: gradeOf(strands.phonics) } : {}),
+	})
+	return { level, catchUp }
+}
+
+/** Settings with the family's way of catching up. */
+export function withCatchUp(s: Settings, catchUp: CatchUp): Settings {
+	const next: WithSetup = { ...s, setup: { ...setupOf(s), catchUp } }
+	return next
 }
 
 /** Settings with one subject taken from a grade, or from the child's own again. */

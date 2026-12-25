@@ -119,6 +119,10 @@ A brand-new skill, like how to divide, needs to be shown first: show one, do one
 
 **Ahead in reading only?** If they write like other children their age, keep the grade's English and put the extra time into longer books. If the starting check moved English up and the writing is too much, let them say it while you write it down. Read the note beside a book first: it can be easy to read and still too old for them.
 
+**Two grades behind, or more?** In math, don't redo every page of the years between. Under Settings, "Catching up" takes only the units your child's own grade is built on, then that grade. If reading words is what's slow, it gives a short word lesson each day from a lower grade, and you read their own grade's texts aloud. Give a unit's check first: if they know it, go past it.
+
+How fast can it go? In [a large review of studies](https://doi.org/10.3102/00028312231208687), tutoring one to one or in small groups helped most when it came three or more days a week, and helped more from trained tutors than from parents. In math the average extra was about half of what children usually learn in a year of [Grades 4 to 6](https://mdrc.org/sites/default/files/full_473.pdf). Nobody can promise more than that. Two grades can take more than a year, and that's no shame.
+
 They can be in Grade 4 math and Grade 2 writing at the same time. Under Settings, "Each subject's grade" moves one subject. To move everything, change the level at the top of the menu.`,
 	},
 	{

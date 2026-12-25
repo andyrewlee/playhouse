@@ -10,7 +10,7 @@ import { HtmlCommand } from "effect/ui/html"
 import { Story } from "effect/ui/testing"
 import { DEFAULT_SETTINGS } from "../../engine/settings"
 import { firstUnit, levelForAge, nextItem, suggestPlacement } from "../../parent/placement"
-import { withSetup } from "../../state/setup"
+import { setupOf, withSetup } from "../../state/setup"
 import { Settings } from "../atoms"
 import {
 	AgeHeading,
@@ -148,6 +148,36 @@ describe("Setup page update (Story)", () => {
 					.emitted(SetupPageEvents.RequestedPage({ path: "" }))
 				expect(s.pending[0]?.command.args).toEqual({ value: saved })
 				s.resolve(Settings.set(saved), Component.noop)
+			}),
+		))
+
+	test("a child two grades behind in math is offered catching up, which the parent can turn off", () =>
+		run(
+			Effect.gen(function* () {
+				for (const on of [true, false]) {
+					const s = yield* story()
+					s.send(SetupPageMessage.ClickedLevel({ level: "g6" }))
+					s.send(SetupPageMessage.ClickedTryCheck()).resolve(HtmlCommand.Focus, { found: true })
+					while (s.model.step === "check") {
+						const item = nextItem(
+							s.model.given.map((g) => ({ ...g })),
+							"g6",
+						)!
+						const low = item.strand === "math" && !/^(k|g[123])/.test(item.lessonId)
+						s.send(SetupPageMessage.ClickedAnswer({ answer: low ? "not-yet" : "easily" })).resolve(
+							HtmlCommand.Focus,
+							{ found: true },
+						)
+					}
+					if (!on) s.send(SetupPageMessage.ToggledCatchUp({ on }))
+					s.send(SetupPageMessage.ClickedSave()).emitted(
+						SetupPageEvents.RequestedPage({ path: "" }),
+					)
+					const { value } = s.pending[0]!.command.args as { value: typeof DEFAULT_SETTINGS }
+					expect(setupOf(value).subjects?.math).toBe("g4")
+					expect(setupOf(value).catchUp).toEqual(on ? { math: true } : undefined)
+					s.resolve(Settings.set(value), Component.noop)
+				}
 			}),
 		))
 

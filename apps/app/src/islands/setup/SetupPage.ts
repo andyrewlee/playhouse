@@ -17,6 +17,7 @@ import {
 	LEVEL_IDS,
 	startsFrom,
 	SUBJECT_LEVELS,
+	type CatchUp,
 	type LevelId,
 } from "@playhouse/curriculum"
 import { Effect, Schema, Stream } from "effect"
@@ -43,8 +44,10 @@ import {
 } from "../../parent/placement"
 import { compareLevels, strandLabel } from "../../parent/strands"
 import { levelTracks } from "../../parent/year"
-import { placedSubjects, withSetup } from "../../state/setup"
+import { catchUpFor, placedSubjects, withSetup } from "../../state/setup"
 import { Settings } from "../atoms"
+import { leftOut, NO_SHAME } from "../settings/CatchUpCard"
+import { SettingCheck } from "../shared/SettingCheck"
 import { sx } from "../sx"
 
 const Level = Schema.Literals(LEVEL_IDS)
@@ -73,6 +76,8 @@ export const SetupPageModel = Schema.Struct({
 	timeUp: Schema.Boolean,
 	stopped: Stopped,
 	unitId: Schema.String,
+	/** Whether a child well behind catches up, when the result offers it. */
+	catchUp: Schema.Boolean,
 })
 
 type SetupPageModel = typeof SetupPageModel.Type
@@ -88,6 +93,7 @@ export const SetupPageMessage = UiSchema.TaggedEnum({
 	ClickedBack: {},
 	ChangedUnit: { unitId: Schema.String },
 	ClickedSave: {},
+	ToggledCatchUp: { on: Schema.Boolean },
 	ReachedTimeLimit: {},
 })
 
@@ -129,7 +135,12 @@ export function unitName(unitId: string): string {
 const lastPhonics = PLACEMENT.findLast((i) => i.strand === "phonics")?.id
 
 /** One plain line per strand for the result. */
-export function strandLine(r: StrandResult, level: LevelId, english: LevelId = level): string {
+export function strandLine(
+	r: StrandResult,
+	level: LevelId,
+	english: LevelId = level,
+	catchUp: CatchUp = {},
+): string {
 	if (r.checked && !r.start && r.best && r.strand === "phonics" && r.best.id !== lastPhonics)
 		return `Your child ${r.best.can}. The longer words come up in what they read in ${levelName(level)}, so there's nothing to go back for.`
 	if (r.checked && !r.start && r.best)
@@ -141,6 +152,8 @@ export function strandLine(r: StrandResult, level: LevelId, english: LevelId = l
 	const cmp = compareLevels(r.start.level, level)
 	// A subject can come from a grade of its own. Phonics and language are one subject, at the lower of the two.
 	const apart = SUBJECT_LEVELS.includes(r.start.level) && SUBJECT_LEVELS.includes(level)
+	if (cmp < 0 && r.strand === "phonics" && catchUp.reading)
+		return `${lead} A short word lesson comes from there each day.`
 	const comes = r.strand === "math" ? "math comes" : "reading and writing come"
 	if (apart && (cmp < 0 || (cmp > 0 && (r.strand === "math" || r.start.level === english))))
 		return `${lead} That's ${levelName(r.start.level)}, so ${comes} from there. You can change it in Settings.`
@@ -195,6 +208,7 @@ export const SetupPage = Html.component({
 		age: $.props.age,
 		level: $.props.level,
 		step: "level" as const,
+		catchUp: true,
 		given: [],
 		attempt: 0,
 		timeUp: false,
@@ -241,20 +255,25 @@ export const SetupPage = Html.component({
 			const { model } = $
 			const result = suggestPlacement(answers(model), model.level)
 			const age = model.age ?? undefined
+			const offer = model.catchUp
+				? catchUpFor(model.level, result.level, result.strands)
+				: undefined
 			const choice =
 				model.unitId === result.unitId
 					? {
-							level: result.level,
+							level: offer?.level ?? result.level,
 							age,
 							unitId: model.unitId,
 							strands: result.strands,
 							placedOn: $.props.today,
+							catchUp: offer?.catchUp,
 						}
 					: atUnit(model.unitId, model.level, age)
 			return $.run(Settings.set(withSetup($.reads.settings, choice))).emit(
 				SetupPageEvents.RequestedPage({ path: "" }),
 			)
 		},
+		ToggledCatchUp: ($, { on }) => $.set({ ...$.model, catchUp: on }),
 		ReachedTimeLimit: ($) => $.set({ ...$.model, timeUp: true }),
 	},
 	subscriptions: ({ model }) => [
@@ -395,7 +414,10 @@ function CheckStep(h: Html.H<SetupPageMessage>, model: SetupPageModel) {
 function ResultStep(h: Html.H<SetupPageMessage>, model: SetupPageModel) {
 	const result = suggestPlacement(answers(model), model.level)
 	const levelIds = courseLevelIds()
-	const { english } = placedSubjects(result.level, result.strands)
+	const offer = catchUpFor(model.level, result.level, result.strands)
+	const taken = model.catchUp && offer ? offer : { level: result.level, catchUp: {} }
+	const { level, catchUp } = taken
+	const { english } = placedSubjects(level, result.strands, catchUp)
 	return sx(h.section, undefined, ps.card, s.step)
 		.key("result")
 		.attrs({ "aria-labelledby": "result-q", "aria-live": "polite" })
@@ -405,7 +427,7 @@ function ResultStep(h: Html.H<SetupPageMessage>, model: SetupPageModel) {
 				.ref(ResultHeading)
 				.id("result-q")
 				.attr("tabindex", "-1")
-				.children(`Start in ${levelName(result.level)}`),
+				.children(`Start in ${levelName(level)}`),
 			model.stopped === "time" &&
 				h.p(
 					`That's about ${checkMinutes(model.level)} minutes, a good place to stop. Here's what we saw.`,
@@ -415,16 +437,40 @@ function ResultStep(h: Html.H<SetupPageMessage>, model: SetupPageModel) {
 				result.results.map((r) =>
 					h.li
 						.key(r.strand)
-						.children(h.b(`${strandLabel(r.strand)}:`), ` ${strandLine(r, result.level, english)}`),
+						.children(
+							h.b(`${strandLabel(r.strand)}:`),
+							` ${strandLine(r, level, english, catchUp)}`,
+						),
 				),
 			),
+			offer &&
+				sx(h.div, undefined, s.unit)
+					.key("catch-up")
+					.children(
+						SettingCheck<SetupPageMessage>(h, {
+							id: "catch-up",
+							label: `Catch up to ${levelName(offer.level)}`,
+							description: [
+								offer.catchUp.math &&
+									`In math, do only the earlier units that ${levelName(offer.level)} is built on, then all of ${levelName(offer.level)}. ${leftOut(offer.level)}`,
+								offer.catchUp.reading &&
+									`For reading words, one short lesson a day from ${levelName(offer.catchUp.reading)}. The rest of their English stays in ${levelName(placedSubjects(offer.level, result.strands, offer.catchUp).english ?? offer.level)}: read its texts aloud to them.`,
+								NO_SHAME,
+								"Settings shows about when they'd get there.",
+							]
+								.filter((each) => typeof each === "string")
+								.join(" "),
+							checked: model.catchUp,
+							onToggle: (on) => SetupPageMessage.ToggledCatchUp({ on }),
+						}),
+					),
 			// From Grade 1 a start is the beginning of a grade, so nothing in it lies before.
-			!SUBJECT_LEVELS.slice(1).includes(result.level) &&
+			!SUBJECT_LEVELS.slice(1).includes(level) &&
 				sx(h.p, undefined, ps.small, ps.muted).children(
 					"Lessons before each starting point aren't skipped for good: the review game checks them over the next days.",
 				),
 			model.age !== null &&
-				levelForAge(model.age) !== result.level &&
+				levelForAge(model.age) !== level &&
 				Callout(
 					h,
 					{ tone: "info", style: ps.my3 },

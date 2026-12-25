@@ -1,5 +1,11 @@
-import type { FamilyEdits } from "@playhouse/curriculum"
-import { emptyFamily, stampSettings, SUBJECTS_APART } from "@playhouse/curriculum"
+import type { CatchUp, FamilyEdits } from "@playhouse/curriculum"
+import {
+	catchUpOf,
+	emptyFamily,
+	stampSettings,
+	SUBJECTS_APART,
+	subjectLevelsOf,
+} from "@playhouse/curriculum"
 import type {
 	Agent,
 	AskCode,
@@ -46,7 +52,9 @@ export interface PictureBytes {
 type KidBefore = Partial<Pick<Kid, "name" | "level" | "interests" | "notes">> & {
 	readonly subjects?: SubjectLevels
 	readonly timers?: boolean
+	readonly catchUp?: CatchUp
 }
+const CATCH_UP = ["math", "extraMath", "reading"] as const
 type SubjectLevels = Readonly<Record<string, unknown>>
 /** A picture as history keeps it. */
 interface PictureBefore {
@@ -305,6 +313,14 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 	const subjectsOf = (kid: string): SubjectLevels =>
 		(stateOf(kid, "settings") as { setup?: { subjects?: SubjectLevels } } | undefined)?.setup
 			?.subjects ?? {}
+	/** How the family is catching this kid up, kept there too. */
+	const catchUpFor = (kid: Kid): CatchUp =>
+		catchUpOf(
+			kid.level,
+			subjectLevelsOf(kid.level, subjectsOf(kid.id)).math,
+			(stateOf(kid.id, "settings") as { setup?: { catchUp?: unknown } } | undefined)?.setup
+				?.catchUp,
+		)
 	/** Whether this kid's work may have a clock on it: yes unless the family turned that off. */
 	const timersOf = (kid: string): boolean =>
 		(stateOf(kid, "settings") as { timers?: unknown } | undefined)?.timers !== false
@@ -315,9 +331,12 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 		const after = stampSettings(before, { ...before, ...patch }, source.now().getTime())
 		putState(kid, "settings", after, true)
 	}
-	const writeSubjects = (kid: string, subjects: SubjectLevels) => {
+	const writeSetup = (
+		kid: string,
+		patch: { readonly subjects?: SubjectLevels; readonly catchUp?: CatchUp },
+	) => {
 		const settings = stateOf(kid, "settings") as { setup?: object } | undefined
-		changeSettings(kid, { setup: { ...settings?.setup, subjects } })
+		changeSettings(kid, { setup: { ...settings?.setup, ...patch } })
 	}
 
 	const pictureRow = (name: string) =>
@@ -398,9 +417,10 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 				)[0]?.before
 				const before = kept === null || kept === undefined ? null : (JSON.parse(kept) as unknown)
 				if (last.kind === "kid") {
-					const { subjects, timers, ...was } = before as KidBefore
+					const { subjects, timers, catchUp, ...was } = before as KidBefore
 					writeKid(kid, { ...kidOf(kid), ...was })
-					if (subjects !== undefined) writeSubjects(kid, subjects)
+					if (subjects !== undefined) writeSetup(kid, { subjects })
+					if (catchUp !== undefined) writeSetup(kid, { catchUp })
 					if (timers !== undefined) changeSettings(kid, { timers })
 				} else if (last.kind === "picture") {
 					const was = before as PictureBefore | null
@@ -422,10 +442,12 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 		{
 			subjects,
 			timers,
+			catchUp,
 			...change
 		}: typeof KidChange.Type & {
 			readonly subjects?: SubjectLevels
 			readonly timers?: boolean
+			readonly catchUp?: CatchUp
 		},
 		by: string | null = null,
 	) =>
@@ -440,6 +462,7 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 				notes: (change.notes ?? kid.notes).trim(),
 			}
 			const had = subjectsOf(kid.id)
+			const caught = catchUpFor(kid)
 			const before: KidBefore = {
 				...(next.name === kid.name ? {} : { name: kid.name }),
 				...(next.level === kid.level ? {} : { level: kid.level }),
@@ -451,6 +474,9 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 					? {}
 					: { subjects: had }),
 				...(timers === undefined || timers === timersOf(kid.id) ? {} : { timers: !timers }),
+				...(catchUp === undefined || CATCH_UP.every((each) => catchUp[each] === caught[each])
+					? {}
+					: { catchUp: caught }),
 			}
 			const what = [
 				before.name !== undefined && "the name",
@@ -459,11 +485,13 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 				before.interests !== undefined && "what they like",
 				before.notes !== undefined && "the notes",
 				before.subjects !== undefined && "a subject's grade",
+				before.catchUp !== undefined && "how they catch up",
 				before.timers !== undefined && `timers to ${timers ? "on" : "off"}`,
 			].filter((each) => each !== false)
 			if (what.length === 0) return
 			writeKid(kid.id, next)
-			if (before.subjects !== undefined && subjects !== undefined) writeSubjects(kid.id, subjects)
+			if (before.subjects !== undefined && subjects !== undefined) writeSetup(kid.id, { subjects })
+			if (before.catchUp !== undefined && catchUp !== undefined) writeSetup(kid.id, { catchUp })
 			if (before.timers !== undefined) changeSettings(kid.id, { timers })
 			const summary = `Changed ${what.join(", ")}`
 			remember(kid.id, { at: timeNow(), kind: "kid", id: kid.id, summary, by }, before)
@@ -492,6 +520,7 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 		forgetOld,
 		keptUntil,
 		subjectsOf,
+		catchUpFor,
 		timersOf,
 		changeSettings,
 		editStore,

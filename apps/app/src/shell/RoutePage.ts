@@ -49,7 +49,7 @@ import { StandardsPage } from "../islands/standards/StandardsPage"
 import { Attempts, CustomLesson, Log, Played, SelfChecks, Settings } from "../islands/atoms"
 import { isStrand, strandsOf } from "../parent/skillmap"
 import { planOrder } from "../parent/plan"
-import { childLessons, markedLessons, schoolDay } from "../parent/year"
+import { childLessons, markedLessons, schoolDay, taughtLessons } from "../parent/year"
 import { reviewGame } from "../parent/review"
 import { ParentGate, gateSum, passedGate } from "./ParentGate"
 import {
@@ -127,6 +127,7 @@ function review(back: string, reads: Reads, once: Once): Opened {
 	return once("review", () => {
 		const game = reviewGame(reads.attempts, level, dayOf(new Date().toISOString()), {
 			lessons: childLessons(reads.settings),
+			taught: taughtLessons(reads.settings, reads.log),
 		})
 		if (!game) return plain(page(NothingToReviewPage, { back }))
 		return plain(
@@ -354,7 +355,11 @@ export function openRoute(route: AppRoute, reads: Reads, once: Once): Opened {
 			return plain(once(`words ${level}`, () => weeklyPage("words", level)))
 		}
 		case "Mix": {
-			const level = setupOf(settings).subjects?.math ?? settings.current.level
+			const { subjects, catchUp } = setupOf(settings)
+			// catching up, the mix waits for the child's own grade
+			const level = catchUp?.math
+				? settings.current.level
+				: (subjects?.math ?? settings.current.level)
 			return plain(once(`mix ${level}`, () => weeklyPage("mix", level)))
 		}
 		case "Book": {

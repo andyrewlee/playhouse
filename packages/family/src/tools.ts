@@ -449,13 +449,13 @@ const Undo = tool("undo", {
 
 const ListKids = tool("list_kids", {
 	description:
-		"The family's kids: each one's name, level, any subject taken from another grade, whether timers are off, what they like and the parent's notes, and the family's own pictures. Call this first.",
+		"The family's kids: each one's name, level, any subject taken from another grade, how they are catching up, whether timers are off, what they like and the parent's notes, and the family's own pictures. Call this first.",
 	success: text,
 	failure: Problem,
 }).annotate(Tool.Readonly, true)
 
 const UpdateKid = tool("update_kid", {
-	description: `Keep what the parent tells you about a kid, so every later session knows it: what they like, notes on how they learn, the level they are on, or a grade for one subject when they are ahead or behind in it, from Kindergarten up. The subjects are math; english, which is reading, writing, grammar, spelling and the whole books together (reading can't move alone, so say so); and world, science and history. A subject given the kid's own level goes back to it. timers: false keeps clocks off their work. Give only what changed. Interests and notes replace what is there (an empty list or text clears them), so read them in list_kids first and keep the parent's own words. Notes tell you and other agents how to work: they change no lesson by themselves. undo puts back what was there, and the answer says what that was. ${KEEP_OUT}`,
+	description: `Keep what the parent tells you about a kid, so every later session knows it: what they like, notes on how they learn, the level they are on, or a grade for one subject when they are ahead or behind in it, from Kindergarten up. The subjects are math; english, which is reading, writing, grammar, spelling and the whole books together (for reading words alone, use catchUp); and world, science and history. A subject given the kid's own level goes back to it. timers: false keeps clocks off their work. Give only what changed. Interests and notes replace what is there (an empty list or text clears them), so read them in list_kids first and keep the parent's own words. Notes tell you and other agents how to work: they change no lesson by themselves. undo puts back what was there, and the answer says what that was. ${KEEP_OUT}`,
 	parameters: Schema.Struct({
 		kid,
 		level: opt(levelId),
@@ -463,6 +463,16 @@ const UpdateKid = tool("update_kid", {
 		notes: opt(Schema.String.annotate({ description: KEEP_OUT })),
 		subjects: opt(
 			Schema.Struct({ math: opt(levelId), english: opt(levelId), world: opt(levelId) }),
+		),
+		catchUp: opt(
+			Schema.Struct({
+				math: opt(Schema.Boolean),
+				extraMath: opt(Schema.Boolean),
+				reading: opt(Schema.String),
+			}).annotate({
+				description:
+					"For a kid behind their own level, when the parent wants to catch up; keep level at the grade they are catching up to. math: true, with subjects.math at the grade math starts from, takes only the units later math is built on, then all of their own level's; it leaves out most shapes, measuring and charts, so say so. extraMath: true adds a second math lesson on four days a week. reading: a level (or \"none\" to stop) gives one short word lesson a day from there, for a kid who can't read words smoothly, while the rest of their English stays and its texts are read aloud to them. get_plan says how many weeks are left to their own level: pass it on as the pace if every lesson is done, never as a promise, and say that it can take more than a year and is no shame. A unit the kid already knows: give its check first (get_unit) and, if they pass, mark_done with its check keys from get_plan (passOver); its lessons are then passed over.",
+			}),
 		),
 		timers: opt(
 			Schema.Boolean.annotate({
@@ -676,6 +686,13 @@ export interface FamilyDesk {
 			readonly notes?: string | undefined
 			readonly subjects?: Readonly<Partial<Record<SubjectApart, string | undefined>>> | undefined
 			readonly timers?: boolean | undefined
+			readonly catchUp?:
+				| {
+						readonly math?: boolean | undefined
+						readonly extraMath?: boolean | undefined
+						readonly reading?: string | undefined
+				  }
+				| undefined
 		},
 	) => string
 	/** The course's own worksheet pages for a lesson, as its makers wrote them. */

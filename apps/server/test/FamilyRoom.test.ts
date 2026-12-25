@@ -717,6 +717,26 @@ describe("an agent", () => {
 		)
 	})
 
+	test("an agent sets how a child catches up, and undo takes it back", async () => {
+		const { json, tool } = await withAgent()
+		await json("/api/kids", "POST", mia)
+		const kept = async () => JSON.parse((await tool("list_kids")).text).kids[0].catchUp
+		// math needs a lower grade to start from
+		const early = await tool("update_kid", { level: "g6", catchUp: { math: true } })
+		expect(early.failed).toBe(true)
+		await tool("update_kid", { level: "g6", subjects: { math: "g4" }, catchUp: { math: true } })
+		await tool("update_kid", { catchUp: { reading: "Grade 2" } })
+		expect(await kept()).toEqual({ math: true, reading: "g2" })
+		const plan = JSON.parse((await tool("get_plan")).text)
+		expect(plan.year.find((y: { subject: string }) => y.subject === "Math")).toMatchObject({
+			catchingUpTo: "Grade 6",
+			passOver: ["g4-m01:check"],
+		})
+		expect((await tool("update_kid", { catchUp: { reading: "g7" } })).failed).toBe(true)
+		await tool("undo")
+		expect(await kept()).toEqual({ math: true })
+	})
+
 	test("undo puts back a child's notes, level and grades, and pictures, each in its turn", async () => {
 		const { json, ask, tool, wait } = await withAgent()
 		const { id } = (await json("/api/kids", "POST", mia)).kids[0]
