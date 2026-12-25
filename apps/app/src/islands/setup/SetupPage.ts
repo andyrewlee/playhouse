@@ -16,6 +16,7 @@ import {
 	LEVEL_NAMES,
 	LEVEL_IDS,
 	startsFrom,
+	gradesFor,
 	SUBJECT_LEVELS,
 	type CatchUp,
 	type LevelId,
@@ -171,7 +172,9 @@ export function strandLine(
 	const lead = r.best ? `Your child ${r.best.can}. Start with ${lesson}.` : `Start with ${lesson}.`
 	const cmp = compareLevels(r.start.level, level)
 	// A subject can come from a grade of its own. Phonics and language are one subject, at the lower of the two.
-	const apart = SUBJECT_LEVELS.includes(r.start.level) && SUBJECT_LEVELS.includes(level)
+	const apart =
+		(SUBJECT_LEVELS.includes(r.start.level) && SUBJECT_LEVELS.includes(level)) ||
+		(r.strand === "math" && gradesFor(level, "math").includes(r.start.level))
 	if (cmp < 0 && r.strand === "phonics" && catchUp.reading)
 		return `${lead} A word lesson comes from there each day.`
 	const comes = r.strand === "math" ? "math comes" : "reading and writing come"

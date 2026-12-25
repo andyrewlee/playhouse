@@ -10,6 +10,7 @@ import { isDay, momentOf, ticked, type LogEntry } from "./log"
 import type { LevelId } from "./types"
 import {
 	doneKeys,
+	doneLessons,
 	nextSchoolDay,
 	nextSteps,
 	planDay,
@@ -129,6 +130,18 @@ export type SubjectLevels = Partial<Record<SubjectApart, LevelId>>
 /** Subjects have their own lines from Kindergarten on. */
 export const SUBJECT_LEVELS: readonly LevelId[] = LEVEL_IDS.filter((l) => l !== "k1" && l !== "k2")
 
+/**
+ * The grades a subject can come from, for a child of this level. From Kindergarten on any subject can come from
+ * any grade. Before it a level is one plan of letters and numbers, so only math has a grade of its own, and only
+ * a later one, for a child who knows this year's.
+ */
+export const gradesFor = (level: LevelId, subject: SubjectApart): readonly LevelId[] =>
+	SUBJECT_LEVELS.includes(level)
+		? SUBJECT_LEVELS
+		: subject === "math"
+			? LEVEL_IDS.slice(LEVEL_IDS.indexOf(level) + 1)
+			: []
+
 /** Kindergarten's English is two lines, phonics and books; everybody else's is one. */
 const TRACKS_OF: Record<SubjectApart, readonly TrackId[]> = {
 	math: ["math"],
@@ -139,9 +152,9 @@ const TRACKS_OF: Record<SubjectApart, readonly TrackId[]> = {
 /** What was kept of the subjects' grades, with anything that can't be used left out. */
 export function subjectLevelsOf(level: LevelId, kept: unknown): SubjectLevels {
 	const out: SubjectLevels = {}
-	if (typeof kept !== "object" || kept === null || !SUBJECT_LEVELS.includes(level)) return out
+	if (typeof kept !== "object" || kept === null) return out
 	for (const s of SUBJECTS_APART) {
-		const at = SUBJECT_LEVELS.find((l) => l === (kept as Record<string, unknown>)[s])
+		const at = gradesFor(level, s).find((l) => l === (kept as Record<string, unknown>)[s])
 		if (at && at !== level) out[s] = at
 	}
 	return out
@@ -275,8 +288,45 @@ function catchingUp(
 	return out
 }
 
+const isMath = (l: CourseLesson) => strandOf(l) === "math"
+
+/** A later grade's math, beside the letters of a child before Kindergarten who knows their own year's. */
+function mathOf(level: CourseLevel, child: Pick<Child, "strands">): Track {
+	const name = `Math, ${LEVEL_NAMES[level.id]}`
+	const found = tracksIn(level, child).find((t) => t.id === "math")
+	if (found) return { ...found, name }
+	// Pre-K 4 has no line of math alone: its math lessons, without the checks they share with the letters.
+	const ids = new Set(level.units.flatMap((u) => u.lessons.filter(isMath).map((l) => l.id)))
+	const steps = tracksIn(level, child)
+		.flatMap((t) => t.steps)
+		.filter((s) => s.lessonId && ids.has(s.lessonId))
+		.map((s): Step => ({ ...s, track: "math" }))
+	return { id: "math", name, steps, perWeek: Math.max(1, Math.ceil(steps.length / YEAR_WEEKS)) }
+}
+
+/**
+ * The grade math could go on in, for a child before Kindergarten who has no more of this year's to learn: where
+ * the starting check put them, or the next one. Undefined while there is some left, or once it was chosen.
+ */
+export function mathNext(level: CourseLevel, child: Child, today: string): LevelId | undefined {
+	if (SUBJECT_LEVELS.includes(level.id) || child.apart?.math) return undefined
+	const start = levelOfId(child.strands?.math ?? "")
+	if (start && LEVEL_IDS.indexOf(start) > LEVEL_IDS.indexOf(level.id)) return start
+	const tracks = childTracks(level, child)
+	const planned = new Set(tracks.flatMap((t) => t.steps.flatMap((s) => s.lessonId ?? [])))
+	const plan = levelOrder(level).filter((l) => isMath(l) && planned.has(l.id))
+	const known = behindStrands(plan, child.strands)
+	const done = doneLessons(tracks, doneKeys(tracks, ticked(child.log), child.touchedBefore(today)))
+	return plan.length > 0 && plan.every((l) => known.has(l.id) || done.has(l.id))
+		? LEVEL_IDS[LEVEL_IDS.indexOf(level.id) + 1]
+		: undefined
+}
+
 /** Each subject's tracks, from its own grade. */
 function gradeTracks(level: CourseLevel, child: Pick<Child, "strands" | "apart">): Track[] {
+	const math = child.apart?.math
+	if (math && !SUBJECT_LEVELS.includes(level.id))
+		return [...tracksIn(level, child, isMath), mathOf(math, child)]
 	const own = tracksIn(level, child)
 	if (!SUBJECTS_APART.some((s) => child.apart?.[s])) return own
 	return SUBJECTS_APART.flatMap((s) => {
@@ -344,9 +394,13 @@ function knownWordsLast(
 }
 
 /** One level's own tracks. */
-function tracksIn(level: CourseLevel, child: Pick<Child, "strands">): Track[] {
+function tracksIn(
+	level: CourseLevel,
+	child: Pick<Child, "strands">,
+	without: (lesson: CourseLesson) => boolean = () => false,
+): Track[] {
 	const titles = new Map(level.units.map((u) => [u.id, u.title]))
-	const skip = (l: CourseLesson) => isExtraLesson(l, titles.get(l.unitId))
+	const skip = (l: CourseLesson) => without(l) || isExtraLesson(l, titles.get(l.unitId))
 	const plan = levelOrder(level).filter((l) => !skip(l))
 	return tracksOf(level, {
 		skip,

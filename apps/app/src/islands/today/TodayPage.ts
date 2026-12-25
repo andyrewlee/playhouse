@@ -106,6 +106,7 @@ import {
 } from "../atoms"
 import { GrownUpWeek } from "../shared/GrownUpWeek"
 import { KnownUnit } from "../shared/KnownUnit"
+import { NextMath } from "./NextMath"
 import { QuickLooks } from "../shared/QuickLooks"
 import { SlowNotes } from "../shared/SlowNotes"
 import { StepBackList } from "../shared/StepBack"
@@ -494,6 +495,7 @@ export const TodayPageNoDeps = Html.component({
 			),
 			AgainNote(h, day, { attempts, played, log }, name, today),
 			KnownUnit(h, { key: "known", props: { today } }),
+			NextMath(h, { key: "next-math", props: { today } }),
 			// The first evening is for the list itself. This one starts once something is done.
 			untouched ? null : Tonight(h, day, level, name, model.open, firstWeek),
 

@@ -489,7 +489,9 @@ describe("a subject from another grade", () => {
 		expect(subjectLevelsOf("g4", { math: "g5", english: "g4", world: "k1" })).toEqual({
 			math: "g5",
 		})
-		expect(subjectLevelsOf("k2", { math: "g5" })).toEqual({})
+		// before Kindergarten a level is one plan: only math stands apart, and only from a later level
+		expect(subjectLevelsOf("k2", { math: "g1", english: "g1" })).toEqual({ math: "g1" })
+		expect(subjectLevelsOf("k2", { math: "k1", world: "k3" })).toEqual({})
 		expect(subjectLevelsOf("g4", "nonsense")).toEqual({})
 	})
 })

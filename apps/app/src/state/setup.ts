@@ -134,12 +134,17 @@ export function placedSubjects(
 	]
 		.filter((l) => l !== undefined)
 		.sort((a, b) => LEVEL_IDS.indexOf(a) - LEVEL_IDS.indexOf(b))[0]
-	return subjectLevelsOf(level, { math: gradeOf(strands.math), english })
+	// Before Kindergarten only a later grade's math stands apart, Pre-K 4's too.
+	const math = SUBJECT_LEVELS.includes(level) ? gradeOf(strands.math) : levelAt(strands.math)
+	return subjectLevelsOf(level, { math, english })
 }
+
+const levelAt = (lesson: string | undefined): LevelId | undefined =>
+	LEVEL_IDS.find((l) => lesson?.startsWith(`${l}-`))
 
 /** The grade a subject comes from when it starts at a lesson. */
 function gradeOf(lesson: string | undefined): LevelId | undefined {
-	const at = LEVEL_IDS.find((l) => lesson?.startsWith(`${l}-`))
+	const at = levelAt(lesson)
 	return at && !SUBJECT_LEVELS.includes(at) ? SUBJECT_LEVELS[0] : at
 }
 

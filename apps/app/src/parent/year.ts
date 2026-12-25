@@ -20,6 +20,7 @@ import {
 	LEVEL_NAMES,
 	levelOfId,
 	levelsUpTo,
+	mathNext,
 	nextSteps,
 	ticked,
 	wasDone,
@@ -202,6 +203,10 @@ export const touchedBefore = (
 /** Today's list, what to do now, what could come next and what to read tonight. */
 export const schoolDay = (family: Family, today: string): SchoolDay =>
 	schoolDayOf(levelFor(family), childFor(family), today)
+
+/** The grade a child before Kindergarten could go on to in math, once this year's is known (`mathNext`). */
+export const mathToGoOn = (family: Family, today: string): LevelId | undefined =>
+	mathNext(levelFor(family), childFor(family), addDays(today, 1))
 
 /** The lesson each subject starts at, for a family that didn't begin at the beginning. */
 export const startsOf = (family: Family, tracks: readonly Track[]) =>

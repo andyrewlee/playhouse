@@ -15,6 +15,7 @@ import { applyTheme } from "@playhouse/ui/theme"
 import {
 	LEVEL_IDS,
 	LEVEL_NAMES,
+	gradesFor,
 	SUBJECT_LEVELS,
 	SUBJECTS_APART,
 	type LevelId,
@@ -238,7 +239,7 @@ export const SettingsPageNoDeps = Html.component({
 				"Change level or start",
 				"setup",
 			),
-			SUBJECT_LEVELS.includes(settings.current.level) && SubjectCard(h, settings),
+			SubjectCard(h, settings),
 			lowerGrades(settings.current.level).length > 0 &&
 				CatchUpCard(h, { key: "catch-up", props: { today: h.props.today } }),
 			LinkCard(
@@ -426,14 +427,17 @@ function LinkCard(h: H, title: string, text: string, label: string, path: string
 function SubjectCard(h: H, settings: SettingsValue) {
 	const own = settings.current.level
 	const { subjects } = setupOf(settings)
+	const early = !SUBJECT_LEVELS.includes(own)
 	return sx(h.div, undefined, ps.card, ps.form).children(
 		h.div.children(
-			h.b("Each subject's grade"),
+			h.b(early ? "Math from a later grade" : "Each subject's grade"),
 			sx(h.p, undefined, ps.small, ps.muted).children(
-				"Ahead in one subject, or needing more time in another? Take it from its own grade. Today and the year's plan follow, and nothing already done is lost.",
+				early
+					? `For a child who knows ${LEVEL_NAMES[own]}'s math already. The letters stay where they are, Today brings both, and nothing already done is lost.`
+					: "Ahead in one subject, or needing more time in another? Take it from its own grade. Today and the year's plan follow, and nothing already done is lost.",
 			),
 		),
-		SUBJECTS_APART.map((subject) =>
+		SUBJECTS_APART.filter((subject) => gradesFor(own, subject).length > 0).map((subject) =>
 			FormField(h, { id: `set-grade-${subject}`, label: SUBJECT_NAMES[subject] }, (attrs) =>
 				Select(h)
 					.attrs(attrs)
@@ -442,7 +446,7 @@ function SubjectCard(h: H, settings: SettingsValue) {
 						SettingsPageMessage.PickedSubject({ subject, level: value as LevelId }),
 					)
 					.children(
-						SUBJECT_LEVELS.map((id) =>
+						(early ? [own, ...gradesFor(own, subject)] : gradesFor(own, subject)).map((id) =>
 							h.option.key(id).attr("value", id).children(LEVEL_NAMES[id]),
 						),
 					),

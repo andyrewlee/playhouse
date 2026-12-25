@@ -1119,7 +1119,9 @@ export function planDay(input: PlanInput): DayPlan {
 			}))
 		// On a Friday with no lesson, the weekly mix is the practice.
 		const practice =
-			track.id === "math" && weekly.some((h) => habitKind(h.id) === "mix")
+			// before Kindergarten the letters' lesson is enough for a day with no math
+			track.id === "math" &&
+			(tracks.some((t) => t.id === "lessons") || weekly.some((h) => habitKind(h.id) === "mix"))
 				? undefined
 				: practiceDay(
 						track,

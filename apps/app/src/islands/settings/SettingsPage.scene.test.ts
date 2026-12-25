@@ -50,7 +50,7 @@ const scene = Effect.fnUntraced(function* (
 const button = (name: string | RegExp) => HtmlLocator.role("button", { name })
 
 describe("Settings page view (HtmlScene)", () => {
-	test("each subject can come from its own grade, from Kindergarten on", () =>
+	test("each subject can come from its own grade; before Kindergarten only math, from a later one", () =>
 		run(
 			Effect.gen(function* () {
 				const at = (level: "k2" | "g4") => ({
@@ -58,7 +58,11 @@ describe("Settings page view (HtmlScene)", () => {
 					current: { ...DEFAULT_SETTINGS.current, level },
 				})
 				const little = yield* scene({ settings: at("k2") })
-				little.expect(HtmlLocator.label("Math")).toBeAbsent()
+				little
+					.expect(HtmlLocator.label("Math"))
+					.toHaveValue("k2")
+					.expect(HtmlLocator.label("Reading and writing"))
+					.toBeAbsent()
 				const s = yield* scene({ settings: withSubject(at("g4"), "math", "g5") })
 				s.expect(HtmlLocator.label("Math"))
 					.toHaveValue("g5")

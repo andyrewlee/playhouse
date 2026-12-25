@@ -15,10 +15,10 @@ import {
 import { courseLesson } from "../course/data"
 import { DEFAULT_SETTINGS, type Settings } from "../engine/settings"
 import { strandLine } from "../islands/setup/SetupPage"
-import { setupOf, withSetup } from "../state/setup"
+import { setupOf, withSetup, withSubject } from "../state/setup"
 import { nextItem, suggestPlacement, type Given } from "./placement"
 import { compareLevels } from "./strands"
-import { childLessons, levelTracks, schoolDay } from "./year"
+import { childLessons, levelTracks, mathToGoOn, schoolDay } from "./year"
 
 const LEVEL = /^[a-z]\d/
 
@@ -144,15 +144,52 @@ describe("in Grade 1, reading at Grade 3", () => {
 describe("in Pre-K 4, counting like a first grader", () => {
 	const has = { math: "k3", phonics: "k1", language: "k1" } as const
 	const { settings, line } = placed("k2", has, "2026-09-07")
-	test("the check says where that lesson is, as Today has none from another grade", () => {
+	const mathOf = (keys: readonly string[]) =>
+		lessonsOf(keys).filter((k) => courseLesson(k.split(":")[0]!)?.strand === "math")
+
+	test("math comes from Grade 1, most days, beside Pre-K 4's letters, and the check says so", () => {
 		expect(settings.current.level).toBe("k2")
-		expect(line("math")).toContain("open it from All lessons")
-	})
-	test("and Today doesn't teach counting to 20 meanwhile", () => {
+		expect(line("math")).toContain("math comes from there")
 		const { days } = live(settings, "2026-09-07", "2026-12-18")
-		const taught = lessonsOf(days.flatMap((d) => d.keys)).map((k) => courseLesson(k.split(":")[0]!))
-		expect(taught.length).toBeGreaterThan(50)
-		expect(taught.filter((l) => l?.strand === "math")).toEqual([])
+		const math = mathOf(days.flatMap((d) => d.keys))
+		expect(math[0]).toBe("g1-m01-l01:1")
+		expect(math.filter((k) => !k.startsWith("g1-m"))).toEqual([])
+		expect(days.filter((d) => mathOf(d.keys).length > 0).length / days.length).toBeGreaterThan(0.5)
+		expect(days.flatMap((d) => d.keys).filter((k) => /^k2-u\d+-l/.test(k)).length).toBeGreaterThan(
+			40,
+		)
+		// a four-year-old's day stays short, with no drill on a day without a math lesson
+		expect(days.flatMap((d) => d.keys)).not.toContain("practice:math")
+		const usual = live(withSetup(DEFAULT_SETTINGS, { level: "k2" }), "2026-09-07", "2026-12-18")
+		const mean = (list: typeof days) => list.reduce((n, d) => n + d.minutes, 0) / list.length
+		expect(mean(days) - mean(usual.days)).toBeLessThan(20)
+	})
+
+	test("a family placed before math could stand apart is offered it", () => {
+		const old = { ...settings, setup: { ...setupOf(settings), subjects: {} } } as Settings
+		const family = { settings: old, attempts: [], played: {}, log: [] }
+		expect(mathToGoOn(family, "2026-09-07")).toBe("g1")
+		expect(mathToGoOn({ ...family, settings }, "2026-09-07")).toBeUndefined()
+	})
+
+	test("when this year's math is all done the next grade's is offered, and not before", () => {
+		for (const [own, next] of [
+			["k1", "k2"],
+			["k2", "k3"],
+		] as const) {
+			const mine = withSetup(DEFAULT_SETTINGS, { level: own })
+			const all = levelTracks(own, mine)
+				.flatMap((t) => t.steps)
+				.filter((s) => s.lessonId && courseLesson(s.lessonId)?.strand === "math")
+				.map((s) => ({ day: "2026-09-07", key: s.key, minutes: 10 }))
+			const family = { settings: mine, attempts: [], played: {}, log: all.slice(1) }
+			expect(mathToGoOn(family, "2026-09-08")).toBeUndefined()
+			expect(mathToGoOn({ ...family, log: all }, "2026-09-08")).toBe(next)
+			const { days } = live(withSubject(mine, "math", next), "2026-09-08", "2026-09-18")
+			const math = mathOf(days.flatMap((d) => d.keys))
+			expect(math.length).toBeGreaterThan(3)
+			expect(math.filter((k) => !k.startsWith(next))).toEqual([])
+		}
 	})
 })
 

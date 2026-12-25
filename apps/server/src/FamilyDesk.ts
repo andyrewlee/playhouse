@@ -2,9 +2,11 @@ import {
 	applyFamily,
 	applyFamilyToTogether,
 	catchUpOf,
+	gradesFor,
 	SUBJECT_LEVELS,
 	SUBJECTS_APART,
 	subjectLevelsOf,
+	type SubjectApart,
 } from "@playhouse/curriculum"
 import { LEVEL_NAMES, LEVELS } from "@playhouse/family/api"
 import type { Family, Level } from "@playhouse/family/api"
@@ -201,11 +203,13 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 				),
 			)
 			if (change.subjects) {
-				if (!SUBJECT_LEVELS.includes(level))
-					throw new NotSaved("Subjects have grades of their own from Kindergarten up.")
-				for (const asked of Object.values(given))
-					if (!SUBJECT_LEVELS.includes(asked))
-						throw new NotSaved("A subject's grade is Kindergarten or higher.")
+				for (const [subject, asked] of Object.entries(given))
+					if (asked !== level && !gradesFor(level, subject as SubjectApart).includes(asked))
+						throw new NotSaved(
+							SUBJECT_LEVELS.includes(level)
+								? "A subject's grade is Kindergarten or higher."
+								: "Before Kindergarten only math can come from a grade of its own, and only from a later one.",
+						)
 			}
 			const had = subjectLevelsOf(kid.level, store.subjectsOf(kid.id))
 			const caught = store.catchUpFor(kid)

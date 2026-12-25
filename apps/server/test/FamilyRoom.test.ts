@@ -85,6 +85,17 @@ describe("a family", () => {
 		expect((await maths())[0]).toStartWith("g3-m")
 	})
 
+	test("before Kindergarten only math can come from a later level", async () => {
+		const { json, tool } = await withAgent()
+		await json("/api/kids", "POST", mia)
+		const set = async (subjects: object) => (await tool("update_kid", { subjects })).failed
+		expect(await set({ math: "k3" })).toBe(false)
+		expect((await tool("get_plan", { day: "2026-09-07" })).text).toContain("k3-m01-l01")
+		expect(await set({ math: "k1" })).toBe(true)
+		expect(await set({ english: "k3" })).toBe(true)
+		expect(await set({ math: "k2" })).toBe(false)
+	})
+
 	test("can be deleted whole, and its agent is turned away", async () => {
 		const { json, ask, rpc, tool, left } = await withAgent()
 		const { id } = (await json("/api/kids", "POST", mia)).kids[0]
