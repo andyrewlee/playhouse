@@ -141,7 +141,7 @@ const readyFor = (lesson: CourseLesson): readonly Ready[] =>
 
 const isRace = ({ spec }: Ready) => spec.ask.from === "race"
 /**
- * The race for each grade, for its math lessons that have none of their own: something to play with a
+ * The race of each grade, for its math lessons that have none of their own: something to play with a
  * grown-up, with numbers the grade before has taught.
  */
 const RACES = [
@@ -158,7 +158,9 @@ const LAST_RACE = "race-powers"
 function raceBeside(lesson: CourseLesson): readonly Ready[] {
 	const grade = gradeOfLevel(lesson.level) ?? 0
 	if (grade < 1 || lesson.strand !== "math" || skillGames(lesson).some(isRace)) return []
-	const id = RACES[grade - 1] ?? LAST_RACE
+	// this grade's and the one before's, in turn: the same race every week is soon worked out
+	const { week } = weekOf(lesson)
+	const id = RACES[Math.max(0, grade - 1 - (week % 2))] ?? LAST_RACE
 	return SKILL_GAMES.filter((game) => game.id === id)
 }
 
@@ -186,35 +188,98 @@ const wordGames = (lesson: CourseLesson): readonly Ready[] =>
 const turned = <T>(list: readonly T[], by: number): readonly T[] =>
 	list.map((_, i) => list[(i + by) % list.length]!)
 
+/** What a lesson says it is about, and the math games that are made of just that. */
+const MADE_FOR: readonly (readonly [says: RegExp, ids: readonly string[]])[] = [
+	[/\bnumber lines?\b/i, ["line-run", "line-jump", "line-reach", "line-march"]],
+	[
+		/\b(compar\w+|order(ing)?|greater|less than)\b/i,
+		["run-sort", "line-up", "fly-in-order", "carry-sort"],
+	],
+	[/\b(mass|weigh\w*|kilograms?|pounds|balanc\w+)\b/i, ["weigh", "cargo"]],
+]
+function madeFor(lesson: CourseLesson): ReadonlySet<string> {
+	const says = `${lesson.title}. ${lesson.objective}`
+	return new Set([
+		...skillGames(lesson).map(({ id }) => id),
+		...MADE_FOR.flatMap(([about, ids]) => (about.test(says) ? ids : [])),
+	])
+}
+
+/** Math lessons go by fives, and one of each five starts with a race: once a week there is something to ask for by name. */
+const RACE_DAY = 5
+/** A lesson's place among its level's math lessons, and the five it is one of. */
+function weekOf(lesson: CourseLesson): {
+	readonly week: number
+	readonly five: readonly CourseLesson[]
+} {
+	const math = (COURSE.ordered.get(lesson.level) ?? []).filter(({ strand }) => strand === "math")
+	const week = Math.floor(math.findIndex(({ id }) => id === lesson.id) / RACE_DAY)
+	return { week, five: math.slice(week * RACE_DAY, (week + 1) * RACE_DAY) }
+}
+/** It is the one whose own skill has a race; if none has, the last of those with no game made for them. */
+function isRaceDay(lesson: CourseLesson): boolean {
+	if (lesson.strand !== "math") return false
+	const { five } = weekOf(lesson)
+	const fit = (each: CourseLesson) =>
+		skillGames(each).some(isRace) ? 0 : madeFor(each).size === 0 ? 1 : 2
+	const best = Math.min(...five.map(fit))
+	return five.findLast((each) => fit(each) === best)?.id === lesson.id
+}
+
 /**
  * The order a unit's lessons offer the ready games in, by id. Lessons of one unit share their skills, so
- * without this the same game would come first in all of them: each is led by the one that has led the
- * unit least, and has one of the word games, in turn. After it come the skill's own, the words, and the
- * styles from a new place each time. The words lead every fourth lesson, and never one of math, where a
- * game is for doing the math.
+ * without this the same game would come first in all of them. A game made for what the lesson teaches leads
+ * twice before any other math game does, one of those twice before a style, and none two lessons in a row
+ * while there is another. A race leads about once a week and is third on the other days. Each lesson has one
+ * of the word games, in turn; the words lead every fourth lesson, and never one of math, where a game is for
+ * doing the math.
  */
 function turnsOf(unit: CourseUnit): ReadonlyMap<string, readonly string[]> {
 	const led = new Map<string, number>()
 	const all = new Map<string, readonly string[]>()
+	/** The one that led the last lesson of each subject. */
+	const last = new Map<string, string>()
 	unit.lessons
 		.toSorted((a, b) => a.order - b.order)
 		.forEach((lesson, i) => {
+			const math = turned(mathGames(lesson), i).map(({ id }) => id)
+			const made = madeFor(lesson)
 			const ids = [
-				...skillGames(lesson),
-				...turned(mathGames(lesson), i),
-				...turned(wordGames(lesson), i + Math.floor(i / 4)).slice(0, 1),
-				...turned(STYLES, i + 3 * unit.number),
-			].map(({ id }) => id)
+				...skillGames(lesson).map(({ id }) => id),
+				...math.filter((id) => made.has(id)),
+				...math.filter((id) => !made.has(id)),
+				...[
+					...turned(wordGames(lesson), i + Math.floor(i / 4)).slice(0, 1),
+					...turned(STYLES, i + 3 * unit.number),
+				].map(({ id }) => id),
+			]
 			const beside = raceBeside(lesson).map(({ id }) => id)
-			const early = (gradeOfLevel(lesson.level) ?? 0) >= GOES_FOR
+			const races = [
+				...skillGames(lesson)
+					.filter(isRace)
+					.map(({ id }) => id),
+				...beside,
+			]
 			const words = ids.find((id) => WORD_IDS.has(id))
 			const others = ids.filter((id) => !WORD_IDS.has(id))
 			const wordy = words !== undefined && lesson.strand !== "math" && i % 4 === 3
-			const least = Math.min(...others.map((id) => led.get(id) ?? 0))
-			const lead = wordy ? words : others.find((id) => (led.get(id) ?? 0) === least)!
-			led.set(lead, least + 1)
+			/** How soon it is its turn: the lower, the sooner. */
+			const turn = (id: string) =>
+				((led.get(id) ?? 0) + 1) / (made.has(id) ? 2 : math.includes(id) ? 1 : 0.5)
+			const fresh = others.filter((id) => id !== last.get(lesson.strand))
+			const free = fresh.length > 0 ? fresh : others
+			const least = Math.min(...free.map(turn))
+			const lead =
+				isRaceDay(lesson) && races.length > 0
+					? races[0]!
+					: wordy
+						? words
+						: free.find((id) => turn(id) === least)!
+			led.set(lead, (led.get(lead) ?? 0) + 1)
+			last.set(lesson.strand, lead)
 			const rest = ids.filter((id) => id !== lead)
-			all.set(lesson.id, early ? [lead, ...beside, ...rest] : [lead, ...rest, ...beside])
+			const after = beside.filter((id) => id !== lead)
+			all.set(lesson.id, [lead, ...rest.slice(0, 1), ...after, ...rest.slice(1)])
 		})
 	return all
 }

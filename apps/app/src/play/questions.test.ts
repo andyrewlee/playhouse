@@ -556,14 +556,39 @@ describe("what an agent is told", () => {
 		).toContain('needs "of"')
 	})
 
-	test("no game leads a unit twice while another could, and each lesson has one word game", () => {
+	test("no game leads a unit two lessons in a row, or more than three times", () => {
+		const twice: string[] = []
 		for (const unit of COURSE.units.values()) {
 			const led = unit.lessons
 				.map((lesson) => COURSE.lessons.get(lesson.id)!)
 				.flatMap((lesson) => movingGames(lesson).slice(0, 1))
-				.map((game) => game.id)
-			expect([unit.id, new Set(led).size]).toEqual([unit.id, led.length])
+				// a race has its own day
+				.map(({ id, spec: { ask } }) => (ask.from === "race" ? "" : id))
+			led.forEach((id, i) => {
+				if (id !== "" && id === led[i - 1]) twice.push(`${unit.id} ${id} two in a row`)
+				if (id !== "" && led.filter((each) => each === id).length > 3)
+					twice.push(`${unit.id} ${id} more than three times`)
+			})
 		}
+		expect([...new Set(twice)]).toEqual([])
+	}, 60_000)
+
+	test("a game made for what a lesson teaches comes first, and a race once in five math lessons", () => {
+		const first = (id: string) => movingGames(COURSE.lessons.get(id)!)[0]!
+		const math = [...COURSE.lessons.values()].filter(({ strand }) => strand === "math")
+		for (const level of ["g1", "g4", "g7"] as const) {
+			const led = COURSE.ordered
+				.get(level)!
+				.filter(({ strand }) => strand === "math")
+				.map(({ id }) => first(id).spec.ask.from === "race")
+			for (let i = 0; i + 5 <= led.length; i += 5)
+				expect([level, i, led.slice(i, i + 5).includes(true)]).toEqual([level, i, true])
+		}
+		const angles = math.find(({ title }) => title === "Measuring angles with a protractor")!
+		expect(first(angles.id).id).toBe("open-angle")
+	}, 60_000)
+
+	test("each lesson has one word game at most", () => {
 		const lesson = COURSE.lessons.get("g4-l01-l05")!
 		const ids = movingGames(lesson).map((game) => game.id)
 		expect(new Set(ids).size).toBe(ids.length)
