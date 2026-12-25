@@ -84,7 +84,7 @@
         "say": "Who has the power to declare war?",
         "options": [{ "text": "The president" }, { "text": "The Supreme Court" }, { "text": "Congress" }],
         "answer": 2,
-        "hints": ["It isn't the one who commands the army.", "The power was given to the branch with the most people in it."]
+        "hints": ["It isn't the one who commands the army.", "It takes a vote by many people, not an order from one."]
       },
       {
         "type": "choose",
