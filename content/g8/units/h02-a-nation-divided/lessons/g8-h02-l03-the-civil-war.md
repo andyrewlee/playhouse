@@ -143,7 +143,7 @@ In his second inaugural address, Lincoln looked back at how it had started. One 
 
 **Say:** "Avoided how, by whom, and at what price? Be exact."
 
-**Your child:** May write "Yes, if there was no slavery." Push: "Who could have ended it, and when? What stood in the way?"
+**Your child:** May write "Yes, if there was no slavery." Push: "Who could have ended it, and when? What stood in the way?" To judge it, take a pencil: underline the claim, circle each fact, and put a star where they say what a fact shows. No star means one more sentence to write.
 
 ## Day 3: Show what you know
 

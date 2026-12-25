@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Choose two quiet sittings of about 20 minutes (items 1 to 6, then items 7 to 12), within a week of finishing lesson 4. Several items deal with slavery and killing, so don't squeeze them in before something cheerful.
+Choose two quiet sittings of about 25 minutes (items 1 to 6, then items 7 to 12), within a week of finishing lesson 4. Several items deal with slavery and killing, so don't squeeze them in before something cheerful.
 
 - Clear away the cards, charts and passages. Keep blank paper within reach.
 - Read each item once, naturally. For the long ones, let your child see the words as well.

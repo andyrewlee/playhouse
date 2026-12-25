@@ -146,7 +146,7 @@ Smalls himself kept his house. He was still living in it when he died, in 1915.
 
 **Say:** "Your reader has only heard that Reconstruction failed. Take them one step at a time."
 
-**Your child:** May list facts one after another. At each one ask, "And that shows...?"
+**Your child:** May list facts one after another. At each one ask, "And that shows...?" Underline, circle and star it, as in lesson 3.
 
 ## Day 3: Show what you know
 

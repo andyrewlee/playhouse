@@ -8,7 +8,7 @@ They begin with one state. In ten years Mississippi's Native nations were forced
 
 This is the hardest unit of the year to live with, and one of the most useful. It speaks plainly about slavery, removal and killing, without graphic detail. No activity asks anybody to act as someone from the past. Read each passage before your child does, and leave time to talk afterward.
 
-It takes about four weeks at one lesson a week, with three days of about 45 minutes each.
+It takes about four weeks at one lesson a week, with three days of about 45 minutes each. If your quiet time is half an hour, stop at the end of any step and go on from there tomorrow.
 
 ## Lessons at a glance
 
