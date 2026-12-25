@@ -6,7 +6,7 @@ Your child will find unit rates when one or both quantities are fractions, such 
 
 ## Why it matters
 
-In Grade 6 your child found unit rates with whole numbers ($75 for 15 hamburgers is $5 per hamburger) and learned to divide fractions with the reciprocal. Real rates are rarely that tidy: a recipe calls for 3/4 cup of flour for every 1/2 cup of milk, a runner covers 3/4 mile in 1/8 hour, a painter covers 1 1/2 square meters in 3/4 hour. This lesson puts the two Grade 6 skills together, and the unit rate it finds is the number the rest of this unit is built on: the constant of proportionality, the k in y = kx, and the height of a proportional graph at x = 1.
+In Grade 6 your child found unit rates with whole numbers ($75 for 15 hamburgers is $5 per hamburger) and learned to divide fractions with the reciprocal. Real rates are rarely that tidy: a recipe calls for 3/4 cup of flour for every 1/2 cup of milk, a runner covers 3/4 mile in 1/8 hour, a painter covers 1 1/2 square meters in 3/4 hour. Once each one is written "per 1", any two can be compared: which jogger is faster, which can of paint covers more, how much blue goes with a whole cup of white. The same number, later called k, is what the rest of this unit is built on.
 
 ## Prep
 
@@ -33,7 +33,7 @@ About 10 minutes.
 
 **Say:** "Our pancake recipe says 3/4 cup of flour for every 1/2 cup of milk. We have exactly 1 cup of milk. How much flour do we need? Guess and write it down."
 
-**Your child:** The most common guess is "1 1/4 cups", because the milk went up by 1/2, so they add 1/2 to the flour too. Don't correct it. Say "Let's find out with the cups" and write the guess on the paper.
+**Your child:** The most common guess is "1 1/4 cups", because the milk went up by 1/2, so they add 1/2 to the flour too. Don't correct it. Say "Let's find out with the cups" and write the guess on the paper. If they say 1 1/2 and can tell you why, skip the rice and go to Step 3.
 
 ### Step 2. Pour: scoop the recipe in rice (8 min)
 

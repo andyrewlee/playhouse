@@ -108,7 +108,7 @@ In the lessons app (about 9 minutes), your child ranks guesses from the smallest
 
 - Ask "Account A has $1,000 at 5% simple interest a year. Account B has $1,250 at 4%. Which earns more interest each year? Which has the bigger balance after 10 years?" (They earn the same, $50 a year, because 0.05 × 1,000 = 0.04 × 1,250 = 50. So B stays $250 ahead: $1,750 against $1,500 after 10 years.)
 - Ask "Banks often pay compound interest, where each year's interest is taken of the new balance. What would $500 at 4% be after 3 years that way?" (500 × 1.04 × 1.04 × 1.04 is about $562.43, a little more than $560.)
-- Ask "Two students measured the same 20-meter hallway. One got 19.5 meters, the other 20.4 meters. Whose percent error is smaller?" (19.5: 0.5 ÷ 20 = 2.5%, against 0.4 ÷ 20 = 2% for 20.4. So 20.4 is closer.)
+- Ask "Two students measured the same 20-meter hallway. One got 19.5 meters, the other 20.4 meters. Whose percent error is smaller?" (The second student's: 0.4 ÷ 20 = 2%, against 0.5 ÷ 20 = 2.5%.)
 
 ## Computer science twist
 

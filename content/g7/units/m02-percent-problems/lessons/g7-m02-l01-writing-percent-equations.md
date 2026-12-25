@@ -6,7 +6,7 @@ Your child will write one equation for every percent problem, part = percent × 
 
 ## Why it matters
 
-In grade 6 your child found percents with double number lines, tape diagrams (bars cut into equal parts) and benchmarks (easy percents to start from) such as 10% and 25%. Those tools still work, but they get slow when the numbers are awkward. One equation handles every case, and it shows something new: the part is proportional to the whole, and the percent (as a decimal) is the constant of proportionality from the unit before this one. Every lesson in this unit, from tax and tips to interest and percent error, is this same equation with a story around it.
+In grade 6 your child found percents with double number lines, tape diagrams (bars cut into equal parts) and benchmarks (easy percents to start from) such as 10% and 25%. Those tools still work, but they get slow when the numbers are awkward. One equation handles every case: a sale sign, a tip, a loan, a battery at 35%, the odds of a rare card in a game. Your child won't need a different trick for each. It also ties back to the last unit: the percent, as a decimal, is the constant of proportionality.
 
 ## Prep
 
@@ -39,7 +39,7 @@ About 10 minutes.
 
 ### Step 2. Deal: 80 beans into ten cups (8 min)
 
-**Do:** Your child deals the 80 beans evenly into ten muffin cups.
+**Do:** Your child deals the 80 beans evenly into ten muffin cups. (If they'd rather not, draw the bar of ten boxes from Step 3 now, write 80 over the end, and ask the same questions.)
 
 **Say:** "Each cup is what percent of the whole bowl? How many beans are in one cup?"
 

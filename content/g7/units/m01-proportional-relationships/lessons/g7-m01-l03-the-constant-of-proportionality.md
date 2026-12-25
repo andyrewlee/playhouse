@@ -46,7 +46,7 @@ About 10 minutes.
 
 **Say:** "That's your step constant: about 0.6 meter per step. In a proportional relationship, y ÷ x is the same in every row, and that number is called the constant of proportionality, k."
 
-**Your child:** Some children divide the other way and get 1.67. Ask "Could one of your steps be 1.67 meters? That's taller than you." Then they flip it.
+**Your child:** Some children divide the other way and get 1.67. Ask "Could one of your steps be 1.67 meters? That's about as long as a grown-up is tall." Then they flip it.
 
 ### Step 3. Graph: find k at x = 1 (7 min)
 

@@ -155,4 +155,4 @@ Your child picks three sale items from the flyer. For each, they check the sale 
 
 ## Connect to life
 
-Sale signs are written to sound like big savings. At the mall, on a grocery shelf tag or on a shopping site, ask your child to find the sale price, work back to the original from a sale price, or check whether "an extra 15% off" adds up to what it sounds like. Markups are worth a chat too: the café that pays a dollar for a muffin has rent and workers to pay, so it sells the muffin for much more.
+Sale signs are written to sound like big savings. At the mall, on a grocery shelf tag or on a shopping site, ask your child to find the sale price, work back to the original from a sale price, or check whether "an extra 15% off" adds up to what it sounds like. Video games stack percents too: if one item makes you 20% stronger and another adds 20% more, is that 40%? (Only if the game adds them. If the second works on the new number, it's 1.2 × 1.2 = 1.44, or 44%.)

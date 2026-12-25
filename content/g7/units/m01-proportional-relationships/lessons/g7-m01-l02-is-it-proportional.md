@@ -34,7 +34,7 @@ About 10 minutes.
 
 **Say:** "Ten coins on the book make 35 millimeters." (Use your real number.) "How tall will twenty coins on the book be? Write your guess."
 
-**Your child:** Almost always "70, because it's double." Write it down and say "Let's build it and see."
+**Your child:** Almost always "70, because it's double." Write it down and say "Let's build it and see." A child who says "about 50, because the book doesn't double" has seen the point. Let them measure to prove it, and hand them Step 3 to do without you.
 
 ### Step 2. Stack: measure two towers (10 min)
 

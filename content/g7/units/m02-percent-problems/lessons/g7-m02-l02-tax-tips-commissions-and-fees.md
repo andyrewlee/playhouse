@@ -164,4 +164,4 @@ Write three job offers on cards: "$400 a week", "$250 a week plus 5% commission"
 
 ## Connect to life
 
-The next time you eat out, hand your child the bill and let them figure the tip before you sign. At the grocery store, ask them to check the tax line on the receipt, and when a delivery app adds a service fee, ask what percent of the order it is. If a relative or neighbor earns a commission, your child can ask them how it works.
+The next time you eat out, hand your child the bill and let them figure the tip before you sign. At the grocery store, ask them to check the tax line on the receipt, and when a delivery app adds a service fee, ask what percent of the order it is. Shops that sell other people's work keep a percent too: if a gallery or a website keeps 15% of a $40 print, what does the artist get? ($34.)
