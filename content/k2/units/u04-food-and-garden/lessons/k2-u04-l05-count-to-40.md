@@ -90,7 +90,7 @@ Day 3: choose **Number Race: Garden Path** or **Seed Packet Store** from the uni
 
 ## If it's easy (extend)
 
-- **Count to 50** on the number path.
+- **Count further.** On to 50 on the number path. A child who already counts to 100 starts in odd places instead: "Start at 58 and stop at 72."
 - **Start from a middle number:** "Start at 17 and count up to 25."
 - **Estimate first:** "Does this pile look more like 5 or more like 15? Let's count and see."
 

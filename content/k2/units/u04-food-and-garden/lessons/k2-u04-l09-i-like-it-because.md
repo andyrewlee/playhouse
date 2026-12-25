@@ -31,7 +31,7 @@ Kindergarten writers use "a combination of drawing, dictating, and writing" to n
 
 ### Warm-up: quick review (2 min)
 **Say:** "Sit down, close your eyes and hold out your hand. Mystery snack!" Put the hidden piece in their hand and let them take a bite. "What is it? How can you tell without looking?"
-**Listen for:** a guess and a clue: "Apple! It's crunchy." That clue is a reason, and it's exactly what today is about. If your child just says "Yummy," ask "Is it crunchy or soft? Sweet or salty?"
+**Listen for:** a guess and a clue: "Apple! It's crunchy." That clue is a reason, and it's exactly what today is about. If your child just says "Yummy," ask "Is it crunchy or soft? Sweet or salty?" A child who doesn't want a surprise in their mouth can feel it and smell it instead. All lesson long, a sniff or a lick counts as a taste.
 **Do:** Quick review once the snack is chewed and swallowed. **Say:** "Remember Pip's story? What happened at the beginning? At the end?" (k2-u04-l04) Then show the drawing paper: "Where will you write your name on your picture?" (k2-u01-l04)
 
 ### I do: show (3 min)

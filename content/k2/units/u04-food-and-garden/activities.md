@@ -149,13 +149,13 @@ A few reminders for every game:
 
 **Skill:** counting out a set, matching numerals 6 to 10 to amounts (k2-u04-l05, k2-u04-l06)
 **Time:** 10 minutes
-**You need:** 10 envelopes or small bags (the "seed packets"), `numeral-cards` 6 to 10 or sticky notes, about 80 dried beans (the "seeds"), 10 pennies or buttons for "money," a basket
+**You need:** 6 envelopes or small bags (the "seed packets"), `numeral-cards` 6 to 10 or sticky notes, about 60 dried beans (the "seeds"), 6 pennies or buttons for "money," a basket
 **How to play:**
-1. Each of you gets 5 packets. Write 6, 7, 8, 9 and 10 on each set.
+1. Each of you gets 3 packets. Write 6, 8 and 10 on yours and 7, 9 and 10 on your child's.
 2. **Say:** "We each run a garden store. First we fill our seed packets. Each packet says how many seeds go inside." Each of you reads your packet numbers and counts that many beans in. Secretly put one wrong count in one of yours.
-3. Take turns being the customer. **Say:** "I'd like your 8 packet, please." The shopkeeper finds the packet with 8 on it.
-4. **Say:** "Let's check before I buy it." Pour the seeds out and count together, moving each seed. If it matches, the customer pays one penny and keeps the packet. If not, **Say:** "Hmm, this has 7. The packet says 8. How many more do we need?" The shopkeeper fixes it and gets no penny that time.
-5. Whoever has more pennies when all the packets are sold wins and gets to pick a real fruit for snack. The choice: as the customer, ask for the packet you think the shopkeeper got wrong.
+3. Take turns being the customer. **Say:** "I'd like your 9 packet, please." The shopkeeper finds the packet with 9 on it.
+4. **Say:** "Let's check before I buy it." Pour the seeds out and count together, moving each seed. If it matches, the customer pays one penny and keeps the packet. If not, **Say:** "Hmm, this has 8. The packet says 9. How many more do we need?" The shopkeeper fixes it, and then gets the penny.
+5. When all the packets are sold, count the pennies together. Six pennies buy a real fruit to share for snack. The choice: as the customer, ask for the packet you think the shopkeeper got wrong.
 
 **Make it easier:** Use packets 6 and 7 only, and put the matching dot card on each packet as a picture of the amount.
 **Make it harder:** Customers ask for loose seeds: "I need 13 seeds, please." The shopkeeper counts out 13 from a pile.
