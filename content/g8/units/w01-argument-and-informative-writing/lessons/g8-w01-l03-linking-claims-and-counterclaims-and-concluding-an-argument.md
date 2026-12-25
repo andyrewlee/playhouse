@@ -153,7 +153,7 @@ Number the stripped sentences like lines of code: 1. "Some council members argue
 4. "Name two things a conclusion should do and one it should never do." **Answer:** Any two of: restate the claim, pull the reasons together, say why it matters, ask for action. Never add new evidence.
 5. "Read me your counterclaim paragraph and your conclusion, naming each link's job." **Answer:** Links mark the counterclaim and rebuttal; the conclusion has nothing new.
 
-**Mastery:** 4 of 5 correct, including item 5 with the counterclaim and rebuttal clearly linked and nothing new in the conclusion.
+**Mastery:** 4 of 5 correct, including item 5 with the counterclaim and rebuttal clearly linked and nothing new in the conclusion. If not yet, put a star between two sentences and ask, "Is the next one proof, the other side, or your answer?" Then choose the link. Play Link chain this week and try item 5 again.
 
 ## Hands-on activities
 

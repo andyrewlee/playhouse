@@ -164,7 +164,7 @@ Your child writes pseudocode with a loop inside a loop: "For each row: for each 
 4. "Explain how you make a peanut butter sandwich in three sentences with three different kinds of transition." **Answer:** Such as "First, spread peanut butter on one slice. Once it covers the bread, add jam, which keeps the sandwich from tasting dry. Unlike toast, it needs no heat."
 5. "Read me your conclusion. Show me where each idea first appeared in your piece." **Answer:** Every section is touched, it says why the topic matters and nothing is new.
 
-**Mastery:** 4 of 5 correct, including item 5 with every section touched and nothing new.
+**Mastery:** 4 of 5 correct, including item 5 with every section touched and nothing new. If not yet, circle every "then" and ask, "Is this really about order, or is it a cause or a contrast?" Play Transition relay this week, touch each heading for the ending, and try item 5 again.
 
 ## Hands-on activities
 

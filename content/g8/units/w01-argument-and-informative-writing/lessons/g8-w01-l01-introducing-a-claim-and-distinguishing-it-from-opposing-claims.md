@@ -157,7 +157,7 @@ Your child draws a flowchart from "Read an objection" through diamonds such as "
 4. "Why does Daniel answer the money objection after all three reasons?" **Answer:** By then the reader knows the benefits, so the cost can be weighed against them.
 5. "Read me your introduction. Point to your claim, the rivals and the sentence that separates them." **Answer:** A precise claim, at least one rival named fairly, and the exact difference stated.
 
-**Mastery:** 4 of 5 correct, including item 5 with at least one other claim named and distinguished.
+**Mastery:** 4 of 5 correct, including item 5 with at least one other claim named and distinguished. If not yet, ask, "Who would say no? Who wants a third thing?" Then finish this: "Unlike ____, my plan ____." Play Claim line this week and try items 1 and 5 again.
 
 ## Hands-on activities
 

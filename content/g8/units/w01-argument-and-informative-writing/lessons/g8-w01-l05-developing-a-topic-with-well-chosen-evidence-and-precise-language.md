@@ -164,7 +164,7 @@ Your child makes three columns, Variable name, Data type and Value, and creates 
 4. "A recipe says 'cook until done.' Rewrite it with precise words for someone who has never baked bread." **Answer:** Such as "Bake for 30 to 35 minutes, until the crust is golden brown and the loaf sounds hollow when tapped."
 5. "Read me the section you developed. Point to four kinds of information and two expert words with their explanations." **Answer:** Four kinds, well-chosen, and each expert word explained where it first appears.
 
-**Mastery:** 4 of 5 correct, including item 5 with four kinds of information and two explained expert words.
+**Mastery:** 4 of 5 correct, including item 5 with four kinds of information and two explained expert words. If not yet, circle each vague word and ask, "Which one? How big? Would a fifth grader know this word?" Look up what's missing. Play Upgrade the evidence and try item 5 again.
 
 ## Hands-on activities
 

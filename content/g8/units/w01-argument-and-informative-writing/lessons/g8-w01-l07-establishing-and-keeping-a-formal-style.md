@@ -173,7 +173,7 @@ Your child writes the protocol as a numbered list of required parts, like a netw
 4. "A neighbor's flyer says: 'Our block party is gonna be epic, you won't want to miss it!!' Rewrite it for the neighborhood newsletter." **Answer:** Such as "The Elm Street block party will be held on Saturday, June 8, from 2 to 6 p.m., and all neighbors are welcome."
 5. "Read me the last paragraph of each of your pieces. Is it as formal as the first?" **Answer:** Both endings are free of slips and respectful, and the informative one is objective.
 
-**Mastery:** 4 of 5 correct, including item 5 with both endings fully formal.
+**Mastery:** 4 of 5 correct, including item 5 with both endings fully formal. If not yet, read the last paragraph aloud first, since that is where slang creeps back in, and ask, "Would the other side describe themselves this way?" Play Drift detector and try item 5 again.
 
 ## Hands-on activities
 

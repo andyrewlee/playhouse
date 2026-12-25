@@ -181,7 +181,7 @@ You play a chatbot in a flat robot voice and give three answers about composting
 4. "Why does Keisha explain how landfills make methane instead of just giving the EPA number?" **Answer:** The explanation shows how the evidence proves the reason, and that Keisha understands the topic.
 5. "Read me your body paragraph. Point to the evidence, its source and your explanation." **Answer:** Relevant evidence, a named source that passes the tests, two sentences linking it to the reason.
 
-**Mastery:** 4 of 5 correct, including item 5 with a named credible source and an explanation of the link.
+**Mastery:** 4 of 5 correct, including item 5 with a named credible source and an explanation of the link. If not yet, write three links on paper strips, "Evidence, This shows that, This matters because," and say each one aloud before writing. Play Source court and try item 5 again.
 
 ## Hands-on activities
 

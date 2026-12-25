@@ -175,7 +175,7 @@ Your child writes a big topic, such as "How the Internet Works," on a sticky not
 4. "Where would this fact go in Jonah's report: 'Fertilizer washed into the sea can feed seaweed that smothers coral'?" **Answer:** Part 3, Reefs in Danger, under Pollution and Overfishing.
 5. "Read me your introduction and show me your tree. Does the preview match the parts in order?" **Answer:** A hook, the topic and a preview of the broad categories in the same order as the tree.
 
-**Mastery:** 4 of 5 correct, including item 5 with a preview that matches the parts in order.
+**Mastery:** 4 of 5 correct, including item 5 with a preview that matches the parts in order. If not yet, draw a tree with one box on top, three below it and two under each, fill it in, and read the three boxes aloud: that is the preview. Play Category tree and try item 5 again.
 
 ## Hands-on activities
 
