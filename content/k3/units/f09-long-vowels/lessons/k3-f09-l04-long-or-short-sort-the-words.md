@@ -49,7 +49,7 @@ Five minutes. Label two bowls: "short" with a drawn fist and "long" with a stick
 
 ### Step 3. Blend: stretch it, then snap it (1 min)
 
-**Do:** Show cape, kite, hope and cube. Your child stretches their arms wide as they say each sound slowly, then claps once and says the word fast.
+**Do:** Show cape, kite, hope and tube. Your child stretches their arms wide as they say each sound slowly, then claps once and says the word fast.
 
 > **Say:** “Peek for the e. Stretch the sounds. Clap, and say it fast!”
 
