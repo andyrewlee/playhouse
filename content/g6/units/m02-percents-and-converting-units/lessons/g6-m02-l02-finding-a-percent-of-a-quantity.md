@@ -148,7 +148,7 @@ Your child traces SalePrice(60, 35), which returns 39, then writes their own Tip
 4. "Siddharth makes 125% of a recipe that gives 24 muffins. How many muffins?" **Answer:** 30
 5. Bonus: "What is 0.5% of 600?" **Answer:** 3
 
-**Mastery:** 3 of 4 correct, with the 10% step or a model shown.
+**Mastery:** 3 of 4 correct, with the 10% step or a model shown. If not yet, write 10% under the number first, every time: "Split it into 10 equal parts. How big is one?" Build 35% from three of those and a half. Play Percent Bingo this week, then ask again.
 
 ## Hands-on activities
 

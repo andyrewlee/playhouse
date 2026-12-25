@@ -143,7 +143,7 @@ Your child first works out the expected answers by hand: (12, 30) should give 40
 4. "A team won 16 games, which is 80% of the games it played. How many games did it play?" **Answer:** 20
 5. Bonus: "40 is 160% of what number?" **Answer:** 25
 
-**Mastery:** 3 of 4 correct, each with a check by working forward.
+**Mastery:** 3 of 4 correct, each with a check by working forward. If not yet, ask, "Is 12 the whole string or a piece of it?" Draw the tape in equal boxes, write the part across the shaded ones and find one box first. Then play Mystery Jar and try again in two days.
 
 ## Hands-on activities
 

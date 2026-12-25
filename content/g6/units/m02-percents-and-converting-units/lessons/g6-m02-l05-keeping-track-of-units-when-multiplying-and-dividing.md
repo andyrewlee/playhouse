@@ -149,7 +149,7 @@ Ask what c should be (the water in the tub) and run it: 4 × 90 = 360 liters, mo
 4. "A room is 15 feet by 12 feet. What is its area in square yards?" **Answer:** 20 square yards (5 yards × 4 yards, or 180 ÷ 9)
 5. Bonus: "Change 30 miles per hour to feet per second." **Answer:** 44 feet per second
 
-**Mastery:** 3 of 4 correct, with the right unit on every answer.
+**Mastery:** 3 of 4 correct, with the right unit on every answer. If not yet, have your child write every unit and circle the two time units: do they match? If item 4 gave 60, count the 1-foot squares in the taped square yard again. Then play Cancel Out and ask again.
 
 ## Hands-on activities
 

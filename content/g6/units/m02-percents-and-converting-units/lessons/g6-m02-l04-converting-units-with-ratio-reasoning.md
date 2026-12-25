@@ -139,7 +139,7 @@ Your child draws a flowchart: an oval "Start: amount, old unit, new unit"; a box
 4. "1 inch is 2.54 centimeters. How many centimeters is 1 foot?" **Answer:** 30.48 centimeters
 5. Bonus: "How many inches are in a mile?" **Answer:** 63,360 inches
 
-**Mastery:** 3 of 4 correct, with units written on every number.
+**Mastery:** 3 of 4 correct, with units written on every number. If not yet, ask before any calculating, "Is the new unit bigger or smaller? So will there be more of them or fewer?" Play Length Showdown this week and check again.
 
 ## Hands-on activities
 

@@ -151,7 +151,7 @@ Draw a battery bar split into 20 equal segments (each is 5%) and a second one sp
 4. "Which is greater, 0.4 or 4%? How do you know?" **Answer:** 0.4, because 0.4 is 40%
 5. Bonus: "Write 2 1/4 as a percent." **Answer:** 225%
 
-**Mastery:** 3 of 4 correct, with a reason, a grid or a ratio table for each.
+**Mastery:** 3 of 4 correct, with a reason, a grid or a ratio table for each. If not yet, put the 100 pennies back on the grid and ask, "How many out of the 100?" For item 4, slide off 4 rows of 10, then 4 single pennies. Play Exactly 100 a few times this week and ask again.
 
 ## Hands-on activities
 
