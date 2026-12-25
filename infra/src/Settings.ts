@@ -2,8 +2,8 @@ import * as Schema from "effect/Schema"
 import { DETACH_ALL, DOMAIN_ENV, Hostname } from "./CustomDomain.ts"
 import { MAIL_ENV, MailAddress, NO_MAIL } from "./Mail.ts"
 
-const isHostname = Schema.is(Hostname)
-const isMailAddress = Schema.is(MailAddress)
+const isHostname: (value: string) => boolean = Schema.is(Hostname)
+const isMailAddress: (value: string) => boolean = Schema.is(MailAddress)
 
 /**
  * What is wrong with a deployment's settings, each in a sentence that says what to write instead.
