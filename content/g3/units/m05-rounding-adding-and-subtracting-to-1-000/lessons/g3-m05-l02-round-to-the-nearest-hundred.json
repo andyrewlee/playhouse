@@ -52,7 +52,7 @@
       "id": "g3-m05-l02-c3",
       "prompt": "Say: 'Lee rounds 448 to the nearest hundred like this: 448 is about 450, and 450 is about 500. Is Lee right?'",
       "lookFor": "No, it is 400. 448 is less than 450, the halfway point, so it is closer to 400. Rounding twice moved it up by mistake.",
-      "ifNotYet": "Place 448 on a line from 400 to 500 marked every 10. Count tens to each end: about 5 tens to 400 and 6 tens to 500. Practice with 349, 649 and 849.",
+      "ifNotYet": "Place 448 on a line from 400 to 500 marked every 10. Measure to each end: 48 back to 400 and 52 on to 500, so 400 is closer. Practice with 349, 649 and 849.",
       "standards": ["3.NBT.A.1"],
       "milestone": "All checks right on one day, with a reason for each."
     }
