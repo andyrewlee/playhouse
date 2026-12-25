@@ -22,6 +22,7 @@ Most traits that matter to us, such as height, have hundreds of genes behind the
 
 **Start 7 days before Day 1.** It takes 15 minutes, then a few seconds a day.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-s04-l03-cards-to-cut.pdf), or write them by hand.
 - Four clear cups with damp cotton or paper towel. Put 12 radish seeds in two of them and 12 lentils in the other two. (Any two kinds of quick seed will do.)
 - Put one cup of each kind on a bright windowsill. Put one of each in a dark closet in the same room, with a box over them, so that the warmth is about the same.
 - Add the same amount of water to every cup each day, just enough to keep the cotton damp. If your child is away that week, do it yourself and don't tell them what you see. If fewer than five seeds have come up in any cup after a week, wait two or three more days. Look at the dark ones quickly, in dim light. Nobody eats the seeds or the sprouts, and everybody washes hands after touching them. If a cup grows fuzz, throw it out and start that kind again, in the light and in the dark, with less water.

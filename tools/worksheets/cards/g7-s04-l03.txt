@@ -1,0 +1,18 @@
+# Seeds | tag=seed
+Tall 60
+Tall 50
+Middle 40
+Dwarf 20
+Dwarf 15
+# Soils | tag=soil
+rich ×2
+good ×1.5
+plain ×1
+poor ×0.5
+very poor ×0.5
+# Skies | tag=sky
+sun +20
+sun +10
+cloud 0
+storm −10
+hail −20
