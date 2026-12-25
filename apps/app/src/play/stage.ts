@@ -30,6 +30,8 @@ export const Snap = Schema.Struct({
 	/** Asked before in this game, and missed. */
 	again: Schema.Boolean,
 	say: Schema.String,
+	/** What the voice says for it. */
+	aloud: Schema.String,
 	show: Schema.NullOr(Drawn),
 	aim: Schema.String,
 	got: Schema.Finite,
@@ -76,6 +78,7 @@ export const snapOf = (play: Play): Snap => {
 		stars: play.stars,
 		again: play.again,
 		say: play.question?.say ?? "",
+		aloud: play.aloud,
 		show: play.show ?? null,
 		aim: play.question?.aim ?? "pick",
 		got,

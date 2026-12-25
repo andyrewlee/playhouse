@@ -15,6 +15,7 @@ import type { GameSpec } from "../engine/gradegames"
 import { makeRng, nearNumbers, randInt, shuffle, type Rng } from "../engine/rng"
 import { generateRounds } from "../engine/rounds"
 import type { Pace, Visual } from "../engine/types"
+import { namesToSay, spokenLine } from "../islands/player/rules"
 import { visualLabel } from "../islands/shared/Pic"
 
 /** One thing to get: what is drawn, and what it is called. */
@@ -27,6 +28,10 @@ export type Question =
 	| {
 			readonly aim: "pick"
 			readonly say: string
+			/** What the voice says, when that is more than what is written: an equation in words. */
+			readonly aloud?: string | undefined
+			/** Answered by ear, from pictures: the voice says each one's name. */
+			readonly byEar?: boolean | undefined
 			readonly show?: Visual | undefined
 			readonly choices: readonly Item[]
 			readonly answer: number
@@ -131,6 +136,21 @@ export function fromRound(round: PlayRound): Question {
 	}
 }
 
+/**
+ * Questions about a picture, a table or a word on the screen before. A game asks a lesson's questions
+ * mixed up and on their own, so these can't be answered there.
+ */
+const ABOUT_ANOTHER_SCREEN =
+	/you heard\.$|^tap the pictures?\.$|(goes with|for) (the|this) picture\?$|^us(e|ing) the (table|graph|chart|map|diagram)\b|\bin the picture\b|same order as the story/i
+
+/** What the voice says for a question. */
+export const spokenQuestion = (q: Question): string => {
+	if (q.aim !== "pick") return q.say
+	if (!q.byEar) return q.aloud ?? q.say
+	const names = q.choices.map(({ label }) => `${label[0]!.toUpperCase()}${label.slice(1)}.`)
+	return `${q.say} ${names.join(" ")}`
+}
+
 /** A lesson's own screens as questions: those that ask for something a moving thing can be. */
 export function fromScreens(lesson: CourseLesson): Question[] {
 	const out: Question[] = []
@@ -138,7 +158,7 @@ export function fromScreens(lesson: CourseLesson): Question[] {
 		if (reads(items) && once(items)) out.push(question)
 	}
 	for (const s of lesson.interactive?.screens ?? []) {
-		if (s.say.length > 160) continue
+		if (s.say.length > 160 || ABOUT_ANOTHER_SCREEN.test(s.say)) continue
 		switch (s.type) {
 			case "choose": {
 				const options = s.options.map(item)
@@ -151,7 +171,16 @@ export function fromScreens(lesson: CourseLesson): Question[] {
 							options,
 						)
 				} else if (options[s.answer] !== undefined && options.length > 1)
-					add({ aim: "pick", say: s.say, choices: options, answer: s.answer }, options)
+					add(
+						{
+							aim: "pick",
+							say: s.say,
+							byEar: namesToSay(s).length > 0,
+							choices: options,
+							answer: s.answer,
+						},
+						options,
+					)
 				break
 			}
 			case "sort": {
@@ -178,6 +207,7 @@ export function fromScreens(lesson: CourseLesson): Question[] {
 						{
 							aim: "pick",
 							say: s.say,
+							aloud: spokenLine(s, 0),
 							show: {
 								t: "text",
 								text: s.resultFirst ? `${result} = ${fact}` : `${fact} = ${result}`,

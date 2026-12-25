@@ -179,7 +179,7 @@ describe("marching", () => {
 		const made = game("pick")
 		const seen = [here(made).key]
 		for (let i = 0; i < 3; i++) {
-			expect(go(made, PASS + 0.1)).toEqual([])
+			expect(go(made, PASS + 0.1)).toEqual([{ t: "passed" }])
 			seen.push(here(made).key)
 		}
 		expect(new Set(seen).size).toBe(4)

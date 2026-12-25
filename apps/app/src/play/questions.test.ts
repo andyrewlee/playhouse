@@ -15,7 +15,7 @@ import {
 import { Schema } from "effect"
 import { COURSE } from "../course/data"
 import { askFrom, movingGames } from "../course/movinggames"
-import { LONGEST, questionsFor, type Question } from "./questions"
+import { fromScreens, LONGEST, questionsFor, spokenQuestion, type Question } from "./questions"
 
 const spec = (ask: Ask, more: Partial<PlaySpec> = {}): PlaySpec => ({
 	kind: "play",
@@ -61,6 +61,46 @@ describe("a lesson's own questions", () => {
 })
 
 describe("made questions", () => {
+	test("none is about a picture or a table on another screen", () => {
+		const screens = [
+			"Which sentence goes with the picture?",
+			"Tap the picture you heard.",
+			"Use the table. Which is most?",
+			"Which has the most legs?",
+		].map((say) => ({
+			type: "choose" as const,
+			say,
+			options: [{ text: "a cat" }, { text: "an ant" }],
+			answer: 1,
+		}))
+		const lesson = { ...[...COURSE.lessons.values()][0]!, interactive: { screens } }
+		expect(fromScreens(lesson).map((q) => q.say)).toEqual(["Which has the most legs?"])
+	})
+
+	test("the voice names the pictures of a question for the ear, and reads an equation", () => {
+		const screens = [
+			{
+				type: "choose" as const,
+				say: "Which one starts with /m/?",
+				options: [{ picture: "mop" }, { picture: "sock" }],
+				answer: 0,
+			},
+			{
+				type: "equation" as const,
+				say: "What is missing?",
+				a: 3,
+				b: 2,
+				op: "+" as const,
+				options: [4, 5],
+				answer: 5,
+			},
+		]
+		const lesson = { ...[...COURSE.lessons.values()][0]!, interactive: { screens } }
+		const [ear, sum] = fromScreens(lesson).map(spokenQuestion)
+		expect(ear).toBe("Which one starts with /m/? Mop. Sock.")
+		expect(sum).toBe("What is missing? 3 plus 2 equals what?")
+	})
+
 	test("facts are right, and stay in their table", () => {
 		for (const op of ["+", "-", "×", "÷"] as const)
 			for (const table of [undefined, 6])

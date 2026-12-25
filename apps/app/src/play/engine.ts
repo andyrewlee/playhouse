@@ -20,7 +20,7 @@ import {
 } from "@playhouse/curriculum"
 import { makeRng, shuffle, type Rng } from "../engine/rng"
 import type { Visual } from "../engine/types"
-import type { Item, Question } from "./questions"
+import { spokenQuestion, type Item, type Question } from "./questions"
 
 export const HEIGHT = 1000
 
@@ -372,6 +372,11 @@ export class Play {
 		return this.turn?.question
 	}
 
+	/** The question as the voice says it. */
+	get aloud(): string {
+		return this.question === undefined ? "" : spokenQuestion(this.question)
+	}
+
 	/** Whether this question is being asked again, having been missed. */
 	get again(): boolean {
 		return this.turn?.again ?? false
@@ -558,7 +563,7 @@ export class Play {
 		if (q.aim === "sort" && !this.serial) this.layBins(q)
 		this.fill()
 		this.version++
-		const say = this.again ? `Here's this one again. ${q.say}` : q.say
+		const say = `${this.again ? "Here's this one again. " : ""}${this.aloud}`
 		this.events.push({ t: "asked", say, label: this.showLabel(), player: this.player })
 	}
 
@@ -880,7 +885,7 @@ export class Play {
 			else this.reachHeroes(seconds)
 			if (this.quiet > (this.parade ? MARCH_NUDGE_SECONDS : NUDGE_SECONDS)) {
 				this.quiet = 0
-				const say = this.question?.say ?? ""
+				const say = this.aloud
 				this.events.push({ t: "nudge", say: this.parade ? `March along! ${say}` : say })
 			}
 		}
@@ -1220,10 +1225,16 @@ export class Play {
 			return
 		}
 		if (!offer.right) {
-			if (q.aim === "sort") this.slip(this.nextOf(q.items), offer.item.label)
-			else if (q.aim === "every" && this.judging) this.slip(this.judged(q)?.item, offer.item.label)
-			else this.wrongs.push(offer.item.label)
-			this.miss(key, offer.item.label, "")
+			const { label } = offer.item
+			if (q.aim === "sort" || (q.aim === "every" && this.judging)) {
+				// what was wrong is where it was put, or the yes or no it was given
+				const item = q.aim === "sort" ? this.nextOf(q.items) : this.judged(q)?.item
+				this.slip(item, label)
+				this.miss(key, item?.label ?? label, q.aim === "sort" ? `Not ${label}.` : "Look again.")
+				return
+			}
+			this.wrongs.push(label)
+			this.miss(key, label, "")
 			return
 		}
 		if (q.aim === "do") {

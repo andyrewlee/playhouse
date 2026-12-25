@@ -381,6 +381,10 @@ const fresh = (seed: number, partner: Partner | null = null): PlayModel => ({
 	total: 0,
 })
 
+/** What was got, said back: a word or a number, or a whole sentence with a full stop of its own. */
+const heardBack = (label: string) =>
+	/[.!?]["”']?$/.test(label) ? `You picked: ${label}` : `That's ${label}.`
+
 /** What an event says aloud and shows, or nothing. */
 const wordsFor = (event: PlayEvent): string => {
 	switch (event.t) {
@@ -389,7 +393,7 @@ const wordsFor = (event: PlayEvent): string => {
 		case "right":
 			return event.say
 		case "wrong":
-			return `That's ${event.label}. ${event.say || "Try again!"}`
+			return `${heardBack(event.label)} ${event.say || "Try again!"}`
 		case "over":
 		case "nudge":
 			return event.say
@@ -486,7 +490,7 @@ export const PlayPageNoDeps = Html.component({
 		},
 		ClickedSayAgain: ($) => {
 			const { snap, fit, partner } = $.model
-			const text = snap?.say ?? (fit === null ? "" : fitWords($.props, partner, fit as Fit))
+			const text = snap?.aloud ?? (fit === null ? "" : fitWords($.props, partner, fit as Fit))
 			return text === "" ? $.model : $.run(SayLine.make({ text, rate: $.props.rate }))
 		},
 		ClickedPlayAgain: ($) =>
