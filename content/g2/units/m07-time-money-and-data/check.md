@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 7, on a day when your child is rested. It takes about 25 minutes, one-on-one, and works well split over two days (items 1 to 6, then items 7 to 12).
+Do the check after lesson 7, on a day when your child is rested. Your child draws two bar graphs and two line plots in it, so it takes 35 to 60 minutes, one-on-one. Split it over two days (items 1 to 6, then items 7 to 12).
 
 - Call it a game: "Let's see all the clock, money and graph work you can do now."
 - Have on the table: the paper plate clock, the coin bowl, the paper dollar bills, a ruler, 6 crayons or pencils, 5 spoons, grid paper, crayons, paper and a pencil.

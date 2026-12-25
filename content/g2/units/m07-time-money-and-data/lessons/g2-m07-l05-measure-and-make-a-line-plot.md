@@ -68,7 +68,7 @@ About 10 minutes.
 
 **Say:** "Which length came up most? Was your guess right? How many did we measure? How much longer is the longest than the shortest?"
 
-**Your child:** "6 came up most. I guessed 5, so I was close. We measured 8. The longest is 7 and the shortest is 3, so 4 inches longer." For "how many measured", some children count the numbers on the line instead of the X's. Ask, "What does each X stand for?"
+**Your child:** "6 came up most. I guessed 5, so I was close. We measured 8. The longest is 7 and the shortest is 3, so 4 inches longer." If two lengths tie, name them both. For "how many measured", some children count the numbers on the line instead of the X's. Ask, "What does each X stand for?"
 
 ## Day 2: Practice
 

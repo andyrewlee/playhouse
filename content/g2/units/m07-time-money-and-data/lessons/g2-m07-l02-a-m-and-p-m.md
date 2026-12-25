@@ -90,7 +90,7 @@ Your child works the printed page with the paper clock and the day line on the t
 8. Put these in order from earliest to latest: 3:10 p.m., 9:45 a.m., 12:05 p.m., 6:30 a.m.
 9. Rafael says his family eats dinner at 6:00 a.m. What's wrong?
 
-**Answer key:** 1. 7:30 a.m. 2. 8:15 p.m., or their own bedtime with p.m. 3. p.m. 4. 9:20 a.m. 5. 5:35 p.m. 6. 10:50 a.m. 7. Long hand on 5, short hand a little past 2; afternoon. 8. 6:30 a.m., 9:45 a.m., 12:05 p.m., 3:10 p.m. 9. Dinner is in the evening, after noon, so it should be 6:00 p.m.
+**Answer key:** 1. 7:30 a.m. 2. 8:15 p.m., or their own bedtime with p.m. 3. p.m. 4. 9:20 a.m. 5. 5:35 p.m. 6. 10:50 a.m. 7. Long hand on 5, short hand a little past 2; afternoon. 8. 6:30 a.m., 9:45 a.m., 12:05 p.m., 3:10 p.m. 9. Dinner is in the evening, after noon, so it should be 6:00 p.m. "He works nights" is a good answer too, if your child can say why.
 
 The app's a.m. and p.m. screens are the day line in disguise: before each tap, ask "morning trip or afternoon trip?"
 
