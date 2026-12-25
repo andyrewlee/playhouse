@@ -1,0 +1,121 @@
+/**
+ * An agent's sign-in through the door from end to end, over a store in memory and a stand-in for the
+ * server: only the browser that started it is known again, and its calls carry the parent who said yes.
+ */
+import { expect, mock, test } from "bun:test"
+import { AGENT_HEADER, CONNECT_PATH, PERSON_HEADER } from "@playhouse/family/api"
+import { readWaiting, startedHere, writeWaiting } from "@playhouse/family/waiting"
+import type { Env } from "../src/Door.worker.ts"
+
+// the sign-in library names this at its top, for a kind of Worker the door isn't
+void mock.module("cloudflare:workers", () => ({ WorkerEntrypoint: class {} }))
+const { default: door } = await import("../src/Door.worker.ts")
+
+const HOME = "https://playhouse.example"
+const BACK = "http://127.0.0.1:9/callback"
+
+const store = () => {
+	const kept = new Map<string, string>()
+	return {
+		get: async (key: string, how?: string | { readonly type?: string }) => {
+			const found = kept.get(key) ?? null
+			const type = typeof how === "string" ? how : how?.type
+			return found !== null && type === "json" ? JSON.parse(found) : found
+		},
+		put: async (key: string, value: string) => void kept.set(key, value),
+		delete: async (key: string) => void kept.delete(key),
+		list: async ({ prefix = "" }: { readonly prefix?: string } = {}) => ({
+			keys: [...kept.keys()].filter((key) => key.startsWith(prefix)).map((name) => ({ name })),
+			list_complete: true,
+		}),
+	}
+}
+const base64url = (bytes: Uint8Array) => Buffer.from(bytes).toString("base64url")
+
+test("an agent is connected for the parent who said yes, in the browser it was started in", async () => {
+	const kv = store()
+	const asked: Request[] = []
+	const env = {
+		OAUTH_KV: kv,
+		SERVER: {
+			fetch: async (request: Request) => {
+				asked.push(request)
+				return new Response("ok")
+			},
+		},
+	} as unknown as Env
+	const context = { waitUntil: () => {}, passThroughOnException: () => {} }
+	const ask = (path: string, init: RequestInit = {}) =>
+		door.fetch(new Request(new URL(path, HOME).href, init), env, context as never)
+
+	const client = (await (
+		await ask("/register", {
+			method: "POST",
+			headers: { "content-type": "application/json" },
+			body: JSON.stringify({
+				client_name: "Claude",
+				redirect_uris: [BACK],
+				token_endpoint_auth_method: "none",
+				grant_types: ["authorization_code", "refresh_token"],
+				response_types: ["code"],
+			}),
+		})
+	).json()) as { readonly client_id: string }
+	const verifier = "v".repeat(43)
+	const challenge = base64url(
+		new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(verifier))),
+	)
+	const started = await ask(
+		`/authorize?${new URLSearchParams({
+			response_type: "code",
+			client_id: client.client_id,
+			redirect_uri: BACK,
+			scope: "playhouse offline_access",
+			state: "s",
+			code_challenge: challenge,
+			code_challenge_method: "S256",
+			resource: `${HOME}/mcp`,
+		})}`,
+	)
+	const id = new URL(started.headers.get("location")!).searchParams.get("sign-in")!
+	const cookie = started.headers.get("set-cookie")!.split(";")[0]!
+	const waiting = (await readWaiting(kv, id))!
+	const from = (cookies: string) =>
+		startedHere(new Request(HOME, { headers: { cookie: cookies } }), waiting)
+	expect(await from(`a=1; ${cookie}`)).toBe(true)
+	expect(await from("a=1")).toBe(false)
+	expect(await from(`${cookie}0`)).toBe(false)
+
+	const person = "ada@example.com"
+	await writeWaiting(kv, id, { ...waiting, answer: { approved: true, person, mayWrite: true } })
+	const answered = await ask(`/authorize/answered?sign-in=${id}`, { headers: { cookie } })
+	const code = new URL(answered.headers.get("location")!).searchParams.get("code")!
+	expect(new URL(asked[0]!.url).pathname).toBe(CONNECT_PATH)
+	expect(asked[0]!.headers.get(PERSON_HEADER)).toBe(person)
+
+	const tokens = (await (
+		await ask("/oauth/token", {
+			method: "POST",
+			body: new URLSearchParams({
+				grant_type: "authorization_code",
+				code,
+				redirect_uri: BACK,
+				client_id: client.client_id,
+				code_verifier: verifier,
+				resource: `${HOME}/mcp`,
+			}),
+		})
+	).json()) as { readonly access_token: string }
+	const call = (headers: Record<string, string>, body = "{}") =>
+		ask("/mcp", { method: "POST", headers, body })
+	const claims = { [PERSON_HEADER]: "eve@example.com", [AGENT_HEADER]: "agent_x" }
+	expect((await call(claims)).status).toBe(401)
+	expect(asked).toHaveLength(1)
+	const signed = { ...claims, authorization: `Bearer ${tokens.access_token}` }
+	expect((await call(signed)).status).toBe(200)
+	expect(asked[1]!.headers.get(PERSON_HEADER)).toBe(person)
+	expect(asked[1]!.headers.get(AGENT_HEADER)).toStartWith("agent_")
+	expect(asked[1]!.headers.get(AGENT_HEADER)).not.toBe("agent_x")
+	expect(asked[1]!.headers.has("authorization")).toBe(false)
+	expect((await call(signed, "x".repeat(2_000_001))).status).toBe(413)
+})

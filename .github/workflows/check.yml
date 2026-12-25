@@ -33,7 +33,7 @@ jobs:
           - name: small packages
             run: |
               status=0
-              for p in packages/family packages/art packages/ui packages/uicontext apps/server infra; do
+              for p in packages/family packages/art packages/ui packages/uicontext apps/server apps/door infra; do
                 echo "== $p"; bun run --cwd "$p" test || status=1
               done
               exit $status
