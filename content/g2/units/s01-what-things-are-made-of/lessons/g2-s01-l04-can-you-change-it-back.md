@@ -8,9 +8,9 @@ Your child will heat and cool ice, butter and bread, and try to undo each change
 
 Heat changes things, and so does cold. The question this week is whether you can get back what you started with.
 
-Ice left on the counter turns to water. Put the water in the freezer and it is ice again. It may be a new shape, but it is the same stuff all along. Butter does this too: soft and runny when it's warm, firm when it's cold. A change like that is **reversible**, which just means you can undo it. Nothing new was made. The stuff only went from **solid** (it keeps its own shape) to **liquid** (it pours).
+Ice left on the counter turns to water. Put the water in the freezer and it is ice again. It may be a new shape, but it is the same stuff. Butter does this too: soft and runny when it's warm, firm when it's cold. A change like that is **reversible**, which just means you can undo it. Nothing new was made. The stuff only went from **solid** (it keeps its own shape) to **liquid** (it pours).
 
-Now toast a slice of bread. Cool it, freeze it, do what you like: it won't turn back into soft white bread. The heat made new stuff on the surface, brown and crunchy, with its own smell. A change like that is **irreversible**. An egg is the same. Heat ties the runny parts of the egg together into a firm mesh, and cooling doesn't untie them.
+Now toast a slice of bread. Cool it or freeze it: it won't turn back into soft white bread. The heat made new stuff on the surface, brown and crunchy, with its own smell. A change like that is **irreversible**. An egg is the same. Heat ties the runny parts of the egg together into a firm mesh, and cooling doesn't untie them.
 
 Melting is like children let out of their lines to run about. Call them back and they line up again. Cooking is more like tying the yarn in knots you can't undo.
 
