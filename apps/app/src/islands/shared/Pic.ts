@@ -215,7 +215,11 @@ export const ArtPrim = <M>(h: Html.H<M>, p: Prim, key: number) => {
 			ry: String(p.ry),
 			...common,
 		})
-	return h.path.key(String(key)).attrs({ d: p.d, ...common })
+	return h.path.key(String(key)).attrs({
+		d: p.d,
+		...common,
+		"fill-opacity": p.opacity === undefined ? undefined : String(p.opacity),
+	})
 }
 
 /**

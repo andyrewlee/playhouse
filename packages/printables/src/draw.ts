@@ -109,9 +109,12 @@ export function drawPrims(
 				doc.moveTo(p.x1, p.y1).lineTo(p.x2, p.y2)
 				break
 		}
+		const opacity = p.t === "path" ? (p.opacity ?? 1) : 1
+		if (opacity < 1) doc.fillOpacity(opacity)
 		if (fill && stroke && sw > 0.6) doc.fillAndStroke(fill, stroke)
 		else if (fill) doc.fill(fill)
 		else if (stroke) doc.stroke(stroke)
+		if (opacity < 1) doc.fillOpacity(1)
 	}
 	doc.undash()
 	doc.restore()

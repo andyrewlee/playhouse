@@ -704,7 +704,8 @@ export function toSvgElements(prims: Prim[]): string {
 			if (p.t === "circle") return `<circle cx="${p.cx}" cy="${p.cy}" r="${p.r}" ${common}/>`
 			if (p.t === "ellipse")
 				return `<ellipse cx="${p.cx}" cy="${p.cy}" rx="${p.rx}" ry="${p.ry}" ${common}/>`
-			return `<path d="${p.d}" ${common}/>`
+			const see = p.opacity === undefined ? "" : ` fill-opacity="${p.opacity}"`
+			return `<path d="${p.d}" ${common}${see}/>`
 		})
 		.join("")
 }

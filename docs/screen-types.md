@@ -89,7 +89,10 @@ A `model` is a math tool drawn the same way on screens, in games and on paper. I
 | A bar on a ruler (seen, never set) | `{ "kind": "ruler", "unit": "inches", "length": 6, "from": 0, "to": 4, "parts": 2 }` |
 | Solid: `box`, `prism`, `pyramid`, `cylinder`, `cone` or `sphere`; what `labels` stand for is in `solids.ts`; `across` for a diameter (seen, never set) | `{ "kind": "solid", "as": "cone", "labels": ["6 cm", "8 cm", ""], "across": true }` |
 | Box to scale, or cut in unit cubes (seen, never set) | `{ "kind": "solid", "as": "box", "size": [4, 2, 3], "cubes": true }` |
-| Net of a `box`, `prism` or `pyramid` (seen, never set) | `{ "kind": "net", "as": "box", "size": [5, 3, 2], "labels": ["5", "3", "2"] }` |
+| Prism with other ends: `right` (a right triangle), `hexagon` or `trapezoid`; a pyramid with a `size` can have a rectangle base (seen, never set) | `{ "kind": "solid", "as": "prism", "ends": "right", "size": [8, 6, 5], "labels": ["8 cm", "6 cm", "10 cm", "5 cm"] }` |
+| Flat cut through a solid: `flat` (parallel to the base, or to a lying prism's ends), `upright`, and for a box `slanted` or `corner`; `at` is how far along, 0 to 1 (seen, never set) | `{ "kind": "solid", "as": "pyramid", "cut": { "way": "upright", "at": 0.75 } }` |
+| The flat shape that cut leaves, seen straight on: it shows the answer, so keep it off a question about it (seen, never set) | `{ "kind": "slice", "as": "pyramid", "cut": { "way": "upright", "at": 0.75 } }` |
+| Net of a `box`, `prism` (also with `"ends": "right"`) or `pyramid` (seen, never set) | `{ "kind": "net", "as": "box", "size": [5, 3, 2], "labels": ["5", "3", "2"] }` |
 | Protractor on an angle; `rays` read on the outer scale, 0 on the left (seen, never set) | `{ "kind": "protractor", "rays": [0, 50] }` |
 
 ### Grids

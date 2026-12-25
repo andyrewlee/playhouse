@@ -21,7 +21,15 @@ export type Prim =
 			stroke?: Paint | undefined
 			sw?: number | undefined
 	  }
-	| { t: "path"; d: string; fill: Paint; stroke?: Paint | undefined; sw?: number | undefined }
+	| {
+			t: "path"
+			d: string
+			fill: Paint
+			stroke?: Paint | undefined
+			sw?: number | undefined
+			/** How much its fill covers, from 0 to 1: a see-through sheet. All of it when left out. */
+			opacity?: number | undefined
+	  }
 	| { t: "line"; x1: number; y1: number; x2: number; y2: number; stroke?: Paint; sw?: number }
 
 export const C = (cx: number, cy: number, r: number, fill: Paint, sw?: number): Prim => ({

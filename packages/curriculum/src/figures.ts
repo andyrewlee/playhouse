@@ -111,6 +111,7 @@ export const FIGURE_KINDS = [
 	"table",
 	"ruler",
 	"solid",
+	"slice",
 	"net",
 	"protractor",
 ] as const satisfies readonly Figure["kind"][]
@@ -375,6 +376,7 @@ export function figureProblem(m: Figure): string | undefined {
 				: undefined
 		}
 		case "solid":
+		case "slice":
 		case "net":
 		case "protractor":
 			return solidProblem(m)
@@ -424,6 +426,7 @@ export function figureLabel(m: Figure): string {
 		case "ruler":
 			return `a bar on a ruler marked in ${m.unit}, from ${m.from ?? 0} to ${m.to}`
 		case "solid":
+		case "slice":
 		case "net":
 		case "protractor":
 			return solidLabel(m)
@@ -698,6 +701,7 @@ export function figureArt(m: Figure): Drawing {
 			return { w: 232, h: 71, prims, texts }
 		}
 		case "solid":
+		case "slice":
 		case "net":
 		case "protractor":
 			return solidArt(m)

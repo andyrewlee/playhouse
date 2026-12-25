@@ -81,11 +81,20 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "Slicing a solid with a flat cut makes a flat shape called a cross section. Each side of the cross section lies on one face of the solid.", "show": [{"model": {"kind": "solid", "as": "box", "size": [4, 2, 3]}}, {"text": "box sliced parallel to the bottom: a rectangle like the bottom"}, {"model": {"kind": "solid", "as": "pyramid"}}, {"text": "pyramid sliced parallel to the base: a smaller copy of the base"}]},
+      {
+        "type": "show",
+        "say": "Slicing a solid with a flat cut makes a flat shape called a cross section. Each side of the cross section lies on one face of the solid. Here a box is cut parallel to its bottom, and below it is the shape the cut makes.",
+        "show": [{"model": {"kind": "solid", "as": "box", "size": [4, 2, 3], "cut": {"way": "flat", "at": 0.5}}}, {"model": {"kind": "slice", "as": "box", "size": [4, 2, 3], "cut": {"way": "flat", "at": 0.5}}}, {"text": "The same size as the bottom"}]
+      },
+      {
+        "type": "show",
+        "say": "Here a pyramid is cut parallel to its base, halfway up. Its sides lean in, so the shape the cut makes is a smaller copy of the base.",
+        "show": [{"model": {"kind": "solid", "as": "pyramid", "cut": {"way": "flat", "at": 0.5}}}, {"model": {"kind": "slice", "as": "pyramid", "cut": {"way": "flat", "at": 0.5}}}, {"text": "The same shape as the base, but smaller"}]
+      },
       {
         "type": "choose",
         "say": "You slice this box parallel to one of its ends, the 7 cm by 4 cm faces. What is the slice?",
-        "look": {"model": {"kind": "solid", "as": "box", "size": [12, 7, 4], "labels": ["12 cm", "7 cm", "4 cm"]}},
+        "look": {"model": {"kind": "solid", "as": "box", "size": [12, 7, 4], "labels": ["12 cm", "7 cm", "4 cm"], "cut": {"way": "upright", "at": 0.5}}},
         "options": [{"text": "A 12 cm by 7 cm rectangle"}, {"text": "A 12 cm by 4 cm rectangle"}, {"text": "A rectangle smaller than 7 cm by 4 cm"}, {"text": "A 7 cm by 4 cm rectangle"}],
         "answer": 3,
         "hints": [
@@ -96,7 +105,7 @@
       {
         "type": "choose",
         "say": "This pyramid has a square base. It is sliced parallel to the base, one third of the way down from the top point. What is the slice?",
-        "look": {"model": {"kind": "solid", "as": "pyramid", "labels": ["12 cm", "", ""]}},
+        "look": {"model": {"kind": "solid", "as": "pyramid", "labels": ["12 cm", "", ""], "cut": {"way": "flat", "at": 0.6667}}},
         "options": [{"text": "A square 8 cm on each side"}, {"text": "A square 6 cm on each side"}, {"text": "A square 4 cm on each side"}, {"text": "A triangle with a 12 cm base"}],
         "answer": 2,
         "hints": [
@@ -106,7 +115,8 @@
       },
       {
         "type": "choose",
-        "say": "A pyramid has a rectangle base 10 cm by 6 cm. It is sliced parallel to the base, halfway up. What is the slice?",
+        "say": "This pyramid has a rectangle base. It is sliced parallel to the base, halfway up. What is the slice?",
+        "look": {"model": {"kind": "solid", "as": "pyramid", "size": [10, 6, 8], "labels": ["10 cm", "6 cm", ""], "cut": {"way": "flat", "at": 0.5}}},
         "options": [{"text": "A 5 cm by 3 cm rectangle"}, {"text": "A 5 cm by 6 cm rectangle"}, {"text": "A 10 cm by 6 cm rectangle"}, {"text": "A 7 cm by 3 cm rectangle"}],
         "answer": 0,
         "hints": [
@@ -116,14 +126,14 @@
       },
       {
         "type": "sort",
-        "say": "What shape does each cut make?",
+        "say": "Each solid is cut by a flat sheet. What shape does each cut make?",
         "bins": [{"text": "Triangle"}, {"text": "Rectangle"}, {"text": "Trapezoid"}],
         "items": [
-          {"text": "A corner cut off a box", "bin": 0},
-          {"text": "A square pyramid, straight down through its top point", "bin": 0},
-          {"text": "A box, straight down, parallel to a side", "bin": 1},
-          {"text": "A box, from a top edge to the opposite bottom edge", "bin": 1},
-          {"text": "A square pyramid, straight down, parallel to a base edge but missing the top point", "bin": 2}
+          {"model": {"kind": "solid", "as": "box", "cut": {"way": "corner", "at": 0.25}}, "bin": 0},
+          {"model": {"kind": "solid", "as": "pyramid", "cut": {"way": "upright", "at": 0.5}}, "bin": 0},
+          {"model": {"kind": "solid", "as": "box", "size": [5, 3, 3], "cut": {"way": "upright", "at": 0.4}}, "bin": 1},
+          {"model": {"kind": "solid", "as": "box", "size": [6, 3, 3], "cut": {"way": "slanted"}}, "bin": 1},
+          {"model": {"kind": "solid", "as": "pyramid", "cut": {"way": "upright", "at": 0.75}}, "bin": 2}
         ],
         "hints": [
           "How many faces does the knife go through?",
@@ -154,7 +164,8 @@
       },
       {
         "type": "choose",
-        "say": "The base of a pyramid has an area of 64 square cm. It is sliced parallel to the base, halfway up. What is the area of the slice?",
+        "say": "The base of this pyramid has an area of 64 square cm. It is sliced parallel to the base, halfway up. What is the area of the slice?",
+        "look": {"model": {"kind": "solid", "as": "pyramid", "cut": {"way": "flat", "at": 0.5}}},
         "options": [{"text": "16 square cm"}, {"text": "32 square cm"}, {"text": "64 square cm"}, {"text": "8 square cm"}],
         "answer": 0,
         "hints": [

@@ -71,7 +71,7 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "A right prism has two matching bases and rectangle sides. Its surface area is the two bases plus the rectangles, and the rectangles together are the perimeter of the base times the height of the prism.", "show": [{"model": {"kind": "net", "as": "prism"}}, {"text": "surface area = 2 × B + P × h"}, {"text": "B = area of a base, P = perimeter of a base"}]},
+      {"type": "show", "say": "A right prism has two matching bases and rectangle sides. Its surface area is the two bases plus the rectangles, and the rectangles together are the perimeter of the base times the height of the prism.", "show": [{"model": {"kind": "net", "as": "prism", "ends": "right"}}, {"text": "surface area = 2 × B + P × h"}, {"text": "B = area of a base, P = perimeter of a base"}]},
       {
         "type": "choose",
         "say": "The end of a shed is a rectangle 6 m wide and 3 m tall with a triangle on top. The triangle is as wide as the shed and 2.5 m tall. What is the area of the whole end?",
@@ -84,7 +84,8 @@
       },
       {
         "type": "choose",
-        "say": "A prism has a hexagon for its base. How many faces does it have in all?",
+        "say": "This prism has a hexagon for its base. How many faces does it have in all?",
+        "look": {"model": {"kind": "solid", "as": "prism", "ends": "hexagon"}},
         "options": [{"text": "8"}, {"text": "6"}, {"text": "7"}, {"text": "12"}],
         "answer": 0,
         "hints": [
@@ -94,8 +95,8 @@
       },
       {
         "type": "choose",
-        "say": "A prism is 5 cm long, and each of its two ends is this right triangle. What is its surface area?",
-        "look": {"model": {"kind": "triangle", "right": true, "sides": ["8 cm", "6 cm", "10 cm"]}},
+        "say": "Each of this prism's two ends is a right triangle. What is the prism's surface area?",
+        "look": {"model": {"kind": "solid", "as": "prism", "ends": "right", "size": [8, 6, 5], "labels": ["8 cm", "6 cm", "10 cm", "5 cm"]}},
         "options": [{"text": "144 square cm"}, {"text": "216 square cm"}, {"text": "120 square cm"}, {"text": "168 square cm"}],
         "answer": 3,
         "hints": [

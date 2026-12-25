@@ -96,7 +96,8 @@
       },
       {
         "type": "choose",
-        "say": "A gutter is a prism with trapezoid ends. The parallel sides are 10 cm and 14 cm, and it is 8 cm deep. The gutter is 250 cm long. How many liters does it hold?",
+        "say": "This gutter is a prism with trapezoid ends. It is drawn shorter than it is. How many liters does it hold?",
+        "look": {"model": {"kind": "solid", "as": "prism", "ends": "trapezoid", "labels": ["10 cm", "14 cm", "8 cm", "250 cm"]}},
         "options": [{"text": "48 liters"}, {"text": "28 liters"}, {"text": "24 liters"}, {"text": "24,000 liters"}],
         "answer": 2,
         "hints": [
@@ -106,8 +107,8 @@
       },
       {
         "type": "choose",
-        "say": "A prism has a volume of 54 cubic inches. Each of its ends is this right triangle. How long is the prism?",
-        "look": {"model": {"kind": "triangle", "right": true, "sides": ["8 in", "3 in", ""]}},
+        "say": "This prism has a volume of 54 cubic inches. Each of its ends is a right triangle. How long is the prism? The drawing isn't to scale.",
+        "look": {"model": {"kind": "solid", "as": "prism", "ends": "right", "size": [8, 3, 7], "labels": ["8 in", "3 in", "", "?"]}},
         "options": [{"text": "4 1/2 inches"}, {"text": "2 1/4 inches"}, {"text": "42 inches"}, {"text": "648 inches"}],
         "answer": 0,
         "hints": [
