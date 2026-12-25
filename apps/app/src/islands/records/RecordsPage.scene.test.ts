@@ -4,7 +4,9 @@ import { HtmlLocator, HtmlScene } from "effect/ui/html/testing"
 import { Locator } from "effect/ui/testing"
 import { COURSE } from "../../course/data"
 import { DEFAULT_SETTINGS } from "../../engine/settings"
-import { Attempts, Log, Settings } from "../atoms"
+import { emptyProgress, recordCheck } from "../../engine/progress"
+import { Attempts, Log, ProgressNotes, Settings } from "../atoms"
+import { checkRows } from "./checks"
 import { RecordsPageNoDeps } from "./RecordsPage"
 
 const run = <A>(effect: Effect.Effect<A, never, Scope.Scope>) =>
@@ -21,6 +23,7 @@ describe("School records", () => {
 					current: { ...DEFAULT_SETTINGS.current, level: "g2" },
 				})
 					.shared(Attempts, [])
+					.shared(ProgressNotes, emptyProgress("g1"))
 					.shared(Log, [
 						{ day: "2027-03-02", key: "g1-m01-l01:1", minutes: 25 },
 						{ day: "2027-09-02", key: "other:zoo", minutes: 90, title: "Zoo", subject: "science" },
@@ -50,6 +53,7 @@ describe("School records", () => {
 				const s = yield* HtmlScene.make(RecordsPageNoDeps, { today: "2027-10-01" })
 				s.shared(Settings, DEFAULT_SETTINGS)
 					.shared(Attempts, [])
+					.shared(ProgressNotes, emptyProgress("g1"))
 					.shared(Log, [...others, day(1)])
 				const unit = COURSE.units.get(lesson.unitId)!
 				const row = () => {
@@ -62,4 +66,47 @@ describe("School records", () => {
 				expect(row()).toContain(`1 of ${unit.lessons.length}`)
 			}),
 		))
+
+	test("the checks of that year are counted by subject, with the latest answer", () =>
+		run(
+			Effect.gen(function* () {
+				const g8 = COURSE.levels.get("g8")!
+				const year = { level: "g8", unit: 0, week: 0 } as const
+				const item = (code: string) => g8.readiness.find((i) => i.standards[0]?.startsWith(code))!
+				const unit = g8.units[0]!
+				let p = emptyProgress("g8")
+				// Last school year's answer stays in last year's record.
+				p = recordCheck(p, year, item("D2."), "not-yet", "2026-05-01")
+				p = recordCheck(p, year, item("8.EE"), "not-yet", "2027-05-01")
+				p = recordCheck(p, year, item("8.EE"), "got-it", "2027-05-20")
+				p = recordCheck(p, year, item("RI."), "emerging", "2027-05-02")
+				p = recordCheck(p, { ...year, unit: unit.number }, unit.checks[0]!, "got-it", "2026-10-01")
+				const rows = checkRows(p.entries, "2026-07-01", "2027-06-30")
+				expect(rows.map((r) => [r.unit, r.subject, r.counts])).toEqual([
+					[unit.title, "math", { "got-it": 1, emerging: 0, "not-yet": 0 }],
+					[null, "math", { "got-it": 1, emerging: 0, "not-yet": 0 }],
+					[null, "english", { "got-it": 0, emerging: 1, "not-yet": 0 }],
+				])
+				const s = yield* HtmlScene.make(RecordsPageNoDeps, { today: "2027-06-01" })
+				s.shared(Settings, DEFAULT_SETTINGS)
+					.shared(Attempts, [])
+					.shared(ProgressNotes, p)
+					.shared(Log, [])
+				expect(Locator.textOf(s.root)).toContain("Grade 8, year-end check")
+			}),
+		))
+
+	test("every question of every year-end check has a subject", () => {
+		for (const level of COURSE.levels.values()) {
+			const entries = level.readiness.reduce(
+				(p, i) => recordCheck(p, { level: level.id, unit: 0, week: 0 }, i, "got-it", "2027-05-01"),
+				emptyProgress(level.id),
+			).entries
+			const rows = checkRows(entries, "2026-07-01", "2027-06-30")
+			// Pre-K 4 has one question, on patterns, whose codes name no subject.
+			const other = rows.filter((r) => r.subject === "other").reduce((n, r) => n + r.of, 0)
+			expect(other).toBe(level.id === "k2" ? 1 : 0)
+			expect(rows.reduce((n, r) => n + r.counts["got-it"], 0)).toBe(level.readiness.length)
+		}
+	})
 })

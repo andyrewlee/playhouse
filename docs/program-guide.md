@@ -49,7 +49,7 @@ On the first day you teach it together with things you can touch. On later days 
 
 ## The rest of an education
 
-**Books, art and music** has three ideas for each week and books for each level, to borrow from a library. **School records** keeps your days and hours by subject to print, for the states that ask.
+**Books, art and music** has three ideas for each week and books for each level, to borrow from a library. **School records** keeps your days and hours by subject, what was taught and how the checks went, to print for a state that asks or a school your child is joining. **Going back to school**, in How to teach, says what to bring and what to say.
 
 ## Making it theirs
 

@@ -9,7 +9,7 @@ Up to now, nobody outside your family has needed to see much. From 9th grade on,
 ## Three ways to go on
 
 - **High school at home.** You choose a course for each subject, from a book, a website, a class or a tutor. You don't have to teach it all yourself any more. A good 9th grader can learn a lot alone, with you checking.
-- **A school.** Public high schools take children who learned at home. Call the one near you by January of Grade 8. Ask how they place new students in math, what records they want, and when sign-up closes.
+- **A school.** Public high schools take children who learned at home. Call the one near you by January of Grade 8. Ask how they place new students in math, what records they want, and when sign-up closes. [Going back to school](#/help?at=help-school) says what to print, what to bring and what to say.
 - **Some of each.** In many places a teenager can take one or two classes at a public school, or join its teams, and do the rest at home. Many community colleges let high school students take classes. The rules differ by state, so ask.
 
 Ask your child first. They are the one who will be doing it.
@@ -31,11 +31,19 @@ Two things to start in 9th grade and not later:
 - **A world language.** Playhouse doesn't teach one, and many colleges like to see at least two years of the same one.
 - **Math in order.** Algebra 1, Geometry, Algebra 2, then something harder. Each one leans on the one before. A child who skips a year of it has a hard time catching up.
 
-## Is my child ready for Algebra 1?
+## Which math is my child ready for?
 
-Look at the Grade 8 readiness check, items 4 to 30. If those are mostly "got it", yes. If the equations and functions are "not yet", spend the summer there, 20 minutes a day. Starting Algebra 1 three months late is a small problem. Starting it on shaky ground is a big one.
+Grade 8 math leads to Algebra 1 in 9th grade. That is the usual next step, and it isn't behind. The year-end check tells you if your child is ready. Look at items 7 to 30, and at problems 167, 168, 170, 171 and 172, which your child does alone. The lines below are our own rule of thumb, not a school's.
 
-If your child finished Grade 8 math early, start Algebra 1 now. Nothing says it has to wait for September.
+- **Mostly "Got it":** ready for Algebra 1.
+- **Equations fine, but functions or systems "Not yet" (items 20 to 30):** ready soon. Go back to those lessons this summer, 20 minutes a day, then ask the same items again.
+- **Equations "Not yet" (items 17 and 18):** fix that first, even if Algebra 1 starts a few months late. Everything in it uses them.
+
+**Can my child skip to Geometry?** Only if they have done a whole Algebra 1 course. Our check can't show that, because Playhouse doesn't teach all of Algebra 1. That course goes further with lines, and adds curves such as y = x² and amounts that grow by multiplying. If your child took it somewhere else, ask the high school for its own test, or for an old Algebra 1 final exam, and have your child do it alone.
+
+If your child finished Grade 8 math early, start Algebra 1 now. Nothing says it has to wait for September. If they will go to a high school, ask first if it gives credit for Algebra 1 done at home. It may not.
+
+**The other subjects** have no such gate. A child who is mostly "Got it" or "Getting there" in English is ready for 9th grade English. Look hardest at citing evidence and judging an argument (items 57, 73, 105, 177, 179 and 180). Biology and world history start fresh. If a school offers an honors class, ask what it looks for.
 
 ## Keep these from the first day of 9th grade
 
@@ -59,5 +67,7 @@ If your child hopes to play a sport in college, look up the NCAA's homeschool ru
 
 ## Where this comes from
 
+- Algebra 1 after Grade 8, and what it adds: Massachusetts Department of Elementary and Secondary Education, [*Making Decisions about High School Course Sequences and Algebra I in Grade 8*](https://www.doe.mass.edu/frameworks/math/2017-06/secondary-course-sequences.docx).
+- Credit for work done at home: in North Carolina, for one, [the principal decides](https://www.doa.nc.gov/divisions/non-public-education/home-schools/faqs/home-public-transition) and doesn't have to accept it.
 - Credits by state: National Center for Education Statistics, *Digest of Education Statistics 2020*, table 234.30.
 - Student aid: U.S. Department of Education, *Federal Student Aid Handbook 2026-2027*, volume 1.

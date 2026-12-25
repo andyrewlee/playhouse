@@ -1,6 +1,6 @@
 /**
- * School records: the days and hours of the school year by subject, what was taught, and everything the
- * family marked done, ready to print. Most states that ask homeschoolers for records ask for some of these.
+ * School records: the days and hours of the school year by subject, what was taught, how the checks went, and
+ * everything the family marked done, ready to print for a state that asks or a school the child is joining.
  * It comes from the log that ticking Today keeps (engine/log.ts); a family adds what else they did here.
  */
 import {
@@ -32,10 +32,12 @@ import { ps } from "../../components/parentStyles"
 import { COURSE, courseLesson, courseUnit } from "../../course/data"
 import { fillText } from "../../course/personalize"
 import { MASTERY_LABEL } from "../../engine/mastery"
+import { STATUS_LABEL } from "../../engine/progress"
 import { masteryMap } from "../../parent/plan"
 import { daysOf, duration, strandOfId } from "../../parent/year"
-import { Attempts, Log, Settings, ToggleLog } from "../atoms"
+import { Attempts, Log, ProgressNotes, Settings, ToggleLog } from "../atoms"
 import { sx } from "../sx"
+import { checkRows } from "./checks"
 
 const Draft = Schema.Struct({
 	/** A day in the school year on show, when it isn't this one. */
@@ -79,6 +81,9 @@ const PRINT = "@media print"
 
 const styles = stylex.create({
 	noPrint: { display: { default: null, [PRINT]: "none" } },
+	onlyPrint: { display: { default: "none", [PRINT]: "block" }, marginBlock: 8 },
+	/** The day-by-day list is long, and a school rarely wants it: it starts on its own page. */
+	newPage: { breakBefore: { default: null, [PRINT]: "page" } },
 	year: { maxWidth: 220, marginBlock: 12 },
 	numbers: { display: "flex", flexWrap: "wrap", columnGap: 40, rowGap: 12, marginBlock: 16 },
 	number: { fontSize: 26, fontWeight: 600, display: "block", lineHeight: 1.2 },
@@ -107,7 +112,7 @@ export const RecordsPageNoDeps = Html.component({
 	props: Schema.Struct({ today: Schema.String }),
 	model: Draft,
 	message: RecordsPageMessage,
-	reads: { settings: Settings, attempts: Attempts, log: Log },
+	reads: { settings: Settings, attempts: Attempts, log: Log, progress: ProgressNotes },
 }).make({
 	init: ($) => ({
 		yearOf: null,
@@ -160,7 +165,7 @@ export const RecordsPageNoDeps = Html.component({
 		ClickedPrint: ($) => $.run(PrintPage.make()),
 	},
 	view: (h, model) => {
-		const { settings, attempts, log } = h.reads
+		const { settings, attempts, log, progress } = h.reads
 		const name = settings.name.trim()
 		const year = schoolYearOf(model.yearOf ?? h.props.today)
 		// Every school year with something in it, and this one: the record of the whole journey.
@@ -199,6 +204,9 @@ export const RecordsPageNoDeps = Html.component({
 				(id) => LEVEL_NAMES[id],
 			),
 		)
+		const checks = checkRows(progress.entries, year.from, year.to)
+		const onlyPreK =
+			taught.length > 0 && taught.every((t) => t.unit.level === "k1" || t.unit.level === "k2")
 		const when = (day: string) =>
 			new Date(`${day}T12:00:00`).toLocaleDateString(undefined, { month: "short", day: "numeric" })
 		return sx(h.div, undefined, ps.page).children(
@@ -224,6 +232,16 @@ export const RecordsPageNoDeps = Html.component({
 							),
 						)
 				: null,
+			sx(h.div, undefined, styles.onlyPrint).children(
+				h.p("Child's full name: ______________________________"),
+				h.p(
+					`Taught at home with Playhouse, a full course for each grade. ${
+						onlyPreK
+							? "It follows New York State's Prekindergarten Learning Standards."
+							: "Math and English follow the Common Core State Standards, science the Next Generation Science Standards, and history and social studies the C3 Framework."
+					} This record was kept by the family. Printed ${new Date(`${h.props.today}T12:00:00`).toLocaleDateString(undefined, { year: "numeric", month: "long", day: "numeric" })}.`,
+				),
+			),
 			sx(h.div, undefined, styles.numbers).children(
 				h.div
 					.key("days")
@@ -241,6 +259,8 @@ export const RecordsPageNoDeps = Html.component({
 			sx(h.p, undefined, ps.small, ps.muted, styles.noPrint).children(
 				"Ticking things on Today fills this in. 180 days is what many public schools do. Your state's rule may be different, or it may have none: ",
 				h.a.attr("href", "#/help?at=help-law").children("how to find your state's rules"),
+				". Is your child joining a school? ",
+				h.a.attr("href", "#/help?at=help-school").children("What to print and bring"),
 				".",
 			),
 			sx(h.h2, undefined, ps.sectionTitle).children("Hours by subject"),
@@ -294,6 +314,47 @@ export const RecordsPageNoDeps = Html.component({
 					},
 				],
 			}),
+			taught.length > 0 &&
+				sx(h.p, undefined, ps.small, ps.muted).children(
+					"Secure means the child did it without help, on more than one day.",
+				),
+			sx(h.h2, undefined, ps.sectionTitle).children("How the checks went"),
+			Table(h, {
+				label: "How the checks went",
+				empty: "Unit checks and the year-end check show here once you mark their questions.",
+				density: "compact",
+				rows: checks,
+				rowKey: (r) => r.id,
+				columns: [
+					{
+						key: "check",
+						heading: "Check",
+						rowHeader: true,
+						cell: (r) =>
+							r.unit === null
+								? `${LEVEL_NAMES[r.level]}, year-end check`
+								: `${LEVEL_NAMES[r.level]}, ${fillText(r.unit, name)}`,
+					},
+					{ key: "subject", heading: "Subject", cell: (r) => SUBJECT_NAMES[r.subject] },
+					...(["got-it", "emerging", "not-yet"] as const).map((status) => ({
+						key: status,
+						heading: STATUS_LABEL[status],
+						numeric: true,
+						cell: (r: (typeof checks)[number]) => String(r.counts[status]),
+					})),
+					{
+						key: "marked",
+						heading: "Asked",
+						numeric: true,
+						cell: (r) =>
+							`${r.counts["got-it"] + r.counts.emerging + r.counts["not-yet"]} of ${r.of}`,
+					},
+				],
+			}),
+			checks.length > 0 &&
+				sx(h.p, undefined, ps.small, ps.muted).children(
+					"The number of questions, marked at home by the grown-up who teaches. The latest answer this school year counts.",
+				),
 			sx(h.div, undefined, styles.noPrint).children(
 				sx(h.h2, undefined, ps.sectionTitle).children("Add something you did"),
 				sx(h.form, undefined, styles.form)
@@ -334,7 +395,7 @@ export const RecordsPageNoDeps = Html.component({
 					),
 				model.problem !== null && Callout(h, { tone: "warning" }, model.problem),
 			),
-			sx(h.h2, undefined, ps.sectionTitle).children("Day by day"),
+			sx(h.h2, undefined, ps.sectionTitle, styles.newPage).children("Day by day"),
 			model.removed !== null &&
 				sx(h.div, undefined, styles.noPrint)
 					.key("removed")

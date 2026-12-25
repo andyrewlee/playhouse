@@ -209,7 +209,19 @@ It isn't your fault, and it isn't theirs.`,
 
 1. Search for your state's name with "department of education home school". Use the state's own site, which usually ends in **.gov**. Lists on other websites are often out of date.
 2. Look for the answers to these: Do I have to tell anyone, and by when? How many days or hours? Which subjects? Is there a test or a review? What must I keep? Does the grown-up need any qualification?
-3. If your child is in school now, ask how to withdraw them properly, in writing. Don't just stop going.
+3. If your child is in school now, ask how to withdraw them properly, in writing. Don't just stop going. The order can matter: North Carolina says to wait until the state has your notice before you withdraw.
+4. If you move to another state, start again. The old rules don't come with you.
+
+**What states ask for.** Yours may want none of these, some or all:
+
+- **Notice.** A form or letter that says you teach at home. North Carolina wants it at least five business days before you begin. Pennsylvania wants signed papers before you begin, and then by August 1 every year.
+- **Subjects.** A list you must teach, or a plan you write. Texas asks for a course of study that includes good citizenship. Pennsylvania asks for your goals in each subject.
+- **Days or hours.** North Carolina asks for a regular schedule over at least nine months of the year.
+- **Records.** Attendance, vaccination papers, or a folder of work. In Pennsylvania a qualified evaluator looks at the child's work each year.
+- **Testing.** See **If your state asks for a test**, below.
+- **The grown-up's schooling.** Pennsylvania and North Carolina ask for a high school diploma or its equal.
+
+These are examples from the states' own pages, opened in December 2026: [North Carolina](https://www.doa.nc.gov/divisions/non-public-education/home-schools/requirements-recommendations), [Pennsylvania](https://www.pa.gov/agencies/education/resources/policies-acts-and-laws/basic-education-circulars-becs/purdons-statutes/home-education-program) and [Texas](https://tea.texas.gov/texas-schools/general-information/finding-a-school-for-your-child/home-schooling). Rules change, so go by your own state's page.
 
 **We keep the records as you go.** Each tick on Today adds to your [School records](#/records): days, hours by subject and what was taught. Print it whenever you're asked. Also keep a folder with a few pages of real work from each month, dated. It's proof, and one day it will be a treasure.
 
@@ -267,6 +279,72 @@ One test is a small part of a year. See which parts were low, and go back to tho
 - [South Dakota, estimated testing times](https://doe.sd.gov/assessment/documents/16-ETimes.pdf)
 
 All opened in December 2026.`,
+	},
+	{
+		id: "school",
+		title: "Going back to school",
+		markdown: `Plans change, and a child can go back to school. Call the school as soon as you think it may happen. Ask for the office that enrolls new students, and say your child has been learning at home.
+
+**Ask four things:**
+
+1. What papers do you need from us?
+2. Who decides the grade and the classes, and how?
+3. Will there be a test? In what, and when?
+4. What is the class working on now in math and in reading?
+
+## How schools choose a grade
+
+The school or the district usually decides, not you and not Playhouse. How they do it differs:
+
+- **Texas** says districts may look at transcripts, what was taught, the child's work, or a test.
+- **North Carolina** says the principal has the final word, and most often uses last year's test scores.
+- **Indiana** leaves it to the school, which may go by age, by what the child can do, or by a test.
+- **Maine** says the grade should fit what the child has achieved. Staff look at what was finished, talk with the parent, and test if they need to.
+
+For a child of 5 or 6, age may settle it, so ask for the cut-off date.
+
+## What to bring
+
+- **The school's own list.** Often this is proof of your address, proof of who your child is, and vaccination records or an exemption.
+- **Your [records from Playhouse](#/records).** They show days, hours, what was taught and how the checks went. Print one for each school year and write your child's full name on it. The long day-by-day list starts on its own page at the end. Leave it out unless they ask.
+- **Five or six pieces of real work, with dates.** Two math pages that show the steps, one piece of writing from early in the year and one from now, and something from science or history. Choose work your child did alone.
+- **A list of books** your child has read this year.
+- **What your state gave you or asked for:** your notice, and any test scores.
+- **Reports about extra help,** if your child has had an evaluation or a plan at school.
+
+Playhouse isn't a school. What you print is your own record, not an official report card, and you marked the checks yourself. That is why the real work matters.
+
+## What to say
+
+Keep it to two minutes. Something like this, with your own facts:
+
+"We've taught at home since last September, with a full Grade 4 course. The math and English follow the Common Core standards. They finished 9 of the math units and are secure with fractions. They're still working on long division. They read about 40 minutes a day. Here is the record, and here is some of their work. What else would help you place them?"
+
+Say what is still hard. It helps the teacher, and it makes the rest easier to believe.
+
+## If the grade seems wrong
+
+Ask what they based it on, and show work that says something different. Ask if one subject can be changed and not the whole grade. If they say no, ask when they will look again, and who you can go to next.
+
+## Before the first day
+
+- Practice what the class is doing now, 20 minutes a day.
+- Visit, meet the teacher, and find the bathroom and the lunch room.
+- Try a few things that are new after home: working alone for 20 minutes, waiting for a turn, asking a teacher for help.
+- If you gave a state or district notice that you teach at home, ask if they need to know you've stopped.
+
+A child may be ahead in one thing and behind in another. That is true of children in every class.
+
+**High school is different,** because there the classes count for credit. In Grade 8, read [After Grade 8](#/level/g8?at=after-grade-8) by the winter. If your child has already begun high school work at home, ask the school which credits it will take before you count on any.
+
+## Where this comes from
+
+- [Texas, enrollment in public school](https://tea2.tea.texas.gov/about-tea/contact-us/general-inquiry/enrollment-public-school)
+- [North Carolina, home school to public school](https://www.doa.nc.gov/divisions/non-public-education/home-schools/faqs/home-public-transition)
+- [Indiana, when the homeschooled child returns](https://www.in.gov/doe/students/homeschool-information/when-the-homeschooled-child-returns-to-public-school)
+- [Maine, Title 20-A, section 5022](https://legislature.maine.gov/legis/statutes/20-a/title20-Asec5022.html)
+
+All opened in December 2026. Your state may do it another way.`,
 	},
 	{
 		id: "friends",
