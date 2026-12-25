@@ -46,7 +46,7 @@ About 10 minutes.
 
 ### Step 2. Work out: a price for waiting (8 min)
 
-**Do:** You save $100 at 10 percent a year and leave it alone. (That's a high rate, picked because it's easy.) Your child works out years 1, 2 and 3.
+**Do:** You save $100 at 10 percent a year and leave it alone. (That's a high rate, picked because it's easy. 10 percent means 10 out of every 100, so it's 10 cents on each dollar, or the amount divided by 10.) Your child works out years 1, 2 and 3.
 
 **Say:** "Will it grow by the same amount every year?"
 

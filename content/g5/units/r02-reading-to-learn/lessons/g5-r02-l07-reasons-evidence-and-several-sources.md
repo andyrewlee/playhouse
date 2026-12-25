@@ -124,7 +124,7 @@ Reread the letter and the sources together, with your child reading the letter a
 
 1. Monarch butterflies need more milkweed.
 2. Monarch caterpillars can eat only milkweed; milkweed has disappeared from many places.
-3. Fields and roadsides have been plowed, paved over or mowed; monarchs have covered much less forest in their winter home in Mexico in most recent winters than in the 1990s.
+3. Fields and roadsides have been plowed, paved over or mowed. (The smaller area of forest that monarchs cover in winter shows that there are fewer monarchs. It supports the first point, but it doesn't show where the milkweed went.)
 4. The school is a good place to help.
 5. Oak Hill School planted a milkweed patch two years ago, and last summer students counted 38 monarch caterpillars on it.
 6. "Everybody knows butterflies are the most loved insects in the world." No one could check it, and it doesn't support either point.

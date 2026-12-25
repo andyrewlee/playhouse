@@ -77,8 +77,8 @@
     },
     {
       "id": "g3-m06-check-09",
-      "prompt": "Write 2/3 __ 2/8. Say: 'Write >, = or < in the blank. Explain why.'",
-      "lookFor": ">, because both fractions have 2 parts, and thirds are bigger parts than eighths.",
+      "prompt": "Write 3/6 __ 3/8. Say: 'Write >, = or < in the blank. Explain why.'",
+      "lookFor": ">, because both fractions have 3 parts, and sixths are bigger parts than eighths.",
       "ifNotYet": "Revisit g3-m06-l06. Play Who Got More? from that lesson, asking 'same size parts, or same number of parts?' before each comparison, for a week, then ask again.",
       "standards": ["3.NF.A.3.d"],
       "lessons": ["g3-m06-l06"]
@@ -133,8 +133,8 @@
     },
     {
       "id": "g3-m06-check-m2",
-      "prompt": "Give your child two copies of the sixths strip. Say: 'Shade 2/6 on one strip and 5/6 on the other. What does each number in 5/6 mean? Which fraction is greater? Write it with a sign.'",
-      "lookFor": "2 parts and 5 parts shaded; 5/6 means 5 parts of size 1/6; and 2/6 < 5/6 (or 5/6 > 2/6) because the parts are the same size and 5 is more parts. Does your child explain with the parts, not just the numbers?",
+      "prompt": "Give your child two copies of the sixths strip. Say: 'Shade 1/6 on one strip and 4/6 on the other. What does each number in 4/6 mean? Which fraction is greater? Write it with a sign.'",
+      "lookFor": "1 part and 4 parts shaded; 4/6 means 4 parts of size 1/6; and 1/6 < 4/6 (or 4/6 > 1/6) because the parts are the same size and 4 is more parts. Does your child explain with the parts, not just the numbers?",
       "ifNotYet": "Revisit g3-m06-l02 and g3-m06-l06. For a week, build two fractions with the same denominator each day, say what each number means, and compare them with a sign. Then try the item again.",
       "standards": ["3.NF.A.1", "3.NF.A.3.d"],
       "lessons": ["g3-m06-l02", "g3-m06-l06"]

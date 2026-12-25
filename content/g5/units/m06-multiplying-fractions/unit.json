@@ -8,24 +8,24 @@
   "checks": [
     {
       "id": "g5-m06-check-01",
-      "prompt": "Say: '3 pizzas are shared equally by 4 friends. How much pizza does each friend get? Write it as a division and as a fraction.'",
-      "lookFor": "3 ÷ 4 = 3/4 of a pizza each. Your child cuts or draws each pizza in fourths and gives each friend one fourth of every pizza, which makes 3 fourths.",
+      "prompt": "Say: '5 granola bars are shared equally by 8 kids. How much does each kid get? Write it as a division and as a fraction.'",
+      "lookFor": "5 ÷ 8 = 5/8 of a bar each. Your child cuts or draws each bar in eighths and gives each kid one eighth of every bar, which makes 5 eighths.",
       "ifNotYet": "Revisit g5-m06-l01. Share paper pizzas among stuffed animals a few times a week, writing the division and the fraction for every share, then ask again on a new day.",
       "standards": ["5.NF.B.3", "MP4"],
       "lessons": ["g5-m06-l01"]
     },
     {
       "id": "g5-m06-check-02",
-      "prompt": "Say: 'What is (2/3) × 6? Show me with a drawing or with beans.'",
-      "lookFor": "4. Six split into 3 equal parts makes parts of 2, and 2 of those parts make 4. Or 2 × 6 = 12 and 12 ÷ 3 = 4.",
+      "prompt": "Say: 'What is (3/5) × 10? Show me with a drawing or with beans.'",
+      "lookFor": "6. Ten split into 5 equal parts makes parts of 2, and 3 of those parts make 6. Or 3 × 10 = 30 and 30 ÷ 5 = 6.",
       "ifNotYet": "Revisit g5-m06-l02. Split a pile of beans into equal groups and take some of the groups, saying 'split into 3, take 2' out loud. Do one a day for a week, then ask again.",
       "standards": ["5.NF.B.4.a", "MP4"],
       "lessons": ["g5-m06-l02"]
     },
     {
       "id": "g5-m06-check-03",
-      "prompt": "Draw a unit square cut into 3 rows of 3 small squares. Say: 'A rectangle is 4/3 units long and 2/3 unit wide. Tile it with these small squares. What is its area? Show that multiplying the sides gives the same answer.'",
-      "lookFor": "8/9 square unit: the rectangle is 4 small squares by 2 small squares, 8 tiles, and each tile is 1/9 of the unit square. 4/3 × 2/3 = 8/9.",
+      "prompt": "Draw a unit square cut into 3 rows of 3 small squares. Say: 'A rectangle is 5/3 units long and 2/3 unit wide. Tile it with these small squares. What is its area? Show that multiplying the sides gives the same answer.'",
+      "lookFor": "10/9 square units, or 1 1/9: the rectangle is 5 small squares by 2 small squares, 10 tiles, and each tile is 1/9 of the unit square. 5/3 × 2/3 = 10/9.",
       "ifNotYet": "Revisit g5-m06-l04. Count how many small squares fill the unit square before tiling anything. Play Tile Count from that lesson for a week, then ask again.",
       "standards": ["5.NF.B.4.b", "MP4"],
       "lessons": ["g5-m06-l04"]
@@ -40,33 +40,33 @@
     },
     {
       "id": "g5-m06-check-05",
-      "prompt": "Give your child a sheet of paper and two colored pencils. Say: 'Fold and shade to show (1/2) × (3/4). What fraction of the paper is shaded twice?'",
-      "lookFor": "3/8. Your child shades 3 of 4 columns, then shades half the paper in rows across them, and counts 3 double-shaded pieces out of 8.",
+      "prompt": "Give your child a sheet of paper and two colored pencils. Say: 'Fold and shade to show (1/2) × (3/5). What fraction of the paper is shaded twice?'",
+      "lookFor": "3/10. Your child shades 3 of 5 columns, then shades half the paper in rows across them, and counts 3 double-shaded pieces out of 10.",
       "ifNotYet": "Revisit g5-m06-l03. Fold one paper a day for a week, always shading the second fraction across the first, and count the small pieces before the double-shaded ones. Then ask again.",
       "standards": ["5.NF.B.4.a", "MP7"],
       "lessons": ["g5-m06-l03"]
     },
     {
       "id": "g5-m06-check-06",
-      "prompt": "Say: 'A pancake recipe needs 2/3 cup of milk. You make 1 1/2 batches. How much milk do you need? Show it with a model or an equation.'",
-      "lookFor": "1 cup. One batch is 2/3 cup and half a batch is 1/3 cup, so 1 cup. Or 3/2 × 2/3 = 6/6 = 1.",
-      "ifNotYet": "Revisit g5-m06-l06. Measure it with real cups of water: one batch, then half a batch. Play Batch Roll from the unit's activities for a week, then ask again.",
+      "prompt": "Say: 'A soup recipe needs 3/4 cup of rice. You make 1 1/3 batches. How much rice do you need? Show it with a model or an equation.'",
+      "lookFor": "1 cup. One batch is 3/4 cup and a third of a batch is 1/4 cup, so 1 cup. Or 4/3 × 3/4 = 12/12 = 1.",
+      "ifNotYet": "Revisit g5-m06-l06. Measure it with real cups of water: one batch, then a third of a batch. Play Batch Roll from the unit's activities for a week, then ask again.",
       "standards": ["5.NF.B.6", "MP1"],
       "lessons": ["g5-m06-l06"]
     },
     {
       "id": "g5-m06-check-07",
-      "prompt": "Say: 'A 50-pound bag of rice is shared equally into 8 smaller bags. How many pounds go in each bag? Between which two whole numbers is your answer?'",
-      "lookFor": "50/8 pounds, which is 6 2/8 or 6 1/4 pounds (6.25 counts too), between 6 and 7. 8 × 6 = 48, and the 2 pounds left are shared into eighths.",
-      "ifNotYet": "Revisit g5-m06-l01. Ask 'What times 8 is close to 50 without going over?' first, then share what is left. Do one sharing story a day for a week, then ask again.",
+      "prompt": "Say: '45 pounds of apples are shared equally into 6 boxes. How many pounds go in each box? Between which two whole numbers is your answer?'",
+      "lookFor": "45/6 pounds, which is 7 3/6 or 7 1/2 pounds (7.5 counts too), between 7 and 8. 6 × 7 = 42, and the 3 pounds left are shared into sixths.",
+      "ifNotYet": "Revisit g5-m06-l01. Ask 'What times 6 is close to 45 without going over?' first, then share what is left. Do one sharing story a day for a week, then ask again.",
       "standards": ["5.NF.B.3", "MP1"],
       "lessons": ["g5-m06-l01"]
     },
     {
       "id": "g5-m06-check-08",
-      "prompt": "Say: 'What is (3/4) × 5? Write it as a fraction and as a mixed number, and tell me a story that matches.'",
-      "lookFor": "15/4 = 3 3/4. The story can be 3/4 of 5 things (5 cups of juice and you drink 3/4 of them) or 5 groups of 3/4 (5 bags with 3/4 pound in each). Your child may use 3 × 5 ÷ 4 or draw 5 bars split into fourths.",
-      "ifNotYet": "Revisit g5-m06-l02. Draw 5 bars, split each into fourths and shade 3 fourths of each, then count the fourths. Do one drawing a day for a week, then ask again.",
+      "prompt": "Say: 'What is (3/5) × 6? Write it as a fraction and as a mixed number, and tell me a story that matches.'",
+      "lookFor": "18/5 = 3 3/5. The story can be 3/5 of 6 things (6 cups of juice and you drink 3/5 of them) or 6 groups of 3/5 (6 bags with 3/5 pound in each). Your child may use 3 × 6 ÷ 5 or draw 6 bars split into fifths.",
+      "ifNotYet": "Revisit g5-m06-l02. Draw 6 bars, split each into fifths and shade 3 fifths of each, then count the fifths. Do one drawing a day for a week, then ask again.",
       "standards": ["5.NF.B.4.a", "MP2"],
       "lessons": ["g5-m06-l02"]
     },
@@ -80,33 +80,33 @@
     },
     {
       "id": "g5-m06-check-10",
-      "prompt": "Say: 'What is (2/3) × (4/5)? Fold or draw it. Why is the bottom number 15?'",
-      "lookFor": "8/15. The paper is cut into 3 rows and 5 columns, 15 equal pieces, and 2 rows of 4 pieces are shaded twice, so 8 of 15.",
-      "ifNotYet": "Revisit g5-m06-l03. Fold a paper into thirds one way and fifths the other way and count the pieces together. Fold one product a day for a week, then ask again.",
+      "prompt": "Say: 'What is (3/4) × (3/5)? Fold or draw it. Why is the bottom number 20?'",
+      "lookFor": "9/20. The paper is cut into 4 rows and 5 columns, 20 equal pieces, and 3 rows of 3 pieces are shaded twice, so 9 of 20.",
+      "ifNotYet": "Revisit g5-m06-l03. Fold a paper into fourths one way and fifths the other way and count the pieces together. Fold one product a day for a week, then ask again.",
       "standards": ["5.NF.B.4.a", "MP7"],
       "lessons": ["g5-m06-l03"]
     },
     {
       "id": "g5-m06-check-11",
-      "prompt": "Say: 'A rug is 2 1/2 meters long and 1 1/2 meters wide. Tile it with squares that are half a meter on each side. What is its area?'",
-      "lookFor": "15/4 = 3 3/4 square meters. The rug is 5 squares by 3 squares, 15 tiles, and 4 tiles make 1 square meter. 5/2 × 3/2 = 15/4.",
+      "prompt": "Say: 'A rug is 3 1/2 meters long and 2 1/2 meters wide. Tile it with squares that are half a meter on each side. What is its area?'",
+      "lookFor": "35/4 = 8 3/4 square meters. The rug is 7 squares by 5 squares, 35 tiles, and 4 tiles make 1 square meter. 7/2 × 5/2 = 35/4.",
       "ifNotYet": "Revisit g5-m06-l04. Draw a square meter as 2 by 2 small squares first, then tile the rug. Do one tiling a day for a week, then ask again.",
       "standards": ["5.NF.B.4.b", "MP4"],
       "lessons": ["g5-m06-l04"]
     },
     {
       "id": "g5-m06-check-12",
-      "prompt": "Say: 'A path is 3 1/2 miles long. Jo walks 2/3 of it. How far does Jo walk? Estimate first.'",
-      "lookFor": "2 1/3 miles. The estimate: less than 3 1/2 miles and more than half of it, so about 2 miles. Then 2/3 × 7/2 = 14/6 = 2 1/3, or 2/3 of 3 is 2 and 2/3 of 1/2 is 1/3.",
+      "prompt": "Say: 'A path is 2 1/2 miles long. Jo walks 2/3 of it. How far does Jo walk? Estimate first.'",
+      "lookFor": "1 2/3 miles. The estimate: less than 2 1/2 miles and more than half of it, so about 1 1/2 miles. Then 2/3 × 5/2 = 10/6 = 1 2/3, or 2/3 of 2 is 1 1/3 and 2/3 of 1/2 is 1/3.",
       "ifNotYet": "Revisit g5-m06-l06. Rename the mixed number as a fraction before multiplying, and estimate before every problem. Do one story a day for a week, then ask again.",
       "standards": ["5.NF.B.6", "MP1"],
       "lessons": ["g5-m06-l06"]
     },
     {
       "id": "g5-m06-check-13",
-      "prompt": "Write 3/5 = 12/20. Say: 'These fractions are equal. Show me what we multiplied 3/5 by, and why that doesn't change its value.'",
-      "lookFor": "3/5 × 4/4 = 12/20, and 4/4 is 1. Multiplying by 1 keeps a number the same size.",
-      "ifNotYet": "Revisit g5-m06-l05. Fold a strip showing 3/5, then fold each fifth into 4 and count twentieths. Do one pair of equal fractions a day for a week, then ask again.",
+      "prompt": "Write 3/4 = 9/12. Say: 'These fractions are equal. Show me what we multiplied 3/4 by, and why that doesn't change its value.'",
+      "lookFor": "3/4 × 3/3 = 9/12, and 3/3 is 1. Multiplying by 1 keeps a number the same size.",
+      "ifNotYet": "Revisit g5-m06-l05. Fold a strip showing 3/4, then fold each fourth into 3 and count twelfths. Do one pair of equal fractions a day for a week, then ask again.",
       "standards": ["5.NF.B.5.b", "MP7"],
       "lessons": ["g5-m06-l05"]
     },
@@ -136,8 +136,8 @@
     },
     {
       "id": "g5-m06-check-m3",
-      "prompt": "For your child to work alone, in writing, with no hints: A garden is 2 1/2 meters long and 1 1/3 meters wide. Bea says the area is 2 × 1 + 1/2 × 1/3 = 2 1/6 square meters. A. Draw the garden and cut it into four pieces, at 2 meters and at 1 meter. B. Which pieces did Bea leave out? C. What is the area?",
-      "lookFor": "A: The pieces are 2 by 1, 1/2 by 1, 2 by 1/3 and 1/2 by 1/3. B: 1/2 × 1 = 1/2 and 2 × 1/3 = 2/3. C: 2 + 1/2 + 2/3 + 1/6 = 3 1/3 square meters. Or 5/2 × 4/3 = 20/6 = 3 1/3.",
+      "prompt": "For your child to work alone, in writing, with no hints: A garden is 3 1/2 meters long and 1 1/4 meters wide. Bea says the area is 3 × 1 + 1/2 × 1/4 = 3 1/8 square meters. A. Draw the garden and cut it into four pieces, at 3 meters and at 1 meter. B. Which pieces did Bea leave out? C. What is the area?",
+      "lookFor": "A: The pieces are 3 by 1, 1/2 by 1, 3 by 1/4 and 1/2 by 1/4. B: 1/2 × 1 = 1/2 and 3 × 1/4 = 3/4. C: 3 + 1/2 + 3/4 + 1/8 = 4 3/8 square meters. Or 7/2 × 5/4 = 35/8 = 4 3/8.",
       "ifNotYet": "Revisit g5-m06-l04 and g5-m06-l06. Draw one rectangle with mixed-number sides a day, cut it into four pieces, and write each area in its piece.",
       "standards": ["5.NF.B.4.b", "5.NF.B.6"],
       "lessons": ["g5-m06-l04", "g5-m06-l06"]
