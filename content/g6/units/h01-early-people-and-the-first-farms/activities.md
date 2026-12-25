@@ -43,7 +43,7 @@ Each person is a village, sitting in a line across the room. The first village h
 Your child makes one large map with layers that answers the unit's question: Why did people stop wandering?
 
 - **Day 1: Plan and draw the base.** Choose the world, or just the Fertile Crescent. Draw the land and water, and decide on three layers. One must be about people and one about the environment, such as rain, rivers or the old shoreline.
-- **Day 2: Add layers and labels.** Each layer gets its own sheet, color and key. Add four short labels that explain, each starting with a cause: "Because the ice had melted..." Add one label called *What we don't know*.
+- **Day 2: Add layers and labels.** Each layer gets its own sheet, its own color or pattern, and a key. Add four short labels that explain, each starting with a cause: "Because the ice had melted..." Add one label called *What we don't know*.
 - **Day 3: Lift the layers.** Your child shows the map to a visitor, one layer at a time, and explains what each one adds. The visitor picks an empty place on the map and asks, "What about here?"
 
 | What to look for | Getting there | Strong work |

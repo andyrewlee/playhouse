@@ -80,15 +80,15 @@ About 10 minutes.
 
 **Do:** Plot each set of points and join them.
 
-- *Rain line, in green:* (36, 31.5), (37, 34), (38.5, 36), (41, 36), (43, 35.5), (45, 34.5), (46.5, 33), (48, 31.5)
+- *Rain line, in green, dashed:* (36, 31.5), (37, 34), (38.5, 36), (41, 36), (43, 35.5), (45, 34.5), (46.5, 33), (48, 31.5)
 - *Euphrates, in blue:* (39, 39), (38, 37), (38.5, 36), (40, 35.5), (42.5, 34), (44, 33), (45.5, 31.5), (47.5, 31)
 - *Tigris, in blue:* (40, 38), (42, 37), (43, 36.5), (44, 34), (44.5, 33.5), (46, 32.5), (47.5, 31)
 
-Outside the green arch, to the west and north, it is wetter. Inside, to the south, it is dry. Shade the dry side yellow.
+Outside the dashed arch, to the west and north, it is wetter. Inside, to the south, it is dry. Shade the dry side yellow, or with slanting lines. Write the name on each line, so nobody has to rely on the colors.
 
 **Say:** "Were you right about the villages? What about the cities?"
 
-**Your child:** Is usually startled that the biggest cities are in the desert. Wait. "How could thousands of people eat, where it hardly rains?" The blue lines give it away.
+**Your child:** Is usually startled that the biggest cities are in the desert. Wait. "How could thousands of people eat, where it hardly rains?" The rivers give it away.
 
 ### Step 5. Record: make it a real map (9 min)
 
@@ -96,7 +96,7 @@ Outside the green arch, to the west and north, it is wetter. Inside, to the sout
 
 **Say:** "I'll give you one more fact. Jericho's own valley gets very little rain, but it has a big spring. How will you show that?"
 
-**Your child:** Might move the dot. "Is the place wrong, or is our line too simple?" A small blue mark and a note solve it. Abu Hureyra, right on the line, is worth a sentence too.
+**Your child:** Might move the dot. "Is the place wrong, or is our line too simple?" A small S for spring and a note solve it. Abu Hureyra, right on the line, is worth a sentence too.
 
 ## Reading passage
 
@@ -126,7 +126,7 @@ Of course, 10,000 pale bumps are not 10,000 answers. From space, nobody can tell
 
 **Say:** "What was the pattern? What was the surprise?"
 
-**Your child:** Often puts the cities in the green part. "What did they need that the villages didn't?"
+**Your child:** Often puts the cities on the rainy side. "What did they need that the villages didn't?"
 
 ### Step 2. Read: Buckets from Space (13 min)
 
@@ -190,7 +190,7 @@ Put the map and passage away. Problems 3 to 6 use a new, made-up map, which is o
 
 ## Common mistakes and fixes
 
-- **"Cities grow where the land is best."** We expect big things in good places. Point to Uruk in the yellow. "Was the land good, or did people *make* it good?"
+- **"Cities grow where the land is best."** We expect big things in good places. Point to Uruk on the dry side. "Was the land good, or did people *make* it good?"
 - **"An empty space on the map means nobody was there."** A map looks complete. Rub out one dot, and ask whether the village just vanished. Then recall the lost camps under the sea from lesson 2.
 - **"The rain line is a real line."** It is drawn with a pencil, after all. Ask what would happen to a farm one step on the wrong side of it, in a wet year and in a dry one.
 

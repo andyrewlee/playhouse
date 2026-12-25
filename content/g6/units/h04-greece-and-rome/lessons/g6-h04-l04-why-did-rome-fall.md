@@ -136,7 +136,7 @@ The boy with two big names stands exactly between these two views. If we ask whe
 
 **Say:** "Use 'because', 'which led to' and 'even so' at least once."
 
-**Your child:** Lists causes like groceries. "Which one pushed the others?"
+**Your child:** Lists causes like groceries. "Which one pushed the others?" If writing is slow, stop after the first paragraph. The rival view can be said aloud today and written tomorrow.
 
 ## Day 3: Show what you know
 

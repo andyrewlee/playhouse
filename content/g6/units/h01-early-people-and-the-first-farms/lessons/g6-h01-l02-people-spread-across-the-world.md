@@ -45,7 +45,7 @@ About 15 minutes.
 
 ### Step 2. Test: where did the sea go? (12 min)
 
-**Do:** In the dish, press two lumps of clay into high ground on either side. Join them with a low, flat ridge. Pour in water until the ridge is about a fingertip deep. Ask for a prediction, then let your child move water into the cup, a spoonful at a time. The cup is the ice on land.
+**Do:** In the dish, press two lumps of clay into high ground on either side. Join them with a low, flat ridge. Pour in water until it only just covers the ridge. (Any deeper and you'll be spooning all morning.) Ask for a prediction, then let your child move water into the cup, a spoonful at a time. The cup is the ice on land.
 
 **Say:** "I'm not adding any land. What do you think will happen if I turn some sea into ice?"
 
@@ -187,7 +187,7 @@ Put the map and passage away. Keep a blank map or a globe on the table for probl
 
 **You need:** blue paper or a blanket for the sea, 9 plates or sheets of paper as islands in 3 rows, a die, 24 beans, sticky notes in two colors
 
-Lay the islands in three rows: near, middle and far. You share one home shore. Each player starts with 12 beans, which are food. On your turn, name an empty island, load as many beans as you like, and roll. The near row needs a total of 3 or more, the middle row 5, the far row 8. Every bean you load adds 1 to the roll. If you make it, stick your color on the island and spend the beans you loaded. If you miss, you turn back and lose 1 bean. Once you hold an island, the next row out needs 2 less for you. Take up to 6 turns each. Near islands score 1, middle 2, far 4. The top score wins. Will you load up for one long voyage, or hop?
+Lay the islands in three rows: near, middle and far. You share one home shore. Each player starts with 12 beans, which are food. On your turn, name an empty island, load as many beans as you like, and roll. The near row needs a total of 3 or more, the middle row 5, the far row 8. Every bean you load adds 1 to the roll. If you make it, stick a note with your initial on the island and spend the beans you loaded. If you miss, you turn back and lose 1 bean. Once you hold an island, the next row out needs 2 less for you. Take up to 6 turns each. Near islands score 1, middle 2, far 4. The top score wins. Will you load up for one long voyage, or hop?
 
 ### String of Generations (10 min)
 

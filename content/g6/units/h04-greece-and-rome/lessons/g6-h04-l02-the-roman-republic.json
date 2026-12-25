@@ -29,7 +29,7 @@
       "id": "g6-h04-l02-c1",
       "prompt": "Say: 'A Roman consul wants a war that nobody else wants. Who can get in his way? Now do the same for a U.S. president who wants a new law.'",
       "lookFor": "Rome: the other consul, a tribune's veto, the end of his year. U.S.: only Congress can pass laws, and the courts can strike down a law that breaks the Constitution.",
-      "ifNotYet": "Draw one office a day with one green arrow for what it can do and one red arrow for who can stop it.",
+      "ifNotYet": "Draw one office a day with one arrow for what it can do and one barred arrow for who can stop it.",
       "standards": ["D2.Civ.4.6-8"],
       "milestone": "Explains powers and limits of branches and officials here and elsewhere."
     },
@@ -56,7 +56,7 @@
           { "type": "problem", "text": "How is the president's veto different from a tribune's?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "How did the Roman Senate differ from the U.S. Senate? Give one way.", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "The made-up republic of Calda has one leader for life, a council that the leader picks, and a court that the leader can dismiss. Name two missing checks. Suggest one change, and say what problem that change might cause.", "answer": "lines", "lines": 4 },
-          { "type": "problem", "text": "Draw a map of power for Rome with four boxes and at least two red arrows for **can stop**.", "answer": "space", "space": 2.4 }
+          { "type": "problem", "text": "Draw a map of power for Rome with four boxes and at least two arrows marked **can stop**.", "answer": "space", "space": 2.4 }
         ]
       }
     ]
@@ -95,7 +95,7 @@
         "answer": 0,
         "hints": [
           "Why did Romans want two consuls and not one?",
-          "On your map, where do the red arrows between the consuls point?"
+          "On your map, where do the stop arrows between the consuls point?"
         ]
       },
       {

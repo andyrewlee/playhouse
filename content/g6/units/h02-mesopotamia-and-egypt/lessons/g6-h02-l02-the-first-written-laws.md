@@ -62,7 +62,7 @@ About 10 minutes.
 
 ### Step 3. Sort: what is each law for? (9 min)
 
-**Do:** Your child marks each case with a color for its purpose: *protects someone weaker*, *keeps work and trade honest*, *protects rank*. Some need two.
+**Do:** Your child marks each case with a letter for its purpose, in color if they like: W, *protects someone weaker*; H, *keeps work and trade honest*; R, *protects rank*. Some need two.
 
 **Say:** "Which purpose would the king boast about? Which one would he keep quiet?"
 

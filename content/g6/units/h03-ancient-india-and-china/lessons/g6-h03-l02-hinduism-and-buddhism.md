@@ -153,7 +153,7 @@ It is possible to understand this without sharing the belief. Many families keep
 
 ## Day 3: Show what you know
 
-Put the circles, slips and edict away. Remind your child to write "Hindus believe" or "Buddhists believe" where it fits.
+Put the circles, slips and edict away. Remind your child to write "Hindus believe" or "Buddhists believe" where it fits. Names spelled by ear are fine if you can tell who or what is meant.
 
 1. Who was Siddhartha Gautama? What do Buddhists call him, and what does the name mean?
 2. Name one belief that many Hindus and many Buddhists share, and one way the two religions differ.

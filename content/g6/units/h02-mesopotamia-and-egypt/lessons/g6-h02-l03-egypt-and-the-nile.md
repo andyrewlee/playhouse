@@ -37,11 +37,11 @@ About 10 minutes.
 
 ### Step 1. Hook: five squares (5 min)
 
-**Do:** Give your child the 10 by 10 grid. "This is all the land in Egypt. Color the part where people can farm." When they've finished, say that about 4 or 5 squares is right. Rub out the rest.
+**Do:** Give your child the 10 by 10 grid. "This is all the land in Egypt. In plain pencil, shade the part where people can farm." When they've finished, say that about 4 or 5 squares is right. Rub out the rest.
 
 **Say:** "Everyone lives in five squares. Where do you think those squares are?"
 
-**Your child:** Often colors a third of it. Many guess a block in the middle. Show them a map: the squares are a string, and at the top it opens into a fan, the delta. "What does living in a string do to a country?" Boats, one long line of neighbors, and one king who can reach everybody by river.
+**Your child:** Often shades a third of it. Many guess a block in the middle. Show them a map: the squares are a string, and at the top it opens into a fan, the delta. "What does living in a string do to a country?" Boats, one long line of neighbors, and one king who can reach everybody by river.
 
 ### Step 2. Build: a year on a plate (10 min)
 

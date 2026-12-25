@@ -47,7 +47,7 @@ About 10 minutes.
 
 ### Step 2. Build: a map of power (12 min)
 
-**Do:** Your child puts the four cards on the large sheet and draws arrows: green for *chooses*, blue for *advises or proposes*, red for *can stop*.
+**Do:** Your child puts the four cards on the large sheet and draws arrows: green for *chooses*, blue for *advises or proposes*, red for *can stop*. Put a short bar across the tip of each stop arrow, and a C or an A on the others, so the map can be read without the colors.
 
 - **Consuls:** two, elected for one year. Lead the army. Each can block the other.
 - **Senate:** former officials. Advises, handles money and foreign affairs.
@@ -56,7 +56,7 @@ About 10 minutes.
 
 **Say:** "Where's the king? If you wanted to be king, which arrow would you break first?"
 
-**Your child:** Often goes for the Senate. "Look at the red arrows. Who has the most?"
+**Your child:** Often goes for the Senate. "Look at the stop arrows. Who has the most?"
 
 ### Step 3. Predict and test: can it be stopped? (12 min)
 
@@ -122,7 +122,7 @@ How much of this is true? Historians doubt many of the details, and some doubt a
 
 ### Step 1. Remember: draw the brakes (6 min)
 
-**Do:** From memory your child redraws the four offices with only the red arrows.
+**Do:** From memory your child redraws the four offices with only the stop arrows.
 
 **Say:** "If a consul treats a farmer cruelly, who can help?"
 
@@ -163,9 +163,9 @@ The map, table and passage go away. Your child may draw boxes and arrows for any
 5. How is the president's veto different from a tribune's?
 6. How did the Roman Senate differ from the U.S. Senate? Give one way.
 7. The made-up republic of Calda has one leader for life, a council that the leader picks, and a court that the leader can dismiss. Name two missing checks. Suggest one change, and say what problem that change might cause.
-8. Draw a map of power for Rome with four boxes and at least two red arrows for *can stop*.
+8. Draw a map of power for Rome with four boxes and at least two arrows marked *can stop*.
 
-**Answer key:** 1. A state in which citizens choose officials to govern, and no king rules. They feared that one person would hold all the power. 2. Power: led the army or the state. Limit: such as one year only, or the other consul could block him. 3. Veto (stop) acts that would harm plebeians, the common people. 4. Congress, the president (executive branch), the courts. 5. Congress can overturn the president's veto with two thirds of each house. A tribune's veto couldn't be overturned in that way. 6. Such as Roman senators weren't elected to represent places, and formally they gave advice; U.S. senators are elected and pass laws. 7. Such as no elections or time limit, a council that isn't independent, a court that isn't independent. Change: such as a fixed term, which may lose a good leader; or an elected council, which may be slower. 8. Four boxes as in the lesson, with red arrows such as consul to consul and tribunes to consuls or Senate.
+**Answer key:** 1. A state in which citizens choose officials to govern, and no king rules. They feared that one person would hold all the power. 2. Power: led the army or the state. Limit: such as one year only, or the other consul could block him. 3. Veto (stop) acts that would harm plebeians, the common people. 4. Congress, the president (executive branch), the courts. 5. Congress can overturn the president's veto with two thirds of each house. A tribune's veto couldn't be overturned in that way. 6. Such as Roman senators weren't elected to represent places, and formally they gave advice; U.S. senators are elected and pass laws. 7. Such as no elections or time limit, a council that isn't independent, a court that isn't independent. Change: such as a fixed term, which may lose a good leader; or an elected council, which may be slower. 8. Four boxes as in the lesson, with stop arrows such as consul to consul and tribunes to consuls or Senate.
 
 ## If your child needs more support
 
@@ -206,7 +206,7 @@ Mix the slips and deal five to each player, with the rest in a pile. On your tur
 
 **You need:** paper, two colors
 
-Draw the map of power for your home: who can decide about bedtime, money, food, pets and guests? Add red arrows for who can stop it. Is there anything that nobody can stop? Agree on one new check that you'll all try for a week.
+Draw the map of power for your home: who can decide about bedtime, money, food, pets and guests? Add stop arrows for who can stop it. Is there anything that nobody can stop? Agree on one new check that you'll all try for a week.
 
 ## Connect to life
 
