@@ -61,73 +61,85 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "To see a population change, count and measure. Then do it again.", "show": [{ "text": "average" }, { "text": "percent" }, { "text": "spread" }] },
       {
         "type": "choose",
-        "say": "The average beak went from 9.2 mm to 9.7 mm in one generation. How big is the change?",
-        "options": [{ "text": "5 mm" }, { "text": "0.5 mm" }, { "text": "0.05 mm" }],
-        "answer": 1,
-        "hints": ["Take 9.2 away from 9.7.", "It's half a millimeter."]
-      },
-      {
-        "type": "choose",
-        "say": "The biggest fish are caught every year. After ten years, why are the fish smaller on average?",
-        "options": [
-          { "text": "Each fish shrank" },
-          { "text": "Fish learned to stay small" },
-          { "text": "Smaller fish were left to have young" }
-        ],
-        "answer": 2,
-        "hints": ["Did you ever change the number on a fish?", "Who were the parents each year?"]
-      },
-      {
-        "type": "order",
-        "say": "Put the steps for improving a design with a model in order.",
-        "items": [
-          { "text": "Say what a good result must be" },
-          { "text": "Run the model with your first rule" },
-          { "text": "Compare the numbers with your goal" },
-          { "text": "Change one thing and run it again" }
-        ],
-        "hints": ["You need a goal before you can tell if it worked.", "Change comes after you've looked at the numbers."]
-      },
-      {
-        "type": "choose",
-        "say": "Dark moths went from 15 of 75 to 45 of 75. What are the percents?",
-        "options": [
-          { "text": "20% to 60%" },
-          { "text": "15% to 45%" },
-          { "text": "25% to 75%" }
-        ],
+        "say": "Six fish have sizes 4, 5, 6, 7, 8 and 9. The three biggest are caught. What happens to the average size?",
+        "options": [{"text": "It falls from 6.5 to 5."}, {"text": "It falls from 6.5 to 3.5."}, {"text": "It stays at 6.5, because no fish shrank."}, {"text": "It rises to 8."}],
         "answer": 0,
-        "hints": ["15 of 75 is the same as 1 of 5.", "45 of 75 is the same as 3 of 5."]
+        "hints": [
+          "What is the total of all six, shared by six?",
+          "Which fish are left, and what is their average?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "After ten years of catching the biggest, the fish are smaller on average. A friend says, \"Then each fish must have shrunk.\" What is the best reply?",
+        "options": [{"text": "Yes, from being chased."}, {"text": "No, the scale is wrong."}, {"text": "No. The small ones were left to have young, and the young took after them."}, {"text": "Yes, but only the old ones."}],
+        "answer": 2,
+        "hints": [
+          "Who were the parents each year?",
+          "Did any fish's own size have to change?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The average beak grew from 9.2 mm to 9.7 mm. About what percent change is that?",
+        "options": [{"text": "0.5%"}, {"text": "5.4%"}, {"text": "50%"}, {"text": "95%"}],
+        "answer": 1,
+        "hints": [
+          "How many millimeters is the change?",
+          "What do you compare the change with: the old size, or the new one?"
+        ]
       },
       {
         "type": "sort",
         "say": "Is it good evidence of selection, or could it easily be luck?",
-        "bins": [{ "text": "Good evidence" }, { "text": "Could be luck" }],
+        "bins": [{"text": "Good evidence"}, {"text": "Could easily be luck"}],
         "items": [
-          { "text": "4 snails in one year, 4 in the next", "bin": 1 },
-          { "text": "500 birds measured every year for ten years", "bin": 0 },
-          { "text": "the same change in three lakes out of three", "bin": 0 },
-          { "text": "one very large fish", "bin": 1 }
+          {"text": "400 birds were measured every year for twelve years.", "bin": 0},
+          {"text": "The same change turned up in three separate lakes.", "bin": 0},
+          {"text": "One more striped snail was found out of five.", "bin": 1},
+          {"text": "The average rose this year, after falling last year.", "bin": 1}
         ],
-        "hints": ["Small numbers wobble.", "Many animals, many years, more than one place: that's stronger."]
+        "hints": [
+          "How many animals were counted, and for how long?",
+          "If you did it again, would you bet on the same answer?"
+        ]
       },
       {
         "type": "choose",
-        "say": "In 1977 deep beaks did better in the drought. In 2004 smaller ones did. What was different in 2004?",
-        "options": [
-          { "text": "It rained all year" },
-          { "text": "Another finch, better at big seeds, had arrived" },
-          { "text": "Finches no longer passed on their beaks" }
-        ],
-        "answer": 1,
-        "hints": ["Both years were dry.", "Who else on the island wanted the big seeds?"]
+        "say": "A test uses three kinds of tank: take the largest fish, take the smallest, and take fish at random. What is the random tank for?",
+        "options": [{"text": "It gives the workers a rest."}, {"text": "It makes the fish grow faster."}, {"text": "It shows which rule is the kindest."}, {"text": "It shows what happens when size isn't being chosen."}],
+        "answer": 3,
+        "hints": [
+          "What is different about how fish are taken from it?",
+          "What would the other two be compared with?"
+        ]
       },
-      { "type": "done", "say": "You can catch evolution with a ruler and a pencil!", "offscreen": "Pick something alive that you can count each month. Write down the first number today." }
+      {
+        "type": "choose",
+        "say": "Your fishing rule keeps the fish big, but the catch is too small. You change the size limit and the number of days, and the catch improves. What is the trouble?",
+        "options": [{"text": "A rule shouldn't be changed once it is written."}, {"text": "The catch shouldn't have improved."}, {"text": "You can't tell which of the two changes did it."}, {"text": "A model can't be run twice."}],
+        "answer": 2,
+        "hints": [
+          "How many things did you change?",
+          "What would you do differently next time?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Droughts came in 1977 and in 2004. Deep beaks won the first time and lost the second. What had changed?",
+        "options": [{"text": "A bigger finch now took most of the big seeds."}, {"text": "The second drought wasn't a real one."}, {"text": "Beaks were no longer passed on."}, {"text": "The finches remembered the first drought."}],
+        "answer": 0,
+        "hints": [
+          "What do deep beaks help with?",
+          "Who else wanted that food in 2004?"
+        ]
+      },
+      {"type": "done", "say": "You can catch evolution with a ruler and a pencil.", "offscreen": "Pick something alive that you can count each month. Write down the first number today."}
     ]
   }
 }

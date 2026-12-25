@@ -62,62 +62,89 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "Three plain facts, added together, can change a whole population.", "show": [{ "text": "they vary" }, { "text": "it's inherited" }, { "text": "not all survive" }] },
       {
         "type": "order",
-        "say": "Black lava covers part of a pale desert. Put the story of the mice in order.",
+        "say": "Pale moths live in a forest. Soot turns the bark black. Tell what happens next.",
         "items": [
-          { "text": "A few mice happen to be born dark" },
-          { "text": "Owls on the lava catch more light mice" },
-          { "text": "More dark mice live and have young" },
-          { "text": "Most mice on the lava are dark" }
+          {"text": "A few moths happen to be born dark, as before."},
+          {"text": "Birds find more of the pale moths."},
+          {"text": "More dark moths live and have young."},
+          {"text": "Dark moths make up most of the population."}
         ],
-        "hints": ["Variety has to be there first.", "First who is born, then who is eaten, then who has young."]
+        "hints": [
+          "Was there any variety before the birds began to choose?",
+          "What has to happen before the next generation is born?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What changes in natural selection?",
-        "options": [
-          { "text": "Each animal, a little every day" },
-          { "text": "The mix of traits in the population, over generations" },
-          { "text": "The wishes of the animals" }
-        ],
-        "answer": 1,
-        "hints": ["Did any paper bug change color?", "Count the colors at the start and the end."]
+        "say": "Which sentence about the moths is true?",
+        "options": [{"text": "Each moth became a bit darker every year."}, {"text": "The moths learned that dark was safer."}, {"text": "The moths needed to be dark, so their genes changed."}, {"text": "The share of dark moths in the population grew."}],
+        "answer": 3,
+        "hints": [
+          "What can one moth do about its color?",
+          "If you counted the colors each year, what would change?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is it chance, or is it sorted by the place?",
-        "bins": [{ "text": "Chance" }, { "text": "Sorted by the place" }],
+        "say": "Was it chance, or was it the place doing the sorting?",
+        "bins": [{"text": "Chance"}, {"text": "Sorted by the place"}],
         "items": [
-          { "text": "which letter of DNA changes", "bin": 0 },
-          { "text": "which color hides best on black rock", "bin": 1 },
-          { "text": "which half of a parent's genes is passed on", "bin": 0 },
-          { "text": "which fish are hard to see in gravel", "bin": 1 }
+          {"text": "One letter of a mouse's DNA changes.", "bin": 0},
+          {"text": "A young mouse gets this half of a parent's genes and not that one.", "bin": 0},
+          {"text": "Owls catch more light mice on black rock.", "bin": 1},
+          {"text": "Weeds that grow flat escape the mower.", "bin": 1}
         ],
-        "hints": ["Would it be different on another kind of ground? Then the place is sorting.", "Mutations and coin flips are chance."]
+        "hints": [
+          "Would it come out differently in another place?",
+          "Did anything out there pick which one lives?"
+        ]
       },
       {
         "type": "choose",
-        "say": "45 of 60 dark moths lived, and 15 of 60 pale ones. Dark moths were how many times as likely to live?",
-        "options": [{ "text": "3 times" }, { "text": "30 times" }, { "text": "4 times" }],
-        "answer": 0,
-        "hints": ["Both groups had 60, so compare 45 with 15.", "How many fifteens are in 45?"]
-      },
-      {
-        "type": "choose",
-        "say": "All the light bugs have been eaten. Then the cloth is changed to a light one. What happens?",
-        "options": [
-          { "text": "The dark bugs turn light in a few days" },
-          { "text": "Light bugs come back, because they're needed" },
-          { "text": "The dark bugs are easy to catch, unless a light one turns up by chance" }
-        ],
+        "say": "In a stream, 36 of 60 spotted fish lived through a month, and 18 of 90 plain ones. How many times as likely was a spotted fish to live?",
+        "options": [{"text": "2 times"}, {"text": "18 times"}, {"text": "3 times"}, {"text": "40 times"}],
         "answer": 2,
-        "hints": ["Can need make a new color?", "Where does new variety come from?"]
+        "hints": [
+          "What fraction of each group lived?",
+          "Why can't you just compare 36 with 18 here?"
+        ]
       },
-      { "type": "done", "say": "You can explain how a population changes, with nobody trying!", "offscreen": "Find an animal or plant that blends in. Say how it could have come to be that way, without the word 'want'." }
+      {
+        "type": "choose",
+        "say": "White hares do well in a snowy place. The winters turn warm, and the ground stays brown. Which hares are \"fit\" now?",
+        "options": [{"text": "The ones whose traits suit brown ground"}, {"text": "The white ones, because they won before"}, {"text": "The strongest ones, whatever their color"}, {"text": "None of them, because fitness can't change"}],
+        "answer": 0,
+        "hints": [
+          "What does \"fit\" mean: strong, or suited?",
+          "Which hares would a fox see first?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Every lizard on an island is a copy of one lizard. A new disease comes that this kind can't fight. What is most likely?",
+        "options": [{"text": "They change their genes in time."}, {"text": "The strongest few get through."}, {"text": "The disease makes them stronger."}, {"text": "They may all die, because there is no variety to sort."}],
+        "answer": 3,
+        "hints": [
+          "If one can't fight it, what about its copies?",
+          "What must be there before selection can do anything?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two lava fields both have dark mice, but different genes had changed. What does this show?",
+        "options": [{"text": "One of the studies must be wrong."}, {"text": "The changes came by chance, and the same kind of place kept dark fur both times."}, {"text": "The rock itself changed the genes."}, {"text": "The mice walked from one field to the other."}],
+        "answer": 1,
+        "hints": [
+          "If the rock caused the changes, would you expect the same letters or different ones?",
+          "What was the same in both places?"
+        ]
+      },
+      {"type": "done", "say": "You can explain how a population changes, with nobody trying.", "offscreen": "Find an animal or plant that blends in. Say how it could have come to be that way, without the word \"want\"."}
     ]
   }
 }

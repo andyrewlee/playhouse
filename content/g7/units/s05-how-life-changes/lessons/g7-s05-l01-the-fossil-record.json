@@ -61,64 +61,91 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "Rock layers are like a stack of old newspapers. The bottom is usually the oldest.", "show": [{ "text": "top: youngest" }, { "text": "bottom: oldest" }] },
       {
         "type": "order",
-        "say": "Put these in order, from oldest to youngest.",
+        "say": "Three cliffs, each read from the bottom up. Cliff A: worms, corals. Cliff B: corals, ammonites, crabs. Cliff C: crabs, birds. Put all five in order, oldest first.",
         "items": [
-          { "text": "bacteria" },
-          { "text": "animals with hard parts" },
-          { "text": "four-legged animals" },
-          { "text": "dinosaurs" },
-          { "text": "people" }
+          {"text": "worms"},
+          {"text": "corals"},
+          {"text": "ammonites"},
+          {"text": "crabs"},
+          {"text": "birds"}
         ],
-        "hints": ["For most of the string, life was too small to see.", "Dinosaurs had four limbs, so four-legged animals came before them."]
+        "hints": [
+          "Which kind is in both cliff A and cliff B?",
+          "Which kind joins cliff B to cliff C?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Cliff 1 has trilobites under fish. Cliff 2 has fish under ferns. Which is the oldest?",
-        "options": [{ "text": "Ferns" }, { "text": "Fish" }, { "text": "Trilobites" }],
+        "say": "On a string where 1 millimeter is 1 million years, the Earth began 4,500 millimeters from today. The last big dinosaurs died 66 million years ago. Where do they go?",
+        "options": [{"text": "66 centimeters from today"}, {"text": "66 millimeters from the beginning"}, {"text": "66 millimeters from today"}, {"text": "In the middle, at 2,250 millimeters"}],
         "answer": 2,
-        "hints": ["Line up the fish in both cliffs.", "What's under the fish?"]
+        "hints": [
+          "How many millimeters stand for 66 million years?",
+          "Are you measuring from today, or from the start of the Earth?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Earth's history is a string 4,500 millimeters long. Where are the last big dinosaurs?",
-        "options": [
-          { "text": "Around the middle" },
-          { "text": "66 millimeters from the end" },
-          { "text": "At the beginning" }
-        ],
+        "say": "Animals with hard parts go back 540 million of the Earth's 4,500 million years. About what share of the Earth's history had none of them?",
+        "options": [{"text": "12%"}, {"text": "88%"}, {"text": "54%"}, {"text": "99%"}],
         "answer": 1,
-        "hints": ["One millimeter is a million years.", "They died out 66 million years ago."]
+        "hints": [
+          "What percent is 540 out of 4,500?",
+          "Is the question about the time with them, or the time before them?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A cliff has trilobites in one layer and ferns far above, with no fossils between. What can you say?",
+        "options": [{"text": "Nothing was alive in between."}, {"text": "The ferns grew out of the trilobites."}, {"text": "The layers must have been turned over."}, {"text": "Nothing in this cliff tells us. Look at rocks of the same age somewhere else."}],
+        "answer": 3,
+        "hints": [
+          "Do most living things leave a fossil?",
+          "If a page is missing from a diary, did the day not happen?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is it something the fossil record can show, or something it can hardly ever show?",
-        "bins": [{ "text": "Can show" }, { "text": "Hardly ever" }],
+        "say": "What can fossils in layers tell us?",
+        "bins": [{"text": "Can tell us"}, {"text": "Can hardly ever tell us"}],
         "items": [
-          { "text": "which kind came first", "bin": 0 },
-          { "text": "what sound it made", "bin": 1 },
-          { "text": "the shape of its teeth", "bin": 0 },
-          { "text": "that a kind died out", "bin": 0 },
-          { "text": "all the soft worms that ever lived", "bin": 1 }
+          {"text": "Which of two shells is older", "bin": 0},
+          {"text": "That a kind of animal died out", "bin": 0},
+          {"text": "What an animal's teeth could chew", "bin": 0},
+          {"text": "What an animal's call sounded like", "bin": 1},
+          {"text": "How many kinds of soft worm there were", "bin": 1}
         ],
-        "hints": ["Hard parts and order are kept.", "Sounds leave nothing behind, and soft bodies rarely do."]
+        "hints": [
+          "Was it hard enough to turn to stone, or part of the order?",
+          "What rots away before mud can cover it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why did scientists look for Tiktaalik in rocks about 375 million years old?",
-        "options": [
-          { "text": "Those are between rocks with only fish and rocks with four-legged animals" },
-          { "text": "Those rocks are the easiest to reach" },
-          { "text": "A map showed where the fossil was" }
-        ],
-        "answer": 0,
-        "hints": ["What came before, and what came after?", "They wanted something in the middle."]
+        "say": "Why did finding Tiktaalik count for more than finding a strange fossil by luck?",
+        "options": [{"text": "It was the first fossil found in the Arctic."}, {"text": "It proved to be the parent of all four-legged animals."}, {"text": "Its age, its kind of rock and its features had been predicted first."}, {"text": "It took several summers of hard work."}],
+        "answer": 2,
+        "hints": [
+          "What did the team say before they went?",
+          "Could they have been shown to be wrong?"
+        ]
       },
-      { "type": "done", "say": "You can read time in a wall of rock!", "offscreen": "Make a stack of five things on a table, one each hour. Ask someone to tell you which came first, and how they know." }
+      {
+        "type": "choose",
+        "say": "A rabbit bone is found in a layer with trilobites. What should scientists do first?",
+        "options": [{"text": "Check whether the rock was disturbed or the rabbit dug in later."}, {"text": "Throw out everything we know about the order."}, {"text": "Hide it, because it doesn't fit."}, {"text": "Decide that rabbits lived with trilobites."}],
+        "answer": 0,
+        "hints": [
+          "How could something young get into something old?",
+          "What would have to be ruled out before you changed your mind?"
+        ]
+      },
+      {"type": "done", "say": "You can read time in a wall of rock.", "offscreen": "Make a stack of five things on a table, one each hour. Ask someone to tell you which came first, and how they know."}
     ]
   }
 }

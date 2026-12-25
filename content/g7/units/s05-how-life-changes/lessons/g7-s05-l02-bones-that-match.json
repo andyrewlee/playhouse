@@ -61,66 +61,91 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "One bone, two bones, many bones, digits. Where have you seen that before?", "show": [{ "text": "your arm" }, { "text": "a wing" }, { "text": "a flipper" }] },
       {
-        "type": "order",
-        "say": "Put the limb plan in order, from shoulder to tip.",
+        "type": "place",
+        "say": "Match each limb with what is special about it.",
         "items": [
-          { "text": "one upper bone" },
-          { "text": "two lower bones" },
-          { "text": "many small wrist bones" },
-          { "text": "digits" }
+          {"text": "One huge finger with a hoof for a nail"},
+          {"text": "Four very long, thin fingers with skin between"},
+          {"text": "Long rows of finger bones inside a smooth mitten"},
+          {"text": "No bones at all"}
         ],
-        "hints": ["Start at your shoulder and feel your way down.", "Your wrist comes just before your hand."]
+        "spots": [{"text": "whale's flipper"}, {"text": "butterfly's wing"}, {"text": "bat's wing"}, {"text": "horse's front leg"}],
+        "answer": [3, 2, 0, 1],
+        "hints": [
+          "What would each animal need its limb to do all day?",
+          "Which of these animals has no skeleton inside?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Do they share the same plan, or only the same job?",
-        "bins": [{ "text": "Same plan" }, { "text": "Same job only" }],
+        "say": "Do they share a plan, or only a job?",
+        "bins": [{"text": "Same plan"}, {"text": "Same job only"}],
         "items": [
-          { "text": "bat's wing and human arm", "bin": 0 },
-          { "text": "bird's wing and butterfly's wing", "bin": 1 },
-          { "text": "whale's flipper and horse's front leg", "bin": 0 },
-          { "text": "shark's fin and dolphin's flipper", "bin": 1 }
+          {"text": "A mole's digging paw and a bat's wing", "bin": 0},
+          {"text": "A seal's flipper and a cat's front leg", "bin": 0},
+          {"text": "A bee's wing and a robin's wing", "bin": 1},
+          {"text": "A trout's fin and a dolphin's flipper", "bin": 1}
         ],
-        "hints": ["Look inside. Are there arm bones in both?", "A butterfly has no bones. A shark's fin has no arm bones."]
+        "hints": [
+          "Would you find one, two, many and digits inside both?",
+          "If you forget what they are used for, do they still match?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why does a whale's flipper have finger bones?",
-        "options": [
-          { "text": "Whales use their fingers to hold food" },
-          { "text": "Every flat paddle needs them" },
-          { "text": "Whales inherited them from ancestors with hands or feet" }
-        ],
-        "answer": 2,
-        "hints": ["Does a shark's fin have them? It swims well.", "Think of the cousins and the lasagna."]
+        "say": "An engineer designs a paddle from nothing and puts no finger bones in it. Why does a whale's flipper have them?",
+        "options": [{"text": "Whales use them to hold fish."}, {"text": "Water can't be pushed without them."}, {"text": "Whales are fish that are growing hands."}, {"text": "Whales inherited the plan from ancestors with hands or feet, and it changed over time."}],
+        "answer": 3,
+        "hints": [
+          "Does a shark swim well without them?",
+          "Where does anybody get an odd family habit from?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A dolphin embryo grows back limb buds, and then they shrink. What does this tell us?",
-        "options": [
-          { "text": "Its ancestors had back legs" },
-          { "text": "The dolphin was going to be a dog" },
-          { "text": "Something went wrong" }
-        ],
-        "answer": 0,
-        "hints": ["It happens in every dolphin.", "Fossil whales have small back legs. How does that fit?"]
-      },
-      {
-        "type": "choose",
-        "say": "How are people and chimpanzees related?",
-        "options": [
-          { "text": "People came from chimpanzees" },
-          { "text": "They share an ancestor, like cousins share grandparents" },
-          { "text": "They aren't related at all" }
-        ],
+        "say": "Ichthyosaurs were reptiles that lived in the sea. They had a dolphin's shape. What does the shape alone tell you?",
+        "options": [{"text": "They were the ancestors of dolphins."}, {"text": "They probably swam in a similar way, and no more than that."}, {"text": "They were a kind of fish."}, {"text": "They fed their young on milk."}],
         "answer": 1,
-        "hints": ["Chimpanzees are alive today, just as we are.", "Is your cousin your grandparent?"]
+        "hints": [
+          "What does a smooth, pointed body help with?",
+          "Can two families invent the same thing separately?"
+        ]
       },
-      { "type": "done", "say": "You can find a family in the bones!", "offscreen": "Find the elbow, wrist and heel on a pet, or on a picture of a horse." }
+      {
+        "type": "choose",
+        "say": "Every dolphin embryo starts to grow back limbs, which then shrink away. What makes this good evidence about ancestors?",
+        "options": [{"text": "Building legs and then losing them makes sense if the plan was inherited from animals that had them."}, {"text": "It shows that each dolphin tries to become a land animal."}, {"text": "It shows that dolphins are often ill before birth."}, {"text": "It shows that embryos of all animals are the same all the way through."}],
+        "answer": 0,
+        "hints": [
+          "Would you expect this if dolphins had always been legless?",
+          "What do the oldest fossil whales have?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which living thing shares the most recent ancestor with a whale, and what is the evidence?",
+        "options": [{"text": "A shark, because both have fins"}, {"text": "A seal, because both live in the sea"}, {"text": "A hippo, because of ankle bones and DNA"}, {"text": "A penguin, because both have flippers"}],
+        "answer": 2,
+        "hints": [
+          "Which evidence is about plan and family, and not about where it lives?",
+          "What was odd about the ankle found in Pakistan?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Someone asks, \"If people came from chimpanzees, why are there still chimpanzees?\" What is the best reply?",
+        "options": [{"text": "They will turn into people later."}, {"text": "We didn't. Both came from an older ancestor, and both have changed since."}, {"text": "Only some of them changed."}, {"text": "People and chimpanzees aren't related."}],
+        "answer": 1,
+        "hints": [
+          "Is your cousin your grandparent?",
+          "What do you and a cousin share?"
+        ]
+      },
+      {"type": "done", "say": "You can find a family in the bones.", "offscreen": "Find the elbow, wrist and heel on a pet, or on a picture of a horse."}
     ]
   }
 }
