@@ -10,7 +10,7 @@ Sorting by properties is how mathematicians organize shapes. Instead of "it look
 
 ## Prep
 
-About 10 minutes, or cut the shapes together before you start.
+About 20 minutes, or cut the shapes together before you start. Keep them in an envelope: lessons 5 and 7 and the unit check use them again.
 
 - With a ruler, draw and cut out nine paper shapes about the size of your palm: a square, a long rectangle, a leaning rhombus (4 equal sides, no square corners), a leaning parallelogram, a four-sided shape with exactly one pair of parallel sides and two slanted sides, a triangle with a square corner, a triangle with 3 equal sides, a triangle with one wide angle, and a regular hexagon (6 equal sides, like a honeycomb cell). Four of them are easier with a trick:
   - **Leaning rhombus:** draw along both long edges of the ruler, turn the ruler to a slant across those two lines and draw along both edges again. The piece in the middle is the rhombus.
