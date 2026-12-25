@@ -44,6 +44,7 @@ const ICONS: Readonly<Record<string, string>> = {
 	hold: "🧊",
 	peek: "🫣",
 	orbit: "🪐",
+	march: "👣",
 }
 const COLORS: readonly TileColor[] = ["blue", "red", "green", "purple", "orange", "yellow"]
 

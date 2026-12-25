@@ -68,11 +68,12 @@ beforeAll(async () => {
 	const { COURSE } = await import("../course/data")
 	const { canMove } = await import("../course/movinggames")
 	lesson = [...COURSE.lessons.values()].find((each) => each.level === "k3" && canMove(each))!.id
-})
+	// the whole app and course: far more than the usual five seconds when the computer is busy
+}, 60_000)
 afterAll(async () => {
 	await root?.unmount()
 	await GlobalRegistrator.unregister()
-})
+}, 60_000)
 
 const host = () => document.body
 const all = (selector: string) => [...host().querySelectorAll<HTMLElement>(selector)]
@@ -103,6 +104,15 @@ async function turn(seconds: number) {
 			for (const frame of frames.splice(0)) frame(clock)
 		}
 	})
+}
+
+/** Waits for something the page is still getting ready, however busy the computer is. */
+async function until(ready: () => unknown) {
+	for (let i = 0; i < 200 && !ready(); i++)
+		await T.act(async () => {
+			await new Promise((resolve) => setTimeout(resolve, 20))
+		})
+	expect(Boolean(ready())).toBe(true)
 }
 
 describe("the moving games", () => {
@@ -233,13 +243,6 @@ describe("the moving games", () => {
 			pretendAccount({ _tag: "SignedOut", reachable: false, was: null })
 			globalThis.fetch = realFetch
 			reachable = true
-		}
-		const until = async (ready: () => unknown) => {
-			for (let i = 0; i < 200 && !ready(); i++)
-				await T.act(async () => {
-					await new Promise((resolve) => setTimeout(resolve, 20))
-				})
-			expect(Boolean(ready())).toBe(true)
 		}
 		/** Plays to the end, getting every question wrong first. */
 		const playBadly = async (button = "Play") => {
@@ -413,7 +416,7 @@ describe("the moving games", () => {
 		named("Play")!.focus()
 		await T.act(async () => named("Play")!.click())
 		await turn(2)
-		expect(document.activeElement).toBe(host().querySelector(".play-stage"))
+		expect(document.activeElement === host().querySelector(".play-stage")).toBe(true)
 		let seen = 0
 		for (let i = 0; i < 40 && seen < 2; i++) {
 			await key("ArrowDown")
@@ -428,27 +431,33 @@ describe("the moving games", () => {
 			} else await turn(3)
 		}
 		expect(seen).toBe(2)
-		// a pressed answer that is gone gives the keyboard back; a button outside the game keeps it
-		const freeze = host().querySelector<HTMLElement>("[data-move]")!
+		// an answer that has gone by gives the keyboard back; a button outside the game keeps it
+		const freeze = host().querySelector<HTMLElement>("[data-move=freeze]")!
 		freeze.focus()
-		freeze.remove()
+		await turn(0.5)
+		await key("ArrowUp")
 		await turn(0.2)
-		expect(document.activeElement).toBe(host().querySelector(".play-stage"))
+		expect(freeze.isConnected).toBe(false)
+		await turn(0.1)
+		expect(document.activeElement === host().querySelector(".play-stage")).toBe(true)
 		const again = host().querySelector<HTMLElement>("[aria-label='Say it again']")!
 		again.focus()
 		await turn(0.2)
-		expect(document.activeElement).toBe(again)
+		expect(document.activeElement === again).toBe(true)
 		window.requestAnimationFrame = globalThis.requestAnimationFrame = real.frame
 		performance.now = real.now
 	}, 30_000)
 
 	test("the Games page offers every style for the lesson, and so does the child's", async () => {
 		await open(`games/${lesson}`)
+		await until(() => all(".games-list a").length > 0)
 		const links = all(".games-list a").map((a) => a.getAttribute("href"))
 		expect(links).toEqual(styles.map(({ id }) => `#/game/${id}/${lesson}`))
 		await open("child-games")
+		await until(() => all(".tile").length > 0)
 		expect(all(".tile")).toHaveLength(styles.length)
 		await T.act(async () => all(".tile")[0]!.click())
-		expect(window.location.hash).toStartWith("#/child-game/pop/")
-	})
+		await until(() => window.location.hash.startsWith("#/child-game/pop/"))
+		// a busy computer can take longer over two whole apps than the five seconds a test usually gets
+	}, 30_000)
 })
