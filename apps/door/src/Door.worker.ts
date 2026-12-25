@@ -24,7 +24,7 @@ import {
 	writeWaiting,
 } from "@playhouse/family/waiting"
 import type { WaitingStore } from "@playhouse/family/waiting"
-import { tooOften } from "./Limits.ts"
+import { familyTooOften, MOST_BYTES, slowDown, tooBig, tooOften, within } from "./Limits.ts"
 import type { Limiters } from "./Limits.ts"
 
 /**
@@ -114,6 +114,7 @@ const rolesFor = (origin: string) => {
 		validateToken: (env) => (asked, token) => auth.validateToken(asked, token, env),
 		handler: {
 			fetch: async (request, env, ctx) => {
+				if (await familyTooOften(request, env, ctx.props.person, "agent")) return slowDown()
 				const forwarded = new Request(request)
 				forwarded.headers.delete("authorization")
 				forwarded.headers.set(PERSON_HEADER, ctx.props.person)
@@ -213,13 +214,14 @@ const answered = async (request: Request, env: Env, auth: OAuthAuthorizationServ
 export default {
 	async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
 		const url = new URL(request.url)
-		if (await tooOften(request, env))
-			return new Response("Too many requests. Wait a minute, then try again.", {
-				status: 429,
-				headers: { "Retry-After": "60" },
-			})
+		if (await tooOften(request, env)) return slowDown()
+		const sent = await within(
+			request,
+			url.pathname === MCP_PATH ? MOST_BYTES.agent : MOST_BYTES.form,
+		)
+		if (sent === undefined) return tooBig()
 		const { auth, mcp } = rolesFor(url.origin)
-		const clean = new Request(request)
+		const clean = new Request(sent)
 		dropClaims(clean.headers)
 		try {
 			if (url.pathname === "/authorize" && request.method === "GET")

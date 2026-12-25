@@ -52,6 +52,7 @@ export default Alchemy.Stack(
 		const limits = {
 			SIGN_IN_LIMIT: Cloudflare.RateLimit("SIGN_IN_LIMIT", LIMITS.SIGN_IN_LIMIT),
 			CALL_LIMIT: Cloudflare.RateLimit("CALL_LIMIT", LIMITS.CALL_LIMIT),
+			FAMILY_LIMIT: Cloudflare.RateLimit("FAMILY_LIMIT", LIMITS.FAMILY_LIMIT),
 		}
 
 		const door = yield* Cloudflare.Worker("Door", {

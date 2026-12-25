@@ -45,7 +45,9 @@ const isAttempt = (value: unknown): value is AttemptRow =>
 	value !== null &&
 	["attempt_id", "skill_id", "timestamp"].every(
 		(field) => typeof (value as Record<string, unknown>)[field] === "string",
-	)
+	) &&
+	// a real one is under a thousand letters
+	JSON.stringify(value).length <= 10_000
 
 /** Where a family's own words come from: an id, and the time. */
 export interface Source {
@@ -397,12 +399,16 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 				return
 			}
 			// two devices and an agent all write, each from its own copy, so what is here and what comes are put together
+			const text = JSON.stringify(replace ? value : mergeWork(key, stateOf(kid, key), value))
+			// a row holds 2 MB at most, and ten full years of a school log come to less than this
+			if (new TextEncoder().encode(text).length > 1_900_000)
+				throw new NotSaved("That is more than Playhouse can keep for one child.")
 			sql.run(
 				`INSERT INTO state (kid, key, value) VALUES (?, ?, ?)
 				ON CONFLICT (kid, key) DO UPDATE SET value = excluded.value`,
 				kid,
 				key,
-				JSON.stringify(replace ? value : mergeWork(key, stateOf(kid, key), value)),
+				text,
 			)
 		},
 

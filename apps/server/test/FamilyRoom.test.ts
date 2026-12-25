@@ -117,6 +117,12 @@ describe("a family", () => {
 		expect(kept.attempts[1].result).toBe("incorrect")
 		expect(kept.played).toEqual({ x: 2 })
 		expect((await ask(`${state}/nonsense`, "PUT", { value: 1 })).status).toBe(400)
+		// far more than any child's work is refused in words, and what was there stays
+		const huge = { x: "y".repeat(1_900_001) }
+		expect((await ask(`${state}/played`, "PUT", { value: huge })).status).toBe(400)
+		await ask(`${state}/attempts`, "PUT", { value: [{ ...answer("a4"), note: huge.x }] })
+		expect((await json(state)).played).toEqual({ x: 2 })
+		expect((await json(state)).attempts).toHaveLength(3)
 	})
 
 	test("two devices that both send their own copy lose nothing, and a list cleared on purpose stays clear", async () => {

@@ -1,9 +1,9 @@
 import * as Effect from "effect/Effect"
 
 /**
- * How often one address may ask for what costs something before anyone has signed in. Cloudflare
- * counts per place and roughly: this takes the edge off a flood, and proves nothing. A call that
- * carries a sign-in (/mcp) is never counted.
+ * How often one address may ask for what costs something before anyone has signed in, how often one
+ * family may ask once they have, and how much anyone may send at a time. Cloudflare counts per place
+ * and roughly: this takes the edge off a flood, and proves nothing.
  */
 export interface Limiter {
 	readonly limit: (options: { readonly key: string }) => Promise<{ readonly success: boolean }>
@@ -15,6 +15,11 @@ export const LIMITS = {
 	SIGN_IN_LIMIT: { namespaceId: 7_250_001, simple: { limit: 10, period: 60 } },
 	/** What an app asks on its own. */
 	CALL_LIMIT: { namespaceId: 7_250_002, simple: { limit: 120, period: 60 } },
+	/**
+	 * What one signed-in family asks, their devices and their agents counted apart. An open app asks
+	 * about 40 times a minute; an agent caught in a loop asks without end.
+	 */
+	FAMILY_LIMIT: { namespaceId: 7_250_003, simple: { limit: 600, period: 60 } },
 } as const
 type LimitName = keyof typeof LIMITS
 /** Where a limit's binding is missing, nothing is counted by it. */
@@ -32,15 +37,70 @@ const COUNTED: Readonly<Record<string, LimitName>> = {
 export const tooOften = async (request: Request, limiters: Limiters): Promise<boolean> => {
 	const url = new URL(request.url)
 	const name = COUNTED[`${request.method} ${url.pathname}`]
-	const limiter = name === undefined ? undefined : limiters[name]
-	if (limiter === undefined) return false
+	if (name === undefined) return false
 	const address = request.headers.get("cf-connecting-ip") ?? "unknown"
+	// the host is part of the count, because a namespace is the whole account's
+	return over(limiters[name], `${url.host}:${url.pathname}:${address}`)
+}
+
+/** Whether this family has asked too often, by its app or by its agents. */
+export const familyTooOften = (
+	request: Request,
+	limiters: Limiters,
+	person: string,
+	by: "app" | "agent",
+): Promise<boolean> => over(limiters.FAMILY_LIMIT, `${new URL(request.url).host}:${by}:${person}`)
+
+export const slowDown = () =>
+	new Response("Too many requests. Wait a minute, then try again.", {
+		status: 429,
+		headers: { "retry-after": "60" },
+	})
+
+const over = async (limiter: Limiter | undefined, key: string): Promise<boolean> => {
+	if (limiter === undefined) return false
 	try {
-		// the host is part of the count, because a namespace is the whole account's
-		return !(await limiter.limit({ key: `${url.host}:${url.pathname}:${address}` })).success
+		return !(await limiter.limit({ key })).success
 	} catch (error) {
 		// a count that can't be kept never closes the door
 		Effect.runSync(Effect.logWarning("a call could not be counted", error))
 		return false
 	}
 }
+
+/** The most one request may carry, in bytes. */
+export const MOST_BYTES = {
+	/** A child's whole list of answers, after years of them: what a browser can keep. */
+	app: 10_000_000,
+	/** A lesson's screens, or a picture. */
+	agent: 2_000_000,
+	/** A sign-in form, or an app registering itself. */
+	form: 64_000,
+} as const
+
+/** The request, if it carries no more than `most` bytes; undefined when it does. */
+export const within = async (request: Request, most: number): Promise<Request | undefined> => {
+	if (request.body === null) return request
+	const said = request.headers.get("content-length")
+	// the network holds a request to the length it gives
+	if (said !== null) return Number(said) <= most ? request : undefined
+	const parts: Array<Uint8Array> = []
+	let size = 0
+	const reader = (request.body as ReadableStream<Uint8Array>).getReader()
+	for (let next = await reader.read(); !next.done; next = await reader.read()) {
+		size += next.value.length
+		if (size > most) {
+			await reader.cancel()
+			return undefined
+		}
+		parts.push(next.value)
+	}
+	return new Request(request.url, {
+		method: request.method,
+		headers: request.headers,
+		signal: request.signal,
+		body: new Blob(parts as Array<Uint8Array<ArrayBuffer>>),
+	})
+}
+
+export const tooBig = () => new Response("That is too much to send at once.", { status: 413 })

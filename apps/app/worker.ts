@@ -17,7 +17,14 @@ import { dropClaims, MCP_PATH, PERSON_HEADER } from "@playhouse/family/api"
 import type { Me } from "@playhouse/family/api"
 import { CONSENT_PATH } from "@playhouse/family/waiting"
 import type { WaitingStore } from "@playhouse/family/waiting"
-import { tooOften } from "@playhouse/door/Limits"
+import {
+	familyTooOften,
+	MOST_BYTES,
+	slowDown,
+	tooBig,
+	tooOften,
+	within,
+} from "@playhouse/door/Limits"
 import type { Limiters } from "@playhouse/door/Limits"
 import { THEME_SCRIPT } from "@playhouse/ui/theme-script"
 import { handleConsent } from "./gate/Consent.ts"
@@ -97,7 +104,10 @@ const api = async (request: Request, env: Env, url: URL): Promise<Response> => {
 	if (url.pathname === "/api/sign-out" && request.method === "POST")
 		return new Response(null, { status: 204, headers: { "set-cookie": endedCookie } })
 	if (person === undefined) return Response.json({ error: "Signed out" }, { status: 401 })
-	const forwarded = new Request(request)
+	if (await familyTooOften(request, env, person, "app")) return slowDown()
+	const sent = await within(request, MOST_BYTES.app)
+	if (sent === undefined) return tooBig()
+	const forwarded = new Request(sent)
 	dropClaims(forwarded.headers)
 	forwarded.headers.delete("cookie")
 	forwarded.headers.set(PERSON_HEADER, person)
@@ -118,13 +128,12 @@ export const handle = async (request: Request, env: Env): Promise<Response> => {
 		)
 	// the door counts its own calls
 	if (isDoors(url.pathname)) return env.DOOR.fetch(request)
-	if (await tooOften(request, env))
-		return new Response("Too many requests. Wait a minute, then try again.", {
-			status: 429,
-			headers: { "retry-after": "60" },
-		})
+	if (await tooOften(request, env)) return slowDown()
+	const isApi = url.pathname.startsWith("/api/")
+	const form = isApi ? request : await within(request, MOST_BYTES.form)
+	if (form === undefined) return tooBig()
 	if (url.pathname === SIGN_IN_PATH)
-		return handleSignIn(request, {
+		return handleSignIn(form, {
 			server: env.SERVER,
 			secret: env.SESSION_SECRET,
 			mail:
@@ -135,8 +144,8 @@ export const handle = async (request: Request, env: Env): Promise<Response> => {
 			newCode,
 		})
 	if (url.pathname === CONSENT_PATH)
-		return handleConsent(request, env.OAUTH_KV, await personOf(request, env))
-	if (url.pathname.startsWith("/api/")) return api(request, env, url)
+		return handleConsent(form, env.OAUTH_KV, await personOf(request, env))
+	if (isApi) return api(request, env, url)
 	if (request.method !== "GET" && request.method !== "HEAD")
 		return withSecurityHeaders(new Response(null, { status: 405, headers: { allow: "GET, HEAD" } }))
 	const response = await env.ASSETS.fetch(request)

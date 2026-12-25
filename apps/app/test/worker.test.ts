@@ -122,6 +122,41 @@ describe("/api", () => {
 		expect((await post({ origin: HOME })).status).toBe(200)
 	})
 
+	test("takes only so much at once, and only so often from one family", async () => {
+		const { env, seen } = around()
+		const cookie = await signedIn()
+		const put = (body: BodyInit, headers: Record<string, string> = {}) =>
+			handle(
+				page("/api/kids/k/state/log", {
+					method: "PUT",
+					body,
+					headers: { cookie, origin: HOME, ...headers },
+				}),
+				env,
+			)
+		expect((await put("{}", { "content-length": "10000001" })).status).toBe(413)
+		// a body that doesn't say how long it is, is counted
+		let left = 11
+		const long = new ReadableStream({
+			pull: (stream) => (left-- > 0 ? stream.enqueue(new Uint8Array(1_000_000)) : stream.close()),
+		})
+		expect((await put(long)).status).toBe(413)
+		expect(seen.server).toHaveLength(0)
+		expect((await put("{}")).status).toBe(200)
+		expect(await seen.server[0]!.text()).toBe("{}")
+
+		const keys: string[] = []
+		const limit = async ({ key }: { readonly key: string }) => {
+			keys.push(key)
+			return { success: false }
+		}
+		const busy = around({}, { FAMILY_LIMIT: { limit } })
+		const read = (path: string, headers = {}) => handle(page(path, { headers }), busy.env)
+		expect((await read("/api/family", { cookie })).status).toBe(429)
+		expect((await read("/")).status).not.toBe(429)
+		expect(keys).toEqual(["playhouse.example:app:ada@example.com"])
+	})
+
 	test("a local run's person counts only on this computer", async () => {
 		const { env } = around({}, { LOCAL_PERSON: "me@example.com" })
 		const me = async (origin: string) =>
