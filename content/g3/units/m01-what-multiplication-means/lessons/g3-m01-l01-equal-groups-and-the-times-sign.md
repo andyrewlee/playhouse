@@ -124,7 +124,7 @@ Write on the card: "Repeat 4 times: take a cup, put 6 beans in it." You are the 
 
 - **Adding the factors (3 × 4 = 7).** The sign looks like a tilted plus. Build 3 + 4 as two piles and 3 × 4 as cups side by side, and have your child read × as "groups of" for a week.
 - **Counting the groups instead of the things (4 sock balls is "4").** Ask "4 what?" and have them pick up one group and count what's inside.
-- **Building 4 × 6 as 6 cups of 4.** The total is right, which is worth saying. For now, ask "How many cups does the first number ask for?" so the reading stays steady for story problems.
+- **Building 4 × 6 as 6 cups of 4.** The total is right, which is worth saying. For now, ask "How many cups does the first number ask for?" so the reading stays steady for story problems. If they argue that it makes no difference, agree: "You're right about the total. Groups first is only our rule, so that we both picture the same cups."
 - **Skip counting one group too many.** One finger up per cup, and stop when the fingers match the number of groups.
 - **Calling unequal groups multiplication.** Before any times fact, ask "Is every cup the same?"
 

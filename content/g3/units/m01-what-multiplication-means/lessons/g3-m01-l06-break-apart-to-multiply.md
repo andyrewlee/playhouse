@@ -42,7 +42,7 @@ About 10 minutes.
 
 **Say:** "What fact is the big side? What fact is the small side? How many in all?"
 
-**Your child:** "Big side is 6 × 5, that's 30. Small side is 6 × 2, that's 12. 30 + 12 = 42." A common slip is "30 + 2 = 32", reading the small side as just 2. Say "Count the pieces on the small side. Is it 2, or 6 rows of 2?"
+**Your child:** "Big side is 6 × 5, that's 30. Small side is 6 × 2, that's 12. 30 + 12 = 42." A common slip is "30 + 2 = 32", reading the small side as just 2. Say "Count the pieces on the small side. Is it 2, or 6 rows of 2?" If they say, "I just know it's 42," believe them, and use the cereal to see why. Then, in Step 4, give them one nobody learns by heart, 7 × 13: 7 × 10 is 70, 7 × 3 is 21, so 91.
 
 **Do:** Write it: 6 × 7 = 6 × 5 + 6 × 2 = 30 + 12 = 42. Then point back to the red and blue array: "Same thing. Now you know its total."
 
@@ -99,8 +99,8 @@ The app's game starts with an array in two colors, like the two parts of the cer
 
 ## If your child is ready for more
 
-- Try bigger numbers: 6 × 12 is 6 × 10 + 6 × 2. What is 7 × 13? 4 × 25?
-- Split both factors: 7 × 8 as four small arrays (5 × 5, 5 × 3, 2 × 5, 2 × 3). Does it still work?
+- Try bigger numbers: 6 × 12 is 6 × 10 + 6 × 2, so 72. What is 8 × 14? (112) 4 × 25? (100)
+- Split both factors: 7 × 8 as four small arrays (5 × 5, 5 × 3, 2 × 5, 2 × 3). Does it still work? (Yes: 25 + 15 + 10 + 6 = 56.)
 
 ## Computer science twist
 

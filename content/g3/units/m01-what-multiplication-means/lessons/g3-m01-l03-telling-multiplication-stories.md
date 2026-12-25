@@ -81,6 +81,8 @@ About 5 minutes.
 
 **Your child:** "The fish one is right. The marble one isn't: 9 altogether isn't 2 groups of 9. It should be 'each of us has 9 marbles'." If they accept both, build Teddy's marble story with 2 cups and 9 beans total: "Is that 2 groups of 9?"
 
+**Tip:** Teddy comes back all year with wrong answers to catch. If your child finds a toy babyish, let them choose somebody else to be sure and wrong: a robot, a cartoon villain, or you.
+
 **Do:** Your child tells a story for 6 × 5 for Teddy to solve. Teddy answers "11". Your child explains why it's 30.
 
 ## Day 2: Practice

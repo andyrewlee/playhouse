@@ -70,7 +70,7 @@ About 5 minutes.
 
 ## Day 2: Practice
 
-Read each story aloud. For 1 to 6, your child writes the division, the times fact that solves it and an answer sentence. For 7 and 8, they write a story.
+Read each story aloud. For 1 to 6, your child writes the division, the times fact that solves it and an answer sentence. For 7 and 8, they write a story. If writing is slow, two written answer sentences are enough: they say the rest. One written story is enough too, and they tell you the other.
 
 1. Kwame has 15 pencils to share equally among 3 tables at art club. How many pencils does each table get?
 2. Aunt Lucía bakes 24 cupcakes for the bake sale and packs them in boxes of 6. How many boxes?
@@ -133,7 +133,7 @@ Take "40 apples shared equally into 8 baskets." Your child solves it three ways,
 
 **You need:** 12 index cards
 
-Make 6 story cards in 3 twin pairs, and 6 answer cards. Twins: "24 kids, 4 on each team. How many teams?" and "24 kids in 4 equal teams. How many on each team?"; "35 stickers, 5 on each page. How many pages?" and "35 stickers on 5 pages, the same on each. How many on each page?"; "32 cupcakes, 8 in each box. How many boxes?" and "32 cupcakes in 8 boxes, the same in each. How many in each box?" Answers: "6 teams", "6 kids on each team", "7 pages", "7 stickers on each page", "4 boxes", "4 cupcakes in each box". Shuffle and lay all 12 face down. On your turn, flip two cards. If they are a story and its right answer, say the division and keep the pair, then go again. If not, turn them back over. The player with more pairs wins. The catch: "6 teams" and "6 kids on each team" look alike, so read every word before you claim a match.
+Make 6 story cards in 3 twin pairs, and 6 answer cards. Twins: "24 kids, 4 on each team. How many teams?" and "24 kids in 4 equal teams. How many on each team?"; "35 stickers, 5 on each page. How many pages?" and "35 stickers on 5 pages, the same on each. How many on each page?"; "32 cupcakes, 8 in each box. How many boxes?" and "32 cupcakes in 8 boxes, the same in each. How many in each box?" Answers: "6 teams", "6 kids on each team", "7 pages", "7 stickers on each page", "4 boxes", "4 cupcakes in each box". Shuffle and lay all 12 face down. On your turn, flip two cards. If they are a story and its right answer, say the division and keep the pair, then go again. If not, turn them back over. The player with more pairs wins. The catch: "6 teams" and "6 kids on each team" look alike, so read every word before you claim a match. If reading is slow, you read every card aloud as it's turned over, yours and theirs.
 
 ### The Fridge Story Book (10 min over a few days)
 

@@ -72,7 +72,7 @@ About 5 minutes.
 
 ## Day 2: Practice
 
-Read each one aloud if that helps. For 1 to 5, your child says "sharing" or "grouping", writes the division and solves it. For 6 to 8, they write the stories.
+Read each one aloud if that helps. For 1 to 5, your child says "sharing" or "grouping", writes the division and solves it. For 6 to 8, they write, or tell you the stories while you write them down.
 
 1. Hana shares 16 crayons equally among 4 friends. How many crayons does each friend get?
 2. 16 crayons go in boxes of 4. How many boxes?

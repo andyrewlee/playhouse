@@ -70,7 +70,7 @@ On the other math days you sit side by side, most questions are about one skill,
 - **Before you start.** [Print Problems to Work Alone](/printables/g3/printables/checks/g3-year-end-math-alone.pdf). The same problems are at the end of this page. Don't talk about them first. Say: "Today you're the only one working. Some of these are hard, and I can't help. Show me how you think on the paper."
 - **Two sittings, about 30 minutes each.** Problems 157 to 161 in the first, and 162 to 166 after a long break or the next morning. The last problem is the longest.
 - **What your child does.** They write the steps, the answer with its unit, and a sentence or a drawing wherever a problem asks why. If one is too hard, they circle it, go on and come back at the end.
-- **What you may do.** Read a problem aloud, as often as they ask, and say "Keep going" or "Take a break."
+- **What you may do.** Read a problem aloud, as often as they ask, and say "Keep going" or "Take a break." If writing is what stops them, write down their exact words for them. This day is about math.
 - **What you may not do.** Explain a problem, say what to do first, or show by your face that an answer is wrong.
 - **Calculator.** No calculator, and no times table on the wall.
 - **Time.** The minutes are there to help you plan, not to stop anyone. If your child is still working well, let them finish, and write down how long it took.

@@ -12,7 +12,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Play the items in the order below. It mixes the skills on purpose.
 - This unit is about meaning and strategies, not speed. Knowing all the facts from memory comes in unit 3, so a slow but correct product with a good strategy is Got it.
 - **Ready to move on:** 8 or more of items 1 to 10 marked Got it, and no more than one Not yet for either standard. For a standard that isn't there yet, use its items' "If not yet" games (they are with the unit check in the app) for about a week, then check just that standard again on a new day.
-- **Item 11 is for your child to do alone.** [Print its page](/printables/g3/printables/checks/g3-m01-on-your-own.pdf), hand it over with a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
+- **Item 11 is for your child to do alone.** [Print its page](/printables/g3/printables/checks/g3-m01-on-your-own.pdf), hand it over with a pencil, and don't help, except to read it aloud as often as they ask. If writing is what stops them, let them tell you their reasons and write down their exact words. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 

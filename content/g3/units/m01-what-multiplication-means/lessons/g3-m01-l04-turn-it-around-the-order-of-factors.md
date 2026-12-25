@@ -34,7 +34,7 @@ About 10 minutes, mostly cutting.
 
 **Say:** "At a party, Grandpa gives Nadia 6 packs of stickers with 4 in each pack. He gives her cousin Omar 4 packs with 6 in each. Nadia says, 'No fair! Omar's packs are bigger!' Is she right? Guess first."
 
-**Your child:** Many children say "Omar got more, his packs are bigger." Others say "Nadia, she has more packs." Write down their guess without judging: "Let's find out."
+**Your child:** Many children say "Omar got more, his packs are bigger." Others say "Nadia, she has more packs." Write down their guess without judging: "Let's find out." If they say at once that it's the same, ask, "Can you prove it to somebody who doesn't believe you, without counting?" If they show you by turning an array, go straight to Step 5.
 
 ### Step 2. Build: both sticker deals (6 min)
 
