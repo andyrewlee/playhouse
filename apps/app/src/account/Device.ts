@@ -38,8 +38,12 @@ export const STORED: Readonly<Record<StateKey, string>> = {
 export const FAMILY_STORE_KEY = "playhouse-family-v1"
 /** Where a child is in today's lessons (islands/player/place.ts). */
 export const PLACES_KEY = "playhouse-places-v1"
+/** Today's screen time of the kid in use (engine/screentime.ts). */
+const TIME_KEY = "playhouse-screen-time-v1"
+/** The screen time of the family's other kids, by kid, until it is their turn again. */
+const TIMES_KEY = "playhouse-screen-times-v1"
 /** Kept on the device only, but still one kid's: today's screen time, and what was cleared here. */
-const LOCAL_ONLY = ["playhouse-screen-time-v1", CLEARED_KEY]
+const LOCAL_ONLY = [TIME_KEY, CLEARED_KEY]
 
 export const Device = Schema.Struct({
 	person: Schema.String,
@@ -102,18 +106,52 @@ export const newDevice = (person: string, mcp: string, family: FamilyValue): Dev
 	sent: {},
 })
 
+const keepAll = (key: string, all: ReadonlyArray<readonly [string, unknown]>): void => {
+	if (all.length === 0) localStorage.removeItem(key)
+	else localStorage.setItem(key, JSON.stringify(Object.fromEntries(all)))
+}
+const isText = (entry: unknown): entry is string => typeof entry === "string"
+
+/** Forgets the places in lessons and the screen time of every kid who isn't `staying`. */
+export const forgetOthers = (staying: ReadonlyArray<string>): void => {
+	const places = keptRecord(PLACES_KEY, (e): e is { kid: string } =>
+		hasFields(e, { kid: "string" }),
+	)
+	keepAll(
+		PLACES_KEY,
+		Object.entries(places).filter(([, { kid }]) => staying.includes(kid)),
+	)
+	const times = Object.entries(keptRecord(TIMES_KEY, isText))
+	keepAll(
+		TIMES_KEY,
+		times.filter(([kid]) => staying.includes(kid)),
+	)
+}
+
 /**
- * Takes one kid's work and version of the course off this device. The places in lessons say whose they
- * are, so those of the kids who are `staying` wait here: a family takes turns on one tablet.
+ * Takes one kid's work and version of the course off this device. A family takes turns on one tablet,
+ * so for the kids who are `staying`, their places in lessons and today's screen time wait here.
  */
 export const forgetKid = (staying: ReadonlyArray<string> = []): void => {
-	const places = Object.entries(
-		keptRecord(PLACES_KEY, (e): e is { kid: string } => hasFields(e, { kid: "string" })),
-	).filter(([, { kid }]) => staying.includes(kid))
-	if (places.length === 0) localStorage.removeItem(PLACES_KEY)
-	else localStorage.setItem(PLACES_KEY, JSON.stringify(Object.fromEntries(places)))
+	const kid = readDevice()?.kid ?? null
+	const time = localStorage.getItem(TIME_KEY)
+	if (kid !== null && time !== null)
+		keepAll(TIMES_KEY, Object.entries({ ...keptRecord(TIMES_KEY, isText), [kid]: time }))
+	forgetOthers(staying)
 	for (const key of [...Object.values(STORED), ...LOCAL_ONLY, FAMILY_STORE_KEY])
 		localStorage.removeItem(key)
+}
+
+/** Gives the kid now in use the screen time that waited for them, so their day's limit goes on. */
+export const bringTime = (kid: string | null): void => {
+	const times = keptRecord(TIMES_KEY, isText)
+	const time = kid === null ? undefined : times[kid]
+	if (time === undefined) return
+	localStorage.setItem(TIME_KEY, time)
+	keepAll(
+		TIMES_KEY,
+		Object.entries(times).filter(([other]) => other !== kid),
+	)
 }
 
 /** A short fingerprint of a stored value: only ever compared with another made here. */

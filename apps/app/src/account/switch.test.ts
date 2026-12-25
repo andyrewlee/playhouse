@@ -18,6 +18,7 @@ const {
 	disconnectAgent,
 	openAccount,
 	pretendAccount,
+	removeKid,
 	sendWork,
 	showVersion,
 	signOut,
@@ -26,6 +27,7 @@ const {
 } = await import("./Account")
 const { PLACES_KEY, keepDevice, newDevice, readDevice, STORED } = await import("./Device")
 const { ASIDE_KEY } = await import("./Aside")
+const { addUsed, usedToday } = await import("../engine/screentime")
 const { saveAttempts } = await import("../engine/mastery")
 const { loadClips, memoryClipStore, recordedIds, setClipStore } = await import("../engine/clips")
 
@@ -76,6 +78,10 @@ globalThis.fetch = (async (input: RequestInfo | URL, init?: RequestInit) => {
 	}
 	if (pathname === "/api/me") return Response.json({ person: family.person, mcp: "/mcp" })
 	if (pathname === "/api/family") return Response.json(family)
+	if (request.method === "DELETE" && pathname.startsWith("/api/kids/")) {
+		const id = pathname.split("/")[3]
+		return Response.json({ ...family, kids: family.kids.filter((k) => k.id !== id) })
+	}
 	// what a page changes about the family is answered with the family
 	if (request.method !== "GET") return Response.json(family)
 	const id = pathname.split("/")[3]!
@@ -126,6 +132,64 @@ describe("changing which kid is taught", () => {
 		localStorage.setItem(PLACES_KEY, places)
 		for (const kid of ["ivy", "wren"]) await run(switchKid(kid).pipe(Effect.provide(accountLayer)))
 		expect(localStorage.getItem(PLACES_KEY)).toBe(places)
+	})
+
+	test("leaves each kid the screen time they have used today", async () => {
+		const to = (id: string) => run(switchKid(id).pipe(Effect.provide(accountLayer)))
+		addUsed(50 * 60_000)
+		await to("ivy")
+		expect(usedToday()).toBe(0)
+		addUsed(5 * 60_000)
+		await to("wren")
+		expect(usedToday()).toBe(50 * 60_000)
+		addUsed(60_000)
+		await to("ivy")
+		expect(usedToday()).toBe(5 * 60_000)
+		await to("wren")
+		expect(usedToday()).toBe(51 * 60_000)
+	})
+
+	test("a kid who is removed leaves no place or screen time, in use or not", async () => {
+		const left = () => JSON.stringify(Object.entries(localStorage))
+		const start = () => {
+			addUsed(1234)
+			localStorage.setItem(PLACES_KEY, JSON.stringify({ "wren/a": { kid: "wren" } }))
+		}
+		start()
+		await run(removeKid("wren").pipe(Effect.provide(accountLayer)))
+		expect(readDevice()?.kid).toBe("ivy")
+		expect([usedToday(), left().includes("1234"), localStorage.getItem(PLACES_KEY)]).toEqual([
+			0,
+			false,
+			null,
+		])
+
+		localStorage.clear()
+		pretendAccount({ _tag: "SignedOut", reachable: false, was: null })
+		await openAccount()
+		start()
+		await run(switchKid("ivy").pipe(Effect.provide(accountLayer)))
+		await run(removeKid("wren").pipe(Effect.provide(accountLayer)))
+		expect([left().includes("1234"), localStorage.getItem(PLACES_KEY)]).toEqual([false, null])
+	})
+
+	test("nor does one who was removed on another device", async () => {
+		addUsed(1234)
+		await run(switchKid("ivy").pipe(Effect.provide(accountLayer)))
+		const all = family.kids
+		family.kids = all.filter((k) => k.id !== "wren")
+		await run(checkFamily.pipe(Effect.provide(accountLayer)))
+		family.kids = all
+		expect(JSON.stringify(Object.entries(localStorage))).not.toContain("1234")
+	})
+
+	test("signing out leaves nobody's screen time", async () => {
+		addUsed(1234)
+		await run(switchKid("ivy").pipe(Effect.provide(accountLayer)))
+		addUsed(5678)
+		await run(signOut.pipe(Effect.provide(accountLayer), Effect.timeout(200)))
+		expect(signedOut).toBe(1)
+		expect(Object.keys(localStorage).filter((key) => key.includes("screen-time"))).toEqual([])
 	})
 
 	test("ends on the new kid's day, or on their own page when the device was handed over meanwhile", async () => {

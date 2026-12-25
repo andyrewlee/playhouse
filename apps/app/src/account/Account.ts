@@ -13,7 +13,9 @@ import { UiAtom } from "effect/ui"
 import { asideFor, dropAside, hasWorkHere, setAside } from "./Aside"
 import { FamilyClient } from "./Client"
 import {
+	bringTime,
 	forgetKid,
+	forgetOthers,
 	keepDevice,
 	newDevice,
 	readDevice,
@@ -50,9 +52,10 @@ const become = (next: AccountState): void => {
 	state = next
 	for (const listener of listeners) listener()
 }
-/** Keeps the device record and shows it. */
+/** Keeps the device record and shows it. A kid who is no longer in the family leaves nothing here. */
 const settle = (device: Device): void => {
 	keepDevice(device)
+	forgetOthers(device.family.kids.map((k) => k.id))
 	become({ _tag: "SignedIn", device })
 }
 /** Sets the account by hand, for tests. */
@@ -147,6 +150,7 @@ const activate = (device: Device, kid: string | null, clean: boolean) =>
 			if (clean) forgetKid(device.family.kids.map((k) => k.id))
 			// named first: if the rest fails, what is here is already under the right kid
 			keepDevice(chosen)
+			if (clean) bringTime(kid)
 			// what was cleared here before this kid was in use says nothing about their work
 			for (const key of cleared()) clearedIsSent(key)
 			return true
