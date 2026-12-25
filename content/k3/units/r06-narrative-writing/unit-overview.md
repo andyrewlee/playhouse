@@ -6,7 +6,7 @@ Tell and write events in order with a reaction; capitals, periods, phonetic spel
 
 ## Scope and sequence
 
-**R06 Narrative Writing (weeks 20 to 24)**
+**Narrative Writing (weeks 20 to 24)**
 
 Tell and write events in order with a reaction; capitals, periods, phonetic spelling, revising.
 

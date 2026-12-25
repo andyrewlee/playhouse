@@ -22,14 +22,14 @@ These are for play time, on top of the 15-minute lessons. Four of them are real 
 
 | # | Activity | Time | Where | Goes with |
 |---|---|---|---|---|
-| 1 | Number Card Hide and Seek | 10 min | Movement game | l01, l02 |
-| 2 | Salt Tray Numbers | 10 min | Art and making | l01, l02 |
-| 3 | The Zero Cafe | 15 min | Pretend play | l03, l06 |
-| 4 | The Shuffle Trick | 5 min | Table game | l04, l05 |
-| 5 | Muffin Tin Count Out | 10 min | Kitchen | l06 |
-| 6 | Staircase Towers | 10 min | Table game | l07 |
-| 7 | Pebble Hopscotch 0 to 10 | 15 min | Outdoors | l02, l07 |
-| 8 | Stuffie Circle | 5 min | Bedtime or bath | l05 |
+| 1 | Number Card Hide and Seek | 10 min | Movement game | lessons 1 and 2 |
+| 2 | Salt Tray Numbers | 10 min | Art and making | lessons 1 and 2 |
+| 3 | The Zero Cafe | 15 min | Pretend play | lessons 3 and 6 |
+| 4 | The Shuffle Trick | 5 min | Table game | lessons 4 and 5 |
+| 5 | Muffin Tin Count Out | 10 min | Kitchen | lesson 6 |
+| 6 | Staircase Towers | 10 min | Table game | lesson 7 |
+| 7 | Pebble Hopscotch 0 to 10 | 15 min | Outdoors | lessons 2 and 7 |
+| 8 | Stuffie Circle | 5 min | Bedtime or bath | lesson 5 |
 
 ## Number Card Hide and Seek
 

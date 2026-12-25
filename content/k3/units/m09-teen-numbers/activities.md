@@ -20,14 +20,14 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 | # | Activity | Time | Where | Goes with |
 |---|---|---|---|---|
-| 1 | Hide-Zero Magic Cards | 10 min | Table game | l03 |
-| 2 | Double Ten Frame Fill | 15 min | Table game | l02 |
-| 3 | Ten Stick Store | 15 min | Pretend play | l01, l03 |
-| 4 | Ten Jumps and More | 5 min | Movement game | l01 |
-| 5 | Tower Teens | 15 min | Table game | l05 |
-| 6 | Treasure Count to 20 | 15 min | Outdoors | l04 |
-| 7 | Teen Number Line-Up | 10 min | Movement game | l05 |
-| 8 | Ten Cracker Plate | 10 min | Kitchen | l02, l04 |
+| 1 | Hide-Zero Magic Cards | 10 min | Table game | lesson 3 |
+| 2 | Double Ten Frame Fill | 15 min | Table game | lesson 2 |
+| 3 | Ten Stick Store | 15 min | Pretend play | lessons 1 and 3 |
+| 4 | Ten Jumps and More | 5 min | Movement game | lesson 1 |
+| 5 | Tower Teens | 15 min | Table game | lesson 5 |
+| 6 | Treasure Count to 20 | 15 min | Outdoors | lesson 4 |
+| 7 | Teen Number Line-Up | 10 min | Movement game | lesson 5 |
+| 8 | Ten Cracker Plate | 10 min | Kitchen | lessons 2 and 4 |
 
 ## Hide-Zero Magic Cards
 

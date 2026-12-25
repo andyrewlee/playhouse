@@ -5,11 +5,11 @@ Child's name: ______________________   Date: ____________   Done in one sitting?
 
 ## Unit check: What this is for
 
-M01 was a warm-up, so this check tells you how solid your child's counting is before the rest of Kindergarten builds on it: saying numbers to 20 in order, touching each thing once, knowing the last number tells how many, seeing small amounts at a glance, and telling which group has more. If most of it is secure, move on to M02. If a part is not yet, spend a few extra days on that lesson before M02; nothing later works well without one-to-one counting.
+This unit was a warm-up, so this check tells you how solid your child's counting is before the rest of Kindergarten builds on it: saying numbers to 20 in order, touching each thing once, knowing the last number tells how many, seeing small amounts at a glance, and telling which group has more. If most of it is secure, move on to the 'Numbers 0 to 10' unit. If a part is not yet, spend a few extra days on that lesson before the 'Numbers 0 to 10' unit; nothing later works well without one-to-one counting.
 
 This check covers: **K.CC.A.1** (Count to 100 by ones and by tens.), **K.CC.B.4a** (When counting objects, say number names in order, pairing each object with one and only one number name.), **K.CC.B.4b** (The last number name said tells the number of objects counted, regardless of arrangement or counting order.), **K.CC.B.5** (Count to answer how many for up to 20 things in a line, array or circle, or up to 10 scattered; given a number 1-20, count out that many objects.), **K.CC.C.6** (Identify whether the number of objects in one group is greater than, less than, or equal to another group (by matching or counting; groups up to 10).).
 
-This early in the year, K.CC.A.1 is checked only as far as 20. Counting to 100, by ones and by tens, is taught and checked in M08, so "secure" here means "on track", not finished.
+This early in the year, K.CC.A.1 is checked only as far as 20. Counting to 100, by ones and by tens, is taught and checked in the 'Counting to 100' unit, so "secure" here means "on track", not finished.
 
 ## Unit check: How to run it
 

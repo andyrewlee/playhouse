@@ -6,7 +6,7 @@ Read and write numerals 0-10, zero, cardinality, counting in any arrangement, co
 
 ## Scope and sequence
 
-**M02 Numbers 0 to 10 (weeks 3 to 7)**
+**Numbers 0 to 10 (weeks 3 to 7)**
 
 Read and write numerals 0-10, zero, cardinality, counting in any arrangement, counting out, one more.
 

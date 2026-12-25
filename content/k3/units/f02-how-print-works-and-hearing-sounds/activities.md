@@ -23,13 +23,13 @@ These games are for play time, on top of the 15-minute lessons. Four of them (Fi
 
 | # | Activity | Time | Where | Goes with |
 |---|---|---|---|---|
-| 1 | Finger Train Reading | 10 min | Bedtime or bath | l01 |
-| 2 | Jump the Words | 10 min | Movement game | l02, l03 |
-| 3 | Robot Talk | 5 min | Car or on the go | l04, l06 |
-| 4 | Snack Sound Boxes | 10 min | Kitchen | l06, l05 |
-| 5 | Head, Tummy, Toes Sounds | 5 min | Movement game | l05 |
-| 6 | Mixed-Up Monster | 10 min | Pretend play | l04, l06 |
-| 7 | Spaghetti Spaces | 10 min | Art and making | l03 |
+| 1 | Finger Train Reading | 10 min | Bedtime or bath | lesson 1 |
+| 2 | Jump the Words | 10 min | Movement game | lessons 2 and 3 |
+| 3 | Robot Talk | 5 min | Car or on the go | lessons 4 and 6 |
+| 4 | Snack Sound Boxes | 10 min | Kitchen | lessons 6 and 5 |
+| 5 | Head, Tummy, Toes Sounds | 5 min | Movement game | lesson 5 |
+| 6 | Mixed-Up Monster | 10 min | Pretend play | lessons 4 and 6 |
+| 7 | Spaghetti Spaces | 10 min | Art and making | lesson 3 |
 
 ## Finger Train Reading
 

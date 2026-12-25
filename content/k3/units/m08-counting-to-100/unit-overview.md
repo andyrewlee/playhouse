@@ -6,7 +6,7 @@ Count by ones and tens to 100, the hundred chart, counting on from any number, w
 
 ## Scope and sequence
 
-**M08 Counting to 100 (weeks 25 to 28)**
+**Counting to 100 (weeks 25 to 28)**
 
 Count by ones and tens to 100, the hundred chart, counting on from any number, writing 11-20.
 

@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Young children often judge an amount by how big or spread out a group looks rather than by how many things are in it. This last warm-up lesson shows whether your child compares by matching or counting (ready for unit M03) or still goes by looks, and it teaches the words more, fewer and the same.
+Young children often judge an amount by how big or spread out a group looks rather than by how many things are in it. This last warm-up lesson shows whether your child compares by matching or counting (ready for the 'Comparing Numbers to 10' unit) or still goes by looks, and it teaches the words more, fewer and the same.
 
 ## Why it matters
 
@@ -132,7 +132,7 @@ Your child colors one box in the top row per cracker and one in the bottom row p
 - **How:** At the end of day 2, show 4 big toys spread out and 6 small counters close together. Ask which has more and how your child knows. Then show 5 and 5 with one row spread out and ask again.
 - **Look for:** Your child matches or counts instead of judging by looks, says the counters have more, and says the 5 and 5 groups are the same.
 - **Mastery:** Both comparisons right, with a checking strategy your child can show you.
-- **If not yet:** Pair up snacks at the table for 1 or 2 more days, then go on; unit M03 teaches comparing step by step. If your child saw through the snack problem on day 1, skip the practice page and move on to unit M02.
+- **If not yet:** Pair up snacks at the table for 1 or 2 more days, then go on; the 'Comparing Numbers to 10' unit teaches comparing step by step. If your child saw through the snack problem on day 1, skip the practice page and move on to the 'Numbers 0 to 10' unit.
 
 ## Quick check
 

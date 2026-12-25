@@ -6,7 +6,7 @@ Take from and take apart: act out, draw, write equations, fluency within 5, choo
 
 ## Scope and sequence
 
-**M07 Subtraction Within 10 (weeks 21 to 25)**
+**Subtraction Within 10 (weeks 21 to 25)**
 
 Take from and take apart: act out, draw, write equations, fluency within 5, choose the operation.
 

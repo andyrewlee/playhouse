@@ -6,7 +6,7 @@ Short u words and sight words; segmenting to spell.
 
 ## Scope and sequence
 
-**F06 Short u (weeks 16 to 19)**
+**Short u (weeks 16 to 19)**
 
 Short u words and sight words; segmenting to spell.
 

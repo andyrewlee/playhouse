@@ -6,7 +6,7 @@ Main topic, key details, pictures and text, connections, reasons, comparing two 
 
 ## Scope and sequence
 
-**R03 Learning from Nonfiction (weeks 9 to 13)**
+**Learning from Nonfiction (weeks 9 to 13)**
 
 Main topic, key details, pictures and text, connections, reasons, comparing two texts.
 

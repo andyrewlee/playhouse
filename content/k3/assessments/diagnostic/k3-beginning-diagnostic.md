@@ -15,7 +15,7 @@ Child's name: ____________________   Date: __________
 - **Onset and rime**: a word's first sound and the rest of it, as in /k/ and /at/ for cat.
 - **CVC word**: a short word made of a consonant, a vowel and a consonant, such as sat or map.
 - **A letter between slashes**, such as /m/: the sound, not the letter's name. Say it short and clean.
-- **m1, l1**: the numbers of the math and the letter items. **k3-m01-l01**: Kindergarten, math unit 1, lesson 1.
+- **m1, l1**: the numbers of the math and the letter items. The last column of the tables names the lesson each item belongs to.
 
 **Shared tasks save time:** m1 and m2 come from one count; m7 and m8 go back to back; m13 and m14 use the same blocks; l1 to l4 come from one pass through the letter cards (uppercase names, then lowercase names and sounds); l12 to l14 go on one sheet of paper.
 
@@ -63,22 +63,22 @@ Child's name: ____________________   Date: __________
 
 For each unit below, look at the scores of the items named beside it, then tick the one line that fits.
 
-**Math, M01 (look at m1, m3, m5 and m6):**
-- ☐ **Go faster:** all four scored 2 (usual after Pre-K 4). M01 takes about a week: play the M01 check as a game, quick review only what they miss, start M02 in week 2.
+**Math, 'Number Sense Warm-Up' (look at m1, m3, m5 and m6):**
+- ☐ **Go faster:** all four scored 2 (usual after Pre-K 4). The 'Number Sense Warm-Up' unit takes about a week: play the 'Number Sense Warm-Up' unit check as a game, quick review only what they miss, start the 'Numbers 0 to 10' unit in week 2.
 - ☐ **Mostly review:** some 1s, no 0. Lessons whose item scored 2 are quick review; teach the rest (about 2 weeks).
-- ☐ **Take more time:** any 0, or three or more 1s. M01 takes 4 to 5 weeks, a 5-minute game daily, then the M01 check before M02.
+- ☐ **Take more time:** any 0, or three or more 1s. The 'Number Sense Warm-Up' unit takes 4 to 5 weeks, a 5-minute game daily, then the 'Number Sense Warm-Up' unit check before the 'Numbers 0 to 10' unit.
 
-**Math, M02 and M03:** ☐ m3, m7, m8 all 2: k3-m02-l01 and k3-m02-l04 are quick review. ☐ m4 = 2: k3-m02-l06 is quick review. The rest of M02 is new; if m8 is 0 or 1, teach k3-m02-l01 as written. ☐ m6 = 2: k3-m03-l01 is quick review; teach l02 to l05 (groups to 10, written numbers). With m1 and m3 to m8 at 2, M01 to M03 shrink from 10 weeks to about 6 or 7.
+**Math, 'Numbers 0 to 10' and 'Comparing Numbers to 10':** ☐ m3, m7, m8 all 2: k3-m02-l01 and k3-m02-l04 are quick review. ☐ m4 = 2: k3-m02-l06 is quick review. The rest of the 'Numbers 0 to 10' unit is new; if m8 is 0 or 1, teach k3-m02-l01 as written. ☐ m6 = 2: k3-m03-l01 is quick review; teach the other lessons of that unit (groups to 10, written numbers). With m1 and m3 to m8 at 2, 'Number Sense Warm-Up' to 'Comparing Numbers to 10' shrink from 10 weeks to about 6 or 7.
 
 **Math, later:** ☐ m10 = 2: k3-m05-l02. ☐ m11 = 2: k3-m04-l02. ☐ m12 = 2: k3-m04-l05. ☐ m15 = 2: k3-m10-l02. **k3-m08-l01** (count to 30, week 25) is taught as written for everyone; m1 and m2 only set where the daily counting routine starts. Position words (k3-m04-l01) are taught as written. Patterns (m13, m14) have no lesson: play them, including ABC, on game day.
 
-**Phonics, F01 (look at l2, l4, l5 and l6).** Most Pre-K 4 graduates land on "As written": Pre-K 4 secures only part of the alphabet.
-- ☐ **Go faster:** all four scored 2 (uncommon after Pre-K 4). F01 takes about a week: play the F01 check as a game, quick review only what they miss, teach k3-f01-l05 (syllables), start F02 in week 2.
-- ☐ **As written:** no 0 on l2 or l4. Teach F01 as written (about 3 weeks), missed letters in Pre-K 4's order. l6 = 2: k3-f01-l04 is quick review; l5 = 2: k3-f01-l03 is quick review.
-- ☐ **Take more time:** any 0 on l1, l2, l3 or l4. F01 takes 4 to 6 weeks with daily letter and sound games, a few new letters a week in Pre-K 4's order; F02's listening lessons can run alongside. F01 check before F03. (A 0 on l5 or l6 alone: teach that lesson as written and play its game daily.)
+**Phonics, 'Letters and Sounds Warm-Up' (look at l2, l4, l5 and l6).** Most Pre-K 4 graduates land on "As written": Pre-K 4 secures only part of the alphabet.
+- ☐ **Go faster:** all four scored 2 (uncommon after Pre-K 4). The 'Letters and Sounds Warm-Up' unit takes about a week: play the 'Letters and Sounds Warm-Up' unit check as a game, quick review only what they miss, teach k3-f01-l05 (syllables), start the 'How Print Works and Hearing Sounds' unit in week 2.
+- ☐ **As written:** no 0 on l2 or l4. Teach the 'Letters and Sounds Warm-Up' unit as written (about 3 weeks), missed letters in Pre-K 4's order. l6 = 2: k3-f01-l04 is quick review; l5 = 2: k3-f01-l03 is quick review.
+- ☐ **Take more time:** any 0 on l1, l2, l3 or l4. The 'Letters and Sounds Warm-Up' unit takes 4 to 6 weeks with daily letter and sound games, a few new letters a week in Pre-K 4's order; the 'How Print Works and Hearing Sounds' unit's listening lessons can run alongside. The 'Letters and Sounds Warm-Up' unit check before the 'Short a' unit. (A 0 on l5 or l6 alone: teach that lesson as written and play its game daily.)
 
-**Phonics, F02 and F03:** Teach k3-f02-l01 to l03 (print concepts) as written. ☐ l8 = 2: k3-f02-l04 is quick review. ☐ l5 and l7 = 2: k3-f02-l05 in one session. ☐ l9 and l10 = 2: k3-f02-l06 in one session (if l10 is 0 or 1, teach it as written). F01 and F02 normally take 6 weeks; with everything at 2 they shrink to about 4, and F03 can start around week 5. l11 never changes where you start: k3-f03-l02 is where tiles become secure.
+**Phonics, 'How Print Works and Hearing Sounds' and 'Short a':** Teach k3-f02-l01, k3-f02-l02 and k3-f02-l03 (print concepts) as written. ☐ l8 = 2: k3-f02-l04 is quick review. ☐ l5 and l7 = 2: k3-f02-l05 in one session. ☐ l9 and l10 = 2: k3-f02-l06 in one session (if l10 is 0 or 1, teach it as written). 'Letters and Sounds Warm-Up' and 'How Print Works and Hearing Sounds' normally take 6 weeks; with everything at 2 they shrink to about 4, and the 'Short a' unit can start around week 5. l11 never changes where you start: k3-f03-l02 is where tiles become secure.
 
-**Reading and writing:** R01 starts in week 1 for everyone and is taught as written. l12 and l13 need only the handwriting routine; ☐ l14 = 0: stay on the pre-writing shapes longer.
+**Reading and writing:** the 'Story Time' unit starts in week 1 for everyone and is taught as written. l12 and l13 need only the handwriting routine; ☐ l14 = 0: stay on the pre-writing shapes longer.
 
-Missed numbers go straight into the review box ([daily-routines.md](../../daily-routines.md)). Missed letters and sounds join it a few a day, Pre-K 4's earlier groups first, as F01 teaches them, so the warm-up stays about 8 cards. Look again at the end of week 3. Mastery decides; the calendar is a guide.
+Missed numbers go straight into the review box ([daily-routines.md](../../daily-routines.md)). Missed letters and sounds join it a few a day, Pre-K 4's earlier groups first, as the 'Letters and Sounds Warm-Up' unit teaches them, so the warm-up stays about 8 cards. Look again at the end of week 3. Mastery decides; the calendar is a guide.

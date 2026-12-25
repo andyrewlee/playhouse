@@ -20,13 +20,13 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 | # | Activity | Time | Where | Goes with |
 |---|---|---|---|---|
-| 1 | Expert Tour Guide | 15 min | Pretend play | l01 |
-| 2 | The Question Jar | 20 min | Table game | l02 |
-| 3 | Field Trip Memory Map | 15 min | Outdoors | l03 |
-| 4 | All-About Book | 25 min | Art and making | l04 |
-| 5 | Family Show-and-Tell | 15 min | Pretend play | l05 |
-| 6 | Follow My Directions Sandwich | 15 min | Kitchen | l01 |
-| 7 | Car Fact Collector | 5 min | Car or on the go | l03 |
+| 1 | Expert Tour Guide | 15 min | Pretend play | lesson 1 |
+| 2 | The Question Jar | 20 min | Table game | lesson 2 |
+| 3 | Field Trip Memory Map | 15 min | Outdoors | lesson 3 |
+| 4 | All-About Book | 25 min | Art and making | lesson 4 |
+| 5 | Family Show-and-Tell | 15 min | Pretend play | lesson 5 |
+| 6 | Follow My Directions Sandwich | 15 min | Kitchen | lesson 1 |
+| 7 | Car Fact Collector | 5 min | Car or on the go | lesson 3 |
 
 ## Expert Tour Guide
 

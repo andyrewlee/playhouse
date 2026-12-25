@@ -22,14 +22,14 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 | # | Activity | Time | Where | Goes with |
 |---|---|---|---|---|
-| 1 | Five Green Speckled Frogs | 10 min | Bedtime or bath | l01, l02 |
-| 2 | Pretend Bakery | 15 min | Pretend play | l02, l04 |
-| 3 | Cup Tower Knockdown | 10 min | Movement game | l02, l04 |
-| 4 | Pop the Balloons | 10 min | Art and making | l03, l04 |
-| 5 | Disappearing Snack | 10 min | Kitchen | l05, l06 |
-| 6 | Add or Subtract Detective | 10 min | Car or on the go | l07 |
-| 7 | Bath Scoop | 10 min | Bedtime or bath | l01, l06 |
-| 8 | Plus or Minus Race | 15 min | Table game | l07, l06 |
+| 1 | Five Green Speckled Frogs | 10 min | Bedtime or bath | lessons 1 and 2 |
+| 2 | Pretend Bakery | 15 min | Pretend play | lessons 2 and 4 |
+| 3 | Cup Tower Knockdown | 10 min | Movement game | lessons 2 and 4 |
+| 4 | Pop the Balloons | 10 min | Art and making | lessons 3 and 4 |
+| 5 | Disappearing Snack | 10 min | Kitchen | lessons 5 and 6 |
+| 6 | Add or Subtract Detective | 10 min | Car or on the go | lesson 7 |
+| 7 | Bath Scoop | 10 min | Bedtime or bath | lessons 1 and 6 |
+| 8 | Plus or Minus Race | 15 min | Table game | lessons 7 and 6 |
 
 ## Five Green Speckled Frogs
 

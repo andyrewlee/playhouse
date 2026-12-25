@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Ten minutes. Print, fold and staple the F09 mini-book (Jake and the Kite) and read it once yourself to spot the tricky words (gave, dive, cute, fine). Write Jake, kite, lake, came, gave, dive, pine and home on index cards, and pull the heart word cards she, they, are, what, said, look, here, play, you. Spread a blue towel on the floor as the lake. Have a sticky note and pencil handy.
+Ten minutes. Print, fold and staple this unit's mini-book (Jake and the Kite) and read it once yourself to spot the tricky words (gave, dive, cute, fine). Write Jake, kite, lake, came, gave, dive, pine and home on index cards, and pull the heart word cards she, they, are, what, said, look, here, play, you. Spread a blue towel on the floor as the lake. Have a sticky note and pencil handy.
 
 ## Questions to ask
 

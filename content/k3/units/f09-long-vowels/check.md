@@ -5,7 +5,7 @@ Child's name: ______________________   Date: ____________   Done in one sitting?
 
 ## Unit check: What this is for
 
-F09 taught that vowels can say their names: at the end of short words (me, go, hi) and with silent e (cap to cape, kit to kite). It also added she, they, are, what and the book Jake and the Kite. Long and short vowels together complete the Kindergarten vowel standard.
+This unit taught that vowels can say their names: at the end of short words (me, go, hi) and with silent e (cap to cape, kit to kite). It also added she, they, are, what and the book Jake and the Kite. Long and short vowels together complete the Kindergarten vowel standard.
 
 This check covers: **RF.K.3b** (Associate the long and short sounds with the common spellings for the five major vowels.), **RF.K.3d** (Distinguish between similarly spelled words by identifying the sounds of the letters that differ.), **RF.K.3c** (Read common high-frequency words by sight (e.g., the, of, to, you, she, my, is, are, do, does).), **RF.K.4** (Read emergent-reader texts with purpose and understanding.).
 
@@ -23,7 +23,7 @@ This check covers: **RF.K.3b** (Associate the long and short sounds with the com
 
 ## Unit check: What your child reads themselves
 
-Anything your child reads themselves (shown in bold after *They read*) uses only decodable words and sight words taught through this unit. You read everything else aloud. Through F09: short vowels a, i, o, u, e, long vowels (open syllables and silent e); sight words: I, a, the, see, like, is, to, and, go, can, we, my, you, said, look, have, me, here, for, come, play, little, down, was, she, they, are, what.
+Anything your child reads themselves (shown in bold after *They read*) uses only decodable words and sight words taught through this unit. You read everything else aloud. Through this unit: short vowels a, i, o, u, e, long vowels (open syllables and silent e); sight words: I, a, the, see, like, is, to, and, go, can, we, my, you, said, look, have, me, here, for, come, play, little, down, was, she, they, are, what.
 
 ## Unit check: What you need
 

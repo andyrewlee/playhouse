@@ -6,7 +6,7 @@ Short i words, contrasting a and i, writing a first sentence.
 
 ## Scope and sequence
 
-**F04 Short i (weeks 10 to 13)**
+**Short i (weeks 10 to 13)**
 
 Short i words, contrasting a and i, writing a first sentence.
 

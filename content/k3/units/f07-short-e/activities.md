@@ -23,13 +23,13 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 | # | Activity | Time | Where | Goes with |
 |---|---|---|---|---|
-| 1 | Hen House Egg Hunt | 15 min | Outdoors | l01 |
-| 2 | Name That Vowel | 5 min | Car or on the go | l02 |
-| 3 | Pet Vet Clinic | 20 min | Pretend play | l02 |
-| 4 | Come Here, Sit for Me | 10 min | Movement game | l03 |
-| 5 | Photo Caption Writer | 15 min | Table game | l04 |
-| 6 | Meg the Red Hen Puppet Show | 20 min | Art and making | l05 |
-| 7 | Net Fishing | 15 min | Kitchen | l06 |
+| 1 | Hen House Egg Hunt | 15 min | Outdoors | lesson 1 |
+| 2 | Name That Vowel | 5 min | Car or on the go | lesson 2 |
+| 3 | Pet Vet Clinic | 20 min | Pretend play | lesson 2 |
+| 4 | Come Here, Sit for Me | 10 min | Movement game | lesson 3 |
+| 5 | Photo Caption Writer | 15 min | Table game | lesson 4 |
+| 6 | Meg the Red Hen Puppet Show | 20 min | Art and making | lesson 5 |
+| 7 | Net Fishing | 15 min | Kitchen | lesson 6 |
 
 ## Hen House Egg Hunt
 

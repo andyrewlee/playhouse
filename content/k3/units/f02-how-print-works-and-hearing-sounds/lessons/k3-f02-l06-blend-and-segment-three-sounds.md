@@ -6,7 +6,7 @@ This is the last and most important listening skill before your child starts rea
 
 ## Why it matters
 
-Blending and segmenting single sounds are the two phonemic awareness skills most closely linked to reading and spelling. In F03, your child will see c-a-t, say /k/ /a/ /t/, and blend: that is this lesson with letters added. When they write 'map', they'll segment it and write a letter in each box. In 1st grade, the same steps work for four- and five-sound words like 'frog' and 'stamp'.
+Blending and segmenting single sounds are the two phonemic awareness skills most closely linked to reading and spelling. In the 'Short a' unit, your child will see c-a-t, say /k/ /a/ /t/, and blend: that is this lesson with letters added. When they write 'map', they'll segment it and write a letter in each box. In 1st grade, the same steps work for four- and five-sound words like 'frog' and 'stamp'.
 
 ## The evidence
 
@@ -69,7 +69,7 @@ Five minutes. Set out the 3-box sound box mat with 3 counters above it. Pull pic
 
 > **Say:** "Each sound has a letter. /s/ /u/ /n/, sun. Your turn: touch, say, slide."
 
-**Your child says or does:** "/m/ /a/ /p/... map!" This is a sneak peek at F03. If it's hard, you say the sounds as they touch and they only blend.
+**Your child says or does:** "/m/ /a/ /p/... map!" This is a sneak peek at the 'Short a' unit. If it's hard, you say the sounds as they touch and they only blend.
 
 ### Step 6. Quick check: robot riddle (2 min)
 
@@ -81,7 +81,7 @@ Five minutes. Set out the 3-box sound box mat with 3 counters above it. Pull pic
 
 ## Day 2: Practice
 
-On day 2, play robot riddles at breakfast, then sound boxes with 5 new pictures and a round of Sound Steps Race. Do the Robot Sounds page together. In the app you are the robot: say the sounds on the screen one at a time, and your child taps the word, the same job they did with the lost-words robot. This is the end of F02: look over all six F02 checks before starting F03.
+On day 2, play robot riddles at breakfast, then sound boxes with 5 new pictures and a round of Sound Steps Race. Do the Robot Sounds page together. In the app you are the robot: say the sounds on the screen one at a time, and your child taps the word, the same job they did with the lost-words robot. This unit ends here: look over all six of this unit's checks before starting the 'Short a' unit.
 
 ### Worksheet: Robot Sounds
 
@@ -128,14 +128,14 @@ Your child picks a word (frog, stop, nest, jump) and gives you, the robot, one s
 | Says the sounds back but doesn't blend them. | Stretch them with no breaks, "mmmaaap", then faster. Start with words whose first sound can be held: m, s, f, n. |
 | Pushes two counters for sun (/s/ ... un), splitting it the Slow Snail way. | "Robot breaks it smaller." Stretch the ending, "uuu... nnn", so your child hears two sounds in it. |
 | Leaves out the middle vowel (map becomes /m/ /p/). | Say the word slowly with your mouth wide on the vowel: "m-aaa-p." Ask "What did your mouth do in the middle?" |
-| Blends to the wrong word (/m/ /a/ /p/ becomes mop). | Say the vowel with its F01 motion, "aaa, chomp, like apple," then blend again. |
+| Blends to the wrong word (/m/ /a/ /p/ becomes mop). | Say the vowel with its motion from 'Letters and Sounds Warm-Up', "aaa, chomp, like apple," then blend again. |
 
 ## Check for understanding
 
 - **How:** At the end of day 2, with no pictures, robot-talk 5 words for your child to blend (/f/ /a/ /n/, /d/ /o/ /g/, /b/ /u/ /s/, /h/ /e/ /n/, /p/ /i/ /n/). Then they segment 5 words with counters in sound boxes (cat, sun, map, bed, pig).
 - **Look for:** Blending without pictures, and three counters pushed with three separate, correct sounds.
-- **Mastery:** Already has it (move faster): 4 of 5 blends and 4 of 5 segments on day 1. Skip day 2 and start F03. On track: the same by the end of day 2, meaning your child is ready to read words with letters in F03.
-- **If not yet:** Needs more time: blending is required for F03. If your child blends 3 or fewer, spend 3 to 5 more days on robot talk with pictures, starting with stretchy sounds, before starting F03 lesson 1. If blending is secure but segmenting is shaky, start F03 and keep sound boxes as a daily 3-minute warm-up; they'll practice segmenting again in F03 lessons 2 and 4. Also check their F01 notes: they need about 8 to 10 consonant sounds plus short a, including m, s, t, p, n and c, to start F03.
+- **Mastery:** Already has it (move faster): 4 of 5 blends and 4 of 5 segments on day 1. Skip day 2 and start the 'Short a' unit. On track: the same by the end of day 2, meaning your child is ready to read words with letters in the 'Short a' unit.
+- **If not yet:** Needs more time: blending is required for the 'Short a' unit. If your child blends 3 or fewer, spend 3 to 5 more days on robot talk with pictures, starting with stretchy sounds, before starting 'Short a', lesson 1. If blending is secure but segmenting is shaky, start the 'Short a' unit and keep sound boxes as a daily 3-minute warm-up; they'll practice segmenting again in 'Short a', lessons 2 and 4. Also check their the notes from 'Letters and Sounds Warm-Up': they need about 8 to 10 consonant sounds plus short a, including m, s, t, p, n and c, to start the 'Short a' unit.
 
 ## Quick check
 
@@ -145,7 +145,7 @@ Your child picks a word (frog, stop, nest, jump) and gives you, the robot, one s
 4. 'Push a counter for each sound in map.' **Answer:** /m/ /a/ /p/, 3 counters
 5. 'Push a counter for each sound in sun.' **Answer:** /s/ /u/ /n/, 3 counters
 
-**Mastery:** 4 of 5 correct, including at least 2 of the 3 blends. Blending without pictures is the gate for starting F03.
+**Mastery:** 4 of 5 correct, including at least 2 of the 3 blends. Blending without pictures is the gate for starting the 'Short a' unit.
 
 ## Hands-on activities
 

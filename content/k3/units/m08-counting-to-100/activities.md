@@ -21,13 +21,13 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 | # | Activity | Time | Where | Goes with |
 |---|---|---|---|---|
-| 1 | One Hundred Steps | 20 min | Outdoors | l04, l02 |
-| 2 | Tens Stomp Chant | 5 min | Movement game | l02 |
-| 3 | Hundred Chart Hide and Seek | 10 min | Table game | l03 |
-| 4 | Pasta Bundles | 15 min | Kitchen | l01, l02 |
-| 5 | Count On from Anywhere | 5 min | Car or on the go | l05 |
-| 6 | Mail Carrier | 15 min | Pretend play | l06 |
-| 7 | 100 Things Collage | 20 min | Art and making | l04, l02 |
+| 1 | One Hundred Steps | 20 min | Outdoors | lessons 4 and 2 |
+| 2 | Tens Stomp Chant | 5 min | Movement game | lesson 2 |
+| 3 | Hundred Chart Hide and Seek | 10 min | Table game | lesson 3 |
+| 4 | Pasta Bundles | 15 min | Kitchen | lessons 1 and 2 |
+| 5 | Count On from Anywhere | 5 min | Car or on the go | lesson 5 |
+| 6 | Mail Carrier | 15 min | Pretend play | lesson 6 |
+| 7 | 100 Things Collage | 20 min | Art and making | lessons 4 and 2 |
 
 ## One Hundred Steps
 

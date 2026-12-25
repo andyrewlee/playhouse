@@ -6,7 +6,7 @@ Rhyming trains your child's ear to notice the parts inside words. To rhyme, they
 
 ## Why it matters
 
-Rhyme is the on-ramp to word families. In F02 your child will split words into a first sound and an ending (c-at), and in F03 they will read -at, -an and -ap families: if they can read cat, they can read hat, mat and sat. Rhyming is not the goal by itself; it leads to hearing individual sounds, which is the real target.
+Rhyme is the on-ramp to word families. In the 'How Print Works and Hearing Sounds' unit your child will split words into a first sound and an ending (c-at), and in the 'Short a' unit they will read -at, -an and -ap families: if they can read cat, they can read hat, mat and sat. Rhyming is not the goal by itself; it leads to hearing individual sounds, which is the real target.
 
 ## The evidence
 
@@ -133,7 +133,7 @@ Your child whispers two rhyming words to you, such as goat and boat: the passwor
 - **How:** At the end of day 2, say 6 pairs and your child says 'rhyme' or 'no'. Then give 4 words (sun, pig, bed, top) and ask for a rhyme for each.
 - **Look for:** Your child judges pairs correctly and makes rhymes on their own; made-up words are fine.
 - **Mastery:** Already has it (move faster): your child judges 5 of 6 pairs and makes 3 of 4 rhymes on day 1. Skip day 2 and go on to lesson 5. On track: the same score by the end of day 2.
-- **If not yet:** Needs more time: if your child can hear rhymes but can't make them yet, that is common at this age; keep a 3-minute rhyme game every day and go on to lesson 5. If they can't hear whether two words rhyme, read rhyming books daily with pauses for them to fill in, play thumbs up/down for a week, and check again before F02 lesson 4 (onset and rime).
+- **If not yet:** Needs more time: if your child can hear rhymes but can't make them yet, that is common at this age; keep a 3-minute rhyme game every day and go on to lesson 5. If they can't hear whether two words rhyme, read rhyming books daily with pauses for them to fill in, play thumbs up/down for a week, and check again before 'How Print Works and Hearing Sounds', lesson 4 (onset and rime).
 
 ## Quick check
 

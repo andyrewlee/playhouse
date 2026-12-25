@@ -122,7 +122,7 @@ First your child is the machine. You say each word slowly into the spoon: stop, 
 - **How:** On day 2, dictate three short words one at a time (pig, sun, bed), saying each normally. Your child writes each on paper. Then ask them to write one word from their story that you choose.
 - **Look for:** For the three CVC words, your child writes a letter for all three sounds, in order (pig, sun, bed; 'bad' for bed is a vowel mix-up, not a failure of the strategy). For the story word, they write at least the first and last sounds.
 - **Mastery:** 3 of 4 items, with all three sounds in at least 2 of the CVC words.
-- **If not yet:** Do 3 sound-box words a day for a week, using counters and then tiles, before writing. The F07 and F08 lessons give extra spelling practice alongside this.
+- **If not yet:** Do 3 sound-box words a day for a week, using counters and then tiles, before writing. The 'Short e' unit and the 'Changing Sounds' lessons give extra spelling practice alongside this.
 
 ## Quick check
 

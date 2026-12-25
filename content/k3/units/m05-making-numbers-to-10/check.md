@@ -5,7 +5,7 @@ Child's name: ______________________   Date: ____________   Done in one sitting?
 
 ## Unit check: What this is for
 
-M05 taught your child to see numbers as 'five and some more', to break numbers up to 10 into two parts in different ways, and to find the partner that makes 10. Part-whole thinking is what lets them add and subtract by thinking instead of counting everything, and 'make 10' is the main strategy for adding in 1st grade.
+This unit taught your child to see numbers as 'five and some more', to break numbers up to 10 into two parts in different ways, and to find the partner that makes 10. Part-whole thinking is what lets them add and subtract by thinking instead of counting everything, and 'make 10' is the main strategy for adding in 1st grade.
 
 This check covers: **K.CC.B.5** (Count to answer how many for up to 20 things in a line, array or circle, or up to 10 scattered; given a number 1-20, count out that many objects.), **K.OA.A.3** (Decompose numbers less than or equal to 10 into pairs in more than one way and record each decomposition by a drawing or equation.), **K.OA.A.4** (For any number from 1 to 9, find the number that makes 10 when added to it; record with a drawing or equation.).
 

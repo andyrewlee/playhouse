@@ -6,7 +6,7 @@ Short o words, end punctuation, reading sentences.
 
 ## Scope and sequence
 
-**F05 Short o (weeks 13 to 16)**
+**Short o (weeks 13 to 16)**
 
 Short o words, end punctuation, reading sentences.
 

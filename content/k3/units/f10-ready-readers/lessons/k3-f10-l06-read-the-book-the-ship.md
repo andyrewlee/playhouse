@@ -18,7 +18,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Print, fold and staple the F10 mini-book (The Ship). Read it yourself once and notice the stretch words: This, Then, them, chips, ships, with, wave. Put the word cards ship, ships, fish, chips, this, then, them, with, wave and lake in a shoebox: that is the ship's cargo. Pull the heart word cards where, one, three and do. Note for you: sh, ch and th are 1st grade skills previewed here, so help freely on those.
+Print, fold and staple this unit's mini-book (The Ship). Read it yourself once and notice the stretch words: This, Then, them, chips, ships, with, wave. Put the word cards ship, ships, fish, chips, this, then, them, with, wave and lake in a shoebox: that is the ship's cargo. Pull the heart word cards where, one, three and do. Note for you: sh, ch and th are 1st grade skills previewed here, so help freely on those.
 
 ## Questions to ask
 

@@ -17,20 +17,20 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 - **k3-f04-l05** Read the book: Big Pig (RF.K.4), week 12
 - **k3-f04-l06** Word families: -it, -ig, -in (RF.K.2c, RF.K.3b), week 12
 
-> **Reading rule for this unit.** Words your child reads themselves: everything from F03 plus short i (pig, sit, fin) and the sight words like, is, to, and. You can say any word out loud; only the words they read themselves need to follow this rule. Each activity lists the words they read.
+> **Reading rule for this unit.** Words your child reads themselves: everything from the 'Short a' unit plus short i (pig, sit, fin) and the sight words like, is, to, and. You can say any word out loud; only the words they read themselves need to follow this rule. Each activity lists the words they read.
 
 ### At a glance
 
 | # | Activity | Time | Where | Goes with |
 |---|---|---|---|---|
-| 1 | Pig Pen Sort | 10 min | Table game | l02 |
-| 2 | Dig for Words | 15 min | Outdoors | l01 |
-| 3 | Fix the Sentence | 10 min | Table game | l04 |
-| 4 | Sight Word Hopscotch | 15 min | Outdoors | l03 |
-| 5 | Mix It Kitchen | 15 min | Kitchen | l01, l05 |
-| 6 | Word Family Houses | 15 min | Art and making | l06 |
-| 7 | Big Pig Puppet Show | 15 min | Pretend play | l05 |
-| 8 | Sight Word Flashlight | 10 min | Bedtime or bath | l03 |
+| 1 | Pig Pen Sort | 10 min | Table game | lesson 2 |
+| 2 | Dig for Words | 15 min | Outdoors | lesson 1 |
+| 3 | Fix the Sentence | 10 min | Table game | lesson 4 |
+| 4 | Sight Word Hopscotch | 15 min | Outdoors | lesson 3 |
+| 5 | Mix It Kitchen | 15 min | Kitchen | lessons 1 and 5 |
+| 6 | Word Family Houses | 15 min | Art and making | lesson 6 |
+| 7 | Big Pig Puppet Show | 15 min | Pretend play | lesson 5 |
+| 8 | Sight Word Flashlight | 10 min | Bedtime or bath | lesson 3 |
 
 ## Pig Pen Sort
 

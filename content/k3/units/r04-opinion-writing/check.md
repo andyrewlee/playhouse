@@ -5,7 +5,7 @@ Child's name: ______________________   Date: ____________   Done in one sitting?
 
 ## Unit check: What this is for
 
-R04 taught opinion writing: drawing, telling and writing what your child likes and why, starting sentences with a capital and writing I, spelling by sounds, making writing better with help, and sharing it with a digital tool. This check is built around one small piece of writing they make today.
+This unit taught opinion writing: drawing, telling and writing what your child likes and why, starting sentences with a capital and writing I, spelling by sounds, making writing better with help, and sharing it with a digital tool. This check is built around one small piece of writing they make today.
 
 This check covers: **W.K.1** (Use drawing, dictating and writing to compose opinion pieces that tell the topic or book and state an opinion or preference.), **SL.K.5** (Add drawings or other visual displays to descriptions as desired to provide additional detail.), **L.K.2a** (Capitalize the first word in a sentence and the pronoun I.), **L.K.1a** (Print many upper- and lowercase letters.), **L.K.2d** (Spell simple words phonetically, drawing on knowledge of sound-letter relationships.), **W.K.5** (With guidance and support, respond to questions and suggestions and add details to strengthen writing.), **L.K.1f** (Produce and expand complete sentences in shared language activities.), **W.K.6** (With guidance and support, explore a variety of digital tools to produce and publish writing.), **SL.K.6** (Speak audibly and express thoughts, feelings and ideas clearly.).
 

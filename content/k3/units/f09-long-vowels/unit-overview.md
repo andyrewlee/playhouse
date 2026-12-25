@@ -6,7 +6,7 @@ Vowels that say their names: open syllables and silent e.
 
 ## Scope and sequence
 
-**F09 Long Vowels (weeks 26 to 29)**
+**Long Vowels (weeks 26 to 29)**
 
 Vowels that say their names: open syllables and silent e.
 

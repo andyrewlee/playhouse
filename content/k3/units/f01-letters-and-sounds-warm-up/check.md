@@ -5,7 +5,7 @@ Child's name: ______________________   Date: ____________   Done in one sitting?
 
 ## Unit check: What this is for
 
-F01 was the warm-up: letter names, the main sound for each consonant and short vowel, rhyming, and clapping syllables. Every later phonics unit stands on these. If one part is not yet, keep working on it while you move into F02 (F02 is mostly listening work, so there is time).
+This unit was the warm-up: letter names, the main sound for each consonant and short vowel, rhyming, and clapping syllables. Every later phonics unit stands on these. If one part is not yet, keep working on it while you move into the 'How Print Works and Hearing Sounds' unit (mostly listening work, so there is time).
 
 This check covers: **RF.K.1d** (Recognize and name all upper- and lowercase letters of the alphabet.), **RF.K.3a** (Demonstrate one-to-one letter-sound correspondence by producing the primary sound for each consonant.), **RF.K.3b** (Associate the long and short sounds with the common spellings for the five major vowels.), **RF.K.2a** (Recognize and produce rhyming words.), **RF.K.2b** (Count, pronounce, blend and segment syllables in spoken words.).
 

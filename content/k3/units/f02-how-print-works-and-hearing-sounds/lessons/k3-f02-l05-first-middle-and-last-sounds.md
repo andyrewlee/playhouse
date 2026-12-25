@@ -6,7 +6,7 @@ This lesson moves your child from big word parts to single sounds. They learn to
 
 ## Why it matters
 
-To spell 'cat' in F03 your child has to hear /k/ first, /a/ in the middle and /t/ last, and write a letter for each. To read it, they do the same in reverse. The middle vowel is the hardest to hear and the one most often left out in early spelling ('ct' for cat), so we give it extra practice. In 1st grade, hearing every sound in order lets them spell longer words like 'stamp' and 'lunch'.
+To spell 'cat' in the 'Short a' unit your child has to hear /k/ first, /a/ in the middle and /t/ last, and write a letter for each. To read it, they do the same in reverse. The middle vowel is the hardest to hear and the one most often left out in early spelling ('ct' for cat), so we give it extra practice. In 1st grade, hearing every sound in order lets them spell longer words like 'stamp' and 'lunch'.
 
 ## The evidence
 
@@ -127,7 +127,7 @@ Store cat: c in the engine, a in the middle, t in the caboose. Then give storage
 |---|---|
 | Gives the letter name ("tee" for /t/). | "That's its name. What sound do you hear?" Then hold up the card so your child links the sound to the letter. |
 | Gives the first sound no matter what you ask. | Touch the cup you're asking about every time, and practice the caboose alone for a few days. |
-| Gives the ending ("at") for the middle sound. | Whisper the first and last sounds and shout only the middle: "c-AAA-t." Use the F01 vowel motions. |
+| Gives the ending ("at") for the middle sound. | Whisper the first and last sounds and shout only the middle: "c-AAA-t." Use the vowel motions from 'Letters and Sounds Warm-Up'. |
 | Gives the vowel's name ("ay") for the middle of cat. | "That's the letter's name. Its sound is the apple sound: /a/." Do the chomp together. |
 
 ## Check for understanding
@@ -135,7 +135,7 @@ Store cat: c in the engine, a in the middle, t in the caboose. Then give storage
 - **How:** At the end of day 2, use 6 words your child hasn't practiced: for 2 words ask the first sound (net, gum), for 2 the last sound (cup, bed), and for 2 the middle sound (hat, top).
 - **Look for:** Your child says each as a pure sound and gets the position right.
 - **Mastery:** Already has it (move faster): 6 of 6 on day 1, so skip day 2 and go to lesson 6. On track: 5 of 6 by the end of day 2, with first and last sounds all correct.
-- **If not yet:** Needs more time: if first and last sounds are secure but the middle isn't, go on to lesson 6 and keep 2 minutes of middle-sound practice (a and o only) every day; F03 needs short a in the middle. If first or last sounds are shaky too, repeat day 2 of this lesson and recheck.
+- **If not yet:** Needs more time: if first and last sounds are secure but the middle isn't, go on to lesson 6 and keep 2 minutes of middle-sound practice (a and o only) every day; the 'Short a' unit needs short a in the middle. If first or last sounds are shaky too, repeat day 2 of this lesson and recheck.
 
 ## Quick check
 
@@ -145,7 +145,7 @@ Store cat: c in the engine, a in the middle, t in the caboose. Then give storage
 4. 'What is the middle sound in hat?' **Answer:** /a/
 5. 'What is the middle sound in top?' **Answer:** /o/
 
-**Mastery:** 4 of 5 correct, said as sounds, not letter names. The middle /a/ item must be correct before F03.
+**Mastery:** 4 of 5 correct, said as sounds, not letter names. The middle /a/ item must be correct before the 'Short a' unit.
 
 ## Hands-on activities
 

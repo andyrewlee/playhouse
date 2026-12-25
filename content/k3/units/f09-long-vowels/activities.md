@@ -23,14 +23,14 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 | # | Activity | Time | Where | Goes with |
 |---|---|---|---|---|
-| 1 | Magic E Wand | 10 min | Pretend play | l02, l03 |
-| 2 | Long or Short Relay | 10 min | Movement game | l04 |
-| 3 | Kite Tail Words | 25 min | Outdoors | l03 |
-| 4 | Bake a Cake | 25 min | Kitchen | l02 |
-| 5 | Sight Word Treasure Map | 20 min | Movement game | l05 |
-| 6 | Me, We, Go Chant | 5 min | Movement game | l01 |
-| 7 | Page Swap Reading | 15 min | Bedtime or bath | l06 |
-| 8 | Magic E in Your Head | 5 min | Car or on the go | l02, l03 |
+| 1 | Magic E Wand | 10 min | Pretend play | lessons 2 and 3 |
+| 2 | Long or Short Relay | 10 min | Movement game | lesson 4 |
+| 3 | Kite Tail Words | 25 min | Outdoors | lesson 3 |
+| 4 | Bake a Cake | 25 min | Kitchen | lesson 2 |
+| 5 | Sight Word Treasure Map | 20 min | Movement game | lesson 5 |
+| 6 | Me, We, Go Chant | 5 min | Movement game | lesson 1 |
+| 7 | Page Swap Reading | 15 min | Bedtime or bath | lesson 6 |
+| 8 | Magic E in Your Head | 5 min | Car or on the go | lessons 2 and 3 |
 
 ## Magic E Wand
 

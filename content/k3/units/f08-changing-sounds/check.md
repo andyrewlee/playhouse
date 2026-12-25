@@ -5,7 +5,7 @@ Child's name: ______________________   Date: ____________   Done in one sitting?
 
 ## Unit check: What this is for
 
-F08 mixed all the short vowels and taught your child to change or add one sound to make a new word, to notice which letter changed, the sight words play, little, down, was, and the book The Fox and the Hen. Changing sounds is the skill that makes reading and spelling flexible.
+This unit mixed all the short vowels and taught your child to change or add one sound to make a new word, to notice which letter changed, the sight words play, little, down, was, and the book The Fox and the Hen. Changing sounds is the skill that makes reading and spelling flexible.
 
 This check covers: **RF.K.3b** (Associate the long and short sounds with the common spellings for the five major vowels.), **RF.K.2e** (Add or substitute individual sounds in simple one-syllable words to make new words.), **RF.K.3d** (Distinguish between similarly spelled words by identifying the sounds of the letters that differ.), **RF.K.3c** (Read common high-frequency words by sight (e.g., the, of, to, you, she, my, is, are, do, does).), **RF.K.4** (Read emergent-reader texts with purpose and understanding.).
 
@@ -24,7 +24,7 @@ This check covers: **RF.K.3b** (Associate the long and short sounds with the com
 
 ## Unit check: What your child reads themselves
 
-Anything your child reads themselves (shown in bold after *They read*) uses only decodable words and sight words taught through this unit. You read everything else aloud. Through F08: short vowels a, i, o, u, e; sight words: I, a, the, see, like, is, to, and, go, can, we, my, you, said, look, have, me, here, for, come, play, little, down, was.
+Anything your child reads themselves (shown in bold after *They read*) uses only decodable words and sight words taught through this unit. You read everything else aloud. Through this unit: short vowels a, i, o, u, e; sight words: I, a, the, see, like, is, to, and, go, can, we, my, you, said, look, have, me, here, for, come, play, little, down, was.
 
 ## Unit check: What you need
 

@@ -6,7 +6,7 @@ Blend and build short a CVC words; first high-frequency words; first decodable b
 
 ## Scope and sequence
 
-**F03 Short a (weeks 7 to 10)**
+**Short a (weeks 7 to 10)**
 
 Blend and build short a CVC words; first high-frequency words; first decodable book.
 

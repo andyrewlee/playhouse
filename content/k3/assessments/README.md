@@ -4,9 +4,9 @@ Everything here is meant to feel like a game, never a test. Each check is one-on
 
 ## The year at a glance
 
-1. **Week 1:** the [beginning of Kindergarten diagnostic](diagnostic/k3-beginning-diagnostic.md) (about 30 minutes, in two to four short sittings) tells you whether to shorten, keep or stretch the warm-up units M01 and F01. Add the timer lines from the fall look in "Three quick looks a year", in this guide.
+1. **Week 1:** the [beginning of Kindergarten diagnostic](diagnostic/k3-beginning-diagnostic.md) (about 30 minutes, in two to four short sittings) tells you whether to shorten, keep or stretch the warm-up units 'Number Sense Warm-Up' and 'Letters and Sounds Warm-Up'. Add the timer lines from the fall look in "Three quick looks a year", in this guide.
 2. **After each unit:** one session on that unit's check (10 to 15 minutes). Each skill taught in the unit (a **standard** is one line of the Common Core list) has at least two items, a mastery rule (about 80%, no item at 0), and an 'if not yet' plan naming the lessons to revisit and games to play.
-3. **Winter and spring:** the other two looks, a few minutes each. They come up with the unit checks for F05 and M05, then F10 and M10, and show early whether your child needs more help.
+3. **Winter and spring:** the other two looks, a few minutes each. They come up with the unit checks for 'Short o' and 'Making Numbers to 10', then 'Ready Readers' and 'Measure, Sort and Count', and show early whether your child needs more help.
 4. **End of the year:** the [readiness check](readiness/k3-readiness-check.md) covers all 88 standards over 4 short days, and science and history over 2 more, with 'Ready for 1st grade' rules per domain and a summer plan. Keep the [quick-reference checklist](readiness/k3-readiness-quick-checklist.md).
 5. **All year:** copy results into the [progress tracker](progress-tracker.md).
 
@@ -50,7 +50,7 @@ Everything here is meant to feel like a game, never a test. Each check is one-on
 | [k3-r06-check](../units/r06-narrative-writing/check.md) | Story Maker | Reading, Writing, Speaking and Language | 24 | 30 | 10 | 20 |
 | [k3-r07-check](../units/r07-word-power-grammar/check.md) | Word Builders | Reading, Writing, Speaking and Language | 27 | 15 | 9 | 18 |
 | [k3-r08-check](../units/r08-word-power-meaning/check.md) | Word Wizard | Reading, Writing, Speaking and Language | 31 | 12 | 7 | 14 |
-| [k3-c01-check](../units/c01-thinking-like-a-computer/check.md) | Robot Test Day (optional, for the optional C01 unit) | Extra: Computer Science and AI | 25 | 15 | 7 | 18 |
+| [k3-c01-check](../units/c01-thinking-like-a-computer/check.md) | Robot Test Day (optional, for the optional 'Thinking Like a Computer' unit) | Extra: Computer Science and AI | 25 | 15 | 7 | 18 |
 
 ## Readiness and diagnostic
 
@@ -58,7 +58,7 @@ Everything here is meant to feel like a game, never a test. Each check is one-on
 |---|---|
 | [readiness/k3-readiness-check.md](readiness/k3-readiness-check.md) | End-of-Kindergarten readiness check: all 88 standards plus science and history, 116 items and 8 mixed games, 6 days, ready-for-1st-grade rules, summer plan. |
 | [readiness/k3-readiness-quick-checklist.md](readiness/k3-readiness-quick-checklist.md) | One-page checklist to keep. |
-| [diagnostic/k3-beginning-diagnostic.md](diagnostic/k3-beginning-diagnostic.md) | Beginning of Kindergarten diagnostic for the entry skills in entry-skills.md, with M01/F01 placement. |
+| [diagnostic/k3-beginning-diagnostic.md](diagnostic/k3-beginning-diagnostic.md) | Beginning of Kindergarten diagnostic for the entry skills in entry-skills.md, with the 'Number Sense Warm-Up' unit and the 'Letters and Sounds Warm-Up' unit placement. |
 | [progress-tracker.md](progress-tracker.md) | Per-standard tracker: where each standard is introduced, unit check results, readiness result. |
 
 If reading checks keep coming back "not yet", read "When reading is slow to come" in this guide.

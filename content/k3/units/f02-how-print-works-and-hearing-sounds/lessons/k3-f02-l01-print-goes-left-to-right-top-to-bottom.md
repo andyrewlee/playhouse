@@ -6,7 +6,7 @@ Before your child can read words, they have to know where they are and which way
 
 ## Why it matters
 
-In F03 your child reads their first sentences. If their eyes start in the wrong place or jump lines, the words come out scrambled even when they know them. Driving their finger along the line now also sets up the next lesson, one tap for each spoken word.
+In the 'Short a' unit your child reads their first sentences. If their eyes start in the wrong place or jump lines, the words come out scrambled even when they know them. Driving their finger along the line now also sets up the next lesson, one tap for each spoken word.
 
 ## The evidence
 

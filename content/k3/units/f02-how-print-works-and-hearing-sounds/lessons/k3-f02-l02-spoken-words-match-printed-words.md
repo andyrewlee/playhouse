@@ -6,7 +6,7 @@ Young children often think print is one long string, or that a long thing (a tra
 
 ## Why it matters
 
-This is the idea that makes reading possible: speech is made of words, and each word is written with a specific set of letters in a specific order. When your child reads their first book in F03, they must point to each word as they read it, so their eyes stay with their voice. Later, in 1st grade, knowing a word is always spelled the same way is how they store words for quick reading.
+This is the idea that makes reading possible: speech is made of words, and each word is written with a specific set of letters in a specific order. When your child reads their first book in the 'Short a' unit, they must point to each word as they read it, so their eyes stay with their voice. Later, in 1st grade, knowing a word is always spelled the same way is how they store words for quick reading.
 
 ## The evidence
 
@@ -136,7 +136,7 @@ Read the lines to your child once, pointing. Then they are the search tool: they
 - **How:** At the end of day 2, write a new 4-word sentence your child has heard a few times ('I see a cat.'). Read it once. Then they point to each word as they say it with you. Ask them to show you the word 'cat'.
 - **Look for:** One tap per word, finishing on the last word as your child says it, and finding 'cat' (they may use where it is in the sentence).
 - **Mastery:** Already has it (move faster): your child matches every word in the rhyme line on day 1 and gives a two-part word like cupcake one tap. Skip day 2 and go to lesson 3. On track: one tap per word on a 4-word sentence by the end of day 2.
-- **If not yet:** Needs more time: practice pointing during one short book or rhyme each day, using only 3 to 4 word sentences with one-syllable words, and recheck during lesson 3. This skill grows naturally as your child starts reading in F03, so keep pointing during every read-aloud.
+- **If not yet:** Needs more time: practice pointing during one short book or rhyme each day, using only 3 to 4 word sentences with one-syllable words, and recheck during lesson 3. This skill grows naturally as your child starts reading in the 'Short a' unit, so keep pointing during every read-aloud.
 
 ## Quick check
 

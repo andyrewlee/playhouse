@@ -23,13 +23,13 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 | # | Activity | Time | Where | Goes with |
 |---|---|---|---|---|
-| 1 | Lily Pad Hop | 10 min | Movement game | l01 |
-| 2 | Hot Pot Soup | 10 min | Pretend play | l02 |
-| 3 | Question or Telling? | 10 min | Movement game | l04 |
-| 4 | Go Stop Sight Words | 15 min | Outdoors | l03 |
-| 5 | Word Family Cups | 15 min | Table game | l06 |
-| 6 | Hop, Dog, Hop Theater | 15 min | Pretend play | l05 |
-| 7 | Bath Letter Words | 10 min | Bedtime or bath | l01 |
+| 1 | Lily Pad Hop | 10 min | Movement game | lesson 1 |
+| 2 | Hot Pot Soup | 10 min | Pretend play | lesson 2 |
+| 3 | Question or Telling? | 10 min | Movement game | lesson 4 |
+| 4 | Go Stop Sight Words | 15 min | Outdoors | lesson 3 |
+| 5 | Word Family Cups | 15 min | Table game | lesson 6 |
+| 6 | Hop, Dog, Hop Theater | 15 min | Pretend play | lesson 5 |
+| 7 | Bath Letter Words | 10 min | Bedtime or bath | lesson 1 |
 
 ## Lily Pad Hop
 

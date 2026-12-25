@@ -21,15 +21,15 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 | # | Activity | Time | Where | Goes with |
 |---|---|---|---|---|
-| 1 | Noun or Verb Charades | 10 min | Movement game | l01 |
-| 2 | Set the Table Plurals | 10 min | Kitchen | l02 |
-| 3 | Twenty Questions | 10 min | Car or on the go | l03 |
-| 4 | Where Is Bear? | 10 min | Movement game | l04 |
-| 5 | Obstacle Course | 20 min | Outdoors | l04 |
-| 6 | Silly Sentence Builder | 10 min | Table game | l05 |
-| 7 | Dinner News Report | 10 min | Pretend play | l05 |
-| 8 | Bedtime Question Detective | 5 min | Bedtime or bath | l03 |
-| 9 | Sidewalk Chalk Letter Hop | 10 min | Outdoors | l06 |
+| 1 | Noun or Verb Charades | 10 min | Movement game | lesson 1 |
+| 2 | Set the Table Plurals | 10 min | Kitchen | lesson 2 |
+| 3 | Twenty Questions | 10 min | Car or on the go | lesson 3 |
+| 4 | Where Is Bear? | 10 min | Movement game | lesson 4 |
+| 5 | Obstacle Course | 20 min | Outdoors | lesson 4 |
+| 6 | Silly Sentence Builder | 10 min | Table game | lesson 5 |
+| 7 | Dinner News Report | 10 min | Pretend play | lesson 5 |
+| 8 | Bedtime Question Detective | 5 min | Bedtime or bath | lesson 3 |
+| 9 | Sidewalk Chalk Letter Hop | 10 min | Outdoors | lesson 6 |
 
 ## Noun or Verb Charades
 

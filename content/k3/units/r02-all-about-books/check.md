@@ -5,7 +5,7 @@ Child's name: ______________________   Date: ____________   Done in one sitting?
 
 ## Unit check: What this is for
 
-R02 taught the parts of a book, what authors and illustrators do, the difference between storybooks and poems, how to ask about new words (including words with two meanings), and comparing the adventures of two characters. These help your child think about books as things people make, and talk about them like a reader.
+This unit taught the parts of a book, what authors and illustrators do, the difference between storybooks and poems, how to ask about new words (including words with two meanings), and comparing the adventures of two characters. These help your child think about books as things people make, and talk about them like a reader.
 
 This check covers: **RI.K.5** (Identify the front cover, back cover and title page of a book.), **RL.K.6** (With prompting and support, name the author and illustrator and define the role of each in telling the story.), **RI.K.6** (Name the author and illustrator of a text and define the role of each in presenting the ideas or information.), **RL.K.5** (Recognize common types of texts (e.g., storybooks, poems).), **RL.K.4** (Ask and answer questions about unknown words in a text.), **RI.K.4** (With prompting and support, ask and answer questions about unknown words in a text.), **L.K.4a** (Identify new meanings for familiar words and apply them accurately (e.g., duck is a bird and to duck).), **RL.K.9** (With prompting and support, compare and contrast the adventures and experiences of characters in familiar stories.).
 

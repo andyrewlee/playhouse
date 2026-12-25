@@ -121,7 +121,7 @@ Watch out the window for 3 minutes. For each bird your child sees, they make a t
 - **How:** During the day-2 presentation, watch for the four Quick check items. Ask one question at the end.
 - **Look for:** Your child names the topic first, tells at least 3 facts in a voice you can hear from across the room, shows their pictures or poster while talking, and answers a question with a sensible fact.
 - **Mastery:** All 4 check items, with at most one reminder.
-- **If not yet:** Plan another small show later in the week (your child's book for a neighbor, a cousin or at bedtime). Speaking grows with low-pressure chances, and the R06 lessons end with sharing again.
+- **If not yet:** Plan another small show later in the week (your child's book for a neighbor, a cousin or at bedtime). Speaking grows with low-pressure chances, and the 'Narrative Writing' lessons end with sharing again.
 
 ## Quick check
 

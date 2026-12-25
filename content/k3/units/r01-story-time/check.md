@@ -5,7 +5,7 @@ Child's name: ______________________   Date: ____________   Done in one sitting?
 
 ## Unit check: What this is for
 
-R01 taught your child to listen to a story with purpose, ask and answer questions about it, name the characters, setting and big events, retell it, use the pictures, and take turns in a 'book talk'. These are the comprehension and conversation habits every later reading unit uses, and they are half of what makes a strong reader.
+This unit taught your child to listen to a story with purpose, ask and answer questions about it, name the characters, setting and big events, retell it, use the pictures, and take turns in a 'book talk'. These are the comprehension and conversation habits every later reading unit uses, and they are half of what makes a strong reader.
 
 This check covers: **RL.K.1** (With prompting and support, ask and answer questions about key details in a text.), **RL.K.10** (Actively engage in group reading activities with purpose and understanding.), **SL.K.1a** (Follow agreed-upon rules for discussions (listening to others, taking turns).), **RL.K.3** (With prompting and support, identify characters, settings and major events in a story.), **RL.K.2** (With prompting and support, retell familiar stories, including key details.), **SL.K.2** (Confirm understanding of a text read aloud or information presented by asking and answering questions about key details and requesting clarification.), **SL.K.1b** (Continue a conversation through multiple exchanges.), **SL.K.3** (Ask and answer questions to seek help, get information or clarify something not understood.), **RL.K.7** (With prompting and support, describe the relationship between illustrations and the story in which they appear.).
 

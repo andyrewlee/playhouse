@@ -5,7 +5,7 @@ Child's name: ______________________   Date: ____________   Done in one sitting?
 
 ## Unit check: What this is for
 
-R05 taught informative writing and early research: naming a topic and telling facts about it, doing a shared research project, remembering and gathering information, writing an all-about book, and presenting what your child learned. This check uses the all-about book from the unit plus a short new task.
+This unit taught informative writing and early research: naming a topic and telling facts about it, doing a shared research project, remembering and gathering information, writing an all-about book, and presenting what your child learned. This check uses the all-about book from the unit plus a short new task.
 
 This check covers: **W.K.2** (Use drawing, dictating and writing to compose informative/explanatory texts that name the topic and supply some information about it.), **SL.K.4** (Describe familiar people, places, things and events and, with prompting and support, provide additional detail.), **W.K.7** (Participate in shared research and writing projects.), **RI.K.1** (With prompting and support, ask and answer questions about key details in a text.), **W.K.8** (With guidance and support, recall information from experiences or gather information from provided sources to answer a question.), **L.K.2c** (Write a letter or letters for most consonant and short-vowel sounds.), **SL.K.5** (Add drawings or other visual displays to descriptions as desired to provide additional detail.), **SL.K.6** (Speak audibly and express thoughts, feelings and ideas clearly.).
 

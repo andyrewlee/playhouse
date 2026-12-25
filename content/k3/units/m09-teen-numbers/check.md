@@ -5,7 +5,7 @@ Child's name: ______________________   Date: ____________   Done in one sitting?
 
 ## Unit check: What this is for
 
-M09 taught that the numbers 11 to 19 are made of ten ones and some more ones, and to count, show and write numbers up to 20. Seeing 14 as '10 and 4' is the first step to place value, the big idea of 1st and 2nd grade math.
+This unit taught that the numbers 11 to 19 are made of ten ones and some more ones, and to count, show and write numbers up to 20. Seeing 14 as '10 and 4' is the first step to place value, the big idea of 1st and 2nd grade math.
 
 This check covers: **K.NBT.A.1** (Compose and decompose numbers 11-19 into ten ones and some further ones; record with a drawing or equation (e.g., 18 = 10 + 8).), **K.CC.B.5** (Count to answer how many for up to 20 things in a line, array or circle, or up to 10 scattered; given a number 1-20, count out that many objects.), **K.CC.A.3** (Write numbers 0 to 20; represent a number of objects with a written numeral 0-20 (0 = no objects).), **K.CC.C.6** (Identify whether the number of objects in one group is greater than, less than, or equal to another group (by matching or counting; groups up to 10).).
 

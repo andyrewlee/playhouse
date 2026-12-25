@@ -5,7 +5,7 @@ Child's name: ______________________   Date: ____________   Done in one sitting?
 
 ## Unit check: What this is for
 
-R03 taught your child to learn from nonfiction: the main topic, key details, how pictures and words work together, how ideas connect (like a life cycle), the reasons an author gives, and comparing two texts on the same topic. Reading to learn is a big part of 1st grade and beyond.
+This unit taught your child to learn from nonfiction: the main topic, key details, how pictures and words work together, how ideas connect (like a life cycle), the reasons an author gives, and comparing two texts on the same topic. Reading to learn is a big part of 1st grade and beyond.
 
 This check covers: **RI.K.2** (With prompting and support, identify the main topic and retell key details of a text.), **RI.K.10** (Actively engage in group reading activities with purpose and understanding.), **RI.K.1** (With prompting and support, ask and answer questions about key details in a text.), **RI.K.7** (With prompting and support, describe the relationship between illustrations and the text in which they appear.), **RI.K.3** (With prompting and support, describe the connection between two individuals, events, ideas or pieces of information in a text.), **RI.K.8** (With prompting and support, identify the reasons an author gives to support points in a text.), **RI.K.9** (With prompting and support, identify basic similarities and differences between two texts on the same topic.), **SL.K.2** (Confirm understanding of a text read aloud or information presented by asking and answering questions about key details and requesting clarification.).
 

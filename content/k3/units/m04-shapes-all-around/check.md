@@ -5,7 +5,7 @@ Child's name: ______________________   Date: ____________   Done in one sitting?
 
 ## Unit check: What this is for
 
-M04 taught position words, naming flat and solid shapes no matter how they are turned or how big they are, telling flat from solid, comparing shapes by sides and corners, building and drawing shapes, and putting shapes together. Shape and space skills support later geometry, measurement and even reading maps and graphs.
+This unit taught position words, naming flat and solid shapes no matter how they are turned or how big they are, telling flat from solid, comparing shapes by sides and corners, building and drawing shapes, and putting shapes together. Shape and space skills support later geometry, measurement and even reading maps and graphs.
 
 This check covers: **K.G.A.1** (Describe objects in the environment using names of shapes, and describe relative positions using terms such as above, below, beside, in front of, behind, next to.), **K.G.A.2** (Correctly name shapes regardless of their orientation or overall size.), **K.G.A.3** (Identify shapes as two-dimensional (flat) or three-dimensional (solid).), **K.G.B.4** (Analyze and compare 2D and 3D shapes in different sizes and orientations, using informal language to describe similarities, differences, parts (sides, vertices/corners) and attributes.), **K.G.B.5** (Model shapes in the world by building shapes from components (e.g., sticks and clay balls) and drawing shapes.), **K.G.B.6** (Compose simple shapes to form larger shapes.).
 

@@ -121,7 +121,7 @@ Your child closes their eyes. Clap slowly while they count in their head, then s
 - **How:** At the end of day 2, give your child a scattered pile of 9 and a circle of 7. They count each, then you ask "How many?"
 - **Look for:** Your child answers with the last number they counted, without recounting, and both counts are right.
 - **Mastery:** Both totals right, said without recounting.
-- **If not yet:** Move on (this idea comes back in unit M02), but use count, sweep and say the total every time you count together. If your child was solid on day 1, skip the practice page and go on to quick looks.
+- **If not yet:** Move on (this idea comes back in the 'Numbers 0 to 10' unit), but use count, sweep and say the total every time you count together. If your child was solid on day 1, skip the practice page and go on to quick looks.
 
 ## Quick check
 
@@ -154,4 +154,4 @@ When your child sets the table, ask "How many plates did you put out?" after the
 
 - **Quick probe:** Day 1, Step 2: your child counts their grab, then you ask "How many?" Day 2: a scattered pile of 10, then "How many?"
 - **Already has it:** Your child answers with the last number right away on both days, counts a scattered 10 correctly, and handles rows and circles. Do the app once and go on to quick looks.
-- **Needs more time:** Your child recounts every time, or answers with a different number from the one they ended on. Keep going with the unit, but add count, sweep and say the total to every counting moment for a week. Unit M02 has a full lesson on this, so one or two extra days here is plenty.
+- **Needs more time:** Your child recounts every time, or answers with a different number from the one they ended on. Keep going with the unit, but add count, sweep and say the total to every counting moment for a week. The 'Numbers 0 to 10' unit has a full lesson on this, so one or two extra days here is plenty.

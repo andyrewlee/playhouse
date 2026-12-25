@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Unit M01 checked whether your child answers "How many?" with the last number they said. This lesson makes that idea solid and adds the surprising part: the total is the same whichever object you start with, whichever order you count in, and however the objects are arranged. This is when counting becomes a tool they trust.
+The 'Number Sense Warm-Up' unit checked whether your child answers "How many?" with the last number they said. This lesson makes that idea solid and adds the surprising part: the total is the same whichever object you start with, whichever order you count in, and however the objects are arranged. This is when counting becomes a tool they trust.
 
 ## Why it matters
 

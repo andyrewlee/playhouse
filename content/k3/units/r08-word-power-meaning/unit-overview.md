@@ -6,7 +6,7 @@ Categories, opposites, real-life word connections, shades of meaning, word parts
 
 ## Scope and sequence
 
-**R08 Word Power: Meaning (weeks 28 to 31)**
+**Word Power: Meaning (weeks 28 to 31)**
 
 Categories, opposites, real-life word connections, shades of meaning, word parts and new meanings.
 

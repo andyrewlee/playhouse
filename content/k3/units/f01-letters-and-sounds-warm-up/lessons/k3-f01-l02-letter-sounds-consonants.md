@@ -6,7 +6,7 @@ Reading is turning letters into sounds and sounds into words. This lesson gives 
 
 ## Why it matters
 
-When your child reads 'cat' in unit F03, they will say /k/ /a/ /t/ and blend them. If their sounds come out as 'kuh-a-tuh', the blend sounds like 'kuhatuh' and they can't hear the word. Pure, quick sounds make blending easy.
+When your child reads 'cat' in the 'Short a' unit, they will say /k/ /a/ /t/ and blend them. If their sounds come out as 'kuh-a-tuh', the blend sounds like 'kuhatuh' and they can't hear the word. Pure, quick sounds make blending easy.
 
 ## The evidence
 
@@ -133,7 +133,7 @@ Lay a three-card message in a row, such as d, c, l. Your child reads it left to 
 - **How:** At the end of day 2, flash all 21 consonant cards in a shuffled order and have your child say each sound.
 - **Look for:** A clean sound within about 3 seconds, with no extra 'uh', and the sound, not the letter name.
 - **Mastery:** Already has it (move faster): 19 or more of 21 sounds correct on day 1 means your child can skip day 2 and go on to lesson 3; keep their 1 or 2 misses in 'I spy' games. On track: 15 or more of 21 by the end of day 2.
-- **If not yet:** Needs more time: if your child knows fewer than 15 consonant sounds, add a third day, and then keep 5 minutes of sound flash plus 'I spy' every day through F01 and F02, 3 to 5 new sounds at a time. They need about 8 to 10 solid sounds, including m, s, t, p, n and c, before blending in F03 feels good. Recheck at the end of F01.
+- **If not yet:** Needs more time: if your child knows fewer than 15 consonant sounds, add a third day, and then keep 5 minutes of sound flash plus 'I spy' every day through this unit and the 'How Print Works and Hearing Sounds' unit, 3 to 5 new sounds at a time. They need about 8 to 10 solid sounds, including m, s, t, p, n and c, before blending in the 'Short a' unit feels good. Recheck at the end of this unit.
 
 ## Quick check
 

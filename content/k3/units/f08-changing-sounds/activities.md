@@ -23,13 +23,13 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 | # | Activity | Time | Where | Goes with |
 |---|---|---|---|---|
-| 1 | Word Ladder Climb | 15 min | Movement game | l02, l03 |
-| 2 | Wizard Sound Swap | 10 min | Pretend play | l02 |
-| 3 | Add a Sound | 5 min | Car or on the go | l04 |
-| 4 | Vowel Bucket Toss | 15 min | Outdoors | l01 |
-| 5 | Sight Word Memory | 15 min | Table game | l05 |
-| 6 | Fox and Hen Masks | 20 min | Pretend play | l06 |
-| 7 | Paper Word Chain | 20 min | Art and making | l03 |
+| 1 | Word Ladder Climb | 15 min | Movement game | lessons 2 and 3 |
+| 2 | Wizard Sound Swap | 10 min | Pretend play | lesson 2 |
+| 3 | Add a Sound | 5 min | Car or on the go | lesson 4 |
+| 4 | Vowel Bucket Toss | 15 min | Outdoors | lesson 1 |
+| 5 | Sight Word Memory | 15 min | Table game | lesson 5 |
+| 6 | Fox and Hen Masks | 20 min | Pretend play | lesson 6 |
+| 7 | Paper Word Chain | 20 min | Art and making | lesson 3 |
 
 ## Word Ladder Climb
 

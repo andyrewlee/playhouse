@@ -25,16 +25,16 @@ A note on words: say that computers and robots follow rules, use examples and gu
 
 | # | Activity | Time | Where | Goes with |
 |---|---|---|---|---|
-| 1 | Robot Grown-Up | 15 min | Movement game | l02, l03 |
-| 2 | Robot Sandwich | 10 min | Kitchen | l01 |
-| 3 | Tape Grid Treasure Hunt | 15 min | Movement game | l02, l04 |
-| 4 | Buggy Dance | 10 min | Movement game | l03 |
-| 5 | Loop Band | 10 min | Movement game | l04 |
-| 6 | If-Then Sorting Machine | 10 min | Table game | l05 |
-| 7 | Laundry Data | 15 min | Table game | l06 |
-| 8 | Teach the Robot | 15 min | Pretend play | l07 |
-| 9 | Finish the Line | 10 min | Car or on the go | l08 |
-| 10 | Is That True? | 5 min | Bedtime or bath | l08 |
+| 1 | Robot Grown-Up | 15 min | Movement game | lessons 2 and 3 |
+| 2 | Robot Sandwich | 10 min | Kitchen | lesson 1 |
+| 3 | Tape Grid Treasure Hunt | 15 min | Movement game | lessons 2 and 4 |
+| 4 | Buggy Dance | 10 min | Movement game | lesson 3 |
+| 5 | Loop Band | 10 min | Movement game | lesson 4 |
+| 6 | If-Then Sorting Machine | 10 min | Table game | lesson 5 |
+| 7 | Laundry Data | 15 min | Table game | lesson 6 |
+| 8 | Teach the Robot | 15 min | Pretend play | lesson 7 |
+| 9 | Finish the Line | 10 min | Car or on the go | lesson 8 |
+| 10 | Is That True? | 5 min | Bedtime or bath | lesson 8 |
 
 ## Robot Grown-Up
 

@@ -32,7 +32,7 @@ Two rules hold for every routine:
 
 1. Get a shoe box or recipe box and a pack of index cards.
 2. Make 7 dividers and label them in order: **Tomorrow, 3 days, 1 week, 2 weeks, 1 month, Secure, Stuck**.
-3. Make a card for each thing to review. **Front:** what your child sees or hears, big and clear: a letter (m), a sound to write (/f/), a numeral (14), a dot pattern, a word to read (sat), a heart word (said), a shape to name, or a prompt for you to say ("Show me 7 on your fingers", "Count on from 37", "What's the first sound in fish?"). **Back:** the skill, the lesson id (for example k3-f03-l01), and a row of small boxes for dates and results.
+3. Make a card for each thing to review. **Front:** what your child sees or hears, big and clear: a letter (m), a sound to write (/f/), a numeral (14), a dot pattern, a word to read (sat), a heart word (said), a shape to name, or a prompt for you to say ("Show me 7 on your fingers", "Count on from 37", "What's the first sound in fish?"). **Back:** the skill, the name of the lesson, and a row of small boxes for dates and results.
 4. Start the box with a few of the letters, sounds and numbers your child missed on the [beginning diagnostic](assessments/diagnostic/k3-beginning-diagnostic.md), then add 2 or 3 more each day as "Letters and Sounds Warm-Up" teaches them, so the warm-up stays at about 8 cards. File new cards behind **Tomorrow** with tomorrow's date in pencil on the top corner.
 
 ### Feed it after every lesson (1 minute)

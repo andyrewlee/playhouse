@@ -6,7 +6,7 @@ Your child learns that real people make books, and that there are two big jobs: 
 
 ## Why it matters
 
-Once your child knows an author chose every word and an illustrator chose every picture, they start asking why: why this word, why this color. That is the start of thinking about an author's purpose, which they meet in nonfiction (R03) and 1st grade. It also ties reading to writing.
+Once your child knows an author chose every word and an illustrator chose every picture, they start asking why: why this word, why this color. That is the start of thinking about an author's purpose, which they meet in nonfiction ('Learning from Nonfiction') and 1st grade. It also ties reading to writing.
 
 ## The evidence
 

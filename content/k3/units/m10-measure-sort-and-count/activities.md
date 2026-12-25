@@ -21,14 +21,14 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 | # | Activity | Time | Where | Goes with |
 |---|---|---|---|---|
-| 1 | Longer or Shorter Hunt | 15 min | Movement game | l02 |
-| 2 | Which Holds More? | 15 min | Kitchen | l03 |
-| 3 | Bag Tug-of-War | 15 min | Table game | l03 |
-| 4 | Laundry Sort and Count | 15 min | Table game | l04, l05 |
-| 5 | Snack Mix Graph | 15 min | Kitchen | l05 |
-| 6 | Body Tracing | 20 min | Art and making | l01, l02 |
-| 7 | Nature Sort | 15 min | Outdoors | l04 |
-| 8 | Math Carnival | 25 min | Movement game | l06 |
+| 1 | Longer or Shorter Hunt | 15 min | Movement game | lesson 2 |
+| 2 | Which Holds More? | 15 min | Kitchen | lesson 3 |
+| 3 | Bag Tug-of-War | 15 min | Table game | lesson 3 |
+| 4 | Laundry Sort and Count | 15 min | Table game | lessons 4 and 5 |
+| 5 | Snack Mix Graph | 15 min | Kitchen | lesson 5 |
+| 6 | Body Tracing | 20 min | Art and making | lessons 1 and 2 |
+| 7 | Nature Sort | 15 min | Outdoors | lesson 4 |
+| 8 | Math Carnival | 25 min | Movement game | lesson 6 |
 
 ## Longer or Shorter Hunt
 

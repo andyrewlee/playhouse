@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This lesson gives the word 'add' its first and simplest meaning: two groups that are already here, pushed together into one group. Your child already knows from the number bond lessons (M05) that a whole is made of two parts. Now the question flips: you know the two parts, so how many are there in all?
+This lesson gives the word 'add' its first and simplest meaning: two groups that are already here, pushed together into one group. Your child already knows from the number bond lessons ('Making Numbers to 10') that a whole is made of two parts. Now the question flips: you know the two parts, so how many are there in all?
 
 ## Why it matters
 

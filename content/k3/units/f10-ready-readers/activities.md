@@ -24,14 +24,14 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 | # | Activity | Time | Where | Goes with |
 |---|---|---|---|---|
-| 1 | Shhh! Board the Ship | 10 min | Pretend play | l01 |
-| 2 | Fish and Chip Shop | 20 min | Pretend play | l01, l02 |
-| 3 | Tongue Peek Mirror | 10 min | Table game | l02 |
-| 4 | One, Two, Three Hops | 10 min | Movement game | l03 |
-| 5 | One or Many Shop | 15 min | Kitchen | l05 |
-| 6 | Radio Show Reread | 15 min | Pretend play | l04, l06 |
-| 7 | Reading Picnic | 30 min | Outdoors | l07 |
-| 8 | Bath Digraph Words | 10 min | Bedtime or bath | l01, l02 |
+| 1 | Shhh! Board the Ship | 10 min | Pretend play | lesson 1 |
+| 2 | Fish and Chip Shop | 20 min | Pretend play | lessons 1 and 2 |
+| 3 | Tongue Peek Mirror | 10 min | Table game | lesson 2 |
+| 4 | One, Two, Three Hops | 10 min | Movement game | lesson 3 |
+| 5 | One or Many Shop | 15 min | Kitchen | lesson 5 |
+| 6 | Radio Show Reread | 15 min | Pretend play | lessons 4 and 6 |
+| 7 | Reading Picnic | 30 min | Outdoors | lesson 7 |
+| 8 | Bath Digraph Words | 10 min | Bedtime or bath | lessons 1 and 2 |
 
 ## Shhh! Board the Ship
 

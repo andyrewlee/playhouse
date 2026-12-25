@@ -6,7 +6,7 @@ Draw, tell and write opinions with a reason; revise with help; publish with a di
 
 ## Scope and sequence
 
-**R04 Opinion Writing (weeks 13 to 16)**
+**Opinion Writing (weeks 13 to 16)**
 
 Draw, tell and write opinions with a reason; revise with help; publish with a digital tool.
 

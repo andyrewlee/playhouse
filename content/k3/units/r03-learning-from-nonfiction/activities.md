@@ -21,14 +21,14 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 | # | Activity | Time | Where | Goes with |
 |---|---|---|---|---|
-| 1 | Topic Grab Bag | 10 min | Table game | l01 |
-| 2 | Field Guide Walk | 20 min | Outdoors | l02, l03 |
-| 3 | Topic Hand | 5 min | Bedtime or bath | l02 |
-| 4 | Caption Match | 15 min | Art and making | l03 |
-| 5 | Melting Ice Science | 15 min | Kitchen | l04, l05 |
-| 6 | TV Reporter | 10 min | Pretend play | l05 |
-| 7 | Two Book Compare | 15 min | Table game | l06 |
-| 8 | Ask the Expert | 5 min | Car or on the go | l02, l06 |
+| 1 | Topic Grab Bag | 10 min | Table game | lesson 1 |
+| 2 | Field Guide Walk | 20 min | Outdoors | lessons 2 and 3 |
+| 3 | Topic Hand | 5 min | Bedtime or bath | lesson 2 |
+| 4 | Caption Match | 15 min | Art and making | lesson 3 |
+| 5 | Melting Ice Science | 15 min | Kitchen | lessons 4 and 5 |
+| 6 | TV Reporter | 10 min | Pretend play | lesson 5 |
+| 7 | Two Book Compare | 15 min | Table game | lesson 6 |
+| 8 | Ask the Expert | 5 min | Car or on the go | lessons 2 and 6 |
 
 ## Topic Grab Bag
 

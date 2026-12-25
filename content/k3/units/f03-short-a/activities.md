@@ -23,14 +23,14 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 | # | Activity | Time | Where | Goes with |
 |---|---|---|---|---|
-| 1 | Feed the Hungry Cat | 10 min | Pretend play | l01 |
-| 2 | Word Family Slider | 15 min | Art and making | l06 |
-| 3 | Sight Word Splat | 10 min | Movement game | l03 |
-| 4 | Fridge Word Building | 10 min | Kitchen | l02 |
-| 5 | Hop and Blend | 10 min | Outdoors | l01 |
-| 6 | Pretend Grocery List | 15 min | Pretend play | l04 |
-| 7 | Act Out The Fat Cat | 15 min | Bedtime or bath | l05 |
-| 8 | Spyglass Sentences | 15 min | Movement game | l03, l05 |
+| 1 | Feed the Hungry Cat | 10 min | Pretend play | lesson 1 |
+| 2 | Word Family Slider | 15 min | Art and making | lesson 6 |
+| 3 | Sight Word Splat | 10 min | Movement game | lesson 3 |
+| 4 | Fridge Word Building | 10 min | Kitchen | lesson 2 |
+| 5 | Hop and Blend | 10 min | Outdoors | lesson 1 |
+| 6 | Pretend Grocery List | 15 min | Pretend play | lesson 4 |
+| 7 | Act Out The Fat Cat | 15 min | Bedtime or bath | lesson 5 |
+| 8 | Spyglass Sentences | 15 min | Movement game | lessons 3 and 5 |
 
 ## Feed the Hungry Cat
 

@@ -5,7 +5,7 @@ Child's name: ______________________   Date: ____________   Done in one sitting?
 
 ## Unit check: What this is for
 
-M07 taught subtraction as taking away and taking apart: acting it out, drawing and crossing out, writing equations, finding a hidden part, knowing the facts within 5, and choosing whether to add or subtract. Together with M06, this is the heart of Kindergarten operations.
+This unit taught subtraction as taking away and taking apart: acting it out, drawing and crossing out, writing equations, finding a hidden part, knowing the facts within 5, and choosing whether to add or subtract. Together with the 'Addition Within 10' unit, this is the heart of Kindergarten operations.
 
 This check covers: **K.OA.A.1** (Represent addition and subtraction with objects, fingers, mental images, drawings, sounds, acting out, verbal explanations, expressions or equations.), **K.OA.A.2** (Solve addition and subtraction word problems, and add and subtract within 10, using objects or drawings.), **K.OA.A.3** (Decompose numbers less than or equal to 10 into pairs in more than one way and record each decomposition by a drawing or equation.), **K.OA.A.5** (Fluently add and subtract within 5.).
 

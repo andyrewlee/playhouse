@@ -6,7 +6,7 @@ Short e words; all five short vowels.
 
 ## Scope and sequence
 
-**F07 Short e (weeks 20 to 23)**
+**Short e (weeks 20 to 23)**
 
 Short e words; all five short vowels.
 

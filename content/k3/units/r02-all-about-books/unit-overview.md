@@ -6,7 +6,7 @@ Parts of a book, author and illustrator, storybooks and poems, unknown words, co
 
 ## Scope and sequence
 
-**R02 All About Books (weeks 5 to 8)**
+**All About Books (weeks 5 to 8)**
 
 Parts of a book, author and illustrator, storybooks and poems, unknown words, comparing characters' adventures.
 

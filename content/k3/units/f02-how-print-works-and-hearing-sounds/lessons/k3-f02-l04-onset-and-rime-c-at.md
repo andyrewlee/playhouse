@@ -2,11 +2,11 @@
 
 ## Purpose
 
-In F01 your child heard whole words rhyme. Now they pull a word into two pieces: the first sound and the ending, and push them back together. This is the bridge between syllables (big pieces) and single sounds (the smallest pieces), which they need for reading.
+In the 'Letters and Sounds Warm-Up' unit your child heard whole words rhyme. Now they pull a word into two pieces: the first sound and the ending, and push them back together. This is the bridge between syllables (big pieces) and single sounds (the smallest pieces), which they need for reading.
 
 ## Why it matters
 
-Reading is blending. In F03, when your child sees c-a-t, they will blend the sounds into 'cat'. Blending two pieces first (/k/ + at) is much easier and builds their confidence. The ending (rime) is also the key to word families: once they can read -at in cat, they can read hat, mat and sat in F03 lesson 6. In 1st grade, the same trick helps with longer endings like -ing and -ake.
+Reading is blending. In the 'Short a' unit, when your child sees c-a-t, they will blend the sounds into 'cat'. Blending two pieces first (/k/ + at) is much easier and builds their confidence. The ending (rime) is also the key to word families: once they can read -at in cat, they can read hat, mat and sat in 'Short a', lesson 6. In 1st grade, the same trick helps with longer endings like -ing and -ake.
 
 ## The evidence
 
@@ -125,7 +125,7 @@ Say the loop together: "Repeat: turn over a card, say its sound, put it with -at
 | If your child... | Try this |
 |---|---|
 | Repeats the parts without blending ("/k/ ... at, /k/ ... at"). | Say them closer and faster each time until they merge: "/k/ ... at, /k/-at, cat!" Bump fists on the last one. |
-| Adds "uh" to the first sound, so "kuh ... at" won't blend. | Clip the sound (F01 lesson 2), or start with stretchy sounds: /mmm/ ... at, /sss/ ... un. |
+| Adds "uh" to the first sound, so "kuh ... at" won't blend. | Clip the sound ('Letters and Sounds Warm-Up', lesson 2), or start with stretchy sounds: /mmm/ ... at, /sss/ ... un. |
 | Splits after the vowel ("su ... n", "ca ... t"). | Say the first sound alone and stop: "/s/. Now the rest." Your child's left fist holds one sound only. |
 | Blends to a different word with the same ending (log for /d/ ... og). | Hold up both pictures and say only the first sound: "/d/. Which one starts that way?" |
 

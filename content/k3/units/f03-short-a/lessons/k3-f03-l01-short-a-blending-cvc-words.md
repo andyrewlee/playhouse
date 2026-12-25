@@ -2,11 +2,11 @@
 
 ## Purpose
 
-This is the day your child starts reading. The letter sounds and robot-talk blending from F01 and F02 come together: they see the letters, say their sounds and blend them into a word. We start with short a and words whose first sound can be stretched (sat, man), because they are easiest to blend.
+This is the day your child starts reading. The letter sounds and robot-talk blending from 'Letters and Sounds Warm-Up' and 'How Print Works and Hearing Sounds' come together: they see the letters, say their sounds and blend them into a word. We start with short a and words whose first sound can be stretched (sat, man), because they are easiest to blend.
 
 ## Why it matters
 
-Sounding out is how children read words they've never seen: about 30 short a words this unit, and every short vowel word by F08. It also builds memory for words: after your child sounds out cat a few times, they know it at a glance.
+Sounding out is how children read words they've never seen: about 30 short a words this unit, and every short vowel word by the 'Changing Sounds' unit. It also builds memory for words: after your child sounds out cat a few times, they know it at a glance.
 
 ## The evidence
 
@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Set out the letter tiles a, m, s, t, n, f, c, p, h, r and b (your child's F01 notes show which sounds are quick). Find three paper lunch bags and put one thing in each: a placemat in the first, a small toy person in the second, a paper fan (fold a scrap of paper back and forth) in the third. Fold each bag shut and stick a note on the front in big lowercase letters, with a dot under each letter: mat, man, fan. Write cat, hat, tap and pan on cards the same way, and keep their picture cards face down.
+Five minutes. Set out the letter tiles a, m, s, t, n, f, c, p, h, r and b (your child's notes from 'Letters and Sounds Warm-Up' show which sounds are quick). Find three paper lunch bags and put one thing in each: a placemat in the first, a small toy person in the second, a paper fan (fold a scrap of paper back and forth) in the third. Fold each bag shut and stick a note on the front in big lowercase letters, with a dot under each letter: mat, man, fan. Write cat, hat, tap and pan on cards the same way, and keep their picture cards face down.
 
 ## Questions to ask
 
@@ -137,7 +137,7 @@ You are a robot that can't read and does exactly what your child says, nothing m
 - **How:** At the end of day 2, show 6 word cards one at a time without pictures: man, sat, cat, map, hat, and one made-up word (dat). Your child reads each one.
 - **Look for:** Your child says each sound left to right and blends into the word on their own, including the made-up word.
 - **Mastery:** 5 of 6 read correctly by blending, including the made-up word.
-- **If not yet:** If your child reads 3 or fewer, spend 2 or 3 more days on stretchy-sound words (sat, man, fan) and 2-letter words (am, at) before lesson 2. If they say sounds correctly but can't blend, go back to robot riddles from F02 lesson 6 for 2 minutes before each lesson.
+- **If not yet:** If your child reads 3 or fewer, spend 2 or 3 more days on stretchy-sound words (sat, man, fan) and 2-letter words (am, at) before lesson 2. If they say sounds correctly but can't blend, go back to robot riddles from 'How Print Works and Hearing Sounds', lesson 6 for 2 minutes before each lesson.
 
 ## Quick check
 

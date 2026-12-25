@@ -23,14 +23,14 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 | # | Activity | Time | Where | Goes with |
 |---|---|---|---|---|
-| 1 | Teddy Says | 10 min | Movement game | l01 |
-| 2 | Shape Detective Walk | 20 min | Outdoors | l02, l03 |
-| 3 | Shape Shop | 15 min | Pretend play | l04, l05 |
-| 4 | Straw and Playdough Builders | 15 min | Art and making | l07, l06 |
-| 5 | Mystery Feely Bag | 10 min | Table game | l06, l05 |
-| 6 | Pattern Block Puzzles | 15 min | Table game | l08 |
-| 7 | Shape Sandwiches | 15 min | Kitchen | l02, l08 |
-| 8 | Tape Shape Hop | 10 min | Movement game | l03, l01 |
+| 1 | Teddy Says | 10 min | Movement game | lesson 1 |
+| 2 | Shape Detective Walk | 20 min | Outdoors | lessons 2 and 3 |
+| 3 | Shape Shop | 15 min | Pretend play | lessons 4 and 5 |
+| 4 | Straw and Playdough Builders | 15 min | Art and making | lessons 7 and 6 |
+| 5 | Mystery Feely Bag | 10 min | Table game | lessons 6 and 5 |
+| 6 | Pattern Block Puzzles | 15 min | Table game | lesson 8 |
+| 7 | Shape Sandwiches | 15 min | Kitchen | lessons 2 and 8 |
+| 8 | Tape Shape Hop | 10 min | Movement game | lessons 3 and 1 |
 
 ## Teddy Says
 

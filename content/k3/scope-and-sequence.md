@@ -29,7 +29,7 @@ Teaching more than one child? [How to fit two or three into one day](#/help?at=h
 - **Your child reads to you (5 min, every day):** their newest little book from the phonics lessons, and an old one.
 - **A song or a rhyme (5 min, every day),** and counting out loud together.
 - **Play (as much as your child likes):** the hands-on activities and games in each unit's Activities.
-- **Extra, optional: Thinking like a computer (15 min, about once a week, any time after the fall):** the C01 unit, games with no screen. Nothing later depends on it.
+- **Extra, optional: Thinking like a computer (15 min, about once a week, any time after the fall):** games with no screen. Nothing later depends on it.
 - **Extra, optional: a 3-minute review box.** It isn't on Today's list. See Daily routines in this guide.
 
 After each unit, spend one session on the unit check, on the unit's page. The year ends with the readiness check.
@@ -48,7 +48,6 @@ Many lessons count snacks, buttons or beans. Your child sits down to eat. Cut gr
 
 ## Words and codes in this guide
 
-- **Units** have a letter and a number. **F** is phonics, **M** is math, **R** is reading, writing and talking, **S** is science, **H** is history and **C** is computing. So M05 is the fifth math unit.
 - **Codes** such as K.CC.A.1 or RF.K.2d are line numbers in the Common Core. You can skip them.
 - **Phonics**: learning which letters stand for which sounds, and using that to read words.
 - **Blend**: say sounds together to make a word (/s/ /a/ /t/ is sat). **Segment**: pull a word apart into its sounds.

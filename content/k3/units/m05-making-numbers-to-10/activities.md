@@ -21,13 +21,13 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 | # | Activity | Time | Where | Goes with |
 |---|---|---|---|---|
-| 1 | Five and Some More Fingers | 5 min | Car or on the go | l01 |
-| 2 | Shake and Spill | 10 min | Table game | l02, l03 |
-| 3 | Two Beds for the Bears | 10 min | Bedtime or bath | l03, l04 |
-| 4 | Two Basket Toss | 10 min | Movement game | l03, l04 |
-| 5 | Egg Carton Make Ten | 10 min | Kitchen | l06 |
-| 6 | Ten Bottle Bowling | 15 min | Outdoors | l06, l04 |
-| 7 | Bead Number Bond Bracelet | 15 min | Art and making | l05 |
+| 1 | Five and Some More Fingers | 5 min | Car or on the go | lesson 1 |
+| 2 | Shake and Spill | 10 min | Table game | lessons 2 and 3 |
+| 3 | Two Beds for the Bears | 10 min | Bedtime or bath | lessons 3 and 4 |
+| 4 | Two Basket Toss | 10 min | Movement game | lessons 3 and 4 |
+| 5 | Egg Carton Make Ten | 10 min | Kitchen | lesson 6 |
+| 6 | Ten Bottle Bowling | 15 min | Outdoors | lessons 6 and 4 |
+| 7 | Bead Number Bond Bracelet | 15 min | Art and making | lesson 5 |
 
 ## Five and Some More Fingers
 

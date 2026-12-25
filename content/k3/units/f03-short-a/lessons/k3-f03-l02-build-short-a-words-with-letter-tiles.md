@@ -6,7 +6,7 @@ Last lesson your child turned letters into a word (reading). Today they do it th
 
 ## Why it matters
 
-Building words connects the two halves of literacy: reading and spelling use the same letter-sound knowledge. Changing one letter at a time (cat to hat to ham) trains your child to notice the first, last and middle letter, which is what stops guessing. In F04 they'll use the same chains to tell short a from short i (cat to kit), and in 1st grade to read and spell blends (cap to clap).
+Building words connects the two halves of literacy: reading and spelling use the same letter-sound knowledge. Changing one letter at a time (cat to hat to ham) trains your child to notice the first, last and middle letter, which is what stops guessing. In the 'Short i' unit they'll use the same chains to tell short a from short i (cat to kit), and in 1st grade to read and spell blends (cap to clap).
 
 ## The evidence
 

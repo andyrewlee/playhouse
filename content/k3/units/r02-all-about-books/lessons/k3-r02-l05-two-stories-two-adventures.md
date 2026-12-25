@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Your child learns to compare two stories by looking at what happens to the characters. This is a bigger thinking step than the earlier lessons: they have to remember two stories and hold them side by side. It pulls together characters, setting, problem and ending from R01.
+Your child learns to compare two stories by looking at what happens to the characters. This is a bigger thinking step than the earlier lessons: they have to remember two stories and hold them side by side. It pulls together characters, setting, problem and ending from the 'Story Time' unit.
 
 ## Why it matters
 
@@ -94,7 +94,7 @@ On day 2, reread both stories (or let your child retell Poppy's while you read B
 ## If your child is ready for more
 
 - Ask which character's problem was harder, and why.
-- Add a third story from R01, the one where Poppy loses her toy Buttons: 'How is losing Buttons like or unlike learning to swim?'
+- Add a third story from the 'Story Time' unit, the one where Poppy loses her toy Buttons: 'How is losing Buttons like or unlike learning to swim?'
 - Compare the endings: 'What did each one say at the end? What did they both learn?' (Trying again works.)
 
 ## Computer science twist

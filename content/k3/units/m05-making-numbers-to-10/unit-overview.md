@@ -6,7 +6,7 @@ Five and some more, decomposing 5-10 into pairs, number bonds, making 10.
 
 ## Scope and sequence
 
-**M05 Making Numbers to 10 (weeks 14 to 17)**
+**Making Numbers to 10 (weeks 14 to 17)**
 
 Five and some more, decomposing 5-10 into pairs, number bonds, making 10.
 

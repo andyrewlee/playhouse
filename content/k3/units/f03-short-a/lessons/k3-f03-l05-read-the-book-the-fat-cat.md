@@ -6,7 +6,7 @@ This is the first book your child reads by themselves. Every word is a short a w
 
 ## Why it matters
 
-Phonics has to be practiced in real text, not just single words, and a decodable book gives that practice with words your child can truly read. Rereading makes them smoother, which frees their attention for the story. They get a new book in each unit from F04 to F10, and a book they illustrated themselves tells them: I am a reader.
+Phonics has to be practiced in real text, not just single words, and a decodable book gives that practice with words your child can truly read. Rereading makes them smoother, which frees their attention for the story. They get a new book in each unit from 'Short i' to 'Ready Readers', and a book they illustrated themselves tells them: I am a reader.
 
 ## The evidence
 

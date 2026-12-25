@@ -6,7 +6,7 @@ Digraphs sh, ch, th as a bridge to 1st grade; -s endings; fluent rereading; year
 
 ## Scope and sequence
 
-**F10 Ready Readers (weeks 29 to 33)**
+**Ready Readers (weeks 29 to 33)**
 
 Digraphs sh, ch, th as a bridge to 1st grade; -s endings; fluent rereading; year-end reading celebration.
 

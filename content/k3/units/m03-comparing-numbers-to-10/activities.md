@@ -20,13 +20,13 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 | # | Activity | Time | Where | Goes with |
 |---|---|---|---|---|
-| 1 | Cars and Drivers | 10 min | Pretend play | l01 |
-| 2 | Grocery Unpacking Compare | 10 min | Kitchen | l02 |
-| 3 | Number Card War | 10 min | Table game | l04 |
-| 4 | Race on the Number Path | 15 min | Table game | l05 |
-| 5 | Same Number Snap | 10 min | Table game | l03 |
-| 6 | Bigger Number Leaps | 10 min | Outdoors | l04 |
-| 7 | Bath Duck Compare | 10 min | Bedtime or bath | l01, l02 |
+| 1 | Cars and Drivers | 10 min | Pretend play | lesson 1 |
+| 2 | Grocery Unpacking Compare | 10 min | Kitchen | lesson 2 |
+| 3 | Number Card War | 10 min | Table game | lesson 4 |
+| 4 | Race on the Number Path | 15 min | Table game | lesson 5 |
+| 5 | Same Number Snap | 10 min | Table game | lesson 3 |
+| 6 | Bigger Number Leaps | 10 min | Outdoors | lesson 4 |
+| 7 | Bath Duck Compare | 10 min | Bedtime or bath | lessons 1 and 2 |
 
 ## Cars and Drivers
 

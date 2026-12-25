@@ -5,7 +5,7 @@ Child's name: ______________________   Date: ____________   Done in one sitting?
 
 ## Unit check: What this is for
 
-M10 taught your child to describe what can be measured, to compare two things directly (longer, heavier, holds more), and to sort objects, count each group and order the groups. The last lesson reviewed facts within 5 and counting to 100, so this check also makes a good warm-up for the readiness check.
+This unit taught your child to describe what can be measured, to compare two things directly (longer, heavier, holds more), and to sort objects, count each group and order the groups. The last lesson reviewed facts within 5 and counting to 100, so this check also makes a good warm-up for the readiness check.
 
 This check covers: **K.MD.A.1** (Describe measurable attributes of objects, such as length or weight; describe several measurable attributes of one object.), **K.MD.A.2** (Directly compare two objects with a common measurable attribute to see which has more or less of it.), **K.MD.B.3** (Classify objects into given categories; count the number in each category and sort the categories by count (counts 10 or less).), **K.OA.A.5** (Fluently add and subtract within 5.), **K.CC.A.1** (Count to 100 by ones and by tens.).
 

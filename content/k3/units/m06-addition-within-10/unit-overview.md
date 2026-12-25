@@ -6,7 +6,7 @@ Put together and add to: act out, draw, write equations, count on, fluency withi
 
 ## Scope and sequence
 
-**M06 Addition Within 10 (weeks 17 to 21)**
+**Addition Within 10 (weeks 17 to 21)**
 
 Put together and add to: act out, draw, write equations, count on, fluency within 5.
 

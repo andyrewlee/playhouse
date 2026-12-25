@@ -133,8 +133,8 @@ Use cat, tiger, banana, alligator, watermelon and hippopotamus. For each word yo
 
 - **How:** At the end of day 2, say 5 words (dog, monkey, banana, cat, caterpillar) and your child claps and tells you how many parts. Then say 3 words in robot parts (ta...ble, cook...ie, um...brel...la) and they blend them.
 - **Look for:** Correct clap count for 1- to 3-syllable words and quick blending without help.
-- **Mastery:** Already has it (move faster): 4 of 5 counts and 3 of 3 blends on day 1. Skip day 2 and move on to F02. On track: 4 of 5 and 2 of 3 by the end of day 2. Four-syllable words are a bonus, not required.
-- **If not yet:** Needs more time: if your child gets 3 or fewer counts right, keep clapping names and snack words for a few minutes daily in F02's first week, and use the chin trick. Syllables are the largest sound parts; they can keep practicing them while starting F02. This is also the time to look back at all five F01 checks: if letter names, consonant sounds and short a are secure, they are ready for F02; if not, keep 5 minutes of letter and sound games each day alongside F02.
+- **Mastery:** Already has it (move faster): 4 of 5 counts and 3 of 3 blends on day 1. Skip day 2 and move on to the 'How Print Works and Hearing Sounds' unit. On track: 4 of 5 and 2 of 3 by the end of day 2. Four-syllable words are a bonus, not required.
+- **If not yet:** Needs more time: if your child gets 3 or fewer counts right, keep clapping names and snack words for a few minutes daily in the first week of 'How Print Works and Hearing Sounds', and use the chin trick. Syllables are the largest sound parts; they can keep practicing them while starting the 'How Print Works and Hearing Sounds' unit. This is also the time to look back at all five of this unit's checks: if letter names, consonant sounds and short a are secure, they are ready for the 'How Print Works and Hearing Sounds' unit; if not, keep 5 minutes of letter and sound games each day alongside the 'How Print Works and Hearing Sounds' unit.
 
 ## Quick check
 
@@ -144,7 +144,7 @@ Use cat, tiger, banana, alligator, watermelon and hippopotamus. For each word yo
 4. Say 'cup ... cake'. 'What word is that?' **Answer:** cupcake
 5. Say 'ham ... mer'. 'What word is that?' **Answer:** hammer
 
-**Mastery:** 4 of 5 correct. Then review the F01 notes: if letter names, consonant sounds and short a sound were also secure, start F02 on schedule.
+**Mastery:** 4 of 5 correct. Then review the notes from this unit: if letter names, consonant sounds and short a sound were also secure, start the 'How Print Works and Hearing Sounds' unit on schedule.
 
 ## Hands-on activities
 

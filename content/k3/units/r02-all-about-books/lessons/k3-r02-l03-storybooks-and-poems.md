@@ -6,7 +6,7 @@ Your child learns that there are different kinds of writing, and that each kind 
 
 ## Why it matters
 
-Knowing the kind of text is the first step toward knowing how to read it. In R03 your child adds nonfiction, and in 1st grade they explain how story books differ from fact books. Poems also train their ear for rhyme and rhythm, sound skills they use to read and spell.
+Knowing the kind of text is the first step toward knowing how to read it. In the 'Learning from Nonfiction' unit your child adds nonfiction, and in 1st grade they explain how story books differ from fact books. Poems also train their ear for rhyme and rhythm, sound skills they use to read and spell.
 
 ## The evidence
 

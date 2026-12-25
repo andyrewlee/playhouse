@@ -5,7 +5,7 @@ Child's name: ______________________   Date: ____________   Done in one sitting?
 
 ## Unit check: What this is for
 
-R08 grew word meaning: sorting into categories, opposites, noticing words in real life, shades of meaning between similar actions, words with more than one meaning, and word parts like un- and re-. Vocabulary is the language half of reading comprehension, so this matters for years to come.
+This unit grew word meaning: sorting into categories, opposites, noticing words in real life, shades of meaning between similar actions, words with more than one meaning, and word parts like un- and re-. Vocabulary is the language half of reading comprehension, so this matters for years to come.
 
 This check covers: **L.K.5a** (Sort common objects into categories (e.g., shapes, foods) to gain a sense of the concepts the categories represent.), **L.K.5b** (Demonstrate understanding of frequently occurring verbs and adjectives by relating them to their opposites (antonyms).), **L.K.5c** (Identify real-life connections between words and their use (e.g., note places at school that are colorful).), **L.K.6** (Use words and phrases acquired through conversations, reading and being read to, and responding to texts.), **L.K.5d** (Distinguish shades of meaning among verbs describing the same general action (e.g., walk, march, strut, prance) by acting out the meanings.), **L.K.4a** (Identify new meanings for familiar words and apply them accurately (e.g., duck is a bird and to duck).), **L.K.4b** (Use the most frequently occurring inflections and affixes (-ed, -s, re-, un-, pre-, -ful, -less) as a clue to the meaning of an unknown word.).
 

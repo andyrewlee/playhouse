@@ -5,7 +5,7 @@ Child's name: ______________________   Date: ____________   Done in one sitting?
 
 ## Unit check: What this is for
 
-F03 is where your child starts really reading: short a words, their first four sight words (I, a, the, see), building and writing short a words, -at, -an, -ap families, and reading their first decodable book, The Fat Cat. This check shows whether the 'sounds to words' engine is running before you add short i.
+This unit is where your child starts really reading: short a words, their first four sight words (I, a, the, see), building and writing short a words, -at, -an, -ap families, and reading their first decodable book, The Fat Cat. This check shows whether the 'sounds to words' engine is running before you add short i.
 
 This check covers: **RF.K.3b** (Associate the long and short sounds with the common spellings for the five major vowels.), **RF.K.2d** (Isolate and pronounce the initial, medial vowel and final sounds in three-phoneme (CVC) words.), **RF.K.3a** (Demonstrate one-to-one letter-sound correspondence by producing the primary sound for each consonant.), **RF.K.3c** (Read common high-frequency words by sight (e.g., the, of, to, you, she, my, is, are, do, does).), **L.K.2c** (Write a letter or letters for most consonant and short-vowel sounds.), **L.K.2d** (Spell simple words phonetically, drawing on knowledge of sound-letter relationships.), **L.K.1a** (Print many upper- and lowercase letters.), **RF.K.4** (Read emergent-reader texts with purpose and understanding.), **RF.K.1b** (Recognize that spoken words are represented in written language by specific sequences of letters.), **RF.K.2c** (Blend and segment onsets and rimes of single-syllable spoken words.).
 
@@ -25,7 +25,7 @@ This check covers: **RF.K.3b** (Associate the long and short sounds with the com
 
 ## Unit check: What your child reads themselves
 
-Anything your child reads themselves (shown in bold after *They read*) uses only decodable words and sight words taught through this unit. You read everything else aloud. Through F03: short vowels a; sight words: I, a, the, see.
+Anything your child reads themselves (shown in bold after *They read*) uses only decodable words and sight words taught through this unit. You read everything else aloud. Through this unit: short vowels a; sight words: I, a, the, see.
 
 ## Unit check: What you need
 

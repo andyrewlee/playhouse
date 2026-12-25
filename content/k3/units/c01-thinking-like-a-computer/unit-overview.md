@@ -6,7 +6,7 @@ Optional extra unit, any time after the fall: step-by-step instructions, program
 
 ## Scope and sequence
 
-**C01 Thinking Like a Computer (weeks 17 to 25)**
+**Thinking Like a Computer (weeks 17 to 25)**
 
 Optional extra unit, any time after the fall: step-by-step instructions, programming with arrows, finding bugs, repeats, if-then rules, sorting and graphs, how computers learn from examples, and how talking computers guess the next word. Unplugged games first, a few app screens, never required for 1st grade.
 

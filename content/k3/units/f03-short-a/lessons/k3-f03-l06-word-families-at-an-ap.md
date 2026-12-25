@@ -2,11 +2,11 @@
 
 ## Purpose
 
-In F02 your child split spoken words into a first sound and an ending (c-at). Now they do it with letters: once they know the -at ending, they read cat, hat, mat, sat and rat by changing only the first letter. Word family words rhyme, which ties back to their rhyming games.
+In the 'How Print Works and Hearing Sounds' unit your child split spoken words into a first sound and an ending (c-at). Now they do it with letters: once they know the -at ending, they read cat, hat, mat, sat and rat by changing only the first letter. Word family words rhyme, which ties back to their rhyming games.
 
 ## Why it matters
 
-Seeing -at as one familiar chunk helps your child read faster and spell more easily. It sets up F04, where the same game runs with short i (-it, -ig, -in), and 1st grade chunks like -ake and -ing. We keep their eyes on the first letter so families don't turn into guessing.
+Seeing -at as one familiar chunk helps your child read faster and spell more easily. It sets up the 'Short i' unit, where the same game runs with short i (-it, -ig, -in), and 1st grade chunks like -ake and -ing. We keep their eyes on the first letter so families don't turn into guessing.
 
 ## The evidence
 
@@ -135,8 +135,8 @@ For each family your child puts every letter square in front of the strip, one a
 
 - **How:** At the end of day 2, give your child 6 mixed word cards: bat, pan, cap, rat, van, lap. They read each and sort it into a family. Then they build one new word in a family of your choice ('Make a word in the -ap family').
 - **Look for:** Each word read correctly by looking at the first letter and the ending, sorted into the right family, and a correct new word built.
-- **Mastery:** 5 of 6 read and sorted correctly, and a correct new family word built. This completes F03; with this and the book, your child is ready for F04 (short i).
-- **If not yet:** Practice the flip-strip for 3 minutes daily with one family at a time, and keep mixed sorts with just two families. Before starting F04, your child should read short a CVC words reliably. If they don't yet, spend a few extra days rereading 'The Fat Cat' and doing word chains from lesson 2.
+- **Mastery:** 5 of 6 read and sorted correctly, and a correct new family word built. The unit is now complete; with this and the book, your child is ready for the 'Short i' unit.
+- **If not yet:** Practice the flip-strip for 3 minutes daily with one family at a time, and keep mixed sorts with just two families. Before starting the 'Short i' unit, your child should read short a CVC words reliably. If they don't yet, spend a few extra days rereading 'The Fat Cat' and doing word chains from lesson 2.
 
 ## Quick check
 

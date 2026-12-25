@@ -5,7 +5,7 @@ Child's name: ______________________   Date: ____________   Done in one sitting?
 
 ## Unit check: What this is for
 
-M03 taught your child to compare groups by matching and by counting, that the count tells how many no matter how things are spread out, to compare two written numbers, and to count on from a number instead of from 1. Comparing is how they will later understand subtraction and greater/less symbols in 1st grade.
+This unit taught your child to compare groups by matching and by counting, that the count tells how many no matter how things are spread out, to compare two written numbers, and to count on from a number instead of from 1. Comparing is how they will later understand subtraction and greater/less symbols in 1st grade.
 
 This check covers: **K.CC.C.6** (Identify whether the number of objects in one group is greater than, less than, or equal to another group (by matching or counting; groups up to 10).), **K.CC.B.4b** (The last number name said tells the number of objects counted, regardless of arrangement or counting order.), **K.CC.C.7** (Compare two numbers between 1 and 10 presented as written numerals.), **K.CC.A.2** (Count forward beginning from a given number (instead of starting at 1).).
 

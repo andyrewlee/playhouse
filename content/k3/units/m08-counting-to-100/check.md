@@ -5,7 +5,7 @@ Child's name: ______________________   Date: ____________   Done in one sitting?
 
 ## Unit check: What this is for
 
-M08 taught your child to count to 100 by ones and by tens, to use the hundred chart, to count on from any number, and to write numbers 11 to 20. Counting to 100 builds the pattern of our number system, which 1st grade uses for place value.
+This unit taught your child to count to 100 by ones and by tens, to use the hundred chart, to count on from any number, and to write numbers 11 to 20. Counting to 100 builds the pattern of our number system, which 1st grade uses for place value.
 
 This check covers: **K.CC.A.1** (Count to 100 by ones and by tens.), **K.CC.A.2** (Count forward beginning from a given number (instead of starting at 1).), **K.CC.A.3** (Write numbers 0 to 20; represent a number of objects with a written numeral 0-20 (0 = no objects).).
 

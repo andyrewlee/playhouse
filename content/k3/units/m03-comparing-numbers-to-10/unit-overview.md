@@ -6,7 +6,7 @@ Compare groups by matching and counting; compare written numerals.
 
 ## Scope and sequence
 
-**M03 Comparing Numbers to 10 (weeks 7 to 10)**
+**Comparing Numbers to 10 (weeks 7 to 10)**
 
 Compare groups by matching and counting; compare written numerals.
 

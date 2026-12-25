@@ -6,7 +6,7 @@ Review and diagnostic: letter names, consonant and short vowel sounds, rhyme, sy
 
 ## Scope and sequence
 
-**F01 Letters and Sounds Warm-Up (weeks 1 to 3)**
+**Letters and Sounds Warm-Up (weeks 1 to 3)**
 
 Review and diagnostic: letter names, consonant and short vowel sounds, rhyme, syllables.
 

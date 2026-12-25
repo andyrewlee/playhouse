@@ -22,14 +22,14 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 | # | Activity | Time | Where | Goes with |
 |---|---|---|---|---|
-| 1 | Letter Fishing | 10 min | Table game | l01 |
-| 2 | Sound Scavenger Hunt | 15 min | Movement game | l02 |
-| 3 | Short Vowel Action Song | 5 min | Movement game | l03 |
-| 4 | Rhyme Time in Bed | 5 min | Bedtime or bath | l04 |
-| 5 | Syllable Stomp Parade | 10 min | Movement game | l05 |
-| 6 | I Spy a Sound | 5 min | Car or on the go | l02 |
-| 7 | Playdough Letters | 15 min | Art and making | l01, l02 |
-| 8 | Grocery Letter Hunt | 15 min | Kitchen | l01 |
+| 1 | Letter Fishing | 10 min | Table game | lesson 1 |
+| 2 | Sound Scavenger Hunt | 15 min | Movement game | lesson 2 |
+| 3 | Short Vowel Action Song | 5 min | Movement game | lesson 3 |
+| 4 | Rhyme Time in Bed | 5 min | Bedtime or bath | lesson 4 |
+| 5 | Syllable Stomp Parade | 10 min | Movement game | lesson 5 |
+| 6 | I Spy a Sound | 5 min | Car or on the go | lesson 2 |
+| 7 | Playdough Letters | 15 min | Art and making | lessons 1 and 2 |
+| 8 | Grocery Letter Hunt | 15 min | Kitchen | lesson 1 |
 
 ## Letter Fishing
 

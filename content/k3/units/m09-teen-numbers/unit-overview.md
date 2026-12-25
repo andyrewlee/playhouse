@@ -6,7 +6,7 @@
 
 ## Scope and sequence
 
-**M09 Teen Numbers (weeks 28 to 31)**
+**Teen Numbers (weeks 28 to 31)**
 
 11-19 as ten ones and some more ones; counting and showing up to 20.
 

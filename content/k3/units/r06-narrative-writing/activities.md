@@ -20,13 +20,13 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 | # | Activity | Time | Where | Goes with |
 |---|---|---|---|---|
-| 1 | Photo Story in Order | 15 min | Table game | l02, l01 |
-| 2 | Comic Strip Me | 20 min | Art and making | l04, l01 |
-| 3 | Story Walk | 20 min | Outdoors | l01 |
-| 4 | Period Stamps | 10 min | Table game | l03 |
-| 5 | Tell Me About Your Day | 5 min | Bedtime or bath | l01 |
-| 6 | News Anchor Details | 15 min | Pretend play | l05 |
-| 7 | Postcard Home | 15 min | Pretend play | l04 |
+| 1 | Photo Story in Order | 15 min | Table game | lessons 2 and 1 |
+| 2 | Comic Strip Me | 20 min | Art and making | lessons 4 and 1 |
+| 3 | Story Walk | 20 min | Outdoors | lesson 1 |
+| 4 | Period Stamps | 10 min | Table game | lesson 3 |
+| 5 | Tell Me About Your Day | 5 min | Bedtime or bath | lesson 1 |
+| 6 | News Anchor Details | 15 min | Pretend play | lesson 5 |
+| 7 | Postcard Home | 15 min | Pretend play | lesson 4 |
 
 ## Photo Story in Order
 

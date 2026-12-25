@@ -6,7 +6,7 @@ Position words, naming 2D and 3D shapes in any orientation, flat vs solid, compa
 
 ## Scope and sequence
 
-**M04 Shapes All Around (weeks 10 to 14)**
+**Shapes All Around (weeks 10 to 14)**
 
 Position words, naming 2D and 3D shapes in any orientation, flat vs solid, comparing, building and composing shapes.
 

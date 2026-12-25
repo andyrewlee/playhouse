@@ -6,7 +6,7 @@ Concepts of print and oral phonemic awareness: onset-rime, isolating, blending a
 
 ## Scope and sequence
 
-**F02 How Print Works and Hearing Sounds (weeks 3 to 6)**
+**How Print Works and Hearing Sounds (weeks 3 to 6)**
 
 Concepts of print and oral phonemic awareness: onset-rime, isolating, blending and segmenting three sounds.
 

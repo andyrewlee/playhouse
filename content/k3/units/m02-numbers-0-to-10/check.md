@@ -5,7 +5,7 @@ Child's name: ______________________   Date: ____________   Done in one sitting?
 
 ## Unit check: What this is for
 
-M02 taught your child to read and write numerals 0 to 10, to understand zero, to count things in any arrangement, to count out a number of things, and that each next number is one more. These ideas are the base for every later math unit, so this check shows whether they are ready to compare numbers in M03.
+This unit taught your child to read and write numerals 0 to 10, to understand zero, to count things in any arrangement, to count out a number of things, and that each next number is one more. These ideas are the base for every later math unit, so this check shows whether they are ready to compare numbers in the 'Comparing Numbers to 10' unit.
 
 This check covers: **K.CC.A.3** (Write numbers 0 to 20; represent a number of objects with a written numeral 0-20 (0 = no objects).), **K.CC.B.4a** (When counting objects, say number names in order, pairing each object with one and only one number name.), **K.CC.B.4b** (The last number name said tells the number of objects counted, regardless of arrangement or counting order.), **K.CC.B.5** (Count to answer how many for up to 20 things in a line, array or circle, or up to 10 scattered; given a number 1-20, count out that many objects.), **K.CC.B.4c** (Each successive number name refers to a quantity that is one larger.).
 

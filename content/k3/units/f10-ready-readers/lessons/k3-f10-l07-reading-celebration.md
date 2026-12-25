@@ -18,7 +18,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Lay out all your child's mini-books from F03 to F10 like a library shelf. Have the 34 heart word cards, a strip of paper for a ticket and a pencil ready. Invite a guest for day 2 (in person, by video call, or a row of stuffed animals) and set up a reading chair. After this lesson and the F10 unit check, turn to the year-end check (the Kindergarten readiness check). It is the last step of Kindergarten and shows whether they are ready for 1st grade in reading and math.
+Lay out all your child's mini-books from the 'Short a' unit to this unit like a library shelf. Have the 34 heart word cards, a strip of paper for a ticket and a pencil ready. Invite a guest for day 2 (in person, by video call, or a row of stuffed animals) and set up a reading chair. After this lesson and its unit check, turn to the year-end check (the Kindergarten readiness check). It is the last step of Kindergarten and shows whether they are ready for 1st grade in reading and math.
 
 ## Questions to ask
 

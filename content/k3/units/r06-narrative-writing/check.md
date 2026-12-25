@@ -5,7 +5,7 @@ Child's name: ______________________   Date: ____________   Done in one sitting?
 
 ## Unit check: What this is for
 
-R06 taught narrative writing: telling and writing events in order with a reaction, adding details, writing complete sentences with capitals and periods, and spelling by sounds. This check uses one small true story your child tells and writes today.
+This unit taught narrative writing: telling and writing events in order with a reaction, adding details, writing complete sentences with capitals and periods, and spelling by sounds. This check uses one small true story your child tells and writes today.
 
 This check covers: **W.K.3** (Use drawing, dictating and writing to narrate an event or loosely linked events in order, and react to what happened.), **SL.K.4** (Describe familiar people, places, things and events and, with prompting and support, provide additional detail.), **L.K.1f** (Produce and expand complete sentences in shared language activities.), **L.K.2a** (Capitalize the first word in a sentence and the pronoun I.), **L.K.2b** (Recognize and name end punctuation.), **L.K.1a** (Print many upper- and lowercase letters.), **L.K.2c** (Write a letter or letters for most consonant and short-vowel sounds.), **L.K.2d** (Spell simple words phonetically, drawing on knowledge of sound-letter relationships.), **W.K.5** (With guidance and support, respond to questions and suggestions and add details to strengthen writing.), **SL.K.3** (Ask and answer questions to seek help, get information or clarify something not understood.).
 

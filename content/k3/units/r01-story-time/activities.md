@@ -21,15 +21,15 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 | # | Activity | Time | Where | Goes with |
 |---|---|---|---|---|
-| 1 | Story Stones | 20 min | Table game | l04, l02 |
-| 2 | Five Finger Retell | 5 min | Bedtime or bath | l04, l03 |
-| 3 | Living Room Theater | 20 min | Pretend play | l03 |
-| 4 | Question Ball | 10 min | Movement game | l01, l05 |
-| 5 | Picture Walk Detective | 10 min | Table game | l06 |
-| 6 | Story Setting Shoebox | 25 min | Art and making | l02 |
-| 7 | Car Book Chat | 5 min | Car or on the go | l05, l01 |
-| 8 | Character Hot Seat | 15 min | Pretend play | l02, l05 |
-| 9 | Story Debugger | 10 min | Table game | l03, l04 |
+| 1 | Story Stones | 20 min | Table game | lessons 4 and 2 |
+| 2 | Five Finger Retell | 5 min | Bedtime or bath | lessons 4 and 3 |
+| 3 | Living Room Theater | 20 min | Pretend play | lesson 3 |
+| 4 | Question Ball | 10 min | Movement game | lessons 1 and 5 |
+| 5 | Picture Walk Detective | 10 min | Table game | lesson 6 |
+| 6 | Story Setting Shoebox | 25 min | Art and making | lesson 2 |
+| 7 | Car Book Chat | 5 min | Car or on the go | lessons 5 and 1 |
+| 8 | Character Hot Seat | 15 min | Pretend play | lessons 2 and 5 |
+| 9 | Story Debugger | 10 min | Table game | lessons 3 and 4 |
 
 
 ## Story Stones

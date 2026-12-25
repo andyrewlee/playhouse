@@ -20,14 +20,14 @@ These games are for play time, on top of the 15-minute lessons. This is the firs
 
 | # | Activity | Time | Where | Goes with |
 |---|---|---|---|---|
-| 1 | Count and Freeze | 5 min | Movement game | l01 |
-| 2 | Feed the Teddy | 10 min | Pretend play | l02, l03 |
-| 3 | Sock Basket Toss | 10 min | Movement game | l03 |
-| 4 | Flash! Quick Looks | 5 min | Table game | l04 |
-| 5 | Snack Plate Showdown | 10 min | Kitchen | l05 |
-| 6 | Stair Count | 5 min | Movement game | l01, l02 |
-| 7 | Nature Treasure Count | 15 min | Outdoors | l03 |
-| 8 | Car Window Count | 5 min | Car or on the go | l01 |
+| 1 | Count and Freeze | 5 min | Movement game | lesson 1 |
+| 2 | Feed the Teddy | 10 min | Pretend play | lessons 2 and 3 |
+| 3 | Sock Basket Toss | 10 min | Movement game | lesson 3 |
+| 4 | Flash! Quick Looks | 5 min | Table game | lesson 4 |
+| 5 | Snack Plate Showdown | 10 min | Kitchen | lesson 5 |
+| 6 | Stair Count | 5 min | Movement game | lessons 1 and 2 |
+| 7 | Nature Treasure Count | 15 min | Outdoors | lesson 3 |
+| 8 | Car Window Count | 5 min | Car or on the go | lesson 1 |
 
 ## Count and Freeze
 

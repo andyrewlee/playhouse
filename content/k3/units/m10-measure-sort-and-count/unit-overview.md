@@ -6,7 +6,7 @@ Describe and directly compare length, height, weight and capacity; classify, cou
 
 ## Scope and sequence
 
-**M10 Measure, Sort and Count (weeks 31 to 34)**
+**Measure, Sort and Count (weeks 31 to 34)**
 
 Describe and directly compare length, height, weight and capacity; classify, count and order categories; year-end review.
 

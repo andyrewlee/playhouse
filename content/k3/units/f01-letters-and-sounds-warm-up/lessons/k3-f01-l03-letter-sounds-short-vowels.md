@@ -133,7 +133,7 @@ Your child is a sensor that hears only the middle sound. Say bed, pig, hen, sit,
 - **How:** At the end of day 2, show the five vowel cards in a mixed order twice. Your child says each short sound. Then say three words (egg, up, apple) and ask for the first sound of each.
 - **Look for:** The short sound (not the name) within about 3 seconds, and clear differences between e and i.
 - **Mastery:** Already has it (move faster): all 5 short vowel sounds correct on day 1 means your child can skip day 2 and go on to lesson 4, and keep the vowel dance as a warm-up. On track: 4 of 5 short sounds by the end of day 2, with the miss usually e or i.
-- **If not yet:** Needs more time: if your child knows 3 or fewer, add the vowel dance and 'vowel freeze' every day for the rest of F01 and F02. Short a must be secure before F03 starts in week 7, because all F03 words use it; the other vowels have until their own units (F04 to F07).
+- **If not yet:** Needs more time: if your child knows 3 or fewer, add the vowel dance and 'vowel freeze' every day for the rest of this unit and the 'How Print Works and Hearing Sounds' unit. Short a must be secure before the 'Short a' unit starts in week 7, because all the words in 'Short a' use it; the other vowels have until their own units ('Short i' to 'Short e').
 
 ## Quick check
 
@@ -143,7 +143,7 @@ Your child is a sensor that hears only the middle sound. Say bed, pig, hen, sit,
 4. 'What is the first sound in octopus?' **Answer:** /o/
 5. 'What is the first sound in up?' **Answer:** /u/
 
-**Mastery:** 4 of 5 correct, given as short sounds. Short a must be one of the correct ones before F03.
+**Mastery:** 4 of 5 correct, given as short sounds. Short a must be one of the correct ones before the 'Short a' unit.
 
 ## Hands-on activities
 

@@ -5,7 +5,7 @@ Child's name: ______________________   Date: ____________   Done in one sitting?
 
 ## Unit check: What this is for
 
-R07 taught grammar through talk and play: naming words and action words, plurals with -s and -es, question words, position words, and speaking in complete sentences. It ended with printing big and small letters. These make your child's speaking and writing clearer and prepare them for 1st grade grammar.
+This unit taught grammar through talk and play: naming words and action words, plurals with -s and -es, question words, position words, and speaking in complete sentences. It ended with printing big and small letters. These make your child's speaking and writing clearer and prepare them for 1st grade grammar.
 
 This check covers: **L.K.1b** (Use frequently occurring nouns and verbs.), **L.K.1c** (Form regular plural nouns orally by adding /s/ or /es/.), **L.K.4b** (Use the most frequently occurring inflections and affixes (-ed, -s, re-, un-, pre-, -ful, -less) as a clue to the meaning of an unknown word.), **L.K.1d** (Understand and use question words (who, what, where, when, why, how).), **SL.K.3** (Ask and answer questions to seek help, get information or clarify something not understood.), **L.K.1e** (Use the most frequently occurring prepositions (to, from, in, out, on, off, for, of, by, with).), **L.K.1f** (Produce and expand complete sentences in shared language activities.), **SL.K.6** (Speak audibly and express thoughts, feelings and ideas clearly.), **L.K.1a** (Print many upper- and lowercase letters.).
 

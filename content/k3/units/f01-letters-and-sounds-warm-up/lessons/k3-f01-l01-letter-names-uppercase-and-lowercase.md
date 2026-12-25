@@ -132,7 +132,7 @@ You are the machine. "Learn" a from three big A's: the card, one you write, one 
 - **How:** On day 2, shuffle the lowercase cards and have your child name them again. Then lay out 8 lowercase cards and hand them the 8 uppercase partners to match.
 - **Look for:** Your child names letters within about 3 seconds each, without singing the song to find them, and matches partners without help.
 - **Mastery:** Already has it (move faster): your child named 50 or more of the 52 letters quickly on day 1. Skip day 2 of this lesson and start lesson 2, and fold their few missed letters into later games. On track: they name at least 40 of 52 and match 7 of 8 partners on day 2.
-- **If not yet:** Needs more time: if your child named fewer than 40 letters, or many lowercase letters were missed, stay in F01 an extra week. Each day, play 5 minutes of Memory or a letter hunt with 3 to 5 unknown letters at a time, and keep going with the other F01 lessons in between. Recheck the whole set in two weeks. Their letter-sound results from the check also tell you whether to spend longer on lessons 2 and 3.
+- **If not yet:** Needs more time: if your child named fewer than 40 letters, or many lowercase letters were missed, stay in this unit an extra week. Each day, play 5 minutes of Memory or a letter hunt with 3 to 5 unknown letters at a time, and keep going with the other lessons in this unit in between. Recheck the whole set in two weeks. Their letter-sound results from the check also tell you whether to spend longer on lessons 2 and 3.
 
 ## Quick check
 
@@ -142,7 +142,7 @@ You are the machine. "Learn" a from three big A's: the card, one you write, one 
 4. Show uppercase R, then lay out n, r and p. 'Find small r.' **Answer:** r
 5. Show lowercase q. 'What letter is this?' **Answer:** q
 
-**Mastery:** 4 of 5 correct, each within about 3 seconds. Count the full day-1 check too: 50 or more of 52 letter names means your child can move faster through F01.
+**Mastery:** 4 of 5 correct, each within about 3 seconds. Count the full day-1 check too: 50 or more of 52 letter names means your child can move faster through this unit.
 
 ## Hands-on activities
 

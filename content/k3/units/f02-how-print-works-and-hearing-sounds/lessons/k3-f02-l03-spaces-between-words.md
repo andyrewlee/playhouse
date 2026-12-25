@@ -6,7 +6,7 @@ Last lesson your child learned that each word has its own group of letters. Spac
 
 ## Why it matters
 
-When your child reads in F03, spaces tell them where one word ends so they can sound out the next. When they write their first words and sentences in F03 and F04, spaces make their writing readable to others. In 1st grade they will write several sentences at a time, and finger spaces are one of the first writing habits teachers look for.
+When your child reads in the 'Short a' unit, spaces tell them where one word ends so they can sound out the next. When they write their first words and sentences in 'Short a' and 'Short i', spaces make their writing readable to others. In 1st grade they will write several sentences at a time, and finger spaces are one of the first writing habits teachers look for.
 
 ## The evidence
 
@@ -134,7 +134,7 @@ You are a reading machine with one rule: every group of letters between spaces i
 - **How:** At the end of day 2, show your child two printed sentences they haven't seen: 'I can hop.' and 'My cat is big.' They count the words in each. Then show a sentence with no spaces and ask what's wrong.
 - **Look for:** Correct word counts using spaces (3 and 4), and your child says the jumbled one needs spaces.
 - **Mastery:** Already has it (move faster): your child counts both sentences correctly on day 1 and explains spaces in their own words ('it shows where words stop'). Skip day 2 and start lesson 4. On track: both counts correct by the end of day 2.
-- **If not yet:** Needs more time: keep 3-word sentences and block sentences daily for a few more days, color-coding words. Your child can start lesson 4 at the same time, since onset and rime is listening work. Recheck spaces when they build words in F03.
+- **If not yet:** Needs more time: keep 3-word sentences and block sentences daily for a few more days, color-coding words. Your child can start lesson 4 at the same time, since onset and rime is listening work. Recheck spaces when they build words in the 'Short a' unit.
 
 ## Quick check
 

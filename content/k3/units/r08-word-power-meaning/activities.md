@@ -20,14 +20,14 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 | # | Activity | Time | Where | Goes with |
 |---|---|---|---|---|
-| 1 | Grocery Category Sort | 15 min | Kitchen | l01 |
-| 2 | Opposite Freeze Dance | 10 min | Movement game | l02 |
-| 3 | Word Walk | 20 min | Outdoors | l03 |
-| 4 | Walk, March, Tiptoe Parade | 10 min | Movement game | l04 |
-| 5 | Double Meaning Drawings | 15 min | Art and making | l05 |
-| 6 | Un- and Re- Magic | 10 min | Pretend play | l05 |
-| 7 | Category Car Game | 5 min | Car or on the go | l01 |
-| 8 | Opposites at Bedtime | 5 min | Bedtime or bath | l02 |
+| 1 | Grocery Category Sort | 15 min | Kitchen | lesson 1 |
+| 2 | Opposite Freeze Dance | 10 min | Movement game | lesson 2 |
+| 3 | Word Walk | 20 min | Outdoors | lesson 3 |
+| 4 | Walk, March, Tiptoe Parade | 10 min | Movement game | lesson 4 |
+| 5 | Double Meaning Drawings | 15 min | Art and making | lesson 5 |
+| 6 | Un- and Re- Magic | 10 min | Pretend play | lesson 5 |
+| 7 | Category Car Game | 5 min | Car or on the go | lesson 1 |
+| 8 | Opposites at Bedtime | 5 min | Bedtime or bath | lesson 2 |
 
 ## Grocery Category Sort
 

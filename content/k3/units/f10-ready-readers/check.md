@@ -5,7 +5,7 @@ Child's name: ______________________   Date: ____________   Done in one sitting?
 
 ## Unit check: What this is for
 
-F10 bridged to 1st grade: sh, ch and th, the last six sight words (all 34 now), reading smoothly with expression, -s endings for more than one, the book The Ship, and a reading celebration. This is the last phonics check before the readiness check.
+This unit bridged to 1st grade: sh, ch and th, the last six sight words (all 34 now), reading smoothly with expression, -s endings for more than one, the book The Ship, and a reading celebration. This is the last phonics check before the readiness check.
 
 This check covers: **RF.K.1b** (Recognize that spoken words are represented in written language by specific sequences of letters.), **RF.K.3c** (Read common high-frequency words by sight (e.g., the, of, to, you, she, my, is, are, do, does).), **RF.K.4** (Read emergent-reader texts with purpose and understanding.), **L.K.1c** (Form regular plural nouns orally by adding /s/ or /es/.), **L.K.4b** (Use the most frequently occurring inflections and affixes (-ed, -s, re-, un-, pre-, -ful, -less) as a clue to the meaning of an unknown word.).
 
@@ -23,7 +23,7 @@ This check covers: **RF.K.1b** (Recognize that spoken words are represented in w
 
 ## Unit check: What your child reads themselves
 
-Anything your child reads themselves (shown in bold after *They read*) uses only decodable words and sight words taught through this unit. You read everything else aloud. Through F10: short vowels a, i, o, u, e, long vowels (open syllables and silent e), sh, ch, th and -s endings; sight words: I, a, the, see, like, is, to, and, go, can, we, my, you, said, look, have, me, here, for, come, play, little, down, was, she, they, are, what, where, do, one, two, three, with.
+Anything your child reads themselves (shown in bold after *They read*) uses only decodable words and sight words taught through this unit. You read everything else aloud. Through this unit: short vowels a, i, o, u, e, long vowels (open syllables and silent e), sh, ch, th and -s endings; sight words: I, a, the, see, like, is, to, and, go, can, we, my, you, said, look, have, me, here, for, come, play, little, down, was, she, they, are, what, where, do, one, two, three, with.
 
 ## Unit check: What you need
 

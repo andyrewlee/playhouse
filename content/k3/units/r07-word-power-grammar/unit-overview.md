@@ -6,7 +6,7 @@ Nouns and verbs, plurals, question words, prepositions, complete sentences, prin
 
 ## Scope and sequence
 
-**R07 Word Power: Grammar (weeks 24 to 27)**
+**Word Power: Grammar (weeks 24 to 27)**
 
 Nouns and verbs, plurals, question words, prepositions, complete sentences, printing big and small letters.
 

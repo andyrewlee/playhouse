@@ -6,7 +6,7 @@ Name a topic and tell about it; shared research; gather information; all-about b
 
 ## Scope and sequence
 
-**R05 Informative Writing and Research (weeks 17 to 20)**
+**Informative Writing and Research (weeks 17 to 20)**
 
 Name a topic and tell about it; shared research; gather information; all-about book; present.
 

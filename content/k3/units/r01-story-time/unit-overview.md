@@ -6,7 +6,7 @@ Ask and answer questions, characters, setting, events, retelling, book talk, pic
 
 ## Scope and sequence
 
-**R01 Story Time (weeks 1 to 5)**
+**Story Time (weeks 1 to 5)**
 
 Ask and answer questions, characters, setting, events, retelling, book talk, pictures.
 

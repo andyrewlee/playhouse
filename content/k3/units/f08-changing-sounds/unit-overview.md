@@ -6,7 +6,7 @@ Phoneme substitution and addition, similarly spelled words, mixed short vowels.
 
 ## Scope and sequence
 
-**F08 Changing Sounds (weeks 23 to 26)**
+**Changing Sounds (weeks 23 to 26)**
 
 Phoneme substitution and addition, similarly spelled words, mixed short vowels.
 

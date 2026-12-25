@@ -6,7 +6,7 @@ Review and diagnostic: counting, one-to-one, how many, quick looks, more and few
 
 ## Scope and sequence
 
-**M01 Number Sense Warm-Up (weeks 1 to 3)**
+**Number Sense Warm-Up (weeks 1 to 3)**
 
 Review and diagnostic: counting, one-to-one, how many, quick looks, more and fewer.
 

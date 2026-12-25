@@ -5,7 +5,7 @@ Child's name: ______________________   Date: ____________   Done in one sitting?
 
 ## Unit check: What this is for
 
-F02 taught how print works (left to right, top to bottom, words match spoken words, spaces between words) and how to hear sounds inside words (onset and rime, first, middle and last sounds, blending and segmenting three sounds). These listening skills are what make reading words possible in F03, so this check matters a lot.
+This unit taught how print works (left to right, top to bottom, words match spoken words, spaces between words) and how to hear sounds inside words (onset and rime, first, middle and last sounds, blending and segmenting three sounds). These listening skills are what make reading words possible in the 'Short a' unit, so this check matters a lot.
 
 This check covers: **RF.K.1a** (Follow words from left to right, top to bottom, and page by page.), **RF.K.1b** (Recognize that spoken words are represented in written language by specific sequences of letters.), **RF.K.1c** (Understand that words are separated by spaces in print.), **RF.K.2c** (Blend and segment onsets and rimes of single-syllable spoken words.), **RF.K.2d** (Isolate and pronounce the initial, medial vowel and final sounds in three-phoneme (CVC) words.).
 

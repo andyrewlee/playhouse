@@ -99,7 +99,7 @@ On day 2, your child picks two favorite earlier mini-books and reads each one tw
 
 - Echo-read every page: you read, your child reads it back. Slowly let them go first.
 - Read together at the same time, with your voice a little softer on each page.
-- Pick the easiest book your child knows (an F03 or F04 book), so the words are no trouble and smoothness is the only job.
+- Pick the easiest book your child knows (a book from 'Short a' or 'Short i'), so the words are no trouble and smoothness is the only job.
 
 ## If your child is ready for more
 

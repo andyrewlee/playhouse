@@ -126,7 +126,7 @@ Sit behind the box. Your child pushes in a number card from 1 to 9 (the input), 
 - **How:** On day 2, hide 4 counters under the cloth, add one, and ask how many. Repeat with 7 and with 9. Then ask "What is one more than 5?" with no objects.
 - **Look for:** Your child answers 5, 8, 10 and 6 without recounting from 1.
 - **Mastery:** 3 of 4 answered quickly without recounting from 1.
-- **If not yet:** Play the clink game and build the staircase for 2 more days, using 1 to 5, before moving on to unit M03.
+- **If not yet:** Play the clink game and build the staircase for 2 more days, using 1 to 5, before moving on to the 'Comparing Numbers to 10' unit.
 
 ## Quick check
 

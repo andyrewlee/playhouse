@@ -22,14 +22,14 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 | # | Activity | Time | Where | Goes with |
 |---|---|---|---|---|
-| 1 | Shoebox Bus | 15 min | Pretend play | l02, l03 |
-| 2 | Snack Story Problems | 10 min | Kitchen | l01, l03 |
-| 3 | Hopscotch Number Line | 15 min | Outdoors | l07 |
-| 4 | Spin, Add and Cover | 15 min | Table game | l06 |
-| 5 | Story Problem Artist | 15 min | Art and making | l04, l05 |
-| 6 | Equation Train | 10 min | Table game | l05 |
-| 7 | Jump and Add | 5 min | Movement game | l06 |
-| 8 | Fast Facts Ride | 5 min | Car or on the go | l06 |
+| 1 | Shoebox Bus | 15 min | Pretend play | lessons 2 and 3 |
+| 2 | Snack Story Problems | 10 min | Kitchen | lessons 1 and 3 |
+| 3 | Hopscotch Number Line | 15 min | Outdoors | lesson 7 |
+| 4 | Spin, Add and Cover | 15 min | Table game | lesson 6 |
+| 5 | Story Problem Artist | 15 min | Art and making | lessons 4 and 5 |
+| 6 | Equation Train | 10 min | Table game | lesson 5 |
+| 7 | Jump and Add | 5 min | Movement game | lesson 6 |
+| 8 | Fast Facts Ride | 5 min | Car or on the go | lesson 6 |
 
 ## Shoebox Bus
 

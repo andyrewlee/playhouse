@@ -5,7 +5,7 @@ Child's name: ______________________   Date: ____________   Done in one sitting?
 
 ## Unit check: What this is for
 
-M06 taught addition as putting together and adding to: acting it out, drawing it, writing an equation, counting on, and knowing the facts within 5 quickly. This check shows whether your child understands what adding means (not just the answers), which they need for subtraction in M07 and for all of 1st grade math.
+This unit taught addition as putting together and adding to: acting it out, drawing it, writing an equation, counting on, and knowing the facts within 5 quickly. This check shows whether your child understands what adding means (not just the answers), which they need for subtraction in the 'Subtraction Within 10' unit and for all of 1st grade math.
 
 This check covers: **K.OA.A.1** (Represent addition and subtraction with objects, fingers, mental images, drawings, sounds, acting out, verbal explanations, expressions or equations.), **K.OA.A.2** (Solve addition and subtraction word problems, and add and subtract within 10, using objects or drawings.), **K.OA.A.5** (Fluently add and subtract within 5.), **K.CC.A.2** (Count forward beginning from a given number (instead of starting at 1).).
 

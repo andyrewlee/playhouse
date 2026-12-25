@@ -20,13 +20,13 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 | # | Activity | Time | Where | Goes with |
 |---|---|---|---|---|
-| 1 | Book Part Label Hunt | 10 min | Table game | l01 |
-| 2 | Be the Librarian | 15 min | Pretend play | l01, l02 |
-| 3 | My Own Book | 25 min | Art and making | l02, l01 |
-| 4 | Rhyme Bounce Poems | 10 min | Movement game | l03 |
-| 5 | Wonder Word Jar | 10 min | Kitchen | l04 |
-| 6 | Hula Hoop Compare | 15 min | Movement game | l05 |
-| 7 | Letter to an Illustrator | 15 min | Art and making | l02 |
+| 1 | Book Part Label Hunt | 10 min | Table game | lesson 1 |
+| 2 | Be the Librarian | 15 min | Pretend play | lessons 1 and 2 |
+| 3 | My Own Book | 25 min | Art and making | lessons 2 and 1 |
+| 4 | Rhyme Bounce Poems | 10 min | Movement game | lesson 3 |
+| 5 | Wonder Word Jar | 10 min | Kitchen | lesson 4 |
+| 6 | Hula Hoop Compare | 15 min | Movement game | lesson 5 |
+| 7 | Letter to an Illustrator | 15 min | Art and making | lesson 2 |
 
 ## Book Part Label Hunt
 

@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Take-away stories have things that leave. Taking apart is different: nothing leaves, one group is just split into two parts, like crayons in the box and crayons on the table. This lesson joins subtraction with the number bonds your child learned in M05. When they know the whole and one part, they can find the other part, and they can write it as adding or as subtracting.
+Take-away stories have things that leave. Taking apart is different: nothing leaves, one group is just split into two parts, like crayons in the box and crayons on the table. This lesson joins subtraction with the number bonds your child learned in the 'Making Numbers to 10' unit. When they know the whole and one part, they can find the other part, and they can write it as adding or as subtracting.
 
 ## Why it matters
 

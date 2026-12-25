@@ -20,13 +20,13 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 | # | Activity | Time | Where | Goes with |
 |---|---|---|---|---|
-| 1 | Apple Taste Test | 15 min | Kitchen | l01 |
-| 2 | Would You Rather? | 5 min | Car or on the go | l01, l05 |
-| 3 | Book Award Ceremony | 20 min | Art and making | l02 |
-| 4 | Restaurant Review | 15 min | Pretend play | l03 |
-| 5 | Ask Me More | 10 min | Table game | l04 |
-| 6 | Toy Commercial | 20 min | Pretend play | l05 |
-| 7 | Favorite Spot Photo | 20 min | Outdoors | l01 |
+| 1 | Apple Taste Test | 15 min | Kitchen | lesson 1 |
+| 2 | Would You Rather? | 5 min | Car or on the go | lessons 1 and 5 |
+| 3 | Book Award Ceremony | 20 min | Art and making | lesson 2 |
+| 4 | Restaurant Review | 15 min | Pretend play | lesson 3 |
+| 5 | Ask Me More | 10 min | Table game | lesson 4 |
+| 6 | Toy Commercial | 20 min | Pretend play | lesson 5 |
+| 7 | Favorite Spot Photo | 20 min | Outdoors | lesson 1 |
 
 ## Apple Taste Test
 

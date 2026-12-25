@@ -5,7 +5,7 @@ Child's name: ______________________   Date: ____________   Done in one sitting?
 
 ## Unit check: What this is for
 
-F05 added short o, choosing between a, i and o, the sight words go, can, we, my, periods and question marks, the book Hop, Dog, Hop, and -op, -ot, -og families. Your child is now reading short sentences, so this check also looks at whether they understand what they read.
+This unit added short o, choosing between a, i and o, the sight words go, can, we, my, periods and question marks, the book Hop, Dog, Hop, and -op, -ot, -og families. Your child is now reading short sentences, so this check also looks at whether they understand what they read.
 
 This check covers: **RF.K.3b** (Associate the long and short sounds with the common spellings for the five major vowels.), **RF.K.2d** (Isolate and pronounce the initial, medial vowel and final sounds in three-phoneme (CVC) words.), **RF.K.3d** (Distinguish between similarly spelled words by identifying the sounds of the letters that differ.), **RF.K.3c** (Read common high-frequency words by sight (e.g., the, of, to, you, she, my, is, are, do, does).), **L.K.2b** (Recognize and name end punctuation.), **L.K.2d** (Spell simple words phonetically, drawing on knowledge of sound-letter relationships.), **RF.K.4** (Read emergent-reader texts with purpose and understanding.), **RF.K.2c** (Blend and segment onsets and rimes of single-syllable spoken words.).
 
@@ -25,7 +25,7 @@ This check covers: **RF.K.3b** (Associate the long and short sounds with the com
 
 ## Unit check: What your child reads themselves
 
-Anything your child reads themselves (shown in bold after *They read*) uses only decodable words and sight words taught through this unit. You read everything else aloud. Through F05: short vowels a, i, o; sight words: I, a, the, see, like, is, to, and, go, can, we, my.
+Anything your child reads themselves (shown in bold after *They read*) uses only decodable words and sight words taught through this unit. You read everything else aloud. Through this unit: short vowels a, i, o; sight words: I, a, the, see, like, is, to, and, go, can, we, my.
 
 ## Unit check: What you need
 

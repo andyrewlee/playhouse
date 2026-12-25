@@ -23,14 +23,14 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 | # | Activity | Time | Where | Goes with |
 |---|---|---|---|---|
-| 1 | Paper Bug Hunt | 15 min | Outdoors | l01 |
-| 2 | Which One Is It? | 10 min | Table game | l02 |
-| 3 | Sight Word Bingo | 15 min | Table game | l03 |
-| 4 | Shaving Cream Spelling | 15 min | Art and making | l04 |
-| 5 | Read to the Stuffies | 15 min | Bedtime or bath | l05 |
-| 6 | Word Family Bus Stops | 15 min | Pretend play | l06 |
-| 7 | Do What It Says | 10 min | Movement game | l01, l02 |
-| 8 | Cup, Mug, Jug | 15 min | Kitchen | l02 |
+| 1 | Paper Bug Hunt | 15 min | Outdoors | lesson 1 |
+| 2 | Which One Is It? | 10 min | Table game | lesson 2 |
+| 3 | Sight Word Bingo | 15 min | Table game | lesson 3 |
+| 4 | Shaving Cream Spelling | 15 min | Art and making | lesson 4 |
+| 5 | Read to the Stuffies | 15 min | Bedtime or bath | lesson 5 |
+| 6 | Word Family Bus Stops | 15 min | Pretend play | lesson 6 |
+| 7 | Do What It Says | 10 min | Movement game | lessons 1 and 2 |
+| 8 | Cup, Mug, Jug | 15 min | Kitchen | lesson 2 |
 
 ## Paper Bug Hunt
 

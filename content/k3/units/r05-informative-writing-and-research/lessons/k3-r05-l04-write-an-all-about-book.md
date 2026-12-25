@@ -128,7 +128,7 @@ Write "Birds" in the middle of the big sheet. Ask what smaller parts birds could
 - **How:** When the book is finished, your child reads it to you and tells you what it's about. Then say one new word (such as 'bug') and ask them to write it.
 - **Look for:** The cover names the topic; each page has one fact with a matching picture; the key words have a letter for most consonant and short-vowel sounds (for 'bug', b-u-g or b-g).
 - **Mastery:** A cover with the topic and 3 fact pages, and letters for at least 2 of the 3 sounds in a dictated CVC word.
-- **If not yet:** Keep up a little sound-box spelling each day (F06 and F07 practice the same skill), and let your child write one sentence a day about something they like.
+- **If not yet:** Keep up a little sound-box spelling each day ('Short u' and 'Short e' practice the same skill), and let your child write one sentence a day about something they like.
 
 ## Quick check
 
