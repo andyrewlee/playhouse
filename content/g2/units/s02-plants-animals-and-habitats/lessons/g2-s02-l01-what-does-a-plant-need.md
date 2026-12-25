@@ -20,7 +20,7 @@ Your child's test may bring a surprise. The seedlings in the dark will probably 
 
 About 10 minutes, **four or five days before Day 1**. Then leave about a week between Day 1 and Day 2. Today will keep offering Day 2. Leave it unticked until the week is up. Meanwhile, teach lesson 2 from its own page, and tick its days there, under "We did this".
 
-- Plant 8 radish seeds in each of three clear cups, on damp cotton or in potting soil. Keep all three in the same place and keep them damp until most have sprouted. Bean or cress seeds work too.
+- Plant 8 radish seeds in each of three clear cups, on damp cotton or in potting soil. Keep all three in the same place and keep them damp until most have sprouted. Bean or cress seeds work too. If white fuzz grows on the cotton or the soil, it's too wet: throw that cup away and start it again.
 - Tape, a marker, a tablespoon, and a cupboard that stays dark.
 - A few spare seeds for Step 1.
 - Paper for a week's record.
@@ -104,7 +104,7 @@ He tested one idea well and missed another. That is how science often goes. Some
 
 **Say:** "What matches your guess? What doesn't?"
 
-**Your child:** Is often thrown by the dark cup. "It's the tallest!" Ask, "Which one would you want to be? Look at the color and the stems." If the dark cup isn't much paler, give it three more days.
+**Your child:** Is often thrown by the dark cup. "It's the tallest!" Ask, "Which one would you want to be? Look at the color and the stems." If the dark cup isn't much paler, or the cup with no water still looks fresh, give all three cups three more days. Damp soil can hold out longer than a week.
 
 ### Step 2. Read: The Man Who Weighed a Tree (9 min)
 

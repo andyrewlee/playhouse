@@ -24,7 +24,7 @@ About 5 minutes, on a day that should be sunny.
 - A tape measure, or just your feet.
 - A flashlight and a cup, for a cloudy spell.
 - Paper and a pencil.
-- Plan three visits: early morning, around 1 o'clock, and late afternoon.
+- Plan three visits: about two hours after sunrise, around 1 o'clock, and late afternoon. When the sun is very low, a shadow can be longer than the driveway. If your child's shadow runs off the edge, stand a bottle on a chalk cross and trace its shadow at all three visits instead.
 - **Safety:** never look at the sun, not even for a moment or with sunglasses. The shadow tells you all you need. Use shade and sunscreen.
 
 ## Questions to ask

@@ -65,7 +65,7 @@ About 10 minutes. This one is messy, so do it outside or on a big towel.
 
 **Say:** "Same wind for both. Which one kept more of its sand?"
 
-**Your child:** Says that the fence "didn't work" if some sand blew off. "Did it lose as much as the bare one? So did it help a bit, a lot or not at all?"
+**Your child:** Says that the fence "didn't work" if some sand blew off. "Did it lose as much as the bare one? So did it help a bit, a lot or not at all?" If hardly any sand moves, it's damp or coarse. Fan from closer, or use the cornmeal and flour mix.
 
 ### Step 4. Test: rain (6 min)
 
