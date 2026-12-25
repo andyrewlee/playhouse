@@ -123,7 +123,7 @@ For three times from your family's day (such as 3 o'clock, 7 o'clock and 10 o'cl
 
 1. Set the plate clock to 5 o'clock. "What time is it?" **Answer:** 5 o'clock, 5:00
 2. Set the plate clock to 10 o'clock. "What time is it? Write it." **Answer:** 10 o'clock, writes 10:00
-3. Show the card 2:00. "Show me this on the plate clock." **Answer:** short hand on 2, long hand on 12
+3. Write 2:00 on paper. "Show me this on the plate clock." **Answer:** short hand on 2, long hand on 12
 4. "Which hand tells the hour?" **Answer:** the short hand
 5. Bonus: "What time will it be one hour after 12 o'clock?" **Answer:** 1 o'clock
 

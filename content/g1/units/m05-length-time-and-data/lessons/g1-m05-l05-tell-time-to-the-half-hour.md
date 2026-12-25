@@ -13,7 +13,7 @@ Lots of the day happens on the half hour: a show at 4:30, a bus at 8:30, practic
 About 5 minutes.
 
 - The paper plate clock from the last lesson. Check that the long hand turns all the way around and the short hand can be nudged.
-- A paper circle the size of the plate, and a crayon.
+- A paper circle that fits inside the ring of numbers on the plate clock, and a crayon.
 - Paper and a pencil.
 - If you have a real analog clock, put it where your child can see it.
 - Pick a real half-hour event for the story in Step 1, such as a show, a bus or a swim lesson your child knows.
@@ -34,11 +34,11 @@ About 5 minutes.
 
 **Say:** "The library puppet show starts at half past 4. Here's the clock right now. Are we late, early or right on time?"
 
-**Your child:** Often "It's 5 o'clock, we're late!" because the short hand is near 5. Say "Good thinking, it's close to 5. Let's find out exactly where it is." Leave the clock and come back to it in Step 5.
+**Your child:** Often "It's 5 o'clock, we're late!" because the short hand is near 5. Say "Good thinking, it's close to 5. Let's find out exactly where it is." Leave the question open. You'll come back to it in Step 5.
 
 ### Step 2. Fold: the long hand's half trip (3 min)
 
-**Do:** Your child folds the paper circle in half, opens it, and colors the right half from 12 down to 6. Lay it over the plate clock.
+**Do:** Your child folds the paper circle in half, opens it, and colors the right half from 12 down to 6. Take the fastener out, lay the circle on the plate with the colored half on the right, and fasten the hands back on top.
 
 **Say:** "When the long hand goes all the way around, one hour goes by. This colored part is half of the trip. How long is half of an hour's trip?"
 
@@ -64,7 +64,7 @@ About 5 minutes.
 
 ### Step 5. Write: 7:30 three ways (5 min)
 
-**Do:** Write "half past 7", "seven thirty" and "7:30" on paper. Your child writes 8:30 the same three ways. Then go back to the puppet show clock from Step 1.
+**Do:** Write "half past 7", "seven thirty" and "7:30" on paper. Your child writes 8:30 the same three ways. Then set the plate clock to 4:30 again, the puppet show time from Step 1.
 
 **Say:** "Half past means the long hand did half its trip, and that's 30 minutes. So we write 30 after the dots. Now, the puppet show clock: are we late?"
 
