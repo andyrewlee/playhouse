@@ -47,6 +47,7 @@ import { touchedSet } from "../../parent/plan"
 import { daysOf } from "../../parent/year"
 import { isCodeQuery } from "../../parent/search"
 import { Attempts, Log, Played, Settings } from "../atoms"
+import { PrintNote } from "../course/parts"
 import { ChoiceRow } from "../shared/ChoiceRow"
 import { sx } from "../sx"
 
@@ -354,6 +355,8 @@ function Results(h: H, ask: Ask, index: LibraryIndex, shown: number, reader: Rea
 			.children(
 				`${total.toLocaleString()} ${KIND_LABEL[ask.kind].toLowerCase().replace(/s$/, total === 1 ? "" : "s")}`,
 			),
+		// here a row opens the PDF itself
+		ask.kind === "worksheets" && PrintNote(h),
 		groups.slice(0, shown).map((group) => UnitGroup(h, group, ask, reader)),
 		groups.length > shown &&
 			sx(h.div, undefined, styles.more).children(

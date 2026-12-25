@@ -64,6 +64,7 @@ import {
 	ExtraChip,
 	FamilyPages,
 	FileLinks,
+	PrintNote,
 	HARDER_HEADING,
 	lessonPath,
 	manipulativeLabel,
@@ -183,6 +184,10 @@ export function eyebrowOf(levelName: string, unitNumber: number | undefined, les
 	return parts.filter(Boolean).join(" · ")
 }
 
+/** The PDFs of these mats and cards, of those the unit has. */
+const matFiles = (ids: ReadonlyArray<string>, pdfs: ReadonlyArray<string>) =>
+	ids.flatMap((id) => pdfs.filter((p) => p.endsWith(`/${id}.pdf`)))
+
 /**
  * The printed mats and cards the lesson uses: a link to each one's PDF when the unit has it, in
  * plain words either way (the content names them by file id).
@@ -193,10 +198,11 @@ function Manipulatives(
 	pdfs: ReadonlyArray<string>,
 ) {
 	if (ids.length === 0) return null
-	const files = ids.flatMap((id) => pdfs.filter((p) => p.endsWith(`/${id}.pdf`)))
+	const files = matFiles(ids, pdfs)
 	const loose = ids.filter((id) => !pdfs.some((p) => p.endsWith(`/${id}.pdf`)))
 	return [
 		sx(h.h3, undefined, ps.subTitle).key("manip-title").children("Mats and cards to print"),
+		files.length > 0 && PrintNote(h),
 		files.length > 0 && h.div.key("manip-files").children(FileLinks(h, files, "Manipulatives")),
 		Chips(
 			h,
@@ -416,6 +422,7 @@ export const LessonPageNoDeps = Html.component({
 		const lesson = personalize(found, name, "parent")
 		const unit = courseUnit(lesson.unitId)
 		const level = courseLevel(lesson.level)!
+		const mats = matFiles(lesson.manipulatives, unit?.manipulativePdfs ?? []).length > 0
 		const screens = lesson.interactive?.screens.length ?? 0
 		// a check may say to play one of the unit's games, which are on the unit's page
 		const unitGames = (unit?.activities ?? [])
@@ -521,9 +528,17 @@ export const LessonPageNoDeps = Html.component({
 				{ open: true },
 			),
 			lesson.printablePdfs.length > 0 && subTitle("Printables", "pdfs-title"),
+			lesson.printablePdfs.length > 0 && !mats && PrintNote(h),
 			lesson.printablePdfs.length > 0 &&
 				h.div.key("pdfs").children(FileLinks(h, lesson.printablePdfs, "Printable PDFs")),
-			FamilyPages(h, lesson.pages, "Your family's worksheets", "sub", lesson.id),
+			FamilyPages(
+				h,
+				lesson.pages,
+				"Your family's worksheets",
+				"sub",
+				lesson.id,
+				mats || lesson.printablePdfs.length > 0,
+			),
 			lesson.checks.length > 0 && subTitle("Check for understanding", "checks-title"),
 			Checks(h, lesson.checks, name),
 			unit !== undefined &&

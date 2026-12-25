@@ -339,6 +339,15 @@ const lessonPages = (paths: ReadonlyArray<string>) =>
 /** A manipulative named by its file id (rhyme-cards, k3-pr-ten-frame), in plain words. */
 export const manipulativeLabel = (id: string) => (/[\s]/.test(id) ? id : fileLabel(`${id}.pdf`))
 
+/**
+ * How to print the PDFs, once on a page that links to any. The files don't say which of them have
+ * cut-outs, and those printed on both sides would be cut up with their back.
+ */
+export const PrintNote = <M>(h: Html.H<M>) =>
+	sx(h.p, undefined, ps.small, ps.muted)
+		.key("print-note")
+		.children("Print at full size (100%), and on one side if you will cut it.")
+
 /** The PDFs to print: links to the repo's files, or (in the single-file build) their names and paths. */
 export const FileLinks = <M>(h: Html.H<M>, paths: ReadonlyArray<string>, label: string) =>
 	paths.length === 0
@@ -385,6 +394,8 @@ export const FamilyPages = <M>(
 	title: "section" | "sub",
 	/** The lesson or unit they belong to, for the finished PDF. */
 	owner?: string,
+	/** The page has said how to print already. */
+	noted = false,
 ) =>
 	!pages?.length
 		? null
@@ -397,6 +408,7 @@ export const FamilyPages = <M>(
 					.key("family-pages")
 					.attr("aria-label", label)
 					.children(pages.map((p, i) => h.li.key(String(i)).children(describeSpec(p)))),
+				kidPagesHref(owner) !== null && !noted && PrintNote(h),
 				kidPagesHref(owner) !== null &&
 					h.p.key("family-pages-print").children(
 						sx(h.a, undefined, ps.link)

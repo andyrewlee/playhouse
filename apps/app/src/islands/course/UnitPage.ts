@@ -30,6 +30,7 @@ import {
 	ExtraChip,
 	FamilyPages,
 	FileLinks,
+	PrintNote,
 	lessonPath,
 	MasteryChip,
 	Missing,
@@ -213,10 +214,17 @@ export const UnitPage = Html.component({
 			unit.manipulativePdfs.length > 0 &&
 				titled(
 					"Manipulatives to print",
-					FileLinks(h, unit.manipulativePdfs, "Manipulative PDFs"),
+					[PrintNote(h), ...(FileLinks(h, unit.manipulativePdfs, "Manipulative PDFs") ?? [])],
 					"pdfs",
 				),
-			FamilyPages(h, unit.pages, "Your family's manipulatives", "section", unit.id),
+			FamilyPages(
+				h,
+				unit.pages,
+				"Your family's manipulatives",
+				"section",
+				unit.id,
+				unit.manipulativePdfs.length > 0,
+			),
 		)
 	},
 })

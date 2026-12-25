@@ -490,7 +490,15 @@
 		min-height: 48px;
 		font-size: 1rem;
 	}
+	/* A phone held sideways: less room between the parts, so Help is in sight. */
 	@media (max-height: 500px) {
+		.sp {
+			padding-top: 4px;
+			gap: 6px;
+		}
+		.sp-say {
+			margin-block: 0;
+		}
 		.sp-reopened {
 			flex: 0 1 auto;
 		}
