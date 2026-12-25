@@ -128,6 +128,8 @@ Scientists can't be everywhere, so they sometimes ask families to help count. He
 
 **Your child:** "Nobody." Suggest a younger cousin or a neighbor's child. They can test the guide indoors, with a flashlight as the firefly.
 
+**Tip:** If the two texts took the whole half hour, stop after Step 4 and give Step 5 a short time of its own tomorrow, before Day 2. For a child who starts everything and finishes little, put one quick piece and the guide on the calendar, not four pieces.
+
 ## Day 2: Practice
 
 Your child rereads both texts alone with the card, then answers these on the page.

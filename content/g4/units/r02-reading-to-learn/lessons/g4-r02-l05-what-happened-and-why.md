@@ -14,6 +14,7 @@ About 12 minutes.
 
 - Read the text and the timeline and diagram descriptions once, then print the text in large type.
 - Print the practice page under Printables: it has the timeline and the three-panel lock diagram. Or draw them larger on paper, as described after the text. Simple boxes and arrows are fine.
+- A map of New York State (your phone will do). Find Lake Erie, Buffalo, Albany, the Hudson River and New York City.
 - A loaf pan or a clear plastic box on a towel, a bottle cap or small plastic lid for the boat, and a pitcher of water.
 - Four index cards and three paper clips.
 - For the game: a sheet of paper, a die, two bottle caps and five more index cards.
@@ -71,7 +72,7 @@ Caption: "Water from the higher canal lifts the boat like an elevator."
 
 ### Step 1. Problem: 100 bags of wheat, no trucks (3 min)
 
-**Do:** Tell the warm-up story and write your child's plan on a sticky note.
+**Do:** Tell the warm-up story while your child puts a finger on Lake Erie and another on New York City on the map. Write their plan on a sticky note.
 
 **Say:** "How long would that take? How much would you have to pay the driver and feed the horses?"
 
