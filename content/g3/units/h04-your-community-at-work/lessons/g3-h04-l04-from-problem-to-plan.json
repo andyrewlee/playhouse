@@ -93,21 +93,21 @@
       {
         "type": "choose",
         "say": "The board asked Dane about safety. Why was that a good moment for him?",
-        "options": [{ "text": "He had thought about it and had an answer ready" }, { "text": "He could go home early" }, { "text": "It meant they had said no" }],
+        "options": [{ "text": "He had thought about it and had an answer ready" }, { "text": "He could tell them they were wrong" }, { "text": "It meant they had said no" }],
         "answer": 0,
         "hints": ["What did he say about rocks and windows?", "Is a question the same as a no?"]
       },
       {
         "type": "choose",
         "say": "A town puts out big new trash cans. The litter is gone, but now raccoons tip the cans over every night. What should the town do?",
-        "options": [{ "text": "Pretend it isn't happening" }, { "text": "Look at the plan again and improve it" }, { "text": "Never fix anything again" }],
+        "options": [{ "text": "Leave it, because the litter is gone" }, { "text": "Look at the plan again and improve it" }, { "text": "Take all the cans away" }],
         "answer": 1,
         "hints": ["Which is the last step on the cards?", "A plan can solve one problem and make a new one."]
       },
       {
         "type": "choose",
         "say": "You want the town pool to open earlier. What should you find out first?",
-        "options": [{ "text": "What color the pool is" }, { "text": "Who will agree with you no matter what" }, { "text": "Who decides the hours, and why they are what they are" }],
+        "options": [{ "text": "How much a ticket costs" }, { "text": "Who will agree with you no matter what" }, { "text": "Who decides the hours, and why they are what they are" }],
         "answer": 2,
         "hints": ["Whose job is it?", "There may be a reason for the rule. What if you knew it?"]
       },

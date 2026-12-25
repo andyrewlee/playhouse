@@ -86,14 +86,14 @@
       {
         "type": "choose",
         "say": "The president doesn't like a law that Congress has passed. What can the president do?",
-        "options": [{ "text": "Close Congress for a year" }, { "text": "Change the words secretly" }, { "text": "Veto it" }],
+        "options": [{ "text": "Cross out the parts they don't like" }, { "text": "Order Congress to write a new one" }, { "text": "Veto it" }],
         "answer": 2,
         "hints": ["Which word means to say no to a law?", "Congress can still vote on it again afterward."]
       },
       {
         "type": "choose",
         "say": "Why is power split into three branches?",
-        "options": [{ "text": "So that no one person can do whatever they like" }, { "text": "So that everything goes faster" }, { "text": "So that nobody has to follow the law" }],
+        "options": [{ "text": "So that no one person can do whatever they like" }, { "text": "So that everything goes faster" }, { "text": "So that there is less work to do" }],
         "answer": 0,
         "hints": ["Remember the cookie jar. What if one person had all three jobs?", "It can be slow. What do we get in return?"]
       },
@@ -107,7 +107,7 @@
       {
         "type": "choose",
         "say": "A stop sign on your street in town has fallen over. Who should you tell first?",
-        "options": [{ "text": "the Supreme Court" }, { "text": "the town or county" }, { "text": "the army" }],
+        "options": [{ "text": "the president" }, { "text": "the town or county" }, { "text": "the governor" }],
         "answer": 1,
         "hints": ["Who is close by and looks after streets?", "How far does one stop sign reach?"]
       },

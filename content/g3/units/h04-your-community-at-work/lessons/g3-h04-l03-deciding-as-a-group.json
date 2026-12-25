@@ -76,14 +76,14 @@
       {
         "type": "choose",
         "say": "Grown-ups built a shade cover where no student ever sat. What was missing?",
-        "options": [{ "text": "a bigger budget" }, { "text": "asking the people who would use it" }, { "text": "a louder meeting" }],
+        "options": [{ "text": "a bigger budget" }, { "text": "asking the people who would use it" }, { "text": "a nicer color" }],
         "answer": 1,
         "hints": ["Who knew where the hot seats were?", "Which step hears from everyone?"]
       },
       {
         "type": "choose",
         "say": "Ana says, I don't want to swim because the water is too cold in the morning. Which one says it back best?",
-        "options": [{ "text": "You don't like us" }, { "text": "You never want to do anything" }, { "text": "Morning water is too cold for you" }],
+        "options": [{ "text": "You don't like swimming" }, { "text": "You're scared of the water" }, { "text": "Morning water is too cold for you" }],
         "answer": 2,
         "hints": ["Which one has her reason in it?", "Would Ana nod and say yes, that's it?"]
       },
@@ -102,14 +102,14 @@
       {
         "type": "choose",
         "say": "One person hasn't said anything. What should the guide do?",
-        "options": [{ "text": "Ask kindly what they think, and wait" }, { "text": "Count them as a yes" }, { "text": "End the meeting" }],
+        "options": [{ "text": "Ask kindly what they think, and wait" }, { "text": "Count them as a yes" }, { "text": "Decide for them, to save time" }],
         "answer": 0,
         "hints": ["Does quiet mean yes?", "What might the group find out?"]
       },
       {
         "type": "choose",
         "say": "Two children want the same orange. One wants to eat it. The other wants the peel for a cake. What is the best plan?",
-        "options": [{ "text": "Cut it in half" }, { "text": "Give one the inside and one the peel" }, { "text": "Nobody gets it" }],
+        "options": [{ "text": "Cut it in half" }, { "text": "Give one the inside and one the peel" }, { "text": "Let the older one have it" }],
         "answer": 1,
         "hints": ["What does each one really need?", "Is there a plan that gives them both all of what they want?"]
       },
