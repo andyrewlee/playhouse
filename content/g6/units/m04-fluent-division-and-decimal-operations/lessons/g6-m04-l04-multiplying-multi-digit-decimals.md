@@ -37,11 +37,11 @@ About 10 minutes.
 
 ### Step 2. Shade: a tenth of a tenth (6 min)
 
-**Do:** On the 10 by 10 square, which stands for 1 whole, your child colors one column (one tenth) in blue, then one row (one tenth) in yellow. The overlap is a single green square.
+**Do:** On the 10 by 10 square, which stands for 1 whole, your child shades one column (one tenth) with stripes going up, then one row (one tenth) with stripes going across. The overlap is a single crisscross square.
 
-**Say:** "What part of the whole is the green square? So what is 0.1 × 0.1?"
+**Say:** "What part of the whole is the crisscross square? So what is 0.1 × 0.1?"
 
-**Your child:** "One hundredth." A common first answer is "0.1, because it's a tenth again" or "0.2, because there are two tenths". Ask "How many green squares would fill the whole?" (100.) "So one is..."
+**Your child:** "One hundredth." A common first answer is "0.1, because it's a tenth again" or "0.2, because there are two tenths". Ask "How many squares that size would fill the whole?" (100.) "So one is..."
 
 ### Step 3. Build: 3.6 × 2.4 as a rectangle (10 min)
 
@@ -77,7 +77,7 @@ About 10 minutes.
 
 ## Day 2: Practice
 
-Your child works the printed page, which has grids to write in (or copies these onto grid paper). They estimate first, multiply, place the decimal point by counting places, and check it against the estimate. Problems get harder as they go.
+Your child works the printed page, which has grids to write in (or copies these onto grid paper). They estimate first, multiply, place the decimal point by counting places, and check it against the estimate. Problems get harder as they go. After 40 minutes, stop and keep the rest for another day.
 
 1. 0.7 × 0.8
 2. Each of 4 suitcases weighs 5.3 kg. How much do they weigh together?

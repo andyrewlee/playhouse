@@ -103,7 +103,7 @@ In the app, the screens with brackets are the coin jumps from Day 1. Have your c
 
 - Keep the mirror and the coin out for every problem for a day or two, and use only integers from −10 to 10.
 - Write "the opposite of" in pencil above every minus sign in brackets before your child works it out.
-- Color the two halves of the paper line in different colors so "jump to the other side" is easy to see.
+- Shade the left half of the paper line in pencil so "jump to the other side" is easy to see.
 
 ## If your child is ready for more
 
@@ -154,7 +154,7 @@ Shuffle each pile. Each player holds 2 flip cards. On your turn, flip the top nu
 
 **You need:** masking tape on the floor in a hallway, with 0 in the middle and marks a big step apart from −6 to 6
 
-One player is the caller. The caller stands on any mark and calls "Twin!", and the other player has 3 seconds to stand on the opposite mark. Then the caller calls "Twin of the twin!" or "Twin of the twin of the twin!", and the runner moves to where that lands, or stays put if it lands where they already are. A correct landing in time scores a point. After 6 calls, switch roles. Most points wins. Standing still at the right moment is the trickiest move to get right. It works just as well with a finger or a coin on the paper line.
+One player is the caller. The caller stands on any mark and calls "Twin!", and the other player has 3 seconds (or one slow count to 10, if a clock makes them freeze) to stand on the opposite mark. Then the caller calls "Twin of the twin!" or "Twin of the twin of the twin!", and the runner moves to where that lands, or stays put if it lands where they already are. A correct landing in time scores a point. After 6 calls, switch roles. Most points wins. Standing still at the right moment is the trickiest move to get right. It works just as well with a finger or a coin on the paper line.
 
 ## Connect to life
 

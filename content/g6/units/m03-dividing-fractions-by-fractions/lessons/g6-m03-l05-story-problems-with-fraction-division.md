@@ -31,9 +31,9 @@ About 3 minutes if you print the cards, 10 if you write them.
 
 ### Step 1. Look: is there a serving left? (5 min)
 
-**Do:** Pour 2/3 cup of water into the measuring cup and tell your child it's the last of the yogurt. Show the label: a serving is 3/4 cup.
+**Do:** Pour 2/3 cup of water into the measuring cup. Show the label: a serving is 3/4 cup.
 
-**Say:** "Is there a full serving left? About how much of a serving is it? Write the division that answers it."
+**Say:** "Pretend this is the last of the yogurt. Is there a full serving left? About how much of a serving is it? Write the division that answers it."
 
 **Your child:** "Almost a serving. It's just under the 3/4 line." The division often comes out backward: (3/4) ÷ (2/3). Ask "What do we have, and how big is one serving? Which goes first?" Then they solve it: (2/3) × (4/3) = 8/9, check (8/9) × (3/4) = 24/36 = 2/3. "There is 8/9 of a serving."
 

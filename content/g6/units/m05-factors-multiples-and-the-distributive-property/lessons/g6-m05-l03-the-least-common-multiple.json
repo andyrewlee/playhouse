@@ -31,7 +31,7 @@
       "id": "g6-m05-l03-c1",
       "prompt": "Say: 'Find the least common multiple of 6 and 8. Show me how you know nothing smaller works.'",
       "lookFor": "24. Multiples of 6: 6, 12, 18, 24. Multiples of 8: 8, 16, 24. 24 is the first number in both lists, so nothing smaller is in both.",
-      "ifNotYet": "Mark the multiples of each number on the paper number line in two colors and look for the first number with both colors. Do one pair a day for a week, then ask again.",
+      "ifNotYet": "On the paper number line, circle the multiples of one number, put a triangle on the multiples of the other, and look for the first number with both marks. Do one pair a day for a week, then ask again.",
       "standards": ["6.NS.B.4"],
       "milestone": "All checks right on one day, with a list, a number line or primes for each."
     },
@@ -57,7 +57,7 @@
     "worksheets": [
       {
         "title": "The least common multiple",
-        "instructions_parent": "Your child lists multiples, uses the number line or uses primes in the work space, then writes the LCM. In problem 9 they can circle the bus times for each bus on the number line, in two colors.",
+        "instructions_parent": "Your child lists multiples, uses the number line or uses primes in the work space, then writes the LCM. In problem 9 they can circle one bus's times on the number line and draw triangles over the other's.",
         "items": [
           {"type": "problem", "text": "List the first 6 multiples of 4 and of 6. What is their LCM?", "answer": "box", "visual": {"kind": "table", "header": false, "min_cell": 0.55, "rows": [["Multiples of 4", "", "", "", "", "", ""], ["Multiples of 6", "", "", "", "", "", ""]]}},
           {"type": "problem", "text": "Find the LCM of 3 and 5.", "answer": "box", "work": 0.45},

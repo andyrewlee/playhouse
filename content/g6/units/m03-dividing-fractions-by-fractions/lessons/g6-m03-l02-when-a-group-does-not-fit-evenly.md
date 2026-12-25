@@ -47,7 +47,7 @@ About 9 minutes if you print the cards, 10 if you write them.
 
 ### Step 3. Color: name the leftover on strips (8 min)
 
-**Do:** Lay the two strips marked in fourths end to end. Your child colors one scoop (3 fourths) in one color, the second scoop in another, and the 2 leftover fourths in gray. Then look back at their answer from Step 1.
+**Do:** Lay the two strips marked in fourths end to end. Your child colors one scoop (3 fourths) and writes 1 on it, the second scoop in another color with a 2, and the 2 leftover fourths in gray. Then look back at their answer from Step 1.
 
 **Say:** "The gray part is 1/2 of a cup. What fraction of a scoop is it? Now, was your first answer right? How could you check it?"
 

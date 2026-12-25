@@ -56,6 +56,6 @@ Draw "ladders" on paper with the units of one kind from biggest to smallest, suc
 
 Roll both dice: the first die times 10 is a rate and the second die is a time or an amount. Draw a unit card and say the problem out loud, such as "40 miles per hour for 3 hours" or "50 dollars per pound for 2 pounds". Both players race to write the answer with the right unit (120 miles, 100 dollars). The first correct answer with the correct unit wins the round; a right number with the wrong unit doesn't count. Every third round is a "change it" round worth 2 points: change the rate to new units, such as 30 meters per second to meters per minute (1,800). First to 10 points wins.
 
-**Make it easier:** Use only miles per hour and hours, and let your child use a ratio table.
+**Make it easier:** Use only miles per hour and hours, and let your child use a ratio table. Don't race: give a point to everyone who is right, however long it takes.
 
 **Make it harder:** Roll a time in minutes instead of hours (40 miles per hour for 30 minutes is 20 miles), or find an area in square feet and then in square yards.

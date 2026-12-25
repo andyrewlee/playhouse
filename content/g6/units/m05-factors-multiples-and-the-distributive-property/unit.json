@@ -26,7 +26,7 @@
       "id": "g6-m05-check-03",
       "prompt": "Say: 'One light flashes every 12 seconds and another every 18 seconds. They flash together right now. How many seconds until they next flash together?'",
       "lookFor": "36 seconds, the least common multiple of 12 and 18. Your child lists multiples (18, 36) or uses primes, and says it is the LCM because the flashes have to line up again.",
-      "ifNotYet": "Revisit g6-m05-l03. Mark multiples of both numbers on a paper number line in two colors and find the first number with both colors. Play Clap and Stomp from that lesson for a week, then ask again.",
+      "ifNotYet": "Revisit g6-m05-l03. Circle the multiples of one number on a paper number line, put a triangle on the multiples of the other, and find the first number with both marks. Play Clap and Stomp from that lesson for a week, then ask again.",
       "standards": ["6.NS.B.4", "MP4"],
       "lessons": ["g6-m05-l03"]
     },

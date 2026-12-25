@@ -107,7 +107,7 @@ The app game asks the same question as the toy on the door frame: which way from
 
 - Keep the "water freezes" label on the tape for a whole day of temperature stories before swapping in sea level or money.
 - Give a sentence frame for every card: "It goes ___ (up, down, in, out), so the sign is ___, and 0 means ___."
-- Color the tape above 0 red and below 0 blue, and have your child touch the color before writing the sign.
+- Draw a big + on the tape above 0 and a big − below 0, and have your child touch one before writing the sign.
 
 ## If your child is ready for more
 

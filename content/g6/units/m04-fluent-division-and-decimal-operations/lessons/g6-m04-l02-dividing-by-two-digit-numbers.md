@@ -141,7 +141,7 @@ Shuffle the division cards face down. On your turn, flip a card and roll the die
 
 **You need:** index cards with 3,456 ÷ 16, 5,712 ÷ 68, 9,212 ÷ 49 and 2,961 ÷ 47, a timer, paper
 
-Show a card for 10 seconds, then hide it. Each player writes an estimate of the quotient. Before anyone divides, each player may call "close!", a bet that their estimate is within 10 of the exact answer. Then both divide on paper and check by multiplying (216, 84, 188, 63). The closer estimate scores 1 point. A "close!" call that comes true scores 2 more, and one that misses loses 1. Most points after all four cards wins.
+Show a card for 10 seconds, then hide it. (If hiding it makes anyone freeze, leave it in view.) Each player writes an estimate of the quotient. Before anyone divides, each player may call "close!", a bet that their estimate is within 10 of the exact answer. Then both divide on paper and check by multiplying (216, 84, 188, 63). The closer estimate scores 1 point. A "close!" call that comes true scores 2 more, and one that misses loses 1. Most points after all four cards wins.
 
 ## Connect to life
 

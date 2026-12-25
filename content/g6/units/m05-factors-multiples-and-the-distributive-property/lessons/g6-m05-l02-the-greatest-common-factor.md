@@ -32,7 +32,7 @@ About 9 minutes if you print the cards, 10 if you write them.
 
 **Do:** Set out the bowl of 30 beans and the bowl of 42 pasta pieces.
 
-**Say:** "Your little cousin's birthday party needs snack bags. We have 30 crackers and 42 grapes. Every bag has to be exactly the same, and we use every single snack. What's the most bags we can make? Guess first."
+**Say:** "Pretend a little cousin's birthday party needs snack bags. We have 30 crackers and 42 grapes. Every bag has to be exactly the same, and we use every single snack. What's the most bags we can make? Guess first."
 
 **Your child:** Guesses are all over: 2, 10, 12. Write the guess down and leave it.
 

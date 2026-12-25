@@ -42,7 +42,7 @@ Give your child a real job: plan the fruit, cheese and snacks for a family picni
 
 Each player writes five claim cards for the other player, some true and some with the decimal point in the wrong place. To start, use these: 3.6 × 2.4 = 8.64 (true), 4.5 × 1.2 = 54 (false, 5.4), 0.06 × 0.4 = 0.24 (false, 0.024), 86.4 ÷ 24 = 3.6 (true), 48.75 ÷ 0.65 = 7.5 (false, 75), 3.6 ÷ 0.45 = 8 (true). Shuffle the other player's cards. On your turn, flip one and rule "true" or "false" within 10 seconds, using only an estimate. Then work it out together. A right ruling scores 1 point for the judge; a wrong ruling scores 1 point for the card's writer. Most points after all cards are judged wins. The best cards to write are false claims that look almost right.
 
-**Make it easier:** Use only products and quotients with one decimal place in each number.
+**Make it easier:** Use only products and quotients with one decimal place in each number, and leave out the 10 seconds.
 
 **Make it harder:** Add claims where the digits are wrong too, not just the decimal point, so an estimate alone may not be enough.
 

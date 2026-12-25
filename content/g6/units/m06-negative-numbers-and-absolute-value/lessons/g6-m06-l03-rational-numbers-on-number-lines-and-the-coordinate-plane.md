@@ -145,9 +145,9 @@ Shuffle the cards. On your turn, draw two cards: keep one and hand the other to 
 
 ### Coin and Dice Claim (10 min)
 
-**You need:** grid paper with both axes from −6 to 6, two dice, two coins, a colored pencil for each player
+**You need:** grid paper with both axes from −6 to 6, two dice, two coins, a pencil for each player
 
-On your turn, roll both dice and flip both coins. Heads makes a die positive and tails makes it negative. Each coin goes with its own die. You choose which die is the x-coordinate and which is the y-coordinate, say the ordered pair out loud, and claim that point with a dot in your color. A point that's already taken is a lost turn. The first player to own two points in every quadrant wins. The choice matters when the two dice have different signs: a +3 and a −5 can be (3, −5) in one quadrant or (−5, 3) in another, so pick the quadrant you still need.
+On your turn, roll both dice and flip both coins. Heads makes a die positive and tails makes it negative. Each coin goes with its own die. You choose which die is the x-coordinate and which is the y-coordinate, say the ordered pair out loud, and claim that point with a dot and your initial. A point that's already taken is a lost turn. The first player to own two points in every quadrant wins. The choice matters when the two dice have different signs: a +3 and a −5 can be (3, −5) in one quadrant or (−5, 3) in another, so pick the quadrant you still need.
 
 ## Connect to life
 

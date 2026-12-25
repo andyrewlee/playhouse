@@ -20,9 +20,9 @@ About 9 minutes if you print the cards, 10 if you write them.
 
 ## Questions to ask
 
-- **Warm-up:** "Count by 6s as far as you can in 20 seconds." "Is 42 a multiple of 6? Of 8?" (Yes; no.)
+- **Warm-up:** "Count by 6s as far as you can." "Is 42 a multiple of 6? Of 8?" (Yes; no.)
 - **Ask, don't tell:** "Why can't the LCM be smaller than the bigger of the two numbers?" "Is the LCM always the two numbers multiplied together? Try 6 and 9." "What will happen if one number divides the other, like 3 and 12?" "Before you solve it, will the answer be bigger or smaller than the numbers in the story? How do you know?"
-- **If your child is stuck:** Go back to the strip. Mark every multiple of the first number in one color and of the second in the other color. "Where is the first tick with both colors?" Then list the two rows of multiples on paper the same way, stopping at the first match.
+- **If your child is stuck:** Go back to the strip. Circle every multiple of the first number and put a triangle on every multiple of the second. "Where is the first tick with both marks?" Then list the two rows of multiples on paper the same way, stopping at the first match.
 - **When they get it right:** "Show me another way to get the same answer." "What would you say to someone who thinks the LCM of 6 and 8 is 48?" "Which is quicker to list, multiples of the bigger number or the smaller one? Why?"
 - **Come back to it:** Two days later, ask "What is the LCM of 10 and 25?" (50.) Next week, ask "Swim club meets every 5 days and art club every 6 days. Both meet today. In how many days do they meet on the same day again?" (30.)
 
@@ -36,17 +36,17 @@ About 9 minutes if you print the cards, 10 if you write them.
 
 **Your child:** "The 13th and the 25th have both coins." "They're 12 days apart." "Will it happen again next month?" Write down every wonder. Point out: "The first day both jobs land together again is 12 days after today. 12 is the least common multiple of 4 and 6."
 
-### Step 2. Mark: two colors on the number strip (8 min)
+### Step 2. Mark: circles and triangles on the number strip (8 min)
 
-**Do:** Your child marks every multiple of 6 in one color and every multiple of 9 in the other color, from 6 up to 54.
+**Do:** Your child circles every multiple of 6 and draws a triangle over every multiple of 9, from 6 up to 54. Two colors help too, if your child sees them easily.
 
-**Say:** "Which numbers got both colors?"
+**Say:** "Which numbers got both marks?"
 
 **Your child:** "18, 36 and 54." These are the common multiples of 6 and 9. The least, 18, is the LCM. We don't count 0.
 
 **Say:** "Someone says the LCM of 6 and 9 is 54, because 6 × 9 = 54. Is that person right?"
 
-**Your child:** "54 has both colors, but 18 comes first. So 54 is a common multiple, just not the least."
+**Your child:** "54 has both marks, but 18 comes first. So 54 is a common multiple, just not the least."
 
 ### Step 3. Shortcut: count by the bigger number (7 min)
 
@@ -99,7 +99,7 @@ The app game (about 9 minutes) mixes schedule and pack stories like these. Your 
 
 ## If your child needs more support
 
-- Use the two-color number strip for every problem for a few days, then move to written lists.
+- Use the number strip with circles and triangles for every problem for a few days, then move to written lists.
 - Start with pairs where one number divides the other (3 and 12, 4 and 8), where the LCM is just the bigger number, then pairs with no common factor (3 and 5, 4 and 7), where the LCM is the product.
 - Act out schedule stories with coins on the calendar before writing anything.
 

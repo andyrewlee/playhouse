@@ -28,7 +28,7 @@ On your turn, draw an amount card and pick the scoop the other player must use: 
 
 Shuffle the cards face down. On your turn, flip a card and start a 2-minute timer. Draw a tape diagram with the right number of equal parts, find 1 part, then the whole, and say the division. The other player checks with a multiplication. A right whole scores 1 point, and finishing with time to spare lets you steal: you may flip the next card and try it too, for 2 points, but a wrong answer on the steal gives your opponent 2 points. First to 6 points wins. (Answers: 1 1/2 hours, 3/5 mile, 2/3 cup, 4/5 meter, 2 1/2 gallons.)
 
-**Make it easier:** Use cards where each part is a unit fraction, such as "3/4 cup is 3/4 of a bag" or "2/5 mile is 2/3 of a walk".
+**Make it easier:** Leave out the timer, so that every right whole earns the steal. Use cards where each part is a unit fraction, such as "3/4 cup is 3/4 of a bag" or "2/5 mile is 2/3 of a walk".
 
 **Make it harder:** Use mixed numbers, such as "1 1/2 cups is 3/5 of a recipe" (2 1/2 cups), and ask for the rate for 1 whole unit as well.
 

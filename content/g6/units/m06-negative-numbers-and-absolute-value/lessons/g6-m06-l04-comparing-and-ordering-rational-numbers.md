@@ -147,7 +147,7 @@ Write the beginner's procedure on a card: "greater(a, b): look at the digits wit
 
 ### Warm Round, Cold Round (10 min)
 
-**You need:** a deck of playing cards with face cards removed (red cards count as negative, black as positive), paper and a pencil
+**You need:** a deck of playing cards with face cards removed (red cards, hearts and diamonds, count as negative; black cards, clubs and spades, as positive), paper and a pencil
 
 Deal 5 cards to each player. Before each round, flip a coin: heads is a warm round (the greater number wins), tails is a cold round (the lesser number wins). Each player chooses one card from their hand and lays it face down, then both flip. The winner must say the inequality out loud with the right sign ("red 6 and black 2: −6 < 2, so my −6 wins the cold round") to keep both cards. Draw back up to 5 after each round. When the deck runs out, the player who kept the most cards wins. The choice is which card to spend: a red 10 wins almost any cold round, so don't waste it on a warm one. For a harder game, lay down two cards and make a decimal with them (red 3 and red 5 can be −3.5 or −5.3, your choice).
 

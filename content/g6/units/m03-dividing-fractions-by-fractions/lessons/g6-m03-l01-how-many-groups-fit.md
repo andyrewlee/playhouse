@@ -49,7 +49,7 @@ About 8 minutes if you print the cards, 10 if you write them.
 
 ### Step 3. Color: the same scoops on paper strips (9 min)
 
-**Do:** Lay the 3 strips marked in fourths end to end. Each strip is 1 cup. Your child colors one scoop, 3 fourths, in one color, then the next scoop in a new color, until the strips are full.
+**Do:** Lay the 3 strips marked in fourths end to end. Each strip is 1 cup. Your child colors one scoop, 3 fourths, and writes 1 on it, then the next scoop in a new color with a 2, until the strips are full.
 
 **Say:** "How many fourths are there in all? How many colors did you use? What multiplication puts the scoops back together?"
 
