@@ -62,7 +62,7 @@ About 10 minutes.
 
 ### Step 3. Design: a better rule (6 min)
 
-**Do:** Your child sets two criteria (*at least 10 fish caught each year*, *the average drops by no more than half a size in four years*) and writes a new rule. For example: take 10 at random; take only the middle sizes and let the largest and smallest go; take only 6 a year.
+**Do:** Your child sets two criteria (*at least 10 fish caught each year*, *the average drops by no more than half a size in two years*) and writes a new rule. For example: take 10 at random; take only the middle sizes and let the largest and smallest go; take only 6 a year.
 
 **Say:** "Which rule do you believe in? What do you predict it will do, in numbers?"
 

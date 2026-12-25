@@ -42,7 +42,7 @@ About 10 minutes.
 
 **Say:** "This string is four and a half billion years. Put them where you feel they go."
 
-**Your child:** Nearly everyone spreads them out evenly. Leave them up.
+**Your child:** Nearly everyone spreads them out evenly. If yours crowds them near today, ask "How many centimeters from the end?" Leave them up.
 
 ### Step 2. Measure: one millimeter is a million years (10 min)
 

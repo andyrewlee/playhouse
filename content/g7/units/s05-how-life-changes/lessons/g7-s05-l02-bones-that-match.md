@@ -44,7 +44,7 @@ About 15 minutes. **Adult only:** cook the wings and take the meat off while the
 
 **Say:** "What sort of animal is this?"
 
-**Your child:** Draws a big hand or a monster. It's the flipper of a whale. Don't explain why yet.
+**Your child:** Draws a big hand or a monster. It's the flipper of a whale. If yours guesses that, ask "What would a whale want with finger bones?" Don't explain why yet.
 
 ### Step 2. Build: a wing on dark paper (13 min)
 

@@ -47,7 +47,7 @@ About 10 minutes, plus cleaning up.
 
 **Say:** "Your fingers are moving. So why is it your *arm* that's twitching?"
 
-**Your child:** Many are surprised, and some have never noticed the cords in the wrist. Take any idea: "strings", "veins". Say, "Let's look inside an arm and find out." Don't name tendons yet.
+**Your child:** Many are surprised, and some have never noticed the cords in the wrist. Take any idea: "strings", "veins". Say, "Let's look inside an arm and find out." Don't name tendons yet. If yours does, ask "What is tied to each end of one?"
 
 ### Step 2. Predict: a wing is an arm (5 min)
 
