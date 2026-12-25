@@ -75,7 +75,7 @@ The Kindergarten standard asks children to sort objects into categories, count h
 1. **Ask the question (1 min).** Turn the graph mat to the apple / banana / grapes side. **Say:** "Today we ask people: Which fruit do you like best, apple, banana or grapes? Then we graph it to find the family's favorite."
 2. **Collect votes (6 min).** Your child asks each person (family at home, a grandparent on the phone, stuffed animals who "whisper" their answer). For each answer, your child puts one counter or dot in that fruit's column, from the bottom up. Aim for 6 to 10 votes, including your child's own.
 3. **Read the graph (3 min).** **Say:** "Which fruit has the most votes? The fewest? How many people like bananas best? Any the same?" Write the number at the top of each column.
-4. **Share it (1 min).** Your child announces the winner: "Our family likes apples best!" Serve the winner as a snack.
+4. **Share it (1 min).** Your child announces the winner: "Our family likes apples best!" Serve the winner as a snack (cut grapes the long way into quarters).
 
 **Day 3:** play **Sock Drawer Graph** or **Snack Graph** from the unit's Activities.
 

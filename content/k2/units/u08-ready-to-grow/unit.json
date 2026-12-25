@@ -33,7 +33,7 @@
     },
     {
       "id": "k2-u08-c06",
-      "prompt": "Lay the numeral cards 0 to 10 in a row on the floor. Say: 'Stand on 5. Count on as you hop to 10.' Then build a tower of 7 blocks. Say: 'Here's a tower of 7. I take one block off. How many now?'",
+      "prompt": "Lay the numeral cards 0 to 10 in a row on the floor. Your child hops beside them, not on them, because cards slide. Say: 'Stand by 5. Count on as you hop to 10.' Then build a tower of 7 blocks. Say: 'Here's a tower of 7. I take one block off. How many now?'",
       "lookFor": "Counting on: 5, 6, 7, 8, 9, 10 (starting to say it at 6 is fine too). One less than 7 is 6. Got it: counts on without going back to 1, and says 6. Checking the tower by counting is fine.",
       "ifNotYet": "Go back to Zero and One More (k2-u05-l05) for one more. Then play Number Order and One Less (k2-u08-l05) with towers of 1 to 5 only, taking one block off each time.",
       "standards": ["K.CC.A.2", "K.CC.B.4.c"],

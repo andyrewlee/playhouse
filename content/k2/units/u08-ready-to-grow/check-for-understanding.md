@@ -69,7 +69,7 @@ This page has two parts, and a third page goes with them:
 
 ### k2-u08-c06 Counts on and says one less (l05)
 - **Play:** Number Path Hop (in the unit's Activities) and a block tower.
-- **Say:** "Stand on 5. Count on as you hop to 10." Then: "Here's a tower of 7. I take one block off. How many now?"
+- **Say:** "Stand by 5. Count on as you hop to 10." (Your child hops beside the cards, not on them: cards slide.) Then: "Here's a tower of 7. I take one block off. How many now?"
 - **Got it:** counts on from 5 without going back to 1, and says 6 for one less than 7 (checking by counting is fine).
 - **Almost:** whispers "1, 2, 3, 4" before saying 5, or finds one less only by recounting all the blocks.
 - **Not yet:** cannot start counting at 5, or says 8 for one less than 7.

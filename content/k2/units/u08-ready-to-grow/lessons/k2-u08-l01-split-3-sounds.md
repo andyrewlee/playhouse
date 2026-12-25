@@ -19,7 +19,7 @@ Splitting a spoken word into its sounds (segmenting) is the listening half of sp
 - **sound-boxes**: the 3-box mat, the 2-box mat and 3 tokens (pennies, buttons or cereal also work)
 - Picture cards from **picture-cards**: sun, sock, fan, map, net, nut, van, cat, cup, dog, pig, bus, bed, hen. Real objects are even better (a real cup, a toy bus).
 - A small bag or pillowcase: the "word bag"
-- Day 2: masking tape (or 3 sheets of paper) to make 3 big boxes on the floor
+- Day 2: masking tape (or 3 sheets of paper taped down, so they don't slip) to make 3 big boxes on the floor
 
 ## Before you start (2 minutes)
 
@@ -77,7 +77,7 @@ Splitting a spoken word into its sounds (segmenting) is the listening half of sp
 
 **Tap It Out and Hop It Out.** No mat today; your child splits with their body.
 1. **Mirror arm taps (3 min).** Face each other like a mirror. **Say:** "Sun: shoulder, sss. Elbow, uuu. Wrist, nnn. Slide down: sun!" Then fan, map, hen, bed.
-2. **Floor boxes (5 min).** Tape three big squares in a row (or lay down 3 sheets of paper). Stand at the left end. **Say:** "Hop into a box for each sound. Dog: /d/." (Hop.) "Ooo." (Hop.) "G." (Hop.) "Now run back shouting the whole word: dog!" Take turns. When your child calls a word for you, sometimes hop it wrong (two hops for "sun") so they can catch you: "Did I hop every sound?"
+2. **Floor boxes (5 min).** Tape three big squares in a row (or tape down 3 sheets of paper). Stand at the left end. **Say:** "Hop into a box for each sound. Dog: /d/." (Hop.) "Ooo." (Hop.) "G." (Hop.) "Now run back shouting the whole word: dog!" Take turns. When your child calls a word for you, sometimes hop it wrong (two hops for "sun") so they can catch you: "Did I hop every sound?"
 3. **No-picture round (2 min).** Say a word with no picture: "cup", "sock", "pan". If that is too hard, bring the cards back. Splitting with a picture still counts.
 4. **Count the hops (1 min).** **Say:** "How many sounds in sun? Count your hops: 1, 2, 3!" Then try two-hop words: "up" (/u/ /p/), "egg" (/e/ /g/), "bee" (/b/ /ee/).
 

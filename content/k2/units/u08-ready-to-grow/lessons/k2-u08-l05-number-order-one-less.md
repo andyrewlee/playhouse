@@ -77,8 +77,8 @@ The Kindergarten standards ask children to count forward from any number instead
 
 **Rocket Countdown and Missing Number.**
 1. **Line up (3 min).** Your child lays numeral cards 0 to 10 in order on the floor, left to right. Help by asking, "What comes after 4? What comes before 4?"
-2. **Rocket countdown (3 min).** Your child stands on 10 and steps back one card at a time: "10, 9, 8 ... 1, 0. Blast off!" and jumps. **Say:** "Every step back is one less." Then swap: you are the rocket and your child is mission control.
-3. **Start anywhere (2 min).** **Say:** "Stand on 3. Count on to 10 as you walk forward." Then 5 and 7.
+2. **Rocket countdown (3 min).** Your child stands beside the 10 (not on the cards, which slide) and steps back one card at a time: "10, 9, 8 ... 1, 0. Blast off!" and jumps. **Say:** "Every step back is one less." Then swap: you are the rocket and your child is mission control.
+3. **Start anywhere (2 min).** **Say:** "Stand by 3. Count on to 10 as you walk forward." Then 5 and 7.
 4. **Missing number (3 min).** Your child closes their eyes while you turn one card over. **Say:** "Which number is hiding? How do you know?" Many children say, "Because 5 comes after 4!" Let your child hide one for you, and sometimes guess wrong on purpose.
 
 **Day 3:** play **Staircase Race** or **Number Path Hop** from the unit's Activities.

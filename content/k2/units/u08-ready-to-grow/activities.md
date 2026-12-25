@@ -9,7 +9,7 @@ Pure sounds reminder: hold stretchy sounds ("mmm", "sss", "fff"); say stop sound
 **Skill:** splitting 3-sound words; building words (k2-u08-l01, k2-u08-l03)
 **Standards:** RF.K.2.d, RF.K.3.a, L.K.2.d
 **Time:** 10 minutes
-**You need:** masking tape or chalk (or 3 sheets of paper), picture-cards (sun, map, fan, net, cat, dog, pig, bus, hen, bed), letter-tiles or letter-cards m, s, a, t (optional), a pot and spoon as a "win bell"
+**You need:** masking tape or chalk (or 3 sheets of paper taped down), picture-cards (sun, map, fan, net, cat, dog, pig, bus, hen, bed), letter-tiles or letter-cards m, s, a, t (optional), a pot and spoon as a "win bell"
 **How to play:**
 1. Make 3 big boxes in a row on the floor or sidewalk, with a "start" spot on the left. Put the picture cards face down in a pile.
 2. On your turn, take the top 2 cards and choose one to hop. **Say:** "Map: mmm (hop), aaa (hop), p (hop)! Now jump out and shout the whole word: map!" Put the other card back at the bottom of the pile.
@@ -60,7 +60,7 @@ Pure sounds reminder: hold stretchy sounds ("mmm", "sss", "fff"); say stop sound
 2. **Say:** "Hello, chef! I'd like to order a word, please. I'll have... sat!" Your child splits the word on the sound mat and builds it with tiles.
 3. Your child serves the word and reads it to you by touching each tile: "sss, aaa, t: sat!" You "eat" it with loud yum sounds and leave a penny tip.
 4. Order the next word: "Now mat... and for dessert, Sam!" On "mat", show the trick: change only the first tile.
-5. Switch roles. Your child orders and you cook, but sometimes you build it wrong ("tas"). If the customer sends it back and says what's wrong, the customer gets a penny back. When the order pad has 6 words on it, the café closes: count the tips and decide who earned more.
+5. Switch roles. Your child orders and you cook, but sometimes you build it wrong ("tas"). If the customer sends it back and says what's wrong, the customer gets a penny back. When the order pad has all 5 words on it, the café closes: count the tips and decide who earned more.
 **Make it easier:** Order only "at" and "am" on the 2-box mat. Hold up two tiles to choose from for each sound.
 **Make it harder:** Add the p tile to the kitchen: map, tap, pat, sap.
 **Why it works:** Building a word one sound and one letter at a time is the start of the sound-to-letter mapping that lets words become easy to read [Ehri 2014].
@@ -106,7 +106,7 @@ Pure sounds reminder: hold stretchy sounds ("mmm", "sss", "fff"); say stop sound
 1. Both toys start on 0. Mix the slips face down. **Say:** "Your toy is a bunny. First bunny to reach 10 rings the bell!"
 2. On your turn, pick up 2 slips and choose one to play. Hop your toy that many squares, saying every number you land on: "4... 5, 6!" A "back 1" slip means one less: "I'm on 6. One less is 5." Put both slips back and mix.
 3. Players often keep a "back 1" slip to play on the other bunny instead. That's allowed and very funny.
-4. You must land on 10 exactly; if a slip would take you past it, play the other slip.
+4. You must land on 10 exactly; if a slip would take you past it, play the other slip. If neither slip works, stay where you are and mix them back in.
 5. Story round for a second game: the caller tells a story ("You're on 2. Hop 2 more. Where are you now?") and the hopper says the number before hopping to check.
 **Make it easier:** Use cards 0 to 5 and only "+1" slips.
 **Make it harder:** Use the 1-20 number path, start on 10, and race to 20.
@@ -116,13 +116,13 @@ Pure sounds reminder: hold stretchy sounds ("mmm", "sss", "fff"); say stop sound
 
 **Skill:** add-to and take-from story problems within 5 (k2-u08-l06)
 **Time:** 15 minutes
-**You need:** a blanket, 5 stuffed animals, a plate, 5 small snacks (crackers or cereal), the five-frame, a small cup for each player
+**You need:** a blanket, 5 stuffed animals, a plate, 10 small snacks such as crackers or cereal (5 on the plate for the stories, 5 in a bowl for prizes), the five-frame, a small cup for each player
 **How to play:**
 1. Spread the blanket. Each player picks a teddy to feed and puts a cup beside it. **Say:** "The teddy bears are having a picnic! Tell a story, and if you solve it, your teddy gets a snack."
 2. Take turns being the storyteller. The storyteller chooses: an add-to story ("2 bears sit down. 2 more bears come. How many bears at the picnic?") or a take-from story ("5 crackers on the plate. The bears eat 3. How many are left?").
-3. Before acting it out, the solver shows "more" (big arms) or "fewer" (small hands). Then act it out with the toys and snacks. A right answer drops one snack in the solver's teddy's cup.
+3. Before acting it out, the solver shows "more" (big arms) or "fewer" (small hands). Then act it out with the toys and snacks. A right answer moves one snack from the prize bowl to the solver's teddy's cup. Put the story snacks back on the plate.
 4. When you are the solver, get one wrong on purpose so your child can check by counting and steal your snack for their teddy.
-5. When the plate is empty, count each teddy's snacks, then share them out for real: "There are 5 crackers and 2 of us..." (fair-share talk is a bonus, not a goal).
+5. When the prize bowl is empty, count each teddy's snacks, then share them out for real: "There are 5 crackers and 2 of us..." (fair-share talk is a bonus, not a goal).
 **Make it easier:** Only add-to stories, starting at 1 or 2.
 **Make it harder:** Put the snacks on the five-frame and ask, "How many empty spaces? How many more to fill it?"
 **Why it works:** Acting out a story with real things is how four- and five-year-olds solve problems, and it builds the meaning of adding and taking away [CCSS Progressions 2011].
