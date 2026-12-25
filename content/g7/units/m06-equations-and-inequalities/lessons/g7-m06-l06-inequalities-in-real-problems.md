@@ -14,7 +14,7 @@ About 10 minutes.
 
 - A kitchen scale, a basket or tote bag, and 7 cans or jars of the same size (soup, beans, tomatoes).
 - Without your child, weigh the basket with all 7 cans in it, then write a basket rule on a card with a limit about 100 grams below that weight, so that 7 cans is just too many. A 350 g basket and seven 425 g cans weigh 3,325 g, so the card here says "This basket's handle holds at most 3.2 kg." If your limit is different, use it wherever this lesson says 3.2 kg.
-- Check that your scale can hold the full basket and that you can still read the display. If not, weigh the basket and one can on their own, and let your child work out each total.
+- If your scale can't hold the full basket, weigh the basket and one can on their own, and let your child work out each total. With no scale at all, use the weights on this page the same way.
 - Write two story cards. Sales: "A salesperson is paid $50 a week plus $3 for each sale. How many sales are needed to earn at least $100 in a week?" Freezer: "A freezer at 4 °C cools 2.5 °C each hour. When is it colder than −6 °C?"
 - A paper number line from −10 to 30, small stickers or coins, paper and a pencil. Keep a calculator for checking.
 

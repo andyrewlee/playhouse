@@ -6,7 +6,7 @@ Your child will turn word problems into equations of the form px + q = r or p(x 
 
 ## Why it matters
 
-Solving an equation is only half the job; the other half is writing the right equation from a story. Comparing with arithmetic shows your child that the equation records exactly the steps they would do by working backward, which is why algebra can be trusted. When stories get harder, with negative rates, fractions and groups, writing the equation first is often clearer than working backward in your head, in science, in money decisions and in every math course from here on.
+How many hours did the plumber charge for? How many months until the phone is paid off? An equation answers both. Your child may say "I can do that in my head," and for these stories that's true: the equation only writes down the steps of working backward. It earns its keep when the unknown turns up more than once and there is nothing to work backward from. To show that, offer the pipe problem in this unit's harder problems.
 
 ## Prep
 
