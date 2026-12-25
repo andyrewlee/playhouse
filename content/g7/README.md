@@ -44,6 +44,7 @@ Teaching more than one child? [How to fit two or three into one day](#/help?at=h
 - **Everything is boring, for weeks.** Look at sleep, friends and worry before you look at the lessons. Children of 6 to 12 need 9 to 12 hours of sleep, and teenagers need 8 to 10. If a low mood lasts more than two weeks, talk to their doctor.
 - **When to stop.** Stop when your child is upset, or getting things wrong that they could do ten minutes ago, even in the middle of a step. Pick it up there tomorrow. If a 40-minute lesson has reached an hour, it's done for today.
 - **A unit check that goes badly.** Don't repeat the whole unit. Go back only to the lessons the check names, then ask just those items again.
+- **With you only some weeks?** Finish a lesson you've started before your child goes, because Day 2 is hard to pick up after a gap. On the first day back, ask the last quick check before anything new. If it's shaky, press **Do this again**. When Prep says to start seeds or leave something for days, choose days when your child is with you.
 - **A bad week, a sick week, "I'm not doing it", or trouble with the pencil:** see [When your child is stuck, or upset](#/help?at=help-stuck). Nothing here is ever late.
 
 ## Staying safe
@@ -69,7 +70,7 @@ If a stutter has lasted more than a few months or bothers your child, ask their 
 
 ## Ahead or behind in one subject
 
-In Settings, under "Each subject's grade", you can take math, English, or science and history from another grade. Nothing already done is lost. [Is my child behind, or ahead?](#/help?at=help-ahead) says when to move, and what to try first. If reading is slow, look at "When reading is slow to come" in this guide before you move anything.
+In Settings, under "Each subject's grade", you can take math, English, or science and history from another grade. Nothing already done is lost. [Is my child behind, or ahead?](#/help?at=help-ahead) says when to move, and what to try first. If math is easy, ask the lesson's quick check first. When they pass, give "If your child is ready for more" and one of the unit's harder problems in place of the lesson, and talk about how they solved it. If that goes on for a whole unit, move math up. If reading is slow, look at "When reading is slow to come" in this guide before you move anything.
 
 ## Other people
 

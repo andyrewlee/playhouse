@@ -60,7 +60,7 @@ About 10 minutes.
 
 **Say:** "That's the unit rate, and it's the k in y = kx. Use it: how long for 8 cups? Was your guess close?"
 
-**Your child:** "8 ÷ 0.14 is about 57 seconds." Then fill the pot and time it to check. Children love finding out whether the math was right.
+**Your child:** "8 ÷ 0.14 is about 57 seconds." Or "7 seconds a cup, so 56", which is just as good. Then fill the pot and time it to check. Children love finding out whether the math was right.
 
 ### Step 4. Argue: what (0, 0) means (6 min)
 
