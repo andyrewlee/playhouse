@@ -168,7 +168,7 @@ Your child writes the model as a rule: total cost = bulb price × bulbs needed +
 3. "Why doesn't 'Also, solar panels are awesome' belong in the conclusion?" **Answer:** It starts a new topic that the argument didn't prove, and it is informal.
 4. "A student argues that schools should have water bottle filling stations. Write a concluding sentence that follows from that argument." **Answer:** For example: "Because filling stations keep students drinking water and cut down on plastic bottles, they are a small investment that pays off every school day."
 
-**Mastery:** 3 of 4 correct, including item 4.
+**Mastery:** 3 of 4 correct, including item 4. If not yet, ask, "Did you prove that in the argument?" of each part of the ending, and start it with "Because". Play Link it or lose it this week and ask items 1 and 4 again.
 
 ## Hands-on activities
 

@@ -161,7 +161,7 @@ Your child writes their own research question at the top. Under it, three subque
 3. "Paraphrase with a citation: 'Packed this way, ice could last through the summer.'" **Answer:** For example: "Sawdust or straw kept stored ice frozen all summer long (Calloway)."
 4. "You're researching how early people kept fire going. Write the research question and two focused follow-up questions." **Answer:** For example: "How did early people keep fire going?" and "Which materials burn slowly?" and "How did people carry fire from place to place?"
 
-**Mastery:** 3 of 4 correct, including item 2.
+**Mastery:** 3 of 4 correct, including item 2. If not yet, judge one source with two questions: "Who made it? Does it match the source you trust most?" Play Trust it or bust it this week and ask items 1 and 2 again.
 
 ## Hands-on activities
 

@@ -153,7 +153,7 @@ Your child sorts the places into a table by number of deaths, then draws a rough
 3. "Name one short writing task and one extended task for next week, each with its audience." **Answer:** For example: a lab notebook entry for myself; a research report on clean water for the family, over a week.
 4. "A newspaper article says a town's new bike lanes cut accidents by half. What evidence from the article would you look for before writing an analysis?" **Answer:** For example: the numbers before and after, how long they were measured, and whether anything else changed at the same time.
 
-**Mastery:** 3 of 4 correct, including item 4.
+**Mastery:** 3 of 4 correct, including item 4. If not yet, ask, "What did Snow find?" and not what he thought, then finish this: "This supports his claim because ____." Play Evidence race this week and ask items 1 and 4 again.
 
 ## Hands-on activities
 

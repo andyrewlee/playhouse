@@ -159,7 +159,7 @@ Your child writes three questions a reader should be able to answer after readin
 3. "Why does a table work well for the cities' local times?" **Answer:** It lines up every city against the same noon, so the pattern shows at a glance.
 4. "You are writing instructions for using the family's new microwave. Who is the audience, and what is one change you'd make for a grandparent who has never used one?" **Answer:** For example: the family; add a step-by-step list with the exact button names.
 
-**Mastery:** 3 of 4 correct, including item 4.
+**Mastery:** 3 of 4 correct, including item 4. If not yet, have your child explain the microwave aloud to you as if you had never seen one, and stop them at each step you couldn't follow. Play Who's it for? and ask items 1 and 4 again.
 
 ## Hands-on activities
 

@@ -156,7 +156,7 @@ Your child draws a flowchart of diamond-shaped questions ("Is the source credibl
 3. "Which source would you not use, and why?" **Answer:** Source D: no author or date, and it is inaccurate (the canal did not reach the Mississippi).
 4. "Here is a new question: should a city build a tunnel for a subway line? Give one reason, one piece of evidence you would need, and a credible place to find it." **Answer:** For example: fewer cars on the road; how many riders a similar line carries each day; the city's transit agency report.
 
-**Mastery:** 3 of 4 correct, including item 2.
+**Mastery:** 3 of 4 correct, including item 2. If not yet, ask, "Worth it for whom? Measured how?" until the claim has a number or a name in it. Then, "Where exactly do you and the critics part?" Play Evidence tug-of-war and ask items 1 and 2 again.
 
 ## Hands-on activities
 

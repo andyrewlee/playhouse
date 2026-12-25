@@ -164,7 +164,7 @@ Your child writes the procedure as numbered commands, one action each, and besid
 3. "Make this objective: 'The second pass worked way better, which was awesome.'" **Answer:** For example: "After the second pass, the filtrate was less turbid than after the first."
 4. "A student tested whether salt water passes through a coffee filter. A few drops of the water that came out, left to dry on a dark plate, still left a white crust. Write a one-sentence conclusion." **Answer:** For example: "The coffee filter did not remove the salt, because salt dissolves in water and passes through the filter's pores."
 
-**Mastery:** 3 of 4 correct, including item 4.
+**Mastery:** 3 of 4 correct, including item 4. If not yet, ask, "What did you test, exactly, and what did you see?" The conclusion says that and no more. Play Vague word bounty this week and ask items 3 and 4 again.
 
 ## Hands-on activities
 

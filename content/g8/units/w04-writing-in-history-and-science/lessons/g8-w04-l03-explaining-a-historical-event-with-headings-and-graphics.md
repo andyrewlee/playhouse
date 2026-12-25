@@ -163,7 +163,7 @@ Your child writes DONE in Morse code (dash dot dot, dash dash dash, dash dot, do
 3. "Name one fact that belongs in a timeline table and one that needs a paragraph." **Answer:** For example: May 10, 1869, the lines met (table); bison herds nearly disappeared (paragraph).
 4. "You are explaining how a beaver builds a dam. Name two categories and one definition your reader would need." **Answer:** For example: categories Materials and Building steps; a definition of "lodge" or "dam".
 
-**Mastery:** 3 of 4 correct, including item 4.
+**Mastery:** 3 of 4 correct, including item 4. If not yet, write the notes on strips and ask, "Which ones belong together? What would you call that pile?" The names of the piles make the preview. Play Category snap and ask items 1 and 4 again.
 
 ## Hands-on activities
 
