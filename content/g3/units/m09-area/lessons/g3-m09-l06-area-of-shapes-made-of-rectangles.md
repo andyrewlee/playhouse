@@ -36,7 +36,7 @@ About 10 minutes.
 
 ### Step 2. Build: an L from paper squares (6 min)
 
-**Do:** Your child builds the L from paper squares on top of the first drawn L (squares off before Step 3), then counts every square. Then they slide the top part away from the bottom part, so there are two separate rectangles on the table.
+**Do:** Your child builds the same L from paper squares on the table, beside the drawing, then counts every square. Then they slide the top part away from the bottom part, so there are two separate rectangles on the table.
 
 **Say:** "How many squares in the whole L? Now that it's in two pieces, what is each piece's area?"
 

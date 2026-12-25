@@ -60,7 +60,7 @@ About 10 minutes.
 
 **Do:** Read the stories one at a time. Your child sketches each rectangle, labels the sides and writes the equation with the unit.
 
-1. Our garden bed is 3 feet wide and 7 feet long. How many square feet of soil does it cover?
+1. A garden bed is 3 feet wide and 7 feet long. How many square feet of soil does it cover?
 2. A rug in the store is 5 feet by 8 feet. What is its area?
 3. The dog park's small-dog run is 10 meters long and 7 meters wide. What is its area?
 

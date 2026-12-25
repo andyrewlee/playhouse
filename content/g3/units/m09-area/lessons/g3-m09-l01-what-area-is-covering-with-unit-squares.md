@@ -14,7 +14,7 @@ About 10 minutes.
 
 - Find a tall, narrow cereal box and a wide, short picture book; neither front should fit inside the other.
 - Cut 30 paper squares with 1 inch sides from index cards or card stock.
-- Grab a handful of coins of one size, such as pennies.
+- Gather about 20 coins of one size, such as pennies, and a pad of sticky notes.
 - On plain paper, draw two outlines sized to fit your squares: a rectangle 3 squares by 4 squares, and an L shape made of 7 squares (a row of 4 with a column of 3 more going up from one end).
 - Put out the ruler, grid paper and a pencil.
 
@@ -42,7 +42,7 @@ About 10 minutes.
 
 **Say:** "Which ones cover the whole rectangle, with no table showing and nothing hanging over the edge?"
 
-**Your child:** "The pennies leave little holes between them." If they say "pennies work, I got 15", point to a gap: "Is this bit of table inside the rectangle? Did any penny cover it?" With squares, they see the edges fit flat against each other.
+**Your child:** "The pennies leave little holes between them." If they say "pennies work, I got 20", point to a gap: "Is this bit of table inside the rectangle? Did any penny cover it?" With squares, they see the edges fit flat against each other.
 
 **Say:** "That's why people measure area with squares. They fit together with no gaps, so everyone's count means the same thing."
 
@@ -62,7 +62,7 @@ About 10 minutes.
 
 **Your child:** "12." Ask, "12 what?" until you hear "12 square units". The number alone doesn't say what was counted.
 
-**Tip:** Go back to the box and the book and cover each front with squares, saying "about" at the ragged edges. More squares means more space.
+**Tip:** Go back to the box and the book and cover each front with sticky notes (the paper squares would run out), saying "about" at the ragged edges. More sticky notes means more space.
 
 ### Step 5. Catch: the gap and overlap game (6 min)
 

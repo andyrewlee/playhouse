@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, on a day when your child is rested. There is a lot to draw and tile, so it takes about 40 minutes, one-on-one. It works best split over two days (items 1 to 7, then items 8 to 14).
+Do the check after lesson 6, on a day when your child is rested. There is a lot to draw and tile, so it takes about 40 minutes, one-on-one. It works best split over two days (items 1 to 7, then items 8 to 14), or four short sittings for a child who tires (stop after items 4, 7 and 10).
 
 - Call it a game: "Let's see everything you know about area now."
 - Have 15 paper squares with 1 inch sides, a rectangle 2 inches by 7 inches that you draw on plain paper, a ruler, inch grid paper, centimeter grid paper, crayons, paper and a pencil on the table. Your child may draw, tile or count for any item.
