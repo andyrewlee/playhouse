@@ -1,6 +1,6 @@
 # Learn it yourself first
 
-This unit is about how thirteen English colonies began, and about who gained and who paid. You may remember Pilgrims, a feast and some dates. The real story has more people in it, and it makes more sense.
+This unit is about how thirteen English colonies began, and about who gained and who paid. You may remember Pilgrims, a feast and some dates, or you may never have been taught any of it. Everything you need is here. The real story has more people in it, and it makes more sense.
 
 ## The big idea in plain words
 

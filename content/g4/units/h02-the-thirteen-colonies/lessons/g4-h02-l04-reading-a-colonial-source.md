@@ -25,6 +25,7 @@ About 5 minutes.
 - Copy the two short sources from Day 1, Step 1 onto two slips. Label them only A and B.
 - Copy the letter from Day 1, Step 3 onto a page with wide margins.
 - Two colored pencils and paper.
+- A name to practice for the passage: Opechancanough is often said oh-puh-CHAN-kuh-noh.
 - Four things from around the house for Step 4: a receipt, a photo, a note or card, and something worn, such as an old shoe.
 
 ## Questions to ask
@@ -62,7 +63,7 @@ About 5 minutes.
 
 *Loving and kind father and mother ... we ... must work hard both early and late for a mess of water gruel and a mouthful of bread and beef. ... I have nothing at all no, not a shirt to my back but two rags. ... If you love me you will redeem me suddenly. ... For God's sake send beef and cheese and butter. ... Good father, do not forget me.*
 
-**Say:** "'Redeem me' means pay to buy me out of my contract. 'Suddenly' means at once. What's he asking for? What does he say to make them do it?"
+**Say:** "'Redeem me' means pay to buy me out of my contract. 'Suddenly' means at once. 'A mess of water gruel' is a helping of thin porridge. What's he asking for? What does he say to make them do it?"
 
 **Your child:** Finds "father and mother" quickly. For the second color they may mark everything sad. Ask, "Is that a request, or a reason to say yes?"
 

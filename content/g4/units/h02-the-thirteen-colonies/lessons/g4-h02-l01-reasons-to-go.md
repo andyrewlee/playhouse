@@ -121,7 +121,7 @@ The Powhatan people did not disappear. The Pamunkey, one of the nations Powhatan
 
 ### Step 2. Read: Good Parking, Bad Water (12 min)
 
-**Do:** Take turns by paragraph. Stop after "What saved the Company's plan was a leaf."
+**Do:** Take turns by paragraph. Stop after "it sold well in England."
 
 **Say:** "They came for gold and got tobacco. If you grow a crop that sells and sells, what will you want more of?"
 
@@ -200,7 +200,7 @@ Find the oldest part of your town or the nearest city. Put a sticky note on ever
 
 ## Connect to life
 
-Families still move because of pushes and pulls. If someone you know has moved a long way, invite them to tell your child why, and what they missed.
+Families still move because of pushes and pulls. If you or someone you know has moved a long way, tell your child why, and what you missed, or invite that person to.
 
 ## Sources
 

@@ -22,7 +22,7 @@ Never act this out. Nobody pretends to be an enslaved person or an owner.
 
 About 10 minutes.
 
-- Read the whole lesson yourself first.
+- Read the whole lesson yourself first. Olaudah Equiano is said roughly uh-LOW-duh (LOW rhymes with "now") eh-kwee-AH-noh.
 - Copy the three sources from Day 1 onto three sheets of paper, with the name of each source.
 - Paper, a pencil and a ruler.
 - A world map or globe.
