@@ -66,7 +66,7 @@ About 10 minutes, the **day before**, plus freezer time.
 
 **Say:** "What do all the white places have in common?"
 
-**Your child:** "They're at the top and the bottom." Point to the mountains. "This one's in a hot country. Why might there be ice up there?"
+**Your child:** "They're at the top and the bottom." Point to the mountains. "This one's in a hot country. Why might there be ice up there?" Give them the word *glacier* for thick ice that slides slowly downhill.
 
 ### Step 5. Record: above and below (4 min)
 

@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Leave a few days after lesson 4 before you do this. It takes 25 to 30 minutes, and you can split it after item 5.
+Leave a few days after lesson 4 before you do this. It takes 30 to 45 minutes, with the drawing, and you can split it after item 5.
 
 - Say, "You've made mountains, seas and icebergs. I'd like to hear what you know about them."
 - Have on the table: a towel, a bowl and a book, a globe or world map, paper, and blue, green and brown pencils. Copy the simple map for item 7 before you begin: brown bumps on the left, a blue line across green, and a wide blue area on the right.
@@ -20,7 +20,7 @@ Leave a few days after lesson 4 before you do this. It takes 25 to 30 minutes, a
 5. **Tell them apart (2-ESS2-2).** "What's the difference between a river and a lake? And between a valley and a canyon?" **Answer:** A river flows along to lower land, and a lake has land all around it. A canyon is a deep valley with steep sides
 6. **Under the ice (2-ESS2-3).** "In January a truck drives over a lake. In July a boat sails on the same lake. What happened to the water? Is there any liquid water under the truck?" **Answer:** It was solid on top in winter and melted in spring. Yes, there is liquid water under the ice
 7. **Read a map (2-ESS2-2).** Show the simple map you drew, with brown bumps, a blue line across green, and a wide blue area. "Tell me what's on this map. Which way does the river flow? How do you know?" **Answer:** Mountains, a plain, a river and a sea or lake. It flows from the mountains to the big water, because water runs downhill
-8. **Mixed: the thirsty island (2-ESS2-2, 2-ESS2-3).** "You're on an island in the ocean. There's a tall mountain with snow on top. Draw it. Where could you find water to drink, and how would it get to you?" **Answer:** A drawing of land with sea all around it. The snow is fresh water; it melts and runs down as a stream. The sea is too salty
+8. **Mixed: the thirsty island (2-ESS2-2, 2-ESS2-3).** "You're on an island in the ocean. There's a tall mountain with snow on top. Draw it. Where could you find water to drink, and how would it get to you?" **Answer:** A drawing of land with sea all around it. The snow is fresh water; it melts and runs down as a stream. The sea is too salty. Rain is a right answer too; then ask, "And the snow?"
 9. **Mixed: fix my map (2-ESS2-2, 2-ESS2-3).** "I drew a map. My river starts at the sea, climbs a mountain and ends at the top. I colored the North Pole green for grass. What would you fix?" **Answer:** The river should run from the mountain down to the sea. The North Pole should be white, for ice that floats on the ocean
 
 ## Record sheet

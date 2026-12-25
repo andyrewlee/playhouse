@@ -138,7 +138,7 @@ Put the tray and the reading away. Ask, "How long would that take?" whenever an 
 7. Ravi read in one book that a landslide took less than a minute. Where else could he look to check it?
 8. A town is near a steep, bare hill. It has rained for five days. What might happen? What would you tell the people there?
 
-**Answer key:** 1. Any two of earthquake, landslide, volcano, flood. 2. Hot melted rock that has come out of the ground. 3. Before: a layer high on a steep tray. After: a heap at the bottom. 4. A landslide. 5. A few minutes or less. 6. Because most changes to land, such as mountains being made, take thousands or millions of years. 7. Another book, a science website, a museum, or a scientist who studies landslides. 8. The wet soil might slide; they should keep away from the bottom of the hill and listen to warnings.
+**Answer key:** 1. Any two of earthquake, landslide, volcano, flood. A big storm or a digger is right too. 2. Hot melted rock that has come out of the ground. 3. Before: a layer high on a steep tray. After: a heap at the bottom. 4. A landslide. 5. A few minutes or less. 6. Because most changes to land, such as mountains being made, take thousands or millions of years. 7. Another book, a science website, a museum, or a scientist who studies landslides. 8. The wet soil might slide; they should keep away from the bottom of the hill and listen to warnings.
 
 ## If your child needs more support
 

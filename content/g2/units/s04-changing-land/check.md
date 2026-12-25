@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do this a few days after lesson 4. It takes about 30 minutes. Two sittings work well, with items 1 to 5 in the first.
+Do this a few days after lesson 4. It takes 40 to 60 minutes, because four items ask for a drawing. Do it in two sittings, with items 1 to 5 in the first.
 
 - You could begin with, "You know a lot about how the land changes. I want to hear it in your own words."
 - Have ready: a smooth stone, paper, colored pencils, and the picture table your child made in lessons 1 and 2, face down, for you to look at later. Copy the table for item 5 on to paper.

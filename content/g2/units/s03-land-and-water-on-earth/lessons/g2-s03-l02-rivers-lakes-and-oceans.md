@@ -25,7 +25,7 @@ A river runs downhill, always. It starts in high land as rain, melting snow or a
 About 10 minutes.
 
 - A globe you can spin. No globe? Print or draw a world map, and drop a grain of rice on it.
-- A clear jug or jar with 4 cups of water, a drop of blue food coloring and a spoonful of salt.
+- A clear jug or jar with 4 cups of water and a drop of blue food coloring. Keep a spoonful of salt beside it.
 - A tablespoon, a teaspoon and a straw (to pick up one drop).
 - Three small clear glasses, and labels: *frozen*, *under the ground*, *rivers and lakes*.
 - Paper and a pencil. Don't let anyone drink the salty water.
@@ -58,7 +58,7 @@ About 10 minutes.
 
 ### Step 3. Measure: share out the world's water (8 min)
 
-**Do:** Take 1 and a half tablespoons (that's 4 and a half teaspoons) out of the jug into a glass. Say this is all the fresh water. Now share it out: 3 teaspoons go to *frozen*, and the rest to *under the ground*. Then pick up one single drop in the straw, and let it fall into *rivers and lakes*.
+**Do:** Take 1 and a half tablespoons (that's 4 and a half teaspoons) out of the jug into a glass. Say this is all the fresh water, and let your child stir the salt into the jug: the rest is sea. Now share out the fresh water: 3 teaspoons go to *frozen*, and the rest to *under the ground*. Then pick up one single drop in the straw, and let it fall into *rivers and lakes*.
 
 **Say:** "That drop is every river, every lake and every pond in the whole world."
 
