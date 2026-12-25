@@ -125,7 +125,7 @@ Write a program on a card: "1. Put a number in box N. 2. Multiply N by 6. 3. Sho
 1. Write 9 × ? = 45. "What is the unknown?" **Answer:** 5
 2. Write ? ÷ 7 = 3. "What is the unknown?" **Answer:** 21
 3. Write 4 = 32 ÷ ?. "What is the unknown?" **Answer:** 8
-4. "Muffins are packed 6 to a box, and we have 54 muffins. Write an equation with a ? and solve it." **Answer:** 6 × ? = 54 or 54 ÷ 6 = ?, 9 boxes
+4. "Muffins are packed 6 to a box, and we have 54 muffins. Write an equation with a ? and solve it." **Answer:** 9 boxes, with any equation that is true when ? is 9, such as 6 × ? = 54, ? × 6 = 54 or 54 ÷ 6 = ?
 5. Bonus: Write 3 × 8 = 6 × ?. "What is the unknown?" **Answer:** 4
 
 **Mastery:** 4 of 4 correct, each one checked, or 3 of 4 with the last one put right when your child checks it. If not yet, play Cover-Up Equations with the equal sign on the left for a week.

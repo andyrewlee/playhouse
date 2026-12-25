@@ -86,7 +86,7 @@
     {
       "id": "g3-m03-check-m2",
       "prompt": "Say: '72 crayons are packed in boxes of 8. Write an equation with a ? for the number of boxes, then find the ?.'",
-      "lookFor": "72 ÷ 8 = ? or 8 × ? = 72, and ? = 9, so there are 9 boxes.",
+      "lookFor": "An equation such as 72 ÷ 8 = ? or 8 × ? = 72, and ? = 9, so there are 9 boxes.",
       "ifNotYet": "Revisit g3-m03-l04 and g3-m03-l06. For a week, turn one story a day into an equation with a ? before solving it, and say what the ? stands for. Then try the item again.",
       "standards": ["3.OA.A.3", "3.OA.A.4"],
       "lessons": ["g3-m03-l04", "g3-m03-l06"]

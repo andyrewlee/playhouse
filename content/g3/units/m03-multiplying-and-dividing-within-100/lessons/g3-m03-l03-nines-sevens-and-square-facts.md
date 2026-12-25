@@ -24,7 +24,7 @@ About 8 minutes if you print the cards, 10 if you write them, once.
 - **Ask, don't tell:** "10 weeks is 70 days. What will 9 weeks be? Why do you take away 7 and not 9?" "A week is 5 school days and 2 weekend days. How could that help with 7 × 8?" "Why do you think 7 × 7 is called a square fact?"
 - **If your child is stuck:** Go back to the calendar. "Cover all but 6 rows. How many weeks? Count the school days by 5s, then the weekend days by 2s." Put the two numbers together, then try 7 × 4 the same way.
 - **When they get it right:** "How do you know 9 × 8 is 72 and not 81?" "Which 7s fact do you think you'll remember first? Why?" Then a new setting: "A pack of baseball cards costs 9 dollars. What do 4 packs cost?"
-- **Come back to it:** Two days later, at breakfast, ask "What is 9 × 6? 7 × 7?" Next week, ask "Your cousin's birthday is in 8 weeks. How many days is that?"
+- **Come back to it:** Two days later, at breakfast, ask "What is 9 × 6? 7 × 7?" Next week, ask "Suppose your birthday is in 8 weeks. How many days is that?"
 
 ## Day 1: Teach
 

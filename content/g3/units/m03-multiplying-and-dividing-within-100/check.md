@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, on a day when your child is rested. It takes about 20 minutes, one-on-one, and can be split over two days.
+Do the check after lesson 6, on a day when your child is rested. It takes about 25 minutes, one-on-one, and splits well over two days (items 1 to 5, then 6 to 10).
 
 - Call it a game: "Let's see all the things you can do with times and division now."
 - Have counters, tens strips, a ruler, paper and a pencil on the table. Your child may draw or use the pieces for any item, except the fact items (1 and 5), which are answered aloud.
@@ -18,7 +18,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 1. **Fast facts (3.OA.C.7).** "What is 6 × 8? 4 × 7? 5 × 9? 3 × 6?" Wait about 3 seconds for each. **Answer:** 48, 28, 45, 18
 2. **Find the unknown (3.OA.A.4).** Write ? ÷ 4 = 9 and 7 × ? = 42. "What number goes in place of each question mark? How do you know?" **Answer:** 36 (4 × 9 = 36); 6 (7 × 6 = 42)
 3. **Multiples of 10 (3.NBT.A.3).** Write 7 × 30 and 9 × 60. "Find each product. How many tens is each one?" **Answer:** 21 tens, 210; 54 tens, 540
-4. **Array problem (3.OA.A.3).** "56 chairs are set out in 7 equal rows. How many chairs are in each row? Draw it, write an equation with a ? and solve it." **Answer:** 56 ÷ 7 = ? or 7 × ? = 56; 8 chairs in each row
+4. **Array problem (3.OA.A.3).** "56 chairs are set out in 7 equal rows. How many chairs are in each row? Draw it, write an equation with a ? and solve it." **Answer:** 56 ÷ 7 = ? or 7 × ? = 56, or any other equation that fits (here and in items 7 and 10); 8 chairs in each row
 5. **Sevens, nines and dividing (3.OA.C.7).** "What is 7 × 8? 9 × 7? 81 ÷ 9? 42 ÷ 7?" **Answer:** 56, 63, 9, 6
 6. **Unknown with the equal sign first (3.OA.A.4).** Write 4 = ? ÷ 8 and 45 = 5 × ?. "Find the unknown number in each one and check it." **Answer:** 32 (32 ÷ 8 = 4); 9 (5 × 9 = 45)
 7. **Measurement problem (3.OA.A.3).** "A board is 24 inches long. It is cut into pieces that are each 3 inches long. How many pieces are there? Draw a bar and write an equation." **Answer:** 24 ÷ 3 = ? or 3 × ? = 24; 8 pieces

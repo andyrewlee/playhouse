@@ -154,7 +154,7 @@ On your turn, flip the top card and say its product and one division that goes w
 
 **You need:** sticky notes, a pencil, 10 nickels and 10 dimes, a few toys or snacks to sell
 
-Your child runs a shop. They price each item in 5s or 10s of cents (25¢, 40¢, 70¢) on a sticky note. You come to buy, but you only have nickels, or only dimes. Before you hand over coins, the shopkeeper says how many you need and the fact that tells them: "70¢ is 7 dimes, because 10 × 7 = 70." Then switch: you run the shop and price things for your child to buy. Add a "2 for" sign ("2 for 30¢") to bring in the 2s.
+Your child runs a shop. They price each item in 5s or 10s of cents (25¢, 40¢, 70¢) on a sticky note. You come to buy. Prices up to 50¢ you pay all in nickels, and prices that end in 0 you may pay all in dimes. Before you hand over coins, the shopkeeper says how many you need and the fact that tells them: "70¢ is 7 dimes, because 10 × 7 = 70." Then switch: you run the shop and price things for your child to buy. Add a "2 for" sign ("2 for 30¢") to bring in the 2s.
 
 ## Connect to life
 

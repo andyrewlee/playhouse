@@ -87,7 +87,7 @@ Your child works the printed page. For each problem they draw it, write an equat
 9. Hana has 56 photos. She puts 8 photos on each page. How many pages does she fill?
 10. Omar read problem 5 and wrote 63 × 9 = ?. Is Omar right? Fix it.
 
-**Answer key:** 1. 4 × 5 = ?, 20 cookies. 2. 18 ÷ 2 = ? or 2 × ? = 18, 9 pairs. 3. 30 ÷ 6 = ? or 6 × ? = 30, 5 inches. 4. 7 × 8 = ?, 56 carrots. 5. 63 ÷ 9 = ? or 9 × ? = 63, 7 books. 6. 9 × 3 = ?, 27 kilograms. 7. 16 ÷ 2 = ? or 2 × ? = 16, 8 pitchers. 8. 6 × 7 = ?, 42 pencils. 9. 56 ÷ 8 = ? or 8 × ? = 56, 7 pages. 10. No. 63 is the total and 9 is the number of shelves, so the unknown is how many on each shelf: 63 ÷ 9 = ? or 9 × ? = 63, which is 7. Omar's 63 × 9 would be far more books than there are.
+**Answer key:** (Any equation that fits the story counts: ? × 8 = 56 is as good as 8 × ? = 56.) 1. 4 × 5 = ?, 20 cookies. 2. 18 ÷ 2 = ? or 2 × ? = 18, 9 pairs. 3. 30 ÷ 6 = ? or 6 × ? = 30, 5 inches. 4. 7 × 8 = ?, 56 carrots. 5. 63 ÷ 9 = ? or 9 × ? = 63, 7 books. 6. 9 × 3 = ?, 27 kilograms. 7. 16 ÷ 2 = ? or 2 × ? = 16, 8 pitchers. 8. 6 × 7 = ?, 42 pencils. 9. 56 ÷ 8 = ? or 8 × ? = 56, 7 pages. 10. No. 63 is the total and 9 is the number of shelves, so the unknown is how many on each shelf: 63 ÷ 9 = ? or 9 × ? = 63, which is 7. Omar's 63 × 9 would be far more books than there are.
 
 The app game gives a story and asks for the equation. Ask your child "What does the ? stand for?" before each tap, as in the sorting step.
 
@@ -127,7 +127,7 @@ Your child writes numbered steps a younger child could follow for any card ("1. 
 
 1. "5 boxes hold 8 markers each. How many markers are there? Write an equation and answer." **Answer:** 5 × 8 = ?, 40 markers
 2. "36 chairs are in 4 equal rows. How many chairs are in each row?" **Answer:** 36 ÷ 4 = ? or 4 × ? = 36, 9 chairs
-3. "A rope is 24 feet long. It is cut into 3 equal pieces. How long is each piece?" **Answer:** 24 ÷ 3 = ?, 8 feet
+3. "A rope is 24 feet long. It is cut into 3 equal pieces. How long is each piece?" **Answer:** 24 ÷ 3 = ? or 3 × ? = 24, 8 feet
 4. "Each bucket holds 9 liters. How many liters do 6 buckets hold?" **Answer:** 6 × 9 = ?, 54 liters
 
 **Mastery:** 3 of 4 correct, each with an equation that has a symbol for the unknown and an answer with its unit. If not yet, solve one card a day with counters, drawing first, for a week.
