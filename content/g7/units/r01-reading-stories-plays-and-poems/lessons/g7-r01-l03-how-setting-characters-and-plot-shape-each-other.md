@@ -98,7 +98,7 @@ Since Avonlea occupied a little triangular peninsula jutting out into the Gulf o
 
 **Say:** "Every time the tide, the fog or a sound makes someone do something, tap the table."
 
-**Your child:** May not know *causeway* (a road built across water or marsh) or *bell buoy* (a floating marker with a bell that the waves ring, so boats can find it in fog). When the phone fails in paragraph 12, ask "How's your plan from the start doing?"
+**Your child:** May not know *causeway* (a road built across water or marsh) or *bell buoy* (a floating marker with a bell that the waves ring, so boats can find it in fog). When the phone fails in paragraph 12, ask "How's your plan from the start doing?" If they say "He could just zoom out and walk to the island," agree that a better map would help, then ask "Would it show which mud is already under water?"
 
 ### Step 3. Build: the mudflats on a baking sheet (8 min)
 
@@ -132,7 +132,7 @@ Since Avonlea occupied a little triangular peninsula jutting out into the Gulf o
 - "What do you know about Mrs. Lynde before she has said a word?" **Look for:** she watches everyone, wants to know every reason, and people behave when she looks.
 - "Why does the shape of the land matter to her?" **Look for:** with water on two sides and one road, everybody has to pass her window. The setting gives her the power to know everything.
 
-Reread the story together; your child reads from "He looked. The mainland was gone." to "Stay on the black." alone. Your child answers each task in writing and cites evidence each time.
+Reread the story together; your child reads from "He looked. The mainland was gone." to "Stay on the black." alone. Your child answers each task in writing and cites evidence each time. If time or patience is short, they write 7, 8 and 10 and say the rest with a finger on the line.
 
 1. A tourist asks why tide times are posted all over Crane Point. Name three ways the tide shapes daily life there. Cite the text.
 2. How does Aunt Ro's way of talking fit the place she grew up? Give two pieces of evidence.

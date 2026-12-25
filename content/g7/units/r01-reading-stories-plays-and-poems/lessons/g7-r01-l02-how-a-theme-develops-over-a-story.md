@@ -12,7 +12,7 @@ In grade 6 your child learned to state a theme and point to details that show it
 
 About 12 minutes.
 
-- Read The Starter once and say to yourself, in one sentence, what it says about life.
+- Read The Starter once. It begins on the way home from a grandmother's funeral, so if your family is grieving, choose the week. Then say to yourself, in one sentence, what it says about life.
 - Print the story from the practice page. Its paragraphs are numbered 1 to 21. If you copy the story out instead, every new line counts as one, even a single line of talk; the list on the recipe card is 14.
 - Write four sentences on four index cards for the hook: "Grief." "Always share your things." "Lena keeps a jar on the refrigerator." "Something you love survives by being shared."
 - Make the tug line: stretch a piece of string or yarn about three feet long across the table. Tape a card at the left end that says GUARD IT and one at the right end that says SHARE IT. Put a coin in the middle.
@@ -118,7 +118,7 @@ She left room for more.
 
 ## Day 2: Practice
 
-Reread the story together; your child reads from "Then came the morning" to "Lena counted twice" alone. Your child answers each task in writing.
+Reread the story together; your child reads from "Then came the morning" to "Lena counted twice" alone. Your child answers each task in writing. If time or patience is short, they write 5, 8 and 10 and say the rest; 9 is the summary from Day 1.
 
 1. What is the topic of The Starter, in a word or two?
 2. Three classmates wrote the story's theme on the board. Haruto wrote "Grief." Dalia wrote "Lena keeps a jar on the refrigerator." Wen wrote "What we love stays alive when we pass it on." Whose is a theme, and why aren't the others?

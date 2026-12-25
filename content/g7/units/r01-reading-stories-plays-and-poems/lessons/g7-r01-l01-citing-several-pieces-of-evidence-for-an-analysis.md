@@ -140,7 +140,7 @@ And to such as these, so long as they came about his chambers, he never marked a
 - "It also calls him 'somehow lovable.' Give me three pieces of evidence that he is kind." **Look for:** something human shines from his eye; it shows in "the acts of his life"; he helps and doesn't scold; he treats people in trouble just as he did before.
 - "What do the theater and the twenty years add?" **Look for:** he is strict with himself and easy on others. Put with the rest, it shows that his coldness is only on the outside.
 
-Reread the story together; your child reads from "On Friday, Priya reached the last shelf" to "Buy your grandson something" alone. Your child writes each answer with the words quoted and a paragraph number.
+Reread the story together; your child reads from "On Friday, Priya reached the last shelf" to "Buy your grandson something" alone. Your child writes each answer with the words quoted and a paragraph number. If time or patience is short, they write 5, 7 and 8 and say the rest with a finger on the line.
 
 1. The new owners want the store's age on a plaque by the door. Quote the sentence that tells them how long the bell has rung.
 2. What three things had Priya counted by Wednesday? Cite the text.

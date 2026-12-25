@@ -112,7 +112,7 @@ After I shut the door, I stood in the hall for some time. Then I went to the gar
 
 **Say:** "Same moment, two views. How does the author make them so different? What do you know that neither of them does?"
 
-**Your child:** "Football: Leo believes he 'stabbed it with a garden fork.' Mr. Fenwick says it went flat on his roses and his knee was bad. Knock: Leo, 'like I'd knocked on a coffin.' Mr. Fenwick is glad, because 'not one of them had ever come through the hedge.' Gloves: Leo feels 'sentenced,' but Mr. Fenwick oils his son's old glove." Many children decide one narrator is lying. Ask "Does Leo really believe it? Does Mr. Fenwick? Can both be honest?" Point out their styles: Leo exaggerates ("deciding what to do with my body"); Mr. Fenwick is formal.
+**Your child:** "Football: Leo believes he 'stabbed it with a garden fork.' Mr. Fenwick says it went flat on his roses and his knee was bad. Knock: Leo, 'like I'd knocked on a coffin.' Mr. Fenwick is glad, because 'not one of them had ever come through the hedge.' Gloves: Leo feels 'sentenced,' but Mr. Fenwick oils his son's old glove." Many children decide one narrator is lying. Ask "Does Leo really believe it? Does Mr. Fenwick? Can both be honest?" Point out their styles: Leo exaggerates ("deciding what to do with my body"); Mr. Fenwick is formal. If they ask what happened to his wife and son, the story doesn't say. Ask "What makes you wonder?"
 
 ### Step 4. Shoot: the door scene in your own doorway (10 min)
 
@@ -132,7 +132,7 @@ After I shut the door, I stood in the hall for some time. Then I went to the gar
 
 ## Day 2: Practice
 
-Reread the story together; your child reads Part 2 aloud on their own. Your child answers each task in writing.
+Reread the story together; your child reads Part 2 aloud on their own. Your child answers each task in writing. If time or patience is short, they write 4, 8 and 10 and say the rest.
 
 1. Quote two phrases that show how Leo sees Mr. Fenwick before he knocks.
 2. What does Mr. Fenwick feel when the glass breaks? Quote his words.

@@ -96,7 +96,7 @@ More than 400 people died in the storm, about 200 of them in New York City. Afte
 
 **Say:** "Every slip has to be checked against the account before it goes in a bowl."
 
-**Your child:** Slips 1 to 6 are Kept. Slip 7 is Changed: in the account "overnight the rain turned to snow," so the blizzard was already roaring Monday morning. Slips 8, 9, 11 and 12 are Invented. Many children put invented slips in Changed ("that didn't happen"). Ask "Does the account say it didn't happen, or just not mention it?" Slip 10 is worth arguing: people really paid for ladders, so the free ride is invented on a real fact. Accept either bowl with that reason.
+**Your child:** Slips 1 to 6 are Kept. (The account has no windows for slip 5, but it does have drifts "more than 30 feet high.") Slip 7 is Changed: in the account "overnight the rain turned to snow," so the blizzard was already roaring Monday morning. Slips 8, 9, 11 and 12 are Invented. Many children put invented slips in Changed ("that didn't happen"). Ask "Does the account say it didn't happen, or just not mention it?" Slip 10 is worth arguing: people really paid for ladders, so the free ride is invented on a real fact. Accept either bowl with that reason.
 
 ### Step 4. Subtract: take a bowl away (7 min)
 
@@ -116,7 +116,7 @@ More than 400 people died in the storm, about 200 of them in New York City. Afte
 
 ## Day 2: Practice
 
-Reread both texts; your child reads the story from "She followed the elevated tracks uptown" to the end on their own. Your child answers each task in writing.
+Reread both texts; your child reads the story from "She followed the elevated tracks uptown" to the end on their own. Your child answers each task in writing. If time or patience is short, they write 2, 4 and 10 and say the rest.
 
 1. Name three details from the story that the historical account supports. Quote the account for each.
 2. Find one detail in the story that disagrees with the account. Quote both.

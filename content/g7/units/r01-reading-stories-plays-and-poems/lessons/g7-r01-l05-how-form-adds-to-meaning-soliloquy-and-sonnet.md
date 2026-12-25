@@ -112,7 +112,7 @@ I'd rather hold the door and let him in.
 
 **Say:** "She's gone. You're alone. Talk to the seats."
 
-**Your child:** May rush or read it to you. Step out of the light and look away so the room feels empty. (A ghost light is a real theater custom: one bulb left burning on an empty stage.)
+**Your child:** May rush or read it to you. Step out of the light and look away so the room feels empty. If they'd rather not act, trade: you play Kenji, and they direct you, line by line: where to stop, where to turn, what to do with your hands. (A ghost light is a real theater custom: one bulb left burning on an empty stage.)
 
 ### Step 3. Freeze: what only the audience heard (8 min)
 
@@ -140,7 +140,7 @@ I'd rather hold the door and let him in.
 
 ## Day 2: Practice
 
-Your child rereads the soliloquy aloud on their own and then reads the sonnet aloud. Your child answers each task in writing.
+Your child rereads the soliloquy aloud on their own and then reads the sonnet aloud. Your child answers each task in writing. If time or patience is short, they write 5, 8 and 10 and say the rest.
 
 1. Your friend Arjun thinks Kenji is talking to Ms. Farrell. What is a soliloquy? Who is on stage when Kenji gives his?
 2. Name three things the audience learns from the soliloquy that Sam never learns.

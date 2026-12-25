@@ -141,7 +141,7 @@ Fog everywhere. Fog up the river, where it flows among green aits and meadows; f
 - "Which verbs make the fog seem alive?" **Look for:** *creeping*, *hovering*, *drooping*, *cruelly pinching*.
 - "Whose toes does it pinch? Why does Dickens tell us that?" **Look for:** the shivering boy on deck, while the skipper sits below with his pipe. The fog reaches everybody, but it's hardest on the poorest.
 
-Your child reads Night Freight aloud on their own, then reads Hail with you. Your child answers each task in writing; for 7, listen as they read the poem's last line aloud.
+Your child reads Night Freight aloud on their own, then reads Hail with you. Your child answers each task in writing; for 7, listen as they read the poem's last line aloud. If time or patience is short, they write 5, 8 and 9 and say the rest.
 
 1. Your cousin Farida says the train in stanza 1 is just a train. What does it do that a person would do? What kind of figurative language is that?
 2. What two things does "a river made of iron bars" compare, and what do they share?
