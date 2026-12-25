@@ -30,6 +30,7 @@ About 8 minutes.
 - Several long strips of paper about 10 centimeters wide. Tape sheets end to end to make strips at least 1 meter long, or use a roll of receipt paper.
 - A marker, a ruler and a timer.
 - A baking dish with 2 centimeters of water and a small floating thing, such as a cork.
+- For Day 2, print the "picture to label" page. No printer? Your child can draw and label their own.
 
 ## Questions to ask
 

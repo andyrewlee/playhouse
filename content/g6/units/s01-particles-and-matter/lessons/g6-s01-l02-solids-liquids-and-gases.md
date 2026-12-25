@@ -25,6 +25,7 @@ About 12 minutes.
 - A balloon that you've blown up once and let go flat, and one more empty bottle.
 - Two bowls big enough for the bottle to stand in.
 - A baking tray with sides and about 60 dried beans or beads.
+- For Day 2, print the "picture to label" page. No printer? Your child can draw and label their own.
 
 ## Questions to ask
 

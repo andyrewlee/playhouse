@@ -9,7 +9,7 @@ Do the check a few days after lesson 4, when the details have had time to fade. 
 - Read each item in your own voice. Your child may draw or build any answer.
 - After an answer, ask "What makes you say that?" once, whether it was right or wrong.
 - Mark each item on the record sheet: **Got it** (right, with a reason that uses particles where it should), **Almost** (right with one hint, or no reason) or **Not yet**.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use the "if not yet" idea in that item for about a week, then ask only that item again on a new day.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then ask only that item again on a new day.
 
 ## The check
 

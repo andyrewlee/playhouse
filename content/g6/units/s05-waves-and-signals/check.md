@@ -9,7 +9,7 @@ Do the check a few days after lesson 4. It takes about 40 minutes, one-on-one, a
 - Read each item in your own voice. Let your child do any adding or multiplying on paper.
 - When they say that something "blocks" a wave, ask "Blocks it how?" once.
 - Mark each item on the record sheet: **Got it** (right, with a reason), **Almost** (right with one hint, or no reason) or **Not yet**.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use the "if not yet" idea in that item for about a week, then ask only that item again on a new day.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then ask only that item again on a new day.
 
 ## The check
 

@@ -105,7 +105,7 @@ I have thought about that night many times since. Some things can't be seen in a
 
 ### Step 5. Plan: the reading year and the log (5 min)
 
-**Do:** Your child lists the kinds to read by June: stories, plays, poems, and literary nonfiction (memoir, biography, personal essay, speech). For each, they name one title or topic. Then they log today's two texts, including the rung and one thing the text never says outright.
+**Do:** Your child lists the kinds to read in the next few months: stories, plays, poems, and literary nonfiction (memoir, biography, personal essay, speech). For each, they name one title or topic. Then they log today's two texts, including the rung and one thing the text never says outright.
 
 **Say:** "Your goal isn't only more books. It's harder books on lower rungs. Which kind will you stretch on first?"
 
