@@ -250,11 +250,11 @@ That is about 10 to 12 letter attempts. Stop while your child still wants more. 
 | Making Numbers to 10 (14 to 17) | Switch sort | Sort shape cards by color | Then sort the same cards by shape; then switch the rule every round (color, shape, number of dots) without warning (Zelazo, 2006) |
 | Addition Within 10 (17 to 21) | Memory match | 6 pairs of numeral and dot cards face down | 8 pairs, then 10, then 12; then match numeral to ten frame |
 | Subtraction Within 10 (21 to 25) | Touch the one I don't say | 3 letter cards out; touch the one you don't name | 4, then 5 cards; then mix letters and numerals; then "touch the one that does NOT start with /m/" |
-| Counting to 100 (25 to 28) | Plan, do, review | Your child draws a plan for a block tower, builds it, tells you what they did | A whole block city with 3 buildings; then a plan with numbers ("10 blocks tall"); then your child checks them build against their plan |
+| Counting to 100 (25 to 28) | Plan, do, review | Your child draws a plan for a block tower, builds it, tells you what they did | A whole block city with 3 buildings; then a plan with numbers ("10 blocks tall"); then your child checks the city against the plan |
 | Teen Numbers (28 to 31) | Picture-recipe cooking | A 3-step picture recipe (snack mix, sandwich) | 4 steps, then 5; then you say the steps once and your child remembers them without the picture |
 | Measure, Sort and Count (31 to 34) | Your child's favorite | Your child picks any game from the year | Your child makes up a new rule and teaches it to you |
 
-**Every 4 to 6 weeks**, note "not yet", "with help" or "on their own" for: plays a rule-switch game with few mistakes; follows game rules, including losing; holds a multi-step task in mind; sticks with a less-liked task for a short while; plans, does and tells what your child did; uses self-talk or a strategy when frustrated. These are observations, not tests.
+**Every 4 to 6 weeks**, note "not yet", "with help" or "on their own" for: plays a rule-switch game with few mistakes; follows game rules, including losing; holds a multi-step task in mind; sticks with a less-liked task for a short while; plans, does it and tells you how it went; uses self-talk or a strategy when frustrated. These are observations, not tests.
 
 ---
 
@@ -276,7 +276,7 @@ One day a week (Friday in the sample week) has **no new lessons**. It gives skil
 7. **EF game at its hardest level (3 minutes)** in place of a movement break.
 8. **Feelings and problem-solving (4 minutes):** routine 6.
 9. **Read-aloud (15 minutes):** the anchor book's third read; your child tells or "reads" it to you.
-10. **Your 5 minutes, after your child's gone:** mark in the [progress tracker](assessments/progress-tracker.md) which skills look secure (routine 9), and plan next week's new cards.
+10. **Your 5 minutes, once your child is off playing:** mark in the [progress tracker](assessments/progress-tracker.md) which skills look secure (routine 9), and plan next week's new cards.
 
 ---
 

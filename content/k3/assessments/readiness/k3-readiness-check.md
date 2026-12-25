@@ -31,6 +31,8 @@ Do the English days in order, so reading is fresh. The items below are in five s
 - Some items say observe (you notice something during the day) or portfolio (you score from work they made earlier in the year). You can score those after they have gone to play.
 - Score on the record sheet as you go. Then fill in the standard summary and the quick-reference checklist.
 - Each section ends with two mixed games that put skills from different strands together, such as reading a story problem and solving it. They are not counted in any standard's points. They show whether they can use their skills together, the way 1st grade will ask them to.
+- **For a child who can't sit long:** do four or five items, let them run, and come back. The 40 minutes don't have to be in one go, and any item can wait for tomorrow.
+- **For a hand that tires:** items 3.19 to 3.22 are all writing. Do one or two in a sitting and spread the rest over the other days.
 - **Stop rule:** Stop the moment they are tired, silly, upset or wiggly, even in the middle. Use the break points. A tired child shows you less than they know; finish another day.
 
 ## What the results mean
@@ -1715,6 +1717,8 @@ Add up each standard's points. Tick 'seen before' if you have also seen them do 
 
 ### Overall
 Ready for 1st grade: every domain meets its 'ready' rule. If one or two domains don't yet, they are still very likely to do well: follow the summer plan for those standards, re-check them in August, and plan the start of 1st grade with that in mind.
+
+If it's more than two, or if most of Reading Foundational Skills is still 'not yet', nothing has gone wrong. Take the subjects one at a time: go on in the ones that are ready, and in the others go back to the first unit whose check isn't secure and carry on from there, for as long as it takes. "When reading is slow to come" and "When math is slow to come", in this guide, say what to change and when to ask for help.
 
 ☐ Ready for 1st grade   ☐ Ready, with a summer plan for: ____________________________
 
