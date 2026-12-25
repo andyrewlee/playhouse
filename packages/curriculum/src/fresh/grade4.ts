@@ -15,7 +15,6 @@ import { add, cmp, commas, decimal, inWords, mul, q } from "./number"
 
 /** The denominators Grade 4 works with. */
 const PARTS = [2, 3, 4, 5, 6, 8, 10, 12]
-const M = { write: "mixed" } as const
 
 const factorsOf = (n: number): number[] =>
 	Array.from({ length: n }, (_, i) => i + 1).filter((d) => n % d === 0)
