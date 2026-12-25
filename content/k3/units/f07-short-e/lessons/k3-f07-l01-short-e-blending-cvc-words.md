@@ -135,7 +135,7 @@ Cup a hand behind your ear: that is the microphone. Your child picks a card, kee
 
 ## Check for understanding
 
-- **How:** At the end of day 2, show five new word cards in mixed order: wet, beg, pet, den, men. Your child reads each aloud. Then ask if /e/ is in the middle of sun, ten, pig.
+- **How:** At the end of day 2, write wet, beg, pet, den and men on cards and show them in mixed order. Your child reads each aloud. Then ask if /e/ is in the middle of sun, ten, pig.
 - **Look for:** Your child says /e/ (not the letter name), blends all three sounds without guessing, and hears /e/ only in ten.
 - **Mastery:** 4 of 5 words read correctly by blending, and all 3 listening items right.
 - **If not yet:** One more day of spoken "/e/ or /i/?" sorting and stretchy e words (hen, net, leg, red).

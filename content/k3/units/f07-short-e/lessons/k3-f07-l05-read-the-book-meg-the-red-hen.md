@@ -137,7 +137,7 @@ Put the five cards on five real spots in the room. Your child draws a map with a
 
 - **How:** On day 2, listen to your child read pages 3 to 6 without help. Then ask: "Where was Meg?" and "Tell me what happened in the story."
 - **Look for:** About 9 of every 10 words right; your child points under each word, fixes some of their own slips, says Meg was in the hut, and retells a beginning, middle and end.
-- **Mastery:** About 90 percent of words read correctly on the second or third read, the where question answered, and a retell with 3 events in order.
+- **Mastery:** About 9 of 10 words read correctly (no more than 4 uncorrected errors on those four pages), the where question answered, and a retell with 3 events in order.
 - **If not yet:** Reread it once a day for three more days, echo reading first if needed.
 
 ## Quick check
@@ -159,7 +159,7 @@ Two players: a hider and a seeker. Label the cups. The hider puts Meg under one 
 
 ### Puppet Retell (4 min)
 
-**You need:** the toy Meg, a cup for the tub, a small box, a toy car for the van, a hat
+**You need:** the toy Meg, a cup for the tub, a toy car for the van, a small box, a bowl for the pit, a hat
 
 Your child lines up the places on the floor and walks a toy Bud to each in the book's order, saying Bud's line: "Is Meg in the tub? Meg is not in the tub!" They end at the hat with Meg inside. Then they perform it for someone who hasn't read the book, who guesses where Meg is before the hat is lifted.
 

@@ -103,7 +103,7 @@ Warm up with three odd-one-out rounds by ear and one pass of the word slider. Pl
 
 ## If your child is ready for more
 
-- Your child reads "Ten wet men get in bed." and draws it.
+- Your child reads "Ted fed a wet hen." and writes one more sentence with two family words in it.
 - Mix in families from earlier units (-at, -ig, -op, -ug) and sort five houses.
 - Read "Ten wet men get in..." and let your child guess the next word, the way a talking computer guesses (bed). Ask, "Could another word fit? Would it make sense?"
 
