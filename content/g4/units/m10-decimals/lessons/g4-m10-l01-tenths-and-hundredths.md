@@ -38,7 +38,7 @@ About 10 minutes.
 
 ### Step 2. Build: fill the penny grid (8 min)
 
-**Do:** Put the big grid in front of your child. They lay one dime at the top of each of 3 columns, then fill every square of those 3 columns with a penny.
+**Do:** Put the big grid in front of your child. They lay one dime just above each of 3 columns, then fill every square of those 3 columns with a penny.
 
 **Say:** "The whole grid is one dollar. How many squares are in one column? So how many pennies is one dime worth?"
 
@@ -152,4 +152,4 @@ Make 12 cards: 6 tenths (1/10, 3/10, 4/10, 6/10, 8/10, 9/10) and their 6 hundred
 
 ## Connect to life
 
-When you pay at the corner store or count the tooth fairy money, ask "What fraction of a dollar is this? Say it in dimes and in pennies." When your child measures something for a craft, point out that 10 centimeters is a tenth of the meter stick and 1 centimeter is a hundredth.
+When you pay at the corner store or count the coins in a pocket, ask "What fraction of a dollar is this? Say it in dimes and in pennies." When your child measures something for a craft, point out that 10 centimeters is a tenth of the meter stick and 1 centimeter is a hundredth.
