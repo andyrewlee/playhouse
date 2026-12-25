@@ -16,8 +16,6 @@ There are three ways to protect land.
 
 Plants do all three at once, so people plant grass on dunes and trees along rivers. But they take months or years to grow. A fence works on the day you put it up, and then it can rot or get buried.
 
-It's like keeping papers on a picnic table on a windy day: move behind a wall, hold them down, or put a plate on top.
-
 **What many adults get wrong:** that the strongest wall is the best answer. On a beach, a hard wall can protect what's behind it, while waves bounce off it and dig out the sand in front. The sand that a wall traps on one side may be missing from the beach next door. So a good question isn't only "Does it work?" but "What happens over there because of it?"
 
 ## Prep
@@ -165,7 +163,7 @@ Put away the scoreboard. In problem 4, give your child time to read the table be
 ## Common mistakes and fixes
 
 - **"The sand is gone."** It has left the hill, so it seems to have vanished. Follow the trail and gather it up: "Where is it now? What's it building there?"
-- **"If some got away, the fence failed."** Children like yes or no. Measure both hills: "Which lost more? By how much?"
+- **"If some got away, the fence failed."** Measure both hills: "Which lost more? By how much?"
 - **"Plants are too soft to stop wind."** A wall looks tougher than grass. Hold a handful of grass or a thick brush in front of the fan, and feel the air behind it.
 
 ## Quick check

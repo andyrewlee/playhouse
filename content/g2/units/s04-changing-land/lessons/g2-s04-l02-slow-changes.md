@@ -121,7 +121,7 @@ If you visit Niagara Falls today, look carefully. When your great-great-grandchi
 
 **Say:** "Which changes on our list are fast? Which are slow? Is there one that's a bit of both?"
 
-**Your child:** May find Niagara hard to place. The rock falls in a moment, but the walk takes thousands of years. That's a wonderful thing to argue about.
+**Your child:** May find Niagara hard to place. The rock falls in a moment, but the walk takes thousands of years.
 
 ### Step 4. Write: fast and slow (6 min)
 
@@ -184,7 +184,7 @@ Each player stacks 20 blocks as a mountain. On your turn, choose *slow* or *fast
 
 **You need:** 6 stones from different places, paper
 
-Your child puts the stones in order, from *just broke off* to *longest journey*, and gives a reason for each. Then mix in one of your own, and ask where it goes. Look for layers, sparkles and scratches as well.
+Your child puts the stones in order, from *just broke off* to *longest journey*, and gives a reason for each. Then mix in one of your own, and ask where it goes.
 
 ## Connect to life
 

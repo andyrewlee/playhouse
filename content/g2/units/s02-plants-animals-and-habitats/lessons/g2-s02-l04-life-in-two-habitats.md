@@ -14,7 +14,7 @@ Think of kitchens. A bakery and a sushi bar are both kitchens, but you wouldn't 
 
 Scientists use the word **diversity** for how many different *kinds* of living things there are. That isn't the same as how *many* things. A lawn may have ten thousand blades of grass and only five kinds of plant. A weedy corner with a hundred plants may have twenty kinds. When you compare two places, count kinds.
 
-**What many adults get wrong:** that a desert is empty and a forest is full. Deserts have lots of life, but much of it hides from the heat by day and comes out at night. How much you find depends on when and how you look. So "I didn't see any" is different from "There aren't any". It's a good sentence to teach a young scientist.
+**What many adults get wrong:** that a desert is empty and a forest is full. Deserts have lots of life, but much of it hides from the heat by day and comes out at night. How much you find depends on when and how you look. So "I didn't see any" is different from "There aren't any".
 
 ## Prep
 
@@ -150,7 +150,7 @@ Put away the circles and the reading. In problem 4 the trick is in the word *kin
 
 ## If your child is ready for more
 
-- Visit the same two loops at a different time of day or in another season. What came, and what went? Why?
+- Visit the same two loops at a different time of day or in another season. What changed?
 - Make a third loop halfway between the two. Whose things does it have?
 - "Which habitat is better?" Ask them to answer as a worm, as a grasshopper and as themselves.
 

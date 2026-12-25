@@ -187,7 +187,7 @@ Lay out the path on a rug, and tape down anything that slides, such as the cooki
 
 ## Connect to life
 
-Somebody chose the material of everything you own. When you unload the shopping or the dishwasher, pick one thing and ask, "What's it made of? What if it were made of cloth?" The reason a cloth frying pan is silly is always a property.
+Somebody chose the material of everything you own. When you unload the shopping or the dishwasher, pick one thing and ask, "What's it made of? What if it were made of cloth?"
 
 ## Sources
 
