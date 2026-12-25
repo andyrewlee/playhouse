@@ -25,7 +25,13 @@
     "the Find My Letter page (to print)"
   ],
   "manipulatives": ["playdough-mats", "name-cards"],
-  "vocabulary": ["letter", "first", "name", "build", "find"],
+  "vocabulary": [
+    {"word": "letter", "meaning": "A mark we use to write words. Each letter has a name and a sound."},
+    {"word": "first", "meaning": "The one that comes before all the others."},
+    "name",
+    "build",
+    "find"
+  ],
   "review": ["k1-u03-l2", "k1-u01-l3"],
   "prerequisites": ["k1-u03-l2", "k1-u01-l3"],
   "checks": [

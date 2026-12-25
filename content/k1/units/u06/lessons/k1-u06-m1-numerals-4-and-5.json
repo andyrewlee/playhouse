@@ -22,7 +22,13 @@
     "the Parking Lot page (to print)"
   ],
   "manipulatives": ["numeral-cards", "dot-cards", "counters", "counting-mats"],
-  "vocabulary": ["four", "five", "number", "how many", "match"],
+  "vocabulary": [
+    "four",
+    "five",
+    {"word": "number", "meaning": "A word or a sign that tells how many, like three or 3."},
+    {"word": "how many", "meaning": "What we ask when we want a number. We count to find out."},
+    {"word": "match", "meaning": "Find two that go together."}
+  ],
   "review": ["k1-u05-m2"],
   "prerequisites": ["k1-u05-m2", "k1-u05-m1"],
   "checks": [

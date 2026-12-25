@@ -23,12 +23,12 @@
   ],
   "manipulatives": ["story-cards", "picture-cards"],
   "vocabulary": [
-    "picture / illustration",
+    {"word": "picture / illustration", "meaning": "A picture in a book. Illustration is the big word for it."},
     "words",
     "show",
     "match / go with",
     "on, under, in, next to",
-    "photo"
+    {"word": "photo", "meaning": "A picture taken with a camera."}
   ],
   "review": ["k2-u02-l04", "k2-u01-l04"],
   "checks": [

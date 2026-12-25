@@ -21,7 +21,12 @@
     "crayons"
   ],
   "manipulatives": ["rhyme-cards", "pose-cards", "feelings-faces"],
-  "vocabulary": ["rhyme", "sound the same", "garden", "listen"],
+  "vocabulary": [
+    {"word": "rhyme", "meaning": "Words that sound the same at the end, like cat and hat."},
+    {"word": "sound the same", "meaning": "End with the same sound, like bee and tree."},
+    "garden",
+    {"word": "listen", "meaning": "Use your ears, and wait to talk."}
+  ],
   "review": ["k1-u02-l1", "k1-u04-l1", "k1-u05-l1"],
   "prerequisites": ["k1-u04-l1", "k1-u05-l1"],
   "checks": [

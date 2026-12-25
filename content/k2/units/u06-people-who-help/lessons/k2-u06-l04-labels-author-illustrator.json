@@ -20,17 +20,17 @@
   ],
   "manipulatives": ["alphabet-chart", "letter-cards", "handwriting-paper"],
   "vocabulary": [
-    "author",
-    "illustrator",
-    "cover",
-    "title",
-    "label",
+    {"word": "author", "meaning": "The person who wrote the words of a book."},
+    {"word": "illustrator", "meaning": "The person who made the pictures in a book."},
+    {"word": "cover", "meaning": "The outside of a book, with its name on the front."},
+    {"word": "title", "meaning": "The name of a book."},
+    {"word": "label", "meaning": "A word that tells what something is."},
     "write",
     "draw",
-    "first sound",
-    "words by",
-    "pictures by",
-    "kid writing"
+    {"word": "first sound", "meaning": "The sound at the very start of a word. Sun starts with /s/."},
+    {"word": "words by", "meaning": "These words come before the author's name."},
+    {"word": "pictures by", "meaning": "These words come before the illustrator's name."},
+    {"word": "kid writing", "meaning": "Writing the way a child can: marks, letters or the sounds they hear."}
   ],
   "review": ["k2-u05-l04", "k2-u03-l04", "k2-u02-l04", "k2-u01-l04"],
   "checks": [

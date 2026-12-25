@@ -19,14 +19,14 @@
   ],
   "manipulatives": ["rhyme-cards", "letter-cards"],
   "vocabulary": [
-    "rhyme",
-    "rhyming words",
-    "the end of the word",
-    "the beginning",
-    "sound the same",
+    {"word": "rhyme", "meaning": "Words that sound the same at the end, like cat and hat."},
+    {"word": "rhyming words", "meaning": "Words that sound the same at the end, like cat and hat."},
+    {"word": "the end of the word", "meaning": "The last part you hear. The end of cat is -at."},
+    {"word": "the beginning", "meaning": "The first part."},
+    {"word": "sound the same", "meaning": "End with the same sound, like bee and tree."},
     "change",
-    "silly word",
-    "real word"
+    {"word": "silly word", "meaning": "A made-up word that means nothing, like zat."},
+    {"word": "real word", "meaning": "A word that means something, like hat."}
   ],
   "review": ["k2-u01-l01", "k2-u01-l02", "k2-u01-l03"],
   "checks": [

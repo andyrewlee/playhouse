@@ -22,7 +22,13 @@
     "a card with 4 faces drawn on it (happy, sad, mad, scared)"
   ],
   "manipulatives": ["name-cards"],
-  "vocabulary": ["name", "letters", "first", "find", "match"],
+  "vocabulary": [
+    "name",
+    {"word": "letters", "meaning": "The marks that make words, like the ones in your name."},
+    {"word": "first", "meaning": "The one that comes before all the others."},
+    "find",
+    {"word": "match", "meaning": "Find two that go together."}
+  ],
   "review": ["k1-u01-m1"],
   "prerequisites": ["k1-u01-l1"],
   "checks": [

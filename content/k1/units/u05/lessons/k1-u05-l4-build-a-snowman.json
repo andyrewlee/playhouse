@@ -26,7 +26,14 @@
     "a 4-face feelings card (happy, sad, mad, scared)"
   ],
   "manipulatives": ["shape-pieces", "playdough-mats"],
-  "vocabulary": ["circle", "line", "snowman", "big", "little", "draw"],
+  "vocabulary": [
+    {"word": "circle", "meaning": "A round shape with no corners."},
+    "line",
+    "snowman",
+    "big",
+    "little",
+    "draw"
+  ],
   "review": ["k1-u03-l4", "k1-u04-l4"],
   "prerequisites": ["k1-u03-l4", "k1-u02-l4", "k1-u01-l4"],
   "checks": [

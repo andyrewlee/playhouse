@@ -29,8 +29,8 @@
   ],
   "manipulatives": ["letter-cards", "picture-cards", "alphabet-chart", "handwriting-paper"],
   "vocabulary": [
-    "letter name / letter sound",
-    "uppercase (big) / lowercase (little)",
+    {"word": "letter name / letter sound", "meaning": "The name is what we call a letter. The sound is what it says in a word."},
+    {"word": "uppercase (big) / lowercase (little)", "meaning": "The two ways to write a letter, like B and b."},
     "best friends",
     "at the end",
     "quick, quiet, queen, quack"

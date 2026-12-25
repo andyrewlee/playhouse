@@ -20,15 +20,15 @@
   ],
   "manipulatives": ["picture-cards", "letter-cards"],
   "vocabulary": [
-    "first sound",
-    "beginning",
+    {"word": "first sound", "meaning": "The sound at the very start of a word. Sun starts with /s/."},
+    {"word": "beginning", "meaning": "The first part."},
     "sound catcher",
-    "stretch",
-    "bounce",
-    "starts with",
-    "same sound",
-    "letter",
-    "sound"
+    {"word": "stretch", "meaning": "Say a word slowly, so you can hear every sound."},
+    {"word": "bounce", "meaning": "Say the first sound again and again: b-b-b-ball."},
+    {"word": "starts with", "meaning": "Has that sound at the very beginning. Sun starts with /s/."},
+    {"word": "same sound", "meaning": "A sound that two words share, like the /m/ in moon and milk."},
+    {"word": "letter", "meaning": "A mark we use to write words. Each letter has a name and a sound."},
+    {"word": "sound", "meaning": "What a letter says when we read. M says /m/."}
   ],
   "review": ["k2-u02-l01", "k2-u02-l03", "k2-u01-l02"],
   "checks": [

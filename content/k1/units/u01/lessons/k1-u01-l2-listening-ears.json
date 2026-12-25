@@ -23,7 +23,14 @@
     "a card with 4 faces drawn on it (happy, sad, mad, scared)"
   ],
   "manipulatives": ["sound-cards"],
-  "vocabulary": ["listen", "same", "different", "sound", "quiet", "loud"],
+  "vocabulary": [
+    {"word": "listen", "meaning": "Use your ears, and wait to talk."},
+    {"word": "same", "meaning": "Just alike."},
+    {"word": "different", "meaning": "Not the same."},
+    {"word": "sound", "meaning": "Something you hear."},
+    {"word": "quiet", "meaning": "With only a little sound."},
+    {"word": "loud", "meaning": "With a lot of sound."}
+  ],
   "review": ["k1-u01-m1"],
   "checks": [
     {

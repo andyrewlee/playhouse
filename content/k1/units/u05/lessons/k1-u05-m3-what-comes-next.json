@@ -22,7 +22,13 @@
     "a 4-face feelings card (happy, sad, mad, scared)"
   ],
   "manipulatives": ["pattern-strips", "counters"],
-  "vocabulary": ["pattern", "next", "again", "missing", "fix"],
+  "vocabulary": [
+    {"word": "pattern", "meaning": "Something that repeats in the same way, like red, blue, red, blue."},
+    {"word": "next", "meaning": "The one that comes right after."},
+    "again",
+    {"word": "missing", "meaning": "Not there, when it should be."},
+    {"word": "fix", "meaning": "Make it right."}
+  ],
   "review": ["k1-u04-m3"],
   "prerequisites": ["k1-u04-m3"],
   "checks": [

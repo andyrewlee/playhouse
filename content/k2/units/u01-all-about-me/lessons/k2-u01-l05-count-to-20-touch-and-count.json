@@ -24,7 +24,13 @@
     "counters or coins for Day 2"
   ],
   "manipulatives": ["number-path", "counters"],
-  "vocabulary": ["count", "one number for each", "touch, move", "number path", "teen numbers"],
+  "vocabulary": [
+    {"word": "count", "meaning": "Say one number for each thing."},
+    {"word": "one number for each", "meaning": "Say just one number for each thing you touch."},
+    "touch, move",
+    {"word": "number path", "meaning": "Numbers in order in a row of boxes, like stepping stones."},
+    {"word": "teen numbers", "meaning": "The numbers after twelve, from thirteen to nineteen."}
+  ],
   "checks": [
     {
       "id": "k2-u01-l05-check",

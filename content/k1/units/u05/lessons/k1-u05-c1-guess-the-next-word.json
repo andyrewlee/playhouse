@@ -21,7 +21,14 @@
     "crayons"
   ],
   "manipulatives": ["rhyme-cards"],
-  "vocabulary": ["next", "guess", "word", "rhyme", "robot", "check"],
+  "vocabulary": [
+    {"word": "next", "meaning": "The one that comes right after."},
+    {"word": "guess", "meaning": "What you say when you think you know but aren't sure."},
+    {"word": "word", "meaning": "Something we say or read that means something, like dog or run."},
+    {"word": "rhyme", "meaning": "Words that sound the same at the end, like cat and hat."},
+    {"word": "robot", "meaning": "A machine that does what it is told, one step at a time."},
+    {"word": "check", "meaning": "Look again to see if it is right."}
+  ],
   "review": ["k1-u02-l1", "k1-u05-l1"],
   "prerequisites": ["k1-u05-l1"],
   "checks": [

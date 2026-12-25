@@ -20,7 +20,14 @@
     "a marker"
   ],
   "manipulatives": ["graph-mat", "counters", "sort-mats"],
-  "vocabulary": ["sort", "graph", "column", "most / fewest / same", "vote", "tallest / shortest"],
+  "vocabulary": [
+    {"word": "sort", "meaning": "Put things that are alike together."},
+    {"word": "graph", "meaning": "A picture that shows how many are in each group."},
+    {"word": "column", "meaning": "A line of boxes that goes up and down."},
+    {"word": "most / fewest / same", "meaning": "Most is the biggest number, fewest is the smallest, and same means just as many."},
+    {"word": "vote", "meaning": "Each person picks one, and we count what everyone picked."},
+    {"word": "tallest / shortest", "meaning": "Tallest is the highest of all. Shortest is the lowest of all."}
+  ],
   "review": ["k2-u01-l08", "k2-u03-l07", "k2-u07-l06", "k2-u06-l05"],
   "checks": [
     {

@@ -25,15 +25,15 @@
   ],
   "manipulatives": ["ten-frame", "five-frame", "numeral-cards", "counters", "number-path"],
   "vocabulary": [
-    "zero",
-    "none",
+    {"word": "zero", "meaning": "The number that means none at all."},
+    {"word": "none", "meaning": "Not even one."},
     "not any",
-    "empty",
-    "one more",
+    {"word": "empty", "meaning": "With nothing inside."},
+    {"word": "one more", "meaning": "One added on. It makes the next number."},
     "next",
     "how many now",
     "the next number",
-    "add"
+    {"word": "add", "meaning": "Put more with what you have."}
   ],
   "review": ["k2-u04-l07", "k2-u02-l06", "k2-u01-l07"],
   "checks": [

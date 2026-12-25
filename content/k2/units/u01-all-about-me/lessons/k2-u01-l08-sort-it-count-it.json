@@ -21,10 +21,10 @@
   ],
   "manipulatives": ["sort-mats", "counters", "dot-cards"],
   "vocabulary": [
-    "sort, group",
-    "the same, alike, different",
-    "rule",
-    "more, fewer, most",
+    {"word": "sort, group", "meaning": "To sort is to put things that are alike together. Each set you make is a group."},
+    {"word": "the same, alike, different", "meaning": "Same and alike mean that things match. Different means they don't."},
+    {"word": "rule", "meaning": "Words that tell what to do, or which things go together."},
+    {"word": "more, fewer, most", "meaning": "More is a bigger number. Fewer is a smaller number. Most is the biggest number of all."},
     "how many in each group"
   ],
   "review": ["k2-u01-l05", "k2-u01-l06", "k2-u01-l07"],

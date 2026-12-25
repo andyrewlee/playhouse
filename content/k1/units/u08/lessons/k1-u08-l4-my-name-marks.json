@@ -22,7 +22,12 @@
     "4 feelings faces (to print)"
   ],
   "manipulatives": ["name-cards", "letter-tiles", "feelings-faces"],
-  "vocabulary": ["name", "marks", "letter", "my"],
+  "vocabulary": [
+    "name",
+    {"word": "marks", "meaning": "Lines and dots you make with a crayon to stand for something."},
+    {"word": "letter", "meaning": "A mark we use to write words. Each letter has a name and a sound."},
+    "my"
+  ],
   "review": [
     "k1-u01-l3",
     "k1-u01-l4",

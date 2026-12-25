@@ -34,10 +34,10 @@
   ],
   "manipulatives": ["letter-cards", "picture-cards", "alphabet-chart"],
   "vocabulary": [
-    "name and sound",
-    "vowel",
-    "uppercase and lowercase",
-    "starts with",
+    {"word": "name and sound", "meaning": "The name is what we call a letter. The sound is what it says in a word."},
+    {"word": "vowel", "meaning": "One of the letters a, e, i, o and u. Almost every word has one."},
+    {"word": "uppercase and lowercase", "meaning": "The two ways to write a letter, like B and b."},
+    {"word": "starts with", "meaning": "Has that sound at the very beginning. Sun starts with /s/."},
     "tap, puff, open wide"
   ],
   "review": ["k2-u01-l01", "k2-u01-l02"],

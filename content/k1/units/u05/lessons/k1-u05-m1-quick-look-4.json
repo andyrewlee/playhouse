@@ -22,7 +22,12 @@
     "a 4-face feelings card (happy, sad, mad, scared)"
   ],
   "manipulatives": ["dot-cards"],
-  "vocabulary": ["quick look", "how many", "four", "snowball"],
+  "vocabulary": [
+    {"word": "quick look", "meaning": "Seeing how many there are right away, without counting."},
+    {"word": "how many", "meaning": "What we ask when we want a number. We count to find out."},
+    "four",
+    "snowball"
+  ],
   "review": ["k1-u03-m3", "k1-u01-m3"],
   "prerequisites": ["k1-u03-m3"],
   "checks": [

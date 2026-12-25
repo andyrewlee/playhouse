@@ -25,7 +25,14 @@
     "crayons"
   ],
   "manipulatives": ["more-fewer-cards", "counters"],
-  "vocabulary": ["more", "fewer", "same", "match", "partner", "extra"],
+  "vocabulary": [
+    {"word": "more", "meaning": "A bigger number of things."},
+    {"word": "fewer", "meaning": "Not as many things."},
+    {"word": "same", "meaning": "Just alike."},
+    {"word": "match", "meaning": "Find two that go together."},
+    {"word": "partner", "meaning": "The one that goes with another when you match them up."},
+    {"word": "extra", "meaning": "Left with no partner after you match them up."}
+  ],
   "review": ["k1-u03-m2", "k1-u03-m3", "k1-u02-m4"],
   "prerequisites": ["k1-u02-m4", "k1-u03-m3"],
   "checks": [

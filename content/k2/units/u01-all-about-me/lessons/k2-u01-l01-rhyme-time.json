@@ -19,7 +19,12 @@
     "the \"This Is Me\" poem in the unit guide"
   ],
   "manipulatives": ["rhyme-cards", "picture-cards"],
-  "vocabulary": ["rhyme", "the end of the word", "same / different", "listen"],
+  "vocabulary": [
+    {"word": "rhyme", "meaning": "Words that sound the same at the end, like cat and hat."},
+    {"word": "the end of the word", "meaning": "The last part you hear. The end of cat is -at."},
+    {"word": "same / different", "meaning": "Same means just alike. Different means not alike."},
+    {"word": "listen", "meaning": "Use your ears, and wait to talk."}
+  ],
   "checks": [
     {
       "id": "k2-u01-l01-check",

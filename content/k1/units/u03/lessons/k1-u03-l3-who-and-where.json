@@ -21,7 +21,13 @@
     "big red and green cards",
     "4 feelings faces"
   ],
-  "vocabulary": ["who", "where", "pond", "log", "nest"],
+  "vocabulary": [
+    "who",
+    "where",
+    {"word": "pond", "meaning": "A small lake, where frogs and ducks live."},
+    {"word": "log", "meaning": "A big piece of a tree lying on the ground."},
+    {"word": "nest", "meaning": "The home a bird makes for its eggs."}
+  ],
   "review": ["k1-u01-l1", "k1-u02-m3"],
   "prerequisites": ["k1-u01-l1", "k1-u02-l2"],
   "checks": [

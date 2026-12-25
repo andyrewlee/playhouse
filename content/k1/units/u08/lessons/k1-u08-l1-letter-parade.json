@@ -22,7 +22,12 @@
     "crayons"
   ],
   "manipulatives": ["letter-cards", "name-cards", "letter-tiles", "feelings-faces"],
-  "vocabulary": ["letter", "parade", "leader", "mixed up"],
+  "vocabulary": [
+    {"word": "letter", "meaning": "A mark we use to write words. Each letter has a name and a sound."},
+    {"word": "parade", "meaning": "Many people walking along together with music and costumes."},
+    {"word": "leader", "meaning": "The one who goes first and shows the others what to do."},
+    {"word": "mixed up", "meaning": "Not in the right order."}
+  ],
   "review": ["k1-u01-l3", "k1-u03-l2", "k1-u04-l2", "k1-u05-l2", "k1-u06-l2", "k1-u07-l2"],
   "prerequisites": ["k1-u03-l2", "k1-u06-l2"],
   "checks": [

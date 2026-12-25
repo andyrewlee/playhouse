@@ -18,7 +18,14 @@
     "the jar with the tight lid from the last lesson (warm-up)", "a sand timer or kitchen timer (optional)"
   ],
   "manipulatives": ["picture-cards", "story-cards"],
-  "vocabulary": ["turn", "listen", "wait", "talking stick", "conversation", "interrupt"],
+  "vocabulary": [
+    "turn",
+    {"word": "listen", "meaning": "Use your ears, and wait to talk."},
+    "wait",
+    {"word": "talking stick", "meaning": "A stick you hold when it is your turn to talk."},
+    {"word": "conversation", "meaning": "Talking and listening with someone, taking turns."},
+    {"word": "interrupt", "meaning": "Start to talk before someone else is done."}
+  ],
   "review": ["k2-u06-l09", "k2-u05-l09", "k2-u04-l04"],
   "checks": [
     {

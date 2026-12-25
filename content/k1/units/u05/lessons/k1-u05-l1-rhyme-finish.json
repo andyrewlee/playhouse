@@ -20,7 +20,12 @@
     "a 4-face feelings card (happy, sad, mad, scared)"
   ],
   "manipulatives": ["rhyme-cards"],
-  "vocabulary": ["rhyme", "finish", "rain", "weather"],
+  "vocabulary": [
+    {"word": "rhyme", "meaning": "Words that sound the same at the end, like cat and hat."},
+    "finish",
+    "rain",
+    {"word": "weather", "meaning": "What it is like outside: sunny, rainy, windy or snowy."}
+  ],
   "review": ["k1-u02-l1", "k1-u04-l1"],
   "prerequisites": ["k1-u02-l1", "k1-u04-l1"],
   "checks": [

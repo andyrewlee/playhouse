@@ -22,7 +22,15 @@
     "a card with 4 faces drawn on it (happy, sad, mad, scared)"
   ],
   "manipulatives": ["counting-mats", "counters"],
-  "vocabulary": ["count", "one", "two", "three", "four", "five", "touch"],
+  "vocabulary": [
+    {"word": "count", "meaning": "Say one number for each thing."},
+    "one",
+    "two",
+    "three",
+    "four",
+    "five",
+    "touch"
+  ],
   "review": ["k1-u01-m3"],
   "prerequisites": ["k1-u01-m3"],
   "checks": [

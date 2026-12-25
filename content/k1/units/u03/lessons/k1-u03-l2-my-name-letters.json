@@ -23,7 +23,12 @@
     "4 feelings faces"
   ],
   "manipulatives": ["name-cards", "letter-tiles", "letter-cards"],
-  "vocabulary": ["letter", "first", "name", "match"],
+  "vocabulary": [
+    {"word": "letter", "meaning": "A mark we use to write words. Each letter has a name and a sound."},
+    {"word": "first", "meaning": "The one that comes before all the others."},
+    "name",
+    {"word": "match", "meaning": "Find two that go together."}
+  ],
   "review": ["k1-u01-l3"],
   "prerequisites": ["k1-u01-l3"],
   "checks": [

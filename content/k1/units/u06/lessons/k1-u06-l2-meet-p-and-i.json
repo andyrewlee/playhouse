@@ -22,7 +22,14 @@
     "the Letter Road page (to print)"
   ],
   "manipulatives": ["letter-cards"],
-  "vocabulary": ["letter", "P", "I", "pig", "itch", "park"],
+  "vocabulary": [
+    {"word": "letter", "meaning": "A mark we use to write words. Each letter has a name and a sound."},
+    "P",
+    "I",
+    "pig",
+    {"word": "itch", "meaning": "A feeling on your skin that makes you want to scratch."},
+    "park"
+  ],
   "review": ["k1-u04-l2", "k1-u05-l2"],
   "prerequisites": ["k1-u04-l2", "k1-u05-l2"],
   "checks": [

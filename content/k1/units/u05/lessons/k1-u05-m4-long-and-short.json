@@ -24,7 +24,14 @@
     "a 4-face feelings card (happy, sad, mad, scared)"
   ],
   "manipulatives": ["long-short-strips"],
-  "vocabulary": ["long", "longer", "short", "shorter", "line up", "start line"],
+  "vocabulary": [
+    {"word": "long", "meaning": "Far from one end to the other."},
+    {"word": "longer", "meaning": "Goes farther from end to end."},
+    {"word": "short", "meaning": "Not far from one end to the other."},
+    {"word": "shorter", "meaning": "Doesn't go as far from end to end."},
+    {"word": "line up", "meaning": "Put the ends even with each other, so you can compare fairly."},
+    {"word": "start line", "meaning": "The line where both things begin, so you can compare fairly."}
+  ],
   "review": ["k1-u03-m2"],
   "prerequisites": ["k1-u03-m2"],
   "checks": [

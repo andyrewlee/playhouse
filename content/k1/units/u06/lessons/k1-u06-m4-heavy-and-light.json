@@ -22,7 +22,12 @@
     "the Heavy or Light page (to print)"
   ],
   "manipulatives": ["heavy-light-cards"],
-  "vocabulary": ["heavy", "light", "heavier", "lighter"],
+  "vocabulary": [
+    {"word": "heavy", "meaning": "Hard to lift."},
+    {"word": "light", "meaning": "Easy to lift."},
+    {"word": "heavier", "meaning": "Harder to lift. It pulls down more."},
+    {"word": "lighter", "meaning": "Easier to lift. It pulls down less."}
+  ],
   "review": ["k1-u03-m2", "k1-u05-m4"],
   "prerequisites": ["k1-u03-m2", "k1-u05-m4"],
   "checks": [

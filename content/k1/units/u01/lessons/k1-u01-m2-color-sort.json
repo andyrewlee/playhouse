@@ -23,7 +23,14 @@
     "a card with 4 faces drawn on it (happy, sad, mad, scared)"
   ],
   "manipulatives": ["color-sort-mats", "counters"],
-  "vocabulary": ["sort", "group", "color", "red", "yellow", "belongs"],
+  "vocabulary": [
+    {"word": "sort", "meaning": "Put things that are alike together."},
+    {"word": "group", "meaning": "Things that are together because they are alike."},
+    "color",
+    "red",
+    "yellow",
+    {"word": "belongs", "meaning": "Goes with the others, because it is like them."}
+  ],
   "review": ["k1-u01-m1"],
   "prerequisites": ["k1-u01-m1"],
   "checks": [

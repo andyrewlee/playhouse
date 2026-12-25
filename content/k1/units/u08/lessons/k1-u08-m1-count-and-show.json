@@ -21,7 +21,12 @@
     "4 feelings faces (to print)"
   ],
   "manipulatives": ["counters", "counting-mats", "numeral-cards", "dot-cards", "feelings-faces"],
-  "vocabulary": ["how many", "give me", "count", "number"],
+  "vocabulary": [
+    {"word": "how many", "meaning": "What we ask when we want a number. We count to find out."},
+    "give me",
+    {"word": "count", "meaning": "Say one number for each thing."},
+    {"word": "number", "meaning": "A word or a sign that tells how many, like three or 3."}
+  ],
   "review": [
     "k1-u02-m4",
     "k1-u03-m3",

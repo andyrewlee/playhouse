@@ -21,7 +21,11 @@
     "crayons",
     "a 4-face feelings card (happy, sad, mad, scared)"
   ],
-  "vocabulary": ["tracks", "crunch", "slide"],
+  "vocabulary": [
+    {"word": "tracks", "meaning": "Marks that feet leave in snow, sand or mud."},
+    {"word": "crunch", "meaning": "The sound of a boot on snow or teeth on a cracker."},
+    "slide"
+  ],
   "review": ["k1-u03-l3", "k1-u04-l3"],
   "prerequisites": ["k1-u03-l3"],
   "checks": [

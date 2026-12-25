@@ -23,7 +23,13 @@
     "crayons"
   ],
   "manipulatives": ["position-cards", "pose-cards", "feelings-faces"],
-  "vocabulary": ["next to", "behind", "in front of", "where", "beside"],
+  "vocabulary": [
+    {"word": "next to", "meaning": "Right beside something."},
+    {"word": "behind", "meaning": "At the back of something, where it may be hidden."},
+    {"word": "in front of", "meaning": "On the side you can see, closer to you."},
+    "where",
+    {"word": "beside", "meaning": "Right at the side of something."}
+  ],
   "review": ["k1-u02-m3", "k1-u03-m5"],
   "prerequisites": ["k1-u02-m3"],
   "checks": [

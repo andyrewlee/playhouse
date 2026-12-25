@@ -22,7 +22,13 @@
     "crayons"
   ],
   "manipulatives": ["counting-mats", "counters", "pose-cards", "feelings-faces"],
-  "vocabulary": ["count", "touch", "how many", "ten", "row"],
+  "vocabulary": [
+    {"word": "count", "meaning": "Say one number for each thing."},
+    "touch",
+    {"word": "how many", "meaning": "What we ask when we want a number. We count to find out."},
+    {"word": "ten", "meaning": "The number of fingers on both your hands."},
+    {"word": "row", "meaning": "Things side by side in a line."}
+  ],
   "review": ["k1-u03-m4", "k1-u02-m4", "k1-u06-m2"],
   "prerequisites": ["k1-u01-m4", "k1-u03-m4", "k1-u06-m2"],
   "checks": [

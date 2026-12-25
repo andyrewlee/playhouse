@@ -18,7 +18,12 @@
     "one sticky note with an arrow drawn on it"
   ],
   "manipulatives": ["pattern-tiles", "counters", "numeral-cards"],
-  "vocabulary": ["repeat", "loop", "times", "pattern"],
+  "vocabulary": [
+    {"word": "repeat", "meaning": "Do the same thing again."},
+    {"word": "loop", "meaning": "Steps that you do again and again."},
+    {"word": "times", "meaning": "How many times you do it. Clap 3 times means clap, clap, clap."},
+    {"word": "pattern", "meaning": "Something that repeats in the same way, like red, blue, red, blue."}
+  ],
   "review": ["k2-u09-l01", "k2-u08-l08", "k2-u02-l08"],
   "checks": [
     {

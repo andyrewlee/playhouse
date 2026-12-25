@@ -20,7 +20,12 @@
     "a stuffed animal to be Teddy"
   ],
   "manipulatives": ["sort-mats", "picture-cards", "counters"],
-  "vocabulary": ["if", "then", "rule", "sort"],
+  "vocabulary": [
+    {"word": "if", "meaning": "A word that starts a rule: if it rains, we take an umbrella."},
+    "then",
+    {"word": "rule", "meaning": "Words that tell what to do, or which things go together."},
+    {"word": "sort", "meaning": "Put things that are alike together."}
+  ],
   "review": ["k2-u09-l04", "k2-u05-l09", "k2-u01-l08"],
   "checks": [
     {

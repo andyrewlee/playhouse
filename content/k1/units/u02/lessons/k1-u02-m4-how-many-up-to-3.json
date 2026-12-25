@@ -22,7 +22,14 @@
     "3 small toys"
   ],
   "manipulatives": ["counters", "counting-mats"],
-  "vocabulary": ["how many", "count", "one", "two", "three", "none"],
+  "vocabulary": [
+    {"word": "how many", "meaning": "What we ask when we want a number. We count to find out."},
+    {"word": "count", "meaning": "Say one number for each thing."},
+    "one",
+    "two",
+    "three",
+    {"word": "none", "meaning": "Not even one."}
+  ],
   "review": ["k1-u01-m3", "k1-u01-m4"],
   "prerequisites": ["k1-u01-m3", "k1-u01-m4"],
   "checks": [

@@ -20,7 +20,14 @@
     "music and pose cards (to print)"
   ],
   "manipulatives": ["counters", "pose-cards", "feelings-faces"],
-  "vocabulary": ["share", "fair", "same", "one for you", "none", "all gone"],
+  "vocabulary": [
+    {"word": "share", "meaning": "Give some to each person."},
+    {"word": "fair", "meaning": "Everyone gets the same number."},
+    {"word": "same", "meaning": "Just alike."},
+    "one for you",
+    {"word": "none", "meaning": "Not even one."},
+    {"word": "all gone", "meaning": "There are none left."}
+  ],
   "review": ["k1-u02-m4", "k1-u06-m3", "k1-u06-m5"],
   "prerequisites": ["k1-u02-m4", "k1-u06-m3", "k1-u06-m5"],
   "checks": [

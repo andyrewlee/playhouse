@@ -31,10 +31,10 @@
   "vocabulary": [
     "name, letter",
     "first letter",
-    "front cover, title, author",
+    {"word": "front cover, title, author", "meaning": "The front cover is the outside of the book. The title is its name. The author wrote it."},
     "top, left, this way",
-    "word",
-    "excited"
+    {"word": "word", "meaning": "Something we say or read that means something, like dog or run."},
+    {"word": "excited", "meaning": "So happy about something that it is hard to wait."}
   ],
   "review": ["k2-u01-l02", "k2-u01-l03"],
   "checks": [

@@ -20,7 +20,13 @@
     "4 sticky notes and a marker"
   ],
   "manipulatives": ["letter-tiles", "sound-boxes", "letter-cards"],
-  "vocabulary": ["build", "tile", "sound / letter", "touch and read", "word"],
+  "vocabulary": [
+    "build",
+    {"word": "tile", "meaning": "A small card or square with one letter on it."},
+    {"word": "sound / letter", "meaning": "A sound is what you hear. A letter is what you see and write."},
+    "touch and read",
+    {"word": "word", "meaning": "Something we say or read that means something, like dog or run."}
+  ],
   "review": ["k2-u08-l01", "k2-u01-l02", "k2-u01-l03", "k2-u07-l01"],
   "checks": [
     {

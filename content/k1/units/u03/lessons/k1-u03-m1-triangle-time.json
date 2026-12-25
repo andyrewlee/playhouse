@@ -21,7 +21,13 @@
     "4 feelings faces"
   ],
   "manipulatives": ["shape-cards"],
-  "vocabulary": ["triangle", "corner", "side", "point", "closed"],
+  "vocabulary": [
+    {"word": "triangle", "meaning": "A shape with 3 straight sides and 3 corners."},
+    {"word": "corner", "meaning": "The point where two sides of a shape meet."},
+    {"word": "side", "meaning": "A straight line on the edge of a shape."},
+    {"word": "point", "meaning": "The sharp end where two sides meet."},
+    {"word": "closed", "meaning": "With no gaps. The line meets itself all the way around."}
+  ],
   "review": ["k1-u02-m1", "k1-u02-m2"],
   "prerequisites": ["k1-u02-m1", "k1-u02-m2"],
   "checks": [

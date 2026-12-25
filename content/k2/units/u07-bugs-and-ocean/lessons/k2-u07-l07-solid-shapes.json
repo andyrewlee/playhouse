@@ -29,7 +29,12 @@
     "paint or a stamp pad or a crayon for Day 2"
   ],
   "manipulatives": ["solid-shape-nets", "shape-cards", "sort-mats"],
-  "vocabulary": ["flat / solid", "face", "corner, point, curvy side", "roll, stack, slide"],
+  "vocabulary": [
+    {"word": "flat / solid", "meaning": "You can draw a flat shape on paper. You can hold a solid one in your hand."},
+    {"word": "face", "meaning": "A flat side of a solid shape."},
+    "corner, point, curvy side",
+    {"word": "roll, stack, slide", "meaning": "What solid shapes can do: a ball rolls, and blocks stack and slide."}
+  ],
   "review": ["k2-u07-l06", "k2-u05-l07", "k2-u02-l07", "k2-u03-l08"],
   "checks": [
     {

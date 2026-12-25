@@ -33,7 +33,14 @@
     "counters",
     "feelings-faces"
   ],
-  "vocabulary": ["more", "fewer", "bigger", "longer", "heavier", "compare"],
+  "vocabulary": [
+    {"word": "more", "meaning": "A bigger number of things."},
+    {"word": "fewer", "meaning": "Not as many things."},
+    {"word": "bigger", "meaning": "Takes up more room."},
+    {"word": "longer", "meaning": "Goes farther from end to end."},
+    {"word": "heavier", "meaning": "Harder to lift. It pulls down more."},
+    {"word": "compare", "meaning": "Look at two things to see how they are the same and how they are different."}
+  ],
   "review": ["k1-u03-m2", "k1-u04-m2", "k1-u05-m4", "k1-u06-m3", "k1-u06-m4", "k1-u07-m3"],
   "prerequisites": ["k1-u04-m2", "k1-u06-m4"],
   "checks": [

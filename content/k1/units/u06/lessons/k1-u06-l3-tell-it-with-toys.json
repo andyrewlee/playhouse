@@ -22,7 +22,12 @@
     "the Bridge Story page (to print)"
   ],
   "manipulatives": ["story-props"],
-  "vocabulary": ["bridge", "troll", "goat", "trip-trap"],
+  "vocabulary": [
+    {"word": "bridge", "meaning": "A road that goes over water."},
+    {"word": "troll", "meaning": "A grumpy make-believe creature in old stories."},
+    "goat",
+    "trip-trap"
+  ],
   "review": ["k1-u04-l3"],
   "prerequisites": ["k1-u03-l3", "k1-u04-l3"],
   "checks": [

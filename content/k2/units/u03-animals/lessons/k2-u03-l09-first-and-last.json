@@ -19,7 +19,14 @@
     "a few counters or blocks"
   ],
   "manipulatives": ["position-cards", "counters", "story-cards"],
-  "vocabulary": ["first", "last", "next", "line", "front / end", "in front of / behind"],
+  "vocabulary": [
+    {"word": "first", "meaning": "The one at the front of the line, or what happens before the rest."},
+    {"word": "last", "meaning": "The one at the end, with nothing after it."},
+    "next",
+    "line",
+    {"word": "front / end", "meaning": "The front is where a line starts. The end is where it stops."},
+    {"word": "in front of / behind", "meaning": "In front of means before it. Behind means after it."}
+  ],
   "review": ["k2-u03-l08", "k2-u03-l07", "k2-u01-l07"],
   "checks": [
     {

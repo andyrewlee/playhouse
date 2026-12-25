@@ -24,7 +24,14 @@
     "scissors (for the grown-up)"
   ],
   "manipulatives": ["counters", "counting-mats", "pose-cards", "feelings-faces"],
-  "vocabulary": ["sort", "group", "same", "count", "how many", "more"],
+  "vocabulary": [
+    {"word": "sort", "meaning": "Put things that are alike together."},
+    {"word": "group", "meaning": "Things that are together because they are alike."},
+    {"word": "same", "meaning": "Just alike."},
+    {"word": "count", "meaning": "Say one number for each thing."},
+    {"word": "how many", "meaning": "What we ask when we want a number. We count to find out."},
+    {"word": "more", "meaning": "A bigger number of things."}
+  ],
   "review": ["k1-u01-m2", "k1-u04-m2", "k1-u06-m3"],
   "prerequisites": ["k1-u01-m2", "k1-u04-m2", "k1-u03-m4", "k1-u06-m3"],
   "checks": [

@@ -18,7 +18,13 @@
     "a cup and 4 dried beans or buttons for Day 2"
   ],
   "manipulatives": ["dot-cards", "counters"],
-  "vocabulary": ["quick look", "how many", "I see 2 and 2", "pattern", "the same number"],
+  "vocabulary": [
+    {"word": "quick look", "meaning": "Seeing how many there are right away, without counting."},
+    {"word": "how many", "meaning": "What we ask when we want a number. We count to find out."},
+    "I see 2 and 2",
+    {"word": "pattern", "meaning": "Something that repeats in the same way, like red, blue, red, blue."},
+    {"word": "the same number", "meaning": "Just as many in one group as in the other."}
+  ],
   "review": ["k2-u01-l05"],
   "checks": [
     {

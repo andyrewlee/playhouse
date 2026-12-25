@@ -20,7 +20,14 @@
     "music for freeze dance",
     "a card with 4 faces drawn on it (happy, sad, mad, scared)"
   ],
-  "vocabulary": ["book", "cover", "front", "page", "turn", "upside down"],
+  "vocabulary": [
+    "book",
+    {"word": "cover", "meaning": "The outside of a book, with its name on the front."},
+    {"word": "front", "meaning": "The side of the book we open first, with its name on it."},
+    {"word": "page", "meaning": "What we turn in a book. It has words or pictures on it."},
+    "turn",
+    "upside down"
+  ],
   "checks": [
     {
       "id": "k1-u01-l1-check",

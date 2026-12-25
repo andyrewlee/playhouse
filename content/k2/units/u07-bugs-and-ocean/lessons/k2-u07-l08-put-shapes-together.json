@@ -25,7 +25,7 @@
   "vocabulary": [
     "put together, make, build",
     "side, corner, full side touching",
-    "turn, flip, slide",
+    {"word": "turn, flip, slide", "meaning": "Three ways to move a shape so that it fits."},
     "fits, fill"
   ],
   "review": ["k2-u07-l07", "k2-u05-l08", "k2-u05-l06", "k2-u02-l07"],

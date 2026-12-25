@@ -20,10 +20,10 @@
   ],
   "manipulatives": ["handwriting-paper", "story-cards"],
   "vocabulary": [
-    "remember / think back",
-    "question / answer",
-    "report / reporter",
-    "weather words",
+    {"word": "remember / think back", "meaning": "Bring something that already happened back into your mind."},
+    {"word": "question / answer", "meaning": "A question asks something. An answer tells it."},
+    {"word": "report / reporter", "meaning": "To report is to tell people what you found out. A reporter is a person who does it."},
+    {"word": "weather words", "meaning": "Words for what it is like outside, such as sunny, windy and cold."},
     "first, then, last"
   ],
   "review": ["k2-u05-l04", "k2-u04-l04", "k2-u03-l04"],

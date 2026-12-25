@@ -21,13 +21,13 @@
   "manipulatives": ["handwriting-paper", "story-cards"],
   "vocabulary": [
     "add / add more",
-    "detail",
-    "question",
+    {"word": "detail", "meaning": "A small part that tells or shows more."},
+    {"word": "question", "meaning": "What you ask when you want to find out."},
     "tell me more",
-    "act it out",
-    "rhyme",
+    {"word": "act it out", "meaning": "Show what happens with your body or with toys."},
+    {"word": "rhyme", "meaning": "Words that sound the same at the end, like cat and hat."},
     "better",
-    "author / illustrator"
+    {"word": "author / illustrator", "meaning": "The author wrote the words. The illustrator made the pictures."}
   ],
   "review": ["k2-u08-l04", "k2-u04-l09", "k2-u06-l04"],
   "checks": [

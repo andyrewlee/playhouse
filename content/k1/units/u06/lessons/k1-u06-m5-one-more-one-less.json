@@ -18,7 +18,13 @@
     "the One More, One Less page (to print)"
   ],
   "manipulatives": ["counters"],
-  "vocabulary": ["one more", "one less", "more", "fewer", "all gone"],
+  "vocabulary": [
+    {"word": "one more", "meaning": "One added on. It makes the next number."},
+    {"word": "one less", "meaning": "One taken away. It makes the number just before."},
+    {"word": "more", "meaning": "A bigger number of things."},
+    {"word": "fewer", "meaning": "Not as many things."},
+    {"word": "all gone", "meaning": "There are none left."}
+  ],
   "review": ["k1-u02-m4", "k1-u03-m3"],
   "prerequisites": ["k1-u02-m4", "k1-u03-m3", "k1-u04-m2"],
   "checks": [

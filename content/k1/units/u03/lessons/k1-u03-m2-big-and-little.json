@@ -21,7 +21,12 @@
     "4 feelings faces"
   ],
   "manipulatives": ["big-little-cards"],
-  "vocabulary": ["big", "little", "bigger", "littler"],
+  "vocabulary": [
+    "big",
+    "little",
+    {"word": "bigger", "meaning": "Takes up more room."},
+    {"word": "littler", "meaning": "Takes up less room."}
+  ],
   "review": ["k1-u01-m2"],
   "prerequisites": ["k1-u01-m1"],
   "checks": [

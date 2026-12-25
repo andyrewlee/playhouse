@@ -20,7 +20,14 @@
     "4 feelings faces"
   ],
   "manipulatives": ["position-cards"],
-  "vocabulary": ["on top", "next to", "under", "tower", "piece", "puzzle"],
+  "vocabulary": [
+    "on top",
+    {"word": "next to", "meaning": "Right beside something."},
+    {"word": "under", "meaning": "Lower than something, with that thing on top."},
+    "tower",
+    {"word": "piece", "meaning": "One part of a puzzle."},
+    "puzzle"
+  ],
   "review": ["k1-u02-m3", "k1-u03-m1"],
   "prerequisites": ["k1-u02-m3"],
   "checks": [

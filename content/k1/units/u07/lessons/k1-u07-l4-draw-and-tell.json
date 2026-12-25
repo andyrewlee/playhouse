@@ -23,7 +23,14 @@
     "music and pose cards (to print)"
   ],
   "manipulatives": ["pose-cards", "feelings-faces"],
-  "vocabulary": ["draw", "tell", "words", "write", "picture", "grow"],
+  "vocabulary": [
+    "draw",
+    "tell",
+    {"word": "words", "meaning": "What we say out loud, and what the marks on a page say."},
+    "write",
+    "picture",
+    "grow"
+  ],
   "review": ["k1-u05-l4", "k1-u02-l2"],
   "prerequisites": ["k1-u05-l4", "k1-u03-l4"],
   "checks": [

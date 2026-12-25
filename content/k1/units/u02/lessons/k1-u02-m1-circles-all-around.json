@@ -23,7 +23,11 @@
     "a small basket"
   ],
   "manipulatives": ["shape-cards"],
-  "vocabulary": ["circle", "round", "shape"],
+  "vocabulary": [
+    {"word": "circle", "meaning": "A round shape with no corners."},
+    {"word": "round", "meaning": "Curved all the way around, like a ball or a plate."},
+    {"word": "shape", "meaning": "What something looks like around its edge, such as a circle or a square."}
+  ],
   "review": ["k1-u01-m1", "k1-u01-m2"],
   "prerequisites": ["k1-u01-m1"],
   "checks": [

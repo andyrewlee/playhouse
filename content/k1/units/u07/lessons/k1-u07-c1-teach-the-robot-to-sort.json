@@ -23,7 +23,14 @@
     "music and pose cards (to print)"
   ],
   "manipulatives": ["counters", "pose-cards"],
-  "vocabulary": ["sort", "group", "rule", "example", "robot", "learn"],
+  "vocabulary": [
+    {"word": "sort", "meaning": "Put things that are alike together."},
+    {"word": "group", "meaning": "Things that are together because they are alike."},
+    {"word": "rule", "meaning": "What tells you which things go in a group."},
+    {"word": "example", "meaning": "One thing you show to teach something, like showing an apple to teach fruit."},
+    {"word": "robot", "meaning": "A machine that does what it is told, one step at a time."},
+    {"word": "learn", "meaning": "To find out something new, or how to do something new."}
+  ],
   "review": ["k1-u01-m2", "k1-u07-m3"],
   "prerequisites": ["k1-u07-m3"],
   "checks": [

@@ -20,18 +20,18 @@
   ],
   "manipulatives": ["counters", "dot-cards", "numeral-cards"],
   "vocabulary": [
-    "more",
-    "fewer",
-    "the same",
+    {"word": "more", "meaning": "A bigger number of things."},
+    {"word": "fewer", "meaning": "Not as many things."},
+    {"word": "the same", "meaning": "Just as many, not more and not fewer."},
     "match",
-    "partner",
-    "one each",
-    "leftover",
+    {"word": "partner", "meaning": "The one that goes with another when you match them up."},
+    {"word": "one each", "meaning": "Every one gets one, and no one gets two."},
+    {"word": "leftover", "meaning": "The one with no partner after you match them up."},
     "count to check",
-    "more than",
-    "fewer than",
-    "as many as",
-    "equal"
+    {"word": "more than", "meaning": "A bigger number of things than the other group."},
+    {"word": "fewer than", "meaning": "Not as many things as the other group."},
+    {"word": "as many as", "meaning": "The same number as the other group."},
+    {"word": "equal", "meaning": "The same number."}
   ],
   "review": ["k2-u03-l06", "k2-u03-l05", "k2-u01-l07", "k2-u02-l05"],
   "checks": [

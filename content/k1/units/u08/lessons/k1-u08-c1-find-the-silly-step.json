@@ -27,7 +27,14 @@
     "4 feelings faces (to print)"
   ],
   "manipulatives": ["sequence-cards", "feelings-faces"],
-  "vocabulary": ["step", "silly", "fix", "first", "next", "last"],
+  "vocabulary": [
+    {"word": "step", "meaning": "One small thing you do. Steps in order do a whole job."},
+    "silly",
+    {"word": "fix", "meaning": "Make it right."},
+    {"word": "first", "meaning": "The one that comes before all the others."},
+    {"word": "next", "meaning": "The one that comes right after."},
+    {"word": "last", "meaning": "The one at the end, with nothing after it."}
+  ],
   "review": ["k1-u04-c1", "k1-u04-l3"],
   "prerequisites": ["k1-u04-c1"],
   "checks": [

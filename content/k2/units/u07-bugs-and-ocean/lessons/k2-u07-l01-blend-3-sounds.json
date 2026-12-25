@@ -20,7 +20,13 @@
     "3 small cups or 3 sticky notes"
   ],
   "manipulatives": ["picture-cards", "sound-boxes"],
-  "vocabulary": ["sound", "blend / push together", "stretch", "first, middle, last", "word"],
+  "vocabulary": [
+    {"word": "sound", "meaning": "What a letter says when we read. M says /m/."},
+    {"word": "blend / push together", "meaning": "Put sounds together, with no stops, to make a word."},
+    {"word": "stretch", "meaning": "Say a word slowly, so you can hear every sound."},
+    "first, middle, last",
+    {"word": "word", "meaning": "Something we say or read that means something, like dog or run."}
+  ],
   "review": ["k2-u06-l01", "k2-u05-l01", "k2-u03-l01"],
   "checks": [
     {

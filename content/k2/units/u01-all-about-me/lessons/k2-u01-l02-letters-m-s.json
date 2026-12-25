@@ -29,10 +29,10 @@
   ],
   "manipulatives": ["letter-cards", "picture-cards", "alphabet-chart"],
   "vocabulary": [
-    "letter",
-    "uppercase (big) and lowercase (little)",
-    "sound",
-    "starts with",
+    {"word": "letter", "meaning": "A mark we use to write words. Each letter has a name and a sound."},
+    {"word": "uppercase (big) and lowercase (little)", "meaning": "The two ways to write a letter, like B and b."},
+    {"word": "sound", "meaning": "What a letter says when we read. M says /m/."},
+    {"word": "starts with", "meaning": "Has that sound at the very beginning. Sun starts with /s/."},
     "lips together / teeth together"
   ],
   "review": ["k2-u01-l01"],

@@ -21,7 +21,12 @@
     "4 feelings faces (to print)"
   ],
   "manipulatives": ["counters", "pattern-strips", "feelings-faces"],
-  "vocabulary": ["pattern", "again", "next", "keep going"],
+  "vocabulary": [
+    {"word": "pattern", "meaning": "Something that repeats in the same way, like red, blue, red, blue."},
+    "again",
+    {"word": "next", "meaning": "The one that comes right after."},
+    "keep going"
+  ],
   "review": ["k1-u01-m2", "k1-u04-m1", "k1-u04-m3", "k1-u05-m3"],
   "prerequisites": ["k1-u04-m3", "k1-u05-m3"],
   "checks": [

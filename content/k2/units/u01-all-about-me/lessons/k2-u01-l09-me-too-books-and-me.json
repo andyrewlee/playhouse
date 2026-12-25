@@ -19,7 +19,14 @@
     "paper and crayons"
   ],
   "manipulatives": ["story-cards"],
-  "vocabulary": ["me too", "not yet", "same / alike", "different", "about", "real world"],
+  "vocabulary": [
+    "me too",
+    "not yet",
+    {"word": "same / alike", "meaning": "Both mean that two things match in some way."},
+    {"word": "different", "meaning": "Not the same."},
+    "about",
+    {"word": "real world", "meaning": "What is true outside of books and pretend games."}
+  ],
   "review": ["k2-u01-l04", "k2-u01-l01"],
   "checks": [
     {

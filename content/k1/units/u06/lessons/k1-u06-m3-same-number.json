@@ -22,7 +22,13 @@
     "the Cars and Garages page (to print)"
   ],
   "manipulatives": ["counters", "more-fewer-cards"],
-  "vocabulary": ["more", "fewer", "same", "match", "left over"],
+  "vocabulary": [
+    {"word": "more", "meaning": "A bigger number of things."},
+    {"word": "fewer", "meaning": "Not as many things."},
+    {"word": "same", "meaning": "Just alike."},
+    {"word": "match", "meaning": "Find two that go together."},
+    {"word": "left over", "meaning": "Still there after the rest are used up or matched."}
+  ],
   "review": ["k1-u04-m2"],
   "prerequisites": ["k1-u04-m2"],
   "checks": [

@@ -22,7 +22,14 @@
     "crayons"
   ],
   "manipulatives": ["sequence-cards", "pose-cards", "feelings-faces"],
-  "vocabulary": ["story", "beginning", "end", "hen", "wheat", "help"],
+  "vocabulary": [
+    {"word": "story", "meaning": "Something we tell or read about what happened, real or made up."},
+    {"word": "beginning", "meaning": "The first part of a story."},
+    {"word": "end", "meaning": "The last part of a story."},
+    {"word": "hen", "meaning": "A mother chicken."},
+    {"word": "wheat", "meaning": "A plant with seeds that we grind into flour for bread."},
+    "help"
+  ],
   "review": ["k1-u03-l3", "k1-u04-l3", "k1-u06-l3"],
   "prerequisites": ["k1-u04-l3", "k1-u06-l3"],
   "checks": [

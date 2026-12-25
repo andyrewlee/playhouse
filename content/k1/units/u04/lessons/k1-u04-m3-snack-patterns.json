@@ -27,7 +27,13 @@
     "safety scissors for you"
   ],
   "manipulatives": ["pattern-strips", "counters"],
-  "vocabulary": ["pattern", "again", "repeat", "copy", "same"],
+  "vocabulary": [
+    {"word": "pattern", "meaning": "Something that repeats in the same way, like red, blue, red, blue."},
+    "again",
+    {"word": "repeat", "meaning": "Do the same thing again."},
+    {"word": "copy", "meaning": "Make one just like it."},
+    {"word": "same", "meaning": "Just alike."}
+  ],
   "review": ["k1-u01-m1", "k1-u01-m2"],
   "prerequisites": ["k1-u01-m1"],
   "checks": [

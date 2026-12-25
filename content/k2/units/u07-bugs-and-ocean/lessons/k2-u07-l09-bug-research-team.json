@@ -27,7 +27,14 @@
     "a clear jar with holes in the lid for a short look at a bug (optional)"
   ],
   "manipulatives": ["handwriting-paper", "sort-mats", "picture-cards"],
-  "vocabulary": ["research / researcher", "question / answer", "fact", "nectar", "team", "share"],
+  "vocabulary": [
+    {"word": "research / researcher", "meaning": "To research is to look for answers. A researcher is a person who does it."},
+    {"word": "question / answer", "meaning": "A question asks something. An answer tells it."},
+    {"word": "fact", "meaning": "Something that is true and that you can check."},
+    {"word": "nectar", "meaning": "The sweet juice in flowers that bees and butterflies drink."},
+    {"word": "team", "meaning": "People who work together."},
+    {"word": "share", "meaning": "Let other people see it, hear it or have some."}
+  ],
   "review": ["k2-u06-l09", "k2-u05-l09", "k2-u06-l04"],
   "checks": [
     {

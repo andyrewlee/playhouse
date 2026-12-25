@@ -22,7 +22,13 @@
     "3 step cards from this lesson's page, or 3 quick drawings, for Day 2"
   ],
   "manipulatives": ["position-cards"],
-  "vocabulary": ["step", "plan", "first, next, last", "robot", "forward, down, up, around, next to"],
+  "vocabulary": [
+    {"word": "step", "meaning": "One small thing you do. Steps in order do a whole job."},
+    {"word": "plan", "meaning": "The steps you think of before you start."},
+    "first, next, last",
+    {"word": "robot", "meaning": "A machine that does what it is told, one step at a time."},
+    "forward, down, up, around, next to"
+  ],
   "review": ["k2-u03-l08", "k2-u03-l09", "k2-u04-l04"],
   "checks": [
     {

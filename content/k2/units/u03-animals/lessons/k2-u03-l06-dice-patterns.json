@@ -21,19 +21,19 @@
   ],
   "manipulatives": ["dot-cards", "counters", "five-frame", "race-board", "numeral-cards"],
   "vocabulary": [
-    "die",
-    "dice",
+    {"word": "die", "meaning": "One cube with dots on its sides, for games."},
+    {"word": "dice", "meaning": "Two or more cubes with dots on their sides, for games."},
     "dots",
-    "quick look",
-    "how many",
-    "pattern",
-    "square",
-    "corner",
-    "middle",
+    {"word": "quick look", "meaning": "Seeing how many there are right away, without counting."},
+    {"word": "how many", "meaning": "What we ask when we want a number. We count to find out."},
+    {"word": "pattern", "meaning": "Something that repeats in the same way, like red, blue, red, blue."},
+    {"word": "square", "meaning": "A shape with 4 corners and 4 straight sides that are all the same length."},
+    {"word": "corner", "meaning": "The point where two sides of a shape meet."},
+    {"word": "middle", "meaning": "The part in between, not at either end."},
     "line",
     "3 and 3",
     "4 and 1",
-    "more"
+    {"word": "more", "meaning": "A bigger number of things."}
   ],
   "review": ["k2-u03-l05", "k2-u01-l06", "k2-u02-l06"],
   "checks": [

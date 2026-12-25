@@ -21,7 +21,14 @@
     "stapler or yarn"
   ],
   "manipulatives": ["name-cards", "feelings-faces"],
-  "vocabulary": ["book", "cover", "words", "author", "baby", "growing"],
+  "vocabulary": [
+    "book",
+    {"word": "cover", "meaning": "The outside of a book, with its name on the front."},
+    {"word": "words", "meaning": "What we say out loud, and what the marks on a page say."},
+    {"word": "author", "meaning": "The person who wrote the words of a book."},
+    "baby",
+    "growing"
+  ],
   "review": ["k1-u01-l1", "k1-u01-l3", "k1-u02-l2", "k1-u05-l4", "k1-u07-l4"],
   "prerequisites": ["k1-u07-l4", "k1-u02-l2"],
   "checks": [

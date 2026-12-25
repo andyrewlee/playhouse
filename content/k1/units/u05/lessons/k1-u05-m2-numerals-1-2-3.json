@@ -24,7 +24,14 @@
     "a 4-face feelings card (happy, sad, mad, scared)"
   ],
   "manipulatives": ["numeral-cards", "counters", "dot-cards"],
-  "vocabulary": ["number", "one", "two", "three", "match", "weather"],
+  "vocabulary": [
+    {"word": "number", "meaning": "A word or a sign that tells how many, like three or 3."},
+    "one",
+    "two",
+    "three",
+    {"word": "match", "meaning": "Find two that go together."},
+    {"word": "weather", "meaning": "What it is like outside: sunny, rainy, windy or snowy."}
+  ],
   "review": ["k1-u04-m4", "k1-u02-m4"],
   "prerequisites": ["k1-u02-m4", "k1-u05-m1"],
   "checks": [

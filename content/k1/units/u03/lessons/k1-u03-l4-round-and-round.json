@@ -24,7 +24,12 @@
     "4 feelings faces"
   ],
   "manipulatives": ["playdough-mats", "stroke-cards"],
-  "vocabulary": ["circle", "round", "start", "close"],
+  "vocabulary": [
+    {"word": "circle", "meaning": "A round shape with no corners."},
+    {"word": "round", "meaning": "Curved all the way around, like a ball or a plate."},
+    "start",
+    {"word": "close", "meaning": "Bring the line back to where it started, so there is no gap."}
+  ],
   "review": ["k1-u02-l4", "k1-u02-m1"],
   "prerequisites": ["k1-u01-l4", "k1-u02-l4", "k1-u02-m1"],
   "checks": [

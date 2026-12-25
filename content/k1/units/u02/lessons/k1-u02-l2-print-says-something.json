@@ -25,7 +25,11 @@
     "crayons"
   ],
   "manipulatives": ["name-cards"],
-  "vocabulary": ["words", "read", "start"],
+  "vocabulary": [
+    {"word": "words", "meaning": "What we say out loud, and what the marks on a page say."},
+    "read",
+    "start"
+  ],
   "review": ["k1-u01-l1", "k1-u01-l3"],
   "prerequisites": ["k1-u01-l1"],
   "checks": [

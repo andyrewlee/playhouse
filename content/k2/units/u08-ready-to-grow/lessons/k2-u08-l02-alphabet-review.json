@@ -106,10 +106,10 @@
   ],
   "manipulatives": ["letter-cards", "alphabet-chart", "picture-cards"],
   "vocabulary": [
-    "letter name / letter sound",
-    "uppercase (big) / lowercase (little)",
-    "vowel",
-    "alphabet",
+    {"word": "letter name / letter sound", "meaning": "The name is what we call a letter. The sound is what it says in a word."},
+    {"word": "uppercase (big) / lowercase (little)", "meaning": "The two ways to write a letter, like B and b."},
+    {"word": "vowel", "meaning": "One of the letters a, e, i, o and u. Almost every word has one."},
+    {"word": "alphabet", "meaning": "All 26 letters, from A to Z."},
     "still growing"
   ],
   "review": ["k2-u07-l03", "k2-u07-l02", "k2-u06-l03", "k2-u05-l04", "k2-u04-l03", "k2-u01-l02"],

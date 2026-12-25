@@ -25,7 +25,14 @@
     "printable page (to print)"
   ],
   "manipulatives": ["stroke-cards", "playdough-mats"],
-  "vocabulary": ["down", "across", "cross", "plus", "round", "middle"],
+  "vocabulary": [
+    "down",
+    {"word": "across", "meaning": "From one side to the other."},
+    {"word": "cross", "meaning": "Two lines that go over each other."},
+    {"word": "plus", "meaning": "A sign made of two lines that cross: +."},
+    {"word": "round", "meaning": "Curved all the way around, like a ball or a plate."},
+    {"word": "middle", "meaning": "The part in between, not at either end."}
+  ],
   "review": ["k1-u01-l4", "k1-u02-l4", "k1-u03-l4"],
   "prerequisites": ["k1-u01-l4", "k1-u02-l4"],
   "checks": [

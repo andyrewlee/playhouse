@@ -20,13 +20,13 @@
   ],
   "manipulatives": ["story-cards", "picture-cards"],
   "vocabulary": [
-    "question",
-    "answer",
+    {"word": "question", "meaning": "What you ask when you want to find out."},
+    {"word": "answer", "meaning": "What you say back to a question."},
     "who / what / where",
     "help",
     "What does that mean?",
-    "reporter / interview",
-    "speaker / who is talking"
+    {"word": "reporter / interview", "meaning": "A reporter finds out the news. An interview is asking someone questions."},
+    {"word": "speaker / who is talking", "meaning": "The speaker is the person who is talking."}
   ],
   "review": ["k2-u06-l04", "k2-u04-l04", "k2-u03-l04"],
   "checks": [

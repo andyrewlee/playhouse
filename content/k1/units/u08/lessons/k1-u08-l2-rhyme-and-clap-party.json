@@ -21,7 +21,12 @@
     "a toy drum or pot"
   ],
   "manipulatives": ["rhyme-cards", "syllable-cards", "feelings-faces"],
-  "vocabulary": ["rhyme", "clap", "beat", "party"],
+  "vocabulary": [
+    {"word": "rhyme", "meaning": "Words that sound the same at the end, like cat and hat."},
+    "clap",
+    {"word": "beat", "meaning": "One clap in a word. Ti-ger has two beats."},
+    "party"
+  ],
   "review": [
     "k1-u02-l1",
     "k1-u02-l3",

@@ -31,7 +31,13 @@
     "a cup of water and a paintbrush for Day 2"
   ],
   "manipulatives": ["numeral-cards", "dot-cards", "handwriting-paper", "counters"],
-  "vocabulary": ["number / numeral", "start at the top", "zero", "how many", "write, label"],
+  "vocabulary": [
+    {"word": "number / numeral", "meaning": "A number tells how many. A numeral is the sign we write for it, like 3."},
+    "start at the top",
+    {"word": "zero", "meaning": "The number that means none at all."},
+    {"word": "how many", "meaning": "What we ask when we want a number. We count to find out."},
+    "write, label"
+  ],
   "review": ["k2-u06-l05", "k2-u05-l05", "k2-u03-l06", "k2-u02-l06"],
   "checks": [
     {

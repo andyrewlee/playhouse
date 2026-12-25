@@ -23,7 +23,13 @@
     "a 4-face feelings card (happy, sad, mad, scared)"
   ],
   "manipulatives": ["letter-cards"],
-  "vocabulary": ["letter", "A", "T", "apple", "tiger"],
+  "vocabulary": [
+    {"word": "letter", "meaning": "A mark we use to write words. Each letter has a name and a sound."},
+    "A",
+    "T",
+    "apple",
+    "tiger"
+  ],
   "review": ["k1-u04-l2", "k1-u04-l4"],
   "prerequisites": ["k1-u04-l2", "k1-u03-l2"],
   "checks": [

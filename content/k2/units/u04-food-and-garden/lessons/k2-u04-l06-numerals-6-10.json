@@ -27,18 +27,18 @@
   ],
   "manipulatives": ["numeral-cards", "dot-cards", "five-frame", "race-board", "counters"],
   "vocabulary": [
-    "number",
-    "numeral",
+    {"word": "number", "meaning": "A word or a sign that tells how many, like three or 3."},
+    {"word": "numeral", "meaning": "The sign we write for a number, like 3."},
     "six",
     "seven",
     "eight",
     "nine",
     "ten",
-    "one more",
-    "staircase",
+    {"word": "one more", "meaning": "One added on. It makes the next number."},
+    {"word": "staircase", "meaning": "Towers in a line, each one block taller than the one before."},
     "match",
-    "how many",
-    "zero means none"
+    {"word": "how many", "meaning": "What we ask when we want a number. We count to find out."},
+    {"word": "zero means none", "meaning": "When there is nothing to count, the number is zero."}
   ],
   "review": ["k2-u04-l05", "k2-u02-l06", "k2-u03-l05", "k2-u01-l06"],
   "checks": [

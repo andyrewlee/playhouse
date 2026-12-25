@@ -21,12 +21,12 @@
   ],
   "manipulatives": ["counters", "five-frame", "part-whole-mat"],
   "vocabulary": [
-    "story problem",
-    "more / fewer",
-    "add to / join",
-    "take from / take away / left",
+    {"word": "story problem", "meaning": "A little story with a number question at the end."},
+    {"word": "more / fewer", "meaning": "More is a bigger number. Fewer is a smaller number."},
+    {"word": "add to / join", "meaning": "More come, so the group gets bigger."},
+    {"word": "take from / take away / left", "meaning": "Some go, so the group gets smaller. Left means the ones still there."},
     "how many now? / how many left?",
-    "zero"
+    {"word": "zero", "meaning": "The number that means none at all."}
   ],
   "review": ["k2-u06-l06", "k2-u06-l07", "k2-u05-l06", "k2-u03-l05"],
   "checks": [

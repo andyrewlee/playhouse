@@ -19,7 +19,13 @@
     "dot cards 1 to 4 for the warm-up"
   ],
   "manipulatives": ["counters", "dot-cards"],
-  "vocabulary": ["how many", "the last number", "so there are", "the same", "altogether / in all"],
+  "vocabulary": [
+    {"word": "how many", "meaning": "What we ask when we want a number. We count to find out."},
+    {"word": "the last number", "meaning": "The number you stop on when you count. It tells how many there are."},
+    "so there are",
+    {"word": "the same", "meaning": "Just as many, not more and not fewer."},
+    {"word": "altogether / in all", "meaning": "All of them counted together."}
+  ],
   "review": ["k2-u01-l05", "k2-u01-l06"],
   "checks": [
     {

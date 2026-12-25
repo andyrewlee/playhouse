@@ -21,7 +21,12 @@
     "4 feelings faces"
   ],
   "manipulatives": ["counters", "counting-mats"],
-  "vocabulary": ["count", "touch", "how many", "line"],
+  "vocabulary": [
+    {"word": "count", "meaning": "Say one number for each thing."},
+    "touch",
+    {"word": "how many", "meaning": "What we ask when we want a number. We count to find out."},
+    "line"
+  ],
   "review": ["k1-u02-m4", "k1-u01-m4"],
   "prerequisites": ["k1-u01-m4", "k1-u02-m4"],
   "checks": [

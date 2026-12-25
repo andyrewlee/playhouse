@@ -22,7 +22,12 @@
     "4 feelings faces"
   ],
   "manipulatives": ["dot-cards", "counters"],
-  "vocabulary": ["one", "two", "three", "quick look"],
+  "vocabulary": [
+    "one",
+    "two",
+    "three",
+    {"word": "quick look", "meaning": "Seeing how many there are right away, without counting."}
+  ],
   "review": ["k1-u01-m3", "k1-u02-m4"],
   "prerequisites": ["k1-u01-m3"],
   "checks": [

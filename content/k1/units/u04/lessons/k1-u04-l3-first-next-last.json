@@ -25,7 +25,14 @@
     "safety scissors for you"
   ],
   "manipulatives": ["story-props", "sequence-cards"],
-  "vocabulary": ["first", "next", "last", "porridge", "story", "scared"],
+  "vocabulary": [
+    {"word": "first", "meaning": "The one that comes before all the others."},
+    {"word": "next", "meaning": "The one that comes right after."},
+    {"word": "last", "meaning": "The one at the end, with nothing after it."},
+    {"word": "porridge", "meaning": "A warm, soft breakfast, like oatmeal."},
+    {"word": "story", "meaning": "Something we tell or read about what happened, real or made up."},
+    {"word": "scared", "meaning": "How you feel when you think something might hurt you."}
+  ],
   "review": ["k1-u03-l3", "k1-u02-l2"],
   "prerequisites": ["k1-u03-l3"],
   "checks": [

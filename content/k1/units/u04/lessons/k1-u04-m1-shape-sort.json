@@ -26,7 +26,15 @@
     "glue stick"
   ],
   "manipulatives": ["shape-cards"],
-  "vocabulary": ["circle", "square", "triangle", "rectangle", "sort", "same", "corner"],
+  "vocabulary": [
+    {"word": "circle", "meaning": "A round shape with no corners."},
+    {"word": "square", "meaning": "A shape with 4 corners and 4 straight sides that are all the same length."},
+    {"word": "triangle", "meaning": "A shape with 3 straight sides and 3 corners."},
+    {"word": "rectangle", "meaning": "A shape with 4 straight sides and 4 square corners, like a door."},
+    {"word": "sort", "meaning": "Put things that are alike together."},
+    {"word": "same", "meaning": "Just alike."},
+    {"word": "corner", "meaning": "The point where two sides of a shape meet."}
+  ],
   "review": ["k1-u02-m1", "k1-u02-m2", "k1-u03-m1", "k1-u01-m2"],
   "prerequisites": ["k1-u01-m2", "k1-u02-m1", "k1-u02-m2", "k1-u03-m1"],
   "checks": [

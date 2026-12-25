@@ -19,7 +19,10 @@
     "3 counters (to print)"
   ],
   "manipulatives": ["counters"],
-  "vocabulary": ["word", "clap"],
+  "vocabulary": [
+    {"word": "word", "meaning": "Something we say or read that means something, like dog or run."},
+    "clap"
+  ],
   "review": ["k1-u02-l1"],
   "prerequisites": ["k1-u02-l1"],
   "checks": [

@@ -21,7 +21,12 @@
     "2 spoons"
   ],
   "manipulatives": ["position-cards"],
-  "vocabulary": ["in", "on", "under", "where"],
+  "vocabulary": [
+    "in",
+    "on",
+    {"word": "under", "meaning": "Lower than something, with that thing on top."},
+    "where"
+  ],
   "review": ["k1-u01-m3"],
   "checks": [
     {

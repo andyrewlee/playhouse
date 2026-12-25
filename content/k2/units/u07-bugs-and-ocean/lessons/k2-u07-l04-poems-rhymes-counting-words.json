@@ -32,7 +32,14 @@
     "a marker"
   ],
   "manipulatives": ["rhyme-cards", "five-frame", "counters"],
-  "vocabulary": ["poem", "rhyme", "word", "space", "sentence", "line"],
+  "vocabulary": [
+    {"word": "poem", "meaning": "Words with a beat, in short lines, that often rhyme."},
+    {"word": "rhyme", "meaning": "Words that sound the same at the end, like cat and hat."},
+    {"word": "word", "meaning": "Something we say or read that means something, like dog or run."},
+    {"word": "space", "meaning": "The empty gap between two words."},
+    {"word": "sentence", "meaning": "Words that go together to tell a whole idea, like 'The dog ran.'"},
+    "line"
+  ],
   "review": ["k2-u07-l01", "k2-u02-l01", "k2-u01-l01", "k2-u02-l04"],
   "checks": [
     {

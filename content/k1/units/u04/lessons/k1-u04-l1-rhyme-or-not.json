@@ -24,7 +24,13 @@
     "crayons"
   ],
   "manipulatives": ["rhyme-cards"],
-  "vocabulary": ["rhyme", "sound alike", "the end", "thumbs up", "thumbs down"],
+  "vocabulary": [
+    {"word": "rhyme", "meaning": "Words that sound the same at the end, like cat and hat."},
+    {"word": "sound alike", "meaning": "End with the same sound, like bee and tree."},
+    "the end",
+    "thumbs up",
+    "thumbs down"
+  ],
   "review": ["k1-u02-l1", "k1-u01-l2"],
   "prerequisites": ["k1-u02-l1"],
   "checks": [

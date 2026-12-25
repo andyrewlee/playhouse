@@ -29,9 +29,9 @@
   ],
   "manipulatives": ["letter-cards", "picture-cards", "handwriting-paper", "alphabet-chart"],
   "vocabulary": [
-    "tricky twins / look-alikes",
+    {"word": "tricky twins / look-alikes", "meaning": "Letters that look almost the same, like b and d."},
     "starts with a line / starts with a c",
-    "check",
+    {"word": "check", "meaning": "Look again to see if it is right."},
     "flip, turn"
   ],
   "review": ["k2-u07-l02", "k2-u05-l02", "k2-u03-l02", "k2-u02-l02"],

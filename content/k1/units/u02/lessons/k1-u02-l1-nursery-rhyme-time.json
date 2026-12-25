@@ -21,7 +21,9 @@
     "crayons",
     "a clean sock"
   ],
-  "vocabulary": ["rhyme"],
+  "vocabulary": [
+    {"word": "rhyme", "meaning": "Words that sound the same at the end, like cat and hat."}
+  ],
   "review": ["k1-u01-l2"],
   "prerequisites": ["k1-u01-l2"],
   "checks": [

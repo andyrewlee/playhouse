@@ -21,7 +21,12 @@
     "the Clap the Things That Go page (to print)"
   ],
   "manipulatives": ["syllable-cards", "counters"],
-  "vocabulary": ["clap", "beat", "rocket", "butterfly"],
+  "vocabulary": [
+    "clap",
+    {"word": "beat", "meaning": "One clap in a word. Ti-ger has two beats."},
+    "rocket",
+    "butterfly"
+  ],
   "review": ["k1-u03-l1"],
   "prerequisites": ["k1-u02-l3", "k1-u03-l1"],
   "checks": [

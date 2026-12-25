@@ -28,12 +28,12 @@
   ],
   "manipulatives": ["name-card", "alphabet-chart", "story-cards"],
   "vocabulary": [
-    "author",
-    "illustrator",
-    "cover / title / page",
+    {"word": "author", "meaning": "The person who wrote the words of a book."},
+    {"word": "illustrator", "meaning": "The person who made the pictures in a book."},
+    {"word": "cover / title / page", "meaning": "The cover is the outside of a book, the title is its name, and a page is what you turn."},
     "first, then, next",
     "word / space",
-    "first sound"
+    {"word": "first sound", "meaning": "The sound at the very start of a word. Sun starts with /s/."}
   ],
   "review": ["k2-u06-l04", "k2-u04-l04", "k2-u05-l04", "k2-u03-l04", "k2-u01-l04"],
   "checks": [

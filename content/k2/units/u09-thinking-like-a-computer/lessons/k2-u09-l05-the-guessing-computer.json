@@ -18,7 +18,13 @@
     "cards of rhyme endings: star and boat from the rhyme cards, and quick drawings of a sheep and a hill"
   ],
   "manipulatives": ["rhyme-cards", "picture-cards"],
-  "vocabulary": ["guess", "next word", "rhyme", "check", "computer"],
+  "vocabulary": [
+    {"word": "guess", "meaning": "What you say when you think you know but aren't sure."},
+    {"word": "next word", "meaning": "The word that comes right after."},
+    {"word": "rhyme", "meaning": "Words that sound the same at the end, like cat and hat."},
+    {"word": "check", "meaning": "Look again to see if it is right."},
+    {"word": "computer", "meaning": "A machine that follows steps and keeps lots of facts."}
+  ],
   "review": ["k2-u01-l01", "k2-u02-l01", "k2-u07-l04", "k2-u09-l04"],
   "checks": [
     {

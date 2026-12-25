@@ -21,7 +21,12 @@
     "crayons"
   ],
   "manipulatives": ["shape-cards"],
-  "vocabulary": ["square", "corner", "straight", "circle"],
+  "vocabulary": [
+    {"word": "square", "meaning": "A shape with 4 corners and 4 straight sides that are all the same length."},
+    {"word": "corner", "meaning": "The point where two sides of a shape meet."},
+    {"word": "straight", "meaning": "Not bent and not curved."},
+    {"word": "circle", "meaning": "A round shape with no corners."}
+  ],
   "review": ["k1-u02-m1", "k1-u01-m2"],
   "prerequisites": ["k1-u02-m1"],
   "checks": [

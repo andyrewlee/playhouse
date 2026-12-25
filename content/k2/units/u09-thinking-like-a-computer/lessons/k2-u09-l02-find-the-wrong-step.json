@@ -23,7 +23,12 @@
     "a stuffed animal to be Teddy"
   ],
   "manipulatives": ["position-cards"],
-  "vocabulary": ["bug", "debug", "test", "fix"],
+  "vocabulary": [
+    {"word": "bug", "meaning": "A mistake in the steps."},
+    {"word": "debug", "meaning": "Find the mistake in the steps and fix it."},
+    {"word": "test", "meaning": "Try something to find out what happens."},
+    {"word": "fix", "meaning": "Make it right."}
+  ],
   "review": ["k2-u09-l01", "k2-u03-l09", "k2-u04-l04"],
   "checks": [
     {

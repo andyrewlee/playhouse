@@ -18,7 +18,14 @@
     "the Number Road page (to print)"
   ],
   "manipulatives": ["number-road"],
-  "vocabulary": ["number", "road", "spin", "land on", "next", "farther"],
+  "vocabulary": [
+    {"word": "number", "meaning": "A word or a sign that tells how many, like three or 3."},
+    "road",
+    "spin",
+    "land on",
+    {"word": "next", "meaning": "The one that comes right after."},
+    {"word": "farther", "meaning": "A longer way along the path."}
+  ],
   "review": ["k1-u01-m4", "k1-u05-m2"],
   "prerequisites": ["k1-u01-m4", "k1-u05-m2"],
   "checks": [

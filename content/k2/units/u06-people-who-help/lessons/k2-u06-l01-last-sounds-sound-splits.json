@@ -20,17 +20,17 @@
   ],
   "manipulatives": ["sound-boxes", "rhyme-cards", "picture-cards"],
   "vocabulary": [
-    "first sound",
-    "last sound",
+    {"word": "first sound", "meaning": "The sound at the very start of a word. Sun starts with /s/."},
+    {"word": "last sound", "meaning": "The sound at the very end of a word. Cat ends with /t/."},
     "end",
-    "pull apart",
-    "split",
-    "piece",
+    {"word": "pull apart", "meaning": "Say the parts of a word one at a time."},
+    {"word": "split", "meaning": "Break a word into two parts: /k/ and -at."},
+    {"word": "piece", "meaning": "One part of something."},
     "slide together",
-    "stretch",
-    "listen",
+    {"word": "stretch", "meaning": "Say a word slowly, so you can hear every sound."},
+    {"word": "listen", "meaning": "Use your ears, and wait to talk."},
     "doctor",
-    "stethoscope"
+    {"word": "stethoscope", "meaning": "The tool a doctor uses to listen to your heart."}
   ],
   "review": ["k2-u05-l01", "k2-u03-l01", "k2-u02-l01"],
   "checks": [

@@ -24,7 +24,13 @@
     "crayons"
   ],
   "manipulatives": ["letter-cards"],
-  "vocabulary": ["letter", "M", "S", "moon", "sun"],
+  "vocabulary": [
+    {"word": "letter", "meaning": "A mark we use to write words. Each letter has a name and a sound."},
+    "M",
+    "S",
+    "moon",
+    "sun"
+  ],
   "review": ["k1-u03-l2", "k1-u01-l3"],
   "prerequisites": ["k1-u03-l2"],
   "checks": [

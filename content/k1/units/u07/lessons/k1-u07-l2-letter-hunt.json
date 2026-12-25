@@ -23,7 +23,14 @@
     "crayons"
   ],
   "manipulatives": ["letter-cards", "name-cards", "pose-cards", "feelings-faces"],
-  "vocabulary": ["letter", "hunt", "sign", "label", "same", "find"],
+  "vocabulary": [
+    {"word": "letter", "meaning": "A mark we use to write words. Each letter has a name and a sound."},
+    "hunt",
+    {"word": "sign", "meaning": "Words or a picture that tell people something, like STOP."},
+    {"word": "label", "meaning": "A word that tells what something is."},
+    {"word": "same", "meaning": "Just alike."},
+    "find"
+  ],
   "review": ["k1-u03-l2", "k1-u04-l2", "k1-u05-l2", "k1-u06-l2"],
   "prerequisites": ["k1-u03-l2", "k1-u04-l2", "k1-u05-l2", "k1-u06-l2"],
   "checks": [

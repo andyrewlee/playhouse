@@ -20,7 +20,13 @@
     "a box or cardboard to be a robot mask (optional)"
   ],
   "manipulatives": ["sort-mats", "picture-cards", "rhyme-cards", "counters"],
-  "vocabulary": ["example", "group", "guess", "check", "machine"],
+  "vocabulary": [
+    {"word": "example", "meaning": "One thing you show to teach something, like showing an apple to teach fruit."},
+    {"word": "group", "meaning": "Things that go together because they are alike."},
+    {"word": "guess", "meaning": "What you say when you think you know but aren't sure."},
+    {"word": "check", "meaning": "Look again to see if it is right."},
+    {"word": "machine", "meaning": "Something people build to do a job."}
+  ],
   "review": ["k2-u01-l08", "k2-u08-l07", "k2-u09-l02"],
   "checks": [
     {

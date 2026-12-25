@@ -23,7 +23,13 @@
     "printable page (to print)"
   ],
   "manipulatives": ["counters", "counting-mats"],
-  "vocabulary": ["three", "four", "how many", "stop", "pile"],
+  "vocabulary": [
+    "three",
+    "four",
+    {"word": "how many", "meaning": "What we ask when we want a number. We count to find out."},
+    "stop",
+    {"word": "pile", "meaning": "Things heaped together, not in a line."}
+  ],
   "review": ["k1-u02-m4", "k1-u03-m4", "k1-u01-m4"],
   "prerequisites": ["k1-u02-m4", "k1-u03-m4"],
   "checks": [

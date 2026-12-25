@@ -22,7 +22,13 @@
     "a card with 4 faces drawn on it (happy, sad, mad, scared)"
   ],
   "manipulatives": ["same-different-cards"],
-  "vocabulary": ["same", "different", "match", "twin", "pair"],
+  "vocabulary": [
+    {"word": "same", "meaning": "Just alike."},
+    {"word": "different", "meaning": "Not the same."},
+    {"word": "match", "meaning": "Find two that go together."},
+    {"word": "twin", "meaning": "One of two that look just alike."},
+    {"word": "pair", "meaning": "Two that go together, like two socks."}
+  ],
   "checks": [
     {
       "id": "k1-u01-m1-check",

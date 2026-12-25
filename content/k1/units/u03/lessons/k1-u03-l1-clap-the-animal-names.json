@@ -21,7 +21,12 @@
     "a stuffed animal for the turtle story"
   ],
   "manipulatives": ["syllable-cards"],
-  "vocabulary": ["clap", "beat", "part", "slow"],
+  "vocabulary": [
+    "clap",
+    {"word": "beat", "meaning": "One clap in a word. Ti-ger has two beats."},
+    {"word": "part", "meaning": "A piece of a word that gets its own clap."},
+    "slow"
+  ],
   "review": ["k1-u02-l3", "k1-u01-l2"],
   "prerequisites": ["k1-u02-l3"],
   "checks": [

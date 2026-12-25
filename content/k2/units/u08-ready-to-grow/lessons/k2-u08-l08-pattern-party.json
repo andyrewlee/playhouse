@@ -26,12 +26,12 @@
   ],
   "manipulatives": ["pattern-tiles", "counters", "shape-cards"],
   "vocabulary": [
-    "pattern",
-    "repeat",
-    "the part that repeats (the core)",
-    "pattern code",
-    "extend",
-    "designer"
+    {"word": "pattern", "meaning": "Something that repeats in the same way, like red, blue, red, blue."},
+    {"word": "repeat", "meaning": "Do the same thing again."},
+    {"word": "the part that repeats (the core)", "meaning": "The piece of a pattern that comes again and again, like red, blue."},
+    {"word": "pattern code", "meaning": "Letters that stand for a pattern, like AB for red, blue."},
+    {"word": "extend", "meaning": "Make the pattern longer by adding what comes next."},
+    {"word": "designer", "meaning": "A person who thinks up how something will look."}
   ],
   "review": ["k2-u02-l08", "k2-u05-l08", "k2-u05-l07", "k2-u07-l08"],
   "checks": [

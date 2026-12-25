@@ -20,12 +20,12 @@
   ],
   "manipulatives": ["sound-boxes", "picture-cards"],
   "vocabulary": [
-    "split / take apart",
-    "blend / push together",
-    "sound",
+    {"word": "split / take apart", "meaning": "Break a word into its parts."},
+    {"word": "blend / push together", "meaning": "Put sounds together, with no stops, to make a word."},
+    {"word": "sound", "meaning": "What a letter says when we read. M says /m/."},
     "first, middle, last",
-    "stretch",
-    "robot talk"
+    {"word": "stretch", "meaning": "Say a word slowly, so you can hear every sound."},
+    {"word": "robot talk", "meaning": "Saying each sound in a word by itself: /c/ /a/ /t/."}
   ],
   "review": ["k2-u07-l01", "k2-u06-l01", "k2-u05-l01", "k2-u03-l01"],
   "checks": [

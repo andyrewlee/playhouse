@@ -20,12 +20,12 @@
   ],
   "manipulatives": ["handwriting-paper", "story-cards"],
   "vocabulary": [
-    "opinion",
-    "favorite",
-    "because",
-    "reason",
+    {"word": "opinion", "meaning": "What you think or how you feel. Other people may think something else."},
+    {"word": "favorite", "meaning": "The one you like best."},
+    {"word": "because", "meaning": "A word that tells why."},
+    {"word": "reason", "meaning": "The why. It comes after because."},
     "crunchy, sweet, juicy, salty, soft",
-    "judge"
+    {"word": "judge", "meaning": "A person who picks the best one."}
   ],
   "review": ["k2-u04-l04", "k2-u03-l04", "k2-u01-l04"],
   "checks": [

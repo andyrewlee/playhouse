@@ -23,7 +23,13 @@
     "a card with 4 faces drawn on it (happy, sad, mad, scared)"
   ],
   "manipulatives": ["dot-cards", "counters"],
-  "vocabulary": ["one", "two", "how many", "quick look", "both"],
+  "vocabulary": [
+    "one",
+    "two",
+    {"word": "how many", "meaning": "What we ask when we want a number. We count to find out."},
+    {"word": "quick look", "meaning": "Seeing how many there are right away, without counting."},
+    {"word": "both", "meaning": "The two of them together."}
+  ],
   "review": ["k1-u01-m1"],
   "checks": [
     {

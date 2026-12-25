@@ -22,7 +22,14 @@
     "scissors for you"
   ],
   "manipulatives": ["sequence-cards"],
-  "vocabulary": ["first", "next", "last", "step", "recipe", "silly"],
+  "vocabulary": [
+    {"word": "first", "meaning": "The one that comes before all the others."},
+    {"word": "next", "meaning": "The one that comes right after."},
+    {"word": "last", "meaning": "The one at the end, with nothing after it."},
+    {"word": "step", "meaning": "One small thing you do. Steps in order do a whole job."},
+    {"word": "recipe", "meaning": "Steps that tell you how to make something to eat."},
+    "silly"
+  ],
   "review": ["k1-u04-l3"],
   "prerequisites": ["k1-u04-l3"],
   "checks": [

@@ -21,10 +21,10 @@
   ],
   "manipulatives": ["number-path", "numeral-cards", "ten-frame", "counters"],
   "vocabulary": [
-    "count on",
-    "one more / one less",
-    "before / after",
-    "in order",
+    {"word": "count on", "meaning": "Start at a number and keep going from there."},
+    {"word": "one more / one less", "meaning": "One more is the next number. One less is the number just before."},
+    {"word": "before / after", "meaning": "Before means just ahead of it when you count. After means the next one."},
+    {"word": "in order", "meaning": "One after another, each in its right place."},
     "staircase / step"
   ],
   "review": ["k2-u06-l05", "k2-u05-l05", "k2-u04-l06", "k2-u07-l06"],

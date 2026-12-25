@@ -24,16 +24,16 @@
     "at the start",
     "and then",
     "how many now",
-    "went away",
-    "take away",
-    "left",
+    {"word": "went away", "meaning": "Left the group, so there are fewer now."},
+    {"word": "take away", "meaning": "Move some out of the group."},
+    {"word": "left", "meaning": "The side where we start to read."},
     "still there",
-    "fewer",
-    "less",
+    {"word": "fewer", "meaning": "Not as many things."},
+    {"word": "less", "meaning": "A smaller amount."},
     "smaller",
     "gone",
-    "zero",
-    "none"
+    {"word": "zero", "meaning": "The number that means none at all."},
+    {"word": "none", "meaning": "Not even one."}
   ],
   "review": ["k2-u06-l06", "k2-u05-l05", "k2-u04-l07", "k2-u02-l06"],
   "checks": [

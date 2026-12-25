@@ -26,7 +26,12 @@
     "big paper"
   ],
   "manipulatives": ["stroke-cards"],
-  "vocabulary": ["road", "across", "side to side", "start"],
+  "vocabulary": [
+    "road",
+    {"word": "across", "meaning": "From one side to the other."},
+    {"word": "side to side", "meaning": "Going across, from one side to the other."},
+    "start"
+  ],
   "review": ["k1-u01-l4"],
   "prerequisites": ["k1-u01-l4"],
   "checks": [
