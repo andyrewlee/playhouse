@@ -41,7 +41,7 @@ Some items are mixed (43, 46, 97, 130, 134, 145, 146, 155 and 156). They put ski
 
 ## How to run it
 
-- Call each day a game day, never a test. Sit side by side, with a snack and water nearby.
+- Say what it is: "This shows us what stuck and what to do next. Nobody passes or fails." Sit side by side, with a snack and water nearby.
 - Read each prompt in your own warm voice. You can repeat it once. Wait about 5 seconds before helping.
 - Give at most one small hint, then mark the item and move on with a smile. Never say "wrong"; say "Thanks! Let's try another."
 - Praise what your child did ("You checked your quotient by multiplying!"), not "smart".

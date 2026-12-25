@@ -46,7 +46,7 @@ Some items are mixed (49 to 58, 103, 148, 159, 160, 169 and 170). They put skill
 
 ## How to run it
 
-- Call each day a review day, never a test. Sit side by side, with a snack and water nearby.
+- Say what it is: "This shows us what stuck and what to do next. Nobody passes or fails." Sit side by side, with a snack and water nearby.
 - Read each prompt in your own warm voice. You can repeat it once. Wait about 10 seconds before helping.
 - Give at most one small hint, then mark the item and move on. Never say "wrong"; say "Thanks. Let's try another."
 - Praise what your child did ("You checked that answer by putting it back into the equation"), not "smart".

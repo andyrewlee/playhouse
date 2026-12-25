@@ -24,7 +24,7 @@ Today gives this check 6 days: 2 for the math, after the last math unit, 2 for t
 Do the English days in order, so reading is fresh. The items below are in five sections, numbered 1 to 5. English day 1 and day 2 each use two of them. Science and history share section 5.
 
 ## How to run it
-- Call each day a game day, never a test. Sit side by side. Have a snack and water handy. No stickers or prizes are needed: after each event, name what they did ('You touched each one as you counted!').
+- Say what it is: "These games show us what you know now and what to play next. Nobody passes or fails." Sit side by side. Have a snack and water handy. No stickers or prizes are needed: after each event, name what they did ('You touched each one as you counted!').
 - Read the 'say' lines in your own warm voice; repeat any question once. Wait about 5 seconds before helping.
 - Give at most one light hint, score the item, and move on with a smile. Never say 'wrong'; say 'Thanks! Let's try another.'
 - Praise effort and strategies ('You checked by counting again!'), not 'smart'.

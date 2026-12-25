@@ -46,7 +46,7 @@ Some items are mixed (49, 51, 54, 80, 99, 119, 128, 156, 157 and 166). They put 
 
 ## How to run it
 
-- Call each day a challenge, never a test. Sit side by side, with a snack and water nearby.
+- Say what it is: "This shows us what stuck and what to do next. Nobody passes or fails." Sit side by side, with a snack and water nearby.
 - Read each prompt in your own voice. You can repeat it once. Wait at least 5 seconds before helping.
 - Give at most one small hint, then mark the item and move on. Never say "wrong"; say "Thanks, next one!"
 - Praise what your child did ("You checked both equations with your solution!"), not "smart".

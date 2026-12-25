@@ -37,7 +37,7 @@ Some items are mixed (25 to 28, 61 to 65, 94 to 99, 108, 109, 118 and 119). They
 
 ## How to run it
 
-- Call each day a game day, never a test. Sit side by side, with a snack and water nearby.
+- Say what it is: "This shows us what stuck and what to do next. Nobody passes or fails." Sit side by side, with a snack and water nearby.
 - Read each prompt in your own warm voice. You can repeat it once. Wait about 5 seconds before helping.
 - Give at most one small hint, then mark the item and move on with a smile. Never say "wrong"; say "Thanks! Let's try another."
 - If your child stutters or is still learning English, let them point, write or show fingers, and forget the clock in items 2, 39 and 41. A stuttered word that comes out right is read right. English words your child hasn't met yet are no reason to wait with 2nd grade.
