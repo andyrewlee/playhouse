@@ -130,7 +130,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 10,
     "screens": [
       {
         "type": "show",
@@ -146,141 +146,104 @@
       },
       {
         "type": "choose",
-        "say": "One factory has three jobs. Eight people want them. What happens to the wage?",
-        "options": [
-          {
-            "text": "It goes up"
-          },
-          {
-            "text": "It goes down"
-          },
-          {
-            "text": "Nothing can change it"
-          }
-        ],
+        "say": "Seven people will work for at least $4, $5, $6, $6, $8, $9 and $11 a day. A mill needs four workers and pays everyone the same. What is the lowest wage that fills the jobs?",
+        "options": [{"text": "$4"}, {"text": "$6"}, {"text": "$8"}, {"text": "$11"}],
         "answer": 1,
         "hints": [
-          "Who is competing: the factory or the workers?",
-          "Somebody will take a little less to get the job."
+          "Count up from the person who will take the least. Who is the fourth?",
+          "Would that person come for less? What must everyone be paid, then?"
         ]
       },
       {
         "type": "choose",
-        "say": "A second factory opens and needs workers too. What happens to the wage?",
+        "say": "It's the same seven people. A second mill opens, and it needs two workers. Now six jobs must be filled, all at one wage. What happens?",
         "options": [
-          {
-            "text": "It goes up"
-          },
-          {
-            "text": "It goes down"
-          },
-          {
-            "text": "It drops to zero"
-          }
+          {"text": "The wage rises to $9."},
+          {"text": "The wage falls, because there are more mills."},
+          {"text": "The wage stays the same, because the workers haven't changed."},
+          {"text": "The wage rises to $11."}
         ],
         "answer": 0,
         "hints": [
-          "Now the factories want the same people.",
-          "To win a worker, a factory has to offer more."
+          "Who is competing now, the workers or the mills?",
+          "Count up again. Who is the sixth person in line, and what will they take?"
         ]
       },
       {
         "type": "sort",
-        "say": "Which kind of group is it?",
-        "bins": [
-          {
-            "text": "Corporation"
-          },
-          {
-            "text": "Union"
-          },
-          {
-            "text": "Nonprofit"
-          }
-        ],
+        "say": "What kind of organization is each one?",
+        "bins": [{"text": "Corporation"}, {"text": "Union"}, {"text": "Nonprofit"}],
         "items": [
-          {
-            "text": "sells shares and pays profits",
-            "bin": 0
-          },
-          {
-            "text": "bargains over hours for its members",
-            "bin": 1
-          },
-          {
-            "text": "runs a free kindergarten on donations",
-            "bin": 2
-          },
-          {
-            "text": "votes on a strike",
-            "bin": 1
-          }
+          {"text": "It bargains over hours for everyone in a trade.", "bin": 1},
+          {"text": "It runs classes for new immigrants and has no owners.", "bin": 2},
+          {"text": "Its members vote on whether to strike.", "bin": 1},
+          {"text": "It sells shares to build a steel mill.", "bin": 0},
+          {"text": "It pays part of its profit to its owners.", "bin": 0},
+          {"text": "It gives free legal advice, paid for by donations.", "bin": 2}
         ],
         "hints": [
-          "Who does each one work for: owners, members or people in need?",
-          "Only workers who bargain together would vote on a strike."
+          "Whom does each one work for: owners, members or people in need?",
+          "Where does its money come from, and where does it go?"
         ]
       },
       {
         "type": "choose",
-        "say": "A shop needs three workers and pays everyone the same. They will work for 5, 6, 8 and 9 dollars at least. What is the lowest wage that fills all three jobs?",
+        "say": "In 1909, one shop owner wants to pay double. His rivals sell the same blouses and pay the old wage. What is his biggest problem?",
         "options": [
-          {
-            "text": "5 dollars"
-          },
-          {
-            "text": "9 dollars"
-          },
-          {
-            "text": "8 dollars"
-          }
+          {"text": "His workers will leave for the other shops."},
+          {"text": "Shoppers will refuse to buy from a kind owner."},
+          {"text": "His blouses will cost more, and he'll lose orders."},
+          {"text": "The union will tell him to pay less."}
         ],
         "answer": 2,
         "hints": [
-          "Count up from the cheapest worker until three have said yes.",
-          "The third worker in line sets the wage."
+          "What happens to his costs? And then to his price?",
+          "What will a store that buys blouses do?"
         ]
       },
       {
         "type": "choose",
-        "say": "One town has three shoe shops selling the same shoes. Another has only one. Where are shoes probably cheaper?",
+        "say": "After the Triangle fire, New York made every factory keep its doors unlocked during working hours. Why did this do more than asking each owner?",
         "options": [
-          {
-            "text": "The town with three"
-          },
-          {
-            "text": "The town with one"
-          },
-          {
-            "text": "Exactly the same"
-          }
+          {"text": "Owners like laws better than requests."},
+          {"text": "It made the blouses cheaper to sew."},
+          {"text": "The workers no longer needed any wages."},
+          {"text": "No shop could gain by being less careful."}
         ],
-        "answer": 0,
+        "answer": 3,
         "hints": [
-          "What can a buyer do if one shop is expensive?",
-          "Shops that compete for customers cut their prices."
+          "Why might a careful owner have lost business before the law?",
+          "What changes when the rule is the same for everyone, and someone checks?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Eight workers agree that nobody will work for less than $10. The factory needs three people. What is the greatest risk to their plan?",
+        "options": [
+          {"text": "The factory will have to hire all eight."},
+          {"text": "One of them needs money and works for less."},
+          {"text": "The wage will rise too high for anyone."},
+          {"text": "Another factory will open and hire them."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What holds the agreement together?",
+          "Who would be the most tempted to break it, and why?"
         ]
       },
       {
         "type": "order",
         "say": "Put these in order, first to last.",
         "items": [
-          {
-            "text": "Garment workers strike"
-          },
-          {
-            "text": "Fire at the Triangle factory"
-          },
-          {
-            "text": "The state investigates"
-          },
-          {
-            "text": "New safety laws pass"
-          }
+          {"text": "Garment workers walk out on strike."},
+          {"text": "Many shops agree to shorter hours."},
+          {"text": "Fire breaks out at the Triangle factory."},
+          {"text": "The state sends investigators into factories."},
+          {"text": "New safety laws pass."}
         ],
         "hints": [
-          "The strike was in 1909.",
-          "The investigation came because of the fire."
+          "How long before the fire did some of its workers walk the picket line?",
+          "What did the investigators have to do before the lawmakers could act?"
         ]
       },
       {

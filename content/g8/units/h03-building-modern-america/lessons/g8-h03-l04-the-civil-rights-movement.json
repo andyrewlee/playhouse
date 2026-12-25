@@ -127,7 +127,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 10,
     "screens": [
       {
         "type": "show",
@@ -143,138 +143,104 @@
       },
       {
         "type": "choose",
-        "say": "What is a boycott?",
+        "say": "\"Rosa Parks was tired, so she sat down, and a movement began.\" Which fact does the most to correct this?",
         "options": [
-          {
-            "text": "A fight in the street"
-          },
-          {
-            "text": "A vote in Congress"
-          },
-          {
-            "text": "Refusing to use something to bring about change"
-          }
+          {"text": "She was a seamstress in a department store."},
+          {"text": "A women's council was ready for a boycott."},
+          {"text": "She was arrested on a Thursday."},
+          {"text": "The boycott lasted for 381 days."}
         ],
-        "answer": 2,
+        "answer": 1,
         "hints": [
-          "What did people in Montgomery stop doing?",
-          "They stayed off the buses."
+          "What does the sentence say started it all?",
+          "Which fact shows that something was ready before she was arrested?"
         ]
       },
       {
         "type": "choose",
-        "say": "Why could the Montgomery boycott start only four days after Rosa Parks was arrested?",
-        "options": [
-          {
-            "text": "The mayor asked for it"
-          },
-          {
-            "text": "Women in the city had already planned for one"
-          },
-          {
-            "text": "The buses had broken down"
-          }
-        ],
-        "answer": 1,
+        "say": "A car pool has 60 cars. Each takes 5 people and makes 3 trips in a morning. 1,500 people need to get to work. How many must find another way?",
+        "options": [{"text": "300"}, {"text": "1,200"}, {"text": "900"}, {"text": "600"}],
+        "answer": 3,
         "hints": [
-          "Who typed the leaflet that same night?",
-          "The Women's Political Council had warned the mayor the year before."
+          "How many can all the cars carry in one trip? And in three?",
+          "How many people are left?"
         ]
       },
       {
         "type": "sort",
-        "say": "Which tool pushed whom?",
-        "bins": [
-          {
-            "text": "Pushed the bus company"
-          },
-          {
-            "text": "Pushed the courts"
-          }
-        ],
+        "say": "Whom does each tool push the hardest?",
+        "bins": [{"text": "The bus company"}, {"text": "Judges"}, {"text": "Lawmakers"}],
         "items": [
-          {
-            "text": "thousands of people walk",
-            "bin": 0
-          },
-          {
-            "text": "four women sue the city",
-            "bin": 1
-          },
-          {
-            "text": "riders stop paying fares",
-            "bin": 0
-          },
-          {
-            "text": "lawyers argue about the Constitution",
-            "bin": 1
-          }
+          {"text": "People write to their senators.", "bin": 2},
+          {"text": "Thousands of people walk to work.", "bin": 0},
+          {"text": "Lawyers compare the bus case with a school case.", "bin": 1},
+          {"text": "Four women say that the bus laws break the Constitution.", "bin": 1},
+          {"text": "New voters say that they will remember in November.", "bin": 2},
+          {"text": "Riders share cabs and don't pay fares.", "bin": 0}
         ],
         "hints": [
-          "Which ones cost the company money?",
-          "A judge listens to a case."
+          "Who loses money when nobody rides?",
+          "Who has to decide a case? Who has to win an election?"
         ]
       },
       {
         "type": "choose",
-        "say": "A car pool has 20 cars. Each carries 4 people and makes 2 trips. How many people can it move?",
+        "say": "Why did Jo Ann Robinson keep out of the photographs, and what did that do to the history?",
         "options": [
-          {
-            "text": "160"
-          },
-          {
-            "text": "80"
-          },
-          {
-            "text": "26"
-          }
+          {"text": "She could lose her job, and few knew her part."},
+          {"text": "She had left the city, so others did the work."},
+          {"text": "She disliked cameras, and it made no difference."},
+          {"text": "She wanted the mayor to get the credit."}
         ],
         "answer": 0,
         "hints": [
-          "First work out one trip for all the cars.",
-          "20 times 4 is 80, and there are 2 trips."
+          "Whose paper and machine had she used that night?",
+          "If the record leaves someone out, what will the books say later?"
         ]
       },
       {
         "type": "choose",
-        "say": "In 1977, disabled protesters stayed in a government office for 26 days. How was that like Montgomery?",
+        "say": "In 1977, disabled protesters stayed in a government office for 26 days. What is the best comparison with Montgomery?",
         "options": [
-          {
-            "text": "Both were about buses"
-          },
-          {
-            "text": "Both took planning and people who stuck with it"
-          },
-          {
-            "text": "Both were over in a day"
-          }
+          {"text": "Both asked for a new law to be written."},
+          {"text": "Both kept away from something in order to push a company."},
+          {"text": "Both ended when the Supreme Court ruled."},
+          {"text": "Both needed planning and people who wouldn't give up."}
         ],
-        "answer": 1,
+        "answer": 3,
         "hints": [
-          "Think of what it takes to last for weeks.",
-          "Someone had to arrange food, just as someone arranged cars."
+          "In which one did people stay away, and in which one did they stay in?",
+          "What does it take to keep going for weeks or months?"
         ]
       },
       {
         "type": "order",
         "say": "Put these in order, first to last.",
         "items": [
-          {
-            "text": "Claudette Colvin is arrested"
-          },
-          {
-            "text": "Rosa Parks is arrested"
-          },
-          {
-            "text": "The boycott begins"
-          },
-          {
-            "text": "The Supreme Court rules on the buses"
-          }
+          {"text": "Robinson warns the mayor in a letter."},
+          {"text": "Claudette Colvin is arrested."},
+          {"text": "Rosa Parks is arrested."},
+          {"text": "The boycott begins."},
+          {"text": "Black riders sit where they like on the buses."}
         ],
         "hints": [
-          "One arrest came nine months before the famous one.",
-          "The ruling came near the end of the boycott."
+          "Which one shows that the problem was known in 1954?",
+          "How many days went by between the famous arrest and the first empty buses?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Some students want a safer crossing. They plan to start with a boycott of the town library. What is the best advice?",
+        "options": [
+          {"text": "Go ahead, since a boycott worked in Montgomery."},
+          {"text": "Give up, because students can't vote."},
+          {"text": "Collect facts and ask the council that runs the roads."},
+          {"text": "Wait until somebody else does something."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Who has the power to put in a crossing? Would this push them?",
+          "What had the women in Montgomery already tried before the boycott?"
         ]
       },
       {

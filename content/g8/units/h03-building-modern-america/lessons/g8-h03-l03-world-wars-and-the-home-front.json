@@ -128,7 +128,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 10,
     "screens": [
       {
         "type": "show",
@@ -144,138 +144,113 @@
       },
       {
         "type": "choose",
-        "say": "Executive Order 9066 let the army remove any or all persons from an area. Who was forced out?",
+        "say": "Executive Order 9066 said that \"any or all persons\" could be kept out of an area. It named no group. How do we know who was really removed?",
         "options": [
-          {
-            "text": "Soldiers"
-          },
-          {
-            "text": "About 120,000 people of Japanese descent"
-          },
-          {
-            "text": "Everyone in California"
-          }
+          {"text": "The order's title says so."},
+          {"text": "Lists, photographs and letters show it."},
+          {"text": "We can't know, since the order doesn't say."},
+          {"text": "The army announced that it was everyone."}
         ],
         "answer": 1,
         "hints": [
-          "The order didn't name them.",
-          "Think of the Mochida family, waiting for the bus."
+          "What does the wording hide?",
+          "Who would have written down the names and numbers? Who could tell what happened to them?"
         ]
       },
       {
         "type": "choose",
-        "say": "An order in 1941 banned discrimination in defense jobs. Which source would best show whether it worked?",
+        "say": "Order 8802 banned discrimination in defense jobs. You want to know whether it worked at one aircraft plant. Which source would you look for first?",
         "options": [
-          {
-            "text": "The order itself"
-          },
-          {
-            "text": "A recruiting poster"
-          },
-          {
-            "text": "Factory hiring lists from 1942 and 1943"
-          }
+          {"text": "the president's speech about the order"},
+          {"text": "a poster that says \"We can do it\""},
+          {"text": "a map of the town"},
+          {"text": "the plant's hiring lists, before and after"}
         ],
-        "answer": 2,
+        "answer": 3,
         "hints": [
-          "The order tells you what was promised.",
-          "You need a record of who was really hired."
+          "Which sources tell you what was promised, and which tell you what was done?",
+          "What would you need to compare?"
         ]
       },
       {
         "type": "sort",
-        "say": "Would this source be better for facts about many people, or for one person's feelings?",
+        "say": "Which source would answer each question best?",
         "bins": [
-          {
-            "text": "Many people"
-          },
-          {
-            "text": "One person's feelings"
-          }
+          {"text": "A payroll list"},
+          {"text": "A diary or a letter"},
+          {"text": "A law or an order"}
         ],
         "items": [
-          {
-            "text": "a census table",
-            "bin": 0
-          },
-          {
-            "text": "a private diary",
-            "bin": 1
-          },
-          {
-            "text": "a payroll list",
-            "bin": 0
-          },
-          {
-            "text": "a letter home",
-            "bin": 1
-          }
+          {"text": "What punishment did the rules set?", "bin": 2},
+          {"text": "Who had the power to move people out?", "bin": 2},
+          {"text": "Was she afraid on her first day?", "bin": 1},
+          {"text": "Why did he decide to leave the farm?", "bin": 1},
+          {"text": "Were welders paid more than cleaners?", "bin": 0},
+          {"text": "How many women did the plant hire in 1943?", "bin": 0}
         ],
         "hints": [
-          "Numbers and lists cover a lot of people.",
-          "Who would tell a list that they're scared?"
+          "Is the question about numbers, feelings or rules?",
+          "Which of these would write down a feeling? Which would never do that?"
         ]
       },
       {
         "type": "choose",
-        "say": "Why were Dorothea Lange's photographs locked away?",
+        "say": "The army hired Dorothea Lange, and then it locked her photographs away until the war was over. What does that suggest?",
         "options": [
-          {
-            "text": "They made the removal look unjust"
-          },
-          {
-            "text": "They were out of focus"
-          },
-          {
-            "text": "She asked for them back"
-          }
-        ],
-        "answer": 0,
-        "hints": [
-          "Who hired her, and what did it hope to show?",
-          "Her pictures showed neighbors, not enemies."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Goldin found that over half of married women working in 1950 had already worked in 1940. Which view does that support?",
-        "options": [
-          {
-            "text": "The war changed everything for women"
-          },
-          {
-            "text": "No women worked before the war"
-          },
-          {
-            "text": "The war's direct effect was smaller than many think"
-          }
+          {"text": "The pictures were of poor quality."},
+          {"text": "She had asked for them to be kept private."},
+          {"text": "They showed what officials wanted hidden."},
+          {"text": "There was no room to store them anywhere else."}
         ],
         "answer": 2,
         "hints": [
-          "Were those women brought in by the war?",
-          "If they were already working, something besides the war explains it."
+          "What did people see in the faces of the Mochida family?",
+          "How would that fit with calling these people a danger?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Over half of the married women who were working in 1950 had already been working in 1940. Whose argument does this help, and why?",
+        "options": [
+          {"text": "Chafe's, because it shows a turning point"},
+          {"text": "Chafe's, because it shows that women liked their jobs"},
+          {"text": "neither, because it's only a number"},
+          {"text": "Goldin's, because the war didn't bring them in"}
+        ],
+        "answer": 3,
+        "hints": [
+          "Were these women already working before the war began?",
+          "So what can't have been the thing that first got them a job?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "James Thompson asked, \"Should I sacrifice my life to live half American?\" What made this so hard for the country to answer?",
+        "options": [
+          {"text": "Most Americans didn't want to fight."},
+          {"text": "He didn't want to serve in the army."},
+          {"text": "It fought for freedom abroad and denied it at home."},
+          {"text": "His letter was printed in a newspaper."}
+        ],
+        "answer": 2,
+        "hints": [
+          "What did leaders say that the war was for?",
+          "What kind of army would he have served in?"
         ]
       },
       {
         "type": "order",
         "say": "Put a researcher's steps in order.",
         "items": [
-          {
-            "text": "Look closely at a source"
-          },
-          {
-            "text": "Ask what it leaves out"
-          },
-          {
-            "text": "Choose a source that might know"
-          },
-          {
-            "text": "Compare the two"
-          }
+          {"text": "Look closely at one source."},
+          {"text": "Ask what it can't tell you."},
+          {"text": "Think of who else would know."},
+          {"text": "Find that second source."},
+          {"text": "Compare the two, and ask a new question."}
         ],
         "hints": [
           "What do you do before you ask a question?",
-          "You can't compare until you have a second source."
+          "Can you compare before you have two?"
         ]
       },
       {

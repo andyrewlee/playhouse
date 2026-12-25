@@ -155,7 +155,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 10,
     "screens": [
       {
         "type": "show",
@@ -171,138 +171,103 @@
       },
       {
         "type": "choose",
-        "say": "Unemployment was about 3 percent in 1929 and about 25 percent in 1933. What does 25 percent mean?",
-        "options": [
-          {
-            "text": "25 people had no job"
-          },
-          {
-            "text": "About one worker in four had no job"
-          },
-          {
-            "text": "Work was 25 percent harder"
-          }
-        ],
-        "answer": 1,
+        "say": "In 1933, about 25 percent of workers were unemployed. In a town with 8,000 workers, about how many had no job?",
+        "options": [{"text": "2,000"}, {"text": "320"}, {"text": "25"}, {"text": "6,000"}],
+        "answer": 0,
         "hints": [
-          "Percent means out of a hundred.",
-          "25 out of 100 is the same as one out of four."
+          "How many out of every hundred is that?",
+          "What is a quarter of 8,000?"
         ]
       },
       {
         "type": "choose",
-        "say": "Prices are falling across the whole country. What is that called?",
+        "say": "A farmer owes $900. Wheat falls from 90 cents a bushel to 30 cents. What happens to her debt?",
         "options": [
-          {
-            "text": "Inflation"
-          },
-          {
-            "text": "Growth"
-          },
-          {
-            "text": "Deflation"
-          }
+          {"text": "It gets lighter: 300 bushels in place of 1,000."},
+          {"text": "It stays the same: 1,000 bushels both times."},
+          {"text": "It gets heavier: 3,000 bushels in place of 1,000."},
+          {"text": "It disappears, because prices fell."}
         ],
         "answer": 2,
         "hints": [
-          "Inflation blows prices up. What lets the air out?",
-          "It starts with de, as in decrease."
+          "Does the number of dollars on the loan change?",
+          "How many bushels does she need to sell at 90 cents? And at 30 cents?"
         ]
       },
       {
         "type": "sort",
-        "say": "Who is hurt most by fast-rising prices, and who by falling prices?",
-        "bins": [
-          {
-            "text": "Rising prices"
-          },
-          {
-            "text": "Falling prices"
-          }
-        ],
+        "say": "Prices are rising fast. Who is hurt, and who may be better off?",
+        "bins": [{"text": "Hurt"}, {"text": "May be better off"}],
         "items": [
-          {
-            "text": "someone with cash savings in a jar",
-            "bin": 0
-          },
-          {
-            "text": "a farmer with a big loan",
-            "bin": 1
-          },
-          {
-            "text": "a worker whose pay never changes",
-            "bin": 0
-          },
-          {
-            "text": "a shop with shelves of goods bought last year",
-            "bin": 1
-          }
+          {"text": "a family with a house loan and pay that keeps up", "bin": 1},
+          {"text": "a farmer who owes money and sells corn", "bin": 1},
+          {"text": "someone who lent a friend $500", "bin": 0},
+          {"text": "a retired person with cash in a jar", "bin": 0},
+          {"text": "a clerk whose pay hasn't changed for years", "bin": 0}
         ],
         "hints": [
-          "Ask what each person's money or goods will be worth next year.",
-          "A loan stays the same size when prices fall, but it takes more crops to pay it."
+          "What will each person's money buy next year?",
+          "Is it good or bad to owe a fixed amount when everything costs more?"
         ]
       },
       {
         "type": "order",
-        "say": "Put the chain in order.",
+        "say": "How did fear spread through the economy? Put the chain in order.",
         "items": [
-          {
-            "text": "People fear for their jobs"
-          },
-          {
-            "text": "They spend less"
-          },
-          {
-            "text": "Shops sell less"
-          },
-          {
-            "text": "Shops let workers go"
-          }
+          {"text": "People worry about their jobs."},
+          {"text": "They put off buying coats and cars."},
+          {"text": "Shops sell less."},
+          {"text": "Shops and factories let workers go."},
+          {"text": "More people have nothing to spend."}
         ],
         "hints": [
           "What does a worried person do first?",
-          "One person's spending is another person's pay."
+          "Whose pay comes from somebody else's spending?"
         ]
       },
       {
         "type": "choose",
-        "say": "A bank is healthy, but a rumor makes everyone want their money today. What happens?",
+        "say": "A bank is sound, but a rumor sends all its customers to the door on one day. Why can't it pay them?",
         "options": [
-          {
-            "text": "It can't pay everyone at once"
-          },
-          {
-            "text": "It pays everyone easily"
-          },
-          {
-            "text": "The rumor has no effect"
-          }
+          {"text": "Most of the money is out on loan."},
+          {"text": "The president has told it to close."},
+          {"text": "It has made bad loans and lost the money."},
+          {"text": "Banks are allowed to keep what people put in."}
         ],
         "answer": 0,
         "hints": [
-          "Does a bank keep all your money in a drawer?",
-          "Most of it has been lent out."
+          "What does a bank do with your money on an ordinary day?",
+          "How quickly can a barn be turned back into cash?"
         ]
       },
       {
         "type": "choose",
-        "say": "Unemployment fell from 1933 to 1937. What is the most careful conclusion?",
+        "say": "Unemployment fell from 24.9 percent in 1933 to 14.3 in 1937, then rose to 19.0 in 1938. Which claim do these numbers support?",
         "options": [
-          {
-            "text": "The New Deal did nothing"
-          },
-          {
-            "text": "The New Deal ended the Depression alone"
-          },
-          {
-            "text": "Things improved, but we need more evidence on why"
-          }
+          {"text": "The New Deal ended the Depression."},
+          {"text": "Things got better, then slipped."},
+          {"text": "The New Deal had no effect at all."},
+          {"text": "Prices went up in 1938."}
         ],
-        "answer": 2,
+        "answer": 1,
         "hints": [
-          "Can one graph show a cause?",
-          "Several things changed in the same years."
+          "Which of these claims only says what the numbers say?",
+          "Do the numbers tell you why something changed?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Social Security and the new union law of 1935 left out farm workers and household workers. Why does a historian point that out?",
+        "options": [
+          {"text": "Many of them were Black or Mexican American."},
+          {"text": "There were very few of them at the time."},
+          {"text": "These workers didn't pay any attention to the laws."},
+          {"text": "They already had pensions of their own."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Who did most of that work in the South and the Southwest?",
+          "If a law helps \"workers\", how do you find out which workers it reached?"
         ]
       },
       {
