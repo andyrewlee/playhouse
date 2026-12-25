@@ -30,6 +30,7 @@ About 10 minutes.
 - Hot water from the tap. **Adult only:** pour it. Tap-hot is enough; don't use boiling water, which can crack glass.
 - Plastic wrap, a small zip bag of ice, and a flashlight.
 - A few sprigs of moss or grass, paper and four colored pencils.
+- A globe or a world map for Day 2.
 
 ## Questions to ask
 

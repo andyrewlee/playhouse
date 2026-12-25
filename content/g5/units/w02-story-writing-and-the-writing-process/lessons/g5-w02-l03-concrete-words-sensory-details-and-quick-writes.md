@@ -15,7 +15,7 @@ About 6 minutes.
 - Without your child seeing, put 4 kitchen things with a strong smell, sound or feel into a paper bag: a lemon, a cinnamon stick, a small box of rice and a dry sponge work well.
 - Write this on a sheet of paper: "I went into the kitchen. It smelled good. There was stuff on the counter. My brother was doing something weird."
 - Write 8 vague sentences on index cards for the Vague word swap race, such as "The dog did something," "We had a nice time," "He went to the store," "The food was good."
-- Label a notebook Quick Writes. Set out the unit story draft, Two Hours to Judging, a timer, a colored pencil and lined paper.
+- Label a notebook Quick Writes. Set out the unit story draft, the story Two Hours to Judging from lesson 1, a timer, a colored pencil and lined paper.
 
 ## Questions to ask
 

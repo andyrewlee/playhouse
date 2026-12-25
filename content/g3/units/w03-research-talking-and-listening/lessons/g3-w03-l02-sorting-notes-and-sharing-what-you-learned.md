@@ -14,7 +14,7 @@ About 10 minutes.
 
 - Copy or print A Visit to the Bee Farm (below) in large type.
 - Eight things from the kitchen that sort more than one way, such as an apple, a can of beans, a box of crackers, a banana, a jar of jam, a bag of rice, a lemon and a carrot.
-- The honeybee note cards and your child's own project cards from lesson 1.
+- From lesson 1: the article Honeybees at Work, the honeybee note cards and your child's own project cards.
 - Four category mats, one sheet of paper each, labeled with a marker: Bodies, Homes, Jobs and Food.
 - 10 blank index cards, an envelope labeled Maybe later, lined paper and a pencil.
 
