@@ -175,7 +175,7 @@ Your child writes a rule a reading app could learn from the log, such as "If the
 3. "What does the article tell you that the amendment's words don't?" **Answer:** How it was won, and that many Black and Native American women were still kept from voting for years after 1920.
 4. "Show me two log lines from this unit with a central idea each." **Answer:** Two complete lines your child can explain.
 
-**Mastery:** 3 of 4 correct, including item 1.
+**Mastery:** 3 of 4 correct, including item 1. If not yet, read one section at a time: stop, say it in a sentence, then go on. Do that with a short history piece every other day, play Question Duel and ask item 1 again.
 
 ## Hands-on activities
 

@@ -169,7 +169,7 @@ Write eight headlines about the night on King Street, four slanted toward the Pa
 3. "Fact, opinion or reasoned judgment: 'Two soldiers were found guilty of manslaughter.'" **Answer:** Fact.
 4. "Fact, opinion or reasoned judgment: 'Because their stories conflict, we will probably never know for certain.' How do you know?" **Answer:** Reasoned judgment: a conclusion drawn from the evidence that witnesses disagreed.
 
-**Mastery:** 3 of 4 correct, including item 4.
+**Mastery:** 3 of 4 correct, including item 4. If not yet, ask two things of each sentence: "Could someone check it? Does the writer give evidence and a reason?" Swap each loaded word for a plain one. Play Spin It and ask again.
 
 ## Hands-on activities
 

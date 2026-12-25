@@ -163,7 +163,7 @@ Your child writes a code for the alphabet: A = 01, B = 02, all the way to Z = 26
 3. "Read this aloud and name its structure: 'Because paper was cheaper than parchment, printers used it for most books.'" **Answer:** Cause and effect, signaled by because.
 4. "What does Reformation mean in the article?" **Answer:** A split in the Christian church in western Europe.
 
-**Mastery:** 3 of 4 correct, including item 3.
+**Mastery:** 3 of 4 correct, including item 3. If not yet, ask of each section, "Does it tell when, why or how they differ?" Then find the one word that gives it away. Play Shape Shout a few times and ask item 3 again.
 
 ## Hands-on activities
 

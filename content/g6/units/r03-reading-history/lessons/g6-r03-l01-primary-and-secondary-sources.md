@@ -184,7 +184,7 @@ Explain that most phones can save, inside each photo, the date, the time and the
 3. "Name one thing the letter and the article agree on, and one thing only the article tells." **Answer:** For example, they agree on the word DONE or the week-long trip; only the article tells about the 1867 strike or the Native nations.
 4. "Why does the article know more than the reporter did?" **Answer:** It was written much later, by someone who studied many sources, such as pay records and objects from camps, and could see the effects over decades.
 
-**Mastery:** 3 of 4 correct, with exact quotes in item 2.
+**Mastery:** 3 of 4 correct, with exact quotes in item 2. If not yet, ask only this for a few days: "Was the maker there, at the time?" Old isn't enough. Have your child put a finger on the words they quote. Play Then or Later and ask again.
 
 ## Hands-on activities
 

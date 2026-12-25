@@ -185,7 +185,7 @@ You play a pretend summary machine. Say three summaries of the article out loud 
 3. "Summarize the merchant's letter in two sentences." **Answer:** For example: a merchant tells his mother that he reached the city after a hard, forty-day journey and that silk is costly because the roads east are unsafe. He will wait for spring and asks his brother to collect a debt.
 4. "Show me this week's lines in your reading log. Which one felt just right, and what was its central idea?" **Answer:** At least two complete lines, and a central idea your child can explain.
 
-**Mastery:** 3 of 4 correct, including item 1.
+**Mastery:** 3 of 4 correct, including item 1. If not yet, lay out the section headlines and ask, "Does your sentence cover this one too?" For the summary: "Can you point to it in the text?" Play Summary Squeeze and try again.
 
 ## Hands-on activities
 

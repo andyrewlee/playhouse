@@ -184,7 +184,7 @@ Your child designs a record for one stop using clearly named variables: place_na
 3. "Using the text and the map, why did the Corps need horses from the Shoshone?" **Answer:** The Missouri grew too shallow for boats and the Rocky Mountains were ahead (text), and the map shows the route leaving the river to cross the mountains on land.
 4. "Give one piece of evidence that the Corps depended on Native nations, and name its source." **Answer:** For example, "the Nez Perce people fed them and showed them how to make canoes" (text), or the Mandan and Hidatsa villages beside Fort Mandan (map).
 
-**Mastery:** 3 of 4 correct, including item 3.
+**Mastery:** 3 of 4 correct, including item 3. If not yet, have your child label every answer Text, Map or Table, and ask, "What does another one add?" Trace the route again with a finger. Play Where Am I, Captain?, then ask item 3.
 
 ## Hands-on activities
 

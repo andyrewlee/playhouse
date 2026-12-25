@@ -171,7 +171,7 @@ Your child draws a flowchart that starts at "Bill reaches the President" and end
 3. "A bill passes the House and Senate, and the President vetoes it. What can happen next?" **Answer:** Congress can override with a two-thirds vote in both chambers; otherwise the bill dies.
 4. "Where do most bills stop?" **Answer:** In committee: many are never voted on and die.
 
-**Mastery:** 3 of 4 correct, including item 1.
+**Mastery:** 3 of 4 correct, including item 1. If not yet, walk a coin along the step cards while your child says each step, and don't let it skip the second chamber. Then take two cards away. Play Bill Race and ask item 1 again.
 
 ## Hands-on activities
 
