@@ -209,7 +209,7 @@ Make a table with columns `points_straight`, `specific`, `other_explanations` an
 3. "Which is weaker evidence that Grandma has trouble seeing: the spilled tea or the brochure? Why?" **Answer:** The spilled tea; it could be explained another way, such as being tired or distracted, while the brochure is about low vision and nothing else.
 4. "Why doesn't Grandma want Noor's mother to know? Cite the strongest evidence." **Answer:** She is afraid of losing her independence and being moved out of her home: "She'll have me in one of those places with the bingo and the pudding cups by Christmas" (paragraph 14).
 
-**Mastery:** 3 of 4 correct, including item 2.
+**Mastery:** 3 of 4 correct, including item 2. If not yet, lay two quotes side by side and ask of each, "What else could this mean?" The one with fewer other answers is stronger. Play Knock It Down and ask item 2 again.
 
 ## Hands-on activities
 

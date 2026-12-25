@@ -184,7 +184,7 @@ Your child writes the rules the notes follow (line 1 is the day and time; the me
 3. "Why does Night Shift end with 'clicks shut at six-fifteen'?" **Answer:** It repeats the first line, so the poem is a circle, like a routine that repeats every day.
 4. "How does each structure add to its text's meaning? Give one difference." **Answer:** For example: the notes use two voices and gaps, so the reader pieces together a funny week in which Eli grows up and ends up caring for Mom; the poem uses one voice and a circle, so it feels quiet and lonely and shows a pattern that keeps repeating.
 
-**Mastery:** 3 of 4 correct, including item 4.
+**Mastery:** 3 of 4 correct, including item 4. If not yet, cover what happens and ask only, "Who is talking, in what order, and how does it end?" Then, "What does that do to you as a reader?" Play Reshape it and ask item 4 again.
 
 ## Hands-on activities
 

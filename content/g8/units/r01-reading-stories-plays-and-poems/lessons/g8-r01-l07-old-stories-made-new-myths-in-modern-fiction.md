@@ -187,7 +187,7 @@ Your child writes a credits file with four parts: SOURCE (where the borrowed mat
 3. "Name one important change the modern author made to the myth, and explain why it matters." **Answer:** For example: Kai survives and learns, so the story becomes about learning limits instead of only punishment; or the blame is shared by Dad, Coach Dale and the scouts.
 4. "State a theme of Ninety-Two and show where it appears at the beginning and the end." **Answer:** For example, "Talent needs limits." Beginning: Dad's rules and "Knowing when to stop is the hard part." End: Kai leaves the radar gun in the backpack and throws a pitch "nobody measured."
 
-**Mastery:** 3 of 4 correct, including item 3.
+**Mastery:** 3 of 4 correct, including item 3. If not yet, lay the two endings side by side and ask, "What does Kai get that Icarus doesn't? So what is the new story saying?" Play Myth remix and ask item 3 again.
 
 ## Hands-on activities
 

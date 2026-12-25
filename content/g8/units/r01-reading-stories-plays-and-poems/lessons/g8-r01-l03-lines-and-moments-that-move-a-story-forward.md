@@ -199,7 +199,7 @@ Your child writes Ana's decisions as compound conditionals, such as: IF the mone
 3. "Which moment most strongly provokes Ana's decision to return the envelope? Cite it." **Answer:** Mrs. Petrova searching and saying the landlord warned her ("one more time late, and then..."), or Ana remembering her hand on the dryer "the way you'd check a sleeping baby's forehead."
 4. "What does Ana's counting of the money set in motion?" **Answer:** She finds forty dollars missing, which reveals Javi took it and leads him to put the two twenties back.
 
-**Mastery:** 3 of 4 correct, including item 3.
+**Mastery:** 3 of 4 correct, including item 3. If not yet, stand up a domino for the line and ask, "What falls next because of it? If it were missing, would Ana still decide?" Play Line swap and ask items 1 and 3 again.
 
 ## Hands-on activities
 

@@ -226,7 +226,7 @@ Your child makes a world model table with three rows (Who is the inspector? Who 
 3. "How does the dropped bread create suspense?" **Answer:** We know the inspector is watching through the kitchen window while Uncle Farid only worries about the dining room, so we wait nervously to see what he does with the bread.
 4. "How faithful is the filmed version's opening to the script, and was it a good choice?" **Answer:** Not faithful: it cuts the moment when the audience sees the badge. A strong answer says this removes the dramatic irony, so Lena's lines and the bread scene lose their humor and suspense, and judges the choice with a reason.
 
-**Mastery:** 3 of 4 correct, including item 4.
+**Mastery:** 3 of 4 correct, including item 4. If not yet, reread the first stage direction and ask before each line, "What do we know that they don't? Does that make you laugh, or worry?" Play Two Meanings and ask items 2 and 3 again.
 
 ## Hands-on activities
 

@@ -205,7 +205,7 @@ You play a translating robot that knows only dictionary meanings. Your child rea
 4. "How does the tone of Sisyphus at the Laundromat change, and which words change it?" **Answer:** It moves from weary ("rolls the stone," "heavy as wet sand," the stone rolling back down) to warm and admiring at line 11 ("I don't have to imagine"), with gentle images like "smooth it with her palm the way you'd calm a dog" and "hum."
 5. "Read the poem aloud." **Answer:** Reads all 16 lines with help on no more than two words, and lets the voice become softer and warmer from line 11 on.
 
-**Mastery:** 4 of 5 correct, including item 2.
+**Mastery:** 4 of 5 correct, including item 2. If not yet, tell the old story in two sentences and ask, "Who is the giant here? So what does that make you expect?" Play Nicer Word Wins for feeling words, then ask items 1 and 2 again.
 
 ## Hands-on activities
 

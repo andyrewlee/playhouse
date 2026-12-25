@@ -191,7 +191,7 @@ Your child writes pseudocode such as: FOR each sentence in the summary: IF it co
 3. "How does Wes change between the beginning and the end? Cite both." **Answer:** At first he refuses: "Not Penny" and hides her. At the end he sells her himself and unbuckles her halter, picturing her "drinking as much as she wanted."
 4. "Summarize the story in four sentences, with no opinions." **Answer:** In a drought, the Harlans must sell half their herd, including Wes's heifer Penny. Wes hides her and hauls water to her until the well runs dry and she gets thin. His dad tells him he can't love her into having water. Wes sells her to a rancher whose land still has water. No opinion words.
 
-**Mastery:** 3 of 4 correct, including item 1.
+**Mastery:** 3 of 4 correct, including item 1. If not yet, write "The story says that sometimes..." and have your child finish it with no names in it. Then ask, "What did the drought force Wes to do?" Play Weather Swap and ask items 1 and 2 again.
 
 ## Hands-on activities
 
