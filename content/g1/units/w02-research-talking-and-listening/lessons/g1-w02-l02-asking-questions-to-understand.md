@@ -89,7 +89,7 @@ Read each item aloud. Your child answers or asks out loud.
 4. Kid. "What is a kid?" (A baby goat.)
 5. Answers vary. "What did you see?" or "Where was it?"
 6. Answers vary. Two of "Where are we going?", "What will we do?", "Who is coming?" or "When do we leave?"
-7. Answers vary. For example, "What does hollow mean?" (Empty inside.)
+7. Answers vary. For example, "What does hollow mean?" (Empty inside.) If every word is clear to them, a question that finds out more counts: "What kind of bird?"
 8. Answers vary. Four questions with different question words, and a retelling that uses your answers.
 
 **In the app:** The game sorts questions the way the sideways thumb does: which ones clear up confusion, and which ones find out more. Your child picks questions that stay on the speaker's topic and asks you two questions out loud. Mark the spoken screen yourself with Got it or Not yet.
@@ -129,7 +129,7 @@ Your child sits at the "helper desk". You arrive with a fuzzy problem: "My compu
 ## Quick check
 
 1. Say: "Please hand me that thing." **Answer:** Your child asks which thing you mean.
-2. Read: "The owl is nocturnal, so it sleeps all day." "Is any word confusing? Ask me." **Answer:** "What does nocturnal mean?"
+2. Read: "The owl is nocturnal, so it sleeps all day." "Is any word confusing? Ask me." **Answer:** "What does nocturnal mean?" If they know it already, let them tell you, then try "The soup was tepid, so we heated it up."
 3. Say: "I went somewhere special yesterday." "Ask me two questions to find out more." **Answer:** Answers vary. Two questions about the place, such as "Where did you go?" and "What did you do there?"
 4. "Which question word asks about a time?" **Answer:** When.
 5. Bonus. "Why is it smart to ask a question when you're confused?" **Answer:** So you understand, and so you don't guess wrong.

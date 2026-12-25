@@ -54,7 +54,7 @@ Now it is a frog! A grown frog can live on land and in water. It breathes air. A
 
 **Say:** "Did you see or do this yourself? Then you can remember it. Is it about something you haven't seen? Then we look in a source."
 
-**Your child:** Puts the Saturday and toothbrush questions under Remember it. Some children put sharks there too ("Sharks eat people!"). Ask "Have you watched a shark eat? Then where would that answer come from?" Their frog wonders all go under Look it up.
+**Your child:** Puts the Saturday and toothbrush questions under Remember it. Some children put sharks there too ("Sharks eat people!"). Ask "Have you watched a shark eat? Then where would that answer come from?" A child who has read a lot may say, "Spiders have eight legs, I remember it." They're right to. Ask, "Where did you find out?" and put the note between the two cards: they looked it up once, and now they remember. Their frog wonders all go under Look it up.
 
 ### Step 3. Hunt: answers in From Egg to Frog (6 min)
 
@@ -96,7 +96,7 @@ Read each item aloud. Your child answers out loud. Have From Egg to Frog ready.
 **Answer key:**
 
 1. Remember it.
-2. Look it up.
+2. Look it up. "I remember, I read it" is fine too, if they can say where.
 3. (a).
 4. As a tiny egg in a pond.
 5. The back legs.
