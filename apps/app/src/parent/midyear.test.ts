@@ -141,6 +141,21 @@ describe("in Grade 1, reading at Grade 3", () => {
 	})
 })
 
+describe("in Pre-K 4, counting like a first grader", () => {
+	const has = { math: "k3", phonics: "k1", language: "k1" } as const
+	const { settings, line } = placed("k2", has, "2026-09-07")
+	test("the check says where that lesson is, as Today has none from another grade", () => {
+		expect(settings.current.level).toBe("k2")
+		expect(line("math")).toContain("open it from All lessons")
+	})
+	test("and Today doesn't teach counting to 20 meanwhile", () => {
+		const { days } = live(settings, "2026-09-07", "2026-12-18")
+		const taught = lessonsOf(days.flatMap((d) => d.keys)).map((k) => courseLesson(k.split(":")[0]!))
+		expect(taught.length).toBeGreaterThan(50)
+		expect(taught.filter((l) => l?.strand === "math")).toEqual([])
+	})
+})
+
 describe("back after five weeks away", () => {
 	test("the list goes on where it stopped, no longer than before", () => {
 		const settings = withSetup(DEFAULT_SETTINGS, { level: "g2", age: 7 })

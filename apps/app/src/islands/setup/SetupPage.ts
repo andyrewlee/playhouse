@@ -185,7 +185,7 @@ export function strandLine(
 			? `${lead} That's ahead of the rest of their reading and writing, which starts in ${levelName(english)}. The ${levelName(english)} word lessons come last, as review.`
 			: `${lead} That's ahead of their word reading. The two are taught together, so both start in ${levelName(english)}.`
 	if (cmp > 0)
-		return `${lead} That's ahead of ${levelName(level)}, so its ${levelName(level)} lessons come last, as review.`
+		return `${lead} That's ahead of ${levelName(level)}, so Today leaves it out: open it from All lessons. The ${levelName(level)} lessons on this come last, as review.`
 	if (cmp < 0)
 		return `${lead} That's before ${levelName(level)}, so these lessons start at the beginning of ${levelName(level)}. The earlier ones are there if it feels hard.`
 	return lead

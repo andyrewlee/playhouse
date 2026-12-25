@@ -105,6 +105,38 @@ describe("the year's tracks", () => {
 		}
 	})
 
+	test("before Kindergarten the starting check is followed: what a child knows comes last, and letters and numbers keep taking turns", () => {
+		for (const [id, math] of [
+			["k1", "k1-u05-m1"],
+			["k2", "k2-u04-l05"],
+			["k2", "g1-m01-l01"],
+		] as const) {
+			const plain = childTracks(level(id), {})[0]!.steps
+			const steps = childTracks(level(id), { strands: { math } })[0]!.steps
+			expect(steps.map((s) => s.key).sort()).toEqual(plain.map((s) => s.key).sort())
+			const strand = new Map(
+				level(id)
+					.units.flatMap((u) => u.lessons)
+					.map((l) => [l.id, l.strand]),
+			)
+			const isMath = (s: (typeof steps)[number]) => strand.get(s.lessonId ?? "") === "math"
+			const first = steps.find(isMath)!
+			if (math.startsWith(id)) {
+				expect(first.lessonId).toBe(math)
+				// both in the first week, though the letters start in Unit 1
+				expect(steps.indexOf(first)).toBeLessThan(5)
+				expect(steps.findIndex((s) => !isMath(s))).toBeLessThan(5)
+			} else
+				// all of the grade's math is known: it waits until everything else has been taught
+				expect(steps.slice(steps.indexOf(first)).every((s) => !s.lessonId || isMath(s))).toBe(true)
+			// a unit's check still comes after the last of its lessons
+			for (const [i, s] of steps.entries())
+				if (!s.lessonId && !s.ready)
+					expect(steps.slice(i).some((x) => x.lessonId && x.unitId === s.unitId)).toBe(false)
+			expect(steps.at(-1)?.ready).toBe(id)
+		}
+	})
+
 	test("before Kindergarten a unit's check is a short day of games", () => {
 		for (const id of ["k1", "k2"]) {
 			const steps = tracksOf(level(id))[0]!.steps

@@ -347,12 +347,11 @@ function knownWordsLast(
 function tracksIn(level: CourseLevel, child: Pick<Child, "strands">): Track[] {
 	const titles = new Map(level.units.map((u) => [u.id, u.title]))
 	const skip = (l: CourseLesson) => isExtraLesson(l, titles.get(l.unitId))
+	const plan = levelOrder(level).filter((l) => !skip(l))
 	return tracksOf(level, {
 		skip,
-		order: placedFrom(
-			levelOrder(level).filter((l) => !skip(l)),
-			child.strands,
-		),
+		order: placedFrom(plan, child.strands),
+		last: behindStrands(plan, child.strands),
 	}).map((t) => knownWordsLast(t, level, child.strands))
 }
 

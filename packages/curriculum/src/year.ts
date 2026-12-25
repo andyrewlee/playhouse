@@ -290,6 +290,19 @@ function stepsOf(
 	})
 }
 
+/** Letters and numbers by turns, over all of these steps. */
+function takingTurns(lessons: readonly Step[], isMath: (lessonId: string) => boolean): Step[] {
+	const turns = weave(
+		[lessons.filter((s) => !isMath(s.lessonId!)), lessons.filter((s) => isMath(s.lessonId!))],
+		() => true,
+	)
+	// One list is longer, so now and then a lesson meets its own next day: the step after goes between.
+	for (let i = 0; i + 2 < turns.length; i++)
+		if (turns[i]!.lessonId === turns[i + 1]!.lessonId)
+			turns.splice(i + 1, 2, turns[i + 2]!, turns[i + 1]!)
+	return turns
+}
+
 /**
  * Letters and numbers side by side: inside each unit the two take turns, so every week has both, two lessons
  * on one day are never the same one, and a lesson's days fall on different days, which is what makes it stick.
@@ -297,18 +310,42 @@ function stepsOf(
 function sideBySide(steps: readonly Step[], isMath: (lessonId: string) => boolean): Step[] {
 	const units = new Map<string, Step[]>()
 	for (const s of steps) units.set(s.unitId, [...(units.get(s.unitId) ?? []), s])
-	return [...units.values()].flatMap((unit) => {
-		const lessons = unit.filter((s) => s.lessonId)
-		const turns = weave(
-			[lessons.filter((s) => !isMath(s.lessonId!)), lessons.filter((s) => isMath(s.lessonId!))],
-			() => true,
-		)
-		// One list is longer, so now and then a lesson meets its own next day: the step after goes between.
-		for (let i = 0; i + 2 < turns.length; i++)
-			if (turns[i]!.lessonId === turns[i + 1]!.lessonId)
-				turns.splice(i + 1, 2, turns[i + 2]!, turns[i + 1]!)
-		return [...turns, ...unit.filter((s) => !s.lessonId)]
-	})
+	return [...units.values()].flatMap((unit) => [
+		...takingTurns(
+			unit.filter((s) => s.lessonId),
+			isMath,
+		),
+		...unit.filter((s) => !s.lessonId),
+	])
+}
+
+/**
+ * The same for a child whose letters and numbers start in different units: they take turns all the way, so
+ * neither waits weeks for the other, and what the child knows already comes last. A unit's check comes after
+ * the last of its lessons.
+ */
+function sideBySidePlaced(
+	steps: readonly Step[],
+	isMath: (lessonId: string) => boolean,
+	last: ReadonlySet<string>,
+): Step[] {
+	const lessons = steps.filter((s) => s.lessonId)
+	const all = [
+		...takingTurns(
+			lessons.filter((s) => !last.has(s.lessonId!)),
+			isMath,
+		),
+		...takingTurns(
+			lessons.filter((s) => last.has(s.lessonId!)),
+			isMath,
+		),
+	]
+	const ends = new Map(all.map((s) => [s.unitId, s.key]))
+	return all.flatMap((s) =>
+		ends.get(s.unitId) === s.key
+			? [s, ...steps.filter((c) => !c.lessonId && c.unitId === s.unitId)]
+			: [s],
+	)
 }
 
 export interface TracksOptions {
@@ -316,6 +353,8 @@ export interface TracksOptions {
 	readonly skip?: ((lesson: CourseLesson) => boolean) | undefined
 	/** The level's lessons in the order a family meets them, for the levels before Kindergarten. */
 	readonly order?: readonly CourseLesson[] | undefined
+	/** The lessons before the start a placement gave, for the levels before Kindergarten: they come last. */
+	readonly last?: ReadonlySet<string> | undefined
 }
 
 /** The level's tracks. A unit ends with a day for its check: a sit-down one, or games before Kindergarten. */
@@ -334,7 +373,13 @@ export function tracksOf(level: CourseLevel, options: TracksOptions = {}): Track
 		)
 		const math = new Set(lessons.filter((l) => l.strand === "math").map((l) => l.id))
 		// Pre-K 3 already takes letters and numbers by turns; Pre-K 4 lists a unit's letters, then its numbers.
-		const steps = level.id === "k2" ? sideBySide(inOrder, (lesson) => math.has(lesson)) : inOrder
+		const isMath = (lesson: string) => math.has(lesson)
+		const steps =
+			play && options.last?.size
+				? sideBySidePlaced(inOrder, isMath, options.last)
+				: level.id === "k2"
+					? sideBySide(inOrder, isMath)
+					: inOrder
 		// The year ends with one look back over all of it: math after math's last unit, English after English's.
 		const ready = (key: string, session: number, sessions: number, minutes: number): Step => ({
 			key,
