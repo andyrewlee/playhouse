@@ -12,7 +12,7 @@ Adding with negative numbers is where many students start memorizing rules they 
 
 About 10 minutes.
 
-- Make a floor number line: 21 sticky notes (or scraps of paper and tape) numbered −10 to 10, laid in a straight row down a hallway, one big step apart, with 0 in the middle. No room? Use the paper number line from the last lesson and a coin.
+- Make a floor number line: 21 sticky notes (or scraps of paper and tape) numbered −10 to 10, laid in a straight row, one shoe length apart (about 6 meters in all), with 0 in the middle. No room, or no wish to walk it? Use the paper number line from the last lesson and a coin.
 - Write these sums on index cards, one per card: 3 + 4, −3 + 5, 4 + (−7), −2 + (−6), 6 + (−6), −5 + 5, −8 + 3, 2 + (−9).
 - A deck of playing cards with the face cards taken out, for the games (red cards are negative, black are positive, ace is 1).
 - The paper number line, 2 coins, paper and a pencil.
@@ -163,4 +163,4 @@ The dealer flips two cards side by side to make a sum, like red 7 and black 3 fo
 
 ## Connect to life
 
-Signed sums are in the car and on the couch: the parking garage elevator from the hook, the dashboard's outside temperature climbing from −4 °C on the way to school, a video game health bar that drops 30 and then refills 25. When one comes up, ask your child "Where did we start, which way did we move, and how far?" and let them say the sum before anyone checks.
+Signed sums are in the car and on the couch: the parking garage elevator from the hook, the dashboard's outside temperature climbing from −4 °C on a morning drive, a video game health bar that drops 30 and then refills 25. When one comes up, ask your child "Where did we start, which way did we move, and how far?" and let them say the sum before anyone checks.

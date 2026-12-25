@@ -14,8 +14,8 @@ About 15 minutes.
 
 - Cut 30 small squares of paper, about 3 cm each. Mark 15 with + and 15 with −, on two colors of paper if you have them. Keep them in an envelope: they are the tiles for the whole unit.
 - Make the paper number line: a strip about 1 meter long, marked with a ruler every 5 cm from −10 to 10. It is used all unit too.
-- Blow up and tie a balloon. Rubbing works best on a dry day; a wool sweater works if hair doesn't.
-- Draw a big circle on one sheet of paper and label it "balloon". Draw another on a second sheet and label it "hair".
+- Blow up and tie a balloon. Rubbing works best on a dry day. Use a wool or fleece sleeve if your child would rather keep their hair out of it.
+- Draw a big circle on one sheet of paper and label it "balloon". Draw another on a second sheet and label it "hair" (or "sleeve", if that's what you'll rub).
 - Write one story per index card: "earn 20 dollars, then spend 20 dollars"; "climb 15 m, then go down 15 m"; "lose 7 points, then gain 7 points"; "the temperature rises 4 degrees, then falls 4 degrees"; "spend 10 dollars, then spend 10 more"; "spend 10 dollars, then get 8 dollars back".
 - A coin, a paper bag, paper and a pencil.
 
@@ -31,7 +31,7 @@ About 15 minutes.
 
 ### Step 1. Hook: why won't the balloon stick? (4 min)
 
-**Do:** Hold the balloon flat against a wall and let go. It drops. Now rub it quickly on your child's hair, or on a wool sweater, for about 10 seconds and hold it to the wall again. It stays.
+**Do:** Hold the balloon flat against a wall and let go. It drops. Now rub it quickly on your child's hair, or on a wool or fleece sleeve, for about 10 seconds and hold it to the wall again. It stays.
 
 **Say:** "This balloon is full of tiny charged bits, trillions of positive ones and trillions of negative ones. So why did it fall the first time? What did rubbing change?"
 
