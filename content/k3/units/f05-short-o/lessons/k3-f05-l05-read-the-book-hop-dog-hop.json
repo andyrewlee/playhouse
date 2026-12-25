@@ -104,8 +104,8 @@
         "options": [{"text": "to"}, {"text": "go"}, {"text": "dog"}],
         "answer": 1,
         "hints": [
-          "What is the first letter of each word?",
-          "Look for g at the start and o at the end."
+          "What sound do you hear first in go?",
+          "Look for g at the start, then the heart letter o."
         ]
       },
       {
@@ -115,8 +115,8 @@
         "options": [{"text": "can"}, {"text": "cat"}, {"text": "and"}],
         "answer": 0,
         "hints": [
-          "What is the last letter of each word?",
-          "Look for c at the start and n at the end."
+          "Does can have a tricky part, or does every letter say its sound?",
+          "Say all three sounds and listen for the very last one."
         ]
       },
       {
@@ -126,8 +126,8 @@
         "options": [{"picture": "dog"}, {"picture": "dig"}, {"picture": "cat"}],
         "answer": 0,
         "hints": [
-          "What sound does the first letter make?",
-          "Start at the first letter and slide the sounds together."
+          "What sound lives at the middle letter?",
+          "Drive your finger slowly over every letter, then zoom back and say it fast."
         ]
       },
       {
@@ -137,8 +137,8 @@
         "options": [{"picture": "leg"}, {"picture": "lid"}, {"picture": "log"}],
         "answer": 2,
         "hints": [
-          "What sound does the middle letter make?",
-          "Start at the first letter and slide the sounds together."
+          "What sound lives at the middle letter?",
+          "Drive your finger slowly over every letter, then zoom back and say it fast."
         ]
       },
       {
@@ -148,8 +148,8 @@
         "options": [{"picture": "hat"}, {"picture": "hot"}, {"picture": "hut"}],
         "answer": 1,
         "hints": [
-          "What sound does the middle letter make?",
-          "Start at the first letter and slide the sounds together."
+          "What sound lives at the middle letter?",
+          "Drive your finger slowly over every letter, then zoom back and say it fast."
         ]
       },
       {
@@ -159,8 +159,8 @@
         "options": [{"picture": "cat"}, {"picture": "cup"}, {"picture": "cot"}],
         "answer": 2,
         "hints": [
-          "What sound does the middle letter make?",
-          "Start at the first letter and slide the sounds together."
+          "What sound lives at the middle letter?",
+          "Drive your finger slowly over every letter, then zoom back and say it fast."
         ]
       },
       {
@@ -170,8 +170,8 @@
         "options": [{"picture": "hop"}, {"picture": "hat"}, {"picture": "hug"}],
         "answer": 0,
         "hints": [
-          "What sound does the middle letter make?",
-          "Start at the first letter and slide the sounds together."
+          "What sound lives at the middle letter?",
+          "Drive your finger slowly over every letter, then zoom back and say it fast."
         ]
       },
       {

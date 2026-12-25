@@ -127,7 +127,7 @@ You are an answering machine with one rule: a sentence that ends with a question
 |---|---|
 | Puts a period at the end of every sentence, even questions, because a dot is the mark they see most. | Have your child say it out loud and feel their voice rise. 'Did your voice go up? That's asking. Asking gets a hook.' |
 | Puts end marks after every word or at the end of each line. | Read it back together and stop at each mark. 'Is the idea done here? No? Then no stop sign yet.' |
-| Writes the question mark backwards. | Teach it as a candy cane hook facing right, then a dot. Trace it big in the air, then on paper. |
+| Writes the question mark backwards. | "Start on the left, go up and over to the right, curl in, straight down, then a dot." Trace it big in the air, then on paper. |
 
 ## Check for understanding
 

@@ -105,8 +105,8 @@
         "options": [{"text": "see"}, {"text": "we"}, {"text": "my"}],
         "answer": 1,
         "hints": [
-          "What is the first letter of each word?",
-          "Look for w at the start and e at the end."
+          "What sound do you hear first in we?",
+          "Look for w at the start, then the heart letter e."
         ]
       },
       {
@@ -116,8 +116,8 @@
         "options": [{"text": "I"}, {"text": "we"}, {"text": "my"}],
         "answer": 2,
         "hints": [
-          "What is the first letter of each word?",
-          "Look for m at the start and y at the end."
+          "What sound do you hear first in my?",
+          "Look for m at the start, then the heart letter y."
         ]
       },
       {
@@ -133,8 +133,8 @@
           {"text": "My dog can hop.", "bin": 0}
         ],
         "hints": [
-          "What mark is at the very end?",
-          "Does it end with a question mark?"
+          "Does your voice go up or down when you read it?",
+          "Look at the end: is there a stop dot, or a hook?"
         ]
       },
       {
@@ -169,7 +169,7 @@
         "options": [{"text": "."}, {"text": "?"}],
         "answer": 1,
         "hints": [
-          "Does it tell or ask?",
+          "Does your voice go up or down when you read it?",
           "The hook is for asking and the dot is for telling: which one fits?"
         ]
       },
@@ -179,7 +179,7 @@
         "options": [{"text": "."}, {"text": "?"}],
         "answer": 0,
         "hints": [
-          "Does it tell or ask?",
+          "Does your voice go up or down when you read it?",
           "The hook is for asking and the dot is for telling: which one fits?"
         ]
       },
@@ -189,7 +189,7 @@
         "options": [{"text": "."}, {"text": "?"}],
         "answer": 1,
         "hints": [
-          "Does it tell or ask?",
+          "Does your voice go up or down when you read it?",
           "The hook is for asking and the dot is for telling: which one fits?"
         ]
       },

@@ -112,8 +112,8 @@
         "options": [{"text": "see"}, {"text": "like"}, {"text": "I"}],
         "answer": 1,
         "hints": [
-          "What is the first letter of each word?",
-          "Look for l at the start and e at the end."
+          "What sound do you hear first in like?",
+          "Look for l at the start, then the heart part, i and e."
         ]
       },
       {
@@ -123,8 +123,8 @@
         "options": [{"text": "it"}, {"text": "is"}, {"text": "in"}],
         "answer": 1,
         "hints": [
-          "What is the last letter of each word?",
-          "Look for i at the start and s at the end."
+          "What buzzes at the end of is?",
+          "Look for the heart letter: it looks like s but it buzzes."
         ]
       },
       {
@@ -134,8 +134,8 @@
         "options": [{"text": "to"}, {"text": "go"}, {"text": "dog"}],
         "answer": 1,
         "hints": [
-          "What is the first letter of each word?",
-          "Look for g at the start and o at the end."
+          "What sound do you hear first in go?",
+          "Look for g at the start, then the heart letter o."
         ]
       },
       {
@@ -145,8 +145,8 @@
         "options": [{"text": "can"}, {"text": "cat"}, {"text": "and"}],
         "answer": 0,
         "hints": [
-          "What is the last letter of each word?",
-          "Look for c at the start and n at the end."
+          "Does can have a tricky part, or does every letter say its sound?",
+          "Say all three sounds and listen for the very last one."
         ]
       },
       {
@@ -156,8 +156,8 @@
         "options": [{"text": "see"}, {"text": "we"}, {"text": "my"}],
         "answer": 1,
         "hints": [
-          "What is the first letter of each word?",
-          "Look for w at the start and e at the end."
+          "What sound do you hear first in we?",
+          "Look for w at the start, then the heart letter e."
         ]
       },
       {
@@ -233,8 +233,8 @@
         "options": [{"text": "I"}, {"text": "we"}, {"text": "my"}],
         "answer": 2,
         "hints": [
-          "What is the first letter of each word?",
-          "Look for m at the start and y at the end."
+          "What sound do you hear first in my?",
+          "Look for m at the start, then the heart letter y."
         ]
       },
       {
@@ -244,8 +244,8 @@
         "options": [{"text": "go"}, {"text": "the"}, {"text": "to"}],
         "answer": 2,
         "hints": [
-          "What is the first letter of each word?",
-          "Look for t at the start and o at the end."
+          "Which letter has the heart in to?",
+          "Look for t at the start, then the heart letter o."
         ]
       },
       {
