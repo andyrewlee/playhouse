@@ -79,17 +79,16 @@
       {"type": "show", "say": "A good line of fit follows the direction of the dots, with about as many above it as below it all along its length. The miss is the actual value minus the line's value. Smaller misses mean a closer fit.", "show": [{"text": "Follow the direction of the dots"}, {"text": "About half above, half below, all along"}, {"text": "Miss = actual − line's value"}, {"text": "Smaller misses: closer fit"}]},
       {
         "type": "choose",
-        "say": "Two lines are drawn for the same 8 dots. Line A: 4 dots above and 4 below, mixed all along it. Line B: 4 dots above it at the left end and 4 below it at the right end. What is true?",
+        "say": "The same 8 dots are in each plot. Which line fits them best?",
         "options": [
-          {"text": "They fit equally well, because both have 4 above and 4 below."},
-          {"text": "Line B is too low and should move up."},
-          {"text": "Line A fits better. Line B has the wrong slope."},
-          {"text": "Line B fits better, because its dots are in groups."}
+          {"model": {"kind": "scatter", "x": {"name": "x", "max": 10, "step": 2}, "y": {"name": "y", "max": 10, "step": 2}, "points": [{"x": 1, "y": 3}, {"x": 2, "y": 2}, {"x": 3, "y": 5}, {"x": 4, "y": 4}, {"x": 5, "y": 7}, {"x": 6, "y": 6}, {"x": 7, "y": 9}, {"x": 8, "y": 8}], "fit": [{"x": 0, "y": 1}, {"x": 9, "y": 10}]}},
+          {"model": {"kind": "scatter", "x": {"name": "x", "max": 10, "step": 2}, "y": {"name": "y", "max": 10, "step": 2}, "points": [{"x": 1, "y": 3}, {"x": 2, "y": 2}, {"x": 3, "y": 5}, {"x": 4, "y": 4}, {"x": 5, "y": 7}, {"x": 6, "y": 6}, {"x": 7, "y": 9}, {"x": 8, "y": 8}], "fit": [{"x": 0, "y": 5}, {"x": 9, "y": 6}]}},
+          {"model": {"kind": "scatter", "x": {"name": "x", "max": 10, "step": 2}, "y": {"name": "y", "max": 10, "step": 2}, "points": [{"x": 1, "y": 3}, {"x": 2, "y": 2}, {"x": 3, "y": 5}, {"x": 4, "y": 4}, {"x": 5, "y": 7}, {"x": 6, "y": 6}, {"x": 7, "y": 9}, {"x": 8, "y": 8}], "fit": [{"x": 1, "y": 0}, {"x": 10, "y": 9}]}}
         ],
-        "answer": 2,
+        "answer": 0,
         "hints": [
-          "Where are Line B's dots: mixed, or at the two ends?",
-          "Lay a pencil on the table as Line B. Would sliding it or turning it help?"
+          "For each line, are there dots on both sides of it?",
+          "Look at the two ends. Are the dots mixed above and below there too, or all on one side?"
         ]
       },
       {

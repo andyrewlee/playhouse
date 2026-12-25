@@ -79,9 +79,10 @@
       {"type": "show", "say": "To compare groups of different sizes, divide each cell by its row total to get percents. If the percents are very different from row to row, the variables are associated. If they are about the same, there is no association.", "show": [{"text": "Relative frequency = cell ÷ total"}, {"text": "Each row's percents add to 100%"}, {"text": "Very different percents: association"}, {"text": "About the same percents: no association"}]},
       {
         "type": "choose",
-        "say": "30 students live close to school, and 24 of them walk. 50 live far away, and 8 of them walk. What percent of the students who live close walk?",
+        "say": "What percent of the students who live close walk?",
         "options": [{"text": "24%"}, {"text": "75%"}, {"text": "80%"}, {"text": "30%"}],
         "answer": 2,
+        "look": {"model": {"kind": "table", "head": ["", "walk", "don't walk", "total"], "rows": [["live close", "24", "6", "30"], ["live far", "8", "42", "50"], ["total", "32", "48", "80"]]}},
         "hints": [
           "Which group is the question about? How many are in it?",
           "What part of that group walks? Do you divide by all 80, or by that group?"
@@ -89,11 +90,12 @@
       },
       {
         "type": "choose",
-        "say": "30 students live close to school, and 24 of them walk. 50 live far away, and 8 of them walk. What percent of the walkers live close?",
+        "say": "What percent of the students who walk live close?",
         "options": [{"text": "80%"}, {"text": "75%"}, {"text": "30%"}, {"text": "16%"}],
         "answer": 1,
+        "look": {"model": {"kind": "table", "head": ["", "walk", "don't walk", "total"], "rows": [["live close", "24", "6", "30"], ["live far", "8", "42", "50"], ["total", "32", "48", "80"]]}},
         "hints": [
-          "\"Of the walkers\": which students are in this group?",
+          "\"Of the students who walk\": which students are in this group?",
           "How many walkers are there in all? How many of them live close?"
         ]
       },
@@ -129,7 +131,7 @@
       },
       {
         "type": "debug",
-        "say": "Mia uses this table: dog owners, 9 walk and 2 don't; no dog, 2 walk and 7 don't. Tap the line with the first mistake.",
+        "say": "Mia uses this table to compare people with and without dogs. Tap the line with the first mistake.",
         "steps": [
           {"text": "There are 11 dog owners and 9 people without dogs."},
           {"text": "The part of dog owners who walk is 9 ÷ 20 = 45%."},
@@ -138,6 +140,7 @@
         ],
         "wrong": 1,
         "fix": {"text": "The group is the 11 dog owners, so divide by 11: 9 ÷ 11 is about 82%."},
+        "look": {"model": {"kind": "table", "head": ["", "walk", "don't walk"], "rows": [["dog", "9", "2"], ["no dog", "2", "7"]]}},
         "hints": [
           "For each percent, which group is it about?",
           "Which total counts only that group?"

@@ -87,7 +87,7 @@
       {"type": "show", "say": "A translation slides a figure, a reflection flips it across a line, and a rotation turns it around a point. None of them stretches the figure.", "show": [{"text": "translation: slide a distance in a direction"}, {"text": "reflection: flip across a line"}, {"text": "rotation: turn an angle around a point"}]},
       {
         "type": "choose",
-        "say": "Triangle PQR read clockwise is P, Q, R. Its image read clockwise is P', R', Q'. Which single move could have made it?",
+        "say": "One move takes triangle PQR onto the other triangle. Which kind of move is it?",
         "options": [
           {"text": "a translation"},
           {"text": "a rotation of 90°"},
@@ -95,9 +95,10 @@
           {"text": "a reflection"}
         ],
         "answer": 3,
+        "look": {"model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": -4, "y": 1}, {"x": -4, "y": 5}, {"x": -1, "y": 1}], "names": ["P", "Q", "R"], "join": "shape", "image": [{"x": 1, "y": -4}, {"x": 5, "y": -4}, {"x": 1, "y": -1}]}},
         "hints": [
           "Slide and turn a paper triangle on the table. Does the order of its corners ever change?",
-          "What would you have to do to the paper to make the order run backward?"
+          "In each triangle, start at the square corner and go along the longer leg. Do you go around the same way in both?"
         ]
       },
       {

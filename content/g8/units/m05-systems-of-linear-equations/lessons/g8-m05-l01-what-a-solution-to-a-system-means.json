@@ -123,7 +123,7 @@
       },
       {
         "type": "choose",
-        "say": "Two lines cross at (−1, 4). What does that tell you about the system of their equations?",
+        "say": "These two lines cross at (−1, 4). What does that tell you about the system of their equations?",
         "options": [
           {"text": "(−1, 4) makes only one of the equations true."},
           {"text": "Every point on either line solves the system."},
@@ -131,6 +131,7 @@
           {"text": "(−1, 4) makes both of the equations true."}
         ],
         "answer": 3,
+        "look": {"model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": -3, "y": 2}, {"x": 1, "y": 6}, {"x": -2, "y": 6}, {"x": 1, "y": 0}], "join": "line"}},
         "hints": [
           "If a point is on a line, what does it do to that line's equation?",
           "How many of the two lines is the crossing point on?"

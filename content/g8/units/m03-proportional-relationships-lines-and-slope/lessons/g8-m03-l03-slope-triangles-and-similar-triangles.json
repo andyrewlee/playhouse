@@ -86,7 +86,7 @@
         "say": "A line goes through the two dots. What is its slope?",
         "options": [{"text": "2/3"}, {"text": "3/2"}, {"text": "3"}, {"text": "6"}],
         "answer": 1,
-        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 1, "y": 2}, {"x": 5, "y": 8}]}},
+        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 1, "y": 2}, {"x": 5, "y": 8}], "join": "line"}},
         "hints": [
           "Start at the lower dot. How far right is it to the other one? How far up?",
           "Divide the rise by the run and simplify."
@@ -128,10 +128,10 @@
       },
       {
         "type": "choose",
-        "say": "Read the two dots, then find the slope of the line through them.",
+        "say": "Find the slope of this line.",
         "options": [{"text": "3/2"}, {"text": "−3/2"}, {"text": "−2/3"}, {"text": "−9/2"}],
         "answer": 1,
-        "look": {"model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": -2, "y": 5}, {"x": 4, "y": -4}]}},
+        "look": {"model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": -2, "y": 5}, {"x": 4, "y": -4}], "join": "line"}},
         "hints": [
           "Does the line go up or down from left to right? What does that say about the sign?",
           "How many steps across is it from one dot to the other? How many steps down?"

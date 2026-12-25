@@ -82,7 +82,7 @@
       {"type": "show", "say": "You can describe a graph without any equation. Read it from left to right: is it going up, going down or flat? Is it steep or gentle? Is it straight or curved?", "show": [{"text": "increasing"}, {"text": "decreasing"}, {"text": "constant"}, {"text": "linear or nonlinear"}]},
       {
         "type": "choose",
-        "say": "A graph joins these dots with straight pieces, from left to right. Where is it decreasing, and how fast?",
+        "say": "Where is this graph decreasing, and how fast?",
         "options": [
           {"text": "From x = 5 to x = 7, by 7 for each 1 in x"},
           {"text": "From x = 8 to x = 1, by 2 for each 1 in x"},
@@ -90,7 +90,7 @@
           {"text": "From x = 3 to x = 5, by 0 for each 1 in x"}
         ],
         "answer": 2,
-        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 2}, {"x": 3, "y": 8}, {"x": 5, "y": 8}, {"x": 7, "y": 1}]}},
+        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 2}, {"x": 3, "y": 8}, {"x": 5, "y": 8}, {"x": 7, "y": 1}], "join": "path"}},
         "hints": [
           "Read from left to right. On which piece do the y values get smaller?",
           "How far does it drop on that piece, and how many steps across does that take?"
@@ -100,9 +100,9 @@
         "type": "choose",
         "say": "Which graph is constant for part of the way?",
         "options": [
-          {"model": {"kind": "coordinate-plane", "max": 6, "points": [{"x": 0, "y": 1}, {"x": 1, "y": 2}, {"x": 2, "y": 4}, {"x": 3, "y": 5}, {"x": 4, "y": 6}]}},
-          {"model": {"kind": "coordinate-plane", "max": 6, "points": [{"x": 0, "y": 6}, {"x": 1, "y": 4}, {"x": 2, "y": 3}, {"x": 3, "y": 4}, {"x": 4, "y": 6}]}},
-          {"model": {"kind": "coordinate-plane", "max": 6, "points": [{"x": 0, "y": 5}, {"x": 1, "y": 3}, {"x": 2, "y": 3}, {"x": 3, "y": 3}, {"x": 4, "y": 1}]}}
+          {"model": {"kind": "coordinate-plane", "max": 6, "points": [{"x": 0, "y": 1}, {"x": 1, "y": 2}, {"x": 2, "y": 4}, {"x": 3, "y": 5}, {"x": 4, "y": 6}], "join": "path"}},
+          {"model": {"kind": "coordinate-plane", "max": 6, "points": [{"x": 0, "y": 6}, {"x": 1, "y": 4}, {"x": 2, "y": 3}, {"x": 3, "y": 4}, {"x": 4, "y": 6}], "join": "path"}},
+          {"model": {"kind": "coordinate-plane", "max": 6, "points": [{"x": 0, "y": 5}, {"x": 1, "y": 3}, {"x": 2, "y": 3}, {"x": 3, "y": 3}, {"x": 4, "y": 1}], "join": "path"}}
         ],
         "answer": 2,
         "hints": [
@@ -133,7 +133,7 @@
       },
       {
         "type": "choose",
-        "say": "A graph of the water in a laundry sink joins these dots with straight pieces: minutes across, inches up. On which piece does the depth change the fastest?",
+        "say": "The graph shows the water in a laundry sink, with minutes across and inches up. On which piece does the depth change the fastest?",
         "options": [
           {"text": "(0, 0) to (2, 5)"},
           {"text": "(2, 5) to (5, 9)"},
@@ -141,7 +141,7 @@
           {"text": "(5, 9) to (9, 9)"}
         ],
         "answer": 2,
-        "look": {"model": {"kind": "coordinate-plane", "max": 12, "points": [{"x": 0, "y": 0}, {"x": 2, "y": 5}, {"x": 5, "y": 9}, {"x": 9, "y": 9}, {"x": 11, "y": 1}]}},
+        "look": {"model": {"kind": "coordinate-plane", "max": 12, "points": [{"x": 0, "y": 0}, {"x": 2, "y": 5}, {"x": 5, "y": 9}, {"x": 9, "y": 9}, {"x": 11, "y": 1}], "join": "path"}},
         "hints": [
           "Does \"change the fastest\" mean only going up?",
           "How much does the depth change in 1 minute on each piece?"

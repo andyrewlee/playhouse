@@ -69,12 +69,14 @@
   "interactive": {
     "screenMin": 10,
     "screens": [
-      {"type": "show", "say": "The angles of every triangle add to 180 degrees. An exterior angle equals the sum of the two interior angles that are not next to it.", "show": [{"text": "a + b + c = 180°"}, {"text": "exterior angle = sum of the two remote interior angles"}]},
+      {"type": "show", "say": "The angles of every triangle add to 180 degrees. An exterior angle equals the sum of the two interior angles that are not next to it.", "look": {"model": {"kind": "triangle", "angles": ["a", "b", "c"]}},
+        "show": [{"text": "a + b + c = 180°"}, {"text": "exterior angle = sum of the two remote interior angles"}]},
       {
         "type": "choose",
-        "say": "The front of a tent is an isosceles triangle. The angle at the top is 48°. How big is each angle at the bottom?",
+        "say": "The front of a tent is an isosceles triangle. Its two sloping sides are equal. How big is each angle at the bottom?",
         "options": [{"text": "48°"}, {"text": "132°"}, {"text": "66°"}, {"text": "84°"}],
         "answer": 2,
+        "look": {"model": {"kind": "triangle", "angles": ["?", "48°", "?"]}},
         "hints": [
           "What do the three angles add up to? How much is left for the bottom two?",
           "What does \"isosceles\" tell you about those two angles?"
@@ -82,9 +84,10 @@
       },
       {
         "type": "choose",
-        "say": "In triangle ABC, angle A is 40° and angle B is 75°. Side BC is extended past C. What is the exterior angle at C?",
-        "options": [{"text": "65°"}, {"text": "115°"}, {"text": "140°"}, {"text": "105°"}],
+        "say": "Side AC is extended past C. How big is the exterior angle at C?",
+        "options": [{"text": "55°"}, {"text": "125°"}, {"text": "120°"}, {"text": "115°"}],
         "answer": 1,
+        "look": {"model": {"kind": "triangle", "angles": ["60°", "65°", ""], "corners": ["A", "B", "C"], "outside": "?"}},
         "hints": [
           "Which two corners, torn off, would fill the outside angle?",
           "Could you check it by finding angle C first? What do C and the outside angle make together?"
@@ -92,7 +95,7 @@
       },
       {
         "type": "choose",
-        "say": "An exterior angle of a triangle is 130°. One of the two remote interior angles is 72°. What are the triangle's other two angles?",
+        "say": "One angle inside this triangle and one exterior angle are marked. What are the triangle's other two angles?",
         "options": [
           {"text": "58° and 72°"},
           {"text": "50° and 58°"},
@@ -100,6 +103,7 @@
           {"text": "108° and 50°"}
         ],
         "answer": 1,
+        "look": {"model": {"kind": "triangle", "angles": ["?", "72°", "?"], "outside": "130°"}},
         "hints": [
           "Which interior angle sits next to the 130°? What do they make together?",
           "What do the two remote angles add to?"

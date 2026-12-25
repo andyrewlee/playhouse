@@ -111,7 +111,7 @@
       },
       {
         "type": "choose",
-        "say": "A geyser's eruptions make two clusters: short ones, then waits near 55 minutes, and long ones, then waits near 85 minutes. A long eruption just ended. Why is \"about 70 minutes\" a poor prediction?",
+        "say": "Each dot is one eruption of a geyser. A long eruption just ended. Why is \"about 70 minutes\" a poor prediction for the wait?",
         "options": [
           {"text": "70 is too long for any geyser."},
           {"text": "Almost no real wait is near 70."},
@@ -119,6 +119,7 @@
           {"text": "The waits have nothing to do with the eruptions."}
         ],
         "answer": 1,
+        "look": {"model": {"kind": "scatter", "x": {"name": "eruption, minutes", "max": 5, "step": 1}, "y": {"name": "wait, minutes", "max": 100, "step": 10}, "points": [{"x": 1.6, "y": 52}, {"x": 1.8, "y": 55}, {"x": 1.9, "y": 50}, {"x": 2, "y": 57}, {"x": 2.2, "y": 58}, {"x": 4, "y": 82}, {"x": 4.2, "y": 86}, {"x": 4.4, "y": 83}, {"x": 4.5, "y": 89}, {"x": 4.7, "y": 85}]}},
         "hints": [
           "Where are the dots on the plot? Are there any in the gap?",
           "Which cluster does this eruption belong to?"

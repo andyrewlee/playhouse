@@ -128,7 +128,7 @@
       },
       {
         "type": "choose",
-        "say": "Does the line through (0, 1) and (2, 5) cross the line through (1, 0) and (3, 4)?",
+        "say": "Does the line through A and B cross the line through C and D?",
         "options": [
           {"text": "No, they are parallel."},
           {"text": "Yes, at (1, 3)."},
@@ -136,6 +136,7 @@
           {"text": "They are the same line."}
         ],
         "answer": 0,
+        "look": {"model": {"kind": "coordinate-plane", "max": 6, "points": [{"x": 0, "y": 1}, {"x": 2, "y": 5}, {"x": 1, "y": 0}, {"x": 3, "y": 4}], "names": ["A", "B", "C", "D"]}},
         "hints": [
           "What is the slope of each line?",
           "If the slopes match, where does each line cross the y-axis?"
@@ -143,7 +144,7 @@
       },
       {
         "type": "choose",
-        "say": "Does the line through (−1, −3) and (1, 1) cross the line through (0, 8) and (6, 2)? If so, where?",
+        "say": "Does the line through A and B cross the line through C and D? If so, where?",
         "options": [
           {"text": "Yes, at (1, 1)."},
           {"text": "No. They are parallel."},
@@ -151,6 +152,7 @@
           {"text": "Yes, at (7, 1)."}
         ],
         "answer": 2,
+        "look": {"model": {"kind": "coordinate-plane", "min": -4, "max": 8, "points": [{"x": -1, "y": -3}, {"x": 1, "y": 1}, {"x": 0, "y": 8}, {"x": 6, "y": 2}], "names": ["A", "B", "C", "D"]}},
         "hints": [
           "What are the slope and the y-intercept of each line? Write both equations.",
           "At the crossing, both equations give the same y. What equation in x does that make?"

@@ -90,7 +90,7 @@
           {"text": "Hiker A, by 42 miles"}
         ],
         "answer": 0,
-        "look": {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 0, "y": 0}, {"x": 4, "y": 10}]}},
+        "look": {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 0, "y": 0}, {"x": 4, "y": 10}], "join": "path"}},
         "hints": [
           "What is the slope of Hiker A's line? Which number in d = 3t can you compare it with?",
           "How far has each hiker gone after 6 hours?"

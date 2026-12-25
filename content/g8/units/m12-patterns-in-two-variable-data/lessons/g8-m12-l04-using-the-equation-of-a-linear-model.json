@@ -118,7 +118,7 @@
       },
       {
         "type": "choose",
-        "say": "A line of fit goes through (2, 60) and (6, 80), with hours studied across and test score up. What is its equation?",
+        "say": "The line of fit shows hours studied and test scores. What is its equation?",
         "options": [
           {"text": "score = 0.2 × hours + 60"},
           {"text": "score = 5 × hours + 60"},
@@ -126,6 +126,7 @@
           {"text": "score = 20 × hours + 40"}
         ],
         "answer": 2,
+        "look": {"model": {"kind": "scatter", "x": {"name": "hours studied", "max": 8, "step": 1}, "y": {"name": "score", "max": 100, "step": 10}, "points": [{"x": 2, "y": 60}, {"x": 6, "y": 80}], "fit": [{"x": 0, "y": 50}, {"x": 8, "y": 90}]}},
         "hints": [
           "How much does the score go up for each extra hour?",
           "Where is the line at 0 hours? Is that one of the two points?"

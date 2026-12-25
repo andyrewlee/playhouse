@@ -84,17 +84,18 @@
       {"type": "show", "say": "A scatter plot shows paired data: one dot for each pair. If the dots tend to rise from left to right, the association is positive. If they tend to fall, it is negative. A shapeless cloud means no association.", "show": [{"text": "One dot for each pair (x, y)"}, {"text": "Dots tend to rise: positive"}, {"text": "Dots tend to fall: negative"}, {"text": "Shapeless cloud: no association"}]},
       {
         "type": "choose",
-        "say": "On a scatter plot of daily temperature (across) and ice pops sold (up), there is a dot at (86, 36). The dot for the day before is at (84, 38). What do the two dots say?",
+        "say": "The plot shows two days at a snack bar. What do the two dots say?",
         "options": [
-          {"text": "It was hotter on the second day, and more ice pops were sold."},
-          {"text": "36 ice pops cost $86, and 38 cost $84."},
-          {"text": "It was 2 degrees hotter on the second day, but 2 fewer ice pops were sold."},
+          {"text": "The hotter day sold 10 more ice pops."},
+          {"text": "30 ice pops cost $90, and 40 cost $80."},
+          {"text": "The hotter day sold 10 fewer ice pops."},
           {"text": "The plot must be wrong, because hotter days always sell more."}
         ],
         "answer": 2,
+        "look": {"model": {"kind": "scatter", "x": {"name": "temperature, °F", "max": 100, "step": 10}, "y": {"name": "ice pops sold", "max": 50, "step": 10}, "points": [{"x": 80, "y": 40}, {"x": 90, "y": 30}]}},
         "hints": [
-          "Which number in each pair is the temperature?",
-          "How did each number change from one day to the next? Does a trend promise every day?"
+          "Which scale tells you the temperature?",
+          "Which dot is the hotter day? Is it higher or lower than the other? Does a trend promise every day?"
         ]
       },
       {

@@ -99,10 +99,10 @@
       },
       {
         "type": "choose",
-        "say": "A line goes through both dots. What is its equation?",
+        "say": "What is the equation of this line?",
         "options": [{"text": "y = (2/3)x"}, {"text": "y = 1.5x"}, {"text": "y = 6x"}, {"text": "y = x + 2"}],
         "answer": 1,
-        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 0}, {"x": 4, "y": 6}]}},
+        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 0}, {"x": 4, "y": 6}], "join": "line"}},
         "hints": [
           "What are the rise and the run from the origin to the other dot?",
           "Test your choice with both dots. Does it give the right y for each x?"

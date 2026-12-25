@@ -71,17 +71,18 @@
       {"type": "show", "say": "These coordinate rules help you describe a similarity sequence. Dilate about the origin, then use rigid motions to move the figure into place.", "show": [{"text": "dilate by k: (x, y) to (kx, ky)"}, {"text": "reflect across the x-axis: (x, y) to (x, −y)"}, {"text": "reflect across the y-axis: (x, y) to (−x, y)"}, {"text": "rotate 90° counterclockwise: (x, y) to (−y, x)"}]},
       {
         "type": "choose",
-        "say": "A triangle with corners (1, 2), (3, 2) and (1, 5) turns into (2, 4), (6, 4) and (2, 10). Which one move does that?",
+        "say": "Which one move takes triangle ABC onto the bigger triangle?",
         "options": [
-          {"text": "a translation 1 right and 2 up"},
           {"text": "a dilation about the origin, scale factor 1/2"},
+          {"text": "a dilation about the origin, scale factor 3"},
           {"text": "a dilation about the origin, scale factor 2"},
-          {"text": "a translation 3 right and 2 up"}
+          {"text": "a translation 1 right and 2 up"}
         ],
         "answer": 2,
+        "look": {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 1, "y": 2}, {"x": 3, "y": 2}, {"x": 1, "y": 5}], "names": ["A", "B", "C"], "join": "shape", "image": [{"x": 2, "y": 4}, {"x": 6, "y": 4}, {"x": 2, "y": 10}]}},
         "hints": [
-          "Compare (3, 2) with (6, 4). Was something added, or multiplied?",
-          "A translation that works for one corner has to work for all three. Does it?"
+          "Read corner B, then the corner it goes to. Was something added, or multiplied?",
+          "A move that works for one corner has to work for all three. Does it?"
         ]
       },
       {
@@ -111,7 +112,7 @@
       },
       {
         "type": "choose",
-        "say": "The rectangle (0, 0), (2, 0), (2, 1), (0, 1) turns into (3, 1), (9, 1), (9, 4), (3, 4). Which sequence works?",
+        "say": "Which sequence takes the small rectangle onto the big one?",
         "options": [
           {"text": "translate 3 right and 1 up, then dilate about the origin by 3"},
           {"text": "dilate about the origin by 3, then translate 3 right and 1 up"},
@@ -119,6 +120,7 @@
           {"text": "translate 1 right and 3 up, then dilate about the origin by 3"}
         ],
         "answer": 1,
+        "look": {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 0, "y": 0}, {"x": 2, "y": 0}, {"x": 2, "y": 1}, {"x": 0, "y": 1}], "join": "shape", "image": [{"x": 3, "y": 1}, {"x": 9, "y": 1}, {"x": 9, "y": 4}, {"x": 3, "y": 4}]}},
         "hints": [
           "Follow the corner (0, 0) through each sequence. Where must it end up?",
           "What does a dilation do to a slide that came before it?"
@@ -126,11 +128,12 @@
       },
       {
         "type": "choose",
-        "say": "Triangle (2, 0), (4, 0), (2, 2) turns into (0, 1), (0, 2), (−1, 1), with the corners in that order. What is the scale factor?",
+        "say": "Triangle ABC was dilated and then turned to make the small triangle. What is the scale factor?",
         "options": [{"text": "2"}, {"text": "1"}, {"text": "1/2"}, {"text": "1/4"}],
         "answer": 2,
+        "look": {"model": {"kind": "coordinate-plane", "min": -2, "max": 4, "points": [{"x": 2, "y": 0}, {"x": 4, "y": 0}, {"x": 2, "y": 2}], "names": ["A", "B", "C"], "join": "shape", "image": [{"x": 0, "y": 1}, {"x": 0, "y": 2}, {"x": -1, "y": 1}]}},
         "hints": [
-          "How long is the side from (2, 0) to (4, 0)? How long is its match?",
+          "How long is side AB? How long is its match?",
           "Did the triangle grow or shrink? Which length goes on top when you divide?"
         ]
       },

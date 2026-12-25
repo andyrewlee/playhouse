@@ -90,7 +90,7 @@
           {"text": "5 meters per second"}
         ],
         "answer": 1,
-        "look": {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 0, "y": 0}, {"x": 2, "y": 5}, {"x": 4, "y": 10}]}},
+        "look": {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 0, "y": 0}, {"x": 2, "y": 5}, {"x": 4, "y": 10}], "join": "path"}},
         "hints": [
           "The slope is rise ÷ run. Which way on this graph are the meters?",
           "From one dot to the next, how many seconds go by? So how far does the drone climb in just 1?"
@@ -98,7 +98,7 @@
       },
       {
         "type": "choose",
-        "say": "A proportional line goes through (4, 10) and (10, 25), with minutes on the x-axis and liters on the y-axis. What does the slope tell you?",
+        "say": "The graph shows the water in a tank. What does the slope of the line tell you?",
         "options": [
           {"text": "The tank gains 10 liters every minute."},
           {"text": "The tank gains 6 liters every minute."},
@@ -106,8 +106,9 @@
           {"text": "The tank gains 0.4 liters every minute."}
         ],
         "answer": 2,
+        "look": {"model": {"kind": "scatter", "x": {"name": "minutes", "max": 10, "step": 1}, "y": {"name": "liters", "max": 25, "step": 5}, "points": [{"x": 4, "y": 10}, {"x": 10, "y": 25}], "fit": [{"x": 0, "y": 0}, {"x": 10, "y": 25}]}},
         "hints": [
-          "From one point to the other, how far is the run, and how far is the rise?",
+          "From one dot to the other, how far is the run, and how far is the rise?",
           "Is the slope liters for each minute, or minutes for each liter? Which number goes on top?"
         ]
       },

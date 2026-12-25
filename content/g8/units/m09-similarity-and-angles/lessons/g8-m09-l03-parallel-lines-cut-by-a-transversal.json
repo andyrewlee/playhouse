@@ -71,12 +71,14 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "When a transversal cuts two parallel lines, corresponding angles are equal, alternate interior angles are equal, and same-side interior angles add to 180 degrees.", "show": [{"text": "corresponding: equal"}, {"text": "alternate interior: equal"}, {"text": "same-side interior: add to 180°"}]},
+      {"type": "show", "say": "When a transversal cuts two parallel lines, corresponding angles are equal, alternate interior angles are equal, and same-side interior angles add to 180 degrees.", "look": {"model": {"kind": "transversal"}},
+        "show": [{"text": "corresponding: equal"}, {"text": "alternate interior: equal"}, {"text": "same-side interior: add to 180°"}]},
       {
         "type": "choose",
-        "say": "Two parallel lines are cut by a transversal. Angles 1 to 4 are at the top crossing (top left, top right, bottom left, bottom right), and 5 to 8 sit the same way at the bottom. Angle 1 is 72°. Which angles are 72° too? Tap every one.",
+        "say": "The lines are parallel, and angle 1 is 118°. Which other angles are 118° too? Tap every one.",
         "options": [{"text": "angle 4"}, {"text": "angle 5"}, {"text": "angle 3"}, {"text": "angle 6"}],
         "answer": [0, 1],
+        "look": {"model": {"kind": "transversal"}},
         "hints": [
           "Which angle is straight across the crossing from angle 1? Would the wedge fit?",
           "Slide the wedge down the transversal. Which angle does it land in?"
@@ -84,9 +86,10 @@
       },
       {
         "type": "choose",
-        "say": "Two parallel lines are cut by a transversal. One same-side interior angle is 118°. What is the other one?",
+        "say": "The lines are parallel. The two marked angles are same-side interior angles. How big is x?",
         "options": [{"text": "118°"}, {"text": "28°"}, {"text": "62°"}, {"text": "72°"}],
         "answer": 2,
+        "look": {"model": {"kind": "transversal", "angles": ["", "", "", "118°", "", "x", "", ""]}},
         "hints": [
           "Trace a C through the two angles. Are they the same size?",
           "What do the two wedges make when they lie side by side?"
@@ -94,8 +97,8 @@
       },
       {
         "type": "sort",
-        "say": "Two parallel lines are cut by a transversal, and angle 1 is 70°. Sort each angle by its size.",
-        "bins": [{"text": "70°"}, {"text": "110°"}],
+        "say": "The lines are parallel, and angle 1 is 110°. Sort each angle by its size.",
+        "bins": [{"text": "110°"}, {"text": "70°"}],
         "items": [
           {"text": "the alternate exterior angle to angle 1", "bin": 0},
           {"text": "the angle corresponding to the one next to angle 1", "bin": 1},
@@ -104,6 +107,7 @@
           {"text": "the angle vertical to angle 1", "bin": 0},
           {"text": "the angle vertical to the one next to angle 1", "bin": 1}
         ],
+        "look": {"model": {"kind": "transversal"}},
         "hints": [
           "How many sizes of angle are there at one crossing?",
           "Which wedge would fit here: the angle 1 wedge or the other one?"
@@ -111,7 +115,7 @@
       },
       {
         "type": "choose",
-        "say": "Two parallel lines are cut by a transversal. Two same-side interior angles measure (3x + 10)° and (2x + 20)°. How big are they?",
+        "say": "The lines are parallel, and the angles are in degrees. How big are the two marked angles?",
         "options": [
           {"text": "both 40°"},
           {"text": "30° and 150°"},
@@ -119,6 +123,7 @@
           {"text": "100° and 80°"}
         ],
         "answer": 3,
+        "look": {"model": {"kind": "transversal", "angles": ["", "", "", "3x+10", "", "2x+20", "", ""]}},
         "hints": [
           "Are these two angles equal, or do they add to something?",
           "Write the equation. When you know x, is that the angle, or is there one more step?"

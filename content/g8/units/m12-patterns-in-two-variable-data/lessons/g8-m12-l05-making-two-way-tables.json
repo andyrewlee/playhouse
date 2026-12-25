@@ -117,9 +117,10 @@
       },
       {
         "type": "choose",
-        "say": "Row: 24 students who live close walk or bike, and the row total is 30. Column: 32 students walk or bike in all. How many who live far away walk or bike?",
+        "say": "How many of the students who live far away walk or bike?",
         "options": [{"text": "6"}, {"text": "2"}, {"text": "8"}, {"text": "56"}],
         "answer": 2,
+        "look": {"model": {"kind": "table", "head": ["", "walk or bike", "ride", "total"], "rows": [["live close", "24", "", "30"], ["live far", "?", "", ""], ["total", "32", "", ""]]}},
         "hints": [
           "Which total counts everyone who walks or bikes?",
           "How many of those live close? So who is left?"
@@ -127,9 +128,10 @@
       },
       {
         "type": "choose",
-        "say": "A table of 80 students has a row total of 30 and a column total of 32. The cell where they cross is 24. What is in the opposite cell (the other row and the other column)?",
+        "say": "The table counts 80 students. What number goes where the question mark is?",
         "options": [{"text": "26"}, {"text": "42"}, {"text": "48"}, {"text": "18"}],
         "answer": 1,
+        "look": {"model": {"kind": "table", "head": ["", "walk or bike", "ride", "total"], "rows": [["live close", "24", "", "30"], ["live far", "", "?", ""], ["total", "32", "", "80"]]}},
         "hints": [
           "What are the other row total and the other column total?",
           "How much of the other row is already in the first column?"

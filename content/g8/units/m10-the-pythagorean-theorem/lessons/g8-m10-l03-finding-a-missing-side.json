@@ -72,9 +72,10 @@
       {"type": "show", "say": "To find the hypotenuse, add the squares of the legs and take the square root. To find a leg, take the other leg's square away from the hypotenuse's square, then take the square root.", "show": [{"text": "c = √(a² + b²)"}, {"text": "a = √(c² − b²)"}]},
       {
         "type": "choose",
-        "say": "A right triangle has two sides of 9 and 12, and they meet at the square corner. How long is the third side?",
+        "say": "How long is the third side of this right triangle?",
         "options": [{"text": "21"}, {"text": "√63"}, {"text": "15"}, {"text": "225"}],
         "answer": 2,
+        "look": {"model": {"kind": "triangle", "right": true, "sides": ["12", "9", "?"]}},
         "hints": [
           "Is the missing side a leg or the hypotenuse?",
           "Should it be longer or shorter than 12? Longer or shorter than 9 + 12?"
@@ -82,9 +83,10 @@
       },
       {
         "type": "choose",
-        "say": "A right triangle has a hypotenuse of 9 and one leg of 5. How long is the other leg, exactly?",
+        "say": "How long is the other leg of this right triangle, exactly?",
         "options": [{"text": "4"}, {"text": "√106"}, {"text": "√56"}, {"text": "56"}],
         "answer": 2,
+        "look": {"model": {"kind": "triangle", "right": true, "sides": ["?", "5", "9"]}},
         "hints": [
           "Do you know c already? So will you add or subtract?",
           "Do you square before you subtract, or after?"
