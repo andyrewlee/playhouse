@@ -31,7 +31,7 @@ Do these before you slow the whole year down:
 6. **Read a book made of words they can sound out, every day.** Read yesterday's again before today's. Easy and smooth is the goal, not new.
 7. **You read the rest.** Go on reading them stories, science and history far above what they can read. Let them tell you answers while you write. Slow reading must not hold back everything else they can learn. From Grade 2 on, "Catching up" under [Settings](#/settings) can plan it: a word lesson a day from a lower grade, beside their own grade's stories.
 
-Keep math, science and history at their own pace. They don't have to wait for reading.
+Keep math, science and history at their own pace. They don't have to wait for reading. Read the problems aloud without being asked, so that asking never feels like failing. When a page wants a story or a reason, let them say it while you write. Save their pencil for the numbers and drawings.
 
 ### More easy reading
 
