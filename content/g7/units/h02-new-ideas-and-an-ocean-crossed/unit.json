@@ -93,8 +93,8 @@
     },
     {
       "id": "g7-h02-check-07",
-      "prompt": "Say: 'A slave trader called the place where people were chained their \"apartments\". A survivor wrote that nobody had room to turn. Why did the trader choose that word?'",
-      "lookFor": "He made money from the trade and was speaking to a government that might stop it, so he picked a word that hid the suffering.",
+      "prompt": "Say: 'A slave trader wrote that on his ships \"the song and dance are promoted\". A ship's surgeon wrote that captives were made to dance, and were flogged if they were slow. Why did the trader put it that way?'",
+      "lookFor": "He made money from the trade and was speaking to a government that might stop it, so he picked words that hid the suffering.",
       "ifNotYet": "Revisit g7-h02-l04. Take the trader's sheet and swap each soft word for a plain one.",
       "standards": [
         "D2.His.6.6-8"
@@ -131,7 +131,7 @@
     },
     {
       "id": "g7-h02-check-m2",
-      "prompt": "Say: 'It's 1520. A printer in a Catholic town is offered a pamphlet by Luther. It will sell. What different things pull on the printer's decision?'",
+      "prompt": "Say: 'It's 1520. A printer in a Catholic town is offered a pamphlet (a short printed booklet) by Luther. It will sell. What different things pull on the printer's decision?'",
       "lookFor": "Money to be made from a book that sells fast; the cost and risk of printing; their own faith; fear of the ruler or neighbors.",
       "ifNotYet": "Revisit g7-h02-l02. Make a new person card for the printer and share out four coins, saying why for each.",
       "standards": [

@@ -24,7 +24,7 @@ What is the chance that they match? Why is Zane wrong?
 
 Now change the four socks (any numbers of red and blue) so that the chance of a match is exactly 1/2.
 
-**3. No best spinner** (after lesson 5)
+**3. No best spinner** (after lesson 6)
 
 Three spinners each have three equal parts.
 

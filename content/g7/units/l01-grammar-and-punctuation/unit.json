@@ -28,8 +28,8 @@
     },
     {
       "id": "g7-l01-check-02",
-      "prompt": "Say this twice and your child writes it: 'We hiked up a steep rocky trail to an old stone tower.' Then ask: 'Why is there a comma in one place and not the other?'",
-      "lookFor": "We hiked up a steep, rocky trail to an old stone tower. Steep and rocky pass the switch test and the and test; old and stone fail both, so no comma.",
+      "prompt": "Say this twice and your child writes it: 'We walked across a wide empty field to an old stone tower.' Then ask: 'Why is there a comma in one place and not the other?'",
+      "lookFor": "We walked across a wide, empty field to an old stone tower. Wide and empty pass the switch test and the and test; old and stone fail both, so no comma.",
       "ifNotYet": "Revisit g7-l01-l04. Play Comma court with four cards a day for about a week, saying both tests aloud, then redo this standard's items on a new day.",
       "standards": ["L.7.2.a"],
       "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
@@ -91,7 +91,7 @@
     },
     {
       "id": "g7-l01-check-09",
-      "prompt": "Write: 'The chef smiled at our complement about the desert, and Grandpa said, Don't loose your napkin.' Ask your child to fix every word a spell checker would miss and give a memory trick for one.",
+      "prompt": "Write: 'The chef smiled at our complement about the desert, and Grandpa told us not to loose our napkins.' Ask your child to fix every word a spell checker would miss and give a memory trick for one.",
       "lookFor": "compliment, dessert, lose. A memory trick such as compliment has i for I like it, dessert has two s's for strawberry shortcake, or lose has lost an o.",
       "ifNotYet": "Revisit g7-l01-l05. Play Pair snap with three pairs a day for about a week, then redo this standard's items on a new day.",
       "standards": ["L.7.2.b"],
@@ -109,8 +109,8 @@
     },
     {
       "id": "g7-l01-check-11",
-      "prompt": "Write without commas: 'a bright cheerful kitchen', 'three small wooden boxes' and 'a long tiring dusty drive'. Ask your child to add commas where they belong and prove one choice with the tests.",
-      "lookFor": "a bright, cheerful kitchen; three small wooden boxes (no commas); a long, tiring, dusty drive. Proof such as a cheerful, bright kitchen and a bright and cheerful kitchen both sound right, while three wooden small boxes does not.",
+      "prompt": "Write without commas: 'a quiet sunny kitchen', 'three small wooden boxes' and 'a slow bumpy crowded bus'. Ask your child to add commas where they belong and prove one choice with the tests.",
+      "lookFor": "a quiet, sunny kitchen; three small wooden boxes (no commas); a slow, bumpy, crowded bus. Proof such as a sunny, quiet kitchen and a quiet and sunny kitchen both sound right, while three wooden small boxes does not.",
       "ifNotYet": "Revisit g7-l01-l04. Play Mystery object once a day for about a week, checking every comma in the clues, then redo this standard's items on a new day.",
       "standards": ["L.7.2.a"],
       "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",

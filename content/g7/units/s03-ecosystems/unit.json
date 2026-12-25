@@ -28,7 +28,7 @@
     },
     {
       "id": "g7-s03-check-03",
-      "prompt": "Show this table: year 1, 10 geese; year 3, 35; year 5, 80; year 7, 96; year 9, 98. Say: 'What's going on? What will year 11 look like? What if half the grass is mowed for parking?'",
+      "prompt": "Show this table: year 1, 10 geese; year 3, 35; year 5, 80; year 7, 96; year 9, 98. Say: 'What's going on? What will year 11 look like? What if half the grass is paved over for parking?'",
       "lookFor": "Growing fast, then leveling off near 100, the carrying capacity. About the same in year 11. With less grass it falls to a lower number.",
       "ifNotYet": "Revisit g7-s03-l03. Run the meadow with a new amount of food each day, and predict where the number will settle.",
       "standards": ["MS-LS2-1"],
