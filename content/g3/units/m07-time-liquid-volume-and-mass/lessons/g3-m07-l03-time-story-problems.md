@@ -39,7 +39,7 @@ About 7 minutes if you print the cards, 10 if you write them.
 
 **Do:** Set the paper clock to 9:40.
 
-**Say:** "Swim lessons start at 10:00. It's 9:40 right now, and the drive takes 25 minutes. Will we be on time?"
+**Say:** "Pretend swim lessons start at 10:00. This clock says 9:40, and the drive takes 25 minutes. Will we be on time?"
 
 **Your child:** Often "Yes, we have 40 minutes," reading the 40 in 9:40 as minutes left. Ask, "Turn the clock to 10:00. How many minutes did it move?" When they find 20, ask "So are we early or late, and by how much?" (5 minutes late, at 10:05.)
 

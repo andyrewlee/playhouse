@@ -35,7 +35,7 @@ About 10 minutes, once.
 
 **Do:** Set the paper clock to 4:37 before your child sits down. No minute marks yet.
 
-**Say:** "Auntie's plane lands at 4:35. Here's the clock right now. Has it landed yet?"
+**Say:** "Pretend someone we love is on a plane that lands at 4:35, and this is the clock right now. Has it landed yet?"
 
 **Your child:** Often "It's 4:35, it's landing!" or "It's 4:40, it landed." Ask, "Is the long hand on the 7? Is it on the 8?" When they say "in between", say "So we need a better clock. Let's fix ours."
 
