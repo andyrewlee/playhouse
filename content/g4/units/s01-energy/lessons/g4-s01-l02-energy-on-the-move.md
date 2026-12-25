@@ -27,7 +27,7 @@ About 15 minutes. Set up four stations.
 - **Sound:** a bowl with plastic wrap stretched tight over the top like a drum (a rubber band helps), a pinch of dry rice, a metal pot and a wooden spoon.
 - **Light:** a sheet of black paper and a sheet of white paper, side by side in a sunny window. Do this one at a sunny time of day. If it's cloudy, do the other three and save it.
 - **Heat:** a mug, a metal spoon, a wooden spoon and a plastic one, all about as long. Hot water from the tap, which only you pour.
-- **Current:** a battery flashlight that opens.
+- **Current:** a battery flashlight that opens, the kind with AA or bigger batteries. (Don't use one with little round button batteries. They are very dangerous if a child swallows one.)
 - Paper and a pencil.
 
 ## Questions to ask

@@ -23,7 +23,7 @@ Weight matters too, so today we use one marble. Then only the speed changes.
 About 10 minutes.
 
 - A ruler with a groove down the middle, 30 centimeters long. No groove? Tape two rulers side by side in a narrow V, or cut a paper-towel tube in half the long way.
-- 2 or 3 books of the same size, to raise one end of the ruler about 8 centimeters.
+- 2 or 3 books of the same size, to raise one end of the ruler about 8 centimeters. Raise the 30 end, so that 0 is at the bottom of the ramp.
 - A marble. Keep marbles away from children under 4 and from pets.
 - A light paper cup. Cut a doorway in the rim, about 4 centimeters wide and tall. Turn the cup upside down at the bottom of the ruler, with the doorway facing the ramp, so the marble rolls inside.
 - A second ruler or tape measure, sticky tape, a rolled pair of socks, paper and pencil.

@@ -22,7 +22,7 @@ Sun, wind and moving water are **renewable**: they aren't used up. Running a win
 
 About 15 minutes.
 
-- A wooden skewer. **Adult only:** snip off the sharp point.
+- A wooden skewer. **Adult only:** if you're using a cork, make the hole in it with the skewer's sharp point first. Then snip the point off.
 - A drinking straw that the skewer spins in easily.
 - A cork, or a ball of firm modeling clay the size of a large grape.
 - 4 toothpicks, 2 index cards, scissors and tape.
