@@ -27,6 +27,7 @@ Give yourself 30 minutes, most of it for reading.
 - Say "Jewish people were murdered", not "died". Speak of people: names, jobs, jokes, schools. Jewish life didn't begin or end with the Holocaust.
 - Your child may ask why. There were causes, but no reason that makes sense of it. "I don't understand it either" is an honest answer.
 - If your family is Jewish, Roma, or lost people in this war, you may choose a different pace or bring your own names into it. If your child has heard jokes or claims that it didn't happen, this is the time to say plainly that those are lies, and to show how we know.
+- Choose a time when younger brothers and sisters are busy elsewhere.
 - Stop whenever you need to. Do something kind and ordinary afterward.
 
 **You need:** the six source cards from Day 1, Step 4 copied out; five ordinary things from this week, such as a receipt, a ticket, a note, a photo and a shopping list.
