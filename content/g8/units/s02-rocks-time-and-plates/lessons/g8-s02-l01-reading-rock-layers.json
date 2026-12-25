@@ -64,58 +64,114 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "A cliff is a stack of pages. Can you still read it?", "show": [{ "text": "top" }, { "text": "middle" }, { "text": "bottom" }] },
       {
         "type": "order",
-        "say": "Mud settled, then sand, then shells, and then a crack broke through them all. Put the events in order, oldest first.",
-        "items": [{ "text": "mud layer" }, { "text": "sand layer" }, { "text": "shell layer" }, { "text": "crack" }],
-        "hints": ["Which one is at the bottom of the pile?", "A crack has to come after everything it cuts through."]
+        "say": "A cliff has a sandstone layer at the bottom, then mudstone, then limestone, then clay on top. A crack cuts the lower three layers but not the clay. Tell its story, oldest first.",
+        "items": [
+          {"text": "the sandstone settles"},
+          {"text": "the mudstone settles"},
+          {"text": "the limestone settles"},
+          {"text": "the crack breaks through"},
+          {"text": "the clay settles"}
+        ],
+        "hints": [
+          "Which layer had to be there before any other could settle on it?",
+          "If the crack had come last, what would it have done to the clay?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which would make the best index fossil?",
+        "say": "Which fossil would tell you the most about the age of a layer?",
         "options": [
-          { "text": "one that lived for 400 million years" },
-          { "text": "one found on a single island" },
-          { "text": "one found worldwide that lived for only 2 million years" }
+          {"text": "a shark-like fish found worldwide that lived for 200 million years"},
+          {"text": "a small, plain shell found worldwide that lived for 2 million years"},
+          {"text": "a beautiful fern found in only one valley, from a span of 2 million years"},
+          {"text": "a worm track that looks the same in rocks of every age"}
         ],
-        "answer": 2,
-        "hints": ["It should narrow the age down a lot.", "You want it in many places, for a short time."]
+        "answer": 1,
+        "hints": [
+          "Do you want something that lived for a long time, or a short time?",
+          "You need to find it in many cliffs. Does it have to be big or pretty?"
+        ]
       },
       {
         "type": "sort",
         "say": "What does each clue give you?",
-        "bins": [{ "text": "Only the order" }, { "text": "A number of years" }],
+        "bins": [{"text": "Only the order"}, {"text": "A number of years"}],
         "items": [
-          { "text": "which layer is lower", "bin": 0 },
-          { "text": "uranium in an ash bed", "bin": 1 },
-          { "text": "a crack through a layer", "bin": 0 },
-          { "text": "uranium in a zircon crystal", "bin": 1 }
+          {"text": "The uranium in an ash bed has been measured.", "bin": 1},
+          {"text": "A stripe of once-melted rock cuts through a layer.", "bin": 0},
+          {"text": "Layer 3 lies above layer 2.", "bin": 0},
+          {"text": "A zircon crystal is tested in a lab.", "bin": 1},
+          {"text": "The same fossil turns up in two cliffs.", "bin": 0}
         ],
-        "hints": ["Which clues have a clock in them?", "Atoms that change at a steady rate can be counted. Position only tells before and after."]
+        "hints": [
+          "Could you write a number on the cliff with this clue alone?",
+          "Which clues have something in them that changes at a steady rate?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A fossil lies above ash that is 100 million years old and below ash that is 90 million. How old is it?",
-        "options": [{ "text": "exactly 95 million years" }, { "text": "between 90 and 100 million years" }, { "text": "more than 100 million years" }],
-        "answer": 1,
-        "hints": ["Is the fossil older or younger than the ash below it?", "It came after the lower ash and before the upper ash."]
+        "say": "A fossil fish lies above ash that is 310 million years old. A stripe of once-melted rock, 290 million years old, cuts through the fish's layer. What can you honestly say about the fish?",
+        "options": [
+          {"text": "It is 300 million years old."},
+          {"text": "It is older than 310 million years."},
+          {"text": "It is younger than 290 million years."},
+          {"text": "It is between 290 and 310 million years old."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Was the fish's layer there before or after the ash?",
+          "Was it there before or after the stripe that cuts it? Does anything point to one exact number?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why can't carbon dating tell the age of a dinosaur bone?",
-        "options": [{ "text": "The carbon clock runs out long before that" }, { "text": "Dinosaurs had no carbon" }, { "text": "Bones can't be tested" }],
+        "say": "Lena wants to use carbon dating on a trilobite. Trilobites died out about 250 million years ago. What should she do?",
+        "options": [
+          {"text": "Use carbon, but wait longer for the result."},
+          {"text": "Use carbon on the rock around the trilobite."},
+          {"text": "Give up, because nothing that old can be dated."},
+          {"text": "Date ash near the trilobite with a slower clock, such as uranium."}
+        ],
+        "answer": 3,
+        "hints": [
+          "How far back does carbon work?",
+          "What kind of rock starts a clock when it cools? Where would it have to be?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Cliff X, from the top down: clam, snail, coral. Cliff Y, from the top down: coral, sponge, trilobite. Which is true?",
+        "options": [
+          {"text": "The sponge is older than the snail."},
+          {"text": "The snail is older than the sponge."},
+          {"text": "The clam and the coral in Cliff Y are the same age."},
+          {"text": "You can't compare the two cliffs, because they are far apart."}
+        ],
         "answer": 0,
-        "hints": ["How far back does carbon work: thousands of years, or millions?", "Carbon works to about 50,000 years. The last big dinosaurs lived 66 million years ago."]
+        "hints": [
+          "Which fossil is in both cliffs? Slide the strips until it lines up.",
+          "In the long column, what is below the coral, and what is above it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Earth's age comes mostly from dating what?",
-        "options": [{ "text": "the bottom of the Grand Canyon" }, { "text": "meteorites" }, { "text": "the oldest fossils" }],
-        "answer": 1,
-        "hints": ["Earth's own first rocks have been destroyed.", "They formed when the planets did, and they fall from the sky."]
+        "say": "Earth is about 4.54 billion years old, but no Earth rock that old has ever been found. How do we know its age?",
+        "options": [
+          {"text": "Scientists dated meteorites, which formed when the planets did."},
+          {"text": "Someone added up the thickness of all the rock layers."},
+          {"text": "Scientists dated the oldest fossils and added a few years."},
+          {"text": "The number is only a guess that most people agree on."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What has happened to Earth's first rocks?",
+          "What is left over from that time and hasn't been melted or worn away?"
+        ]
       },
       { "type": "done", "say": "You read the rocks like a geologist.", "offscreen": "Find something with layers and tell its story from the bottom up." }
     ]

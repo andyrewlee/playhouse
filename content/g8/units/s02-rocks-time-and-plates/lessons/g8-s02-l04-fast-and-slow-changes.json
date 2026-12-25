@@ -63,54 +63,114 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 10,
     "screens": [
       { "type": "show", "say": "Some changes take a minute. Some take a million years. Which is which?", "show": [{ "text": "a minute" }, { "text": "a million years" }] },
       {
-        "type": "sort",
-        "say": "Fast or slow?",
-        "bins": [{ "text": "Fast" }, { "text": "Slow" }],
-        "items": [
-          { "text": "a landslide", "bin": 0 },
-          { "text": "an ocean getting wider", "bin": 1 },
-          { "text": "a volcano exploding", "bin": 0 },
-          { "text": "a river cutting a canyon", "bin": 1 }
+        "type": "choose",
+        "say": "You find a wide, straight channel of bare rock. It holds boulders bigger than a car, and there is no river. Which story fits best?",
+        "options": [
+          {"text": "A huge rush of water tore through it."},
+          {"text": "Rain dissolved it a grain at a time."},
+          {"text": "A small stream cut it over millions of years."},
+          {"text": "Wind blew the soil and the boulders into place."}
         ],
-        "hints": ["Could you watch it happen in a day?", "Plates and rivers work by millimeters and centimeters a year."]
+        "answer": 0,
+        "hints": [
+          "In your two trays, which water moved the pebbles?",
+          "What would a slow stream have left on the bottom?"
+        ]
       },
       {
         "type": "choose",
-        "say": "You pour a cup of water on sand all at once. What will the channel look like?",
-        "options": [{ "text": "narrow and winding" }, { "text": "wide and straight" }, { "text": "there won't be one" }],
+        "say": "A sea cliff has worn back 30 meters in 100 years. What is the average rate?",
+        "options": [
+          {"text": "3 centimeters a year"},
+          {"text": "3 meters a year"},
+          {"text": "3.3 meters a year"},
+          {"text": "30 centimeters a year"}
+        ],
+        "answer": 3,
+        "hints": [
+          "How many centimeters are there in 30 meters?",
+          "What do you do with the number of years to find the change in one year?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A river cuts down 0.5 millimeters a year. How deep will its canyon be after 2 million years?",
+        "options": [
+          {"text": "1 meter"},
+          {"text": "1,000 meters"},
+          {"text": "100 meters"},
+          {"text": "10,000 meters"}
+        ],
         "answer": 1,
-        "hints": ["Think of the tray where the pebbles rolled.", "The slow drip made the narrow, winding one."]
-      },
-      {
-        "type": "choose",
-        "say": "A mountain rises 2 millimeters a year. How much is that in a million years?",
-        "options": [{ "text": "2 meters" }, { "text": "20 meters" }, { "text": "2,000 meters" }],
-        "answer": 2,
-        "hints": ["2 times 1,000,000 is how many millimeters?", "There are 1,000 millimeters in a meter. Divide 2,000,000 by 1,000."]
+        "hints": [
+          "What is half of 2 million? What unit is that in?",
+          "How many millimeters are there in a meter?"
+        ]
       },
       {
         "type": "order",
-        "say": "Order these from slowest to fastest.",
-        "items": [{ "text": "the Grand Canyon getting deeper" }, { "text": "the Atlantic getting wider" }, { "text": "a river moving sand" }, { "text": "a landslide" }],
-        "hints": ["Which one is thinner than a fingernail each year?", "The canyon is under a millimeter a year and the Atlantic is about 25."]
+        "say": "Put these in order from the slowest rate to the fastest.",
+        "items": [
+          {"text": "the Grand Canyon getting deeper, 0.3 millimeters a year"},
+          {"text": "Everest rising, 2 millimeters a year"},
+          {"text": "the Atlantic widening, 2.5 centimeters a year"},
+          {"text": "a fingernail growing, 3 millimeters a month"},
+          {"text": "a cliff wearing back, 30 centimeters a year"}
+        ],
+        "hints": [
+          "Are they all in the same unit? Change them all to millimeters a year first.",
+          "How many months does the fingernail have in a year?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which clue best shows that a flood was huge?",
-        "options": [{ "text": "boulders carried far from home" }, { "text": "fine mud on the bottom" }, { "text": "a small river in the valley" }],
-        "answer": 0,
-        "hints": ["What can slow water carry?", "Only very fast water can roll something enormous."]
+        "say": "A fault jumps 3 meters in one earthquake, then stays still for 300 years. Aisha says, \"It moves 1 centimeter a year.\" Sam says, \"It moves 3 meters in a minute.\" Who is right?",
+        "options": [
+          {"text": "only Aisha, because averages are more exact"},
+          {"text": "only Sam, because he describes what really happens"},
+          {"text": "both: hers is the average, and his is the moment"},
+          {"text": "neither, because a fault can't be measured"}
+        ],
+        "answer": 2,
+        "hints": [
+          "What is 300 centimeters shared over 300 years?",
+          "What would you feel if you were there on the day? What would you measure over many centuries?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "What does each clue tell you about how a valley was made?",
+        "bins": [{"text": "Slow water"}, {"text": "A giant flood"}],
+        "items": [
+          {"text": "channels that split and join over a whole region", "bin": 1},
+          {"text": "boulders of a rock from far away", "bin": 1},
+          {"text": "fine sand and mud on the bottom", "bin": 0},
+          {"text": "a narrow channel that winds from side to side", "bin": 0},
+          {"text": "ripples as high as a house", "bin": 1}
+        ],
+        "hints": [
+          "How fast must water run to move this?",
+          "Which clues match your drip tray, and which match the dump?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A fault jumps 2 meters every 200 years. What is its average rate?",
-        "options": [{ "text": "10 centimeters a year" }, { "text": "1 centimeter a year" }, { "text": "2 meters a year" }],
-        "answer": 1,
-        "hints": ["How many centimeters are in 2 meters?", "Share 200 centimeters over 200 years."]
+        "say": "Bretz had good evidence for a giant flood, but he couldn't say where the water came from. What did it take to change other geologists' minds?",
+        "options": [
+          {"text": "Bretz became more famous than they were."},
+          {"text": "They voted on it at a meeting."},
+          {"text": "Signs of a huge lake that had drained, and giant ripples on its floor"},
+          {"text": "A new flood of the same size happened while they were watching."}
+        ],
+        "answer": 2,
+        "hints": [
+          "What was the hole in his argument?",
+          "What did Pardee find in Montana that could fill it?"
+        ]
       },
       { "type": "done", "say": "You can tell a flood from a trickle by what it left behind.", "offscreen": "After the next rain, look for a tiny canyon. What did the water move?" }
     ]

@@ -66,60 +66,117 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "Every rock used to be something else. Let's see what you remember.", "show": [{ "text": "igneous" }, { "text": "sedimentary" }, { "text": "metamorphic" }] },
       {
         "type": "sort",
-        "say": "Which kind of rock is it?",
-        "bins": [{ "text": "Igneous" }, { "text": "Sedimentary" }, { "text": "Metamorphic" }],
+        "say": "What kind of rock did the geologist find?",
+        "bins": [{"text": "Igneous"}, {"text": "Sedimentary"}, {"text": "Metamorphic"}],
         "items": [
-          { "text": "cooled lava", "bin": 0 },
-          { "text": "shells pressed together", "bin": 1 },
-          { "text": "limestone baked into marble", "bin": 2 },
-          { "text": "granite with big crystals", "bin": 0 },
-          { "text": "sandstone in layers", "bin": 1 }
+          {"text": "a gray rock full of broken shells", "bin": 1},
+          {"text": "large crystals, locked together in every direction", "bin": 0},
+          {"text": "grains of sand in flat layers", "bin": 1},
+          {"text": "shiny minerals in bent stripes", "bin": 2},
+          {"text": "black and smooth, from the side of a volcano", "bin": 0},
+          {"text": "marble that used to be limestone", "bin": 2}
         ],
-        "hints": ["Was it melted, made of bits, or changed while solid?", "Crystals that grew from melted rock are igneous. Bits stuck together are sedimentary."]
+        "hints": [
+          "Can you see bits, crystals or stripes?",
+          "Did it melt all the way, or change while it was still solid?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Two rocks cooled from melted rock. Which one has bigger crystals?",
-        "options": [{ "text": "the one that cooled in the sea" }, { "text": "the one that cooled slowly, deep underground" }, { "text": "they are always the same" }],
-        "answer": 1,
-        "hints": ["What do crystals need in order to grow?", "More time means bigger crystals."]
+        "say": "Two rocks came from the same melted rock. One has crystals as big as peas. The other has none that you can see. What happened?",
+        "options": [
+          {"text": "The first was hotter when it began to cool."},
+          {"text": "The first was squeezed harder after it cooled."},
+          {"text": "The first is older, so its crystals kept growing."},
+          {"text": "The first cooled slowly, deep underground."}
+        ],
+        "answer": 3,
+        "hints": [
+          "What does a crystal need if it is going to grow large?",
+          "Where would melted rock stay warm for a long time?"
+        ]
       },
       {
         "type": "sort",
-        "say": "What drives each one?",
-        "bins": [{ "text": "The sun" }, { "text": "Heat inside Earth" }],
+        "say": "Which energy is behind each change?",
+        "bins": [{"text": "The sun"}, {"text": "Heat inside Earth"}],
         "items": [
-          { "text": "rain wearing down a cliff", "bin": 0 },
-          { "text": "rock melting into magma", "bin": 1 },
-          { "text": "wind carrying sand", "bin": 0 },
-          { "text": "plates pushing up mountains", "bin": 1 }
+          {"text": "Wind piles sand into dunes.", "bin": 0},
+          {"text": "Two plates crumple up a mountain range.", "bin": 1},
+          {"text": "A glacier fed by snow grinds a valley.", "bin": 0},
+          {"text": "Limestone is baked into marble.", "bin": 1},
+          {"text": "Rock melts under a volcano.", "bin": 1},
+          {"text": "Rain wears a statue's face smooth.", "bin": 0}
         ],
-        "hints": ["Does it happen up here in the weather, or deep down?", "Weather runs on sunlight. Melting and mountain building don't."]
+        "hints": [
+          "What lifted the water that falls as rain and snow?",
+          "Would it still happen if the sky went dark?"
+        ]
       },
       {
         "type": "order",
-        "say": "How does a shell end up at the top of a mountain? Put the steps in order.",
-        "items": [{ "text": "a sea animal dies and sinks" }, { "text": "shells pile up and get buried" }, { "text": "they harden into limestone" }, { "text": "plates collide and push the rock up" }],
-        "hints": ["It starts on the bottom of a sea.", "It has to turn to stone before it can be lifted as a mountain."]
+        "say": "How did sea animals get to the top of Everest, and how do they leave it? Put the steps in order.",
+        "items": [
+          {"text": "Shells sink to the floor of a warm sea."},
+          {"text": "The weight above turns them into limestone."},
+          {"text": "India runs into Asia and the seabed crumples upward."},
+          {"text": "Ice breaks bits off the summit."},
+          {"text": "Rivers drop the bits in the Bay of Bengal."}
+        ],
+        "hints": [
+          "What has to happen to the shells before they can be lifted as rock?",
+          "Which steps does Earth's inner heat drive, and which does the sun?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What makes a rock metamorphic and not igneous?",
-        "options": [{ "text": "It never melted" }, { "text": "It is heavier" }, { "text": "It is older" }],
+        "say": "A geologist finds a rock with stripes that are bent and smeared. How does she know that it never melted completely?",
+        "options": [
+          {"text": "Melted rock is always black."},
+          {"text": "Melting would have wiped the stripes out."},
+          {"text": "Stripes form only in rivers."},
+          {"text": "A melted rock would be much heavier."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What happened to the colors of the chocolate in the hot bowl?",
+          "What happened to them when you only warmed and squeezed it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Theo says, \"Rocks always go igneous, sedimentary, metamorphic, then back to igneous.\" Which example shows that he is wrong?",
+        "options": [
+          {"text": "Sandstone is worn back to sand and becomes sandstone again."},
+          {"text": "Marble melts and later cools into new rock."},
+          {"text": "Lava cools and becomes basalt."},
+          {"text": "Mudstone is buried and becomes slate."}
+        ],
         "answer": 0,
-        "hints": ["Think of the chocolate you folded in warm hands.", "If it melts completely, the stripes are gone and it starts again."]
+        "hints": [
+          "Which examples would fit on his ring?",
+          "Which one goes back a step, or skips one?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which of these can be worn down into sediment?",
-        "options": [{ "text": "only sedimentary rock" }, { "text": "only igneous rock" }, { "text": "any kind of rock" }],
-        "answer": 2,
-        "hints": ["Does rain choose what it falls on?", "The rock cycle is a web, not a one-way ring."]
+        "say": "Suppose the heat inside Earth died away but the sun kept shining. What would the land be like after a very long time?",
+        "options": [
+          {"text": "low and flat, with no new mountains"},
+          {"text": "covered in new volcanoes"},
+          {"text": "higher, because nothing would pull the mountains down"},
+          {"text": "much the same as today"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which arrows on your map would you cross out?",
+          "What would still be wearing the mountains down? What would build them up?"
+        ]
       },
       { "type": "done", "say": "You followed a rock all the way around.", "offscreen": "Find a stone in use near you. What was it before?" }
     ]
