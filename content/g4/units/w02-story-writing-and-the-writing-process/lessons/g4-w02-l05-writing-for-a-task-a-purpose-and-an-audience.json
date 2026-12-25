@@ -90,7 +90,7 @@
       {
         "type": "choose",
         "say": "Theo writes a note to Grandpa about the giant pumpkin grown from Grandpa's seeds. What is the main purpose?",
-        "options": [{"text": "To explain how to grow pumpkins"}, {"text": "To share the news and say thank you"}, {"text": "To scare Grandpa"}],
+        "options": [{"text": "To explain how to grow pumpkins"}, {"text": "To share the news and say thank you"}, {"text": "To talk Grandpa into coming for a visit"}],
         "answer": 1,
         "hints": [
           "Grandpa sent the seeds. Why would Theo write to him?",
@@ -148,8 +148,8 @@
         "say": "The garden club wants to know how Theo grew the pumpkin, so they can try it. Which way of organizing fits best?",
         "options": [
           {"text": "Steps in order, from planting the seed to picking the pumpkin"},
-          {"text": "A rhyming poem with no facts"},
-          {"text": "A list of Theo's favorite foods"}
+          {"text": "A story about a seed that dreams of being big"},
+          {"text": "A thank-you letter that says how big it grew"}
         ],
         "answer": 0,
         "hints": [

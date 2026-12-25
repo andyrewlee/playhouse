@@ -86,7 +86,7 @@
       {
         "type": "choose",
         "say": "Priya's reason is: active play makes your body stronger. Which sentence is a fact that supports it?",
-        "options": [{"text": "Running is the most fun thing ever."}, {"text": "Your heart is a muscle, and it gets stronger when it works."}, {"text": "My sneakers are blue."}],
+        "options": [{"text": "Running is the most fun thing ever."}, {"text": "Your heart is a muscle, and it gets stronger when it works."}, {"text": "Everybody knows active play is good for you."}],
         "answer": 1,
         "hints": [
           "A fact can be checked in a trusted book. Which sentence could you check?",
@@ -112,7 +112,7 @@
       {
         "type": "choose",
         "say": "Which detail is the most specific?",
-        "options": [{"text": "We played kickball for 40 minutes after school."}, {"text": "We played a lot."}, {"text": "Playing is good."}],
+        "options": [{"text": "We played kickball for 40 minutes after school."}, {"text": "We played outside for a long time."}, {"text": "We had so much fun playing together."}],
         "answer": 0,
         "hints": [
           "A specific detail tells exactly what, when or how much. Which one could you picture?",
@@ -123,7 +123,7 @@
       {
         "type": "choose",
         "say": "Priya's first try said: Active play is good for your body. Everybody knows that. What is the problem with this support?",
-        "options": [{"text": "It has too many numbers."}, {"text": "It is about the wrong topic."}, {"text": "It repeats the reason and gives no facts or details."}],
+        "options": [{"text": "It gives facts but forgets to give a reason."}, {"text": "It gives an example but no reason."}, {"text": "It repeats the reason and gives no facts or details."}],
         "answer": 2,
         "hints": [
           "Does the second sentence prove anything, or just say it again?",

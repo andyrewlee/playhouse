@@ -114,7 +114,7 @@
       {
         "type": "choose",
         "say": "Which heading fits this section? Young workers clean the cells. Older workers guard the hive. The oldest workers collect nectar.",
-        "options": [{"text": "The Queen"}, {"text": "A Worker's Busy Day"}, {"text": "Bears and Honey"}],
+        "options": [{"text": "The Queen"}, {"text": "A Worker's Busy Day"}, {"text": "How Bees Make Honey"}],
         "answer": 1,
         "hints": [
           "Which kind of bee is every sentence about?",
@@ -136,7 +136,7 @@
       {
         "type": "choose",
         "say": "Which illustration would help a reader most in the section Life in the Hive?",
-        "options": [{"text": "A labeled drawing of honeycomb, with honey in some cells and eggs in others"}, {"text": "A drawing of a flower with no labels"}, {"text": "A drawing of a beekeeper's truck"}],
+        "options": [{"text": "A labeled drawing of honeycomb, with honey in some cells and eggs in others"}, {"text": "A drawing of a flower with no labels"}, {"text": "A map of the places where apples and cherries grow"}],
         "answer": 0,
         "hints": [
           "Which picture shows something from inside the hive?",
@@ -147,7 +147,7 @@
       {
         "type": "choose",
         "say": "Which multimedia would best help a reader understand the waggle dance?",
-        "options": [{"text": "A recording of a song about the beach"}, {"text": "A list of flower names"}, {"text": "A short video of bees doing the waggle dance"}],
+        "options": [{"text": "A recording of bees buzzing"}, {"text": "A photo of a bee on a flower"}, {"text": "A short video of bees doing the waggle dance"}],
         "answer": 2,
         "hints": [
           "The waggle dance is a way of moving. What kind of media shows movement?",

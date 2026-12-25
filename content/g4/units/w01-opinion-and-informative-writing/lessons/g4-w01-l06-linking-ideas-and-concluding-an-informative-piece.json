@@ -149,7 +149,7 @@
       {
         "type": "choose",
         "say": "Which is the best concluding statement for the camel piece?",
-        "options": [{"text": "Camels have humps."}, {"text": "I want a pet camel someday."}, {"text": "With fat-filled humps, sand-proof eyes and feet and the power to go days without water, camels are made for the desert."}],
+        "options": [{"text": "That is everything I know about camels, and I hope you liked it."}, {"text": "I want a pet camel someday."}, {"text": "With fat-filled humps, sand-proof eyes and feet and the power to go days without water, camels are made for the desert."}],
         "answer": 2,
         "hints": [
           "A concluding statement wraps up the whole piece. Which one mentions more than one section?",

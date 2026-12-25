@@ -121,7 +121,7 @@
         "say": "Which line of dialogue moves the story forward?",
         "options": [
           {"text": "\"Hi.\" \"Hi.\" \"How are you?\" \"Fine.\""},
-          {"text": "\"I like your shoes.\""},
+          {"text": "\"There are a lot of chairs in here tonight.\""},
           {"text": "\"Pretend it's empty. Sing to the clock on the back wall.\""}
         ],
         "answer": 2,

@@ -146,7 +146,7 @@
       {
         "type": "choose",
         "say": "Which is the best concluding statement for Marcus's piece?",
-        "options": [{"text": "A chessboard has 64 squares."}, {"text": "Planning ahead, patience and time with people you love are three great reasons for every kid to learn chess."}, {"text": "Checkers is fun, too."}],
+        "options": [{"text": "A chessboard has 64 squares, and each player starts with 16 pieces."}, {"text": "Planning ahead, patience and time with people you love are three great reasons for every kid to learn chess."}, {"text": "Chess can also make you better at math, so every kid should learn it."}],
         "answer": 1,
         "hints": [
           "A concluding statement goes back to the opinion. Which one mentions the opinion?",

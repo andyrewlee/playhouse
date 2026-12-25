@@ -137,8 +137,8 @@
         "say": "Pepper is gone and the gate is open. Which event unfolds naturally next?",
         "options": [
           {"text": "Maya runs outside and calls Pepper's name."},
-          {"text": "Maya starts reading a new book."},
-          {"text": "Maya's class goes on a field trip to the zoo."}
+          {"text": "Maya goes home and finishes her pancakes."},
+          {"text": "Leo tells Maya about a movie he saw."}
         ],
         "answer": 0,
         "hints": [

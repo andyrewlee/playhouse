@@ -135,7 +135,7 @@
       {
         "type": "choose",
         "say": "Jordan put the reason about animals last. Why is that a good choice?",
-        "options": [{"text": "It is the reason Jordan thinks is strongest, so the reader remembers it."}, {"text": "It is the shortest reason."}, {"text": "Jordan forgot it until the end."}],
+        "options": [{"text": "It is the reason Jordan thinks is strongest, so the reader remembers it."}, {"text": "It is the reason Jordan thought of last."}, {"text": "It is the weakest reason, so Jordan kept it away from the start."}],
         "answer": 0,
         "hints": [
           "What does Jordan call this reason in the piece?",
@@ -146,7 +146,7 @@
       {
         "type": "choose",
         "say": "Which introduction introduces a story clearly for someone who has never read it?",
-        "options": [{"text": "This book is good and you should read it."}, {"text": "I read it last week."}, {"text": "In the story Rosa and the River Robot, a girl builds a robot to clean up her town's river. I think it is the best book on my shelf because it is funny, it is exciting and it made me want to build things."}],
+        "options": [{"text": "This book is good and you should read it."}, {"text": "I read this book last week, and I finished it in two days. It was so good."}, {"text": "In the story Rosa and the River Robot, a girl builds a robot to clean up her town's river. I think it is the best book on my shelf because it is funny, it is exciting and it made me want to build things."}],
         "answer": 2,
         "hints": [
           "Which one tells you the title and what the story is about?",

@@ -63,7 +63,7 @@
         "items": [
           {"type": "passage", "part": "Volcanoes: Windows into Earth"},
           {"type": "choice", "text": "Which sentence is a definition?", "choices": ["(a) \"A crater is a bowl-shaped hole at the top of a volcano.\"", "(b) \"Craters are cool.\""]},
-          {"type": "choice", "text": "Which word is more precise for a piece about weather?", "choices": ["rain", "water stuff"]},
+          {"type": "choice", "text": "Which is more precise for a piece about weather?", "choices": ["hail", "bad weather"]},
           {"type": "problem", "text": "Zainab wrote this in a nature journal: \"The bird made a thing out of twigs.\" What is the precise word for \"thing\"?", "answer": "box", "box_width": 1.8},
           {"type": "problem", "text": "Which sentence is a quotation, and how can you tell? (a) \"The park ranger said that bears can smell food from far away.\" (b) \"The park ranger told us, 'Never leave food in your tent.'\"", "answer": "lines", "lines": 2},
           {"type": "choice", "text": "Rahel is writing a report on elephants. Which is the more concrete detail?", "choices": ["(a) \"Elephants eat a lot.\"", "(b) \"An adult elephant can spend most of the day eating.\""]},
@@ -86,7 +86,7 @@
       {
         "type": "choose",
         "say": "Which sentence defines a word for the reader?",
-        "options": [{"text": "Volcanoes are amazing."}, {"text": "Magma is melted rock under the ground."}, {"text": "I saw a volcano in a movie."}],
+        "options": [{"text": "Volcanoes are amazing."}, {"text": "Magma is melted rock under the ground."}, {"text": "Some lava is hotter than 1,000 degrees Celsius."}],
         "answer": 1,
         "hints": [
           "A definition tells what a word means. Which sentence explains a word?",
@@ -123,10 +123,10 @@
       {
         "type": "choose",
         "say": "Which sentence includes a quotation?",
-        "options": [{"text": "Aunt Rosa is a geologist."}, {"text": "Aunt Rosa likes rocks a lot."}, {"text": "Aunt Rosa told me, \"A volcano is like a window into our planet.\""}],
+        "options": [{"text": "Aunt Rosa is a geologist."}, {"text": "Aunt Rosa told me that a volcano is like a window into our planet."}, {"text": "Aunt Rosa told me, \"A volcano is like a window into our planet.\""}],
         "answer": 2,
         "hints": [
-          "A quotation gives someone's exact words. Which sentence tells what Rosa said?",
+          "A quotation gives someone's exact words. Which sentence shows the words just as Rosa said them?",
           "Look for the marks that go around spoken words."
         ],
         "praise": "Yes. The quotation marks show Rosa's exact words, and the sentence says who said them."

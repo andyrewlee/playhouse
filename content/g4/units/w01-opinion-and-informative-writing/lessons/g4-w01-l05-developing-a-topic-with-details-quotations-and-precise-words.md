@@ -106,7 +106,7 @@ From magma deep underground to brand-new islands, volcanoes show that our planet
 Your child works the printed page. Problem 6 needs Leo's final piece, which is printed at the top.
 
 1. Which sentence is a definition? (a) "A crater is a bowl-shaped hole at the top of a volcano." (b) "Craters are cool."
-2. Which word is more precise for a piece about weather: rain or water stuff?
+2. Which is more precise for a piece about weather: hail or bad weather?
 3. Zainab wrote this in a nature journal: "The bird made a thing out of twigs." What is the precise word for "thing"?
 4. Which sentence is a quotation, and how can you tell? (a) "The park ranger said that bears can smell food from far away." (b) "The park ranger told us, 'Never leave food in your tent.'"
 5. Rahel is writing a report on elephants. Which is the more concrete detail? (a) "Elephants eat a lot." (b) "An adult elephant can spend most of the day eating."
@@ -117,7 +117,7 @@ Your child works the printed page. Problem 6 needs Leo's final piece, which is p
 **Answer key:**
 
 1. (a).
-2. Rain.
+2. Hail.
 3. Nest.
 4. (b). It gives the ranger's exact words inside quotation marks. (a) tells what the ranger said in other words.
 5. (b). It tells how much of the day, which a reader can picture.
