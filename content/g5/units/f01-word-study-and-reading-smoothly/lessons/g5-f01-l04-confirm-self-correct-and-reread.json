@@ -121,7 +121,7 @@
       {
         "type": "choose",
         "say": "In The Desert Project, why did one cactus droop?",
-        "options": [{"text": "It was planted upside down."}, {"text": "The sand was too cold."}, {"text": "The lamp got too hot."}],
+        "options": [{"text": "They gave it too much water."}, {"text": "The sand was too cold."}, {"text": "The lamp got too hot."}],
         "answer": 2,
         "hints": ["Find the part where Marco wants to give up.", "What did Lena and Marco move to fix the problem?"]
       },

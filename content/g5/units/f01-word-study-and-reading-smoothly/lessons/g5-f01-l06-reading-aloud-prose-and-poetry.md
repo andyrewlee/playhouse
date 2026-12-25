@@ -117,7 +117,7 @@ and the sky wide open ahead.
 
 ### Step 4. Rehearse: read it again, then again (6 min)
 
-**Do:** Your child reads the whole story aloud twice more, following the marks, while you time one minute each time. Chart Readings 2 and 3 with their expression scores.
+**Do:** Your child reads aloud twice more, following the marks: first from the start through Grandma's line "much scarier than the ice", then the whole story. Time the first minute of each. Chart Readings 2 and 3 with their expression scores.
 
 **Say:** "What do you predict for your words this time? For your expression?"
 

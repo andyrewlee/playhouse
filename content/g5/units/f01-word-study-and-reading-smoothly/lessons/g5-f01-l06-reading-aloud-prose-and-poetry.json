@@ -84,14 +84,14 @@
       {
         "type": "choose",
         "say": "Grandma Rosa tells her story slowly, by candlelight. What rate fits her storytelling?",
-        "options": [{"text": "slow and calm, with pauses"}, {"text": "as fast as you can"}],
+        "options": [{"text": "slow and calm, with pauses"}, {"text": "as fast as you can"}, {"text": "loud and jumpy, like Nico's hooray"}],
         "answer": 0,
         "hints": ["What is the mood in that part of the story: rushed, or cozy?", "The story says she speaks slowly. Which choice matches?"]
       },
       {
         "type": "choose",
         "say": "In The Kite, a line ends with the word gust, and the next line goes on: that tugged at my sleeve. What should you do at the end of the gust line?",
-        "options": [{"text": "Take a long stop, because every line needs one."}, {"text": "Keep going, because the sentence continues."}],
+        "options": [{"text": "Take a long stop, because every line needs one."}, {"text": "Let your voice fall, to show the stanza is over."}, {"text": "Keep going, because the sentence continues."}],
         "answer": 1,
         "hints": ["Is there a comma or period after gust?", "Read the two lines together: a gust that tugged at my sleeve. Where does the idea really end?"]
       },
@@ -124,7 +124,7 @@
       {
         "type": "choose",
         "say": "In The Blackout, why does Ava say the blackout was the best part of the night?",
-        "options": [{"text": "Because the TV show was boring."}, {"text": "Because Grandma Rosa told a story and they spent time together."}, {"text": "Because she likes the cold."}],
+        "options": [{"text": "Because the TV show was boring."}, {"text": "Because Grandma Rosa told a story and they spent time together."}, {"text": "Because the lights finally came back on."}],
         "answer": 1,
         "hints": ["Find what the family did while the lights were out.", "Reread the end. What does Ava wish had lasted longer?"]
       },

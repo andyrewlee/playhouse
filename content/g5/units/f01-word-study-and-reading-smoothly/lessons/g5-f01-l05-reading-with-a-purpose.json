@@ -99,35 +99,35 @@
       {
         "type": "choose",
         "say": "Why is an octopus's blood blue?",
-        "options": [{"text": "It drinks blue seawater."}, {"text": "It uses copper to carry oxygen."}, {"text": "It eats blue fish."}],
+        "options": [{"text": "Its gills soak up blue color from the water."}, {"text": "It uses copper to carry oxygen."}, {"text": "It uses iron to carry oxygen, the way our blood does."}],
         "answer": 1,
         "hints": ["Find the section Three Hearts and Blue Blood.", "Our blood uses iron and looks red. What does the article say an octopus's blood uses instead?"]
       },
       {
         "type": "choose",
         "say": "Which sentence best sums up the section Now You See It, Now You Don't?",
-        "options": [{"text": "An octopus has eight arms."}, {"text": "An octopus can change its color and its skin in a moment to hide."}, {"text": "Octopuses live in the ocean."}],
+        "options": [{"text": "An octopus has eight arms."}, {"text": "An octopus can change its color and its skin in a moment to hide."}, {"text": "An octopus has thousands of tiny sacs of color in its skin."}],
         "answer": 1,
         "hints": ["A summary tells what the whole section is mostly about, not just one fact from anywhere.", "Which choice is about hiding, the main idea of that section?"]
       },
       {
         "type": "choose",
         "say": "You read: the octopus shoots away by pushing water out of its siphon. You don't know what siphon means. What should you do first?",
-        "options": [{"text": "Reread the sentence and the ones around it for clues."}, {"text": "Stop reading the article."}, {"text": "Guess and never check."}],
+        "options": [{"text": "Reread the sentence and the ones around it for clues."}, {"text": "Skip the word, because one word can't matter."}, {"text": "Guess what it means and keep going."}],
         "answer": 0,
         "hints": ["Which choice uses the text to help you?", "Often the sentence tells you what a new word means, if you go back and look."]
       },
       {
         "type": "choose",
         "say": "Your purpose question was: how does an octopus hide? Which answer uses proof from the article?",
-        "options": [{"text": "It is good at hiding because it is smart."}, {"text": "It hides because the ocean is big."}, {"text": "It changes its color and the bumps on its skin to match what is around it."}],
+        "options": [{"text": "It is good at hiding because it is smart."}, {"text": "It squirts dark ink and shoots away backward."}, {"text": "It changes its color and the bumps on its skin to match what is around it."}],
         "answer": 2,
         "hints": ["Proof means the answer matches what the article actually says.", "Which answer tells how, with details from the section about hiding?"]
       },
       {
         "type": "choose",
         "say": "What can an octopus's suckers do besides grip?",
-        "options": [{"text": "see in the dark"}, {"text": "make ink"}, {"text": "taste what they touch"}],
+        "options": [{"text": "change color"}, {"text": "make ink"}, {"text": "taste what they touch"}],
         "answer": 2,
         "hints": ["Find the section Eight Arms and No Bones.", "Reread the sentences about the suckers. What else do they sense?"]
       },

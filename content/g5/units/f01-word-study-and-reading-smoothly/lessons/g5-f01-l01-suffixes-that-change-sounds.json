@@ -125,7 +125,7 @@
       {
         "type": "choose",
         "say": "Read: The magician made the treasure disappear in a puff of smoke. Which two words have the endings that say /shun/ and /zher/?",
-        "options": [{"text": "puff and smoke"}, {"text": "magician and treasure"}, {"text": "disappear and made"}],
+        "options": [{"text": "magician and disappear"}, {"text": "magician and treasure"}, {"text": "disappear and treasure"}],
         "answer": 1,
         "hints": ["Look for the long words in the sentence.", "Find the word that ends in c, i, a, n and the word that ends in s, u, r, e."]
       },
