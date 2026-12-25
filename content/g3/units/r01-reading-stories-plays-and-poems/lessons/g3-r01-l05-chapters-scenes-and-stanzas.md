@@ -12,6 +12,7 @@ Grade 3 readers meet longer chapter books, plays and poems, and need words for t
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-r01-l05-cards-to-cut.pdf), or write them by hand.
 - Read the play and the poem yourself once.
 - Print or copy both in large type, and have Lucy and the Tangled Duckling from lesson 2 handy.
 - Write four pancake steps on four paper strips and shuffle them: Flip it over. Mix flour, egg and milk in a bowl. Pour the batter in a hot pan. Eat it.

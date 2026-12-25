@@ -12,6 +12,7 @@ Writers use nonliteral language constantly to show feelings and paint pictures. 
 
 About 8 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-r01-l04-cards-to-cut.pdf), or write them by hand.
 - Read Break a Leg, Eli yourself once, and notice the phrases that don't mean what they say.
 - Print or copy the story so your child can highlight it.
 - Wrap a sock around Teddy's leg like a bandage (any stuffed animal works) and set him on the table.

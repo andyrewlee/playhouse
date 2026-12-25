@@ -12,6 +12,7 @@ Real problems often take two steps: two things at the store and then the change.
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m04-l01-cards-to-cut.pdf), or write them by hand.
 - Count 30 pieces of dry pasta (or small crackers) into a bowl.
 - Cut 4 long strips from scrap paper, about 2 fingers wide. Have tape and scissors handy.
 - For the game, write prices on 12 index cards: 8, 12, 15, 17, 19, 21, 24, 26, 29, 33, 38 and 45 cents.

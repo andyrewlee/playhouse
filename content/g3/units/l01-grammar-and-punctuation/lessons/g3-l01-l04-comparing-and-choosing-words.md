@@ -12,6 +12,7 @@ Your child compares all day ("my piece is bigger"), and grade 3 math, science an
 
 About 7 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-l01-l04-cards-to-cut.pdf), or write them by hand.
 - Three pieces of fruit or vegetables that look close in size, such as an apple, an orange and a potato, and a kitchen scale if you have one. Add two clementines to peel.
 - Clear a strip of floor about as long as the room.
 - Write these strong words on index cards: crept, dashed, tiptoed, stomped, whispered, shouted, gobbled, nibbled, peeked, enormous, tiny, slimy. Write four mood cards: spooky, funny, in a hurry, sleepy.

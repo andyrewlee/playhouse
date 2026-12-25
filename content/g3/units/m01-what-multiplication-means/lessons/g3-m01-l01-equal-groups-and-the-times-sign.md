@@ -12,6 +12,7 @@ Everything in Grade 3 multiplication and division rests on this one idea. A chil
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m01-l01-cards-to-cut.pdf), or write them by hand.
 - Roll 4 pairs of socks into balls, so each ball is 2 socks. Keep them in a bag.
 - Set out 8 paper cups and a bowl of about 60 dried beans.
 - Make 10 order cards for Cup Shop, one fact on each index card: 3 × 4, 4 × 6, 5 × 2, 2 × 5, 6 × 3, 4 × 5, 3 × 6, 5 × 5, 2 × 7, 6 × 4.

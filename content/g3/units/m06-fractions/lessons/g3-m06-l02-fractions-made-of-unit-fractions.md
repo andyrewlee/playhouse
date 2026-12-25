@@ -12,6 +12,7 @@ Last lesson your child named one equal part. Now they see that every fraction is
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m06-l02-cards-to-cut.pdf), or write them by hand.
 - The paper fraction strips from lesson 1.
 - Three more strips of paper the same length. Fold one into fourths, one into eighths (fold in half three times) and one into thirds, and crease the folds.
 - A sandwich, tortilla or slice of toast, and a knife for you.

@@ -12,6 +12,7 @@ In grade 2 your child gathered facts from one book or from memory. Now they deci
 
 About 15 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-w03-l01-cards-to-cut.pdf), or write them by hand.
 - Copy or print Honeybees at Work (below) in large type.
 - A jar of honey and a spoon (or any food or object from your child's own topic).
 - 20 index cards, with "Source:" written at the bottom of 8. On four others write the hook questions: "Do bees sting?", "How do honeybees live and work together?", "What is everything about every bug on Earth?" and "Why is honey sticky?"

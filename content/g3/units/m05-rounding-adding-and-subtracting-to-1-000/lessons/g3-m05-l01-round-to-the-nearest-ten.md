@@ -12,6 +12,7 @@ Rounding is how people think about numbers that don't need to be exact: "about 3
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m05-l01-cards-to-cut.pdf), or write them by hand.
 - Find 5 dimes and 10 pennies. Paper slips marked "10 cents" and "1 cent" work just as well.
 - Stick a strip of masking tape about an arm's length long on the table. Make 11 marks along it, evenly spaced, and write 40 under the first mark, 45 under the middle one and 50 under the last.
 - Write these on index cards, one per card: 347, 683, 196, 458.

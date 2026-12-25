@@ -20,6 +20,7 @@ When your child argues this, press for the link: *this* feature solves *this* pr
 
 About 10 minutes. **Plan the day:** do Steps 1 to 4 in the morning, if you can, and look at the leaves again after lunch and before bed.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-s03-l02-cards-to-cut.pdf), or write them by hand.
 - 3 equal pieces of paper towel, a bowl of water, a sheet of waxed paper, and a tray or baking sheet.
 - A sunny or airy place for the tray.
 - 9 slips of paper. Write one on each: *saguaro cactus, kangaroo rat, spadefoot toad, desert tortoise, leopard frog, cottonwood tree, trout, polar bear, water lily*.

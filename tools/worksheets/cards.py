@@ -49,6 +49,7 @@ STRIP = colors.HexColor("#eeeeee")
 OPTIONS = {"fold", "strip", "tall", "numbers"}
 SIZES = [40, 34, 30, 26, 23, 20, 18, 16, 15, 14]
 NOTE = 8.5
+UNDER = re.compile(r"(?<!_)_([A-Za-z\d][^_]*)_(?!_)")
 BLANK = "[blank]"
 
 
@@ -103,7 +104,7 @@ def parse(text, lid):
                 raise Bad(f"{lid} line {n}: no picture {picture}")
         else:
             picture = None
-        one["cards"] += [dict(front="" if front == BLANK else front, back=back, picture=picture, own=own)] * times
+        one["cards"] += [dict(words=front, front="" if front == BLANK else shown(front), back=shown(back), behind=back, picture=picture, own=own)] * times
     for one in sets:
         if not one["cards"]:
             raise Bad(f"{lid}: {one['name']} has no cards")
@@ -121,9 +122,18 @@ def mixed(cards, seed):
     return out
 
 
+def shown(text):
+    """The words as they are printed: a sum stays on one line, and a 6 or 9 that could be read upside down gets a line under it."""
+    if re.fullmatch(r"[01689]*[69][01689]*", text):
+        return f"_{text}_"
+    if re.search(r"\d", text) and not re.search(r"[A-Za-z]{2}", text):
+        return re.sub(r"(?<=[\d)?]) - (?=[\d(?])", " \u2212 ", text).replace(" ", "\u00a0")
+    return text
+
+
 def markup(text):
     text = re.sub(r'(^|[\s(])"', "\\1\u201c", text).replace('"', "\u201d").replace("'", "\u2019")
-    return re.sub(r"(?<!_)_([A-Za-z][^_]*)_(?!_)", r"<u>\1</u>", escape(text)).replace(" // ", "<br/>")
+    return UNDER.sub(r"<u>\1</u>", escape(text)).replace(" // ", "<br/>")
 
 
 def para(text, size, bold=False):
@@ -136,7 +146,7 @@ def fits(text, size, w, bold=False):
     if not text:
         return 0
     font = "Reader-Bold" if bold else "Reader"
-    if max(pdfmetrics.stringWidth(z, font, size) for z in re.sub(r"(?<!_)_([A-Za-z][^_]*)_(?!_)", r"\1", text).split()) > w:
+    if max(pdfmetrics.stringWidth(z, font, size) for z in UNDER.sub(r"\1", text).split(" ")) > w:
         return None
     return para(text, size, bold).wrap(w, 9999)[1]
 
@@ -196,9 +206,9 @@ def draw_card(c, one, card, x, top, w, h, size, back):
     c.setDash()
     c.rect(x, top - h, w, h, stroke=1, fill=0)
     if one["tag"]:
-        c.setFont("Sans", 8)
+        c.setFont("Sans", 8 if one["tag"][0].isalpha() else 14)
         c.setFillColor(R.SOFT)
-        c.drawString(x + 6, top - 12, one["tag"])
+        c.drawString(x + 6, top - (12 if one["tag"][0].isalpha() else 17), one["tag"])
     if one.get("fold"):
         c.setDash(2, 3)
         c.line(x + w / 2, top, x + w / 2, top - h)
@@ -216,7 +226,8 @@ def draw_card(c, one, card, x, top, w, h, size, back):
     if card["picture"] or one.get("tall"):
         draw_text(c, card["front"], size, x, top - 62, w, room - 62)
     else:
-        draw_text(c, card["front"], size, x, top, w, room)
+        aside = 10 if one["tag"] and not one["tag"][0].isalpha() else 0      # clear of the mark in the corner
+        draw_text(c, card["front"], size, x + aside, top, w - aside, room)
 
 
 def strip_lines(one, more):

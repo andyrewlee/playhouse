@@ -10,8 +10,9 @@ In grade 2 your child organized facts into a few points. Grade 3 writers gather 
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-w01-l04-cards-to-cut.pdf), or write them by hand.
 - Print or copy Sea Turtles: Ocean Travelers (below) in large type.
 - Make a jumble: about 20 mixed things on a tray (spoons, socks, crayons, hair ties, a key) with one pen buried in the middle.
 - Write these 9 facts on index cards, one per card: "Penguins cannot fly." "Penguins are strong swimmers." "Penguins have black and white feathers." "Penguins eat fish." "Penguins also eat squid." "Penguins eat tiny animals called krill." "Many penguins live in cold, icy places." "Some penguins live on warm beaches." "Almost all penguins live in the southern half of the world."

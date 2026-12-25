@@ -10,8 +10,9 @@ The Grade 3 standard asks for fluency using place value, properties of operation
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m05-l05-cards-to-cut.pdf), or write them by hand.
 - Get out the coins or slips from lesson 3: at least 7 dollars, 15 dimes and 15 pennies.
 - Stick a long strip of masking tape on the table or floor, with no marks. It becomes an open number line.
 - Write these four problems on index cards, one per card: 498 + 267, 803 - 397, 645 - 283, 702 - 695. On two more cards write 602 - 198 and 358 + ? = 600.

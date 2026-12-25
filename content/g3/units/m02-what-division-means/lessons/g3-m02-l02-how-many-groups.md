@@ -10,8 +10,9 @@ Many real questions are this kind of division: how many cartons for 30 eggs, how
 
 ## Prep
 
-About 5 minutes.
+About 4 minutes if you print the cards, 5 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m02-l02-cards-to-cut.pdf), or write them by hand.
 - 40 counters or pieces of dried pasta. Today they are cookies for a pretend bake sale.
 - 8 paper cups or small zip bags, the "bake sale bags".
 - A sticky note for your child's guess.

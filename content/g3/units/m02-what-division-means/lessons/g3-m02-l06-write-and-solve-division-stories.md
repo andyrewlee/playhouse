@@ -10,8 +10,9 @@ This lesson joins meaning and method: what a quotient stands for, and the missin
 
 ## Prep
 
-About 5 minutes.
+About 3 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m02-l06-cards-to-cut.pdf), or write them by hand.
 - A "picnic plan" written on an index card or scrap of paper: "Family picnic, Saturday. 24 guests. Each picnic table seats 6. 36 cupcakes to share equally among the tables. 40 juice boxes, in packs of 8."
 - 40 counters and 4 bowls or plates to stand in for tables.
 - 3 index cards with divisions for your child's stories: 42 ÷ 7, 54 ÷ 6, 28 ÷ 4.

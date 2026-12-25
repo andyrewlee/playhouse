@@ -12,6 +12,7 @@ In grade 2 your child read clocks to five minutes, where the long hand points at
 
 About 10 minutes, once.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m07-l01-cards-to-cut.pdf), or write them by hand.
 - The paper plate clock from grade 2, or a new one: a plate with 1 to 12 spaced evenly and two paper hands on a brass fastener. Your child adds the minute marks in Step 2.
 - A fine marker.
 - Sticky notes. Write 5, 10, 15 and on up to 55 on small pieces, ready to stick outside the plate by each number.

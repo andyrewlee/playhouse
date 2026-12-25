@@ -12,6 +12,7 @@ Your child will tell apart related words that describe a state of mind or how su
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-l02-l07-cards-to-cut.pdf), or write them by hand.
 - On index cards, write: wondered, suspected, believed, knew, heard, maybe, probably, definitely.
 - Make a sureness line on the floor with a long strip of masking tape (or a piece of string), about 3 big steps long. Write "no idea" on a sticky note at one end and "completely sure" at the other.
 - Set up a cracker mystery: empty a cracker or cookie jar, hide the crackers in a cupboard, and leave a trail of evidence for later: a few crumbs on a stuffed animal's lap, and an empty wrapper beside it.

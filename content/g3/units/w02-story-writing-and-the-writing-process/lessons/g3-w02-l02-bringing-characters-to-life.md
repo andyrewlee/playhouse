@@ -10,8 +10,9 @@ Grade 3 adds dialogue to the actions and feelings of grade 2, and asks for all f
 
 ## Prep
 
-About 8 minutes.
+About 7 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-w02-l02-cards-to-cut.pdf), or write them by hand.
 - Copy or print both versions of The Bird on the Porch (below) in large type.
 - On 4 index cards, write one tool each: Dialogue (what they say), Actions (what they do), Thoughts (what they think), Feelings (what their body feels).
 - On 8 more cards, write a feeling each for the games: nervous, proud, jealous, relieved, grumpy, embarrassed, bored, thrilled.

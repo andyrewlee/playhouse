@@ -10,8 +10,9 @@ In lesson 3 your child learned to come prepared and take turns. Now the talk bec
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-w03-l04-cards-to-cut.pdf), or write them by hand.
 - Copy or print Getting Through Winter (below) in large type, and give it to your child the evening before with sticky notes.
 - About 20 LEGO bricks, wooden blocks or stacking cups.
 - Eight talk move cards, written on index cards in three piles. Check: "Do you mean...?", "Can you say more about that?", "What does ___ mean?" Link: "I agree with ___ because...", "I want to add to what ___ said...", "I see it differently from ___ because..." Explain: "I used to think ___, but now I think ___ because...", "I still think ___, and now I also know..."

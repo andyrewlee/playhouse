@@ -26,6 +26,7 @@ The habits that go with it are sometimes called **civic virtues**. You already t
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-h04-l03-cards-to-cut.pdf), or write them by hand.
 - Choose a real decision for Day 2, with a real limit. Good ones: how to spend $10 on something for everybody; what to do on Saturday afternoon; how to share a room or a screen. It has to be one where you'll accept what the group chooses.
 - 5 index cards. Write one of the five steps on each.
 - Something to hold as a "talking piece", such as a wooden spoon.

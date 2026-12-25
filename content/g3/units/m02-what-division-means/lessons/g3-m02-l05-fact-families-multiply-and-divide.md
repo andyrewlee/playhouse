@@ -10,8 +10,9 @@ A fact family puts last lesson's missing factor to work: one times fact unlocks 
 
 ## Prep
 
-About 5 minutes.
+About 3 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m02-l05-cards-to-cut.pdf), or write them by hand.
 - Teddy or another stuffed animal, and a sheet of "Teddy's homework" in shaky writing: 6 × 7 = 42, 7 × 6 = 42, 42 ÷ 6 = 7, 7 ÷ 42 = 6.
 - An empty egg carton (12 cups), and 42 counters.
 - A cereal box or index card to cut into triangles, scissors and a marker.

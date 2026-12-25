@@ -12,6 +12,7 @@ This is where the times facts reach past 100. Once your child sees that 9 × 80 
 
 About 15 minutes, once.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m03-l05-cards-to-cut.pdf), or write them by hand.
 - Cut paper place-value pieces if you don't have them from second grade: 40 tens strips (a strip of 10 small squares) and 9 hundred squares (10 by 10).
 - Draw a place-value mat: a sheet with three columns labeled Hundreds, Tens and Ones.
 - 4 sandwich bags or envelopes, a stuffed animal to be Teddy, and a die.

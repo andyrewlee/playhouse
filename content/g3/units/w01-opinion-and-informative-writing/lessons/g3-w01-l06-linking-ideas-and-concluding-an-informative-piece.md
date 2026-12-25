@@ -12,6 +12,7 @@ Facts in a row sound like a list. Linking words make them flow and show how they
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-w01-l06-cards-to-cut.pdf), or write them by hand.
 - Print or copy Octopuses: Escape Artists of the Sea (below) in large type.
 - Write also, another, and, more and but on five index cards, one each. On the back write the job: add, one more example, join, extra, different.
 - Cut a sheet of paper into 8 long strips. Copy one sentence of your child's penguin section from lessons 4 and 5 onto each strip, with no linking words.

@@ -10,8 +10,9 @@ These endings don't sound the way their letters look. A child who reads t, i, o,
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-f01-l03-cards-to-cut.pdf), or write them by hand.
 - Gather three or four things from around the house with a Latin suffix word on them: a clothes tag that says machine washable, a cleaning spray that says caution, a box that says delicious, a bin or bottle that says recyclable. If you can't find them, write the words on sticky notes.
 - 6 ending cards in big letters, with the sound written small underneath: tion (shun), sion (zhun or shun), ment, able (uh-bul), ible (uh-bul), ous (us). On the back, write the meaning: the act or result of, the act or result of, the act or result of, can be, can be, full of.
 - Word cards: action, vacation, direction, invention, motion, vision, decision, television, mission, tension, movement, payment, enjoyment, washable, comfortable, visible, possible, famous, joyous, dangerous, nervous, explosion, celebration, collection.

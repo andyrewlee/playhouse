@@ -10,8 +10,9 @@ Grade 3 asks children not just to find 56 ÷ 8 but to say what the answer stands
 
 ## Prep
 
-About 5 minutes.
+About 3 minutes if you print the cards, 7 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m02-l03-cards-to-cut.pdf), or write them by hand.
 - 20 grapes, raisins or other small snacks (or counters), plus 40 counters for the game.
 - 5 small bowls and 5 cups.
 - Two sticky notes and a pencil for labels.

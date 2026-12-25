@@ -12,6 +12,7 @@ In grade 3 the stories get longer and the answers hide: often the story never sa
 
 About 8 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-r01-l01-cards-to-cut.pdf), or write them by hand.
 - Read The Case of the Missing Library Book yourself once.
 - Print or copy the story in large type so your child can mark it.
 - Set out a plate with toast crumbs, a small smear of peanut butter or jam and a bitten crust. Leave it on the table before your child sits down.

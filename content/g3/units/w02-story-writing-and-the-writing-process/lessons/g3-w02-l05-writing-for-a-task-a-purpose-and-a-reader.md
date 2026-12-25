@@ -12,6 +12,7 @@ Good writers ask what they're writing, who will read it and why, and let the ans
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-w02-l05-cards-to-cut.pdf), or write them by hand.
 - Copy or print the three pieces about Biscuit the puppy (below) in large type.
 - Gather three real pieces of writing from around the house: a grocery list, a card someone sent you, and a board book or picture book for little kids.
 - Make 3 TAP cards: Task (What kind of writing?), Audience (Who will read it?), Purpose (Why am I writing?).

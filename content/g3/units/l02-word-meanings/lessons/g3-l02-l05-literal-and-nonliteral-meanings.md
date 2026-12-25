@@ -10,8 +10,9 @@ Everyday English is full of words that don't mean exactly what they say. A brigh
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-l02-l05-cards-to-cut.pdf), or write them by hand.
 - On index cards, write these sentence pairs, one sentence per card:
   - The baby took three steps and sat down. / The town took steps to make the park safer.
   - The knife is sharp. / Lena has a sharp mind.

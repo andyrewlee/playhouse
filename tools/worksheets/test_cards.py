@@ -47,9 +47,12 @@ def strangers(lesson):
     page, bad = words(lesson["md"]), []
     for one in lesson["sets"]:
         for card in one["cards"]:
-            if card["own"] or one.get("numbers") and re.fullmatch(r"[\d,./]+", card["front"]):
+            if card["own"] or one.get("numbers") and re.fullmatch(r"[\d,./]+", card["words"]):
                 continue
-            front, back = card["front"], card["back"]
+            front, back = card["words"].replace(cards.BLANK, ""), card["behind"]
+            sides = [worked_out(z) for z in front.split("=")]
+            if len(sides) == 2 and None not in sides and abs(sides[0] - sides[1]) < 1e-9:
+                continue
             fact = worked_out(front) if back else None
             if fact is not None and worked_out(back) is not None:
                 if abs(fact - worked_out(back)) > 1e-9:

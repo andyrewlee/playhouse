@@ -12,6 +12,7 @@ This lesson pulls the whole unit together: unit fractions, counting parts, the n
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m06-l06-cards-to-cut.pdf), or write them by hand.
 - The fraction strips, two copies of the eighths and sixths strips if you have them, and the number lines from lesson 3.
 - Write these comparisons on index cards, one per card, with a blank in the middle: 2/6 __ 5/6, 1/3 __ 1/8, 7/8 __ 4/8, 3/4 __ 3/6, 2/3 __ 2/8, 3/3 __ 4/4.
 - Write >, < and = on three more cards.

@@ -10,8 +10,9 @@ A story about 8 bottles of 2 liters is the same equal-groups thinking your child
 
 ## Prep
 
-About 10 minutes.
+About 5 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m07-l06-cards-to-cut.pdf), or write them by hand.
 - The liter jug and the 1-liter bottle from lesson 5, a bucket of water and a towel.
 - Three labeled packages: a can in grams, a bag of rice or flour in kilograms, a drink bottle in liters.
 - Index cards. Write these eight stories, one per card:

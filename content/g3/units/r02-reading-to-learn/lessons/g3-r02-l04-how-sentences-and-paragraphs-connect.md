@@ -10,8 +10,9 @@ Last lesson linked events and steps. This lesson zooms in on how an author build
 
 ## Prep
 
-About 15 minutes. Your child can write the signal word cards and do the cutting.
+About 11 minutes if you print the cards, 15 if you write them. Your child can write the signal word cards and do the cutting.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-r02-l04-cards-to-cut.pdf), or write them by hand.
 - Read Frogs and Toads: Cousins, Not Twins once. Print or copy it in large type with the paragraphs numbered 1 to 6. Print a second copy of paragraph 3 and cut it into sentences; cut the fourth one in two at "so", and snip the words "so" and "As a result" off the strips.
 - On four paper strips write: "Our cat sleeps all day, but our dog runs all day." "The dog ate the cake, so we had no dessert." "First we fed the fish, then we walked the dog." "Both pets love the couch."
 - Write these signal words on index cards, one per card: both, but, instead, too, so, as a result, because, first, second, finally.

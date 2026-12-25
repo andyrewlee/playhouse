@@ -10,8 +10,9 @@ These five "anchor" families cover 64 of the 100 squares in the times table, and
 
 ## Prep
 
-About 10 minutes, once.
+About 5 minutes if you print the cards, 10 if you write them, once.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m03-l01-cards-to-cut.pdf), or write them by hand.
 - A coin jar or purse with 10 dimes, 10 nickels and 20 pennies. Paper circles marked 10 and 5 work if you are short.
 - Draw a times table chart: 1 to 10 across the top, 1 to 10 down the side, empty squares inside. Keep it for the whole unit.
 - Make fact cards on index cards: every 2s, 5s and 10s fact from × 0 to × 10, the fact on the front (5 × 7) and the product on the back (35).

@@ -12,6 +12,7 @@ In lesson 1 the unit square was whatever size the paper squares came out. Real m
 
 About 15 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m09-l02-cards-to-cut.pdf), or write them by hand.
 - On four scraps of paper, write: "15 square inches", "15 square centimeters", "15 square feet", "15 inches".
 - Draw or print a sheet of centimeter grid paper and a sheet of inch grid paper (rule lines 1 centimeter or 1 inch apart if you have none).
 - Cut 6 squares of newspaper, each 1 foot (12 inches) on every side. Wrapping paper or grocery bags cut open work too.

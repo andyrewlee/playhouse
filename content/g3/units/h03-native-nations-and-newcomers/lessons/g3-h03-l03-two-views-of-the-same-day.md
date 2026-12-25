@@ -20,6 +20,7 @@ Your child may love Thanksgiving. They still can. We're only telling the truth a
 
 About 8 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-h03-l03-cards-to-cut.pdf), or write them by hand.
 - 2 sheets of paper and pencils for each person.
 - 4 slips with these words, one on each: *half our people died last winter*; *most of the people in many of our towns have died*; *we want more settlers to come and join us*; *we need allies against a strong neighbor*.
 - A map that shows Massachusetts.

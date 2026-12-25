@@ -20,8 +20,9 @@ Scientists settle this kind of question with an **argument**: a claim, the evide
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-s03-l01-cards-to-cut.pdf), or write them by hand.
 - 8 identical paper cups, 8 squares of foil to cover them, a rubber band or string, and a towel.
 - **Adult only:** just before Step 2, fill all 8 cups halfway with hot water from the tap. It should be hot to a finger and not hot enough to scald. Don't use a kettle.
 - A kitchen thermometer that goes into liquids. If you don't have one, use clean fingers.

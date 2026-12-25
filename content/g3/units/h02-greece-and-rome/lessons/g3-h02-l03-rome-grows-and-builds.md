@@ -18,8 +18,9 @@ So was Roman life like ours? In some ways, amazingly. They had apartment blocks,
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-h02-l03-cards-to-cut.pdf), or write them by hand.
 - Aluminum foil, a strip as long as your arm, folded into a channel with sides.
 - A stack of books, some thin ones and some sheets of cardboard.
 - A cup with a little water, a spoon, a bowl and two towels.

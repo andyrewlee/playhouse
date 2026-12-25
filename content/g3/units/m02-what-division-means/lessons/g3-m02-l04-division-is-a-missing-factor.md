@@ -10,8 +10,9 @@ This is the big idea that makes division manageable. Your child doesn't need a n
 
 ## Prep
 
-About 5 minutes.
+About 4 minutes if you print the cards, 7 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m02-l04-cards-to-cut.pdf), or write them by hand.
 - 40 counters, such as dried beans or pennies.
 - A baking sheet or tray to build arrays on, so they don't slide apart.
 - 4 index cards. On the front of each write one division: 45 ÷ 5, 21 ÷ 3, 42 ÷ 7, 56 ÷ 8. Leave the backs blank.

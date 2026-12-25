@@ -1,0 +1,29 @@
+# Sentence strips | strip
+The dog barked.
+The dog barked, so the cat ran.
+When the dog barked
+The dog and the cat ran.
+# Simple sentences to join | strip
+It started to rain.
+We went inside.
+The bell rang.
+We lined up.
+I was tired.
+I finished my book.
+# Joining words, first color | tag=●
+@ The mark in the corner stands in for the first color.
+and
+but
+or
+so
+yet
+# Joining words, second color | tag=○
+@ The mark in the corner stands in for the second color.
+because
+when
+if
+after
+before
+while
+although
+unless

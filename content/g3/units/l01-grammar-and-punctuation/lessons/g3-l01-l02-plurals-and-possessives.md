@@ -12,6 +12,7 @@ Plurals and possessives show up in almost every sentence your child writes, and 
 
 About 8 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-l01-l02-cards-to-cut.pdf), or write them by hand.
 - Write one word per index card: cat, box, wish, lunch, peach, baby, cherry, key, leaf, knife.
 - On a sheet of paper write three column headings: "Add -s", "Add -es", "Change the ending".
 - Leave the family's shoe pile by the door as it is, or make one: at least one pair from one grown-up and shoes from two or more children.

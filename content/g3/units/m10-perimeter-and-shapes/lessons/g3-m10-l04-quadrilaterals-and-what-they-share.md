@@ -12,6 +12,7 @@ In grade 2 your child named shapes by counting their sides and angles. Now a sha
 
 About 15 minutes, once for the unit.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m10-l04-cards-to-cut.pdf), or write them by hand.
 - Cut shapes from card stock or the plain side of a cereal box, about the size of your hand: 2 squares of different sizes, 2 rectangles that are clearly not squares, 2 rhombuses that lean over with no square corners (all 4 sides the same length), 2 other quadrilaterals with 4 sides of different lengths and no square corners, 1 triangle and 1 hexagon. A ruler helps make the rhombus sides equal.
 - For Step 1, set aside one square, one rectangle, one rhombus and one lopsided quadrilateral.
 - Take an index card. Its corner is your square-corner tester.

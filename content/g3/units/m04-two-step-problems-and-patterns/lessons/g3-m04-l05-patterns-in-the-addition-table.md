@@ -10,8 +10,9 @@ Grade 3 asks children to "identify arithmetic patterns (including patterns in th
 
 ## Prep
 
-About 10 minutes, or 5 with grid paper.
+About 8 minutes if you print the cards, 10 if you write them. Grid paper saves about 4 more.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m04-l05-cards-to-cut.pdf), or write them by hand.
 - On grid paper, or with a ruler, draw a grid 12 squares across and 12 down. Leave the top left square empty. Write 0 to 10 along the top row and 0 to 10 down the left column.
 - Write four facts on an index card: 6 + 6, 7 + 5, 9 + 4, 8 + 4.
 - Put out colored pencils, 20 counters (beans or buttons), paper and a pencil.

@@ -10,8 +10,9 @@ These words turn up on almost every page of a third grade book, and their spelli
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-f01-l05-cards-to-cut.pdf), or write them by hand.
 - Write the twelve words on index cards in big letters: although, through, thought, enough, caught, people, answer, island, busy, ocean, special, guess.
 - Know the tricky part of each: although (ough says long o), through (ough says oo), thought (ough says aw), enough (ough says uff), caught (augh says aw), people (eo says long e), answer (silent w), island (silent s), busy (u says short i), ocean (ce says sh), special (ci says sh), guess (silent u).
 - On a sticky note or scrap of paper, write this note in your own handwriting, spelled wrong on purpose: "I thot we could go to the iland. Is there enuf room in the boat for all the peeple? Gess who is coming!"

@@ -10,8 +10,9 @@ The 7s and 9s are the facts children most often find hard, and the square facts 
 
 ## Prep
 
-About 10 minutes, once.
+About 8 minutes if you print the cards, 10 if you write them, once.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m03-l03-cards-to-cut.pdf), or write them by hand.
 - Draw a "10-week calendar": a grid 7 boxes wide and 10 rows tall, with Mon to Sun across the top. A real calendar with a few months showing works too.
 - Two colored pencils, a sheet of paper to cover rows, and a pencil.
 - Fact cards for the 7s and 9s from × 1 to × 10, and the times table chart from lessons 1 and 2.

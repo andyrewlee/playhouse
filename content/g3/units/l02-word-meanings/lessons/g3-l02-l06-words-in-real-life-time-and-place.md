@@ -10,8 +10,9 @@ Knowing a word means more than knowing its definition. A child owns the word gen
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-l02-l06-cards-to-cut.pdf), or write them by hand.
 - Find two or three family photos where people are doing something (a birthday, a trip, cooking), on paper or a phone.
 - On index cards, write these people words, one per card: friendly, helpful, patient, generous, curious, honest, brave, cheerful.
 - On cards with a star in the corner, write time words: first, later, meanwhile, after that, until, during, the next morning, after dinner that night.

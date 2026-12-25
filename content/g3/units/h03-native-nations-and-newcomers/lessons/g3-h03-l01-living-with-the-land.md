@@ -20,8 +20,9 @@ One firm rule for this lesson: we talk about fire, and children never light one.
 
 ## Prep
 
-About 10 minutes, some of it outdoors.
+About 9 minutes if you print the cards, 10 if you write them, some of it outdoors.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-h03-l01-cards-to-cut.pdf), or write them by hand.
 - Two twigs from the same kind of bush: one thin, green and bendy, and one old, forked and stiff. (No bush? A pipe cleaner or a cooked strip of spaghetti for one, and a forked stick for the other.)
 - 12 strips of paper about as wide as a finger and as long as a page.
 - 6 slips of paper and a pencil.

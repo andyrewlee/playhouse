@@ -10,8 +10,9 @@ Third grade books are full of long words: celebration, temperature, imagination,
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-f01-l04-cards-to-cut.pdf), or write them by hand.
 - Write these words in big letters on paper strips, one word to a strip: hippopotamus, uncomfortable, disagreement, fantastic, hospital, September, robot, animal, family, banana, important, invitation.
 - For the game, write six more long words on strips and keep them whole for now: computer, dinosaur, celebration, information, unbelievable, independent.
 - Write the plan on a card to keep on the table: 1. Peel. 2. Snip. 3. Read the parts. 4. Check.

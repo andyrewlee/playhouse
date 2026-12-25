@@ -10,8 +10,9 @@ The Grade 3 standard on patterns gives this very example: "observe that 4 times 
 
 ## Prep
 
-About 5 minutes.
+About 3 minutes if you print the cards, 5 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m04-l07-cards-to-cut.pdf), or write them by hand.
 - Put 50 dried beans, the multiplication table from lesson 6, colored pencils, index cards, paper and a pencil on the table.
 - Write two claims on index cards: "4 times a number is always even." "Every product in the 3s row is odd."
 - For the game, write 1 to 10 on index cards, two sets (20 cards), or use the ace to 10 cards from a deck.

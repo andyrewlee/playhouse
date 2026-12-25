@@ -10,8 +10,9 @@ A reason is only as strong as what holds it up. In grade 2 your child gave more 
 
 ## Prep
 
-About 8 minutes.
+About 6 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-w01-l02-cards-to-cut.pdf), or write them by hand.
 - Print or copy Pip and the Storm and Pip Is the Real Hero (below) in large type.
 - Write two made-up flashlight reviews on scrap paper. A: "Best flashlight ever. Because it's the best." B: "It lit up our whole tent on a camping trip, and the batteries lasted all weekend."
 - On six index cards write "Mr. Alder is the real hero," "He climbs a hundred steps on old knees," "He lives by the sea," "He lights the lamp twice," "I like his name" and "He shuts the window and keeps the boat safe."

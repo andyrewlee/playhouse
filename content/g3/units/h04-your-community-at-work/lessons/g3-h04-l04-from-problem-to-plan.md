@@ -27,6 +27,7 @@ Choose a problem your child really cares about. It can be small. Stay away from 
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-h04-l04-cards-to-cut.pdf), or write them by hand.
 - 6 index cards or slips, with one of the six steps above on each.
 - 6 sheets of paper for snowballs. (Scrunch them up. No rocks inside.)
 - Look up when and where your town, county or library board meets, and how people can speak or write to it.

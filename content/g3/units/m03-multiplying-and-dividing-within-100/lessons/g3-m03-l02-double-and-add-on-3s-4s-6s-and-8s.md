@@ -10,8 +10,9 @@ Memorizing facts one at a time is slow and fragile. Building a new fact from a k
 
 ## Prep
 
-About 10 minutes, once.
+About 6 minutes if you print the cards, 12 if you write them, once.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m03-l02-cards-to-cut.pdf), or write them by hand.
 - An empty egg carton that holds 12, and a bowl of about 60 dried beans or other counters.
 - Fact cards for the 2s and 5s from lesson 1, and new cards for the 3s, 4s, 6s and 8s (fact on the front, product on the back).
 - The times table chart from lesson 1 and a colored pencil in a new color.

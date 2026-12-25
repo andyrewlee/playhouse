@@ -10,8 +10,9 @@ This strategy cuts the work almost in half: there are 100 facts from 1 × 1 to 1
 
 ## Prep
 
-About 10 minutes, mostly cutting.
+About 6 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m01-l04-cards-to-cut.pdf), or write them by hand.
 - Put out 10 paper cups and about 50 dried beans.
 - On grid paper, color and cut out an array of 3 rows of 6 squares and an array of 2 rows of 9 squares.
 - Write these facts on index cards, one per card: 2 × 8, 5 × 3, 10 × 4, 7 × 2, 3 × 9, 9 × 5.

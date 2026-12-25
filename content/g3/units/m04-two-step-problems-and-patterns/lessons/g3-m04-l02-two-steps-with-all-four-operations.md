@@ -12,6 +12,7 @@ Your child already knows what multiplying and dividing mean, and lesson 1 taught
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m04-l02-cards-to-cut.pdf), or write them by hand.
 - Find one multipack in the kitchen: juice boxes, yogurt cups, a carton of eggs or a box of granola bars.
 - Put 70 dried beans (or pasta pieces) and 6 small bowls on the table.
 - Write the four operation words on index cards: add, subtract, multiply, divide.

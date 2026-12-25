@@ -10,8 +10,9 @@ More of what your child reads to learn will be built to be searched, not read fr
 
 ## Prep
 
-About 8 minutes if you print, and 20 if you don't.
+About 6 minutes if you print the page and the cards, and 20 if you don't.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-r02-l06-cards-to-cut.pdf), or write them by hand.
 - **Print this lesson's page.** The web page is on the first two sheets and the map is on the fourth, beside problem 6. Your child can box the sidebar and underline the links in blue.
 - **No printer?** Copy the web page onto two sheets, laid out like a computer screen: the search box and menu across the top, the sidebar in a box on the right, bold words darker, links underlined in blue. Draw the map on its own sheet, as described below the page.
 - Find a cookbook, a field guide or any thick nonfiction book with headings and an index. Pick one fact in it for your child to hunt for, such as how long to bake banana bread, and use that in the warm-up.

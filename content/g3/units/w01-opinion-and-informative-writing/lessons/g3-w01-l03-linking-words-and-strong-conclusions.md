@@ -12,6 +12,7 @@ Linking words tell the reader how ideas fit: is this a reason, an example or a r
 
 About 8 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-w01-l03-cards-to-cut.pdf), or write them by hand.
 - Print or copy Recess Should Come Before Lunch (below) in large type.
 - Write a short "permission note" to read aloud with a straight face: "We should have pizza tonight. Therefore, pizza has cheese. For example, I am hungry. Since we should order now."
 - Write because, since, therefore and for example on four index cards, one each. On the back write the job: reason, reason, result, example.

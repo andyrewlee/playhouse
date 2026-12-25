@@ -12,6 +12,7 @@ Your child already finds main ideas in what they read. But much of school comes 
 
 About 12 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-w03-l05-cards-to-cut.pdf), or write them by hand.
 - Read Our Backyard Garden to yourself once, so you can give it like a speaker. Your child hears it; they don't read it.
 - Copy the chart onto paper in large print, and draw the garden plan from the drawing idea.
 - An umbrella (a big mixing bowl turned upside down works too), 8 index cards, a few sticky notes and a pencil.

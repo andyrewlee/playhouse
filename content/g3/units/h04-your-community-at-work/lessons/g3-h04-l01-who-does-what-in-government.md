@@ -20,8 +20,9 @@ This lesson is about jobs, not about who is good at them. Use titles, and keep y
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-h04-l01-cards-to-cut.pdf), or write them by hand.
 - A bowl, 5 slips of paper with names on them (family, a pet, a neighbor's baby).
 - 9 slips for the problems in Step 3, or read them aloud.
 - 3 sheets of paper labeled **Town or county**, **State** and **Country**.

@@ -10,8 +10,9 @@ Of the strategies in this unit, break apart is the most powerful: it turns every
 
 ## Prep
 
-About 10 minutes.
+About 4 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m01-l06-cards-to-cut.pdf), or write them by hand.
 - On grid paper, draw an array of 6 rows of 7 squares. Color the first 5 columns red and the last 2 columns blue. Keep it face down.
 - Pour about 50 pieces of O-shaped cereal (or dried beans) into a bowl, and find a pencil or a dry spaghetti noodle to lay across an array.
 - Put out more grid paper, two crayons in different colors and a ruler.

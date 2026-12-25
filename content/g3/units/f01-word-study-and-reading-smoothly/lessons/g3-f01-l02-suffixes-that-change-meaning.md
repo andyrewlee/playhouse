@@ -10,8 +10,9 @@ Last year your child learned to read words ending in -ful, -less, -ly and -er. N
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-f01-l02-cards-to-cut.pdf), or write them by hand.
 - 7 suffix cards (half index cards): ful, less, ness, ly, er, or, y. On the back, write the meaning: full of, without, being, in a way, a person who, a person who, full of or having.
 - Base word cards: care, help, hope, fear, kind, dark, sad, quick, brave, sail, act, visit, rain, dirt, happy, easy, play, teach. Add the un card from lesson 1.
 - Write helpful, helpless, helper and hello on four cards.

@@ -10,8 +10,9 @@ Rounding to the nearest hundred gives a quick, rough sense of size: 682 people i
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m05-l02-cards-to-cut.pdf), or write them by hand.
 - Write 600, 610, 620 and so on up to 700 on 11 sticky notes, one number each. Write 650 in a different color.
 - Write these on index cards: 682, 618, 650, 849, 951, 65, 563.
 - On a sheet of paper, write a pretend newsletter headline in big letters: "ABOUT 500 PEOPLE CAME TO THE SCHOOL FAIR!" Under it, small: "Tickets counted: 449."

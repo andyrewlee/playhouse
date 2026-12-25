@@ -10,8 +10,9 @@ Grade 3 stories cover more time and places than grade 2's first, then and finall
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-w02-l03-cards-to-cut.pdf), or write them by hand.
 - Copy or print The Sandcastle Contest (below) in large type.
 - Make 10 time phrase cards: Early one morning, Last summer, Next, A few minutes later, After lunch, Meanwhile, At the same time, For the next hour, By the time the sun set, In the end.
 - On 5 sticky notes, write: They build a square base. They carve windows. The tide creeps closer. A wave smashes the wall. The judges hand them a ribbon.

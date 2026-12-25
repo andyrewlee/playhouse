@@ -10,8 +10,9 @@ A grade 3 science page can hold five new words in one paragraph. Some belong to 
 
 ## Prep
 
-About 8 minutes.
+About 7 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-r02-l05-cards-to-cut.pdf), or write them by hand.
 - Read Volcanoes: Mountains Made of Fire once. Print or copy it in large type and number the paragraphs 1 to 6.
 - Write the scientist's warning on a sheet of paper: "To the mayor of Pine Hill: Magma is rising under Mount Pine. We observe that pressure is building near the vent. We predict an eruption soon. Ash may fall on the town."
 - Get a tube of toothpaste (one you don't mind squeezing a little out of), a paper plate and a pencil.

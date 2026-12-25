@@ -10,8 +10,9 @@ Many long words in grade 3 books are short words wearing extra parts. A child wh
 
 ## Prep
 
-About 12 minutes.
+About 10 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-l02-l02-cards-to-cut.pdf), or write them by hand.
 - Find a food box or bag in your kitchen that says "preheat" (frozen pizza, rolls, fish sticks). If you have none, write "Preheat oven to 425 degrees" on a card.
 - Blue cards (or white cards written in blue): un, re, dis, pre, mis, non. On the back of each, write its meaning: not or undo; again; not or opposite; before; wrongly; not.
 - Green cards: heat, agree, kind, fill, spell, break, wash, fear, care, hope, stop, honest, lock, label.

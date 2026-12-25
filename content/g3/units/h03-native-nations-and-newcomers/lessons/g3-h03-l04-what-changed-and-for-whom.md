@@ -20,8 +20,9 @@ Think of a dam. It lights up a city. It also drowns a valley. If you live in the
 
 ## Prep
 
-About 8 minutes.
+About 7 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-h03-l04-cards-to-cut.pdf), or write them by hand.
 - 12 dominoes, small boxes or books that stand on end.
 - 12 blank slips of paper and a pencil.
 - About 1 meter of string and some tape.

@@ -12,6 +12,7 @@ In the story unit your child proved answers about characters. Information texts 
 
 About 8 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-r02-l01-cards-to-cut.pdf), or write them by hand.
 - Read Bats: Masters of the Night Sky once. Print or copy it in large type and number the paragraphs 1 to 7.
 - Write four claims on four index cards, one per card: "Bats are blind." "A bat's wing is really a hand." "Bats are a kind of bird." "One bat can catch hundreds of insects in a night."
 - Write TRUE on one sticky note and MYTH on another, and put them at two ends of the table.

@@ -10,6 +10,7 @@ Third grade books are full of new words, and usually no one is nearby to explain
 
 ## Prep
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-l02-l01-cards-to-cut.pdf), or write them by hand.
 - Tape this note to the fridge before your child comes in: "Please don't eat the blurf on the top shelf. It's for Grandma's party tomorrow, and there's only enough for one slice each. P.S. Don't lick the frosting!"
 - Write one sentence on each of seven index cards and underline the new word:
   - Nora is nimble, which means she can move quickly and easily.

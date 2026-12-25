@@ -18,8 +18,9 @@ Death can come at any point, not only at the end. Most tadpoles and most seedlin
 
 ## Prep
 
-About 12 minutes, plus soaking overnight.
+About 11 minutes if you print the cards, 12 if you write them, plus soaking overnight.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-s02-l01-cards-to-cut.pdf), or write them by hand.
 - The night before, put 6 large dried beans (lima or kidney) in a cup of water. **Safety:** raw kidney beans can make you sick, so nobody eats these.
 - 4 paper plates or large paper circles.
 - 16 index cards or slips of paper. Write one stage on each, with a quick sketch, so your child can sort and play without reading them. Bean: *seed, sprout, plant with flowers, pod with new seeds*. Butterfly: *egg, caterpillar, chrysalis, adult butterfly laying eggs*. Frog: *egg, tadpole, froglet with legs and a tail, adult frog laying eggs*. Dog: *newborn puppy, puppy at play, grown dog, dog with her own puppies*.

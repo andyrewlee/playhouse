@@ -10,8 +10,9 @@ Real authors make stories good by revising them, usually with help from a reader
 
 ## Prep
 
-About 12 minutes.
+About 9 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-w02-l04-cards-to-cut.pdf), or write them by hand.
 - Copy or print both drafts of The Bottom of the Deep End and Leah's notes (below) in large type.
 - Copy Jada's first draft a second time with each sentence on its own line and a gap between lines, so it can be cut into strips. Set out scissors and tape.
 - Make two index cards: ARMS (Add, Remove, Move, Swap) and CUPS (Capitals, Usage, Punctuation, Spelling).

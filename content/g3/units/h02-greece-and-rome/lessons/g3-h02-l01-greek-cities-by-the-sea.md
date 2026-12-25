@@ -16,8 +16,9 @@ A word on dates. **BCE** means "before the common era", the years before year 1 
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-h02-l01-cards-to-cut.pdf), or write them by hand.
 - A big sheet of brown paper, such as a cut-open grocery bag.
 - A blue towel or cloth.
 - 6 buttons or coins for cities, and about 1 meter of string.

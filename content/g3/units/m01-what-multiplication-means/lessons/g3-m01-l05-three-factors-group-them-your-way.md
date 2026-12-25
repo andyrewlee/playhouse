@@ -12,6 +12,7 @@ Grouping factors is the strategy behind many mental math tricks: 2 × 7 × 5 is 
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m01-l05-cards-to-cut.pdf), or write them by hand.
 - Write 2 × 7 × 5 big on a sheet of paper, for the number talk.
 - Put out 3 small plates and about 60 dried beans.
 - Find two egg cartons (each 2 rows of 6). Empty is fine; you'll fill the cups with beans.

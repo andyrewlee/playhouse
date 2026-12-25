@@ -10,8 +10,9 @@ In grade 3 the words get longer, and many of them are a base word plus a suffix,
 
 ## Prep
 
-About 8 minutes.
+About 5 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-l01-l07-cards-to-cut.pdf), or write them by hand.
 - On a sheet of paper, write this note in your neatest handwriting, mistakes and all: "I am hopeing we can go swiming after lunch. My freind sayed the pool is the bigest in town!"
 - Cut 31 small paper squares and write one letter on each: the letters of hope, hop, sit, cry, play and happy, plus extra e, i, n, g, d, p, t and two s's.
 - Write a rule card for the fridge: "1. Silent e + vowel suffix: drop the e. 2. Short vowel + one consonant + vowel suffix: double it. 3. Consonant + y: change y to i (but keep y before -ing)."
