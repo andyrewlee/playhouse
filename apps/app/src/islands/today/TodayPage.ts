@@ -874,6 +874,10 @@ function DayList(
 	const all = day.plan.blocks.every((b) => b.done)
 	const now = blocks.find((b) => !b.done) ?? day.now
 	const minutes = blocks.reduce((n, b) => n + minutesOf(b), 0)
+	// The second math lesson of a day, which a family catching up can choose in Settings.
+	const secondMath = day.tracks.some((t) => t.id === "math" && t.perWeek > 5)
+		? day.plan.blocks.filter((b) => b.kind === "step" && b.step.track === "math")[1]
+		: undefined
 	const row = (b: Block) => {
 		const { title, about, path } = line(b, name)
 		const open = b === now
@@ -900,6 +904,11 @@ function DayList(
 							`${about} · ${minutes} min${onTheirOwn(level, b) ? " · on their own" : ""}`,
 						),
 					),
+					b === secondMath && !b.done
+						? sx(h.p, undefined, ps.small, ps.muted)
+								.key("second-math")
+								.children("Best at another time of day, not straight after the first.")
+						: null,
 					open ? NowPart(h, b, name, review, playedIds) : null,
 				),
 			)

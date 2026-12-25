@@ -75,6 +75,36 @@ describe("Today on TestHost (HtmlPlay)", () => {
 		}
 	})
 
+	test("a second math lesson says to keep it for another time of day", async () => {
+		const apart = withSubject(withSetup(DEFAULT_SETTINGS, { level: "g6" }), "math", "g4")
+		for (const extraMath of [true, false]) {
+			const registry = AtomRegistry.make()
+			registry.set(
+				settingsAtom,
+				withCatchUp(apart, { math: true, ...(extraMath ? { extraMath } : {}) }),
+			)
+			// Something done before, so this isn't the first week's shorter list.
+			registry.set(logAtom, [{ day: "2027-01-04", key: "g4-m01-l01:1", minutes: 30 }])
+			await Effect.runPromise(
+				Effect.gen(function* () {
+					const play = yield* HtmlPlay.make(TodayPage, {
+						now: "2027-01-12T15:00:00.000Z",
+						screenMs: 0,
+					})
+					const later = play.expect(Locator.text("Best at another time of day", { exact: false }))
+					yield* extraMath ? later.toExist() : later.toBeAbsent()
+				}).pipe(
+					Effect.provide(
+						Layer.succeed(AtomRegistry.AtomRegistry, registry).pipe(
+							Layer.provideMerge(TestHost.layer()),
+						),
+					),
+					Effect.scoped,
+				),
+			)
+		}
+	})
+
 	test("a lesson that went badly yesterday is offered once more, in one line", async () => {
 		// the log is read back from this browser's storage, which this host doesn't have
 		const kept = new Map<string, string>()
