@@ -322,7 +322,7 @@ export const LessonPageNoDeps = Html.component({
 			// A tick is taken off the day it was made on, which may not be today.
 			const made = $.reads.log.filter((e) => e.key === key)
 			if (made.length === 0) return $.run(ToggleLog.set({ day: $.props.today, key, minutes }))
-			return made.reduce((next, entry) => next.run(ToggleLog.set(entry)), $)
+			return $.run(...made.map((entry) => ToggleLog.set(entry)))
 		},
 		ClickedMark: ($, { mark, label }) => {
 			const lesson = courseLesson($.props.id)
