@@ -176,7 +176,7 @@ Put the map and drawings away. For problem 3, let your child draw first and talk
 
 **You need:** a grid of 6 by 6 squares for each player, a pencil, something to stand between you
 
-Each player hides 3 icebergs on their own grid. An iceberg is 1 *tip* square and 3 *hidden* squares that touch it. Tell the other player where your three tips are, because a sailor can see those. Your ship starts at the left edge of the other player's grid. On your turn, move it one column to the right, straight ahead or diagonally. If you hit a tip or a hidden square, you go back to the left edge. The first captain to get across wins.
+Each player hides 3 icebergs on their own grid. An iceberg is 1 *tip* square and 3 *hidden* squares that touch it. Leave a way through from the left side to the right. Tell the other player where your three tips are, because a sailor can see those. Your ship starts at the left edge of the other player's grid. On your turn, move it one column to the right, straight ahead or diagonally. If you hit a tip or a hidden square, you go back to the left edge. The first captain to get across wins.
 
 ### Rescue the Explorer (15 min)
 
