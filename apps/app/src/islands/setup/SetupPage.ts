@@ -104,7 +104,7 @@ export const SetupPageEvents = UiSchema.TaggedEnum({
 	RequestedPage: { path: Schema.String },
 })
 
-/** The headings focus moves to: the age question, the item to try, the suggestion. */
+/** The headings focus moves to: the first step's (the age question, or the start once the age is known), the item to try, the suggestion. */
 export const AgeHeading = Html.ref("AgeHeading", "h2")
 export const ItemHeading = Html.ref("ItemHeading", "h3")
 export const ResultHeading = Html.ref("ResultHeading", "h2")
@@ -119,6 +119,7 @@ const s = stylex.create({
 	ask: { fontSize: "1.2rem", lineHeight: 1.4, marginTop: 6, marginInline: 0, marginBottom: 8 },
 	results: { paddingLeft: "1.2em", display: "grid", gap: 8, marginBlock: 12, marginInline: 0 },
 	unit: { marginBlock: 12 },
+	change: { cursor: "pointer", fontWeight: 600, lineHeight: 1.5, paddingBlock: 10 },
 	ages: { marginBlock: 12 },
 	answer: { flexGrow: 1, flexShrink: 1, flexBasis: 90, minWidth: "max-content", paddingInline: 10 },
 })
@@ -291,69 +292,97 @@ export const SetupPage = Html.component({
 		sx(h.div, undefined, ps.page).children(
 			h.h1("Set up"),
 			model.step === "level" &&
-				sx(h.p, undefined, ps.muted).children("Two quick questions. You can change it any time."),
-			model.step === "level" && LevelStep(h, model),
+				sx(h.p, undefined, ps.muted).children(
+					h.props.age === null
+						? "Two quick questions. You can change it any time."
+						: "You can change it any time.",
+				),
+			model.step === "level" && LevelStep(h, model, h.props.age !== null),
 			model.step === "check" && CheckStep(h, model),
 			model.step === "result" && ResultStep(h, model),
 		),
 })
 
-/** How old the child is, the level, and the choice of a quick check or the level's beginning. */
-function LevelStep(h: Html.H<SetupPageMessage>, model: SetupPageModel) {
-	const ages = setupAges()
+/** How old the child is and the level, unless they are known, and the choice of a quick check or the level's beginning. */
+function LevelStep(h: Html.H<SetupPageMessage>, model: SetupPageModel, known: boolean) {
+	const start = StartStep(h, model, known)
+	if (!known) return [AgeStep(h, model, false), start]
 	return [
-		sx(h.section, undefined, ps.card, s.step)
-			.key("age")
-			.attr("aria-labelledby", "age-q")
+		start,
+		h.details
+			.key("change")
 			.children(
-				h.h2.ref(AgeHeading).id("age-q").attr("tabindex", "-1").children("How old is your child?"),
-				ToggleGroup(h, {
-					label: "Child's age",
-					items: ages.map((a) => ({
-						value: String(a),
-						label: a === ages.at(-1) ? `${a} or older` : String(a),
-					})),
-					value: model.age === null ? [] : [String(model.age)],
-					// pressing the age that is already on keeps it on
-					onChange: (value) =>
-						SetupPageMessage.ClickedAge({ age: Number(value[0] ?? model.age ?? ages[0]) }),
-					style: s.ages,
-				}),
-				sx(h.h3, undefined, ps.subTitle).children("Level"),
-				sx(h.div, undefined, ps.levelGrid).children(
-					courseLevelIds().map((id) => {
-						const l = courseLevel(id)
-						const on = model.level === id
-						return sx(h.button, undefined, ps.card, ps.levelCard, on && s.picked)
-							.key(id)
-							.attrs({ type: "button", "aria-pressed": on ? "true" : "false" })
-							.on("click", SetupPageMessage.ClickedLevel({ level: id }))
-							.children(
-								sx(h.span, undefined, ps.levelBadge).children(LEVEL_NAMES[id]),
-								l?.ages && sx(h.span, undefined, ps.levelAges).children(`Ages ${l.ages}`),
-								on && sx(h.span, undefined, ps.small).children("Chosen"),
-							)
-					}),
-				),
-			),
-		sx(h.section, undefined, ps.card, s.step)
-			.key("start")
-			.attr("aria-labelledby", "start-q")
-			.children(
-				h.h2.id("start-q").children("Where should we start?"),
-				h.p(
-					`A short check you do together, one thing at a time: math, phonics and reading, and language. Each part gets a little harder and stops when your child reaches their edge, so it takes ${checkMinutes(model.level) === 10 ? "5 to 10" : "10 to 25"} minutes. You get a starting point for each part. Children grow unevenly, so that's normal.`,
-				),
-				sx(h.div, undefined, ps.actions).children(
-					Button(h, { tone: "primary", size: "lg" })
-						.on("click", SetupPageMessage.ClickedTryCheck())
-						.children("Try the quick check"),
-					Button(h, { tone: "primary", emphasis: "soft", size: "lg" })
-						.on("click", SetupPageMessage.ClickedStartAtBeginning())
-						.children(`Start at the beginning of ${levelName(model.level)}`),
-				),
+				sx(h.summary, undefined, s.change).children("Change the age or level"),
+				AgeStep(h, model, true),
 			),
 	]
+}
+
+/** The child's age and level. Known already, it is behind a closed line, and the start is the page's first heading. */
+function AgeStep(h: Html.H<SetupPageMessage>, model: SetupPageModel, known: boolean) {
+	const ages = setupAges()
+	const heading = h.h2.id("age-q").children("How old is your child?")
+	return sx(h.section, undefined, ps.card, s.step)
+		.key("age")
+		.attr("aria-labelledby", "age-q")
+		.children(
+			known ? heading : heading.ref(AgeHeading).attr("tabindex", "-1"),
+			ToggleGroup(h, {
+				label: "Child's age",
+				items: ages.map((a) => ({
+					value: String(a),
+					label: a === ages.at(-1) ? `${a} or older` : String(a),
+				})),
+				value: model.age === null ? [] : [String(model.age)],
+				// pressing the age that is already on keeps it on
+				onChange: (value) =>
+					SetupPageMessage.ClickedAge({ age: Number(value[0] ?? model.age ?? ages[0]) }),
+				style: s.ages,
+			}),
+			sx(h.h3, undefined, ps.subTitle).children("Level"),
+			sx(h.div, undefined, ps.levelGrid).children(
+				courseLevelIds().map((id) => {
+					const l = courseLevel(id)
+					const on = model.level === id
+					return sx(h.button, undefined, ps.card, ps.levelCard, on && s.picked)
+						.key(id)
+						.attrs({ type: "button", "aria-pressed": on ? "true" : "false" })
+						.on("click", SetupPageMessage.ClickedLevel({ level: id }))
+						.children(
+							sx(h.span, undefined, ps.levelBadge).children(LEVEL_NAMES[id]),
+							l?.ages && sx(h.span, undefined, ps.levelAges).children(`Ages ${l.ages}`),
+							on && sx(h.span, undefined, ps.small).children("Chosen"),
+						)
+				}),
+			),
+		)
+}
+
+/** The quick check, or the level's beginning. */
+function StartStep(h: Html.H<SetupPageMessage>, model: SetupPageModel, known: boolean) {
+	const heading = h.h2.id("start-q").children("Where should we start?")
+	return sx(h.section, undefined, ps.card, s.step)
+		.key("start")
+		.attr("aria-labelledby", "start-q")
+		.children(
+			known ? heading.ref(AgeHeading).attr("tabindex", "-1") : heading,
+			known &&
+				h.p(
+					h.b(`${levelName(model.level)}.`),
+					model.age === null ? "" : ` You said your child is ${model.age}.`,
+				),
+			h.p(
+				`A short check you do together, one thing at a time: math, phonics and reading, and language. Each part gets a little harder and stops when your child reaches their edge, so it takes ${checkMinutes(model.level) === 10 ? "5 to 10" : "10 to 25"} minutes. You get a starting point for each part. Children grow unevenly, so that's normal.`,
+			),
+			sx(h.div, undefined, ps.actions).children(
+				Button(h, { tone: "primary", size: "lg" })
+					.on("click", SetupPageMessage.ClickedTryCheck())
+					.children("Try the quick check"),
+				Button(h, { tone: "primary", emphasis: "soft", size: "lg" })
+					.on("click", SetupPageMessage.ClickedStartAtBeginning())
+					.children(`Start at the beginning of ${levelName(model.level)}`),
+			),
+		)
 }
 
 /** One item of the check, its three answers, and the ways to skip, stop, undo or go back. */
@@ -366,9 +395,12 @@ function CheckStep(h: Html.H<SetupPageMessage>, model: SetupPageModel) {
 		.attr("aria-labelledby", "check-q")
 		.children(
 			h.h2.id("check-q").children("Where should we start?"),
-			sx(h.p, undefined, ps.muted).children(
-				"It's not a test, and your child doesn't need to get them all: the check stops on its own when things get hard. If only some of it goes well, choose Sometimes. A small slip that your child puts right when you say \"Check that one\" is still Easily. Stop any time your child has had enough.",
-			),
+			tried === 0 &&
+				sx(h.p, undefined, ps.muted)
+					.key("about")
+					.children(
+						"It's not a test, and your child doesn't need to get them all: the check stops on its own when things get hard. Stop any time your child has had enough.",
+					),
 			sx(h.div, undefined, ps.card, s.item).children(
 				sx(h.p, undefined, ps.eyebrow).children(
 					`${strandLabel(item.strand)} · question ${tried + 1} · ${item.wholeLevel ? `the end of ${levelName(courseLesson(item.lessonId)!.level)}` : `from the lesson "${fillText(courseLesson(item.lessonId)?.title ?? "", "")}"`}`,
@@ -389,20 +421,23 @@ function CheckStep(h: Html.H<SetupPageMessage>, model: SetupPageModel) {
 								.children(a.label),
 						),
 					),
+				sx(h.p, undefined, ps.small, ps.muted).children(
+					'Only some of it? Sometimes. A slip they put right when you say "Check that one" is still Easily.',
+				),
+			),
+			sx(h.div, undefined, ps.actions).children(
 				Button(h, { tone: "primary", emphasis: "ghost", size: "sm" })
 					.on("click", SetupPageMessage.ClickedAnswer({ answer: "skip" }))
 					.children("Can't try this one now"),
-			),
-			sx(h.div, undefined, ps.actions).children(
-				Button(h, { tone: "primary", emphasis: "soft" })
+				Button(h, { tone: "primary", emphasis: "ghost", size: "sm" })
 					.on("click", SetupPageMessage.ClickedStop())
 					.children("Stop here, my child has had enough"),
 				tried > 0
-					? Button(h, { tone: "primary", emphasis: "ghost" })
+					? Button(h, { tone: "primary", emphasis: "ghost", size: "sm" })
 							.key("undo")
 							.on("click", SetupPageMessage.ClickedUndo())
 							.children("Undo the last answer")
-					: Button(h, { tone: "primary", emphasis: "ghost" })
+					: Button(h, { tone: "primary", emphasis: "ghost", size: "sm" })
 							.key("back")
 							.on("click", SetupPageMessage.ClickedBack())
 							.children("Back"),

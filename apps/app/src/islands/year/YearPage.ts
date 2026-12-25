@@ -35,6 +35,7 @@ type H = Html.H<typeof YearPageMessage.Type>
 
 const styles = stylex.create({
 	switch: { marginBlock: 16 },
+	dates: { marginBottom: 16 },
 	list: { listStyle: "none", padding: 0, margin: 0, display: "grid" },
 	row: {
 		display: "grid",
@@ -57,7 +58,6 @@ const styles = stylex.create({
 const weeksOf = (u: UnitWeeks) =>
 	u.from === u.to ? `Week ${u.from}` : `Weeks ${u.from} to ${u.to}`
 
-/** "June 4, 2027": the day some weeks from now. */
 /** The first sentence of a unit's theme: enough to know what it is. */
 const firstSentence = (text: string) => /^.*?[.?!](?=\s|$)/.exec(text)?.[0] ?? text
 
@@ -141,7 +141,7 @@ export const YearPage = Html.component({
 							}),
 						)
 				: null,
-			sx(h.p, undefined, ps.muted).children(
+			sx(h.p, undefined, ps.muted, styles.dates).children(
 				`${track.name}: ${track.perWeek} ${track.perWeek > 5 ? "lessons" : track.perWeek === 1 ? "day" : "days"} a week${track.perWeek < 5 && track.id !== "world" && track.id !== "lessons" ? ", and practice on the others" : ""}. ${track.catchUp ? (reached ? `It reaches ${LEVEL_NAMES[level]} about ${reached}. That can be more than a year away, and it's no shame.` : `It has reached ${LEVEL_NAMES[level]}.`) : `You are in week ${weekReached(track, done, from)}.`}${left > 0 ? ` At ${days} school days a week with no weeks off, its lessons last until about ${dateIn(h.props.today, left)}.` : ""}`,
 			),
 			track.catchUp && KnownUnit(h, { key: "known", props: { today: h.props.today } }),

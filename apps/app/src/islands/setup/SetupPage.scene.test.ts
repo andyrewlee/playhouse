@@ -20,10 +20,10 @@ import { SetupPage, SetupPageEvents } from "./SetupPage"
 const run = <A>(effect: Effect.Effect<A, never, Scope.Scope>) =>
 	Effect.runPromise(Effect.scoped(effect))
 
-const scene = Effect.fnUntraced(function* () {
+const scene = Effect.fnUntraced(function* (age: number | null = null) {
 	const s = yield* HtmlScene.make(SetupPage, {
 		today: "2026-12-16",
-		age: null,
+		age,
 		level: "k1",
 		unitId: firstUnit("k1"),
 	})
@@ -68,6 +68,19 @@ describe("Setup page view (HtmlScene)", () => {
 					.expectExact(Settings.set(saved))
 					.emitted(SetupPageEvents.RequestedPage({ path: "" }))
 					.resolve(Settings.set(saved), Component.noop)
+			}),
+		))
+
+	test("an age already given isn't asked again: the start comes first, and it can be changed", () =>
+		run(
+			Effect.gen(function* () {
+				const s = yield* scene(3)
+				s.expect(HtmlLocator.role("heading", { name: "Where should we start?", level: 2 }))
+					.toHaveAttribute("tabindex", "-1")
+					.expect(Locator.text("You said your child is 3.", { exact: false }))
+					.toExist()
+					.expect(Locator.text("Change the age or level"))
+					.toExist()
 			}),
 		))
 

@@ -3,6 +3,7 @@
  * to give its check first, and to go past it if they know it. Nothing for any other family, or on any other day.
  */
 import { checksToTry, doneKeys, nextSteps } from "@playhouse/curriculum"
+import * as stylex from "@stylexjs/stylex"
 import { Button } from "@playhouse/uicontext/Button"
 import { Schema } from "effect"
 import { UiSchema } from "effect/ui"
@@ -15,6 +16,8 @@ import { Attempts, Log, Played, Settings, ToggleLog } from "../atoms"
 import { sx } from "../sx"
 
 const Message = UiSchema.TaggedEnum({ ClickedKnown: { unit: Schema.String } })
+
+const styles = stylex.create({ line: { marginBottom: 16 } })
 
 /** The units a family could go past today, each with the check that says so. */
 function toTry(family: Family, today: string) {
@@ -51,7 +54,7 @@ export const KnownUnit = Html.component({
 	view: (h) =>
 		h.div.children(
 			toTry(h.reads, h.props.today).map(({ unit }) =>
-				sx(h.p, undefined, ps.small)
+				sx(h.p, undefined, ps.small, styles.line)
 					.key(unit)
 					.children(
 						`Do they know "${courseUnit(unit)?.title ?? unit}" already? `,

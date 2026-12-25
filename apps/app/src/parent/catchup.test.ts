@@ -151,6 +151,29 @@ describe("reading words, in Grade 4", () => {
 	})
 })
 
+describe("settings saved before catching up", () => {
+	test("a subject in a lower grade keeps every unit of it, and the same day", () => {
+		// as an older version of the app wrote them
+		const old = {
+			...at("g6"),
+			setup: { done: true, age: 11, starts: {}, subjects: { math: "g4", english: "g5" } },
+		} as Settings
+		expect(setupOf(old).catchUp).toBeUndefined()
+		const tracks = levelTracks("g6", old)
+		expect(tracks.map((t) => [t.id, t.catchUp])).toEqual([
+			["math", undefined],
+			["english", undefined],
+			["world", undefined],
+		])
+		const math = tracks[0]!.steps
+		expect(math.every((s) => s.unitId.startsWith("g4-"))).toBe(true)
+		expect(math.some((s) => s.unitId === "g4-m13")).toBe(true)
+		// something done later in the grade still moves the plan on from there
+		const log: LogEntry[] = [{ day: START, key: "g4-m05-l01:1", minutes: 30 }]
+		expect(stepsIn(dayOn(old, log, nextSchoolDay(START)), "math")[0]?.key).toBe("g4-m05-l01:2")
+	})
+})
+
 describe("what the starting check offers", () => {
 	test("math from two grades back, words from one, and nothing for a child who isn't behind", () => {
 		expect(catchUpFor("g6", "g6", { math: "g4-m01-l01" })).toEqual({
