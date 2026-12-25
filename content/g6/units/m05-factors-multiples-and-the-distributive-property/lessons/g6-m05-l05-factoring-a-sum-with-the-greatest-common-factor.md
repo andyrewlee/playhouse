@@ -140,7 +140,7 @@ Your child writes one job on each of four cards: "Station 1: find the GCF." "Sta
 4. "Which sum equals 9 × (4 + 7)?" **Answer:** 36 + 63
 5. Bonus: "Factor 12 + 18 + 30 with the GCF." **Answer:** 6 × (2 + 3 + 5)
 
-**Mastery:** 3 of 4 correct, with a check by multiplying for each.
+**Mastery:** 3 of 4 correct, with a check by multiplying for each. If not yet, ask after every answer, "Do the numbers inside still share a factor?" If they do, more can come out. Multiply back to check. Play Pull It Out this week and try again.
 
 ## Hands-on activities
 

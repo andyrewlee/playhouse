@@ -145,7 +145,7 @@ Take turns. The lock maker secretly multiplies two primes and shows only the pro
 4. "84 = 2 × 2 × 3 × 7. Without dividing, is 14 a factor of 84? Is 9?" **Answer:** 14 is (2 × 7 is inside); 9 is not (only one 3)
 5. Bonus: "What is the smallest number that has 2, 3, 5 and 7 all as prime factors?" **Answer:** 210
 
-**Mastery:** 3 of 4 correct, with a factor tree or a reason for each.
+**Mastery:** 3 of 4 correct, with a factor tree or a reason for each. If not yet, draw one factor tree a day and circle each prime the moment it appears; a branch with no circle isn't finished. If 57 fooled them, try 2, 3, 5 and 7 in order. Then play Prime Shop.
 
 ## Hands-on activities
 

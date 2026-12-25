@@ -137,7 +137,7 @@ Write the rule at the top of a page: "The LCM of two numbers is the two numbers 
 4. "Rolls come 12 to a bag and burgers come 8 to a box. What is the least number of each you can buy to have the same number? How many bags and boxes?" **Answer:** 24 of each: 2 bags of rolls and 3 boxes of burgers
 5. Bonus: "Two numbers have a GCF of 2 and an LCM of 30. One is 6. What is the other?" **Answer:** 10
 
-**Mastery:** 3 of 4 correct, with a list, the number line or primes for each.
+**Mastery:** 3 of 4 correct, with a list, the number line or primes for each. If not yet, count by the bigger number and stop at the first one the smaller number goes into: 10, 20, 30. If they gave 2 for 6 and 10, that is the GCF. Play Clap and Stomp, then ask again.
 
 ## Hands-on activities
 

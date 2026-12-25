@@ -138,7 +138,7 @@ Together, write a procedure on a card: "spread(n, big, small): work out n × big
 4. "Write 21 + 35 as 7 × (___ + ___)." **Answer:** 7 × (3 + 5)
 5. Bonus: "Work out 25 × 44 in your head." **Answer:** 1,100
 
-**Mastery:** 3 of 4 correct, with the parts written out for each.
+**Mastery:** 3 of 4 correct, with the parts written out for each. If not yet, draw item 3 as 2 rows, each with 10 dots, a gap and 6 dots. "Does every row have the 6?" Play Cut and Count, then ask for 6 × 34 again in a day or two.
 
 ## Hands-on activities
 

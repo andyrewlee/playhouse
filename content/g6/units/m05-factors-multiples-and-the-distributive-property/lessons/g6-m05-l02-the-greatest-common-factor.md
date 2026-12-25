@@ -139,7 +139,7 @@ Draw the flowchart together: a start box "Take two numbers", a diamond "Are they
 4. "24 pencils and 36 erasers go into identical kits with nothing left over. What is the most kits, and what is in each?" **Answer:** 12 kits, each with 2 pencils and 3 erasers
 5. Bonus: "A rectangle is 21 inches by 35 inches. What is the biggest square tile that covers it exactly?" **Answer:** 7 by 7 inches (15 tiles)
 
-**Mastery:** 3 of 4 correct, with a factor list or the shared primes for each.
+**Mastery:** 3 of 4 correct, with a factor list or the shared primes for each. If not yet, write the two factor lists side by side, circle what is in both and ask, "Is there a bigger one?" Play Snack Bag Factory this week and ask again with new numbers.
 
 ## Hands-on activities
 
