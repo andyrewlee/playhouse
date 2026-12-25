@@ -90,23 +90,25 @@ About 10 minutes.
 
 ### The Black Armband
 
-In December 1965, Mary Beth Tinker was thirteen. She lived in Des Moines, Iowa, and the war in Vietnam was on the news every night. She wanted the fighting to stop. Some students in the city planned a quiet way to say so. They would wear black armbands to school.
+*Words to know: an armband is a strip of cloth worn around the arm; to suspend a student is to send them away from school for a time; a principal is the head of a school; a justice is a judge on the Supreme Court; expression is showing what you think or feel; to trample on something is to crush it.*
 
-The principals heard about the plan and quickly made a rule: no armbands. Anyone who wouldn't take one off would be sent home.
+In December 1965, Mary Beth Tinker was thirteen. She lived in Des Moines, Iowa, and the war in Vietnam was on the news every night. She wanted the fighting to stop. Some students in the city planned a quiet way to say so, which was to wear black armbands to school.
 
-On December 16, Mary Beth wore hers anyway. She went to class. After lunch she was called to the office and suspended. By the end of the week, her brother John and three other students had been suspended, too.
+The principals heard about the plan and quickly made a rule against armbands. Anyone who wouldn't take one off would be sent home.
+
+On December 16, Mary Beth wore hers anyway. After lunch she was called to the office and suspended. By the end of the week, her brother John and three other students had been suspended, too.
 
 People in the city argued about it. Many families had someone in the war, and some were hurt or angry. The school leaders said that armbands could cause trouble, and that a school has to be a place where children can learn. The school board held a vote. The rule stayed.
 
-The students went back after the winter vacation without their armbands. But they hadn't given up. With their families and a lawyer, they went to court. They lost. They went to a higher court, and its judges were split evenly, so they still hadn't won. They asked the Supreme Court to listen.
+The students went back after the winter vacation without their armbands, but they hadn't given up. With their families and a lawyer, they went to court, and they lost. They went to a higher court, where the judges were split evenly, so they still hadn't won. Finally they asked the Supreme Court to listen.
 
-It took more than three years. In February 1969, seven of the nine justices agreed with the students. The armbands were a kind of speech, they said, even though nobody had spoken. The students had been quiet, and they hadn't stopped anyone from learning. Students and teachers don't "shed their constitutional rights to freedom of speech or expression at the schoolhouse gate."
+It took more than three years. In February 1969, seven of the nine justices agreed with the students. The armbands were a kind of speech, they said, even though nobody had spoken, because they showed what the students thought. The students had been quiet, and they hadn't stopped anyone from learning. Students and teachers don't "shed their constitutional rights to freedom of speech or expression at the schoolhouse gate."
 
-Two justices disagreed. One, Hugo Black, wrote that the armbands had taken students' minds off their work. He thought schools needed the power to keep order.
+Two justices disagreed. One, Hugo Black, wrote that the armbands had taken students' minds off their work, and he thought that schools needed the power to keep order. The two sides were looking at the same school and the same armbands. They disagreed about how much trouble there had been, and about how much a school should have to put up with.
 
-The decision didn't mean students could do anything they liked. A school may still stop speech that truly gets in the way of learning or tramples on other people's rights. Judges are still working out where that line is.
+The decision didn't mean that students could do anything they liked. A school may still stop speech that truly gets in the way of learning or tramples on other people's rights. But being afraid that there might be trouble is not enough. The school has to have a good reason to expect it. Judges are still working out exactly where that line is.
 
-But a rule had been changed, and it was changed peacefully. It took a strip of cloth, some lawyers, a lot of patience, and a girl who thought that rights were for her, too.
+It is easy to protect speech that everybody likes, since nobody is trying to stop it. A right matters most when the people who use it are few, or young, or unpopular. The rule in Des Moines was changed peacefully. It took a strip of cloth, some lawyers, a lot of patience, and a girl who thought that rights were for her, too.
 
 ## Day 2: Read and explain
 
@@ -120,11 +122,11 @@ But a rule had been changed, and it was changed peacefully. It took a strip of c
 
 ### Step 2. Read: The Black Armband (12 min)
 
-**Do:** Lay the black strip on the table. Take turns by paragraph. Stop after "The rule stayed."
+**Do:** This text has a story and an argument in it, so read it twice. Lay the black strip on the table. Take turns by paragraph. Stop after "The rule stayed." Then your child rereads the paragraph that begins "It is easy to protect speech" alone and says when a right matters most.
 
-**Say:** "What's the best reason on the students' side? What's the best reason on the school's?"
+**Say:** "What's the best reason on the students' side? What's the best reason on the school's?" Later: "What did the two sides agree about, and what did they disagree about?"
 
-**Your child:** Will side with the students. Ask, "What if half the class started shouting about it? Would that change your mind?"
+**Your child:** Will side with the students. Ask, "What if half the class started shouting about it? Would that change your mind?" When few people like what is said. Nobody disputed that the students wore armbands. They disagreed about how much trouble there was, and how much a school should put up with.
 
 ### Step 3. Think: rules that protect (8 min)
 

@@ -88,23 +88,25 @@ About 10 minutes, plus a read-through of the passage on your own.
 
 *This is a true story about slavery. It has a hard moment in it, and a great deal of courage.*
 
-Elizabeth Freeman was born into slavery in New York in about 1744. For most of her early life, people called her Bett. She was enslaved in the house of John Ashley, a rich and important man in Sheffield, Massachusetts. She was not paid. She could not leave.
+*Words to know: furious means very angry; a constitution is the basic law of a state or country; a case is a question that a court decides; a jury is a group of citizens who decide a case; a shilling was a coin; wages are pay for work.*
+
+Elizabeth Freeman was born into slavery in New York in about 1744. For most of her early life, people called her Bett. She was enslaved in the house of John Ashley, a rich and important man in Sheffield, Massachusetts. She was not paid, and she could not leave.
 
 One day Mrs. Ashley grew furious with a younger girl and swung a hot kitchen shovel at her. Bett stepped between them. The shovel struck her arm, and she carried the scar for the rest of her life. She didn't hide it. When people asked what was wrong with her arm, she said later, she gave a two-word answer: "Ask missis!" Missis was Mrs. Ashley.
 
-There was much talk in that town about freedom. Ashley himself had led a group of men who wrote a paper about their rights. Bett could not read, but she could listen. She heard that all people are born free and equal. In 1780 those words became part of the new constitution of Massachusetts.
+There was much talk in that town about freedom. Ashley himself had led a group of men who wrote a paper about their rights, although he held other people in slavery. Bett could not read, but she could listen, and she heard that all people are born free and equal. In 1780 those words became part of the new constitution of Massachusetts. That made them more than a fine idea. They were now the law.
 
 If that was the law, she thought, it must be the law for her.
 
-She went to see a young lawyer named Theodore Sedgwick and asked him to take her case. He agreed. An enslaved man named Brom joined her. In August 1781, a jury in the town of Great Barrington listened to both sides. Ashley's side said that she and Brom were his servants for life. Sedgwick said that the new constitution made slavery against the law.
+She went to see a young lawyer named Theodore Sedgwick and asked him to take her case. He agreed, and an enslaved man named Brom joined her. In August 1781, a jury in the town of Great Barrington listened to both sides. Ashley's side said that she and Brom were his servants for life. Sedgwick said that the new constitution made slavery against the law. The jury had to decide whether the word "all" really meant everyone.
 
 The jury decided that Brom and Bett were free. Ashley was ordered to pay them thirty shillings.
 
-Ashley asked her to come back and work for wages. She said no. She chose a new name, Elizabeth Freeman, and went to work for the Sedgwick family, who paid her. She became known as a healer and a midwife, someone who helps babies be born. In time she bought a house and land of her own.
+Ashley asked her to come back and work for wages, but she refused. She chose a new name, Elizabeth Freeman, and went to work for the Sedgwick family, who paid her. She became known as a healer and a midwife, someone who helps babies be born. In time she bought a house and land of her own.
 
 Sedgwick's daughter Catharine loved her, and wrote down things she used to say. One was about the years before the trial. If "one minute's freedom had been offered to me," she said, she would have taken it, even if she had to die when the minute was over.
 
-Her case, and others soon after, helped end slavery in Massachusetts. In much of the country it went on for more than eighty years. But the words on paper had been tested by a woman whom their writers had not been thinking of. They had held.
+Her case, and others soon after, helped end slavery in Massachusetts. In much of the country, however, it went on for more than eighty years. A law does not protect people simply because it has been written down. Somebody has to insist that it be followed, and a court has to agree. The words "free and equal" had been tested by a woman whom their writers had not been thinking of, and they had held.
 
 ## Day 2: Read and explain
 
@@ -118,11 +120,11 @@ Her case, and others soon after, helped end slavery in Massachusetts. In much of
 
 ### Step 2. Read: One Minute's Freedom (13 min)
 
-**Do:** Read this one aloud together, slowly. Stop after "it must be the law for her."
+**Do:** This text has a story and an argument in it, so read it twice. Read this one aloud together, slowly. Stop after "it must be the law for her." Then your child rereads the paragraph that begins "Her case, and others soon after" alone and says what a law needs besides words.
 
-**Say:** "What has she noticed? What's dangerous about saying it?"
+**Say:** "What has she noticed? What's dangerous about saying it?" Later: "What did the jury have to decide about the word 'all'?"
 
-**Your child:** May ask why anyone would treat her that way. Answer plainly: "They made money from her work, and the law let them. It was wrong then, too, and she knew it."
+**Your child:** May ask why anyone would treat her that way. Answer plainly: "They made money from her work, and the law let them. It was wrong then, too, and she knew it." Someone has to insist on it, and a court has to agree. The jury had to decide whether "all" meant everyone, or only the people the writers had in mind.
 
 ### Step 3. Compare: two people in one house (7 min)
 

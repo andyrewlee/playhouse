@@ -72,23 +72,27 @@ About 10 minutes.
 
 ### The Ship That Got Stuck
 
+*Words to know: a canal is a waterway dug by people; a hull is the body of a ship; a tugboat is a small, strong boat that pulls big ships; a customer is a person who buys something; an alternative is another choice; to depend on someone is to need them.*
+
 Early on March 23, 2021, one of the biggest ships in the world was heading into the Suez Canal in Egypt.
 
-The canal is a narrow strip of water through the desert. It joins two seas. Because of it, ships going between Asia and Europe don't have to sail all the way around Africa. On a normal day about fifty of them pass through, one behind another.
+The canal is a narrow strip of water through the desert that joins two seas. Because of it, ships going between Asia and Europe don't have to sail all the way around Africa. On a normal day about fifty of them pass through, one behind another.
 
 The ship was called the *Ever Given.* It was 400 meters long, about as long as four football fields. On its deck, thousands of metal boxes were stacked like bricks, and inside the boxes was a bit of everything.
 
-A strong wind was blowing. Slowly the great ship began to turn, and it didn't stop turning. Its nose dug into one bank. Its tail swung across to the other. It was stuck fast, and it had shut the canal like a cork in a bottle.
+A strong wind was blowing. Slowly the great ship began to turn, and it didn't stop turning until its nose had dug into one bank and its tail had swung across to the other. It was stuck fast, and it had shut the canal like a cork in a bottle.
 
 Nothing could get past.
 
-A digger crawled up beside it and began to scoop away sand. Next to that huge hull it looked like a toy. People all over the world laughed at the pictures. But on the water, no one was laughing. Ships began to line up at both ends. First there were dozens, and soon there were hundreds. Some captains gave up waiting, turned away and took the long route around Africa.
+A digger crawled up beside it and began to scoop away sand. Next to that huge hull it looked like a toy, and people laughed at the pictures. On the water, no one was laughing. Ships began to line up at both ends, first dozens of them and soon hundreds. Their captains had to make a difficult choice. If they waited, they might lose a day or several weeks, because nobody knew how long the work would take. The alternative was the long route around Africa, which would certainly cost extra time and fuel. Some of them turned away and took it.
 
-Now think about who was waiting for those ships. There was a factory that needed one part to finish its machines. There was a store with an empty shelf. There were sailors who only wanted to get home. Most of these people had never heard of the *Ever Given*, and some of them lived on the other side of the world.
+The trouble soon spread to people who were nowhere near the canal. A factory needed one part to finish its machines. A store had an empty shelf. Sailors who only wanted to get home had to wait. Most of them had never heard of the *Ever Given*, and some lived on the other side of the world.
 
-For six days, crews dug and tugboats pulled. Then came an extra high tide. On March 29, the ship floated free, and horns sounded up and down the canal. More than 430 ships had been waiting. It took until April 3 to clear them all.
+For six days, crews dug and tugboats pulled. Then came an extra high tide. On March 29, the ship floated free, and horns sounded up and down the canal. More than 430 ships had been waiting, and it took until April 3 to clear them all.
 
-One windy morning, one ship, and one ditch in the desert. Every day, without noticing, we count on people we'll never meet to grow things, make things and bring them to us. It works so well that we forget about it. It took a traffic jam to remind everybody.
+Why could one ship cause so much trouble? The canal is useful because it is a shortcut, and because it is so useful, a great many people had come to depend on it. The better something works, the less we think about what we would do without it. That doesn't mean that trade is a mistake. If every town had to make everything for itself, most people would have far fewer things, and a bad harvest at home would be a disaster. But a chain that reaches around the world has many links, and any one of them can break.
+
+Every day, without noticing, we count on people we'll never meet to grow things, make things and bring them to us. It took a traffic jam in the desert to remind everybody.
 
 ## Day 2: Read and explain
 
@@ -102,11 +106,11 @@ One windy morning, one ship, and one ditch in the desert. Every day, without not
 
 ### Step 2. Read: The Ship That Got Stuck (10 min)
 
-**Do:** Take turns. Stop after "Nothing could get past."
+**Do:** This text has a story and an argument in it, so read it twice. Take turns. Stop after "Nothing could get past." Then your child rereads the paragraph that begins "Why could one ship" alone and gives one good thing and one risk of trading far away.
 
-**Say:** "Who in the world is going to be upset about this? Go farther. Who else?"
+**Say:** "Who in the world is going to be upset about this? Go farther. Who else?" Later: "What would you have done as a captain? What didn't you know?"
 
-**Your child:** Starts with the captain. Push on to stores, factories and customers. Look at the canal on the map.
+**Your child:** Starts with the captain. Push on to stores, factories and customers. Look at the canal on the map. We get more things, and help when a harvest fails, but one broken link can stop a lot of people. Nobody knew how long the canal would be shut, so waiting was a gamble.
 
 ### Step 3. Trace: one thing and all its people (10 min)
 

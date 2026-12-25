@@ -72,23 +72,27 @@ About 15 minutes.
 
 ### A Dollar and a Quarter
 
+*Words to know: a widow is a woman whose husband has died; to advertise is to tell the public about something for sale; a sales agent sells goods for a company; income is money that a person earns; a profit is what is left after the costs are paid.*
+
 Sarah Breedlove spent her days bent over a tub of other people's laundry.
 
-She was born in Louisiana in 1867, the first in her family to be born free. By seven she was an orphan. By twenty she was a widow with a little girl to raise. She moved to St. Louis, where her brothers were barbers, and she washed clothes. It was backbreaking work for very little money.
+She was born in Louisiana in 1867, the first in her family to be born free. By seven she was an orphan, and by twenty she was a widow with a little girl to raise. She moved to St. Louis, where her brothers were barbers, and she washed clothes. It was hard work for very little money.
 
 Then her hair began to fall out.
 
-It happened to many women in those days. Few companies bothered to make anything good for Black women's hair, and that gave her something to think about. For a time she sold hair products for another Black businesswoman, Annie Malone, and she learned all she could. What did customers ask for? What worked? How do you knock on a stranger's door?
+It happened to many women in those days, and few companies bothered to make anything good for Black women's hair. Other people might have seen only a misfortune. She also saw customers whom nobody was serving. For a time she sold hair products for another Black businesswoman, Annie Malone, and she learned all she could about what customers asked for, what worked, and how to knock on a stranger's door.
 
 In 1905 she moved to Denver and began a business of her own. The story goes that she had a dollar and a quarter to start it with. She mixed her own hair treatment and sold it from door to door. She married Charles Walker, who knew all about advertising, and from then on she signed herself *Madam C. J. Walker*.
 
-She could have spent her first profits on herself. She spent them on advertisements in Black newspapers. When orders came in from other states, she put that money to work too. In Indianapolis she built a factory, where her products could be made by the batch and not by the bowl.
+She could have spent her first profits on herself. Instead she spent them on advertisements in Black newspapers, and when orders came in from other states, she put that money to work too. In Indianapolis she built a factory, where her products could be made by the batch and not by the bowl.
 
-But her cleverest idea wasn't a machine. It was training. She opened schools where Black women could learn her system. Then they went out as sales agents and kept a share of every sale. Most jobs open to them at the time were in somebody's kitchen, laundry or cotton field. Now thousands of women had a skill and an income of their own.
+But her cleverest idea wasn't a machine. It was training. A factory can fill thousands of boxes, but it can't persuade anyone to buy them. She opened schools where Black women could learn her system, and then they went out as sales agents and kept a share of every sale. This arrangement was good for both sides. The more an agent sold, the more she earned, and the more the company earned as well.
+
+It mattered for another reason. Most jobs open to Black women at the time were in somebody's kitchen, laundry or cotton field. Now thousands of women had a skill and an income of their own. A machine belongs to the person who buys it, but a skill belongs to the person who learns it, and nobody could take it away from them.
 
 By the time she died, in 1919, the company was selling half a million dollars' worth of goods in a year. She had given away a great deal to schools, to people in need and to the fight against lynching.
 
-She liked to tell women not to sit and wait for a chance to come along. They should get up and make one. She knew what she was talking about.
+She liked to tell women not to sit and wait for a chance to come along. They should get up and make one. Her own life was good evidence, although it shows something else as well. She worked hard as a washerwoman, too, and it never made her rich. Hard work helped her most when she could add knowledge, tools and other people's skills to it.
 
 ## Day 2: Read and explain
 
@@ -102,11 +106,11 @@ She liked to tell women not to sit and wait for a chance to come along. They sho
 
 ### Step 2. Read: A Dollar and a Quarter (11 min)
 
-**Do:** Take turns. Stop after "But her cleverest idea wasn't a machine."
+**Do:** This text has a story and an argument in it, so read it twice. Take turns. Stop after "But her cleverest idea wasn't a machine." Then your child rereads the paragraph that begins "She liked to tell women" alone and says what hard work needed to go with it.
 
-**Say:** "What do you think it was? If you had a factory, what would you need next?"
+**Say:** "What do you think it was? If you had a factory, what would you need next?" Later: "How is a skill different from a machine?"
 
-**Your child:** Guesses. Afterward, find one capital good and one kind of human capital in her story. If they ask what *lynching* means, a true answer is, "When a mob killed someone, often a Black person, to frighten everybody else."
+**Your child:** Guesses. Afterward, find one capital good and one kind of human capital in her story. If they ask what *lynching* means, a true answer is, "When a mob killed someone, often a Black person, to frighten everybody else." She worked hard at washing too, and stayed poor. Knowledge, tools and other people's skills made the work earn more. A machine belongs to the person who buys it, and a skill stays with the person who learns it.
 
 ### Step 3. Work out: is the course worth it? (10 min)
 
