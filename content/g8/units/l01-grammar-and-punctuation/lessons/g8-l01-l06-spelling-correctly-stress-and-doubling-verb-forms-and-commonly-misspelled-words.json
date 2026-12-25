@@ -76,57 +76,111 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "Stress on the last syllable: double the final consonant before -ed or -ing. Stress on an earlier syllable: don't.", "show": {"text": "oc-CUR: occurred, occurring. VIS-it: visited, visiting. re-FER: referred. REF-er-ence: reference."}},
       {
-        "type": "choose",
-        "say": "Which word is spelled correctly?",
-        "options": [{"text": "occured"}, {"text": "ocurred"}, {"text": "occurred"}],
-        "answer": 2,
-        "hints": ["Say occur and listen for the loudest syllable. Is it the last one?", "Occur has a double c already. Because the stress is on the last syllable, the r doubles too."]
-      },
-      {
         "type": "sort",
-        "say": "Sort each word and ending. Does the final consonant double?",
+        "say": "Does the last consonant double before the ending?",
         "bins": [{"text": "Double it"}, {"text": "Don't double"}],
         "items": [
-          {"text": "prefer + ed", "bin": 0},
-          {"text": "begin + ing", "bin": 0},
+          {"text": "regret + ful", "bin": 1},
           {"text": "regret + able", "bin": 0},
           {"text": "offer + ed", "bin": 1},
+          {"text": "prefer + ed", "bin": 0},
           {"text": "budget + ed", "bin": 1},
-          {"text": "limit + ing", "bin": 1}
+          {"text": "commit + ment", "bin": 1},
+          {"text": "begin + ing", "bin": 0}
         ],
-        "hints": ["Clap each word and find the loudest syllable.", "Pre-FER, be-GIN and re-GRET are stressed at the end. OF-fer, BUD-get and LIM-it are stressed at the start."]
+        "hints": [
+          "Which syllable do you stomp on: the last one, or an earlier one?",
+          "Does the ending start with a vowel or a consonant?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence is spelled correctly?",
-        "options": [{"text": "I would have called if I had known."}, {"text": "I would of called if I had known."}, {"text": "I would have call if I had knew."}],
-        "answer": 0,
-        "hints": ["Would of sounds right because people say would've. What does would've stand for?", "After would, the helping verb is have, and after had, the verb is known."]
-      },
-      {
-        "type": "choose",
-        "say": "Which words complete it correctly? The guide ___ us ___ the old mill.",
-        "options": [{"text": "lead, passed"}, {"text": "led, past"}, {"text": "led, passed"}],
+        "say": "\"Referred\" has a double r before its ending, but \"reference\" doesn't. Why?",
+        "options": [
+          {"text": "\"Reference\" is a noun, and nouns never double a letter."},
+          {"text": "In \"reference,\" the stress has moved to the first syllable."},
+          {"text": "The ending \"-ence\" starts with a consonant."},
+          {"text": "\"Reference\" is an exception that you just have to memorize."}
+        ],
         "answer": 1,
-        "hints": ["The first blank is the past tense of lead. Which spelling is the past tense, and which is the metal?", "The second blank means by or beyond, not a verb. Passed is a verb, as in I passed the test."]
+        "hints": [
+          "Stomp both words. Where does each stomp land?",
+          "What letter does \"-ence\" start with? What about \"-ed\"?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which word is spelled correctly?",
-        "options": [{"text": "acommodate"}, {"text": "accomodate"}, {"text": "accommodate"}],
+        "say": "Which group is spelled correctly all the way through?",
+        "options": [
+          {"text": "occurred, visitted, preference"},
+          {"text": "ocurred, visited, preference"},
+          {"text": "occurred, visited, preference"},
+          {"text": "occurred, visited, preferrence"}
+        ],
         "answer": 2,
-        "hints": ["The memory trick is that this word is big enough to accommodate two of something. Two of what?", "It has two c's and two m's."]
+        "hints": [
+          "Say each word and find its loud syllable. Which ones are loud at the end of the base word?",
+          "\"Occur\" has two c's of its own. Which group has lost one?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which word fits? After the fall, the hiker was still ___ and could answer questions.",
-        "options": [{"text": "conscious"}, {"text": "conscience"}, {"text": "concious"}],
+        "say": "A spell checker finds nothing wrong with these. Which one is really correct?",
+        "options": [
+          {"text": "The guide lead us past the old mill."},
+          {"text": "We must have passed the old mill."},
+          {"text": "We would of passed the old mill."},
+          {"text": "The guide led us passed the old mill."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which word is the past tense of \"lead\"? Which is the metal?",
+          "Where does \"went by\" fit, and where does \"by\" fit? What does \"would've\" stand for?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which word is misspelled?",
+        "options": [
+          {"text": "embarrass"},
+          {"text": "accomodate"},
+          {"text": "necessary"},
+          {"text": "privilege"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Try the memory tricks: the two hotel cots, the collar and sleeves.",
+          "How many of each doubled letter should each word have?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses the right word?",
+        "options": [
+          {"text": "My conscience bothered me after I lied."},
+          {"text": "My conscious bothered me after I lied."},
+          {"text": "The hiker was conscience after the fall."},
+          {"text": "The hiker made a conscience choice to rest."}
+        ],
         "answer": 0,
-        "hints": ["One word means awake and aware. The other means the inner voice that tells right from wrong. Which meaning fits?", "The awake word has the letters s, c, i, o, u, s at the end, with us inside."]
+        "hints": [
+          "Which word means \"awake and aware\"? Which one names the voice inside that tells right from wrong?",
+          "Is the word in the sentence a thing that you have, or a way that you are?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many spelling errors are in this message? \"The class has wrote a play. We were suppose to act it out, but our teacher has chose a new date.\"",
+        "options": [{"text": "One"}, {"text": "Two"}, {"text": "Three"}, {"text": "Four"}],
+        "answer": 2,
+        "hints": [
+          "Try each verb after \"has.\" Is it the form that belongs there?",
+          "One word has lost an ending that is hard to hear. Which one?"
+        ]
       },
       {"type": "done", "say": "You used stress, verb forms and memory tricks to spell tricky words.", "offscreen": "Add two new words to your personal spelling list, each with a memory trick."}
     ]

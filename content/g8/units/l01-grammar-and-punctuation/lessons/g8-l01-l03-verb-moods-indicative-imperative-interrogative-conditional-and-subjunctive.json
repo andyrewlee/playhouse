@@ -82,53 +82,117 @@
     "screens": [
       {"type": "show", "say": "A verb's mood shows how you mean the sentence: as a fact, a command, a question, a possibility or a wish.", "show": {"text": "Indicative: The museum opens at ten. Imperative: Meet me at the museum. Interrogative: When does the museum open? Conditional: We would go if we had time. Subjunctive: I wish the museum were open late."}},
       {
-        "type": "choose",
-        "say": "Which sentence is in the imperative mood?",
-        "options": [{"text": "The gate is closed."}, {"text": "Close the gate behind you."}, {"text": "Is the gate closed?"}],
-        "answer": 1,
-        "hints": ["The imperative tells someone to do something. Which sentence gives an order?", "In a command, the subject you is not said out loud. Which sentence starts right with the verb?"]
+        "type": "sort",
+        "say": "Which mood is each sentence?",
+        "bins": [
+          {"text": "Indicative"},
+          {"text": "Imperative"},
+          {"text": "Interrogative"},
+          {"text": "Conditional"}
+        ],
+        "items": [
+          {"text": "Tell me where Sam is.", "bin": 1},
+          {"text": "I wonder where Sam is.", "bin": 0},
+          {"text": "It rained all weekend.", "bin": 0},
+          {"text": "I would call him if I had his number.", "bin": 3},
+          {"text": "Sam might be at the pool.", "bin": 3},
+          {"text": "Please don't lean on that.", "bin": 1},
+          {"text": "Where is Sam?", "bin": 2}
+        ],
+        "hints": [
+          "Is the speaker stating, telling someone to do something, asking or saying what could be?",
+          "Does it end with a question mark? If it doesn't, can it still be a question?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Sort the sentences by mood.",
-        "bins": [{"text": "Indicative: states"}, {"text": "Interrogative: asks"}, {"text": "Conditional: would, could or might"}],
+        "say": "Could it really be true, or is it contrary to fact?",
+        "bins": [{"text": "Could be true"}, {"text": "Contrary to fact"}],
         "items": [
-          {"text": "The bus leaves at noon.", "bin": 0},
-          {"text": "I finished the essay.", "bin": 0},
-          {"text": "Did you finish the essay?", "bin": 1},
-          {"text": "Who left the door open?", "bin": 1},
-          {"text": "I would call, but my phone died.", "bin": 2},
-          {"text": "We might win if Jo plays.", "bin": 2}
+          {"text": "If the dog were able to talk, it would ask for bacon.", "bin": 1},
+          {"text": "If the store is open, we will buy milk.", "bin": 0},
+          {"text": "If I were a hawk, I could see a mouse from the sky.", "bin": 1},
+          {"text": "If I was rude yesterday, I'm sorry.", "bin": 0}
         ],
-        "hints": ["First look for a question mark. Then look for would, could or might.", "Sentences that just tell a fact, with no question and no would, could or might, are indicative."]
+        "hints": [
+          "Does the speaker know that it isn't so, or is the speaker unsure?",
+          "Look at the verb in the \"if\" part. Which form of \"be\" goes with an imagined world?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence uses the subjunctive correctly?",
-        "options": [{"text": "If I was the coach, I would rest the starters."}, {"text": "If I am the coach, I would rest the starters."}, {"text": "If I were the coach, I would rest the starters."}],
+        "say": "Which sentence is right for a careful essay?",
+        "options": [
+          {"text": "If I was the mayor, I would build a skate park."},
+          {"text": "If I were the mayor, I will build a skate park."},
+          {"text": "If I were the mayor, I would build a skate park."},
+          {"text": "If I am the mayor, I would build a skate park."}
+        ],
         "answer": 2,
-        "hints": ["The speaker isn't really the coach. What form of be goes with something untrue?", "For a wish or an untrue if, the subjunctive uses one form of be for every subject, even I."]
+        "hints": [
+          "Is the writer really the mayor?",
+          "Both halves are imagined. Which verb fits in each half?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which verb completes it? The rules require that every hiker ___ a whistle.",
-        "options": [{"text": "carry"}, {"text": "carries"}, {"text": "carried"}],
+        "say": "Which sentence uses the subjunctive correctly after a demand?",
+        "options": [
+          {"text": "The rules require that every hiker carries a whistle."},
+          {"text": "The rules require that every hiker is carrying a whistle."},
+          {"text": "The rules require that every hiker carried a whistle."},
+          {"text": "The rules require that every hiker carry a whistle."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Does the rule describe what hikers already do, or demand something?",
+          "What is the plain form of the verb, the one you would find in a dictionary?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "\"I insist that he is honest\" and \"I insist that he be honest.\" How do they differ in meaning?",
+        "options": [
+          {"text": "The first claims that he is honest, and the second demands that he act honestly."},
+          {"text": "The first is about the past, and the second is about the future."},
+          {"text": "The first is a demand, and the second is a statement of fact."},
+          {"text": "They mean the same thing, but the second one has a mistake in it."}
+        ],
         "answer": 0,
-        "hints": ["After words like require that, insist that or recommend that, the verb is in the subjunctive. Does it take an -s?", "The subjunctive uses the plain form of the verb, the form you would put after to."]
+        "hints": [
+          "In which one does the speaker already believe that he tells the truth?",
+          "Which verb is in the plain form? What does that form do after \"insist that\"?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence describes something contrary to fact, something that is not true?",
-        "options": [{"text": "If the river were deeper, boats could reach the town."}, {"text": "The river is deep enough for boats."}, {"text": "Can boats reach the town?"}],
-        "answer": 0,
-        "hints": ["Which sentence imagines a different world from the real one?", "Look for the subjunctive were in an if clause."]
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence is in the interrogative mood?",
-        "options": [{"text": "The package has arrived."}, {"text": "Check whether the package has arrived."}, {"text": "Has the package arrived?"}],
+        "say": "Which sentence has both the subjunctive and the conditional in it?",
+        "options": [
+          {"text": "We could go hiking if the rain stops."},
+          {"text": "I wish that it were Saturday."},
+          {"text": "If it were snowing, we would build a fort."},
+          {"text": "Would you help me build a fort?"}
+        ],
         "answer": 2,
-        "hints": ["The interrogative asks a direct question. Which one ends with a question mark?", "Check whether... gives a command, so it is imperative, even though it is about a question."]
+        "hints": [
+          "Which ones have \"would,\" \"could\" or \"might\"?",
+          "Of those, which one also imagines something that isn't true, using \"were\"?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these messages in this order: indicative, imperative, interrogative, conditional, subjunctive.",
+        "items": [
+          {"text": "The pizza is here."},
+          {"text": "Grab some plates, everyone."},
+          {"text": "Who wants the last slice?"},
+          {"text": "We could order two next time."},
+          {"text": "I wish every night were pizza night."}
+        ],
+        "hints": [
+          "Which one only states a fact? Which one gives an order?",
+          "Two of them aren't about what is real now. Which one says what is possible, and which one wishes?"
+        ]
       },
       {"type": "done", "say": "You named the five moods and used the subjunctive with were and the plain verb.", "offscreen": "Make one wish out loud with I wish ... were. Then give one polite command."}
     ]

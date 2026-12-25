@@ -77,57 +77,115 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "In the active voice, the subject does the action. In the passive voice, the subject receives it, and the verb is a form of be plus a past participle.", "show": {"text": "Active: Maya painted the mural. Passive: The mural was painted by Maya."}},
       {
-        "type": "choose",
-        "say": "Which sentence is in the passive voice?",
-        "options": [{"text": "The workers built the bridge in 1932."}, {"text": "The bridge stood for ninety years."}, {"text": "The bridge was built in 1932."}],
-        "answer": 2,
-        "hints": ["In which sentence does the subject receive the action instead of doing it?", "Look for a form of be, such as was, followed by a past participle like built."]
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence is the passive version of 'The storm knocked down three trees'?",
-        "options": [{"text": "Three trees were knocked down by the storm."}, {"text": "Three trees knocked down the storm."}, {"text": "The storm was knocking down three trees."}],
-        "answer": 0,
-        "hints": ["In the passive version, the receiver of the action comes first. What received the action?", "The verb needs a form of be plus knocked, and the storm moves into a by phrase."]
-      },
-      {
         "type": "sort",
-        "say": "Sort the sentences. Is the verb passive, or not?",
-        "bins": [{"text": "Passive: a form of be plus a past participle"}, {"text": "Not passive"}],
+        "say": "Is the verb active or passive, or is there no action at all?",
+        "bins": [{"text": "Active"}, {"text": "Passive"}, {"text": "No action, only a description"}],
         "items": [
-          {"text": "Our car was towed.", "bin": 0},
-          {"text": "The players are being called.", "bin": 0},
-          {"text": "The prize will be awarded tonight.", "bin": 0},
-          {"text": "The coach is calling the players.", "bin": 1},
-          {"text": "The dog was sleepy.", "bin": 1},
-          {"text": "Lena was writing a letter.", "bin": 1}
+          {"text": "Our car was towed.", "bin": 1},
+          {"text": "The dog was sleepy.", "bin": 2},
+          {"text": "The coach is calling the players.", "bin": 0},
+          {"text": "The door was open.", "bin": 2},
+          {"text": "The players are being called.", "bin": 1},
+          {"text": "Lena was writing a letter.", "bin": 0}
         ],
-        "hints": ["Ask about each subject: does it do the action, or is the action done to it?", "Sleepy is an adjective, and writing and calling are -ing forms, so those subjects are not receiving an action."]
+        "hints": [
+          "Does the subject do something, or does something happen to it?",
+          "Can you add \"by someone\" right after the verb?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which passive sentence leaves out who did the action?",
-        "options": [{"text": "The lights were left on by Theo."}, {"text": "The lights were left on."}, {"text": "Theo left the lights on."}],
-        "answer": 1,
-        "hints": ["A passive sentence can name the doer in a by phrase, or skip it. Which sentences are passive?", "Of the two passive sentences, which one has no by phrase?"]
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence is the active version of 'The cake was eaten by the twins'?",
-        "options": [{"text": "The cake ate the twins."}, {"text": "The twins were eating by the cake."}, {"text": "The twins ate the cake."}],
-        "answer": 2,
-        "hints": ["Who did the eating? That doer becomes the subject in the active voice.", "Keep the same past tense: the verb becomes ate, and the cake goes after it."]
-      },
-      {
-        "type": "choose",
-        "say": "Which verb makes this sentence passive? The results ___ tomorrow.",
-        "options": [{"text": "will be posted"}, {"text": "will post"}, {"text": "will be posting"}],
+        "say": "Which is the passive version of \"The city will repair the bridge by June\"?",
+        "options": [
+          {"text": "The bridge will be repaired by the city by June."},
+          {"text": "The bridge will repair the city by June."},
+          {"text": "The bridge is repaired by the city by June."},
+          {"text": "The city will be repairing the bridge by June."}
+        ],
         "answer": 0,
-        "hints": ["Results can't post anything themselves. Someone posts them. So the results receive the action.", "The passive needs be plus a past participle, the form that usually ends in -ed or -en."]
+        "hints": [
+          "What gets the action? Does it come first?",
+          "When does the action happen in the first sentence? Which of these is still about that time?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is the passive version of \"The puppy has chewed my sneaker\"?",
+        "options": [
+          {"text": "My sneaker has chewed the puppy."},
+          {"text": "My sneaker was chewing by the puppy."},
+          {"text": "My sneaker is being chewed by the puppy."},
+          {"text": "My sneaker has been chewed by the puppy."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Is the chewing finished, or is it still going on?",
+          "A passive verb needs a form of \"be\" and a past participle. How do you fit \"be\" in after \"has\"?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence has no passive version, and why?",
+        "options": [
+          {"text": "\"Ana caught the ball,\" because the action is over."},
+          {"text": "\"The wind broke the gate,\" because the wind isn't a person."},
+          {"text": "\"Sam will write the letter,\" because it hasn't happened yet."},
+          {"text": "\"The baby slept,\" because nothing receives the action."}
+        ],
+        "answer": 3,
+        "hints": [
+          "To make a passive, you move something to the front. What would you move in each one?",
+          "Slept what? Caught what?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "\"The winners are being announced by the principal.\" Which active version keeps the same tense?",
+        "options": [
+          {"text": "The principal announced the winners."},
+          {"text": "The principal announces the winners."},
+          {"text": "The principal will announce the winners."},
+          {"text": "The principal is announcing the winners."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Is the announcing happening now, finished or still to come?",
+          "Which form shows an action in the middle of happening?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A news story says, \"Two hikers were rescued on Sunday.\" What has the writer left out?",
+        "options": [
+          {"text": "When it happened"},
+          {"text": "What was done"},
+          {"text": "Who did it"},
+          {"text": "Whom it happened to"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Try adding a \"by\" phrase to the end. What would it tell you?",
+          "Which question would you still have to ask?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence uses the right past participle?",
+        "options": [
+          {"text": "The last cookie was ate before lunch."},
+          {"text": "The window was broke by a ball."},
+          {"text": "The song was written by my cousin."},
+          {"text": "The bike was stole from the porch."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Try each verb after \"has.\" Which one sounds right in careful writing?",
+          "He has ate, or he has eaten? Ask the same about the others."
+        ]
       },
       {"type": "done", "say": "You told active from passive and changed sentences from one voice to the other.", "offscreen": "Find a passive sentence in a news story. Who did the action? Rewrite it in the active voice."}
     ]

@@ -79,57 +79,97 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "Keep the same voice and mood unless the meaning really changes.", "show": {"text": "Shift: We planted the seeds, and the garden was watered. Fixed: We planted the seeds and watered the garden."}},
       {
+        "type": "sort",
+        "say": "What kind of shift is in each sentence?",
+        "bins": [{"text": "Shift in voice"}, {"text": "Shift in mood"}, {"text": "No shift"}],
+        "items": [
+          {"text": "The fans cheered and applauded the players.", "bin": 2},
+          {"text": "If it were warmer, we would swim and have a picnic.", "bin": 2},
+          {"text": "Coach blew the whistle, and the drill was started.", "bin": 0},
+          {"text": "Kai cleaned the cage, and the hamster was fed.", "bin": 0},
+          {"text": "Rinse the brush, and then you should dry it.", "bin": 1},
+          {"text": "If I were captain, I would practice daily, and I will run drills.", "bin": 1}
+        ],
+        "hints": [
+          "Does the doer disappear halfway through?",
+          "Is every verb the same kind: all commands, or all imagined?"
+        ]
+      },
+      {
         "type": "choose",
-        "say": "Which sentence keeps the same voice all the way through?",
-        "options": [{"text": "Kai cleaned the cage and fed the hamster."}, {"text": "Kai cleaned the cage, and the hamster was fed."}, {"text": "The cage was cleaned, and Kai fed the hamster."}],
+        "say": "\"The volunteers set up the tables, and the chairs were unfolded.\" Which revision is best for a story about the volunteers?",
+        "options": [
+          {"text": "The volunteers set up the tables and unfolded the chairs."},
+          {"text": "The volunteers set up the tables, and the chairs unfolded."},
+          {"text": "The tables were set up, and the chairs were unfolded."},
+          {"text": "The volunteers were setting up the tables, and the chairs were unfolded."}
+        ],
         "answer": 0,
-        "hints": ["Look at each verb. Is the subject doing the action, or receiving it?", "In the steady sentence, Kai does both actions, and neither verb uses was."]
+        "hints": [
+          "Which ones keep the voice steady from start to finish?",
+          "Of those, which one still tells you who did the work?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which set of directions keeps the same mood?",
-        "options": [{"text": "Open the app, tap Settings, and you should choose a sound."}, {"text": "Open the app, and then you would tap Settings."}, {"text": "Open the app, tap Settings and choose a sound."}],
-        "answer": 2,
-        "hints": ["The directions start with a command. Which choice gives a command for every step?", "Watch for should and would sneaking in partway through."]
-      },
-      {
-        "type": "choose",
-        "say": "Which revision fixes the shift? If I were captain, I would practice daily, and I will run drills.",
-        "options": [{"text": "If I was captain, I would practice daily, and I will run drills."}, {"text": "If I were captain, I would practice daily and run drills."}, {"text": "If I were captain, I practice daily, and I will run drills."}],
+        "say": "\"Preheat the oven. Next, you should grease the pan. The batter is poured in. Bake it for 30 minutes.\" How many of the four sentences have to change to make steady directions?",
+        "options": [{"text": "One"}, {"text": "Two"}, {"text": "Three"}, {"text": "None"}],
         "answer": 1,
-        "hints": ["The speaker is imagining being captain. Should the second result be imagined too?", "Both results of an untrue if should use would, and were stays."]
+        "hints": [
+          "What mood do directions use? Which sentences are in it already?",
+          "Does the third sentence tell you to do anything?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which revision fixes the shift? \"If Grandma were here, she would tell a story, and she will make pancakes.\"",
+        "options": [
+          {"text": "If Grandma was here, she would tell a story, and she will make pancakes."},
+          {"text": "If Grandma were here, she would tell a story and make pancakes."},
+          {"text": "If Grandma were here, she will tell a story and make pancakes."},
+          {"text": "If Grandma is here, she would tell a story and make pancakes."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Is Grandma here? Which verb in the \"if\" part shows that?",
+          "Is the pancake part just as imagined as the story part?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Sort the sentences. Does each one shift for no reason, or stay steady?",
-        "bins": [{"text": "Shifts: fix it"}, {"text": "Steady"}],
+        "say": "Did the writer drift, or is there a good reason for the change?",
+        "bins": [{"text": "Good reason"}, {"text": "Drifted"}],
         "items": [
-          {"text": "The fans cheered, and the players were applauded.", "bin": 0},
-          {"text": "Rinse the brush, and then you should dry it.", "bin": 0},
-          {"text": "If it were warmer, we would swim, and we will have a picnic.", "bin": 0},
-          {"text": "The fans cheered and applauded the players.", "bin": 1},
-          {"text": "Rinse the brush, and then dry it.", "bin": 1},
-          {"text": "If it were warmer, we would swim and have a picnic.", "bin": 1}
+          {"text": "Wear your boots. It's muddy outside.", "bin": 0},
+          {"text": "Do you know the answer? Tell me.", "bin": 0},
+          {"text": "Did you find the answer, and write it down.", "bin": 1},
+          {"text": "Wear your boots, and you should bring a coat.", "bin": 1},
+          {"text": "Close the window. A storm is coming.", "bin": 0},
+          {"text": "Close the window, and the door is locked next.", "bin": 1}
         ],
-        "hints": ["Read each verb in a sentence. Do they all match in voice and mood?", "Look for a passive were applauded, a should, or a will after would."]
+        "hints": [
+          "Does the second part do a new job, such as giving a reason?",
+          "Or is it one more step on the same list, said in a different way?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence in this report shifts the voice for no reason? 1: Our class ran a food drive. 2: We collected 300 cans. 3: Then the cans were delivered to the shelter by us.",
-        "options": [{"text": "Sentence 3"}, {"text": "Sentence 1"}, {"text": "Sentence 2"}],
-        "answer": 0,
-        "hints": ["Who does the action in each sentence? Is the class the subject every time?", "Look for a sentence with were plus a past participle and by us."]
-      },
-      {
-        "type": "choose",
-        "say": "Which revision fixes this shift? The judges read every essay, and a winner was picked.",
-        "options": [{"text": "Every essay was read, and the judges picked a winner."}, {"text": "The judges read every essay and picked a winner."}, {"text": "The judges were reading every essay, and a winner was picked."}],
+        "say": "Which sentence in this report shifts for no reason? (1) We measured the plants every Monday. (2) We wrote each height in a table. (3) Then a graph was made by us. (4) The graph showed that light mattered most.",
+        "options": [
+          {"text": "Sentence 1"},
+          {"text": "Sentence 3"},
+          {"text": "Sentence 2"},
+          {"text": "Sentence 4"}
+        ],
         "answer": 1,
-        "hints": ["Who picked the winner? Make that the subject of both actions.", "One of the choices just moves the shift to the other half of the sentence."]
+        "hints": [
+          "Who is the doer in each sentence? Is the doer always the subject?",
+          "One sentence has a new subject but is still active. One has turned around. Which is which?"
+        ]
       },
       {"type": "done", "say": "You found and fixed shifts in voice and mood.", "offscreen": "Read the directions on a box or a bottle at home. Does every step stay a command?"}
     ]

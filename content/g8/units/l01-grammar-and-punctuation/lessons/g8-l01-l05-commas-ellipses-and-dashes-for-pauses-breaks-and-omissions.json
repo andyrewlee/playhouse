@@ -84,46 +84,101 @@
     "screens": [
       {"type": "show", "say": "A comma is a short pause. An ellipsis trails off. A dash breaks in suddenly. Here a dash is typed as two hyphens.", "show": {"text": "Comma: Well, I guess so. Ellipsis: I guess... so. Dash: I guess--wait, what was that?"}},
       {
-        "type": "choose",
-        "say": "Which line shows a speaker being cut off suddenly?",
-        "options": [{"text": "\"Don't step on the rake,\" Dad said."}, {"text": "\"Don't step on the--\" Too late."}, {"text": "\"Don't step on the...\" Jo's voice faded."}],
-        "answer": 1,
-        "hints": ["Which mark shows a sharp, sudden break rather than a slow fade?", "An ellipsis fades out. A dash stops short."]
+        "type": "sort",
+        "say": "Which mark fits each gap?",
+        "bins": [
+          {"text": "A comma, for a short pause"},
+          {"text": "An ellipsis, for trailing off"},
+          {"text": "A dash, for a sudden break"}
+        ],
+        "items": [
+          {"text": "Well [ ] I guess we could try.", "bin": 0},
+          {"text": "We waited [ ] and waited [ ] and waited.", "bin": 1},
+          {"text": "If only I had studied a little more [ ]", "bin": 1},
+          {"text": "Honestly [ ] I forgot.", "bin": 0},
+          {"text": "\"Watch out for the [ ]\" Crash!", "bin": 2},
+          {"text": "The key is in my [ ] oh no!", "bin": 2}
+        ],
+        "hints": [
+          "Read it aloud. Is it a quick breath, a slow fade or a sharp stop?",
+          "Is the speaker cut off, or running out of words?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which line shows a speaker trailing off because they are unsure?",
-        "options": [{"text": "I thought the answer was--hey, look at that!"}, {"text": "I thought the answer was seven."}, {"text": "I thought the answer was... actually, I don't know."}],
-        "answer": 2,
-        "hints": ["Which line sounds like someone slowing down and losing confidence?", "Three periods in a row show a pause that trails off."]
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence uses commas correctly to set off a short pause in the middle?",
-        "options": [{"text": "The answer, I think, is twelve."}, {"text": "The answer I think, is twelve."}, {"text": "The answer, I think is twelve."}],
+        "say": "How does \"We won--barely\" differ from \"We won... barely\"?",
+        "options": [
+          {"text": "The dash makes a quick, sharp turn, and the ellipsis sounds slow to admit it."},
+          {"text": "The dash is formal, and the ellipsis is a mistake."},
+          {"text": "The dash shows that words were left out, and the ellipsis shows a pause."},
+          {"text": "The dash means that they lost, and the ellipsis means that they won."}
+        ],
         "answer": 0,
-        "hints": ["I think interrupts the sentence. How many commas does an interruption in the middle need?", "Put one comma before the interrupting words and one after them."]
+        "hints": [
+          "Read both aloud. In which one do you wait longer?",
+          "How does the speaker seem to feel in each one?"
+        ]
       },
       {
         "type": "choose",
-        "say": "The full sentence is: The fire, which started in a bakery on Pudding Lane, burned for four days. Which quotation shows correctly that words were left out?",
-        "options": [{"text": "\"The fire burned for four days.\""}, {"text": "\"The fire ... burned for four days.\""}, {"text": "\"The fire, which started in a bakery ... days.\""}],
+        "say": "Which sentence punctuates its side comment correctly?",
+        "options": [
+          {"text": "Grandpa's old truck--the one with no heater, finally died."},
+          {"text": "Grandpa's old truck--the one with no heater--finally died."},
+          {"text": "Grandpa's old truck the one with no heater--finally died."},
+          {"text": "Grandpa's old truck--the one with no heater finally died."}
+        ],
         "answer": 1,
-        "hints": ["When you leave words out of a quotation, you must show the gap. Which choices show it?", "The shortened sentence still has to make sense when you read it aloud."]
+        "hints": [
+          "Where does the side comment start, and where does it stop?",
+          "If you lift the side comment out, do you lift out both of its marks?"
+        ]
       },
       {
         "type": "choose",
-        "say": "The full review is: The ending is not believable, and the acting is weak, but the costumes are stunning. Which shortened quotation is honest?",
-        "options": [{"text": "\"The ending is ... believable.\""}, {"text": "\"The acting is ... stunning.\""}, {"text": "\"The ending is not believable ... but the costumes are stunning.\""}],
-        "answer": 2,
-        "hints": ["An honest cut leaves out words but keeps the writer's meaning. What did the reviewer really think of the ending and the acting?", "Two of the choices turn a complaint into praise."]
+        "say": "The full sentence is, \"The museum, which opened in 1923 and was rebuilt after a fire, holds over two thousand paintings.\" Which shortened quotation is correct?",
+        "options": [
+          {"text": "\"The museum holds over two thousand paintings.\""},
+          {"text": "\"The museum ... was rebuilt ... paintings.\""},
+          {"text": "\"The museum, which opened in 1923 ... two thousand paintings.\""},
+          {"text": "\"The museum ... holds over two thousand paintings.\""}
+        ],
+        "answer": 3,
+        "hints": [
+          "Which one hides the gap from the reader?",
+          "Read the others aloud. Which one still makes sense and tells the truth?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "A review says, \"The food is fresh, but the service is slow, and the prices are far too high.\" Is each quotation from it honest?",
+        "bins": [{"text": "Honest"}, {"text": "Changes the meaning"}],
+        "items": [
+          {"text": "\"The prices are ... fresh.\"", "bin": 1},
+          {"text": "\"... the prices are far too high.\"", "bin": 0},
+          {"text": "\"The food is ... far too high.\"", "bin": 1},
+          {"text": "\"The ... service is ... fresh.\"", "bin": 1},
+          {"text": "\"The food is fresh, but the service is slow ...\"", "bin": 0}
+        ],
+        "hints": [
+          "What did the reviewer say about the food, the service and the prices?",
+          "Does each word still describe the same thing that it described before?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence uses dashes correctly for a sudden side comment?",
-        "options": [{"text": "My brother--who never cleans, washed the car."}, {"text": "My brother--who never cleans--washed the car."}, {"text": "My--brother who never cleans--washed the car."}],
+        "say": "An ad says, \"This phone is ... excellent.\" The review said, \"This phone is not worth the money, even though the camera is excellent.\" What is wrong with the ad?",
+        "options": [
+          {"text": "It should have used a dash in place of the ellipsis."},
+          {"text": "The cut words hold the reviewer's real opinion, so the meaning has changed."},
+          {"text": "Nothing is wrong, because every word in it is in the review."},
+          {"text": "It left words out, and nobody may leave words out of a quotation."}
+        ],
         "answer": 1,
-        "hints": ["The side comment is who never cleans. Where does it start and stop?", "A side comment in the middle needs the same mark on both sides."]
+        "hints": [
+          "What did the reviewer call excellent?",
+          "Are you allowed to shorten a quotation? What must stay the same when you do?"
+        ]
       },
       {"type": "done", "say": "You used commas, ellipses and dashes to show pauses and breaks, and an ellipsis to show words left out.", "offscreen": "Say one sentence that trails off and one that gets interrupted. Then write both with the right marks."}
     ]

@@ -78,57 +78,112 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "A verbal is a verb doing another word's job. A gerund works as a noun, a participle works as an adjective, and an infinitive is to plus a verb.", "show": {"text": "Gerund: Hiking builds strength. Participle: The exhausted hikers rested. Infinitive: We hoped to reach the top."}},
       {
         "type": "choose",
-        "say": "Which sentence uses a gerund, an -ing word working as a noun?",
-        "options": [{"text": "Skateboarding takes balance."}, {"text": "Mia is skateboarding home."}, {"text": "The girl skateboarding past us waved."}],
-        "answer": 0,
-        "hints": ["A gerund names a thing, the way a noun does. In which sentence is the -ing word what the sentence is about?", "Ask what takes balance. If the answer is an -ing word, that word is a gerund."]
+        "say": "In which sentence is the -ing word a gerund, doing the job of a noun?",
+        "options": [
+          {"text": "The girl skateboarding past us waved."},
+          {"text": "Mia was skateboarding home at five."},
+          {"text": "Dev fell twice but still loves skating."},
+          {"text": "Skating backward, Ravi hit the wall."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which sentence has an -ing word that you could swap for a noun, such as \"soccer\"?",
+          "What does Dev love? What does the -ing word do in each of the others: describe someone, or act as the verb?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Sort each sentence by the kind of verbal in it.",
-        "bins": [{"text": "Gerund: a noun job"}, {"text": "Participle: an adjective job"}, {"text": "Infinitive: to plus a verb"}],
+        "say": "What is each verbal's job? The verbal phrase is in quotation marks.",
+        "bins": [{"text": "Noun job"}, {"text": "Adjective job"}, {"text": "Adverb job"}],
         "items": [
-          {"text": "Cooking dinner is my job.", "bin": 0},
-          {"text": "Ravi enjoys reading mysteries.", "bin": 0},
-          {"text": "Look at the cracked screen.", "bin": 1},
-          {"text": "A smiling baby waved at us.", "bin": 1},
-          {"text": "We packed water to drink.", "bin": 2},
-          {"text": "To finish first was Lena's goal.", "bin": 2}
+          {"text": "\"To finish first\" was Lena's goal.", "bin": 0},
+          {"text": "We came early \"to get good seats.\"", "bin": 2},
+          {"text": "Ravi enjoys \"reading old maps.\"", "bin": 0},
+          {"text": "The window \"cracked by the hail\" still held.", "bin": 1},
+          {"text": "Omar called \"to cancel the order.\"", "bin": 2},
+          {"text": "I need a pencil \"to borrow.\"", "bin": 1}
         ],
-        "hints": ["Find the word made from a verb. Does it start with to, does it describe a noun, or does it name a thing?", "Cracked and smiling describe nouns. Cooking and reading name activities. To drink and to finish start with to."]
+        "hints": [
+          "Does the phrase answer what, which one or why?",
+          "Could you replace the phrase with \"it\"? Could you point to the noun that it describes?"
+        ]
       },
       {
         "type": "choose",
-        "say": "In 'We stopped at the store to buy ice,' what job does to buy ice do?",
-        "options": [{"text": "It names a thing, like a noun."}, {"text": "It describes the store, like an adjective."}, {"text": "It tells why we stopped, like an adverb."}],
-        "answer": 2,
-        "hints": ["Which question does the phrase answer: what, which one, or why?", "Does it tell which store, or the reason for stopping?"]
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence has a participle describing a noun?",
-        "options": [{"text": "We are freezing out here."}, {"text": "The frozen pond glittered."}, {"text": "To freeze water, put it outside."}],
+        "say": "What is the real verb in this sentence? \"The boy holding the broken lamp wanted to explain.\"",
+        "options": [{"text": "holding"}, {"text": "wanted"}, {"text": "broken"}, {"text": "to explain"}],
         "answer": 1,
-        "hints": ["A participle sits next to a noun and tells what kind. Which verb form describes a thing?", "Are, a helping verb, makes freezing part of the main verb. To freeze is an infinitive."]
+        "hints": [
+          "Cover the words that only tell you which boy and which lamp. What is left?",
+          "Which word would change if the sentence were about now?"
+        ]
       },
       {
         "type": "choose",
-        "say": "In 'The kids are swimming in the lake,' is swimming a verbal?",
-        "options": [{"text": "Yes. It is a gerund."}, {"text": "Yes. It is a participle describing the kids."}, {"text": "No. It is part of the real verb, are swimming."}],
+        "say": "Which sentence has no verbal at all?",
+        "options": [
+          {"text": "The frozen pond glittered in the sun."},
+          {"text": "Freezing the pond took a week of cold nights."},
+          {"text": "The pond was freezing from the edges in."},
+          {"text": "We waited for the pond to freeze."}
+        ],
         "answer": 2,
-        "hints": ["Look right before swimming. Is there a helping verb such as is, are or was?", "When a helping verb comes first, the -ing word is part of the sentence's main verb, not a verbal."]
+        "hints": [
+          "Find the real verb in each one first. Does the form of \"freeze\" belong to it?",
+          "What word stands right in front of \"freezing\" in each sentence that has it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence uses an infinitive as its subject?",
-        "options": [{"text": "To forgive takes courage."}, {"text": "Mia wants to forgive Sam."}, {"text": "Mia has a reason to forgive Sam."}],
-        "answer": 0,
-        "hints": ["The subject is what the sentence is about, and it usually comes before the verb. In which sentence does the infinitive come before the verb?", "In the other two, Mia is the subject, and the infinitive comes after the verb."]
+        "say": "Where does the gerund phrase end? \"Fixing old radios in the garage is my uncle's favorite hobby.\"",
+        "options": [
+          {"text": "after \"Fixing\""},
+          {"text": "after \"radios\""},
+          {"text": "after \"garage\""},
+          {"text": "after \"uncle's\""}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which words together name the hobby?",
+          "What is the real verb? Can it be inside the phrase?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which opening phrase describes the right person or thing?",
+        "options": [
+          {"text": "Smiling at the camera, the cake was cut by Ana."},
+          {"text": "Excited by the news, the phone fell from Leo's hand."},
+          {"text": "To reach the top shelf, a chair was needed by Sam."},
+          {"text": "Waiting for the bus, the twins shared an umbrella."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Who is doing the action in the opening phrase? Who comes right after the comma?",
+          "Can a cake smile? Ask a question like that about each sentence."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "\"To\" has two different jobs. Which one is it doing?",
+        "bins": [{"text": "Starts an infinitive"}, {"text": "Starts a prepositional phrase"}],
+        "items": [
+          {"text": "Kofi hopes to swim.", "bin": 0},
+          {"text": "They drove to a rest stop.", "bin": 1},
+          {"text": "She gave the letter to Sam.", "bin": 1},
+          {"text": "She has a letter to mail.", "bin": 0},
+          {"text": "Kofi walked to school.", "bin": 1},
+          {"text": "They stopped to rest.", "bin": 0}
+        ],
+        "hints": [
+          "What kind of word comes right after \"to\": an action, or a person, place or thing?",
+          "Can you put \"we\" in front of the word after \"to\"?"
+        ]
       },
       {"type": "done", "say": "You found gerunds, participles and infinitives and named the job each one does.", "offscreen": "Find one sentence in your book with a verbal. Name it and say its job."}
     ]

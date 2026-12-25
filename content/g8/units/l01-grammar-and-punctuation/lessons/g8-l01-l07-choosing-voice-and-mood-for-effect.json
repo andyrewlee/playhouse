@@ -84,45 +84,116 @@
       {"type": "show", "say": "Writers choose voice and mood on purpose. The active voice stresses the doer. The passive stresses the action. The conditional shows uncertainty, and the subjunctive shows what is not true.", "show": {"text": "Active: The engineers chose a thin deck. Passive: The bridge was closed at 10 a.m. Conditional: The wind might twist the deck. Subjunctive: If the deck had been deeper, the bridge might have survived."}},
       {
         "type": "choose",
-        "say": "A report wants to make clear who is responsible. Which sentence does that?",
-        "options": [{"text": "Three safety warnings were ignored."}, {"text": "The company ignored three safety warnings."}, {"text": "Safety warnings were not followed."}],
-        "answer": 1,
-        "hints": ["Which sentence names who did the ignoring?", "The passive voice can leave the doer out. The active voice puts the doer first."]
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence uses the passive voice well, because who did the action is unknown or unimportant?",
-        "options": [{"text": "The ball was kicked by Ana."}, {"text": "The museum was built in 1889."}, {"text": "A song was sung by me at the party."}],
-        "answer": 1,
-        "hints": ["In two of these, the doer is named and important. Which sentence is really about the thing, not the doer?", "Do readers need to know which workers built the museum, or just when it was built?"]
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence expresses uncertainty?",
-        "options": [{"text": "The storm reached the coast on Friday."}, {"text": "Track the storm on the map."}, {"text": "The storm might reach the coast by Friday."}],
-        "answer": 2,
-        "hints": ["Which sentence says something is possible but not sure?", "Look for might, could or would."]
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence describes a state contrary to fact, something that did not happen?",
-        "options": [{"text": "If the deck had been deeper, the bridge might have survived."}, {"text": "The deck was shallow, and the bridge fell."}, {"text": "Was the deck too shallow?"}],
+        "say": "An investigator wants readers to know who is responsible. Which sentence does that best?",
+        "options": [
+          {"text": "The company's managers ignored three safety warnings."},
+          {"text": "It is clear that the safety warnings were not followed."},
+          {"text": "Three safety warnings were ignored before the fire."},
+          {"text": "Three safety warnings may have been missed."}
+        ],
         "answer": 0,
-        "hints": ["Which sentence imagines a different past from the real one?", "Look for if with had been, followed by might have."]
+        "hints": [
+          "Which one tells you who did the ignoring?",
+          "Which ones could the managers read without feeling accused?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Why is each sentence in the passive? Choose the best reason.",
+        "bins": [{"text": "The doer doesn't matter"}, {"text": "The doer is being hidden"}],
+        "items": [
+          {"text": "\"Mistakes were made,\" said the mayor.", "bin": 1},
+          {"text": "\"Your vase got broken,\" said my brother.", "bin": 1},
+          {"text": "The bridge was closed to traffic at ten.", "bin": 0},
+          {"text": "The museum was built in 1889.", "bin": 0}
+        ],
+        "hints": [
+          "Would a reader want to know who did it?",
+          "Does the speaker have a reason not to tell?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which revision stresses who did the action? The window was broken during recess.",
-        "options": [{"text": "During recess, the window was broken."}, {"text": "Two fourth graders broke the window during recess."}, {"text": "The window had been broken at recess."}],
+        "say": "Scientists think that wind caused the damage, but they aren't sure yet. Which sentence is the most honest?",
+        "options": [
+          {"text": "Wind caused the damage to the roof."},
+          {"text": "Wind may have caused the damage to the roof."},
+          {"text": "If only the wind had caused the damage!"},
+          {"text": "The damage was caused by wind."}
+        ],
         "answer": 1,
-        "hints": ["To stress the doer, which voice do you need?", "The active voice makes the doer the subject. Which choice names a doer first?"]
+        "hints": [
+          "Which ones sound completely certain?",
+          "Which word tells the reader that there is still some doubt?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence uses the subjunctive to make a firm demand?",
-        "options": [{"text": "Every bridge is inspected each year."}, {"text": "Is every bridge inspected each year?"}, {"text": "The law requires that every bridge be inspected each year."}],
-        "answer": 2,
-        "hints": ["A demand often comes after words like require that or insist that. Which sentence has one?", "After require that, the subjunctive uses the plain verb be."]
+        "say": "\"The bridge did not have open trusses, so it twisted.\" Which sentence imagines the opposite correctly?",
+        "options": [
+          {"text": "If the bridge has open trusses, it did not twist."},
+          {"text": "If the bridge would have open trusses, it had not twisted."},
+          {"text": "If the bridge had open trusses, it will not twist."},
+          {"text": "If the bridge had had open trusses, it might not have twisted."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Is the sentence about now, or about a past that never happened?",
+          "For a past that never happened, what goes with \"if,\" and what goes with \"might\"?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence makes a firm demand and forms it correctly?",
+        "options": [
+          {"text": "Engineers insist that every long bridge be tested first."},
+          {"text": "Engineers insist that every long bridge is tested first."},
+          {"text": "Engineers hope that every long bridge will be tested."},
+          {"text": "Engineers might ask that a long bridge be tested."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which ones only hope or suggest?",
+          "After \"insist that,\" does the verb say what already happens, or what must happen?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each version of the melted ice cream to the job it does.",
+        "items": [
+          {"text": "My brother left the freezer open."},
+          {"text": "The freezer was left open."},
+          {"text": "The freezer may have been open."},
+          {"text": "Mom insists that the freezer be shut."},
+          {"text": "If it had been shut, we would have dessert."}
+        ],
+        "spots": [
+          {"text": "Hides who did it"},
+          {"text": "Sounds less sure"},
+          {"text": "Names who did it"},
+          {"text": "Imagines another past"},
+          {"text": "Makes a firm rule"}
+        ],
+        "answer": [2, 0, 1, 4, 3],
+        "hints": [
+          "Which ones name a person? What does that person do?",
+          "Which ones aren't about what really happened? How can you tell?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The article says, \"The designers chose this thin, graceful shape.\" Why is this better here than \"This thin, graceful shape was chosen\"?",
+        "options": [
+          {"text": "The passive is always weak, so good writers never use it."},
+          {"text": "The passive would make the sentence untrue."},
+          {"text": "It proves that the designers wanted the bridge to fall."},
+          {"text": "It shows that people made the decision that led to the collapse."}
+        ],
+        "answer": 3,
+        "hints": [
+          "What does the first sentence tell you that the second leaves out?",
+          "Why does that matter in an article about what went wrong?"
+        ]
       },
       {"type": "done", "say": "You chose voice and mood for their effect: stressing the doer or the action, showing uncertainty, and imagining what did not happen.", "offscreen": "Tell someone about something that went wrong today two ways: once naming who did it, and once without."}
     ]
