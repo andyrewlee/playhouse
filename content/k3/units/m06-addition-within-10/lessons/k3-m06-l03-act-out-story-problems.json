@@ -78,8 +78,9 @@
           {"type": "free-text", "text": "Story 2: There are 2 cats and 4 dogs. How many pets in all?"},
           {"type": "draw-box", "prompt": "Show the pet story. Answer: __ pets", "lines": 1},
           {
-            "type": "free-text",
-            "text": "Story 3: 5 frogs. Some are in the water and some are on a log. Show one way. 5 = __ + __. Another way? 5 = __ + __"
+            "type": "equation-blanks",
+            "prompt": "Story 3: 5 frogs. Some are in the water and some are on a log. Show one way, or two.",
+            "expression": "5 = __ + __   or   5 = __ + __"
           },
           {
             "type": "fill-frame",

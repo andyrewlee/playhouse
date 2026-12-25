@@ -61,26 +61,30 @@
     "worksheets": [
       {
         "title": "Reread and Smooth",
-        "instructions_parent": "Read the directions to your child. For each sentence, they read it once to figure out the words, then twice more to make it smooth. They color one star (draw three small stars next to each sentence) each time they read it. Talk about the punctuation mark at the end of each sentence before they read it.",
+        "instructions_parent": "Read the directions to your child. For each sentence, they read it once to figure out the words, then twice more to make it smooth. They color one of the three stars each time they read it. Talk about the punctuation mark at the end of each sentence before they read it.",
         "items": [
           {
             "type": "read-sentence",
             "sentence": "Jake ran and ran.",
+            "stars": 3,
             "prompt": "Read it three times. Color a star each time."
           },
           {
             "type": "read-sentence",
             "sentence": "What is it?",
+            "stars": 3,
             "prompt": "Read it in your asking voice. Color a star each time."
           },
           {
             "type": "read-sentence",
             "sentence": "No, no, no!",
+            "stars": 3,
             "prompt": "Read it with feeling. Color a star each time."
           },
           {
             "type": "read-sentence",
             "sentence": "Big Pig gave the pine a tug.",
+            "stars": 3,
             "prompt": "Read it three times. Color a star each time."
           },
           {"type": "draw-box", "prompt": "Who did you read to today? Draw them.", "lines": 1}

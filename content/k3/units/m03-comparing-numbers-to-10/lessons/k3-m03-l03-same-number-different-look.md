@@ -88,7 +88,7 @@ On day 2, do the cracker trick again with 8 in each row, then play Twin Numbers 
 2. Draw lines to match. Are they the same? (left: car (picture), car (picture), car (picture), car (picture), car (picture), car (picture); right: truck (picture), truck (picture), truck (picture), truck (picture), truck (picture))
 3. Count the 7 stars and circle 7 (choices 6, 7, 8)
 4. Count the 7 hearts and circle 7 (choices 6, 7, 8)
-5. Did the stars and the hearts have the same number? Circle: yes   no
+5. Did the stars and the hearts have the same number? Circle yes or no.
 6. Draw 5 dots in a line. Then draw 5 dots a different way.
 
 ## If your child needs more support

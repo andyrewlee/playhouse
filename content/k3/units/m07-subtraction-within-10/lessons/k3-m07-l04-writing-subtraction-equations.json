@@ -71,8 +71,9 @@
           {"type": "equation-blanks", "expression": "6 - 2 = __", "picture": "cookie"},
           {"type": "equation-blanks", "expression": "9 - 4 = __", "picture": "star"},
           {
-            "type": "free-text",
-            "text": "7 birds sat on a fence. 3 flew away. Write the equation: __ - __ = __"
+            "type": "equation-blanks",
+            "prompt": "7 birds sat on a fence. 3 flew away. Write the equation.",
+            "expression": "__ - __ = __"
           },
           {"type": "equation-blanks", "expression": "__ = 5 - 1", "picture": "duck"},
           {

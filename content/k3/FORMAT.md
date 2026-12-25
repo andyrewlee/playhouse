@@ -76,11 +76,11 @@ Each unit's check items are in `unit.json` under `checks`: each standard the uni
 - `word-boxes`: `{"picture", "boxes": 3}` write one letter per sound box
 - `cut-sort`: `{"prompt", "categories": [...], "cards": [{"text"?, "picture"?}]}`
 - `number-line`: `{"from", "to", "prompt"}`
-- `read-sentence`: `{"sentence", "prompt"?}` she reads and draws
+- `read-sentence`: `{"sentence", "prompt"?, "stars"?}` she reads and draws, or with `stars` colors one for each time she reads it
 - `shapes`: `{"prompt", "shapes": [{"shape", "rotation", "size"}]}`
 - `compare-numbers`: `{"left", "right", "prompt"}`
 - `missing-number`: `{"sequence": [1, 2, null, 4], "prompt"?}`
-- `free-text`: `{"text"}`
+- `free-text`: `{"text", "choices"?, "lines"?}` with words to circle, and lines to write on (a number)
 
 Picture keys come from `assets/picture-words.json`. Printable ids come from `printables/catalog.json`.
 

@@ -77,13 +77,13 @@ On day 2, play Pick Your Sign (below), then do the printable page. In the app yo
 
 ### Worksheet: Add or Subtract?
 
-**How to run it:** Read each story to your child twice. They circle + or - in the equation (write both signs lightly for them to choose from), then solve with counters or a drawing and write the answer. For the last box, any pair that makes 6 is correct.
+**How to run it:** Read each story to your child twice. They write + or - in the first box of the equation, then solve with counters or a drawing and write the answer. For the last box, any pair that makes 6 is correct.
 
 **What is on the page (with answers):**
 
-1. Story 1: 4 fish are in a tank. 3 more fish are put in. How many fish now?   4 (+ or -) 3 = \_\_
-2. Story 2: 7 bees are on a flower. 4 fly away. How many are left?   7 (+ or -) 4 = \_\_
-3. Story 3: There are 2 cats and 6 dogs. How many pets in all?   2 (+ or -) 6 = \_\_
+1. Story 1: 4 fish are in a tank. 3 more fish are put in. How many fish now? Write + or -, then the answer.   4 \_\_ 3 = \_\_
+2. Story 2: 7 bees are on a flower. 4 fly away. How many are left? Write + or -, then the answer.   7 \_\_ 4 = \_\_
+3. Story 3: There are 2 cats and 6 dogs. How many pets in all? Write + or -, then the answer.   2 \_\_ 6 = \_\_
 4. 5 - 4 = \_\_ (answer 1)
 5. 3 + 1 = \_\_ (answer 4)
 6. 6 socks: some are white and some are blue. Draw one way. 6 = \_\_ + \_\_

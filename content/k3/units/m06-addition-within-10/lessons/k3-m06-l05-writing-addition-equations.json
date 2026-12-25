@@ -62,8 +62,9 @@
           {"type": "equation-blanks", "expression": "__ + __ = 5", "picture": "duck"},
           {"type": "equation-blanks", "expression": "4 + 3 = __", "picture": "apple"},
           {
-            "type": "free-text",
-            "text": "2 kites fly. 4 more kites go up. Write the equation: __ + __ = __"
+            "type": "equation-blanks",
+            "prompt": "2 kites fly. 4 more kites go up. Write the equation.",
+            "expression": "__ + __ = __"
           },
           {"type": "equation-blanks", "expression": "8 = 6 + __", "picture": "star"},
           {

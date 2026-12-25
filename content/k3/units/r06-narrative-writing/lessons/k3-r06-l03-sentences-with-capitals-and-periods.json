@@ -73,7 +73,7 @@
     "worksheets": [
       {
         "title": "Fix the Sentence Train",
-        "instructions_parent": "Your child reads the first two sentences themselves (all words are ones they have learned), circles the capital in green and the period in red, and draws a picture. For the 'fix it' lines, read them aloud; they fix the first letter and add a period. In the last box they write one sentence from their story and do the train check.",
+        "instructions_parent": "Your child reads the first two sentences themselves (all words are ones they have learned), circles the capital in green and the period in red, and draws a picture. For the 'fix it' lines, read them aloud; they write each one again on the lines, with a capital at the start and a period at the end. In the last box they write one sentence from their story and do the train check.",
         "items": [
           {
             "type": "read-sentence",
@@ -87,11 +87,13 @@
           },
           {
             "type": "free-text",
-            "text": "Fix it! Make the first letter a capital and add a period:   i like my cat"
+            "text": "Fix it! Make the first letter a capital and add a period:   i like my cat",
+            "lines": 1
           },
           {
             "type": "free-text",
-            "text": "Fix it! Make the first letter a capital and add a period:   my dog can run"
+            "text": "Fix it! Make the first letter a capital and add a period:   my dog can run",
+            "lines": 1
           },
           {
             "type": "trace-write",

@@ -85,7 +85,7 @@ On day 2, your child picks two favorite earlier mini-books and reads each one tw
 
 ### Worksheet: Reread and Smooth
 
-**How to run it:** Read the directions aloud and draw three small stars next to each sentence. Your child reads each sentence once to figure it out, then twice more to smooth it, coloring a star each time. Before each one, look at its end mark together and decide which voice it needs.
+**How to run it:** Read the directions aloud. Each sentence has three stars under it. Your child reads each sentence once to figure it out, then twice more to smooth it, coloring a star each time. Before each one, look at its end mark together and decide which voice it needs.
 
 **What is on the page (with answers):**
 

@@ -85,7 +85,8 @@
           {"type": "count-circle", "picture": "heart", "count": 7, "choices": [6, 7, 8]},
           {
             "type": "free-text",
-            "text": "Did the stars and the hearts have the same number? Circle: yes   no"
+            "text": "Did the stars and the hearts have the same number? Circle yes or no.",
+            "choices": ["yes", "no"]
           },
           {
             "type": "draw-box",

@@ -87,7 +87,7 @@ On day 2, play Trick Pile (below), where your child builds piles to fool you, th
 2. Count the 7 mice and write 7
 3. Count the 8 trucks and write 8
 4. Count the 5 cars and write 5
-5. Circle the group with more: elephants or mice?   trucks or cars?
+5. Circle the group with more: elephants or mice? Then trucks or cars?
 6. Draw 2 big balls and 5 little balls. Which has more?
 
 ## If your child needs more support

@@ -14,7 +14,7 @@ The teacher's editions are built from course.json by packages/printables (`bun r
 Picture PNGs are cached in assets/pictures/<key>.png (shared cache: written atomically, never overwritten).
 Files are only rewritten when their content changes, so repeated runs are idempotent.
 """
-import argparse, glob, json, os, re, sys, tempfile, traceback
+import argparse, glob, json, math, os, re, sys, tempfile, traceback
 
 from reportlab import rl_config
 rl_config.invariant = 1          # fixed dates/ids in PDFs -> byte-identical reruns
@@ -56,6 +56,9 @@ with open(os.path.join(K3, "assets", "picture-words.json"), encoding="utf-8") as
     PICTURES = json.load(_f)["pictures"]
 # The unit id's letter names its strand, which picks the worksheet's color.
 STRAND_OF = {"m": "math", "f": "foundations", "r": "reading-writing", "c": "computing"}
+
+STRAND_NAME = {"m": "Math", "f": "Foundations", "r": "Reading and writing", "c": "Computing"}
+
 
 def warn(msg):
     print(f"warning: {msg}", file=sys.stderr)
@@ -583,11 +586,28 @@ def cut_layout(it, w):
     while per > 1 and w / per - 10 < max([word_w(cd) for cd in cards] or [0]):
         per -= 1
     rows = -(-n // per) if n else 0
-    lines = max([text_lines(cd, w / per - 10) for cd in cards] or [0])
-    row_need = lines * LABEL_LINE + 4 if lines else 0
     cw = w / max(len(cats), 1)
+    lines = max([text_lines(cd, min(w / per, cw - 14) - 10) for cd in cards] or [0])
+    row_need = lines * LABEL_LINE + 4 if lines else 0
     head_lines = max([text_lines(ct, cw - 24) for ct in cats] or [0])
     return per, rows, row_need, max(26, head_lines * LABEL_LINE + 4)
+
+
+def cut_size(it, w, row_h):
+    """With cards row_h tall: the width of a card and the height the whole item takes. Every box of the
+    sort mat is tall enough for its share of the cards, so they can really be glued in it."""
+    per, rows, row_need, head_need = cut_layout(it, w)
+    cards = lst(it.get("cards"))
+    k = max(len(lst(it.get("categories"))), 1)
+    inside = w / k - 14
+    widest = min(w / per, inside)
+    cwid = min(widest, max(row_h * 1.25, max([word_w(cd) for cd in cards] or [0]) + 12))
+    while cwid < widest and max([text_lines(cd, cwid - 10) for cd in cards] or [0]) * LABEL_LINE + 4 > row_h:
+        cwid = min(widest, cwid + 4)
+    if not cards:
+        return cwid, head_need + 100
+    glued = -(-(-(-len(cards) // k)) // max(1, int(inside // cwid)))      # rows of cards in the fullest box
+    return cwid, head_need + glued * row_h + 8 + 8 + 20 + rows * row_h
 
 
 def number_line_layout(it, w):
@@ -635,14 +655,14 @@ def item_pref_height(it, w):
     if t == "word-boxes":
         return ph + 90
     if t == "cut-sort":
-        per, rows, row_need, head_need = cut_layout(it, w)
-        return ph + max(140, head_need + 100) + rows * max(82, row_need) + 26
+        row = max(82, cut_layout(it, w)[2])
+        return ph + max(cut_size(it, w, row)[1], 140 + 26 + row)
     if t == "number-line":
         return ph + max(86, 14 + number_line_layout(it, w)[2])
     if t == "read-sentence":
         sent = s(it.get("sentence"))
         nl = len(simpleSplit(sent, "Sans", 30, w)) or 1
-        return ph + nl * 54 + 160
+        return ph + nl * 54 + (64 if it.get("stars") else 160)
     if t == "shapes":
         return ph + 100
     if t == "compare-numbers":
@@ -650,7 +670,8 @@ def item_pref_height(it, w):
     if t == "missing-number":
         return ph + 76
     if t == "free-text":
-        return len(simpleSplit(s(it.get("text")), "Sans", 15, w)) * 20 + 8
+        return (len(simpleSplit(s(it.get("text")), "Sans", 15, w)) * 20 + 8
+                + (it.get("lines") or 0) * 50 + (36 if it.get("choices") else 0))
     return ph + 60
 
 
@@ -664,10 +685,9 @@ def item_min_height(it, w, pref):
         m = ph + 80 + min(lines, 3) * 40
     elif t == "read-sentence":
         nl = len(simpleSplit(s(it.get("sentence")), "Sans", 26, w)) or 1
-        m = ph + nl * 44 + 60
+        m = ph + nl * 44 + (48 if it.get("stars") else 100)
     elif t == "cut-sort":
-        per, rows, row_need, head_need = cut_layout(it, w)
-        m = ph + max(80, head_need + 44) + rows * max(62, row_need) + 22
+        m = ph + cut_size(it, w, max(60, cut_layout(it, w)[2]))[1]
     elif t == "match-lines":
         n = max(len(lst(it.get("left"))), len(lst(it.get("right"))), 1)
         two, _, _, need = match_layout(it, w)
@@ -700,6 +720,9 @@ def item_min_height(it, w, pref):
     return min(pref, m)
 
 
+DRAW_MIN = 58      # a box to draw in is never shorter than this (points): five-year-olds draw big
+
+
 def item_floor_height(it, w, mn):
     """Hard floor: below this the item would be too small for her to use, so the worksheet
     continues on a second page instead."""
@@ -709,10 +732,10 @@ def item_floor_height(it, w, mn):
         f = ph + len(trace_rows(it, w, 46)) * 38
     elif t == "read-sentence":
         nl = len(simpleSplit(s(it.get("sentence")), "Sans", 19, w)) or 1
-        f = ph + nl * 34 + 40
+        f = ph + nl * 34 + 8 + (36 if it.get("stars") else DRAW_MIN)
     elif t == "draw-box":
         lines = it.get("lines", 0) if isinstance(it.get("lines"), int) else 0
-        f = ph + 50 + min(lines, 3) * 30
+        f = ph + DRAW_MIN + min(lines, 3) * 30
     elif t == "free-text":
         f = mn
     elif t == "number-line":
@@ -723,8 +746,7 @@ def item_floor_height(it, w, mn):
         two, _, _, need = match_layout(it, w)
         f = max(ph + (mn - ph) * 0.6, ph + (n * need if not two else 40 + 2 * need))
     elif t == "cut-sort":
-        per, rows, row_need, head_need = cut_layout(it, w)
-        f = max(ph + (mn - ph) * 0.6, ph + head_need + 16 + 8 + 20 + rows * row_need)
+        f = ph + cut_size(it, w, max(44, cut_layout(it, w)[2]))[1]
     else:
         f = ph + (mn - ph) * 0.6
     return min(mn, f)
@@ -759,6 +781,12 @@ def draw_item(c, it, x, ytop, w, h, color):
         for ln in simpleSplit(s(it.get("text")), "Sans", 15, w):
             c.drawString(x, y, ln)
             y -= 20
+        choices = lst(it.get("choices"))
+        for i, ch in enumerate(choices):     # words to circle, big and well apart
+            c.setFont("Sans-Bold", CHILD_MIN_PT)
+            c.drawCentredString(x + w * (i + 0.5) / len(choices), y - 6, s(ch))
+        for i in range(it.get("lines") or 0):
+            primary_lines(c, x, y - 34 - i * 50 - (36 if choices else 0), w, 31)
         return
     if t == "equation-blanks" and not it.get("prompt"):
         ph = 0
@@ -1013,13 +1041,12 @@ def d_cut_sort(c, it, x, top, w, h, color):
     cards = lst(it.get("cards"))
     n = len(cards)
     per, crow, row_need, head_need = cut_layout(it, w)
-    cut_h = (crow * max(82, row_need) + 26) if n else 0
-    mat_pref = max(140, head_need + 100)
-    if n and cut_h + mat_pref + 8 > h:
-        # share the space: the sort mat and the cards shrink together, but her words keep CHILD_MIN_PT
-        k = (h - 8) / (cut_h + mat_pref)
-        cut_h = max(cut_h * k, crow * row_need + 20)
-    mat_h = h - cut_h - 8
+    # the sort mat and the cards share the space: the tallest cards that still fit in their boxes
+    row_h = max(82, row_need)
+    while row_h > max(30, row_need) and cut_size(it, w, row_h)[1] > h:
+        row_h -= 1
+    cwid = cut_size(it, w, row_h)[0]
+    mat_h = h - 8 - 20 - crow * row_h if n else h - 8
     k = max(len(cats), 1)
     cw = w / k
     head_h = min(max(head_need, min(46, max(26, mat_h * 0.3))), max(mat_h - 12, 26))
@@ -1043,8 +1070,6 @@ def d_cut_sort(c, it, x, top, w, h, color):
     c.drawString(x, ytop - 12, "✂  Cut out the cards on the dashed lines.")
     c.restoreState()
     rows_top = ytop - 20
-    row_h = (cut_h - 20) / max(crow, 1)
-    cwid = min(w / per, max(row_h * 1.25, max([word_w(cd) for cd in cards] or [0]) + 12))
     x0 = x + (w - cwid * min(per, n)) / 2
     for i, card in enumerate(cards):
         r, col = divmod(i, per)
@@ -1097,12 +1122,25 @@ def d_number_line(c, it, x, top, w, h, color):
         c.drawCentredString(tx, y - 12 - fs - drop, str(a + i))
 
 
+def draw_star(c, cx, cy, r):
+    p = c.beginPath()
+    for i in range(10):
+        a = math.pi / 2 + i * math.pi / 5
+        q = r * (1 if i % 2 == 0 else 0.45)
+        (p.moveTo if i == 0 else p.lineTo)(cx + q * math.cos(a), cy + q * math.sin(a))
+    p.close()
+    c.setStrokeColor(INK)
+    c.setLineWidth(1.4)
+    c.drawPath(p, stroke=1, fill=0)
+
+
 def d_read_sentence(c, it, x, top, w, h, color):
     sent = s(it.get("sentence"))
     fs = 30
     while True:
         lines = simpleSplit(sent, "Sans", fs, w - 10) or [""]
-        if fs <= CHILD_MIN_PT or len(lines) * fs * 1.8 <= max(h - 90, h * 0.5):
+        if fs <= CHILD_MIN_PT or len(lines) * fs * 1.8 <= max(h - 90, h * 0.5) \
+                and (it.get("stars") or h - len(lines) * fs * 1.8 - 8 >= DRAW_MIN):
             break
         fs -= 1
     line_h = fs * 1.8
@@ -1115,6 +1153,11 @@ def d_read_sentence(c, it, x, top, w, h, color):
         c.drawString(x + 8, base, ln)
         y -= line_h
     box_h = h - (top - y) - 8
+    if it.get("stars"):                  # one to color for each time she reads it
+        size = min(40, box_h)
+        for i in range(int(it["stars"])):
+            draw_star(c, x + 8 + size / 2 + i * size * 1.35, y - 6 - box_h / 2, size / 2)
+        return
     if box_h > 24:
         big_box(c, x, y - 8 - box_h, w, box_h, lw=1.8)
 
@@ -1234,7 +1277,7 @@ def _ws_footer(c, L, ws, items, numbers, x0, x1):
         c.drawString(x0, yy, ln)
         yy -= KEY_LEAD
     c.setFont("Sans", ID_PT)
-    c.drawString(x0, WS_BOTTOM, f"K3 · {lesson_label(L)} · {s(L.get('title'))}")
+    c.drawString(x0, WS_BOTTOM, f"Kindergarten · {STRAND_NAME[s(L.get('id'))[3:4]]} · {lesson_label(L)} · {s(L.get('title'))}")
     c.drawRightString(x1, WS_BOTTOM, s(L.get("id")))
     return foot_h
 

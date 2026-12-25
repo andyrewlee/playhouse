@@ -78,19 +78,22 @@
     "worksheets": [
       {
         "title": "Add or Subtract?",
-        "instructions_parent": "Read each story to your child twice. They circle + or - in their equation (you can write both signs lightly for them to choose from), then solve it with counters or a drawing and write the answer. For the last box, any pair that makes 6 is correct.",
+        "instructions_parent": "Read each story to your child twice. They write + or - in the first box, then solve it with counters or a drawing and write the answer. For the last box, any pair that makes 6 is correct.",
         "items": [
           {
-            "type": "free-text",
-            "text": "Story 1: 4 fish are in a tank. 3 more fish are put in. How many fish now?   4 (+ or -) 3 = __"
+            "type": "equation-blanks",
+            "prompt": "Story 1: 4 fish are in a tank. 3 more fish are put in. How many fish now? Write + or -, then the answer.",
+            "expression": "4 __ 3 = __"
           },
           {
-            "type": "free-text",
-            "text": "Story 2: 7 bees are on a flower. 4 fly away. How many are left?   7 (+ or -) 4 = __"
+            "type": "equation-blanks",
+            "prompt": "Story 2: 7 bees are on a flower. 4 fly away. How many are left? Write + or -, then the answer.",
+            "expression": "7 __ 4 = __"
           },
           {
-            "type": "free-text",
-            "text": "Story 3: There are 2 cats and 6 dogs. How many pets in all?   2 (+ or -) 6 = __"
+            "type": "equation-blanks",
+            "prompt": "Story 3: There are 2 cats and 6 dogs. How many pets in all? Write + or -, then the answer.",
+            "expression": "2 __ 6 = __"
           },
           {"type": "equation-blanks", "expression": "5 - 4 = __"},
           {"type": "equation-blanks", "expression": "3 + 1 = __"},

@@ -75,7 +75,8 @@
           {"type": "count-write", "picture": "car", "count": 5},
           {
             "type": "free-text",
-            "text": "Circle the group with more: elephants or mice?   trucks or cars?"
+            "text": "Circle the group with more: elephants or mice? Then trucks or cars?",
+            "choices": ["elephants", "mice", "trucks", "cars"]
           },
           {
             "type": "draw-box",
