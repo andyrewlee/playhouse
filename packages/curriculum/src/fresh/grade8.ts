@@ -523,7 +523,7 @@ export const GRADE8 = [
 			return [
 				num(`In a table, ${table}. What is the rate of change?`, down ? -rate : rate),
 				line(
-					`A gym charges a ${start} dollar fee plus ${rate} dollars for each hour. Write the cost y for x hours. y = ___`,
+					`A gym charges a fee of ${start} dollars plus ${rate} dollars for each hour. Write the cost y for x hours. y = ___`,
 					q(rate),
 					q(start),
 					"x",

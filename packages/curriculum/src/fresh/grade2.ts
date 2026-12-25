@@ -312,8 +312,9 @@ export const GRADE2 = [
 		"Add three or four numbers",
 		"2.NBT.B.6",
 		["g2-m04-l06", "g2-m04-l07"],
-		(r, step) => {
-			const count = step === 3 ? 4 : 3
+		(r, step, turn) => {
+			// one lesson adds three numbers, the next adds four
+			const count = step === 3 || (step === 2 && turn % 2 === 1) ? 4 : 3
 			const all = Array.from({ length: count }, () =>
 				step === 1
 					? r.int(1, 4) * 10 + (r.coin() ? 0 : r.int(1, 3))

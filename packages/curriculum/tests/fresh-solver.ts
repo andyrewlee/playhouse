@@ -388,7 +388,7 @@ const STORIES: readonly (readonly [RegExp, Rule])[] = [
 	[/friends share/, back],
 	[/^A rope .* long is cut into|rice (is|are) poured equally/, divide],
 	[/of a pie is left|of juice equally into|split equally into \d+ flower beds|of ribbon into \d+ equal pieces/, divide],
-	[/^A pot holds|-meter board into pieces/, (a, b) => whole(a!.over(b!))],
+	[/^A pot holds|^\S+ cuts a board \d+ meters long/, (a, b) => whole(a!.over(b!))],
 	[/liters? of water each day|of a liter of water each day|^A loop in a park/, (a, b) => whole(b!.over(a!))],
 	[/^A box is/, (a, b, c) => a!.times(b!).times(c!)],
 	[/^A box has a base area/, times],

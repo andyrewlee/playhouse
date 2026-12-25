@@ -599,7 +599,7 @@ export const GRADE5 = [
 				},
 				(r) =>
 					num(
-						`${r.name()} cuts a ${n}-meter board into pieces 1/${d} of a meter long. How many pieces is that?`,
+						`${r.name()} cuts a board ${n} meters long into pieces 1/${d} of a meter long. How many pieces is that?`,
 						n * d,
 					),
 				() =>
