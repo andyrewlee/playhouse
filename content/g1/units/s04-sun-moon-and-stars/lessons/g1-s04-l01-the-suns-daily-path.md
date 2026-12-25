@@ -175,7 +175,7 @@ Do this indoors, away from the window. Read each question aloud.
 
 **You need:** a stick in the ground or a tall toy, 6 stones or coins, a sunny place
 
-Mark the tip of the stick's shadow. Each player has 3 stones. Choose where you think the tip will be in 20 minutes, and put down one stone, or two if you're very sure. Then go and play. When the time is up, look. The player with the closest stone gets 2 points, and 1 more if they used only one stone. Do it twice more. Use what you saw in the last round to aim better. Highest score wins.
+Mark the tip of the stick's shadow. Each player has 3 stones. Choose where you think the tip will be in 20 minutes, and put down one stone if you're sure, or two or three in different places if you're not. Then go and play. When the time is up, look. The player with the closest stone gets 2 points, and 1 more if they used only one stone. Do it twice more. Use what you saw in the last round to aim better. Highest score wins.
 
 ### Shadow Freeze (5 min)
 

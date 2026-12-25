@@ -22,7 +22,7 @@ South of the equator it's the other way around: December has the long days.
 
 About 8 minutes.
 
-- 4 paper strips, each with 24 boxes in a row, one box for each hour. The easiest way is to cut 4 strips, 24 squares long, from graph paper. Mark the middle of each strip.
+- 4 paper strips, each with 24 boxes in a row, one box for each hour. The easiest way is to cut 4 strips, 24 squares long, from graph paper. Mark the middle of each strip. Cut about 8 more while you're at it: one for today, two for the far north on Day 2, and the rest for the game.
 - A yellow crayon and a dark blue one, scissors and tape.
 - The numbers. You may use Chicago's, rounded to whole hours: December 21, 9 hours; March 20, 12; June 21, 15; September 22, 12. Better still, look up "sunrise and sunset" for your own town on those dates, and round.
 - A calendar, and a photo from last summer and one from last winter.
