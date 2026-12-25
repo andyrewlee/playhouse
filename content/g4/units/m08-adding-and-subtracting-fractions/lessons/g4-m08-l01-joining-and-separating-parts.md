@@ -22,7 +22,7 @@ About 9 minutes if you print the cards, 10 if you write them.
 ## Questions to ask
 
 - **Warm-up:** Point at the full pan: "How many pieces? What is one piece called?" Listen for "one eighth".
-- **Ask, don't tell:** "You have 2 eighths and I hand you 3 more eighths. Did any piece get smaller? So why would the 8 change?" "What if Grandpa takes 3 pieces from a full pan? Show me before you write it."
+- **Ask, don't tell:** "You have 2 eighths and I hand you 3 more eighths. Did any piece get smaller? So why would the 8 change?" "What if Teddy takes 3 pieces from a full pan? Show me before you write it."
 - **If your child is stuck:** Go back to the plate. "Touch each piece and say its name: one eighth, two eighths..." Then: "So how many eighths are on the plate?" Write only what they just counted.
 - **When they get it right:** "How do you know the answer is in eighths and not sixteenths? Prove it with the pan." Then make it new: "A pizza has 6 slices. You eat 1, I eat 4. What fraction did we eat? How much is left?"
 - **Come back to it:** In two days, at a meal, ask "We ate 3 of the 8 slices. What fraction is left? Say the equation." Next week, ask your child to make up one joining story and one separating story for you to solve.
@@ -53,7 +53,7 @@ About 9 minutes if you print the cards, 10 if you write them.
 
 ### Step 3. Take away: someone grabs a snack (6 min)
 
-**Do:** Put all 8 pieces back in the pan. Write 8/8 and say "a full pan". Your child takes away 3 pieces for "Grandpa" and writes 8/8 - 3/8 = 5/8. Then put all 8 back and take 1 piece out for yourself, so 7 are left, and your child works 7/8 - 3/8 with the pieces.
+**Do:** Put all 8 pieces back in the pan. Write 8/8 and say "a full pan". Your child takes away 3 pieces for Teddy and writes 8/8 - 3/8 = 5/8. Then put all 8 back and take 1 piece out for yourself, so 7 are left, and your child works 7/8 - 3/8 with the pieces.
 
 **Say:** "When you take pieces away, what happens to the size of the ones left?"
 
