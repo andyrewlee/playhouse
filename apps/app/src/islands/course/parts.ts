@@ -108,6 +108,7 @@ export const styles = stylex.create({
 		gap: 8,
 		gridTemplateColumns: "repeat(auto-fill, minmax(240px, 1fr))",
 	},
+	pageNames: { marginBlock: 0, paddingInlineStart: 20, display: "grid", gap: 4 },
 	file: { display: "flex", alignItems: "center", gap: 10, minHeight: 44 },
 	fileIcon: { color: "var(--primary)", display: "flex", flexShrink: 0 },
 	fileLink: { fontWeight: 600 },
@@ -330,14 +331,11 @@ export const FamilyPages = <M>(
 				sx(h.h2, undefined, title === "section" ? ps.sectionTitle : ps.subTitle)
 					.key("family-pages-title")
 					.children(label),
-				sx(h.ul, undefined, styles.files)
+				// only names: the one link under them opens them all
+				sx(h.ul, undefined, styles.pageNames)
 					.key("family-pages")
 					.attr("aria-label", label)
-					.children(
-						pages.map((p, i) =>
-							sx(h.li, undefined, styles.box).key(String(i)).children(describeSpec(p)),
-						),
-					),
+					.children(pages.map((p, i) => h.li.key(String(i)).children(describeSpec(p)))),
 				kidPagesHref(owner) !== null &&
 					h.p.key("family-pages-print").children(
 						sx(h.a, undefined, ps.link)

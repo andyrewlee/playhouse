@@ -296,6 +296,10 @@ export const LessonPageNoDeps = Html.component({
 		const unit = courseUnit(lesson.unitId)
 		const level = courseLevel(lesson.level)!
 		const screens = lesson.interactive?.screens.length ?? 0
+		// a check may say to play one of the unit's games, which are on the unit's page
+		const unitGames = (unit?.activities ?? [])
+			.map((each) => each.heading)
+			.filter((game) => lesson.checks.some((check) => check.ifNotYet.includes(game)))
 		const crumbs: Crumb[] = [
 			["Library", "#/library"],
 			[level.name, `#/level/${level.id}`],
@@ -387,6 +391,17 @@ export const LessonPageNoDeps = Html.component({
 			FamilyPages(h, lesson.pages, "Your family's worksheets", "sub", lesson.id),
 			lesson.checks.length > 0 && subTitle("Check for understanding", "checks-title"),
 			Checks(h, lesson.checks, name),
+			unit !== undefined &&
+				unitGames.length > 0 &&
+				sx(h.p, undefined, ps.small)
+					.key("unit-games")
+					.children(
+						h.a
+							.attr("href", `#/unit/${enc(unit.id)}`)
+							.children(
+								`${unitGames.join(" and ")}: how to play, under Activities on the unit's page`,
+							),
+					),
 			ParentLog(h, lesson, attempts, model),
 			lesson.interactive?.unsupported?.length
 				? muted(
