@@ -36,7 +36,7 @@ About 6 minutes if you print the cards, 10 if you write them.
 
 ### Step 1. Hook: a story that weighs nothing (6 min)
 
-**Do:** Each of you tells the oldest family story you know. A minute each is plenty.
+**Do:** Each of you tells the oldest true story you know about a person, in your family or not. A minute each is plenty.
 
 **Say:** "Now imagine nobody ever writes. It's 5,000 years from now, and a stranger is digging where our house was. What's left of that story?"
 

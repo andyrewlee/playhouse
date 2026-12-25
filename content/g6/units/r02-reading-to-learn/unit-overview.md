@@ -33,7 +33,7 @@ Plan on two sessions of about 40 minutes for each lesson: day 1 teaches, day 2 p
 - A ball of string or a tape measure and three cups (lesson 4)
 - A baking dish, a bowl, a clear plastic container, a toy boat or a bottle cap, a cup, a straw and a towel (lesson 5)
 - A letter to the editor, an ad or a product box (lesson 6)
-- Two long pieces of string, dried beans or coins, and a family photo of an event your child remembers (lesson 7)
+- Two long pieces of string, dried beans or coins, and a photo of an event your child remembers (lesson 7)
 - An index card for the scaffold ladder, a reading log sheet, a notebook for a writer's notebook, a three-week calendar page and a timer (lesson 8)
 
 ## How you'll know it's working

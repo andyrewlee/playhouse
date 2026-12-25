@@ -178,7 +178,7 @@ Put the cards and slips away and leave the world map out. Question 7 is best tal
 3. "Why did many new countries want to be non-aligned?" **Answer:** They had just become free, and didn't want a new power to control them
 4. "Give one reason why a country might see its own past differently after sixty years." **Answer:** Such as new evidence, court cases, survivors speaking, a new generation or new relations with other countries
 
-**Mastery:** 3 of 4 correct, with a cause (not only a date) in question 4. If not yet, ask an older relative about one view that people held when they were young, and what changed it.
+**Mastery:** 3 of 4 correct, with a cause (not only a date) in question 4. If not yet, ask someone older about one view that people held when they were young, and what changed it.
 
 ## Hands-on activities
 

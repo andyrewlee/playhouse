@@ -25,7 +25,7 @@ Each lesson runs over two days of about 40 minutes: day 1 teaches, day 2 practic
 - Highlighters in three colors, colored pencils in two colors and a red pencil
 - Scissors and tape
 - A flashlight, a timer, a ruler, a shoebox, four mugs and about 15 paper or plastic cups
-- Two or three family photos
+- Two or three photos of people or pets
 - A soft ball or rolled-up socks
 - A dictionary and, if you have one, a grammar handbook
 - A small notebook for a personal spelling list

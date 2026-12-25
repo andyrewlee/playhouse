@@ -12,7 +12,7 @@ In Grade 5 your child explained how people, events and ideas connect. Grade 6 sl
 
 About 10 minutes.
 
-- Think of a relative your child knows well. Write two ways to introduce them on an index card: one plain fact ("Aunt Rosa was born in 1975 in Fresno") and one small story ("When Aunt Rosa was nine, she rode her bike twelve miles to return an overdue library book").
+- Think of someone your child knows well. Write two ways to introduce them on an index card: one plain fact ("Aunt Rosa was born in 1975 in Fresno") and one small story ("When Aunt Rosa was nine, she rode her bike twelve miles to return an overdue library book").
 - Read Mary Anning: The Fossil Hunter of Lyme Regis once, and print it in large type. It's on the practice page, paragraphs numbered.
 - A large sheet of paper (or two taped together) and a marker, to draw an outline of a person as big as the sheet.
 - About 12 index cards and two pencils.
@@ -55,7 +55,7 @@ The girl on the winter beach had become a scientist, even though the scientists 
 
 ### Step 1. Compare: two ways to meet Aunt Rosa (3 min)
 
-**Do:** Read the plain-fact opening on your card, then the small story. Use the relative you wrote about.
+**Do:** Read the plain-fact opening on your card, then the small story. Use the person you wrote about.
 
 **Say:** "Same person, two openings. Which one makes you want to keep reading?"
 

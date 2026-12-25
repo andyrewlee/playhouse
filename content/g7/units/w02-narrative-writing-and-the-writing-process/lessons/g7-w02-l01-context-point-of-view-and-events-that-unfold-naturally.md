@@ -223,4 +223,4 @@ On your turn, draw a slip secretly and retell the scene for a minute through tha
 
 ## Connect to life
 
-At dinner, ask two people to tell the same family story, then ask your child "What did each teller know that the other didn't?" When a bus is missed or the rice burns, retell it with so, but and because: "Which part was a choice, and which was bad luck?"
+At dinner, ask two people to tell the story of the same day, then ask your child "What did each teller know that the other didn't?" When a bus is missed or the rice burns, retell it with so, but and because: "Which part was a choice, and which was bad luck?"

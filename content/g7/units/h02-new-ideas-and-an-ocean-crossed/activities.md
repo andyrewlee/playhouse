@@ -26,7 +26,7 @@ Afterward, talk about it. Which mattered more, the words or the picture? In the 
 
 **Standards:** D2.His.6.6-8
 
-**You need:** paper folded down the middle, a family event that two of you remember
+**You need:** paper folded down the middle, an event that two of you remember
 
 The Florentine Codex has two columns that don't always say the same thing. Make a page like it. Choose something that you both remember well: a move, a trip, the day the pipe burst. Each of you writes your own account in one column, without looking at the other. Add a few small drawings. Then swap and mark three things: something only one of you mentions, something you remember differently, and something neither of you thought to write down until now. Finish with one sentence each: "My column is the way it is because I ____."
 

@@ -192,13 +192,13 @@ Your child writes four or five rules: every message starts with the receiver's a
 
 **You need:** two or more players
 
-On your turn, tell a true family story in five or six sentences (the day the basement flooded, how you got the dog) with one detail secretly changed: a date, a number, who was there. Choosing the detail is the strategy: too big and it's obvious, too small and it doesn't count. The listener asks one question, then names the change. A correct guess scores 1 for the listener, a wrong one 1 for the teller, and a caught teller must say why an author might make that change. First to 5 wins.
+On your turn, tell a true story from your life, or about someone you know, in five or six sentences (the day the basement flooded, how you got the dog) with one detail secretly changed: a date, a number, who was there. Choosing the detail is the strategy: too big and it's obvious, too small and it doesn't count. The listener asks one question, then names the change. A correct guess scores 1 for the listener, a wrong one 1 for the teller, and a caught teller must say why an author might make that change. First to 5 wins.
 
 ### Kitchen Table History (30 min)
 
-**You need:** a relative who remembers a big storm, a move or another real event, paper, a pencil
+**You need:** someone older who remembers a big storm, a move or another real event, paper, a pencil
 
-Your child interviews the relative and writes a short factual account with dates, places and numbers. Then they write a half-page scene set during the same event, with dialogue and one invented character, plus a three-line author's note: one thing kept, one changed, one invented. Read both to the relative: which felt more like being there?
+Your child interviews them and writes a short factual account with dates, places and numbers. Then they write a half-page scene set during the same event, with dialogue and one invented character, plus a three-line author's note: one thing kept, one changed, one invented. Read both to the person you asked: which felt more like being there?
 
 ## Connect to life
 

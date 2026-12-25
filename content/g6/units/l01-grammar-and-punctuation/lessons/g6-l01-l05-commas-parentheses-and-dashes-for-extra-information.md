@@ -19,7 +19,7 @@ About 5 minutes if you print the cards, 10 if you write them.
 - Set four mugs on the table, one with a chip, a sticker or a stain your child can spot. Keep a dish towel nearby.
 - Write these sentences on paper strips, one per strip, with no commas: "Ms. Abernathy our coach blew the whistle." "Students who finish early may read quietly." "Mount Everest which is the tallest mountain above sea level sits on the border of Nepal and China." "The dog that bit the mail carrier lives on our street." "My grandfather a retired pilot still loves airports."
 - On lined paper, write for Step 5: "The movie however was too long." "This soup I think needs more salt." "Our drive believe it or not took eleven hours."
-- Have sticky notes, a pencil and two or three family photos ready.
+- Have sticky notes, a pencil and two or three photos of people or pets ready.
 
 ## Questions to ask
 
@@ -73,9 +73,9 @@ About 5 minutes if you print the cards, 10 if you write them.
 
 **Your child:** "Two. Without the second, it reads like 'however was' goes together." At the start or end of a sentence, one mark is enough: "However, the movie was long."
 
-### Step 6. Caption: a family photo (5 min)
+### Step 6. Caption: a photo (5 min)
 
-**Do:** Lay out the family photos. Your child writes one caption for each, with one extra detail set off by commas, parentheses or dashes, and one caption with needed information and no commas.
+**Do:** Lay out the photos. Your child writes one caption for each, with one extra detail set off by commas, parentheses or dashes, and one caption with needed information and no commas.
 
 **Say:** "Read me a caption and tell me why you picked that mark."
 

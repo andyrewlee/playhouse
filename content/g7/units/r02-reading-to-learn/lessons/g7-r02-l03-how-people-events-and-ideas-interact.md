@@ -184,7 +184,7 @@ Write 16 cards from the article: 6 people (Montagu, Onesimus, Mather, Jenner, Sa
 
 **You need:** a large sheet of paper, markers
 
-Choose something that changed in your family, such as a new recipe, a move or a new habit. Your child interviews a family member about it, then maps the people, events and ideas involved, with an arrow for each influence and a few words on the arrow saying how. Finish with "Which arrow surprised you?"
+Choose something that changed at home or in your town, such as a new recipe, a new bus route or a new habit. Your child interviews someone about it, then maps the people, events and ideas involved, with an arrow for each influence and a few words on the arrow saying how. Finish with "Which arrow surprised you?"
 
 ## Connect to life
 

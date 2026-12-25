@@ -31,7 +31,7 @@ About 5 minutes if you print the cards, 10 if you write them.
 
 ## Questions to ask
 
-- **Warm-up:** "Is there a place that matters to our family more than it would to a stranger? Why?"
+- **Warm-up:** "Is there a place that matters to you more than it would to a stranger? Why?"
 - **Ask, don't tell:** "How would someone who believes this put it?" "What does the place have to do with it?" "What had happened to this person before he wrote that?"
 - **If your child is stuck:** "Start with 'Many Hindus...' or 'Many Buddhists...'. What do they do there?"
 - **When they get it right:** "What if Ashoka had lost the war? Would he have written the same thing? Who else might tell it?"
@@ -206,7 +206,7 @@ Shuffle the slips. Players take turns to draw one, read it aloud and place it: H
 
 **You need:** paper, colored pencils
 
-Draw a map of your town, or of your family's journeys, showing only the places that matter to you. Leave out everything else, even big things. Next to each place write what happened there. Compare it with someone else's map. Which places are on both? What would a stranger put in that you left out?
+Draw a map of your town, or of places you have been, showing only the places that matter to you. Leave out everything else, even big things. Next to each place write what happened there. Compare it with someone else's map. Which places are on both? What would a stranger put in that you left out?
 
 ## Connect to life
 

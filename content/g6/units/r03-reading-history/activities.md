@@ -20,9 +20,9 @@ For four weeks, every player reads history on their own three days a week for ab
 
 **Standards:** RH.6-8.1, RH.6-8.7, RH.6-8.9
 
-**You need:** three or four family items with dates, such as old photos, letters, tickets, postcards or report cards, a grown-up who remembers them, a large sheet of paper, a map, markers
+**You need:** three or four items with dates, yours or a neighbor's, such as old photos, letters, tickets, postcards or report cards, a grown-up who remembers them, a large sheet of paper, a map, markers
 
-Your child is the family archivist. For each item, they write a label card: what it is, who made it, when, and whether it is a primary source. Then they interview a grown-up about one item and write a short secondary account of it, quoting the item and the interview word for word. Finally, they mark on the map where each item came from and draw a simple timeline of the items in date order. Talk about where the item and the interview agree and what each one adds.
+Your child is the archivist. For each item, they write a label card: what it is, who made it, when, and whether it is a primary source. Then they interview a grown-up about one item and write a short secondary account of it, quoting the item and the interview word for word. Finally, they mark on the map where each item came from and draw a simple timeline of the items in date order. Talk about where the item and the interview agree and what each one adds.
 
 **Make it easier:** Use two items and skip the interview: your child writes one sentence about each, with one quote.
 

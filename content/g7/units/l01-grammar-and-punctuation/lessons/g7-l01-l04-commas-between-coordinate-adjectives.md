@@ -25,7 +25,7 @@ About 10 minutes.
 - **Ask, don't tell:** "Does each word describe the noun on its own, or does one describe the other two together?" "What if we flip the two cards? Does it still sound like English?" "Where exactly does the noun start? Is there a clip right before it?" "Is the cereal box right?"
 - **If your child is stuck:** One test at a time: "Just flip the cards. Say it out loud." Then: "Now slide the and card in. Still natural?" Do the first pair together, then hand them the next.
 - **When they get it right:** "Prove it to me: run both tests out loud." Then: "Find two adjectives in a row in your book. Did the writer use a comma? Were they right?"
-- **Come back to it:** Two days later, describe breakfast ("crunchy sweet cereal") and ask whether it needs a comma. Next week, ask your child to caption a family photo with two adjectives before a noun and prove the comma choice.
+- **Come back to it:** Two days later, describe breakfast ("crunchy sweet cereal") and ask whether it needs a comma. Next week, ask your child to caption a photo with two adjectives before a noun and prove the comma choice.
 
 ## Day 1: Teach
 

@@ -151,7 +151,7 @@ Your child works the printed page; items 9 and 10 may need extra paper.
 
 - You write the sticky notes as you plan aloud together; your child places each one and picks the card.
 - Give an opening frame: "___ was at ___ on ___, and ___ went wrong just as ___."
-- Plan a family story they know by heart, like the day the car broke down, before inventing one.
+- Plan a true story they know by heart, like the day the car broke down, before inventing one.
 
 ## If your child is ready for more
 

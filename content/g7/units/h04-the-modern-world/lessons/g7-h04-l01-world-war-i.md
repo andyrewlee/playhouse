@@ -192,7 +192,7 @@ You lead two rival countries through 8 crises. Tension starts at 4. In each cris
 
 ## Connect to life
 
-Nearly every town that sent people to that war has a memorial with their names. Find one near you, or look up a village online. Read the last names aloud. How many are the same? Ask your family if anyone remembers a great-great-grandparent who lived through it, in any country, on any side.
+Nearly every town that sent people to that war has a memorial with their names. Find one near you, or look up a village online. Read the last names aloud. How many are the same? Ask someone older if they ever heard of a person who lived through it, in any country, on any side.
 
 ## Sources
 

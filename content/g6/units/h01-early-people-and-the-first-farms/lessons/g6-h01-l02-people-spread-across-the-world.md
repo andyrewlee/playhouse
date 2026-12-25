@@ -198,7 +198,7 @@ Let 1 cm stand for 1,000 years and hang the cards on a 3-meter string. Your chil
 
 ## Connect to life
 
-Your own town is a stop on somebody's map. Ask an older relative where the family lived two or three moves ago, and what made each move possible: a road, a job, a ship, a war, a phone call from a cousin. Which things came along? A recipe or a way of saying goodnight may have traveled farther than any of the furniture.
+Your own town is a stop on somebody's map. Ask someone older where they lived two or three moves ago, and what made each move possible: a road, a job, a ship, a war, a phone call from a cousin. Which things came along? A recipe or a way of saying goodnight may have traveled farther than any of the furniture.
 
 ## Sources
 

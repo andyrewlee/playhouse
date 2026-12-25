@@ -203,4 +203,4 @@ Your child sits in one chair as Monday Caleb and in the other, wearing the cap, 
 
 ## Connect to life
 
-Retell a family trip together, the one where the car broke down or the hike went wrong, and ask "What was the turning point? What happened earlier that made the ending possible?" When your child starts something new, like a sport or an instrument, talk about the weeks of practice as the Thursday episode. After a close game on TV, ask where the mountain peaked.
+Retell a trip or an outing together, the one where the car broke down or the hike went wrong, and ask "What was the turning point? What happened earlier that made the ending possible?" When your child starts something new, like a sport or an instrument, talk about the weeks of practice as the Thursday episode. After a close game on TV, ask where the mountain peaked.

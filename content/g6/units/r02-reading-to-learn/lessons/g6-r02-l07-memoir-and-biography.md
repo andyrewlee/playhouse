@@ -185,9 +185,9 @@ Write twelve claims from the two texts on cards, such as "19 men were saved" or 
 
 ### Two tellings (15 min)
 
-**You need:** paper, a pencil, a family photo of an event your child remembers, one relative to interview
+**You need:** paper, a pencil, a photo of an event your child remembers, someone else who was there to interview
 
-Your child writes a short memoir paragraph about the event in the photo, full of feelings and sense details. Then they interview the relative about the same event and write a short biography-style paragraph in the third person, using what they learned and any record they can find, such as the date stamp or a message from that day. They read both aloud and mark what each includes, what each leaves out and where they disagree.
+Your child writes a short memoir paragraph about the event in the photo, full of feelings and sense details. Then they interview the other person about the same event and write a short biography-style paragraph in the third person, using what they learned and any record they can find, such as the date stamp or a message from that day. They read both aloud and mark what each includes, what each leaves out and where they disagree.
 
 ## Connect to life
 
