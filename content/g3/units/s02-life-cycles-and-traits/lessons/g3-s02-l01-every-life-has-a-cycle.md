@@ -22,7 +22,7 @@ About 12 minutes, plus soaking overnight.
 
 - The night before, put 6 large dried beans (lima or kidney) in a cup of water. **Safety:** raw kidney beans can make you sick, so nobody eats these.
 - 4 paper plates or large paper circles.
-- 16 index cards or slips of paper. Write one stage on each. Bean: *seed, sprout, plant with flowers, pod with new seeds*. Butterfly: *egg, caterpillar, chrysalis, adult butterfly laying eggs*. Frog: *egg, tadpole, froglet with legs and a tail, adult frog laying eggs*. Dog: *newborn puppy, puppy at play, grown dog, dog with her own puppies*.
+- 16 index cards or slips of paper. Write one stage on each, with a quick sketch, so your child can sort and play without reading them. Bean: *seed, sprout, plant with flowers, pod with new seeds*. Butterfly: *egg, caterpillar, chrysalis, adult butterfly laying eggs*. Frog: *egg, tadpole, froglet with legs and a tail, adult frog laying eggs*. Dog: *newborn puppy, puppy at play, grown dog, dog with her own puppies*.
 - Crayons or markers in 4 colors, and paper.
 - For Day 2, print the "picture to label" page. No printer? Your child can draw and label their own.
 
