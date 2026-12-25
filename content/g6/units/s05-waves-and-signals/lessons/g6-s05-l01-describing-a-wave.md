@@ -86,23 +86,27 @@ About 8 minutes.
 
 ### The Wave That Nobody Believed In
 
-Sailors had always told stories about monsters. Not the kind with tentacles, but walls of water. A ship would be plowing through a storm, over one big wave after another, when suddenly a wave twice as high as all the rest would rise up out of nowhere, with a deep hole in front of it. Some of the sailors who saw one got home to tell people about it. They weren't always believed.
+*Words to know: an instrument is a tool for measuring; a platform here is a large structure that stands in the sea; a laser is a narrow, steady beam of light; a crest is the highest point of a wave; a buoy is a float that is anchored in the water; to exaggerate is to make something sound bigger than it was.*
 
-Scientists had good reason to doubt them. When they did the math on ordinary storm waves, a wave as high as that should hardly ever happen. People who are frightened aren't good at measuring. And no instrument had ever caught one.
+Sailors had always told stories about walls of water. A ship would be plowing through a storm, over one big wave after another, when suddenly a wave twice as high as all the rest would rise up, with a deep hole in front of it. Some of the sailors who saw one got home to tell people about it. They weren't always believed.
 
-On January 1, 1995, there was a storm in the North Sea, about 100 miles from the coast of Norway. A gas platform called Draupner stood there on its steel legs. It had a laser that pointed straight down at the sea and measured, all day and all night, how far away the surface was. As each wave went under it, the distance grew shorter and longer, and a computer drew the line.
+Scientists had good reasons for their doubt. Their calculations about ordinary storm waves showed that a wave as high as that should hardly ever happen. Frightened people are likely to exaggerate, and no instrument had ever recorded such a wave. The stories might have been true, but there was no way to check them.
 
-That afternoon the waves were already huge, about 12 meters from top to bottom, as high as a four-story building. Then the line jumped. One single wave rose 18.5 meters above the calm level of the sea. From its lowest point to its highest, it measured 25.6 meters. That's 84 feet.
+On January 1, 1995, there was a storm in the North Sea, about 100 miles from the coast of Norway. A gas platform called Draupner stood there on its steel legs. It carried a laser that pointed straight down at the sea and measured, all day and all night, how far away the surface was. As each wave went under it, the distance grew shorter and longer, and a computer drew the line.
 
-It passed in seconds. The platform had only slight damage. But the line was there, drawn by a machine that doesn't get frightened and doesn't tell stories. The sailors had been right.
+That afternoon the waves were already huge, about 12 meters from top to bottom, as high as a four-story building. Then the line jumped. One single wave rose 18.5 meters above the calm level of the sea. From its lowest point to its highest, it measured 25.6 meters, which is 84 feet.
 
-Think about what that number means. It was about twice the height of the other big waves around it. But a wave's energy doesn't go up in step with its height. Twice as high is about *four* times the energy. That's why waves like this can smash windows high above the deck of a ship that has been riding out the rest of the storm without trouble.
+It passed in seconds, and the platform had only slight damage. But the line had been drawn by a machine that doesn't get frightened and doesn't tell stories. One measurement had done what many honest reports could not. It did not prove that every sailor's story was accurate, but it proved that such a wave was possible.
 
-They're now called rogue waves. Scientists say that a wave is a rogue when it's at least twice as high as the big waves around it. They seem to be made in more than one way. Sometimes many waves that travel at different speeds happen to catch up with each other at the same moment. When their crests line up, they add together, and for a few seconds there's a giant. Then they move on, and it's gone.
+The number is more alarming than it first appears. The wave was about twice the height of the other big waves around it, but a wave's energy doesn't go up in step with its height. Twice as high means about *four* times the energy. That is why a wave like this can smash windows high above the deck of a ship that has been riding out the rest of the storm without trouble.
 
-Since then, satellites and buoys have found many more of them. Knowing that they're real has changed how people think about building ships and platforms. You can't design for something that you don't believe in.
+These waves are now called rogue waves. Scientists say that a wave is a rogue when it is at least twice as high as the big waves around it, so the word describes a comparison and not a fixed size. On a calm day a rogue might be quite small. They seem to be made in more than one way. Sometimes many waves that travel at different speeds happen to catch up with each other at the same moment. When their crests line up, they add together, and for a few seconds there is a giant. Then the waves move on, each at its own speed, and the giant disappears. This also helps to explain why the sailors had so little to show for their stories. The evidence lasted only seconds.
 
-And look at what it took to prove it. It wasn't a photograph, or a braver sailor. It took a line on a graph, and someone who knew how to read one: how high, how long, how often.
+Since then, satellites and buoys have found many more rogue waves, and knowing that they are real has changed how people think about building ships and platforms. You can't design for something that you don't believe in.
+
+Were the scientists wrong to doubt the sailors? They were right to ask for evidence, because an extraordinary report needs more support than an ordinary one. But "nobody has measured it" is not the same as "it doesn't happen". Before the laser was there, no instrument had been in a position to record the answer.
+
+In the end the proof wasn't a photograph, or a braver sailor. It was a line on a graph, and someone who knew how to read one: how high, how long, how often.
 
 ## Day 2: Read and explain
 
@@ -116,11 +120,11 @@ And look at what it took to prove it. It wasn't a photograph, or a braver sailor
 
 ### Step 2. Read: The Wave That Nobody Believed In (15 min)
 
-**Do:** Take turns reading. Stop after "a computer drew the line".
+**Do:** This text is harder than most, so read it twice. Take turns reading. Stop after "a computer drew the line". Then your child rereads the paragraph that begins "Were the scientists wrong" alone and gives an answer and a reason.
 
-**Say:** "What would you expect the line to look like in a storm? Sketch it."
+**Say:** "What would you expect the line to look like in a storm? Sketch it." Later: "What did the laser prove, and what didn't it prove?"
 
-**Your child:** Draws a bumpy line. After the next paragraph, add the Draupner wave to it at the right height: about twice the rest.
+**Your child:** Draws a bumpy line. After the next paragraph, add the Draupner wave to it at the right height: about twice the rest. They were right to ask for evidence, but no measurement isn't the same as no wave. The laser proved that such a wave can happen, not that every story was true.
 
 ### Step 3. Connect: sums with waves (9 min)
 

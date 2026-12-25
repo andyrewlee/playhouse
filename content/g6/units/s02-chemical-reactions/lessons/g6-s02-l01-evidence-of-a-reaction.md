@@ -80,21 +80,25 @@ About 10 minutes, plus one step two days ahead.
 
 ### The Statue That Changed Color
 
-If you had sailed into New York Harbor in the autumn of 1886, you'd have seen a giant woman the color of a penny.
+*Words to know: to dedicate a statue is to open it to the public with a ceremony; a mineral is a natural solid with its own chemical makeup; to conduct is to let electricity or heat pass through; a patina is a thin layer that forms on a metal over time; corrosion is damage to a metal by chemical reactions; stainless steel is steel that hardly rusts.*
 
-The Statue of Liberty is covered in copper. The sheets are only 3/32 of an inch thick, about as thick as two pennies held together, and they were hammered into the shape of a face, a robe and a hand holding a torch. On the day she was dedicated, there wasn't a speck of green on her.
+If you had sailed into New York Harbor in the autumn of 1886, you would have seen a giant woman the color of a penny.
 
-It didn't last. The copper went a dull, dark brown. Then green began to appear, in patches at first. Within about twenty or thirty years, she was green from her torch to her toes. Nobody painted her. What happened?
+The Statue of Liberty is covered in sheets of copper only 3/32 of an inch thick, about as thick as two pennies held together. They were hammered into the shape of a face, a robe and a hand holding a torch. On the day she was dedicated, there wasn't a speck of green on her.
 
-Copper seems like calm, steady stuff, but its atoms will join up with others if they get the chance, and the harbor gave them plenty. The first partner was oxygen, from the air. Copper and oxygen together make a brown or black substance, and that is what turned the penny color dark. Then came more partners. The air over the city carried smoke from burning coal, and there was sulfur in it. Rain and fog brought water. The wind brought salt from the sea. Bit by bit, the brown layer reacted with these and turned into several new minerals. All of them are green.
+It didn't last. The copper became a dull, dark brown, and then green began to appear in patches. Within about twenty or thirty years she was green from her torch to her toes, although nobody had painted her.
 
-Think about what the evidence says. The green skin isn't the color of copper, and it isn't the color of oxygen or of rain. It doesn't conduct electricity like a metal. You can't hammer it flat, because it would crack. It has its own set of properties, so it is its own substance. A chemist who scrapes off a little and tests it will find copper atoms in it, but no copper *metal*. The atoms are in new company.
+Copper seems like calm, steady stuff, but its atoms will join up with others if they get the chance, and the harbor gave them plenty. The first partner was oxygen from the air. Copper and oxygen together make a brown or black substance, which explains why the penny color darkened. Other partners followed. Smoke from burning coal carried sulfur, rain and fog brought water, and the wind brought salt from the sea. Gradually the brown layer reacted with these and turned into several new minerals, all of them green.
 
-You might think that a statue eaten by chemistry would soon be full of holes. When iron rusts, it is a disaster. Rust is loose and flaky. It falls off and leaves fresh iron underneath for the air to attack, over and over, until there is nothing left. But the green layer on copper, which is called a patina, is different. It is tight and tough, and it sticks. Once it covers the metal, very little air or water can get through. The reaction almost stops itself. In a hundred years, the weather has eaten into the copper by only about five thousandths of an inch.
+How can we be sure that this was a chemical reaction, and not simply a stain or a layer of dirt? The answer lies in the properties. The green skin doesn't have the color of copper, or of anything else that touched it. It doesn't conduct electricity as a metal does. It can't be hammered flat, because it would crack. One changed property might be explained in some other way, but a whole new set of properties is strong evidence of a new substance. A chemist who tests a small scraping will find copper atoms in it, but no copper *metal*. The atoms haven't been destroyed. They are in new company.
 
-So when the statue was repaired for her hundredth birthday, nobody scrubbed her back to a shiny penny. The workers mended holes, gave her a new torch and replaced rusting iron bars inside with stainless steel. They left the green alone. It isn't dirt. It is the statue's raincoat, and she made it herself, out of copper and bad weather.
+You might expect that a statue being changed by chemistry would soon be full of holes, since that is what happens to iron. Rust is loose and flaky. It falls off and exposes fresh iron underneath, which rusts in its turn, until there is nothing left. The green layer on copper, which is called a patina, behaves differently because it is tight and tough, and it sticks. Once it covers the metal, very little air or water can get through. The product of the reaction gets in the way of the reaction, so the process almost stops itself. In a hundred years, corrosion has removed only about five thousandths of an inch of the copper.
 
-The next time you find an old penny at the bottom of a drawer, look for the same brown. It has started on the same journey. It just hasn't been standing in the rain.
+Both changes begin when a metal joins with oxygen, and yet one is a disaster and the other is a kind of protection. The difference is not in how the reaction starts but in what it leaves behind.
+
+This knowledge mattered when the statue was repaired for her hundredth birthday. Someone who thought that the green was dirt might have scrubbed her back to a shiny penny. That would have removed the protective layer and exposed fresh copper to the weather, so that the reaction could begin again. Instead, the workers left the green alone. They mended holes, gave her a new torch, and replaced the rusting iron bars inside with stainless steel. In other words, they removed the corrosion that was doing harm and kept the corrosion that was preventing it.
+
+The green is the statue's raincoat, and she made it herself, out of copper and bad weather. If you find an old penny at the bottom of a drawer, look for the same brown. It has started on the same journey, but it hasn't been standing in the rain.
 
 ## Day 2: Read and explain
 
@@ -108,11 +112,11 @@ The next time you find an old penny at the bottom of a drawer, look for the same
 
 ### Step 2. Read: The Statue That Changed Color (15 min)
 
-**Do:** Take turns reading. As you go, your child makes a small two-column list: *copper metal* and *green patina*.
+**Do:** This text is harder than most, so read it twice. Take turns reading. As you go, your child makes a small two-column list: *copper metal* and *green patina*. Then your child rereads the paragraph that begins "How can we be sure" alone and says why it isn't dirt.
 
-**Say:** "What could the copper do that the patina can't? What can the patina do that the copper couldn't?"
+**Say:** "What could the copper do that the patina can't? What can the patina do that the copper couldn't?" Later: "What would have happened if the workers had scrubbed her clean?"
 
-**Your child:** Finds the color first. Push for one more: it cracks instead of bending, or it protects what's underneath.
+**Your child:** Finds the color first. Push for one more: it cracks instead of bending, or it protects what's underneath. A whole set of properties changed, not only the color. Scrubbing would have taken off the layer that protects her, and the reaction would have begun again.
 
 ### Step 3. Connect: rust and patina (9 min)
 

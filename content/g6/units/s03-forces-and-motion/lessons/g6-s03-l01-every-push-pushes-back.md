@@ -81,21 +81,25 @@ About 10 minutes.
 
 ### The Crash We Did on Purpose
 
-On September 26, 2022, a spacecraft the size of a vending machine was hurtling toward a rock at about 14,000 miles an hour. Nobody was going to steer it away. Hitting the rock was the whole idea.
+*Words to know: an asteroid is a rocky object that circles the sun; an orbit is the path of one object around another; mass is the amount of matter in something; an astronomer studies objects in space; rubble is broken pieces of rock; an instant is a very short moment.*
 
-The mission was called DART. The question behind it was simple and rather important. If we ever found an asteroid on its way to hit the Earth, could we give it a shove?
+On September 26, 2022, a spacecraft the size of a vending machine was hurtling toward a rock at about 14,000 miles an hour. Nobody was going to steer it away, because hitting the rock was the whole idea.
 
-The rock was named Dimorphos. It's about 530 feet wide, as big as a stadium, and it was never any danger to us. The reason it was chosen is that it's a moon. It circles a bigger asteroid called Didymos, once every 11 hours and 55 minutes. That made it a clock. If the crash changed its speed even slightly, the time for each lap would change, and telescopes on Earth would be able to see it.
+The mission, called DART, was designed to answer an important question. If we ever found an asteroid on its way to hit the Earth, could we push it onto a different path?
 
-Think about how badly matched they were. The spacecraft had a mass of around 600 kilograms, about as much as a large horse. The asteroid's mass was billions of kilograms. It sounds like a mosquito charging a mountain. But here is something Isaac Newton would have told you. For the instant they touched, the spacecraft pushed on the asteroid *exactly* as hard as the asteroid pushed on the spacecraft. The same force ran in two directions. It smashed the spacecraft to bits. It changed the asteroid's speed by only a few millimeters a second, about as fast as a snail crawls.
+The target was named Dimorphos. It is about 530 feet wide, as big as a stadium, and it was never any danger to us. It was chosen because it is a moon. It circled a larger asteroid, Didymos, once every 11 hours and 55 minutes, and that made it a kind of clock. A tiny change in its speed would be very difficult to see directly from Earth. But if its speed changed, the time for each lap would change too, and telescopes could measure that.
 
-A snail's pace turned out to be plenty.
+The two objects were badly matched. The spacecraft had a mass of around 600 kilograms, about as much as a large horse, while the asteroid's mass was billions of kilograms. It sounds like a mosquito charging a mountain. Yet according to Isaac Newton's third law, the spacecraft pushed on the asteroid *exactly* as hard as the asteroid pushed on the spacecraft for the instant they touched. The same force ran in two directions.
 
-Two weeks later the astronomers announced the result. Before the crash, NASA had decided that the test would count as a success if the lap changed by 73 seconds. It had changed by 32 *minutes*. After more careful measurements, they found that the orbit had ended up about 33 minutes shorter than before.
+If the forces were equal, why were the results so different? The answer is that an equal force does not have an equal effect. It smashed the spacecraft to bits, because the spacecraft was small and light. It changed the speed of the enormous asteroid by only a few millimeters a second, about as fast as a snail crawls. When we see that one object has been destroyed, we are tempted to conclude that it was hit harder. The damage tells us about the object as well as about the force.
 
-Why was it so much more? Because the crash had a second push hidden inside it. When the spacecraft hit, it blasted tons of rock and dust off the surface and out into space. The asteroid pushed that rubble one way, so the rubble pushed the asteroid the other way. It is just how a balloon shoots across the room when you let it go: the air goes backward, and the balloon goes forward. One team of scientists worked out that the flying rubble made the total shove about twice as big as the spacecraft could have managed alone.
+A snail's pace turned out to be plenty. Before the crash, NASA had decided that the test would count as a success if the lap changed by 73 seconds. Two weeks afterward, astronomers announced that it had changed by 32 *minutes*. More careful measurements later showed that the orbit had become about 33 minutes shorter than before.
 
-It was the first time that people had ever changed the motion of a natural object in space on purpose. No known asteroid of that size is on its way to us. But if one turns up, there's now a plan, and the plan is much older than any rocket. You push it, and it pushes you. The trick is to do it early enough that a snail's pace has years to add up.
+A result so much larger than the goal needed an explanation, and Newton's law supplied it. The crash had a second push hidden inside it. When the spacecraft hit, it blasted tons of rock and dust off the surface and out into space. The asteroid pushed that rubble one way, so the rubble pushed the asteroid the other way. A balloon shoots across the room for the same reason when you let it go: the air goes backward, and the balloon goes forward. One team of scientists worked out that the flying rubble made the total push about twice as big as the spacecraft could have managed alone.
+
+This discovery is useful, but it also shows how much would have to be learned before a real emergency. The size of the second push depends on how much rock is thrown off, and that depends on what the asteroid is made of. A solid block and a loose heap of stones might respond quite differently to the same crash.
+
+DART was the first time that people had ever changed the motion of a natural object in space on purpose. No known asteroid of that size is on its way to us. If one is discovered, there is now a method that has been tested, and it rests on an idea much older than any rocket: you push it, and it pushes you. The change in speed would be small, so it would have to be made early. A few millimeters a second hardly matters in a day. Over many years, it can add up to the difference between a hit and a miss.
 
 ## Day 2: Read and explain
 
@@ -109,11 +113,11 @@ It was the first time that people had ever changed the motion of a natural objec
 
 ### Step 2. Read: The Crash We Did on Purpose (15 min)
 
-**Do:** Take turns reading. Stop after "a mosquito charging a mountain".
+**Do:** This text is harder than most, so read it twice. Take turns reading. Stop after "a mosquito charging a mountain". Then your child rereads the paragraph that begins "If the forces were equal" alone and explains it with two other things that crash.
 
-**Say:** "Which felt the bigger force, the spacecraft or the asteroid? Say why before we read on."
+**Say:** "Which felt the bigger force, the spacecraft or the asteroid? Say why before we read on." Later: "Why would a push like this have to be made years early?"
 
-**Your child:** Will often still say the spacecraft, since it was destroyed. Give them the rule back as a question: "Does destroyed mean a bigger push, or a smaller, weaker thing?"
+**Your child:** Will often still say the spacecraft, since it was destroyed. Give them the rule back as a question: "Does destroyed mean a bigger push, or a smaller, weaker thing?" The force is the same on both, but the lighter, weaker one changes more. The change in speed is tiny, so it needs years to add up to a miss.
 
 ### Step 3. Connect: two pushes in one crash (9 min)
 

@@ -81,21 +81,23 @@ About 10 minutes. You'll need these things again next week, so buy enough for bo
 
 ### Dinner Without a Fire
 
-Imagine you're a soldier on a long patrol in winter. It is dark and your fingers hurt. Your supper is in a sealed pouch, and it's as cold as the ground you're sitting on. You could light a stove, but a flame can be seen from a long way off. You could tuck the pouch into your coat and wait. For years, soldiers tried all sorts of tricks. Some of them balanced their food on the hot engine of a truck. Many just ate it cold.
+*Words to know: a patrol is a group of soldiers sent out to watch an area; magnesium is a light, silvery metal; a criterion is something a design must do, and criteria is the word for more than one; a limit is something a design may not go beyond; hydrogen is a gas that burns easily; to manage a problem is to keep it under control.*
 
-In 1973, the United States Army asked its scientists in Natick, Massachusetts, for something better: heat with no fire. It took a long time. What they came up with is now packed with almost every field meal, and it looks like nothing much. It is a flat plastic bag with a thin pad inside.
+Imagine a soldier on a long patrol in winter. It is dark, and supper is in a sealed pouch as cold as the ground. A stove would heat it, but a flame can be seen from a long way off. For years, soldiers tried other ways. Some balanced their food on the hot engine of a truck, and many just ate it cold.
 
-The pad holds powdered magnesium, which is a light, silvery metal, along with some iron and some salt. Magnesium reacts with water. It pulls the water molecules apart, joins with some of their atoms and gives off a lot of heat. Normally this is very slow. A lump of magnesium in a glass of water would hardly seem to do anything. But grinding it to powder gives the water far more places to reach it, and the iron and the salt speed things up even more.
+In 1973, the United States Army asked its scientists in Natick, Massachusetts, for something better: heat with no fire. The work took a long time. What they came up with is now packed with almost every field meal, and it looks like nothing much. It is a flat plastic bag with a thin pad inside.
 
-So the soldier slides the pouch into the bag, adds a splash of water up to a line, folds over the top and leans the whole thing against a rock. In about ten minutes, supper is hot. There's no flame, no smoke and nothing to carry home but an empty bag.
+The pad holds powdered magnesium, along with some iron and some salt. Magnesium reacts with water. It pulls the water molecules apart, joins with some of their atoms and gives off a lot of heat. Normally this is so slow that a lump of magnesium in a glass of water would hardly seem to do anything, and a reaction that gives off its heat over many hours can't warm a meal. The designers therefore had to make the reaction faster. Grinding the metal to powder gives the water far more places to reach it, and the iron and the salt speed things up even more.
 
-The designers' first job wasn't chemistry. It was making a list. The heater had to raise the temperature of an eight-ounce meal by 80 degrees Fahrenheit, and it had to do that in less than 20 minutes, or better still, in 10. It had to weigh very little. It had to work lying in the mud. It had to be cheap, because they'd need millions. And it had to be simple enough to use when you're tired and cold and it's raining.
+To use the heater, a soldier slides the pouch into the bag, adds a splash of water up to a line, folds over the top and leans the whole thing against a rock. In about ten minutes, supper is hot. There has been no flame and no smoke.
 
-The Army looked hard at an early version in 1986. It didn't always heat the food enough, and it left a mess on the outside of the pouches. That could have been the end of it. But a group of 26 soldiers was asked to compare it with the old way of heating a meal over a little burning fuel bar. Every one of them liked the new one better. So the designers didn't throw it away. They fixed it.
+The chemistry, however, was not where the designers began. They began with a list. The heater had to raise the temperature of an eight-ounce meal by 80 degrees Fahrenheit in less than 20 minutes, or better still, in 10. It had to weigh very little, and it had to work lying in the mud. It had to be cheap, because millions would be needed, and simple enough for a person who was tired, cold and wet. Some of these criteria pull against each other. More magnesium would give more heat, for example, but it would also add weight and cost. Because the list contained numbers, the designers could test each version and say exactly where it fell short, and not merely that it seemed good or bad.
 
-There was one problem that couldn't be fixed, only managed. When magnesium takes oxygen from water, the hydrogen that is left over floats off as a gas, and hydrogen burns. One heater in the open air is no trouble. A lot of them going at once in a closed space could be dangerous. So there are rules about where they can be used.
+An early version fell short in 1986. When the Army examined it, it didn't always heat the food enough, and it left a mess on the outside of the pouches. That could have been the end of it. But 26 soldiers were asked to compare it with the old method, which was heating a meal over a little burning fuel bar, and every one of them liked the new one better. The two results seem to disagree, but they answer different questions. The first showed that the heater did not yet meet its criteria. The second showed that the idea was worth improving. So the designers didn't throw it away. They fixed it.
 
-Most good designs are like that. They aren't perfect. They do the job they were asked to do, and somebody has thought hard about what could go wrong.
+There was one problem that they couldn't remove, only manage. When magnesium takes oxygen from water, hydrogen is left over. It floats off as a gas, and hydrogen burns. The gas comes from the same reaction that makes the heat, so the heater can't produce one without the other. A single heater in the open air is no trouble, but many of them going at once in a closed space could be dangerous. For that reason there are rules about where they can be used.
+
+This is common in design. A useful product is seldom perfect. It does the job that was described in its criteria, its makers know what its dangers are, and they have decided, before anybody is hurt, what to do about them.
 
 ## Day 2: Read and explain
 
@@ -109,11 +111,11 @@ Most good designs are like that. They aren't perfect. They do the job they were 
 
 ### Step 2. Read: Dinner Without a Fire (15 min)
 
-**Do:** Before reading, your child guesses what must be on the designers' list. Then take turns reading and tick off the ones they guessed.
+**Do:** This text is harder than most, so read it twice. Before reading, your child guesses what must be on the designers' list. Then take turns reading and tick off the ones they guessed. Then your child rereads the paragraph that begins "An early version fell short" alone and says how the two results can both be right.
 
-**Say:** "What's on their list that we never thought about?"
+**Say:** "What's on their list that we never thought about?" Later: "Why couldn't they just get rid of the hydrogen?"
 
-**Your child:** May have only "gets hot". Ask, "What if it worked but weighed five pounds?"
+**Your child:** May have only "gets hot". Ask, "What if it worked but weighed five pounds?" One test showed that the heater didn't meet its criteria yet, and the other showed that the idea was worth fixing. The hydrogen comes from the same reaction as the heat.
 
 ### Step 3. Connect: their list, your list (10 min)
 

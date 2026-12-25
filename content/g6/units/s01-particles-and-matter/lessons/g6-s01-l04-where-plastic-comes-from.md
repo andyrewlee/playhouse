@@ -78,21 +78,25 @@ About 10 minutes. The milk shapes need about two days to dry, so make them on a 
 
 ### The Elephant in the Game
 
+*Words to know: ivory is the hard white material of an elephant's tusks; a substitute is something used in place of another thing; to patent is to register an invention so that others can't copy it; camphor is a strong-smelling substance from a tree; to refine is to separate or clean a raw material; a landfill is a place where trash is buried.*
+
 In 1863 a printer in New York State named John Wesley Hyatt saw a surprising advertisement. A company would pay ten thousand dollars, a fortune at the time, to anyone who could invent a substitute for ivory.
 
-The company made billiard balls. Billiards was becoming hugely popular, and the best balls were made of ivory, which comes from the tusks of elephants. Elephants were killed for it in great numbers. In Africa, traders forced enslaved men to carry the tusks on foot for hundreds of miles. That should have been reason enough to stop. But the billiard companies were worried about something else. They thought that ivory might run out, and it cost a lot to shape.
+The company made billiard balls. Billiards was becoming hugely popular, and the best balls were made of ivory from the tusks of elephants. Elephants were killed for it in great numbers, and in Africa traders forced enslaved men to carry the tusks on foot for hundreds of miles. Either fact should have been reason enough to stop. The billiard companies, however, were worried about something else. Ivory was expensive to shape, and they thought that it might run out.
 
-Hyatt was not a chemist. He tried mixing things, over and over. One mixture began with cotton. When cotton is treated with strong acids, its long chains of cellulose change, and it can be dissolved and shaped. The trouble is that it also burns fiercely. Hyatt added camphor, a strong-smelling substance from a tree that grows in Asia, then squeezed and heated the mixture. It came out hard, light and smooth, and it could be made in any color. It was patented in 1870. His brother gave it a name: celluloid.
+Hyatt was not a chemist, so he proceeded by trying one mixture after another. One of them began with cotton. When cotton is treated with strong acids, its long chains of cellulose change, and it can be dissolved and shaped. Unfortunately it also burns fiercely. Hyatt added camphor, then squeezed and heated the mixture, and the result was hard, light and smooth. It could be made in any color. It was patented in 1870, and his brother named it celluloid.
 
-It was one of the first plastics that people really used. Hyatt made billiard balls with it, too, though none that fully took the place of ivory. But celluloid was soon everywhere: in combs, collars, dolls, dice and, later on, the film for movies. Ordinary people could buy things that only the rich had owned before. It also caught fire easily, and the workers who made it were in the most danger.
+Celluloid was one of the first plastics that people really used. It never fully replaced ivory in billiard balls, but it was soon everywhere else: in combs, collars, dolls, dice and, later on, the film for movies. Ordinary people could buy things that only the rich had owned before. It also caught fire easily, and the workers who made it were in the most danger. The people who gained most from the new material were not the same people who took the greatest risk.
 
-Celluloid came from plants. The next big step did not. In 1907 Leo Baekeland made a plastic from chemicals that came from coal and wood. He called it Bakelite. It didn't melt or burn easily, so it was perfect for the new world of telephones and radios. And, at last, it made a proper billiard ball.
+Celluloid came from plants, but the next important plastic did not. In 1907 Leo Baekeland made one from chemicals that came from coal and wood, and he called it Bakelite. Because it didn't melt or burn easily, it suited the new telephones and radios. It also made, at last, a proper billiard ball.
 
-After that the inventions came quickly. Today most plastics in the United States begin as natural gas or as products of refining oil. A gas called ethane is heated until its molecules break apart and form ethylene. Then thousands of ethylene molecules are linked into a chain. That chain is polyethylene. It becomes milk jugs, sandwich bags and the tubes in hospitals.
+After that the inventions came quickly. Today most plastics in the United States begin as natural gas or as products of refining oil. A gas called ethane is heated until its molecules break apart and form ethylene, and then thousands of ethylene molecules are linked into a chain. The chain is called polyethylene. Although it is made only from ethylene, it behaves quite differently, because long chains hold together as a solid while separate small molecules drift apart as a gas. Polyethylene becomes milk jugs, sandwich bags and the tubes in hospitals.
 
-Was it a good trade? Look at both sides. Plastic is light, so trucks burn less fuel to move it. It is clean, so doctors can open a new syringe for every patient. It is cheap, so almost everyone can have it. But it is so tough that it hardly rots, and most of it ends up as trash. In 2018, Americans threw away about 36 million tons of plastic. Less than a tenth was recycled. Twenty-seven million tons went into landfills.
+Was it a good trade? A fair answer has to consider the benefits and the harm together, because they often have the same cause. Plastic is light, so trucks burn less fuel to move it. It is cheap, so almost everyone can have it, and doctors can open a clean new syringe for every patient. It is also tough. That is an advantage while a thing is being used and a serious problem afterward, because plastic hardly rots. In 2018, Americans threw away about 36 million tons of it. Less than a tenth was recycled, and 27 million tons went into landfills.
 
-A material invented partly to replace ivory now causes trouble for animals of its own. So people are looking for the next substitute. Some of them are trying to make plastics from corn, from seaweed and even from milk. Someone may need to put another advertisement in the paper.
+These numbers do not prove that plastic should never have been invented. They do show that two questions are not enough. It is natural to ask whether a new material works and what it costs to buy. We also have to ask where it will go when nobody wants it anymore, and who will have to deal with it then.
+
+A material invented partly to replace ivory now causes trouble for animals of its own, and people are looking for the next substitute. Some of them are trying to make plastics from corn, from seaweed and even from milk. If one succeeds, the same questions will be worth asking again, and this time they can be asked at the beginning.
 
 ## Day 2: Read and explain
 
@@ -106,11 +110,11 @@ A material invented partly to replace ivory now causes trouble for animals of it
 
 ### Step 2. Read: The Elephant in the Game (16 min)
 
-**Do:** Take turns reading. After each paragraph, your child puts a plus or a minus on a scrap of paper for anything that helped or harmed somebody.
+**Do:** This text is harder than most, so read it twice. Take turns reading. After each paragraph, your child puts a plus or a minus on a scrap of paper for anything that helped or harmed somebody. Then your child rereads the paragraph that begins "Was it a good trade?" alone and names one cause that is both good and bad.
 
-**Say:** "Who is this good for? Is anyone missing from the story?"
+**Say:** "Who is this good for? Is anyone missing from the story?" Later: "Which two questions aren't enough? Which two should come next?"
 
-**Your child:** Marks elephants quickly. The enslaved men who carried the tusks and the factory workers are easier to pass over. "Did you give them a mark?"
+**Your child:** Marks elephants quickly. The enslaved men who carried the tusks and the factory workers are easier to pass over. "Did you give them a mark?" Being tough helps while you use it and hurts when you throw it away. It isn't enough to ask whether it works and what it costs. Ask where it will go, and who will have to deal with it.
 
 ### Step 3. Model: hook up a polymer (8 min)
 

@@ -85,25 +85,27 @@ About 10 minutes.
 
 ### Saving Oranges With Ice
 
-It is two in the morning in Florida, and an orange grower is standing among the trees watching a thermometer. It says 34 degrees Fahrenheit, two degrees above freezing. By sunrise it could be 25.
+*Words to know: a grove is a group of fruit trees; to survive is to stay alive; a calorie here is a unit for measuring heat; vapor is a substance in the form of a gas; to evaporate is to change from a liquid into a gas; citrus is the family of fruits that includes oranges and lemons.*
 
-Oranges can survive a chilly night. But a long, hard freeze turns the water inside the fruit, leaves and twigs to ice, and that can ruin a crop or kill a young tree. There are thousands of trees and only one night. What would you do?
+It is two in the morning in Florida, and an orange grower is standing among the trees, watching a thermometer. It says 34 degrees Fahrenheit, two degrees above freezing. By sunrise it could be 25.
 
-You might light fires. Growers did that for many years, but it takes a lot of fuel. You might wrap up the trees, but not a whole grove. What the grower really does sounds crazy. They turn on the sprinklers.
+Oranges can survive a chilly night. A long, hard freeze, however, turns the water inside the fruit, leaves and twigs to ice, and that can ruin a crop or kill a young tree. The grower has thousands of trees and only one night in which to protect them.
 
-All night long, water sprays onto the trunks and lower branches of the young trees. The air drops below freezing. The spray turns to ice. By dawn each little tree is wearing a thick, glittering coat of it. It looks as though somebody has attacked the grove. In fact somebody has saved it.
+For many years growers lit fires, but fires need a great deal of fuel. Wrapping the trees might save a few of them, but not a whole grove. What the grower really does sounds foolish. They turn on the sprinklers.
 
-Here is why. Water has to lose heat to freeze. Where does the lost heat go? Into whatever is next to it: the air, and the bark underneath. Each gram of water that turns to ice gives off about 80 calories of heat. That is a lot. It is enough to warm that same gram of liquid water by 80 degrees Celsius.
+All night long, water sprays onto the trunks and lower branches of the young trees. The air drops below freezing, and the spray turns to ice. By dawn each little tree is wearing a thick, glittering coat. It looks as though somebody has attacked the grove, when in fact somebody has saved it.
 
-So as long as fresh water keeps landing and freezing, it keeps handing over heat, and the tree under the ice stays at about 32 degrees Fahrenheit, which is 0 degrees Celsius. The air around it may be far colder. Thirty-two degrees isn't cozy, but it isn't cold enough to do much harm. It is the flat part of the graph, put to work.
+The explanation depends on what happens to heat when water changes state. Before water can freeze, it has to lose heat, and that heat has to go somewhere. It moves into whatever is next to the water, which here means the air and the bark underneath. Each gram of water that turns to ice gives off about 80 calories. That is enough to warm the same gram of liquid water by 80 degrees Celsius.
 
-There is a catch, and it is an important one. The water must not stop. Once the spray ends and nothing new is freezing, no more heat is being given off. The ice coat can then get as cold as the air. So the pumps have to run until the air warms up and the ice begins to melt.
+Therefore, as long as fresh water keeps landing and freezing, it keeps handing over heat, and the tree under the ice stays at about 32 degrees Fahrenheit, which is 0 degrees Celsius. The air around it may be far colder. Thirty-two degrees isn't comfortable, but it isn't cold enough to do much harm. On a cooling curve, this is the flat part of the line. The grower is using a great deal of water to keep each tree on that flat part until morning.
 
-There is also a second catch. Some of the water doesn't freeze. It evaporates, especially on a dry and windy night. Evaporating does the opposite of freezing: it *takes* heat away. It takes about seven and a half times as much for each gram as freezing gives back. If too much of the water blows off as vapor, the sprinklers can make the trees colder than if nobody had done anything. In a windy freeze in 1962, that is just what happened. Many trees that had been sprayed from above died.
+It follows that the water must not stop. It is easy to imagine that the ice protects the tree by covering it, like a blanket, but finished ice does very little. The protection comes from water in the act of freezing. Once the spray ends and nothing new is freezing, no more heat is being given off, and the ice coat can become as cold as the air. The pumps have to run until the air warms up and the ice begins to melt.
 
-So a grower has to know the wind and the dryness of the air as well as the temperature. University scientists in Florida publish guides that help them to decide. Today most citrus growers use small sprinklers set close to the ground under each tree, where the wind can do less damage and where heavy ice can't snap the high branches.
+There is a second danger, which comes from the same science. Not every drop freezes. Some of the water evaporates, especially on a dry and windy night, and evaporation has the opposite effect: it *takes* heat away. For each gram, it takes about seven and a half times as much heat as freezing gives back. This means that a small amount of evaporation can cancel the benefit of a large amount of freezing. If too much of the water blows off as vapor, the sprinklers can make the trees colder than if nobody had done anything. That is what happened during a windy freeze in 1962, when many trees that had been sprayed from above died.
 
-Then there is nothing to do but listen to the pumps and wait for the sun.
+The same method, then, can save a grove on one night and destroy it on another. To choose correctly, a grower has to know the wind and the dryness of the air as well as the temperature, and university scientists in Florida publish guides that help them to decide. Today most citrus growers use small sprinklers set close to the ground under each tree. The wind can do less damage there, and heavy ice can't snap the high branches.
+
+Once the decision has been made, there is nothing left to do but listen to the pumps and wait for the sun.
 
 ## Day 2: Read and explain
 
@@ -117,11 +119,11 @@ Then there is nothing to do but listen to the pumps and wait for the sun.
 
 ### Step 2. Read: Saving Oranges With Ice (15 min)
 
-**Do:** Take turns reading. Stop right after "They turn on the sprinklers" and cover the rest.
+**Do:** This text is harder than most, so read it twice. Take turns reading. Stop right after "They turn on the sprinklers" and cover the rest. Then your child rereads the paragraph that begins "There is a second danger" alone and says how sprinklers can harm a tree.
 
-**Say:** "Freezing water, on a tree you don't want to freeze. How could that possibly help?"
+**Say:** "Freezing water, on a tree you don't want to freeze. How could that possibly help?" Later: "Why isn't it the finished ice that protects the tree?"
 
-**Your child:** Often says the ice is "like a blanket". Write it down and see what the passage says. (Ice isn't much of a blanket. The help comes from water in the act of freezing.)
+**Your child:** Often says the ice is "like a blanket". Write it down and see what the passage says. (Ice isn't much of a blanket. The help comes from water in the act of freezing.) Evaporating takes about seven and a half times as much heat as freezing gives back, so on a windy night the tree can end up colder. Finished ice gives off no heat. Only freezing water does.
 
 ### Step 3. Connect: run the graph backward (9 min)
 

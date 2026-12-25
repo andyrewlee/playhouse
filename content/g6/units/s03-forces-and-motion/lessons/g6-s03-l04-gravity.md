@@ -92,23 +92,27 @@ About 8 minutes.
 
 ### The Mountain That Pulled
 
-In the summer of 1774, a small group of people hauled telescopes, a clock and a great many tents up the side of a mountain in Scotland. It rained. It was foggy. They stayed for four months. They had come to weigh the world.
+*Words to know: an astronomer studies the stars and planets; a plumb line is a weight on a string, used to show which way is straight down; an angle is the amount of turn between two lines; a surveyor measures land; dense means having a lot of mass packed into a space; a contour line joins points of the same height on a map.*
 
-The mountain is called Schiehallion, and it stands almost by itself, with sides as even as a tent's. The man in charge was Nevil Maskelyne, the king's astronomer. He wanted to test an idea of Isaac Newton's. If everything with mass pulls on everything else, then it isn't only the Earth that pulls. A mountain must pull too, sideways, by a tiny amount.
+In the summer of 1774, a small group of people hauled telescopes, a clock and a great many tents up the side of a mountain in Scotland. They stayed for four months, in rain and fog. They had come to weigh the world.
 
-How could you ever catch a mountain pulling? With a string.
+The mountain is called Schiehallion, and it stands almost by itself, with sides as even as a tent's. The man in charge was Nevil Maskelyne, the king's astronomer, and he wanted to test an idea of Isaac Newton's. If everything with mass pulls on everything else, then the Earth can't be the only thing that pulls. A mountain must pull too, sideways, by a tiny amount.
 
-A weight on a string is called a plumb line. Builders use one to find out if a wall is straight, because it always hangs toward the center of the Earth. But put it next to a big enough mountain, and it should lean a very little bit toward the mountain. Newton himself had thought about this. He'd decided that a mountain's pull would be too small to measure.
+How could anyone ever catch a mountain pulling? With a string.
 
-The trouble is that you can't see that a string is leaning if you've nothing straight to compare it with. So Maskelyne used the stars, which no mountain can move. On the south side of Schiehallion he measured the angle between his plumb line and certain stars as they passed overhead. Then the whole camp was packed up and carried around to the north side, and he measured the same stars again. If the mountain was pulling the string, it would pull north on one side and south on the other, and the angles wouldn't match.
+Builders use a plumb line to find out whether a wall is straight, because the weight always hangs toward the center of the Earth. Beside a big enough mountain, however, it should lean very slightly toward the mountain. Newton himself had considered this, and had decided that the effect would be too small to measure.
 
-They didn't match. Part of the difference was only because the two camps were in different places on the round Earth, and he could work out how much. When he had taken that away, a few thousandths of a degree were left over. The mountain had pulled.
+There was a further difficulty. You can't tell that a string is leaning unless you have something to compare it with, and near a mountain every string leans. Maskelyne therefore used the stars, which no mountain can move. On the south side of Schiehallion he measured the angle between his plumb line and certain stars as they passed overhead. Then the whole camp was carried around to the north side, where he measured the same stars again. If the mountain was pulling the string, it would pull north on one side and south on the other, and the angles wouldn't match.
 
-Now came the sums. If you know how hard the mountain pulls, and how hard the Earth pulls, and how much mass there is in the mountain, you can work out how much mass there is in the Earth. So somebody had to measure a mountain. Surveyors took thousands of heights all over it, and a mathematician named Charles Hutton had to make sense of them. He had once worked in a coal mine. He joined up all the points of the same height with curved lines, so that the shape of the hill stood out from the page. You have probably seen lines like that on a hiking map. They're called contour lines, and this is one of the first places they were ever used.
+They didn't match. That alone, however, did not prove that Newton was right, because there was another possible cause. The two camps were in different places on the round Earth, so the angles would have differed a little even if the mountain had pulled on nothing. Maskelyne could work out how large that difference should be. When he had taken it away, a few thousandths of a degree were left over, and the shape of the Earth could not explain them. The mountain had pulled.
 
-At last he had an answer. The Earth is nearly twice as dense as the rock of the mountain. That was big news. Some people still believed that the Earth might be hollow. It couldn't be. There had to be something far heavier than ordinary rock deep down inside. Today we know that the center is mostly iron, and that Hutton's number was within about 20 percent of the right one.
+This result made a larger calculation possible. If you know how hard the mountain pulls, how hard the Earth pulls, and how much mass there is in the mountain, you can work out how much mass there is in the Earth. Somebody therefore had to measure a mountain. Surveyors took thousands of heights all over it, and a mathematician named Charles Hutton, who had once worked in a coal mine, had to make sense of them. He joined up all the points of the same height with curved lines, so that the shape of the hill stood out from the page. They are called contour lines, and you have probably seen them on a hiking map. This is one of the first places they were ever used.
 
-There is a story, which may have grown in the telling, that the party on the last night got so lively that the hut burned down. The mountain, as far as anyone knows, went on pulling.
+Hutton found that the Earth is nearly twice as dense as the rock of the mountain. This single number settled a question that nobody could have answered by digging. Some people still believed that the Earth might be hollow. But if the whole Earth is denser than the rock at its surface, then the inside can't be empty, and it can't be ordinary rock either. Something much heavier must lie deep below. Today we know that the center is mostly iron, and that Hutton's number was within about 20 percent of the right one.
+
+It is worth noticing how indirect the whole argument was. Nobody saw the center of the Earth, and nobody saw the string lean. A tiny difference between two angles, once every other cause had been taken away, revealed what lies thousands of miles beneath our feet.
+
+There is a story, which may have grown in the telling, that the party on the last night became so lively that the hut burned down. The mountain, as far as anyone knows, went on pulling.
 
 ## Day 2: Read and explain
 
@@ -122,11 +126,11 @@ There is a story, which may have grown in the telling, that the party on the las
 
 ### Step 2. Read: The Mountain That Pulled (15 min)
 
-**Do:** Take turns reading. Stop at "With a string" and have your child hang a coin on a thread beside a stack of books.
+**Do:** This text is harder than most, so read it twice. Take turns reading. Stop at "With a string" and have your child hang a coin on a thread beside a stack of books. Then your child rereads the paragraph that begins "They didn't match" alone and says what the other cause was.
 
-**Say:** "Are those books pulling on the coin? Why can't we see it?"
+**Say:** "Are those books pulling on the coin? Why can't we see it?" Later: "Nobody dug down to look. How did they know that the Earth isn't hollow?"
 
-**Your child:** May say no. "Does a book have mass? Then what would Newton say?" The pull is there, but it's hundreds of millions of times weaker than the Earth's.
+**Your child:** May say no. "Does a book have mass? Then what would Newton say?" The pull is there, but it's hundreds of millions of times weaker than the Earth's. The two camps were in different places on a round Earth. He took that part away, and something was still left. The whole Earth is denser than its surface rock, so there must be something heavier deep down.
 
 ### Step 3. Connect: three objections (9 min)
 

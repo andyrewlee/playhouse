@@ -84,23 +84,23 @@ About 10 minutes.
 
 ### The Ocean Is Holding the Heat
 
-Two towns lie at about the same distance from the equator. In one, winter means gray rain and an umbrella. In the other, winter means snow up to the windows. The first is beside the ocean. The second is in the middle of the land, a thousand miles from the sea.
+*Words to know: the equator is the imaginary line around the middle of the Earth; the atmosphere is the layer of air around the Earth; carbon dioxide is a gas that is given off when fuel burns; coral is a sea animal that builds reefs; to expand is to take up more room; a satellite is a machine that circles the Earth.*
 
-The difference is water.
+Two towns lie at about the same distance from the equator. In one, winter means gray rain and an umbrella. In the other, it means snow up to the windows. The first town is beside the ocean, and the second is a thousand miles from the sea. Since they receive about the same sunlight, something other than the sun must explain the difference.
 
-Water is one of the most stubborn substances on Earth. To warm a kilogram of water by one degree, you have to put in about four times as much energy as it takes to warm a kilogram of dry air by one degree, and about nine times as much as for a kilogram of iron. All through the summer, sunlight pours into the sea, and the sea warms up only a little. All through the winter it hands the energy back, slowly, to the air above it. The town by the ocean is living next to a giant hot water bottle.
+The explanation is water, which is one of the most stubborn substances on Earth. To warm a kilogram of water by one degree takes about four times as much energy as it takes to warm a kilogram of dry air by one degree, and about nine times as much as for a kilogram of iron. All through the summer, therefore, sunlight pours into the sea, and the sea warms up only a little. All through the winter it hands the energy back, slowly, to the air above it. The town by the ocean is living next to a giant hot water bottle.
 
-You can feel this at the beach. By noon the sand is too hot to walk on. The water has had just the same sun and it still makes you gasp. Go back after dark, and it's the other way around. The sand has gone cold. The sea has hardly changed.
+You can feel the same effect at the beach. By noon the sand is too hot to walk on, while the water, which has had just the same sun, still makes you gasp. After dark the sand has gone cold, but the sea has hardly changed. A substance that is slow to warm is also slow to cool.
 
-Now make the picture bigger. The whole Earth is slowly warming. Gases such as carbon dioxide, mostly from burning coal, oil and gas, are keeping in some of the heat that would otherwise escape into space. When we hear about that, we usually hear about air temperature. But the air has only taken in a small part of the extra energy. According to NASA, about 90 percent of it has gone into the ocean.
+This property has consequences for the whole Earth, which is slowly warming. Gases such as carbon dioxide, mostly from burning coal, oil and gas, are keeping in some of the heat that would otherwise escape into space. Reports about this usually give the temperature of the air, but the air has taken in only a small part of the extra energy. According to NASA, about 90 percent of it has gone into the ocean. A person who looked only at air temperatures would miss most of what has happened.
 
-This has been a sort of favor. If all that heat had stayed in the air, the land would be far hotter than it is. The top few meters of the ocean alone hold as much heat as the whole atmosphere, all the way up to the edge of space.
+In one way the ocean has done us a favor. If all that heat had stayed in the air, the land would be far hotter than it is. The top few meters of the ocean alone hold as much heat as the whole atmosphere, all the way up to the edge of space.
 
-But it isn't a free favor. Water swells very slightly when it warms, and when the water is a whole ocean, "very slightly" is enough to raise the level of the sea. Warm water melts ice from below. It feeds bigger storms. It can harm coral, which can't get up and leave. And because water is so slow to warm, it's just as slow to cool. The heat that has gone in will be coming out for a very long time.
+The favor isn't free, however. Water expands very slightly when it warms, and when the water is a whole ocean, "very slightly" is enough to raise the level of the sea. Warm water also melts ice from below, feeds bigger storms, and can harm coral, which can't move away. And because water is so slow to cool, the heat that has gone in will be coming out for a very long time. The same property that protects us now will make the change harder to undo.
 
-How does anybody know how warm an ocean is? You can't just dip in one thermometer. There are about 4,000 floating robots, called Argo floats, drifting around the world. Every ten days or so, each one sinks to more than a mile deep, then rises, measuring the temperature all the way up. At the surface it radios its numbers to a satellite, and down it goes again.
+How does anybody know how much heat is in an ocean? A single thermometer would not be enough, because the temperature is different from place to place and from the surface to the depths. Instead, about 4,000 floating robots, called Argo floats, are drifting around the world. Every ten days or so, each one sinks to more than a mile deep and then rises, measuring the temperature all the way up. At the surface it sends its numbers to a satellite, and then it goes down again.
 
-Each float asks the question that you asked with your cups. How much matter is there? How much did its temperature change? Then how much energy must have gone in?
+Temperature alone, however, doesn't tell scientists how much energy the ocean has taken in. A small rise in a huge amount of water can require more energy than a large rise in a small amount. So they have to combine two facts: how much water there is, and how much its temperature changed. That is the same reasoning that you used with your cups. The cups were small enough to hold in your hands, and the ocean covers most of the planet, but the question is the same. How much energy must have gone in?
 
 ## Day 2: Read and explain
 
@@ -114,11 +114,11 @@ Each float asks the question that you asked with your cups. How much matter is t
 
 ### Step 2. Read: The Ocean Is Holding the Heat (15 min)
 
-**Do:** Take turns reading. Stop after "a giant hot water bottle".
+**Do:** This text is harder than most, so read it twice. Take turns reading. Stop after "a giant hot water bottle". Then your child rereads the paragraph that begins "Temperature alone" alone and says which two facts scientists need.
 
-**Say:** "What will happen to the hot sand at night? What about the sea?"
+**Say:** "What will happen to the hot sand at night? What about the sea?" Later: "The ocean does us a favor. What does it cost?"
 
-**Your child:** Usually predicts well here. If the part about warming brings up worry, stay with it for a minute. Many people are measuring this carefully and working on it, and measuring is where every fix begins.
+**Your child:** Usually predicts well here. If the part about warming brings up worry, stay with it for a minute. Many people are measuring this carefully and working on it, and measuring is where every fix begins. How much water there is, and how much its temperature changed. The sea rises, ice melts, and the heat will take a very long time to come out again.
 
 ### Step 3. Connect: read the numbers (9 min)
 

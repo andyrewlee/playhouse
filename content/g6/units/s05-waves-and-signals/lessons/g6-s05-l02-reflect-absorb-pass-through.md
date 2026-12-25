@@ -83,23 +83,27 @@ About 10 minutes.
 
 ### The Moth in the Quiet Coat
 
-Night has fallen, and a moth is flying across a clearing. She can't see the bat. But the bat can "see" her, in a way, and it's using sound to do it.
+*Words to know: an echo is a sound that bounces back; to absorb is to take in; a scale here is a tiny flat plate on a moth's wing; a computer model is a program that works out how something should behave; a laboratory is a place for scientific tests; to detect is to notice or discover.*
 
-A bat that's hunting makes short, high squeaks, too high for people to hear. Each squeak is a wave. It races out through the dark, and when it meets a leaf or a branch or a moth, some of it bounces back. The bat listens. From the time that the echo takes, it knows how far away the thing is. From the way the echo sounds, it can tell what it might be. A few quick turns, and the moth is dinner.
+Night has fallen, and a moth is flying across a clearing. She can't see the bat. But the bat can "see" her, in a way, by using sound.
 
-If you were a moth, what would you do about it? Some moths can hear bats coming, and they drop or swerve. But many kinds of moth are completely deaf. They have no idea that there's a bat at all. So how have they lasted for millions of years?
+A hunting bat makes short, high squeaks, too high for people to hear. Each squeak is a wave that races out through the dark, and when it meets a leaf, a branch or a moth, some of it bounces back. From the time that the echo takes, the bat knows how far away the thing is. From the way the echo sounds, it can tell what it might be. A few quick turns, and the moth is dinner.
 
-Think about the three things that can happen to a wave. The squeak that hits the moth can bounce back. That's bad news. It can go right through, but there isn't much chance of that. Or it can be *absorbed*, so that it goes in and never comes out.
+If you were a moth, what would you do about it? Some moths can hear bats coming, and they drop or swerve. But many kinds of moth are completely deaf, and have no idea that there is a bat at all. Since they have lasted for millions of years, they must be protected in some other way.
 
-Scientists at the University of Bristol, in England, looked closely at the wings of a deaf moth from Africa called the cabbage tree emperor. A moth's wings are covered in tiny scales, which come off on your fingers like dust. Each one is thinner than a hair. When the scientists tested a single scale, they found that it shakes most easily at just the kind of high notes that bats use. It's as if it were tuned to them.
+Consider the three things that can happen to a wave when it meets a material. The squeak that hits the moth can bounce back, which is bad news. It can pass right through, but there isn't much chance of that. Or it can be *absorbed*, so that it goes in and never comes out. A deaf moth can't stop the bat from calling, but if its body absorbed enough of the call, there would be less of an echo to hear.
 
-A scale that's shaking is taking energy out of the sound. The energy turns into a very, very small amount of warmth, and it can't go back to the bat. The team's computer model showed that the scales might soak up as much as half of the energy of a bat's call at the right notes. Other moths have a thick coat of fur on their bodies. In laboratory tests, the fur of some kinds took in up to 85 percent of the sound that hit it.
+Scientists at the University of Bristol, in England, tested this idea on a deaf moth from Africa called the cabbage tree emperor. A moth's wings are covered in tiny scales, each one thinner than a hair, which come off on your fingers like dust. When the scientists tested a single scale, they found that it shakes most easily at just the kind of high notes that bats use, as if it were tuned to them.
 
-So these moths are wearing a sort of invisible cloak. It doesn't hide them from eyes. It hides them from ears. A bat would have to get closer before the echo was loud enough to notice. How much that helps on a real night, with a real hungry bat, is something that scientists are still finding out.
+The shaking is important because it takes energy. A scale that is moving has taken that energy out of the sound, and it turns into a very, very small amount of warmth that can't go back to the bat. The team's computer model showed that the scales might soak up as much as half of the energy of a bat's call at the right notes. Other moths have a thick coat of fur on their bodies. In laboratory tests, the fur of some kinds took in up to 85 percent of the sound that hit it.
 
-People are interested for another reason. The foam panels that make a recording studio quiet have to be thick, because of the way that they soak up sound. A moth's scale does its job while being thinner than a sheet of paper. If we could copy it, we might make walls, cars and airplanes quieter without making them heavier.
+These moths, then, are wearing a sort of invisible cloak, which hides them from ears and not from eyes. It doesn't make them impossible to detect. It means that a bat would have to come closer before the echo was loud enough to notice, and a shorter distance gives the bat less time and the moth a better chance.
 
-The answer to a noisy world might be sitting quietly on your porch light.
+How strong is this evidence? The laboratory tests show that the scales and the fur absorb sound. They do not show how many moths are saved by it on a real night, with a real hungry bat. That is a separate question, and scientists are still working on it. A result can be true in the laboratory and still leave us uncertain about how much it matters outside.
+
+People are interested in the moths for another reason. The foam panels that make a recording studio quiet have to be thick, because of the way that they soak up sound. A moth's scale does its job while being thinner than a sheet of paper. If engineers could copy it, they might make walls, cars and airplanes quieter without making them heavier.
+
+They wouldn't need to copy the moth exactly. A bat's squeak is much higher than the sound of traffic, so a scale that is tuned to bats would be tuned to the wrong notes for a bedroom wall. What engineers could borrow is the principle: a thin material that shakes at the notes you want to remove. The answer to a noisy world might be sitting quietly on your porch light.
 
 ## Day 2: Read and explain
 
@@ -113,11 +117,11 @@ The answer to a noisy world might be sitting quietly on your porch light.
 
 ### Step 2. Read: The Moth in the Quiet Coat (15 min)
 
-**Do:** Take turns reading. Stop after "If you were a moth, what would you do about it?"
+**Do:** This text is harder than most, so read it twice. Take turns reading. Stop after "If you were a moth, what would you do about it?" Then your child rereads the paragraph that begins "How strong is this evidence?" alone and says what is known and what isn't.
 
-**Say:** "You can't hear the bat. What sort of coat would help you?"
+**Say:** "You can't hear the bat. What sort of coat would help you?" Later: "Why can't engineers just copy the moth's scale exactly?"
 
-**Your child:** May say black. "Black for *light*. What does the bat use?"
+**Your child:** May say black. "Black for *light*. What does the bat use?" The tests show that the scales and fur take in sound. They don't show how many moths are saved on a real night. The scales are tuned to a bat's high notes, not to traffic.
 
 ### Step 3. Connect: four jobs (9 min)
 

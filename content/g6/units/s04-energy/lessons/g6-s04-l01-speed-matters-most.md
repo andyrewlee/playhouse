@@ -84,25 +84,29 @@ About 10 minutes.
 
 ### The Marquise and the Lead Balls
 
-In Paris, around 1718, there was a girl who asked too many questions. Her name was Émilie, and she loved mathematics. Her mother was horrified and threatened to send her away to a convent. Her father was delighted. He arranged for scientists who came to the house to talk to her about the stars.
+*Words to know: a marquise is a noblewoman, the wife of a marquis; a convent is a house where nuns live; kinetic energy is the energy of motion; momentum is mass multiplied by speed; to translate is to put into another language; an admirer is someone who thinks highly of a person.*
 
-By the age of 12 she could speak six languages. She had lessons in fencing. She was so good with numbers that she won money at cards, and she spent it on books and laboratory equipment. When she married, she became the Marquise du Châtelet, and she turned a big country house into a place for science. It had rooms for experiments and a library of more than 20,000 books.
+In Paris, around 1718, there was a girl named Émilie who loved mathematics and asked too many questions. Her mother was horrified and threatened to send her away to a convent. Her father was delighted, and he arranged for scientists who came to the house to talk to her about the stars.
 
-At that time there was a great argument going on about moving things. Everybody could see that a cannonball has something in it that a rolling pea doesn't. But how do you measure it? Followers of the English scientist Isaac Newton said you should multiply the mass by the speed. Twice as fast, twice as much. Others, following a German named Gottfried Leibniz, said no. You should multiply by the speed *twice*. Twice as fast, *four* times as much.
+By the age of 12 she could speak six languages. She was so good with numbers that she won money at cards, and she spent it on books and laboratory equipment. When she married, she became the Marquise du Châtelet, and she turned a big country house into a place for science, with rooms for experiments and a library of more than 20,000 books.
 
-Both sides were clever, and both sides had pages of arguments. What they needed was a soft floor.
+At that time scientists were having a great argument about moving things. Everybody could see that a cannonball has something in it that a rolling pea doesn't, but they disagreed about how to measure it. Followers of the English scientist Isaac Newton said that you should multiply the mass by the speed, so that an object moving twice as fast has twice as much. Others, following a German named Gottfried Leibniz, said that you should multiply by the speed *twice*. According to them, an object moving twice as fast has *four* times as much.
 
-In the Netherlands, Willem 's Gravesande had been dropping brass balls into clay. The clay kept a record. A gentle landing left a shallow dent, and a hard one left a deep one. Émilie du Châtelet read about his work, saw how important it was and followed it up with heavy lead balls.
+Both sides were clever, and both sides had pages of arguments. But an argument on paper can be perfectly logical and still fail to describe the world. What they needed was a soft floor.
 
-Suppose that Newton's followers were right. A ball that lands twice as fast should make a dent twice as big. But it didn't. The dent was *four* times as big. A ball that landed three times as fast made one nine times as big. The clay had voted, and it had voted for multiplying by the speed twice.
+In the Netherlands, Willem 's Gravesande had been dropping brass balls into clay. The clay kept a record that could be measured: a gentle landing left a shallow dent, and a hard one left a deep one. Émilie du Châtelet read about his work, recognized how important it was, and followed it up with heavy lead balls.
 
-She was a great admirer of Newton. She would later translate his most famous book, the *Principia*, into French, and add her own notes to explain the hard parts. But admiring someone doesn't mean agreeing with everything that is said in their name. She had looked at the evidence, and she said what it showed.
+The experiment was powerful because the two sides predicted different results. If Newton's followers were right, a ball that landed twice as fast should make a dent twice as big. If Leibniz was right, the dent should be four times as big. It was *four* times as big, and a ball that landed three times as fast made one nine times as big. The clay had voted for multiplying by the speed twice.
 
-She finished the translation in 1749, working up to 18 hours a day, and died just afterward, at 42. It was published ten years later. For a long time, it was the only full French translation there was.
+This placed du Châtelet in an interesting position, because she was a great admirer of Newton. She would later translate his most famous book, the *Principia*, into French and add her own notes to explain the hard parts. But admiring someone doesn't mean agreeing with everything that is said in their name. She had looked at the evidence, and she said what it showed.
 
-We now call the thing that they were all arguing about *kinetic energy*. Every engineer who designs a brake, a bicycle helmet or a crash barrier multiplies by the speed twice. So does everyone who sets a speed limit.
+She finished the translation in 1749, working up to 18 hours a day, and died just afterward, at 42. It was published ten years later, and for a long time it was the only full French translation there was.
 
-As for Newton's followers, they weren't foolish. Mass times speed turned out to be useful, too. It's called momentum, and it's a different thing. Sometimes a long argument ends because one side is wrong. And sometimes it ends when somebody drops a ball in the mud, and everyone finds out that they've been talking about two different things.
+What the clay had measured is now called *kinetic energy*, and it matters whenever something has to be stopped. A car that goes twice as fast has four times the energy to get rid of, so its brakes need about four times the distance. Engineers who design brakes, bicycle helmets and crash barriers all have to multiply by the speed twice, and so do the people who set speed limits.
+
+Newton's followers were not foolish, however. Mass times speed also turned out to be useful, and it is now called momentum. It answers a different question about a moving object, and a scientist who studies a collision may need both quantities. The two sides had assumed that there was only one thing to measure, and so each believed that the other must be mistaken.
+
+Some arguments end because one side is wrong. This one ended in a more surprising way. Somebody dropped a ball in the mud, and it slowly became clear that people had been using the same words for two different things.
 
 ## Day 2: Read and explain
 
@@ -116,11 +120,11 @@ As for Newton's followers, they weren't foolish. Mass times speed turned out to 
 
 ### Step 2. Read: The Marquise and the Lead Balls (15 min)
 
-**Do:** Take turns reading. Stop at "What they needed was a soft floor."
+**Do:** This text is harder than most, so read it twice. Take turns reading. Stop at "What they needed was a soft floor." Then your child rereads the paragraph that begins "The experiment was powerful" alone and says what each side predicted.
 
-**Say:** "What could a soft floor tell them that an argument couldn't?"
+**Say:** "What could a soft floor tell them that an argument couldn't?" Later: "Were Newton's followers simply wrong?"
 
-**Your child:** Often gets it at once: "How deep it goes!" "And what's our soft floor?" (The sliding cup.)
+**Your child:** Often gets it at once: "How deep it goes!" "And what's our soft floor?" (The sliding cup.) One side said twice the dent, the other said four times. The clay showed four. Mass times speed is useful too, but it is momentum, which is a different thing.
 
 ### Step 3. Connect: which is worse? (9 min)
 
