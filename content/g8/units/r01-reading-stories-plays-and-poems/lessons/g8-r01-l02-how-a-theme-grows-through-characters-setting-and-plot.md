@@ -122,7 +122,7 @@ When the road began to climb the first long swells of the Divide, Alexandra humm
 
 ### Step 4. Build: the theme bridge across two chairs (12 min)
 
-**Do:** Your child writes the theme on the long strip and tapes it across the two chair backs. Then they fill nine index cards, one for each part of the story: Setting, Characters and Plot for the Beginning, Middle and End, each with a short quote and paragraph number. They tape the cards under the strip like supports, Beginning on the left and End on the right: a theme table you can stand under.
+**Do:** Your child writes the theme on the long strip and tapes it across the two chair backs. Then they fill nine index cards, one for each part of the story: Setting, Characters and Plot for the Beginning, Middle and End, each with three or four words from the story and a paragraph number. They tape the cards under the strip like supports, Beginning on the left and End on the right: a theme table you can stand under.
 
 **Say:** "Each card has to hold the theme up. What does the place force? What does Wes believe or choose? What happens because of it?"
 
@@ -156,7 +156,7 @@ Reread the story together; your child reads Part 2 alone. Then your child does t
 1. A topic. It is one word or idea the story is about. A theme would be a full sentence saying something about it, such as "Hard times force people to give up things they love."
 2. Any one: the pond has "shrunk to a brown eye in a face of cracked mud" (paragraph 1); it has not rained "since the middle of April" (paragraph 1); "Hay's three hundred a ton... If we can even find it" (paragraph 2). The drought means they can't feed and water the whole herd, so they must sell.
 3. He believes loving her means keeping her: "Not Penny" (paragraph 7), and hiding her so "she couldn't go on the trailer" (paragraph 9).
-4. The well running dry (paragraph 10), or Penny getting thin, "ribs showed under her red coat like the ridges of a washboard" (paragraph 12). His way of loving her is hurting her and the family.
+4. The well running dry (paragraph 10), or Penny getting thin, "ribs showed under her red coat like the ridges of a washboard" (paragraph 12). His way of loving her is hurting her and the family. Also accept Dad's words at the pen (paragraph 13), if your child says that Wes can no longer pretend.
 5. It names the theme's problem in plain words: love alone can't give Penny what she needs. It makes Wes see that keeping her is not the same as caring for her, which leads to his choice at the sale.
 6. The sale barn shows everyone giving up things they love ("watching cattle their grandfathers had built go through the ring," paragraph 14), so Wes's loss is shared. Mrs. Tafoya's river, "where the springs still ran" (paragraph 15), is the place where Penny can have what Wes couldn't give her, so letting her go is the loving choice.
 7. For example: "Wes hides the heifer he raised so she won't be sold."

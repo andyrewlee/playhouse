@@ -112,7 +112,7 @@ The different accidents of life are not so changeable as the feelings of human n
 
 ### Step 3. Match: lay the story cards under the myth cards (9 min)
 
-**Do:** Lay the seven myth cards in a row. Your child writes a story card for each match they find in Ninety-Two, with a quote and paragraph number, and lays it under its myth card. Any story card that has no match goes in a separate pile to the side.
+**Do:** Lay the seven myth cards in a row. Your child writes a story card for each match they find in Ninety-Two, with a few words from the story and a paragraph number, and lays it under its myth card. Any story card that has no match goes in a separate pile to the side.
 
 **Say:** "Who is Icarus here? Who is Daedalus? What are the wings, the sun, the fall?"
 

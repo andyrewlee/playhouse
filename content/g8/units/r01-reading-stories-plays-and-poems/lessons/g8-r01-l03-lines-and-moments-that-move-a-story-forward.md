@@ -143,7 +143,7 @@ Ere I had finished this reply, my soul began to expand, to exult, with the stran
 
 ### Step 4. Topple: the domino chain (10 min)
 
-**Do:** Your child stands up five or six dominoes, books or boxes in a row and sticks one line or moment on each, in the order where each one causes the next. Then they push the first one. Next, pull out one domino from the middle and push again.
+**Do:** Your child stands up five or six dominoes, books or boxes in a row and sticks one line or moment on each, in the order where each one causes the next. (On small dominoes, write numbers and lay the notes in front.) Then they push the first one. Next, pull out one domino from the middle and push again.
 
 **Say:** "Show me how each line knocks over the next. Now, which one did you pull, and why did the chain stop there?"
 

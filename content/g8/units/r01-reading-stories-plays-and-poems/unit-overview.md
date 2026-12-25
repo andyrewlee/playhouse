@@ -6,7 +6,7 @@ This unit asks your child to read the way a strong high school reader does: weig
 
 Every lesson has original stories, poems, a play and production notes written for it, so no library trip is needed. Your child reads part of each one aloud and reads more and more alone, which builds toward reading stories, plays and poems at the high end of the grades 6 to 8 range independently by the end of the year.
 
-Plan on two sessions of about 40 minutes for each lesson: day 1 teaches, day 2 practices. With 7 lessons, the unit takes about three to four weeks alongside a math lesson each day. Keep reading for fun every day too: the questions from these lessons work with any book, show or movie.
+Plan on two sessions of about 40 minutes for each lesson: day 1 teaches, day 2 practices. If your quiet time is half an hour, stop at the end of any step and go on from there tomorrow. With 7 lessons, the unit takes about three to four weeks alongside a math lesson each day. Keep reading for fun every day too: the questions from these lessons work with any book, show or movie.
 
 ## Lessons at a glance
 

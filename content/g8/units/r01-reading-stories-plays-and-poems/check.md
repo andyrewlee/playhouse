@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 7, over two sittings of about 40 minutes, then two longer ones on other days: about 75 minutes for M3 and 75 for M4. Sit side by side and call it a reading conversation, not a test.
+Do the check after lesson 7, over two sittings of about 50 minutes (or four short ones: stop after items 4, 9 and 14), then two longer ones on other days: about 75 minutes for M3 and 75 for M4. Items 1 to 18 are spoken, side by side. Call it a reading conversation, not a test.
 
 - **Print:** [the texts your child reads](/printables/g8/printables/checks/g8-r01-check-texts.pdf).
 - **Before you start:** read the story The Blue Moon, the myth Baucis and Philemon, the play scene The Man in the Gray Coat, the production notes and the poem Recipe for Storm Chili (all below) yourself. The printed story has its paragraphs numbered 1 to 22.
@@ -187,6 +187,8 @@ M4. (RL.8.3 and RL.8.2) **Writing about what you read.** On another day, with th
 #### Scoring M4
 
 *For you, not your child.* Read the piece twice and give three scores. If you can't decide between two, give the lower one.
+
+**With a pencil.** You don't have to write essays yourself to mark one. Draw a line under the one sentence that says what the whole piece is about. Circle the words that come from the story. Put a star by every sentence that says what the author does, or what the circled words show. One line, circles from two or three places and a star near most circles is a 3. Circles with hardly any stars is a 2: it retells.
 
 **Ideas and order**
 

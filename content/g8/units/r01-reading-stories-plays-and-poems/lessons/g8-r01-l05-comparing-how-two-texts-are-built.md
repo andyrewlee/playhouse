@@ -126,7 +126,7 @@ On 16 July mate reported in the morning that one of crew, Petrofsky, was missing
 
 ### Step 4. Circle: the poem laid out in a loop (9 min)
 
-**Do:** Your child lays the string in a circle on the table and sets the three stanzas around it in order, so the end of stanza 3 lands next to the start of stanza 1. Then they underline, in the second color, the words that stanza 1 and stanza 3 share.
+**Do:** Your child lays the string in a circle on the table and sets the three stanzas around it in order, so the end of stanza 3 lands next to the start of stanza 1. Then they underline the words that stanza 1 and stanza 3 share.
 
 **Say:** "What's the same in the first and last stanzas? What's different? Why does the last line land right back at the start?"
 
