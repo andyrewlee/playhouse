@@ -22,7 +22,7 @@ Climates can change, and Earth's is warming now, mostly because people burn coal
 
 About 8 minutes.
 
-- A flashlight, squared paper (or a page your child rules into 1 centimeter squares), a pencil and tape.
+- A flashlight (with a phone light, shine it through a short cardboard tube, or the spot has no edge to trace), squared paper (or a page your child rules into 1 centimeter squares), a pencil and tape.
 - A globe or a ball, and a world map if you have one.
 - Copy this table. Temperatures are averages for the whole month, day and night. Rain includes melted snow.
 

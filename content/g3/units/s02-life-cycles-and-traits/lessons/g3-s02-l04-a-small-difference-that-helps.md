@@ -23,6 +23,7 @@ About 12 minutes.
 - 2 full sheets of newspaper with lots of small print and few pictures.
 - Cut 30 squares, about 2 centimeters wide, from another sheet of the same newspaper, all from parts with small print. Cut 30 the same size from plain white paper.
 - Tape one full sheet flat to the table. This is the field.
+- No newspaper at home? Free store flyers with small print work, or gift wrap with a small, busy pattern. Use the same paper for the field and for the 30 squares.
 - A clock that counts seconds, paper and a pencil.
 - For the game: a die and a coin.
 

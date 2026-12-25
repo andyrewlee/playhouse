@@ -10,7 +10,7 @@ Set up the rain gauge early in the unit, so that it has time to catch something.
 
 **Standards:** 3-ESS2-1
 
-**You need:** a clear container with straight sides and a flat bottom, such as a jar, a ruler, tape, a heavy flowerpot or bricks, paper
+**You need:** a clear container with straight sides and a flat bottom, such as a jar (plastic if it may freeze, because ice can crack glass), a ruler, tape, a heavy flowerpot or bricks, paper
 
 Tape the ruler upright on the outside of the container, with the zero level with the inside of the bottom. Stand it in the open, away from trees and roofs, and wedge it so that the wind can't tip it. Each day at log time, your child reads the depth, writes it down and empties it.
 

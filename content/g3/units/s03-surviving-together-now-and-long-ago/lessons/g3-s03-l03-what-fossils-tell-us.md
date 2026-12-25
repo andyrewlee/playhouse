@@ -20,7 +20,7 @@ Think of coming home to an empty kitchen. There's a bowl with a little milk, a w
 
 About 12 minutes.
 
-- Play dough or salt dough (mix 2 cups of flour, 1 cup of salt and about 3/4 cup of water), enough for 6 flat pieces the size of your palm.
+- Play dough or salt dough (mix 2 cups of flour, 1 cup of salt and about 3/4 cup of water), enough for 6 flat pieces the size of your palm. If it sticks to what you press, dust the dough with a little flour. Salt dough isn't for eating, and it can make a dog very sick.
 - Things to press: a shell or a piece of pasta shaped like one, a leaf with thick veins, a key, a toy animal's foot, a fork, a coin.
 - A cloth to hide things behind, paper and a pencil.
 - For Step 4, before you begin: press a shell and a fish shape drawn with a toothpick into one flat piece. Press a leaf and a toy animal's foot into another. Stack them, leaf piece on top, with a sheet of paper between.
