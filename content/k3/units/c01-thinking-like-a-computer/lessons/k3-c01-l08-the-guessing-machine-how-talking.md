@@ -74,8 +74,8 @@ On day 2, play Catch the Guessing Machine (below), then go on the Alive or Not A
 
 **What is on the page (with answers):**
 
-1. Twinkle, twinkle, little... Circle what comes next. (pictures: car, star, cake)
-2. Draw a line between the pictures that rhyme. (left: star (picture), moon (picture), boat (picture); right: goat (picture), car (picture), spoon (picture))
+1. Twinkle, twinkle, little... Circle what comes next. (pictures: car, star, cake) Answer: star.
+2. Draw a line between the pictures that rhyme. (left: star (picture), moon (picture), boat (picture); right: goat (picture), car (picture), spoon (picture)) Answer: star and car, moon and spoon, boat and goat.
 3. Draw something that is not alive, like a robot or a phone.
 
 ## Questions to ask

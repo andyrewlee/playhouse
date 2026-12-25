@@ -76,8 +76,8 @@ On day 2, play Robot Sorting Teacher (below). Then do the worksheet. The app's t
 
 **What is on the page (with answers):**
 
-1. Sort the examples for the robot: Fruit or Toys. (groups: Fruit / Toys; cards: apple picture, car picture, banana picture, teddy picture)
-2. The robot only looks at color and shape. Circle the toy it might put with the apples. (pictures: ball, banana, car)
+1. Sort the examples for the robot: Fruit or Toys. (groups: Fruit / Toys; cards: apple picture, car picture, banana picture, teddy picture) Answer: Fruit: apple, banana. Toys: car, teddy.
+2. The robot only looks at color and shape. Circle the toy it might put with the apples. (pictures: ball, banana, car) Answer: ball.
 3. Draw one more example to teach the robot.
 
 ## Questions to ask

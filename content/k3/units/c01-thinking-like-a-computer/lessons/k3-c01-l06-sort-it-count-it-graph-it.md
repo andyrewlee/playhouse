@@ -78,7 +78,7 @@ On day 2, play Snack Data (below). Then do the worksheet. The app's graph screen
 1. Count the 4 apples and write 4
 2. Count the 2 bananas and write 2
 3. Count the 6 grapes and write 6
-4. Which fruit has the most? Circle it. (pictures: apple, banana, grapes)
+4. Which fruit has the most? Circle it. (pictures: apple, banana, grapes) Answer: grapes.
 5. Make a picture graph: draw one square for each toy in 2 groups.
 
 ## Questions to ask

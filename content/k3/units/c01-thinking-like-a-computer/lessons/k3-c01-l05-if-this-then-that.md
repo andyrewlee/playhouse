@@ -75,8 +75,8 @@ On day 2, play Sorting Machine (below). Then do the worksheet. The app's sorting
 
 **What is on the page (with answers):**
 
-1. If this happens, then what do you need? Draw a line. (left: rain (picture), night (picture), snowflake (picture); right: lamp (picture), hat-winter (picture), umbrella (picture))
-2. Rule: if it is red, it goes in Red. If not, Not red. (groups: Red / Not red; cards: apple picture, banana picture, strawberry picture, frog picture)
+1. If this happens, then what do you need? Draw a line. (left: rain (picture), night (picture), snowflake (picture); right: lamp (picture), hat-winter (picture), umbrella (picture)) Answer: rain and umbrella, night and lamp, snowflake and winter hat.
+2. Rule: if it is red, it goes in Red. If not, Not red. (groups: Red / Not red; cards: apple picture, banana picture, strawberry picture, frog picture) Answer: Red: apple, strawberry. Not red: banana, frog.
 3. If it is sunny, then I ... Draw it.
 
 ## Questions to ask

@@ -75,10 +75,10 @@ On day 2, play Bug on the Grid (below). Then do the worksheet. In the app's debu
 
 **What is on the page (with answers):**
 
-1. Grow a plant: seed, fire, plant. Circle the bug. (pictures: seed, fire, plant)
-2. Brush teeth: toothbrush, teeth, cake. Circle the bug. (pictures: toothbrush, teeth, cake)
-3. The carrot is 2 squares to the right. Bunny path: →  ↓   Circle the bug. Draw the right arrow.
-4. Draw the fix: what does a seed really need?
+1. Grow a plant: seed, fire, plant. Circle the bug. (pictures: seed, fire, plant) Answer: fire.
+2. Brush teeth: toothbrush, teeth, cake. Circle the bug. (pictures: toothbrush, teeth, cake) Answer: cake.
+3. The carrot is 2 squares to the right. Bunny path: →  ↓   Circle the bug. Draw the right arrow. Answer: circle ↓ and draw →.
+4. Draw the fix: what does a seed really need? Answer: water (soil or sun are fine too).
 
 ## Questions to ask
 

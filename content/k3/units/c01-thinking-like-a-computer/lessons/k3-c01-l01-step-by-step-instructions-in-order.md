@@ -77,8 +77,8 @@ On day 2, play Robot, Fetch! (below) for a few rounds. Then do the worksheet. In
 
 **What is on the page (with answers):**
 
-1. Grow a plant. Cut out the cards and glue them in order. (groups: 1 First / 2 Next / 3 Last; cards: plant picture, seed picture, water picture)
-2. Getting dressed: what goes on first? Circle it. (pictures: shoe, sock)
+1. Grow a plant. Cut out the cards and glue them in order. (groups: 1 First / 2 Next / 3 Last; cards: plant picture, seed picture, water picture) Answer: seed, water, plant.
+2. Getting dressed: what goes on first? Circle it. (pictures: shoe, sock) Answer: sock.
 3. Brushing teeth: draw the last step.
 
 ## Questions to ask

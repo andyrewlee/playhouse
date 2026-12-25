@@ -76,7 +76,7 @@ On day 2, play Loop Hop to Ten (below). Then do the worksheet. Some app grids on
 **What is on the page (with answers):**
 
 1. Count the 6 claps and write 6
-2. Clap, jump, clap, jump, clap... What comes next? Circle it. (pictures: jump, clap, sleep)
+2. Clap, jump, clap, jump, clap... What comes next? Circle it. (pictures: jump, clap, sleep) Answer: jump.
 3. Loop: jump 3 times.  Draw a line for each jump: \_\_\_\_\_\_\_\_\_\_\_\_
 4. Draw a pattern: circle, square. Repeat it 3 times.
 

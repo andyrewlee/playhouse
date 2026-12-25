@@ -73,10 +73,10 @@ On day 2, play Tape Grid Bunny (below). Then do the worksheet. The app's grids w
 
 **What is on the page (with answers):**
 
-1. Match each arrow to its word. (left: ↑, →, ↓, ←; right: right, up, left, down)
-2. Bunny path: → → ↓   How many steps? \_\_\_\_
-3. Bunny path: ↑ ↑ ↑ → →   How many steps? \_\_\_\_
-4. Draw 3 squares in a row: bunny, empty, carrot. Draw the arrows.
+1. Match each arrow to its word. (left: ↑, →, ↓, ←; right: right, up, left, down) Answer: ↑ up, → right, ↓ down, ← left.
+2. Bunny path: → → ↓   How many steps? \_\_\_\_ Answer: 3.
+3. Bunny path: ↑ ↑ ↑ → →   How many steps? \_\_\_\_ Answer: 5.
+4. Draw 3 squares in a row: bunny, empty, carrot. Draw the arrows. Answer: → →.
 
 ## Questions to ask
 
