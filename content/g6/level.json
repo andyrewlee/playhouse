@@ -22,7 +22,7 @@
       "id": "g6-ready-01",
       "prompt": "Write: In a garden bed there are 6 tomato plants and 9 pepper plants. 'Tell me the ratio of tomato plants to pepper plants three ways. Then tell me the ratio of pepper plants to all the plants. Say one of them as a sentence that starts with For every.'",
       "lookFor": "6:9, 6 to 9 and 6/9 (2:3 in simplest form is fine too). Pepper plants to all the plants is 9:15 (or 3:5). A sentence such as 'For every 2 tomato plants there are 3 pepper plants.' Names the plants in the same order as the numbers.",
-      "ifNotYet": "Go back to the Grade 6 unit 'Ratios and rates', lesson 1 (What a ratio is). Grab a handful of beans in two colors and take turns saying the ratio both ways, always naming the colors before the numbers.",
+      "ifNotYet": "Go back to the Grade 6 unit 'Ratios and rates', lesson 1 (What a ratio is). Grab a handful of beans and coins and take turns saying the ratio both ways, always naming the things before the numbers.",
       "standards": [
         "6.RP.A.1"
       ]

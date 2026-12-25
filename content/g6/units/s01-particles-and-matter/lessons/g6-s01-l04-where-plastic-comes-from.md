@@ -181,7 +181,7 @@ Bring the hardened shapes to the table, but keep the reading out of sight. Quest
 
 **You need:** 12 small household objects in a bag, paper, a timer
 
-On your turn, pull out an object. You have one minute to trace it back to a natural resource, saying every step you know: "toothbrush, nylon, small molecules, oil." You score 1 point for each true step. The other players may call "Skip!" if they can name a step that you left out, and they steal a point for it. Before your minute starts, you may put the object back and draw another, but then you must keep the second. If nobody is sure, look it up together. First to 15 points wins.
+On your turn, pull out an object. You have one minute (or no clock, if anyone thinks better without one) to trace it back to a natural resource, saying every step you know: "toothbrush, nylon, small molecules, oil." You score 1 point for each true step. The other players may call "Skip!" if they can name a step that you left out, and they steal a point for it. Before you start, you may put the object back and draw another, but then you must keep the second. If nobody is sure, look it up together. First to 15 points wins.
 
 ### Button Factory (10 min)
 

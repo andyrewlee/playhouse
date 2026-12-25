@@ -4,7 +4,7 @@
 
 Do the check a few days after lesson 4. It takes 40 minutes to over an hour, one-on-one, so plan on two days (items 1 to 5, then 6 to 10).
 
-- Tell your child that they may draw, act things out or do sums on paper for any item.
+- Tell your child that they may draw, act things out or do sums on paper for any item. There is no clock, so they may check an answer as often as they like.
 - Have ready: paper, a pencil and grid paper. Copy the tables for items 1, 2 and 7 onto paper first.
 - Read each item in your own voice, and show the numbers as you say them.
 - When your child says that energy was "lost" or "used up", ask "Where to?" once. If they can tell you, it counts.

@@ -52,7 +52,7 @@ About 10 minutes.
 
 **Do:** Measure 100 milliliters of warm water into one cup and 100 of cool into another. Take both temperatures. Your child predicts what the mixture will be. Pour them together, stir and read.
 
-**Say:** "Write your guess to the nearest degree. No hedging."
+**Say:** "Write your best guess to the nearest degree. It's allowed to be wrong."
 
 **Your child:** Some add the two temperatures together, and get 65 °C. Ask, "Would mixing two cups of 45 degree water give you 90?" The answer is close to halfway, and often a degree lower. (The cup took a little.)
 

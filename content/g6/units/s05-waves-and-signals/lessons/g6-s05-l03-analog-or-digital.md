@@ -43,7 +43,7 @@ About 10 minutes.
 
 ### Step 1. Hook: a message in light (6 min)
 
-**Do:** Sit across a dim room from each other. First, send a number from 1 to 10 by how *bright* you make a flashlight, using your fingers over the lens. Your child guesses the number. Then send another number by *blinking* that many times.
+**Do:** Sit across a room from each other, with the curtains drawn. (A small lamp can stay on.) First, send a number from 1 to 10 by how *bright* you make a flashlight, using your fingers over the lens. Your child guesses the number. Then send another number by *blinking* that many times.
 
 **Say:** "Which way would you trust, if it was the number of a hospital room?"
 
@@ -51,7 +51,7 @@ About 10 minutes.
 
 ### Step 2. Copy: the smooth line (12 min)
 
-**Do:** Your child traces your mountain line quickly, in one go, in about 5 seconds. Take away the original. They trace the copy, then the copy of the copy, until there are 6. Lay number 6 over the original.
+**Do:** Your child traces your mountain line quickly, in one go, in about 5 seconds. Take away the original. They trace the copy, then the copy of the copy, until there are 6. Lay number 6 over the original. Wobbles are what you're after here. A child who can't bear to hurry can trace with the other hand.
 
 **Say:** "Trace what you *see*, wobbles and all. How far off do you think the last one will be?"
 

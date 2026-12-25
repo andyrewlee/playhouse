@@ -28,7 +28,7 @@ About 12 minutes.
 - A small flashlight or phone light. If it has its own reflector, tape a small piece of wax paper over the front, so that the light spreads out.
 - Foil, white paper, a bowl about 15 centimeters wide, tape, a clear glass that you can fill with water and, if you have one, a magnifying glass.
 - 20 sheets of plain white paper, cut in half.
-- A room that you can make dark, with 3 meters of clear space, and a paper "ship" for the far wall.
+- A room that you can make dim, with 3 meters of clear floor, and a paper "ship" for the far wall. If your child sees poorly in the dark, leave a small lamp on, and keep it on for every test.
 - Look at the table in step 2 before you begin.
 
 ## Questions to ask
@@ -43,7 +43,7 @@ About 12 minutes.
 
 ### Step 1. Hook: save the ship (5 min)
 
-**Do:** Make the room dark. Turn on the covered flashlight and point it at the paper ship 3 meters away. Then turn the light to the side, so that hardly any of it reaches the ship.
+**Do:** Dim the room. Turn on the covered flashlight and point it at the paper ship 3 meters away. Then turn the light to the side, so that hardly any of it reaches the ship.
 
 **Say:** "You're the lighthouse keeper, and there's a storm. You can't have a brighter lamp. What *can* you do?"
 
@@ -200,7 +200,7 @@ One player is the customer and secretly shares 6 beans among three criteria that
 
 **You need:** a flashlight, a watch, paper
 
-Each person designs a flash pattern for their own lighthouse, 6 seconds long. In a dark room, take turns to be the ship. Can you tell whose light it is? If two are too much alike, how would you fix them?
+Each person designs a flash pattern for their own lighthouse, 6 seconds long. In a dim room, take turns to be the ship. Can you tell whose light it is? If two are too much alike, how would you fix them?
 
 ## Connect to life
 

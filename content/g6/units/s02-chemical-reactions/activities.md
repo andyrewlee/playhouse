@@ -26,7 +26,7 @@ But anyone may challenge a mark. The challenger says which property would settle
 
 **Standards:** MS-PS1-5
 
-**You need:** beans in three colors, index cards
+**You need:** three or four kinds of beans, or paper squares marked with letters, index cards
 
 Write these on cards with some numbers left out, and have an answer list ready: 2 H₂ + O₂ → __ H₂O (2). CH₄ + __ O₂ → CO₂ + 2 H₂O (2). N₂ + __ H₂ → 2 NH₃ (3). 2 H₂O₂ → 2 H₂O + __ O₂ (1). C + O₂ → __ CO₂ (1). __ CO + O₂ → 2 CO₂ (2).
 

@@ -27,13 +27,13 @@ About 10 minutes.
 - Baking soda: 2 level teaspoons for the bowl. For the bottle, weigh out 8 grams, which is a little less than 2 level teaspoons.
 - A digital kitchen scale that reads to 1 gram.
 - Safety glasses for everyone, and a towel.
-- Dough in three colors and toothpicks, as in the molecule lesson: 1 black, 4 white, 4 red.
+- Dough and toothpicks, as in the molecule lesson: 1 black ball marked C, 4 small white ones marked H and 4 red ones marked O.
 - **Never cap or seal this mixture in a bottle or jar.** It makes gas, and the gas has to have somewhere to go. Keep balloons away from children under 8.
 
 ## Questions to ask
 
 - **Warm-up:** "If a dog eats a one-pound dinner, how much more does it weigh one minute later?" (One pound.)
-- **Ask, don't tell:** "Where could it have gone?" "Is there anything in that balloon that we can't see? Does it weigh something?" "Count the reds before. Count them after. What do you notice?"
+- **Ask, don't tell:** "Where could it have gone?" "Is there anything in that balloon that we can't see? Does it weigh something?" "Count the oxygens before. Count them after. What do you notice?"
 - **If your child is stuck:** Take the dough molecules apart on a tray with sides. "Has anything left the tray?"
 - **When they get it right:** "So why does a rusty nail weigh more than a clean one?" "What would you say to someone who tells you a candle disappears?"
 - **Come back to it:** On trash day, ask, "When this garbage rots, where will its atoms go?"
@@ -192,9 +192,9 @@ Your child may use dough or pencil dots for any problem. Counting on fingers is 
 
 ### Balance Sheet (15 min)
 
-**You need:** dough balls or beans in three colors (12 of each), 8 cards
+**You need:** three kinds of beans, or paper squares marked H, O and C (12 of each), 8 cards
 
-Write one molecule on each card: H₂, H₂, O₂, O₂, CO₂, H₂O, H₂O, CH₄. Shuffle, and lay three cards face up as the "before". Each player takes the beans for all three and has two minutes to regroup them into *new* molecules, any that they can name. Every bean you use scores 1 point and every bean left over costs 2, and a molecule that was already there doesn't count. Before the clock starts, each player may swap one of the three cards for the top card of the deck, but the swap changes it for everybody. Most points after four rounds wins.
+Write one molecule on each card: H₂, H₂, O₂, O₂, CO₂, H₂O, H₂O, CH₄. Shuffle, and lay three cards face up as the "before". Each player takes the beans for all three and has two minutes, or longer if you all agree, to regroup them into *new* molecules, any that they can name. Every bean you use scores 1 point and every bean left over costs 2, and a molecule that was already there doesn't count. Before you start, each player may swap one of the three cards for the top card of the deck, but the swap changes it for everybody. Most points after four rounds wins.
 
 ### The Heavier Rust (5 min, then a week)
 

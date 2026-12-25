@@ -119,7 +119,7 @@
       "id": "g6-s05-check-m1",
       "prompt": "Say: 'A lighthouse sends flashes: long, short, short. Is that code analog or digital, and why does it still work in a light fog? What does fog do to the light? What would brighter light change, the amplitude or the frequency?'",
       "lookFor": "Digital, because there are only a few fixed choices, so it can be read even when it's dim. The fog reflects (scatters) and absorbs some of the light. Brighter means a larger amplitude.",
-      "ifNotYet": "Revisit g6-s05-l01 to g6-s05-l03. Send flashes through wax paper across a dark room, and ask the questions one at a time.",
+      "ifNotYet": "Revisit g6-s05-l01 to g6-s05-l03. Send flashes through wax paper across a dim room, and ask the questions one at a time.",
       "standards": [
         "MS-PS4-1",
         "MS-PS4-2",

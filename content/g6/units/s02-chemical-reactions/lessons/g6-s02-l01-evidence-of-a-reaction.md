@@ -59,7 +59,7 @@ About 9 minutes if you print the cards, 10 if you write them, plus one step two 
 
 **Say:** "Which of these made something new? Hold on to your answer. I'm going to try to change your mind."
 
-**Your child:** Picks B, C and D, because they fizzed or changed color. Argue with each: "C is green now. But is there a new green thing, or are blue and yellow just mixed?" "D fizzed. Where was that gas before I dropped the salt in?" (It was already in the soda water.)
+**Your child:** Picks B, C and D, because they fizzed or changed color. (If your child can't see blue and yellow turn green, tell them. The question is the same.) Argue with each: "C is green now. But is there a new green thing, or are blue and yellow just mixed?" "D fizzed. Where was that gas before I dropped the salt in?" (It was already in the soda water.)
 
 ### Step 4. Test: question the leftovers (8 min)
 
@@ -183,7 +183,7 @@ Clear the table of cups and reading. If a question asks for evidence, one strong
 
 **You need:** paper slips, two or more people, a coin
 
-Write 12 changes on slips, such as *bread toasting*, *wax melting*, *a banana going brown*, *salt in soup*, *milk going sour*. Draw a slip and toss the coin. Heads means you argue that it IS a reaction, and tails that it ISN'T, whatever you really believe. You get one minute and must use properties. Then the other player gets thirty seconds to answer you. Vote honestly: who was right? The side with the truth scores 1 point. But if you were given the wrong side, you may say "I withdraw" before you start and score 1 point for explaining why. First to 5 wins.
+Write 12 changes on slips, such as *bread toasting*, *wax melting*, *a banana going brown*, *salt in soup*, *milk going sour*. Draw a slip and toss the coin. Heads means you argue that it IS a reaction, and tails that it ISN'T, whatever you really believe. You get one minute and must use properties. Then the other player gets thirty seconds to answer you. (Leave out the clock if it hurries anyone.) Vote honestly: who was right? The side with the truth scores 1 point. But if you were given the wrong side, you may say "I withdraw" before you start and score 1 point for explaining why. First to 5 wins.
 
 ### Penny Laundry (10 min)
 

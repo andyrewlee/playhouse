@@ -22,8 +22,8 @@ About 10 minutes.
 
 - A strip of kitchen foil about 28 centimeters long and 2 centimeters wide, and scissors.
 - Table salt, sugar, a dark plate and a magnifying glass (or a phone camera zoomed all the way in).
-- Play dough or soft candies in three colors, and about 20 toothpicks. Roll 8 white balls the size of a pea, and 6 red and 3 black the size of a grape.
-- Two more lumps of dough in different colors, for salt.
+- Play dough or soft candies in three colors, and about 20 toothpicks. Roll 8 white balls the size of a pea, and 6 red and 3 black the size of a grape. Scratch H, O or C into each with a toothpick, so nobody has to tell them apart by color.
+- Two more lumps of dough in different colors, for salt. Make the sodium balls smaller. They are in real salt, too.
 - Paper and colored pencils.
 
 ## Questions to ask
@@ -42,11 +42,11 @@ About 10 minutes.
 
 **Say:** "Before you start: how many cuts would it take to get down to a piece one atom wide? Write down your guess."
 
-**Your child:** Usually guesses thousands, or a million. By hand they'll manage about 8 cuts before the piece is a speck. Then tell them the answer: about 30 cuts in all. "Only 22 more! How can that be?" Let them wonder. (Halving shrinks things fast. Ten cuts make a piece about 1,000 times smaller, so thirty cuts make it about a billion times smaller.)
+**Your child:** Usually guesses thousands, or a million. (Say that most people are far off.) By hand they'll manage about 8 cuts before the piece is a speck. Then tell them the answer: about 30 cuts in all. "Only 22 more! How can that be?" Let them wonder. (Halving shrinks things fast. Ten cuts make a piece about 1,000 times smaller, so thirty cuts make it about a billion times smaller.)
 
 ### Step 2. Look: what shape is a grain? (7 min)
 
-**Do:** Ask for a prediction first. Then sprinkle a pinch of salt on one side of the dark plate and sugar on the other, and look at both through the magnifier.
+**Do:** Ask for a prediction first. Then sprinkle a pinch of salt on one side of the dark plate and sugar on the other, and look at both through the magnifier, under a bright lamp.
 
 **Say:** "They're both white and crunchy. Up close, will the grains be the same shape?"
 
@@ -108,7 +108,7 @@ For most of history, atoms were an argument. Clever people said that they must e
 
 **Say:** "Which is which? How can you tell without the label?"
 
-**Your child:** Usually knows water. For the others, ask "Count for me. How many of each color?" and let them write the formula from the model.
+**Your child:** Usually knows water. For the others, ask "Count for me. How many of each kind?" and let them write the formula from the model.
 
 ### Step 2. Read: The Smallest Movie Star (16 min)
 
@@ -147,7 +147,7 @@ Put the models and the reading away. Let your child work from memory first, and 
 7. H₂O is water and H₂O₂ is hydrogen peroxide. Theo says they must behave the same because they have the same two elements. Is he right? Explain.
 8. Draw a repeating pattern, at least 4 by 4, for a made-up crystal that has two green atoms for every one yellow atom. Then write what the formula would be, using G and Y.
 
-**Answer key:** 1. An atom is a single particle of an element; a molecule is two or more atoms joined together. 2. 3 atoms: 1 carbon and 2 oxygen. 3. NH₃. 4. 45 (12 + 22 + 11). 5. One oxygen joined to two hydrogens, with a key. 6. Salt isn't made of separate molecules. It is a repeating pattern of sodium and chlorine, so each half is a smaller piece of the same pattern. 7. No. A different number of atoms makes a different molecule, with different properties. 8. Any pattern that repeats with twice as many green as yellow, such as rows of green, green, yellow; G2Y (or YG2). In a pattern that stops at an edge the count may be off by one or two, and that is fine if the repeat is right.
+**Answer key:** 1. An atom is a single particle of an element; a molecule is two or more atoms joined together. 2. 3 atoms: 1 carbon and 2 oxygen. 3. NH₃. 4. 45 (12 + 22 + 11). 5. One oxygen joined to two hydrogens, with a key. 6. Salt isn't made of separate molecules. It is a repeating pattern of sodium and chlorine, so each half is a smaller piece of the same pattern. 7. No. A different number of atoms makes a different molecule, with different properties. 8. Any pattern that repeats with twice as many green as yellow, such as rows of green, green, yellow, in colors or in letters; G2Y (or YG2). In a pattern that stops at an edge the count may be off by one or two, and that is fine if the repeat is right.
 
 ## If your child needs more support
 

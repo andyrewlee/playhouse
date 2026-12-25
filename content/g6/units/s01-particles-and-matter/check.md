@@ -5,9 +5,10 @@
 Do the check a few days after lesson 4, when the details have had time to fade. It takes 40 minutes to over an hour, one-on-one, so plan on two days (items 1 to 5, then 6 to 10).
 
 - Say what it's for: "I want to find out which ideas have stuck, so we know what to look at again."
-- Have ready: play dough in two or three colors, toothpicks, a capped plastic bottle, paper, a pencil and a ruler. Copy the numbers in item 4 onto paper first.
+- Have ready: play dough (small balls for hydrogen and big ones for carbon, whatever the color), toothpicks, a capped plastic bottle, paper, a pencil and a ruler. Copy the numbers in item 4 onto paper first.
 - Read each item in your own voice. Your child may draw or build any answer.
-- After an answer, ask "What makes you say that?" once, whether it was right or wrong.
+- After an answer, ask "What makes you say that?" once, whether it was right or wrong. Tell your child beforehand that you'll ask it every time, so it doesn't sound like "You're wrong."
+- There is no clock. A child who checks an answer three times may.
 - Mark each item on the record sheet: **Got it** (right, with a reason that uses particles where it should), **Almost** (right with one hint, or no reason) or **Not yet**.
 - **Ready to move on:** 8 or more of 10 marked Got it, and no skill with two of its items marked Not yet. The code after each item, such as MS-PS1-1, names the skill it tests. For a skill that isn't there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then ask only that item again on a new day.
 

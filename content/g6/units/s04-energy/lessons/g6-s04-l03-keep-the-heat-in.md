@@ -49,7 +49,7 @@ About 10 minutes.
 
 ### Step 2. Brief: what exactly is the job? (9 min)
 
-**Do:** Together, write the brief. *Who* is it for? *What must it do?* (Two criteria with numbers, such as "The water loses no more than 6 °C in 15 minutes." That is a drop of 11 °F.) *What are the limits?* (Only what's on the table, 10 minutes to build, light enough for one hand.) *What about other people and nature?* (Can it be used again? What happens to it in the end?)
+**Do:** Together, write the brief. *Who* is it for? *What must it do?* (Two criteria with numbers, such as "The water loses no more than 6 °C in 15 minutes." That is a drop of 11 °F.) *What are the limits?* (Only what's on the table, a building time you both agree on, light enough for one hand.) *What about other people and nature?* (Can it be used again? What happens to it in the end?)
 
 **Say:** "If I came back in an hour, how would I know if you'd done it?"
 

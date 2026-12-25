@@ -66,7 +66,7 @@ About 10 minutes.
 
 **Say:** "Give me numbers only. We'll have opinions later."
 
-**Your child:** May root for a favorite and read its thermometer kindly. Take a reading together now and then: "What do we both see?" If one foams over, write that down. It's data.
+**Your child:** May root for a favorite and read its thermometer kindly. Take a reading together now and then: "What do we both see?" If they check a number twice and it comes half a minute late, write down the real time. That is still good data. If one foams over, write that down. It's data.
 
 ### Step 4. Combine: version 4 (11 min)
 
@@ -170,11 +170,11 @@ Put away the tables from Days 1 and 2. Your child will need scrap paper to compa
 
 - Test only two versions, and combine them into a third.
 - You read the thermometer and they do the recording, so that their attention stays on the table.
-- Color each row's best number green, and write what caused it on a sticky note beside it.
+- Circle each row's best number, and write what caused it on a sticky note beside it.
 
 ## If your child is ready for more
 
-- Graph temperature against time for all four versions on one set of axes, in four colors. What does the graph show that the table doesn't?
+- Graph temperature against time for all four versions on one set of axes, with a label at the end of each line. What does the graph show that the table doesn't?
 - Run the winner three times. Find the mean and the spread. How sure are you now?
 - "What would you have to change if this had to be made for a thousand people?" (Cost, shipping, wet weather, small children.)
 

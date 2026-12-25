@@ -44,7 +44,7 @@ About 10 minutes.
 
 **Do:** Draw a line on paper and mark off 20 feet: "A car going 20 miles an hour needs about this much road to brake." Your child marks where a car at 40 would stop, and then one at 60.
 
-**Say:** "Put your marks down. We'll come back to them at the end, and nobody's allowed to rub them out."
+**Say:** "Put your marks down. We'll come back to them at the end. If you change your mind, add a new mark and keep the old one too."
 
 **Your child:** Usually marks 40 and 60. Say nothing about whether that's right. "How sure are you, from 1 to 10?"
 
@@ -66,7 +66,7 @@ About 10 minutes.
 
 ### Step 4. Graph: straight or curved? (10 min)
 
-**Do:** Give your child these cleaned-up numbers to plot, both on one page. Speeds 1, 2, 3, 4 with energies 1, 4, 9, 16. Masses 1, 2, 3, 4 with energies 1, 2, 3, 4.
+**Do:** Give your child these cleaned-up numbers to plot, both on one page, with a name at the end of each line. Speeds 1, 2, 3, 4 with energies 1, 4, 9, 16. Masses 1, 2, 3, 4 with energies 1, 2, 3, 4.
 
 **Say:** "Which line would you worry about more, if you were a crash helmet?"
 
@@ -74,7 +74,7 @@ About 10 minutes.
 
 ### Step 5. Record: back to the road (6 min)
 
-**Do:** Return to the line from step 1. Your child works out the right marks and draws them in a new color. (20 miles an hour: 20 feet. 40: 80 feet. 60: 180 feet.)
+**Do:** Return to the line from step 1. Your child works out the right marks and draws them as double lines. (20 miles an hour: 20 feet. 40: 80 feet. 60: 180 feet.)
 
 **Say:** "What would you tell somebody who's just learned to drive?"
 

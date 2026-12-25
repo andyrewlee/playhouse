@@ -10,9 +10,9 @@ The first two are short, and they work well on a day when you've no time for a w
 
 **Standards:** MS-PS3-1
 
-**You need:** grid paper, two colors of pencil, two dice
+**You need:** grid paper, pencils, two dice
 
-Each player outlines a 12 by 12 field on grid paper. On your turn, roll both dice and choose which one is *mass* and which is *speed*. The energy is mass × speed × speed. Color that many squares on your field. So a 2 and a 5 can be 2 × 5 × 5 = 50 or 5 × 2 × 2 = 20.
+Each player outlines a 12 by 12 field on grid paper. On your turn, roll both dice and choose which one is *mass* and which is *speed*. The energy is mass × speed × speed. Shade that many squares on your field. So a 2 and a 5 can be 2 × 5 × 5 = 50 or 5 × 2 × 2 = 20.
 
 You'd always take the big one, wouldn't you? But you have to fill *exactly* 144. If a roll takes you past it either way, you lose the turn. So go fast at first, and then choose with care. After 10 turns each, whoever is closest to 144 wins.
 
@@ -28,7 +28,7 @@ You'd always take the big one, wouldn't you? But you have to fill *exactly* 144.
 
 **You need:** paper, a pencil, a timer, a room full of ordinary things
 
-One player does something small and quick: shuts a drawer, bounces a ball, winds up a toy, strums a rubber band. The other has 30 seconds to write the energy's story, from where it was *before* to where it ended up. You score 1 point for each correct step ("breakfast, muscles, stretched band, moving band, sound, warmth"). The doer may add one step that was missed and score 2. Before each round, the detective may choose "expert", which means no pencil and double points. Play six rounds.
+One player does something small and quick: shuts a drawer, bounces a ball, winds up a toy, strums a rubber band. The other has 30 seconds (or a full minute, if that's kinder) to write or sketch the energy's story, spelled any way at all, from where it was *before* to where it ended up. You score 1 point for each correct step ("breakfast, muscles, stretched band, moving band, sound, warmth"). The doer may add one step that was missed and score 2. Before each round, the detective may choose "expert", which means no pencil and double points. Play six rounds.
 
 **Make it easier:** Use the three words *stored*, *moving* and *warmth* on cards and put them in order.
 

@@ -7,7 +7,7 @@ Do the check a few days after lesson 4. It takes 40 minutes to over an hour, one
 - Tell your child that you're interested in the *because*: "A short answer with a good reason beats a long one without."
 - Have ready: paper, a pencil and two coins. Copy the tables for items 3 and 5 onto paper first.
 - Read each item in your own voice. Pointing, drawing arrows and acting it out with coins all count as answers.
-- If your child says that something was "hit harder", ask "How do you know?" once. That one question shows you whether they've got the idea.
+- If your child says that something was "hit harder", ask "How do you know?" once. That one question shows you whether they've got the idea. Ask it after some right answers too, so it doesn't sound like "You're wrong." There is no clock.
 - Mark each item on the record sheet: **Got it** (right, with a reason), **Almost** (right with one hint, or no reason) or **Not yet**.
 - **Ready to move on:** 8 or more of 10 marked Got it, and no skill with two of its items marked Not yet. The code after each item, such as MS-PS2-1, names the skill it tests. For a skill that isn't there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then ask only that item again on a new day.
 

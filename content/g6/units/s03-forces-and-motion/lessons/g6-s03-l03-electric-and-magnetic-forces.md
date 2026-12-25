@@ -21,6 +21,7 @@ The two are related. When electric charge *moves*, it makes a magnetic field. Wr
 About 12 minutes.
 
 - A bar magnet or a strong fridge magnet (too big to swallow), and a small compass. If you have no compass, stroke a sewing needle 30 times in one direction with the magnet and float it on a slice of cork in a bowl of water.
+- Choose which end of the needle you'll both follow. It's often painted red. If red is hard for your child to see, learn it another way: it is the end that points north when no magnet is near.
 - A long iron nail or bolt, about 2 meters of thin insulated copper wire with the last 2 centimeters of plastic stripped off each end (an adult's job), and one new 1.5 volt D or AA battery.
 - Tape, about 30 small steel paper clips, a balloon or a plastic comb, and paper.
 - **Safety:** use one small battery only, and never anything plugged into the wall. Connect it for no more than 10 seconds at a time, because the wire and the battery get warm. Keep magnets away from phones and from small children, and balloons away from children under 8, who can choke on them.
@@ -179,7 +180,7 @@ The compass map, the nail and the reading all go away first. Your child may draw
 
 **You need:** the electromagnet, 30 paper clips, two bowls, a timer
 
-The clips are the jewels, and one bowl is the vault. On your turn you have three lifts. Before each one, choose how many turns of wire to use: 10 turns are quick to wrap, 30 take time, and your whole turn, wrapping included, must fit into 2 minutes. Lift the clips, swing them over to your bowl and cut the power to drop them. Any that fall on the way are lost to the other player. No battery connection may last more than 10 seconds. Most jewels after two turns each wins.
+The clips are the jewels, and one bowl is the vault. On your turn you have three lifts. Before each one, choose how many turns of wire to use: 10 turns are quick to wrap, 30 take time, and your whole turn, wrapping included, must fit into 2 minutes. (Allow 4 if hurrying spoils the fun.) Lift the clips, swing them over to your bowl and cut the power to drop them. Any that fall on the way are lost to the other player. No battery connection may last more than 10 seconds. Most jewels after two turns each wins.
 
 ### Field Treasure Hunt (10 min)
 

@@ -64,7 +64,7 @@ About 10 minutes.
 
 ### Step 4. Solve: land the egg (17 min)
 
-**Do:** Zip each egg in a bag. Drop one from 50 centimeters onto newspaper on a hard floor, so everyone sees what the problem is. Then your child has 10 minutes to build a landing pad *or* a wrapper, using only the materials on the list. Test it from 50 centimeters, then from 1 meter.
+**Do:** Zip each egg in a bag. Drop one from 50 centimeters onto newspaper on a hard floor, so everyone sees what the problem is. Then your child has about 10 minutes to build a landing pad *or* a wrapper, using only the materials on the list. (A careful builder can finish it later and test it tomorrow.) Test it from 50 centimeters, then from 1 meter.
 
 **Say:** "The floor will push the egg as hard as the egg pushes the floor. You can't change that. So what can you change?"
 
@@ -155,7 +155,7 @@ Put the reading and drawings away. An arrow counts as an answer whenever it show
 
 - Stay with palms and rubber bands until "same size, opposite way" is automatic. Leave the truck and the bicycle for another week.
 - Use one sentence frame for every example: "___ pushes ___, so ___ pushes ___."
-- Color the two objects differently, and draw each arrow in the color of the thing that feels it.
+- Give each object a letter, and write that letter beside the arrow for the force it feels.
 
 ## If your child is ready for more
 

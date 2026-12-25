@@ -32,7 +32,7 @@ Each player secretly draws a heating or cooling curve for a story: "A chocolate 
 
 Read the stories aloud. The one who read the graph gets 1 point for each slope and each flat part they explained in a way that makes sense, even if it isn't the story that was meant. The one who drew it gets 2 points if there was a flat part with a good reason. Play three rounds.
 
-**Make it easier:** Give a choice of three stories for each graph.
+**Make it easier:** Give a choice of three stories for each graph, and leave out the clock.
 
 **Make it harder:** Add a place where the heat is turned down but not off.
 

@@ -6,7 +6,7 @@ How does information travel? Your child starts by catching waves on strips of pa
 
 After that comes the question of messages. They copy a drawing over and over in two ways, and see one fall apart while the other survives. In the last lesson, they are the judge. They test four designs for a lighthouse and choose between them with a scoring table, not a hunch.
 
-The unit takes four weeks at one lesson a week, with three days of about 45 minutes each, and some extra days for the project and the check. Two of the lessons need a dark room, so plan those for an evening or a room with good curtains.
+The unit takes four weeks at one lesson a week, with three days of about 45 minutes each, and some extra days for the project and the check. Two of the lessons need a dim room, so plan those for an evening or a room with good curtains. A small lamp can stay on for a child who sees poorly in the dark.
 
 **Safety.** Never shine a bright light into anybody's eyes. Don't use lasers. Keep loud sounds away from ears, and take the phone out of the box before you turn it up.
 

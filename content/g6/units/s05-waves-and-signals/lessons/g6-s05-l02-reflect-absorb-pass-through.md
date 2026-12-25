@@ -22,7 +22,7 @@ With sound, hard smooth surfaces reflect and soft bumpy ones absorb. That's why 
 
 About 10 minutes.
 
-- A flashlight (or a phone light), a small mirror and a room that you can make dark.
+- A flashlight (or a phone light), a small mirror and a room that you can make dim. It needn't be black: leave a small lamp on if your child sees poorly in the dark, and clear the floor.
 - White paper, black paper, foil, wax paper, a clear plastic bag, a thick book and a dish towel.
 - A shoebox with a lid, and a phone or small alarm clock that can play a steady sound.
 - Lining for the box: a towel, foil, bubble wrap, cardboard.
@@ -41,7 +41,7 @@ About 10 minutes.
 
 ### Step 1. Hook: hit the target (6 min)
 
-**Do:** Make the room dark. Stick a paper target on the wall *behind* your child. Give them the flashlight and the mirror. They have to light up the target without turning around to face it.
+**Do:** Dim the room. Stick a paper target on the wall *behind* your child. Give them the flashlight and the mirror. They have to light up the target without turning around to face it.
 
 **Say:** "The light has to go somewhere. Tell me its path."
 
@@ -162,7 +162,7 @@ Put the flashlight away. Drawings with arrows are as good as sentences for any o
 
 ## If your child is ready for more
 
-- Put a red, a green and a black object under a flashlight covered with red plastic. What changes? Explain it with *absorb* and *reflect*.
+- Put a red, a green and a black object under a flashlight covered with red plastic. Which look bright now, and which look dark? Explain it with *absorb* and *reflect*.
 - Find where the angles match: draw the path of light into and out of a mirror, and measure both.
 - "Design a coat that hides you from a bat *and* from a flashlight."
 
@@ -191,7 +191,7 @@ The bat wears the blindfold and says "ping". Each moth nearby must answer "pong"
 
 ### Light Maze (15 min)
 
-**You need:** 3 small mirrors or pieces of foil on stiff card, books, a flashlight, a dark room
+**You need:** 3 small mirrors or pieces of foil on stiff card, books, a flashlight, a dim room
 
 Build a maze out of books on the floor. Send the light from the start to the target with as few mirrors as you can. For a challenge, one piece of wax paper must be somewhere in the path. What does it cost you?
 
