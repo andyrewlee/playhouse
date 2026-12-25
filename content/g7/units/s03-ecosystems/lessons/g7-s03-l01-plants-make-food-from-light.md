@@ -86,23 +86,25 @@ About 10 minutes.
 
 ### The Mouse, the Mint and the Light
 
+*Words to know: a minister here is a church leader; a sprig is a small stem with leaves; to restore is to bring back to a good state; algae are simple living things, mostly in water, that make food from light; a molecule is a group of atoms joined together; a variable is something that can change in an experiment.*
+
 In the 1770s, in England, a minister named Joseph Priestley liked to do experiments with air. At the time most people thought of air as one plain thing, like water. Priestley wasn't so sure.
 
-He took a glass jar, turned it upside down, and shut a burning candle under it. After a while the candle went out. If he put a mouse in the air that was left, the mouse couldn't live in it. Something in the air had been spoiled, or used up. That was odd enough. But there was a bigger puzzle behind it. Every fire and every animal on Earth had been spoiling the air for as long as there had been fires and animals. So why was there any good air left?
+When he turned a glass jar upside down over a burning candle, the candle went out after a while, and a mouse couldn't live in the air that was left. Something in the air had been spoiled, or used up. This led him to a bigger puzzle. Fires and animals had been spoiling the air for as long as there had been fires and animals. Why, then, was there any good air left? Something must be restoring it.
 
-Priestley tried putting a sprig of mint into the spoiled air. He thought it might die, as the mouse had. It grew. He left it for days, and then he tried a candle in that air again. It burned. The mint had mended the air.
+Priestley put a sprig of mint into the spoiled air. He thought it might die, as the mouse had, but it grew. After some days he tried a candle in that air again, and it burned. The mint had mended the air.
 
-It was a wonderful result, and other people wanted to repeat it. Some of them could, and some couldn't. Even Priestley's own plants sometimes seemed to make air worse and not better. This is an uncomfortable place for a scientist to be. When an experiment works on some days and not on others, something is different between those days, and you haven't noticed what it is.
+It was a wonderful result, and other people wanted to repeat it. Some of them could, and some couldn't. Even Priestley's own plants sometimes seemed to make air worse and not better. This is an uncomfortable place for a scientist to be. It would be dishonest to report only the successful experiments, and it would be careless to abandon the idea because of the unsuccessful ones. When an experiment works on some days and not on others, something is different between those days, and you haven't noticed what it is.
 
-The person who noticed was a Dutch doctor named Jan Ingenhousz. In the summer of 1779 he took a house in the country near London and did hundreds of experiments in a few months. He put leaves under water and watched for bubbles. He saw that plenty came from the green parts in sunshine. In the dark, none did. He tried warmth without light, and that did nothing. It was the light. And only the green parts could do it. Roots, flowers and fruit spoiled the air all day long, and at night so did the leaves.
+The person who noticed was a Dutch doctor named Jan Ingenhousz. In the summer of 1779 he took a house in the country near London and did hundreds of experiments in a few months. When he put leaves under water in sunshine, plenty of bubbles came from the green parts. In the dark, none did. Sunshine is warm as well as bright, however, so either the light or the warmth might have been responsible. To separate the two variables, he tried warmth without light, and that did nothing. It was the light. He also found that only the green parts could mend the air. Roots, flowers and fruit spoiled it all day long, and at night so did the leaves.
 
-That explained the bad days. A plant in a sunny window mends the air. The same plant in a dim corner breathes like a mouse.
+That explained the bad days. A plant in a sunny window mends the air, while the same plant in a dim corner breathes like a mouse. The successful and unsuccessful experiments had never really contradicted each other, because they had been carried out under different conditions.
 
-After that, the pieces came one by one. Others found that the plants were taking in carbon dioxide, and that water was used as well. The gas that let the candle burn was named oxygen. It took until the 20th century to answer one last question: does the oxygen come from the carbon dioxide or from the water? Both have oxygen in them. In 1941 scientists gave tiny green algae water that was made with a slightly heavier kind of oxygen, so that they could follow it. The heavier kind turned up in the bubbles. The oxygen you breathe was once water, taken apart in something green.
+After that, the pieces came one by one. Others found that plants were taking in carbon dioxide, and that water was used as well. The gas that let the candle burn was named oxygen. One last question had to wait until the 20th century. Carbon dioxide and water both contain oxygen, so which of them does the gas come from? Examining the bubbles couldn't settle the question, because oxygen from either source looks exactly the same. In 1941 scientists gave tiny green algae water that was made with a slightly heavier kind of oxygen, so that they could follow it. The heavier kind turned up in the bubbles. The oxygen you breathe was once part of water, taken apart in something green.
 
-Not all of it came from forests, either. About half of the oxygen made on Earth each year comes from the sea, most of it from drifting living things too small to see.
+That green thing need not have been a tree. About half of the oxygen made on Earth each year comes from the sea, most of it from drifting living things too small to see.
 
-So look at a plant on a windowsill. It's sitting perfectly still. But it's pulling a gas out of the air, splitting water, and using light that left the sun about eight minutes ago to build sugar out of the pieces. It has been doing this in plain sight the whole time, and people lived beside plants for thousands of years before anyone found out.
+A plant on a windowsill seems to be doing nothing at all. In fact it is pulling a gas out of the air, splitting water, and using light that left the sun about eight minutes ago to build sugar out of the pieces. People lived beside plants for thousands of years before anyone found this out. The evidence had been in plain sight the whole time. What had been missing was an investigator who asked why some experiments had failed, and who then changed one variable at a time until the explanation appeared.
 
 ## Day 2: Read and explain
 
@@ -116,11 +118,11 @@ So look at a plant on a windowsill. It's sitting perfectly still. But it's pulli
 
 ### Step 2. Read: The Mouse, the Mint and the Light (16 min)
 
-**Do:** Take turns. Stop after "you haven't noticed what it is."
+**Do:** This text is harder than most, so read it twice. Take turns. Stop after "you haven't noticed what it is." Then your child rereads the paragraph that begins "The person who noticed" alone and names the two things that he had to tell apart.
 
-**Say:** "What could be different between the good days and the bad days? How would you find out?"
+**Say:** "What could be different between the good days and the bad days? How would you find out?" Later: "Why did the last question need a heavier kind of oxygen?"
 
-**Your child:** Has just done this very experiment, so give them a chance to be Ingenhousz. Many will say "light" with some pride.
+**Your child:** Has just done this very experiment, so give them a chance to be Ingenhousz. Many will say "light" with some pride. Sunshine brings both light and warmth, so he tried warmth alone. All oxygen looks the same, so the heavier kind was a way to follow the oxygen from the water.
 
 ### Step 3. Build: run the film backward (10 min)
 

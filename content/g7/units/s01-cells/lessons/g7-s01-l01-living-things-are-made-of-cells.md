@@ -80,23 +80,23 @@ About 10 minutes.
 
 ### The Cloth Seller's Little Animals
 
-In 1665 an Englishman named Robert Hooke published a book that made people gasp. He had built a microscope and drawn what he saw through it: a flea as long as your arm from elbow to fingertips, the eye of a fly, the edge of a razor that turned out not to be so sharp after all. In one drawing he showed a thin slice of cork, the bark of a tree. It was full of tiny empty boxes. Hooke called them pores, or cells.
+*Words to know: a microscope makes tiny things look larger; a lens is a curved piece of glass that bends light; a pore is a tiny opening; to confirm is to check and show that something is true; an exception is a case that doesn't follow a rule; a virus is a tiny germ that can copy itself only inside a cell.*
 
-He had given biology its most famous word, but he didn't know what he had found. Cork is dead. Its cells had died long before, and only their walls were left. Hooke was looking at the empty rooms of a house after everyone had moved out.
+In 1665 an Englishman named Robert Hooke published a book that made people gasp. He had built a microscope and drawn what he saw through it: a flea as long as your arm from elbow to fingertips, the eye of a fly, the edge of a razor that turned out not to be so sharp after all. One drawing showed a thin slice of cork, the bark of a tree, which was full of tiny empty boxes. Hooke called them pores, or cells.
 
-The first person to see who lived in such rooms wasn't a professor. Antonie van Leeuwenhoek sold cloth in the Dutch town of Delft. He had not been to a university. What he had was patience, sharp eyes, and a way of making tiny, very good lenses that he kept to himself. His microscopes were only a few inches long, just one bead of glass held in a metal plate, and the best ones made things look more than 200 times bigger.
+He had given biology its most famous word without knowing what he had found. The cells in cork had died long before, and only their walls were left. Hooke was looking at the empty rooms of a house after everyone had moved out.
 
-In 1674 he took some cloudy water from a lake near his town and held a little of it up to one of those lenses. The water was alive. Tiny creatures were swimming in it, far too small for anyone to have seen before. He called them little animals. We would call most of them single-celled living things.
+The first person to see who lived in such rooms wasn't a professor. Antonie van Leeuwenhoek sold cloth in the Dutch town of Delft, and he had not been to a university. What he had was patience, sharp eyes, and a way of making tiny, very good lenses that he kept to himself. His microscopes were only a few inches long, each with a single bead of glass held in a metal plate, but the best ones made things look more than 200 times bigger.
 
-He wrote long letters about them to the Royal Society in London, the club of the leading scientists of the day. In 1676 he told them about more: tiny living things in rain water, in well water, in water with pepper in it. Many readers thought he must be mistaken. How could there be whole animals too small to see? The Society did the right thing. It didn't take his word for it, and it didn't laugh him off. It had people try to see them too. It took several attempts, but at last they saw the little animals for themselves. One of the people who confirmed it was Robert Hooke. In 1680 the cloth seller was made a Fellow of the Royal Society. He never went to a single meeting.
+In 1674 he took some cloudy water from a lake near his town and held a little of it up to one of those lenses. Tiny creatures were swimming in it, far too small for anyone to have seen before. He called them little animals. We would call most of them single-celled living things.
 
-He kept looking. In 1683 he scraped the white stuff from between his own teeth, mixed it with water, and found more little animals moving there.
+He described them in long letters to the Royal Society in London, the club of the leading scientists of the day, and in 1676 he reported more of them in rain water, in well water, and in water with pepper in it. Many readers thought he must be mistaken. The Society was in a difficult position. If it simply believed him, it might be spreading an error. If it simply laughed at him, it might be rejecting a discovery because of who had made it. It did neither. It had people try to see the creatures for themselves. This took several attempts, but at last they succeeded, and one of the people who confirmed the result was Robert Hooke. In 1680 the cloth seller was made a Fellow of the Royal Society, although he never went to a single meeting.
 
-Still, seeing cells in cork, and tiny swimmers in a pond, isn't the same as knowing that *everything* alive is made of cells. That idea took more than 150 years. Better microscopes came. People looked at leaves, roots, blood, skin and muscle, and wherever they looked, they found cells. In the late 1830s two German scientists put it into words: Matthias Schleiden for plants, and Theodor Schwann for animals. In the 1850s others, among them Robert Remak and Rudolf Virchow, argued that cells don't appear out of nothing. Every cell comes from another cell.
+Seeing cells in cork, however, and tiny swimmers in a pond, isn't the same as knowing that *everything* alive is made of cells. That claim is much larger, and it needed much more evidence. As microscopes improved, people looked at leaves, roots, blood, skin and muscle, and wherever they looked, they found cells. In the late 1830s two German scientists put the idea into words: Matthias Schleiden for plants, and Theodor Schwann for animals. In the 1850s others, among them Robert Remak and Rudolf Virchow, argued that cells don't appear out of nothing. Every cell comes from another cell.
 
-That last idea is stranger than it sounds. It means that every cell in your hand came from a cell before it, and that one from a cell before it, back and back without a break, for billions of years. You are the newest part of a very long line.
+That last idea is stranger than it sounds. It means that every cell in your hand came from a cell before it, and that one from a cell before it, without a break, for billions of years. You are the newest part of a very long line.
 
-Nobody has checked every living thing on Earth. Nobody could. But for more than 150 years people have been looking for something alive that has no cells at all. (Viruses aren't made of cells, but they can't copy themselves without getting inside a cell, so most biologists don't count them as fully alive.) The day somebody finds an exception, the textbooks will change. So far, the little rooms are always there.
+How certain is cell theory? Nobody has checked every living thing on Earth, and nobody could, so it hasn't been proved in the way that a sum is proved. Its strength comes from something else. For more than 150 years, people have had every chance to find something alive that has no cells, and nobody has. (Viruses aren't made of cells, but they can't copy themselves without getting inside one, so most biologists don't count them as fully alive.) A theory that could easily have been shown to be wrong, and never has been, deserves our confidence. If somebody finds an exception, the textbooks will have to change. So far, the little rooms are always there.
 
 ## Day 2: Read and explain
 
@@ -110,11 +110,11 @@ Nobody has checked every living thing on Earth. Nobody could. But for more than 
 
 ### Step 2. Read: The Cloth Seller's Little Animals (17 min)
 
-**Do:** Take turns by paragraph. Stop after "Many readers thought he must be mistaken."
+**Do:** This text is harder than most, so read it twice. Take turns by paragraph. Stop after "Many readers thought he must be mistaken." Then your child rereads the paragraph that begins "How certain is cell theory?" alone and says why scientists trust it without checking everything.
 
-**Say:** "You are the Royal Society. A cloth seller says pond water is full of invisible animals. What do you do?"
+**Say:** "You are the Royal Society. A cloth seller says pond water is full of invisible animals. What do you do?" Later: "What was wrong with simply believing him? What was wrong with laughing at him?"
 
-**Your child:** May say "believe him" or "ignore him". Ask, "What could you do that would settle it?" Then read on to find out what they did.
+**Your child:** May say "believe him" or "ignore him". Ask, "What could you do that would settle it?" Then read on to find out what they did. For more than 150 years people could have found a living thing with no cells, and nobody has. Believing him might have spread an error, and laughing might have thrown away a discovery.
 
 ### Step 3. Connect: three claims, three pieces of evidence (8 min)
 

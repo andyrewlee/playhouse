@@ -85,23 +85,25 @@ About 10 minutes, plus cleaning up.
 
 ### New Skin for Hassan
 
+*Words to know: a refugee is a person who has had to leave their country to be safe; an infection is an illness caused by germs; a protein is a large molecule that does a job in a cell; a surgeon is a doctor who operates; a stem cell is a cell that can go on dividing and making new cells; a laboratory is a place for scientific work.*
+
 In 2015 a seven-year-old boy named Hassan lay in a hospital in Germany with almost no skin.
 
-His family had come from Syria as refugees. Hassan had been born with a rare illness. In most people, the outer layer of skin is held to the layer below by proteins that work like tiny hooks. In Hassan the instructions for one of those proteins had a mistake in them, so the layers came apart. A small bump could raise a blister. Then an infection set in, and he lost most of the outer skin on his body. His doctors tried everything they knew, and none of it worked.
+His family had come from Syria as refugees, and Hassan had been born with a rare illness. In most people, the outer layer of skin is held to the layer below by proteins that work like tiny hooks. In Hassan the instructions for one of those proteins had a mistake in them, so the layers came apart, and even a small bump could raise a blister. Then an infection set in, and he lost most of the outer skin on his body. His doctors tried everything they knew, and none of it worked.
 
-People don't often think of skin as an organ. It doesn't beat or breathe or think. But it is the largest one you have, and it does a dozen jobs at once. It keeps water in and germs out. It feels heat, touch and pain. It cools you by sweating. It is made of several tissues: an outer sheet of cells packed tight like tiles, a tougher layer below that is full of blood vessels and nerves, and fat under that. When it is gone, the systems behind it are in danger too. The blood loses water and salt. Germs can walk right in.
+People don't often think of skin as an organ, because it doesn't beat or breathe or think. But it is the largest one you have, and it does a dozen jobs at once. It keeps water in and germs out. It feels heat, touch and pain, and it cools you by sweating. It can do so many jobs because it is made of several tissues: an outer sheet of cells packed tight like tiles, a tougher layer below that is full of blood vessels and nerves, and fat under that. When skin is lost, the systems behind it are in danger too. The blood loses water and salt. Germs can walk right in.
 
-His doctors asked for help from a scientist in Italy named Michele De Luca. For years De Luca had been growing skin in his laboratory. He began with a patch of Hassan's skin that wasn't blistered, about half a square inch, smaller than a postage stamp. From it he took living cells.
+His doctors asked for help from a scientist in Italy named Michele De Luca, who had been growing skin in his laboratory for years. De Luca began with a patch of Hassan's skin that wasn't blistered, about half a square inch, smaller than a postage stamp. From it he took living cells.
 
-Then he and his team did two remarkable things. First they gave the cells a correct copy of the instructions they were missing. They used a virus to carry it in, because getting inside cells is what viruses are good at. Next they fed the cells and let them divide. One cell became two, two became four. Skin cells do something wonderful when you give them the right conditions: they join up, side by side, and make a sheet. The scientists had started with separate cells, and now they had a tissue.
+These cells carried the same mistake as all the others, so simply growing more of them would have produced more skin that came apart. He and his team therefore began with the instructions. They gave the cells a correct copy of the one they were missing, and used a virus to carry it in, because getting inside cells is what viruses are good at. Only then did they feed the cells and let them divide. One cell became two, and two became four. Under the right conditions, skin cells join up side by side and make a sheet. The scientists had started with separate cells, and now they had a tissue.
 
-They grew sheet after sheet, enough to cover most of a boy. The sheets were sent to Germany, and in several operations surgeons laid them over Hassan's arms and legs, his back and his chest. About four fifths of the outer layer of his skin was new.
+They grew enough sheets to cover most of a boy. In several operations, surgeons in Germany laid them over Hassan's arms and legs, his back and his chest. About four fifths of the outer layer of his skin was new.
 
-And then his body did what no laboratory could. Blood vessels underneath fed the sheets. The new cells took hold, with their hooks in place this time. Some of them were stem cells, the kind that go on dividing and making new skin for years. The skin became part of him.
+What happened next was something that no laboratory could do. A sheet of outer skin can't survive by itself, because it has no blood supply. But blood vessels in the layer underneath fed the sheets, and the new cells took hold, with their hooks in place this time. Some of them were stem cells, which go on dividing and making new skin for years. The scientists had supplied one tissue, and Hassan's body joined it to the others to make an organ again.
 
-The scientists waited before they told the world. They wanted to be sure that it would last. Almost two years later, the skin was still strong. It healed after small cuts, like anyone's. Hassan was back at school, and he was playing soccer.
+The scientists waited before they told the world, because skin that looked healthy after a month might still have failed after a year. Almost two years later, it was still strong, and it healed after small cuts, like anyone's. Hassan was back at school, and he was playing soccer.
 
-It was one boy, and one treatment, and nobody can promise that it will work for every patient. But think about the steps. A set of instructions was put right inside a cell. The cells made a tissue. The tissue joined others to make an organ again. And because that organ was working, all the rest of him could work too.
+It was one boy and one treatment, and nobody can promise that it will work for every patient. What the case does show very clearly is how the levels of a body depend on each other. The illness began with one mistake in the instructions inside a cell, and it ended by threatening a whole person. The cure traveled along the same path. The instructions were corrected, the cells made a tissue, the tissue became part of an organ, and because that organ was working, all the rest of him could work too.
 
 ## Day 2: Read and explain
 
@@ -115,11 +117,11 @@ It was one boy, and one treatment, and nobody can promise that it will work for 
 
 ### Step 2. Read: New Skin for Hassan (16 min)
 
-**Do:** Take turns by paragraph. This is a story about a very sick child that ends well, so tell your child that before you begin if they need to know. Stop after "Germs can walk right in."
+**Do:** This text is harder than most, so read it twice. Take turns by paragraph. This is a story about a very sick child that ends well, so tell your child that before you begin if they need to know. Stop after "Germs can walk right in." Then your child rereads the paragraph that begins "These cells carried the same mistake" alone and says why the order of the steps mattered.
 
-**Say:** "He has lost only his skin. Why are his other organs in danger?"
+**Say:** "He has lost only his skin. Why are his other organs in danger?" Later: "What could the laboratory make, and what did his body have to do?"
 
-**Your child:** May say "because it hurts". Ask what skin keeps in, and what it keeps out.
+**Your child:** May say "because it hurts". Ask what skin keeps in, and what it keeps out. Without the correct instructions, they would only have grown more skin that came apart. The laboratory made a tissue. His body fed it with blood and joined it to the other layers, and so made it part of an organ.
 
 ### Step 3. Connect: build the ladder (9 min)
 

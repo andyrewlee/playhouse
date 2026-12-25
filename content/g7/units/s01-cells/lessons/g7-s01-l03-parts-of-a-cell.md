@@ -84,23 +84,27 @@ About 15 minutes, some of it the evening before.
 
 ### The Lodgers
 
-Every cell in your body, apart from a few kinds such as red blood cells, has lodgers. They live inside it, in the space around the nucleus. They have their own outer skin. They split in two when they need more of themselves. They even carry their own small loop of DNA, which is different from the DNA in your nucleus. They are your mitochondria, and without them you couldn't lift a finger.
+*Words to know: a lodger is someone who rents a room in another person's home; bacteria are tiny living things made of one simple cell; DNA is the material that carries a cell's instructions; a journal is a magazine in which scientists publish their work; to digest is to break down food; a descendant is a child, grandchild and so on.*
 
-Why would a part of a cell have DNA of its own? In the 1960s that question took hold of a young American biologist named Lynn Margulis. She looked at mitochondria and thought that they looked remarkably like bacteria. She looked at chloroplasts, the green parts of plant cells, and thought the same. What if that wasn't an accident?
+Every cell in your body, apart from a few kinds such as red blood cells, has lodgers. They live in the space around the nucleus. They have their own outer skin, and they split in two when they need more of themselves. They even carry their own small loop of DNA, which is different from the DNA in your nucleus. They are your mitochondria, and without them you couldn't lift a finger.
 
-Her idea was this. Very long ago, there were no cells like ours, only smaller, simpler ones. Then one cell took in another and didn't digest it. The one inside went on living. It was good at getting energy from food, and it had a safe home. The one outside got plenty of energy. Over a very long time, neither could live without the other. The guest had become a part.
+Why would a part of a cell have DNA of its own? In the 1960s that question took hold of a young American biologist named Lynn Margulis. She thought that mitochondria looked remarkably like bacteria, and that chloroplasts, the green parts of plant cells, did too. Perhaps, she thought, this wasn't an accident.
 
-She wasn't the first to think of it. A few scientists had said something like it decades before, and hardly anyone had believed them. Margulis gathered all the evidence she could and wrote a long paper. She sent it to one scientific journal, and it came back. She sent it to another. About fifteen journals turned it down before it was printed in 1967. Some of them weren't against it. They just had no idea what sort of paper it was. It was about bacteria, plants, animals and the history of the Earth, all at once.
+She proposed that very long ago there were no cells like ours, only smaller, simpler ones. Then one cell took in another and didn't digest it. The one inside had a safe home and went on living, and because it was good at getting energy from food, the one outside gained plenty of energy. Over a very long time each came to depend on the other, until neither could live alone. The guest had become a part.
 
-Even then, many scientists weren't convinced, and it was fair to ask for more. A thing can look like a bacterium without being related to one. The idea needed a test it could fail.
+Margulis wasn't the first to think of this. A few scientists had suggested something like it decades before, and hardly anyone had believed them. She gathered all the evidence she could into a long paper, which about fifteen journals turned down before it was printed in 1967. Some of them weren't against it. The paper dealt with bacteria, plants, animals and the history of the Earth all at once, and they had no idea what sort of paper it was.
 
-The test came in the 1970s, when scientists learned to read DNA. If Margulis was right, the DNA in a chloroplast should look less like the DNA in the plant's own nucleus and more like the DNA of bacteria that live on sunlight. If she was wrong, it should match the plant. They looked. It matched the bacteria. The DNA in mitochondria turned out to be like that of bacteria too, a different group, which use oxygen.
+Even then, many scientists weren't convinced, and it was fair to ask for more. A resemblance is a reason to ask a question, but it doesn't answer it. A thing can look like a bacterium without being related to one, just as a dolphin can look like a fish. The idea needed a test it could fail.
 
-Not every one of her ideas won. She thought that some other parts of the cell had begun as lodgers as well, and for those, the evidence hasn't been found. That is how it goes with bold ideas. Each has to pass its own test.
+The test came in the 1970s, when scientists learned to read DNA. The two possibilities led to different predictions. If Margulis was right, the DNA in a chloroplast should be more like the DNA of bacteria that live on sunlight than like the DNA in the plant's own nucleus. If she was wrong, and the chloroplast was simply a part that the plant had made for itself, its DNA should match the plant's. It matched the bacteria. The DNA in mitochondria turned out to be like that of bacteria too, but of a different group, which use oxygen.
 
-Today nearly all biologists agree about mitochondria and chloroplasts. Your cells aren't only yours. When you ran up the stairs this morning, the energy came from the descendants of bacteria that moved in more than a billion years ago, and never moved out.
+This result was convincing because it could have come out the other way. Nobody could have adjusted the DNA to suit the theory, and Margulis had made her claim before anyone was able to check it.
 
-There is one more thing. You got nearly all your mitochondria from your mother. They were in the egg cell that became you. She got hers from her mother, and so on, back through a line of mothers longer than anyone can count. When you eat your breakfast, you are feeding a very old family.
+Not every one of her ideas succeeded. She believed that some other parts of the cell had begun as lodgers as well, and for those, the evidence hasn't been found. Being right about one bold idea doesn't make a scientist right about the next. Each has to pass its own test.
+
+Today nearly all biologists agree about mitochondria and chloroplasts. When you ran up the stairs this morning, the energy came from the descendants of bacteria that moved in more than a billion years ago and never moved out. In a sense, then, a cell of yours is not one living thing but the result of an old partnership.
+
+There is one more consequence. You got nearly all your mitochondria from your mother, because they were in the egg cell that became you. She got hers from her mother, and so on, back through a line of mothers longer than anyone can count. When you eat your breakfast, you are feeding a very old family.
 
 ## Day 2: Read and explain
 
@@ -114,11 +118,11 @@ There is one more thing. You got nearly all your mitochondria from your mother. 
 
 ### Step 2. Read: The Lodgers (15 min)
 
-**Do:** Read in turns. Stop after "The idea needed a test it could fail."
+**Do:** This text is harder than most, so read it twice. Read in turns. Stop after "The idea needed a test it could fail." Then your child rereads the paragraph that begins "The test came in the 1970s" alone and says what each side predicted.
 
-**Say:** "How would you test it? What would you expect to see if she was wrong?"
+**Say:** "How would you test it? What would you expect to see if she was wrong?" Later: "Why was the result so convincing?"
 
-**Your child:** May say "watch it happen". Ask, "It was more than a billion years ago. What is still here that you could look at?"
+**Your child:** May say "watch it happen". Ask, "It was more than a billion years ago. What is still here that you could look at?" If Margulis was right, the chloroplast's DNA should be like that of bacteria. If not, it should match the plant's. It could have come out the other way, and Margulis had made the claim before anyone could check.
 
 ### Step 3. Connect: plant cell, animal cell (15 min)
 

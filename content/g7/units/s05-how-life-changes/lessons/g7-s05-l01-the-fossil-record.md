@@ -89,23 +89,25 @@ About 10 minutes.
 
 ### Digging for a Date
 
-In the summer of 2004 a small group of scientists was camped on an island in the far north of Canada, a little under 900 miles from the North Pole. It was cold. There were polar bears to watch for. It wasn't their first visit. They had been coming for years, walking over bare rock with their eyes on the ground, and they hadn't yet found what they had come for.
+*Words to know: a geologist studies rocks and how they formed; to predict is to say beforehand what will happen; gills are the parts a fish breathes with; a feature is a part that you can notice and describe; an elder is a respected older person in a community; a coincidence is something that happens only by chance.*
 
-What they had come for was an animal that nobody had ever seen. Neil Shubin and Ted Daeschler didn't know its name, as it had none. But they knew quite a lot about where it should be.
+In the summer of 2004 a small group of scientists was camped on an island in the far north of Canada, a little under 900 miles from the North Pole. There were polar bears to watch for. They had been coming for years, walking over bare rock with their eyes on the ground, and they hadn't yet found what they had come for.
 
-They had reasoned like this. In rocks about 385 million years old, there are plenty of fish, and nothing with legs. In rocks some 20 million years younger, there are animals with four legs that could live partly on land. So if those animals came from fish, then there ought to have been something in the middle, living at some time in between. To find it, you would need rocks of the right age, about 375 million years old. You would need the right kind, laid down in shallow rivers and streams, because that is where such a creature would have lived. And they'd have to be out in the open, with no forest or town on top.
+It was an animal that nobody had ever seen. Neil Shubin and Ted Daeschler couldn't have told you its name, as it had none. But they knew quite a lot about where it should be.
 
-They studied what geologists had already mapped, and they found a place that had all three. It just happened to be in the Arctic.
+They had reasoned like this. In rocks about 385 million years old, there are plenty of fish, and nothing with legs. In rocks some 20 million years younger, there are animals with four legs that could live partly on land. If those four-legged animals were descended from fish, then a creature with features of both ought to have existed at some time in between. To find it, you would need rocks of the right age, about 375 million years old. They would have to be the right kind, laid down in shallow rivers and streams, because that is where such a creature would have lived. And they would have to be out in the open, with no forest or town on top. The scientists studied what geologists had already mapped, and they found a place that had all three. It just happened to be in the Arctic.
 
-Then came the hard part, which was years of cold feet. Rock after rock had only scraps, or fish that were already known. Then, in that summer of 2004, they saw a skull sticking out of a cliff. It was flat, like a crocodile's. Hardly any fish have flat heads like that.
+Then came years of cold feet. Rock after rock held only scraps, or fish that were already known. At last, in that summer of 2004, they saw a skull sticking out of a cliff. It was flat, like a crocodile's, and hardly any fish have flat heads like that.
 
-It took a long time to dig it out and longer to clean it, back in the lab, grain by grain. What came out of the stone was more than a meter long, and it was the strangest mixture. It had scales, like a fish. It had gills, like a fish, and fins with thin rays. But it had a neck, so that it could turn its head without turning its whole body. Hardly any fish can do that. It had strong ribs. And when they opened up the front fins, they found a shoulder, an elbow and the bones of a simple wrist. It could have done a push-up.
+The skeleton was dug out and then cleaned in the lab, grain by grain. It was more than a meter long, and it was the strangest mixture. Like a fish, it had scales, gills, and fins with thin rays. But it also had a neck, so that it could turn its head without turning its whole body, which hardly any fish can do, and it had strong ribs. Inside the front fins were a shoulder, an elbow and the bones of a simple wrist. It could have done a push-up.
 
-They wanted the people of the Arctic, on whose land it was found, to choose the name. The Inuit elders suggested *Tiktaalik*. It's their word for a large freshwater fish.
+The scientists wanted the people of the Arctic, on whose land it was found, to choose the name. The Inuit elders suggested *Tiktaalik*, their word for a large freshwater fish.
 
-Is Tiktaalik the great-great-grandparent of every frog, bird and person? Probably not. It would be amazing luck to dig up the very one. Since then footprints have been found that may be older still, which would mean that four-legged animals began earlier than people had thought. It's better to think of it as a cousin from around that time, who shows what kinds of bodies were about: ones with a fish's fins on the outside and the start of an arm within.
+Is Tiktaalik the great-great-grandparent of every frog, bird and person? Probably not. It would be amazing luck to dig up the very one. Since then footprints have been found that may be older still, which would mean that four-legged animals began earlier than people had thought. It is better to think of Tiktaalik as a cousin from around that time. It shows that bodies of this kind existed, with a fish's fins on the outside and the start of an arm within.
 
-But what matters most is the way it was found. Anybody can explain a fossil after it turns up. These people said beforehand how old it would be, what sort of rock it would be in, and what it would look like. Then they went to the end of the Earth, more than once, and looked.
+You might think that the footprints ruin the story, but they change only part of it. They raise a question about *when* the change happened. They don't remove the evidence that such a mixture of features was possible, because the skeleton is still there. In science, a new discovery often corrects a date without overturning the larger idea.
+
+What matters most is the way that Tiktaalik was found. Anybody can explain a fossil after it has been discovered, and an explanation invented afterward can be adjusted to fit almost anything. A prediction is riskier, because it can fail in public. These scientists said beforehand how old the animal would be, what sort of rock it would be in, and what it would look like. If the idea behind the prediction had been wrong, there would have been no reason for such a creature to be in that rock at all. One lucky find might be a coincidence. A find of the right age, in the right kind of rock, with the right mixture of features, is much harder to explain by luck.
 
 ## Day 2: Read and explain
 
@@ -119,11 +121,11 @@ But what matters most is the way it was found. Anybody can explain a fossil afte
 
 ### Step 2. Read: Digging for a Date (15 min)
 
-**Do:** Read the first four paragraphs and stop at "in the Arctic."
+**Do:** This text is harder than most, so read it twice. Read the first four paragraphs and stop at "in the Arctic." Then your child rereads the paragraph that begins "What matters most is the way" alone and says why a prediction is worth more than a later explanation.
 
-**Say:** "If you were in charge, what would you tell the team to look for? What would the animal have, and what wouldn't it have yet?"
+**Say:** "If you were in charge, what would you tell the team to look for? What would the animal have, and what wouldn't it have yet?" Later: "Do the older footprints ruin the story?"
 
-**Your child:** Lists features from both sides: scales and fins, but perhaps the start of legs or a neck. Then read on and tick them off.
+**Your child:** Lists features from both sides: scales and fins, but perhaps the start of legs or a neck. Then read on and tick them off. A prediction can fail, and this one didn't. The footprints may change when it happened, but the skeleton still shows that a fish could have the start of an arm.
 
 ### Step 3. Connect: read a real wall (12 min)
 

@@ -87,19 +87,23 @@ About 15 minutes. **Adult only:** cook the wings and take the meat off while the
 
 ### The Valley of the Whales
 
-In the desert of Egypt, far from the sea, there is a valley where whales lie on the sand. The wind has worn the soft rock away from them, and their backbones stretch out across the ground in long curved lines, like the tracks of a train. No ship brought them. When they died, about 40 million years ago, this was the bottom of a warm, shallow sea.
+*Words to know: a puzzle here is a fact that needs explaining; a flipper is a broad, flat limb used for swimming; webbed means joined by skin, like a duck's toes; a pulley is a wheel that a rope runs over; an embryo is a living thing at a very early stage, before birth; independent means not depending on each other.*
 
-A scientist named Philip Gingerich went there again and again. He was following a puzzle. Whales look like fish, but they aren't. They breathe air. They're warm. They feed their young on milk. If you look inside a flipper, there's an arm. All this points to an animal that once lived on land. But if that's so, then somewhere in the rocks there should be whales with legs.
+In the desert of Egypt, far from the sea, there is a valley where whales lie on the sand. The wind has worn the soft rock away from them, and their backbones stretch out across the ground like the tracks of a train. When they died, about 40 million years ago, this was the bottom of a warm, shallow sea.
 
-Most of the skeletons in the valley belong to two kinds. One is *Dorudon*, about as long as a car. The other is *Basilosaurus*, a huge, snaky animal some 50 feet long. In 1989, near the end of a trip, the team was looking at a long skeleton when they noticed something partway down the back: a knee. They'd been looking in the wrong place all along. The legs were much farther toward the tail than anybody had thought. Once they knew where to look, they went back to one skeleton after another and found more: thigh bones, shin bones, ankles, and in the end toes, each about an inch long.
+A scientist named Philip Gingerich went there again and again, because he was following a puzzle. Whales look like fish, but they breathe air, they're warm, and they feed their young on milk. If you look inside a flipper, there's an arm. All this points to an animal that once lived on land. But if that's so, then somewhere in the rocks there should be whales with legs.
 
-Imagine an animal as long as a bus with legs shorter than yours. They couldn't have held it up for a second. It lived in water and could not have come back to land. But there they were, with a knee that bent and little toes, on a whale.
+Most of the skeletons in the valley belong to two kinds. One is *Dorudon*, about as long as a car. The other is *Basilosaurus*, a huge, snaky animal some 50 feet long. In 1989, near the end of a trip, the team was looking at a long skeleton when they noticed something partway down the back: a knee. They had been looking in the wrong place all along, because the legs were much farther toward the tail than anybody had thought. Once they knew where to look, they went back to one skeleton after another and found thigh bones, shin bones, ankles, and in the end toes, each about an inch long.
 
-The valley was only one chapter. In older rocks in other countries, scientists found more of the story. About 50 million years ago there were animals with four good legs that waded and swam in shallow water. Their skulls had a thick bone around the ear that today is found only in whales. In rocks from a few million years later there were swimmers with short, strong back legs and long, webbed toes. Then come the valley whales, with legs far too small to use. And after them, whales like the ones we know.
+These legs were shorter than yours, on an animal as long as a bus. They couldn't have held it up for a second. If we think of a body as something designed from nothing for life in the sea, they make no sense. If we think of it as something inherited from ancestors that walked, they are just what we should expect to find.
 
-One more clue was in an ankle. In the year 2000, in Pakistan, Gingerich's team dug up an ankle bone from a whale 47 million years old. It was shaped in a special way, like a pulley at both ends. Only one group of animals has an ankle like this: the ones with an even number of hoofed toes, such as deer, camels, pigs and hippos. Other scientists had already been comparing the DNA of living animals, and they'd come to the same place by a different road. The closest living relative of a whale isn't a seal or a fish. It's the hippo.
+The valley was only one chapter. In older rocks in other countries, scientists found more of the story. About 50 million years ago there were animals with four good legs that waded and swam in shallow water, and their skulls had a thick bone around the ear that today is found only in whales. In rocks from a few million years later there were swimmers with short, strong back legs and long, webbed toes. Then come the valley whales, with legs far too small to use, and after them, whales like the ones we know. The order matters as much as the bones do. If the legless whales had come first, the idea would have been in serious trouble.
 
-What about whales today? Some still have small bones deep in the muscle, near where hips would be, not joined to the backbone. And if you look at a dolphin before it's born, when it's smaller than your thumb, you can see four little bumps on its body, two at the front and two at the back. The front ones grow into flippers. The back ones start to grow, just as they would in a cat or in a person. Then they stop, and shrink, and in a few weeks they're gone.
+A different clue was in an ankle. In the year 2000, in Pakistan, Gingerich's team dug up an ankle bone from a whale 47 million years old. It was shaped like a pulley at both ends. Only one group of animals has an ankle like this: the ones with an even number of hoofed toes, such as deer, camels, pigs and hippos. Meanwhile, other scientists had been comparing the DNA of living animals, and they had come to the same place by a different road. The closest living relative of a whale isn't a seal or a fish. It's the hippo.
+
+Living whales carry evidence too. Some still have small bones deep in the muscle, near where hips would be, not joined to the backbone. And a dolphin embryo smaller than your thumb has four little bumps on its body, two at the front and two at the back. The front ones grow into flippers. The back ones start to grow, just as they would in a cat or in a person, and then they stop, and shrink, and in a few weeks they're gone.
+
+Any one of these clues might be doubted if it stood alone. But the fossils, the ankle, the DNA and the embryos are independent. They were studied by different people using different methods, and a mistake in one would not cause the same mistake in the others. When separate lines of evidence lead to one conclusion, the agreement itself is evidence. The whales in the desert were not the whole proof. They were the part of it that you could walk up to and touch.
 
 ## Day 2: Read and explain
 
@@ -113,11 +117,11 @@ What about whales today? Some still have small bones deep in the muscle, near wh
 
 ### Step 2. Read: The Valley of the Whales (15 min)
 
-**Do:** Read, and stop after "whales with legs."
+**Do:** This text is harder than most, so read it twice. Read, and stop after "whales with legs." Then your child rereads the paragraph that begins "Any one of these clues" alone and says why it helps that they are independent.
 
-**Say:** "Here's the prediction. How old should they be? What should the legs look like, if whales were partway to living in the sea?"
+**Say:** "Here's the prediction. How old should they be? What should the legs look like, if whales were partway to living in the sea?" Later: "What order of fossils would have been bad news for the idea?"
 
-**Your child:** Should come up with "small" or "getting smaller". Then read on.
+**Your child:** Should come up with "small" or "getting smaller". Then read on. A mistake in one wouldn't cause the same mistake in the others, so it means something that they agree. Whales with no legs in the oldest rocks would have been bad news.
 
 ### Step 3. Look: embryos side by side (12 min)
 

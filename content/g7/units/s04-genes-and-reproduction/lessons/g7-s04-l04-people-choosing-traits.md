@@ -80,23 +80,25 @@ About 10 minutes.
 
 ### The Papaya Problem
 
+*Words to know: an aphid is a tiny insect that sucks juice from plants; to resist is to fight off; resistance is the power to fight something off; to breed is to choose parents in order to get young with certain traits; pollen is the powder that plants use to make seeds; a government agency is an office that carries out laws or checks safety.*
+
 In a part of Hawaii called Puna, nearly everyone knew somebody who grew papayas. The soft, yellow-fleshed fruit did well there, and Puna grew almost all of the state's crop. Then, in 1992, trees with yellowing leaves and shrinking fruit were found in a field.
 
-People knew what it was, and they were afraid. It was the papaya ringspot virus. It's carried by aphids, tiny insects that need only a few seconds on a leaf to pass it on. A tree that has caught it never recovers. Within two years the virus had reached every papaya-growing part of Puna. Farmers were told to cut down sick trees, and they did, but it went on spreading. In 1992 Hawaii grew about 56 million pounds of fresh papayas. By 1997 it was down to about 36 million. Many families gave up their farms.
+People recognized the papaya ringspot virus, and they were afraid. It is carried by aphids, which need only a few seconds on a leaf to pass it on, and a tree that has caught it never recovers. Within two years the virus had reached every papaya-growing part of Puna. Farmers cut down sick trees, as they were told to, but it went on spreading. In 1992 Hawaii grew about 56 million pounds of fresh papayas. By 1997 it was down to about 36 million, and many families gave up their farms.
 
-If you were asked to help, what would you do first? You might begin with a list. A good answer must stop the virus from killing trees. The fruit must still taste good. Farmers must be able to afford it. And it has to come soon, because each year there are fewer farms.
+What would a good answer have to do? It must stop the virus from killing trees. The fruit must still taste good, and farmers must be able to afford it. It also has to come soon, because each year there are fewer farms.
 
-One idea was to breed a tree that could resist the virus, in the old way. Breeders had tried. But no papaya that was good to eat had strong resistance, and wild relatives that did have it are hard to cross with papaya. With nothing to choose from, choosing doesn't help.
+One possibility was to breed a tree that could resist the virus, in the old way. But breeders can only choose among differences that already exist. No papaya that was good to eat had strong resistance, and wild relatives that did have it are hard to cross with papaya. With nothing to choose from, choosing doesn't help.
 
-Another idea had been started seven years before, just in case. A scientist from Hawaii named Dennis Gonsalves was working with a team on an odd discovery. If a plant carries one small gene from a virus, for the protein that makes up the virus's coat, it can often fight off that virus. It works a little like a warning. The team put the gene into papaya cells and grew whole trees from them.
+Another idea had been started seven years before, just in case. A scientist from Hawaii named Dennis Gonsalves was working with a team on an odd discovery. If a plant carries one small gene from a virus, for the protein that makes up the virus's coat, it can often fight off that virus. The team put the gene into papaya cells and grew whole trees from them.
 
-In a field in Puna, with sick trees on every side, they planted a test. The ordinary trees yellowed and failed. The new ones stayed green and full of fruit. After checks by government agencies, seeds of a new kind called Rainbow were given to farmers, free, in May 1998. In the first year or so, three out of four of the farmers who were asked had already planted them. In the years after that, Puna's harvest grew again.
+In a field in Puna, with sick trees on every side, they planted a test. Because the ordinary trees and the new ones stood in the same field, both were exposed to the same virus. The ordinary trees yellowed and failed, while the new ones stayed green and full of fruit. After checks by government agencies, seeds of a new kind called Rainbow were given to farmers, free, in May 1998. In the first year or so, three out of four of the farmers who were asked had already planted them, and in the years after that, Puna's harvest grew again.
 
-That isn't the end of the story, because a good answer to one problem can bring others. Japan bought a lot of Hawaii's papayas, and Japan hadn't approved the new kind. It didn't do so until 2011. So some farmers had to keep growing the old fruit, and keep it apart. Some growers worried that pollen from the new trees would reach their own. And some people didn't want to eat fruit with a gene from a virus in it, even when they were told that people had been eating the virus itself, in spotted papayas, for years.
+A good answer to one problem, however, can bring others. Japan bought a lot of Hawaii's papayas, and it didn't approve the new kind until 2011. So some farmers had to keep growing the old fruit, and keep it apart. Some growers worried that pollen from the new trees would reach their own. And some people didn't want to eat fruit with a gene from a virus in it, even when they were told that people had been eating the virus itself, in spotted papayas, for years.
 
-Was it the right thing to do? Many farmers would tell you that it saved their living. Others would have liked more time, or a different way. Scientists can tell you how the gene works, what the tests showed and how much fruit was picked. They can't tell you how much each of those worries should count. That part belongs to everybody.
+Was it the right thing to do? Many farmers would tell you that it saved their living. Others would have liked more time, or a different way. It helps to separate the questions that are mixed together here. How the gene works, what the tests showed and how much fruit was picked are questions of fact, and scientists can answer them with evidence. How much each worry should count is a question about what people value. Better evidence can inform that decision, but it can't make it, and a scientist's vote on it counts no more than a farmer's or a shopper's.
 
-But notice what made it possible to argue about it well: somebody had said clearly what the problem was, what an answer had to do, and what it mustn't do.
+Neither kind of question can replace the other. A person who ignores the facts may be afraid of something that isn't there, or trust something that doesn't work. A person who considers only the facts about the gene may forget to ask who will gain and who will pay. What made it possible to argue about the papaya well was that somebody had said clearly what the problem was, what an answer had to do, and what it mustn't do.
 
 ## Day 2: Read and explain
 
@@ -110,11 +112,11 @@ But notice what made it possible to argue about it well: somebody had said clear
 
 ### Step 2. Read: The Papaya Problem (15 min)
 
-**Do:** Read, and stop after "each year there are fewer farms."
+**Do:** This text is harder than most, so read it twice. Read, and stop after "each year there are fewer farms." Then your child rereads the paragraph that begins "Was it the right thing to do?" alone and makes two lists: questions of fact and questions of value.
 
-**Say:** "Make the list better. For each thing it must do, how would you measure it? What are the limits?"
+**Say:** "Make the list better. For each thing it must do, how would you measure it? What are the limits?" Later: "What goes wrong if you use only one of the lists?"
 
-**Your child:** Moves from "taste good" to "at least 8 of 10 people like it". Write the list down, and see how Rainbow does against it at the end.
+**Your child:** Moves from "taste good" to "at least 8 of 10 people like it". Write the list down, and see how Rainbow does against it at the end. How the gene works is a fact. How much each worry should count is a value. Without facts you may fear or trust the wrong thing. With facts alone you may forget who gains and who pays.
 
 ### Step 3. Compare: three ways, and who says so (12 min)
 
