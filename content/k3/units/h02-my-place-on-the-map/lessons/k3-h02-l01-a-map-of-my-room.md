@@ -75,7 +75,7 @@ Today your child builds the room out of small boxes and blocks first, and looks 
 
 **Say:** "Did the map tell the truth? Is there anything you'd change so it works better?"
 
-**Your child:** May say, "It's perfect!" Ask, "Could Grandma find the toy with it, even if she'd never been in here?"
+**Your child:** May say, "It's perfect!" Ask, "Could a visitor find the toy with it, even if they'd never been in here?"
 
 ## Reading passage
 
@@ -137,7 +137,7 @@ First, ask your child to tell you how you made the map. Read "The Pigeon with a 
 
 **You need:** 2 copies of a simple room map, 2 pencils, a book to stand up as a wall
 
-Copy your map quickly so that each player has one. The map needs at least eight things on it. Stand the book between you. Each player secretly draws two tiny mittens on their own map, each one on or beside something. On your turn, name one spot: "Under the bed!" The other player has to say "Found it", "Close" (it's right beside that thing) or "Cold". Mark what you hear on your own map, so that you don't look in the same place twice. You can chase a "Close", or try somewhere new. The first to find both of the other player's mittens wins.
+Copy your map quickly so that each player has one. The map needs at least eight things on it. Stand the book between you. Each player secretly draws two tiny mittens on their own map, each one on or beside something. On your turn, name one spot: "On the bed!" The other player has to say "Found it", "Close" (it's right beside that thing) or "Cold". Mark what you hear on your own map, so that you don't look in the same place twice. You can chase a "Close", or try somewhere new. The first to find both of the other player's mittens wins.
 
 ## Connect to life
 

@@ -64,21 +64,30 @@
         "say": "You toss a globe a hundred times. Where does your finger land most often?",
         "options": [{ "text": "on land" }, { "text": "on water" }],
         "answer": 1,
-        "hints": ["Which color covers more of the globe?", "Remember our marks. Most of the Earth is blue. What is blue?"]
+        "hints": [
+          "Which color covers more of the globe?",
+          "When we tossed ours, which box got more marks?"
+        ]
       },
       {
         "type": "choose",
         "say": "Which one is most like the shape of the Earth?",
         "options": [{ "picture": "ball" }, { "picture": "door" }, { "picture": "box" }],
         "answer": 0,
-        "hints": ["Does the Earth have corners?", "A globe can roll. What else rolls like that?"]
+        "hints": [
+          "Does the Earth have corners?",
+          "Which one could roll like a globe?"
+        ]
       },
       {
         "type": "choose",
         "say": "You live on an island. How could you visit another island?",
         "options": [{ "picture": "bus" }, { "picture": "train" }, { "picture": "boat" }],
         "answer": 2,
-        "hints": ["What is all around an island?", "You have to go across water. Which one floats?"]
+        "hints": [
+          "What is all around an island?",
+          "Which one floats?"
+        ]
       },
       {
         "type": "sort",

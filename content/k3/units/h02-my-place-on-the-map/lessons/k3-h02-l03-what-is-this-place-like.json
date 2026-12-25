@@ -71,28 +71,40 @@
         "say": "You hear waves and feel sand. Which place is it?",
         "options": [{ "picture": "farm" }, { "picture": "beach" }, { "picture": "school" }],
         "answer": 1,
-        "hints": ["Where does water keep rolling in?", "You could build a castle with that sand."]
+        "hints": [
+          "Where does water keep rolling in?",
+          "Where could you build a castle out of sand?"
+        ]
       },
       {
         "type": "choose",
         "say": "In a very cold, snowy place, what might people need?",
         "options": [{ "picture": "sled" }, { "picture": "fan" }, { "picture": "cactus" }],
         "answer": 0,
-        "hints": ["What works well on snow?", "It slides, and it can carry children or wood."]
+        "hints": [
+          "What works well on snow?",
+          "Which one could slide down a snowy hill?"
+        ]
       },
       {
         "type": "choose",
         "say": "A village is at the bottom of a canyon with no road. Why might mail come by mule?",
         "options": [{ "text": "Mules can read" }, { "text": "A mail truck can't drive there" }, { "text": "People there don't like trucks" }],
         "answer": 1,
-        "hints": ["What does a truck need under its wheels?", "There is only a trail. Who can walk down a trail?"]
+        "hints": [
+          "What does a truck need under its wheels?",
+          "If there is only a trail, who can get down it?"
+        ]
       },
       {
         "type": "choose",
         "say": "Which one tells what people do in a place?",
         "options": [{ "text": "It is windy" }, { "text": "There are tall trees" }, { "text": "They dance at the summer fair" }],
         "answer": 2,
-        "hints": ["Which one has people in it?", "Wind and trees are nature. What is left?"]
+        "hints": [
+          "Which one has people in it?",
+          "Which one would stop if all the people went away?"
+        ]
       },
       { "type": "done", "say": "You can tell what a place is like!", "offscreen": "Ask a grown-up about a place where they used to live. Find one nature clue and one people clue." }
     ]

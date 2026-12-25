@@ -70,14 +70,20 @@
         "say": "A bird looks straight down at a round plate. What shape does it see?",
         "options": [{ "shape": "triangle" }, { "shape": "circle" }, { "shape": "square" }],
         "answer": 1,
-        "hints": ["Does a plate have corners?", "Trace around a plate with your finger. What shape did you make?"]
+        "hints": [
+          "Does a plate have corners?",
+          "What shape does your finger make when it goes around the edge of a plate?"
+        ]
       },
       {
         "type": "choose",
         "say": "You look straight down at a table from the ceiling. What can't you see?",
         "options": [{ "text": "the top" }, { "text": "the plates on it" }, { "text": "the legs" }],
         "answer": 2,
-        "hints": ["What is hiding under the table top?", "The top covers something that holds the table up."]
+        "hints": [
+          "What is hiding under the table top?",
+          "Which part holds the table up from below?"
+        ]
       },
       {
         "type": "sort",
@@ -95,14 +101,20 @@
         "type": "order",
         "say": "How did we make our map? Put it in order.",
         "items": [{ "text": "Put blocks where things are" }, { "text": "Draw around the blocks" }, { "text": "Find a toy with the map" }],
-        "hints": ["What do you need before you can draw around it?", "You can't use a map until it's drawn. What did we do before drawing?"]
+        "hints": [
+          "What do you need before you can draw around it?",
+          "What did we do last, once the map was all drawn?"
+        ]
       },
       {
         "type": "choose",
         "say": "Who would a map of your room help the most?",
         "options": [{ "text": "you" }, { "text": "a friend who has never been there" }, { "text": "a fish" }],
         "answer": 1,
-        "hints": ["Who doesn't know where things are yet?", "You know your room already. Who doesn't?"]
+        "hints": [
+          "Who doesn't know where things are yet?",
+          "Who would get lost without it?"
+        ]
       },
       { "type": "done", "say": "You can see like a bird!", "offscreen": "Stand up and look straight down at your lunch. Draw what you see." }
     ]

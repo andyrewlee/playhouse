@@ -71,7 +71,10 @@
         "say": "You tell a friend how to find a house. Which one helps?",
         "options": [{ "picture": "cat" }, { "picture": "tree" }, { "picture": "cloud" }],
         "answer": 1,
-        "hints": ["Which one will still be there tomorrow?", "Cats walk off and clouds blow away. What stays put?"]
+        "hints": [
+          "Which one will still be there tomorrow?",
+          "Which one can't walk off or blow away?"
+        ]
       },
       {
         "type": "choose",
@@ -84,21 +87,30 @@
         "type": "order",
         "say": "Put them in order from smallest to biggest.",
         "items": [{ "text": "my room" }, { "text": "my home" }, { "text": "my street" }, { "text": "my town" }],
-        "hints": ["Which one fits inside all the others?", "Your room is in your home. What is your home on?"]
+        "hints": [
+          "Which one fits inside all the others?",
+          "If your room is in your home, what is your home on?"
+        ]
       },
       {
         "type": "choose",
         "say": "You're at home, in your kitchen. Are you in your town?",
         "options": [{ "text": "No, only when I go out" }, { "text": "Yes, my home is in my town" }],
         "answer": 1,
-        "hints": ["Think of the three papers. What was the little one on top of?", "Your home is on a street. Where is the street?"]
+        "hints": [
+          "What was the little paper on top of, when we stacked all three?",
+          "If your home is on a street, where is the street?"
+        ]
       },
       {
         "type": "choose",
         "say": "You walk from the corner past a mailbox, then a tree, to your door. Now you walk back to the corner. What do you pass first?",
         "options": [{ "text": "the mailbox" }, { "text": "the tree" }],
         "answer": 1,
-        "hints": ["You're at your door now. Which one is right next to it?", "The way back goes in the opposite order. What came last before?"]
+        "hints": [
+          "When you stand at your door, which one is right next to it?",
+          "Which one did you pass last on the way there?"
+        ]
       },
       { "type": "done", "say": "You could guide the pizza home!", "offscreen": "Next time you go home, tell the grown-up when to turn." }
     ]
