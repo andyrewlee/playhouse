@@ -64,7 +64,7 @@
           {"type": "equation", "text": "18 players make two equal teams.", "expression": "18 = ___ + ___"},
           {"type": "problem", "text": "Can 9 kids split into two equal teams? Odd or even?", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Can two friends share 16 cherries equally? Write it as a double.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Rosa says 17 = 8 + 9 shows equal addends. Is Rosa right? Is 17 odd or even?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rosa says 17 = 8 + 9 shows equal addends. Is Rosa right? Is 17 odd or even?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Write every even number from 2 to 20 as a double. Write the double under each number.", "answer": "none", "visual": [{"kind": "table", "size": 18, "min_cell": 1.2, "rows": [["2", "4", "6", "8", "10"], ["", "", "", "", ""]]}, {"kind": "table", "size": 18, "min_cell": 1.2, "rows": [["12", "14", "16", "18", "20"], ["", "", "", "", ""]]}]}
         ]
       }

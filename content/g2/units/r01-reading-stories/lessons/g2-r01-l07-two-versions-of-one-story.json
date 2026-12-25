@@ -52,20 +52,20 @@
     "worksheets": [
       {
         "title": "Two versions of one story",
-        "instructions_parent": "Reread both tales, your child reading Yeh-Shen aloud with your help on hard words. Read each task aloud. Your child answers out loud and writes a few words on the line.",
+        "instructions_parent": "Reread both tales, your child reading Yeh-Shen aloud with your help on hard words. Read each task aloud. Your child writes a few words for 1 and 3 and the retelling in 9, and answers the others out loud, and you tick Done.",
         "items": [
           {"type": "passage", "part": "Cinderella (a tale told in France)"},
           {"type": "passage", "part": "Yeh-Shen (a tale told in China)"},
-          {"type": "problem", "text": "Where was each version told?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "How are both girls treated by their stepfamilies?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Who helps Cinderella? Who helps Yeh-Shen?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Sofia says the two slippers are the same. Is Sofia right? How are they different?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Where does each girl wear her slipper: what big event?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Why does Cinderella run away? Why does Yeh-Shen run away?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Who searches for each girl?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "How are the endings alike, and how are they different?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Where was each version told?", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "How are both girls treated by their stepfamilies?"},
+          {"type": "problem", "text": "Who helps Cinderella? Who helps Yeh-Shen?", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Sofia says the two slippers are the same. Is Sofia right? How are they different?"},
+          {"type": "oral", "text": "Where does each girl wear her slipper: what big event?"},
+          {"type": "oral", "text": "Why does Cinderella run away? Why does Yeh-Shen run away?"},
+          {"type": "oral", "text": "Who searches for each girl?"},
+          {"type": "oral", "text": "How are the endings alike, and how are they different?"},
           {"type": "problem", "text": "Your grandma knows only Cinderella. Retell Yeh-Shen for your grandma in four or five sentences.", "answer": "lines", "lines": 5},
-          {"type": "problem", "text": "Kwame has read only Cinderella. Tell Kwame one way Yeh-Shen is like it, using both, and one way it is different, using but.", "answer": "lines", "lines": 2}
+          {"type": "oral", "text": "Kwame has read only Cinderella. Tell Kwame one way Yeh-Shen is like it, using both, and one way it is different, using but."}
         ]
       }
     ]

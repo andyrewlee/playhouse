@@ -47,13 +47,13 @@
     "worksheets": [
       {
         "title": "What is a government?",
-        "instructions_parent": "Put the passage away first. Your child writes from memory; read a question aloud if that helps. In 6, look for who decides and what they do.",
+        "instructions_parent": "Put the passage away first. Your child writes for 2, 4, 6 and 8, draws for 7 and answers 1 and 5 out loud, and you tick Done. Read a question aloud if that helps. In 6, look for who decides and what they do.",
         "items": [
-          { "type": "problem", "text": "What is a government?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "What is a government?" },
           { "type": "problem", "text": "Name two jobs a government does for everybody.", "answer": "lines", "lines": 2 },
           { "type": "choice", "text": "Which one needs a whole town to decide?", "choices": ["a broken street light", "a messy bedroom"] },
           { "type": "problem", "text": "Before Philadelphia had a city fire department, how did fires get put out?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "How is a town's government different from a club?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "How is a town's government different from a club?" },
           { "type": "problem", "text": "A big tree falls across the only road into town. Everybody says, \"Somebody should move that.\" What should happen next?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Draw your street. Circle something you think a government takes care of, and write what it is.", "answer": "space", "space": 1.8 },
           { "type": "problem", "text": "Omar says, \"The president fixes the holes in our street.\" What would you tell Omar?", "answer": "lines", "lines": 2 }

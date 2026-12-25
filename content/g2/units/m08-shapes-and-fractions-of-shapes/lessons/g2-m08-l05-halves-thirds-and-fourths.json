@@ -64,7 +64,7 @@
           {"type": "problem", "text": "How many fourths make one whole?", "answer": "box"},
           {"type": "problem", "text": "Split this circle into fourths. Color 3 fourths.", "answer": "none", "visual": {"kind": "fraction", "shape": "circle", "parts": 1, "shaded": 0}},
           {"type": "choice", "text": "Which is bigger, a third of a pizza or a fourth of the same pizza?", "choices": ["a third", "a fourth"]},
-          {"type": "problem", "text": "A rectangle is split into 3 shares: one big and two small. Is it split into thirds? Why?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A rectangle is split into 3 shares: one big and two small. Is it split into thirds? Why?", "answer": "lines", "lines": 2, "visual": {"kind": "figure", "width": 3.04, "height": 0.84, "shapes": [{"rect": [0.02, 0.02, 3, 0.8], "stroke": "#222222", "width": 1.2}, {"line": [1.82, 0.02, 1.82, 0.82], "stroke": "#222222", "width": 1.2}, {"line": [2.42, 0.02, 2.42, 0.82], "stroke": "#222222", "width": 1.2}]}},
           {"type": "problem", "text": "A pie is cut into fourths. Malik eats 1 fourth. How many fourths are left?", "answer": "box", "visual": {"kind": "fraction", "shape": "circle", "parts": 4, "shaded": 1}},
           {"type": "problem", "text": "Yara has half of a sandwich. Omar has a fourth of the same sandwich. Who has more? How much more?", "answer": "lines", "lines": 2}
         ]

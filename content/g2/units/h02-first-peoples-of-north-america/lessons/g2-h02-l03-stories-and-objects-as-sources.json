@@ -47,16 +47,16 @@
     "worksheets": [
       {
         "title": "Stories and objects as sources",
-        "instructions_parent": "Put the passage and year pictures away first. In 6, a good question can't be answered just by looking at the key. In 8, the missing thing matters as much as the drawing.",
+        "instructions_parent": "Put the passage and year pictures away first. Your child writes for 2, 5 and 6, draws for 8 and answers 1, 4 and 7 out loud, and you tick Done. In 6, a good question can't be answered just by looking at the key. In 8, the missing thing matters as much as the drawing.",
         "items": [
-          { "type": "problem", "text": "What is a source?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "What is a source?" },
           { "type": "problem", "text": "Name three different kinds of sources.", "answer": "lines", "lines": 2 },
           { "type": "choice", "text": "What did a Lakota winter count use to stand for each year?", "choices": ["one picture", "a long letter", "a song"] },
-          { "type": "problem", "text": "How did the Makah know about the great slide before anyone dug at Ozette?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "How did the Makah know about the great slide before anyone dug at Ozette?" },
           { "type": "problem", "text": "Name two things found under the mud. What does one of them tell us?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "You find an old key in a garden. Write two good questions about it.", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Your grandpa tells you that snow once covered the door of his house. What other source could help you find out more?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Draw one picture to stand for this whole year in your life. Write one thing it doesn't show.", "answer": "space", "space": 2.0 }
+          { "type": "oral", "text": "Your grandpa tells you that snow once covered the door of his house. What other source could help you find out more?" },
+          { "type": "problem", "text": "Draw one picture to stand for this whole year in your life. Write one thing it doesn't show.", "answer": "lines", "lines": 2, "visual": {"kind": "figure", "width": 6.4, "height": 2.2, "shapes": [{"rect": [0.02, 0.02, 6.36, 2.16], "stroke": "#8a8a8a", "width": 1}]} }
         ]
       }
     ]

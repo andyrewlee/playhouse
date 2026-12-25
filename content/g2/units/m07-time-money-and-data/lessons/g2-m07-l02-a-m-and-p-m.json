@@ -66,8 +66,8 @@
           {"type": "problem", "text": "We start making dinner at this time. Write it with a.m. or p.m.", "answer": "box", "box_width": 1.8, "visual": {"kind": "clock", "hour": 5, "minute": 35, "size": 1.15}},
           {"type": "problem", "text": "This clock shows a time in the morning. Write it with a.m. or p.m.", "answer": "box", "box_width": 1.8, "visual": {"kind": "clock", "hour": 10, "minute": 50, "size": 1.15}},
           {"type": "choice", "text": "Show 2:25 p.m. on the clock. Is it morning, afternoon or night?", "choices": ["morning", "afternoon", "night"], "visual": {"kind": "clock", "size": 1.15}},
-          {"type": "problem", "text": "Put these in order from earliest to latest: 3:10 p.m., 9:45 a.m., 12:05 p.m., 6:30 a.m.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Rafael says his family eats dinner at 6:00 a.m. What's wrong?", "answer": "lines", "lines": 1}
+          {"type": "problem", "text": "Put these in order from earliest to latest: 3:10 p.m., 9:45 a.m., 12:05 p.m., 6:30 a.m.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rafael says his family eats dinner at 6:00 a.m. What's wrong?", "answer": "lines", "lines": 2}
         ]
       }
     ]

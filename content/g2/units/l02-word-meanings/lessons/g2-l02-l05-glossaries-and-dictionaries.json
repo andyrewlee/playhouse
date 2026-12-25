@@ -59,7 +59,7 @@
     "worksheets": [
       {
         "title": "Glossaries and dictionaries",
-        "instructions_parent": "Use Busy Bees and its glossary, printed here, the sample dictionary page and your own children's dictionary. Read each question aloud; your child writes or circles each answer. Keep any device with a dictionary beside you, not in your child's hands.",
+        "instructions_parent": "Use Busy Bees and its glossary, printed here, the sample dictionary page and your own children's dictionary. Read each question aloud; your child writes or circles each answer, and says 9 and 10 out loud, and you tick Done. Keep any device with a dictionary beside you, not in your child's hands.",
         "items": [
           {"type": "passage", "part": "Busy Bees"},
           {"type": "passage", "part": "Glossary"},
@@ -72,8 +72,8 @@
           {"type": "choice", "text": "Look up fall. Diego watched a red leaf fall from the maple tree. Which meaning fits?", "choices": ["meaning 1", "meaning 2"]},
           {"type": "problem", "text": "Look up the word **ring** in your dictionary. How many meanings does it have? ______", "answer": "none"},
           {"type": "problem", "text": "Choose the meaning of **ring** for this sentence: Hana's grandma wears a gold ring.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Why might a word be in the dictionary but not in a book's glossary?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Nkechi wants to look up a word, and the website asks for a full name first. What should Nkechi do?", "answer": "lines", "lines": 1}
+          {"type": "oral", "text": "Why might a word be in the dictionary but not in a book's glossary?"},
+          {"type": "oral", "text": "Nkechi wants to look up a word, and the website asks for a full name first. What should Nkechi do?"}
         ]
       }
     ]

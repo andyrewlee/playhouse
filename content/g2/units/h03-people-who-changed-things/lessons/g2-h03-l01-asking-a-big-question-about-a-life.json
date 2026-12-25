@@ -46,15 +46,15 @@
     "worksheets": [
       {
         "title": "Asking a big question about a life",
-        "instructions_parent": "Put the slips and passage away first. In 5 and 6 many answers are right. Try each question on yourself: how much could you say?",
+        "instructions_parent": "Put the slips and passage away first. Your child writes for 4, 5 and 6, draws for 8 and answers 1, 3 and 7 out loud, and you tick Done. In 5 and 6 many answers are right. Try each question on yourself: how much could you say?",
         "items": [
-          { "type": "problem", "text": "What is the difference between a small question and a big question?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "What is the difference between a small question and a big question?" },
           { "type": "choice", "text": "Which is the big question?", "choices": ["When did she plant the first trees?", "Why did so many people help her?"] },
-          { "type": "problem", "text": "What problem did women in the countryside tell Wangari about?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "What problem did women in the countryside tell Wangari about?" },
           { "type": "problem", "text": "What did Wangari and the women do about it?", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "Change this into a big question: \"Did people try to stop her?\"", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "Three neighbors turned an empty lot into a garden. Write two big questions you would ask them.", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Lee says, \"Wangari planted 51 million trees all by herself.\" What would you tell Lee?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "Lee says, \"Wangari planted 51 million trees all by herself.\" What would you tell Lee?" },
           { "type": "problem", "text": "Draw one person with an idea in the middle of the box. Show how the idea spreads to others.", "answer": "space", "space": 2.0 }
         ]
       }

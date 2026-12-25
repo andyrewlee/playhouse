@@ -58,19 +58,19 @@
     "worksheets": [
       {
         "title": "Different points of view, different voices",
-        "instructions_parent": "Reread The Last Pancake together: your child reads the narrator and you read the talking parts in voices, then switch. Read each task aloud. Your child answers out loud and writes a few words on the line.",
+        "instructions_parent": "Reread The Last Pancake together: your child reads the narrator and you read the talking parts in voices, then switch. Read each task aloud. Your child writes for 1, 4, 8 and 10 and answers the others out loud, and you tick Done.",
         "items": [
           {"type": "passage", "part": "The Last Pancake"},
           {"type": "problem", "text": "Who wants the last pancake?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Zainab says Nora just wants the pancake because she is greedy. Is Zainab right? Why does Nora think she should have it?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Felix thinks Sam wants it because he is the hungriest. Is Felix right? Why does Sam want it?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "What does Dad think, and why?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Zainab says Nora just wants the pancake because she is greedy. Is Zainab right? Why does Nora think she should have it?"},
+          {"type": "oral", "text": "Felix thinks Sam wants it because he is the hungriest. Is Felix right? Why does Sam want it?"},
+          {"type": "problem", "text": "What does Dad think, and why?", "answer": "lines", "lines": 2},
           {"type": "oral", "text": "Read Nora's first line in a voice that fits. What word told you how to say it?"},
           {"type": "oral", "text": "Read Dad's first line in a voice that fits. What words told you how to say it?"},
-          {"type": "problem", "text": "Sam roars two times before Mom cuts the pancake. How is the second roar different, and why?", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Sam roars two times before Mom cuts the pancake. How is the second roar different, and why?"},
           {"type": "problem", "text": "How does Nora respond when Dad wants to save the pancake for Mom?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "What is Mom's point of view, and how does it solve the problem?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Your grandpa missed breakfast. Retell it for Grandpa in two sentences the way Sam would tell it, starting with \"I\".", "answer": "lines", "lines": 2}
+          {"type": "oral", "text": "What is Mom's point of view, and how does it solve the problem?"},
+          {"type": "problem", "text": "Your grandpa missed breakfast. Retell it for Grandpa in two sentences the way Sam would tell it, starting with \"I\".", "answer": "lines", "lines": 3}
         ]
       }
     ]

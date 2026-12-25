@@ -48,14 +48,14 @@
     "worksheets": [
       {
         "title": "Banks, money and a storm",
-        "instructions_parent": "Put the jar, tray and passage away first. If storms are a worry, do 1 to 4 and leave the others for another day. In 7, any opinion with a reason is right.",
+        "instructions_parent": "Put the jar, tray and passage away first. Your child writes for 1, 4, 5 and 7, draws for 8 and answers 2, 3 and 6 out loud, and you tick Done. If storms are a worry, do 1 to 4 and leave the others for another day. In 7, any opinion with a reason is right.",
         "items": [
           { "type": "problem", "text": "Name two things that a bank does.", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Where does a bank get the money that it lends?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Mr. Ruiz borrows money from a bank to buy a truck for his work. What does he have to do later?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "A bank jar has 12 coins. The bank lends 7. How many are left in the jar?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "Where does a bank get the money that it lends?" },
+          { "type": "oral", "text": "Mr. Ruiz borrows money from a bank to buy a truck for his work. What does he have to do later?" },
+          { "type": "problem", "text": "A bank jar has 12 coins. The bank lends 7. How many are left in the jar?", "answer": "box" },
           { "type": "problem", "text": "Name three ways that a hurricane can change people's lives.", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Why was it hard to buy food after the storm, even at stores that were still standing?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "Why was it hard to buy food after the storm, even at stores that were still standing?" },
           { "type": "problem", "text": "What did Hancock Bank do that was unusual? Do you think it was a good idea? Why?", "answer": "lines", "lines": 3 },
           { "type": "problem", "text": "A flood washes out the only bridge into a town. Draw the town. Show two things that people can't do now, and one way that somebody could help.", "answer": "space", "space": 2.0 }
         ]

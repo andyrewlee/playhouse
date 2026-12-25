@@ -51,16 +51,16 @@
     "worksheets": [
       {
         "title": "Can you change it back?",
-        "instructions_parent": "Put the chart and the reading away first. After each answer, ask what your child would see, and how they know.",
+        "instructions_parent": "Put the chart and the reading away first. Your child writes for 1, 3, 6 and 7 and answers 4, 5 and 8 out loud, and you tick Done. After each answer, ask what your child would see, and how they know.",
         "items": [
           { "type": "problem", "text": "What can you do to ice to make it a liquid? How can you make it solid again?", "answer": "lines", "lines": 2 },
           { "type": "choice", "text": "Which of these can be changed back by cooling?", "choices": ["melted butter", "a fried egg"] },
           { "type": "problem", "text": "Why can't toast turn back into bread?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Chocolate melts in Rosa's pocket. She puts it in the fridge. What happens? What might be different about it?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Jon says, \"The juice froze, so it's ruined forever.\" What would you tell him?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "Chocolate melts in Rosa's pocket. She puts it in the fridge. What happens? What might be different about it?" },
+          { "type": "oral", "text": "Jon says, \"The juice froze, so it's ruined forever.\" What would you tell him?" },
           { "type": "problem", "text": "Name two clues that show that heating has made something new.", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Water inside a popcorn kernel gets very hot. What does it turn into, and what does it do?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "A candle burns for an hour. Some wax drips down and gets hard on the plate. Some of the candle is gone. Which part could be made into a candle again? Explain.", "answer": "lines", "lines": 3 }
+          { "type": "oral", "text": "A candle burns for an hour. Some wax drips down and gets hard on the plate. Some of the candle is gone. Which part could be made into a candle again? Explain." }
         ]
       }
     ]

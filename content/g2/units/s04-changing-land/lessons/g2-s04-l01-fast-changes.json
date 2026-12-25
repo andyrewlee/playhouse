@@ -50,7 +50,7 @@
     "worksheets": [
       {
         "title": "Fast changes",
-        "instructions_parent": "Put the tray and the reading away first. When an answer has no time in it, ask, 'How long would that take?'",
+        "instructions_parent": "Put the tray and the reading away first. Your child writes for 1, 2 and 6, draws for 3 and answers 7 and 8 out loud, and you tick Done. When an answer has no time in it, ask, 'How long would that take?'",
         "items": [
           { "type": "problem", "text": "Name two events that can change land quickly.", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "What is lava?", "answer": "lines", "lines": 1 },
@@ -58,8 +58,8 @@
           { "type": "choice", "text": "Which would change a hillside faster?", "choices": ["a landslide", "a slowly flowing stream"] },
           { "type": "choice", "text": "How long does the shaking in most earthquakes last?", "choices": ["a few minutes or less", "a week", "a year"] },
           { "type": "problem", "text": "The Parícutin volcano erupted for nine years. Why do scientists still call it a fast change?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Ravi read in one book that a landslide took less than a minute. Where else could he look to check it?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "A town is near a steep, bare hill. It has rained for five days. What might happen? What would you tell the people there?", "answer": "lines", "lines": 3 }
+          { "type": "oral", "text": "Ravi read in one book that a landslide took less than a minute. Where else could he look to check it?" },
+          { "type": "oral", "text": "A town is near a steep, bare hill. It has rained for five days. What might happen? What would you tell the people there?" }
         ]
       }
     ]

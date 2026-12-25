@@ -48,15 +48,15 @@
     "worksheets": [
       {
         "title": "Sort by properties",
-        "instructions_parent": "Put the test table and the reading away first. Read a problem aloud if that helps. Any sort is right in 6 if the rule fits every thing in it.",
+        "instructions_parent": "Put the test table and the reading away first. Your child writes for 4, 5 and 6, draws for 8 and answers 1 and 7 out loud, and you tick Done. Read a problem aloud if that helps. Any sort is right in 6 if the rule fits every thing in it.",
         "items": [
-          { "type": "problem", "text": "What is a property of a material? Give one example.", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "What is a property of a material? Give one example." },
           { "type": "choice", "text": "A cup is made of glass. Which word names the material?", "choices": ["cup", "glass"] },
           { "type": "choice", "text": "A drop of water sinks into a cloth. What would a drop do on a plastic bag?", "choices": ["sink in", "sit on top"] },
           { "type": "problem", "text": "Write two properties of foil.", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Sort these by what they are made of: a metal key, a wooden ruler, a steel nail, a pencil. Make two groups.", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Now sort these a different way: a rubber band, a brick, a sock, a glass jar. Say your rule.", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Omar says, \"A window is hard, so it can't break.\" What would you tell him?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Sort these by what they are made of: a metal key, a wooden ruler, a steel nail, a pencil. Make two groups.", "answer": "none", "visual": {"kind": "table", "rows": [["Group: ", "Group: "], ["", ""], ["", ""]], "min_cell": 2.6} },
+          { "type": "problem", "text": "Now sort these a different way: a rubber band, a brick, a sock, a glass jar. Say your rule.", "answer": "none", "visual": {"kind": "table", "rows": [["Group: ", "Group: "], ["", ""], ["", ""]], "min_cell": 2.6} },
+          { "type": "oral", "text": "Omar says, \"A window is hard, so it can't break.\" What would you tell him?" },
           { "type": "problem", "text": "Pick something in the room. Draw it, and label what it is made of and two properties.", "answer": "space", "space": 1.6 }
         ]
       }

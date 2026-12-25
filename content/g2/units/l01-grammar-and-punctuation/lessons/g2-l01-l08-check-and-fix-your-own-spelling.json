@@ -54,7 +54,7 @@
     "worksheets": [
       {
         "title": "Check and fix your own spelling",
-        "instructions_parent": "Have a children's dictionary on hand. Read each problem aloud. For problems 1, 2, 4 and 6, your child finds the misspelled word, checks it in the dictionary, and writes it correctly. Problem 7 is your child's own writing.",
+        "instructions_parent": "Have a children's dictionary on hand. Read each problem aloud. For problems 1, 2, 4 and 6, your child finds the misspelled word, checks it in the dictionary, and writes it correctly. Problem 7 is your child's own writing. They answer 8 out loud, and you tick Done.",
         "items": [
           {"type": "problem", "text": "Find the word that is spelled wrong. Check it, then write it right.\nWe played ball at the parck.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Find the word that is spelled wrong. Check it, then write it right.\nMy frend came over after school.", "answer": "lines", "lines": 1},
@@ -63,7 +63,7 @@
           {"type": "choice", "text": "The dog wagged its ______. Read both meanings in the dictionary. Which word fits?", "choices": ["tail", "tale"]},
           {"type": "problem", "text": "Find the word that is spelled wrong. Check it, then write it right.\nWe rode the trane to the city.", "answer": "lines", "lines": 1},
           {"type": "write", "text": "Write two sentences about your favorite food. Circle one word you are not sure of. Check it and fix it if you need to.", "lines": 3},
-          {"type": "problem", "text": "Why should you read the meaning after you find a word in the dictionary?", "answer": "lines", "lines": 2}
+          {"type": "oral", "text": "Why should you read the meaning after you find a word in the dictionary?"}
         ]
       }
     ]

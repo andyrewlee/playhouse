@@ -67,7 +67,7 @@
           {"type": "problem", "text": "How much longer is the longest ribbon than the shortest?", "answer": "box", "box_width": 1.8},
           {"type": "problem", "text": "Marisol needs ribbons longer than 10 inches for bows. How many does she have?", "answer": "box", "box_width": 1.8},
           {"type": "problem", "text": "Marisol cuts one more ribbon, 9 inches long. Where does its X go? ___\nHow many X's are above 9 now? ___", "answer": "none"},
-          {"type": "problem", "text": "Kofi's family measured their pencils in centimeters: 15, 17, 15, 16, 18, 15, 17. Make a line plot with a title and a unit.", "answer": "space", "space": 2.0}
+          {"type": "problem", "text": "Kofi's family measured their pencils in centimeters: 15, 17, 15, 16, 18, 15, 17. Make a line plot with a title and a unit.", "answer": "space", "space": 3.0}
         ]
       }
     ]

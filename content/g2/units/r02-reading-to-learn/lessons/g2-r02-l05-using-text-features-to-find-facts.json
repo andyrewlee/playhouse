@@ -61,7 +61,7 @@
     "worksheets": [
       {
         "title": "Using text features to find facts fast",
-        "instructions_parent": "Use the mini-book and the app page printed here (or the folded mini-book you made). Read each task aloud. Your child says which feature they used first, then writes the answer on the line.",
+        "instructions_parent": "Use the mini-book and the app page printed here (or the folded mini-book you made). Read each task aloud. Your child says which feature they used first, then writes for 1, 3, 4, 6 and 10 or says the answer for the others, and you tick Done.",
         "items": [
           {"type": "passage", "part": "Take Care of Your Teeth"},
           {"type": "passage", "part": "Your Two Sets of Teeth (page 1)"},
@@ -72,14 +72,14 @@
           {"type": "passage", "part": "Index (page 6)"},
           {"type": "info", "title": "The Smile Helper app page", "text": "Welcome to Smile Helper! Tap a choice on the menu.", "visual": {"kind": "table", "rows": [["Home", "Brushing", "Food", "Timer", "My Dentist Visits"], ["a little house", "a toothbrush", "an apple", "a clock", "a tooth with a star"]]}},
           {"type": "problem", "text": "What is the subheading on page 2?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "What does the caption on page 1 tell you?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "What does the caption on page 1 tell you?"},
           {"type": "problem", "text": "Which words in the book are in bold print? Name three.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "What does enamel mean? Where did you look?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Use the index. Which page tells about germs?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Use the index. Which page tells about germs?"},
           {"type": "problem", "text": "Arjun brushes his teeth once a day. Use the index to check: how many times a day does the book say to brush, and on which page?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "What is the difference between the glossary and the index?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Selin wants to see when her next dentist visit is. Which icon on the app page should she tap?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Babajide asks, \"Why is milk good for teeth?\" Which subheading and page should he read?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "What is the difference between the glossary and the index?"},
+          {"type": "oral", "text": "Selin wants to see when her next dentist visit is. Which icon on the app page should she tap?"},
+          {"type": "oral", "text": "Babajide asks, \"Why is milk good for teeth?\" Which subheading and page should he read?"},
           {"type": "problem", "text": "Write a caption for a new picture of someone flossing.", "answer": "lines", "lines": 1}
         ]
       }

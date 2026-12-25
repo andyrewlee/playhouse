@@ -48,15 +48,15 @@
     "worksheets": [
       {
         "title": "Seeds on the move",
-        "instructions_parent": "Put the model and the drawings away first. Spelling doesn't matter here. In 7, give your child time to picture the island before you say anything.",
+        "instructions_parent": "Put the model and the drawings away first. Your child writes for 1, 2 and 5, draws for 8 and answers 4, 6 and 7 out loud, and you tick Done. Spelling doesn't matter here. In 7, give your child time to picture the island before you say anything.",
         "items": [
           { "type": "problem", "text": "Why is it good for a seed to land away from its parent plant?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Name three ways that animals can move seeds.", "answer": "lines", "lines": 3 },
           { "type": "choice", "text": "A seed has tiny hooks all over it. How do you think it travels?", "choices": ["it floats on water", "it catches on fur", "it blows in the wind"] },
-          { "type": "problem", "text": "Why is a cherry sweet? How does that help the cherry tree?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "Why is a cherry sweet? How does that help the cherry tree?" },
           { "type": "problem", "text": "A squirrel buries 20 acorns and comes back for 17. What could happen to the other 3?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Max made a model seed out of a smooth marble. It fell off the fur every time. What could he change?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "An island has no animals with fur, but it has lots of birds. Which seeds would travel best there: seeds with hooks for fur, or seeds in berries? Explain.", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "Max made a model seed out of a smooth marble. It fell off the fur every time. What could he change?" },
+          { "type": "oral", "text": "An island has no animals with fur, but it has lots of birds. Which seeds would travel best there: seeds with hooks for fur, or seeds in berries? Explain." },
           { "type": "problem", "text": "Invent a new seed that gets a ride on an animal. Draw it, and label the part that helps it travel.", "answer": "space", "space": 1.7 }
         ]
       }

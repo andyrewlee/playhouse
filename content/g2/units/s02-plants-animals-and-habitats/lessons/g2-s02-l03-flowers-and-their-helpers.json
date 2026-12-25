@@ -49,15 +49,15 @@
     "worksheets": [
       {
         "title": "Flowers and their helpers",
-        "instructions_parent": "Put the model and the drawing away first. In 4 your child writes 1, 2 and 3 on the lines. In 7, any true difference is right.",
+        "instructions_parent": "Put the model and the drawing away first. Your child writes for 2, 4, 5 and 6, draws for 8 and answers 1 and 7 out loud, and you tick Done. In 4 your child writes 1, 2 and 3 on the lines. In 7, any true difference is right.",
         "items": [
-          { "type": "problem", "text": "What is pollen?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "What is pollen?" },
           { "type": "problem", "text": "Why does a bee visit a flower?", "answer": "lines", "lines": 1 },
           { "type": "choice", "text": "A bee flies from one poppy to another. What does it carry without meaning to?", "choices": ["seeds", "pollen", "honey"] },
           { "type": "problem", "text": "Put these in order. Write 1, 2 and 3.\n___ A seed grows.\n___ A bee gets dusty in a flower.\n___ Pollen rubs off on another flower.", "answer": "none" },
           { "type": "problem", "text": "A garden has lots of squash flowers but no insects. What do you think will happen to the squash? Why?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "In our model, what did the powder stand for? What did the glove stand for?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "What is one way that the model was not like a real bee and flower?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "What is one way that the model was not like a real bee and flower?" },
           { "type": "problem", "text": "Some flowers open only at night. They are white and smell strong. What kind of animal might visit them? Draw one such flower with its visitor.", "answer": "space", "space": 1.6 }
         ]
       }

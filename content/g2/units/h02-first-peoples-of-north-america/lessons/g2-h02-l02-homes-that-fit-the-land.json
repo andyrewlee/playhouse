@@ -48,14 +48,14 @@
     "worksheets": [
       {
         "title": "Homes that fit the land",
-        "instructions_parent": "Put the slips and sticks away first. In 7, look for a material that the place really has. In 8, the job matters more than the drawing.",
+        "instructions_parent": "Put the slips and sticks away first. Your child writes for 3, 4 and 7, draws for 8 and answers 1 and 6 out loud, and you tick Done. In 7, look for a material that the place really has. In 8, the job matters more than the drawing.",
         "items": [
-          { "type": "problem", "text": "Why was a tipi a good home for people who followed buffalo?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "Why was a tipi a good home for people who followed buffalo?" },
           { "type": "choice", "text": "What did the Haudenosaunee use to cover a longhouse?", "choices": ["elm bark", "mud", "snow"] },
           { "type": "problem", "text": "What is adobe made of?", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "Why do thick walls help in a place with hot days?", "answer": "lines", "lines": 2 },
           { "type": "match", "text": "Draw a line from each nation to its home.", "left": ["Lakota", "Haudenosaunee", "Taos Pueblo"], "right": ["longhouse", "adobe homes", "tipi"] },
-          { "type": "problem", "text": "Tell one way that the Haudenosaunee changed the forest where they lived.", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "Tell one way that the Haudenosaunee changed the forest where they lived." },
           { "type": "problem", "text": "A family lives on a rainy coast with giant cedar trees, near good fishing. What would you use to build their home, and why?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Draw one of the three homes. Label two parts and write what each part does.", "answer": "space", "space": 2.0 }
         ]

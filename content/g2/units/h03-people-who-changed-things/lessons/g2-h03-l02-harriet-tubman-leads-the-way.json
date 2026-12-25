@@ -46,15 +46,15 @@
     "worksheets": [
       {
         "title": "Harriet Tubman leads the way",
-        "instructions_parent": "Put the slips and passage away first. Talk before writing if your child wants to. In 5 and 8, any reasons that make sense are right.",
+        "instructions_parent": "Put the slips and passage away first. Your child writes for 2, 4, 6 and 8 and answers 1, 3, 5 and 7 out loud, and you tick Done. Talk before writing if your child wants to. In 5 and 8, any reasons that make sense are right.",
         "items": [
-          { "type": "problem", "text": "What was slavery?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "What was slavery?" },
           { "type": "problem", "text": "What did Harriet Tubman do after she became free?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "What was the Underground Railroad?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "What was the Underground Railroad?" },
           { "type": "problem", "text": "Name two things she knew or had that helped her on the way.", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Give two possible reasons why she went back again and again.", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "Give two possible reasons why she went back again and again." },
           { "type": "problem", "text": "Write one big question about the people who hid others in their homes.", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Sofia read that Harriet Tubman made about 13 trips. Her friend's book says 19. What could they do to find out which is right?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "Sofia read that Harriet Tubman made about 13 trips. Her friend's book says 19. What could they do to find out which is right?" },
           { "type": "problem", "text": "A family in 1850 leaves their home at night and takes almost nothing with them. Give two possible reasons.", "answer": "lines", "lines": 2 }
         ]
       }

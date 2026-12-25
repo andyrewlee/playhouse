@@ -58,17 +58,17 @@
     "worksheets": [
       {
         "title": "Asking and answering questions about facts",
-        "instructions_parent": "Your child reads the paragraphs about the queen and about bees helping plants aloud. Read each question aloud. Before writing, your child touches the words in the text that prove the answer, then writes a few words on the line.",
+        "instructions_parent": "Your child reads the paragraphs about the queen and about bees helping plants aloud. Read each question aloud. Before writing, your child touches the words in the text that prove the answer, then writes for 1, 3, 5, 9 and 10 or says the answer for the others, and you tick Done.",
         "items": [
           {"type": "passage", "part": "Busy Honeybees"},
           {"type": "problem", "text": "What is a hive?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Who cleans the hive and guards the door?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Who cleans the hive and guards the door?"},
           {"type": "problem", "text": "Where do bees store their honey?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Amara says bees carry nectar home on their fuzzy legs. Is Amara right? What do bees carry on their legs?", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Amara says bees carry nectar home on their fuzzy legs. Is Amara right? What do bees carry on their legs?"},
           {"type": "problem", "text": "Grandma Rosa sees bees on her flowers. Is it more likely a warm, sunny day or a snowy winter day? How do you know?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "How do bees make honey?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Why does a worker bee do a waggle dance?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Kenji's family grows cucumbers. Why should Kenji be glad when bees visit the garden?", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "How do bees make honey?"},
+          {"type": "oral", "text": "Why does a worker bee do a waggle dance?"},
+          {"type": "oral", "text": "Kenji's family grows cucumbers. Why should Kenji be glad when bees visit the garden?"},
           {"type": "problem", "text": "Write a question that starts with Where and answer it with the text.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Write a question that this text does NOT answer. Where could you look to find the answer?", "answer": "lines", "lines": 2}
         ]

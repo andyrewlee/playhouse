@@ -47,14 +47,14 @@
     "worksheets": [
       {
         "title": "Building simple and compound sentences",
-        "instructions_parent": "Read each problem aloud if needed. Your child circles or writes each answer, reading their new sentence aloud to check it sounds complete.",
+        "instructions_parent": "Read each problem aloud if needed. Your child circles for 1, writes for 2, 4, 7, 8 and 9 and says the new sentence for 3, 5 and 6, and you tick Done. Have them read each new sentence aloud to check it sounds complete.",
         "items": [
           {"type": "choice", "text": "Is it a complete sentence? The tall tree.", "choices": ["yes", "no"]},
           {"type": "problem", "text": "Fix it so it is complete: Swam across the pond.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Make it longer with what kind and where: The bird sang.", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Make it longer with what kind and where: The bird sang."},
           {"type": "problem", "text": "Join with and, but, or or so: Kofi was hungry. He made a peanut butter sandwich.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Join with and, but, or or so: Mei can walk to the library. She can ride her scooter.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Join with and, but, or or so: Our soccer game was hard. We won 3 to 2.", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Join with and, but, or or so: Mei can walk to the library. She can ride her scooter."},
+          {"type": "oral", "text": "Join with and, but, or or so: Our soccer game was hard. We won 3 to 2."},
           {"type": "problem", "text": "Move the when part to the front: We went to bed after the movie.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Rearrange the parts into a sentence: the / pond / ducks / swam / in / the", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Write a compound sentence about the weather today.", "answer": "lines", "lines": 1}

@@ -56,15 +56,15 @@
     "worksheets": [
       {
         "title": "Why countries trade",
-        "instructions_parent": "Put the map, cups and passage away first. In 6 and 7, look for what happens to both sides.",
+        "instructions_parent": "Put the map, cups and passage away first. Your child writes for 1, 4 and 6, draws for 8 and answers 2, 3, 5 and 7 out loud, and you tick Done. In 6 and 7, look for what happens to both sides.",
         "items": [
           { "type": "problem", "text": "Why do most Americans buy bananas that were grown in other countries?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "What do people in the other country get from the trade?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "How did the big metal box make trade easier?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Put the banana's trip in order: ship, store, farm, truck to the store.", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Name one person far away whose work helped to make your breakfast or lunch. What did they do?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "What do people in the other country get from the trade?" },
+          { "type": "oral", "text": "How did the big metal box make trade easier?" },
+          { "type": "problem", "text": "Put the banana's trip in order: ship, store, farm, truck to the store.", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "Name one person far away whose work helped to make your breakfast or lunch. What did they do?" },
           { "type": "problem", "text": "Town A has a lot of apples and no fish. Town B has a lot of fish and no apples. What should they do? Why would both be happy?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "A storm closes the port for two weeks. Name one thing that might happen at your store, and one thing that might happen at the banana farm.", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "A storm closes the port for two weeks. Name one thing that might happen at your store, and one thing that might happen at the banana farm." },
           { "type": "problem", "text": "Draw a thing you use that came from far away. Draw a line to two people who helped it get to you.", "answer": "space", "space": 2.0 }
         ]
       }

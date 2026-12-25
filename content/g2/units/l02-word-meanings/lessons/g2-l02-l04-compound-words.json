@@ -49,18 +49,18 @@
     "worksheets": [
       {
         "title": "Compound words",
-        "instructions_parent": "Read each question aloud, or let your child read it. Your child writes or circles each answer, using the frame \"A ___ for ___\" to explain a compound word.",
+        "instructions_parent": "Read each question aloud, or let your child read it. Your child writes or circles each answer, or says it for 5, 7 and 8, using the frame \"A ___ for ___\" to explain a compound word.",
         "items": [
-          {"type": "problem", "text": "Ravi built a doghouse for his new puppy. What two words make up **doghouse**? What is a doghouse?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Ravi built a doghouse for his new puppy. What two words make up **doghouse**? What is a doghouse?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "What two words make up **rainbow**? ______ and ______", "answer": "none"},
           {"type": "problem", "text": "On a cold night, Ingrid's family sat by the fireplace. What is a **fireplace**?", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Join two words to make a word that means a ball made of snow: ____________", "answer": "none"},
-          {"type": "problem", "text": "What is a **bedroom**?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "What is a **bedroom**?"},
           {"type": "choice", "text": "Which is a kind of boat?", "choices": ["a sailboat", "a boathouse"]},
-          {"type": "problem", "text": "Olu put on his sunglasses at the beach. What are **sunglasses** for?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "What do you think a **goldfish** is? Is it really made of gold?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Olu put on his sunglasses at the beach. What are **sunglasses** for?"},
+          {"type": "oral", "text": "What do you think a **goldfish** is? Is it really made of gold?"},
           {"type": "choice", "text": "Which word is not a compound word? Circle it.", "choices": ["cupcake", "playground", "happy", "sidewalk"]},
-          {"type": "problem", "text": "Make up a compound word of your own and tell what it would mean.", "answer": "lines", "lines": 1}
+          {"type": "problem", "text": "Make up a compound word of your own and tell what it would mean.", "answer": "lines", "lines": 2}
         ]
       }
     ]

@@ -53,16 +53,16 @@
     "worksheets": [
       {
         "title": "Prefixes change the meaning",
-        "instructions_parent": "Read each question aloud, or let your child read it. Your child writes or circles each answer. For a hard one, have them cover the prefix with a finger and say the base word first.",
+        "instructions_parent": "Read each question aloud, or let your child read it. Your child writes or circles each answer, and says 2, 8 and 10 out loud, and you tick Done. For a hard one, have them cover the prefix with a finger and say the base word first.",
         "items": [
           {"type": "problem", "text": "Amara said, \"It was unkind to laugh when I tripped.\" What does **unkind** mean?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Dmitri's water bottle is empty after soccer practice, so he asks to refill it. What does **refill** mean?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Dmitri's water bottle is empty after soccer practice, so he asks to refill it. What does **refill** mean?"},
           {"type": "problem", "text": "What does **dislike** mean?", "answer": "lines", "lines": 1},
           {"type": "choice", "text": "Which word means draw again?", "choices": ["redraw", "undraw"]},
           {"type": "problem", "text": "Lucía just got home from a sleepover. Which prefix would you add to **pack** to mean take things out of her bag? ______", "answer": "none"},
           {"type": "problem", "text": "What does **precut** mean, as in precut vegetables?", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Finish the sentence: I wrote cat as kat. I ____________ it.", "answer": "none"},
-          {"type": "problem", "text": "A book you haven't read yet says **preview** on a page. What do you think a preview lets you do?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "A book you haven't read yet says **preview** on a page. What do you think a preview lets you do?"},
           {"type": "choice", "text": "Which is the opposite of **appear**?", "choices": ["reappear", "disappear"]},
           {"type": "oral", "text": "Make your own: pick a prefix and a base word, say the new word and tell what it means."}
         ]

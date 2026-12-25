@@ -48,14 +48,14 @@
     "worksheets": [
       {
         "title": "Running a town",
-        "instructions_parent": "Put the map and passage away first. In 6, the reason counts as much as the choice.",
+        "instructions_parent": "Put the map and passage away first. Your child writes for 2, 5 and 8, draws for 7 and answers 1, 4 and 6 out loud, and you tick Done. In 6, the reason counts as much as the choice.",
         "items": [
-          { "type": "problem", "text": "Who chooses the city council?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "Who chooses the city council?" },
           { "type": "problem", "text": "What does a city council do?", "answer": "lines", "lines": 2 },
           { "type": "choice", "text": "Who does the work of clearing the roads?", "choices": ["the council", "the snow crew"] },
-          { "type": "problem", "text": "What is a responsibility?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "What is a responsibility?" },
           { "type": "problem", "text": "Name something residents, not city workers, may have to do after it snows.", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "A town has one plow and a big storm. Should it clear the street to the hospital or the street to the ice cream shop first? Why?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "A town has one plow and a big storm. Should it clear the street to the hospital or the street to the ice cream shop first? Why?" },
           { "type": "problem", "text": "Draw three people who help run a town. Label each one with their job.", "answer": "space", "space": 1.8 },
           { "type": "problem", "text": "The playground in Lakeside is full of broken glass. Write what a resident could do, what the council could do and what a worker could do.", "answer": "lines", "lines": 3 }
         ]

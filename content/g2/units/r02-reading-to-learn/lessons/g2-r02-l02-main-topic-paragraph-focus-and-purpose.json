@@ -58,14 +58,14 @@
     "worksheets": [
       {
         "title": "Main topic, paragraph focus and the author's purpose",
-        "instructions_parent": "Your child reads paragraphs 2 and 4 of How Does an Octopus Stay Safe? aloud. Read each task aloud. Your child writes a few words on the line or circles a purpose card, using the cards printed before problem 7.",
+        "instructions_parent": "Your child reads paragraphs 2 and 4 of How Does an Octopus Stay Safe? aloud. Read each task aloud. Your child writes a few words for 1, 2, 6 and 10 and says 3, 4 and 5, and you tick Done. For 7 to 9 they circle a purpose card, using the cards printed before problem 7.",
         "items": [
           {"type": "passage", "part": "How Does an Octopus Stay Safe?"},
           {"type": "problem", "text": "What is the main topic of How Does an Octopus Stay Safe?", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "What is paragraph 3 mostly about?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Wanjiru says paragraph 5 is mostly about suckers. Is that the whole focus? What is paragraph 5 mostly about?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Tomás watched a video where a fish swam right past an octopus. Which paragraph explains why?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "\"An octopus shoots away by pushing water out of its body.\" Which paragraph is this detail in, and what is that paragraph's focus?", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Wanjiru says paragraph 5 is mostly about suckers. Is that the whole focus? What is paragraph 5 mostly about?"},
+          {"type": "oral", "text": "Tomás watched a video where a fish swam right past an octopus. Which paragraph explains why?"},
+          {"type": "oral", "text": "\"An octopus shoots away by pushing water out of its body.\" Which paragraph is this detail in, and what is that paragraph's focus?"},
           {"type": "problem", "text": "Why did the author write this text?", "answer": "lines", "lines": 1},
           {"type": "info", "title": "Purpose cards", "visual": [{"kind": "card", "title": "Why Is Snow White?", "text": "Snow is made of tiny ice crystals. Light bounces off all their sides, so a pile of snow looks white."}, {"kind": "card", "title": "How to Feed a Goldfish", "text": "First, take a tiny pinch of fish food. Next, sprinkle it on top of the water. Then watch your fish eat. Feed it once or twice a day."}, {"kind": "card", "title": "The Old Oak Tree", "text": "The old oak tree in the park is taller than a house. Its bark is rough and gray, and its branches spread out wide like long arms."}]},
           {"type": "choice", "text": "Read the three purpose cards. Which one answers a question?", "choices": ["Snow card", "Goldfish card", "Oak Tree card"]},

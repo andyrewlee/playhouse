@@ -50,16 +50,16 @@
     "worksheets": [
       {
         "title": "What does a plant need?",
-        "instructions_parent": "Put the plant diary away first. In 4 and 7, ask your child how they decided. In 8, any fair plan is right.",
+        "instructions_parent": "Put the plant diary away first. Your child writes for 1, 5, 6 and 7, draws for 3 and answers 2 and 8 out loud, and you tick Done. In 4 and 7, ask your child how they decided. In 8, any fair plan is right.",
         "items": [
           { "type": "problem", "text": "Name two things most plants need to grow well.", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "In our test, why did two of the cups get the same amount of water?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "In our test, why did two of the cups get the same amount of water?" },
           { "type": "problem", "text": "A seedling grows in a dark cupboard. Draw what it looks like after a week, and label two things about it.", "answer": "space", "space": 1.4 },
           { "type": "choice", "text": "Kim grew three pots of beans. Which two pots show that beans need water?", "choices": ["A and B", "A and C", "B and C"], "visual": { "kind": "table", "rows": [["Pot", "Sun?", "Water?", "Height", "Color"], ["A", "yes", "yes", "12 cm", "green"], ["B", "no", "yes", "17 cm", "yellow"], ["C", "yes", "no", "3 cm", "brown"]] } },
           { "type": "problem", "text": "Kim's brother says pot B did best because it is the tallest. What would you tell him?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Where does a plant get its food?", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "Leo puts one plant in the dark with no water. It dies. Does he know if it needed light? Why?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "How could you test whether a plant needs soil? Say what you would change and what you would keep the same.", "answer": "lines", "lines": 3 }
+          { "type": "oral", "text": "How could you test whether a plant needs soil? Say what you would change and what you would keep the same." }
         ]
       }
     ]

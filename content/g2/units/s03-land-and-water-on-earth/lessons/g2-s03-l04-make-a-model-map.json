@@ -47,15 +47,15 @@
     "worksheets": [
       {
         "title": "Make a model map",
-        "instructions_parent": "Put the model out of sight first, and have colored pencils ready. In 8, check that every color or sign on the map is in the key, and ask where the river starts and ends.",
+        "instructions_parent": "Put the model out of sight first, and have colored pencils ready. Your child writes for 2, 4 and 5, draws for 3 and 8 and answers 1, 6 and 7 out loud, and you tick Done. In 8, check that every color or sign on the map is in the key, and ask where the river starts and ends.",
         "items": [
-          { "type": "problem", "text": "What does a map show that a drawing from the side doesn't?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "What does a map show that a drawing from the side doesn't?" },
           { "type": "problem", "text": "What is a map key for?", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "Draw a cup from the side. Then draw it as a bird would see it.", "answer": "space", "space": 1.2 },
-          { "type": "problem", "text": "On a map, blue means water, green means plain and brown means mountain. There's a thin blue line that goes from brown, across green, to a big blue area. What is the thin blue line? What is the big blue area?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "On a map, blue means water, green means plain and brown means mountain. There's a thin blue line that goes from brown, across green, to a big blue area. What is the thin blue line? What is the big blue area?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Theo made a model with a river that runs over the top of a mountain. What's wrong with it? How could he fix it?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Marie Tharp was told that she was wrong. What did she do?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "What is one thing that a model can show better than a flat map? What is one thing that's better about a map?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "Marie Tharp was told that she was wrong. What did she do?" },
+          { "type": "oral", "text": "What is one thing that a model can show better than a flat map? What is one thing that's better about a map?" },
           { "type": "problem", "text": "Draw a map of an island with a mountain, a lake, a river and a plain. Make a key.", "answer": "space", "space": 2.6 }
         ]
       }

@@ -58,7 +58,7 @@
           {"type": "problem", "text": "A class has 18 kids. Is 18 **odd** or **even**? Circle one.", "answer": "none"},
           {"type": "problem", "text": "Fill in: 10, 12, ___, ___, 18, 20", "answer": "none"},
           {"type": "problem", "text": "Count 13 shells by 2s. Is 13 **odd** or **even**? Circle one.", "answer": "none"},
-          {"type": "problem", "text": "Write all the odd numbers from 1 to 19.", "answer": "lines", "lines": 1}
+          {"type": "problem", "text": "Write all the odd numbers from 1 to 19.", "answer": "lines", "lines": 2}
         ]
       }
     ]

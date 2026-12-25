@@ -60,15 +60,15 @@
         "instructions_parent": "Read each problem aloud if needed. Your child colors the grids with crayons and writes each answer. Remind them that equal shares have the same number of small squares, even when they look different.",
         "items": [
           {"type": "problem", "text": "A square is split into 4 rows of 4 small squares. How many small squares in all?", "answer": "box", "visual": {"kind": "grid", "rows": 4, "cols": 4, "cell": 0.25}},
-          {"type": "problem", "text": "Color this square in fourths. How many small squares are in each fourth?", "answer": "box", "visual": {"kind": "grid", "rows": 4, "cols": 4, "cell": 0.25}},
-          {"type": "problem", "text": "Color this same-size square in fourths a different way.", "answer": "none", "visual": {"kind": "grid", "rows": 4, "cols": 4, "cell": 0.25}},
+          {"type": "problem", "text": "Color this square in fourths. How many small squares are in each fourth?", "answer": "box", "visual": {"kind": "grid", "rows": 4, "cols": 4, "cell": 0.4}},
+          {"type": "problem", "text": "Color this same-size square in fourths a different way.", "answer": "none", "visual": {"kind": "grid", "rows": 4, "cols": 4, "cell": 0.4}},
           {"type": "problem", "text": "3 kids share 6 square brownies in 2 rows of 3. How many does each third get?", "answer": "box", "visual": {"kind": "grid", "rows": 2, "cols": 3, "cell": 0.25}},
-          {"type": "problem", "text": "Color the 2 by 3 rectangle in thirds two different ways.", "answer": "none", "visual": [{"kind": "grid", "rows": 2, "cols": 3, "cell": 0.25}, {"kind": "grid", "rows": 2, "cols": 3, "cell": 0.25}]},
-          {"type": "problem", "text": "Ingrid cuts a square sandwich in half corner to corner. Kwame cuts a same-size one straight across. Whose half is bigger?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Color the 2 by 3 rectangle in thirds two different ways.", "answer": "none", "visual": [{"kind": "grid", "rows": 2, "cols": 3, "cell": 0.4}, {"kind": "grid", "rows": 2, "cols": 3, "cell": 0.4}]},
+          {"type": "problem", "text": "Ingrid cuts a square sandwich in half corner to corner. Kwame cuts a same-size one straight across. Whose half is bigger?", "answer": "lines", "lines": 1, "visual": {"kind": "figure", "width": 2.6, "height": 1.04, "shapes": [{"rect": [0.02, 0.02, 1, 1], "stroke": "#222222", "width": 1.2}, {"line": [0.02, 0.02, 1.02, 1.02], "stroke": "#222222", "width": 1.2}, {"rect": [1.5, 0.02, 1, 1], "stroke": "#222222", "width": 1.2}, {"line": [1.5, 0.52, 2.5, 0.52], "stroke": "#222222", "width": 1.2}]}},
           {"type": "problem", "text": "4 friends share a chocolate bar of 8 squares. How many squares in each fourth?", "answer": "box"},
-          {"type": "problem", "text": "A rectangle has 2 rows of 4 small squares. Color it in halves two different ways.", "answer": "none", "visual": [{"kind": "grid", "rows": 2, "cols": 4, "cell": 0.25}, {"kind": "grid", "rows": 2, "cols": 4, "cell": 0.25}]},
+          {"type": "problem", "text": "A rectangle has 2 rows of 4 small squares. Color it in halves two different ways.", "answer": "none", "visual": [{"kind": "grid", "rows": 2, "cols": 4, "cell": 0.4}, {"kind": "grid", "rows": 2, "cols": 4, "cell": 0.4}]},
           {"type": "problem", "text": "Teddy says a triangle fourth and a square fourth of the same square can't be the same amount. Is Teddy right? Prove it.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Rosa has half of a small pizza. Arjun has half of a big pizza. Same amount? Why?", "answer": "lines", "lines": 1}
+          {"type": "problem", "text": "Rosa has half of a small pizza. Arjun has half of a big pizza. Same amount? Why?", "answer": "lines", "lines": 2}
         ]
       }
     ]

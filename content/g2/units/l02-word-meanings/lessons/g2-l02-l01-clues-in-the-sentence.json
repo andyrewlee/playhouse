@@ -58,16 +58,16 @@
     "worksheets": [
       {
         "title": "Clues in the sentence",
-        "instructions_parent": "Read each sentence aloud with your child, or let them read it. Your child underlines the clue in the sentence, then says or writes what the word means.",
+        "instructions_parent": "Read each sentence aloud with your child, or let them read it. Your child underlines the clue in the sentence, then writes what the word means for 1, 3 and 5 or says it for the others, and you tick Done.",
         "items": [
           {"type": "problem", "text": "The kitten was tiny, so small that it fit in my hand. What does tiny mean?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "We ate juicy fruits such as peaches, oranges and watermelon. What does juicy mean?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "We ate juicy fruits such as peaches, oranges and watermelon. What does juicy mean?"},
           {"type": "problem", "text": "The ice at the skating rink was slippery, and Tariq fell down twice. What does slippery mean?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Keiko was nervous before her piano recital, but after she played the first song she felt calm. What does nervous mean?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Keiko was nervous before her piano recital, but after she played the first song she felt calm. What does nervous mean?"},
           {"type": "problem", "text": "The giant sunflower towered over the fence, much taller than anything in the garden. What does towered mean?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Grandma said, \"It's late. Time to hit the hay.\" What does hit the hay mean?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Rosa's room was so cluttered that toys, books and socks covered every inch of the floor. What does cluttered mean?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "The old dog was sluggish in the heat and moved slowly from shady spot to shady spot. What does sluggish mean?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Grandma said, \"It's late. Time to hit the hay.\" What does hit the hay mean?"},
+          {"type": "oral", "text": "Rosa's room was so cluttered that toys, books and socks covered every inch of the floor. What does cluttered mean?"},
+          {"type": "oral", "text": "The old dog was sluggish in the heat and moved slowly from shady spot to shady spot. What does sluggish mean?"},
           {"type": "problem", "text": "Use towered in a sentence of your own.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Use cluttered in a sentence with a describing word.", "answer": "lines", "lines": 1}
         ]

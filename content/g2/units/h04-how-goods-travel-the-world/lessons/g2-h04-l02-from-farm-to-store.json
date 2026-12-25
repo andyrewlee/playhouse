@@ -56,15 +56,15 @@
     "worksheets": [
       {
         "title": "From farm to store",
-        "instructions_parent": "Put the snack things and passage away first. Pennies are fine for 4. In 5 and 7, look for a reason that makes sense.",
+        "instructions_parent": "Put the snack things and passage away first. Your child writes for 1, 4 and 6, draws for 8 and answers 3, 5 and 7 out loud, and you tick Done. Pennies are fine for 4. In 5 and 7, look for a reason that makes sense.",
         "items": [
           { "type": "problem", "text": "Name three costs of making maple syrup.", "answer": "lines", "lines": 2 },
           { "type": "choice", "text": "Which one is a tool that can be used again and again?", "choices": ["the sap", "the bucket", "the firewood"] },
-          { "type": "problem", "text": "What does a maple farmer need to know?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "What does a maple farmer need to know?" },
           { "type": "problem", "text": "A lemonade cup costs 3 cents for the cup, 6 cents for lemons and 4 cents for sugar. What does it cost to make? You sell it for 20 cents. How much is left?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Bread is $3 at one store and $4 at another. Give one reason why the prices might be different.", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "Bread is $3 at one store and $4 at another. Give one reason why the prices might be different." },
           { "type": "problem", "text": "Nia knits hats. Name one thing she uses up, one tool, and one kind of know-how.", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "There was a late frost, and most of the peaches in the area died. What do you think will happen to the price of local peaches? Why?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "There was a late frost, and most of the peaches in the area died. What do you think will happen to the price of local peaches? Why?" },
           { "type": "problem", "text": "Draw the trip of one food from the farm to a store. Label two jobs that people do on the way.", "answer": "space", "space": 2.0 }
         ]
       }

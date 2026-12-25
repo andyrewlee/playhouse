@@ -95,7 +95,7 @@ Read each one aloud. Your child answers out loud or writes the answer.
 1. Yusuf wants a crunchy snack in his lunchbox. Name a food he could pack.
 2. Name a food that is juicy.
 3. Which is chewy: a bagel or a bowl of soup?
-4. Name something in our home that is soft.
+4. Name something at home that is soft.
 5. Marisol touched something prickly at the park. Name something it could have been.
 6. Which is sticky: tape or a sock?
 7. In Saturday at the Market, which food was spicy?

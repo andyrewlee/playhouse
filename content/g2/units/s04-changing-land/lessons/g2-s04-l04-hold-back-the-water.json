@@ -48,16 +48,16 @@
     "worksheets": [
       {
         "title": "Hold back the water",
-        "instructions_parent": "Put the plans away first. In 7, look for labels and one reason about shape. There is more than one good answer to 8, so listen for the reason.",
+        "instructions_parent": "Put the plans away first. Your child writes for 1, 2 and 5, draws for 7 and answers 4, 6 and 8 out loud, and you tick Done. In 7, look for labels and one reason about shape. There is more than one good answer to 8, so listen for the reason.",
         "items": [
           { "type": "problem", "text": "What is a flood?", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "Name two different ways to protect a house from a river.", "answer": "lines", "lines": 1 },
           { "type": "choice", "text": "Which wall is harder for water to push over?", "choices": ["one that's wide at the bottom", "one that's the same thin width all the way up"] },
-          { "type": "problem", "text": "Why is it a good idea to draw a plan before you build it?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Plan A kept the floor dry in a 2-cup flood, but broke in a 3-cup flood. Plan B let the floor get a bit wet both times, and never broke. Tell one good point and one bad point of each.", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "In Nijmegen, people moved the dike back. How did that help? What was hard about it?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Draw a river with a house beside it. Add a plan to protect the house. Label the parts, and write how one shape helps.", "answer": "space", "space": 2.2 },
-          { "type": "problem", "text": "A town builds a high wall on its side of the river. What might happen to the town across from it in the next flood?", "answer": "lines", "lines": 2 }
+          { "type": "oral", "text": "Why is it a good idea to draw a plan before you build it?" },
+          { "type": "problem", "text": "Plan A kept the floor dry in a 2-cup flood, but broke in a 3-cup flood. Plan B let the floor get a bit wet both times, and never broke. Tell one good point and one bad point of each.", "answer": "none", "visual": {"kind": "table", "rows": [["", "Plan A", "Plan B"], ["Good point", "", ""], ["Bad point", "", ""]], "min_cell": 2.2} },
+          { "type": "oral", "text": "In Nijmegen, people moved the dike back. How did that help? What was hard about it?" },
+          { "type": "problem", "text": "Draw a river with a house beside it. Add a plan to protect the house. Label the parts, and write how one shape helps.", "answer": "lines", "lines": 2, "visual": {"kind": "figure", "width": 6.4, "height": 2.2, "shapes": [{"rect": [0.02, 0.02, 6.36, 2.16], "stroke": "#8a8a8a", "width": 1}]} },
+          { "type": "oral", "text": "A town builds a high wall on its side of the river. What might happen to the town across from it in the next flood?" }
         ]
       }
     ]

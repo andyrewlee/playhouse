@@ -47,16 +47,16 @@
     "worksheets": [
       {
         "title": "Why did it change?",
-        "instructions_parent": "Put the cards, coins and passage away first. In 4 and 6, the reason or clue counts as much as the choice.",
+        "instructions_parent": "Put the cards, coins and passage away first. Your child writes for 1, 3, 5 and 7, draws for 8 and answers 2, 4 and 6 out loud, and you tick Done. In 4 and 6, the reason or clue counts as much as the choice.",
         "items": [
           { "type": "problem", "text": "What was unfair about the bus law in Montgomery?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "What did thousands of people do about it?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "What did thousands of people do about it?" },
           { "type": "problem", "text": "Name two ways that they got to work.", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Which is a more likely reason that the bus company was worried: it was losing fares every day, or it was winter? Why?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "Which is a more likely reason that the bus company was worried: it was losing fares every day, or it was winter? Why?" },
           { "type": "problem", "text": "Someone says, \"The law changed because Rosa Parks was tired.\" Is that the whole story? What would you add?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "The town pool closed for a week in July. Which reason is more likely: nobody likes to swim, or the pump broke? What clue would you look for?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "The town pool closed for a week in July. Which reason is more likely: nobody likes to swim, or the pump broke? What clue would you look for?" },
           { "type": "problem", "text": "The school garden used to be bare, and now it's full of flowers. Give two possible reasons. Circle the one you think is more likely.", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Draw one clue that shows why the bus law changed. Write what it shows.", "answer": "space", "space": 2.0 }
+          { "type": "problem", "text": "Draw one clue that shows why the bus law changed. Write what it shows.", "answer": "lines", "lines": 2, "visual": {"kind": "figure", "width": 6.4, "height": 2.2, "shapes": [{"rect": [0.02, 0.02, 6.36, 2.16], "stroke": "#8a8a8a", "width": 1}]} }
         ]
       }
     ]

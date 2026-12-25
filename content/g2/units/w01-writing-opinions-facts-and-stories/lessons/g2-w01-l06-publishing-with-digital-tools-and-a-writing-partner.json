@@ -59,14 +59,14 @@
     "worksheets": [
       {
         "title": "Publishing with digital tools and a writing partner",
-        "instructions_parent": "Read items 1 to 6 aloud away from the screen. Your child answers out loud or on the lines. Items 7 and 8 happen on the computer or tablet with a writing partner and you nearby.",
+        "instructions_parent": "Read items 1 to 6 aloud away from the screen. Your child writes for 1, 3 and 4 and answers 2, 5 and 6 out loud, and you tick Done. Items 7 and 8 happen on the computer or tablet with a writing partner and you nearby.",
         "items": [
           {"type": "problem", "text": "Which key starts a new paragraph?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Name three digital tools a writer can use, and what each one does.", "answer": "lines", "lines": 3},
+          {"type": "oral", "text": "Name three digital tools a writer can use, and what each one does."},
           {"type": "problem", "text": "OK to share or keep private? Write OK or Private.\n(a) the name of your favorite book ________\n(b) your password ________\n(c) the name of your school or club ________\n(d) a drawing of a dragon ________", "answer": "none"},
           {"type": "problem", "text": "The spell checker wants to change your friend's name Niamh to Name. What should you do?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Your writing partner, Kai, wants to use a different reason from yours. What could you say to Kai?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Malia finished writing on the family computer. What should she do now?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Your writing partner, Kai, wants to use a different reason from yours. What could you say to Kai?"},
+          {"type": "oral", "text": "Malia finished writing on the family computer. What should she do now?"},
           {"type": "oral", "text": "Write with a partner: plan a review of a book you both know with the five cards from lesson 1. Each writer gets one Reason card. Agree on the introduction and the conclusion together."},
           {"type": "oral", "text": "Type the review together, taking turns by sentence, add a picture, check it, and publish it with a grown-up's help."}
         ]

@@ -61,19 +61,19 @@
     "worksheets": [
       {
         "title": "Asking and answering questions about key details",
-        "instructions_parent": "Take turns reading The Missing Whale Book by paragraph. Then read each question aloud. Your child says the answer, finds the words that prove it, and writes a few words on the line.",
+        "instructions_parent": "Take turns reading The Missing Whale Book by paragraph. Then read each question aloud. Your child says the answer, finds the words that prove it, and writes a few words for 1, 3 and 5. They write 10 in full, and you tick Done for the others.",
         "items": [
           {"type": "passage", "part": "The Missing Whale Book"},
           {"type": "problem", "text": "What is the name of Priya's book?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Kenji thinks Leo is Priya's friend from school. Is Kenji right? Show the words that tell you.", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Kenji thinks Leo is Priya's friend from school. Is Kenji right? Show the words that tell you."},
           {"type": "problem", "text": "Amara says the book was due on Friday. Is Amara right? When was it due?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Where did Priya look first?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Where did Priya look first?"},
           {"type": "problem", "text": "What did they find under the couch cushions?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Why did Priya's chin wobble?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "How did Leo help Priya think of the answer?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Why did Priya check every page of the book?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "What did Ms. Lee thank Priya for, and why?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Your cousin hasn't read this story yet. Write one How or Why question for your cousin to answer, and the answer, with the words that prove it.", "answer": "lines", "lines": 2}
+          {"type": "oral", "text": "Why did Priya's chin wobble?"},
+          {"type": "oral", "text": "How did Leo help Priya think of the answer?"},
+          {"type": "oral", "text": "Why did Priya check every page of the book?"},
+          {"type": "oral", "text": "What did Ms. Lee thank Priya for, and why?"},
+          {"type": "problem", "text": "Your cousin hasn't read this story yet. Write one How or Why question for your cousin to answer, and the answer, with the words that prove it.", "answer": "lines", "lines": 3}
         ]
       }
     ]

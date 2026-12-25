@@ -58,19 +58,19 @@
     "worksheets": [
       {
         "title": "Reasons and two texts on one topic",
-        "instructions_parent": "Your child reads Trees Are Homes aloud. Read each task aloud. Your child answers out loud and writes a few words on the line.",
+        "instructions_parent": "Your child reads Trees Are Homes aloud. Read each task aloud. Your child writes for 1, 2, 5 and 10 and answers the others out loud, and you tick Done.",
         "items": [
           {"type": "passage", "part": "Trees Help People (by Nora)"},
           {"type": "passage", "part": "Trees Are Homes (by Eli)"},
           {"type": "problem", "text": "What is the point of Trees Help People?", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Name the three reasons the author of Trees Help People gives.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "What facts does Nora give to show that trees help us breathe?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "What is the point of Trees Are Homes?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "What facts does Nora give to show that trees help us breathe?"},
+          {"type": "oral", "text": "What is the point of Trees Are Homes?"},
           {"type": "problem", "text": "Name two reasons Eli gives.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Which reason in Trees Are Homes tells about animals that live inside trees?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Ingrid read only Trees Are Homes, and Ahanu read only Trees Help People. What important point would they both agree on?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Tariq says the two texts say the same thing. Is Tariq right? What is the most important difference?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Does either text say that trees give food? How is that the same and different in each one?", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Which reason in Trees Are Homes tells about animals that live inside trees?"},
+          {"type": "oral", "text": "Ingrid read only Trees Are Homes, and Ahanu read only Trees Help People. What important point would they both agree on?"},
+          {"type": "oral", "text": "Tariq says the two texts say the same thing. Is Tariq right? What is the most important difference?"},
+          {"type": "oral", "text": "Does either text say that trees give food? How is that the same and different in each one?"},
           {"type": "problem", "text": "Yusuf wants to write to the town that every town needs trees. Write one more reason Yusuf could give.", "answer": "lines", "lines": 2}
         ]
       }

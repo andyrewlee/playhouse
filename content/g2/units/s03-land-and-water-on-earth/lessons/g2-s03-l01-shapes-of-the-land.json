@@ -51,16 +51,16 @@
     "worksheets": [
       {
         "title": "Shapes of the land",
-        "instructions_parent": "Put the blanket and the drawings away first. In 7, look for shapes that could not be mixed up, not for neat drawing.",
+        "instructions_parent": "Put the blanket and the drawings away first. Your child writes for 2, 5 and 6, draws for 7 and answers 1, 4 and 8 out loud, and you tick Done. In 7, look for shapes that could not be mixed up, not for neat drawing.",
         "items": [
-          { "type": "problem", "text": "What is a landform?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "What is a landform?" },
           { "type": "problem", "text": "How is a hill different from a mountain?", "answer": "lines", "lines": 1 },
           { "type": "choice", "text": "Flat land that goes on for miles is called what?", "choices": ["a valley", "a plain", "a canyon"] },
-          { "type": "problem", "text": "Rain falls on a mountain with a valley beside it. Where does most of the water go? Why?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "Rain falls on a mountain with a valley beside it. Where does most of the water go? Why?" },
           { "type": "problem", "text": "Ines says, \"I'm standing on low land with steep rock walls on both sides, and there's a river next to me.\" Where might she be?", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "You want to plant a big field of corn. Which landform would you choose, and why?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Draw one line that shows a mountain, a valley, a hill and a plain. Label each one.", "answer": "space", "space": 1.6 },
-          { "type": "problem", "text": "An island looks like flat land floating on the water. Is it floating? What do you think is under it?", "answer": "lines", "lines": 2 }
+          { "type": "oral", "text": "An island looks like flat land floating on the water. Is it floating? What do you think is under it?" }
         ]
       }
     ]

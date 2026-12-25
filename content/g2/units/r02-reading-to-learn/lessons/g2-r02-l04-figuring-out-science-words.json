@@ -60,19 +60,19 @@
     "worksheets": [
       {
         "title": "Figuring out science words and phrases",
-        "instructions_parent": "Your child reads the woodchuck and squirrel paragraphs of Animals Get Ready for Winter aloud. Read each task aloud. For each word, your child says the meaning and points to the clue, then writes a few words on the line.",
+        "instructions_parent": "Your child reads the woodchuck and squirrel paragraphs of Animals Get Ready for Winter aloud. Read each task aloud. For each word, your child says the meaning and points to the clue, then writes for 1, 5, 6 and 10 or says the answer for the others, and you tick Done.",
         "items": [
           {"type": "passage", "part": "Animals Get Ready for Winter"},
           {"type": "problem", "text": "What does survive mean? What is the clue?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "What does migrate mean? What is the clue?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Mei's class follows monarch butterflies that leave Ohio each fall. Where are the butterflies flying to?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "What is a burrow?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "What does migrate mean? What is the clue?"},
+          {"type": "oral", "text": "Mei's class follows monarch butterflies that leave Ohio each fall. Where are the butterflies flying to?"},
+          {"type": "oral", "text": "What is a burrow?"},
           {"type": "problem", "text": "What does hibernate mean? Name two clues.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "What does the squirrel do with the nuts it stores?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Chidi spots a white hare on a snowy hill only when it hops. Which word from the text explains why it was hard to see? What does that word mean?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "What does make it through mean in the last sentence?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Read this new sentence: \"A chipmunk keeps a pantry, a hidden room full of seeds, inside its tunnel.\" What is a pantry here? What is the clue?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Use migrate or hibernate in a sentence of your own.", "answer": "lines", "lines": 1}
+          {"type": "oral", "text": "Chidi spots a white hare on a snowy hill only when it hops. Which word from the text explains why it was hard to see? What does that word mean?"},
+          {"type": "oral", "text": "What does make it through mean in the last sentence?"},
+          {"type": "oral", "text": "Read this new sentence: \"A chipmunk keeps a pantry, a hidden room full of seeds, inside its tunnel.\" What is a pantry here? What is the clue?"},
+          {"type": "problem", "text": "Use migrate or hibernate in a sentence of your own.", "answer": "lines", "lines": 2}
         ]
       }
     ]

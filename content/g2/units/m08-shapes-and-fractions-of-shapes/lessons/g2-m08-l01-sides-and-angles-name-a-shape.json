@@ -64,7 +64,7 @@
           {"type": "problem", "text": "A nut from the toolbox has a face with 6 straight sides. What is that shape called?", "answer": "box", "box_width": 2.0},
           {"type": "problem", "text": "A sticky note is a square. Draw one. How many angles does it have? ___", "answer": "space", "space": 1.0},
           {"type": "problem", "text": "A shape has 5 angles. How many sides does it have?", "answer": "box"},
-          {"type": "problem", "text": "A ruler is a long, thin rectangle. Is it a quadrilateral? How do you know?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A ruler is a long, thin rectangle. Is it a quadrilateral? How do you know?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Draw a hexagon that is stretched out and doesn't look like a honeycomb cell.", "answer": "space", "space": 1.1},
           {"type": "problem", "text": "Hiroshi says a pentagon has 6 sides. Is Hiroshi right? Fix it.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "A dinner plate is a circle. How many angles does it have?", "answer": "box"},

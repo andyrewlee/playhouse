@@ -47,14 +47,14 @@
     "worksheets": [
       {
         "title": "Take it apart, make it new",
-        "instructions_parent": "Put the bricks away until 8, then hand over 6 blocks or paper shapes. There are two good answers to 6. Look for the reason.",
+        "instructions_parent": "Put the bricks away until 8, then hand over 6 blocks or paper shapes. Your child writes for 1, 2, 3 and 7, draws for 8 and answers 4 and 6 out loud, and you tick Done. There are two good answers to 6. Look for the reason.",
         "items": [
           { "type": "problem", "text": "You build a robot with 9 blocks, take it apart and use every block to build a bed. How many blocks are in the bed?", "answer": "box" },
           { "type": "problem", "text": "What changed when the robot turned into the bed? What stayed the same?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Tia's long wall and Ben's small tower each have 10 bricks. Ben says Tia has more. Is he right? How could they check?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Before a big thing is moved in pieces, why might workers number each piece?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "Before a big thing is moved in pieces, why might workers number each piece?" },
           { "type": "choice", "text": "Which of these is making something new from the same pieces?", "choices": ["melting a candle", "turning a block house into a block truck", "eating an apple"] },
-          { "type": "problem", "text": "The parts of a bike are lying in a pile. Is it a bike? Explain what you think.", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "The parts of a bike are lying in a pile. Is it a bike? Explain what you think." },
           { "type": "problem", "text": "Name something at home that is made of small pieces. What else could the same pieces make?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Take 6 blocks or paper shapes. Draw two different things you can make with the same 6.", "answer": "space", "space": 1.8 }
         ]

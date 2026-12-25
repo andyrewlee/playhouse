@@ -47,14 +47,14 @@
     "worksheets": [
       {
         "title": "The best stuff for the job",
-        "instructions_parent": "Put the results table away first. Let your child study the numbers in 3 on their own. In 8, look for a material that is labeled and a need that it meets.",
+        "instructions_parent": "Put the results table away first. Your child writes for 2, 3 and 7, draws for 8 and answers 1, 4, 5 and 6 out loud, and you tick Done. Let your child study the numbers in 3 on their own. In 8, look for a material that is labeled and a need that it meets.",
         "items": [
-          { "type": "problem", "text": "What makes a test fair?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "What makes a test fair?" },
           { "type": "problem", "text": "What are two things a raincoat must do?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Lin tested three cloths with 10 drops of water each. Which cloth is best for an umbrella? How do you know?", "answer": "lines", "lines": 1, "visual": { "kind": "table", "rows": [["Cloth", "Drops that came through"], ["red", "7"], ["blue", "0"], ["green", "3"]] } },
-          { "type": "problem", "text": "Lin needs a cloth for wiping up spills. Is the blue cloth a good choice? Why or why not?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Sam gave the foil 1 drop of water and the paper 20 drops. What is wrong with his test?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Foil keeps water out, but it tears. Plastic keeps water out and bends. Which is better for a raincoat, and why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Lin tested three cloths with 10 drops of water each. Which cloth is best for an umbrella? How do you know?", "answer": "lines", "lines": 2, "visual": { "kind": "table", "rows": [["Cloth", "Drops that came through"], ["red", "7"], ["blue", "0"], ["green", "3"]] } },
+          { "type": "oral", "text": "Lin needs a cloth for wiping up spills. Is the blue cloth a good choice? Why or why not?" },
+          { "type": "oral", "text": "Sam gave the foil 1 drop of water and the paper 20 drops. What is wrong with his test?" },
+          { "type": "oral", "text": "Foil keeps water out, but it tears. Plastic keeps water out and bends. Which is better for a raincoat, and why?" },
           { "type": "problem", "text": "Name a good material for a window and a bad one. Give a reason for each.", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Design a lunch bag. Draw it, label the material you would use, and write what the material must do.", "answer": "space", "space": 1.8 }
         ]

@@ -70,7 +70,7 @@
           {"type": "problem", "text": "Yusuf wants a **crunchy** snack in his lunchbox. Name a food he could pack. ____________", "answer": "none"},
           {"type": "problem", "text": "Name a food that is **juicy**. ____________", "answer": "none"},
           {"type": "choice", "text": "Which is **chewy**?", "choices": ["a bagel", "a bowl of soup"]},
-          {"type": "problem", "text": "Name something in our home that is **soft**. ____________", "answer": "none"},
+          {"type": "problem", "text": "Name something at home that is **soft**. ____________", "answer": "none"},
           {"type": "problem", "text": "Marisol touched something **prickly** at the park. Name something it could have been. ____________", "answer": "none"},
           {"type": "choice", "text": "Which is **sticky**?", "choices": ["tape", "a sock"]},
           {"type": "problem", "text": "In Saturday at the Market, which food was **spicy**?", "answer": "lines", "lines": 1},

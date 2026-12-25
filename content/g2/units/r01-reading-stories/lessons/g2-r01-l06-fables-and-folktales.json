@@ -56,20 +56,20 @@
     "worksheets": [
       {
         "title": "Fables and folktales: retell and find the lesson",
-        "instructions_parent": "Read the Anansi tale aloud to your child, then reread both tales together, taking turns by paragraph. Read each task aloud. Your child answers out loud; for the retells, they can write two or three sentences or tell them to you.",
+        "instructions_parent": "Read the Anansi tale aloud to your child, then reread both tales together, taking turns by paragraph. Read each task aloud. Your child writes for 2, 4, 8 and 10 and tells you the retells and the others, and you tick Done.",
         "items": [
           {"type": "passage", "part": "The Lion and the Mouse (a fable first told in ancient Greece)"},
           {"type": "passage", "part": "Stone Soup (a folktale told in many countries in Europe)"},
           {"type": "info", "title": "Anansi and the Pot of Wisdom", "text": "A folktale from the Ashanti people of Ghana, in West Africa.\nLong ago, Anansi the spider wanted to be the wisest creature in the world. So he gathered up all the wisdom he could find and sealed it in a big clay pot. \"I will hide it at the top of the tallest tree,\" he said, \"and no one else will ever have any.\"\nAnansi tied the pot to his front and began to climb. But the pot kept bumping against the tree, and Anansi kept slipping down. His young son watched from below. \"Father,\" he called, \"why don't you tie the pot on your back? Then you can hold the tree.\"\nAnansi stopped. His small son had a wise idea that he did not have! He was so surprised that the pot slipped from his hands. It fell, cracked open, and the wisdom blew out and scattered all over the world. And that is why everyone has a little bit of wisdom."},
-          {"type": "problem", "text": "Nia's grandma has never heard The Lion and the Mouse. Retell it for her in four or five sentences.", "answer": "lines", "lines": 3},
+          {"type": "oral", "text": "Nia's grandma has never heard The Lion and the Mouse. Retell it for her in four or five sentences."},
           {"type": "problem", "text": "What did the mouse promise the lion?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "How did the mouse keep the promise?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "How did the mouse keep the promise?"},
           {"type": "problem", "text": "Ravi says the moral of The Lion and the Mouse is \"Lions are strong.\" Is Ravi right? What is the moral?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Why did nobody share food with the traveler at first?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Retell Stone Soup in four or five sentences.", "answer": "lines", "lines": 3},
-          {"type": "problem", "text": "What is the central message of Stone Soup? Tell about a time your family shared like the villagers.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "What did Anansi want, and what happened to the pot?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "What lesson does Anansi learn from his son?", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Why did nobody share food with the traveler at first?"},
+          {"type": "oral", "text": "Retell Stone Soup in four or five sentences."},
+          {"type": "oral", "text": "What is the central message of Stone Soup? Tell about a time your family shared like the villagers."},
+          {"type": "problem", "text": "What did Anansi want, and what happened to the pot?", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "What lesson does Anansi learn from his son?"},
           {"type": "problem", "text": "These three tales come from different places. What is one way their lessons are alike?", "answer": "lines", "lines": 2}
         ]
       }

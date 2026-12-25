@@ -52,18 +52,18 @@
     "worksheets": [
       {
         "title": "How events and ideas connect",
-        "instructions_parent": "Your child reads the third paragraph of each text aloud. Read each task aloud. Your child writes a few words on the line and draws the water cycle in the box at the end.",
+        "instructions_parent": "Your child reads the third paragraph of each text aloud. Read each task aloud. Your child writes for 1, 2, 5 and 9 and answers 3, 4, 6, 7 and 8 out loud, and you tick Done. For 10 they draw the water cycle in the box.",
         "items": [
           {"type": "passage", "part": "Water on the Move"},
           {"type": "passage", "part": "Mail on Horseback"},
           {"type": "problem", "text": "Lars leaves a bowl of water on the porch on a sunny day. By evening, some of the water is gone. What did the sun do?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "What is water vapor?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Hiroshi sees drops on the outside of a cold juice bottle. Which step of the water cycle is that, and why does it happen?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Why do the drops in a cloud fall?", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Hiroshi sees drops on the outside of a cold juice bottle. Which step of the water cycle is that, and why does it happen?"},
+          {"type": "oral", "text": "Why do the drops in a cloud fall?"},
           {"type": "problem", "text": "Finish the sentence: The air is very cold, so the drops fall as ____________.", "answer": "none"},
-          {"type": "problem", "text": "Why did a company start the Pony Express?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "How did riders keep the mail moving day and night?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Zainab's grandpa says the telegraph put the Pony Express out of business. What did the telegraph do that the Pony Express couldn't?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Why did a company start the Pony Express?"},
+          {"type": "oral", "text": "How did riders keep the mail moving day and night?"},
+          {"type": "oral", "text": "Zainab's grandpa says the telegraph put the Pony Express out of business. What did the telegraph do that the Pony Express couldn't?"},
           {"type": "problem", "text": "Finish the sentence: Because the telegraph was so much faster, ...", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Draw the water cycle as a circle of four or five pictures with arrows, and write a connecting word on each arrow.", "answer": "space", "space": 2.6}
         ]

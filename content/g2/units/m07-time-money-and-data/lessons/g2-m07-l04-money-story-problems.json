@@ -63,7 +63,7 @@
           {"type": "problem", "text": "A cap costs $9. Malik has a $5 bill and two $1 bills. How much more does he need?", "answer": "box", "visual": {"kind": "coins", "coins": ["five", "dollar", "dollar"]}},
           {"type": "problem", "text": "A puzzle costs $7. Sione pays with a $10 bill. How much change?", "answer": "box", "work": 0.55},
           {"type": "problem", "text": "For his birthday, Ravi gets two $10 bills and one $5 bill. How much money is that?", "answer": "box", "visual": {"kind": "coins", "coins": ["ten", "ten", "five"]}},
-          {"type": "problem", "text": "A yo-yo costs 85¢. Elif has 60¢. How much more does Elif need?", "answer": "box"},
+          {"type": "problem", "text": "A yo-yo costs 85¢. Elif has 60¢. How much more does Elif need?", "answer": "box", "work": 0.55},
           {"type": "problem", "text": "Thandi has $1. At the school store she buys a pencil for 25¢ and an eraser for 40¢. How much money is left?", "answer": "box", "work": 0.55},
           {"type": "choice", "text": "Which is written the right way for sixty cents? Circle it.", "choices": ["$60", "60¢", "¢60"]}
         ]

@@ -51,15 +51,15 @@
     "worksheets": [
       {
         "title": "Root words and word families",
-        "instructions_parent": "Read each question aloud, or let your child read it. Your child writes or circles each answer, saying the root word out loud first.",
+        "instructions_parent": "Read each question aloud, or let your child read it. Your child writes or circles each answer, saying the root word out loud first. They answer 6 and 7 out loud, and you tick Done.",
         "items": [
           {"type": "problem", "text": "Kwame wants to be a teacher someday. What is the root word in **teacher**? ______", "answer": "none"},
           {"type": "problem", "text": "Mei painted a colorful kite for the park. What is the root word in **colorful**? ______", "answer": "none"},
-          {"type": "problem", "text": "What does **careless** mean? What is its root?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What does **careless** mean? What is its root?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "You know the word build. What is a **builder**?", "answer": "lines", "lines": 1},
           {"type": "choice", "text": "Which word is in the same family as **kind**?", "choices": ["kindness", "kitchen"]},
-          {"type": "problem", "text": "The math page had an additional problem at the bottom. What does **additional** mean?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "You know the word farm. What do you think a **farmer** does?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "The math page had an additional problem at the bottom. What does **additional** mean?"},
+          {"type": "oral", "text": "You know the word farm. What do you think a **farmer** does?"},
           {"type": "problem", "text": "Sort into two families: thankful, darkness, thanking, darken, thankless, darkest.", "answer": "none", "visual": {"kind": "table", "rows": [["thank family", "dark family"], ["", ""], ["", ""], ["", ""]], "min_cell": 2.4}},
           {"type": "problem", "text": "Name three words in the **snow** family.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Farah's puppy was fearless and ran right up to the big horse. What does **fearless** mean? How did the root help?", "answer": "lines", "lines": 2}

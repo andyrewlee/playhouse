@@ -46,16 +46,16 @@
     "worksheets": [
       {
         "title": "Two tellings of one event",
-        "instructions_parent": "Put the passage and slips away first. Read the two accounts in 5 aloud twice in the same voice. In 8, both sentences must be about the same picnic.",
+        "instructions_parent": "Put the passage and slips away first. Your child writes for 2, 3, 5 and 7, draws for 8 and answers 1, 4 and 6 out loud, and you tick Done. Read the two accounts in 5 aloud twice in the same voice. In 8, both sentences must be about the same picnic.",
         "items": [
-          { "type": "problem", "text": "Who was Ruby Bridges, and what did she do in 1960?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "Who was Ruby Bridges, and what did she do in 1960?" },
           { "type": "problem", "text": "What did Ruby think the crowd was?", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "What did the marshal remember about Ruby?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Why did they tell about that morning in different ways?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "Why did they tell about that morning in different ways?" },
           { "type": "problem", "text": "Ana says, \"The race was so long and hot. I was thirsty.\" Grandma says, \"The race was exciting! Ana passed three runners.\" What is the same in both? Name one thing only Ana tells.", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Why might Ana and Grandma tell about it differently?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "Why might Ana and Grandma tell about it differently?" },
           { "type": "problem", "text": "One friend says the parade had 5 drums. Another says 7. How could you find out?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Draw a dog stealing a sandwich at a picnic. Then write one sentence about it from the person who lost the sandwich, and one from the person who had the camera.", "answer": "space", "space": 2.2 }
+          { "type": "problem", "text": "Draw a dog stealing a sandwich at a picnic. Then write one sentence about it from the person who lost the sandwich, and one from the person who had the camera.", "answer": "lines", "lines": 4, "visual": {"kind": "figure", "width": 6.4, "height": 2.2, "shapes": [{"rect": [0.02, 0.02, 6.36, 2.16], "stroke": "#8a8a8a", "width": 1}]} }
         ]
       }
     ]

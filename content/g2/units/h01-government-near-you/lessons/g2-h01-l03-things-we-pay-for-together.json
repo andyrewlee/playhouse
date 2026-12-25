@@ -47,15 +47,15 @@
     "worksheets": [
       {
         "title": "Things we pay for together",
-        "instructions_parent": "Put the cards and passage away first. In 5, check that the choices add up to 10 pennies or less, then listen for the reason.",
+        "instructions_parent": "Put the cards and passage away first. Your child writes for 2, 5 and 6, draws for 8 and answers 1, 4 and 7 out loud, and you tick Done. In 5, check that the choices add up to 10 pennies or less, then listen for the reason.",
         "items": [
-          { "type": "problem", "text": "What is a tax?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "What is a tax?" },
           { "type": "problem", "text": "Name one good and one service that a government provides.", "answer": "lines", "lines": 2 },
           { "type": "choice", "text": "Which one does a town usually pay for with taxes?", "choices": ["a stop sign", "a birthday cake"] },
-          { "type": "problem", "text": "How did Peterborough pay for its library books?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "How did Peterborough pay for its library books?" },
           { "type": "problem", "text": "A town has 10 pennies. It can't buy all three things. Which would you choose, and why?", "answer": "lines", "lines": 2, "visual": { "kind": "table", "rows": [["Thing", "Pennies"], ["park", "4"], ["bridge", "6"], ["fireworks", "3"]] } },
           { "type": "problem", "text": "Jo says, \"The playground is free. Nobody paid for it.\" What would you tell Jo?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Why would it be hard for each family to buy its own street lights?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "Why would it be hard for each family to buy its own street lights?" },
           { "type": "problem", "text": "Draw something in your town that people paid for together. Show two different people using it.", "answer": "space", "space": 1.8 }
         ]
       }

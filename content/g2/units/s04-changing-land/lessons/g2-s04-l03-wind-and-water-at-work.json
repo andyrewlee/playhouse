@@ -49,16 +49,16 @@
     "worksheets": [
       {
         "title": "Wind and water at work",
-        "instructions_parent": "Put the scoreboard away first. Let your child read the table in 4 without help. In 7, the label should tell how the plan helps, not only what it is.",
+        "instructions_parent": "Put the scoreboard away first. Your child writes for 2, 3 and 4, draws for 7 and answers 1, 5, 6 and 8 out loud, and you tick Done. Let your child read the table in 4 without help. In 7, the label should tell how the plan helps, not only what it is.",
         "items": [
-          { "type": "problem", "text": "How does wind change the shape of a sandy beach?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "How does wind change the shape of a sandy beach?" },
           { "type": "problem", "text": "Name two ways to protect land from wind or water.", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "How do plant roots help?", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "Zoe tested three hills with the same rain. Which way worked best? Did the pebbles help? How do you know?", "answer": "lines", "lines": 2, "visual": { "kind": "table", "rows": [["Hill", "Sand lost"], ["bare", "9 spoons"], ["pebbles", "4 spoons"], ["grass", "1 spoon"]] } },
-          { "type": "problem", "text": "Zoe's brother gave his hill less rain than hers and said that his was the best. What's wrong with his test?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "The people at the lighthouse tried sandbags and walls, and then moved the tower. What was one good thing and one hard thing about moving it?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "Zoe's brother gave his hill less rain than hers and said that his was the best. What's wrong with his test?" },
+          { "type": "oral", "text": "The people at the lighthouse tried sandbags and walls, and then moved the tower. What was one good thing and one hard thing about moving it?" },
           { "type": "problem", "text": "A farmer's soil blows away every spring. Draw a plan to help. Label how it works.", "answer": "space", "space": 1.7 },
-          { "type": "problem", "text": "A fence on a beach catches lots of sand. The next beach along is getting smaller. What might be happening?", "answer": "lines", "lines": 2 }
+          { "type": "oral", "text": "A fence on a beach catches lots of sand. The next beach along is getting smaller. What might be happening?" }
         ]
       }
     ]

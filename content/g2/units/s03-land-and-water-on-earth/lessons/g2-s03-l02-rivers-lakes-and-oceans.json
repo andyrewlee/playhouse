@@ -49,14 +49,14 @@
     "worksheets": [
       {
         "title": "Rivers, lakes and oceans",
-        "instructions_parent": "Put the glasses and the map away first. Have a blue and a brown pencil ready for 8, and ask your child why the arrow points that way.",
+        "instructions_parent": "Put the glasses and the map away first. Your child writes for 2, 5 and 7, draws for 8 and answers 4 and 6 out loud, and you tick Done. Have a blue and a brown pencil ready for 8, and ask your child why the arrow points that way.",
         "items": [
           { "type": "choice", "text": "Is there more land or more water on the surface of Earth?", "choices": ["more land", "more water"] },
           { "type": "problem", "text": "How is ocean water different from the water in most rivers?", "answer": "lines", "lines": 1 },
           { "type": "choice", "text": "Where is most of the fresh water on Earth?", "choices": ["in rivers", "in lakes", "in ice"] },
-          { "type": "problem", "text": "How is a lake different from a river?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "How is a lake different from a river?" },
           { "type": "problem", "text": "A river starts in the mountains. Which way will it flow? How do you know?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "A map shows blue all around a bit of green. What is the green part? What is the blue part if it's salty?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "A map shows blue all around a bit of green. What is the green part? What is the blue part if it's salty?" },
           { "type": "problem", "text": "Sailors on the ocean carry drinking water with them. Why?", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "Draw a map with a mountain, a river, a lake and an ocean. Show with an arrow which way the river flows.", "answer": "space", "space": 2 }
         ]

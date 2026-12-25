@@ -47,15 +47,15 @@
     "worksheets": [
       {
         "title": "Many nations, many places",
-        "instructions_parent": "Put the jar and passage away first. In 7, any idea that uses the land sensibly is right. Ask your child to say it aloud before writing.",
+        "instructions_parent": "Put the jar and passage away first. Your child writes for 2, 3 and 5, draws for 8 and answers 1, 6 and 7 out loud, and you tick Done. In 7, any idea that uses the land sensibly is right.",
         "items": [
-          { "type": "problem", "text": "Are all Native Americans one nation? Explain.", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "Are all Native Americans one nation? Explain." },
           { "type": "problem", "text": "What is the weather like where the Hopi live?", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "Why do Hopi farmers plant corn so deep?", "answer": "lines", "lines": 2 },
           { "type": "choice", "text": "What did the Makah use to make their canoes?", "choices": ["cedar logs", "sand", "corn stalks"] },
           { "type": "problem", "text": "Which nation would be more likely to dry halibut for the winter? Why?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Name one way the Hopi and the Makah are alike.", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Imagine a place with deep snow, many deer and no trees. Tell one thing that people living there would have to figure out, and how the land might help.", "answer": "lines", "lines": 3 },
+          { "type": "oral", "text": "Name one way the Hopi and the Makah are alike." },
+          { "type": "oral", "text": "Imagine a place with deep snow, many deer and no trees. Tell one thing that people living there would have to figure out, and how the land might help." },
           { "type": "problem", "text": "Draw the Hopi land on one side and the Makah land on the other. Show where the food comes from in each.", "answer": "space", "space": 2.0 }
         ]
       }

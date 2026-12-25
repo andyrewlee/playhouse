@@ -49,16 +49,16 @@
     "worksheets": [
       {
         "title": "Slow changes",
-        "instructions_parent": "Put the cubes and the table away first. For 6, a small drawing is as good as words. In 8, look for a question that asks for evidence.",
+        "instructions_parent": "Put the cubes and the table away first. Your child writes for 1, 5 and 7, draws for 2 and answers 4, 6 and 8 out loud, and you tick Done. For 6, a small drawing is as good as words. In 8, look for a question that asks for evidence.",
         "items": [
           { "type": "problem", "text": "Name one slow change to land.", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "A rock has sharp corners. After thousands of years in a river, what will it look like? Draw both.", "answer": "space", "space": 1.3 },
           { "type": "choice", "text": "Which takes the longest?", "choices": ["a landslide", "a volcano growing in a field", "a river cutting a deep canyon"] },
-          { "type": "problem", "text": "Why can't you see a mountain wearing away?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "In our test, what did the jar stand for? What did the sugar cubes stand for?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "The rock at the top of Niagara Falls is hard, and the rock under it is soft. How does that make the falls move?", "answer": "lines", "lines": 3 },
-          { "type": "problem", "text": "Sort these into fast and slow: an earthquake, a mountain being worn down, a rock fall, a pebble getting smooth.", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Ana says, \"This canyon must have been made by a giant earthquake, because it's so big.\" What else could have made it? What would you ask her?", "answer": "lines", "lines": 2 }
+          { "type": "oral", "text": "Why can't you see a mountain wearing away?" },
+          { "type": "problem", "text": "In our test, what did the jar stand for? What did the sugar cubes stand for?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "The rock at the top of Niagara Falls is hard, and the rock under it is soft. How does that make the falls move?" },
+          { "type": "problem", "text": "Sort these into fast and slow: an earthquake, a mountain being worn down, a rock fall, a pebble getting smooth.", "answer": "none", "visual": {"kind": "table", "rows": [["Fast", "Slow"], ["", ""], ["", ""]], "min_cell": 2.6} },
+          { "type": "oral", "text": "Ana says, \"This canyon must have been made by a giant earthquake, because it's so big.\" What else could have made it? What would you ask her?" }
         ]
       }
     ]

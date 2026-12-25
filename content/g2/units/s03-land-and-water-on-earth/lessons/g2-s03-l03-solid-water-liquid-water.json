@@ -49,16 +49,16 @@
     "worksheets": [
       {
         "title": "Solid water, liquid water",
-        "instructions_parent": "Put the map and drawings away first. In 3, look at how much ice is above the water and how much is below, and ask your child why they drew it that way.",
+        "instructions_parent": "Put the map and drawings away first. Your child writes for 1, 2 and 4, draws for 3 and answers 6, 7 and 8 out loud, and you tick Done. In 3, look at how much ice is above the water and how much is below, and ask your child why they drew it that way.",
         "items": [
           { "type": "problem", "text": "Water on Earth can be a liquid. What else can it be? Give an example of each.", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Name two places on Earth where there is ice all year.", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "Draw an iceberg in the sea. Show how much is above the water and how much is below.", "answer": "space", "space": 1.7 },
           { "type": "problem", "text": "Meg filled a plastic bottle to the very top with water, screwed on the cap and froze it. In the morning, it had split. Why?", "answer": "lines", "lines": 2 },
           { "type": "choice", "text": "Which one is solid water?", "choices": ["rain", "a glacier", "a river"] },
-          { "type": "problem", "text": "Why can fish live in a lake that has ice on the top?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "A mountain in a hot country has snow on its peak all year. How can that be?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "In March the ice on a lake is 10 inches thick. The ice road needs 29 inches. Should the truck go? Tell the driver why.", "answer": "lines", "lines": 2 }
+          { "type": "oral", "text": "Why can fish live in a lake that has ice on the top?" },
+          { "type": "oral", "text": "A mountain in a hot country has snow on its peak all year. How can that be?" },
+          { "type": "oral", "text": "In March the ice on a lake is 10 inches thick. The ice road needs 29 inches. Should the truck go? Tell the driver why." }
         ]
       }
     ]

@@ -47,17 +47,17 @@
     "worksheets": [
       {
         "title": "How a story begins and ends",
-        "instructions_parent": "Reread The Crumble Cups together, taking turns by paragraph. Then read each task aloud. Your child answers out loud and writes a few words on the line.",
+        "instructions_parent": "Reread The Crumble Cups together, taking turns by paragraph. Then read each task aloud. Your child writes a few words for 1, 3, 6 and 8 and answers the others out loud, and you tick Done.",
         "items": [
           {"type": "passage", "part": "The Crumble Cups"},
           {"type": "problem", "text": "Who are the characters at the beginning?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Omar says the story begins at the bake sale. Is Omar right? Where and when does it really begin?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "What does Jada want at the beginning, and why?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Lucía missed the middle of the story. Tell Lucía what goes wrong.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "How does Jada feel when the muffins break? What words show it?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Omar says the story begins at the bake sale. Is Omar right? Where and when does it really begin?"},
+          {"type": "problem", "text": "What does Jada want at the beginning, and why?", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Lucía missed the middle of the story. Tell Lucía what goes wrong."},
+          {"type": "oral", "text": "How does Jada feel when the muffins break? What words show it?"},
           {"type": "problem", "text": "What idea does Jada have?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "How does the ending show that the problem is solved?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "How is Jada different at the ending from how she was in the middle?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "How does the ending show that the problem is solved?"},
+          {"type": "problem", "text": "How is Jada different at the ending from how she was in the middle?", "answer": "lines", "lines": 2},
           {"type": "oral", "text": "Read me the last sentence. Why is it a good way to end the story?"},
           {"type": "oral", "text": "Your little cousin starts every story with \"And then.\" Make up a beginning sentence your cousin could use, with who, where and when. Then tell me an ending that wraps it up."}
         ]

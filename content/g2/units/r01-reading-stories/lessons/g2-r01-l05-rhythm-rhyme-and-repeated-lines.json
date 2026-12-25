@@ -57,20 +57,20 @@
     "worksheets": [
       {
         "title": "Rhythm, rhyme and repeated lines",
-        "instructions_parent": "Read both poems aloud together, tapping the beat. Then read each task aloud. Your child answers out loud, and can underline or circle words right in the poems and write a few words on the line. Sing The Wheels on the Bus before the last two.",
+        "instructions_parent": "Read both poems aloud together, tapping the beat. Then read each task aloud. Your child writes for 1, 2, 3 and 8 and answers the others out loud, and you tick Done. They can underline or circle words right in the poems. Sing The Wheels on the Bus before the last two.",
         "items": [
           {"type": "info", "title": "The Night Train", "text": "Clickety-clack, down the track,\nThe night train rolls and won't look back.\nPast the pond where the frogs are croaking,\nPast the farm where the chimney's smoking.\nClickety-clack, down the track.\n\nPast the town where the lights are low,\nPast the hills where the cold winds blow.\nSleepy people, snug and deep,\nRocking, rocking, fall asleep.\nClickety-clack, down the track.\n\nSlower, slower, hiss and sigh,\nUnder the moon so round and high.\nInto the station, squeak and stop.\nOut climb the people, hop, hop, hop.\nClickety-clack... the train is back."},
           {"type": "info", "title": "Puddle Day", "text": "Splish! Splash! Puddle day!\nBoots on, coats on, out to play!\nBig puddles, small puddles, puddles brown and deep,\nJump in all of them, leap, leap, leap!\nSplish! Splash! Puddle day!\nMuddy, muddy, all the way!"},
           {"type": "problem", "text": "Which line repeats in The Night Train?", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Aroha is writing a train song and needs two words that rhyme with track. Which two can Aroha borrow from the poem?", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Find a pair of rhyming words in verse 2.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Find two words close together that start with the same sound.", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Find two words close together that start with the same sound."},
           {"type": "oral", "text": "Say \"Clickety-clack\" and tap it. What does it sound like?"},
-          {"type": "problem", "text": "Which words in the last verse make you read more slowly?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Why does the very last line change from \"down the track\" to \"the train is back\"?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "In Puddle Day, which line repeats, and which words rhyme with day?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "In The Wheels on the Bus, which words repeat in every verse?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Dmitri's baby sister can only sing the repeated line of her favorite song. Why do you think songs repeat lines so often?", "answer": "lines", "lines": 1}
+          {"type": "oral", "text": "Which words in the last verse make you read more slowly?"},
+          {"type": "oral", "text": "Why does the very last line change from \"down the track\" to \"the train is back\"?"},
+          {"type": "problem", "text": "In Puddle Day, which line repeats, and which words rhyme with day?", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "In The Wheels on the Bus, which words repeat in every verse?"},
+          {"type": "oral", "text": "Dmitri's baby sister can only sing the repeated line of her favorite song. Why do you think songs repeat lines so often?"}
         ]
       }
     ]
