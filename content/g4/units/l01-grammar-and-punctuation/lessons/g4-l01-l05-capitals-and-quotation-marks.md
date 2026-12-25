@@ -93,11 +93,11 @@ Nia laughed. "You told me they would take forever."
 
 ### Step 4. Read: hunt the marks in a story (7 min)
 
-**Do:** Read The Bridge Contest aloud while your child follows along. Then your child highlights every speaker tag and finds the one split quotation.
+**Do:** Read The Bridge Contest aloud while your child follows along. Then your child highlights every speaker tag and finds the two split quotations, where the tag cuts one sentence in two.
 
 **Say:** "How can you tell who is talking without a picture? Which line splits Nia's words in two?"
 
-**Your child:** Finds tags like said Ms. Ortiz and Max shouted, and the split one: "If we make triangles," she said slowly, "the sides can't bend."
+**Your child:** Finds tags like said Ms. Ortiz and Max shouted, and the split ones: "If we make triangles," she said slowly, "the sides can't bend." and "Well," said Max, grinning, "forever was worth it." They may also point to "Triangles!" Max shouted. "I told you triangles would work!" Ask "One sentence or two?" It's two, so the second one starts with a capital.
 
 ### Step 5. Quote: borrow the author's exact words (6 min)
 
