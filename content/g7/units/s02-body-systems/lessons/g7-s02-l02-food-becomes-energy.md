@@ -44,9 +44,9 @@ About 15 minutes.
 
 ### Step 1. Hook: the missing mountain (5 min)
 
-**Do:** Together, list roughly what your child ate and drank yesterday. Then imagine 30 days of it stacked on the table.
+**Do:** Together, list roughly what one person eats and drinks in a day. Then imagine 30 days of it stacked on the table.
 
-**Say:** "You ate a mountain last month. So where is it?"
+**Say:** "Everybody eats a mountain in a month. So where does it go?"
 
 **Your child:** Nearly always says it went down the toilet, and some say it "turned into energy". Write down every answer and don't rate any of them. You will come back to the list on Day 2.
 

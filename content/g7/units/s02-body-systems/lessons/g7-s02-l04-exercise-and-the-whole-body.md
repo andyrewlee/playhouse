@@ -65,7 +65,7 @@ About 5 minutes.
 
 ### Step 4. Test: two minutes flat out (15 min)
 
-**Do:** Your child does jumping jacks or runs on the spot for 2 minutes, as hard as they safely can. Count the pulse for 15 seconds straight away, then at 1, 2, 3, 4 and 5 minutes. You count breaths for the other half of each minute. Write down skin color, sweat and how the legs feel.
+**Do:** Your child does jumping jacks or runs on the spot for 2 minutes, as hard as they safely can. Count the pulse for 15 seconds straight away, then at 1, 2, 3, 4 and 5 minutes. You count breaths for the other half of each minute. Write down any sweat, how warm the skin feels and how the legs feel.
 
 **Say:** "Don't tell me you're tired. Tell me what you can *see and feel* changing."
 
