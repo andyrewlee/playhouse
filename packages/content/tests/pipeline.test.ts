@@ -9,6 +9,7 @@ import { tmpdir } from "node:os"
 import { join } from "node:path"
 import { buildCourse, ImportReport, REPO_ROOT, snapshotFiles } from "../src/index"
 import {
+	withUnitsCounted,
 	ContentSource,
 	ContentSourceLive,
 	ImportWarnings,
@@ -40,10 +41,16 @@ describe("content pipeline", () => {
 					return [course, (yield* ImportWarnings).warnings] as const
 				}),
 			)
-			const plain = withPlainLevels(buildCourse(REPO_ROOT, new ImportReport(), undefined, "t"))
+			const plain = withUnitsCounted(
+				withPlainLevels(buildCourse(REPO_ROOT, new ImportReport(), undefined, "t")),
+			)
 			expect(JSON.stringify(course)).toBe(JSON.stringify(plain))
 			expect(course.levels.map((l) => l.id).slice(0, 3)).toEqual(["k1", "k2", "k3"])
-			for (const l of course.levels) expect(l.units.length).toBeGreaterThan(0)
+			for (const l of course.levels) {
+				expect(l.units.length).toBeGreaterThan(0)
+				// a parent counts them 1, 2, 3, with no gap between subjects
+				expect(l.units.map((u) => u.number)).toEqual(l.units.map((_, i) => i + 1))
+			}
 			expect(Array.isArray(warnings)).toBe(true)
 		},
 	)

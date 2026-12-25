@@ -165,9 +165,14 @@ const sortMover: Mover = {
 export const SortTask = moveTask("SortTask", sortMover, (h, model, props) => {
 	const screen = props.screen as Of<"sort">
 	const current = currentOf(model, screen.items.length)
+	const togo = left(model, screen.items.length).length
+	// Sentences to sort: a phone shows one card at a time, so the boxes stay in sight (see styles.css).
+	const oneByOne = screen.items.some((it) => visualLabel(it).length > 24)
 	return h.div.class("sp-sort").children(
+		oneByOne && togo > 1 && h.p.key("togo").class("sp-togo").children(`${togo} cards to go`),
 		h.div
-			.class("sp-tray")
+			.key("tray")
+			.class("sp-tray", oneByOne && "sp-tray-one")
 			.attrs({ role: "group", "aria-label": "Things to sort" })
 			.children(
 				left(model, screen.items.length).map((i) => {
@@ -189,34 +194,37 @@ export const SortTask = moveTask("SortTask", sortMover, (h, model, props) => {
 						.children(Pic(h, it))
 				}),
 			),
-		h.div.class("sp-bins").children(
-			screen.bins.map((b, bi) => {
-				const show = props.hint >= 3 && current !== null && screen.items[current]?.bin === bi
-				return h.button
-					.key(String(bi))
-					.class("sp-bin", show && "show-answer")
-					.attrs({
-						type: "button",
-						"data-bin": String(bi),
-						"aria-label": `Put in ${visualLabel(b)}`,
-					})
-					.on("click", MoveMessage.ClickedTarget({ target: bi }))
-					.children(
-						Pic(h, b),
-						Mark(h, { hint: show }),
-						h.span
-							.class("sp-bin-items")
-							.attr("aria-hidden", "true")
-							.children(
-								screen.items.map((it, ii) =>
-									placedAt(model, ii) === bi
-										? h.span.key(String(ii)).children(Pic(h, { ...it, size: 0.5 }))
-										: null,
+		h.div
+			.key("bins")
+			.class("sp-bins")
+			.children(
+				screen.bins.map((b, bi) => {
+					const show = props.hint >= 3 && current !== null && screen.items[current]?.bin === bi
+					return h.button
+						.key(String(bi))
+						.class("sp-bin", show && "show-answer")
+						.attrs({
+							type: "button",
+							"data-bin": String(bi),
+							"aria-label": `Put in ${visualLabel(b)}`,
+						})
+						.on("click", MoveMessage.ClickedTarget({ target: bi }))
+						.children(
+							Pic(h, b),
+							Mark(h, { hint: show }),
+							h.span
+								.class("sp-bin-items")
+								.attr("aria-hidden", "true")
+								.children(
+									screen.items.map((it, ii) =>
+										placedAt(model, ii) === bi
+											? h.span.key(String(ii)).children(Pic(h, { ...it, size: 0.5 }))
+											: null,
+									),
 								),
-							),
-					)
-			}),
-		),
+						)
+				}),
+			),
 	)
 })
 

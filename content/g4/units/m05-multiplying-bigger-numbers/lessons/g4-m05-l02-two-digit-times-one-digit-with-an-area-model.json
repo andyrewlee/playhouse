@@ -124,7 +124,7 @@
       {
         "type": "choose",
         "say": "The area model for 7 × 89 has parts of 560 and 63. What is the product?",
-        "options": [{"text": "613"}, {"text": "5663"}, {"text": "623"}],
+        "options": [{"text": "613"}, {"text": "5,663"}, {"text": "623"}],
         "answer": 2,
         "hints": [
           "Add the parts: 560 and 60 first.",

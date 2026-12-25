@@ -1,7 +1,14 @@
 import { describe, expect, test } from "bun:test"
 import type { Screen } from "@playhouse/curriculum"
 import { COURSE } from "../../course/data"
-import { ladderLine, namesToSay, soundCardFor, spokenLine, tilesAreSounds } from "./rules"
+import {
+	ladderLine,
+	lineRowMax,
+	namesToSay,
+	soundCardFor,
+	spokenLine,
+	tilesAreSounds,
+} from "./rules"
 
 const choose = (say: string, ...pictures: string[]): Screen => ({
 	type: "choose",
@@ -43,7 +50,7 @@ describe("what the app says aloud", () => {
 	})
 
 	test("letters are only called sounds when they are: not in bike, pie or explain", () => {
-		for (const word of ["cat", "drum", "sled"]) expect(tilesAreSounds([...word])).toBe(true)
+		for (const word of ["cat", "drum", "sled"]) expect(tilesAreSounds(Array.from(word))).toBe(true)
 		expect(tilesAreSounds(["sh", "i", "p"])).toBe(true)
 		for (const word of [
 			"bike",
@@ -58,12 +65,12 @@ describe("what the app says aloud", () => {
 			"car",
 			"find",
 		])
-			expect(tilesAreSounds([...word])).toBe(false)
+			expect(tilesAreSounds(Array.from(word))).toBe(false)
 		const build = (word: string): Screen => ({
 			type: "build-word",
 			say: "Spell it.",
 			word,
-			letters: [...word],
+			letters: Array.from(word),
 		})
 		expect(soundCardFor(build("cat"), () => undefined)).toContain("/k/")
 		expect(soundCardFor(build("bike"), () => undefined)).toBeUndefined()
@@ -77,10 +84,20 @@ describe("what the app says aloud", () => {
 
 	test("a wrong answer is said back as a sentence, whether it is a word or a sentence", () => {
 		const s: Screen = { type: "listen", say: "Listen.", hints: ["Touch the bell."] }
+		expect(ladderLine({ ...s, hints: ["It rings."] }, 1, "drum")).toBe(
+			"That's drum. Here's a clue for the right one. It rings.",
+		)
 		expect(ladderLine(s, 1, "7")).toBe("That's 7. Touch the bell.")
 		expect(ladderLine(s, 1, "It gets louder.")).toBe("You picked: It gets louder. Touch the bell.")
 		expect(ladderLine(s, 1, "Nobody is ringing the bell")).toBe(
 			"You picked: Nobody is ringing the bell. Touch the bell.",
 		)
 	})
+})
+
+test("a number line wraps sooner on a phone when its numbers are long", () => {
+	const by = (from: number, step: number) => Array.from({ length: 11 }, (_, i) => from + i * step)
+	expect(lineRowMax(by(0, 1))).toBe(11)
+	expect(lineRowMax(by(0, 50))).toBe(8)
+	expect(lineRowMax(by(4000, 100))).toBe(5)
 })

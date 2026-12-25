@@ -93,15 +93,15 @@
       },
       {
         "type": "equation",
-        "say": "A pot holds 4000 milliliters of soup. Each bowl holds 250 milliliters. How many bowls can you fill?",
+        "say": "A pot holds 4,000 milliliters of soup. Each bowl holds 250 milliliters. How many bowls can you fill?",
         "a": 4000,
         "b": 250,
         "op": "÷",
         "options": [16, 25, 160],
         "answer": 16,
         "hints": [
-          "How many 250 milliliter bowls make 1000 milliliters?",
-          "Each 1000 milliliters fills 4 bowls. How many 1000s are in the pot?"
+          "How many 250 milliliter bowls make 1,000 milliliters?",
+          "Each 1,000 milliliters fills 4 bowls. How many 1,000s are in the pot?"
         ]
       },
       {

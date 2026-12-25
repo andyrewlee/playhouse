@@ -107,7 +107,7 @@
       },
       {
         "type": "equation",
-        "say": "What is 4 times 1326?",
+        "say": "What is 4 times 1,326?",
         "a": 4,
         "b": 1326,
         "op": "×",
@@ -120,7 +120,7 @@
       },
       {
         "type": "equation",
-        "say": "What is 6 times 2047?",
+        "say": "What is 6 times 2,047?",
         "a": 6,
         "b": 2047,
         "op": "×",
@@ -148,7 +148,7 @@
       },
       {
         "type": "equation",
-        "say": "What is 8 times 2375?",
+        "say": "What is 8 times 2,375?",
         "a": 8,
         "b": 2375,
         "op": "×",

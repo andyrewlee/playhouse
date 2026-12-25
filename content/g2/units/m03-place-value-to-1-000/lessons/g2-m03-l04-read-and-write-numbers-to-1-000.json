@@ -78,7 +78,7 @@
       {
         "type": "choose",
         "say": "Tap the numeral for six hundred fifteen.",
-        "options": [{"text": "650"}, {"text": "615"}, {"text": "6015"}],
+        "options": [{"text": "650"}, {"text": "615"}, {"text": "6,015"}],
         "answer": 1,
         "hints": [
           "Six hundred means 6 hundreds, so the first digit is 6. What are the tens and ones in fifteen?",
@@ -109,7 +109,7 @@
       {
         "type": "choose",
         "say": "Tap the numeral for five hundred thirty.",
-        "options": [{"text": "503"}, {"text": "530"}, {"text": "5030"}],
+        "options": [{"text": "503"}, {"text": "530"}, {"text": "5,030"}],
         "answer": 1,
         "hints": [
           "Thirty is 3 tens. Which place does the 3 go in?",
@@ -129,7 +129,7 @@
       {
         "type": "choose",
         "say": "Tap the numeral for nine hundred ninety-nine.",
-        "options": [{"text": "999"}, {"text": "990"}, {"text": "9099"}],
+        "options": [{"text": "999"}, {"text": "990"}, {"text": "9,099"}],
         "answer": 0,
         "hints": [
           "Nine hundred is 9 hundreds. Ninety-nine is 9 tens and 9 ones. How many digits does it need?",

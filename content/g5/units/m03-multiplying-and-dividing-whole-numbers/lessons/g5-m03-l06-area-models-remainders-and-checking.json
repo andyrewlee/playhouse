@@ -77,30 +77,30 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "An area model for 1512 ÷ 36. One side is 36 and the area is 1512. 36 × 40 = 1440 and 36 × 2 = 72 fill the area, so the missing side is 40 + 2 = 42.", "show": [{"text": "Side: 36. Area: 1,512"}, {"text": "36 × 40 = 1,440"}, {"text": "36 × 2 = 72"}, {"text": "Missing side: 40 + 2 = 42"}]},
+      {"type": "show", "say": "An area model for 1,512 ÷ 36. One side is 36 and the area is 1,512. 36 × 40 = 1,440 and 36 × 2 = 72 fill the area, so the missing side is 40 + 2 = 42.", "show": [{"text": "Side: 36. Area: 1,512"}, {"text": "36 × 40 = 1,440"}, {"text": "36 × 2 = 72"}, {"text": "Missing side: 40 + 2 = 42"}]},
       {
         "type": "equation",
-        "say": "A rectangle has an area of 1512 square units and a width of 36 units. How long is it?",
+        "say": "A rectangle has an area of 1,512 square units and a width of 36 units. How long is it?",
         "a": 1512,
         "b": 36,
         "op": "÷",
         "options": [42, 40, 402],
         "answer": 42,
         "hints": [
-          "36 × 40 = 1440. How much of the area is still empty?",
+          "36 × 40 = 1,440. How much of the area is still empty?",
           "72 square units are left. How many 36s make 72? Add that to 40."
         ]
       },
       {
         "type": "equation",
-        "say": "1248 chairs are set out in equal rows of 24. How many rows are there?",
+        "say": "1,248 chairs are set out in equal rows of 24. How many rows are there?",
         "a": 1248,
         "b": 24,
         "op": "÷",
         "options": [52, 50, 502],
         "answer": 52,
         "hints": [
-          "24 × 50 = 1200. How many chairs are left?",
+          "24 × 50 = 1,200. How many chairs are left?",
           "48 chairs are left. How many rows of 24 is that?"
         ],
         "praise": "You found the rows of the array in big parts."

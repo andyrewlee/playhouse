@@ -18,7 +18,7 @@ import { Schema } from "effect"
 import { UiSchema } from "effect/ui"
 import { Html } from "effect/ui/html"
 import type { Cues } from "../../engine/cues"
-import { Pic, TokenArt, visualLabel } from "../shared/Pic"
+import { digits, Pic, TokenArt, visualLabel } from "../shared/Pic"
 import { capChoices } from "./rules"
 import { PlayCue, UnlockAudio } from "./Sounds"
 
@@ -127,7 +127,7 @@ export const ItemArt = <M>(h: Html.H<M>, it: GridItem) =>
 	it._tag === "Visual"
 		? Pic(h, it.v as Visual)
 		: it._tag === "Number"
-			? h.span.class("pic-glyph").children(String(it.n))
+			? h.span.class("pic-glyph").children(digits(it.n))
 			: TokenArt(h, it.t)
 
 const ChoiceGridMessage = UiSchema.TaggedEnum({

@@ -94,10 +94,10 @@
       },
       {
         "type": "choose",
-        "say": "Teddy says 367 + 218 = 5715. Is that a sensible answer?",
+        "say": "Teddy says 367 + 218 = 5,715. Is that a sensible answer?",
         "options": [{"text": "No, it should be about 600"}, {"text": "Yes, it looks right"}],
         "answer": 0,
-        "hints": ["Both numbers are less than 400. Can they add up to thousands?", "Round each number to the nearest hundred and add. Is 5715 near that?"]
+        "hints": ["Both numbers are less than 400. Can they add up to thousands?", "Round each number to the nearest hundred and add. Is 5,715 near that?"]
       },
       {
         "type": "choose",
@@ -125,7 +125,7 @@
         "bins": [{"text": "Makes sense"}, {"text": "Check again"}],
         "items": [
           {"text": "396 + 205 = 601", "bin": 0},
-          {"text": "518 + 279 = 1097", "bin": 1},
+          {"text": "518 + 279 = 1,097", "bin": 1},
           {"text": "703 - 298 = 405", "bin": 0},
           {"text": "841 - 432 = 109", "bin": 1}
         ],

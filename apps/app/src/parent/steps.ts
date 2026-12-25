@@ -15,14 +15,15 @@ export function stepLines(text: string): string {
 
 /**
  * An answer key often runs on in one line, where "1. 7. 2. 13." is easy to read as four answers. Each number of
- * a run that counts up from 1 becomes a bold "1)", so the item and its answer can't be mixed up.
+ * a run that counts up from 1 becomes a bold "1)", so the item and its answer can't be mixed up. An item
+ * starts the line or follows the end of a sentence: the 2 of "you have 10 and 2. 2. Six" is not one.
  */
 export function answerRuns(markdown: string): string {
 	return markdown
 		.split("\n")
 		.map((line) => {
 			const at: RegExpExecArray[] = []
-			for (const m of line.matchAll(/(^|\s)(\d{1,2})\. (?=\S)/g))
+			for (const m of line.matchAll(/(^|(?<=[.?!:;)*"”])\s)(\d{1,2})\. (?=\S)/g))
 				if (Number(m[2]) === at.length + 1) at.push(m)
 			if (at.length < 3) return line
 			return at.reduceRight(

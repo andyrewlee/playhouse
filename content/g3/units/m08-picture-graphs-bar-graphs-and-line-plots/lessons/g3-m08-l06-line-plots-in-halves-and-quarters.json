@@ -70,7 +70,7 @@
       {
         "type": "show",
         "say": "A line plot is a number line with an X for each measurement. This one is marked in quarter inches from 2 to 4. Three crayons are 3 1/4 inches long, so 3 Xs stack above 3 1/4.",
-        "show": [{"text": "2, 2 1/4, 2 1/2, 2 3/4, 3, 3 1/4, 3 1/2, 3 3/4, 4"}, {"text": "3 Xs above 3 1/4"}]
+        "show": {"model": {"kind": "number-line", "from": 2, "to": 4, "parts": 4, "point": 3.25, "xs": [0, 0, 0, 0, 0, 3, 0, 0, 0]}}
       },
       {
         "type": "choose",

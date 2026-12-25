@@ -143,7 +143,7 @@ export function screenProblems(s: Screen): string[] {
 			break
 		}
 		case "model": {
-			if (s.model.kind === "angle")
+			if (s.model.kind === "angle" || (s.model.kind === "number-line" && s.model.xs))
 				p.push("model angle can be shown but not set; use it in a choose screen")
 			if (s.model.kind === "array" && (s.model.rows > 10 || s.model.columns > 10))
 				p.push("model array can be built up to 10 by 10")

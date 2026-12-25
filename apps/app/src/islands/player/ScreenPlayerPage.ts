@@ -37,7 +37,7 @@ import type { LevelSource } from "../../engine/voicelevel"
 import { isBlendPractice } from "../../engine/voicemeter"
 import { HoldButton } from "../shared/HoldButton"
 import { CuedText, CuedTile, CuedWord } from "../shared/Cued"
-import { Pic, PictureArt, TokenArt, visualLabel } from "../shared/Pic"
+import { digits, Pic, PictureArt, TokenArt, visualLabel } from "../shared/Pic"
 import { BuildTask } from "./BuildTask"
 import { DebugTask, ProgramTask, TeachRobotTask } from "./ComputingTasks"
 import { CountTask, FlashTask } from "./CountTask"
@@ -408,7 +408,7 @@ function EquationBody(h: H, screen: Of<"equation">, base: TaskBaseProps): Body {
 	const value = (slot: "a" | "b" | "result") =>
 		slot === "a" ? screen.a : slot === "b" ? screen.b : result
 	const shown = (slot: "a" | "b" | "result") =>
-		slot === unknown && !solved ? "?" : String(value(slot))
+		slot === unknown && !solved ? "?" : digits(value(slot))
 	const said = (slot: "a" | "b" | "result") =>
 		slot === unknown && !solved ? "what" : String(value(slot))
 	// Spoken and read aloud: "plus", "take away", "times", "divided by".
@@ -472,10 +472,23 @@ function EquationBody(h: H, screen: Of<"equation">, base: TaskBaseProps): Body {
 								cell(`a${i}`, false, i >= screen.a - screen.b),
 							),
 				),
-		h.p.key("sum").class("sp-equation").attrs({ role: "math", "aria-label": label }).children(text),
+		h.p
+			.key("sum")
+			.class("sp-equation", text.length > 12 && "sp-equation-long")
+			.attrs({ role: "math", "aria-label": label })
+			.children(text),
 		Grid(h, base, numberItems(opts), [opts.indexOf(screen.answer)]),
 	)
 }
+
+/** A list written in one text, "Bold   Captions   Index", as one text each. */
+const oneEach = (v: Visual): ReadonlyArray<Visual> =>
+	v.text !== undefined && / {2,}/.test(v.text.trim())
+		? v.text
+				.trim()
+				.split(/ {2,}/)
+				.map((text) => ({ ...v, text }))
+		: [v]
 
 /** One screen's body: a picture to look at, or the task to do. */
 function ScreenBody(h: H, screen: Screen, base: TaskBaseProps, key: string): Body {
@@ -483,9 +496,10 @@ function ScreenBody(h: H, screen: Screen, base: TaskBaseProps, key: string): Bod
 	const task = { key, props: { ...base, screen }, onEmit: taskEmit }
 	switch (screen.type) {
 		case "show": {
-			const vs = Array.isArray(screen.show) ? screen.show : [screen.show]
+			const vs = (Array.isArray(screen.show) ? screen.show : [screen.show]).flatMap(oneEach)
+			const many = vs.length > 4 && vs.every((v) => v.picture !== undefined)
 			return h.div
-				.class("sp-show")
+				.class("sp-show", many && "sp-show-many")
 				.children(vs.map((v, i) => h.span.key(String(i)).children(Pic(h, v))))
 		}
 		case "listen":

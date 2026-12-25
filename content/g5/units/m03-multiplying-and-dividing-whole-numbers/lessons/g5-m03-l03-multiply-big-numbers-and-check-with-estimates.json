@@ -75,7 +75,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "Estimate first with friendly numbers. 1436 × 27 is about 1400 × 30, which is 42,000. The exact product, 38,772, is close to the estimate, so it makes sense.", "show": [{"text": "Estimate: 1,400 × 30 = 42,000"}, {"text": "Exact: 1,436 × 27 = 38,772"}, {"text": "Close to the estimate, so it makes sense"}]},
+      {"type": "show", "say": "Estimate first with friendly numbers. 1,436 × 27 is about 1,400 × 30, which is 42,000. The exact product, 38,772, is close to the estimate, so it makes sense.", "show": [{"text": "Estimate: 1,400 × 30 = 42,000"}, {"text": "Exact: 1,436 × 27 = 38,772"}, {"text": "Close to the estimate, so it makes sense"}]},
       {
         "type": "choose",
         "say": "Which is the best estimate for 3,912 × 48?",
@@ -88,15 +88,15 @@
       },
       {
         "type": "equation",
-        "say": "What is 1436 times 27?",
+        "say": "What is 1,436 times 27?",
         "a": 1436,
         "b": 27,
         "op": "×",
         "options": [38772, 12924, 37772],
         "answer": 38772,
         "hints": [
-          "First row: 1436 × 7. Second row: 1436 × 2 tens, with a 0 in the ones place.",
-          "1436 × 7 = 10052 and 1436 × 20 = 28720. Add the rows."
+          "First row: 1,436 × 7. Second row: 1,436 × 2 tens, with a 0 in the ones place.",
+          "1,436 × 7 = 10,052 and 1,436 × 20 = 28,720. Add the rows."
         ]
       },
       {
@@ -109,7 +109,7 @@
         "answer": 44616,
         "hints": [
           "Three rows: 312 × 3, then 312 × 4 tens, then 312 × 1 hundred.",
-          "The rows are 936, 12480 and 31200. Add all three, lined up on the right."
+          "The rows are 936, 12,480 and 31,200. Add all three, lined up on the right."
         ],
         "praise": "Three rows, with one placeholder zero and then two."
       },
@@ -139,15 +139,15 @@
       },
       {
         "type": "equation",
-        "say": "What is 2507 times 36?",
+        "say": "What is 2,507 times 36?",
         "a": 2507,
         "b": 36,
         "op": "×",
         "options": [90252, 22563, 89252],
         "answer": 90252,
         "hints": [
-          "First row: 2507 × 6. Watch the 0 in the tens place.",
-          "Second row: 2507 × 3 tens, with a 0 in the ones place. Add 15042 and the second row."
+          "First row: 2,507 × 6. Watch the 0 in the tens place.",
+          "Second row: 2,507 × 3 tens, with a 0 in the ones place. Add 15,042 and the second row."
         ]
       },
       {

@@ -201,7 +201,7 @@ const SPACE = 0.9
 export function strokesFor(text: string): Glyph | undefined {
 	const strokes: Stroke[] = []
 	let x = 0
-	for (const [i, sign] of [...text].entries()) {
+	for (const [i, sign] of Array.from(text).entries()) {
 		if (sign === " ") {
 			x += SPACE
 			continue

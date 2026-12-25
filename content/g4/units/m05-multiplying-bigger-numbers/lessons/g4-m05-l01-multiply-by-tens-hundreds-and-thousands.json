@@ -150,14 +150,14 @@
       },
       {
         "type": "equation",
-        "say": "What is 6 times 5000?",
+        "say": "What is 6 times 5,000?",
         "a": 6,
         "b": 5000,
         "op": "×",
         "options": [3000, 30000, 300000],
         "answer": 30000,
         "hints": [
-          "5000 is 5 thousands. What is 6 times 5?",
+          "5,000 is 5 thousands. What is 6 times 5?",
           "6 times 5 thousands is 30 thousands. Write 30, then the zeros for thousands."
         ]
       },

@@ -129,7 +129,7 @@
       },
       {
         "type": "equation",
-        "say": "Moving a digit right divides what it is worth by 10. What is 6000 ÷ 10?",
+        "say": "Moving a digit right divides what it is worth by 10. What is 6,000 ÷ 10?",
         "a": 6000,
         "b": 10,
         "op": "÷",

@@ -242,8 +242,11 @@ export function diceGroups(n: number): number[] {
 export const withAnswer = (ns: ReadonlyArray<number>, answer: number): number[] =>
 	ns.includes(answer) ? [...ns] : [...ns, answer].sort((a, b) => a - b)
 
-/** The most ticks in one row of a number line on a narrow phone. */
-export const LINE_ROW_MAX = 11
+/** The most ticks in one row of a number line on a narrow phone: fewer when the numbers are long. */
+export const lineRowMax = (nums: ReadonlyArray<number>): number => {
+	const widest = Math.max(...nums.map((n) => String(n).length * 10 + (n >= 1000 ? 5 : 0)))
+	return Math.min(11, Math.floor(290 / (widest + 6)))
+}
 
 /** A question that is answered by ear: rhymes, first and last sounds, claps in a word. */
 const BY_EAR =
@@ -289,7 +292,9 @@ const heardBack = (label: string) =>
 /** A step of the hint ladder, said after a wrong try: "That's <label>." then a smaller question. */
 export function ladderLine(screen: Screen, step: number, label?: string, lead?: string): string {
 	const h = screen.hints ?? []
-	const heard = lead ? `${lead} ` : label ? heardBack(label) : ""
+	// "It is a part of your neck" is about the right one, not about what was just tapped.
+	const clue = !lead && label && /^(It|They|This|These|That|He|She)\b/.test(h[step - 1] ?? "")
+	const heard = `${lead ? `${lead} ` : label ? heardBack(label) : ""}${clue ? "Here's a clue for the right one. " : ""}`
 	const names = namesToSay(screen)
 	// By ear, the narrower question is to listen again, not to look again.
 	const narrow =

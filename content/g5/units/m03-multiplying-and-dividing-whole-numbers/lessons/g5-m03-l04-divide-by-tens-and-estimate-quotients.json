@@ -64,7 +64,7 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "To find 2400 ÷ 30, ask how many 30s make 2400. Use the basic fact 24 ÷ 3 = 8. Then 240 ÷ 30 = 8, and 2400 ÷ 30 = 80. Check by multiplying: 30 × 80 = 2400.", "show": [{"text": "24 ÷ 3 = 8"}, {"text": "240 ÷ 30 = 8"}, {"text": "2,400 ÷ 30 = 80"}, {"text": "Check: 30 × 80 = 2,400"}]},
+      {"type": "show", "say": "To find 2,400 ÷ 30, ask how many 30s make 2,400. Use the basic fact 24 ÷ 3 = 8. Then 240 ÷ 30 = 8, and 2,400 ÷ 30 = 80. Check by multiplying: 30 × 80 = 2,400.", "show": [{"text": "24 ÷ 3 = 8"}, {"text": "240 ÷ 30 = 8"}, {"text": "2,400 ÷ 30 = 80"}, {"text": "Check: 30 × 80 = 2,400"}]},
       {
         "type": "equation",
         "say": "What is 560 ÷ 70?",
@@ -80,7 +80,7 @@
       },
       {
         "type": "equation",
-        "say": "What is 3600 ÷ 40?",
+        "say": "What is 3,600 ÷ 40?",
         "a": 3600,
         "b": 40,
         "op": "÷",
@@ -88,13 +88,13 @@
         "answer": 90,
         "hints": [
           "Think of the basic fact 36 ÷ 4 first.",
-          "40 × 9 is only 360. How many 40s make 3600?"
+          "40 × 9 is only 360. How many 40s make 3,600?"
         ],
         "praise": "You used a basic fact and kept track of the place."
       },
       {
         "type": "equation",
-        "say": "30 times what number is 2100?",
+        "say": "30 times what number is 2,100?",
         "a": 30,
         "b": 70,
         "op": "×",
@@ -118,25 +118,25 @@
       },
       {
         "type": "choose",
-        "say": "About how much is 2795 ÷ 68?",
+        "say": "About how much is 2,795 ÷ 68?",
         "options": [{"text": "about 4"}, {"text": "about 40"}, {"text": "about 400"}],
         "answer": 1,
         "hints": [
-          "Round 68 to 70. Which number near 2795 divides easily by 70?",
-          "2800 is 280 tens and 70 is 7 tens. How many 7s make 280?"
+          "Round 68 to 70. Which number near 2,795 divides easily by 70?",
+          "2,800 is 280 tens and 70 is 7 tens. How many 7s make 280?"
         ],
         "praise": "You chose compatible numbers and kept track of the place."
       },
       {
         "type": "equation",
-        "say": "A ribbon 4500 centimeters long is cut into equal pieces 50 centimeters long. How many pieces?",
+        "say": "A ribbon 4,500 centimeters long is cut into equal pieces 50 centimeters long. How many pieces?",
         "a": 4500,
         "b": 50,
         "op": "÷",
         "options": [9, 90, 900],
         "answer": 90,
         "hints": [
-          "How many 50s make 4500? Think of 45 ÷ 5.",
+          "How many 50s make 4,500? Think of 45 ÷ 5.",
           "50 × 9 is only 450. You need ten times as many pieces."
         ]
       },

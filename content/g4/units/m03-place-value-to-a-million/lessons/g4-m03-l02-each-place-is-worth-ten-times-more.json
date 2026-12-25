@@ -93,14 +93,14 @@
       },
       {
         "type": "equation",
-        "say": "What is 7000 ÷ 10?",
+        "say": "What is 7,000 ÷ 10?",
         "a": 7000,
         "b": 10,
         "op": "÷",
         "options": [70, 700, 6990],
         "answer": 700,
         "hints": [
-          "7000 is 7 thousands. Each thousand is made of ten of which smaller unit?",
+          "7,000 is 7 thousands. Each thousand is made of ten of which smaller unit?",
           "Dividing by 10 moves the 7 one place to the right, from the thousands place to the next place. What is that place?"
         ]
       },

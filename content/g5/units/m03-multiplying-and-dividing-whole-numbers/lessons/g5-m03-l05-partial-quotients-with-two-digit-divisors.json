@@ -104,20 +104,20 @@
       },
       {
         "type": "equation",
-        "say": "What is 2592 ÷ 24?",
+        "say": "What is 2,592 ÷ 24?",
         "a": 2592,
         "b": 24,
         "op": "÷",
         "options": [18, 108, 1008],
         "answer": 108,
         "hints": [
-          "24 × 100 = 2400. How much is left after you take that away?",
+          "24 × 100 = 2,400. How much is left after you take that away?",
           "192 is left. How many 24s make 192? Add that to the 100 groups."
         ]
       },
       {
         "type": "order",
-        "say": "Put the steps for 3105 ÷ 45 in order.",
+        "say": "Put the steps for 3,105 ÷ 45 in order.",
         "items": [{"text": "45 × 60 = 2,700"}, {"text": "3,105 - 2,700 = 405"}, {"text": "45 × 9 = 405"}, {"text": "60 + 9 = 69"}],
         "hints": [
           "Which step takes away the first big group?",

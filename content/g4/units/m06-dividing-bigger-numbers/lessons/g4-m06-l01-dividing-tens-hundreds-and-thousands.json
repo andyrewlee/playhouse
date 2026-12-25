@@ -91,24 +91,24 @@
       },
       {
         "type": "equation",
-        "say": "What is 2400 ÷ 6?",
+        "say": "What is 2,400 ÷ 6?",
         "a": 2400,
         "b": 6,
         "op": "÷",
         "options": [40, 400, 4000],
         "answer": 400,
         "hints": [
-          "2400 is 24 hundreds. What is 24 ÷ 6?",
+          "2,400 is 24 hundreds. What is 24 ÷ 6?",
           "So 24 hundreds shared by 6 is how many hundreds? Write that as a number."
         ]
       },
       {
         "type": "choose",
-        "say": "Which basic fact helps you find 3500 ÷ 7?",
+        "say": "Which basic fact helps you find 3,500 ÷ 7?",
         "options": [{"text": "30 ÷ 5 = 6"}, {"text": "35 ÷ 7 = 5"}, {"text": "7 × 7 = 49"}],
         "answer": 1,
         "hints": [
-          "3500 is how many hundreds?",
+          "3,500 is how many hundreds?",
           "Look for the fact that uses that number of hundreds and the divisor 7."
         ]
       },
@@ -124,7 +124,7 @@
       },
       {
         "type": "equation",
-        "say": "Multiplying checks dividing. 3200 ÷ 4 is the missing number. What is it?",
+        "say": "Multiplying checks dividing. 3,200 ÷ 4 is the missing number. What is it?",
         "a": 4,
         "b": 800,
         "op": "×",
@@ -132,18 +132,18 @@
         "options": [8, 80, 800],
         "answer": 800,
         "hints": [
-          "3200 is how many hundreds?",
+          "3,200 is how many hundreds?",
           "What is 32 ÷ 4? Is the missing number that many ones, tens or hundreds?"
         ]
       },
       {
         "type": "choose",
-        "say": "Teddy says 1800 ÷ 3 = 60. Is Teddy right?",
-        "options": [{"text": "No, it is 600"}, {"text": "Yes"}, {"text": "No, it is 6000"}],
+        "say": "Teddy says 1,800 ÷ 3 = 60. Is Teddy right?",
+        "options": [{"text": "No, it is 600"}, {"text": "Yes"}, {"text": "No, it is 6,000"}],
         "answer": 0,
         "hints": [
-          "Check Teddy with multiplication. What is 3 × 60? Is it 1800?",
-          "1800 is 18 hundreds. 18 ÷ 3 is how many hundreds?"
+          "Check Teddy with multiplication. What is 3 × 60? Is it 1,800?",
+          "1,800 is 18 hundreds. 18 ÷ 3 is how many hundreds?"
         ]
       },
       {

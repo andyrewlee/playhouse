@@ -128,7 +128,7 @@
       {
         "type": "choose",
         "say": "An area model for 728 ÷ 7 has two parts: 7 × 100 = 700 and 7 × 4 = 28. What is 728 ÷ 7?",
-        "options": [{"text": "14"}, {"text": "104"}, {"text": "1004"}],
+        "options": [{"text": "14"}, {"text": "104"}, {"text": "1,004"}],
         "answer": 1,
         "hints": [
           "The lengths along the top of the rectangle are the parts of the quotient. What are they?",

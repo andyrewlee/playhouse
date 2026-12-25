@@ -107,7 +107,7 @@
       },
       {
         "type": "equation",
-        "say": "Multiply 45 by 1000.",
+        "say": "Multiply 45 by 1,000.",
         "a": 45,
         "b": 1000,
         "op": "×",
@@ -120,7 +120,7 @@
       },
       {
         "type": "equation",
-        "say": "Multiply 60 by 1000. Count the zeros in both numbers first.",
+        "say": "Multiply 60 by 1,000. Count the zeros in both numbers first.",
         "a": 60,
         "b": 1000,
         "op": "×",

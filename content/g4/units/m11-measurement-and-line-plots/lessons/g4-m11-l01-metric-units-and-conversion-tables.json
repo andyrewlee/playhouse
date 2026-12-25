@@ -80,7 +80,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "Each metric unit is 10, 100 or 1000 times another. To change a big unit into a small one, multiply.", "show": [{"text": "1 km = 1,000 m"}, {"text": "1 m = 100 cm"}, {"text": "1 kg = 1,000 g"}, {"text": "1 L = 1,000 mL"}]},
+      {"type": "show", "say": "Each metric unit is 10, 100 or 1,000 times another. To change a big unit into a small one, multiply.", "show": [{"text": "1 km = 1,000 m"}, {"text": "1 m = 100 cm"}, {"text": "1 kg = 1,000 g"}, {"text": "1 L = 1,000 mL"}]},
       {
         "type": "choose",
         "say": "Which unit is best for the length of a pencil?",

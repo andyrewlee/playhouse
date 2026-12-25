@@ -78,7 +78,7 @@
       {
         "type": "choose",
         "say": "Tap the number for 7 hundreds.",
-        "options": [{"text": "70"}, {"text": "700"}, {"text": "7000"}],
+        "options": [{"text": "70"}, {"text": "700"}, {"text": "7,000"}],
         "answer": 1,
         "hints": [
           "A hundreds number has three digits. Which options have three digits?",

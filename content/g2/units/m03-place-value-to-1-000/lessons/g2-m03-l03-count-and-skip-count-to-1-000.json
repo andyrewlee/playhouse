@@ -79,7 +79,7 @@
       {
         "type": "choose",
         "say": "397, 398, 399, what comes next?",
-        "options": [{"text": "400"}, {"text": "300"}, {"text": "3100"}],
+        "options": [{"text": "400"}, {"text": "300"}, {"text": "3,100"}],
         "answer": 0,
         "hints": [
           "399 has 9 tens and 9 ones. One more one makes ten ones. What happens to the tens?",
@@ -103,7 +103,7 @@
       {
         "type": "choose",
         "say": "470, 480, 490, what comes next?",
-        "options": [{"text": "4100"}, {"text": "491"}, {"text": "500"}],
+        "options": [{"text": "4,100"}, {"text": "491"}, {"text": "500"}],
         "answer": 2,
         "hints": [
           "We are counting by tens. 490 has 9 tens. What do ten tens make?",
@@ -113,7 +113,7 @@
       {
         "type": "choose",
         "say": "Count by 100s: 160, 260, 360, what comes next?",
-        "options": [{"text": "370"}, {"text": "460"}, {"text": "1360"}],
+        "options": [{"text": "370"}, {"text": "460"}, {"text": "1,360"}],
         "answer": 1,
         "hints": [
           "Counting by hundreds, only one digit changes. Which digit changed from 160 to 260?",

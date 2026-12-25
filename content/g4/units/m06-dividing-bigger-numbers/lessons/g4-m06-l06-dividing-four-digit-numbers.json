@@ -73,43 +73,43 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "Estimate first. 1736 ÷ 8 is close to 1600 ÷ 8, which is 200. Then divide: 1736 ÷ 8 = 217. That is close to 200, so it makes sense.", "show": [{"text": "about 1600 ÷ 8 = 200"}, {"text": "1736 ÷ 8 = 217"}]},
+      {"type": "show", "say": "Estimate first. 1,736 ÷ 8 is close to 1,600 ÷ 8, which is 200. Then divide: 1,736 ÷ 8 = 217. That is close to 200, so it makes sense.", "show": [{"text": "about 1,600 ÷ 8 = 200"}, {"text": "1,736 ÷ 8 = 217"}]},
       {
         "type": "choose",
-        "say": "Which is the best estimate for 2345 ÷ 4?",
-        "options": [{"text": "about 60"}, {"text": "about 6000"}, {"text": "about 600"}],
+        "say": "Which is the best estimate for 2,345 ÷ 4?",
+        "options": [{"text": "about 60"}, {"text": "about 6,000"}, {"text": "about 600"}],
         "answer": 2,
         "hints": [
-          "2345 is close to 2400. How many hundreds is 2400?",
+          "2,345 is close to 2,400. How many hundreds is 2,400?",
           "24 hundreds shared into 4 groups is how many hundreds?"
         ]
       },
       {
         "type": "choose",
-        "say": "What is 2345 ÷ 4?",
+        "say": "What is 2,345 ÷ 4?",
         "options": [{"text": "585 R5"}, {"text": "586 R1"}, {"text": "586 R3"}],
         "answer": 1,
         "hints": [
           "Which choice has a remainder that is too big for a divisor of 4?",
-          "Check the others: multiply by 4 and add the remainder. Which one gives 2345?"
+          "Check the others: multiply by 4 and add the remainder. Which one gives 2,345?"
         ]
       },
       {
         "type": "equation",
-        "say": "What is 4812 ÷ 6?",
+        "say": "What is 4,812 ÷ 6?",
         "a": 4812,
         "b": 6,
         "op": "÷",
         "options": [82, 802, 820],
         "answer": 802,
         "hints": [
-          "4812 starts with 48 hundreds. What is 48 ÷ 6?",
+          "4,812 starts with 48 hundreds. What is 48 ÷ 6?",
           "Can 1 ten be shared into 6 groups? What digit shows that each group got no tens?"
         ]
       },
       {
         "type": "equation",
-        "say": "What is 3648 ÷ 3?",
+        "say": "What is 3,648 ÷ 3?",
         "a": 3648,
         "b": 3,
         "op": "÷",
@@ -122,22 +122,22 @@
       },
       {
         "type": "choose",
-        "say": "1250 stickers are shared equally among 6 friends. What is each friend's share?",
+        "say": "1,250 stickers are shared equally among 6 friends. What is each friend's share?",
         "options": [{"text": "208"}, {"text": "28"}, {"text": "209"}],
         "answer": 0,
         "hints": [
-          "Estimate: 1200 ÷ 6 is how many? Which choices are close to that?",
+          "Estimate: 1,200 ÷ 6 is how many? Which choices are close to that?",
           "Divide, then ask: are there enough stickers left over to give every friend one more?"
         ]
       },
       {
         "type": "choose",
-        "say": "Kai says 5000 ÷ 7 = 714 R2. Check Kai's answer.",
-        "options": [{"text": "Right, because 7 × 714 + 2 = 5000"}, {"text": "Wrong, because 7 does not go into 5000"}, {"text": "Wrong, because the remainder must be 0"}],
+        "say": "Kai says 5,000 ÷ 7 = 714 R2. Check Kai's answer.",
+        "options": [{"text": "Right, because 7 × 714 + 2 = 5,000"}, {"text": "Wrong, because 7 does not go into 5,000"}, {"text": "Wrong, because the remainder must be 0"}],
         "answer": 0,
         "hints": [
           "What is 7 × 714? Think 7 × 700 and 7 × 14.",
-          "Add the remainder. Do you get 5000? Is the remainder less than 7?"
+          "Add the remainder. Do you get 5,000? Is the remainder less than 7?"
         ]
       },
       {

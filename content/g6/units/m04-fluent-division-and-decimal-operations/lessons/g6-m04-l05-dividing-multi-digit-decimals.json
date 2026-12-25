@@ -78,7 +78,7 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "To divide by a decimal, multiply both numbers by the same power of 10 so the divisor is a whole number. The quotient stays the same.", "show": [{"text": "16.38 ÷ 0.42"}, {"text": "= 1638 ÷ 42"}]},
+      {"type": "show", "say": "To divide by a decimal, multiply both numbers by the same power of 10 so the divisor is a whole number. The quotient stays the same.", "show": [{"text": "16.38 ÷ 0.42"}, {"text": "= 1,638 ÷ 42"}]},
       {
         "type": "equation",
         "say": "Now divide the whole numbers with long division.",
@@ -115,7 +115,7 @@
       {
         "type": "choose",
         "say": "To find 7.2 ÷ 0.025, which division has the same quotient?",
-        "options": [{"text": "72 ÷ 25"}, {"text": "7.2 ÷ 25"}, {"text": "7200 ÷ 25"}],
+        "options": [{"text": "72 ÷ 25"}, {"text": "7.2 ÷ 25"}, {"text": "7,200 ÷ 25"}],
         "answer": 2,
         "hints": [
           "What power of 10 makes 0.025 a whole number?",
@@ -131,7 +131,7 @@
         "options": [28, 288, 2880],
         "answer": 288,
         "hints": [
-          "How many 25s are in 100? So how many are in 7000?",
+          "How many 25s are in 100? So how many are in 7,000?",
           "Then how many 25s are in the last 200? Add the two counts."
         ]
       },

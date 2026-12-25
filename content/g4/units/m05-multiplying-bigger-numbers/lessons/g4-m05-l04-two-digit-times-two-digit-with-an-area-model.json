@@ -82,7 +82,7 @@
       {
         "type": "choose",
         "say": "In the area model for 23 × 45, what goes in the box for 20 × 40?",
-        "options": [{"text": "80"}, {"text": "800"}, {"text": "8000"}],
+        "options": [{"text": "80"}, {"text": "800"}, {"text": "8,000"}],
         "answer": 1,
         "hints": [
           "20 is 2 tens and 40 is 4 tens. What is 2 times 4?",

@@ -127,6 +127,17 @@ export const ImportWarningsLive = Layer.sync(ImportWarnings)(() => new ImportRep
 // ---------------------------------------------------------------------------------------------
 // Programs
 
+/** Each level's units numbered 1, 2, 3 as a parent reads them: the source numbers leave gaps between subjects. */
+export const withUnitsCounted = (course: Course): Course => ({
+	...course,
+	levels: course.levels.map((level) => ({
+		...level,
+		units: level.units
+			.toSorted((a, b) => a.number - b.number)
+			.map((unit, i) => ({ ...unit, number: i + 1 })),
+	})),
+})
+
 /** Import every level from repoRoot/content and check the result against CourseSchema. */
 export const buildCourseEffect = Effect.fn("buildCourse")(function* (
 	repoRoot: string,
@@ -137,7 +148,7 @@ export const buildCourseEffect = Effect.fn("buildCourse")(function* (
 	const path = yield* Path.Path
 	const files = yield* source.snapshot(path.join(repoRoot, "content"))
 	const course = yield* Effect.sync(() =>
-		withPlainLevels(buildCourse(repoRoot, report, files, generatedAt)),
+		withUnitsCounted(withPlainLevels(buildCourse(repoRoot, report, files, generatedAt))),
 	)
 	yield* checkCourse(course)
 	return course

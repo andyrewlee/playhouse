@@ -71,7 +71,7 @@
       {
         "type": "show",
         "say": "Each inch on a ruler can be split into 4 equal parts. The marks are 1/4, 1/2 and 3/4 of the way across the inch. A crayon that ends on the middle mark after 3 is 3 1/2 inches long.",
-        "show": [{"text": "3"}, {"text": "3 1/4"}, {"text": "3 1/2"}, {"text": "3 3/4"}, {"text": "4"}]
+        "show": [{"model": {"kind": "number-line", "from": 3, "to": 4, "parts": 4, "point": 3.5}}, {"text": "3 1/2 inches"}]
       },
       {
         "type": "choose",

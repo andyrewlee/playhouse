@@ -6,8 +6,8 @@
 import { Schema } from "effect"
 import { UiSchema } from "effect/ui"
 import { Html } from "effect/ui/html"
-import { numberWord } from "../shared/Pic"
-import { LINE_ROW_MAX, type Of } from "./rules"
+import { digits, numberWord } from "../shared/Pic"
+import { lineRowMax, type Of } from "./rules"
 import { baseOf, ChoiceGrid, forward, numberItems, TaskEvents, TaskProps } from "./Task"
 
 /** The numbers along the line, and the missing ones in order. */
@@ -67,9 +67,10 @@ export const NumberLineTask = Html.component({
 		const { step, dir, nums, missing } = lineNumbers(screen)
 		const target = missing[model.filled.length]
 		const opts = linePool(screen).filter((n) => !model.filled.includes(n) || !missing.includes(n))
-		// A long line (0 to 20) is cramped on a phone: there it wraps into rows of at most 11 (see styles.css).
-		const long = nums.length > LINE_ROW_MAX
-		const narrowCols = Math.ceil(nums.length / Math.ceil(nums.length / LINE_ROW_MAX))
+		// A long line (0 to 20, or 4,000 to 5,000) is cramped on a phone: there it wraps into rows (see styles.css).
+		const rowMax = lineRowMax(nums)
+		const long = nums.length > rowMax
+		const narrowCols = Math.ceil(nums.length / Math.ceil(nums.length / rowMax))
 		const how =
 			dir < 0
 				? step > 1
@@ -96,7 +97,7 @@ export const NumberLineTask = Html.component({
 							.children(
 								h.span
 									.class("sp-tick-n", isMissing && !known && "sp-blank")
-									.children(known ? String(n) : "?"),
+									.children(known ? digits(n) : "?"),
 							)
 					}),
 				),

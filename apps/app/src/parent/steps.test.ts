@@ -17,6 +17,9 @@ test("a run of numbered answers can't be read as more answers", () => {
 	expect(answerRuns("Answers: 1. 7. 2. 13. 3. 12. Well done.")).toBe(
 		"Answers: **1)** 7. **2)** 13. **3)** 12. Well done.",
 	)
+	expect(
+		answerRuns("**Answers:** 1. 12. You have 10 and 2. 2. It is 6. 3. 11. Ana has fewer."),
+	).toBe("**Answers:** **1)** 12. You have 10 and 2. **2)** It is 6. **3)** 11. Ana has fewer.")
 	// a real list, one to a line, stays a list, and so does ordinary prose
 	const list = "1. Say hello.\n2. Hide it.\n3. Look."
 	expect(answerRuns(list)).toBe(list)

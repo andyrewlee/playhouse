@@ -3,7 +3,7 @@
  * buttons over it, and the printables draw the same lines on paper.
  */
 import type { Paint, Prim } from "@playhouse/art"
-import type { Model } from "./models"
+import { markName, type Model } from "./models"
 
 export interface ModelText {
 	readonly x: number
@@ -104,21 +104,30 @@ export function modelArt(m: Model, spare?: { rows: number; columns: number }): M
 			)
 			const every =
 				[1, 2, 5, 10, 20, 50, 100, 200, 500, 1000].find((s) => units / s <= room) ?? units
-			const prims: Prim[] = [line(LINE.x - 9, LINE.y, LINE.w - LINE.x + 9, LINE.y, 2.5)]
+			// a line plot is taller by its tallest stack of Xs
+			const y = LINE.y + (m.xs ? Math.max(0, ...m.xs) * 13 - 12 : 0)
+			const prims: Prim[] = [line(LINE.x - 9, y, LINE.w - LINE.x + 9, y, 2.5)]
 			const texts: ModelText[] = []
 			for (let i = 0; i <= ticks; i++) {
 				const whole = i % parts === 0
 				const value = m.from + i / parts
 				const x = onLine(m, value)
-				prims.push(
-					line(x, LINE.y - (whole ? 9 : 5), x, LINE.y + (whole ? 9 : 5), whole ? 2.5 : 1.5),
-				)
+				prims.push(line(x, y - (whole ? 9 : 5), x, y + (whole ? 9 : 5), whole ? 2.5 : 1.5))
 				if (whole && ((value - m.from) % every === 0 || i === ticks))
 					if (i !== ticks || units % every === 0 || every < units)
-						texts.push({ x, y: LINE.y + 22, size: 12, text: String(value) })
+						texts.push({ x, y: y + 22, size: 12, text: String(value) })
+				if (!m.xs) continue
+				if (!whole && m.xs[i]) texts.push({ x, y: y + 21, size: 9, text: markName(m, i) })
+				for (let n = 0; n < (m.xs[i] ?? 0); n++) {
+					const at = y - 16 - n * 13
+					prims.push(
+						line(x - 4, at - 4, x + 4, at + 4, 2.5),
+						line(x - 4, at + 4, x + 4, at - 4, 2.5),
+					)
+				}
 			}
-			prims.push(dot(onLine(m, m.point), LINE.y, 5.5, "red"))
-			return { w: LINE.w, h: LINE.h, prims, texts }
+			if (!m.xs) prims.push(dot(onLine(m, m.point), y, 5.5, "red"))
+			return { w: LINE.w, h: LINE.h + y - LINE.y, prims, texts }
 		}
 		case "array": {
 			const rows = Math.max(m.rows, spare?.rows ?? 0)

@@ -101,6 +101,13 @@ export function numberWord(n: number): string {
 	return NUMBER_WORDS[n] ?? String(n)
 }
 
+/** A whole number as it is written: "1,000,000". */
+export function digits(n: number): string {
+	return Number.isInteger(n) && Math.abs(n) >= 1000
+		? String(n).replace(/\B(?=(\d{3})+$)/g, ",")
+		: String(n)
+}
+
 /** Words for a visual, for speech and for the button's accessible name. */
 export function visualLabel(v: Visual): string {
 	if (v.text) return v.text
@@ -364,7 +371,7 @@ const PicInner = <M>(h: Html.H<M>, v: Visual) => {
 	const scale = v.size !== undefined ? Math.max(0.4, Math.min(1, v.size)) : undefined
 	if (v.picture) return PictureArt(h, v.picture, scale)
 	if (v.letter) return h.span.class("pic-glyph").children(v.letter)
-	if (v.numeral !== undefined) return h.span.class("pic-glyph").children(String(v.numeral))
+	if (v.numeral !== undefined) return h.span.class("pic-glyph").children(digits(v.numeral))
 	if (v.dots !== undefined) return DotCard(h, v.dots)
 	if (v.shape)
 		return SHAPES.has(v.shape)

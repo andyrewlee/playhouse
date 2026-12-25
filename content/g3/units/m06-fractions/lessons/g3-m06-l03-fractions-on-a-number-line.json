@@ -74,7 +74,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "On a number line, the space from 0 to 1 is the whole. Split it into 4 equal parts, and the first part ends at 1/4.", "show": [{"text": "0"}, {"text": "1/4"}, {"text": "2/4"}, {"text": "3/4"}, {"text": "1"}]},
+      {"type": "show", "say": "On a number line, the space from 0 to 1 is the whole. Split it into 4 equal parts, and the first part ends at 1/4.", "show": [{"model": {"kind": "number-line", "from": 0, "to": 1, "parts": 4, "point": 0.25}}, {"text": "1/4"}]},
       {
         "type": "choose",
         "say": "The space from 0 to 1 is split into 3 equal parts. Where does the first part end?",

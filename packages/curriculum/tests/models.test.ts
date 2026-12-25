@@ -94,3 +94,22 @@ describe("math tools", () => {
 		).toBe(true)
 	})
 })
+
+test("a line plot draws an X for each measurement above its mark, and says so", () => {
+	const plot: Model = {
+		kind: "number-line",
+		from: 2,
+		to: 4,
+		parts: 4,
+		point: 3.25,
+		xs: [0, 0, 1, 0, 0, 3, 0, 0, 0],
+	}
+	expect(modelProblem(plot)).toBeUndefined()
+	expect(modelLabel(plot)).toBe("a line plot from 2 to 4, with 1 X at 2 1/2, 3 Xs at 3 1/4")
+	const { xs: _, ...line } = plot
+	const art = modelArt(plot)
+	// four Xs of two strokes each, in place of the line's one dot
+	expect(art.prims.length).toBe(modelArt(line).prims.length + 8 - 1)
+	expect(art.texts.map((t) => t.text)).toContain("3 1/4")
+	expect(modelProblem({ ...plot, xs: [1, 2] })).toContain("9 marks")
+})

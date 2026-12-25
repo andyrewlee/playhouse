@@ -94,7 +94,7 @@
       },
       {
         "type": "equation",
-        "say": "Now find exactly: what is 6 times 1982?",
+        "say": "Now find exactly: what is 6 times 1,982?",
         "a": 6,
         "b": 1982,
         "op": "×",
@@ -133,7 +133,7 @@
       },
       {
         "type": "equation",
-        "say": "A farm packs 3250 eggs each day. How many eggs does it pack in 7 days?",
+        "say": "A farm packs 3,250 eggs each day. How many eggs does it pack in 7 days?",
         "a": 7,
         "b": 3250,
         "op": "×",

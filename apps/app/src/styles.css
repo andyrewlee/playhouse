@@ -563,6 +563,30 @@
 	.sp-show .pic {
 		width: clamp(100px, 22vw, 200px);
 	}
+	/* Things to count together: rows of five, all in sight. */
+	.sp-show.sp-show-many {
+		display: grid;
+		grid-template-columns: repeat(5, minmax(0, 120px));
+		gap: 10px;
+	}
+	.sp-show.sp-show-many .pic {
+		width: 100%;
+	}
+	/* A number line or a line plot is drawn wide enough to read its marks. */
+	.sp-show > span:has(> .pic > .pic-model) {
+		display: flex;
+		justify-content: center;
+		width: 100%;
+	}
+	.sp-show .pic:has(> .pic-model) {
+		width: min(100%, 560px);
+		height: auto;
+	}
+	.sp-show .pic > .pic-model {
+		width: 100%;
+		height: auto;
+		max-height: 34vh;
+	}
 	/* A text shown on its own keeps its line: "8 + 7 + 6 + ? = 30" wraps only at the screen's edge. */
 	.sp-show .pic:has(> .pic-text, > .pic-word) {
 		width: auto;
@@ -649,6 +673,9 @@
 		font-weight: 800;
 		margin: 0;
 	}
+	.sp-equation-long {
+		font-size: clamp(1.5rem, 6vw, 4.4rem);
+	}
 	.sp-sound {
 		font-size: calc(var(--child-font) * 1.8);
 		font-weight: 800;
@@ -693,6 +720,20 @@
 	}
 	.sp-sort {
 		width: 100%;
+	}
+	.sp-togo {
+		display: none;
+		margin: 0 0 8px;
+		text-align: center;
+		color: var(--muted-foreground);
+	}
+	@media (max-width: 640px) {
+		.sp-togo {
+			display: block;
+		}
+		.sp-tray-one .sp-choice:not(.selected) {
+			display: none;
+		}
 	}
 	.sp-tray {
 		display: flex;
@@ -1486,6 +1527,10 @@
 	right: 6px;
 	font-weight: 800;
 	font-size: 1.1rem;
+	line-height: 1;
+	padding: 2px 4px;
+	border-radius: 8px;
+	background: #fff;
 	color: #1d4f86;
 }
 .sp-mark-bug {
@@ -1520,6 +1565,27 @@
 	flex-wrap: wrap;
 	justify-content: center;
 	gap: var(--child-gap);
+}
+/* On a phone the grid stays in sight while the child reaches the buttons, and sees the walk after Go. */
+@media (max-width: 640px) {
+	.sp-program-task {
+		gap: 12px;
+	}
+	.sp-program-task .sp-grid {
+		--cell: min(calc(80vw / var(--grid)), calc(26vh / var(--grid)), 64px);
+		position: sticky;
+		top: 0;
+		z-index: 2;
+	}
+	.sp-program-task .sp-arrows {
+		grid-template-columns: repeat(4, minmax(0, var(--tap)));
+		grid-template-rows: var(--tap);
+		grid-template-areas: "left up down right";
+	}
+	.sp-program-task .sp-arrow-btn {
+		width: 100%;
+		min-width: 0;
+	}
 }
 .sp-repeat-btn {
 	min-height: 56px;

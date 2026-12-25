@@ -52,6 +52,8 @@ const NOT_A_QUANTITY =
 
 /** Whole numbers said in a line, as digits or words (zero to twenty, and the tens). */
 export function numbersIn(text: string, opts: { quantitiesOnly?: boolean } = {}): number[] {
+	// "1,000" is one number
+	text = text.replace(/(?<=\d),(?=\d{3}(?!\d))/g, "")
 	let t = ` ${text.toLowerCase()} `.replace(/\{\{[^}]*\}\}/g, " ")
 	t = t.replace(PRONOUN_ONE, (m) => m.replace(/\bone\b/i, "un"))
 	if (opts.quantitiesOnly) t = t.replace(NOT_A_QUANTITY, " ")

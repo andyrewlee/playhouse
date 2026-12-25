@@ -144,7 +144,7 @@
       {
         "type": "choose",
         "say": "A model of a bridge uses the scale 1 cm represents 4 m. The real bridge is 340 m long. How long is the model?",
-        "options": [{"text": "1360 cm"}, {"text": "344 cm"}, {"text": "85 cm"}],
+        "options": [{"text": "1,360 cm"}, {"text": "344 cm"}, {"text": "85 cm"}],
         "answer": 2,
         "hints": [
           "Should the model be shorter or longer than the real bridge? Should you multiply or divide?",

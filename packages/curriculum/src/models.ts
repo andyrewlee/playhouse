@@ -10,8 +10,11 @@ import * as Schema from "effect/Schema"
 export type Model =
 	/** `shaded` of `parts` equal parts of one whole. */
 	| { kind: "fraction"; parts: number; shaded: number; as?: "bar" | "circle" }
-	/** `from` to `to`, each unit cut in `parts` (default 1), with a point at `point`. */
-	| { kind: "number-line"; from: number; to: number; parts?: number; point: number }
+	/**
+	 * `from` to `to`, each unit cut in `parts` (default 1), with a point at `point`. With `xs`, a line plot
+	 * to look at: how many Xs stand above each mark, first to last, and no point.
+	 */
+	| { kind: "number-line"; from: number; to: number; parts?: number; point: number; xs?: number[] }
 	/** Rows and columns of squares. */
 	| { kind: "array"; rows: number; columns: number }
 	/** Points on a grid from `min` (default 0) to `max` both ways. */
@@ -38,7 +41,8 @@ export const MODEL_TOOLS: { readonly [K in Model["kind"]]: { about: string; exam
 		example: { kind: "fraction", parts: 4, shaded: 3 },
 	},
 	"number-line": {
-		about: "A line from one whole number to another, each unit cut in equal parts, with a point.",
+		about:
+			"A line from one whole number to another, each unit cut in equal parts, with a point. Give xs, how many Xs stand above each mark from first to last, to show a line plot instead of the point.",
 		example: { kind: "number-line", from: 0, to: 2, parts: 4, point: 0.75 },
 	},
 	array: {
@@ -83,6 +87,7 @@ export const ModelSchema = Schema.Union([
 		to: whole(-1000, 1000),
 		parts: opt(whole(1, 12)),
 		point: Schema.Finite,
+		xs: opt(Schema.mutable(Schema.Array(whole(0, 8)))),
 	}),
 	Schema.Struct({ kind: Schema.Literal("array"), rows: whole(1, 12), columns: whole(1, 12) }),
 	Schema.Struct({
@@ -113,6 +118,9 @@ export function modelProblem(model: Model): string | undefined {
 			if (model.from >= model.to) return "from must be less than to"
 			if ((model.to - model.from) * parts > TICKS) return `a line can have at most ${TICKS} steps`
 			if (model.point < model.from || model.point > model.to) return "the point must be on the line"
+			const marks = (model.to - model.from) * parts + 1
+			if (model.xs && model.xs.length !== marks)
+				return `xs needs one number for each of the ${marks} marks`
 			const at = (model.point - model.from) * parts
 			return Math.abs(at - Math.round(at)) < 1e-3 ? undefined : "the point must be on a tick"
 		}
@@ -130,12 +138,28 @@ export function modelProblem(model: Model): string | undefined {
 
 const plural = (n: number, one: string) => `${n} ${one}${n === 1 ? "" : "s"}`
 
+/** What a mark of a number line is called: "3", "1/4", "3 1/2". */
+export function markName(m: Extract<Model, { kind: "number-line" }>, mark: number): string {
+	const parts = m.parts ?? 1
+	const whole = m.from + Math.floor(mark / parts)
+	const over = mark % parts
+	if (over === 0) return String(whole)
+	const gcd = (a: number, b: number): number => (b === 0 ? a : gcd(b, a % b))
+	const by = gcd(over, parts)
+	return `${whole === 0 ? "" : `${whole} `}${over / by}/${parts / by}`
+}
+
 /** What a model shows, in words that don't give the answer's name away: for screen readers and speech. */
 export function modelLabel(model: Model): string {
 	switch (model.kind) {
 		case "fraction":
 			return `a ${model.as === "circle" ? "circle" : "bar"} in ${plural(model.parts, "equal part")}, ${model.shaded} shaded`
 		case "number-line":
+			if (model.xs)
+				return `a line plot from ${model.from} to ${model.to}, with ${model.xs
+					.map((n, i) => (n ? `${plural(n, "X")} at ${markName(model, i)}` : ""))
+					.filter(Boolean)
+					.join(", ")}`
 			return `a number line from ${model.from} to ${model.to}, with a point at ${Number(model.point.toFixed(3))}`
 		case "array":
 			return `${plural(model.rows, "row")} of ${model.columns}`

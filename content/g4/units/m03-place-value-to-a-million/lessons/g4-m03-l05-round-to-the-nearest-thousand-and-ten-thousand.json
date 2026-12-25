@@ -74,15 +74,15 @@
       {"type": "show", "say": "To round 4,670 to the nearest thousand, find the two thousands it sits between. Halfway between 4,000 and 5,000 is 4,500.", "show": [{"text": "4,000"}, {"text": "4,500"}, {"text": "5,000"}]},
       {
         "type": "number-line",
-        "say": "Which number is halfway between 4000 and 5000?",
+        "say": "Which number is halfway between 4,000 and 5,000?",
         "from": 4000,
         "to": 5000,
         "step": 100,
         "missing": [4500],
         "options": [4400, 4500, 4600],
         "hints": [
-          "Count the jumps of 100 from 4000 to 5000. How many jumps are there?",
-          "Halfway is the same number of jumps from each end. Take 5 jumps of 100 from 4000."
+          "Count the jumps of 100 from 4,000 to 5,000. How many jumps are there?",
+          "Halfway is the same number of jumps from each end. Take 5 jumps of 100 from 4,000."
         ]
       },
       {
