@@ -112,7 +112,7 @@ And nobody has to keep a bucket by the bed.
 
 **Say:** "What could go wrong if only a club puts out fires?"
 
-**Your child:** "They might be asleep!" Good. Add, "What about a street where nobody is in the club?"
+**Your child:** "They might be asleep!" Good. Add, "What about a street where nobody is in the club?" Later, if they ask why the city hired only men: "In those days that job was closed to women. The first woman firefighter there started in 1985."
 
 ### Step 3. Compare: club or government? (7 min)
 

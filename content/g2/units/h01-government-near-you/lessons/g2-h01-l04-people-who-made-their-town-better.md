@@ -114,7 +114,7 @@ Next time you come to a corner, look down. If there's a ramp, somebody asked for
 
 **Say:** "Why do you think they went as a group and not one at a time?"
 
-**Your child:** "So they'd listen." "What does a room full of people show the council that one letter doesn't?"
+**Your child:** "So they'd listen." "What does a room full of people show the council that one letter doesn't?" If they ask how Ed could drive his chair, he could still move a few fingers of his left hand, and that was enough. Polio is an illness that a vaccine now prevents.
 
 ### Step 3. Line up: three towns, three times (7 min)
 

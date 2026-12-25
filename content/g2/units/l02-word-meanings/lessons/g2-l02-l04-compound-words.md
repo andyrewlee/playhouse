@@ -57,7 +57,7 @@ About 8 minutes.
 
 **Say:** "Most compound words mean what their parts say. A few don't. So after you predict, always ask: does it fit the sentence?"
 
-**Your child:** "A butterfly isn't made of butter. It's a bug with big wings." Let Teddy argue that a hotdog is a warm puppy, and have your child set him straight. (Many dictionaries write hot dog as two words. Both are fine.)
+**Your child:** "A butterfly isn't made of butter. It's a bug with big wings." If they ask why it's called that, nobody is sure. Maybe the first ones people named were yellow as butter. Let Teddy argue that a hotdog is a warm puppy, and have your child set him straight. (Many dictionaries write hot dog as two words. Both are fine.)
 
 ### Step 5. Invent one: make Teddy a new word (3 min)
 

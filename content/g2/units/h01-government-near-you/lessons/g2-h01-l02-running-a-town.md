@@ -42,7 +42,7 @@ About 10 minutes, with a little cutting.
 
 **Say:** "There is one plow, and it's four o'clock in the morning. It can clear only 3 streets before people wake up. Which 3?"
 
-**Your child:** Usually puts their own house first. Say nothing yet.
+**Your child:** Usually puts their own house first. Say nothing yet. If they ask why the town doesn't buy more plows, say, "It could. What would it go without? We'll try that next lesson."
 
 ### Step 2. Predict: who will be stuck? (4 min)
 

@@ -107,7 +107,7 @@ So the next time you see a bee on a flower, let it work in peace. It is busy fee
 
 ## Day 2: Practice
 
-Use the Busy Bees glossary, the sample dictionary page and your dictionary.
+Use the Busy Bees glossary, the sample dictionary page and your dictionary. With no dictionary yet, use your bark card for item 7, and read the two meanings of ring from the answer key aloud for item 8.
 
 1. In Busy Bees, find the glossary. What does hive mean?
 2. Put these words in ABC order: pollen, bee, honey.
@@ -179,7 +179,7 @@ Players take turns being the sentence maker. The sentence maker secretly picks a
 
 **You need:** the dictionary, the word cards and a phone timer or a kitchen timer
 
-On the first turn, draw two word cards. After that, draw one to go with the card you were handed. Pick one to hunt, and hand the other to your opponent for their next turn: keep the easy one, or keep the hard one and leave them the easy one? Say "Go!", find your word using guide words, and read its first meaning while the other player times you. Write down each time. After three rounds each, the lowest total time wins. For a harder game, use only words that share a first letter, like fan, fawn and feather.
+On the first turn, draw two word cards. After that, draw one to go with the card you were handed. Pick one to hunt, and hand the other to your opponent for their next turn: keep the easy one, or keep the hard one and leave them the easy one? Say "Go!", find your word using guide words, and read its first meaning while the other player times you. Write down each time. After three rounds each, the lowest total time wins. If one of you reads much more slowly, each player races their own first time instead. For a harder game, use only words that share a first letter, like fan, fawn and feather.
 
 ## Connect to life
 
