@@ -90,8 +90,8 @@
         "type": "choose",
         "say": "Earth's crust is like the skin on an apple. What does crust mean?",
         "options": [
-          {"text": "The hot middle of Earth"},
-          {"text": "A kind of volcano"},
+          {"text": "The hot, melted rock in the middle of Earth"},
+          {"text": "A kind of volcano under the ocean"},
           {"text": "Earth's thin outer layer of solid rock"}
         ],
         "answer": 2,
@@ -103,16 +103,16 @@
       },
       {
         "type": "choose",
-        "say": "Magma rises toward the surface, the outside or top of the ground. Which words tell what surface means?",
+        "say": "Magma rises toward the surface, the outside or top of the ground. How do you know what surface means?",
         "options": [
-          {"text": "the outside or top of the ground"},
-          {"text": "rises toward"},
-          {"text": "magma"}
+          {"text": "The meaning comes right after the word"},
+          {"text": "The word magma means the same thing"},
+          {"text": "The word rises gives an example of it"}
         ],
         "answer": 0,
         "hints": [
-          "Sometimes an author explains a word right after it, with a comma.",
-          "Which words come right after surface?"
+          "Put your finger on surface. What are the words around it doing?",
+          "Cover the words after the comma. Could you still tell what surface means?"
         ],
         "praise": "Right. A meaning right after a comma is a strong clue."
       },
@@ -120,9 +120,9 @@
         "type": "choose",
         "say": "What is the difference between magma and lava?",
         "options": [
-          {"text": "Magma is cold, and lava is hot."},
-          {"text": "Magma is under the ground, and lava has reached the surface."},
-          {"text": "Magma is runny, and lava is always hard rock."}
+          {"text": "Magma is cold and hard, and lava is hot and runny."},
+          {"text": "Magma is under the ground, and lava has come out."},
+          {"text": "Magma comes out first, and lava comes out later."}
         ],
         "answer": 1,
         "hints": [
@@ -135,8 +135,8 @@
         "type": "choose",
         "say": "A volcanologist observes volcanoes. Using the word parts, what is a volcanologist?",
         "options": [
-          {"text": "A mountain that erupts"},
-          {"text": "A kind of lava"},
+          {"text": "A mountain that erupts very often"},
+          {"text": "A kind of rock made out of lava"},
           {"text": "A scientist who studies volcanoes"}
         ],
         "answer": 2,
@@ -158,7 +158,7 @@
         ],
         "hints": [
           "Could you use the word in math or history class too?",
-          "You might predict what happens next in a story. Would you talk about magma in a story about a birthday?"
+          "Would the word fit in a story about a birthday party?"
         ],
         "praise": "Good sorting. School words help you in every subject."
       },
@@ -166,14 +166,14 @@
         "type": "choose",
         "say": "Scientists predict, or tell ahead of time, when a volcano might erupt. What kind of clue helps with predict?",
         "options": [
-          {"text": "A picture of a volcano"},
-          {"text": "The word or followed by a meaning"},
-          {"text": "A word part at the end"}
+          {"text": "A picture with a label under it"},
+          {"text": "A meaning given right after the word or"},
+          {"text": "A word part at the end of the word"}
         ],
         "answer": 1,
         "hints": [
           "Look at the words right after predict.",
-          "Which little word comes right before the meaning?"
+          "What are the words tell ahead of time doing in that sentence?"
         ],
         "praise": "Yes. An or with a comma often gives the meaning."
       },

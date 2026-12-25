@@ -81,7 +81,7 @@
         "say": "Egypt is mostly desert, where hardly any rain falls. At night, from space, it shows one long, thin line of lights. What does the line follow?",
         "options": [{ "text": "a mountain top" }, { "text": "the border" }, { "text": "the Nile River" }],
         "answer": 2,
-        "hints": ["What do people in a desert need to live near?", "It is a river that runs through the desert to the sea."]
+        "hints": ["What do people in a desert need to live near?", "The lights make a long, thin line right through a desert. What would make people live in a line?"]
       },
       {
         "type": "sort",
@@ -98,7 +98,7 @@
       {
         "type": "choose",
         "say": "Part of a night picture is completely dark. What do you know for sure?",
-        "options": [{ "text": "Nobody lives there" }, { "text": "There aren't many bright lights there" }, { "text": "It is under water" }],
+        "options": [{ "text": "Nobody at all lives in that place" }, { "text": "There aren't many bright lights there" }, { "text": "It is all under deep water" }],
         "answer": 1,
         "hints": ["What does the picture really show: people, or lights?", "Could a village have people but few electric lights?"]
       },

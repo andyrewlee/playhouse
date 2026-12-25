@@ -87,7 +87,7 @@
         "say": "Is the plural regular or irregular? Sort the words.",
         "bins": [{"text": "Regular: add -s or -es"}, {"text": "Irregular: changes or stays the same"}],
         "items": [{"text": "dish", "bin": 0}, {"text": "goose", "bin": 1}, {"text": "monkey", "bin": 0}, {"text": "mouse", "bin": 1}, {"text": "lunch", "bin": 0}, {"text": "deer", "bin": 1}],
-        "hints": ["Say the plural of each word: two dishes, two geese. Did you add an ending, or did the word change?", "Goose, mouse and deer make plurals that don't end in s. Where do they go?"]
+        "hints": ["Say the plural of each word: two dishes, two geese. Did you add an ending, or did the word change?", "Did the word only get an ending, -s or -es? Or did something else happen to it?"]
       },
       {
         "type": "choose",
@@ -120,7 +120,7 @@
       {
         "type": "choose",
         "say": "Which sentence is written correctly?",
-        "options": [{"text": "The dog wagged its tail."}, {"text": "The dog wagged it's tail."}],
+        "options": [{"text": "The dog wagged its tail."}, {"text": "The dog wagged it's tail."}, {"text": "The dog wagged its' tail."}],
         "answer": 0,
         "hints": ["Read it's as it is. Does 'The dog wagged it is tail' make sense?", "Owner pronouns like his, hers and its never take an apostrophe. Which sentence follows that?"]
       },

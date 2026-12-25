@@ -84,9 +84,9 @@
       {
         "type": "choose",
         "say": "Ava read: I though it would rain. That doesn't sound right. What should Ava do?",
-        "options": [{"text": "keep reading"}, {"text": "go back and fix the word"}, {"text": "skip the sentence"}],
+        "options": [{"text": "keep reading to the end"}, {"text": "go back and fix the word"}, {"text": "skip that sentence"}],
         "answer": 1,
-        "hints": ["When a sentence doesn't make sense, does a good reader keep going or stop?", "Ava needs a word that means had an idea. Should she look at it again?"]
+        "hints": ["When a sentence doesn't make sense, does a good reader keep going or stop?", "Which word looks a lot like though and means had an idea?"]
       },
       {
         "type": "sort",
@@ -107,14 +107,14 @@
         "say": "In which word do the letters c and e say sh?",
         "options": [{"text": "ice"}, {"text": "dance"}, {"text": "ocean"}],
         "answer": 2,
-        "hints": ["Read each word out loud. Listen for the sh sound.", "In ice and dance, the c says s. Which word is left?"]
+        "hints": ["Read each word out loud. Listen for the sh sound.", "Say each one slowly. Where do you hear the sound that starts shoe?"]
       },
       {
         "type": "choose",
         "say": "Is there enough food for everyone? What does enough mean in this sentence?",
-        "options": [{"text": "as much as you need"}, {"text": "too little"}, {"text": "food for later"}],
+        "options": [{"text": "as much as you need"}, {"text": "less than you need"}, {"text": "more than anyone can eat"}],
         "answer": 0,
-        "hints": ["The question asks whether everyone can eat. What would make the answer yes?", "If there is enough, nobody goes hungry. Which meaning fits that?"]
+        "hints": ["The question asks whether everyone can eat. What would make the answer yes?", "If there is enough, how does everyone feel after the meal?"]
       },
       {
         "type": "choose",

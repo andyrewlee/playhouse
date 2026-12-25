@@ -95,7 +95,7 @@
         "answer": 2,
         "hints": [
           "Good search words are short and name exactly what you want.",
-          "One choice is too long, and one is too wide. Which choice names the animal, its stage and what you want to know?"
+          "Which words would have to be on the page you are looking for?"
         ],
         "praise": "Yes. A few exact key words find the fact fastest."
       },
@@ -135,7 +135,7 @@
         "options": [
           {"text": "Along the coast of California"},
           {"text": "In mountain forests in central Mexico"},
-          {"text": "In Canada"}
+          {"text": "In the woods of southern Canada"}
         ],
         "answer": 1,
         "hints": [

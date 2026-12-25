@@ -90,8 +90,8 @@
         "options": [{"text": "F and J"}, {"text": "A and ;"}, {"text": "Q and P"}],
         "answer": 0,
         "hints": [
-          "Your pointer fingers rest on the bumps. Which keys are under your pointer fingers?",
-          "The left pointer finger goes on F. Where does the right one go?"
+          "Your pointer fingers rest on the bumps. Put your hands on the home row. Which keys are under them?",
+          "Your pointer fingers are the ones next to your thumbs. Count in from the ends of the row."
         ],
         "praise": "Yes! F and J have bumps, so your pointer fingers can find home without looking."
       },
@@ -101,12 +101,12 @@
         "options": [
           {"text": "Press the letter two times, one right after the other."},
           {"text": "Press Enter with one hand, and then press the letter."},
-          {"text": "Hold Shift with one pinky and press the letter with the other hand."}
+          {"text": "Hold down Shift with one hand, and press the letter."}
         ],
         "answer": 2,
         "hints": [
-          "There is a special key you hold down to make capitals. What is it called?",
-          "Look for the choice with Shift."
+          "One key makes capitals for as long as you hold it down. Which one is it?",
+          "What does Enter do? What does pressing a letter twice do? Try them if you have a keyboard."
         ],
         "praise": "Right. Hold Shift with one pinky, and the other hand presses the letter."
       },
@@ -129,14 +129,14 @@
         "type": "choose",
         "say": "The spell checker underlined Biscuit, the name of your puppy. What should you do?",
         "options": [
-          {"text": "Change it to the first word the computer suggests."},
-          {"text": "Check it. Names are often marked wrong, so keep it if it is spelled right."},
-          {"text": "Delete the whole sentence."}
+          {"text": "Change it to the first word the computer gives you."},
+          {"text": "Check the spelling, and keep it if it is right."},
+          {"text": "Pick another name that the computer doesn't mark."}
         ],
         "answer": 1,
         "hints": [
           "The computer is a helper, and it can be wrong. Does it know your puppy's name?",
-          "Which choice says to check before changing?"
+          "Who knows best how your puppy's name is spelled?"
         ],
         "praise": "Yes. You checked instead of trusting the computer, and kept the right spelling."
       },
@@ -144,14 +144,14 @@
         "type": "choose",
         "say": "Your writing partner wants to post your story online for anyone to see. What should you do first?",
         "options": [
-          {"text": "Post it right away, so that people can start to read it."},
-          {"text": "Add your phone number, so readers can call and tell you what they think."},
-          {"text": "Ask a grown-up, and check that there are no last names, addresses or school names in it."}
+          {"text": "Post it right away, so that people everywhere can start to read it today."},
+          {"text": "Add your phone number, so that readers can call and tell you what they think."},
+          {"text": "Ask a grown-up, and check that no last names or addresses are in the story."}
         ],
         "answer": 2,
         "hints": [
           "Some information should stay private. Who should help decide where your story goes?",
-          "Which choice asks a grown-up and checks for private information?"
+          "If a stranger read the story, what should they not be able to find out?"
         ],
         "praise": "Right. A grown-up helps you share, and private information stays private."
       },
@@ -160,13 +160,13 @@
         "say": "You and your cousin wrote a story together. How should the title page show who wrote it?",
         "options": [
           {"text": "By Ava and Leo"},
-          {"text": "By Ava, because I typed it"},
-          {"text": "No names at all"}
+          {"text": "By Ava, who typed it"},
+          {"text": "By two cousins"}
         ],
         "answer": 0,
         "hints": [
           "Giving credit means naming everyone who made it. Who wrote the story?",
-          "Which choice names both writers, with first names only?"
+          "Did typing it make it one person's story? Would a reader know who to thank?"
         ],
         "praise": "Yes. Both writers get credit, with first names only."
       },

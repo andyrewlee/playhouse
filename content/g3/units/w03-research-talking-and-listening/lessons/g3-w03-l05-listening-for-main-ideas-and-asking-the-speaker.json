@@ -76,55 +76,55 @@
       {
         "type": "choose",
         "say": "Nia's talk was about her family's first garden. Which is the main idea of the whole talk?",
-        "options": [{"text": "Our small garden grew lots of food and taught us what plants need."}, {"text": "We picked 46 tomatoes and 30 carrots by the end of the summer."}, {"text": "Weeds take water and space from the vegetables."}],
+        "options": [{"text": "A small garden can grow a lot and teach you what plants need."}, {"text": "We picked 46 tomatoes and 30 carrots by the end of the summer."}, {"text": "Weeds take water and space, so we pulled them every Saturday."}],
         "answer": 0,
         "hints": [
           "The main idea is what the whole talk is mostly about, not one small fact. Which one covers everything?",
-          "Two of these are single details. Which one is big enough to hold all of them?"
+          "Would the choice still fit if you heard only the start, only the middle or only the end of the talk?"
         ],
         "praise": "Yes! The main idea covers the whole talk, and the other facts support it."
       },
       {
         "type": "choose",
         "say": "Which detail supports the idea that plants need sunlight?",
-        "options": [{"text": "My little brother checked the leaves for bugs."}, {"text": "We started the garden in May."}, {"text": "The beans in the shady corner grew slower than the beans in the sun."}],
+        "options": [{"text": "The tomato leaves drooped when it didn't rain."}, {"text": "Weeds take up space that vegetables need."}, {"text": "The beans in the corner grew more slowly."}],
         "answer": 2,
         "hints": [
-          "Which detail is about sun or shade?",
-          "A supporting detail shows the idea is true. Which one compares plants in the sun with plants in the shade?"
+          "Think back to the talk. What was different about each place where they planted?",
+          "Which detail could you put after: plants need sunlight, and here is how we know?"
         ],
         "praise": "Right. That detail is evidence that sunlight matters."
       },
       {
         "type": "choose",
-        "say": "Nia's chart says: tomatoes, 46. Beans, 9 bowls. Carrots, 30. How many carrots did the family pick?",
+        "say": "Look at Nia's chart. How many carrots did the family pick?",
         "options": [{"text": "46 carrots"}, {"text": "30 carrots"}, {"text": "9 carrots"}],
         "answer": 1,
         "hints": [
-          "Listen for the word carrots in the chart. What number comes right after it?",
-          "The other numbers belong to the tomatoes and the beans. Which number goes with carrots?"
+          "Find the row that starts with Carrots. Then go across to the last column.",
+          "Put your finger on the row so you don't slip into tomatoes or beans."
         ],
         "praise": "Yes. You read the number that goes with carrots."
       },
       {
         "type": "choose",
         "say": "Nia finished her talk. Which question asks her for more information about the garden?",
-        "options": [{"text": "What is your dog's name?"}, {"text": "Why do you think the shady beans grew slower?"}, {"text": "Did you pick any tomatoes?"}],
+        "options": [{"text": "What is your dog's name, and is it friendly?"}, {"text": "Why do you think the shady beans grew slower?"}, {"text": "Did you pick any tomatoes by the end of summer?"}],
         "answer": 1,
         "hints": [
           "A good question is about the talk, and asks for something the speaker hasn't told you yet.",
-          "Which question starts with why and asks Nia to explain something from her talk?"
+          "Did Nia already answer it? Is it about her garden?"
         ],
         "praise": "Right. A why question about the talk helps you learn more."
       },
       {
         "type": "choose",
         "say": "Someone asks you: Did you like working in the garden? Which answer gives detail?",
-        "options": [{"text": "Yes. I really liked it a lot. It was very, very fun."}, {"text": "It was good. It was a garden, and we all worked in it."}, {"text": "Yes. My favorite part was picking the tomatoes, because they were warm from the sun and sweet."}],
+        "options": [{"text": "Yes, I really liked it. It was very, very fun, and I was very happy."}, {"text": "It was good. It was a garden, and we all worked in it every week."}, {"text": "Yes. I liked picking tomatoes best, because they were warm and sweet."}],
         "answer": 2,
         "hints": [
           "An answer with detail says more than one word. Which one tells what and why?",
-          "Look for an answer with a favorite part and a because."
+          "After which answer could you picture something in the garden?"
         ],
         "praise": "Yes! You answered the question and added detail and a reason."
       },

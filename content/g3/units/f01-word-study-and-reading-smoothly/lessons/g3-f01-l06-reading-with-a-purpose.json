@@ -70,19 +70,19 @@
         "say": "You want to find out how an octopus stays safe. Which part of the article should you read most carefully?",
         "options": [{"text": "the part about its hearts"}, {"text": "the part about hiding and ink"}, {"text": "the part about what it eats"}],
         "answer": 1,
-        "hints": ["Think about your question. Which part tells about danger?", "Hearts and food don't keep an animal away from a shark. Which part might?"]
+        "hints": ["Think about your question. Which part tells about danger?", "Which part could tell you how it gets away from a shark?"]
       },
       {
         "type": "choose",
         "say": "Read: The octopus changed color to blend in with the rocks, so the shark swam right past it. What does blend in mean?",
-        "options": [{"text": "look like the things around it"}, {"text": "swim away very fast"}, {"text": "turn bright red"}],
+        "options": [{"text": "look like the things around it"}, {"text": "swim away from the rocks"}, {"text": "turn bright red all over"}],
         "answer": 0,
         "hints": ["What happened next? Why did the shark swim right past?", "The shark didn't see the octopus. What must the octopus have looked like?"]
       },
       {
         "type": "choose",
         "say": "Max read: The octopus squared a cloud of ink. What tells Max he read a word wrong?",
-        "options": [{"text": "He had to read it slowly."}, {"text": "Octopus is a long word."}, {"text": "The sentence doesn't make sense."}],
+        "options": [{"text": "He had to read it slowly."}, {"text": "Octopus is a very long word."}, {"text": "The sentence doesn't make sense."}],
         "answer": 2,
         "hints": ["Read the sentence again. Can an octopus square a cloud?", "A good reader listens to what they read. When it sounds strange, that is the clue."]
       },
@@ -112,7 +112,7 @@
         "say": "You finish a part of the article, but you can't say what it was about. What should you do?",
         "options": [{"text": "read the next part faster"}, {"text": "guess from the heading"}, {"text": "reread the part slowly"}],
         "answer": 2,
-        "hints": ["If you missed something, will reading on help you find it?", "Good readers go back. Which choice goes back?"]
+        "hints": ["If you missed something, will reading on help you find it?", "Where in the article is the part you missed?"]
       },
       {
         "type": "order",

@@ -101,9 +101,9 @@
         "type": "choose",
         "say": "Why does hanging upside down help a bat?",
         "options": [
-          {"text": "It keeps the bat warm."},
-          {"text": "It helps the bat see in the dark."},
-          {"text": "It lets the bat take off quickly by letting go."}
+          {"text": "It helps keep the bat warm in its cave."},
+          {"text": "It helps the bat see better in the dark."},
+          {"text": "It lets the bat drop straight into flight."}
         ],
         "answer": 2,
         "hints": [
@@ -116,9 +116,9 @@
         "type": "choose",
         "say": "A friend says bats are blind. What does the text say?",
         "options": [
-          {"text": "Bats can see, but in the dark their ears do most of the work."},
-          {"text": "Bats are blind, so they use echoes."},
-          {"text": "The text does not say anything about seeing."}
+          {"text": "Bats can see, but they hunt mostly by ear."},
+          {"text": "Bats are blind, so they have to use echoes."},
+          {"text": "The text says nothing about how bats see."}
         ],
         "answer": 0,
         "hints": [
@@ -154,7 +154,7 @@
         ],
         "hints": [
           "Try to find one sentence that answers each question all by itself.",
-          "For the winter question: one paragraph says insects disappear, and another says what most bats eat. Do you need both?"
+          "Put your finger on the answer. Does one sentence give all of it, or do you need two places?"
         ],
         "praise": "You know which answers sit in one sentence and which you have to build."
       },
@@ -169,7 +169,7 @@
         "answer": 1,
         "hints": [
           "Look for each question's answer in the text.",
-          "Does the text ever tell how many years a bat lives?"
+          "Try to put your finger on each answer. Which one can't you find?"
         ],
         "praise": "Yes. A text can't answer everything. Now you know to look somewhere else for that one."
       },

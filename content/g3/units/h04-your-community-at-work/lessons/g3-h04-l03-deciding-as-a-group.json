@@ -102,14 +102,14 @@
       {
         "type": "choose",
         "say": "One person hasn't said anything. What should the guide do?",
-        "options": [{ "text": "Ask kindly what they think, and wait" }, { "text": "Count them as a yes" }, { "text": "Decide for them, to save time" }],
+        "options": [{ "text": "Ask kindly what they think, and wait" }, { "text": "Count them as a yes, since they are quiet" }, { "text": "Decide for them, to save time" }],
         "answer": 0,
         "hints": ["Does quiet mean yes?", "What might the group find out?"]
       },
       {
         "type": "choose",
         "say": "Two children want the same orange. One wants to eat it. The other wants the peel for a cake. What is the best plan?",
-        "options": [{ "text": "Cut it in half" }, { "text": "Give one the inside and one the peel" }, { "text": "Let the older one have it" }],
+        "options": [{ "text": "Cut it in half, so each gets the same" }, { "text": "Give one the inside and one the peel" }, { "text": "Let the older one have all of it" }],
         "answer": 1,
         "hints": ["What does each one really need?", "Is there a plan that gives them both all of what they want?"]
       },

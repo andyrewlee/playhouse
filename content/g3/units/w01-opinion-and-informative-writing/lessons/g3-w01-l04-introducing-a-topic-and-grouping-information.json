@@ -78,11 +78,11 @@
       {
         "type": "choose",
         "say": "Which is the best introduction for an informative piece about penguins?",
-        "options": [{"text": "Penguins are so cute. I love the way they walk, and I think they are the best birds in the whole world."}, {"text": "I went to the zoo on Saturday. My brother and I had popcorn, and we saw the penguins before we went home."}, {"text": "Penguins are birds that cannot fly, but they are amazing swimmers. In this piece, you will learn where penguins live and what they eat."}],
+        "options": [{"text": "Penguins are so cute. I love the way they walk, and I think they are the best birds in the whole wide world. You will love them too."}, {"text": "I went to the zoo on Saturday. My brother and I had popcorn, and then we saw the penguins being fed before we went home."}, {"text": "Penguins are birds that cannot fly, but they swim very well. In this piece, you will learn where penguins live and what they eat."}],
         "answer": 2,
         "hints": [
           "Informative writing teaches. Which one names the topic and tells what you will learn?",
-          "One is an opinion and one is about the writer's day. Which one is about penguins and has true facts?"
+          "After reading each one, do you know what the rest of the piece will teach you?"
         ],
         "praise": "Yes! It names the topic, gives an interesting fact and tells the reader what's coming."
       },
@@ -98,7 +98,7 @@
         ],
         "hints": [
           "Is the fact about a part of the turtle, or about food?",
-          "Flippers and a shell are body parts. Sea grass and jellyfish are food."
+          "Could you point to it on a drawing of a turtle, or would you put it on a menu?"
         ]
       },
       {
@@ -108,29 +108,29 @@
         "answer": 1,
         "hints": [
           "What do fish, squid and krill have in common for a penguin?",
-          "The facts are all about food. Which heading is about food?"
+          "Try each heading as a question: where do penguins live? What do penguins eat? Do the facts answer it?"
         ],
         "praise": "Right. A heading names what every fact in the section is about."
       },
       {
         "type": "choose",
         "say": "Which fact does not belong in a section called Where Penguins Live?",
-        "options": [{"text": "Many penguins live in cold, icy places far to the south."}, {"text": "Some penguins live on warm, rocky beaches."}, {"text": "Penguins eat fish."}],
+        "options": [{"text": "Many penguins live in icy places."}, {"text": "Some penguins live on warm beaches."}, {"text": "Many penguins dive to catch fish."}],
         "answer": 2,
         "hints": [
           "Read the heading again. Is each fact about a place?",
-          "Which fact is about food instead of a place?"
+          "Does the fact help you find penguins on a map?"
         ],
         "praise": "Yes! That fact belongs in a food section, so the reader finds it where it fits."
       },
       {
         "type": "choose",
         "say": "You are writing about the parts of a plant. Which illustration would help your reader most?",
-        "options": [{"text": "A drawing of a plant with the roots, stem, leaves and flower labeled"}, {"text": "A drawing of a smiling flower with no labels"}, {"text": "A drawing of a big garden full of flowers"}],
+        "options": [{"text": "A drawing of a plant with its roots, stem and leaves labeled"}, {"text": "A drawing of a plant with a big smile and no labels at all"}, {"text": "A drawing of a garden with lots of different plants in it"}],
         "answer": 0,
         "hints": [
           "A helpful picture shows what the words teach. What is the piece about?",
-          "Which drawing shows plant parts and names them with labels?"
+          "After looking at each drawing, could your reader name the parts?"
         ],
         "praise": "Right. A labeled drawing lets the reader see each part the words describe."
       },

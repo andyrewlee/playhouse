@@ -81,7 +81,7 @@
       {
         "type": "choose",
         "say": "Our school took steps to save water, like fixing the drippy faucets. What does took steps mean here?",
-        "options": [{"text": "walked across the room"}, {"text": "did things to make something happen"}, {"text": "climbed the stairs"}],
+        "options": [{"text": "walked over to the faucets"}, {"text": "did things to fix a problem"}, {"text": "climbed up a few stairs"}],
         "answer": 1,
         "hints": ["Can a school walk?", "Fixing drippy faucets is something the school did. What did the school do to save water?"],
         "praise": "Yes. Here took steps is nonliteral. It means the school did things to save water."
@@ -103,7 +103,7 @@
       {
         "type": "choose",
         "say": "Lena is a bright student who always has good ideas. What does bright mean here?",
-        "options": [{"text": "giving off a lot of light"}, {"text": "wearing shiny clothes"}, {"text": "smart"}],
+        "options": [{"text": "giving off a lot of light"}, {"text": "always cheerful"}, {"text": "smart"}],
         "answer": 2,
         "hints": ["Does Lena glow like a lamp?", "The sentence says she always has good ideas. What kind of student has good ideas?"],
         "praise": "Right. Bright can mean full of light, or, about a person's thinking, smart."
@@ -111,7 +111,7 @@
       {
         "type": "choose",
         "say": "My neighbor gave me a cold look when my ball landed in her garden. What does cold mean here?",
-        "options": [{"text": "unfriendly"}, {"text": "freezing"}, {"text": "quick"}],
+        "options": [{"text": "unfriendly"}, {"text": "freezing"}, {"text": "surprised"}],
         "answer": 0,
         "hints": ["Can a look have a temperature?", "The ball landed in her garden. Was the neighbor happy or upset?"],
         "praise": "Yes. A cold look is an unfriendly look."
@@ -119,7 +119,7 @@
       {
         "type": "choose",
         "say": "Dad was under the weather, so he stayed home and rested. What does under the weather mean?",
-        "options": [{"text": "feeling a little sick"}, {"text": "standing in the rain"}, {"text": "feeling very happy"}],
+        "options": [{"text": "feeling a little sick"}, {"text": "standing in the rain"}, {"text": "too busy to go out"}],
         "answer": 0,
         "hints": ["Why would someone stay home and rest?", "We are all under the sky and the weather every day. So the phrase must mean something else. What?"],
         "praise": "Right. The context told you Dad felt sick."
@@ -135,7 +135,7 @@
       {
         "type": "choose",
         "say": "Sam got cold feet and didn't jump off the high diving board. What does got cold feet mean?",
-        "options": [{"text": "his feet were chilly"}, {"text": "he forgot his socks"}, {"text": "he got scared and changed his mind"}],
+        "options": [{"text": "his feet were wet and chilly"}, {"text": "he had to go find his shoes"}, {"text": "he got too nervous to do it"}],
         "answer": 2,
         "hints": ["What didn't Sam do?", "If you decide not to jump at the last minute, how are you feeling?"],
         "praise": "Right. Cold feet means feeling too nervous to do something you planned."

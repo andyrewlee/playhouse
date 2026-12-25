@@ -83,7 +83,7 @@
       {
         "type": "choose",
         "say": "Nora is nimble, which means she can move quickly and easily. What does nimble mean?",
-        "options": [{"text": "slow and careful"}, {"text": "quick and light on your feet"}, {"text": "too nervous to move"}],
+        "options": [{"text": "slow and careful on your feet"}, {"text": "quick and light on your feet"}, {"text": "too nervous to move"}],
         "answer": 1,
         "hints": ["Look right after the words which means. The author tells you.", "The sentence says she can move quickly and easily. Which choice matches?"],
         "praise": "Yes. The words which means gave you the meaning right there."
@@ -93,7 +93,7 @@
         "say": "Water was scarce in the desert, so the travelers drank only tiny sips. What does scarce mean?",
         "options": [{"text": "there was very little of it"}, {"text": "it was very cold"}, {"text": "there was too much of it"}],
         "answer": 0,
-        "hints": ["What did the travelers do because the water was scarce?", "Why would you drink only tiny sips? Because you have lots, or because you have very little?"],
+        "hints": ["What did the travelers do because the water was scarce?", "Would you take only tiny sips if you had a whole lake to drink from?"],
         "praise": "Right. What happened because of it was your clue."
       },
       {
@@ -107,7 +107,7 @@
       {
         "type": "choose",
         "say": "Citrus fruits, such as oranges, lemons and limes, have a sour, juicy inside. What are citrus fruits?",
-        "options": [{"text": "fruits like oranges and lemons"}, {"text": "fruits with no juice"}, {"text": "fruits that grow under the ground"}],
+        "options": [{"text": "a group of sour, juicy fruits"}, {"text": "fruits that are always orange"}, {"text": "cold drinks made from lemons"}],
         "answer": 0,
         "hints": ["The words such as give you examples.", "Which choice fits oranges, lemons and limes?"],
         "praise": "Right. The examples showed you what kind of fruit it is."
@@ -130,15 +130,15 @@
         "say": "The kitten was reluctant to get in the bath. It dug its claws into the towel and would not move. What does reluctant mean?",
         "options": [{"text": "excited to do something"}, {"text": "not wanting to do something"}, {"text": "too sleepy to move"}],
         "answer": 1,
-        "hints": ["Read the second sentence. What did the kitten do with its claws?", "Does a kitten that holds on tight want to go in the bath?"],
+        "hints": ["Read the second sentence. What did the kitten do with its claws?", "What was the kitten trying to do when it dug in its claws?"],
         "praise": "Yes. Sometimes the clue is in the next sentence."
       },
       {
         "type": "choose",
         "say": "We reached the bus stop in the nick of time. The doors closed right behind us. What does in the nick of time mean?",
-        "options": [{"text": "very early"}, {"text": "too late"}, {"text": "just in time"}],
+        "options": [{"text": "a long time before"}, {"text": "a little too late"}, {"text": "at the last moment"}],
         "answer": 2,
-        "hints": ["Did they get on the bus or miss it?", "The doors closed right behind them. Were they early, or did they make it at the last moment?"],
+        "hints": ["Did they get on the bus or miss it?", "The doors closed right behind them. How much longer could they have taken?"],
         "praise": "Right. A whole phrase can have a clue, too."
       },
       {"type": "done", "say": "You used clues like a word detective!", "offscreen": "In your next read-aloud, stop at one new word. Your child finds the clue, guesses the meaning and tests it in the sentence."}

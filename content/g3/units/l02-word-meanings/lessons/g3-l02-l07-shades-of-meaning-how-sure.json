@@ -101,7 +101,7 @@
         "say": "My brother had crumbs on his shirt and a guilty smile. I ___ he ate the last cookie. Which word fits best?",
         "options": [{"text": "knew"}, {"text": "suspected"}, {"text": "wondered"}],
         "answer": 1,
-        "hints": ["Did you see him eat it, or do you have clues?", "Crumbs are a clue but not proof. Which word means you think so because of a clue?"],
+        "hints": ["Did you see him eat it, or do you have clues?", "Crumbs are a clue but not proof. How sure can you be?"],
         "praise": "Right. Clues make you suspect, but you aren't certain."
       },
       {

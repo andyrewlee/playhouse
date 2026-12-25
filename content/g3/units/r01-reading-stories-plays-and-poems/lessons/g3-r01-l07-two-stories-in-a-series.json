@@ -103,9 +103,9 @@
         "type": "choose",
         "say": "How are the plots of the two stories alike?",
         "options": [
-          {"text": "In both, Badger and Wren want different things, and Wren puts Badger first."},
-          {"text": "In both, Badger and Wren go sledding."},
-          {"text": "In both, Wren learns to swim."}
+          {"text": "In both, Wren gives Badger the help he needs."},
+          {"text": "In both, Badger and Wren go sledding together."},
+          {"text": "In both, Wren teaches Badger to do a new thing."}
         ],
         "answer": 0,
         "hints": [
@@ -118,9 +118,9 @@
         "type": "choose",
         "say": "Which trait does Badger show in both stories?",
         "options": [
-          {"text": "He is loud and silly."},
+          {"text": "He is loud and silly with all his friends."},
           {"text": "He is a bit grumpy and careful at first."},
-          {"text": "He loves cold water."}
+          {"text": "He loves to try new things right away."}
         ],
         "answer": 1,
         "hints": [
@@ -133,9 +133,9 @@
         "type": "choose",
         "say": "What is the central message of The Long Nap?",
         "options": [
-          {"text": "Sledding is the best winter game."},
-          {"text": "Always wake up your friends."},
-          {"text": "A good friend thinks about what the other friend needs."}
+          {"text": "Sledding is the best game to play in winter."},
+          {"text": "Always wake your friends so they can have fun."},
+          {"text": "A good friend thinks about what the other needs."}
         ],
         "answer": 2,
         "hints": [
@@ -148,9 +148,9 @@
         "type": "choose",
         "say": "What is the central message of The Deep Water?",
         "options": [
-          {"text": "Being patient helps a friend be brave and learn something hard."},
-          {"text": "Rivers are dangerous, so never go near one."},
-          {"text": "Badger swims across the river by himself."}
+          {"text": "A patient friend can help you learn a hard thing."},
+          {"text": "Rivers are dangerous, so stay far away from them."},
+          {"text": "Badger swims across the whole river by himself."}
         ],
         "answer": 0,
         "hints": [
@@ -164,7 +164,7 @@
         "say": "In The Deep Water, Wren remembers waking Badger in winter. Why does that sentence matter for the series?",
         "options": [
           {"text": "It shows the story happens before The Long Nap."},
-          {"text": "It shows Wren learned from the first story, so this story builds on it."},
+          {"text": "It shows Wren learned from what happened before."},
           {"text": "It shows Wren likes winter more than summer."}
         ],
         "answer": 1,

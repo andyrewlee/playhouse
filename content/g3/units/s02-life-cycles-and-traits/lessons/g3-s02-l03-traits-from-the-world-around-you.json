@@ -89,14 +89,14 @@
         "say": "You move the pale plant to a sunny window. What will most likely happen?",
         "options": [{ "text": "It starts to turn green" }, { "text": "It stays pale, because it is a pale kind" }, { "text": "It shrinks until it is as short as the others" }],
         "answer": 0,
-        "hints": ["Why was it pale to begin with?", "Its seed could always make green. It was only waiting for light."]
+        "hints": ["Why was it pale to begin with?", "The other lentils came from the same bag. What helped them turn green?"]
       },
       {
         "type": "choose",
         "say": "A dog gets a haircut, and then has puppies. What will their fur be like?",
-        "options": [{ "text": "short, because hers is short now" }, { "text": "half short and half long" }, { "text": "the kind of fur they inherit from their parents" }],
+        "options": [{ "text": "short, because hers is short now" }, { "text": "half short and half long" }, { "text": "the kind their parents pass on" }],
         "answer": 2,
-        "hints": ["Did the haircut change the plan she passes on?", "Things that happen to a parent's body aren't handed down."]
+        "hints": ["Did the haircut change the plan she passes on?", "If you cut your hair very short, would your children be born with short hair?"]
       },
       {
         "type": "choose",
@@ -109,12 +109,12 @@
         "type": "choose",
         "say": "You want to know if light changes how seeds grow. What is the fairest test?",
         "options": [
-          { "text": "Same seeds, same water, one cup in light and one in the dark" },
-          { "text": "Different seeds, one in light and one in the dark" },
-          { "text": "Same seeds, one with light and water and one with neither" }
+          { "text": "Same seeds and water, one cup in light, one in the dark" },
+          { "text": "Different seeds, same water, one in light, one in the dark" },
+          { "text": "Same seeds, one with light and water, one with neither" }
         ],
         "answer": 0,
-        "hints": ["How many things should be different?", "Only the light should change. Keep the seeds and the water alike."]
+        "hints": ["How many things should be different?", "If the cups grew differently, could it be because of the seeds or the water?"]
       },
       { "type": "done", "say": "You know that parents aren't the whole story!", "offscreen": "Find something the world has changed, such as a leaning tree or a faded curtain. Say how you could prove what did it." }
     ]

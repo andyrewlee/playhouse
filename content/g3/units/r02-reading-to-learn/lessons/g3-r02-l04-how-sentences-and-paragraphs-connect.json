@@ -75,7 +75,7 @@
       {
         "type": "show",
         "say": "Authors connect their sentences in different ways. They compare things, show cause and effect, or tell steps in order. Signal words help you see the connection.",
-        "show": {"text": "Compare: both, but, instead. Cause and effect: so, as a result. Order: first, second, third."}
+        "show": {"text": "Some words show alike or different. Some words show why. Some words show order."}
       },
       {
         "type": "sort",
@@ -91,7 +91,7 @@
         ],
         "hints": [
           "Ask about each word: does it tell alike or different, does it tell why, or does it tell what comes next?",
-          "So and as a result both answer a why question. Which bin do they go in?"
+          "Try starting a sentence with each one. Does it answer why, does it tell what comes next, or does it put two things side by side?"
         ],
         "praise": "You know your signal words. Now you can spot connections fast."
       },
@@ -99,16 +99,16 @@
         "type": "choose",
         "say": "A frog's moist skin dries out quickly. Which sentence in the text comes because of that?",
         "options": [
-          {"text": "So most frogs stay close to water."},
+          {"text": "Most frogs stay close to water."},
           {"text": "Toads have shorter back legs."},
-          {"text": "A frog usually lays its eggs in a clump."}
+          {"text": "A frog lays its eggs in a clump."}
         ],
         "answer": 0,
         "hints": [
           "Look for the sentence right after the one about skin drying out.",
-          "Which choice starts with a cause and effect signal word?"
+          "If your skin dried out fast, where would you want to live?"
         ],
-        "praise": "Yes. So shows that the second sentence is an effect of the first."
+        "praise": "Yes. The text joins the two sentences with so. The second one is an effect of the first."
       },
       {
         "type": "choose",
@@ -150,8 +150,8 @@
         ],
         "answer": 1,
         "hints": [
-          "A sentence that shows alike talks about both animals at once.",
-          "Look for the signal word both."
+          "Is each sentence about one animal, or about two?",
+          "Which signal words tell you that two things are the same?"
         ],
         "praise": "Yes. Both is a signal that the author is showing how they are the same."
       },

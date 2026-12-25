@@ -95,13 +95,13 @@
         "say": "Ava waited a long time for her little brother to finish his turn, and she didn't complain once. Which word describes Ava?",
         "options": [{"text": "curious"}, {"text": "patient"}, {"text": "generous"}],
         "answer": 1,
-        "hints": ["Ava waited without getting upset.", "Which word means able to wait without getting upset?"],
+        "hints": ["What did Ava do the whole time she waited?", "Which word means able to wait without getting upset?"],
         "praise": "Right. Waiting calmly is being patient."
       },
       {
         "type": "choose",
         "say": "Which place would you call crowded?",
-        "options": [{"text": "a library with one reader"}, {"text": "a bus so full that people have to stand"}, {"text": "an empty park"}],
+        "options": [{"text": "a big library with one reader in it"}, {"text": "a bus where some people have to stand"}, {"text": "an empty park with lots of room"}],
         "answer": 1,
         "hints": ["Crowded means full of people, with little room.", "Where would there be lots of people and not much space?"],
         "praise": "Yes. A full bus is crowded."
@@ -123,10 +123,10 @@
       },
       {
         "type": "choose",
-        "say": "___ we finished dinner that night, we went looking for the lost cat. Which words fit best?",
-        "options": [{"text": "Beneath"}, {"text": "After"}, {"text": "Beside"}],
+        "say": "___ we finished dinner that night, we went looking for the lost cat. Which word fits best?",
+        "options": [{"text": "Beneath"}, {"text": "After"}, {"text": "Meanwhile"}],
         "answer": 1,
-        "hints": ["The sentence needs a word that tells when.", "Beneath and beside tell where. Which word tells when?"],
+        "hints": ["The sentence needs a word that tells when.", "Which came first, dinner or the search for the cat?"],
         "praise": "Right. After tells when we went looking."
       },
       {
@@ -134,7 +134,7 @@
         "say": "Mom cooked the pasta. ___, Dad set the table. Which word shows these happened at the same time?",
         "options": [{"text": "Meanwhile"}, {"text": "After that"}, {"text": "Nearby"}],
         "answer": 0,
-        "hints": ["Which word means at the same time?", "Nearby tells where. After that means later. Which one is at the same time?"],
+        "hints": ["Which word means at the same time?", "Dad didn't wait for the pasta to be done. Which word shows that?"],
         "praise": "Yes. Meanwhile means at the same time."
       },
       {
@@ -142,7 +142,7 @@
         "say": "We heard thunder far away, but the sky above us was still blue. Which phrase means far away?",
         "options": [{"text": "in the distance"}, {"text": "right beside us"}, {"text": "beneath us"}],
         "answer": 0,
-        "hints": ["The thunder was far away. Which phrase tells about something far?", "Beside and beneath are close. Which one is far?"],
+        "hints": ["The thunder was far away. Which phrase tells about something far?", "Try each phrase in the sentence: We heard thunder ___. Which one fits with a blue sky above us?"],
         "praise": "Right. In the distance means far away."
       },
       {"type": "done", "say": "You connected words to real life and told when and where!", "offscreen": "At dinner, each person tells about one person who was kind or helpful today, and says when and where it happened."}

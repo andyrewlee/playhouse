@@ -92,8 +92,8 @@
         "say": "How do most laws get made in the United States?",
         "options": [
           { "text": "Every citizen votes on every law" },
-          { "text": "One person decides" },
-          { "text": "Voters choose people, and those people vote" }
+          { "text": "The president decides on each law" },
+          { "text": "Voters pick people, and those people vote" }
         ],
         "answer": 2,
         "hints": ["Could millions of people meet on one hill?", "What do we call someone we choose to speak for us?"]
@@ -110,7 +110,7 @@
         "say": "A club votes on everything, and the same small group loses every time. What is the problem?",
         "options": [
           { "text": "They haven't voted enough times yet" },
-          { "text": "A vote can leave some people out again and again" },
+          { "text": "A vote can leave some people out" },
           { "text": "There is no problem, because most people are happy" }
         ],
         "answer": 1,

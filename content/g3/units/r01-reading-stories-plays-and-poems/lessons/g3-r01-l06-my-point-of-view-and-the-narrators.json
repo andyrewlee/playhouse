@@ -112,7 +112,7 @@
         "say": "Why did Ben give the bean plant a bath?",
         "options": [
           {"text": "He wanted to ruin Ivy's project."},
-          {"text": "The leaves looked droopy, and he wanted to help it grow."},
+          {"text": "He thought it needed water to grow."},
           {"text": "He was playing a joke on Ivy."}
         ],
         "answer": 1,
@@ -135,7 +135,7 @@
         ],
         "hints": [
           "Who is angry about the project? Who is trying to help the plant?",
-          "Who wrote the sorry note? Who wants a plant of their own at the end?"
+          "Say each one in Ivy's voice, then in Ben's. Whose thought does it sound like?"
         ],
         "praise": "Nice. You kept the two points of view apart."
       },
@@ -158,14 +158,14 @@
         "type": "choose",
         "say": "Which sentence is a reader's own point of view, said in the reader's own words?",
         "options": [
-          {"text": "I think Ben meant well, because he wrote a sorry note."},
+          {"text": "Ben meant well, because he wrote a sorry note."},
           {"text": "My little brother, Ben, ruins everything."},
-          {"text": "It looked thirsty."}
+          {"text": "Ivy thinks that Ben always ruins her things."}
         ],
         "answer": 0,
         "hints": [
-          "Two of these are copied from the story. Who said each of them?",
-          "Which one starts with I think and gives a reason?"
+          "One of these is copied from the story, and one tells what Ivy thinks. Find those two.",
+          "Which one gives a reason that a reader worked out?"
         ],
         "praise": "Right. Your own view uses your own words and a reason."
       },

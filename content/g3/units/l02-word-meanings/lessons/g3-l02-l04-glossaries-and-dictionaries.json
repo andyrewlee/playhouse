@@ -84,21 +84,21 @@
     "screenMin": 9,
     "parentIntro": "Read Where Does Rain Come From? together before this game.",
     "screens": [
-      {"type": "show", "say": "A glossary lists key words from one book. A dictionary lists almost every word. Read every meaning, then choose the one that fits your sentence.", "show": {"text": "coat (noun) 1. a piece of clothing you wear over other clothes. 2. a thin layer that covers something."}},
+      {"type": "show", "say": "A glossary lists key words from one book. A dictionary lists almost every word. Read every meaning, then choose the one that fits your sentence.", "show": {"text": "coat (noun) 1. a piece of clothing you wear over other clothes. 2. a thin layer that covers something. 3. the fur of an animal."}},
       {
         "type": "choose",
         "say": "Dad put a fresh coat of paint on the fence. Which meaning of coat fits?",
-        "options": [{"text": "2. a thin layer that covers something"}, {"text": "1. a piece of clothing"}],
+        "options": [{"text": "2. a thin layer that covers something"}, {"text": "1. a piece of clothing"}, {"text": "3. the fur of an animal"}],
         "answer": 0,
-        "hints": ["Is anyone wearing anything in this sentence?", "What is on the fence? Is it clothing or a layer?"],
+        "hints": ["Is anyone wearing anything in this sentence?", "What is on the fence? What does it do there?"],
         "praise": "Yes. The paint is a thin layer on the fence."
       },
       {
         "type": "choose",
         "say": "In the passage, water vapor rises and cools, and it condenses into tiny drops. Which meaning of condense fits?",
-        "options": [{"text": "to make a story shorter"}, {"text": "to heat something up"}, {"text": "to change from a gas into a liquid"}],
+        "options": [{"text": "to make a story shorter than it was"}, {"text": "to heat something up until it boils"}, {"text": "to change from a gas into a liquid"}],
         "answer": 2,
-        "hints": ["The sentence is about water vapor, a gas. What does it turn into?", "Tiny drops are a liquid. Which meaning tells about a gas becoming a liquid?"],
+        "hints": ["The sentence is about water vapor, a gas. What does it turn into?", "Tiny drops are a liquid. What were they before?"],
         "praise": "Right. In science, condense means a gas turns into a liquid."
       },
       {
@@ -106,7 +106,7 @@
         "say": "The guide words on a dictionary page are cloud and cool. Which word is on that page?",
         "options": [{"text": "clap"}, {"text": "collect"}, {"text": "crust"}],
         "answer": 1,
-        "hints": ["The word must come after cloud and before cool in ABC order.", "Clap has la, which comes before lo in cloud. Crust starts with cr. What about collect?"],
+        "hints": ["The word must come after cloud and before cool in ABC order.", "Look at the second letter, then the third. Is the word past cloud? Is it before cool?"],
         "praise": "Yes. Collect comes between cloud and cool."
       },
       {
@@ -114,7 +114,7 @@
         "say": "Grandpa came down with a cold last week. What does came down with mean?",
         "options": [{"text": "walked down the stairs"}, {"text": "started to be sick with"}, {"text": "carried something down"}],
         "answer": 1,
-        "hints": ["A dictionary lists phrases under the main word, come. Is Grandpa going anywhere in this sentence?", "Come down with is listed as: to start to have an illness. What did Grandpa get?"],
+        "hints": ["A dictionary lists phrases under the main word, come. Is Grandpa going anywhere in this sentence?", "What did Grandpa have last week? Read the sentence with each choice in place of came down with."],
         "praise": "Right. The dictionary lists phrases under their main word."
       },
       {
@@ -122,7 +122,7 @@
         "say": "Rain, snow, sleet and hail are all kinds of what?",
         "options": [{"text": "evaporation"}, {"text": "water vapor"}, {"text": "precipitation"}],
         "answer": 2,
-        "hints": ["Look in the passage's glossary. Which word means water that falls from clouds?", "Rain and snow fall from the sky. Evaporation goes up into the air."],
+        "hints": ["Look in the passage's glossary. What is the same about rain, snow, sleet and hail?", "Read each meaning in the glossary. Which one could land on your hand?"],
         "praise": "Yes. Precipitation is water that falls from clouds."
       },
       {
@@ -136,9 +136,9 @@
       {
         "type": "choose",
         "say": "Which book part would you use to find what evaporate means in a science book about weather?",
-        "options": [{"text": "the title page"}, {"text": "the cover"}, {"text": "the glossary"}],
+        "options": [{"text": "the table of contents"}, {"text": "the index"}, {"text": "the glossary"}],
         "answer": 2,
-        "hints": ["Which part of a book lists key words with their meanings?", "It is near the back, in ABC order."],
+        "hints": ["What does each part tell you? One of them lists key words with their meanings.", "Do you need a chapter, a page number or a meaning?"],
         "praise": "Yes. The glossary explains the key words in that book."
       },
       {"type": "done", "say": "You found exact meanings like a real researcher!", "offscreen": "Hold a glass of ice water. When drops form on the outside, your child explains it with the word condense, then checks the word in a dictionary."}

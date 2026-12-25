@@ -95,7 +95,7 @@
           { "text": "the top of a huge mountain", "bin": 1 },
           { "text": "a beach near the equator", "bin": 0 }
         ],
-        "hints": ["Is it near the equator? Is it low or high?", "A place needs to be close to the equator and also low to be warm all year."]
+        "hints": ["Is it near the equator? Is it low or high?", "Would you pack for the beach, or for the snow?"]
       },
       {
         "type": "choose",
@@ -107,7 +107,7 @@
       {
         "type": "choose",
         "say": "Why are the poles so cold?",
-        "options": [{ "text": "Sunlight reaches them at a slant and is spread out" }, { "text": "The ice there makes the sun weaker" }, { "text": "They are much farther from the sun" }],
+        "options": [{ "text": "Sunlight hits them at a slant and spreads out" }, { "text": "The ice there makes the sunlight weaker" }, { "text": "They are much farther away from the sun" }],
         "answer": 0,
         "hints": ["When you tip a flashlight, what happens to its spot of light?", "The same light covers more ground, so each bit of ground gets less."]
       },

@@ -86,14 +86,14 @@
       {
         "type": "choose",
         "say": "Which one is a proposal, and not only a complaint?",
-        "options": [{ "text": "This park is awful, and it gets worse every week" }, { "text": "Somebody should do something about all this litter" }, { "text": "Please add two trash cans by the gate, where most litter is" }],
+        "options": [{ "text": "This park is awful, and it gets worse every week" }, { "text": "Somebody should do something about all this litter" }, { "text": "Please add two trash cans by the park gate" }],
         "answer": 2,
         "hints": ["Which one says exactly what to do?", "Which one could a town board vote on?"]
       },
       {
         "type": "choose",
         "say": "The board asked Dane about safety. Why was that a good moment for him?",
-        "options": [{ "text": "He had thought about it and had an answer ready" }, { "text": "He could tell them they were wrong" }, { "text": "It meant they had said no" }],
+        "options": [{ "text": "He had already thought about the answer" }, { "text": "He could tell them that they were wrong" }, { "text": "It meant that they had already said no" }],
         "answer": 0,
         "hints": ["What did he say about rocks and windows?", "Is a question the same as a no?"]
       },
@@ -107,7 +107,7 @@
       {
         "type": "choose",
         "say": "You want the town pool to open earlier. What should you find out first?",
-        "options": [{ "text": "How much a ticket costs" }, { "text": "Who will agree with you no matter what" }, { "text": "Who decides the hours, and why they are what they are" }],
+        "options": [{ "text": "How much a ticket costs for each child" }, { "text": "Who will agree with you no matter what" }, { "text": "Who sets the hours, and what their reasons are" }],
         "answer": 2,
         "hints": ["Whose job is it?", "There may be a reason for the rule. What if you knew it?"]
       },

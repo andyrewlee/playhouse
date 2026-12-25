@@ -99,7 +99,7 @@
         ],
         "hints": [
           "Made-up texts have characters and a story or rhythm. True texts teach facts.",
-          "Numbered steps, railroads in history and volcanoes are all things you learn facts about."
+          "Would you read it to find out something true, or to enjoy a story or the sound of the words?"
         ],
         "praise": "Yes. You know all six kinds, so you can keep every one on your reading map."
       },
@@ -107,14 +107,14 @@
         "type": "choose",
         "say": "Rosa reads a sentence in the rain gauge steps, and it doesn't make sense. What should she try first?",
         "options": [
-          {"text": "Skip to the end of the book."},
-          {"text": "Close the book and pick a new one."},
+          {"text": "Skip it and go on to the next step."},
+          {"text": "Ask a grown-up to read all the steps."},
           {"text": "Reread the sentence slowly."}
         ],
         "answer": 2,
         "hints": [
           "Start with the easiest fix. What could you do with just that one sentence?",
-          "Which choice gives the same sentence a second chance?"
+          "What could you do all by yourself, in a few seconds?"
         ],
         "praise": "Right. A slow reread fixes a lot of hard sentences."
       },
@@ -137,8 +137,8 @@
         "type": "choose",
         "say": "Why must a rain gauge have straight sides?",
         "options": [
-          {"text": "So an inch of water in the jar means an inch of rain really fell."},
-          {"text": "So the wind can't tip it over and spill the rain."},
+          {"text": "So an inch in the jar means an inch of rain really fell."},
+          {"text": "So the wind can't tip it over and spill out all the rain."},
           {"text": "So it holds more water than a vase or a bowl can hold."}
         ],
         "answer": 0,
@@ -154,12 +154,12 @@
         "options": [
           {"text": "The Puddle Question. 10 minutes. It was good, and I would read it again."},
           {"text": "I read a play today on the couch. It was short, and I liked it a lot."},
-          {"text": "The Puddle Question. Grandpa says a puddle can't measure rain, so the kids decide to make a rain gauge."}
+          {"text": "The Puddle Question. A puddle can't measure rain, so the kids make a gauge."}
         ],
         "answer": 2,
         "hints": [
           "Could someone who never read the play write the line?",
-          "Which line tells what actually happened in the play?"
+          "Cover the title in each line. Could you still tell what was read?"
         ],
         "praise": "Yes. A proof line tells what happened, so anyone can see you understood."
       },

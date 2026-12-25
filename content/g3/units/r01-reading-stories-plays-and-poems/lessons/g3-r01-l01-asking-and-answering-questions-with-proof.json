@@ -90,7 +90,7 @@
         "answer": 1,
         "hints": [
           "Look at the very first sentence of the story.",
-          "The story says it was already Wednesday night, and the book was due the next day. Which day comes after Wednesday?"
+          "The story starts on Wednesday night. Was the book due that day or another day?"
         ],
         "praise": "Yes. That answer is right there in the first sentence."
       },
@@ -113,9 +113,9 @@
         "type": "choose",
         "say": "Which two clues, put together, led Priya to Biscuit?",
         "options": [
-          {"text": "A pencil and a spoon on the kitchen table."},
-          {"text": "A shiny blue cover with a whale on the front."},
-          {"text": "Muddy paw prints, and Biscuit had been out in the muddy yard."}
+          {"text": "A pencil and a spoon, and crumbs on the kitchen table."},
+          {"text": "A shiny blue cover, and a whale on the front of it."},
+          {"text": "Muddy paw prints, and a dog who had been in the mud."}
         ],
         "answer": 2,
         "hints": [
@@ -128,9 +128,9 @@
         "type": "choose",
         "say": "Why do you think Biscuit took the book?",
         "options": [
-          {"text": "He wanted to read about the ocean."},
-          {"text": "It smelled like peanut butter from Priya's sandwich."},
-          {"text": "Leo told him to hide it."}
+          {"text": "He wanted Priya to come outside and play."},
+          {"text": "It smelled like Priya's peanut butter."},
+          {"text": "He was cold and wanted to cover up."}
         ],
         "answer": 1,
         "hints": [
@@ -145,14 +145,14 @@
         "bins": [{"text": "Right there"}, {"text": "Put it together"}],
         "items": [
           {"text": "What is the library book called?", "bin": 0},
-          {"text": "Where did Priya find the book?", "bin": 0},
+          {"text": "What animal is on the front of the book?", "bin": 0},
           {"text": "Why did Biscuit take the book?", "bin": 1},
           {"text": "How did Priya feel when she handed the book back?", "bin": 1},
           {"text": "What did Ms. Ortiz say she would use to fix it?", "bin": 0}
         ],
         "hints": [
           "For each question, look for one sentence that says the answer in its own words.",
-          "Does the story ever say why Biscuit took it? Does it ever use the word nervous for Priya, or do you work it out from her jumpy stomach?"
+          "Try to put your finger on one sentence that answers it. If you can't, which clues would you join?"
         ],
         "praise": "Nice sorting. Some answers are right there, and some you build from clues."
       },
@@ -162,7 +162,7 @@
         "options": [
           {"text": "Ms. Ortiz was angry and took away her library card."},
           {"text": "Ms. Ortiz gave her a brand new copy of the book."},
-          {"text": "Ms. Ortiz thanked her and said they had special tape to fix it."}
+          {"text": "Ms. Ortiz thanked her and said tape would fix it."}
         ],
         "answer": 2,
         "hints": [

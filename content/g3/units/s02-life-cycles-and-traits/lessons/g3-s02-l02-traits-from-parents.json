@@ -94,23 +94,23 @@
       {
         "type": "choose",
         "say": "Two pea plants with purple flowers have some young with white flowers. What is the best explanation?",
-        "options": [{ "text": "The parents carried white without showing it" }, { "text": "The white ones got less water" }, { "text": "Flower color doesn't come from parents" }],
+        "options": [{ "text": "The parents carried white without showing it" }, { "text": "The white ones got less water than the rest" }, { "text": "Flower color doesn't come from parents" }],
         "answer": 0,
-        "hints": ["Think about the plants that came before the parents.", "A trait can hide for a while and then come back."]
+        "hints": ["Think about the plants that came before the parents.", "The purple parents had parents too. What color could one of those have been?"]
       },
       {
         "type": "choose",
         "say": "Who does a baby animal get its inherited traits from?",
         "options": [{ "text": "Only from the mother" }, { "text": "Girls from the mother, boys from the father" }, { "text": "From both parents" }],
         "answer": 2,
-        "hints": ["Think about two different parents and one baby with a mix.", "Boy or girl, every baby gets half its plan from each parent."]
+        "hints": ["Think about two different parents and one baby with a mix.", "Could a daughter have the same curly fur as her father?"]
       },
       {
         "type": "choose",
         "say": "You measure 20 beans from one bag. What will you most likely find?",
-        "options": [{ "text": "Most are close in size, with a few longer and shorter" }, { "text": "All are exactly the same length" }, { "text": "Every one is a different kind of bean" }],
+        "options": [{ "text": "Most are close in size, but not all alike" }, { "text": "All are exactly the same length" }, { "text": "Every one is a different kind of bean" }],
         "answer": 0,
-        "hints": ["Are brothers and sisters exactly alike?", "Same kind, so they are close. But members of a group vary."]
+        "hints": ["Are brothers and sisters exactly alike?", "When you measured, were the numbers all the same? Were they far apart?"]
       },
       { "type": "done", "say": "You can read a family's traits like a detective!", "offscreen": "Find a group of living things that are the same kind, such as leaves on a bush. Name one trait they share and one that varies." }
     ]

@@ -77,13 +77,13 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "A prefix goes at the start of a word. A suffix goes at the end. If you know the base word and the part, you can work out the new word.", "show": {"text": "pre + heat = preheat: heat before"}},
+      {"type": "show", "say": "A prefix goes at the start of a word. A suffix goes at the end. If you know the base word and the part, you can work out the new word.", "show": {"text": "re + read = reread: read again"}},
       {
         "type": "choose",
         "say": "Mom said to preheat the oven before we put in the bread. What does preheat mean?",
         "options": [{"text": "heat before"}, {"text": "heat again"}, {"text": "not heat"}],
         "answer": 0,
-        "hints": ["Pre is a prefix. Think of preschool: the school you go to before kindergarten.", "Pre means before. So preheat means heat..."],
+        "hints": ["Pre is a prefix. Think of preschool: the school you go to before kindergarten.", "Pre does the same job in preheat as it does in preschool. When does preschool come?"],
         "praise": "Yes. Pre means before, so preheat means heat before."
       },
       {
@@ -121,7 +121,7 @@
         "say": "This cup is unbreakable. What does that mean?",
         "options": [{"text": "It is already broken."}, {"text": "It breaks very easily."}, {"text": "It cannot be broken."}],
         "answer": 2,
-        "hints": ["Find the base word in the middle: break. Then look at the start and the end.", "Able means can be. Un means not. So unbreakable means not able to be..."],
+        "hints": ["Find the base word in the middle: break. Then look at the start and the end.", "Able means can be. Un means not. Now put all three parts together."],
         "praise": "Right. A prefix and a suffix can both join the same word."
       },
       {
@@ -129,7 +129,7 @@
         "say": "The firefighter was fearless. What does fearless mean?",
         "options": [{"text": "without fear"}, {"text": "full of fear"}, {"text": "afraid again"}],
         "answer": 0,
-        "hints": ["Less is a suffix, like in careless and helpless.", "Less means without. So fearless means..."],
+        "hints": ["Less is a suffix, like in careless and helpless.", "Think of a cloudless sky. How many clouds are in it?"],
         "praise": "Yes. Less means without, so fearless means without fear."
       },
       {

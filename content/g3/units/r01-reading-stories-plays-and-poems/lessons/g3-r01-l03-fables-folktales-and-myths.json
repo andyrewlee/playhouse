@@ -109,13 +109,13 @@
         "type": "choose",
         "say": "What is the central message of The Monkey and the Crocodile?",
         "options": [
-          {"text": "Crocodiles are good swimmers."},
+          {"text": "Crocodiles are strong swimmers in wide rivers."},
           {"text": "When you are in danger, stay calm and think."},
-          {"text": "Always share your fruit."}
+          {"text": "Always share your fruit with your neighbors."}
         ],
         "answer": 1,
         "hints": [
-          "The monkey was in big trouble in the middle of the river. What did he do instead of panicking?",
+          "The monkey was in big trouble in the middle of the river. What did he do when he heard the bad news?",
           "Which answer is a lesson for people, not just a fact about the story?"
         ],
         "praise": "Right. The monkey's quick, calm thinking saved him."
@@ -124,9 +124,9 @@
         "type": "choose",
         "say": "Which key detail best shows that Tortoise was greedy?",
         "options": [
-          {"text": "He named himself All of You so he could eat most of the feast."},
-          {"text": "The birds lent him feathers."},
-          {"text": "His wife heard the parrot's message."}
+          {"text": "He called himself All of You at the feast."},
+          {"text": "He begged each of the birds for one feather."},
+          {"text": "He landed on a pile of pots, hoes and stones."}
         ],
         "answer": 0,
         "hints": [
@@ -155,13 +155,13 @@
         "say": "Which key detail shows that the golden touch was a terrible gift?",
         "options": [
           {"text": "Midas turned a twig and a stone into gold."},
-          {"text": "His bread and his water turned to gold, so he could not eat or drink."},
-          {"text": "Midas loved gold more than anything."}
+          {"text": "At dinner, his bread and water turned to gold."},
+          {"text": "Midas loved gold more than anything else."}
         ],
         "answer": 1,
         "hints": [
           "At first Midas loved his gift. When did it start to go wrong?",
-          "What happened at dinnertime?"
+          "What had just happened when he begged the god to take the gift away?"
         ],
         "praise": "Yes. That detail shows why the gift was really a problem."
       },

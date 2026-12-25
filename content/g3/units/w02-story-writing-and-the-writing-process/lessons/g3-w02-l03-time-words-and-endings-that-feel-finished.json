@@ -101,11 +101,11 @@
       {
         "type": "choose",
         "say": "Nia was building the towers. ___, the tide was creeping closer. Which phrase means at the same time?",
-        "options": [{"text": "Meanwhile"}, {"text": "Last year"}, {"text": "In the end"}],
+        "options": [{"text": "Meanwhile"}, {"text": "Later that day"}, {"text": "In the end"}],
         "answer": 0,
         "hints": [
           "The tide moved while Nia was building. Which phrase tells two things happening at once?",
-          "Read it with Meanwhile. Does it show both things happening together?"
+          "Did the tide wait until the towers were done?"
         ],
         "praise": "Yes! Meanwhile tells the reader two things were happening at the same time."
       },
@@ -128,14 +128,14 @@
         "type": "choose",
         "say": "Swap out the and thens: And then we ate lunch. And then we went swimming. Which revision is best?",
         "options": [
-          {"text": "And then we ate lunch, and then and then we swam."},
+          {"text": "And then, after that, we ate lunch, and then we swam."},
           {"text": "At noon, we ate lunch. An hour later, we went swimming."},
-          {"text": "We ate lunch we went swimming."}
+          {"text": "We ate lunch and we went swimming and it was fun."}
         ],
         "answer": 1,
         "hints": [
           "A good revision uses different time phrases that tell exactly when. Which one does?",
-          "Look for At noon and An hour later."
+          "After reading each one, do you know when they ate and when they swam?"
         ],
         "praise": "Right. At noon and an hour later tell the reader exactly when each thing happened."
       },
@@ -143,14 +143,14 @@
         "type": "choose",
         "say": "Which ending gives the sandcastle story a sense of closure?",
         "options": [
-          {"text": "The end. I hope you liked my story about the sandcastle contest at the beach."},
-          {"text": "Nia still keeps the ribbon on her wall, next to a photo of the castle that almost made it."},
-          {"text": "Then they went home, and the next day they went back to the beach."}
+          {"text": "The end. I hope you liked my story about the sandcastle contest at the beach today."},
+          {"text": "Nia still keeps the ribbon on her wall, next to a photo of the lumpy old castle."},
+          {"text": "Then they went home, and the next day they got up and went back to the beach."}
         ],
         "answer": 1,
         "hints": [
           "Closure tells how things turned out and leaves you with a feeling. Which ending does that?",
-          "Which ending remembers the castle and the ribbon?"
+          "After which ending would you close the book, with no more questions?"
         ],
         "praise": "Yes. It tells how things turned out and how much the castle meant to Nia."
       },
@@ -158,16 +158,16 @@
         "type": "choose",
         "say": "Which ending starts a brand-new problem instead of finishing the story?",
         "options": [
-          {"text": "Now Rosa brings me the flashlight every time there's a storm."},
-          {"text": "I guess I'm the family shadow puppet expert, and I don't mind one bit."},
-          {"text": "Then the doorbell rang, and a mysterious stranger was standing there."}
+          {"text": "The lights came back on, and Rosa asked if we could turn them off again."},
+          {"text": "Now Rosa brings me the flashlight every time there's a storm coming."},
+          {"text": "Then somebody knocked on the door, three times, in the middle of the night."}
         ],
         "answer": 2,
         "hints": [
           "A new problem makes the reader ask what happens next. Which ending does that?",
-          "Which ending brings in someone we have never met?"
+          "Which ending makes you want to ask, who is it, or, what now?"
         ],
-        "praise": "Right. A mysterious stranger starts a new story, so the reader doesn't feel finished."
+        "praise": "Right. A knock in the night starts something new, so the story doesn't feel finished."
       },
       {
         "type": "done",

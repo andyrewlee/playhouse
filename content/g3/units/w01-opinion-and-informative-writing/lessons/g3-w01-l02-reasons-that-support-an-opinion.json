@@ -81,11 +81,11 @@
       {
         "type": "choose",
         "say": "The opinion is: our family should walk to the park on Saturdays. Which is the strongest reason?",
-        "options": [{"text": "Because I want to."}, {"text": "The park is a great place."}, {"text": "Walking gives us exercise and fresh air."}],
+        "options": [{"text": "I would really like to go every week."}, {"text": "The park is the best place in town."}, {"text": "Walking gives us exercise and fresh air."}],
         "answer": 2,
         "hints": [
           "A strong reason would make sense to someone else, not just to you. Which one would convince a grown-up?",
-          "Which reason tells something good that walking to the park does for the family?"
+          "Say each one after the word because. Which one tells what the family would get from it?"
         ],
         "praise": "Yes! Exercise and fresh air are real reasons that would convince other people."
       },
@@ -107,22 +107,22 @@
       {
         "type": "choose",
         "say": "Which detail from the story best backs up the reason: Pip solves a problem?",
-        "options": [{"text": "Pip finds the open window and yowls until Mr. Alder shuts it."}, {"text": "Mr. Alder is old and his knees are slow."}, {"text": "The sailors bring Pip a fish."}],
+        "options": [{"text": "Pip yowls until Mr. Alder shuts the window."}, {"text": "Mr. Alder climbs the steps to light the lamp."}, {"text": "The sailors bring Pip a fish the next day."}],
         "answer": 0,
         "hints": [
           "The reason is about solving a problem. What was the problem in the story?",
-          "The lamp kept going out because of the wind. Which detail tells how the wind got in and who found it?"
+          "What kept making the lamp go out? Which detail tells how that got fixed, and who helped?"
         ],
-        "praise": "Right. That detail shows exactly how Pip solved the problem."
+        "praise": "Right. Pip found the open window, and that detail shows how Pip solved the problem."
       },
       {
         "type": "choose",
         "say": "The opinion is: soccer is the best sport. Which one is a real reason, not just the opinion said again?",
-        "options": [{"text": "Soccer is the greatest game there has ever been."}, {"text": "Anyone can play soccer with just a ball and an open field."}, {"text": "Soccer is the best sport ever, and no sport is better."}],
+        "options": [{"text": "Soccer is the greatest game there has ever been."}, {"text": "All you need to play soccer is a ball and an open field."}, {"text": "Soccer is the best sport ever, and no sport is better."}],
         "answer": 1,
         "hints": [
-          "Two of these just say the opinion again in new words. Which one tells why?",
-          "Which one tells something true about soccer that makes it a good sport for lots of people?"
+          "Say each one after: soccer is the best sport because. Which one tells why?",
+          "Which one gives you a new idea about soccer?"
         ],
         "praise": "Yes! It gives the reader a new idea, not the same opinion in new words."
       },
@@ -135,18 +135,18 @@
           {"text": "Pip found the open window and yowled until he shut it."}
         ],
         "hints": [
-          "Which sentence says Another reason is? A paragraph starts with its reason.",
+          "Which sentence tells what the whole paragraph is about? A paragraph starts with its reason.",
           "What happens first in the story: Mr. Alder can't find the problem, or Pip finds it?"
         ]
       },
       {
         "type": "choose",
         "say": "The opinion is: every kid should learn to ride a bike. Which example best backs up the reason that biking is good exercise?",
-        "options": [{"text": "A ride around the block gets your heart pumping and your legs working."}, {"text": "A bike gets you to a friend's house faster than walking does."}, {"text": "My cousin has a bike with a bell and a basket on the front."}],
+        "options": [{"text": "A ride around the block gets your heart pumping hard."}, {"text": "A bike gets you to a friend's house faster than walking does."}, {"text": "My cousin has a bike with a bell and a basket on the front."}],
         "answer": 0,
         "hints": [
           "The reason is about exercise. Which example is about your body?",
-          "Which example shows what biking does for your heart and legs?"
+          "What happens to your body when you exercise?"
         ],
         "praise": "Right! A clear example makes the reason easy to believe."
       },

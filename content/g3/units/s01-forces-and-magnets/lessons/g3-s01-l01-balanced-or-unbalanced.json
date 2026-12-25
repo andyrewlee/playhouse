@@ -86,9 +86,9 @@
         "type": "choose",
         "say": "A cup is sitting still on a table. Which is true?",
         "options": [
-          { "text": "No forces are on it" },
+          { "text": "No forces are on it, so it can't move" },
           { "text": "Forces are on it, and they balance" },
-          { "text": "Only gravity is on it" }
+          { "text": "Only gravity is on it, pulling it down" }
         ],
         "answer": 1,
         "hints": ["What would happen to the cup if the table vanished?", "Gravity pulls the cup down. Something must be pushing it up just as hard."]

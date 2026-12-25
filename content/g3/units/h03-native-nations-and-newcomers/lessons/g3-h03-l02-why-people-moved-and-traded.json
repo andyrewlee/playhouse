@@ -80,9 +80,9 @@
       {
         "type": "choose",
         "say": "You want to start a farming village. Which place is best?",
-        "options": [{ "text": "a high, rocky peak" }, { "text": "high ground beside a river with soft soil" }, { "text": "the middle of a dry plain" }],
+        "options": [{ "text": "low ground at the very edge of a river" }, { "text": "high ground beside a river with soft soil" }, { "text": "the middle of a dry plain, far from trees" }],
         "answer": 1,
-        "hints": ["What do plants need?", "You want water close, but you don't want your house to flood."]
+        "hints": ["What do plants need?", "You want water close by. What happens to low ground when the river rises?"]
       },
       {
         "type": "place",
@@ -95,7 +95,7 @@
       {
         "type": "choose",
         "say": "Bison hunters had meat and hides. Mandan farmers had corn. Why did they trade?",
-        "options": [{ "text": "They both had too much corn" }, { "text": "They had no food of their own" }, { "text": "Each had something the other wanted" }],
+        "options": [{ "text": "They both had far too much corn" }, { "text": "They had no food at all of their own" }, { "text": "Each had something the other wanted" }],
         "answer": 2,
         "hints": ["What was missing from each group's dinner?", "Would you swap for something you already have?"]
       },

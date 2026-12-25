@@ -86,9 +86,9 @@
         "type": "choose",
         "say": "What is Lucy's motivation for going to the pond alone?",
         "options": [
-          {"text": "She wants to prove she is old enough and responsible."},
-          {"text": "She wants to go swimming with Marcus."},
-          {"text": "She heard a duckling calling for help."}
+          {"text": "She wants to prove that she is old enough."},
+          {"text": "She wants to go swimming there with Marcus."},
+          {"text": "She hears a duckling calling out for help."}
         ],
         "answer": 0,
         "hints": [
@@ -110,7 +110,7 @@
         ],
         "hints": [
           "A feeling is tied to one moment in the story. Does the word name a moment?",
-          "Lucy keeps going after what she wants, and she keeps looking after the duck. Those show again and again."
+          "Would you still say it about Lucy next week, or only at that moment?"
         ],
         "praise": "Nicely sorted. Traits stay; feelings come and go."
       },
@@ -136,7 +136,7 @@
         "options": [
           {"text": "Lucy promised to never go to the pond again."},
           {"text": "Marcus asked Grandma to let Lucy come."},
-          {"text": "Lucy asked for help when she needed it, and she said sorry."}
+          {"text": "Lucy asked for help and said she was sorry."}
         ],
         "answer": 2,
         "hints": [
@@ -175,14 +175,14 @@
         "type": "choose",
         "say": "In picture 2, Marcus rolls his eyes but smiles. The words never say how he feels about the deal. What does the picture add?",
         "options": [
-          {"text": "Marcus is angry and won't go."},
-          {"text": "Marcus is jealous of Lucy."},
-          {"text": "Marcus pretends to be annoyed, but he is happy to take Lucy."}
+          {"text": "Marcus is angry and won't go to the pond."},
+          {"text": "Marcus is jealous that Lucy got her way."},
+          {"text": "Marcus grumbles, but he doesn't really mind."}
         ],
         "answer": 2,
         "hints": [
           "Rolling your eyes and smiling at the same time. What does that usually mean?",
-          "If Marcus were really angry, would he be smiling?"
+          "Make that face yourself. How would you be feeling inside?"
         ],
         "praise": "Yes. The picture shows us a feeling the words left out."
       },

@@ -89,22 +89,22 @@
       {
         "type": "choose",
         "say": "Which split helps you read hospital?",
-        "options": [{"text": "hos | pi | tal"}, {"text": "ho | spit | al"}],
+        "options": [{"text": "hos | pi | tal"}, {"text": "ho | spit | al"}, {"text": "hosp | it | al"}],
         "answer": 0,
         "hints": ["Look between the o and the i. How many consonants are there?", "Two consonants between vowels usually split down the middle, one in each part."]
       },
       {
         "type": "choose",
         "say": "A reader read animal as ay, ni, mal. That isn't a word. What should the reader try next?",
-        "options": [{"text": "a short a: an, i, mal"}, {"text": "a long i: an, eye, mal"}, {"text": "skip the word"}],
+        "options": [{"text": "a short a: an, i, mal"}, {"text": "a long i: an, eye, mal"}, {"text": "a long a again: ay, nim, al"}],
         "answer": 0,
-        "hints": ["The first vowel was read long, and it didn't make a word. What is the other sound the a can make?", "Flex the first vowel. Try it short, like in ant."]
+        "hints": ["The first vowel was read long, and it didn't make a word. What is the other sound the a can make?", "Say ate, then say ant. Which a did the reader use? Try the other one."]
       },
       {
         "type": "read-word",
         "say": "Read the word one part at a time. Then find its picture.",
         "word": "caterpillar",
-        "options": [{"picture": "butterfly"}, {"picture": "caterpillar"}],
+        "options": [{"picture": "cat"}, {"picture": "caterpillar"}],
         "answer": 1,
         "hints": ["Split it into parts: cat, er, pil, lar. Read each part.", "Now say the parts faster, all together."]
       },
@@ -112,7 +112,7 @@
         "type": "read-word",
         "say": "Read the word one part at a time. Then find its picture.",
         "word": "alligator",
-        "options": [{"picture": "alligator"}, {"picture": "iguana"}],
+        "options": [{"picture": "alligator"}, {"picture": "ant"}],
         "answer": 0,
         "hints": ["Split it into parts: al, li, ga, tor. Read each part.", "The first part has a short a, like in pal. Now blend the parts."]
       },

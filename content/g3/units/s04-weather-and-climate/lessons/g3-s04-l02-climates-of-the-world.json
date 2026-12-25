@@ -102,9 +102,9 @@
       {
         "type": "choose",
         "say": "In a town in Chile, January is warm and July is cold. Why is that?",
-        "options": [{ "text": "It is winter everywhere in July" }, { "text": "Seasons are flipped in the southern half of the world" }, { "text": "It is near the equator" }],
+        "options": [{ "text": "It is always winter everywhere in July" }, { "text": "Seasons are flipped in the south of the world" }, { "text": "It is near the equator, so it has no seasons" }],
         "answer": 1,
-        "hints": ["Which half of the world is Chile in?", "When it is summer in the north, it is winter in the south."]
+        "hints": ["Which half of the world is Chile in?", "When the top half of the world leans toward the sun, what does the bottom half do?"]
       },
       {
         "type": "choose",

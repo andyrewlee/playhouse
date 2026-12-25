@@ -79,22 +79,22 @@
       {
         "type": "choose",
         "say": "Which would you say in a report about honeybees?",
-        "options": [{"text": "Bees. Nectar. Flowers. Honey in a jar."}, {"text": "Honeybees make honey from nectar they sip from flowers."}, {"text": "Um, honey, I think, you know, from the bees."}],
+        "options": [{"text": "Bees, nectar, flowers and then honey in a jar."}, {"text": "Honeybees make honey from nectar in flowers."}, {"text": "Um, so, like, honey, you know, from the bees."}],
         "answer": 1,
         "hints": [
           "A report uses complete sentences. Which one tells a whole thought?",
-          "One is a list of words and one trails off. Which one tells who does what?"
+          "Ask of each one: who does something, and what do they do?"
         ],
         "praise": "Yes! A complete sentence gives the listener the whole idea."
       },
       {
         "type": "choose",
         "say": "After your report, someone asks: What do you mean by nectar? Which answer gives the detail they asked for?",
-        "options": [{"text": "Sweet stuff. You know."}, {"text": "From flowers. Bees get it."}, {"text": "Nectar is a sweet liquid that flowers make."}],
+        "options": [{"text": "Nectar is what bees like the most."}, {"text": "From flowers. The bees go and get it."}, {"text": "Nectar is a sweet liquid in flowers."}],
         "answer": 2,
         "hints": [
-          "They asked what nectar means. Which answer explains it?",
-          "Which answer is a complete sentence that tells what nectar is?"
+          "They asked what nectar is. Which answer would help someone who has never heard the word?",
+          "After each answer, could they picture it?"
         ],
         "praise": "Right. When someone asks for clarification, a complete sentence makes it clear."
       },
@@ -117,22 +117,22 @@
       {
         "type": "choose",
         "say": "Which is the best way to speak during a report?",
-        "options": [{"text": "Very fast, so it's over quickly"}, {"text": "Whispering, while looking at the floor"}, {"text": "Clearly, at a steady pace, looking up at your listeners"}],
+        "options": [{"text": "Fast, so that you can fit in all of your facts"}, {"text": "Softly, with your eyes on your paper all the time"}, {"text": "Clearly and steadily, looking up at your listeners"}],
         "answer": 2,
         "hints": [
           "Your listeners need to hear and follow every word. Which way helps them?",
-          "Too fast and too quiet both make it hard to follow. Which one is just right?"
+          "Think of someone sitting at the back. What would they need?"
         ],
         "praise": "Yes. Clear and steady lets everyone understand."
       },
       {
         "type": "choose",
         "say": "Your report is about how bees make honey. Which detail belongs in it?",
-        "options": [{"text": "Bees fan their wings to dry the nectar into thick honey."}, {"text": "Some spiders catch bees in their webs."}, {"text": "Bees have five eyes."}],
+        "options": [{"text": "Bees fan the nectar with their wings."}, {"text": "Some spiders catch bees in their webs."}, {"text": "Bees have five eyes and six legs."}],
         "answer": 0,
         "hints": [
           "A relevant detail fits the topic. Which one is about making honey?",
-          "Two details are about other things. Which one tells a step in making honey?"
+          "Which one is a step between the flower and the jar?"
         ],
         "praise": "Right. Relevant details keep your report on topic."
       },

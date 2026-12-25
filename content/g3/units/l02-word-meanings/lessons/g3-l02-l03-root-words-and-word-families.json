@@ -81,7 +81,7 @@
       {
         "type": "choose",
         "say": "We had company for dinner: our friends came to visit. On the long hike, the dog was my only companion. What does companion mean?",
-        "options": [{"text": "someone who is with you"}, {"text": "a kind of dinner"}, {"text": "a long walk"}],
+        "options": [{"text": "someone who is with you"}, {"text": "a kind of dinner with friends"}, {"text": "a long walk in the hills"}],
         "answer": 0,
         "hints": ["Companion and company share a root. What does it mean to have company?", "If friends who visit are company, who is a companion on a hike?"],
         "praise": "Yes. You used company to work out companion."
@@ -89,7 +89,7 @@
       {
         "type": "choose",
         "say": "You know sign. Please write your signature at the bottom of the card. What is a signature?",
-        "options": [{"text": "a sign beside the road"}, {"text": "a song you sing on a birthday"}, {"text": "your name written in your own way"}],
+        "options": [{"text": "a sign put up beside the road"}, {"text": "a drawing on the front of a card"}, {"text": "your name written in your own way"}],
         "answer": 2,
         "hints": ["Signature has the root sign in it. What do you do when you sign a card?", "When you sign something, what do you write?"],
         "praise": "Right. When you sign your name, you write your signature."
@@ -127,17 +127,17 @@
       {
         "type": "choose",
         "say": "You know create. In the story, a strange creature lived at the bottom of the lake. What is a creature?",
-        "options": [{"text": "a living thing, like an animal"}, {"text": "a kind of boat that sinks"}, {"text": "a deep, dark lake"}],
+        "options": [{"text": "a living thing, like an animal"}, {"text": "a thing made with tools"}, {"text": "the deep part of a lake"}],
         "answer": 0,
-        "hints": ["Creature has create in it. Who or what lives at the bottom of a lake?", "A creature is something that was created and is alive. Which choice is alive?"],
+        "hints": ["Creature has create in it. In stories, who might live at the bottom of a lake?", "Which choice could live somewhere and act in a strange way?"],
         "praise": "Yes. Create helped you work out creature."
       },
       {
         "type": "choose",
-        "say": "We were pleased with the pleasant spring weather. Which word means nice and enjoyable?",
-        "options": [{"text": "pleated"}, {"text": "plenty"}, {"text": "pleasant"}],
+        "say": "We were pleased with the pleasant spring weather. What does pleasant mean?",
+        "options": [{"text": "rainy and cold"}, {"text": "changing all day"}, {"text": "nice and enjoyable"}],
         "answer": 2,
-        "hints": ["Look for the word in the please family.", "Pleased and pleasant share a root. Which word is in the sentence?"],
+        "hints": ["Pleasant and pleased are in the same family. How do you feel when you are pleased?", "What kind of weather would make you feel pleased?"],
         "praise": "Right. Please, pleased and pleasant are one family."
       },
       {"type": "done", "say": "You used root words you know to unlock new words!", "offscreen": "Pick a root word, like play or friend, and see how many family words your family can name at dinner."}

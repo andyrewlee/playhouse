@@ -116,14 +116,14 @@
       {
         "type": "choose",
         "say": "Which one is a complete simple sentence?",
-        "options": [{"text": "Because the dog barked."}, {"text": "The dog barked at the mail carrier."}, {"text": "When the bus came."}],
+        "options": [{"text": "Because the dog barked at the mail carrier."}, {"text": "The dog barked all morning."}, {"text": "When the bus came around the corner."}],
         "answer": 1,
-        "hints": ["Read each one aloud. Which one leaves you waiting for more?", "A part that starts with because or when can't stand alone. Which one doesn't start that way?"]
+        "hints": ["Read each one aloud. Which one leaves you waiting for more?", "After each one, do you still want to ask, what happened then?"]
       },
       {
         "type": "choose",
         "say": "Which compound sentence has its comma in the right place?",
-        "options": [{"text": "I like apples, but my sister likes pears."}, {"text": "I like apples but, my sister likes pears."}],
+        "options": [{"text": "I like apples, but my sister likes pears."}, {"text": "I like apples but, my sister likes pears."}, {"text": "I like apples, but, my sister likes pears."}],
         "answer": 0,
         "hints": ["Find the joining word. Is the comma before it or after it?", "In a compound sentence, the comma goes right before the joining word."]
       },

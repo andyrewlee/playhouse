@@ -83,14 +83,14 @@
         "say": "Strong wind blows over the top of a roof. What can happen?",
         "options": [{ "text": "The roof is pressed down harder" }, { "text": "The roof is lifted up" }, { "text": "Nothing, wind only pushes walls" }],
         "answer": 1,
-        "hints": ["What did the strip of paper do when you blew over it?", "It rose. A roof is pulled the same way."]
+        "hints": ["What did the strip of paper do when you blew over it?", "The air moved fast over the top of the paper. Which way did the paper go?"]
       },
       {
         "type": "choose",
         "say": "The goal is a kite that flies and costs under 3 dollars. Which fits best?",
         "options": [{ "text": "flies well, costs 2 dollars" }, { "text": "flies very well, costs 9 dollars" }, { "text": "doesn't fly, costs 1 dollar" }],
         "answer": 0,
-        "hints": ["Check both goals for each kite.", "One is too expensive, and one won't fly."]
+        "hints": ["Check both goals for each kite.", "Does it fly? Is it under 3 dollars? You need two yeses."]
       },
       {
         "type": "order",
@@ -108,7 +108,7 @@
       {
         "type": "choose",
         "say": "A house falls down in the first test. What should an engineer do next?",
-        "options": [{ "text": "Build it again just the same" }, { "text": "Find what broke first, and change it" }, { "text": "Change everything at once" }],
+        "options": [{ "text": "Build it again just the same way" }, { "text": "Find what broke first, and change it" }, { "text": "Change everything about it at once" }],
         "answer": 1,
         "hints": ["What did the test teach you?", "If you change one thing, you'll know whether it helped."]
       },

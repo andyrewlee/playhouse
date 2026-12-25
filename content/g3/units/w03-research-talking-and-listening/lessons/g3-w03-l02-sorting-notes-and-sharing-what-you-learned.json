@@ -90,13 +90,13 @@
         ],
         "hints": [
           "Is the note about a part of the bee, where the bee lives, or what the bee eats?",
-          "Legs and eyes are body parts. A hive and comb are places. Nectar and honey are food."
+          "Is it something you could point to on a bee, something you could find in a tree, or something about eating?"
         ]
       },
       {
         "type": "choose",
         "say": "Which note does not belong in the category Jobs in the Hive?",
-        "options": [{"text": "honey tastes sweet"}, {"text": "queen lays eggs"}, {"text": "young workers feed baby bees"}],
+        "options": [{"text": "honey tastes sweet and mild"}, {"text": "queen lays eggs"}, {"text": "young workers feed baby bees"}],
         "answer": 0,
         "hints": [
           "Read each note and ask: is this something a bee does in the hive?",
@@ -107,22 +107,22 @@
       {
         "type": "choose",
         "say": "Rosa wrote this note from her visit to a bee farm: beekeeper uses smoke to calm bees. Which category does it fit?",
-        "options": [{"text": "Bee bodies"}, {"text": "What bees eat"}, {"text": "How beekeepers work"}],
+        "options": [{"text": "What a bee's body is like"}, {"text": "What bees like to eat"}, {"text": "How beekeepers work"}],
         "answer": 2,
         "hints": [
           "Who is doing something in the note, the bee or the person?",
-          "The note tells what the beekeeper does. Which category is about the person's work?"
+          "Would you find this note in a part about wings, about nectar or about people?"
         ],
         "praise": "Right. A note from your own experience gets sorted just like a note from a book."
       },
       {
         "type": "choose",
         "say": "The note says: workers guard the hive door. Which sentence turns the note into a sentence for a report?",
-        "options": [{"text": "workers guard hive door"}, {"text": "Some worker bees guard the door of the hive."}, {"text": "I think bees are the best insects."}],
+        "options": [{"text": "Workers, guard hive door, older bees."}, {"text": "Some worker bees guard the hive's door."}, {"text": "I think guard bees are the best bees."}],
         "answer": 1,
         "hints": [
           "A report uses full sentences. Which one starts with a capital and ends with a period?",
-          "One is still a note, and one is an opinion. Which one tells the fact in a full sentence?"
+          "Read each one out loud. Is it a whole sentence? Is it a fact?"
         ],
         "praise": "Yes. Notes are short for you, and the report is in full sentences for your reader."
       },

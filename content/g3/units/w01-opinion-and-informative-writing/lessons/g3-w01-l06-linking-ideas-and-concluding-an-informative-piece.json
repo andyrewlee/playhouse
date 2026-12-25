@@ -113,7 +113,7 @@
         "answer": 1,
         "hints": [
           "The writer is giving a second way. Which word goes right before the word way?",
-          "Which word means one more?"
+          "Read the sentence out loud with each word. Which one sounds right before way?"
         ],
         "praise": "Yes! Another brings in one more way to stay safe."
       },
@@ -140,13 +140,13 @@
         ],
         "hints": [
           "Is the fact about what an octopus's body is like, or about getting away from danger?",
-          "Hearts and bones are body parts. Ink and hiding help it escape."
+          "Would it help if a shark came by, or does it just tell what the octopus is like?"
         ]
       },
       {
         "type": "choose",
         "say": "Which is the best concluding section for a piece about an octopus's body and how it stays safe?",
-        "options": [{"text": "Also, some octopuses can open a jar to get the food inside, and some live in the cold, dark deep sea."}, {"text": "Octopuses have eight arms, and each arm is covered with suckers that help it grab food."}, {"text": "With their soft bodies, three hearts and clever tricks for hiding, octopuses are some of the most surprising animals in the sea."}],
+        "options": [{"text": "Also, some octopuses can open a jar to get at the food inside, and some live in the cold, dark deep sea."}, {"text": "Octopuses have eight arms, and each arm is covered with suckers that help it grab food and feel its way."}, {"text": "With their soft bodies, three hearts and clever ways to hide, octopuses are some of the sea's best surprises."}],
         "answer": 2,
         "hints": [
           "A conclusion wraps up the main ideas. Which one talks about both the body and staying safe?",

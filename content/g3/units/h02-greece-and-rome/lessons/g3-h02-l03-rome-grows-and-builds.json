@@ -77,12 +77,12 @@
           { "text": "shops with ready food", "bin": 0 },
           { "text": "phones", "bin": 1 }
         ],
-        "hints": ["Which of these need electricity?", "Letters and ruins show Romans lived in tall buildings, bought hot food and wrote invitations."]
+        "hints": ["Which of these need electricity?", "Which ones could people have with only bricks, fire and each other?"]
       },
       {
         "type": "choose",
         "say": "A Roman aqueduct had no pump. What made the water move?",
-        "options": [{ "text": "Donkeys pulled it" }, { "text": "The channel sloped gently downhill" }, { "text": "The arches pushed it along" }],
+        "options": [{ "text": "Strong donkeys pulled it along" }, { "text": "The channel sloped gently downhill" }, { "text": "The tall arches pushed it along" }],
         "answer": 1,
         "hints": ["What happened to the water in your foil channel?", "Which way does water always run by itself?"]
       },
@@ -103,9 +103,9 @@
       {
         "type": "choose",
         "say": "Which difference between Roman life and ours changed people's lives the most?",
-        "options": [{ "text": "Romans wore sandals" }, { "text": "Millions of people were enslaved" }, { "text": "Romans wrote with ink" }],
+        "options": [{ "text": "Romans wore sandals all year round" }, { "text": "Millions of people were enslaved" }, { "text": "Romans wrote with ink on thin wood" }],
         "answer": 1,
-        "hints": ["Which one took away people's freedom?", "Who did much of the work in a rich Roman house, and were they paid?"]
+        "hints": ["Which one would change what you could do all day, every day?", "Who did much of the work in a rich Roman house, and were they paid?"]
       },
       {
         "type": "order",

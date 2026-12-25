@@ -107,14 +107,14 @@
         "type": "choose",
         "say": "In the play, what do the stage directions at the end of Scene 1 tell you that the characters never say?",
         "options": [
-          {"text": "Kira likes bread."},
-          {"text": "Nobody notices the yeast packet on the counter."},
-          {"text": "The picnic starts at noon."}
+          {"text": "The dough has to rise for an hour."},
+          {"text": "The yeast packet is still on the counter."},
+          {"text": "The picnic is going to start at noon."}
         ],
         "answer": 1,
         "hints": [
           "Stage directions are in italics. Find the last ones in Scene 1.",
-          "What small thing is still sitting on the counter?"
+          "Look for each choice in what the characters say out loud. Which one is missing?"
         ],
         "praise": "Right. The stage directions plant a clue for Scene 2."
       },
@@ -151,9 +151,9 @@
         "type": "choose",
         "say": "Why does the last stanza of Our Pumpkin make sense only after the first two?",
         "options": [
-          {"text": "It is the longest stanza."},
-          {"text": "It has the most rhyming words."},
-          {"text": "It shows the seed we watched grow has become a giant pumpkin."}
+          {"text": "It is the longest stanza of the three."},
+          {"text": "It has more rhyming words than the others."},
+          {"text": "It ends the story of the seed and the vines."}
         ],
         "answer": 2,
         "hints": [

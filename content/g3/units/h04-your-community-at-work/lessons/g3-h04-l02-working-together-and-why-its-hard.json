@@ -89,14 +89,14 @@
       {
         "type": "choose",
         "say": "A town council needs five months to agree on a new playground. Why does it take so long?",
-        "options": [{ "text": "The mayor forgot to decide" }, { "text": "The council doesn't care about children" }, { "text": "Many people with different ideas must be heard" }],
+        "options": [{ "text": "The mayor forgot to decide" }, { "text": "The council doesn't care about children" }, { "text": "Many people's ideas must be heard" }],
         "answer": 2,
         "hints": ["Would one person alone decide faster?", "What do they get in return for the time?"]
       },
       {
         "type": "choose",
         "say": "Nobody in a group says they disagree, but two people look unhappy. What is a good thing to do?",
-        "options": [{ "text": "Ask each person what they really think" }, { "text": "Vote quickly, so nobody argues" }, { "text": "Take it that they agree" }],
+        "options": [{ "text": "Ask each person what they really think" }, { "text": "Vote quickly, so that nobody argues" }, { "text": "Take it that they agree with the rest" }],
         "answer": 0,
         "hints": ["Does quiet always mean yes?", "What might the group find out if it asked?"]
       },

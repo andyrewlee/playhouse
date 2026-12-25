@@ -80,11 +80,11 @@
       {
         "type": "choose",
         "say": "Which is the best research question for a short project about honeybees?",
-        "options": [{"text": "Do I like honey?"}, {"text": "How do honeybees make honey?"}, {"text": "What is everything about every insect?"}],
+        "options": [{"text": "Do I like to eat honey?"}, {"text": "How do honeybees make honey?"}, {"text": "What do all insects do?"}],
         "answer": 1,
         "hints": [
           "A research question is answered by finding information, not by asking yourself. Which one needs sources?",
-          "One is about you, and one is far too big for a short project. Which one is about bees and just the right size?"
+          "Could you answer it without looking anything up? Could you answer it in one week?"
         ],
         "praise": "Yes! It is about the topic, it can't be answered with yes or no, and it fits a short project."
       },
@@ -108,18 +108,18 @@
       {
         "type": "choose",
         "say": "The source says: Honeybees make honey from nectar, a sweet liquid they sip from flowers. Which is the best brief note?",
-        "options": [{"text": "honey made from nectar = sweet liquid from flowers"}, {"text": "Honeybees make honey from nectar, a sweet liquid they sip from flowers."}, {"text": "bees, flowers"}],
+        "options": [{"text": "honey: from nectar, sweet liquid in flowers"}, {"text": "Honeybees make honey from nectar, a sweet liquid they sip from flowers."}, {"text": "bees, flowers, sweet"}],
         "answer": 0,
         "hints": [
           "Brief notes are short and keep only the key words. Which one is shorter than the sentence but keeps the fact?",
-          "One copies every word, and one loses the fact. Which one keeps the fact in a few words?"
+          "Cover the sentence. From each note alone, could you still tell someone where honey comes from?"
         ],
         "praise": "Right. A few key words in your own words is all a note needs."
       },
       {
         "type": "choose",
         "say": "A website asks for your full name and home address before you can read about bees. What should you do?",
-        "options": [{"text": "Type them in so you can keep reading."}, {"text": "Type a made-up name and keep going without telling anyone."}, {"text": "Stop and ask a grown-up."}],
+        "options": [{"text": "Type them in so you can keep reading."}, {"text": "Type in a made-up name and address."}, {"text": "Stop and ask a grown-up what to do."}],
         "answer": 2,
         "hints": [
           "Your name and address are private information. Who should decide whether a website gets them?",
@@ -134,7 +134,7 @@
         "answer": 1,
         "hints": [
           "Read the question again. It asks about jobs. Which note tells something a worker bee does?",
-          "Legs are a body part, and sweet is a taste. Which note is about work?"
+          "Try each note after the words: a worker bee's job is to. Which one fits?"
         ],
         "praise": "Right. Good notes answer your research question."
       },

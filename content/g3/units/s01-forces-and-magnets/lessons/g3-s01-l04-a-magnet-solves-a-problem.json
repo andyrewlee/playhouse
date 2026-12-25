@@ -98,7 +98,7 @@
         "say": "You tape a magnet to a box. What should go on the cardboard door so that the magnet can hold it?",
         "options": [{ "text": "a steel paper clip" }, { "text": "a plastic button" }, { "text": "kitchen foil" }],
         "answer": 0,
-        "hints": ["Does a magnet pull on every metal?", "Magnets pull steel. Foil is aluminum."]
+        "hints": ["Does a magnet pull on every metal?", "Which of the three has steel in it?"]
       },
       {
         "type": "choose",
@@ -112,7 +112,7 @@
         "say": "You want two toy cars to push apart before they bump. What could you put on them?",
         "options": [{ "text": "a magnet on one and a paper clip on the other" }, { "text": "paper clips on both" }, { "text": "magnets with matching poles facing" }],
         "answer": 2,
-        "hints": ["Which two things can push each other away?", "Matching poles push. Different poles pull."]
+        "hints": ["Which two things can push each other away?", "What happens when you turn one magnet around and bring it near another?"]
       },
       { "type": "done", "say": "You can turn a grumble into a problem worth solving!", "offscreen": "Ask someone at home what annoys them. Say what the problem is, and one thing a good answer must do." }
     ]

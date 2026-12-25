@@ -77,14 +77,14 @@
         "say": "Which one looks like a small copy of its parent right from birth?",
         "options": [{ "text": "a caterpillar" }, { "text": "a tadpole" }, { "text": "a puppy" }],
         "answer": 2,
-        "hints": ["Picture each parent: a butterfly, a frog, a dog. Which baby matches?", "Caterpillars and tadpoles both change shape as they grow."]
+        "hints": ["Picture each parent: a butterfly, a frog, a dog. Which baby matches?", "Which baby would you match with its mother at once, just by its shape?"]
       },
       {
         "type": "choose",
         "say": "A dry bean sits in a bag for months. Which is true?",
         "options": [{ "text": "It is dead until someone plants it" }, { "text": "It is alive, with a tiny plant inside" }, { "text": "It was never alive" }],
         "answer": 1,
-        "hints": ["What do you find when you split a soaked bean?", "Water only wakes it up. The little plant was there already."]
+        "hints": ["What do you find when you split a soaked bean?", "You only gave the beans water. Where did the little plant come from?"]
       },
       {
         "type": "sort",
@@ -103,14 +103,14 @@
         "say": "All the adult cicadas in a wood die in one summer. What happens next?",
         "options": [{ "text": "Their eggs hatch and the young grow" }, { "text": "There are no more cicadas there" }, { "text": "New ones have to fly in from another wood" }],
         "answer": 0,
-        "hints": ["What did the adults do before they died?", "They left eggs in the twigs. What comes out of eggs?"]
+        "hints": ["What did the adults do before they died?", "What was waiting in the twigs when the woods went quiet?"]
       },
       {
         "type": "choose",
         "say": "Which of these is part of every life cycle, for plants and for animals?",
         "options": [{ "text": "living in water" }, { "text": "growing" }, { "text": "making a chrysalis" }],
         "answer": 1,
-        "hints": ["Test each one with a bean plant and with a dog.", "Only some insects make a chrysalis. What do all young living things do?"]
+        "hints": ["Test each one with a bean plant and with a dog.", "Does a bean plant live in water? Does a dog? Ask a question like that about each choice."]
       },
       { "type": "done", "say": "You know how a life goes around!", "offscreen": "Find something alive outside. Decide which part of its life cycle it is in, and tell someone how you know." }
     ]

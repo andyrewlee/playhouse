@@ -79,7 +79,7 @@
       {
         "type": "choose",
         "say": "Of the two puppies, Max is the ___ one.",
-        "options": [{"text": "smallest"}, {"text": "smaller"}],
+        "options": [{"text": "smallest"}, {"text": "smaller"}, {"text": "more small"}],
         "answer": 1,
         "hints": ["How many puppies are being compared?", "For two, use the form that ends in -er."]
       },
@@ -100,21 +100,21 @@
       {
         "type": "choose",
         "say": "Which verb gives the best picture? The mouse ___ across the kitchen floor so no one would hear it.",
-        "options": [{"text": "crept"}, {"text": "went"}, {"text": "moved"}],
+        "options": [{"text": "crept"}, {"text": "raced"}, {"text": "moved"}],
         "answer": 0,
-        "hints": ["The mouse wants to be quiet. Which word paints a quiet, careful picture?", "Went and moved could mean any way at all. Which word tells how it moved?"]
+        "hints": ["The mouse wants to be quiet. Which word paints a quiet, careful picture?", "Act out each word. Which one goes with so no one would hear it?"]
       },
       {
         "type": "choose",
         "say": "Which sentence makes you hear the storm?",
-        "options": [{"text": "Thunder boomed and rain drummed on the roof."}, {"text": "The storm was loud."}],
+        "options": [{"text": "Thunder boomed and rain drummed on the roof."}, {"text": "The storm was loud."}, {"text": "The storm was very, very loud and really scary."}],
         "answer": 0,
         "hints": ["Which sentence uses words that sound like the noises?", "Which one tells exactly what made each sound?"]
       },
       {
         "type": "choose",
         "say": "Which sentence is written the way it would look in a book?",
-        "options": [{"text": "I'm gonna go to the library."}, {"text": "I am going to go to the library."}],
+        "options": [{"text": "I'm gonna go to the library."}, {"text": "I am going to go to the library."}, {"text": "I am gonna go to the library 'cause I need a book."}],
         "answer": 1,
         "hints": ["Say each one. Which word is how we squish words together when we talk fast?", "In writing, we spell out the whole words. Which sentence does that?"]
       },

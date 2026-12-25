@@ -75,7 +75,7 @@
         "items": [{ "text": "metal rod on the roof" }, { "text": "sandbags" }, { "text": "strong window shutters" }],
         "spots": [{ "text": "high wind" }, { "text": "lightning" }, { "text": "flood" }],
         "answer": [1, 2, 0],
-        "hints": ["What does each kind of weather do to a house?", "Bags keep water out. A rod carries lightning to the ground."]
+        "hints": ["What does each kind of weather do to a house?", "What is a heavy bag good for? What does electricity do when it meets metal?"]
       },
       {
         "type": "choose",
@@ -96,7 +96,7 @@
         "say": "Before testing a barrier, why pour the water with no barrier at all?",
         "options": [{ "text": "To practice pouring" }, { "text": "To have something to compare with" }, { "text": "To show that barriers aren't needed" }],
         "answer": 1,
-        "hints": ["How would you know that the barrier made a difference?", "You need to know what happens without it."]
+        "hints": ["How would you know that the barrier made a difference?", "Someone says, it would have stayed dry anyway. How could you answer?"]
       },
       {
         "type": "choose",
@@ -109,9 +109,9 @@
         "type": "choose",
         "say": "A second storm did much less harm. The city had a new wall and an early warning. What can we say?",
         "options": [
-          { "text": "Only the wall helped" },
-          { "text": "Together they helped, but we can't tell which did more" },
-          { "text": "Only the warning helped" }
+          { "text": "Only the wall helped, because it is bigger" },
+          { "text": "Both may have helped, and we can't tell which did more" },
+          { "text": "Only the warning helped, because people left" }
         ],
         "answer": 1,
         "hints": ["How many things had changed?", "When two things change at once, it is hard to tell them apart."]

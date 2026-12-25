@@ -72,14 +72,14 @@
         "say": "Birds hunt beetles on brown bark. Which beetle is most likely to live?",
         "options": [{ "text": "a yellow one" }, { "text": "a white one" }, { "text": "a brown one" }],
         "answer": 2,
-        "hints": ["Which one would you spot last?", "The one that matches the bark is hardest to see."]
+        "hints": ["Which one would you spot last?", "Picture each beetle sitting on the bark. What would a bird see first?"]
       },
       {
         "type": "choose",
         "say": "Most of the brown beetles live and have young. What will the group look like in a few years?",
         "options": [{ "text": "more brown beetles than before" }, { "text": "every beetle changes color" }, { "text": "fewer brown beetles than before" }],
         "answer": 0,
-        "hints": ["What color will the young of brown beetles mostly be?", "More brown parents means more brown young."]
+        "hints": ["What color will the young of brown beetles mostly be?", "Who is left to be a parent?"]
       },
       {
         "type": "order",
@@ -113,11 +113,11 @@
       },
       {
         "type": "choose",
-        "say": "Why were there more dark moths after many years?",
+        "say": "Long ago, smoke turned some tree trunks black. Birds ate the moths they could see on them. Why were there more dark moths after many years?",
         "options": [
-          { "text": "Each moth made itself darker" },
-          { "text": "The moths wanted to be dark" },
-          { "text": "Dark moths were eaten less and had dark young" }
+          { "text": "Each moth made itself darker to hide" },
+          { "text": "The moths wanted to match the trees" },
+          { "text": "Dark moths lived on and had dark young" }
         ],
         "answer": 2,
         "hints": ["Can a moth choose its color?", "No single moth changed. Who lived long enough to have young?"]

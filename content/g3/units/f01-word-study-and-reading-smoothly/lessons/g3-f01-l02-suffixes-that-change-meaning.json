@@ -71,14 +71,14 @@
         "say": "What does the suffix in fearless mean?",
         "options": [{"text": "without"}, {"text": "full of"}, {"text": "a person who"}],
         "answer": 0,
-        "hints": ["Cover less. What word is left? Does a fearless person have lots of fear, or none?", "A fearless person is not scared at all. Which meaning means having none?"]
+        "hints": ["Cover less. What word is left? Does a fearless person have lots of fear, or none?", "Think of a spotless floor. How many spots does it have?"]
       },
       {
         "type": "choose",
         "say": "Which word means full of hope?",
         "options": [{"text": "hopeless"}, {"text": "hoping"}, {"text": "hopeful"}],
         "answer": 2,
-        "hints": ["Which suffix means full of?", "Less means without, so hopeless means without hope. Which suffix is left?"]
+        "hints": ["Which suffix means full of?", "A joyful day is full of joy. Which word is built the same way?"]
       },
       {
         "type": "sort",
@@ -97,7 +97,7 @@
       {
         "type": "choose",
         "say": "Sam is a careful painter. What does painter mean?",
-        "options": [{"text": "full of paint"}, {"text": "a person who paints"}, {"text": "without paint"}],
+        "options": [{"text": "a person who is full of paint"}, {"text": "a person who paints"}, {"text": "a person without any paint"}],
         "answer": 1,
         "hints": ["Cover er. What is left? Is it a thing, or something you do?", "A teacher teaches and a baker bakes. What does a painter do?"]
       },
@@ -113,7 +113,7 @@
         "say": "Which word means in a way that is not kind?",
         "options": [{"text": "unkindly"}, {"text": "kindness"}, {"text": "unkind"}],
         "answer": 0,
-        "hints": ["You need a prefix that means not and a suffix that means in a way.", "Kindness has no prefix. Unkind has a prefix but no suffix. Which word has both?"]
+        "hints": ["You need a prefix that means not and a suffix that means in a way.", "Does the word need a part at the front, a part at the end, or both?"]
       },
       {
         "type": "order",

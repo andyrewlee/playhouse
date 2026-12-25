@@ -71,7 +71,7 @@
         "items": [{ "text": "a trader" }, { "text": "a farmer whose field was cut in two" }, { "text": "a man forced to break the stones" }],
         "spots": [{ "text": "This took my freedom" }, { "text": "This took my land" }, { "text": "This helps me sell my oil" }],
         "answer": [2, 1, 0],
-        "hints": ["What did each person gain or lose?", "Who needs to move goods from place to place?"]
+        "hints": ["What did each person gain or lose?", "Picture each one standing beside the new road. Are they glad or not? Why?"]
       },
       {
         "type": "sort",
@@ -89,9 +89,9 @@
         "type": "choose",
         "say": "A Roman writer made up a speech for an enemy leader. What does the speech tell us best?",
         "options": [
-          { "text": "The exact words of the enemy" },
+          { "text": "The exact words that the enemy leader said" },
           { "text": "What the Roman writer was thinking about" },
-          { "text": "Nothing at all" }
+          { "text": "Nothing at all, because it was made up" }
         ],
         "answer": 1,
         "hints": ["Whose words are they really?", "He wasn't there. But he did choose every word."]
@@ -100,8 +100,8 @@
         "type": "choose",
         "say": "A soldier and a shepherd disagree about a new fort. What should a historian ask?",
         "options": [
-          { "text": "Which of them is lying?" },
-          { "text": "Which of them is more important?" },
+          { "text": "Which one of them is telling a lie?" },
+          { "text": "Which of them is the more important man?" },
           { "text": "How did the fort change each one's life?" }
         ],
         "answer": 2,
@@ -112,8 +112,8 @@
         "say": "Why do we have so few words from people whom Rome enslaved?",
         "options": [
           { "text": "Most had no chance to write books that lasted" },
-          { "text": "They had nothing to say" },
-          { "text": "They agreed with everything Rome did" }
+          { "text": "They had nothing much that they wanted to say" },
+          { "text": "They agreed with everything that Rome did" }
         ],
         "answer": 0,
         "hints": ["Who had the time, money and schooling to write books?", "If someone's words are missing, does that mean they had no opinion?"]

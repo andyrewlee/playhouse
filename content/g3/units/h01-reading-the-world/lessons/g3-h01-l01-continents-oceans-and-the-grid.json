@@ -93,7 +93,7 @@
         "say": "A sailor radios, 'I am at 20 degrees south.' What does the rescue boat still need?",
         "options": [{ "text": "the longitude" }, { "text": "the time of day" }, { "text": "the latitude" }],
         "answer": 0,
-        "hints": ["South tells how far down from the equator. Is that one spot, or a whole line?", "They need to know how far east or west to go along that line."]
+        "hints": ["South tells how far down from the equator. Is that one spot, or a whole line?", "An address has two numbers. The sailor gave one of them. What does the other one tell?"]
       },
       {
         "type": "place",
@@ -107,9 +107,9 @@
         "type": "choose",
         "say": "Why does a flat world map make some places look too big?",
         "options": [
-          { "text": "The mapmaker made a careless mistake" },
-          { "text": "Those places are more important" },
-          { "text": "A round Earth can't be flattened without stretching" }
+          { "text": "The mapmaker was careless about the sizes" },
+          { "text": "Those places were more important long ago" },
+          { "text": "A round Earth has to be stretched to lie flat" }
         ],
         "answer": 2,
         "hints": ["What happened to the orange peel when we pressed it flat?", "To close the gaps, a mapmaker has to pull some parts wider."]

@@ -69,14 +69,14 @@
       {
         "type": "choose",
         "say": "A village kid has just seen a dragon. How should you read the line: The dragon is coming! Run for the hills!",
-        "options": [{"text": "in a flat, slow voice"}, {"text": "in a scared, strong voice"}, {"text": "in a sleepy whisper"}],
+        "options": [{"text": "in a loud, happy voice"}, {"text": "in a scared, strong voice"}, {"text": "in a slow, sad voice"}],
         "answer": 1,
         "hints": ["How would you feel if you had just seen a dragon?", "Look at the end marks. What do exclamation points tell your voice to do?"]
       },
       {
         "type": "choose",
         "say": "In The Night Train, one line ends with the word yawn, and the next line starts with and. There is no comma or period after yawn. Should you take a long pause after yawn?",
-        "options": [{"text": "No, the sentence keeps going, so read on."}, {"text": "Yes, always stop at the end of every line."}],
+        "options": [{"text": "No, the sentence keeps going, so read on."}, {"text": "Yes, always stop at the end of every line."}, {"text": "Yes, because the next line starts with and."}],
         "answer": 0,
         "hints": ["Does the idea finish at yawn, or does it keep going on the next line?", "When a sentence runs on to the next line, the idea isn't finished yet. What should your voice do?"]
       },
@@ -90,9 +90,9 @@
       {
         "type": "choose",
         "say": "The owl asks: Who's that rushing by? How should your voice sound?",
-        "options": [{"text": "curious, like you really want to know"}, {"text": "flat, like reading a list"}, {"text": "angry and very loud"}],
+        "options": [{"text": "curious, as if you want to know"}, {"text": "flat, as if you are reading a list"}, {"text": "angry, as if you want to scold"}],
         "answer": 0,
-        "hints": ["What end mark is after by?", "The owl hears a train and wonders what it is. Ask someone, Who's that? How does your voice sound when you want the answer?"]
+        "hints": ["What end mark is after by?", "The owl hears something rush by in the dark. What does it want?"]
       },
       {
         "type": "sort",
@@ -111,16 +111,16 @@
       {
         "type": "choose",
         "say": "Sam read the same story three times. He read 62 words right in one minute, then 75, then 84. What does that show?",
-        "options": [{"text": "His reading got smoother each time."}, {"text": "He read slower each time."}, {"text": "He made more mistakes each time."}],
+        "options": [{"text": "His reading got smoother each time."}, {"text": "He read slower each time."}, {"text": "He read a longer story each time."}],
         "answer": 0,
-        "hints": ["Are the numbers getting bigger or smaller?", "More words right in the same minute means the reading is getting faster and more accurate. Which choice says that?"]
+        "hints": ["Are the numbers getting bigger or smaller?", "It was the same story and the same one minute. What changed?"]
       },
       {
         "type": "choose",
         "say": "Lena's dad asked her, What is your character feeling? Why did that help Lena read her line?",
         "options": [{"text": "It helped her remember the words."}, {"text": "She knew how to make her voice sound."}, {"text": "She learned new words."}],
         "answer": 1,
-        "hints": ["After she knew her character was scared, what did Lena change?", "Lena's words stayed the same. What changed was how she said them. Which choice is about that?"]
+        "hints": ["After she knew her character was scared, what did Lena change?", "Did her words change after Dad's question, or did something else change?"]
       },
       {"type": "done", "say": "You can read stories and poems aloud smoothly, with feeling! Now let's play away from the screen.", "offscreen": "Encore: choose a favorite page from any book. Practice it three times, then perform it for someone at home, like Lena in the play."}
     ]

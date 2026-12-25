@@ -79,11 +79,11 @@
       {
         "type": "choose",
         "say": "Which sentence is a definition?",
-        "options": [{"text": "Frogs are fun to watch when they jump."}, {"text": "A tadpole is a young frog that lives in water."}, {"text": "I saw a frog last summer at a pond."}],
+        "options": [{"text": "Tadpoles are fun to watch in a pond."}, {"text": "A tadpole is a young frog that lives in water."}, {"text": "Tadpoles eat tiny plants that grow in ponds."}],
         "answer": 1,
         "hints": [
           "A definition tells what a word means. Which sentence explains a word?",
-          "Look for a sentence that says a word is something."
+          "Which sentence could go next to the word in a dictionary?"
         ],
         "praise": "Yes! It tells the reader exactly what a tadpole is."
       },
@@ -105,11 +105,11 @@
       {
         "type": "choose",
         "say": "Which detail best develops this fact: a frog's back legs are strong?",
-        "options": [{"text": "They help a frog jump far and swim fast."}, {"text": "Frogs lay their eggs in water."}, {"text": "Most frogs have smooth, wet skin."}],
+        "options": [{"text": "They help a frog jump far and swim fast."}, {"text": "They are green or brown on many frogs."}, {"text": "They start to grow while it is a tadpole."}],
         "answer": 0,
         "hints": [
-          "A detail tells more about the same fact. Which one is about a frog's legs?",
-          "Which detail tells what the strong legs let a frog do?"
+          "All three are about the legs. Which one tells more about strong?",
+          "What can you do if your legs are strong?"
         ],
         "praise": "Right. That detail shows the reader why strong back legs matter."
       },
@@ -120,7 +120,7 @@
         "answer": 2,
         "hints": [
           "Which word would a reader who is new to frogs not know?",
-          "Which word is a special science word?"
+          "Which word would you have to look up before you could explain it to a friend?"
         ],
         "praise": "Yes. A special word like that needs a definition, such as: a big change in body shape as an animal grows up."
       },
@@ -144,7 +144,7 @@
         "answer": 0,
         "hints": [
           "An exact detail tells how many, how big or what kind. Which one tells how many?",
-          "Which sentence has a number word in it?"
+          "After each sentence, ask: how many? Which one tells you?"
         ],
         "praise": "Right. Hundreds gives the reader an idea of how many, so the fact is clearer."
       },

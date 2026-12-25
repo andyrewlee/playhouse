@@ -144,7 +144,7 @@
       {
         "type": "choose",
         "say": "A map doesn't show your street. What does that tell you?",
-        "options": [{ "text": "The map is wrong" }, { "text": "The map shows too big an area for one street" }, { "text": "Nobody lives on your street" }],
+        "options": [{ "text": "The map is wrong" }, { "text": "The map shows too big an area" }, { "text": "Nobody lives on your street" }],
         "answer": 1,
         "hints": ["Is your street still there when you look out of the window?", "What does a mapmaker have to leave off when the area is very big?"]
       },

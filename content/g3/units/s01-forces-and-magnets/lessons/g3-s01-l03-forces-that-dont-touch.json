@@ -87,7 +87,7 @@
         "say": "A magnet holds up a paper clip with a gap between them. You slide a playing card into the gap. What happens?",
         "options": [{ "text": "The card blocks the pull and the clip falls" }, { "text": "The clip slides down slowly" }, { "text": "The clip stays up" }],
         "answer": 2,
-        "hints": ["Can a magnet hold a drawing on the fridge? What is in between?", "A magnet's pull goes right through paper and card."]
+        "hints": ["Can a magnet hold a drawing on the fridge? What is in between?", "How many sheets of paper can a fridge magnet hold up?"]
       },
       {
         "type": "choose",
@@ -101,7 +101,7 @@
         "say": "A balloon won't pick up bits of tissue. What should you do first?",
         "options": [{ "text": "Hold it near a magnet" }, { "text": "Rub it on wool" }, { "text": "Wet it" }],
         "answer": 1,
-        "hints": ["What does the balloon need more of?", "Rubbing moves electric charge onto the balloon."]
+        "hints": ["What does the balloon need more of?", "What did you do to the balloon before it pulled the tissue?"]
       },
       {
         "type": "choose",

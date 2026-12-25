@@ -111,7 +111,7 @@
         "answer": 1,
         "hints": [
           "Every sentence should help tell the goggles story. Which one is about something else?",
-          "Do nachos help Jada get her goggles back?"
+          "If you took each sentence out, would the goggles story still make sense?"
         ],
         "praise": "Yes! The snack bar is off the topic, so it comes out."
       },
@@ -119,14 +119,14 @@
         "type": "choose",
         "say": "Jada's partner wished: I want to know how you felt at the bottom. Which revision answers the wish?",
         "options": [
-          {"text": "The pool was blue, and the deep end was on the far side."},
-          {"text": "My ears squeezed and my heart pounded, but my fingers closed around the strap."},
-          {"text": "Marcus was floating on his back and humming a song."}
+          {"text": "The pool was blue, and the bottom of the deep end was a long way down."},
+          {"text": "My ears squeezed and my heart pounded, but I closed my hand on the strap."},
+          {"text": "I swam to the bottom of the deep end, got my goggles and came back up."}
         ],
         "answer": 1,
         "hints": [
-          "The partner wants to know about a feeling. Which choice shows what Jada's body felt?",
-          "Look for the ears and the heart."
+          "The partner wants to know about a feeling. Which choice lets you feel it too?",
+          "What does your body do when you are a little scared and very excited?"
         ],
         "praise": "Right. Squeezing ears and a pounding heart show the reader exactly how it felt."
       },
@@ -141,7 +141,7 @@
         "answer": 0,
         "hints": [
           "Dialogue needs quotation marks around the words Marcus says. Which choices have them?",
-          "You're means you are. Which choice has quotation marks and the right you're?"
+          "Try you are in place of the first word. Does it make sense? Then which spelling do you need?"
         ],
         "praise": "Yes. The quotation marks hug Marcus's words, and you're means you are."
       },
@@ -149,14 +149,14 @@
         "type": "choose",
         "say": "Which is a helpful wish from a writing partner?",
         "options": [
-          {"text": "It's boring. I would write about something else."},
-          {"text": "It's good. Don't change a thing."},
-          {"text": "I wanted to know what Marcus did while you practiced. Could you add that?"}
+          {"text": "It was a little boring. I think you should write about something else next time."},
+          {"text": "It was really good. I loved all of it, so you should not change a single thing."},
+          {"text": "I wanted to know what Marcus did while you practiced. Could you add that part?"}
         ],
         "answer": 2,
         "hints": [
           "A helpful wish is kind and tells the writer exactly what to think about. Which one does?",
-          "Which one asks a question about the story?"
+          "After hearing each one, would Jada know what to do next?"
         ],
         "praise": "Yes. It is kind, and it tells the writer exactly where to add more."
       },

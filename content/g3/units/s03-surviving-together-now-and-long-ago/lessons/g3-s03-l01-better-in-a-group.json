@@ -76,7 +76,7 @@
           { "text": "bodies keep each other warm", "bin": 0 },
           { "text": "sickness spreads", "bin": 1 }
         ],
-        "hints": ["Would an animal be glad about this, or not?", "Watching and warming help. Sharing food and catching colds don't."]
+        "hints": ["Would an animal be glad about this, or not?", "Does it help them stay alive, or does it take something away from them?"]
       },
       {
         "type": "choose",
@@ -88,7 +88,7 @@
       {
         "type": "choose",
         "say": "One meerkat stands guard while the others dig. Why does that help the group?",
-        "options": [{ "text": "The guard finds all the food" }, { "text": "The guard keeps the burrow warm" }, { "text": "The others can eat while someone watches" }],
+        "options": [{ "text": "The guard finds all the food for them" }, { "text": "The guard keeps the burrow warm for them" }, { "text": "The others can eat while someone watches" }],
         "answer": 2,
         "hints": ["Where are the heads of the ones that dig?", "They can't see a hawk with their heads in a hole."]
       },
@@ -97,12 +97,12 @@
         "say": "A hawk will catch one mouse. Where is a mouse safest?",
         "options": [{ "text": "in a group of 50" }, { "text": "in a group of 5" }, { "text": "all alone" }],
         "answer": 0,
-        "hints": ["If only one is caught, how likely is it to be you?", "One in 50 is a much smaller chance than one in 5."]
+        "hints": ["If only one is caught, how likely is it to be you?", "Imagine that you are one of the mice. How many others could the hawk pick?"]
       },
       {
         "type": "choose",
         "say": "Which animal would a big group help the least?",
-        "options": [{ "text": "a zebra watching for lions" }, { "text": "a cat that sneaks up on its prey" }, { "text": "a penguin in a cold wind" }],
+        "options": [{ "text": "a zebra that watches for lions" }, { "text": "a cat that sneaks up on its prey" }, { "text": "a penguin that stands in a cold wind" }],
         "answer": 1,
         "hints": ["Which one needs to stay quiet and hidden?", "A crowd is noisy and easy to see."]
       },
@@ -110,9 +110,9 @@
         "type": "choose",
         "say": "Which is the best evidence that groups help musk oxen survive?",
         "options": [
-          { "text": "Musk oxen like to be near their friends" },
-          { "text": "Musk oxen have long hair" },
-          { "text": "They make a ring with their young in the middle when wolves come" }
+          { "text": "Musk oxen like to stay close to their friends all winter" },
+          { "text": "Musk oxen have long, thick hair that hangs to the ground" },
+          { "text": "They stand in a ring around their young when wolves come" }
         ],
         "answer": 2,
         "hints": ["Which one tells about a group doing something?", "Look for a fact that shows how being together keeps them safe."]

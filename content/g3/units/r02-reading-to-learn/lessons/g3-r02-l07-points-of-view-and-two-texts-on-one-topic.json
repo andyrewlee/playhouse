@@ -81,9 +81,9 @@
         "type": "choose",
         "say": "What is the author's point of view in Sharks: Built to Hunt?",
         "options": [
-          {"text": "Sharks are perfectly built hunters, and that is a little frightening."},
-          {"text": "Sharks are terrible monsters."},
-          {"text": "People should make rules to protect sharks."}
+          {"text": "Sharks are amazing hunters, and a little frightening."},
+          {"text": "Sharks are monsters that hunt people who swim."},
+          {"text": "People should make some rules to protect sharks."}
         ],
         "answer": 0,
         "hints": [
@@ -113,13 +113,13 @@
         "say": "Which sentence keeps the reader's own point of view separate from the author's?",
         "options": [
           {"text": "Sharks need friends, because people catch millions of them every year."},
-          {"text": "The author thinks people should not fear sharks, but I still think I would be scared to swim with one."},
+          {"text": "The author does not fear sharks, but I would be scared to swim with one."},
           {"text": "Sharks have rows of teeth, and a new tooth moves up when an old one falls out."}
         ],
         "answer": 1,
         "hints": [
           "Look for a sentence that names two different people's thinking.",
-          "Which sentence has both the author thinks and I think?"
+          "In which sentence do two people see sharks in different ways?"
         ],
         "praise": "Yes. That reader says the author's view and their own view, and keeps them apart."
       },
@@ -133,8 +133,8 @@
         ],
         "answer": 0,
         "hints": [
-          "Only one text talks about attacks, and only one talks about skeletons.",
-          "Look for an idea that appears in Built to Hunt and in Sharks Need Friends."
+          "Look for each point in Sharks: Built to Hunt. Then look for it in Sharks Need Friends.",
+          "Which one can you put your finger on twice, once in each text?"
         ],
         "praise": "Right. Both texts agree that sharks are skilled hunters."
       },
@@ -165,7 +165,7 @@
         "answer": 1,
         "hints": [
           "The most important point is what the whole text keeps coming back to.",
-          "Which choice covers both the part about attacks and the part about sharks being caught?"
+          "Try each one as a title for the text. Does it fit every part, or only one?"
         ],
         "praise": "Yes. That point covers the whole text."
       },

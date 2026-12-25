@@ -105,9 +105,9 @@
         "type": "choose",
         "say": "What was one effect of finishing the railroad?",
         "options": [
-          {"text": "More people moved west, and goods crossed the country quickly."},
-          {"text": "Families packed everything into covered wagons."},
-          {"text": "Workers cut through mountains."}
+          {"text": "Many more people moved to the west."},
+          {"text": "Families packed their things into wagons."},
+          {"text": "Workers cut paths through the mountains."}
         ],
         "answer": 0,
         "hints": [
@@ -137,7 +137,7 @@
         "say": "Why does the string need to be tight?",
         "options": [
           {"text": "So the cups don't fall on the floor."},
-          {"text": "So the vibrations can travel along it to the other cup."},
+          {"text": "So the vibrations can reach the other cup."},
           {"text": "Because a tight string is easier to hold."}
         ],
         "answer": 1,
@@ -169,7 +169,7 @@
         "options": [
           {"text": "Covered wagons took five or six months to cross."},
           {"text": "The two companies started from opposite ends."},
-          {"text": "The workers had to cut through mountains and build bridges by hand."}
+          {"text": "Workers cut paths through mountains by hand."}
         ],
         "answer": 2,
         "hints": [

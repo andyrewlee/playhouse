@@ -101,42 +101,42 @@
         "options": [
           {"text": "Maya was very, very worried."},
           {"text": "Maya's stomach twisted into a knot."},
-          {"text": "Maya saw a bird on the mat."}
+          {"text": "Maya felt a big worry inside her."}
         ],
         "answer": 1,
         "hints": [
-          "Showing a feeling tells what happens in the body. Which sentence tells about Maya's body?",
-          "Which one lets you feel the worry without the word worried?"
+          "Showing a feeling tells what the body does. Which sentence could you act out?",
+          "Which one lets you work out the feeling without being told its name?"
         ],
         "praise": "Yes! A twisting stomach shows the worry without naming it."
       },
       {
         "type": "choose",
-        "say": "Which sentence tells a character's thought?",
+        "say": "Which sentence tells what is going on inside a character's head?",
         "options": [
-          {"text": "The bird let out a thin peep."},
-          {"text": "Grandma dried her hands on a towel."},
-          {"text": "What if it's hurt? Maya thought."}
+          {"text": "\"It's calling somebody,\" Maya said."},
+          {"text": "Eli crouched down close to the mat."},
+          {"text": "What if the poor little bird is hurt?"}
         ],
         "answer": 2,
         "hints": [
           "A thought is what a character says inside their head. Which sentence shows that?",
-          "Look for the word thought."
+          "Could someone standing next to them see it or hear it? If not, it's a thought."
         ],
-        "praise": "Right. It lets the reader inside Maya's head."
+        "praise": "Right. Nobody says it out loud. It lets the reader inside Maya's head."
       },
       {
         "type": "choose",
         "say": "Maya and Eli respond to the bird in different ways. Which sentence shows how Eli responds?",
         "options": [
-          {"text": "Maya held her breath and watched the bird through the window."},
-          {"text": "\"Can we keep it? I'll name it Pickles!\" Eli said, reaching out both hands."},
-          {"text": "The bird blinked its shiny black eyes and let out a thin peep."}
+          {"text": "Maya grabbed his sleeve, and her stomach twisted into a tight knot."},
+          {"text": "He reached out both hands and said, \"Can I hold it? Can we keep it?\""},
+          {"text": "Grandma took one look, smiled and said, \"Well, hello there, little one.\""}
         ],
         "answer": 1,
         "hints": [
-          "Which sentence is about Eli?",
-          "What Eli says and does shows how excited he is. Which choice has both?"
+          "Think back to the story. Who did or said each of these things?",
+          "Eli was excited. What would an excited little brother say and do?"
         ],
         "praise": "Yes. Eli's words and his reaching hands show he is excited and wants the bird."
       },
@@ -151,7 +151,7 @@
         "answer": 0,
         "hints": [
           "Quotation marks go only around the words Maya says out loud. What does she say?",
-          "Find the choice where Come here is inside the marks and Maya whispered is outside."
+          "Point to the first word Maya says and to the last. Where should the two marks go?"
         ],
         "praise": "Right. The quotation marks hug just the words Maya says."
       },
@@ -159,14 +159,14 @@
         "type": "choose",
         "say": "Telling: Theo was scared of the dark hallway. Which revision shows it best?",
         "options": [
-          {"text": "Theo was very, very scared. He was more scared than he had ever been before."},
-          {"text": "The hallway was dark. It was long, and there was a door at the end of it."},
+          {"text": "Theo was very, very scared. He was so scared that he had never been more scared in his life."},
+          {"text": "The hallway was dark and long. There was a closed door at the end of it, and Theo saw it."},
           {"text": "Theo pressed his back against the wall. \"Is anybody there?\" he whispered, and his knees shook."}
         ],
         "answer": 2,
         "hints": [
           "Showing uses what a character says and does. Which choice has dialogue and an action?",
-          "Which one lets you see Theo being scared without the word scared?"
+          "Which one could you act out, so that someone watching could guess how Theo feels?"
         ],
         "praise": "Yes! Dialogue, an action and shaking knees show Theo's fear."
       },

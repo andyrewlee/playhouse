@@ -88,7 +88,7 @@
       {
         "type": "choose",
         "say": "Why do Karuk and Yurok families care so much about straight hazel shoots?",
-        "options": [{ "text": "They burn them to cook their food" }, { "text": "They build their houses from them" }, { "text": "They weave them into baskets for food, fish and babies" }],
+        "options": [{ "text": "They burn them to cook their food in winter" }, { "text": "They build the walls of their houses from them" }, { "text": "They weave them into strong baskets" }],
         "answer": 2,
         "hints": ["What did you try to wrap around a cup?", "Think of what gets passed from grandparent to grandchild."]
       },
@@ -103,9 +103,9 @@
         "type": "choose",
         "say": "Which sentence is true today?",
         "options": [
-          { "text": "The Yurok lived long ago and are gone" },
-          { "text": "The Yurok and Karuk look after their land with fire now" },
-          { "text": "Nobody remembers how to weave" }
+          { "text": "The Yurok and Karuk lived long ago and are gone" },
+          { "text": "The Yurok and Karuk still use good fire" },
+          { "text": "Nobody remembers how to weave a hazel basket" }
         ],
         "answer": 1,
         "hints": ["Who runs the training that firefighters come to?", "Was the passage about the past, or about now too?"]

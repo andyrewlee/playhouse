@@ -78,22 +78,22 @@
       {
         "type": "choose",
         "say": "Grandpa says: Groundhogs live off their fat all winter. You're not sure what he means. Which question checks your understanding?",
-        "options": [{"text": "Do you mean the groundhog's body uses the fat it stored, instead of eating food?"}, {"text": "Did you know that squirrels bury nuts in the fall and dig them up later?"}, {"text": "Can we get a pet groundhog and keep it in the yard all winter?"}],
+        "options": [{"text": "Do you mean its body uses the fat it stored, so it doesn't have to eat?"}, {"text": "Did you know that squirrels bury nuts in the fall and dig them up later?"}, {"text": "Do you think a chipmunk is smarter than a groundhog is in the winter?"}],
         "answer": 0,
         "hints": [
           "A question that checks understanding says back what you think the person meant. Which one does that?",
-          "Two of them start something new. Which one asks Grandpa about his idea?"
+          "After which question could Grandpa answer, yes, that's what I meant?"
         ],
         "praise": "Yes! Saying it back as a question lets Grandpa tell you if you understood."
       },
       {
         "type": "choose",
         "say": "Mom says: I think storing food is smart, because a chipmunk has a snack whenever it wakes up. Which comment links to what Mom said?",
-        "options": [{"text": "I like squirrels best, because they are fast and they have big, fluffy tails."}, {"text": "I think geese are smart, because they fly to warm places in the fall."}, {"text": "I agree with Mom, because the chipmunk doesn't have to go out in the snow to find food."}],
+        "options": [{"text": "I like squirrels best, because they are so fast and have big, fluffy tails."}, {"text": "I think geese are smart, because they fly to warm places in the fall."}, {"text": "Yes, and it doesn't have to go out in the snow to look for its food."}],
         "answer": 2,
         "hints": [
           "A linked comment starts from what the other person said. Which one talks about Mom's idea?",
-          "Which comment names Mom's idea and adds a reason?"
+          "Which comment would not make sense if Mom hadn't spoken first?"
         ],
         "praise": "Right. You connected to Mom's idea and added your own reason."
       },
@@ -117,22 +117,22 @@
       {
         "type": "choose",
         "say": "The topic is how animals get through winter. Which question stays on topic?",
-        "options": [{"text": "Can we get a pet chipmunk?"}, {"text": "How do geese know which way to fly?"}, {"text": "Will it snow on my birthday?"}],
+        "options": [{"text": "Can we get a pet chipmunk in the spring?"}, {"text": "How do geese know which way to fly?"}, {"text": "Will it snow on my birthday this year?"}],
         "answer": 1,
         "hints": [
           "Which question is about animals in winter?",
-          "Two questions are about you. Which one is about how an animal gets through the cold?"
+          "Which answer would tell you more about getting through winter?"
         ],
         "praise": "Yes. A question on the topic keeps everyone thinking together."
       },
       {
         "type": "choose",
         "say": "You used to think hibernating animals just sleep. Which shows how your idea changed because of the discussion?",
-        "options": [{"text": "Hibernating is sleeping, and animals sleep in winter because it is so cold and dark outside."}, {"text": "I used to think they just sleep, but now I think it is more than sleep, because their hearts slow down and their bodies get cold."}, {"text": "I changed my mind about hibernating while we talked, and now I think something different about it."}],
+        "options": [{"text": "I still think that hibernating is just sleeping, because animals curl up and close their eyes in the cold and the dark."}, {"text": "I used to think they just sleep, but now I think it is more than that, because their hearts slow down a lot."}, {"text": "I changed my mind about hibernating while we were talking, and now I think something very different about it."}],
         "answer": 1,
         "hints": [
           "Explaining a changed idea tells what you thought before, what you think now and why. Which one has all three?",
-          "Look for the words used to think, now and because."
+          "After hearing each one, could you tell someone the old idea and the new one?"
         ],
         "praise": "Right. You explained your new idea and what made it change."
       },

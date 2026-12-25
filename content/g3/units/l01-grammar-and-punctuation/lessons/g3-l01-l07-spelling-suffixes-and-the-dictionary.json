@@ -116,7 +116,7 @@
         "say": "Which ending rule does each word use? Sort the words.",
         "bins": [{"text": "Drop the e"}, {"text": "Double the consonant"}, {"text": "Change y to i"}],
         "items": [{"text": "making", "bin": 0}, {"text": "running", "bin": 1}, {"text": "carried", "bin": 2}, {"text": "hoped", "bin": 0}, {"text": "bigger", "bin": 1}, {"text": "happily", "bin": 2}],
-        "hints": ["Find the base word first: make, run, carry, hope, big, happy. How did each one change?", "Make and hope end in e. Run and big have a short vowel. Carry and happy end in y."]
+        "hints": ["Find the base word first: make, run, carry, hope, big, happy. How did each one change?", "Look at the end of each base word. Is there a silent e, a short vowel and one consonant, or a y?"]
       },
       {
         "type": "choose",

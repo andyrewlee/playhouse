@@ -95,7 +95,7 @@
       {
         "type": "choose",
         "say": "You want to know what July is usually like in a town. What is the best thing to look at?",
-        "options": [{ "text": "the weather in that town for many Julys" }, { "text": "the hottest day last July" }, { "text": "today's weather" }],
+        "options": [{ "text": "the weather in that town for many Julys" }, { "text": "the hottest day in that town last July" }, { "text": "today's weather in that town" }],
         "answer": 0,
         "hints": ["Could one day or one year fool you?", "More records show the usual pattern."]
       },
@@ -103,9 +103,9 @@
         "type": "choose",
         "say": "Fall had 25 wet days, but its bar isn't drawn yet. Where should the top of the bar go?",
         "look": {"model": {"kind": "graph", "as": "bar", "title": "Wet days", "step": 10, "bars": [{"label": "winter", "value": 30}, {"label": "spring", "value": 40}, {"label": "summer", "value": 10}, {"label": "fall", "value": 0}]}},
-        "options": [{ "text": "right on 20" }, { "text": "halfway between 20 and 30" }, { "text": "right on 30" }],
+        "options": [{ "text": "just a little above 20" }, { "text": "halfway between 20 and 30" }, { "text": "just a little below 30" }],
         "answer": 1,
-        "hints": ["What does this scale count by? Which two numbers on it is 25 between?", "25 is the same distance from 20 and from 30."]
+        "hints": ["What does this scale count by? Which two numbers on it is 25 between?", "Put one finger on 20 and one on 30. Is 25 closer to one of them?"]
       },
       {
         "type": "choose",

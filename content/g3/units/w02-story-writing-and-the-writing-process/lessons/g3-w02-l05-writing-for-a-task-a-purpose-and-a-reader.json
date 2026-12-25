@@ -90,13 +90,13 @@
         "say": "Sofia is writing a bedtime story for her cousin, who is 4. Which sentence fits that reader best?",
         "options": [
           {"text": "Biscuit was a little puppy. He liked to chew."},
-          {"text": "The puppy's constant chewing caused tremendous damage throughout the entire household."},
-          {"text": "Dear Grandpa, guess what?"}
+          {"text": "Biscuit's constant chewing caused terrible damage."},
+          {"text": "Dear Grandpa, guess what? We got a new puppy!"}
         ],
         "answer": 0,
         "hints": [
           "A 4-year-old needs short sentences and easy words. Which one has both?",
-          "Which one is short, simple and starts a story?"
+          "Read each one out loud. Which one would a 4-year-old understand, as the start of a story?"
         ],
         "praise": "Yes! Short sentences and easy words fit a little listener."
       },
@@ -119,14 +119,14 @@
         "type": "choose",
         "say": "What is the purpose of a thank-you note?",
         "options": [
-          {"text": "To tell someone all about your weekend"},
-          {"text": "To show someone you are grateful for what they did"},
-          {"text": "To ask for another present"}
+          {"text": "To tell someone all about your weekend trip"},
+          {"text": "To show you are glad for what someone did"},
+          {"text": "To ask someone for another present soon"}
         ],
         "answer": 1,
         "hints": [
           "Purpose means why you are writing. Why do people write thank-you notes?",
-          "Which choice has the word grateful?"
+          "Think of the last time someone gave you something. What did you want them to know?"
         ],
         "praise": "Right. A thank-you note shows someone you are grateful."
       },
@@ -148,14 +148,14 @@
         "type": "choose",
         "say": "Your audience is a friend who loves mystery stories. Which opening fits that reader?",
         "options": [
-          {"text": "Biscuit was a little puppy. He liked to chew."},
-          {"text": "Dear friend, thank you for the card. It was very kind of you to think of me."},
+          {"text": "Biscuit was a little puppy with floppy ears, and he liked to chew on socks, on books and on Dad's big shoes."},
+          {"text": "Dear friend, thank you so much for the card you sent me. It was very kind of you to think of me last week."},
           {"text": "The basement light flickered twice and went out, and something at the bottom of the stairs began to scratch."}
         ],
         "answer": 2,
         "hints": [
           "A mystery reader wants to wonder what will happen. Which opening makes you wonder?",
-          "Which one has a strange sound in the dark?"
+          "Which one makes you want to read the next sentence to find something out?"
         ],
         "praise": "Yes. A flickering light and a strange scratch pull a mystery reader right in."
       },

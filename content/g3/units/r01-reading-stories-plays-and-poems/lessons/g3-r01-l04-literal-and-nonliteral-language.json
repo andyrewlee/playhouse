@@ -102,9 +102,9 @@
         "type": "choose",
         "say": "June says break a leg. Why does Eli look down at his legs in alarm?",
         "options": [
-          {"text": "He hurt his leg on the stage."},
-          {"text": "His costume ripped."},
-          {"text": "For a moment, he thinks of the literal meaning."}
+          {"text": "He hurt his leg on the stage steps."},
+          {"text": "He sees a rip in his wolf costume."},
+          {"text": "At first, he takes the words literally."}
         ],
         "answer": 2,
         "hints": [
@@ -126,7 +126,7 @@
         ],
         "hints": [
           "For each one, ask: could this really happen, exactly as the words say?",
-          "Can a heart really sink like a stone? Can clapping really be thunder?"
+          "Could you film it with a camera, just the way the words say it?"
         ],
         "praise": "Nice sorting. You can tell what is real and what paints a picture."
       },
@@ -134,9 +134,9 @@
         "type": "choose",
         "say": "The gym was so quiet you could hear a pin drop. What does that tell you?",
         "options": [
-          {"text": "Someone dropped a pin."},
+          {"text": "Someone had dropped a pin on the floor."},
           {"text": "The gym was completely silent."},
-          {"text": "The gym was very loud."}
+          {"text": "The gym was full of loud little noises."}
         ],
         "answer": 1,
         "hints": [
@@ -149,9 +149,9 @@
         "type": "choose",
         "say": "Eli froze on stage. In this story, what does froze mean?",
         "options": [
-          {"text": "He turned into ice."},
-          {"text": "He felt very cold."},
-          {"text": "He stopped and could not move or speak."}
+          {"text": "He turned into a big block of ice."},
+          {"text": "He felt very cold in his costume."},
+          {"text": "He got stuck and couldn't speak."}
         ],
         "answer": 2,
         "hints": [
@@ -164,9 +164,9 @@
         "type": "choose",
         "say": "Dad says, You brought the house down! What does he mean?",
         "options": [
-          {"text": "The show was a big hit, and everyone loved it."},
-          {"text": "Eli broke something at home."},
-          {"text": "The gym roof fell in."}
+          {"text": "The show was a big hit with everyone."},
+          {"text": "Eli broke something big at home."},
+          {"text": "The roof of the gym fell in."}
         ],
         "answer": 0,
         "hints": [

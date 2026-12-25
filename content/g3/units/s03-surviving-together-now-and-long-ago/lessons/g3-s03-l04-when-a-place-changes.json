@@ -71,14 +71,14 @@
         "say": "A road cuts a forest off from the only river. What is the biggest problem for the deer?",
         "options": [{ "text": "They can't safely reach water" }, { "text": "The cars are noisy" }, { "text": "There are too many trees" }],
         "answer": 0,
-        "hints": ["What do deer need every day?", "The river is on the other side now."]
+        "hints": ["What do deer need every day?", "What is on the other side of the road?"]
       },
       {
         "type": "choose",
         "say": "A fence stops every deer from being hit. What does it also do?",
-        "options": [{ "text": "It gives them more food" }, { "text": "It makes the cars slower" }, { "text": "It keeps them from the other side" }],
+        "options": [{ "text": "It gives them more grass to eat" }, { "text": "It makes the cars go more slowly" }, { "text": "It keeps them from the other side" }],
         "answer": 2,
-        "hints": ["Think about where the deer want to go.", "A wall that keeps you safe can also keep you out."]
+        "hints": ["Think about where the deer want to go.", "What did the deer do in this place before there was a fence?"]
       },
       {
         "type": "sort",
@@ -97,7 +97,7 @@
         "say": "A new animal bridge was finished last month, and no bears have used it. What should people do?",
         "options": [{ "text": "Take it down" }, { "text": "Keep watching for a few years" }, { "text": "Build a second bridge right away" }],
         "answer": 1,
-        "hints": ["Would you trust something strange right away?", "Some wary animals need years to get used to it."]
+        "hints": ["Would you trust something strange right away?", "How long did it take the grizzlies in Banff?"]
       },
       {
         "type": "choose",
@@ -109,9 +109,9 @@
       {
         "type": "choose",
         "say": "What is the best way to find out if nest boxes help the birds?",
-        "options": [{ "text": "Ask if the boxes look nice" }, { "text": "Put up one box and guess" }, { "text": "Count the nests before and after" }],
+        "options": [{ "text": "Ask people if the boxes look nice" }, { "text": "Put up one box and guess" }, { "text": "Count the nests before and after" }],
         "answer": 2,
-        "hints": ["What would be evidence that it worked?", "You need something to compare with."]
+        "hints": ["What would be evidence that it worked?", "How would you know what it was like without the boxes?"]
       },
       { "type": "done", "say": "You can judge a plan like a scientist!", "offscreen": "Find a place near you that has changed. Who lives there now, and who used to?" }
     ]

@@ -79,7 +79,7 @@
         "say": "Which word means to heat before?",
         "options": [{"text": "reheat"}, {"text": "overheat"}, {"text": "preheat"}],
         "answer": 2,
-        "hints": ["All three end in heat. Look only at the prefixes. Which prefix means before?", "Re means again, and over means too much. Which prefix is left?"]
+        "hints": ["All three end in heat. Look only at the prefixes. Which prefix means before?", "Re means again. What does over mean? What does pre mean, as in preschool?"]
       },
       {
         "type": "sort",
@@ -114,14 +114,14 @@
         "say": "Which word means the middle of the night?",
         "options": [{"text": "overnight"}, {"text": "midnight"}, {"text": "tonight"}],
         "answer": 1,
-        "hints": ["Which prefix means middle?", "Overnight means all through the night, and tonight means this night. What is left?"]
+        "hints": ["Which prefix means middle?", "Think of the word midday. When in the day is it?"]
       },
       {
         "type": "choose",
         "say": "In which word is un NOT a prefix?",
         "options": [{"text": "unlock"}, {"text": "unpack"}, {"text": "uncle"}],
         "answer": 2,
-        "hints": ["Cover un in each word. Is a real word left?", "Lock and pack are real words. Cover un in the first word. Is cle a word?"]
+        "hints": ["Cover un in each word. Is a real word left?", "When you cover un, does the part that is left mean the opposite of the whole word?"]
       },
       {
         "type": "build-word",

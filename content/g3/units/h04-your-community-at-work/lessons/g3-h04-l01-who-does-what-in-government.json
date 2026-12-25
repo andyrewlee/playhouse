@@ -73,7 +73,7 @@
         "say": "Who takes care of it?",
         "bins": [{ "text": "Town or county" }, { "text": "State" }, { "text": "Country" }],
         "items": [{"text": "a driver's license", "bin": 1}, {"text": "printing dollar bills", "bin": 2}, {"text": "lending books at the town library", "bin": 0}, {"text": "running the army", "bin": 2}, {"text": "picking up the trash", "bin": 0}],
-        "hints": ["How far does each one reach? A driver's license has the name of your state on it.", "Would you want different money in every town?"]
+        "hints": ["How far does each one reach: one town, one state or everybody?", "Would you want different money in every town?"]
       },
       {
         "type": "place",
@@ -93,7 +93,7 @@
       {
         "type": "choose",
         "say": "Why is power split into three branches?",
-        "options": [{ "text": "So that no one person can do whatever they like" }, { "text": "So that everything goes faster" }, { "text": "So that there is less work to do" }],
+        "options": [{ "text": "So that no one person has all the power" }, { "text": "So that laws can be made much faster" }, { "text": "So that there is less work for everyone" }],
         "answer": 0,
         "hints": ["Remember the cookie jar. What if one person had all three jobs?", "It can be slow. What do we get in return?"]
       },

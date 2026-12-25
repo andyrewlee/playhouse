@@ -78,44 +78,44 @@
       {
         "type": "choose",
         "say": "Which reading would make the most engaging recording of a poem?",
-        "options": [{"text": "Reading every word in the same flat voice"}, {"text": "Reading as fast as you can"}, {"text": "Reading smoothly, with expression, at a pace listeners can follow"}],
+        "options": [{"text": "Reading each word in the same calm, flat voice"}, {"text": "Reading it as fast as you can, with no mistakes"}, {"text": "Reading smoothly, with a voice that fits the words"}],
         "answer": 2,
         "hints": [
           "Engaging means listeners want to keep listening. Which reading sounds alive?",
-          "One is too flat and one is too fast. Which one is smooth and just right?"
+          "Think of The Rain Parade. How would you say splash? How would you say slow, slow, softer?"
         ],
         "praise": "Yes! Smooth reading with expression keeps listeners listening."
       },
       {
         "type": "choose",
         "say": "What should you do before you record a poem?",
-        "options": [{"text": "Practice reading it aloud two or three times."}, {"text": "Record it without looking at it first."}, {"text": "Read it silently once and start."}],
+        "options": [{"text": "Practice reading it aloud a few times."}, {"text": "Read it once in your head, then start."}, {"text": "Record it right away, while it is new."}],
         "answer": 0,
         "hints": [
           "Reading smoothly takes practice. Which choice gets your voice ready?",
-          "Which one has you read it out loud more than once?"
+          "What does your mouth need to get used to?"
         ],
         "praise": "Right. Practice out loud is how readers get smooth and sure."
       },
       {
         "type": "choose",
         "say": "Your recorded report says how many tomatoes, bowls of beans and carrots a garden grew. Which visual display would help listeners most?",
-        "options": [{"text": "A chart or bar graph of what the family picked"}, {"text": "A drawing of the family waving"}, {"text": "A page with every word of the report on it"}],
+        "options": [{"text": "A bar graph of what the family picked"}, {"text": "A drawing of the family in the garden"}, {"text": "A page with every word of the report"}],
         "answer": 0,
         "hints": [
           "A visual display should show something from the report. What is the report about?",
-          "Numbers are easier to see than to hear. Which choice shows the numbers?"
+          "The report has three numbers in it. What would help someone compare them?"
         ],
         "praise": "Yes. A chart lets listeners see the numbers they hear."
       },
       {
         "type": "choose",
         "say": "Your recording will be shared with family. What should you say at the start?",
-        "options": [{"text": "Your full name, your school and your street address"}, {"text": "Your first name and the title of your poem"}, {"text": "Your full name and the title of your poem"}],
+        "options": [{"text": "Your first name, your school and your poem's title"}, {"text": "Your first name and the title of your poem"}, {"text": "Your full name and the title of your poem"}],
         "answer": 1,
         "hints": [
           "Recordings can be passed on to other people. Which choice keeps private information private?",
-          "Full names, addresses, schools and passwords are private. Which one has none of those?"
+          "Could a stranger use it to find out who you are or where you go every day?"
         ],
         "praise": "Right. Your first name and the title are plenty, and a grown-up decides who hears it."
       },
@@ -133,7 +133,7 @@
         ],
         "hints": [
           "Would it make the recording easier or harder for a listener to hear and follow?",
-          "Noise, mumbling and rushing make words hard to hear. What about the others?"
+          "Close your eyes and imagine hearing it. Could you catch every word?"
         ]
       },
       {

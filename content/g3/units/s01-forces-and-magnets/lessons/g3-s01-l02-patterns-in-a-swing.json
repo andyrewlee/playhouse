@@ -93,14 +93,14 @@
         "say": "A 25 cm string gave 15 swings. A 45 cm string gave 11. What is the best guess for 35 cm?",
         "options": [{"text": "9"}, {"text": "17"}, {"text": "13"}],
         "answer": 2,
-        "hints": ["35 is between 25 and 45. Where should its count be?", "Look for a number between 11 and 15."]
+        "hints": ["35 is between 25 and 45. Where should its count be?", "35 is halfway between 25 and 45. What is halfway between the two counts?"]
       },
       {
         "type": "choose",
         "say": "A ball bounces 60 cm high, then 30, then 15. What will the next bounce be?",
         "options": [{ "text": "higher than 15 cm" }, { "text": "lower than 15 cm" }, { "text": "15 cm again" }],
         "answer": 1,
-        "hints": ["Are the bounces getting bigger or smaller?", "Each bounce is lower than the one before it."]
+        "hints": ["Are the bounces getting bigger or smaller?", "What happened from 60 to 30? What happened from 30 to 15?"]
       },
       {
         "type": "choose",

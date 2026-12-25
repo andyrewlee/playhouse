@@ -82,12 +82,12 @@
         "say": "Winslow wanted more people to come to Plymouth. How would his letter probably sound?",
         "options": [{ "text": "cheerful, with news of plenty of food" }, { "text": "full of warnings to stay away" }, { "text": "empty, with nothing about food" }],
         "answer": 0,
-        "hints": ["What would make a friend want to come?", "He wrote that they were far from want."]
+        "hints": ["What would make a friend want to come?", "If your town needed more people, what would you tell a friend about it?"]
       },
       {
         "type": "choose",
         "say": "The Wampanoag had agreed to help the English if they were attacked. Then they heard guns. What might they have thought?",
-        "options": [{ "text": "The guns have nothing to do with us" }, { "text": "The English don't need us now" }, { "text": "There could be trouble, so we should go and see" }],
+        "options": [{ "text": "Their guns have nothing to do with us at all" }, { "text": "They must not need our help anymore, then" }, { "text": "There could be trouble, so let's go and see" }],
         "answer": 2,
         "hints": ["What do guns often mean?", "What had they promised in the spring?"]
       },
@@ -102,14 +102,14 @@
       {
         "type": "choose",
         "say": "Winslow's letter doesn't say why the Wampanoag came. What should we do?",
-        "options": [{ "text": "Decide that they had no reason" }, { "text": "Look for other sources, and ask what Wampanoag people say" }, { "text": "Decide that the letter is a lie" }],
+        "options": [{ "text": "Decide that they must have had no reason" }, { "text": "Ask what Wampanoag people say about it" }, { "text": "Decide that the whole letter is a lie" }],
         "answer": 1,
         "hints": ["If one page leaves something out, where else can you look?", "Whose view is missing from the letter?"]
       },
       {
         "type": "choose",
         "say": "A Lakota winter count has one picture for each year, to keep the memories of the whole band. Who decided what to draw for Battiste Good's band?",
-        "options": [{ "text": "The people talked and agreed together" }, { "text": "One man chose all by himself" }, { "text": "It was picked by chance" }],
+        "options": [{ "text": "The people talked and agreed on it" }, { "text": "One man chose it all by himself" }, { "text": "It was picked by chance each year" }],
         "answer": 0,
         "hints": ["Whose memories was it meant to keep?", "Your family tried this. Did one person choose?"]
       },

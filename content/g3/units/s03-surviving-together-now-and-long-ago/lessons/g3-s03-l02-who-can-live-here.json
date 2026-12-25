@@ -71,7 +71,7 @@
         "say": "Three wet paper leaves sit in the sun. Which stays wet the longest?",
         "options": [{ "text": "the flat one" }, { "text": "the one rolled in waxed paper" }, { "text": "the one that is only rolled" }],
         "answer": 1,
-        "hints": ["Which one has the least part touching the air?", "Wax keeps water in, as a cactus's skin does."]
+        "hints": ["Which one has the least part touching the air?", "Water leaves where the air can reach it. Which leaf hides from the air best?"]
       },
       {
         "type": "sort",
@@ -83,12 +83,12 @@
           { "text": "a rat that gets water from seeds", "bin": 0 },
           { "text": "a water lily", "bin": 1 }
         ],
-        "hints": ["Where would each one get its water?", "Trout and water lilies need to be in water all the time."]
+        "hints": ["Where would each one get its water?", "What happens to something that lives in a pond if the pond is gone?"]
       },
       {
         "type": "choose",
         "say": "A frog's tadpoles need many months in water. Where in a desert could that frog live?",
-        "options": [{ "text": "anywhere it rains once" }, { "text": "nowhere at all" }, { "text": "only by a pool that never dries up" }],
+        "options": [{ "text": "anywhere that gets rain once a year" }, { "text": "nowhere, because it is too dry there" }, { "text": "only by a pool that never dries up" }],
         "answer": 2,
         "hints": ["How long does a puddle last in the desert?", "Its young need water for many months. Which spot has that?"]
       },
@@ -97,12 +97,12 @@
         "say": "A spadefoot toad spends most of the year deep underground. Why does that help it?",
         "options": [{ "text": "It is cooler and its skin doesn't dry out" }, { "text": "There is more sunlight there" }, { "text": "There is more water there to swim in" }],
         "answer": 0,
-        "hints": ["What does hot, dry air do to damp skin?", "Under the ground it is out of the sun and the dry air."]
+        "hints": ["What does hot, dry air do to damp skin?", "What would the air be like a few feet down, out of the sun?"]
       },
       {
         "type": "choose",
         "say": "A polar bear is taken to a hot desert. What would most likely happen?",
-        "options": [{ "text": "It would lose its fur and be fine" }, { "text": "It would get too hot and find no food it can hunt" }, { "text": "It would turn into a desert bear" }],
+        "options": [{ "text": "It would lose its fur and be fine" }, { "text": "It would get too hot and go hungry" }, { "text": "It would turn into a desert bear" }],
         "answer": 1,
         "hints": ["What is its thick fur good for?", "One bear can't change its body to fit a new place."]
       },

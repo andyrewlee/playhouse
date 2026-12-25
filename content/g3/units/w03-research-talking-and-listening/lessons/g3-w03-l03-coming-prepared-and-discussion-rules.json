@@ -76,18 +76,18 @@
       {
         "type": "choose",
         "say": "Your family will discuss a story tonight. Which shows you came prepared?",
-        "options": [{"text": "You read the story this afternoon and wrote a question on a sticky note."}, {"text": "You see the story for the first time at dinner."}, {"text": "You plan to read it while everyone is talking."}],
+        "options": [{"text": "You read it after lunch and wrote down a question."}, {"text": "You ask someone to tell you the story at dinner."}, {"text": "You plan to read it while everyone is talking."}],
         "answer": 0,
         "hints": [
           "Prepared means ready ahead of time. Which one did something before the discussion?",
-          "Which one read the story and has something to bring to the talk?"
+          "When the talk begins, who already has something to say about the story?"
         ],
         "praise": "Yes! Reading first and bringing a question means you have ideas to share."
       },
       {
         "type": "choose",
         "say": "You want to speak, but Dad is in the middle of a sentence. What is the respectful way to get a turn?",
-        "options": [{"text": "Talk louder than Dad."}, {"text": "Wait for him to finish, then say: Can I add something?"}, {"text": "Keep quiet and let your idea go."}],
+        "options": [{"text": "Say it a little louder than Dad, so he hears."}, {"text": "Wait for a pause, then ask if you can add to it."}, {"text": "Keep quiet all through dinner and let it go."}],
         "answer": 1,
         "hints": [
           "Our rules say one person speaks at a time. What should you do while someone is talking?",
@@ -115,18 +115,18 @@
       {
         "type": "choose",
         "say": "The topic is: Should Theo have told June that the pot cracked? Which comment stays on topic?",
-        "options": [{"text": "I think Theo was brave, because he told June even though he was scared."}, {"text": "Gold is my favorite color too. I have gold shoes."}, {"text": "My cousin made a clay dragon at camp."}],
+        "options": [{"text": "I think he was brave, because he was scared to tell her."}, {"text": "Gold is my favorite color too, and I have some gold shoes."}, {"text": "My cousin made a clay dragon at camp, and it broke too."}],
         "answer": 0,
         "hints": [
           "On topic means it is about the question everyone is talking about. Which one is about Theo and June?",
-          "Two comments are about something else. Which one answers the question about telling the truth?"
+          "Which one helps answer the question about telling June?"
         ],
         "praise": "Yes. It is about the topic and gives a reason."
       },
       {
         "type": "choose",
         "say": "You put a sticky note on the part where Theo almost hides the pot. How can you use it in the discussion?",
-        "options": [{"text": "Say what you think, and leave the note in the story."}, {"text": "Read that part aloud to show why Theo was tempted."}, {"text": "Read out every note you wrote, even the ones about other parts."}],
+        "options": [{"text": "Say what you think, and leave the note in the book."}, {"text": "Read that part aloud to show how hard it was for him."}, {"text": "Read out all your notes, even about other parts."}],
         "answer": 1,
         "hints": [
           "Why did you mark the part in the first place?",

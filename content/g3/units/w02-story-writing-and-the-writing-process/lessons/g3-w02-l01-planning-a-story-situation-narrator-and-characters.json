@@ -85,14 +85,14 @@
         "type": "choose",
         "say": "Which opening sets up a situation for the reader?",
         "options": [
-          {"text": "On the first night of camp, Jonah found out his tent was right next to a pond full of very loud frogs."},
+          {"text": "On the first night of camp, Jonah found out his tent was next to a pond full of loud frogs."},
           {"text": "This story is about some stuff that happened one time, and I think you will like it a lot."},
           {"text": "Then it fell in, and everybody screamed, and we all ran over to look at it."}
         ],
         "answer": 0,
         "hints": [
           "A situation tells who, where and what is going on. Which opening tells all three?",
-          "Which one names a character, a place and a problem?"
+          "After reading each one, could you draw a picture of who is there and where they are?"
         ],
         "praise": "Yes! It tells who (Jonah), where (camp) and what is going on (noisy frogs)."
       },
@@ -129,13 +129,13 @@
         "type": "choose",
         "say": "Ana's kite is stuck in a tree. Which event unfolds naturally from that problem?",
         "options": [
-          {"text": "Ana eats the sandwich that she packed for lunch."},
-          {"text": "Ana tugs the string gently to try to pull the kite loose."},
-          {"text": "Ana's friend gets a new bike with a silver bell."}
+          {"text": "Ana sits down on the grass and eats her lunch."},
+          {"text": "Ana tugs the string gently to pull it loose."},
+          {"text": "Ana's friend rides by on a new silver bike."}
         ],
         "answer": 1,
         "hints": [
-          "An event that unfolds naturally happens because of the problem. Which one is about the stuck kite?",
+          "An event that unfolds naturally happens because of the problem. What would you do if it were your kite?",
           "Try saying: The kite is stuck, so Ana... Which choice makes sense after so?"
         ],
         "praise": "Right. The kite is stuck, so Ana tugs the string. That event grows out of the problem."
@@ -151,7 +151,7 @@
         "answer": 2,
         "hints": [
           "A helpful question makes the writer think more about the story. Which one does that?",
-          "Which question is about the character and what they want?"
+          "Which answer would give you something new to put in the story?"
         ],
         "praise": "Yes. Answering that question gives your story a reason for everything the character does."
       },

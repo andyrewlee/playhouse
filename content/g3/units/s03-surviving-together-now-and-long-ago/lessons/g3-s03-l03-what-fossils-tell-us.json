@@ -69,7 +69,7 @@
         "say": "You find fossils of sea urchins, a sea turtle and shark teeth in the rock of a dry field. What was this place long ago?",
         "options": [{ "text": "a desert" }, { "text": "a forest" }, { "text": "a sea" }],
         "answer": 2,
-        "hints": ["Where do all three of these live?", "Sea urchins, sea turtles and sharks need salt water."]
+        "hints": ["Where do all three of these live?", "Picture each one alive. What is all around it?"]
       },
       {
         "type": "sort",
@@ -81,14 +81,14 @@
           { "text": "starfish", "bin": 0 },
           { "text": "wolf paw prints", "bin": 1 }
         ],
-        "hints": ["Where would this living thing have been when it left its mark?", "Trees put down roots in soil. Sharks need the sea."]
+        "hints": ["Where would this living thing have been when it left its mark?", "Could it have lived in this spot if there were deep water on top?"]
       },
       {
         "type": "choose",
         "say": "Rock lies in three layers that have never been moved. Which layer is the oldest?",
         "options": [{ "text": "the top one" }, { "text": "the bottom one" }, { "text": "they are all the same age" }],
         "answer": 1,
-        "hints": ["Drop papers on a table one by one. Which got there first?", "New layers settle on top of old ones."]
+        "hints": ["Drop papers on a table one by one. Which got there first?", "Which paper is at the bottom of the pile?"]
       },
       {
         "type": "choose",
@@ -100,16 +100,16 @@
       {
         "type": "choose",
         "say": "Whale fossils were found in a desert in Egypt. What is the best explanation?",
-        "options": [{ "text": "The desert was once under a sea" }, { "text": "The whales walked there" }, { "text": "People carried them there" }],
+        "options": [{ "text": "The desert was once under a sea" }, { "text": "The whales walked there to find food" }, { "text": "People carried them there long ago" }],
         "answer": 0,
-        "hints": ["Sharks and sea turtles were found in the same rocks. What does that add?", "Hundreds of sea animals in one place means the sea was there."]
+        "hints": ["Sharks and sea turtles were found in the same rocks. What does that add?", "Could people, or one big storm, put hundreds of whales in one valley?"]
       },
       {
         "type": "choose",
         "say": "Someone finds one shell in a park. What should they do before saying it was once a sea?",
-        "options": [{ "text": "Nothing, one shell proves it" }, { "text": "Look for more sea fossils in the rock itself" }, { "text": "Ask a friend if they think so too" }],
+        "options": [{ "text": "Nothing, because one shell proves it was" }, { "text": "Look for more sea fossils in the rock" }, { "text": "Ask some friends if they think so too" }],
         "answer": 1,
-        "hints": ["How else could one shell get to a park?", "Many clues are stronger than one."]
+        "hints": ["How else could one shell get to a park?", "What would make you much surer?"]
       },
       { "type": "done", "say": "You can read stories written in stone!", "offscreen": "Find a print outside, such as a paw print or a leaf in the concrete. Say what it tells you, and what it can't." }
     ]

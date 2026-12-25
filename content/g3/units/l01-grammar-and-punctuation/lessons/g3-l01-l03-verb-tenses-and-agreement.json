@@ -83,7 +83,7 @@
         "say": "Yesterday Jada ___ across the pool.",
         "options": [{"text": "swam"}, {"text": "swimmed"}, {"text": "will swim"}],
         "answer": 0,
-        "hints": ["Yesterday tells you the time. Will swim is about the future, so it can't be that one.", "Swim is irregular: it changes its vowel instead of adding -ed, like sing and sang."]
+        "hints": ["Yesterday tells you the time. Has this happened already, or is it still to come?", "Swim is irregular: it changes its vowel instead of adding -ed, like sing and sang."]
       },
       {
         "type": "choose",
@@ -97,19 +97,19 @@
         "say": "Past, present or future? Sort the verbs.",
         "bins": [{"text": "Past"}, {"text": "Present"}, {"text": "Future"}],
         "items": [{"text": "thought", "bin": 0}, {"text": "brings", "bin": 1}, {"text": "will catch", "bin": 2}, {"text": "wrote", "bin": 0}, {"text": "takes", "bin": 1}, {"text": "will sing", "bin": 2}],
-        "hints": ["Put yesterday, today or tomorrow in front of each verb. Which one sounds right?", "Words with will are about the future. Words like thought and wrote are irregular past verbs."]
+        "hints": ["Put yesterday, today or tomorrow in front of each verb. Which one sounds right?", "Is there a helper word in front? If not, would you say it about last week or about every day?"]
       },
       {
         "type": "choose",
         "say": "Which verb agrees? The dogs ___ at the mail carrier every day.",
-        "options": [{"text": "bark"}, {"text": "barks"}],
+        "options": [{"text": "bark"}, {"text": "barks"}, {"text": "barking"}],
         "answer": 0,
         "hints": ["Is the subject one dog, or more than one?", "One dog barks. What do two dogs do?"]
       },
       {
         "type": "choose",
         "say": "Which verb agrees? My box of crayons ___ on the shelf.",
-        "options": [{"text": "are"}, {"text": "is"}],
+        "options": [{"text": "are"}, {"text": "is"}, {"text": "were"}],
         "answer": 1,
         "hints": ["What is on the shelf: the box, or the crayons inside it?", "The subject is the box, and there is only one box. Which verb goes with one?"]
       },
