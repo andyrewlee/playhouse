@@ -1060,7 +1060,7 @@
     },
     {
       "id": "g7-ready-176",
-      "prompt": "A party room costs $75, plus $8.50 for each guest. The most the family can spend is $250. A. Write an inequality for the number of guests, g, and solve it. B. Ed says, 'It comes to about 20.6, and that rounds to 21 guests.' Is Ed right? Prove it. C. The room drops to $60. How many more guests can they invite now?",
+      "prompt": "A party room costs $75, plus $8.50 for each guest. The most the family can spend is $250. A. Write an inequality for the number of guests, g, and solve it. B. Ed wants to invite 21 guests and says, 'That's close enough.' Is Ed right? Prove it. C. The room drops to $60. How many more guests can they invite now?",
       "lookFor": "A: 75 + 8.50g ≤ 250, so 8.50g ≤ 175 and g ≤ about 20.6. That is 20 guests at most. B: No. 21 guests cost 75 + 178.50 = $253.50, which is too much. Here you round down, whatever the decimal is. C: 8.50g ≤ 190 gives about 22.4, so 22 guests: 2 more.",
       "ifNotYet": "Go back to Grade 7 unit M06, lesson 6 (Inequalities in real problems). Plan a real party with a limit, write the inequality, and test the last whole number that works and the first one that doesn't.",
       "standards": [

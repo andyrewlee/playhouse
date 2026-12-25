@@ -508,7 +508,7 @@ Part B: In The Card in the Window, what does Rose mean when she says "July ate i
 
 **5.** The Card in the Window and The Machine That Makes Cold both tell how electric refrigerators changed life. Write one thing that both texts tell you. Then write one thing that only Rose could tell you, and say why.
 
-**6.** Tudor's ice melted in Martinique in 1806, but his ice reached India in 1833. Why did it work the second time? Use two details from The Ice Harvest. Write two or three sentences.
+**6.** Tudor's ice melted in Martinique in 1806, but his ice reached India in 1833. Why did it work this time? Use two details from The Ice Harvest. Write two or three sentences.
 
 ### Your Writing Task
 

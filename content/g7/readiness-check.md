@@ -149,11 +149,11 @@ These were written for this guide. Students didn't write them.
 >
 > Money comes first, since it is what the council has to vote on. According to the town engineer's report, repairs would cost $1.9 million, and the town would pay another $40,000 every year to look after the dam. Removal would cost $2.6 million once. Repair looks cheaper by $700,000, but at $40,000 a year that difference is gone in less than eighteen years. After that, the repaired dam goes on costing money, and the missing one does not.
 >
-> Safety is the second reason. The engineer rates the dam "poor" and says that 60 homes stand below it. A repaired dam is a safer dam, but it still has to be watched forever. A dam that is gone cannot break.
+> Safety is the second reason. State inspectors rate the dam "poor," and the engineer says that water could reach 60 homes if it failed. A repaired dam is a safer dam, but it still has to be watched forever. A dam that is gone cannot break.
 >
 > The brook would gain the most. "A River Runs Free" describes how fish returned to the Kennebec River in Maine after the Edwards Dam came out in 1999. Harlow is a much smaller place, so we should not expect millions of fish. Still, the engineer found that 22 miles of stream lie above our dam, and today no fish from the sea can reach any of them.
 >
-> Ruth Adeyemi, who writes in "Keep the Pond," is right that something real would be lost. Four generations have skated on Mill Pond, and no report can put a price on that. A pond held up by a failing wall, however, was never going to last by itself. The town could honor it by building a riverside path and saving the old mill wheel, so that people still have a reason to meet at the water.
+> Ruth Adeyemi, who writes in "Keep the Pond," is right that something real would be lost. Four generations have skated on Mill Pond, and no report can put a price on that. A pond held up by a failing wall, however, was never going to last by itself. The town could honor it by building a riverside path and putting up a sign about the old mill, so that people still have a reason to meet at the water.
 >
 > The people who built the dam in 1874 did what their town needed. We should do the same for ours, and let the brook go by.
 
@@ -479,7 +479,7 @@ D. The side of a square and its perimeter.
 
 A. Write an inequality for the number of guests, g, and solve it.
 
-B. Ed says, 'It comes to about 20.6, and that rounds to 21 guests.' Is Ed right? Prove it.
+B. Ed wants to invite 21 guests and says, 'That's close enough.' Is Ed right? Prove it.
 
 C. The room drops to $60. How many more guests can they invite now?
 

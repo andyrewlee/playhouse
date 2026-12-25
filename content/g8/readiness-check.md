@@ -153,7 +153,7 @@ These were written for this guide. Students didn't write them.
 >
 > No one can promise that Fairmont will see what Chicago saw. As "The Price of a Late Book" warns, libraries with good news are the ones that tell it. That is a reason to count carefully for a year, not a reason to wait. The board should end the fines, measure what happens, and welcome 2,300 of its neighbors back.
 
-**Why.** The claim is exact, and every paragraph serves it. It uses four of the five sources, names them, does the subtraction the memo leaves out, and says what each number means. It gives the other side its best point, agrees with part of it and answers the rest. It admits what the evidence can't prove.
+**Why.** The claim is exact, and every paragraph serves it. It uses three of the five sources, names them, does the subtraction the memo leaves out, and says what each number means. It gives the other side its best point, agrees with part of it and answers the rest. It admits what the evidence can't prove.
 
 #### Sample B: claim 3, evidence 2, sentences 2
 

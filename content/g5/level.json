@@ -923,7 +923,7 @@
     },
     {
       "id": "g5-ready-163",
-      "prompt": "Cam writes four and six hundredths as 4.006. Then Cam says, '4.006 is greater than 4.05, because 6 is greater than 5.' A. Write four and six hundredths correctly. B. Is Cam right that 4.006 is greater than 4.05? Explain with place value. C. The digit 6 is in 4.06 and in 4.006. How many times as much is it worth in 4.06?",
+      "prompt": "Cam writes four and six hundredths as 4.006. Then Cam says, '4.006 is greater than 4.05, because 6 is greater than 5.' A. Write four and six hundredths correctly. B. Is Cam right that 4.006 is greater than 4.05? Explain with place value. C. The digit 6 is in 5.06 and in 5.006. How many times as much is it worth in 5.06?",
       "lookFor": "A: 4.06. B: No. Both have 4 ones and 0 tenths. 4.05 has 5 hundredths and 4.006 has 0 hundredths, so 4.05 is greater. Cam compared the last digits without looking at their places. C: 10 times as much: 6 hundredths and 6 thousandths.",
       "ifNotYet": "Go back to Grade 5 unit M02, lessons 4 and 5 (Reading and writing thousandths; Comparing decimals to thousandths). Write each number in a place-value chart, one digit in a box, and compare from the left.",
       "standards": [
@@ -954,8 +954,8 @@
     },
     {
       "id": "g5-ready-166",
-      "prompt": "A cook makes 3 gallons of soup. One serving is 1/3 quart. A. How many servings is that? B. A helper says, '12 ÷ 1/3 is 4, because dividing makes a number smaller.' What would you tell the helper? C. Two children share one serving equally. What fraction of a quart does each one get?",
-      "lookFor": "A: 3 gallons = 12 quarts, and 12 ÷ 1/3 = 36 servings. B: 12 ÷ 1/3 asks how many thirds fit in 12. There are 3 in every quart, so there are 36, more than 12. 12 ÷ 3 is 4: the helper divided by 3, not by 1/3. C: 1/3 ÷ 2 = 1/6 quart.",
+      "prompt": "A cook makes 3 gallons of soup. One serving is 1/3 quart. A. How many servings is that? B. A helper says, '6 ÷ 1/3 is 2, because dividing makes a number smaller.' What would you tell the helper? C. Two children share one serving equally. What fraction of a quart does each one get?",
+      "lookFor": "A: 3 gallons = 12 quarts, and 12 ÷ 1/3 = 36 servings. B: 6 ÷ 1/3 asks how many thirds fit in 6. There are 3 in every 1, so there are 18, more than 6. 6 ÷ 3 is 2: the helper divided by 3, not by 1/3. C: 1/3 ÷ 2 = 1/6 quart.",
       "ifNotYet": "Go back to Grade 5 unit M07, lessons 4 and 6 (Divide a whole number by a unit fraction; How many servings story problems) and unit M08, lesson 2 (Customary conversions with fractions and leftovers). Pour water into a 1/3-cup measure and count how many fill 2 cups. Guess first.",
       "standards": [
         "5.MD.A.1",
@@ -1007,7 +1007,7 @@
     },
     {
       "id": "g5-ready-171",
-      "prompt": "On their own, in writing. Question 2: 'What two things does the writer compare in the glow of a city drowns out the stars, and what does drowns out mean here? What does glare mean in Why We Light the Streets?'",
+      "prompt": "On their own, in writing. Question 2: 'What two things does the writer compare in Just as a loud party can drown out a quiet song, the glow of a city drowns out the stars, and what does drowns out mean here? What does glare mean in Why We Light the Streets?'",
       "lookFor": "Part A: a loud party that hides a quiet song, and city light that hides the stars. Drowns out means covers up something weaker so nobody can notice it. Part B: D, a strong light that makes it hard to see. The clue is that it shines straight into a driver's eyes and makes it harder to see a person. One part right is Getting there.",
       "ifNotYet": "Go back to unit L02, lesson 1 (Context clues: cause and effect and comparisons) and lesson 4 (Similes and metaphors in context). When you meet a comparison in a book, stop and say the two things and what they share.",
       "standards": [

@@ -148,7 +148,7 @@ These were written for this guide. Children didn't write them.
 >
 > Another reason is money. According to the report on the Alder Falls test, dimming would save the town about $18,000 a year. That is one fifth of what it pays for streetlights now. The town could use that money for something people are awake to enjoy.
 >
-> Some people worry about safety, and they have a point. "Why We Light the Streets" says that lights at intersections cut crashes that hurt people by about 27 percent. That is exactly why I would leave the corners bright. It also says that serious crime went down in New York when very bright lights were added, but those lights were much brighter than a normal streetlight, so we can't be sure what a normal one does. In our own town's test, there were two crashes before and two crashes during the dimming. The test was only three months long, so the town should keep counting.
+> Some people worry about safety, and they have a point. "Why We Light the Streets" says that lights at intersections cut crashes there at night by about a third. That is exactly why I would leave the corners bright. It also says that serious crime went down in New York when very bright lights were added, but those lights were much brighter than a normal streetlight, so we can't be sure what a normal one does. In our own town's test, there were two crashes before and two crashes during the dimming. The test was only three months long, so the town should keep counting.
 >
 > We don't have to choose between a safe town and a dark sky. If we put the light where people need it, we can have both, and maybe we will look up and see something we have been missing.
 
@@ -473,7 +473,7 @@ A. Write four and six hundredths correctly.
 
 B. Is Cam right that 4.006 is greater than 4.05? Explain with place value.
 
-C. The digit 6 is in 4.06 and in 4.006. How many times as much is it worth in 4.06?
+C. The digit 6 is in 5.06 and in 5.006. How many times as much is it worth in 5.06?
 
 **164.** A box is 10 inches long, 6 inches wide and 4 inches tall inside. Kai is filling it with 1-inch cubes. The bottom layer is full, and the second layer is half full.
 
@@ -497,7 +497,7 @@ D. Put one pair of parentheses in 4 + 8 × 3 − 1 so that it equals 35.
 
 A. How many servings is that?
 
-B. A helper says, '12 ÷ 1/3 is 4, because dividing makes a number smaller.' What would you tell the helper?
+B. A helper says, '6 ÷ 1/3 is 2, because dividing makes a number smaller.' What would you tell the helper?
 
 C. Two children share one serving equally. What fraction of a quart does each one get?
 
@@ -559,7 +559,7 @@ On a clear night, people in the middle of Flagstaff can still look up and see th
 
 Imagine walking home through a town three hundred years ago. After sunset, most streets were black. People carried lanterns, or paid a boy with a torch to walk in front of them, and they watched for holes, puddles and thieves. When cities began to put up lamps, first with oil, then with gas and finally with electricity, people were delighted. A lighted street stayed alive after dark. Shops could stay open, and neighbors could visit one another.
 
-Light still does important work at night. The first job is to keep people from being hurt. Drivers can't avoid what they can't see. Engineers who study roads have found that putting lights at intersections, the places where roads cross, cuts crashes that injure people by about 27 percent.
+Light still does important work at night. The first job is to keep people from being hurt. Drivers can't avoid what they can't see. Engineers who study roads have found that putting lights at intersections, the places where roads cross, cuts crashes there at night by about a third.
 
 #### Does Light Stop Crime?
 
@@ -614,7 +614,7 @@ Part B: Which **two** details best support that main idea?
 - D. Bright buildings can pull songbirds off course, and they fly into the glass.
 - E. Flagstaff was named the first International Dark Sky City in 2001.
 
-**2.** Part A: The text says "the glow of a city drowns out the stars." What two things does the writer compare in that sentence, and what does "drowns out" mean here?
+**2.** Part A: The text says, "Just as a loud party can drown out a quiet song, the glow of a city drowns out the stars." What two things does the writer compare in that sentence, and what does "drowns out" mean here?
 
 Part B: In Why We Light the Streets, what does **glare** mean?
 
