@@ -12,6 +12,7 @@ In grade 7 your child gathered several pieces of evidence. Grade 8 asks which pi
 
 About 15 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-r01-l01-cards-to-cut.pdf), or write them by hand.
 - Read Sunday Crossword yourself and decide which single sentence best shows what is happening to Grandma Bea.
 - Print the story from the practice page. Its paragraphs are numbered 1 to 21.
 - Before your child comes in, set three clues to where you went this morning on the table: a damp umbrella, a grocery receipt showing the store and time, and shoes with dirt on them. Swap in what you have, but make one clue clearly the best.

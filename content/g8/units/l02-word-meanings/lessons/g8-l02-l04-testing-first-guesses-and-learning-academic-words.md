@@ -12,6 +12,7 @@ Grade 8 texts set traps for a confident guess: a word your child knows from one 
 
 About 12 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-l02-l04-cards-to-cut.pdf), or write them by hand.
 - Print or copy the reading passage below. It's on the practice page, paragraphs numbered.
 - Draw a guess-and-test chart with six columns: Word, My first guess, Beans bet (1 to 5), Clue I used, Pass or Fail, Final meaning. Leave six rows.
 - About 30 dried beans or coins: 15 for your child, the rest for the bank.

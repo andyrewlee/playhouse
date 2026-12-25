@@ -9,8 +9,9 @@ In Grade 7 your child backed a point with several pieces of evidence. Grade 8 as
 
 ## Prep
 
-About 10 minutes.
+About 3 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-r02-l01-cards-to-cut.pdf), or write them by hand.
 - Read The Blast in the Forest yourself and print a copy your child can mark up. It's on the practice page, paragraphs numbered. (5 min)
 - Just before the lesson, eat a cookie or cracker in the kitchen and leave three true clues behind: crumbs on your own sleeve, the open package on the counter, and your mug beside it. (2 min)
 - Write these four quotes on index cards, one per card: "a ball of fire streak across the sky"; "There was no crater"; "at the very center, many trees were still standing. Their branches had been torn away"; "Kulik believed a giant iron meteorite had crashed there." (2 min)

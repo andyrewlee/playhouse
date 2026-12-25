@@ -10,8 +10,9 @@ Tracing paper is good for seeing a move, but it can't tell a computer what to do
 
 ## Prep
 
-About 10 minutes.
+About 5 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m08-l03-cards-to-cut.pdf), or write them by hand.
 - On grid paper, draw x- and y-axes crossing near the middle, numbered from −8 to 8. Make three copies.
 - On card stock or a cereal box, draw and cut out a right triangle with legs (the two sides that make the square corner) of 3 and 4 grid squares (its long side is 5). This is the "game piece".
 - On the first grid, draw triangle JKL with corners J(1, 2), K(4, 2) and L(1, 6), the same size as the cutout.

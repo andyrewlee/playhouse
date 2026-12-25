@@ -10,8 +10,9 @@ In grade 7 your child used transitions to show order and signal shifts in time a
 
 ## Prep
 
-About 10 minutes.
+About 6 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-w02-l04-cards-to-cut.pdf), or write them by hand.
 - Make transition cards from index cards in three colors. Order: first, next, after that, by noon, as soon as the bell rang, finally. Shift: three years earlier, when I was six, back in the kitchen, meanwhile across town, years later, that same night. Relate: because of that, so, unlike the last time, even so, just as, from then on.
 - A piece of string or yarn about 1 meter long, and 8 sticky notes.
 - Write the four Inventory endings from Step 5 on four index cards labeled a to d.

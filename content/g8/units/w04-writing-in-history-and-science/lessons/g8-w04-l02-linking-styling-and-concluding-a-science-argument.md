@@ -10,8 +10,9 @@ A science argument can have the right numbers and still lose its reader. If the 
 
 ## Prep
 
-About 10 minutes.
+About 5 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-w04-l02-cards-to-cut.pdf), or write them by hand.
 - Copy or print the fact sheet and Jordan's draft below. The practice page under Printables has the fact sheet.
 - If you have them, set out one incandescent bulb and one LED bulb, or their boxes, unplugged, so your child can read the watts and hours printed on them.
 - Write each of these on its own sticky note: According to, This means, Because, Admittedly, Even though, However, As a result, For example, In short, Over the bulb's life.

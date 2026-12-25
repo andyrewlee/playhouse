@@ -10,8 +10,9 @@ Most graphs your child will see, in the news, a science lab or a fitness app, co
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m07-l04-cards-to-cut.pdf), or write them by hand.
 - On grid paper, draw the drone graph: the x-axis "minutes" numbered 0 to 10, the y-axis "height in meters" numbered 0 to 50 by 5s, and straight segments joining (0, 0), (2, 40), (5, 40), (6, 10) and (10, 0). Cover both axis labels with sticky notes.
 - On a door frame or wall, put a strip of masking tape about 50 cm long, straight up and down, where your child can reach all of it. Mark it every 10 cm as 0, 10, 20, 30, 40 and 50 "meters". A small toy is the drone.
 - On a second grid, plot the cocoa data, with minutes on the x-axis (0 to 20) and temperature in degrees Celsius on the y-axis (0 to 80): (0, 80), (5, 60), (10, 47), (15, 39), (20, 34). Join the points with a smooth curve.

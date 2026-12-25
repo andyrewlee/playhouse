@@ -23,8 +23,9 @@ The word **deliberate** means to talk something over with care before deciding. 
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-h04-l02-cards-to-cut.pdf), or write them by hand.
 - Copy the table of nine voters from Day 1, Step 3.
 - Choose a real family decision with three or more options, one you can carry out this week.
 - 12 slips, 9 coins or counters, paper, a pencil.

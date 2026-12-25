@@ -1,0 +1,23 @@
+# Four rules, odd one out | cols=2
+A (x, y) → (x + 3, y)
+B (x, y) → (x, y − 2)
+C (x, y) → (−x, y)
+D (x, y) → (x + 1, y + 1)
+# Two rules for triangle JKL | cols=2
+(x, y) → (x + 4, y)
+(x, y) → (x − 1, y − 6)
+# Sixteen for the game | cols=4 tag=★
+(x + 3, y)
+(x − 3, y)
+(x, y + 3)
+(x, y − 3)
+(x + 2, y + 2)
+(x − 2, y − 2)
+(x + 4, y − 1)
+(x − 1, y + 4)
+(x + 1, y − 4)
+(x − 4, y + 1)
+(x + 5, y + 5)
+(x − 5, y − 5)
+(x, −y) *2
+(−x, y) *2

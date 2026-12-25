@@ -10,8 +10,9 @@ In grade 7 your child wrote dialogue with subtext and learned to shrink and stre
 
 ## Prep
 
-About 8 minutes.
+About 4 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-w02-l02-cards-to-cut.pdf), or write them by hand.
 - Print Inventory (below) in large type.
 - Find one old thing in a drawer or closet that someone in the house has kept for years: a baby shoe, an old team shirt, a birthday card. Hide it in a shoebox with the lid on.
 - A ruler, a strip of paper about 30 centimeters long, a phone stopwatch, and highlighters or colored pencils in four colors.

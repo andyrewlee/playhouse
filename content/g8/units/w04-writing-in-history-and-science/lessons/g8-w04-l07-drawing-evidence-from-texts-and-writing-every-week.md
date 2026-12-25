@@ -10,8 +10,9 @@ In high school history and science, almost every piece of writing starts from a 
 
 ## Prep
 
-About 12 minutes.
+About 10 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-w04-l07-cards-to-cut.pdf), or write them by hand.
 - Copy or print the reading passage. It's on the practice page, paragraphs numbered.
 - Draw a simple map for the hook on a sheet of paper (this is a map drawn for this lesson, not Snow's real map): a grid of six streets, a small X labeled Pump A near the middle, a second X labeled Pump B near one corner, and a square labeled Brewery one block from Pump A. Draw about 30 dots (one dot for each death) bunched around Pump A, two dots near Pump B and none inside the brewery square.
 - Highlighters in two colors, lined paper, a pencil, a timer.

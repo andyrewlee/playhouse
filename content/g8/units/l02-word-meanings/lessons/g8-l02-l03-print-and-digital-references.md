@@ -10,8 +10,9 @@ Sometimes a good guess isn't enough: your child has to say the word in a present
 
 ## Prep
 
-About 12 minutes.
+About 4 minutes if you print the cards, 15 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-l02-l03-cards-to-cut.pdf), or write them by hand.
 - Copy four entries onto index cards, one per card:
   - **attribute** (noun) AT-ruh-byoot: 1. a quality or feature that someone or something has. (verb) uh-TRIB-yoot; attributed, attributing: 1. to say that something is caused by a certain thing or person. 2. to say that someone wrote or made something. *Word history: from Latin ad- (to) and tribuere (to give).*
   - **entrance** (noun) EN-truhns: 1. a door, gate or other way in. 2. the act of coming in. (verb) en-TRANS; entranced, entrancing: to fill someone with wonder and delight, so they can't look away.

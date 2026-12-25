@@ -10,8 +10,9 @@ In grade 7 your child chose first or third person and tested events with "Who ch
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-w02-l01-cards-to-cut.pdf), or write them by hand.
 - Print Swarm (below) in large type.
 - For the hook, lay a house key, a phone and a sticky note reading "Back by 4. Don't panic. N." on the table.
 - Fold 8 index cards the long way so they stand like tents. Write one Swarm event on each of 7: "Nana doesn't add the box", "Hive 2 swarms at 2:15", "Kai calls Nana: voicemail", "Mr. Dale threatens the spray", "Kai gets the spare box and veil", "Kai shakes the branch", "The fanners call the bees in". On the eighth: "A neighbor's dog barks at a squirrel."

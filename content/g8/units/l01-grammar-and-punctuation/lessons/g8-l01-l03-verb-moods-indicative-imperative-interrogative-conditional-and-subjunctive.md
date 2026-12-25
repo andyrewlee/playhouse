@@ -10,8 +10,9 @@ Mood is how a writer tells the reader, "This is real," "Do this," "I'm asking," 
 
 ## Prep
 
-About 10 minutes.
+About 6 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-l01-l03-cards-to-cut.pdf), or write them by hand.
 - Five slips of paper for Step 1, each a message in a pretend family group chat: "Pizza's here." "Grab plates, everyone." "Who wants the last slice?" "We could order two next time." "I wish every night were pizza night."
 - Five paper cups, each with a sticky note: Indicative, Imperative, Interrogative, Conditional, Subjunctive.
 - Four index cards for Step 3, each with a choice in brackets: "If it [is / were] raining tomorrow, we [will / would] drive to practice." "If there [was / were] a pizza in the fridge right now, I [will / would] eat it." "If I [was / were] older than you, I [will / would] make the rules." "If the dog [was / were] able to talk, it [will / would] ask for bacon."

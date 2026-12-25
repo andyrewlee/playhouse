@@ -12,6 +12,7 @@ Square roots and cube roots answer real questions backward: a square garden has 
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m02-l03-cards-to-cut.pdf), or write them by hand.
 - About 30 small cubes that stack: sugar cubes, dice or square building bricks.
 - Four index cards with 16, 27, 64 and 50 written large, and more cards with: x² = 196, x³ = 343, √(25/49), √0.81, ∛(8/27), ∛0.001, √50.
 - On grid paper, draw a 2-by-2 square of 4 grid squares. Inside it, draw the tilted square that joins the midpoints of its four sides.

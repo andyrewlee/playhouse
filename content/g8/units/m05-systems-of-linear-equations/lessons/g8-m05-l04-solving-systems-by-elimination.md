@@ -10,8 +10,9 @@ Substitution is easiest when one equation already says "y = ..." or "x = ...". M
 
 ## Prep
 
-About 10 minutes.
+About 5 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m05-l04-cards-to-cut.pdf), or write them by hand.
 - Two "receipts" on scraps of paper: "Tuesday: 2 tacos, 1 lemonade, $8" and "Friday: 1 taco, 1 lemonade, $5".
 - Two placemats or sheets of paper. On the first put 2 spoons (tacos), 1 cup (lemonade) and 8 coins (each one stands for $1). On the second put 1 spoon, 1 cup and 5 coins.
 - Index cards with these systems: x + y = 10 and x − y = 4; x + 2y = 11 and 3x − y = 5; y = 3x − 2 and 5x + 2y = 18; 4x − 3y = −1 and 2x + 3y = 13.

@@ -18,8 +18,9 @@ Citizens hold several roles at once: **voter, juror, taxpayer, petitioner, prote
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-h03-l04-cards-to-cut.pdf), or write them by hand.
 - Copy the numbers in Day 1, Step 2.
 - A large sheet of paper and a street map of any town, or a hand-drawn one.
 - 12 slips for tools and roles.

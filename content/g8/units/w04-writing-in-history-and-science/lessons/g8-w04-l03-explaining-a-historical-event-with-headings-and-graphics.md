@@ -10,8 +10,9 @@ History reports, museum labels and textbook chapters all do one hard thing: they
 
 ## Prep
 
-About 12 minutes.
+About 3 minutes if you print the cards, 20 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-w04-l03-cards-to-cut.pdf), or write them by hand.
 - Copy or print the research notes below. Cut a second copy into strips, one note per strip (22 strips). The practice page under Printables has the notes.
 - Four index cards, blank, for headings.
 - A sheet of paper for a timeline table, lined paper, a pencil and highlighters in three colors.

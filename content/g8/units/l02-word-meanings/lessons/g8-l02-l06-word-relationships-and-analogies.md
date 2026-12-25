@@ -10,8 +10,9 @@ Words don't live alone. Benevolent is easier to learn next to malevolent, catast
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-l02-l06-cards-to-cut.pdf), or write them by hand.
 - On index cards, one pair per card: frugal and wasteful; candid and frank; content and ecstatic; erosion and canyon; stanza and poem; thermometer and temperature; architect and blueprint; desert and dry; vaccine and immunity; tributary and river.
 - A card listing the relationships: synonyms, antonyms, degree, part and whole, cause and effect, instrument and what it measures, worker and what they make, thing and its typical feature.
 - Cut a few strips of scrap paper about the length of a pencil: these are bridges.

@@ -12,6 +12,7 @@ In grade 7 your child emphasized key points and used media that clarify. Grade 8
 
 About 15 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-w03-l07-cards-to-cut.pdf), or write them by hand.
 - Print or copy the model presentation below. It's on the practice page, paragraphs numbered.
 - Make Jordan's four paper slides from the notes in brackets on sheets of printer paper: an aurora drawing with the title, a timeline (1859, 1989, 2012, 2024), two bars (18 hours against 2 to 4 days) and a map of a long line from dams in the north to cities in the south. Rough is fine.
 - Set out index cards for speaking cards, sticky notes, two markers, blank paper, a pencil and a timer.

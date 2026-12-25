@@ -18,8 +18,9 @@ The passage describes a factory fire that killed 146 people. Read it yourself be
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-h03-l01-cards-to-cut.pdf), or write them by hand.
 - Write eight worker cards for Day 1, one number on each: 5, 6, 6, 7, 8, 9, 10, 12.
 - Cut 8 slips for the game, and find 20 coins or counters.
 - Copy the six group descriptions in Day 2, Step 3.

@@ -10,8 +10,9 @@ A line on graph paper can only be read roughly. An equation turns it into a tool
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m12-l04-cards-to-cut.pdf), or write them by hand.
 - 8 or more identical plastic or paper cups that nest, a ruler marked in cm, and a clear spot on the table. If you stacked cups in an earlier unit, use a different kind, or bowls, so the numbers are new.
 - On graph paper, draw axes for the cups: number of cups across from 0 to 8, height in cm up from 0 to 20.
 - Write a card. "Crickets: Chirps per minute 80, 100, 120, 140, 160, 180, 200. Temperature (°F) 61, 64, 71, 74, 81, 84, 89." On graph paper, draw its axes: chirps across from 0 to 220 by 20, temperature up from 0 to 100 by 10.

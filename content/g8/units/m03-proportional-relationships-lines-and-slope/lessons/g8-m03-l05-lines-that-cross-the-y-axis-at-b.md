@@ -12,6 +12,7 @@ Most straight lines in real life don't start at zero: a phone plan with a monthl
 
 About 15 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m03-l05-cards-to-cut.pdf), or write them by hand.
 - A tall, straight-sided glass or jar, a ruler and a 1/4-cup measure. Tape the ruler upright to the glass with its 0 level with the inside bottom. Pour in water to about 4 centimeters.
 - On grid paper, draw axes: the x-axis "scoops added", numbered 0 to 6, and the y-axis "water height in centimeters", numbered 0 to 14.
 - On a second sheet, draw the same axes and leave them empty for Step 4. Have tracing paper or baking paper ready to lay over it.

@@ -10,8 +10,9 @@ A function is the idea that ties together every rule your child has used so far,
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m06-l01-cards-to-cut.pdf), or write them by hand.
 - A handful of uncooked spaghetti (or 10 pieces of string about 30 cm long) and 12 sticky notes.
 - Write Table A on paper: x 1, 2, 3, 4 and y 6, 6, 8, 8. Write Table B: x 1, 2, 2, 4 and y 3, 5, 7, 9.
 - Write six rule cards on index cards: "Each person to their age", "Each age to the people that age", "Each number to its double", "Each word to its number of letters", "Each number of letters to the words with that many letters", "Each positive number to the numbers whose square it is".

@@ -10,8 +10,9 @@ The same facts make a different piece of writing for a museum visitor standing i
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-w04-l05-cards-to-cut.pdf), or write them by hand.
 - Copy or print the background and the three drafts below. The practice page under Printables has the background.
 - A globe or a ball and a flashlight, to show the Sun lighting one side of the Earth.
 - A computer, laptop or tablet with a writing program that can make a table. It doesn't need to be online. Find Insert table, headings and Save as PDF together; your child may well be the one who shows you. No computer? Do Step 5 on another day at a library, or on a phone.

@@ -1,0 +1,8 @@
+# Three cards for the robot | cols=1
+Slide the bed right.
+Flip the desk.
+Turn the door 90° around the hinge.
+# Move cards for the game | cols=2 tag=★
+Translate __ right and __ up *4
+Reflect across line __ *4
+Rotate __° __ around point __ *4

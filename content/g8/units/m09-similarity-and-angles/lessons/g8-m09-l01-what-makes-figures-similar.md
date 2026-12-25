@@ -10,8 +10,9 @@ Your child already knows that rotations, reflections and translations move a fig
 
 ## Prep
 
-About 15 minutes.
+About 12 minutes if you print the cards, 15 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m09-l01-cards-to-cut.pdf), or write them by hand.
 - Knot two rubber bands of the same size together, so that stretched out they make one long band with the knot halfway. Use thin ones, no longer than 6 cm lying flat.
 - On a big sheet (four pages taped together will do), draw axes with a mark every 5 cm, numbered 0 to 8, with the origin at the bottom left. Draw triangle ABC with A(1, 1), B(3, 1) and C(1, 4). On small grid paper the bands would hang loose. Cut a second copy of ABC out of paper, 10 cm across and 15 cm up.
 - From grid paper, cut a "photo" 4 squares by 6 and three "frames": 6 by 9, 6 by 8 and 8 by 10. A real 4 by 6 photo or index card makes the hook feel real.

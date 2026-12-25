@@ -10,8 +10,9 @@ An irrational number's decimal never ends, so in real life we always work with a
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m01-l04-cards-to-cut.pdf), or write them by hand.
 - 50 pennies, or 50 dried beans or cereal pieces, in a bowl. Count them ahead so there are exactly 50.
 - Grid paper and a pencil.
 - A long strip of paper with a number line from 0 to 10, whole numbers marked.

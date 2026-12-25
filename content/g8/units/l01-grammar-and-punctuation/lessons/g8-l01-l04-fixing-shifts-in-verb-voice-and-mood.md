@@ -10,8 +10,9 @@ Shifts make writing feel bumpy and sometimes unclear. When a sentence slides fro
 
 ## Prep
 
-About 10 minutes.
+About 6 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-l01-l04-cards-to-cut.pdf), or write them by hand.
 - Snack makings for Step 1: two slices of bread, peanut butter or butter, jam, a butter knife and a plate (crackers and cheese work too).
 - These directions written on paper, numbered, for Step 1: "1. Take two slices of bread. 2. The peanut butter is spread on one slice. 3. You might add jam to the other. 4. Press the slices together. 5. Then the sandwich should be cut in half."
 - Index cards and a marker. For Step 3, write one sentence per card: "Dad baked the bread, and the cookies were frosted by him." "The cat knocked over the vase, and then the plant was knocked over." "Rohan vacuumed the stairs, and the rug was shaken out."

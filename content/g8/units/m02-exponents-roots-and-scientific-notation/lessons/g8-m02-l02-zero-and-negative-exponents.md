@@ -10,8 +10,9 @@ Negative exponents are how science writes very small things: a millimeter is 10�
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m02-l02-cards-to-cut.pdf), or write them by hand.
 - A strip of paper exactly 16 centimeters long and about 3 centimeters wide (cut from printer paper), scissors, a ruler and a pencil.
 - A calculator with a power key (xʸ, yˣ or ^), such as a phone calculator turned sideways.
 - A sheet of paper with a ladder of 8 rungs drawn on it. Write 3⁴ = 81 on the top rung, then 3³, 3², 3¹, 3⁰, 3⁻¹, 3⁻², 3⁻³ down the rungs with the values blank.

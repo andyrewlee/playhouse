@@ -10,8 +10,9 @@ Grade 8 adds the audience as a point of view of its own. When we know something 
 
 ## Prep
 
-About 12 minutes.
+About 10 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-r01-l06-cards-to-cut.pdf), or write them by hand.
 - Read The Inspector and the film notes yourself, and mark the moment you find funniest.
 - Print both in large type. They're on the practice page, paragraphs numbered.
 - Make a badge: a small card that says CITY HEALTH DEPARTMENT, clipped inside a folder. Find a jacket for Mr. Briggs.

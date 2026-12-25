@@ -10,8 +10,9 @@ In Grade 7 your child wrote equations such as y = 3.5x because they fit the tabl
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m03-l04-cards-to-cut.pdf), or write them by hand.
 - Thawed frozen juice concentrate or a drink syrup. The steps use 1 spoon of concentrate to 3 spoons of water, the mix most frozen juice cans give; if your label says otherwise, use its numbers.
 - A tablespoon, a pitcher of cold water and four small cups.
 - Before the lesson, mix three cups: cup A with 1 spoon of concentrate and 3 spoons of water, cup B with 2 and 6, and cup C with 2 and 5. Write each cup's recipe on a sticky note underneath it.

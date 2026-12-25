@@ -12,6 +12,7 @@ The last lesson showed that every fraction makes a decimal that ends or repeats.
 
 About 15 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m01-l02-cards-to-cut.pdf), or write them by hand.
 - Cut six strips from grid paper, each 1 square tall and about 20 squares long. On two strips, write 0.555... one digit per square: a 0, then 5s to the end. On two more, write 0.2727... the same way, and on the last two, 0.8333....
 - On a sheet of paper, draw one thick vertical line down the middle. This is the decimal point line: a strip laid across it has its decimal point there.
 - Two colored pencils, scissors and a pencil.

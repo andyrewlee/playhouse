@@ -12,6 +12,7 @@ In Grade 7 your child found the constant of proportionality k, the unit rate eve
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m03-l01-cards-to-cut.pdf), or write them by hand.
 - Gather 20 pennies and 10 nickels from a coin jar. Any two coins work if one kind is clearly thicker; you need 20 of the thin kind and 10 of the thick kind.
 - A ruler marked in millimeters.
 - On grid paper, draw axes: the x-axis "number of coins", numbered 0 to 20, and the y-axis "height in millimeters", numbered 0 to 40 by 2s.

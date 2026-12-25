@@ -12,8 +12,9 @@ Written words can't raise an eyebrow or take a breath, so punctuation does it fo
 
 ## Prep
 
-About 10 minutes.
+About 3 minutes if you print the cards, 11 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-l01-l05-cards-to-cut.pdf), or write them by hand.
 - A phone stopwatch for Step 1, and these three lines written on paper: "I opened the door, and the dog ran out." "I opened the door and... nobody was there." "I opened the door and--BANG, the wind slammed it shut."
 - Six index cards for Step 2, each with a gap shown by brackets: "Well [ ] I guess we could try." "The plan [ ] if you can call it a plan [ ] was to run." "I was sure the key was in my [ ] oh no." "We waited [ ] and waited [ ] and waited." "Watch out for the [ ]" "Honestly [ ] I forgot."
 - For Step 3, write this sentence from Lincoln's Gettysburg Address (1863) in large letters on a strip of paper: "Four score and seven years ago our fathers brought forth on this continent, a new nation, conceived in Liberty, and dedicated to the proposition that all men are created equal." Have scissors, tape and a sticky note.

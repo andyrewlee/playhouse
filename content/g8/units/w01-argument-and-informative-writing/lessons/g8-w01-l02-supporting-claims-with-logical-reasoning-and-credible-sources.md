@@ -12,6 +12,7 @@ In grade 7 your child learned to choose credible evidence and check important fa
 
 About 15 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-w01-l02-cards-to-cut.pdf), or write them by hand.
 - A bowl of food scraps saved from one meal (peels, crusts, cores).
 - A kitchen scale and a calculator. No scale? Hold the bowl in one hand and a can with its weight printed on it in the other.
 - One copy of Our School Should Compost Its Cafeteria Food Scraps and Keisha's source log (below) in large type.

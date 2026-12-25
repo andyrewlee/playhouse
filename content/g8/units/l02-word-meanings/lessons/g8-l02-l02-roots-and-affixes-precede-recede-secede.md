@@ -10,8 +10,9 @@ Learning cede once unlocks precede, recede, secede, concede, proceed, success an
 
 ## Prep
 
-About 12 minutes.
+About 5 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-l02-l02-cards-to-cut.pdf), or write them by hand.
 - Cut index cards in half. On one color, write prefixes and meanings: pre- (before), re- (back), se- (apart), con- (with), inter- (between), ex- (out, beyond), pro- (forward), suc- (next), in- (not), dis- (opposite of), ab- (away), mis- (hate).
 - On a second color, roots: cede, ceed, cess (go, yield); cred (believe); duc, duct (lead); phil (love); anthrop (human); morph (shape). On a third color, suffixes: -ent, -ion, -ible (able to be), -ulous (tending to), -ity, -y.
 - Draw a bare tree on a large sheet of paper with cede on the trunk.

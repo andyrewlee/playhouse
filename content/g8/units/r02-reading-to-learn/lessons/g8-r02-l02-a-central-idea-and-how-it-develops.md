@@ -10,8 +10,9 @@ In Grade 7 your child found two central ideas and traced how each one grew. Grad
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-r02-l02-cards-to-cut.pdf), or write them by hand.
 - Read Mending the Sky's Shield yourself and print a copy your child can mark up. It's on the practice page, paragraphs numbered. (5 min)
 - Put two pennies in your pocket for the hook. (1 min)
 - Run a strip of masking tape about a meter long across the table. Write 1928 at the left end and 2066 at the right. (2 min)

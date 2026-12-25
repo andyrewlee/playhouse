@@ -10,8 +10,9 @@ In grade 7 your child compared a historical novel with history. Grade 8 reaches 
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-w03-l03-cards-to-cut.pdf), or write them by hand.
 - Print or copy Arachne and Athena and Threads in large type. They're on the practice page, paragraphs numbered.
 - Cut a sheet of paper into eight strips. On five, write the myth's events in order: Arachne boasts. A disguised old woman warns her. Arachne laughs it off. The contest: glory against cruelty. Athena destroys the flawless work and makes Arachne a spider. Leave three blank.
 - On a sheet of paper, draw a chart with three columns (In the myth, In Threads, Borrowed or new?) and five rows (Theme, Pattern of events, Character types, Setting, Ending).

@@ -10,8 +10,9 @@ By grade 8, spelling mistakes are no longer random. They cluster: endings on lon
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-l01-l06-cards-to-cut.pdf), or write them by hand.
 - A phone or computer with a spell checker, for Step 1.
 - Sticky notes and a marker. For Step 3, write each base word on its own sticky note: occur, prefer, begin, regret, commit, offer, visit, limit, budget, open. Write the endings on six more: -ed, -ing, -ence, -able, -ment, -ful. Write the last letter of each base word again on a small spare sticky note, the "double."
 - For Step 4, write: "refer, referred, referring, reference" and "prefer, preferred, preferring, preference, preferable."

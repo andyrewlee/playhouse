@@ -20,8 +20,9 @@ If your family lived through any of this, start there. If not, look closely at w
 
 ## Prep
 
-About 12 minutes.
+About 5 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-h03-l03-cards-to-cut.pdf), or write them by hand.
 - Open the photograph of the Mochida children from the link in Sources, or print it. Don't show the caption.
 - Copy sources A to D from Day 1, Step 3.
 - Cut 12 strips of paper for questions.

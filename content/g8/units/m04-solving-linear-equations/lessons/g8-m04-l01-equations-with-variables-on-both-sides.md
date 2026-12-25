@@ -12,6 +12,7 @@ In Grade 7 your child solved equations such as 3x + 7 = 25, where the variable a
 
 About 10 minutes, out of sight of your child.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m04-l01-cards-to-cut.pdf), or write them by hand.
 - Put exactly 4 paper clips (or dry beans) in each of six envelopes and seal them. Keep about 25 more clips loose.
 - Lay a ruler down the middle of the table as the "equal sign" between a left side and a right side.
 - On the left, set four envelopes and 3 loose clips. On the right, two envelopes and 11 loose clips. Cover everything with a dish towel.

@@ -10,8 +10,9 @@ A cone is not a stack of equal layers, so your child measures it against the cyl
 
 ## Prep
 
-About 15 minutes, the night before.
+About 12 minutes if you print the cards, 15 if you write them, the night before.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m11-l02-cards-to-cut.pdf), or write them by hand.
 - Trace a circle about 8 cm across on card stock with a glass or jar lid, and cut it out.
 - Cut a strip of card stock 10 cm tall, roll it into a tube that fits snugly around the circle, tape the seam, and tape the circle on as the bottom. This is the cylinder. Your child makes the cone in Step 2 from the second sheet.
 - Put the cylinder, the second sheet, scissors, tape, the rice and a ruler on a tray.

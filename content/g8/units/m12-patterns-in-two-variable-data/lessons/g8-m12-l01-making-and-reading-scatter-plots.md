@@ -10,8 +10,9 @@ Until now, most of your child's data work has been about one measurement at a ti
 
 ## Prep
 
-About 10 minutes.
+About 4 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m12-l01-cards-to-cut.pdf), or write them by hand.
 - Tape the tape measure up a door frame with masking tape, 0 cm at the floor, over a clear patch of hard floor. Have a bouncy ball (a tennis ball works).
 - Write three index cards. "Ice pops: Temperature (°F) 70, 74, 78, 80, 84, 86, 90, 94, 96, 100. Ice pops sold 22, 25, 31, 30, 38, 36, 45, 48, 52, 55." "Mountain morning: Elevation (feet) 1,000, 2,000, 3,000, 4,000, 5,000, 6,000, 7,000, 8,000. Temperature (°F) 68, 66, 62, 59, 55, 52, 49, 45." "Birthdays: Day of the month born 3, 7, 10, 12, 15, 19, 22, 25, 28, 30. Height (cm) 162, 151, 170, 158, 165, 149, 168, 155, 160, 152."
 - Graph paper, a ruler, colored pencils, paper and a pencil.

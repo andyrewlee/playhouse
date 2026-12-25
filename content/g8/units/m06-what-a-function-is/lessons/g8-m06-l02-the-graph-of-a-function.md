@@ -12,6 +12,7 @@ A table shows a few pairs of a function; a graph shows all of them at once, so y
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m06-l02-cards-to-cut.pdf), or write them by hand.
 - On one sheet, draw four graphs in a 2 by 2 layout: a circle with center (0, 0) and radius 3; a U shape through (−2, 4), (−1, 1), (0, 0), (1, 1) and (2, 4); an up-and-down line through (2, 0); and a straight line through (0, 1) and (2, 5).
 - Draw a coordinate grid on grid paper with both axes numbered from −6 to 10, and have about 10 coins.
 - On another sheet, plot the ball's path: the points (0, 5), (0.5, 17), (1, 21), (1.5, 17) and (2, 5), joined with a smooth curve. Label the x-axis "seconds" and the y-axis "height in feet".

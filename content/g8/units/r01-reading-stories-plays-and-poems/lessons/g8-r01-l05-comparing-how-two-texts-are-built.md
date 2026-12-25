@@ -10,8 +10,9 @@ Grade 8 puts two texts side by side and asks how each is built. A story told in 
 
 ## Prep
 
-About 15 minutes.
+About 3 minutes if you print the cards, 15 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-r01-l05-cards-to-cut.pdf), or write them by hand.
 - Read both texts yourself and notice how the poem's last line connects to its first.
 - Print the practice page under Printables. It has both texts and a page from *Dracula*, with the notes numbered 1 to 10 and the poem's lines numbered 1 to 18.
 - Print a second copy of Notes on the Refrigerator and cut the ten notes apart. Have tape or magnets ready at the refrigerator.

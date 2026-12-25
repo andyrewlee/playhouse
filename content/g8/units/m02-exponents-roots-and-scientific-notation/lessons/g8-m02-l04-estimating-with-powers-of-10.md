@@ -10,8 +10,9 @@ Numbers like 8,200,000,000 and 0.0000021 are hard to read, easy to miscopy and a
 
 ## Prep
 
-About 10 minutes.
+About 4 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m02-l04-cards-to-cut.pdf), or write them by hand.
 - A bag of uncooked rice (a 2-pound bag is about 900 grams), a measuring teaspoon and quarter teaspoon, a measuring cup and a small plate.
 - On index cards, write: 8,200,000,000 (people on Earth), 340,000,000 (people in the United States), 31,536,000 (seconds in a year), 0.0001 (meters, the width of a hair), 0.0000021 (meters, the length of a bacterium).
 - Paper, a pencil and a calculator.

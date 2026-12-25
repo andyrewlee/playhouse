@@ -10,8 +10,9 @@ In grade 7 your child learned to acknowledge the other side and answer it. Grade
 
 ## Prep
 
-About 12 minutes.
+About 4 minutes if you print the cards, 30 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-w01-l01-cards-to-cut.pdf), or write them by hand.
 - Two copies of the essay below in large type. From one, cut the first paragraph into its eight sentences and cut apart the other five paragraphs.
 - Four paper plates labeled "Daniel's claim", "Says no", "A different fix" and "Sets it up".
 - Slices of pizza or cookies: one fewer than the people at home.

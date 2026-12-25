@@ -10,8 +10,9 @@ Last year your child made scaled copies by multiplying every length by a scale f
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m08-l06-cards-to-cut.pdf), or write them by hand.
 - On grid paper with axes from 0 to 12, draw triangle ABC with corners A(2, 2), B(6, 2) and C(2, 4). Have a second copy of the grid with the same triangle.
 - Cut a small triangle from cardboard, about 4 cm on its longest side. Have a flashlight (a phone light works) and a bare wall or a door.
 - On index cards, write five rules: "(x, y) → (x + 2, y + 2)", "(x, y) → (2x, 2y)", "(x, y) → (−x, y)", "(x, y) → (−y, x)" and "(x, y) → (0.5x, 0.5y)".

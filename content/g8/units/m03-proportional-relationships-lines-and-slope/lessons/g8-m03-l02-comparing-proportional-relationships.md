@@ -10,8 +10,9 @@ Real comparisons rarely come in matching forms: one phone plan shows a chart, an
 
 ## Prep
 
-About 15 minutes.
+About 8 minutes if you print the cards, 15 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m03-l02-cards-to-cut.pdf), or write them by hand.
 - A tape measure. In a hallway, a driveway or the yard, mark a start line and lines at 5 meters and 10 meters with tape or chalk.
 - A phone stopwatch.
 - Four index cards for the hook: "y = 2.5x"; a small table "x 2, 4 and y 5, 10"; a tiny graph of a line from (0, 0) through (4, 8); and "A 3D printer uses 25 grams of plastic every 10 minutes."

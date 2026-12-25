@@ -10,8 +10,9 @@ Last lesson the solution of a system was the point on both lines. Graphing turns
 
 ## Prep
 
-About 15 minutes.
+About 11 minutes if you print the cards, 15 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m05-l02-cards-to-cut.pdf), or write them by hand.
 - A big grid on the floor or table: use the lines of a tiled floor, or rule a large sheet of cardboard or poster board into squares about 2 inches wide. Mark the axes with masking tape or marker and number them from −4 to 7.
 - Two lengths of yarn or string in different colors, each a bit longer than the grid, and masking tape.
 - On graph paper, sketch y = x + 1 and y = −2x + 5 roughly, without labels, for the opening. Keep a second sheet of graph paper blank.

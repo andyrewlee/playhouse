@@ -10,8 +10,9 @@ This lesson pulls the unit together: similarity, parallel lines and the angle su
 
 ## Prep
 
-About 10 minutes, plus a sunny moment. On a cloudy day, use a small mirror (see the last line).
+About 8 minutes if you print the cards, 10 if you write them, plus a sunny moment. On a cloudy day, use a small mirror (see the last line).
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m09-l05-cards-to-cut.pdf), or write them by hand.
 - Pick the tall thing to measure: a tree or a lamppost in the sun. Have the meter stick, tape measure, calculator, paper and a pencil ready.
 - Have the ruler and protractor for drawing two triangles.
 - Find the 4 by 6 and 6 by 8 grid paper rectangles from the first lesson of this unit, or cut new ones.

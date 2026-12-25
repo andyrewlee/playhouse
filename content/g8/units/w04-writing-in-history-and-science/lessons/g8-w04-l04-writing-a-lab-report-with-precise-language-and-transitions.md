@@ -12,6 +12,7 @@ A lab report lets someone else check the work. Steps joined by "and then, and th
 
 About 15 minutes, plus a grown-up job.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-w04-l04-cards-to-cut.pdf), or write them by hand.
 - **Grown-up job:** cut the bottom off a clean, clear 1-liter or 2-liter plastic bottle with scissors. Keep the cap off. The bottle stands upside down in a tall glass or jar so the neck points down.
 - About 1/2 cup of small gravel (aquarium gravel works), 1/2 cup of coarse sand and 1/2 cup of fine sand (washed play sand or craft sand), and a coffee filter or a cotton ball. Don't use more: dry sand soaks up water, and a deep filter would keep most of it.
 - Two clear glasses or jars the same size, a measuring cup, a spoon, and about 3 spoonfuls of garden soil stirred into 3 cups of water.

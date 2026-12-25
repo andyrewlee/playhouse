@@ -10,8 +10,9 @@ Scatter plots work for measurements, like temperatures and heights. Many questio
 
 ## Prep
 
-About 10 minutes.
+About 6 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m12-l05-cards-to-cut.pdf), or write them by hand.
 - Make a 2 by 2 grid with masking tape on the floor near the front door, or on a table covered with newspaper, each square big enough for a few pairs of shoes. Label the rows "Laces" and "No laces" and the columns "Grown-up's" and "Kid's" on sticky notes.
 - Write 20 survey cards, one per adult on a street, each with two answers: "Has a dog?" and "Walks at least 30 minutes most days?". Use these 20 pairs (dog, walks): yes yes, yes yes, no no, yes no, yes yes, no no, no yes, yes yes, no no, yes yes, no no, yes no, yes yes, no no, no yes, yes yes, no no, yes yes, no no, yes yes.
 - On paper, draw an empty two-way table with rows "Has a dog", "No dog", "Total" and columns "Walks most days", "Doesn't", "Total".

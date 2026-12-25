@@ -10,8 +10,9 @@ So far your child has trusted that a line has the same slope everywhere because 
 
 ## Prep
 
-About 15 minutes.
+About 10 minutes if you print the cards, 15 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m03-l03-cards-to-cut.pdf), or write them by hand.
 - Build a ramp on the kitchen table: a long, stiff, straight board (a yardstick or a cutting board) leaning on a stack of books about 12 centimeters tall, with its low end touching the table 30 centimeters from the books. Put small pieces of tape on the table 10, 20 and 30 centimeters from the low end.
 - A second ruler or tape measure, to stand upright.
 - On grid paper, draw axes with x from −2 to 8 and y from −2 to 12. Draw a long line through (1, 2) and (5, 8), and mark the points (−1, −1), (1, 2), (3, 5), (5, 8) and (7, 11) on it. Draw the same line and points on a second sheet, to cut up.

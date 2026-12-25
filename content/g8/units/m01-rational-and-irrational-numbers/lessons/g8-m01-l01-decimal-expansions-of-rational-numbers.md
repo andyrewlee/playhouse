@@ -12,6 +12,7 @@ Last year your child saw that a fraction's decimal ends or repeats. This year th
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m01-l01-cards-to-cut.pdf), or write them by hand.
 - Coins: a $1 bill (or a slip of paper marked $1), 10 dimes and 20 pennies. A sticky note you can tear into 10 strips stands in for "tenths of a penny".
 - A paper plate and a marker. Write the numbers 0 to 6 around the rim like a clock.
 - Grid paper (one digit per square), colored pencils and a pencil with an eraser.

@@ -22,8 +22,9 @@ This lesson has no role play. Nobody argues as a slaveholder. Your child studies
 
 ## Prep
 
-About 10 minutes.
+About 4 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-h01-l02-cards-to-cut.pdf), or write them by hand.
 - Copy the population table in Day 1, Step 2.
 - Copy the three quotations in Step 4 onto separate cards, with the speaker's name on the back.
 - A calculator, paper and a pencil.

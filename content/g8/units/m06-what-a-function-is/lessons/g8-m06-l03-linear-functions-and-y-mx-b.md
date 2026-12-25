@@ -10,8 +10,9 @@ Earlier this year your child wrote equations like y = mx + b for lines. This les
 
 ## Prep
 
-About 10 minutes.
+About 4 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m06-l03-cards-to-cut.pdf), or write them by hand.
 - Six identical plastic or paper cups that nest (party cups work well) and a ruler or tape measure in centimeters.
 - Two grids on grid paper: one for the cups, with cups across (0 to 6) and centimeters up (0 to 20), and one with both axes numbered from −8 to 12. Colored pencils in three colors.
 - Write three equations on index cards: y = 3x + 1, y = 3x − 4 and y = −x + 6.

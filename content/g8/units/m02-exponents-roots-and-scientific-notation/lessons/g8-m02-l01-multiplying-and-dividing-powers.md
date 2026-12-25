@@ -12,6 +12,7 @@ The properties in this lesson are the engine of the whole unit: next lesson they
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m02-l01-cards-to-cut.pdf), or write them by hand.
 - Three sheets of printer paper (thin paper folds best) and a pencil.
 - On a sheet of paper, draw a table with three columns headed "Folds", "Layers" and "As a power of 2". Leave room under it for writing factors.
 - On index cards, write: 2³ × 2⁴, 3² × 3⁵, 10² × 10⁴, 5⁶ ÷ 5⁴, 10⁷ ÷ 10³, (3²)⁴, (2 × 5)³, (−2)³, (−2)⁴, −2⁴.

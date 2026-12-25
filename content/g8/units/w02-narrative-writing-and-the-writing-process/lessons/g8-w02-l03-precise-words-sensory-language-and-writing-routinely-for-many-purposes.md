@@ -10,8 +10,9 @@ In grade 7 your child cut vague words and filter words like "I saw" and "I felt"
 
 ## Prep
 
-About 12 minutes.
+About 6 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-w02-l03-cards-to-cut.pdf), or write them by hand.
 - On four index cards, write crept, slunk, tiptoed and stomped.
 - On eight sticky notes, write these bus station details: "the wall clock is four minutes fast", "a vending machine hums", "burnt coffee smell", "a pigeon walks under the benches", "her phone says 6 percent", "a man sleeps with one hand on his suitcase", "the floor is gray tile", "a poster for a dentist".
 - A clear glass of warm tap water, an ice cube in a bowl in the freezer, and a phone timer.

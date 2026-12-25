@@ -10,8 +10,9 @@ In grade 7 your child learned to name the task, audience and purpose before writ
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-w02-l05-cards-to-cut.pdf), or write them by hand.
 - Collect three real pieces of writing from the house: a text message on a phone, a recipe card or the back of a food box, and a school newsletter, a bill or a letter.
 - Make a TAPS card on an index card: Task, Audience, Purpose, Style, and a last line, "When my reader finishes, I want them to ___."
 - Make an editing checklist on an index card with six passes: capitals and names; complete sentences, with a clear answer to "who?" for every he, she, it and they; verbs (same tense, no shifts in voice or mood); dialogue punctuation; commas; spelling.

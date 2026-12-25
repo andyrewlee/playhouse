@@ -23,8 +23,9 @@ Leave parties and politicians out of it for three days. It isn't that they don't
 
 ## Prep
 
-About 12 minutes.
+About 6 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-h04-l04-cards-to-cut.pdf), or write them by hand.
 - Copy the six situations in Day 1, Step 2, and the evidence cards in Step 4.
 - 20 coins or counters, 12 slips, paper, a pencil.
 - Decide which side of each question you agree with, so that you can argue well for the other.

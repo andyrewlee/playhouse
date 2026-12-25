@@ -10,8 +10,9 @@ In Grade 7 your child traced how people, events and ideas shape one another. Gra
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-r02-l03-cards-to-cut.pdf), or write them by hand.
 - Read Two Kinds of Current yourself and print a copy your child can mark up. It's on the practice page, paragraphs numbered. (5 min)
 - Set out four things from the junk drawer: a battery, a phone charger, a lamp (or its plug) and a flashlight. (1 min)
 - At the kitchen sink, put a mixing bowl half full of water next to the tap. Keep the lamp and the charger unplugged and away from the sink. (1 min)

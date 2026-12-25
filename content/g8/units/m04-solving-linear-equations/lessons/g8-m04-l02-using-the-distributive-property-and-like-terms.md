@@ -10,8 +10,9 @@ Real equations rarely arrive tidy: a perimeter is 2(length + width), a group ord
 
 ## Prep
 
-About 15 minutes. Make a set of paper tiles from index cards that your child can keep for the unit.
+About 12 minutes if you print the cards, 15 if you write them. Make a set of paper tiles from index cards that your child can keep for the unit.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m04-l02-cards-to-cut.pdf), or write them by hand.
 - Cut 10 strips about 1 inch by 3 inches (each is one x) and 24 squares 1 inch on a side (each is 1).
 - Color the back of every tile with a marker. Colored side up means negative.
 - Write these on index cards: 3(x + 4) = 5x − 2; 2(3n − 1) + n; 8 − (t − 5); 5(y − 2) − 3(y + 4) = 2; −4(2k − 3) = 2(k + 1).

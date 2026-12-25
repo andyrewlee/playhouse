@@ -10,8 +10,9 @@ Real equations come with real numbers: prices like $1.25, recipes in thirds and 
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m04-l03-cards-to-cut.pdf), or write them by hand.
 - Cut a sheet of paper lengthwise into four long strips of the same size. Each strip is one x. Cut one strip in half. Fold another into fourths and cut it on the folds. Keep two strips whole.
 - Have about 40 coins, buttons or dry beans as counters.
 - Write these on index cards: (1/3)x + 2 = 5; (1/2)x + 3 = (1/4)x + 5; (2/3)n − 1 = (1/2)n + 2; (x + 2)/3 = (x − 4)/5; 0.6y + 1.5 = 0.2y + 3.1; 1.25(k − 4) = 0.75k + 1.

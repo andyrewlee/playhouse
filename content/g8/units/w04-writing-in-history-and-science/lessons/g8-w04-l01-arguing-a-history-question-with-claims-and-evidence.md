@@ -10,8 +10,9 @@ Your child already writes arguments (in the unit on argument and informative wri
 
 ## Prep
 
-About 12 minutes.
+About 10 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-w04-l01-cards-to-cut.pdf), or write them by hand.
 - Copy or print the four sources below in large type. They're on the practice page, paragraphs numbered.
 - Cut 10 index cards in half and copy one piece of evidence onto each half: $7 million; 363 miles; dug mostly by hand; freight from about $100 a ton to about $10 a ton; Rochester and Syracuse grew quickly; trade through New York City's port boomed; workers fell ill with fevers in marshy stretches; some other states' canals lost money; "connected New York City to the Mississippi"; "made everyone rich". Leave the rest blank.
 - On a sheet of paper, draw three columns: Worth it, Not worth it, Can't use.

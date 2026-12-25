@@ -10,8 +10,9 @@ Your child will describe a scatter plot fully: its direction (positive, negative
 
 ## Prep
 
-About 10 minutes.
+About 6 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m12-l02-cards-to-cut.pdf), or write them by hand.
 - Write four cards. "Geyser (12 eruptions, made up but like real records): Eruption length (minutes) 1.8, 1.9, 2.0, 2.1, 2.3, 3.9, 4.0, 4.1, 4.3, 4.4, 4.6, 4.7. Wait until the next eruption (minutes) 54, 50, 52, 57, 55, 79, 76, 84, 81, 88, 86, 91." "Commute: Distance from school (miles) 0.5, 1, 1.5, 2, 2, 3, 3.5, 4, 5, 6. Commute time (minutes) 5, 8, 10, 12, 40, 16, 18, 20, 24, 27." "Braking: Speed (mph) 10, 20, 30, 40, 50, 60. Braking distance on a dry road (feet) 5, 20, 45, 80, 125, 180." "Sleep and quizzes: Hours of sleep 6, 6.5, 7, 7, 7.5, 8, 8, 8.5, 9, 9. Quiz score 70, 85, 62, 78, 90, 72, 88, 80, 93, 75."
 - Write a checklist card: "Direction. Form. Strength. Clusters. Outliers."
 - About 30 pennies (or buttons, or crackers), last lesson's ice pop plot, graph paper, a ruler, colored pencils, a few strands of uncooked spaghetti, a calculator, paper and a pencil.

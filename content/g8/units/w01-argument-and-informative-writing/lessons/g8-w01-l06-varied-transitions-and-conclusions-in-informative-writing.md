@@ -10,8 +10,9 @@ In grade 7 your child learned to choose transitions that fit their jobs. Grade 8
 
 ## Prep
 
-About 12 minutes.
+About 7 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-w01-l06-cards-to-cut.pdf), or write them by hand.
 - A phone or tablet with a touchscreen, open to the calculator.
 - Six things to tap it with: a glove, a pencil eraser, a baby carrot, a metal spoon, a plastic pen cap and a damp paper towel to wet a fingertip.
 - How a Touchscreen Feels Your Finger (below) in large type.

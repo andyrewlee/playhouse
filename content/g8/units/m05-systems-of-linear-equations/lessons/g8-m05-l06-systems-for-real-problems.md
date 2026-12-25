@@ -10,8 +10,9 @@ This is where the unit pays off. Ticket sales, coin jars, phone plans, gym membe
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m05-l06-cards-to-cut.pdf), or write them by hand.
 - A sock or small opaque bag holding 8 nickels and 7 dimes: 15 coins worth $1.10. (Any mix of two coin types works; write down the count and total for yourself.)
 - Story cards: "Gym A: $40 to join plus $25 a month. Gym B: $10 to join plus $30 a month. When have you paid the same?"; "Does the line through (−1, −3) and (1, 1) cross the line through (0, 8) and (6, 2)?"; "Does the line through (0, 1) and (2, 5) cross the line through (1, 0) and (3, 4)?"; "10 tickets for $47, at $8 for adults and $5 for children."
 - Graph paper with a grid from −4 to 10, a ruler, two colored pencils, paper, a pencil and a calculator for checking only.

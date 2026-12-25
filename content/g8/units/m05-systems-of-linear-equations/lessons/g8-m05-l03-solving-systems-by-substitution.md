@@ -10,8 +10,9 @@ In the last lesson the lines y = x + 1 and y = −2x + 5 crossed between grid li
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m05-l03-cards-to-cut.pdf), or write them by hand.
 - Three identical paper cups or mugs, turned upside down, each hiding 6 dry beans. A plain envelope (or a sock) holding 12 beans, closed.
 - Index cards with these systems: x = y + 4 and 2x + 3y = 23; y = 3x − 5 and y = x + 7; y = x + 1 and y = −2x + 5; y = −2x + 1 and 3x + y = 4.
 - Sticky notes, a marker, paper and a pencil.

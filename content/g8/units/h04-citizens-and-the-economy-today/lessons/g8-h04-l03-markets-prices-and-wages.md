@@ -20,6 +20,7 @@ Money has a price too. It's called the **interest rate**. Borrow $600 for a year
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-h04-l03-cards-to-cut.pdf), or write them by hand.
 - Write 6 buyer cards: 10, 9, 8, 7, 5, 4. Write 6 seller cards: 3, 4, 5, 6, 7, 8. Use two colors.
 - Write one more buyer card: 10.
 - 30 coins or counters, paper, a pencil, a calculator if you like.

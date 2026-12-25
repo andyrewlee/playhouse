@@ -9,8 +9,9 @@ Your child will read an article about the Hubble Space Telescope, which was laun
 In Grade 7 your child looked at how whole sections build a text. Grade 8 zooms in on one paragraph: why is each sentence where it is? That is the reading side of writing strong paragraphs. The second skill grows every year: your child learns from articles, videos, podcasts and websites, and each shows some things well and hides others. Knowing what a medium does well helps your child pick the right source and notice what a slick video leaves out.
 ## Prep
 
-About 10 minutes.
+About 5 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-r02-l05-cards-to-cut.pdf), or write them by hand.
 - Read both texts yourself, and practice the video script aloud once with its pauses. (5 min)
 - Print the practice page. It has the article and the video script. In the first paragraph of What went wrong, write a small 1 to 6 in front of the six sentences. (2 min)
 - Put a shiny metal soup spoon on the table for the hook. (1 min)

@@ -1,0 +1,16 @@
+# Two piles | cols=2
+keeps size
+changes size
+# Five rules | cols=2
+(x, y) → (x + 2, y + 2)
+(x, y) → (2x, 2y)
+(x, y) → (−x, y)
+(x, y) → (−y, x)
+(x, y) → (0.5x, 0.5y)
+# Scale factors for the game | cols=4 tag=★
+1/2 *3
+2 *4
+3 *4
+1.5 *2
+4 *2
+1/3

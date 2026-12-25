@@ -10,8 +10,9 @@ Grade 8 books are full of abstract words (impasse, disapprobation) that no pictu
 
 ## Prep
 
-About 10 minutes.
+About 3 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-l02-l01-cards-to-cut.pdf), or write them by hand.
 - Five paper cups in a row, each with a sticky note: R, restatement (or, that is, a comma); C, contrast (unlike, by contrast, however); E, examples (such as, including, a colon); CE, cause and effect (because, since, so); W, whole paragraph (no signal).
 - Five index cards, target word underlined:
   - Most people at the meeting spoke briefly and sat down. Mr. Okafor, by contrast, was **verbose**: he talked for twenty minutes, repeated each point three times and read aloud from four different reports.

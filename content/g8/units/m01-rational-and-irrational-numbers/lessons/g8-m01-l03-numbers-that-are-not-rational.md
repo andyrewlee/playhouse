@@ -10,8 +10,9 @@ Until now, every number your child has used could be written as a fraction. This
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m01-l03-cards-to-cut.pdf), or write them by hand.
 - Two square sticky notes (the usual 3-inch kind), scissors and a ruler.
 - Grid paper and a pencil.
 - A round lid or can and a piece of string about 50 centimeters long.

@@ -10,8 +10,9 @@ Earlier this year your child met one-variable equations with one solution, no so
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m05-l05-cards-to-cut.pdf), or write them by hand.
 - On one sheet, write four systems in a 2 by 2 square, labeled A to D: A. y = 2x + 3 and y = 2x − 1; B. y = 2x + 3 and y = −2x + 3; C. y = x + 1 and 2y = 2x + 2; D. y = 3x and y = x + 2.
 - Index cards with these systems: y = 2x + 3 and 4x − 2y = −6; x + y = 4 and 2x + 2y = 8; x + y = 4 and 2x + 2y = 10; y = 5x and y = −5x.
 - Two strands of uncooked spaghetti or two straws, graph paper, a ruler, two colored pencils and a pencil.

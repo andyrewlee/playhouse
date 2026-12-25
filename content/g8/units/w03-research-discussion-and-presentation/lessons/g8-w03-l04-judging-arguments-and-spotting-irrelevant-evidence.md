@@ -10,8 +10,9 @@ In grade 7 your child judged whether reasoning is sound and evidence relevant an
 
 ## Prep
 
-About 12 minutes.
+About 11 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-w03-l04-cards-to-cut.pdf), or write them by hand.
 - Print or copy Oakdale Needs a Tool Library in large type. It's on the practice page, paragraphs numbered.
 - Read Keep E-Bikes Off the River Trail once to yourself so you can read it aloud smoothly. Don't show it to your child.
 - Set out about 20 index cards, a red pen, lined paper and a pencil.

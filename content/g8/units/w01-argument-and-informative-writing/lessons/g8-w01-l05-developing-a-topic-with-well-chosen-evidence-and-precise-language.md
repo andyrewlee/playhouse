@@ -12,6 +12,7 @@ In grade 7 your child learned to develop a topic with relevant information and p
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-w01-l05-cards-to-cut.pdf), or write them by hand.
 - Five spoons from the kitchen drawer, as different as you have: a teaspoon, a soup spoon, a wooden spoon, a slotted spoon and a ladle.
 - Lena's first draft and Linking a Continent (below) in large type.
 - Five index cards labeled Fact, Definition, Concrete detail, Quotation and Example, and sticky notes.

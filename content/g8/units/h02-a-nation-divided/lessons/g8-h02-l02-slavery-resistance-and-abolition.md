@@ -22,8 +22,9 @@ Nobody acts out a part in this lesson.
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-h02-l02-cards-to-cut.pdf), or write them by hand.
 - Read the passage yourself first.
 - Copy the advertisement in Day 1, Step 1 on one sheet and the three lines by Harriet Jacobs in Step 3 on another.
 - A tape measure, and tape or string to mark a shape on the floor.

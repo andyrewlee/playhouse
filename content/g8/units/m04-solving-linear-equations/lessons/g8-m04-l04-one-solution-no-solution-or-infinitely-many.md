@@ -10,8 +10,9 @@ Until now, every equation your child solved had exactly one answer. Some don't. 
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m04-l04-cards-to-cut.pdf), or write them by hand.
 - In a hallway or along a wall, stick 13 sticky notes on the floor in a line, a short step apart (about 30 cm), numbered 0 to 12. This is the race track. No room, or stepping doesn't suit you? Put the notes along a table and race two coins.
 - Write these on index cards: 2x + 5 = 2x + 9; 3(x + 2) = 3x + 6; 4x − 1 = 2x + 7; 2(3n − 4) + n = 7n − 8; 5(y + 1) − 2y = 3y + 2; 7x + 4 = 3x + 4.
 - Have paper, a pencil and a die.

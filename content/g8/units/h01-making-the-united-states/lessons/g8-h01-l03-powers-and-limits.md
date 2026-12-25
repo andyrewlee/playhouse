@@ -22,8 +22,9 @@ Most people who work in government are in neither Congress nor the courts. They 
 
 ## Prep
 
-About 10 minutes.
+About 5 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-h01-l03-cards-to-cut.pdf), or write them by hand.
 - The text of the Constitution, on paper or on the National Archives website. You need Articles I, II and III.
 - Write the eight "Can they?" cards from Day 1, Step 3.
 - Three colored pencils, paper and a timer.

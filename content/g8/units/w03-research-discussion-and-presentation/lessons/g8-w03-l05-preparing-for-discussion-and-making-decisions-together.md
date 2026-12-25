@@ -12,6 +12,7 @@ In grade 7 your child prepared for discussions, set goals with deadlines and too
 
 About 15 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-w03-l05-cards-to-cut.pdf), or write them by hand.
 - Print the practice page under Printables. It has the article Should We Stop Changing the Clocks? with the paragraphs numbered 1 to 8. Print one copy per person.
 - Make four role cards. Facilitator: everyone speaks, the talk moves on. Progress tracker: watches goals and clock, warns before deadlines, marks each goal Done, Partly or Not yet. Evidence checker: asks "Which paragraph?" Recorder: writes the decision and the other view. With two people, each takes two.
 - On a sheet of paper, make a goal tracker: three rows, each with a goal, a deadline minute and a box for Done, Partly or Not yet.
