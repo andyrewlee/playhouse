@@ -106,7 +106,7 @@ One app screen asks what was forgotten in 46 + 38 = 74. Before your child taps, 
 
 **You need:** four of the game's number cards, paper, a pencil
 
-Draw three columns: Prediction, Answer, Match? Make two problems from the cards. For each, your child first writes "carton fills: yes or no" and "between which two tens," such as "yes, between 70 and 80" for 48 + 25. Then they "run" it by adding (73) and tick Match or not. If a prediction misses, ask which part of the plan was off.
+Draw three columns: Prediction, Answer, Match? Make two problems from the cards. For each, your child first writes "carton fills: yes or no" and "between which two tens," such as "yes, between 70 and 80" for 47 + 26. Then they "run" it by adding (73) and tick Match or not. If a prediction misses, ask which part of the plan was off.
 
 > **Say:** "A programmer says what should happen before running the program. What do you expect for 36 + 47?"
 

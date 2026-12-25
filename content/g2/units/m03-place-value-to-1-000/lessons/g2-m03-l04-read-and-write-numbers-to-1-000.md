@@ -117,7 +117,7 @@ You play a listening computer. Your child says a number aloud, such as "seven hu
 - **Writing every part they hear (6008 for six hundred eight, or 60015 for six hundred fifteen).** Draw the H, T, O boxes. A number up to 999 gets exactly three digits, one per box.
 - **Leaving out the 0 (68 for six hundred eight).** Ask "How many tens did you hear?" and put a 0 in the empty Tens box.
 - **Mixing up teen numbers after a hundred (591 for five hundred nineteen).** Nineteen is 1 ten and 9 ones, so the 1 goes in the tens place. Build it with one tens strip and nine ones.
-- **Spelling forty as "fourty".** Keep the word list out with forty underlined, and say the rhyme: "Forty lost its u."
+- **Spelling forty as "fourty".** Keep the word list out with forty underlined, and say it together: "Four has a u. Forty lost its u."
 
 ## Quick check
 

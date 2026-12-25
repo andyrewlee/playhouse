@@ -137,7 +137,7 @@ Your child writes the adding steps, one per card, such as "Add the tens," "Add t
 
 **You need:** two dice, tens strips and ones squares, a place-value mat and a sheet of paper for each player
 
-Each player starts with an empty mat. On your turn, roll both dice and make a two-digit number either way: a 2 and a 5 can be 25 or 52. Add it to your mat with strips and squares, and write and say the addition ("31 + 25 is 56"). Two rules: your ones squares can never reach 10, and your total can never pass 99. If neither number keeps both rules, say "Snap!" and skip your turn. The first player to reach 90 or more wins. The choice is real: big tens race you ahead, but your ones may get stuck.
+Each player starts with an empty mat. On your turn, roll both dice and make a two-digit number either way: a 2 and a 5 can be 25 or 52. Add it to your mat with strips and squares, and write and say the addition ("31 + 25 is 56"). Two rules: your ones squares can never reach 10, and your total can never pass 99. If neither number keeps both rules, say "Snap!" and skip your turn. The first player to reach 90 or more wins. If you both snap on the same round twice, the higher total wins, because 9 ones can get you stuck for good. The choice is real: big tens race you ahead, but your ones may get stuck.
 
 ### Sticky Number Hunt (6 min)
 
