@@ -56,7 +56,7 @@ No screen? Put out 3 counters. **Say: "How many? Find the number card."**
 2. **Give it:** **Say: "Teddy wants 3 cupcakes on his plate."** *Your child counts them on.* **Say: "Stop! Three."** Start with 2 and 3. Try 4 and 5 only after easy wins.
 3. **Match it:** lay a numeral card by the plate. **Say: "This card says 2. Put that many on the plate."** Or make a set and your child finds the card.
 4. On your helper turns, give Teddy 4 when he asked for 3. **Say: "There you go, Teddy, three!"** *Your child shouts "That's four!"* **Say: "Oops. Can you fix it?"** They take one off.
-5. The party ends when every numeral card from 1 to 5 has been used. Teddy "eats" his cupcakes and your child leads one big "Happy Birthday" hum.
+5. After each turn, your child finds the numeral card for that number and turns it face down. The party ends when 1 to 5 are all face down (1 to 3 on an easier day). Teddy "eats" his cupcakes and your child leads one big "Happy Birthday" hum.
 6. Printable: your child counts each group and circles its number. On the second page each box is one of Teddy's plates: they read the number with you and put that many counters in the box.
 7. End with real things: count the spoons or cups on the table together.
 

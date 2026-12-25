@@ -132,4 +132,4 @@ Record each try as on their own, a little help or not yet. **Secure** means 4 of
 
 - **Laundry:** hold up your child's sock and yours. "Whose is bigger?"
 - **Snack:** "Which plate has more grapes?" (Cut each grape lengthwise into quarters.) Use 2 pieces and 6 pieces, spread the 2 wide to see if your child is fooled.
-- **Groceries:** your child holds the bread bag and the milk jug: "Which is heavier?"
+- **Groceries:** your child holds a bag of bread and a small carton of milk: "Which is heavier?"
