@@ -26,7 +26,7 @@ About 5 minutes.
 
 - A clear space for exercise, a timer, water to drink, and comfortable clothes.
 - Paper with a table: rest, just after, 1 minute, 2, 3, 4 and 5 minutes; and two columns, beats and breaths.
-- Practice finding a pulse: two fingers (not the thumb) on the inside of the wrist below the thumb, or gently on one side of the neck.
+- Practice finding a pulse: two fingers (not the thumb) on the inside of the wrist below the thumb, or gently on one side of the neck. If you lose it, press more lightly, or put a flat hand or an ear on the left side of the chest and count there.
 - **Safety:** anyone with a heart or breathing problem, or who is unwell, should follow their doctor's advice. Walking on the spot gives good data too. Stop at once for chest pain, dizziness or trouble breathing.
 
 ## Questions to ask
@@ -83,23 +83,27 @@ About 5 minutes.
 
 ### Three Weeks in Bed
 
+*Words to know: a vessel here is a tube that carries blood; density is how much matter is packed into a space; a decade is ten years; a treadmill is a machine for walking or running in place; to adapt is to change in a way that suits new conditions; a volunteer agrees to do something without being forced.*
+
 In the summer of 1966 five healthy young men in Dallas, Texas, agreed to do something that sounds easy. They went to bed. For three weeks they weren't allowed to stand up or put any weight on their legs. They were all 20 years old.
 
-The scientists who ran the study wanted to know what rest does to a body. At the time, doctors often told people who were ill to stay in bed for weeks. It seemed kind, and it seemed safe. Nobody had measured very carefully what it did.
+The scientists who ran the study wanted to know what rest does to a body. At the time, doctors often told people who were ill to stay in bed for weeks. It seemed kind, and it seemed safe, but nobody had measured very carefully what it did.
 
-Before the bed rest, each man ran as hard as he could while scientists measured the most oxygen his body could use in a minute. That one number tells you a great deal, because so many parts have to do their share to reach it. The lungs have to take the oxygen in. The heart has to pump the blood that carries it. The vessels have to deliver it. The muscle cells have to use it. If any one of them falls short, the number drops.
+Before the bed rest, each man ran as hard as he could while scientists measured the most oxygen his body could use in a minute. That one number reveals a great deal, because so many parts have to do their share to reach it. The lungs have to take the oxygen in, the heart has to pump the blood that carries it, the vessels have to deliver it, and the muscle cells have to use it. If any one of them falls short, the number drops.
 
-Three weeks later they were tested again. The number had fallen by more than a quarter. The most blood that their hearts could push out with one beat had fallen by almost a third. These weren't sick men. They'd only been lying down.
+Three weeks later they were tested again, and the number had fallen by more than a quarter. The most blood that their hearts could push out with one beat had fallen by almost a third. These weren't sick men. They'd only been lying down.
 
-Then came the second half. For eight weeks the men trained hard. They walked, ran and grew strong again, and their bodies came back to where they'd been, and for some of them to better than that. The same hearts that had shrunk from their work now grew to meet it.
+This was why the choice of healthy volunteers mattered. When a sick patient grows weak in bed, it is hard to tell whether the cause is the illness or the bed. These five had no illness, so the bed rest itself was the likely cause.
 
-Thirty years later the scientists found all five men, who were now 50. They ran on the machine again. After three *decades* of getting older, they had lost less than they had lost in those three *weeks* in bed.
+In the second half of the study, the men trained hard for eight weeks. Their bodies came back to where they had been, and some of them became fitter than before. The damage had not been permanent. The same hearts that had shrunk from lack of work grew again to meet it.
 
-It was only five people, all of them young men, so nobody should lean on it for everything. But many later studies have pointed the same way, and it helped to change what hospitals do. Today, after most operations, a nurse will have you up and walking as soon as it's safe, sometimes on the same day.
+Thirty years later the scientists found all five men, who were now 50, and tested them again. After three *decades* of getting older, they had lost less than they had lost in those three *weeks* in bed.
 
-There is one place where people live almost as if they were in bed, and that's in space. On the International Space Station there is no weight to hold up. Legs have nothing to stand on, and the heart doesn't have to push blood uphill. So the body does what the men's bodies did in Dallas. Muscles weaken. Bones that carry weight on Earth lose about 1 percent of their density each month if nothing is done. To fight it, astronauts exercise for about two hours a day, strapped to a treadmill or pulling against a machine, high above the Earth.
+It was a study of only five people, all of them young men, and so small a group can't tell us what will happen to everyone. But many later studies have pointed the same way, and together they helped to change what hospitals do. Today, after most operations, a nurse will have you up and walking as soon as it's safe, sometimes on the same day.
 
-Think about what that says. Your heart, your muscles and your bones aren't finished objects, like a pump or a steel beam. They are made of living cells, and those cells build more when there's work to do and less when there isn't. When you ran on the spot this week, every system in you sped up to serve the muscles. Do that often, and every one of them changes, so that next time it will be ready.
+There is one place where people live almost as if they were in bed, and that is in space. On the International Space Station the legs have no weight to hold up, and the heart doesn't have to push blood uphill. The results are similar to those in Dallas. Muscles weaken, and bones that carry weight on Earth lose about 1 percent of their density each month if nothing is done. To prevent this, astronauts exercise for about two hours a day, strapped to a treadmill or pulling against a machine.
+
+A bed in Texas and a station in orbit seem to have little in common, and yet they lead to the same conclusion. Your heart, your muscles and your bones aren't finished objects, like a pump or a steel beam. A steel beam doesn't become stronger because it carries a load. Living organs are made of cells that build more when there is work to do and less when there isn't. This can look like a weakness, but it is also what makes training possible. When you ran on the spot this week, every system in you sped up to serve the muscles. If you do that often, those systems adapt, so that next time they will be ready.
 
 ## Day 2: Read and explain
 
@@ -113,11 +117,11 @@ Think about what that says. Your heart, your muscles and your bones aren't finis
 
 ### Step 2. Read: Three Weeks in Bed (15 min)
 
-**Do:** Read in turns. Stop after "They'd only been lying down."
+**Do:** This text is harder than most, so read it twice. Read in turns. Stop after "They'd only been lying down." Then your child rereads the paragraph that begins "This was why the choice" alone and says why the men had to be healthy.
 
-**Say:** "Which systems do you think had changed? Remember that it was only their legs that weren't used."
+**Say:** "Which systems do you think had changed? Remember that it was only their legs that weren't used." Later: "What can't a study of five young men tell us?"
 
-**Your child:** Usually says muscles. Ask, "Then why was the *heart* pumping less?" A system that isn't asked for much gets smaller.
+**Your child:** Usually says muscles. Ask, "Then why was the *heart* pumping less?" A system that isn't asked for much gets smaller. With sick people you couldn't tell whether the illness or the bed had made them weak. Five young men can't show what would happen to everyone, so later studies mattered.
 
 ### Step 3. Connect: who helps whom? (10 min)
 
