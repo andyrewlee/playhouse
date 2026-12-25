@@ -66,7 +66,7 @@
     },
     {
       "id": "g3-l02-check-07",
-      "prompt": "Mix up word cards for certainly, possibly and likely. Say: 'Put these in order from least sure to most sure, and tell me what each one means.'",
+      "prompt": "Mix up word cards for certainly, possibly and likely. Read each one in a sentence, without explaining it: It will certainly rain. It will possibly rain. It will likely rain. Say: 'Put these in order from least sure to most sure, and tell me what each one means.'",
       "lookFor": "possibly, likely, certainly: it might be so, there is a good chance, there is no doubt.",
       "ifNotYet": "Revisit g3-l02-l07. Play Know, suspect, wonder on a short walk most days for about a week, then redo this standard's items on a new day.",
       "standards": ["L.3.5.c"],
@@ -111,7 +111,7 @@
     },
     {
       "id": "g3-l02-check-12",
-      "prompt": "Say: 'Build a word that means count wrongly. Now build a word that means not able to be read.'",
+      "prompt": "Say: 'Build a word that means count wrongly. Now build a word from read that means not able to be read.'",
       "lookFor": "miscount; unreadable. Your child says what mis, un and able each add.",
       "ifNotYet": "Revisit g3-l02-l02. Play Word part riddles and build one word a day from a meaning you say for about a week, then redo this standard's items on a new day.",
       "standards": ["L.3.4.b"],

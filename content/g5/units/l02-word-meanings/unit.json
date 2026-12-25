@@ -117,7 +117,7 @@
     {
       "id": "g5-l02-check-13",
       "prompt": "Say: 'The first soup was bland, but the second one was spicy. Bland and spicy are antonyms. What does bland mean, and how does knowing spicy help? Then: thrifty and stingy are synonyms. Which one would you use to say something kind about someone who is careful with money, and why?'",
-      "lookFor": "Bland means having little taste; spicy means having a strong, hot taste, so bland must be the opposite. Thrifty, because it sounds wise with money, while stingy sounds mean and not willing to share.",
+      "lookFor": "Bland means having little taste; spicy means having a strong, hot taste, so bland must be the opposite. If they say only not spicy, ask once: So how does it taste? Thrifty, because it sounds wise with money, while stingy sounds mean and not willing to share.",
       "ifNotYet": "Revisit g5-l02-l06. Play Word line stories for about a week, then redo this standard's items on a new day.",
       "standards": ["L.5.5.c"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
