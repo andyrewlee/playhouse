@@ -97,47 +97,47 @@
       },
       {
         "type": "choose",
-        "say": "Solving a system by substitution, you reach 3 = −1. What does that tell you?",
+        "say": "Solving a system by substitution, you reach 3 = −1. Your steps are all right. What does that tell you?",
         "options": [
           {"text": "The solution is (3, −1)."},
           {"text": "There are infinitely many solutions."},
-          {"text": "No solution. The lines are parallel."},
-          {"text": "x = 3"}
+          {"text": "There is no solution."},
+          {"text": "The solution is x = 3."}
         ],
         "answer": 2,
         "hints": [
           "Is 3 = −1 ever true? Does it depend on x?",
-          "If no value of x can make it true, can any point be on both lines?"
+          "What would the two lines look like if they shared no point at all?"
         ]
       },
       {
         "type": "choose",
-        "say": "Solving a system, you reach −6 = −6. What does that tell you?",
+        "say": "Solving a system, you reach −6 = −6. Which picture matches it?",
         "options": [
-          {"text": "No solution. The lines are parallel."},
-          {"text": "Infinitely many solutions. Both equations are the same line."},
-          {"text": "The solution is (−6, −6)."},
-          {"text": "x = 0"}
+          {"text": "Two parallel lines"},
+          {"text": "One line lying on top of another"},
+          {"text": "Two lines crossing at (−6, −6)"},
+          {"text": "Two lines crossing on the y-axis"}
         ],
         "answer": 1,
         "hints": [
           "Is −6 = −6 true? Does it depend on what x is?",
-          "If every x makes it true, how many points are on both lines?"
+          "If every x works, how many points do the two lines share?"
         ]
       },
       {
         "type": "choose",
         "say": "Which system has no solution?",
         "options": [
-          {"text": "y = 4x + 1 and y = 4x − 2"},
           {"text": "y = 4x + 1 and y = −4x + 1"},
           {"text": "y = 4x + 1 and 8x − 2y = −2"},
-          {"text": "y = x + 1 and y = 4x + 1"}
+          {"text": "y = 4x + 1 and 8x − 2y = 6"},
+          {"text": "y = 4x + 1 and y = x + 1"}
         ],
-        "answer": 0,
+        "answer": 2,
         "hints": [
-          "No solution means parallel: the same slope but different y-intercepts.",
-          "Rewrite 8x − 2y = −2 as y = mx + b before you compare it."
+          "What would have to be the same about the two lines, and what would have to be different?",
+          "Some of these are hiding their slope. What do you get when you solve them for y?"
         ]
       },
       {
@@ -147,26 +147,37 @@
           {"text": "x − 2y = 3 and 3x − 6y = 9"},
           {"text": "x − 2y = 3 and 3x − 6y = 6"},
           {"text": "x − 2y = 3 and x + 2y = 3"},
-          {"text": "x − 2y = 3 and 2x − y = 3"}
+          {"text": "x − 2y = 3 and −x + 2y = 3"}
         ],
         "answer": 0,
         "hints": [
-          "Infinitely many means the second equation is the first one in disguise.",
-          "Multiply every term of x − 2y = 3 by 3. Which choice matches exactly?"
+          "Infinitely many means the second equation is the first one in disguise. How could you disguise an equation?",
+          "If every term on the left was multiplied by a number, what should have happened on the right?"
         ]
       },
       {
         "type": "choose",
-        "say": "Teddy says y = 3x + 2 and 6x − 2y = −4 have no solution because the slopes are the same. What would you tell Teddy?",
+        "say": "Teddy says y = 3x + 2 and 6x − 2y = −4 have no solution, because both slopes are 3. What would you tell Teddy?",
         "options": [
-          {"text": "The y-intercepts match too: 6x − 2y = −4 is y = 3x + 2. It is the same line, so there are infinitely many solutions."},
-          {"text": "Teddy is right. Same slope always means no solution."},
-          {"text": "The lines cross only at (0, 2)."}
+          {"text": "You're right. Lines with the same slope never meet."},
+          {"text": "The slopes are 3 and 6, so the lines cross once."},
+          {"text": "They cross only at (0, 2), so there is one solution."},
+          {"text": "Both lines cross the y-axis at 2, so they are the same line."}
         ],
-        "answer": 0,
+        "answer": 3,
         "hints": [
-          "Same slope means parallel or the same line. What else do you need to compare?",
-          "Solve 6x − 2y = −4 for y. What is its y-intercept?"
+          "Same slope leaves two possibilities. What are they?",
+          "Solve 6x − 2y = −4 for y. What do you notice?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "For which value of k does y = kx + 3 and 6x − 2y = 10 have no solution?",
+        "options": [{"text": "k = 6"}, {"text": "k = −3"}, {"text": "k = 3"}, {"text": "k = −5"}],
+        "answer": 2,
+        "hints": [
+          "What slope does the second line have? Solve it for y to find out.",
+          "For two lines never to meet, what must k be?"
         ]
       },
       {

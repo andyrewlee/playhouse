@@ -98,7 +98,7 @@
       },
       {
         "type": "choose",
-        "say": "Solve it: p + q = 40 and 5p + 7q = 230. How many baskets of each were sold?",
+        "say": "A farm stand sold 40 baskets of peaches at $5 and plums at $7, for $230 in all. How many of each were sold?",
         "options": [
           {"text": "15 peach and 25 plum"},
           {"text": "20 peach and 20 plum"},
@@ -107,33 +107,38 @@
         ],
         "answer": 2,
         "hints": [
-          "Replace q with 40 − p in the money equation.",
-          "5p + 280 − 7p = 230, so −2p = −50. Find p, then q."
+          "If all 40 were peach baskets, how much money would there be? How far is that from the real total?",
+          "How much does the total change each time you trade a peach basket for a plum basket?"
         ]
       },
       {
         "type": "choose",
-        "say": "Gym A charges $40 to join plus $25 a month. Gym B charges $10 to join plus $30 a month. After how many months will you have paid the same at both gyms?",
-        "options": [{"text": "5 months"}, {"text": "8 months"}, {"text": "30 months"}, {"text": "6 months"}],
+        "say": "Gym A charges $40 to join plus $25 a month. Gym B charges $10 to join plus $30 a month. A family plans to go for a year. Which is cheaper, and by how much?",
+        "options": [
+          {"text": "Gym B, by $30"},
+          {"text": "Gym B, by $60"},
+          {"text": "They cost the same."},
+          {"text": "Gym A, by $30"}
+        ],
         "answer": 3,
         "hints": [
-          "Write the cost after m months at each gym: 25m + 40 and 30m + 10. Set them equal.",
-          "Gym B starts $30 cheaper but costs $5 more each month. How many months until that gap closes?"
+          "What is the rule for the cost of each gym after m months?",
+          "How many months are in a year? What does each rule give for that many?"
         ]
       },
       {
         "type": "choose",
         "say": "Does the line through (0, 1) and (2, 5) cross the line through (1, 0) and (3, 4)?",
         "options": [
-          {"text": "No. Both have slope 2 and different y-intercepts, so they are parallel."},
+          {"text": "No, they are parallel."},
           {"text": "Yes, at (1, 3)."},
           {"text": "Yes, at (2, 5)."},
           {"text": "They are the same line."}
         ],
         "answer": 0,
         "hints": [
-          "Find each slope: the rise divided by the run between the two points.",
-          "Both slopes are equal. Now find each line's y-intercept. Are they the same?"
+          "What is the slope of each line?",
+          "If the slopes match, where does each line cross the y-axis?"
         ]
       },
       {
@@ -143,12 +148,12 @@
           {"text": "Yes, at (1, 1)."},
           {"text": "No. They are parallel."},
           {"text": "Yes, at (3, 5)."},
-          {"text": "Yes, at (0, 8)."}
+          {"text": "Yes, at (7, 1)."}
         ],
         "answer": 2,
         "hints": [
-          "Write each line's equation. The first has slope 2. What is the slope of the second?",
-          "Solve 2x − 1 = −x + 8, then find y."
+          "What are the slope and the y-intercept of each line? Write both equations.",
+          "At the crossing, both equations give the same y. What equation in x does that make?"
         ]
       },
       {
@@ -156,13 +161,30 @@
         "say": "Put the steps in order. 9 tickets cost $83 in all, at $12 for an adult and $7 for a child. How many of each?",
         "items": [
           {"text": "Let a be adult tickets and c be child tickets."},
-          {"text": "Write a + c = 9 and 12a + 7c = 83."},
-          {"text": "Substitute c = 9 − a: 12a + 63 − 7a = 83, so a = 4."},
-          {"text": "c = 9 − 4 = 5. Check: 48 + 35 = 83."}
+          {"text": "a + c = 9 and 12a + 7c = 83"},
+          {"text": "12a + 7(9 − a) = 83"},
+          {"text": "5a = 20, so a = 4"},
+          {"text": "c = 5"},
+          {"text": "Check: 48 + 35 = 83"}
         ],
         "hints": [
-          "Before writing any equation, say what each letter stands for.",
-          "Find one variable, then the other, then check the money in the story."
+          "Before writing any equation, what do you have to say about the letters?",
+          "Which line has only one letter left in it? What does it need to come after?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solving a ticket story, you get a = 6.5 adult tickets, and it checks in both equations. What should you say?",
+        "options": [
+          {"text": "Round it to 7 adult tickets."},
+          {"text": "Something in the story's numbers must be wrong."},
+          {"text": "6.5 is the answer, because it checks."},
+          {"text": "Write the two equations again until a is whole."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Could you really sell 6.5 tickets?",
+          "The math is right. So what else could be wrong?"
         ]
       },
       {

@@ -81,66 +81,63 @@
     "screens": [
       {"type": "show", "say": "Add the equations x + y = 10 and x − y = 4. The y and the negative y cancel, leaving 2x = 14. So x = 7, and then y = 3.", "show": [{"text": "x + y = 10"}, {"text": "x − y = 4"}, {"text": "Add: 2x = 14, so (7, 3)"}]},
       {
-        "type": "equation",
-        "say": "Adding two equations gave 2x = 14. Divide both sides by 2. What is x?",
-        "a": 2,
-        "b": 7,
-        "op": "×",
-        "unknown": "b",
-        "options": [6, 7, 12],
-        "answer": 7,
+        "type": "choose",
+        "say": "The first order is 4 tacos and 2 lemonades for $18. The second is 4 tacos and 5 lemonades for $27. What does one lemonade cost?",
+        "options": [{"text": "$1.50"}, {"text": "$3"}, {"text": "$4.50"}, {"text": "$9"}],
+        "answer": 1,
         "hints": [
-          "2 times what number makes 14?",
-          "What is half of 14?"
+          "What do the two orders share? If you take one order away from the other, what is left?",
+          "How much more did the second order cost, and how many lemonades did that extra money buy?"
         ]
       },
       {
         "type": "choose",
         "say": "Solve the system 3x + 2y = 16 and x − 2y = 0.",
-        "options": [{"text": "(4, 2)"}, {"text": "(2, 4)"}, {"text": "(4, 3)"}, {"text": "(16, 0)"}],
+        "options": [{"text": "(4, 2)"}, {"text": "(2, 4)"}, {"text": "(4, 3)"}, {"text": "(8, −4)"}],
         "answer": 0,
         "hints": [
-          "The y terms are 2y and −2y. What happens to them when you add the equations?",
-          "Adding gives 4x = 16. Find x, then put it into x − 2y = 0 to find y."
+          "Look at the y terms. Would they cancel if you added the equations, or if you subtracted?",
+          "After adding, how many x's are there, and what do they equal? How can you get y from x?"
         ]
       },
       {
         "type": "choose",
         "say": "Solve the system 2x + 5y = 19 and 2x + y = 7.",
-        "options": [{"text": "(3, 1)"}, {"text": "(1, 5)"}, {"text": "(3, 2)"}, {"text": "(2, 3)"}],
+        "options": [{"text": "(3, 1)"}, {"text": "(4.5, 2)"}, {"text": "(3, 2.6)"}, {"text": "(2, 3)"}],
         "answer": 3,
         "hints": [
-          "Both equations have 2x. Subtracting one equation from the other makes the x terms cancel.",
-          "Subtracting gives 4y = 12. Find y, then put it into 2x + y = 7."
+          "Which terms are the same in both equations? Should you add or subtract to make them cancel?",
+          "What is 5y − y? What is 19 − 7?"
         ]
       },
       {
         "type": "choose",
-        "say": "To solve x + 2y = 11 and 3x − y = 5 by elimination, what is a good first step?",
+        "say": "To solve x + 2y = 11 and 3x − y = 5 by elimination, which first step makes a variable cancel?",
         "options": [
           {"text": "Add the two equations as they are."},
-          {"text": "Multiply 3x − y = 5 by 2, so the y terms become 2y and −2y."},
-          {"text": "Multiply x + 2y = 11 by 2."},
-          {"text": "Subtract 5 from 11."}
+          {"text": "Multiply 3x − y = 5 by 2, then add."},
+          {"text": "Multiply x + 2y = 11 by 2, then add."},
+          {"text": "Multiply x + 2y = 11 by 3, then add."}
         ],
         "answer": 1,
         "hints": [
-          "Look for a variable you can make into opposites. Which y terms are there now?",
-          "If you add the equations as they are, does x or y cancel? What multiplier would turn −y into −2y?"
+          "Try each step on scrap paper. What are the x terms and the y terms after it?",
+          "Two terms cancel by adding when they are opposites. Which step gives you a pair of opposites?"
         ]
       },
       {
         "type": "order",
         "say": "Put the steps for solving 4x − 3y = −1 and 2x + 3y = 13 in order.",
         "items": [
-          {"text": "Add the equations. The y terms cancel: 6x = 12."},
-          {"text": "Divide both sides by 6: x = 2."},
-          {"text": "Put x = 2 into 2x + 3y = 13: 4 + 3y = 13, so y = 3."},
-          {"text": "Check in 4x − 3y = −1: 8 − 9 = −1."}
+          {"text": "Add the equations: 6x = 12"},
+          {"text": "x = 2"},
+          {"text": "4 + 3y = 13"},
+          {"text": "y = 3"},
+          {"text": "Check: 8 − 9 = −1"}
         ],
         "hints": [
-          "First get an equation with only one variable in it.",
-          "Find x before you can find y, and check at the end."
+          "Which step gives an equation with only one letter in it?",
+          "One line has a 4 where the x term used to be. What must you know before you can write it?"
         ]
       },
       {
@@ -158,6 +155,22 @@
         "hints": [
           "Look for two terms with the same variable. Are they opposites, like 4y and −4y, or the same, like 2y and 2y?",
           "Opposites cancel when you add. Matching terms cancel when you subtract."
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "Teddy solved x + 3y = 9 and 2x + y = 8. Tap the line with the first mistake.",
+        "steps": [
+          {"text": "Multiply 2x + y = 8 by 3."},
+          {"text": "6x + 3y = 8"},
+          {"text": "Subtract x + 3y = 9: 5x = −1"},
+          {"text": "x = −1/5"}
+        ],
+        "wrong": 1,
+        "fix": {"text": "6x + 3y = 24, so 5x = 15, x = 3 and y = 2"},
+        "hints": [
+          "If you order three times as much of everything, what happens to the price?",
+          "Which numbers in 2x + y = 8 should change when you multiply by 3?"
         ]
       },
       {

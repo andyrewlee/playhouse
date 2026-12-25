@@ -92,28 +92,33 @@
       },
       {
         "type": "sort",
-        "say": "Sort each point. Does it solve the system y = 2x − 2 and y = −x + 7, or not?",
-        "bins": [{"text": "Solves both equations"}, {"text": "Not a solution"}],
+        "say": "Test each point in y = 2x − 2 and in y = −x + 7. Which equations does it make true?",
+        "bins": [
+          {"text": "Both"},
+          {"text": "Only y = 2x − 2"},
+          {"text": "Only y = −x + 7"},
+          {"text": "Neither"}
+        ],
         "items": [
           {"text": "(3, 4)", "bin": 0},
+          {"text": "(5, 2)", "bin": 2},
           {"text": "(1, 0)", "bin": 1},
-          {"text": "(0, 7)", "bin": 1},
-          {"text": "(5, 2)", "bin": 1},
+          {"text": "(0, 7)", "bin": 2},
+          {"text": "(2, 3)", "bin": 3},
           {"text": "(4, 6)", "bin": 1}
         ],
         "hints": [
-          "For each point, put x into both equations and see whether each one gives the point's y.",
-          "A point that works in only one equation is on one line but not the other, so it is not a solution."
+          "For each point, put its x into the first equation. Do you get the point's y?",
+          "Now do the same with the second equation. How many of the two tests did it pass?"
         ]
       },
       {
-        "type": "choose",
-        "say": "Bike shop A charges y = 4x + 10 dollars for x hours, and shop B charges y = 6x. For 3, 4, 5 and 6 hours, shop A costs 22, 26, 30 and 34, and shop B costs 18, 24, 30 and 36. Which ordered pair solves the system?",
-        "options": [{"text": "(4, 26)"}, {"text": "(5, 30)"}, {"text": "(6, 36)"}, {"text": "(30, 5)"}],
-        "answer": 1,
+        "type": "model",
+        "say": "Bike shop A charges y = 2x + 4 dollars for x hours, and shop B charges y = 3x + 1. Plot the point that solves the system.",
+        "model": {"kind": "coordinate-plane", "max": 12, "points": [{"x": 3, "y": 10}]},
         "hints": [
-          "Look for the number of hours where the two shops cost the same.",
-          "In an ordered pair, x comes first. Here x is the hours and y is the cost."
+          "Make a table: what does each shop charge for 1 hour? For 2 hours?",
+          "In which row do the shops charge the same? In an ordered pair, do the hours or the dollars come first?"
         ]
       },
       {
@@ -122,13 +127,13 @@
         "options": [
           {"text": "(−1, 4) makes only one of the equations true."},
           {"text": "Every point on either line solves the system."},
-          {"text": "The system has no solution."},
-          {"text": "(−1, 4) makes both equations true, so it is the solution."}
+          {"text": "The system has two solutions, −1 and 4."},
+          {"text": "(−1, 4) makes both of the equations true."}
         ],
         "answer": 3,
         "hints": [
-          "A point on a line makes that line's equation true. Which lines is the crossing point on?",
-          "The crossing point is on both lines at once. How many of the equations does it make true?"
+          "If a point is on a line, what does it do to that line's equation?",
+          "How many of the two lines is the crossing point on?"
         ]
       },
       {
@@ -136,27 +141,29 @@
         "say": "Teddy says (4, 1) solves the system x + y = 5 and 2x − y = 3, because 4 + 1 = 5. Is Teddy right?",
         "options": [
           {"text": "Yes. One true equation is enough."},
-          {"text": "Yes, because 4 and 1 are both positive."},
-          {"text": "No. 2 × 4 − 1 is 7, not 3, so (4, 1) is only on the first line."}
+          {"text": "Yes. The point is on both lines."},
+          {"text": "No. The point is only on the first line."},
+          {"text": "No. The point isn't on either line."}
         ],
         "answer": 2,
         "hints": [
-          "Teddy checked one equation. Test (4, 1) in the second equation too.",
-          "What is 2 times 4, minus 1? Is that 3?"
+          "Teddy checked one equation. What about the other one?",
+          "What is 2 times 4, minus 1?"
         ]
       },
       {
-        "type": "order",
-        "say": "Put the steps for checking whether (−2, 5) solves y = −3x − 1 and 2x + y = 1 in order.",
-        "items": [
-          {"text": "Put x = −2 and y = 5 into y = −3x − 1."},
-          {"text": "5 = 6 − 1 is true, so the point is on the first line."},
-          {"text": "Put the point into 2x + y = 1: −4 + 5 = 1 is true."},
-          {"text": "Both are true, so (−2, 5) is the solution."}
+        "type": "choose",
+        "say": "Which system has the solution (−2, 5)?",
+        "options": [
+          {"text": "y = −3x + 1 and x + y = 3"},
+          {"text": "y = −3x − 1 and 2x + y = 1"},
+          {"text": "y = −3x − 1 and 2x + y = 9"},
+          {"text": "y = 5x − 2 and x + y = 3"}
         ],
+        "answer": 1,
         "hints": [
-          "Start with the first equation, then move to the second.",
-          "You can only say it is the solution after both checks come out true."
+          "Put x = −2 and y = 5 into the first equation of each system. Which systems are still possible?",
+          "Now test the second equations. What is 2 times −2, plus 5?"
         ]
       },
       {

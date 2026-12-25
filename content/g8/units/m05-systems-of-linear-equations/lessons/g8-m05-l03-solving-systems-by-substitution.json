@@ -79,17 +79,18 @@
     "screens": [
       {"type": "show", "say": "If y = 3x − 5 and y = x + 7, then 3x − 5 and x + 7 are the same number. Set them equal, solve for x, then find y.", "show": [{"text": "3x − 5 = x + 7"}, {"text": "2x = 12, so x = 6"}, {"text": "y = 6 + 7 = 13, so (6, 13)"}]},
       {
-        "type": "equation",
-        "say": "Solving a system, you reached 2x = 12. Divide both sides by 2. What is x?",
-        "a": 2,
-        "b": 6,
-        "op": "×",
-        "unknown": "b",
-        "options": [5, 6, 10],
-        "answer": 6,
+        "type": "choose",
+        "say": "For y = 3x − 5 and 2x + 4y = 8, which equation shows the substitution done correctly?",
+        "options": [
+          {"text": "2x + 12x − 5 = 8"},
+          {"text": "2(3x − 5) + 4y = 8"},
+          {"text": "2x + 3x − 5 = 8"},
+          {"text": "2x + 4(3x − 5) = 8"}
+        ],
+        "answer": 3,
         "hints": [
-          "2 times what number makes 12?",
-          "Count by 2s up to 12. How many 2s did you count?"
+          "Which letter does the first equation tell you about? Where is that letter in the second equation?",
+          "If one y is worth 3x − 5, what are four of them worth?"
         ]
       },
       {
@@ -98,8 +99,8 @@
         "options": [{"text": "(12, 6)"}, {"text": "(9, 9)"}, {"text": "(6, 12)"}, {"text": "(6, 18)"}],
         "answer": 2,
         "hints": [
-          "Replace y in x + y = 18 with 2x. What equation do you get?",
-          "x + 2x is 3x. Solve 3x = 18, then double x to find y."
+          "The first equation says y is the same as how many x's? So how many x's make 18?",
+          "Once you have x, which equation gives you y?"
         ]
       },
       {
@@ -108,8 +109,8 @@
         "options": [{"text": "(3, 7)"}, {"text": "(4, 5)"}, {"text": "(8, 4)"}, {"text": "(7, 3)"}],
         "answer": 3,
         "hints": [
-          "The first equation says what x is. Put y + 4 in place of x: 2(y + 4) + 3y = 23.",
-          "That gives 5y + 8 = 23. Find y, then add 4 to get x."
+          "The first equation tells you what x is. What do you write in place of x, and does it need parentheses?",
+          "Once you have one letter, which equation gives you the other quickly? Which one is x?"
         ]
       },
       {
@@ -118,36 +119,39 @@
         "options": [{"text": "(3, −5)"}, {"text": "(−3, 7)"}, {"text": "(1, −1)"}, {"text": "(3, 5)"}],
         "answer": 0,
         "hints": [
-          "Replace y in 3x + y = 4 with −2x + 1. What do 3x and −2x make together?",
-          "x + 1 = 4 gives x. Then put x into y = −2x + 1, and watch the sign."
+          "What can you write in place of y in 3x + y = 4? What do 3x and −2x make together?",
+          "When you go back for y, what is −2 times your x? Watch the sign."
         ]
       },
       {
         "type": "order",
         "say": "Put the steps for solving y = (1/2)x + 3 and y = −x + 9 in order.",
         "items": [
-          {"text": "Set the two expressions for y equal: (1/2)x + 3 = −x + 9."},
-          {"text": "Add x to both sides: (3/2)x + 3 = 9."},
-          {"text": "Subtract 3 and divide by 3/2: x = 4."},
-          {"text": "Find y: −4 + 9 = 5, so the solution is (4, 5)."}
+          {"text": "(1/2)x + 3 = −x + 9"},
+          {"text": "(3/2)x + 3 = 9"},
+          {"text": "(3/2)x = 6"},
+          {"text": "x = 4"},
+          {"text": "y = −4 + 9 = 5"}
         ],
         "hints": [
-          "First make one equation with only x in it.",
-          "Gather the x terms on one side before you undo the plus 3. Finding y comes last."
+          "Both equations say what y is. What can you write from that?",
+          "Which line has x on both sides? When can you find y?"
         ]
       },
       {
-        "type": "choose",
-        "say": "Teddy solved y = x + 2 and x + y = 10 and said the answer is 4. What is missing?",
-        "options": [
-          {"text": "Nothing. A system's answer is one number."},
-          {"text": "The value of y. With x = 4, y = 6, so the solution is (4, 6)."},
-          {"text": "Teddy should have said 10."}
+        "type": "debug",
+        "say": "Teddy solved x = 2y − 1 and 3x − y = 12. Tap the line with the first mistake.",
+        "steps": [
+          {"text": "x = 2y − 1, so 3(2y − 1) − y = 12"},
+          {"text": "6y − 1 − y = 12"},
+          {"text": "5y = 13"},
+          {"text": "y = 2.6 and x = 4.2"}
         ],
-        "answer": 1,
+        "wrong": 1,
+        "fix": {"text": "6y − 3 − y = 12, so 5y = 15, y = 3 and x = 5"},
         "hints": [
-          "A solution of a system is an ordered pair. How many numbers are in an ordered pair?",
-          "Teddy found x. Put x into y = x + 2 to find the other number."
+          "Check Teddy's answer in 3x − y = 12. Does it work?",
+          "How many terms does the 3 in front of the parentheses multiply?"
         ]
       },
       {

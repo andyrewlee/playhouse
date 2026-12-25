@@ -80,46 +80,55 @@
       {"type": "show", "say": "To solve a system by graphing, draw both lines and read where they cross. y = 2x − 3 starts at negative 3 and climbs 2 for each step right. y = −x + 6 starts at 6 and falls 1. They cross at (3, 3).", "show": [{"text": "y = 2x − 3"}, {"text": "y = −x + 6"}, {"text": "They cross at (3, 3)"}]},
       {
         "type": "choose",
-        "say": "Which two points would you plot to graph x + y = 6 quickly?",
-        "options": [{"text": "(0, 6) and (1, 6)"}, {"text": "(6, 6) and (0, 0)"}, {"text": "(1, 1) and (6, 6)"}, {"text": "(0, 6) and (6, 0)"}],
+        "say": "You want to graph x − 2y = 6 from its two intercepts. Which points do you plot?",
+        "options": [
+          {"text": "(0, 6) and (−2, 0)"},
+          {"text": "(0, 3) and (6, 0)"},
+          {"text": "(0, −2) and (6, 0)"},
+          {"text": "(0, −3) and (6, 0)"}
+        ],
         "answer": 3,
         "hints": [
-          "If x is 0, what does y have to be to make the sum 6?",
+          "If x is 0, what is left of the equation? What does y have to be?",
           "Now let y be 0. What does x have to be?"
         ]
       },
       {
-        "type": "choose",
-        "say": "Graph y = 3x + 4 and y = −x − 4. Where do they cross?",
-        "options": [{"text": "(−2, −2)"}, {"text": "(2, 10)"}, {"text": "(−2, 2)"}, {"text": "(0, 4)"}],
-        "answer": 0,
+        "type": "model",
+        "say": "Sketch y = 3x + 4 and y = −x − 4 on graph paper. Plot the point where they cross.",
+        "model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": -2, "y": -2}]},
         "hints": [
-          "The crossing point is on both lines. Which choices make y = 3x + 4 true?",
-          "Of those, which one also makes y = −x − 4 true?"
+          "Where does each line cross the y-axis? From there, which way does each one go for 1 step right? For 1 step left?",
+          "Which way are the lines getting closer together? Follow both that way until they meet."
         ]
       },
       {
         "type": "choose",
         "say": "On a graph, y = x + 1 and y = −2x + 5 cross between grid lines. Which is the best estimate of the crossing point?",
-        "options": [{"text": "(2, 3)"}, {"text": "(1.3, 2.3)"}, {"text": "(1, 2)"}, {"text": "(3, 4)"}],
+        "options": [
+          {"text": "(2, 3)"},
+          {"text": "(1.3, 2.3)"},
+          {"text": "(1.7, 2.7)"},
+          {"text": "(1.3, 1.7)"}
+        ],
         "answer": 1,
         "hints": [
           "Find y on each line when x is 1, and when x is 2. Which line is higher each time?",
-          "The lines swap places between x = 1 and x = 2, so the crossing has an x value between them."
+          "A good estimate nearly fits both equations. Test each choice in both."
         ]
       },
       {
         "type": "order",
         "say": "Put the steps for solving y = (1/2)x + 1 and y = −x + 7 by graphing in order.",
         "items": [
-          {"text": "Plot (0, 1), then go right 2 and up 1, and draw the first line."},
-          {"text": "Plot (0, 7), then go right 1 and down 1, and draw the second line."},
+          {"text": "Plot (0, 1), then go right 2, up 1."},
+          {"text": "Plot (0, 7), then go right 1, down 1."},
           {"text": "Read the crossing point: (4, 3)."},
-          {"text": "Check: (1/2)(4) + 1 = 3 and −4 + 7 = 3."}
+          {"text": "Check: 2 + 1 = 3 and −4 + 7 = 3."}
         ],
         "hints": [
-          "You need both lines drawn before you can see where they cross.",
-          "The check comes last, after you have read a point."
+          "The equations come in an order. Which line would you draw first?",
+          "Can you read a crossing before both lines are drawn? What do you do with a point once you have read it?"
         ]
       },
       {
@@ -141,16 +150,17 @@
       },
       {
         "type": "choose",
-        "say": "Teddy graphed y = 2x − 3 and y = −x + 6 and read the crossing as (3, 4). How can you tell Teddy misread the graph?",
+        "say": "Teddy graphed y = 2x − 3 and y = −x + 6 and read the crossing as (3, 4). What does a check show?",
         "options": [
-          {"text": "You can't tell without drawing a new graph."},
-          {"text": "(3, 4) is right because 3 + 4 = 7."},
-          {"text": "Check it: 2 × 3 − 3 is 3, not 4, so (3, 4) is not on the first line."}
+          {"text": "(3, 4) fits both equations, so Teddy read it well."},
+          {"text": "(3, 4) fits only y = −x + 6."},
+          {"text": "(3, 4) fits neither equation."},
+          {"text": "You can't tell without drawing a new graph."}
         ],
         "answer": 2,
         "hints": [
-          "A crossing point must make both equations true. Test (3, 4) in y = 2x − 3.",
-          "What is 2 times 3, minus 3? Does that match the y of Teddy's point?"
+          "What y does each equation give when x is 3?",
+          "Is either of those the y in Teddy's point?"
         ]
       },
       {
