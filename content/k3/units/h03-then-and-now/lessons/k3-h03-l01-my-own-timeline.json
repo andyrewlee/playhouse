@@ -68,7 +68,7 @@
       },
       {
         "type": "order",
-        "say": "Put this in order: seed, sprout, sunflower.",
+        "say": "How does a sunflower grow? Put the pictures in order.",
         "items": [{ "picture": "seed" }, { "picture": "sprout" }, { "picture": "sunflower" }],
         "hints": ["What do you put in the ground?", "The flower comes last. What pokes up out of the soil before that?"]
       },
