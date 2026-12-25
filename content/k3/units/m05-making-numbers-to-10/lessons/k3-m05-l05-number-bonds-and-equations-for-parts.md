@@ -145,7 +145,7 @@ You are a learning machine that has seen three examples, all with the bigger par
 
 **You need:** number cards 0 to 10, two sets, shuffled; paper and a pencil
 
-Two players. Deal 4 cards to each. On your turn, take the top card of the pile (or the last card the other player threw away). If three of your cards make a bond, like 7, 4 and 3, lay them down in a bond shape with the whole on top, and read it both ways: "7 equals 4 plus 3, and 4 plus 3 equals 7." Then throw one card away, face up. The first player to lay down 2 bonds wins. The choice is which card to keep: hold on to the 7 and hope for a 3, or throw it away?
+Two players. Deal 4 cards to each. On your turn, take the top card of the pile (or the last card the other player threw away). If three of your cards make a bond, like 7, 4 and 3, lay them down in a bond shape with the whole on top, and read it both ways: "7 equals 4 plus 3, and 4 plus 3 equals 7." Then throw one card away, face up. If you laid down a bond, take cards from the pile until you have 4 again. The first player to lay down 2 bonds wins. The choice is which card to keep: hold on to the 7 and hope for a 3, or throw it away?
 
 ### True or Trick Plates (5 min)
 
