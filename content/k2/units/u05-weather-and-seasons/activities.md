@@ -46,7 +46,7 @@ Hands-on games for Day 3 of each lesson, the week 4 review days, and any time. E
 **Time:** 8 to 10 minutes
 **You need:** a ball, an umbrella (or the u letter card), the B b U u letter cards, b and u picture cards plus a few others (sun, map, cat), 10 dried beans and a cup for each player
 **How to play:**
-1. The moves: a word that starts with /b/ means bounce the ball; a word that starts with /u/ means umbrella up (or reach up high); any other word means freeze.
+1. Open the umbrella yourself before you start, away from faces. The moves: a word that starts with /b/ means bounce the ball; a word that starts with /u/ means umbrella up (or reach up high); any other word means freeze.
 2. Take turns being the caller. The caller turns over a picture card and says its word: "bus." The mover does the move.
 3. The right move earns the mover one bean "raindrop" for their cup. After each one, hold up the letter card: "Bus starts with /b/. B says /b/."
 4. When the cards run out, the caller may make up a word, silly words too, as long as it starts with /b/, /u/ or a freeze sound ("bobble!" "ummy!" "mip!"). The caller picks: an easy word, or a sneaky one like "bear" that tempts an umbrella?

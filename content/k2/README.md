@@ -24,6 +24,14 @@ Each lesson comes back on three different days, in three different ways:
 
 Coming back after a day or two is what makes it stick, so don't do all three at once. Today spreads them out for you. The weekly table in each unit guide is another way to fit the unit into four days; if you follow Today, you don't need it. The screens in the app take about 5 minutes. Sit beside your child for them.
 
+## If your child won't
+
+A child who says no isn't telling you they can't. Ask once, warmly. If it's still no, play the game yourself with a stuffed animal, get it a little wrong, and let your child catch you. If that doesn't bring them over, put it away without a word about it and offer it at another time of day.
+
+Three no's to the same lesson usually mean it is too hard or too long. Use "If it's too hard" in the lesson, or do only its first half. Hungry, tired or poorly children don't learn letters, so read them a story and stop for the day. Nothing here is lost by waiting a week.
+
+If they want to but **can't**, show them, do one together, and end on something they can do. "If it's too hard" in every lesson tells you the smaller step.
+
 ## The evening before Unit 1
 
 1. Read the first lesson once. It takes about 5 minutes.
@@ -60,3 +68,8 @@ Children this age differ by many months, and not knowing a letter is not a warni
 ## What the codes mean
 
 Next to many skills you'll see a code such as RF.K.2a. It points to one line of the **Common Core**, a list of what children in most US states learn in reading and math each year. The list starts in Kindergarten, so this year works toward it. You never need to look a code up.
+
+- **Names and years in square brackets**, such as [NELP 2008], are the studies an idea comes from. Skip them unless you're curious.
+- **CSTA** and **AI4K12** are two lists of what children learn about computers. You'll see them only in the "Computer science twist", which is optional. So is **PK.CS**, our own mark for a computing idea.
+- **Exposure** means your child meets something and nobody expects them to know it yet.
+- **Secure** means your child has shown it on 2 different days, in 2 different kinds of play.

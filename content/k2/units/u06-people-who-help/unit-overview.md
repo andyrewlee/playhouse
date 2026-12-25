@@ -37,7 +37,7 @@ No plus or minus signs and no written sums in this unit. "3 and 2 make 5" is sai
 
 ## Weekly plan
 
-Each lesson runs 3 days: Day 1 teach (the lesson script), Day 2 practice in a new format (in the lesson file), Day 3 a hands-on activity from the unit's Activities. Each learning day has one literacy lesson and one math lesson (about 10 to 12 minutes each) with a movement break between. If your family does a fifth day, use it for the Number Race, the EF game of the unit and a favorite book (see Notes for parents).
+Each lesson runs 3 days: Day 1 teach (the lesson script), Day 2 practice in a new format (in the lesson file), Day 3 a hands-on activity from the unit's Activities. Each learning day has one literacy lesson and one math lesson (about 10 to 12 minutes each) with a movement break between. If your family does a fifth day, use it for the Number Race, the unit's self-control game and a favorite book (see Notes for parents).
 
 | Week | Day | Literacy | Math |
 |---|---|---|---|
@@ -55,7 +55,7 @@ Each lesson runs 3 days: Day 1 teach (the lesson script), Day 2 practice in a ne
 | 23 | 4 | l04 Day 3: "Make a Helper Book" | l08 Day 3: "Mail Carrier Package Sort" or "Kitchen Pour Station" |
 | 23 | 5 | k2-u06-l09 Ask for Help, Ask to Find Out: Day 1 teach | (fifth day: Number Race and a favorite book) |
 | 24 | 1 | Review and play: "Mail a Last Sound" plus letter of the day with w v y z | Review and play: "Number Race to 20" (race board) |
-| 24 | 2 | k2-u06-l10 Take Turns Talking: Day 1 teach, then "Helper Says" (EF game) | Review and play: "Fire Truck Story Stop" mixing add-to and take-from |
+| 24 | 2 | k2-u06-l10 Take Turns Talking: Day 1 teach, then "Helper Says" (self-control game) | Review and play: "Fire Truck Story Stop" mixing add-to and take-from |
 | 24 | 3 | Unit check, literacy items c01 to c06, played as games | Unit check, math items c07 and c08 |
 | 24 | 4 | Re-play any "not yet" literacy item from its activity | Unit check, math items c09 to c12; re-play any "not yet" item |
 | 24 | 5 | l09 Day 2: Ask the Story and help moments; l10 Day 2: Talk Ball at dinner; then literacy items c13 and c14 (Day 3 of l10: "Talking Stick Circle" next week) | (fifth day: Number Race and a favorite book) |
@@ -164,7 +164,7 @@ Also keep the daily routines going: calendar count on the number path (count the
 - **Story math is acting, not memorizing.** Children this age solve "how many now?" by moving things and counting them all. Fingers and toys are the right tools, not a crutch. Skip plus and minus signs and worksheets of sums; Kindergarten adds those once the stories make sense.
 - **Praise the thinking, not the child.** Say what your child did: "You moved each cookie so you didn't count it twice," "You tested it on the balance instead of guessing." Skip "smart" and skip stickers or prizes for learning.
 - **Screens stay short and shared.** The app part of each lesson is a few minutes, with you alongside, then off to the real game. In the app, a wrong tap gets a gentle hint and your child always finishes the item successfully.
-- **EF game of the unit: "Helper Says" (head, toes, switch).** A Head-Toes-Knees-Shoulders game: first, touch the body part you name. When that's easy, play the opposite: "When I say head, touch your toes. When I say toes, touch your head." Step up only after about 4 of 5 good rounds. Play it twice a week as a movement break (full rules in the unit's Activities) [Diamond & Lee 2011].
+- **Self-control game of the unit: "Helper Says" (head, toes, switch).** A Head-Toes-Knees-Shoulders game: first, touch the body part you name. When that's easy, play the opposite: "When I say head, touch your toes. When I say toes, touch your head." Step up only after about 4 of 5 good rounds. Play it twice a week as a movement break (full rules in the unit's Activities) [Diamond & Lee 2011].
 - **Feelings word of the unit: lonely.** In "Busy Day on Maple Street," Yara feels lonely in a new place, and the helpers help. Use the word when it fits: "You miss Grandma. You might feel a little lonely. Let's draw her a picture." Ask, "What could we do for someone who feels lonely?" Keep practicing one turtle breath (stop, tuck in, take 3 slow breaths) when your child is calm.
 - **Who knows what? (a thinking game).** Show your child a crayon box with a toy car hidden inside instead of crayons. "What do you think is in here?" Open it. Then: "Teddy hasn't looked inside. What will Teddy think is in the box?" Many children start to say "crayons!" between 4 and 5; it's a sign of growing understanding of other people's thoughts. Just play; there's no wrong answer.
 - **Number Race every week.** Play "Number Race to 20" on the race board once or twice a week. Have your child say the number on each square they land on; that is what makes straight-line number games work [Siegler & Ramani 2008; Siegler & Ramani 2009].

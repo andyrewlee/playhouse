@@ -75,7 +75,7 @@ Patterns are not a separate Kindergarten standard in the Common Core, but they a
 ## Day 2: practice in a new format
 
 **Party crafts: pattern necklaces and crowns.**
-1. **Pattern necklace (6 min).** Give your child a bowl of two-color cereal (or pasta) and the yarn. **Say:** "Make a pattern necklace. Choose your pattern first: A B? A A B? Tell me your plan." Your child threads it. Every few pieces, stop and read it together: "orange, orange, purple..." Tie it and wear it at the table (off again for climbing and naps).
+1. **Pattern necklace (6 min).** Give your child a bowl of two-color cereal (or pasta) and the yarn. **Say:** "Make a pattern necklace. Choose your pattern first: A B? A A B? Tell me your plan." Your child threads it. Every few pieces, stop and read it together: "orange, orange, purple..." Join the ends with a bit of tape, not a knot, so it pulls apart if it catches on something. Wear it at the table, and take it off for climbing and naps.
 2. **Pattern crown (4 min).** On a strip of paper, your child draws or stamps a pattern (shapes, stickers, fingerprints) all the way along. Tape it into a crown.
 3. **Same pattern, three ways (2 min).** **Say:** "Your necklace is A A B. Can you make A A B with your voice? With your hands? With toys?" Stretch goal: say it in letters, "A, A, B."
 

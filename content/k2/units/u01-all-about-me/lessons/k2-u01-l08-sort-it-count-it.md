@@ -84,7 +84,7 @@ In Kindergarten, children sort objects into groups, count how many are in each g
 5. **Or Shoe Sort.** Sort all the family's shoes by whose they are, or by kind (sneakers, boots, sandals). Count each group. "Who has the most shoes?" The winner of "most shoes" gets to carry them back to the door.
 6. **Switch the rule.** Mix it back up and sort a second way.
 
-**Listen for:** Your child choosing and saying a rule, counting each group correctly, and telling which has more. This is the second format for the mastery check.
+**Listen for:** Your child choosing and saying a rule, counting each group correctly, and telling which has more. This is the second format for the unit check.
 
 **Day 3:** play "Clean-Up Sort and Count" from the unit's Activities.
 

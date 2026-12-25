@@ -137,7 +137,7 @@ Also keep the daily routines going: calendar count on the number path, a letter 
 - **Stop while it's fun.** If your child is tired or upset, end on something easy and come back tomorrow.
 - **On screens:** the interactive lessons are short. Sit with your child, talk about what they see, and then do the real thing with objects.
 
-## EF game of the unit
+## Self-control game of the unit
 
 **Head-Toes-Knees-Shoulders, switched.** This builds self-control and attention, which support learning in every subject.
 - **How to play:** Say "Touch your head" and "Touch your toes"; your child does the opposite (head means toes, toes means head). Do 6 to 8 commands. Then add a second pair: knees means shoulders, shoulders means knees.

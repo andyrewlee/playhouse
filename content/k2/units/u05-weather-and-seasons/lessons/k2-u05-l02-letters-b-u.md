@@ -41,7 +41,7 @@ By the end of Kindergarten, children name every upper- and lowercase letter (RF.
 ### I do: show (3 min)
 **Do:** Turn over B and b and hold up the mirror.
 **Say:** "Our three friends start with B. Big B, little b. B says /b/. Watch my lips press together and pop: /b/, /b/, ball." Bounce the ball once on each /b/.
-**Do:** Open the umbrella over both of you and turn over U and u.
+**Do:** Stand up, point the umbrella away from both your faces and open it. Hold it over the two of you and turn over U and u.
 **Say:** "This is U. It's red because it's a vowel, like A and O. U says /u/, as in umbrella and up!" Push the umbrella up on "up."
 **Do:** Write a big lowercase b on paper as you talk: "Start at the top. Big line all the way down. Bounce back up and around for the tummy." Then u: "Start at the top. Down, around like a cup, up, and a little line down."
 

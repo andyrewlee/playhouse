@@ -2,7 +2,7 @@
 
 This page has two parts, and a third page goes with them:
 
-1. **The Unit 8 check** (items k2-u08-c01 to c10): one short game for each skill taught in this unit. Play them on Week 32, Day 1, or notice them during the Day 2 and Day 3 games of each lesson.
+1. **The Unit 8 check** (items k2-u08-c01 to c10): one short game for each skill taught in this unit. Most of them you can mark during the Day 2 and Day 3 games of each lesson, in weeks 30 and 31. Play only the ones that are left, over Week 32, Days 1 and 2. Four or five games in one day is plenty.
 2. **The End-of-Pre-K 4 readiness check**: the 21 skills on the "Secure by the end of Pre-K 4" list in the level guide, as short games over 4 days (the "Met, not yet secure" skills are listed to notice, not checked), with exactly which lessons to repeat if a skill is not yet solid before starting Kindergarten.
 3. **The End-of-Pre-K 4 mixed review**: fifteen games in three short sittings, played after the readiness check, that put two or more Pre-K 4 skills into one task to see that they hold up when they come mixed.
 
@@ -31,6 +31,7 @@ This page has two parts, and a third page goes with them:
 ### k2-u08-c02 Names all upper- and lowercase letters (l02)
 - **Play:** Letter Pond. Mix the 26 lowercase cards face down on a towel. Play on 2 days: lowercase one day, uppercase the other.
 - **Say:** "Go fishing! Tell me the name of each letter you catch."
+- **Save a day:** this is the same game as the first three in the readiness check (k2-exit-01 to 03). Play it once for both, and copy your marks over.
 - **Got it:** names all 26 in each case, fixing any slip on their own.
 - **Almost:** 1 to 5 letters slow or missed in one case.
 - **Not yet:** 6 or more letters missed in a case.
@@ -94,8 +95,8 @@ This page has two parts, and a third page goes with them:
 ### k2-u08-c09 Makes, describes and translates a pattern (l08)
 - **Play:** Pattern Band Leader (in the unit's Activities), with pattern tiles out first.
 - **Say:** "Make your own pattern with the tiles. Show me the part that repeats. Now turn it into a parade: what moves will you do?"
-- **Got it:** a pattern with at least 2 full repeats, names or frames the core, and moves that match the pattern.
-- **Almost:** makes and extends a pattern but needs help naming the core or matching the moves.
+- **Got it:** a pattern with at least 2 full repeats, shows the part that repeats, and moves that match the pattern.
+- **Almost:** makes and extends a pattern but needs help finding the part that repeats or matching the moves.
 - **Not yet:** makes a row without a repeat.
 - **Next:** Got it: pattern hunts around the house. Almost: say every pattern aloud in rhythm while building; use the pattern window. Not yet: repeat ABB, AAB and ABC patterns (k2-u05-l08), and AB patterns (k2-u02-l08) if needed.
 
@@ -125,7 +126,7 @@ These two games put two skills from this unit into one task. Play them last, wit
 
 ## End-of-Pre-K 4 readiness check
 
-These games check the **21 skills that should be secure by the end of Pre-K 4**: the "Secure by the end of Pre-K 4" list under "Where Pre-K 4 starts and ends" in the level guide. Play them over 3 or 4 short days (about 15 minutes a day: a literacy part, a movement break, then a math part). Almost all of them are games your child already knows, so it feels like a "best of Pre-K 4" week. Mark each skill on the record table at the end of this page.
+These games check the **21 skills that should be secure by the end of Pre-K 4**: the "Secure by the end of Pre-K 4" list under "Where Pre-K 4 starts and ends" in the level guide. Play them over 4 short days (about 15 minutes a day: a literacy part, a movement break, then a math part). Day 1 is the longest, because it has the letters. If your child has had enough after one pond, stop, and do the rest tomorrow. Six short days are as good as four. Almost all of them are games your child already knows, so it feels like a "best of Pre-K 4" week. Mark each skill on the record table at the end of this page.
 
 Part 2 lists the skills your child **met** in Pre-K 4 that Kindergarten is meant to make secure. You don't check those, and they never hold back Kindergarten.
 
@@ -346,7 +347,7 @@ Your child met these in Pre-K 4, and some children already have them. They are *
 - All 26 letters in both cases, and every letter sound (c02 and c03 above show where things stand).
 - Short vowel sounds: a, e, i, o, u.
 - Splitting a word into 3 sounds (c01, Robot Bug's sound boxes).
-- Building CVC words with letter tiles (c04, Word Builder Café).
+- Building three-letter words such as sat with letter tiles (c04, Word Builder Café).
 - Counting to 30 and beyond (Pre-K 4 lessons stretch to 50; keep the calendar count going).
 - Writing numerals 0 to 5 (Number Chef is a fun way to play with it).
 - Partners of 5 (Hide and Seek 5).

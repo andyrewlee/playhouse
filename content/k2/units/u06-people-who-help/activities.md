@@ -15,7 +15,7 @@ Hands-on games for Day 3 of each lesson, the review days in week 24, and any tim
 | Five Little Firefighters: Couch Truck | take-from stories; zero | k2-u06-l07 |
 | Mail Carrier Package Sort | heavier and lighter | k2-u06-l08 |
 | Kitchen Pour Station | holds more, holds less | k2-u06-l08 |
-| Helper Says (EF game) | self-control and switching rules; listening | the whole unit |
+| Helper Says (self-control game) | self-control and switching rules; listening | the whole unit |
 
 ## Doctor Ears Clinic
 
@@ -292,9 +292,9 @@ Hands-on games for Day 3 of each lesson, the review days in week 24, and any tim
 
 **Why it works:** Following a simple rule (only the stick talks) while waiting and listening builds self-control, and back-and-forth talk where the child does a lot of the talking grows language [Diamond & Lee 2011; Whitehurst et al. 1988].
 
-## Helper Says (EF game)
+## Helper Says (self-control game)
 
-**Skill:** self-control, listening and switching rules (all lessons; the EF game of the unit)
+**Skill:** self-control, listening and switching rules (all lessons; the unit's self-control game)
 
 **Standards:** PK.EF
 

@@ -22,7 +22,7 @@ Seeing a small amount instantly, without counting, is called subitizing, and chi
 
 ## Before you start (2 minutes)
 
-1. Lay out four cards face down in a row for the hook: dice 3, scattered 3, dice 4 and dice 2.
+1. Lay out four cards face down in a row for the warm-up: dice 3, scattered 3, dice 4 and dice 2.
 2. Stack the other cards in a mixed order under the paper.
 3. Practice the flash: lift the paper, think "one-Mississippi, two-Mississippi," cover it again. About 2 seconds. Longer, and your child will count one by one; that's fine, but it's not today's skill.
 4. Sit side by side, so the cards face your child.
@@ -30,7 +30,7 @@ Seeing a small amount instantly, without counting, is called subitizing, and chi
 ## Lesson script
 
 ### Warm-up: quick review (2 min)
-**Do:** Turn the four hook cards face up: dice 3, scattered 3, dice 4, dice 2.
+**Do:** Turn those four cards face up: dice 3, scattered 3, dice 4, dice 2.
 **Say:** "One of these doesn't belong. Which one? Why?"
 **Listen for:** Lots of right answers. "The 2, it's the littlest." "That messy one, the dots are all over." "The 4, it's a square." Each reason is good: "Yes! The messy one is the only one not in a pattern."
 **Do:** If your child counts each dot with a finger, that's fine for now. Say: "You counted. Today we'll try to see them so fast there's no time to count."
@@ -76,7 +76,7 @@ Seeing a small amount instantly, without counting, is called subitizing, and chi
 3. **Party Plates.** Draw 2, 3, 3 and 4 dots (or put stickers) on 4 paper plates. Put one 3 in a line and the other 3 in a triangle. Flash each plate like a dot card.
 4. **Your child makes a plate.** Turn one plate over. **Say:** "Make a plate with 3 dots. Put them any way you like. Then flash it to me!" If you get it right, your child makes a trickier one.
 
-**Listen for:** Quick, sure answers for 1 to 4 with beans and plates, without pointing and counting. This is the second format for the mastery check.
+**Listen for:** Quick, sure answers for 1 to 4 with beans and plates, without pointing and counting. This is the second format for the unit check.
 
 **Day 3:** play "Quick Look Peekaboo" from the unit's Activities.
 

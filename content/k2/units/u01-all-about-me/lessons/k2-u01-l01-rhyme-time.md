@@ -89,7 +89,7 @@ In Kindergarten, the Common Core asks children to recognize and make rhyming wor
 4. A hop on a "no" pair means one step back. Your child will think that is hilarious.
 5. At the pillow, switch: your child says the pairs and you hop or freeze. Silly made-up words count ("toes ... zoes!"). Finish with the whole "This Is Me" poem; at "say ... hooray," your child shouts "Hooray!"
 
-**Listen for:** At least 4 of 5 right hops and freezes, including the same-start pairs. This is the second format for the mastery check.
+**Listen for:** At least 4 of 5 right hops and freezes, including the same-start pairs. This is the second format for the unit check.
 
 **Day 3:** play "Rhyme Basket" from the unit's Activities.
 

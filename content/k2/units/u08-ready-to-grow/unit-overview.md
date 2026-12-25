@@ -1,6 +1,6 @@
 # Unit 8: Ready to Grow
 
-This is the last unit of Pre-K 4, and it is a celebration. Think back to the start of the year: your child knew a handful of letters, counted to about 20 and could tell when two words rhymed. Now your child knows all 26 letters, big and little, says their sounds, counts to 50, blends sounds into words, solves little story problems and makes patterns of their own. That is a whole year of growing, done a few playful minutes at a time, by the two of you together. Take a moment to enjoy it.
+This is the last unit of Pre-K 4, and it is a celebration. Think back to the start of the year: your child knew a handful of letters, counted to about 20 and could tell when two words rhymed. Now your child has met all 26 letters, big and little, and their sounds, has counted toward 50 with you, blends sounds into words, solves little story problems and makes patterns of their own. Some of this will be solid and some still wobbly. That is how it should be: the readiness check asks for 18 big letters and 15 little ones, not all 26. That is a whole year of growing, done a few playful minutes at a time, by the two of you together. Take a moment to enjoy it.
 
 Unit 8 does three things. It **finishes the Pre-K 4 sound path** (splitting a word into its 3 sounds). It gives your child a **first, guaranteed-to-succeed taste of building words with letters** (am, at, sat), which is where Kindergarten starts. And it **brings back everything from the year** in games, so that the skills are fresh and secure before Kindergarten begins. The unit ends with a 4-day "End-of-Pre-K 4 readiness check" (in the unit check), played as games, and a "Look How I've Grown" show for the family.
 
@@ -49,8 +49,8 @@ Four learning days a week, about 25 minutes a day: one literacy lesson and one m
 | 31 | 3 | l03 Day 3: Word Builder Café | l07 Day 3: Sock Drawer Graph or Snack Graph |
 | 31 | 4 | l04 Day 3: Author's Chair Party | l08 Day 3: Pattern Band Leader |
 | 31 | 5 | l09 Day 2: Tell Me More with your child's book; then literacy item c10 | (fifth day: Number Path Hop and a favorite book) |
-| 32 | 1 | Unit 8 check, literacy items (as games) + Robot Bug Says | Unit 8 check, math items (as games) + Number Path Hop |
-| 32 | 2 | Review play: any favorite activity from this unit | Review play: any favorite activity from this unit |
+| 32 | 1 | Unit 8 check: the first two or three literacy games you haven't already seen them do | Unit 8 check: the first two or three math games you haven't already seen them do |
+| 32 | 2 | Unit 8 check: the literacy games that are left, or a favorite activity | Unit 8 check: the math games that are left, or a favorite activity |
 | 32 | 3 | End-of-Pre-K 4 readiness check, Day 1 (literacy games) | End-of-Pre-K 4 readiness check, Day 1 (math games) |
 | 32 | 4 | End-of-Pre-K 4 readiness check, Day 2 | End-of-Pre-K 4 readiness check, Day 2 |
 | 33* | 1-2 | End-of-Pre-K 4 readiness check, Days 3 and 4 | then the **Look How I've Grown Show** (from the unit's Activities) |
@@ -126,11 +126,11 @@ The daily routines keep running too: calendar count (now try counting on from ye
 
 ## Notes for parents
 
-- **Celebrate the year, out loud.** Tell your child specifically what they can do now: "In the fall you knew the letters in your name. Now you know all 26!" Specific, honest praise of effort and progress is better than "you're so smart". Skip sticker charts and prizes for learning; the pride is the reward.
+- **Celebrate the year, out loud.** Tell your child specifically what they can do now: "In the fall you knew the letters in your name. Now you know twenty!" (Use your child's own number.) Specific, honest praise of effort and progress is better than "you're so smart". Skip sticker charts and prizes for learning; the pride is the reward.
 - **Splitting sounds and building words are previews.** Lessons l01 and l03 reach into Kindergarten on purpose. If your child splits the first and last sounds but needs help with the middle, or builds "sat" only with you, that is right where a child finishing Pre-K 4 typically is. Keep it light and successful; Kindergarten teaches these step by step.
 - **The book is a keepsake.** Date it and keep it. You might make the same kind of book at the end of Kindergarten and read them side by side.
 - **"Still growing" is a good word.** Use it for letters, numbers or skills that are not secure yet. It tells your child that not knowing yet is normal and temporary. The readiness check says exactly which lesson to repeat for each skill.
 - **The readiness check is not a test.** It's a few short games over 4 days so that you know where your child stands before Kindergarten. Your child should not feel checked. If a game goes badly on one day, try it again on another day; young children's performance changes a lot from day to day.
 - **Going on to Kindergarten.** Kindergarten starts with warm-up units that review the Pre-K 4 skills, so a few "still growing" items are expected and fine. Use the readiness check to decide whether to spend a week or two repeating Pre-K 4 lessons first.
-- **If something worries you,** the Pre-K 4 developmental expectations page explains the wide normal range at this age and when the CDC suggests talking with your pediatrician. Not yet knowing a Pre-K 4 goal is not, on its own, a reason to worry.
+- **If something worries you,** read "If something worries you" in the level guide. It has the CDC's short list of what most children do at this age, and when to talk with your child's doctor. Not yet knowing a Pre-K 4 goal is not, on its own, a reason to worry.
 - **End with a party.** The "Look How I've Grown Show" in the unit's Activities lets your child show the family what they learned this year: a song, a pattern dance, their book and a word they built. You've both earned it.

@@ -15,7 +15,7 @@ In Kindergarten, children count to 100 (K.CC.1) and count objects by saying one 
 
 ## Materials
 
-- 10 to 12 small things that are easy to pick up: crackers, blocks, toy cars, large buttons or bottle caps. (Keep tiny things away from babies and toddlers.)
+- 10 to 12 small things that are easy to pick up: crackers, blocks, toy cars, large buttons or bottle caps. (Keep tiny things away from babies and toddlers. If you use food, your child eats it sitting down.)
 - 2 plates or bowls: the "waiting plate" and the "counted plate."
 - A stuffed animal or puppet to be "Counting Bear."
 - `number-path`: the 1-20 path, cut out and glued into one long strip.
@@ -80,7 +80,7 @@ In Kindergarten, children count to 100 (K.CC.1) and count objects by saying one 
 4. **Count other things.** Your child claps 6 times, hops 8 times, or climbs the stairs, counting each one. Even sounds and jumps can be counted.
 5. Sing the stomp-and-clap song once more, all the way to 20.
 
-**Listen for:** One counter per box with the right number, and the song to 20 without skips. This is the second format for the mastery check.
+**Listen for:** One counter per box with the right number, and the song to 20 without skips. This is the second format for the unit check.
 
 **Day 3:** play "Freeze Dance Count" from the unit's Activities.
 

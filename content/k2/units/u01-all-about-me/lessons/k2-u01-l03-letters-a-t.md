@@ -87,7 +87,7 @@ In Kindergarten, children name all upper- and lowercase letters (RF.K.1d), give 
 4. When all the mail is in, open the box together and check each one: "A, /a/, ant." Any card in the wrong slot gets "returned to sender" and mailed again.
 5. Add the m and s cards and two more slots if your child wants more.
 
-**Listen for:** Your child saying the word and the sound before mailing it, and getting most of them right. This is the second format for the mastery check.
+**Listen for:** Your child saying the word and the sound before mailing it, and getting most of them right. This is the second format for the unit check.
 
 **Day 3:** play "Letter Hop" from the unit's Activities.
 

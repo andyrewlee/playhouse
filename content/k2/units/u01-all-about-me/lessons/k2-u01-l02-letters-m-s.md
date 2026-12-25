@@ -83,7 +83,7 @@ In Kindergarten, the Common Core asks children to name all upper- and lowercase 
 4. **Make the letters by hand.** Roll playdough into a long snake and bend it into an s. Make little m with two humps. Or draw big M, little m, big S and little s with one finger in a tray of salt. Show your child once, then let your child make them any way they can. Wobbly is fine; making the letter freehand is what helps it stick [James & Engelhardt 2012].
 5. **Say each time:** "S, sss" or "M, mmm."
 
-**Listen for:** Your child humming or hissing at most m and s words, and saying the name and sound for each letter they make. This is the second format for the mastery check.
+**Listen for:** Your child humming or hissing at most m and s words, and saying the name and sound for each letter they make. This is the second format for the unit check.
 
 **Day 3:** play "Hum or Hiss House Hunt" from the unit's Activities.
 

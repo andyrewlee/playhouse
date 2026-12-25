@@ -13,7 +13,7 @@
 ## What your child will learn
 
 **Literacy**
-- Blends onset and rime out loud with picture choices: /s/ ... /un/ makes sun (k2-u05-l01; RF.K.2c).
+- Slides a word's first sound and the rest of it together, out loud, with picture choices (teachers say "blends onset and rime"): /s/ ... /un/ makes sun (k2-u05-l01; RF.K.2c).
 - Names B, b, U, u, K, k, J, j and says /b/, /u/, /k/, /j/; finds pictures that start with those sounds (k2-u05-l02, k2-u05-l03; RF.K.1d, RF.K.3a, RF.K.3b).
 - Knows that c and k can both say /k/ (k2-u05-l03).
 - Matches uppercase and lowercase letters your child knows (k2-u05-l04; RF.K.1d).
@@ -24,11 +24,11 @@
 - Shows zero as an empty set and reads the numeral 0; says the next number for "one more" without recounting (k2-u05-l05; K.CC.3, K.CC.4c).
 - Breaks 5 into two parts in several ways with a part-whole mat, counters and fingers, and finds a hidden part (k2-u05-l06; K.OA.3).
 - Names hexagons, ovals and rhombuses in any size or turn, describes them by sides and corners, and finds shapes around the house with position words (k2-u05-l07; K.G.1, K.G.2, K.G.4).
-- Copies and extends ABB, AAB and ABC patterns and shows the part that repeats (k2-u05-l08; pattern foundation, no K standard).
+- Copies and extends ABB, AAB and ABC patterns (red, blue, blue; red, red, blue; red, blue, green) and shows the part that repeats (k2-u05-l08; pattern foundation, no K standard).
 
 ## Weekly plan
 
-Each lesson runs 3 days: Day 1 teach (the lesson script), Day 2 practice in a new format (in the lesson file), Day 3 a hands-on activity from the unit's Activities. Each learning day has one literacy lesson and one math lesson (about 10 to 12 minutes each) with a movement break between. If your family does a fifth day, use it for the Number Race, the EF game and a favorite book (see Notes for parents).
+Each lesson runs 3 days: Day 1 teach (the lesson script), Day 2 practice in a new format (in the lesson file), Day 3 a hands-on activity from the unit's Activities. Each learning day has one literacy lesson and one math lesson (about 10 to 12 minutes each) with a movement break between. If your family does a fifth day, use it for the Number Race, the self-control game and a favorite book (see Notes for parents).
 
 | Week | Day | Literacy (10-12 min) | Math (10-12 min) |
 |---|---|---|---|
@@ -46,7 +46,7 @@ Each lesson runs 3 days: Day 1 teach (the lesson script), Day 2 practice in a ne
 | 19 | 4 | l04 Day 3: "Mitten Match Clothesline" or "Snow Writing" | l08 Day 3: "Weather Pattern Parade" (body version) |
 | 19 | 5 | k2-u05-l09 What Did We See? Weather Walk Report: Day 1 teach | (fifth day: Number Race and a favorite book) |
 | 20 | 1 | Review and play: "Puddle Hop Blending" plus letter-of-the-day with b u k j | Review and play: "Snowflake Number Race" (race board) |
-| 20 | 2 | Review and play: "Weather Report Freeze" (EF game) and the unit book | Review and play: "Snowball Shake and Spill" and a shape spy walk |
+| 20 | 2 | Review and play: "Weather Report Freeze" (the self-control game) and the unit book | Review and play: "Snowball Shake and Spill" and a shape spy walk |
 | 20 | 3 | Unit check, literacy items c01 to c05, played as games | Unit check, math items c06 to c08 |
 | 20 | 4 | Re-play any "not yet" literacy item from its activity | Unit check, math items c09 to c12; re-play any "not yet" item |
 | 20 | 5 | l09 Day 2: Weather Bear's walk and yesterday's report; then literacy item c14 | (fifth day: Number Race and a favorite book) |
@@ -147,7 +147,7 @@ Also keep the daily routines going: calendar count on the number path, letter of
 - **Zero is a real number.** Children often say "nothing" or "none." Accept it and add the math word: "Yes, none. The math word is zero."
 - **Praise the thinking, not the child.** Say what your child did: "You slid the sounds together," "You counted the sides to check." Skip "smart" and skip stickers or prizes for learning; your attention and the next game are the reward.
 - **Screens stay short and shared.** The app part of each lesson is a few minutes, with you sitting alongside, then off to the real game.
-- **EF game of the unit: "Sort, then switch."** Put out pattern tiles in 2 colors and 2 shapes (red and blue circles and squares). Your child sorts by color. Then say, "Switch! Now sort by shape." Start with a clear warning before the switch; when that's easy (about 4 of 5 rounds), switch with less warning, or play "Weather Report Freeze" in the unit's Activities. Twice a week in a warm-up or movement break is plenty [Diamond & Lee 2011].
+- **Self-control game of the unit: "Sort, then switch."** Put out pattern tiles in 2 colors and 2 shapes (red and blue circles and squares). Your child sorts by color. Then say, "Switch! Now sort by shape." Start with a clear warning before the switch; when that's easy (about 4 of 5 rounds), switch with less warning, or play "Weather Report Freeze" in the unit's Activities. Twice a week in a warm-up or movement break is plenty [Diamond & Lee 2011].
 - **Feelings word of the unit: worried.** In "Bear's Rain Bucket," Bear feels worried that it won't rain. Use the word when it fits: "You look worried about the thunder. Thunder is loud, but we're safe inside." Practice one turtle breath (stop, tuck in, take 3 slow breaths) once a day when your child is calm, so it's ready when feelings get big.
 - **Number Race every week.** Play "Snowflake Number Race" on the 1-20 race board once or twice a week. Have your child say the number on each square they land on; that is what makes straight-line number games work [Siegler & Ramani 2008; Siegler & Ramani 2009].
 - **Stop while it's fun.** Ten good minutes beat twenty tired ones. If your child is tired, sick, or the weather is perfect for a puddle walk, take the walk and play Sound Slide on the way.

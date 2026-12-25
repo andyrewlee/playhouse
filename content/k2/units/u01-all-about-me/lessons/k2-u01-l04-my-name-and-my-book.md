@@ -81,7 +81,7 @@ In Kindergarten, children follow print left to right, top to bottom and page by 
 4. **Read it together.** **Say:** "Show me the front of your book. Where do I start reading? Which way do I go?" Your child points to each word as you read, left to right, turning pages one at a time.
 5. Keep it in the reading basket for your child to "read" to a toy or a grandparent.
 
-**Listen for:** Your child holding the book right way up, starting at the front, pointing to the first word on a page, and moving left to right. This is the second format for the mastery check.
+**Listen for:** Your child holding the book right way up, starting at the front, pointing to the first word on a page, and moving left to right. This is the second format for the unit check.
 
 **Day 3:** play "Name Puzzle Parade" from the unit's Activities.
 

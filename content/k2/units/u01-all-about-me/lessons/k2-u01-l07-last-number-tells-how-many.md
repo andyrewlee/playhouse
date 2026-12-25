@@ -82,7 +82,7 @@ In Kindergarten, children understand that the last number said tells how many ob
 5. **Hide it.** Put a napkin over the plate. **Say:** "How many crackers are under my napkin?" Your child answers without lifting it.
 6. Play 3 or 4 rounds with amounts up to 10. The shopper gets to eat one cracker from each right order.
 
-**Listen for:** The last number given as the answer, the same answer when counted from the other end, and "still the same" when spread out. This is the second format for the mastery check.
+**Listen for:** The last number given as the answer, the same answer when counted from the other end, and "still the same" when spread out. This is the second format for the unit check.
 
 **Day 3:** play "Number Race 1 to 10" from the unit's Activities.
 
