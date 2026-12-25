@@ -74,71 +74,80 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "The constant of proportionality is the unit rate every pair shares: y divided by x. In y = 3x it is 3, and on the graph it is the y-value at x = 1.", "show": [{"text": "k = y ÷ x"}, {"text": "y = kx"}, {"text": "the point (1, k)"}]},
       {
         "type": "choose",
-        "say": "A proportional table has x 2, 5, 8 and y 7, 17.5, 28. What is the constant of proportionality?",
-        "options": [{"text": "3.5"}, {"text": "5"}, {"text": "2/7"}],
-        "answer": 0,
-        "hints": [
-          "Divide y by x in the first row.",
-          "Check that the other rows give the same number."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A proportional graph goes through (0, 0) and (6, 4). What is the constant of proportionality, y divided by x?",
-        "options": [{"text": "3/2"}, {"text": "4"}, {"text": "2/3"}],
+        "say": "A proportional table has x 4, 10, 14 and y 6, 15, 21. What is the constant of proportionality?",
+        "options": [{"text": "2"}, {"text": "2/3"}, {"text": "1.5"}, {"text": "6"}],
         "answer": 2,
         "hints": [
-          "Which number in (6, 4) is x, and which is y?",
-          "Divide the y-value by the x-value and simplify."
+          "The constant is y ÷ x. Is y bigger or smaller than x here, so will the constant be more or less than 1?",
+          "Divide in the first row. Does the last row give you the same number?"
         ]
       },
       {
         "type": "choose",
-        "say": "In the equation c = 4.5n, where c is cost and n is pounds of cheese, what is the constant of proportionality?",
-        "options": [{"text": "c"}, {"text": "4.5 dollars per pound"}, {"text": "n pounds"}],
+        "say": "A proportional graph goes through (0, 0) and (6, 4). What is y when x is 1?",
+        "options": [{"text": "3/2"}, {"text": "2/3"}, {"text": "1"}, {"text": "4"}],
         "answer": 1,
         "hints": [
-          "In y = kx, k is the number multiplying the variable. What number multiplies n here?",
-          "What does that number mean for 1 pound of cheese?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A printer prints 90 pages in 6 minutes. What is the constant of proportionality in pages per minute?",
-        "options": [{"text": "15"}, {"text": "1/15"}, {"text": "96"}],
-        "answer": 0,
-        "hints": [
-          "Pages per minute means pages for each minute. Which number goes on top?",
-          "Divide the pages by the minutes."
+          "Which number in (6, 4) is x, and which is y?",
+          "Six steps across go up 4. How much does one step across go up?"
         ]
       },
       {
         "type": "sort",
         "say": "Sort each one by its constant of proportionality, y divided by x.",
-        "bins": [{"text": "k = 4"}, {"text": "k = 1/4"}],
+        "bins": [{"text": "k = 3/4"}, {"text": "k = 4/3"}],
         "items": [
-          {"text": "y = 4x", "bin": 0},
-          {"text": "Table: x 3, 5 and y 12, 20", "bin": 0},
-          {"text": "y = 0.25x", "bin": 1},
-          {"text": "Line through (0, 0) and (8, 2)", "bin": 1},
-          {"text": "16 miles in 4 hours, miles per hour", "bin": 0},
-          {"text": "1 cup of juice for 4 cups of water, juice per cup of water", "bin": 1}
+          {"text": "y = 0.75x", "bin": 0},
+          {"text": "Table: x 3, 9 and y 4, 12", "bin": 1},
+          {"text": "Line through (0, 0) and (8, 6)", "bin": 0},
+          {"text": "y = (4/3)x", "bin": 1},
+          {"text": "3 miles in 4 hours, y in miles", "bin": 0},
+          {"text": "8 pages in 6 minutes, y in pages", "bin": 1}
         ],
         "hints": [
-          "For each one, find y divided by x, or the number multiplying x.",
-          "Is y bigger than x, or smaller? A k of 4 makes y bigger."
+          "For each one, is y bigger than x, or smaller?",
+          "Write y over x and simplify. For the stories, which quantity is y?"
         ]
       },
       {
-        "type": "done",
-        "say": "You found the constant of proportionality in tables, graphs, equations and stories.",
-        "offscreen": "Find a price per unit on a store shelf tag. That number is a constant of proportionality. What are x and y?"
-      }
+        "type": "choose",
+        "say": "A printer prints 90 pages in 6 minutes. Lee says the constant is 1/15. Ana says it is 15. Who is right?",
+        "options": [{"text": "Only Ana, because the bigger number always goes on top"}, {"text": "Only Lee, because the time always goes on top"}, {"text": "Neither: the constant is 84"}, {"text": "Both can be: 15 pages per minute, or 1/15 minute per page"}],
+        "answer": 3,
+        "hints": [
+          "What would Ana's number tell you about 1 minute? What would Lee's number tell you about 1 page?",
+          "What are 15 and 1/15 to each other?"
+        ]
+      },
+      {
+        "type": "model",
+        "say": "The constant of proportionality is 3. Plot the points for x = 1, x = 2 and x = 3.",
+        "model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 1, "y": 3}, {"x": 2, "y": 6}, {"x": 3, "y": 9}]},
+        "hints": [
+          "The constant tells you how much y goes with 1 of x. What is the first point?",
+          "Each y is the constant times x. Go across first, then up."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order of their constant of proportionality, y divided by x, from smallest to largest.",
+        "items": [
+          {"text": "Line through (0, 0) and (10, 4)"},
+          {"text": "y = 0.6x"},
+          {"text": "Table: x 4, 8 and y 3, 6"},
+          {"text": "5 miles in 4 hours, y in miles"}
+        ],
+        "hints": [
+          "Turn each one into a decimal: how much y for 1 of x?",
+          "In which one is y bigger than x? Where must that go?"
+        ]
+      },
+      {"type": "done", "say": "You found the constant of proportionality in tables, graphs, equations and stories, both ways round.", "offscreen": "Find a price per unit on a store shelf tag. That number is a constant of proportionality. What are x and y?"}
     ]
   }
 }

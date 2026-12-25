@@ -76,66 +76,75 @@
       {"type": "show", "say": "If the total cost t is proportional to the number n of items at a price p, then t = pn. Pens at $2 each give t = 2n.", "show": [{"text": "y = kx"}, {"text": "t = pn"}, {"text": "t = 2n"}]},
       {
         "type": "choose",
-        "say": "Pens cost $1.25 each. Which equation shows the total cost t of n pens?",
-        "options": [{"text": "n = 1.25t"}, {"text": "t = n + 1.25"}, {"text": "t = 1.25n"}],
+        "say": "Juice costs $1.25 a box. Which equation gives the number of boxes b that c dollars will buy?",
+        "options": [{"text": "b = 1.25c"}, {"text": "b = c − 1.25"}, {"text": "b = c ÷ 1.25"}, {"text": "c = b + 1.25"}],
         "answer": 2,
         "hints": [
-          "Make a tiny table: what do 1, 2 and 3 pens cost?",
-          "What do you always multiply the number of pens by to get the cost?"
+          "You know that 4 boxes cost $5. Put 5 in for c in each equation.",
+          "Which equation gives back 4 boxes?"
         ]
       },
       {
         "type": "choose",
-        "say": "A table has x 2, 4, 6 and y 9, 18, 27. Which equation fits every row?",
-        "options": [{"text": "y = x + 7"}, {"text": "y = 4.5x"}, {"text": "y = 9x"}],
-        "answer": 1,
-        "hints": [
-          "Find y divided by x in each row.",
-          "Test each equation on the second row, not just the first."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A proportional graph goes through (0, 0) and (5, 3). Which equation is it?",
-        "options": [{"text": "y = 0.6x"}, {"text": "y = (5/3)x"}, {"text": "y = 3x"}],
+        "say": "A table has x 2, 5, 8 and y 9, 22.5, 36. Which equation fits every row?",
+        "options": [{"text": "y = 4.5x"}, {"text": "y = x + 7"}, {"text": "y = 9x"}, {"text": "y = 5x − 1"}],
         "answer": 0,
         "hints": [
-          "Find the constant: y divided by x for the point (5, 3).",
-          "Write 3/5 as a decimal."
+          "Several of these fit the first row. What happens when you try them on the second row?",
+          "What is y ÷ x in each row?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A proportional graph goes through (0, 0) and (8, 6). Which equation is it?",
+        "options": [{"text": "y = (4/3)x"}, {"text": "y = 6x"}, {"text": "y = x − 2"}, {"text": "y = 0.75x"}],
+        "answer": 3,
+        "hints": [
+          "Put 8 in for x. Which equations give 6?",
+          "Does the equation also give 0 when x is 0?"
         ]
       },
       {
         "type": "sort",
-        "say": "Sort the equations: proportional, with the form y = kx, or not proportional?",
+        "say": "Sort the equations: proportional, or not proportional?",
         "bins": [{"text": "Proportional"}, {"text": "Not proportional"}],
         "items": [
-          {"text": "y = 6x", "bin": 0},
-          {"text": "y = x + 6", "bin": 1},
           {"text": "y = x/3", "bin": 0},
           {"text": "y = 2x + 1", "bin": 1},
-          {"text": "d = 55t", "bin": 0},
-          {"text": "c = 10", "bin": 1}
+          {"text": "y = 3(x + 1)", "bin": 1},
+          {"text": "y = 5x − 2x", "bin": 0},
+          {"text": "y = 12 ÷ x", "bin": 1},
+          {"text": "t = 0.08p", "bin": 0}
         ],
         "hints": [
-          "Put x = 0 into each equation. A proportional one must give 0.",
-          "Is y just a number times x, with nothing added?"
+          "Can you rewrite each one as a number times x, with nothing left over?",
+          "Put 0 in for x, and then double an x. Does y start at 0 and double too?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "Kofi bikes at a steady speed, so d = 14h. The trip is 182 miles. How many hours did it take?",
+        "a": 182,
+        "b": 14,
+        "op": "÷",
+        "options": [12, 13, 168, 196],
+        "answer": 13,
+        "hints": [
+          "Is 182 the distance or the time?",
+          "14 times what number makes 182? Start with 14 × 10."
         ]
       },
       {
         "type": "choose",
-        "say": "Mo bikes at a steady 12 miles per hour, so d = 12h. How many hours does it take to ride 30 miles?",
-        "options": [{"text": "360 hours"}, {"text": "2.5 hours"}, {"text": "18 hours"}],
+        "say": "A shop's app uses c = 1.25n for juice. Then the shop adds a $2 delivery fee to every order. Which equation is right now, and is it proportional?",
+        "options": [{"text": "c = 3.25n, and it is proportional"}, {"text": "c = 1.25n + 2, and it isn't proportional"}, {"text": "c = 1.25n + 2, and it is proportional"}, {"text": "c = 2n + 1.25, and it isn't proportional"}],
         "answer": 1,
         "hints": [
-          "Is 30 the distance d or the time h?",
-          "Put 30 in for d: 30 = 12h. What number times 12 makes 30?"
+          "Is the fee paid once for the order, or once for each box?",
+          "What does an order of 0 boxes cost in the new equation?"
         ]
       },
-      {
-        "type": "done",
-        "say": "You wrote equations for proportional relationships and used them both ways.",
-        "offscreen": "Find a price per pound or per item on a receipt. Write its equation, then use it to find the cost of 10."
-      }
+      {"type": "done", "say": "You wrote equations for proportional relationships, used them both ways, and spotted ones that aren't proportional.", "offscreen": "Find a price per pound or per item on a receipt. Write its equation, then use it to find the cost of 10."}
     ]
   }
 }

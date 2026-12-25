@@ -74,80 +74,97 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "Walking 1/2 mile every 1/4 hour: four quarter hours make an hour, so that is 2 miles in 1 hour. Dividing gives the same unit rate.", "show": [{"text": "(1/2) ÷ (1/4)"}, {"text": "= 1/2 × 4"}, {"text": "= 2 miles per hour"}]},
       {
         "type": "choose",
-        "say": "Ana walks 1/2 mile every 1/4 hour. What is her speed in miles per hour?",
-        "options": [{"text": "1/8 mile per hour"}, {"text": "1/2 mile per hour"}, {"text": "2 miles per hour"}],
+        "say": "A pump moves 2/3 gallon of water every 1/6 minute. How many gallons is that per minute?",
+        "options": [{"text": "1/9 gallon"}, {"text": "1/4 gallon"}, {"text": "4 gallons"}, {"text": "6 gallons"}],
         "answer": 2,
         "hints": [
-          "How many quarter hours fit in 1 hour?",
-          "She walks 1/2 mile in each of those quarter hours. Add up all the halves."
+          "How many sixths of a minute are in 1 minute?",
+          "Each of those sixths moves 2/3 gallon. What are that many lots of 2/3?"
         ]
       },
       {
         "type": "choose",
-        "say": "A recipe uses 3/4 cup of flour for every 1/2 cup of milk. How many cups of flour go with 1 cup of milk?",
-        "options": [{"text": "3/8 cup of flour"}, {"text": "1 1/2 cups of flour"}, {"text": "2/3 cup of flour"}],
+        "say": "Jun mows 3/4 acre in 1 1/2 hours. How many acres is that per hour?",
+        "options": [{"text": "2 acres"}, {"text": "1/2 acre"}, {"text": "1 1/8 acres"}, {"text": "2 1/4 acres"}],
         "answer": 1,
         "hints": [
-          "How many half cups of milk make 1 cup?",
-          "Each half cup of milk needs 3/4 cup of flour. What is 3/4 + 3/4?"
+          "In a whole hour and a half Jun finishes less than 1 acre. Can one hour cover more than that?",
+          "Write 1 1/2 as an improper fraction. Which number gets flipped when you divide?"
         ]
       },
       {
         "type": "choose",
-        "say": "Lee paints 1 1/2 square meters of wall in 3/4 hour. What is the unit rate in square meters per hour?",
-        "options": [{"text": "2 square meters per hour"}, {"text": "1 1/8 square meters per hour"}, {"text": "1/2 square meter per hour"}],
-        "answer": 0,
+        "say": "A soup uses 2/3 cup of lentils for every 1/2 cup of broth. How many cups of lentils go with 2 cups of broth?",
+        "options": [{"text": "2 1/6 cups"}, {"text": "1 1/3 cups"}, {"text": "1/3 cup"}, {"text": "2 2/3 cups"}],
+        "answer": 3,
         "hints": [
-          "Write 1 1/2 as an improper fraction. Then which number goes on top: square meters or hours?",
-          "Divide 3/2 by 3/4 by multiplying 3/2 by the reciprocal of 3/4."
+          "How many half cups of broth are in 2 cups?",
+          "The broth isn't 1 1/2 cups more, it is a number of times as much. How many times? Do the same to the lentils."
         ]
       },
       {
         "type": "order",
-        "say": "Put these walkers in order of speed, from slowest to fastest.",
-        "items": [{"text": "1/3 mile in 1/2 hour"}, {"text": "1/2 mile in 1/2 hour"}, {"text": "1/2 mile in 1/4 hour"}, {"text": "3/4 mile in 1/4 hour"}],
+        "say": "Put the runners in order of speed, from slowest to fastest.",
+        "items": [
+          {"text": "2 miles in 3/4 hour"},
+          {"text": "1 1/2 miles in 1/2 hour"},
+          {"text": "3/4 mile in 1/6 hour"},
+          {"text": "5/8 mile in 1/8 hour"}
+        ],
         "hints": [
-          "Find each unit rate: miles divided by hours.",
-          "The speeds are 1, 2/3, 3 and 2 miles per hour, but not in that order. Which is smallest?"
+          "Does the runner who went farthest have to be the fastest? What else matters?",
+          "For each runner, how many of those pieces of an hour make a whole hour?"
         ]
       },
       {
         "type": "sort",
-        "say": "Sort each rate: is it 2 miles per hour or not?",
-        "bins": [{"text": "2 miles per hour"}, {"text": "Not 2 miles per hour"}],
+        "say": "Compare each speed with 3 miles per hour.",
+        "bins": [{"text": "Slower than 3"}, {"text": "Exactly 3"}, {"text": "Faster than 3"}],
         "items": [
-          {"text": "1/2 mile in 1/4 hour", "bin": 0},
-          {"text": "1 mile in 1/2 hour", "bin": 0},
+          {"text": "1/2 mile in 1/6 hour", "bin": 1},
+          {"text": "2/3 mile in 1/3 hour", "bin": 0},
+          {"text": "2/3 mile in 1/6 hour", "bin": 2},
           {"text": "1/4 mile in 1/8 hour", "bin": 0},
-          {"text": "1/2 mile in 1/2 hour", "bin": 1},
-          {"text": "1/4 mile in 1/2 hour", "bin": 1},
-          {"text": "2/3 mile in 1/6 hour", "bin": 1}
+          {"text": "7/8 mile in 1/4 hour", "bin": 2},
+          {"text": "1 1/2 miles in 1/2 hour", "bin": 1}
         ],
         "hints": [
-          "For each rate, divide the miles by the hours.",
-          "A speed of 2 miles per hour means the miles are always twice the hours. Is each mile amount twice its hour amount?"
+          "At exactly 3 miles per hour, how far would you go in 1/3 hour? In 1/4 hour?",
+          "For each one, divide the miles by the hours. Which number do you flip?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "A slug slides 3/8 foot in 3/4 minute. Which statements are true?",
+        "bins": [{"text": "True"}, {"text": "Not true"}],
+        "items": [
+          {"text": "It goes 1/2 foot per minute.", "bin": 0},
+          {"text": "It goes 2 feet per minute.", "bin": 1},
+          {"text": "It takes 2 minutes to go 1 foot.", "bin": 0},
+          {"text": "It takes 9/32 minute to go 1 foot.", "bin": 1},
+          {"text": "It goes 1 1/2 feet in 3 minutes.", "bin": 0}
+        ],
+        "hints": [
+          "There are two unit rates here. Which one divides feet by minutes, and which divides minutes by feet?",
+          "In less than a minute the slug goes less than half a foot. Which statements fit with that?"
         ]
       },
       {
         "type": "choose",
-        "say": "Ben says (1/2) ÷ (1/4) is 1/8. What went wrong?",
-        "options": [{"text": "Nothing. Ben is right."}, {"text": "He should have flipped 1/2 instead of 1/4."}, {"text": "He multiplied instead of dividing. The answer is 2."}],
+        "say": "Priya works out (3/4) ÷ (1/8) and gets 1/6. What did Priya do?",
+        "options": [{"text": "Multiplied the two fractions without flipping either one"}, {"text": "Nothing wrong: 1/6 is right"}, {"text": "Flipped the first fraction instead of the second"}, {"text": "Flipped both fractions before multiplying"}],
         "answer": 2,
         "hints": [
-          "What is 1/2 × 1/4? Is that what Ben got?",
-          "Dividing by 1/4 is the same as multiplying by its reciprocal. What is the reciprocal of 1/4?"
+          "How many eighths fit in 3/4? Should the answer be more or less than 1?",
+          "Try each choice on paper. Which one really gives 1/6?"
         ]
       },
-      {
-        "type": "done",
-        "say": "You found unit rates with fractions by dividing, and you named the units.",
-        "offscreen": "Time yourself walking across a room or a yard. Use a fraction of a minute and a fraction of the distance to find your speed per minute."
-      }
+      {"type": "done", "say": "You found unit rates with fractions, checked that they made sense, and caught a flipped fraction.", "offscreen": "Time yourself walking across a room or a yard. Use a fraction of a minute and a fraction of the distance to find your speed per minute."}
     ]
   }
 }

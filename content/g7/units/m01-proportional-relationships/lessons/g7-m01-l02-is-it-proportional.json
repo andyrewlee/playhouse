@@ -74,17 +74,17 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "Two quantities are proportional when y divided by x is the same in every row. On a graph, that makes a straight line through (0, 0).", "show": [{"text": "x: 2, 4, 6"}, {"text": "y: 5, 10, 15"}, {"text": "y ÷ x is always 2.5"}]},
       {
         "type": "choose",
         "say": "Which table shows a proportional relationship?",
-        "options": [{"text": "x: 1, 2, 3 and y: 3, 5, 7"}, {"text": "x: 2, 4, 6 and y: 7, 14, 21"}, {"text": "x: 2, 3, 4 and y: 4, 9, 16"}],
-        "answer": 1,
+        "options": [{"text": "x: 4, 6, 10 and y: 6, 9, 15"}, {"text": "x: 1, 2, 3 and y: 5, 8, 11"}, {"text": "x: 2, 4, 6 and y: 3, 6, 10"}, {"text": "x: 1, 2, 3 and y: 1, 4, 9"}],
+        "answer": 0,
         "hints": [
-          "For each table, divide each y by its x.",
-          "In which table do you get the same number in every row?"
+          "Which tables go up by a steady amount? Is that enough to be proportional?",
+          "Divide y by x in every row, right to the last one. In which table does the number never change?"
         ]
       },
       {
@@ -92,53 +92,58 @@
         "say": "Sort each situation: proportional or not proportional?",
         "bins": [{"text": "Proportional"}, {"text": "Not proportional"}],
         "items": [
-          {"text": "Cost of tickets at $8 each", "bin": 0},
-          {"text": "Taxi fare: $3 to start plus $2 a mile", "bin": 1},
           {"text": "Perimeter of a square and its side length", "bin": 0},
           {"text": "Area of a square and its side length", "bin": 1},
-          {"text": "Miles driven at a steady 50 miles per hour", "bin": 0},
-          {"text": "A person's age and their height", "bin": 1}
+          {"text": "A gym: $20 to join and $15 a month", "bin": 1},
+          {"text": "Gallons used at a steady 30 miles per gallon, and miles driven", "bin": 0},
+          {"text": "Driving speed and the time it takes to go 120 miles", "bin": 1},
+          {"text": "Cost at 3 for $5 and the number bought, in threes", "bin": 0}
         ],
         "hints": [
-          "Make a small table for each one. Does y divided by x stay the same?",
-          "Does 0 of the first quantity go with 0 of the second? Does doubling one double the other?"
+          "Make a small table for each one: 1, 2, 4. When the first number doubles, does the second double too?",
+          "Which ones have something you pay or have before you even start?"
+        ]
+      },
+      {
+        "type": "model",
+        "say": "This relationship is proportional, and its graph goes through (4, 6). Plot the points for x = 0, x = 2 and x = 6.",
+        "model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 0, "y": 0}, {"x": 2, "y": 3}, {"x": 6, "y": 9}]},
+        "hints": [
+          "Where does every proportional graph start?",
+          "What is 6 ÷ 4? Multiply each x by that number."
         ]
       },
       {
         "type": "choose",
-        "say": "A graph is a straight line that crosses the y-axis at (0, 4). Is it proportional?",
-        "options": [{"text": "No. A proportional graph must go through (0, 0)."}, {"text": "Yes, because it is a straight line."}, {"text": "Yes, because it goes up."}],
+        "say": "Which set of points could be a proportional graph?",
+        "options": [{"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 0}, {"x": 2, "y": 3}, {"x": 4, "y": 6}]}}, {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 2}, {"x": 2, "y": 4}, {"x": 4, "y": 6}]}}, {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 0}, {"x": 1, "y": 1}, {"x": 2, "y": 4}]}}],
         "answer": 0,
         "hints": [
-          "A proportional graph passes two tests. What are they?",
-          "Where must every proportional line cross the y-axis?"
+          "There are two tests. Which picture fails the \"through (0, 0)\" test?",
+          "Lay a ruler, or the edge of a card, along the points that are left. Which set stays on it?"
         ]
       },
       {
         "type": "choose",
-        "say": "The points (0, 0), (1, 1), (2, 4) and (3, 9) are graphed. Is the relationship proportional?",
-        "options": [{"text": "Yes, because it goes through (0, 0)."}, {"text": "Yes, because y gets bigger when x does."}, {"text": "No. The points curve, so they are not on a straight line."}],
-        "answer": 2,
-        "hints": [
-          "Divide y by x for each point after (0, 0). Is it always the same?",
-          "Lay a ruler on the points in your head. Do they stay on one straight line?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A table is proportional. When x is 4, y is 10. When x is 6, what must y be?",
-        "options": [{"text": "12"}, {"text": "15"}, {"text": "16"}],
+        "say": "A table is proportional. When x is 6, y is 15. When x is 10, what must y be?",
+        "options": [{"text": "19"}, {"text": "25"}, {"text": "24"}, {"text": "4"}],
         "answer": 1,
         "hints": [
-          "What is y divided by x in the first pair?",
-          "Every pair has that same ratio. Multiply 6 by it."
+          "Going from 6 to 10 adds 4. Does a proportional table add the same amount to y?",
+          "What is y divided by x in the first pair? What is 10 times that number?"
         ]
       },
       {
-        "type": "done",
-        "say": "You tested tables and graphs and decided which relationships are proportional.",
-        "offscreen": "Find a price at home or in a store. Is the cost proportional to how many you buy? What about a delivery fee?"
-      }
+        "type": "choose",
+        "say": "Maya checks two rows of a table: 4 ÷ 1 = 4 and 8 ÷ 2 = 4. She says the table is proportional. The third row is x = 3, y = 13. What should you tell her?",
+        "options": [{"text": "She has to check every row, and the third one breaks the pattern."}, {"text": "She is right, because two rows are enough."}, {"text": "She is right, because y keeps growing."}, {"text": "She should have divided x by y instead."}],
+        "answer": 0,
+        "hints": [
+          "What would y have to be in the third row to match the first two?",
+          "Can a rule that fails even once still be the rule for the whole table?"
+        ]
+      },
+      {"type": "done", "say": "You tested tables, graphs and stories, and you know that steady growth isn't enough to be proportional.", "offscreen": "Find a price at home or in a store. Is the cost proportional to how many you buy? What about a delivery fee?"}
     ]
   }
 }

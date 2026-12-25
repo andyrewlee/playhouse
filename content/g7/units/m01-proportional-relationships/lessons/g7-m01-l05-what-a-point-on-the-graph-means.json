@@ -80,66 +80,81 @@
       {"type": "show", "say": "Each point on a proportional graph is a pair of amounts that go together. The point (0, 0) means none of one goes with none of the other, and the point (1, r) shows the unit rate r.", "show": [{"text": "(0, 0)"}, {"text": "(1, r)"}, {"text": "(x, y)"}]},
       {
         "type": "choose",
-        "say": "A graph shows pounds of strawberries on the x-axis and cost in dollars on the y-axis. What does the point (3, 12) mean?",
-        "options": [{"text": "12 pounds cost $3."}, {"text": "3 pounds cost $12."}, {"text": "Strawberries cost $3 a pound."}],
-        "answer": 1,
-        "hints": [
-          "Which quantity is on the x-axis? That is the first number.",
-          "Say it as a sentence: x pounds cost y dollars."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "On the same strawberry graph, what does the point (1, 4) tell you?",
-        "options": [{"text": "Strawberries cost $4 per pound."}, {"text": "1 dollar buys 4 pounds."}, {"text": "It is where the line starts."}],
+        "say": "A graph has pounds of strawberries on the x-axis and cost in dollars on the y-axis. It is a line through (0, 0) and (3, 12). What does the point (3, 12) mean?",
+        "options": [{"text": "3 pounds cost $12."}, {"text": "12 pounds cost $3."}, {"text": "Strawberries cost $12 a pound."}, {"text": "After $3, the price goes up to $12."}],
         "answer": 0,
         "hints": [
-          "The first number is pounds and the second is dollars. How many pounds is this point?",
-          "What is the cost of exactly 1 pound called?"
+          "Which quantity is on the x-axis? That is the first number.",
+          "Say it as a sentence: so many pounds cost so many dollars."
         ]
       },
       {
         "type": "choose",
-        "say": "What does the point (0, 0) mean on the strawberry graph?",
-        "options": [{"text": "The strawberries are free."}, {"text": "The store has no strawberries."}, {"text": "0 pounds of strawberries cost $0."}],
+        "say": "On that graph, someone says (0, 0) means the strawberries are free. What would you tell them?",
+        "options": [{"text": "They are right: the price is $0."}, {"text": "It means the store has run out."}, {"text": "It means buying 0 pounds costs $0."}, {"text": "It is only a corner, so it means nothing."}],
         "answer": 2,
         "hints": [
-          "Which quantity does each 0 stand for?",
-          "Say it as a sentence: x pounds cost y dollars."
+          "What does each 0 count?",
+          "How much would you pay if you walked out with nothing?"
         ]
       },
       {
         "type": "choose",
-        "say": "A graph of hours on the x-axis and miles walked on the y-axis goes through (0, 0) and (4, 10). Which point shows the unit rate?",
-        "options": [{"text": "(1, 4)"}, {"text": "(2.5, 1)"}, {"text": "(1, 2.5)"}],
-        "answer": 2,
+        "say": "A graph has hours on the x-axis and miles walked on the y-axis. It goes through (0, 0) and (4, 10). Which point shows the unit rate?",
+        "options": [{"text": "(4, 10)"}, {"text": "(1, 2.5)"}, {"text": "(1, 4)"}, {"text": "(2.5, 1)"}],
+        "answer": 1,
         "hints": [
-          "The unit rate point always has x equal to 1. How many miles go with 1 hour?",
-          "Divide the miles by the hours for the point (4, 10)."
+          "The unit rate is for exactly 1 of what? Which axis is that on?",
+          "If 4 hours go 10 miles, how far does 1 hour go?"
+        ]
+      },
+      {
+        "type": "model",
+        "say": "A tap fills 6 cups in 4 minutes. With minutes across and cups up, plot the points for 0, 2 and 8 minutes.",
+        "model": {"kind": "coordinate-plane", "max": 12, "points": [{"x": 0, "y": 0}, {"x": 2, "y": 3}, {"x": 8, "y": 12}]},
+        "hints": [
+          "How many cups before the tap is turned on?",
+          "2 minutes is half of 4, and 8 minutes is twice 4. What happens to the cups?"
         ]
       },
       {
         "type": "sort",
-        "say": "A proportional graph of hours of dog walking and dollars earned goes through (0, 0) and (1, 7.5). Sort the points: on the line or not?",
+        "say": "Dog walking earns money in proportion to the hours. The graph goes through (2, 15). Which points are on the line?",
         "bins": [{"text": "On the line"}, {"text": "Not on the line"}],
         "items": [
-          {"text": "(2, 15)", "bin": 0},
           {"text": "(4, 30)", "bin": 0},
           {"text": "(3, 20)", "bin": 1},
           {"text": "(0.5, 3.75)", "bin": 0},
           {"text": "(6, 40)", "bin": 1},
-          {"text": "(10, 7.5)", "bin": 1}
+          {"text": "(10, 75)", "bin": 0},
+          {"text": "(15, 2)", "bin": 1}
         ],
         "hints": [
-          "Each hour earns the same amount. How much?",
-          "For each point, multiply the hours by that unit rate. Do you get the dollars?"
+          "What does 1 hour earn?",
+          "Multiply each number of hours by that rate. Do you get the dollars?"
         ]
       },
       {
-        "type": "done",
-        "say": "You explained what points on a proportional graph mean, including (0, 0) and the unit rate point (1, r).",
-        "offscreen": "Graph how much you would earn at a job paying a steady amount per hour. What do (0, 0) and (1, r) mean on your graph?"
-      }
+        "type": "choose",
+        "say": "Lily reads 4 pages in 10 minutes. She says her unit rate is 2.5 pages per minute. How can you show her that is wrong?",
+        "options": [{"text": "4 + 10 is 14, not 2.5."}, {"text": "Pages can't be a decimal."}, {"text": "2.5 is less than 4."}, {"text": "At 2.5 pages per minute she would read 25 pages in 10 minutes."}],
+        "answer": 3,
+        "hints": [
+          "If her rate were right, how many pages would she read in 10 minutes?",
+          "She did 10 ÷ 4. What does that number really count for each page?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two stores sell grapes. Store A's line goes through (1, 4) and Store B's through (1, 5), with pounds across and dollars up. What does the gap between the lines at x = 3 tell you?",
+        "options": [{"text": "Store B's grapes are $1 more for 3 pounds."}, {"text": "Store B sells 3 more pounds."}, {"text": "3 pounds cost $3 more at Store B."}, {"text": "The two stores charge the same for 3 pounds."}],
+        "answer": 2,
+        "hints": [
+          "What do 3 pounds cost at each store?",
+          "Which axis is the gap measured along, pounds or dollars?"
+        ]
+      },
+      {"type": "done", "say": "You read points as stories, including (0, 0) and the unit rate point, and tested which points belong on a line.", "offscreen": "Graph how much you would earn at a job paying a steady amount per hour. What do (0, 0) and (1, r) mean on your graph?"}
     ]
   }
 }
