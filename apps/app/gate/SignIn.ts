@@ -92,7 +92,8 @@ ${form(
 	`<input type="hidden" name="email" value="${escape(email)}">
 <label class="field">Code<input name="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9 ]{6,9}" required autofocus></label>
 <div class="row"><button class="main">Sign in</button></div>`,
-)}`,
+)}
+<p>No email? Look in your spam folder, or <a href="${SIGN_IN_PATH}?then=${escape(encodeURIComponent(then))}">start again</a> with a new code or another address.</p>`,
 	)
 
 export const handleSignIn = async (request: Request, parts: SignInParts): Promise<Response> => {

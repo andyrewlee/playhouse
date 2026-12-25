@@ -951,7 +951,8 @@ export class FamilySession {
 	revert(id: string, what?: string): string {
 		const key = id.trim()
 		const edits = this.edits()
-		if (this.units.has(key)) {
+		// what a family changed can be put back even when the course no longer has it
+		if (this.units.has(key) || edits.units[key]) {
 			const before = edits.units[key]
 			if (!before) throw new NotSaved(`The family hasn't changed unit ${key}.`)
 			const r = what
@@ -972,16 +973,15 @@ export class FamilySession {
 			this.save(r.next ?? null, { kind: "level", id: lid, summary, before })
 			return `Saved. ${summary}.`
 		}
-		const base = this.lesson(key)
-		const before = edits.lessons[base.id]
-		if (!before) throw new NotSaved(`The family hasn't changed lesson ${base.id}.`)
+		const before = edits.lessons[key]
+		if (!before) throw new NotSaved(`The family hasn't changed lesson ${this.lesson(key).id}.`)
 		const r = what
-			? revertPart(before, what, FIELD_NAMES, LESSON_RECORDS, `lesson ${base.id}`)
+			? revertPart(before, what, FIELD_NAMES, LESSON_RECORDS, `lesson ${key}`)
 			: { next: undefined, label: "lesson" }
 		const summary = what
-			? `Put back the course's ${r.label} in ${base.id}`
-			: `Put back the course's version of ${base.id}`
-		this.save(r.next ?? null, { kind: "lesson", id: base.id, summary, before })
+			? `Put back the course's ${r.label} in ${key}`
+			: `Put back the course's version of ${key}`
+		this.save(r.next ?? null, { kind: "lesson", id: key, summary, before })
 		return `Saved. ${summary}.`
 	}
 

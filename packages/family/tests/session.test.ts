@@ -58,6 +58,22 @@ describe("FamilySession", () => {
 		expect(() => s.listLessons({ unit: "k2-u99" })).toThrow("There is no unit")
 	})
 
+	test("a change to a lesson the course no longer has can still be put back", () => {
+		const store = memoryStore()
+		const entry = { at: "", kind: "lesson" as const, summary: "", by: null, before: null }
+		store.save("lesson", "k2-u99-l01", { title: "Gone" }, { ...entry, id: "k2-u99-l01" })
+		const after = new FamilySession({
+			store,
+			course: COURSE,
+			appUrl: "",
+			by: null,
+			draw: async () => undefined,
+		})
+		expect(after.revert("k2-u99-l01")).toContain("Put back")
+		expect(store.read().lessons).toEqual({})
+		expect(() => after.revert("k2-u98-l01")).toThrow("There is no lesson")
+	})
+
 	test("edits a lesson into the family file only, and the course is unchanged", () => {
 		const out = s.editLesson(
 			LESSON.id,

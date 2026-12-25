@@ -11,6 +11,7 @@ const STYLE = `
 	h1 { font-size: 16px; font-weight: 600; margin: 0 0 12px; }
 	p, label { font-size: 14px; line-height: 1.5; color: light-dark(#52525b, #a1a1aa); }
 	p { margin: 0 0 12px; }
+	a { color: inherit; }
 	strong { color: light-dark(#18181b, #fafafa); font-weight: 600; }
 	.warn { border-radius: 8px; padding: 10px 12px; background: light-dark(#fffbeb, #291f0a); color: light-dark(#7a4b00, #f3c26b); }
 	.choice { display: flex; gap: 10px; align-items: flex-start; margin: 0 0 10px; }

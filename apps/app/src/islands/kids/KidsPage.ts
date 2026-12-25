@@ -262,7 +262,7 @@ export const KidsPageNoDeps = Html.component({
 				open: removing !== undefined,
 				title: `Remove ${removing?.name ?? ""}?`,
 				description:
-					"Their progress and every change made for them go too, on all your devices. This can't be undone.",
+					"Their progress, their school records and every change made for them go too, on all your devices. Print their school records first if you may need them. This can't be undone.",
 				confirmLabel: `Remove ${removing?.name ?? ""}`,
 				onCancel: KidsMessage.CancelledRemove(),
 				onConfirm: KidsMessage.ConfirmedRemove(),

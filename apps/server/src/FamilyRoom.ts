@@ -257,7 +257,14 @@ export const familyFetch = (sql: Sql, files: FamilyFiles, source: Source) =>
 					if (pages === undefined || level === undefined)
 						throw new NotSaved("There are no pages of your own here.")
 					const title = (edits.lessons[id] ?? edits.units[id])?.title
-					return files.draw(level, id, pages.pages, store.picturesIn(pages.pages), title)
+					try {
+						return await files.draw(level, id, pages.pages, store.picturesIn(pages.pages), title)
+					} catch (error) {
+						// such as a picture taken away or changed since the page was made
+						throw new NotSaved(
+							`These pages can't be printed now: ${error instanceof Error ? error.message : String(error)}. Ask your agent to fix them, or put the ${edits.lessons[id] ? "lesson" : "unit"} back under Changes.`,
+						)
+					}
 				}).pipe(
 					Effect.map((pdf) =>
 						HttpServerResponse.uint8Array(pdf, {

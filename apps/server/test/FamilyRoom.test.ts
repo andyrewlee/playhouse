@@ -346,6 +346,15 @@ describe("an agent", () => {
 		expect((await ask(`/api/kids/${id}/pages/${LESSON.id}.pdf`)).status).toBe(200)
 		expect((await tool("remove_picture", { name: "rex" })).text).toContain("still shows it")
 		expect((await tool("get_lesson", { id: LESSON.id })).text).toContain("coursePages")
+		// a page that shows a picture taken away since says so
+		await tool("revert", { id: LESSON.id })
+		await tool("remove_picture", { name: "rex" })
+		await tool("undo")
+		const lost = await ask(`/api/kids/${id}/pages/${LESSON.id}.pdf`)
+		expect([lost.status, await lost.text()]).toEqual([
+			404,
+			expect.stringContaining("put the lesson back under Changes"),
+		])
 	})
 
 	test("learns what a kid missed, and what they chose first", async () => {

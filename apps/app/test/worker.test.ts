@@ -241,7 +241,10 @@ describe("signing in", () => {
 
 	test("emails a code, and signs in the address it was sent to", async () => {
 		const { post, sent, kept } = start()
-		expect(await (await post({ email: " Ada@Example.com " })).text()).toContain("Enter your code")
+		// oxlint-disable-next-line unicorn/no-thenable -- the form field
+		const asked = await (await post({ email: " Ada@Example.com ", then: "/#/kids" })).text()
+		expect(asked).toContain("Enter your code")
+		expect(asked).toContain('href="/sign-in?then=%2F%23%2Fkids"')
 		expect(sent).toMatchObject([{ to: "ada@example.com" }])
 		expect(sent[0]!.text).toContain("012345")
 		expect(kept()).not.toContain("012345")
