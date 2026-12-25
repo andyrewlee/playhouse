@@ -22,6 +22,10 @@ In a real story, one more question matters: does the answer make sense there? Yo
 
 Think out loud: "The last thing done was adding 5, so I subtract 5 from both sides: −3x = 18. Then x was multiplied by −3, so I divide by −3: x = −6. Check: −3 × (−6) is 18, plus 5 is 23. Yes."
 
+**Solve (2/3)x − 5 = 7.**
+
+"Undo the −5 by adding 5: (2/3)x = 12. Two thirds of x is 12, so one third is 6, and three thirds is 18. Multiplying 12 by the flipped fraction, 3/2, does the same. Check: 2/3 of 18 is 12, and 12 − 5 = 7."
+
 **You have $30 on a card. Each ride costs $4, and you want to keep at least $6. How many rides can you take?**
 
 "Let r be the number of rides. I start with 30 and lose 4 each time, and what's left must be 6 or more: 30 − 4r ≥ 6. Subtract 30 from both sides: −4r ≥ −24. Now I divide by −4, a negative, so I turn the sign: r ≤ 6. At most 6 rides."

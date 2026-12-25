@@ -29,6 +29,10 @@ The last piece looks different but belongs here. A fraction *is* a division: 3/8
 
 Think out loud: "Six drops of about 1 or 2 degrees, so it'll end below zero. Each hour changes it by −1.5. Six hours: 6 × (−1.5) = −9. I start at 4, so 4 + (−9) = −5. It's −5 °C. Below zero, as I guessed."
 
+**What is −3/4 × 2/5? What is −3/4 ÷ (−3/8)?**
+
+"Signs first. In the first, they differ, so the answer is negative. The sizes: 3/4 × 2/5 = 6/20 = 3/10. So −3/10. In the second, the signs match, so it's positive. To divide, I multiply by the flipped fraction: 3/4 × 8/3 = 24/12 = 2."
+
 **Write 4/11 as a decimal.**
 
 "4 ÷ 11. Eleven doesn't go into 4, so I write 0 and a decimal point and make it 40. 11 goes into 40 three times, that's 33, with 7 left. Make it 70. 11 goes in six times, that's 66, with 4 left. Wait, 4 is where I began! So the 3 and the 6 will come around forever: 0.363636..."

@@ -26,6 +26,10 @@ Think out loud: "First I turn the lengths into real ones. 4 × 2.5 = 10 m, and 3
 
 "I find the longest and add the other two. 4 + 7 = 11, which beats 10, so they can. 4 + 5 = 9, which is less than 10, so those two could never meet. No triangle."
 
+**Draw a triangle with sides of 7, 6 and 5 cm.**
+
+"I draw the 7 cm side with a ruler. I open the compass to 6 cm, put the point on one end and draw a curve. Every spot on it is 6 cm from that end. Then I open it to 5 cm and draw a curve from the other end. Where the curves cross is the third corner. I join it to both ends."
+
 ## Words you'll hear
 
 - **scaled copy**: the same shape with every length multiplied by the same number

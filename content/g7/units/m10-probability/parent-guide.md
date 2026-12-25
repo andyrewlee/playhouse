@@ -28,6 +28,10 @@ Think out loud: "First, how many results are there in all? 6 on the first and 6 
 
 "The estimate is 64 out of 100, or 0.64. 0.64 × 250 = 160. About 160. I wouldn't be surprised by 150 or 170."
 
+**A player makes 70% of free throws. How often do they make two in a row?**
+
+"I'll act it out with random digits. 0 to 6 means made, and 7, 8 or 9 means missed. Each try is two digits. 52: both made. 38: made, then missed. I do 50 tries, and both are made in 26. So my estimate is 26/50, about 52%. Another 50 tries would come out a little different."
+
 ## Words you'll hear
 
 - **outcome**: one possible result

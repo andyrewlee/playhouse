@@ -10,7 +10,7 @@ Sales tax, tips, discounts, loans: this is probably the math you will use most o
 
 The *whole* is whatever counts as 100%. The *part* is the piece you're looking at. For "12 is 15% of 80", the sentence reads 12 = 0.15 × 80. Any one of the three numbers can be missing. To find a missing part, multiply. To find a missing percent or whole, divide.
 
-The most useful shortcut is the **multiplier**. Suppose a $40 shirt has 8% tax. You pay all of the price (100%) plus 8% more, so you pay 108% of it. That is one step: 40 × 1.08 = $43.20. A discount works the same way in the other direction. At 25% off, 75% is left, so you multiply by 0.75. More than 1 means the amount grew; less than 1 means it shrank.
+The most useful shortcut is the **multiplier**. Suppose a $40 shirt has 8% tax. You pay all of the price (100%) plus 8% more, so you pay 108% of it. That is one step: 40 × 1.08 = $43.20. A store's **markup** works like that too: a jacket that cost the store $40, marked up 75%, sells for 40 × 1.75 = $70. A discount goes in the other direction. At 25% off, 75% is left, so you multiply by 0.75. More than 1 means the amount grew; less than 1 means it shrank.
 
 Now the part that catches almost everybody: **always ask "percent of what?"** If a price goes from $40 up to $50, the $10 change is compared with the $40 it started at, a 25% increase. If it then drops from $50 back to $40, the same $10 is compared with $50, a 20% decrease. Same ten dollars, different whole.
 
