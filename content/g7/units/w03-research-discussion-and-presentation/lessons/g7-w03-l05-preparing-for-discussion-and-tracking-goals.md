@@ -10,8 +10,9 @@ Grade 7 adds two things to grade 6's preparation and goal setting: bringing in s
 
 ## Prep
 
-About 15 minutes.
+About 11 minutes if you print the cards, 15 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-w03-l05-cards-to-cut.pdf), or write them by hand.
 - Print the practice page under Printables. It has Should We Mine the Deep Sea? with the paragraphs numbered 1 to 9.
 - Take a AA battery out of a remote or a toy, and have a potato handy.
 - Make a prep sheet with six lines: My position. Evidence for it (paragraph number). Evidence against it (paragraph number). One outside fact (with its source). A probing question. What would change my mind?

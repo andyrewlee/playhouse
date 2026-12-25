@@ -10,8 +10,9 @@ Grade 6 asked whether a source is trustworthy. Grade 7 adds three harder jobs: s
 
 ## Prep
 
-About 12 minutes.
+About 11 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-w03-l02-cards-to-cut.pdf), or write them by hand.
 - Print or copy the four sources below and cut them apart, one source per piece of paper. They're on the practice page, paragraphs numbered.
 - Write a stack of sticky notes: "Confirmed", "Contradicted", "Can't find".
 - Write on an index card the chatty search "why was london so smelly a long time ago".

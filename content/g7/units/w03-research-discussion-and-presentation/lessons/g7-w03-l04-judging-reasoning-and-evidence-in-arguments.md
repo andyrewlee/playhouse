@@ -10,8 +10,9 @@ Grade 6 taught that evidence can be true but not relevant. Grade 7 asks: even wi
 
 ## Prep
 
-About 12 minutes.
+About 10 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-w03-l04-cards-to-cut.pdf), or write them by hand.
 - Print or copy Our School Needs a Forest (below). It's on the practice page, paragraphs numbered.
 - Read Four Days Are Enough once to yourself so you can read it aloud smoothly. Don't show it to your child.
 - Write the essay's parts on index cards, one per card: the main claim; the four reasons (cooler, outdoor lab, smarter, grandmother's orchard); the answer to the cost worry; the ending.

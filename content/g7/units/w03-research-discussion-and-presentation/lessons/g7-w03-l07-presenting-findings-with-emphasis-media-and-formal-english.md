@@ -12,6 +12,7 @@ A talk can have a clear order and good facts and still leave the audience unsure
 
 About 20 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-w03-l07-cards-to-cut.pdf), or write them by hand.
 - On a card, write ten quick facts about anything your child likes (a sport, an animal, a band). Pick one as the "big" fact and plan to say it slowly, after a pause, and twice.
 - Read Built for a Smell, Saved from a Disease (below) aloud once so you can perform it.
 - Make four paper "slides": a title sheet with a sketch of the River Thames crowded with boats; a map of London with the Thames running west to east and thick lines along both banks ending at two outfalls east of the city; a bar chart titled "Cholera deaths in London" with three bars (1848 to 1849, about 14,000; 1853 to 1854, about 10,700; 1866, about 5,600), the 1866 bar in a second color labeled "Most deaths in East London, where the new sewers weren't finished"; and a Works Cited sheet.
