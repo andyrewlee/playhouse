@@ -139,7 +139,7 @@ Your child draws the independent clause ("the kettle whistled") as the trunk and
 4. "What job does what the map showed do in: Tomás trusted what the map showed?" **Answer:** Noun: it is what Tomás trusted, the object of trusted.
 5. "Use at the library in a sentence where it works as an adverb." **Answer:** Answers vary, such as "I studied at the library," where it tells where I studied.
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, ask, "Who or what is doing something in these words?" No doer means a phrase. For the job, cover the words and see what the sentence lost. Play Phrase or clause?.
 
 ## Hands-on activities
 

@@ -129,7 +129,7 @@ Your child writes the rule as a program: "INPUT two adjectives and a noun. IF fl
 4. "Fix: a cold, windy, day." **Answer:** a cold, windy day (no comma before the noun).
 5. "What are the two tests for coordinate adjectives?" **Answer:** Flip the order of the adjectives, and put and between them. If both sound natural, use a comma.
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, run both tests aloud every time: switch the two words, then put "and" between them. Both must sound right. Play Comma court with four pairs a day and check again.
 
 ## Hands-on activities
 

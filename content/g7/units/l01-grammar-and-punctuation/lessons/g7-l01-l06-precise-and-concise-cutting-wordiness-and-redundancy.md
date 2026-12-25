@@ -149,7 +149,7 @@ Write this pretend program: "x = 10. thing = x × 4.45. data2 = thing + 3." Expl
 4. "Replace the buried verb: She gave a description of the painting." **Answer:** She described the painting.
 5. "Make it precise: The weather was bad." **Answer:** Answers vary, such as Hail pounded the roof for ten minutes, or It rained three inches overnight.
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, have your child cut one word at a time from a sentence and ask, "Did we lose anything?" If not, it stays out. Play Word budget with two sentences a day.
 
 ## Hands-on activities
 

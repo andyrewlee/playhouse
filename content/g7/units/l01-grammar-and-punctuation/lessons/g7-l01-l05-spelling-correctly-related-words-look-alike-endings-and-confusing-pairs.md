@@ -129,7 +129,7 @@ Write a pretend table of how often some words showed up in the texts an autocorr
 4. "Which is right: precede or preceed?" **Answer:** precede (only exceed, proceed and succeed end in -ceed).
 5. "Fill in lose or loose: I'll ___ my keys if my pocket has a hole." **Answer:** lose.
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, find a cousin word where the hard part is loud: compose for composition. For the ending, cover it: is a whole word left? Play Word families with three pairs a day.
 
 ## Hands-on activities
 

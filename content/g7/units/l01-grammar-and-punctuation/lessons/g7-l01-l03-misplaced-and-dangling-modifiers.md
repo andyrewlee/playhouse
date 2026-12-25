@@ -128,7 +128,7 @@ You play a robot that knows grammar and nothing about the world: it hooks every 
 4. "Where does only go to say that Ngozi passed the test and nobody else did? Ngozi passed the test." **Answer:** Only Ngozi passed the test.
 5. "Fix: The dog chased the ball with floppy ears." **Answer:** The dog with floppy ears chased the ball.
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, draw what the sentence really says: who has the ponytail? Then move the words, or put the doer right after the comma. Play Picture it with two sentences a day.
 
 ## Hands-on activities
 

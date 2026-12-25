@@ -136,7 +136,7 @@ Your child writes the program in plain words: "FOR each sentence: set long and s
 4. "Join as a complex sentence that shows contrast: The test was hard. Everyone passed." **Answer:** Although the test was hard, everyone passed (or Even though the test was hard, everyone passed).
 5. "Which joining word shows a condition: if, and or so?" **Answer:** If.
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, highlight each part that could stand alone in one color and the rest in another, then count the colors. Three sentences a day is plenty. Play Type dice and ask again.
 
 ## Hands-on activities
 
