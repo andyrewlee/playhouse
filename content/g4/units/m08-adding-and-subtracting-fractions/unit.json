@@ -37,8 +37,8 @@
     },
     {
       "id": "g4-m08-check-04",
-      "prompt": "Say: 'Pia painted 5/12 of a fence on Saturday and 4/12 of the same fence on Sunday. How much of the fence has she painted? How much is left to paint? Draw it and write equations.'",
-      "lookFor": "5/12 + 4/12 = 9/12 painted and 12/12 - 9/12 = 3/12 left, with a strip in twelfths, answered in sentences.",
+      "prompt": "Say: 'Pia painted 7/12 of a fence on Saturday and 3/12 of the same fence on Sunday. How much of the fence has she painted? How much is left to paint? Draw it and write equations.'",
+      "lookFor": "7/12 + 3/12 = 10/12 painted and 12/12 - 10/12 = 2/12 left, with a strip in twelfths, answered in sentences.",
       "ifNotYet": "Revisit g4-m08-l06. Play Story Cards Swap (in lesson 6) for a week, drawing a strip for every story, then ask again.",
       "standards": ["4.NF.B.3.d"],
       "lessons": ["g4-m08-l06"]
@@ -85,8 +85,8 @@
     },
     {
       "id": "g4-m08-check-10",
-      "prompt": "Say: 'A recipe needs 2 1/4 cups of milk. Gina has poured 3/4 cup. How much more milk does she need? Write an equation with a box for the unknown.'",
-      "lookFor": "3/4 + ? = 2 1/4 or 2 1/4 - 3/4 = ?, so 1 2/4 cups more.",
+      "prompt": "Say: 'A recipe needs 3 1/3 cups of milk. Gina has poured 2/3 cup. How much more milk does she need? Write an equation with a box for the unknown.'",
+      "lookFor": "2/3 + ? = 3 1/3 or 3 1/3 - 2/3 = ?, so 2 2/3 cups more.",
       "ifNotYet": "Revisit g4-m08-l06. Play Kitchen Stories (in lesson 6) for a week, acting out a missing part story each time, then ask again.",
       "standards": ["4.NF.B.3.d"],
       "lessons": ["g4-m08-l06"]
@@ -101,8 +101,8 @@
     },
     {
       "id": "g4-m08-check-m2",
-      "prompt": "Say: 'Show me with a strip why 2/8 + 5/8 = 7/8. Then break 7/8 into three parts in a way that is different from 2/8 and 5/8, and write the equation.'",
-      "lookFor": "A strip in eighths with 2 and then 5 pieces joined, explained as same-size pieces counted, then any true three-part equation in eighths, such as 7/8 = 1/8 + 2/8 + 4/8.",
+      "prompt": "Say: 'Show me with a strip why 2/10 + 5/10 = 7/10. Then break 7/10 into three parts in a way that is different from 2/10 and 5/10, and write the equation.'",
+      "lookFor": "A strip in tenths with 2 and then 5 pieces joined, explained as same-size pieces counted, then any true three-part equation in tenths, such as 7/10 = 1/10 + 2/10 + 4/10.",
       "ifNotYet": "Revisit g4-m08-l01 and g4-m08-l02. Use 7 loose eighth pieces: join them in two piles, then split them into three. Do one fraction a day for a week, then ask again.",
       "standards": ["4.NF.B.3.a", "4.NF.B.3.b"],
       "lessons": ["g4-m08-l01", "g4-m08-l02"]

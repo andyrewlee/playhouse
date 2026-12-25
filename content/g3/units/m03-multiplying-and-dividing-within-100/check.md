@@ -18,11 +18,11 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 1. **Fast facts (3.OA.C.7).** "What is 6 × 8? 4 × 7? 5 × 9? 3 × 6?" Wait about 3 seconds for each. **Answer:** 48, 28, 45, 18
 2. **Find the unknown (3.OA.A.4).** Write ? ÷ 4 = 9 and 7 × ? = 42. "What number goes in place of each question mark? How do you know?" **Answer:** 36 (4 × 9 = 36); 6 (7 × 6 = 42)
 3. **Multiples of 10 (3.NBT.A.3).** Write 7 × 30 and 9 × 60. "Find each product. How many tens is each one?" **Answer:** 21 tens, 210; 54 tens, 540
-4. **Array problem (3.OA.A.3).** "63 chairs are set out in 9 equal rows. How many chairs are in each row? Draw it, write an equation with a ? and solve it." **Answer:** 63 ÷ 9 = ? or 9 × ? = 63; 7 chairs in each row
+4. **Array problem (3.OA.A.3).** "56 chairs are set out in 7 equal rows. How many chairs are in each row? Draw it, write an equation with a ? and solve it." **Answer:** 56 ÷ 7 = ? or 7 × ? = 56; 8 chairs in each row
 5. **Sevens, nines and dividing (3.OA.C.7).** "What is 7 × 8? 9 × 7? 81 ÷ 9? 42 ÷ 7?" **Answer:** 56, 63, 9, 6
 6. **Unknown with the equal sign first (3.OA.A.4).** Write 4 = ? ÷ 8 and 45 = 5 × ?. "Find the unknown number in each one and check it." **Answer:** 32 (32 ÷ 8 = 4); 9 (5 × 9 = 45)
-7. **Measurement problem (3.OA.A.3).** "A ribbon is 30 inches long. It is cut into pieces that are each 5 inches long. How many pieces are there? Draw a bar and write an equation." **Answer:** 30 ÷ 5 = ? or 5 × ? = 30; 6 pieces
-8. **Two zeros (3.NBT.A.3).** "What is 8 × 50? Why does the answer have two zeros?" **Answer:** 400; 8 × 5 = 40, so 40 tens, which is 400
+7. **Measurement problem (3.OA.A.3).** "A board is 24 inches long. It is cut into pieces that are each 3 inches long. How many pieces are there? Draw a bar and write an equation." **Answer:** 24 ÷ 3 = ? or 3 × ? = 24; 8 pieces
+8. **Two zeros (3.NBT.A.3).** "What is 5 × 40? Why does the answer have two zeros?" **Answer:** 200; 5 × 4 = 20, so 20 tens, which is 200
 9. **Mixed: a fact and its tens (3.OA.C.7, 3.NBT.A.3).** "What is 6 × 7?" Then "Use that fact to find 6 × 70. Tell me how you know." **Answer:** 42; 420, because 6 × 7 tens is 42 tens
 10. **Mixed: a story with an unknown (3.OA.A.3, 3.OA.A.4).** "72 crayons are packed in boxes of 8. Write an equation with a ? for the number of boxes, then find the ?." **Answer:** 72 ÷ 8 = ? or 8 × ? = 72; ? = 9, so 9 boxes
 11. **On your own: enough markers? (3.OA.C.7, 3.OA.A.3, 3.NBT.A.3).** For your child to work alone, in writing. "Markers come in boxes of 8. A class needs 60 markers. A. Kim says 7 boxes are enough, because 7 × 8 is close to 60. Is Kim right? B. What is the fewest boxes the class can buy? How many markers are extra? C. Another class needs 30 boxes. How many markers is that?" **Answer:** A: No. 7 × 8 = 56, which is 4 short. B: 8 boxes, because 8 × 8 = 64. 4 markers are extra. C: 30 × 8 = 240.
@@ -36,11 +36,11 @@ Date: ____________
 | 1 | 3.OA.C.7 | 48, 28, 45, 18 | | |
 | 2 | 3.OA.A.4 | 36; 6 | | |
 | 3 | 3.NBT.A.3 | 210; 540 | | |
-| 4 | 3.OA.A.3 | 7 chairs in each row | | |
+| 4 | 3.OA.A.3 | 8 chairs in each row | | |
 | 5 | 3.OA.C.7 | 56, 63, 9, 6 | | |
 | 6 | 3.OA.A.4 | 32; 9 | | |
-| 7 | 3.OA.A.3 | 6 pieces | | |
-| 8 | 3.NBT.A.3 | 400 | | |
+| 7 | 3.OA.A.3 | 8 pieces | | |
+| 8 | 3.NBT.A.3 | 200 | | |
 | 9 | 3.OA.C.7, 3.NBT.A.3 | 42; 420 | | |
 | 10 | 3.OA.A.3, 3.OA.A.4 | 9 boxes | | |
 | 11 | 3.OA.C.7, 3.OA.A.3, 3.NBT.A.3 | No, 56; 8 boxes, 4 extra; 240 | | |

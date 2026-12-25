@@ -15,14 +15,14 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 ## The check
 
-1. **Share into equal groups (3.OA.A.2).** Put out 24 counters and 6 bowls. "Share these equally into the 6 bowls. How many are in each bowl? Write the division." **Answer:** 4 in each bowl, 24 ÷ 6 = 4
-2. **A missing factor (3.OA.B.6).** Write 24 ÷ 8 = ?. "Write a multiplication with a missing factor that asks the same question. What is the answer?" **Answer:** 8 × ? = 24; 24 ÷ 8 = 3 because 8 × 3 = 24
-3. **How many groups (3.OA.A.2).** "35 eggs are packed in boxes of 5. How many boxes? Write the division and tell me what each number means." **Answer:** 35 ÷ 5 = 7; 35 eggs in all, 5 in a box, 7 boxes
-4. **A fact family (3.OA.B.6).** Write 6, 9 and 54 on the triangle. "Write all four facts in this family." **Answer:** 6 × 9 = 54, 9 × 6 = 54, 54 ÷ 6 = 9, 54 ÷ 9 = 6
-5. **Two kinds of story (3.OA.A.2).** Write 21 ÷ 7 = 3. "Tell me a sharing story and a grouping story for this division. What does the 3 mean in each?" **Answer:** for example 21 grapes shared by 7 friends, 3 each; 21 grapes in bags of 7, 3 bags
-6. **Check by multiplying (3.OA.B.6).** "Tom says 56 ÷ 7 = 9. Check it with multiplication. Is Tom right? If not, fix it." **Answer:** no, 7 × 9 = 63; 56 ÷ 7 = 8 because 7 × 8 = 56
-7. **Mixed: a grouping story and a times fact (3.OA.A.2, 3.OA.B.6).** "40 children make teams of 8. How many teams? Is this a sharing story or a grouping story? Which times fact did you use?" **Answer:** 40 ÷ 8 = 5 teams; grouping; 8 × 5 = 40
-8. **Mixed: write, solve and check (3.OA.A.2, 3.OA.B.6).** Write 63 ÷ 9 = ?. "Write a story for this division, solve it and check your answer by multiplying." **Answer:** any story with 63 things in 9 equal groups or in groups of 9; the answer is 7, checked with 9 × 7 = 63
+1. **Share into equal groups (3.OA.A.2).** Put out 35 counters and 5 bowls. "Share these equally into the 5 bowls. How many are in each bowl? Write the division." **Answer:** 7 in each bowl, 35 ÷ 5 = 7
+2. **A missing factor (3.OA.B.6).** Write 36 ÷ 9 = ?. "Write a multiplication with a missing factor that asks the same question. What is the answer?" **Answer:** 9 × ? = 36; 36 ÷ 9 = 4 because 9 × 4 = 36
+3. **How many groups (3.OA.A.2).** "48 eggs are packed in boxes of 6. How many boxes? Write the division and tell me what each number means." **Answer:** 48 ÷ 6 = 8; 48 eggs in all, 6 in a box, 8 boxes
+4. **A fact family (3.OA.B.6).** Write 4, 6 and 24 on the triangle. "Write all four facts in this family." **Answer:** 4 × 6 = 24, 6 × 4 = 24, 24 ÷ 4 = 6, 24 ÷ 6 = 4
+5. **Two kinds of story (3.OA.A.2).** Write 45 ÷ 9 = 5. "Tell me a sharing story and a grouping story for this division. What does the 5 mean in each?" **Answer:** for example 45 grapes shared by 9 friends, 5 each; 45 grapes in bags of 9, 5 bags
+6. **Check by multiplying (3.OA.B.6).** "Tom says 81 ÷ 9 = 7. Check it with multiplication. Is Tom right? If not, fix it." **Answer:** no, 9 × 7 = 63; 81 ÷ 9 = 9 because 9 × 9 = 81
+7. **Mixed: a grouping story and a times fact (3.OA.A.2, 3.OA.B.6).** "54 children make teams of 9. How many teams? Is this a sharing story or a grouping story? Which times fact did you use?" **Answer:** 54 ÷ 9 = 6 teams; grouping; 9 × 6 = 54
+8. **Mixed: write, solve and check (3.OA.A.2, 3.OA.B.6).** Write 72 ÷ 8 = ?. "Write a story for this division, solve it and check your answer by multiplying." **Answer:** any story with 72 things in 8 equal groups or in groups of 8; the answer is 9, checked with 8 × 9 = 72
 9. **On your own: one division, two stories (3.OA.A.2, 3.OA.B.6).** For your child to work alone, in writing. "Story 1: Lena shares 36 stickers equally among 4 children. Story 2: Lena puts 36 stickers on pages, with 4 on each page. Both are 36 ÷ 4. A. What does the 9 mean in each story? B. Lena finds 4 more stickers. What changes in each story? C. Write the times fact that checks 36 ÷ 4." **Answer:** A: In story 1 each child gets 9 stickers. In story 2 there are 9 pages. B: 40 ÷ 4 = 10. In story 1 each child gets 1 more sticker, and in story 2 there is 1 more page. C: 9 × 4 = 36 (or 4 × 9).
 
 ## Record sheet
@@ -31,14 +31,14 @@ Date: ____________
 
 | Item | Standard | Answer | Got it, Almost or Not yet | Notes |
 | --- | --- | --- | --- | --- |
-| 1 | 3.OA.A.2 | 24 ÷ 6 = 4 | | |
-| 2 | 3.OA.B.6 | 8 × 3 = 24, so 3 | | |
-| 3 | 3.OA.A.2 | 7 boxes | | |
-| 4 | 3.OA.B.6 | 6 × 9, 9 × 6, 54 ÷ 6, 54 ÷ 9 | | |
-| 5 | 3.OA.A.2 | sharing and grouping stories, 3 | | |
-| 6 | 3.OA.B.6 | no, 56 ÷ 7 = 8 | | |
-| 7 | 3.OA.A.2, 3.OA.B.6 | 5 teams, grouping, 8 × 5 = 40 | | |
-| 8 | 3.OA.A.2, 3.OA.B.6 | story, 7, 9 × 7 = 63 | | |
+| 1 | 3.OA.A.2 | 35 ÷ 5 = 7 | | |
+| 2 | 3.OA.B.6 | 9 × 4 = 36, so 4 | | |
+| 3 | 3.OA.A.2 | 8 boxes | | |
+| 4 | 3.OA.B.6 | 4 × 6, 6 × 4, 24 ÷ 4, 24 ÷ 6 | | |
+| 5 | 3.OA.A.2 | sharing and grouping stories, 5 | | |
+| 6 | 3.OA.B.6 | no, 81 ÷ 9 = 9 | | |
+| 7 | 3.OA.A.2, 3.OA.B.6 | 6 teams, grouping, 9 × 6 = 54 | | |
+| 8 | 3.OA.A.2, 3.OA.B.6 | story, 9, 8 × 9 = 72 | | |
 | 9 | 3.OA.A.2, 3.OA.B.6 | 9 stickers each; 9 pages; 1 more of each; 9 × 4 = 36 | | |
 
 **Total Got it:** ______ of 8 (items 1 to 8)

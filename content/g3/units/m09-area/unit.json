@@ -69,8 +69,8 @@
     },
     {
       "id": "g3-m09-check-08",
-      "prompt": "Give your child a 3 by 5 inch index card and 15 paper squares with 1 inch sides. Say: 'Cover the card with the squares. What is its area?' Then ask: 'Would you use square inches or square feet to measure a bedroom floor?'",
-      "lookFor": "'15 square inches', with no gaps or overlaps, and 'square feet' for the bedroom floor, because a floor is big.",
+      "prompt": "Give your child a rectangle 2 inches by 7 inches drawn on paper, and 15 paper squares with 1 inch sides. Say: 'Cover this rectangle with the squares. What is its area?' Then ask: 'Would you use square inches or square feet to measure a playground?'",
+      "lookFor": "'14 square inches', with no gaps or overlaps, and 'square feet' for the playground, because it is big.",
       "ifNotYet": "Revisit g3-m09-l02. Play Square Foot Floor and Area Hunt for a week, choosing the unit before measuring, then ask again on a new day.",
       "standards": ["3.MD.C.6"],
       "lessons": ["g3-m09-l02"]
@@ -85,16 +85,16 @@
     },
     {
       "id": "g3-m09-check-10",
-      "prompt": "Give your child grid paper. Say: 'Draw a rectangle that shows 2 × 10 as an area. Then draw a different rectangle with the same area.'",
-      "lookFor": "A 2 by 10 rectangle with an area of 20 square units, and another such as 4 by 5 or 1 by 20.",
+      "prompt": "Give your child grid paper. Say: 'Draw a rectangle that shows 4 × 10 as an area. Then draw a different rectangle with the same area.'",
+      "lookFor": "A 4 by 10 rectangle with an area of 40 square units, and another such as 5 by 8 or 2 by 20.",
       "ifNotYet": "Revisit g3-m09-l04. Play Rectangle Roll for a week, writing the times fact inside every rectangle, then ask again on a new day.",
       "standards": ["3.MD.C.7.b"],
       "lessons": ["g3-m09-l04"]
     },
     {
       "id": "g3-m09-check-11",
-      "prompt": "Say: 'A patio is shaped like an L. It splits into a rectangle 6 feet by 4 feet and a rectangle 3 feet by 2 feet. How many square feet is the patio?'",
-      "lookFor": "24 + 6 = 30 square feet, with both multiplications and the unit.",
+      "prompt": "Say: 'A wooden deck is shaped like an L. It splits into a rectangle 8 feet by 3 feet and a rectangle 4 feet by 2 feet. How many square feet is the deck?'",
+      "lookFor": "24 + 8 = 32 square feet, with both multiplications and the unit.",
       "ifNotYet": "Revisit g3-m09-l06. Sketch and solve one floor plan or patio problem a day for a week, writing each area inside its part, then ask again on a new day.",
       "standards": ["3.MD.C.7.d"],
       "lessons": ["g3-m09-l06"]

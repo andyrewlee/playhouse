@@ -13,8 +13,8 @@
   "checks": [
     {
       "id": "g4-m09-check-01",
-      "prompt": "Write 7/8 on paper. Say: 'Write 7/8 as an addition of unit fractions, and as a whole number times a unit fraction.'",
-      "lookFor": "7/8 = 1/8 + 1/8 + 1/8 + 1/8 + 1/8 + 1/8 + 1/8 and 7/8 = 7 × 1/8.",
+      "prompt": "Write 6/10 on paper. Say: 'Write 6/10 as an addition of unit fractions, and as a whole number times a unit fraction.'",
+      "lookFor": "6/10 = 1/10 + 1/10 + 1/10 + 1/10 + 1/10 + 1/10 and 6/10 = 6 × 1/10.",
       "ifNotYet": "Revisit g4-m09-l01. Play Fraction Train (in lesson 1) for a week, saying the multiplication for every train, then ask again on a new day.",
       "standards": ["4.NF.B.4.a"],
       "lessons": ["g4-m09-l01"]
@@ -53,8 +53,8 @@
     },
     {
       "id": "g4-m09-check-06",
-      "prompt": "Say: 'At a picnic, each of 7 people eats 3/8 of a pound of potato salad. How many pounds are needed? Write an equation with a letter, and tell me which two whole numbers the answer is between.'",
-      "lookFor": "7 × 3/8 = p, p = 21/8 pounds, between 2 and 3 pounds.",
+      "prompt": "Say: 'At a picnic, each of 9 people eats 3/8 of a pound of potato salad. How many pounds are needed? Write an equation with a letter, and tell me which two whole numbers the answer is between.'",
+      "lookFor": "9 × 3/8 = p, p = 27/8 pounds, between 3 and 4 pounds.",
       "ifNotYet": "Revisit g4-m09-l06. Solve one Enough or Not? card (in lesson 6) a day for a week, writing the equation with a letter first, then ask again on a new day.",
       "standards": ["4.NF.B.4.c"],
       "lessons": ["g4-m09-l06"]

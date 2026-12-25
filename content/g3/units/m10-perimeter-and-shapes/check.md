@@ -20,13 +20,13 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 3. **Equal areas as unit fractions (3.G.A.2).** "Draw a rectangle 3 squares by 8 squares. Split it into 6 parts with equal areas. How many squares are in each part? What fraction of the area is each part?" **Answer:** 4 squares each; each part is 1/6
 4. **Unknown side (3.MD.D.8).** "A rectangle has a perimeter of 26 inches. It is 9 inches long. How wide is it?" **Answer:** 4 inches (26 - 18 = 8, 8 ÷ 2 = 4)
 5. **Draw another quadrilateral (3.G.A.1).** "Draw a quadrilateral that is not a rhombus, not a rectangle and not a square. Tell me why it isn't any of them." **Answer:** Any closed 4-sided shape with sides not all equal and corners not all square, with that reason
-6. **Same perimeter, different area (3.MD.D.8).** "Draw two different rectangles that both have a perimeter of 18 units. Find the area of each one. Are the areas the same?" **Answer:** Two of 1 by 8 (area 8), 2 by 7 (area 14), 3 by 6 (area 18), 4 by 5 (area 20); no, the areas are different
+6. **Same perimeter, different area (3.MD.D.8).** "Draw two different rectangles that both have a perimeter of 22 units. Find the area of each one. Are the areas the same?" **Answer:** Two of 1 by 10 (area 10), 2 by 9 (area 18), 3 by 8 (area 24), 4 by 7 (area 28), 5 by 6 (area 30); no, the areas are different
 7. **Not equal areas (3.G.A.2).** Show the 3 by 5 rectangle split into two 3 by 2 rectangles and a 3 by 1 strip. "Is each part 1/3 of the area? Why or why not?" **Answer:** No; the parts cover 6, 6 and 3 squares
 8. **Same area, different perimeter (3.MD.D.8).** "A 2 by 14 rectangle and a 4 by 7 rectangle both use 28 tiles. Which one has the longer perimeter? How much longer?" **Answer:** The 2 by 14 rectangle (32 units against 22 units), 10 units longer
 9. **The shared attribute (3.G.A.1).** Lay out a rhombus with no square corners, a rectangle that is not a square and a quadrilateral with 4 different side lengths. "What attribute do all three share? What is the big group they all belong to?" **Answer:** 4 straight sides; quadrilaterals
 10. **Mixed: perimeter of a rhombus (3.MD.D.8, 3.G.A.1).** "A rhombus has one side that is 7 cm long. What is its perimeter? How do you know without measuring the other sides?" **Answer:** 28 cm; a rhombus has 4 equal sides, so 4 × 7 = 28
 11. **Mixed: fence and fair shares (3.MD.D.8, 3.G.A.2).** "A square garden is 6 meters on each side. How much fence goes around it? Then draw it and split it into 4 parts with equal areas. What fraction of the garden is each part?" **Answer:** 24 meters; each part is 1/4
-12. **On your own: twenty around (3.MD.D.8, 3.G.A.1).** For your child to work alone, in writing. "A rectangle has a perimeter of 20 centimeters, and its sides are whole numbers of centimeters. A. Find all the rectangles it could be. B. Which one has the most area? Which has the least? C. Lee says the one with 4 equal sides doesn't count, because it's a square. Is Lee right?" **Answer:** A: 1 by 9, 2 by 8, 3 by 7, 4 by 6 and 5 by 5. The two sides add up to 10. B: 5 by 5 has the most, 25 square centimeters, and 1 by 9 has the least, 9. C: No. A square has 4 sides and 4 square corners, so it is a rectangle too.
+12. **On your own: twenty-eight around (3.MD.D.8, 3.G.A.1).** For your child to work alone, in writing. "A rectangle has a perimeter of 28 centimeters, and its sides are whole numbers of centimeters. A. Find all the rectangles it could be. B. Which one has the most area? Which has the least? C. Lee says the one with 4 equal sides doesn't count, because it's a square. Is Lee right?" **Answer:** A: 1 by 13, 2 by 12, 3 by 11, 4 by 10, 5 by 9, 6 by 8 and 7 by 7. The two sides add up to 14. B: 7 by 7 has the most, 49 square centimeters, and 1 by 13 has the least, 13. C: No. A square has 4 sides and 4 square corners, so it is a rectangle too.
 
 ## Record sheet
 
@@ -39,12 +39,12 @@ Date: ____________
 | 3 | 3.G.A.2 | 4 squares, 1/6 | | |
 | 4 | 3.MD.D.8 | 4 inches | | |
 | 5 | 3.G.A.1 | A quadrilateral that is none of the three, with a reason | | |
-| 6 | 3.MD.D.8 | Two of 1 by 8, 2 by 7, 3 by 6, 4 by 5; areas differ | | |
+| 6 | 3.MD.D.8 | Two of 1 by 10, 2 by 9, 3 by 8, 4 by 7, 5 by 6; areas differ | | |
 | 7 | 3.G.A.2 | No: 6, 6 and 3 squares | | |
 | 8 | 3.MD.D.8 | 2 by 14, 10 units longer | | |
 | 9 | 3.G.A.1 | 4 sides; quadrilaterals | | |
 | 10 | 3.MD.D.8, 3.G.A.1 | 28 cm | | |
 | 11 | 3.MD.D.8, 3.G.A.2 | 24 meters; 1/4 | | |
-| 12 | 3.MD.D.8, 3.G.A.1 | Five rectangles; most 5 by 5; squares count | | |
+| 12 | 3.MD.D.8, 3.G.A.1 | Seven rectangles; most 7 by 7; squares count | | |
 
 **Total Got it:** ______ of 11 (items 1 to 11)

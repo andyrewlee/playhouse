@@ -17,12 +17,12 @@ Do the check after lesson 7, on a day when your child is rested. It takes about 
 
 1. **Two steps, adding and subtracting (3.OA.D.8).** "A library cart has 72 books. 25 are put on shelves before lunch and 19 after lunch. How many books are still on the cart?" **Answer:** 28; 25 + 19 = 44 and 72 - 44 = 28
 2. **Even and odd sums (3.OA.D.9).** "Without adding, is 35 + 47 even or odd? How do you know?" **Answer:** even; odd plus odd is even
-3. **Two steps, all four operations (3.OA.D.8).** "Grace buys 6 packs of batteries with 4 in each pack. She uses 7. How many are left? Which operation did you use for each step?" **Answer:** 17; multiply 6 × 4 = 24, then subtract 24 - 7 = 17
-4. **Doubling pattern (3.OA.D.9).** "What is 4 × 8? Use 2 × 8 to explain." **Answer:** 32; 2 × 8 = 16, and 4 × 8 is double that
+3. **Two steps, all four operations (3.OA.D.8).** "Grace buys 9 packs of batteries with 3 in each pack. She uses 8. How many are left? Which operation did you use for each step?" **Answer:** 19; multiply 9 × 3 = 27, then subtract 27 - 8 = 19
+4. **Doubling pattern (3.OA.D.9).** "What is 4 × 12? Use 2 × 12 to explain." **Answer:** 48; 2 × 12 = 24, and 4 × 12 is double that
 5. **A letter for the unknown (3.OA.D.8).** "Omar had some marbles. He got 3 bags with 7 marbles in each bag. Now he has 30. Write one equation with a letter, then solve it." **Answer:** m + 3 × 7 = 30 (or 30 - 3 × 7 = m), m = 9
 6. **Explain why (3.OA.D.9).** "Why is 4 times any number always even? Show me with 4 × 7." **Answer:** 4 × 7 is 2 × 7 and 2 × 7 again, two equal halves, so everything pairs up; 28 is even
 7. **Estimate and check (3.OA.D.8).** Write 68 - 24 + 19. "Estimate by rounding to the nearest ten, then solve it exactly. Does your answer make sense?" **Answer:** estimate 70 - 20 + 20 = 70; exact 63; yes, it is close
-8. **Same-sum pattern (3.OA.D.9).** Point to 7 + 5 = 12 in the addition table. "Name two other facts with a sum of 12. Why do they all make 12?" **Answer:** such as 6 + 6 and 8 + 4; one number goes up 1 and the other goes down 1
+8. **Same-sum pattern (3.OA.D.9).** Point to 8 + 6 = 14 in the addition table. "Name two other facts with a sum of 14. Why do they all make 14?" **Answer:** such as 7 + 7 and 9 + 5; one number goes up 1 and the other goes down 1
 9. **Mixed: a two-step story and a table pattern (3.OA.D.8, 3.OA.D.9).** "Ivy has 9 boxes with 6 pencils in each box. She gives 20 pencils to her class. How many are left? Use a pattern to explain how you found 9 × 6." **Answer:** 34; 9 × 6 = 54 (10 × 6 = 60, take away 6), then 54 - 20 = 34
 10. **Mixed: check with even and odd and an estimate (3.OA.D.8, 3.OA.D.9).** "Teddy says 7 boxes of 5 crayons, plus 8 more crayons, is 44 crayons. Use even and odd, and an estimate, to check Teddy. What is the right answer?" **Answer:** 7 × 5 is odd and odd plus 8 is odd, so 44 (even) is wrong; the estimate of about 45 is too close to catch it; the right answer is 43
 11. **On your own: work backward (3.OA.D.8).** For your child to work alone, in writing. "Ben thinks of a number. Ben multiplies it by 6 and then adds 8. The answer is 50. A. Write an equation with n for Ben's number. B. Find the number and check it. C. Mia starts with 50 ÷ 6. Why doesn't that work?" **Answer:** A: 6 × n + 8 = 50. B: 50 - 8 = 42 and 42 ÷ 6 = 7. Check: 6 × 7 + 8 = 50. C: The 8 was added last, so it has to come off first. 50 isn't 6 equal groups. Only 42 of it is.
@@ -35,12 +35,12 @@ Date: ____________
 | --- | --- | --- | --- | --- |
 | 1 | 3.OA.D.8 | 28 | | |
 | 2 | 3.OA.D.9 | even | | |
-| 3 | 3.OA.D.8 | 17 | | |
-| 4 | 3.OA.D.9 | 32 | | |
+| 3 | 3.OA.D.8 | 19 | | |
+| 4 | 3.OA.D.9 | 48 | | |
 | 5 | 3.OA.D.8 | m = 9 | | |
 | 6 | 3.OA.D.9 | 28, pairs up | | |
 | 7 | 3.OA.D.8 | about 70; 63 | | |
-| 8 | 3.OA.D.9 | 6 + 6, 8 + 4 | | |
+| 8 | 3.OA.D.9 | 7 + 7, 9 + 5 | | |
 | 9 | 3.OA.D.8, 3.OA.D.9 | 34 | | |
 | 10 | 3.OA.D.8, 3.OA.D.9 | 43 | | |
 | 11 | 3.OA.D.8 | 6 × n + 8 = 50; n = 7 | | |

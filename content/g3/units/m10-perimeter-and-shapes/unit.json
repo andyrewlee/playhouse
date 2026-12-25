@@ -53,8 +53,8 @@
     },
     {
       "id": "g3-m10-check-06",
-      "prompt": "Hand your child grid paper. Say: 'Draw two different rectangles that both have a perimeter of 18 units. Find the area of each one. Are the areas the same?'",
-      "lookFor": "Two of 1 by 8 (area 8), 2 by 7 (area 14), 3 by 6 (area 18) and 4 by 5 (area 20), with the answer that the areas are different.",
+      "prompt": "Hand your child grid paper. Say: 'Draw two different rectangles that both have a perimeter of 22 units. Find the area of each one. Are the areas the same?'",
+      "lookFor": "Two of 1 by 10 (area 10), 2 by 9 (area 18), 3 by 8 (area 24), 4 by 7 (area 28) and 5 by 6 (area 30), with the answer that the areas are different.",
       "ifNotYet": "Revisit g3-m10-l03. Build rectangles from 18 toothpicks and fill them with tiles. Play Toothpick Pens for a week, then ask again on a new day.",
       "standards": ["3.MD.D.8"],
       "lessons": ["g3-m10-l03"]
@@ -101,8 +101,8 @@
     },
     {
       "id": "g3-m10-check-m3",
-      "prompt": "For your child to work alone, in writing, with no hints: A rectangle has a perimeter of 20 centimeters, and its sides are whole numbers of centimeters. A. Find all the rectangles it could be. B. Which one has the most area? Which has the least? C. Lee says the one with 4 equal sides doesn't count, because it's a square. Is Lee right?",
-      "lookFor": "A: 1 by 9, 2 by 8, 3 by 7, 4 by 6 and 5 by 5. The two sides add up to 10. B: 5 by 5 has the most, 25 square centimeters, and 1 by 9 has the least, 9. C: No. A square has 4 sides and 4 square corners, so it is a rectangle too.",
+      "prompt": "For your child to work alone, in writing, with no hints: A rectangle has a perimeter of 28 centimeters, and its sides are whole numbers of centimeters. A. Find all the rectangles it could be. B. Which one has the most area? Which has the least? C. Lee says the one with 4 equal sides doesn't count, because it's a square. Is Lee right?",
+      "lookFor": "A: 1 by 13, 2 by 12, 3 by 11, 4 by 10, 5 by 9, 6 by 8 and 7 by 7. The two sides add up to 14. B: 7 by 7 has the most, 49 square centimeters, and 1 by 13 has the least, 13. C: No. A square has 4 sides and 4 square corners, so it is a rectangle too.",
       "ifNotYet": "Revisit g3-m10-l03 and g3-m10-l04. Bend a 20-centimeter loop of string into rectangles on grid paper, and write each side and area in a table.",
       "standards": ["3.MD.D.8", "3.G.A.1"],
       "lessons": ["g3-m10-l03", "g3-m10-l04"]

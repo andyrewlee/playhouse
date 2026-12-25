@@ -5,7 +5,7 @@
 Do the check after lesson 6, on a day when your child is rested. It takes about 25 minutes, one-on-one, and can be split over two days.
 
 - Call it a game: "Let's see everything you know about area now."
-- Have 15 paper squares with 1 inch sides, a 3 by 5 inch index card, a ruler, inch grid paper, centimeter grid paper, crayons, paper and a pencil on the table. Your child may draw, tile or count for any item.
+- Have 15 paper squares with 1 inch sides, a rectangle 2 inches by 7 inches that you draw on plain paper, a ruler, inch grid paper, centimeter grid paper, crayons, paper and a pencil on the table. Your child may draw, tile or count for any item.
 - Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help, with the unit), **Almost** (right with one hint, or the right number without the unit) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says about how they solved it; that tells you more than the score.
@@ -23,10 +23,10 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 5. **No gaps, no overlaps (3.MD.C.5.b).** Draw the outline of a rectangle 2 inches by 5 inches and cover it with 10 paper squares, edge to edge. "What is its area?" Then slide one square on top of another, leaving a gap. "I still count 10 squares. Is counting these squares still a true way to find the area?" **Answer:** 10 square units; no, there is now a gap and an overlap, so the count can't be trusted
 6. **L shape (3.MD.C.7.d).** Draw an L: a 5 by 2 rectangle with a 2 by 2 rectangle on its left end. "What is the area? Show me how you split it." **Answer:** 10 + 4 = 14 square units
 7. **Area story (3.MD.C.7.b).** "A bedroom floor is 9 feet by 8 feet. How many square feet of carpet does it need?" **Answer:** 72 square feet
-8. **Square inches and choosing a unit (3.MD.C.6).** "Cover the index card with the squares. What is its area? Would you use square inches or square feet to measure a bedroom floor?" **Answer:** 15 square inches; square feet
+8. **Square inches and choosing a unit (3.MD.C.6).** Give your child the 2 by 7 inch rectangle and the paper squares. "Cover this rectangle with the squares. What is its area? Would you use square inches or square feet to measure a playground?" **Answer:** 14 square inches; square feet
 9. **Unit squares and a shape of 7 (3.MD.C.5.a, 3.MD.C.5.b).** "Color one square centimeter. Then draw a shape that is not a rectangle with an area of 7 square centimeters." **Answer:** One grid square colored; any shape of 7 grid squares joined along full sides that is not a rectangle
-10. **A product as a rectangle (3.MD.C.7.b).** "Draw a rectangle that shows 2 × 10 as an area. Then draw a different rectangle with the same area." **Answer:** 2 by 10, 20 square units; another such as 4 by 5 or 1 by 20
-11. **Patio problem (3.MD.C.7.d).** "A patio is shaped like an L. It splits into a rectangle 6 feet by 4 feet and a rectangle 3 feet by 2 feet. How many square feet is the patio?" **Answer:** 24 + 6 = 30 square feet
+10. **A product as a rectangle (3.MD.C.7.b).** "Draw a rectangle that shows 4 × 10 as an area. Then draw a different rectangle with the same area." **Answer:** 4 by 10, 40 square units; another such as 5 by 8 or 2 by 20
+11. **Deck problem (3.MD.C.7.d).** "A wooden deck is shaped like an L. It splits into a rectangle 8 feet by 3 feet and a rectangle 4 feet by 2 feet. How many square feet is the deck?" **Answer:** 24 + 8 = 32 square feet
 12. **Use two products (3.MD.C.7.c).** "5 × 4 = 20 and 5 × 3 = 15. Use those to find the area of a 5 by 7 rectangle. Draw a picture to show why it works." **Answer:** 35 square units, from a 5 by 7 rectangle split into 5 by 4 and 5 by 3
 13. **Mixed: tile and multiply (3.MD.C.5.b, 3.MD.C.7.a).** Give your child 12 paper squares. "Use all 12, with no gaps and no overlaps, to make a rectangle. What is its area? Write a times fact for it." **Answer:** 12 square units, with a matching fact such as 3 × 4 = 12, 2 × 6 = 12 or 1 × 12 = 12
 14. **Mixed: floor plan (3.MD.C.7.b, 3.MD.C.7.d).** Draw a room 10 by 4 with a closet 3 by 5 on one side. "Each square is 1 square foot. How many square feet of flooring does the whole room need?" **Answer:** 40 + 15 = 55 square feet
@@ -45,10 +45,10 @@ Date: ____________
 | 5 | 3.MD.C.5.b | 10 square units; count no longer true | | |
 | 6 | 3.MD.C.7.d | 14 square units | | |
 | 7 | 3.MD.C.7.b | 72 square feet | | |
-| 8 | 3.MD.C.6 | 15 square inches; square feet | | |
+| 8 | 3.MD.C.6 | 14 square inches; square feet | | |
 | 9 | 3.MD.C.5.a, 3.MD.C.5.b | Shape of 7 squares | | |
-| 10 | 3.MD.C.7.b | 2 by 10 and another, 20 | | |
-| 11 | 3.MD.C.7.d | 30 square feet | | |
+| 10 | 3.MD.C.7.b | 4 by 10 and another, 40 | | |
+| 11 | 3.MD.C.7.d | 32 square feet | | |
 | 12 | 3.MD.C.7.c | 35 square units | | |
 | 13 | 3.MD.C.5.b, 3.MD.C.7.a | 12 square units, matching fact | | |
 | 14 | 3.MD.C.7.b, 3.MD.C.7.d | 55 square feet | | |

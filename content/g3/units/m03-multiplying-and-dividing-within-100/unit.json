@@ -37,8 +37,8 @@
     },
     {
       "id": "g3-m03-check-04",
-      "prompt": "Say: '63 chairs are set out in 9 equal rows. How many chairs are in each row? Draw it, write an equation with a ? for the unknown, and solve it.'",
-      "lookFor": "A drawing of 9 rows, an equation such as 63 ÷ 9 = ? or 9 × ? = 63, and the answer in a sentence: 'There are 7 chairs in each row.'",
+      "prompt": "Say: '56 chairs are set out in 7 equal rows. How many chairs are in each row? Draw it, write an equation with a ? for the unknown, and solve it.'",
+      "lookFor": "A drawing of 7 rows, an equation such as 56 ÷ 7 = ? or 7 × ? = 56, and the answer in a sentence: 'There are 8 chairs in each row.'",
       "ifNotYet": "Revisit g3-m03-l06. Solve one Story Cards problem a day for a week from this unit's activities, always drawing first. Then ask again on a new day.",
       "standards": ["3.OA.A.3"],
       "lessons": ["g3-m03-l06"]
@@ -61,16 +61,16 @@
     },
     {
       "id": "g3-m03-check-07",
-      "prompt": "Say: 'A ribbon is 30 inches long. It is cut into pieces that are each 5 inches long. How many pieces are there? Draw a bar and write an equation.'",
-      "lookFor": "A bar marked off in 5-inch parts, an equation such as 30 ÷ 5 = ? or 5 × ? = 30, and the answer 6 pieces.",
+      "prompt": "Say: 'A board is 24 inches long. It is cut into pieces that are each 3 inches long. How many pieces are there? Draw a bar and write an equation.'",
+      "lookFor": "A bar marked off in 3-inch parts, an equation such as 24 ÷ 3 = ? or 3 × ? = 24, and the answer 8 pieces.",
       "ifNotYet": "Revisit g3-m03-l06. Measure and cut paper strips into equal pieces with a ruler a few times this week, writing the equation each time. Then ask again.",
       "standards": ["3.OA.A.3"],
       "lessons": ["g3-m03-l06"]
     },
     {
       "id": "g3-m03-check-08",
-      "prompt": "Say: 'What is 8 × 50? Why does the answer have two zeros?'",
-      "lookFor": "400. 8 × 5 = 40, so 8 × 5 tens is 40 tens, and 40 tens is 400. One zero comes from the tens and one from the 40.",
+      "prompt": "Say: 'What is 5 × 40? Why does the answer have two zeros?'",
+      "lookFor": "200. 5 × 4 = 20, so 5 × 4 tens is 20 tens, and 20 tens is 200. One zero comes from the tens and one from the 20.",
       "ifNotYet": "Revisit g3-m03-l05. Practice products like 4 × 50, 6 × 50 and 5 × 80 with tens strips for a week, saying how many tens each time. Then ask again.",
       "standards": ["3.NBT.A.3"],
       "lessons": ["g3-m03-l05"]

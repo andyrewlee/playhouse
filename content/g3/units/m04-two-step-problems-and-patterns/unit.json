@@ -29,16 +29,16 @@
     },
     {
       "id": "g3-m04-check-03",
-      "prompt": "Say: 'Grace buys 6 packs of batteries with 4 in each pack. She uses 7 batteries. How many are left? Which operation did you use for each step?'",
-      "lookFor": "17: 6 × 4 = 24 (multiply for equal groups), then 24 - 7 = 17 (subtract for the batteries used).",
+      "prompt": "Say: 'Grace buys 9 packs of batteries with 3 in each pack. She uses 8 batteries. How many are left? Which operation did you use for each step?'",
+      "lookFor": "19: 9 × 3 = 27 (multiply for equal groups), then 27 - 8 = 19 (subtract for the batteries used).",
       "ifNotYet": "Revisit g3-m04-l02. Act out stories with bowls and counters for a week, naming the operation for each step, then ask again.",
       "standards": ["3.OA.D.8"],
       "lessons": ["g3-m04-l02"]
     },
     {
       "id": "g3-m04-check-04",
-      "prompt": "Say: 'What is 4 × 8? Use 2 × 8 to explain how you know.'",
-      "lookFor": "32. 2 × 8 = 16, and 4 × 8 is double that, because 4 groups of 8 is 2 groups of 8 and 2 more groups of 8.",
+      "prompt": "Say: 'What is 4 × 12? Use 2 × 12 to explain how you know.'",
+      "lookFor": "48. 2 × 12 = 24, and 4 × 12 is double that, because 4 groups of 12 is 2 groups of 12 and 2 more groups of 12.",
       "ifNotYet": "Revisit g3-m04-l06. Play Double Trouble for a week, then ask again.",
       "standards": ["3.OA.D.9"],
       "lessons": ["g3-m04-l06"]
@@ -69,8 +69,8 @@
     },
     {
       "id": "g3-m04-check-08",
-      "prompt": "Point to 7 + 5 = 12 in the addition table. Say: 'Name two other facts in the table with a sum of 12. Why do they all make 12?'",
-      "lookFor": "Two facts such as 6 + 6, 8 + 4 or 9 + 3, and a reason: one number goes up 1 while the other goes down 1, so the total stays the same.",
+      "prompt": "Point to 8 + 6 = 14 in the addition table. Say: 'Name two other facts in the table with a sum of 14. Why do they all make 14?'",
+      "lookFor": "Two facts such as 7 + 7, 9 + 5 or 10 + 4, and a reason: one number goes up 1 while the other goes down 1, so the total stays the same.",
       "ifNotYet": "Revisit g3-m04-l05. Play Same Sum Hunt with counters for a week, then ask again.",
       "standards": ["3.OA.D.9"],
       "lessons": ["g3-m04-l05"]

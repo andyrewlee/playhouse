@@ -69,8 +69,8 @@
     },
     {
       "id": "g4-m13-check-08",
-      "prompt": "Say: 'Draw a shape that has a right angle but no parallel sides. Then draw a shape that has parallel sides but no right angles.'",
-      "lookFor": "For example a right triangle for the first and a leaning rhombus or parallelogram for the second, each checked with the card and a ruler.",
+      "prompt": "Say: 'Draw a shape that has no right angles and no parallel sides. Then draw a shape that has both a right angle and parallel sides.'",
+      "lookFor": "For example a triangle with 3 equal sides for the first and a rectangle or a square for the second, each checked with the card and a ruler.",
       "ifNotYet": "Revisit g4-m13-l04. Play Shape Riddles for a week, drawing each answer, then ask again on a new day.",
       "standards": ["4.G.A.2"],
       "lessons": ["g4-m13-l04"]

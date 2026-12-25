@@ -16,12 +16,12 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 ## The check
 
-1. **Unit fractions (4.NF.B.4.a).** "Write 7/8 as an addition of unit fractions, and as a whole number times a unit fraction." **Answer:** 1/8 + 1/8 + 1/8 + 1/8 + 1/8 + 1/8 + 1/8; 7 × 1/8
+1. **Unit fractions (4.NF.B.4.a).** "Write 6/10 as an addition of unit fractions, and as a whole number times a unit fraction." **Answer:** 1/10 + 1/10 + 1/10 + 1/10 + 1/10 + 1/10; 6 × 1/10
 2. **Groups of a fraction (4.NF.B.4.b).** "Draw 3 × 3/5 as groups. How many fifths? Write the equation with 1/5 in it." **Answer:** 3 × 3/5 = 9 × 1/5 = 9/5
 3. **A story with a drawing (4.NF.B.4.c).** "One lap of the lake is 4/5 of a mile. Jo walks 3 laps. How far does Jo walk?" **Answer:** 3 × 4/5 = 12/5 miles, between 2 and 3 miles
 4. **Number line jumps (4.NF.B.4.a).** Show the line in sixths. "Jump 1/6 eleven times from 0. Where do you land? Write it as a multiplication. Which two whole numbers is it between?" **Answer:** 11/6 = 11 × 1/6, between 1 and 2
 5. **Multiply (4.NF.B.4.b).** "Find 3 × 7/10 and 4 × 3/6. Is either one a whole number?" **Answer:** 21/10 (not a whole number); 12/6, which is 2
-6. **Equation with a letter (4.NF.B.4.c).** "Each of 7 people eats 3/8 of a pound of potato salad. How many pounds are needed? Which two whole numbers is the answer between?" **Answer:** 7 × 3/8 = p, p = 21/8 pounds, between 2 and 3
+6. **Equation with a letter (4.NF.B.4.c).** "Each of 9 people eats 3/8 of a pound of potato salad. How many pounds are needed? Which two whole numbers is the answer between?" **Answer:** 9 × 3/8 = p, p = 27/8 pounds, between 3 and 4
 7. **Catch Teddy (4.NF.B.4.a).** "Teddy says 4/5 = 4 × 1/4. Is Teddy right?" **Answer:** No; 4/5 = 4 × 1/5
 8. **Catch Teddy again (4.NF.B.4.b).** "Teddy says 5 × 3/4 = 15/20. Is Teddy right? Explain." **Answer:** No; 5 × 3/4 = 15/4. 15/20 is the same amount as 3/4, only 1 group
 9. **Tell a story (4.NF.B.4.c).** "Tell me a story for 5 × 3/5. Then solve it, with the unit." **Answer:** Any story of 5 equal groups of 3/5, solved as 15/5, which is 3, with a unit
@@ -38,12 +38,12 @@ Date: ____________
 
 | Item | Standard | Answer | Got it, Almost or Not yet | Notes |
 | --- | --- | --- | --- | --- |
-| 1 | 4.NF.B.4.a | 7 × 1/8 | | |
+| 1 | 4.NF.B.4.a | 6 × 1/10 | | |
 | 2 | 4.NF.B.4.b | 9 × 1/5 = 9/5 | | |
 | 3 | 4.NF.B.4.c | 12/5 miles | | |
 | 4 | 4.NF.B.4.a | 11 × 1/6, between 1 and 2 | | |
 | 5 | 4.NF.B.4.b | 21/10; 12/6 = 2 | | |
-| 6 | 4.NF.B.4.c | 21/8 pounds | | |
+| 6 | 4.NF.B.4.c | 27/8 pounds | | |
 | 7 | 4.NF.B.4.a | 4 × 1/5 | | |
 | 8 | 4.NF.B.4.b | 15/4, not 15/20 | | |
 | 9 | 4.NF.B.4.c | Story, 15/5 = 3 | | |

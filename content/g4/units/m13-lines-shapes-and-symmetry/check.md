@@ -23,7 +23,7 @@ Do the check after lesson 7, on a day when your child is rested. It takes about 
 5. **Right triangles (4.G.A.2).** Draw a right triangle, a right triangle turned with its square corner at the top, an acute triangle and an obtuse triangle. "Which are right triangles? How do you know?" **Answer:** Both right triangles, including the turned one
 6. **Parallel and perpendicular (4.G.A.1).** Write the capital letters E, L, N and V. "Find a pair of parallel segments and a pair of perpendicular segments. Which letter has neither?" **Answer:** Parallel in E or N, perpendicular in E or L; V has neither
 7. **Every line of symmetry (4.G.A.3).** Show the triangle and the hexagon. "Draw every line of symmetry on each shape. How do you know you found them all?" **Answer:** Triangle 3, hexagon 6 (3 from corner to corner and 3 through the middles of opposite sides)
-8. **Draw a shape for a rule (4.G.A.2).** "Draw a shape that has a right angle but no parallel sides. Then draw a shape that has parallel sides but no right angles." **Answer:** For example, a right triangle; a leaning rhombus or parallelogram
+8. **Draw a shape for a rule (4.G.A.2).** "Draw a shape that has no right angles and no parallel sides. Then draw a shape that has both a right angle and parallel sides." **Answer:** For example, a triangle with 3 equal sides; a rectangle or a square
 9. **Mixed: perpendicular sides and right triangles (4.G.A.1, 4.G.A.2).** "Draw a right triangle and mark its right angle. Which two sides are perpendicular? Could this triangle have a second right angle? Why or why not?" **Answer:** The two sides that make the square corner; no, the sides from two square corners would be parallel and never meet
 10. **Mixed: parallel sides and symmetry (4.G.A.2, 4.G.A.3).** Show the square, the rectangle, the leaning rhombus and the leaning parallelogram. "Which of these have 2 pairs of parallel sides? Now find every line of symmetry on each one." **Answer:** All four; square 4, rectangle 2, rhombus 2, parallelogram none
 11. **On your own: fold and prove (4.G.A.3, 4.G.A.2).** For your child to work alone, in writing. "A. I have 4 sides, 4 right angles and exactly 2 lines of symmetry. What am I? B. I have 4 sides, no right angles and exactly 2 lines of symmetry. What am I? C. Teo draws a leaning parallelogram with two long sides and two short sides. Teo says the line from corner to corner is a line of symmetry, because both halves are the same size. Is Teo right?" **Answer:** A: A rectangle that isn't a square. B: A rhombus that isn't a square. Its lines go from corner to corner. C: No. The two halves are the same size and shape, but when you fold on that line they don't land on each other.
@@ -41,7 +41,7 @@ Date: ____________
 | 5 | 4.G.A.2 | Both right triangles, turned one too | | |
 | 6 | 4.G.A.1 | Parallel E or N, perpendicular E or L, V neither | | |
 | 7 | 4.G.A.3 | Triangle 3, hexagon 6 | | |
-| 8 | 4.G.A.2 | Right triangle; leaning rhombus or parallelogram | | |
+| 8 | 4.G.A.2 | Triangle with no right angle; rectangle or square | | |
 | 9 | 4.G.A.1, 4.G.A.2 | Perpendicular legs; no second right angle | | |
 | 10 | 4.G.A.2, 4.G.A.3 | All four; 4, 2, 2, none | | |
 | 11 | 4.G.A.3, 4.G.A.2 | Rectangle; rhombus; no | | |
