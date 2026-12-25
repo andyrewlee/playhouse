@@ -164,7 +164,7 @@ On 13 cards write a made-up record: "A death at a house nearest the ___ pump," w
 3. "A TV listing says: 'Bazalgette was a genius who saved London.' Is that objective? Fix it." **Answer:** No. For example: "Bazalgette designed sewers that carried London's waste away and ended its cholera outbreaks."
 4. "Summarize the article in three or four sentences." **Answer:** The stink and the quick law, Bazalgette's sewers, and the 1866 outbreak showing cholera spread through water, in your child's own words with no opinions.
 
-**Mastery:** 3 of 4 correct, including item 2.
+**Mastery:** 3 of 4 correct, including item 2. If not yet, highlight every mention of cholera, smell or water and read them in order: "What changes from first to last?" That is the second idea. Play Headline relay and ask again.
 
 ## Hands-on activities
 

@@ -173,7 +173,7 @@ Write five made-up readings. A: 2 degrees, clear, no rotten-egg chemical. B: 25 
 3. "A friend's science report says the pressure is 'high.' The article says 'crushing.' What feeling does crushing add?" **Answer:** Danger and overwhelming force; high is only a fact.
 4. "Read An oasis aloud, then tell me what black smokers are." **Answer:** Reads with help on no more than two or three words; explains that very hot, mineral-rich water hits cold seawater and the minerals harden into black particles that look like smoke and build chimneys.
 
-**Mastery:** 3 of 4 correct, including item 2.
+**Mastery:** 3 of 4 correct, including item 2. If not yet, tape a plain word over the strong one and read the sentence both ways: "What did it lose?" Name that feeling. Play Tone dial this week and ask item 2 again.
 
 ## Hands-on activities
 

@@ -170,7 +170,7 @@ Write the rule on one card: "IF a person has had cowpox, THEN they will not catc
 3. "Why did the Spanish expedition carry the vaccine in 22 boys?" **Answer:** The vaccine couldn't stay fresh on long voyages, so they kept it alive by vaccinating the boys "arm to arm."
 4. "A classmate thinks the paragraph about today's rules is there to say Jenner was a bad person. What would you tell them?" **Answer:** It shows that ideas about testing on people have changed, so readers judge Jenner by the ideas of his time and ours.
 
-**Mastery:** 3 of 4 correct, including item 2.
+**Mastery:** 3 of 4 correct, including item 2. If not yet, draw one arrow at a time and say it aloud with "led to" or "because", with a finger on the words that prove it. Play Who moved whom and ask item 2 again.
 
 ## Hands-on activities
 

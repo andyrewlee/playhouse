@@ -166,7 +166,7 @@ Describe three made-up options for Millbrook. A: a motion sensor brightens the l
 3. "Is the bird statistic relevant and sufficient evidence that Millbrook's streetlights harm birds?" **Answer:** Only partly relevant and not sufficient: it is about birds crashing into buildings, not about streetlights.
 4. "A cereal box says 'Kids love it! My son eats two bowls a day.' Is that sufficient evidence? Why?" **Answer:** No. It is one child's experience, not enough to show that kids in general love it.
 
-**Mastery:** 3 of 4 correct, including item 3.
+**Mastery:** 3 of 4 correct, including item 3. If not yet, hold the evidence under the claim and ask two things: "Is it about this, or something close to it? Is there enough?" Play Evidence weigh-in and ask item 3 again.
 
 ## Hands-on activities
 

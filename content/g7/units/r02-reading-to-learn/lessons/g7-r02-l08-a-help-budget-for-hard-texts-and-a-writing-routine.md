@@ -201,7 +201,7 @@ Your child draws a flowchart from "The meaning broke" to "Keep reading." Each di
 4. "What is the central idea of the biography?" **Answer:** Leavitt's careful, overlooked work gave astronomers a way to measure the universe.
 5. "Show me a quick piece and your extended plan. Who is each for?" **Answer:** One of each, with readers and purposes, and the extended sessions on the calendar.
 
-**Mastery:** 4 of 5 correct, including item 2.
+**Mastery:** 4 of 5 correct, including item 2. If not yet, use a book one step easier for a week, with the free fixes first: reread, read on, say it in your own words. Play Keep the Change and ask items 2 and 4 about it.
 
 ## Hands-on activities
 

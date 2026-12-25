@@ -168,7 +168,7 @@ Your child writes the rule "IF a huge volcano erupts, THEN the whole world freez
 3. "A website says Karl Drais built his running machine because oats cost too much. Is that proven? Use the article." **Answer:** No, only possible: "Some historians have suggested a link," and it "is still debated, because no record shows that he ever said so."
 4. "Read Solving the mystery aloud, then tell me how scientists finally connected Tambora to 1816." **Answer:** Reads with help on no more than two or three words; names old weather records, the ice with extra sulfur and Pinatubo.
 
-**Mastery:** 3 of 4 correct, including item 2.
+**Mastery:** 3 of 4 correct, including item 2. If not yet, stand the point on one cup, then ask, "Where else does the article show this?" until there are three, from different sections. Play Evidence court and ask item 2 again.
 
 ## Hands-on activities
 

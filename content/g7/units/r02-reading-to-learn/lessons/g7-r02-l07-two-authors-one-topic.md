@@ -174,7 +174,7 @@ Write six headlines, three in the spirit of each author: "Apollo Inspired a Gene
 3. "How does each author read the Soviet robot probes?" **Answer:** Reyes: they "returned less than a pound," so Apollo was better for science. Marsh: they worked "without risking a single human life," so the science could have been cheaper.
 4. "A store ad says a phone battery lasts 'a full 10 hours'; a review calls it 'only 10 hours.' Is either one lying? What's going on?" **Answer:** No; same fact, framed as a lot ("a full") and as a little ("only").
 
-**Mastery:** 3 of 4 correct, including item 1.
+**Mastery:** 3 of 4 correct, including item 1. If not yet, find one number in both texts and read the two sentences aloud, one after the other: "Which way does each push you?" Play Frame it two ways and ask item 1 again.
 
 ## Hands-on activities
 

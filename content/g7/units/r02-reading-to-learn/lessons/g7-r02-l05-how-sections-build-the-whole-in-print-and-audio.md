@@ -203,7 +203,7 @@ Your child draws a flowchart that starts at "Check the water forecast for Rotter
 3. "A friend heard only the radio version. Name one way it presents the flood differently from the article, and its effect." **Answer:** For example, it starts with storm sounds and Anna's memory instead of facts, so listeners feel the fear of that night.
 4. "Why is there silence before 'more than eighteen hundred people in the Netherlands had died'?" **Answer:** The pause makes listeners wait and feel the weight of the loss; the delivery makes the number hit harder.
 
-**Mastery:** 3 of 4 correct, including item 1.
+**Mastery:** 3 of 4 correct, including item 1. If not yet, cover one section and ask, "What would a reader miss?" The answer is its job, not its facts. Play Section shuffle and ask item 1 again about another section.
 
 ## Hands-on activities
 
