@@ -26,6 +26,7 @@ About 20 minutes, most of it for you.
 - Say *enslaved people*, not *slaves*. It says what was done to them, not what they were. Old sources use other words. Say so.
 - Don't act it out, tape a ship on the floor, or ask your child to pretend to be enslaved or to be a trader. It can't show what it was like, and it can wound.
 - Your child may be sad, angry or silent, or may ask, "Would they have taken me?" or "Did our family do this?" Answer truthfully, even if it's "I don't know." If this is your family's own history, you may want to begin with your people's strength and names. No child is guilty of what people did long ago.
+- Choose a time when younger brothers and sisters are busy elsewhere. This is hard to hear at six.
 - Stop any time. It's fine to take four days.
 
 **You need:** the five sources in Day 1 copied onto separate sheets, a pencil, a ruler, a map of the Atlantic.
