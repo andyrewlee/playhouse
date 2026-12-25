@@ -173,9 +173,9 @@ Put the land and the map away. Read the questions aloud. The word to listen for 
 
 ### Four Corners of the Land (12 min)
 
-**You need:** 4 sheets marked *coast*, *mountain*, *plain* and *forest*, 16 beans, a die, a coin
+**You need:** 4 sheets marked *coast*, *mountain*, *plain* and *forest*, 16 beans, a die
 
-Each player takes 8 beans as workers. Take turns putting one worker at a time on any sheet and naming a job that fits there. A job can be used only once in the whole game, so listen! If you can't name a new one, you lose that worker. When all the workers are placed, roll the die 4 times for the year's luck: 1 is a storm on the coast, 2 is no snow on the mountain, 3 is no rain on the plain, 4 is a fire in the forest, and 5 and 6 are good years with no trouble. When trouble hits a sheet, the workers there go home, unless their player can say how they'd get by. (The other player decides if it's a fair answer.) The most workers left wins. Is it wiser to put them all in one place, or spread them out?
+Each player takes 8 beans as workers, and keeps to their own side of every sheet so that you can tell whose are whose. Take turns putting one worker at a time on any sheet and naming a job that fits there. A job can be used only once in the whole game, so listen! If you can't name a new one, you lose that worker. When all the workers are placed, roll the die 4 times for the year's luck: 1 is a storm on the coast, 2 is no snow on the mountain, 3 is no rain on the plain, 4 is a fire in the forest, and 5 and 6 are good years with no trouble. When trouble hits a sheet, the workers there go home, unless their player can say how they'd get by. (The other player decides if it's a fair answer.) The most workers left wins. Is it wiser to put them all in one place, or spread them out?
 
 ### The Boiling-Down Test (10 min, plus waiting)
 
