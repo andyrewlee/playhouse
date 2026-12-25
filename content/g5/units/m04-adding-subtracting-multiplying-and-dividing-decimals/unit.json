@@ -32,8 +32,8 @@
     },
     {
       "id": "g5-m04-check-04",
-      "prompt": "Give your child a hundredths grid. Say: 'Show 0.6 × 0.4 on the grid. What is the product? What is each small box worth?'",
-      "lookFor": "0.24. Your child shades 6 tenths one way and 4 tenths the other, counts 24 boxes in the overlap, and says each box is one hundredth.",
+      "prompt": "Give your child a hundredths grid. Say: 'Show 0.3 × 0.7 on the grid. What is the product? What is each small box worth?'",
+      "lookFor": "0.21. Your child shades 3 tenths one way and 7 tenths the other, counts 21 boxes in the overlap, and says each box is one hundredth.",
       "ifNotYet": "Revisit g5-m04-l04. Play Grid Painter from that lesson for a week, saying 'a tenth times a tenth is a hundredth' before counting each overlap, then ask again.",
       "standards": ["5.NBT.B.7", "MP4"],
       "lessons": ["g5-m04-l04"]
@@ -56,8 +56,8 @@
     },
     {
       "id": "g5-m04-check-07",
-      "prompt": "Say: 'Notebooks cost $2.35 each. How much do 4 notebooks cost? Estimate first.'",
-      "lookFor": "$9.40, from an area model or partial products (8 + 1.20 + 0.20), with an estimate such as 4 × $2.50 = $10 or 4 × $2 = $8.",
+      "prompt": "Say: 'Notebooks cost $2.65 each. How much do 4 notebooks cost? Estimate first.'",
+      "lookFor": "$10.60, from an area model or partial products (8 + 2.40 + 0.20), with an estimate such as 4 × $2.50 = $10 or 4 × $3 = $12.",
       "ifNotYet": "Revisit g5-m04-l03. Play Area Model Race from that lesson for a week, estimating before every product, then ask again.",
       "standards": ["5.NBT.B.7", "MP8"],
       "lessons": ["g5-m04-l03"]

@@ -20,10 +20,10 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 3. **Map (5.G.A.2).** Show the park map: gate at the origin, x-axis east, y-axis north, 1 block per unit. "What do the pond's coordinates, (6, 3), tell you? How many blocks east of the playground at (2, 5) is the pond?" **Answer:** 6 blocks east and 3 blocks north of the gate; 4 blocks east of the playground
 4. **Family tree (5.G.B.4).** "Arrange the six name cards in a family tree, biggest family at the top. Explain where you put the square." **Answer:** Quadrilateral, trapezoid, parallelogram, then rectangle and rhombus side by side, with square under both, because it is a rectangle and a rhombus (in these lessons a trapezoid has at least one pair of parallel sides, so parallelograms are trapezoids)
 5. **Axes and the missing corner (5.G.A.1).** "Plot (0, 4) and (4, 0). Which axis is each one on? A rectangle has vertices at (1, 2), (8, 2) and (8, 6). Where is the fourth vertex?" **Answer:** (0, 4) on the y-axis, (4, 0) on the x-axis; (1, 6)
-6. **Graph data (5.G.A.2).** Show the table: Week 0, 1, 2, 3, 4 and Height in centimeters 2, 5, 8, 11, 14. "Graph the plant's height with labeled axes. What do (3, 11) and (0, 2) mean?" **Answer:** After 3 weeks the plant was 11 cm tall; at the start it was 2 cm tall
+6. **Graph data (5.G.A.2).** Show the table: Week 0, 1, 2, 3, 4 and Height in centimeters 3, 7, 11, 15, 19. "Graph the plant's height with labeled axes. What do (3, 15) and (0, 3) mean?" **Answer:** After 3 weeks the plant was 15 cm tall; at the start it was 3 cm tall
 7. **Not back up (5.G.B.3).** "Teddy says: every rectangle has 4 right angles, and rectangles are parallelograms, so every parallelogram has 4 right angles. Is Teddy right? Draw a shape to show me." **Answer:** No; a slanted parallelogram has no right angles. Properties pass down, not up
 8. **Every name (5.G.B.4).** Draw a rhombus with no right angles. "Give every name from our family tree that fits this shape. Which is the most exact?" **Answer:** Quadrilateral, trapezoid, parallelogram, rhombus; rhombus is the most exact
-9. **Read a graph (5.G.A.2).** Show the hike graph: (0, 0), (1, 3), (2, 6), (3, 8), (4, 8), hours across and miles up. "How far had the hikers walked after 2 hours? What happened between hour 3 and hour 4? How do you know?" **Answer:** 6 miles; they stopped, because the miles stayed at 8
+9. **Read a graph (5.G.A.2).** Show the hike graph: (0, 0), (1, 2), (2, 5), (3, 5), (4, 7), hours across and miles up. "How far had the hikers walked after 2 hours? What happened between hour 2 and hour 3? How do you know?" **Answer:** 5 miles; they stopped, because the miles stayed at 5
 10. **Distance in a line (5.G.A.1).** "Plot (3, 8) and (3, 2). How far apart are they? How can you tell without counting squares?" **Answer:** 6 units; same x-coordinate, and 8 - 2 = 6
 11. **Mixed: plot and name (5.G.A.1, 5.G.B.4).** "Plot (1, 1), (5, 1), (5, 4) and (1, 4), and join them in order. What shape did you make? Give every name that fits it and the most exact one." **Answer:** A rectangle 4 units by 3 units: quadrilateral, trapezoid, parallelogram, rectangle; rectangle is the most exact, not a square
 12. **Mixed: the flower bed (5.G.A.2, 5.G.B.3).** "On a garden map, each unit is 1 meter. A flower bed has corners at (2, 3), (6, 3), (6, 7) and (2, 7). Plot it. How long is each side, in meters? The gardener says it's a square. Name two properties it must have because every square is a rectangle." **Answer:** Each side is 4 meters; for example 4 right angles and 2 pairs of parallel sides
@@ -40,10 +40,10 @@ Date: ____________
 | 3 | 5.G.A.2 | 6 east, 3 north; 4 blocks | | |
 | 4 | 5.G.B.4 | Tree with square under rectangle and rhombus | | |
 | 5 | 5.G.A.1 | y-axis, x-axis; (1, 6) | | |
-| 6 | 5.G.A.2 | 11 cm after 3 weeks; 2 cm at the start | | |
+| 6 | 5.G.A.2 | 15 cm after 3 weeks; 3 cm at the start | | |
 | 7 | 5.G.B.3 | No; a slanted parallelogram | | |
 | 8 | 5.G.B.4 | Quadrilateral, trapezoid, parallelogram, rhombus | | |
-| 9 | 5.G.A.2 | 6 miles; they stopped | | |
+| 9 | 5.G.A.2 | 5 miles; they stopped | | |
 | 10 | 5.G.A.1 | 6 units | | |
 | 11 | 5.G.A.1, 5.G.B.4 | Rectangle (and its other names) | | |
 | 12 | 5.G.A.2, 5.G.B.3 | 4 m sides; 4 right angles, parallel sides | | |

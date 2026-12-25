@@ -21,7 +21,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 3. **Two patterns from two rules (5.OA.B.3).** "Make two patterns that both start at 0. Rule A is add 4. Rule B is add 12. Write five terms of each. How do the matching terms compare? Why?" **Answer:** A: 0, 4, 8, 12, 16; B: 0, 12, 24, 36, 48; each B term is 3 times its A term, because 12 is 3 times 4
 4. **Evaluate with brackets and braces (5.OA.A.1).** Write 3 × {2 + [20 - (4 × 3)]}. "Evaluate this. Show each step on a new line." **Answer:** 30
 5. **Read an expression without working it out (5.OA.A.2).** Write 7 × (385 + 129) and 385 + 129. "Without working them out, how does the first expression compare with the second?" **Answer:** The first is 7 times as large
-6. **Ordered pairs and a graph (5.OA.B.3).** "Rule A is add 2 and Rule B is add 6, both starting at 0. Write four terms of each, make ordered pairs from the matching terms and graph them on a grid. What do you notice about the points?" **Answer:** (0, 0), (2, 6), (4, 12), (6, 18); a straight line from (0, 0); each second number is 3 times the first
+6. **Ordered pairs and a graph (5.OA.B.3).** "Rule A is add 1 and Rule B is add 6, both starting at 0. Write four terms of each, make ordered pairs from the matching terms and graph them on a grid. What do you notice about the points?" **Answer:** (0, 0), (1, 6), (2, 12), (3, 18); a straight line from (0, 0); each second number is 6 times the first
 7. **Place the parentheses (5.OA.A.1).** Write 30 - 6 ÷ 3. "Work it out as it is. Then add parentheses so it equals 8." **Answer:** 28 as written; (30 - 6) ÷ 3 = 8
 8. **Compare without working out (5.OA.A.2).** Write (816 - 248) ÷ 4 and (816 - 248) ÷ 2. "Which is greater? Don't work them out. How do you know?" **Answer:** (816 - 248) ÷ 2, twice as large, because the same amount is split into fewer parts
 9. **Mixed: write and evaluate a nested expression (5.OA.A.1, 5.OA.A.2).** "Add 3 and 5, multiply the sum by 4, then subtract that from 50. Write one expression for this, using parentheses and brackets, then evaluate it." **Answer:** 50 - [4 × (3 + 5)] = 18, or 50 - [(3 + 5) × 4] = 18
@@ -39,7 +39,7 @@ Date: ____________
 | 3 | 5.OA.B.3 | B is 3 times A | | |
 | 4 | 5.OA.A.1 | 30 | | |
 | 5 | 5.OA.A.2 | 7 times as large | | |
-| 6 | 5.OA.B.3 | (0, 0), (2, 6), (4, 12), (6, 18) in a straight line | | |
+| 6 | 5.OA.B.3 | (0, 0), (1, 6), (2, 12), (3, 18) in a straight line | | |
 | 7 | 5.OA.A.1 | 28; (30 - 6) ÷ 3 = 8 | | |
 | 8 | 5.OA.A.2 | (816 - 248) ÷ 2 is greater | | |
 | 9 | 5.OA.A.1, 5.OA.A.2 | 50 - [4 × (3 + 5)] = 18 | | |

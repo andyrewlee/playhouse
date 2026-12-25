@@ -18,10 +18,10 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 1. **Add (5.NBT.B.7).** "Write 4.7 + 2.85 in columns and add. How did you line it up?" **Answer:** 7.55; decimal points lined up, tenths under tenths
 2. **Multiply by a whole number (5.NBT.B.7).** "What is 6 × 0.8? Draw it or build it, and explain." **Answer:** 4.8; 6 groups of 8 tenths is 48 tenths
 3. **Subtract from a whole number (5.NBT.B.7).** "Subtract 9 - 3.47. Show the zeros you wrote, then check with addition." **Answer:** 5.53; 9.00, and 5.53 + 3.47 = 9.00
-4. **Multiply tenths by tenths (5.NBT.B.7).** "Show 0.6 × 0.4 on a hundredths grid. What is the product? What is each small box worth?" **Answer:** 0.24; 24 boxes in the overlap, each a hundredth
+4. **Multiply tenths by tenths (5.NBT.B.7).** "Show 0.3 × 0.7 on a hundredths grid. What is the product? What is each small box worth?" **Answer:** 0.21; 21 boxes in the overlap, each a hundredth
 5. **Divide by a whole number (5.NBT.B.7).** "Share 7.8 equally among 3. What did you do with the leftover?" **Answer:** 2.6; the leftover one becomes 10 tenths, 18 tenths ÷ 3 = 6 tenths
 6. **Divide by a decimal (5.NBT.B.7).** "What is 2.8 ÷ 0.4? Explain using tenths, then check." **Answer:** 7; 28 tenths ÷ 4 tenths, and 7 × 0.4 = 2.8
-7. **Multiply money (5.NBT.B.7).** "Notebooks cost $2.35 each. How much do 4 cost? Estimate first." **Answer:** $9.40; estimate about $10 (or $8, from 4 × $2)
+7. **Multiply money (5.NBT.B.7).** "Notebooks cost $2.65 each. How much do 4 cost? Estimate first." **Answer:** $10.60; estimate about $10 (or $12, from 4 × $3)
 8. **Multiply decimals (5.NBT.B.7).** "Multiply 2.4 × 1.5. Estimate first, then explain where the decimal point goes." **Answer:** 3.6; estimate about 4
 9. **Mixed: add, then subtract (5.NBT.B.7).** "You have $10. You buy a book for $4.85 and a pen for $1.30. How much is left?" **Answer:** $4.85 + $1.30 = $6.15, then $10.00 - $6.15 = $3.85 (or take away one price at a time: $5.15, then $3.85)
 10. **Mixed: multiply, then divide (5.NBT.B.7).** "4 friends buy 3 sandwiches at $4.20 each and split the cost equally. How much does each pay?" **Answer:** 3 × $4.20 = $12.60, then $12.60 ÷ 4 = $3.15 (or $4.20 ÷ 4 = $1.05, then 3 × $1.05)
@@ -36,10 +36,10 @@ Date: ____________
 | 1 | g5-m04-l01 | 7.55 | | |
 | 2 | g5-m04-l03 | 4.8 | | |
 | 3 | g5-m04-l02 | 5.53 | | |
-| 4 | g5-m04-l04 | 0.24 | | |
+| 4 | g5-m04-l04 | 0.21 | | |
 | 5 | g5-m04-l05 | 2.6 | | |
 | 6 | g5-m04-l06 | 7 | | |
-| 7 | g5-m04-l03 | $9.40 | | |
+| 7 | g5-m04-l03 | $10.60 | | |
 | 8 | g5-m04-l04 | 3.6 | | |
 | 9 | g5-m04-l01, g5-m04-l02 | $3.85 | | |
 | 10 | g5-m04-l03, g5-m04-l05 | $3.15 | | |

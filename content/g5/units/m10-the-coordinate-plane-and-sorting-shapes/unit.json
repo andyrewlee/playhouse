@@ -48,8 +48,8 @@
     },
     {
       "id": "g5-m10-check-06",
-      "prompt": "Write this table: Week 0, 1, 2, 3, 4 and Height in centimeters 2, 5, 8, 11, 14. Say: 'Graph the plant's height. Label both axes. Then tell me what the point (3, 11) means, and what (0, 2) means.'",
-      "lookFor": "Axes labeled weeks (x) and height in centimeters (y), with an even scale, and the five points plotted. (3, 11) means after 3 weeks the plant was 11 centimeters tall; (0, 2) means it was 2 centimeters tall at the start.",
+      "prompt": "Write this table: Week 0, 1, 2, 3, 4 and Height in centimeters 3, 7, 11, 15, 19. Say: 'Graph the plant's height. Label both axes. Then tell me what the point (3, 15) means, and what (0, 3) means.'",
+      "lookFor": "Axes labeled weeks (x) and height in centimeters (y), with an even scale, and the five points plotted. (3, 15) means after 3 weeks the plant was 15 centimeters tall; (0, 3) means it was 3 centimeters tall at the start.",
       "ifNotYet": "Revisit g5-m10-l04. Write each column of the table as an ordered pair first, plot it, and say a sentence for it: 'After ___ weeks, the plant was ___ centimeters tall.' Graph one small table a day for a week, then ask again.",
       "standards": ["5.G.A.2"],
       "lessons": ["g5-m10-l04"]
@@ -72,8 +72,8 @@
     },
     {
       "id": "g5-m10-check-09",
-      "prompt": "Show a graph of a hike with these points: (0, 0), (1, 3), (2, 6), (3, 8), (4, 8). The x-axis is hours and the y-axis is miles walked. Say: 'How far had the hikers walked after 2 hours? What happened between hour 3 and hour 4? How do you know?'",
-      "lookFor": "6 miles after 2 hours. Between hour 3 and hour 4 they stopped: the miles stayed at 8, so the points are level.",
+      "prompt": "Show a graph of a hike with these points: (0, 0), (1, 2), (2, 5), (3, 5), (4, 7). The x-axis is hours and the y-axis is miles walked. Say: 'How far had the hikers walked after 2 hours? What happened between hour 2 and hour 3? How do you know?'",
+      "lookFor": "5 miles after 2 hours. Between hour 2 and hour 3 they stopped: the miles stayed at 5, so the points are level.",
       "ifNotYet": "Revisit g5-m10-l04. Read each point aloud as a sentence ('after 3 hours, 8 miles') before answering. Practice reading one graph a day for a week, then ask again on a new day.",
       "standards": ["5.G.A.2"],
       "lessons": ["g5-m10-l04"]

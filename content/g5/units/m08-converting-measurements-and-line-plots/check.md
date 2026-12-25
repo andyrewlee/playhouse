@@ -17,11 +17,11 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 ## The check
 
 1. **Metric both ways (5.MD.A.1).** "4.6 m = ? cm and 75 cm = ? m. Did you multiply or divide, and why?" **Answer:** 460 cm, multiply by 100, because centimeters are smaller so there are more; 0.75 m, divide by 100, because meters are bigger so there are fewer
-2. **Make a plot (5.MD.B.2).** "Lengths in inches: 1 1/2, 1 3/4, 1 1/8, 1 1/2, 2, 1 3/4, 1 1/2, 1 5/8. Make a line plot from 1 to 2 inches in eighths. How much longer is the longest than the shortest?" **Answer:** 3 Xs at 1 1/2, 2 at 1 3/4 and one each at 1 1/8, 1 5/8 and 2; 7/8 inch
+2. **Make a plot (5.MD.B.2).** "Lengths in inches: 1 5/8, 1 3/4, 1 3/8, 1 5/8, 2, 1 3/4, 1 1/2, 1 5/8. Make a line plot from 1 to 2 inches in eighths. How much longer is the longest than the shortest?" **Answer:** 3 Xs at 1 5/8, 2 at 1 3/4 and one each at 1 3/8, 1 1/2 and 2; 5/8 inch
 3. **Customary leftovers (5.MD.A.1).** "Write 50 inches in feet and inches, and as a mixed number of feet. Change 2 3/4 lb to ounces." **Answer:** 4 ft 2 in = 4 1/6 ft; 44 oz
 4. **Fair share (5.MD.B.2).** Plot: 4 beakers at 1/8, 3/8, 1/2 and 1 liter. "What is the total? What would each beaker hold if shared evenly?" **Answer:** 2 liters; 1/2 liter
 5. **Flour and loaves (5.MD.A.1).** "A 5 lb bag of flour. Each loaf uses 12 oz. How many loaves, and how much is left?" **Answer:** 6 loaves, 8 oz (1/2 lb) left
-6. **Rain comparison (5.MD.B.2).** Plot: 3 Xs at 1/8, 2 at 1/4, 1 at 1/2, 1 at 3/4 inch. "What was the total? How much more fell on the 1/2 and 3/4 inch days together than on the 1/8 inch days?" **Answer:** 2 1/8 inches; 7/8 inch
+6. **Rain comparison (5.MD.B.2).** Plot: 5 Xs at 1/8, 1 at 1/4, 1 at 1/2, 1 at 7/8 inch. "What was the total? How much more fell on the 1/2 and 7/8 inch days together than on the 1/8 inch days?" **Answer:** 2 1/4 inches; 3/4 inch
 7. **Catch Teddy (5.MD.A.1).** "Teddy says 3 kg is 300 g. Is Teddy right? Change 640 mL to liters." **Answer:** No, 3,000 g; 0.64 L
 8. **Shells (5.MD.B.2).** "Shells: 2 1/4, 2 1/2, 2 1/2, 2 3/8 and 2 1/2 inches. How long is a row of the 2 1/2 inch shells? How much longer is the longest than the shortest?" **Answer:** 7 1/2 inches; 1/4 inch
 9. **Juice cups (5.MD.A.1).** "4 bottles of 1.75 L each, poured into 250 mL cups. How many cups?" **Answer:** 28 cups
@@ -37,11 +37,11 @@ Date: ____________
 | Item | Standard | Answer | Got it, Almost or Not yet | Notes |
 | --- | --- | --- | --- | --- |
 | 1 | 5.MD.A.1 | 460 cm; 0.75 m | | |
-| 2 | 5.MD.B.2 | Plot; 7/8 inch | | |
+| 2 | 5.MD.B.2 | Plot; 5/8 inch | | |
 | 3 | 5.MD.A.1 | 4 ft 2 in; 4 1/6 ft; 44 oz | | |
 | 4 | 5.MD.B.2 | 2 L; 1/2 L | | |
 | 5 | 5.MD.A.1 | 6 loaves, 8 oz left | | |
-| 6 | 5.MD.B.2 | 2 1/8 in; 7/8 in | | |
+| 6 | 5.MD.B.2 | 2 1/4 in; 3/4 in | | |
 | 7 | 5.MD.A.1 | 3,000 g; 0.64 L | | |
 | 8 | 5.MD.B.2 | 7 1/2 in; 1/4 in | | |
 | 9 | 5.MD.A.1 | 28 cups | | |

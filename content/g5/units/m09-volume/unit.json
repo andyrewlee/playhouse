@@ -16,8 +16,8 @@
     },
     {
       "id": "g5-m09-check-02",
-      "prompt": "Build a solid that is 3 layers high with 5 cubes in each layer. Say: 'What is the volume of this solid? How did you count?'",
-      "lookFor": "15 cubic units, counted by layers (5, 10, 15) or cube by cube, with the cubic unit.",
+      "prompt": "Build a solid that is 4 layers high with 5 cubes in each layer. Say: 'What is the volume of this solid? How did you count?'",
+      "lookFor": "20 cubic units, counted by layers (5, 10, 15, 20) or cube by cube, with the cubic unit.",
       "ifNotYet": "Revisit g5-m09-l02. Play Layer Count Race (in lesson 2) for a week, lifting off each layer to count it, then ask again on a new day.",
       "standards": ["5.MD.C.3.b"],
       "lessons": ["g5-m09-l02"]
@@ -32,8 +32,8 @@
     },
     {
       "id": "g5-m09-check-04",
-      "prompt": "Build a box 4 cubes long, 2 cubes wide and 3 cubes high. Say: 'Show me how the cubes match 4 × 2 × 3, and how they match base area × height.'",
-      "lookFor": "24 cubic units. Your child points to the bottom layer for 4 × 2 = 8 (the base area) and to the 3 layers for × 3, so 8 × 3 = 24 = 4 × 2 × 3.",
+      "prompt": "Build a box 7 cubes long, 2 cubes wide and 2 cubes high. Say: 'Show me how the cubes match 7 × 2 × 2, and how they match base area × height.'",
+      "lookFor": "28 cubic units. Your child points to the bottom layer for 7 × 2 = 14 (the base area) and to the 2 layers for the last × 2, so 14 × 2 = 28 = 7 × 2 × 2.",
       "ifNotYet": "Revisit g5-m09-l04. Play Layer Cake (in lesson 4) for a week, saying the base area before stacking each time, then ask again on a new day.",
       "standards": ["5.MD.C.5.a"],
       "lessons": ["g5-m09-l04"]
@@ -72,16 +72,16 @@
     },
     {
       "id": "g5-m09-check-09",
-      "prompt": "Say: 'A shoebox holds 40 dice packed tight. Someone else packed the same box with 10 blocks. Who measured it right? And which unit would you use for a closet: cubic centimeters, cubic inches or cubic feet?'",
-      "lookFor": "Both measured it right, in different units; the blocks are bigger, so fewer fit. Cubic feet for a closet, because it is big.",
+      "prompt": "Say: 'A shoebox holds 48 dice packed tight. Someone else packed the same box with 6 blocks. Who measured it right? And which unit would you use for an elevator: cubic centimeters, cubic inches or cubic feet?'",
+      "lookFor": "Both measured it right, in different units; the blocks are bigger, so fewer fit. Cubic feet for an elevator, because it is big.",
       "ifNotYet": "Revisit g5-m09-l03. Play Cubic Foot Hunt (in lesson 3) for a week, choosing a unit for each space, then ask again on a new day.",
       "standards": ["5.MD.C.4"],
       "lessons": ["g5-m09-l03"]
     },
     {
       "id": "g5-m09-check-10",
-      "prompt": "Write (2 × 5) × 3 and 2 × (5 × 3). Say: 'Both give the volume of a box 2 by 5 by 3. Explain with layers or slices of cubes why they are equal.'",
-      "lookFor": "Both are 30 cubic units. (2 × 5) × 3 counts layers of 10 cubes, 3 layers high; 2 × (5 × 3) counts 2 slices of 15 cubes. The same cubes are counted either way.",
+      "prompt": "Write (3 × 6) × 2 and 3 × (6 × 2). Say: 'Both give the volume of a box 3 by 6 by 2. Explain with layers or slices of cubes why they are equal.'",
+      "lookFor": "Both are 36 cubic units. (3 × 6) × 2 counts layers of 18 cubes, 2 layers high; 3 × (6 × 2) counts 3 slices of 12 cubes. The same cubes are counted either way.",
       "ifNotYet": "Revisit g5-m09-l04. Build a small box each day for a week and count it two ways, by layers and by slices, then ask again on a new day.",
       "standards": ["5.MD.C.5.a"],
       "lessons": ["g5-m09-l04"]
@@ -104,8 +104,8 @@
     },
     {
       "id": "g5-m09-check-m1",
-      "prompt": "Say: 'A box is 5 cm long, 4 cm wide and 3 cm high. How many cubes with 1 cm edges would pack it? What is its volume, and why do we call the unit a cubic centimeter?'",
-      "lookFor": "60 cubes, so 60 cm³, from V = 5 × 4 × 3. Each cube with 1 cm edges is a unit cube with a volume of 1 cubic centimeter, so 60 of them make 60 cubic centimeters.",
+      "prompt": "Say: 'A box is 7 cm long, 4 cm wide and 2 cm high. How many cubes with 1 cm edges would pack it? What is its volume, and why do we call the unit a cubic centimeter?'",
+      "lookFor": "56 cubes, so 56 cm³, from V = 7 × 4 × 2. Each cube with 1 cm edges is a unit cube with a volume of 1 cubic centimeter, so 56 of them make 56 cubic centimeters.",
       "ifNotYet": "Revisit g5-m09-l01 and g5-m09-l05. For a week, name the unit cube before solving each formula problem. Try the item again in a week.",
       "standards": ["5.MD.C.3.a", "5.MD.C.5.b"],
       "lessons": ["g5-m09-l01", "g5-m09-l05"]

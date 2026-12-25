@@ -48,8 +48,8 @@
     },
     {
       "id": "g5-m01-check-06",
-      "prompt": "Say: 'Rule A is add 2 and Rule B is add 6, both starting at 0. Write four terms of each, make ordered pairs from the matching terms and graph them on a grid. What do you notice about the points?'",
-      "lookFor": "A: 0, 2, 4, 6. B: 0, 6, 12, 18. Pairs (0, 0), (2, 6), (4, 12), (6, 18), each plotted across first, then up. The points make a straight line that starts at (0, 0), and each second number is 3 times the first.",
+      "prompt": "Say: 'Rule A is add 1 and Rule B is add 6, both starting at 0. Write four terms of each, make ordered pairs from the matching terms and graph them on a grid. What do you notice about the points?'",
+      "lookFor": "A: 0, 1, 2, 3. B: 0, 6, 12, 18. Pairs (0, 0), (1, 6), (2, 12), (3, 18), each plotted across first, then up. The points make a straight line that starts at (0, 0), and each second number is 6 times the first.",
       "ifNotYet": "Revisit g5-m01-l06. Play Pattern Pairs on a paper grid for a week, saying 'across, then up' for every point. Then ask again.",
       "standards": ["5.OA.B.3"],
       "lessons": ["g5-m01-l06"]
