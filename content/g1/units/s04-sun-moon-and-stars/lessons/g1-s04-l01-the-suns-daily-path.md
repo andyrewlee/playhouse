@@ -167,7 +167,7 @@ Do this indoors, away from the window. Read each question aloud.
 2. "Show me with your arm what the sun does from morning to evening." **Answer:** Up on one side, high in the middle, down on the other side
 3. "You wake up tomorrow. Which side of the sky will the sun be on, and how do you know?" **Answer:** The east (the same side as this morning), because it's a pattern
 
-**Mastery:** 3 of 3 correct. If not yet, visit the shoe prints at one new time each day this week, always putting down a stone first.
+**Mastery:** 3 of 3 correct (a slip your child puts right when you ask again counts). If not yet, visit the shoe prints at one new time each day this week, always putting down a stone first.
 
 ## Hands-on activities
 

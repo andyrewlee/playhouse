@@ -168,7 +168,7 @@ Put the bricks away, except for problem 8. Ask for the count and the reason, not
 2. "The snake looks longer than the tower was tall. Did we add blocks?" **Answer:** No, the same blocks are arranged in a new way
 3. "Make something from these 6 pieces. Now make something new. Tell me what changed and what didn't." **Answer:** The arrangement changed; the pieces and the number didn't
 
-**Mastery:** 3 of 3 correct, with "arranged", "put together" or "fit" in an answer. If not yet, build and rebuild with 5 pieces each day, counting aloud before and after.
+**Mastery:** 3 of 3 correct (a slip your child puts right when you ask again counts), with "arranged", "put together" or "fit" in an answer. If not yet, build and rebuild with 5 pieces each day, counting aloud before and after.
 
 ## Hands-on activities
 

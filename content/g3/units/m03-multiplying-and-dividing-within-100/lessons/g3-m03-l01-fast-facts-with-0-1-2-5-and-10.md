@@ -139,7 +139,7 @@ For three days, your child flips through the 2s, 5s and 10s cards and puts each 
 4. "What is 40 ÷ 5? What times fact did you use?" **Answer:** 8, because 5 × 8 = 40
 5. Bonus: "A box holds 10 pencils. How many boxes for 90 pencils?" **Answer:** 9
 
-**Mastery:** 4 of 4 correct, each in about 3 seconds. If not yet, play Fact Card Flip for a few minutes a day this week and check again.
+**Mastery:** 4 of 4 correct, each in about 3 seconds, or 3 of 4 with the last one put right when you ask again. If not yet, play Fact Card Flip for a few minutes a day this week and check again.
 
 ## Hands-on activities
 

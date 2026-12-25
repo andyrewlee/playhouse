@@ -162,7 +162,7 @@ Put the model where your child can't see it. Have colored pencils ready.
 2. "Is this drawing (from the side) a map? Why not?" **Answer:** No; a map shows the place from above
 3. "Where on this map would the water flow if it rained on the mountain?" **Answer:** Down to the lower land, along the river to the lake or the sea
 
-**Mastery:** 3 of 3 correct. If not yet, draw one small thing from above each day (a shoe, a table set for lunch, a bed), until the bird's-eye view comes easily.
+**Mastery:** 3 of 3 correct (a slip your child puts right when you ask again counts). If not yet, draw one small thing from above each day (a shoe, a table set for lunch, a bed), until the bird's-eye view comes easily.
 
 ## Hands-on activities
 

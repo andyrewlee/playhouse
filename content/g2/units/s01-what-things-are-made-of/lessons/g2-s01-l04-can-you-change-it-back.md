@@ -170,7 +170,7 @@ Put the chart and the reading away. For each "can it go back?" answer, ask your 
 2. "I bake cookie dough and put the cookies in the fridge. Will I have dough? How do you know?" **Answer:** No; baking made something new, and cooling doesn't undo it
 3. "Tell me one change from heat or cold that can be undone and one that can't, and say how you know." **Answer:** Any true pair with something seen, such as ice melting and freezing again; an egg stays firm when it is cold
 
-**Mastery:** 3 of 3 correct, with something your child saw in answer 3. If not yet, ask "Could we un-do this?" about one thing at each meal for a week.
+**Mastery:** 3 of 3 correct (a slip your child puts right when you ask again counts), with something your child saw in answer 3. If not yet, ask "Could we un-do this?" about one thing at each meal for a week.
 
 ## Hands-on activities
 

@@ -156,7 +156,7 @@ Read each question aloud. For the drawings, ask your child to point out what's a
 2. "Are two flowers on the same plant exactly alike? How could you check?" **Answer:** No; look closely or measure them
 3. "Could a bean seed grow into a sunflower? Why not?" **Answer:** No; young plants are the same kind as their parents
 
-**Mastery:** 3 of 3 correct. If not yet, play "one same, one different" with any two living things you pass, once a day for a week.
+**Mastery:** 3 of 3 correct (a slip your child puts right when you ask again counts). If not yet, play "one same, one different" with any two living things you pass, once a day for a week.
 
 ## Hands-on activities
 

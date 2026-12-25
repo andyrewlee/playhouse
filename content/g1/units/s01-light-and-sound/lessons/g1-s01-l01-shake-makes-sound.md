@@ -160,7 +160,7 @@ Read each question aloud and let your child answer in a word, a drawing, or by t
 2. "I ring this lid, then I grab it. What will happen, and why?" **Answer:** The sound stops, because the shaking stops
 3. "A phone buzzes on the table. What is shaking?" **Answer:** The phone, and the table under it
 
-**Mastery:** 3 of 3 correct, with "shaking" in the reason for question 2. If not yet, pluck, ring or hum one thing a day and ask, "What's shaking? How can we stop it?"
+**Mastery:** 3 of 3 correct (a slip your child puts right when you ask again counts), with "shaking" in the reason for question 2. If not yet, pluck, ring or hum one thing a day and ask, "What's shaking? How can we stop it?"
 
 ## Hands-on activities
 

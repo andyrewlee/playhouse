@@ -170,7 +170,7 @@ Put the cubes and the table away. Let your child use the word *slow* freely, but
 2. "Here's a smooth stone. Tell me its story." **Answer:** It broke off a bigger rock and was knocked about for a very long time until its corners wore off
 3. "How do we know that Niagara Falls has moved, if nobody was there 12,000 years ago?" **Answer:** It left a deep valley behind it, and scientists can measure how it is still moving
 
-**Mastery:** 3 of 3 correct, with a reason in answer 2 or 3. If not yet, choose one old, worn thing each day and make up its story together, one tiny change at a time.
+**Mastery:** 3 of 3 correct (a slip your child puts right when you ask again counts), with a reason in answer 2 or 3. If not yet, choose one old, worn thing each day and make up its story together, one tiny change at a time.
 
 ## Hands-on activities
 

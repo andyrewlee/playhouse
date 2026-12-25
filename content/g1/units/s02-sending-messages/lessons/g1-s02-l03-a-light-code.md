@@ -164,7 +164,7 @@ Keep yesterday's code out of sight. Read each question aloud, and let your child
 2. "I'll flash twice, wait, and flash once. What did you see?" **Answer:** 2, then 1
 3. "I want to add *help* to our code. Make a signal that won't get mixed up with the others." **Answer:** Any signal that looks clearly different from the ones in use
 
-**Mastery:** 3 of 3 correct. If not yet, send one message at bedtime every night for a week with just one, two or three flashes, and add long flashes later.
+**Mastery:** 3 of 3 correct (a slip your child puts right when you ask again counts). If not yet, send one message at bedtime every night for a week with just one, two or three flashes, and add long flashes later.
 
 ## Hands-on activities
 
