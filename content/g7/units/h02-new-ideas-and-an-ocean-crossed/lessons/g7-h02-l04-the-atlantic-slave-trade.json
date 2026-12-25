@@ -62,57 +62,84 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "These people all left us words about the Atlantic slave trade. Each stood in a different place.", "show": [{ "text": "a trader" }, { "text": "a king" }, { "text": "a survivor" }] },
       {
         "type": "choose",
-        "say": "Where were most captives taken?",
-        "options": [{ "text": "Brazil and the Caribbean" }, { "text": "North America" }, { "text": "England" }],
+        "say": "About 12.5 million people were forced onto ships, and about 10.7 million lived to see land. About what share died at sea?",
+        "options": [{"text": "About 1 in 7"}, {"text": "About 1 in 50"}, {"text": "About 1 in 3"}, {"text": "About 6 in 7"}],
         "answer": 0,
-        "hints": ["Where was most of the sugar grown?", "Fewer than four in a hundred were landed in North America."]
+        "hints": [
+          "How many million is the difference?",
+          "About how many times does that go into 12.5?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why did the trader Robert Norris use gentle words like \"apartments\"?",
-        "options": [{ "text": "The ships were comfortable" }, { "text": "He had never seen a ship" }, { "text": "He made money from the trade and wanted it to go on" }],
+        "say": "Fewer than 4 in 100 captives were landed in North America. Where were most taken, and why?",
+        "options": [{"text": "To England, to work in mills"}, {"text": "To Portugal, to sail ships"}, {"text": "To Brazil and the Caribbean, to grow sugar"}, {"text": "To Canada, to trade furs"}],
         "answer": 2,
-        "hints": ["Who was he speaking to, and what might they decide?", "What would he lose if the trade were stopped?"]
+        "hints": [
+          "What did planters sell to Europe at a great profit?",
+          "Where did it grow?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The trader Robert Norris called the space where captives were chained their \"apartments\". What does the word tell us best?",
+        "options": [{"text": "What the space was like"}, {"text": "How he wanted Parliament to picture it"}, {"text": "That he had never seen a ship"}, {"text": "That captives had their own rooms"}],
+        "answer": 1,
+        "hints": [
+          "Whom was he speaking to?",
+          "What could he lose if they decided against him?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Norris wanted to protect the trade, yet he admitted that people were chained. Why does a historian value that?",
+        "options": [{"text": "It shows that he was always honest."}, {"text": "It shows that he was against the trade."}, {"text": "It is the only source that mentions chains."}, {"text": "He had every reason to hide it, so it is hard to doubt."}],
+        "answer": 3,
+        "hints": [
+          "Did saying it help his side?",
+          "When do you believe a person most: when the words help them, or when they cost them?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Which people wanted the trade stopped, and which profited from it?",
-        "bins": [{ "text": "Wanted it stopped" }, { "text": "Profited from it" }],
+        "say": "What can each source tell us best?",
+        "bins": [{"text": "What it was like for a captive"}, {"text": "How it looked to an African ruler"}, {"text": "How many people, and where"}],
         "items": [
-          { "text": "Olaudah Equiano", "bin": 0 },
-          { "text": "Liverpool ship owners", "bin": 1 },
-          { "text": "abolitionists in Plymouth", "bin": 0 },
-          { "text": "sugar planters", "bin": 1 }
+          {"text": "Equiano's book about his own life", "bin": 0},
+          {"text": "King Afonso's letter to the king of Portugal", "bin": 1},
+          {"text": "Ships' records of tens of thousands of voyages", "bin": 2}
         ],
-        "hints": ["Who earned money when a ship sailed?", "Equiano wrote a book, and the abolitionists printed a ship plan. What were they hoping for?"]
+        "hints": [
+          "Who stood where, and what could they see from there?",
+          "Which one counts, and which ones tell?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Even Norris said that people were kept in chains. Why is that strong evidence?",
-        "options": [{ "text": "It hurts his own side, and he still admitted it" }, { "text": "Traders were always honest" }, { "text": "It is the longest source" }],
-        "answer": 0,
-        "hints": ["Did saying it help him or hurt him?", "When would you believe someone: when it helps them, or when it costs them?"]
-      },
-      {
-        "type": "choose",
-        "say": "Who were the Maroons of Jamaica?",
-        "options": [{ "text": "Sailors on the ships" }, { "text": "People who escaped slavery and built free towns" }, { "text": "Members of Parliament" }],
-        "answer": 1,
-        "hints": ["They lived in the mountains. Why there?", "The British signed a treaty with them in 1739, after failing to defeat them."]
-      },
-      {
-        "type": "choose",
-        "say": "Which one is an argument, and not just a list?",
-        "options": [{ "text": "There was a trader, a book and a drawing" }, { "text": "It was very bad" }, { "text": "People knew: Equiano described it, and even a trader admitted the chains" }],
+        "say": "Two old records say that Equiano was born in South Carolina, not in Africa. What do careful historians do?",
+        "options": [{"text": "Stop using his book."}, {"text": "Hide the records."}, {"text": "Say what isn't certain, and check what he says about the ships against other witnesses."}, {"text": "Decide that nobody can know anything about the trade."}],
         "answer": 2,
-        "hints": ["Which one makes a claim and gives reasons?", "Look for a word that joins one source to another."]
+        "hints": [
+          "Which parts of his story do surgeons and sailors also describe?",
+          "Must one witness prove everything alone?"
+        ]
       },
-      { "type": "done", "say": "You listened to people who were there, and weighed what they said.", "offscreen": "Tell someone one thing about Olaudah Equiano that they may not know." }
+      {
+        "type": "choose",
+        "say": "Which of these is an argument, with its sources joined together?",
+        "options": [{"text": "People knew it was cruel: Equiano described it, surgeons agreed, and even a trader admitted the chains."}, {"text": "There was a trader, a survivor and a drawing."}, {"text": "The trade was terrible, and everybody should know it."}, {"text": "Equiano wrote a book in 1789. Wilberforce spoke in 1789."}],
+        "answer": 0,
+        "hints": [
+          "Which one makes a claim that somebody could disagree with?",
+          "Which one shows how each source makes the others stronger?"
+        ]
+      },
+      {"type": "done", "say": "You listened to people who were there, and weighed what they said.", "offscreen": "Tell someone one thing about Olaudah Equiano that they may not know."}
     ]
   }
 }

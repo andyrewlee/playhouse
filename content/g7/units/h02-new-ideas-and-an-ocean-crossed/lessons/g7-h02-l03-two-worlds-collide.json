@@ -62,59 +62,92 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "For thousands of years these grew on only one side of the ocean. Which side, do you think?", "show": [{ "text": "tomato" }, { "text": "wheat" }, { "text": "potato" }] },
       {
         "type": "sort",
-        "say": "Where was it first grown or tamed?",
-        "bins": [{ "text": "The Americas" }, { "text": "Europe, Asia or Africa" }],
+        "say": "Where did people first grow or tame it?",
+        "bins": [{"text": "The Americas"}, {"text": "Europe, Asia or Africa"}],
         "items": [
-          { "text": "potato", "bin": 0 },
-          { "text": "horse", "bin": 1 },
-          { "text": "chili pepper", "bin": 0 },
-          { "text": "wheat", "bin": 1 },
-          { "text": "cacao for chocolate", "bin": 0 }
+          {"text": "potato", "bin": 0},
+          {"text": "tomato", "bin": 0},
+          {"text": "chili pepper", "bin": 0},
+          {"text": "horse", "bin": 1},
+          {"text": "wheat", "bin": 1},
+          {"text": "banana", "bin": 1}
         ],
-        "hints": ["Which of these did the Mexica and the Inca have before 1492?", "Knights rode them and bakers baked with it, long before Columbus."]
+        "hints": [
+          "Which of these did the Mexica have words for before 1492?",
+          "Which did knights, bakers and traders use long before Columbus?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why was smallpox so deadly in the Americas?",
-        "options": [{ "text": "The weather there was colder" }, { "text": "It was a new kind made in America" }, { "text": "People had never met it, so they had no protection" }],
+        "say": "Why did smallpox kill a far larger share of people in Mexico than in Spain?",
+        "options": [{"text": "Mexico had fewer towns."}, {"text": "The Spanish kept a cure secret."}, {"text": "The disease started in Mexico."}, {"text": "In Spain many adults had lived through it already, and in Mexico nobody had."}],
+        "answer": 3,
+        "hints": [
+          "What happens to most people who catch smallpox once and live?",
+          "Had anybody's grandparents in Mexico ever met it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "\"Germs alone explain the great loss of life.\" What does that sentence leave out?",
+        "options": [{"text": "That the weather changed"}, {"text": "That horses ate the crops"}, {"text": "That forced labor, war and hunger also killed people, and made sickness worse"}, {"text": "That potatoes were taken to Europe"}],
         "answer": 2,
-        "hints": ["Had anyone's grandparents there ever had it?", "In Europe, many adults had already had it as children."]
-      },
-      {
-        "type": "choose",
-        "say": "Besides disease, what else killed people or drove them from their homes?",
-        "options": [{ "text": "Forced labor and war" }, { "text": "Too many tomatoes" }, { "text": "Horses eating the corn" }],
-        "answer": 0,
-        "hints": ["What did the Spanish want people to do in the mines?", "Germs were one cause. What did people do to people?"]
-      },
-      {
-        "type": "choose",
-        "say": "In his letters to the king, Cortés made his Indigenous allies look like mere helpers. What is the best reason?",
-        "options": [{ "text": "He never met them" }, { "text": "He wanted the credit" }, { "text": "The king already knew" }],
-        "answer": 1,
-        "hints": ["What did he hope the king would give him?", "If someone else did much of the work, how does that make him look?"]
+        "hints": [
+          "What did people do to people in the mines and on the farms?",
+          "Who is likelier to live through an illness: someone fed and rested, or someone who isn't?"
+        ]
       },
       {
         "type": "place",
         "say": "Match each thing that crossed the ocean with a change it caused.",
-        "items": [{ "text": "potatoes go to Europe" }, { "text": "horses come to the Plains" }, { "text": "smallpox comes to Mexico" }],
-        "spots": [{ "text": "bison hunted on horseback" }, { "text": "whole towns shrink" }, { "text": "small fields feed more people" }],
-        "answer": [2, 0, 1],
-        "hints": ["Which one is a food, and what does more food do?", "Which one makes people sick? Which one can you ride?"]
+        "items": [
+          {"text": "potatoes reach Europe"},
+          {"text": "horses reach the Plains"},
+          {"text": "smallpox reaches Mexico"}
+        ],
+        "spots": [{"text": "whole towns shrink"}, {"text": "bison are hunted from horseback"}, {"text": "a small field feeds more people"}],
+        "answer": [2, 1, 0],
+        "hints": [
+          "Which one is a food, and what does more food allow?",
+          "Which one can carry you?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Nahua writers told of the war decades later, working for a Spanish friar. What should a historian do with their account?",
-        "options": [{ "text": "Ignore it, because it is late" }, { "text": "Use it, and compare it with others" }, { "text": "Believe every word" }],
-        "answer": 1,
-        "hints": ["Does any source tell everything?", "They knew the language and the elders. They had limits too."]
+        "say": "Cortés wrote to the king in October 1520, while smallpox was reaching the city. He didn't mention it. What is the best thing to conclude?",
+        "options": [{"text": "A source can leave out something important, so look for a second one."}, {"text": "There was no smallpox in 1520."}, {"text": "The Nahua writers made it up."}, {"text": "Nothing in his letters is true."}],
+        "answer": 0,
+        "hints": [
+          "What did he want from the reader of his letter?",
+          "Is leaving something out the same as proving it didn't happen?"
+        ]
       },
-      { "type": "done", "say": "You can say what crossed the ocean, what it changed, and who told the story.", "offscreen": "Pick one dish you love. Which side of the ocean did each part come from?" }
+      {
+        "type": "choose",
+        "say": "The Nahua writers from Tlatelolco say that the Tlatelolcans fought most bravely. How should a historian treat that?",
+        "options": [{"text": "Throw the whole book away."}, {"text": "Accept it, because they were there."}, {"text": "Accept it, because it is written in two languages."}, {"text": "Use the book, and check that claim against other accounts."}],
+        "answer": 3,
+        "hints": [
+          "Which part of the city did the writers come from?",
+          "Did Cortés do something like it in his own letters?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Somebody calls the Columbian Exchange \"a fair trade\". Which question tests that best?",
+        "options": [{"text": "How many foods went each way?"}, {"text": "Who got to choose what crossed, and who didn't?"}, {"text": "How long did the ships take?"}, {"text": "Which side had better food?"}],
+        "answer": 1,
+        "hints": [
+          "What makes a trade fair?",
+          "Did anybody in Mexico agree to smallpox?"
+        ]
+      },
+      {"type": "done", "say": "You can say what crossed the ocean, what it changed, and who told the story.", "offscreen": "Pick one dish you love. Which side of the ocean did each part come from?"}
     ]
   }
 }

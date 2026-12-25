@@ -61,56 +61,92 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "A monk writes ninety-five points for debate in 1517. What do you remember about what happened next?", "show": [{ "text": "a complaint" }, { "text": "a printer" }, { "text": "a split" }] },
       {
         "type": "choose",
-        "say": "What did Luther want in 1517?",
-        "options": [{ "text": "To start his own church" }, { "text": "To become pope" }, { "text": "To debate and stop the sale of indulgences" }],
-        "answer": 2,
-        "hints": ["Did he think the pope was for or against the abuses?", "He sent his points to an archbishop. What do you do with points for debate?"]
+        "say": "In 1517 Luther wrote that if the pope knew what the indulgence sellers did, he would rather see St. Peter's burned down. What does this show about Luther then?",
+        "options": [{"text": "He already wanted a church of his own."}, {"text": "He wanted St. Peter's to be destroyed."}, {"text": "He thought that the pope had written the sellers' speeches."}, {"text": "He expected the pope to be on his side."}],
+        "answer": 3,
+        "hints": [
+          "Read the \"if\" again. Whom is he blaming?",
+          "Would he say this of somebody he thought was the enemy?"
+        ]
       },
       {
         "type": "order",
         "say": "Put these in order, from first to last.",
-        "items": [{ "text": "Luther writes to an archbishop" }, { "text": "The pope puts Luther out of the Church" }, { "text": "The Council of Trent ends abuses in indulgences" }, { "text": "Catholics and Lutherans sign a shared statement" }],
-        "hints": ["Which one started it?", "Trent came decades after Luther. The shared statement was signed in 1999."]
+        "items": [
+          {"text": "Luther sends his points to an archbishop."},
+          {"text": "The pope puts Luther out of the Church."},
+          {"text": "Farmers rise up in southern Germany."},
+          {"text": "The Council of Trent ends abuses in indulgences."},
+          {"text": "Catholics and Lutherans sign a shared statement."}
+        ],
+        "hints": [
+          "Which one is a complaint, and nothing more yet?",
+          "Which took years of meetings, and which took centuries?"
+        ]
       },
       {
         "type": "sort",
         "say": "What kind of pull is it?",
-        "bins": [{ "text": "Belief" }, { "text": "Power or money" }],
+        "bins": [{"text": "Faith"}, {"text": "Money"}, {"text": "Fear or family"}],
         "items": [
-          { "text": "trust in God's forgiveness", "bin": 0 },
-          { "text": "taking over monastery land", "bin": 1 },
-          { "text": "love of the old prayers for the dead", "bin": 0 },
-          { "text": "a chance to rule the local church", "bin": 1 }
+          {"text": "Trust that God's forgiveness is a gift", "bin": 0},
+          {"text": "Love of the old prayers for the dead", "bin": 0},
+          {"text": "A chance to take over monastery land", "bin": 1},
+          {"text": "A shop where Luther's name sells everything", "bin": 1},
+          {"text": "The emperor's army may come.", "bin": 2},
+          {"text": "All your cousins have joined the other side.", "bin": 2}
         ],
-        "hints": ["Would it matter to someone alone in the dark, or to someone counting coins?", "Land and control belong together. Faith and prayer belong together."]
+        "hints": [
+          "Would it matter to someone praying alone, or to someone counting coins?",
+          "Is this person drawn by hope of gain, or held by other people?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Farmers in 1525 said Christ had made everyone free, so serfdom was wrong. Where did they get that way of arguing?",
-        "options": [{ "text": "From the reformers, who argued from the Bible" }, { "text": "From the lords" }, { "text": "From a law of the emperor" }],
-        "answer": 0,
-        "hints": ["What book did they point to?", "Luther had said, 'Show me from the Bible.' What did the farmers say?"]
-      },
-      {
-        "type": "choose",
-        "say": "After the peace of 1555, who chose the religion of a land in Germany?",
-        "options": [{ "text": "Each family" }, { "text": "The ruler" }, { "text": "The pope" }],
+        "say": "\"Princes joined the Reformation only to get land.\" Which fact is the best answer to that?",
+        "options": [{"text": "Monasteries owned a lot of land."}, {"text": "Some princes held to it even when it cost them their lands."}, {"text": "The emperor was a Catholic."}, {"text": "Printers sold many books."}],
         "answer": 1,
-        "hints": ["Who signed the agreement?", "People who disagreed had to follow or move. Whose choice was it?"]
+        "hints": [
+          "What would a person do who cared only about land?",
+          "Which fact doesn't fit with that?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence explains a change of view best?",
-        "options": [{ "text": "He changed because it was 1521" }, { "text": "He was just stubborn" }, { "text": "Ordered to take it back, he began to question the pope's authority" }],
-        "answer": 2,
-        "hints": ["Which one tells what happened to him and what it did?", "A date isn't a cause."]
+        "say": "Farmers asked to be freed from serfdom unless someone could show them from the Bible that it was right. Why did that sound like Luther?",
+        "options": [{"text": "He too had said he would give way only if shown from the Bible."}, {"text": "He had been a serf himself."}, {"text": "He had written their demands."}, {"text": "He had led their army."}],
+        "answer": 0,
+        "hints": [
+          "What did Luther say when he was told to take back his writings?",
+          "Whom did each of them treat as having the last word?"
+        ]
       },
-      { "type": "done", "say": "You can explain why people saw the same quarrel so differently.", "offscreen": "Ask someone older about a view they changed. What did it: a fact, a person or an event?" }
+      {
+        "type": "choose",
+        "say": "After the peace of 1555, a Lutheran family lived under a Catholic ruler in Germany. What did the agreement mean for them?",
+        "options": [{"text": "They could vote on the ruler's religion."}, {"text": "They could open their own church next door."}, {"text": "They were expected to follow the ruler's church or move away."}, {"text": "The pope would choose for them."}],
+        "answer": 2,
+        "hints": [
+          "Who was given the choice?",
+          "What was left for people who disagreed?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence explains a change of view, and doesn't just give a date?",
+        "options": [{"text": "In 1521 Luther was put out of the Church."}, {"text": "Told to take his words back, Luther began to question the pope's right to order it."}, {"text": "In 1999 a statement was signed."}, {"text": "Luther changed because four years had passed."}],
+        "answer": 1,
+        "hints": [
+          "Which one says what happened to a person, and what it did to their thinking?",
+          "Can a year by itself cause anything?"
+        ]
+      },
+      {"type": "done", "say": "You can explain why people saw the same quarrel so differently.", "offscreen": "Ask someone older about a view they changed. What did it: a fact, a person or an event?"}
     ]
   }
 }

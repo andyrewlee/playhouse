@@ -64,56 +64,89 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "One page, set in metal letters. It takes hours to make ready. What happens to the cost of a copy after that?", "show": [{ "text": "1 copy" }, { "text": "10 copies" }, { "text": "1,000 copies" }] },
       {
-        "type": "choose",
-        "say": "Why was the first printed copy of a page so expensive?",
-        "options": [{ "text": "Paper was made of silk" }, { "text": "All the setup came before it" }, { "text": "Printers were greedy" }],
-        "answer": 1,
-        "hints": ["What had to be done before pressing even once?", "Think of heating an oven to bake one cookie."]
-      },
-      {
         "type": "sort",
-        "say": "Is this a cost you pay once, or a cost for every copy?",
-        "bins": [{ "text": "Pay once" }, { "text": "Every copy" }],
+        "say": "Does a printer pay for it once, or again for every copy?",
+        "bins": [{"text": "Pay once for the page"}, {"text": "Pay for every copy"}],
         "items": [
-          { "text": "building the press", "bin": 0 },
-          { "text": "paper", "bin": 1 },
-          { "text": "making metal letters", "bin": 0 },
-          { "text": "ink", "bin": 1 }
+          {"text": "Setting the metal letters", "bin": 0},
+          {"text": "Fixing a word that came out backward", "bin": 0},
+          {"text": "Paper", "bin": 1},
+          {"text": "Ink", "bin": 1}
         ],
-        "hints": ["If you print one more, do you need more of it?", "The press and letters can be used again. What gets used up?"]
+        "hints": [
+          "If you print one more, do you need more of it?",
+          "Which work is over before the first copy comes out?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A stamp takes 10 minutes to make. It saves you 1 minute on every card. After how many cards has it paid for itself?",
-        "options": [{ "text": "10" }, { "text": "1" }, { "text": "100" }],
-        "answer": 0,
-        "hints": ["How many minutes must you win back?", "You win back 1 minute with each card."]
+        "say": "A block takes 15 minutes to make and prints a card in 20 seconds. Lettering a card by hand takes 50 seconds. After how many cards are the total times equal?",
+        "options": [{"text": "15"}, {"text": "18"}, {"text": "30"}, {"text": "45"}],
+        "answer": 2,
+        "hints": [
+          "How many seconds does the block save on each card?",
+          "How many seconds of setup must be won back?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "On a graph of total cost, the hand-copying line starts at zero, and the printing line starts high. What is that height in real life?",
+        "options": [{"text": "The price a buyer pays"}, {"text": "The money spent before the first copy can be sold"}, {"text": "The number of copies sold"}, {"text": "The time a reader needs"}],
+        "answer": 1,
+        "hints": [
+          "What does a printer own after one hour of work, and no copies?",
+          "Which of the two needs almost nothing to begin?"
+        ]
       },
       {
         "type": "order",
         "say": "Put these in order, from earliest to latest.",
-        "items": [{ "text": "Bi Sheng's clay type in China" }, { "text": "A book printed with metal type in Korea" }, { "text": "Gutenberg's Bible" }, { "text": "Aldus's small books in Venice" }],
-        "hints": ["Which part of the world used movable type first?", "Korea's book came about 78 years before Gutenberg's. Aldus built on what Gutenberg did."]
+        "items": [
+          {"text": "Bi Sheng's clay type in China"},
+          {"text": "A Buddhist book printed with metal type in Korea"},
+          {"text": "Gutenberg's Bible"},
+          {"text": "Aldus's small books in Venice"}
+        ],
+        "hints": [
+          "In which part of the world did movable type begin?",
+          "Which printer in Europe built on the other's work?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which person is acting as an entrepreneur?",
-        "options": [{ "text": "A scribe who copies what he is told" }, { "text": "A student who borrows a book" }, { "text": "A teacher who opens a print shop to sell small books" }],
+        "say": "Gutenberg had the great invention and lost his money. What does his story show best?",
+        "options": [{"text": "Inventions seldom work."}, {"text": "Lenders should never be paid back."}, {"text": "Nobody wanted printed books."}, {"text": "An invention also needs money up front and buyers in time."}],
+        "answer": 3,
+        "hints": [
+          "What had to be paid for before one Bible was sold?",
+          "Who carried on in the same trade, and did well?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A student in Poland and a doctor in Portugal can argue by letter about one diagram. What made that possible?",
+        "options": [{"text": "Everybody in Europe had learned to read."}, {"text": "The roads had become shorter."}, {"text": "Their printed copies were the same, down to the page."}, {"text": "Scribes had stopped making mistakes."}],
         "answer": 2,
-        "hints": ["Who is risking money on an idea?", "Who will lose out if no one buys?"]
+        "hints": [
+          "What might differ between two copies made by hand?",
+          "What must be true of both books before they can talk about page 12?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A student in Poland and a doctor in Portugal can now argue about the same page. Why?",
-        "options": [{ "text": "They moved closer together" }, { "text": "Printed copies were alike and reached many towns" }, { "text": "Everyone in Europe learned to read" }],
-        "answer": 1,
-        "hints": ["What was true of every printed copy of a page?", "The towns stayed where they were. What traveled?"]
+        "say": "The Chinese used carved wooden blocks long after movable type was known. Which reason fits best?",
+        "options": [{"text": "Their writing uses thousands of different characters, so the type costs far more to make."}, {"text": "Nobody in China read books."}, {"text": "Wood prints without ink."}, {"text": "Paper was not known there."}],
+        "answer": 0,
+        "hints": [
+          "How many different letters does an alphabet need?",
+          "What does that do to the cost before the first page?"
+        ]
       },
-      { "type": "done", "say": "You can explain why the press changed how ideas moved.", "offscreen": "Find something at home that was costly to design but cheap to copy. Who took the risk?" }
+      {"type": "done", "say": "You can explain why the press changed how ideas moved.", "offscreen": "Find something at home that was costly to design but cheap to copy. Who took the risk?"}
     ]
   }
 }
