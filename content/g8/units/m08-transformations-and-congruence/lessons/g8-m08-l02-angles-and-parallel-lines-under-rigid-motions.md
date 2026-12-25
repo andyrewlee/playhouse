@@ -98,7 +98,7 @@ Your child predicts each answer before reaching for the protractor, then checks 
 
 **Answer key:** 1. 125°. 2. 25°, 65° and 90°. 3. On ray BC; the image angle is still 35°. 4. Yes; yes (a translation takes each line to a line parallel to it, or onto itself if it slides along the line). 5. The image is parallel to the original line. 6. The image is perpendicular to the original: they meet at a right angle. 7. 75° and 105°; yes, because each pair of opposite sides was parallel and reflections keep parallel lines parallel. 8. Yes, they are still parallel; no, the angle stays the same. 9. It is still a square with four 90° angles; it only points a different way. Rotations keep angle measures. 10. If the images met at a point, that point would be the image of a point on each original line, so the two original lines would share a point. But parallel lines share no point.
 
-The app game (about 8 minutes) shows angles and lines after moves and asks what they measure now. If your child hesitates, hand them the pencil angle and let them turn it.
+The app game (about 8 minutes) describes angles and lines after moves and asks what they measure now. If your child hesitates, hand them the pencil angle and let them turn it.
 
 ## If your child needs more support
 

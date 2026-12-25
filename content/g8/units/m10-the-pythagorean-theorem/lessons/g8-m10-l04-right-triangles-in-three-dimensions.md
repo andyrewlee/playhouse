@@ -112,7 +112,7 @@ On the printed page, your child sketches each solid, draws the right triangle (o
 
 **Answer key:** 1. 36 + 64 = 100, so the bottom diagonal is 10 cm; 100 + 576 = 676, so 26 cm. 2. 4 + 9 + 36 = 49, so 7 inches. 3. Face diagonal: 100 + 100 = 200, so √200, about 14.1 cm. Space diagonal: 100 + 100 + 100 = 300, so √300, about 17.3 cm. 4. Bottom diagonal: 144 + 256 = 400, so 20; then 400 + 441 = 841, so 29 cm. No, 29 is less than 30. 5. Half the base is 8: 225 + 64 = 289, so 17 m. 6. Half the base is 7: 625 − 49 = 576, so 24 feet. 7. Floor diagonal: 144 + 256 = 400, so 20; then 400 + 100 = 500, so √500, about 22.4 feet. 8. 169 − 25 = 144, so 12 cm. 9. Bottom diagonal: 81 + 144 = 225, so 15; then 625 − 225 = 400, so 20 inches. 10. Look for: the bottom diagonal squared is length² + width²; the bottom diagonal and the height are legs of a right triangle whose hypotenuse is the space diagonal; so the space diagonal squared is length² + width² + height².
 
-The app's game (about 8 minutes) shows boxes and pyramids on screen. Before each tap, your child points to the same hidden triangle on the real box or the party hat.
+The app's game (about 8 minutes) describes boxes and pyramids in words. Before each tap, your child points to the same hidden triangle on the real box or the party hat.
 
 ## If your child needs more support
 

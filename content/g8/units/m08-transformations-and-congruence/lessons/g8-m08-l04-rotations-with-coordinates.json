@@ -33,7 +33,7 @@
   "checks": [
     {
       "id": "g8-m08-l04-c1",
-      "prompt": "Say: 'Rotate the point (4, 1) around the origin 90° counterclockwise, then 180°, then 90° clockwise. Give all three images and the rule you used for each.'",
+      "prompt": "Say: 'Rotate the point (4, 1) around the origin 90° counterclockwise, then 180°, then 90° clockwise. Start from (4, 1) each time. Give all three images and the rule you used for each.'",
       "lookFor": "(−1, 4) with (x, y) → (−y, x); (−4, −1) with (x, y) → (−x, −y); (1, −4) with (x, y) → (y, −x). Your child checks one by pinning tracing paper at the origin.",
       "ifNotYet": "Draw the staircase from the origin to the point (4 right, 1 up) on tracing paper and turn it with the pin. Read where each step now points. Rotate one point three ways a day for a week, then ask again.",
       "standards": ["8.G.A.3", "MP8"],

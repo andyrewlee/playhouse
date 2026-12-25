@@ -149,7 +149,7 @@
       },
       {
         "type": "order",
-        "say": "Put the steps for finding a sequence of moves in order.",
+        "say": "Put the steps for finding a sequence of moves in order. This plan does any flip before it slides or turns.",
         "items": [
           {"text": "Match each corner to its partner."},
           {"text": "Check whether one figure is flipped, and reflect it if it is."},

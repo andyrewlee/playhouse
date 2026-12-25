@@ -107,8 +107,7 @@
         "type": "order",
         "say": "Put the steps for finding the height of a square pyramid in order. You know its base side and its slant height.",
         "items": [
-          {"text": "Draw the line from the top straight down to the center of the base."},
-          {"text": "Draw the line from the center out to the middle of an edge: half the base side."},
+          {"text": "Draw the height down to the center of the base, then half the base side out to the middle of an edge."},
           {"text": "Square the slant height and square the half side."},
           {"text": "Subtract the squares."},
           {"text": "Take the square root."}

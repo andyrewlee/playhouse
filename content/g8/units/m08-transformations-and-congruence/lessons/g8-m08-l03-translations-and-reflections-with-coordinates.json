@@ -117,7 +117,7 @@
       },
       {
         "type": "sort",
-        "say": "Sort each rule by the move it describes.",
+        "say": "Sort each card by the one move that fits everything on it.",
         "bins": [
           {"text": "Translation"},
           {"text": "Reflection across the x-axis"},
@@ -126,8 +126,8 @@
         "items": [
           {"text": "(x, y) → (x − 6, y)", "bin": 0},
           {"text": "(x, y) → (x + 2, y − 1)", "bin": 0},
-          {"text": "(−2, 5) → (2, 5)", "bin": 2},
-          {"text": "(4, 3) → (4, −3)", "bin": 1},
+          {"text": "(−2, 5) → (2, 5) and (−1, 3) → (1, 3)", "bin": 2},
+          {"text": "(4, 3) → (4, −3) and (2, 1) → (2, −1)", "bin": 1},
           {"text": "(x, y) → (x, y + 5)", "bin": 0},
           {"text": "(x, y) → (−x, y)", "bin": 2},
           {"text": "(x, y) → (x, −y)", "bin": 1}

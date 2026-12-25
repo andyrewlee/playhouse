@@ -23,7 +23,7 @@ About 10 minutes.
 - **Ask, don't tell:** "Before you turn the tracing paper, predict: which quarter of the grid will A land in?" "Look at the staircase from the origin to A. It went 2 right and 1 up. After the turn, which way do those steps go?" "Why do the two numbers trade places in a quarter turn but not in a half turn?" "What if you turn the other way? Show me which sign changes then." "How do you know your rule works for points in every quarter, not just the top right?"
 - **If your child is stuck:** Go back to the staircase. Draw it on tracing paper in two colors, the "right" step in red and the "up" step in blue, pin the origin and turn. Ask "Where does the red step point now? The blue one?" Then write the image from the steps, not from memory.
 - **When they get it right:** "Run it backward: a quarter turn counterclockwise landed a point on (−3, 4). Where did it start?" ((4, 3).) "Is there any point a quarter turn around the origin doesn't move?" (Only the origin.)
-- **Come back to it:** Two days later, ask "Rotate (6, −1) 90° counterclockwise around the origin, then 180°." ((1, 6); (−6, 1).) Next week, ask "Which rule turns a point a quarter turn clockwise? Prove it with (0, 3)." ((x, y) → (y, −x); (3, 0).)
+- **Come back to it:** Two days later, ask "Rotate (6, −1) 90° counterclockwise around the origin. Then start again from (6, −1) and rotate it 180°." ((1, 6); (−6, 1).) Next week, ask "Which rule turns a point a quarter turn clockwise? Prove it with (0, 3)." ((x, y) → (y, −x); (3, 0).)
 
 ## Day 1: Teach
 
