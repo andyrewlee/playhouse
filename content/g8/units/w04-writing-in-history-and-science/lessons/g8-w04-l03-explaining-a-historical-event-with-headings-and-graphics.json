@@ -70,7 +70,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read the railroad research notes together before this game. Keep them nearby, so your child can look back. Your child sorts notes into categories, picks an introduction with a real preview, decides what belongs in a timeline table, picks the clearest heading and picks a definition with a concrete detail.",
     "screens": [
       {
@@ -80,80 +80,102 @@
       },
       {
         "type": "sort",
-        "say": "Sort each note into a category for the railroad report.",
-        "bins": [{"text": "The workers"}, {"text": "Mountains, plains and weather"}],
+        "say": "Which section of the railroad report should each note go in?",
+        "bins": [
+          {"text": "The workers"},
+          {"text": "Mountains, plains and weather"},
+          {"text": "What changed"}
+        ],
         "items": [
-          {"text": "Chinese immigrants were most of the Central Pacific's workers.", "bin": 0},
-          {"text": "Crews built snow sheds over the tracks in deep-snow winters.", "bin": 1},
-          {"text": "Many Union Pacific workers were Civil War veterans.", "bin": 0},
-          {"text": "The Sierra Nevada is a mountain range of hard granite.", "bin": 1},
-          {"text": "Chinese workers were paid less than white workers.", "bin": 0},
-          {"text": "Trestles carried the track where the ground dropped away.", "bin": 1}
+          {"text": "Snow sheds were built over the tracks.", "bin": 1},
+          {"text": "Crossing the country took about a week.", "bin": 2},
+          {"text": "Tunnels moved ahead only a foot or two a day.", "bin": 1},
+          {"text": "The bison herds nearly disappeared.", "bin": 2},
+          {"text": "Many had fought in the Civil War.", "bin": 0},
+          {"text": "Chinese crews were paid less than white crews.", "bin": 0}
         ],
         "hints": [
-          "Ask: is this note about people, or about the land and the weather?",
-          "Immigrants, veterans and pay are about people. Granite, snow and valleys are about the land."
+          "Is the note about people, about the land or about life after 1869?",
+          "If you were looking for this fact, which heading would you turn to?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which introduction states the topic clearly and previews what will follow?",
+        "say": "A report has three sections: The Two Companies, The Workers and What Changed. Which introduction fits it?",
         "options": [
-          {"text": "Trains are really cool. Let's learn about one!"},
-          {"text": "In 1869, two lines met in Utah to finish the first transcontinental railroad. This report explains the companies, the workers, the land they crossed and what changed."},
-          {"text": "The golden spike was tapped into the last tie."}
+          {"text": "The railroad was finished in 1869 with a golden spike. A telegraph operator then sent the word \"DONE\" to cities across the country."},
+          {"text": "This report is about the transcontinental railroad, which was very important. I hope that you enjoy it and learn a lot."},
+          {"text": "In 1869, two lines met in Utah. This report explains the workers, the tunnels, the weather and the golden spike."},
+          {"text": "In 1869, two lines met in Utah. This report explains the race between two companies, the people who laid the track and how life in the West changed."}
         ],
-        "answer": 1,
+        "answer": 3,
         "hints": [
-          "A preview tells the reader what the sections will be, in order.",
-          "One choice has no real topic. One is a single detail. Which one names the topic and lists what is coming?"
+          "Which ones have no preview, only details or a friendly wish?",
+          "Put your finger on each part of the preview. Is there a section to match it, in the same order?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which form would help a reader most with each piece of information?",
+        "bins": [{"text": "A timeline table"}, {"text": "A map"}, {"text": "A paragraph"}],
+        "items": [
+          {"text": "the year each new stretch of track was finished", "bin": 0},
+          {"text": "the act of 1862, the start in 1863 and the meeting in 1869", "bin": 0},
+          {"text": "how the lines from Sacramento and Omaha came together", "bin": 1},
+          {"text": "why some Native nations fought to stop the railroad", "bin": 2},
+          {"text": "why Chinese workers were paid less, and what that shows", "bin": 2},
+          {"text": "which mountains and plains each line crossed", "bin": 1}
         ],
-        "praise": "Yes. It names the event and promises four sections, so the reader knows where the report is going."
+        "hints": [
+          "Does the reader need to see when, see where or understand why?",
+          "Could you fit it into a small box without losing what matters?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which information fits best in a timeline table?",
+        "say": "This section tells about granite, blasting powder, snow sheds and trestles. Which heading serves the reader best?",
         "options": [
-          {"text": "Why Chinese workers were paid less and what that shows"},
-          {"text": "What the word trestle means"},
-          {"text": "1862, the Pacific Railway Act; 1863, the Central Pacific starts; 1869, the lines meet"}
+          {"text": "The Central Pacific Railroad"},
+          {"text": "Hard Times"},
+          {"text": "Crossing Mountains and Snow"},
+          {"text": "Building the Railroad"}
         ],
         "answer": 2,
         "hints": [
-          "A table helps when the reader needs to see an order or compare items at a glance.",
-          "An explanation of why, or the meaning of a word, needs sentences. Which choice is a list of dates and events?"
-        ],
-        "praise": "Right. Dates and events in order are clearer in a table than buried in a paragraph."
-      },
-      {
-        "type": "choose",
-        "say": "Which heading tells the reader most clearly what its section is about?",
-        "options": [
-          {"text": "Crossing the Sierra Nevada"},
-          {"text": "Part 2"},
-          {"text": "Stuff That Happened"}
-        ],
-        "answer": 0,
-        "hints": [
-          "A heading should let a reader find a section without reading it.",
-          "Part 2 and Stuff That Happened could be over any section. Which one names exactly what is inside?"
-        ],
-        "praise": "Exactly. A reader looking for the mountains finds that section at once."
+          "Which ones could also be the title of a different section, or of the whole report?",
+          "What do all four details have in common?"
+        ]
       },
       {
         "type": "choose",
         "say": "Which sentence develops the topic with a definition and a concrete detail?",
         "options": [
-          {"text": "Crews built lots of things."},
-          {"text": "Where the ground dropped away, crews built trestles, tall bridges made of timber frames that carried the track across valleys."},
-          {"text": "Trestles were very important and interesting."}
+          {"text": "Over deep valleys the track rode on trestles, tall bridges made of crisscrossed timbers."},
+          {"text": "A trestle is a type of structure that has been used on many railroads."},
+          {"text": "Crews built many trestles, which were a very important part of the railroad's success."},
+          {"text": "The crews were brave, and their work in the mountains was hard and dangerous."}
         ],
-        "answer": 1,
+        "answer": 0,
         "hints": [
-          "A definition explains a word, and a concrete detail is something the reader can picture.",
-          "Lots of things and very important are vague. Which choice explains trestle and lets you see one?"
+          "After which one could someone who has never seen a trestle draw one?",
+          "Which ones use words such as \"important\" or \"hard\" in place of a picture?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Your section is called The Workers, and you have room for two notes. Which two show the most about what the work was like? Tap both.",
+        "options": [
+          {"text": "The golden spike was tapped into the last tie."},
+          {"text": "Chinese crews did much of the most dangerous work, for less pay."},
+          {"text": "\"Transcontinental\" means crossing a continent."},
+          {"text": "In the tunnels, crews blasted granite for only a foot or two a day."},
+          {"text": "Cheyenne began in 1867 as a Union Pacific town."}
         ],
-        "praise": "Yes. It defines the word inside the sentence and gives a picture: timber frames over a valley."
+        "answer": [1, 3],
+        "hints": [
+          "Which notes tell you what a worker's day was like?",
+          "Which ones are true, but belong under another heading?"
+        ]
       },
       {
         "type": "done",

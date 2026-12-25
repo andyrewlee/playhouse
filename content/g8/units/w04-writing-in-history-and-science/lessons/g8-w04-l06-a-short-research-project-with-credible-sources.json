@@ -70,7 +70,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read the four sources about keeping food cold together before this game. Your child picks the most precise search, sorts details into reasons to trust and warning signs, catches an inaccurate claim, picks a true paraphrase with credit, picks a correct MLA entry and picks a focused follow-up question.",
     "screens": [
       {
@@ -80,95 +80,100 @@
       },
       {
         "type": "choose",
-        "say": "Which search will most likely find how families kept food cold in the 1800s?",
+        "say": "You want to know how icehouses kept ice frozen all summer. Which search is most precise?",
         "options": [
-          {"text": "old fridge"},
-          {"text": "cold"},
-          {"text": "icebox ice harvesting 1800s"}
+          {"text": "how did people keep ice cold a long time ago"},
+          {"text": "icehouse sawdust insulation 1800s"},
+          {"text": "history of refrigerators"},
+          {"text": "best way to keep ice from melting"}
         ],
-        "answer": 2,
+        "answer": 1,
         "hints": [
-          "Precise searches use the names of real things and a time period.",
-          "Old fridge might bring up used refrigerators for sale, and cold is far too broad. Which one names the thing and the time?"
-        ],
-        "praise": "Yes. Icebox, ice harvesting and 1800s point straight at what you need."
+          "Which one uses the names of real things, and a time?",
+          "Which ones would bring up coolers for sale, or kitchens?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Reason to trust a source, or a warning sign?",
-        "bins": [{"text": "Reason to trust"}, {"text": "Warning sign"}],
+        "say": "What does each detail tell you about a source?",
+        "bins": [
+          {"text": "Reason to trust it"},
+          {"text": "Reason to doubt it"},
+          {"text": "Doesn't settle it"}
+        ],
         "items": [
-          {"text": "Written by a named museum curator", "bin": 0},
-          {"text": "The page is selling coolers", "bin": 1},
-          {"text": "Its facts match a historian's book", "bin": 0},
-          {"text": "My great grandpa said so, in a comment", "bin": 1},
-          {"text": "Published in 2018 by a press", "bin": 0},
-          {"text": "Capital letters and no author or date", "bin": 1}
+          {"text": "Its dates match a historian's book.", "bin": 0},
+          {"text": "A named museum curator wrote it.", "bin": 0},
+          {"text": "It has a lot of numbers in it.", "bin": 2},
+          {"text": "It repeats what somebody's great grandpa said.", "bin": 1},
+          {"text": "It ends with \"Order now and save 30 percent!\"", "bin": 1},
+          {"text": "It has no author and no date.", "bin": 1},
+          {"text": "It was the first search result.", "bin": 2}
         ],
         "hints": [
-          "Ask who made it, what they know, when, why, and whether the facts match other sources.",
-          "Named experts, dates and matching facts are reasons to trust. Selling, hearsay, shouting and no author are warning signs."
+          "Does it tell you who made it, how they know or why they made it?",
+          "Could a cooler ad have this, too? Could a museum page?"
         ]
       },
       {
         "type": "choose",
-        "say": "Source C says nobody could keep food cold before 1950. What do Sources A and B show?",
+        "say": "Source C says, \"Before 1950, NOBODY could keep food cold!\" Which evidence shows best that this is wrong?",
         "options": [
-          {"text": "Source C is right, because it is very sure."},
-          {"text": "Source C is wrong: A and B describe families keeping food in iceboxes in the 1800s, and B says refrigerators became common in the 1930s and 1940s."},
-          {"text": "We can't tell who is right."}
+          {"text": "Source C wants to sell coolers, so it has a reason to exaggerate."},
+          {"text": "Source A says that icemen brought ice to families in the 1800s."},
+          {"text": "Source D says that the iceman was the richest person in town."},
+          {"text": "Source B says that ice cut from polluted rivers could carry germs."}
         ],
         "answer": 1,
         "hints": [
-          "Accuracy is about whether facts match other credible sources, not how sure a source sounds.",
-          "What do A and B say families used in the 1800s? When does B say refrigerators became common?"
-        ],
-        "praise": "Right. Two credible sources agree with each other and not with Source C."
+          "Which ones give a reason for doubt, but no proof?",
+          "Which source can you trust, and what does it say ordinary families had?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Source B says: Sawdust worked so well because it traps air, and still air is a poor conductor of heat. Which is a true paraphrase with credit?",
+        "say": "Source B says, \"Sawdust worked so well because it traps air, and still air is a poor conductor of heat.\" Which sentence is honest and well paraphrased?",
         "options": [
-          {"text": "Because sawdust holds pockets of still air, which slows the flow of heat, it kept stored ice frozen (Ortiz)."},
-          {"text": "Sawdust worked so well because it holds air, and still air is a bad conductor of heat."},
-          {"text": "Sawdust worked so well because it traps air, and still air is a poor conductor of heat (Ortiz)."}
+          {"text": "Sawdust worked so well because it holds air, and still air is a bad conductor of heat (Ortiz)."},
+          {"text": "Heat moves slowly through still air, so the air caught in sawdust protected the ice."},
+          {"text": "Heat moves slowly through still air, so the air caught in sawdust protected the ice (Ortiz)."},
+          {"text": "Sawdust kept ice frozen because it is naturally a very cold material (Ortiz)."}
         ],
-        "answer": 0,
+        "answer": 2,
         "hints": [
-          "A paraphrase changes the words and the sentence shape, and it still gives credit.",
-          "One choice swaps two words with no credit. One copies the sentence without quotation marks. Which one is new words, a new shape and a citation?"
+          "Which one keeps Ortiz's sentence and swaps only a word or two?",
+          "Of the rest, which ones lose the credit or change the meaning?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the parts of the Works Cited entry for the museum's web page in MLA order.",
+        "items": [
+          {"text": "Calloway,"},
+          {"text": "Ruth."},
+          {"text": "\"Harvesting Winter.\""},
+          {"text": "Lakeview Historical Society Museum,"},
+          {"text": "2023."}
         ],
-        "praise": "Yes. New words, a new shape, the same idea, and Ortiz gets the credit."
+        "hints": [
+          "The list is in alphabetical order by author. What must come first?",
+          "Which comes first: the title of the page, or the name of the whole website?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which Works Cited entry for Source A follows MLA format?",
+        "say": "You have finished the report on ice. Which question is related, focused and new?",
         "options": [
-          {"text": "Harvesting Winter, a museum page by Ruth Calloway."},
-          {"text": "Calloway, Ruth. \"Harvesting Winter.\" Lakeview Historical Society Museum, 2023."},
-          {"text": "Ruth Calloway, 2023, Lakeview, Harvesting Winter."}
+          {"text": "How did families keep food cold before electric refrigerators?"},
+          {"text": "How has food changed all over the world since ancient times?"},
+          {"text": "Was the iceman's job a good one or a bad one?"},
+          {"text": "How did Tudor keep a shipload of ice from melting on the way to India?"}
         ],
-        "answer": 1,
+        "answer": 3,
         "hints": [
-          "MLA starts with the last name, then the first name, then the title in quotation marks.",
-          "After the title come the website and the year. Which choice follows Last, First. \"Title.\" Website, Year?"
-        ],
-        "praise": "Exactly. Last name first, the page title in quotation marks, then the website and the year."
-      },
-      {
-        "type": "choose",
-        "say": "Which follow-up question is related, focused and could be answered in a few sources?",
-        "options": [
-          {"text": "Why does sawdust slow the melting of ice?"},
-          {"text": "Everything about the history of food"},
-          {"text": "Is ice cool?"}
-        ],
-        "answer": 0,
-        "hints": [
-          "A good follow-up grows out of what you learned and is small enough for a short project.",
-          "One is far too big, and one isn't a research question. Which one opens a science avenue you could answer?"
-        ],
-        "praise": "Yes. It grows out of your sources and opens a science branch you can really answer."
+          "Which one have you already answered? Which one would fill a shelf of books?",
+          "Which one could a few sources answer with facts, not only opinions?"
+        ]
       },
       {
         "type": "done",

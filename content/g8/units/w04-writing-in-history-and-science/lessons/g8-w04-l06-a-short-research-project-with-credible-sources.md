@@ -14,7 +14,7 @@ About 12 minutes.
 
 - Copy or print the four sources below, each on its own page if you can.
 - Twelve index cards for note cards, and a sheet of paper for a source chart with columns: Source, Who made it?, When?, Why?, Facts match others?, Trust it? (1 to 5).
-- A card with the MLA pattern: Last name, First name. "Title of Page." Website, Year. For a book: Last name, First name. Title of Book. Publisher, Year.
+- A card with the MLA pattern: Last name, First name. "Title of Page." Website, Year. For a book: Last name, First name. Title of Book. Publisher, Year. (The title of a book or a website goes in italics when you type, and is underlined by hand. The examples here leave that out.)
 - A sheet of paper for a question tree, markers, a pencil.
 - For Day 2, plan to sit beside your child for any online search, or visit the library together. A library catalog is a good search to practice on.
 

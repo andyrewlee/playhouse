@@ -104,7 +104,7 @@ Your child works on the worksheet with the passage beside them, then starts the 
 1. For example: deaths crowded around the Broad Street pump; the brewery and workhouse with their own wells had very few cases; the woman in Hampstead drank Broad Street water and died. For bad air: London was full of foul smells.
 2. They worked close to the pump, breathing the same air, but drank beer and water from the brewery's own well, and almost none caught cholera. That fits water, not air.
 3. The text says new cases were already falling, partly because people had fled, so the drop after the handle came off might have happened anyway. The map and the exceptions are the stronger evidence.
-4. About 50 a day (500 ÷ 10). For example: "With roughly 50 deaths a day for ten days, the outbreak killed people faster than many could flee."
+4. About 50 a day (500 ÷ 10). For example: "The outbreak killed about 50 people a day in just a few streets, which shows how fast and how serious it was."
 5. For example: "Whitehead set out to prove Snow wrong but changed his mind when the interviews he did himself agreed with Snow. People should test evidence honestly, even when they hope it will show the opposite."
 6. For example: "How did people convince London to accept Snow's idea?" from "Few experts accepted his idea."
 7. Short: (a), (c), (e). Extended: (b), (d).

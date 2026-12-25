@@ -69,7 +69,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read the four Erie Canal sources together before this game. Keep them nearby, so your child can look back. Your child picks a precise claim, sorts evidence by side and by whether it can be used, picks a sentence that really distinguishes two claims, puts reasons in a logical order and picks reasoning that explains a number.",
     "screens": [
       {
@@ -79,79 +79,98 @@
       },
       {
         "type": "choose",
-        "say": "Which is the most precise claim about the Erie Canal?",
+        "say": "Which claim about the Erie Canal is precise enough to build an argument on?",
         "options": [
-          {"text": "The Erie Canal was worth its cost because it cut shipping prices by about 90 percent and set off a boom in trade."},
-          {"text": "The Erie Canal was a canal in New York."},
-          {"text": "The Erie Canal was important."}
-        ],
-        "answer": 0,
-        "hints": [
-          "A precise claim can be argued, and it says by what measure.",
-          "One choice is just a fact, and one is too vague to prove. Which one says worth it, and why?"
-        ],
-        "praise": "Yes. It takes a side and names the measure, so a reader knows what you have to prove."
-      },
-      {
-        "type": "sort",
-        "say": "Sort each piece of evidence: can you use it for an argument, or not?",
-        "bins": [{"text": "Can use"}, {"text": "Can't use"}],
-        "items": [
-          {"text": "Freight fell from about $100 to about $10 a ton (museum historian)", "bin": 0},
-          {"text": "The canal connected New York City to the Mississippi (anonymous post)", "bin": 1},
-          {"text": "Some other states' canals lost money (history book)", "bin": 0},
-          {"text": "It made EVERYONE rich (anonymous post)", "bin": 1},
-          {"text": "Workers fell ill with fevers in marshy stretches (museum historian)", "bin": 0},
-          {"text": "My teacher says it was the best canal", "bin": 1}
-        ],
-        "hints": [
-          "Ask who said it, and whether it is accurate. Evidence for the other side can still be used.",
-          "An anonymous post that gets the route wrong, a claim about everyone and a bare opinion can't be used. Named sources with specific facts can."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence distinguishes the claim from the opposing claim, instead of just mentioning it?",
-        "options": [
-          {"text": "Some people disagree with me."},
-          {"text": "Critics were wrong and silly."},
-          {"text": "Critics feared the cost, and that was fair in 1817, but they judged before the canal opened, and the results outweighed the risk."}
-        ],
-        "answer": 2,
-        "hints": [
-          "Distinguishing shows exactly where the two claims part ways.",
-          "One choice only says others disagree. One insults them. Which one admits what is fair and then shows the difference?"
-        ],
-        "praise": "Exactly. It treats the other side fairly and pinpoints where your claim differs."
-      },
-      {
-        "type": "order",
-        "say": "Put these reasons in a logical order, cause first.",
-        "items": [
-          {"text": "Shipping a ton of goods got about ten times cheaper."},
-          {"text": "Farmers around the Great Lakes could sell crops in eastern cities."},
-          {"text": "Towns along the route grew quickly."},
-          {"text": "Trade through the port of New York City boomed."}
-        ],
-        "hints": [
-          "What had to happen before farmers could sell crops in the east?",
-          "Start with the cause, cheaper shipping, and end with the biggest result."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "After the freight costs, which sentence is the best reasoning?",
-        "options": [
-          {"text": "That is a big difference in numbers."},
-          {"text": "At a tenth of the old price, farmers far from the coast could afford to ship wheat east, so money flowed back to the towns along the route."},
-          {"text": "The canal was 363 miles long."}
+          {"text": "The Erie Canal was one of the most important things ever built in America."},
+          {"text": "The Erie Canal was worth its cost to New York, because it cut shipping prices by about 90 percent."},
+          {"text": "The Erie Canal was 363 miles long and cost New York about $7 million."},
+          {"text": "Some people thought that the Erie Canal was worth it, and others did not."}
         ],
         "answer": 1,
         "hints": [
-          "Reasoning explains why the data supports the claim: what changed, and for whom.",
-          "One choice only repeats that the numbers differ. One adds an unrelated fact. Which one explains the effect on people?"
+          "Could anyone disagree with it? If not, is it a claim?",
+          "Does it say worth it for whom, and measured by what?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "You are arguing that the canal was worth its cost. Where does each card go?",
+        "bins": [
+          {"text": "Supports your claim"},
+          {"text": "Helps the other side"},
+          {"text": "Can't be used at all"}
         ],
-        "praise": "Right. You explained what the number changed and for whom, which is what makes data into evidence."
+        "items": [
+          {"text": "It made EVERYONE rich.", "bin": 2},
+          {"text": "It connected New York City to the Mississippi.", "bin": 2},
+          {"text": "Rochester and Syracuse grew quickly.", "bin": 0},
+          {"text": "Freight from Buffalo to New York City fell from about $100 to about $10 a ton.", "bin": 0},
+          {"text": "Some other states' canals lost money.", "bin": 1},
+          {"text": "Many workers fell ill with fevers in the marshes.", "bin": 1}
+        ],
+        "hints": [
+          "Is it accurate, and can you tell who said it?",
+          "If it's a good fact, who would be glad to have it: you, or someone who disagrees?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence distinguishes your claim from the opposing claim?",
+        "options": [
+          {"text": "Some people say that the canal was not worth its cost, but I disagree with them."},
+          {"text": "The farmers who opposed the canal were foolish and afraid of anything new."},
+          {"text": "The canal was worth it in some ways, and in other ways it was not."},
+          {"text": "Critics were right to fear the risk in 1817, but they judged before the results were in."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Which ones only mention the other side, insult it or give up on your claim?",
+          "Which one shows the exact point where the two sides part?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the links in this chain of reasoning in order, from the first cause to the last effect.",
+        "items": [
+          {"text": "The canal opens between Albany and Buffalo."},
+          {"text": "Moving a ton of goods costs about a tenth as much."},
+          {"text": "Farmers near the Great Lakes can afford to sell wheat in the east."},
+          {"text": "More goods than ever pass through New York City's port."}
+        ],
+        "hints": [
+          "What had to change before a faraway farmer could sell wheat in the city?",
+          "Which effect could only happen after the goods began to move?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "\"Moving a ton of goods cost about $100 by wagon and about $10 by canal boat.\" What should the next sentence do to turn this data into support?",
+        "options": [
+          {"text": "It cost ten times less, which is a very big difference in price."},
+          {"text": "The canal was also 363 miles long and had dozens of locks."},
+          {"text": "This proves that canals are always better than wagons and roads."},
+          {"text": "Wheat that had been too costly to ship could now be sold in the city at a profit."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Which ones only repeat the number, change the subject or claim too much?",
+          "Which one tells you what the lower price let somebody do?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A friend uses Source C to argue, \"Other states' canals lost money, so the Erie Canal was not worth it.\" What is the best answer?",
+        "options": [
+          {"text": "Source C can't be trusted, because it disagrees with Source A."},
+          {"text": "Source C is about other canals, and it says that New York's was a success."},
+          {"text": "Your friend is right, because one failure proves that all canals fail."},
+          {"text": "Other states' canals did not really lose any money."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Is the evidence false, or is it about something else?",
+          "How does Source C describe the canal that the other states were copying?"
+        ]
       },
       {
         "type": "done",

@@ -73,7 +73,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "parentIntro": "Read the background and the three drafts together before this game. Keep them nearby, so your child can look back. Your child matches drafts to their readers, picks the sentence that fits an audience, picks a revision that answers feedback, picks a new approach and picks the tool that shows a relationship best.",
     "screens": [
       {
@@ -83,80 +83,96 @@
       },
       {
         "type": "sort",
-        "say": "Which sentence fits which reader?",
-        "bins": [{"text": "A 7-year-old"}, {"text": "A science fair judge"}],
+        "say": "All of these are about the clocks. Which reader does each sentence fit best?",
+        "bins": [
+          {"text": "A 7-year-old"},
+          {"text": "A museum visitor"},
+          {"text": "A science fair judge"}
+        ],
         "items": [
+          {"text": "Imagine a station with five clocks, each showing a different time.", "bin": 1},
+          {"text": "In 1883, this hall would have had two noons.", "bin": 1},
+          {"text": "The Earth turns 15 degrees an hour, so 1 degree equals 4 minutes.", "bin": 2},
           {"text": "The Sun is high in different places at different times.", "bin": 0},
-          {"text": "The Earth turns 15 degrees of longitude every hour.", "bin": 1},
-          {"text": "Trains got very mixed up.", "bin": 0},
-          {"text": "Towns 1 degree apart kept clocks about 4 minutes apart.", "bin": 1},
-          {"text": "Everyone in one part sets their clocks the same.", "bin": 0},
-          {"text": "In 1883, railroads adopted four standard time zones.", "bin": 1}
+          {"text": "The table compares longitude with local time in five cities.", "bin": 2},
+          {"text": "Trains got very mixed up.", "bin": 0}
         ],
         "hints": [
-          "Think about what each reader already knows, and which words they can read.",
-          "Short sentences with everyday words fit a young child. Degrees, longitude and dates fit a judge."
+          "What does each reader already know, and what do they want to find out?",
+          "Which sentences need math? Which ones speak to someone who is standing in a building?"
         ]
       },
       {
         "type": "choose",
-        "say": "Draft C was meant for 7-year-olds. What is wrong with it?",
+        "say": "Draft C was meant for 7-year-olds: \"Prior to the synchronization of railroad timekeeping, municipalities determined local mean time by solar noon...\" What does it need?",
         "options": [
-          {"text": "Its facts are wrong."},
-          {"text": "It is too short."},
-          {"text": "Its facts are right, but its words and sentences are far too hard for that reader."}
-        ],
-        "answer": 2,
-        "hints": [
-          "Check the facts against the background. Then imagine reading it to a 7-year-old.",
-          "Synchronization and municipalities are true but hard. Is the problem the facts or the fit?"
-        ],
-        "praise": "Yes. Writing can be accurate and still miss its audience."
-      },
-      {
-        "type": "choose",
-        "say": "Feedback on a museum handout says: Visitors won't know what longitude is. Which revision responds to it best?",
-        "options": [
-          {"text": "Add: Longitude measures how far east or west a place is, in degrees."},
-          {"text": "Fix the spelling of every word."},
-          {"text": "Make the title bigger."}
+          {"text": "The same idea again in short sentences and everyday words"},
+          {"text": "More facts, because it leaves out the date of the change"},
+          {"text": "New facts, because the ones it gives are wrong"},
+          {"text": "A colorful picture beside the same sentence"}
         ],
         "answer": 0,
         "hints": [
-          "Good revision answers what the reader needs.",
-          "Spelling and a bigger title don't explain anything. Which choice gives the visitor what was missing?"
-        ],
-        "praise": "Right. You changed the content to meet the reader's need, which is what revising means."
+          "Check its idea against the background. Is it true?",
+          "Would a picture or a date help a child who can't read \"municipalities\"?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A history fair draft is a list of 12 facts with no order, and a reader couldn't find the main point. Which is a new approach, not just a small fix?",
+        "say": "A reader of your museum handout says, \"I got lost at the part about 15 degrees.\" Which revision responds best?",
         "options": [
-          {"text": "Change one word in fact 7."},
-          {"text": "Rebuild it as a timeline poster with a main point at the top."},
-          {"text": "Add an exclamation mark."}
+          {"text": "Cut the whole part about the turning Earth, so nobody gets lost."},
+          {"text": "Add, \"The Earth turns a little every minute, so noon reaches eastern towns first.\""},
+          {"text": "Add that 15 degrees is one twenty-fourth of 360 degrees of longitude."},
+          {"text": "Check the spelling in that part, and put it in bold."}
         ],
         "answer": 1,
         "hints": [
-          "A new approach changes the shape of the whole piece.",
-          "One word and one punctuation mark leave the list as it was. Which choice rebuilds it?"
+          "What does the visitor need to understand: the arithmetic or the reason?",
+          "Which ones leave the reader as lost as before, or take the main idea away?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "What kind of change is each one?",
+        "bins": [{"text": "Editing"}, {"text": "Revising"}, {"text": "Trying a new approach"}],
+        "items": [
+          {"text": "add a missing comma", "bin": 0},
+          {"text": "explain a word that the reader may not know", "bin": 1},
+          {"text": "rebuild a list of 12 facts as a timeline poster", "bin": 2},
+          {"text": "turn the report into questions and answers", "bin": 2},
+          {"text": "move the main point to the top", "bin": 1},
+          {"text": "correct \"there\" to \"their\"", "bin": 0}
         ],
-        "praise": "Exactly. Sometimes rewriting in a new shape works better than patching the old one."
+        "hints": [
+          "Does it fix a mistake in the writing, change what it says or change its whole shape?",
+          "Which ones would you do last, after everything else is settled?"
+        ]
       },
       {
         "type": "choose",
-        "say": "You want readers to compare the local time in five cities when it was noon in Washington. Which shows that relationship most clearly and efficiently?",
+        "say": "It was noon in Washington, D.C. In a city 10 degrees of longitude to the west, what did the local clock show?",
+        "options": [{"text": "12:40"}, {"text": "11:50"}, {"text": "11:00"}, {"text": "11:20"}],
+        "answer": 3,
+        "hints": [
+          "How many minutes does the Earth take to turn 1 degree?",
+          "Had the Sun already reached its highest point in the western city?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You want readers to see that local time gets earlier as you go west. What shows that relationship most clearly?",
         "options": [
-          {"text": "A photo of an old train"},
-          {"text": "A long paragraph listing the times"},
-          {"text": "A table with each city and its local time"}
+          {"text": "A table of cities in alphabetical order, with their local times"},
+          {"text": "A paragraph that names each city and its local time"},
+          {"text": "A table of cities from east to west, with their local times"},
+          {"text": "A photograph of a station clock from 1883"}
         ],
         "answer": 2,
         "hints": [
-          "Which tool lines the cities up side by side?",
-          "A photo shows no times, and a paragraph makes the reader dig. Which one shows the pattern at a glance?"
-        ],
-        "praise": "Yes. A table puts every city against the same noon, so the pattern shows at once."
+          "In which one could you run your finger along and see the pattern?",
+          "Does it matter which city comes first?"
+        ]
       },
       {
         "type": "done",

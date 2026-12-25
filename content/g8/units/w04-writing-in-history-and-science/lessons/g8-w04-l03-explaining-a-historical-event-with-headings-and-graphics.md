@@ -86,7 +86,7 @@ About 12 minutes.
 
 **Say:** "Some information reads better as a graphic. Eight years of events in a paragraph is hard to follow. In a table, the reader sees the order at a glance."
 
-**Your child:** Builds rows for 1862, 1863, 1865, 1866 to 1868 and 1869. Ask "Which information should not go in the table?" (The workers' story and the meaning of "trestle" need sentences, not cells.) Then ask "If this report were on a computer, what picture or video would help a reader most?" A map showing the two lines meeting is a strong answer.
+**Your child:** Builds rows for 1862, 1863, 1865, 1866 to 1868, 1867 and 1869. Ask "Which information should not go in the table?" (The workers' story and the meaning of "trestle" need sentences, not cells.) Then ask "If this report were on a computer, what picture or video would help a reader most?" A map showing the two lines meeting is a strong answer.
 
 ### Step 5. Develop: one section, well-chosen (12 min)
 

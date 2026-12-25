@@ -71,7 +71,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read the passage about the Broad Street outbreak together before this game. Keep it nearby, so your child can look back. Your child sorts details by which idea they support, picks the strongest evidence, catches weak evidence, matches writing to its purpose and sorts tasks into short and extended.",
     "screens": [
       {
@@ -81,80 +81,101 @@
       },
       {
         "type": "sort",
-        "say": "Does each detail support the idea that cholera spread through water, or could it seem to fit the bad air idea?",
-        "bins": [{"text": "Supports water"}, {"text": "Could seem to fit bad air"}],
+        "say": "Which idea does each detail fit best?",
+        "bins": [
+          {"text": "Only fits water"},
+          {"text": "Seems to fit bad air"},
+          {"text": "Doesn't settle it"}
+        ],
         "items": [
-          {"text": "Deaths crowded around the Broad Street pump.", "bin": 0},
           {"text": "London was full of foul smells.", "bin": 1},
-          {"text": "Brewery workers with their own well almost never caught cholera.", "bin": 0},
-          {"text": "A woman miles away drank Broad Street water and died.", "bin": 0},
-          {"text": "Garbage and sewage rotted in the streets.", "bin": 1},
-          {"text": "The workhouse with its own well had very few deaths.", "bin": 0}
+          {"text": "More than 500 people died in about ten days.", "bin": 2},
+          {"text": "A woman miles away drank the pump's water and died.", "bin": 0},
+          {"text": "Brewery workers, with their own well, almost all stayed well.", "bin": 0},
+          {"text": "Sewage and garbage rotted in the streets.", "bin": 1},
+          {"text": "Few experts accepted Snow's idea.", "bin": 2}
         ],
         "hints": [
-          "Ask: does this detail connect the deaths to water, or only to smells?",
-          "The pump, the wells and the woman who drank the water point to water. Smells and rotting garbage are what the bad air idea pointed to."
+          "If bad air were the cause, would you expect this to happen?",
+          "Is it about how people caught it, or only about how many died or who believed what?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which evidence most strongly supports Snow's claim?",
+        "say": "Why is the brewery such strong evidence for Snow's claim?",
         "options": [
-          {"text": "Snow disagreed with most doctors."},
-          {"text": "Brewery workers breathed the same air near the pump but drank from their own well, and almost none caught cholera."},
-          {"text": "Soho is a neighborhood in London."}
+          {"text": "Its workers were young and strong, so they could fight off the disease."},
+          {"text": "It stood far from the pump, where the air was much cleaner."},
+          {"text": "Its workers breathed the same air as their neighbors but drank different water."},
+          {"text": "Its owner agreed with Snow that cholera spread through water."}
         ],
-        "answer": 1,
+        "answer": 2,
         "hints": [
-          "Evidence is something found, not something believed. Which detail tests the two ideas against each other?",
-          "One choice is a belief and one is just a fact about the place. Which one shows same air, different water, different result?"
-        ],
-        "praise": "Yes. Same air, different water, almost no cholera: it separates the two ideas."
+          "What was the same for the workers and for the families near the pump?",
+          "What was different? Which idea does that difference test?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why is the removal of the pump handle weak evidence on its own?",
+        "say": "Nadia writes, \"The pump handle came off, and cases fell. That proves Snow was right.\" Which detail in the text weakens this most?",
         "options": [
-          {"text": "Because the text says new cases were already falling, partly because people had fled."},
-          {"text": "Because pumps don't have handles."},
-          {"text": "Because Snow was not a real doctor."}
+          {"text": "The officials were not fully convinced by Snow's evidence."},
+          {"text": "Whitehead later found that a cesspit was leaking into the well."},
+          {"text": "The handle was removed on the day after Snow presented his evidence."},
+          {"text": "New cases were already falling when the handle was removed."}
+        ],
+        "answer": 3,
+        "hints": [
+          "What would have happened to the cases if the handle had stayed on?",
+          "Which detail tells you about the cases before that day?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "All three kinds of writing start from the same text. Which kind is each sentence?",
+        "bins": [{"text": "Analysis"}, {"text": "Reflection"}, {"text": "Research question"}],
+        "items": [
+          {"text": "Whitehead makes me want to test my own ideas honestly.", "bin": 1},
+          {"text": "The deaths crowd around one pump, though the air smelled the same everywhere.", "bin": 0},
+          {"text": "I would have believed the smells, too, until I heard about Hampstead.", "bin": 1},
+          {"text": "The workhouse had its own well, which explains its low number of deaths.", "bin": 0},
+          {"text": "How do cities today keep sewage out of drinking water?", "bin": 2},
+          {"text": "When did doctors finally accept that germs cause cholera?", "bin": 2}
+        ],
+        "hints": [
+          "Does it explain how evidence works, say what it means to the writer or ask for what is missing?",
+          "Where would you look for the answer: in the text, in yourself or in a new source?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "\"The case that would have convinced me is the woman in Hampstead.\" Which sentence backs up this reflection with evidence from the text?",
+        "options": [
+          {"text": "She lived miles from the smell but had Broad Street water brought to her house."},
+          {"text": "She proves that everyone who drank from the pump caught cholera."},
+          {"text": "She must have been a friend of Snow's, so he knew a lot about her."},
+          {"text": "I would have felt very sorry for her and for her whole family."}
         ],
         "answer": 0,
         "hints": [
-          "Look at what the text says about the number of cases by then.",
-          "If cases were already dropping, could they have kept dropping anyway?"
-        ],
-        "praise": "Right. A drop that had already started can't prove the handle stopped it."
-      },
-      {
-        "type": "sort",
-        "say": "Is each piece of writing an analysis, or a reflection?",
-        "bins": [{"text": "Analysis"}, {"text": "Reflection"}],
-        "items": [
-          {"text": "The map shows deaths clustered around one pump, which bad air cannot explain.", "bin": 0},
-          {"text": "If I had been an official, the woman in Hampstead would have convinced me.", "bin": 1},
-          {"text": "The workhouse's own well explains why it had so few deaths.", "bin": 0},
-          {"text": "Whitehead's story makes me want to test my own ideas more honestly.", "bin": 1}
-        ],
-        "hints": [
-          "An analysis explains how the evidence works. A reflection says what it means to you.",
-          "Sentences with I, me or my about your own thinking are reflections. Sentences that explain the evidence are analysis."
+          "Which ones give a feeling, a guess or a claim that is too big?",
+          "What about her case can't be explained by bad air?"
         ]
       },
       {
         "type": "sort",
-        "say": "Short task, or extended task with time to revise?",
-        "bins": [{"text": "Short: one sitting or a day or two"}, {"text": "Extended: a week or more"}],
+        "say": "How much time does each writing task need?",
+        "bins": [{"text": "One sitting, or a day or two"}, {"text": "A week or more, with revision"}],
         "items": [
-          {"text": "A 10-minute quick write about the map", "bin": 0},
-          {"text": "A history essay with two drafts and feedback", "bin": 1},
-          {"text": "A lab notebook entry", "bin": 0},
-          {"text": "A research report on how cities clean water", "bin": 1},
-          {"text": "An exit note after a science video", "bin": 0}
+          {"text": "an essay on Snow's evidence, with feedback from a reader", "bin": 1},
+          {"text": "a research report that joins several sources", "bin": 1},
+          {"text": "a lab notebook entry, written during the test", "bin": 0},
+          {"text": "a note on what surprised you in a science video", "bin": 0},
+          {"text": "a 10-minute paragraph on what a map shows", "bin": 0}
         ],
         "hints": [
-          "Does the piece need time to come back, reread and revise?",
-          "Quick writes, notebook entries and exit notes are done in one sitting. Essays and reports with drafts take a week or more."
+          "Would the piece get better if you left it for two days and came back?",
+          "Does it need sources, a draft or somebody else's comments?"
         ]
       },
       {

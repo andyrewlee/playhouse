@@ -76,7 +76,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Run the filter test and read Sam's draft together before this game. Your child sorts words into precise and vague, picks the transition that shows a cause, puts the steps of the procedure in order, picks the objective sentence and picks the conclusion the data supports.",
     "screens": [
       {
@@ -86,80 +86,96 @@
       },
       {
         "type": "sort",
-        "say": "Precise enough for a lab report, or too vague?",
-        "bins": [{"text": "Precise"}, {"text": "Vague"}],
+        "say": "Could a stranger repeat your test from these words?",
+        "bins": [{"text": "Yes, precise"}, {"text": "No, vague"}],
         "items": [
-          {"text": "a layer of fine sand", "bin": 0},
-          {"text": "some stuff", "bin": 1},
-          {"text": "2 cups of muddy water", "bin": 0},
-          {"text": "kind of dirty", "bin": 1},
-          {"text": "the filtrate allowed row 3 to be read", "bin": 0},
-          {"text": "it came out a lot better", "bin": 1}
+          {"text": "dirty water from outside", "bin": 1},
+          {"text": "2 cups of muddy water, poured slowly", "bin": 0},
+          {"text": "row 3 was the smallest row that could be read", "bin": 0},
+          {"text": "the water looked a lot better", "bin": 1},
+          {"text": "enough sand to fill it up a bit", "bin": 1},
+          {"text": "a 1/2-cup layer of fine sand", "bin": 0}
         ],
         "hints": [
-          "Could a stranger measure it or buy it from your words alone?",
-          "Amounts, names of materials and readability rows can be checked. Stuff, kind of and a lot better can't."
+          "Is there an amount, a material or a result that someone else could check?",
+          "If two people followed these words, would they do the same thing?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which transition shows that the second idea is an effect of the first? The sand trapped small particles. ___, the filtrate was clearer.",
+        "say": "Which sentence uses the science words correctly?",
         "options": [
-          {"text": "As a result"},
-          {"text": "First"},
-          {"text": "By contrast"}
+          {"text": "Suspended particles were trapped in the sand, so the filtrate was less turbid."},
+          {"text": "The turbidity sank and formed a layer at the bottom of the jar."},
+          {"text": "The filtrate was poured into the top of the filter, and clear water came out."},
+          {"text": "The sediment floated in the water for hours and made it look cloudy."}
         ],
         "answer": 0,
         "hints": [
-          "The clearer water happened because of the trapped particles. Which word signals cause and effect?",
-          "First shows order and By contrast shows a difference. Which one shows an effect?"
-        ],
-        "praise": "Yes. As a result tells the reader the clearer filtrate was caused by the sand."
+          "Which water is the filtrate: the water that goes in, or the water that comes out?",
+          "Which word names the cloudiness? Which word names what has sunk?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put the steps of the filter procedure in order.",
+        "say": "Put the steps of the test in order.",
         "items": [
-          {"text": "Turn the cut bottle upside down in a tall glass."},
-          {"text": "Place a coffee filter in the neck."},
-          {"text": "Add layers of fine sand, then coarse sand, then gravel."},
-          {"text": "Pour 2 cups of muddy water in slowly."},
-          {"text": "Test the filtrate with the readability card."}
+          {"text": "Test the muddy water with the readability card."},
+          {"text": "Place a coffee filter in the neck of the upside-down bottle."},
+          {"text": "Add fine sand, then coarse sand, then gravel."},
+          {"text": "Pour the muddy water in slowly and collect the filtrate."},
+          {"text": "Test the filtrate with the same card."},
+          {"text": "Pour the filtrate through again, and test once more."}
         ],
         "hints": [
-          "What has to be in place before anything goes into the bottle?",
-          "The filter goes in the neck first, the layers on top of it, then the water, then the test."
+          "What will you compare the filtrate with? When do you have to measure that?",
+          "The filter is built from the bottom up. What stops the fine sand from falling out?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which results sentence has an objective tone?",
+        "say": "\"The gravel was placed on top ___ it would catch the largest particles. ___, the sand below stayed cleaner.\" Which pair of transitions fits?",
         "options": [
-          {"text": "The water was super gross and then it was awesome."},
-          {"text": "After one pass through the filter, the smallest readable row improved from row 1 to row 3."},
-          {"text": "I was so happy that my filter worked."}
+          {"text": "\"so that\" and \"As a result\""},
+          {"text": "\"because of\" and \"By contrast\""},
+          {"text": "\"and then\" and \"First\""},
+          {"text": "\"although\" and \"For example\""}
         ],
-        "answer": 1,
+        "answer": 0,
         "hints": [
-          "An objective sentence reports what was measured, not feelings.",
-          "Gross, awesome and so happy describe the writer. Which choice gives a measurement?"
-        ],
-        "praise": "Right. It reports a measurement anyone could check."
+          "Does the first blank give a purpose, or a time?",
+          "Is the cleaner sand an effect, a contrast or an example?"
+        ]
       },
       {
         "type": "choose",
-        "say": "The filtrate read row 5, and tap water read row 6. Which conclusion follows from the data?",
+        "say": "Which results sentence is precise and has an objective tone?",
         "options": [
-          {"text": "The filtered water is clean and safe to drink."},
-          {"text": "Everyone should build a filter at home."},
-          {"text": "The filter made the water clearer, but it was still cloudier than tap water, and this test did not check for germs or dissolved substances."}
+          {"text": "The smallest readable row improved from row 1 to row 3 after one pass."},
+          {"text": "The water was a disgusting brown at first, but it came out much nicer."},
+          {"text": "The water was clearer after it had been through the filter."},
+          {"text": "Amazingly, the filter worked even better than anyone could have hoped."}
         ],
-        "answer": 2,
+        "answer": 0,
         "hints": [
-          "A conclusion says what the data shows and no more. Did the test measure safety?",
-          "The card measures only how clear the water looks. Which choice stays inside what was measured?"
+          "Which ones tell you how the writer felt?",
+          "Of the rest, which one gives a result that you could check?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The filtrate read row 5, and tap water read row 6. Which conclusion goes no further than the data?",
+        "options": [
+          {"text": "The filter cleaned the water almost completely, so it is nearly safe to drink."},
+          {"text": "The filter made the water clearer, but not as clear as tap water. Safety was not tested."},
+          {"text": "The filter removed the germs, because the water was clearer."},
+          {"text": "The filter failed, because the water did not reach row 6."}
         ],
-        "praise": "Exactly. It reports the result and its limits, so no reader is misled."
+        "answer": 1,
+        "hints": [
+          "What does the readability card measure? What does it not measure?",
+          "Which ones say something about germs or drinking that nobody tested?"
+        ]
       },
       {
         "type": "done",

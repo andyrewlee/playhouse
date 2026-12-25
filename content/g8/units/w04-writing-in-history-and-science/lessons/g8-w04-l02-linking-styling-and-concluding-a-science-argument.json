@@ -70,7 +70,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read the fact sheet and Jordan's draft together before this game. Keep them nearby, so your child can look back. Your child matches linking words to the relationships they show, picks the formal sentence, catches where the style slips, picks the clause that joins a counterclaim to its answer and picks a conclusion that follows.",
     "screens": [
       {
@@ -80,80 +80,103 @@
       },
       {
         "type": "sort",
-        "say": "Does each word or phrase bring in the other side, or answer it?",
-        "bins": [{"text": "Brings in the other side"}, {"text": "Answers the other side"}],
+        "say": "What job does each linking phrase do?",
+        "bins": [
+          {"text": "Brings in the other side"},
+          {"text": "Answers the other side"},
+          {"text": "Shows a result"},
+          {"text": "Brings in evidence"}
+        ],
         "items": [
-          {"text": "Admittedly", "bin": 0},
-          {"text": "However", "bin": 1},
-          {"text": "Some argue that", "bin": 0},
-          {"text": "Even so", "bin": 1},
+          {"text": "However,", "bin": 1},
+          {"text": "Even so,", "bin": 1},
+          {"text": "As a result,", "bin": 2},
+          {"text": "The fact sheet shows that", "bin": 3},
+          {"text": "According to the Department of Energy,", "bin": 3},
+          {"text": "Admittedly,", "bin": 0},
           {"text": "It is true that", "bin": 0},
-          {"text": "Over the bulb's whole life, though", "bin": 1}
+          {"text": "For this reason,", "bin": 2},
+          {"text": "Some argue that", "bin": 0}
         ],
         "hints": [
-          "Bringing in the other side sounds like admitting something. Answering it sounds like turning back to your claim.",
-          "Admittedly, Some argue that and It is true that admit a point. However, Even so and though turn back."
+          "Put \"an LED costs more at the store\" after it. Does it sound as if you are admitting something?",
+          "Does the phrase turn around, move forward to an effect or point to a source?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which clause best joins the counterclaim to its answer?",
+        "say": "Which sentence makes the relationship between these two facts clear? An LED costs $3 and the old bulb $1. Over 15,000 hours, the LED costs $23.25 in all and the old bulbs $150.",
         "options": [
-          {"text": "An LED costs $3, and it costs $23.25 over 15,000 hours."},
-          {"text": "Even though an LED costs three times as much at the store, it costs far less to own over its life."},
-          {"text": "An LED costs $3. Because it is cheaper to own."}
+          {"text": "An LED costs three times as much at the store, and it costs far less to own."},
+          {"text": "Although an LED costs three times as much at the store, it costs far less to own."},
+          {"text": "Because an LED costs three times as much at the store, it costs far less to own."},
+          {"text": "An LED costs three times as much at the store; for example, it costs far less to own."}
         ],
         "answer": 1,
         "hints": [
-          "The two ideas pull in different directions: more expensive to buy, cheaper to own. Which joining words show that?",
-          "And just adds. One choice leaves a broken sentence. Which one uses a clause that shows a contrast?"
-        ],
-        "praise": "Yes. Even though tells the reader the counterclaim is true but your point outweighs it."
+          "Do the two facts pull the same way, or in opposite ways?",
+          "Does the high price cause the savings? Is one fact an example of the other?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence is in a formal style?",
+        "say": "Which linking word doesn't match its sentence?",
         "options": [
-          {"text": "LEDs are way better, honestly."},
-          {"text": "LED bulbs use at least 75 percent less energy than incandescent bulbs, according to the U.S. Department of Energy."},
-          {"text": "Anyone who still buys old bulbs is clueless."}
-        ],
-        "answer": 1,
-        "hints": [
-          "Formal style uses exact words and numbers, with no slang and no insults.",
-          "Way better and honestly are slang. Clueless is an insult. Which one would a science fair judge take seriously?"
-        ],
-        "praise": "Right. Exact numbers and a named source, with no slang or insults."
-      },
-      {
-        "type": "choose",
-        "say": "A draft starts formally. Which later sentence breaks the formal style it set up?",
-        "options": [
-          {"text": "Bulbs labeled warm white give a yellowish light."},
-          {"text": "Over 15,000 hours, the incandescent bulbs and their electricity cost $150."},
-          {"text": "And seriously, my grandma's complaint about the light is so dumb."}
+          {"text": "LEDs waste little energy as heat. As a result, they stay much cooler."},
+          {"text": "Some people dislike bluish light. However, warm white bulbs are sold, too."},
+          {"text": "LEDs use far less electricity. However, they also last much longer."},
+          {"text": "Many homes still have old bulbs. For example, our hall lamp has one."}
         ],
         "answer": 2,
         "hints": [
-          "Maintaining a formal style means every sentence matches the first, all the way to the end.",
-          "Look for slang or an insult. Which one would sound wrong read by a news anchor?"
-        ],
-        "praise": "Good catch. Seriously and so dumb slip back into casual talk and insult the other side."
+          "For each pair, is the second sentence an effect, an example, a contrast or one more reason?",
+          "In which pair do both sentences praise the same thing?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which concluding sentence follows from and supports the LED argument?",
+        "say": "A paragraph is written in a formal style. Which sentence breaks it?",
         "options": [
-          {"text": "Because LEDs cost far less to own and come in warm colors, our family should replace its bulbs, starting with the lamps we use most."},
-          {"text": "Also, solar panels are awesome and everyone should get them."},
-          {"text": "Light bulbs have been around for a long time."}
+          {"text": "Bulbs labeled \"warm white\" give a yellowish light."},
+          {"text": "The higher price is a reasonable concern for many families."},
+          {"text": "Plus, you'd have to be pretty careless to keep the old ones."},
+          {"text": "One LED lasts about as long as 15 incandescent bulbs."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Read each one in a news anchor's voice. Which one sounds like talk between friends?",
+          "Which one attacks a person and not an idea?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which ending follows from the LED argument and supports it?",
+        "options": [
+          {"text": "LEDs cost less to own and suit any room, so we should start with our five busiest lamps."},
+          {"text": "In conclusion, families should also think about putting solar panels on the roof."},
+          {"text": "In the end, everyone has to decide for themselves which light bulb they like."},
+          {"text": "LEDs are better. Therefore, for all these reasons, LEDs are better."}
         ],
         "answer": 0,
         "hints": [
-          "A conclusion pulls together what the argument proved. It doesn't start a new topic.",
-          "Solar panels and the history of bulbs were never proved in the argument. Which choice sums up the reasons and gives a next step?"
+          "Which ones repeat the claim, drop it or start a topic that was never proved?",
+          "Which one adds up the reasons and says what to do next?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these sentences in the order that makes a clear paragraph. Let the linking words guide you.",
+        "items": [
+          {"text": "The main reason to switch is the cost of electricity."},
+          {"text": "According to the fact sheet, one LED uses 135 kilowatt-hours, and the old bulbs use 900."},
+          {"text": "Admittedly, an LED costs more at the store."},
+          {"text": "However, that extra $2 is soon repaid by lower bills."},
+          {"text": "For these reasons, the LED is the better bargain."}
         ],
-        "praise": "Exactly. It restates the claim, sums up the reasons and ends with a step that follows from them."
+        "hints": [
+          "Which sentence states the reason that the others explain?",
+          "\"However, that extra $2\" answers something. What must the reader have heard already?"
+        ]
       },
       {
         "type": "done",
