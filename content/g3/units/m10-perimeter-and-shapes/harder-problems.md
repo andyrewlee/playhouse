@@ -50,7 +50,7 @@ With a notch in the middle of a side, you lose 2 inches from that side, but the 
 
 Four tables can't do it. One table has 4 seats, and each new table adds at most 2 (it brings 3 new sides and covers 1). So 4 tables have at most 4 + 2 + 2 + 2 = 10 seats.
 
-For the most, draw the smallest rectangle that your shape fits inside. With 12 seats, its length and width add up to 6 or less. The biggest rectangle like that is 3 by 3, which holds 9 tables.
+For the most, draw the smallest rectangle that your shape fits inside. Every row of it has a seat at its left end and one at its right end. Every column has a seat at the top and one at the bottom. So each row and each column uses at least 2 seats, and with 12 seats there can be only 6 rows and columns together. The biggest rectangle like that is 3 by 3, which holds 9 tables.
 
 **What good thinking sounds like:** "It's the outside that counts, not how many tables." Let your child push real squares of paper around. For the most, it's fine to say "I tried lots and couldn't beat 9".
 

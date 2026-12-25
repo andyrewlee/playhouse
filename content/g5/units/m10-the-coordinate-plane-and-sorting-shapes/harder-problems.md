@@ -44,6 +44,8 @@ C. If all four sides of a shape are equal, it is a square.
 
 For the last one, the middle of the square is (6, 4), the middle of the line. The other two corners are 2 units above and below it, just as (4, 4) and (8, 4) are 2 units to its left and right.
 
+There can't be any more. Two corners of a square are either at the ends of one side or across from each other, and these are all the squares of both kinds.
+
 **What good thinking sounds like:** "Do they have to be next to each other?" The third square is the prize. If your child stops at two, just say, "There is one more," and wait. If the tilted square looks odd, turn the paper.
 
 ### 2. The number of ways to walk

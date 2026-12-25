@@ -44,7 +44,7 @@ Now use your grid to make another one with the numbers −1.5, −1, −0.5, 0, 
 
 1 to 6 add up to 21. The + side and the − side would each need half of 21, and that isn't a whole number. So it can't be done.
 
-1 to 7 add up to 28, 1 to 11 add up to 66 and 1 to 12 add up to 78. Those are even, and they can be done, for example 1 + 2 − 3 + 4 − 5 − 6 + 7 = 0. 1 to 9 add up to 45 and 1 to 10 to 55. Those are odd, so they can't be done.
+1 to 7 add up to 28, 1 to 11 add up to 66 and 1 to 12 add up to 78. Those are even, and they can be done, for example 1 + 2 − 3 + 4 − 5 − 6 + 7 = 0. For 1 to 11, each side needs 33: put + on 3, 9, 10 and 11, and − on the rest. For 1 to 12, each side needs 39: put + on 6, 10, 11 and 12. 1 to 9 add up to 45 and 1 to 10 to 55. Those are odd, so they can't be done.
 
 **What good thinking sounds like:** "I tried for ages, so maybe it's impossible, and now I want to know why." Failing isn't a proof. The half of 21 is. Praise the change from trying to asking why.
 

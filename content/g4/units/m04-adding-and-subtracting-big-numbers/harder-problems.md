@@ -50,7 +50,7 @@ The ones column has the digit four times, and it ends in 4. 4 × 1 = 4 and 4 × 
 
 The thousands digits must be next to each other, such as 5 and 4. Then the bigger number should be only just over 5,000, so give it the smallest digits left: 123. The smaller number should be almost 5,000, so give it the biggest digits left: 876.
 
-Using 4 and 5 for the thousands leaves 1, 2, 3 and 6, 7, 8 for the rest, and that is best. With 2 and 1 in the thousands, for example, you would get 2,345 - 1,876 = 469.
+Using 4 and 5 for the thousands leaves 1, 2, 3 and 6, 7, 8 for the rest, and that is best. Any other neighbors use up one of those six digits. 4 and 3 come close: 4,125 - 3,876 = 249. So do 6 and 5: 6,123 - 5,874 = 249. With 2 and 1 you would get 2,345 - 1,876 = 469.
 
 **What good thinking sounds like:** "One number wants to be just over and the other just under." The first try won't be the best. Praise each time your child beats their own record and can say what changed.
 

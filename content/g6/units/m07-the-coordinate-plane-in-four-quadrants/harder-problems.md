@@ -40,7 +40,7 @@ How can you be sure that the corners are really right angles and the sides are r
 
 For 10 blocks there are 4 on the axes and 9 in each quadrant: 4 + 36 = 40. It is always 4 times the number of blocks.
 
-You can meet at (3, 1) or (3, −1). To be 4 from both, you must be 3 across from each, and 1 up or down.
+You can meet at (3, 1) or (3, −1). You both go the same distance up or down, so you must both go the same distance across too. The homes are 6 apart, so that is 3 each, and 1 is left for up or down.
 
 **What good thinking sounds like:** "The two distances, across and up, have to add to 4." Look for an ordered list in one quadrant, and then mirrors for the other three.
 

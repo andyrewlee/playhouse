@@ -62,6 +62,6 @@ To make your own puzzle, pick the two numbers first, then add them and take one 
 
 **Answer:** One box gets 30 and 25. The other gets 14, 19 and 22. Both make 55, because there are 110 shells in all, and half of 110 is 55.
 
-For the new bag, any odd number works, such as 7. Then the total is odd, and an odd number of shells can't make two equal boxes.
+For the new bag, any odd number works, such as 7. Then the total is odd, and an odd number of shells can't make two equal boxes. A giant bag with more than 110 shells works too, because it holds more than all the others put together. Many even numbers work as well, such as 2, but then you have to try every way to be sure.
 
 **What good thinking sounds like:** "I found out what each box needs before I moved anything." Trying bags at random can work too. Afterward, ask how the total could have helped.

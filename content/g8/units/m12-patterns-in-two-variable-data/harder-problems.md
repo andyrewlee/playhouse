@@ -46,7 +46,7 @@ How could you test whether A really causes B?
 
 All together: A had 39 of 110, about 35%. B had 82 of 110, about 75%. Camp B looks far better!
 
-Both are true. Camp A mostly took beginners, who find it hard to pass. Camp B mostly took children who could nearly swim already. The totals show who came, not how well they were taught. Whichever kind your child is, Camp A did better, so the numbers point to Camp A.
+Both are true. Camp A mostly took beginners, who find it hard to pass. Camp B mostly took children who could nearly swim already. The totals show who came, not how well they were taught. Whichever kind your child is, Camp A did better, so the numbers point to Camp A. Two of the four groups had only 10 children, though, so this is a good clue and not a proof.
 
 **What good thinking sounds like:** "It depends on who was in each group." This happens with real hospitals and schools too. When you see one percent for a mixed group, ask who is in it.
 

@@ -74,10 +74,10 @@ Ben's test passes x = 1, 2, 3 with y = 3, 6, 10. One pair isn't enough. Repair: 
 - **Hint 2:** Look at y + z. What do you multiply x by to get it?
 - **Hint 3:** For y × z, what happens when x doubles?
 
-**Answer:** y + z = 3x + 5x = 8x, so it is proportional with constant 8. y − z = −2x is too, with constant −2. For any constants a and b, ax + bx = (a + b)x.
+**Answer:** y + z = 3x + 5x = 8x, so it is proportional with constant 8. y − z = −2x is too, with constant −2. For any constants a and b, ax + bx = (a + b)x and ax − bx = (a − b)x.
 
 y × z isn't. 3x × 5x is 15 times x times x. For x = 1, 2, 3 it is 15, 60, 135. When x doubles, both parts double, so the product is 4 times as big.
 
-A real one for the sum: apples at $3 a pound and nuts at $5 a pound, x pounds of each. The total cost is $8 for each x. For the product: a rectangle 3x by 5x. Its area isn't proportional to x.
+A real one for the sum: apples at $3 a pound and nuts at $5 a pound, x pounds of each. The total cost is 8x dollars. For the difference: one person saves $3 a week and another saves $5. After x weeks they are 2x dollars apart. For the product: a rectangle 3x by 5x. Its area isn't proportional to x.
 
 **What good thinking sounds like:** "Doubling happens twice when I multiply." This is why area grows faster than length. Ask your child to say what happens when x is tripled.

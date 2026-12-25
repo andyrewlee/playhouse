@@ -26,7 +26,7 @@ A tank has a flat bottom 10 inches by 8 inches, and it is 15 inches tall. The wa
 
 A solid brick, 8 by 5 by 4 inches, is laid flat on the bottom, so the water covers it. How deep is the water now?
 
-More bricks like it go in, all lying flat. How many can go in before water spills over the top? How much water spills when the next one goes in?
+More bricks like it go in, all lying flat. Counting the first one, how many can go in before water spills over the top? How much water spills when the next one goes in?
 
 ## Hints and answers
 
@@ -62,6 +62,6 @@ The least is 2 by 3 by 5: two faces of 6, two of 10 and two of 15 make 12 + 20 +
 
 **Answer:** The brick is 8 × 5 × 4 = 160 cubic inches. The bottom is 10 × 8 = 80 square inches, and 160 ÷ 80 = 2. So the water rises 2 inches, to 8 inches deep.
 
-At the start, 15 - 6 = 9 inches are empty. Each brick lifts the water 2 inches, so 4 bricks lift it to 14 inches and nothing spills. The fifth would lift it to 16 inches, which is 1 inch too high. So 1 × 80 = 80 cubic inches of water spill.
+At the start, 15 - 6 = 9 inches are empty. Each brick lifts the water 2 inches, so 4 bricks, with the first one counted, lift it to 14 inches and nothing spills. The fifth would lift it to 16 inches, which is 1 inch too high. So 1 × 80 = 80 cubic inches of water spill.
 
 **What good thinking sounds like:** "The water has to go somewhere, and the only way is up." If your child is unsure, put a stone in a glass of water and mark the level before and after. That is good science too.

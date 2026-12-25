@@ -66,7 +66,7 @@ The smallest that the biggest can be: share the 6 above among as many numbers as
 - **Hint 2:** What does somebody who reads the ad think they will be paid?
 - **Hint 3:** For the sixth person, what happens to a balance point if you put a new weight right on it?
 
-**Answer:** The mean is $300,000 ÷ 5 = $60,000, so it's true. But nobody is paid anything near that. Four of the five are paid $36,000 or less. A fair sentence is "Half of our workers are paid $34,000 or more" or "Most of our workers are paid from $30,000 to $36,000."
+**Answer:** The mean is $300,000 ÷ 5 = $60,000, so it's true. But nobody is paid anything near that. Four of the five are paid $36,000 or less. A fair sentence is "The worker in the middle is paid $34,000" or "Most of our workers are paid from $30,000 to $36,000."
 
 The mean stays at $60,000: the total is $360,000 for 6 people. The median changes. In order, the middle two are $34,000 and $36,000, so it is $35,000.
 

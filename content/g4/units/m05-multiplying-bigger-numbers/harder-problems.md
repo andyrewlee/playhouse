@@ -56,7 +56,7 @@ Draw 20 rows of 20. Take off the last row, which is 20 squares. Now there are 19
 
 The single digit can't be 1, because then the answer would be the same two digits again. If 5 were in the ones place of either number, the answer would end in 5 or 0. 5 is used and there is no 0. So 5 is in the tens place or in the answer.
 
-From there, try them in order. 54 × 3 = 162 uses 1, 2, 3, 4, 5 and 6 once each. Others come close: 51 × 6 = 306 has a 0 and uses 6 twice.
+From there, try them in order. 54 × 3 = 162 uses 1, 2, 3, 4, 5 and 6 once each. Others come close: 51 × 6 = 306 has a 0 and uses 6 twice. (We checked every way to place the six cards, and no other one works. Your child doesn't have to.)
 
 **What good thinking sounds like:** "I can cross out lots of them before I start." Your child will need patience. If they're stuck for long, tell them that the 5 is in the tens place.
 

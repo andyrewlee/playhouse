@@ -42,7 +42,7 @@ If you fold three times and punch twice, how many holes will there be? Is there 
 
 Four lines can have 0, 1, 3, 4, 5 or 6. All parallel: 0. All through one point: 1. Three parallel and one across: 3. Two pairs of parallel lines, or three through one point and one more across them: 4. Two parallel lines and two others that cross somewhere else: 5. No two parallel and no three through one point: 6.
 
-2 can't be done with four lines. Two parallel lines and a third across them make 2 points. To add no new point, the fourth line would have to go through both of those, and then it would be the third line again. If no two lines are parallel, you get 1 point or at least 4.
+2 can't be done with four lines. Two parallel lines and a third across them make 2 points. To add no new point, the fourth line would have to go through both of those, and then it would be the third line again. (If it is parallel to the first two, it crosses the third line at a new point.) So with parallel lines you get 0 or at least 3. If no two lines are parallel, you get 1 point or at least 4.
 
 **What good thinking sounds like:** "If they're parallel, they don't cross, and if they share a point, it only counts once." If your child can't prove that 2 is impossible, that's fine. Trying hard and failing in every way they can think of is what mathematicians do first.
 

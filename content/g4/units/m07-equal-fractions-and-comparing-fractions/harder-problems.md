@@ -66,4 +66,4 @@ Fourths: 1/4 is too small and 2/4 is a half. Sixths: 2/6 is 1/3 and 3/6 is 1/2, 
 
 One third of 12 is 4 inches, so 2/3 is 8 inches. That is half of Jo's ribbon, so hers is 16 inches.
 
-**What good thinking sounds like:** "It's less of hers, so hers must be bigger." Many children say Kim, because 2/3 is more than 1/2. The question to ask is "2/3 of what?"
+**What good thinking sounds like:** "It's a smaller part of Jo's ribbon, so Jo's whole ribbon must be longer." Many children say Kim, because 2/3 is more than 1/2. The question to ask is "2/3 of what?"

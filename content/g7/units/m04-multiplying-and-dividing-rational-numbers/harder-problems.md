@@ -44,7 +44,7 @@ Explain why the decimal for 1/7 had to start repeating, and why the part that re
 
 The greatest sum is 12, from 12, 1 and −1. The smallest is −14, from −12, −1 and −1. A sum of 1 comes from −3, 2 and 2.
 
-No number can be farther from 0 than 12, because all three are factors of 12. If one is 12, the other two multiply to −1, so they are 1 and −1. If the biggest is 6 or less, the sum can't reach 12. For the smallest: with one negative, −12, 1 and 1 give −10. With three negatives, −12, −1 and −1 give −14.
+To be sure, forget the signs for a moment. Three whole numbers that multiply to 12 can only be 12, 1, 1 or 6, 2, 1 or 4, 3, 1 or 3, 2, 2. For the greatest sum, make only the smallest one negative: 12 + 1 − 1 = 12, 6 + 2 − 1 = 7, 4 + 3 − 1 = 6 and 3 + 2 − 2 = 3. For the smallest sum, make all three negative: −14, −9, −8 and −7. So nothing beats 12 and −14.
 
 **What good thinking sounds like:** "Three negatives works too." Many children forget it. An ordered list, first with one negative and then with three, settles everything.
 
@@ -74,6 +74,6 @@ At x = −1 there are ties: x and 1/x are both −1, and x² and −x are both 1
 
 3/11 = 0.272727... repeats every 2. 100 is even, so it is the second one: 7. 5/12 = 0.41666..., and every digit after the second is 6, so it is 6.
 
-In the long division by 7, every remainder is less than 7, and it is never 0. So there are only 6 possible remainders: 1 to 6. After at most 6 steps, one must come back. Then the same steps follow, and the digits repeat.
+In the long division by 7, every remainder is less than 7. It is never 0, because then 7 would divide 10, 100, 1,000 or another power of 10, and those have no prime factors except 2 and 5. So there are only 6 possible remainders: 1 to 6. After at most 6 steps, one must come back. Then the same steps follow, and the digits repeat.
 
 **What good thinking sounds like:** "There are only so many remainders, so it has to come back." The remainder is the star here, twice: once in the division by 7, and once in the division by 6.

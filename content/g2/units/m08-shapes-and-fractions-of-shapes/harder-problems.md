@@ -36,7 +36,7 @@ Find a way to cut it into two halves that are the same shape, but not with a str
 
 **Answer:** 8 triangles, or 4 triangles and 3 quadrilaterals, or 6 quadrilaterals.
 
-4 triangles use 12 straws, and so do 3 quadrilaterals. So you can always trade 4 triangles for 3 quadrilaterals. Start with 8 triangles, trade once, then trade again.
+4 triangles use 12 straws, and so do 3 quadrilaterals. So you can always trade 4 triangles for 3 quadrilaterals. Start with 8 triangles, trade once, then trade again. You have to break 4 triangles at a time. If you break only 1, 2 or 3, you have 3, 6 or 9 straws, and you can't make quadrilaterals from those with none left over.
 
 **What good thinking sounds like:** "I can swap these for those and use the same straws." Toothpicks or pencil lines work just as well as straws.
 
