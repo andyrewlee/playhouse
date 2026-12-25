@@ -100,7 +100,7 @@ On day 2, your child rereads the book to you and plays Race for the Tan Hat (bel
 ## If your child needs more support
 
 - Echo read: you read a page, pointing, then your child reads the same page.
-- Read the book together at the same time before your child reads it alone.
+- A first book is a lot of sounding out. If they tire, stop after page 4 and read the rest to them. Tomorrow they start at page 5.
 - Cover the rest of the page with a card so only the line your child is reading shows.
 
 ## If your child is ready for more

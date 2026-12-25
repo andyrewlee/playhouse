@@ -65,9 +65,9 @@ Five minutes. Put a cracker, a grape cut in quarters lengthwise and a banana sli
 
 ### Step 5. Read: sound flash (3 min)
 
-**Do:** Flash the consonant cards one at a time, mixing in your child's 4 or 5 "not yet" letters. A card they get right goes in their pile; a miss goes in yours. At the end, count both piles.
+**Do:** Flash the consonant cards one at a time, mixing in your child's 4 or 5 "not yet" letters. A card they get right goes in their pile. On a miss, say the sound together and slide the card back in for another try. Stop after 3 minutes and count their pile.
 
-> **Say:** “What sound does this letter make? Right ones go in your pile. Let's see whose pile wins.”
+> **Say:** “What sound does this letter make? Right ones go in your pile. Let's see how big it gets.”
 
 **Your child says or does:** "/fff/, /b/, aitch." If they say a letter name ("aitch" for h), smile: "That's its name. What does it say?" Keywords for tricky ones: /h/ hat, /w/ web, /y/ yarn, /j/ jam. For c and g, the hard sounds first: cat, goat. Two letters make two sounds at once: q says /kw/ as in queen, and x says /ks/, as at the end of fox.
 
