@@ -70,13 +70,13 @@
     "screens": [
       {
         "type": "show",
-        "say": "P. {sound:p}. Pig!",
+        "say": "P is for pig!",
         "hints": [
           "Let's look again.",
           "P has a tall line and a bump.",
-          "P, {sound:p}, pig. Say it with me!"
+          "P is for pig. Say it with me!"
         ],
-        "praise": "P, {sound:p}, pig!",
+        "praise": "P, pig!",
         "parentCard": "Say the routine with your child: P, /p/, pig.",
         "show": [{"letter": "P"}, {"picture": "pig"}]
       },
@@ -95,13 +95,13 @@
       },
       {
         "type": "show",
-        "say": "I. {sound:i}. Itch, itch!",
+        "say": "I is for itch. Itch, itch!",
         "hints": [
           "Let's watch again.",
           "I is a tall line with a hat.",
-          "I, {sound:i}, itch. Scratch your arm!"
+          "I is for itch. Scratch your arm!"
         ],
-        "praise": "I, {sound:i}, itch!",
+        "praise": "I, itch!",
         "parentCard": "Scratch your arms together for /i/. Then tap Next.",
         "show": {"letter": "I"}
       },
@@ -136,7 +136,7 @@
         "say": "What letter is this? Tell your grown-up.",
         "hints": [
           "Look again. Tall line, little bump.",
-          "It's in pig. P, {sound:p}, pig.",
+          "Pig starts with it. What is its name?",
           "It's P. Say P!"
         ],
         "praise": "P! You named the letter.",

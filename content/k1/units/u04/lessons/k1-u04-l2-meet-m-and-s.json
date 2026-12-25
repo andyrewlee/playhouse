@@ -59,10 +59,10 @@
     "screens": [
       {
         "type": "show",
-        "say": "M, {sound:m}, moon. S, {sound:s}, sun.",
+        "say": "M, mmm, moon. S, sss, sun.",
         "hints": [
-          "Watch again. M, {sound:m}, moon.",
-          "S, {sound:s}, sun.",
+          "Watch again. M, mmm, moon.",
+          "S, sss, sun.",
           "M and S. Two new letter friends!"
         ],
         "praise": "You met M and S!",
@@ -103,7 +103,7 @@
           "It has two pointy tops.",
           "This is M. You say M."
         ],
-        "praise": "You said M! M, {sound:m}, moon.",
+        "praise": "You said M! M, mmm, moon.",
         "parentCard": "Listen for the name M. If they say mmm, smile and say its name.",
         "show": {"letter": "M"}
       },

@@ -70,20 +70,20 @@
     "screens": [
       {
         "type": "choose",
-        "say": "S, {sound:s}, sun. Tap the S.",
+        "say": "S, sss, sun. Tap the S.",
         "hints": [
           "Hmm, let's look again.",
           "S curves like a snake. Which one is curvy?",
           "This one is S. Tap S."
         ],
-        "praise": "You found S. S, {sound:s}, sun.",
+        "praise": "You found S. S, sss, sun.",
         "parentCard": "Hold up the S card. Ask: Do they look the same?",
         "options": [{"letter": "S"}, {"letter": "T"}],
         "answer": 0
       },
       {
         "type": "choose",
-        "say": "M, {sound:m}, moon. Tap the M.",
+        "say": "M, mmm, moon. Tap the M.",
         "hints": [
           "Hmm, let's look again.",
           "M has two tall mountains. Which one?",

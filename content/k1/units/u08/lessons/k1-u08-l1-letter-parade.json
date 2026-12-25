@@ -79,7 +79,7 @@
       },
       {
         "type": "choose",
-        "say": "Tap the M. M, {sound:m}, moon.",
+        "say": "Tap the M. M, mmm, moon.",
         "hints": [
           "Hmm, let's look again.",
           "M has two pointy hills. Which one?",
@@ -96,7 +96,7 @@
         "hints": [
           "Let's look again. What letter is this?",
           "Is it S or A?",
-          "This is S, {sound:s}, sun. You say S."
+          "This is S. S, sss, sun. You say S."
         ],
         "praise": "You said S. S is curvy like a snake.",
         "parentCard": "Cheer when your child says the name. Needs help? Say it together: S.",
@@ -104,7 +104,7 @@
       },
       {
         "type": "choose",
-        "say": "Tap the P. P, {sound:p}, pig.",
+        "say": "Tap the P. P is for pig.",
         "hints": [
           "Hmm, let's look again.",
           "P is a tall line with a bump. Which one?",

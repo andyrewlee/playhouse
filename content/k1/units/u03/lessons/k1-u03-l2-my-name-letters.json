@@ -70,8 +70,8 @@
     "screens": [
       {
         "type": "show",
-        "say": "This is your letter. Your name starts with it. It says {sound:first}.",
-        "praise": "That's your letter: its name, its sound, its word.",
+        "say": "This is your letter. Your name starts with it.",
+        "praise": "That's your letter. It starts your name.",
         "parentCard": "Say the name, sound and keyword with your child once.",
         "show": [{"picture": "letter-first-initial"}, {"text": "{{child_name}}"}]
       },

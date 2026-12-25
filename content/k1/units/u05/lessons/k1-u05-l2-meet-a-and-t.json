@@ -68,14 +68,14 @@
     "screens": [
       {
         "type": "show",
-        "say": "A, {sound:a}, apple. T, {sound:t}, tiger.",
+        "say": "A is for apple. T is for tiger.",
         "hints": [
           "Watch and listen again.",
-          "A, {sound:a}, apple. Say A.",
-          "T, {sound:t}, tiger. Say T."
+          "A is for apple. Say A.",
+          "T is for tiger. Say T."
         ],
-        "praise": "You met A and T, and heard their sounds.",
-        "parentCard": "Hold up each card as the app says it. No need to repeat the sounds.",
+        "praise": "You met A and T!",
+        "parentCard": "Hold up each card as the app says it. Then you say its sound: /a/, apple. /t/, tiger.",
         "show": [{"letter": "A"}, {"picture": "apple"}, {"letter": "T"}, {"picture": "tiger"}]
       },
       {
@@ -109,7 +109,7 @@
         "say": "What letter is this?",
         "hints": [
           "Let's look again. What letter?",
-          "It has a tall line and a hat. T, {sound:t}...",
+          "It has a tall line and a hat. Tiger starts with it.",
           "It's T. Say T!"
         ],
         "praise": "You said T. You know its name!",
