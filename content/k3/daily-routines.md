@@ -12,7 +12,7 @@ Two rules hold for every routine:
 | Routine | When | Minutes | You need |
 |---|---|---|---|
 | 1. Review box warm-up | Every lesson day, first thing | 3 | Index cards, a shoe box, 7 dividers |
-| 2. Counting routine | Every day, right after the review box | 2 | Hundred chart (k3-pr-hundred-chart) |
+| 2. Counting routine (with facts within 5 from week 21) | Every day, right after the review box | 2 | Hundred chart (k3-pr-hundred-chart) |
 | 3. Handwriting | 4 to 5 days a week | 10 | k3-pr-handwriting, k3-pr-number-writing, k3-pr-writing-paper, a short pencil |
 | 4. Read my book | Every day | 5 | Your child's decodable books (k3-pr-decodable-books) in a basket |
 | 5. Read-aloud | Every day | 15 to 20 | A rich picture book or nonfiction book |
@@ -78,6 +78,14 @@ Two rules hold for every routine:
 3. **Count by tens (30 seconds).** Point down the right-hand column: 10, 20, 30... Then do it again with a move: jump, clap or stomp on each ten.
 4. **One tricky spot (15 seconds).** Ask the decade change your child finds hardest: "What comes after 39?" If they stall, point to the next row and say it together.
 5. **Fade the chart.** Once your child counts this week's range on their own, cover the chart with a towel for step 2 and use it only to check.
+
+### From week 21: facts within 5, Tuesday and Thursday (45 seconds, in place of steps 3 and 4)
+
+Your child learns to add within 5 in week 20 (k3-m06-l06) and to take away within 5 in week 24 (k3-m07-l06). Knowing these quickly is a Kindergarten standard (K.OA.A.5), and it takes months of short practice.
+
+1. **Ask four facts out loud.** Weeks 21 to 24, adding only: 2 + 1, 4 + 1, 3 + 2, 0 + 4. From week 25, mix in taking away: 5 - 2, 4 - 1, 3 - 3. Change the numbers each time, and never go past 5.
+2. **Wait 3 seconds.** If your child is stuck, they show it on their fingers and say the whole fact: "3 and 2 make 5."
+3. **Ask about one of them:** "How did you know?" There is no timer and no race.
 
 ### How it grows
 
