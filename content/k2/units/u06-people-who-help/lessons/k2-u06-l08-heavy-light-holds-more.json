@@ -63,7 +63,7 @@
       },
       {
         "type": "picture_choice_row",
-        "prompt": "Big doesn't always mean heavy! Circle the heavier one.",
+        "prompt": "A real balloon is bigger than a potato. Which is heavier? Circle it.",
         "pictures": ["balloon", "potato"],
         "answer": ["potato"]
       },

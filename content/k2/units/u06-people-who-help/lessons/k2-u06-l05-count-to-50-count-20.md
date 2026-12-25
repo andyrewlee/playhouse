@@ -83,7 +83,7 @@ Kindergarten asks children to count to 100 (K.CC.1) and to count up to 20 things
 **Climb to 50 and the Farmer's Egg Hunt (about 10 minutes).**
 1. **Climb to 50:** Walk, hop or crawl along the number path from 1 to 50, saying each number you land on. Stop at 10, 20, 30 and 40 for a "fire station break" (a quick stretch).
 2. **Farmer's Egg Hunt:** Hide 20 "eggs" (balls of paper, plastic eggs, or blocks) around one room. **Say:** "The farmer's hens laid eggs everywhere! Find them and put each one in the carton."
-   Your child fills two ten frames (or an egg carton plus 8 more). **Say:** "How many eggs did we find?" Count together and check: "Two full cartons... 20!"
+   Your child fills two ten frames (or an egg carton plus 8 more). **Say:** "How many eggs did we find?" Count together and check: "Two full tens... 20!"
 3. If any are missing ("We found 18!"), ask: "How many more do we need to find to make 20?" and count on together as you find them.
 In the app, your child counts muffins and fills a plate with 12 cookies and an egg tray with 10: let them touch each one on the screen the way they slid each cookie on Day 1. On Day 3, play "Number Race to 20" or "Bakery 20" from the unit's Activities.
 

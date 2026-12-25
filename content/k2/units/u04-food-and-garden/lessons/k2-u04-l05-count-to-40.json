@@ -67,7 +67,7 @@
       },
       {
         "type": "count_and_circle",
-        "prompt": "Count the seeds in the row. Circle how many.",
+        "prompt": "Count the seeds. Circle how many.",
         "items": [{"picture": "seed", "count": 13, "choices": [3, 13, 10]}]
       },
       {

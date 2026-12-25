@@ -29,6 +29,7 @@ FONT_REG = os.path.join(FONT_DIR, "Andika-Regular.ttf")
 FONT_BOLD = os.path.join(FONT_DIR, "Andika-Bold.ttf")
 EMOJI_FONT = os.environ.get("K2_EMOJI_FONT", "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf")
 LIBRARY = os.path.join(K2, "assets", "picture-library.json")
+DRAWN = os.path.join(K2, "assets", "pictures")  # <key>.png, used where the emoji shows something else
 CACHE = os.path.join(tempfile.gettempdir(), "k2-emoji-cache")
 
 pdfmetrics.registerFont(TTFont("Andika", FONT_REG))
@@ -66,6 +67,9 @@ def pic_path(key):
     """Return a cached transparent PNG for a picture-library key."""
     if key not in PICTURES:
         raise KeyError("picture key not in picture-library.json: %r" % key)
+    drawn = os.path.join(DRAWN, key + ".png")
+    if os.path.exists(drawn):
+        return drawn
     global _emoji_font
     os.makedirs(CACHE, exist_ok=True)
     safe = "".join(ch if ch.isalnum() else "_" for ch in key)

@@ -109,7 +109,7 @@ Read for 10 to 15 minutes a day outside the lessons. Read the same book about 3 
 >
 > **3.** At the bakery, Chef Zane has 5 warm muffins on a tray. And then Chef Zane gives 2 muffins to Val. "Thank you!" says Val. How many muffins are on the tray now?
 >
-> **4.** At the farm, Farmer Wren carries water for the cows. The big bucket holds more than the little cup, so Farmer Wren uses the bucket. The hens laid lots of eggs. Farmer Wren counts them: 20 eggs, two full cartons!
+> **4.** At the farm, Farmer Wren carries water for the cows. The big bucket holds more than the little cup, so Farmer Wren uses the bucket. The hens laid lots of eggs. Farmer Wren counts them: 20 eggs, two full trays of 10!
 >
 > **5.** Woo-woo! A fire truck zips down the street. A kitten is stuck up a tree! Firefighter Yoli climbs the ladder, up, up, up. Down comes the kitten, safe and sound. The firefighters rescued the kitten!
 >

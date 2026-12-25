@@ -76,7 +76,7 @@
       },
       {
         "type": "count_and_circle",
-        "prompt": "The farmer has two full cartons of eggs. Count them all. Circle how many.",
+        "prompt": "The farmer has two trays of 10 eggs. Count them all. Circle how many.",
         "items": [{"picture": "egg", "count": 20, "choices": [10, 19, 20]}]
       }
     ]

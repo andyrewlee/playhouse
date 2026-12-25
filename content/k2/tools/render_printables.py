@@ -49,6 +49,7 @@ FONT_REG = os.path.join(TOOLS, "fonts", "Andika-Regular.ttf")
 FONT_BOLD = os.path.join(TOOLS, "fonts", "Andika-Bold.ttf")
 EMOJI_FONT = os.environ.get("K2_EMOJI_FONT", "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf")
 PICS = json.load(open(os.path.join(K2, "assets", "picture-library.json"), encoding="utf-8"))
+DRAWN = os.path.join(K2, "assets", "pictures")  # <key>.png, used where the emoji shows something else
 
 pdfmetrics.registerFont(TTFont("Andika", FONT_REG))
 pdfmetrics.registerFont(TTFont("Andika-Bold", FONT_BOLD))
@@ -137,6 +138,11 @@ def pic(key):
     global _emoji_font
     if key not in PICS:
         raise SpecError(f"picture '{key}' is not in assets/picture-library.json")
+    drawn = os.path.join(DRAWN, key + ".png")
+    if os.path.exists(drawn):
+        im = Image.open(drawn).convert("RGBA")
+        _pic_cache[key] = (ImageReader(im), im.width, im.height)
+        return _pic_cache[key]
     if _emoji_font is None:
         _emoji_font = ImageFont.truetype(EMOJI_FONT, 109)
     if len(PICS[key].replace("\ufe0f", "")) > 1 and not features.check("raqm"):

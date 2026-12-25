@@ -3,7 +3,7 @@
 Scripts that check K2 lesson files and turn them into printable PDFs. They need only Python 3 with
 `reportlab` and `Pillow`. Run them with `python3 -I` from any folder.
 Pictures come from the Noto Color Emoji font: set `K2_EMOJI_FONT` to the path of `NotoColorEmoji.ttf` if it is
-not in `/usr/share/fonts/truetype/noto/`, and use the same file for every page so the pictures match. Joined emoji such as the teacher and the doctor also need `fonttools`, unless Pillow has raqm. Paths below are relative to `k2/`.
+not in `/usr/share/fonts/truetype/noto/`, and use the same file for every page so the pictures match. Where the emoji shows something else (a hut for igloo, a sprout for seed), `assets/pictures/<key>.png` is used instead; those two are the app's own drawings from `packages/art`. Joined emoji such as the teacher and the doctor also need `fonttools`, unless Pillow has raqm. Paths below are relative to `k2/`.
 Each lesson is two files, `lessons/<id>-<slug>.json` and the `.md` beside it (see `FORMAT.md` and
 `docs/content-format.md`).
 
