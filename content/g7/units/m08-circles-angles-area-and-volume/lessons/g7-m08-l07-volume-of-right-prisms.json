@@ -104,7 +104,8 @@
       },
       {
         "type": "choose",
-        "say": "A prism has a volume of 54 cubic inches. Its ends are right triangles with legs of 3 inches and 8 inches. How long is it?",
+        "say": "A prism has a volume of 54 cubic inches. Each of its ends is this right triangle. How long is the prism?",
+        "look": {"model": {"kind": "triangle", "right": true, "sides": ["8 in", "3 in", ""]}},
         "options": [{"text": "4 1/2 inches"}, {"text": "2 1/4 inches"}, {"text": "42 inches"}, {"text": "648 inches"}],
         "answer": 0,
         "hints": [

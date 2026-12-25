@@ -92,7 +92,8 @@
       },
       {
         "type": "choose",
-        "say": "In five years otters fell from 100 to 24, and urchins rose from 20 to 160 per square meter. How many times as many urchins were there?",
+        "say": "The table counts sea otters, and the urchins in one square meter. How many times as many urchins were there after five years?",
+        "look": {"model": {"kind": "table", "head": ["Count", "At first", "5 years later"], "rows": [["otters", "100", "24"], ["urchins", "20", "160"]]}},
         "options": [{"text": "4 times"}, {"text": "76 times"}, {"text": "140 times"}, {"text": "8 times"}],
         "answer": 3,
         "hints": [

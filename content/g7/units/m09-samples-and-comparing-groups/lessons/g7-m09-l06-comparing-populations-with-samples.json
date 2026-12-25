@@ -104,8 +104,14 @@
       },
       {
         "type": "choose",
-        "say": "Random samples of battery life. Phone A: Q1 is 9 hours, the median 11, Q3 13. Phone B: Q1 is 10 hours, the median 12, Q3 14. What can you say?",
-        "options": [{"text": "There isn't much evidence of a difference. The gap is a quarter of an IQR."}, {"text": "B lasts longer every time."}, {"text": "B's battery is clearly better, because all three numbers are higher."}, {"text": "You can't compare medians, only means."}],
+        "say": "This table sums up random samples of battery life for two phones. What can you say?",
+        "look": {"model": {"kind": "table", "head": ["Hours", "Q1", "Median", "Q3"], "rows": [["Phone A", "9", "11", "13"], ["Phone B", "10", "12", "14"]]}},
+        "options": [
+          {"text": "There isn't much evidence of a difference. The gap is a quarter of an IQR."},
+          {"text": "B lasts longer every time."},
+          {"text": "B's battery is clearly better, because all three numbers are higher."},
+          {"text": "You can't compare medians, only means."}
+        ],
         "answer": 0,
         "hints": [
           "How far apart are the medians? How long is each box?",

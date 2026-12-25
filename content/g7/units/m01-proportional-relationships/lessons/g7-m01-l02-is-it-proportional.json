@@ -79,13 +79,18 @@
       {
         "type": "show",
         "say": "Two quantities are proportional when y divided by x is the same in every row. On a graph, that makes a straight line through (0, 0).",
-        "look": {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 0, "y": 0}, {"x": 2, "y": 5}, {"x": 4, "y": 10}]}},
+        "look": {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 0, "y": 0}, {"x": 2, "y": 5}, {"x": 4, "y": 10}], "join": "path"}},
         "show": [{"text": "x: 2, 4, 6"}, {"text": "y: 5, 10, 15"}, {"text": "y ÷ x is always 2.5"}]
       },
       {
         "type": "choose",
         "say": "Which table shows a proportional relationship?",
-        "options": [{"text": "x: 4, 6, 10 and y: 6, 9, 15"}, {"text": "x: 1, 2, 3 and y: 5, 8, 11"}, {"text": "x: 2, 4, 6 and y: 3, 6, 10"}, {"text": "x: 1, 2, 3 and y: 1, 4, 9"}],
+        "options": [
+          {"model": {"kind": "table", "head": ["x", "4", "6", "10"], "rows": [["y", "6", "9", "15"]]}},
+          {"model": {"kind": "table", "head": ["x", "1", "2", "3"], "rows": [["y", "5", "8", "11"]]}},
+          {"model": {"kind": "table", "head": ["x", "2", "4", "6"], "rows": [["y", "3", "6", "10"]]}},
+          {"model": {"kind": "table", "head": ["x", "1", "2", "3"], "rows": [["y", "1", "4", "9"]]}}
+        ],
         "answer": 0,
         "hints": [
           "Which tables go up by a steady amount? Is that enough to be proportional?",
@@ -130,7 +135,8 @@
       },
       {
         "type": "choose",
-        "say": "A table is proportional. When x is 6, y is 15. When x is 10, what must y be?",
+        "say": "This table is proportional. What must the missing number be?",
+        "look": {"model": {"kind": "table", "head": ["x", "6", "10"], "rows": [["y", "15", "?"]]}},
         "options": [{"text": "19"}, {"text": "25"}, {"text": "24"}, {"text": "4"}],
         "answer": 1,
         "hints": [
@@ -140,8 +146,14 @@
       },
       {
         "type": "choose",
-        "say": "Maya checks two rows of a table: 4 ÷ 1 = 4 and 8 ÷ 2 = 4. She says the table is proportional. The third row is x = 3, y = 13. What should you tell her?",
-        "options": [{"text": "She has to check every row, and the third one breaks the pattern."}, {"text": "She is right, because two rows are enough."}, {"text": "She is right, because y keeps growing."}, {"text": "She should have divided x by y instead."}],
+        "say": "Maya checks the first two rows: 4 ÷ 1 = 4 and 8 ÷ 2 = 4. She says the table is proportional. What should you tell her?",
+        "look": {"model": {"kind": "table", "head": ["x", "y"], "rows": [["1", "4"], ["2", "8"], ["3", "13"]]}},
+        "options": [
+          {"text": "She has to check every row, and the third one breaks the pattern."},
+          {"text": "She is right, because two rows are enough."},
+          {"text": "She is right, because y keeps growing."},
+          {"text": "She should have divided x by y instead."}
+        ],
         "answer": 0,
         "hints": [
           "What would y have to be in the third row to match the first two?",

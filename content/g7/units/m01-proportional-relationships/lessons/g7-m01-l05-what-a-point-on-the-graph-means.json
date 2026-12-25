@@ -80,8 +80,8 @@
       {"type": "show", "say": "Each point on a proportional graph is a pair of amounts that go together. The point (0, 0) means none of one goes with none of the other, and the point (1, r) shows the unit rate r.", "show": [{"text": "(0, 0)"}, {"text": "(1, r)"}, {"text": "(x, y)"}]},
       {
         "type": "choose",
-        "say": "This graph has pounds of strawberries going across and cost in dollars going up. Its line goes through (0, 0) and (3, 12). What does the point (3, 12) mean?",
-        "look": {"model": {"kind": "coordinate-plane", "max": 12, "points": [{"x": 0, "y": 0}, {"x": 3, "y": 12}]}},
+        "say": "What does the point (3, 12) on this graph mean?",
+        "look": {"model": {"kind": "scatter", "x": {"name": "pounds of strawberries", "max": 5, "step": 1}, "y": {"name": "cost in dollars", "max": 20, "step": 4}, "points": [{"x": 0, "y": 0}, {"x": 3, "y": 12}], "fit": [{"x": 0, "y": 0}, {"x": 5, "y": 20}]}},
         "options": [
           {"text": "3 pounds cost $12."},
           {"text": "12 pounds cost $3."},
@@ -90,14 +90,14 @@
         ],
         "answer": 0,
         "hints": [
-          "Which quantity is on the x-axis? That is the first number.",
+          "Which quantity goes across? That is the first number.",
           "Say it as a sentence: so many pounds cost so many dollars."
         ]
       },
       {
         "type": "choose",
-        "say": "Pounds of strawberries go across and cost in dollars goes up. Someone says the dot at (0, 0) means the strawberries are free. What would you tell them?",
-        "look": {"model": {"kind": "coordinate-plane", "max": 12, "points": [{"x": 0, "y": 0}, {"x": 3, "y": 12}]}},
+        "say": "Someone says the point at (0, 0) means the strawberries are free. What would you tell them?",
+        "look": {"model": {"kind": "scatter", "x": {"name": "pounds of strawberries", "max": 5, "step": 1}, "y": {"name": "cost in dollars", "max": 20, "step": 4}, "points": [{"x": 0, "y": 0}, {"x": 3, "y": 12}], "fit": [{"x": 0, "y": 0}, {"x": 5, "y": 20}]}},
         "options": [
           {"text": "They are right: the price is $0."},
           {"text": "It means the store has run out."},
@@ -112,13 +112,13 @@
       },
       {
         "type": "choose",
-        "say": "This graph has hours going across and miles walked going up. Its line goes through (0, 0) and (4, 10). Which point shows the unit rate?",
-        "look": {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 0, "y": 0}, {"x": 4, "y": 10}]}},
+        "say": "Which point on this line shows the unit rate?",
+        "look": {"model": {"kind": "scatter", "x": {"name": "hours", "max": 6, "step": 1}, "y": {"name": "miles walked", "max": 15, "step": 5}, "points": [{"x": 0, "y": 0}, {"x": 4, "y": 10}], "fit": [{"x": 0, "y": 0}, {"x": 6, "y": 15}]}},
         "options": [{"text": "(4, 10)"}, {"text": "(1, 2.5)"}, {"text": "(1, 4)"}, {"text": "(2.5, 1)"}],
         "answer": 1,
         "hints": [
           "The unit rate is for exactly 1 of what? Which axis is that on?",
-          "If 4 hours go 10 miles, how far does 1 hour go?"
+          "The line goes through the dot at 4 hours and 10 miles. How far does 1 hour go?"
         ]
       },
       {
@@ -159,8 +159,8 @@
       },
       {
         "type": "choose",
-        "say": "Two stores sell grapes. Pounds go across and dollars go up. Store A's line goes through (1, 4) and (2, 8), and Store B's goes through (1, 5) and (2, 10). What does the gap between the lines at x = 3 tell you?",
-        "look": {"model": {"kind": "coordinate-plane", "max": 12, "points": [{"x": 0, "y": 0}, {"x": 1, "y": 4}, {"x": 2, "y": 8}, {"x": 1, "y": 5}, {"x": 2, "y": 10}]}},
+        "say": "Pounds of grapes go across and dollars go up. Line A is Store A, and line B is Store B. What does the gap between the lines at x = 3 tell you?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 0, "y": 0}, {"x": 4, "y": 8}, {"x": 0, "y": 0}, {"x": 3, "y": 9}], "join": "line", "names": ["", "A", "", "B"]}},
         "options": [
           {"text": "Store B's grapes are $1 more for 3 pounds."},
           {"text": "Store B sells 3 more pounds."},

@@ -83,8 +83,14 @@
       {"type": "show", "say": "A probability model from data gives each outcome its relative frequency. The probabilities add to 1. If the outcomes were equally likely, the counts would be close to equal.", "show": [{"text": "Cup in 50 tosses: side 31, up 7, down 12"}, {"text": "Model: side 0.62, up 0.14, down 0.24"}, {"text": "Total: 1"}]},
       {
         "type": "choose",
-        "say": "A spoon was tossed 80 times. It landed bowl up 28 times and bowl down 52 times. Which model comes from this data?",
-        "options": [{"text": "Up 0.28, down 0.52"}, {"text": "Up 0.35, down 0.65"}, {"text": "Up 0.5, down 0.5"}, {"text": "Up 0.54, down 0.46"}],
+        "say": "Someone tossed a spoon many times. Which model comes from this data?",
+        "look": {"model": {"kind": "table", "head": ["Spoon lands", "Tosses"], "rows": [["bowl up", "28"], ["bowl down", "52"]]}},
+        "options": [
+          {"text": "Up 0.28, down 0.52"},
+          {"text": "Up 0.35, down 0.65"},
+          {"text": "Up 0.5, down 0.5"},
+          {"text": "Up 0.54, down 0.46"}
+        ],
         "answer": 1,
         "hints": [
           "How many tosses were there in all?",

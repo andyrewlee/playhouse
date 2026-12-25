@@ -94,7 +94,8 @@
       },
       {
         "type": "choose",
-        "say": "A triangular prism has right triangle ends with sides of 6, 8 and 10 cm. It is 5 cm long. What is its surface area?",
+        "say": "A prism is 5 cm long, and each of its two ends is this right triangle. What is its surface area?",
+        "look": {"model": {"kind": "triangle", "right": true, "sides": ["8 cm", "6 cm", "10 cm"]}},
         "options": [{"text": "144 square cm"}, {"text": "216 square cm"}, {"text": "120 square cm"}, {"text": "168 square cm"}],
         "answer": 3,
         "hints": [

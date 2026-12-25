@@ -94,7 +94,8 @@
       },
       {
         "type": "choose",
-        "say": "Sketch a graph with copies going across and total cost going up. The hand-copying line starts at zero, and the printing line starts high. What is that height in real life?",
+        "say": "Copies go across, and total cost goes up. Line H is copying by hand, and line P is printing. Line P starts high above zero. What is that height in real life?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 0, "y": 0}, {"x": 4, "y": 8}, {"x": 0, "y": 5}, {"x": 8, "y": 9}], "join": "line", "names": ["", "H", "", "P"]}},
         "options": [
           {"text": "The price a buyer pays"},
           {"text": "The money spent before the first copy can be sold"},

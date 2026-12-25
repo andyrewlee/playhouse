@@ -76,7 +76,8 @@
       },
       {
         "type": "choose",
-        "say": "Kind A grows to 240 cm in rich soil and 150 cm in poor soil. Kind B grows to 160 cm and 130 cm. Which kind is changed more by the soil?",
+        "say": "The table shows how tall two kinds of corn grow. Which kind is changed more by the soil?",
+        "look": {"model": {"kind": "table", "head": ["Corn", "Rich soil", "Poor soil"], "rows": [["Kind A", "240 cm", "150 cm"], ["Kind B", "160 cm", "130 cm"]]}},
         "options": [{"text": "A, by 90 cm"}, {"text": "A, by 80 cm"}, {"text": "B, by 30 cm"}, {"text": "Both the same"}],
         "answer": 0,
         "hints": [

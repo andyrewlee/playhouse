@@ -448,8 +448,14 @@
       },
       {
         "type": "choose",
-        "say": "The table says the covered mug was 62°C at 10 minutes and 55°C at 20. Which sentence matches it?",
-        "options": [{"text": "The covered mug lost 7 degrees in the second 10 minutes."}, {"text": "The covered mug was 7°C at 20 minutes."}, {"text": "The covered mug lost 7 degrees over the whole 20 minutes."}, {"text": "The covered mug warmed by 7 degrees."}],
+        "say": "Which sentence matches the table?",
+        "look": {"model": {"kind": "table", "head": ["Minutes", "Mug with lid"], "rows": [["0", "70°C"], ["10", "62°C"], ["20", "55°C"]]}},
+        "options": [
+          {"text": "The covered mug lost 7 degrees in the second 10 minutes."},
+          {"text": "The covered mug was 7°C at 20 minutes."},
+          {"text": "The covered mug lost 7 degrees over the whole 20 minutes."},
+          {"text": "The covered mug warmed by 7 degrees."}
+        ],
         "answer": 0,
         "hints": [
           "Do these numbers give a temperature or a change?",
@@ -458,7 +464,8 @@
       },
       {
         "type": "choose",
-        "say": "The open mug read 36°C at 40 minutes and 32°C at 50. What is the best estimate for 45 minutes?",
+        "say": "What is the best estimate for the open mug at 45 minutes?",
+        "look": {"model": {"kind": "table", "head": ["Minutes", "Open mug"], "rows": [["40", "36°C"], ["50", "32°C"]]}},
         "options": [{"text": "30°C"}, {"text": "32°C"}, {"text": "38°C"}, {"text": "34°C"}],
         "answer": 3,
         "hints": [
@@ -485,11 +492,12 @@
       },
       {
         "type": "choose",
-        "say": "Look at the line graph in Keeping Cocoa Hot. How can you tell that the open mug cooled faster at the start than at the end?",
+        "say": "How does this graph show that the open mug cooled faster at the start than at the end?",
+        "look": {"model": {"kind": "scatter", "x": {"name": "minutes", "max": 60, "step": 10}, "y": {"name": "open mug, °C", "max": 80, "step": 20}, "points": [{"x": 0, "y": 70}, {"x": 10, "y": 57}, {"x": 20, "y": 48}, {"x": 30, "y": 41}, {"x": 40, "y": 36}, {"x": 50, "y": 32}, {"x": 60, "y": 29}], "join": true}},
         "options": [
-          {"text": "Its line ends lower than the others."},
+          {"text": "Its line ends at 29°C."},
           {"text": "Its line is steep at first and nearly flat later."},
-          {"text": "Its line starts at the same place as the others."},
+          {"text": "Its line starts at 70°C."},
           {"text": "Its line never touches the bottom axis."}
         ],
         "answer": 1,

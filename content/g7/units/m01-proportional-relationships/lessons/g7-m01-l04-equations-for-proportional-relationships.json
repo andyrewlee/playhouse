@@ -86,7 +86,8 @@
       },
       {
         "type": "choose",
-        "say": "A table has x 2, 5, 8 and y 9, 22.5, 36. Which equation fits every row?",
+        "say": "Which equation fits every pair in this table?",
+        "look": {"model": {"kind": "table", "head": ["x", "2", "5", "8"], "rows": [["y", "9", "22.5", "36"]]}},
         "options": [{"text": "y = 4.5x"}, {"text": "y = x + 7"}, {"text": "y = 9x"}, {"text": "y = 5x − 1"}],
         "answer": 0,
         "hints": [
@@ -96,12 +97,12 @@
       },
       {
         "type": "choose",
-        "say": "A proportional graph is a straight line through these two dots, (0, 0) and (8, 6). Which equation is it?",
-        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 0}, {"x": 8, "y": 6}]}},
+        "say": "Which equation matches this graph?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 0}, {"x": 8, "y": 6}], "join": "line"}},
         "options": [{"text": "y = (4/3)x"}, {"text": "y = 6x"}, {"text": "y = x − 2"}, {"text": "y = 0.75x"}],
         "answer": 3,
         "hints": [
-          "Put 8 in for x. Which equations give 6?",
+          "Find the y that goes with x = 8. Which equations give it?",
           "Does the equation also give 0 when x is 0?"
         ]
       },

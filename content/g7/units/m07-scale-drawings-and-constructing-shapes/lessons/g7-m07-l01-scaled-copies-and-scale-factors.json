@@ -93,7 +93,8 @@
       },
       {
         "type": "choose",
-        "say": "A triangle has sides of 6 cm, 9 cm and 12 cm. In a scaled copy the shortest side is 10 cm. How long is the copy's longest side?",
+        "say": "This sketch isn't to scale. A scaled copy of the triangle has a shortest side of 10 cm. How long is the copy's longest side?",
+        "look": {"model": {"kind": "triangle", "sides": ["12 cm", "6 cm", "9 cm"]}},
         "options": [{"text": "16 cm"}, {"text": "20 cm"}, {"text": "15 cm"}, {"text": "24 cm"}],
         "answer": 1,
         "hints": [

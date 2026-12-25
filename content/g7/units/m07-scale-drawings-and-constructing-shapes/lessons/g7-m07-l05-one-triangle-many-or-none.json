@@ -99,7 +99,8 @@
       },
       {
         "type": "choose",
-        "say": "Two angles of a triangle are 37.5° and 84°. What is the third angle?",
+        "say": "This sketch isn't exact. How big is the angle marked with a question mark?",
+        "look": {"model": {"kind": "triangle", "angles": ["37.5°", "?", "84°"]}},
         "options": [{"text": "121.5°"}, {"text": "68.5°"}, {"text": "238.5°"}, {"text": "58.5°"}],
         "answer": 3,
         "hints": [
@@ -109,7 +110,8 @@
       },
       {
         "type": "choose",
-        "say": "One angle of a triangle is 40°. The other two angles are equal. How big is each of them?",
+        "say": "This sketch isn't exact. The two angles marked x are equal. How big is each of them?",
+        "look": {"model": {"kind": "triangle", "angles": ["x", "40°", "x"]}},
         "options": [{"text": "40°"}, {"text": "70°"}, {"text": "140°"}, {"text": "160°"}],
         "answer": 1,
         "hints": [
@@ -119,8 +121,14 @@
       },
       {
         "type": "choose",
-        "say": "A triangle has angles of 50°, 60° and 70°. Which extra fact leaves only one possible triangle?",
-        "options": [{"text": "The side between the 50° and 60° angles is 8 cm."}, {"text": "Its angles add up to 180°."}, {"text": "It has no right angle."}, {"text": "Its three sides are all different lengths."}],
+        "say": "Many triangles have these three angles. Which extra fact leaves only one possible triangle?",
+        "look": {"model": {"kind": "triangle", "angles": ["50°", "60°", "70°"]}},
+        "options": [
+          {"text": "The side between the 50° and 60° angles is 8 cm."},
+          {"text": "Its angles add up to 180°."},
+          {"text": "It has no right angle."},
+          {"text": "Its three sides are all different lengths."}
+        ],
         "answer": 0,
         "hints": [
           "What do these three angles leave free to change?",

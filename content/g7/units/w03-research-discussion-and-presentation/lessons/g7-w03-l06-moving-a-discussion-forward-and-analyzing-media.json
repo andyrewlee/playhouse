@@ -84,8 +84,14 @@
       },
       {
         "type": "choose",
-        "say": "Mill Creek had 0.8 inches of rain and 18 dry days in 2021. In 2023 it had 3 beaver dams, 0.9 inches of rain and no dry days. Why is this a useful pair of years?",
-        "options": [{"text": "The bird counts are the same."}, {"text": "Both years had beavers."}, {"text": "It rained far more in 2023, so the two years are very different."}, {"text": "The rain was nearly equal, so rain doesn't explain the change."}],
+        "say": "The table shows two Augusts at Mill Creek, before and after beavers came. Why is this a useful pair of years?",
+        "look": {"model": {"kind": "table", "head": ["August", "Dams", "Rain (in.)", "Dry days", "Kinds of birds"], "rows": [["2021", "0", "0.8", "18", "11"], ["2023", "3", "0.9", "0", "24"]]}},
+        "options": [
+          {"text": "The bird counts are the same."},
+          {"text": "Both years had beavers."},
+          {"text": "It rained far more in 2023, so the two years are very different."},
+          {"text": "The rain was nearly equal, so rain doesn't explain the change."}
+        ],
         "answer": 3,
         "hints": [
           "What stayed almost the same in the two years?",
@@ -94,8 +100,14 @@
       },
       {
         "type": "choose",
-        "say": "In 2022 there was 1 dam, 1.9 inches of rain and 6 dry days. Why can't 2022 alone show that the dam helped?",
-        "options": [{"text": "One dam is too small to make any difference at all."}, {"text": "Six dry days is too many."}, {"text": "The extra rain could have kept the creek flowing."}, {"text": "The volunteers skipped that year."}],
+        "say": "Why can't 2022 alone show that the dam helped the creek?",
+        "look": {"model": {"kind": "table", "head": ["August", "Dams", "Rain (in.)", "Dry days", "Kinds of birds"], "rows": [["2021", "0", "0.8", "18", "11"], ["2022", "1", "1.9", "6", "17"]]}},
+        "options": [
+          {"text": "One dam is too small to make any difference at all."},
+          {"text": "Six dry days is too many."},
+          {"text": "The extra rain could have kept the creek flowing."},
+          {"text": "The volunteers skipped that year."}
+        ],
         "answer": 2,
         "hints": [
           "Compare the rain with 0.8 inches the year before. What changed?",
@@ -104,7 +116,8 @@
       },
       {
         "type": "choose",
-        "say": "The Mill Creek table for August. 2021: 0 dams, 0.8 inches of rain, 18 dry days, 11 kinds of birds. 2022: 1 dam, 1.9 inches, 6 dry days, 17 kinds. 2023: 3 dams, 0.9 inches, 0 dry days, 24 kinds. What can the table NOT prove?",
+        "say": "What can the Mill Creek table NOT prove, even with all three years?",
+        "look": {"model": {"kind": "table", "head": ["August", "Dams", "Rain (in.)", "Dry days", "Kinds of birds"], "rows": [["2021", "0", "0.8", "18", "11"], ["2022", "1", "1.9", "6", "17"], ["2023", "3", "0.9", "0", "24"]]}},
         "options": [
           {"text": "That beavers would do the same for other creeks"},
           {"text": "That more kinds of birds were counted in 2023 than in 2021"},
