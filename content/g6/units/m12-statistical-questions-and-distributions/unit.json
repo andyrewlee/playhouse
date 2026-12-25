@@ -33,7 +33,7 @@
     {
       "id": "g6-m12-check-04",
       "prompt": "Say: 'Pat ran a mile five times, in 9, 9, 10, 10 and 12 minutes. Lee ran a mile five times, in 7, 8, 10, 12 and 13 minutes. Both have a mean of 10 minutes. Find each range. Who is the more consistent runner?'",
-      "lookFor": "Pat's range is 12 - 9 = 3 minutes and Lee's range is 13 - 7 = 6 minutes. Pat is more consistent: the same mean, but less variation.",
+      "lookFor": "Pat's range is 12 − 9 = 3 minutes and Lee's range is 13 − 7 = 6 minutes. Pat is more consistent: the same mean, but less variation.",
       "ifNotYet": "Revisit g6-m12-l05. Plot both runners on one number line in two colors and ask 'Whose times are closer together?' before subtracting. Play Same Center, Different Spread from the unit's activities for a week, then ask again.",
       "standards": ["6.SP.A.3"],
       "lessons": ["g6-m12-l05"]
@@ -81,7 +81,7 @@
     {
       "id": "g6-m12-check-10",
       "prompt": "Write 5, 7, 7, 9, 12. Say: 'Give me one measure of center and one measure of variation for this data. Tell me what each one describes.'",
-      "lookFor": "A measure of center: the mean 8 (40 ÷ 5) or the median 7. A measure of variation: the range 12 - 5 = 7. The center sums up all the values with one typical number; the variation describes with one number how much the values vary.",
+      "lookFor": "A measure of center: the mean 8 (40 ÷ 5) or the median 7. A measure of variation: the range 12 − 5 = 7. The center sums up all the values with one typical number; the variation describes with one number how much the values vary.",
       "ifNotYet": "Revisit g6-m12-l04 and g6-m12-l05. Keep a card on the table with two columns, 'Center: mean, median' and 'Variation: range', and have your child point to a column before finding each number. Practice with one small data set a day for a week, then ask again.",
       "standards": ["6.SP.A.3"],
       "lessons": ["g6-m12-l04", "g6-m12-l05"]

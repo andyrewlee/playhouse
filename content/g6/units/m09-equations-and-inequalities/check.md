@@ -20,7 +20,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 3. **Write and graph an inequality (6.EE.B.8).** "Carry-on bags must weigh less than 22 pounds. Write an inequality for the weight w, name three weights that work, and draw it." **Answer:** w < 22; for example 21, 15.5, 8; open circle at 22, arrow to the left
 4. **Write an expression (6.EE.B.6).** "Tickets cost $9.50 each. Write an expression for the cost of t tickets. What numbers can t be?" **Answer:** 9.5t; whole numbers 0, 1, 2 and so on
 5. **Fraction coefficient (6.EE.B.7).** "Solve (3/4)x = 9." **Answer:** x = 12
-6. **Test negative numbers (6.EE.B.5).** "Which of -3, -1, 0, 2 make y < -1 true?" **Answer:** Only -3
+6. **Test negative numbers (6.EE.B.5).** "Which of −3, −1, 0, 2 make y < −1 true?" **Answer:** Only −3
 7. **Define, write and solve (6.EE.B.6, 6.EE.B.7).** "Kofi has read 3/8 of a book, 96 pages. Define a variable, write an equation and solve it." **Answer:** Let p be the number of pages in the book; (3/8)p = 96; p = 256 pages
 8. **Fractions in an addition equation (6.EE.B.7).** "Solve y + 3/8 = 5/4." **Answer:** y = 7/8
 9. **Infinitely many solutions (6.EE.B.8).** "How many solutions does x > 0.5 have? Name three, including a fraction. Is 0.5 a solution?" **Answer:** Infinitely many, such as 1, 3/4 and 2.2; 0.5 is not a solution
@@ -42,7 +42,7 @@ Date: ____________
 | 3 | g6-m09-l06 | w < 22 and its graph | | |
 | 4 | g6-m09-l02 | 9.5t; whole numbers | | |
 | 5 | g6-m09-l04 | x = 12 | | |
-| 6 | g6-m09-l06 | -3 | | |
+| 6 | g6-m09-l06 | −3 | | |
 | 7 | g6-m09-l05 | (3/8)p = 96, 256 pages | | |
 | 8 | g6-m09-l03 | y = 7/8 | | |
 | 9 | g6-m09-l06 | Infinitely many; 0.5 is not one | | |

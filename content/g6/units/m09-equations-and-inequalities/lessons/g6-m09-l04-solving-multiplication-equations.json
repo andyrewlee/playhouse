@@ -164,9 +164,9 @@
         "say": "Zara says 4x = 2 has no answer, because 2 is smaller than 4. What is right?",
         "options": [
           {"text": "Zara is right."},
-          {"text": "x = 2, because 4 - 2 = 2"},
+          {"text": "x = 2, because 4 − 2 = 2"},
           {"text": "x = 1/2, because 4 × 1/2 = 2"},
-          {"text": "x = -2, because 4 - 2 = 2"}
+          {"text": "x = −2, because 4 − 2 = 2"}
         ],
         "answer": 2,
         "hints": [

@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Your child will use a letter to stand for a number in a real-world problem and write expressions with it, such as 0.35p for the cost of p pencils at $0.35 each, or r - 1.5 for a rope with 1.5 meters cut off. They will define each variable in words, with units, and explain the two jobs a variable can do: stand for one unknown number, or stand for any number in a set.
+Your child will use a letter to stand for a number in a real-world problem and write expressions with it, such as 0.35p for the cost of p pencils at $0.35 each, or r − 1.5 for a rope with 1.5 meters cut off. They will define each variable in words, with units, and explain the two jobs a variable can do: stand for one unknown number, or stand for any number in a set.
 
 ## Why it matters
 
@@ -21,7 +21,7 @@ About 10 minutes.
 ## Questions to ask
 
 - **Warm-up:** "What do you notice about this pizza sign? What do you wonder?"
-- **Ask, don't tell:** "What stays the same on every order, and what changes?" "Say what your letter stands for as a full sentence." "Can t be 0? Can it be 2.5? Why not?" "On the sign, how many numbers can t be? On Wanjiru's order?" Then play the skeptic: "I'd write 8 more than n as n - 8. Talk me out of it."
+- **Ask, don't tell:** "What stays the same on every order, and what changes?" "Say what your letter stands for as a full sentence." "Can t be 0? Can it be 2.5? Why not?" "On the sign, how many numbers can t be? On Wanjiru's order?" Then play the skeptic: "I'd write 8 more than n as n − 8. Talk me out of it."
 - **If your child is stuck:** Go back to a real number. "If there were 4 toppings, what would you type into the calculator?" Write 12 + 1.50 × 4 under 12 + 1.50 × 3, and ask "Which number keeps changing?" That number's spot is where the letter goes.
 - **When they get it right:** "Prove your expression with t = 2. Does it match the plate?" "Write a different story with the same expression." "Is your letter one unknown number or any number in a set? How do you know?"
 - **Come back to it:** Two days later, ask "Apples cost $1.20 a pound. Write an expression for the cost of a pounds. What numbers can a be?" (1.2a; any amount from 0 up, decimals too.) Next week, ask "Write an expression for 7 more than one third of a number x." ((1/3)x + 7, or x ÷ 3 + 7.)
@@ -74,11 +74,11 @@ About 10 minutes.
 
 **Do:** Hand over the story cards one at a time. For each, your child tries a real number first, then writes the expression and says what the letter can be.
 
-**Your child:** "3 pencils is 0.35 × 3, so p pencils is 0.35p. A 10-meter rope leaves 10 - 1.5, so r - 1.5. 4 groups is 24 ÷ 4, so 24 ÷ g. 2 months at the gym is 25 + 15 × 2, so 25 + 15m." Ask which letters can be decimals: r can (a rope can be 7.25 meters), and g can't be 0.
+**Your child:** "3 pencils is 0.35 × 3, so p pencils is 0.35p. A 10-meter rope leaves 10 − 1.5, so r − 1.5. 4 groups is 24 ÷ 4, so 24 ÷ g. 2 months at the gym is 25 + 15 × 2, so 25 + 15m." Ask which letters can be decimals: r can (a rope can be 7.25 meters), and g can't be 0.
 
 **Say:** "Last two. Write 8 more than n, and 5 less than twice n."
 
-**Your child:** The usual answers are n - 8 and 5 - 2n, copying the order of the words. Say "Test it with n = 10. What is 8 more than 10? What does your expression give?" (18, but 10 - 8 is 2.) They fix it to n + 8 and 2n - 5.
+**Your child:** The usual answers are n − 8 and 5 − 2n, copying the order of the words. Say "Test it with n = 10. What is 8 more than 10? What does your expression give?" (18, but 10 − 8 is 2.) They fix it to n + 8 and 2n − 5.
 
 ## Day 2: Practice
 
@@ -95,7 +95,7 @@ Your child works the printed page. Before each expression, they say what the let
 9. Write an expression for 5 less than twice a number n, and work it out when n = 4.5.
 10. Write a story that matches the expression 2.5h.
 
-**Answer key:** 1. 9t. 2. No, you can't buy part of a ticket; yes, buying 0 tickets costs $0. 3. r - 1.5. 4. 24 ÷ g (g is a whole number that is not 0). 5. s + 60, or s + 5 × 12. 6. (3/4)m, or 3/4 × m. 7. (a) One unknown number, 13. (b) Any positive number. 8. 25 + 15m; 25 + 15 × 6 = 25 + 90 = $115. 9. 2n - 5; 2 × 4.5 - 5 = 9 - 5 = 4. 10. Any matching story, such as "Ribbon costs $2.50 a meter. What do h meters cost?" or "A snail crawls 2.5 centimeters a minute for h minutes."
+**Answer key:** 1. 9t. 2. No, you can't buy part of a ticket; yes, buying 0 tickets costs $0. 3. r − 1.5. 4. 24 ÷ g (g is a whole number that is not 0). 5. s + 60, or s + 5 × 12. 6. (3/4)m, or 3/4 × m. 7. (a) One unknown number, 13. (b) Any positive number. 8. 25 + 15m; 25 + 15 × 6 = 25 + 90 = $115. 9. 2n − 5; 2 × 4.5 − 5 = 9 − 5 = 4. 10. Any matching story, such as "Ribbon costs $2.50 a meter. What do h meters cost?" or "A snail crawls 2.5 centimeters a minute for h minutes."
 
 In the app's game (about 8 minutes), your child picks expressions for stories. Have them try a real number first, the way they priced the pizzas, before tapping.
 
@@ -109,7 +109,7 @@ In the app's game (about 8 minutes), your child picks expressions for stories. H
 
 - Ask "A phone plan costs $20 a month plus $0.10 a text. Write an expression for x texts. What numbers can x be?" (20 + 0.1x; whole numbers 0 and up.)
 - Ask "A rectangle's length is 3 more than its width w. Write expressions for the length, the perimeter and the area." (w + 3; 2w + 2(w + 3), or 4w + 6; w(w + 3).)
-- Ask for two stories for 100 - 4d, one where d is a count and one where d can be a decimal.
+- Ask for two stories for 100 − 4d, one where d is a count and one where d can be a decimal.
 
 ## Computer science twist
 
@@ -128,7 +128,7 @@ Write one name per card: x, basePrice, toppingCount, totalPrice, extraCheese, cu
 ## Common mistakes and fixes
 
 - **Defining the letter as a thing ("t = toppings").** Ask "Can toppings be 4?" Rewrite it as "Let t be the number of toppings."
-- **Copying the word order for "less than" and "more than" (5 - 2n for 5 less than twice n).** Test with n = 10 and compare with the words.
+- **Copying the word order for "less than" and "more than" (5 − 2n for 5 less than twice n).** Test with n = 10 and compare with the words.
 - **Multiplying the wrong amount (13.50 × 3, or 25m + 15 for a $25 fee and $15 a month).** Ask "Which amount comes again every time?" Only that one gets the letter.
 - **Assuming every letter can be any number.** Ask "Does 2.5 make sense? Does 0?" Counts are whole numbers; lengths, weights and money can be decimals.
 
@@ -137,7 +137,7 @@ Write one name per card: x, basePrice, toppingCount, totalPrice, extraCheese, cu
 1. "Pencils cost $0.35 each. Write an expression for the cost of p pencils." **Answer:** 0.35p dollars
 2. "A pizza is cut into 8 slices and shared equally by f friends. Write an expression for the slices each friend gets." **Answer:** 8 ÷ f, or 8/f
 3. "In b + 6 = 14, is b one unknown number or any number? What is it?" **Answer:** One unknown number, 8
-4. "Write an expression for 5 less than twice a number n." **Answer:** 2n - 5
+4. "Write an expression for 5 less than twice a number n." **Answer:** 2n − 5
 5. Bonus: "A rectangle's length is 3 more than its width w. Write an expression for its perimeter." **Answer:** 2w + 2(w + 3), which is 4w + 6
 
 **Mastery:** 3 of 4 correct, with the variable defined in words for items 1 and 2. If not yet, start with real numbers: "What do 2 pencils cost? 10? What did you do each time?" Then write p in that place. Play Story Twins this week and ask again.
@@ -148,7 +148,7 @@ Write one name per card: x, basePrice, toppingCount, totalPrice, extraCheese, cu
 
 **You need:** 16 index cards, a marker
 
-Make 8 story cards and 8 expression cards that match: "3 more than n" (n + 3), "3 less than n" (n - 3), "n less than 3" (3 - n), "n split among 3 friends" (n ÷ 3), "3 bags with n apples each" (3n), "twice n, then 5 more" (2n + 5), "5 less than twice n" (2n - 5), "half of n" ((1/2)n). Lay the stories face down on the left and the expressions face down on the right. On your turn, flip one card from each side. If you say they match, prove it with a number (n = 10 is handy, and n = 2 for "n less than 3"); a right claim lets you keep the pair and go again. A wrong claim, or no match, means both cards flip back. Most pairs wins. The look-alikes (n - 3 and 3 - n) are where games are won.
+Make 8 story cards and 8 expression cards that match: "3 more than n" (n + 3), "3 less than n" (n − 3), "n less than 3" (3 − n), "n split among 3 friends" (n ÷ 3), "3 bags with n apples each" (3n), "twice n, then 5 more" (2n + 5), "5 less than twice n" (2n − 5), "half of n" ((1/2)n). Lay the stories face down on the left and the expressions face down on the right. On your turn, flip one card from each side. If you say they match, prove it with a number (n = 10 is handy, and n = 2 for "n less than 3"); a right claim lets you keep the pair and go again. A wrong claim, or no match, means both cards flip back. Most pairs wins. The look-alikes (n − 3 and 3 − n) are where games are won.
 
 ### Rate Tag Hunt (8 min)
 

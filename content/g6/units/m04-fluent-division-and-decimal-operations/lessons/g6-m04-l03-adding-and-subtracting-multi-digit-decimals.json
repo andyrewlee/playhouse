@@ -5,7 +5,7 @@
   "strand": "math",
   "domain": "Math",
   "standards": ["6.NS.B.3", "MP6"],
-  "objective": "Your child adds and subtracts multi-digit decimals to thousandths with the standard algorithm, such as 34.7 + 8.256 = 42.956 and 300 - 27.483 = 272.517. They line up the decimal points so each place meets the same place, write zeros in empty places, regroup across the decimal point, and check each answer with an estimate and with the opposite operation.",
+  "objective": "Your child adds and subtracts multi-digit decimals to thousandths with the standard algorithm, such as 34.7 + 8.256 = 42.956 and 300 − 27.483 = 272.517. They line up the decimal points so each place meets the same place, write zeros in empty places, regroup across the decimal point, and check each answer with an estimate and with the opposite operation.",
   "objectiveChild": "I can add and subtract any decimals by lining up the decimal points, and check my answer with an estimate.",
   "durationMin": 40,
   "sessions": 2,
@@ -40,7 +40,7 @@
     },
     {
       "id": "g6-m04-l03-c2",
-      "prompt": "Say: 'Subtract 200 - 64.37. Then check your answer with addition.'",
+      "prompt": "Say: 'Subtract 200 − 64.37. Then check your answer with addition.'",
       "lookFor": "135.63, with 200 written as 200.00, regrouping across the zeros, and the check 135.63 + 64.37 = 200.00.",
       "ifNotYet": "Use money: you have $200 and spend $64.37. Count up from $64.37 to $65, then to $100, then to $200, and add the jumps (0.63 + 35 + 100). Then do it again in columns. Try one a day for a week.",
       "standards": ["6.NS.B.3", "MP6"],
@@ -92,7 +92,7 @@
       },
       {
         "type": "choose",
-        "say": "What is 125.6 - 48.79?",
+        "say": "What is 125.6 − 48.79?",
         "options": [{"text": "76.81"}, {"text": "76.99"}, {"text": "77.19"}, {"text": "86.81"}, {"text": "123.19"}],
         "answer": 0,
         "hints": [
@@ -102,7 +102,7 @@
       },
       {
         "type": "choose",
-        "say": "What is 300 - 27.483?",
+        "say": "What is 300 − 27.483?",
         "options": [{"text": "272.517"}, {"text": "273.483"}, {"text": "272.617"}, {"text": "273.517"}, {"text": "327.483"}],
         "answer": 0,
         "hints": [
@@ -162,7 +162,7 @@
         "options": [{"text": "2"}, {"text": "6"}, {"text": "7"}, {"text": "8"}, {"text": "9"}],
         "answer": 2,
         "hints": [
-          "Turn it around: what is 10.32 - 2.58?",
+          "Turn it around: what is 10.32 − 2.58?",
           "In the hundredths, 4 + 8 makes 12. What gets carried to the tenths?"
         ]
       },

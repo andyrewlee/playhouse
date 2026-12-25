@@ -79,13 +79,13 @@ About 10 minutes.
 
 **Do:** Write 2, 4, 8, 10. Your child finds the mean: 24 ÷ 4 = 6.
 
-**Say:** "What if we kept the signs: 2 - 6, 4 - 6, 8 - 6, 10 - 6? Add those up."
+**Say:** "What if we kept the signs: 2 − 6, 4 − 6, 8 − 6, 10 − 6? Add those up."
 
-**Your child:** "-4, -2, 2, 4. They add to 0." If negative answers are new, say "2 is 4 below the mean, so write -4," and let each step below cancel a step above.
+**Your child:** "−4, −2, 2, 4. They add to 0." If negative answers are new, say "2 is 4 below the mean, so write −4," and let each step below cancel a step above.
 
 **Say:** "What will happen if we try it with Bus B?"
 
-**Your child:** "-5, 5, -4, 4, 0, 0. Also 0. The mean is the balance point, so what's below cancels what's above. That's why we use distances."
+**Your child:** "−5, 5, −4, 4, 0, 0. Also 0. The mean is the balance point, so what's below cancels what's above. That's why we use distances."
 
 ### Step 6. Write: the three steps in numbers (7 min)
 
@@ -122,7 +122,7 @@ The app game (about 9 minutes) walks through the same three steps on screen. If 
 ## If your child is ready for more
 
 - Ask "Make a set of 4 values with a mean of 10 and a MAD of exactly 5." (Example: 5, 5, 15, 15.)
-- Change Bus B's 10-minute day to 28 minutes and find the new mean and MAD. (Mean 48 ÷ 6 = 8; distances 8, 20, 7, 1, 3, 3; MAD 42 ÷ 6 = 7.) Ask "Would the median and the IQR change as much?" (No: the median stays 5 and the IQR stays 9 - 1 = 8.)
+- Change Bus B's 10-minute day to 28 minutes and find the new mean and MAD. (Mean 48 ÷ 6 = 8; distances 8, 20, 7, 1, 3, 3; MAD 42 ÷ 6 = 7.) Ask "Would the median and the IQR change as much?" (No: the median stays 5 and the IQR stays 9 − 1 = 8.)
 - Find the MAD of your child's ruler catches from the last lesson and compare it with the IQR. Ask "Why are they different numbers if both measure variation?"
 
 ## Computer science twist

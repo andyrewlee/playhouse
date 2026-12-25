@@ -42,8 +42,8 @@
     },
     {
       "id": "g7-m01-l04-c3",
-      "prompt": "Draw a line on grid paper from (0, 0) through (5, 3), with hours on the x-axis and gallons of water used on the y-axis. Say: 'Write an equation for this line. Is y = x - 2 another equation for it? Why or why not?'",
-      "lookFor": "g = 0.6h (or y = 3/5 x), because 3 ÷ 5 = 0.6. y = x - 2 is not right: it gives y = 3 when x = 5 but y = -2 when x = 0, so it misses (0, 0) and is not proportional.",
+      "prompt": "Draw a line on grid paper from (0, 0) through (5, 3), with hours on the x-axis and gallons of water used on the y-axis. Say: 'Write an equation for this line. Is y = x − 2 another equation for it? Why or why not?'",
+      "lookFor": "g = 0.6h (or y = 3/5 x), because 3 ÷ 5 = 0.6. y = x − 2 is not right: it gives y = 3 when x = 5 but y = −2 when x = 0, so it misses (0, 0) and is not proportional.",
       "ifNotYet": "Find the constant from the point (5, 3) first, then write y = kx with it. Test any equation by putting in x = 0: a proportional equation must give y = 0. Do one graph a day for a week, then ask again.",
       "standards": ["7.RP.A.2.c", "MP4"],
       "milestone": "All checks right on one day, with the letters explained."

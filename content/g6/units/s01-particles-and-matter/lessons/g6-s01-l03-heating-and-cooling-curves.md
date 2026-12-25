@@ -149,12 +149,12 @@ Graphs and reading away. Your child will want a ruler for number 5.
 2. While ice is melting in a warm pan, is heat going into the ice? Does its temperature rise?
 3. On a heating curve, what is happening to a substance where the line is flat?
 4. Tamika heats a frozen block of a mystery substance. It warms from 5 °C to 17 °C, stays at 17 °C for 6 minutes, then climbs to 40 °C. What is its melting point? How do you know?
-5. Sketch a heating curve for ice that starts at -10 °C and ends as water at 30 °C. Label each part *solid*, *melting* or *liquid*.
+5. Sketch a heating curve for ice that starts at −10 °C and ends as water at 30 °C. Label each part *solid*, *melting* or *liquid*.
 6. Two pans hold ice water with plenty of ice in it. One is on low heat and the other is on high. After 2 minutes both still have ice. Which one is hotter? Explain.
 7. Luis says, "Freezing makes things cold, so freezing water takes heat out of a tree." What is wrong with his idea?
 8. A drinks stand needs to keep bottles cold all afternoon. Would you choose 5 pounds of ice at 0 °C or 5 pounds of water at 0 °C? Explain, using what you know about melting.
 
-**Answer key:** 1. How fast they are moving, on average (their average energy of motion). 2. Yes, heat goes in; no, the temperature stays at about 0 °C until the ice is gone. 3. It is changing state, such as melting or boiling. 4. 17 °C; the temperature stayed flat there while heat was still going in, so it was melting. 5. A slope up from -10 to 0 (solid), a flat part at 0 (melting), then a slope up from 0 to 30 (liquid). 6. Neither; both are about 0 °C, because the heat is melting ice and not raising the temperature. The one on high will run out of ice sooner. 7. Water gives heat *off* when it freezes, and that heat goes into the tree and the air around it. 8. The ice. It takes in a lot of heat from the bottles as it melts, and stays at 0 °C the whole time, while cold water starts to warm up right away.
+**Answer key:** 1. How fast they are moving, on average (their average energy of motion). 2. Yes, heat goes in; no, the temperature stays at about 0 °C until the ice is gone. 3. It is changing state, such as melting or boiling. 4. 17 °C; the temperature stayed flat there while heat was still going in, so it was melting. 5. A slope up from −10 to 0 (solid), a flat part at 0 (melting), then a slope up from 0 to 30 (liquid). 6. Neither; both are about 0 °C, because the heat is melting ice and not raising the temperature. The one on high will run out of ice sooner. 7. Water gives heat *off* when it freezes, and that heat goes into the tree and the air around it. 8. The ice. It takes in a lot of heat from the bottles as it melts, and stays at 0 °C the whole time, while cold water starts to warm up right away.
 
 ## If your child needs more support
 
@@ -189,7 +189,7 @@ Graphs and reading away. Your child will want a ruler for number 5.
 
 **You need:** 3 dice, a sheet of graph paper each, a pencil
 
-Each player is a block of ice at -10 °C and draws their own heating curve, one minute for each turn. On your turn, choose 1, 2 or 3 dice, then roll. That is how many units of heat you get. One unit warms ice or water by 5 degrees, but melting costs 16 units in all, and while you're melting your line stays flat. You win by landing on *exactly* 20 °C, so you need 22 units: 2 to reach melting, 16 to melt and 4 more. If you go over, you slide back to water at 0 °C (18 units). So when should you stop rolling three dice? Afterward, look at the graphs side by side. How much of the game did you spend on the flat part?
+Each player is a block of ice at −10 °C and draws their own heating curve, one minute for each turn. On your turn, choose 1, 2 or 3 dice, then roll. That is how many units of heat you get. One unit warms ice or water by 5 degrees, but melting costs 16 units in all, and while you're melting your line stays flat. You win by landing on *exactly* 20 °C, so you need 22 units: 2 to reach melting, 16 to melt and 4 more. If you go over, you slide back to water at 0 °C (18 units). So when should you stop rolling three dice? Afterward, look at the graphs side by side. How much of the game did you spend on the flat part?
 
 ### The Ice Cube Bet (15 min)
 

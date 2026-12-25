@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Your child will find the interquartile range (IQR = Q3 - Q1), the width of the box in a box plot, and explain it as the spread of the middle half of the data. They will see that one outlier can change the range a lot but leaves the IQR the same or almost the same, and they will compare the variation of two groups by their IQRs.
+Your child will find the interquartile range (IQR = Q3 − Q1), the width of the box in a box plot, and explain it as the spread of the middle half of the data. They will see that one outlier can change the range a lot but leaves the IQR the same or almost the same, and they will compare the variation of two groups by their IQRs.
 
 ## Why it matters
 
@@ -55,11 +55,11 @@ About 5 minutes.
 
 **Say:** "How wide is your box?"
 
-**Your child:** "14.5 - 10.5 = 4 cm."
+**Your child:** "14.5 − 10.5 = 4 cm."
 
 **Say:** "That width is the interquartile range, the IQR: Q3 minus Q1. Your middle half of catches all fell within 4 cm of each other. What's your range?"
 
-**Your child:** "16 - 9 = 7 cm."
+**Your child:** "16 − 9 = 7 cm."
 
 ### Step 4. Sneak: one wild catch (7 min)
 
@@ -69,7 +69,7 @@ About 5 minutes.
 
 **Say:** "Swap your 16 for this catch. Before you work anything out: which will change more, the range or the IQR?"
 
-**Your child:** Often "Both, a lot." Then they check: "The range is 29 - 9 = 20 now. The upper half is 13, 14, 15, 29, so Q3 is still 14.5 and the IQR is still 4."
+**Your child:** Often "Both, a lot." Then they check: "The range is 29 − 9 = 20 now. The upper half is 13, 14, 15, 29, so Q3 is still 14.5 and the IQR is still 4."
 
 **Say:** "So one wild catch nearly tripled the range and didn't touch the IQR. Why?"
 
@@ -106,7 +106,7 @@ Your child works the printed page. Keep the two box plots from Day 1 on the tabl
 9. Kenji's points in 11 basketball games were 1, 3, 4, 6, 7, 8, 9, 12, 13, 15, 20. Find the IQR.
 10. Farid says, "The IQR is the range of all the data." Fix Farid's sentence.
 
-**Answer key:** 1. 31 - 18 = 13 minutes. 2. 40 - 12 = 28 minutes. 3. Lower half 2, 4, 6, 7, so Q1 = 5; upper half 9, 10, 12, 15, so Q3 = 11; IQR = 11 - 5 = 6 minutes. 4. Range 50 - 2 = 48 minutes (it was 13); the IQR is still 6, because the upper half's middle values are still 10 and 12. 5. Store A: 6 - 4 = 2 minutes. Store B: 10 - 3 = 7 minutes. Store A's middle half is more consistent. 6. For example, 3, 5, 5, 5, 5, 5, 5, 9 (Q1 and Q3 are both 5). 7. 35 + 10 = 45. 8. It doesn't give a typical value; it tells how far apart the middle half of the values are. 9. The median is the 6th value, 8. Lower half 1, 3, 4, 6, 7, so Q1 = 4; upper half 9, 12, 13, 15, 20, so Q3 = 13; IQR = 9 points. 10. "The IQR is the range of the middle half of the data."
+**Answer key:** 1. 31 − 18 = 13 minutes. 2. 40 − 12 = 28 minutes. 3. Lower half 2, 4, 6, 7, so Q1 = 5; upper half 9, 10, 12, 15, so Q3 = 11; IQR = 11 − 5 = 6 minutes. 4. Range 50 − 2 = 48 minutes (it was 13); the IQR is still 6, because the upper half's middle values are still 10 and 12. 5. Store A: 6 − 4 = 2 minutes. Store B: 10 − 3 = 7 minutes. Store A's middle half is more consistent. 6. For example, 3, 5, 5, 5, 5, 5, 5, 9 (Q1 and Q3 are both 5). 7. 35 + 10 = 45. 8. It doesn't give a typical value; it tells how far apart the middle half of the values are. 9. The median is the 6th value, 8. Lower half 1, 3, 4, 6, 7, so Q1 = 4; upper half 9, 12, 13, 15, 20, so Q3 = 13; IQR = 9 points. 10. "The IQR is the range of the middle half of the data."
 
 The app game (about 8 minutes) asks for IQRs and range changes on screen. When your child has to decide whether an outlier moves the IQR, ask "Is it in the box or out on a whisker, like your wild catch?"
 
@@ -130,7 +130,7 @@ The app game (about 8 minutes) asks for IQRs and range changes on screen. When y
 
 **You need:** index cards, paper and a pencil, the ruler catches from Day 1
 
-Your child writes the procedure on one card: "MEDIAN(list): put the list in order; if the count is odd, return the middle value; otherwise return halfway between the two middle values." On a second card, the main program: "middle = MEDIAN(all values). Q1 = MEDIAN(lower half). Q3 = MEDIAN(upper half). IQR = Q3 - Q1." You act as the computer, saying out loud which list you are handing the procedure each time. Run it on both sets of catches.
+Your child writes the procedure on one card: "MEDIAN(list): put the list in order; if the count is odd, return the middle value; otherwise return halfway between the two middle values." On a second card, the main program: "middle = MEDIAN(all values). Q1 = MEDIAN(lower half). Q3 = MEDIAN(upper half). IQR = Q3 − Q1." You act as the computer, saying out loud which list you are handing the procedure each time. Run it on both sets of catches.
 
 > **Say:** "We wrote the median steps once and used them three times. What's the parameter, the thing that changes each call? What would happen if the main program handed MEDIAN the wrong half?"
 
@@ -159,7 +159,7 @@ Your child writes the procedure on one card: "MEDIAN(list): put the list in orde
 
 **You need:** 8 sticky notes, the 0 to 30 number line, 8 index cards, paper and a pencil
 
-Start with 8 notes on the number line: 3, 6, 8, 10, 12, 15, 17, 20 (range 17, IQR 16 - 7 = 9). Write challenge cards: "Change the range but not the IQR", "Change the IQR but not the range", "Change both", "Move a note but change neither", "Make the IQR exactly 1 bigger", and three of your own. On your turn, draw a challenge, put its card at the bottom of the pile afterward, and move one note to any whole number from 0 to 30. The other player checks with the five-number summary. Meet the challenge and score a point; the notes stay where they are for the next turn. First to 5 points wins. The choice that matters is which note to move: an end note, a note at the edge of a half, or one in the middle.
+Start with 8 notes on the number line: 3, 6, 8, 10, 12, 15, 17, 20 (range 17, IQR 16 − 7 = 9). Write challenge cards: "Change the range but not the IQR", "Change the IQR but not the range", "Change both", "Move a note but change neither", "Make the IQR exactly 1 bigger", and three of your own. On your turn, draw a challenge, put its card at the bottom of the pile afterward, and move one note to any whole number from 0 to 30. The other player checks with the five-number summary. Meet the challenge and score a point; the notes stay where they are for the next turn. First to 5 points wins. The choice that matters is which note to move: an end note, a note at the edge of a half, or one in the middle.
 
 ### Two Teams, One Median (10 min)
 

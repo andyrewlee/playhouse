@@ -113,7 +113,7 @@
       {
         "type": "choose",
         "say": "A pack of gum costs 99 cents. How can you find the cost of 8 packs, in cents?",
-        "options": [{"text": "8 × 100 - 1"}, {"text": "8 × 100 - 8"}, {"text": "8 × 100 + 8"}, {"text": "8 × 90 + 9"}],
+        "options": [{"text": "8 × 100 − 1"}, {"text": "8 × 100 − 8"}, {"text": "8 × 100 + 8"}, {"text": "8 × 90 + 9"}],
         "answer": 1,
         "hints": [
           "If each pack cost a whole dollar, what would 8 packs cost?",

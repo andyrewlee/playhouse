@@ -108,7 +108,7 @@ In the app game (about 8 minutes), your child says the shared denotation first a
 
 **You need:** index cards, paper and a pencil
 
-Pretend a school is testing a program that scores teachers' comments. Write a word list together: helpful +2, energetic +1, careful +1, quiet -1, loud -1, shy -2. Write three comments on cards: "Kenji is quiet, careful and helpful." "Ayasha is shy but careful." "Femi is loud and energetic." Your child scores each exactly as the list says (Kenji +2, Ayasha -1, Femi 0). Then ask: is Ayasha really a worse student than Femi? Your child decides which scores are unfair and changes them.
+Pretend a school is testing a program that scores teachers' comments. Write a word list together: helpful +2, energetic +1, careful +1, quiet −1, loud −1, shy −2. Write three comments on cards: "Kenji is quiet, careful and helpful." "Ayasha is shy but careful." "Femi is loud and energetic." Your child scores each exactly as the list says (Kenji +2, Ayasha −1, Femi 0). Then ask: is Ayasha really a worse student than Femi? Your child decides which scores are unfair and changes them.
 
 > **Say:** "The program only added numbers, but someone chose those numbers. Why did quiet and shy get negative scores? Who could that hurt, and how would you make the list fairer?"
 

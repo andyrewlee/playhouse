@@ -35,9 +35,9 @@
     },
     {
       "id": "g6-m09-l01-c2",
-      "prompt": "Write the set 2, 4, 6, 8. Say: 'Which of these numbers make 3x - 4 > 10 true? Show me how you checked each one.'",
-      "lookFor": "6 and 8. Your child makes a table: 3 × 2 - 4 = 2, 3 × 4 - 4 = 8, 3 × 6 - 4 = 14, 3 × 8 - 4 = 20, and keeps only the results greater than 10.",
-      "ifNotYet": "Make a three-column table (x, 3x - 4, greater than 10?) and fill one row at a time together. Do one set a day for a week, then ask again.",
+      "prompt": "Write the set 2, 4, 6, 8. Say: 'Which of these numbers make 3x − 4 > 10 true? Show me how you checked each one.'",
+      "lookFor": "6 and 8. Your child makes a table: 3 × 2 − 4 = 2, 3 × 4 − 4 = 8, 3 × 6 − 4 = 14, 3 × 8 − 4 = 20, and keeps only the results greater than 10.",
+      "ifNotYet": "Make a three-column table (x, 3x − 4, greater than 10?) and fill one row at a time together. Do one set a day for a week, then ask again.",
       "standards": ["6.EE.B.5"],
       "milestone": "All checks right on one day, with each value tested by substitution."
     },
@@ -62,7 +62,7 @@
           {"type": "problem", "text": "Bead packs cost $2 each and shipping is $3. Nadia's order came to $17. Which of 3, 5, 7, 9 makes 2x + 3 = 17 true?", "answer": "box", "visual": {"kind": "table", "rows": [["x", "3", "5", "7", "9"], ["2x + 3", "", "", "", ""]], "min_cell": 0.75}},
           {"type": "problem", "text": "Which of 10, 12, 14, 16 makes y ÷ 2 = 7 true?", "answer": "box", "visual": {"kind": "table", "rows": [["y", "10", "12", "14", "16"], ["y ÷ 2", "", "", "", ""]], "min_cell": 0.75}},
           {"type": "problem", "text": "Snack boxes cost $5 each. Which of 2, 4, 6, 8 make 5m > 25 true, so that m boxes cost more than $25?", "answer": "box", "visual": {"kind": "table", "rows": [["m", "2", "4", "6", "8"], ["5m", "", "", "", ""]], "min_cell": 0.75}},
-          {"type": "problem", "text": "Which of 0, 1, 2, 3 make 10 - k < 8 true?", "answer": "box", "visual": {"kind": "table", "rows": [["k", "0", "1", "2", "3"], ["10 - k", "", "", "", ""]], "min_cell": 0.75}},
+          {"type": "problem", "text": "Which of 0, 1, 2, 3 make 10 − k < 8 true?", "answer": "box", "visual": {"kind": "table", "rows": [["k", "0", "1", "2", "3"], ["10 − k", "", "", "", ""]], "min_cell": 0.75}},
           {"type": "problem", "text": "Six friends share 9 small pizzas equally. Which of 1/2, 1, 1 1/2, 2 makes 6x = 9 true, where x is the pizzas each friend gets?", "answer": "box", "visual": {"kind": "table", "rows": [["x", "1/2", "1", "1 1/2", "2"], ["6x", "", "", "", ""]], "min_cell": 0.75}},
           {"type": "problem", "text": "Biscuit the puppy gained 1.2 kilograms this month and now weighs 3.7 kilograms. Which of 0.5, 1.5, 2.5 makes a + 1.2 = 3.7 true?", "answer": "box", "visual": {"kind": "table", "rows": [["a", "0.5", "1.5", "2.5"], ["a + 1.2", "", "", ""]], "min_cell": 0.75}},
           {"type": "problem", "text": "Which of 1, 2, 3, 4 makes w + 9 = 5 true?", "answer": "box", "visual": {"kind": "table", "rows": [["w", "1", "2", "3", "4"], ["w + 9", "", "", "", ""]], "min_cell": 0.75}},
@@ -137,7 +137,7 @@
       },
       {
         "type": "sort",
-        "say": "Put each value in for k. Does it make 10 - k < 8 true or false?",
+        "say": "Put each value in for k. Does it make 10 − k < 8 true or false?",
         "bins": [{"text": "True"}, {"text": "False"}],
         "items": [
           {"text": "k = 0", "bin": 1},
@@ -148,7 +148,7 @@
           {"text": "k = 9", "bin": 0}
         ],
         "hints": [
-          "Work out 10 - k each time. Is the result less than 8?",
+          "Work out 10 − k each time. Is the result less than 8?",
           "Which value makes the left side exactly 8? Is 8 less than 8?"
         ]
       },

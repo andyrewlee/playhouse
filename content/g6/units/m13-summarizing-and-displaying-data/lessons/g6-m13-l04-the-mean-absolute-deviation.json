@@ -84,7 +84,7 @@
         "say": "The values are 4, 6, 10 and 12. The mean is 8. What are the distances from the mean?",
         "options": [
           {"text": "4, 6, 10, 12"},
-          {"text": "-4, -2, 2, 4"},
+          {"text": "−4, −2, 2, 4"},
           {"text": "4, 2, 2, 4"},
           {"text": "2, 4, 2"},
           {"text": "0, 2, 6, 8"}
@@ -159,7 +159,7 @@
       },
       {
         "type": "choose",
-        "say": "The values 2, 4, 8, 10 have a mean of 6. Subtracting 6 gives -4, -2, 2 and 4. Why don't we just average these?",
+        "say": "The values 2, 4, 8, 10 have a mean of 6. Subtracting 6 gives −4, −2, 2 and 4. Why don't we just average these?",
         "options": [
           {"text": "Negative numbers can't be averaged."},
           {"text": "The mean has to be the smallest number."},

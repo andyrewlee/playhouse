@@ -55,7 +55,7 @@ About 10 minutes.
 
 **Say:** "Which center and variation would you report? Find the mean too, and compare."
 
-**Your child:** "The mean is 729 ÷ 15 = 48.6 cm, lower than the median because the 18 drags it down. I'd use the median, 51 cm, and the IQR, 54 - 47 = 7 cm." If they choose the mean, ask "How many plants are shorter than 48.6? Is that the middle?"
+**Your child:** "The mean is 729 ÷ 15 = 48.6 cm, lower than the median because the 18 drags it down. I'd use the median, 51 cm, and the IQR, 54 − 47 = 7 cm." If they choose the mean, ask "How many plants are shorter than 48.6? Is that the middle?"
 
 ### Step 4. Investigate: the plant that doesn't fit (7 min)
 
@@ -117,11 +117,11 @@ In the app game (about 9 minutes) your child picks out complete summaries and co
 
 **You need:** an index card, paper and a pencil
 
-Write this log on a card: "Backyard weather station, temperature at noon, degrees Fahrenheit, 10 days: 61, 63, 62, -999, 64, 60, 95, 62, 63, 61." The station records -999 when its sensor is unplugged, and on the day of the 95 someone set it on a sunny windowsill. Your child writes a cleaning note for each odd value, then finds the median of the cleaned data.
+Write this log on a card: "Backyard weather station, temperature at noon, degrees Fahrenheit, 10 days: 61, 63, 62, −999, 64, 60, 95, 62, 63, 61." The station records −999 when its sensor is unplugged, and on the day of the 95 someone set it on a sunny windowsill. Your child writes a cleaning note for each odd value, then finds the median of the cleaned data.
 
-> **Say:** "Is -999 a real temperature? What was the 95 really measuring? What should a cleaning note tell the reader?"
+> **Say:** "Is −999 a real temperature? What was the 95 really measuring? What should a cleaning note tell the reader?"
 
-**Look for:** Your child removes -999 as "no reading", keeps or removes 95 with a reason tied to how it was measured, writes down both changes, and finds the median of what is left (without both: 62 degrees).
+**Look for:** Your child removes −999 as "no reading", keeps or removes 95 with a reason tied to how it was measured, writes down both changes, and finds the median of what is left (without both: 62 degrees).
 
 ## Common mistakes and fixes
 

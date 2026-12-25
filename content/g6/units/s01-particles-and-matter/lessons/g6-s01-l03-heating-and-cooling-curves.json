@@ -102,7 +102,7 @@
           },
           {
             "type": "problem",
-            "text": "Sketch a heating curve for ice that starts at -10 °C and ends as water at 30 °C. Label each part *solid*, *melting* or *liquid*.",
+            "text": "Sketch a heating curve for ice that starts at −10 °C and ends as water at 30 °C. Label each part *solid*, *melting* or *liquid*.",
             "answer": "space",
             "space": 2
           },
@@ -220,7 +220,7 @@
         "say": "Is the temperature rising, or staying the same?",
         "bins": [{"text": "Rising"}, {"text": "Staying the same"}],
         "items": [
-          {"text": "ice warming from -10 °C to -2 °C", "bin": 0},
+          {"text": "ice warming from −10 °C to −2 °C", "bin": 0},
           {"text": "a pan of ice, half melted", "bin": 1},
           {"text": "water heating up for tea", "bin": 0},
           {"text": "pasta water at a full boil", "bin": 1},

@@ -189,7 +189,7 @@ Reread the story together; your child reads from "Later, drying the cups" to "Th
 
 **You need:** the evidence slips from day 1, a pencil, paper
 
-Make a table with columns `points_straight`, `specific`, `other_explanations` and `strength`. Your child scores the first two from 0 to 2 for each slip and counts `other_explanations`, the other ideas the quote could support. Then they compute `strength = points_straight + specific - other_explanations`. "My glasses are somewhere" might be 1 + 1 - 2 = 0; the brochure might be 2 + 2 - 0 = 4. They sort by `strength`.
+Make a table with columns `points_straight`, `specific`, `other_explanations` and `strength`. Your child scores the first two from 0 to 2 for each slip and counts `other_explanations`, the other ideas the quote could support. Then they compute `strength = points_straight + specific - other_explanations`. "My glasses are somewhere" might be 1 + 1 − 2 = 0; the brochure might be 2 + 2 − 0 = 4. They sort by `strength`.
 
 > **Say:** "Did the formula agree with your tape line? If not, is the formula wrong, or were you?"
 

@@ -54,7 +54,7 @@ About 10 minutes.
 
 **Say:** "Our means are close. Now point to your shortest and longest throws. How far apart are they? Now mine."
 
-**Your child:** "Mine go from 88 to 101." If they stop there, say "That's where your throws start and stop. How far apart is that? Subtract." "101 - 88 = 13. Yours is 118 - 70 = 48."
+**Your child:** "Mine go from 88 to 101." If they stop there, say "That's where your throws start and stop. How far apart is that? Subtract." "101 − 88 = 13. Yours is 118 − 70 = 48."
 
 **Say:** "That's the range: the greatest value minus the least. It's a measure of variation, one number that says how much the values vary. Who is the more consistent thrower?"
 
@@ -76,7 +76,7 @@ About 10 minutes.
 
 **Say:** "Find your new range. Does that number describe how much your throws usually vary?"
 
-**Your child:** "101 - 45 = 56. That's bigger than yours now! But five of my throws are still 88 to 101."
+**Your child:** "101 − 45 = 56. That's bigger than yours now! But five of my throws are still 88 to 101."
 
 **Say:** "The range uses only two values, the greatest and the least. If one of them is an outlier, the range can mislead. How would you describe your throws instead?" ("Most land 88 to 101, with one wild throw at 45.")
 
@@ -86,7 +86,7 @@ About 10 minutes.
 
 **Say:** "Now pack for real. Which number tells you what to bring?"
 
-**Your child:** "Town A: 72 - 68 = 4, every day is about 70, so T-shirts. Town B: 88 - 52 = 36, so a jacket and shorts. The mean says what's typical; the range says how different the days are."
+**Your child:** "Town A: 72 − 68 = 4, every day is about 70, so T-shirts. Town B: 88 − 52 = 36, so a jacket and shorts. The mean says what's typical; the range says how different the days are."
 
 ## Day 2: Practice
 
@@ -96,14 +96,14 @@ Your child works the printed page, showing the subtraction for every range. For 
 2. Find the range of 15, 15, 15, 15. What does that range tell you?
 3. Hamid's bean plants grew 12, 13, 13, 14 and 13 cm. Zoe's bean plants grew 8, 18, 13, 10 and 16 cm. Find the mean and the range of each gardener's plants.
 4. Whose plants in problem 3 grew more evenly? How do you know?
-5. The morning temperatures on five winter days in Fargo were -3, 2, 5, 8 and 1 degrees. Find the range.
+5. The morning temperatures on five winter days in Fargo were −3, 2, 5, 8 and 1 degrees. Find the range.
 6. The cheapest bike helmet at a store costs $25, and the helmet prices have a range of $10. How much does the most expensive helmet cost?
 7. To decide whether Tavita or Marco is the more consistent bowler, would you compare their means or their ranges? Why?
 8. Find the range of 20, 21, 22, 22, 23, 50. Is it a good description of how much these values vary? Explain.
 9. Make two data sets of 5 values, both with a mean of 6, one with a range of 2 and one with a range of 8.
 10. Say whether each is a measure of center or of variation: (a) the mean high was 70 degrees; (b) the range was 36 degrees; (c) the median was 10 points; (d) the greatest value minus the least value.
 
-**Answer key:** 1. 9 - 2 = 7 pieces of mail. 2. 15 - 15 = 0; the values don't vary at all. 3. Hamid: total 65, mean 65 ÷ 5 = 13 cm, range 14 - 12 = 2 cm. Zoe: total 65, mean 13 cm, range 18 - 8 = 10 cm. 4. Hamid's, because the range is much smaller while the means are the same. 5. 8 - (-3) = 11 degrees (on a number line, 3 degrees up to 0 and 8 more to 8). 6. $25 + $10 = $35. 7. The ranges, because consistency is about how much the values vary, and the mean only tells what is typical. 8. 50 - 20 = 30. Not a good description: five of the six values are from 20 to 23, a range of only 3; the outlier 50 stretches the range. 9. For example, 5, 6, 6, 6, 7 (total 30, range 2) and 2, 4, 6, 8, 10 (total 30, range 8). 10. (a) center; (b) variation; (c) center; (d) variation.
+**Answer key:** 1. 9 − 2 = 7 pieces of mail. 2. 15 − 15 = 0; the values don't vary at all. 3. Hamid: total 65, mean 65 ÷ 5 = 13 cm, range 14 − 12 = 2 cm. Zoe: total 65, mean 13 cm, range 18 − 8 = 10 cm. 4. Hamid's, because the range is much smaller while the means are the same. 5. 8 − (−3) = 11 degrees (on a number line, 3 degrees up to 0 and 8 more to 8). 6. $25 + $10 = $35. 7. The ranges, because consistency is about how much the values vary, and the mean only tells what is typical. 8. 50 − 20 = 30. Not a good description: five of the six values are from 20 to 23, a range of only 3; the outlier 50 stretches the range. 9. For example, 5, 6, 6, 6, 7 (total 30, range 2) and 2, 4, 6, 8, 10 (total 30, range 8). 10. (a) center; (b) variation; (c) center; (d) variation.
 
 The app game (about 9 minutes) asks for ranges and for whether a number is center or variation, like the card sort. Play it after the page.
 
@@ -140,7 +140,7 @@ The grown-up "runs" a program that says: "range = the last number in the list mi
 
 ## Quick check
 
-1. "Find the range of 12, 5, 9, 20, 14." **Answer:** 20 - 5 = 15
+1. "Find the range of 12, 5, 9, 20, 14." **Answer:** 20 − 5 = 15
 2. "Data set A is 48, 49, 50, 51, 52 and data set B is 30, 40, 50, 60, 70. Both have a mean of 50. Which varies more? How do you know?" **Answer:** B, because its range is 40 and A's range is 4
 3. "Is the median a measure of center or a measure of variation?" **Answer:** Center
 4. "The data 3, 4, 4, 5, 25 has a range of 22. Why might that be misleading?" **Answer:** One outlier, 25; the other four values have a range of only 2

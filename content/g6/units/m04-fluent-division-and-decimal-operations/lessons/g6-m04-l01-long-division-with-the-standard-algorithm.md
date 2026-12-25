@@ -45,7 +45,7 @@ About 10 minutes.
 
 ### Step 3. Record: write each move as long division (9 min)
 
-**Do:** Set up 5,256 ÷ 4 on grid paper, one digit to a square. Replay the dealing one place at a time, and for every move your child writes one line: each plate got 1 thousand (write 1 over the 5), 4 thousands were used (write 4 under the 5), 1 thousand was left (5 - 4 = 1), and the trade plus the 2 hundreds already there made 12 hundreds (bring down the 2 next to the 1).
+**Do:** Set up 5,256 ÷ 4 on grid paper, one digit to a square. Replay the dealing one place at a time, and for every move your child writes one line: each plate got 1 thousand (write 1 over the 5), 4 thousands were used (write 4 under the 5), 1 thousand was left (5 − 4 = 1), and the trade plus the 2 hundreds already there made 12 hundreds (bring down the 2 next to the 1).
 
 **Say:** "Point to the sticky note. Which of the four words was the trade at the bank?"
 

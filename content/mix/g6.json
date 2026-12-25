@@ -94,7 +94,7 @@
 					"ask": "A hockey team played 20 games and won 13. There were no ties. What is the ratio of wins to losses?",
 					"answer": "13:7",
 					"from": "g6-m01-l01",
-					"how": "Find the losses first: 20 - 13 = 7.",
+					"how": "Find the losses first: 20 − 13 = 7.",
 					"check": "20-13 = 7"
 				},
 				{
@@ -288,7 +288,7 @@
 					"check": "6/(1/5) = 30"
 				},
 				{
-					"ask": "Find 6 × (4 + 5) - 8.",
+					"ask": "Find 6 × (4 + 5) − 8.",
 					"answer": "46",
 					"from": "g5-m01-l01",
 					"check": "6*(4+5)-8 = 46"
@@ -325,7 +325,7 @@
 					"ask": "A $45 pair of sneakers is 20% off. What is the sale price?",
 					"answer": "$36",
 					"from": "g6-m02-l02",
-					"how": "10% of 45 is 4.50, so 20% is $9. Take that off: 45 - 9.",
+					"how": "10% of 45 is 4.50, so 20% is $9. Take that off: 45 − 9.",
 					"check": "45-20/100*45 = 36"
 				},
 				{
@@ -555,7 +555,7 @@
 					"ask": "A tablet on sale costs $120. That is 75% of its usual price. How much do you save?",
 					"answer": "$40",
 					"from": "g6-m02-l03",
-					"how": "75% is 120, so 25% is 40 and the usual price is 160. You save 160 - 120.",
+					"how": "75% is 120, so 25% is 40 and the usual price is 160. You save 160 − 120.",
 					"check": "120/75*100-120 = 40"
 				}
 			]
@@ -613,7 +613,7 @@
 					"ask": "Of 80 plants in a greenhouse, 45% are tomatoes and the rest are peppers. How many are peppers?",
 					"answer": "44 peppers",
 					"from": "g6-m02-l02",
-					"how": "45% of 80 is 36 tomatoes. The rest is 80 - 36. (Or find 55% of 80.)",
+					"how": "45% of 80 is 36 tomatoes. The rest is 80 − 36. (Or find 55% of 80.)",
 					"check": "80-45/100*80 = 44"
 				},
 				{
@@ -644,10 +644,10 @@
 					"check": "3/(1/2) = 6"
 				},
 				{
-					"ask": "Subtract: 6 1/4 - 2 2/3 = ?",
+					"ask": "Subtract: 6 1/4 − 2 2/3 = ?",
 					"answer": "3 7/12",
 					"from": "g5-m05-l04",
-					"how": "Trade 1 whole: 5 15/12 - 2 8/12.",
+					"how": "Trade 1 whole: 5 15/12 − 2 8/12.",
 					"check": "6+1/4-2-2/3 = 43/12"
 				},
 				{
@@ -763,7 +763,7 @@
 					"ask": "A band has sold 63 tickets, which is 35% of the seats. How many seats are still empty?",
 					"answer": "117 seats",
 					"from": "g6-m02-l03",
-					"how": "35% is 63, so 5% is 9 and 100% is 180. Then 180 - 63.",
+					"how": "35% is 63, so 5% is 9 and 100% is 180. Then 180 − 63.",
 					"check": "63/35*100-63 = 117"
 				},
 				{
@@ -1084,7 +1084,7 @@
 					"check": "(3248/4)/(3248/8) = 2"
 				},
 				{
-					"ask": "60 - 18.274",
+					"ask": "60 − 18.274",
 					"answer": "41.726",
 					"from": "g6-m04-l03",
 					"how": "Write 60.000, then regroup across the zeros.",
@@ -1234,7 +1234,7 @@
 					"ask": "A tent costs $150. It is 30% off, and members save $10 more after that. What does a member pay?",
 					"answer": "$95",
 					"from": "g6-m02-l02",
-					"how": "30% of 150 is 45. Then 150 - 45 - 10.",
+					"how": "30% of 150 is 45. Then 150 − 45 − 10.",
 					"check": "150-30/100*150-10 = 95"
 				},
 				{
@@ -1355,7 +1355,7 @@
 					"ask": "In a four-day bike ride, a family rides 18.4, 22.75 and 16.9 kilometers on the first three days. The whole route is 80 kilometers. How far is the last day?",
 					"answer": "21.95 kilometers",
 					"from": "g6-m04-l03",
-					"how": "The first three days are 58.05 kilometers. Then 80.00 - 58.05.",
+					"how": "The first three days are 58.05 kilometers. Then 80.00 − 58.05.",
 					"check": "80-(18.4+22.75+16.9) = 21.95"
 				},
 				{
@@ -1474,7 +1474,7 @@
 					"ask": "Out of 16 chess games, Zeb won 7, lost 5 and tied the rest. What is the ratio of ties to wins?",
 					"answer": "4:7",
 					"from": "g6-m01-l01",
-					"how": "Find the ties first: 16 - 7 - 5.",
+					"how": "Find the ties first: 16 − 7 − 5.",
 					"check": "16-7-5 = 4"
 				},
 				{
@@ -1523,7 +1523,7 @@
 					"ask": "Work out 8 × 47 in your head by splitting 47. Write how you did it.",
 					"answer": "376. 8 × 40 + 8 × 7 = 320 + 56.",
 					"from": "g6-m05-l04",
-					"how": "Another good way: 8 × 50 - 8 × 3 = 400 - 24.",
+					"how": "Another good way: 8 × 50 − 8 × 3 = 400 − 24.",
 					"check": "8*40+8*7 = 376"
 				},
 				{
@@ -1536,7 +1536,7 @@
 					"ask": "Cherries cost $5.80 a kilogram. Nell buys 1.5 kilograms and pays with a $10 bill. How much change does Nell get?",
 					"answer": "$1.30",
 					"from": "g6-m04-l04",
-					"how": "5.80 × 1.5 = 8.70. Then 10.00 - 8.70.",
+					"how": "5.80 × 1.5 = 8.70. Then 10.00 − 8.70.",
 					"check": "10-5.80*1.5 = 1.3"
 				},
 				{
@@ -1568,7 +1568,7 @@
 					"check": "87/3-90/5 = 11"
 				},
 				{
-					"ask": "7.2 - 0.485",
+					"ask": "7.2 − 0.485",
 					"answer": "6.715",
 					"from": "g6-m04-l03",
 					"how": "Write 7.200 and regroup.",
@@ -1692,10 +1692,10 @@
 					"how": "A good answer names the 0 as well as the number."
 				},
 				{
-					"ask": "Fill in the blank: 7 × 58 = 7 × 60 - 7 × ___. Then find 7 × 58.",
+					"ask": "Fill in the blank: 7 × 58 = 7 × 60 − 7 × ___. Then find 7 × 58.",
 					"answer": "2, and 7 × 58 = 406",
 					"from": "g6-m05-l04",
-					"how": "58 is 60 - 2.",
+					"how": "58 is 60 − 2.",
 					"check": "7*60-7*2 = 406"
 				},
 				{
@@ -1899,7 +1899,7 @@
 					"how": "Leave off the signs and order the distances: 0.9, 2.5, 3.5, 4, 5."
 				},
 				{
-					"ask": "Subtract: 20 - 7.45 = ?",
+					"ask": "Subtract: 20 − 7.45 = ?",
 					"answer": "12.55",
 					"from": "g5-m04-l02",
 					"check": "20-7.45 = 12.55"
@@ -2181,7 +2181,7 @@
 				},
 				{
 					"ask": "To find how far (−9, 1) is from (−3, 1), Jory adds 9 and 3 and gets 12. What went wrong?",
-					"answer": "Both points are on the same side of the y-axis, so subtract: 9 - 3 = 6 units.",
+					"answer": "Both points are on the same side of the y-axis, so subtract: 9 − 3 = 6 units.",
 					"from": "g6-m07-l04",
 					"how": "Add only when the axis is between the two points.",
 					"check": "9-3 = 6"
@@ -2294,7 +2294,7 @@
 				},
 				{
 					"ask": "A square patio is 8 tiles on each side. Then 3 tiles break. Write one expression for the tiles left, and find it.",
-					"answer": "8² - 3 = 61 tiles",
+					"answer": "8² − 3 = 61 tiles",
 					"from": "g6-m08-l02",
 					"how": "The square has 8 × 8 = 64 tiles.",
 					"check": "8**2-3 = 61"
@@ -2334,7 +2334,7 @@
 				},
 				{
 					"ask": "Write an expression for each: 9 less than y, and the quotient of y and 9.",
-					"answer": "y - 9, and y ÷ 9 (or y/9)",
+					"answer": "y − 9, and y ÷ 9 (or y/9)",
 					"from": "g6-m08-l03",
 					"how": "\"9 less than y\" starts at y and takes 9 away."
 				},
@@ -2381,14 +2381,14 @@
 					"check": "27/2*5 = 67.5"
 				},
 				{
-					"ask": "40 - 3 × 2³",
+					"ask": "40 − 3 × 2³",
 					"answer": "16",
 					"from": "g6-m08-l02",
-					"how": "The exponent first: 8. Then 3 × 8 = 24, then 40 - 24.",
+					"how": "The exponent first: 8. Then 3 × 8 = 24, then 40 − 24.",
 					"check": "40-3*2**3 = 16"
 				},
 				{
-					"ask": "Write a story to go with 20 - 3n.",
+					"ask": "Write a story to go with 20 − 3n.",
 					"answer": "Any story that starts with 20 and takes away 3 again and again, such as having $20 and buying n pens at $3 each.",
 					"from": "g6-m08-l03",
 					"how": "3n is 3 for each of n things, taken from 20."
@@ -2408,7 +2408,7 @@
 					"check": "4-9 = -5"
 				},
 				{
-					"ask": "(7 - 4)² + 18 ÷ 6",
+					"ask": "(7 − 4)² + 18 ÷ 6",
 					"answer": "12",
 					"from": "g6-m08-l02",
 					"how": "Parentheses: 3. Exponent: 9. Division: 3. Then add.",
@@ -2513,15 +2513,15 @@
 					"how": "The lowest number is the one farthest left on the number line."
 				},
 				{
-					"ask": "15.03 - 6.778",
+					"ask": "15.03 − 6.778",
 					"answer": "8.252",
 					"from": "g6-m04-l03",
 					"how": "Write 15.030 and regroup.",
 					"check": "15.03-6.778 = 8.252"
 				},
 				{
-					"ask": "Which expression means \"6 less than the product of 5 and k\"? A: 6 - 5k. B: 5k - 6. C: 5(k - 6). D: 5 + k - 6.",
-					"answer": "B, 5k - 6",
+					"ask": "Which expression means \"6 less than the product of 5 and k\"? A: 6 − 5k. B: 5k − 6. C: 5(k − 6). D: 5 + k − 6.",
+					"answer": "B, 5k − 6",
 					"from": "g6-m08-l03",
 					"how": "Start with the product 5k. Then take 6 away."
 				},
@@ -2561,10 +2561,10 @@
 					"check": "(2*(6+2)+2*(4+1))*5 = 130"
 				},
 				{
-					"ask": "100 - (2 + 6)² ÷ 4",
+					"ask": "100 − (2 + 6)² ÷ 4",
 					"answer": "84",
 					"from": "g6-m08-l02",
-					"how": "8² = 64, then 64 ÷ 4 = 16, then 100 - 16.",
+					"how": "8² = 64, then 64 ÷ 4 = 16, then 100 − 16.",
 					"check": "100-(2+6)**2/4 = 84"
 				},
 				{
@@ -2588,7 +2588,7 @@
 					"check": "65/100*640 = 416"
 				},
 				{
-					"ask": "Evaluate 3(n + 7) - 2n when n = 6.",
+					"ask": "Evaluate 3(n + 7) − 2n when n = 6.",
 					"answer": "27",
 					"from": "g6-m08-l05",
 					"how": "3 × 13 = 39, and 2 × 6 = 12.",
@@ -2620,7 +2620,7 @@
 			"problems": [
 				{
 					"ask": "Write an expression for 4 times the difference of m and 7.",
-					"answer": "4(m - 7)",
+					"answer": "4(m − 7)",
 					"from": "g6-m08-l03",
 					"how": "The difference goes in parentheses, so all of it is multiplied by 4."
 				},
@@ -2685,7 +2685,7 @@
 					"check": "2*7**2+10 = 108"
 				},
 				{
-					"ask": "Which of 3, 5, 7, 9 makes 4x - 6 = 22 true?",
+					"ask": "Which of 3, 5, 7, 9 makes 4x − 6 = 22 true?",
 					"answer": "7",
 					"from": "g6-m09-l01",
 					"how": "Put each number in for x: you get 6, 14, 22 and 30.",
@@ -2705,7 +2705,7 @@
 					"how": "Terms are the parts being added. 2(y + 1) is one term because it is a product."
 				},
 				{
-					"ask": "A dog year rule says a dog of n years (2 or older) is like a person of 24 + 4(n - 2) years. How old is a 9-year-old dog by this rule?",
+					"ask": "A dog year rule says a dog of n years (2 or older) is like a person of 24 + 4(n − 2) years. How old is a 9-year-old dog by this rule?",
 					"answer": "52 years",
 					"from": "g6-m08-l05",
 					"how": "Parentheses first: 7. Then 4 × 7 = 28, and 24 + 28.",
@@ -2803,7 +2803,7 @@
 				},
 				{
 					"ask": "Ivy is v years old, and her cousin is twice as old less 3 years. Write an expression for the cousin's age, and find it when v is 11.",
-					"answer": "2v - 3, and 19 when v is 11",
+					"answer": "2v − 3, and 19 when v is 11",
 					"from": "g6-m09-l02",
 					"how": "Twice v is 2v. Then take away 3.",
 					"check": "2*11-3 = 19"
@@ -2851,7 +2851,7 @@
 					"ask": "Solve n + 2/3 = 1 1/2.",
 					"answer": "n = 5/6",
 					"from": "g6-m09-l03",
-					"how": "In sixths it is 9/6 - 4/6.",
+					"how": "In sixths it is 9/6 − 4/6.",
 					"check": "3/2-2/3 = 5/6"
 				},
 				{
@@ -2875,7 +2875,7 @@
 					"how": "In a measuring story, it should also name the unit."
 				},
 				{
-					"ask": "Are 7y - 2y and 5y equivalent? Explain with 7 groups of y.",
+					"ask": "Are 7y − 2y and 5y equivalent? Explain with 7 groups of y.",
 					"answer": "Yes. 7 groups of y take away 2 groups of y leaves 5 groups of y.",
 					"from": "g6-m08-l06",
 					"check": "7-2 = 5"
@@ -3070,7 +3070,7 @@
 				},
 				{
 					"ask": "A 30-page sketchbook loses p pages as they are torn out. Write an equation for the pages left, l, and find l when p is 13.",
-					"answer": "l = 30 - p, and l = 17",
+					"answer": "l = 30 − p, and l = 17",
 					"from": "g6-m10-l02",
 					"check": "30-13 = 17"
 				},
@@ -3078,7 +3078,7 @@
 					"ask": "Rosalind has walked 3/4 of a trail, and that is 4.5 miles. How many miles are left?",
 					"answer": "1.5 miles",
 					"from": "g6-m09-l05",
-					"how": "(3/4)t = 4.5, so the trail is t = 6 miles. Then 6 - 4.5.",
+					"how": "(3/4)t = 4.5, so the trail is t = 6 miles. Then 6 − 4.5.",
 					"check": "4.5/(3/4)-4.5 = 1.5"
 				},
 				{
@@ -3213,7 +3213,7 @@
 					"check": "(75.50-9.50)/4 = 16.5"
 				},
 				{
-					"ask": "Find 3 × [20 - (4 + 6)].",
+					"ask": "Find 3 × [20 − (4 + 6)].",
 					"answer": "30",
 					"from": "g5-m01-l02",
 					"check": "3*(20-(4+6)) = 30"
@@ -3484,9 +3484,9 @@
 				},
 				{
 					"ask": "Find the area of an L shape two different ways: a 9 by 8 rectangle with a 4 by 3 corner cut off the top right (4 wide, 3 tall).",
-					"answer": "60 square units. Subtract: 72 - 12. Or add: a 9 by 5 strip and a 5 by 3 piece, 45 + 15.",
+					"answer": "60 square units. Subtract: 72 − 12. Or add: a 9 by 5 strip and a 5 by 3 piece, 45 + 15.",
 					"from": "g6-m11-l03",
-					"how": "Both ways must agree. For the pieces, the missing lengths are 9 - 4 = 5 and 8 - 3 = 5.",
+					"how": "Both ways must agree. For the pieces, the missing lengths are 9 − 4 = 5 and 8 − 3 = 5.",
 					"check": "9*8-4*3 = 60"
 				},
 				{
@@ -3541,7 +3541,7 @@
 					"ask": "An 18-foot by 12-foot yard has a square pond in it, 5 feet on each side. Grass seed covers 30 square feet per bag. How many bags cover the rest of the yard?",
 					"answer": "7 bags",
 					"from": "g6-m11-l03",
-					"how": "216 - 25 = 191 square feet. 191 ÷ 30 is a bit more than 6, so buy 7.",
+					"how": "216 − 25 = 191 square feet. 191 ÷ 30 is a bit more than 6, so buy 7.",
 					"check": "(18*12-5*5+19)/30 = 7"
 				},
 				{
@@ -3723,7 +3723,7 @@
 			"timed": 50,
 			"problems": [
 				{
-					"ask": "3 + 2 × (9 - 4)²",
+					"ask": "3 + 2 × (9 − 4)²",
 					"answer": "53",
 					"from": "g6-m08-l02",
 					"how": "5² = 25, then 2 × 25 = 50, then add 3.",
@@ -3824,10 +3824,10 @@
 					"check": "2+3+2+1+1 = 9"
 				},
 				{
-					"ask": "Subtract: 7/8 - 1/3 = ?",
+					"ask": "Subtract: 7/8 − 1/3 = ?",
 					"answer": "13/24",
 					"from": "g5-m05-l02",
-					"how": "21/24 - 8/24.",
+					"how": "21/24 − 8/24.",
 					"check": "7/8-1/3 = 13/24"
 				},
 				{
@@ -4015,7 +4015,7 @@
 				},
 				{
 					"ask": "A video game store buys g used games for $4 each and sells them for $9 each. Write an expression for the money it makes on them. How much is that for 15 games?",
-					"answer": "9g - 4g, or 5g. For 15 games it is $75.",
+					"answer": "9g − 4g, or 5g. For 15 games it is $75.",
 					"from": "g6-m08-l03",
 					"how": "Each game brings in 9 and costs 4, so the store makes 5 on each.",
 					"check": "(9-4)*15 = 75"
@@ -4119,7 +4119,7 @@
 				},
 				{
 					"ask": "A table has x: 5, 9, 14 and y: 1, 5, 10. Write an equation for y, and find y when x is 60.",
-					"answer": "y = x - 4, and y = 56",
+					"answer": "y = x − 4, and y = 56",
 					"from": "g6-m10-l02",
 					"how": "Every y is 4 less than its x.",
 					"check": "60-4 = 56"
@@ -4148,7 +4148,7 @@
 					"ask": "A 2-liter bottle of juice fills cups of 0.35, 0.4 and 0.275 liter. How much juice is left?",
 					"answer": "0.975 liter",
 					"from": "g6-m04-l03",
-					"how": "The cups take 1.025 liters. Then 2.000 - 1.025.",
+					"how": "The cups take 1.025 liters. Then 2.000 − 1.025.",
 					"check": "2-(0.35+0.4+0.275) = 0.975"
 				},
 				{
@@ -4193,7 +4193,7 @@
 					"ask": "Waits for two rides, in minutes, have these five-number summaries. Dragon: 5, 15, 20, 25, 60. Comet: 5, 10, 20, 40, 50. For which ride can you better guess your wait? Use the IQR.",
 					"answer": "Dragon. Its IQR is 10 minutes, and Comet's is 30.",
 					"from": "g6-m13-l03",
-					"how": "The IQR is Q3 - Q1, the spread of the middle half.",
+					"how": "The IQR is Q3 − Q1, the spread of the middle half.",
 					"check": "25-15 = 10"
 				},
 				{
@@ -4216,7 +4216,7 @@
 					"check": "36/1.5 = 24"
 				},
 				{
-					"ask": "Subtract: 9 - 3 3/5 = ?",
+					"ask": "Subtract: 9 − 3 3/5 = ?",
 					"answer": "5 2/5",
 					"from": "g5-m05-l04",
 					"check": "9-3.6 = 5.4"
@@ -4355,7 +4355,7 @@
 				},
 				{
 					"ask": "A tower has 4 floors, and each floor is a square of 6 rooms by 6 rooms. The top floor is missing 5 rooms. Write an expression and find how many rooms there are.",
-					"answer": "4 × 6² - 5 = 139 rooms",
+					"answer": "4 × 6² − 5 = 139 rooms",
 					"from": "g6-m08-l02",
 					"how": "6² = 36, then 4 × 36 = 144.",
 					"check": "4*6**2-5 = 139"
@@ -4398,7 +4398,7 @@
 					"ask": "Q1 is 14.5 and the IQR is 8. What is Q3?",
 					"answer": "22.5",
 					"from": "g6-m13-l03",
-					"how": "IQR = Q3 - Q1, so add it to Q1.",
+					"how": "IQR = Q3 − Q1, so add it to Q1.",
 					"check": "14.5+8 = 22.5"
 				},
 				{
@@ -4660,7 +4660,7 @@
 					"check": "(4+7)/2 = 5.5"
 				},
 				{
-					"ask": "Fill in the table for y = 15 - x with x: 0, 4, 9 and 15.",
+					"ask": "Fill in the table for y = 15 − x with x: 0, 4, 9 and 15.",
 					"answer": "y: 15, 11, 6, 0",
 					"from": "g6-m10-l02",
 					"how": "Here y goes down when x goes up.",
@@ -4773,7 +4773,7 @@
 					"check": "(9+6)/3 = 5"
 				},
 				{
-					"ask": "In g = 200 - 25d, a bag of dog food has g ounces left after d days. Which variable is dependent? How much is left after 6 days?",
+					"ask": "In g = 200 − 25d, a bag of dog food has g ounces left after d days. Which variable is dependent? How much is left after 6 days?",
 					"answer": "g is dependent. 50 ounces are left.",
 					"from": "g6-m10-l01",
 					"how": "The food left depends on the days gone by.",
@@ -4883,10 +4883,10 @@
 		{
 			"problems": [
 				{
-					"ask": "A hill climb is open to anyone whose age a makes a - 4 > 6 true. Who can join: a 9-year-old, a 10-year-old or an 11-year-old?",
+					"ask": "A hill climb is open to anyone whose age a makes a − 4 > 6 true. Who can join: a 9-year-old, a 10-year-old or an 11-year-old?",
 					"answer": "Only the 11-year-old",
 					"from": "g6-m09-l01",
-					"how": "9 - 4 = 5 and 10 - 4 = 6 are not greater than 6. 11 - 4 = 7 is.",
+					"how": "9 − 4 = 5 and 10 − 4 = 6 are not greater than 6. 11 − 4 = 7 is.",
 					"check": "11 - 4 = 7"
 				},
 				{
@@ -5059,10 +5059,10 @@
 					"check": "(36+38)/2-(33+34)/2 = 3.5"
 				},
 				{
-					"ask": "Write 5(2n + 3) - 4n as simply as you can.",
+					"ask": "Write 5(2n + 3) − 4n as simply as you can.",
 					"answer": "6n + 15",
 					"from": "g6-m08-l06",
-					"how": "10n + 15 - 4n. Then take 4n from 10n.",
+					"how": "10n + 15 − 4n. Then take 4n from 10n.",
 					"check": "5*2-4 = 6"
 				},
 				{
@@ -5109,7 +5109,7 @@
 				},
 				{
 					"ask": "A hot spring cools as it flows. The table shows meters from the spring, x: 0, 1, 2, 3, and degrees, y: 60, 59, 58, 57. Write an equation, and find y at 25 meters.",
-					"answer": "y = 60 - x, and y = 35 degrees",
+					"answer": "y = 60 − x, and y = 35 degrees",
 					"from": "g6-m10-l02",
 					"how": "It drops 1 degree for each meter.",
 					"check": "60-25 = 35"

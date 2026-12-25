@@ -37,7 +37,7 @@
     {
       "id": "g6-m13-l05-c2",
       "prompt": "Write the tomato heights in order: 18, 42, 45, 47, 48, 48, 50, 51, 52, 52, 53, 54, 55, 56, 58 cm. Say: 'Give a measure of center and a measure of variation. Then describe the overall pattern and anything that doesn't fit it.'",
-      "lookFor": "Median 51 cm and IQR 54 - 47 = 7 cm (the 8th value; Q1 is the median of the lower 7 values and Q3 of the upper 7). Most plants are 42 to 58 cm tall and fairly evenly spread there. The 18 cm plant is a striking departure, far below the rest.",
+      "lookFor": "Median 51 cm and IQR 54 − 47 = 7 cm (the 8th value; Q1 is the median of the lower 7 values and Q3 of the upper 7). Most plants are 42 to 58 cm tall and fairly evenly spread there. The 18 cm plant is a striking departure, far below the rest.",
       "ifNotYet": "Make a dot plot first, then cover the 18 with a finger and ask 'What do most plants look like?' Then uncover it and ask 'What doesn't fit?' Describe one dot plot a day for a week.",
       "standards": ["6.SP.B.5.c"],
       "milestone": "Center, variation, pattern and departure all given, with numbers and units."

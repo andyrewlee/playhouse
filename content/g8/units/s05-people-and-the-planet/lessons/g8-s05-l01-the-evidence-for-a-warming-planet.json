@@ -58,7 +58,7 @@
               "kind": "table",
               "rows": [
                 ["1880s", "1900s", "1920s", "1940s", "1960s", "1980s", "2000s", "2010s"],
-                ["-0.21", "-0.31", "-0.24", "0.04", "-0.03", "0.25", "0.59", "0.81"]
+                ["−0.21", "−0.31", "−0.24", "0.04", "−0.03", "0.25", "0.59", "0.81"]
               ]
             }
           },
@@ -156,7 +156,7 @@
       },
       {
         "type": "choose",
-        "say": "On a graph, zero stands for the average of 1951 to 1980. The 1900s are at -0.31, and the 2010s are at 0.81. How much warmer were the 2010s?",
+        "say": "On a graph, zero stands for the average of 1951 to 1980. The 1900s are at −0.31, and the 2010s are at 0.81. How much warmer were the 2010s?",
         "options": [
           {"text": "1.12 degrees"},
           {"text": "0.81 degrees"},

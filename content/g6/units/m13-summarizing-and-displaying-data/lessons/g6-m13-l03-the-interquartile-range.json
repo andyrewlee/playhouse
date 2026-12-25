@@ -5,7 +5,7 @@
   "strand": "math",
   "domain": "Math",
   "standards": ["6.SP.B.5.c", "MP7"],
-  "objective": "Your child finds the interquartile range (IQR = Q3 - Q1), the width of the box in a box plot, and explains it as the spread of the middle half of the data. They see that one outlier can change the range a lot but leaves the IQR almost or exactly the same, and they compare the variation of two groups by their IQRs, even when the medians match.",
+  "objective": "Your child finds the interquartile range (IQR = Q3 − Q1), the width of the box in a box plot, and explains it as the spread of the middle half of the data. They see that one outlier can change the range a lot but leaves the IQR almost or exactly the same, and they compare the variation of two groups by their IQRs, even when the medians match.",
   "objectiveChild": "I can find the interquartile range and use it to describe and compare how spread out the middle half of the data is.",
   "durationMin": 40,
   "sessions": 2,
@@ -29,7 +29,7 @@
     {
       "id": "g6-m13-l03-c1",
       "prompt": "Write 3, 5, 7, 8, 10, 12, 14, 15. Say: 'Find Q1, Q3 and the interquartile range. What does the IQR tell you about this data?'",
-      "lookFor": "Q1 = 6 (halfway between 5 and 7), Q3 = 13 (halfway between 12 and 14), IQR = 13 - 6 = 7. The middle half of the values are spread over 7 units.",
+      "lookFor": "Q1 = 6 (halfway between 5 and 7), Q3 = 13 (halfway between 12 and 14), IQR = 13 − 6 = 7. The middle half of the values are spread over 7 units.",
       "ifNotYet": "Find the five-number summary first and draw the box plot, then ask 'How wide is the box?' Do one IQR a day for a week, always drawing the box.",
       "standards": ["6.SP.B.5.c"],
       "milestone": "Quartiles and IQR right, with the meaning in words."
@@ -37,7 +37,7 @@
     {
       "id": "g6-m13-l03-c2",
       "prompt": "Write 10, 12, 14, 15, 16, 17, 19, 20. Then cross out the 20 and write 80. Say: 'Find the range and the IQR before and after the change. Which measure was changed by the outlier, and why?'",
-      "lookFor": "Before: range 20 - 10 = 10, IQR 18 - 13 = 5. After: range 80 - 10 = 70, IQR still 5. The range uses the greatest value, so it jumps. The IQR uses only the middle half, so it doesn't change.",
+      "lookFor": "Before: range 20 − 10 = 10, IQR 18 − 13 = 5. After: range 80 − 10 = 70, IQR still 5. The range uses the greatest value, so it jumps. The IQR uses only the middle half, so it doesn't change.",
       "ifNotYet": "Make the data with sticky notes and draw both box plots, one above the other. Ask 'Which part of the picture moved? Did the box move?' Try one outlier swap a day for a week.",
       "standards": ["6.SP.B.5.c", "MP7"],
       "milestone": "Both measures right before and after, with the reason the IQR is resistant."
@@ -45,7 +45,7 @@
     {
       "id": "g6-m13-l03-c3",
       "prompt": "Draw two box plots on one number line: Class A's quiz scores (least 6, Q1 11, median 13, Q3 14, greatest 18) and Class B's (least 4, Q1 7, median 13, Q3 16, greatest 19). Say: 'Which class's middle half varies more? Use the IQR to convince me.'",
-      "lookFor": "Class B: its IQR is 16 - 7 = 9, while Class A's is 14 - 11 = 3. The medians are the same, 13, but the middle half of Class B's scores are spread three times as wide.",
+      "lookFor": "Class B: its IQR is 16 − 7 = 9, while Class A's is 14 − 11 = 3. The medians are the same, 13, but the middle half of Class B's scores are spread three times as wide.",
       "ifNotYet": "Shade each box in a different color and ask 'Which box is wider? By how much?' Compare one pair of box plots a day for a week.",
       "standards": ["6.SP.B.5.c"],
       "milestone": "Compares IQRs with numbers and says what they mean."
@@ -79,7 +79,7 @@
         "type": "show",
         "say": "The interquartile range is Q3 minus Q1. It is the width of the box, and it tells how spread out the middle half of the data is.",
         "look": {"model": {"kind": "box-plot", "from": 4, "to": 24, "step": 2, "low": 4, "q1": 8, "median": 11, "q3": 16, "high": 22}},
-        "show": [{"text": "IQR = Q3 - Q1"}, {"text": "Walking times: 16 - 8 = 8 minutes"}]
+        "show": [{"text": "IQR = Q3 − Q1"}, {"text": "Walking times: 16 − 8 = 8 minutes"}]
       },
       {
         "type": "choose",

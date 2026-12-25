@@ -5,7 +5,7 @@
   "strand": "math",
   "domain": "Math",
   "standards": ["6.EE.B.8", "6.EE.B.5", "MP6"],
-  "objective": "Your child writes an inequality such as h > 48 or t < -2 for a condition in a real-world problem, explains that it has infinitely many solutions, and shows them on a number line with an open circle and an arrow. They test values by substitution to decide which ones are solutions, including the edge value, decimals, fractions and negative numbers, and meet the closed circle for 'at least' and 'at most'.",
+  "objective": "Your child writes an inequality such as h > 48 or t < −2 for a condition in a real-world problem, explains that it has infinitely many solutions, and shows them on a number line with an open circle and an arrow. They test values by substitution to decide which ones are solutions, including the edge value, decimals, fractions and negative numbers, and meet the closed circle for 'at least' and 'at most'.",
   "objectiveChild": "I can write an inequality for a condition, explain why it has infinitely many solutions, and show them on a number line.",
   "durationMin": 40,
   "sessions": 2,
@@ -39,9 +39,9 @@
     },
     {
       "id": "g6-m09-l06-c2",
-      "prompt": "Say: 'The temperature all night was below -2 degrees. Write an inequality for the temperature t and draw it on a number line. Is -3 a solution? Is -2? Is 0?'",
-      "lookFor": "t < -2, with an open circle at -2 and an arrow to the left. -3 is a solution because it is to the left of -2; -2 and 0 are not.",
-      "ifNotYet": "Draw a number line from -5 to 5 and put a finger on -2. Ask 'Which way is colder?' and walk the finger left. Do one inequality with negatives a day for a week, then ask again.",
+      "prompt": "Say: 'The temperature all night was below −2 degrees. Write an inequality for the temperature t and draw it on a number line. Is −3 a solution? Is −2? Is 0?'",
+      "lookFor": "t < −2, with an open circle at −2 and an arrow to the left. −3 is a solution because it is to the left of −2; −2 and 0 are not.",
+      "ifNotYet": "Draw a number line from −5 to 5 and put a finger on −2. Ask 'Which way is colder?' and walk the finger left. Do one inequality with negatives a day for a week, then ask again.",
       "standards": ["6.EE.B.8", "6.EE.B.5"],
       "milestone": "All checks right on one day, with the edge value tested each time."
     },
@@ -117,7 +117,7 @@
       },
       {
         "type": "choose",
-        "say": "The temperature stayed below -2 degrees all night. Which number line shows it?",
+        "say": "The temperature stayed below −2 degrees all night. Which number line shows it?",
         "options": [
           {"model": {"kind": "inequality", "from": -6, "to": 6, "step": 1, "at": -2, "side": "right", "open": true}},
           {"model": {"kind": "inequality", "from": -6, "to": 6, "step": 1, "at": 2, "side": "left", "open": true}},
@@ -126,24 +126,24 @@
         ],
         "answer": 2,
         "hints": [
-          "Is a colder temperature greater or less than -2?",
-          "Is the edge a solution? Did the temperature ever get to exactly -2?"
+          "Is a colder temperature greater or less than −2?",
+          "Is the edge a solution? Did the temperature ever get to exactly −2?"
         ]
       },
       {
         "type": "sort",
-        "say": "Is each number a solution of n < -1?",
+        "say": "Is each number a solution of n < −1?",
         "bins": [{"text": "Solution"}, {"text": "Not a solution"}],
         "items": [
-          {"text": "-4", "bin": 0},
-          {"text": "-1", "bin": 1},
-          {"text": "-1.5", "bin": 0},
+          {"text": "−4", "bin": 0},
+          {"text": "−1", "bin": 1},
+          {"text": "−1.5", "bin": 0},
           {"text": "0", "bin": 1},
-          {"text": "-1/2", "bin": 1},
-          {"text": "-1.01", "bin": 0}
+          {"text": "−1/2", "bin": 1},
+          {"text": "−1.01", "bin": 0}
         ],
         "hints": [
-          "Stand on -1 on the floor line. Which way do you walk to find numbers that are less?",
+          "Stand on −1 on the floor line. Which way do you walk to find numbers that are less?",
           "Is the edge itself a solution? For the numbers near it, are they to the left or to the right?"
         ]
       },

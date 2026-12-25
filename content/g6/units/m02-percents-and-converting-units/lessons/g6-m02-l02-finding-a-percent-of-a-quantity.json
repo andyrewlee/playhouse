@@ -40,7 +40,7 @@
     {
       "id": "g6-m02-l02-c2",
       "prompt": "Say: 'A $60 jacket is 35% off. How much money do you save? How much do you pay?'",
-      "lookFor": "You save $21 and pay $39. 10% of 60 is 6, so 30% is 18; 5% is 3; 18 + 3 = 21. Then 60 - 21 = 39.",
+      "lookFor": "You save $21 and pay $39. 10% of 60 is 6, so 30% is 18; 5% is 3; 18 + 3 = 21. Then 60 − 21 = 39.",
       "ifNotYet": "Ask 'What is 10% of 60? What is half of that?' Build 35% from 10%, 10%, 10% and 5%. Read one sale sign together each day for a week, then ask again.",
       "standards": ["6.RP.A.3.c"],
       "milestone": "All checks right on one day, with a model or the steps for each."

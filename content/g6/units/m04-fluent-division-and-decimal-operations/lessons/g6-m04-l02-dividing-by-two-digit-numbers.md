@@ -53,7 +53,7 @@ About 10 minutes.
 
 ### Step 4. Fix: when the guess is off (10 min)
 
-**Do:** Fold the ladder away. Show 4,067 ÷ 83. Your child rounds 83 to 80 and guesses 406 ÷ 80 is about 5, then tests it: 5 × 83 = 415, more than 406. They try 4: 4 × 83 = 332, 406 - 332 = 74, bring down the 7, and 747 ÷ 83 = 9. The answer is 49. Then show 2,961 ÷ 47. Rounding to 50 suggests 5, but 296 - 235 = 61, and 61 is more than 47, so they try 6: 296 - 282 = 14, bring down the 1, 141 ÷ 47 = 3. The answer is 63.
+**Do:** Fold the ladder away. Show 4,067 ÷ 83. Your child rounds 83 to 80 and guesses 406 ÷ 80 is about 5, then tests it: 5 × 83 = 415, more than 406. They try 4: 4 × 83 = 332, 406 − 332 = 74, bring down the 7, and 747 ÷ 83 = 9. The answer is 49. Then show 2,961 ÷ 47. Rounding to 50 suggests 5, but 296 − 235 = 61, and 61 is more than 47, so they try 6: 296 − 282 = 14, bring down the 1, 141 ÷ 47 = 3. The answer is 63.
 
 **Say:** "Both first guesses were off, and that's normal. How did each one tell you which way to fix it?"
 

@@ -168,7 +168,7 @@ Your child designs a record for one stop using clearly named variables: place_na
 
 > **Say:** "Fort Mandan runs from November to April. What does your formula give? Why is it wrong, and how could you fix it?"
 
-**Look for:** Clear, specific variable names with the right kind of data, and the bug noticed: 4 - 11 gives a negative number because the stay crosses into a new year. A fix might add 12 when the answer is negative, or store the year too.
+**Look for:** Clear, specific variable names with the right kind of data, and the bug noticed: 4 − 11 gives a negative number because the stay crosses into a new year. A fix might add 12 when the answer is negative, or store the year too.
 
 ## Common mistakes and fixes
 

@@ -14,7 +14,7 @@ The unit runs about six weeks at one lesson a week, each over two days of about 
 | --- | --- | --- |
 | g6-m13-l01 Histograms | Group data into equal intervals, make a frequency table and a histogram, and read it for the count, cutoffs and the median's interval. | 6.SP.B.4, MP4 |
 | g6-m13-l02 Box plots and the five-number summary | Find the least value, Q1, the median, Q3 and the greatest value, draw a box plot, and read each part as about a quarter of the data. | 6.SP.B.4, MP6 |
-| g6-m13-l03 The interquartile range | Find the IQR (Q3 - Q1) as the spread of the middle half, see that it resists outliers while the range does not, and compare groups by their IQRs. | 6.SP.B.5.c, MP7 |
+| g6-m13-l03 The interquartile range | Find the IQR (Q3 − Q1) as the spread of the middle half, see that it resists outliers while the range does not, and compare groups by their IQRs. | 6.SP.B.5.c, MP7 |
 | g6-m13-l04 The mean absolute deviation | Find the MAD in three steps (mean, distances, mean of the distances) and use it to compare how consistent two data sets are. | 6.SP.B.5.c, MP6 |
 | g6-m13-l05 Summarizing a data set | Report the number of observations, what was measured, how and in what units, the center and variation, and the overall pattern and striking departures in light of how the data was gathered. | 6.SP.B.5.a, 6.SP.B.5.b, 6.SP.B.5.c, MP2 |
 | g6-m13-l06 Choosing measures to fit the data | Choose the mean and the MAD or the median and the IQR from the shape of the data and the setting, and defend the choice with numbers. | 6.SP.B.5.d, MP3 |

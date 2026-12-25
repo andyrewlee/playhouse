@@ -73,7 +73,7 @@
     {
       "id": "g6-m13-check-09",
       "prompt": "Write 10, 12, 14, 15, 16, 17, 19, 20. Say: 'Find the range and the IQR.' Then change the 20 to 80. Say: 'Find them again. Which measure changed, and why?'",
-      "lookFor": "Before: range 10, IQR 18 - 13 = 5. After: range 70, IQR still 5. The range uses the greatest value; the IQR uses only the middle half, so the outlier doesn't move it.",
+      "lookFor": "Before: range 10, IQR 18 − 13 = 5. After: range 70, IQR still 5. The range uses the greatest value; the IQR uses only the middle half, so the outlier doesn't move it.",
       "ifNotYet": "Revisit g6-m13-l03. Draw both box plots one above the other and ask 'Did the box move?' Play Stretch the Whisker from that lesson for a week, then ask again.",
       "standards": ["6.SP.B.5.c", "MP7"],
       "lessons": ["g6-m13-l03"]

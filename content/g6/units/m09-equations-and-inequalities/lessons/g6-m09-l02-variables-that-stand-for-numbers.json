@@ -19,7 +19,7 @@
   ],
   "vocabulary": [
     {"word": "variable", "meaning": "A letter that stands for a number: one we don't know yet, or any number from a set."},
-    {"word": "expression", "meaning": "Numbers, letters and operation signs with no equal sign, such as 9t or r - 1.5."},
+    {"word": "expression", "meaning": "Numbers, letters and operation signs with no equal sign, such as 9t or r − 1.5."},
     {"word": "define a variable", "meaning": "Say exactly what the letter stands for, with units, such as 'Let t be the number of tickets.'"},
     {"word": "unknown", "meaning": "A number that has one right value we haven't found yet."}
   ],
@@ -36,7 +36,7 @@
     {
       "id": "g6-m09-l02-c2",
       "prompt": "Say: 'Kai is k years old. Kai's sister is 3 years younger. Write an expression for the sister's age. Now the sister is 9. Write an equation. Is k one number now, or many?'",
-      "lookFor": "k - 3 for the sister's age. Then k - 3 = 9, and k is now one unknown number, 12. Your child explains that the extra fact pinned k down.",
+      "lookFor": "k − 3 for the sister's age. Then k − 3 = 9, and k is now one unknown number, 12. Your child explains that the extra fact pinned k down.",
       "ifNotYet": "Try it with real ages first: 'If Kai were 10, how old would the sister be? If Kai were 15?' Then ask what stays the same. Do one pair like this a day for a week, then ask again.",
       "standards": ["6.EE.B.6"],
       "milestone": "All checks right on one day, with the variable defined in words each time."
@@ -78,7 +78,7 @@
       {
         "type": "choose",
         "say": "Pencils cost $0.35 each. Which expression is the cost, in dollars, of p pencils?",
-        "options": [{"text": "p + 0.35"}, {"text": "0.35 - p"}, {"text": "0.35p"}, {"text": "p ÷ 0.35"}, {"text": "35p"}],
+        "options": [{"text": "p + 0.35"}, {"text": "0.35 − p"}, {"text": "0.35p"}, {"text": "p ÷ 0.35"}, {"text": "35p"}],
         "answer": 2,
         "hints": [
           "What would 2 pencils cost? What did you do to find out?",
@@ -109,7 +109,7 @@
           {"text": "s dollars, plus $12 more"},
           {"text": "A third of a number n"}
         ],
-        "spots": [{"text": "s + 12"}, {"text": "24 ÷ g"}, {"text": "n ÷ 3"}, {"text": "r - 1.5"}],
+        "spots": [{"text": "s + 12"}, {"text": "24 ÷ g"}, {"text": "n ÷ 3"}, {"text": "r − 1.5"}],
         "answer": [1, 3, 0, 2],
         "layout": "column",
         "hints": [
@@ -120,7 +120,7 @@
       {
         "type": "choose",
         "say": "Which expression means 5 less than twice a number n?",
-        "options": [{"text": "5 - 2n"}, {"text": "2n - 5"}, {"text": "2(n - 5)"}, {"text": "5n - 2"}, {"text": "2n + 5"}],
+        "options": [{"text": "5 − 2n"}, {"text": "2n − 5"}, {"text": "2(n − 5)"}, {"text": "5n − 2"}, {"text": "2n + 5"}],
         "answer": 1,
         "hints": [
           "Try n = 10. What is twice 10? What is 5 less than that?",
@@ -157,7 +157,7 @@
       {
         "type": "choose",
         "say": "A pizza is $12 and each topping is $1.50, so the price is 12 + 1.50t. Which numbers make sense for t? Choose every one.",
-        "options": [{"text": "0"}, {"text": "2.5"}, {"text": "4"}, {"text": "-1"}, {"text": "9"}],
+        "options": [{"text": "0"}, {"text": "2.5"}, {"text": "4"}, {"text": "−1"}, {"text": "9"}],
         "answer": [0, 2, 4],
         "hints": [
           "What does t count?",

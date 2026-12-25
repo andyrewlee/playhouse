@@ -16,7 +16,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 ## The check
 
 1. **Long division (6.NS.B.2).** "Divide 9,252 ÷ 6 and check by multiplying." **Answer:** 1,542 (1,542 × 6 = 9,252)
-2. **Subtract decimals (6.NS.B.3).** "Subtract 58.4 - 19.637. Estimate first, then check with addition." **Answer:** 38.763
+2. **Subtract decimals (6.NS.B.3).** "Subtract 58.4 − 19.637. Estimate first, then check with addition." **Answer:** 38.763
 3. **Two-digit divisor (6.NS.B.2).** "Divide 8,526 ÷ 42. Estimate first." **Answer:** 203 (a 0 in the tens place)
 4. **Multiply decimals (6.NS.B.3).** "Multiply 6.25 × 3.6 and use an estimate to check the decimal point." **Answer:** 22.5 (estimate 6 × 4 = 24)
 5. **Divide by a decimal (6.NS.B.3).** "Divide 30.6 ÷ 0.85. Show how you made the divisor whole." **Answer:** 36 (3,060 ÷ 85)
@@ -25,7 +25,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 8. **Tiny product (6.NS.B.3).** "What is 0.04 × 0.7? Why three decimal places?" **Answer:** 0.028 (hundredths times tenths makes thousandths)
 9. **Find the mistake (6.NS.B.2).** "Ezra says 4,824 ÷ 8 = 63. Is Ezra right?" **Answer:** No, 603 (the 0 in the tens place was skipped)
 10. **Annex zeros (6.NS.B.3).** "Divide 18.9 ÷ 4. Keep going until nothing is left." **Answer:** 4.725
-11. **Mixed: share, then spend (6.NS.B.2, 6.NS.B.3, MP1).** "$3,852 is shared equally among 12 classes. Each class spends $187.65. How much does each class have left?" **Answer:** $133.35 (3,852 ÷ 12 = 321, then 321 - 187.65)
+11. **Mixed: share, then spend (6.NS.B.2, 6.NS.B.3, MP1).** "$3,852 is shared equally among 12 classes. Each class spends $187.65. How much does each class have left?" **Answer:** $133.35 (3,852 ÷ 12 = 321, then 321 − 187.65)
 12. **Mixed: a rate, then a cost (6.NS.B.2, 6.NS.B.3, MP2).** "A printer prints 1,512 pages in 18 minutes. How many pages is that each minute? Each page uses $0.035 of ink. How much ink does it use each minute?" **Answer:** $2.94 (1,512 ÷ 18 = 84 pages a minute, then 84 × 0.035)
 13. **On your own: same answer (6.NS.B.3).** For your child to work alone, in writing. "A. Explain why 12.6 ÷ 0.3 has the same answer as 126 ÷ 3. What is it? B. Which of these have that answer too: 1.26 ÷ 0.03, 12.6 ÷ 3, 1,260 ÷ 30? C. Tia says 5.04 × 2.5 = 126. Use an estimate to show that can't be right, and find the answer." **Answer:** A: Both numbers are multiplied by 10, so the same number of groups fits. It is 42. B: 1.26 ÷ 0.03 and 1,260 ÷ 30. 12.6 ÷ 3 is 4.2. C: 5 × 2.5 is 12.5, so 126 is about 10 times too big. The answer is 12.6.
 

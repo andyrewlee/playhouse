@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Your child will write an inequality such as h > 48 or t < -2 for a condition in a real-world problem, explain why it has infinitely many solutions, and show those solutions on a number line with an open circle and an arrow. They will test values by substitution, paying special attention to the edge value, and work with decimals, fractions and negative numbers. They will also meet the closed circle used for "at least" and "at most".
+Your child will write an inequality such as h > 48 or t < −2 for a condition in a real-world problem, explain why it has infinitely many solutions, and show those solutions on a number line with an open circle and an arrow. They will test values by substitution, paying special attention to the edge value, and work with decimals, fractions and negative numbers. They will also meet the closed circle used for "at least" and "at most".
 
 ## Why it matters
 
@@ -13,9 +13,9 @@ An equation like x + 3 = 10 usually has one solution. Many real rules don't work
 About 10 minutes.
 
 - A tape measure and masking tape. Stick a strip of tape across a doorframe exactly 48 inches from the floor and write "48 in" on it.
-- A masking tape number line on the floor from -5 to 10, about 30 cm (a foot) between whole numbers (or a long paper strip on the table).
+- A masking tape number line on the floor from −5 to 10, about 30 cm (a foot) between whole numbers (or a long paper strip on the table).
 - A coin and a bottle cap. The bottle cap, open side up, is an open circle; the coin is a filled circle.
-- Four cards: "Riders must be taller than 48 inches"; "Below -2 degrees, the pipes can freeze"; "At least 12 points wins a prize"; "At most 12 people in the elevator".
+- Four cards: "Riders must be taller than 48 inches"; "Below −2 degrees, the pipes can freeze"; "At least 12 points wins a prize"; "At most 12 people in the elevator".
 - Paper, a ruler and a pencil.
 
 ## Questions to ask
@@ -60,15 +60,15 @@ About 10 minutes.
 
 ### Step 4. Walk: below freezing on the floor line (8 min)
 
-**Do:** Show the freezing card. Your child stands on -2 on the floor line with the bottle cap at their feet.
+**Do:** Show the freezing card. Your child stands on −2 on the floor line with the bottle cap at their feet.
 
 **Say:** "Let t be the temperature in degrees. Write the inequality. Which way is colder? Walk that way."
 
-**Your child:** "t < -2." They walk left. Many first walk right, toward -3 "because 3 is bigger than 2". Ask "Which is colder, -3 degrees or -2 degrees? Colder is less." Left is less.
+**Your child:** "t < −2." They walk left. Many first walk right, toward −3 "because 3 is bigger than 2". Ask "Which is colder, −3 degrees or −2 degrees? Colder is less." Left is less.
 
-**Say:** "Test -3, -2, -2.5 and 0."
+**Say:** "Test −3, −2, −2.5 and 0."
 
-**Your child:** "-3 yes. -2 is the edge, no. -2.5 yes, it's between -3 and -2. 0 no."
+**Your child:** "−3 yes. −2 is the edge, no. −2.5 yes, it's between −3 and −2. 0 no."
 
 ### Step 5. Fill: at least and at most (8 min)
 
@@ -85,15 +85,15 @@ Your child works the printed page, testing the edge value before drawing anythin
 1. A canoe trip runs only if more than 7 people sign up. Write an inequality for the number of people x.
 2. Carry-on bags must weigh less than 22 pounds. Write an inequality for the weight w.
 3. Name three solutions of y > 2.5, including one fraction.
-4. Which of -4, -1, 0, 3 make n < -1 true?
+4. Which of −4, −1, 0, 3 make n < −1 true?
 5. Graph x < 4.
-6. Graph m > -3.
+6. Graph m > −3.
 7. A graph has an open circle at 6 and an arrow to the left. Write the inequality.
 8. A phone needs more than 15 percent battery to update. Write an inequality for the battery level b. Can it update at exactly 15 percent?
 9. You must be at least 13 years old to join a club. Write an inequality for the age a and describe its graph.
 10. How many solutions does x > 0 have? Explain.
 
-**Answer key:** 1. x > 7. 2. w < 22. 3. Many answers, such as 3, 2.6 and 10 1/2. 4. Only -4 (-1 is not less than itself). 5. Open circle at 4, arrow to the left. 6. Open circle at -3, arrow to the right. 7. x < 6. 8. b > 15; no, 15 is not greater than 15. 9. a ≥ 13; closed circle at 13, arrow to the right. 10. Infinitely many: every positive number works, and you can always name another one.
+**Answer key:** 1. x > 7. 2. w < 22. 3. Many answers, such as 3, 2.6 and 10 1/2. 4. Only −4 (−1 is not less than itself). 5. Open circle at 4, arrow to the left. 6. Open circle at −3, arrow to the right. 7. x < 6. 8. b > 15; no, 15 is not greater than 15. 9. a ≥ 13; closed circle at 13, arrow to the right. 10. Infinitely many: every positive number works, and you can always name another one.
 
 The app's game (about 8 minutes) asks "Is the edge a solution?" again and again. Have your child answer out loud with the coin-or-cap rule before tapping.
 
@@ -105,7 +105,7 @@ The app's game (about 8 minutes) asks "Is the edge a solution?" again and again.
 
 ## If your child is ready for more
 
-- Ask "Graph x > -1 and x < 3 on the same number line. Which numbers make both true?" (Every number between -1 and 3, not including either.)
+- Ask "Graph x > −1 and x < 3 on the same number line. Which numbers make both true?" (Every number between −1 and 3, not including either.)
 - Ask "A bridge holds trucks under 10 tons. Write the inequality. Is 9.99 tons a solution? Is 10?" (w < 10; yes; no.)
 - Ask "Which is a solution of 3/4 < x: 0.7, 0.8 or 3/4? Explain without a calculator." (0.8 only, because 3/4 = 0.75.)
 
@@ -128,14 +128,14 @@ Write the program line: "IF age > 10 AND age < 14 THEN say 'You can join'". Your
 - **Counting the edge as a solution of x > c or x < c.** Ask "Can a 48-inch kid ride?" Then use the bottle cap, not the coin.
 - **Shading the wrong way.** Test one number on each side of the edge and shade the side that works.
 - **Thinking an inequality has one solution or a few.** Play "closer to the edge": 48.1, 48.01, 48.001, until the child sees it never stops.
-- **Ordering negatives like whole numbers (-3 > -2).** Ask "Which is colder?" and stand on the floor line: farther left is less.
+- **Ordering negatives like whole numbers (−3 > −2).** Ask "Which is colder?" and stand on the floor line: farther left is less.
 
 ## Quick check
 
 1. "Write an inequality: the speed s must stay under 65 miles per hour." **Answer:** s < 65
 2. "Which of 5, 5.5, 8 and 4.9 are solutions of x > 5?" **Answer:** 5.5 and 8
-3. "Draw x > -2 on a number line." **Answer:** Open circle at -2, arrow to the right
-4. "How many solutions does w < 3 have? Name two that are not whole numbers." **Answer:** Infinitely many, such as 2.5 and -1/2
+3. "Draw x > −2 on a number line." **Answer:** Open circle at −2, arrow to the right
+4. "How many solutions does w < 3 have? Name two that are not whole numbers." **Answer:** Infinitely many, such as 2.5 and −1/2
 5. Bonus: "Write and graph: you need at least 70 points to pass." **Answer:** p ≥ 70, closed circle at 70, arrow to the right
 
 **Mastery:** 3 of 4 correct, with the edge value tested each time. If not yet, test three numbers: the edge, one below it and one above it. Shade where it's true, and leave the circle open if the edge fails. Play Claim the Line this week and check again.
@@ -144,9 +144,9 @@ Write the program line: "IF age > 10 AND age < 14 THEN say 'You can join'". Your
 
 ### Claim the Line (10 min)
 
-**You need:** paper, a ruler, about 10 pennies and 10 dimes (or two colors of beans), index cards with x > 2, x < -3, x ≥ 4, x ≤ -1.5, x > -0.5, x < 1, x ≥ -5, x ≤ 0, x > 5, x < -4.5
+**You need:** paper, a ruler, about 10 pennies and 10 dimes (or two colors of beans), index cards with x > 2, x < −3, x ≥ 4, x ≤ −1.5, x > −0.5, x < 1, x ≥ −5, x ≤ 0, x > 5, x < −4.5
 
-Draw a number line from -6 to 6 with a mark at every half (-6, -5.5, -5 and so on). One player is pennies, the other dimes. Shuffle the cards face down. On your turn, flip a card, read it aloud, and put one of your coins on an empty mark that is a solution. If your opponent catches a wrong spot, your coin comes off and they place one of theirs instead. If no empty mark works, you lose the turn. When the cards run out, reshuffle once; when they run out again, the player with more coins on the line wins. The real choice: grab a spot near the edge now, or save it, knowing the far-out marks are the first to go.
+Draw a number line from −6 to 6 with a mark at every half (−6, −5.5, −5 and so on). One player is pennies, the other dimes. Shuffle the cards face down. On your turn, flip a card, read it aloud, and put one of your coins on an empty mark that is a solution. If your opponent catches a wrong spot, your coin comes off and they place one of theirs instead. If no empty mark works, you lose the turn. When the cards run out, reshuffle once; when they run out again, the player with more coins on the line wins. The real choice: grab a spot near the edge now, or save it, knowing the far-out marks are the first to go.
 
 ### Fine Print Hunt (8 min)
 

@@ -31,7 +31,7 @@
     {
       "id": "g6-m12-l05-c1",
       "prompt": "Say: 'Ava scored 9, 10, 10, 10 and 11 points in five games. Ben scored 2, 6, 10, 14 and 18. Both have a mean of 10. Find the range of each. Who is the more consistent scorer?'",
-      "lookFor": "Ava's range is 11 - 9 = 2 and Ben's range is 18 - 2 = 16. Ava is more consistent: same mean, but much less variation.",
+      "lookFor": "Ava's range is 11 − 9 = 2 and Ben's range is 18 − 2 = 16. Ava is more consistent: same mean, but much less variation.",
       "ifNotYet": "Plot both players on one number line in two colors. Ask 'Which player's dots are close together? Which are spread out?' Then find each range by subtracting the least from the greatest. Compare one pair of players a day for a week.",
       "standards": ["6.SP.A.3"],
       "milestone": "Both ranges right and a reason that uses variation, not the mean."
@@ -47,7 +47,7 @@
     {
       "id": "g6-m12-l05-c3",
       "prompt": "Write 10, 11, 11, 12, 12, 13, 40. Say: 'Find the range. Does it describe how much most of these values vary? Why or why not?'",
-      "lookFor": "The range is 40 - 10 = 30. It is misleading: six of the seven values are from 10 to 13, a range of only 3. One outlier, 40, makes the data look much more spread out than it is.",
+      "lookFor": "The range is 40 − 10 = 30. It is misleading: six of the seven values are from 10 to 13, a range of only 3. One outlier, 40, makes the data look much more spread out than it is.",
       "ifNotYet": "Plot the values on a number line and cover the 40 with a finger. Ask 'What is the range without it?' Then uncover it. Find the range with and without an outlier once a day for a week.",
       "standards": ["6.SP.A.3"],
       "milestone": "Finds the range and explains the effect of the outlier."
@@ -77,7 +77,7 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "A measure of center tells what is typical. A measure of variation tells how much the values vary. The range is the greatest value minus the least.", "show": [{"text": "Center: mean, median"}, {"text": "Variation: range = greatest - least"}]},
+      {"type": "show", "say": "A measure of center tells what is typical. A measure of variation tells how much the values vary. The range is the greatest value minus the least.", "show": [{"text": "Center: mean, median"}, {"text": "Variation: range = greatest − least"}]},
       {
         "type": "choose",
         "say": "Find the range of 12, 5, 9, 20, 14.",
@@ -122,7 +122,7 @@
       },
       {
         "type": "choose",
-        "say": "The mornings in Fargo were -3, 2, 5, 8 and 1 degrees. What is the range?",
+        "say": "The mornings in Fargo were −3, 2, 5, 8 and 1 degrees. What is the range?",
         "options": [
           {"text": "4 degrees"},
           {"text": "5 degrees"},

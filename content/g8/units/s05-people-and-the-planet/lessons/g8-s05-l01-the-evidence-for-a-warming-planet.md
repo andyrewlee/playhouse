@@ -61,7 +61,7 @@ About 10 minutes, plus freezing time.
 
 | Decade | 1880s | 1900s | 1920s | 1940s | 1960s | 1980s | 2000s | 2010s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Difference | -0.21 | -0.31 | -0.24 | 0.04 | -0.03 | 0.25 | 0.59 | 0.81 |
+| Difference | −0.21 | −0.31 | −0.24 | 0.04 | −0.03 | 0.25 | 0.59 | 0.81 |
 
 **Say:** "What does zero mean here? What does a negative number mean?"
 
@@ -156,7 +156,7 @@ The long graph may be used for questions 1 and 2, then put it away.
 7. Why does it matter that the records from Japan and Finland were kept by people who had never heard of each other?
 8. Omar says, "It was freezing here last week, so global warming can't be real." Write a kind and clear reply that uses evidence.
 
-**Answer key:** 1. About 1.0 degree Celsius (from -0.21 to 0.81 is 1.02). No, it dipped a little at times, such as the 1900s and the 1960s, but it rose overall. 2. The 2000s and the 2010s. Each is an average of ten years, so one hot year can't make it high on its own. 3. Cherry-picking. For example: What came before and after? Why start in 2016? Who made the graph? Do other records agree? 4. Any four: thermometers, shrinking glaciers and ice sheets, rising sea level, later freezing of lakes, earlier ice breakup, earlier spring. 5. The glacier, because it adds water that wasn't in the sea before; floating ice already takes up its place in the water. 6. 5 percent and 30 percent. Winters there have probably grown milder, though other places should be checked. 7. They couldn't have copied each other or made the same mistake, so it's strong evidence when they agree. 8. Look for: one week in one place is weather; climate is the average over many years and the whole planet; a piece of evidence such as the ten-year averages.
+**Answer key:** 1. About 1.0 degree Celsius (from −0.21 to 0.81 is 1.02). No, it dipped a little at times, such as the 1900s and the 1960s, but it rose overall. 2. The 2000s and the 2010s. Each is an average of ten years, so one hot year can't make it high on its own. 3. Cherry-picking. For example: What came before and after? Why start in 2016? Who made the graph? Do other records agree? 4. Any four: thermometers, shrinking glaciers and ice sheets, rising sea level, later freezing of lakes, earlier ice breakup, earlier spring. 5. The glacier, because it adds water that wasn't in the sea before; floating ice already takes up its place in the water. 6. 5 percent and 30 percent. Winters there have probably grown milder, though other places should be checked. 7. They couldn't have copied each other or made the same mistake, so it's strong evidence when they agree. 8. Look for: one week in one place is weather; climate is the average over many years and the whole planet; a piece of evidence such as the ten-year averages.
 
 ## If your child needs more support
 

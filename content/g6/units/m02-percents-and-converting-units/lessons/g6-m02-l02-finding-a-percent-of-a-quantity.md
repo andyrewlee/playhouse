@@ -135,7 +135,7 @@ Your child traces SalePrice(60, 35), which returns 39, then writes their own Tip
 
 ## Common mistakes and fixes
 
-- **Subtracting the percent from the number (30% of 80 as 80 - 30 = 50).** The child sees two numbers and a "take away" feeling. Ask "Is 30% of something more or less than half of it?" 50 is more than half of 80, so it can't be 30%. Then split 80 on the double number line.
+- **Subtracting the percent from the number (30% of 80 as 80 − 30 = 50).** The child sees two numbers and a "take away" feeling. Ask "Is 30% of something more or less than half of it?" 50 is more than half of 80, so it can't be 30%. Then split 80 on the double number line.
 - **Thinking 10% means "take away 10" (10% of 350 as 340).** Count out 30 beans and ask for 10%: the child sees 3 beans, not 20.
 - **Giving the savings when the problem asks for the sale price, or the other way.** Have your child underline the question and write the label first: "saved: $__" or "pay: $__".
 - **Thinking a percent over 100% must be a mistake.** Rebuild 150% of 40 with the beans and the extra cup.

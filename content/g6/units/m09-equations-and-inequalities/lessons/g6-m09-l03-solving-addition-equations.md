@@ -23,7 +23,7 @@ About 10 minutes.
 - **Ask, don't tell:** "What was added to the water's weight? What undoes adding?" "If you take the mug's weight off one side, what has to happen to the other side? Why?" "Before you work it out, about how much should it be?" "How can the scale prove your answer?" Then play the skeptic: "I'd add the mug's weight on, since the mug is part of it. What's wrong with that?"
 - **If your child is stuck:** Draw the bar: the whole full mug on top, and underneath it two pieces, "mug" and "water". Point to the water piece: "Is this piece bigger or smaller than the whole?" Then try friendly numbers: "If the whole thing were 10 and the mug were 3?"
 - **When they get it right:** "Check it by putting your answer back in." "Solve the suitcase one with a bar picture too." "Make up a story this equation could match: x + 0.75 = 4."
-- **Come back to it:** Two days later, ask "Solve w + 2.9 = 7." (4.1.) Next week, ask "Solve 3 1/4 = m + 1 5/8." (1 5/8, because 3 1/4 = 2 10/8 and 2 10/8 - 1 5/8 = 1 5/8.)
+- **Come back to it:** Two days later, ask "Solve w + 2.9 = 7." (4.1.) Next week, ask "Solve 3 1/4 = m + 1 5/8." (1 5/8, because 3 1/4 = 2 10/8 and 2 10/8 − 1 5/8 = 1 5/8.)
 
 ## Day 1: Teach
 
@@ -45,7 +45,7 @@ About 10 minutes.
 
 **Say:** "Take 275 off the left side to leave w alone. What has to happen on the right side so the two stay equal?"
 
-**Do:** Write "- 275" under both sides, then w = 412 - 275 = 137.
+**Do:** Write "- 275" under both sides, then w = 412 − 275 = 137.
 
 **Say:** "Now prove it with the scale." Put the empty mug on, press the zero (tare) button, and pour the water back in. The scale shows the water alone.
 
@@ -57,7 +57,7 @@ About 10 minutes.
 
 **Say:** "Estimate first. Then write the equation and solve it."
 
-**Your child:** "About 6 - 3, so about 3. c + 2.75 = 6.1." Many line up the last digits and get 6.1 - 2.75 = 4.36 or 0.65. Say "Write 6.1 as 6.10 so the decimal points stack." Then 6.10 - 2.75 = 3.35. Check: 3.35 + 2.75 = 6.10.
+**Your child:** "About 6 − 3, so about 3. c + 2.75 = 6.1." Many line up the last digits and get 6.1 − 2.75 = 4.36 or 0.65. Say "Write 6.1 as 6.10 so the decimal points stack." Then 6.10 − 2.75 = 3.35. Check: 3.35 + 2.75 = 6.10.
 
 ### Step 4. Bake: fractions in the mixing bowl (8 min)
 
@@ -65,13 +65,13 @@ About 10 minutes.
 
 **Say:** "Let f be the flour Ingrid still needs, in cups. Write the equation, and use the strips if you like."
 
-**Your child:** "f + 3/8 = 1 1/4." A common answer is 1 1/4 - 3/8 = 2/4, from subtracting tops and bottoms. Lay the strips down: 1 1/4 is 10 eighths. "Take away 3 eighths. What's left?" (7/8 cup.)
+**Your child:** "f + 3/8 = 1 1/4." A common answer is 1 1/4 − 3/8 = 2/4, from subtracting tops and bottoms. Lay the strips down: 1 1/4 is 10 eighths. "Take away 3 eighths. What's left?" (7/8 cup.)
 
 **Do:** Write 4 1/2 = x + 1 3/4 for "a 4 1/2-mile trail, and we've walked 1 3/4 miles."
 
 **Say:** "The x is on the right this time. Does that change anything?"
 
-**Your child:** "No, it's the same as x + 1 3/4 = 4 1/2." They rename 4 1/2 as 4 2/4, then as 3 6/4 to have enough fourths: 3 6/4 - 1 3/4 = 2 3/4 miles left.
+**Your child:** "No, it's the same as x + 1 3/4 = 4 1/2." They rename 4 1/2 as 4 2/4, then as 3 6/4 to have enough fourths: 3 6/4 − 1 3/4 = 2 3/4 miles left.
 
 ### Step 5. Story: solve it, then say it (9 min)
 
@@ -98,7 +98,7 @@ Your child works the printed page, writing the step done to both sides and check
 9. Oskar solved x + 12 = 30 and got 42. What did Oskar do wrong? What is the right answer?
 10. Write your own story for an equation x + p = q whose solution is x = 6.25.
 
-**Answer key:** 1. 14 (23 - 9). 2. 13 (31 - 18). 3. 5.4 (10 - 4.6). 4. 2.45 (3.2 - 0.75), so $2.45 was on the card. 5. 3/5 (5/5 - 2/5). 6. 2 2/3 cups (3 3/3 - 1 1/3). 7. 1 5/12 (2 1/4 = 27/12 and 5/6 = 10/12, so 27/12 - 10/12 = 17/12). 8. h + 3.8 = 21.5, h = 21.5 - 3.8 = 17.7 centimeters. 9. Oskar added 12 instead of subtracting it; check: 42 + 12 = 54, not 30. The answer is 18. 10. Any matching story, such as "Dmitri had some savings and was given $3.75 more. Now he has $10. How much was there at first?" (x + 3.75 = 10, x = 6.25.)
+**Answer key:** 1. 14 (23 − 9). 2. 13 (31 − 18). 3. 5.4 (10 − 4.6). 4. 2.45 (3.2 − 0.75), so $2.45 was on the card. 5. 3/5 (5/5 − 2/5). 6. 2 2/3 cups (3 3/3 − 1 1/3). 7. 1 5/12 (2 1/4 = 27/12 and 5/6 = 10/12, so 27/12 − 10/12 = 17/12). 8. h + 3.8 = 21.5, h = 21.5 − 3.8 = 17.7 centimeters. 9. Oskar added 12 instead of subtracting it; check: 42 + 12 = 54, not 30. The answer is 18. 10. Any matching story, such as "Dmitri had some savings and was given $3.75 more. Now he has $10. How much was there at first?" (x + 3.75 = 10, x = 6.25.)
 
 The app's game (about 8 minutes) shows the same balance idea on screen. Before each answer, your child says what comes off both sides, as with the mug.
 
@@ -112,7 +112,7 @@ The app's game (about 8 minutes) shows the same balance idea on screen. Before e
 
 - Ask "Solve x + 2.375 = 5.1." (2.725.)
 - Ask "Solve 7/10 + y = 1.25. Give the answer as a fraction and as a decimal." (0.55, which is 11/20.)
-- Ask "Why does x + 8 = 5 have no solution if x must be 0 or more? What would work if negatives were allowed?" (Adding 8 to anything 0 or more makes at least 8. With negatives, x = -3.)
+- Ask "Why does x + 8 = 5 have no solution if x must be 0 or more? What would work if negatives were allowed?" (Adding 8 to anything 0 or more makes at least 8. With negatives, x = −3.)
 
 ## Computer science twist
 
@@ -122,7 +122,7 @@ The app's game (about 8 minutes) shows the same balance idea on screen. Before e
 
 **You need:** paper, a pencil
 
-Your child draws a flowchart: Start, a box "Read p and q", a diamond "Is q at least p?" On yes: a box "x = q - p", a box "Check: does x + p equal q?", then "Say x". On no: "Say: no solution that is 0 or more". Run it by hand on the mug (p = 275, q = 412), on p = 3/8 and q = 5/4, and on p = 8 and q = 5.
+Your child draws a flowchart: Start, a box "Read p and q", a diamond "Is q at least p?" On yes: a box "x = q − p", a box "Check: does x + p equal q?", then "Say x". On no: "Say: no solution that is 0 or more". Run it by hand on the mug (p = 275, q = 412), on p = 3/8 and q = 5/4, and on p = 8 and q = 5.
 
 > **Say:** "The flowchart has to work for any p and q. Why does it need the diamond?"
 
@@ -132,8 +132,8 @@ Your child draws a flowchart: Start, a box "Read p and q", a diamond "Is q at le
 
 - **Adding p instead of subtracting it (x + 12 = 30 gives 42).** Ask "Could the water weigh more than the full mug?" Then check: 42 + 12 is not 30.
 - **Doing the step to only one side.** Write the step under both sides ("- 2.75" under each) every time until it's automatic.
-- **Lining up last digits instead of decimal points (6.1 - 2.75).** Rewrite 6.1 as 6.10 before subtracting.
-- **Subtracting fractions with different bottom numbers (5/4 - 3/8 = 2/4).** Lay the eighths strips under 1 1/4 so the child sees 10 eighths, then take 3 away.
+- **Lining up last digits instead of decimal points (6.1 − 2.75).** Rewrite 6.1 as 6.10 before subtracting.
+- **Subtracting fractions with different bottom numbers (5/4 − 3/8 = 2/4).** Lay the eighths strips under 1 1/4 so the child sees 10 eighths, then take 3 away.
 
 ## Quick check
 

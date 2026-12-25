@@ -73,7 +73,7 @@ To test any answer, put it back in the story: is 40% of 45 really 18?
 2. A $64 coat is 25% off. What do you pay?
 3. How many square feet are in 5 square yards?
 
-**Answers:** 1. 15%, because 3/20 = 15/100. 2. $48. A quarter of 64 is 16, and 64 - 16 = 48. 3. 45, since each square yard holds 9.
+**Answers:** 1. 15%, because 3/20 = 15/100. 2. $48. A quarter of 64 is 16, and 64 − 16 = 48. 3. 45, since each square yard holds 9.
 
 ## Where this fits
 

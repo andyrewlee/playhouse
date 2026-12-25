@@ -24,7 +24,7 @@ About 10 minutes.
 - **Ask, don't tell:** "Read it out loud with the key in. Do both sides match?" "Why test the other keys once one has worked?" "What if the key is 4.5? Is 9 greater than 9?" Then play the skeptic: "I say every lock has a key that works. Convince me I'm wrong."
 - **If your child is stuck:** Stick the key on for them and read it together, slowly: "3 times 2, plus 1. What is 3 times 2?" Fill in the first row of a table (key, left side, opens?) together, then hand them the next key.
 - **When they get it right:** "Prove 7 doesn't open 3x + 1 = 19." "Write a key that isn't on the table but opens 2y > 9, and one that only just misses." "Make me a lock and a set of three keys where exactly one works."
-- **Come back to it:** Two days later, ask "Which of 3, 6, 9 makes 5x - 2 = 28 true?" (6.) Next week, ask "Which of 0.5, 1, 1.5 make 4m > 5 true?" (1.5 only, because 4 × 1.5 = 6.)
+- **Come back to it:** Two days later, ask "Which of 3, 6, 9 makes 5x − 2 = 28 true?" (6.) Next week, ask "Which of 0.5, 1, 1.5 make 4m > 5 true?" (1.5 only, because 4 × 1.5 = 6.)
 
 ## Day 1: Teach
 
@@ -99,13 +99,13 @@ Your child works the printed page, filling in each table before choosing. A stic
 3. Bead packs cost $2 each and shipping is $3. Nadia's order came to $17. Which of 3, 5, 7, 9 makes 2x + 3 = 17 true?
 4. Which of 10, 12, 14, 16 makes y ÷ 2 = 7 true?
 5. Snack boxes cost $5 each. Which of 2, 4, 6, 8 make 5m > 25 true, so that m boxes cost more than $25?
-6. Which of 0, 1, 2, 3 make 10 - k < 8 true?
+6. Which of 0, 1, 2, 3 make 10 − k < 8 true?
 7. Six friends share 9 small pizzas equally. Which of 1/2, 1, 1 1/2, 2 makes 6x = 9 true, where x is the pizzas each friend gets?
 8. Biscuit the puppy gained 1.2 kilograms this month and now weighs 3.7 kilograms. Which of 0.5, 1.5, 2.5 makes a + 1.2 = 3.7 true?
 9. Which of 1, 2, 3, 4 makes w + 9 = 5 true?
 10. Make up an equation with x where exactly one of 2, 5, 8 is a solution, and an inequality where exactly two of them are.
 
-**Answer key:** 1. Yes, 9 + 6 = 15, so he needs 9 more. 2. No, 4 × 5 = 20. 3. 7 (2 × 7 + 3 = 17: she bought 7 packs). 4. 14 (14 ÷ 2 = 7). 5. 6 and 8 (5 × 6 = 30 and 5 × 8 = 40 are more than 25; 5 × 4 = 20 is not). 6. Only 3 (10 - 3 = 7; 10 - 2 = 8 is not less than 8). 7. 1 1/2 (6 × 1 1/2 = 6 + 3 = 9). 8. 2.5 (2.5 + 1.2 = 3.7: Biscuit weighed 2.5 kilograms before). 9. None of them; each one makes the left side more than 9. 10. Many answers, such as x + 3 = 8 (only 5) and x > 4 (5 and 8). Test your child's sentences together.
+**Answer key:** 1. Yes, 9 + 6 = 15, so he needs 9 more. 2. No, 4 × 5 = 20. 3. 7 (2 × 7 + 3 = 17: she bought 7 packs). 4. 14 (14 ÷ 2 = 7). 5. 6 and 8 (5 × 6 = 30 and 5 × 8 = 40 are more than 25; 5 × 4 = 20 is not). 6. Only 3 (10 − 3 = 7; 10 − 2 = 8 is not less than 8). 7. 1 1/2 (6 × 1 1/2 = 6 + 3 = 9). 8. 2.5 (2.5 + 1.2 = 3.7: Biscuit weighed 2.5 kilograms before). 9. None of them; each one makes the left side more than 9. 10. Many answers, such as x + 3 = 8 (only 5) and x > 4 (5 and 8). Test your child's sentences together.
 
 The app's game (about 8 minutes) has the same locks: before each tap, your child says the sentence out loud with the value in it, the way they read the keys today.
 
@@ -117,7 +117,7 @@ The app's game (about 8 minutes) has the same locks: before each tap, your child
 
 ## If your child is ready for more
 
-- Ask "Which of 1/3, 2/3, 1, 4/3 open 6x - 1 > 4?" (1 and 4/3, because 6 × 1 - 1 = 5 and 6 × 4/3 - 1 = 7; 2/3 gives 3.)
+- Ask "Which of 1/3, 2/3, 1, 4/3 open 6x − 1 > 4?" (1 and 4/3, because 6 × 1 − 1 = 5 and 6 × 4/3 − 1 = 7; 2/3 gives 3.)
 - Ask "Find three keys where two of them open x × x = 4x." (Any set with 0 and 4, since 0 × 0 = 0 and 4 × 4 = 16 = 4 × 4.)
 - Ask "Can you write a lock that every key in the set 1, 2, 3 opens?" (Yes, for example x + x = 2x.)
 
@@ -145,7 +145,7 @@ Write on the card: "Score checker. Rule: a player with n coins wins a prize when
 ## Quick check
 
 1. "Is 6 a solution of 7x = 42?" **Answer:** Yes, 7 × 6 = 42
-2. "Which of 4, 5, 6, 7 makes 3n - 2 = 16 true?" **Answer:** 6, because 3 × 6 - 2 = 16
+2. "Which of 4, 5, 6, 7 makes 3n − 2 = 16 true?" **Answer:** 6, because 3 × 6 − 2 = 16
 3. "Movie tickets are $4 each. Which of 2, 3, 4, 5 tickets make 4y > 12 true, a bill over $12?" **Answer:** 4 and 5 (4 × 3 = 12 is not greater than 12)
 4. "Which of 1/3, 2/3, 1 makes 3x = 2 true?" **Answer:** 2/3, because 3 × 2/3 = 6/3 = 2
 5. Bonus: "Which of 0.4, 0.5, 0.6 make 10x + 1 > 5.5 true?" **Answer:** 0.5 and 0.6 (they give 6 and 7; 0.4 gives 5)
@@ -156,7 +156,7 @@ Write on the card: "Score checker. Rule: a player with n coins wins a prize when
 
 ### Pick the Lock (10 min)
 
-**You need:** 18 small number cards (0 to 12, plus 1/2, 1 1/2, 2.5 and two cards of 4.5), eight lock cards (x + 4 = 11; 3x = 7.5; 2x - 1 = 8; x + 1/2 = 2; 4x = 18; y > 6; 2y < 5; 10 - x > 4), paper and a pencil
+**You need:** 18 small number cards (0 to 12, plus 1/2, 1 1/2, 2.5 and two cards of 4.5), eight lock cards (x + 4 = 11; 3x = 7.5; 2x − 1 = 8; x + 1/2 = 2; 4x = 18; y > 6; 2y < 5; 10 − x > 4), paper and a pencil
 
 Deal each player 5 number cards and stack the rest face down. Flip a lock. On your turn, play one card you think opens it and prove it out loud by substitution. If it opens, keep the card as a point and draw a new one. If it doesn't, your opponent takes the card as their point. Instead of playing, you may pass and swap one card with the pile. An equation lock closes as soon as someone opens it, so flip a new lock. An inequality lock stays open until both players pass in a row. First to 6 points wins. The choice that matters: play a card now, or save your 4.5 for the lock it fits.
 

@@ -14,7 +14,7 @@ The unit runs about five weeks at one lesson a week, each over two days of about
 | --- | --- | --- |
 | g6-m04-l01 Long division with the standard algorithm | Divide multi-digit numbers by one-digit divisors with the four repeating steps, write zeros in the quotient (8,136 ÷ 4 = 2,034), record remainders, and check by multiplying. | 6.NS.B.2, MP8 |
 | g6-m04-l02 Dividing by two-digit numbers | Divide by two-digit divisors (7,488 ÷ 24 = 312), estimate each quotient digit and fix guesses that are too big or too small, and decide what a remainder means in a story. | 6.NS.B.2, MP1 |
-| g6-m04-l03 Adding and subtracting multi-digit decimals | Add and subtract decimals to thousandths by lining up the decimal points, writing placeholder zeros and regrouping across the point (300 - 27.483 = 272.517). | 6.NS.B.3, MP6 |
+| g6-m04-l03 Adding and subtracting multi-digit decimals | Add and subtract decimals to thousandths by lining up the decimal points, writing placeholder zeros and regrouping across the point (300 − 27.483 = 272.517). | 6.NS.B.3, MP6 |
 | g6-m04-l04 Multiplying multi-digit decimals | Multiply decimals as whole numbers, place the decimal point by counting places and explain why (3.6 × 2.4 = 8.64, 0.06 × 0.4 = 0.024), and check with an estimate. | 6.NS.B.3, MP2 |
 | g6-m04-l05 Dividing multi-digit decimals | Divide decimals with long division, annex zeros to finish (23.4 ÷ 8 = 2.925), and make a decimal divisor whole with a power of 10 (16.38 ÷ 0.42 = 1,638 ÷ 42 = 39). | 6.NS.B.3, MP7 |
 

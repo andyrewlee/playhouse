@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Your child will add and subtract multi-digit decimals, to thousandths, with the standard algorithm: 34.7 + 8.256 = 42.956, 125.6 - 48.79 = 76.81 and 300 - 27.483 = 272.517. They line up the decimal points so each place meets the same place, write zeros in empty places, regroup across the decimal point when a place runs short or overflows, and check every answer with an estimate and with the opposite operation.
+Your child will add and subtract multi-digit decimals, to thousandths, with the standard algorithm: 34.7 + 8.256 = 42.956, 125.6 − 48.79 = 76.81 and 300 − 27.483 = 272.517. They line up the decimal points so each place meets the same place, write zeros in empty places, regroup across the decimal point when a place runs short or overflows, and check every answer with an estimate and with the opposite operation.
 
 ## Why it matters
 
@@ -68,7 +68,7 @@ About 10 minutes.
 
 **Say:** "Why did all those 9s appear? Is 1 one, 9 tenths, 9 hundredths and 10 thousandths still 2 meters? Check your answer by adding."
 
-**Your child:** "Each place gave 1 to the next place down and kept 9. 1.648 + 0.352 = 2.000." The most common slip is writing 2 - 0.352 = 2.352 or 2.648 because "you can't take from 0, so just bring the digits down". Point to the string: "Is the leftover piece longer than what we started with?"
+**Your child:** "Each place gave 1 to the next place down and kept 9. 1.648 + 0.352 = 2.000." The most common slip is writing 2 − 0.352 = 2.352 or 2.648 because "you can't take from 0, so just bring the digits down". Point to the string: "Is the leftover piece longer than what we started with?"
 
 **Tip:** A shortcut for regrouping across zeros: 2.000 is 1.999 + 0.001. Subtract from 1.999 (no regrouping at all) to get 1.647, then add the 0.001 back: 1.648.
 
@@ -81,13 +81,13 @@ Copy these onto grid paper. Your child estimates first, lines up the decimal poi
 3. Lucía's family plans a 52.3 km bike ride. They stop for lunch after 18.67 km. How far do they still have to ride?
 4. 0.875 + 12.4 + 3.06
 5. Chidi has $90 in birthday money and buys a book for $6.25. How much money is left?
-6. 103.04 - 57.618
+6. 103.04 − 57.618
 7. 248.5 + 76.375
-8. 1,000 - 0.007
+8. 1,000 − 0.007
 9. Esperanza runs 100 meters in 12.48 seconds at one track meet and in 11.9 seconds at the next. How much faster is the second time?
 10. Dmitri adds 7.6 + 2.35 and gets 3.11. Is Dmitri right? Fix it and explain the mistake.
 
-**Answer key:** 1. 10.25 cm. 2. 22.016. 3. 33.63 km. 4. 16.335. 5. $83.75. 6. 45.422. 7. 324.875. 8. 999.993. 9. 0.58 seconds (12.48 - 11.90). 10. No. 7.6 + 2.35 = 9.95. Dmitri lined up the right ends and added 0.76 + 2.35. An estimate (8 + 2 = 10) shows 3.11 is far off.
+**Answer key:** 1. 10.25 cm. 2. 22.016. 3. 33.63 km. 4. 16.335. 5. $83.75. 6. 45.422. 7. 324.875. 8. 999.993. 9. 0.58 seconds (12.48 − 11.90). 10. No. 7.6 + 2.35 = 9.95. Dmitri lined up the right ends and added 0.76 + 2.35. An estimate (8 + 2 = 10) shows 3.11 is far off.
 
 The app game (about 8 minutes) offers wrong answers that come from lining up the right ends, like the 0.47 in the hook. Have your child write each problem on grid paper before choosing, then point out which wrong answer was the trap.
 
@@ -99,8 +99,8 @@ The app game (about 8 minutes) offers wrong answers that come from lining up the
 
 ## If your child is ready for more
 
-- Compute 10 - 0.1 - 0.01 - 0.001. (9.889.)
-- Find the number halfway between 2.38 and 2.5 on a number line. (2.44, because 2.5 - 2.38 = 0.12 and half of 0.12 is 0.06.)
+- Compute 10 − 0.1 − 0.01 − 0.001. (9.889.)
+- Find the number halfway between 2.38 and 2.5 on a number line. (2.44, because 2.5 − 2.38 = 0.12 and half of 0.12 is 0.06.)
 - Using each of the digits 1, 2, 3, 4, 5 and 6 once, make two numbers of the form _._ _ and _._ _ with the greatest possible sum. (6.42 + 5.31 = 11.73, or any pair with 6 and 5 in the ones, 4 and 3 in the tenths and 2 and 1 in the hundredths.)
 
 ## Computer science twist
@@ -120,14 +120,14 @@ Your child already did this once: adding 352 millimeters and 235 millimeters is 
 ## Common mistakes and fixes
 
 - **Lining up the right ends (the hook's mistake).** Your child treats decimals like whole numbers, which line up on the right. Have them read each number with its units (1.2 m is 1 meter and 2 tenths) and write the points in one column of grid paper before any digits.
-- **Bringing digits straight down across zeros.** For 2.000 - 0.352, your child writes 2.352 or 2.648. Cut the string and ask "Can the leftover be longer than what we started with?" Then regroup one place at a time.
-- **Subtracting the smaller digit from the bigger one in each column.** For 125.60 - 48.79, your child writes 9 - 0 = 9 in the hundredths. Ask "Which number are we taking away from?" and regroup instead.
+- **Bringing digits straight down across zeros.** For 2.000 − 0.352, your child writes 2.352 or 2.648. Cut the string and ask "Can the leftover be longer than what we started with?" Then regroup one place at a time.
+- **Subtracting the smaller digit from the bigger one in each column.** For 125.60 − 48.79, your child writes 9 − 0 = 9 in the hundredths. Ask "Which number are we taking away from?" and regroup instead.
 - **Thinking more digits means a bigger number.** Your child thinks 3.06 is more than 3.6. Write both with two places, 3.06 and 3.60, or find both lengths on the tape measure.
 
 ## Quick check
 
 1. "What is 8.7 + 14.36?" **Answer:** 23.06
-2. "What is 40.5 - 12.78?" **Answer:** 27.72
+2. "What is 40.5 − 12.78?" **Answer:** 27.72
 3. "A 62-liter fish tank is full. You scoop out 9.405 liters to clean it. How much water is left?" **Answer:** 52.595 liters
 4. "What is 3.09 + 0.6 + 11.875?" **Answer:** 15.565
 

@@ -65,7 +65,7 @@ Check any division by multiplying back: 204 × 36 = 7,344. But 0.63 × 0.15 is n
 
 ## Try it yourself
 
-1. What is 20 - 6.375?
+1. What is 20 − 6.375?
 2. What is 0.7 × 0.08?
 3. What is 3.6 ÷ 0.08?
 

@@ -160,13 +160,13 @@ Your child reads from "The next week" to the end aloud alone, then answers on th
 
 ## Computer science twist
 
-*An optional harder version for a day your child finds word choice easy. No screen needed. Programs that study tone encode each word as data, such as a number from -2 to +2 or a color, and each encoding shows some patterns better. Your child turns the tape line into both. It builds toward CSTA grades 6 to 8 standard 2-DA-07: represent data using several encoding schemes.*
+*An optional harder version for a day your child finds word choice easy. No screen needed. Programs that study tone encode each word as data, such as a number from −2 to +2 or a color, and each encoding shows some patterns better. Your child turns the tape line into both. It builds toward CSTA grades 6 to 8 standard 2-DA-07: represent data using several encoding schemes.*
 
 ### Tone by the numbers (8 min)
 
 **You need:** the story, paper, a pencil, red, gray and green colored pencils
 
-Your child picks two describing words from each of five parts: the opening, the first week, the corner market, the next week and the rooftop. They score each word from -2 to +2 (snarled is -2, small is 0, glittering is +2), add the scores for each part and plot the totals as a line chart. Then they encode the same words as colored dots: red for negative, gray for neutral, green for positive. Compare the two charts.
+Your child picks two describing words from each of five parts: the opening, the first week, the corner market, the next week and the rooftop. They score each word from −2 to +2 (snarled is −2, small is 0, glittering is +2), add the scores for each part and plot the totals as a line chart. Then they encode the same words as colored dots: red for negative, gray for neutral, green for positive. Compare the two charts.
 
 > **Say:** "Which encoding shows the change in tone more clearly, the numbers or the colors? Is 'cozy' always +1, or does it depend on who says it?"
 

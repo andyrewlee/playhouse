@@ -17,7 +17,7 @@
     {
       "id": "g6-m09-check-02",
       "prompt": "Say: 'Solve n + 3.5 = 8.2. Then check your answer.'",
-      "lookFor": "n = 4.7. Your child subtracts 3.5 from both sides (8.2 - 3.5 = 4.7) and checks that 4.7 + 3.5 = 8.2.",
+      "lookFor": "n = 4.7. Your child subtracts 3.5 from both sides (8.2 − 3.5 = 4.7) and checks that 4.7 + 3.5 = 8.2.",
       "ifNotYet": "Revisit g6-m09-l03. Draw a bar of 8.2 split into a part of 3.5 and an unknown part, and ask 'What do you take away from both sides?' Do one decimal equation a day for a week, then ask again.",
       "standards": ["6.EE.B.7", "MP4"],
       "lessons": ["g6-m09-l03"]
@@ -48,9 +48,9 @@
     },
     {
       "id": "g6-m09-check-06",
-      "prompt": "Write the set -3, -1, 0, 2. Say: 'Which of these make y < -1 true? How do you know?'",
-      "lookFor": "Only -3. It is to the left of -1 on a number line. -1 is not less than itself, and 0 and 2 are greater than -1.",
-      "ifNotYet": "Revisit g6-m09-l06. Draw a number line from -5 to 5, mark -1, and test each value by asking 'Is it to the left of -1?' Do one set with negatives a day for a week, then ask again.",
+      "prompt": "Write the set −3, −1, 0, 2. Say: 'Which of these make y < −1 true? How do you know?'",
+      "lookFor": "Only −3. It is to the left of −1 on a number line. −1 is not less than itself, and 0 and 2 are greater than −1.",
+      "ifNotYet": "Revisit g6-m09-l06. Draw a number line from −5 to 5, mark −1, and test each value by asking 'Is it to the left of −1?' Do one set with negatives a day for a week, then ask again.",
       "standards": ["6.EE.B.5", "MP6"],
       "lessons": ["g6-m09-l06"]
     },
