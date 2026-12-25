@@ -14,7 +14,7 @@ About 10 minutes.
 
 - A big grid on poster board or the back of wrapping paper, every line numbered: 0 to 10 across the bottom, 0 to 20 up the left side.
 - A small toy, such as a toy car or a LEGO figure, and 6 coins.
-- Graph paper with the same kind of grid, 0 to 12 across and 0 to 30 up. Make two copies, one for the game.
+- Graph paper with the same kind of grid, 0 to 12 across and 0 to 30 up. Make three copies: one for the lesson and two for the game.
 - The tower table from lesson 5: 0, 3, 6, 9 and 0, 6, 12, 18.
 - A ruler, crayons in two colors and a pencil.
 

@@ -81,7 +81,7 @@
       {
         "type": "choose",
         "say": "Evaluate 3 × 5 + 2. There are no parentheses this time.",
-        "options": [{"numeral": 21}, {"numeral": 17}, {"numeral": 25}],
+        "options": [{"numeral": 21}, {"numeral": 17}, {"numeral": 30}],
         "answer": 1,
         "hints": [
           "With no parentheses, which comes first, times or plus?",
@@ -91,7 +91,7 @@
       {
         "type": "choose",
         "say": "Evaluate 20 - (4 + 6).",
-        "options": [{"numeral": 10}, {"numeral": 22}, {"numeral": 2}],
+        "options": [{"numeral": 10}, {"numeral": 22}, {"numeral": 16}],
         "answer": 0,
         "hints": [
           "What is inside the parentheses?",

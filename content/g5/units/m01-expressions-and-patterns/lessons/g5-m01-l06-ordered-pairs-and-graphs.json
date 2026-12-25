@@ -89,6 +89,15 @@
         ]
       },
       {
+        "type": "model",
+        "say": "Rule A adds 1 and Rule B adds 2, both starting at 0. Plot the first four ordered pairs.",
+        "model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 0}, {"x": 1, "y": 2}, {"x": 2, "y": 4}, {"x": 3, "y": 6}]},
+        "hints": [
+          "Write four terms of each pattern first. What are the first terms of A and B?",
+          "A is 0, 1, 2, 3 and B is 0, 2, 4, 6. For each pair, go across for the A term, then up for the B term."
+        ]
+      },
+      {
         "type": "choose",
         "say": "Rule A adds 1 and Rule B adds 4, both starting at 0. Which pair is NOT on their graph?",
         "options": [{"text": "(2, 8)"}, {"text": "(3, 12)"}, {"text": "(4, 8)"}],
@@ -131,10 +140,10 @@
       {
         "type": "choose",
         "say": "You plot the pairs from two add rules that both start at 0. What do the points make?",
-        "options": [{"text": "a circle"}, {"text": "a straight line from (0, 0)"}, {"text": "a zigzag"}],
+        "options": [{"text": "a line that bends upward"}, {"text": "a straight line from (0, 0)"}, {"text": "a straight line that starts above (0, 0)"}],
         "answer": 1,
         "hints": [
-          "Each point moves the same amount across and the same amount up as the one before. Does it ever turn?",
+          "Each point moves the same amount across and the same amount up as the one before. Can the line ever bend?",
           "Where is the first point, when both terms are 0?"
         ]
       },

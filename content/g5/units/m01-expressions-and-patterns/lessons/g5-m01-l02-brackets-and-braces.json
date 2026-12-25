@@ -93,7 +93,7 @@
       {
         "type": "choose",
         "say": "Evaluate 20 - [3 × (2 + 1)].",
-        "options": [{"numeral": 9}, {"numeral": 15}, {"numeral": 11}],
+        "options": [{"numeral": 9}, {"numeral": 13}, {"numeral": 11}],
         "answer": 2,
         "hints": [
           "What is inside the parentheses?",
