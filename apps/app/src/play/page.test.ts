@@ -25,13 +25,18 @@ Object.defineProperty(window, "speechSynthesis", {
 /** Who the camera sees, in place of the camera and its tracker. */
 let seeing: Pose[] = []
 let left = false
+/** The camera is unplugged. */
+let broken = false
 void mock.module("./camera", () => ({
 	openCamera: async (_: HTMLVideoElement, leave: AbortSignal) => {
 		left = false
 		leave.addEventListener("abort", () => (left = true))
 		return {
 			aspect: () => 4 / 3,
-			next: () => new Promise<Pose[]>((resolve) => setTimeout(() => resolve(seeing), 15)),
+			next: () =>
+				new Promise<Pose[]>((resolve, reject) =>
+					setTimeout(() => (broken ? reject(new Error("none")) : resolve(seeing)), 15),
+				),
 		}
 	},
 }))
@@ -447,6 +452,58 @@ describe("the moving games", () => {
 		window.requestAnimationFrame = globalThis.requestAnimationFrame = real.frame
 		performance.now = real.now
 	}, 30_000)
+
+	test("a game can stand still, be quiet, and say how each sort of question is answered", async () => {
+		await open(`game/pop/${lesson}`)
+		const real = { frame: window.requestAnimationFrame, now: performance.now }
+		frames = []
+		clock = performance.now()
+		const hold = (frame: FrameRequestCallback) => frames.push(frame)
+		window.requestAnimationFrame = globalThis.requestAnimationFrame = hold
+		performance.now = () => clock
+		const key = (name: string) =>
+			T.act(async () => window.dispatchEvent(new KeyboardEvent("keydown", { key: name })))
+		said.length = 0
+		await T.act(async () => named("Play")!.click())
+		await turn(2)
+		expect(said[0]).toStartWith("Tap the right one. ")
+		await key("ArrowRight")
+		expect(document.activeElement?.classList.contains("play-thing")).toBe(true)
+		await T.act(async () => host().querySelector<HTMLElement>("[aria-label=Pause]")!.click())
+		expect(host().querySelector(".play-paused")?.textContent).toContain("Tap the right one.")
+		expect(all(".play-thing")).toEqual([])
+		const before = said.length
+		await T.act(async () => named("☑ Voice and sounds")!.click())
+		// longer than it takes for the question to be said again
+		await turn(20)
+		expect(said).toHaveLength(before)
+		await T.act(async () => named("Go on")!.click())
+		await turn(20)
+		expect(all(".play-thing").length).toBeGreaterThan(1)
+		expect(said).toHaveLength(before)
+		await key("p")
+		expect(host().querySelector(".play-paused")).not.toBeNull()
+		await key("p")
+		expect(host().querySelector(".play-paused")).toBeNull()
+		window.requestAnimationFrame = globalThis.requestAnimationFrame = real.frame
+		performance.now = real.now
+	}, 30_000)
+
+	test("a camera that stops in the middle leaves the game going, by touch", async () => {
+		seeing = [somebody()]
+		await open(`game/pop/${lesson}`)
+		await T.act(async () => named("Play with the camera")!.click())
+		await wait(200)
+		await T.act(async () => named("Start now")!.click())
+		await wait(300)
+		expect(host().querySelector("video")).not.toBeNull()
+		broken = true
+		await wait(300)
+		broken = false
+		expect(host().querySelector("video")).toBeNull()
+		expect(all(".play-thing").length).toBeGreaterThan(1)
+		expect(host().querySelector(".play-caption")?.textContent).toContain("Keep playing by touch")
+	}, 20_000)
 
 	test("the Games page offers every style for the lesson, and so does the child's", async () => {
 		await open(`games/${lesson}`)

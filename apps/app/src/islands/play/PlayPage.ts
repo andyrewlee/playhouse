@@ -13,7 +13,7 @@ import * as stylex from "@stylexjs/stylex"
 import { Effect, Layer, Schema } from "effect"
 import { AtomRegistry } from "effect/reactivity"
 import { Command, Component, Mount, Subscription, UiSchema } from "effect/ui"
-import { Html } from "effect/ui/html"
+import { Html, HtmlCommand } from "effect/ui/html"
 import { Account, accountLayer, type AccountState } from "../../account/Account"
 import { courseLesson } from "../../course/data"
 import { askFrom } from "../../course/movinggames"
@@ -22,7 +22,7 @@ import { practiceAttempt, type Attempt } from "../../engine/mastery"
 import type { Visual } from "../../engine/types"
 import { REVIEW_NOTE } from "../../parent/plan"
 import type { Fit } from "../../play/bodies"
-import type { Missed, PlayEvent } from "../../play/engine"
+import type { Asking, Missed, PlayEvent } from "../../play/engine"
 import { questionsFor, type Question } from "../../play/questions"
 import { Snap, Stage, type StageReport } from "../../play/stage"
 import { addAttemptsAtom } from "../../state/atoms"
@@ -41,6 +41,7 @@ import { Art } from "../shared/Art"
 import { HoldButton } from "../shared/HoldButton"
 import { PictureArt } from "../shared/Pic"
 import { sx } from "../sx"
+import { howTo, howToAnswer, MOVE_SIGNS, MOVE_WORDS, SEATED_WORDS } from "./how"
 import { findPartner, GROWN_UP, keepFor, pairOf, type Pair, type Partner } from "./partner"
 
 export const PlayProps = Schema.Struct({
@@ -62,6 +63,13 @@ export const PlayModel = Schema.Struct({
 	at: Schema.Literals(["ready", "playing", "over"]),
 	seed: Schema.Finite,
 	camera: Schema.Boolean,
+	/** The camera stopped in the middle of the game, which goes on by touch. */
+	blind: Schema.Boolean,
+	paused: Schema.Boolean,
+	/** No voice and no sounds, for this game and those after it. */
+	quiet: Schema.Boolean,
+	/** The sorts of question that have been explained aloud. */
+	told: Schema.Array(Schema.String),
 	/** With the camera: whether anybody has been seen yet, and is seen now. */
 	seen: Schema.NullOr(Schema.Boolean),
 	/** With the camera: whether the check before the game is over, and what it says to do. */
@@ -98,6 +106,9 @@ export const PlayMessage = UiSchema.TaggedEnum({
 	ClickedSayAgain: {},
 	ClickedPlayAgain: {},
 	ToggledSeated: {},
+	ClickedPause: {},
+	ClickedGoOn: {},
+	ToggledQuiet: {},
 	/** "" for nobody, "grown-up", or a kid's id. */
 	PickedPartner: { who: Schema.String },
 	FoundPartner: { partner: Schema.Unknown as unknown as Schema.Codec<Partner> },
@@ -105,6 +116,9 @@ export const PlayMessage = UiSchema.TaggedEnum({
 })
 type PlayMessage = typeof PlayMessage.Type
 type H = Html.H<PlayMessage>
+
+export const GoOnRef = Html.ref("PlayPage.goOn", "button")
+const focusGoOn = HtmlCommand.focus(GoOnRef, () => Component.noop)
 
 export const PlayEvents = UiSchema.TaggedEnum({ RequestedPage: { path: Schema.String } })
 
@@ -233,37 +247,6 @@ export class FindPartner extends Command.Service<FindPartner>()("play/FindPartne
 	)
 }
 
-const MOVE_WORDS: Readonly<Record<Move, string>> = {
-	left: "Step left",
-	right: "Step right",
-	jump: "Jump",
-	squat: "Squat",
-	"hands-up": "Hands up",
-	clap: "Clap",
-	march: "March",
-	freeze: "Freeze",
-}
-const MOVE_SIGNS: Readonly<Record<Move, string>> = {
-	left: "⬅️",
-	right: "➡️",
-	jump: "⬆️",
-	squat: "⬇️",
-	"hands-up": "🙌",
-	clap: "👏",
-	march: "👣",
-	freeze: "🧊",
-}
-
-/** The same moves in a chair (bodies.ts `seated`). */
-const SEATED_WORDS: Readonly<Record<Move, string>> = {
-	...MOVE_WORDS,
-	left: "Lean left",
-	right: "Lean right",
-	jump: "Hands up",
-	squat: "Duck down",
-	march: "March your arms",
-}
-
 /** What the check before a camera game says to do. */
 const FIT_WORDS: Readonly<Record<Fit, string>> = {
 	nobody: "Come where the camera can see you.",
@@ -273,71 +256,6 @@ const FIT_WORDS: Readonly<Record<Fit, string>> = {
 	middle: "Move to the middle.",
 	hands: "Show your hands.",
 	good: "Good spot! Put a hand up high to start.",
-}
-
-/** What to do, by touch and in front of the camera, from the blocks. */
-export function howTo(
-	spec: PlaySpec,
-	seated = false,
-): { readonly touch: string; readonly camera: string } {
-	const how = standing(spec)
-	if (!seated) return how
-	switch (spec.you) {
-		case "slide":
-			return { ...how, camera: "Lean side to side to get under the right one." }
-		case "steer":
-			return { ...how, camera: "Lean to the side to fly across. Raise your arms to fly up." }
-		case "hop":
-			return { ...how, camera: "Put both hands up when the right one is overhead." }
-		case "body":
-			return spec.do === "march"
-				? { ...how, camera: "March your arms up and down. Freeze when the right one comes." }
-				: how
-		case "hands":
-			return how
-	}
-}
-
-function standing(spec: PlaySpec): { readonly touch: string; readonly camera: string } {
-	switch (spec.you) {
-		case "hands": {
-			const does = spec.do ?? "touch"
-			return does === "slice"
-				? { touch: "Swipe through the right one.", camera: "Swing your arm through the right one." }
-				: does === "hold"
-					? {
-							touch: "Press the right one and hold.",
-							camera: "Put a hand on the right one and freeze.",
-						}
-					: { touch: "Tap the right one.", camera: "Reach out and touch the right one." }
-		}
-		case "slide":
-			return {
-				touch: "Slide your finger to move, or use the arrow keys. Get under the right one.",
-				camera: "Step side to side to get under the right one.",
-			}
-		case "steer":
-			return {
-				touch: "Slide your finger to fly, or use the arrow keys. Fly to the right one.",
-				camera: "Step to the side to fly across. Raise your arms to fly up.",
-			}
-		case "hop":
-			return {
-				touch: "Tap to jump when the right one is overhead.",
-				camera: "Jump when the right one is overhead.",
-			}
-		case "body":
-			if (spec.do === "march")
-				return {
-					touch:
-						"March on the spot and tap March to see the next one. Tap Freeze when the right one comes.",
-					camera: "March on the spot. Freeze when the right one comes.",
-				}
-			return {
-				touch: "Do the move with your body, then tap it. Or use the arrow keys.",
-				camera: "Do the move for the right answer.",
-			}
-	}
 }
 
 const TROUBLE = {
@@ -366,6 +284,10 @@ const fresh = (seed: number, partner: Partner | null = null): PlayModel => ({
 	at: "ready",
 	seed,
 	camera: false,
+	blind: false,
+	paused: false,
+	quiet: false,
+	told: [],
 	seen: null,
 	began: false,
 	fit: null,
@@ -418,7 +340,9 @@ export const PlayPageNoDeps = Html.component({
 			$.evolve({ at: "playing", camera, trouble: "" }).run(UnlockAudio.make()),
 		Reported: ($, { report }) => {
 			const { props, model } = $
-			const say = (text: string) => SayLine.make({ text, rate: props.rate })
+			const say = (text: string) =>
+				model.quiet ? StopSpeaking.make() : SayLine.make({ text, rate: props.rate })
+			const sound = props.sound && !model.quiet
 			switch (report._tag) {
 				case "Drew":
 					return $.evolve({ snap: report.snap })
@@ -428,7 +352,17 @@ export const PlayPageNoDeps = Html.component({
 					return $.evolve({ fit: report.fit }).run(say(fitWords(props, model.partner, report.fit)))
 				case "Began":
 					return $.evolve({ began: true })
+				case "AskedPause":
+					if (!model.paused)
+						return $.evolve({ paused: true }).run(StopSpeaking.make()).run(focusGoOn)
+					return report.by === "leaving"
+						? model
+						: $.evolve({ paused: false }).run(say(model.snap?.aloud ?? ""))
 				case "Trouble":
+					if (report.playing) {
+						const words = "The camera stopped. Keep playing by touch!"
+						return $.evolve({ blind: true, caption: words }).run(say(words))
+					}
 					return $.set({
 						...fresh(model.seed, model.partner),
 						trouble: TROUBLE[report.trouble],
@@ -455,8 +389,8 @@ export const PlayPageNoDeps = Html.component({
 						const { partner } = model
 						const step = $.evolve({})
 						// the camera can't tell which of two people answered, so then nothing is kept
-						const keep =
-							missed !== null && isKept(missed, model.camera) && (partner === null || !model.camera)
+						const camera = model.camera && !model.blind
+						const keep = missed !== null && isKept(missed, camera) && (partner === null || !camera)
 						const about = { game: props.spec.title, seed: model.seed }
 						const skill = skillOf(props)
 						const kept = !keep
@@ -466,15 +400,27 @@ export const PlayPageNoDeps = Html.component({
 								: skill === null
 									? step
 									: step.run(KeepMiss.make({ skill, missed, ...about }))
-						return props.sound ? kept.run(PlayCue.make({ cue: "yay", step: 0 })) : kept
+						return sound ? kept.run(PlayCue.make({ cue: "yay", step: 0 })) : kept
 					}
 					const whose =
 						model.partner && event.t === "asked" && event.say !== ""
 							? `${turnOf(props, model.partner, event.player)} `
 							: ""
 					const words = whose + wordsFor(event)
-					if (event.t !== "right")
-						return $.evolve({ caption: event.t === "asked" ? "" : words }).run(say(words))
+					if (event.t === "asked") {
+						// the first of its sort: how it is answered comes before it
+						const how = model.told.includes(event.asking)
+							? ""
+							: howToAnswer(props.spec, event.asking, {
+									seated: $.reads.settings.seated,
+									camera: model.camera && !model.blind,
+								})
+						return $.evolve({
+							caption: how,
+							told: how === "" ? model.told : [...model.told, event.asking],
+						}).run(say(how === "" ? words : `${how} ${words}`))
+					}
+					if (event.t !== "right") return $.evolve({ caption: words }).run(say(words))
 					const count = model.count + 1
 					const step = $.evolve({
 						caption: words,
@@ -484,7 +430,7 @@ export const PlayPageNoDeps = Html.component({
 							{ n: count, x: event.x, y: event.y, label: event.label },
 						],
 					}).run(say(words))
-					return props.sound ? step.run(PlayCue.make({ cue: "pop", step: count % 8 })) : step
+					return sound ? step.run(PlayCue.make({ cue: "pop", step: count % 8 })) : step
 				}
 			}
 		},
@@ -497,9 +443,20 @@ export const PlayPageNoDeps = Html.component({
 			$.set({
 				...fresh($.model.seed + 1, $.model.partner),
 				at: "playing",
-				camera: $.model.camera,
+				camera: $.model.camera && !$.model.blind,
 				checked: $.model.began,
+				told: $.model.told,
+				quiet: $.model.quiet,
 			}),
+		ClickedPause: ($) => $.evolve({ paused: true }).run(StopSpeaking.make()).run(focusGoOn),
+		ClickedGoOn: ($) => {
+			const { snap, quiet } = $.model
+			const on = $.evolve({ paused: false })
+			return quiet || snap === null
+				? on
+				: on.run(SayLine.make({ text: snap.aloud, rate: $.props.rate }))
+		},
+		ToggledQuiet: ($) => $.evolve({ quiet: !$.model.quiet }),
 		PickedPartner: ($, { who }) => {
 			if (who === "") return $.evolve({ partner: null, finding: null })
 			if (who === "grown-up") return $.evolve({ partner: GROWN_UP, finding: null })
@@ -637,7 +594,7 @@ function Ready(
 				.class("btn btn-soft")
 				.attrs({ type: "button", role: "switch", "aria-checked": seated ? "true" : "false" })
 				.on("click", PlayMessage.ToggledSeated())
-				.children(`${seated ? "☑" : "☐"} Play the camera games sitting down`),
+				.children(`${seated ? "☑" : "☐"} Play sitting down`),
 		),
 	)
 }
@@ -699,12 +656,14 @@ function Game(
 	{ seated, calm }: { readonly seated: boolean; readonly calm: boolean },
 ) {
 	const { spec } = props
-	const { snap, partner } = model
+	const { snap, partner, paused } = model
+	/** The camera is on, and what it sees is what is played. */
+	const watching = model.camera && !model.blind
 	const look = spec.look ?? {}
 	const on: Holder = look.on ?? "card"
 	const place: PlayPlace = look.place ?? "sky"
 	const checking = model.camera && !model.began
-	const waiting = model.camera && model.began && model.seen !== true
+	const waiting = watching && model.began && model.seen !== true && !paused
 	const sorting = (snap?.bins.length ?? 0) > 0
 	return sx(h.div, "play", s.page).children(
 		sx(h.div, undefined, s.top).children(
@@ -749,7 +708,15 @@ function Game(
 								? `⭐ ${snap.stars}/${snap.total}`
 								: `${snap.index + 1}/${snap.total}`,
 					),
+			snap &&
+				!paused &&
+				sx(h.button, undefined, s.voice, kidFocus.ring)
+					.key("pause")
+					.attrs({ type: "button", "aria-label": "Pause" })
+					.on("click", PlayMessage.ClickedPause())
+					.children("⏸️"),
 			sx(h.button, undefined, s.voice, kidFocus.ring)
+				.key("voice")
 				.attrs({ type: "button", "aria-label": "Say it again" })
 				.on("click", PlayMessage.ClickedSayAgain())
 				.children("🔊"),
@@ -760,7 +727,12 @@ function Game(
 				.children(Face(h, snap.show, "4.6rem")),
 		sx(h.div, "play-stage", s.stage, places[place], kidFocus.ring)
 			.key(`stage-${model.seed}-${model.camera}`)
-			.attrs({ role: "group", "aria-label": spec.title, tabindex: "-1" })
+			.attrs({
+				role: "group",
+				"aria-label": spec.title,
+				tabindex: "-1",
+				"data-paused": paused ? "" : undefined,
+			})
 			.onMount(
 				Stage({
 					spec,
@@ -769,13 +741,13 @@ function Game(
 					seed: model.seed,
 					calm,
 					camera: model.camera,
-					seated: seated && model.camera,
+					seated,
 					checked: model.checked,
 				}).pipe(Mount.map((report) => PlayMessage.Reported({ report }))),
 			)
 			.children(
 				// behind the game, so nothing to find is ever under it
-				model.camera &&
+				watching &&
 					h.video
 						.key("camera")
 						.attrs({ "data-camera": "", muted: "", playsinline: "", "aria-hidden": "true" })
@@ -787,40 +759,50 @@ function Game(
 						.style(DECOR[i % DECOR.length]!)
 						.children(PictureArt(h, name)),
 				),
-				snap?.bins.map((bin) =>
-					sx(h.button, "play-bin", s.bin, kidFocus.ring)
-						.key(bin.key)
-						.attrs({ type: "button", "data-act": bin.key, "aria-label": `Put it in ${bin.label}` })
-						.style({ left: `${bin.left * 100}%`, width: `${bin.width * 100}%` })
-						.children(Face(h, bin.visual, "4.4vh")),
-				),
-				snap &&
-					snap.options.length > 0 &&
-					Options(h, snap, seated && model.camera ? SEATED_WORDS : MOVE_WORDS),
-				snap?.things.map((thing) =>
-					sx(
-						h.button,
-						"play-thing",
-						s.thing,
-						holders[on],
-						thing.wrong && s.wrong,
-						(thing.glow || thing.picked) && s.glow,
-						kidFocus.ring,
-					)
-						.key(thing.key)
-						.attrs({
-							type: "button",
-							"data-thing": thing.key,
-							"data-act": thing.key,
-							"aria-label": thing.label,
-							"aria-pressed": thing.picked ? "true" : undefined,
-						})
-						.children(
-							sx(h.span, undefined, s.face, on === "star" && s.faceInStar).children(
-								Face(h, thing.visual),
+				paused && Paused(h, howTo(spec, seated)[watching ? "camera" : "touch"], model.quiet),
+				// what there is to get is put away for the pause: nobody can study it, or press it
+				...(paused
+					? []
+					: [
+							snap?.bins.map((bin) =>
+								sx(h.button, "play-bin", s.bin, kidFocus.ring)
+									.key(bin.key)
+									.attrs({
+										type: "button",
+										"data-act": bin.key,
+										"aria-label": `Put it in ${bin.label}`,
+									})
+									.style({ left: `${bin.left * 100}%`, width: `${bin.width * 100}%` })
+									.children(Face(h, bin.visual, "4.4vh")),
 							),
-						),
-				),
+							snap &&
+								snap.options.length > 0 &&
+								Options(h, snap, seated ? SEATED_WORDS : MOVE_WORDS),
+							snap?.things.map((thing) =>
+								sx(
+									h.button,
+									"play-thing",
+									s.thing,
+									holders[on],
+									thing.wrong && s.wrong,
+									(thing.glow || thing.picked) && s.glow,
+									kidFocus.ring,
+								)
+									.key(thing.key)
+									.attrs({
+										type: "button",
+										"data-thing": thing.key,
+										"data-act": thing.key,
+										"aria-label": thing.label,
+										"aria-pressed": thing.picked ? "true" : undefined,
+									})
+									.children(
+										sx(h.span, undefined, s.face, on === "star" && s.faceInStar).children(
+											Face(h, thing.visual),
+										),
+									),
+							),
+						]),
 				snap?.heroes.map((player) =>
 					sx(h.span, "play-hero", s.hero)
 						.key(`hero-${player}`)
@@ -837,7 +819,7 @@ function Game(
 						.style({ left: `calc(${burst.x / 1000} * 100cqh)`, top: `${burst.y / 10}%` })
 						.children(look.burst ? PictureArt(h, look.burst) : "✨", h.b(burst.label)),
 				),
-				model.camera &&
+				watching &&
 					spec.you === "hands" &&
 					Array.from({ length: 8 }, (_, i) =>
 						sx(h.span, undefined, s.hand)
@@ -876,6 +858,27 @@ function Game(
 			sx(h.p, undefined, s.under).children("Tap anywhere, or press the up arrow, to jump."),
 	)
 }
+
+/** The game stands still: how it is played, on with it, and quiet if that is wanted. */
+const Paused = (h: H, how: string, quiet: boolean) =>
+	sx(h.div, "play-paused", s.paused)
+		.key("paused")
+		.attrs({ role: "group", "aria-label": "Paused" })
+		.children(
+			sx(h.p, undefined, s.checkWords).children("Paused"),
+			sx(h.p, undefined, s.pausedHow).children(how),
+			h.button
+				.class("btn btn-big")
+				.ref(GoOnRef)
+				.attr("type", "button")
+				.on("click", PlayMessage.ClickedGoOn())
+				.children("Go on"),
+			h.button
+				.class("btn btn-soft")
+				.attrs({ type: "button", role: "switch", "aria-checked": quiet ? "false" : "true" })
+				.on("click", PlayMessage.ToggledQuiet())
+				.children(`${quiet ? "☐" : "☑"} Voice and sounds`),
+		)
 
 /** The answers of a whole-body game: each a card with its move, which can be tapped too. */
 const Options = (h: H, snap: Snap, moveWords: Readonly<Record<Move, string>>) =>
@@ -939,8 +942,21 @@ const s = stylex.create({
 		touchAction: "none",
 		userSelect: "none",
 	},
-	top: { display: "flex", alignItems: "center", gap: 10 },
-	ask: { flexGrow: 1, flexBasis: 0, minWidth: 0, textAlign: "center" },
+	top: {
+		display: "flex",
+		alignItems: "center",
+		gap: 10,
+		flexWrap: { default: "nowrap", [PHONE]: "wrap" },
+		justifyContent: { default: "flex-start", [PHONE]: "space-between" },
+	},
+	/** On a phone the question has a line of its own, under the buttons. */
+	ask: {
+		flexGrow: 1,
+		flexBasis: { default: 0, [PHONE]: "100%" },
+		order: { default: 0, [PHONE]: 1 },
+		minWidth: 0,
+		textAlign: "center",
+	},
 	prompt: {
 		margin: 0,
 		fontSize: "clamp(1.1rem, 3.4vw, 1.9rem)",
@@ -1170,6 +1186,26 @@ const s = stylex.create({
 		color: "#1f2b2d",
 		fontSize: "clamp(1.4rem, 4vw, 2.2rem)",
 		fontWeight: 800,
+		textAlign: "center",
+	},
+	paused: {
+		position: "absolute",
+		inset: 0,
+		zIndex: 1,
+		padding: 16,
+		display: "flex",
+		flexDirection: "column",
+		gap: 16,
+		alignItems: "center",
+		justifyContent: "center",
+		backgroundColor: "rgba(255, 255, 255, 0.9)",
+		cursor: "default",
+	},
+	pausedHow: {
+		margin: 0,
+		maxWidth: "30ch",
+		color: "#1f2b2d",
+		fontSize: "1.2rem",
 		textAlign: "center",
 	},
 	hand: {

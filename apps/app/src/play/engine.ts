@@ -12,6 +12,7 @@
 import {
 	PATHS_FOR,
 	reaches,
+	type Aim,
 	type Do,
 	type Move,
 	type Path,
@@ -123,6 +124,9 @@ export interface Option {
 	glow: boolean
 }
 
+/** How a question is answered: its aim, and in a "sort" or an "every" what this way of playing makes of it. */
+export type Asking = Exclude<Aim, "sort"> | "yes-no" | "carry" | "place"
+
 export type PlayEvent =
 	/** `player` is whose turn it is, 0 or 1. */
 	| {
@@ -130,6 +134,7 @@ export type PlayEvent =
 			readonly say: string
 			readonly label: string
 			readonly player: number
+			readonly asking: Asking
 	  }
 	| {
 			readonly t: "right"
@@ -415,6 +420,12 @@ export class Play {
 		return this.you === "body" && !this.parade && this.question?.aim === "every"
 	}
 
+	private get asking(): Asking {
+		const aim = this.question?.aim ?? "pick"
+		if (aim === "sort") return this.serial ? "place" : "carry"
+		return this.judging ? "yes-no" : aim
+	}
+
 	/** Falling (or rising) together in lanes, one catch for each fall. */
 	private get waves(): boolean {
 		const aim = this.question?.aim
@@ -564,7 +575,11 @@ export class Play {
 		this.fill()
 		this.version++
 		const say = `${this.again ? "Here's this one again. " : ""}${this.aloud}`
-		this.events.push({ t: "asked", say, label: this.showLabel(), player: this.player })
+		this.ask(say, this.showLabel())
+	}
+
+	private ask(say: string, label: string): void {
+		this.events.push({ t: "asked", say, label, player: this.player, asking: this.asking })
 	}
 
 	/** Words for the thing shown beside the question, when it isn't in the question's own words. */
@@ -1268,7 +1283,7 @@ export class Play {
 		this.after(key)
 		if (!complete) {
 			const label = this.showLabel()
-			if (label !== "") this.events.push({ t: "asked", say: "", label, player: this.player })
+			if (label !== "") this.ask("", label)
 			return
 		}
 		this.since = 0

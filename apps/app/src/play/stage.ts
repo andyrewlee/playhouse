@@ -5,7 +5,8 @@
  * The page draws what is there (`Snap`, sent when it changes, a few times a minute); this moves it
  * (sixty times a second). They meet in the elements' names: `data-thing`, `data-hero`, `data-hand`
  * follow the engine, and `data-act`, `data-move` are pressed. The things are real buttons, so
- * a keyboard, a switch or a screen reader plays too: pressing one gets it, wherever it is.
+ * a keyboard, a switch or a screen reader plays too: pressing one gets it, wherever it is. While the
+ * page has `data-paused` on the stage, nothing moves and nothing counts.
  */
 import type { Move, PlaySpec } from "@playhouse/curriculum"
 import { Effect, Queue, Schema, Stream } from "effect"
@@ -67,7 +68,10 @@ export type StageReport =
 	| { readonly _tag: "Fitted"; readonly fit: Fit }
 	/** The check is over, and the game begins. */
 	| { readonly _tag: "Began" }
-	| { readonly _tag: "Trouble"; readonly trouble: CameraTrouble }
+	/** The camera didn't start, or stopped. A game already going carries on by touch. */
+	| { readonly _tag: "Trouble"; readonly trouble: CameraTrouble; readonly playing: boolean }
+	/** Escape or P was pressed, or the page was left for another. */
+	| { readonly _tag: "AskedPause"; readonly by: "key" | "leaving" }
 
 export const snapOf = (play: Play): Snap => {
 	const { got, need } = play.progress
@@ -193,11 +197,12 @@ export const Stage = Mount.makeStream(
 					else moves.push(move as Move)
 					return true
 				}
+				const paused = () => node.dataset["paused"] !== undefined
 				const down = (e: PointerEvent) => {
 					if (e.button > 0) return
 					touched = performance.now() / 1000
-					// the button that skips the check is the page's to press
-					if (!began || press(e)) return
+					// the button that skips the check, and those of the pause, are the page's to press
+					if (!began || paused() || press(e)) return
 					const at = point(e)
 					aimed = at
 					if (play.you === "hop") jump = true
@@ -239,14 +244,28 @@ export const Stage = Mount.makeStream(
 					const skipped = named(e, "data-begin") !== null
 					if (skipped || e.detail === 0) touched = performance.now() / 1000
 					if (skipped) return begin()
-					if (e.detail !== 0) return
+					if (e.detail !== 0 || paused()) return
 					const key = named(e, "data-act")
 					if (key !== null) play.act(key)
 					else press(e)
 				}
+				/** The arrows go from thing to thing, and to the places once one is picked. */
+				const choose = (step: number) => {
+					const all = [...node.querySelectorAll<HTMLElement>("[data-act]")].filter(
+						(el) => (el.dataset["act"]?.startsWith("bin:") ?? false) === (play.selected !== null),
+					)
+					const at = all.indexOf(document.activeElement as HTMLElement)
+					const next = at < 0 ? (step > 0 ? 0 : all.length - 1) : at + step + all.length
+					all[next % all.length]?.focus({ preventScroll: true })
+				}
 				const keydown = (e: KeyboardEvent) => {
 					const typed = (e.target as Element | null)?.closest?.("input, textarea, select")
 					if (!began || typed || e.metaKey || e.ctrlKey || e.altKey) return
+					if (e.key === "Escape" || e.key === "p" || e.key === "P") {
+						if (!e.repeat) send({ _tag: "AskedPause", by: "key" })
+						return
+					}
+					if (paused()) return
 					const onButton = (e.target as Element | null)?.closest?.("button") != null
 					const jumps = e.key === "ArrowUp" || (e.key === " " && !onButton)
 					if (play.you === "hop" && jumps) jump = true
@@ -258,6 +277,8 @@ export const Stage = Mount.makeStream(
 						)
 					else if ((play.you === "slide" || play.you === "steer") && e.key in ARROWS)
 						keys.add(e.key)
+					else if (play.you === "hands" && e.key in ARROWS)
+						choose(ARROWS[e.key]![0] + ARROWS[e.key]![1])
 					else return
 					touched = performance.now() / 1000
 					e.preventDefault()
@@ -272,6 +293,8 @@ export const Stage = Mount.makeStream(
 				let seen: Input | null = null
 				let seenAt = 0
 				let anybody: boolean | null = null
+				/** The camera stopped in the middle of a game, which goes on by touch. */
+				let blind = false
 				let touched = -Infinity
 				let over = false
 
@@ -328,6 +351,11 @@ export const Stage = Mount.makeStream(
 						saw(bodies.players > 0)
 						if (!began) check(time)
 					}
+				}
+
+				const left = () => {
+					if (began && !over && document.visibilityState === "hidden")
+						send({ _tag: "AskedPause", by: "leaving" })
 				}
 
 				// ---- the screen stays on: nobody touches it in a camera game
@@ -424,6 +452,15 @@ export const Stage = Mount.makeStream(
 					keepFocus()
 					const dt = Math.max(0, (now - before) / 1000)
 					before = now
+					if (paused()) {
+						// what was done meanwhile was not for the game
+						fingers.clear()
+						keys.clear()
+						moves = []
+						jump = false
+						seen = null
+						return
+					}
 					const time = now / 1000
 					if (camera && seen !== null && time - seenAt > STALE_SECONDS) {
 						// the camera has stopped sending: nobody's hands are still where they were
@@ -432,7 +469,7 @@ export const Stage = Mount.makeStream(
 						place([])
 					}
 					// with the camera, the game waits until somebody is there to play it
-					if (!began || (camera && !anybody && time - touched > TOUCHED_SECONDS)) return
+					if (!began || (camera && !blind && !anybody && time - touched > TOUCHED_SECONDS)) return
 					play.resize(wide())
 					const input = inputNow(dt)
 					for (const event of play.step(dt, input)) send({ _tag: "Happened", event })
@@ -454,14 +491,19 @@ export const Stage = Mount.makeStream(
 						window.addEventListener("keyup", keyup)
 						frame = requestAnimationFrame(tick)
 						document.addEventListener("visibilitychange", stayAwake)
+						document.addEventListener("visibilitychange", left)
 						stayAwake()
 						if (camera)
 							watch().catch((cause: unknown) => {
 								if (over) return
 								const word = cause instanceof Error ? cause.message : ""
+								blind = true
+								seen = null
+								place([])
 								send({
 									_tag: "Trouble",
 									trouble: word === "no" || word === "none" ? word : "slow",
+									playing: began,
 								})
 							})
 					}),
@@ -470,6 +512,7 @@ export const Stage = Mount.makeStream(
 							over = true
 							cancelAnimationFrame(frame)
 							document.removeEventListener("visibilitychange", stayAwake)
+							document.removeEventListener("visibilitychange", left)
 							void awake?.release().catch(() => {})
 							node.removeEventListener("pointerdown", down)
 							node.removeEventListener("pointermove", move)
