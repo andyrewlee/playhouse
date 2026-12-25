@@ -44,10 +44,16 @@ const jpeg = (width: number, height: number, goes = 1): Uint8Array => {
 	const small = [0xff, 0xc0, ...two(11), 8, ...two(9), ...two(9), 1, 1, 0x11, 0]
 	const go = [0xff, 0xda, ...two(8), 1, 1, 0, 0, 63, 0, 0x12, 0xff, 0x00, 0x34, 0xff, 0xd0, 0x56]
 	return Uint8Array.from([
-		...[0xff, 0xd8, 0xff, 0xe1, ...two(2 + small.length), ...small],
+		0xff,
+		0xd8,
+		0xff,
+		0xe1,
+		...two(2 + small.length),
+		...small,
 		...frame,
 		...Array.from({ length: goes }, () => go).flat(),
-		...[0xff, 0xd9],
+		0xff,
+		0xd9,
 	])
 }
 
