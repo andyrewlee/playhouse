@@ -59,7 +59,7 @@ In any text, `___` (three or more underscores) is a line to write on, and `**bol
 
 | type | fields | draws |
 | --- | --- | --- |
-| `passage` | optional `section` (default `"Reading passage"`), `part`, `title`, `numbered` (true prints paragraph numbers in the margin, counting again at each `###` text; a poem numbers its lines instead, every line up to 20 lines and every fifth line in a longer one), `figures` (`{"heading start": visual}`: draws that visual, usually a `figure`, in place of the words of the `###` part whose heading starts that way, for a diagram the text describes) | the teacher's edition's `## Reading passage` section, in a reading type. `part` prints one `###` part only (for lessons with two texts). `####` lines print as headings. A paragraph whose lines are all list items, or all short (a poem), keeps its line breaks; `-` and `*` become bullets. A markdown table prints as a table. |
+| `passage` | optional `section` (default `"Reading passage"`), `part`, `title`, `numbered` (true prints paragraph numbers in the margin, counting again at each `###` text; "by Jordan" and an all-italic line are not counted; a poem numbers its lines instead, every line up to 20 lines and every fifth line in a longer one), `figures` (`{"heading start": visual}`: draws that visual, usually a `figure`, in place of the words of the `###` part whose heading starts that way, for a diagram the text describes) | the teacher's edition's `## Reading passage` section, in a reading type. `part` prints one `###` part only (for lessons with two texts). `####` lines print as headings. A paragraph whose lines are all list items, or all short (a poem), keeps its line breaks; `-` and `*` become bullets. A markdown table prints as a table. |
 | `info` | `text`, optional `title`, `visual` | a word bank, a story to read, data, a card: anything the problems below use. |
 
 ### Visuals
@@ -74,7 +74,7 @@ Any numbered item and `info` can carry `"visual": {...}` (or a list of them), dr
 | `grid` | `rows`, `cols`, `shaded` (the first n cells) or `cells` ([row, col] pairs), `cell` (inches), `label` |
 | `clock` | `hour`, `minute` (no hands when `hour` is left out) |
 | `base-ten` | `hundreds`, `tens`, `ones` |
-| `table` | `rows` (the first is the header; `""` is a cell to fill in), `header` |
+| `table` | `rows` (the first is the header; `""` is a cell to fill in, drawn taller, and outside math as wide as the page allows), `header` |
 | `bar-graph` | `labels`, `values`, `title`, `max`, `step`, `blank` (empty axes to draw on), `touching` (a histogram: bars side by side with no gaps) |
 | `picture-graph` | `labels`, `values`, `each`, `title`, `blank` |
 | `line-plot` | `from`, `to`, `denominator`, `xs` (one X each), `title` |

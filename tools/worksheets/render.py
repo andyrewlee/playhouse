@@ -288,14 +288,23 @@ def eq_parts(expr):
     return out
 
 
-def eq_size(expr, size):
+def box_w(size):
+    return max(size * 2.6, 52)       # wide enough for a handwritten 12,000
+
+
+def has_fraction(expr):
+    return any(kind == "frac" for kind, _ in eq_parts(expr))
+
+
+def eq_size(expr, size, tall=False):
+    """(width, height). `tall` gives the boxes room for a fraction when only the line above shows one."""
     parts = eq_parts(expr)
     gap = size * 0.32
     w = 0.0
-    has_frac = False
+    has_frac = tall
     for kind, v in parts:
         if kind == "box":
-            w += size * 2.6
+            w += box_w(size)
         elif kind == "frac":
             w += max(pdfmetrics.stringWidth(v[0], "Sans", size * 0.78), pdfmetrics.stringWidth(v[1], "Sans", size * 0.78)) + 6
             has_frac = True
@@ -306,14 +315,14 @@ def eq_size(expr, size):
     return max(0.0, w - gap), h
 
 
-def draw_eq(c, expr, x, top, size):
-    w, h = eq_size(expr, size)
+def draw_eq(c, expr, x, top, size, tall=False):
+    w, h = eq_size(expr, size, tall)
     mid = top - h / 2
     base = mid - size * 0.33
     gap = size * 0.32
     for kind, v in eq_parts(expr):
         if kind == "box":
-            bw, bh = size * 2.6, size * 1.6
+            bw, bh = box_w(size), size * 1.6
             if h > size * 2:
                 bh = size * 2.2
             answer_box(c, x, mid + bh / 2, bw, bh)
@@ -339,6 +348,32 @@ def draw_eq(c, expr, x, top, size):
 
 
 # ----------------------------------------------------------------------------------------------- visuals
+SHORT_ANSWERS = {"number", "minutes", "coins", "date", "day", "when?", "light", "mark", "1 to 5"}
+
+
+def table_layout(v, w, g):
+    """(text size, column widths, row heights) of a table. A cell to write in is bigger than a printed one:
+    room for a number in math, for a few words everywhere else, with the width that is left shared among
+    the columns to write in."""
+    rows = v.get("rows") or []
+    fs = num(v.get("size"), SIZES[g]["text"] - 1)
+    cols = max((len(r) for r in rows), default=0)
+    least = num(v.get("min_cell"), 0.8) * INCH
+    cw = [max([pdfmetrics.stringWidth(s(r[i]), "Sans-Bold", fs) + 16 for r in rows if i < len(r)] + [least]) for i in range(cols)]
+    scale = min(1.0, w / max(sum(cw), 1))
+    cw = [z * scale for z in cw]
+    # the top left corner of a table is empty without being a cell to fill in
+    blank = [[i for i, z in enumerate(r) if not s(z).strip() and not (k == 0 and i == 0)] for k, r in enumerate(rows)]
+    math_ = v.get("_code", "m") == "m"
+    tall = (34 if g <= 2 else 26) if math_ else (38 if g <= 2 else 42)
+    wide = sorted({i for r in blank for i in r if i < cols and s(rows[0][i] if i < len(rows[0]) else "").strip().lower() not in SHORT_ANSWERS})
+    if wide and not math_:
+        spare = (w - sum(cw)) / len(wide)
+        for i in wide:
+            cw[i] += max(0, min(spare, 4.5 * INCH - cw[i]))
+    return fs, cw, [max(fs * 1.9, tall if b else 0) for b in blank]
+
+
 def vis_size(v, w, g):
     """(width, height) a visual needs inside a column `w` wide."""
     k = v.get("kind")
@@ -370,15 +405,8 @@ def vis_size(v, w, g):
         h = 10 * u if (hu or te) else 2 * (u + 3)
         return min(w, width), h
     if k == "table":
-        rows = v.get("rows") or []
-        fs = num(v.get("size"), SIZES[g]["text"] - 1)
-        cols = max((len(r) for r in rows), default=0)
-        cw = [0.0] * cols
-        for r in rows:
-            for i, cell in enumerate(r):
-                cw[i] = max(cw[i], pdfmetrics.stringWidth(s(cell), "Sans-Bold", fs) + 16, num(v.get("min_cell"), 0.8) * INCH)
-        total = sum(cw)
-        return min(w, total), len(rows) * fs * 1.9
+        fs, cw, rh = table_layout(v, w, g)
+        return sum(cw), sum(rh)
     if k == "bar-graph":
         labels = v.get("labels") or []
         return min(w, 0.7 * INCH + len(labels) * 0.85 * INCH), 2.3 * INCH + (18 if v.get("title") else 0)
@@ -634,19 +662,13 @@ def v_base_ten(c, v, x, top, w, h, g, color):
 
 def v_table(c, v, x, top, w, h, g, color):
     rows = v.get("rows") or []
-    fs = num(v.get("size"), SIZES[g]["text"] - 1)
-    cols = max((len(r) for r in rows), default=0)
-    cw = [0.0] * cols
-    for r in rows:
-        for i, cell in enumerate(r):
-            cw[i] = max(cw[i], pdfmetrics.stringWidth(s(cell), "Sans-Bold", fs) + 16, num(v.get("min_cell"), 0.8) * INCH)
-    scale = min(1.0, w / max(sum(cw), 1))
-    cw = [z * scale for z in cw]
-    rh = fs * 1.9
+    fs, cw, heights = table_layout(v, w, g)
+    cols = len(cw)
     header = v.get("header", True)
     for ri, r in enumerate(rows):
         xx = x
-        yb = top - (ri + 1) * rh
+        rh = heights[ri]
+        yb = top - sum(heights[:ri + 1])
         for ci in range(cols):
             cell = r[ci] if ci < len(r) else ""
             c.setStrokeColor(colors.HexColor("#777777"))
@@ -1341,7 +1363,8 @@ def item_parts(it, w, g, code):
         exprs = it.get("expressions") or [it.get("expression")]
         eq = num(it.get("size"), SIZES[g]["eq"])
         th = text_height(it.get("text"), size, w) + 6 if it.get("text") else 0
-        sizes = [eq_size(e, eq) for e in exprs]
+        tall = any(has_fraction(e) for e in exprs)
+        sizes = [eq_size(e, eq, tall) for e in exprs]
         vh = sum(vis_size(z, w, g)[1] + 8 for z in vis)
         h = th + vh + sum(z[1] + 6 for z in sizes)
 
@@ -1352,7 +1375,7 @@ def item_parts(it, w, g, code):
             for z in vis:
                 y -= draw_vis(c, z, x, y, w_, g, color) + 8
             for e in exprs:
-                y -= draw_eq(c, e, x, y, eq) + 6
+                y -= draw_eq(c, e, x, y, eq, tall) + 6
         return h, d
 
     if t == "vertical":
@@ -1413,7 +1436,7 @@ def item_parts(it, w, g, code):
                 for z in choices:
                     c.setStrokeColor(INK)
                     c.setLineWidth(1)
-                    c.circle(x + 14, y - size * 0.85, size * 0.38, stroke=1, fill=0)
+                    c.circle(x + 14, y - size * 0.5, size * 0.38, stroke=1, fill=0)
                     y = draw_text(c, z, x + 30, y, size, w_ - 30) - 6
         return h, d
 
@@ -1481,8 +1504,8 @@ def item_parts(it, w, g, code):
         box_h = size * 2.1
         ah = {"box": 0, "lines": nlines * SIZES[g]["line"] + 2, "space": space + 8, "none": 0, "work": 0}[ans]
         h = max(th, box_h if ans == "box" else 0) + vh + (work + 8 if work else 0) + ah
-        if ans == "box" and (vis or work):
-            h += 0
+        if ans == "lines" and vis and not work:
+            h += 6                           # so the first line doesn't run into the picture
 
         def d(c, x, top, w_):
             y = top
@@ -1508,7 +1531,7 @@ def item_parts(it, w, g, code):
                 c.drawString(x + 6, y - 11, "Work space")
                 y -= work + 4
             if ans == "lines":
-                writing_lines(c, x, y, w_, nlines, g)
+                writing_lines(c, x, y - (6 if vis and not work else 0), w_, nlines, g)
             elif ans == "space":
                 y -= 8
                 c.setStrokeColor(colors.HexColor("#888888"))
@@ -1602,8 +1625,8 @@ def passage_paragraphs(md, it):
     return True, paras
 
 
-# a line that is all bold or all italic (a part title, a byline) is not a numbered paragraph
-UNCOUNTED = re.compile(r"\*\*[^*]+\*\*|\*[^*]+\*|_[^_]+_")
+# a line that is all bold or all italic (a part title), or says who wrote it, is not a numbered paragraph
+UNCOUNTED = re.compile(r"\*\*[^*]+\*\*|\*[^*]+\*|_[^_]+_|by [A-Z][\w. ]{1,30}")
 
 
 def poem_lines(paras):
