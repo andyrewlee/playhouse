@@ -12,7 +12,7 @@ A few reminders for every game:
 |---|---|---|
 | Robot Chef's Grocery Bag | k2-u04-l01 | Day 3 of l01; review |
 | Syllable Seed Packets | k2-u04-l01 | Day 3 of l01; review |
-| Flour Tray Letters | k2-u04-l02, k2-u04-l03 | Day 3 of l02 or l03 |
+| Salt Tray Letters | k2-u04-l02, k2-u04-l03 | Day 3 of l02 or l03 |
 | Feed the Garden Rabbit | k2-u04-l02, k2-u04-l03, k2-u03-l01 | Day 3 of l02 or l03; review of all letters |
 | Story Puppet Theater | k2-u04-l04 | Day 3 of l04 |
 | Cook It, Tell It | k2-u04-l04, k2-u04-l05, k2-u04-l09 | Day 3 of l04 or l09; review |
@@ -57,15 +57,15 @@ A few reminders for every game:
 **Make it harder:** Add the 4-clap cards (*watermelon*, *caterpillar*). Or play with no cards: on your turn, say any food word and plant its claps.
 **Why it works:** Putting a bean down for each syllable turns sounds your child can't see into objects they can touch and count, and choosing between two words means clapping both before deciding.
 
-## Flour Tray Letters
+## Salt Tray Letters
 
 **Skill:** naming and making F, L, E and R, saying their sounds (k2-u04-l02, k2-u04-l03)
 **Standards:** L.K.1.a, RF.K.1.d, RF.K.3.a, RF.K.3.b
 **Time:** 5 to 10 minutes
-**You need:** a baking sheet or shoebox lid with a thin layer of flour, salt, sugar or rice; `letter-cards` f, l, e, r and 2 or 3 older letters; a clean carrot stick as a garden "pencil" (optional)
+**You need:** a baking sheet or shoebox lid with a thin layer of salt, sugar or rice; `letter-cards` f, l, e, r and 2 or 3 older letters; a clean carrot stick as a garden "pencil" (optional)
 **How to play:**
-1. Put the letter cards face down in a pile. **Say:** "This is a mystery letter game. I'll draw a letter in the flour, slowly. Shout its name and sound as soon as you know it."
-2. Take turns being the drawer. The drawer secretly looks at the top card and draws that letter in the flour one stroke at a time, slowly, with the carrot stick or a finger.
+1. Put the letter cards face down in a pile. **Say:** "This is a mystery letter game. I'll draw a letter in the salt, slowly. Shout its name and sound as soon as you know it."
+2. Take turns being the drawer. The drawer secretly looks at the top card and draws that letter in the salt one stroke at a time, slowly, with the carrot stick or a finger.
 3. The guesser shouts the name and sound ("R, /r/!") as early as they dare. A right guess wins the card. A wrong guess is fine: the drawer keeps going and the guesser can try again.
 4. The choice: guess early after one stroke (l and t both start with one tall line!) or wait for one more stroke and be sure.
 5. Shake the tray gently to erase. When the pile is gone, whoever won more cards makes the last letter of their choice, often the first letter of their name.

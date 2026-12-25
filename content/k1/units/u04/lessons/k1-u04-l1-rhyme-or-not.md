@@ -15,7 +15,7 @@ Hearing the sounds in words is one of the two strongest early predictors of late
 
 ## Materials
 
-- Rhyme cards (to print): cake and snake, pear and bear, spoon and moon, goat and boat, plus "not" cards: milk, apple, banana.
+- Rhyme cards (to print): cake and snake, pear and bear, spoon and moon, goat and boat, plus "not" cards: apple from the no-rhyme cards, banana from the clap cards, and milk, which you draw on a blank card (a glass of milk is enough).
 - Use only pictures your child calls by the target word. If they call a picture "bagel," it can't rhyme with "sun." Skip any card they name differently.
 - A puppet named Chef (a sock, a paper bag or any stuffed toy), a pillowcase or cloth bag for Chef's basket, and a blanket.
 - For the warm-up: one red and one green paper circle, and happy, sad, mad and scared faces drawn on 4 paper plates.
@@ -121,7 +121,7 @@ Chef is a rhyme machine with a broken rule: "Words that start the same rhyme." C
 
 ## Check for understanding
 
-**What to do:** On Friday or in a second sitting, or at snack, say 5 pairs with no pictures (3 rhymes, 2 not). "Thumbs up or down? Goat, boat."
+**What to do:** On Friday or in a second sitting, or at snack, say 5 pairs with no pictures (3 rhymes, 2 not). "Thumbs up or down? Goat, boat." Then: fish, moon. Cat, hat. Bee, tree. Duck, ball.
 
 **Got it:** The right thumb for at least 4 of the 5 pairs, on their own.
 

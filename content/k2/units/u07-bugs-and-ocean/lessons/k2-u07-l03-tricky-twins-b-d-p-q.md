@@ -19,7 +19,7 @@ The Kindergarten standard asks children to name every letter (CCSS RF.K.1d), and
 - **picture-cards**: ball (b set), dog (d set), pig (p set), queen (q set)
 - A sheet of printer paper and a dark marker, for the window trick
 - Your two hands (for the "bed" trick), and a toy bed, a pillow or a picture of a bed
-- Sidewalk chalk outdoors, or a baking tray with a thin layer of salt, flour or sugar
+- Sidewalk chalk outdoors, or a baking tray with a thin layer of salt or sugar
 - **handwriting-paper** and a crayon
 
 ## Before you start (2 minutes)

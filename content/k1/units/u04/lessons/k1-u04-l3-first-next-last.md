@@ -41,7 +41,7 @@ Feelings check-in (10 seconds) with the 4 faces. **Say: "How do you feel right n
 
 Pick up an empty plate and take a big pretend bite. **Say: "Mmm! My sandwich is delicious."**
 *Your child laughs, or shouts "There's no sandwich!"* **Say: "No sandwich? Oh no. I ate first! What should I do first?"**
-Turn the 3 sandwich cards face up, mixed. Your child points to one. If they pick eat (they may be hungry), bite the empty plate again: **Say: "Crunch... still nothing!"** Then line them up together. **Say: "First bread. Next spread. Last, eat. Order matters!"**
+Turn the 3 sandwich cards face up, mixed. Your child points to one. If they pick eat (they may be hungry), bite the empty plate again: **Say: "Crunch... still nothing!"** Then line them up together. **Say: "First bread. Next, the filling. Last, eat. Order matters!"**
 
 ### 3. Screen time (3-5 min, never over 7, session A)
 

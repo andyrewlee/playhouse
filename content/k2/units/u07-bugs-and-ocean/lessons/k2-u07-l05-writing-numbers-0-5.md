@@ -16,7 +16,7 @@ The Kindergarten standard asks children to write numbers and to show a count wit
 ## Materials
 
 - **numeral-cards** 0 to 5, and **dot-cards** 0 to 5 (dice layout)
-- A baking tray or plate with a thin layer of salt, flour or sugar (a "sand tray")
+- A baking tray or plate with a thin layer of salt or sugar (a "sand tray")
 - **handwriting-paper** (the 3-row page) and crayons
 - 6 small toy bugs or fish, or **counters**, or cereal pieces (10 for the computer science twist)
 - 3 small cups that you can't see through

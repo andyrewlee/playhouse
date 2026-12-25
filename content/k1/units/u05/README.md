@@ -39,7 +39,7 @@ About three-quarters of every session is review. Items come back on an expanding
 - `k1-u05-m3` **What Comes Next?** Sun, cloud, sun, cloud: your child keeps an AB pattern going and fixes the piece the wind blew away.
 
 **Week 20**
-- `k1-u05-l4` **Build a Snowman.** Big arm circles, finger circles in flour, then crayon on big plain paper (no lines, shapes at least 5 to 8 cm). Any marks are welcome. Your child tells you about their snowman while you write their words.
+- `k1-u05-l4` **Build a Snowman.** Big arm circles, finger circles in salt, then crayon on big plain paper (no lines, shapes at least 5 to 8 cm). Any marks are welcome. Your child tells you about their snowman while you write their words.
 - `k1-u05-m4` **Long and Short.** At the scarf shop your child lines things up at a snow line to tell which is longer and which is shorter.
 - `k1-u05-c1` **Guess the Next Word.** Extension (computing): your child finishes rhymes like "One, two, buckle my... shoe," the way a talking computer guesses the next word, and checks a sock-puppet robot that sometimes guesses wrong.
 
@@ -129,7 +129,7 @@ If one is still "not yet" by week 20, that is fine. It stays on the review list 
 - Cotton balls or white pom-poms (pretend snow and snowballs), a tub and a dish towel
 - An apple and a toy or picture tiger (A and T keywords)
 - Crackers or crunchy cereal, and a zip bag
-- A baking tray with a thin layer of flour or salt
+- A baking tray with a thin layer of salt or sugar
 - 3 craft sticks or straws, a clean sock (a different one for the robot puppet) and a few paper scraps
 - A shoe, a bowl and a yellow lid
 - White playdough
@@ -161,7 +161,7 @@ Use this on Friday or in a second sitting if you are not using the app. Pick the
 - Rhyme or Not? (`k1-u04-l1`): thumbs up or down for rain/train, rain/cup.
 - Meet M and S (`k1-u04-l2`): "M, /mmm/, moon. S, /sss/, sun." in the snow dig.
 - First, Next, Last (`k1-u04-l3`): order the building-a-snowman sequence cards.
-- Plus Signs (`k1-u04-l4`): crosses in the flour tray, exposure only.
+- Plus Signs (`k1-u04-l4`): crosses in the salt tray, exposure only.
 - Shape Sort (`k1-u04-m1`): round snowballs, square windows, a turned triangle.
 - More or Fewer? (`k1-u04-m2`): which cloud has more raindrops, 2 or 6?
 - Snack Patterns (`k1-u04-m3`): copy a cracker, cheese pattern.

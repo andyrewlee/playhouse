@@ -106,7 +106,7 @@ Ask after reading: "Who had more shells at the start? How did they find out? Wha
 
 **Cards to print (they are on this unit's page):** letter-cards (with q and x), picture-cards (the q and x sets, plus the s, f, m, n, v, c, d, p, b, w, l sets for blending), alphabet-chart, sound-boxes, rhyme-cards, handwriting-paper, numeral-cards (0 to 10, two sets for card games), dot-cards, counters, ten-frame, five-frame, number-path (1 to 20), race-board (1 to 20), shape-cards, solid-shape-nets (cut out ahead of time), pattern-tiles (squares and triangles), sort-mats.
 
-**From home:** a puppet or stuffed animal ("Robot Bug"), a small box with a lid, toy bugs or fish (or buttons and beans), a baking tray with salt or flour, a cup of water and a paintbrush, sidewalk chalk, sticky notes (square ones are best for cutting into triangles), a ball, a can, a block or die, a party hat or an ice cream cone, a pillowcase for a mystery bag, a big book for a ramp, blue paper, glue stick, safety scissors.
+**From home:** a puppet or stuffed animal ("Robot Bug"), a small box with a lid, toy bugs or fish (or buttons and beans), a baking tray with salt or sugar, a cup of water and a paintbrush, sidewalk chalk, sticky notes (square ones are best for cutting into triangles), a ball, a can, a block or die, a party hat or an ice cream cone, a pillowcase for a mystery bag, a big book for a ramp, blue paper, glue stick, safety scissors.
 
 **Safety:** small cut pieces, counters and toy bugs are choking hazards for children under 3. Keep them away from younger siblings, and store them in a zip bag.
 

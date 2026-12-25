@@ -19,7 +19,7 @@ Kindergartners who can copy the basic shapes copy letters better. Each stroke go
 - Stroke cards (to print): rain, road, ball and plus, each with a green start dot.
 - Playdough mats (to print): the cross mat and the circle mat, plus playdough.
 - Big paper taped to the table or a wall, and short or broken crayons. Short crayons invite a finger grip.
-- Optional: a tray of flour or a plate with a thin layer of plain yogurt for finger drawing. Check for allergies first.
+- Optional: a tray of salt or sugar, or a plate with a thin layer of plain yogurt for finger drawing. Check for allergies first.
 - A metal spoon and a pot to ring as the bakery bell.
 - Warm-up kit: a red and a green paper circle, and the happy, sad, mad and scared faces.
 - Printable page (to print).
@@ -27,7 +27,7 @@ Kindergartners who can copy the basic shapes copy letters better. Each stroke go
 ## Before you start
 
 - Tape the big paper down so it doesn't slide.
-- If you use yogurt or flour, cover the table and stay close. Wash hands before and after.
+- If you use yogurt, salt or sugar, cover the table and stay close. Wash hands before and after.
 
 ## Teach it
 
@@ -41,7 +41,7 @@ Feelings check-in (10 seconds) with the 4 faces. **Say: "How do you feel right n
 
 ### 2. Hook (2 min, off screen, session A)
 
-Walk your child to a window with crossbars, a tiled floor or the oven rack. **Say: "What do you see? Look at the lines."**
+Walk your child to a window with crossbars, a tiled floor or a cooling rack. **Say: "What do you see? Look at the lines."**
 *Your child may say "squares!"* **Say: "Yes! And this line goes down... this one goes across. They cross in the middle."**
 Back at the table, sing "Hot Cross Buns" and make it big. **Say: "Rain goes down!"** Both arms reach high and come straight down. **Say: "The road goes across!"** Sweep side to side. **Say: "A round bun!"** A giant circle in the air. **Say: "Bakers put a cross on buns. Down... then across!"** *Your child copies you.* If their arms go corner to corner, that's an X; laugh and do one straight down together.
 
@@ -54,7 +54,7 @@ Open the app and sit beside your child. They see how a down line and an across l
 
 **Session A, first round (3 min).** Right after the screen, flip three stroke cards and make each one in playdough, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
 
-**Dough first.** Roll playdough snakes. Lay one down the cross mat, then one across. Roll a long snake into a circle bun on the circle mat. **Say: "Round and round, close it up!"** Then finger lines in the flour or yogurt, if you set it up.
+**Dough first.** Roll playdough snakes. Lay one down the cross mat, then one across. Roll a long snake into a circle bun on the circle mat. **Say: "Round and round, close it up!"** Then finger lines in the tray or yogurt, if you set it up.
 
 **Bun Tray Flip.** The big paper is the bakery tray. The 4 stroke cards (rain, road, ball, plus) go face down in a pile.
 1. Take turns. On your turn, flip the top card and make that mark on the tray with a crayon, as big as your hand: a rain line, a road line or a round bun.
@@ -80,7 +80,7 @@ Session B: **Say: "Which bun on the tray is yours?"** End on a win: **Say: "You 
 
 ## Questions to ask
 
-- **Warm-up:** Hand your child a crayon and ask for rain, then a road. If both come easily, add a bun; if not, go back to big arm moves and a finger in the flour.
+- **Warm-up:** Hand your child a crayon and ask for rain, then a road. If both come easily, add a bun; if not, go back to big arm moves and a finger in the salt.
 - **Ask, don't tell:** "What will happen if the road line goes right through the middle of the rain line?" "Why does the road go across and not down?" Spot the mistake: Teddy draws two rain lines side by side and says "Look, a plus!" "Is Teddy right?"
 - **If your child is stuck:** "Start at the green dot. Pull down. Stop." Then: "Now start on this side. Go across." Show them, then let them do the next one themselves.
 - **When they get it right:** "How did you close your bun? Show me with your finger." Then try it somewhere new: "Can you make a plus with two spoons on the table?"

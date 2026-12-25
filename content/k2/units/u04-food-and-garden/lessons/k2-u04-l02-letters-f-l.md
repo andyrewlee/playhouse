@@ -2,7 +2,7 @@
 
 ## At a glance
 
-A tissue that dances only for the /f/ sound opens the lesson on **F** (/f/, "fff," as in *fish* and *fork*) and **L** (/l/, "lll," as in *lemon* and *leaf*). Your child feeds picture cards to two hungry letter bags, then draws both letters in a tray of flour.
+A tissue that dances only for the /f/ sound opens the lesson on **F** (/f/, "fff," as in *fish* and *fork*) and **L** (/l/, "lll," as in *lemon* and *leaf*). Your child feeds picture cards to two hungry letter bags, then draws both letters in a tray of salt or sugar.
 
 ## Objective
 
@@ -20,7 +20,7 @@ By the end of Kindergarten your child should name all upper- and lowercase lette
 - A tissue (one square of toilet paper works too).
 - A small mirror.
 - Two paper lunch bags and a marker. Write a big **F f** on one and a big **L l** on the other, and draw a mouth on each: the "hungry letter bags."
-- A shallow tray (baking sheet or shoebox lid) with a thin layer of flour, salt or sugar. Paper and a crayon work too.
+- A shallow tray (baking sheet or shoebox lid) with a thin layer of salt or sugar. Paper and a crayon work too.
 - A real lemon and a fork, if you have them.
 - `handwriting-paper` (one sheet), if your child wants to write on paper.
 - Day 2: a cereal, cracker or pasta box with big print on it.
@@ -31,7 +31,7 @@ By the end of Kindergarten your child should name all upper- and lowercase lette
    - **/f/**: top teeth on bottom lip, blow: "fffff." Just air, like a slow tire leak. Not "fuh."
    - **/l/**: tip of your tongue up behind your top teeth, voice on: "lllll." Not "luh." It sounds a little like singing.
 2. Hold the tissue by one corner a hand's width from your mouth and say "fffff." It should flutter. Say "lllll." It barely moves. That's your hook.
-3. Make the two hungry letter bags. Shuffle the f and l picture cards together. Smooth the flour in the tray.
+3. Make the two hungry letter bags. Shuffle the f and l picture cards together. Smooth the salt in the tray.
 
 ## Lesson script
 
@@ -55,7 +55,7 @@ By the end of Kindergarten your child should name all upper- and lowercase lette
 **Do:** Halfway through, your child holds up the cards and you sort. Feed the lion to the F bag on purpose: "Lion... F bag, yum." Wait for the protest.
 
 ### You do: your child's turn (3 min)
-**Say:** "Now write these letters in the flour, like a farmer drawing in the dirt."
+**Say:** "Now write these letters in the salt, like a farmer drawing in the dirt."
 **Do:** Your child writes with a pointer finger; shake gently to erase. Say the steps the first time, then go quiet.
 1. **Say:** "Little f. Start near the top, curve over, slide down, cross it. What does it say?"
 2. **Say:** "Little l. One tall line. What does it say?"
@@ -73,7 +73,7 @@ By the end of Kindergarten your child should name all upper- and lowercase lette
 - **Ask, don't tell:** Ask "What do you think will happen to the tissue if you say lllemon at it?" and "Why does little f look like a fishing hook?" Then Teddy says "Foot starts with /l/. Is Teddy right? How do you know?"
 - **If your child is stuck:** Narrow it: "Say the end of the name: e-fff. That's F's sound." Then a choice: "Lemon: /f/ or /l/?" Do one card together, then hand over the next.
 - **When they get it right:** Ask "How do you know this is little l and not the number 1?" Then try it somewhere new: on a cereal box, "Find an F. Find an L." Then "What in the kitchen starts like fork?"
-- **Come back to it:** In a day or two, at lunch, hold up a fork and ask "First sound? Which letter?" Later in the week, write f and l in flour and ask for each name and sound.
+- **Come back to it:** In a day or two, at lunch, hold up a fork and ask "First sound? Which letter?" Later in the week, write f and l in salt and ask for each name and sound.
 
 ## Day 2: practice in a new format
 
@@ -85,7 +85,7 @@ By the end of Kindergarten your child should name all upper- and lowercase lette
 4. A spoon? Still a win: "Spoon starts with /s/. That's S! The farmer only takes F and L today."
 5. Finish with the printable page (circle the f and l pictures, find every little f and l, match each letter to a picture). The app lesson asks your child to listen for /f/ and /l/ and trace both letters; sit beside them and say the sounds along with it.
 
-Day 3: choose **Flour Tray Letters** or **Feed the Garden Rabbit** from the unit's Activities.
+Day 3: choose **Salt Tray Letters** or **Feed the Garden Rabbit** from the unit's Activities.
 
 ## If it's too hard (scaffold)
 

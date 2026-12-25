@@ -118,7 +118,7 @@ Each week's math review should also touch one shape activity (circles or squares
 
 - Music for freeze dance, and a card with the 4 feeling faces.
 - A teddy bear or other soft toy, and a shoebox or basket.
-- A toy car (plus a bus or truck if you have one), masking tape, a tray with a little flour.
+- A toy car (plus a bus or truck if you have one), masking tape, a tray with a little salt or sugar.
 - A plate or jar lid, square crackers or a square napkin.
 - 3 cups, 3 spoons and a few small toys for counting.
 - A clock, a hard-boiled egg or a ball, a small toy mouse (for the rhymes).

@@ -39,7 +39,7 @@ Four learning days a week, about 25 minutes a day: one literacy lesson and one m
 | 13 | 4 | l01 Syllables, D3 (Robot Chef's Grocery Bag) | l05 Count to 40, D3 (Number Race: Garden Path) |
 | 14 | 1 | l02 Meet F and L, D2 (Food Box Letter Hunt) | l06 Numerals 6 to 10, D2 (Number Race) |
 | 14 | 2 | l03 Meet E and R, D1 | l07 Ten Frames to 10, D1 |
-| 14 | 3 | l02 Meet F and L, D3 (Flour Tray Letters) | l06 Numerals 6 to 10, D3 (Seed Packet Store) |
+| 14 | 3 | l02 Meet F and L, D3 (Salt Tray Letters) | l06 Numerals 6 to 10, D3 (Seed Packet Store) |
 | 14 | 4 | l03 Meet E and R, D2 (Letter Garden) | l07 Ten Frames to 10, D2 (Garden Bed Ten Frame) |
 | 15 | 1 | l04 Retell It, D1 | l08 Longer, Shorter, Taller, D1 |
 | 15 | 2 | l03 Meet E and R, D3 (Feed the Garden Rabbit) | l07 Ten Frames to 10, D3 (Egg Carton Shake) |
@@ -102,7 +102,7 @@ Point to the title or run your finger under a line once per book, too (print tal
 - A paper lunch bag or sock (Robot Chef puppet), two more paper bags (letter bags)
 - Real or toy foods: apple, banana, carrot, lemon, potato, celery or green beans
 - An egg carton (cut to 10 cups for the ten frame) and an egg
-- A shallow tray with flour, salt or rice; playdough
+- A shallow tray with salt, sugar or rice; playdough
 - Dried beans, pasta or cereal for counting (about 40 pieces); small cups or muffin liners
 - Yarn or string, a toy rabbit (or any stuffed animal), 3 stuffed animals of different heights, blocks
 - Sidewalk chalk or masking tape, craft sticks or straws, sticky notes

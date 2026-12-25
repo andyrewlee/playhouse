@@ -55,7 +55,7 @@ Open the app and sit beside your child. They sort, see a tipped triangle, and sa
 **Picky Plates.** Three picky stuffed animals sit behind the plates. Bear eats only circles, Bunny only squares, Duck only triangles. The circle, square and triangle cards and the 2 not-shapes go face down in a bowl: the oven.
 1. Take turns. On your turn, pull one card from the oven, name it if you can, and choose an animal to serve it to.
 2. The animal checks: **Say (as Bunny): "Corner, corner, corner, corner. A square! Yum!"** A wrong plate gets a polite "Not my shape!" and the server tries again.
-3. A not-shape gets a big **"Blech!"** from every animal: **Say: "It's stretched. An oval, not a circle."** It goes in the not-this-time box.
+3. A not-shape gets a big **"Blech!"** from every animal: **Say: "It's stretched. An oval, not a circle."** It goes back to you, in a not-this-time pile.
 4. Halfway through, lift the empty plate for a surprise: **Say: "A new shape! Long sides and short sides. Its name is rectangle."** A fourth toy joins the cafe to eat rectangles, and the rectangles go into the oven too.
 5. When the oven is empty, every animal counts its plate and the cafe closes.
 
@@ -74,7 +74,7 @@ Session B: **Say: "Which picky eater got the most?"** End on a win: **Say: "You 
 
 **Goal for you:** Help your child look at corners and edges, not color or size, to decide where a shape goes.
 **Ask:** "What do you notice about this one?" "How do you know it's a triangle?" "Which animal would eat this one?"
-**Then:** Follow your child's lead if they start their own sort. Fade from naming each shape to letting their name it first.
+**Then:** Follow your child's lead if they start their own sort. Fade from naming each shape to letting them name it first.
 
 ## Questions to ask
 

@@ -4,7 +4,7 @@
 
 - Kid words: "Books have wonderful words in them. This week we catch three: tracks, crunch and slide!"
 - Time: 12 minutes of word play on day 1 and day 2, with 4 minutes of word screens on day 1. The book itself is read at story time, at least 3 times this week.
-- Gather: The Snowy Day, crackers, a tray of flour or salt, socks, the Wonderful Words pages, crayons, the feelings card.
+- Gather: The Snowy Day, crackers, a tray of salt or sugar, socks, the Wonderful Words pages, crayons, the feelings card.
 - Big idea: you teach each word with the same four steps: say it, kid-friendly meaning, picture, use it today.
 
 ## Why this matters
@@ -17,7 +17,7 @@ Teaching new words on purpose helps young children learn them, most of all when 
 
 - The Snowy Day by Ezra Jack Keats (library or shelf). Any snow or rain picture book works. If yours lacks these words, pick 2 or 3 that are in it (for rain: puddle, drip, soaked).
 - A few crackers or a bag of crunchy cereal.
-- A baking tray with a thin layer of flour or salt, for making tracks. Real snow, mud or sand is even better.
+- A baking tray with a thin layer of salt or sugar, for making tracks. Real snow, mud or sand is even better.
 - Socks for sliding on a smooth floor, with hard edges out of the way. Walk between the spots; socks are slippery.
 - Wonderful Words pages (to print). Crayons.
 - The feelings card, for the Peter pause too.
@@ -29,7 +29,7 @@ Teaching new words on purpose helps young children learn them, most of all when 
   1. **Say it.** "Tracks. Say it with me: tracks."
   2. **Kid-friendly meaning.** "Tracks are the marks your feet leave behind."
   3. **Picture.** Point to it in the book, or act it out.
-  4. **Use it today.** "Let's make tracks in the flour!"
+  4. **Use it today.** "Let's make tracks in the salt!"
 - Today's meanings: **tracks**, the marks feet leave behind; **crunch**, the crackly sound when you step on snow or bite something crispy; **slide**, to move smoothly without lifting your feet.
 
 ## Teach it
@@ -60,9 +60,9 @@ Sit beside your child with the book open. Act out each word as the app says it. 
 
 **Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
 
-**Call My Word.** Set up three word spots: the flour tray (tracks), a cracker on a plate (crunch) and a smooth patch of floor (slide, in socks). Put two empty plates on the table, one for each of you.
+**Call My Word.** Set up three word spots: the salt tray (tracks), a cracker on a plate (crunch) and a smooth patch of floor (slide, in socks). Put two empty plates on the table, one for each of you.
 
-- **You call first.** **Say: Tracks!** Your child goes to the tray, walks their fingers or a toy across the flour and says the word: "Tracks!" They put a cracker on their plate.
+- **You call first.** **Say: Tracks!** Your child goes to the tray, walks their fingers or a toy across the salt and says the word: "Tracks!" They put a cracker on their plate.
 - **Your child calls for you.** They choose the word. Now and then do the wrong one: they call "Slide!" and you crunch a cracker. **Say: Did I do it right?** They send you to the right spot.
 - **Keep taking turns** until each of you has done all three words. Then the last word is everyone's: crunch the crackers on your plates together.
 
@@ -109,9 +109,9 @@ Sit beside your child with the book open. Act out each word as the app says it. 
 
 ### The robot with no camera (4 min)
 
-**You need:** the flour tray, the bag of crunchy cereal, a toy car and a cushion
+**You need:** the salt tray, the bag of crunchy cereal, a toy car and a cushion
 
-Close your eyes and be a robot whose camera is off: it only has ears. Your child makes a crunch with the cereal bag, tracks in the flour, or a slide with the car down the cushion, and the robot guesses the word. It hears the crunch, but it can't hear tracks, so it says "I don't know." They tell the robot what they did, using the word, and decide which sense each word needs: ears for crunch, eyes for tracks. Then swap, and they are the robot with their eyes closed.
+Close your eyes and be a robot whose camera is off: it only has ears. Your child makes a crunch with the cereal bag, tracks in the salt, or a slide with the car down the cushion, and the robot guesses the word. It hears the crunch, but it can't hear tracks, so it says "I don't know." They tell the robot what they did, using the word, and decide which sense each word needs: ears for crunch, eyes for tracks. Then swap, and they are the robot with their eyes closed.
 
 > **Say:** “Beep. My camera is off. I only have ears. I heard something! Was it crunch? Did you make tracks? Why can't I hear tracks?”
 

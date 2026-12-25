@@ -18,7 +18,7 @@ Naming all the letters (RF.K.1d) and giving the main sound for every consonant (
 - Letter cards **G, g, H, h**, plus **o, d, n, c** for review (from `letter-cards`). The g card shows a goat; the h card shows a hat.
 - Picture cards (from `picture-cards`): **g** goat, goose, gorilla, gift, guitar, ghost; **h** hen, horse, hippo, hat, house, hand.
 - A bathroom mirror or a cool window (to fog with your breath).
-- A tray of salt or flour (from last lesson).
+- A tray of salt or sugar (from last lesson).
 - Two paper plates or bowls: one for "the goat's dinner," one for "the hen's dinner."
 - `handwriting-paper` (optional).
 

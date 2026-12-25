@@ -15,6 +15,7 @@
   "materials": [
     "Rhyme picture cards (to print)",
     "a sock or paper-bag puppet called Chef",
+    "a blank card with a glass of milk drawn on it",
     "a pillowcase or cloth bag",
     "a blanket or towel",
     "red and green paper circles",
@@ -29,7 +30,7 @@
   "checks": [
     {
       "id": "k1-u04-l1-check",
-      "prompt": "On Friday or in a second sitting, or at snack, say 5 pairs with no pictures (3 rhymes, 2 not). \"Thumbs up or down? Goat, boat.\"",
+      "prompt": "On Friday or in a second sitting, or at snack, say 5 pairs with no pictures (3 rhymes, 2 not). \"Thumbs up or down? Goat, boat.\" Then: fish, moon. Cat, hat. Bee, tree. Duck, ball.",
       "lookFor": "The right thumb for at least 4 of the 5 pairs, on their own.",
       "ifNotYet": "Your child guesses or always picks thumbs up. Use the Scaffold moves and replay Picnic Gate in the next review session.",
       "standards": ["RF.K.2.a"]

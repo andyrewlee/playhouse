@@ -16,7 +16,7 @@ Children copy letters better once they can copy the basic shapes, and at Pre-K 3
 ## Materials
 
 - Your child's name card plus 2 decoys (to print), and letter tiles for their name (to print).
-- A baking tray with a thin layer of salt, sand or flour.
+- A baking tray with a thin layer of salt, sugar or sand.
 - Short crayons and big paper taped to a wall or table.
 - For the big-arms warm-up: your child's red and green cards and the 4 feeling faces (happy, sad, mad, scared).
 - Printable (to print).

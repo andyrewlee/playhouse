@@ -286,7 +286,7 @@ How to read each activity: "Lessons" are the lesson ids it supports. "Manipulati
 
 **Why:** Seeing "two" instantly, without counting, is an early number skill that supports knowing how many.
 
-**Materials:** a plastic cup, 2 small toys (toy cars, blocks, big pom-poms), a strip of paper with 5 big boxes drawn on it and a garage drawn at the end, 2 toy cars or buttons as racers.
+**Materials:** a plastic cup, 2 small toys (toy cars, blocks, big pom-poms), a strip of paper with 5 big boxes drawn on it and a garage drawn at the end, 2 toy cars as racers.
 
 **Setup:** Sit across from your child at the table or on the floor. Both racers start before the first box.
 

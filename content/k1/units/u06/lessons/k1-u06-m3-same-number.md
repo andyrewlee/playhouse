@@ -17,7 +17,7 @@ Children move from judging "more" by looks for very different groups (Pre-K 3), 
 
 - 8 toy cars. Substitute: counters (to print) or blocks, mixed in with the cars you have.
 - 6 "garages": index cards or squares of paper.
-- 5 counters or buttons, for stars, and a sheet of paper for the night sky.
+- 5 counters or small blocks, for stars, and a sheet of paper for the night sky.
 - More-fewer cards (to print).
 - Cars and Garages page (to print) and your 4 feeling faces.
 

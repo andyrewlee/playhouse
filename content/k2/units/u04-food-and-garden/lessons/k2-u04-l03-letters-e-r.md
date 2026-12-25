@@ -86,7 +86,7 @@ By the end of Kindergarten your child should name all upper- and lowercase lette
 4. **Switch:** Your child calls a sound and you pull a flower. Pull the wrong vowel once ("eh... is it i?") and let your child fix it.
 5. Finish with the printable page (circle the /e/ and /r/ pictures, find every little e and r, and make a big E or R beside an egg or rabbit). In the app lesson your child sorts /e/ and /r/ pictures and traces both letters; sit beside them and do the jaw-drop "eh" with them.
 
-Day 3: choose **Feed the Garden Rabbit** or **Flour Tray Letters** from the unit's Activities.
+Day 3: choose **Feed the Garden Rabbit** or **Salt Tray Letters** from the unit's Activities.
 
 ## If it's too hard (scaffold)
 

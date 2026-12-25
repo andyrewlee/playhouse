@@ -73,7 +73,7 @@ Sounds are written between slashes. Say them pure: "mmm," "sss," "hhh," and shor
 **Skill:** Forming o d g h freehand, saying name and sound (k2-u03-l02, k2-u03-l03)
 **Standards:** L.K.1.a, RF.K.1.d, RF.K.3.a, RF.K.3.b
 **Time:** 10 minutes
-**You need:** a tray with salt, flour or sand; a mirror or cool window to fog; optional: a little shaving cream or whipped cream on a tray; letter cards o d g h as models
+**You need:** a tray with salt, sugar or sand; a mirror or cool window to fog; optional: a little shaving cream or whipped cream on a tray; letter cards o d g h as models
 
 **How to play:**
 1. Set up three stations: the sand tray, the mirror and the cream tray. Your child chooses where to start.

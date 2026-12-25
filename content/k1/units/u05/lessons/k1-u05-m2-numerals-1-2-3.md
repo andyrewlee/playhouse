@@ -20,7 +20,7 @@ A few short sessions of a straight number board game improved counting, number r
 - Dot cards 1 to 3 (to print).
 - Weather Station pages (to print). Cut out the number tiles at the bottom of page 1 ahead of time.
 - A bowl for the raindrops, and a yellow lid and 2 cotton balls for the weather chart.
-- Crayons. Substitutes: buttons or cereal for counters; 1, 2 and 3 written big on sticky notes for numeral cards.
+- Crayons. Substitutes: small blocks or cereal for counters; 1, 2 and 3 written big on sticky notes for numeral cards.
 - The feelings card, by the weather chart.
 
 ## Before you start

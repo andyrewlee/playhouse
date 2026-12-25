@@ -18,7 +18,7 @@ By the end of Kindergarten your child should name every upper- and lowercase let
 - Letter cards **O, o, D, d**, plus **c** and **a** (from `letter-cards`). The lowercase o card shows an octopus; the d card shows a dog. Vowels are printed in red, so o is red.
 - Picture cards (from `picture-cards`): **o** octopus, otter, ox, olive; **d** dog, duck, deer, door, dice, donut.
 - A small mirror.
-- A shallow tray (a baking sheet or shoebox lid) with a thin layer of salt, flour, sugar or sand. Paper and a crayon work too.
+- A shallow tray (a baking sheet or shoebox lid) with a thin layer of salt, sugar or sand. Paper and a crayon work too.
 - A toy dog or the dog picture card.
 - `handwriting-paper` (one sheet), if your child wants to write on paper at the end.
 - Day 2: a flashlight.
@@ -30,7 +30,7 @@ By the end of Kindergarten your child should name every upper- and lowercase let
    - **/d/**: tongue taps behind your top teeth, voice on, short: "d," not "duh."
 2. Hide the toy dog behind your back or under a cushion.
 3. Lay the O/o and D/d letter cards at one end of the room. Scatter the o and d picture cards face up across the floor at the other end.
-4. Fill the tray with salt or flour and smooth it flat.
+4. Fill the tray with salt or sugar and smooth it flat.
 
 ## Lesson script
 

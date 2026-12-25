@@ -34,11 +34,11 @@ This is not a test. It's a few short games you play in week 16 while you quietly
 
 ### k2-u04-c03: Names F f and L l and says their sounds
 **Lessons:** k2-u04-l02 · **Builds toward:** RF.K.1d, RF.K.3a
-**The game:** Feed the Garden Rabbit or Flour Tray Letters. Mix letter cards F, f, L, l with t, i and o. On the little letter cards, fold the picture under so it can't be seen.
+**The game:** Feed the Garden Rabbit or Salt Tray Letters. Mix letter cards F, f, L, l with t, i and o. On the little letter cards, fold the picture under so it can't be seen.
 **Prompt:** Point to each card. "What's this letter? What does it say?"
 - **Got it:** Names all 4 and says /f/ and /l/ (a small "uh" is fine for now). **Next:** Keep f and l in the daily "letter of the day" and the Letter Garden mix. Add them to Unit 5 warm-ups.
 - **Almost:** Names the letters but needs the key picture (fish, lion) for the sound, or calls l "one" or "I." **Next:** Always pair the card with its key picture for a week, then cover the picture and check again. Hunt for f and l on food boxes.
-- **Not yet:** Names one or neither, even with a choice of 2. **Next:** One letter a day for a week (f, then l), with the key picture, the mouth in the mirror, and the flour tray.
+- **Not yet:** Names one or neither, even with a choice of 2. **Next:** One letter a day for a week (f, then l), with the key picture, the mouth in the mirror, and the salt tray.
 
 ### k2-u04-c04: Names E e and R r and says their sounds
 **Lessons:** k2-u04-l03 · **Builds toward:** RF.K.1d, RF.K.3a, RF.K.3b

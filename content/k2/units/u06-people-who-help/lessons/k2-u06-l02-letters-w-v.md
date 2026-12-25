@@ -20,7 +20,7 @@ Kindergarten asks children to name every upper- and lowercase letter (RF.K.1d) a
 - 2 shoeboxes, cups or paper bags: the W mailbox and the V mailbox. Tape the W card on one and the V card on the other.
 - A small mirror so your child can see their lips and teeth.
 - An envelope for the warm-up "letter."
-- A tray with a thin layer of salt, flour or sugar for finger writing (or paper and a fat crayon).
+- A tray with a thin layer of salt or sugar for finger writing (or paper and a fat crayon).
 - The `alphabet-chart` on the wall.
 - Day 2: a toy car or van.
 

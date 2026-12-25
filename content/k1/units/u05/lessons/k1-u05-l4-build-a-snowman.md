@@ -4,7 +4,7 @@
 
 - Kid words: "A snowman is made of circles and lines. Then you tell me all about your snowman."
 - Time: 12 snowy minutes on day 1 and day 2, with 4 minutes of circle screens on day 1.
-- Gather: snowman shape pieces, white playdough, short crayons, big plain paper on the wall, a flour tray, paper scraps, a sock, the Build a Snowman pages, a pen for you, the feelings card.
+- Gather: snowman shape pieces, white playdough, short crayons, big plain paper on the wall, a salt tray, paper scraps, a sock, the Build a Snowman pages, a pen for you, the feelings card.
 - Big idea: your child puts circles and lines together to make a picture, then tells about it while you write their words. Any marks are welcome.
 
 ## Why this matters
@@ -19,7 +19,7 @@ Pre-writing shapes come in a typical order (vertical, horizontal, circle, cross)
 - White playdough and the circle mat (to print).
 - Short, chunky crayons. Short crayons help your child use their fingers instead of a fist, with no correcting.
 - A big sheet of plain paper with no lines, taped to a wall, door or window at your child's shoulder height. A flattened cardboard box works too.
-- A tray with a thin layer of flour or salt, for finger drawing.
+- A tray with a thin layer of salt or sugar, for finger drawing.
 - Build a Snowman pages (to print). A pen for you.
 - 4 paper scraps and a clean sock, for the grab bag.
 - The feelings card, ready by the wall.
@@ -47,7 +47,7 @@ Before your child comes in, roll one big playdough ball, press two thin playdoug
 
 *Your child may say "It's a ball!" or "No head!" Some children say it needs a hat.* **Say: A hat would be nice. But what goes under the hat?** Let them roll the little ball and stack it on top.
 
-**Say: A snowman is made of snowballs, and snowballs are round like circles.** Stand up and draw a giant circle in the air with your whole arm, together. **Say: Round and round, until we meet where we started.** Then draw one in the flour tray with one finger each.
+**Say: A snowman is made of snowballs, and snowballs are round like circles.** Stand up and draw a giant circle in the air with your whole arm, together. **Say: Round and round, until we meet where we started.** Then draw one in the salt tray with one finger each.
 
 ### 3. Screen time (3-5 min, never over 7), session A
 
@@ -90,7 +90,7 @@ If your child is keen, they can make another on the My Snowman page. End by nami
 
 ## Scaffold
 
-- Go back to big arm circles in the air and finger circles in the flour.
+- Go back to big arm circles in the air and finger circles in the salt.
 - Roll playdough snakes and close them into circles on the circle mat, then stack them.
 - Draw the big circle for your child and let them add arms and dots.
 - If talking is hard, ask one choice question: "Is your snowman happy or sleepy?"

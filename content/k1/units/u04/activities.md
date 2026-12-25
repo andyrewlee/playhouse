@@ -312,20 +312,20 @@ Lines in bold that start with Say: are things you can say out loud. Food games: 
 - **Skills:** plays with crosses (exposure): one line down, one line across; practices lines and circles
 - **Lessons:** k1-u04-l4
 - **Time:** 10 min
-- **Mess:** low (medium with flour)
+- **Mess:** low (medium with a salt tray)
 - **Where:** indoors (tape) or outdoors (chalk); gross motor
 - **Manipulative:** optional: stroke-cards (plus), playdough-mats (cross)
 
 **Why:** The cross comes after vertical lines, horizontal lines and the circle in the usual pre-writing order, at around age 4, so at Pre-K 3 it is play and exposure, not a goal. Walking it big first, then making it with a finger, then a crayon on big paper, follows that order.
 
-**Materials:** painter's tape or chalk, a toy car, crayons and paper. Optional: a tray of flour.
+**Materials:** painter's tape or chalk, a toy car, crayons and paper. Optional: a tray of salt or sugar.
 
 **Setup:** Tape a giant plus sign on the floor, or draw one with chalk.
 
 **How to play:**
 1. Walk the down line from top to bottom. Then walk the across line from side to side.
 2. Take turns with the toy car: one of you calls "down!" or "across!" and the other drives that line. A wrong turn means a silly crash, and you both try again.
-3. Make a plus in the flour tray with a finger: one line down, one line across.
+3. Make a plus in the salt tray with a finger: one line down, one line across.
 4. Draw a plus on paper. Make a "plus pizza": draw a circle and put a plus in it to cut the slices.
 5. Count the slices together: 1, 2, 3, 4.
 

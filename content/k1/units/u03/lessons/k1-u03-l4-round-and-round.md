@@ -17,12 +17,12 @@ Most 3-year-olds can draw a circle when shown how. Children who copy basic shape
 
 - Circle mat (to print), ball stroke card (to print).
 - Printable (to print; finger-trace page, Pond for Duck page).
-- Short or broken crayons (they invite a finger grip); a tray of salt, sand or flour; a scarf.
+- Short or broken crayons (they invite a finger grip); a tray of salt, sugar or sand; a scarf.
 - Big paper on the wall; red and green paper circles; 4 feelings faces.
 
 ## Before you start
 
-- Tape the paper at your child's shoulder height; upright paper helps little wrists. For session A's first round, set out the salt tray. Use flour instead if your child still tastes everything, and stay beside them.
+- Tape the paper at your child's shoulder height; upright paper helps little wrists. For session A's first round, set out the salt tray. Use sugar instead if your child still tastes everything: a lot of salt is not safe to swallow. Stay beside them.
 - Put a green dot near the top. Every circle starts there and goes round to the left, like C.
 - Circles on paper should be big, at least 5 to 8 cm across, with no lines to stay inside.
 

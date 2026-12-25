@@ -248,7 +248,7 @@ Seven of these are take-turns games with a clear finish, where you play too and 
 
 **Why:** Drawing a circle when shown how is a typical skill at 3. Going big in the air and in sand first, then on paper, follows the order of body, finger, then crayon.
 
-**Materials:** a baking tray with a thin layer of salt, sand or flour; playdough; crayons and paper.
+**Materials:** a baking tray with a thin layer of salt, sugar or sand; playdough; crayons and paper.
 
 **Setup:** Put the tray on a towel to catch spills.
 
