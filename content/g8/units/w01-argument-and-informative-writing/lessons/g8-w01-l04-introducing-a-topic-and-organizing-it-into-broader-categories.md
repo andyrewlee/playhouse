@@ -91,7 +91,7 @@ Coral reefs are built by tiny animals working with even tinier algae, and they t
 
 ### Step 4. Judge: table or paragraph? (7 min)
 
-**Do:** Write Part 2's table as a paragraph instead, every fact in sentences. Ask "Where does a barrier reef grow?" Your child finds the answer in the paragraph while you time it, then in the table. Then read Jonah's note about a polyp diagram and a before-and-after bleaching video.
+**Do:** Ask "Where does a barrier reef grow?" and time your child finding it in the table. Ask "What does overfishing do to a reef?" and time them finding that in Part 3. Then your child says the whole table aloud as sentences, and hears how often they repeat themselves. Then read Jonah's note about a polyp diagram and a before-and-after bleaching video.
 
 **Say:** "Which was faster? What does the table let a reader do that sentences don't? What can the diagram and the video show that words can't? Would a chart help Part 1?"
 

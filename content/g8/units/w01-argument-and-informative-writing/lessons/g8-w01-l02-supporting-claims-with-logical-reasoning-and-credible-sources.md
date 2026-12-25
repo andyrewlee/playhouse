@@ -13,7 +13,7 @@ In grade 7 your child learned to choose credible evidence and check important fa
 About 15 minutes.
 
 - A bowl of food scraps saved from one meal (peels, crusts, cores).
-- A kitchen scale and a calculator.
+- A kitchen scale and a calculator. No scale? Hold the bowl in one hand and a can with its weight printed on it in the other.
 - One copy of Our School Should Compost Its Cafeteria Food Scraps and Keisha's source log (below) in large type.
 - Five paper cups, each labeled with one source test: Expert? Why written? When? Shows evidence? Others agree? Twenty dried beans or buttons.
 - Four paper strips, about 2 inches by 11, tape and a marker.

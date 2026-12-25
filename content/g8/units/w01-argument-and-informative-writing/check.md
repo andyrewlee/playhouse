@@ -2,15 +2,16 @@
 
 ## How to run the check
 
-Do the check after lesson 7, over five sittings of about 35 minutes each: items 1 to 4, then items 5 to 8, then items 9 to 11, and the last two for one new piece of writing. Writing whole pieces is tiring, so never ask for two on one day.
+Do the check after lesson 7, over seven sittings of about 40 minutes each: items 1 and 3, then 2 and 4, then 5 and 7, then 6 and 8, then 9 to 11, and the last two for one new piece of writing. Writing whole pieces is tiring, so never ask for two on one day.
 
 - **Count what your child has already written.** Items 12 and 14 ask for a whole argument, and items 13, 15 and 16 for a whole informative piece. Look in the writing folder first. If your child wrote one of these in the unit mostly on their own, with a hint or two at most, score those items from it and don't ask for it again. Use the last two sittings for the kind you can't judge from the folder. If you need both, do the second a step a day in the daily writing time. M1 and M2 are extra: leave them out if your child has had enough.
-- **Items 1 and 2 are mostly planning.** Outlines and sorting can be notes, or said aloud while you write them down. Only the introductions need whole sentences. If a sitting runs past 35 minutes, stop there and begin the next one with the item you left.
+- **Items 1 and 2 are mostly planning.** Outlines and sorting can be notes, or said aloud while you write them down. Only the introductions need whole sentences. If a sitting runs past 40 minutes, stop there and begin the next one with the item you left.
 - **Before you start:** have lined paper, a pencil, index cards, colored pencils, a ruler, and the model pieces from lessons 3 and 4 (Give Ashford's Teenagers a Station of Their Own and Coral Reefs: Living Walls Under the Sea) ready. For item 4, have a nonfiction book or credible website about penguins; for item 8, one about the moon. Before items 12 and 13, help your child find one or two credible sources on topics they choose. Read the items below yourself.
 - **Your child writes on their own.** Spelling the best they can is fine; you are checking the parts of each piece and how they fit together. If you can't read a word, ask your child to read it to you.
 - **Some items build on others.** Item 14 finishes the argument from item 12, and items 15 and 16 revise the informative piece from item 13. Keep those pieces in the writing folder.
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
 - **Don't say "wrong".** Say "Thanks!" or "I like how you..." after each piece.
+- **You don't have to be a writer to mark this.** For items 12 and 14, ask the five questions under "To mark an argument" in this unit's guide, one at a time, and put your finger on the place in the page that answers each. For items 13, 15 and 16, use "To mark an informative piece", just below them. No place to point to means not yet.
 - **Scoring:** each item is Got it, With help, or Not yet. A standard is secure when both of its items are Got it. Items 12, 13, 15 and 16 each count for two standards, and item 14 counts for three. The two mixed items at the end (M1 and M2) put an argument skill and an informative skill together; they show whether your child can tell the two kinds of writing apart, and they don't count toward any one standard.
 - **Stop rule:** stop as soon as your child is tired or upset, and finish another day. The scores still count.
 

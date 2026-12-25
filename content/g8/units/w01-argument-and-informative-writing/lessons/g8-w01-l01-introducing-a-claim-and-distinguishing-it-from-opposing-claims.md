@@ -112,7 +112,7 @@ Your child writes on the printed page. Item 9 needs the Day 1 introduction and o
 6. Claim: rain garden and wider storm drains. Rebuilding the road and the buyout are the other two; accept either as opposing if your child explains.
 7. Introduction, costs less (with the alternate answered), protects homes (strongest last), opposing claim and response, conclusion. Another order is fine with a good explanation.
 8. It never says what the other side thinks, and the claim is vague. A fix: "Some argue eighth graders need every minute for classes; others suggest a five-minute stretch. Our school should give eighth graders a 20-minute recess, because unlike a stretch, a real break lets students move, talk and reset."
-9. Answers vary: a precise claim, two rivals distinguished, each answer placed on purpose.
+9. Answers vary. Listen to it once, then say back what your child wants, what each rival wants and how they differ. If you can, it works. If you can't, that is the sentence to fix. Each answer in the outline is placed on purpose.
 
 **In the app:** The game replays the plates on screen: find Daniel's claim, sort claims into Daniel's, opposing and alternate, pick the sentence that separates free rides from the half-price pass, and order the outline. When the half-price pass lands right, ask "Why isn't that a no?"
 
