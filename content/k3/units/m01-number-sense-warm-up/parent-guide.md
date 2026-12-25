@@ -42,6 +42,18 @@ The list is fine. So is the timing. What's missing is a way to know where they b
 - **Touching twice for "seven".** The word has two beats, so the finger taps twice. Practice with objects that have to be moved: one plunk in the bowl per number, however long the word.
 - **Calling the messy group "more".** Scattered dots take up more room than neat ones. Slide them into a tidy square while your child watches. "Did any go away?"
 
+## When your child does it another way
+
+Nine cars can be counted in many ways, and all of these are right:
+
+- **Right: starting anywhere.** Any car can be number one.
+- **Right: moving each car as it's counted,** or pointing, or only nodding.
+- **Right: counting by twos.** 2, 4, 6, 8, and one more is 9.
+- **Right: "I see 4 and 4 and 1. Nine."** That's a quick look at small groups, put together.
+- **Not right: the right answer by luck.** They skip one car and touch another twice, and still say nine. Ask them to count again and move each car this time.
+
+If you aren't sure, ask, "How do you know you got them all?"
+
 ## Try it yourself
 
 1. A child counts six blocks correctly. You ask how many, and they say, "One, two, three, four, five, six." What do they have, and what don't they have yet?

@@ -41,6 +41,14 @@ Your child reaches for the mug to tip them out. Put a hand over it. "Can you wor
 - **Saying "zero" while touching the first toy.** They've learned that zero comes before one, so it seems like the place to begin. Hold up the toy: "Is this nothing? It's one."
 - **Insisting on starting from the left.** They always have, so it looks like a rule. Start from the other end, then in the middle, and let the same answer surprise them.
 
+## When your child does it another way
+
+- **Right: a numeral that looks a bit different.** A 4 can be open or closed at the top, and a 7 can have a line through it. What matters is that anyone can read it.
+- **Right: counting out 7 as 5 and 2 more.** They don't have to say every number from one.
+- **Right: checking one more by counting it all again.** It's slower. Offer the mug when they're ready.
+- **Right: "none", "nothing" or "zero"** for an empty plate. Use the word zero yourself, and they'll pick it up.
+- **Not right: a 6 written upside down.** It becomes a 9, which is a different number. A backward 3 is still a 3, but this one needs fixing. Ask, "Is the round part at the bottom?"
+
 ## Try it yourself
 
 1. Your child reads the numeral 4 correctly and puts out six blocks. Which link needs work?

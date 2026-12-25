@@ -34,6 +34,10 @@ Think out loud: "Ones first. I have 4 and need to take 8. Not enough, so I break
 
 "26 and 14 are partners, because 6 and 4 make ten. That's 40. And 35 more is 75."
 
+**Add 24 + 13 + 36 + 17.**
+
+"24 and 36 make 60. 13 and 17 make 30. 60 and 30 is 90."
+
 ## Words you'll hear
 
 - **break apart**: split a number into tens and ones

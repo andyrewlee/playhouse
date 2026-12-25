@@ -46,6 +46,15 @@ Your child fills the glass with water, right to the top, and pours it into the b
 - **Judging length by the end that sticks out.** They see one end and forget the other. Before each comparison, ask, "Where do they both start?"
 - **Changing the rule halfway.** They're sorting by color, then a big button turns up and goes with "the big ones". Say the rule out loud again, finish, and then try the new rule on the whole pile.
 
+## When your child does it another way
+
+- **Right: turning things around to compare lengths,** as long as one end of each is on the starting line.
+- **Right: comparing with a string or a hand** when two things can't be put side by side. That's Grade 1 thinking, and it's sound.
+- **Right: pouring the bowl into the glass.** If it overflows, the bowl holds more. Either direction gives the same answer.
+- **Right: a sorting rule you didn't expect.** "Things Grandpa likes" is a rule, if every item has one clear place.
+- **Right: a tie.** Two groups can have the same count.
+- **Not right: "This one's heavier because it's bigger."** Sometimes it is. Try a pillow and a can of beans.
+
 ## Try it yourself
 
 1. Which can you measure: a pumpkin's weight, its name, its height, its color?

@@ -40,6 +40,15 @@ That's good logic. They have the pattern and don't yet know when it stops. "I se
 - **"Eighty, ninety, tenty."** Six gives sixty, seven gives seventy, nine gives ninety. So "tenty" ought to be right. Tell them ten tens has its own name, one hundred.
 - **Beginning again at 1.** Asked to start at 6, they whisper "1, 2, 3, 4, 5" first. The numbers are still tied together in one string. Whisper along with them, a little less each day.
 
+## When your child does it another way
+
+- **Right: a pause at every edge.** A child who stops at 29 and works out "thirty" is thinking, not failing.
+- **Right: whispering the tens to find the next one.** "Ten, twenty, thirty, forty... fifty!"
+- **Right: reading along the hundred chart.** Pointing helps. Cover it now and then.
+- **Right: counting by fives,** if someone taught them. It isn't part of this unit, but it's sound.
+- **Right: writing the 4 of 14 first, if the 1 ends up in front.** But the habit can turn into 41, so ask for the ten first.
+- **Not right: skipping a whole row.** "Thirty-nine, fifty." Each word sounds fine. Count by tens together and listen for forty.
+
 ## Try it yourself
 
 1. Which numbers would you practice with a child who gets stuck in the sixties and seventies?

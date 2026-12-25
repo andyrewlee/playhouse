@@ -22,6 +22,10 @@ Finally, there are stories. Adding and subtracting aren't really about the signs
 
 Think out loud: "9 is nearly 10. It needs 1. I'll take that 1 from the 6, which leaves 5. So now it's 10 and 5. That's 15."
 
+**What is 13 - 8?**
+
+"I'll ask it as adding: 8 and what make 13? 8 and 2 is 10. Then 3 more is 13. 2 and 3 is 5. So 13 - 8 = 5."
+
 **There were some birds on a fence. 4 more came. Now there are 12. How many were there at first?**
 
 "The story says *more*, so I'm tempted to add 4 and 12. But 12 is everyone, the whole flock. 4 is one part of it. I'm missing the other part. 4 and what make 12? 4 and 6 is 10, and 2 more is 12. So 6 and 2: 8 birds."
@@ -42,7 +46,7 @@ Think out loud: "9 is nearly 10. It needs 1. I'll take that 1 from the 6, which 
 ## What children get wrong, and why
 
 - **Being one off when counting on.** For 9 + 3 they say "9, 10, 11" and answer 11. They counted three words, so it feels right, but the 9 was already there. Say 9 with a hand on your head, then raise a finger for each *new* number.
-- **Adding whenever they hear "more".** Until now "more" has always meant adding. In "Mia has 9, Leo has 14, how many more does Leo have?" it asks for the gap. Build two towers and look at the part that sticks up.
+- **Adding whenever they hear "more".** Until now "more" has always meant adding. In "Mia has 9, Leo has 14, how many more does Leo have?" it asks for the gap, which is 5. Build two towers and look at the part that sticks up.
 - **Moving some to make ten, then forgetting they moved.** For 8 + 5 they fill the ten and still add all 5, getting 15. The 2 they gave away is out of sight. Use two kinds of pasta so they can see that only 3 are left behind.
 
 ## When your child does it another way

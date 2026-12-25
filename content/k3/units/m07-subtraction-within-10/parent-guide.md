@@ -47,6 +47,18 @@ If the answer had been 3, they told you how many were *eaten*. Point to the bowl
 - **Writing 3 − 7.** They write the numbers in the order they noticed them. Ask, "How many were there at the very beginning?" and write that first.
 - **Saying 4 − 0 is 0.** "Take away" sounds as though everything goes. Show 4 toys, take none, and look: 4 are still there.
 
+## When your child does it another way
+
+For 8 grapes with 3 eaten:
+
+- **Right: counting back.** "Seven, six, five." The start number, 8, isn't one of the three.
+- **Right: counting up.** "Three... four, five, six, seven, eight. That's five more."
+- **Right: crossing out from either end,** or from the middle. Any three grapes will do.
+- **Right: "5 and 3 is eight, so five."** They used an adding fact.
+- **Not right: crossing out 3 and counting all the circles.** They say 8, because all the circles are still on the page. Ask, "Which grapes could you still eat?"
+
+To check, put them back: 5 and 3 make 8.
+
 ## Try it yourself
 
 1. "Mia has 6 cars. 2 are red and the rest are blue. How many are blue?" Did anything leave? Write it as a subtraction.

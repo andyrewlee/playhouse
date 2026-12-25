@@ -52,6 +52,17 @@ Your child gets out four counters, then two. "One, two, three, four, five, six. 
 - **Hopping one short on the number line.** For 5 + 3, they say "5, 6, 7". They counted the place where they were standing. No hop has been made yet: "Lift your feet first. Six!"
 - **Saying 3 + 0 is 0.** Zero means nothing, so nothing should be left. Hold out an empty hand: "I'm giving you zero more. How many do you have now?"
 
+## When your child does it another way
+
+For 4 frogs and 2 more:
+
+- **Right: counting everything from one.** It's slower than counting on, and it's correct.
+- **Right: starting from the bigger number.** For 2 + 6, they say "six" and count "seven, eight".
+- **Right: using fingers.** Fingers are counters you can't lose.
+- **Right: "3 and 3 is six, so 4 and 2 is six."** One frog moved over.
+- **Right: 6 = 4 + 2.** It says the same as 4 + 2 = 6.
+- **Not right: "four, five" for 4 and 2 more.** They counted the 4 again as the first new one. Hide the four under a cup, tap it, "Four," and then touch each new one.
+
 ## Try it yourself
 
 1. Tell an adding-to story for 5 + 2. What does each number stand for?

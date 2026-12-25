@@ -45,6 +45,17 @@ Now for the real question. Cover the bundle with your hand and ask, "How many al
 - **Thinking eleven and twelve aren't teens.** They don't say "teen", after all. Agree that the names are odd, and then build them: ten and 1, ten and 2.
 - **Saying "ten and six is sixty".** The two words sound nearly the same. Show both: one full frame and six dots, next to six full frames.
 
+## When your child does it another way
+
+For sixteen:
+
+- **Right: "ten and six", "six and ten" or 16 = 10 + 6.** All of them say the same.
+- **Right: counting on from the bundle.** "Ten... eleven, twelve," and so on.
+- **Right: sixteen as 8 and 8, or 15 and 1.** True, and good thinking. Then ask, "Where's the ten in it?"
+- **Right: comparing by counting.** "19 comes after 13, so it's more."
+- **Not right: a bundle of nine, or of eleven.** It looks like a ten, and then every number is off. Let them count the bundle once before the rubber band goes on.
+- **Not right: "13 is more than 12 because 3 is big."** Ask about the tens first: "Do they both have one ten?"
+
 ## Try it yourself
 
 1. Write 18 as ten and some ones, in two ways.

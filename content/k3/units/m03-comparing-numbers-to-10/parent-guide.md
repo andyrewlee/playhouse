@@ -38,6 +38,18 @@ Don't correct them. "Let's give each cracker a partner." Your child slides one f
 - **Counting hops instead of squares.** On the number path, they move from 4 and say "one, two, three". Ask what the square says each time they land: "five, six, seven".
 - **Thinking there has to be a winner.** In games there usually is, so "equal" feels like a missing answer. Deal out groups of the same size now and then, and give "nobody left over" a high five.
 
+## When your child does it another way
+
+For 7 and 9, or for two groups of things, there's more than one good reason:
+
+- **Right: "Nine is after seven."** They're using the order of counting.
+- **Right: "Nine has two extra."** They matched, perhaps in their head.
+- **Right: "Seven is less."** It says the same as "nine is more".
+- **Right: "This one is 5 and 4, and that one is only 5 and 2."** They compared the parts.
+- **Not right: "Nine is more because it's bigger on the card."** The answer is right, but the reason isn't. Write a huge 4 beside a tiny 7 and ask again.
+
+A right answer with a poor reason won't last, so keep asking how they know.
+
 ## Try it yourself
 
 1. There are 8 spoons and 6 cups. A child puts one spoon in each cup. What will they see, and what does it tell them?

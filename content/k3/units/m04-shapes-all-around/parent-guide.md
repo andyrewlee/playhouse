@@ -49,6 +49,15 @@ Next, draw a square. "Is *this* a rectangle?" "No, it's a square!" Test it. Four
 - **"Above" means touching.** Most things they've called "on top" were touching. Hold a toy in the air over the table: "Not touching. Still above."
 - **Counting the line in the middle.** After joining two squares, your child counts the inside line as a side. Let a finger walk around the outside edge only, like a bug on a fence.
 
+## When your child does it another way
+
+- **Right: "a ball" for a sphere, or "a can" for a cylinder.** They see the shape. Add the math word: "Yes, a sphere."
+- **Right: calling a square a rectangle.** It passes every test.
+- **Right: counting corners, not sides.** On these flat shapes there are as many corners as sides.
+- **Right: building a hexagon from different pieces.** Two trapezoids, or six triangles, can both fill it.
+- **Right: "next to" for "beside".** They mean the same.
+- **Not right: a triangle from sticks that don't meet.** It has 3 straight sides, but it isn't closed. Ask, "Could a bug walk out?"
+
 ## Try it yourself
 
 1. A shape is closed and has 3 corners, but one of its sides is curved. Is it a triangle?

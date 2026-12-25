@@ -10,7 +10,7 @@ An **angle** is the corner where two sides meet. In these shapes there are alway
 
 Quadrilateral is a big family name. Squares, rectangles and leaning four-sided shapes all belong. That's why "4 equal sides" doesn't have to mean a square: push a square made of straws and it leans, but its sides haven't changed length.
 
-A **cube** is solid. It has 6 faces, and every one is a square of the same size. A cereal box also has 6 faces, but they don't match, so it isn't a cube.
+A **cube** is solid. It has 6 faces, and every one is a square of the same size. The faces meet in 12 straight edges, and the edges meet in 8 corners. A cereal box also has 6 faces, but they don't match, so it isn't a cube.
 
 Then the unit starts cutting shapes up, in two ways.
 

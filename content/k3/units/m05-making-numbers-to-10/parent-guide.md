@@ -44,6 +44,20 @@ What has your child done? They found a missing part from a whole. That's subtrac
 - **Refusing 5 and 0.** "That's not two parts, there's nothing there!" Show two bowls, one empty. Zero is how many are in that bowl, so it counts as a part.
 - **Adding when a part is missing.** Told that the whole is 7 and one part is 4, they answer 11, because two numbers in front of them seem to be asking to be joined. Build the whole first, and then take the known part away from it.
 
+## When your child does it another way
+
+For 10 pins with 6 still standing, all of these find the 4:
+
+- **Right: counting up.** "Six... seven, eight, nine, ten," with a finger for each new number.
+- **Right: using fingers.** Put up ten, fold down six, and look.
+- **Right: starting from a pair they know.** "5 and 5 is ten. 6 is one more, so the other is one less: 4."
+
+For breaking a number apart:
+
+- **Right: three parts.** 7 is 3 and 3 and 1. That's true, though the lessons ask for two.
+- **Right: finding the splits in any order.**
+- **Not right: 7 = 5 + 3.** They counted one bean twice. Put both parts back together and count.
+
 ## Try it yourself
 
 1. List every way to split 6 into two parts. Don't list turn-arounds twice.
