@@ -79,7 +79,7 @@
       {
         "type": "choose",
         "say": "Which story matches 3 × 8?",
-        "options": [{"text": "3 apples and 8 more apples"}, {"text": "3 bags with 8 apples in each bag"}, {"text": "8 bags with 8 apples in each bag"}],
+        "options": [{"text": "3 apples and 8 more apples"}, {"text": "3 bags with 8 apples in each bag"}, {"text": "8 bags with 3 apples in each bag"}],
         "answer": 1,
         "hints": [
           "3 × 8 means 3 groups of 8. How many groups should the story have?",
@@ -93,7 +93,7 @@
         "answer": 2,
         "hints": [
           "Equal groups all have the same number. Which story has groups that match?",
-          "Look for the word each. Which story has it?"
+          "Picture the plates. On which card does every plate hold the same number of cookies?"
         ]
       },
       {
@@ -112,7 +112,7 @@
       {
         "type": "choose",
         "say": "Ben has 4 vases with 7 flowers in each vase. Which equation fits the story?",
-        "options": [{"text": "4 + 7 = 11"}, {"text": "7 × 7 = 49"}, {"text": "4 × 7 = 28"}],
+        "options": [{"text": "4 + 7 = 11"}, {"text": "7 + 7 = 14"}, {"text": "4 × 7 = 28"}],
         "answer": 2,
         "hints": [
           "Is this story about equal groups? How many groups are there?",

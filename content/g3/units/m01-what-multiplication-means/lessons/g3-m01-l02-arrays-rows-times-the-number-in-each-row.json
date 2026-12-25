@@ -84,7 +84,7 @@
       {
         "type": "choose",
         "say": "An array has 2 rows with 7 in each row. Which times fact matches it?",
-        "options": [{"text": "2 + 7"}, {"text": "2 × 7"}, {"text": "7 × 7"}],
+        "options": [{"text": "2 + 7"}, {"text": "2 × 7"}, {"text": "14 × 2"}],
         "answer": 1,
         "hints": [
           "Is an array about adding two numbers, or about equal rows?",

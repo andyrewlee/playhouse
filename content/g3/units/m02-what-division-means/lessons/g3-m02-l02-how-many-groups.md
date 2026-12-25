@@ -22,7 +22,7 @@ About 5 minutes.
 ## Questions to ask
 
 - **Warm-up:** Pour out 30 cookies. "Each bag holds 5. How many bags will we fill? Write your guess on the sticky note."
-- **Ask, don't tell:** "Is 5 the number of bags or the number in each bag?" "You took away 5 four times. Where are those four 5s on the table?" "Which is faster for 35 ÷ 5: filling bags or counting by 5s? Why?"
+- **Ask, don't tell:** "Is 5 the number of bags or the number in each bag?" "You took away 5 six times. Where are those six 5s on the table?" "Which is faster for 35 ÷ 5: filling bags or counting by 5s? Why?"
 - **If your child is stuck:** Fill one bag together and set it apart. "Can we fill another one?" Keep going and line the bags up, then point along the row: "Count the bags, not the cookies."
 - **When they get it right:** "What does the 6 in 30 ÷ 5 = 6 count?" Then a new setting: "The car holds 4 kids. 20 kids need rides to the game. How many car trips?"
 - **Come back to it:** In two days, folding laundry: "12 socks. How many pairs? Say the division." Next week: "Grandma visits in 21 days. How many weeks is that?"
@@ -39,7 +39,7 @@ About 5 minutes.
 
 ### Step 2. Pack: fill the bags (8 min)
 
-**Do:** Your child counts 5 cookies into a bag, sets it in a row and fills the next, until the pile is gone. Then compare with the guess. Write 30 ÷ 5 = 6 under the row of bags. Then pack 24 cookies in bags of 4.
+**Do:** Your child counts 5 cookies into a bag, sets it in a row and fills the next, until the pile is gone. Then compare with the guess. Write 30 ÷ 5 = 6 under the row of bags. Then empty the bags and pack 24 cookies in bags of 4, and write 24 ÷ 4 = 6.
 
 **Say:** "Yesterday we knew how many plates and found how many on each. Today we know how many go in a bag. What are we finding?"
 

@@ -82,7 +82,7 @@
         "a": 3,
         "b": 5,
         "op": "×",
-        "options": [8, 15, 35],
+        "options": [8, 15, 20],
         "answer": 15,
         "picture": "apple",
         "hints": [
@@ -93,7 +93,7 @@
       {
         "type": "choose",
         "say": "What does 4 × 6 mean?",
-        "options": [{"text": "4 groups of 6"}, {"text": "4 + 6"}, {"text": "6 groups of 6"}],
+        "options": [{"text": "4 groups of 6"}, {"text": "4 + 6"}, {"text": "6 groups of 4"}],
         "answer": 0,
         "hints": [
           "The first number tells how many groups. How many groups are in 4 × 6?",

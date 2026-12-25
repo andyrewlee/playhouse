@@ -82,17 +82,17 @@
       {
         "type": "choose",
         "say": "Which two facts add up to 7 × 6?",
-        "options": [{"text": "7 × 5 + 7 × 2"}, {"text": "7 × 5 + 7 × 1"}, {"text": "7 × 6 + 7 × 6"}],
+        "options": [{"text": "7 × 5 + 7 × 2"}, {"text": "7 × 5 + 7 × 1"}, {"text": "7 × 5 + 1"}],
         "answer": 1,
         "hints": [
           "7 × 6 means 7 groups of 6. The two parts of the 6 must add up to 6. Check each card.",
-          "Do 5 and 2 make 6? Do 5 and 1 make 6?"
+          "5 and 1 make 6. Every one of the 7 groups needs its 5 and its 1. Which card does that?"
         ]
       },
       {
         "type": "choose",
         "say": "8 × 5 = 40 and 8 × 2 = 16. What is 8 × 7?",
-        "options": [{"text": "26"}, {"text": "40"}, {"text": "56"}],
+        "options": [{"text": "42"}, {"text": "45"}, {"text": "56"}],
         "answer": 2,
         "hints": [
           "5 and 2 make 7. So 8 × 7 is the two products put together. What do you add?",
@@ -115,11 +115,11 @@
       {
         "type": "choose",
         "say": "To find 6 × 8, which split works?",
-        "options": [{"text": "6 × 5 + 6 × 3"}, {"text": "6 × 5 + 6 × 8"}, {"text": "6 + 8"}],
+        "options": [{"text": "6 × 5 + 6 × 3"}, {"text": "6 × 5 + 6 × 8"}, {"text": "6 × 5 + 3"}],
         "answer": 0,
         "hints": [
-          "The 8 is broken into two parts. The parts must add up to 8. Which card does that?",
-          "Do 5 and 3 make 8? Do 5 and 8?"
+          "The 8 is broken into two parts. The parts must add up to 8. Which cards could work?",
+          "5 and 3 make 8. Every one of the 6 groups needs its 5 and its 3. Which card does that?"
         ]
       },
       {

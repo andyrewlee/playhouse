@@ -84,7 +84,7 @@
       {
         "type": "choose",
         "say": "Which fact has the same product as 5 × 8?",
-        "options": [{"text": "5 + 8"}, {"text": "8 × 8"}, {"text": "8 × 5"}],
+        "options": [{"text": "5 + 8"}, {"text": "8 × 6"}, {"text": "8 × 5"}],
         "answer": 2,
         "hints": [
           "Which card uses the same two factors with a times sign?",
@@ -94,10 +94,10 @@
       {
         "type": "choose",
         "say": "2 × 9 = 18. Which other fact do you know now?",
-        "options": [{"text": "9 × 2 = 18"}, {"text": "9 × 9 = 18"}, {"text": "2 × 18 = 9"}],
+        "options": [{"text": "9 × 2 = 18"}, {"text": "9 + 2 = 18"}, {"text": "2 × 18 = 9"}],
         "answer": 0,
         "hints": [
-          "Which card swaps the 2 and the 9 and keeps the product?",
+          "Which card swaps the 2 and the 9 and keeps the times sign and the product?",
           "2 rows of 9 turned on its side is 9 rows of 2. Which card shows that?"
         ]
       },

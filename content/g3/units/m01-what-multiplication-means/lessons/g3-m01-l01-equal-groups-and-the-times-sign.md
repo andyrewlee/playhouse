@@ -57,7 +57,7 @@ About 5 minutes.
 
 ### Step 4. Name it: the times sign (7 min)
 
-**Do:** Point to the 4 cups of 6. Write 4 × 6 = 24 under them. Touch the 4, the 6 and the 24 as you talk.
+**Do:** Have your child build 4 cups of 6 again. Write 4 × 6 = 24 under them. Touch the 4, the 6 and the 24 as you talk.
 
 **Say:** "This is the times sign. We read it '4 times 6'. The 4 is how many groups. The 6 is how many in each group. The 4 and 6 are factors, and the 24 is the product."
 
