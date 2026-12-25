@@ -3,6 +3,7 @@
 ## At a glance
 
 - Kid words: "This sign says 4. Four cars can park here!"
+- **The one thing:** one car in one box, one number each, and let your voice stop on the last car. The last number is the one to find on the card.
 - Your child matches the written numbers 4 and 5 to groups of 4 and 5 things. Looking and pointing only, no writing numbers.
 - Two sessions of 10 to 12 minutes; 4 minutes on screen in session A.
 

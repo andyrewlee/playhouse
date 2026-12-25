@@ -4,7 +4,7 @@
 
 - Kid words: "Which garage has more cars? Let's look, then match them up to check!"
 - Your child picks the group with more when the groups are clearly different, like 2 and 5. Then you match them one to one together to check.
-- The matching is yours to lead. Only picking "more" is checked.
+- **The one thing:** your child points first, then you prove it together: one car, one garage. You lead the matching; only picking "more" is checked.
 - Two sessions of 10 to 12 minutes; 4 minutes on screen in session A.
 
 ## Why this matters

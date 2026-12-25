@@ -37,7 +37,7 @@
       "id": "k1-u06-l2-check",
       "prompt": "In a review session next week, lay out P, I and S. Point to P and ask, What letter is this? Then I.",
       "lookFor": "your child names P and I with no help. Ignore the sound.",
-      "ifNotYet": "Not yet looks like: your child points to the right letter when you name it but can't name it themselves, or mixes them up. If not yet, play Letter Road with two cards and \"point to\" for a few days. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.",
+      "ifNotYet": "Not yet looks like: your child mixes them up, even when you name one and ask them to point. Pointing right without saying the name yet is a little help. If not yet, play Letter Road with two cards and \"point to\" for a few days. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.",
       "standards": ["RF.K.1.d"]
     }
   ],
@@ -146,7 +146,7 @@
           "Pig starts with it. What is its name?",
           "It's P. Say P!"
         ],
-        "praise": "P! You named the letter.",
+        "praise": "P! That letter is P.",
         "parentCard": "Wait a moment for the name P. Quiet? Say it together, then tap Next. The sound is just for fun.",
         "show": {"letter": "P"}
       },

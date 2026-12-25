@@ -54,7 +54,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Make it harder:** Mix 1- and 2-part words and let your child clap first, then you clap to check. 3-part words stay a "let's try it together" game this year.
 
-**Safety:** Use sturdy, low chairs or cushions on the floor.
+**Safety:** Use sturdy, low chairs or cushions on the floor. For a child who falls easily, tape 3 boxes on the floor to step into instead.
 
 ---
 
@@ -450,7 +450,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Make it harder:** Ask your child to "make it one more" or "make it one less" before they do it, and check together. Keep it to 4 cars at most.
 
-**Safety:** Clear the floor between the parking spaces.
+**Safety:** Clear the floor between the parking spaces. Paper plates slide underfoot, so park beside them or tape them down.
 
 ---
 

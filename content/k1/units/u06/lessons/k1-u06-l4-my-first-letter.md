@@ -3,6 +3,7 @@
 ## At a glance
 
 - Kid words: "Your name starts with a special letter. Let's build it and find it!"
+- **The one thing:** today is hands, not crayons. Build it, find it and say its name for them as often as you like; writing it comes next year.
 - Your child makes the first letter of their name (the first of {{name_letters}}) with their body, playdough and sticks, then finds it in print. No crayons today.
 - Two sessions of 10 to 12 minutes; 4 minutes on screen in session A.
 
@@ -96,7 +97,7 @@ Finish with the Find My Letter page: a counter on your child's letter in each bo
 
 ## Extend
 
-- Make your child's letter with one finger in a tray of salt or sand.
+- Make your child's letter with one finger in a tray of sugar or sand.
 - Build the second letter of your child's name, just for fun.
 
 ## Computer science twist
@@ -126,7 +127,8 @@ Be a builder robot and build your child's letter with sticks next to the mat, wi
 In a review session next week, show a book cover or box that has your child's letter. **Say: Can you find your letter? What's its name?** Then hand them playdough: **Make your letter.**
 
 - **Got it:** your child finds their letter in print and names it with no help. Any recognizable build, reversed or wobbly, is a bonus.
-- **Not yet:** your child can't pick out their letter, or doesn't know its name yet.
+- **A little help:** your child finds their letter but doesn't say its name yet, or calls it by their own name.
+- **Not yet:** your child can't pick out their letter.
 - **Format:** hands-on. App taps count as app; spotting it on a sign counts as everyday.
 - **Record** each try: on their own (got it), a little help, or not yet, with the hint level (0 to 3).
 - **Next:** if not yet, build and name your child's letter on the mat for a few more days, and point it out on their name card. The skill is **secure** only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.
@@ -135,4 +137,4 @@ In a review session next week, show a book cover or box that has your child's le
 
 - **Car rides:** spot your child's letter on signs and license plates. "There's your letter!"
 - **Meals:** make it with thin cheese strips on your child's plate, then eat it part by part.
-- **Bath time:** build your child's letter with foam pieces on the tile.
+- **Bath time:** draw your child's letter on the wet tile with a finger, and let them splash it away.

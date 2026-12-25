@@ -63,8 +63,8 @@ The cards named like `this` are on the unit page, under the cards to print.
 3. **Say: "You know I! I, /i/, itch."**
 
 - **On their own:** 2 of 2 finds and names both letters. If O is in their name, it is checked with their name letters, not here.
-- **A little help:** names one after you give the keyword.
-- **Not yet:** mixes them up or names neither, even with the keyword.
+- **A little help:** names one after you give the keyword, or finds both when you name them but doesn't say the names yet.
+- **Not yet:** mixes them up, even with the keyword.
 - **Formats:** App: tap the letter. Hands-on: letter cards. Everyday: names P or I on a sign or box.
 - **What next:** Secure: add P and I to letter hunts. Not yet twice: one letter a day, made with your child's body (I is easy: stand tall!).
 
@@ -207,8 +207,8 @@ These two games put two of this unit's skills together in one task. Play each on
 4. **Say: "You knew the letters and the numbers. Great parking!"**
 
 - **On their own:** both letters named and both cars on the right numeral.
-- **A little help:** after the keyword, or after you count the dots on the numeral card.
-- **Not yet:** no names, or parks anywhere, even with help.
+- **A little help:** after the keyword, by pointing to the letter you name, or after you count the dots on the numeral card.
+- **Not yet:** mixes the letters up, or parks anywhere, even with help.
 - **Formats:** Hands-on: letter parking lot. Everyday: names a letter and a number on a license plate.
 - **What next:** Secure alone but not mixed: play letter parking with a new letter and numeral each day for a week. Not yet: letters only one day, numerals only the next.
 
@@ -226,7 +226,7 @@ These two games put two of this unit's skills together in one task. Play each on
 2. Count the 2 cars together. One more drives in. **Say: "More cars or fewer now?"** *More!*
 3. **Say: "You told the story, and you saw there were more!"**
 
-- **On their own:** tells 1 or 2 things that happened and says "more".
+- **On their own:** tells or acts out 1 or 2 things that happened, and says or shows "more".
 - **A little help:** tells it after you show a toy from the story, or answers after you do the drive-in again slowly.
 - **Not yet:** no part of the story, or guesses more or fewer, even slowly.
 - **Formats:** Hands-on: garage story. Everyday: tells you about your child's play, then "one more!" when a friend joins.

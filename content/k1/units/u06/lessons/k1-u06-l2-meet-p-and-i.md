@@ -3,7 +3,7 @@
 ## At a glance
 
 - Kid words: "Two new letters! P, /p/, pig. I, /i/, itch!"
-- Your child learns the names of uppercase P and I, and hears each sound and keyword as play. Only the name is checked.
+- **The one thing:** look for the parts, not the picture: P has one bump at the top, I has a hat and shoes. Only the name is checked; the sounds are play.
 - Two sessions of 10 to 12 minutes; 4 minutes on screen in session A.
 
 ## Why this matters
@@ -122,7 +122,7 @@ The row of cards is the keyboard. Your child presses a key, and you are the spea
 In a review session next week, lay out P, I and S. Point to P and ask, **What letter is this?** Then I.
 
 - **Got it:** your child names P and I with no help. Ignore the sound.
-- **Not yet:** your child points to the right letter when you name it but can't name it themselves, or mixes them up.
+- **Not yet:** your child mixes them up, even when you name one and ask them to point.
 - **Format:** hands-on. The app's tap screens count as app; naming a P on a parking sign counts as everyday.
 - **Record** each try: on their own (got it), a little help (pointing when you name it counts here), or not yet, with the hint level (0 to 3).
 - **Next:** if not yet, play Letter Road with two cards and "point to" for a few days. The skill is **secure** only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.

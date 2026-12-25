@@ -4,6 +4,7 @@
 
 - Kid words: "Two cars in the tunnel. Beep! One more drives in. Are there more cars now, or fewer?"
 - Your child adds one toy to a tiny group, or takes one away, and says (or shows) whether there are more or fewer now.
+- **The one thing:** if the answer is "more!" every time, that's a favorite word, not a wrong idea. Take one away three times in a row and say "fewer" together.
 - Groups stay at 1 to 3, small enough to see at a glance. No numbers to write, no sums to say.
 - Two sessions of 10 to 12 minutes; 4 minutes on screen in session A.
 

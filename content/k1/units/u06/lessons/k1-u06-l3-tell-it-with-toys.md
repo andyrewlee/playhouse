@@ -3,7 +3,7 @@
 ## At a glance
 
 - Kid words: "Trip, trap! Let's tell the goat story with puppets."
-- Your child acts out a story they know with props and tells a part or two. Acting it out counts as telling.
+- **The one thing:** acting it out counts as telling. Hand your child a goat, ask "What happens now?" and wait; their version doesn't have to match the book.
 - Story: The Three Billy Goats Gruff, this week's book. Read it at least 3 times this week.
 - Two sessions of 10 to 12 minutes; 4 minutes on screen in session A.
 
@@ -15,7 +15,7 @@ Children this age gain most when they talk during reading and you prompt, praise
 
 ## Materials
 
-- Story props (to print): Little Goat, Middle Goat, Big Goat and the Troll on sticks. Substitute: three toy animals of different sizes and any toy for the troll.
+- Story props (to print): Little Goat, Middle Goat, Big Goat and the Troll on sticks. Substitute: three toy animals of different sizes and any toy for the troll. Use the toys, or the puppets without sticks, if your child falls easily or still mouths things.
 - The book, or tell it from memory.
 - A bridge (a book between two pillows) over a blue towel river, and a green cloth "hill."
 - Bridge Story page (to print) and your 4 feeling faces.

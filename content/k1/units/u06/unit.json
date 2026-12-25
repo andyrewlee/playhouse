@@ -42,8 +42,8 @@
     {
       "id": "k1-u06-check-k1-u06-l2",
       "prompt": "Put out 2 letter cards at a time and say: \"Show me P.\" Then: \"Show me I.\" Then hold up P, and later I, and say: \"What's this letter called?\"",
-      "lookFor": "On their own: 2 of 2 finds and names both letters. If O is in your child's name, it is checked with their name letters, not here. A little help: names one after you give the keyword.",
-      "ifNotYet": "Not yet looks like: mixes them up or names neither, even with the keyword. Secure: add P and I to letter hunts. Not yet twice: one letter a day, made with your child's body (I is easy: stand tall!).",
+      "lookFor": "On their own: 2 of 2 finds and names both letters. If O is in your child's name, it is checked with their name letters, not here. A little help: names one after you give the keyword, or finds both when you name them but doesn't say the names yet.",
+      "ifNotYet": "Not yet looks like: mixes them up, even with the keyword. Secure: add P and I to letter hunts. Not yet twice: one letter a day, made with your child's body (I is easy: stand tall!).",
       "milestone": "Names the uppercase letters P and I and hears their sounds as play.",
       "skills": ["abc-letter-names-upper", "ph-letter-sound-concept"],
       "standards": ["RF.K.1.d"],
@@ -112,8 +112,8 @@
     {
       "id": "k1-u06-check-x1",
       "prompt": "Put letter cards P and I on two toy cars, and lay out number cards 1 to 5. Say: \"Which letter is driving this car?\" (P). \"Park the P car on 4.\" Then the I car: \"Who's driving? Park it on 5.\"",
-      "lookFor": "On their own: both letters named and both cars on the right numeral. A little help: after the keyword, or after you count the dots on the numeral card.",
-      "ifNotYet": "Not yet looks like: no names, or parks anywhere, even with help. Secure alone but not mixed: play letter parking with a new letter and numeral each day for a week. Not yet: letters only one day, numerals only the next.",
+      "lookFor": "On their own: both letters named and both cars on the right numeral. A little help: after the keyword, by pointing to the letter you name, or after you count the dots on the numeral card.",
+      "ifNotYet": "Not yet looks like: mixes the letters up, or parks anywhere, even with help. Secure alone but not mixed: play letter parking with a new letter and numeral each day for a week. Not yet: letters only one day, numerals only the next.",
       "milestone": "Names the letter on a car, then parks it on the numeral you say (4 or 5).",
       "skills": ["abc-letter-names-upper", "cc-numeral-recognize"],
       "standards": ["RF.K.1.d", "K.CC.A.3"]
@@ -121,7 +121,7 @@
     {
       "id": "k1-u06-check-x2",
       "prompt": "Tell a tiny story with toys: \"The red car drove to the garage. Then the blue car came. They parked.\" Say: \"What happened in my story?\" Then count the 2 cars together and drive one more in. Say: \"More cars or fewer now?\"",
-      "lookFor": "On their own: tells 1 or 2 things that happened and says \"more\". A little help: tells it after you show a toy from the story, or answers after you do the drive-in again slowly.",
+      "lookFor": "On their own: tells or acts out 1 or 2 things that happened, and says or shows \"more\". A little help: tells it after you show a toy from the story, or answers after you do the drive-in again slowly.",
       "ifNotYet": "Not yet looks like: no part of the story, or guesses more or fewer, even slowly. Secure alone but not mixed: end each toy story this week with one more or one less. Not yet: retell with toys only, and one more with cars only.",
       "milestone": "Tells what happened in a short toy story, then says if there are more or fewer after one more car joins.",
       "skills": ["rc-retell", "sl-storytelling", "oa-add-subtract-meaning"],

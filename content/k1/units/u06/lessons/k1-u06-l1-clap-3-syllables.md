@@ -3,6 +3,7 @@
 ## At a glance
 
 - Kid words: "Words have beats. Rock-et has two. Let's clap them like a train: choo-choo!"
+- **The one thing:** say the word slowly and clap only on the beats: rock (clap), et (clap). Then stop with your hands still, so your child hears two and not a row of claps.
 - Your child claps 2-beat words on their own and tries 3-beat words with you. The 3-beat words are a fun try, not a test.
 - Two sessions of 10 to 12 minutes; 4 minutes on screen in session A.
 

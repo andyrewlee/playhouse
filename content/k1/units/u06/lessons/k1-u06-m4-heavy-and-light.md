@@ -3,6 +3,7 @@
 ## At a glance
 
 - Kid words: "Our arms are a scale! Which hand goes down? That one is heavy."
+- **The one thing:** both hands full before anyone answers. Your child has to feel it; looking only tells them big.
 - Your child holds one thing in each hand and says which is heavier and which is lighter. Pairs are very different: a can of beans and a tissue.
 - Two sessions of 10 to 12 minutes; 4 minutes on screen in session A.
 
@@ -22,7 +23,7 @@ Experts recommend teaching measurement along a developmental path, alongside num
 
 ## Before you start
 
-- Check every pair yourself: the difference should be easy to feel, and the heavy one safe to lift.
+- Check every pair yourself: the difference should be easy to feel, and the heavy one safe to lift. Sit on a rug to play, since a dropped can hurts a small foot.
 - Put the can of beans in one paper bag and the tissue in the other, and fold the tops shut.
 - Put the other pairs in a basket, each pair together in its own small bag or bowl, and pick a spot across the room as the "dump."
 

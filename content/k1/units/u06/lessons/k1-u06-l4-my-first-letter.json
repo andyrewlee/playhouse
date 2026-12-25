@@ -39,7 +39,7 @@
       "id": "k1-u06-l4-check",
       "prompt": "In a review session next week, show a book cover or box that has your child's letter. Say: Can you find your letter? What's its name? Then hand them playdough: Make your letter.",
       "lookFor": "your child finds their letter in print and names it with no help. Any recognizable build, reversed or wobbly, is a bonus.",
-      "ifNotYet": "Not yet looks like: your child can't pick out their letter, or doesn't know its name yet. If not yet, build and name their letter on the mat for a few more days, and point it out on their name card. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.",
+      "ifNotYet": "Not yet looks like: your child can't pick out their letter. Finding it without saying its name yet, or calling it by their own name, is a little help. If not yet, build and name their letter on the mat for a few more days, and point it out on their name card. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.",
       "standards": ["RF.K.1.d"]
     }
   ],
@@ -132,8 +132,8 @@
           "It starts your name.",
           "Your grown-up will say it. Now you say it!"
         ],
-        "praise": "You named your letter.",
-        "parentCard": "Wait for your child to say its name. An echo counts.",
+        "praise": "That's your very own letter!",
+        "parentCard": "Wait for your child to say its name. An echo counts. Quiet? Say it together, then tap Next.",
         "show": {"picture": "letter-first"}
       },
       {

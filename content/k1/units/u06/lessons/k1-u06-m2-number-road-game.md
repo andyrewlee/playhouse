@@ -3,6 +3,7 @@
 ## At a glance
 
 - Kid words: "Where will your car land? Say it, then drive and see!"
+- **The one thing:** read the numbers on the road ("5, 6"), never "1, 2" for the hops. The guess is a bonus; the reading is the lesson.
 - Your child has played Number Road since week 6. This is the harder road: before they move, they say the number they will land on, then drive to check.
 - Same road as always: 1 to 10, left to right, spinner 1 and 2.
 - Two sessions of 10 to 12 minutes; 4 minutes on screen in session A.
@@ -31,7 +32,7 @@ Two details make it work. The road is straight with numbers going left to right;
 
 ### 1. Warm-up (1-2 min)
 
-*Sessions A and B.* Play **Two-Step Drive** on the road. **Say: Spin around, then honk your horn!** Give two or three pairs and do them with your child. When they're getting nearly all of them alone for a few days, try pairs that surprise: "hop on one foot, then park your bottom on the floor."
+*Sessions A and B.* Play **Two-Step Drive** on the road. **Say: Spin around, then honk your horn!** Give two or three pairs and do them with your child. When they're getting nearly all of them alone for a few days, try pairs that surprise: "wiggle your elbows, then park your bottom on the floor."
 
 Feelings check-in, 10 seconds: show the 4 faces. **Say: Which face is you today?** Every answer is fine. Sad or mad? **Say: Thanks for telling me. Let's be turtles: 3 slow breaths.**
 
