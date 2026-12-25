@@ -366,21 +366,13 @@
       ]
     },
     {
-      "id": "g6-ready-60",
-      "prompt": "Give your child The Hum (in the readiness check guide). 'Read both chapters on your own.' Help with at most two words. Then: 'Tell me what happens, in order.'",
-      "lookFor": "Reads it alone with little help, then tells the main events in order: Wren plans to stay away from bees all summer; Mom sends Wren to help Mrs. Whitcomb at the Millrace Garden; Wren weeds far from the hives and decides not to go back; on Tuesday a swarm hangs from the maple; Wren holds the box while Mrs. Whitcomb catches it, and isn't stung; Wren listens to the new hive and asks for a veil.",
-      "ifNotYet": "Go back to Grade 6 unit R01, lessons 1 and 4 (Citing evidence for what a story says and suggests; Figurative language, connotation and tone). Share the reading of harder books: take turns by page, and stop at the end of each chapter to say what changed.",
-      "standards": [
-        "RL.6.10"
-      ]
-    },
-    {
       "id": "g6-ready-61",
-      "prompt": "'Quote a sentence from chapter 1 that shows straight out how Wren feels about bees.' Then: 'The story never says Wren is lonely in Cedar Bend. What can you infer? Quote the words that make you think so.'",
-      "lookFor": "For example 'To me they were a cloud of tiny buzzing knives.' or 'every time one zipped past my ear, my whole body went stiff.' An inference such as: Wren is new in town and doesn't know anyone yet, backed by 'my first summer in Cedar Bend,' the plan to 'stay inside, keep the door shut,' and Mom's 'You'll meet people.'",
+      "prompt": "Give your child The Hum (in the readiness check guide). They read both chapters alone, with help on at most two words. Then: 'Quote a sentence from chapter 1 that shows straight out how Wren feels about bees.' Then: 'The story never says Wren is lonely in Cedar Bend. What can you infer? Quote the words that make you think so.'",
+      "lookFor": "Reads both chapters with little help. For example 'To me they were a cloud of tiny buzzing knives.' or 'every time one zipped past my ear, my whole body went stiff.' An inference such as: Wren is new in town and doesn't know anyone yet, backed by 'my first summer in Cedar Bend,' the plan to 'stay inside, keep the door shut,' and Mom's 'You'll meet people.'",
       "ifNotYet": "Go back to unit R01, lesson 1 (Citing evidence for what a story says and suggests). After reading, ask 'How do you know?' and have your child find and read the exact words, then say what they show.",
       "standards": [
-        "RL.6.1"
+        "RL.6.1",
+        "RL.6.10"
       ]
     },
     {
@@ -438,48 +430,12 @@
       ]
     },
     {
-      "id": "g6-ready-68",
-      "prompt": "Give your child the poem Winter Cluster. 'The Hum is a story and Winter Cluster is a poem. How do they handle a similar theme? How does the form of each one change the way it gets there?'",
-      "lookFor": "Both are about not facing something hard alone: in the poem the bees survive the winter only by crowding together and taking turns at the cold edge ('Not one of us could last alone'); in the story Wren finds a place by joining in, helped by Mrs. Whitcomb, and the bees themselves work together. The story shows it through a character who changes over several episodes, with dialogue; the poem says it in four short rhyming stanzas, spoken by the bees, building to the last stanza.",
-      "ifNotYet": "Go back to unit R01, lesson 7 (Comparing a story and a poem on one theme). Fill in a chart for the two texts: who is speaking or telling, what the hard thing is, how it is faced, and what that shows.",
-      "standards": [
-        "RL.6.9"
-      ]
-    },
-    {
-      "id": "g6-ready-69",
-      "prompt": "Give your child Inside a Honeybee Colony. 'Read it on your own, using the headings, the table and the glossary.' Help with at most two words. Then: 'Tell me four things you learned.'",
-      "lookFor": "Reads it alone with little help and names four accurate facts, such as: a colony has one queen, thousands of female workers and, in spring and summer, male drones; a worker's jobs change as she gets older; foragers show other bees where flowers are with a waggle dance; workers shiver to warm the nest and fan to cool it; a crowded colony splits in two by swarming.",
-      "ifNotYet": "Go back to Grade 6 unit R02, lessons 1 and 4 (Citing evidence for what a text says and suggests; Technical, figurative and connotative words). Read a short science article section by section, saying the point of each section before going on.",
-      "standards": [
-        "RI.6.10"
-      ]
-    },
-    {
-      "id": "g6-ready-70",
-      "prompt": "'Quote the sentence that tells you why swarming bees are usually gentle.' Then: 'The article doesn't say who takes over the old hive after the swarm leaves. What can you infer? Quote the words that help.'",
-      "lookFor": "'A swarm can look frightening, but swarming bees are usually gentle: they have filled up on honey and have no home or brood to defend.' One of the new queens the workers raised stays and takes over the old hive, because 'Workers raise several new queens' and the old queen leaves 'Before the first new queen comes out.'",
-      "ifNotYet": "Go back to unit R02, lesson 1 (Citing evidence for what a text says and suggests). Ask 'Does the text say that straight out, or are you working it out?' and have your child point to the words either way.",
-      "standards": [
-        "RI.6.1"
-      ]
-    },
-    {
       "id": "g6-ready-71",
-      "prompt": "'What is the central idea of Inside a Honeybee Colony? Name three details that build it.' Then: 'Summarize the article in 3 or 4 sentences, without your own opinions.'",
+      "prompt": "Give your child Inside a Honeybee Colony to read alone, with its headings, table and glossary. 'What is the central idea of Inside a Honeybee Colony? Name three details that build it.' Then: 'Summarize the article in 3 or 4 sentences, without your own opinions.'",
       "lookFor": "Something like 'A honeybee colony survives because thousands of bees share the work, each with a job.' Details: the queen lays the eggs while the workers do everything else; workers change jobs as they age; foragers share where the flowers are; workers warm and cool the nest together; the colony makes new colonies by swarming. A short, neutral summary in their own words.",
       "ifNotYet": "Go back to unit R02, lesson 2 (Central idea and an objective summary). Write a one-line title for each section, then ask 'What do all these titles have in common?'",
       "standards": [
         "RI.6.2"
-      ]
-    },
-    {
-      "id": "g6-ready-72",
-      "prompt": "'Use the article to tell me what brood and forager mean. Which one is explained right in a sentence?' Then: 'The article says workers fanning their wings work like a living air conditioner. What does that comparison help you understand?' Then: 'Why do you think the writer uses the word frightening for how a swarm looks, but gentle for how it acts?'",
-      "lookFor": "Brood: the young bees growing in the comb, explained in the sentence itself ('the young, which beekeepers call the brood'). Forager: a worker that flies out to gather nectar, pollen and water (in the text and the glossary). Saying that the forager sentence explains itself too is fine, since it goes on 'gathering nectar, pollen and water.' The bees cool the hive by moving air through it, the way an air conditioner does, except the machine is made of bees. Frightening shows how a swarm seems to people at first; gentle, a soft and calm word, tells what it is really like, so the contrast corrects the fear.",
-      "ifNotYet": "Go back to unit R02, lesson 4 (Technical, figurative and connotative words). Keep a three-column list while reading science: technical words, comparisons, and words with strong feelings attached.",
-      "standards": [
-        "RI.6.4"
       ]
     },
     {
@@ -489,15 +445,6 @@
       "ifNotYet": "Go back to unit R02, lesson 5 (How the parts fit, with tables and diagrams). Cut an article apart by sections, shuffle them, and put them back in order, saying why each section belongs where it goes.",
       "standards": [
         "RI.6.5"
-      ]
-    },
-    {
-      "id": "g6-ready-74",
-      "prompt": "'Use the table and the words together. At about what age does a worker first fly out to gather food? About how much of her summer life is spent foraging? What does the paragraph tell you that the table doesn't?'",
-      "lookFor": "At about 22 days old. About 3 weeks of a life of about 6 weeks (from day 22 to about day 42), or roughly half. The paragraph adds that the ages are only rough, that workers can switch jobs early or late when the colony needs it, and that the wax comes from the worker's own body.",
-      "ifNotYet": "Go back to unit R02, lesson 5 (How the parts fit, with tables and diagrams). Ask questions that need both the words and a chart or map to answer, and have your child point to each part used.",
-      "standards": [
-        "RI.6.7"
       ]
     },
     {
@@ -519,101 +466,12 @@
       ]
     },
     {
-      "id": "g6-ready-77",
-      "prompt": "Give your child Let the Roadsides Bloom. 'What is the writers' point of view, and what is their purpose? Find words and parts of the letter that show it.'",
-      "lookFor": "The Millrace Garden Club wants the town to mow its roadsides only twice a year and let wildflowers grow; their purpose is to persuade the town council. It shows in the request in the first paragraph and the last line, 'Please let the roadsides bloom,' in the reasons labeled first, second and third, in answering the worries about corners and messiness, and in words with strong feelings such as 'brown stubble' and 'disappear forever'.",
-      "ifNotYet": "Go back to unit R02, lesson 6 (Point of view, purpose and argument). Read ads, reviews and letters to the editor together, and ask 'What does the writer want me to think or do? Which words push me?'",
-      "standards": [
-        "RI.6.6"
-      ]
-    },
-    {
       "id": "g6-ready-78",
-      "prompt": "'Trace the argument in the letter: what is the claim, and what are the reasons? Which claims are backed by reasons and evidence, and which are not? Is the bee count strong evidence? What would make it stronger?'",
+      "prompt": "Give your child Let the Roadsides Bloom. 'Trace the argument in the letter: what is the claim, and what are the reasons? Which claims are backed by reasons and evidence, and which are not? Is the bee count strong evidence? What would make it stronger?'",
       "lookFor": "Claim: mow twice a year and let wildflowers grow. Supported: bees need flowers (the count of 14 bees at mowed spots and 56 at unmowed ones); money (about $1,800 a mowing, $18,000 a summer, $14,400 saved); gardens and farms need pollinators (apples, squash and blueberries). Not supported: 'a roadside full of flowers is prettier' (an opinion), 'everyone we have talked to loves the idea' (no numbers, and only people they chose to ask), and 'the bees of Cedar Bend will disappear forever' (an exaggeration with no evidence). The count is a start but small: one month, ten spots, ten minutes each, done by people who hoped for a certain result. Counts over the whole summer, at more spots, or by someone with no side to take would make it stronger.",
       "ifNotYet": "Go back to unit R02, lesson 6 (Point of view, purpose and argument). Underline each claim in a short argument, then draw an arrow to its evidence; claims with no arrow are the unsupported ones.",
       "standards": [
         "RI.6.8"
-      ]
-    },
-    {
-      "id": "g6-ready-79",
-      "prompt": "'Read Winter Cluster aloud. What does cold bites hard mean? What does we hold the summer on mean? How does the last stanza fit with the three before it?'",
-      "lookFor": "Cold bites hard: the cold is so sharp it hurts, as if it had teeth. We hold the summer on: the bees keep summer going through the winter, in the honey they saved and the warmth they make together. The first three stanzas show what the bees do (crowd into a ball, shiver and eat honey, take turns at the edge); the last stanza steps back and says why it works, which gives the poem its theme.",
-      "ifNotYet": "Go back to unit R01, lessons 4 and 5 (Figurative language, connotation and tone; How a scene fits a play, on the page and on stage). Give each stanza of a poem a one-line title, then ask what the last stanza does that the others don't.",
-      "standards": [
-        "RL.6.4",
-        "RL.6.5"
-      ]
-    },
-    {
-      "id": "g6-ready-80",
-      "prompt": "'Wren's point of view shapes how the bees are described in The Hum. How does the garden club's point of view shape how the roadsides are described in Let the Roadsides Bloom? Compare the two.'",
-      "lookFor": "Wren is afraid, so the bees become knives and the hives fortresses, until Wren's view changes. The club wants the flowers, so a blooming roadside gets warm words ('full of flowers,' 'bloom') and a mowed one gets an ugly picture ('a strip of brown stubble'). In both, the speaker's feelings choose the words, so a reader has to ask what the thing is really like.",
-      "ifNotYet": "Go back to unit R01, lesson 6 (How an author builds a narrator's point of view) and unit R02, lesson 6 (Point of view, purpose and argument). Describe the same thing twice, once as a fan and once as someone who can't stand it, and circle the words that changed.",
-      "standards": [
-        "RL.6.6",
-        "RI.6.6"
-      ]
-    },
-    {
-      "id": "g6-ready-81",
-      "prompt": "'In The Hum, Mrs. Whitcomb tells Wren why the swarm won't sting. Quote what she says. Then quote the sentence in Inside a Honeybee Colony that agrees with her. Does the story get the science right?'",
-      "lookFor": "'They're the gentlest bees you'll ever meet. They have no home to defend, and they filled their stomachs with honey before they left.' The article: 'A swarm can look frightening, but swarming bees are usually gentle: they have filled up on honey and have no home or brood to defend.' Yes: the story matches the article, and both also say the swarm waits on a branch while scouts look for a new home.",
-      "ifNotYet": "Go back to unit R01, lesson 1 (Citing evidence for what a story says and suggests) and unit R02, lesson 1 (Citing evidence for what a text says and suggests). Practice copying a quotation exactly, with quotation marks, and saying where it came from.",
-      "standards": [
-        "RL.6.1",
-        "RI.6.1"
-      ]
-    },
-    {
-      "id": "g6-ready-82",
-      "prompt": "Show your child the bar graph under Let the Roadsides Bloom. 'How many bees were counted in all? What percent of them were at the unmowed spots? How many times as many bees were at the unmowed spots as at the mowed spots? Which sentence in the letter says what the graph shows?'",
-      "lookFor": "70 bees (14 + 56). 80% (56/70 = 8/10 = 80/100). 4 times as many (56 ÷ 14 = 4), a ratio of 1 to 4. The sentence 'We counted 14 bees in all at the mowed spots and 56 at the unmowed spots, where clover, chicory and black-eyed Susans were blooming.'",
-      "ifNotYet": "Go back to unit R02, lesson 5 (How the parts fit, with tables and diagrams) and unit M02, lesson 1 (Percent as a rate per 100). Turn each bar graph you meet into a sentence, and then into a percent.",
-      "standards": [
-        "RI.6.7",
-        "6.RP.A.3.c"
-      ]
-    },
-    {
-      "id": "g6-ready-83",
-      "prompt": "'Wren changes over the course of The Hum, and Opal Whitcomb is built up over The Bee Lady of Cedar Bend. How is the way a story shows a character changing like the way a biography builds a picture of a real person? How is it different?'",
-      "lookFor": "Alike: both use events (episodes in the story, anecdotes in the biography) and people's own words to show what someone is like. Different: Wren changes from scared to curious within a few days, told from inside Wren's head; the biography shows Opal Whitcomb as mostly the same brave, determined person over many years, told from outside, with quotations from other people and facts such as dates and numbers.",
-      "ifNotYet": "Go back to unit R01, lesson 3 (How a plot unfolds and characters change) and unit R02, lesson 3 (How a text develops a key person). Make a timeline for a character in a story and one for a real person, and mark what each event shows.",
-      "standards": [
-        "RL.6.3",
-        "RI.6.3"
-      ]
-    },
-    {
-      "id": "g6-ready-84",
-      "prompt": "'Compare the theme of Winter Cluster with the central idea of Inside a Honeybee Colony. How is a poem's theme different from an article's central idea, even when both are about the same thing?'",
-      "lookFor": "Both are about bees surviving by working together. The article's central idea is a fact about bees, shown with information (jobs, dances, temperatures). The poem's theme is a lesson about life, that no one gets through hard times alone, which a reader can apply to people too.",
-      "ifNotYet": "Go back to unit R01, lesson 2 (Theme and an objective summary) and unit R02, lesson 2 (Central idea and an objective summary). After reading a story and an article on one topic, finish two sentences: 'The article teaches that...' and 'The story suggests that people...'",
-      "standards": [
-        "RL.6.2",
-        "RI.6.2"
-      ]
-    },
-    {
-      "id": "g6-ready-85",
-      "prompt": "'The letter says the town pays about $1,800 each time it mows, or $18,000 a summer, and that mowing twice a year would save $14,400. Check the numbers. How many times a summer does the town mow? What would mowing twice cost? Is the claim about saving money supported?'",
-      "lookFor": "$18,000 ÷ $1,800 = 10 times, which matches 'ten times' in the first paragraph. Mowing twice would cost 2 × $1,800 = $3,600, and $18,000 − $3,600 = $14,400. The numbers fit together, so the claim is supported, though the reader is trusting the club's figure of $1,800 a mowing. Pointing out that mowing strips at the corners would cost a little extra counts too.",
-      "ifNotYet": "Go back to unit R02, lesson 6 (Point of view, purpose and argument) and unit M01, lesson 5 (Unit price and constant speed). When a text gives numbers, work out the unit rate and check that the totals agree.",
-      "standards": [
-        "RI.6.8",
-        "6.RP.A.3.b"
-      ]
-    },
-    {
-      "id": "g6-ready-86",
-      "prompt": "'In the play, Wren is the calm one and Milo is scared. How does that show how far Wren has come since chapter 1 of The Hum? When we performed it, which moment showed the change best?'",
-      "lookFor": "Wren now uses Mrs. Whitcomb's own words ('They won't bother you if you don't bother them'), lifts the frame, finds the queen and calms Milo the way Mrs. Whitcomb calmed Wren. Milo even quotes Wren's old 'cloud of tiny buzzing knives,' and Wren answers 'That was June.' Names a moment from the performance, such as Wren kneeling and saying 'Breathe' in a steady voice, or Wren's last line, 'Tuesday. Nine o'clock.', which echoes what Mom said in chapter 1.",
-      "ifNotYet": "Go back to unit R01, lessons 3 and 5 (How a plot unfolds and characters change; How a scene fits a play, on the page and on stage). Act out a scene from a favorite book, then talk about what the actors' voices showed about how a character had changed.",
-      "standards": [
-        "RL.6.7",
-        "RL.6.3"
       ]
     },
     {
@@ -645,42 +503,12 @@
       ]
     },
     {
-      "id": "g6-ready-90",
-      "prompt": "'Write an informative piece that explains how a honeybee colony works as a team, using the texts from English days 1 and 2. Introduce the topic, organize your ideas (for example by kinds of bees, by jobs, or by cause and effect), and use headings. Add a chart, table or diagram where it helps. Aim for about 750 words, enough to fill three typed pages later.'",
-      "lookFor": "An introduction that names the topic and previews the main ideas; sections organized by a clear strategy, such as classification (queen, workers and drones) or cause and effect (why bees swarm, shiver or fan), with headings; a chart, table or labeled diagram that adds information.",
-      "ifNotYet": "Go back to unit W01, lesson 4 (Introducing and organizing an informative topic). Sort fact cards into piles, give each pile a heading, then decide the order of the piles before writing.",
-      "standards": [
-        "W.6.2.a"
-      ]
-    },
-    {
-      "id": "g6-ready-91",
-      "prompt": "Read the colony piece together. 'Show me a fact, a definition, a concrete detail, a quotation and an example. Which words are the special science words for this topic?'",
-      "lookFor": "Relevant facts (such as the ages from the table), a definition (for example of brood or forager), concrete details, a quotation from a text in quotation marks, and an example. Precise science words such as colony, forager, brood, comb and waggle dance, used correctly.",
-      "ifNotYet": "Go back to unit W01, lesson 5 (Developing a topic with evidence and precise vocabulary). Make a checklist of the five kinds of support, and tick each one off as your child finds it in the writing.",
-      "standards": [
-        "W.6.2.b",
-        "W.6.2.d"
-      ]
-    },
-    {
-      "id": "g6-ready-92",
-      "prompt": "'Point to the transitions that show how your ideas connect, such as for example, as a result, in contrast or meanwhile. Then read me your conclusion.'",
-      "lookFor": "Transitions that make relationships clear, inside sections and between them (cause and effect, comparison, example). A concluding section that follows from the information, such as what all that teamwork means for the colony, rather than 'That's all about bees.'",
-      "ifNotYet": "Go back to unit W01, lesson 6 (Transitions and conclusions in informative writing). Read the last sentence of one section and the first sentence of the next aloud, and ask 'How are these connected? Which word could show it?'",
-      "standards": [
-        "W.6.2.c",
-        "W.6.2.f"
-      ]
-    },
-    {
       "id": "g6-ready-93",
-      "prompt": "'Read your argument and your colony piece again, this time for style. Find any place that sounds like texting or chatting with a friend, and change it so it sounds formal.'",
-      "lookFor": "Both pieces keep a formal style: no slang, no 'like' or 'totally', no talking to the reader as 'you guys', and complete sentences. Finds and fixes at least one place that slipped, or shows that the style holds all the way through.",
+      "prompt": "'Read your argument again, this time for style. Find any place that sounds like texting or chatting with a friend, and change it so it sounds formal.'",
+      "lookFor": "The argument keeps a formal style: no slang, no 'like' or 'totally', no talking to the reader as 'you guys', and complete sentences. Finds and fixes at least one place that slipped, or shows that the style holds all the way through.",
       "ifNotYet": "Go back to unit W01, lesson 7 (Establishing and keeping a formal style). Say the same sentence two ways, to a friend and to a principal, and talk about which words changed.",
       "standards": [
-        "W.6.1.d",
-        "W.6.2.e"
+        "W.6.1.d"
       ]
     },
     {
@@ -721,26 +549,8 @@
       ]
     },
     {
-      "id": "g6-ready-98",
-      "prompt": "'Write a sign of 50 to 80 words for the fence by the Millrace Garden hives, for children who visit. Then write two sentences about the same hives for the town council's newsletter.' Then: 'How did you change your writing for each reader?'",
-      "lookFor": "The sign is short, clear and friendly for young readers (simple words, a calm safety tip such as moving slowly, maybe a fun fact). The newsletter sentences are more formal and informative. Can explain the changes in words, sentence length, tone and what each reader needs.",
-      "ifNotYet": "Go back to unit W02, lesson 5 (Writing for task, purpose and audience, and revising with feedback). Before writing anything, ask three questions together: Who will read this? Why? What do they need?",
-      "standards": [
-        "W.6.4"
-      ]
-    },
-    {
-      "id": "g6-ready-99",
-      "prompt": "Choose one of the pieces and give one suggestion, such as a clearer opening, a missing piece of evidence or a dull verb. 'Let's make it stronger.' Then: 'Try a new way to begin your story: start with dialogue, or in the middle of the action.' Then edit one page together for spelling and punctuation.",
-      "lookFor": "Takes the suggestion and really revises (adds, cuts, moves or replaces something, rather than copying it out neatly). Tries a new opening. Finds and fixes some errors while editing.",
-      "ifNotYet": "Go back to unit W02, lessons 1 and 5 (Engaging the reader and organizing events that unfold logically; Writing for task, purpose and audience, and revising with feedback). Revise with a different colored pen, one kind of change at a time: first ideas, then sentences, then spelling.",
-      "standards": [
-        "W.6.5"
-      ]
-    },
-    {
       "id": "g6-ready-100",
-      "prompt": "Sit beside your child at a computer or tablet with a keyboard. 'Type your colony piece, at least three double-spaced pages (about 750 words), in this sitting.' Then add one suggestion as a comment, in a writing program on the device or in a shared document you set up yourself, and have your child answer it.",
+      "prompt": "Sit beside your child at a computer or tablet with a keyboard. 'Type your story, your argument or your research piece, whichever is longest, in this sitting. Aim for three double-spaced pages, about 750 words.' Then add one suggestion as a comment, in a writing program on the device or in a shared document you set up yourself, and have your child answer it.",
       "lookFor": "Types at least three pages in one sitting and uses the program's tools (headings, a table or picture, spell check). Reads the comment and replies to it or revises.",
       "ifNotYet": "Go back to unit W02, lesson 6 (Typing three pages, publishing and writing with others online). Type for 15 minutes a few times a week (copying a favorite page is fine), and share one piece with a relative for comments.",
       "standards": [
@@ -767,29 +577,12 @@
     },
     {
       "id": "g6-ready-103",
-      "prompt": "'Write a paragraph comparing how The Hum and Winter Cluster handle the idea of not facing hard things alone. Use at least two pieces of evidence from each, quoted or in your own words, and explain what each one shows.'",
+      "prompt": "Give your child the poem Winter Cluster. 'Write a paragraph comparing how The Hum and Winter Cluster handle the idea of not facing hard things alone. Use at least two pieces of evidence from each, quoted or in your own words, and explain what each one shows.'",
       "lookFor": "A clear point about the shared theme; at least two specific details from each text, with quotations marked; an explanation of how each detail supports the point, and a note about one difference in how the story and the poem get there.",
       "ifNotYet": "Go back to unit W03, lesson 3 (Comparing a story and a poem). Fill in a chart first (the detail, which text it's from, what it shows), then turn each row into a sentence.",
       "standards": [
-        "W.6.9.a"
-      ]
-    },
-    {
-      "id": "g6-ready-104",
-      "prompt": "'Write a paragraph that traces and judges the argument in Let the Roadsides Bloom. Say which claims are well supported, which are not, and whether you are convinced overall.'",
-      "lookFor": "Names the claim and the reasons; points to the evidence for the supported claims (the bee count, the cost, what pollinators do) and names the unsupported ones (prettier, everyone loves it, disappear forever); gives an overall judgment with a reason.",
-      "ifNotYet": "Go back to unit W03, lesson 4 (Tracing and evaluating an argument). Draw a map of the letter: the claim at the top, each reason below it, and each piece of evidence under its reason, marking any reason with nothing under it.",
-      "standards": [
-        "W.6.9.b"
-      ]
-    },
-    {
-      "id": "g6-ready-105",
-      "prompt": "Look over all the writing in this check: the argument, the colony piece, the story, the sign and the research project. Also give one quick write: 'You have 10 minutes. Write about a time you changed your mind about something.'",
-      "lookFor": "Finishes both the longer pieces (written over several days, with research and revision) and the quick write in one short sitting, each fitting its purpose. The quick write has a clear focus and some detail, even in 10 minutes.",
-      "ifNotYet": "Go back to unit W02, lessons 3 and 6 (Precise words, sensory language and writing routinely; Typing three pages, publishing and writing with others online). Keep a notebook for a daily 10-minute quick write, and keep one longer project going each month.",
-      "standards": [
-        "W.6.10"
+        "W.6.9.a",
+        "RL.6.9"
       ]
     },
     {
@@ -920,39 +713,12 @@
       ]
     },
     {
-      "id": "g6-ready-120",
-      "prompt": "Say this sentence and have your child write it: The committee definitely received their beginning beekeeping kits on Wednesday. Then: 'Spell hurrying, studied, hoping, occurred and carefully. Check any you aren't sure of in a dictionary.'",
-      "lookFor": "committee, definitely, received, their, beginning and Wednesday spelled correctly. hurrying, studied, hoping, occurred and carefully. Uses the suffix rules (keep the y before -ing but change it to i before -ed, drop the silent e before -ing, double the r in occurred) and checks doubtful words.",
-      "ifNotYet": "Go back to unit L01, lesson 6 (Spelling correctly: suffix rules, tricky words and homophones). Keep a personal list of tricky words, practice five a week by writing them in sentences, and check them in a dictionary.",
-      "standards": [
-        "L.6.2.b"
-      ]
-    },
-    {
-      "id": "g6-ready-121",
-      "prompt": "Write: The swarm hung from the maple. It was dark. It was moving. Wren backed away. 'Rewrite these four sentences so they read better: combine some, start one in a different way, and keep one short sentence for effect.'",
-      "lookFor": "Varied sentences, for example: Hanging from the maple was a dark, moving swarm. Wren backed away. Combines sentences, varies how they begin, and uses a short sentence for emphasis.",
-      "ifNotYet": "Go back to unit L01, lesson 7 (Varying sentences and keeping style and tone consistent). Read a paragraph aloud and tap the table at the start of each sentence; if every sentence starts the same way, give one a new start.",
-      "standards": [
-        "L.6.3.a"
-      ]
-    },
-    {
       "id": "g6-ready-122",
       "prompt": "Write: The Millrace Garden Club respectfully asks the council to mow the roadsides less often. Honestly, mowing all the time is super lame and a total waste. We believe the money saved could help the library. 'Which sentence doesn't match the others? Rewrite it so the style and tone stay the same.'",
       "lookFor": "The second sentence is too casual. Something like: Mowing ten times each summer uses money and fuel that could be spent more wisely.",
       "ifNotYet": "Go back to unit L01, lesson 7 (Varying sentences and keeping style and tone consistent). Read a piece aloud and listen for the sentence that sounds as if a different person wrote it.",
       "standards": [
         "L.6.3.b"
-      ]
-    },
-    {
-      "id": "g6-ready-123",
-      "prompt": "'In The Bee Lady of Cedar Bend, a long cold snap killed every one of her colonies. What does cold snap mean? What helped you?' Then: 'What is a millrace? How did the sentence tell you?' Then: 'In Winter Cluster, what does put by mean in we sip the honey we put by?'",
-      "lookFor": "A sudden stretch of very cold weather (long, cold and killed are clues, and it happened in winter). A stone channel that once carried water to a flour mill: the meaning comes right after the word, set off by a comma. Saved for later: the bees stored the honey in summer to eat in winter.",
-      "ifNotYet": "Go back to Grade 6 unit L02, lesson 1 (Context clues in sentences and paragraphs). When you meet a new word, cover it, read the sentences around it, and guess a word that would fit in its place.",
-      "standards": [
-        "L.6.4.a"
       ]
     },
     {
@@ -984,7 +750,7 @@
     },
     {
       "id": "g6-ready-127",
-      "prompt": "'In Winter Cluster, what does frost has shut the last wild rose mean? What figure of speech is it?' Then write: The old hive grumbled as Mrs. Whitcomb pried off its lid. 'What is the hive really doing? How does the personification make you feel about the moment?'",
+      "prompt": "Give your child the poem Winter Cluster. 'In Winter Cluster, what does frost has shut the last wild rose mean? What figure of speech is it?' Then write: The old hive grumbled as Mrs. Whitcomb pried off its lid. 'What is the hive really doing? How does the personification make you feel about the moment?'",
       "lookFor": "The frost has killed or closed the last flowers, as if it could shut them like a door: personification, giving frost a person's action. The hive buzzes loudly as the lid comes off, like a person complaining about being bothered, which makes the bees seem grumpy and the moment a little funny.",
       "ifNotYet": "Go back to unit L02, lesson 5 (Personification and other figures of speech). Make up sentences in which the weather, a machine or a room acts like a person, and say what each one really means.",
       "standards": [
@@ -1010,103 +776,13 @@
       ]
     },
     {
-      "id": "g6-ready-130",
-      "prompt": "'Finish each sentence with one of these: consequently, in contrast, for instance, evidence. Mowed spots had few bees. ___, unmowed spots had four times as many. The club offered ___ from its bee count. Many crops need pollinators; ___, apples and squash do. The colony was crowded; ___, it swarmed.' Then: 'Use the word analyze in a sentence about the letter.'",
-      "lookFor": "In contrast. evidence. for instance. consequently. A sentence such as 'I analyzed the letter's claims to see which ones had evidence.' Uses each word correctly and can say what it signals.",
-      "ifNotYet": "Go back to unit L02, lesson 4 (Checking a first guess and learning academic words). Keep a chart of signal words (for instance, in contrast, consequently) by the writing table, and use one new academic word at dinner each day.",
-      "standards": [
-        "L.6.6"
-      ]
-    },
-    {
-      "id": "g6-ready-131",
-      "prompt": "Pick a paragraph from your child's story or colony piece. 'Read it again only for pronouns. Does any pronoun shift in person or number, or leave a reader unsure who or what it means? Fix it.'",
-      "lookFor": "Finds and fixes a shift (for example from a bee to they, or from we to you) or a vague pronoun that could point to two people or things, or shows that every pronoun is clear and consistent.",
-      "ifNotYet": "Go back to unit W02, lesson 5 (Writing for task, purpose and audience, and revising with feedback) and unit L01, lesson 3 (Pronoun shifts and vague pronouns). Revise in one pass for one thing only: circle every pronoun and draw an arrow to the word it stands for.",
-      "standards": [
-        "W.6.5",
-        "L.6.1.c",
-        "L.6.1.d"
-      ]
-    },
-    {
       "id": "g6-ready-132",
-      "prompt": "'In your colony piece, underline three science words and two academic words such as consequently, in contrast or evidence. Add one more academic word where it would make a link clearer.'",
+      "prompt": "'In your research piece, underline three science words and two academic words such as consequently, in contrast or evidence. Add one more academic word where it would make a link clearer.'",
       "lookFor": "Science words used correctly (colony, forager, brood, comb, swarm) and academic words that fit their meaning; the added word makes a relationship between ideas clearer.",
       "ifNotYet": "Go back to unit W01, lesson 5 (Developing a topic with evidence and precise vocabulary) and unit L02, lesson 4 (Checking a first guess and learning academic words). Keep a word bank for each topic, with science words on one side and signal words on the other.",
       "standards": [
         "W.6.2.d",
         "L.6.6"
-      ]
-    },
-    {
-      "id": "g6-ready-133",
-      "prompt": "'Read your argument out loud. Does any sentence sound as if a different person wrote it? Make the style and tone match all the way through.'",
-      "lookFor": "Finds any sentence that slips into chatty or overexcited language and rewrites it to match the formal tone while keeping the meaning, or shows that the tone holds steady throughout.",
-      "ifNotYet": "Go back to unit W01, lesson 7 (Establishing and keeping a formal style) and unit L01, lesson 7 (Varying sentences and keeping style and tone consistent). Read writing aloud in a news reporter's voice and stop at any sentence that doesn't fit that voice.",
-      "standards": [
-        "W.6.1.d",
-        "L.6.3.b"
-      ]
-    },
-    {
-      "id": "g6-ready-134",
-      "prompt": "'Add personification to your story in one place: make the weather, an object or a place act like a person. Then add one sensory detail beside it.'",
-      "lookFor": "A fitting personification (such as the door groaned or the wind shoved me) and a sensory detail; both match the mood of that moment in the story.",
-      "ifNotYet": "Go back to unit W02, lesson 3 (Precise words, sensory language and writing routinely) and unit L02, lesson 5 (Personification and other figures of speech). Look out the window and describe one thing as if it were a person, then add what you hear or smell.",
-      "standards": [
-        "W.6.3.d",
-        "L.6.5.a"
-      ]
-    },
-    {
-      "id": "g6-ready-135",
-      "prompt": "'Your research question was How do honeybees get through the winter? That question is answered by reading. Turn it into a statistical question you could answer by collecting data, and tell me what data you would collect.'",
-      "lookFor": "A question that expects answers to vary and needs data, such as 'How much did each Millrace Garden hive weigh at the start of each winter month?' or 'How many bees leave a hive each minute on days with different temperatures?' Names the data and how to collect it.",
-      "ifNotYet": "Go back to unit W03, lesson 1 (Asking a research question and refocusing) and unit M12, lesson 1 (Statistical questions). Sort questions into ones you answer by reading and ones you answer by collecting many numbers.",
-      "standards": [
-        "W.6.7",
-        "6.SP.A.1"
-      ]
-    },
-    {
-      "id": "g6-ready-136",
-      "prompt": "Read this aloud once while your child just listens: 'Mrs. Whitcomb weighed hive two on the first day of each month from May to September. It weighed 62, 71, 88, 95 and 84 pounds.' Then: 'Tell me what I said in your own words.' Then say the five weights again slowly, so your child can write them down. 'What were the median and the mean weights? Why do you think the weight went up and then down?'",
-      "lookFor": "Retells the main point: the hive was weighed each month from May to September, and it got heavier until August, then lighter. Median 84 pounds (in order: 62, 71, 84, 88, 95). Mean 80 pounds (400 ÷ 5). The hive got heavier as the bees stored honey through the summer, and lighter by September, perhaps because fewer flowers were blooming and the bees ate some honey, or the beekeeper took some.",
-      "ifNotYet": "Go back to unit W03, lesson 6 (Building a discussion and interpreting media) and unit M13, lesson 5 (Summarizing a data set). Say four or five numbers out loud for your child to jot down, then find the median and the mean together.",
-      "standards": [
-        "SL.6.2",
-        "6.SP.B.5.c"
-      ]
-    },
-    {
-      "id": "g6-ready-137",
-      "prompt": "'In the play, Milo whispers that the queen is like a queen in a movie, with everybody bowing. How might you say the same idea in a report for school?' Then: 'Ask me, as if I were your teacher, to borrow a book about bees. Now ask the way you would ask a friend.'",
-      "lookFor": "Something like 'The workers treat the queen like royalty: they face her, feed her and clean her.' The request to a teacher is polite and formal ('Excuse me, may I please borrow...'); the request to a friend is relaxed ('Can I borrow your bee book?'). Can say why each fits its listener.",
-      "ifNotYet": "Go back to unit W03, lesson 7 (Presenting findings with media and formal English) and unit L01, lesson 4 (Standard English in writing and speaking). Role-play quick conversations with different listeners (a librarian, a coach, a little cousin) and talk about what changes.",
-      "standards": [
-        "SL.6.6",
-        "L.6.1.e"
-      ]
-    },
-    {
-      "id": "g6-ready-138",
-      "prompt": "Write: apiary, apiarist. 'The Latin word apis means bee, and -ary can mean a place for something. Guess what apiary and apiarist mean. Then check your guesses in a dictionary.'",
-      "lookFor": "Apiary: a place where bees are kept, such as the row of hives at the Millrace Garden. Apiarist: a beekeeper (-ist means a person who does something, as in artist). The dictionary confirms both; can say what it added.",
-      "ifNotYet": "Go back to unit L02, lessons 2 and 4 (Greek and Latin affixes and roots; Checking a first guess and learning academic words). Guess a new word's meaning from its parts, write the guess down, then check it in a dictionary.",
-      "standards": [
-        "L.6.4.b",
-        "L.6.4.d"
-      ]
-    },
-    {
-      "id": "g6-ready-139",
-      "prompt": "'In chapter 1 of The Hum, Wren calls Mrs. Whitcomb a stubborn old woman. Stubborn, determined and persistent mean nearly the same thing. What does each one suggest? Which word would Wren choose by the end of the story, and why?'",
-      "lookFor": "Stubborn suggests refusing to change, in an annoying way; determined and persistent suggest sticking with something in a way people admire. By the end Wren would more likely say determined (or patient), because Wren has come to respect how calm and steady Mrs. Whitcomb is with the bees. The word in chapter 1 shows more about Wren's fear and annoyance than about Mrs. Whitcomb.",
-      "ifNotYet": "Go back to unit R01, lesson 4 (Figurative language, connotation and tone) and unit L02, lesson 7 (Connotations: words with similar meanings). Swap one describing word in a sentence for a near synonym and talk about how the feeling changes.",
-      "standards": [
-        "RL.6.4",
-        "L.6.5.c"
       ]
     },
     {
@@ -1197,26 +873,6 @@
       "ifNotYet": "Go back to unit R03, lesson 2 (Central ideas and an objective summary of a source) and lesson 7 (Reading history on your own). Keep the History reading log going three days a week with the read-alone routine card, choosing books that feel just right.",
       "standards": [
         "RH.6-8.10"
-      ]
-    },
-    {
-      "id": "g6-ready-150",
-      "prompt": "'Compare how the newspaper column and the walker's diary describe the boycott. Use the article to decide which one gives a truer picture of the boycotters, and why.'",
-      "lookFor": "The column calls the boycotters troublemakers stirred up by outsiders and leaves out the segregation laws; the diary shows a local worker walking miles by choice. The article agrees with the diary (local leaders such as Robinson and Parks, people walking, carpools), so the diary gives the truer picture; the column's loaded words show its purpose.",
-      "ifNotYet": "Go back to unit R03, lesson 5 (Loaded words, left-out facts and reasoned judgment) and lesson 7 (Reading history on your own). Read two accounts of the same event, mark loaded words and missing facts in each, then check them against a third source.",
-      "standards": [
-        "RH.6-8.6",
-        "RH.6-8.9"
-      ]
-    },
-    {
-      "id": "g6-ready-151",
-      "prompt": "'Using the timeline and the article, summarize in three sentences how the bus boycott ended, with at least one date from the timeline.'",
-      "lookFor": "For example: Black riders stayed off the buses for 381 days while a lawsuit went through the courts. In June 1956 federal judges ruled bus segregation unconstitutional, and on November 13, 1956 the Supreme Court agreed. On December 21, 1956, the buses were integrated and the boycott ended. Objective, with a date from the timeline.",
-      "ifNotYet": "Go back to unit R03, lesson 2 (Central ideas and an objective summary of a source) and lesson 6 (Reading a map with a history text). Summarize a history article that has a timeline, a map or a table, putting one fact from the visual in the summary.",
-      "standards": [
-        "RH.6-8.7",
-        "RH.6-8.2"
       ]
     },
     {

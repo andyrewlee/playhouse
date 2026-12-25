@@ -2,22 +2,21 @@
 
 ## What this is for
 
-At the end of Grade 7, this check answers one question: is your child ready for 8th grade, and if a few things are still wobbly, what should you go back to? It looks at all 113 Common Core Grade 7 standards (37 math, 66 English language arts and 10 for reading in science and technical subjects), and at the big ideas of this year's science and history, in 141 short items. Another 10 items are longer math problems, and the last 10 are new texts to read and a piece to write from them. Your child does those 20 alone. That makes 161 items over 10 days, all but two of the days done side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
+At the end of Grade 7, this check answers one question: is your child ready for 8th grade, and if a few things are still wobbly, what should you go back to? It looks at all 113 Common Core Grade 7 standards (37 math, 66 English language arts and 10 for reading in science and technical subjects), and at the big ideas of this year's science and history, in 106 short items. Another 10 items are longer math problems, and the last 10 are new texts to read and a piece to write from them. Your child does those 20 alone. That makes 126 items over 9 days, all but two of the days done side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
 
-**When:** after the last units, or whenever your child has finished Grade 7. Spread the 10 days over two or three weeks, one day of the check at a time. If you need another day or two, take it.
+**When:** after the last units, or whenever your child has finished Grade 7. Spread the 9 days over two or three weeks, one day of the check at a time. If you need another day or two, take it.
 
 ## How to split it
 
-Today gives this check 10 days: 3 for the math, after the last math unit, 5 for the English, after the last English unit, and 2 for science and history, after the last of those units. Most items at this grade take 2 to 4 minutes, because your child shows how they know, so plan on about 50 minutes for math days 1 and 2, about an hour for a science or history day, and up to two hours for an English day, which has long texts to read as well. Split any day over two or three sittings: stop after 40 minutes and finish that day's items the next day.
+Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Most items at this grade take 2 to 4 minutes, because your child shows how they know, so plan on about 50 minutes for math days 1 and 2, about an hour for a science or history day, and up to two hours for an English day, which has long texts to read as well. Split any day over two or three sittings: stop after 40 minutes and finish that day's items the next day.
 
 - **Math day 1:** items 1 to 26 (unit rates, percents, positive and negative numbers, expressions and equations).
 - **Math day 2:** items 27 to 58 (inequalities, circles, angles and solids, comparing groups, probability and mixed items).
 - **Math day 3:** items 171 to 180 (longer problems to work alone, in writing).
-- **English day 1:** items 59 to 68 and 114 to 121 (a story, a sonnet, a film plan, a history, and language).
-- **English day 2:** items 69 to 86, 122 to 127, 134 and 135 (articles, opinion pieces, mixed items and word meanings).
-- **English day 3:** items 87 to 105 (writing and research).
-- **English day 4:** items 106 to 113, 128 to 133 and 136 to 148 (speaking, listening, polishing the writing, and science reading).
-- **English day 5:** items 181 to 190 (four new sources read alone, and one argument written from them in one sitting).
+- **English day 1:** items 60 to 67 and 114 to 121 (a story, a sonnet, a film plan, and language).
+- **English day 2:** items 71 to 77, 109, 110, 122 to 127 and 139 to 142 (an article, a radio program, an opinion piece, a speech, word meanings, and a science article).
+- **English day 3:** items 90 to 103, 106 to 108, 111 to 113, 143 to 146 and 148 (writing done ahead, a discussion and a talk, and a procedure to follow).
+- **English day 4:** items 181 to 190 (four new sources read alone, and one argument written from them in one sitting).
 - **Science day 1:** items 149 to 160 (cells, body systems, ecosystems, genes, and how life changes).
 - **History day 1:** items 161 to 170 (the medieval world, new ideas and an ocean crossed, revolutions, and the modern world).
 
@@ -25,24 +24,24 @@ Some numbers are skipped on purpose: those questions were taken out, and the res
 
 Math day 3 stands by itself and takes about an hour and 20 minutes, in two sittings. Do it last of the math days. **Math day 3: on your own**, below, says how to run it and how to score it.
 
-English day 5 stands by itself too and takes about two and a half hours, in two sittings. Do it last of the English days. **English day 5: on your own**, below, says how to run it and how to score the writing.
+English day 4 stands by itself too and takes about two and a half hours, in two sittings. Do it last of the English days. **English day 4: on your own**, below, says how to run it and how to score the writing.
 
 The science and history days don't decide whether your child moves on. They show what has stuck since the units, and what is worth another look. Every item is a new situation, so your child has to use the ideas, not remember a page.
 
-Do the English days in order, because later days use texts and writing from earlier ones. Item 106 asks your child to reread the day before, so tell them at the end of English day 3.
+Do the English days in order, because later days use texts and writing from earlier ones. Item 106 asks your child to reread the day before, so tell them at the end of English day 2.
 
-The longer writing for English day 3 (items 87, 90, 94, 101, 103 and 104: an argument, a piece explaining how the telegraph worked and what it changed, a story, a short research project and two written analyses) can be done ahead of time, during your usual writing time, and looked at afterward. The telegraph piece is meant to take two days, and your child types it in item 100.
+The longer writing for English day 3 (items 90, 94, 101 and 103: a piece explaining how the telegraph worked and what it changed, a story, a short research project and a written analysis) should be done ahead of time, during your usual writing time, and looked at together on the day. Start about two weeks before. The telegraph piece is meant to take two days, and your child types it in item 100.
 
-Some items are mixed (49, 51, 56, 58, 79 to 86, 128 to 137, 148, 159, 160, 169 and 170). They put skills from different lessons together, such as finding the one number that takes off a discount and adds the tax, or reading a table and working out a percent change from it, the way 8th grade will ask your child to.
+Some items are mixed (49 to 58, 103, 148, 159, 160, 169 and 170). They put skills from different lessons together, such as finding the one number that takes off a discount and adds the tax, or using a history as the evidence for judging a story, the way 8th grade will ask your child to.
 
 ## What you need
 
 - **Math days 1 and 2:** paper and a pencil, and a ruler.
 - **Math day 3:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper, and a simple calculator for the second sitting.
-- **English day 5:** A River Runs Free, What Dams Do, Keep the Pond, The Town Engineer's Report on the Harlow Dam, and the two pages after them, copied out or printed; paper and a pencil; a computer or tablet with a keyboard and a writing program, with the spelling and grammar checkers off; a clock.
+- **English day 4:** A River Runs Free, What Dams Do, Keep the Pond, The Town Engineer's Report on the Harlow Dam, and the two pages after them, copied out or printed; paper and a pencil; a computer or tablet with a keyboard and a writing program, with the spelling and grammar checkers off; a clock.
 - **English, reading:** the texts at the end of this page, copied out or printed (with the diagram drawn as described and the lines of the sonnet numbered); paper and a pencil; a pencil to tap for the radio program.
 - **English, any day (writing, speaking and language):** paper and a pencil; a computer or tablet with a keyboard and a writing program; a dictionary and a thesaurus, in print or online; a library book or two about the Pony Express or the telegraph, if you can get them; a voice recorder on a phone or tablet that works without the internet; note cards; the texts from English days 1 and 2.
-- **English day 4:** Tap It Out (with its code chart) and Morse Code Today, copied out or printed; How the Wire Talked and its diagram from English day 2; a stopwatch or a phone timer; two slips of paper; paper and a pencil.
+- **English day 3:** Tap It Out (with its code chart), copied out or printed; How the Wire Talked and Morse Code Today from English day 2; a stopwatch or a phone timer; two slips of paper; paper and a pencil.
 - **Science day and history day:** paper and a pencil; a world map or globe; the tables, lists and short sources in the items, copied out beforehand so that your child can look back at them.
 
 ## How to run it
@@ -52,7 +51,7 @@ Some items are mixed (49, 51, 56, 58, 79 to 86, 128 to 137, 148, 159, 160, 169 a
 - Give at most one small hint, then mark the item and move on. Never say "wrong"; say "Thanks. Let's try another."
 - Praise what your child did ("You checked that answer by putting it back into the equation"), not "smart".
 - Mark each item **Got it** (right with no help), **Getting there** (right after one hint, or partly right) or **Not yet**. The level page of the lessons app has a Readiness check button that keeps your marks on this device, and the teacher's guide PDF for Grade 7 prints a record sheet with every item.
-- Item 107 (rules and roles in a discussion) is partly something you watch for during the whole check, and item 105 (writing over short and long stretches) looks at all the writing. Mark both at the end.
+- Item 107 (rules and roles in a discussion) is partly something you watch for during the whole check. Mark it at the end.
 - If your child searches online in items 101 and 102, sit beside them and choose the sites together. If you use a shared online document in item 100, set it up yourself through your own account and share it only with family you choose.
 - **Stop rule:** stop the moment your child is tired, frustrated or upset, even in the middle. A tired child shows you less than they know.
 
@@ -95,7 +94,7 @@ A right answer with no reason isn't enough where the problem says explain, prove
 
 **The next day.** Choose two problems, one they are proud of and one that went wrong. Ask them to teach you the first. For the second, say "Show me where you were sure and where you weren't," and let them try again.
 
-## English day 5: on your own
+## English day 4: on your own
 
 On the other days you sit side by side, and you can give a hint. Today your child works alone, on purpose. Public schools test reading every year from Grade 3 to Grade 8. Those tests ask for things the other days of this check don't: reading new sources with nobody to talk to, answering in writing, and writing a whole argument from the sources in one sitting. Today shows whether your child can do that too.
 
@@ -188,7 +187,7 @@ These are written for this check, so you don't need any other books. Cutter's Wa
 
 ### The Last Mochila
 
-*Your child reads this story (items 59 to 63, 66 to 68, 79 to 83 and 86, and it comes up again in items 103, 113, 114, 116, 117, 119, 120, 122, 126 and 137). Part 1 is 533 words long and part 2 is 548. It is historical fiction, set in the fall of 1861 at a made-up Pony Express station in Nevada Territory.*
+*Your child reads this story (items 60 to 63, 66 and 67, and it comes up again in items 103, 113, 114, 116, 117, 119, 120, 122 and 126). Part 1 is 533 words long and part 2 is 548. It is historical fiction, set in the fall of 1861 at a made-up Pony Express station in Nevada Territory.*
 
 #### Part 1: Nell
 
@@ -238,7 +237,7 @@ Pa let Nell keep the last mochila. She hung it on a nail by the door, all four p
 
 ### The Singing Wire
 
-*A sonnet in Wes's voice, as if Wes wrote it many years later. Your child reads it (items 64, 65, 83 and 84). Number the lines 1 to 14 in the margin.*
+*A sonnet in Wes's voice, as if Wes wrote it many years later. Your child reads it (items 64 and 65). Number the lines 1 to 14 in the margin.*
 
 When I was young, the riders burned like flame  
 across the salt, the sage, the sun-cracked stone,  
@@ -269,7 +268,7 @@ an ending, too, can take you by the hand.
 
 ### The Pony Express: Eighteen Months on the Trail
 
-*A historical account of the time the story is set in. Your child reads it (items 68, 79, 85 and 86, and it comes up again in items 87, 88, 103, 106, 108 and 123).*
+*A historical account of the time the story is set in. Your child reads it (item 103, and it comes up again in items 106, 108 and 123).*
 
 In 1860, the United States stretched from the Atlantic Ocean to the Pacific, but the telegraph and the railroad stopped far short of California. A letter from the East to California usually took weeks, by stagecoach over land or by ship. Business owners and newspapers wanted news faster.
 
@@ -285,7 +284,7 @@ It had lasted about eighteen months. Its owners lost a fortune. But the riders a
 
 ### How the Wire Talked
 
-*Your child reads this science and history article (items 69 to 75, 81, 82 and 84, and it comes up again in items 90, 91, 100, 109 and 132). Write the headings and the bold words darker, and draw the diagram where it says Diagram.*
+*Your child reads this science and history article (items 71 to 75, and it comes up again in items 90, 91, 100, 109 and 146). Write the headings and the bold words darker, and draw the diagram where it says Diagram.*
 
 In 1860, the fastest way to send a letter across the United States was a relay of horses. Less than two years later, a message could make the same trip in minutes. The machine that made the difference was the electric telegraph, and the idea behind it was surprisingly simple: turn words into a code, and send the code as pulses of electricity along a wire.
 
@@ -335,7 +334,7 @@ HOST: A relay beaten by a relay. *(Pause.)* That's history for you.
 
 ### Two Views of the Pony Express
 
-*Two opinion pieces by made-up writers. Your child reads both (items 76 to 78, 80 and 85, and they come up again in items 87, 88, 104, 106, 108, 130 and 136).*
+*Two opinion pieces by made-up writers. Your child reads the first in item 77 and the second in item 106, and both come up again in item 108.*
 
 #### A Costly Failure
 
@@ -371,7 +370,7 @@ As for eighteen months: for eighteen months, the Pony Express was the fastest li
 
 ### News Across the Country, 1860 and 1861
 
-*A table. Your child uses it (item 85, and it comes up again in items 88, 104, 109, 112 and 135).*
+*A table. Your child uses it (item 109, and it comes up again in item 112).*
 
 | Way of sending | About how long from Missouri to California | How it traveled |
 | --- | --- | --- |
@@ -410,7 +409,7 @@ In the chart, . stands for a dot and - stands for a dash. A beat is one steady c
 
 ### Morse Code Today
 
-*Your child reads this short article on their own (items 138 to 142, and it comes up again in items 145 and 146). Write the headings darker.*
+*Your child reads this short article on their own (items 139 to 142, and it comes up again in items 145 and 146). Write the headings darker.*
 
 The telegraph wires that once crossed the country are long gone, but the code that traveled along them is not. Morse code has outlived the machine it was made for.
 
@@ -522,7 +521,7 @@ E. How much did the booth really make? What percent less is that than you expect
 
 ### A River Runs Free
 
-*English day 5, source 1. Your child reads this and the next three sources alone (items 181 to 190). The facts are real.*
+*English day 4, source 1. Your child reads this and the next three sources alone (items 181 to 190). The facts are real.*
 
 On the first of July, 1999, a crowd gathered beside the Kennebec River in Augusta, Maine, to watch a machine dig a hole in a wall. The wall was the Edwards Dam, which had stood across the river since 1837. As the digger scraped away the last of the earth and gravel, a trickle of brown water found the gap. The trickle became a stream, the stream became a torrent, and the Kennebec began to run freely past Augusta for the first time in 162 years.
 

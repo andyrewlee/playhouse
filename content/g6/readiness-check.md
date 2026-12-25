@@ -2,22 +2,21 @@
 
 ## What this is for
 
-At the end of Grade 6, this check answers one question: is your child ready for 7th grade, and if a few things are still wobbly, what should you go back to? It looks at all 121 Common Core Grade 6 standards (42 math and 79 English language arts, including 10 for reading history) in 130 short items. Another 22 items look back at the year's five science units and four history units. Another 10 items are longer math problems, and the last 10 are new texts to read and a piece to write from them. Your child does those 20 alone. That makes 172 items over 10 days, all but two of the days played side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
+At the end of Grade 6, this check answers one question: is your child ready for 7th grade, and if a few things are still wobbly, what should you go back to? It looks at all 121 Common Core Grade 6 standards (42 math and 79 English language arts, including 10 for reading history) in 94 short items. Another 22 items look back at the year's five science units and four history units. Another 10 items are longer math problems, and the last 10 are new texts to read and a piece to write from them. Your child does those 20 alone. That makes 136 items over 9 days, all but two of the days played side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
 
-**When:** after the last units, or whenever your child has finished Grade 6. Spread the 10 days over two or three weeks, one day of the check at a time.
+**When:** after the last units, or whenever your child has finished Grade 6. Spread the 9 days over two or three weeks, one day of the check at a time.
 
 ## How to split it
 
-Today gives this check 10 days: 3 for the math, after the last math unit, 5 for the English, after the last English unit, and 2 for science and history, after the last of those units. Math days 1 and 2 have about 20 items each, with drawing and graphing in many of them, so split each one into two sittings of about 40 minutes, on the same day or the next. The English days hold more reading and writing, so split each one into two or three sittings of about 40 minutes. The science day and the history day take about 40 minutes each.
+Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Math days 1 and 2 have about 20 items each, with drawing and graphing in many of them, so split each one into two sittings of about 40 minutes, on the same day or the next. The English days hold more reading and writing, so split each one into two or three sittings of about 40 minutes. The science day and the history day take about 40 minutes each.
 
 - **Math day 1:** items 1 to 31 (ratios, percents, dividing fractions, decimals, negative numbers and expressions).
 - **Math day 2:** items 33 to 57 (equations, area, surface area, volume, statistics and mixed items).
 - **Math day 3:** items 174 to 183 (longer problems to work alone, in writing).
-- **English day 1:** items 60 to 68, 114 to 122 and 136 to 139 (a story, a play, a poem, and language).
-- **English day 2:** items 69 to 86 and 123 to 130 (four fact texts, mixed items and word meanings).
-- **English day 3:** items 87 to 105, 111 to 113 and 131 to 135 (writing and research, then presenting and polishing it).
-- **English day 4:** items 106 to 110 and 140 to 151 (a discussion, listening, and reading history).
-- **English day 5:** items 184 to 193 (four new sources read alone, and one piece written from them in one sitting).
+- **English day 1:** items 61 to 67, 114 to 122 and 127 to 129 (a story, a play and language).
+- **English day 2:** items 71 to 78, 109, 110, 124 to 126 and 140 to 149 (four texts about bees, listening, word meanings and reading history).
+- **English day 3:** items 87 to 103, 106 to 108, 111 to 113 and 132 (writing done ahead, a discussion and a presentation).
+- **English day 4:** items 184 to 193 (four new sources read alone, and one piece written from them in one sitting).
 - **Science day 1:** items 152 to 164 (particles, chemical reactions, forces, energy, waves and signals).
 - **History day 1:** items 165 to 173 (early people and farming, Mesopotamia and Egypt, India and China, Greece and Rome).
 
@@ -25,24 +24,24 @@ Some numbers are skipped on purpose: those questions were taken out, and the res
 
 Math day 3 stands by itself and takes about an hour and 20 minutes, in two sittings. Do it last of the math days. **Math day 3: on your own**, below, says how to run it and how to score it.
 
-English day 5 stands by itself too and takes about two hours and 20 minutes, in two sittings. Do it last of the English days. **English day 5: on your own**, below, says how to run it and how to score the writing.
+English day 4 stands by itself too and takes about two hours and 20 minutes, in two sittings. Do it last of the English days. **English day 4: on your own**, below, says how to run it and how to score the writing.
 
 The science and history days don't decide whether your child moves on. They show what has stuck and what is worth another look. Most items use a made-up place or a new set of numbers, so your child has to use the idea and can't just remember the lesson.
 
-Do the English days in order, because later days use texts and writing from earlier ones. Item 106 asks your child to reread the day before, so tell them at the end of English day 3.
+Do the English days in order, because later days use texts and writing from earlier ones. Item 106 asks your child to reread the day before, so tell them at the end of English day 2.
 
-The writing for English day 3 (items 87, 90, 94, 98 and 101: an argument, a piece that explains how a honeybee colony works as a team, a story, a sign for the garden and a short research project) can be written ahead of time, during your usual writing time, and talked through afterward. The colony piece and the research project are each meant to take two or three days, and your child types the colony piece in item 100, so it should run to about 750 words.
+The writing for English day 3 (items 87, 94 and 101: an argument, a story and a short research project) should be written ahead of time, during your usual writing time, and talked through on the day. Start about two weeks before. The research project is meant to take two or three days. Your child types the longest piece in item 100, so one of them should run to about 750 words.
 
-Some items are mixed (51, 54, 57, 79 to 86, 131 to 139, 150 to 151, 162 to 164 and 173). They put skills from different lessons together, such as finding a discount and then adding tax to a decimal price, or checking a letter's numbers with a unit rate, the way 7th grade will ask your child to.
+Some items are mixed (51 to 57, 103, 132, 162 to 164 and 173). They put skills from different lessons together, such as finding a discount and then adding tax to a decimal price, or using a story and a poem as the evidence for one point, the way 7th grade will ask your child to.
 
 ## What you need
 
 - **Math days 1 and 2:** paper and a pencil, grid paper (with some sheets showing all four quadrants, axes from −10 to 10), a hundredths grid (a 10 by 10 square drawn on grid paper), and a ruler.
 - **Math day 3:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper.
-- **English day 5:** The Road in the Way, Built for Hooves and Paws, The Camera Checker's Notebook, Three Roads, Before and After, and the two pages after them, copied out or printed; paper and a pencil; a computer or tablet with a keyboard and a simple writing program, with the spelling and grammar checkers off; a clock.
+- **English day 4:** The Road in the Way, Built for Hooves and Paws, The Camera Checker's Notebook, Three Roads, Before and After, and the two pages after them, copied out or printed; paper and a pencil; a computer or tablet with a keyboard and a simple writing program, with the spelling and grammar checkers off; a clock.
 - **English, reading:** the texts at the end of this page, copied out or printed (with the table and the bar graph drawn as described); paper and a pencil. You'll read two parts in the play.
 - **English, any day (writing, speaking and language):** paper and a pencil; a computer or tablet with a keyboard and a simple writing program; a voice recorder on a phone or tablet that works without the internet; a dictionary and a thesaurus, in print or as an app that works without the internet; the texts from English days 1 and 2; for the research project, a library book about honeybees and a website you choose together; and the honey harvest graph for item 109, drawn as that item describes.
-- **English day 4:** Walking to Freedom, its timeline, the walker's diary and the newspaper column, from the end of this page, copied out or printed; your child's History reading log from unit R03; paper and a pencil.
+- **English day 2:** Walking to Freedom, its timeline, the walker's diary and the newspaper column, from the end of this page, copied out or printed; your child's History reading log from unit R03; paper and a pencil.
 - **Science day and history day:** paper and a pencil. Copy the tables and lists in items 153, 155, 158, 164, 165, 170 and 172 onto paper first, without the answers, so your child can look at them. Write the formula in item 152 as you ask it. There is nothing to build or mix.
 
 ## How to run it
@@ -52,7 +51,7 @@ Some items are mixed (51, 54, 57, 79 to 86, 131 to 139, 150 to 151, 162 to 164 a
 - Give at most one small hint, then mark the item and move on with a smile. Never say "wrong"; say "Thanks! Let's try another."
 - Praise what your child did ("You checked your quotient by multiplying!"), not "smart".
 - Mark each item **Got it** (right with no help), **Getting there** (right after one hint, or partly right) or **Not yet**. The level page of the lessons app has a Readiness check button that keeps your marks on this device, and the teacher's guide PDF for Grade 6 prints a record sheet with every item.
-- Item 107 (rules, goals and roles for talking together) is partly something you watch for during the whole check, and item 105 (writing over short and long stretches) looks at all the writing. Mark both at the end.
+- Item 107 (rules, goals and roles for talking together) is partly something you watch for during the whole check. Mark it at the end.
 - If you use a shared online document in item 100, set it up yourself through your own account and share it only with family you choose. For the research project in item 101, pick the website together and stay nearby while your child uses it.
 - **Stop rule:** stop the moment your child is tired, silly or upset, even in the middle. A tired child shows you less than they know.
 
@@ -93,7 +92,7 @@ A right answer with no reason isn't enough where the problem says explain, prove
 
 **The next day.** Choose two problems, one they are proud of and one that went wrong. Ask them to teach you the first. For the second, say "Show me where you were sure and where you weren't," and let them try again.
 
-## English day 5: on your own
+## English day 4: on your own
 
 On the other days you sit side by side, and you can give a hint. Today your child works alone, on purpose. Public schools test reading every year from Grade 3 to Grade 8. Those tests ask for things the other days of this check don't: reading new sources with nobody to talk to, answering in writing, and writing a whole piece from the sources in one sitting. Today shows whether your child can do that too.
 
@@ -182,7 +181,7 @@ These are written for this check, so you don't need any other books. The town of
 
 ### The Hum
 
-*Your child reads this story (items 60 to 66, 68, 80, 81, 83, 86 and 139, and it comes up again in items 103 and 113). Chapter 1 is 327 words long and chapter 2 is 400.*
+*Your child reads this story (items 61 to 66, and it comes up again in items 103 and 113). Chapter 1 is 327 words long and chapter 2 is 400.*
 
 #### Chapter 1: The Fortresses
 
@@ -240,7 +239,7 @@ I thought about my plan. Stay inside. Keep the door shut.
 
 ### Opening the Hive
 
-*A play about the characters in The Hum, a few weeks later. Your child reads it alone first, then you perform it together (items 67 and 86, and it comes up again in item 137).*
+*A play about the characters in The Hum, a few weeks later. Your child reads it alone first, then you perform it together (item 67).*
 
 CAST OF CHARACTERS
 
@@ -296,7 +295,7 @@ END OF SCENE
 
 ### Winter Cluster
 
-*Your child reads this poem (items 68, 79 and 84, and it comes up again in items 103, 123 and 127).*
+*Your child reads this poem (items 103 and 127).*
 
 When frost has shut the last wild rose  
 and snow sits on the hive,  
@@ -320,7 +319,7 @@ we hold the summer on.
 
 ### Inside a Honeybee Colony
 
-*Your child reads this science article (items 69 to 74, 81 and 84, and it comes up again in items 90, 101, 106, 112 and 125). Write the headings and the bold words darker, and draw the table where it appears.*
+*Your child reads this science article (items 71 and 73, and it comes up again in items 101, 106, 112 and 125). Write the headings and the bold words darker, and draw the table where it appears.*
 
 #### One Colony, Three Kinds of Bees
 
@@ -372,7 +371,7 @@ In late spring or early summer, a crowded colony may split in two. Workers raise
 
 ### The Bee Lady of Cedar Bend
 
-*A biography from the town newspaper, the Cedar Bend Courier. Your child reads it (items 75, 76 and 83, and it comes up again in item 123).*
+*A biography from the town newspaper, the Cedar Bend Courier. Your child reads it (items 75 and 76).*
 
 Ask anyone in Cedar Bend who knows the most about bees, and you will hear the same name: Opal Whitcomb.
 
@@ -406,7 +405,7 @@ My brother Walter has told people for years that I didn't cry that day. He was s
 
 ### Let the Roadsides Bloom
 
-*A letter that makes an argument. Your child reads it (items 77, 78, 80, 82 and 85, and it comes up again in items 87, 104, 106, 107, 109, 113, 126 and 130). Draw the bar graph under it.*
+*A letter that makes an argument. Your child reads it (item 78, and it comes up again in items 87, 106, 107, 109, 113 and 126). Draw the bar graph under it.*
 
 To the Cedar Bend Town Council:
 
@@ -430,7 +429,7 @@ The Millrace Garden Club
 
 ### Walking to Freedom
 
-*Your child reads this history article and its two short sources on English day 4 (items 140 to 151). Copy them in large type, and draw the timeline as a line with the five dates marked in order. The article is a secondary source. Its facts are real. The diary entry and the newspaper column were written for this check, in the style of 1956; they are not real documents.*
+*Your child reads this history article and its two short sources on English day 2 (items 140 to 149). Copy them in large type, and draw the timeline as a line with the five dates marked in order. The article is a secondary source. Its facts are real. The diary entry and the newspaper column were written for this check, in the style of 1956; they are not real documents.*
 
 In 1955, the city buses of Montgomery, Alabama, were segregated, which means Black and white riders were kept apart by law. White riders sat in the front. Black riders paid at the front door, then often had to get off and walk around to board through the back door. If the white section filled up, the driver could order Black riders to give up their seats. Yet most of the people who rode the buses were Black.
 
@@ -566,7 +565,7 @@ E. Each fish needs 2.5 gallons of water. There are 4 red fish for every 5 blue f
 
 ### The Road in the Way
 
-*English day 5, source 1. Your child reads this and the next three sources alone (items 184 to 193). The facts are real.*
+*English day 4, source 1. Your child reads this and the next three sources alone (items 184 to 193). The facts are real.*
 
 A highway connects people. It lets a family visit relatives three hundred miles away and brings oranges to towns where no orange tree could grow. For the animals that lived there before the pavement did, the same highway may be the most dangerous thing in the landscape.
 

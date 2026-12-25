@@ -111,7 +111,7 @@ const READY_DAYS = {
 } as const
 type ReadyTrack = keyof (typeof READY_DAYS)["grades"]
 /** Grades whose check ends with one more English day: new texts read alone and one piece written from them, as public tests ask. */
-export const ALONE_DAY: ReadonlySet<LevelId> = new Set<LevelId>(["g3", "g4", "g5", "g6", "g7"])
+export const ALONE_DAY: ReadonlySet<LevelId> = new Set<LevelId>(["g3", "g4", "g5"])
 const READY_MINUTES = 40
 /**
  * How long each day of the year-end check takes where it isn't about 40 minutes, as the level's guide says. One
@@ -125,8 +125,8 @@ const LONG_READY: Partial<
 	g3: { math: [30, 30, 60], english: [40, 40, 40, 80, 100] },
 	g4: { math: [30, 30, 60], english: [40, 40, 40, 80, 120] },
 	g5: { math: [30, 30, 60], english: [80, 80, 80, 80, 130] },
-	g6: { math: 80, english: [100, 100, 100, 100, 140] },
-	g7: { math: [50, 50, 80], english: [120, 120, 120, 120, 150], world: 60 },
+	g6: { math: 80, english: [100, 120, 120, 140] },
+	g7: { math: [50, 50, 80], english: [100, 120, 120, 150], world: 60 },
 	g8: { math: [50, 50, 80], english: [60, 60, 90, 150], world: 60 },
 }
 const readyMinutes = (level: LevelId, track: ReadyTrack, day: number): number => {
