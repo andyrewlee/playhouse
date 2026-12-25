@@ -8,7 +8,7 @@ The unit starts with eight cards and three jobs. Your child watches a wage fall 
 
 Some of this is painful: a factory fire, prison camps for innocent families, threats and bombings. The lessons say what happened plainly, and leave out graphic detail. Read each passage first.
 
-It takes about four weeks at one lesson a week, with three days of about 45 minutes each.
+It takes about four weeks at one lesson a week, with three days of about 45 minutes each. If your quiet time is half an hour, stop at the end of any step and go on from there tomorrow.
 
 ## Lessons at a glance
 

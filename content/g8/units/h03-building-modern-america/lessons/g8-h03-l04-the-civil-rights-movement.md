@@ -53,7 +53,7 @@ Explain that *Negro* was the respectful word at the time, and that we don't use 
 
 **Say:** "How many people can you carry in a morning? If 10,000 need to get to work, what happens to the rest? What else do you need, besides cars?"
 
-**Your child:** Finds 300 × 4 x 3 = 3,600, so 6,400 have to walk or share. Then lists gas, drivers, a timetable, money, insurance, someone to answer the phone. Tell them that the numbers of people and trips are invented for practice, but the 300 cars are real.
+**Your child:** Finds 300 × 4 × 3 = 3,600, so 6,400 have to walk or share. Then lists gas, drivers, a timetable, money, insurance, someone to answer the phone. Tell them that the numbers of people and trips are invented for practice, but the 300 cars are real.
 
 ### Step 3. Predict: how will the city push back? (6 min)
 
@@ -69,7 +69,7 @@ Explain that *Negro* was the respectful word at the time, and that we don't use 
 
 **Say:** "Walking hurts the bus company's income. Whom does the lawsuit push?"
 
-**Your child:** Sees that judges and bus owners are moved by different things. "So why do both?"
+**Your child:** Walking and driving are protest, and push the bus company. The court case and the letter are petitions: one pushes judges, the other the mayor. Registering is a voter's tool, and pushes anyone who needs votes. The dollar pays for the rest. "So why use more than one?"
 
 ### Step 5. Record: a who-did-what chart (7 min)
 

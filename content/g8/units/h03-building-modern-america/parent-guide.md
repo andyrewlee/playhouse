@@ -37,6 +37,8 @@ Think out loud: "Start with the cheapest. The first one says yes at 8, the secon
 - **"Falling prices are great."** They think as shoppers. Ask them to think as someone who owes money.
 - **"Then Rosa Parks sat down and it was fixed."** Short books tell it that way. Ask who drove everybody to work for a year.
 
+**Marking the writing on day 2.** You don't have to be a writer. Follow it with a pencil: underline the sentence that answers the question, circle each fact or number, and put a star where your child says what a fact shows. An answer, two circles and a star is good work. No star? Point to a circle and ask, "So what does that tell us?"
+
 ## Try it yourself
 
 1. A town has three grocery stores and two of them close. What will probably happen to prices, and to the pay of grocery clerks?

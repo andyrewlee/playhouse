@@ -61,8 +61,8 @@
     },
     {
       "id": "g8-h03-l02-c2",
-      "prompt": "Say: 'Prices double, but your aunt's pay stays the same. Her neighbor has a big house loan and pay that keeps up. How does each one do?'",
-      "lookFor": "The aunt can buy half as much. The neighbor's loan gets lighter, because the debt stays fixed while pay rises.",
+      "prompt": "Say: 'Prices double, but one woman's pay stays the same. Her neighbor has a big house loan and pay that keeps up. How does each one do?'",
+      "lookFor": "She can buy half as much. The neighbor's loan gets lighter, because the debt stays fixed while pay rises.",
       "ifNotYet": "Use the farmer's loan with real objects, once with falling prices and once with rising prices.",
       "standards": [
         "D2.Eco.12.6-8"

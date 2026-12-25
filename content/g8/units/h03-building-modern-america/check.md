@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Use two sittings of about 20 minutes, items 1 to 6 and then 7 to 12, in the week or so after lesson 4.
+Use two sittings of about 25 minutes, items 1 to 6 and then 7 to 12, or four short ones of three items, in the week or so after lesson 4.
 
 - Put the graph, cards and charts in a drawer. Leave blank paper and a pencil on the table.
 - Read each item aloud. Let your child see the ones with numbers in them, and don't hurry a silence.
