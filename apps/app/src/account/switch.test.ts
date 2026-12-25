@@ -5,12 +5,25 @@
 import { GlobalRegistrator } from "@happy-dom/global-registrator"
 import { afterAll, beforeEach, describe, expect, test } from "bun:test"
 import { Effect } from "effect"
+import type { FamilyClient } from "./Client"
 
 GlobalRegistrator.register({ url: "http://localhost/" })
 afterAll(() => GlobalRegistrator.unregister())
 
-const { accountLayer, accountNow, catchUp, openAccount, pretendAccount, sendWork, switchKid } =
-	await import("./Account")
+const {
+	accountLayer,
+	accountNow,
+	catchUp,
+	checkFamily,
+	disconnectAgent,
+	openAccount,
+	pretendAccount,
+	sendWork,
+	showVersion,
+	signOut,
+	switchKid,
+	updateKid,
+} = await import("./Account")
 const { keepDevice, newDevice, readDevice, STORED } = await import("./Device")
 const { ASIDE_KEY } = await import("./Aside")
 const { saveAttempts } = await import("../engine/mastery")
@@ -63,6 +76,8 @@ globalThis.fetch = (async (input: RequestInfo | URL, init?: RequestInit) => {
 	}
 	if (pathname === "/api/me") return Response.json({ person: family.person, mcp: "/mcp" })
 	if (pathname === "/api/family") return Response.json(family)
+	// what a page changes about the family is answered with the family
+	if (request.method !== "GET") return Response.json(family)
 	const id = pathname.split("/")[3]!
 	if (pathname.endsWith("/state")) {
 		return Response.json({ log: logOf(id) })
@@ -135,6 +150,30 @@ describe("changing which kid is taught", () => {
 		await run(sendWork.pipe(Effect.provide(accountLayer)))
 		expect(puts).toEqual([])
 		expect(readDevice()?.kid).toBe("ivy")
+	})
+
+	test("an answer that comes after another tab took up the other kid is not written over theirs", async () => {
+		const now = accountNow()
+		if (now._tag !== "SignedIn") throw new Error("signed out")
+		const asked: Record<string, Effect.Effect<unknown, never, FamilyClient>> = {
+			checkFamily: Effect.exit(checkFamily),
+			showVersion: Effect.exit(showVersion),
+			disconnectAgent: Effect.exit(disconnectAgent("one")),
+			updateKid: Effect.exit(updateKid("wren", { name: "Wrenna" })),
+			switchKid: Effect.exit(switchKid("wren")),
+			signOut: Effect.exit(signOut),
+		}
+		for (const [name, ask] of Object.entries(asked)) {
+			pretendAccount(now)
+			keepDevice({ ...now.device, kid: "ivy", sent: {} })
+			localStorage.setItem(STORED.log, JSON.stringify(logOf("ivy")))
+			localStorage.setItem(STORED.settings, "{}")
+			// the page starts again instead, so what asked never goes on
+			await run(ask.pipe(Effect.provide(accountLayer), Effect.timeout(200), Effect.asVoid))
+			expect([name, holds()]).toEqual([name, { work: "ivy", named: "ivy" }])
+			expect([name, localStorage.getItem(STORED.settings)]).toEqual([name, "{}"])
+			expect([name, signedOut]).toEqual([name, 0])
+		}
 	})
 
 	test("another person signing in here is shown nothing of the last family's", async () => {

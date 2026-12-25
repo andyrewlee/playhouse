@@ -1097,6 +1097,9 @@ export function subjectOf(
 	if (entry.key === "practice:english" || entry.key === "practice:lessons") return "english"
 	const habit = HABIT_SUBJECT[habitKind(entry.key)]
 	if (habit) return habit
+	// the days of a year-end check; those for science and history have both in them
+	const ready = /^\w+-ready-(math|english):/.exec(entry.key)?.[1]
+	if (ready) return ready as "math" | "english"
 	const strand = strandOf(entry.key.split(":")[0]!)
 	if (strand === "math" || strand === "science" || strand === "history") return strand
 	if (strand === "literacy") return "english"
@@ -1107,6 +1110,7 @@ const HABIT_SUBJECT: Readonly<Record<string, SubjectId>> = {
 	book: "english",
 	mix: "math",
 	write: "english",
+	letters: "english",
 	"own-reading": "english",
 	"read-aloud": "english",
 	song: "arts",

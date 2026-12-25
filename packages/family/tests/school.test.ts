@@ -2,7 +2,16 @@
 import { describe, expect, test } from "bun:test"
 import built from "@playhouse/content/course.json"
 import type { Course } from "@playhouse/curriculum"
-import { againFor, daysOffFor, markFor, planFor, recordsFor, type SchoolKid } from "../src/school"
+import { lessonLetters } from "@playhouse/curriculum/seeds"
+import {
+	againFor,
+	daysOffFor,
+	levelsReviewed,
+	markFor,
+	planFor,
+	recordsFor,
+	type SchoolKid,
+} from "../src/school"
 
 const course = built as unknown as Course
 const now = new Date("2026-09-08T14:00:00Z")
@@ -24,6 +33,19 @@ interface Plan {
 const plan = (k: SchoolKid, day?: string) => planFor(course, k, app, now, day) as Plan
 
 describe("a kid's school day for an agent", () => {
+	test("whole levels are read only where letters are taught, however many the kid has been through", () => {
+		const attempts = ["k2-u01-l02", "k3-f01-l01", "g1-m01-l01", "g4-m01-l01"].map((skill_id) => ({
+			skill_id,
+			timestamp: "2026-09-01T14:00:00Z",
+		}))
+		expect(levelsReviewed({ ...kid({ attempts }), level: "g5" })).toEqual([])
+		expect(levelsReviewed({ ...kid({ attempts }), level: "k3" })).toEqual(["k2", "k3"])
+		const taught = course.levels.filter((l) =>
+			l.units.some((u) => u.lessons.some((x) => lessonLetters(x).length > 0)),
+		)
+		expect(taught.map((l) => l.id)).toEqual(["k1", "k2", "k3"])
+	})
+
 	test("the plan names today's work, and marking it done ticks it without adding more", () => {
 		const before = plan(kid())
 		const math = before.today.find((b) => b.key.startsWith("g3-m01"))!

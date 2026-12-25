@@ -149,8 +149,12 @@ export const weeklyLevelsOf = (kid: SchoolKid): { english: LevelId; math: LevelI
 	return { english, math: catchUp?.math ? kid.level : math }
 }
 
-/** The levels whose screens the plan has to read: letters met in an earlier level are reviewed in this one. */
+/**
+ * The levels whose screens the plan has to read: letters met in an earlier level are reviewed in this one.
+ * Letters are taught up to Kindergarten, so a grade needs none: each level is megabytes to read.
+ */
 export const levelsReviewed = (kid: SchoolKid): LevelId[] => {
+	if (LEVEL_IDS.indexOf(kid.level) > LEVEL_IDS.indexOf("k3")) return []
 	const below = LEVEL_IDS.slice(0, LEVEL_IDS.indexOf(kid.level))
 	const tried = new Set(keptOf(kid).map((a) => a.skill_id.split("-")[0]))
 	const met = below.filter((level) => tried.has(level))

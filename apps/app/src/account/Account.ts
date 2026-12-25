@@ -447,12 +447,21 @@ const signedIn = Effect.suspend(() => {
 	const device = deviceNow()
 	return device ? Effect.succeed(device) : Effect.die(new Error("Nobody is signed in."))
 })
+/**
+ * Goes on only while this tab's kid is still the one in this browser's storage. Asked before what a page
+ * asks for is begun, and again once the server has answered: kept after another tab took up another kid,
+ * the answer would put this kid's name on the other's work. This page starts again instead.
+ */
+const stillOurs = Effect.suspend(() =>
+	elsewhere() ? Effect.andThen(reload, Effect.never) : Effect.void,
+)
 
 /** Asks the server about the family now, as the Connect page does for agents just connected. */
 export const checkFamily = Effect.gen(function* () {
 	if (deviceNow() === null) return
 	const client = yield* FamilyClient
 	const family = yield* client.family()
+	yield* stillOurs
 	settle({ ...(yield* signedIn), family })
 })
 
@@ -463,6 +472,7 @@ export const addKid = (kid: typeof NewKid.Type) =>
 		const device = yield* signedIn
 		const known = new Set(device.family.kids.map((k) => k.id))
 		const family = yield* client.addKid({ payload: kid })
+		yield* stillOurs
 		const added = family.kids.find((k) => !known.has(k.id))?.id ?? null
 		if (device.kid !== null) return settle({ ...device, family })
 		yield* activate({ ...device, family }, added, false)
@@ -477,6 +487,7 @@ export const updateKid = (id: string, change: typeof KidChange.Type) =>
 	Effect.gen(function* () {
 		const client = yield* FamilyClient
 		const family = yield* client.updateKid({ params: { kid: id }, payload: change })
+		yield* stillOurs
 		const device = yield* signedIn
 		settle({ ...device, family })
 		if (id === device.kid) nameKid({ ...device, family })
@@ -491,6 +502,7 @@ export const removeKid = (id: string) =>
 	Effect.gen(function* () {
 		const client = yield* FamilyClient
 		const family = yield* client.removeKid({ params: { kid: id } })
+		yield* stillOurs
 		const device = yield* signedIn
 		if (id !== device.kid) return settle({ ...device, family })
 		yield* activate({ ...device, family }, pickKid(family, null), true)
@@ -511,9 +523,11 @@ export const giveAside = (id: string) =>
 				payload: { value: value as Schema.Json },
 			})
 		dropAside()
+		yield* stillOurs
 		settle(yield* signedIn)
 		if (id !== device.kid) return
-		const taken = yield* takeUp(yield* signedIn)
+		const taken = yield* takeUp(yield* signedIn, () => !elsewhere())
+		yield* stillOurs
 		settle(taken.device)
 		yield* reload
 	})
@@ -529,7 +543,9 @@ export const switchKid = (id: string) =>
 	Effect.gen(function* () {
 		const name = (yield* signedIn).family.kids.find((k) => k.id === id)?.name
 		coverWith(name ? `Getting ${name}'s day ready...` : "Getting ready...")
+		yield* stillOurs
 		yield* sendHere(yield* signedIn)
+		yield* stillOurs
 		yield* activate(yield* signedIn, id, true)
 		yield* Effect.sync(() => {
 			// "Hand to child" may have been pressed meanwhile: a child who has the device gets their own page
@@ -543,7 +559,8 @@ export const switchKid = (id: string) =>
 
 /** The course as it now is for this kid, after a change made on this page. */
 export const showVersion = Effect.gen(function* () {
-	const latest = yield* version(yield* signedIn)
+	const latest = yield* version(yield* signedIn, () => !elsewhere())
+	yield* stillOurs
 	settle(latest.device)
 	if (latest.moved) yield* reload
 })
@@ -559,6 +576,7 @@ export const disconnectAgent = (agent: string) =>
 	Effect.gen(function* () {
 		const client = yield* FamilyClient
 		const family = yield* client.disconnect({ params: { agent } })
+		yield* stillOurs
 		settle({ ...(yield* signedIn), family })
 	})
 
@@ -568,6 +586,7 @@ const startAgain = Effect.sync(() => location.assign("./"))
 const leave = (which: "signOut" | "signOutEverywhere") =>
 	Effect.gen(function* () {
 		const client = yield* FamilyClient
+		yield* stillOurs
 		yield* sendHere(yield* signedIn)
 		yield* client[which]
 		yield* Effect.sync(forgetKid)
