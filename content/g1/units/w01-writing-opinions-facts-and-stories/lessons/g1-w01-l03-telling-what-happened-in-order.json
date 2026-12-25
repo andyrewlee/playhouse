@@ -51,7 +51,7 @@
     "worksheets": [
       {
         "title": "Telling what happened, in order",
-        "instructions_parent": "Read each item aloud. Your child writes 1, 2, 3 (or 4) in the blanks to put sentences in order, circles or fills in the time words, says 5 out loud, and writes on the lines. Help with spelling if they ask.",
+        "instructions_parent": "Read each item aloud. Your child writes 1, 2, 3 (or 4) in the blanks to put sentences in order, circles or fills in the time words, says 5 and 7 out loud, and writes on the lines. Help with spelling if they ask.",
         "items": [
           {"type": "problem", "text": "Yuki is telling about bath time. Put these in order. Write 1, 2 and 3.\n___ I got in the bath.\n___ I dried off with a towel.\n___ I filled the tub with water.", "answer": "none"},
           {"type": "choice", "text": "Which word tells when?", "choices": ["next", "dog", "blue"]},
@@ -59,7 +59,7 @@
           {"type": "choice", "text": "Lucia wrote about a day at the beach. Which is the better ending?", "choices": ["(a) \"That was my best day at the beach!\"", "(b) \"First, I went to the beach.\""]},
           {"type": "oral", "text": "Tell two things that happened yesterday, in order, using two time words."},
           {"type": "problem", "text": "Kofi planted a bean seed in a cup. Number these from 1 to 4.\n___ Then I covered it with dirt.\n___ First, I dug a little hole.\n___ Finally, I gave it water.\n___ Next, I dropped in a seed.", "answer": "none"},
-          {"type": "problem", "text": "Add a detail to make this sentence more interesting: \"I ate lunch.\"", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Add a detail to make this sentence more interesting: \"I ate lunch.\""},
           {"type": "problem", "text": "Write a true story about one time something happened. Tell at least three events in order, use time words and write an ending.", "answer": "lines", "lines": 5}
         ]
       }

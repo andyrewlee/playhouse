@@ -59,17 +59,17 @@
     "worksheets": [
       {
         "title": "Using text features to find facts",
-        "instructions_parent": "Have the Caring for a Dog mini-book and the Pet Care app page you made on day 1. Read each item aloud. Your child shows you which feature they used (contents, heading, glossary or icon), then writes the answer or tells you. For 10 they add a page to the mini-book.",
+        "instructions_parent": "Have the Caring for a Dog mini-book and the Pet Care app page you made on day 1. Read each item aloud. Your child shows you which feature they used (contents, heading, glossary or icon), then writes for 1, 2, 4, 7 and 8 and answers the others out loud, and you tick Done. For 10 they add a page to the mini-book.",
         "items": [
           {"type": "problem", "text": "What is the title of the book?", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Omar wants to know how to exercise his new puppy. What page should he turn to?", "answer": "box", "box_width": 1.6},
-          {"type": "problem", "text": "Ingrid's dog needs shots to keep it from getting sick. Which heading tells about shots?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Ingrid's dog needs shots to keep it from getting sick. Which heading tells about shots?"},
           {"type": "problem", "text": "What do dogs need every day, besides food?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Name two ways to give a dog exercise.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "What does grooming mean? Where did you look?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Name two ways to give a dog exercise."},
+          {"type": "oral", "text": "What does grooming mean? Where did you look?"},
           {"type": "problem", "text": "Which glossary word means a strap that clips to a collar?", "answer": "box", "box_width": 1.6},
           {"type": "problem", "text": "On the app page, which icon stands for Walks?", "answer": "box", "box_width": 1.6},
-          {"type": "problem", "text": "Thandi is using the Pet Care app and wants to know what to feed her dog. Where should she tap?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Thandi is using the Pet Care app and wants to know what to feed her dog. Where should she tap?"},
           {"type": "oral", "text": "Kwame's dog sleeps most of the day. Make a new heading and page called Sleeping, and add it to the contents."}
         ]
       }

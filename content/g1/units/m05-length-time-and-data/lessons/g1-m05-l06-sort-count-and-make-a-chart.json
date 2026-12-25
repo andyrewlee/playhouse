@@ -48,7 +48,7 @@
     "worksheets": [
       {
         "title": "Sort, count and make a chart",
-        "instructions_parent": "First ask your family question (such as \"Which fruit do you like best?\") to at least 6 people, stuffed animals included; your child makes tally marks in the table at the bottom. Then read 1 to 8 aloud; your child answers about the chart at the top.",
+        "instructions_parent": "First ask your family question (such as \"Which fruit do you like best?\") to at least 6 people, stuffed animals included; your child makes tally marks in the table at the end. Then read 1 to 8 aloud; your child answers about the chart at the top.",
         "items": [
           {"type": "info", "text": "Omar asked 9 people at his cousin's birthday party. Each picture is one person.", "visual": {"kind": "picture-graph", "labels": ["Apples", "Bananas", "Pears"], "values": [4, 3, 2], "each": 1, "title": "Which fruit do you like best?"}},
           {"type": "problem", "text": "How many people chose apples?", "answer": "box"},
@@ -59,7 +59,7 @@
           {"type": "problem", "text": "How many people answered in all?", "answer": "box"},
           {"type": "problem", "text": "Ingrid counted 7 birds at the bird feeder. Draw tally marks for 7.", "answer": "space", "space": 0.8},
           {"type": "problem", "text": "Ingrid asked 10 friends to pick cats, dogs or fish. 5 picked cats and 3 picked dogs. The rest picked fish. How many picked fish?", "answer": "box"},
-          {"type": "info", "title": "Our family question", "visual": {"kind": "table", "rows": [["Answer", "Tally", "How many"], ["", "", ""], ["", "", ""], ["", "", ""]], "min_cell": 1.8}}
+          {"type": "info", "title": "Our family question", "visual": {"kind": "table", "rows": [["Answer", "Tally", "How many"], ["", "", ""], ["", "", ""], ["", "", ""]], "min_cell": 1.8, "cell_height": 0.6}}
         ]
       }
     ]

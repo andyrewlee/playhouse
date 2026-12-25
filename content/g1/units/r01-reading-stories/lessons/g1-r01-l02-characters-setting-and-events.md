@@ -13,7 +13,7 @@ In kindergarten your child named the characters and the setting. Now they descri
 About 12 minutes.
 
 - Read The Blanket Fort yourself once.
-- Draw the three pictures the story describes on three sheets of paper. Stick figures are fine, but include every detail listed: the soccer ball and sneakers, the bunny, the brown tail, the sun out the window.
+- Print this lesson's page in color and cut apart the three pictures on its first sheet. If you can't print, draw the pictures described under the story. Stick figures are fine, but include every detail listed: the soccer ball and sneakers, the bunny, the brown tail, the sun out the window.
 - Label three more sheets Characters, Setting and Big events. Draw a line across the Setting sheet and write Where on the top half and When on the bottom.
 - Have sticky notes, a pencil and a picture book from your shelf ready.
 
@@ -31,7 +31,7 @@ About 12 minutes.
 
 On Sunday afternoon, rain drummed on the window. Leo pressed his nose to the glass and sighed. "No park today," he said.
 
-*Picture 1: Leo stands at a rainy window. A soccer ball and his sneakers sit by the door. His little sister Ivy sits on the rug, hugging a stuffed bunny.*
+*(Picture 1)*
 
 Ivy tugged his sleeve. "Let's build a fort!"
 
@@ -41,7 +41,7 @@ They crawled inside. It was dim and cozy. Leo read the book out loud, and Ivy he
 
 Then, WHOOSH! The blanket slid down on top of them. Something wiggly was under the blanket too.
 
-*Picture 2: The blanket lies in a heap. Two arms, a flashlight and a wagging brown tail poke out.*
+*(Picture 2)*
 
 "Biscuit!" Ivy giggled. Their puppy had pushed his way in and pulled the blanket down.
 
@@ -49,9 +49,17 @@ Leo laughed. "Biscuit wants to be in the fort too."
 
 So they built the fort again. This time they made it bigger, with room for three.
 
-*Picture 3: The fort stands again. Leo, Ivy and Biscuit peek out of the front. Out the window, the rain has stopped and the sun is shining.*
+*(Picture 3)*
 
 When the rain stopped, nobody wanted to leave.
+
+### The pictures
+
+These are on the first printed sheet.
+
+- **Picture 1:** Leo stands at a rainy window. A soccer ball and his sneakers sit by the door. His little sister Ivy sits on the rug, hugging a stuffed bunny.
+- **Picture 2:** The blanket lies in a heap. Two arms, a flashlight and a wagging brown tail poke out.
+- **Picture 3:** The fort stands again. Leo, Ivy and Biscuit peek out of the front. Out the window, the rain has stopped and the sun is shining.
 
 ## Day 1: Teach
 
@@ -65,7 +73,7 @@ When the rain stopped, nobody wanted to leave.
 
 ### Step 2. Read: The Blanket Fort, pictures in their places (5 min)
 
-**Do:** Read the story aloud while your child follows. Hold up each picture where its note comes in the text, and give them a few seconds to look before you go on.
+**Do:** Read the story aloud while your child follows. Hold up each picture where its number comes in the text, and give them a few seconds to look before you go on.
 
 **Say:** "Here's the second picture. What is that sticking out of the blanket?"
 

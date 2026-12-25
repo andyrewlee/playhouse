@@ -48,15 +48,15 @@
     "worksheets": [
       {
         "title": "Saving for something",
-        "instructions_parent": "Read each question aloud. Let your child use coins for 4. In 7, any opinion is fine if there is a reason for it.",
+        "instructions_parent": "Read each question aloud. Your child writes for 2 and 4, draws for 5 and answers 1, 3, 6 and 7 out loud, and you tick Done. Let your child use coins for 4. In 7, any opinion is fine if there is a reason for it.",
         "items": [
-          { "type": "problem", "text": "What does it mean to save money?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "What does it mean to save money?" },
           { "type": "problem", "text": "Give two different reasons why people save.", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Ana gets 1 coin and saves it. What does she give up today? What could she get later?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "A ball costs 5 coins. You earn 1 coin a day, and you save them all. How many days will it take?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "Ana gets 1 coin and saves it. What does she give up today? What could she get later?" },
+          { "type": "problem", "text": "A ball costs 5 coins. You earn 1 coin a day, and you save them all. How many days will it take?", "answer": "box" },
           { "type": "problem", "text": "Draw something that you'd like to save for. Draw one thing that you'd give up to get it.", "answer": "space", "space": 1.8 },
-          { "type": "problem", "text": "Mr. Lee doesn't want to buy anything at all. He still puts some money away each week. Why might he do that?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Dev saved for weeks. Now he has enough for the kite, and he buys it. Leo says, \"You should never spend it!\" What do you think? Why?", "answer": "lines", "lines": 2 }
+          { "type": "oral", "text": "Mr. Lee doesn't want to buy anything at all. He still puts some money away each week. Why might he do that?" },
+          { "type": "oral", "text": "Dev saved for weeks. Now he has enough for the kite, and he buys it. Leo says, \"You should never spend it!\" What do you think? Why?" }
         ]
       }
     ]

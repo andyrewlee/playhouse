@@ -49,15 +49,15 @@
     "worksheets": [
       {
         "title": "A river in the desert",
-        "instructions_parent": "Read each question aloud. In 5, ask your child why they put the village there. Look for a reason that uses the river.",
+        "instructions_parent": "Read each question aloud. Your child writes for 1 and 6, draws for 5 and answers 2, 3, 4 and 7 out loud, and you tick Done. In 5, ask your child why they put the village there. Look for a reason that uses the river.",
         "items": [
           { "type": "problem", "text": "What is the name of the great river in Egypt?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "What did the river do every summer, long ago?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "What did the water leave on the fields? Why were farmers glad?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Why did hardly anyone live in the Red Land?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "What did the river do every summer, long ago?" },
+          { "type": "oral", "text": "What did the water leave on the fields? Why were farmers glad?" },
+          { "type": "oral", "text": "Why did hardly anyone live in the Red Land?" },
           { "type": "problem", "text": "Draw the Nile with fields and desert. Put a village in a good place.", "answer": "space", "space": 1.9 },
           { "type": "problem", "text": "Tell one way that life by the Nile is the same today, and one way it is different.", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "One year, long ago, the flood was very small. What do you think happened to the people that year? Why?", "answer": "lines", "lines": 2 }
+          { "type": "oral", "text": "One year, long ago, the flood was very small. What do you think happened to the people that year? Why?" }
         ]
       }
     ]

@@ -47,15 +47,15 @@
     "worksheets": [
       {
         "title": "Choosing has a cost",
-        "instructions_parent": "Read each question aloud. Give your child time to think, and ask, \"What makes you say that?\" In 3 and 6, many answers can be right.",
+        "instructions_parent": "Read each question aloud. Your child writes for 2 and 3, draws for 5 and answers 1, 6 and 7 out loud, and you tick Done. Give your child time to think, and ask, \"What makes you say that?\" In 3 and 6, many answers can be right.",
         "items": [
-          { "type": "problem", "text": "What does it mean that a choice has a cost, even when it's free?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "What does it mean that a choice has a cost, even when it's free?" },
           { "type": "problem", "text": "Omar had two tickets left and picked the goats. What did he give up?", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "Name one good thing about having a dog, and one cost of having one.", "answer": "lines", "lines": 2 },
           { "type": "choice", "text": "Lin can go to a party or to the lake with Grandpa on Sunday. She wants both. She picks the lake. What did it cost her?", "choices": ["the lake", "the party", "nothing"] },
           { "type": "problem", "text": "Draw a choice that you made this week. Show what you got and what you gave up.", "answer": "space", "space": 1.9 },
-          { "type": "problem", "text": "A store gives away a free drum. What could it cost the family that takes it home?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Ravi and Bea both have an hour. Ravi reads, and Bea climbs a tree. Did one of them choose wrong? Why?", "answer": "lines", "lines": 2 }
+          { "type": "oral", "text": "A store gives away a free drum. What could it cost the family that takes it home?" },
+          { "type": "oral", "text": "Ravi and Bea both have an hour. Ravi reads, and Bea climbs a tree. Did one of them choose wrong? Why?" }
         ]
       }
     ]

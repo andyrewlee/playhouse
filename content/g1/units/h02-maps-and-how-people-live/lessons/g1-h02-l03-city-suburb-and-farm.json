@@ -49,15 +49,15 @@
     "worksheets": [
       {
         "title": "City, suburb and farm",
-        "instructions_parent": "Read each question aloud. In 5, ask your child to tell you what is traveling each way, and why.",
+        "instructions_parent": "Read each question aloud. Your child writes for 3 and 6, draws for 5 and answers 1, 2, 4 and 7 out loud, and you tick Done. In 5, ask your child to tell you what is traveling each way, and why.",
         "items": [
-          { "type": "problem", "text": "What is a suburb?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "How might a farm child get an egg? How might a city child get one?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "What is a suburb?" },
+          { "type": "oral", "text": "How might a farm child get an egg? How might a city child get one?" },
           { "type": "problem", "text": "Name something that a farm family has to get from far away.", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Why is it easier to walk to a shop in a city than on a farm?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "Why is it easier to walk to a shop in a city than on a farm?" },
           { "type": "problem", "text": "Draw a city and a farm with a road between them. Show one thing going each way.", "answer": "space", "space": 1.9 },
           { "type": "problem", "text": "A big snowstorm stops all the trucks for a week. What could go wrong in the city?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Nell says, \"Farm families grow all they need, so they don't need cities.\" What would you tell her?", "answer": "lines", "lines": 2 }
+          { "type": "oral", "text": "Nell says, \"Farm families grow all they need, so they don't need cities.\" What would you tell her?" }
         ]
       }
     ]

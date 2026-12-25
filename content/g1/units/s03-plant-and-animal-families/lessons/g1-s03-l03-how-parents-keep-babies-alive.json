@@ -52,14 +52,14 @@
     "worksheets": [
       {
         "title": "How parents keep babies alive",
-        "instructions_parent": "Read each question aloud. In 5, ask what each animal is doing. In 6, talk it over until your child has a safe answer and a reason.",
+        "instructions_parent": "Read each question aloud. Your child writes for 2 and 7, draws for 5 and answers 1, 3, 4 and 6 out loud, and you tick Done. In 5, ask what each animal is doing. In 6, talk it over until your child has a safe answer and a reason.",
         "items": [
           { "type": "oral", "text": "Tell three things that animal parents do to keep babies alive." },
           { "type": "problem", "text": "A baby bird opens its mouth wide and cheeps. What is it telling its parent?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Baby crocodiles call from inside their eggs. What does their mother do?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Why is it good for ducklings to stay close to their mother?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "Baby crocodiles call from inside their eggs. What does their mother do?" },
+          { "type": "oral", "text": "Why is it good for ducklings to stay close to their mother?" },
           { "type": "problem", "text": "Draw a baby animal and its parent. Show what each one is doing to help the baby live.", "answer": "space", "space": 1.8 },
-          { "type": "problem", "text": "You find a fawn lying still in the grass, all alone. It isn't hurt. What should you do? Why?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "You find a fawn lying still in the grass, all alone. It isn't hurt. What should you do? Why?" },
           { "type": "problem", "text": "A mother seal comes back to a beach full of pups. They all look alike to you. How might she find hers?", "answer": "lines", "lines": 1 }
         ]
       }

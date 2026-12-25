@@ -48,15 +48,15 @@
     "worksheets": [
       {
         "title": "Jobs and earning",
-        "instructions_parent": "Read each question aloud. In 4 and 5, look for something the worker knows or has learned to do, not only \"works hard\".",
+        "instructions_parent": "Read each question aloud. Your child writes for 3 and 4, draws for 5 and answers 1, 2, 6 and 7 out loud, and you tick Done. In 4 and 5, look for something the worker knows or has learned to do, not only \"works hard\".",
         "items": [
-          { "type": "problem", "text": "What is the difference between a good and a service?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Is a haircut a good or a service? How do you know?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "What is the difference between a good and a service?" },
+          { "type": "oral", "text": "Is a haircut a good or a service? How do you know?" },
           { "type": "problem", "text": "Name two different ways that people earn money.", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "What did the piano tuner have to know, or be able to do?", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "Draw someone doing a job. Write one skill they need.", "answer": "space", "space": 1.8 },
-          { "type": "problem", "text": "Jo bakes bread and sells it at a stall. Sam drives a bus for the city. How does each one earn money?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Mina says, \"Anyone can be a cook. You don't have to learn anything.\" What would you tell her?", "answer": "lines", "lines": 2 }
+          { "type": "oral", "text": "Jo bakes bread and sells it at a stall. Sam drives a bus for the city. How does each one earn money?" },
+          { "type": "oral", "text": "Mina says, \"Anyone can be a cook. You don't have to learn anything.\" What would you tell her?" }
         ]
       }
     ]

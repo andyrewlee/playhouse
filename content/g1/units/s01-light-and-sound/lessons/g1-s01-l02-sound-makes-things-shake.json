@@ -50,13 +50,13 @@
     "worksheets": [
       {
         "title": "Sound makes things shake",
-        "instructions_parent": "Read each question aloud. Put the bowl out of sight first. Your child may write, draw or tell you. In 4, ask what the water is doing.",
+        "instructions_parent": "Read each question aloud. Your child writes for 6 and 7, draws for 4 and answers 1 and 5 out loud, and you tick Done. Put the bowl out of sight first. In 4, ask what the water is doing.",
         "items": [
-          { "type": "problem", "text": "Can a sound move a thing without touching it? How do you know?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "Can a sound move a thing without touching it? How do you know?" },
           { "type": "choice", "text": "Which makes the rice hop higher?", "choices": ["a soft tap on the pan", "a loud bang on the pan"] },
           { "type": "choice", "text": "Leo bangs a pan next to the bowl, then bangs it just as hard from across the room. When will the rice hop more?", "choices": ["when he is next to the bowl", "when he is across the room"] },
           { "type": "problem", "text": "Draw a drum, a cup of water next to it, and what the water does when the drum goes BOOM.", "answer": "space", "space": 1.5 },
-          { "type": "problem", "text": "In your ear is a thin, tight skin called the eardrum. What does sound do to it?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "In your ear is a thin, tight skin called the eardrum. What does sound do to it?" },
           { "type": "problem", "text": "A jet flies over the house, and the windows rattle. Nothing touched them. What made them shake?", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "Evelyn can't hear much, but she can tell when a drum plays. How?", "answer": "lines", "lines": 1 }
         ]

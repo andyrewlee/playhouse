@@ -55,13 +55,13 @@
         "instructions_parent": "Your child reads Rain Day aloud first. Then they read each sentence. If a word is silly, they cross it out and write the word that makes sense in the box; if the sentence makes sense, they put a check in the box.",
         "items": [
           {"type": "passage", "part": "Rain Day"},
-          {"type": "problem", "text": "The fish swims in the pond.", "answer": "box"},
-          {"type": "problem", "text": "Hamid's cat sat on his hat.", "answer": "box"},
-          {"type": "problem", "text": "Elif rode her bake up the hill.", "answer": "box"},
-          {"type": "problem", "text": "Bess got in the bat and held the sail.", "answer": "box"},
-          {"type": "problem", "text": "At the picnic, Tomas ate the grapes.", "answer": "box"},
-          {"type": "problem", "text": "The whale has a big fan.", "answer": "box"},
-          {"type": "problem", "text": "The seal is eating a dish.", "answer": "box"},
+          {"type": "problem", "text": "The fish swims in the pond.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Hamid's cat sat on his hat.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Elif rode her bake up the hill.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "Bess got in the bat and held the sail.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "At the picnic, Tomas ate the grapes.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "The whale has a big fan.", "answer": "box", "box_width": 1.8},
+          {"type": "problem", "text": "The seal is eating a dish.", "answer": "box", "box_width": 1.8},
           {"type": "oral", "text": "Read: \"Mom put the cake in the pan.\" Cover cake. \"What word makes sense? Now check the letters.\""}
         ]
       }

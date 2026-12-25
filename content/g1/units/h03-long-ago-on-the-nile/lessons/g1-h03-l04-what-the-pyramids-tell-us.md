@@ -149,7 +149,7 @@ Put the bag, the slips and the photo away. Read the questions aloud. "We can't t
 3. What can we learn from a skeleton with a broken arm that healed?
 4. What did Merer's crew carry? Where did they take it?
 5. You dig up a doll, a tiny shoe and a bowl. Write one thing you know and one thing you're guessing.
-6. Write a question about the pyramid that Merer's book can't answer. What could help us to answer it?
+6. Think of a question about the pyramid that Merer's book can't answer. What could help us to answer it?
 7. Draw three things from your home that would tell people about your family in 1,000 years. Label what each one says.
 
 **Answer key:** 1. A tomb for a king, Khufu. 2. They were given a lot of food, and there were many of them. 3. Such as they did risky work, and someone took care of them. 4. Stone, to the Great Pyramid. 5. Know: people here had a doll, a shoe and a bowl. Guess: a small child lived here. 6. Such as "How did the stones get to the top?"; tools, ramps or marks that diggers find. 7. Any three with a reason for each.

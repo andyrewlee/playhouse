@@ -52,7 +52,7 @@
     "worksheets": [
       {
         "title": "Informative writing: teaching facts",
-        "instructions_parent": "Read each item aloud. Your child circles the answer, says 5 out loud while you tick Done, and writes on the lines. Help with spelling if they ask; the facts and the order matter most.",
+        "instructions_parent": "Read each item aloud. Your child circles the answer, says 5 and 7 out loud while you tick Done, and writes on the lines. Help with spelling if they ask; the facts and the order matter most.",
         "items": [
           {"type": "choice", "text": "Fact or opinion?\n\"Apples grow on trees.\"", "choices": ["Fact", "Opinion"]},
           {"type": "choice", "text": "Fact or opinion?\n\"Green apples taste the best.\"", "choices": ["Fact", "Opinion"]},
@@ -60,7 +60,7 @@
           {"type": "choice", "text": "Nia is making a poster all about frogs. Which fact belongs on it?", "choices": ["(a) \"Frogs can jump.\"", "(b) \"My bike is red.\""]},
           {"type": "oral", "text": "Tell three facts about your home or a pet, out loud."},
           {"type": "problem", "text": "Omar's family just got a goldfish. Write a first sentence for Omar's piece all about fish.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Write a closing sentence for a fact card all about cats, to hang up at the animal shelter.", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Say a closing sentence for a fact card all about cats, to hang up at the animal shelter."},
           {"type": "problem", "text": "Write an informative piece of four or five sentences about a topic you know well: name the topic, give some facts, and write a closing.", "answer": "lines", "lines": 5}
         ]
       }

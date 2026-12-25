@@ -49,15 +49,15 @@
     "worksheets": [
       {
         "title": "The sun's daily path",
-        "instructions_parent": "Read each question aloud. In 4, ask your child why the shadow goes where they drew it, and why it is that long.",
+        "instructions_parent": "Read each question aloud. Your child writes for 2 and 5, draws for 4 and answers 6 and 7 out loud, and you tick Done. In 4, ask your child why the shadow goes where they drew it, and why it is that long.",
         "items": [
           { "type": "choice", "text": "When is your shadow long?", "choices": ["early in the morning", "in the middle of the day"] },
           { "type": "problem", "text": "The sun is behind you. Where is your shadow?", "answer": "lines", "lines": 1 },
           { "type": "choice", "text": "Where does the sun come up?", "choices": ["in the east", "in the west", "straight over your head"] },
           { "type": "problem", "text": "Draw a tree with the sun low on one side. Now draw the tree's shadow.", "answer": "space", "space": 1.6 },
           { "type": "problem", "text": "Dana traced her shadow three times in one day. One tracing was very short. What time of day was it?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "It's a sunny morning, and you want to have a picnic in the shade of a wall at the end of the day. Will the shade be in the same place then? Why?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "What will the sun do tomorrow? How can you be so sure?", "answer": "lines", "lines": 2 }
+          { "type": "oral", "text": "It's a sunny morning, and you want to have a picnic in the shade of a wall at the end of the day. Will the shade be in the same place then? Why?" },
+          { "type": "oral", "text": "What will the sun do tomorrow? How can you be so sure?" }
         ]
       }
     ]

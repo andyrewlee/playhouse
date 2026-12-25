@@ -50,14 +50,14 @@
     "worksheets": [
       {
         "title": "Pictures that are words",
-        "instructions_parent": "Read each question aloud. In 5, read out the label as often as your child likes. In 7, any picture is fine if there is a reason for it.",
+        "instructions_parent": "Read each question aloud. Your child writes for 2 and 5, draws for 7 and answers 3, 4 and 6 out loud, and you tick Done. In 5, read out the label as often as your child likes. In 7, any picture is fine if there is a reason for it.",
         "items": [
           { "type": "choice", "text": "What did many of the Egyptian picture signs stand for?", "choices": ["sounds", "only animals", "nothing"] },
           { "type": "problem", "text": "What is a source?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "The Rosetta Stone had three kinds of writing. Why did that help people?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "What are three questions to ask any old thing?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "The Rosetta Stone had three kinds of writing. Why did that help people?" },
+          { "type": "oral", "text": "What are three questions to ask any old thing?" },
           { "type": "problem", "text": "A cup says on the bottom: \"Made by Rosa Diaz, Texas, 1962.\" Who made it? When? Where?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "You find a letter with no date. It says, \"We rode to town in the wagon, since no one here has a car yet.\" Is it from last week or from long ago? What is your clue?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "You find a letter with no date. It says, \"We rode to town in the wagon, since no one here has a car yet.\" Is it from last week or from long ago? What is your clue?" },
           { "type": "problem", "text": "Make up a sign for the sound at the start of your name. Draw it, and tell why you chose that picture.", "answer": "space", "space": 1.6 }
         ]
       }

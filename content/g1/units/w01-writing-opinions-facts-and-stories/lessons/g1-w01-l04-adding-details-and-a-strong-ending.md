@@ -93,7 +93,7 @@ Your child works the printed page. Read each item aloud.
 3. Add a detail that tells where: "We played tag ___."
 4. Add a detail that tells how you felt: "When the balloon popped at Bilal's party, I ___."
 5. Which ending is stronger? (a) "The end." or (b) "I can't wait to go back to the lake!"
-6. Ines wrote "I went to the zoo." Grandpa read it and asked, "What animal did you see?" Write a new sentence for Ines that answers the question.
+6. Ines wrote "I went to the zoo." Grandpa read it and asked, "What animal did you see?" Say a new sentence for Ines that answers the question.
 7. Arjun wrote this story but forgot the ending. Write one: "First, I found a caterpillar on a leaf. Next, I watched it munch and munch. Then I carried the leaf back to the bush."
 8. Take your story from lesson 3 (or a new true story). Ask a grown-up to ask you two questions about it, add two details that answer them, and write a strong ending.
 

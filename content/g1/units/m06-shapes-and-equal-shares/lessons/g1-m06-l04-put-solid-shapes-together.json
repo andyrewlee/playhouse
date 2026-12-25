@@ -52,17 +52,17 @@
     "worksheets": [
       {
         "title": "Put solid shapes together",
-        "instructions_parent": "Keep blocks, boxes, cans and cones nearby. Read each problem aloud; your child builds or points, then writes or circles the answer. Help with spelling the shape names.",
+        "instructions_parent": "Keep blocks, boxes, cans and cones nearby. Read each problem aloud; your child builds or points, then circles the answer or writes it for 10. They answer 4, 5, 7 and 9 out loud, and you tick Done. Help with spelling the shape names.",
         "items": [
           {"type": "problem", "text": "Chidi rolls a die in a board game. A die is a cube. How many faces does it have?", "answer": "box"},
           {"type": "problem", "text": "A soup can is a cylinder. What shape are its two flat ends?", "answer": "box", "box_width": 2.2},
           {"type": "problem", "text": "Leilani wears a party hat at her birthday. What solid shape is the hat?", "answer": "box"},
-          {"type": "problem", "text": "Put 2 cubes in a row. What solid shape do they make?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Chidi puts a cone on top of a paper towel tube. What did Chidi build?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Put 2 cubes in a row. What solid shape do they make?"},
+          {"type": "oral", "text": "Chidi puts a cone on top of a paper towel tube. What did Chidi build?"},
           {"type": "problem", "text": "Build a tower from 3 cubes. Build another one just like it. How many cubes did you use?", "answer": "box"},
-          {"type": "problem", "text": "Put your 2 towers side by side, touching. What solid shape is the new block?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Put your 2 towers side by side, touching. What solid shape is the new block?"},
           {"type": "problem", "text": "Which solids have a curved part? Circle them.", "answer": "none", "visual": {"kind": "shapes", "size": 1.15, "shapes": [{"name": "cube", "label": "cube"}, {"name": "cylinder", "label": "cylinder"}, {"name": "cone", "label": "cone"}, {"name": "rectangular-prism", "label": "rectangular prism"}]}},
-          {"type": "problem", "text": "Why is a cone a good shape for the top of a tower?", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Why is a cone a good shape for the top of a tower?"},
           {"type": "problem", "text": "Build something new from at least 5 solids and name every solid you used.", "answer": "lines", "lines": 2}
         ]
       }

@@ -52,16 +52,16 @@
     "worksheets": [
       {
         "title": "How ideas connect",
-        "instructions_parent": "Reread From Seed to Pumpkin together, taking turns by paragraph. Then read each item aloud. Your child writes a few words on the line, or tells you and you write it. Item 9 is answered out loud.",
+        "instructions_parent": "Reread From Seed to Pumpkin together, taking turns by paragraph. Then read each item aloud. Your child writes a few words for 3, 6 and 8 and answers the others out loud, and you tick Done.",
         "items": [
           {"type": "passage", "part": "From Seed to Pumpkin"},
-          {"type": "problem", "text": "What does a pumpkin start as?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Tariq plants a pumpkin seed in late spring. What two things in the text help the seed sprout?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "What does a pumpkin start as?"},
+          {"type": "oral", "text": "Tariq plants a pumpkin seed in late spring. What two things in the text help the seed sprout?"},
           {"type": "problem", "text": "What grows after the seed sprouts?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "How do the leaves help the plant?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Why do bees fly to the flowers?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "How do the leaves help the plant?"},
+          {"type": "oral", "text": "Why do bees fly to the flowers?"},
           {"type": "problem", "text": "Mei's grandpa had lots of yellow pumpkin flowers, but almost no bees came. Finish his sentence: \"We got only a few pumpkins because...\"", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "In August, Esperanza finds a pumpkin on the vine that is still green. Is it ready to pick? How do you know?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "In August, Esperanza finds a pumpkin on the vine that is still green. Is it ready to pick? How do you know?"},
           {"type": "problem", "text": "Finish the sentence: \"In the fall, the pumpkin turns orange, so...\"", "answer": "lines", "lines": 1},
           {"type": "oral", "text": "How is the end of the text connected to the beginning?"}
         ]

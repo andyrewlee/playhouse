@@ -48,14 +48,14 @@
     "worksheets": [
       {
         "title": "Symbols of our country",
-        "instructions_parent": "Put the flag away first, and read each question aloud. In 7, ask your child to point to each part and tell you what it stands for.",
+        "instructions_parent": "Put the flag away first, and read each question aloud. Your child writes for 3 and 5, draws for 7 and answers 1, 2, 4 and 6 out loud, and you tick Done. In 7, ask your child to point to each part and tell you what it stands for.",
         "items": [
-          { "type": "problem", "text": "What is a symbol?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "How many stripes are on the flag? What do they stand for?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "What is a symbol?" },
+          { "type": "oral", "text": "How many stripes are on the flag? What do they stand for?" },
           { "type": "problem", "text": "Why does the flag have 50 stars?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Texas is big and Delaware is small. Each one has one star, the same size. What idea does that show?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "Texas is big and Delaware is small. Each one has one star, the same size. What idea does that show?" },
           { "type": "problem", "text": "The Statue of Liberty holds up a light. What idea does she stand for?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Who paid to finish the base of the statue? Why was that a fair way to do it?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "Who paid to finish the base of the statue? Why was that a fair way to do it?" },
           { "type": "problem", "text": "Draw a symbol for a town where everyone helps. Label what each part stands for.", "answer": "space", "space": 2 }
         ]
       }

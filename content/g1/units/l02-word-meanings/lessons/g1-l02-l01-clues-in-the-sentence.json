@@ -59,15 +59,15 @@
     "worksheets": [
       {
         "title": "Clues in the sentence",
-        "instructions_parent": "Read each sentence aloud. Your child underlines the clue words, then tells you or writes what the word means. You can write their words on the line for them. For 10 they tell you a sentence.",
+        "instructions_parent": "Read each sentence aloud. Your child underlines the clue words, then tells you what the word means, and you tick Done. They write the meaning for 4, 8 and 9. For 10 they tell you a sentence.",
         "items": [
-          {"type": "problem", "text": "Kofi was so hungry that he gobbled his whole lunch in one minute. What does gobbled mean?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Mei's cereal got soggy because she left it in the milk while she tied her shoes. What does soggy mean?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "The sky got dark and gloomy, and then rain fell on our picnic. What does gloomy mean?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Kofi was so hungry that he gobbled his whole lunch in one minute. What does gobbled mean?"},
+          {"type": "oral", "text": "Mei's cereal got soggy because she left it in the milk while she tied her shoes. What does soggy mean?"},
+          {"type": "oral", "text": "The sky got dark and gloomy, and then rain fell on our picnic. What does gloomy mean?"},
           {"type": "problem", "text": "The kitten Aisha found was so tiny that it fit in her hand. What does tiny mean?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "The pumpkin Tomás grew was enormous; it was too heavy for two people to lift. What does enormous mean?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Dad said, \"Can you give me a hand with these heavy grocery bags?\" What does give me a hand mean?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "The kitchen floor was slick after Ravi spilled his water, and he slipped. What does slick mean?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "The pumpkin Tomás grew was enormous; it was too heavy for two people to lift. What does enormous mean?"},
+          {"type": "oral", "text": "Dad said, \"Can you give me a hand with these heavy grocery bags?\" What does give me a hand mean?"},
+          {"type": "oral", "text": "The kitchen floor was slick after Ravi spilled his water, and he slipped. What does slick mean?"},
           {"type": "problem", "text": "Finish it with because: I was drowsy because...", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Finish it with because: My socks were soggy because...", "answer": "lines", "lines": 1},
           {"type": "oral", "text": "Pick one word from today. Tell a sentence about yourself that uses it."}

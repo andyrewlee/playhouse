@@ -90,7 +90,7 @@ They snuggled under the blankets and read a book about the sea. The rain kept ta
 Read A Cozy Day In together again. Then read each question aloud. Your child answers out loud, writes a few words, or draws and labels.
 
 1. Name a place at home that is cozy.
-2. Name something in our home that is noisy.
+2. Name something at home that is noisy.
 3. Name two foods that are crunchy.
 4. Kenji's fingers got sticky at lunch. Name something he might have eaten.
 5. Gabriel hugs his pillow every night. Is a pillow cozy or noisy?

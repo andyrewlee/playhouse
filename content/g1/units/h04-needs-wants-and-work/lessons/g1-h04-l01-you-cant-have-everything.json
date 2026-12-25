@@ -47,15 +47,15 @@
     "worksheets": [
       {
         "title": "You can't have everything",
-        "instructions_parent": "Read each question aloud. In 5 and 7, listen for a reason, not only a yes or no. Some things in 6 can be argued both ways, so ask why.",
+        "instructions_parent": "Read each question aloud. Your child writes for 2 and 3, draws for 6 and answers 1, 4, 5 and 7 out loud, and you tick Done. In 5 and 7, listen for a reason, not only a yes or no. Some things in 6 can be argued both ways, so ask why.",
         "items": [
-          { "type": "problem", "text": "What is the difference between a need and a want?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "What is the difference between a need and a want?" },
           { "type": "problem", "text": "Name two needs and two wants.", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Why did the men on the ice have to choose what to keep?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Why did Shackleton let the banjo come?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "You have one hour before supper. You want to swim, bake and see a friend. Why do you have to choose?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "Why did Shackleton let the banjo come?" },
+          { "type": "oral", "text": "You have one hour before supper. You want to swim, bake and see a friend. Why do you have to choose?" },
           { "type": "problem", "text": "Draw a small boat. Draw four things that you'd take to an island, and label each one need or want.", "answer": "space", "space": 1.9 },
-          { "type": "problem", "text": "Kofi says, \"Rich people never have to choose.\" Is he right? Why?", "answer": "lines", "lines": 2 }
+          { "type": "oral", "text": "Kofi says, \"Rich people never have to choose.\" Is he right? Why?" }
         ]
       }
     ]

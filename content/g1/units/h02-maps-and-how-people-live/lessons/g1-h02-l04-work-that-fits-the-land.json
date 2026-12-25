@@ -50,15 +50,15 @@
     "worksheets": [
       {
         "title": "Work that fits the land",
-        "instructions_parent": "Read each question aloud. Many answers can be right. Ask, \"What in the land or water makes that work fit?\"",
+        "instructions_parent": "Read each question aloud. Your child writes for 1 and 6, draws for 4 and answers 2, 3, 5 and 7 out loud, and you tick Done. Many answers can be right. Ask, \"What in the land or water makes that work fit?\"",
         "items": [
           { "type": "problem", "text": "Name two things that a wheat farmer needs from the land.", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "What makes maple sap run?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Why would you not open a ski school in a hot desert?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "What makes maple sap run?" },
+          { "type": "oral", "text": "Why would you not open a ski school in a hot desert?" },
           { "type": "problem", "text": "Draw a town by the sea, with two kinds of work people do there. Label them.", "answer": "space", "space": 1.9 },
-          { "type": "problem", "text": "The land gives sap. What do people have to do to turn it into syrup?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "The land gives sap. What do people have to do to turn it into syrup?" },
           { "type": "problem", "text": "A town lives by catching fish. One year there are very few fish. What could people there do?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "You see a photo of a place with thick woods, a wide river and a sawmill. What work do people do there? How do you know?", "answer": "lines", "lines": 2 }
+          { "type": "oral", "text": "You see a photo of a place with thick woods, a wide river and a sawmill. What work do people do there? How do you know?" }
         ]
       }
     ]

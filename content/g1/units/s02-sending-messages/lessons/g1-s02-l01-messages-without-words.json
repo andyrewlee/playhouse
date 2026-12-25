@@ -48,15 +48,15 @@
     "worksheets": [
       {
         "title": "Messages without words",
-        "instructions_parent": "Read each question aloud. Many answers can be right for 2, 3, 6 and 7. Ask your child to tell you what each signal means.",
+        "instructions_parent": "Read each question aloud. Your child writes for 2 and 4, draws for 6 and answers 1, 3, 5 and 7 out loud, and you tick Done. Many answers can be right for 2, 3, 6 and 7. Ask your child to tell you what each signal means.",
         "items": [
-          { "type": "problem", "text": "What is a code?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "What is a code?" },
           { "type": "problem", "text": "Name one sound that tells people something, and what it tells them.", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Name one light that tells people something, and what it tells them.", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "Name one light that tells people something, and what it tells them." },
           { "type": "problem", "text": "Lily claps 4 times. Her dad hears it, but he doesn't know what to do. What is missing?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Your friend is on the other side of a shut door. Should you send a message with a flashlight or by knocking? Why?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "Your friend is on the other side of a shut door. Should you send a message with a flashlight or by knocking? Why?" },
           { "type": "problem", "text": "Draw a code card for a dog walker: a signal for \"sit\" and a signal for \"come.\"", "answer": "space", "space": 1.5 },
-          { "type": "problem", "text": "The baby is sleeping in the room, and you can see your mom through the window. How could you send her a message? What would she need to know first?", "answer": "lines", "lines": 2 }
+          { "type": "oral", "text": "The baby is sleeping in the room, and you can see your mom through the window. How could you send her a message? What would she need to know first?" }
         ]
       }
     ]

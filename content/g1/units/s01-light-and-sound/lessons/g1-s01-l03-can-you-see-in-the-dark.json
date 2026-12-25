@@ -49,14 +49,14 @@
     "worksheets": [
       {
         "title": "Can you see in the dark?",
-        "instructions_parent": "Read each question aloud. Your child may write, draw or tell you. In 4, ask your child to follow the arrows with a finger and tell you about each one.",
+        "instructions_parent": "Read each question aloud. Your child writes for 1 and 7, draws for 4 and answers 5 and 6 out loud, and you tick Done. In 4, ask your child to follow the arrows with a finger and tell you about each one.",
         "items": [
           { "type": "problem", "text": "What do you need so that you can see a red ball in a box?", "answer": "lines", "lines": 1 },
           { "type": "choice", "text": "The box is shut and has no holes for light. Can you see the ball if you wait a long, long time?", "choices": ["yes", "no"] },
           { "type": "choice", "text": "Circle the things that make their own light.", "choices": ["the sun", "a spoon", "a candle", "a shoe", "a flashlight"] },
           { "type": "problem", "text": "Draw a lamp, a cat and an eye. Add arrows to show how the light helps the eye see the cat.", "answer": "space", "space": 1.6 },
-          { "type": "problem", "text": "Sam says, \"I can see my chair at night, so I can see with no light.\" What would you tell Sam?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Ivy is in a dark closet with the door shut tight. She can see the numbers on her glowing clock, but not her shoes. Why?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "Sam says, \"I can see my chair at night, so I can see with no light.\" What would you tell Sam?" },
+          { "type": "oral", "text": "Ivy is in a dark closet with the door shut tight. She can see the numbers on her glowing clock, but not her shoes. Why?" },
           { "type": "problem", "text": "You drop your key in the grass on a dark night. Name one thing you could use to find it, and tell how it helps.", "answer": "lines", "lines": 2 }
         ]
       }

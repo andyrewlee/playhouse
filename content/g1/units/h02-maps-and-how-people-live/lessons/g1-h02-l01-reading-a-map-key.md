@@ -123,7 +123,7 @@ The map was in their heads.
 
 ## Day 3: Show what you know
 
-Put all the maps away. For 5 to 7, read this aloud first and let your child sketch it: "On the map of Otter Town, a wavy line is a river, two short lines are a bridge, and a square is a house. All the squares are on one side of the river. The school is on the other side. There is one bridge."
+Put all the maps away. For 5 and 6, use the map of Otter Town on the printed page. If you can't print it, read this aloud and let your child sketch it: "On the map of Otter Town, a wavy line is a river, two short lines are a bridge, and a square is a house. All the squares are on one side of the river. The school is on the other side. There is one bridge."
 
 1. What does a map key do?
 2. A star is a city on one map and a zoo on another. How can that be?

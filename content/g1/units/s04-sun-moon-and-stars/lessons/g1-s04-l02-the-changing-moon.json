@@ -50,15 +50,15 @@
     "worksheets": [
       {
         "title": "The changing moon",
-        "instructions_parent": "Read each question aloud. In 3, ask your child to tell you about the shape and the bright part of each moon. In 7, a day or two either way is fine.",
+        "instructions_parent": "Read each question aloud. Your child writes for 1, draws for 3 and answers 6 and 7 out loud, and you tick Done. In 3, ask your child to tell you about the shape and the bright part of each moon. In 7, a day or two either way is fine.",
         "items": [
           { "type": "problem", "text": "Does the moon always look the same? Tell what you have seen.", "answer": "lines", "lines": 2 },
           { "type": "choice", "text": "The moon is a thin curve tonight, and it's growing. What will you see in about a week?", "choices": ["a half moon", "no moon", "the same thin curve"] },
           { "type": "problem", "text": "Draw three moons in order: a thin one, a half and a full one.", "answer": "space", "space": 1.3 },
           { "type": "choice", "text": "Tonight the moon is full. Will it look bigger or smaller in the next few nights?", "choices": ["bigger", "smaller"] },
           { "type": "choice", "text": "About how long does it take to go from one full moon to the next?", "choices": ["a day", "a week", "a month"] },
-          { "type": "problem", "text": "Theo sees the moon at ten in the morning. His sister says, \"You can't. The moon is only out at night.\" Who is right? How do you know?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "There's a full moon on May 1. Your family wants to camp under another full moon. When should you go? How did you work it out?", "answer": "lines", "lines": 2 }
+          { "type": "oral", "text": "Theo sees the moon at ten in the morning. His sister says, \"You can't. The moon is only out at night.\" Who is right? How do you know?" },
+          { "type": "oral", "text": "There's a full moon on May 1. Your family wants to camp under another full moon. When should you go? How did you work it out?" }
         ]
       }
     ]

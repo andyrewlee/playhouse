@@ -117,7 +117,7 @@ Read Who Is in the Tent? again first, under a blanket with a flashlight if you l
 5. "Help!" yelled Meg.
 6. "I do not think so," said Dad, in a calm voice.
 7. Chen's kite is stuck in a tree. Read "The kite is stuck" three ways: as a plain sentence, a question and an exclamation. Add the end mark each time.
-8. Read the whole story with your grown-up as a play: your child is Meg, your grown-up is Dad. Then swap.
+8. Read the whole story with your grown-up as a play: you are Meg, your grown-up is Dad. Then swap.
 
 **Answer key:** 1. calm, with a stop at the period 2. voice goes up at the end, surprised 3. strong, excited voice 4. asking voice 5. loud and scared 6. calm and slow 7. The kite is stuck. / Is the kite stuck? (or The kite is stuck?) / The kite is stuck! 8. Every word right, with Meg sounding scared, then happy, and Dad calm.
 

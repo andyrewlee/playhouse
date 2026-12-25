@@ -53,16 +53,16 @@
     "worksheets": [
       {
         "title": "Reasons and two texts on one topic",
-        "instructions_parent": "Reread both texts together. Then read each item aloud. Your child writes a few words on the line, or tells you and you write it. Items 7 to 10 can be answered out loud.",
+        "instructions_parent": "Reread both texts together. Then read each item aloud. Your child writes a few words for 2 and 3 and answers the others out loud, and you tick Done.",
         "items": [
           {"type": "passage", "part": "Text 1: Wash Your Hands!"},
           {"type": "info", "title": "Text 2: Clean Hands, Step by Step", "text": "You need: soap, clean water and a clean towel.\n1. Wet your hands with clean water.\n2. Put soap on your hands.\n3. Rub your hands together to make bubbles. Scrub the backs of your hands, between your fingers and under your nails.\n4. Keep scrubbing for 20 seconds. That is about as long as singing \"Happy Birthday\" two times.\n5. Rinse your hands under clean, running water.\n6. Dry your hands with a clean towel."},
           {"type": "problem", "text": "What is the topic of both texts?", "answer": "box", "box_width": 2.6},
           {"type": "problem", "text": "What is the author's point in Wash Your Hands!?", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "What is the first reason?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Chidi's little cousin says, \"My hands look clean, so I don't need to wash.\" Which reason from the author shows the cousin is wrong?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "What is the third reason?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Marisol is washing her hands and there's no clock nearby. How can she tell when she has scrubbed long enough?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Chidi's little cousin says, \"My hands look clean, so I don't need to wash.\" Which reason from the author shows the cousin is wrong?"},
+          {"type": "oral", "text": "What is the third reason?"},
+          {"type": "oral", "text": "Marisol is washing her hands and there's no clock nearby. How can she tell when she has scrubbed long enough?"},
           {"type": "oral", "text": "Name one way the two texts are the same."},
           {"type": "oral", "text": "Aziz wants to teach his little sister how to wash her hands. Which text should he read to her? Why?"},
           {"type": "oral", "text": "How are the pictures in the two texts different?"},

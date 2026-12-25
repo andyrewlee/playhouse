@@ -49,12 +49,12 @@
     "worksheets": [
       {
         "title": "Hot places, cold places",
-        "instructions_parent": "Read each question aloud. The reason counts as much as the answer. In 5, ask your child to tell you what each labeled part does about the rain.",
+        "instructions_parent": "Read each question aloud. Your child writes for 6 and 7, draws for 5 and answers 1, 2, 3 and 4 out loud, and you tick Done. The reason counts as much as the answer. In 5, ask your child to tell you what each labeled part does about the rain.",
         "items": [
-          { "type": "problem", "text": "What does climate mean?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "In Coober Pedy, why do many people live under the ground?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "In Utqiagvik, why do homes stand on posts?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Two ice cubes: one in a thick sock, one on a plate. Which one lasts longer? Why?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "What does climate mean?" },
+          { "type": "oral", "text": "In Coober Pedy, why do many people live under the ground?" },
+          { "type": "oral", "text": "In Utqiagvik, why do homes stand on posts?" },
+          { "type": "oral", "text": "Two ice cubes: one in a thick sock, one on a plate. Which one lasts longer? Why?" },
           { "type": "problem", "text": "It rains almost every day in a town. Draw a home that would work well there. Label two parts.", "answer": "space", "space": 1.9 },
           { "type": "problem", "text": "What is one thing that people in hot towns and cold towns both need?", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "Rosa's family is moving from a snowy place to a hot, sunny one. Name something they can leave behind and something new they'll need. Why?", "answer": "lines", "lines": 2 }

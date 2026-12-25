@@ -69,7 +69,7 @@ About 5 minutes.
 
 ## Day 2: Practice
 
-Your child works the printed page. For 1 to 5, read each sentence aloud; your child says what kind it is and writes its end mark. For 6 to 10, they write their own sentences.
+Your child works the printed page. For 1 to 5, read each sentence aloud; your child says what kind it is and writes its end mark. For 7 they say a sentence. For 6, 8, 9 and 10 they write their own.
 
 1. Our cat naps in the laundry basket
 2. Where did I leave my soccer shoes

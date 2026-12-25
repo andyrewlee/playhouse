@@ -62,15 +62,15 @@
     "worksheets": [
       {
         "title": "Main topic and key details",
-        "instructions_parent": "Reread Ducks together, taking turns by paragraph. Then read each item aloud. Your child writes a few words on the line, or tells you and you write it. Items 8 and 9 are answered out loud.",
+        "instructions_parent": "Reread Ducks together, taking turns by paragraph. Then read each item aloud. Your child writes for 1 to 3 and 7 and answers the others out loud, and you tick Done.",
         "items": [
           {"type": "passage", "part": "Ducks"},
           {"type": "problem", "text": "What is the title of the text?", "answer": "box", "box_width": 1.8},
           {"type": "problem", "text": "What is the main topic?", "answer": "box", "box_width": 1.8},
           {"type": "problem", "text": "Amara's family wants to see ducks on their trip. Where should they look?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "What are webbed feet?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "After a rainstorm, Dmitri sees water rolling right off a duck's back. Why doesn't the duck get soaked?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "At the lake, Lena sees a duck with only its tail sticking up out of the water. What is the duck doing?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "What are webbed feet?"},
+          {"type": "oral", "text": "After a rainstorm, Dmitri sees water rolling right off a duck's back. Why doesn't the duck get soaked?"},
+          {"type": "oral", "text": "At the lake, Lena sees a duck with only its tail sticking up out of the water. What is the duck doing?"},
           {"type": "problem", "text": "What are baby ducks called?", "answer": "lines", "lines": 1},
           {"type": "oral", "text": "Hassan says this text is mostly about ponds. Is Hassan right? Why or why not?"},
           {"type": "oral", "text": "Retell the text: the main topic and three key details."}

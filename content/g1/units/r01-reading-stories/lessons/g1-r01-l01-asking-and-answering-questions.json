@@ -62,17 +62,17 @@
     "worksheets": [
       {
         "title": "Asking and answering questions about a story",
-        "instructions_parent": "Reread Bean Day together, taking turns by paragraph. Then read each question aloud; your child writes a word or two on the line, or tells you and you write it. Ask \"Show me where it says that\" for at least three of them.",
+        "instructions_parent": "Reread Bean Day together, taking turns by paragraph. Then read each question aloud; your child writes a few words for 2, 3 and 9 and answers the others out loud, and you tick Done. Ask \"Show me where it says that\" for at least three of them.",
         "items": [
           {"type": "passage", "part": "Bean Day"},
-          {"type": "problem", "text": "Who are the two people in the story?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Who are the two people in the story?"},
           {"type": "problem", "text": "What did Rosa carry to the backyard?", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Where did they plant the seeds?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Amara says Rosa planted ten seeds. Is Amara right?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "What did Rosa see on Monday and Tuesday?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Why did Rosa frown?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Kenji's beans are slow to sprout. What would Grandpa say?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Tomás says the sprouts came up on Monday. Is Tomás right?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Amara says Rosa planted ten seeds. Is Amara right?"},
+          {"type": "oral", "text": "What did Rosa see on Monday and Tuesday?"},
+          {"type": "oral", "text": "Why did Rosa frown?"},
+          {"type": "oral", "text": "Kenji's beans are slow to sprout. What would Grandpa say?"},
+          {"type": "oral", "text": "Tomás says the sprouts came up on Monday. Is Tomás right?"},
           {"type": "problem", "text": "Write your own question about the story that starts with How or Why, and answer it.", "answer": "lines", "lines": 2}
         ]
       }

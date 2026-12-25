@@ -49,14 +49,14 @@
     "worksheets": [
       {
         "title": "What the pyramids tell us",
-        "instructions_parent": "Read each question aloud. In 5, ask, \"How do you know?\" about each thing your child tells you.",
+        "instructions_parent": "Read each question aloud. Your child writes for 1 and 5, draws for 7 and answers 2, 3, 4 and 6 out loud, and you tick Done. In 5, ask, \"How do you know?\" about each thing your child tells you.",
         "items": [
           { "type": "problem", "text": "What was the Great Pyramid built for?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Diggers found bread pots and a great many animal bones near the pyramid. What does that tell us about the builders?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "What can we learn from a skeleton with a broken arm that healed?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "What did Merer's crew carry? Where did they take it?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "Diggers found bread pots and a great many animal bones near the pyramid. What does that tell us about the builders?" },
+          { "type": "oral", "text": "What can we learn from a skeleton with a broken arm that healed?" },
+          { "type": "oral", "text": "What did Merer's crew carry? Where did they take it?" },
           { "type": "problem", "text": "You dig up a doll, a tiny shoe and a bowl. Write one thing you know and one thing you're guessing.", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Write a question about the pyramid that Merer's book can't answer. What could help us to answer it?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "Think of a question about the pyramid that Merer's book can't answer. What could help us to answer it?" },
           { "type": "problem", "text": "Draw three things from your home that would tell people about your family in 1,000 years. Label what each one says.", "answer": "space", "space": 1.7 }
         ]
       }

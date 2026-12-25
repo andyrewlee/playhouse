@@ -56,7 +56,7 @@
     "worksheets": [
       {
         "title": "Four kinds of sentences",
-        "instructions_parent": "Read sentences 1 to 5 aloud. Your child says what kind each one is (telling, asking, strong feeling or command) and writes its end mark on the line. For 6 to 10, they write their own sentences.",
+        "instructions_parent": "Read sentences 1 to 5 aloud. Your child says what kind each one is (telling, asking, strong feeling or command) and writes its end mark on the line. For 7 they say a sentence and you tick Done. For 6, 8, 9 and 10 they write their own.",
         "items": [
           {"type": "problem", "text": "Our cat naps in the laundry basket ___", "answer": "none"},
           {"type": "problem", "text": "Where did I leave my soccer shoes ___", "answer": "none"},
@@ -64,7 +64,7 @@
           {"type": "problem", "text": "Please pass the salt ___", "answer": "none"},
           {"type": "problem", "text": "Can we go to the pool after lunch ___", "answer": "none"},
           {"type": "problem", "text": "Write a complete sentence that starts with: The little bird...", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Make this sentence longer by telling where and when: We play.", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Make this sentence longer by telling where and when: We play."},
           {"type": "problem", "text": "Join these with and: Ravi rode his bike. Lina walked the dog.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Write a question you could ask a friend about their weekend.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Write a command for a pet.", "answer": "lines", "lines": 1}

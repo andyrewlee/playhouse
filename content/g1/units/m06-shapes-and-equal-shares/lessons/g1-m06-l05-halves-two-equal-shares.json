@@ -59,7 +59,7 @@
     "worksheets": [
       {
         "title": "Halves: two equal shares",
-        "instructions_parent": "Have paper circles and rectangles and scissors nearby. Read each problem aloud; your child folds for 3, draws a line on the rectangles for 4 and 5, and writes or circles the other answers.",
+        "instructions_parent": "Have paper circles and rectangles and scissors nearby. Read each problem aloud; your child folds for 3, draws a line on the rectangles for 4 and 5, answers 7 out loud, and writes or circles the other answers.",
         "items": [
           {"type": "problem", "text": "A shape is cut into 2 equal shares. What is each share called?", "answer": "box"},
           {"type": "problem", "text": "How many halves make one whole?", "answer": "box"},
@@ -67,7 +67,7 @@
           {"type": "problem", "text": "Draw a line that splits the rectangle into halves.", "answer": "none", "visual": {"kind": "shapes", "shapes": ["rectangle"], "size": 1.8}},
           {"type": "problem", "text": "Draw a different line that splits this rectangle into halves.", "answer": "none", "visual": {"kind": "shapes", "shapes": ["rectangle"], "size": 1.8}},
           {"type": "problem", "text": "Farah's cookie breaks into a big piece and a small piece. Are they halves? Why?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Diego's pizza is cut into 3 equal shares. Is it cut into halves? Why?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Diego's pizza is cut into 3 equal shares. Is it cut into halves? Why?"},
           {"type": "choice", "text": "Farah cuts a square sandwich from corner to corner into 2 same-size triangles. Is each triangle half of the sandwich?", "choices": ["yes", "no"]},
           {"type": "problem", "text": "Diego cuts a pancake into halves and eats 1 half. How many halves are left?", "answer": "box"},
           {"type": "problem", "text": "You and your cousin each eat half of a pizza. How much of the pizza do you eat together?", "answer": "lines", "lines": 1}

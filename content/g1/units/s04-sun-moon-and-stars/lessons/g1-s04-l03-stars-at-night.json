@@ -50,15 +50,15 @@
     "worksheets": [
       {
         "title": "Stars at night",
-        "instructions_parent": "Read each question aloud. In 5, ask your child why the two skies look the way they do.",
+        "instructions_parent": "Read each question aloud. Your child writes for 2 and 4, draws for 5 and answers 6 and 7 out loud, and you tick Done. In 5, ask your child why the two skies look the way they do.",
         "items": [
           { "type": "choice", "text": "Are there stars in the sky at noon?", "choices": ["yes", "no"] },
           { "type": "problem", "text": "Why can't we see them then?", "answer": "lines", "lines": 1 },
           { "type": "choice", "text": "What is a star?", "choices": ["a hole in the sky", "a ball of rock", "a giant ball that makes its own light"] },
           { "type": "problem", "text": "Which star is the closest to us?", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "Draw the night sky over a farm and the night sky over a big city. Which has more stars that you can see?", "answer": "space", "space": 1.8 },
-          { "type": "problem", "text": "Mei sees a star just over the garage at bedtime. She looks an hour later from the same place. What might she see?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "A family turns off the porch lamp, and suddenly they see more stars. Did new stars come out? Tell what happened.", "answer": "lines", "lines": 2 }
+          { "type": "oral", "text": "Mei sees a star just over the garage at bedtime. She looks an hour later from the same place. What might she see?" },
+          { "type": "oral", "text": "A family turns off the porch lamp, and suddenly they see more stars. Did new stars come out? Tell what happened." }
         ]
       }
     ]

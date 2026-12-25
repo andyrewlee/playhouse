@@ -48,12 +48,12 @@
     "worksheets": [
       {
         "title": "Make it better",
-        "instructions_parent": "Read each question aloud. Write down your child's words if they get tired. In 3, ask your child to tell you about the arrows. In 7, many ideas can be right: ask how Mr. Diaz would notice it.",
+        "instructions_parent": "Read each question aloud. Your child writes for 2 and 6, draws for 3 and 7 and answers 1 and 4 out loud, and you tick Done. Write down your child's words if they get tired. In 3, ask your child to tell you about the arrows. In 7, many ideas can be right: ask how Mr. Diaz would notice it.",
         "items": [
-          { "type": "problem", "text": "Why does a paper cone help your voice get to someone far away?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "Why does a paper cone help your voice get to someone far away?" },
           { "type": "problem", "text": "You made a new cone. How can you find out if it is better than the old one?", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "Draw a cone and a mouth. Use arrows to show where the sound goes.", "answer": "space", "space": 1.4 },
-          { "type": "problem", "text": "Ella tests one cone with a soft voice and the other with a loud voice. Is that a fair test? Why?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "Ella tests one cone with a soft voice and the other with a loud voice. Is that a fair test? Why?" },
           { "type": "choice", "text": "Which change could help a cone do its job?", "choices": ["painting it blue", "putting a star on it", "making it longer"] },
           { "type": "problem", "text": "Look at a spoon. What shape is it, and how does that shape help it do its job?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Mr. Diaz can't hear his doorbell. How could you make the doorbell better for him? Draw or tell your idea.", "answer": "space", "space": 1.8 }

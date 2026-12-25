@@ -51,15 +51,15 @@
     "worksheets": [
       {
         "title": "Copy an animal's idea",
-        "instructions_parent": "Read each question aloud. In 6 and 8 there are many good answers. Ask \"What does that part do?\" and look for a copy that does the same job.",
+        "instructions_parent": "Read each question aloud. Your child writes for 1 and 8, draws for 6 and answers 2, 3, 4 and 7 out loud, and you tick Done. In 6 and 8 there are many good answers. Ask \"What does that part do?\" and look for a copy that does the same job.",
         "items": [
           { "type": "problem", "text": "What did we copy from a duck to keep the note dry?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Water falls on plain paper and on waxed paper. What happens on each?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Why should feathers, or roof tiles, lie one on top of the next?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "The fast train made a boom in tunnels. What did its makers change?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "Water falls on plain paper and on waxed paper. What happens on each?" },
+          { "type": "oral", "text": "Why should feathers, or roof tiles, lie one on top of the next?" },
+          { "type": "oral", "text": "The fast train made a boom in tunnels. What did its makers change?" },
           { "type": "choice", "text": "Which animal would you look at for help with digging a tunnel?", "choices": ["a mole", "a butterfly", "a goldfish"] },
           { "type": "problem", "text": "You need a bag that can hold on to a slippery fish. Draw your idea, and show which animal or plant you copied.", "answer": "space", "space": 1.6 },
-          { "type": "problem", "text": "Noah glues duck pictures on his hat to stay dry in the rain. Will it work? What should he copy instead?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "Noah glues duck pictures on his hat to stay dry in the rain. Will it work? What should he copy instead?" },
           { "type": "problem", "text": "Think of a problem you have at home. Which animal or plant might have a good idea for it?", "answer": "lines", "lines": 2 }
         ]
       }

@@ -62,12 +62,12 @@
     "worksheets": [
       {
         "title": "Yesterday, today, tomorrow and position words",
-        "instructions_parent": "Read each item aloud. Your child writes the missing word in the blank, rewrites the sentence for 3 and 4, and writes their own sentence for 9.",
+        "instructions_parent": "Read each item aloud. Your child writes the missing word in the blank, rewrites the sentence for 3, says it for 4, and writes their own sentence for 9.",
         "items": [
           {"type": "problem", "text": "Finish it: Today I jump. Yesterday I ___.", "answer": "none"},
           {"type": "problem", "text": "Finish it: Today I paint. Tomorrow I ___.", "answer": "none"},
           {"type": "problem", "text": "Fix the verb: Yesterday I play tag with my cousin Dev.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Fix the verb: Tomorrow Ines and I went to the aquarium.", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Fix the verb: Tomorrow Ines and I went to the aquarium."},
           {"type": "problem", "text": "Fill in under or over: The plane flew ___ our house.", "answer": "none"},
           {"type": "problem", "text": "Fill in toward or beyond: The puppy ran ___ me and licked my hand.", "answer": "none"},
           {"type": "problem", "text": "Fill in during or beyond: I fell asleep ___ the long car ride.", "answer": "none"},

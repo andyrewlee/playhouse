@@ -50,14 +50,14 @@
     "worksheets": [
       {
         "title": "Everyone has a part",
-        "instructions_parent": "Read each question aloud. Spelling doesn't matter here. In 5, look for three people doing three different things.",
+        "instructions_parent": "Read each question aloud. Your child writes for 2 and 7, draws for 5 and answers 1, 3, 4 and 6 out loud, and you tick Done. Spelling doesn't matter here. In 5, look for three people doing three different things.",
         "items": [
-          { "type": "problem", "text": "What is a community?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "What is a community?" },
           { "type": "problem", "text": "Name three people who help a town run and are not its leader.", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "In a bucket line, why did someone have to pass the empty buckets back?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Two friends carried water faster than one. Why?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "In a bucket line, why did someone have to pass the empty buckets back?" },
+          { "type": "oral", "text": "Two friends carried water faster than one. Why?" },
           { "type": "problem", "text": "Draw people doing three different parts to get a park ready for a picnic.", "answer": "space", "space": 1.8 },
-          { "type": "problem", "text": "The mayor is away for a week. Will the town still work? Tell why.", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "The mayor is away for a week. Will the town still work? Tell why." },
           { "type": "problem", "text": "Ada says, \"I'm only six. I don't have a part.\" What would you tell her?", "answer": "lines", "lines": 2 }
         ]
       }

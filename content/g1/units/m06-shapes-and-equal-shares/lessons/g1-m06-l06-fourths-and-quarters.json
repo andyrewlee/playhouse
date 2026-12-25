@@ -59,7 +59,7 @@
     "worksheets": [
       {
         "title": "Fourths and quarters: more shares, smaller shares",
-        "instructions_parent": "Have paper circles and rectangles nearby. Read each problem aloud; your child folds for 4, draws lines on the rectangles for 5 and 6, and writes or circles the other answers.",
+        "instructions_parent": "Have paper circles and rectangles nearby. Read each problem aloud; your child folds for 4, draws lines on the rectangles for 5 and 6, answers 10 out loud, and writes or circles the other answers.",
         "items": [
           {"type": "problem", "text": "A shape is cut into 4 equal shares. What is each share called?", "answer": "box"},
           {"type": "problem", "text": "What is another name for a fourth?", "answer": "box", "box_width": 2.2},
@@ -67,10 +67,10 @@
           {"type": "oral", "text": "Fold a paper circle into fourths. Color one fourth."},
           {"type": "problem", "text": "Draw lines to split the rectangle into fourths.", "answer": "none", "visual": {"kind": "shapes", "shapes": ["rectangle"], "size": 1.8}},
           {"type": "problem", "text": "Split this rectangle into fourths a different way.", "answer": "none", "visual": {"kind": "shapes", "shapes": ["rectangle"], "size": 1.8}},
-          {"type": "choice", "text": "Hana and Malik each have a same-size pizza. Hana's is cut into halves and Malik's is cut into fourths. Whose slices are bigger?", "choices": ["Hana's halves", "Malik's fourths"], "visual": [{"kind": "fraction", "shape": "circle", "parts": 2, "shaded": 0, "size": 0.9}, {"kind": "fraction", "shape": "circle", "parts": 4, "shaded": 0, "size": 0.9}]},
+          {"type": "choice", "text": "Hana and Malik each have a same-size pizza. Hana's is cut into halves and Malik's is cut into fourths. Whose slices are bigger?", "choices": ["Hana's halves", "Malik's fourths"], "visual": {"kind":"figure","width":3.9,"height":1.65,"shapes":[{"circle":[0.75,0.95,0.62],"fill":"#fbe9bd","stroke":"#222222","width":1.4},{"line":[0.75,0.33,0.75,1.57],"stroke":"#222222","width":1.4},{"text":"Hana","at":[0.75,0.08],"size":13,"bold":true,"align":"center"},{"circle":[3.0,0.95,0.62],"fill":"#fbe9bd","stroke":"#222222","width":1.4},{"line":[3.0,0.33,3.0,1.57],"stroke":"#222222","width":1.4},{"line":[2.38,0.95,3.62,0.95],"stroke":"#222222","width":1.4},{"text":"Malik","at":[3.0,0.08],"size":13,"bold":true,"align":"center"}]}},
           {"type": "problem", "text": "Malik's dad cuts a pan of brownies into 4 pieces, but 2 are big and 2 are small. Is it cut into fourths? Why?", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "A sandwich is cut into fourths. Malik eats 1 fourth. How many fourths are left?", "answer": "box"},
-          {"type": "problem", "text": "Hana says a fourth is bigger than a half because 4 is bigger than 2. Is Hana right? Explain.", "answer": "lines", "lines": 2}
+          {"type": "oral", "text": "Hana says a fourth is bigger than a half because 4 is bigger than 2. Is Hana right? Explain."}
         ]
       }
     ]

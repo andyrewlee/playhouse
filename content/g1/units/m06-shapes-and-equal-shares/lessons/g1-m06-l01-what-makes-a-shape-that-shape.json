@@ -57,7 +57,7 @@
     "worksheets": [
       {
         "title": "What makes a shape that shape",
-        "instructions_parent": "Read each problem aloud and keep the paper shapes nearby. Your child writes or circles each answer and draws in the boxes for 4 and 10. Help with spelling on the lines; the reason matters more than the writing.",
+        "instructions_parent": "Read each problem aloud and keep the paper shapes nearby. Your child writes or circles each answer and draws in the boxes for 4 and 10. They answer 9 out loud, and you tick Done. Help with spelling on the lines; the reason matters more than the writing.",
         "items": [
           {"type": "problem", "text": "How many straight sides does a triangle have?", "answer": "box"},
           {"type": "choice", "text": "A triangle-shaped flag gets hung upside down. Is it still a triangle?", "choices": ["yes", "no"]},
@@ -67,7 +67,7 @@
           {"type": "problem", "text": "What shape has no straight sides and no corners?", "answer": "box"},
           {"type": "problem", "text": "Name two things that do not matter when you name a shape.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "A honeycomb cell is closed and has 6 straight sides. What shape is it?", "answer": "box", "box_width": 2.2},
-          {"type": "problem", "text": "Tariq says a shape is a triangle because it is red like his triangle. Is that a good reason? What is a better reason?", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Tariq says a shape is a triangle because it is red like his triangle. Is that a good reason? What is a better reason?"},
           {"type": "problem", "text": "Draw a triangle that looks very different from the ones on the table. Show why it is still a triangle.", "answer": "space", "space": 1.3}
         ]
       }

@@ -13,7 +13,7 @@ In information books, pictures carry facts of their own. Strong readers know whe
 About 12 minutes.
 
 - Copy or print From Caterpillar to Butterfly (below) in large type.
-- Draw the 4 pictures described below, one per half sheet of paper, with the right colors. Label them Picture 1 to Picture 4.
+- Print this lesson's page in color and cut apart the 4 pictures on its first sheet. If you can't print in color, draw the pictures described below, one per half sheet of paper, with the right colors, and label them Picture 1 to Picture 4.
 - Label two sheets of paper Pictures and Words, and lay them on the table with a gap between them.
 - Write these 6 facts on sticky notes, one each: "The caterpillar has yellow, black and white stripes." "The caterpillar sheds its skin." "The chrysalis is green with gold dots." "The butterfly sits on a purple flower." "Its wings are wet at first." "The caterpillar eats leaves."
 
@@ -37,7 +37,7 @@ When the caterpillar is fully grown, it hangs upside down from a twig. Its skin 
 
 At last, the chrysalis cracks open. A butterfly climbs out! Its wings are wet and crumpled at first. The butterfly waits while its wings dry and spread out. Then it flies away to find flowers.
 
-### The pictures to draw
+### The pictures
 
 These pictures show a monarch butterfly, one kind of butterfly.
 

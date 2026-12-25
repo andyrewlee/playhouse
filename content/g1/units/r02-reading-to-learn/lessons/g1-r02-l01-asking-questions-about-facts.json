@@ -60,18 +60,18 @@
     "worksheets": [
       {
         "title": "Asking and answering questions about facts",
-        "instructions_parent": "Reread the text together, taking turns by paragraph. Then read each question aloud; your child writes a word or two on the line, or tells you and you write it. For at least three answers, ask \"Show me the sentence that proves it.\"",
+        "instructions_parent": "Reread the text together, taking turns by paragraph. Then read each question aloud; your child writes a few words for 1, 3, 8 and 10 and answers the others out loud, and you tick Done. For at least three answers, ask \"Show me the sentence that proves it.\"",
         "items": [
           {"type": "passage", "part": "Squirrels Get Ready for Winter"},
-          {"type": "problem", "text": "What season is it when squirrels are very busy?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Kofi sees a squirrel in the park in the fall with something in its mouth. What does the text say squirrels gather?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What season is it when squirrels are very busy?", "answer": "box", "box_width": 1.8},
+          {"type": "oral", "text": "Kofi sees a squirrel in the park in the fall with something in its mouth. What does the text say squirrels gather?"},
           {"type": "problem", "text": "Where does a squirrel put a nut?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Why do squirrels save food in the fall?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "In January, Yuki sees a squirrel digging in the snow. What is it probably doing? How do you know?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "How does a squirrel find its nuts?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Rosa's family finds a tiny oak tree growing in the middle of their yard. How could a squirrel have planted it?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Why do squirrels save food in the fall?"},
+          {"type": "oral", "text": "In January, Yuki sees a squirrel digging in the snow. What is it probably doing? How do you know?"},
+          {"type": "oral", "text": "How does a squirrel find its nuts?"},
+          {"type": "oral", "text": "Rosa's family finds a tiny oak tree growing in the middle of their yard. How could a squirrel have planted it?"},
           {"type": "problem", "text": "What is a squirrel's nest made of?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "On a cold, windy night, Malik wonders how squirrels stay warm. Name two things from the text that keep a squirrel warm.", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "On a cold, windy night, Malik wonders how squirrels stay warm. Name two things from the text that keep a squirrel warm."},
           {"type": "problem", "text": "Write your own question about squirrels that starts with Why or How, and answer it from the text.", "answer": "lines", "lines": 2}
         ]
       }

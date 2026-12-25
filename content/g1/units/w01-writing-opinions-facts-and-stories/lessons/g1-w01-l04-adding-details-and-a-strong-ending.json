@@ -52,14 +52,14 @@
     "worksheets": [
       {
         "title": "Adding details and a strong ending",
-        "instructions_parent": "Read each item aloud. Your child circles the stronger choice, fills in the blanks, and writes on the lines. For 8, use their story from lesson 3 (or a new one): ask two questions, and they add details and a strong ending.",
+        "instructions_parent": "Read each item aloud. Your child circles the stronger choice, fills in the blanks, says 6 out loud, and writes on the lines. For 8, use their story from lesson 3 (or a new one): ask two questions, and they add details and a strong ending.",
         "items": [
           {"type": "choice", "text": "Which sentence has more detail?", "choices": ["(a) \"I saw a dog.\"", "(b) \"I saw a fluffy brown dog chasing a ball.\""]},
           {"type": "problem", "text": "Add a detail that tells what it looked like: \"I ate a snack.\"", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Add a detail that tells where: \"We played tag ___.\"", "answer": "none"},
           {"type": "problem", "text": "Add a detail that tells how you felt: \"When the balloon popped at Bilal's party, I ___.\"", "answer": "none"},
           {"type": "choice", "text": "Which ending is stronger?", "choices": ["(a) \"The end.\"", "(b) \"I can't wait to go back to the lake!\""]},
-          {"type": "problem", "text": "Ines wrote \"I went to the zoo.\" Grandpa read it and asked, \"What animal did you see?\" Write a new sentence for Ines that answers the question.", "answer": "lines", "lines": 2},
+          {"type": "oral", "text": "Ines wrote \"I went to the zoo.\" Grandpa read it and asked, \"What animal did you see?\" Say a new sentence for Ines that answers the question."},
           {"type": "problem", "text": "Arjun wrote this story but forgot the ending. Write one: \"First, I found a caterpillar on a leaf. Next, I watched it munch and munch. Then I carried the leaf back to the bush.\"", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Take your story from lesson 3 (or a new true story). Ask a grown-up to ask you two questions about it, add two details that answer them, and write a strong ending.", "answer": "lines", "lines": 5}
         ]

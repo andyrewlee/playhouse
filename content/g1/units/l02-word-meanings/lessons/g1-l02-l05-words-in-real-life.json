@@ -56,18 +56,18 @@
     "worksheets": [
       {
         "title": "Words in real life",
-        "instructions_parent": "Read A Cozy Day In together first. Then read each question aloud. Your child writes a short answer on the line or tells you while you write it. For 10 they draw their cozy spot and tell you three things.",
+        "instructions_parent": "Read A Cozy Day In together first. Then read each question aloud. Your child writes a short answer for 1, 3 and 6 and answers the others out loud, and you tick Done. For 10 they draw their cozy spot and tell you three things.",
         "items": [
           {"type": "passage", "part": "A Cozy Day In"},
           {"type": "problem", "text": "Name a place at home that is cozy.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Name something in our home that is noisy.", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Name something at home that is noisy."},
           {"type": "problem", "text": "Name two foods that are crunchy.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Kenji's fingers got sticky at lunch. Name something he might have eaten.", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Kenji's fingers got sticky at lunch. Name something he might have eaten."},
           {"type": "choice", "text": "Gabriel hugs his pillow every night. Is a pillow cozy or noisy?", "choices": ["cozy", "noisy"]},
           {"type": "problem", "text": "Name a place that is not cozy, and tell why with because.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "In the story, what made the yard damp?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Use the word drizzle in a sentence about the weather.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Name something at Lucia's birthday party that is both noisy and fun.", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "In the story, what made the yard damp?"},
+          {"type": "oral", "text": "Use the word drizzle in a sentence about the weather."},
+          {"type": "oral", "text": "Name something at Lucia's birthday party that is both noisy and fun."},
           {"type": "problem", "text": "Draw your own cozy spot and tell three things that make it cozy.", "answer": "space", "space": 1.6}
         ]
       }

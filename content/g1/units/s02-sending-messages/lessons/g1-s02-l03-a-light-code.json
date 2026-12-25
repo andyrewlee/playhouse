@@ -48,14 +48,14 @@
     "worksheets": [
       {
         "title": "A light code",
-        "instructions_parent": "Read each question aloud. Your child may tap the flashes on the table. In 5, any two patterns that are easy to tell apart are right.",
+        "instructions_parent": "Read each question aloud. Your child writes for 4 and 7, draws for 5 and answers 1 and 6 out loud, and you tick Done. Your child may tap the flashes on the table. In 5, any two patterns that are easy to tell apart are right.",
         "items": [
-          { "type": "problem", "text": "A flashlight can only be on or off. How can it send more than one message?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "A flashlight can only be on or off. How can it send more than one message?" },
           { "type": "choice", "text": "In a code, 1 flash means yes and 2 flashes mean no. You see: flash, flash. What does it say?", "choices": ["yes", "no"] },
           { "type": "problem", "text": "Jade sends 2 flashes and then 3 flashes with no gap. How many flashes will her friend think she sent?", "answer": "box" },
           { "type": "problem", "text": "Why does each lighthouse need its own flash pattern?", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "Draw a flash code for \"stop\" and \"go.\" Use dots for short flashes and bars for long ones.", "answer": "space", "space": 1.3 },
-          { "type": "problem", "text": "Raj uses 7 flashes for \"come\" and 8 flashes for \"run.\" What is wrong with his code? How could he fix it?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "Raj uses 7 flashes for \"come\" and 8 flashes for \"run.\" What is wrong with his code? How could he fix it?" },
           { "type": "problem", "text": "It's a foggy night, and ships can't see the lighthouse. What else could they use to send a warning? Why would it work?", "answer": "lines", "lines": 2 }
         ]
       }

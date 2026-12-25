@@ -62,16 +62,16 @@
     "worksheets": [
       {
         "title": "Comparing characters' adventures",
-        "instructions_parent": "Reread both stories together, taking turns by paragraph. Then read each question aloud. Your child writes a word or two for each child (or tells you and you write it), answers 8 and 9 out loud, and draws for 10.",
+        "instructions_parent": "Reread both stories together, taking turns by paragraph. Then read each question aloud. For 1 to 3 your child writes a word or two for each child, and for 6 a few words. They answer 4, 5, 7, 8 and 9 out loud, and you tick Done. They draw for 10.",
         "items": [
           {"type": "passage"},
           {"type": "problem", "text": "Where does Lily's story happen? Where does Jack's?\nLily: ______ Jack: ______", "answer": "none"},
           {"type": "problem", "text": "What did each child build?\nLily: ______ Jack: ______", "answer": "none"},
           {"type": "problem", "text": "Who helped each child?\nLily: ______ Jack: ______", "answer": "none"},
-          {"type": "problem", "text": "What made Lily's snowman disappear? What made Jack's castle disappear?\nLily: ______ Jack: ______", "answer": "none"},
-          {"type": "problem", "text": "How did Lily show she was upset? How did Jack?\nLily: ______ Jack: ______", "answer": "none"},
+          {"type": "oral", "text": "What made Lily's snowman disappear? What made Jack's castle disappear?"},
+          {"type": "oral", "text": "How did Lily show she was upset? How did Jack?"},
           {"type": "problem", "text": "What did Lily and Dad do to remember Mr. Frost?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Amira's sand castle got washed away too. What did Jack and Mom do that Amira could try?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "Amira's sand castle got washed away too. What did Jack and Mom do that Amira could try?"},
           {"type": "oral", "text": "Rafael asks how the stories are alike. Tell him one way, using \"both\"."},
           {"type": "oral", "text": "Noor says the stories are exactly the same. Tell her one difference, using \"but\"."},
           {"type": "problem", "text": "Dev is making a poster of both stories. Draw Lily and Jack side by side at the end. Tell what is the same.", "answer": "space", "space": 1.8}

@@ -103,7 +103,7 @@ Your child works the printed page. Read each item aloud, and keep the fact hand 
 4. Nia is making a poster all about frogs. Which fact belongs on it? (a) "Frogs can jump." or (b) "My bike is red."
 5. Tell three facts about your home or a pet, out loud.
 6. Omar's family just got a goldfish. Write a first sentence for Omar's piece all about fish.
-7. Write a closing sentence for a fact card all about cats, to hang up at the animal shelter.
+7. Say a closing sentence for a fact card all about cats, to hang up at the animal shelter.
 8. Write an informative piece of four or five sentences about a topic you know well: name the topic, give some facts, and write a closing.
 
 **Answer key:**

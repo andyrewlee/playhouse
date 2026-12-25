@@ -69,7 +69,7 @@ About 5 minutes.
 
 ## Day 2: Practice
 
-Your child works the printed page. Read each item aloud; your child fills in the blank, rewrites the sentence for 3 and 4, and writes their own sentence for 9.
+Your child works the printed page. Read each item aloud; your child fills in the blank, rewrites the sentence for 3, says it for 4, and writes their own sentence for 9.
 
 1. Finish it: Today I jump. Yesterday I ___.
 2. Finish it: Today I paint. Tomorrow I ___.

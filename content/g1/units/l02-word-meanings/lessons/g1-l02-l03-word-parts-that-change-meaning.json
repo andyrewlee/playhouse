@@ -54,8 +54,8 @@
         "items": [
           {"type": "problem", "text": "What does unsafe mean?", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "What does replay mean?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "What does playful mean?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "What is the root word in unlock? What does unlock mean?", "answer": "lines", "lines": 1},
+          {"type": "oral", "text": "What does playful mean?"},
+          {"type": "oral", "text": "What is the root word in unlock? What does unlock mean?"},
           {"type": "problem", "text": "Fill in untie or retie: Amara's bow came loose, so she had to ___ it.", "answer": "none"},
           {"type": "problem", "text": "Fill in unpack or repack: We got home from Grandpa's house and had to ___ our bags.", "answer": "none"},
           {"type": "problem", "text": "Fill in careful or careless: \"Be ___ with the eggs, Yusuf. They break!\"", "answer": "none"},

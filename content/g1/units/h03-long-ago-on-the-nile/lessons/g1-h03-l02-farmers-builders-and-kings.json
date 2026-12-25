@@ -49,14 +49,14 @@
     "worksheets": [
       {
         "title": "Farmers, builders and kings",
-        "instructions_parent": "Read each question aloud. For possible reasons, take any that would fit ancient Egypt. In 7, let your child explain each arrow to you.",
+        "instructions_parent": "Read each question aloud. Your child writes for 1 and 3, draws for 7 and answers 4, 5 and 6 out loud, and you tick Done. For possible reasons, take any that would fit ancient Egypt. In 7, let your child explain each arrow to you.",
         "items": [
           { "type": "problem", "text": "What was the king of Egypt called?", "answer": "lines", "lines": 1 },
           { "type": "choice", "text": "What work did most people in Egypt do?", "choices": ["farming", "building tombs", "writing lists"] },
           { "type": "problem", "text": "How were builders paid, when there were no coins?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Why did someone write that Seba was stung by a scorpion?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Name one way that work in Egypt was like work today, and one way it was different.", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "The tomb builders once stopped work and sat down behind a temple. Give two possible reasons. Which clue helps us know the real one?", "answer": "lines", "lines": 3 },
+          { "type": "oral", "text": "Why did someone write that Seba was stung by a scorpion?" },
+          { "type": "oral", "text": "Name one way that work in Egypt was like work today, and one way it was different." },
+          { "type": "oral", "text": "The tomb builders once stopped work and sat down behind a temple. Give two possible reasons. Which clue helps us know the real one?" },
           { "type": "problem", "text": "Draw a farmer, a king and a builder. Use arrows to show how the grain moved.", "answer": "space", "space": 1.8 }
         ]
       }

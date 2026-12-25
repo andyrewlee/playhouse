@@ -98,7 +98,7 @@ Your child works the printed page. Read Pip and the Big Leaf together again firs
 3. Your little cousin listened to Pip and the Big Leaf and asks, "What did the ant say at the end?" Say a sentence that answers the question.
 4. Hold up your favorite book. Say the name of the book and your opinion about it.
 5. Give a reason for your opinion that tells something that happens in the book.
-6. Your review is going inside a book you are lending to a friend. The draft ends with "The end." Write a better closing that tells the reader who should read the book.
+6. Your review is going inside a book you are lending to a friend. The draft ends with "The end." Say a better closing that tells the reader who should read the book.
 7. Your aunt reads your review and says, "I wonder what your favorite page is." Add a sentence about your favorite page.
 8. Write a full book opinion: name the book, give your opinion, give a reason with a detail from the book, and write a closing. Then read it to a grown-up, listen to one question, and make one change.
 

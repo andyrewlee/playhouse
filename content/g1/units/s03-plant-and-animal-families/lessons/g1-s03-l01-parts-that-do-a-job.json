@@ -52,16 +52,16 @@
     "worksheets": [
       {
         "title": "Parts that do a job",
-        "instructions_parent": "Read each question aloud. In 1 and 2, any true part and job is right. In 5, ask your child to tell you how the feet do the job.",
+        "instructions_parent": "Read each question aloud. Your child writes for 1 and 2, draws for 5 and answers 4, 6, 7 and 8 out loud, and you tick Done. In 1 and 2, any true part and job is right. In 5, ask your child to tell you how the feet do the job.",
         "items": [
           { "type": "problem", "text": "Name one part of an animal and tell its job.", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "Name one part of a plant and tell its job.", "answer": "lines", "lines": 1 },
           { "type": "choice", "text": "A bird eats bugs that hide deep in cracks. Which beak would help it most?", "choices": ["short and thick", "long and thin", "wide and flat"] },
-          { "type": "problem", "text": "How do the folds in a cactus's skin help it?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "How do the folds in a cactus's skin help it?" },
           { "type": "problem", "text": "Draw an animal that has to dig. Give it feet that can do the job.", "answer": "space", "space": 1.5 },
-          { "type": "problem", "text": "A duck has skin between its toes, like a paddle. What do you think that helps it do?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Pia says, \"The spoon beak is the best beak.\" What would you ask Pia?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "A rose bush has sharp thorns. How could they help it?", "answer": "lines", "lines": 1 }
+          { "type": "oral", "text": "A duck has skin between its toes, like a paddle. What do you think that helps it do?" },
+          { "type": "oral", "text": "Pia says, \"The spoon beak is the best beak.\" What would you ask Pia?" },
+          { "type": "oral", "text": "A rose bush has sharp thorns. How could they help it?" }
         ]
       }
     ]

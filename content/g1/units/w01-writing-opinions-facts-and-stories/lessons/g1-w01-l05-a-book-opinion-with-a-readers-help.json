@@ -58,10 +58,10 @@
           {"type": "choice", "text": "Which reason is about the book? \"I think Pip and the Big Leaf is a good story because...\"", "choices": ["(a) Pip shares her leaf with the ant", "(b) my cousin is six"]},
           {"type": "oral", "text": "Your little cousin listened to Pip and the Big Leaf and asks, \"What did the ant say at the end?\" Say a sentence that answers the question."},
           {"type": "oral", "text": "Hold up your favorite book. Say the name of the book and your opinion about it."},
-          {"type": "problem", "text": "Give a reason for your opinion that tells something that happens in the book.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Your review is going inside a book you are lending to a friend. The draft ends with \"The end.\" Write a better closing that tells the reader who should read the book.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Your aunt reads your review and says, \"I wonder what your favorite page is.\" Add a sentence about your favorite page.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Write a full book opinion: name the book, give your opinion, give a reason with a detail from the book, and write a closing. Then read it to a grown-up, listen to one question, and make one change.", "answer": "lines", "lines": 5}
+          {"type": "oral", "text": "Give a reason for your opinion that tells something that happens in the book."},
+          {"type": "oral", "text": "Your review is going inside a book you are lending to a friend. The draft ends with \"The end.\" Say a better closing that tells the reader who should read the book."},
+          {"type": "oral", "text": "Your aunt reads your review and says, \"I wonder what your favorite page is.\" Add a sentence about your favorite page."},
+          {"type": "problem", "text": "Write a full book opinion: name the book, give your opinion, give a reason with a detail from the book, and write a closing. Then read it to a grown-up, listen to one question, and make one change.", "answer": "lines", "lines": 6}
         ]
       }
     ]

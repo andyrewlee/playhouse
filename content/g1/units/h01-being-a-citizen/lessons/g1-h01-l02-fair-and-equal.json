@@ -48,14 +48,14 @@
     "worksheets": [
       {
         "title": "Fair and equal",
-        "instructions_parent": "Read each question aloud. Several have more than one good answer, so listen for the reason. In 5, both children should be able to use something.",
+        "instructions_parent": "Read each question aloud. Your child writes for 1 and 7, draws for 5 and answers 2, 3, 4 and 6 out loud, and you tick Done. Several have more than one good answer, so listen for the reason. In 5, both children should be able to use something.",
         "items": [
           { "type": "problem", "text": "What does equal mean?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Four friends vote for a game. How many votes does each friend get? Why?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Tell about a time when fair does not mean exactly the same.", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "What was the problem with the tall curbs?", "answer": "lines", "lines": 1 },
+          { "type": "oral", "text": "Four friends vote for a game. How many votes does each friend get? Why?" },
+          { "type": "oral", "text": "Tell about a time when fair does not mean exactly the same." },
+          { "type": "oral", "text": "What was the problem with the tall curbs?" },
           { "type": "problem", "text": "Draw a playground that is fair for a child who walks and a child who uses a wheelchair.", "answer": "space", "space": 1.8 },
-          { "type": "problem", "text": "The umpire says you are out. You don't like it. What should you do? Why?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "The umpire says you are out. You don't like it. What should you do? Why?" },
           { "type": "problem", "text": "A coach makes a rule: \"No one may be late, except me.\" Is that a fair rule? Tell why.", "answer": "lines", "lines": 2 }
         ]
       }

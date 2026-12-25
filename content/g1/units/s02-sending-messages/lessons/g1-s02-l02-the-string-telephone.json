@@ -48,15 +48,15 @@
     "worksheets": [
       {
         "title": "The string telephone",
-        "instructions_parent": "Put the telephone away first and read each question aloud. For 3, your child writes 1 to 4 in the boxes. In 5, ask what makes one work and the other not.",
+        "instructions_parent": "Put the telephone away first and read each question aloud. Your child writes for 1 and 6, writes 1 to 4 in the boxes for 3, draws for 5 and answers 4 and 7 out loud, and you tick Done. In 5, ask what makes one work and the other not.",
         "items": [
           { "type": "problem", "text": "You talk into the cup. What does your voice make the cup do?", "answer": "lines", "lines": 1 },
           { "type": "choice", "text": "Should the string be loose or tight?", "choices": ["loose", "tight"] },
           { "type": "problem", "text": "What happens first? Write 1, 2, 3 and 4 in the boxes.", "answer": "none", "visual": { "kind": "table", "rows": [["What happens", "Number"], ["The string shakes.", ""], ["You talk.", ""], ["Your friend hears.", ""], ["Your friend's cup shakes.", ""]] } },
-          { "type": "problem", "text": "Ada talks to Max on the string telephone. Finn pinches the string. What will Max hear? Why?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "Ada talks to Max on the string telephone. Finn pinches the string. What will Max hear? Why?" },
           { "type": "problem", "text": "Draw a string telephone that will work and one that will not.", "answer": "space", "space": 1.6 },
           { "type": "problem", "text": "A spider's eyes are not much use in the web. How does she know that a bug is there?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Tess wants to talk to her friend around a corner. The string bends and rubs on the wall. Will it work well? What could they do?", "answer": "lines", "lines": 2 }
+          { "type": "oral", "text": "Tess wants to talk to her friend around a corner. The string bends and rubs on the wall. Will it work well? What could they do?" }
         ]
       }
     ]

@@ -50,15 +50,15 @@
     "worksheets": [
       {
         "title": "Shake makes sound",
-        "instructions_parent": "Read each question aloud. Your child may write a word or two, draw, or tell you while you write. In 3 and 6, listen for a reason.",
+        "instructions_parent": "Read each question aloud. Your child writes for 5 and 6, draws for 4 and answers 1, 3 and 7 out loud, and you tick Done. In 3 and 6, listen for a reason.",
         "items": [
           { "type": "oral", "text": "What is a vibration? Show it with your hand, then tell it." },
           { "type": "choice", "text": "Nora hums. Which part of her is shaking?", "choices": ["her throat", "her hair", "her feet"] },
-          { "type": "problem", "text": "A drum is making a loud boom. Ben lays his hand flat on it. What happens to the sound? Why?", "answer": "lines", "lines": 2 },
+          { "type": "oral", "text": "A drum is making a loud boom. Ben lays his hand flat on it. What happens to the sound? Why?" },
           { "type": "problem", "text": "Draw a guitar string that is making a sound. Then draw one that is silent.", "answer": "space", "space": 1.4 },
           { "type": "problem", "text": "What part of a cricket shakes to make its chirp?", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "Mia hits a bell. She takes the stick away, but the bell still rings. What is making the sound now?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "You have a box, a rubber band and a spoon. Tell two ways you could make a sound. What will shake each time?", "answer": "lines", "lines": 2 }
+          { "type": "oral", "text": "You have a box, a rubber band and a spoon. Tell two ways you could make a sound. What will shake each time?" }
         ]
       }
     ]

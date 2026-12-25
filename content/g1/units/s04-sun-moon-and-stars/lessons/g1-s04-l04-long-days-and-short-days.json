@@ -49,10 +49,10 @@
     "worksheets": [
       {
         "title": "Long days and short days",
-        "instructions_parent": "Read each question aloud. In 4, count the boxes together if that helps. In 7, let your child explain it to Gus in their own words.",
+        "instructions_parent": "Read each question aloud. Your child writes for 2, 4 and 5, draws for 6 and answers 7 out loud, and you tick Done. In 4, count the boxes together if that helps. In 7, let your child explain it to Gus in their own words.",
         "items": [
           { "type": "choice", "text": "Which has more daylight?", "choices": ["a day in June", "a day in December"] },
-          { "type": "problem", "text": "How many hours are there in a whole day and night? Does that number change?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "How many hours are there in a whole day and night? Does that number change?", "answer": "box" },
           { "type": "problem", "text": "On a day in March, it is light for 12 hours. How many hours are dark?", "answer": "box" },
           { "type": "problem", "text": "Look at the two strips. The white boxes are light, and the gray boxes are dark. Which one is winter? How do you know?", "answer": "lines", "lines": 1, "visual": [
             { "kind": "grid", "rows": 1, "cols": 24, "shaded": 9, "cell": 0.24, "label": "Strip A" },
@@ -60,7 +60,7 @@
           ] },
           { "type": "problem", "text": "It is June 21, the longest day. What will happen to the days after that?", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "Draw what you might do outside at seven in the evening in summer, and what the same place looks like at seven in the evening in winter.", "answer": "space", "space": 1.8 },
-          { "type": "problem", "text": "Gus says, \"Winter days have fewer hours than summer days.\" What would you tell Gus?", "answer": "lines", "lines": 2 }
+          { "type": "oral", "text": "Gus says, \"Winter days have fewer hours than summer days.\" What would you tell Gus?" }
         ]
       }
     ]
