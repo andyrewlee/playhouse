@@ -152,7 +152,7 @@ Take away the loops and the passage. Give your child the first 15 minutes alone,
 
 1. In a feudal bargain, what does the lord give, and what does the vassal give?
 2. How was a serf's life different from an enslaved person's, and what freedoms did a serf still not have?
-3. Who held the real power in Japan after 1192, and who reigned?
+3. Who held the real power in Japan in the 1200s, and who reigned?
 4. Draw two overlapping circles for Europe and Japan. Put at least two facts in each of the three parts.
 5. Choose one: the church or temple, or the guild. Say one way it helped ordinary people and one way it limited them.
 6. How did mountains and rice make a Japanese estate different from a European one?

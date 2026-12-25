@@ -83,7 +83,7 @@ About 15 minutes.
 
 If you'd been a child in the port of Aralsk around 1960, you'd have fallen asleep to the sound of ships. The Aral Sea was really a lake, but nobody called it that, because you couldn't see across it. It was the fourth-largest lake in the world. Boats came in heavy with bream and carp. There were fish plants to fill, and nearly everyone's father or aunt worked with fish.
 
-Far away, in offices in Moscow, planners were looking at the same water on a map. Two great rivers, the Amu Darya and the Syr Darya, ran for more than a thousand miles, much of the way through dry land and ended in the Aral. To them it seemed like waste. The Soviet Union wanted cotton. They dug canals, thousands of miles of them, and the desert turned green and then white. For a while it looked like a triumph. The country became one of the greatest cotton growers on Earth.
+Far away, in offices in Moscow, planners were looking at the same water on a map. Two great rivers, the Amu Darya and the Syr Darya, ran for more than a thousand miles, much of the way through dry land, and ended in the Aral. To them it seemed like waste. The Soviet Union wanted cotton. They dug canals, thousands of miles of them, and the desert turned green and then white. For a while it looked like a triumph. The country became one of the greatest cotton growers on Earth.
 
 Some scientists had warned that the lake would shrink. Others had answered that the cotton would be worth more than the fish.
 

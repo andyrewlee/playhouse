@@ -50,7 +50,7 @@ About 15 minutes.
 
 **Say:** "How sure are you, from 1 to 5?"
 
-**Your child:** Often puts potatoes in Ireland, chili peppers in India or Thailand, and horses in America. Each mistake is a clue. "Why does it feel as if it's always been there?" Go back to the dinner and cross out again.
+**Your child:** Often puts potatoes in Ireland, chili peppers in India or Thailand, and horses in America. Each mistake is a clue. (Wild horses did once live in North America, but they died out there thousands of years before anyone tamed one.) "Why does it feel as if it's always been there?" Go back to the dinner and cross out again.
 
 ### Step 3. Map: arrows across (8 min)
 

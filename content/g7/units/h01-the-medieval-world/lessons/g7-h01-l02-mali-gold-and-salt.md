@@ -10,7 +10,7 @@ From about 1235 to the 1400s, the empire of **Mali** ruled a great stretch of We
 
 What Mali's people were short of was salt. Bodies need it, animals need it, and before refrigerators it kept meat and fish from going bad. Salt lay in thick slabs under the Sahara, weeks away by camel. So salt went south, gold went north, and towns such as Timbuktu grew where the routes met the river.
 
-Two words do most of the work here. **Supply** is how much of something is for sale. **Demand** is how much people want and can pay for. If supply shrinks or demand grows, the price goes up. If supply grows or demand shrinks, the price goes down. Umbrellas at a beach on a sunny day are hard to sell. When the rain starts, the same umbrella at the same beach costs more, because more people want one and there are still only ten.
+Two words do most of the work here. **Supply** is how much of something is for sale. **Demand** is how much people want and can pay for. If supply shrinks or demand grows, the price goes up. If supply grows or demand shrinks, the price goes down. Rain umbrellas are hard to sell on a sunny street. When the rain starts, the same umbrella on the same street costs more, because more people want one and there are still only ten.
 
 Money works the same way, and that is the surprise of this lesson. Gold *was* money in Cairo. When Mansa Musa, the ruler of Mali, passed through in 1324 and gave gold to nearly everyone who mattered, there was suddenly far more of it about. Each piece bought less.
 
