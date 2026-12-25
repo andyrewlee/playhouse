@@ -78,8 +78,8 @@
         "options": [53, 62, 72],
         "answer": 62,
         "hints": [
-          "10 more means one more ten. How many tens does 52 have?",
-          "Add one ten to the 5 tens. Do the 2 ones change?"
+          "How many tens does 52 have?",
+          "Add one ten and keep the 2 ones."
         ],
         "praise": "One more ten, and the ones stayed the same."
       },
@@ -92,8 +92,8 @@
         "options": [77, 86, 97],
         "answer": 77,
         "hints": [
-          "10 less means one ten fewer. How many tens does 87 have?",
-          "Take one ten away from the 8 tens. Do the ones change?"
+          "How many tens does 87 have?",
+          "Take away one ten and keep the 7 ones."
         ],
         "praise": "One ten fewer, and the ones stayed put."
       },
@@ -106,8 +106,8 @@
         "missing": [36, 66],
         "options": [36, 60, 66],
         "hints": [
-          "Look at the ones digit of every number on the line. What do they all end in?",
-          "The tens digit goes up by one each jump. Which numbers end in 6?"
+          "What digit does every number on the line end in?",
+          "Each jump makes the tens digit one bigger."
         ]
       },
       {
@@ -116,8 +116,8 @@
         "options": [{"text": "30"}, {"text": "39"}, {"text": "50"}],
         "answer": 0,
         "hints": [
-          "40 is 4 tens. Take away one ten. How many tens are left?",
-          "10 less is one row up on the chart, not one box back."
+          "How many tens are in 40?",
+          "Take one of the 4 tens away."
         ]
       },
       {
@@ -129,8 +129,8 @@
         "options": [8, 17, 28],
         "answer": 8,
         "hints": [
-          "18 is a ten and some ones. If the ten goes away, what is left?",
-          "How many loose ones does 18 have?"
+          "What is 18 made of?",
+          "Take the ten away and see how many ones are left."
         ]
       },
       {
@@ -139,8 +139,8 @@
         "options": [{"text": "64"}, {"text": "73"}, {"text": "53"}],
         "answer": 1,
         "hints": [
-          "One row down on the chart is 10 more.",
-          "Which tens digit comes after 6? The ones stay 3."
+          "Is one row down 10 more or 10 less?",
+          "Add one ten to 63 and keep the 3 ones."
         ]
       },
       {

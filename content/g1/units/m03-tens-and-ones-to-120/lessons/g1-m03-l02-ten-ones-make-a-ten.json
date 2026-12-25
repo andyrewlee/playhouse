@@ -84,7 +84,7 @@
         "item": "counter",
         "hints": [
           "Is every box in the frame full?",
-          "Count the counters you put in, one at a time. Do you need more?"
+          "Touch each counter and count: do you need more?"
         ],
         "praise": "You filled the frame. That is one ten."
       },
@@ -97,8 +97,8 @@
         "options": [2, 11, 20],
         "answer": 20,
         "hints": [
-          "Count by tens. You have one bundle. Say 10, then what comes next when you count by tens?",
-          "Show 10 fingers, then 10 fingers again. How many fingers is that?"
+          "When you count by tens, what comes after 10?",
+          "Show 10 fingers, then 10 fingers again, and count them all."
         ]
       },
       {
@@ -110,8 +110,8 @@
         "missing": [40, 70],
         "options": [40, 45, 70],
         "hints": [
-          "Say the tens: 10, 20, 30. What comes after 30?",
-          "Each jump is one more bundle of 10. What comes after 60?"
+          "Count by tens: what comes after 30?",
+          "Now what ten comes after 60?"
         ],
         "praise": "You counted by tens, one bundle at a time."
       },
@@ -121,8 +121,8 @@
         "options": [{"text": "60"}, {"text": "6"}, {"text": "16"}],
         "answer": 0,
         "hints": [
-          "Each ten is a bundle of 10 sticks. Count 6 bundles by tens, one finger for each bundle.",
-          "Did you say 10, 20, 30, 40, 50? Say one more ten. Which number is it?"
+          "Can you count by tens with one finger for each ten?",
+          "Say 10, 20, 30 and keep going until 6 fingers are up."
         ]
       },
       {
@@ -131,8 +131,8 @@
         "options": [{"text": "80"}, {"text": "8"}, {"text": "10"}],
         "answer": 1,
         "hints": [
-          "80 is a tens number. Count by tens up to 80 and hold up a finger for each ten.",
-          "How many fingers are up when you say 80?"
+          "Can you count by tens up to 80?",
+          "Put up a finger for each ten you say."
         ]
       },
       {
@@ -141,7 +141,7 @@
         "options": [{"text": "55"}, {"text": "15"}, {"text": "50"}],
         "answer": 2,
         "hints": [
-          "The ones digit is the digit on the right. Look at it in each number.",
+          "Which digit in each number tells the ones?",
           "Which number has a 0 on the right?"
         ]
       },
@@ -150,8 +150,8 @@
         "say": "Put these tens numbers in counting order.",
         "items": [{"numeral": 20}, {"numeral": 50}, {"numeral": 70}, {"numeral": 90}],
         "hints": [
-          "Which number has the fewest tens? Look at the first digit.",
-          "Count by tens: 10, 20, 30. Which of these numbers do you say first?"
+          "Which number has the fewest tens?",
+          "Look at the first digit of each number."
         ]
       },
       {

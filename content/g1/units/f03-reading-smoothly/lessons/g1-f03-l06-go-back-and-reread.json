@@ -67,13 +67,13 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "If you get mixed up, go back and reread. The other words in the story are clues.", "show": {"text": "Mixed up? Go back and reread!"}},
+      {"type": "show", "say": "When a part of a story is tricky, the other words in the story are clues.", "show": {"text": "The other words are clues."}},
       {
         "type": "choose",
         "say": "You are mixed up about where the cake went. What should you do?",
         "options": [{"text": "Guess and keep going."}, {"text": "Skip to the end."}, {"text": "Go back and reread that part."}],
         "answer": 2,
-        "hints": ["If you guess, will you know what really happened?", "The answer is in the words you already read. Where should you look?"]
+        "hints": ["If you guess, will you know what really happened?", "The answer is in words you already read."]
       },
       {
         "type": "choose",
@@ -81,7 +81,7 @@
         "aloud": true,
         "options": [{"text": "saw"}, {"text": "painted dots on"}, {"text": "lost"}],
         "answer": 0,
-        "hints": ["Jade looked on the steps. What happened when she looked?", "Try each one in the sentence: Jade blank a red drip of jam. Which one makes sense?"]
+        "hints": ["What happened when Jade looked on the steps?", "Try each choice in the sentence in place of spotted."]
       },
       {
         "type": "choose",
@@ -89,14 +89,14 @@
         "aloud": true,
         "options": [{"text": "go to sleep"}, {"text": "show the way"}, {"text": "bake a cake"}],
         "answer": 1,
-        "hints": ["Jade wants to find the cake. What can the drips do for her?", "The drips go up the path to the cake. Do they help Jade know where to go?"]
+        "hints": ["What does Jade want to find?", "The drips go up the path to the cake."]
       },
       {
         "type": "choose",
         "say": "Pete said: I did not eat it. I just had a lick. Did Pete eat the cake?",
         "options": [{"text": "Yes, he ate it all."}, {"text": "No, he just had a lick."}],
         "answer": 1,
-        "hints": ["Go back and reread the first thing Pete said.", "Is the cake still there for the picnic at the end?"]
+        "hints": ["What is the first thing Pete said?", "Is the cake still there for the picnic at the end?"]
       },
       {
         "type": "order",
@@ -119,7 +119,7 @@
           {"text": "Gran and Jade made a cake.", "bin": 1},
           {"text": "It is for the picnic.", "bin": 1}
         ],
-        "hints": ["A clue tells where the cake went. Does this sentence tell where?", "Jade followed something to find Pete. Which sentences tell about it?"]
+        "hints": ["Does this sentence tell where the cake went?", "Jade followed something to find Pete."]
       },
       {"type": "done", "say": "You went back, reread and used the clues! Now let's read away from the screen.", "offscreen": "Clue hunt: a grown-up asks a question about The Missing Cake. You find the sentence with the answer and read it out loud."}
     ]

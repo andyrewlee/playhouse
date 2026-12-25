@@ -77,8 +77,8 @@
         "options": [11, 47, 74],
         "answer": 47,
         "hints": [
-          "40 is 4 tens. Start at 40 and count on 7.",
-          "The tens are written first, on the left. Which number starts with a 4?"
+          "How many tens are in 40?",
+          "Which number has 4 tens on the left and 7 ones on the right?"
         ],
         "praise": "4 tens and 7 ones. You put the tens first."
       },
@@ -91,7 +91,7 @@
         "options": [9, 36, 63],
         "answer": 63,
         "hints": [
-          "60 is 6 tens. Start at 60 and count on 3.",
+          "How many tens are in 60?",
           "Which number has 6 tens on the left and 3 ones on the right?"
         ]
       },
@@ -105,8 +105,8 @@
         "options": [5, 23, 32],
         "answer": 23,
         "hints": [
-          "How many full rows of ten are there? Count them by tens.",
-          "Now start at the tens you counted and count on the stars in the short row."
+          "How many full rows of ten are there?",
+          "Count the full rows by tens, then count on the stars in the short row."
         ]
       },
       {
@@ -115,8 +115,8 @@
         "options": [{"text": "52"}, {"text": "25"}, {"text": "7"}],
         "answer": 0,
         "hints": [
-          "5 tens is 50. Start at 50 and count on 2.",
-          "The tens digit is on the left. Which number has 5 on the left?"
+          "Which digit tells the tens?",
+          "Which number has 5 on the left and 2 on the right?"
         ]
       },
       {
@@ -126,8 +126,8 @@
         "options": [{"numeral": 64}, {"numeral": 46}, {"numeral": 10}],
         "answer": 1,
         "hints": [
-          "Each long blue block is a ten. Count the long ones by tens.",
-          "Now count on one for each small yellow block. Where do you stop?"
+          "How many long blue blocks are there?",
+          "Count the long blocks by tens, then count on each small block."
         ],
         "praise": "You counted the tens first, then the ones."
       },
@@ -137,8 +137,8 @@
         "options": [{"text": "3 tens, 8 ones"}, {"text": "8 tens, 3 ones"}, {"text": "3 tens, 0 ones"}],
         "answer": 0,
         "hints": [
-          "The left digit of 38 tells the tens. What is the left digit?",
-          "The right digit tells the loose ones. What is the right digit of 38?"
+          "Which digit of 38 tells the tens?",
+          "Look at the left digit for tens and the right digit for ones."
         ]
       },
       {
@@ -151,8 +151,8 @@
         "options": [8, 50, 80],
         "answer": 80,
         "hints": [
-          "85 has 5 ones. Take them away and how many tens are left?",
-          "The 8 in 85 means 8 tens. Count by tens 8 times. Where do you stop?"
+          "How many ones are in 85?",
+          "The 8 means 8 tens, so count by tens 8 times."
         ]
       },
       {

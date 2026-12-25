@@ -71,14 +71,14 @@
         "say": "Which word has two syllables? Look for two vowel sounds.",
         "options": [{"text": "cat"}, {"text": "picnic"}, {"text": "dog"}],
         "answer": 1,
-        "hints": ["Find the vowels in each word. Which word has more than one?", "Read each word slowly. Which one has two parts, with a vowel in each?"]
+        "hints": ["Which word has more than one vowel sound?", "Put your hand under your chin and say each word."]
       },
       {
         "type": "choose",
         "say": "Which word has one syllable?",
         "options": [{"text": "rabbit"}, {"text": "fish"}, {"text": "sunset"}],
         "answer": 1,
-        "hints": ["Count the vowel sounds in each word. One vowel sound means one syllable.", "Rabbit has a and i. Sunset has u and e. What about the last one?"]
+        "hints": ["How many vowel sounds do you hear in each word?", "One vowel sound means one syllable."]
       },
       {
         "type": "sort",
@@ -92,28 +92,28 @@
           {"text": "cake", "bin": 0},
           {"text": "napkin", "bin": 1}
         ],
-        "hints": ["A vowel team makes one sound. A silent e makes no sound. Count only the vowel sounds you hear.", "Read the word with your hand under your chin. How many times does your chin drop?"]
+        "hints": ["How many times does your chin drop when you say it?", "A vowel team makes one sound, and a silent e makes none."]
       },
       {
         "type": "choose",
         "say": "Teddy says goat has two syllables, because it has two vowels, o and a. Is Teddy right?",
         "options": [{"text": "No, goat has one syllable."}, {"text": "Yes, Teddy is right."}],
         "answer": 0,
-        "hints": ["Read goat. How many vowel sounds do you hear?", "The o and a are a team. A team makes one vowel sound."]
+        "hints": ["How many vowel sounds do you hear in goat?", "A vowel team makes one vowel sound."]
       },
       {
         "type": "choose",
         "say": "Which word has three syllables?",
         "options": [{"text": "sunset"}, {"text": "boat"}, {"text": "banana"}],
         "answer": 2,
-        "hints": ["Count the vowel sounds in each word. Which word has three?", "Read each word slowly and tap the table once for each vowel sound."]
+        "hints": ["How many vowel sounds do you hear in each word?", "Read each word slowly and tap once for each vowel sound."]
       },
       {
         "type": "choose",
         "say": "Which word has two syllables?",
         "options": [{"text": "seat"}, {"text": "kite"}, {"text": "cupcake"}],
         "answer": 2,
-        "hints": ["Seat has a team and kite has a silent e. How many vowel sounds do they have?", "Look for a word with a vowel sound in two parts."]
+        "hints": ["How many vowel sounds do you hear in each word?", "A vowel team makes one sound, and a silent e makes none."]
       },
       {"type": "done", "say": "You can count syllables by finding vowel sounds! Now let's play away from the screen.", "offscreen": "Vowel sound hunt: write five words. Your child circles each vowel sound in a word, then counts the circles to tell how many syllables it has."}
     ]

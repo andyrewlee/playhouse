@@ -66,7 +66,7 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "Today we count past 100, all the way to 120.", "show": {"text": "99, 100, 101"}},
+      {"type": "show", "say": "Today we count past 100, all the way to 120.", "show": {"text": "105, 106, 107"}},
       {
         "type": "number-line",
         "say": "Count on from 95. Which numbers are missing?",
@@ -75,8 +75,8 @@
         "missing": [100, 101],
         "options": [100, 101, 1000],
         "hints": [
-          "Say the numbers out loud from 95. What comes right after 99?",
-          "After that new number, keep counting by ones, the way 0 is followed by 1, 2, 3."
+          "What number comes right after 99?",
+          "After that new number, count on by ones."
         ],
         "praise": "You counted right over the top of 99."
       },
@@ -88,8 +88,8 @@
         "missing": [109, 110],
         "options": [109, 110, 1010],
         "hints": [
-          "Say the numbers out loud from 104. What comes after 108?",
-          "Think of 8, 9 and the next ten. Count 98, 99, 100, then say the same kind of numbers after 108."
+          "What number comes right after 108?",
+          "The next one is a new ten, like the one after 99."
         ]
       },
       {
@@ -100,8 +100,8 @@
         "missing": [116, 120],
         "options": [116, 120, 200],
         "hints": [
-          "Say the numbers from 112. What comes after 115?",
-          "The last one comes after 119. Think of 18, 19, 20. What comes after 119?"
+          "What number comes right after 115?",
+          "Think of 18, 19 and what comes next, then do the same after 119."
         ]
       },
       {
@@ -112,8 +112,8 @@
         "missing": [60],
         "options": [51, 60, 70],
         "hints": [
-          "Say the numbers from 56. What comes after 59?",
-          "After 9 ones comes a new ten. 50 is 5 tens. What is the next ten after 50?"
+          "What number comes right after 59?",
+          "Count the tens: after 5 tens comes the next ten."
         ]
       },
       {
@@ -122,8 +122,8 @@
         "options": [{"text": "110"}, {"text": "1010"}, {"text": "200"}],
         "answer": 0,
         "hints": [
-          "Is 1010 a number we say when we count to 120? Look at the last rows of the 120 chart in your head.",
-          "After 99 comes 100. After 109 comes the next ten after 100. Which one has 3 digits and starts with 11?"
+          "Do we say 1010 when we count to 120?",
+          "Look for 3 digits, with one more ten than 109."
         ],
         "praise": "You found Lily's mistake and fixed it."
       },
@@ -132,8 +132,8 @@
         "say": "Put these numbers in counting order.",
         "items": [{"numeral": 99}, {"numeral": 101}, {"numeral": 110}, {"numeral": 120}],
         "hints": [
-          "Which number do you say first when you count? Find the one with only 2 digits.",
-          "The others all start with 1 hundred. Look at the next digit: which is smaller, 0, 1 or 2?"
+          "Which number has only 2 digits?",
+          "Look at the middle digit of the others: which is smallest?"
         ]
       },
       {

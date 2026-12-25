@@ -79,8 +79,8 @@
         "options": [7, 34, 70],
         "answer": 70,
         "hints": [
-          "30 is 3 tens and 40 is 4 tens. How many tens is that in all?",
-          "Count by tens from 30, four jumps. Where do you stop?"
+          "How many tens is each number?",
+          "Start at 30 and count by tens, 4 jumps."
         ],
         "praise": "3 tens and 4 tens make 7 tens."
       },
@@ -93,8 +93,8 @@
         "options": [29, 56, 86],
         "answer": 56,
         "hints": [
-          "Add the tens first: 2 tens and 3 tens. How many tens?",
-          "The 6 ones stay the same. Put the tens and the ones together."
+          "How many tens is each number?",
+          "Put the tens together, then keep the 6 ones."
         ]
       },
       {
@@ -106,8 +106,8 @@
         "options": [49, 67, 77],
         "answer": 67,
         "hints": [
-          "Start at 47 and jump 10 more, two times.",
-          "47 has 4 tens. Add 2 more tens. Do the 7 ones change?"
+          "Which number is only tens?",
+          "Start at 47 and jump 10 more, two times."
         ]
       },
       {
@@ -119,8 +119,8 @@
         "missing": [34, 54],
         "options": [34, 45, 54],
         "hints": [
-          "Each jump adds one ten. Look at the ones digit: it stays 4.",
-          "After 24 comes 10 more. What is it?"
+          "What digit does every number on the line end in?",
+          "What is 10 more than 24?"
         ]
       },
       {
@@ -129,8 +129,8 @@
         "options": [{"text": "8 tens and 2 ones"}, {"text": "5 tens and 5 ones"}, {"text": "8 tens and 5 ones"}],
         "answer": 0,
         "hints": [
-          "52 is 5 tens and 2 ones. 30 is 3 tens and no ones.",
-          "Add the tens together. Did any ones get added?"
+          "How many tens are in 52, and how many in 30?",
+          "Add the tens: did any ones get added?"
         ]
       },
       {
@@ -143,8 +143,8 @@
         "options": [4, 40, 70],
         "answer": 40,
         "hints": [
-          "How many tens does 36 have? How many does 76 have?",
-          "How many tens do you add to get from 36 to 76? Write them as a tens number."
+          "Which digit changes from 36 to 76?",
+          "How many tens do you add to get from 3 tens to 7 tens?"
         ]
       },
       {

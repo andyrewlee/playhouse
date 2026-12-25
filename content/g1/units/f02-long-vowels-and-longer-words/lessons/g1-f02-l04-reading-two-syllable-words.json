@@ -73,7 +73,7 @@
         "say": "Where does rabbit split into syllables?",
         "options": [{"text": "rab | bit"}, {"text": "ra | bbit"}, {"text": "rabb | it"}],
         "answer": 0,
-        "hints": ["Find the two vowels, a and i. What letters are between them?", "Two b's sit between the vowels. Split between the two b's."]
+        "hints": ["What letters are between the two vowels?", "Split between the two letters that are the same."]
       },
       {
         "type": "read-word",
@@ -81,14 +81,14 @@
         "word": "basket",
         "options": [{"picture": "basket"}, {"picture": "bucket"}],
         "answer": 0,
-        "hints": ["Split the word between s and k. Read the first part.", "The parts are bas and ket. Put them together."]
+        "hints": ["What does the first part say, up to the s?", "Now read the second part, starting with the k."]
       },
       {
         "type": "choose",
         "say": "Read the two parts: muf, fin. Which word do they make?",
         "options": [{"text": "muffin"}, {"text": "mitten"}, {"text": "puffin"}],
         "answer": 0,
-        "hints": ["Look at the first part. Which word starts with m, u, f?", "Read each word in two parts. Which one is muf and fin?"]
+        "hints": ["Which words start with the first part?", "Now look for the second part at the end."]
       },
       {
         "type": "read-word",
@@ -96,28 +96,28 @@
         "word": "pumpkin",
         "options": [{"picture": "popcorn"}, {"picture": "pumpkin"}],
         "answer": 1,
-        "hints": ["Split the word between the p and the k. Read the first part.", "The parts are pump and kin. Which picture name is that?"]
+        "hints": ["What does the first part say, up to the second p?", "Now read the second part, starting with the k."]
       },
       {
         "type": "choose",
         "say": "Which word is split the right way?",
         "options": [{"text": "cu | pcake"}, {"text": "cup | cake"}, {"text": "cupc | ake"}],
         "answer": 1,
-        "hints": ["Cupcake is two small words put together. What are they?", "Each part needs a vowel sound, and the silent e stays with its part."]
+        "hints": ["Which two small words make this word?", "The silent e stays with its own part."]
       },
       {
         "type": "build-word",
         "say": "Spell the word that means the end of the day, when the sky turns orange. Spell the first part, then the second part.",
         "word": "sunset",
         "letters": ["s", "u", "n", "s", "e", "t", "i"],
-        "hints": ["Say the word in two parts. What are the three sounds in the first part?", "Now spell the second part: /s/ /e/ /t/."]
+        "hints": ["What are the three sounds in the first part?", "Now say the second part and spell its three sounds."]
       },
       {
         "type": "choose",
         "say": "Which word names a small animal with six legs, like an ant?",
         "options": [{"text": "inside"}, {"text": "insect"}, {"text": "invent"}],
         "answer": 1,
-        "hints": ["All three start with in. Read the second part of each word.", "Look for the word whose second part is sect."]
+        "hints": ["What does the second part of each word say?", "These all start with in, so read only what comes after it."]
       },
       {"type": "done", "say": "You can read long words in parts! Now let's play away from the screen.", "offscreen": "Split and read: write napkin, picnic and basket on paper strips. Your child cuts each word between the syllables, reads the parts, then puts them back together and reads the word."}
     ]

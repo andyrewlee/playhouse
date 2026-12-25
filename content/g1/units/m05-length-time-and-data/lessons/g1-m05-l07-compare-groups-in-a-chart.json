@@ -75,8 +75,8 @@
         "options": [{"numeral": 7}, {"numeral": 3}, {"numeral": 11}],
         "answer": 1,
         "hints": [
-          "Match each dog with a cat. How many cats have no dog to match?",
-          "Count the dogs. Then count up to the number of cats. How many steps is that?"
+          "Can you match each dog with a cat?",
+          "Count only the cats that have no dog to match."
         ],
         "praise": "You matched the rows and found the extra cats."
       },
@@ -87,8 +87,8 @@
         "options": [{"numeral": 5}, {"numeral": 14}, {"numeral": 4}],
         "answer": 2,
         "hints": [
-          "Which group is smaller? How many more would it need to be the same as the bigger group?",
-          "Count the rain boots row. Then put up a finger for each number up to the sneakers row. How many fingers?"
+          "Which row is shorter?",
+          "Match the rows and count only the extra sneakers."
         ]
       },
       {
@@ -98,8 +98,8 @@
         "options": [{"numeral": 9}, {"numeral": 3}, {"numeral": 8}],
         "answer": 0,
         "hints": [
-          "In all means put the two groups together. Do you add or subtract?",
-          "Count the apples row. Then keep counting along the bananas row. Where do you stop?"
+          "Do you put the two rows together or find the extra?",
+          "Count the apples row, then keep counting along the bananas row."
         ]
       },
       {
@@ -109,8 +109,8 @@
         "options": [{"numeral": 6}, {"numeral": 0}, {"numeral": 12}],
         "answer": 1,
         "hints": [
-          "Match each red car with a blue car. Are any red cars left over?",
-          "When the two rows are the same length, how many extra are there?"
+          "Can you match each red car with a blue car?",
+          "Are any red cars left with no match?"
         ]
       },
       {
@@ -120,8 +120,8 @@
         "options": [{"text": "How many rainy days are there?"}, {"text": "How many days are there in all?"}, {"text": "How many more sunny days than cloudy days?"}],
         "answer": 2,
         "hints": [
-          "Check each question. How many rainy days are there? How many days in all?",
-          "Now match the cloudy days with sunny days. How many sunny days are extra?"
+          "How many rainy days are there?",
+          "Match each cloudy day with a sunny day and count the extra sunny days."
         ]
       },
       {
@@ -133,8 +133,8 @@
         "options": [2, 8, 9],
         "answer": 8,
         "hints": [
-          "The dogs have as many as the cats, and then 3 extra. Is the dog row longer or shorter?",
-          "Start at 5 and count on 3 more."
+          "Are there more dogs or more cats?",
+          "Start at 5 and count on 3."
         ]
       },
       {

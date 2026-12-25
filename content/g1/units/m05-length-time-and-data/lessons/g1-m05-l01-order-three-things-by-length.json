@@ -73,8 +73,8 @@
         "say": "Put the pencils in order from shortest to longest.",
         "items": [{"picture": "pencil", "size": 0.45}, {"picture": "pencil", "size": 0.7}, {"picture": "pencil", "size": 1}],
         "hints": [
-          "Find the one that is shorter than both of the others. That one goes first.",
-          "Now look at the two that are left. Which of those two is shorter?"
+          "Which pencil is shorter than both of the others?",
+          "Which of the two pencils left is shorter?"
         ],
         "praise": "Shortest, then longer, then longest. You compared all three."
       },
@@ -84,8 +84,8 @@
         "options": [{"picture": "crayon", "size": 0.8}, {"picture": "crayon", "size": 0.4}, {"picture": "crayon", "size": 0.6}],
         "answer": 1,
         "hints": [
-          "Shortest means shorter than all the others. Compare two crayons first.",
-          "Now compare the shorter of those two with the last crayon. Which is shorter still?"
+          "Look at two crayons first: which one is shorter?",
+          "Now is it shorter than the last crayon too?"
         ]
       },
       {
@@ -93,8 +93,8 @@
         "say": "Put the snakes in order. The longest goes first.",
         "items": [{"picture": "snake", "size": 1}, {"picture": "snake", "size": 0.7}, {"picture": "snake", "size": 0.45}],
         "hints": [
-          "Which snake is longer than both of the others? Put it first.",
-          "Look at the two snakes that are left. The longer one comes next."
+          "Which snake is longer than both of the others?",
+          "Which of the two snakes left is longer?"
         ]
       },
       {
@@ -104,7 +104,7 @@
         "answer": 0,
         "hints": [
           "If one ribbon starts farther back, is the race fair?",
-          "To compare fairly, both ribbons have to start at the same place. Which choice does that?"
+          "Both ribbons have to start at the same place."
         ],
         "praise": "Yes. Lining up the ends makes it fair."
       },
@@ -113,8 +113,8 @@
         "say": "Put the trains in order from shortest to longest.",
         "items": [{"picture": "train", "size": 0.5}, {"picture": "train", "size": 0.75}, {"picture": "train", "size": 1}],
         "hints": [
-          "Find the train that is shorter than the other two.",
-          "Of the two trains left, which is shorter? It goes in the middle."
+          "Which train is shorter than the other two?",
+          "Which of the two trains left is shorter?"
         ]
       },
       {

@@ -79,14 +79,14 @@
       {
         "type": "show",
         "say": "An equation is true when both sides are the same amount. It is false when they are not.",
-        "show": {"text": "7 = 8 - 1"}
+        "show": {"text": "6 = 7 - 1"}
       },
       {
         "type": "choose",
         "say": "Is this equation true or false? 5 + 2 = 2 + 5",
         "options": [{"text": "True"}, {"text": "False"}],
         "answer": 0,
-        "hints": ["Work out 5 + 2. Then work out 2 + 5.", "Are both sides the same amount?"]
+        "hints": ["What does the left side make?", "Are both sides the same amount?"]
       },
       {
         "type": "choose",
@@ -94,8 +94,8 @@
         "options": [{"text": "True"}, {"text": "False"}],
         "answer": 1,
         "hints": [
-          "Work out the left side. Then work out the right side.",
-          "4 + 1 makes one number and 5 + 2 makes another. Are they the same?"
+          "What does the left side make?",
+          "Now what does the right side make?"
         ]
       },
       {
@@ -103,7 +103,7 @@
         "say": "Is this equation true or false? 8 = 10 - 3",
         "options": [{"text": "True"}, {"text": "False"}],
         "answer": 1,
-        "hints": ["Work out 10 - 3 first. Count back 3 from 10.", "Is your answer the same as 8?"]
+        "hints": ["What does the right side make?", "Is your answer the same as 8?"]
       },
       {
         "type": "choose",
@@ -111,8 +111,8 @@
         "options": [{"text": "True"}, {"text": "False"}],
         "answer": 0,
         "hints": [
-          "Work out the minus side. Then work out the plus side.",
-          "Do both sides make the same number?"
+          "What does the left side make?",
+          "Now what does the right side make?"
         ]
       },
       {
@@ -121,8 +121,8 @@
         "options": [{"text": "True"}, {"text": "False"}],
         "answer": 1,
         "hints": [
-          "Look at the whole right side, not just the first number. What is 7 + 1?",
-          "Now compare it with 2 + 5. Same or different?"
+          "What does the whole right side make?",
+          "Now what does the left side make?"
         ]
       },
       {
@@ -137,8 +137,8 @@
           {"text": "5 + 5 = 4 + 6", "bin": 0}
         ],
         "hints": [
-          "For each one, work out both sides before you decide.",
-          "Same amount on both sides means true. Different amounts means false."
+          "What does each side of the equal sign make?",
+          "True means both sides are the same amount."
         ]
       },
       {
@@ -147,8 +147,8 @@
         "options": [{"text": "7 = 7 + 1"}, {"text": "6 + 1 = 7"}, {"text": "7 = 8 - 1"}],
         "answer": 0,
         "hints": [
-          "Work out the plus or minus side of each one.",
-          "Find the one where the two sides are different amounts."
+          "What does each side of the equal sign make?",
+          "Look for the one where the two sides are not the same."
         ]
       },
       {

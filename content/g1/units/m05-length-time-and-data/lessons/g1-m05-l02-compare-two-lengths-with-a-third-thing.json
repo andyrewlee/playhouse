@@ -72,8 +72,8 @@
         "options": [{"text": "A small drawing of the couch"}, {"text": "A string as long as the couch"}, {"text": "A cushion from the couch"}],
         "answer": 1,
         "hints": [
-          "Ana can't move the couch. What could she carry to the doorway instead?",
-          "Something as long as the couch, that is easy to carry. Which choice is that?"
+          "Which of these could Ana carry to the doorway?",
+          "Ana needs something that shows how long the couch is."
         ],
         "praise": "Yes. The string carries the couch's length to the door."
       },
@@ -83,8 +83,8 @@
         "options": [{"text": "The table"}, {"text": "The door"}],
         "answer": 1,
         "hints": [
-          "The string and the table are the same length. Did the string reach across the door?",
-          "The door goes farther than the string. So the door goes farther than the table too. Which one is longer?"
+          "Did the string reach all the way across the door?",
+          "The string and the table are the same length, so which one goes farther?"
         ]
       },
       {
@@ -93,8 +93,8 @@
         "options": [{"text": "Rope"}, {"text": "Scarf"}, {"text": "Sock"}],
         "answer": 0,
         "hints": [
-          "Picture them lined up. Which one is longer than the scarf?",
-          "The scarf is longer than the sock, and something is longer than the scarf. Which is that?"
+          "Which one is longer than the scarf?",
+          "Draw a line in the air for each one, the scarf in the middle."
         ]
       },
       {
@@ -103,8 +103,8 @@
         "options": [{"text": "Mia"}, {"text": "Sam"}, {"text": "Lee"}],
         "answer": 2,
         "hints": [
-          "Sam's string is longer than someone's string. Whose?",
-          "Mia's is longer than Sam's, and Sam's is longer than that one. So which one is shorter than both?"
+          "Whose string is shorter than Sam's?",
+          "Draw three lines with Sam's in the middle."
         ]
       },
       {
@@ -112,8 +112,8 @@
         "say": "The sock is shorter than the scarf. The scarf is shorter than the rope. Put them in order from shortest to longest.",
         "items": [{"text": "sock"}, {"text": "scarf"}, {"text": "rope"}],
         "hints": [
-          "Which one is shorter than the scarf? That one goes first.",
-          "The scarf is shorter than one thing. That thing goes last."
+          "Which one is shorter than the scarf?",
+          "Now which one is longer than the scarf?"
         ]
       },
       {
@@ -122,8 +122,8 @@
         "options": [{"text": "Longer"}, {"text": "Shorter"}],
         "answer": 0,
         "hints": [
-          "Which goes farther, the stick or the string? And the string or the pencil?",
-          "The stick beats the string, and the string beats the pencil. So does the stick beat the pencil?"
+          "Which goes farther, the stick or the string?",
+          "The string goes farther than the pencil, and the stick goes farther than the string."
         ],
         "praise": "You used the string in the middle to compare the stick and the pencil."
       },

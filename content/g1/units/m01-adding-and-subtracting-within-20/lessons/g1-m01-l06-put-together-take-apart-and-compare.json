@@ -82,8 +82,8 @@
         "options": [12, 13, 14],
         "answer": 13,
         "hints": [
-          "What are the two parts? Do you add them or take away?",
-          "6 needs 4 to make 10. Take 4 from the 7. What do you add to 10?"
+          "What are the two parts of the basket?",
+          "Take 4 from the 7 to make the 6 a ten: how many are left to add?"
         ]
       },
       {
@@ -96,8 +96,8 @@
         "options": [5, 6, 7],
         "answer": 6,
         "hints": [
-          "You know the whole and the blue part. Which part is missing?",
-          "Think: 9 plus what makes 15? Count up from 9."
+          "Is 15 all the crayons, or just one part?",
+          "Say 9, then put up a finger for each number up to 15."
         ]
       },
       {
@@ -109,7 +109,7 @@
         "options": [6, 7, 8],
         "answer": 7,
         "hints": [
-          "You know the whole and the coins in the left hand. What is missing?",
+          "Is 11 all the coins, or just one hand?",
           "Think: 4 plus what makes 11?"
         ]
       },
@@ -122,7 +122,7 @@
         "options": [4, 5, 6],
         "answer": 5,
         "hints": [
-          "Picture the cars in two lines, Leo's cars next to Ana's. How many of Leo's cars have no partner?",
+          "Who has more cars, Leo or Ana?",
           "Think: 9 plus what makes 14?"
         ],
         "praise": "You compared the two groups by finding the extra cars."
@@ -137,7 +137,7 @@
         "answer": 12,
         "hints": [
           "Who has more stickers, Sam or Kim?",
-          "Kim has as many as Sam and 4 more. Put 8 in your head and count on 4."
+          "Start at Sam's 8 and count on 4."
         ]
       },
       {
@@ -150,7 +150,7 @@
         "answer": 8,
         "hints": [
           "Who has fewer beads, Rosa or Jay?",
-          "Take 5 from 13: take 3 to get to 10, then 2 more. Where do you land?"
+          "Take 3 from 13 to get to 10, then take 2 more."
         ]
       },
       {
@@ -163,8 +163,8 @@
         "answer": 9,
         "picture": "fish",
         "hints": [
-          "Ben has fewer fish than Mia. So who has more?",
-          "Mia has as many as Ben and 3 more. Count on 3 from 6."
+          "Who has more fish, Ben or Mia?",
+          "Start at Ben's 6 and count on 3."
         ]
       },
       {
@@ -173,7 +173,7 @@
         "options": [{"text": "How many more does Leo have?"}, {"text": "How many are left?"}, {"text": "How many in all?"}],
         "answer": 0,
         "hints": [
-          "A compare question is about two groups side by side. Which question is about the gap between two people's groups?",
+          "Which question is about two groups side by side?",
           "Which question names a person and asks how many more?"
         ]
       },

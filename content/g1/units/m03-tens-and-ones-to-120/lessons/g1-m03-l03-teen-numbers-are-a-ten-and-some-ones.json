@@ -83,8 +83,8 @@
         "container": "double-ten-frame",
         "item": "counter",
         "hints": [
-          "Fill the first frame all the way. How many counters is that?",
-          "Now put loose ones in the other frame. Count on from your full ten as you put them in."
+          "How many counters fill the first frame?",
+          "Count on from 10 as you fill the other frame."
         ],
         "praise": "One full ten and 3 more ones. That is 13."
       },
@@ -97,8 +97,8 @@
         "options": [15, 16, 61],
         "answer": 16,
         "hints": [
-          "Start at 10 and count on 6, a finger for each.",
-          "A ten and 6 ones. Which teen number has a 6 on the right?"
+          "What number comes right after 10?",
+          "Which number has a 1 for the ten and a 6 for the ones?"
         ]
       },
       {
@@ -111,8 +111,8 @@
         "options": [1, 8, 18],
         "answer": 8,
         "hints": [
-          "Say 10, then count on to 18. How many numbers did you say after 10?",
-          "Look at the digit on the right of 18. What does it tell you?"
+          "What number comes right after 10?",
+          "Say 10, then put up a finger for each number up to 18."
         ],
         "praise": "You saw the ones hiding in 18."
       },
@@ -125,8 +125,8 @@
         "options": [19, 20, 91],
         "answer": 19,
         "hints": [
-          "Start at 10 and count on 9. What do you land on?",
-          "A ten and 9 ones. Which number starts with 1 for the ten and has 9 on the right?"
+          "What number comes right after 10?",
+          "Which number has a 1 for the ten and a 9 for the ones?"
         ]
       },
       {
@@ -135,8 +135,8 @@
         "options": [{"text": "12"}, {"text": "21"}, {"text": "3"}],
         "answer": 0,
         "hints": [
-          "Start at 10 and count on 2 ones. Where do you land?",
-          "In a teen number, the ten is written first as a 1. Which number starts with 1?"
+          "How do you count on 2 from 10?",
+          "Which number has a 1 for the ten and a 2 for the ones?"
         ]
       },
       {
@@ -146,8 +146,8 @@
         "options": [{"numeral": 6}, {"numeral": 51}, {"numeral": 15}],
         "answer": 2,
         "hints": [
-          "The long blue block is a ten. How many small yellow blocks are there?",
-          "Say 10 for the long block. Then count on one for each small block. Where do you stop?"
+          "How many small yellow blocks are there?",
+          "Say 10 for the long block, then count on each small block."
         ],
         "praise": "One ten and some ones. You read the blocks."
       },
@@ -157,8 +157,8 @@
         "options": [{"text": "7"}, {"text": "1"}, {"text": "17"}],
         "answer": 0,
         "hints": [
-          "Think of 17 sticks: one bundle of ten and some loose sticks. How many are loose?",
-          "Look at the digit on the right of 17. That digit tells the ones."
+          "Which digit of 17 tells the ones?",
+          "Look at the digit on the right."
         ]
       },
       {

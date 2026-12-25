@@ -80,7 +80,7 @@
         "options": [{"numeral": 12}, {"numeral": 6}, {"numeral": 13}],
         "answer": 0,
         "hints": [
-          "Are 3 + 9 and 9 + 3 made of the same two numbers?",
+          "Look at 3 + 9 and 9 + 3: are they the same two numbers?",
           "If you turn a plate of counters around, does the number of counters change?"
         ]
       },
@@ -93,8 +93,8 @@
         "options": [10, 11, 12],
         "answer": 11,
         "hints": [
-          "Which number is bigger, 2 or 9? Put that number in your head.",
-          "Now count on 2 from 9. Where do you stop?"
+          "Which number is bigger, 2 or 9?",
+          "Start at 9 and count on 2."
         ],
         "praise": "You started with the bigger number, so you only had to count on 2."
       },
@@ -107,8 +107,8 @@
         "options": [12, 13, 14],
         "answer": 13,
         "hints": [
-          "Which number is bigger? Start there.",
-          "9 needs 1 to make 10. Take 1 from the 4. What do you add to 10?"
+          "Which number is bigger, 4 or 9?",
+          "Take 1 from the 4 to make the 9 a ten: how many are left to add?"
         ]
       },
       {
@@ -117,8 +117,8 @@
         "options": [{"text": "6 + 6"}, {"text": "9 + 6"}, {"text": "9 + 9"}],
         "answer": 1,
         "hints": [
-          "Turning it around keeps the same two numbers. Which choice keeps both numbers?",
-          "Look at each choice. Does it have a 6 and a 9?"
+          "Which choice has the same two numbers?",
+          "Look for a 6 and a 9 in each choice."
         ]
       },
       {
@@ -127,8 +127,8 @@
         "options": [{"text": "7 + 5"}, {"text": "5 + 3"}, {"text": "7 + 3"}],
         "answer": 2,
         "hints": [
-          "Ten partners are two numbers that make 10. Which numbers here are ten partners?",
-          "7 needs how many more to make 10? Is that number in the problem?"
+          "Which two of these numbers make 10?",
+          "7 needs how many more to make 10?"
         ]
       },
       {
@@ -137,8 +137,8 @@
         "options": [{"numeral": 14}, {"numeral": 16}, {"numeral": 15}],
         "answer": 2,
         "hints": [
-          "Which two numbers make 10?",
-          "6 and 4 make 10. Then add the 5. What is 10 and 5 more?"
+          "Which two of these numbers make 10?",
+          "6 and 4 make 10: now add the 5."
         ]
       },
       {
@@ -147,8 +147,8 @@
         "options": [{"numeral": 15}, {"numeral": 17}, {"numeral": 16}],
         "answer": 1,
         "hints": [
-          "Which two numbers make 10?",
-          "2 and 8 make 10. Then add the 7. What is 10 and 7 more?"
+          "Which two of these numbers make 10?",
+          "2 and 8 make 10: now add the 7."
         ]
       },
       {
@@ -160,8 +160,8 @@
         "options": [10, 11, 12],
         "answer": 11,
         "hints": [
-          "Which is bigger, 3 or 8? Put it in your head.",
-          "Count on 3 from 8, with a finger up for each number."
+          "Which number is bigger, 3 or 8?",
+          "Start at 8 and count on 3, with a finger up for each number."
         ]
       },
       {

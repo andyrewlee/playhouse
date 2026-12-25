@@ -85,8 +85,8 @@
         "options": [{"text": "5 + 3"}, {"text": "5 + 2"}, {"text": "9 - 1"}],
         "answer": 1,
         "hints": [
-          "Work out each choice. What is 5 + 3? What is 9 - 1?",
-          "You need a choice that makes exactly 7. Count on from 5 for each plus."
+          "How many does the first choice make?",
+          "Work out each choice on your fingers and look for 7."
         ]
       },
       {
@@ -95,8 +95,8 @@
         "options": [{"text": "True"}, {"text": "False"}],
         "answer": 0,
         "hints": [
-          "What is on the left of the equal sign? What is on the right?",
-          "The equal sign asks: are both sides the same amount? Are they?"
+          "What number is on each side of the equal sign?",
+          "Are both sides the same amount?"
         ]
       },
       {
@@ -105,8 +105,8 @@
         "options": [{"text": "8 = 4 + 5"}, {"text": "9 = 4 + 4"}, {"text": "8 = 4 + 4"}],
         "answer": 2,
         "hints": [
-          "Work out the plus side of each one first.",
-          "4 + 4 is a double. Which equation puts the right number with it?"
+          "How many do 4 and 4 make?",
+          "Work out the plus side of each one, then look at the other side."
         ]
       },
       {
@@ -115,8 +115,8 @@
         "options": [{"text": "True"}, {"text": "False"}],
         "answer": 0,
         "hints": [
-          "Work out the left side. Then work out the right side.",
-          "Is 4 + 2 the same amount as 3 + 3?"
+          "What does the left side make?",
+          "Now what does the right side make?"
         ]
       },
       {
@@ -125,8 +125,8 @@
         "options": [{"text": "5 + 5"}, {"text": "10 - 2"}, {"text": "10 - 1"}],
         "answer": 2,
         "hints": [
-          "First work out 5 + 4.",
-          "Now work out each choice. Which one makes the same number?"
+          "How many do 5 and 4 make?",
+          "Work out each choice and look for that same number."
         ]
       },
       {
@@ -141,8 +141,8 @@
           {"text": "7 = 6", "bin": 1}
         ],
         "hints": [
-          "For each one, work out both sides of the equal sign.",
-          "Same amount on both sides means true. Different amounts means false."
+          "What does each side of the equal sign make?",
+          "True means both sides are the same amount."
         ]
       },
       {

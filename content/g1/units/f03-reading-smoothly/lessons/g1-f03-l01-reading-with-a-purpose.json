@@ -73,14 +73,14 @@
         "aloud": true,
         "options": [{"text": "How to Make a Box Boat"}, {"text": "Frogs in the Pond"}, {"text": "Max and the Lost Sock"}],
         "answer": 0,
-        "hints": ["What do you want to learn about? Say it out loud.", "Read each title. Which title has the word boat in it?"]
+        "hints": ["What do you want to learn to make?", "Look for that word in a title."]
       },
       {
         "type": "choose",
         "say": "Read: 'A tadpole has a long tail and no legs.' What does a tadpole have?",
         "options": [{"text": "two legs"}, {"text": "a long tail"}, {"text": "a red hat"}],
         "answer": 1,
-        "hints": ["Find the word has in the sentence. What comes right after it?", "The sentence says no legs. So which one can it not be?"]
+        "hints": ["What comes right after the word has?", "The sentence says no legs, so cross that one out."]
       },
       {
         "type": "order",
@@ -91,14 +91,14 @@
           {"text": "The tadpole gets front legs."},
           {"text": "The tail shrinks. It is a frog!"}
         ],
-        "hints": ["What comes out of an egg? Start there.", "Which legs come first, the back legs or the front legs?"]
+        "hints": ["Where does a tadpole come from?", "Which legs come first, the back legs or the front legs?"]
       },
       {
         "type": "choose",
         "say": "Read: 'The frog sat on a log. It snapped up a bug.' What did the frog eat?",
         "options": [{"text": "a log"}, {"text": "a leaf"}, {"text": "a bug"}],
         "answer": 2,
-        "hints": ["Read the second sentence again. What did the frog snap up?", "The frog sat on the log. Did it eat the thing it sat on?"]
+        "hints": ["What did the frog snap up?", "Read the second sentence again."]
       },
       {
         "type": "sort",
@@ -110,7 +110,7 @@
           {"text": "It swims like a little fish.", "bin": 0},
           {"text": "It sits on a log and snaps up bugs.", "bin": 1}
         ],
-        "hints": ["Does it have legs yet? A tadpole has none.", "A tadpole lives only in the pond. Which ones need legs?"]
+        "hints": ["Does it have legs yet?", "A tadpole lives only in the pond and has no legs."]
       },
       {"type": "done", "say": "You read to find out, and you found out! Now let's read away from the screen.", "offscreen": "Pick a book or a box from the kitchen. Before reading, say one thing you want to find out. Read it with a grown-up and tell what you found."}
     ]

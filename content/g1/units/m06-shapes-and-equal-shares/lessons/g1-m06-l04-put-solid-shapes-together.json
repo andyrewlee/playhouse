@@ -78,8 +78,8 @@
         "options": [{"shape": "cylinder"}, {"shape": "cube"}, {"shape": "cone"}],
         "answer": 1,
         "hints": [
-          "A cube has 6 flat faces, and every face is a square.",
-          "Which shape looks like a die? It has no curved parts."
+          "Which shape has no curved part?",
+          "Which shape looks like a die?"
         ]
       },
       {
@@ -88,7 +88,7 @@
         "options": [{"shape": "cone"}, {"shape": "cube"}, {"shape": "cylinder"}],
         "answer": 0,
         "hints": [
-          "The top of a rocket comes to a point.",
+          "Is the top of a rocket flat or pointy?",
           "Which solid has a point, like a party hat?"
         ]
       },
@@ -98,8 +98,8 @@
         "options": [{"shape": "cone"}, {"shape": "rectangular-prism"}, {"shape": "cylinder"}],
         "answer": 1,
         "hints": [
-          "Two cubes in a row make a long box shape. Does it have any curved parts?",
-          "A cereal box is a rectangular prism: a box shape with flat faces. Which picture shows one?"
+          "Does the new shape have any curved parts?",
+          "Look for a long box with flat faces."
         ]
       },
       {
@@ -108,8 +108,8 @@
         "options": [{"shape": "cube"}, {"shape": "cone"}, {"shape": "cylinder"}],
         "answer": 2,
         "hints": [
-          "A can has two flat circle ends and a curved side.",
-          "The cone is on top. Which solid looks like a can?"
+          "What does a can look like at its two ends?",
+          "Look for two flat circles and a curved side."
         ]
       },
       {
@@ -121,8 +121,8 @@
         "options": [5, 6, 7],
         "answer": 6,
         "hints": [
-          "One tower is 3 cubes. The second tower is 3 more cubes.",
-          "Start at 3 and count on 3 more: 4, 5 and what?"
+          "How many cubes are in one tower?",
+          "Start at 3 and count on 3 more."
         ]
       },
       {
@@ -136,8 +136,8 @@
           {"picture": "box", "bin": 0}
         ],
         "hints": [
-          "Run your finger over each shape in your mind. Does any part bend round?",
-          "A can and a party hat both have a curved part. Which shapes are they?"
+          "Does any part of this shape bend round?",
+          "Would it roll if you put it on its side?"
         ]
       },
       {

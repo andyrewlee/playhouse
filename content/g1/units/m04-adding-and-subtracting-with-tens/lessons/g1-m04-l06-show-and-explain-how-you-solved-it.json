@@ -77,8 +77,8 @@
         "options": [48, 75, 78],
         "answer": 75,
         "hints": [
-          "Which number is only tens? Add the tens first.",
-          "4 tens and 3 tens make how many tens? Keep the 5 ones."
+          "Which number is only tens?",
+          "Put the tens together and keep the 5 ones."
         ],
         "praise": "Tens with tens, and the ones stayed."
       },
@@ -92,7 +92,7 @@
         "answer": 43,
         "hints": [
           "Do 6 ones and 7 ones make a new ten?",
-          "36 needs 4 to make 40. How many of the 7 are left?"
+          "Use 4 of the 7 to make 40: how many are left to add?"
         ]
       },
       {
@@ -104,8 +104,8 @@
         "options": [3, 30, 110],
         "answer": 30,
         "hints": [
-          "70 is 7 tens and 40 is 4 tens.",
-          "Take 4 tens away from 7 tens. How many tens are left?"
+          "How many tens does Sam have?",
+          "7 tens take away 4 tens is how many tens?"
         ]
       },
       {
@@ -115,7 +115,7 @@
         "answer": 0,
         "hints": [
           "Is 6 some tens or some ones?",
-          "Ones go with ones. Which digit of 52 shows the ones?"
+          "Which digit of 52 shows the ones?"
         ]
       },
       {
@@ -125,7 +125,7 @@
         "answer": 1,
         "hints": [
           "6 tens take away 2 tens is how many tens?",
-          "Is the answer a tens number? Does it end in 0?"
+          "6 tens take away 2 tens is still tens, so it ends in 0."
         ]
       },
       {
@@ -138,7 +138,7 @@
         "answer": 68,
         "hints": [
           "Which digit changes when you add one ten?",
-          "5 tens and one more ten is how many tens? The 8 ones stay."
+          "Add one ten to the 5 tens and keep the 8 ones."
         ]
       },
       {
@@ -151,8 +151,8 @@
         "options": [43, 61, 83],
         "answer": 43,
         "hints": [
-          "Start at 63 and go back 2 tens.",
-          "63 has 6 tens. Take away 2 tens. The 3 ones stay."
+          "How many tens are in 63?",
+          "Take 2 tens away from 63 and keep the 3 ones."
         ]
       },
       {

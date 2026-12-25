@@ -80,7 +80,7 @@
         "answer": 47,
         "hints": [
           "Which digit of 42 tells the ones?",
-          "Add the 5 to the 2 ones. Do the 4 tens change?"
+          "Add the 5 to the 2 ones and keep the 4 tens."
         ],
         "praise": "Ones with ones. The tens stayed the same."
       },
@@ -93,8 +93,8 @@
         "options": [67, 64, 103],
         "answer": 67,
         "hints": [
-          "4 is only ones. Which part of 63 is ones?",
-          "3 ones and 4 ones make how many ones? Keep the 6 tens."
+          "Which digit of 63 tells the ones?",
+          "Add the 4 to the 3 ones and keep the 6 tens."
         ]
       },
       {
@@ -106,8 +106,8 @@
         "options": [76, 78, 105],
         "answer": 78,
         "hints": [
-          "Turn it around and start at the bigger number.",
-          "Start at 75 and count on 3 ones."
+          "Which number is bigger, 3 or 75?",
+          "Start at 75 and count on 3."
         ]
       },
       {
@@ -116,8 +116,8 @@
         "options": [{"text": "Added the 5 to the tens"}, {"text": "Added the 5 to the ones"}, {"text": "Took 5 away"}],
         "answer": 0,
         "hints": [
-          "34 and 5 more should be just a little more than 34. Is 84 just a little more?",
-          "Look at the digits of 84. Which digit grew by 5?"
+          "Is 84 just a little more than 34?",
+          "Which digit of 34 grew by 5?"
         ]
       },
       {
@@ -131,7 +131,7 @@
         "answer": 5,
         "hints": [
           "Do the tens change from 54 to 59?",
-          "How many ones do you add to 4 ones to get 9 ones?"
+          "4 ones and how many more make 9 ones?"
         ]
       },
       {
@@ -143,8 +143,8 @@
         "options": [88, 151, 87],
         "answer": 88,
         "hints": [
-          "7 is ones. How many ones does 81 have?",
-          "1 one and 7 ones make how many ones? The 8 tens stay."
+          "Which digit of 81 tells the ones?",
+          "Add the 7 to the 1 one and keep the 8 tens."
         ]
       },
       {

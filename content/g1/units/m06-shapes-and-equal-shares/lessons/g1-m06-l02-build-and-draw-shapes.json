@@ -75,8 +75,8 @@
         "options": [{"numeral": 2}, {"numeral": 4}, {"numeral": 3}],
         "answer": 2,
         "hints": [
-          "Each straight side is one stick. How many sides does a triangle have?",
-          "Draw a triangle with your finger. How many straight lines do you draw?"
+          "How many sides does a triangle have?",
+          "Draw a triangle with your finger and count each straight line."
         ]
       },
       {
@@ -85,8 +85,8 @@
         "options": [{"shape": "square"}, {"shape": "triangle"}, {"shape": "hexagon"}],
         "answer": 0,
         "hints": [
-          "One stick makes one side. Which shape has 4 sides?",
-          "All 4 sticks are the same length. Which shape has 4 sides that are all the same?"
+          "How many sides can you make with 4 sticks?",
+          "Count the sides of each shape."
         ]
       },
       {
@@ -96,8 +96,8 @@
         "options": [{"numeral": 4}, {"numeral": 6}, {"numeral": 5}],
         "answer": 1,
         "hints": [
-          "Every place two sides meet is a corner. A hexagon has as many corners as it has sides.",
-          "Count the corners on the hexagon, touching each one once. Where did you start?"
+          "Where do two sides meet?",
+          "Touch each corner once as you count."
         ]
       },
       {
@@ -106,8 +106,8 @@
         "options": [{"text": "Yes, it has 3 lines."}, {"text": "No, it is not closed."}],
         "answer": 1,
         "hints": [
-          "A triangle has to be closed. Do all the lines join?",
-          "If there is a gap, would water leak out? What does Lee need to fix?"
+          "Do all the lines join up?",
+          "A triangle is closed, with no gaps."
         ]
       },
       {
@@ -115,8 +115,8 @@
         "say": "Put the shapes in order from fewest sides to most sides.",
         "items": [{"shape": "circle"}, {"shape": "triangle"}, {"shape": "rectangle"}, {"shape": "hexagon"}],
         "hints": [
-          "Which shape has no straight sides at all? Put it first.",
-          "Count the sides: a triangle has 3, a rectangle 4, a hexagon 6. Which comes after the triangle?"
+          "Which shape has no straight sides at all?",
+          "Count the sides on each of the others."
         ]
       },
       {
@@ -128,8 +128,8 @@
         "options": [5, 6, 9],
         "answer": 6,
         "hints": [
-          "One triangle is 3 sticks. The second triangle is 3 more sticks.",
-          "Start at 3 and count on 3 more: 4, 5 and what?"
+          "How many sticks are in one triangle?",
+          "Start at 3 and count on 3 more."
         ]
       },
       {

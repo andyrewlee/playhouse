@@ -81,26 +81,26 @@
         "say": "Which sentence is written the right way?",
         "options": [{"text": "the cat ran."}, {"text": "The cat ran."}, {"text": "The cat ran"}],
         "answer": 1,
-        "hints": ["Look at the first word of each sentence. Does it start with a capital letter?", "Now look at the very end. Is there an end mark?"]
+        "hints": ["Which ones start with a capital letter?", "Now look for an end mark."]
       },
       {
         "type": "choose",
         "say": "Which sentence is written the right way?",
         "options": [{"text": "Can you swim?"}, {"text": "can you swim?"}, {"text": "Can you swim"}],
         "answer": 0,
-        "hints": ["Check the start: which ones begin with a capital letter?", "Check the end: this sentence asks something. Which one has a question mark?"]
+        "hints": ["Which ones start with a capital letter?", "This sentence asks something, so look at the end mark."]
       },
       {
         "type": "order",
         "say": "Put the words in order to make a sentence.",
         "items": [{"text": "The"}, {"text": "dog"}, {"text": "can"}, {"text": "dig."}],
-        "hints": ["Which word has a capital letter? That one goes first.", "Which word has the period? That one goes last."]
+        "hints": ["Which word has a capital letter?", "The word with the period goes last."]
       },
       {
         "type": "order",
         "say": "Put the words in order to make a sentence.",
         "items": [{"text": "Chad"}, {"text": "has"}, {"text": "a"}, {"text": "red"}, {"text": "net."}],
-        "hints": ["Find the word with the capital letter. It starts the sentence.", "Find the word with the end mark. Then read it all to check it makes sense."]
+        "hints": ["Which word has a capital letter?", "The word with the end mark goes last."]
       },
       {
         "type": "read-word",
@@ -108,7 +108,7 @@
         "word": "truck",
         "options": [{"picture": "duck"}, {"picture": "truck"}, {"picture": "clock"}],
         "answer": 1,
-        "hints": ["Look at the first two letters. What sounds do they make together?", "Now blend the rest: the vowel and the ck at the end. Which picture is it?"]
+        "hints": ["What sounds do the first two letters make?", "Now slide on to the vowel and the ck."]
       },
       {
         "type": "read-word",
@@ -116,7 +116,7 @@
         "word": "crab",
         "options": [{"picture": "clap"}, {"picture": "cat"}, {"picture": "crab"}],
         "answer": 2,
-        "hints": ["Say the sound of each letter, one at a time.", "Now blend them with no stops. Did you keep the second letter? Which picture is it?"]
+        "hints": ["What sounds do the first two letters make?", "Blend all the letters with no stops."]
       },
       {
         "type": "read-word",
@@ -124,21 +124,21 @@
         "word": "dish",
         "options": [{"picture": "fish"}, {"picture": "dish"}, {"picture": "duck"}],
         "answer": 1,
-        "hints": ["Find the letter team at the end. What sound does it make?", "Now look at the first letter. Which picture starts with that sound?"]
+        "hints": ["What sound does the letter team at the end make?", "Now look at the first letter and say its sound."]
       },
       {
         "type": "choose",
         "say": "Which word means to bump into something hard?",
         "options": [{"text": "trash"}, {"text": "crab"}, {"text": "crash"}],
         "answer": 2,
-        "hints": ["The word ends with a letter team. Which words end with sh?", "Now look at the start. Which one starts with c and r?"]
+        "hints": ["Which words end with a letter team?", "Now read the first two letters of each one."]
       },
       {
         "type": "choose",
         "say": "Read: Did the frog jump in the pond. Which end mark should this sentence have?",
         "options": [{"text": "."}, {"text": "?"}, {"text": "!"}],
         "answer": 1,
-        "hints": ["Read the sentence again. Is it telling something or asking something?", "An asking sentence needs a special mark. Which one is it?"]
+        "hints": ["Is the sentence telling something or asking something?", "An asking sentence needs its own special mark."]
       },
       {"type": "done", "say": "You read words and sentences! Now let's play away from the screen.", "offscreen": "Sentence Doctor: write a short sentence with one thing wrong, like 'the hen sat on a nest' with no capital or no end mark. Your child reads it, finds what is missing and fixes it with a crayon. Then your child writes a broken sentence for you to fix."}
     ]

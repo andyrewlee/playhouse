@@ -89,8 +89,8 @@
         "options": [2, 3, 4],
         "answer": 3,
         "hints": [
-          "Start at 8. How many hops to get to 11?",
-          "Count up: 9, 10, 11. How many numbers did you say?"
+          "How many hops from 8 to 11?",
+          "Say 8, then put up a finger for each number up to 11."
         ]
       },
       {
@@ -102,8 +102,8 @@
         "options": [11, 12, 13],
         "answer": 12,
         "hints": [
-          "6 + 6 is a double. Do you know a double close to it?",
-          "5 + 5 is 10. Each 5 grows by 1. How much bigger is the total?"
+          "What is 5 and 5?",
+          "Each 5 grows by 1, so count on 2 from 10."
         ]
       },
       {
@@ -116,8 +116,8 @@
         "options": [4, 5, 13],
         "answer": 5,
         "hints": [
-          "Is 9 a part or the total? So is the missing number bigger or smaller than 9?",
-          "Turn it around: 4 plus what makes 9? Count up from 4."
+          "Is 9 a part or the total?",
+          "Say 4, then put up a finger for each number up to 9."
         ]
       },
       {
@@ -131,8 +131,8 @@
         "options": [5, 6, 7],
         "answer": 6,
         "hints": [
-          "9 needs 1 to make 10. How many more from 10 to 15?",
-          "Add the 1 you used to make 10 and the rest you counted up to 15."
+          "How many more does 9 need to make 10?",
+          "Now how many more from 10 to 15?"
         ]
       },
       {
@@ -145,8 +145,8 @@
         "options": [7, 8, 9],
         "answer": 8,
         "hints": [
-          "7 needs 3 to make 10. Then how many more to get to 15?",
-          "Put the 3 and the 5 together."
+          "How many more does 7 need to make 10?",
+          "Now how many more from 10 to 15?"
         ]
       },
       {
@@ -160,7 +160,7 @@
         "answer": 7,
         "hints": [
           "Is 12 a part or the total?",
-          "Turn it around: 5 plus what makes 12? Count up from 5."
+          "Say 5, then put up a finger for each number up to 12."
         ]
       },
       {
@@ -169,8 +169,8 @@
         "options": [{"numeral": 14}, {"numeral": 5}, {"numeral": 6}],
         "answer": 2,
         "hints": [
-          "Ten partners: what goes with 4 to make 10?",
-          "Say 4, then put up a finger for each number up to 10. How many fingers?"
+          "What goes with 4 to make 10?",
+          "Show 4 fingers: how many are still down?"
         ]
       },
       {

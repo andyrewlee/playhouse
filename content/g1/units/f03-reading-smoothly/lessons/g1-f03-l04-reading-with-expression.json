@@ -72,14 +72,14 @@
         "say": "Which sentence should you read with your voice going up at the end, like asking?",
         "options": [{"text": "It is a fox."}, {"text": "It is a fox!"}, {"text": "Is it a fox?"}],
         "answer": 2,
-        "hints": ["Look at the mark at the end of each sentence.", "A question asks something. Which mark is the asking mark?"]
+        "hints": ["What mark is at the end of each sentence?", "Which mark is the asking mark?"]
       },
       {
         "type": "choose",
         "say": "Meg yelled when the tent rocked. Which sentence shows a strong, loud voice?",
         "options": [{"text": "Help."}, {"text": "Help!"}, {"text": "Help?"}],
         "answer": 1,
-        "hints": ["Which mark means say it with strong feeling?", "The question mark asks. The period is calm. Which one is left?"]
+        "hints": ["Which mark means say it with strong feeling?", "The question mark asks, and the period is calm."]
       },
       {
         "type": "sort",
@@ -91,14 +91,14 @@
           {"text": "It was Pip the pup!", "bin": 1},
           {"text": "You made me jump!", "bin": 1}
         ],
-        "hints": ["Look at the last mark in each sentence.", "Does the sentence end with a hook and a dot, or a line and a dot?"]
+        "hints": ["What mark is at the end?", "A hook and a dot is asking, and a line and a dot is strong."]
       },
       {
         "type": "choose",
         "say": "Read: 'Help!' yelled Meg. Who is talking?",
         "options": [{"text": "Meg"}, {"text": "Dad"}, {"text": "Pip"}],
         "answer": 0,
-        "hints": ["Find the word yelled. Who yelled?", "The name after yelled tells who said the words in the quotation marks."]
+        "hints": ["Which word tells how someone talked?", "Look at the name right after yelled."]
       },
       {
         "type": "choose",
@@ -106,9 +106,9 @@
         "aloud": true,
         "options": [{"text": "sleepy"}, {"text": "bored"}, {"text": "scared"}],
         "answer": 2,
-        "hints": ["Something is thumping outside in the dark. How would you feel?", "Meg yelled for help. Do you yell for help when you feel sleepy?"]
+        "hints": ["How would you feel if something thumped in the dark?", "Meg yelled for help: when do you do that?"]
       },
-      {"type": "say-aloud", "say": "Read this to your grown-up with expression. Make your voice go up at the question mark: \"Is it a fox?\" asked Meg.", "hints": ["Point to the question mark. What does your voice do there?", "Pretend you are Meg in the dark tent. Read it the way Meg would ask."]},
+      {"type": "say-aloud", "say": "Read this to your grown-up with expression. Make your voice go up at the question mark: \"Is it a fox?\" asked Meg.", "hints": ["What does your voice do at the question mark?", "Pretend you are Meg in the dark tent."]},
       {"type": "done", "say": "Your voice showed what the words mean! Now let's read away from the screen.", "offscreen": "Read Who Is in the Tent? with a grown-up. You read Meg, and your grown-up reads Dad. Then swap."}
     ]
   }

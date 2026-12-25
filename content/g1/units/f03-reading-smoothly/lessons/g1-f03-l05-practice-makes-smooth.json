@@ -69,14 +69,14 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "Each time you read a story again, it gets smoother. Fewer bumps, more expression, and you still know what it means.", "show": {"text": "Read it. Read it again. Read it one more time!"}},
+      {"type": "show", "say": "Today you read a story again. Each time, listen for what changes.", "show": {"text": "Read it. Read it again. Read it one more time!"}},
       {
         "type": "choose",
         "say": "Why do good readers read a story more than once?",
         "aloud": true,
         "options": [{"text": "to make it smoother and know it better"}, {"text": "because they read it wrong"}, {"text": "to go as fast as they can"}],
         "answer": 0,
-        "hints": ["Think about your reading chart. What happened the second time you read?", "Is the point to race, or to sound good and understand?"]
+        "hints": ["What happened the second time you read?", "Is the point to race, or to sound good and understand?"]
       },
       {
         "type": "choose",
@@ -84,7 +84,7 @@
         "aloud": true,
         "options": [{"text": "the first read"}, {"text": "the second read"}, {"text": "the third read"}],
         "answer": 2,
-        "hints": ["A stumble is a bump. Is a smooth read one with lots of bumps or few?", "Find the read with the fewest stumbles."]
+        "hints": ["Does a smooth read have lots of bumps or few?", "Find the read with the fewest stumbles."]
       },
       {
         "type": "choose",
@@ -92,7 +92,7 @@
         "aloud": true,
         "options": [{"text": "in a sad, slow voice"}, {"text": "in a fast, proud voice"}, {"text": "in a sleepy voice"}],
         "answer": 1,
-        "hints": ["Look at the exclamation marks. Are they calm or strong?", "The bee is bragging that it is quick. How does a bragging bee sound?"]
+        "hints": ["Are the exclamation marks calm or strong?", "How does a bragging bee sound?"]
       },
       {
         "type": "order",
@@ -110,9 +110,9 @@
         "say": "Why did the snail get to the top of the hill?",
         "options": [{"text": "It was quick."}, {"text": "It did not stop."}, {"text": "The bee gave it a ride."}],
         "answer": 1,
-        "hints": ["Was the snail quick? What did the story say?", "Read what the snail said at the end: I am not quick, but..."]
+        "hints": ["Was the snail quick?", "Read what the snail said at the end of the story."]
       },
-      {"type": "say-aloud", "say": "Read this to your grown-up, smooth and with expression: The snail did not stop. I will get there, it said.", "hints": ["Read it once slowly, pointing under each word.", "Now read it again, like the calm snail would say it."]},
+      {"type": "say-aloud", "say": "Read this to your grown-up, smooth and with expression: The snail did not stop. I will get there, it said.", "hints": ["Can you point under each word as you read?", "Read it again the way the calm snail would say it."]},
       {"type": "done", "say": "Your reading got smoother each time! Now let's read away from the screen.", "offscreen": "Read The Snail and the Bee one more time and add a sticker to your reading chart."}
     ]
   }

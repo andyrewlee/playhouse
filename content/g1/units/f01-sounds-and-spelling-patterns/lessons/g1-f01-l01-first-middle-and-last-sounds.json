@@ -85,56 +85,56 @@
         "say": "Which one starts with /m/?",
         "options": [{"picture": "mop"}, {"picture": "sock"}, {"picture": "cat"}],
         "answer": 0,
-        "hints": ["Say each picture name slowly. Listen to the very first sound.", "The /m/ sound is a hum with your lips closed. Which name starts with a hum?"]
+        "hints": ["What is the very first sound in each name?", "The /m/ sound is a hum with your lips closed."]
       },
       {
         "type": "choose",
         "say": "Which one starts with /sh/?",
         "options": [{"picture": "chick"}, {"picture": "ship"}, {"picture": "sock"}],
         "answer": 1,
-        "hints": ["Say each name. Is the first sound a quiet shh, a train's choo or a snake's sss?", "Put a finger to your lips and say shh. Which name starts that way?"]
+        "hints": ["What is the very first sound in each name?", "Put a finger to your lips and say shh."]
       },
       {
         "type": "choose",
         "say": "Which one ends with /g/?",
         "options": [{"picture": "pen"}, {"picture": "pin"}, {"picture": "pig"}],
         "answer": 2,
-        "hints": ["Say each name and stop on the very last sound. What do you hear?", "Two of these end the same way. Which one ends differently?"]
+        "hints": ["What is the very last sound in each name?", "Two of these end the same way, so which one ends differently?"]
       },
       {
         "type": "choose",
         "say": "Which one ends with /k/?",
         "options": [{"picture": "duck"}, {"picture": "bus"}, {"picture": "cup"}],
         "answer": 0,
-        "hints": ["Say each name slowly. Listen to the end, not the start.", "The /k/ sound is made at the back of your mouth. Which name ends with it?"]
+        "hints": ["What is the very last sound in each name?", "The /k/ sound is made at the back of your mouth."]
       },
       {
         "type": "choose",
         "say": "Which one has /i/ in the middle?",
         "options": [{"picture": "mop"}, {"picture": "lid"}, {"picture": "rug"}],
         "answer": 1,
-        "hints": ["Say each name slowly and stop in the middle. Which vowel do you hear?", "The /i/ sound is the start of itch. Which name has that sound in the middle?"]
+        "hints": ["What sound is in the middle of each name?", "The /i/ sound is the start of itch."]
       },
       {
         "type": "choose",
         "say": "Which one has /e/ in the middle?",
         "options": [{"picture": "cup"}, {"picture": "cat"}, {"picture": "bed"}],
         "answer": 2,
-        "hints": ["Stretch each name like a rubber band. What sound is in the middle?", "The /e/ sound is the start of egg. Which name has that sound in the middle?"]
+        "hints": ["What sound is in the middle of each name?", "The /e/ sound is the start of egg."]
       },
       {
         "type": "choose",
         "say": "Which one has /u/ in the middle?",
         "options": [{"picture": "hut"}, {"picture": "net"}, {"picture": "map"}],
         "answer": 0,
-        "hints": ["Say each name slowly. What vowel sound is in the middle?", "The /u/ sound is the start of up. Which name has that sound in the middle?"]
+        "hints": ["What sound is in the middle of each name?", "The /u/ sound is the start of up."]
       },
       {
         "type": "choose",
         "say": "Which one ends with /sh/?",
         "options": [{"picture": "fin"}, {"picture": "fan"}, {"picture": "fish"}],
         "answer": 2,
-        "hints": ["These all start the same. Listen only to the end.", "Which name ends with a quiet shh?"]
+        "hints": ["What is the very last sound in each name?", "Which name ends with a quiet shh?"]
       },
       {"type": "done", "say": "You heard first, middle and last sounds! Now let's play away from the screen.", "offscreen": "Sound I Spy: say 'I spy something that ends with /p/' (a cup) or 'I spy something with /o/ in the middle' (a sock). Take turns, so your child gives you clues too."}
     ]

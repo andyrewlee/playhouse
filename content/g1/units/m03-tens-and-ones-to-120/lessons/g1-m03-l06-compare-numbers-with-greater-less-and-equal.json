@@ -80,8 +80,8 @@
         "options": [{"text": "47"}, {"text": "52"}],
         "answer": 1,
         "hints": [
-          "Look at the tens first. How many tens does 47 have? How many does 52 have?",
-          "More tens means a greater number. Which one has more tens?"
+          "How many tens does each number have?",
+          "More tens means a greater number."
         ],
         "praise": "You looked at the tens first."
       },
@@ -91,8 +91,8 @@
         "options": [{"text": ">"}, {"text": "="}, {"text": "<"}],
         "answer": 0,
         "hints": [
-          "Compare the tens. 63 has 6 tens. How many tens does 36 have?",
-          "The open side of the sign faces the greater number. Which number is greater, the first or the second?"
+          "How many tens does each number have?",
+          "The open side of the sign faces the greater number."
         ]
       },
       {
@@ -101,8 +101,8 @@
         "options": [{"text": ">"}, {"text": "="}, {"text": "<"}],
         "answer": 2,
         "hints": [
-          "Compare the tens. How many tens does 29 have? How many does 92 have?",
-          "The first number has fewer tens. Which sign says the first number is less?"
+          "How many tens does each number have?",
+          "The open side of the sign faces the greater number."
         ]
       },
       {
@@ -111,8 +111,8 @@
         "options": [{"text": ">"}, {"text": "="}, {"text": "<"}],
         "answer": 1,
         "hints": [
-          "Look at the tens in both numbers. Then look at the ones. Is anything different?",
-          "When two numbers are the same amount, which sign do we use?"
+          "Is anything different about the two numbers?",
+          "Which sign means the same amount?"
         ]
       },
       {
@@ -121,8 +121,8 @@
         "options": [{"text": "71"}, {"text": "17"}],
         "answer": 1,
         "hints": [
-          "Look at the tens first. Which number has only 1 ten?",
-          "Fewer tens means a smaller number. Which one has fewer tens?"
+          "How many tens does each number have?",
+          "Fewer tens means a smaller number."
         ]
       },
       {
@@ -131,8 +131,8 @@
         "options": [{"text": ">"}, {"text": "="}, {"text": "<"}],
         "answer": 0,
         "hints": [
-          "Both numbers have 5 tens. When the tens are the same, what do you look at next?",
-          "Which has more ones, the first number or the second? The open side faces that one."
+          "The tens are the same, so what do you look at next?",
+          "The open side of the sign faces the number with more ones."
         ]
       },
       {
@@ -140,8 +140,8 @@
         "say": "Put these numbers in order, smallest first.",
         "items": [{"numeral": 19}, {"numeral": 38}, {"numeral": 64}, {"numeral": 83}],
         "hints": [
-          "Look at the tens digit of each number. Which has the fewest tens?",
-          "Now find the one with the next fewest tens, and keep going."
+          "Which number has the fewest tens?",
+          "Look at the first digit each time and find the next smallest."
         ]
       },
       {

@@ -93,8 +93,8 @@
         "options": [7, 8, 9],
         "answer": 8,
         "hints": [
-          "Think addition: 6 plus what makes 14?",
-          "6 needs 4 to make 10. How many more from 10 to 14? Put the two jumps together."
+          "6 plus what makes 14?",
+          "6 and 4 make 10: how many more from 10 to 14?"
         ]
       },
       {
@@ -108,8 +108,8 @@
         "options": [2, 7, 8],
         "answer": 8,
         "hints": [
-          "If you put the 3 back, would you have more than 5 or fewer?",
-          "Start at 5 and count on 3."
+          "Is the start number bigger or smaller than 5?",
+          "Put the 3 back: start at 5 and count on 3."
         ]
       },
       {
@@ -122,8 +122,8 @@
         "options": [6, 7, 8],
         "answer": 7,
         "hints": [
-          "Think addition: 5 plus what makes 12?",
-          "5 needs 5 to make 10. How many more from 10 to 12? Put them together."
+          "5 plus what makes 12?",
+          "5 and 5 make 10: how many more from 10 to 12?"
         ]
       },
       {
@@ -136,8 +136,8 @@
         "options": [6, 7, 8],
         "answer": 7,
         "hints": [
-          "Think addition: 4 plus what makes 11?",
-          "Say 4, then put up a finger for each number up to 11. How many fingers?"
+          "4 plus what makes 11?",
+          "Say 4, then put up a finger for each number up to 11."
         ]
       },
       {
@@ -150,8 +150,8 @@
         "options": [17, 18, 19],
         "answer": 18,
         "hints": [
-          "Put the 9 back. Is the start number bigger or smaller than 9?",
-          "The start is 9 and 9. What is that double?"
+          "Is the start number bigger or smaller than 9?",
+          "Put the 9 back: what is 9 and 9?"
         ]
       },
       {
@@ -160,8 +160,8 @@
         "options": [{"numeral": 3}, {"numeral": 4}, {"numeral": 23}],
         "answer": 0,
         "hints": [
-          "Think addition: 10 plus what makes 13?",
-          "Say 10, then count up to 13. How many numbers did you say after 10?"
+          "10 plus what makes 13?",
+          "Say 10, then put up a finger for each number up to 13."
         ]
       },
       {
@@ -170,8 +170,8 @@
         "options": [{"text": "6 - ? = 7"}, {"text": "? - 6 = 7"}, {"text": "7 - 6 = ?"}],
         "answer": 1,
         "hints": [
-          "What don't we know: the start, the part eaten or what is left?",
-          "The start is missing. Which equation has the ? at the start?"
+          "Do we know how many grapes Mia had at the start?",
+          "Which equation has the question mark at the start?"
         ]
       },
       {

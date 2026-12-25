@@ -72,21 +72,21 @@
         "say": "Which word fits? \"I am six,\" ___ Ben.",
         "options": [{"text": "said"}, {"text": "sad"}, {"text": "sand"}],
         "answer": 0,
-        "hints": ["Read the sentence with each word. Which one tells that Ben talked?", "The word you need has a tricky part in the middle, two vowels, a and i."]
+        "hints": ["Which word tells that Ben talked?", "The word has two vowels in the middle, a and i."]
       },
       {
         "type": "choose",
         "say": "Which word fits? The cat ___ on the mat.",
         "options": [{"text": "saw"}, {"text": "wag"}, {"text": "was"}],
         "answer": 2,
-        "hints": ["Read the sentence with each word. Which one makes sense?", "The word you need starts with w and ends with an s that sounds like /z/."]
+        "hints": ["Which word makes sense in the sentence?", "The word ends with an s that sounds like /z/."]
       },
       {
         "type": "choose",
         "say": "Which word fits? Can ___ play with us?",
         "options": [{"text": "then"}, {"text": "they"}, {"text": "the"}],
         "answer": 1,
-        "hints": ["Read the sentence with each word. Which one means some people?", "The word you need ends with a long a sound, spelled e, y."]
+        "hints": ["Which word means some people?", "The word ends with e and y."]
       },
       {
         "type": "sort",
@@ -100,28 +100,28 @@
           {"text": "jump", "bin": 0},
           {"text": "one", "bin": 1}
         ],
-        "hints": ["Sound out the word. Does it come out right?", "Of would sound like /o/ /f/ by the rules. Is that how we say it?"]
+        "hints": ["Does the word come out right when you sound it out?", "A tricky word has a part we learn by heart."]
       },
       {
         "type": "choose",
         "say": "Read each sentence. Which one is spelled the right way?",
         "options": [{"text": "I hav one cat."}, {"text": "I have one cat."}, {"text": "I have wun cat."}],
         "answer": 1,
-        "hints": ["Look at have in each sentence. It ends with an e that makes no sound.", "Now look at the word for 1. It starts with o."]
+        "hints": ["How is have spelled in each sentence?", "Now look at the word for the number 1."]
       },
       {
         "type": "build-word",
         "say": "Spell the tricky word that fits: Please ___ and play with me. It ends with a quiet e, and the o says /u/.",
         "word": "come",
         "letters": ["c", "o", "m", "e", "u"],
-        "hints": ["The word starts with /k/, spelled c. What comes next?", "The tricky middle is an o, not a u. What goes at the end?"]
+        "hints": ["What sound does the word start with?", "The tricky middle is an o, and a quiet e goes last."]
       },
       {
         "type": "choose",
         "say": "Which word fits? Look! Is ___ a bug on my hat?",
         "options": [{"text": "three"}, {"text": "then"}, {"text": "there"}],
         "answer": 2,
-        "hints": ["Read the sentence with each word. Which one makes sense?", "The word you need has e, r, e after the th."]
+        "hints": ["Which word makes sense in the sentence?", "The word has e, r, e after the th."]
       },
       {"type": "done", "say": "You can read tricky words! Now let's play away from the screen.", "offscreen": "Heart word hide and seek: hide the eight tricky word cards around the room. Your child finds each one and reads it out loud."}
     ]

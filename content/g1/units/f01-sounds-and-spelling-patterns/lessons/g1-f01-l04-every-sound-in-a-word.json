@@ -75,55 +75,55 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "Let's break words into every sound. Frog breaks into four sounds: /f/ /r/ /o/ /g/.", "show": {"picture": "frog"}},
+      {"type": "show", "say": "Let's break words into every sound. Hand breaks into four sounds: /h/ /a/ /n/ /d/.", "show": {"picture": "hand"}},
       {
         "type": "choose",
         "say": "How many sounds in 'ship'?",
         "options": [{"numeral": 2}, {"numeral": 3}, {"numeral": 4}],
         "answer": 1,
-        "hints": ["Say ship slowly and hold up a finger for each sound.", "Remember, s and h together make just one sound. Count your fingers again."]
+        "hints": ["Can you hold up a finger for each sound in ship?", "The letters s and h together make just one sound."]
       },
       {
         "type": "choose",
         "say": "How many sounds in 'frog'?",
         "options": [{"numeral": 4}, {"numeral": 3}, {"numeral": 5}],
         "answer": 0,
-        "hints": ["Say frog slowly, one sound at a time, and tap the table for each.", "Did you count a sound for f and another for r? Count again."]
+        "hints": ["Can you hold up a finger for each sound in frog?", "Listen for a sound for f and another for r."]
       },
       {
         "type": "choose",
         "say": "How many sounds in 'plant'?",
         "options": [{"numeral": 3}, {"numeral": 4}, {"numeral": 5}],
         "answer": 2,
-        "hints": ["Say plant very slowly. How many sounds come before the vowel?", "Now count the sounds after the vowel too. Add them all up."]
+        "hints": ["How many sounds in plant come before the vowel?", "Now count the vowel and the sounds after it too."]
       },
       {
         "type": "choose",
         "say": "How many sounds in 'duck'?",
         "options": [{"numeral": 4}, {"numeral": 3}, {"numeral": 2}],
         "answer": 1,
-        "hints": ["Say duck slowly and hold up a finger for each sound.", "The end of duck is just one sound, /k/. Count again."]
+        "hints": ["Can you hold up a finger for each sound in duck?", "The end of duck is just one sound, /k/."]
       },
       {
         "type": "order",
         "say": "Say the name of this picture. Put its sounds in order, first to last.",
         "look": {"picture": "crab"},
         "items": [{"text": "c"}, {"text": "r"}, {"text": "a"}, {"text": "b"}],
-        "hints": ["Say the name slowly. Which sound comes first?", "After the first two sounds comes the vowel. Then what is last?"]
+        "hints": ["What sound do you hear first in the name?", "The vowel comes after the first two sounds."]
       },
       {
         "type": "order",
         "say": "Say the name of this picture. Put its sounds in order, first to last.",
         "look": {"picture": "brush"},
         "items": [{"text": "b"}, {"text": "r"}, {"text": "u"}, {"text": "sh"}],
-        "hints": ["Say the name slowly. What sound do you hear at the very end?", "Start with the first sound. What comes right after it?"]
+        "hints": ["What sound do you hear first in the name?", "Now what sound do you hear at the very end?"]
       },
       {
         "type": "order",
         "say": "Say the name of this picture. Put its sounds in order, first to last.",
         "look": {"picture": "nest"},
         "items": [{"text": "n"}, {"text": "e"}, {"text": "s"}, {"text": "t"}],
-        "hints": ["Say the name slowly. Which sound comes right after the vowel?", "The very last sound is a little puff. Which one is it?"]
+        "hints": ["What sound do you hear first in the name?", "The very last sound is a little puff."]
       },
       {
         "type": "build-word",
@@ -131,7 +131,7 @@
         "look": {"picture": "drum"},
         "word": "drum",
         "letters": ["d", "r", "u", "m", "b"],
-        "hints": ["Say the name slowly. What are the first two sounds?", "Now say the vowel and the last sound. Which letters make them?"]
+        "hints": ["What are the first two sounds in the name?", "Now find the vowel and the last sound."]
       },
       {
         "type": "build-word",
@@ -139,7 +139,7 @@
         "look": {"picture": "sled"},
         "word": "sled",
         "letters": ["s", "l", "e", "d", "t"],
-        "hints": ["Say the name slowly and count the sounds on your fingers.", "Is the vowel the /e/ from egg? Then what is the last sound?"]
+        "hints": ["How many sounds do you hear in the name?", "The vowel is the sound at the start of egg."]
       },
       {"type": "done", "say": "You found every sound! Now let's play away from the screen.", "offscreen": "Button boxes: say a word like stop, fish, jump or crab. Your child pushes one button into a box for each sound, saying the sound as they push, then slides a finger under the boxes to say the whole word."}
     ]

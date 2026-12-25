@@ -80,8 +80,8 @@
         "options": [{"numeral": 11}, {"numeral": 12}, {"numeral": 13}],
         "answer": 1,
         "hints": [
-          "Put your finger on 9. Your first hop lands on the next number. Which number is that?",
-          "Hold up a finger for each hop as you say the numbers. Where are you after 3 hops?"
+          "What number does your first hop from 9 land on?",
+          "Hop your finger 3 times along the line."
         ],
         "praise": "You started on 9 and counted only the hops."
       },
@@ -92,8 +92,8 @@
         "options": [{"numeral": 16}, {"numeral": 15}, {"numeral": 17}],
         "answer": 0,
         "hints": [
-          "Put your finger on 14. Don't count 14 again. Where does the first hop land?",
-          "Say the numbers you land on, with a finger up for each. Stop after 2 hops."
+          "What number does your first hop from 14 land on?",
+          "Hop your finger 2 times along the line."
         ]
       },
       {
@@ -103,8 +103,8 @@
         "options": [{"numeral": 18}, {"numeral": 13}, {"numeral": 12}],
         "answer": 2,
         "hints": [
-          "Going back means the numbers get smaller. Which number comes just before 15?",
-          "That was the first hop back. Keep going, a finger for each hop, until you have hopped 3 times."
+          "Which way do you hop to go back?",
+          "Hop your finger back 3 times along the line."
         ]
       },
       {
@@ -115,7 +115,7 @@
         "answer": 0,
         "hints": [
           "Which number comes just before 11?",
-          "That was the first hop back. Where does the second hop land?"
+          "Hop your finger back 2 times along the line."
         ]
       },
       {
@@ -127,8 +127,8 @@
         "options": [10, 11, 12],
         "answer": 11,
         "hints": [
-          "Put 8 in your head. Don't count it again. What comes after 8?",
-          "Hold up 3 fingers and say a number for each finger, starting after 8. Where do you stop?"
+          "What number comes just after 8?",
+          "Put up 3 fingers and say one number for each, starting after 8."
         ],
         "praise": "You counted on from 8 instead of starting over."
       },
@@ -141,8 +141,8 @@
         "options": [7, 8, 9],
         "answer": 8,
         "hints": [
-          "Put 6 in your head. What comes after 6?",
-          "That was the first count. Say the next number too. Where do you stop?"
+          "What number comes just after 6?",
+          "Put up 2 fingers and say one number for each, starting after 6."
         ]
       },
       {
@@ -154,8 +154,8 @@
         "options": [10, 11, 12],
         "answer": 11,
         "hints": [
-          "Start at 13. Going back, which number comes just before 13?",
-          "That was the first count back. Say the number before that. Where do you stop?"
+          "What number comes just before 13?",
+          "Count back one more number from there."
         ]
       },
       {
@@ -167,8 +167,8 @@
         "options": [13, 14, 15],
         "answer": 14,
         "hints": [
-          "Start at 17. Which number comes just before it?",
-          "Hold up 3 fingers. Fold a finger down for each number you say going back. Where are you when they are all down?"
+          "What number comes just before 17?",
+          "Hold up 3 fingers and fold one down for each number you count back."
         ]
       },
       {
@@ -190,8 +190,8 @@
         "options": [9, 10, 11],
         "answer": 10,
         "hints": [
-          "Put 7 in your head. What comes next?",
-          "Say a number for each of 3 fingers, starting after 7. Where do you stop?"
+          "What number comes just after 7?",
+          "Put up 3 fingers and say one number for each, starting after 7."
         ]
       },
       {

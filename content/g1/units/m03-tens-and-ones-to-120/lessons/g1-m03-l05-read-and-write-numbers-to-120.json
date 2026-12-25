@@ -83,8 +83,8 @@
         "options": [{"text": "107"}, {"text": "170"}, {"text": "1007"}],
         "answer": 0,
         "hints": [
-          "Numbers from 100 to 120 have 3 digits. Which ones have only 3 digits?",
-          "After the hundred, there are no tens, just 7 ones. Which number has a 0 in the middle?"
+          "Which numbers have only 3 digits?",
+          "There are no tens, so which number has a 0 in the middle?"
         ],
         "praise": "Three digits, with the 0 holding the tens place."
       },
@@ -94,8 +94,8 @@
         "options": [{"text": "1012"}, {"text": "120"}, {"text": "112"}],
         "answer": 2,
         "hints": [
-          "Numbers from 100 to 120 have 3 digits. Which ones have only 3 digits?",
-          "Twelve is a ten and 2 ones. Which 3-digit number has a 1 for the ten and a 2 for the ones?"
+          "Which numbers have only 3 digits?",
+          "Twelve is a ten and 2 ones, so which one ends in 1 and then 2?"
         ]
       },
       {
@@ -105,8 +105,8 @@
         "options": [{"text": "one hundred ninety"}, {"text": "one hundred nineteen"}, {"text": "eleven nine"}],
         "answer": 1,
         "hints": [
-          "The first digit is 1 hundred. What do the last two digits, 19, say?",
-          "19 is a teen number. Which words end in a teen number?"
+          "What do the last two digits of 119 say?",
+          "Which words end in a teen number?"
         ]
       },
       {
@@ -118,8 +118,8 @@
         "options": [14, 104, 140],
         "answer": 104,
         "hints": [
-          "Start at 100 and count on 4, a finger for each.",
-          "There are 0 tens after the hundred and 4 ones. Which number has a 0 in the middle?"
+          "What number comes right after 100?",
+          "There are no tens, so which number has a 0 in the middle?"
         ]
       },
       {
@@ -131,8 +131,8 @@
         "options": [102, 120, 1020],
         "answer": 120,
         "hints": [
-          "20 is 2 tens. Count by tens from 100: what comes after 100, and then after that?",
-          "The hundred, then 2 tens and 0 ones. Which number has 3 digits and a 2 in the middle?"
+          "How many tens are in 20?",
+          "Which number has 3 digits and a 2 in the middle?"
         ]
       },
       {
@@ -143,8 +143,8 @@
         "missing": [103, 107],
         "options": [103, 107, 130],
         "hints": [
-          "Say the numbers from 100. What comes after 102?",
-          "Keep going by ones. What comes after 106?"
+          "What number comes right after 102?",
+          "Now what number comes right after 106?"
         ]
       },
       {
@@ -152,8 +152,8 @@
         "say": "Put these numbers in counting order.",
         "items": [{"numeral": 98}, {"numeral": 102}, {"numeral": 111}, {"numeral": 117}],
         "hints": [
-          "Which number has only 2 digits? You say it first.",
-          "The others start with 1 hundred. Which has fewer tens after the hundred?"
+          "Which number has only 2 digits?",
+          "Look at the middle digit of the others: which is smallest?"
         ]
       },
       {

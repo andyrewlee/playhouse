@@ -73,8 +73,8 @@
         "options": [{"text": "The short hand"}, {"text": "The long hand"}],
         "answer": 0,
         "hints": [
-          "At an o'clock time, one hand always points straight up to 12. Is that hand long or short?",
-          "The hand that points to the hour number is the other one. Which is it?"
+          "Which hand points straight up at every o'clock time?",
+          "The other hand is the one that points to the hour."
         ]
       },
       {
@@ -88,7 +88,7 @@
         "answer": 0,
         "hints": [
           "Which hand tells the hour, the long one or the short one?",
-          "The short hand points to the hour. On which clock is the short hand right on 7?"
+          "On which clock does the short hand point right at 7?"
         ],
         "praise": "The short hand tells the hour. It's 7 o'clock."
       },
@@ -97,8 +97,8 @@
         "say": "Set the clock to 2 o'clock.",
         "model": {"kind": "clock", "hour": 2, "minute": 0},
         "hints": [
-          "Which hand has to move to 2, the short one or the long one?",
-          "At an o'clock time the long hand stays straight up. How many hours on from 12 is 2 o'clock?"
+          "Which hand has to point to 2?",
+          "Leave the long hand straight up, and move the hour on from 12."
         ],
         "praise": "Short hand on 2, long hand straight up. That's 2 o'clock."
       },
@@ -108,8 +108,8 @@
         "options": [{"text": "To 9"}, {"text": "To 12"}, {"text": "To 6"}],
         "answer": 1,
         "hints": [
-          "9:00 is exactly 9 o'clock. Where does the long hand point at any o'clock time?",
-          "The short hand points to 9. The long hand points straight up. What number is at the top?"
+          "Where does the long hand point at any o'clock time?",
+          "The long hand points straight up: what number is at the top?"
         ]
       },
       {
@@ -119,8 +119,8 @@
         "options": [{"text": "3 o'clock"}, {"text": "12 o'clock"}],
         "answer": 0,
         "hints": [
-          "Ben read the long hand. Which hand tells the hour?",
-          "Read the short hand. What number does it point to?"
+          "Which hand tells the hour?",
+          "What number does the short hand point to?"
         ],
         "praise": "You caught Ben's mix-up. The short hand tells the hour."
       },
@@ -130,8 +130,8 @@
         "options": [{"text": "6:12"}, {"text": "12:06"}, {"text": "6:00"}],
         "answer": 2,
         "hints": [
-          "On a digital clock, the hour comes first, before the two dots.",
-          "At an o'clock time, the numbers after the two dots are both zeros."
+          "Which part comes first on a digital clock, the hour or the minutes?",
+          "At an o'clock time, the two numbers at the end are zeros."
         ]
       },
       {
@@ -139,8 +139,8 @@
         "say": "Put these times in order, from the earliest in the morning to the latest.",
         "items": [{"text": "7:00"}, {"text": "9:00"}, {"text": "11:00"}],
         "hints": [
-          "Which hour comes first in the morning? Look at the number before the two dots.",
-          "After that one, which hour comes next when you count up?"
+          "Which hour comes first in the morning?",
+          "Look at the number before the two dots and count up."
         ]
       },
       {

@@ -74,8 +74,8 @@
         "options": [{"numeral": 11}, {"numeral": 12}, {"numeral": 13}],
         "answer": 1,
         "hints": [
-          "How many groups of apples are there? Say the three numbers.",
-          "Add 4 and 3 first. Then count on 5 more."
+          "How many groups of apples are there?",
+          "Add 4 and 3 first, then count on 5 more."
         ]
       },
       {
@@ -84,8 +84,8 @@
         "options": [{"numeral": 9}, {"numeral": 10}, {"numeral": 8}],
         "answer": 1,
         "hints": [
-          "Start with 3 birds. How many land the first time?",
-          "3 and 5 make 8. How many more land after that?"
+          "How many birds land the first time?",
+          "3 and 5 make 8: how many more land after that?"
         ]
       },
       {
@@ -95,7 +95,7 @@
         "answer": 0,
         "hints": [
           "How many groups of blocks does Max have?",
-          "The story puts all the groups together. Which equation has all three numbers?"
+          "Which equation has all three numbers from the story?"
         ]
       },
       {
@@ -104,8 +104,8 @@
         "options": [{"numeral": 13}, {"numeral": 15}, {"numeral": 14}],
         "answer": 2,
         "hints": [
-          "Two of the numbers are the same. Which ones? Doubles are quick.",
-          "5 and 5 make 10. Then add the stickers Lee has."
+          "Which two of the numbers are the same?",
+          "5 and 5 make 10: now add Lee's stickers."
         ]
       },
       {
@@ -113,14 +113,14 @@
         "say": "On a walk, Jay sees 8 ducks, 2 frogs and 6 fish. How many animals does Jay see in all?",
         "options": [{"numeral": 16}, {"numeral": 15}, {"numeral": 14}],
         "answer": 0,
-        "hints": ["Look for two numbers that make 10.", "8 and 2 make 10. What is 10 and 6 more?"]
+        "hints": ["Which two of the numbers make 10?", "8 and 2 make 10: now add the 6 fish."]
       },
       {
         "type": "choose",
         "say": "A cup has 7 crayons. A box has 3 crayons. A bag has 9 crayons. How many crayons are there in all?",
         "options": [{"numeral": 18}, {"numeral": 19}, {"numeral": 20}],
         "answer": 1,
-        "hints": ["Which two numbers make 10?", "7 and 3 make 10. Now add the crayons in the bag."]
+        "hints": ["Which two of the numbers make 10?", "7 and 3 make 10: now add the crayons in the bag."]
       },
       {
         "type": "done",

@@ -67,7 +67,7 @@
   "interactive": {
     "screenMin": 6,
     "screens": [
-      {"type": "show", "say": "Listen: cap, cape. In cape, the vowel says its name, a. That is a long vowel. In cap, the a is short.", "show": [{"picture": "cap"}, {"picture": "cape"}]},
+      {"type": "show", "say": "Listen: tap, tape. In tape, the vowel says its name, a. That is a long vowel. In tap, the a is short.", "show": [{"text": "tap"}, {"text": "tape"}]},
       {
         "type": "sort",
         "say": "Say each name. Does the vowel say its name? Put it with long or short.",
@@ -80,42 +80,42 @@
           {"picture": "goat", "bin": 0},
           {"picture": "sun", "bin": 1}
         ],
-        "hints": ["Say the name slowly and stop on the vowel. Is it a letter name, like a, i or o?", "Cake has the name of a in it. Cat does not. Which one is your picture like?"]
+        "hints": ["Does the vowel in this name sound like a letter name?", "Say the name slowly and stop on the vowel."]
       },
       {
         "type": "choose",
         "say": "Listen: cap, cape. Which one has a long a, a vowel that says its name?",
         "options": [{"picture": "cap"}, {"picture": "cape"}],
         "answer": 1,
-        "hints": ["Say both words slowly. In which one do you hear the letter name a?", "Say the name of the letter a. Now say each word. Which one has that name inside?"]
+        "hints": ["In which word do you hear the letter name a?", "Say each word slowly and stop on the vowel."]
       },
       {
         "type": "choose",
         "say": "Listen: kite, kit. Which one has a short i?",
         "options": [{"picture": "kite"}, {"picture": "kit"}],
         "answer": 1,
-        "hints": ["A short i sounds like the start of itch. Say both words slowly.", "One word says the name of the letter i. The other one does not. Which one does not?"]
+        "hints": ["In which word do you hear the letter name i?", "A short i sounds like the start of itch."]
       },
       {
         "type": "choose",
         "say": "Listen: tube, tub. Which one has a long u, a vowel that says its name?",
         "options": [{"picture": "tube"}, {"picture": "tub"}],
         "answer": 0,
-        "hints": ["Say the name of the letter u. Listen for it in each word.", "One word has the short sound from up. Which one has the letter name instead?"]
+        "hints": ["In which word do you hear the letter name u?", "Say each word slowly and stop on the vowel."]
       },
       {
         "type": "choose",
         "say": "Listen: mop, robe, sock. Which one has a long o, like goat?",
         "options": [{"picture": "mop"}, {"picture": "robe"}, {"picture": "sock"}],
         "answer": 1,
-        "hints": ["Say goat slowly. Hear the name of the letter o? Now say each picture name.", "Two of these have the short o from octopus. Which one says the name of o?"]
+        "hints": ["Which name has the same middle sound as goat?", "Two of these have the short o from octopus."]
       },
       {
         "type": "choose",
         "say": "Listen: bee, kite, net. Which one has a short e, like bed?",
         "options": [{"picture": "bee"}, {"picture": "kite"}, {"picture": "net"}],
         "answer": 2,
-        "hints": ["A short e sounds like the start of egg. Say each name slowly.", "One name says the letter name e. Which one has the egg sound instead?"]
+        "hints": ["Which name has the same middle sound as bed?", "A short e sounds like the start of egg."]
       },
       {
         "type": "sort",
@@ -129,14 +129,14 @@
           {"picture": "rake", "bin": 0},
           {"picture": "rat", "bin": 1}
         ],
-        "hints": ["Say the name and listen to the middle. Do you hear a letter name?", "Pine has the name of i. Pin does not. Say your picture name next to its partner."]
+        "hints": ["Does the vowel in this name sound like a letter name?", "Say the name slowly and stop on the vowel."]
       },
       {
         "type": "choose",
         "say": "Listen: cube, mule, bug. Which one has a short u, like sun?",
         "options": [{"picture": "cube"}, {"picture": "mule"}, {"picture": "bug"}],
         "answer": 2,
-        "hints": ["A short u sounds like the start of up. Say each name slowly.", "Two of these say the name of the letter u. Which one does not?"]
+        "hints": ["Which name has the same middle sound as sun?", "A short u sounds like the start of up."]
       },
       {"type": "done", "say": "You can hear long and short vowels! Now let's play away from the screen.", "offscreen": "Long or Short plates: say a word like cake, cup, bike or fish. Your child points to the smiley plate for a long vowel or the dot plate for a short vowel, then says the vowel sound they heard."}
     ]

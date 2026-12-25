@@ -78,7 +78,7 @@
         "answer": 43,
         "hints": [
           "How many more does 38 need to make 40?",
-          "Use 2 of the 5 to make 40. How many are still left to add?"
+          "Use 2 of the 5 to make 40: how many are left to add?"
         ],
         "praise": "You made a new ten."
       },
@@ -92,7 +92,7 @@
         "answer": 53,
         "hints": [
           "How many does 47 need to make 50?",
-          "Use 3 of the 6 to make 50. How many are left to add to 50?"
+          "Use 3 of the 6 to make 50: how many are left to add?"
         ]
       },
       {
@@ -104,8 +104,8 @@
         "options": [23, 33, 69],
         "answer": 33,
         "hints": [
-          "29 needs just 1 more to make the next ten. What is the next ten?",
-          "After you use 1 of the 4, how many are left to add?"
+          "What ten comes next after 29?",
+          "Use 1 of the 4 to get there: how many are left to add?"
         ]
       },
       {
@@ -127,8 +127,8 @@
         "options": [63, 73, 145],
         "answer": 73,
         "hints": [
-          "65 needs how many more to make 70?",
-          "Take that many from the 8. How many are left to add to 70?"
+          "How many more does 65 need to make 70?",
+          "Use 5 of the 8 to make 70: how many are left to add?"
         ]
       },
       {
@@ -140,8 +140,8 @@
         "options": [83, 93, 174],
         "answer": 93,
         "hints": [
-          "Start at the bigger number, 84.",
-          "84 needs 6 more to make 90. How many of the 9 are left?"
+          "Which number is bigger, 9 or 84?",
+          "Use 6 of the 9 to make 90: how many are left to add?"
         ]
       },
       {

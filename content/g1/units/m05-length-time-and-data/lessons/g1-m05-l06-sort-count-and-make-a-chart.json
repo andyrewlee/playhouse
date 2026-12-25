@@ -84,8 +84,8 @@
           {"picture": "pear", "bin": 2}
         ],
         "hints": [
-          "Look at each fruit. Is it an apple, a banana or a pear?",
-          "All the apples go together in one group. Do the same for bananas and pears."
+          "Is this fruit an apple, a banana or a pear?",
+          "Look for the box with the same fruit."
         ]
       },
       {
@@ -97,8 +97,8 @@
         "options": [3, 4, 5],
         "answer": 4,
         "hints": [
-          "Touch each pear once as you count.",
-          "Start at the first pear and count again slowly. What number did you say last?"
+          "Can you touch each pear once as you count?",
+          "Start at the first pear and stop at the last one."
         ]
       },
       {
@@ -110,7 +110,7 @@
         "answer": 0,
         "hints": [
           "Which row of the chart is the longest?",
-          "Read the name beside the longest row. Which fruit is it?"
+          "Read the name beside the longest row."
         ]
       },
       {
@@ -120,8 +120,8 @@
         "options": [{"text": "7"}, {"text": "8"}, {"text": "9"}],
         "answer": 2,
         "hints": [
-          "Add two groups first. How many apples and bananas together?",
-          "Now count on from that number for each pear."
+          "How many apples and bananas are there together?",
+          "Touch every fruit in the chart once as you count."
         ],
         "praise": "You added all three groups to find the total."
       },
@@ -131,8 +131,8 @@
         "options": [{"text": "3"}, {"text": "2"}, {"text": "1"}],
         "answer": 1,
         "hints": [
-          "How many friends picked cats or dogs altogether?",
-          "Count on from that number up to 9. How many numbers did you count?"
+          "How many friends picked cats or dogs?",
+          "Count on from 7 up to 9, with a finger for each number."
         ]
       },
       {

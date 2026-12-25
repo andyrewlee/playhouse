@@ -86,8 +86,8 @@
         "options": [{"shape": "square"}, {"shape": "triangle"}, {"shape": "circle"}],
         "answer": 2,
         "hints": [
-          "Each half-circle has one curved side. Where do the curved sides go when you push the flat sides together?",
-          "The new shape is round all the way around. Which one is round?"
+          "Which side of a half-circle is curved?",
+          "Draw it in the air: the curved sides go all the way around the outside."
         ]
       },
       {
@@ -96,8 +96,8 @@
         "options": [{"numeral": 4}, {"numeral": 2}, {"numeral": 3}],
         "answer": 0,
         "hints": [
-          "Lay quarter-circles on a whole circle, one at a time. Is the circle full yet?",
-          "2 quarter-circles make a half-circle. How many make 2 half-circles?"
+          "How many quarter-circles make a half-circle?",
+          "Two of them make one half, so how many make two halves?"
         ]
       },
       {
@@ -106,8 +106,8 @@
         "options": [{"shape": "triangle"}, {"shape": "rectangle"}, {"shape": "hexagon"}],
         "answer": 1,
         "hints": [
-          "Count the sides around the outside of the two squares together.",
-          "It has 4 sides and 4 square corners, and it is longer than it is tall. What shape is that?"
+          "How many sides are around the outside?",
+          "It is longer than it is tall, with 4 square corners."
         ]
       },
       {
@@ -117,8 +117,8 @@
         "options": [{"numeral": 4}, {"numeral": 6}, {"numeral": 8}],
         "answer": 1,
         "hints": [
-          "The two long sides are now inside the shape, so they don't count. Each trapezoid has 3 other sides.",
-          "3 sides from one trapezoid and 3 from the other. How many is that?"
+          "Which sides are still on the outside?",
+          "Each trapezoid has 3 sides still on the outside."
         ]
       },
       {
@@ -130,8 +130,8 @@
         "options": [2, 4, 6],
         "answer": 4,
         "hints": [
-          "One square is 2 triangles. The other square is 2 more triangles.",
-          "2 and 2 more. Count them on your fingers. How many?"
+          "How many triangles are in one square?",
+          "Start with 2 triangles and count on 2 more."
         ]
       },
       {
@@ -140,8 +140,8 @@
         "options": [{"text": "a triangle and a square"}, {"text": "a circle and a square"}, {"text": "2 triangles"}],
         "answer": 0,
         "hints": [
-          "The roof has 3 sides. What shape is that?",
-          "The wall has 4 sides, all the same length. What shape is that?"
+          "Which shape has 3 sides, like the roof?",
+          "Which shape has 4 sides the same length, like the wall?"
         ]
       },
       {

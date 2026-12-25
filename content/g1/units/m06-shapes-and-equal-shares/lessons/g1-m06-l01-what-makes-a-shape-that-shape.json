@@ -83,8 +83,8 @@
         "options": [{"token": "triangle-red"}, {"token": "triangle-blue", "rotate": 180}, {"token": "square-green"}, {"token": "triangle-yellow", "size": 0.5}],
         "answer": [0, 1, 3],
         "hints": [
-          "Count the sides on each shape. Which ones have 3?",
-          "Turning a shape over or making it small does not change it. Does the upside down one still have 3 sides?"
+          "How many sides does each shape have?",
+          "A small one or an upside down one still counts."
         ],
         "praise": "You found every triangle, even the small one and the upside down one."
       },
@@ -94,8 +94,8 @@
         "options": [{"text": "It is red."}, {"text": "It points up."}, {"text": "It has 3 straight sides."}],
         "answer": 2,
         "hints": [
-          "Can a triangle be blue? Can a triangle be turned upside down?",
-          "Color and turning can change. What stays the same on every triangle?"
+          "Can a triangle be blue, or turned upside down?",
+          "Color and turning can change, so what stays the same?"
         ]
       },
       {
@@ -104,7 +104,7 @@
         "options": [{"text": "Yes, Kim is right."}, {"text": "No, it still has 3 sides."}],
         "answer": 1,
         "hints": [
-          "Turn a paper triangle upside down. Count its sides now.",
+          "How many sides does an upside down triangle have?",
           "Did turning it take away a side or add a side?"
         ]
       },
@@ -120,8 +120,8 @@
           {"token": "rectangle-blue", "bin": 1}
         ],
         "hints": [
-          "For each shape, count the straight sides. Is it 3?",
-          "A circle has no straight sides. A hexagon has 6. Which bin do they go in?"
+          "How many straight sides does this shape have?",
+          "A triangle has 3 straight sides, and every other shape goes in the other bin."
         ]
       },
       {
@@ -130,8 +130,8 @@
         "options": [{"shape": "rectangle"}, {"shape": "triangle"}, {"shape": "circle"}],
         "answer": 0,
         "hints": [
-          "Count the sides on each shape. Which one has 4?",
-          "Look at the corners. Which shape has corners like the corner of a book?"
+          "How many sides does each shape have?",
+          "Which shape has corners like the corners of a book?"
         ]
       },
       {
@@ -140,7 +140,7 @@
         "options": [{"shape": "circle"}, {"shape": "hexagon"}, {"shape": "triangle"}],
         "answer": 0,
         "hints": [
-          "A corner is where two straight sides meet. Run your finger around each shape.",
+          "Can you find a place where two straight sides meet?",
           "Which shape is round all the way around?"
         ]
       },

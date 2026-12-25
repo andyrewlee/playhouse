@@ -78,7 +78,7 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "Cut a shape into 2 equal shares. Each share is a half. 2 halves make the whole.", "show": [{"model": {"kind": "fraction", "parts": 2, "shaded": 1, "as": "circle"}}, {"text": "2 equal shares = 2 halves"}]},
+      {"type": "show", "say": "Cut a shape into 2 equal shares. Each share is a half.", "show": [{"model": {"kind": "fraction", "parts": 2, "shaded": 1, "as": "circle"}}, {"text": "2 equal shares = 2 halves"}]},
       {
         "type": "choose",
         "say": "This pizza is cut into equal shares. What is each share called?",
@@ -86,8 +86,8 @@
         "options": [{"text": "a half"}, {"text": "a whole"}, {"text": "a fourth"}],
         "answer": 0,
         "hints": [
-          "Count the shares. Are they the same size?",
-          "When something is split into 2 equal shares, each share is called a ... what?"
+          "How many equal shares are there?",
+          "Look for the name we use for 2 equal shares."
         ]
       },
       {
@@ -97,8 +97,8 @@
         "options": [{"text": "Yes, there are 2 pieces."}, {"text": "No, they are not equal."}],
         "answer": 1,
         "hints": [
-          "Halves have to be the same size. Are these the same size?",
-          "If you got the small piece, would that be a fair share?"
+          "Are the two pieces the same size?",
+          "Would the small piece be a fair share?"
         ]
       },
       {
@@ -107,8 +107,8 @@
         "options": [{"numeral": 1}, {"numeral": 2}, {"numeral": 4}],
         "answer": 1,
         "hints": [
-          "A whole is split into halves. How many shares does that make?",
-          "Put the shares back together. You need this half and that half. How many is that?"
+          "Can you draw a circle and cut it into halves?",
+          "Count the shares you put back together to make the whole."
         ]
       },
       {
@@ -118,8 +118,8 @@
         "options": [{"text": "Yes, they are equal shares."}, {"text": "No, halves can't be triangles."}],
         "answer": 0,
         "hints": [
-          "Are there 2 shares? Are they the same size?",
-          "Halves can be any shape. They only have to be 2 equal shares of the whole."
+          "Are the two triangles the same size?",
+          "Halves can be any shape, as long as the 2 shares are equal."
         ]
       },
       {
@@ -133,8 +133,8 @@
           {"model": {"kind": "fraction", "parts": 2, "shaded": 1, "as": "bar"}, "bin": 0}
         ],
         "hints": [
-          "Halves means 2 shares, and they must be the same size. Check both things.",
-          "3 shares are too many for halves. A big share and a small share are not equal."
+          "Are there 2 shares, and are they the same size?",
+          "If there are 3 shares, or one is bigger, it is not halves."
         ]
       },
       {
@@ -146,8 +146,8 @@
         "options": [0, 1, 2],
         "answer": 1,
         "hints": [
-          "A whole is 2 halves. Mia ate 1 of them.",
-          "2 take away 1. How many?"
+          "How many halves were there before Mia ate?",
+          "Start with 2 halves and take 1 away."
         ]
       },
       {

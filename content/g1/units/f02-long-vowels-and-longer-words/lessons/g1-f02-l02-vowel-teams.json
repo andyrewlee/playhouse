@@ -81,7 +81,7 @@
         "word": "rain",
         "options": [{"picture": "rain"}, {"picture": "ram"}],
         "answer": 0,
-        "hints": ["Find the vowel team. What sound do a and i make together?", "The ai says a, the name of a. Read the word with that sound in the middle."]
+        "hints": ["Which two vowels are working as a team?", "The team ai says the name of a."]
       },
       {
         "type": "read-word",
@@ -89,7 +89,7 @@
         "word": "seal",
         "options": [{"picture": "sheep"}, {"picture": "seal"}],
         "answer": 1,
-        "hints": ["Look at the first letter. Is it s or sh?", "The ea says e, the name of e. Read the word sound by sound."]
+        "hints": ["What sound does the first letter make?", "The team ea says the name of e."]
       },
       {
         "type": "choose",
@@ -97,7 +97,7 @@
         "look": {"picture": "boat"},
         "options": [{"text": "boat"}, {"text": "bat"}, {"text": "bait"}],
         "answer": 0,
-        "hints": ["The name has a long o. Which team says o?", "Look for the word with o and a side by side."]
+        "hints": ["Which vowel says its name in this picture's name?", "Look for the team that says the name of o."]
       },
       {
         "type": "sort",
@@ -111,7 +111,7 @@
           {"text": "road", "bin": 2},
           {"text": "soap", "bin": 2}
         ],
-        "hints": ["Find the vowel team in the word first. Is it ai, ay, ee, ea or oa?", "ai and ay say a. ee and ea say e. oa says o."]
+        "hints": ["Which vowel team is in the word?", "The first vowel in the team says its name."]
       },
       {
         "type": "build-word",
@@ -119,21 +119,21 @@
         "look": {"picture": "tree"},
         "word": "tree",
         "letters": ["t", "r", "e", "e", "a"],
-        "hints": ["Say the name slowly. What are the first two sounds?", "/t/ /r/, then the long e. Which team spells long e with two of the same letter?"]
+        "hints": ["What are the first two sounds in the name?", "Now add the long e, with two letters the same."]
       },
       {
         "type": "choose",
         "say": "Read each word. Which one has a long a?",
         "options": [{"text": "tell"}, {"text": "tip"}, {"text": "tail"}],
         "answer": 2,
-        "hints": ["Long a can be spelled ai or ay. Look for those teams.", "Read each word out loud. Which one says the name of a?"]
+        "hints": ["Which words have a vowel team?", "Read each word and listen for the name of a."]
       },
       {
         "type": "choose",
         "say": "Read each sentence. Which one makes sense?",
         "options": [{"text": "I see a toad on the read."}, {"text": "I see a toad on the road."}, {"text": "I see a toad on the rain."}],
         "answer": 1,
-        "hints": ["The sentences are the same until the last word. Read only the last word of each.", "Where could a toad sit? Read road, read and rain."]
+        "hints": ["What is the last word of each sentence?", "Where could a toad sit?"]
       },
       {"type": "done", "say": "You can read vowel teams! Now let's play away from the screen.", "offscreen": "Team up: your child reads word cards like rain, play, feet, seat and boat and puts each on the long a, long e or long o plate."}
     ]

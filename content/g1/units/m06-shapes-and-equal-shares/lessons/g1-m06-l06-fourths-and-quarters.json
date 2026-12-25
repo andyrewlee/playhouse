@@ -86,8 +86,8 @@
         "options": [{"text": "a half"}, {"text": "a fourth"}, {"text": "a whole"}],
         "answer": 1,
         "hints": [
-          "How many shares are there? Are they the same size?",
-          "2 equal shares are halves. What do we call 4 equal shares?"
+          "How many equal shares are there?",
+          "Look for the name we use for 4 equal shares."
         ]
       },
       {
@@ -96,8 +96,8 @@
         "options": [{"text": "a half"}, {"text": "a whole"}, {"text": "a quarter"}],
         "answer": 2,
         "hints": [
-          "It is also one of 4 equal shares.",
-          "4 of these make a whole pizza. The word starts like queen: quar... what?"
+          "What do we call a coin that is one fourth of a dollar?",
+          "The word starts like queen."
         ]
       },
       {
@@ -106,8 +106,8 @@
         "options": [{"numeral": 2}, {"numeral": 3}, {"numeral": 4}],
         "answer": 2,
         "hints": [
-          "A fourth is one of how many equal shares?",
-          "Count the shares of a pizza cut into fourths. How many to make the whole pizza again?"
+          "Can you draw a pizza and cut it into fourths?",
+          "Count the shares you put back together to make the whole."
         ]
       },
       {
@@ -116,8 +116,8 @@
         "options": [{"model": {"kind": "fraction", "parts": 2, "shaded": 1, "as": "circle"}}, {"model": {"kind": "fraction", "parts": 4, "shaded": 1, "as": "circle"}}],
         "answer": 0,
         "hints": [
-          "The pizzas are the same. One is shared by 2 people, one by 4 people. Who gets more?",
-          "More equal shares make smaller shares. Which pizza has fewer shares?"
+          "Which pizza is cut into fewer shares?",
+          "Fewer shares of the same pizza means each share is bigger."
         ]
       },
       {
@@ -125,8 +125,8 @@
         "say": "The pizzas are all the same size. Put the blue parts in order from biggest to smallest.",
         "items": [{"model": {"kind": "fraction", "parts": 1, "shaded": 1, "as": "circle"}}, {"model": {"kind": "fraction", "parts": 2, "shaded": 1, "as": "circle"}}, {"model": {"kind": "fraction", "parts": 4, "shaded": 1, "as": "circle"}}],
         "hints": [
-          "The whole pizza is not cut at all. Is it the biggest or the smallest?",
-          "A half is one of 2 shares. A fourth is one of 4 shares. Which share is smaller?"
+          "Which pizza is not cut at all?",
+          "More shares of the same pizza means each share is smaller."
         ]
       },
       {
@@ -138,8 +138,8 @@
         "options": [2, 3, 4],
         "answer": 3,
         "hints": [
-          "The whole sandwich is 4 fourths. Leo ate 1 of them.",
-          "4 take away 1. How many?"
+          "How many fourths were there before Leo ate?",
+          "Start with 4 fourths and take 1 away."
         ]
       },
       {
@@ -148,8 +148,8 @@
         "options": [{"text": "Yes, 4 is bigger."}, {"text": "No, more shares make each share smaller."}],
         "answer": 1,
         "hints": [
-          "Picture the same pizza shared by 4 people instead of 2. Does each person get more or less?",
-          "When you cut the same whole into more equal shares, what happens to each share?"
+          "Who gets more pizza, 2 people sharing or 4 people sharing?",
+          "Cut the same pizza into more shares: does each one get bigger or smaller?"
         ]
       },
       {

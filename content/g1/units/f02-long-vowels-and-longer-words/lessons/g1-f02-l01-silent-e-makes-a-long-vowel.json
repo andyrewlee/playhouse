@@ -69,14 +69,14 @@
   "interactive": {
     "screenMin": 6,
     "screens": [
-      {"type": "show", "say": "Cap. Add an e to the end and you get cape. The e is silent. It makes the a say its name.", "show": [{"text": "cap"}, {"text": "cape"}]},
+      {"type": "show", "say": "Not. Add an e to the end and you get note. The e is silent. It makes the o say its name.", "show": [{"text": "not"}, {"text": "note"}]},
       {
         "type": "read-word",
         "say": "Read the word. Then find its picture.",
         "word": "cape",
         "options": [{"picture": "cape"}, {"picture": "cap"}],
         "answer": 0,
-        "hints": ["Look at the end of the word. Is there a silent e?", "A silent e makes the a say its name. Say the word with a long a."]
+        "hints": ["Is there a silent e at the end?", "A silent e makes the vowel say its name."]
       },
       {
         "type": "read-word",
@@ -84,7 +84,7 @@
         "word": "kite",
         "options": [{"picture": "kit"}, {"picture": "kite"}],
         "answer": 1,
-        "hints": ["Is there an e at the end? What does it do to the i?", "The i says its name here. Which picture name has the name of i in it?"]
+        "hints": ["Is there a silent e at the end?", "A silent e makes the vowel say its name."]
       },
       {
         "type": "choose",
@@ -92,14 +92,14 @@
         "look": {"picture": "tube"},
         "options": [{"text": "tub"}, {"text": "tube"}],
         "answer": 1,
-        "hints": ["The name has a long u. It says the name of u. What letter makes the u say its name?", "Look for the word with an e at the end."]
+        "hints": ["What does the vowel say in this picture's name?", "Which quiet letter makes a vowel say its name?"]
       },
       {
         "type": "choose",
         "say": "Pin. Add silent e. Which word do you get?",
         "options": [{"text": "pin"}, {"text": "pen"}, {"text": "pine"}],
         "answer": 2,
-        "hints": ["Silent e goes at the very end. Which word ends with an e?", "Read that word with a long i, the name of i."]
+        "hints": ["Where does silent e go?", "Look for the same letters with an e at the end."]
       },
       {
         "type": "sort",
@@ -113,7 +113,7 @@
           {"text": "made", "bin": 0},
           {"text": "mad", "bin": 1}
         ],
-        "hints": ["Look at the last letter first. Is it an e?", "If there is an e at the end, the vowel says its name. If not, it is short."]
+        "hints": ["Is the last letter an e?", "Say the word: does the vowel say its name?"]
       },
       {
         "type": "build-word",
@@ -121,7 +121,7 @@
         "look": {"picture": "bike"},
         "word": "bike",
         "letters": ["b", "i", "k", "e", "a"],
-        "hints": ["Say the name slowly: /b/ /I/ /k/. Which letters make those sounds?", "Now the i needs to say its name. What goes at the very end?"]
+        "hints": ["What sounds do you hear in the name?", "Which quiet letter makes the i say its name?"]
       },
       {
         "type": "read-word",
@@ -129,7 +129,7 @@
         "word": "rope",
         "options": [{"picture": "rope"}, {"picture": "robe"}],
         "answer": 0,
-        "hints": ["Both pictures have a long o. Look at the letter just before the e.", "That letter is p. Which picture name has /p/ before the end?"]
+        "hints": ["Which letter comes just before the silent e?", "Say each picture name and listen for that letter's sound."]
       },
       {"type": "done", "say": "You can read silent e words! Now let's play away from the screen.", "offscreen": "Silent e flip: write cap, pin, tub and hop on cards. Your child reads each one, lays the paper e at the end, and reads the new word."}
     ]

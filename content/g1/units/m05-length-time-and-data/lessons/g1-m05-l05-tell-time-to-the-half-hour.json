@@ -72,8 +72,8 @@
         "options": [{"text": "To 12"}, {"text": "To 2"}, {"text": "To 6"}],
         "answer": 2,
         "hints": [
-          "Half past means the long hand has gone halfway around the clock. Where does it start?",
-          "It starts at 12 at the top. Halfway around is at the bottom. What number is at the bottom?"
+          "Where does the long hand start when the hour begins?",
+          "Halfway around is at the bottom: what number is there?"
         ]
       },
       {
@@ -86,8 +86,8 @@
         ],
         "answer": 1,
         "hints": [
-          "At half past, the long hand has gone halfway around. On which clocks does it point straight down to 6?",
-          "Half past 4 comes after 4 o'clock and before 5 o'clock. On which clock is the short hand between 4 and 5?"
+          "On which clocks does the long hand point straight down?",
+          "Now look for the short hand between 4 and 5."
         ],
         "praise": "The short hand passed 4, so it's half past 4."
       },
@@ -96,8 +96,8 @@
         "say": "Set the clock to half past 10.",
         "model": {"kind": "clock", "hour": 10, "minute": 30},
         "hints": [
-          "First make it 10 o'clock. Then where does the long hand go for half past?",
-          "Half past is 30 minutes after the hour. Count by fives as you move the long hand down to 6."
+          "Where does the long hand go for half past?",
+          "Make it 10 o'clock, then move the long hand halfway around."
         ],
         "praise": "The long hand is on 6, and the short hand is halfway from 10 to 11. That's half past 10."
       },
@@ -107,8 +107,8 @@
         "options": [{"text": "Right on 8"}, {"text": "Halfway between 8 and 9"}, {"text": "Right on 6"}],
         "answer": 1,
         "hints": [
-          "At 8 o'clock the short hand is right on 8. In one hour it moves to 9. Where is it after half an hour?",
-          "Half an hour is halfway to the next hour. Which choice says halfway?"
+          "Where is the short hand at 8 o'clock, and where is it at 9 o'clock?",
+          "Half an hour is halfway to the next hour."
         ]
       },
       {
@@ -118,8 +118,8 @@
         "options": [{"text": "5:30"}, {"text": "6:30"}],
         "answer": 0,
         "hints": [
-          "Look at the short hand. Has it reached 6 yet?",
-          "The short hand has passed 5 and is on its way to 6. So which hour is it still?"
+          "Has the short hand reached 6 yet?",
+          "Which number has the short hand just passed?"
         ],
         "praise": "You caught Ava's mix-up. The hour is the number the short hand has passed."
       },
@@ -128,8 +128,8 @@
         "say": "Put these times in order, from the earliest to the latest.",
         "items": [{"text": "1:00"}, {"text": "1:30"}, {"text": "2:00"}, {"text": "2:30"}],
         "hints": [
-          "Which of these is right at the start of the 1 hour?",
-          "Half past comes after o'clock in the same hour. Then the next hour starts."
+          "Which time is right at the start of the 1 hour?",
+          "Half past comes after o'clock in the same hour."
         ]
       },
       {

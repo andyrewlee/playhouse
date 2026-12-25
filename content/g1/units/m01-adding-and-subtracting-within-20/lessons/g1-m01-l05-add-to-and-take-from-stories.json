@@ -86,7 +86,7 @@
         "picture": "bird",
         "hints": [
           "Does the group get bigger or smaller?",
-          "7 needs 3 to make 10. Break the 5 into 3 and 2. What is 10 and 2?"
+          "Take 3 from the 5 to make the 7 a ten: how many are left to add?"
         ]
       },
       {
@@ -112,8 +112,8 @@
         "options": [3, 4, 5],
         "answer": 4,
         "hints": [
-          "Which number is at the start of the story? Which is at the end?",
-          "Say 9, then put up a finger for each number up to 13. How many fingers?"
+          "How many ducks were there at the start?",
+          "Say 9, then put up a finger for each number up to 13."
         ]
       },
       {
@@ -127,8 +127,8 @@
         "answer": 4,
         "picture": "balloon",
         "hints": [
-          "Did the group get bigger or smaller? So the popped ones are the part that went away.",
-          "Say 8, then count up to 12. How many numbers did you say after 8?"
+          "How many balloons were there before any popped?",
+          "Say 8, then put up a finger for each number up to 12."
         ]
       },
       {
@@ -141,8 +141,8 @@
         "options": [5, 6, 7],
         "answer": 6,
         "hints": [
-          "What do you know: how many were added, and how many at the end?",
-          "Think: 5 plus what makes 11? Count up from 5."
+          "How many cookies did Dad add?",
+          "Say 5, then put up a finger for each number up to 11."
         ]
       },
       {
@@ -155,8 +155,8 @@
         "options": [11, 12, 13],
         "answer": 12,
         "hints": [
-          "If the 3 kids came back, would there be more kids or fewer?",
-          "Put 9 in your head and count on 3."
+          "Were there more kids at first, or fewer?",
+          "Bring the 3 kids back: start at 9 and count on 3."
         ]
       },
       {
@@ -178,8 +178,8 @@
         "options": [{"text": "8 + ? = 15"}, {"text": "15 + 8 = ?"}, {"text": "8 - ? = 15"}],
         "answer": 0,
         "hints": [
-          "Did Tess start with 8 or end with 8?",
-          "Tess got more. Is that plus or take away? What is missing, the start, the change or the end?"
+          "Did Tess have 8 stickers at the start or at the end?",
+          "Tess got more: is that plus or take away?"
         ]
       },
       {

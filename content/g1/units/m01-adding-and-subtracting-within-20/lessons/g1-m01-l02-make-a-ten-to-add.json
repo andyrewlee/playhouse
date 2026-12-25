@@ -85,8 +85,8 @@
         "options": [1, 2, 3],
         "answer": 2,
         "hints": [
-          "Picture a ten frame with 8 counters. How many boxes are empty?",
-          "Say 8, then put up a finger for each number up to 10. How many fingers?"
+          "Picture 8 counters in a ten frame: how many boxes are empty?",
+          "Say 8, then put up a finger for each number up to 10."
         ]
       },
       {
@@ -99,8 +99,8 @@
         "options": [3, 4, 5],
         "answer": 4,
         "hints": [
-          "Show 6 fingers. How many fingers are still down?",
-          "Say 6, then count up to 10. How many numbers did you say after 6?"
+          "Show 6 fingers: how many are still down?",
+          "Say 6, then put up a finger for each number up to 10."
         ]
       },
       {
@@ -112,8 +112,8 @@
         "options": [12, 13, 14],
         "answer": 13,
         "hints": [
-          "9 needs 1 more to make 10. Take 1 from the 4. What is left of the 4?",
-          "So 9 plus 4 is the same as 10 plus 3. What is 10 plus 3?"
+          "How many more does 9 need to make 10?",
+          "Take 1 from the 4 to fill the ten: how many are left to add?"
         ],
         "praise": "You made a ten first. That's a strong strategy."
       },
@@ -126,8 +126,8 @@
         "options": [12, 13, 14],
         "answer": 13,
         "hints": [
-          "8 needs 2 more to make 10. Break the 5 into 2 and what?",
-          "Now you have 10 and 3 more. What number is that?"
+          "How many more does 8 need to make 10?",
+          "Take 2 from the 5 to fill the ten: how many are left to add?"
         ]
       },
       {
@@ -139,8 +139,8 @@
         "options": [11, 12, 13],
         "answer": 12,
         "hints": [
-          "7 needs 3 to make 10. Break the 5 into 3 and 2.",
-          "Now you have 10 and 2 more. What number is that?"
+          "How many more does 7 need to make 10?",
+          "Take 3 from the 5 to fill the ten: how many are left to add?"
         ]
       },
       {
@@ -152,8 +152,8 @@
         "options": [15, 16, 17],
         "answer": 16,
         "hints": [
-          "9 needs 1 more to make 10. Take 1 from the 7. What is left?",
-          "Now you have 10 and 6 more. What number is that?"
+          "How many more does 9 need to make 10?",
+          "Take 1 from the 7 to fill the ten: how many are left to add?"
         ]
       },
       {
@@ -162,8 +162,8 @@
         "options": [{"text": "10 + 4"}, {"text": "10 + 6"}, {"text": "10 + 2"}],
         "answer": 0,
         "hints": [
-          "8 needs how many to make 10?",
-          "Take 2 from the 6. How many are left over to add to 10?"
+          "How many more does 8 need to make 10?",
+          "Take 2 from the 6 to fill the ten: how many are left?"
         ]
       },
       {
@@ -177,8 +177,8 @@
           {"text": "6 + 3", "bin": 1}
         ],
         "hints": [
-          "Count on from the first number. Do you land on 10?",
-          "Ten partners are 1 and 9, 2 and 8, 3 and 7, 4 and 6, 5 and 5. Which cards are on that list?"
+          "Count on from the first number: do you land on 10?",
+          "Which cards show two ten partners, like 1 and 9?"
         ]
       },
       {

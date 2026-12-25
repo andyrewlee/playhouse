@@ -69,14 +69,14 @@
         "say": "Which word ends with -ing?",
         "options": [{"text": "rest"}, {"text": "rested"}, {"text": "resting"}],
         "answer": 2,
-        "hints": ["Look at the very end of each word. What letters come after rest?", "The ending -ing is three letters: i, n, g."]
+        "hints": ["What letters come after rest?", "The ending you want has three letters."]
       },
       {
         "type": "choose",
         "say": "Which word tells that it already happened, yesterday?",
         "options": [{"text": "play"}, {"text": "played"}, {"text": "playing"}],
         "answer": 1,
-        "hints": ["Read each word in a sentence: Yesterday I...", "The ending -ed often means something already happened."]
+        "hints": ["Can you say each word after: Yesterday I?", "The ending -ed often means it already happened."]
       },
       {
         "type": "sort",
@@ -90,35 +90,35 @@
           {"text": "rained", "bin": 1},
           {"text": "fishing", "bin": 2}
         ],
-        "hints": ["Cover the base word with your finger. What is left?", "Is it one letter, s, or two letters, e and d, or three letters, i, n and g?"]
+        "hints": ["What is left when you cover the base word?", "Look for one letter, two letters or three letters at the end."]
       },
       {
         "type": "choose",
         "say": "Which word fits? Yesterday a bird ___ on the fence.",
         "options": [{"text": "landed"}, {"text": "lands"}, {"text": "landing"}],
         "answer": 0,
-        "hints": ["All three have the base word land. Did this already happen, or is it happening now?", "It already happened. Which ending is spelled e, d?"]
+        "hints": ["Did this already happen, or is it happening now?", "Look for the ending that means it already happened."]
       },
       {
         "type": "choose",
         "say": "In jumped, the -ed sounds like /t/. Which word has an -ed that is its own syllable, /ed/?",
         "options": [{"text": "rested"}, {"text": "jumped"}, {"text": "played"}],
         "answer": 0,
-        "hints": ["Read each word. Which one has two syllables?", "When the base word ends in t or d, the -ed makes its own syllable. Which base word ends in t?"]
+        "hints": ["Which word has two syllables?", "The -ed is its own syllable after a t or a d."]
       },
       {
         "type": "build-word",
         "say": "Spell the word that fits: Kim is tired, so she is ___. Spell the base word, then add the ending.",
         "word": "resting",
         "letters": ["r", "e", "s", "t", "i", "n", "g", "d"],
-        "hints": ["First spell the base word: /r/ /e/ /s/ /t/.", "Now add the ending you hear at the end: i, n, g."]
+        "hints": ["What sounds do you hear in the base word?", "Now add the ending you hear in jumping."]
       },
       {
         "type": "choose",
         "say": "Read each sentence. Which one sounds right?",
         "options": [{"text": "Kim is jumped in the lake."}, {"text": "Kim is jumps in the lake."}, {"text": "Kim is jumping in the lake."}],
         "answer": 2,
-        "hints": ["Read each sentence out loud. Listen to the word after is.", "After the word is, which ending sounds right: -s, -ed or -ing?"]
+        "hints": ["Which one sounds right when you read it out loud?", "Look at the ending right after the word is."]
       },
       {"type": "done", "say": "You can read words with endings! Now let's play away from the screen.", "offscreen": "Ending switch: lay down the base word card jump. Your child puts the -s, -ed and -ing cards after it, one at a time, and reads each new word."}
     ]

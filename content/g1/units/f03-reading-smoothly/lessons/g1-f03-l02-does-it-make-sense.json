@@ -70,27 +70,27 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "When you read, check: does it make sense? Does it look right? If not, go back and read it again.", "show": {"text": "Does it make sense?"}},
+      {"type": "show", "say": "When you read, check: does it make sense? Does it look right?", "show": {"text": "Does it make sense?"}},
       {
         "type": "choose",
         "say": "Jake and Bess sat in the box blank. Which word makes sense in the blank?",
         "options": [{"text": "boat"}, {"text": "bat"}, {"text": "beet"}],
         "answer": 0,
-        "hints": ["Can two kids sit in a bat or a beet?", "Jake and Bess made something to sail in. Which word fits?"]
+        "hints": ["What did Jake and Bess make to sail in?", "Try each word in the sentence: can two kids sit in it?"]
       },
       {
         "type": "choose",
         "say": "Read each sentence. Two of them make sense. Which ones?",
         "options": [{"text": "Bess put on a red cape."}, {"text": "Bess put on a red cap."}, {"text": "Bess put on a red cup."}],
         "answer": [0, 1],
-        "hints": ["Can you put on a cup? Can you put on a cape or a cap?", "Find the one that is silly. The other two are the ones that make sense."]
+        "hints": ["Which of these things can you put on?", "Find the silly one, and pick the other two."]
       },
       {
         "type": "choose",
         "say": "Max read: 'Mom fed the cat. The cat ate the dish.' One word is wrong. Which word should it be?",
         "options": [{"text": "dish"}, {"text": "dash"}, {"text": "fish"}],
         "answer": 2,
-        "hints": ["Can a cat eat a dish? Make a picture in your head.", "Look for a word that is a food a cat likes and looks a lot like dish."]
+        "hints": ["Can a cat eat a dish?", "Look for a food that looks a lot like the word dish."]
       },
       {
         "type": "sort",
@@ -104,7 +104,7 @@
           {"text": "We eat cake at the picnic.", "bin": 0},
           {"text": "We eat coat at the picnic.", "bin": 1}
         ],
-        "hints": ["Read each one and make a picture in your head. Could that happen?", "Can a fish swim in a pan? Can you eat a coat?"]
+        "hints": ["Can you make a picture of it in your head?", "Ask if it could really happen."]
       },
       {
         "type": "choose",
@@ -112,7 +112,7 @@
         "aloud": true,
         "options": [{"text": "Skip it and keep going."}, {"text": "Go back and read the sentence again."}, {"text": "Shut the book."}],
         "answer": 1,
-        "hints": ["If you skip the mistake, will the story make sense?", "Good readers go back. Which one says that?"]
+        "hints": ["If you skip the mistake, will the story make sense?", "What could help Jen find the right word?"]
       },
       {"type": "done", "say": "You checked that it made sense, and you fixed it! Now let's read away from the screen.", "offscreen": "Silly sentence switch: a grown-up reads a sentence with one silly word. You catch it and say the word that makes sense."}
     ]

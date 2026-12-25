@@ -77,8 +77,8 @@
         "options": [5, 50, 110],
         "answer": 50,
         "hints": [
-          "80 is 8 tens and 30 is 3 tens.",
-          "8 take away 3 is how many? Now make that many tens."
+          "How many tens is each number?",
+          "8 tens take away 3 tens is how many tens?"
         ],
         "praise": "8 tens take away 3 tens is 5 tens."
       },
@@ -91,8 +91,8 @@
         "options": [3, 30, 150],
         "answer": 30,
         "hints": [
-          "How many tens in 90? How many tens in 60?",
-          "Take 6 tens away from 9 tens. How many tens are left?"
+          "How many tens is each number?",
+          "9 tens take away 6 tens is how many tens?"
         ]
       },
       {
@@ -104,8 +104,8 @@
         "options": [0, 4, 80],
         "answer": 0,
         "hints": [
-          "How many tens does Mia start with? How many tens does she give away?",
-          "If every bundle is gone, what number means none?"
+          "How many tens does Mia give away?",
+          "Mia has 4 tens and gives 4 tens away."
         ]
       },
       {
@@ -114,8 +114,8 @@
         "options": [{"text": "5 - 2 = 3"}, {"text": "5 + 2 = 7"}, {"text": "50 - 2 = 48"}],
         "answer": 0,
         "hints": [
-          "50 is 5 tens and 20 is 2 tens.",
-          "You take 2 tens away from 5 tens. Which fact takes 2 away from 5?"
+          "How many tens is each number?",
+          "Which fact takes 2 away from 5?"
         ]
       },
       {
@@ -128,8 +128,8 @@
         "options": [5, 50, 90],
         "answer": 50,
         "hints": [
-          "Think adding: 20 plus how many tens makes 70?",
-          "Count by tens from 20 up to 70. How many tens did you count?"
+          "20 plus how many tens makes 70?",
+          "Count by tens from 20 up to 70, with a finger for each ten."
         ]
       },
       {
@@ -141,8 +141,8 @@
         "missing": [20, 60],
         "options": [20, 25, 60],
         "hints": [
-          "Every number on this line ends in 0.",
-          "Which tens numbers come between 10 and 30, and between 50 and 70?"
+          "Count by tens: what comes after 10?",
+          "Now what ten comes after 50?"
         ]
       },
       {

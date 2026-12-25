@@ -79,8 +79,8 @@
         "options": [5, 6, 7],
         "answer": 6,
         "hints": [
-          "Touch each block once as you count. Start at the first block.",
-          "Count again slowly and stop at the last block. What number did you say last?"
+          "Can you touch each block once as you count?",
+          "Start at the first block and stop at the last one."
         ]
       },
       {
@@ -90,7 +90,7 @@
         "answer": 1,
         "hints": [
           "Should there be empty spaces between the clips?",
-          "Should clips lie on top of each other? Find the one with no spaces and no clips on top."
+          "Look for no spaces and no clips on top."
         ],
         "praise": "End to end, touching, with no gaps and no overlaps."
       },
@@ -103,8 +103,8 @@
         "options": [7, 8, 9],
         "answer": 8,
         "hints": [
-          "Touch each cube once as you count it.",
-          "Count again from the first cube and stop at the last one. What number did you land on?"
+          "Can you touch each cube once as you count?",
+          "Start at the first cube and stop at the last one."
         ]
       },
       {
@@ -113,8 +113,8 @@
         "options": [{"text": "Push the clips together"}, {"text": "Make the gaps bigger"}, {"text": "Count faster"}],
         "answer": 0,
         "hints": [
-          "Is a gap part of the book's length that a clip should cover?",
-          "Each clip should start right where the last one stops. Which choice does that?"
+          "Is any part of the book not covered by a clip?",
+          "Each clip should start right where the last one stops."
         ]
       },
       {
@@ -123,8 +123,8 @@
         "options": [{"text": "Yes, big and little blocks each count as 1"}, {"text": "No, the blocks should all be the same size"}],
         "answer": 1,
         "hints": [
-          "If one block is big and one is little, does each one count for the same length?",
-          "Fair measuring uses copies of the same thing. Which answer says that?"
+          "Do a big block and a little block cover the same length?",
+          "Fair measuring uses copies of the same thing."
         ]
       },
       {
@@ -134,7 +134,7 @@
         "answer": 0,
         "hints": [
           "Which number is bigger, 9 or 7?",
-          "More clips of the same size means it goes farther. Which one took more clips?"
+          "More clips of the same size means it goes farther."
         ],
         "praise": "More clips of the same size means longer."
       },

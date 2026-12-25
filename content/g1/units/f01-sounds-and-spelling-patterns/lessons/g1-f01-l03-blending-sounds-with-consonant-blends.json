@@ -69,14 +69,14 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "Some words have two consonant sounds side by side, like f and r at the start of frog. When you blend, keep both sounds!", "show": {"picture": "frog"}},
+      {"type": "show", "say": "Some words have two consonant sounds side by side, like n and d at the end of hand. When you blend, keep both sounds!", "show": {"picture": "hand"}},
       {
         "type": "blend",
         "say": "Listen to the sounds. Tap the word.",
         "parts": ["f", "r", "o", "g"],
         "options": [{"picture": "frog"}, {"picture": "dog"}, {"picture": "log"}],
         "answer": 0,
-        "hints": ["Listen again. How many sounds came before the vowel?", "Say the sounds faster and faster, with no stops. Which word do they make?"]
+        "hints": ["How many sounds come before the vowel?", "Say the sounds faster and faster, with no stops."]
       },
       {
         "type": "blend",
@@ -84,7 +84,7 @@
         "parts": ["c", "r", "a", "b"],
         "options": [{"picture": "cat"}, {"picture": "crab"}, {"picture": "cap"}],
         "answer": 1,
-        "hints": ["Listen to the start. Was there a second sound right after the first one?", "Now listen to the end. Which word has both of those things?"]
+        "hints": ["How many sounds come before the vowel?", "Now what sound is at the very end?"]
       },
       {
         "type": "blend",
@@ -92,7 +92,7 @@
         "parts": ["d", "r", "u", "m"],
         "options": [{"picture": "duck"}, {"picture": "sun"}, {"picture": "drum"}],
         "answer": 2,
-        "hints": ["What were the first two sounds? Say them together.", "Now add the vowel and the last sound. Which picture is it?"]
+        "hints": ["What are the first two sounds?", "Now add the vowel and the last sound."]
       },
       {
         "type": "blend",
@@ -100,7 +100,7 @@
         "parts": ["s", "l", "e", "d"],
         "options": [{"picture": "bed"}, {"picture": "sled"}, {"picture": "sad"}],
         "answer": 1,
-        "hints": ["Listen to the middle sound. Is it the /e/ from egg or the /a/ from apple?", "Did you hear a second sound right after the first? Which picture keeps both?"]
+        "hints": ["What sound is in the middle?", "Is there a second sound right after the first one?"]
       },
       {
         "type": "blend",
@@ -108,7 +108,7 @@
         "parts": ["n", "e", "s", "t"],
         "options": [{"picture": "nest"}, {"picture": "net"}, {"picture": "tent"}],
         "answer": 0,
-        "hints": ["Listen to the end. Did you hear one sound after the vowel, or two?", "Say the last two sounds together. Which word ends that way?"]
+        "hints": ["How many sounds come after the vowel?", "Say the last two sounds together."]
       },
       {
         "type": "blend",
@@ -116,7 +116,7 @@
         "parts": ["p", "l", "a", "n", "t"],
         "options": [{"picture": "pan"}, {"picture": "plate"}, {"picture": "plant"}],
         "answer": 2,
-        "hints": ["Count the sounds on your fingers as you listen again. Is the vowel long or short?", "The vowel is short and there are two sounds at the end. Which picture fits?"]
+        "hints": ["Can you count the sounds on your fingers?", "The vowel is short, with two sounds after it."]
       },
       {
         "type": "blend",
@@ -124,7 +124,7 @@
         "parts": ["c", "l", "o", "ck"],
         "options": [{"picture": "lock"}, {"picture": "clock"}, {"picture": "block"}],
         "answer": 1,
-        "hints": ["These all end the same. Listen to the start: which two sounds?", "Is the first sound /k/, /b/ or /l/? Which picture starts that way?"]
+        "hints": ["What are the first two sounds?", "These all end the same, so listen only to the start."]
       },
       {
         "type": "blend",
@@ -132,7 +132,7 @@
         "parts": ["j", "u", "m", "p"],
         "options": [{"picture": "jump"}, {"picture": "jug"}, {"picture": "cup"}],
         "answer": 0,
-        "hints": ["Listen to the end. How many sounds came after the vowel?", "Say the sounds faster and faster. Which word do they make?"]
+        "hints": ["How many sounds come after the vowel?", "Say the sounds faster and faster, with no stops."]
       },
       {
         "type": "blend",
@@ -140,7 +140,7 @@
         "parts": ["b", "r", "u", "sh"],
         "options": [{"picture": "bus"}, {"picture": "brush"}, {"picture": "fish"}],
         "answer": 1,
-        "hints": ["What was the last sound? Was it /s/ or /sh/?", "Did you hear a second sound right after the first one? Which picture keeps it?"]
+        "hints": ["What sound is at the very end?", "Is there a second sound right after the first one?"]
       },
       {"type": "done", "say": "You kept every sound, even the blends! Now let's play away from the screen.", "offscreen": "Robot Talk: talk like a robot, one sound at a time: '/s/ /t/ /o/ /p/.' Your child blends the word and does it (stops!). Try /j/ /u/ /m/ /p/, /k/ /l/ /a/ /p/ and /s/ /w/ /i/ /m/. Then your child talks like a robot for you."}
     ]
