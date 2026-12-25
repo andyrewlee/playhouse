@@ -61,14 +61,14 @@
         "items": [
           {"type": "problem", "text": "Zainab's family buys museum tickets: 2, 5 or 7 tickets cost $18, $45, $63. What is the constant of proportionality?", "answer": "box", "box_width": 2.0, "visual": {"kind": "table", "rows": [["Tickets", "2", "5", "7"], ["Cost", "$18", "$45", "$63"]], "header": false, "min_cell": 0.6}},
           {"type": "problem", "text": "On a hike, hours 1/2, 2, 3 and miles walked 2, 8, 12. What is the constant?", "answer": "box", "box_width": 2.0, "visual": {"kind": "table", "rows": [["Hours", "1/2", "2", "3"], ["Miles walked", "2", "8", "12"]], "header": false, "min_cell": 0.6}},
-          {"type": "problem", "text": "A proportional graph goes through (0, 0) and (5, 20). What is the constant?", "answer": "box", "visual": {"kind": "coordinate", "size": 6, "y_step": 4, "segments": [{"x1": 0, "y1": 0, "x2": 6, "y2": 24}], "points": [{"x": 0, "y": 0}, {"x": 5, "y": 20}]}},
-          {"type": "problem", "text": "A proportional graph goes through (0, 0) and (3, 2). What is the constant?", "answer": "box", "visual": {"kind": "coordinate", "size": 6, "segments": [{"x1": 0, "y1": 0, "x2": 6, "y2": 4}], "points": [{"x": 0, "y": 0}, {"x": 3, "y": 2}]}},
+          {"type": "problem", "text": "A proportional graph goes through (0, 0) and (5, 20). What is the constant?", "answer": "box", "visual": {"kind": "coordinate", "size": 6, "y_step": 4, "segments": [{"x1": 0, "y1": 0, "x2": 6, "y2": 24}], "points": [{"x": 0, "y": 0}, {"x": 5, "y": 20}], "cell": 0.36}},
+          {"type": "problem", "text": "A proportional graph goes through (0, 0) and (3, 2). What is the constant?", "answer": "box", "visual": {"kind": "coordinate", "size": 6, "segments": [{"x1": 0, "y1": 0, "x2": 6, "y2": 4}], "points": [{"x": 0, "y": 0}, {"x": 3, "y": 2}], "cell": 0.36}},
           {"type": "problem", "text": "What is the constant in y = 7x?", "answer": "box"},
-          {"type": "problem", "text": "At Haru's school store, the cost c of n stickers is c = 1.25n. What is the constant, and what does it mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "At Haru's school store, the cost c of n stickers is c = 1.25n. What is the constant, and what does it mean?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "A bottling machine fills 150 bottles every 6 minutes. What is the constant in bottles per minute?", "answer": "box", "work": 0.5, "box_width": 2.0},
           {"type": "problem", "text": "A double number line shows cups of flour 0, 3, 6, 9 above cookies 0, 36, 72, 108. Find the cookies per cup of flour and the cups of flour per cookie.", "answer": "lines", "lines": 2, "visual": {"kind": "double-number-line", "top": {"label": "Cups of flour", "values": ["0", "3", "6", "9"]}, "bottom": {"label": "Cookies", "values": ["0", "36", "72", "108"]}}},
           {"type": "problem", "text": "Marisol pays $1.50 for 3/4 yard of ribbon. What is the cost per yard?", "answer": "box", "work": 0.6, "box_width": 2.0},
-          {"type": "problem", "text": "Mei says the constant for the point (4, 10) on a proportional graph is 0.4. What did Mei do, and what is the constant?", "answer": "lines", "lines": 2, "visual": {"kind": "coordinate", "size": 6, "y_step": 2, "segments": [{"x1": 0, "y1": 0, "x2": 4.8, "y2": 12}], "points": [{"x": 0, "y": 0}, {"x": 4, "y": 10}]}}
+          {"type": "problem", "text": "Mei says the constant for the point (4, 10) on a proportional graph is 0.4. What did Mei do, and what is the constant?", "answer": "lines", "lines": 2, "visual": {"kind": "coordinate", "size": 6, "y_step": 2, "segments": [{"x1": 0, "y1": 0, "x2": 4.8, "y2": 12}], "points": [{"x": 0, "y": 0}, {"x": 4, "y": 10}], "cell": 0.36}}
         ]
       }
     ]

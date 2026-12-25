@@ -51,7 +51,7 @@
         "items": [
           { "type": "problem", "text": "Put these in order from smallest to largest: cell, DNA letter, chromosome, gene.", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "What does a gene tell a cell to make? Why does the shape of that thing matter?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Build the chain from these letters: CAT CCT GAA AAG.", "visual": { "kind": "table", "rows": [["Letters", "Amino acid", "Letters", "Amino acid"], ["GTG", "valine", "GAG or GAA", "glutamic acid"], ["CAT", "histidine", "AAG", "lysine"], ["CTG", "leucine", "GGG", "glycine"], ["ACT", "threonine", "AGA", "arginine"], ["CCT", "proline", "", ""]] }, "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Build the chain from these letters: CAT CCT GAA AAG.", "visual": {"kind": "table", "rows": [["Letters", "Amino acid"], ["GTG", "valine"], ["CAT", "histidine"], ["CTG", "leucine"], ["ACT", "threonine"], ["CCT", "proline"], ["GAG or GAA", "glutamic acid"], ["AAG", "lysine"], ["GGG", "glycine"], ["AGA", "arginine"]]}, "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "In problem 3, GAA changes to GAG. What happens to the protein? What do we call the effect: harmful, helpful or neutral?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "In problem 3, the very first letter, C, is lost. Write out the new groups of three. Why is this worse than changing a letter?", "answer": "lines", "lines": 3 },
           { "type": "problem", "text": "A plant has a change in the gene for a protein that makes red color. The protein can't fold. Predict what the flowers look like and explain each step.", "answer": "lines", "lines": 4 },

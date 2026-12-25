@@ -57,6 +57,7 @@
         "title": "Adding and subtracting expressions",
         "instructions_parent": "Your child simplifies each one in the work space and writes the answer in the box. They check at least two answers with a test value, such as x = 1.",
         "items": [
+          {"type": "info", "text": "Simplify each expression."},
           {"type": "problem", "text": "Ines buys 4 notebooks at x dollars each and a $3 pen. Ines's brother buys 2 notebooks and pays with a $7 gift card, so that cost is 2x − 7. Simplify (4x + 3) + (2x − 7) to find what the two of them pay together.", "answer": "box", "box_width": 2.0, "work": 0.5},
           {"type": "problem", "text": "Aiyana charges 8y + 5 dollars to walk y dogs, and Ruth charges 3y + 2. Simplify (8y + 5) − (3y + 2) to show how much more Aiyana charges.", "answer": "box", "box_width": 2.0, "work": 0.5},
           {"type": "problem", "text": "**(6a − 1) − (2a − 9)**", "answer": "box", "box_width": 2.0, "work": 0.5},

@@ -62,13 +62,14 @@
         "title": "One triangle, many or none",
         "instructions_parent": "For each problem, your child answers \"one\", \"more than one\" or \"none\" and gives a reason. When there is a triangle to draw (problems 4, 5 and 9), they draw it in the work space with a ruler and protractor.",
         "items": [
-          {"type": "problem", "text": "Angles of 35°, 65° and 80°.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Angles of 90°, 45° and 55°.", "answer": "lines", "lines": 1},
+          {"type": "info", "text": "Problems 1, 2, 6 and 7: how many different triangles fit: one, more than one or none? Say why."},
+          {"type": "problem", "text": "Angles of 35°, 65° and 80°.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Angles of 90°, 45° and 55°.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Two angles in a triangle-shaped roof truss are 50° and 70°. What is the third angle?", "answer": "box"},
           {"type": "problem", "text": "On Amira's sail sketch, two edges are 4 cm and 6 cm with a 90° angle between them. Draw it and measure the third side.", "answer": "lines", "lines": 1, "work": 2.0},
           {"type": "problem", "text": "On a park map, two lookout towers are 7 cm apart. Rangers spot smoke at angles of 40° and 65° from the line between the towers. What is the angle at the smoke?", "answer": "lines", "lines": 1, "work": 1.8},
-          {"type": "problem", "text": "A 5 cm side with angles of 100° and 90° at its ends.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Angles of 60°, 60° and 60°.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A 5 cm side with angles of 100° and 90° at its ends.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Angles of 60°, 60° and 60°.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Can a triangle have two right angles? Explain.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "A 40° angle, a 9 cm side along one ray, and a 7 cm side opposite the 40° angle. Draw every triangle that fits.", "answer": "lines", "lines": 1, "work": 2.4},
           {"type": "problem", "text": "Siobhan says \"If I know all three angles, I know the triangle exactly.\" What would you tell Siobhan?", "answer": "lines", "lines": 2}

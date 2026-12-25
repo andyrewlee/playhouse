@@ -68,7 +68,7 @@
           {"type": "problem", "text": "A real estate agent earns a 3% commission on a $240,000 house. How much is the commission?", "answer": "box", "work": 0.6, "box_width": 1.6},
           {"type": "problem", "text": "Tevita's aunt sends $350 to family in another country, and the service charges a 2% fee. What is the fee, and what is the total she pays?", "answer": "box", "work": 0.7, "box_width": 2.4},
           {"type": "problem", "text": "A delivery app adds a 15% service fee and a $3 delivery fee to a $28 order. What is the total?", "answer": "box", "work": 0.8, "box_width": 1.6},
-          {"type": "problem", "text": "With 5% sales tax, the total is $84. What was the price before tax? Explain why taking 5% off $84 gives the wrong price.", "answer": "box", "work": 1.0, "box_width": 1.6},
+          {"type": "problem", "text": "With 5% sales tax, the total is $84. What was the price before tax? Explain why taking 5% off $84 gives the wrong price.", "answer": "lines", "work": 1.0, "lines": 2},
           {"type": "problem", "text": "A salesperson earns $300 a week plus a 7% commission on sales. One week they earned $510. How much did they sell?", "answer": "box", "work": 0.9, "box_width": 1.6}
         ]
       }

@@ -77,7 +77,7 @@ Any numbered item and `info` can carry `"visual": {...}` (or a list of them), dr
 | `clock` | `hour`, `minute` (no hands when `hour` is left out) |
 | `base-ten` | `hundreds`, `tens`, `ones` |
 | `table` | `rows` (the first is the header; `""`, or a label that ends in a colon, is a cell to fill in, drawn taller, and outside math as wide as the page allows, and so is a bare `"1."` in a row with no empty cell; text too long for its column wraps), `header`, `min_cell` (the least width of a column, inches), `cell_height` (the least height of a row to fill in, inches) |
-| `bar-graph` | `labels`, `values`, `title`, `max`, `step`, `blank` (empty axes to draw on), `touching` (a histogram: bars side by side with no gaps) |
+| `bar-graph` | `labels`, `values`, `title`, `max`, `step`, `blank` (empty axes to draw on), `touching` (a histogram: bars side by side with no gaps), `pale` (the labels of the bars drawn pale, so the others stand out) |
 | `picture-graph` | `labels`, `values`, `each`, `title`, `blank` |
 | `line-plot` | `from`, `to`, `denominator`, `xs` (one X each), `title` |
 | `shapes` | `shapes`: names or `{"name", "label"}`; names: triangle, right-triangle, square, rectangle, rhombus, parallelogram, trapezoid, quadrilateral, pentagon, hexagon, octagon, circle, half-circle, cube, rectangular-prism, cylinder, cone, sphere, point, line, ray, segment, parallel, perpendicular, intersecting |

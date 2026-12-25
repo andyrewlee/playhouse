@@ -56,7 +56,7 @@
         "title": "Preparing for discussion and tracking goals",
         "instructions_parent": "Hold a full discussion of 12 to 15 minutes, with a third person if you can, with your child leading the group in agreeing on goals and roles and keeping the goal cards and cups. Rotate roles so your child has at least one role they didn't have on day 1. Afterward, your child answers these items in writing.",
         "items": [
-          {"type": "passage", "numbered": true},
+          {"type": "passage"},
           {"type": "problem", "text": "Which piece of your preparation did you use in the discussion? What exactly did you say?", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "How did your outside fact change the discussion?", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "Look at the goal cards. Was each goal Done, Partly or Not yet at its deadline? What did the group decide when it fell behind?", "answer": "lines", "lines": 3},

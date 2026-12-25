@@ -57,6 +57,7 @@
         "title": "Solving and graphing inequalities",
         "instructions_parent": "Your child solves each inequality in the work space, writes the solution in the box, and graphs it on the number line with an open or closed circle and an arrow. Then they test one value from the graph in the original inequality.",
         "items": [
+          {"type": "info", "text": "Solve each inequality and graph the solutions on the number line."},
           {"type": "problem", "text": "Yusuf's game gives 4 points for each coin plus a 3-point bonus. Yusuf needs more than 23 points. Solve 4x + 3 > 23 to find how many coins.", "answer": "box", "visual": {"kind": "number-line", "from": -10, "to": 10, "step": 1}, "work": 0.4},
           {"type": "problem", "text": "5n − 8 < 12", "answer": "box", "visual": {"kind": "number-line", "from": -10, "to": 10, "step": 1}, "work": 0.4},
           {"type": "problem", "text": "A bean plant is 2 cm tall and grows 1.5 cm a week. Solve 1.5y + 2 ≥ 11 to find when it is at least 11 cm tall.", "answer": "box", "visual": {"kind": "number-line", "from": -10, "to": 10, "step": 1}, "work": 0.4},

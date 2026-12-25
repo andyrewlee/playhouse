@@ -61,6 +61,7 @@
         "title": "Using properties to multiply and divide",
         "instructions_parent": "For problems 1 to 5, your child finds the value and writes the property they used on the line, such as \"commutative.\" The work space is for regrouping or for changing division to multiplying by the reciprocal.",
         "items": [
+          {"type": "info", "text": "Problems 1 to 5: find the value. On the line, write it and the property you used."},
           {"type": "problem", "text": "**(−5)(19)(−2)**", "answer": "lines", "lines": 1, "work": 0.45},
           {"type": "problem", "text": "**(−0.25)(−7)(−40)**", "answer": "lines", "lines": 1, "work": 0.45},
           {"type": "problem", "text": "**(−9)(101)**", "answer": "lines", "lines": 1, "work": 0.45},

@@ -66,6 +66,7 @@
         "title": "Precise and concise: cutting wordiness and redundancy",
         "instructions_parent": "Your child rewrites each sentence in 1 to 8 and 10 to be concise and precise. Read The Mission Lost to a Mix-Up of Units together before 9.",
         "items": [
+          {"type": "info", "text": "Rewrite each sentence with exact words and no extra ones."},
           {"type": "problem", "text": "Arjun's lunch box is square in shape and blue in color.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "In the event that it rains, the picnic will be moved indoors.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "There are three reasons that explain why I like soccer.", "answer": "lines", "lines": 1},

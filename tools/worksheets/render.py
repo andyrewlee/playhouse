@@ -865,7 +865,12 @@ def v_bar_graph(c, v, x, top, w, h, g, color):
             if touching:
                 c.setStrokeColor(colors.white)
                 c.setLineWidth(1)
-            c.rect(bx, base, bw if touching else bw * 0.6, gh * val / mx, stroke=1 if touching else 0, fill=1)
+            pale = lab in (v.get("pale") or [])   # these bars stand back, so the others stand out
+            if pale:
+                c.setFillColor(LIGHT.get(v.get("_code", "m"), LIGHT["m"]))
+                c.setStrokeColor(color)
+                c.setLineWidth(1)
+            c.rect(bx, base, bw if touching else bw * 0.6, gh * val / mx, stroke=1 if touching or pale else 0, fill=1)
         c.setFillColor(INK)
         c.setFont("Sans", ls)
         c.drawCentredString(left + (i + 0.5) * bw, base - 15, s(lab))
@@ -1490,7 +1495,7 @@ VISUAL_FIELDS = {
     "clock": "size hour minute",
     "base-ten": "hundreds tens ones",
     "table": "rows header size min_cell cell_height",
-    "bar-graph": "labels values max step title blank touching",
+    "bar-graph": "labels values max step title blank touching pale",
     "picture-graph": "labels values each title blank",
     "line-plot": "from to step denominator labels label_every xs title",
     "shapes": "shapes size",

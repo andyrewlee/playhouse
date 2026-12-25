@@ -59,16 +59,17 @@
         "title": "Expanding with the distributive property",
         "instructions_parent": "Your child expands each expression, and simplifies where there are like terms. The answer goes in the box.",
         "items": [
+          {"type": "info", "text": "Expand each expression. Simplify if there are like terms."},
           {"type": "problem", "text": "Three cousins each buy a movie ticket for x dollars and popcorn for $5. Expand 3(x + 5) to show the total.", "answer": "box", "box_width": 2.0},
-          {"type": "problem", "text": "**6(2y − 1)**", "answer": "box", "box_width": 2.0},
-          {"type": "problem", "text": "**−2(a + 4)**", "answer": "box", "box_width": 2.0},
-          {"type": "problem", "text": "Expand −5(3 − n). Say the sign of each new term and why.", "answer": "box", "box_width": 2.0},
-          {"type": "problem", "text": "**−(4k − 9)**", "answer": "box", "box_width": 2.0},
-          {"type": "problem", "text": "Three roommates split a bill of 9x + 12 dollars equally. Expand (1/3)(9x + 12) to show one share.", "answer": "box", "box_width": 2.0},
-          {"type": "problem", "text": "On half-price day, Dalia's cart would have cost 8m − 6 dollars: 8 notebooks at m dollars each, minus a $6 coupon. Expand 0.5(8m − 6) to find the sale total.", "answer": "box", "box_width": 2.0},
-          {"type": "problem", "text": "**(2/5)(10p − 15)**", "answer": "box", "box_width": 2.0},
-          {"type": "problem", "text": "Chen starts a phone game with 4 coins, then plays 3 levels. Each level earns 2x coins but costs 1 coin to enter. Simplify 4 + 3(2x − 1).", "answer": "box", "box_width": 2.0, "work": 0.5},
-          {"type": "problem", "text": "**−6(0.5x + 2) + 4x**", "answer": "box", "box_width": 2.0, "work": 0.5}
+          {"type": "problem", "text": "**6(2y − 1)**", "answer": "box", "box_width": 2.0, "work": 0.6},
+          {"type": "problem", "text": "**−2(a + 4)**", "answer": "box", "box_width": 2.0, "work": 0.6},
+          {"type": "problem", "text": "Expand −5(3 − n). Say the sign of each new term and why.", "answer": "lines", "lines": 2, "work": 0.6},
+          {"type": "problem", "text": "**−(4k − 9)**", "answer": "box", "box_width": 2.0, "work": 0.6},
+          {"type": "problem", "text": "Three roommates split a bill of 9x + 12 dollars equally. Expand (1/3)(9x + 12) to show one share.", "answer": "box", "box_width": 2.0, "work": 0.6},
+          {"type": "problem", "text": "On half-price day, Dalia's cart would have cost 8m − 6 dollars: 8 notebooks at m dollars each, minus a $6 coupon. Expand 0.5(8m − 6) to find the sale total.", "answer": "box", "box_width": 2.0, "work": 0.6},
+          {"type": "problem", "text": "**(2/5)(10p − 15)**", "answer": "box", "box_width": 2.0, "work": 0.6},
+          {"type": "problem", "text": "Chen starts a phone game with 4 coins, then plays 3 levels. Each level earns 2x coins but costs 1 coin to enter. Simplify 4 + 3(2x − 1).", "answer": "box", "box_width": 2.0, "work": 0.6},
+          {"type": "problem", "text": "**−6(0.5x + 2) + 4x**", "answer": "box", "box_width": 2.0, "work": 0.6}
         ]
       }
     ]

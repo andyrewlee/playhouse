@@ -58,6 +58,7 @@
         "title": "Equations with parentheses",
         "instructions_parent": "Your child solves each equation by the method they choose (divide first or distribute first), says why, and checks by substitution. For problems 1 and 5, they solve both ways in the work space.",
         "items": [
+          {"type": "info", "text": "Solve each equation. Check your answer in the equation. Solve problems 1 and 5 two ways."},
           {"type": "problem", "text": "2(x + 5) = 26", "answer": "box", "work": 0.9},
           {"type": "problem", "text": "Six teammates each use a $3-off coupon on the same T-shirt and pay $42 in all. Solve 6(n − 3) = 42 to find the regular price of a shirt.", "answer": "box", "work": 0.6},
           {"type": "problem", "text": "Tomás pays $17 for 5 water bottles, each with a $1.20 deposit added. Solve 5(y + 1.2) = 17 to find the price of one bottle before the deposit.", "answer": "box", "work": 0.6},

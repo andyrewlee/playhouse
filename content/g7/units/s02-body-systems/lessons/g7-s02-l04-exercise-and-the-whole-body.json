@@ -50,7 +50,7 @@
         "items": [
           { "type": "problem", "text": "Name three body systems that change when you run, and say what each one does differently.", "answer": "lines", "lines": 3 },
           { "type": "problem", "text": "Why do muscle cells need more blood when you exercise? Name two things that the blood brings and one that it takes away.", "answer": "lines", "lines": 3 },
-          { "type": "problem", "text": "Here is Sami's pulse in beats per minute. Graph it.", "visual": { "kind": "table", "rows": [["Rest", "Just after", "1 min", "2 min", "3 min", "4 min", "5 min"], ["76", "164", "128", "106", "94", "86", "80"]] }, "answer": "space", "space": 2.6 },
+          { "type": "problem", "text": "Here is Sami's pulse in beats per minute. Graph it.", "visual": [{"kind": "table", "rows": [["Rest", "Just after", "1 min", "2 min", "3 min", "4 min", "5 min"], ["76", "164", "128", "106", "94", "86", "80"]]}, {"kind": "grid", "rows": 10, "cols": 14, "cell": 0.27}], "answer": "none" },
           { "type": "problem", "text": "In which minute did Sami's pulse fall most? By how much?", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "At rest a heart moves 5 liters a minute, and about one fifth goes to muscles. In hard exercise it moves 20 liters, and about four fifths goes to muscles. How many liters a minute do the muscles get each time? How many times as much is that?", "answer": "space", "space": 1.0 },
           { "type": "problem", "text": "Draw a diagram with arrows to show how lungs, heart and a leg muscle depend on each other.", "answer": "space", "space": 2.0 },

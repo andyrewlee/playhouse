@@ -63,6 +63,7 @@
         "title": "Combining like terms with rational coefficients",
         "instructions_parent": "Your child simplifies each expression and writes the simplest form in the box. The work space is for grouping like terms.",
         "items": [
+          {"type": "info", "text": "Write each expression in its simplest form."},
           {"type": "problem", "text": "**6x + 4x**", "answer": "box", "box_width": 2.0},
           {"type": "problem", "text": "**9y − 12y**", "answer": "box", "box_width": 2.0},
           {"type": "problem", "text": "**5a + 7 − 2a − 3**", "answer": "box", "box_width": 2.0, "work": 0.45},

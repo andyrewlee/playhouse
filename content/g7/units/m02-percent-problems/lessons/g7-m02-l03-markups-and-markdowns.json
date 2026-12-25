@@ -67,7 +67,7 @@
           {"type": "problem", "text": "Tariq paid $42 for headphones that were 30% off. What was the original price?", "answer": "box", "work": 0.6, "box_width": 1.6},
           {"type": "problem", "text": "After a 30% markup, a store's price is $91. What did the store pay?", "answer": "box", "work": 0.6, "box_width": 1.6},
           {"type": "problem", "text": "A $120 jacket is 25% off, then 10% off the sale price. What is the final price? What single percent off is that?", "answer": "box", "work": 0.9, "box_width": 2.4},
-          {"type": "problem", "text": "A $50 game is marked up 20%, then marked down 20%. What is the final price? Explain why it doesn't end at $50.", "answer": "box", "work": 1.0, "box_width": 1.6},
+          {"type": "problem", "text": "A $50 game is marked up 20%, then marked down 20%. What is the final price? Explain why it doesn't end at $50.", "answer": "lines", "work": 1.0, "lines": 2},
           {"type": "problem", "text": "Esperanza can use one coupon on a $70 skateboard: $15 off or 20% off. Which is the better deal, and by how much?", "answer": "box", "work": 0.7, "box_width": 2.4},
           {"type": "problem", "text": "A store pays $160 for a bike, marks it up 50%, then puts it on sale for 25% off. What is the sale price, and how much more is it than the store paid?", "answer": "box", "work": 0.9, "box_width": 2.4}
         ]
