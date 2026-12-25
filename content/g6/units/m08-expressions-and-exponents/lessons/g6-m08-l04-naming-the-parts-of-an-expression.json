@@ -79,69 +79,98 @@
       {"type": "show", "say": "In 3x + 5y + 2, the terms are 3x, 5y and 2. The coefficient of x is 3, and the constant is 2.", "show": [{"text": "3x + 5y + 2"}, {"text": "terms: 3x, 5y, 2"}, {"text": "coefficient of x: 3"}]},
       {
         "type": "choose",
-        "say": "How many terms are in 4a + 7b + 1?",
-        "options": [{"text": "2"}, {"text": "3"}, {"text": "4"}],
-        "answer": 1,
+        "say": "How many terms are in 6x + 2y + 9 + z?",
+        "options": [{"text": "2"}, {"text": "3"}, {"text": "4"}, {"text": "6"}],
+        "answer": 2,
         "hints": [
-          "Terms are the parts joined by plus or minus signs. Point to each plus sign.",
-          "4a is one term and 7b is another. Is anything else added on?"
+          "Where would you cut the paper strip? How many pieces would fall apart?",
+          "Is a letter by itself a term? Is a number by itself a term?"
         ]
       },
       {
         "type": "choose",
         "say": "What is the coefficient of y in 9 + y?",
-        "options": [{"text": "1"}, {"text": "9"}, {"text": "0"}],
-        "answer": 0,
+        "options": [{"text": "0"}, {"text": "1"}, {"text": "9"}, {"text": "y"}],
+        "answer": 1,
         "hints": [
-          "The coefficient is the number that multiplies the variable. Is the 9 multiplying y, or added to it?",
-          "y on its own is how many groups of y?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Which words describe 2(8 + 7)?",
-        "options": [{"text": "a sum of three terms"}, {"text": "a quotient of two numbers"}, {"text": "a product of two factors"}],
-        "answer": 2,
-        "hints": [
-          "Is there a plus sign outside the parentheses, or is the 2 multiplying the group?",
-          "The 2 multiplies the whole group (8 + 7). How many things are being multiplied?"
+          "Is the 9 multiplying y, or added to it?",
+          "How many y's are there? Think of one free throw, worth one point."
         ]
       },
       {
         "type": "choose",
         "say": "How many terms are in 5(n + 2) + 3n?",
-        "options": [{"text": "2"}, {"text": "3"}, {"text": "4"}],
-        "answer": 0,
+        "options": [{"text": "1"}, {"text": "2"}, {"text": "3"}, {"text": "4"}],
+        "answer": 1,
         "hints": [
-          "Only count plus or minus signs that are outside the parentheses.",
-          "Everything inside the parentheses belongs to one term together with the 5. What else is added to it?"
+          "Cover the group in parentheses with a finger. Which plus signs can you still see?",
+          "Is the first plus sign out in the open, or inside a sealed bag?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "In the price 25 + 10g − b, match each part to its name.",
+        "items": [
+          {"text": "25"},
+          {"text": "10"},
+          {"text": "g"},
+          {"text": "10g"}
+        ],
+        "spots": [{"text": "a coefficient"}, {"text": "a variable"}, {"text": "a term that is a product"}, {"text": "the constant"}],
+        "answer": [3, 0, 1, 2],
+        "layout": "column",
+        "hints": [
+          "Which part never changes? Which part is a letter?",
+          "Which number multiplies a letter? What do you call the number and the letter together?"
         ]
       },
       {
         "type": "sort",
-        "say": "Is each expression a sum or a product? Sort them.",
-        "bins": [{"text": "A sum"}, {"text": "A product"}],
+        "say": "What would you do last? Sort each expression.",
+        "bins": [{"text": "A sum"}, {"text": "A product"}, {"text": "A quotient"}],
         "items": [
+          {"text": "2(8 + 7)", "bin": 1},
+          {"text": "3 + 4 × 2", "bin": 0},
+          {"text": "(n + 6)/3", "bin": 2},
+          {"text": "7xy", "bin": 1},
           {"text": "x + 9", "bin": 0},
-          {"text": "a + b + c", "bin": 0},
-          {"text": "2a + 5", "bin": 0},
-          {"text": "9x", "bin": 1},
           {"text": "3(y + 1)", "bin": 1},
-          {"text": "7ab", "bin": 1}
+          {"text": "12/d", "bin": 2}
         ],
         "hints": [
-          "Look at the last thing you would do to find the value. Is it adding or multiplying?",
-          "In 3(y + 1) you add inside first, but the last step is multiplying by 3."
+          "Pretend you know the numbers. Which step comes at the very end?",
+          "After you finish the part in parentheses, what is still left to do?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which expression is a quotient whose top part is a sum?",
-        "options": [{"text": "n + 6/3"}, {"text": "3(n + 6)"}, {"text": "(n + 6)/3"}],
+        "say": "Which words describe 4(m + 6)?",
+        "options": [
+          {"text": "The sum of 4m and 6"},
+          {"text": "A sum of three terms: 4, m and 6"},
+          {"text": "A product of two factors: 4 and the sum of m and 6"},
+          {"text": "4 more than the sum of m and 6"}
+        ],
         "answer": 2,
         "hints": [
-          "A quotient is a division. Which expressions divide?",
-          "In n + 6/3, only the 6 is divided. Which one divides the whole sum?"
+          "What is 4 being multiplied by? Cover the parentheses with a card.",
+          "What is under the card: one number, or a sum of two terms?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which expression has three terms, a constant of 4, and 7 as the coefficient of y?",
+        "options": [
+          {"text": "7y + 4"},
+          {"text": "4y + 7 + x"},
+          {"text": "2x + 7y + 4"},
+          {"text": "7(x + y + 4)"},
+          {"text": "x + y + 47"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which choices have exactly three pieces when you cut at the open signs?",
+          "What must be multiplying y? What must stand alone with no letter?"
         ]
       },
       {

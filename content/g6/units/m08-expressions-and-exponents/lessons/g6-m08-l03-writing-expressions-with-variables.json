@@ -77,67 +77,96 @@
       {
         "type": "choose",
         "say": "Which expression means subtract y from 5?",
-        "options": [{"text": "y − 5"}, {"text": "5 − y"}, {"text": "5y"}],
+        "options": [{"text": "y − 5"}, {"text": "5 − y"}, {"text": "5y"}, {"text": "5 ÷ y"}, {"text": "y + 5"}],
         "answer": 1,
         "hints": [
-          "What amount do you start with, before anything is taken away?",
-          "Try it with a number: subtract 2 from 5 is 5 − 2. Now put y where the 2 was."
+          "Try it with a number: subtract 2 from 5. What do you write?",
+          "Which number do you start with, before anything is taken away?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each phrase to its expression.",
+        "items": [
+          {"text": "5 less than y"},
+          {"text": "twice the sum of x and 7"},
+          {"text": "7 more than twice x"},
+          {"text": "the quotient of 12 and d"}
+        ],
+        "spots": [{"text": "2x + 7"}, {"text": "12/d"}, {"text": "y − 5"}, {"text": "2(x + 7)"}],
+        "answer": [2, 3, 0, 1],
+        "layout": "column",
+        "hints": [
+          "Try each phrase with a small number. Which expression gives the same answer?",
+          "Draw the cups: does the 7 get doubled too, or only the cup?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which expression means 4 less than z?",
-        "options": [{"text": "z − 4"}, {"text": "4 − z"}, {"text": "4z"}],
-        "answer": 0,
+        "say": "Movie tickets cost $12 each, plus one $5 fee for the whole order. Which expression is the cost of t tickets?",
+        "options": [{"text": "17t"}, {"text": "12t + 5"}, {"text": "12 + 5t"}, {"text": "12(t + 5)"}, {"text": "5(12t)"}],
+        "answer": 1,
         "hints": [
-          "4 less than 10 is 6. Which subtraction gives 6?",
-          "You start with z and end with 4 less. Which number is being taken away?"
+          "What would 2 tickets cost? What would 3 tickets cost?",
+          "Which part changes when you buy more tickets? Which part stays the same?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which expression means 3 times the sum of a and 2?",
-        "options": [{"text": "3a + 2"}, {"text": "3 + a + 2"}, {"text": "3(a + 2)"}],
-        "answer": 2,
+        "say": "Sam says 17t is right for that order, because 1 ticket costs $17. Which test shows whether Sam is right?",
+        "options": [
+          {"text": "Try 1 ticket: 17 × 1 = 17."},
+          {"text": "Try 2 tickets: 17 × 2 is $34, and the real cost is $29."},
+          {"text": "Try 0 tickets: 17 × 0 = 0."},
+          {"text": "Try 12 tickets: 17 × 12 is a big number."}
+        ],
+        "answer": 1,
         "hints": [
-          "What is being multiplied by 3: just a, or the whole sum?",
-          "To multiply a whole sum, the sum has to stay together. What keeps it together?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Tickets cost $12 each. Which expression is the cost of t tickets?",
-        "options": [{"text": "12 + t"}, {"text": "t ÷ 12"}, {"text": "12t"}],
-        "answer": 2,
-        "hints": [
-          "What would 2 tickets cost? What did you do to get that?",
-          "For 3 tickets you would do 12 × 3. For t tickets, put t where the 3 was."
+          "Does a test with 1 ticket tell Sam's rule apart from the right one?",
+          "How many times does Sam's rule charge the fee when you buy more tickets?"
         ]
       },
       {
         "type": "sort",
-        "say": "Which phrases mean the same as m + 3? Sort them.",
-        "bins": [{"text": "Means m + 3"}, {"text": "Means something else"}],
+        "say": "What does each phrase mean?",
+        "bins": [{"text": "m + 3"}, {"text": "3m"}, {"text": "m − 3"}, {"text": "3 − m"}],
         "items": [
-          {"text": "3 more than m", "bin": 0},
-          {"text": "the sum of m and 3", "bin": 0},
           {"text": "m increased by 3", "bin": 0},
-          {"text": "3 less than m", "bin": 1},
-          {"text": "the product of m and 3", "bin": 1}
+          {"text": "3 less than m", "bin": 2},
+          {"text": "the product of m and 3", "bin": 1},
+          {"text": "m less than 3", "bin": 3},
+          {"text": "subtract m from 3", "bin": 3},
+          {"text": "3 more than m", "bin": 0},
+          {"text": "m times 3", "bin": 1}
         ],
         "hints": [
-          "Look for words that mean adding: more, sum, increased.",
-          "Less means subtracting, and product means multiplying."
+          "Put 1 in place of m and say each phrase again. What number do you get?",
+          "For the subtracting phrases, which number do you start with?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which words match the expression 2x + 7?",
-        "options": [{"text": "7 more than twice x"}, {"text": "twice the sum of x and 7"}, {"text": "7 times x, plus 2"}],
-        "answer": 0,
+        "say": "A pack of w stickers is shared equally by 5 friends. Then Ana gives 2 of hers away. How many does Ana have left?",
+        "options": [{"text": "5w − 2"}, {"text": "w − 5 − 2"}, {"text": "w/5 − 2"}, {"text": "2 − w/5"}, {"text": "(w − 2)/5"}],
+        "answer": 2,
         "hints": [
-          "What happens to x first in 2x + 7?",
-          "In 2x + 7, x is doubled, and then 7 is added to that. No parentheses means the 7 is not doubled."
+          "Try 20 stickers. How many does each friend get? What does Ana have after giving 2 away?",
+          "Which happens first in the story, the sharing or the giving away? Do all the friends give stickers away?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which story matches 3w − 2?",
+        "options": [
+          {"text": "You have $3 and spend $2 every week for w weeks."},
+          {"text": "You save $3 a week for w weeks and spend $2 once."},
+          {"text": "You save $3 less than w, then $2 more."},
+          {"text": "You share w dollars among 3 people and add $2."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What does the 3 multiply? What happens once every week?",
+          "The 2 is taken away only one time. In which story does that happen?"
         ]
       },
       {

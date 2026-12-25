@@ -79,77 +79,88 @@
       {
         "type": "choose",
         "say": "What is 3 + 2⁴?",
-        "options": [{"text": "625"}, {"text": "19"}, {"text": "11"}],
-        "answer": 1,
-        "hints": [
-          "Which comes first in the order of operations, the exponent or the adding?",
-          "2⁴ is 2 × 2 × 2 × 2, which is 16. Now add the 3."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "What is (3 + 2)²?",
-        "options": [{"text": "13"}, {"text": "10"}, {"text": "25"}],
+        "options": [{"text": "11"}, {"text": "14"}, {"text": "19"}, {"text": "48"}, {"text": "625"}],
         "answer": 2,
         "hints": [
-          "What do the parentheses tell you to do first?",
-          "3 + 2 is 5. Now square the 5: what is 5 × 5?"
+          "Which does the order card say comes first, the exponent or the adding?",
+          "Write out 2⁴ as a multiplication. What do you do with the 3 after that?"
         ]
       },
       {
         "type": "choose",
         "say": "What is 5 × 2²?",
-        "options": [{"text": "20"}, {"text": "100"}, {"text": "14"}],
-        "answer": 0,
+        "options": [{"text": "14"}, {"text": "20"}, {"text": "40"}, {"text": "100"}],
+        "answer": 1,
         "hints": [
-          "The exponent belongs only to the number right under it. Which number is squared?",
-          "2² is 4. Now multiply: 5 times that."
+          "Put your finger on the exponent. Which number is right under it?",
+          "Build it with pennies: five squares, each 2 by 2. How many pennies?"
         ]
       },
       {
         "type": "choose",
-        "say": "What is 48 ÷ 2² × 3?",
-        "options": [{"text": "4"}, {"text": "36"}, {"text": "72"}],
+        "say": "Ari works out 48 ÷ 2² × 3 and gets 4. What did Ari do wrong?",
+        "options": [
+          {"text": "Ari squared the 48."},
+          {"text": "Ari multiplied 4 × 3 before dividing."},
+          {"text": "Ari used 2 × 3 for the exponent."},
+          {"text": "Nothing. The answer is 4."}
+        ],
         "answer": 1,
         "hints": [
-          "Find 2² first. Then do the dividing and multiplying from left to right.",
-          "48 ÷ 4 is 12. What is 12 × 3?"
+          "After the exponent, the line says 48 ÷ 4 × 3. What do you do first when you read from left to right?",
+          "Work it out yourself, one step per line. Where does Ari's work turn a different way?"
         ]
       },
       {
         "type": "order",
-        "say": "Put the steps for evaluating 4 + 3 × 2³ in the right order.",
-        "items": [{"text": "4 + 3 × 8"}, {"text": "4 + 24"}, {"text": "28"}],
+        "say": "Put the steps for 2 × (1 + 3)² − 10 in order.",
+        "items": [
+          {"text": "2 × (1 + 3)² − 10"},
+          {"text": "2 × 4² − 10"},
+          {"text": "2 × 16 − 10"},
+          {"text": "32 − 10"},
+          {"text": "22"}
+        ],
         "hints": [
-          "What is the first thing to work out: the exponent, the times or the plus?",
-          "After 2³ becomes 8, the multiplication comes before the addition."
+          "What is inside the grouping symbols? Which line has only that part done?",
+          "After the grouping symbols, what does the order card say comes next?"
         ]
       },
       {
         "type": "choose",
         "say": "Which expression means the square of the sum of 4 and 5?",
-        "options": [{"text": "(4 + 5)²"}, {"text": "4² + 5²"}, {"text": "4 + 5²"}],
-        "answer": 0,
+        "options": [{"text": "4² + 5²"}, {"text": "4 + 5²"}, {"text": "(4 + 5)²"}, {"text": "(4 × 5)²"}, {"text": "2 × (4 + 5)"}],
+        "answer": 2,
         "hints": [
-          "What is being squared: each number, or their sum?",
-          "To square the whole sum, the sum has to be done first. What keeps it together?"
+          "What gets squared: each number, only the 5, or the whole sum?",
+          "If the sum has to be done first, what keeps it together?"
         ]
       },
       {
         "type": "sort",
-        "say": "Sort these expressions: which ones equal 100?",
-        "bins": [{"text": "Equals 100"}, {"text": "Does not equal 100"}],
+        "say": "Work out each one. Is it equal to 100, or not?",
+        "bins": [{"text": "Equal to 100"}, {"text": "Not 100"}],
         "items": [
           {"text": "(5 × 2)²", "bin": 0},
-          {"text": "10²", "bin": 0},
-          {"text": "(6 + 4)²", "bin": 0},
-          {"text": "4 × 5²", "bin": 0},
           {"text": "5 × 2²", "bin": 1},
-          {"text": "6² + 4²", "bin": 1}
+          {"text": "4 × 5²", "bin": 0},
+          {"text": "6² + 4²", "bin": 1},
+          {"text": "(6 + 4)²", "bin": 0},
+          {"text": "10² ÷ 2 × 2", "bin": 0}
         ],
         "hints": [
-          "Evaluate each one: parentheses first, then the exponent.",
-          "In 5 × 2², only the 2 is squared. In 6² + 4², each number is squared before you add."
+          "Which number does each exponent belong to? Are there parentheses?",
+          "In the last kind, with dividing and multiplying, which one comes first from left to right?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Where do the parentheses go to make 2 + 3² × 2 equal 50?",
+        "options": [{"text": "(2 + 3)² × 2"}, {"text": "2 + (3² × 2)"}, {"text": "(2 + 3²) × 2"}, {"text": "2 + (3 × 2)²"}],
+        "answer": 0,
+        "hints": [
+          "50 is 2 times what number? Which number squared makes that?",
+          "Work out each choice, parentheses first, then the exponent."
         ]
       },
       {

@@ -81,81 +81,92 @@
       {"type": "show", "say": "3⁴ means 3 × 3 × 3 × 3. The base, 3, is the number being multiplied. The exponent, 4, counts how many 3s there are.", "show": [{"text": "3⁴"}, {"text": "3 × 3 × 3 × 3"}, {"text": "81"}]},
       {
         "type": "choose",
-        "say": "Which power means 6 × 6 × 6 × 6 × 6?",
-        "options": [{"text": "5⁶"}, {"text": "6⁵"}, {"text": "6 × 5"}],
-        "answer": 1,
-        "hints": [
-          "Which number is being multiplied over and over? That number is the base.",
-          "Count the 6s. That count goes up high as the exponent."
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "2⁵ is 2 × 2 × 2 × 2 × 2, and the first part, 2 × 2 × 2 × 2, is 16. What is 16 × 2?",
-        "a": 16,
-        "b": 2,
-        "op": "×",
-        "options": [18, 32, 10],
-        "answer": 32,
-        "hints": [
-          "Multiplying by 2 is the same as doubling. What is 16 + 16?",
-          "16 + 16 is 10 + 10 and 6 + 6. Add those together."
-        ]
-      },
-      {
-        "type": "choose",
         "say": "What is 3⁴?",
-        "options": [{"text": "81"}, {"text": "12"}, {"text": "64"}],
-        "answer": 0,
+        "options": [{"text": "7"}, {"text": "12"}, {"text": "64"}, {"text": "81"}, {"text": "34"}],
+        "answer": 3,
         "hints": [
-          "Write it out as 3 × 3 × 3 × 3. What is 3 × 3?",
-          "3 × 3 × 3 is 27. Now multiply 27 by the last 3."
+          "What does the little 4 count? Write out the whole multiplication.",
+          "Multiply two at a time. What is 3 × 3? Now how many of those do you have?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each power to its multiplication.",
+        "items": [
+          {"text": "2⁵"},
+          {"text": "5²"},
+          {"text": "2 × 5"},
+          {"text": "(1/2)⁵"}
+        ],
+        "spots": [{"text": "5 × 5"}, {"text": "2 × 2 × 2 × 2 × 2"}, {"text": "1/2 × 1/2 × 1/2 × 1/2 × 1/2"}, {"text": "2 + 2 + 2 + 2 + 2"}],
+        "answer": [1, 0, 3, 2],
+        "layout": "column",
+        "hints": [
+          "In each power, which number is multiplied over and over?",
+          "One of them is not a power at all. What does multiplying by 5 mean, as adding?"
         ]
       },
       {
         "type": "choose",
         "say": "What is (1/2)³?",
-        "options": [{"text": "3/2"}, {"text": "1/6"}, {"text": "1/8"}],
+        "options": [{"text": "3/2"}, {"text": "1/6"}, {"text": "1/8"}, {"text": "3/6"}, {"text": "1/5"}],
         "answer": 2,
         "hints": [
-          "Write it out as 1/2 × 1/2 × 1/2. What is half of a half?",
-          "1/2 × 1/2 is 1/4. What is half of 1/4?"
+          "Fold a sheet in half three times. How many small rectangles are there when you open it?",
+          "What is half of a half? What is half of that?"
         ]
       },
       {
         "type": "choose",
         "say": "What is 0.3²?",
-        "options": [{"text": "0.6"}, {"text": "0.09"}, {"text": "0.9"}],
-        "answer": 1,
+        "options": [{"text": "0.6"}, {"text": "0.9"}, {"text": "0.09"}, {"text": "0.06"}, {"text": "0.33"}],
+        "answer": 2,
         "hints": [
-          "0.3² means 0.3 × 0.3, not 0.3 × 2. What is 3 × 3?",
-          "Tenths times tenths make hundredths. How many digits go after the decimal point?"
+          "Is it 0.3 times 2, or 0.3 times itself?",
+          "On a hundred grid, shade 3 columns, then 3 rows of those. How many little squares out of 100 are shaded twice?"
         ]
       },
       {
         "type": "order",
         "say": "Put these powers in order from least to greatest.",
-        "items": [{"text": "5²"}, {"text": "3³"}, {"text": "2⁵"}, {"text": "6²"}],
+        "items": [
+          {"text": "(1/2)²"},
+          {"text": "1⁹"},
+          {"text": "2³"},
+          {"text": "3²"},
+          {"text": "2⁵"}
+        ],
         "hints": [
-          "Find the value of each power first. What is 5 × 5? What is 3 × 3 × 3?",
-          "2⁵ is 2 × 2 × 2 × 2 × 2 and 6² is 6 × 6. Now compare all four values."
+          "Which of these is less than 1? What is 1 times itself, over and over?",
+          "Write out 2³ and 3². Are they the same? How many more 2s does 2⁵ have than 2³?"
         ]
       },
       {
         "type": "sort",
-        "say": "Some of these powers equal 16 and some don't. Sort them.",
-        "bins": [{"text": "Equals 16"}, {"text": "Does not equal 16"}],
+        "say": "Is each one equal to 16, less than 16 or more than 16?",
+        "bins": [{"text": "Less than 16"}, {"text": "Equal to 16"}, {"text": "More than 16"}],
         "items": [
-          {"text": "2⁴", "bin": 0},
-          {"text": "4²", "bin": 0},
-          {"text": "16¹", "bin": 0},
-          {"text": "8²", "bin": 1},
-          {"text": "4 × 2", "bin": 1},
-          {"text": "2⁸", "bin": 1}
+          {"text": "2⁴", "bin": 1},
+          {"text": "4²", "bin": 1},
+          {"text": "8²", "bin": 2},
+          {"text": "2³", "bin": 0},
+          {"text": "16¹", "bin": 1},
+          {"text": "1¹⁶", "bin": 0},
+          {"text": "2⁸", "bin": 2}
         ],
         "hints": [
-          "Write each power as a repeated multiplication before you sort it.",
-          "16¹ has just one 16 as a factor. 8² is 8 × 8, which is much more than 16."
+          "Write out each multiplication before you decide.",
+          "How many 16s are multiplied in 16¹? What is 1 × 1 × 1, no matter how long it goes on?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A sheet of paper is folded in half 6 times. Choose every way to write the number of layers.",
+        "options": [{"text": "6²"}, {"text": "2⁶"}, {"text": "2 × 6"}, {"text": "2 × 2 × 2 × 2 × 2 × 2"}, {"text": "64"}],
+        "answer": [1, 3, 4],
+        "hints": [
+          "What does each fold do to the number of layers?",
+          "How many times do you double? What is multiplied, and what does the exponent count?"
         ]
       },
       {

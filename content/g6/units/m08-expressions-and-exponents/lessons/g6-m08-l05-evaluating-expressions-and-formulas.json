@@ -78,66 +78,63 @@
     "screens": [
       {"type": "show", "say": "To evaluate 3x + 4 when x = 5, put 5 in place of x. Then 3(5) + 4 = 15 + 4 = 19.", "show": [{"text": "3x + 4"}, {"text": "3(5) + 4"}, {"text": "15 + 4 = 19"}]},
       {
-        "type": "equation",
-        "say": "Evaluate 6k when k = 8. 6k means 6 times k.",
-        "a": 6,
-        "b": 8,
-        "op": "×",
-        "options": [14, 48, 68],
-        "answer": 48,
-        "hints": [
-          "Put 8 in place of k. Is 6k adding or multiplying?",
-          "5 × 8 is 40. Add one more 8."
-        ]
-      },
-      {
         "type": "choose",
         "say": "Evaluate 3x − 5 when x = 9.",
-        "options": [{"text": "34"}, {"text": "22"}, {"text": "4"}],
+        "options": [{"text": "12"}, {"text": "22"}, {"text": "32"}, {"text": "34"}, {"text": "4"}],
         "answer": 1,
         "hints": [
-          "Write 3(9) − 5. Which do you do first, the multiplying or the subtracting?",
-          "3 × 9 is 27. Now take away the 5."
+          "Write 9 in parentheses where the x was. What does 3 next to the parentheses mean?",
+          "Which comes first, the multiplying or the subtracting?"
         ]
       },
       {
         "type": "choose",
-        "say": "Evaluate m² + 1 when m = 4.",
-        "options": [{"text": "17"}, {"text": "9"}, {"text": "25"}],
-        "answer": 0,
+        "say": "Evaluate 2(n + 3)² when n = 1.",
+        "options": [{"text": "16"}, {"text": "20"}, {"text": "32"}, {"text": "64"}],
+        "answer": 2,
         "hints": [
-          "m² means m × m, not m × 2. What is 4 × 4?",
-          "Square first, then add the 1."
+          "Put 1 in place of n. What do the parentheses tell you to do first?",
+          "Which comes next: the exponent, or multiplying by 2?"
         ]
       },
       {
         "type": "choose",
         "say": "Evaluate a² − 2b when a = 6 and b = 5.",
-        "options": [{"text": "2"}, {"text": "11"}, {"text": "26"}],
+        "options": [{"text": "2"}, {"text": "11"}, {"text": "26"}, {"text": "50"}, {"text": "170"}],
         "answer": 2,
         "hints": [
-          "a² is 6 × 6. What is 2b when b is 5?",
-          "6 × 6 is 36 and 2 × 5 is 10. Subtract the second from the first."
+          "What is a² when a is 6? Is it the same as 6 × 2?",
+          "What is 2b when b is 5? Which part is taken away from which?"
         ]
       },
       {
         "type": "choose",
         "say": "A cube has sides of 1/2 inch. Use V = s³. What is its volume?",
-        "options": [{"text": "3/2 cubic inches"}, {"text": "1/6 cubic inch"}, {"text": "1/8 cubic inch"}],
-        "answer": 2,
+        "options": [
+          {"text": "1/8 cubic inch"},
+          {"text": "1/6 cubic inch"},
+          {"text": "3/2 cubic inches"},
+          {"text": "1/4 cubic inch"}
+        ],
+        "answer": 0,
         "hints": [
-          "V = (1/2) × (1/2) × (1/2). What is half of a half?",
-          "1/2 × 1/2 is 1/4. What is half of 1/4?"
+          "Write out the multiplication that the exponent 3 stands for.",
+          "How many cubes this size fill a 1-inch cube? Each one is what part of it?"
         ]
       },
       {
         "type": "choose",
-        "say": "Use A = 6s² to find the surface area of the same cube, with sides of 1/2 inch.",
-        "options": [{"text": "9 square inches"}, {"text": "1 1/2 square inches"}, {"text": "3 square inches"}],
-        "answer": 1,
+        "say": "Jo uses A = 6s² for that same cube and gets 9 square inches. What did Jo do?",
+        "options": [
+          {"text": "Jo multiplied 6 × 1/2 first and then squared it."},
+          {"text": "Jo forgot to multiply by 6."},
+          {"text": "Jo found the volume instead."},
+          {"text": "Jo is right."}
+        ],
+        "answer": 0,
         "hints": [
-          "Square first: what is (1/2)²?",
-          "(1/2)² is 1/4, the area of one face. There are 6 faces. What is 6 × 1/4?"
+          "Which number does the exponent belong to, the 6 or the s?",
+          "What is the area of one little face? How many faces are there? Does that make 9?"
         ]
       },
       {
@@ -147,10 +144,27 @@
         "to": 21,
         "step": 4,
         "missing": [9, 17],
-        "options": [9, 11, 17],
+        "options": [8, 9, 11, 15, 17],
         "hints": [
-          "Each time n goes up by 1, how much does 4n + 1 go up?",
-          "Evaluate 4n + 1 when n = 2, then keep going up the line."
+          "How much does 4n + 1 go up each time n goes up by 1?",
+          "Put 2 in place of n. What do you get? Which other value is missing?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Put in x = 4. Is the value less than 16, equal to 16 or more than 16?",
+        "bins": [{"text": "Less than 16"}, {"text": "Equal to 16"}, {"text": "More than 16"}],
+        "items": [
+          {"text": "x²", "bin": 1},
+          {"text": "3x + 4", "bin": 1},
+          {"text": "2x²", "bin": 2},
+          {"text": "30 − 4x", "bin": 0},
+          {"text": "x³", "bin": 2},
+          {"text": "x² − x", "bin": 0}
+        ],
+        "hints": [
+          "Write each substitution line with 4 in parentheses.",
+          "In 2x², what gets squared first? How is x³ different from 3x?"
         ]
       },
       {
