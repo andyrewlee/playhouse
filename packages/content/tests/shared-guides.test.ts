@@ -9,11 +9,19 @@ const read = (level: string, file: string) =>
 describe("guides shared between levels", () => {
 	test("When reading is slow to come is the same in Kindergarten to Grade 3, but for its stories", () => {
 		const file = "when-reading-is-slow.md"
+		// The quick looks are for Kindergarten to Grade 2, so Grade 3 doesn't send a parent to them.
+		const looks = [
+			/^Not sure which one you're seeing\? "Three quick looks a year".*\n\n/m,
+			/^- the same line of the "Three quick looks" page.*\n/m,
+			/ and your quick look counts/,
+		]
 		// One paragraph names the stories a child can go back to, which depends on the grade.
 		const own = /^A child who reads slowly needs far more pages.*$/m
 		const shared = (level: string) => {
 			expect(read(level, file)).toMatch(own)
-			return read(level, file).replace(own, "")
+			const page = read(level, file)
+			for (const look of looks) expect(look.test(page)).toBe(level !== "g3")
+			return looks.reduce((text, look) => text.replace(look, ""), page.replace(own, ""))
 		}
 		for (const level of ["g1", "g2", "g3"]) {
 			expect(shared(level)).toBe(shared("k3"))

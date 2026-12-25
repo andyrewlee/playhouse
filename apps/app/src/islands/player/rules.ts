@@ -411,11 +411,11 @@ export function spokenLine(screen: Screen, page: number): string {
 	return screen.say
 }
 
-/** What was tapped, said back: "That's 7." for a word or a number, "You picked: It gets louder." for a sentence or a phrase. */
+/** What was tapped, said back: "That's 7." for a number or a thing, "You picked: went to the park." for a phrase. */
 const heardBack = (label: string) =>
 	/[.!?]["”']?$/.test(label)
 		? `You picked: ${label} `
-		: /^[A-Z]/.test(label) && label.includes(" ")
+		: /[a-z]{2}\S* +\S*[a-z]{2}/i.test(label)
 			? `You picked: ${label}. `
 			: `That's ${label}. `
 
