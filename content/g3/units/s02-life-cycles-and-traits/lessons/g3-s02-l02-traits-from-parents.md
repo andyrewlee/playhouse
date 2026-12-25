@@ -40,7 +40,7 @@ About 5 minutes.
 
 **Do:** Draw two columns, *I'm sure* and *I can't know*.
 
-**Say:** "A dog is going to have puppies tonight. Her fur is black and curly. The father's is brown and straight. Tell me things you're sure of about the puppies, and things you can't know yet."
+**Say:** "Pretend a dog is going to have puppies tonight. Her fur is black and curly. The father's is brown and straight. Tell me things you're sure of about the puppies, and things you can't know yet."
 
 **Your child:** Is usually sure they'll have four legs and bark. Many also say, "The boys will be like the dad and the girls like the mom." Write it down with a question mark. "Let's find out."
 
