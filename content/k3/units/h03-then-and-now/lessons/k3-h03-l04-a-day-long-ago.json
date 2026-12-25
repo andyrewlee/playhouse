@@ -61,14 +61,20 @@
         "type": "order",
         "say": "It's wash day long ago. Put the jobs in order.",
         "items": [{ "text": "Carry in the water" }, { "text": "Rub the clothes with soap" }, { "text": "Hang them up to dry" }],
-        "hints": ["What do you need before you can wash anything?", "Drying comes at the end. What happens just before it?"]
+        "hints": [
+          "What do you need before you can wash anything?",
+          "What did we do with our sock at the very end?"
+        ]
       },
       {
         "type": "choose",
         "say": "Why did the iceman have to keep coming back?",
         "options": [{ "text": "The ice melted" }, { "text": "He forgot his hat" }, { "text": "The ice got bigger" }],
         "answer": 0,
-        "hints": ["What happens to ice in a warm house?", "It turns to water, bit by bit. Then what does the family need?"]
+        "hints": [
+          "What happens to ice in a warm house?",
+          "When the ice has turned to water, what does the family need?"
+        ]
       },
       {
         "type": "choose",
@@ -87,14 +93,20 @@
           { "text": "Buy a block of ice for the icebox", "bin": 0 },
           { "text": "Open an electric fridge", "bin": 1 }
         ],
-        "hints": ["Does it need electric power?", "Arms and ice did the work long ago. Machines do much of it now."]
+        "hints": [
+          "Does it need electric power?",
+          "Is it done with arms and ice, or with a machine that plugs in?"
+        ]
       },
       {
         "type": "choose",
         "say": "On a hot day long ago, a child gets a chip of plain ice. How does the child feel?",
         "options": [{ "picture": "angry" }, { "picture": "happy" }, { "picture": "sleepy" }],
         "answer": 1,
-        "hints": ["Did that child have a freezer at home?", "The children ran after the wagon for it. So what did they think of ice?"]
+        "hints": [
+          "Did that child have a freezer at home?",
+          "Why would children run down the street after the ice wagon?"
+        ]
       },
       { "type": "done", "say": "You can see a day through someone else's eyes!", "offscreen": "Do one job by hand today that a machine could do. How did it feel?" }
     ]

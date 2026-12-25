@@ -64,13 +64,19 @@
         "type": "order",
         "say": "Which came first in this life? Put them in order.",
         "items": [{ "picture": "baby" }, { "picture": "kid" }, { "picture": "grandma" }],
-        "hints": ["How does everybody start out?", "First very small, then a child. Who is the oldest?"]
+        "hints": [
+          "How does everybody start out?",
+          "Who has been alive the longest?"
+        ]
       },
       {
         "type": "order",
         "say": "How does a sunflower grow? Put the pictures in order.",
         "items": [{ "picture": "seed" }, { "picture": "sprout" }, { "picture": "sunflower" }],
-        "hints": ["What do you put in the ground?", "The flower comes last. What pokes up out of the soil before that?"]
+        "hints": [
+          "What do you put in the ground?",
+          "What pokes up out of the soil before there is any flower?"
+        ]
       },
       {
         "type": "choose",
@@ -84,14 +90,20 @@
         "say": "You cut across a tree and see rings. Which ring is from when the tree was little?",
         "options": [{ "text": "the ring in the middle" }, { "text": "the ring by the bark" }],
         "answer": 0,
-        "hints": ["Does a tree add new wood on the inside, or on the outside?", "New rings go around the old ones. So where is the oldest?"]
+        "hints": [
+          "Does a tree add new wood on the inside, or on the outside?",
+          "If new rings go around the old ones, where is the oldest one?"
+        ]
       },
       {
         "type": "choose",
         "say": "Kim lost a tooth. After that, she got a kitten. Which happened before?",
         "options": [{ "text": "getting the kitten" }, { "text": "losing the tooth" }],
         "answer": 1,
-        "hints": ["Before means earlier.", "I said after that, she got a kitten. So what had already happened?"]
+        "hints": [
+          "Which one had already happened when the kitten came?",
+          "If you put both on a timeline, which one goes nearer the start?"
+        ]
       },
       { "type": "done", "say": "You can put a story in order!", "offscreen": "Tell someone three things about today: first, next and last." }
     ]

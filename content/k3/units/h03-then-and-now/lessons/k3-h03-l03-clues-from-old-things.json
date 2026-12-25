@@ -103,7 +103,10 @@
         "say": "A note in a bottle says it's very old. What should a good detective do?",
         "options": [{ "text": "Believe it right away" }, { "text": "Look for another clue that agrees" }, { "text": "Throw it back" }],
         "answer": 1,
-        "hints": ["Could somebody write an old date on a new note?", "The museum helpers found a captain's book too. Why did that help?"]
+        "hints": [
+          "Could somebody write an old date on a new note?",
+          "Why did it help when the museum helpers found the captain's book too?"
+        ]
       },
       { "type": "done", "say": "You're a history detective!", "offscreen": "Find something at home that's older than you. Ask someone to tell you about it." }
     ]

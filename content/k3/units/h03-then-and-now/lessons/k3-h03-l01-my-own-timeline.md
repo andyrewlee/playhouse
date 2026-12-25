@@ -26,6 +26,7 @@ Families come together in many ways. If your child joined your family later, or 
 - String or yarn, about 2 meters long, and clothespins or tape.
 - Blank cards and crayons.
 - Know the rough age for each thing. A guess is fine.
+- Teaching two children? Give each one a string, even twins. Each life gets its own line.
 
 ## Questions to ask
 

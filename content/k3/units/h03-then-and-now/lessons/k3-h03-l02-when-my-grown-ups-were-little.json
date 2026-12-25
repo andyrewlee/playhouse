@@ -65,14 +65,20 @@
         "say": "The old phone was tied to the wall by a cord. What couldn't you do with it?",
         "options": [{ "text": "talk to a friend" }, { "text": "say hello" }, { "text": "take it to the park" }],
         "answer": 2,
-        "hints": ["How far did the cord let you go?", "It had to stay in the kitchen. Which one is far from the kitchen?"]
+        "hints": [
+          "How far did the cord let you go?",
+          "Which one is far away from the kitchen wall?"
+        ]
       },
       {
         "type": "choose",
         "say": "How can you find out what a grown-up you know played when they were little?",
-        "options": [{ "text": "Ask her" }, { "text": "Guess" }, { "text": "Look under the bed" }],
+        "options": [{ "text": "Ask them" }, { "text": "Guess" }, { "text": "Look under the bed" }],
         "answer": 0,
-        "hints": ["Who was there when it happened?", "She remembers it! What could you do?"]
+        "hints": [
+          "Who was there when it happened?",
+          "Who could tell you the story?"
+        ]
       },
       {
         "type": "sort",
@@ -84,7 +90,10 @@
           { "text": "Play a game on a tablet", "bin": 0 },
           { "text": "Sing a song", "bin": 1 }
         ],
-        "hints": ["Does it need something that was invented not long ago?", "You don't need any machine to run or to sing."]
+        "hints": [
+          "Does it need something that was invented not long ago?",
+          "Could you do it with nothing but your legs or your voice?"
+        ]
       },
       {
         "type": "choose",

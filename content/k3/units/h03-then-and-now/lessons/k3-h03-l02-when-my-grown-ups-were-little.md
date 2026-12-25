@@ -38,7 +38,7 @@ Either you or someone older can be interviewed. A grandparent, a neighbor or a f
 
 ### Step 1. Hook: the phone on a string (4 min)
 
-**Do:** Tie one end of the string to the banana and the other to a door handle. This is the family's only phone. Have a pretend call: your child calls Grandma to tell her some news. The phone can't go any farther than the string.
+**Do:** Tie one end of the string to the banana and the other to a door handle. This is the family's only phone. Have a pretend call: your child calls a friend to tell them some news. The phone can't go any farther than the string.
 
 **Say:** "Ring, ring! It's for you. But you have to stay by the wall. No pictures and no buttons to stop it. And I'm waiting for my turn."
 
