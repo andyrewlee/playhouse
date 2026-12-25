@@ -36,7 +36,7 @@ About 15 minutes.
 
 ### Step 1. Hook: keep it level (7 min)
 
-**Do:** Balance the ruler on the pencil. Put 11 coins on one end for free states and 11 on the other for slave states. That is 1819. Missouri wants to join as a slave state, so add a coin and watch.
+**Do:** Balance the ruler on the pencil. Put 11 coins on one end for free states and 11 on the other for slave states. That is 1819. Missouri wants to join as a slave state, so add a coin and watch. If the ruler won't hold still, take it away and line the coins up in two rows.
 
 **Say:** "Each state gets two votes in the Senate. What could Congress do so nobody loses?"
 
