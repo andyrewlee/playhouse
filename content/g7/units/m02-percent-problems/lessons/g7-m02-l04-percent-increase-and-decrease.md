@@ -32,7 +32,7 @@ About 10 minutes.
 
 **Say:** "Who grew more?"
 
-**Your child:** "They both grew 3 inches. Same." Say "In inches, yes. But was 3 inches the same big deal for both of them? Keep that question. You'll answer it with bricks."
+**Your child:** "They both grew 3 inches. Same." Say "In inches, yes. But was 3 inches the same big deal for both of them? Keep that question. You'll answer it with bricks." If they already say "the shorter one, for their size", ask them to prove it with numbers and start at Step 3.
 
 ### Step 2. Stack: build the change (9 min)
 

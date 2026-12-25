@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 5, on a day when your child is rested. It takes about 40 minutes, one-on-one, and works well split over two days (items 1 to 6, then items 7 to 12).
+Do the check after lesson 5, on a day when your child is rested. It takes 40 to 75 minutes, one-on-one, depending on how fast your child writes, and there is no clock. It works well split over two days (items 1 to 6, then items 7 to 12).
 
 - Call it a challenge: "Let's see everything you can do with proportional relationships now."
 - Have on the table: grid paper, a ruler, index cards, paper, a pencil and a calculator. Draw the graphs and tables each item asks for before you read it. Your child may draw or use the calculator for any item, but must show how they set up each problem.

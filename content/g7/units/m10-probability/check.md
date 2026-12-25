@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 7, on a day when your child is rested. It takes about 45 minutes, one-on-one, and works well split over two days (items 1 to 8, then items 9 to 16).
+Do the check after lesson 7, on a day when your child is rested. It takes 45 to 75 minutes, one-on-one, depending on how fast your child writes, and there is no clock. It works well split over two days (items 1 to 8, then items 9 to 16).
 
 - Call it a challenge: "Let's see everything you can do with probability now."
 - Have on the table: two number cubes, a coin, grid paper, colored pencils, paper, a pencil and a calculator. Your child may draw a table or a tree, or use the calculator, for any item, but must show how they counted or set up each problem.

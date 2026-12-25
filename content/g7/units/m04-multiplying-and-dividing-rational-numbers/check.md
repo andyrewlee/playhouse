@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, on a day when your child is rested. It takes about 45 minutes, one-on-one, and works well split over two days (items 1 to 7, then items 8 to 13).
+Do the check after lesson 6, on a day when your child is rested. It takes 45 to 75 minutes, one-on-one, depending on how fast your child writes, and there is no clock. It works well split over two days (items 1 to 7, then items 8 to 13).
 
 - Call it a challenge: "Let's see everything you can do with multiplying and dividing negative numbers now."
 - Have on the table: the paper number line from −20 to 20, tokens, grid paper, index cards, paper and a pencil. Keep the calculator out of sight. Your child may draw a number line or use tokens for any item.

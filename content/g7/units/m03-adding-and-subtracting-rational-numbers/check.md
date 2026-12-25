@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, on a day when your child is rested. It takes about 40 minutes, one-on-one, and works well split over two days (items 1 to 7, then items 8 to 14).
+Do the check after lesson 6, on a day when your child is rested. It takes 40 to 75 minutes, one-on-one, depending on how fast your child writes, and there is no clock. It works well split over two days (items 1 to 7, then items 8 to 14).
 
 - Call it a challenge: "Let's see everything you can do with adding and subtracting signed numbers now."
 - Have on the table: the paper number line from −10 to 10, the + and − tiles, string, 2 coins, paper and a pencil. Your child may draw a number line or use the tiles for any item unless the item says otherwise. No calculator.

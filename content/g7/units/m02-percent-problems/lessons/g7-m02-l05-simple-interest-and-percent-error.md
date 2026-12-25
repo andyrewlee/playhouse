@@ -43,7 +43,7 @@ About 10 minutes.
 
 **Your child:** "1% is 5 cents, so 4% is 20 cents." Pay 2 dimes into the interest cup: "That's year 1." Pay year 2 and year 3 the same way.
 
-**Your child:** Some children say year 2 should pay more, "4% of $5.20". Say back: "That's how compound interest works, and you'll meet it in high school. Simple interest is only ever paid on the $5 you put in." Count up: 6 dimes, 60 cents of interest, a balance of $5.60.
+**Your child:** Some children say year 2 should pay more, "4% of $5.20". Say back: "You're right, that's how most real savings accounts work. It's called compound interest, and you'll meet it in high school. Today's kind is simpler: it's only ever paid on the $5 you put in." Count up: 6 dimes, 60 cents of interest, a balance of $5.60.
 
 **Say:** "Now pretend it's $500, a hundred of these bills. What does the bank pay in 3 years?"
 

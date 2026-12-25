@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 5, on a day when your child is rested. It takes about 40 minutes, one-on-one, and works well split over two days (items 1 to 6, then items 7 to 12).
+Do the check after lesson 5, on a day when your child is rested. It takes 40 to 75 minutes, one-on-one, depending on how fast your child writes, and there is no clock. It works well split over two days (items 1 to 6, then items 7 to 12).
 
 - Call it a challenge: "Let's see everything you can do with percents now."
 - Have on the table: paper, a pencil and the multiplier chart from lesson 3. Your child may draw bars, double number lines or year-by-year tables for any item. Keep the calculator away until the check is done; money answers should be written to the cent.

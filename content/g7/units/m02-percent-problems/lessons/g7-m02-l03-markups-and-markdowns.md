@@ -35,7 +35,7 @@ About 10 minutes.
 
 **Say:** "Great deal. 20% off and another 20% off is 40% off, so this jacket is $60. Am I right?"
 
-**Your child:** Many children agree with you. Some say "I don't think so" without knowing why. Either way, say "Hold that thought. We'll settle it with real money at the end." Write their guess for the final price on the sign.
+**Your child:** Many children agree with you. Some say "I don't think so" without knowing why. Either way, say "Hold that thought. We'll settle it with real money at the end." If they say $64 and can tell you why, skip the dimes in Step 5 and do only the bike. Write their guess for the final price on the sign.
 
 ### Step 2. Stock the shelf: price tags with a markup (9 min)
 

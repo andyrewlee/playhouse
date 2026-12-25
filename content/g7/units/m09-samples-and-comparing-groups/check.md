@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, on a day when your child is rested. It takes about 45 minutes, one-on-one, and works well split over two days (items 1 to 7, then items 8 to 14).
+Do the check after lesson 6, on a day when your child is rested. It takes 45 to 75 minutes, one-on-one, depending on how fast your child writes, and there is no clock. It works well split over two days (items 1 to 7, then items 8 to 14).
 
 - Call it a challenge: "Let's see how well you can learn about big groups from small samples now."
 - Have on the table: number line strips, colored pencils, sticky notes, a calculator, paper and a pencil. Your child may draw dot plots or box plots, or use a calculator for sums, on any item.
