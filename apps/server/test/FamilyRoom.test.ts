@@ -5,6 +5,7 @@ import {
 	APP_URL_HEADER,
 	CODE_PATH,
 	CONNECT_PATH,
+	KEEP_OUT,
 	PROVE_PATH,
 	SIGN_OUT_PATH,
 	SIGNED_IN_HEADER,
@@ -668,8 +669,14 @@ describe("an agent", () => {
 		)
 	})
 
-	test("can't keep a birthdate or a last name", async () => {
-		const { json, tool } = await withAgent()
+	test("can't keep a birthdate or a last name, and is told to leave them out", async () => {
+		const { json, tool, rpc } = await withAgent()
+		const { tools } = (await (await rpc("tools/list")).json()).result
+		const about = (name: string) =>
+			JSON.stringify(tools.find((each: { readonly name: string }) => each.name === name))
+		for (const name of ["update_kid", "edit_lesson", "set_week", "set_days_off", "mark_done"])
+			expect(about(name)).toContain(KEEP_OUT)
+		expect(about("add_picture")).toContain("never a photo of a child")
 		await json("/api/kids", "POST", mia)
 		for (const notes of [
 			"Born 3/14/2020.",

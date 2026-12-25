@@ -11,6 +11,7 @@ afterAll(() => GlobalRegistrator.unregister())
 const { act, mountApp, sleep } = await import("../shell/testing")
 const { pretendAccount } = await import("../account/Account")
 const { newDevice } = await import("../account/Device")
+const { KEEP_OUT } = await import("@playhouse/family/api")
 const { GATE_KEY } = await import("../shell/ParentGate")
 const { audit } = await import("../a11y-audit")
 
@@ -156,6 +157,15 @@ describe("signed in", () => {
 		pretendAccount({ _tag: "SignedOut", reachable: true, was: null })
 		await open("settings")
 		expect(main().textContent).not.toContain("Sign out everywhere")
+	})
+
+	test("the notes say what to leave out", async () => {
+		signIn([KID])
+		await open("kids")
+		await press("Edit Mia", main())
+		const notes = document.querySelector("#kid-notes")!
+		const said = notes.getAttribute("aria-describedby")!.split(" ")
+		expect(said.map((id) => document.getElementById(id)?.textContent).join(" ")).toContain(KEEP_OUT)
 	})
 
 	test("removing a kid asks first", async () => {

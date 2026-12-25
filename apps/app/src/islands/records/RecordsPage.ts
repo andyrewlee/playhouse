@@ -18,6 +18,7 @@ import {
 	type LogEntry,
 	type SubjectId,
 } from "@playhouse/curriculum"
+import { KEEP_OUT } from "@playhouse/family/api"
 import { Button } from "@playhouse/uicontext/Button"
 import { Callout } from "@playhouse/uicontext/Callout"
 import { FormField, Input, Select } from "@playhouse/uicontext/FormControls"
@@ -298,7 +299,7 @@ export const RecordsPageNoDeps = Html.component({
 				sx(h.form, undefined, styles.form)
 					.on("submit", RecordsPageMessage.SubmittedAdd())
 					.children(
-						FormField(h, { id: "record-title", label: "What" }, (attrs) =>
+						FormField(h, { id: "record-title", label: "What", description: KEEP_OUT }, (attrs) =>
 							Input(h)
 								.attrs({ ...attrs, maxlength: "120", placeholder: "A trip to the museum" })
 								.value(model.title)

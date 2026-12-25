@@ -2,7 +2,7 @@
  * Kids: who the family is teaching. Each has a level, what they like and notes, which their agent
  * reads before it changes a lesson. A first name or nickname is all the app asks.
  */
-import { emailOf, LEVEL_NAMES, LEVELS, type Kid, type Level } from "@playhouse/family/api"
+import { emailOf, KEEP_OUT, LEVEL_NAMES, LEVELS, type Kid, type Level } from "@playhouse/family/api"
 import { Badge } from "@playhouse/uicontext/Badge"
 import { Button, ButtonLabel, ButtonLink } from "@playhouse/uicontext/Button"
 import { Callout } from "@playhouse/uicontext/Callout"
@@ -411,7 +411,7 @@ function Form(h: H, draft: Draft, busy: boolean) {
 					{
 						id: "kid-notes",
 						label: "Notes for your agent",
-						description: "What's easy, what's hard, how they like to work.",
+						description: `What's easy, what's hard, how they like to work. ${KEEP_OUT}`,
 					},
 					(attrs) =>
 						Textarea(h)

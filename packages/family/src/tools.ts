@@ -15,6 +15,7 @@ import {
 	type SubjectApart,
 	type Together,
 } from "@playhouse/curriculum"
+import { KEEP_OUT } from "./api"
 import type { DaysAsked, Marked } from "./school"
 import { materialKinds, NotSaved, type FamilySession } from "./session"
 
@@ -65,7 +66,7 @@ const Problem = Schema.Struct({ problem: Schema.String })
 const opt = Schema.optionalKey
 const note = opt(
 	Schema.String.annotate({
-		description: "Why the family changed it, in a few words (shown to the parent).",
+		description: `Why the family changed it, in a few words (shown to the parent). ${KEEP_OUT}`,
 	}),
 )
 const kid = opt(
@@ -441,13 +442,12 @@ const ListKids = Tool.make("list_kids", {
 }).annotate(Tool.Readonly, true)
 
 const UpdateKid = Tool.make("update_kid", {
-	description:
-		"Keep what the parent tells you about a kid, so every later session knows it: what they like, notes on how they learn, the level they are on, or a grade for one subject when they are ahead or behind in it (subjects: math, english, or world for science and history; from Kindergarten up). A subject given the kid's own level goes back to it. Give only what changed. Interests and notes replace what is there, so read them in list_kids first and keep the parent's own words. undo doesn't reach these: the answer says what was there before. No last names, no birthdates.",
+	description: `Keep what the parent tells you about a kid, so every later session knows it: what they like, notes on how they learn, the level they are on, or a grade for one subject when they are ahead or behind in it (subjects: math, english, or world for science and history; from Kindergarten up). A subject given the kid's own level goes back to it. Give only what changed. Interests and notes replace what is there, so read them in list_kids first and keep the parent's own words. undo doesn't reach these: the answer says what was there before. ${KEEP_OUT}`,
 	parameters: Schema.Struct({
 		kid,
 		level: opt(levelId),
 		interests: opt(Schema.Array(Schema.String)),
-		notes: opt(Schema.String),
+		notes: opt(Schema.String.annotate({ description: KEEP_OUT })),
 		subjects: opt(
 			Schema.Struct({ math: opt(levelId), english: opt(levelId), world: opt(levelId) }),
 		),
@@ -489,7 +489,9 @@ const SetDaysOff = Tool.make("set_days_off", {
 			description: "The days, each as YYYY-MM-DD. Weekends need none.",
 		}),
 		why: opt(
-			Schema.String.annotate({ description: 'What they are for, such as "Trip to the lake".' }),
+			Schema.String.annotate({
+				description: `What they are for, such as "Trip to the lake". ${KEEP_OUT}`,
+			}),
 		),
 		remove: opt(Schema.Boolean),
 	}),
@@ -506,7 +508,7 @@ const MarkDone = Tool.make("mark_done", {
 		kid,
 		day: dayParam("The day it was done, today unless given"),
 		key: opt(Schema.String),
-		title: opt(Schema.String),
+		title: opt(Schema.String.annotate({ description: KEEP_OUT })),
 		subject: opt(Schema.Literals(SUBJECT_IDS)),
 		minutes: opt(Schema.Finite),
 		remove: opt(Schema.Boolean),
@@ -541,7 +543,7 @@ const GetTeachingGuide = Tool.make("get_teaching_guide", {
 
 const AddPicture = Tool.make("add_picture", {
 	description:
-		'Keep one of the family\'s own pictures, to use as "my:<name>" wherever a picture key goes in screens, moving games and "questions" worksheets (which print SVG, PNG and JPEG, not WebP). Give an SVG as text, or a PNG, JPEG or WebP as base64. At most 256 KB. A drawing, a pet or a thing: never a photo of a child. A name already used is refused, unless replace is true: then the old picture is gone for good, in the lessons of every kid.',
+		'Keep one of the family\'s own pictures, to use as "my:<name>" wherever a picture key goes in screens, moving games and "questions" worksheets (which print SVG, PNG and JPEG, not WebP). Give an SVG as text, or a PNG, JPEG or WebP as base64. At most 256 KB, and 2048 dots each way. A drawing, a pet or a thing, never a photo of a child; no last name or birthdate in it either. A name already used is refused, unless replace is true: then the old picture is gone for good, in the lessons of every kid.',
 	parameters: Schema.Struct({
 		name: Schema.String.annotate({
 			description: 'Lowercase letters, numbers and dashes, such as "rex" or "our-cat".',

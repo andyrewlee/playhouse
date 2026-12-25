@@ -40,6 +40,9 @@ export const STILL_PATH = "/internal/still"
 /** Asks the door to end every agent's sign-in for a parent. Reached by the app's worker only. */
 export const FORGET_PATH = "/internal/forget"
 
+/** Said beside every place a parent or an agent can write about a child, or add a picture. */
+export const KEEP_OUT = "Don't put a child's last name, birthdate or photo here."
+
 /** Takes off everything a caller could use to claim to be someone. */
 export const dropClaims = (headers: Headers): void => {
 	for (const name of Array.from(headers.keys()))
