@@ -13,7 +13,7 @@ Your child needs two kinds of spelling at once. Pattern words can be worked out 
 About 5 minutes.
 
 - Draw a row of 3 boxes, side by side, on a few sheets of paper (sound boxes).
-- 5 buttons or dry beans.
+- 10 buttons or dry beans. Long words like pumpkin have 7 sounds, and trampoline has 9.
 - Write these words on 8 index cards: duck, ship, cake, tree, said, was, they, have.
 - Fold a sheet of paper into 3 columns and label them Look and say, Cover and write, Check.
 - A pencil and a crayon.

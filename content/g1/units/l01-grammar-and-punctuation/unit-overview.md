@@ -26,7 +26,7 @@ Each lesson runs over two days of about 20 minutes: day 1 teaches, day 2 practic
 - A few small toys, including two of the same kind
 - A box or basket, and a paper bag or pillowcase
 - Small things from around the house: an apple, a sock, a spoon, a cup, a crayon
-- 5 buttons or dry beans for sound boxes
+- 10 buttons or dry beans for sound boxes
 
 ## How you'll know it's working
 
