@@ -28,7 +28,7 @@ About 5 minutes.
 
 ## Reading passage
 
-Your child reads this story aloud on day 1 and again on day 2. It uses the sound patterns from F01 and F02 and known tricky words. It has lots of talking, questions and exclamations for practicing expression.
+Your child reads this story aloud on day 1 and again on day 2. It uses the sound patterns from "Sounds and spelling patterns" and "Long vowels and longer words" and known tricky words. It has lots of talking, questions and exclamations for practicing expression.
 
 ### Who Is in the Tent?
 

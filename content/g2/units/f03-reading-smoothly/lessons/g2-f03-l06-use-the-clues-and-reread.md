@@ -27,7 +27,7 @@ About 5 minutes.
 
 ## Reading passage
 
-Your child reads this story aloud on day 1 and again on day 2. It uses vowel teams, prefixes, suffixes and two-syllable words from F01 and F02. Help with decided and pocket if needed. Watch the two-way words: read, wind, wound, close, tear and bow. Let your child work out mast, spool and glided from the context before you help.
+Your child reads this story aloud on day 1 and again on day 2. It uses vowel teams, prefixes, suffixes and two-syllable words from "Vowel teams and two-syllable words" and "Prefixes, suffixes and tricky words". Help with decided and pocket if needed. Watch the two-way words: read, wind, wound, close, tear and bow. Let your child work out mast, spool and glided from the context before you help.
 
 ### The Sailboat Race
 

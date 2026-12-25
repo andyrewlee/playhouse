@@ -54,4 +54,4 @@ In both cases the thinking runs the same way: say what you see, offer a reason, 
 
 ## Where this fits
 
-In earlier grades your child used old objects, letters and maps as clues. Now they go further, saying how sure they are and what is missing. If telling a primary source from a secondary one is shaky, spend a day on Grade 6 unit R03, lesson 1. Next come the cities of Mesopotamia and Egypt, which only make sense once you know where all that grain came from.
+In earlier grades your child used old objects, letters and maps as clues. Now they go further, saying how sure they are and what is missing. If telling a primary source from a secondary one is shaky, spend a day on Grade 6 unit "Reading history", lesson 1. Next come the cities of Mesopotamia and Egypt, which only make sense once you know where all that grain came from.

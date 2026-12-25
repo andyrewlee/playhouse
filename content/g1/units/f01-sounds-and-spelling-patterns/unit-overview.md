@@ -4,7 +4,7 @@
 
 This unit sharpens the listening and reading skills your child brought from kindergarten and puts them to work on real first grade words. Your child learns to hear every sound in a spoken word, first, middle and last, and to break a word into all of its sounds, even when two consonants sit side by side, as in frog or nest. Your child learns to tell a long vowel (it says its name, as in cape) from a short one (as in cap) by ear. Then come the letter teams sh, ch, th and wh, and reading short words and sentences, with a close look at what makes a sentence: a capital letter on the first word and an end mark at the end.
 
-Each lesson runs over two days of about 20 minutes: day 1 teaches, day 2 practices. Each one has a short game in the app and a hands-on activity away from the screen. The next unit, F02, builds straight on this one with the spellings for long vowels and longer words.
+Each lesson runs over two days of about 20 minutes: day 1 teaches, day 2 practices. Each one has a short game in the app and a hands-on activity away from the screen. The next unit, "Long vowels and longer words", builds straight on this one with the spellings for long vowels and longer words.
 
 ## Lessons at a glance
 

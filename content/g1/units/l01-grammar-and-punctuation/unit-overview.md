@@ -4,7 +4,7 @@
 
 This unit gives your child the tools that make writing easy to read. It starts with clear handwriting: every uppercase and lowercase letter, the right size and facing the right way, and capitals for the names of people, days and months. Then your child learns the four kinds of sentences (telling, asking, commands and exclamations) with their end marks, and how to make a short sentence longer. The middle lessons are about the words inside a sentence: nouns and the little words before them (a, the, this, that), pronouns and verbs that match, verbs that show past, present and future, and position words like toward, beyond and during. The last two lessons bring in describing words, joining words (and, but, or, so, because) and commas, and then spelling: common patterns, tricky words to know by heart, and sounding out new words.
 
-Each lesson runs over two days of about 20 minutes: day 1 teaches, day 2 practices. Each one has a short game in the app and hands-on activities away from the screen. Most of the practice is talk and short sentences about your child's own life, so you can do much of it at the table, in the car or at bedtime. The next unit, L02, moves on to word meanings.
+Each lesson runs over two days of about 20 minutes: day 1 teaches, day 2 practices. Each one has a short game in the app and hands-on activities away from the screen. Most of the practice is talk and short sentences about your child's own life, so you can do much of it at the table, in the car or at bedtime. The next unit is "Word meanings".
 
 ## Lessons at a glance
 

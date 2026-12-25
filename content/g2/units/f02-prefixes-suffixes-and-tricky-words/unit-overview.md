@@ -4,7 +4,7 @@
 
 In the last unit your child learned the rest of the common vowel teams and how to split two-syllable words. In this unit the words get longer in a new way: parts are added to the front and the end of words your child already knows. Your child learns five common prefixes (un-, re-, dis-, mis- and pre-) and four suffixes (-ful, -less, -ly and -er), and reads a long word by finding the base word first, then adding the parts. Then come base words that change before a suffix: hop doubles its p in hopping, hope drops its e in hoping, and cry changes y to i in cried. Next, your child meets spellings that make two sounds (c in cat and city, g in go and gem, ea in seat and bread, y in my and happy) and learns to try one sound, then the other. The unit ends with ten second grade tricky words, such as could, friend and because, and a short story, The Rainy Day Picnic, that puts it all together.
 
-Each lesson runs over two days of about 20 minutes: day 1 teaches, day 2 practices. Each one has a short game in the app and a hands-on activity away from the screen. The next unit, F03, uses these skills to build smooth, expressive reading.
+Each lesson runs over two days of about 20 minutes: day 1 teaches, day 2 practices. Each one has a short game in the app and a hands-on activity away from the screen. The next unit, "Reading smoothly", uses these skills to build smooth, expressive reading.
 
 ## Lessons at a glance
 

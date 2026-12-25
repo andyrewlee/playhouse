@@ -28,7 +28,7 @@ About 5 minutes.
 
 ## Reading passage
 
-Your child reads this text aloud on day 1 and again on day 2. It uses the sound patterns from F01 and F02 (short vowels, blends, sh and th, ai, ay, ee, ea, silent e, two-syllable words and endings) and known tricky words. Help with front if needed.
+Your child reads this text aloud on day 1 and again on day 2. It uses the sound patterns from "Sounds and spelling patterns" and "Long vowels and longer words" (short vowels, blends, sh and th, ai, ay, ee, ea, silent e, two-syllable words and endings) and known tricky words. Help with front if needed.
 
 ### From Egg to Frog
 

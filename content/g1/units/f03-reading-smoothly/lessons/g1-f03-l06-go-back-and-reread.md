@@ -27,7 +27,7 @@ About 8 minutes, most of it laying the trail.
 
 ## Reading passage
 
-Your child reads this story aloud on day 1 and again on day 2. It uses the sound patterns from F01 and F02 and known tricky words. Lead, in "the drips will lead us," is read with a long e, as the ea team says; the sentence confirms it.
+Your child reads this story aloud on day 1 and again on day 2. It uses the sound patterns from "Sounds and spelling patterns" and "Long vowels and longer words" and known tricky words. Lead, in "the drips will lead us," is read with a long e, as the ea team says; the sentence confirms it.
 
 ### The Missing Cake
 

@@ -6,7 +6,7 @@ This unit is about working out what words mean and choosing words that say exact
 
 The last three lessons are about how words are used. Your child explains similes and metaphors (as pretty as a picture, the classroom was a zoo) by finding the two things compared and what they share. They recognize and explain common idioms (break the ice, let the cat out of the bag) and the adages and proverbs people pass down (look before you leap, many hands make light work). Last, they understand words through their antonyms and their synonyms, line up words by shades of meaning (annoyed, angry, furious), and learn precise words for actions, emotions and states of being, such as quizzed, whined, stammered, relieved and exhausted.
 
-Each lesson runs over two days of about 30 minutes: day 1 teaches, day 2 practices. Each one has a short game in the app and hands-on activities away from the screen. Much of the practice is talk, so it fits at meals, in the car or on a walk. This unit follows L01 Grammar and punctuation. It builds on the roots your child learned to read in F01, the science words from R02 and the words from myths in R01, and it steps up the grade 3 word meanings unit.
+Each lesson runs over two days of about 30 minutes: day 1 teaches, day 2 practices. Each one has a short game in the app and hands-on activities away from the screen. Much of the practice is talk, so it fits at meals, in the car or on a walk. This unit follows "Grammar and punctuation". It builds on the roots your child learned to read in "Word study and reading smoothly", the science words from "Reading to learn" and the words from myths in "Reading stories, plays and poems", and it steps up the grade 3 word meanings unit.
 
 ## Lessons at a glance
 

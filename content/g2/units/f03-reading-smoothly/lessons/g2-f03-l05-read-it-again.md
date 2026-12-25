@@ -27,7 +27,7 @@ About 5 minutes.
 
 ## Reading passage
 
-Your child reads this story at least three times on day 1 and twice more on day 2. It uses vowel teams, endings and two-syllable words from F01 and F02. The numbers in brackets are for you only.
+Your child reads this story at least three times on day 1 and twice more on day 2. It uses vowel teams, endings and two-syllable words from "Vowel teams and two-syllable words" and "Prefixes, suffixes and tricky words". The numbers in brackets are for you only.
 
 ### The Snow Fort
 

@@ -4,7 +4,7 @@
 
 This unit is about understanding words: how to work out what a new word means, and how words connect to each other and to real life. It starts with clues in a sentence, the main way children learn new words from books. Then your child looks inside words: root words with the endings s, ed and ing (look, looks, looked, looking), and word parts that change meaning, like un (not), re (again) and ful (full of). The second half is about how words fit together: sorting words into groups like colors and clothing, telling what a word means by its group and a special feature ("a duck is a bird that swims"), finding real things at home that match a word (cozy places, crunchy foods), and the small differences between words that mean almost the same (peek, glance, stare; big, huge, gigantic).
 
-Each lesson runs over two days of about 20 minutes: day 1 teaches, day 2 practices. Each one has a short game in the app and hands-on activities away from the screen. Much of the practice is talk, so you can do it at meals, in the car or on a walk. Throughout the unit, your child uses new words from books and conversations in their own sentences, with because to tell why. This unit follows L01 Grammar and punctuation.
+Each lesson runs over two days of about 20 minutes: day 1 teaches, day 2 practices. Each one has a short game in the app and hands-on activities away from the screen. Much of the practice is talk, so you can do it at meals, in the car or on a walk. Throughout the unit, your child uses new words from books and conversations in their own sentences, with because to tell why. This unit follows "Grammar and punctuation".
 
 ## Lessons at a glance
 

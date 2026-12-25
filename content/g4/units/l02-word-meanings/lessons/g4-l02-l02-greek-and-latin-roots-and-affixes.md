@@ -6,7 +6,7 @@ Your child will use Greek and Latin word parts as clues to long words. They lear
 
 ## Why it matters
 
-Thousands of science and social studies words are built from the same few dozen Greek and Latin parts. Learn that graph means write and autograph, paragraph, biography and geography open up at once. In F01 your child read these parts as chunks; now they use what the chunks mean. Word parts and context clues together usually give a confident guess before anyone reaches for a dictionary.
+Thousands of science and social studies words are built from the same few dozen Greek and Latin parts. Learn that graph means write and autograph, paragraph, biography and geography open up at once. In "Word study and reading smoothly" your child read these parts as chunks; now they use what the chunks mean. Word parts and context clues together usually give a confident guess before anyone reaches for a dictionary.
 
 ## Prep
 

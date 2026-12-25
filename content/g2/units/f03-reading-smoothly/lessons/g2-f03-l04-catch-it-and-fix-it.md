@@ -27,7 +27,7 @@ About 5 minutes.
 
 ## Reading passage
 
-Your child reads this information text aloud on day 1 and again on day 2. It uses vowel teams, endings and two-syllable words from F01 and F02. Help with octopus, aquarium and danger if needed. Words that are easy to misread here include suckers, squeeze, squirts and clams.
+Your child reads this information text aloud on day 1 and again on day 2. It uses vowel teams, endings and two-syllable words from "Vowel teams and two-syllable words" and "Prefixes, suffixes and tricky words". Help with octopus, aquarium and danger if needed. Words that are easy to misread here include suckers, squeeze, squirts and clams.
 
 ### The Amazing Octopus
 

@@ -4,7 +4,7 @@
 
 In first grade your child learned to hear long and short vowels, and to read silent e and the vowel teams ai, ay, ee, ea and oa. This unit takes the next step. First, your child learns to look at a one-syllable word and tell from its spelling whether the vowel is long or short: a consonant after the vowel closes it in and makes it short (hop), while a silent e, a vowel at the very end (go) or a vowel team makes it long. Then come the rest of the common vowel teams: igh, ie, ow, oe, ue and ew for long vowels, the two sounds of oo, au and aw, and ou, ow, oi and oy. The unit ends with longer words. Your child splits two-syllable words with long vowels (rainbow, mistake, explain), learns open syllables (ro | bot, ti | ger), and flexes between long and short when a word doesn't sound right (cam | el). The last lesson has a short story, The Paper Robot, that puts it all together.
 
-Each lesson runs over two days of about 20 minutes: day 1 teaches, day 2 practices. Each one has a short game in the app and a hands-on activity away from the screen. The next unit, F02, builds on this one with prefixes, suffixes and tricky words.
+Each lesson runs over two days of about 20 minutes: day 1 teaches, day 2 practices. Each one has a short game in the app and a hands-on activity away from the screen. The next unit, "Prefixes, suffixes and tricky words", builds on this one with prefixes, suffixes and tricky words.
 
 ## Lessons at a glance
 

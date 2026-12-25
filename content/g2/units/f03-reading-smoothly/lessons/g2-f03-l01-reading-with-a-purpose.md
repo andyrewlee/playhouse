@@ -27,7 +27,7 @@ About 5 minutes.
 
 ## Reading passage
 
-Your child reads this information text aloud on day 1 and again on day 2. It uses vowel teams, two-syllable words and tricky words from F01 and F02. Help with nectar, pollen and thousands if needed, and talk about what the headings are for.
+Your child reads this information text aloud on day 1 and again on day 2. It uses vowel teams, two-syllable words and tricky words from "Vowel teams and two-syllable words" and "Prefixes, suffixes and tricky words". Help with nectar, pollen and thousands if needed, and talk about what the headings are for.
 
 ### Busy Bees
 

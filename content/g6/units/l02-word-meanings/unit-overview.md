@@ -6,7 +6,7 @@ This unit is about working out what words mean, checking that the meaning is rig
 
 The last three lessons are about how words work together. Your child interprets personification and other figures of speech in context, seeing that "the sun smiled" and "the sun glared" describe the same sun with very different moods. They use relationships between words (cause and effect, part and whole, item and category) to understand each word better, complete analogies and build category ladders. Finally, they tell apart the connotations of words with similar meanings, such as stingy, scrimping, economical, unwasteful and thrifty, and choose the word that fits their purpose and reader.
 
-Each lesson runs over two days of about 40 minutes: day 1 teaches, day 2 practices. Each one has a short game in the app, a computer science twist for a day the skill feels easy, and hands-on activities away from the screen. Much of the practice is talk, so it fits at meals, in the car or on a walk. This unit follows L01 Grammar and punctuation and steps up the grade 5 word meanings unit. It supports every reading unit this year, and the connotation and academic word lessons feed straight into argument and informative writing.
+Each lesson runs over two days of about 40 minutes: day 1 teaches, day 2 practices. Each one has a short game in the app, a computer science twist for a day the skill feels easy, and hands-on activities away from the screen. Much of the practice is talk, so it fits at meals, in the car or on a walk. This unit follows "Grammar and punctuation" and steps up the grade 5 word meanings unit. It supports every reading unit this year, and the connotation and academic word lessons feed straight into argument and informative writing.
 
 ## Lessons at a glance
 

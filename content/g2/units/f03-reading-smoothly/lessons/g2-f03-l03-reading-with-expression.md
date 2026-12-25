@@ -27,7 +27,7 @@ About 5 minutes.
 
 ## Reading passage
 
-Your child reads this story aloud on day 1 and again on day 2. It uses vowel teams, endings and tricky words from F01 and F02. Help with spatula and Biscuit if needed. Watch for the said-words (asked, shouted, groaned, whispered, cheered), the three dots, and the word UP in capital letters.
+Your child reads this story aloud on day 1 and again on day 2. It uses vowel teams, endings and tricky words from "Vowel teams and two-syllable words" and "Prefixes, suffixes and tricky words". Help with spatula and Biscuit if needed. Watch for the said-words (asked, shouted, groaned, whispered, cheered), the three dots, and the word UP in capital letters.
 
 ### Pancake Morning
 

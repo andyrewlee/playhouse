@@ -6,7 +6,7 @@ This unit is about working out what words mean and choosing words that say exact
 
 The last three lessons are about how words are used. Your child tells literal meanings (the baby took steps) from nonliteral ones (the town took steps to fix the road). They connect words to real people and places in their life, describing people who are friendly, helpful, patient or generous, and they use words for time and place (after dinner that night, meanwhile, beneath, in the distance) to tell when and where things happen. Last, they learn the shades of meaning between thinking words such as wondered, suspected, heard, believed and knew, and maybe, probably and definitely, and choose the word that shows exactly how sure someone is.
 
-Each lesson runs over two days of about 30 minutes: day 1 teaches, day 2 practices. Each one has a short game in the app and hands-on activities away from the screen. Much of the practice is talk, so it fits at meals, in the car or on a walk. This unit follows L01 Grammar and punctuation and builds on the prefixes and suffixes your child learned to read in F01 and the science words they worked out in R02.
+Each lesson runs over two days of about 30 minutes: day 1 teaches, day 2 practices. Each one has a short game in the app and hands-on activities away from the screen. Much of the practice is talk, so it fits at meals, in the car or on a walk. This unit follows "Grammar and punctuation" and builds on the prefixes and suffixes your child learned to read in "Word study and reading smoothly" and the science words they worked out in "Reading to learn".
 
 ## Lessons at a glance
 

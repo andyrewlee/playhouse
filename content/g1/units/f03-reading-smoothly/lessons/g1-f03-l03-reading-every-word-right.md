@@ -27,7 +27,7 @@ About 5 minutes.
 
 ## Reading passage
 
-Your child reads this story aloud on day 1 and again on day 2. It uses the sound patterns from F01 and F02 and known tricky words. Watch for the endings in looked, asked, lifted, wagged, dropped and licked.
+Your child reads this story aloud on day 1 and again on day 2. It uses the sound patterns from "Sounds and spelling patterns" and "Long vowels and longer words" and known tricky words. Watch for the endings in looked, asked, lifted, wagged, dropped and licked.
 
 ### Where Is My Sock?
 

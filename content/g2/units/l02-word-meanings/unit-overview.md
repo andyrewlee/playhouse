@@ -6,7 +6,7 @@ This unit is about figuring out what words mean and choosing the right word to s
 
 The second half is about using words well. Your child connects describing words to real things they taste and touch (juicy peaches, crunchy apples, spicy salsa, sticky honey) and uses them, with adverbs like slowly and carefully, to describe. Then they learn the small differences between words that mean almost the same: toss, throw and hurl; whisper, say and shout; slender and scrawny; annoyed, angry and furious.
 
-Each lesson runs over two days of about 20 minutes: day 1 teaches, day 2 practices. Each one has a short game in the app and hands-on activities away from the screen. Much of the practice is talk, so you can do it at meals, in the car or on a walk. This unit follows L01 Grammar and punctuation and builds on the prefixes and suffixes your child learned to read in F02.
+Each lesson runs over two days of about 20 minutes: day 1 teaches, day 2 practices. Each one has a short game in the app and hands-on activities away from the screen. Much of the practice is talk, so you can do it at meals, in the car or on a walk. This unit follows "Grammar and punctuation" and builds on the prefixes and suffixes your child learned to read in "Prefixes, suffixes and tricky words".
 
 ## Lessons at a glance
 

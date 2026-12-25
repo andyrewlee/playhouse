@@ -27,7 +27,7 @@ About 5 minutes.
 
 ## Reading passage
 
-Your child reads this story aloud on day 1 and again on day 2. It uses vowel teams, two-syllable words, prefixes and suffixes from F01 and F02. Watch for the long words unfolded, scarecrow and slowly, and the endings in spotted, dashed, curled and traced.
+Your child reads this story aloud on day 1 and again on day 2. It uses vowel teams, two-syllable words, prefixes and suffixes from "Vowel teams and two-syllable words" and "Prefixes, suffixes and tricky words". Watch for the long words unfolded, scarecrow and slowly, and the endings in spotted, dashed, curled and traced.
 
 ### The Corn Maze
 

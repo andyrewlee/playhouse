@@ -28,7 +28,7 @@ About 5 minutes.
 
 ## Reading passage
 
-Your child reads this story three times: twice on day 1 and once on day 2. It uses the sound patterns from F01 and F02 and known tricky words. Help with by if needed.
+Your child reads this story three times: twice on day 1 and once on day 2. It uses the sound patterns from "Sounds and spelling patterns" and "Long vowels and longer words" and known tricky words. Help with by if needed.
 
 ### The Snail and the Bee
 

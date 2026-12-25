@@ -2,7 +2,7 @@
 
 ## What this unit is about
 
-History and science classes ask for their own kinds of writing, and this unit teaches them. Your child has already learned to argue and to explain (units W01 to W03). Here the same skills meet real history and science questions, where the evidence comes from museums, historians, data tables and experiments, and where a reader expects the conventions of the subject: a lab report's procedure, a history report's headings and timeline, a citation for every borrowed fact.
+History and science classes ask for their own kinds of writing, and this unit teaches them. Your child has already learned to argue and to explain (the three writing units before this one). Here the same skills meet real history and science questions, where the evidence comes from museums, historians, data tables and experiments, and where a reader expects the conventions of the subject: a lab report's procedure, a history report's headings and timeline, a citation for every borrowed fact.
 
 The unit starts with argument. Your child argues whether the Erie Canal was worth its cost, with a precise claim set apart from the other side and data from sources they have judged, then revises a science argument about LED bulbs so that every sentence links to the last, the style stays formal and the conclusion lands. Next comes informative writing: an explanation of how the first transcontinental railroad was built, organized from a pile of notes into headings and a timeline, and a lab report on a sand and gravel water filter your child builds, with varied transitions, precise science words, an objective tone and an honest conclusion.
 

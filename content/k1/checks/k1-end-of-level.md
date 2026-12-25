@@ -10,6 +10,8 @@ Read "Review and the secure rule" in the level guide again if it has been a whil
 - Everyday sightings and what the family has seen count as tries in the everyday format.
 - No single result labels your child or holds them back.
 
+The letter and number in front of a game's name (L1, M1, X1) only help you find its row in the summary at the end: L is reading and talking, M is math, X is the mixed games, and F and S are feelings and self-control.
+
 Names written like `this` are cards you have printed during the year. If one is lost, print it again from its unit's page.
 
 ## The three-week plan

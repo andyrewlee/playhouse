@@ -4,7 +4,7 @@
 
 In the last unit your child learned to hear long vowels. In this unit your child learns to read and spell them, with the two most common long vowel spellings: silent e (cape, kite, hope) and vowel teams (rain, play, feet, seat, boat). Then the words get longer. Your child learns that every syllable has a vowel sound and uses that to count the syllables in a written word, then reads two-syllable words by splitting them into parts (nap | kin, cup | cake). Your child reads words with the endings -s, -ed and -ing, and learns eight common tricky words that don't follow the rules: said, was, of, they, have, come, one and there. The unit ends with a short story, The Red Kite, that puts all of it together.
 
-Each lesson runs over two days of about 20 minutes: day 1 teaches, day 2 practices. Each one has a short game in the app and a hands-on activity away from the screen. The next unit, F03, uses these skills to build smooth, expressive reading.
+Each lesson runs over two days of about 20 minutes: day 1 teaches, day 2 practices. Each one has a short game in the app and a hands-on activity away from the screen. The next unit, "Reading smoothly", uses these skills to build smooth, expressive reading.
 
 ## Lessons at a glance
 

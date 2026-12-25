@@ -29,7 +29,7 @@ About 5 minutes.
 
 ## Reading passage
 
-Your child reads this story aloud on day 1 and again on day 2. It uses the sound patterns from F01 and F02 and known tricky words. It has look-alike words (boat and bat, cape and cap, sail and sell) that only make sense one way.
+Your child reads this story aloud on day 1 and again on day 2. It uses the sound patterns from "Sounds and spelling patterns" and "Long vowels and longer words" and known tricky words. It has look-alike words (boat and bat, cape and cap, sail and sell) that only make sense one way.
 
 ### Rain Day
 

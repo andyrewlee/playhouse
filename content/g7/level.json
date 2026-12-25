@@ -22,7 +22,7 @@
       "id": "g7-ready-01",
       "prompt": "'A painter covers 3/4 of a wall every 1/2 hour. How many walls an hour is that? Write it as a division.' Then: 'A recipe uses 2/3 cup of sugar for every 1/4 cup of butter. How many cups of sugar go with 1 cup of butter?'",
       "lookFor": "(3/4) ÷ (1/2) = 3/4 × 2 = 6/4 = 1 1/2 walls an hour. (2/3) ÷ (1/4) = 2/3 × 4 = 8/3 = 2 2/3 cups of sugar for each cup of butter. Names the units, and may check: 1 1/2 × 1/2 = 3/4 and 2 2/3 × 1/4 = 2/3.",
-      "ifNotYet": "Go back to Grade 7 unit M01, lesson 1 (Unit rates with fractions). Draw a double number line in halves of an hour and fill in 3/4 wall for each half. Find one fraction rate a day from the kitchen or a hobby, saying 'per 1' each time.",
+      "ifNotYet": "Go back to the Grade 7 unit 'Proportional relationships', lesson 1 (Unit rates with fractions). Draw a double number line in halves of an hour and fill in 3/4 wall for each half. Find one fraction rate a day from the kitchen or a hobby, saying 'per 1' each time.",
       "standards": [
         "7.RP.A.1"
       ]
@@ -31,7 +31,7 @@
       "id": "g7-ready-05",
       "prompt": "Draw a graph of a cyclist's ride, with hours along the bottom and miles up the side, and a straight line through (0, 0), (1, 12) and (3, 36). 'What does the point (3, 36) mean? What does (0, 0) mean? What does (1, 12) tell you? Is (2.5, 30) on the line, and what would it mean?'",
       "lookFor": "(3, 36): in 3 hours the cyclist rides 36 miles. (0, 0): at 0 hours, 0 miles have been ridden. (1, 12): 12 miles in 1 hour, the unit rate, 12 miles an hour. Yes, 12 × 2.5 = 30: in 2.5 hours the cyclist rides 30 miles.",
-      "ifNotYet": "Go back to unit M01, lesson 5 (What a point on the graph means). Graph a real proportional situation together, such as the price of apples by the pound, and say every point as a sentence.",
+      "ifNotYet": "Go back to the unit 'Proportional relationships', lesson 5 (What a point on the graph means). Graph a real proportional situation together, such as the price of apples by the pound, and say every point as a sentence.",
       "standards": [
         "7.RP.A.2.d"
       ]
@@ -40,7 +40,7 @@
       "id": "g7-ready-06",
       "prompt": "'What is 17% of 300? 42 is what percent of 56? 63 is 35% of what number? Write one equation for each.'",
       "lookFor": "51 (0.17 × 300). 75% (42 = p × 56, so p = 42 ÷ 56 = 0.75). 180 (63 = 0.35 × w, so w = 63 ÷ 0.35 = 180). Uses part = percent × whole each time, with the percent as a decimal.",
-      "ifNotYet": "Go back to unit M02, lesson 1 (Writing percent equations). Write part = percent × whole at the top of the page, then circle which of the three is missing before writing any numbers.",
+      "ifNotYet": "Go back to the unit 'Percent problems', lesson 1 (Writing percent equations). Write part = percent × whole at the top of the page, then circle which of the three is missing before writing any numbers.",
       "standards": [
         "7.RP.A.3"
       ]
@@ -49,7 +49,7 @@
       "id": "g7-ready-09",
       "prompt": "'A town grows from 40,000 people to 46,000. What is the percent increase?' Then: 'You put $500 in an account that pays 4% simple interest a year. How much interest after 3 years, and what is the balance?' Then: 'You guessed there were 60 beans in a jar, and there were 75. What is your percent error?'",
       "lookFor": "6,000 ÷ 40,000 = 0.15, a 15% increase. Interest: 500 × 0.04 × 3 = $60, so the balance is $560. Percent error: |60 − 75| ÷ 75 = 15 ÷ 75 = 0.2, which is 20%. Compares each change with the original or actual amount.",
-      "ifNotYet": "Go back to unit M02, lessons 4 and 5 (Percent increase and decrease; Simple interest and percent error). Before working anything out, circle the original amount: the change is always compared with it.",
+      "ifNotYet": "Go back to the unit 'Percent problems', lessons 4 and 5 (Percent increase and decrease; Simple interest and percent error). Before working anything out, circle the original amount: the change is always compared with it.",
       "standards": [
         "7.RP.A.3"
       ]
@@ -58,7 +58,7 @@
       "id": "g7-ready-10",
       "prompt": "'A hydrogen atom has one proton, with a charge of +1, and one electron, with a charge of −1. What is the atom's total charge? Why?' Then: 'Describe two more situations where two opposite amounts combine to make 0, and write each one as a sum.'",
       "lookFor": "0, because +1 + (−1) = 0: the two charges are opposites. Two clear examples, such as earning $20 and then spending $20, 20 + (−20) = 0; climbing 15 meters and then going down 15 meters, 15 + (−15) = 0; or a team gaining 8 yards and then losing 8 yards.",
-      "ifNotYet": "Go back to unit M03, lesson 1 (Opposites make zero). Use two colors of counters, one for positive and one for negative, and remove pairs that make zero while telling a money or elevator story.",
+      "ifNotYet": "Go back to the unit 'Adding and subtracting rational numbers', lesson 1 (Opposites make zero). Use two colors of counters, one for positive and one for negative, and remove pairs that make zero while telling a money or elevator story.",
       "standards": [
         "7.NS.A.1.a"
       ]
@@ -67,7 +67,7 @@
       "id": "g7-ready-12",
       "prompt": "'Before you work each of these out, tell me whether the answer will be positive or negative: −3/4 + (−1/2), 1.6 + (−4.1) and −2.5 + 4.' Then: 'A submarine is at −35.5 meters. It rises 12.25 meters. Write a sum for its new position and find it. What does the answer mean?'",
       "lookFor": "−3/4 + (−1/2) = −1 1/4 (negative: both are negative). 1.6 + (−4.1) = −2.5 (negative: −4.1 is farther from 0). −2.5 + 4 = 1.5 (positive). −35.5 + 12.25 = −23.25: the submarine is 23.25 meters below the surface.",
-      "ifNotYet": "Go back to unit M03, lesson 3 (Adding signed fractions and decimals). Estimate the sign and size of each sum first, then check it on a number line marked in halves or tenths.",
+      "ifNotYet": "Go back to the unit 'Adding and subtracting rational numbers', lesson 3 (Adding signed fractions and decimals). Estimate the sign and size of each sum first, then check it on a number line marked in halves or tenths.",
       "standards": [
         "7.NS.A.1.b"
       ]
@@ -76,7 +76,7 @@
       "id": "g7-ready-13",
       "prompt": "'Rewrite each subtraction as adding the opposite, then work it out: 3 − (−8), −1.5 − 2.25, −4 − (−9) and 2/3 − 5/6.'",
       "lookFor": "3 + 8 = 11. −1.5 + (−2.25) = −3.75. −4 + 9 = 5. 2/3 + (−5/6) = 4/6 + (−5/6) = −1/6.",
-      "ifNotYet": "Go back to unit M03, lesson 4 (Subtracting is adding the opposite). Continue the pattern 5 − 1 = 4, 5 − 0 = 5, 5 − (−1) = ? together, then rewrite one subtraction a day before solving it.",
+      "ifNotYet": "Go back to the unit 'Adding and subtracting rational numbers', lesson 4 (Subtracting is adding the opposite). Continue the pattern 5 − 1 = 4, 5 − 0 = 5, 5 − (−1) = ? together, then rewrite one subtraction a day before solving it.",
       "standards": [
         "7.NS.A.1.c"
       ]
@@ -85,7 +85,7 @@
       "id": "g7-ready-15",
       "prompt": "'Work these out the easy way, and tell me what you moved or grouped: −8 + 13 + 8 + (−3), 2.75 − 5.6 + 7.25 and −1/3 + 5/6 − 2/3.'",
       "lookFor": "10: (−8 + 8) + (13 + (−3)) = 0 + 10. 4.4: (2.75 + 7.25) + (−5.6) = 10 − 5.6. −1/6: (−1/3 + (−2/3)) + 5/6 = −1 + 5/6. Rewrites subtraction as adding the opposite first, then uses the commutative and associative properties to find opposites and friendly totals.",
-      "ifNotYet": "Go back to unit M03, lesson 6 (Using properties to add and subtract). Write each number on a card, with its sign, and slide the cards into friendly pairs before adding.",
+      "ifNotYet": "Go back to the unit 'Adding and subtracting rational numbers', lesson 6 (Using properties to add and subtract). Write each number on a card, with its sign, and slide the cards into friendly pairs before adding.",
       "standards": [
         "7.NS.A.1.d"
       ]
@@ -94,7 +94,7 @@
       "id": "g7-ready-16",
       "prompt": "'Work out 4 × (−3), (−3) × (−5) and (−2)(−1)(−4)(5).' Then: 'Explain why (−1)(−1) = 1, with a pattern or the distributive property.' Then: 'A tank loses 3 liters of water every hour. How much more water was in it 4 hours ago? Write it as a multiplication.'",
       "lookFor": "−12, 15 and −40 (three negative factors make a negative product). A pattern such as (−1)(2) = −2, (−1)(1) = −1, (−1)(0) = 0, so (−1)(−1) = 1; or (−1)(1 + (−1)) = 0, so −1 + (−1)(−1) = 0 and (−1)(−1) must be 1. (−3)(−4) = 12 liters more.",
-      "ifNotYet": "Go back to unit M04, lessons 1 and 2 (Multiplying a positive and a negative number; Why a negative times a negative is positive). Write the pattern (−3) × 3, (−3) × 2, (−3) × 1 down a page and keep it going past 0.",
+      "ifNotYet": "Go back to the unit 'Multiplying and dividing rational numbers', lessons 1 and 2 (Multiplying a positive and a negative number; Why a negative times a negative is positive). Write the pattern (−3) × 3, (−3) × 2, (−3) × 1 down a page and keep it going past 0.",
       "standards": [
         "7.NS.A.2.a"
       ]
@@ -103,7 +103,7 @@
       "id": "g7-ready-17",
       "prompt": "'Work out −24 ÷ 6, −36 ÷ (−9) and 7 ÷ (−2).' Then write −(3/4), (−3)/4 and 3/(−4). 'Are these equal? Why?' Then: 'Why can't you divide 5 by 0?' Then: 'A diver goes down 45 feet in 9 seconds at a steady speed. What is the change in depth each second?'",
       "lookFor": "−4, 4 and −3.5 (or −7/2). Yes: all three are −0.75, because a negative divided by a positive, or a positive by a negative, is negative. No number times 0 gives 5, so 5 ÷ 0 has no answer. −45 ÷ 9 = −5 feet each second.",
-      "ifNotYet": "Go back to unit M04, lesson 3 (Dividing signed numbers). Check every division by multiplying back (6 × (−4) = −24), and keep the sign rules for multiplying and dividing on one card.",
+      "ifNotYet": "Go back to the unit 'Multiplying and dividing rational numbers', lesson 3 (Dividing signed numbers). Check every division by multiplying back (6 × (−4) = −24), and keep the sign rules for multiplying and dividing on one card.",
       "standards": [
         "7.NS.A.2.b"
       ]
@@ -112,7 +112,7 @@
       "id": "g7-ready-18",
       "prompt": "'Work these out in your head, and tell me which property you used: (−4)(7)(−25), (−8)(99) and −3/5 ÷ 9/10.'",
       "lookFor": "700: (−4)(−25) = 100, then 100 × 7 (commutative and associative). −792: (−8)(100 − 1) = −800 + 8 (distributive). −3/5 × 10/9 = −30/45 = −2/3 (dividing is multiplying by the reciprocal).",
-      "ifNotYet": "Go back to unit M04, lesson 4 (Using properties to multiply and divide). Hunt for friendly pairs such as 4 and 25 or 2 and 5 before multiplying, and say the name of the property you used.",
+      "ifNotYet": "Go back to the unit 'Multiplying and dividing rational numbers', lesson 4 (Using properties to multiply and divide). Hunt for friendly pairs such as 4 and 25 or 2 and 5 before multiplying, and say the name of the property you used.",
       "standards": [
         "7.NS.A.2.c"
       ]
@@ -121,7 +121,7 @@
       "id": "g7-ready-20",
       "prompt": "'At 6 a.m. it was −4.5°C. The temperature rose 2.25 degrees an hour for 4 hours, then dropped 3.5 degrees. What was it then?' Then: 'A bank account has $42.50. There are five withdrawals of $12.80 each and one deposit of $30. What is the balance?' Then: 'What is the mean of −3, 5, −8 and 2?'",
       "lookFor": "−4.5 + 4 × 2.25 − 3.5 = −4.5 + 9 − 3.5 = 1°C. 42.50 − 5 × 12.80 + 30 = 42.50 − 64 + 30 = $8.50. (−3 + 5 + (−8) + 2) ÷ 4 = −4 ÷ 4 = −1. Estimates first and checks that each answer makes sense.",
-      "ifNotYet": "Go back to unit M04, lesson 6 (Solving problems with rational numbers). Use the four steps: understand, estimate, solve, check. Write one expression for the whole problem before working any of it out.",
+      "ifNotYet": "Go back to the unit 'Multiplying and dividing rational numbers', lesson 6 (Solving problems with rational numbers). Use the four steps: understand, estimate, solve, check. Write one expression for the whole problem before working any of it out.",
       "standards": [
         "7.NS.A.3"
       ]
@@ -130,7 +130,7 @@
       "id": "g7-ready-22",
       "prompt": "'Simplify (5x + 2) − (3x − 4) and 2(3x − 1) − 4(x − 2).' Then: 'Factor 12x + 18, −4x − 8 and 0.3n − 1.2. Check each by expanding it again.'",
       "lookFor": "2x + 6 (the minus sign changes the sign of every term in the second expression). 6x − 2 − 4x + 8 = 2x + 6. 6(2x + 3). −4(x + 2). 0.3(n − 4). Each factored form expands back to the original.",
-      "ifNotYet": "Go back to unit M05, lessons 3 and 4 (Adding and subtracting expressions; Factoring linear expressions). Treat a minus sign before parentheses as multiplying by −1, and check every factoring by multiplying it out.",
+      "ifNotYet": "Go back to the unit 'Equivalent expressions', lessons 3 and 4 (Adding and subtracting expressions; Factoring linear expressions). Treat a minus sign before parentheses as multiplying by −1, and check every factoring by multiplying it out.",
       "standards": [
         "7.EE.A.1"
       ]
@@ -139,7 +139,7 @@
       "id": "g7-ready-25",
       "prompt": "'Solve: 3x + 7 = 25, 2.5x + 4 = 19, (2/3)x − 5 = 7 and −4x + 9 = −11. Check each answer.'",
       "lookFor": "x = 6 (3x = 18). x = 6 (2.5x = 15). x = 18 ((2/3)x = 12). x = 5 (−4x = −20). Undoes the adding or subtracting first, then the multiplying, and checks by putting each answer back in.",
-      "ifNotYet": "Go back to unit M06, lesson 2 (Solving two-step equations). Show each equation as a balance with cups and counters, and do the same thing to both sides.",
+      "ifNotYet": "Go back to the unit 'Equations and inequalities', lesson 2 (Solving two-step equations). Show each equation as a balance with cups and counters, and do the same thing to both sides.",
       "standards": [
         "7.EE.B.4.a"
       ]
@@ -148,7 +148,7 @@
       "id": "g7-ready-26",
       "prompt": "'Solve 2(w + 6) = 54 and −5(k + 3) = 20.' Then: 'A gym charges a $30 sign-up fee and $15 a month. You have paid $165. Write an equation and solve it to find how many months you've belonged. Then solve it with arithmetic only. How are the two ways alike?'",
       "lookFor": "w = 21 (w + 6 = 27). k = −7 (k + 3 = −4). 15m + 30 = 165, so 15m = 135 and m = 9 months. Arithmetic: 165 − 30 = 135 and 135 ÷ 15 = 9. Both ways take away the fee first and then divide by the monthly cost, in the same order.",
-      "ifNotYet": "Go back to unit M06, lessons 3 and 4 (Equations with parentheses; Writing equations for word problems). Name the variable with its units before writing anything, then solve one story both ways side by side.",
+      "ifNotYet": "Go back to the unit 'Equations and inequalities', lessons 3 and 4 (Equations with parentheses; Writing equations for word problems). Name the variable with its units before writing anything, then solve one story both ways side by side.",
       "standards": [
         "7.EE.B.4.a"
       ]
@@ -157,7 +157,7 @@
       "id": "g7-ready-27",
       "prompt": "'Solve and graph on a number line: 3x + 4 > 19 and −4x + 10 > −6.' Then: 'Why did the inequality sign turn around in the second one?'",
       "lookFor": "x > 5: open circle at 5, shaded to the right. −4x > −16, so x < 4: open circle at 4, shaded to the left. Dividing both sides by a negative number reverses their order (for example 2 < 3 but −2 > −3), so the sign must flip. Checks a number, such as x = 0 in the second: 10 > −6 is true.",
-      "ifNotYet": "Go back to unit M06, lesson 5 (Solving and graphing inequalities). Test numbers on both sides of the answer in the original inequality to see which side really works.",
+      "ifNotYet": "Go back to the unit 'Equations and inequalities', lesson 5 (Solving and graphing inequalities). Test numbers on both sides of the answer in the original inequality to see which side really works.",
       "standards": [
         "7.EE.B.4.b"
       ]
@@ -166,7 +166,7 @@
       "id": "g7-ready-32",
       "prompt": "'A circle has a radius of 5 cm. What are its circumference and area? Use 3.14 for π.' Then: 'A bike wheel is 26 inches across. How far does it roll in one turn?' Then: 'Explain where the area formula comes from, using the circumference.'",
       "lookFor": "C = 2 × 3.14 × 5 = 31.4 cm. A = 3.14 × 5 × 5 = 78.5 square centimeters. 3.14 × 26 = 81.64 inches. Cut a circle into thin wedges and line them up, point up and point down: they make a shape close to a parallelogram whose base is half the circumference (πr) and whose height is the radius, so the area is πr × r = πr².",
-      "ifNotYet": "Go back to unit M08, lessons 1 and 2 (Circumference and pi; The area of a circle). Measure round things with string, divide circumference by diameter each time, and cut a paper plate into wedges to rebuild it.",
+      "ifNotYet": "Go back to the unit 'Circles, angles, area and volume', lessons 1 and 2 (Circumference and pi; The area of a circle). Measure round things with string, divide circumference by diameter each time, and cut a paper plate into wedges to rebuild it.",
       "standards": [
         "7.G.B.4"
       ]
@@ -175,7 +175,7 @@
       "id": "g7-ready-34",
       "prompt": "'Two angles are complementary, and one is 34°. What is the other?' Then: 'Two lines cross and one of the angles is 115°. What are the other three? Why are the opposite angles always equal?' Then: 'Two supplementary angles measure x° and 3x°. Find both.'",
       "lookFor": "56°. 65°, 115° and 65°: each pair of angles side by side adds to 180°, so the opposite (vertical) angles are both 180° minus the same angle. x + 3x = 180, so x = 45: 45° and 135°.",
-      "ifNotYet": "Go back to unit M08, lesson 4 (Angle relationships). Draw two crossing lines with a ruler, measure all four angles with a protractor, and name each pair.",
+      "ifNotYet": "Go back to the unit 'Circles, angles, area and volume', lesson 4 (Angle relationships). Draw two crossing lines with a ruler, measure all four angles with a protractor, and name each pair.",
       "standards": [
         "7.G.B.5"
       ]
@@ -184,7 +184,7 @@
       "id": "g7-ready-36",
       "prompt": "'A box is 8 cm long, 5 cm wide and 3 cm tall. What is its surface area?' Then draw a triangular prism whose ends are triangles with sides 5, 5 and 6 cm and a height of 4 cm on the 6 cm side, and whose length is 10 cm. 'What are its surface area and its volume?'",
       "lookFor": "2 × (8 × 5 + 8 × 3 + 5 × 3) = 2 × 79 = 158 square centimeters. Each triangle is 1/2 × 6 × 4 = 12 square centimeters. Surface area: 2 × 12 + (5 + 5 + 6) × 10 = 24 + 160 = 184 square centimeters. Volume: 12 × 10 = 120 cubic centimeters.",
-      "ifNotYet": "Go back to unit M08, lesson 6 (Area and surface area of prisms). Unfold a real cereal box into its net, label each face's area, and add them.",
+      "ifNotYet": "Go back to the unit 'Circles, angles, area and volume', lesson 6 (Area and surface area of prisms). Unfold a real cereal box into its net, label each face's area, and add them.",
       "standards": [
         "7.G.B.6"
       ]
@@ -193,7 +193,7 @@
       "id": "g7-ready-40",
       "prompt": "'Players on Team A have a mean height of 160 cm and players on Team B 170 cm. Both teams have a mean absolute deviation (MAD) of 5 cm. How big is the gap between the means, counted in MADs? How much do the two teams overlap?' Then: 'What if both MADs were 10 cm?'",
       "lookFor": "The gap is 10 cm, which is 2 MADs: some overlap, but Team B is clearly taller in general (a few players on Team A are taller than a few on Team B). With MADs of 10 cm the gap is only 1 MAD, so the teams overlap a lot and are hard to tell apart.",
-      "ifNotYet": "Go back to unit M09, lesson 5 (Comparing two groups by their overlap). Draw two dot plots on one number line and shade where they overlap, then count the gap in MADs.",
+      "ifNotYet": "Go back to the unit 'Samples and comparing groups', lesson 5 (Comparing two groups by their overlap). Draw two dot plots on one number line and shade where they overlap, then count the gap in MADs.",
       "standards": [
         "7.SP.B.3"
       ]
@@ -202,7 +202,7 @@
       "id": "g7-ready-41",
       "prompt": "Write two random samples of word lengths, in letters. From a grade 7 science book: 3, 4, 5, 6, 6, 7, 7, 8, 9, 5. From a grade 4 storybook: 2, 3, 3, 4, 4, 4, 5, 5, 6, 4. 'Find the median and the mean of each sample. Write a careful conclusion comparing the words in the two books.'",
       "lookFor": "Science book: median 6, mean 60 ÷ 10 = 6. Storybook: median 4, mean 40 ÷ 10 = 4. A careful conclusion, such as: words in the grade 7 science book tend to be longer than words in the grade 4 storybook, by about 2 letters, though the samples overlap and a different random sample might give slightly different numbers.",
-      "ifNotYet": "Go back to unit M09, lesson 6 (Comparing populations with samples). Pick 10 random words from two books at home, count their letters, and compare the centers and the spread.",
+      "ifNotYet": "Go back to the unit 'Samples and comparing groups', lesson 6 (Comparing populations with samples). Pick 10 random words from two books at home, count their letters, and compare the centers and the spread.",
       "standards": [
         "7.SP.B.4"
       ]
@@ -211,7 +211,7 @@
       "id": "g7-ready-42",
       "prompt": "Draw a line from 0 to 1. 'Mark where these go, and say whether each is impossible, unlikely, neither likely nor unlikely, likely or certain: rolling a 7 on a number cube, a coin landing heads, picking a red marble from a bag of 9 red and 1 blue, rolling a 1 on a number cube.' Then: 'Can a probability be 1.2?'",
       "lookFor": "Rolling a 7: 0, impossible. Heads: 1/2, neither likely nor unlikely. Red marble: 9/10 or 0.9, likely. Rolling a 1: 1/6, unlikely. No: a probability is always from 0 to 1 (0% to 100%).",
-      "ifNotYet": "Go back to unit M10, lesson 1 (Probability from 0 to 1). Make a probability line on a long strip of paper and place everyday events on it, such as rain tomorrow or a phone call at dinner.",
+      "ifNotYet": "Go back to the unit 'Probability', lesson 1 (Probability from 0 to 1). Make a probability line on a long strip of paper and place everyday events on it, such as rain tomorrow or a phone call at dinner.",
       "standards": [
         "7.SP.C.5"
       ]
@@ -220,7 +220,7 @@
       "id": "g7-ready-45",
       "prompt": "'A paper cup was tossed 50 times. It landed on its side 29 times, open end up 8 times and open end down 13 times. Make a probability model from this data. Do the outcomes seem equally likely? In 200 tosses, about how many times would it land on its side?'",
       "lookFor": "Side 29/50 = 0.58, up 8/50 = 0.16, down 13/50 = 0.26, which add to 1. Not equally likely: equally likely would be about 1/3 each, about 17 of 50. About 0.58 × 200 = 116 times on its side.",
-      "ifNotYet": "Go back to unit M10, lesson 4 (Probability models from data). Toss a cup, a bottle cap or a thumbtack 50 times together, tally the outcomes and build the model.",
+      "ifNotYet": "Go back to the unit 'Probability', lesson 4 (Probability models from data). Toss a cup, a bottle cap or a thumbtack 50 times together, tally the outcomes and build the model.",
       "standards": [
         "7.SP.C.7.b"
       ]
@@ -229,7 +229,7 @@
       "id": "g7-ready-47",
       "prompt": "'You roll two number cubes. What is the probability that the sum is 7? That you roll doubles?' Then: 'You flip a coin three times. What is the probability of all heads? Of exactly two heads?' Then: 'What is the probability of heads and an even number when you flip a coin and roll a cube?'",
       "lookFor": "Sum of 7: 6/36 = 1/6 (1 and 6, 2 and 5, 3 and 4, 4 and 3, 5 and 2, 6 and 1). Doubles: 6/36 = 1/6. All heads: 1/8. Exactly two heads: 3/8 (HHT, HTH, THH). Heads and even: 3/12 = 1/4.",
-      "ifNotYet": "Go back to unit M10, lesson 6 (Probability of compound events). Fill in a 6 by 6 table of sums for two cubes, then color the outcomes for each event and count.",
+      "ifNotYet": "Go back to the unit 'Probability', lesson 6 (Probability of compound events). Fill in a 6 by 6 table of sums for two cubes, then color the outcomes for each event and count.",
       "standards": [
         "7.SP.C.8.a"
       ]
@@ -238,7 +238,7 @@
       "id": "g7-ready-48",
       "prompt": "'A player makes 70% of free throws. Use random digits to estimate the probability that the player makes at least 2 of 3 shots. Let 0 to 6 stand for a make and 7 to 9 for a miss, and let each group of three digits be one trial.' Write: 526 018 159 083 016 613 186 091 390 996 030 824 628 194 821 993 518 190 937 865. 'How many trials are successes? What is your estimate?'",
       "lookFor": "Explains that 0 to 6 is 7 digits out of 10, matching 70%, and that a success is a group with at least two digits from 0 to 6. 17 of the 20 trials are successes (996, 993 and 937 are not), so the estimate is 17/20 = 0.85, or 85%. (For you: the exact probability is about 0.78; with more trials the estimate would settle near it.)",
-      "ifNotYet": "Go back to unit M10, lesson 7 (Designing and running a simulation). Run a simulation with real tools, such as a coin for a 50% chance or a number cube for a 1/6 chance, and record trials in a tally table.",
+      "ifNotYet": "Go back to the unit 'Probability', lesson 7 (Designing and running a simulation). Run a simulation with real tools, such as a coin for a 50% chance or a number cube for a 1/6 chance, and record trials in a tally table.",
       "standards": [
         "7.SP.C.8.c"
       ]
@@ -247,7 +247,7 @@
       "id": "g7-ready-49",
       "prompt": "'The sales tax where you live is 7%. Write an equation for the total cost t of an item with price p, tax included. Is the relationship proportional? What is the constant of proportionality? What is the total for a $60 item?'",
       "lookFor": "t = 1.07p (p + 0.07p). Yes: the total is always 1.07 times the price, and a $0 item costs $0. The constant is 1.07. 1.07 × 60 = $64.20.",
-      "ifNotYet": "Go back to unit M01, lesson 4 (Equations for proportional relationships) and unit M02, lesson 2 (Tax, tips, commissions and fees). Make a table of prices and totals with tax for $10, $20 and $30, and check y ÷ x in each row.",
+      "ifNotYet": "Go back to the unit 'Proportional relationships', lesson 4 (Equations for proportional relationships) and the unit 'Percent problems', lesson 2 (Tax, tips, commissions and fees). Make a table of prices and totals with tax for $10, $20 and $30, and check y ÷ x in each row.",
       "standards": [
         "7.RP.A.2.c",
         "7.RP.A.3"
@@ -257,7 +257,7 @@
       "id": "g7-ready-51",
       "prompt": "'A game costs p dollars. It is marked down 25%, and then 8% sales tax is added. Write the final price as one number times p. What percent of the original price do you pay? What is the final price if the game cost $60?'",
       "lookFor": "0.75p × 1.08 = 0.81p, so you pay 81% of the original price (19% less). For $60: 0.81 × 60 = $48.60 (or 60 × 0.75 = $45 and 45 × 1.08 = $48.60).",
-      "ifNotYet": "Go back to unit M05, lesson 5 (Rewriting expressions to see what they mean) and unit M02, lesson 3 (Markups and markdowns). Write each change as a multiplier on a card, multiply the cards together, and test the result on a real price.",
+      "ifNotYet": "Go back to the unit 'Equivalent expressions', lesson 5 (Rewriting expressions to see what they mean) and the unit 'Percent problems', lesson 3 (Markups and markdowns). Write each change as a multiplier on a card, multiply the cards together, and test the result on a real price.",
       "standards": [
         "7.EE.A.2",
         "7.RP.A.3"
@@ -267,7 +267,7 @@
       "id": "g7-ready-56",
       "prompt": "'A spinner has 12 equal sections, and 5 of them are blue. What is the probability of blue, as a fraction? Use long division to write it as a decimal. What is the probability of not blue, as a fraction and a decimal?'",
       "lookFor": "5/12 = 0.41666..., with the 6 repeating (about 0.42). Not blue: 7/12 = 0.58333..., with the 3 repeating (about 0.58). The two add to 1.",
-      "ifNotYet": "Go back to unit M10, lesson 2 (Equally likely outcomes) and unit M04, lesson 5 (Fractions as decimals with long division). Make a spinner from a paper plate, find a probability for each color, and turn each one into a decimal.",
+      "ifNotYet": "Go back to the unit 'Probability', lesson 2 (Equally likely outcomes) and the unit 'Multiplying and dividing rational numbers', lesson 5 (Fractions as decimals with long division). Make a spinner from a paper plate, find a probability for each color, and turn each one into a decimal.",
       "standards": [
         "7.SP.C.7.a",
         "7.NS.A.2.d"
@@ -277,7 +277,7 @@
       "id": "g7-ready-58",
       "prompt": "'A box is 5 inches long, 3 inches wide and 4 inches tall. If you slice it parallel to its base, what shape is the slice, and what is its area? If you slice it parallel to the 3 by 4 face? What are the box's volume and surface area?'",
       "lookFor": "A 5 by 3 rectangle, 15 square inches. A 3 by 4 rectangle, 12 square inches. Volume 5 × 3 × 4 = 60 cubic inches. Surface area 2 × (15 + 20 + 12) = 94 square inches.",
-      "ifNotYet": "Go back to unit M07, lesson 6 (Slicing prisms and pyramids) and unit M08, lesson 6 (Area and surface area of prisms). Slice a clay box, trace the slice, and compare its area with the matching face.",
+      "ifNotYet": "Go back to the unit 'Scale drawings and constructing shapes', lesson 6 (Slicing prisms and pyramids) and the unit 'Circles, angles, area and volume', lesson 6 (Area and surface area of prisms). Slice a clay box, trace the slice, and compare its area with the matching face.",
       "standards": [
         "7.G.A.3",
         "7.G.B.6"
@@ -287,7 +287,7 @@
       "id": "g7-ready-60",
       "prompt": "Give your child The Last Mochila (in the readiness check guide). They read both parts alone, in one sitting, with help on at most two words. Then: 'In part 1, what does Nell think of Wes? Cite at least three pieces of evidence from different places in part 1, and say where each one is.' Then: 'The story never says that Pa is afraid. What can you infer about Pa's feelings? Cite two pieces of evidence.'",
       "lookFor": "Reads the whole story with little or no help. Nell thinks Wes is proud and doesn't care about the wire: 'Wes Haddon didn't care about any of it' (the paragraph that introduces Wes); Wes 'didn't even turn his head' when Mr. Abernathy waved; he 'rode straight past the poles as if they were gravestones'; 'Proud, I thought. Too proud to look at the thing that's beating him'; in the storm 'He didn't say a word.' Pa is afraid of losing his work and home: 'Every pole they plant is a nail in our coffin,' and 'the company won't need the station, or the horses, or us.' Explains how the pieces add up to the inference.",
-      "ifNotYet": "Go back to unit R01, lesson 1 (Citing several pieces of evidence for an analysis). Ask one question about a chapter you both read, and have your child answer with a claim and three quotations from different pages, saying where each one is.",
+      "ifNotYet": "Go back to the unit 'Reading stories, plays and poems', lesson 1 (Citing several pieces of evidence for an analysis). Ask one question about a chapter you both read, and have your child answer with a claim and three quotations from different pages, saying where each one is.",
       "standards": [
         "RL.7.1",
         "RL.7.10"
@@ -297,7 +297,7 @@
       "id": "g7-ready-61",
       "prompt": "'What is a theme of The Last Mochila? Say it as a full sentence. How does the beginning set it up, the middle test it and the ending show it?' Then: 'Summarize the story in five sentences, with no opinions.'",
       "lookFor": "A full-sentence theme, such as 'An ending can also be the start of something new' or 'The changes we fear can turn out to help us.' Beginning: Pa sees the poles as 'a nail in our coffin' and Wes won't look at them. Middle: in the storm, the poles Wes feared bring him in alive. Ending: Wes admits his fear, takes a job riding the line and says 'a thing can be an ending and a road at the same time.' The summary gives the key events in order, in their own words, with no opinions or judgments.",
-      "ifNotYet": "Go back to unit R01, lesson 2 (How a theme develops over a story). After a story or a film, fill in three boxes together (beginning, middle, end) with what the main character believes in each one, then turn the change into a sentence about life.",
+      "ifNotYet": "Go back to the unit 'Reading stories, plays and poems', lesson 2 (How a theme develops over a story). After a story or a film, fill in three boxes together (beginning, middle, end) with what the main character believes in each one, then turn the change into a sentence about life.",
       "standards": [
         "RL.7.2"
       ]
@@ -306,7 +306,7 @@
       "id": "g7-ready-62",
       "prompt": "'How does the setting shape the characters and the plot? Think about the desert, the dust storm and the line of poles.' Then: 'How do the events change Wes in return? Cite evidence.'",
       "lookFor": "The lonely desert station depends on the Pony Express, so the wire threatens the family's whole living (Pa's fear). On the empty flats, the poles can't be ignored ('marching toward our station'). The dust storm makes the crisis: Smoke panics, so Nell has to calm her; Wes is blinded and lost ('The dust took the whole world'). The poles, set beside the trail, become the only landmark, which drives the turning point. The events change Wes from fearing the poles to trusting them, telling Nell the truth and taking a job riding beside them.",
-      "ifNotYet": "Go back to unit R01, lesson 3 (How setting, characters and plot shape each other). Play 'Change the setting': retell a favorite story in a different place or weather, and talk about what the characters would have to do differently.",
+      "ifNotYet": "Go back to the unit 'Reading stories, plays and poems', lesson 3 (How setting, characters and plot shape each other). Play 'Change the setting': retell a favorite story in a different place or weather, and talk about what the characters would have to do differently.",
       "standards": [
         "RL.7.3"
       ]
@@ -315,7 +315,7 @@
       "id": "g7-ready-63",
       "prompt": "'Pa says, Every pole they plant is a nail in our coffin. What does he mean?' Then: 'Nell says the poles were marching like a line of thin gray soldiers, and that Wes rode past them as if they were gravestones. What feelings do soldiers and gravestones give the poles? Why might the author use both?' Then: 'Why do the characters call the wire lightning?'",
       "lookFor": "Each new pole brings the end of the station, and the family's way of life, closer, like nails closing a coffin; it ties the wire to death. Soldiers: something orderly, advancing and unstoppable, maybe exciting to Nell. Gravestones: death, endings and grief, which is how Nell imagines Wes sees them. Together they show one thing seen as progress and as loss. Lightning means electricity and great speed: for Nell it is a wonder ('Lightning that could talk'); for Wes it is what replaces him ('when the mail goes by lightning').",
-      "ifNotYet": "Go back to unit R01, lesson 4 (Figurative language and the sounds of words). Collect comparisons from books and songs, and for each one ask 'What feeling does this word bring with it?'",
+      "ifNotYet": "Go back to the unit 'Reading stories, plays and poems', lesson 4 (Figurative language and the sounds of words). Collect comparisons from books and songs, and for each one ask 'What feeling does this word bring with it?'",
       "standards": [
         "RL.7.4"
       ]
@@ -324,7 +324,7 @@
       "id": "g7-ready-64",
       "prompt": "Give your child The Singing Wire. 'Read it aloud.' Then: 'Find the alliteration in lines 2 and 5, and two words that sound like what they name. What do the s sounds in line 2 make you hear or feel? How does the rhyme of the last two lines affect the ending?'",
       "lookFor": "Line 2: salt, sage, sun-cracked stone; line 5: gray and grim. Sound words: drummed and hummed. The s sounds hiss like wind and dry sand blowing across the desert. The hard g sounds make the poles feel cold and threatening. The rhyme of understand and hand clicks the poem shut, so the lesson sounds settled and calm, like a final answer.",
-      "ifNotYet": "Go back to unit R01, lesson 4 (Figurative language and the sounds of words). Read poems and song lyrics aloud, and underline repeated sounds in one color and rhymes in another.",
+      "ifNotYet": "Go back to the unit 'Reading stories, plays and poems', lesson 4 (Figurative language and the sounds of words). Read poems and song lyrics aloud, and underline repeated sounds in one color and rhymes in another.",
       "standards": [
         "RL.7.4"
       ]
@@ -333,7 +333,7 @@
       "id": "g7-ready-65",
       "prompt": "'This poem is a sonnet. Count its lines and work out its rhyme scheme with letters. How is it divided into parts? Where does it turn, and which word signals the turn? How does that shape help the poem say what it says?'",
       "lookFor": "14 lines, rhyming ABAB CDCD EFEF GG (flame and name, stone and alone; tall and all, hair and air; sun and one, away and way; understand and hand): three quatrains and a couplet. Quatrain 1: the glory of the riders. Quatrain 2: the wire arrives. The turn comes at line 9, signaled by But: the poles the speaker cursed guide him home. The couplet sums up the lesson. The form moves from the past, to the threat, to a surprise, to understanding, so the turn matches the speaker's change of heart, and the couplet's tight rhyme makes the ending feel final.",
-      "ifNotYet": "Go back to unit R01, lesson 5 (How form adds to meaning: soliloquy and sonnet). Copy a sonnet onto paper, draw a line after each quatrain, and give each part a one-line title before talking about the turn.",
+      "ifNotYet": "Go back to the unit 'Reading stories, plays and poems', lesson 5 (How form adds to meaning: soliloquy and sonnet). Copy a sonnet onto paper, draw a line after each quatrain, and give each part a one-line title before talking about the turn.",
       "standards": [
         "RL.7.5"
       ]
@@ -342,7 +342,7 @@
       "id": "g7-ready-66",
       "prompt": "'Part 1 is told by Nell and part 2 by Wes. How does each narrator see Wes riding past the poles? What does Nell misunderstand? What do you, the reader, know by the end that neither of them knew at the start?' Then: 'In the storm Nell sees something in Wes's face and can't read it. After part 2, what do you think it was? Find words that show each narrator's voice.'",
       "lookFor": "Nell sees pride and scorn ('Too proud to look at the thing that's beating him'). Wes was afraid ('I couldn't stand to look at them. Every new pole was one less day I'd be a rider'). Nell mistakes fear for pride; Nell is excited by the wire ('I wanted to see it'), while Wes dreads it. The reader knows both minds: Wes's fear, and that the poles saved him, which Nell learns only at the end. What Nell couldn't read was fear, of the storm and of losing the work Wes loves. Voices: Nell's lively details and quick judgments ('Proud, I thought'); Wes's plain, honest words, with a blunt short sentence now and then ('Not then.').",
-      "ifNotYet": "Go back to unit R01, lesson 6 (Contrasting points of view, on the page and on screen). Tell one family event from two people's points of view, then list what each person noticed, believed and got wrong.",
+      "ifNotYet": "Go back to the unit 'Reading stories, plays and poems', lesson 6 (Contrasting points of view, on the page and on screen). Tell one family event from two people's points of view, then list what each person noticed, believed and got wrong.",
       "standards": [
         "RL.7.6"
       ]
@@ -351,7 +351,7 @@
       "id": "g7-ready-67",
       "prompt": "Give your child The Storm Scene on Film. 'Compare this film plan with the storm scene in part 1. What can the film do with sound, light and the camera that the words can't? What does the written story do that the film can't? Shot 6 shows something part 1 doesn't. How does that change the scene for a viewer?'",
       "lookFor": "Film: the roaring wind with no music, then the single fiddle note, builds tension; the close-up of Smoke's eye shows terror at once; the swinging lantern makes Nell look small and alone; the low angle makes Wes tall, powerful and hard to read; slow motion makes his arrival dreamlike; the last shot pulls back to leave Nell alone in the storm. The story gives Nell's thoughts ('Proud, I thought') and Ma's song, which the film can only hint at. Shot 6 takes viewers into Wes's fear and the counting of poles, so they learn early what part 1 hides: the surprise of part 2 is lost, but viewers worry for Wes and see Nell is wrong.",
-      "ifNotYet": "Go back to unit R01, lesson 6 (Contrasting points of view, on the page and on screen). Watch a short scene from a film of a book you've read, with the sound off and then on, and talk about what the camera and the music add.",
+      "ifNotYet": "Go back to the unit 'Reading stories, plays and poems', lesson 6 (Contrasting points of view, on the page and on screen). Watch a short scene from a film of a book you've read, with the sound off and then on, and talk about what the camera and the music add.",
       "standards": [
         "RL.7.7"
       ]
@@ -360,7 +360,7 @@
       "id": "g7-ready-71",
       "prompt": "Give your child How the Wire Talked to read alone, with its headings and diagram. 'What are two central ideas of How the Wire Talked? How does the article build each one from section to section?' Then: 'Write an objective summary of the article in four or five sentences.'",
       "lookFor": "One: the telegraph worked by turning words into a code of electric pulses that relays could carry over long distances (built in Lightning in a Wire, A Code of Clicks and Relays). Two: the telegraph shrank distance and changed how people lived and did business, and its idea is still used (set up by the opening comparison with horses, built in Coast to Coast and paid off in A Smaller Country). A short summary that covers both ideas in their own words, with no opinions.",
-      "ifNotYet": "Go back to unit R02, lesson 2 (Two central ideas and an objective summary). Give each section a one-line title of your own, then group the titles into two central ideas, and cross out any opinion words in the summary.",
+      "ifNotYet": "Go back to the unit 'Reading to learn', lesson 2 (Two central ideas and an objective summary). Give each section a one-line title of your own, then group the titles into two central ideas, and cross out any opinion words in the summary.",
       "standards": [
         "RI.7.2"
       ]
@@ -369,7 +369,7 @@
       "id": "g7-ready-72",
       "prompt": "'How do people, events and ideas connect in How the Wire Talked? Explain how one idea led to an event, and how that event changed what people did.'",
       "lookFor": "Morse and Vail's idea, a code of short and long signals, led to the 1844 message and to telegraph lines. A problem (current fading over long wires) led to an idea (the relay), which made the line across the West possible. The event of October 24, 1861, the lines meeting, led to the Pony Express closing, to Field's message promising California's loyalty, and to new habits: newspapers printing far-away news, businesses checking prices the same day, and families writing short telegrams because every word cost money. Uses words such as because, led to and as a result.",
-      "ifNotYet": "Go back to unit R02, lesson 3 (How people, events and ideas interact). Draw a map of the article with boxes for people, events and ideas, and arrows labeled caused, inspired or changed.",
+      "ifNotYet": "Go back to the unit 'Reading to learn', lesson 3 (How people, events and ideas interact). Draw a map of the article with boxes for people, events and ideas, and arrows labeled caused, inspired or changed.",
       "standards": [
         "RI.7.3"
       ]
@@ -378,7 +378,7 @@
       "id": "g7-ready-73",
       "prompt": "'What does circuit mean in this article? The word relay is used for the Pony Express and for a telegraph. What does it mean each time, and what do the two meanings share?' Then: 'What does the author mean by A Smaller Country? Find two word choices that show how the author feels about the telegraph.'",
       "lookFor": "Circuit: a closed loop of wire that electric current flows around. Relay: for the Pony Express, passing the mail on to fresh horses and riders; in a telegraph, an electromagnet switch that passes the signal on with a fresh battery. Both pass something forward along a line. The country didn't shrink, but news crossed it so fast that distances felt small. The tone is admiring and curious: 'surprisingly simple', 'raced', 'The telegraph's simple idea is still at work.'",
-      "ifNotYet": "Go back to unit R02, lesson 4 (Word choice, meaning and tone). Keep a two-column list as you read: the word, and what it means here, adding a star to words with a special science meaning.",
+      "ifNotYet": "Go back to the unit 'Reading to learn', lesson 4 (Word choice, meaning and tone). Keep a two-column list as you read: the word, and what it means here, adding a star to words with a special science meaning.",
       "standards": [
         "RI.7.4"
       ]
@@ -387,7 +387,7 @@
       "id": "g7-ready-75",
       "prompt": "Perform Wires and Wonders for your child, with the sounds. Then: 'How does the radio version present the telegraph differently from the article? What does it leave out? What do the sounds, the voices and the pauses add? Which one helped you understand how a telegraph works, and which one will you remember?'",
       "lookFor": "The radio version tells it as a race and a story, horses against the wire, with sound effects, a friendly guest, repetition ('Minutes.', 'On, off.') and a link to the listener's own phone. It leaves out the diagram, how the electromagnet and spring work, the details of the code, Morse's 1844 message, Field's message and the changes to newspapers and business. The pause before 'Minutes' stresses how huge the change was. The article is better for understanding how it works step by step; the radio version is better for feeling and remembering the main idea.",
-      "ifNotYet": "Go back to unit R02, lesson 5 (How sections build the whole, in print and audio). Read a short news article, then listen to a news clip on the same story with your child, and list what each one includes and leaves out.",
+      "ifNotYet": "Go back to the unit 'Reading to learn', lesson 5 (How sections build the whole, in print and audio). Read a short news article, then listen to a news clip on the same story with your child, and list what each one includes and leaves out.",
       "standards": [
         "RI.7.7"
       ]
@@ -396,7 +396,7 @@
       "id": "g7-ready-77",
       "prompt": "Give your child A Costly Failure. 'Trace Ruth Calloway's argument: the claim, each reason and the evidence for it. Is the reasoning sound? Is the evidence relevant and sufficient? Find two places where the argument is weak.'",
       "lookFor": "Claim: the Pony Express was a failure. Reasons and evidence: it never paid (it lost money, and the company was sold off); it served only a few (the $5 price, mostly business mail); it was over quickly (eighteen months, beaten by the telegraph). Mostly relevant evidence. Weak spots: 'the telegraph would soon have carried the same news' is a guess, not evidence (in 1860 there was no telegraph across the country); 'Anyone who still calls it a success is simply in love with cowboy movies' attacks people instead of answering their reasons; it leaves out that the price later dropped to $1; it judges the Pony Express only as a business, so the evidence is not sufficient for 'failure' in every sense.",
-      "ifNotYet": "Go back to unit R02, lesson 6 (Point of view and judging an argument). Map an argument on paper, claim at the top and reasons and evidence below, and put a question mark beside any reason with no evidence.",
+      "ifNotYet": "Go back to the unit 'Reading to learn', lesson 6 (Point of view and judging an argument). Map an argument on paper, claim at the top and reasons and evidence below, and put a question mark beside any reason with no evidence.",
       "standards": [
         "RI.7.8"
       ]
@@ -405,7 +405,7 @@
       "id": "g7-ready-90",
       "prompt": "'Write an informative piece called How the Telegraph Worked and What It Changed, using the texts from English days 1 and 2. Introduce the topic and preview what's coming, organize it in sections with headings, use strategies such as definition, comparison and cause and effect, and add a diagram, table or chart where it helps.' This piece can take two days, and your child types it in item 100.",
       "lookFor": "An introduction that states the topic and previews the sections, with headings that match the preview. Organized with clear strategies: definition (circuit, relay), comparison (a relay of horses and a relay of magnets) and cause and effect (the wire meant the end of the Pony Express). A diagram or table that helps the reader understand, not just decorates.",
-      "ifNotYet": "Go back to unit W01, lesson 4 (Introducing, previewing and organizing an informative topic). Plan on sticky notes, one per section, and write the preview sentence from the notes in order.",
+      "ifNotYet": "Go back to the unit 'Argument and informative writing', lesson 4 (Introducing, previewing and organizing an informative topic). Plan on sticky notes, one per section, and write the preview sentence from the notes in order.",
       "standards": [
         "W.7.2.a"
       ]
@@ -414,7 +414,7 @@
       "id": "g7-ready-91",
       "prompt": "Read the informative piece together. 'Show me a fact, a definition, a concrete detail, a quotation and an example. Which words are the expert words for this topic, and where do you explain them for your reader?'",
       "lookFor": "All five kinds of evidence, each relevant to its section (for example the 1844 message, the definition of a circuit, the bar snapping up, a quotation from the article, the letter E as an example). Precise subject words such as circuit, electromagnet, sounder, relay and operator, each explained where it first appears; vague words like stuff or thing replaced.",
-      "ifNotYet": "Go back to unit W01, lesson 5 (Developing a topic with relevant evidence and precise language). Use a checklist of the five kinds of evidence while drafting, and circle every vague word to replace.",
+      "ifNotYet": "Go back to the unit 'Argument and informative writing', lesson 5 (Developing a topic with relevant evidence and precise language). Use a checklist of the five kinds of evidence while drafting, and circle every vague word to replace.",
       "standards": [
         "W.7.2.b",
         "W.7.2.d"
@@ -424,7 +424,7 @@
       "id": "g7-ready-92",
       "prompt": "'Point to transitions that link ideas inside a section and from one section to the next. What relationship does each one show? Then read me your conclusion.'",
       "lookFor": "Transitions that fit the relationship: sequence (first, then), cause and effect (as a result, because of this), comparison and contrast (similarly, unlike), example (for instance). A concluding section that touches every section, says why the topic matters, and adds no new facts and no opinion.",
-      "ifNotYet": "Go back to unit W01, lesson 6 (Transitions and conclusions in informative writing). Read only the first sentence of each paragraph aloud and ask whether a reader can follow the path from one to the next.",
+      "ifNotYet": "Go back to the unit 'Argument and informative writing', lesson 6 (Transitions and conclusions in informative writing). Read only the first sentence of each paragraph aloud and ask whether a reader can follow the path from one to the next.",
       "standards": [
         "W.7.2.c",
         "W.7.2.f"
@@ -434,7 +434,7 @@
       "id": "g7-ready-93",
       "prompt": "'Read me two paragraphs from your informative piece. Are they formal from the first sentence to the last? Find any slang, contractions, exaggeration or casual words, and fix them.'",
       "lookFor": "The piece stays formal throughout: no slang (super cool), text-speak or chatty openers, few or no contractions, precise words for casual ones, and an objective tone, with no opinions.",
-      "ifNotYet": "Go back to unit W01, lesson 7 (Establishing and keeping a formal style). Rewrite a text message between friends as a short report for a museum, and talk about each word you changed.",
+      "ifNotYet": "Go back to the unit 'Argument and informative writing', lesson 7 (Establishing and keeping a formal style). Rewrite a text message between friends as a short report for a museum, and talk about each word you changed.",
       "standards": [
         "W.7.1.d",
         "W.7.2.e"
@@ -444,7 +444,7 @@
       "id": "g7-ready-94",
       "prompt": "'Write a story, real or made up, about a message that has to get through: a letter, a text, a signal or a warning. Before you draft, plan the context (who, where, when, what the main character wants and fears), choose a point of view and a narrator, and plan events so each one grows from a choice or from something set up earlier.' This can be written ahead.",
       "lookFor": "A plan with the context and the character's want and fear. An opening that orients the reader and sets up the narrator and point of view on purpose. Events that unfold naturally and logically, each caused by a choice or by something already set up, not by luck out of nowhere.",
-      "ifNotYet": "Go back to unit W02, lesson 1 (Context, point of view and events that unfold naturally). Plan with a chain of 'because' boxes: each event box must say which earlier box caused it.",
+      "ifNotYet": "Go back to the unit 'Narrative writing and the writing process', lesson 1 (Context, point of view and events that unfold naturally). Plan with a chain of 'because' boxes: each event box must say which earlier box caused it.",
       "standards": [
         "W.7.3.a"
       ]
@@ -453,7 +453,7 @@
       "id": "g7-ready-95",
       "prompt": "Read the story together. 'Show me where dialogue shows who a character is, or what a character means but doesn't say. Where did you slow down for an important moment, and where did you speed past time that doesn't matter? Where does description show how a character reacts under pressure?'",
       "lookFor": "Dialogue that reveals character or meaning beneath the words. Pacing on purpose: an important moment stretched with detail and short sentences, unimportant time summed up in a line. Description of a character's actions and reactions under pressure, as Nell calming Smoke shows Nell's steadiness.",
-      "ifNotYet": "Go back to unit W02, lesson 2 (Dialogue, pacing and description that develop characters and events). Write one moment twice, once as a quick summary and once in slow motion, and read them aloud to compare.",
+      "ifNotYet": "Go back to the unit 'Narrative writing and the writing process', lesson 2 (Dialogue, pacing and description that develop characters and events). Write one moment twice, once as a quick summary and once in slow motion, and read them aloud to compare.",
       "standards": [
         "W.7.3.b"
       ]
@@ -462,7 +462,7 @@
       "id": "g7-ready-96",
       "prompt": "'Point to the words, phrases and clauses that move the reader through time or from one place to another, such as meanwhile, back at the station or two weeks later. Then read me your ending. What does the main character understand now?'",
       "lookFor": "A variety of transitions that show the order of events and signal shifts in time or setting (into or out of a flashback, forward in time, across to another place). A conclusion that follows from the events and reflects on them, showing what the character understands now, in the story's own words, as Wes's last line does.",
-      "ifNotYet": "Go back to unit W02, lesson 4 (Transitions across time and setting, and a conclusion that reflects). Keep a list of time and place transitions, and try ending a story with a character's thought instead of an event.",
+      "ifNotYet": "Go back to the unit 'Narrative writing and the writing process', lesson 4 (Transitions across time and setting, and a conclusion that reflects). Keep a list of time and place transitions, and try ending a story with a character's thought instead of an event.",
       "standards": [
         "W.7.3.c",
         "W.7.3.e"
@@ -472,7 +472,7 @@
       "id": "g7-ready-97",
       "prompt": "'Find three places in your story where you chose a precise word or used the senses. Find one filter phrase, such as I saw or I heard, and cut it so the reader experiences the moment directly.'",
       "lookFor": "Precise words chosen for meaning and feeling (galloped, not went fast), sensory details from more than one sense that matter in the moment, and a filter phrase rewritten (I heard the wind scream becomes The wind screamed).",
-      "ifNotYet": "Go back to unit W02, lesson 3 (Precise words, sensory language and writing routinely for many purposes). Do a five-minute senses write about one room, then swap each general word for a precise one.",
+      "ifNotYet": "Go back to the unit 'Narrative writing and the writing process', lesson 3 (Precise words, sensory language and writing routinely for many purposes). Do a five-minute senses write about one room, then swap each general word for a precise one.",
       "standards": [
         "W.7.3.d"
       ]
@@ -481,7 +481,7 @@
       "id": "g7-ready-100",
       "prompt": "Sit beside your child at a computer. 'Type and format your piece on the telegraph, with headings. Add a link to one source and cite it at the end.' Then add a comment or a suggestion in a shared document that you set up yourself and share only with family you choose. 'Answer my comment, accept or reject my suggestion, and show me the version history.'",
       "lookFor": "Types and formats the piece with headings and the diagram or table. Links to and cites at least one reliable source in a standard format. Uses comments and suggestions kindly, replies to feedback, and knows how to find an earlier version. Keeps private information, such as a home address, out of the document.",
-      "ifNotYet": "Go back to unit W02, lesson 6 (Publishing online, linking and citing sources, and writing with others). Write a short family newsletter together in a shared document, taking turns to comment on each other's parts.",
+      "ifNotYet": "Go back to the unit 'Narrative writing and the writing process', lesson 6 (Publishing online, linking and citing sources, and writing with others). Write a short family newsletter together in a shared document, taking turns to comment on each other's parts.",
       "standards": [
         "W.7.6"
       ]
@@ -490,7 +490,7 @@
       "id": "g7-ready-101",
       "prompt": "'Do a short research project on one question, such as How did the telegraph change the way newspapers reported news? or What happened to the Pony Express riders after it closed? Use at least three sources: texts from this check and at least one library book or reliable website we choose together. Then write two new questions your research raised.' This can be done ahead, over a few days.",
       "lookFor": "Answers the question by pulling facts together from several sources. Notices what the sources left open or what was surprising. Writes two new questions that are related and focused enough for a short project, and can explain which one is worth doing next.",
-      "ifNotYet": "Go back to unit W03, lesson 1 (Researching a question and asking the next ones). Write the question in the middle of a page and add a branch for each source; after reading, add a different-colored branch for each new question.",
+      "ifNotYet": "Go back to the unit 'Research, discussion and presentation', lesson 1 (Researching a question and asking the next ones). Write the question in the middle of a page and add a branch for each source; after reading, add a different-colored branch for each new question.",
       "standards": [
         "W.7.7"
       ]
@@ -499,7 +499,7 @@
       "id": "g7-ready-102",
       "prompt": "'Show me how you searched for your project. What search words did you use, and which worked best? How did you decide whether each source was credible and accurate? Read me one place where you quoted and one where you paraphrased. Show me your list of sources.'",
       "lookFor": "Specific, effective search words (Pony Express riders after 1861, not horse mail). Judges credibility (who wrote it, why and when) and accuracy (do the facts match other good sources). Quotes exactly with quotation marks and paraphrases in their own words and sentence structure, without plagiarizing. A source list in a standard format such as MLA, with in-text citations.",
-      "ifNotYet": "Go back to unit W03, lesson 2 (Searching, judging accuracy and citing sources). Search for one fact together, open three results, and rate each one for who wrote it, why and when.",
+      "ifNotYet": "Go back to the unit 'Research, discussion and presentation', lesson 2 (Searching, judging accuracy and citing sources). Search for one fact together, open three results, and rate each one for who wrote it, why and when.",
       "standards": [
         "W.7.8"
       ]
@@ -508,7 +508,7 @@
       "id": "g7-ready-103",
       "prompt": "Give your child The Pony Express: Eighteen Months on the Trail to read first. 'Write an analysis of one or two paragraphs comparing The Last Mochila with The Pony Express: Eighteen Months on the Trail. Show what the story gets right, what it invents and where it changes history, explain why a writer of fiction might make those choices, and support every point with exact evidence from both texts.'",
       "lookFor": "A clear claim about how the story uses history. Points about what is kept, invented and changed (such as the advertisement), each supported by quotations or close references from both texts. An explanation of why a fiction writer might make each choice.",
-      "ifNotYet": "Go back to unit W03, lesson 3 (Comparing historical fiction with history). Fill in a three-column chart (kept, changed, invented) with a quotation in each box before writing.",
+      "ifNotYet": "Go back to the unit 'Research, discussion and presentation', lesson 3 (Comparing historical fiction with history). Fill in a three-column chart (kept, changed, invented) with a quotation in each box before writing.",
       "standards": [
         "W.7.9.a",
         "RL.7.9"
@@ -518,7 +518,7 @@
       "id": "g7-ready-106",
       "prompt": "A day before you talk about whether the Pony Express was a success, ask your child to read A Bridge Across a Continent, reread A Costly Failure and the history account, mark evidence for both sides, look up one more fact from a reliable outside source, and write one question to ask. When you start: 'What did you find? Use your notes.'",
       "lookFor": "Comes prepared, with marked evidence on both sides, one outside fact with its source, and a question. Refers to the notes and the texts during the talk to probe the ideas, not just to state an opinion.",
-      "ifNotYet": "Go back to unit W03, lesson 5 (Preparing for discussion and tracking goals). Use a prep sheet before family talks: evidence for, evidence against, one outside fact, one question.",
+      "ifNotYet": "Go back to the unit 'Research, discussion and presentation', lesson 5 (Preparing for discussion and tracking goals). Use a prep sheet before family talks: evidence for, evidence against, one outside fact, one question.",
       "standards": [
         "SL.7.1.a"
       ]
@@ -527,7 +527,7 @@
       "id": "g7-ready-107",
       "prompt": "Before the talk, agree on a few rules together, set a goal with a time limit (for example, in 15 minutes, name the two strongest reasons on each side), and choose roles, such as leader, timekeeper and note taker. Watch during the whole check too: does your child listen, take turns and respect a different view?",
       "lookFor": "Helps set fair rules, a specific goal and a deadline, takes on a role and does it, and checks progress partway ('We have 5 minutes left and one reason for each side'). Listens, takes turns and disagrees respectfully throughout the check.",
-      "ifNotYet": "Go back to unit W03, lesson 5 (Preparing for discussion and tracking goals). Run a short family meeting each week with a written goal, a timekeeper and a note taker, taking turns in each role.",
+      "ifNotYet": "Go back to the unit 'Research, discussion and presentation', lesson 5 (Preparing for discussion and tracking goals). Run a short family meeting each week with a written goal, a timekeeper and a note taker, taking turns in each role.",
       "standards": [
         "SL.7.1.b"
       ]
@@ -536,7 +536,7 @@
       "id": "g7-ready-108",
       "prompt": "Keep talking. Make a vague claim ('It just wasn't worth it') and later wander off topic ('Speaking of horses, did you know...'). Then share something new: 'The history account says the price dropped to $1 later on. Does that change anything?' Keep going for at least five turns each.",
       "lookFor": "Asks questions that draw out more ('What do you mean by worth it? Worth it to whom?'), responds with relevant observations, and brings the talk back to the question. Acknowledges the new information ('I hadn't thought about that') and either changes their view or explains why the evidence doesn't change it.",
-      "ifNotYet": "Go back to unit W03, lesson 6 (Moving a discussion forward and analyzing media). Practice sentence starters in family talks: 'Can you say more about...', 'That connects to...', 'Let's get back to...', 'You've changed my mind about...'.",
+      "ifNotYet": "Go back to the unit 'Research, discussion and presentation', lesson 6 (Moving a discussion forward and analyzing media). Practice sentence starters in family talks: 'Can you say more about...', 'That connects to...', 'Let's get back to...', 'You've changed my mind about...'.",
       "standards": [
         "SL.7.1.c",
         "SL.7.1.d"
@@ -546,7 +546,7 @@
       "id": "g7-ready-109",
       "prompt": "Perform Wires and Wonders again, then put the table News Across the Country and the telegraph diagram in front of your child. 'What is the main idea of each one: the radio program, the table and the diagram? How does each format make the topic clearer? What do the numbers in the table prove, and what don't they prove?'",
       "lookFor": "Radio: the wire beat the horses because simple on and off signals travel in minutes; sound and voice make it memorable. Table: the time dropped from about 25 days to about 10 to minutes; numbers make the difference exact and easy to compare. Diagram: how the key, battery, relay and sounder connect; it shows how it works. The numbers prove speed only; they don't show cost, how many people could use each way, how reliable it was, or whether the Pony Express was a success.",
-      "ifNotYet": "Go back to unit W03, lesson 6 (Moving a discussion forward and analyzing media). Look at a chart or graph in the news together and ask 'What does this show? What doesn't it show?'",
+      "ifNotYet": "Go back to the unit 'Research, discussion and presentation', lesson 6 (Moving a discussion forward and analyzing media). Look at a chart or graph in the news together and ask 'What does this show? What doesn't it show?'",
       "standards": [
         "SL.7.2"
       ]
@@ -555,7 +555,7 @@
       "id": "g7-ready-110",
       "prompt": "Give this short speech while your child listens: 'Our school should stop teaching cursive handwriting. First, almost all writing today is typed. A survey of 200 people at a technology conference found that 9 out of 10 rarely write by hand. Second, the hours spent on cursive could go to coding, which every job in the future will need. Third, my cousin never learned cursive and is doing great in high school. In the end, it's simple: either we keep living in the past, or we teach kids what they need for the future.' Then: 'What is my claim? What are my reasons? Is my reasoning sound, and is my evidence relevant and sufficient?'",
       "lookFor": "Claim: stop teaching cursive. Reasons: most writing is typed; the time could go to coding; the cousin is fine. Weak spots: the survey asked only people at a technology conference, who are not like everyone (a biased sample); 'every job in the future will need' coding has no evidence; one cousin is a single example, not enough; the ending offers only two choices when there are others. Some evidence is relevant (typing is common) but not sufficient.",
-      "ifNotYet": "Go back to unit W03, lesson 4 (Judging reasoning and evidence in arguments). Listen to ads together and say 'claim, reason, evidence' aloud, and name any flaw you hear.",
+      "ifNotYet": "Go back to the unit 'Research, discussion and presentation', lesson 4 (Judging reasoning and evidence in arguments). Listen to ads together and say 'claim, reason, evidence' aloud, and name any flaw you hear.",
       "standards": [
         "SL.7.3"
       ]
@@ -564,7 +564,7 @@
       "id": "g7-ready-111",
       "prompt": "'Give me a 3-minute talk, as if I were your class: your side of our talk about whether the Pony Express was a success, or the findings of your research project. Use note cards, not your full writing.'",
       "lookFor": "States the claim or main finding early, then presents reasons and evidence in a focused, logical order, with pertinent facts and examples and nothing off the point. Stresses key points with a signal phrase, a pause or repetition. Good eye contact, enough volume and clear pronunciation.",
-      "ifNotYet": "Go back to unit W03, lesson 7 (Presenting findings with emphasis, media and formal English). Practice short talks from three note cards (claim, best evidence, conclusion), and record one to watch together.",
+      "ifNotYet": "Go back to the unit 'Research, discussion and presentation', lesson 7 (Presenting findings with emphasis, media and formal English). Practice short talks from three note cards (claim, best evidence, conclusion), and record one to watch together.",
       "standards": [
         "SL.7.4"
       ]
@@ -573,7 +573,7 @@
       "id": "g7-ready-112",
       "prompt": "'Add a visual display or other media to your talk that makes your claim or findings clearer: for example a sketch map of the route, the table turned into a bar graph, a timeline, or clicks you record yourself on a voice recorder that works without the internet. Show me exactly when you would use it and what it makes clearer.'",
       "lookFor": "Chooses media that clarify a claim or emphasize a key point (for example a bar graph showing 25 days against 10), not decoration. Uses it at the right moment and explains what it adds.",
-      "ifNotYet": "Go back to unit W03, lesson 7 (Presenting findings with emphasis, media and formal English). Before a talk, ask 'What could your listener see or hear that would make your point clearer?' and add just one thing.",
+      "ifNotYet": "Go back to the unit 'Research, discussion and presentation', lesson 7 (Presenting findings with emphasis, media and formal English). Before a talk, ask 'What could your listener see or hear that would make your point clearer?' and add just one thing.",
       "standards": [
         "SL.7.5"
       ]
@@ -582,7 +582,7 @@
       "id": "g7-ready-113",
       "prompt": "'Tell me about the storm in The Last Mochila the way you'd tell a friend on the phone.' Then: 'Now tell it as a guide giving a talk at a history museum.' Then: 'When is formal English the right choice, and when isn't it?'",
       "lookFor": "The friend version is relaxed and natural; the museum version uses formal English, complete sentences, precise words and no slang. Knows that formal English fits presentations, interviews and talking to adults you don't know, and that casual speech fits friends and family.",
-      "ifNotYet": "Go back to unit W03, lesson 7 (Presenting findings with emphasis, media and formal English). Play 'Who's listening?': tell the same news to a friend, a grandparent and a news audience.",
+      "ifNotYet": "Go back to the unit 'Research, discussion and presentation', lesson 7 (Presenting findings with emphasis, media and formal English). Play 'Who's listening?': tell the same news to a friend, a grandparent and a news audience.",
       "standards": [
         "SL.7.6"
       ]
@@ -591,7 +591,7 @@
       "id": "g7-ready-114",
       "prompt": "Write: When the dust storm hit, the gray mare that Pa had bought in the spring reared against the rails of the corral. 'Find the clauses and the phrases. Which clause is independent and which are dependent? What job does each one do in this sentence?'",
       "lookFor": "Independent clause: the gray mare ... reared against the rails of the corral. When the dust storm hit: dependent clause working as an adverb (tells when). that Pa had bought in the spring: dependent clause working as an adjective (tells which mare). in the spring: phrase working as an adverb (tells when Pa bought). against the rails: phrase working as an adverb (tells where the mare reared). of the corral: phrase working as an adjective (tells which rails).",
-      "ifNotYet": "Go back to Grade 7 unit L01, lesson 1 (Phrases and clauses and the jobs they do). Cover each group of words in a sentence from a book and ask 'Does it have its own subject and verb? What question does it answer?'",
+      "ifNotYet": "Go back to the Grade 7 unit 'Grammar and punctuation', lesson 1 (Phrases and clauses and the jobs they do). Cover each group of words in a sentence from a book and ask 'Does it have its own subject and verb? What question does it answer?'",
       "standards": [
         "L.7.1.a"
       ]
@@ -600,7 +600,7 @@
       "id": "g7-ready-115",
       "prompt": "Write: The wire was finished. The Pony Express closed. The riders needed new work. 'Join these to make one compound sentence, one complex sentence and one compound-complex sentence. Which one shows most clearly that the wire caused the closing?'",
       "lookFor": "Compound: The wire was finished, and the Pony Express closed. Complex: Because the wire was finished, the Pony Express closed. Compound-complex: When the wire was finished, the Pony Express closed, and the riders needed new work. The complex sentence with because shows the cause most clearly. Names each type by counting independent and dependent clauses.",
-      "ifNotYet": "Go back to unit L01, lesson 2 (Simple, compound, complex and compound-complex sentences). Take three short sentences from a book and combine them in as many ways as you can, then choose the one that shows the relationship best.",
+      "ifNotYet": "Go back to the unit 'Grammar and punctuation', lesson 2 (Simple, compound, complex and compound-complex sentences). Take three short sentences from a book and combine them in as many ways as you can, then choose the one that shows the relationship best.",
       "standards": [
         "L.7.1.b"
       ]
@@ -609,7 +609,7 @@
       "id": "g7-ready-116",
       "prompt": "Write: Galloping through the storm, the poles guided Wes to Willow Bend. Mr. Abernathy tapped out Nell's name on the brass key wearing a battered hat. The rider carried letters to California written on thin paper. 'What's wrong with each sentence? Fix it.'",
       "lookFor": "The poles weren't galloping (a dangling modifier): Galloping through the storm, Wes followed the poles to Willow Bend. The key wasn't wearing a hat (misplaced): Wearing a battered hat, Mr. Abernathy tapped out Nell's name on the brass key. California wasn't written on paper (misplaced): The rider carried letters written on thin paper to California.",
-      "ifNotYet": "Go back to unit L01, lesson 3 (Misplaced and dangling modifiers). Draw the silly picture each wrong sentence makes, then move the words so they sit next to what they describe.",
+      "ifNotYet": "Go back to the unit 'Grammar and punctuation', lesson 3 (Misplaced and dangling modifiers). Draw the silly picture each wrong sentence makes, then move the words so they sit next to what they describe.",
       "standards": [
         "L.7.1.c"
       ]
@@ -618,7 +618,7 @@
       "id": "g7-ready-117",
       "prompt": "Say these sentences and have your child write them: It was a long, lonely ride. Smoke was a nervous gray mare. The poles stood in a straight, endless line. Wes wore a battered leather hat. Then: 'Explain why some of these need a comma between the adjectives and some don't.'",
       "lookFor": "Commas in long, lonely and straight, endless; none in nervous gray mare or battered leather hat. Explains with the two tests: the order can be switched and and fits between coordinate adjectives (lonely and long), but not cumulative ones (gray nervous mare and leather battered hat sound wrong).",
-      "ifNotYet": "Go back to unit L01, lesson 4 (Commas between coordinate adjectives). Test pairs of adjectives from a book by switching their order and putting and between them.",
+      "ifNotYet": "Go back to the unit 'Grammar and punctuation', lesson 4 (Commas between coordinate adjectives). Test pairs of adjectives from a book by switching their order and putting and between them.",
       "standards": [
         "L.7.2.a"
       ]
@@ -627,7 +627,7 @@
       "id": "g7-ready-119",
       "prompt": "Write: Due to the fact that the dust storm was really very thick, Wes basically made a decision to follow the poles in order to get back to the trail again. 'Make this sentence precise and concise. What did you cut, and why?'",
       "lookFor": "Something like: Because the dust storm was so thick, Wes decided to follow the poles back to the trail. Cuts the filler (due to the fact that, in order to), the empty words (really, very, basically), the buried verb (made a decision becomes decided) and the repetition (back ... again).",
-      "ifNotYet": "Go back to unit L01, lesson 6 (Precise and concise: cutting wordiness and redundancy). Play a word-budget game: rewrite a long sentence in half the words without losing any meaning.",
+      "ifNotYet": "Go back to the unit 'Grammar and punctuation', lesson 6 (Precise and concise: cutting wordiness and redundancy). Play a word-budget game: rewrite a long sentence in half the words without losing any meaning.",
       "standards": [
         "L.7.3.a"
       ]
@@ -636,7 +636,7 @@
       "id": "g7-ready-120",
       "prompt": "Write: At first the station looked desolate; however, inside the hut it was warm and full of voices. The operators had to be meticulous, because a single missed click could turn a message into nonsense. Wes was intrepid, riding alone through storms that kept everyone else indoors. 'What do desolate, meticulous and intrepid mean? Which clue helped each time?'",
       "lookFor": "Desolate: empty, bleak and lonely (however signals the opposite, warm and full of voices). Meticulous: extremely careful about small details (because a single missed click could ruin a message). Intrepid: fearless (riding alone through storms that kept everyone else indoors). Also uses each word's position: all three describe someone or something.",
-      "ifNotYet": "Go back to Grade 7 unit L02, lesson 1 (Context clues for words and phrases). When you meet a new word, cover it, read the whole sentence and the next one, and guess a word that could fit before uncovering it.",
+      "ifNotYet": "Go back to the Grade 7 unit 'Word meanings', lesson 1 (Context clues for words and phrases). When you meet a new word, cover it, read the whole sentence and the next one, and guess a word that could fit before uncovering it.",
       "standards": [
         "L.7.4.a"
       ]
@@ -645,7 +645,7 @@
       "id": "g7-ready-121",
       "prompt": "Write: telegraph, transmit, interrupt, synchronize, chronological, dictation. 'What do tele, graph, trans, mit, inter, rupt, syn, chron and dict mean? Use them to explain each word.' Then write belligerent, bellicose and rebel. 'What root do these share, and what does it mean?'",
       "lookFor": "tele far, graph write: a machine for writing from far away. trans across, mit send: send across. inter between, rupt break: break in between. syn together, chron time: make things happen at the same time. chron time: in time order. dict say: words said aloud to be written down. The root bell means war: belligerent (ready to fight), bellicose (warlike), rebel (someone who fights against those in charge).",
-      "ifNotYet": "Go back to unit L02, lesson 2 (Greek and Latin roots and affixes). Make a root web for one root a week (graph: autograph, paragraph, photograph) and check each meaning in a dictionary.",
+      "ifNotYet": "Go back to the unit 'Word meanings', lesson 2 (Greek and Latin roots and affixes). Make a root web for one root a week (graph: autograph, paragraph, photograph) and check each meaning in a dictionary.",
       "standards": [
         "L.7.4.b"
       ]
@@ -654,7 +654,7 @@
       "id": "g7-ready-122",
       "prompt": "Give your child a dictionary and a thesaurus (print or online). 'Look up conduct. How is it said as a noun, and as a verb? Which meaning fits this sentence: Copper wire conducts electricity well?' Then: 'Use the glossary of a science book, or a science dictionary, to check the meaning of circuit.' Then: 'Use the thesaurus to find a more precise word than brave for Wes riding into the storm.'",
       "lookFor": "Noun: KON-dukt (the way someone behaves); verb: kun-DUKT (to lead, or to let heat or electricity pass through). In the sentence it is a verb meaning lets electricity pass through. Circuit: a complete path that electric current flows around. Chooses a precise synonym, such as daring or fearless, and can say why it fits better than one with the wrong shade, such as reckless.",
-      "ifNotYet": "Go back to unit L02, lesson 3 (Choosing and using references). Look up one word a day together and read the whole entry aloud: the respelling, the part of speech and every meaning.",
+      "ifNotYet": "Go back to the unit 'Word meanings', lesson 3 (Choosing and using references). Look up one word a day together and read the whole entry aloud: the respelling, the part of speech and every meaning.",
       "standards": [
         "L.7.4.c"
       ]
@@ -663,7 +663,7 @@
       "id": "g7-ready-123",
       "prompt": "Write: Once the wire reached California, the Pony Express was obsolete. 'Make a first guess at what obsolete means. How sure are you? Test your guess in the sentence, then check it in a dictionary.' Then: 'Find cantinas in the history account. What does it mean there? Check it in a dictionary.'",
       "lookFor": "A first guess such as 'no longer needed', with a rating of how sure. Tests it by putting the guess in place of the word, then checks a dictionary: no longer used because something newer has replaced it. Cantinas: the four pockets of the mochila, which the history account itself explains. A dictionary may also list another meaning, such as a small bar, and your child chooses the one that fits.",
-      "ifNotYet": "Go back to unit L02, lesson 4 (Testing a first guess and building academic vocabulary). Keep a guess-and-check chart: the word, your guess, how sure you are, and the real meaning.",
+      "ifNotYet": "Go back to the unit 'Word meanings', lesson 4 (Testing a first guess and building academic vocabulary). Keep a guess-and-check chart: the word, your guess, how sure you are, and the real meaning.",
       "standards": [
         "L.7.4.d"
       ]
@@ -672,7 +672,7 @@
       "id": "g7-ready-124",
       "prompt": "Write: For the riders, the race against the wire was a David and Goliath contest, except that Goliath won. Stringing wire across hundreds of miles of desert in a few months was a Herculean task. Speed was the great strength of the Pony Express, but its cost was its Achilles' heel. Once people could send news in minutes, there was no closing Pandora's box. 'What story does each one refer to, and what does it mean here?'",
       "lookFor": "David and Goliath: a small shepherd beats a giant; here the small side, the riders, lost to the huge new technology. Herculean: like the huge labors of Hercules, a task needing enormous strength and effort. Achilles' heel: the one weak spot of a great hero; cost was the weakness that brought it down. Pandora's box: once opened, its troubles couldn't be put back; once people had fast news, they would never go back to waiting.",
-      "ifNotYet": "Go back to unit L02, lesson 5 (Allusions and other figures of speech). Read short versions of Greek myths and Bible stories together, and collect allusions you hear in sports news or films.",
+      "ifNotYet": "Go back to the unit 'Word meanings', lesson 5 (Allusions and other figures of speech). Read short versions of Greek myths and Bible stories together, and collect allusions you hear in sports news or films.",
       "standards": [
         "L.7.5.a"
       ]
@@ -681,7 +681,7 @@
       "id": "g7-ready-125",
       "prompt": "'Finish each one and say how the words are related: Hoofbeat is to horse as click is to ___. Swift is to sluggish as fresh is to ___. Mochila is to letters as wire is to ___.' Then write: When the wire was finished, the old way was defunct, as dead as last year's news. 'What does defunct mean? Which nearby word helped?'",
       "lookFor": "Sounder or telegraph (a sound and what makes it). Weary, exhausted or stale (opposites). Messages or signals (what each one carries). Defunct: no longer existing or working; the synonym dead nearby helped.",
-      "ifNotYet": "Go back to unit L02, lesson 6 (Synonyms, antonyms and analogies). Make up analogies at dinner and have the other person name the relationship before finishing them.",
+      "ifNotYet": "Go back to the unit 'Word meanings', lesson 6 (Synonyms, antonyms and analogies). Make up analogies at dinner and have the other person name the relationship before finishing them.",
       "standards": [
         "L.7.5.b"
       ]
@@ -690,7 +690,7 @@
       "id": "g7-ready-126",
       "prompt": "'Nell calls Wes proud. Put these words in order from most negative to most positive: arrogant, proud, dignified, conceited, self-respecting.' Then: 'Which word fits what Nell thought of Wes in part 1? Which fits what Nell learns at the end?'",
       "lookFor": "Something like conceited, arrogant, proud, self-respecting, dignified, with conceited and arrogant clearly negative and self-respecting and dignified clearly positive; other orders are fine if your child explains them. Part 1: arrogant or proud. At the end Nell learns Wes wasn't proud at all but afraid, so none of the words fits, or a kinder one such as self-respecting.",
-      "ifNotYet": "Go back to unit L02, lesson 7 (Connotations: shades of meaning). Line up word cards with similar meanings (skinny, slim, slender, scrawny) from negative to positive and argue about the order.",
+      "ifNotYet": "Go back to the unit 'Word meanings', lesson 7 (Connotations: shades of meaning). Line up word cards with similar meanings (skinny, slim, slender, scrawny) from negative to positive and argue about the order.",
       "standards": [
         "L.7.5.c"
       ]
@@ -699,7 +699,7 @@
       "id": "g7-ready-127",
       "prompt": "'Use each of these words in a sentence about the texts: transmit, consequence, significant, factor, rely.' Then: 'Which new words from this check will you add to your own word list, and why?'",
       "lookFor": "Correct sentences, such as: A telegraph key transmits pulses of current. One consequence of the telegraph was the end of the Pony Express. The relay was a significant invention. Cost was a factor in the Pony Express closing. Many families relied on news from the East. Chooses new words to collect on their own, such as circuit, obsolete or meticulous, and says why they matter.",
-      "ifNotYet": "Go back to unit L02, lesson 4 (Testing a first guess and building academic vocabulary). Keep a vocabulary notebook for words that come up in more than one subject, with a sentence of your child's own for each.",
+      "ifNotYet": "Go back to the unit 'Word meanings', lesson 4 (Testing a first guess and building academic vocabulary). Keep a vocabulary notebook for words that come up in more than one subject, with a sentence of your child's own for each.",
       "standards": [
         "L.7.6"
       ]
@@ -708,7 +708,7 @@
       "id": "g7-ready-139",
       "prompt": "Give your child Morse Code Today. They read it alone, using the headings, with help on at most two words. 'Why do many radio operators choose Morse code when signals are faint? Quote the words that tell you.' Then: 'Why was SOS chosen? Quote the text.'",
       "lookFor": "'From long experience with weak signals, radio operators judge that a simple on and off tone can often be understood when a voice would be lost in static.' And: 'The pattern was chosen because it is simple to send and hard to mistake for anything else.' Word for word.",
-      "ifNotYet": "Go back to unit R03, lesson 1 (Evidence and conclusions in a science article). After reading a science article together, ask one question it answers and have your child put a finger on the exact words before answering.",
+      "ifNotYet": "Go back to the unit 'Reading science and technical texts', lesson 1 (Evidence and conclusions in a science article). After reading a science article together, ask one question it answers and have your child put a finger on the exact words before answering.",
       "standards": [
         "RST.6-8.1",
         "RST.6-8.10"
@@ -718,7 +718,7 @@
       "id": "g7-ready-140",
       "prompt": "'What is the central idea of Morse Code Today? Summarize the article in three or four sentences, with nothing you knew before and no opinions.'",
       "lookFor": "Central idea: Morse code outlived the telegraph and is still used today. A summary covers the move to radio, SOS and the switch to satellites by 1999, today's uses (amateur radio, airplane beacons, phones, faint signals) and the unknown future, in their own words, with no opinions and nothing from outside the text.",
-      "ifNotYet": "Go back to unit R03, lesson 1 (Evidence and conclusions in a science article). Write one sentence for each heading of a science article, find the sentence that holds them together, and cross out anything the text didn't say.",
+      "ifNotYet": "Go back to the unit 'Reading science and technical texts', lesson 1 (Evidence and conclusions in a science article). Write one sentence for each heading of a science article, find the sentence that holds them together, and cross out anything the text didn't say.",
       "standards": [
         "RST.6-8.2"
       ]
@@ -727,7 +727,7 @@
       "id": "g7-ready-141",
       "prompt": "'Morse Code Today has four sections. What does each one add to the whole? Why does Calling for Help come before Still on the Air?'",
       "lookFor": "From Wires to Radio shows how the code moved from wires to radio; Calling for Help gives its most famous job and how it ended at sea; Still on the Air shows that it is still used; What Comes Next? looks ahead. Calling for Help comes first because the article goes in time order, and Still on the Air answers the question it raises: if ships stopped, is Morse code gone?",
-      "ifNotYet": "Go back to unit R03, lesson 4 (How sections build the whole, and why). Cut a science article into its sections, mix them up, put them back in order and say what each section adds.",
+      "ifNotYet": "Go back to the unit 'Reading science and technical texts', lesson 4 (How sections build the whole, and why). Cut a science article into its sections, mix them up, put them back in order and say what each section adds.",
       "standards": [
         "RST.6-8.5"
       ]
@@ -736,7 +736,7 @@
       "id": "g7-ready-142",
       "prompt": "Read these aloud. 'Fact, reasoned judgment or speculation? (a) by 1999, ships had switched to a new system that calls for help through satellites (b) radio operators judge that a simple on and off tone can often be understood when a voice would be lost in static (c) Perhaps Morse code will still be heard on the radio a hundred years from now. How do you know?'",
       "lookFor": "(a) Fact: something that happened and can be checked. (b) Reasoned judgment: a conclusion drawn from long experience with weak signals. (c) Speculation: perhaps, and the text adds 'No one can say for sure.'",
-      "ifNotYet": "Go back to unit R03, lesson 6 (Facts, reasoned judgment and speculation). Read science news together and sort each claim: measured or observed, concluded from research, or a guess. Ask what each judgment is based on.",
+      "ifNotYet": "Go back to the unit 'Reading science and technical texts', lesson 6 (Facts, reasoned judgment and speculation). Read science news together and sort each claim: measured or observed, concluded from research, or a guess. Ask what each judgment is based on.",
       "standards": [
         "RST.6-8.8"
       ]
@@ -745,7 +745,7 @@
       "id": "g7-ready-143",
       "prompt": "Hand your child Tap It Out, with you as the receiver. 'Follow the procedure exactly, all 8 steps.'",
       "lookFor": "Reads every step before starting; keeps the messages hidden; hums 1 beat for a dot and 3 for a dash, with rests of 1, 3 and 7 beats; times each try to the nearest second; does each message three times and finds the averages. Stops to ask rather than guessing.",
-      "ifNotYet": "Go back to unit R03, lesson 2 (Following a procedure exactly). Before any recipe, kit or experiment, box every amount and time, then read each step aloud right before doing it.",
+      "ifNotYet": "Go back to the unit 'Reading science and technical texts', lesson 2 (Following a procedure exactly). Before any recipe, kit or experiment, box every amount and time, then read each step aloud right before doing it.",
       "standards": [
         "RST.6-8.3"
       ]
@@ -754,7 +754,7 @@
       "id": "g7-ready-144",
       "prompt": "'In Tap It Out, what do the symbols . and - stand for? What is a beat, and how many beats long is a dash?' Then: 'In Morse Code Today, what does amateur mean in amateur radio operators? How is that different from calling someone an amateur at a sport?'",
       "lookFor": ". is a dot and - is a dash. A beat is one steady count, the unit of time for the code; a dash is 3 beats long. Amateur here means people who run radio stations as a hobby, not for pay, which the text explains right after the word; it does not mean they lack skill.",
-      "ifNotYet": "Go back to unit R03, lesson 3 (Symbols, units and key terms). Keep a decoder chart (symbol or term, what it stands for, what it means here, my clue) for the next science text or label you read.",
+      "ifNotYet": "Go back to the unit 'Reading science and technical texts', lesson 3 (Symbols, units and key terms). Keep a decoder chart (symbol or term, what it stands for, what it means here, my clue) for the next science text or label you read.",
       "standards": [
         "RST.6-8.4"
       ]
@@ -763,7 +763,7 @@
       "id": "g7-ready-145",
       "prompt": "'Why is Tap It Out written as numbered steps with a chart, while Morse Code Today is written in paragraphs? What is each one for?' Then: 'Why does Morse Code Today explain why SOS was chosen?'",
       "lookFor": "Tap It Out describes a procedure so that a reader can do it and repeat it exactly, step by step, with the chart to look things up. Morse Code Today explains and discusses the code's history and uses so that a reader understands them. Explaining why SOS was chosen shows that a danger signal must be easy to send and hard to mistake, not just a set of letters.",
-      "ifNotYet": "Go back to unit R03, lesson 4 (How sections build the whole, and why). For each part of a science text or manual, finish the sentence 'The author explains, describes or discusses this so that readers can...'",
+      "ifNotYet": "Go back to the unit 'Reading science and technical texts', lesson 4 (How sections build the whole, and why). For each part of a science text or manual, finish the sentence 'The author explains, describes or discusses this so that readers can...'",
       "standards": [
         "RST.6-8.6"
       ]
@@ -772,7 +772,7 @@
       "id": "g7-ready-146",
       "prompt": "'Compare what your Tap It Out times showed with what A Code of Clicks says. What did the simulation show you that the article only tells? What does the article tell you that the simulation could not?'",
       "lookFor": "Simulation: JOB QUIZ took much longer than EAT TEA though it has only one more letter (89 beats against 37), so messages with common letters really are faster to send, which backs up the article's point about E. Article only: Morse and Vail made the code, the 1844 message, and skilled operators hearing whole words. Notes one way the simulation differs from a real telegraph, such as humming instead of clicks.",
-      "ifNotYet": "Go back to unit R03, lesson 7 (Experiment and text on the same topic). After a simple experiment or a science video, fill in a three-column chart (only the experiment, both, only the text) with a text on the same topic.",
+      "ifNotYet": "Go back to the unit 'Reading science and technical texts', lesson 7 (Experiment and text on the same topic). After a simple experiment or a science video, fill in a three-column chart (only the experiment, both, only the text) with a text on the same topic.",
       "standards": [
         "RST.6-8.9"
       ]
@@ -781,7 +781,7 @@
       "id": "g7-ready-148",
       "prompt": "'Put your Tap It Out times into a table, with each try and the average for both messages. Write one sentence with numbers that your table supports. Which step of the procedure makes your two averages fair to compare?'",
       "lookFor": "A table with three tries and an average for each message, and a sentence such as 'JOB QUIZ took more than twice as long as EAT TEA on average.' Steps 4 and 7 make it fair: the same beat lengths and rests for both messages, and three tries averaged. Watch for: does your child use the procedure's measurements to build the table and read it in words?",
-      "ifNotYet": "Go back to unit R03, lessons 2 and 5 (Following a procedure exactly; Words, tables, graphs and diagrams). After a measuring job at home, make a table of the results together, write one sentence with a number and point to the cells that prove it.",
+      "ifNotYet": "Go back to the unit 'Reading science and technical texts', lessons 2 and 5 (Following a procedure exactly; Words, tables, graphs and diagrams). After a measuring job at home, make a table of the results together, write one sentence with a number and point to the cells that prove it.",
       "standards": [
         "RST.6-8.3",
         "RST.6-8.7"
@@ -791,7 +791,7 @@
       "id": "g7-ready-149",
       "prompt": "Read this aloud, or write out the numbers. 'Imagine you find two kinds of speck in a rain puddle. You put 30 of each in a jar of sugar water and 30 of each in a jar of plain water. After two days there are 120 of speck A in the sugar water and 32 in the plain water. There are still 30 of speck B in both jars, though each one got a little bigger as the water dried up. Through a microscope, A has a thin edge with jelly inside. B is clear and solid, with sharp corners. Which speck is alive? Give your evidence. Is one single speck A a whole living thing?'",
       "lookFor": "A is alive. It uses food (many more with sugar than without), it makes more of itself, and it has the edge and inside of a cell. B is a crystal: it got bigger only because more stuff settled on it, it never made new ones, and food made no difference. One speck A is a whole living thing, made of one cell that does every job itself. The usual wrong idea is that anything that gets bigger must be alive.",
-      "ifNotYet": "Go back to Grade 7 unit S01, lessons 1 and 2 (Living things are made of cells; One cell or many?). Put out a grain of sugar, a pinch of dry yeast and a leaf. For each one ask 'Does it use food? Does it make more of itself? Is it made of cells?'",
+      "ifNotYet": "Go back to the Grade 7 unit 'Cells', lessons 1 and 2 (Living things are made of cells; One cell or many?). Put out a grain of sugar, a pinch of dry yeast and a leaf. For each one ask 'Does it use food? Does it make more of itself? Is it made of cells?'",
       "standards": [
         "MS-LS1-1"
       ]
@@ -800,7 +800,7 @@
       "id": "g7-ready-150",
       "prompt": "Write this table. Cell 1: chloroplasts, many; mitochondria, some; ribosomes, some; wall, yes. Cell 2: chloroplasts, none; mitochondria, a huge number; ribosomes, some; wall, no. Cell 3: chloroplasts, none; mitochondria, some; ribosomes, a huge number; wall, no. 'One is from a leaf, one is from a hummingbird's wing muscle, and one is from the part of a spider that makes silk. Silk is a protein. Which is which, and how do you know? Now suppose the membrane of the silk cell stops letting in the small pieces that proteins are built from. Nothing else is broken. What happens, step by step?'",
       "lookFor": "Cell 1 is the leaf: chloroplasts make food from light, and plant cells have a wall. Cell 2 is the wing muscle: beating wings take a lot of energy, which mitochondria release from food. Cell 3 makes silk: ribosomes link small pieces into proteins. If the pieces can't get in, the ribosomes soon have nothing to link, so no new silk is made, even though the nucleus still has the instructions and the mitochondria still release energy. Each part depends on the others.",
-      "ifNotYet": "Go back to unit S01, lessons 3 and 4 (Parts of a cell; A cell is a system). Write the names of six cell parts on slips. Pull out one slip at a time and ask 'If this one stops, which part has to stop next?'",
+      "ifNotYet": "Go back to the unit 'Cells', lessons 3 and 4 (Parts of a cell; A cell is a system). Write the names of six cell parts on slips. Pull out one slip at a time and ask 'If this one stops, which part has to stop next?'",
       "standards": [
         "MS-LS1-2"
       ]
@@ -809,7 +809,7 @@
       "id": "g7-ready-151",
       "prompt": "'An illness has damaged the lining of a person's small intestine. They eat plenty, their lungs and heart are fine, and their legs are not hurt. But they are losing weight and their legs tire quickly. Explain why. Start at the intestine and finish inside one cell of a leg muscle. What does that cell need besides food, and what does it make?'",
       "lookFor": "Digested food passes through the lining of the small intestine into the blood. If the lining is damaged, less sugar and other small pieces get in, however much the person eats. The blood then brings less to the muscle cells. In a cell, sugar reacts with oxygen (from the lungs) to make carbon dioxide and water, and that releases energy. Less sugar means less energy, so the legs tire. The body also has fewer pieces to build with and uses up its own stores, so it loses weight. A good answer joins at least three systems: digestion, blood and heart, lungs, muscles.",
-      "ifNotYet": "Go back to unit S02, lessons 1 and 2 (Cells to systems; Food becomes energy). Draw an outline of a body and trace one bite of bread with a finger: mouth, stomach, intestine, blood, muscle cell. At each stop ask 'What if this part didn't work?'",
+      "ifNotYet": "Go back to the unit 'Body systems', lessons 1 and 2 (Cells to systems; Food becomes energy). Draw an outline of a body and trace one bite of bread with a finger: mouth, stomach, intestine, blood, muscle cell. At each stop ask 'What if this part didn't work?'",
       "standards": [
         "MS-LS1-3",
         "MS-LS1-7"
@@ -819,7 +819,7 @@
       "id": "g7-ready-152",
       "prompt": "'A dentist numbs your lip. The medicine stops the nerves in your lip from passing on signals. On the way home you bite your lip and don't notice, until you see it in a mirror. Which part of the signal's path was blocked the first time? What path did the news take in the end? What might your brain do with it today, and what might it keep for next time?'",
       "lookFor": "The bite pressed on the lip, but the nerves there couldn't carry the signal, so nothing reached the brain and there was no feeling. (For you: the lip isn't where we feel. The feeling happens when the brain gets the signal.) The mirror gave another path: light went to receptors in the eyes, along nerves to the brain, and the brain worked out what it meant. Today the brain can send a signal to stop biting. It may also store a memory, such as 'don't chew until the numbness wears off'.",
-      "ifNotYet": "Go back to unit S02, lesson 3 (Signals to the brain). Do three things, such as hearing a clap, smelling an orange and touching ice. For each one say the path aloud: receptor, nerves, brain, then 'act on it', 'remember it' or both.",
+      "ifNotYet": "Go back to the unit 'Body systems', lesson 3 (Signals to the brain). Do three things, such as hearing a clap, smelling an orange and touching ice. For each one say the path aloud: receptor, nerves, brain, then 'act on it', 'remember it' or both.",
       "standards": [
         "MS-LS1-8"
       ]
@@ -828,7 +828,7 @@
       "id": "g7-ready-153",
       "prompt": "'In the fall a family makes a heap of dead leaves and kitchen scraps that weighs 100 kilograms. By summer it weighs 40. Nobody took any away. On cold mornings the middle was warm. Where did the other 60 kilograms go? Why was it warm? Then a tomato seed sprouts in the heap and grows into a plant that weighs 3 kilograms. Where did most of its matter come from, and where did its energy come from?'",
       "lookFor": "Living things such as bacteria and fungi fed on the heap. Most of the missing matter left as carbon dioxide and water, which went into the air (some water also dried up or drained away). Nothing was destroyed. As they used the food, some of its energy was given off as heat. The tomato plant built itself mostly from carbon dioxide in the air and from water, with only a little from the heap. Its energy came from sunlight, not from the heat. Watch for two wrong ideas: 'the leaves turned into heat' and 'the plant is made of soil'.",
-      "ifNotYet": "Go back to unit S03, lessons 1 and 2 (Plants make food from light; Matter cycles, energy flows). Draw a heap, a plant, the sun and the air. Use one color for where the matter goes and another for where the energy goes. Ask of each arrow 'Does this ever come back?'",
+      "ifNotYet": "Go back to the unit 'Ecosystems', lessons 1 and 2 (Plants make food from light; Matter cycles, energy flows). Draw a heap, a plant, the sun and the air. Use one color for where the matter goes and another for where the energy goes. Ask of each arrow 'Does this ever come back?'",
       "standards": [
         "MS-LS1-6",
         "MS-LS2-3"
@@ -838,7 +838,7 @@
       "id": "g7-ready-154",
       "prompt": "Write this table. Week 1: 200 aphids, 5 ladybugs. Week 3: 900 aphids, 10 ladybugs. Week 5: 1,500 aphids, 40 ladybugs. Week 7: 500 aphids, 60 ladybugs. Week 9: 150 aphids, 20 ladybugs. 'Imagine these are counts from one bean patch. Aphids suck juice from the beans, and ladybugs eat aphids. What is the relationship between ladybugs and aphids? Why does the ladybug number peak after the aphid number? Suppose a spray in week 5 had killed only the ladybugs. What would you expect after that, for the aphids and for the beans?'",
       "lookFor": "Predator and prey. When there are many aphids, ladybugs have plenty of food, so more come and more young live, but that takes time. Then many ladybugs eat the aphids down, food runs short, and the ladybugs drop too. With no ladybugs, the aphids would probably go on growing in number, and the beans would be harmed. The aphids wouldn't grow for ever: when the beans gave out they would run short of food. A strong answer uses numbers from the table and says it is a prediction.",
-      "ifNotYet": "Go back to unit S03, lesson 3 (Resources and populations). Draw the two lines on one graph. Put a finger on each week and ask 'Who has plenty to eat now? So what happens next?'",
+      "ifNotYet": "Go back to the unit 'Ecosystems', lesson 3 (Resources and populations). Draw the two lines on one graph. Put a finger on each week and ask 'Who has plenty to eat now? So what happens next?'",
       "standards": [
         "MS-LS2-1",
         "MS-LS2-2"
@@ -848,7 +848,7 @@
       "id": "g7-ready-155",
       "prompt": "'In an imagined kind of lizard, S is the gene for stripes and s is the gene for a plain back. One S is enough to give stripes. Two striped parents have a plain baby. What genes must each parent have? Draw the square. If they have 8 more babies, about how many would you expect to be plain, and could it turn out differently?' Then: 'In one real kind of lizard, the New Mexico whiptail, there are no males. The young get all their genes from their mother. How would you expect those young to compare with her, and what could be a risk of that?'",
       "lookFor": "Both parents are Ss. The plain baby is ss, so it got one s from each parent. The square gives SS, Ss, Ss and ss, so 1 in 4 is expected to be plain: about 2 of the 8. It could turn out differently, because each baby is a new chance. The whiptail's young have only their mother's genes, so you'd expect them to be very like her. The risk is that if a new disease or change harms one, it may harm nearly all of them, because there is little variety. The usual wrong idea is that a plain baby can't come from two striped parents.",
-      "ifNotYet": "Go back to unit S04, lesson 1 (One parent or two?). Mark two coins S on one side and s on the other. Toss both 20 times, write each pair and count the ss babies. Ask 'Why wasn't it exactly 5?'",
+      "ifNotYet": "Go back to the unit 'Genes and reproduction', lesson 1 (One parent or two?). Mark two coins S on one side and s on the other. Toss both 20 times, write each pair and count the ss babies. Ask 'Why wasn't it exactly 5?'",
       "standards": [
         "MS-LS3-2"
       ]
@@ -857,7 +857,7 @@
       "id": "g7-ready-156",
       "prompt": "'Imagine a grower with two gardens. Her hollyhocks grow about 200 centimeters tall in the valley and 120 on a windy mountain. She plants seeds from the mountain plants in the valley, and they grow to about 198. What does that tell you about why the mountain plants are short? Now she wants a kind that stays short in the valley. A few of her valley plants reach only 150. Should she start with seeds from the mountain plants or from those few, and what should she do next?'",
       "lookFor": "The mountain plants are short mostly because of the place (wind, cold, poor soil), not their genes: the same family of seeds grew tall in the valley. So their seeds won't give short plants there. She should start with the short plants in the valley. They grew in the same place as the tall ones, so their shortness is more likely to come from their genes. She lets the shortest ones breed together, plants their seeds in the valley, picks the shortest again and repeats for several years. It will only work if genes cause at least some of the difference.",
-      "ifNotYet": "Go back to unit S04, lessons 3 and 4 (Genes and the environment; People choosing traits). Name five differences between plants or pets you know. For each one ask 'If its young grew up somewhere else, would they still have it?'",
+      "ifNotYet": "Go back to the unit 'Genes and reproduction', lessons 3 and 4 (Genes and the environment; People choosing traits). Name five differences between plants or pets you know. For each one ask 'If its young grew up somewhere else, would they still have it?'",
       "standards": [
         "MS-LS1-5",
         "MS-LS4-5"
@@ -867,7 +867,7 @@
       "id": "g7-ready-157",
       "prompt": "Write this table of real fossils of the horse family. About 55 million years old: 4 toes on each front foot. About 35 million: 3 toes. About 15 million: 3 toes, the middle one much bigger and doing most of the work. About 1 million: 1 toe. 'If the rocks lie undisturbed, which fossil would be in the lowest layer? What pattern do you see? What would you expect the front foot of a fossil about 25 million years old to look like? A friend says, \"Horses saw that one toe was faster, so they got rid of the others.\" What would you tell them?'",
       "lookFor": "The 55-million-year-old one is lowest, because lower layers were laid down first. Over time there were fewer toes, and the middle one took over. At 25 million years you'd expect 3 toes, with the middle one somewhat bigger than the side ones. That is a prediction someone could test by looking in rocks of that age. Horses didn't choose. In each generation feet varied a little, and animals whose feet suited the place better left more young, who inherited those feet. (For you: the real family has many branches, not one straight line, and some kinds with three toes lived on beside the others.)",
-      "ifNotYet": "Go back to unit S05, lessons 1 to 3 (The fossil record; Bones that match; Natural selection). Draw four layers of rock and put one foot from the table in each. Then tell the story from the bottom up without using 'wanted', 'needed' or 'tried'.",
+      "ifNotYet": "Go back to the unit 'How life changes', lessons 1 to 3 (The fossil record; Bones that match; Natural selection). Draw four layers of rock and put one foot from the table in each. Then tell the story from the bottom up without using 'wanted', 'needed' or 'tried'.",
       "standards": [
         "MS-LS4-1",
         "MS-LS4-2",
@@ -878,7 +878,7 @@
       "id": "g7-ready-158",
       "prompt": "Write this table. Year 1: 20%. Year 4: 35%. Year 8: 60%. Year 12: 85%. 'Imagine a meadow that is cut for hay in the last week of June every year. The table shows what part of one kind of wildflower drops its seeds before the cut. The others are cut down before their seeds are ripe. Explain the change. Did any single plant learn to hurry? What might happen if the farmer began to cut in September? What would have happened if no plant had ever been early?'",
       "lookFor": "At first a few plants were early because of differences they inherited. Only early plants left many seeds, so more of the next year's plants were early, and so on, from 20% to 85%. No single plant learned anything: the mix of plants in the meadow changed. With a September cut, both early and late plants could drop their seeds, so being early would no longer be a help. The share would probably stop rising and might fall. With no early plants there would have been nothing to select, and the flower might have died out in that meadow. Watch for 'they changed because they needed to'.",
-      "ifNotYet": "Go back to unit S05, lessons 3 and 4 (Natural selection; Counting change). Lay out 16 dry beans and 4 pasta pieces. Take away most of the beans, then let each piece left 'have' one more like itself. Repeat 3 times and work out the percent of pasta each time.",
+      "ifNotYet": "Go back to the unit 'How life changes', lessons 3 and 4 (Natural selection; Counting change). Lay out 16 dry beans and 4 pasta pieces. Take away most of the beans, then let each piece left 'have' one more like itself. Repeat 3 times and work out the percent of pasta each time.",
       "standards": [
         "MS-LS4-4",
         "MS-LS4-6"
@@ -888,7 +888,7 @@
       "id": "g7-ready-159",
       "prompt": "'This really happened. On the Hawaiian island of Kauai, male field crickets sing by rubbing their wings, and females find them by the song. A fly that had been brought to Hawaii finds them by the song too. Its young burrow into a cricket and kill it. In 2003 scientists found that most of the males there were silent. A changed gene had given them flat wings that can't sing. How could that change have spread so quickly? Is the changed gene helpful or harmful? What might happen to the silent males if the fly disappeared?'",
       "lookFor": "The change in the gene is a mutation. It came about by chance, not because the crickets needed it. The fly found and killed many singers, while silent males were often missed. They lived to have young, who got the gene, so in a few generations most males had it. It is helpful where the fly lives, because it hides them. It is harmful in another way, since females find a mate by his song. If the fly disappeared, singers would probably do better again and could become common, if any were left. The full answer joins three things: an enemy, a mutation, and who leaves more young. (For you: the change took fewer than 20 generations. Silent males often find females by waiting near a male that sings.)",
-      "ifNotYet": "Go back to unit S03, lesson 3 (Resources and populations), unit S04, lesson 2 (Genes, proteins and mutations) and unit S05, lesson 3 (Natural selection). Make a chain of four cards: a gene changes, a body changes, an enemy misses it, more young have the gene. Mix them up and have your child put them in order and explain each link.",
+      "ifNotYet": "Go back to the unit 'Ecosystems', lesson 3 (Resources and populations), the unit 'Genes and reproduction', lesson 2 (Genes, proteins and mutations) and the unit 'How life changes', lesson 3 (Natural selection). Make a chain of four cards: a gene changes, a body changes, an enemy misses it, more young have the gene. Mix them up and have your child put them in order and explain each link.",
       "standards": [
         "MS-LS2-2",
         "MS-LS3-1",
@@ -899,7 +899,7 @@
       "id": "g7-ready-160",
       "prompt": "Write the two plans. Plan A, tunnels under the road: $40,000 to build and $500 a year to keep clear. In another town, 85 of every 100 frogs got across. Plan B, helpers with buckets: $1,000 a year. When helpers are there, 90 of every 100 frogs get across. But they can come on only 3 of every 4 rainy nights, and with no help hardly any frogs live. 'Imagine a town where frogs cross a busy road on rainy spring nights to lay their eggs in a pond. The town can spend $50,000 over ten years, and wants at least 80 of every 100 frogs to get across. What is the goal and what is the limit? Which plan would you choose, and why? What would you count to find out if it worked? Why might people who don't care about frogs care about this?'",
       "lookFor": "The goal is at least 80 of 100 frogs across. The limit is $50,000 in ten years. Plan A costs $45,000 (40,000 + 10 × 500) and gets about 85 across, so it meets both. Plan B costs only $10,000, but 3/4 of 90 is about 68 of every 100, so it misses the goal unless helpers come every rainy night. Your child may choose B if they say how they would fix that. Count the frogs that reach the pond and the dead frogs on the road, before and after, for several years. Frogs eat insects and are food for birds and other animals, so losing them could change the rest of the pond.",
-      "ifNotYet": "Go back to unit S03, lesson 4 (When one piece changes) and unit S04, lesson 4 (People choosing traits). Pick a small problem at home, such as birds eating the berries. Write one goal with a number and one limit, then score two ideas against both.",
+      "ifNotYet": "Go back to the unit 'Ecosystems', lesson 4 (When one piece changes) and the unit 'Genes and reproduction', lesson 4 (People choosing traits). Pick a small problem at home, such as birds eating the berries. Write one goal with a number and one limit, then score two ideas against both.",
       "standards": [
         "MS-LS2-5",
         "MS-ETS1-1"
@@ -909,7 +909,7 @@
       "id": "g7-ready-161",
       "prompt": "Put out a world map, and write this list of when paper was being made in each place. China: by about 100. Samarkand, in Central Asia: by about 750. Baghdad: by about 800. Spain: by about 1150. Italy: by about 1270. Germany: 1390. 'Point to the places in order. Who or what could have carried the skill from one to the next? Spain is farther from Baghdad than Germany is. Why might it have had paper first? In the 1450s Gutenberg printed his Bible in Germany. How is this list part of that story?'",
       "lookFor": "The skill moved west along trade routes, carried by merchants, craftspeople and governments that needed to write. Baghdad and much of Spain belonged to the Muslim world, which shared a language, travelers and scholars, so they were closely linked although they were far apart. Christian Europe got it later, by way of Spain and Italy. Printing many copies cheaply needs a lot of cheap paper, since animal skins cost far more. So Gutenberg's press depended on an idea from China that had been passed along for more than a thousand years. Any map distance is fine as evidence. The big idea is that links matter more than miles.",
-      "ifNotYet": "Go back to Grade 7 unit H01, lesson 1 (The rise of Islam and its scholars) and unit H02, lesson 1 (The Renaissance and the printing press). On a map, lay a string from China to Baghdad to Spain. At each stop ask 'Who would want this here, and who could have brought it?'",
+      "ifNotYet": "Go back to the Grade 7 unit 'The medieval world', lesson 1 (The rise of Islam and its scholars) and the unit 'New ideas and an ocean crossed', lesson 1 (The Renaissance and the printing press). On a map, lay a string from China to Baghdad to Spain. At each stop ask 'Who would want this here, and who could have brought it?'",
       "standards": [
         "D2.His.1.6-8"
       ]
@@ -918,7 +918,7 @@
       "id": "g7-ready-162",
       "prompt": "'Imagine a mountain kingdom with almost no coins. Its queen needs guards for the high passes. She gives each captain the right to take fish from one stretch of river. In return each captain swears to bring ten guards whenever she calls. The villagers catch the fish and keep half. How is this like the way lords, knights and samurai lived in Europe and Japan? Who does the work, and what do they get? Name one weak spot in the deal. Then name one way that Europe and Japan were different from each other, and give a reason.'",
       "lookFor": "It is like both because the ruler pays with a living, not with cash: something that feeds people is given in return for loyal fighting service. The villagers do the work and hand over a share, as peasants did, and may get some safety in return. A weak spot might be that a captain takes the river and doesn't come, or grows stronger than the queen, or dies and leaves a quarrel. A true difference with a reason counts, such as: rice in flooded fields in Japan and wheat in big open fields in much of Europe, because the land and rain are different; or oaths on Christian relics in Europe, because the Church was strong there; or a shogun ruling while an emperor reigned in Japan.",
-      "ifNotYet": "Go back to unit H01, lesson 3 (Feudal Europe and Japan). Draw a triangle with ruler, fighter and farmer at the corners. On each side write what goes one way and what comes back the other way. Do it once for Europe and once for Japan.",
+      "ifNotYet": "Go back to the unit 'The medieval world', lesson 3 (Feudal Europe and Japan). Draw a triangle with ruler, fighter and farmer at the corners. On each side write what goes one way and what comes back the other way. Do it once for Europe and once for Japan.",
       "standards": [
         "D2.Civ.6.6-8",
         "D2.Geo.5.6-8"
@@ -928,7 +928,7 @@
       "id": "g7-ready-163",
       "prompt": "Tell your child that these lines from a baker's diary are made up, but the events around them are real. If they have forgotten, say that an indulgence was a paper from the Church, said to lessen the punishment for sins, and often given for money. Read the lines slowly. '1518. I paid for an indulgence for my dead mother, and slept well. 1521. The printer's boy sold me a little book by Doctor Luther, in German, so I could read it myself. He says God's forgiveness can't be bought. I am angry about my money. 1525. My nephew marched with the farmers. He said the new teaching made all people free. The lords' men killed him, and Luther wrote against the farmers. I go to the old church again, but I have kept the little book.' Then ask: 'How did the baker's views change, and what caused each change? What part did printing play? Why might she still have kept the book?'",
       "lookFor": "In 1518 she trusts the Church's teaching about indulgences. By 1521 she doubts it, because she has read Luther's argument in her own language. By 1525 she turns back, out of grief and anger, because Luther took the lords' side. Printing made the book cheap and quick to spread, and printing in German meant that people who knew no Latin could read it. She may have kept it because she still agrees with part of it, or can't decide. Any reason that fits her words counts. A strong answer sees that people's views come from money, family, fear and safety as well as from ideas, and that they can change more than once.",
-      "ifNotYet": "Go back to unit H02, lessons 1 and 2 (The Renaissance and the printing press; The Reformation). Draw a line with three dates on it. Above each date write what one person believed, and below it write what had just happened to them.",
+      "ifNotYet": "Go back to the unit 'New ideas and an ocean crossed', lessons 1 and 2 (The Renaissance and the printing press; The Reformation). Draw a line with three dates on it. Above each date write what one person believed, and below it write what had just happened to them.",
       "standards": [
         "D2.His.4.6-8",
         "D2.His.5.6-8",
@@ -939,7 +939,7 @@
       "id": "g7-ready-164",
       "prompt": "Read this one yourself first. It may be upsetting, and you can stop at any time. Tell your child that this newspaper notice from the 1770s is made up, but thousands of real ones were very like it. It treats a person as property, which was wrong then and is wrong now. Read it aloud. 'RAN AWAY on Sunday night, a man called Daniel, about 22 years old. He is a very good carpenter, reads well, and speaks English and some French. He has scars on his back. He has run away before, and will say that he is free. It is thought that he has gone to his wife, on a farm across the river. Ten dollars reward.' Then ask: 'Who wrote this, and what did they want? The writer only wanted him caught. What does the notice show us, all the same, about Daniel as a person? What does it show about slavery? What can't we learn from it? Make one claim and back it with two details.'",
       "lookFor": "The person who enslaved Daniel wrote it, to get him caught. But it shows a skilled man who could read and spoke two languages, who had a wife, and who had tried more than once to be free. The writer only guesses that he went to her. The scars suggest that he had been badly beaten. It shows that slavery kept families apart and was held in place by violence, and that people resisted. We can't learn Daniel's own words, his feelings, what he called himself or whether he got away. A sample claim: 'Enslaved people did not accept slavery. Daniel had run away before, and the writer expected him to say he was free.' The usual mistake is to throw the notice out because the writer was unfair. A one-sided source can still give good evidence if you ask what it shows by accident.",
-      "ifNotYet": "Go back to unit H02, lessons 3 and 4 (Two worlds collide; The Atlantic slave trade). Take any source from those lessons and make three columns: what the writer wanted, what the source shows anyway, what is missing.",
+      "ifNotYet": "Go back to the unit 'New ideas and an ocean crossed', lessons 3 and 4 (Two worlds collide; The Atlantic slave trade). Take any source from those lessons and make three columns: what the writer wanted, what the source shows anyway, what is missing.",
       "standards": [
         "D2.His.6.6-8",
         "D2.His.16.6-8"
@@ -949,7 +949,7 @@
       "id": "g7-ready-165",
       "prompt": "'Imagine a port town whose law begins, \"All people of this town are born equal.\" But only shipowners can vote. For thirty years they have paid hardly any tax while dock workers paid a lot. People have begun reading books that say rulers need the people's consent. Then a storm ruins the wheat, and bread doubles in price. One morning guards fire on a crowd that is asking for bread. By night the council has fled. What were the slow causes? What set it off? Which cause mattered most, in your view? How could the dock workers use the town's own law in their argument? Where have you met something like this in real history?'",
       "lookFor": "Slow causes: unfair taxes, no vote, and new ideas about consent. Quick causes: the ruined wheat, the price of bread, and then the shots, which set it off. Your child can choose any cause as the most important if they give a reason, such as 'without the years of unfair tax, people would have been hungry but not ready to throw out the council'. The law says all are born equal, so by the town's own words workers should have the vote and fair taxes. It is most like the French Revolution. Haiti also fits, because enslaved people there claimed the freedom that France had declared, and so does Olympe de Gouges, who used the Declaration's words to argue for women. The usual mistake is to name the last event as the only cause.",
-      "ifNotYet": "Go back to unit H03, lessons 1 and 2 (The Enlightenment and the French Revolution; Haiti wins its freedom). Stack five books as slow causes and drop a small ball on top as the last straw. Ask 'Would the ball alone have done it? Would the books alone?'",
+      "ifNotYet": "Go back to the unit 'Revolutions', lessons 1 and 2 (The Enlightenment and the French Revolution; Haiti wins its freedom). Stack five books as slow causes and drop a small ball on top as the last straw. Ask 'Would the ball alone have done it? Would the books alone?'",
       "standards": [
         "D2.Civ.8.6-8",
         "D2.His.14.6-8",
@@ -960,7 +960,7 @@
       "id": "g7-ready-166",
       "prompt": "Write these numbers. Before: 12 workers make 240 candles a day, sold at 30 cents each. After a new machine: 4 workers make 1,200 candles a day, sold at 10 cents each. 'Imagine this workshop. How many candles does each worker make in a day, before and after? How much money do a day's candles bring in, before and after? Who is better off, and who is worse off? Will the workers who are left be paid more? What would have to happen for the whole town to live better?'",
       "lookFor": "Before: 20 candles each. After: 300 each, 15 times as many. A day's candles brought in $72 before and $120 after. Better off: people who buy candles, since they cost a third as much, and probably the owner. Worse off: the 8 workers who lost their places, and candle makers nearby who work by hand. Higher pay isn't automatic. The owner may keep the gain unless workers are scarce, join together or are protected by laws. Making more with the same work can raise how well a whole town lives, over time, if prices fall, wages go up and people who lost work find other work. The usual wrong idea is that if each worker makes 15 times as much, each is paid 15 times as much.",
-      "ifNotYet": "Go back to unit H03, lesson 3 (The Industrial Revolution). Think of a machine your family uses. Ask 'What did it replace? Who gained? Who lost? How long did it take?' Then work out one 'per worker' number together.",
+      "ifNotYet": "Go back to the unit 'Revolutions', lesson 3 (The Industrial Revolution). Think of a machine your family uses. Ask 'What did it replace? Who gained? Who lost? How long did it take?' Then work out one 'per worker' number together.",
       "standards": [
         "D2.Eco.1.6-8",
         "D2.Eco.13.6-8"
@@ -970,7 +970,7 @@
       "id": "g7-ready-167",
       "prompt": "Write out these four sources about one made-up battle in World War I. A: a newspaper, the next day. 'Our brave troops have taken the hill. Losses were light.' B: a soldier's letter home that week. An army officer had to read it before it could be sent. 'I am well. I can't say much. Several of my friends are not with me now.' C: the record book of an army hospital: 412 wounded men brought in over two days. D: a history book from 2010 that uses A, B and C and lists where each fact came from. Then ask: 'Which are primary sources and which is secondary? Which would you use to find out how many were hurt? Which tells you most about how it felt? Why might A and C disagree? How would you judge whether D is worth trusting?'",
       "lookFor": "A, B and C are primary, made at the time. D is secondary, made later from other sources. C is best for how many were hurt, but it counts only the wounded who reached that hospital, so the true number was at least that. B is best for how it felt, and what it leaves out matters too: he knew that an officer would read it. A wanted to keep people hopeful, and may not have been allowed to say more, so 'light' is a claim to check. D can be trusted more if it names its sources, uses more than one kind and says where they disagree. The usual wrong idea is that primary always means true.",
-      "ifNotYet": "Go back to unit H04, lessons 1 and 2 (World War I; World War II and the Holocaust). Pick one event from your own family's year. List three things that would show what happened, and say what each shows well and what it leaves out.",
+      "ifNotYet": "Go back to the unit 'The modern world', lessons 1 and 2 (World War I; World War II and the Holocaust). Pick one event from your own family's year. List three things that would show what happened, and say what each shows well and what it leaves out.",
       "standards": [
         "D2.His.9.6-8",
         "D2.His.13.6-8"
@@ -980,7 +980,7 @@
       "id": "g7-ready-168",
       "prompt": "Write this table. 1980: 50 boats caught 40,000 tons. 2000: 300 boats caught 90,000 tons. 2020: 300 boats caught 12,000 tons. Then: 'Imagine a shallow part of the sea between two countries. Both fish there, and the fish swim back and forth. Pictures from space show the boats' lights at night. How much did one boat catch, on average, in each year? What do you think happened? What can the pictures show, and what can't they? Each country blames the other. Write an agreement with two rules, and say how each side could check that it was being kept.'",
       "lookFor": "800 tons a boat in 1980, 300 in 2000 and 40 in 2020. More boats caught more at first, but probably faster than the fish could breed, until few were left. Pictures can show how many boats there are, where and when. They can't show what was caught, who decided or who is out of work. Fair rules might be a limit on tons or boats for each side, months with no fishing, or an area left alone. Checks might be counting lights from space, weighing the catch at the ports or sending inspectors from both sides. A strong answer sees that one country can't fix it alone, because the fish cross the line. The usual mistake is to look only at the total for 2000 and think that all was well.",
-      "ifNotYet": "Go back to unit H04, lesson 4 (A connected planet). Reread The Sea That Split in Two together. Ask 'What did people change? Who was hurt who had no say? What did the countries have to agree on?'",
+      "ifNotYet": "Go back to the unit 'The modern world', lesson 4 (A connected planet). Reread The Sea That Split in Two together. Ask 'What did people change? Who was hurt who had no say? What did the countries have to agree on?'",
       "standards": [
         "D2.Geo.2.6-8",
         "D2.Geo.9.6-8"
@@ -990,7 +990,7 @@
       "id": "g7-ready-169",
       "prompt": "Write this list. Where it grows: 2 silver coins a sack. After a sea crossing: 6. After a desert crossing by camel: 15. In a city far to the north: 30. 'Imagine this is the price of pepper, long ago. Why does the same sack cost so much more at each stop? Now sailors from the northern city find a way to go by sea all the way, and bring home five times as many sacks. What happens to the price in the city, and why? Who gains and who loses along the old road? Name two things besides pepper that could travel on the new ships, one good and one terrible.'",
       "lookFor": "At each stop someone has to be paid for ships, camels, guides, danger and taxes, and pepper gets scarcer the farther it is from where it grows. With five times as many sacks and about the same number of buyers, sellers have to lower the price, so it falls. City shoppers gain, and so do the shipowners. The desert guides and traders, and the towns along the old road, lose business. Good things could be crops, books, tools, skills or ideas. Terrible things could be disease, such as plague or smallpox, or soldiers, or people carried off to be enslaved. A strong answer says that new routes don't only move goods.",
-      "ifNotYet": "Go back to unit H01, lesson 2 (Mali, gold and salt), unit H02, lesson 1 (The Renaissance and the printing press) and unit H02, lesson 3 (Two worlds collide). Hold an auction for 3 grapes with 10 beans each to spend, then for 15 grapes with the same beans. Ask 'What changed, and why?'",
+      "ifNotYet": "Go back to the unit 'The medieval world', lesson 2 (Mali, gold and salt), the unit 'New ideas and an ocean crossed', lesson 1 (The Renaissance and the printing press) and the unit 'New ideas and an ocean crossed', lesson 3 (Two worlds collide). Hold an auction for 3 grapes with 10 beans each to spend, then for 15 grapes with the same beans. Ask 'What changed, and why?'",
       "standards": [
         "D2.Eco.6.6-8",
         "D2.Geo.11.6-8",
@@ -1001,7 +1001,7 @@
       "id": "g7-ready-170",
       "prompt": "'Imagine an island ruled by an empire across the sea. Farmers there once grew many foods. Now the empire makes them grow tea and sell it only to the empire's own ships, at a low price. The empire also puts a high tariff on island cups sold in the empire, so that its own potters sell more. What has this done to the land, and to the people? Who gains from the tariff and who loses? Now the islanders want to rule themselves, without fighting. What does the empire need from them? Plan two actions, and say how each would put pressure on it. What could go wrong?'",
       "lookFor": "Land that fed people now grows one crop to sell, so islanders must buy food and can go hungry if the price of tea falls. A tariff is a tax on goods brought in from another place. It makes island cups cost more in the empire, so the empire's potters gain, while the island's potters lose buyers and the empire's shoppers pay more. The empire needs the islanders to pick tea, load ships, pay taxes and obey. Actions might be refusing to pick or load tea, not buying the empire's goods, a march, a petition, or telling newspapers abroad. Each should come with a reason it would hurt or shame the empire. What could go wrong: arrests, violence, hunger while wages stop, or islanders who don't agree. Your child may compare it with the Salt March in India or with Ghana.",
-      "ifNotYet": "Go back to unit H03, lesson 4 (Empires and colonies) and unit H04, lesson 3 (Independence movements and the Cold War). Draw arrows for everything the empire takes from the island and everything it sends. Then cross out one arrow at a time and ask 'Who notices first?'",
+      "ifNotYet": "Go back to the unit 'Revolutions', lesson 4 (Empires and colonies) and the unit 'The modern world', lesson 3 (Independence movements and the Cold War). Draw arrows for everything the empire takes from the island and everything it sends. Then cross out one arrow at a time and ask 'Who notices first?'",
       "standards": [
         "D2.Geo.4.6-8",
         "D2.Eco.14.6-8",
@@ -1012,7 +1012,7 @@
       "id": "g7-ready-171",
       "prompt": "Two stores sell the same bike, which weighs 28 pounds. At Store A it costs $240 and is 20% off. At Store B it costs $210, and you have a coupon for 10% off. Both stores add 8% sales tax to the sale price. Which store is cheaper, and by how much? Show each step. Which number did you not need?",
       "lookFor": "Store A: 0.8 × 240 = $192, and 1.08 × 192 = $207.36. Store B: 0.9 × 210 = $189, and 1.08 × 189 = $204.12. Store B is cheaper by $3.24. The 28 pounds isn't needed. A usual slip is to choose Store A because 20% is more than 10%.",
-      "ifNotYet": "Go back to Grade 7 unit M02, lessons 2 and 3 (Tax, tips, commissions and fees; Markups and markdowns). Take two real ads for one thing and work out what you would really pay at each store.",
+      "ifNotYet": "Go back to the Grade 7 unit 'Percent problems', lessons 2 and 3 (Tax, tips, commissions and fees; Markups and markdowns). Take two real ads for one thing and work out what you would really pay at each store.",
       "standards": [
         "7.RP.A.3",
         "7.EE.B.3"
@@ -1022,7 +1022,7 @@
       "id": "g7-ready-172",
       "prompt": "The price of a game goes up 20%. A month later the new price goes down 20%. Ty says, 'So it costs the same as at the start.' A. Test Ty's idea with a game that costs $50 at the start. B. Does the same thing happen for every starting price? Explain. C. What percent decrease would take the higher price back to $50?",
       "lookFor": "A: 1.2 × 50 = $60, and 0.8 × 60 = $48. Ty is wrong. B: Yes. For a price p it is 0.8 × 1.2p = 0.96p, so the game always ends up 4% cheaper. The second 20% is taken from a bigger price. C: 10 out of 60, which is 16 2/3%, or about 16.7%.",
-      "ifNotYet": "Go back to Grade 7 unit M02, lesson 4 (Percent increase and decrease) and unit M05, lesson 5 (Rewriting expressions to see what they mean). Each time you see a percent, ask 'A percent of what?' and write that number down first.",
+      "ifNotYet": "Go back to the Grade 7 unit 'Percent problems', lesson 4 (Percent increase and decrease) and the unit 'Equivalent expressions', lesson 5 (Rewriting expressions to see what they mean). Each time you see a percent, ask 'A percent of what?' and write that number down first.",
       "standards": [
         "7.RP.A.3",
         "7.EE.A.2"
@@ -1032,7 +1032,7 @@
       "id": "g7-ready-173",
       "prompt": "Write always, sometimes or never for each sentence. Give examples or a reason. A. A negative number minus a positive number is negative. B. A negative number minus a negative number is negative. C. The product of three negative numbers is positive. D. The sum of a positive number and a negative number is negative.",
       "lookFor": "A: Always. You start below 0 and move further down. B: Sometimes. −5 − (−3) = −2, but −3 − (−5) = 2. C: Never. Two of them make a positive, and the third makes it negative again. D: Sometimes. 2 + (−5) = −3, but 5 + (−2) = 3. For sometimes your child needs an example of each kind.",
-      "ifNotYet": "Go back to Grade 7 unit M03, lesson 4 (Subtracting is adding the opposite) and unit M04, lesson 2 (Why a negative times a negative is positive). Take turns making up a sentence about positive and negative numbers for the other person to break.",
+      "ifNotYet": "Go back to the Grade 7 unit 'Adding and subtracting rational numbers', lesson 4 (Subtracting is adding the opposite) and the unit 'Multiplying and dividing rational numbers', lesson 2 (Why a negative times a negative is positive). Take turns making up a sentence about positive and negative numbers for the other person to break.",
       "standards": [
         "7.NS.A.1.c",
         "7.NS.A.1.b",
@@ -1043,7 +1043,7 @@
       "id": "g7-ready-174",
       "prompt": "Two students simplify 5 − 2(3x − 4). Ana gets 9x − 12. Raj gets −6x − 3. A. Show with x = 1 that both are wrong. B. What did each of them do wrong? C. Simplify it correctly.",
       "lookFor": "A: When x is 1, the expression is 5 − 2(−1) = 7. Ana's gives −3 and Raj's gives −9. B: Ana worked out 5 − 2 first and multiplied by 3. The 2 belongs to the parentheses. Raj wrote 5 − 6x − 8: −2 times −4 is +8, not −8. C: 5 − 6x + 8 = 13 − 6x (or −6x + 13).",
-      "ifNotYet": "Go back to Grade 7 unit M05, lessons 2 and 3 (Expanding with the distributive property; Adding and subtracting expressions). Rewrite each subtraction as adding the opposite before you expand, then test your answer with one value of x.",
+      "ifNotYet": "Go back to the Grade 7 unit 'Equivalent expressions', lessons 2 and 3 (Expanding with the distributive property; Adding and subtracting expressions). Rewrite each subtraction as adding the opposite before you expand, then test your answer with one value of x.",
       "standards": [
         "7.EE.A.1"
       ]
@@ -1052,7 +1052,7 @@
       "id": "g7-ready-175",
       "prompt": "Decide whether each one is a proportional relationship. If it is, give the constant of proportionality. If it isn't, say why. A. A taxi costs $3 to get in and $2 for each mile. B. Pay for work: 2 hours for $29, 3 hours for $43.50, 5 hours for $72.50. C. The side of a square and its area. D. The side of a square and its perimeter.",
       "lookFor": "A: No. 1 mile costs $5 and 2 miles cost $7, and 5 ÷ 1 isn't equal to 7 ÷ 2. 0 miles would still cost $3. B: Yes. Each one is $14.50 an hour. C: No. Sides of 1 and 2 have areas of 1 and 4. Doubling the side doesn't double the area. D: Yes. The perimeter is always 4 times the side. A usual wrong idea is that anything that goes up steadily is proportional.",
-      "ifNotYet": "Go back to Grade 7 unit M01, lessons 2 and 3 (Is it proportional?; The constant of proportionality). For anything you suspect, ask two questions: does zero go with zero, and does doubling one double the other?",
+      "ifNotYet": "Go back to the Grade 7 unit 'Proportional relationships', lessons 2 and 3 (Is it proportional?; The constant of proportionality). For anything you suspect, ask two questions: does zero go with zero, and does doubling one double the other?",
       "standards": [
         "7.RP.A.2.a",
         "7.RP.A.2.b"
@@ -1062,7 +1062,7 @@
       "id": "g7-ready-176",
       "prompt": "A party room costs $75, plus $8.50 for each guest. The most the family can spend is $250. A. Write an inequality for the number of guests, g, and solve it. B. Ed wants to invite 21 guests and says, 'That's close enough.' Is Ed right? Prove it. C. The room drops to $60. How many more guests can they invite now?",
       "lookFor": "A: 75 + 8.50g ≤ 250, so 8.50g ≤ 175 and g ≤ about 20.6. That is 20 guests at most. B: No. 21 guests cost 75 + 178.50 = $253.50, which is too much. Here you round down, whatever the decimal is. C: 8.50g ≤ 190 gives about 22.4, so 22 guests: 2 more.",
-      "ifNotYet": "Go back to Grade 7 unit M06, lesson 6 (Inequalities in real problems). Plan a real party with a limit, write the inequality, and test the last whole number that works and the first one that doesn't.",
+      "ifNotYet": "Go back to the Grade 7 unit 'Equations and inequalities', lesson 6 (Inequalities in real problems). Plan a real party with a limit, write the inequality, and test the last whole number that works and the first one that doesn't.",
       "standards": [
         "7.EE.B.4.b",
         "7.EE.B.3"
@@ -1072,7 +1072,7 @@
       "id": "g7-ready-177",
       "prompt": "On a plan of a park, 1 centimeter stands for 2.5 meters. A round pond is 4 centimeters across on the plan. Use 3.14 for pi. A. How far is it around the real pond? B. What is the area of the real pond? C. Lou says, 'The pond's area on the plan is 12.56 square centimeters, so the real area is 2.5 times that, in square meters.' What is wrong, and what number should Lou multiply by?",
       "lookFor": "A: The real pond is 4 × 2.5 = 10 meters across, so 3.14 × 10 = 31.4 meters around. B: The radius is 5 meters, so 3.14 × 25 = 78.5 square meters. C: Both directions grow, so one square centimeter stands for 2.5 × 2.5 = 6.25 square meters. 12.56 × 6.25 = 78.5, which matches B.",
-      "ifNotYet": "Go back to Grade 7 unit M07, lesson 3 (Actual areas and redrawing at a new scale) and unit M08, lesson 3 (Solving problems with circles). Draw a 1 by 1 square and a 3 by 3 square on grid paper and count how many small squares fit in the big one.",
+      "ifNotYet": "Go back to the Grade 7 unit 'Scale drawings and constructing shapes', lesson 3 (Actual areas and redrawing at a new scale) and the unit 'Circles, angles, area and volume', lesson 3 (Solving problems with circles). Draw a 1 by 1 square and a 3 by 3 square on grid paper and count how many small squares fit in the big one.",
       "standards": [
         "7.G.A.1",
         "7.G.B.4"
@@ -1082,7 +1082,7 @@
       "id": "g7-ready-178",
       "prompt": "A. Two angles are complementary. One measures (3x + 5) degrees and the other (2x + 10) degrees. Find both angles. B. Finn says sticks of 4, 7 and 11 centimeters make a triangle, because 4 + 7 = 11. Is Finn right? C. Two sides of a triangle are 4 and 7 centimeters. The third is a whole number of centimeters. Write every length it could be.",
       "lookFor": "A: 5x + 15 = 90, so x = 15, and the angles are 50 and 40 degrees. A usual slip is to stop at x = 15 or to use 180. B: No. The two short sticks would lie flat along the long one. Together they have to be longer than it. C: 4, 5, 6, 7, 8, 9 and 10. It has to be more than 7 − 4 = 3 and less than 7 + 4 = 11.",
-      "ifNotYet": "Go back to Grade 7 unit M08, lesson 5 (Equations for unknown angles) and unit M07, lesson 4 (Building triangles from three sides). Cut straws to lengths you choose, and guess before you try whether each three will close.",
+      "ifNotYet": "Go back to the Grade 7 unit 'Circles, angles, area and volume', lesson 5 (Equations for unknown angles) and the unit 'Scale drawings and constructing shapes', lesson 4 (Building triangles from three sides). Cut straws to lengths you choose, and guess before you try whether each three will close.",
       "standards": [
         "7.G.B.5",
         "7.G.A.2"
@@ -1092,7 +1092,7 @@
       "id": "g7-ready-179",
       "prompt": "A school has 600 students. Ana asks 40 students who are leaving a basketball game, and 28 of them want a new gym floor. Ana says that about 420 students in the school want one. A. How did Ana get 420? B. Why shouldn't you trust it? C. How could Ana choose 40 students better? D. Ben asks 50 students chosen at random, and 21 want the floor. What is Ben's estimate? E. If Ben chose another 50 at random, would exactly 21 say yes?",
       "lookFor": "A: 28 out of 40 is 70%, and 70% of 600 is 420. B: People at a basketball game are more likely to care about the gym floor, so they don't stand for the whole school. C: By chance from everybody, such as drawing names from a list of all 600. D: 21 out of 50 is 42%, and 42% of 600 is 252 students. E: Probably not, but most random samples would come out somewhere near it.",
-      "ifNotYet": "Go back to Grade 7 unit M09, lessons 2, 3 and 4 (Choosing a random sample; Estimating from a sample; How much samples vary). When you hear a survey result, ask who was asked, and who had no chance to be.",
+      "ifNotYet": "Go back to the Grade 7 unit 'Samples and comparing groups', lessons 2, 3 and 4 (Choosing a random sample; Estimating from a sample; How much samples vary). When you hear a survey result, ask who was asked, and who had no chance to be.",
       "standards": [
         "7.SP.A.1",
         "7.SP.A.2"
@@ -1102,7 +1102,7 @@
       "id": "g7-ready-180",
       "prompt": "At a fair booth you spin a spinner with 5 equal parts, numbered 1 to 5, and flip a coin. You win if you get an odd number and heads. A turn costs $1.50. Each prize costs the booth $2.25. A. How many outcomes are there? What is the probability of winning? B. About how many of 200 players should win? C. How much money should the booth make from 200 players after paying for prizes? D. On the day, 72 of the 200 players won. The owner says, 'That proves the spinner is unfair.' Is that right? E. How much did the booth really make? What percent less is that than you expected?",
       "lookFor": "A: 5 × 2 = 10 outcomes. Three of them win (1, 3 or 5 with heads), so 3/10. B: 0.3 × 200 = 60. C: 200 × $1.50 = $300, and 60 × $2.25 = $135, so $165. D: No. 72 out of 200 is 36%, more than the 30% expected. Results by chance move around, so this doesn't prove it. It is a good reason to test the spinner with many more spins. E: 72 × $2.25 = $162, and $300 − $162 = $138. That is $27 less, and 27 ÷ 165 is about 16%. If a part went wrong but the next one is right for the number they had, count the next one right.",
-      "ifNotYet": "Look at which part went wrong. For the outcomes, go back to Grade 7 unit M10, lesson 6 (Probability of compound events); for the 72 winners, unit M10, lesson 3 (Experiments and long-run relative frequency); for the percent, unit M02, lesson 4 (Percent increase and decrease). Then make up a booth of your own, and play it 20 times to see whether it makes money.",
+      "ifNotYet": "Look at which part went wrong. For the outcomes, go back to the Grade 7 unit 'Probability', lesson 6 (Probability of compound events); for the 72 winners, the unit 'Probability', lesson 3 (Experiments and long-run relative frequency); for the percent, the unit 'Percent problems', lesson 4 (Percent increase and decrease). Then make up a booth of your own, and play it 20 times to see whether it makes money.",
       "standards": [
         "7.SP.C.8.a",
         "7.SP.C.8.b",
@@ -1115,7 +1115,7 @@
       "id": "g7-ready-181",
       "prompt": "Give your child A River Runs Free, What Dams Do, Keep the Pond, The Town Engineer's Report on the Harlow Dam, and Questions to Answer on Your Own (in the readiness check guide). They read all four and answer in writing, with no help. Question 1: 'Which two sentences state central ideas of A River Runs Free? Copy one sentence that supports each.'",
       "lookFor": "Part A: B, removing a dam can bring a river back to life, and D, recovery can be slow and costly, so its value depends on what people care about. Part B, for B: a sentence about the fish returning to the 17 miles above Augusta, or about the birds. For D: a sentence about the thick brown water, the many more years, or the high or fair price. C is wrong because the text says dams had been taken down before. Both ideas with one good sentence is Getting there.",
-      "ifNotYet": "Go back to Grade 7 unit R02, lesson 2 (Two or more central ideas and an objective summary). Read one article a week and write two sentences about it: one big idea, and a second one that complicates it.",
+      "ifNotYet": "Go back to the Grade 7 unit 'Reading to learn', lesson 2 (Two or more central ideas and an objective summary). Read one article a week and write two sentences about it: one big idea, and a second one that complicates it.",
       "standards": [
         "RI.7.2",
         "RI.7.1",
@@ -1126,7 +1126,7 @@
       "id": "g7-ready-182",
       "prompt": "On their own, in writing. Question 2: 'What does released mean in A River Runs Free? What does the writer of What Dams Do mean by the cheapest choice until the day it becomes the most expensive one?'",
       "lookFor": "Part A: B, let go something that was held. The clue is that the sand and mud had piled up behind the dams for a century. Part B: doing nothing costs no money now, but if the dam breaks, the damage, and perhaps the loss of lives, will cost far more than a repair. One part right is Getting there.",
-      "ifNotYet": "Go back to unit L02, lesson 1 (Context clues in harder sentences) and unit R02, lesson 4 (Technical words, tone and how word choice shapes meaning). Pick one common word with several meanings, such as charge or bank, and collect a sentence for each.",
+      "ifNotYet": "Go back to the unit 'Word meanings', lesson 1 (Context clues in harder sentences) and the unit 'Reading to learn', lesson 4 (Technical words, tone and how word choice shapes meaning). Pick one common word with several meanings, such as charge or bank, and collect a sentence for each.",
       "standards": [
         "RI.7.4",
         "L.7.4.a"
@@ -1136,7 +1136,7 @@
       "id": "g7-ready-183",
       "prompt": "On their own, in writing. Question 3: 'How is What Dams Do organized? What does the section called Growing old add to the first section, and why does the writer end with Each is a separate argument?'",
       "lookFor": "It goes from what dams do for people, to the problem that they age, to how to choose. Growing old turns the benefits into a problem: something useful can become dangerous and costly, so somebody has to choose. The last sentence sums up the main point, that no one rule fits every dam. The order told without what the section adds is Getting there.",
-      "ifNotYet": "Go back to unit R02, lesson 5 (How the parts build the whole, and comparing media). Cover the headings of an article, write your own for each section, and then say why the sections come in that order.",
+      "ifNotYet": "Go back to the unit 'Reading to learn', lesson 5 (How the parts build the whole, and comparing media). Cover the headings of an article, write your own for each section, and then say why the sections come in that order.",
       "standards": [
         "RI.7.5",
         "RI.7.3"
@@ -1146,7 +1146,7 @@
       "id": "g7-ready-184",
       "prompt": "On their own, in writing. Question 4: 'Ruth Adeyemi writes that when a roof leaks, sensible people mend the roof and don't knock down the house. What is she comparing? Is it a fair comparison? Give a reason from another source.'",
       "lookFor": "She compares the dam to a leaking roof, and removing it to knocking down a house. Not quite fair, because people still use a house, but this dam has had no work to do since the mill closed in 1961 (the report), or because some old dams aren't worth even a small repair (What Dams Do). Fair is fine with a reason, such as: people still use the pond the dam makes. An opinion with no source is Getting there.",
-      "ifNotYet": "Go back to unit R02, lesson 6 (Author's position and judging arguments). Listen for comparisons in speeches and advertisements, and for each one ask 'How are these two things alike, and how are they different?'",
+      "ifNotYet": "Go back to the unit 'Reading to learn', lesson 6 (Author's position and judging arguments). Listen for comparisons in speeches and advertisements, and for each one ask 'How are these two things alike, and how are they different?'",
       "standards": [
         "RI.7.8",
         "RI.7.6"
@@ -1156,7 +1156,7 @@
       "id": "g7-ready-185",
       "prompt": "On their own, in writing. Question 5: 'Adeyemi says that repairs cost less than removal. What does she leave out? About how many years would it take for the repaired dam to cost as much as removing it, without any grant?'",
       "lookFor": "She leaves out the $40,000 a year the town would pay after a repair, and that the state might give up to $800,000 toward removal. The difference is $700,000 (2,600,000 minus 1,900,000), and 700,000 divided by 40,000 is 17.5, so about 17 or 18 years. A strong answer may add that the grant isn't promised, or that dirty mud could make removal cost more. What she leaves out, without the years, is Getting there.",
-      "ifNotYet": "Go back to unit R02, lesson 6 (Author's position and judging arguments) and lesson 1 (Several pieces of evidence for what an article says and suggests). When you see a price, ask 'What will it cost after the first day?' Try it with a pet or a phone.",
+      "ifNotYet": "Go back to the unit 'Reading to learn', lesson 6 (Author's position and judging arguments) and lesson 1 (Several pieces of evidence for what an article says and suggests). When you see a price, ask 'What will it cost after the first day?' Try it with a pet or a phone.",
       "standards": [
         "RI.7.8",
         "RI.7.1"
@@ -1166,7 +1166,7 @@
       "id": "g7-ready-186",
       "prompt": "On their own, in writing. Question 6: 'A River Runs Free and Keep the Pond both use the Kennebec River. How does each writer use it? Which facts does each one stress, and why?'",
       "lookFor": "A River Runs Free uses it as proof that a river can recover, and stresses the 17 miles and the millions of alewives. Adeyemi uses it to show how different Harlow is, and stresses size: a mighty river against a stream a child can throw a stone across. Each stresses what helps the point they are making. How only one writer uses it is Getting there.",
-      "ifNotYet": "Go back to unit R02, lesson 7 (Two writers, one topic). Read two reviews of the same film or game and list the facts that only one of them mentions. Why did the other leave them out?",
+      "ifNotYet": "Go back to the unit 'Reading to learn', lesson 7 (Two writers, one topic). Read two reviews of the same film or game and list the facts that only one of them mentions. Why did the other leave them out?",
       "standards": [
         "RI.7.9",
         "RI.7.6"
@@ -1176,7 +1176,7 @@
       "id": "g7-ready-187",
       "prompt": "Give your child Your Writing Task (in the readiness check guide). They plan, type and revise the argument in one sitting, with no help. Score the claim and order from 4 to 1, with the scoring guide and the samples beside you.",
       "lookFor": "4 or 3 is Got it: a clear claim, separate reasons in a sensible order, the other side named and answered, an opening, an ending and a mostly formal style. 2 is Getting there: the claim shifts, the reasons overlap, or the other side is missing or dropped. 1 is Not yet. Either side can earn full marks.",
-      "ifNotYet": "Go back to unit W01, lesson 1 (Introducing a claim and acknowledging opposing claims) and lesson 3 (Creating cohesion and concluding an argument). Write only a plan, in ten minutes: one claim, two reasons, the best point against you, and your answer.",
+      "ifNotYet": "Go back to the unit 'Argument and informative writing', lesson 1 (Introducing a claim and acknowledging opposing claims) and lesson 3 (Creating cohesion and concluding an argument). Write only a plan, in ten minutes: one claim, two reasons, the best point against you, and your answer.",
       "standards": [
         "W.7.1.a",
         "W.7.1.c",
@@ -1189,7 +1189,7 @@
       "id": "g7-ready-188",
       "prompt": "Read the same argument again. Score the evidence and reasoning from 4 to 1, with the scoring guide and the samples beside you.",
       "lookFor": "4 or 3 is Got it: facts that fit from at least two of the sources, most of them with the source named, and most of them explained. A 4 uses three or more and says where a fact may not fit this town. 2 is Getting there: numbers dropped in, one source only, or no sign of where they came from. 1 is Not yet.",
-      "ifNotYet": "Go back to unit W01, lesson 2 (Supporting claims with logical reasoning and credible evidence) and unit W03, lesson 2 (Searching, judging accuracy and citing sources). Take three facts from the sources, and after each one write a sentence that begins 'This matters because'.",
+      "ifNotYet": "Go back to the unit 'Argument and informative writing', lesson 2 (Supporting claims with logical reasoning and credible evidence) and the unit 'Research, discussion and presentation', lesson 2 (Searching, judging accuracy and citing sources). Take three facts from the sources, and after each one write a sentence that begins 'This matters because'.",
       "standards": [
         "W.7.1.b",
         "W.7.8",
@@ -1200,7 +1200,7 @@
       "id": "g7-ready-189",
       "prompt": "Read the argument a third time, only for sentences, punctuation and spelling. Score it 2, 1 or 0 with the scoring guide.",
       "lookFor": "2 is Got it: complete and varied sentences, correct punctuation, and words mostly spelled right. A few slips are fine in a first draft written alone. 1 is Getting there: several run-ons, fragments, misplaced phrases or misspelled words. 0 is Not yet.",
-      "ifNotYet": "Go back to unit L01, lesson 3 (Misplaced and dangling modifiers), lesson 5 (Spelling correctly: related words, look-alike endings and confusing pairs) and lesson 6 (Precise and concise: cutting wordiness and redundancy). Read the piece aloud, and cross out every word you can lose without losing meaning.",
+      "ifNotYet": "Go back to the unit 'Grammar and punctuation', lesson 3 (Misplaced and dangling modifiers), lesson 5 (Spelling correctly: related words, look-alike endings and confusing pairs) and lesson 6 (Precise and concise: cutting wordiness and redundancy). Read the piece aloud, and cross out every word you can lose without losing meaning.",
       "standards": [
         "L.7.1.c",
         "L.7.2.b",
@@ -1211,7 +1211,7 @@
       "id": "g7-ready-190",
       "prompt": "Look at how the argument was made: the plan, the typing and the time. Did your child plan first, type the whole argument in one sitting, and revise something that mattered?",
       "lookFor": "A plan with a claim and reasons. A whole typed argument, about 350 words or more, in one sitting of about 90 minutes. At least one change to an idea or a sentence, not only to spelling. A typed piece without a plan or without any change is Getting there.",
-      "ifNotYet": "Go back to unit W02, lesson 6 (Publishing online, linking and citing sources, and writing with others) and lesson 5 (Writing for task, purpose and audience, and revising for the reader). Once a week, read two short articles that disagree, plan for 10 minutes and write for 30.",
+      "ifNotYet": "Go back to the unit 'Narrative writing and the writing process', lesson 6 (Publishing online, linking and citing sources, and writing with others) and lesson 5 (Writing for task, purpose and audience, and revising for the reader). Once a week, read two short articles that disagree, plan for 10 minutes and write for 30.",
       "standards": [
         "W.7.6",
         "W.7.10",

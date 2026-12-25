@@ -23,7 +23,7 @@
       "id": "g5-ready-02",
       "prompt": "Write: 2 × [5 + (9 − 3)] and {20 − [3 × (4 − 1)]} ÷ 11. 'Work these out, from the inside out.'",
       "lookFor": "22 (9 − 3 = 6, 5 + 6 = 11, 2 × 11 = 22). 1 (4 − 1 = 3, 3 × 3 = 9, 20 − 9 = 11, 11 ÷ 11 = 1). Works the innermost group first each time.",
-      "ifNotYet": "Go back to unit M01, lesson 2 (Brackets and braces: groups inside groups). Nest three bowls inside each other as a picture of the groups: finish the smallest bowl first, then the one around it.",
+      "ifNotYet": "Go back to the unit 'Expressions and patterns', lesson 2 (Brackets and braces: groups inside groups). Nest three bowls inside each other as a picture of the groups: finish the smallest bowl first, then the one around it.",
       "standards": [
         "5.OA.A.1"
       ]
@@ -32,7 +32,7 @@
       "id": "g5-ready-09",
       "prompt": "'Work these out: 3.6 × 100, 52.4 ÷ 10, 0.7 × 10² and 815 ÷ 10³. What happens to the digits and the decimal point when you multiply or divide by a power of ten?'",
       "lookFor": "360, 5.24, 70 and 0.815. Multiplying by 10, 100 or 1,000 moves the digits 1, 2 or 3 places to the left, so the decimal point seems to move right; dividing moves them to the right, so the point seems to move left. The number of places matches the number of zeros, or the exponent.",
-      "ifNotYet": "Go back to unit M02, lesson 3 (Moving the decimal point). Write the digits on cards on a place value mat and slide the cards, not the point, one place for each 10.",
+      "ifNotYet": "Go back to the unit 'Place value and powers of ten', lesson 3 (Moving the decimal point). Write the digits on cards on a place value mat and slide the cards, not the point, one place for each 10.",
       "standards": [
         "5.NBT.A.2"
       ]
@@ -41,7 +41,7 @@
       "id": "g5-ready-10",
       "prompt": "Write 4.072. 'Read this number to me and write it in words. Then write it in expanded form.' Then say: 'Write thirty-five and six hundred eight thousandths as a number.'",
       "lookFor": "Four and seventy-two thousandths. 4 × 1 + 0 × (1/10) + 7 × (1/100) + 2 × (1/1,000), or 4 + 0.07 + 0.002. 35.608.",
-      "ifNotYet": "Go back to unit M02, lesson 4 (Reading and writing thousandths). Read decimals by their last place ('seventy-two thousandths') and build them on a place value chart with tenths, hundredths and thousandths columns.",
+      "ifNotYet": "Go back to the unit 'Place value and powers of ten', lesson 4 (Reading and writing thousandths). Read decimals by their last place ('seventy-two thousandths') and build them on a place value chart with tenths, hundredths and thousandths columns.",
       "standards": [
         "5.NBT.A.3.a"
       ]
@@ -50,7 +50,7 @@
       "id": "g5-ready-12",
       "prompt": "'Round 3.786 to the nearest whole number, the nearest tenth and the nearest hundredth.' Then: 'Round 14.952 to the nearest tenth.'",
       "lookFor": "4, 3.8 and 3.79. 15.0 (14.952 is closer to 15.0 than to 14.9).",
-      "ifNotYet": "Go back to unit M02, lesson 6 (Rounding decimals to any place). Draw a number line between the two choices (3.7 and 3.8), mark the halfway point (3.75) and see which side the number falls on.",
+      "ifNotYet": "Go back to the unit 'Place value and powers of ten', lesson 6 (Rounding decimals to any place). Draw a number line between the two choices (3.7 and 3.8), mark the halfway point (3.75) and see which side the number falls on.",
       "standards": [
         "5.NBT.A.4"
       ]
@@ -59,7 +59,7 @@
       "id": "g5-ready-14",
       "prompt": "'Work out 407 × 38 and 2,135 × 24. Estimate first, then check your answers against your estimates.'",
       "lookFor": "15,466 (estimate 400 × 40 = 16,000) and 51,240 (estimate 2,000 × 25 = 50,000, or 2,000 × 24 = 48,000), with two partial products each, lined up correctly.",
-      "ifNotYet": "Go back to unit M03, lessons 2 and 3 (Multiply by two digits with the standard algorithm; Multiply big numbers and check with estimates). Do one problem a day, writing the placeholder zero on the second row and saying 'now I'm multiplying by the tens'.",
+      "ifNotYet": "Go back to the unit 'Multiplying and dividing whole numbers', lessons 2 and 3 (Multiply by two digits with the standard algorithm; Multiply big numbers and check with estimates). Do one problem a day, writing the placeholder zero on the second row and saying 'now I'm multiplying by the tens'.",
       "standards": [
         "5.NBT.B.5"
       ]
@@ -68,7 +68,7 @@
       "id": "g5-ready-16",
       "prompt": "'A factory packs 2,500 bottles of juice into crates that hold 32 bottles each. How many crates are full? How many bottles are left over? How many crates do they need to pack every bottle?'",
       "lookFor": "2,500 ÷ 32 = 78 remainder 4, so 78 full crates with 4 bottles left over, and 79 crates to pack every bottle. Checks with 32 × 78 + 4 = 2,500.",
-      "ifNotYet": "Go back to unit M03, lesson 6 (Area models, remainders and checking). After each division story, ask 'What does the remainder mean here?' and decide together whether to leave it, round up or share it.",
+      "ifNotYet": "Go back to the unit 'Multiplying and dividing whole numbers', lesson 6 (Area models, remainders and checking). After each division story, ask 'What does the remainder mean here?' and decide together whether to leave it, round up or share it.",
       "standards": [
         "5.NBT.B.6"
       ]
@@ -77,7 +77,7 @@
       "id": "g5-ready-17",
       "prompt": "'Work out 4.6 + 2.75 and 10 − 3.48. Show me how you lined them up.' Then: 'Ana says 4.6 + 2.75 is 3.21. What did Ana do wrong?'",
       "lookFor": "7.35 and 6.52, with the decimal points lined up (4.60 + 2.75 and 10.00 − 3.48). Ana lined up the last digits instead of the decimal points, so Ana added the 6 tenths as if they were 6 hundredths.",
-      "ifNotYet": "Go back to unit M04, lessons 1 and 2 (Add decimals to hundredths; Subtract decimals to hundredths). Use money: add $4.60 and $2.75 with real or paper coins, then write it with the points lined up.",
+      "ifNotYet": "Go back to the unit 'Adding, subtracting, multiplying and dividing decimals', lessons 1 and 2 (Add decimals to hundredths; Subtract decimals to hundredths). Use money: add $4.60 and $2.75 with real or paper coins, then write it with the points lined up.",
       "standards": [
         "5.NBT.B.7"
       ]
@@ -86,7 +86,7 @@
       "id": "g5-ready-18",
       "prompt": "'Work out 3.25 × 4, 0.6 × 0.4 and 2.5 × 1.2. For 0.6 × 0.4, shade it on a hundredths grid to show why your answer is right.'",
       "lookFor": "13 (or 13.00), 0.24 and 3 (or 3.00). On the grid, 6 columns of tenths overlap 4 rows of tenths in 24 small squares, which is 24 hundredths.",
-      "ifNotYet": "Go back to unit M04, lessons 3 and 4 (Multiply a decimal by a whole number; Multiply decimals by decimals). Estimate first (2.5 × 1.2 is a little more than 2.5) and use the estimate to place the decimal point.",
+      "ifNotYet": "Go back to the unit 'Adding, subtracting, multiplying and dividing decimals', lessons 3 and 4 (Multiply a decimal by a whole number; Multiply decimals by decimals). Estimate first (2.5 × 1.2 is a little more than 2.5) and use the estimate to place the decimal point.",
       "standards": [
         "5.NBT.B.7"
       ]
@@ -95,7 +95,7 @@
       "id": "g5-ready-21",
       "prompt": "'Work out 3 1/2 + 1 2/3 and 5 1/4 − 2 2/3.'",
       "lookFor": "3 3/6 + 1 4/6 = 4 7/6 = 5 1/6. 5 3/12 − 2 8/12: trade 1 whole for 12/12 to get 4 15/12 − 2 8/12 = 2 7/12 (or 63/12 − 32/12 = 31/12 = 2 7/12).",
-      "ifNotYet": "Go back to unit M05, lessons 3 and 4 (Add mixed numbers with unlike denominators; Subtract mixed numbers with unlike denominators). Draw the wholes as circles and the fractions as pieces, and trade a whole for pieces when there aren't enough to take away.",
+      "ifNotYet": "Go back to the unit 'Adding and subtracting fractions', lessons 3 and 4 (Add mixed numbers with unlike denominators; Subtract mixed numbers with unlike denominators). Draw the wholes as circles and the fractions as pieces, and trade a whole for pieces when there aren't enough to take away.",
       "standards": [
         "5.NF.A.1"
       ]
@@ -104,7 +104,7 @@
       "id": "g5-ready-22",
       "prompt": "'Jun walked 1/2 mile to the museum and then 3/8 mile to the dock. How far did Jun walk? Rosa says the answer is 4/10 mile. Without working it out exactly, how do you know Rosa is wrong?' Then: 'There is 3/4 cup of flour in a bowl. You use 1/3 cup. How much is left?'",
       "lookFor": "7/8 mile. 4/10 is less than 1/2, and Jun walked more than 1/2 mile, so it can't be right (Rosa added the tops and added the bottoms). 9/12 − 4/12 = 5/12 cup.",
-      "ifNotYet": "Go back to unit M05, lessons 5 and 6 (Check with benchmark fractions; Fraction story problems with unlike denominators). Before solving, ask 'Will the answer be more or less than 1/2? More or less than 1?' and check the answer against that guess.",
+      "ifNotYet": "Go back to the unit 'Adding and subtracting fractions', lessons 5 and 6 (Check with benchmark fractions; Fraction story problems with unlike denominators). Before solving, ask 'Will the answer be more or less than 1/2? More or less than 1?' and check the answer against that guess.",
       "standards": [
         "5.NF.A.2"
       ]
@@ -113,7 +113,7 @@
       "id": "g5-ready-23",
       "prompt": "'Five pizzas are shared equally by 8 friends. How much pizza does each friend get? Write it as a division.' Then: 'A 17-foot rope is cut into 5 equal pieces. How long is each piece? Between which two whole numbers of feet is that?'",
       "lookFor": "5/8 of a pizza each, and 5 ÷ 8 = 5/8. 17 ÷ 5 = 17/5 = 3 2/5 feet (3.4 counts too), which is between 3 and 4 feet.",
-      "ifNotYet": "Go back to unit M06, lesson 1 (Fractions as division). Share 3 paper circles among 4 plates by cutting each one into fourths, and say 'each plate gets 3 fourths, so 3 ÷ 4 is 3/4'.",
+      "ifNotYet": "Go back to the unit 'Multiplying fractions', lesson 1 (Fractions as division). Share 3 paper circles among 4 plates by cutting each one into fourths, and say 'each plate gets 3 fourths, so 3 ÷ 4 is 3/4'.",
       "standards": [
         "5.NF.B.3"
       ]
@@ -122,7 +122,7 @@
       "id": "g5-ready-25",
       "prompt": "On grid paper, draw a thick square 3 grid squares on each side and label it 1 square unit. 'Draw a rectangle 5/3 units long and 2/3 unit wide beside it. Tile it with the small squares. What is its area? Multiply the side lengths to check.' Then: 'A rug is 3 1/2 feet by 1 1/2 feet. What is its area?'",
       "lookFor": "Each small square is 1/3 unit on a side and 1/9 of a square unit. The rectangle is 5 squares long and 2 wide, so 10 tiles, 10/9 = 1 1/9 square units, and 5/3 × 2/3 = 10/9 too. 7/2 × 3/2 = 21/4 = 5 1/4 square feet (21 half-foot tiles, and 4 of them make a square foot).",
-      "ifNotYet": "Go back to unit M06, lesson 4 (Area with fraction side lengths). Start with the unit square: color one small square and count how many like it fill the unit square, then tile the rectangle.",
+      "ifNotYet": "Go back to the unit 'Multiplying fractions', lesson 4 (Area with fraction side lengths). Start with the unit square: color one small square and count how many like it fill the unit square, then tile the rectangle.",
       "standards": [
         "5.NF.B.4.b"
       ]
@@ -131,7 +131,7 @@
       "id": "g5-ready-29",
       "prompt": "'Work out 1/3 ÷ 4 and show it with a drawing or a paper strip. Then check your answer by multiplying.' Then: 'What is 1/2 ÷ 3?'",
       "lookFor": "1/12: one third of a strip cut into 4 equal parts, each 1/12 of the whole strip. Check: 1/12 × 4 = 4/12 = 1/3. 1/2 ÷ 3 = 1/6.",
-      "ifNotYet": "Go back to unit M07, lessons 1 and 2 (Sharing a unit fraction; Divide a unit fraction by a whole number). Cut a third of a paper strip, share it among 4 toy figures, then lay one piece along the whole strip to see what fraction it is.",
+      "ifNotYet": "Go back to the unit 'Dividing with unit fractions', lessons 1 and 2 (Sharing a unit fraction; Divide a unit fraction by a whole number). Cut a third of a paper strip, share it among 4 toy figures, then lay one piece along the whole strip to see what fraction it is.",
       "standards": [
         "5.NF.B.7.a"
       ]
@@ -140,7 +140,7 @@
       "id": "g5-ready-30",
       "prompt": "'How many fifths are in 4 wholes? Write it as a division and show it on a number line.' Then: 'Work out 3 ÷ 1/4 and check by multiplying.'",
       "lookFor": "4 ÷ 1/5 = 20: each whole has 5 fifths, so 4 wholes have 20, shown as jumps of 1/5 from 0 to 4. 3 ÷ 1/4 = 12, and 12 × 1/4 = 3.",
-      "ifNotYet": "Go back to unit M07, lessons 3 and 4 (How many unit fractions fit; Divide a whole number by a unit fraction). Use measuring cups: count how many 1/4 cups of rice fill 3 cups.",
+      "ifNotYet": "Go back to the unit 'Dividing with unit fractions', lessons 3 and 4 (How many unit fractions fit; Divide a whole number by a unit fraction). Use measuring cups: count how many 1/4 cups of rice fill 3 cups.",
       "standards": [
         "5.NF.B.7.b"
       ]
@@ -149,7 +149,7 @@
       "id": "g5-ready-32",
       "prompt": "'Change these: 5 centimeters to meters, 3.2 kilograms to grams, 2 1/2 feet to inches, 7 quarts to gallons.'",
       "lookFor": "0.05 meter, 3,200 grams, 30 inches and 1 3/4 gallons (7 ÷ 4). 1.75 gallons, or 1 gallon 3 quarts, counts too.",
-      "ifNotYet": "Go back to unit M08, lessons 1 and 2 (Metric conversions with powers of ten; Customary conversions with fractions and leftovers). Keep a conversion chart on the fridge and change real kitchen and garage measurements together.",
+      "ifNotYet": "Go back to the unit 'Converting measurements and line plots', lessons 1 and 2 (Metric conversions with powers of ten; Customary conversions with fractions and leftovers). Keep a conversion chart on the fridge and change real kitchen and garage measurements together.",
       "standards": [
         "5.MD.A.1"
       ]
@@ -158,7 +158,7 @@
       "id": "g5-ready-35",
       "prompt": "'Eight cups hold this much water, in liters: 1/8, 1/4, 1/4, 3/8, 1/2, 1/2, 1/2, 1/2. Make a line plot. If you poured all the water together and shared it equally among the 8 cups, how much would each cup hold?'",
       "lookFor": "A line plot in eighths with one X at 1/8, two at 1/4, one at 3/8 and four at 1/2. The total is 1/8 + 2/8 + 2/8 + 3/8 + 4 × 4/8 = 24/8 = 3 liters, and 3 ÷ 8 = 3/8 liter in each cup.",
-      "ifNotYet": "Go back to unit M08, lesson 5 (Sharing a total evenly with line plot data). With real cups and a measuring cup, pour them all into a pitcher, then pour it back out evenly, and compare with the math.",
+      "ifNotYet": "Go back to the unit 'Converting measurements and line plots', lesson 5 (Sharing a total evenly with line plot data). With real cups and a measuring cup, pour them all into a pitcher, then pour it back out evenly, and compare with the math.",
       "standards": [
         "5.MD.B.2"
       ]
@@ -167,7 +167,7 @@
       "id": "g5-ready-38",
       "prompt": "Give your child 12 cubes of the same size. 'Say each edge of a cube is 1 centimeter long. What is the volume of one cube? Build a rectangular prism with all 12 cubes. What is its volume?' Then: 'If you left gaps between the cubes, would counting them still tell you the volume of the whole shape? If you built it with 1-inch cubes, would its volume still be 12 cubic centimeters?'",
       "lookFor": "1 cubic centimeter. Any prism such as 3 × 2 × 2 or 6 × 2 × 1, with a volume of 12 cubic centimeters. No: the count is the volume only when there are no gaps and no overlaps. With inch cubes it is 12 cubic inches, a bigger solid, because each cube is bigger, so the unit matters as much as the number.",
-      "ifNotYet": "Go back to unit M09, lessons 1 to 3 (Unit cubes and cubic units; Packing solids with unit cubes; Cubic centimeters, inches, feet and made-up units). Pack a small box with no gaps and count the cubes. Then measure the same box with two sizes of blocks and compare the counts and the units.",
+      "ifNotYet": "Go back to the unit 'Volume', lessons 1 to 3 (Unit cubes and cubic units; Packing solids with unit cubes; Cubic centimeters, inches, feet and made-up units). Pack a small box with no gaps and count the cubes. Then measure the same box with two sizes of blocks and compare the counts and the units.",
       "standards": [
         "5.MD.C.3.a",
         "5.MD.C.3.b",
@@ -178,7 +178,7 @@
       "id": "g5-ready-40",
       "prompt": "'A box is 8 inches long, 5 inches wide and 3 inches tall. What is its volume? Write the formula you used.' Then: 'A crate has a base area of 36 square feet and a height of 4 feet. What is its volume?' Then: 'A box has a volume of 90 cubic centimeters and a base 3 centimeters by 5 centimeters. How tall is it?'",
       "lookFor": "V = l × w × h = 8 × 5 × 3 = 120 cubic inches. V = b × h = 36 × 4 = 144 cubic feet. The base is 3 × 5 = 15 square centimeters, and 90 ÷ 15 = 6 centimeters tall.",
-      "ifNotYet": "Go back to unit M09, lesson 5 (Volume formulas for real boxes). Measure cereal boxes and shoeboxes to the nearest inch and work out their volumes with both formulas.",
+      "ifNotYet": "Go back to the unit 'Volume', lesson 5 (Volume formulas for real boxes). Measure cereal boxes and shoeboxes to the nearest inch and work out their volumes with both formulas.",
       "standards": [
         "5.MD.C.5.b"
       ]
@@ -187,7 +187,7 @@
       "id": "g5-ready-41",
       "prompt": "Draw an L-shaped planter made of two boxes side by side: one 4 feet long, 3 feet wide and 2 feet tall, and one 2 feet long, 3 feet wide and 5 feet tall. 'How much soil fills the whole planter?'",
       "lookFor": "4 × 3 × 2 = 24 cubic feet and 2 × 3 × 5 = 30 cubic feet, so 24 + 30 = 54 cubic feet.",
-      "ifNotYet": "Go back to unit M09, lesson 6 (Volumes that add). Build an L shape from two blocks of cubes, split it with a pencil line, find each part's volume and add them.",
+      "ifNotYet": "Go back to the unit 'Volume', lesson 6 (Volumes that add). Build an L shape from two blocks of cubes, split it with a pencil line, find each part's volume and add them.",
       "standards": [
         "5.MD.C.5.c"
       ]
@@ -196,7 +196,7 @@
       "id": "g5-ready-48",
       "prompt": "'Write an expression for this: take 2/3 of the sum of 9 and 6. Then work it out. Is the answer more or less than 9 + 6? How can you tell before working it out?'",
       "lookFor": "2/3 × (9 + 6) = 2/3 × 15 = 10. (9 + 6) × 2/3 counts too. Less than 15, because 2/3 is less than 1.",
-      "ifNotYet": "Go back to unit M01, lesson 3 (Writing expressions from words) and unit M06, lesson 2 (A fraction of a whole number). Write the expression first, then draw the 15 in 3 equal groups.",
+      "ifNotYet": "Go back to the unit 'Expressions and patterns', lesson 3 (Writing expressions from words) and the unit 'Multiplying fractions', lesson 2 (A fraction of a whole number). Write the expression first, then draw the 15 in 3 equal groups.",
       "standards": [
         "5.OA.A.2",
         "5.NF.B.4.a"
@@ -206,7 +206,7 @@
       "id": "g5-ready-51",
       "prompt": "'Each batch of muffins uses 2 cups of flour and 3 eggs. Make a table for 1 to 4 batches, with the cups of flour first and the eggs second, and graph the pairs. What does the point (6, 9) mean?'",
       "lookFor": "(2, 3), (4, 6), (6, 9) and (8, 12), graphed on labeled axes, in a straight line. (6, 9) means 3 batches use 6 cups of flour and 9 eggs.",
-      "ifNotYet": "Go back to unit M01, lesson 6 (Ordered pairs and graphs) and unit M10, lesson 4 (Graphing data and what the points mean). Bake a double batch together and graph the real amounts.",
+      "ifNotYet": "Go back to the unit 'Expressions and patterns', lesson 6 (Ordered pairs and graphs) and the unit 'The coordinate plane and sorting shapes', lesson 4 (Graphing data and what the points mean). Bake a double batch together and graph the real amounts.",
       "standards": [
         "5.OA.B.3",
         "5.G.A.2"
@@ -216,7 +216,7 @@
       "id": "g5-ready-54",
       "prompt": "Give your child grid paper. 'Plot (2, 1), (8, 1), (8, 4) and (2, 4), and join them in order. What is the most exact name for this shape? Name every family it belongs to. Is it a square?'",
       "lookFor": "A rectangle. It is a quadrilateral, a trapezoid, a parallelogram and a rectangle. It is not a square, because its sides are 6 units and 3 units long.",
-      "ifNotYet": "Go back to unit M10, lesson 2 (Points on the axes and the missing corner) and lesson 6 (Building a shape hierarchy). Plot shapes on grid paper, count the side lengths along the grid, and place each one on the family tree.",
+      "ifNotYet": "Go back to the unit 'The coordinate plane and sorting shapes', lesson 2 (Points on the axes and the missing corner) and lesson 6 (Building a shape hierarchy). Plot shapes on grid paper, count the side lengths along the grid, and place each one on the family tree.",
       "standards": [
         "5.G.A.1",
         "5.G.B.4"
@@ -226,7 +226,7 @@
       "id": "g5-ready-55",
       "prompt": "Write: illumination, navigational, transparent, preservation, unbelievably, microorganism, telescopic, autobiography, hydraulic, irresistible. 'Read these words to me.' Then: 'How did you work out microorganism?'",
       "lookFor": "Reads at least 9 of the 10, breaking them into syllables and word parts: prefixes such as trans-, un-, micro- and ir-, roots such as auto, bio, graph, tele and scope, and suffixes such as -tion, -al, -ible and -ly, for example micro-organ-ism.",
-      "ifNotYet": "Go back to Grade 5 unit F01, lessons 1 to 3 (Suffixes that change a word's sound; Greek and Latin roots in science and history words; Where the stress goes in long words). Build long words from word part cards, read each part, then read the whole word quickly.",
+      "ifNotYet": "Go back to the Grade 5 unit 'Word study and reading smoothly', lessons 1 to 3 (Suffixes that change a word's sound; Greek and Latin roots in science and history words; Where the stress goes in long words). Build long words from word part cards, read each part, then read the whole word quickly.",
       "standards": [
         "RF.5.3.a"
       ]
@@ -235,7 +235,7 @@
       "id": "g5-ready-56",
       "prompt": "Give your child The Heron Rock Logbook (in the readiness check guide). 'Read chapter 1 to yourself. Read to find out what is missing, what the clues are, and who Jun suspects.'",
       "lookFor": "Reads it alone, then says that the keeper's logbook from 1902 is missing from its glass case; the clues are the case that wasn't broken, the key on its hook, a trail of sand to the back door and the smell of peppermint; Jun suspects Mr. Pell.",
-      "ifNotYet": "Go back to unit F01, lesson 5 (Reading with a purpose). Before each read, give your child one question to read for, and talk about the answer afterward.",
+      "ifNotYet": "Go back to the unit 'Word study and reading smoothly', lesson 5 (Reading with a purpose). Before each read, give your child one question to read for, and talk about the answer afterward.",
       "standards": [
         "RF.5.4.a"
       ]
@@ -244,7 +244,7 @@
       "id": "g5-ready-57",
       "prompt": "'Now read chapter 2 out loud to me, the way a storyteller would.' Keep count of the words your child misses.",
       "lookFor": "No more than 19 words missed out of 378 (about 95 in 100 right), in smooth phrases at a talking pace (around 140 words a minute is typical at the end of 5th grade), with a voice that shows feeling, such as Mr. Pell's gruffness, Jun's sudden idea at Peppermint, Rosa's surprise and the quiet last line.",
-      "ifNotYet": "Go back to unit F01, lesson 6 (Reading aloud: prose and poetry). Reread one short passage 3 times over a week, timing a minute each time, and chart how it gets smoother.",
+      "ifNotYet": "Go back to the unit 'Word study and reading smoothly', lesson 6 (Reading aloud: prose and poetry). Reread one short passage 3 times over a week, timing a minute each time, and chart how it gets smoother.",
       "standards": [
         "RF.5.4.b"
       ]
@@ -253,7 +253,7 @@
       "id": "g5-ready-58",
       "prompt": "While your child reads chapter 2 aloud, if a word comes out that doesn't make sense (like cooling for coiling, or sorted for snorted), wait. If your child keeps going, ask 'Does that make sense?'",
       "lookFor": "Notices on their own, or after your question, goes back, rereads the sentence and fixes the word, using the rest of the sentence to check it.",
-      "ifNotYet": "Go back to unit F01, lesson 4 (Confirm, self-correct and reread). When your child reads to you, wait at the end of a sentence that didn't make sense, then ask 'Does that sound right? Does it make sense?'",
+      "ifNotYet": "Go back to the unit 'Word study and reading smoothly', lesson 4 (Confirm, self-correct and reread). When your child reads to you, wait at the end of a sentence that didn't make sense, then ask 'Does that sound right? Does it make sense?'",
       "standards": [
         "RF.5.4.c"
       ]
@@ -262,7 +262,7 @@
       "id": "g5-ready-59",
       "prompt": "'Quote the sentence in chapter 1 that tells you straight out that no one broke into the case.' Then: 'Why does Jun suspect Mr. Pell? Quote the words that made Jun think so.' Then: 'What can you infer about what Aunt Bea thinks of Jun's guess? Quote what she says.'",
       "lookFor": "'The case wasn't broken.' (read word for word, or written with quotation marks). Mr. Pell 'had stomped in yesterday afternoon, scowling under his gray beard,' said fixing the lighthouse was 'a waste of the town's money,' and 'had glared at the logbook case for a long time.' Aunt Bea isn't convinced and thinks Jun is jumping to a conclusion: 'Being sure and being right are two different things, Jun.'",
-      "ifNotYet": "Go back to unit R01, lesson 1 (Quoting to explain and infer). Ask a question about a page you read together, and have your child answer by reading the exact words aloud, then saying what they show.",
+      "ifNotYet": "Go back to the unit 'Reading stories, plays and poems', lesson 1 (Quoting to explain and infer). Ask a question about a page you read together, and have your child answer by reading the exact words aloud, then saying what they show.",
       "standards": [
         "RL.5.1"
       ]
@@ -271,7 +271,7 @@
       "id": "g5-ready-61",
       "prompt": "'What does Her voice was a foghorn mean? What does My heart sank like an anchor tell you about Jun? Which is a metaphor and which is a simile?' Then: 'In chapter 2, what does Jun mean by feeling as foolish as a seagull chasing its own shadow?'",
       "lookFor": "Aunt Bea's voice is very loud and booming (a metaphor: it says her voice is a foghorn). Jun suddenly felt worried and let down, a heavy, sinking feeling (a simile, with like). Jun feels silly for chasing the wrong person, the way a gull chasing its shadow can never catch anything real (a simile, with as).",
-      "ifNotYet": "Go back to unit R01, lesson 4 (Metaphors, similes and words in context). Hunt for comparisons in a book you are reading, and draw what each comparison makes you picture.",
+      "ifNotYet": "Go back to the unit 'Reading stories, plays and poems', lesson 4 (Metaphors, similes and words in context). Hunt for comparisons in a book you are reading, and draw what each comparison makes you picture.",
       "standards": [
         "RL.5.4"
       ]
@@ -280,7 +280,7 @@
       "id": "g5-ready-62",
       "prompt": "'What is a theme of The Heron Rock Logbook? Show me how Jun's challenge, and the way Jun responds to it, shows that theme.' Then: 'Summarize the whole story in 4 or 5 sentences.'",
       "lookFor": "A theme such as 'Don't judge people by first impressions' or 'Look at all the evidence before you blame someone', shown by Jun's quick guess about Mr. Pell, finding out that Mr. Pell helped, and Jun's last line, 'That a scowl isn't a clue.' A summary of the main events in order, in their own words, with no opinions: the logbook disappears the day before the museum opens; Jun suspects grumpy Mr. Pell; Mr. Pell gives Jun a torn corner of the famous page; Jun follows the peppermint clue and finds Rosa scanning the logbook as a surprise; the logbook comes back and Jun learns not to judge by looks.",
-      "ifNotYet": "Go back to unit R01, lesson 3 (Theme from challenges and reflections). After a story, ask 'What was hard for the main character? How did they handle it? What could we learn from that?'",
+      "ifNotYet": "Go back to the unit 'Reading stories, plays and poems', lesson 3 (Theme from challenges and reflections). After a story, ask 'What was hard for the main character? How did they handle it? What could we learn from that?'",
       "standards": [
         "RL.5.2"
       ]
@@ -289,7 +289,7 @@
       "id": "g5-ready-63",
       "prompt": "'How do the two chapters fit together? What job does chapter 1 do in the story, and what job does chapter 2 do? Why do you think the author ended chapter 1 with Suspect number one. Mr. Pell.?'",
       "lookFor": "Chapter 1 sets up the mystery: the problem, the clues and a suspect. Chapter 2 tests that suspect, adds a new clue (the torn corner), solves the mystery and shows what Jun learned. Ending chapter 1 on Jun's guess makes the reader wonder whether Jun is right, so the reader wants to keep going.",
-      "ifNotYet": "Go back to unit R01, lesson 5 (How scenes and stanzas fit together). Retell a story you know on a story map (beginning, problem, clues or rising action, solution, ending) and ask what each chapter adds.",
+      "ifNotYet": "Go back to the unit 'Reading stories, plays and poems', lesson 5 (How scenes and stanzas fit together). Retell a story you know on a story map (beginning, problem, clues or rising action, solution, ending) and ask what each chapter adds.",
       "standards": [
         "RL.5.5"
       ]
@@ -298,7 +298,7 @@
       "id": "g5-ready-64",
       "prompt": "'Jun tells this story. How does Jun's point of view change the way Mr. Pell is described in chapter 1? Find the words that show it.' Then: 'How might Rosa have told chapter 1 differently?'",
       "lookFor": "Because Jun already suspects Mr. Pell, the words make him sound mean and guilty: stomped, scowling, glared. He might simply have been upset about the dock. Rosa knows where the logbook is, so her telling wouldn't be a mystery at all: it might be about worrying that the surprise would be found out, and Mr. Pell wouldn't be a suspect.",
-      "ifNotYet": "Go back to unit R01, lesson 6 (Point of view in words and pictures). Tell one family event from two people's points of view and list the words that change.",
+      "ifNotYet": "Go back to the unit 'Reading stories, plays and poems', lesson 6 (Point of view in words and pictures). Tell one family event from two people's points of view and list the words that change.",
       "standards": [
         "RL.5.6"
       ]
@@ -307,7 +307,7 @@
       "id": "g5-ready-65",
       "prompt": "'Read The Case of the Vanishing Pies and the play Opening Day on your own.' Help with at most two words in each. Then: 'Who took the pies, and how did Dev work it out? What happens in the play?'",
       "lookFor": "Reads both alone with little help. A raccoon took the pies: Dev noticed the tins licked clean, small muddy prints shaped like hands, crumbs leading toward the woods, and the twins' purple fingers from blueberry muffins, then set out an apple core and caught the raccoon. In the play, Jun says sorry to Mr. Pell at the museum's opening, Rosa owns up, and Mr. Pell tells how his grandfather rowed out on the night of the great fog.",
-      "ifNotYet": "Go back to unit R01, lessons 1 and 4 (Quoting to explain and infer; Metaphors, similes and words in context). Share the reading of harder books and plays: take turns by page or by part, stopping now and then to say what has happened.",
+      "ifNotYet": "Go back to the unit 'Reading stories, plays and poems', lessons 1 and 4 (Quoting to explain and infer; Metaphors, similes and words in context). Share the reading of harder books and plays: take turns by page or by part, stopping now and then to say what has happened.",
       "standards": [
         "RL.5.10"
       ]
@@ -316,7 +316,7 @@
       "id": "g5-ready-66",
       "prompt": "Draw the three comic panels for The Case of the Vanishing Pies as the guide describes (stick figures are fine). 'What do the pictures show that the words don't? How does panel 1 change how a reader feels during the story? What feeling does panel 3 give the ending?'",
       "lookFor": "Panel 1 shows the raccoon's eyes and striped tail in the bushes before anyone in the story knows, so the reader is in on the secret and the blame on the twins feels funny or suspenseful. The twins' purple fingers in panel 2 show their innocence at a glance. Panel 3, with the grinning raccoon and Dev's flashlight in the dark, makes the ending funny and cozy.",
-      "ifNotYet": "Go back to unit R01, lesson 6 (Point of view in words and pictures). Look at a page of a graphic novel or a picture book together and ask 'What would we miss if we had only the words?'",
+      "ifNotYet": "Go back to the unit 'Reading stories, plays and poems', lesson 6 (Point of view in words and pictures). Look at a page of a graphic novel or a picture book together and ask 'What would we miss if we had only the words?'",
       "standards": [
         "RL.5.7"
       ]
@@ -325,7 +325,7 @@
       "id": "g5-ready-67",
       "prompt": "'The Heron Rock Logbook and The Case of the Vanishing Pies are both mysteries. How do they handle a similar theme? How are they different?'",
       "lookFor": "Alike: both are about not blaming someone before looking at the evidence; both have someone wrongly suspected (Mr. Pell, the Larkin twins) and clues to follow. Different: Jun jumps to a conclusion and learns the lesson, while Dev is careful from the start and shows the others; Jun tells the logbook story in the first person, and a narrator outside tells the pie story in the third person; the logbook was taken by someone who meant well, and the pies by an animal, which makes that story funnier.",
-      "ifNotYet": "Go back to unit R01, lesson 7 (Comparing two mysteries). Fill in a chart for two mysteries: what went missing, the clues, the wrong suspect, the solution and the lesson.",
+      "ifNotYet": "Go back to the unit 'Reading stories, plays and poems', lesson 7 (Comparing two mysteries). Fill in a chart for two mysteries: what went missing, the clues, the wrong suspect, the solution and the lesson.",
       "standards": [
         "RL.5.9"
       ]
@@ -334,7 +334,7 @@
       "id": "g5-ready-70",
       "prompt": "Give your child How a Lighthouse Shines to read alone, with its headings, diagram and glossary. 'What are two main ideas of How a Lighthouse Shines? Which details support each one?' Then: 'Summarize the article in 3 or 4 sentences.'",
       "lookFor": "For example: a lighthouse is built to be seen and recognized from far away (it is tall, its lens makes one strong beam, it has its own pattern and a fog signal); and lighthouses have changed from keepers to machines (clockwork wound by hand then, electric lamps and sensors now). A short summary in their own words that covers both main ideas without small details.",
-      "ifNotYet": "Go back to unit R02, lesson 2 (Two main ideas and a summary). Give each section a one-line title of your own, then group the titles that go together into main ideas.",
+      "ifNotYet": "Go back to the unit 'Reading to learn', lesson 2 (Two main ideas and a summary). Give each section a one-line title of your own, then group the titles that go together into main ideas.",
       "standards": [
         "RI.5.2"
       ]
@@ -343,7 +343,7 @@
       "id": "g5-ready-72",
       "prompt": "Give your child The Keepers of Heron Rock and its timeline. 'Explain how these events are connected: the shipwrecks and the lighthouse being built; the electric lamp and the keeper's work; the light being automated and the keeper's house falling apart.'",
       "lookFor": "Three wrecks on Heron Rock in five years made the islanders ask for a lighthouse, which was lit in 1857. The electric lamp in 1923 meant the keeper no longer had to carry heavy oil up the stairs or trim a wick, so the work became easier and safer. When the light was automated in 1968, there was nothing left for a keeper to do, so the last keeper moved away; with no one living there, the house began to fall apart (until volunteers fixed it). Uses words such as because, so and as a result.",
-      "ifNotYet": "Go back to unit R02, lesson 5 (How events and ideas connect in history). Make a cause-and-effect chain from a history text, with arrows, and say each arrow out loud as because or so.",
+      "ifNotYet": "Go back to the unit 'Reading to learn', lesson 5 (How events and ideas connect in history). Make a cause-and-effect chain from a history text, with arrows, and say each arrow out loud as because or so.",
       "standards": [
         "RI.5.3"
       ]
@@ -352,7 +352,7 @@
       "id": "g5-ready-73",
       "prompt": "Give your child the logbook entry and the newspaper article about the great fog. 'Both tell about the same night. How are their points of view different? What does each one include that the other leaves out, and why?'",
       "lookFor": "The logbook is the keeper's own firsthand record: short and plain, about the job (the weather, the times, ringing the bell two strokes a minute, the oil used) and how sore the keeper's arms were; it doesn't call the keeper a hero, and it doesn't give the ship's name or how many people were on board. The newspaper is a secondhand account written for the town: it calls the keeper a hero, focuses on the 140 people saved, quotes the captain and a passenger, and tells about the dinner. Can say why: one is a record of duty, the other is news that praises.",
-      "ifNotYet": "Go back to unit R02, lesson 6 (Several accounts, several points of view). Have two family members each write three sentences about the same event, and compare what each one noticed and left out.",
+      "ifNotYet": "Go back to the unit 'Reading to learn', lesson 6 (Several accounts, several points of view). Have two family members each write three sentences about the same event, and compare what each one noticed and left out.",
       "standards": [
         "RI.5.6"
       ]
@@ -361,7 +361,7 @@
       "id": "g5-ready-75",
       "prompt": "Give your child Light the Lamp Again. 'Compare how How a Lighthouse Shines, The Keepers of Heron Rock and Light the Lamp Again are built. What structure does each one use, and how can you tell?'",
       "lookFor": "How a Lighthouse Shines explains and describes, with cause and effect, in sections with headings (because the Earth curves, lights are built tall). The Keepers of Heron Rock is in time order (in 1851, in 1857, then, in 1968) with a timeline. Light the Lamp Again is problem and solution (the rocks are dangerous and the light is dark, so relight it) with reasons in order (our first reason, our second reason, finally).",
-      "ifNotYet": "Go back to unit R02, lesson 4 (Comparing how texts are built). Hunt for signal words: first, then and dates for time order; because and so for cause and effect; the problem is and one solution for problem and solution.",
+      "ifNotYet": "Go back to the unit 'Reading to learn', lesson 4 (Comparing how texts are built). Hunt for signal words: first, then and dates for time order; because and so for cause and effect; the problem is and one solution for problem and solution.",
       "standards": [
         "RI.5.5"
       ]
@@ -370,7 +370,7 @@
       "id": "g5-ready-81",
       "prompt": "Give your child the poem The Old Keeper. 'The poem calls the lighthouse a patient giant with one bright, open eye. What is being compared? What does the speaker mean by like a clock I wake at twelve? What is the poem's theme, and how does the speaker's looking back show it?'",
       "lookFor": "The tall tower is compared to a giant and its lamp to an eye: it stands and watches all night without complaining (a metaphor). The speaker still wakes at midnight out of habit, as regularly as a clock (a simile), even though a switch does the work now. A theme such as 'Caring for others can become part of who you are' or 'Quiet, steady work that keeps others safe matters', shown by the old keeper still checking the light years later.",
-      "ifNotYet": "Go back to unit R01, lessons 3 and 4 (Theme from challenges and reflections; Metaphors, similes and words in context). After reading a poem, ask 'What is the speaker thinking about? What do they care about?'",
+      "ifNotYet": "Go back to the unit 'Reading stories, plays and poems', lessons 3 and 4 (Theme from challenges and reflections; Metaphors, similes and words in context). After reading a poem, ask 'What is the speaker thinking about? What do they care about?'",
       "standards": [
         "RL.5.4",
         "RL.5.2"
@@ -380,7 +380,7 @@
       "id": "g5-ready-89",
       "prompt": "'Write a piece that teaches a reader how lighthouses help sailors, using the texts from English days 1 and 2. Begin with a general observation and your focus, group the information into sections with headings, and add a diagram or picture where it helps.' This piece can take two days.",
       "lookFor": "An introduction that opens with a general observation (such as 'For hundreds of years, sailors have trusted lights on the shore') and states the focus; the information grouped logically into sections with headings; at least one labeled diagram, picture or chart that helps the reader.",
-      "ifNotYet": "Go back to unit W01, lesson 4 (Introducing a topic with an observation and focus). Sort fact cards into piles, give each pile a heading, and write an opening sentence that would make a reader want to keep going.",
+      "ifNotYet": "Go back to the unit 'Opinion and informative writing', lesson 4 (Introducing a topic with an observation and focus). Sort fact cards into piles, give each pile a heading, and write an opening sentence that would make a reader want to keep going.",
       "standards": [
         "W.5.2.a"
       ]
@@ -389,7 +389,7 @@
       "id": "g5-ready-90",
       "prompt": "Read the lighthouse piece together. 'Show me a fact, a definition, a concrete detail, a quotation and an example in your writing. Which words are the special science words for this topic?'",
       "lookFor": "Facts, at least one definition (such as what a lens or a characteristic is), concrete details, a quotation from one of the texts in quotation marks, and an example, plus exact words such as beam, refract, prism, fog signal and automated, used correctly.",
-      "ifNotYet": "Go back to unit W01, lesson 5 (Developing a topic with evidence and precise vocabulary). Make a checklist with the five kinds of information and tick each one off as your child adds it.",
+      "ifNotYet": "Go back to the unit 'Opinion and informative writing', lesson 5 (Developing a topic with evidence and precise vocabulary). Make a checklist with the five kinds of information and tick each one off as your child adds it.",
       "standards": [
         "W.5.2.b",
         "W.5.2.d"
@@ -399,7 +399,7 @@
       "id": "g5-ready-91",
       "prompt": "'Point to words, phrases or clauses that link ideas inside a section and from one section to the next. Read me your ending.'",
       "lookFor": "Linking words such as in contrast, especially, for example, however and as a result, used inside sections and between them; a concluding section that sums up how lighthouses help sailors, perhaps with a final thought.",
-      "ifNotYet": "Go back to unit W01, lesson 6 (Linking across categories and concluding an informative piece). Read the last sentence of one section and the first of the next aloud, and add a link that carries the reader across.",
+      "ifNotYet": "Go back to the unit 'Opinion and informative writing', lesson 6 (Linking across categories and concluding an informative piece). Read the last sentence of one section and the first of the next aloud, and add a link that carries the reader across.",
       "standards": [
         "W.5.2.c",
         "W.5.2.e"
@@ -409,7 +409,7 @@
       "id": "g5-ready-92",
       "prompt": "'Write a short mystery story, real or made up. Introduce a narrator or characters, set up the situation, and make the events unfold in an order that makes sense.'",
       "lookFor": "An opening that introduces the narrator or main character and the mystery, and events that follow naturally from one to the next, through clues, to a solution.",
-      "ifNotYet": "Go back to unit W02, lesson 1 (Setting up a situation and events that unfold naturally). Plan on a story map first: who, where, what goes missing or wrong, three clues and the solution.",
+      "ifNotYet": "Go back to the unit 'Story writing and the writing process', lesson 1 (Setting up a situation and events that unfold naturally). Plan on a story map first: who, where, what goes missing or wrong, three clues and the solution.",
       "standards": [
         "W.5.3.a"
       ]
@@ -418,7 +418,7 @@
       "id": "g5-ready-93",
       "prompt": "Read the mystery together. 'Show me where you used dialogue, where you used description, and where you slowed down for an important moment or sped past a dull part. Show me how a character responds to something.'",
       "lookFor": "Dialogue that moves the story along, description of characters and places, an important moment told slowly with more detail and a quick jump past less important time (such as 'Two days later...'), and a character's reaction shown through words or actions.",
-      "ifNotYet": "Go back to unit W02, lesson 2 (Dialogue, description and pacing). Tell one exciting moment two ways, fast and slow, and keep the slow version in the story.",
+      "ifNotYet": "Go back to the unit 'Story writing and the writing process', lesson 2 (Dialogue, description and pacing). Tell one exciting moment two ways, fast and slow, and keep the slow version in the story.",
       "standards": [
         "W.5.3.b"
       ]
@@ -427,7 +427,7 @@
       "id": "g5-ready-94",
       "prompt": "'Find three places in your story where you used exact words or the senses: sight, sound, smell, touch or taste. Change one plain word into a more exact one now.'",
       "lookFor": "Concrete words (crept instead of went, a rusty brass key instead of a key) and sensory details (the smell of peppermint, the creak of the stairs), and one word made more exact on the spot.",
-      "ifNotYet": "Go back to unit W02, lesson 3 (Concrete words, sensory details and quick writes). Do a 5-minute senses walk: jot what you see, hear, smell and feel, then use two of them in a sentence.",
+      "ifNotYet": "Go back to the unit 'Story writing and the writing process', lesson 3 (Concrete words, sensory details and quick writes). Do a 5-minute senses walk: jot what you see, hear, smell and feel, then use two of them in a sentence.",
       "standards": [
         "W.5.3.d"
       ]
@@ -436,7 +436,7 @@
       "id": "g5-ready-95",
       "prompt": "'Point to the words, phrases and clauses that move the reader through time, such as later that night or as soon as the door opened. Read me your ending. How does it follow from what happened?'",
       "lookFor": "A variety of transitions, including clauses (after the bell stopped ringing, by the time we got there), and a conclusion that comes out of the events and solves the mystery, perhaps with what a character learned.",
-      "ifNotYet": "Go back to unit W02, lesson 4 (Transition clauses and a conclusion that follows). Keep a list of time transitions by the writing spot, and test the ending by asking 'Does this answer the question the story started with?'",
+      "ifNotYet": "Go back to the unit 'Story writing and the writing process', lesson 4 (Transition clauses and a conclusion that follows). Keep a list of time transitions by the writing spot, and test the ending by asking 'Does this answer the question the story started with?'",
       "standards": [
         "W.5.3.c",
         "W.5.3.e"
@@ -446,7 +446,7 @@
       "id": "g5-ready-98",
       "prompt": "Sit beside your child at a computer or tablet with a keyboard. 'Type your piece about lighthouses, at least two pages, in this sitting.' Then add one suggestion as a comment, or in a shared document that you set up yourself and share only with family you choose: 'Read my comment and decide how to use it. Then get it ready to share with a title and a picture or diagram.'",
       "lookFor": "Types at least two pages (about 500 words, double spaced) in one sitting, with paragraphs and headings, saves the file, answers your comment by changing the piece or explaining why not, and publishes it with a title and an image.",
-      "ifNotYet": "Go back to unit W02, lesson 6 (Typing two pages, publishing and writing with others online). Type for 15 minutes a few times a week, copying a favorite poem or writing a family newsletter, and chart the word count.",
+      "ifNotYet": "Go back to the unit 'Story writing and the writing process', lesson 6 (Typing two pages, publishing and writing with others online). Type for 15 minutes a few times a week, copying a favorite poem or writing a family newsletter, and chart the word count.",
       "standards": [
         "W.5.6"
       ]
@@ -455,7 +455,7 @@
       "id": "g5-ready-99",
       "prompt": "'Do a short research project on this question: What was life like for a lighthouse keeper? Use at least two of the texts from English days 1 and 2, and a library book if you like, and look at different parts of the question, such as the nightly work, the dangers and how the job changed. Take short notes as you read, and keep a list of your sources. Then write a few paragraphs.'",
       "lookFor": "Uses several sources, covers at least two different parts of the question (such as the nightly climb, trimming the wick and winding the clockwork; ringing the bell all night in fog; automation ending the job), and puts it together in their own words.",
-      "ifNotYet": "Go back to unit W03, lesson 1 (Researching with several sources). Write the question in the middle of a page with three smaller questions around it, then find one fact for each in a different source.",
+      "ifNotYet": "Go back to the unit 'Research, talking and listening', lesson 1 (Researching with several sources). Write the question in the middle of a page with three smaller questions around it, then find one fact for each in a different source.",
       "standards": [
         "W.5.7"
       ]
@@ -464,7 +464,7 @@
       "id": "g5-ready-100",
       "prompt": "'Show me your notes for the research project. Read me one note that summarizes a whole section and one that paraphrases a single sentence. Where is your list of sources?'",
       "lookFor": "Short notes in their own words, not copied sentences (any exact words in quotation marks), a summary of a section and a paraphrase of a sentence, and a list of the sources with their titles.",
-      "ifNotYet": "Go back to unit W03, lesson 2 (Summarizing, paraphrasing and listing sources). Read a sentence, turn the page over, say it in your own words, then write it down.",
+      "ifNotYet": "Go back to the unit 'Research, talking and listening', lesson 2 (Summarizing, paraphrasing and listing sources). Read a sentence, turn the page over, say it in your own words, then write it down.",
       "standards": [
         "W.5.8"
       ]
@@ -473,7 +473,7 @@
       "id": "g5-ready-101",
       "prompt": "'Write a paragraph comparing Jun and Rosa, or Jun and Dev. Use at least two specific details from the stories, quoted or told in your own words, and explain what each detail shows.'",
       "lookFor": "A clear point of comparison, at least two specific details from the texts (quoted exactly or paraphrased), and an explanation of what each one shows about the characters.",
-      "ifNotYet": "Go back to unit W03, lesson 3 (Comparing characters with evidence). Fill in a chart with a detail and what it shows for each character, then turn each row into a sentence.",
+      "ifNotYet": "Go back to the unit 'Research, talking and listening', lesson 3 (Comparing characters with evidence). Fill in a chart with a detail and what it shows for each character, then turn each row into a sentence.",
       "standards": [
         "W.5.9.a",
         "RL.5.3"
@@ -483,7 +483,7 @@
       "id": "g5-ready-104",
       "prompt": "A day before you talk about whether to relight Heron Rock Light, ask your child to reread Light the Lamp Again and The Keepers of Heron Rock and jot down a few notes. When you start: 'Bring your notes. What do you already know that will help us talk about this?'",
       "lookFor": "Comes with notes from the texts, uses them during the talk (points to a fact, reads out a number), and brings in other things they know, such as how a lighthouse helps sailors from the science article.",
-      "ifNotYet": "Go back to unit W03, lesson 5 (Coming prepared, rules and roles). Before a family talk, give your child the question a day early and ask for three notes to bring.",
+      "ifNotYet": "Go back to the unit 'Research, talking and listening', lesson 5 (Coming prepared, rules and roles). Before a family talk, give your child the question a day early and ask for three notes to bring.",
       "standards": [
         "SL.5.1.a"
       ]
@@ -492,7 +492,7 @@
       "id": "g5-ready-105",
       "prompt": "Before the talk, agree on two or three rules together, and give your child a role, such as discussion leader or summarizer. Watch during the whole check too: does your child listen, wait for a turn and stay on the topic?",
       "lookFor": "Carries out the role (the leader opens with a question and keeps the talk on topic; the summarizer sums up when asked) and follows the rules you agreed on, with no more than one or two interruptions in a sitting.",
-      "ifNotYet": "Go back to unit W03, lesson 5 (Coming prepared, rules and roles). Write your discussion rules on a card, and take turns with the roles in family talks.",
+      "ifNotYet": "Go back to the unit 'Research, talking and listening', lesson 5 (Coming prepared, rules and roles). Write your discussion rules on a card, and take turns with the roles in family talks.",
       "standards": [
         "SL.5.1.b"
       ]
@@ -501,7 +501,7 @@
       "id": "g5-ready-106",
       "prompt": "Keep talking. Say: 'I think a museum is enough. Boats have GPS now.' Keep going for at least five turns each. Then ask: 'What were the key ideas we talked about? What can we conclude? Did your thinking change?'",
       "lookFor": "Asks specific questions ('What happens if the GPS stops working?'), answers yours with reasons, and builds on what you said ('That's true, but...', 'Adding to your point...'). Then sums up the main ideas from both sides, draws a conclusion from them, and says whether and how their view changed.",
-      "ifNotYet": "Go back to unit W03, lesson 6 (Building on ideas and drawing conclusions). Practice sentence starters in family talks: 'What do you mean by...?', 'Building on what you said...', 'So we agree that...', 'Now I think...'",
+      "ifNotYet": "Go back to the unit 'Research, talking and listening', lesson 6 (Building on ideas and drawing conclusions). Practice sentence starters in family talks: 'What do you mean by...?', 'Building on what you said...', 'So we agree that...', 'Now I think...'",
       "standards": [
         "SL.5.1.c",
         "SL.5.1.d"
@@ -511,7 +511,7 @@
       "id": "g5-ready-107",
       "prompt": "Read this aloud once while your child just listens: 'Gray seals spend most of their lives at sea, but they come ashore on rocky islands to rest and to have their pups. A seal pup is born with a soft, white coat. For about three weeks, it drinks its mother's rich milk and grows fat quickly. Then the mother goes back to the sea, and the pup must learn to swim and find food on its own.' 'Summarize what you heard.' Then: 'Look at the visitor graph with Light the Lamp Again and summarize what it shows.'",
       "lookFor": "Summarizes the main points in their own words, not word for word: gray seals live at sea but come ashore on islands to rest and have pups; the white, fluffy pups grow fast on their mother's milk for about three weeks; then the pup is on its own. For the graph: visitors grew every summer, from 1,200 to 2,800 to 4,500, nearly four times as many in three summers.",
-      "ifNotYet": "Go back to unit W03, lesson 6 (Building on ideas and drawing conclusions). Read a short paragraph aloud and ask for the main points in one or two sentences; do the same with a chart in a newspaper or a weather map.",
+      "ifNotYet": "Go back to the unit 'Research, talking and listening', lesson 6 (Building on ideas and drawing conclusions). Read a short paragraph aloud and ask for the main points in one or two sentences; do the same with a chart in a newspaper or a weather map.",
       "standards": [
         "SL.5.2"
       ]
@@ -520,7 +520,7 @@
       "id": "g5-ready-108",
       "prompt": "Give this short speech while your child listens: 'Our family should walk to the library instead of driving. First, it is good exercise. Doctors say kids need about an hour of activity every day, and the walk there and back takes 40 minutes. Second, it saves money. Last month we spent about $12 on gas just for library trips. Third, walking with friends is more fun.' 'Summarize my points. What evidence did I give for each? Which one had no evidence?'",
       "lookFor": "Walk instead of drive, for three reasons: exercise (kids need about an hour a day, and the walk is 40 minutes), money (about $12 of gas last month) and fun. The third reason, that walking with friends is more fun, had no evidence.",
-      "ifNotYet": "Go back to unit W03, lesson 4 (How authors and speakers support their points). Listen to a short ad or a family member's case for a movie night, and count the reasons and the evidence on your fingers.",
+      "ifNotYet": "Go back to the unit 'Research, talking and listening', lesson 4 (How authors and speakers support their points). Listen to a short ad or a family member's case for a movie night, and count the reasons and the evidence on your fingers.",
       "standards": [
         "SL.5.3"
       ]
@@ -529,7 +529,7 @@
       "id": "g5-ready-109",
       "prompt": "'Give me a 2-minute talk: your side of our talk about relighting Heron Rock Light, or a report on how lighthouses help sailors, as if I were your class. Use your writing to help, but don't read it word for word.'",
       "lookFor": "Ideas in a logical order (an opening, the main points, an ending), facts and details that fit, and clear speech at a pace that is easy to follow, looking up at the listener.",
-      "ifNotYet": "Go back to unit W03, lesson 7 (Presenting with multimedia and formal English). Practice short talks from 3 note cards (opening, points, ending), first to a mirror, then to the family.",
+      "ifNotYet": "Go back to the unit 'Research, talking and listening', lesson 7 (Presenting with multimedia and formal English). Practice short talks from 3 note cards (opening, points, ending), first to a mirror, then to the family.",
       "standards": [
         "SL.5.4"
       ]
@@ -538,7 +538,7 @@
       "id": "g5-ready-110",
       "prompt": "'Add something to your talk that helps your listener: a diagram, a chart, a picture, or a sound, such as a foghorn you record yourself on a voice recorder that works without the internet. Show me when you would use it and why.'",
       "lookFor": "Adds at least one visual or sound that develops a main idea (such as the lens diagram while explaining the beam, or the visitor graph during that reason), and uses it at the right moment.",
-      "ifNotYet": "Go back to unit W03, lesson 7. Before a talk, ask 'What could your listener see or hear that would help?' and add one thing at a time.",
+      "ifNotYet": "Go back to the unit 'Research, talking and listening', lesson 7. Before a talk, ask 'What could your listener see or hear that would help?' and add one thing at a time.",
       "standards": [
         "SL.5.5"
       ]
@@ -547,7 +547,7 @@
       "id": "g5-ready-111",
       "prompt": "'Tell me about the logbook mystery the way you would tell a friend at the park.' Then: 'Now welcome visitors to the museum's opening, the way Aunt Bea did in the play.'",
       "lookFor": "Uses relaxed, everyday speech with the friend ('So you won't believe what happened...') and formal English for the visitors (complete sentences, no slang, 'Good morning, and welcome...'), and can say why each one fits.",
-      "ifNotYet": "Go back to unit W03, lesson 7 (Presenting with multimedia and formal English). Play 'Who's listening?': tell the same news to a pretend principal and then to a best friend.",
+      "ifNotYet": "Go back to the unit 'Research, talking and listening', lesson 7 (Presenting with multimedia and formal English). Play 'Who's listening?': tell the same news to a pretend principal and then to a best friend.",
       "standards": [
         "SL.5.6"
       ]
@@ -556,7 +556,7 @@
       "id": "g5-ready-112",
       "prompt": "Write: After the storm, Jun and Rosa raced up the stairs, but the lamp was already lit. Wow! 'Find the conjunctions, the prepositions and the interjection. What job does each one do here?'",
       "lookFor": "Conjunctions: and (joins Jun and Rosa) and but (joins two ideas that contrast). Prepositions: after (tells when, linking to the storm) and up (tells where, linking to the stairs). Interjection: Wow! (shows a sudden strong feeling).",
-      "ifNotYet": "Go back to Grade 5 unit L01, lesson 1 (Conjunctions, prepositions and interjections). Color-code sentences in a book: conjunctions join, prepositions show where or when, interjections burst out with feeling.",
+      "ifNotYet": "Go back to the Grade 5 unit 'Grammar and punctuation', lesson 1 (Conjunctions, prepositions and interjections). Color-code sentences in a book: conjunctions join, prepositions show where or when, interjections burst out with feeling.",
       "standards": [
         "L.5.1.a"
       ]
@@ -565,7 +565,7 @@
       "id": "g5-ready-113",
       "prompt": "'Finish each sentence with a perfect tense of climb: By last summer, Rosa ___ the lighthouse stairs fifty times. So far this week, Jun ___ them twice. By tomorrow night, we ___ them again.'",
       "lookFor": "had climbed (past perfect), has climbed (present perfect), will have climbed (future perfect).",
-      "ifNotYet": "Go back to unit L01, lesson 3 (The perfect tenses: had walked, have walked, will have walked). Draw a timeline and mark when each action is finished: before a past time, up to now, or before a future time.",
+      "ifNotYet": "Go back to the unit 'Grammar and punctuation', lesson 3 (The perfect tenses: had walked, have walked, will have walked). Draw a timeline and mark when each action is finished: before a past time, up to now, or before a future time.",
       "standards": [
         "L.5.1.b"
       ]
@@ -574,7 +574,7 @@
       "id": "g5-ready-114",
       "prompt": "'Finish these with the right form of the verb: Before the museum opened, Aunt Bea ___ (clean) the case. Right now, Rosa ___ (scan) the pages. If fog ___ (come) tonight, the horn ___ (sound).'",
       "lookFor": "had cleaned (finished before another past event; cleaned is right too, because before already shows the order); is scanning (happening now); comes and will sound (a condition and what follows). If fog came, the horn would sound is right too.",
-      "ifNotYet": "Go back to unit L01, lesson 4 (Verb tense for time, order and conditions, and fixing tense shifts). Make if-then sentences about tomorrow's plans and talk about what each verb tells about time.",
+      "ifNotYet": "Go back to the unit 'Grammar and punctuation', lesson 4 (Verb tense for time, order and conditions, and fixing tense shifts). Make if-then sentences about tomorrow's plans and talk about what each verb tells about time.",
       "standards": [
         "L.5.1.c"
       ]
@@ -583,7 +583,7 @@
       "id": "g5-ready-116",
       "prompt": "'Finish these with either and or, neither and nor, or both and and: ___ Jun ___ Mr. Pell took the logbook. We can ___ ride bikes ___ walk to the dock. The keeper was ___ tired ___ proud.'",
       "lookFor": "Neither Jun nor Mr. Pell took the logbook. We can either ride bikes or walk to the dock. The keeper was both tired and proud. Another pair counts if both of its words are there and the sentence makes sense, such as Either Jun or Mr. Pell took the logbook. If your child never uses one of the three pairs, ask for a sentence with it.",
-      "ifNotYet": "Go back to unit L01, lesson 2 (Correlative conjunctions: either and or, neither and nor). Make pair cards (either, or; neither, nor; both, and) and build silly sentences with them.",
+      "ifNotYet": "Go back to the unit 'Grammar and punctuation', lesson 2 (Correlative conjunctions: either and or, neither and nor). Make pair cards (either, or; neither, nor; both, and) and build silly sentences with them.",
       "standards": [
         "L.5.1.e"
       ]
@@ -592,7 +592,7 @@
       "id": "g5-ready-117",
       "prompt": "Say this sentence and have your child write it: The keeper trimmed the wick, wound the clockwork, polished the lens and rang the bell.",
       "lookFor": "Commas between the items in the series: trimmed the wick, wound the clockwork, polished the lens and rang the bell (a comma before and is fine too).",
-      "ifNotYet": "Go back to unit L01, lesson 5 (Commas: lists, openers, yes and no, tag questions and names). Write a list of chores as one sentence, and say 'pause' at each comma.",
+      "ifNotYet": "Go back to the unit 'Grammar and punctuation', lesson 5 (Commas: lists, openers, yes and no, tag questions and names). Write a list of chores as one sentence, and say 'pause' at each comma.",
       "standards": [
         "L.5.2.a"
       ]
@@ -601,7 +601,7 @@
       "id": "g5-ready-118",
       "prompt": "Say these and have your child write them: After the fog lifted the ship sailed into the harbor. Carefully Rosa turned the page. Well that was a surprise.",
       "lookFor": "A comma after each opening part: After the fog lifted, the ship sailed into the harbor. Carefully, Rosa turned the page. Well, that was a surprise.",
-      "ifNotYet": "Go back to unit L01, lesson 5. Find sentences in a book that start with an opener and point to the comma that ends it.",
+      "ifNotYet": "Go back to the unit 'Grammar and punctuation', lesson 5. Find sentences in a book that start with an opener and point to the comma that ends it.",
       "standards": [
         "L.5.2.b"
       ]
@@ -610,7 +610,7 @@
       "id": "g5-ready-119",
       "prompt": "Say these and have your child write them: Yes I can come. You found the corner didn't you? Jun did you move it? Is that you Mr. Pell?",
       "lookFor": "Yes, I can come. You found the corner, didn't you? Jun, did you move it? Is that you, Mr. Pell?",
-      "ifNotYet": "Go back to unit L01, lesson 5. Write notes to each other that use a name, a yes or no, and a tag question, and check the commas together.",
+      "ifNotYet": "Go back to the unit 'Grammar and punctuation', lesson 5. Write notes to each other that use a name, a yes or no, and a tag question, and check the commas together.",
       "standards": [
         "L.5.2.c"
       ]
@@ -619,7 +619,7 @@
       "id": "g5-ready-120",
       "prompt": "'Write these titles the right way, by hand: the story the heron rock logbook, the poem the old keeper, the newspaper tamsen island gazette, and a made-up book called my summer at the lighthouse.'",
       "lookFor": "\"The Heron Rock Logbook\" and \"The Old Keeper\" in quotation marks, because they are a story and a poem. Tamsen Island Gazette and My Summer at the Lighthouse underlined (or in italics when typed), because they are a newspaper and a book. Capital letters on the important words.",
-      "ifNotYet": "Go back to unit L01, lesson 6 (Titles of works and spelling with references). Sort titles from around the house into long works (underline) and short works (quotation marks).",
+      "ifNotYet": "Go back to the unit 'Grammar and punctuation', lesson 6 (Titles of works and spelling with references). Sort titles from around the house into long works (underline) and short works (quotation marks).",
       "standards": [
         "L.5.2.d"
       ]
@@ -628,7 +628,7 @@
       "id": "g5-ready-122",
       "prompt": "Write: The fog was thick. The fog was gray. It rolled over the harbor. 'Combine these into one sentence.' Then: 'Expand this one so a reader can see it: The keeper climbed.' Then: 'Shorten this one: Jun walked down the hill slowly and in a slow way because Jun was feeling foolish and silly.'",
       "lookFor": "For example: 'The thick, gray fog rolled over the harbor.' 'The tired keeper climbed the 96 winding steps to the lamp.' 'Feeling foolish, Jun walked slowly down the hill.' Can say how each change helps the reader.",
-      "ifNotYet": "Go back to unit L01, lessons 2 and 7 (Correlative conjunctions: either and or, neither and nor; Sentence style and varieties of English). Take a choppy paragraph and rebuild it together: join, add and cut.",
+      "ifNotYet": "Go back to the unit 'Grammar and punctuation', lessons 2 and 7 (Correlative conjunctions: either and or, neither and nor; Sentence style and varieties of English). Take a choppy paragraph and rebuild it together: join, add and cut.",
       "standards": [
         "L.5.3.a"
       ]
@@ -637,7 +637,7 @@
       "id": "g5-ready-123",
       "prompt": "Give your child the play Opening Day. 'Compare how Mr. Pell talks with how Aunt Bea talks at the start, and with how Jun and Rosa whisper. Find words that show the differences. Why might a writer make characters talk differently?'",
       "lookFor": "Mr. Pell uses an island way of speaking and casual words: Mornin', wicked foggy, ayuh, ain't nobody, them six, better'n, take a spell. Aunt Bea uses formal English for her speech: 'We are honored to share with you...' Jun and Rosa use relaxed everyday English. Writers do this to show where characters come from, who they are talking to, and how they feel, and to make them sound real.",
-      "ifNotYet": "Go back to unit L01, lesson 7 (Sentence style and varieties of English). Read dialogue aloud from a book where characters speak differently, and talk about what each way of speaking tells you.",
+      "ifNotYet": "Go back to the unit 'Grammar and punctuation', lesson 7 (Sentence style and varieties of English). Read dialogue aloud from a book where characters speak differently, and talk about what each way of speaking tells you.",
       "standards": [
         "L.5.3.b"
       ]
@@ -646,7 +646,7 @@
       "id": "g5-ready-125",
       "prompt": "Write: photograph, telescope, autograph, biology, transport, portable, inspect, spectator. 'What do the roots photo, tele, auto, graph, bio, port and spect mean? Use them to tell me what each word means.'",
       "lookFor": "photo: light; tele: far; auto: self; graph: write or draw; bio: life; port: carry; spect: look. A photograph is a picture made with light; a telescope helps you see far away; an autograph is a name written by the person themselves; biology is the study of life; transport is to carry across; portable means able to be carried; inspect means to look into closely; a spectator is someone who watches.",
-      "ifNotYet": "Go back to unit L02, lesson 2 (Greek and Latin affixes and roots). Make a root tree for one root (port: transport, portable, import, export, report) and add to it all week.",
+      "ifNotYet": "Go back to the unit 'Word meanings', lesson 2 (Greek and Latin affixes and roots). Make a root tree for one root (port: transport, portable, import, export, report) and add to it all week.",
       "standards": [
         "L.5.4.b"
       ]
@@ -655,7 +655,7 @@
       "id": "g5-ready-126",
       "prompt": "Give your child a dictionary and a thesaurus (print, or an app that works without the internet). 'Look up characteristic. How do you say it, and which syllable is stressed? Which meaning fits the word in How a Lighthouse Shines?' Then: 'Use the thesaurus to find a more exact word for said in: I don't want your old book, Mr. Pell said.'",
       "lookFor": "char-ac-ter-IS-tic, with the strongest stress on the fourth syllable, read from the pronunciation guide; picks the meaning 'a special quality or feature that something can be recognized by'. Picks an exact word that fits, such as snorted, grumbled or muttered.",
-      "ifNotYet": "Go back to unit L02, lesson 3 (Dictionaries, glossaries and thesauruses). Look up one interesting word a day together: say it from the pronunciation guide and choose the meaning that fits where you found it.",
+      "ifNotYet": "Go back to the unit 'Word meanings', lesson 3 (Dictionaries, glossaries and thesauruses). Look up one interesting word a day together: say it from the pronunciation guide and choose the meaning that fits where you found it.",
       "standards": [
         "L.5.4.c"
       ]
@@ -664,7 +664,7 @@
       "id": "g5-ready-128",
       "prompt": "'In a mystery, what is a red herring? Was Mr. Pell's scowl a red herring?' Then: 'What does the saying Don't judge a book by its cover mean? Which character in the logbook story shows it?' Then: 'What does Better safe than sorry mean, and who says it in the pie story?'",
       "lookFor": "A false clue that leads you away from the truth; yes, Mr. Pell's scowl led Jun to the wrong suspect. Don't decide what someone or something is like from how they look; Mr. Pell looks grumpy but is kind and helpful. It is wiser to be careful ahead of time than to have trouble later; Dev's grandmother says it when she keeps the new pie in a box with a lid.",
-      "ifNotYet": "Go back to unit L02, lesson 5 (Idioms, adages and proverbs). Collect sayings you hear in a week, and act out what they say word for word and what they really mean.",
+      "ifNotYet": "Go back to the unit 'Word meanings', lesson 5 (Idioms, adages and proverbs). Collect sayings you hear in a week, and act out what they say word for word and what they really mean.",
       "standards": [
         "L.5.5.b"
       ]
@@ -673,7 +673,7 @@
       "id": "g5-ready-129",
       "prompt": "'In The Keepers of Heron Rock, the keeper wound the clockwork, and in How a Lighthouse Shines the keeper had to wind it by hand. How do you say wind there? How is it different from the wind in a storm?' Then: 'Rosa didn't want the old page to tear. Use tear in a sentence with a different meaning.' Then: 'Give a synonym and an antonym for gruff.'",
       "lookFor": "Wind rhymes with find and means to turn a key or handle to tighten a spring; the wind in a storm rhymes with pinned and is moving air: same spelling, different sound and meaning (homographs). A sentence with tear meaning a drop from your eye, such as 'A tear rolled down my cheek.' Gruff: a synonym such as grumpy, rough or harsh, and an antonym such as gentle, friendly or kind.",
-      "ifNotYet": "Go back to unit L02, lesson 6 (Synonyms, antonyms and homographs). Keep a list of homographs (wind, tear, read, lead, live) and make a sentence that uses both meanings of one.",
+      "ifNotYet": "Go back to the unit 'Word meanings', lesson 6 (Synonyms, antonyms and homographs). Keep a list of homographs (wind, tear, read, lead, live) and make a sentence that uses both meanings of one.",
       "standards": [
         "L.5.5.c"
       ]
@@ -682,7 +682,7 @@
       "id": "g5-ready-130",
       "prompt": "'Finish each sentence with however, although or moreover: The old light could be seen 14 miles away. ___, the buoy can be seen only 3 miles away. ___ the lighthouse is dark, sailors still know where the rocks are from their charts. A new lamp is cheap to run. ___, it would bring more visitors.' Then: 'Use the word evidence in a sentence about the letter.'",
       "lookFor": "However (shows a contrast), Although (sets up a contrast in one sentence), Moreover (adds another point). A sentence that uses evidence correctly, such as 'The visitor numbers are evidence that people like the museum.'",
-      "ifNotYet": "Go back to unit L02, lesson 7 (Signal words and academic words). Keep a signal word chart (adding: moreover, in addition; contrast: however, although) and use one in each piece of writing.",
+      "ifNotYet": "Go back to the unit 'Word meanings', lesson 7 (Signal words and academic words). Keep a signal word chart (adding: moreover, in addition; contrast: however, although) and use one in each piece of writing.",
       "standards": [
         "L.5.6"
       ]
@@ -691,7 +691,7 @@
       "id": "g5-ready-139",
       "prompt": "'A soft basketball weighs 600 grams. Somebody pumps it up until it is hard and weighs it again. Now it weighs 605 grams. Where did the 5 grams come from?' Then: 'Draw what you would see inside the soft ball and the hard ball if you could zoom in far enough.'",
       "lookFor": "The 5 grams are the air that was pumped in. Air is matter, so it has weight. The drawing shows separate particles with empty space between them in both balls, and more particles, closer together, in the hard one. A usual wrong idea is that air weighs nothing, so the scale must be wrong.",
-      "ifNotYet": "Go back to unit S01, lesson 1 (Too small to see). Catch air in a plastic bag, squeeze it, and draw the particles pushing back on the sides.",
+      "ifNotYet": "Go back to the unit 'What matter is made of', lesson 1 (Too small to see). Catch air in a plastic bag, squeeze it, and draw the particles pushing back on the sides.",
       "standards": [
         "5-PS1-1"
       ]
@@ -700,7 +700,7 @@
       "id": "g5-ready-140",
       "prompt": "Say that this is a story to think about, not something to try. 'In a lab, a chemist mixes 56 grams of gray iron powder with 32 grams of yellow sulfur powder. A magnet still pulls the gray bits out. Then she heats the mix in a closed tube. It glows, and afterward there is one black solid. A magnet doesn't pull it, and nothing yellow is left.' Then: 'When did she make something new, before the heating or after? What is your evidence? Nothing got in or out of the tube. What does the black solid weigh?'",
       "lookFor": "After the heating. Before it, the iron and the sulfur each kept their own properties, and the magnet could pull them apart. Afterward the color was new and the magnet didn't pull it, so its properties were different. It weighs 88 grams (56 + 32), because nothing got in or out. A usual wrong idea is that mixing by itself makes something new.",
-      "ifNotYet": "Go back to unit S01, lessons 2, 3 and 4 (Does it weigh the same?; Mystery powders; Did we make something new?). Stir salt into pepper, then watch a slice of apple turn brown, and ask each time, 'Does it still act the way it did before?'",
+      "ifNotYet": "Go back to the unit 'What matter is made of', lessons 2, 3 and 4 (Does it weigh the same?; Mystery powders; Did we make something new?). Stir salt into pepper, then watch a slice of apple turn brown, and ask each time, 'Does it still act the way it did before?'",
       "standards": [
         "5-PS1-2",
         "5-PS1-3",
@@ -711,7 +711,7 @@
       "id": "g5-ready-141",
       "prompt": "'Spanish moss is a plant that hangs from tree branches, and even from telephone wires. It has no roots in the soil, and it doesn't take food from the tree. Still, it grows longer every year. What does it build itself from? What does sunlight do for it? Other plants get a little of something from soil. What is it, and how might Spanish moss get it?'",
       "lookFor": "It builds itself mostly from carbon dioxide in the air and from water, such as rain. Sunlight gives the energy to do the building, but no stuff to build with. Other plants get small amounts of minerals from soil. Spanish moss gets them from rain and dust. Any sensible idea about rain, dust or bits that land on it counts. A usual wrong idea is that all plants are made mostly of soil.",
-      "ifNotYet": "Go back to unit S02, lesson 1 (What a tree is made from). Look at any plant together and ask, 'Which part of this came from the air?'",
+      "ifNotYet": "Go back to the unit 'Food, energy and ecosystems', lesson 1 (What a tree is made from). Look at any plant together and ask, 'Which part of this came from the air?'",
       "standards": [
         "5-LS1-1"
       ]
@@ -720,7 +720,7 @@
       "id": "g5-ready-142",
       "prompt": "Write: 5,000 grass plants, 300 crickets, 20 lizards, 1 hawk. 'Imagine a small meadow with these living things. The crickets eat the grass, the lizards eat the crickets, and the hawk eats the lizards. Why are there fewer living things at each step?' Then: 'A sickness kills most of the lizards. What might happen to the crickets, the grass and the hawk?'",
       "lookFor": "Each animal uses up most of the energy in its food just to move and stay alive, and that energy leaves as heat. Less is left for the next step, so it can feed fewer animals. With fewer lizards, there may be more crickets, and then less grass. The hawk has less to eat, so it may go hungry or move away. A usual wrong idea is that only the hawk would notice.",
-      "ifNotYet": "Go back to unit S02, lessons 2 and 3 (Energy from the sun; Food webs). Draw a small food web, cover one animal with your hand, and say what changes, one link at a time.",
+      "ifNotYet": "Go back to the unit 'Food, energy and ecosystems', lessons 2 and 3 (Energy from the sun; Food webs). Draw a small food web, cover one animal with your hand, and say what changes, one link at a time.",
       "standards": [
         "5-PS3-1",
         "5-LS2-1"
@@ -730,7 +730,7 @@
       "id": "g5-ready-143",
       "prompt": "'Beavers cut down trees and build a dam of sticks and mud across a stream. Behind the dam, the stream spreads out into a pond. Draw it. Then find Earth's four systems in your drawing, and tell me three ways that one of them changes another.'",
       "lookFor": "Life: beavers, trees, frogs. Water: the stream and pond. Land: mud, banks, the stream bed. Air: the air above. Three true changes, such as: beavers (life) hold back the water; the slow water drops mud on the bottom (water changes land); standing water drowns some trees and gives ducks and frogs a home (water changes life); water from the wide pond evaporates (water changes air). Naming the four systems without saying what one does to another is only part of the answer.",
-      "ifNotYet": "Go back to unit S03, lesson 1 (Four systems, one planet). Look out of a window, choose two systems, and finish the sentence 'This one changes that one by...'",
+      "ifNotYet": "Go back to the unit 'Earth's systems and water', lesson 1 (Four systems, one planet). Look out of a window, choose two systems, and finish the sentence 'This one changes that one by...'",
       "standards": [
         "5-ESS2-1"
       ]
@@ -739,7 +739,7 @@
       "id": "g5-ready-144",
       "prompt": "Write: salty water $975, ice $17.25, water under the ground $7.50, everything else $0.25. 'Imagine that all the water on Earth is $1,000. This is how it would be split. How much of the money is fresh water? Where is most of the fresh water? Lakes and rivers are part of the last amount.' Then: 'A sign says, Water covers most of the Earth, so we can never run short. What would you tell the person who made it? Use the numbers.'",
       "lookFor": "$25 is fresh ($17.25 + $7.50 + $0.25). Most of it is ice. Most of Earth's water is salty, so people can't drink it or use it on most crops, and most of the fresh water is frozen. What people can use most easily is in the ground, lakes and rivers, and that is less than $8 out of $1,000. So a place can run short even though there is a lot of water on Earth.",
-      "ifNotYet": "Go back to unit S03, lesson 2 (Where the water is). Measure 1 liter of water, take out 5 teaspoons for the fresh water, and split those into ice, groundwater and the rest.",
+      "ifNotYet": "Go back to the unit 'Earth's systems and water', lesson 2 (Where the water is). Measure 1 liter of water, take out 5 teaspoons for the fresh water, and split those into ice, groundwater and the rest.",
       "standards": [
         "5-ESS2-2"
       ]
@@ -748,7 +748,7 @@
       "id": "g5-ready-145",
       "prompt": "Write the results: before, 30 of 50; plan A, 48 of 50; plan B, 46 of 50. 'Imagine a beach town. Baby sea turtles hatch at night and should crawl to the sea, but many crawl toward the bright street lights. The town wants at least 45 of every 50 to reach the sea, and it has $10,000 to spend. Plan A turns off all the beach lights. It is free, but people say that the street is too dark. Plan B puts shades on the lights, and it costs $8,000. The town tried each plan and counted. Which plan would you choose, and why? What should the town do next year to be sure that it's still working?'",
       "lookFor": "Both plans reach the goal (48 and 46 are more than 45) and both fit the money. Either choice is fine with a reason that uses the goal, the cost or the people, such as 'A saves the most turtles and is free' or 'B reaches the goal and people can still see'. Next year the town should count again in the same way. A choice with no numbers or no reason is only part of the answer.",
-      "ifNotYet": "Go back to unit S03, lessons 3 and 4 (Clean the water; Communities protecting Earth). Choose a small problem at home, set one goal and one limit, and compare two ways to fix it.",
+      "ifNotYet": "Go back to the unit 'Earth's systems and water', lessons 3 and 4 (Clean the water; Communities protecting Earth). Choose a small problem at home, set one goal and one limit, and compare two ways to fix it.",
       "standards": [
         "5-ESS3-1",
         "3-5-ETS1-2"
@@ -758,7 +758,7 @@
       "id": "g5-ready-146",
       "prompt": "'Kai digs a hole straight down in Norway. Lea digs a hole straight down in Argentina, far away on the other side of the equator. Draw the Earth as a circle, with both of them on it and an arrow for each hole. Are they digging the same way? If they could keep going, what would they both get closer to? What does that tell you about the word down?'",
       "lookFor": "Both arrows start at the edge of the circle and point to its center. On the page the arrows point different ways, but both children are digging down, and both would get closer to the center of the Earth. Down means toward the center of the Earth, because that is the way gravity pulls. A usual wrong idea is that both arrows point to the bottom of the page.",
-      "ifNotYet": "Go back to unit S04, lesson 1 (Which way is down?). Stand small toy figures around a ball or an orange, and point from each one's feet to the middle.",
+      "ifNotYet": "Go back to the unit 'Earth in space', lesson 1 (Which way is down?). Stand small toy figures around a ball or an orange, and point from each one's feet to the middle.",
       "standards": [
         "5-PS2-1"
       ]
@@ -767,7 +767,7 @@
       "id": "g5-ready-147",
       "prompt": "Draw three quick pictures of the same slide, or read these out: 'Picture 1: the shadow is short and points north. Picture 2: the shadow is long and points east. Picture 3: the shadow is long and points west. All three were taken on one sunny day at a playground in Ohio. Put them in order, and tell me about when each one was taken. What made the shadow change? What would you see at the same times tomorrow?'",
       "lookFor": "Picture 3, then 1, then 2. Long and pointing west is early morning, because the sun is low in the east. Short and pointing north is around the middle of the day, when the sun is highest. Long and pointing east is late afternoon, because the sun is low in the west. The Earth's spin caused the change, not the sun moving around us. Tomorrow would be nearly the same. If your child has the reasons but mixes up east and west, mark it Getting there.",
-      "ifNotYet": "Go back to unit S04, lesson 3 (Shadows through the day). Trace the shadow of one toy in the morning, at noon and in the afternoon, and mark where the sun was each time. Never look straight at the sun.",
+      "ifNotYet": "Go back to the unit 'Earth in space', lesson 3 (Shadows through the day). Trace the shadow of one toy in the morning, at noon and in the afternoon, and mark where the sun was each time. Never look straight at the sun.",
       "standards": [
         "5-ESS1-2"
       ]
@@ -776,7 +776,7 @@
       "id": "g5-ready-148",
       "prompt": "Draw this table: Star X gives as much light as the sun and is 10 light-years away. Star Y gives as much light as the sun and is 50 light-years away. Star Z gives 100 times as much light as the sun and is 50 light-years away. 'These stars are made up. Which looks brighter from here, X or Y? Which looks brighter, Y or Z? Why?' Then: 'Why does our sun look so much brighter than all three?'",
       "lookFor": "X looks brighter than Y, because they give the same light and X is closer. Z looks brighter than Y, because they are equally far away and Z gives more light. The sun looks brightest because it is far, far closer than any other star. A usual wrong idea is that the brightest-looking star must always be the closest or the biggest.",
-      "ifNotYet": "Go back to unit S04, lesson 2 (Why the sun looks so bright). In a dark hall, compare two flashlights of the same kind, one near and one far away.",
+      "ifNotYet": "Go back to the unit 'Earth in space', lesson 2 (Why the sun looks so bright). In a dark hall, compare two flashlights of the same kind, one near and one far away.",
       "standards": [
         "5-ESS1-1"
       ]
@@ -785,7 +785,7 @@
       "id": "g5-ready-149",
       "prompt": "'Imagine a big glass jar with damp soil, small plants, snails and tiny decomposers inside. The lid is sealed tight, and the whole jar weighs 900 grams. It stands in a bright window for six months. The plants grow, and some leaves die and rot. What does the jar weigh now, and why? What still gets into the jar?' Then: 'What would happen to the living things if the jar stood in a dark closet?'",
       "lookFor": "It still weighs 900 grams. The lid is sealed, so no matter gets in or out. The matter only moves around, from air and water to plants, to snails and decomposers, and back to the air and soil. Light gets in and brings energy, and energy leaves as heat. In the dark, the plants couldn't make food, so they would die, and then the snails would go hungry. A usual wrong idea is that the jar gets heavier because the plants grew.",
-      "ifNotYet": "Go back to unit S01, lesson 2 (Does it weigh the same?) and unit S02, lessons 2 and 4 (Energy from the sun; The clean-up crew). Draw a loop for matter and a one-way arrow for energy, using a plant, a snail and a rotting leaf.",
+      "ifNotYet": "Go back to the unit 'What matter is made of', lesson 2 (Does it weigh the same?) and the unit 'Food, energy and ecosystems', lessons 2 and 4 (Energy from the sun; The clean-up crew). Draw a loop for matter and a one-way arrow for energy, using a plant, a snail and a rotting leaf.",
       "standards": [
         "5-PS1-2",
         "5-PS3-1",
@@ -796,7 +796,7 @@
       "id": "g5-ready-150",
       "prompt": "Write these four lines: About 1100, thousands of people live in the city of Cahokia, beside the Mississippi River. About 1150, the great temple of Angkor Wat is finished in Cambodia, in Asia. 1163, builders start the cathedral of Notre-Dame in Paris, in Europe. 1325, the Mexica begin the city of Tenochtitlan. 'Put them on a timeline. Then someone says: While people in Europe and Asia were building great things, nobody in the Americas had a city until Columbus came in 1492. What does your timeline say?'",
       "lookFor": "A line in order: 1100, 1150, 1163, 1325, with 1492 after them all. The person is wrong. Cahokia was a busy city at about the same time that Angkor Wat and Notre-Dame were being built, and Tenochtitlan began more than 150 years before Columbus. Your child may also bring up the Maya cities, which were older still. Look for dates used as evidence, not only 'That's not true.'",
-      "ifNotYet": "Go back to unit H01, lesson 1 (Maya cities and the calendar). Make a two-sided timeline, with the Americas above the line and the rest of the world below, and add one card a day.",
+      "ifNotYet": "Go back to the unit 'Great civilizations of the Americas', lesson 1 (Maya cities and the calendar). Make a two-sided timeline, with the Americas above the line and the rest of the world below, and add one card a day.",
       "standards": [
         "D2.His.1.3-5"
       ]
@@ -805,7 +805,7 @@
       "id": "g5-ready-151",
       "prompt": "'Chili peppers first grew in the Americas. Today cooks in India and Thailand use them every day. What must have happened, and about when did it start?' Then: 'Food was not all that changed. Tell me one way that the ships crossing the ocean after 1492 did terrible harm, and who was harmed.'",
       "lookFor": "After 1492, ships began to carry plants, animals, people and diseases between the Americas and the rest of the world. Traders took chili peppers across the ocean, and people far away began to grow them. Harm: new diseases such as smallpox killed huge numbers of Native people, Native people lost land and were forced to work, or millions of Africans were captured and shipped across the ocean to work in slavery. Look for who was harmed and how.",
-      "ifNotYet": "Go back to unit H01, lesson 4 (Disease, conquest and exchange). Choose a food in your kitchen each day, find out where it first grew, and trace how it reached you.",
+      "ifNotYet": "Go back to the unit 'Great civilizations of the Americas', lesson 4 (Disease, conquest and exchange). Choose a food in your kitchen each day, find out where it first grew, and trace how it reached you.",
       "standards": [
         "D2.Geo.12.3-5"
       ]
@@ -814,7 +814,7 @@
       "id": "g5-ready-152",
       "prompt": "Draw this table: In 1865, Millbrook had 900 people and Dry Fork had 40. In 1875, Millbrook had 500 and Dry Fork had 1,300. 'These towns are made up. Millbrook is on a river, where boats used to stop. Dry Fork is out on the plain. In 1870 a railroad was built through Dry Fork and not through Millbrook. What happened to each town, and why? What new kinds of work might you find in Dry Fork?' Then: 'Who might have lived on or used that plain before, and what could the railroad have meant for them?'",
       "lookFor": "Millbrook lost 400 people and Dry Fork gained 1,260. Goods and travelers now went by train, so people and shops moved to the track. New work, such as at the station, in stores, hotels or cattle yards, or growing wheat to send far away. Native nations lived and hunted on the Plains. The railroad brought settlers and hunters, and they lost land and buffalo. A usual wrong idea is that the plain was empty.",
-      "ifNotYet": "Go back to unit H02, lesson 4 (Gold, rails and newcomers). Draw a place before and after a railroad, and write one kind of work on each picture.",
+      "ifNotYet": "Go back to the unit 'A nation grows west', lesson 4 (Gold, rails and newcomers). Draw a place before and after a railroad, and write one kind of work on each picture.",
       "standards": [
         "D2.Geo.11.3-5"
       ]
@@ -823,7 +823,7 @@
       "id": "g5-ready-153",
       "prompt": "Read both aloud. 'Here are two made-up sources from the 1850s. A land company's notice says: The valley lies empty, waiting for farmers. A leader of the nation that lives there writes: Our corn stands in this valley, and our grandparents are buried here. Why do they tell such different stories? What did each one want?' Then: 'Ask me two questions that would help you find out more about these two sources.'",
       "lookFor": "The company wanted to sell land, so it had a reason to call the valley empty. The leader's people lived there and stood to lose their homes, so the leader wrote about the fields and graves. Two real questions about the sources or how they fit together, such as 'Did the company know that people lived there?', 'Was there a treaty for this valley?' or 'What happened to the people afterward?' Saying only that one of them lied is part of an answer. Ask what each one stood to gain or lose.",
-      "ifNotYet": "Go back to unit H02, lesson 3 (The Trail of Tears). Read two people's views of the same event and finish 'They saw it this way because...' for each one.",
+      "ifNotYet": "Go back to the unit 'A nation grows west', lesson 3 (The Trail of Tears). Read two people's views of the same event and finish 'They saw it this way because...' for each one.",
       "standards": [
         "D2.His.5.3-5",
         "D2.His.12.3-5"
@@ -833,7 +833,7 @@
       "id": "g5-ready-154",
       "prompt": "'In the 1930s, the government paid writers to talk with more than 2,000 people who had been held in slavery. Slavery had ended about 70 years before, so most of them had been children then. Most of the writers were white people from the South. What are these interviews good for finding out? Why should a historian be careful with them? What other source could you look for?'",
       "lookFor": "Good for: what daily life, family, work and feelings were like, in the words of people who lived through slavery. Careful because they were remembering things from long ago, when they were small, and they might not have felt safe telling a white writer everything. The writers also chose what to put down. Another source could be a book or letter by someone who escaped, a photograph or a record from the time. A usual wrong idea is that a source with problems is useless.",
-      "ifNotYet": "Go back to unit H03, lessons 1 and 3 (People held in slavery, and how they resisted; The war and emancipation). Pick any source and ask, 'What is it good for finding out? What can't it tell us?'",
+      "ifNotYet": "Go back to the unit 'Slavery and the Civil War', lessons 1 and 3 (People held in slavery, and how they resisted; The war and emancipation). Pick any source and ask, 'What is it good for finding out? What can't it tell us?'",
       "standards": [
         "D2.His.6.3-5",
         "D2.His.13.3-5"
@@ -843,7 +843,7 @@
       "id": "g5-ready-155",
       "prompt": "Draw this table of Black adults in Mississippi who were signed up to vote: 1892, 6 of every 100 men (women couldn't vote yet). 1964, 7 of every 100 adults. 1967, 60 of every 100 adults. 'In 1868, soon after the Civil War, most Black men in Mississippi had signed up to vote. In 1890 the state made new voting rules. In 1965 Congress passed a law to protect voting. Someone says: Those numbers were low because people didn't want to vote. Make a claim that answers them, and back it up with the table and what you know.'",
       "lookFor": "A claim such as 'People wanted to vote, but they were kept from it.' Evidence: most Black men signed up in 1868, when they could. The number was tiny after the 1890 rules, such as unfair reading tests and a tax on voting, and people were also threatened and attacked. It jumped from 7 to 60 of every 100 within three years, once the 1965 law protected them. Look for a claim with at least two facts.",
-      "ifNotYet": "Go back to unit H03, lesson 4 (Rebuilding, and broken promises). Write one claim about any subject, and put two facts under it that begin 'This shows that...'",
+      "ifNotYet": "Go back to the unit 'Slavery and the Civil War', lesson 4 (Rebuilding, and broken promises). Write one claim about any subject, and put two facts under it that begin 'This shows that...'",
       "standards": [
         "D2.His.14.3-5",
         "D2.His.16.3-5"
@@ -853,7 +853,7 @@
       "id": "g5-ready-156",
       "prompt": "'Imagine an orchard that pays pickers $2 for each basket of cherries. Rae has 3 free hours. She could pick 5 baskets an hour, mow a lawn for $24, or read. She would choose mowing second. She picks cherries. How much does she earn, and what is her opportunity cost?' Then: 'What does paying by the basket push the pickers to do? What could go wrong for the orchard, and how would you change the rule?'",
       "lookFor": "She earns $30 (5 × 3 = 15 baskets, and 15 × $2). Her opportunity cost is mowing the lawn, with the $24 she would have earned. It isn't the reading as well, because it is only the best thing she gave up. The pay pushes people to pick fast. They might pick unripe or squashed cherries, or leave baskets half full. A fair change pays for what the orchard really wants, such as $2 only for full baskets of ripe, whole cherries.",
-      "ifNotYet": "Go back to unit H04, lesson 1 (Costs, benefits and incentives). Name what you gave up in one choice each day, and look for the sneaky way around one rule that has a reward.",
+      "ifNotYet": "Go back to the unit 'How an economy works', lesson 1 (Costs, benefits and incentives). Name what you gave up in one choice each day, and look for the sneaky way around one rule that has a reward.",
       "standards": [
         "D2.Eco.1.3-5",
         "D2.Eco.2.3-5"
@@ -863,7 +863,7 @@
       "id": "g5-ready-157",
       "prompt": "'Ty makes 10 candles a day by hand. Each one costs $2 to make and sells for $5. What is Ty's profit in a day?' Then: 'Ty borrows $120 for a year at 10 percent interest to buy a mold. With the mold, Ty can make 14 candles a day. How much does Ty have to pay back? How many days until the extra profit covers it, if every candle sells? What kind of thing is the mold? What else could help Ty make more candles in a day?'",
       "lookFor": "$3 on each candle, so $30 a day. Ty pays back $132 ($120 and $12 in interest). Four more candles a day earn $12 more, and $132 ÷ $12 = 11 days. The mold is a capital good, a thing used to make other things. Practice or training could help too, and that is human capital. A usual slip is to count $5 for each candle and forget the $2 it costs. If the ideas are right and one sum is wrong, mark it Getting there.",
-      "ifNotYet": "Go back to unit H04, lessons 3 and 4 (Run a small business; Banks, interest, prices and taxes). Make up a tiny shop, and work out what comes in, what goes out and what is left.",
+      "ifNotYet": "Go back to the unit 'How an economy works', lessons 3 and 4 (Run a small business; Banks, interest, prices and taxes). Make up a tiny shop, and work out what comes in, what goes out and what is left.",
       "standards": [
         "D2.Eco.7.3-5",
         "D2.Eco.10.3-5",
@@ -874,7 +874,7 @@
       "id": "g5-ready-158",
       "prompt": "Read this aloud: 'Potatoes were first grown in the mountains of South America. By the 1840s, millions of poor families in Ireland lived mostly on potatoes, and most of them grew the same kind. From 1845 a plant disease ruined the crop, year after year. About a million people died, and more than a million left, many of them for the United States.' 'How did a plant from the Americas come to matter so much in Ireland? What is the danger of depending on one thing? What pushed people to leave, and what might have drawn them to the United States?'",
       "lookFor": "Ships carried potatoes across the ocean after 1492, and they fed many people in Europe. When you depend on one thing and it fails, you have nothing to fall back on. The disease could ruin nearly every field, because the potatoes were so much alike. Hunger pushed people out. Work, land, or family already there drew them. Look for a link between events in different parts of the world.",
-      "ifNotYet": "Go back to unit H01, lesson 4 (Disease, conquest and exchange), unit H02, lesson 2 (Trails and new homes) and unit H04, lesson 2 (Money, trade and specializing). Trace one food or one family's move on a map, and say what pushed and what pulled.",
+      "ifNotYet": "Go back to the unit 'Great civilizations of the Americas', lesson 4 (Disease, conquest and exchange), the unit 'A nation grows west', lesson 2 (Trails and new homes) and the unit 'How an economy works', lesson 2 (Money, trade and specializing). Trace one food or one family's move on a map, and say what pushed and what pulled.",
       "standards": [
         "D2.Geo.12.3-5",
         "D2.Geo.7.3-5",
@@ -885,7 +885,7 @@
       "id": "g5-ready-159",
       "prompt": "Draw this table of people held in slavery in Mississippi: 1830, 66,000. 1840, 195,000. 1860, 437,000. 'In the 1830s, the Choctaw and Chickasaw nations were made to give up their land in Mississippi. It was sold, and much of it became cotton farms. What does the table show? How are the land and the numbers linked? Who gained, and who lost?' Then: 'How does this help explain why Mississippi's leaders left the Union in 1861?'",
       "lookFor": "The number nearly tripled in ten years, and by 1860 it was more than six times as big as in 1830. Land taken from Native nations became cotton farms, and enslaved people were brought there and forced to do the work. Farm owners and people who sold land and cotton gained. The Choctaw and Chickasaw lost their homelands, and enslaved people lost their freedom, their pay and often their families. The leaders had grown rich from slavery, so they left the Union to protect it, and they said so in writing.",
-      "ifNotYet": "Go back to unit H02, lesson 3 (The Trail of Tears) and unit H03, lesson 2 (A country divided). Lay out cards for new land, cotton, slavery and war, and join each one to the next with the word 'so'.",
+      "ifNotYet": "Go back to the unit 'A nation grows west', lesson 3 (The Trail of Tears) and the unit 'Slavery and the Civil War', lesson 2 (A country divided). Lay out cards for new land, cotton, slavery and war, and join each one to the next with the word 'so'.",
       "standards": [
         "D2.Geo.11.3-5",
         "D2.His.14.3-5"
@@ -895,7 +895,7 @@
       "id": "g5-ready-160",
       "prompt": "A school sells smoothies at a fair. A jug of juice holds 4.5 liters and costs $9.90. Each smoothie uses 0.3 liter of juice and sells for $2.25. The school buys 4 jugs, uses all the juice and sells every smoothie. How much money is left after paying for the juice? Show each step.",
       "lookFor": "4 × 4.5 = 18 liters, and 18 ÷ 0.3 = 60 smoothies. 60 × $2.25 = $135.00. The juice costs 4 × $9.90 = $39.60. $135.00 − $39.60 = $95.40 is left. A usual slip is to work with one jug all the way and forget the other three.",
-      "ifNotYet": "Go back to Grade 5 unit M04, lessons 4 and 6 (Multiply decimals by decimals; Divide by a decimal). Before working a long problem, write a plan in words only: first I find how many liters, then how many smoothies, then the money.",
+      "ifNotYet": "Go back to the Grade 5 unit 'Adding, subtracting, multiplying and dividing decimals', lessons 4 and 6 (Multiply decimals by decimals; Divide by a decimal). Before working a long problem, write a plan in words only: first I find how many liters, then how many smoothies, then the money.",
       "standards": [
         "5.NBT.B.7",
         "5.NBT.B.5"
@@ -905,7 +905,7 @@
       "id": "g5-ready-161",
       "prompt": "Nadia read 1/3 of a book on Monday. On Tuesday Nadia read 1/4 of what was left. A. What fraction of the whole book did Nadia read on Tuesday? B. What fraction of the book is still left? C. The book has 240 pages. How many pages are left? D. Theo says, 'Nadia has read 1/3 + 1/4 = 7/12 of the book.' What did Theo get wrong?",
       "lookFor": "A: 2/3 was left after Monday, and 1/4 × 2/3 = 2/12 = 1/6. B: 1 − 1/3 − 1/6 = 1/2. C: 120 pages. D: The 1/4 is a fourth of what was left, not a fourth of the whole book, so it can't be added to 1/3 as it is. A drawing of a bar cut into 12 parts shows all of it.",
-      "ifNotYet": "Go back to Grade 5 unit M06, lessons 3 and 6 (A fraction of a fraction; Story problems with fractions and mixed numbers). Fold a paper strip into thirds, tear off one, and fold what is left into fourths. Ask each time: 'A fourth of what?'",
+      "ifNotYet": "Go back to the Grade 5 unit 'Multiplying fractions', lessons 3 and 6 (A fraction of a fraction; Story problems with fractions and mixed numbers). Fold a paper strip into thirds, tear off one, and fold what is left into fourths. Ask each time: 'A fourth of what?'",
       "standards": [
         "5.NF.B.6",
         "5.NF.A.2"
@@ -915,7 +915,7 @@
       "id": "g5-ready-162",
       "prompt": "The letter n stands for a number greater than 0, but nobody will tell you which one. A. Put these in order from least to greatest: n × 5/4, n × 2/3, n × 1, n × 7/8. Explain how you can tell without knowing n. B. Pia says, 'Multiplying always makes a number bigger.' When is Pia wrong?",
       "lookFor": "A: n × 2/3, n × 7/8, n × 1, n × 5/4. All four start from the same n, so the one with the smallest multiplier is the smallest. 2/3 = 16/24 and 7/8 = 21/24 are less than 1, and 5/4 is more than 1. B: When you multiply by a fraction less than 1, such as 6 × 1/2 = 3, or by 1 or by 0. Testing one value of n is a good start, but the reason has to work for every n.",
-      "ifNotYet": "Go back to Grade 5 unit M06, lesson 5 (Multiplying as scaling). Say a price and a fraction, and call out 'more', 'less' or 'the same' before anybody multiplies.",
+      "ifNotYet": "Go back to the Grade 5 unit 'Multiplying fractions', lesson 5 (Multiplying as scaling). Say a price and a fraction, and call out 'more', 'less' or 'the same' before anybody multiplies.",
       "standards": [
         "5.NF.B.5.a",
         "5.NF.B.5.b"
@@ -925,7 +925,7 @@
       "id": "g5-ready-163",
       "prompt": "Cam writes four and six hundredths as 4.006. Then Cam says, '4.006 is greater than 4.05, because 6 is greater than 5.' A. Write four and six hundredths correctly. B. Is Cam right that 4.006 is greater than 4.05? Explain with place value. C. The digit 6 is in 5.06 and in 5.006. How many times as much is it worth in 5.06?",
       "lookFor": "A: 4.06. B: No. Both have 4 ones and 0 tenths. 4.05 has 5 hundredths and 4.006 has 0 hundredths, so 4.05 is greater. Cam compared the last digits without looking at their places. C: 10 times as much: 6 hundredths and 6 thousandths.",
-      "ifNotYet": "Go back to Grade 5 unit M02, lessons 4 and 5 (Reading and writing thousandths; Comparing decimals to thousandths). Write each number in a place-value chart, one digit in a box, and compare from the left.",
+      "ifNotYet": "Go back to the Grade 5 unit 'Place value and powers of ten', lessons 4 and 5 (Reading and writing thousandths; Comparing decimals to thousandths). Write each number in a place-value chart, one digit in a box, and compare from the left.",
       "standards": [
         "5.NBT.A.3.a",
         "5.NBT.A.3.b",
@@ -936,7 +936,7 @@
       "id": "g5-ready-164",
       "prompt": "A box is 10 inches long, 6 inches wide and 4 inches tall inside. Kai is filling it with 1-inch cubes. The bottom layer is full, and the second layer is half full. A. How many more cubes does Kai need to fill the box? B. Another box has the same volume, and it is 5 inches tall. What could its length and width be? Give two different answers.",
       "lookFor": "A: One layer is 10 × 6 = 60 cubes, and the box holds 4 × 60 = 240. Kai has used 60 + 30 = 90, so 150 more. B: 240 ÷ 5 = 48 square inches for the base. Any two pairs that multiply to 48, such as 8 by 6, 12 by 4, 16 by 3 or 24 by 2. A usual slip in A is to stop at 240.",
-      "ifNotYet": "Go back to Grade 5 unit M09, lessons 4 and 5 (From packing to multiplying; Volume formulas for real boxes). Fill the bottom of a small box with sugar cubes, count one layer, and work out how many layers fit.",
+      "ifNotYet": "Go back to the Grade 5 unit 'Volume', lessons 4 and 5 (From packing to multiplying; Volume formulas for real boxes). Fill the bottom of a small box with sugar cubes, count one layer, and work out how many layers fit.",
       "standards": [
         "5.MD.C.5.a",
         "5.MD.C.5.b"
@@ -946,7 +946,7 @@
       "id": "g5-ready-165",
       "prompt": "Write true or false for A, B and C. Explain each one. A. 6 × (40 + 3) is 6 more than 40 + 3. B. 20 − (8 + 5) is the same as 20 − 8 + 5. C. (18 + 12) ÷ 6 is the same as 18 ÷ 6 + 12 ÷ 6. D. Put one pair of parentheses in 4 + 8 × 3 − 1 so that it equals 35.",
       "lookFor": "A: False. It is 6 times as much as 40 + 3. B: False. 20 − 13 = 7, but 20 − 8 + 5 = 17. The parentheses take away the 5 as well. C: True. Both are 5: sharing 30 into 6 parts is the same as sharing 18 and then 12. D: (4 + 8) × 3 − 1 = 36 − 1 = 35.",
-      "ifNotYet": "Go back to Grade 5 unit M01, lessons 1 and 4 (Parentheses first; Reading expressions without working them out). Write four numbers with signs between them, and see how many different answers you can make by moving one pair of parentheses.",
+      "ifNotYet": "Go back to the Grade 5 unit 'Expressions and patterns', lessons 1 and 4 (Parentheses first; Reading expressions without working them out). Write four numbers with signs between them, and see how many different answers you can make by moving one pair of parentheses.",
       "standards": [
         "5.OA.A.1",
         "5.OA.A.2"
@@ -956,7 +956,7 @@
       "id": "g5-ready-166",
       "prompt": "A cook makes 3 gallons of soup. One serving is 1/3 quart. A. How many servings is that? B. A helper says, '6 ÷ 1/3 is 2, because dividing makes a number smaller.' What would you tell the helper? C. Two children share one serving equally. What fraction of a quart does each one get?",
       "lookFor": "A: 3 gallons = 12 quarts, and 12 ÷ 1/3 = 36 servings. B: 6 ÷ 1/3 asks how many thirds fit in 6. There are 3 in every 1, so there are 18, more than 6. 6 ÷ 3 is 2: the helper divided by 3, not by 1/3. C: 1/3 ÷ 2 = 1/6 quart.",
-      "ifNotYet": "Go back to Grade 5 unit M07, lessons 4 and 6 (Divide a whole number by a unit fraction; How many servings story problems) and unit M08, lesson 2 (Customary conversions with fractions and leftovers). Pour water into a 1/3-cup measure and count how many fill 2 cups. Guess first.",
+      "ifNotYet": "Go back to the Grade 5 unit 'Dividing with unit fractions', lessons 4 and 6 (Divide a whole number by a unit fraction; How many servings story problems) and the unit 'Converting measurements and line plots', lesson 2 (Customary conversions with fractions and leftovers). Pour water into a 1/3-cup measure and count how many fill 2 cups. Guess first.",
       "standards": [
         "5.MD.A.1",
         "5.NF.B.7.c"
@@ -966,7 +966,7 @@
       "id": "g5-ready-167",
       "prompt": "Write always, sometimes or never for each sentence, and explain. A. A rectangle is a parallelogram. B. A parallelogram is a rectangle. C. A rhombus has exactly one pair of parallel sides. D. A square is a rhombus.",
       "lookFor": "A: Always. A rectangle has two pairs of parallel sides. B: Sometimes. It is one when its angles are right angles, and a parallelogram that leans over isn't. C: Never. A rhombus has two pairs of parallel sides. D: Always. A square has four equal sides, which is what a rhombus needs. For sometimes your child should draw one of each kind.",
-      "ifNotYet": "Go back to Grade 5 unit M10, lessons 5 and 6 (Shape families: properties pass down; Building a shape hierarchy). Take the shape cards or draw six quadrilaterals, and let each player make up one always sentence and one sometimes sentence.",
+      "ifNotYet": "Go back to the Grade 5 unit 'The coordinate plane and sorting shapes', lessons 5 and 6 (Shape families: properties pass down; Building a shape hierarchy). Take the shape cards or draw six quadrilaterals, and let each player make up one always sentence and one sometimes sentence.",
       "standards": [
         "5.G.B.3",
         "5.G.B.4"
@@ -976,7 +976,7 @@
       "id": "g5-ready-168",
       "prompt": "Ava and Ben start with $0. Ava saves $4 every week, and Ben saves $10 every week. A. Write the pair (Ava's money, Ben's money) for each of the first 4 weeks. B. Ben's money is always how many times Ava's? C. When Ava has $36, how much does Ben have? D. A friend plots the point (20, 45) on the graph of these pairs. Is it in the right place? Explain.",
       "lookFor": "A: (4, 10), (8, 20), (12, 30) and (16, 40). B: 2 1/2 times (2.5), because 10 ÷ 4 = 2 1/2. C: $90: $36 is 9 weeks, and 9 × 10 = 90 (or 36 × 2 1/2). D: No. $20 is 5 weeks for Ava, and Ben has $50 then, so the point should be (20, 50).",
-      "ifNotYet": "Go back to Grade 5 unit M01, lessons 5 and 6 (Two patterns from two rules; Ordered pairs and graphs) and unit M10, lesson 4 (Graphing data and what the points mean). Make two savings jars with coins, add to both each day, and write the pair.",
+      "ifNotYet": "Go back to the Grade 5 unit 'Expressions and patterns', lessons 5 and 6 (Two patterns from two rules; Ordered pairs and graphs) and the unit 'The coordinate plane and sorting shapes', lesson 4 (Graphing data and what the points mean). Make two savings jars with coins, add to both each day, and write the pair.",
       "standards": [
         "5.OA.B.3",
         "5.G.A.2"
@@ -986,7 +986,7 @@
       "id": "g5-ready-169",
       "prompt": "A class builds 3 garden beds. Each one is a box 8 feet long and 3 feet wide, filled with soil 2 feet deep. A. How many cubic feet of soil do all 3 beds need? B. Soil comes in bags of 1.5 cubic feet. How many bags is that? C. A bag costs $3.75. The store takes $25 off any order over $300. What does the class pay? D. Each bag weighs 40 pounds. A cart can carry 500 pounds at most. How many trips does the cart make? E. Half of the top of one bed is planted with tomatoes. One third of the rest is planted with basil. How many square feet are basil?",
       "lookFor": "A: 8 × 3 × 2 = 48, and 3 × 48 = 144 cubic feet. B: 144 ÷ 1.5 = 96 bags. C: 96 × $3.75 = $360, which is over $300, so $360 − $25 = $335. D: 500 ÷ 40 = 12 R20, so 12 bags fit in one trip, and 96 ÷ 12 = 8 trips. E: 1/3 × 1/2 = 1/6 of the bed. The top is 8 × 3 = 24 square feet, and 1/6 of 24 is 4 square feet. If a part went wrong but the next one is right for the number they had, count the next one right.",
-      "ifNotYet": "Look at which part went wrong. For the soil, go back to Grade 5 unit M09, lesson 5 (Volume formulas for real boxes); for the bags and the cost, unit M04, lessons 4 and 6 (Multiply decimals by decimals; Divide by a decimal); for the trips, unit M03, lesson 6 (Area models, remainders and checking); for the basil, unit M06, lesson 6 (Story problems with fractions and mixed numbers). Then measure a real box or planter and price the soil for it.",
+      "ifNotYet": "Look at which part went wrong. For the soil, go back to the Grade 5 unit 'Volume', lesson 5 (Volume formulas for real boxes); for the bags and the cost, the unit 'Adding, subtracting, multiplying and dividing decimals', lessons 4 and 6 (Multiply decimals by decimals; Divide by a decimal); for the trips, the unit 'Multiplying and dividing whole numbers', lesson 6 (Area models, remainders and checking); for the basil, the unit 'Multiplying fractions', lesson 6 (Story problems with fractions and mixed numbers). Then measure a real box or planter and price the soil for it.",
       "standards": [
         "5.MD.C.5.b",
         "5.NBT.B.7",
@@ -998,7 +998,7 @@
       "id": "g5-ready-170",
       "prompt": "Give your child Losing the Night, Why We Light the Streets, Six Streets in the Dark and Questions to Answer on Your Own (in the readiness check guide). They read all three and answer in writing, with no help. Question 1: 'Which sentence tells a main idea of Losing the Night? Which two details best support it?'",
       "lookFor": "Part A: B, too much light at night hides the stars and harms living things. Part B: A and D, one detail for each half of the main idea. All three right is Got it; Part A with one of the two details is Getting there.",
-      "ifNotYet": "Go back to Grade 5 unit R02, lesson 2 (Two main ideas and a summary). Read one page of a fact book, write its main idea in one line, and cross out every detail on the page that doesn't help it.",
+      "ifNotYet": "Go back to the Grade 5 unit 'Reading to learn', lesson 2 (Two main ideas and a summary). Read one page of a fact book, write its main idea in one line, and cross out every detail on the page that doesn't help it.",
       "standards": [
         "RI.5.2",
         "RI.5.1",
@@ -1009,7 +1009,7 @@
       "id": "g5-ready-171",
       "prompt": "On their own, in writing. Question 2: 'What two things does the writer compare in Just as a loud party can drown out a quiet song, the glow of a city drowns out the stars, and what does drowns out mean here? What does glare mean in Why We Light the Streets?'",
       "lookFor": "Part A: a loud party that hides a quiet song, and city light that hides the stars. Drowns out means covers up something weaker so nobody can notice it. Part B: D, a strong light that makes it hard to see. The clue is that it shines straight into a driver's eyes and makes it harder to see a person. One part right is Getting there.",
-      "ifNotYet": "Go back to unit L02, lesson 1 (Context clues: cause and effect and comparisons) and lesson 4 (Similes and metaphors in context). When you meet a comparison in a book, stop and say the two things and what they share.",
+      "ifNotYet": "Go back to the unit 'Word meanings', lesson 1 (Context clues: cause and effect and comparisons) and lesson 4 (Similes and metaphors in context). When you meet a comparison in a book, stop and say the two things and what they share.",
       "standards": [
         "RI.5.4",
         "L.5.4.a",
@@ -1020,7 +1020,7 @@
       "id": "g5-ready-172",
       "prompt": "On their own, in writing. Question 3: 'The writer doesn't want readers to be too sure about the experiment in New York City. Copy one sentence that shows this, and explain it in your own words.'",
       "lookFor": "One of these, copied exactly: 'That is strong evidence, but it comes with a warning.' 'The lights in the experiment were much brighter than ordinary streetlights, and everybody noticed them.' 'The researchers couldn't say whether ordinary lamps would do as much, or whether the effect would last for years.' The explanation says that normal lights might not work as well, or that nobody knows how long it lasts. A right sentence with no explanation is Getting there.",
-      "ifNotYet": "Go back to unit R02, lesson 1 (Quoting a science text to explain and infer). Find one sentence in a news story that begins to doubt something, and say what the writer isn't sure about.",
+      "ifNotYet": "Go back to the unit 'Reading to learn', lesson 1 (Quoting a science text to explain and infer). Find one sentence in a news story that begins to doubt something, and say what the writer isn't sure about.",
       "standards": [
         "RI.5.1",
         "RI.5.8"
@@ -1030,7 +1030,7 @@
       "id": "g5-ready-173",
       "prompt": "On their own, in writing. Question 4: 'For which living thing does the writer of Losing the Night give the strongest evidence? For which one does the writer give none that you could check? Explain.'",
       "lookFor": "Strongest: birds, because there is a real number, a date and a place (nearly 1,000 birds in one night, October 2023, one building in Chicago). None to check: moths, or trees, because the writer says what happens but gives no number, place or study. Naming the birds with no reason is Getting there.",
-      "ifNotYet": "Go back to unit R02, lesson 7 (Reasons, evidence and several sources). Read an advertisement or a letter to a newspaper, underline each reason, and draw a line to its evidence. Which reasons have no line?",
+      "ifNotYet": "Go back to the unit 'Reading to learn', lesson 7 (Reasons, evidence and several sources). Read an advertisement or a letter to a newspaper, underline each reason, and draw a line to its evidence. Which reasons have no line?",
       "standards": [
         "RI.5.8",
         "RI.5.1"
@@ -1040,7 +1040,7 @@
       "id": "g5-ready-174",
       "prompt": "On their own, in writing. Question 5: 'Write one thing that both writers agree on. Give a detail from each text that shows it.'",
       "lookFor": "Both say that light should go where people need it, and that light shining up is wasted. From Losing the Night: shields send the light down to the ground, not up into the sky. From Why We Light the Streets: a lamp that shines up at the clouds helps nobody, or engineers can aim a lamp downward. Another true answer: both say you can have useful light without having more of it. The idea with a detail from only one text is Getting there.",
-      "ifNotYet": "Go back to unit R02, lesson 6 (Several accounts, several points of view). Draw two circles that overlap, read two short texts on one subject, and fill the middle first.",
+      "ifNotYet": "Go back to the unit 'Reading to learn', lesson 6 (Several accounts, several points of view). Draw two circles that overlap, read two short texts on one subject, and fill the middle first.",
       "standards": [
         "RI.5.9",
         "RI.5.6"
@@ -1050,7 +1050,7 @@
       "id": "g5-ready-175",
       "prompt": "On their own, in writing. Question 6: 'Somebody says, The test in Alder Falls proves that dimming the lights is safe. Do you agree? Use two facts from the table or the report.'",
       "lookFor": "A strong answer says no, or not yet: crashes stayed at 2, which is good news, but the test was on only six streets and lasted only three months, and 2 is too small a number to show much. It may add that the test counted only crashes, not falls or crime, or that Mr. Kowalski, who is out at 3:30, didn't like it. 'Yes, because crashes stayed the same' with nothing about how small the test was is Getting there.",
-      "ifNotYet": "Go back to unit R02, lesson 7 (Reasons, evidence and several sources). Flip a coin 4 times and then 40 times. Ask which one tells you more about the coin, and why.",
+      "ifNotYet": "Go back to the unit 'Reading to learn', lesson 7 (Reasons, evidence and several sources). Flip a coin 4 times and then 40 times. Ask which one tells you more about the coin, and why.",
       "standards": [
         "RI.5.7",
         "RI.5.8"
@@ -1060,7 +1060,7 @@
       "id": "g5-ready-176",
       "prompt": "Give your child Your Writing Task (in the readiness check guide). They plan, type and check the piece in one sitting, with no help. Score the opinion and order from 4 to 1, with the scoring guide and the samples beside you.",
       "lookFor": "4 or 3 is Got it: a clear opinion in the opening, each reason in its own paragraph, a sensible order, linking words and an ending. 2 is Getting there: the reasons overlap or wander, or the opening or ending is missing. 1 is Not yet. Any side can earn full marks.",
-      "ifNotYet": "Go back to unit W01, lesson 1 (Introducing an opinion and choosing a structure) and lesson 3 (Linking clauses and concluding an opinion piece). Write only a plan, in five minutes: one opinion, two reasons and one fact under each.",
+      "ifNotYet": "Go back to the unit 'Opinion and informative writing', lesson 1 (Introducing an opinion and choosing a structure) and lesson 3 (Linking clauses and concluding an opinion piece). Write only a plan, in five minutes: one opinion, two reasons and one fact under each.",
       "standards": [
         "W.5.1.a",
         "W.5.1.c",
@@ -1072,7 +1072,7 @@
       "id": "g5-ready-177",
       "prompt": "Read the same piece again. Score the facts that support the reasons from 4 to 1, with the scoring guide and the samples beside you.",
       "lookFor": "4 or 3 is Got it: true facts from at least two of the texts, in your child's own words, some of them explained, and at least one with the name of the text it came from. 2 is Getting there: true facts in a list, or no sign of where they came from, or all from one text. 1 is Not yet.",
-      "ifNotYet": "Go back to unit W01, lesson 2 (Logically ordered reasons with facts and details) and unit W03, lesson 2 (Summarizing, paraphrasing and listing sources). Take three facts from the texts and write one sentence after each that begins 'This shows' or 'That is why'.",
+      "ifNotYet": "Go back to the unit 'Opinion and informative writing', lesson 2 (Logically ordered reasons with facts and details) and the unit 'Research, talking and listening', lesson 2 (Summarizing, paraphrasing and listing sources). Take three facts from the texts and write one sentence after each that begins 'This shows' or 'That is why'.",
       "standards": [
         "W.5.1.b",
         "W.5.8",
@@ -1083,7 +1083,7 @@
       "id": "g5-ready-178",
       "prompt": "Read the piece a third time, only for sentences, capitals, punctuation and spelling. Score it 2, 1 or 0 with the scoring guide.",
       "lookFor": "2 is Got it: most sentences are complete and not all alike, punctuation is mostly right, and so are Grade 5 words. A few slips are fine in a first draft written alone. 1 is Getting there: several run-ons, fragments, tense shifts or misspelled words. 0 is Not yet.",
-      "ifNotYet": "Go back to unit L01, lesson 4 (Verb tense for time, order and conditions, and fixing tense shifts), lesson 6 (Titles of works and spelling with references) and lesson 7 (Sentence style and varieties of English). Read the piece aloud together and mark every place that makes your voice trip.",
+      "ifNotYet": "Go back to the unit 'Grammar and punctuation', lesson 4 (Verb tense for time, order and conditions, and fixing tense shifts), lesson 6 (Titles of works and spelling with references) and lesson 7 (Sentence style and varieties of English). Read the piece aloud together and mark every place that makes your voice trip.",
       "standards": [
         "L.5.1.d",
         "L.5.2.e",
@@ -1094,7 +1094,7 @@
       "id": "g5-ready-179",
       "prompt": "Look at how the piece was made: the plan, the typing and the time. Did your child plan first, type the whole piece in one sitting, and go back to fix something?",
       "lookFor": "A plan on paper, even a few words. A whole typed piece of more than one page, about 300 words or more, in one sitting of about 80 minutes. At least one thing changed while reading it over. A typed piece that needed a second day, or no plan, is Getting there.",
-      "ifNotYet": "Go back to unit W02, lesson 6 (Typing two pages, publishing and writing with others online) and lesson 5 (Revising for your reader and trying a new approach). Once a week, read one short article, plan for 5 minutes and write about it for 25.",
+      "ifNotYet": "Go back to the unit 'Story writing and the writing process', lesson 6 (Typing two pages, publishing and writing with others online) and lesson 5 (Revising for your reader and trying a new approach). Once a week, read one short article, plan for 5 minutes and write about it for 25.",
       "standards": [
         "W.5.6",
         "W.5.10",
