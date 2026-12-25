@@ -126,7 +126,7 @@ Reread the poem together, then let your child read it to you, with help as neede
 
 1. Sizzle, pop, rattle or crunch.
 2. Buttery.
-3. Salty and crispy. Buttery is right too. If your child says you can't taste crispy, you feel it, agree: salty and buttery are the tastes.
+3. Salty and crispy. If your child says you can't taste crispy, you feel it, agree. Popcorn does taste buttery, so accept that too, though in this poem buttery tells the smell.
 4. Fluffy white.
 5. "I bounce up on my toes" (later, "squeal and giggle"). The feeling is excited.
 6. Sleepy: "my eyes get heavy, heavy, heavy" and "sleep".
