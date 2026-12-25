@@ -20,8 +20,6 @@ Do the check after lesson 7, over two sittings of about 30 minutes. Sit side by 
 
 **Part 1: Silence**
 
-**Part 1: Silence**
-
 Grandma's house has always had a heartbeat. It comes from the tall clock in the front hall, a wooden giant with a brass pendulum that swings back and forth behind a little glass door. Tick, tock. You can hear it from the kitchen, from the porch and, if you hold your breath, from under the quilts in the attic bedroom. When I was small, I thought the house was alive.
 
 This summer, when my brother Leo and I arrived for our two weeks, the house was silent.

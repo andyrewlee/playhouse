@@ -35,7 +35,7 @@
     {
       "id": "g8-r02-check-02",
       "prompt": "Ask: 'What is the central idea of the article, and how does it develop from beginning to end?'",
-      "lookFor": "A full-sentence idea, such as: the fire destroyed a city that had been built to burn, and the disaster led Chicago to rebuild itself in a new, safer way. It develops from the damage, to why the city burned (wood, drought, wind, mistakes), to the false blame on Mrs. O'Leary, to the rebuilding (the library, new rules, the skyscraper, a million people).",
+      "lookFor": "A full-sentence idea, such as: the fire destroyed a city that had been built to burn, and the disaster led Chicago to rebuild itself in a new, safer way. It develops from the damage, to why the city burned (wood, drought, wind, mistakes), to the false blame on Mrs. O'Leary, to the deadlier fire the nation forgot, to the rebuilding (the library, new rules, the skyscraper, a million people).",
       "ifNotYet": "Revisit g8-r02-l02. Write a headline for each section, read them in order and ask 'What story do they tell from start to finish?' Then redo this standard's items on a new day.",
       "standards": [
         "RI.8.2"
@@ -47,8 +47,8 @@
     },
     {
       "id": "g8-r02-check-03",
-      "prompt": "Ask: 'How does the article distinguish between what started the fire and what made it so destructive?'",
-      "lookFor": "The start is treated as unknown (the cow story was made up; the inquiry could not find the cause). The destruction has clear causes: wooden buildings, sidewalks and streets, a dry season, a strong wind, exhausted firefighters, a watchman's mistake and the burned waterworks. Two categories: the spark and the conditions.",
+      "prompt": "Ask: 'How does the article distinguish between what started the fire and what made it so destructive? How does the section The other fire support that distinction?'",
+      "lookFor": "The start is treated as unknown (the cow story was made up; the inquiry could not find the cause). The destruction has clear causes: wooden buildings, sidewalks and streets, a dry season, a strong wind, exhausted firefighters, a watchman's mistake and the burned waterworks. Two categories: the spark and the conditions. Peshtigo burned the same night after the same drought and in strong winds, so the conditions mattered more than any one spark.",
       "ifNotYet": "Revisit g8-r02-l03. Make two piles of cards, Started it and Made it worse, and sort every cause in the article, proving each with a quote. Then redo this standard's items on a new day.",
       "standards": [
         "RI.8.3"
@@ -166,8 +166,8 @@
     },
     {
       "id": "g8-r02-check-12",
-      "prompt": "Ask: 'Summarize the article in four or five sentences, without your opinions.'",
-      "lookFor": "Covers the fire of October 1871 and its toll, why the city burned (wood, drought, wind), the mistakes and the lost waterworks, the false cow story, and the fast rebuilding with new rules and buildings and growth to more than a million people. Own words, no opinions.",
+      "prompt": "Ask: 'Summarize the article in five or six sentences, without your opinions.'",
+      "lookFor": "Covers the fire of October 1871 and its toll, why the city burned (wood, drought, wind), the mistakes and the lost waterworks, the false cow story, the deadlier Peshtigo fire the same night, and the fast rebuilding with new rules and buildings and growth to more than a million people. Own words, no opinions.",
       "ifNotYet": "Revisit g8-r02-l02. Use the section headlines as the skeleton of the summary, then read it aloud one sentence at a time asking 'Is this the article, or is this me?' Then redo this standard's items on a new day.",
       "standards": [
         "RI.8.2"
@@ -179,8 +179,8 @@
     },
     {
       "id": "g8-r02-check-13",
-      "prompt": "Ask: 'How does the article connect the fire to the Home Insurance Building?'",
-      "lookFor": "After the fire the city banned wooden buildings downtown, and architects experimented with iron, steel, brick and stone; the Home Insurance Building, held up by a metal frame, came out of that experimenting. The disaster led to a new kind of building, the skyscraper.",
+      "prompt": "Ask: 'How does the article connect the fire to the Home Insurance Building? And how does it connect the fire to the angry meeting of January 1872?'",
+      "lookFor": "After the fire the city banned wooden buildings downtown, and architects experimented with iron, steel, brick and stone; the Home Insurance Building, held up by a metal frame, came out of that experimenting. The disaster led to a new kind of building, the skyscraper. It also led to a quarrel: rules meant to prevent another fire would have made building too expensive for people who could only afford wood.",
       "ifNotYet": "Revisit g8-r02-l03. Draw arrows from the fire to each change in Rising from the ashes, writing on each arrow how one led to the next. Then redo this standard's items on a new day.",
       "standards": [
         "RI.8.3"

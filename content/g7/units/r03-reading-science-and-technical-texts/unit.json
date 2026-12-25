@@ -33,8 +33,8 @@
     },
     {
       "id": "g7-r03-check-02",
-      "prompt": "\"What does the text conclude about what seeds need and how temperature affects them? Then summarize the whole text in four or five sentences, with nothing you knew before and no opinions.\"",
-      "lookFor": "Conclusions: seeds need water, oxygen and a suitable temperature (most don't need light), and cold slows germination a great deal. A summary covers the parts of a seed, germination starting with imbibition and the radicle, the cabinet and refrigerator test, and seeds lasting longest dry and cold (the 2,000-year-old date seed, the Svalbard vault), with the future of vault seeds kept as a maybe.",
+      "prompt": "\"What does the text conclude about what seeds need and how temperature affects them? Then summarize the whole text in five or six sentences, with nothing you knew before and no opinions.\"",
+      "lookFor": "Conclusions: seeds need water, oxygen and a suitable temperature (most don't need light), and cold slows germination a great deal. A summary covers the parts of a seed, germination starting with imbibition and the radicle, the cabinet and refrigerator test, dormant seeds that wait even in good conditions, Beal's buried bottles, and seeds lasting longest dry and cold (the 2,000-year-old date seed, the Svalbard vault), with the future of vault seeds kept as a maybe.",
       "ifNotYet": "Revisit g7-r03-l01. Write one sentence per heading, find the sentence that says what the evidence adds up to, then read the summary back asking 'Is this the text, or is this me?' Then redo this standard's items on a new day.",
       "standards": [
         "RST.6-8.2"
@@ -204,7 +204,7 @@
     {
       "id": "g7-r03-check-15",
       "prompt": "\"Why does Inside a seed come before Waking up? How does the order of all the sections help a reader understand seeds?\"",
-      "lookFor": "Waking up uses the words embryo, seed coat and stored food, so the reader needs the parts first. The text builds from what a seed is, to how it wakes, to what it needs, to a test of one need, to its results, to how long seeds can wait: from parts, to process, to evidence, to a wider question.",
+      "lookFor": "Waking up uses the words embryo, seed coat and stored food, so the reader needs the parts first. The text builds from what a seed is, to how it wakes, to what it needs, to a test of one need, to its results, to seeds that hold back, to how long seeds can wait: from parts, to process, to evidence, to a wider question.",
       "ifNotYet": "Revisit g7-r03-l04. Cut a science article into its sections and play Job card race, then cover one section at a time and ask 'What would a reader lose?' Then redo this standard's items on a new day.",
       "standards": [
         "RST.6-8.5"
@@ -216,8 +216,8 @@
     },
     {
       "id": "g7-r03-check-16",
-      "prompt": "\"Why does the author explain the parts of a seed in Inside a seed? And why tell the story of the Masada date seed?\"",
-      "lookFor": "Explaining the parts gives readers the words and the picture they need to follow germination. The Masada story is a striking real example that shows how long a seed can stay alive, which leads into the judgment about storing seeds and the seed vault.",
+      "prompt": "\"Why does the author explain the parts of a seed in Inside a seed? And why tell the stories of Beal's bottles and the Masada date seed?\"",
+      "lookFor": "Explaining the parts gives readers the words and the picture they need to follow germination. Beal's bottles show how scientists test the question on purpose, over more than one lifetime. The Masada story is a striking real example that shows how long a seed can stay alive, which leads into the judgment about storing seeds and the seed vault.",
       "ifNotYet": "Revisit g7-r03-l04. For each paragraph of a science text, finish the sentence 'The author explains, describes or discusses this so that readers can...' Then redo this standard's items on a new day.",
       "standards": [
         "RST.6-8.6"
@@ -256,7 +256,7 @@
     {
       "id": "g7-r03-check-19",
       "prompt": "\"What did the text tell you that one night of soaking could not show you? What would you have to do to see it for yourself?\"",
-      "lookFor": "For example: the radicle breaks out first and then the shoot rises; cold slows germination; seeds can last 2,000 years. To see the root, keep soaked beans on a damp paper towel in a bag for several more days; to see the temperature effect, do the two-bag test.",
+      "lookFor": "For example: the radicle breaks out first and then the shoot rises; cold slows germination; some seeds are dormant until they have been cold or their coats are worn; seeds can last 2,000 years. To see the root, keep soaked beans on a damp paper towel in a bag for several more days; to see the temperature effect, do the two-bag test.",
       "ifNotYet": "Revisit g7-r03-l07. After a simple experiment or a science video, fill in a three-column chart (only the experiment, both, only the text) with a text on the same topic. Then redo this standard's items on a new day.",
       "standards": [
         "RST.6-8.9"

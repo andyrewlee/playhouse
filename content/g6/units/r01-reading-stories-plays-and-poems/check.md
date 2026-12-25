@@ -22,8 +22,6 @@ Do the check after lesson 7, over two sittings of about 40 minutes. Sit side by 
 
 **Part 1: Backstage**
 
-**Part 1: Backstage**
-
 From backstage, the auditorium sounded like the ocean, a low roar of three hundred people rustling programs and whispering. I stood behind the curtain with my sheet music rolled into a tube so tight it would never lie flat again.
 
 "You're next after Elijah," said Ms. Abara, my piano teacher, squeezing my shoulder. "You know this piece cold, Mei."
