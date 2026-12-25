@@ -68,7 +68,7 @@
     },
     {
       "id": "k3-s01-check-m2",
-      "prompt": "Give your child a book, a cardboard channel and some blocks. Say: 'This car must get down from the chair and stop at the pillow. What must your ramp do? Build it, test it twice, and tell me if it works.'",
+      "prompt": "Give your child a book, a cardboard channel and some blocks. Say: 'This car must get down from the chair and stop at the pillow. What must your ramp do? Build it, test it twice, and tell me if it works.' (If the car is too wide for the channel, use the ball.)",
       "lookFor": "Says what it must do, builds a slope, tests it, and uses what happened to say yes, no or what to change.",
       "ifNotYet": "Revisit k3-s01-l04. Rebuild the ball run one piece at a time over a few days, asking 'Did it do what it must do?' after each test.",
       "standards": ["K-PS2-2", "K-2-ETS1-1"],

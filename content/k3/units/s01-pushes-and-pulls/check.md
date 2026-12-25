@@ -21,7 +21,7 @@ Do the check a few days after lesson 4, so that you see what has stayed. It take
 5. **Read the marks (K-PS2-2).** Draw a row of 5 smiles, then a row of 2 smiles and 3 lines. "Two ramps were built to send a ball to a cup. A smile is a hit. Which ramp does its job better? How can you tell?" **Answer:** The first; it hit more times
 6. **Must or nice? (K-2-ETS1-1)** "I want to make something to carry five eggs to Grandma's house. Which of these is a must: it is pink, it has a bow, or the eggs don't break? Tell me one more must." **Answer:** The eggs don't break; any other real must, such as "it holds five"
 7. **Mixed: three pushes (K-PS2-1, K-PS2-2).** Put a ball between you, and a toy to one side. "Push the ball gently to me. Now push it to me faster. Now make it go to the toy instead of to me. Tell me what you changed each time." **Answer:** A little push, a bigger push, then a new direction or a bumper
-8. **Mixed: down from the chair (K-PS2-2, K-2-ETS1-1).** Give your child a book, a channel and some blocks. "This car must get down from the chair and stop at the pillow. What must your ramp do? Build it, test it twice, and tell me if it works." **Answer:** Says what it must do, builds a slope, tests it, and uses the tests to say if it works
+8. **Mixed: down from the chair (K-PS2-2, K-2-ETS1-1).** Give your child a book, a channel and some blocks. "This car must get down from the chair and stop at the pillow. What must your ramp do? Build it, test it twice, and tell me if it works." (If the car is too wide for the channel, use the ball.) **Answer:** Says what it must do, builds a slope, tests it, and uses the tests to say if it works
 
 ## Record sheet
 

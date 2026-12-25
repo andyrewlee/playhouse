@@ -80,7 +80,7 @@ Many jobs can be done either way. You can move a box by pushing it from behind o
 
 ### The Little Boat That Moves Big Ships
 
-Here comes a ship. It is longer than your whole street! It is full of toys and shoes and bananas, and it needs to park.
+Here comes a ship. It might be longer than your whole street! It is full of toys and shoes and bananas, and it needs to park.
 
 But a ship this big can't turn easily in a small, busy harbor. If it bumps the dock, crunch!
 
