@@ -3,6 +3,7 @@
 ## At a glance
 
 - Kid words: "One step is silly. Can you find it and fix it?"
+- **The one thing:** one silly step at a time, done with a straight face. Your child laughs, points and fixes it; you don't.
 - Session A (day 1): about 13 minutes, 4 on screen. Session B (day 2): about 12 minutes, off screen.
 - Gather: socks, shoes, a hat, a jacket, a toothbrush and a cup, one silly thing (a spoon), the Find the Silly Step page.
 - An extension lesson: play it in the last week of the unit. It brings back Picture Recipe from Unit 4.
@@ -107,7 +108,8 @@ Then do the screens together. Your child puts steps in order, then finds the sil
 **What to do:** In play, lay out 3 steps of a routine your child knows (sock, shoe, jacket) with one step swapped for a silly thing. **Say: Which step is silly? How do we fix it?** Try again with a different routine.
 
 - **Got it:** finds the silly step and says or shows the fix, both times, on their own.
-- **Not yet:** points anywhere, or finds the silly thing only after you name each step.
+- **A little help:** finds the silly thing after you name each step.
+- **Not yet:** points anywhere, even after you name each step.
 - **Format:** hands-on (the app's silly-step screens are another format). Record each try as on their own, a little help or not yet.
 - **Next:** if they got it, try a step in the wrong order. If not yet, use 2 steps and a very silly thing for a few days.
 

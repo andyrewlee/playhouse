@@ -4,6 +4,7 @@
 
 - Today your child is a Compare Detective: "Which one is bigger? Which group has more?"
 - Your child compares two things at a time: bigger, longer, heavier, and more or fewer when groups clearly differ.
+- **The one thing:** say the exact word back: longer, heavier, more. "Big" is your child's word for all of them, for now.
 - Session A (day 1): a few short screens. Session B (day 2): the detective basket. Friday is for review.
 
 ## Why this matters
@@ -18,7 +19,7 @@ Children's math grows in a predictable order, and matching one to one to compare
 - Big-little cards, long-short strips and heavy-light cards (to print).
 - Counters (to print), about 10.
 - Something your child wore as a baby (a sock or hat), or anything tiny they have outgrown, one of their shoes and one of yours, a basket.
-- A real heavy-light pair to hold: a can of soup and a sock.
+- A real heavy-light pair to hold: a can of soup and a sock. Sit on a rug: cans get dropped on toes.
 - For the giant-and-tiny-steps warm-up: your child's red and green cards and the 4 feeling faces (happy, sad, mad, scared).
 - Printable (to print) and a crayon.
 
@@ -122,7 +123,8 @@ Mix the pairs in the basket. This time you ask the question but don't say how to
 On a review day, play the detective basket with 4 pairs: one each of big-little, long-short, heavy-light and more-fewer (2 vs 6).
 
 - **Got it:** your child picks right on at least 3 of 4 using the compare word, including "more" for 2 vs 6.
-- **Not yet:** your child guesses, or uses "big" for every kind of pair.
+- **A little help:** they point to the right one on at least 3 of 4 when you say the word.
+- **Not yet:** your child guesses, even when you say the word.
 - **Format:** hands-on (the app counts as app, comparing shoes or snacks as everyday).
 - **Next:** not yet, do one kind per day with the Scaffold moves; got it, check again a week later.
 

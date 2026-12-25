@@ -41,7 +41,7 @@
     {
       "id": "k1-u08-m1-check",
       "prompt": "On a review day, during Party Helper, do one of each: count a line of 5, give 3, and match a set of 1 to 5 to its numeral card.",
-      "lookFor": "your child counts 5 and says \"five,\" gives exactly 3 and stops, and matches the numeral card.",
+      "lookFor": "your child counts 5 and says \"five,\" gives exactly 3 and stops, and matches the numeral card. With you saying the numbers while they touch, and their fingers showing how many, it is a little help.",
       "ifNotYet": "Not yet looks like: your child recounts for how many, grabs a handful, or guesses the card. Not yet, stay at 1 to 3 with the Scaffold moves; got it, check again a week later.",
       "standards": ["K.CC.A.3", "K.CC.B.4.b", "K.CC.B.5"]
     }

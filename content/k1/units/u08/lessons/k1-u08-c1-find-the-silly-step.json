@@ -42,7 +42,7 @@
       "id": "k1-u08-c1-check",
       "prompt": "In play, lay out 3 steps of a routine your child knows (sock, shoe, jacket) with one step swapped for a silly thing. Say: Which step is silly? How do we fix it? Try again with a different routine.",
       "lookFor": "finds the silly step and says or shows the fix, both times, on their own.",
-      "ifNotYet": "Not yet looks like: points anywhere, or finds the silly thing only after you name each step. If they got it, try a step in the wrong order. If not yet, use 2 steps and a very silly thing for a few days.",
+      "ifNotYet": "Not yet looks like: points anywhere, even after you name each step. Finding the silly thing after you name each step is a little help. If they got it, try a step in the wrong order. If not yet, use 2 steps and a very silly thing for a few days.",
       "standards": ["PK.CS"]
     }
   ],

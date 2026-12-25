@@ -121,8 +121,8 @@ The cards named like `this` are on the unit page, under the cards to print.
 4. **Say: "You made a red, blue pattern and sang it!"**
 
 - **On their own:** makes an AB pattern with at least 4 pieces (2 full repeats) and chants it.
-- **A little help:** makes one after you choose the two colors with your child.
-- **Not yet:** a random row, even with two colors chosen.
+- **A little help:** makes one after you choose the two colors with your child, or keeps one going to 4 pieces after you start it. Your voice can do the chanting while they point or stomp.
+- **Not yet:** a random row, even with two colors chosen and a start from you.
 - **Formats:** App: build a pattern and hear it. Hands-on: Pattern designer. Everyday: makes up a clap-stomp or bead pattern in play.
 - **What next:** Secure: let your child make patterns for you to copy. Not yet twice: go back to adding to a pattern you start (What Comes Next?).
 

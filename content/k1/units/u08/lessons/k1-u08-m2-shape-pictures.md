@@ -4,6 +4,7 @@
 
 - Today your child is a shape builder: a triangle on a square makes a house!
 - Your child fits pieces onto picture outlines, turning them to fit, then builds their own picture.
+- **The one thing:** hands in your lap. When a piece won't fit, say "Turn it" and wait. The turning is the lesson.
 - Session A (day 1): a few short screens. Session B (day 2): building on the mats. Friday is for review.
 
 ## Why this matters
@@ -117,6 +118,7 @@ Stand the book up between your two trays so neither of you can see the other's. 
 On a review day, give your child a mat they haven't built in a while and only its pieces. **Say: "Can you build this picture?"**
 
 - **Got it:** your child fills the outline on their own, turning at least one piece to fit, and names one shape they used.
+- **A little help:** they fill it after you hand them the right piece, or point to the shape you name instead of saying it. ("Turn it" from you still counts as on their own.)
 - **Not yet:** your child leaves pieces off or needs you to place most of them.
 - **Format:** hands-on (the app counts as app, building with blocks as everyday).
 - **Next:** not yet, go back to the house mat with 2 pieces; got it, check again a week later.

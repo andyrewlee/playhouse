@@ -3,8 +3,9 @@
 ## At a glance
 
 - Today your child leads a letter parade: "Here comes M!"
+- **The one thing:** mix the cards up, and wait a slow count of 5 before you help. Pulling the name from memory is the practice.
 - Your child names their name letters plus M, S, A, T, P and I when they march by mixed up.
-- Session A (day 1): a few short screens. Session B (day 2): the floor parade. Friday is for review.
+- Session A (day 1): a few short screens. Session B (day 2): the hall parade. Friday is for review.
 
 ## Why this matters
 
@@ -51,12 +52,12 @@ No screen? Do the same with 2 cards on the table: **Say: "Which one is S?"**
 
 ### 4. Play it (5-8 min, off screen)
 
-**Session A, first round (3 min).** Right after the screen, lay 3 cards down the hall; your child marches to each one and names it. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, tape 3 cards low on the wall down the hall; your child marches to each one and names it. Stop while they still want more. **Session B** plays the whole game.
 
 **Session B. Parade Stop.** Take turns: one drums, one marches.
 
-1. Lay 6 cards down the hall like a parade route (4 if your child is tired): 3 name letters and 3 of M, S, A, T, P, I. The float waits at the end.
-2. The drummer bangs the pot while the marcher marches. When the drum stops, the marcher names the card at the marcher's feet. **Say: "Stop! Who's at your feet?"** *"A!"* **Say: "A, /a/, apple. Climb on the float!"** On their turns they may step to any card they like; the ones they pick first are their sure letters.
+1. Tape 6 cards low on the wall down the hall like a parade route (4 if your child is tired): 3 name letters and 3 of M, S, A, T, P, I. Loose cards on the floor slide under marching feet. The float waits at the end.
+2. The drummer bangs the pot while the marcher marches. When the drum stops, the marcher names the card beside them. **Say: "Stop! Who's next to you?"** *"A!"* **Say: "A, /a/, apple. Climb on the float!"** On their turns they may step to any card they like; the ones they pick first are their sure letters.
 3. On your turns, name one wrong with full confidence: **Say: "This is... banana!"** *Your child giggles: "No, it's P!"* **Say: "You fixed me. P, /p/, pig."**
 4. Missed one? Name it, your child echoes it, and it rests in your pocket until the next round.
 5. The parade ends when the route is empty: the last marcher drives the float to the couch for a drum roll.
@@ -91,7 +92,7 @@ No screen? Do the same with 2 cards on the table: **Say: "Which one is S?"**
 ## Extend
 
 - Add one more learned letter, up to 8 cards on the route.
-- Your child is the caller: they hold up a card and you march to its twin on the floor. Go to the wrong one in a silly walk so they can fix you.
+- Your child is the caller: they hold up a card and you march to its twin on the wall. Go to the wrong one in a silly walk so they can fix you.
 
 ## Computer science twist
 
@@ -117,10 +118,11 @@ After the parade, the float holds the letters your child named and your pocket h
 
 ## Check for understanding
 
-During a floor parade on a review day, hold up 6 mixed cards: 3 name letters, 3 of M, S, A, T, P, I. **Say: "Who's marching now?"**
+During a hall parade on a review day, hold up 6 mixed cards: 3 name letters, 3 of M, S, A, T, P, I. **Say: "Who's marching now?"**
 
 - **Got it:** your child names at least 5 of 6 with no choices.
-- **Not yet:** your child needs two choices or your model for most cards.
+- **A little help:** your child finds the letters you call, or names them from two choices.
+- **Not yet:** most letters are still mixed up, even with two choices.
 - **Format:** hands-on (the app counts as app, signs as everyday).
 - **Next:** not yet, play the two-choice parade and note missed letters for week 33; got it, check again a week later.
 
@@ -129,5 +131,5 @@ Record each try as on their own, a little help or not yet. **Secure** means 4 of
 ## Everyday moments
 
 - **Shopping:** "I spy a T on the cereal box. Can you spot one on the oatmeal?"
-- **Bath:** stick foam letters on the tub; your child names each one before it "swims" down the drain side.
+- **Bath:** write a letter on the wet wall with your finger; your child names it before it drips away.
 - **Car:** look for your child's first letter on signs; whoever spots one first gets to beep the pretend horn.

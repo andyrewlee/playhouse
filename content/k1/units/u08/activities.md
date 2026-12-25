@@ -86,7 +86,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Make it harder:** Add the 4 and 5 cards. The checker counts without touching, just pointing.
 
-**Safety:** Playdough isn't for eating. Wash hands after.
+**Safety:** Playdough isn't for eating, and homemade dough is full of salt. If your child still tastes everything, bake with blocks. Wash hands after.
 
 ---
 
@@ -230,7 +230,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Make it harder:** Make the same pattern with sounds (clap, pat) and then with toys. Keep it AB.
 
-**Safety:** Spinning can make your child dizzy; keep spins slow and near something soft.
+**Safety:** Spinning can make your child dizzy; keep spins slow and near something soft. If your child falls a lot, clap and stomp make just as good a pattern.
 
 ---
 
@@ -246,7 +246,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Why:** At Pre-K 3 the goal is that your child makes marks that stand for their name, their way. Copying letters comes after the basic strokes are easy, so writing letters waits for Pre-K 4. Their marks still matter: name writing and letter knowledge grow together at this age.
 
-**Materials:** your child's name card, a tray of sand or salt, sidewalk chalk or crayons and big paper, a paintbrush and a cup of water, letter tiles.
+**Materials:** your child's name card, a tray of clean sand or sugar, sidewalk chalk or crayons and big paper, a paintbrush and a cup of water, letter tiles.
 
 **Setup:** Set up 3 "stations": tiles and the name card on the table, the sand tray, and a sunny patch of sidewalk or fence (or big paper on the wall).
 
@@ -266,7 +266,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Make it harder:** Point to the letters on your child's name card and name them together, then they make their marks again on big paper without lines. Don't copy letters with them or correct their marks; if a real letter shows up, enjoy it and name it.
 
-**Safety:** Stay with your child at the sand tray; sand and salt stay out of eyes and mouths. Stay with them near the water cup.
+**Safety:** Stay with your child at the sand tray; sand stays out of eyes and mouths. Stay with them near the water cup.
 
 ---
 
@@ -338,7 +338,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Make it harder:** Add a fifth spot and a card for 5.
 
-**Safety:** Check the table is sturdy and pad sharp corners. Stay close for climbing.
+**Safety:** Check the table is sturdy and pad sharp corners. Cushions slide on bare floors: put them on a rug and hold a hand for the jumps, or stomp beside the cushion instead.
 
 ---
 

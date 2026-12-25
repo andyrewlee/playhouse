@@ -318,7 +318,7 @@ Each unit has one movement game. Use it as the warm-up of every session in that 
 - **Ball games:** rolling, kicking and throwing a big soft ball; chasing bubbles.
 - **Outdoor play:** climbing, running, jumping off a low step, riding a tricycle. At this age most children can hop briefly on one foot and balance for a few seconds.
 
-**Safety:** Clear the space, use bare feet or shoes (not slippery socks), and put a helmet on for the tricycle.
+**Safety:** Clear the space, use bare feet or shoes (not slippery socks), and put a helmet on for the tricycle. If your child falls a lot, play every running game at a walk, on grass or a rug. Stopping is the skill, not speed.
 
 ---
 
@@ -358,7 +358,7 @@ In the focus unit, talk about that feeling a bit more: notice it in books, make 
 1. Notice it: "You're crying."
 2. Name it: "You feel mad."
 3. Accept it: "It's OK to feel mad."
-4. Set a limit on behavior, not on the feeling: "I won't let you hit. You can stomp your feet."
+4. Set a limit on behavior, not on the feeling: "I won't let you hit." "No biting. Biting hurts." Then: "You can stomp your feet."
 5. Help solve it, later, when calm: "What can we do next time?"
 
 Don't say "don't cry" or "it's not a big deal". Feelings are allowed; some actions aren't.

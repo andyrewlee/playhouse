@@ -87,7 +87,7 @@ Most of this you already have. All the cards are on this unit's page, under the 
 - Pattern strips.
 - More-fewer cards, big-little cards, long-short strips and heavy-light cards.
 - For every warm-up: a big red card, a big green card and 4 feeling faces (happy, sad, mad, scared).
-- From home: a pot or toy drum, a gift bag, a stuffed animal, a shoebox or basket, a baby photo and a recent photo (no baby photo is fine), something your child wore as a baby or has outgrown, a tray of salt or sand, short crayons, big paper, and a stapler or yarn for the book.
+- From home: a pot or toy drum, a gift bag, a stuffed animal, a shoebox or basket, a baby photo and a recent photo (no baby photo is fine), something your child wore as a baby or has outgrown, a tray of sugar or clean sand, short crayons, big paper, and a stapler or yarn for the book.
 - The lesson pages: each lesson has one to print, at the end of its own page here.
 
 ## By the end of Pre-K 3, your child can usually...

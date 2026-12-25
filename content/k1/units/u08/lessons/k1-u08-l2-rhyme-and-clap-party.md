@@ -4,6 +4,7 @@
 
 - Today is a word party: "Do they rhyme? Clap it out!"
 - Your child pulls cards from a party bag for two games they know: rhyme or not, and clap the beats.
+- **The one thing:** you say both words; a thumb up or down is a full answer. Your child never has to make up a rhyme.
 - Session A (day 1): a few short screens. Session B (day 2): the party bag game. Friday is for review.
 
 ## Why this matters

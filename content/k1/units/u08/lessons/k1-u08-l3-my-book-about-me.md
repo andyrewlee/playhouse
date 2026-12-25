@@ -4,6 +4,7 @@
 
 - Today your child starts their own book: "My Book About Me."
 - Your child draws, tells you what to write, and "reads" it back, finger under the words.
+- **The one thing:** write their exact words, one page a day. When they read it back with different words, that is right too.
 - Session A (day 1): a few short screens about where the words are. Session B (day 2): the cover and page 1. After that: one more page each day.
 
 ## Why this matters
@@ -15,7 +16,7 @@ Early writing should be meaningful, with adults modeling it in play, and a book 
 ## Materials
 
 - Book pages (to print; cover plus 4 pages), or plain paper folded in half.
-- Crayons, a baby photo of your child and a recent photo. No baby photo? Many families don't have one. Draw a small round baby face for the hook, and let your child draw the baby page.
+- Crayons, a baby photo of your child and a recent photo. No baby photo? Many families don't have one. Draw a small round baby face for the hook, and let your child draw the baby page. If the first weeks were hard ones, pick any later photo that makes you smile.
 - Your child's name card (to print) for the cover.
 - For the crawl-and-walk warm-up: your child's red and green cards and the 4 feeling faces (happy, sad, mad, scared).
 - A stapler or yarn for the end of the unit.
@@ -116,7 +117,7 @@ Look at the cover of the picture book together and point to the names: the autho
 
 On a review day, open a finished page. **Say: "Read this page to me. Show me where the words are."**
 
-- **Got it:** your child points to the print (not the picture), moves their finger left to right and tells about their page.
+- **Got it:** your child points to the print (not the picture), moves their finger left to right and tells or acts out something about their page.
 - **Not yet:** your child points to the picture or moves their finger any which way.
 - **Format:** hands-on (the app counts as app, pointing to words on a sign as everyday).
 - **Next:** not yet, read your child's book together daily with your finger guiding theirs; got it, check again a week later.

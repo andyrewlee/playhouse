@@ -33,9 +33,9 @@
   "checks": [
     {
       "id": "k1-u08-l1-check",
-      "prompt": "During a floor parade on a review day, hold up 6 mixed cards: 3 name letters, 3 of M, S, A, T, P, I. Say: \"Who's marching now?\"",
+      "prompt": "During a hall parade on a review day, hold up 6 mixed cards: 3 name letters, 3 of M, S, A, T, P, I. Say: \"Who's marching now?\"",
       "lookFor": "your child names at least 5 of 6 with no choices.",
-      "ifNotYet": "Not yet looks like: your child needs two choices or your model for most cards. Not yet, play the two-choice parade and note missed letters for week 33; got it, check again a week later.",
+      "ifNotYet": "Finding the letters you call, or naming them from two choices, is a little help. Not yet looks like: most letters are still mixed up, even with two choices. Not yet, play the two-choice parade and note missed letters for week 33; got it, check again a week later.",
       "standards": ["RF.K.1.d"]
     }
   ],
@@ -122,8 +122,8 @@
       },
       {
         "type": "done",
-        "say": "All done! Next time the letters march on the floor.",
-        "offscreen": "Letter parade on the floor"
+        "say": "All done! Next time the letters march down the hall.",
+        "offscreen": "Letter parade down the hall"
       }
     ]
   }

@@ -3,8 +3,9 @@
 ## At a glance
 
 - Today your child makes their own marks that stand for their name: "This says me!"
+- **The one thing:** name card face down and your hands in your lap until the marks are done. Any mark is right.
 - Then your child names the letters on their name card with you.
-- Session A (day 1): a few short screens. Session B (day 2): name marks in the air, in salt and on big paper, then a letter game. Friday is for review.
+- Session A (day 1): a few short screens. Session B (day 2): name marks in the air, in a sugar tray and on big paper, then a letter game. Friday is for review.
 - No copying, tracing or correcting. Any marks count.
 
 ## Why this matters
@@ -16,7 +17,7 @@ Children copy letters better once they can copy the basic shapes, and at Pre-K 3
 ## Materials
 
 - Your child's name card plus 2 decoys (to print), and letter tiles for their name (to print).
-- A baking tray with a thin layer of salt, sugar or sand. Salt stings eyes and a mouthful can make a child ill, so stay beside them, put it away after and wash hands.
+- A baking tray with a thin layer of sugar or clean sand. Skip salt: it stings eyes, and mouthfuls can make a small child sick. Stay beside them, and wash hands after.
 - Short crayons and big paper taped to a wall or table.
 - For the big-arms warm-up: your child's red and green cards and the 4 feeling faces (happy, sad, mad, scared).
 - Printable (to print).
@@ -52,11 +53,11 @@ No screen? Make air name marks together, then name your child's first letter on 
 
 ### 4. Play it (5-8 min, off screen)
 
-**Session A, first round (3 min).** Right after the screen, your child makes their name marks in the air and in the salt tray, then signs the unsigned drawing from the hook. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, your child makes their name marks in the air and in the tray, then signs the unsigned drawing from the hook. Stop while they still want more. **Session B** plays the whole game.
 
 **Session B.** Steps 1 and 2 are the lesson. Do step 3 if your child is still happy, and keep the page and the letter hunt for Friday.
 
-1. **Air and salt:** **Say: "Make your name in the air. Big as you can!"** *Your child swoops their arm.* Then their finger makes their name marks in the salt tray. Shake to erase and try again if they like.
+1. **Air and tray:** **Say: "Make your name in the air. Big as you can!"** *Your child swoops their arm.* Then their finger makes their name marks in the tray. Shake to erase and try again if they like.
 2. **Crayon:** **Say: "Make marks that say your name, your way."** Stay quiet and keep your hands in your lap. Then **Say: "Read it to me."** *"That says me!"*, or a tap on their own chest. Describe what you see: **Say: "You made a tall line and a round one."** Write the date in the corner.
 3. **Tile Knock:** now turn the name card over and lay your child's name tiles face down in a row under it. Take turns: knock on any tile you choose, flip it, and name it. If the flipper names it, they slide it under its twin on the card; if not, name it together and turn it back over for a later knock. **Say: "Knock knock! Who's there?"** *"E!"* On your turns, name one wrong ("This is a... pizza!") so they can fix you.
 4. The game ends when the whole name is lined up under the card. Your child runs their finger along the tiles and says their name as loud as they like.
@@ -83,8 +84,8 @@ No screen? Make air name marks together, then name your child's first letter on 
 
 ## Scaffold
 
-- Do only the air and salt steps today.
-- Swap the crayon for a fat marker or paint. If salt on their fingers bothers them, give them a dry paintbrush or a spoon handle to draw with.
+- Do only the air and tray steps today.
+- Swap the crayon for a fat marker or paint. If grit on their fingers bothers them, give them a dry paintbrush or a spoon handle to draw with.
 - For Tile Knock, use only your child's first two letters; you name the rest together.
 
 ## Extend
@@ -119,7 +120,8 @@ Your child makes their name marks on two sticky notes and sticks them on their t
 On a review day, give your child paper and a crayon. **Say: "Make your name marks. Then tell me the letters on your name card."**
 
 - **Got it:** your child makes marks on their own and calls them their name, then names their first letter and at least one more on the card.
-- **Not yet:** your child won't make marks for their name, or names no letters on the card.
+- **A little help:** they make marks after you make yours, or point to the letters as you name them.
+- **Not yet:** your child won't make marks for their name, or neither names nor finds a letter on the card.
 - **Format:** hands-on (the app counts as app, signing a drawing as everyday).
 - **Next:** not yet, offer name marks on every drawing for a week and name the card letters with tiles; got it, check again a week later.
 

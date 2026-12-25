@@ -3,6 +3,7 @@
 ## At a glance
 
 - Today your child is Teddy's party helper: they count, give Teddy what he asks for and match number cards.
+- **The one thing:** ask "how many?", then "give me 3". They are different jobs, and stopping at 3 is the harder one.
 - Session A (day 1): a few short screens. Session B (day 2): the Party Helper game. Friday is for review and Number Road.
 - Counting stays at 5 or under. Giving is 2 and 3, with 4 and 5 as tries.
 
@@ -116,6 +117,7 @@ Lay the 4 card by Teddy's plate. Be a party robot and say your step first: "Put 
 On a review day, during Party Helper, do one of each: count a line of 5, give 3, and match a set of 1 to 5 to its numeral card.
 
 - **Got it:** your child counts 5 and says "five," gives exactly 3 and stops, and matches the numeral card.
+- **A little help:** the same with you saying the numbers while they touch, and their fingers showing how many.
 - **Not yet:** your child recounts for how many, grabs a handful, or guesses the card.
 - **Format:** hands-on (the app counts as app, counting snacks as everyday).
 - **Next:** not yet, stay at 1 to 3 with the Scaffold moves; got it, check again a week later.

@@ -35,7 +35,7 @@
     {
       "id": "k1-u08-l3-check",
       "prompt": "On a review day, open a finished page. Say: \"Read this page to me. Show me where the words are.\"",
-      "lookFor": "your child points to the print (not the picture), moves their finger left to right and tells about their page.",
+      "lookFor": "your child points to the print (not the picture), moves their finger left to right and tells or acts out something about their page.",
       "ifNotYet": "Not yet looks like: your child points to the picture or moves their finger any which way. Not yet, read their book together daily with your finger guiding theirs; got it, check again a week later.",
       "standards": ["W.K.2", "RF.K.1.a"]
     }

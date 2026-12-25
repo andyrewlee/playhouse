@@ -4,6 +4,7 @@
 
 - Today your child is the pattern maker: "Red, blue, red, blue!"
 - Your child picks two things, makes their own AB pattern with your help, keeps it going, and chants it.
+- **The one thing:** your child picks the two things, not you. Then chant it from the start every time a piece goes on.
 - Session A (day 1): a few short screens. Session B (day 2): making patterns with counters and claps. Friday is for review.
 
 ## Why this matters
@@ -31,7 +32,7 @@ Session A (day 1) is parts 1, 2, 3, a 3-minute first round of 4, and 5. Session 
 
 ### 1. Warm-up (1-2 min)
 
-**Session A and session B.** Step-hop edition: your child holds the cards. On green you move in a pattern down the hall: step, hop, step, hop (or in a chair: stomp, clap, stomp, clap). **Say: "Green, I step and hop. Red, I freeze, even on one foot!"** *They wait until you are mid-hop to flash red.* After about 4 good rounds in 5, they step-hop too and freeze on their own red card.
+**Session A and session B.** Step-hop edition: your child holds the cards. On green you move in a pattern down the hall: step, hop, step, hop (or, for wobbly legs or a chair: stomp, clap, stomp, clap). **Say: "Green, I step and hop. Red, I freeze, even on one foot!"** *They wait until you are mid-hop to flash red.* After about 4 good rounds in 5, they step-hop too and freeze on their own red card.
 
 Feelings check-in, 10 seconds. Lay out the 4 faces. **Say: "How do you feel right now?"** *Your child points to happy.* Every answer is fine. Sad or mad? **Say: "Turtles tuck in when they need a break. Want to tuck in with me, or tell me about it?"**
 
@@ -118,7 +119,8 @@ Your child picks two colors and puts them on the first two squares as their plan
 On a review day, put out two colors of counters. **Say: "Make me a pattern. Let's chant it."**
 
 - **Got it:** your child makes an AB pattern at least 4 pieces long (red, blue, red, blue) on their own and chants it with you.
-- **Not yet:** your child places colors at random, or needs you to start it.
+- **A little help:** they keep it going to 4 pieces after you start it. Chanting can be your voice and their finger.
+- **Not yet:** your child places colors at random, even after you start it.
 - **Format:** hands-on (the app counts as app, a clap-stomp pattern as everyday).
 - **Next:** not yet, play copy and finish games from the Scaffold; got it, check again a week later.
 

@@ -37,7 +37,7 @@
     {
       "id": "k1-u08-m2-check",
       "prompt": "On a review day, give your child a mat they haven't built in a while and only its pieces. Say: \"Can you build this picture?\"",
-      "lookFor": "your child fills the outline on their own, turning at least one piece to fit, and names one shape they used.",
+      "lookFor": "your child fills the outline on their own, turning at least one piece to fit, and names one shape they used. Filling it after you hand them the right piece, or pointing to the shape you name, is a little help.",
       "ifNotYet": "Not yet looks like: your child leaves pieces off or needs you to place most of them. Not yet, go back to the house mat with 2 pieces; got it, check again a week later.",
       "standards": ["K.G.B.6"]
     }
