@@ -62,7 +62,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 10,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "The war was over. Now the country had to decide what freedom meant.", "show": [{ "text": "change" }, { "text": "continuity" }] },
       {

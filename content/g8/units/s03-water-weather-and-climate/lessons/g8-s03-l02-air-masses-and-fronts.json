@@ -66,7 +66,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 10,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "Two huge bodies of air are about to meet. What happens at the line?", "show": [{ "text": "cold, dry air" }, { "text": "warm, damp air" }] },
       {

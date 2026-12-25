@@ -63,7 +63,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 10,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "Every record was made by someone who wanted something. Think like a historian.", "show": [{ "text": "Who wrote it?" }, { "text": "What is missing?" }] },
       {

@@ -63,7 +63,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "Summer is warm and winter is cold. Let's see if you remember why.", "show": [{ "text": "summer" }, { "text": "winter" }] },
       {

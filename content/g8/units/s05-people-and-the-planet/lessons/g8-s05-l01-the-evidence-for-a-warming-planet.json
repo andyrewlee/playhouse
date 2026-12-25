@@ -74,7 +74,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 10,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "True numbers can tell a false story. Can you spot how?", "show": [{ "text": "a short graph" }, { "text": "a long graph" }] },
       {

@@ -63,7 +63,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 10,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "Three branches, and each can stop the others. How well do you know them?", "show": [{ "text": "Congress" }, { "text": "President" }, { "text": "Courts" }] },
       {

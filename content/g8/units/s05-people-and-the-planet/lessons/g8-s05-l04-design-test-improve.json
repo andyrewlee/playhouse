@@ -78,7 +78,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 10,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "The first version is a question. The test is the answer.", "show": [{ "text": "build" }, { "text": "test" }, { "text": "improve" }] },
       {

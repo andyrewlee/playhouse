@@ -64,7 +64,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "A cliff is a stack of pages. Can you still read it?", "show": [{ "text": "top" }, { "text": "middle" }, { "text": "bottom" }] },
       {

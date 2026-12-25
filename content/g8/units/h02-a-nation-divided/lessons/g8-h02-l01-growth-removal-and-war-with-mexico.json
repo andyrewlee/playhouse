@@ -61,7 +61,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 10,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "The map of the United States changed fast. So did the lives of the people on it.", "show": [{ "text": "1830" }, { "text": "1848" }] },
       {

@@ -63,7 +63,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 10,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "Four suspects. One warming planet. What does the evidence say?", "show": [{ "text": "the sun" }, { "text": "volcanoes" }, { "text": "natural cycles" }, { "text": "burning fuel" }] },
       {

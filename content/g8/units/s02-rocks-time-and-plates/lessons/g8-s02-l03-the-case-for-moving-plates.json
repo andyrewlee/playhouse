@@ -65,7 +65,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "Africa and South America look like two pieces of a puzzle. Let's go through the case again.", "show": [{ "text": "Africa" }, { "text": "South America" }] },
       {

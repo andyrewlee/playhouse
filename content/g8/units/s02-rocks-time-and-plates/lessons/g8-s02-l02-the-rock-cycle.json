@@ -66,7 +66,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "Every rock used to be something else. Let's see what you remember.", "show": [{ "text": "igneous" }, { "text": "sedimentary" }, { "text": "metamorphic" }] },
       {

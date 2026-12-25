@@ -61,7 +61,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "How long will the water last? Two numbers decide.", "show": [{ "text": "how many people" }, { "text": "how much each uses" }] },
       {

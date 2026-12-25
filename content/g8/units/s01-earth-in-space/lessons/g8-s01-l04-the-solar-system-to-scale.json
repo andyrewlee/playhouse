@@ -63,7 +63,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 10,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "One millimeter stands for 10,000 kilometers. Let's see how good your sense of scale is.", "show": [{ "text": "1 mm" }, { "text": "10,000 km" }] },
       {

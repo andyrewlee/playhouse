@@ -62,7 +62,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 10,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "In 1787, delegates argued about who gets how many votes. See what you can bring back.", "show": [{ "text": "House" }, { "text": "Senate" }] },
       {

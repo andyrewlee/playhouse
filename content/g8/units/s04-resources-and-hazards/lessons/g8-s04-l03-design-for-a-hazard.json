@@ -79,7 +79,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 10,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "Two designs, one winner. How do engineers decide?", "show": [{ "text": "criteria" }, { "text": "constraints" }] },
       {

@@ -60,7 +60,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 10,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "Every war has sparks and deeper causes. Can you tell them apart?", "show": [{ "text": "spark" }, { "text": "deeper cause" }] },
       {

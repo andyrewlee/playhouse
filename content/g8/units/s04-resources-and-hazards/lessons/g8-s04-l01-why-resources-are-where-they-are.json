@@ -65,7 +65,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "Every resource has a recipe. Do you remember them?", "show": [{ "text": "copper" }, { "text": "oil" }, { "text": "salt" }] },
       {

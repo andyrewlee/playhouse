@@ -64,7 +64,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 10,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "You can't fix what you can't measure. Where do you start?", "show": [{ "text": "a wish" }, { "text": "a design problem" }] },
       {
