@@ -22,7 +22,7 @@ About 5 minutes.
 - **Ask, don't tell:** "Your cereal made 8 full rows of 12 and a little pile. Could that pile ever have 12 or more pieces? Why not?" "A rectangle has one side 36 and an area of 1,512. Where will your partial quotients show up in the picture?" "What if the question asks how many tables are completely full? Does the answer change?"
 - **If your child is stuck:** Shrink it back to cereal. "Show me 30 ÷ 12 with real pieces. How many full rows? How many left?" Then draw that small rectangle before going back to the big one.
 - **When they get it right:** "How do you know your remainder isn't too big?" "Show me where the quotient is in your picture." Then try a new setting: "350 students go on a trip, and each van holds 15. How many vans?" (24.)
-- **Come back to it:** Two days later, ask for 940 ÷ 35 with a check. (26 r 30.) Next week, ask a story where the answer is the remainder itself: "700 eggs go into cartons of 18. How many eggs are left over?" (16.)
+- **Come back to it:** Two days later, ask for 940 ÷ 35 with a check. (26 R30.) Next week, ask a story where the answer is the remainder itself: "700 eggs go into cartons of 18. How many eggs are left over?" (16.)
 
 ## Day 1: Teach
 

@@ -71,7 +71,7 @@
       {
         "type": "choose",
         "say": "In 46 × 37, the second row is 46 × 3 tens. Why is there a 0 in the ones place of that row?",
-        "options": [{"text": "The 0 makes the answer look neater"}, {"text": "It multiplies by 30, so it has no ones"}, {"text": "Every second row starts with 1"}],
+        "options": [{"text": "It is a carried digit from the first row"}, {"text": "It multiplies by 30, so it has no ones"}, {"text": "There is nothing left to multiply in the ones"}],
         "answer": 1,
         "hints": [
           "Is the 3 in 37 worth 3 or 30?",

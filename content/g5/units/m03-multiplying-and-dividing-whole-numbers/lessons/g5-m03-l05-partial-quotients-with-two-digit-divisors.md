@@ -12,7 +12,7 @@ Partial quotients are the Grade 5 way to divide by two-digit numbers. The method
 
 About 10 minutes.
 
-- 10 index cards: 7 for the helper cards in Step 2 and 3 for the game.
+- 9 index cards: 7 for the helper cards in Step 2 and 2 for the computer science twist.
 - Four numbers written on a sheet of paper, spread out: 180, 360, 720 and 900.
 - Grid paper, plain paper and a pencil.
 
@@ -60,7 +60,7 @@ About 10 minutes.
 
 ### Step 5. Prove: a four-digit order (7 min)
 
-**Do:** "A school orders 2,592 pencils in boxes of 24. How many boxes?" Your child makes quick helper cards for 24 (24, 48, 120, 240, 480, 2,400) and solves: 24 × 100 = 2,400, 192 left, 24 × 8 = 192, so 100 + 8 = 108. Then they check with the standard algorithm: 108 × 24 = 2,592.
+**Do:** "A school orders 2,592 pencils in boxes of 24. How many boxes?" On paper, your child lists quick helpers for 24 (24, 48, 120, 240, 480, 2,400) and solves: 24 × 100 = 2,400, 192 left, 24 × 8 = 192, so 100 + 8 = 108. Then they check with the standard algorithm: 108 × 24 = 2,592.
 
 **Say:** "Why is there a 0 in the middle of 108? Why does multiplying check a division?"
 
@@ -131,15 +131,15 @@ Write the program: "Set left to the dividend and groups to 0. Repeat: choose a h
 
 ### Greedy Groups (10 min)
 
-**You need:** a sheet of paper, the helper cards for the divisor, a pencil for each player
+**You need:** a sheet of paper, a pencil for each player
 
-Write a dividend and divisor at the top, such as 1,536 ÷ 48, and make helper cards for 48. On your turn, first say out loud how many 48s you are taking, from 1 to 15, then multiply and subtract from what is left. You score that many points. If your group turns out bigger than what is left, you bust: cross it out, lose 5 points and end your turn. Whoever takes the last group, leaving less than 48, gets 5 bonus points, and the higher score wins. To check the game, add the groups both players took: it must equal 1,536 ÷ 48 = 32. Greedy grabs score big but can bust, and careful grabs leave the bonus open to your opponent.
+Write a dividend and divisor at the top, such as 1,536 ÷ 48, and list the helpers for 48 (48, 96, 240, 480) on the side. On your turn, first say out loud how many 48s you are taking, from 1 to 15, then multiply and subtract from what is left. You score that many points. If your group turns out bigger than what is left, you bust: cross it out, lose 5 points and end your turn. Whoever takes the last group, leaving less than 48, gets 5 bonus points, and the higher score wins. To check the game, add the groups both players took: it must equal 1,536 ÷ 48 = 32. Greedy grabs score big but can bust, and careful grabs leave the bonus open to your opponent.
 
 ### Field Day Order (8 min)
 
 **You need:** paper, a pencil
 
-Your child is in charge of the order for a field day with 864 students. Water comes in packs of 24, freezer pops in boxes of 36, and glow bracelets in tubes of 48, and every student gets one of each. Your child makes helper cards for each pack size, finds how many packs to order (36, 24 and 18), and checks each by multiplying. Why does the biggest pack need the fewest orders?
+Your child is in charge of the order for a field day with 864 students. Water comes in packs of 24, freezer pops in boxes of 36, and glow bracelets in tubes of 48, and every student gets one of each. Your child lists helpers for each pack size, finds how many packs to order (36, 24 and 18), and checks each by multiplying. Why does the biggest pack need the fewest orders?
 
 ## Connect to life
 

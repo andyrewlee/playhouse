@@ -118,7 +118,7 @@
       {
         "type": "choose",
         "say": "Which equation checks 950 ÷ 23 = 41 R7?",
-        "options": [{"text": "23 × 41 + 7 = 950"}, {"text": "23 × 41 = 950"}, {"text": "950 × 23 + 7 = 41"}],
+        "options": [{"text": "23 × 41 + 7 = 950"}, {"text": "23 × 41 = 950"}, {"text": "23 × 7 + 41 = 950"}],
         "answer": 0,
         "hints": [
           "Multiply the divisor by the quotient. Is that the whole dividend?",
