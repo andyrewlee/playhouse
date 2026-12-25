@@ -101,8 +101,8 @@
     },
     {
       "id": "k1-u04-check-k1-u04-c1",
-      "prompt": "You need: sequence cards (the making-a-sandwich set); one sock for the silly step. One try: 1 recipe put in order, then 1 silly step to find. Extension only: note it, but it does not hold up the unit. Game: Robot cook. You are a robot that only does what the cards say. 1. Mix the 3 sandwich cards. Say: \"Beep! Put my recipe in order.\" (Bread, spread, eat.) 2. Say: \"Beep! Tell me the steps.\" (First... next... last...) 3. Swap the middle card for the sock. Say: \"Beep! Which step is silly?\" 4. Say: \"You found the silly step and fixed my recipe!\"",
-      "lookFor": "On their own: 3 cards in order and the silly step found, with no hints. A little help: in order after you ask \"What do we need before the spread?\", or finds the silly step after you name each card.",
+      "prompt": "You need: sequence cards (the making-a-sandwich set); one sock for the silly step. One try: 1 recipe put in order, then 1 silly step to find. Extension only: note it, but it does not hold up the unit. Game: Robot cook. You are a robot that only does what the cards say. 1. Mix the 3 sandwich cards. Say: \"Beep! Put my recipe in order.\" (Bread, filling, eat.) 2. Say: \"Beep! Tell me the steps.\" (First... next... last...) 3. Swap the middle card for the sock. Say: \"Beep! Which step is silly?\" 4. Say: \"You found the silly step and fixed my recipe!\"",
+      "lookFor": "On their own: 3 cards in order and the silly step found, with no hints. A little help: in order after you ask \"What do we need before the filling?\", or finds the silly step after you name each card.",
       "ifNotYet": "Not yet looks like: cards in any order, or no silly step noticed. Secure: try the bath-time set. Not yet twice: make the snack for real, then match each card to a step.",
       "milestone": "Follows and puts in order a 3-step picture recipe, and spots a silly step.",
       "skills": ["cs-steps-in-order", "cs-debug-steps"],

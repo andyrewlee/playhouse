@@ -175,13 +175,13 @@ The cards named like `this` are on the unit page, under the cards to print.
 
 **Game: Robot cook.** You are a robot that only does what the cards say.
 
-1. Mix the 3 sandwich cards. **Say: "Beep! Put my recipe in order."** *Bread, spread, eat.*
+1. Mix the 3 sandwich cards. **Say: "Beep! Put my recipe in order."** *Bread, filling, eat.*
 2. **Say: "Beep! Tell me the steps."** *First... next... last...*
 3. Swap the middle card for the sock. **Say: "Beep! Which step is silly?"**
 4. **Say: "You found the silly step and fixed my recipe!"**
 
 - **On their own:** 3 cards in order and the silly step found, with no hints.
-- **A little help:** in order after you ask "What do we need before the spread?", or finds the silly step after you name each card.
+- **A little help:** in order after you ask "What do we need before the filling?", or finds the silly step after you name each card.
 - **Not yet:** cards in any order, or no silly step noticed.
 - **Formats:** App: order and silly-step screens. Hands-on: Robot cook. Everyday: tells the steps of washing hands or getting dressed.
 - **What next:** Secure: try the bath-time set. Not yet twice: make the snack for real, then match each card to a step.

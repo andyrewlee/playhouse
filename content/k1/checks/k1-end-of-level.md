@@ -400,7 +400,7 @@ The rows above check one benchmark at a time. The mixed review checks that your 
 3. **Say: "Put the sun next to the house."**
 
 - **On their own:** builds the house, says on top (or above), and puts the sun next to it.
-- **A little help:** after you show the house picture, or after you model one placement.
+- **A little help:** after you draw a house for them to look at, or after you model one placement.
 - **Not yet:** the shapes stay apart, or no position word, even with a model.
 - **Formats:** hands-on, app (shape pictures), everyday (builds with blocks and tells you where things go).
 

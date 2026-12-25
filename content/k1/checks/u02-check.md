@@ -112,7 +112,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 **Game: Teddy hide and seek.**
 
 1. **Say: "Teddy wants to hide. Can you put Teddy in the box?"** Then under, then on.
-2. Hide Teddy yourself while your child watches. **Say: "Where is Teddy?"** *Under!*
+2. Put Teddy under the box yourself while your child watches. **Say: "Where is Teddy?"** *Under!*
 3. **Say: "You put Teddy right under the box. Good hiding!"**
 
 - **On their own:** 3 of 3 placements and one position word said right.

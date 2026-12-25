@@ -71,7 +71,7 @@
     },
     {
       "id": "k1-u06-check-k1-u06-m3",
-      "prompt": "Make 2 pairs of groups that clearly differ: 2 drivers and 5 cars, then 1 car and 4 drivers. For each, say: \"Which has more, the cars or the drivers?\" Then put one driver in each car together to check. Don't score the matching.",
+      "prompt": "Toys, blocks or counters in 2 colors can be the cars and the drivers. Make 2 pairs of groups that clearly differ: 2 drivers and 5 cars, then 1 car and 4 drivers. For each, say: \"Which has more, the cars or the drivers?\" Then put one driver in each car together to check. Don't score the matching.",
       "lookFor": "On their own: 2 of 2 \"more\" picks right. Matching with your help is the Pre-K 3 level; matching on their own to compare is Pre-K 4 (Scope and sequence in the level guide, \"Not in Pre-K 3\"). A little help: right after you spread the groups out.",
       "ifNotYet": "Not yet looks like: picks at random or always the same side. Secure: compare at meals (more forks or more spoons?). Not yet twice: use 1 and 5 only.",
       "milestone": "Picks the group with more when groups clearly differ, and matches one to one with your help to check.",
