@@ -27,7 +27,7 @@ Five minutes. Read 'Two Book Reviews' once. Pull 4 of your child's books and a s
 
 **Do:** Line up the 4 books next to the bag. Tell a small problem: someone is going on a trip and the bag only holds one book.
 
-> **Say:** “Grandpa is taking you on a long bus ride, and this bag has room for ONE book. Which one goes? You have to convince me.”
+> **Say:** “You're going on a long bus ride, and this bag has room for ONE book. Which one goes? You have to convince me.”
 
 **Your child says or does:** They grab one: 'This one!' Most children stop there. Ask 'Why that one and not this one?' until they give a reason: 'Because the bear is funny.'
 
@@ -86,7 +86,7 @@ On day 2, play Sentence Sheriff (below). Then your child writes a shelf card for
 ## If your child needs more support
 
 - Keep the bag hook to two books, so the choice is easy and the reason is the work.
-- Your child writes only the red letters (M and I); you write and they trace everything else.
+- Your child writes only the red letters (M and I); you write everything else.
 - When your child's stuck on why, flip through their book together and stop on pictures: 'Do you like this part? What's happening?'
 
 ## If your child is ready for more

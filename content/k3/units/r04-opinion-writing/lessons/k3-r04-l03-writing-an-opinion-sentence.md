@@ -69,7 +69,7 @@ Five minutes. Print the three-box sound mat and a page of writing paper with a p
 
 ## Day 2: Practice
 
-On day 2, play Sound Bank (below), then your child writes a second sentence on a new topic, this time with a reason. In the app they build cat, pig and fan one sound at a time, like the coins. Then do the printable page. Read their two sentences side by side: which one has a reason?
+On day 2, play Sound Bank (below), then open the app, where your child builds cat, pig and fan one sound at a time, like the coins. Then do the printable page. Its last box is their second sentence: a new topic, and this time they tell you a reason and you write it down. Read their two sentences side by side: which one has a reason?
 
 ### Worksheet: My Opinion Sentence
 
@@ -86,7 +86,7 @@ On day 2, play Sound Bank (below), then your child writes a second sentence on a
 ## If your child needs more support
 
 - Steer your child to a three-sound topic they can spell fully: cat, pig, map, pin, fan, jam.
-- Write 'I like' in highlighter for your child to trace; they write only the topic word by sounds.
+- If their hand tires before their ideas do, you write 'I like'. They write only the topic word by sounds, or build it with letter cards for you to copy.
 - Say the word with your child, slowly, and they write each letter as you both say that sound.
 
 ## If your child is ready for more

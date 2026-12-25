@@ -169,7 +169,7 @@ Draw a ladder with three steps: whisper at the bottom, speaker voice in the midd
 
 ## Connect to life
 
-On a weekend morning, your child leaves Grandpa a voice message in their speaker voice while you press send. In the car, play an audiobook and ask 'Could you hear every word? Why?'
+On a weekend morning, your child leaves someone they love a voice message in their speaker voice while you press send. In the car, play an audiobook and ask 'Could you hear every word? Why?'
 
 ## Questions to ask
 
