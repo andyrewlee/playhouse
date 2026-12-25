@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Ten minutes, mostly pouring. Pour about 100 pieces of dry pasta or cereal into one big bowl (a 1-pound box of small pasta is plenty; you don't need to count them). Set out 10 paper cups. Keep the hundred chart and a sheet of paper and a crayon nearby. Print and cut out the ten sticks for Day 2's game, and find one die.
+Ten minutes, mostly pouring. Pour about 100 pieces of dry pasta or cereal into one big bowl (a 1-pound box of small pasta is plenty; you don't need to count them). Set out 10 paper cups. Keep the hundred chart and a sheet of paper and a crayon nearby. For Day 2's game, print the ten sticks page twice, cut out 20 sticks, and find one die.
 
 ## Questions to ask
 
