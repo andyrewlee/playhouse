@@ -87,14 +87,14 @@
       {
         "type": "choose",
         "say": "You move the pale plant to a sunny window. What will most likely happen?",
-        "options": [{ "text": "It starts to turn green" }, { "text": "It stays pale, because it is a pale kind" }, { "text": "It shrinks back to a seed" }],
+        "options": [{ "text": "It starts to turn green" }, { "text": "It stays pale, because it is a pale kind" }, { "text": "It shrinks until it is as short as the others" }],
         "answer": 0,
         "hints": ["Why was it pale to begin with?", "Its seed could always make green. It was only waiting for light."]
       },
       {
         "type": "choose",
         "say": "A dog gets a haircut, and then has puppies. What will their fur be like?",
-        "options": [{ "text": "short, because hers is short now" }, { "text": "no fur at all" }, { "text": "the kind of fur they inherit from their parents" }],
+        "options": [{ "text": "short, because hers is short now" }, { "text": "half short and half long" }, { "text": "the kind of fur they inherit from their parents" }],
         "answer": 2,
         "hints": ["Did the haircut change the plan she passes on?", "Things that happen to a parent's body aren't handed down."]
       },

@@ -85,7 +85,7 @@
       {
         "type": "choose",
         "say": "A magnet holds up a paper clip with a gap between them. You slide a playing card into the gap. What happens?",
-        "options": [{ "text": "The card blocks the pull and the clip falls" }, { "text": "The clip sticks to the card forever" }, { "text": "The clip stays up" }],
+        "options": [{ "text": "The card blocks the pull and the clip falls" }, { "text": "The clip stays up, but only if the card is made of steel" }, { "text": "The clip stays up" }],
         "answer": 2,
         "hints": ["Can a magnet hold a drawing on the fridge? What is in between?", "A magnet's pull goes right through paper and card."]
       },

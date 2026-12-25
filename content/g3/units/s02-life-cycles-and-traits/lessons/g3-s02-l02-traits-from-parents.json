@@ -94,7 +94,7 @@
       {
         "type": "choose",
         "say": "Two pea plants with purple flowers have some young with white flowers. What is the best explanation?",
-        "options": [{ "text": "The parents carried white without showing it" }, { "text": "Someone painted the flowers" }, { "text": "Flower color doesn't come from parents" }],
+        "options": [{ "text": "The parents carried white without showing it" }, { "text": "The white ones got less water" }, { "text": "Flower color doesn't come from parents" }],
         "answer": 0,
         "hints": ["Think about the plants that came before the parents.", "A trait can hide for a while and then come back."]
       },

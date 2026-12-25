@@ -69,7 +69,7 @@
       {
         "type": "choose",
         "say": "A road cuts a forest off from the only river. What is the biggest problem for the deer?",
-        "options": [{ "text": "They can't safely reach water" }, { "text": "The road is ugly" }, { "text": "There are too many trees" }],
+        "options": [{ "text": "They can't safely reach water" }, { "text": "The cars are noisy" }, { "text": "There are too many trees" }],
         "answer": 0,
         "hints": ["What do deer need every day?", "The river is on the other side now."]
       },
@@ -95,7 +95,7 @@
       {
         "type": "choose",
         "say": "A new animal bridge was finished last month, and no bears have used it. What should people do?",
-        "options": [{ "text": "Take it down" }, { "text": "Keep watching for a few years" }, { "text": "Push the bears across" }],
+        "options": [{ "text": "Take it down" }, { "text": "Keep watching for a few years" }, { "text": "Build a second bridge right away" }],
         "answer": 1,
         "hints": ["Would you trust something strange right away?", "Some wary animals need years to get used to it."]
       },

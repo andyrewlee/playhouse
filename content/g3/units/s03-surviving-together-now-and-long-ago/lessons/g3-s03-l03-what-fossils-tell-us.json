@@ -107,7 +107,7 @@
       {
         "type": "choose",
         "say": "Someone finds one shell in a park. What should they do before saying it was once a sea?",
-        "options": [{ "text": "Nothing, one shell proves it" }, { "text": "Look for more sea fossils in the rock itself" }, { "text": "Paint the shell" }],
+        "options": [{ "text": "Nothing, one shell proves it" }, { "text": "Look for more sea fossils in the rock itself" }, { "text": "Ask a friend if they think so too" }],
         "answer": 1,
         "hints": ["How else could one shell get to a park?", "Many clues are stronger than one."]
       },

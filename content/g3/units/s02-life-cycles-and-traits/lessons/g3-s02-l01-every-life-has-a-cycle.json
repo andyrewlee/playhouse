@@ -101,7 +101,7 @@
       {
         "type": "choose",
         "say": "All the adult cicadas in a wood die in one summer. What happens next?",
-        "options": [{ "text": "Their eggs hatch and the young grow" }, { "text": "There are no more cicadas there" }, { "text": "The dead ones wake up in spring" }],
+        "options": [{ "text": "Their eggs hatch and the young grow" }, { "text": "There are no more cicadas there" }, { "text": "New ones have to fly in from another wood" }],
         "answer": 0,
         "hints": ["What did the adults do before they died?", "They left eggs in the twigs. What comes out of eggs?"]
       },

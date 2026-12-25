@@ -95,7 +95,7 @@
       {
         "type": "choose",
         "say": "A spadefoot toad spends most of the year deep underground. Why does that help it?",
-        "options": [{ "text": "It is cooler and its skin doesn't dry out" }, { "text": "There is more sunlight there" }, { "text": "It is warmer for swimming" }],
+        "options": [{ "text": "It is cooler and its skin doesn't dry out" }, { "text": "There is more sunlight there" }, { "text": "There is more water there to swim in" }],
         "answer": 0,
         "hints": ["What does hot, dry air do to damp skin?", "Under the ground it is out of the sun and the dry air."]
       },

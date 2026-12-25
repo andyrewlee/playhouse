@@ -103,7 +103,7 @@
       {
         "type": "choose",
         "say": "Your magnet latch is so strong that nobody can open the box. What is the best next step?",
-        "options": [{ "text": "Add another magnet" }, { "text": "Make the pull weaker and test again" }, { "text": "Throw the box away" }],
+        "options": [{ "text": "Add another magnet" }, { "text": "Make the pull weaker and test again" }, { "text": "Leave it, because stronger is always better" }],
         "answer": 1,
         "hints": ["What must a latch do besides stay shut?", "It needs to hold, and to let go. Which change helps it let go?"]
       },
