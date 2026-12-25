@@ -52,6 +52,19 @@ Teaching more than one child? [How to fit two or three into one day](#/help?at=h
 - **Food.** When a lesson uses food, check for allergies first, and ask again when friends join in.
 - **Online.** For research, you open the page and sit beside your child. They never type in a full name, age, school, address or town, or put up a photo. If something strange or scary comes up, they turn the screen over and tell you, and they won't be in trouble for it.
 
+## When talking, or the clock, is the hard part
+
+Some checks ask for speed, or for a talk. If your child stutters, is new to English, moves slowly or freezes when timed, keep the question and change how they answer.
+
+- **Facts and word cards.** Count the 2 or 3 seconds in your head, and only until your child starts to answer. How long the answer takes to come out doesn't count. They can also write it or point. Right, and started in time without counting on fingers or sounding out, is Got it.
+- **Reading aloud.** A stutter or an accent isn't a mistake. If the voice is what's slow, check speed another way: they read a new page silently for one minute, put a finger on the last word, and tell you what it said. Silent reading often runs a little faster, so it's a rough count. Leave "smooth" for the words that come easily.
+- **Timed writing.** Put the timer out of sight. If the hand is slow, let them type, or add time and write down how much. Then judge the writing.
+- **Talks.** Telling only you counts, and so does a recording. The minutes are a guide to how much to say. "Clear" means you can follow it, with a stutter or an accent.
+- **A clock that scares.** Time it out of sight and don't say a number. If they still freeze, do it with no clock, look at how they get there, and time a few on a calm day.
+- **New to English.** Let them think in any language, and in math, science and history let them answer in it too. A low count in reading may be the English. Do the practice either way.
+
+If a stutter has lasted more than a few months or bothers your child, ask their doctor about a speech-language pathologist.
+
 ## Ahead or behind in one subject
 
 In Settings, under "Each subject's grade", you can take math, English, or science and history from another grade. Nothing already done is lost. [Is my child behind, or ahead?](#/help?at=help-ahead) says when to move, and what to try first. If reading is slow, look at "When reading is slow to come" in this guide before you move anything.

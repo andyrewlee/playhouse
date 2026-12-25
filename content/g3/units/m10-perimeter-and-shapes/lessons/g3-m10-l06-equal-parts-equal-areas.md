@@ -117,7 +117,7 @@ Draw a 6 by 4 "cake" and write the robot's card: "Cut the cake into 3 equal piec
 
 - **Thinking equal parts must be the same shape.** Cut out an L and a strip with the same number of squares and lay them side by side. Count both: same squares, same area.
 - **Naming a part 1/4 when the parts aren't equal.** Before any fraction, write the number of squares inside each part. If the numbers differ, it isn't fourths.
-- **Writing the fraction as the number of squares (3/12 instead of 1/4).** Ask "How many equal parts is the whole split into?" The bottom number counts parts, not squares.
+- **Writing the fraction as the number of squares (3/12 instead of 1/4).** It's the same amount, so say it's true. Here we want the name of one fair part. Ask "How many equal parts is the whole split into?" The bottom number counts parts, not squares.
 - **Judging fairness by eye, especially with triangles.** Lay one piece on top of another, as with the toast in Step 1, or count squares on grid paper.
 
 ## Quick check

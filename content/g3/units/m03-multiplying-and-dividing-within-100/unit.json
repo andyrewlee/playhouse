@@ -14,7 +14,7 @@
     {
       "id": "g3-m03-check-01",
       "prompt": "Say these one at a time and wait about 3 seconds for each: 'What is 6 × 8? 4 × 7? 5 × 9? 3 × 6?'",
-      "lookFor": "48, 28, 45 and 18, each in about 3 seconds without counting on fingers. Your child can say a quick reason for any of them, such as 'double 4 × 6 is 48'.",
+      "lookFor": "48, 28, 45 and 18, each started within about 3 seconds without counting on fingers. Your child can say a quick reason for any of them, such as 'double 4 × 6 is 48'.",
       "ifNotYet": "Revisit g3-m03-l01 and g3-m03-l02. Play Fact War from this unit's activities for a week, a few minutes most days, saying the strategy for any slow fact. Then ask again on a new day.",
       "standards": ["3.OA.C.7"],
       "lessons": ["g3-m03-l01", "g3-m03-l02"]
@@ -46,7 +46,7 @@
     {
       "id": "g3-m03-check-05",
       "prompt": "Say: 'What is 7 × 8? What is 9 × 7? What is 81 ÷ 9? What is 42 ÷ 7?'",
-      "lookFor": "56, 63, 9 and 6, each in a few seconds. For a division your child may say the times fact they used, such as 'because 7 × 6 = 42'.",
+      "lookFor": "56, 63, 9 and 6, each started within a few seconds. For a division your child may say the times fact they used, such as 'because 7 × 6 = 42'.",
       "ifNotYet": "Revisit g3-m03-l03. Keep a short pile of the facts your child still finds slow and practice them for a few minutes a day for a week, with the 9s and 7s strategies from that lesson. Then ask again.",
       "standards": ["3.OA.C.7"],
       "lessons": ["g3-m03-l03"]

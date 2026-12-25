@@ -16,7 +16,7 @@ About 15 minutes, once for the unit.
 - For Step 1, set aside one square, one rectangle, one rhombus and one lopsided quadrilateral.
 - Take an index card. Its corner is your square-corner tester.
 - Tie two pieces of yarn into loops big enough to lay on the table.
-- Write four rule cards: "Quadrilateral: 4 straight sides", "Rhombus: 4 equal sides", "Rectangle: 4 square corners", "Square: 4 equal sides and 4 square corners".
+- Write four rule cards: "Quadrilateral: 4 straight sides", "Rhombus: 4 equal sides", "Rectangle: 4 square corners", "Square: 4 equal sides and 4 square corners". Your child can draw the shape on each one, so the cards are easy to find without reading.
 
 ## Questions to ask
 
@@ -40,7 +40,7 @@ About 15 minutes, once for the unit.
 
 **Do:** Pull out every shape with exactly 4 straight sides and set aside the triangle and the hexagon. Show how to slide the index card's corner into a shape's corner: if both edges line up exactly, it's a square corner. Your child tests every corner of every quadrilateral.
 
-**Say:** "Every shape with 4 straight sides is a quadrilateral, even if it leans. Which ones have 4 square corners?"
+**Say:** "Every shape with 4 straight sides is a quadrilateral, even if it leans. The word says so: 'quadri' means four and 'lateral' means side. Which ones have 4 square corners?"
 
 **Your child:** "The squares and the rectangles." Some call a rhombus corner square because it "looks close". Have them hold the card in it: "Do both edges touch all the way?"
 

@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Your child will draw quadrilaterals on dot paper that are not rhombuses, rectangles or squares, and explain why each one doesn't fit those names: its sides are not all equal, and its corners are not all square corners. They place shapes in a diagram of the groups and decide whether statements like "every square is a rhombus" are always, sometimes or never true, using a drawing as proof.
+Your child will draw quadrilaterals on dot paper that are not rhombuses, rectangles or squares, and explain why each one doesn't fit those names: its sides are not all equal, and its corners are not all square corners. They place shapes in a diagram of the groups and decide whether statements like "a square is a rhombus" are always, sometimes or never true, using a drawing as proof.
 
 ## Why it matters
 
@@ -15,7 +15,7 @@ About 5 minutes.
 - Find 4 unsharpened pencils, craft sticks or straws of the same length.
 - Make dot paper: a grid of dots 1 centimeter apart covering a sheet, or a printed sheet if you have one. Make two or three sheets.
 - Have the paper shapes, the rule cards and the two yarn loops from lesson 4, the index card corner tester, a ruler, colored pencils and a pencil.
-- On a strip of paper, write three statements: "Every square is a rhombus." "Every rhombus is a square." "A rectangle has 4 equal sides."
+- On a strip of paper, write three statements: "A square is a rhombus." "A rhombus is a square." "A rectangle has 4 equal sides."
 
 ## Questions to ask
 
@@ -57,7 +57,7 @@ About 5 minutes.
 
 **Say:** "Is this always true, sometimes or never? Show me a shape that proves it."
 
-**Your child:** "Every square is a rhombus: always, every square has 4 equal sides." For "every rhombus is a square", many say always. Hand them the leaning rhombus from Step 1: "Is this a square?" One example that breaks it means not always. "A rectangle has 4 equal sides: sometimes, when it's a square."
+**Your child:** "A square is a rhombus: always, every square has 4 equal sides." For "a rhombus is a square", many say always. Hand them the leaning rhombus from Step 1: "Is this a square?" One example that breaks it means not always. "A rectangle has 4 equal sides: sometimes, when it's a square."
 
 ### Step 5. Place: your drawings in the loops (5 min)
 

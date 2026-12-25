@@ -6,7 +6,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 - Call it a game: "Let's see all the things you can do with times and division now."
 - Have counters, tens strips, a ruler, paper and a pencil on the table. Your child may draw or use the pieces for any item, except the fact items (1 and 5), which are answered aloud.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping, but for items 1 and 5 note whether each fact comes in about 3 seconds.
+- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping, but for items 1 and 5 note whether each answer starts within about 3 seconds.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, right but slow on a fact item, or right answer but no reason when a reason is asked) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says about how they found each answer; that tells you more than the score.
 - Play the items in the order below. It mixes the skills on purpose.
