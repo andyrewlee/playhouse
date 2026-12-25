@@ -63,55 +63,124 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 10,
     "screens": [
       { "type": "show", "say": "Four suspects. One warming planet. What does the evidence say?", "show": [{ "text": "the sun" }, { "text": "volcanoes" }, { "text": "natural cycles" }, { "text": "burning fuel" }] },
       {
         "type": "place",
         "say": "In the leaky bottle, what does each part stand for?",
-        "items": [{ "text": "the stream" }, { "text": "the hole" }, { "text": "the tape" }],
-        "spots": [{ "text": "extra greenhouse gas" }, { "text": "sunlight coming in" }, { "text": "heat escaping to space" }],
-        "answer": [1, 2, 0],
-        "hints": ["What comes in, and what goes out?", "The tape slowed down the way out."]
+        "items": [
+          {"text": "the stream from the faucet"},
+          {"text": "the hole"},
+          {"text": "the tape"},
+          {"text": "the water level"}
+        ],
+        "spots": [
+          {"text": "sunlight coming in"},
+          {"text": "heat escaping to space"},
+          {"text": "Earth's temperature"},
+          {"text": "extra greenhouse gas"}
+        ],
+        "answer": [0, 1, 3, 2],
+        "hints": [
+          "What comes in, and what goes out?",
+          "Which part slowed down the way out? What changed because of it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "If a brighter sun had caused the warming, what should we see?",
-        "options": [{ "text": "Warming high up in the air, too" }, { "text": "Cooling high up in the air" }, { "text": "No change anywhere" }],
-        "answer": 0,
-        "hints": ["Sunlight passes through the high air first.", "What we really see up there is cooling, so the sun doesn't fit."]
+        "say": "You put tape over part of the hole and leave the faucet alone. The level rises, and then it stops at a new mark. Why does it stop?",
+        "options": [
+          {"text": "The tape has started to add water."},
+          {"text": "The faucet has slowed down by itself."},
+          {"text": "The deeper water pushes out faster, until out equals in."},
+          {"text": "The bottle is full."}
+        ],
+        "answer": 2,
+        "hints": [
+          "When a level stays still, what must be true of the flow in and the flow out?",
+          "What does deeper water do at the hole?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Suppose that a brighter sun had caused the warming. What should we find?",
+        "options": [
+          {"text": "warming low down, and cooling high up"},
+          {"text": "warming low down and high up"},
+          {"text": "cooling low down, and warming high up"},
+          {"text": "no change except at night"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which air does sunlight pass through first?",
+          "If there is more of it, what happens to the high air? Is that what we measure?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Does the clue fit burning fuel, or does it clear another suspect?",
-        "bins": [{ "text": "Points to burning fuel" }, { "text": "Clears another suspect" }],
-        "items": [
-          { "text": "the new carbon came from ancient plants", "bin": 0 },
-          { "text": "the sun hasn't grown brighter", "bin": 1 },
-          { "text": "people release 35 billion tons a year", "bin": 0 },
-          { "text": "volcanoes release less than 1 billion", "bin": 1 }
+        "say": "What does each piece of evidence do for the case?",
+        "bins": [
+          {"text": "Clears the sun"},
+          {"text": "Clears volcanoes"},
+          {"text": "Points to burning fuel"}
         ],
-        "hints": ["Which clues are about people and their fuels?", "Which clues are about the sun or volcanoes?"]
+        "items": [
+          {"text": "The extra carbon has the mark of plants buried long ago.", "bin": 2},
+          {"text": "The air high up has cooled.", "bin": 0},
+          {"text": "Big eruptions cool the planet for a year or two.", "bin": 1},
+          {"text": "Burning releases tens of billions of tons a year.", "bin": 2},
+          {"text": "Its brightness shows no upward trend since the 1970s.", "bin": 0},
+          {"text": "They release less than a thirtieth as much carbon dioxide as people do.", "bin": 1}
+        ],
+        "hints": [
+          "Which suspect is each clue about?",
+          "If that suspect had done it, would we expect to see this?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What does a big volcanic eruption usually do to the world's temperature?",
-        "options": [{ "text": "Warms it for a hundred years" }, { "text": "Cools it for a year or two" }, { "text": "Nothing at all" }],
+        "say": "\"Carbon dioxide and temperature both went up, so that proves the case.\" What would a careful scientist say?",
+        "options": [
+          {"text": "\"Yes. Two things that rise together must be linked.\""},
+          {"text": "\"It's a clue. We also need to know how it works and to test the other suspects.\""},
+          {"text": "\"No. The temperature must have caused the carbon dioxide.\""},
+          {"text": "\"It's worthless. A graph can never tell you anything.\""}
+        ],
         "answer": 1,
-        "hints": ["What does the dust and haze do to sunlight?", "Less sunlight gets through for a while."]
+        "hints": [
+          "Do ice cream sales cause sunburn?",
+          "What did the other cards add that card A couldn't?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Two things go up together. What does it prove?",
-        "options": [{ "text": "The first caused the second" }, { "text": "The second caused the first" }, { "text": "Nothing yet. We need more evidence" }],
-        "answer": 2,
-        "hints": ["Think of ice cream and sunburn.", "Something else might cause both."]
+        "say": "Carbon dioxide went from 317 parts per million in 1960 to 414 in 2020. About what percent is that rise?",
+        "options": [
+          {"text": "about 23 percent"},
+          {"text": "about 97 percent"},
+          {"text": "about 77 percent"},
+          {"text": "about 31 percent"}
+        ],
+        "answer": 3,
+        "hints": [
+          "How many parts per million did it rise?",
+          "Do you compare the rise with where it started or with where it ended?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put the discoveries in order.",
-        "items": [{ "text": "Foote warms a tube of the gas" }, { "text": "Tyndall shows how it catches heat" }, { "text": "Keeling starts to measure it in the air" }],
-        "hints": ["Whose work was read aloud in 1856?", "Keeling began in 1958."]
+        "say": "How was the case built? Put the steps in order.",
+        "items": [
+          {"text": "Foote finds that a tube of carbon dioxide gets hotter in the sun."},
+          {"text": "Tyndall shows that the gas catches the heat we can't see."},
+          {"text": "Keeling starts to measure the gas in the air."},
+          {"text": "Satellites start to track the sun's brightness."}
+        ],
+        "hints": [
+          "Whose paper was read aloud in Albany? Who built a finer machine three years later?",
+          "Which came last, a machine on a mountain in 1958 or measurements from space?"
+        ]
       },
       { "type": "done", "say": "Case closed, with evidence.", "offscreen": "Watch a clear night and a cloudy night. Which one gets colder?" }
     ]

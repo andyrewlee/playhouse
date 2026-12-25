@@ -78,54 +78,115 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 10,
     "screens": [
       { "type": "show", "say": "The first version is a question. The test is the answer.", "show": [{ "text": "build" }, { "text": "test" }, { "text": "improve" }] },
       {
         "type": "order",
         "say": "Put one trip around the loop in order.",
-        "items": [{ "text": "build a version" }, { "text": "test it and count" }, { "text": "look at the numbers" }, { "text": "change one thing" }],
-        "hints": ["You need something to test first.", "The numbers tell you what to change."]
+        "items": [
+          {"text": "Build a version."},
+          {"text": "Test it twice in the same way."},
+          {"text": "Look at the numbers for the weakest point."},
+          {"text": "Choose one change and predict what it will do."},
+          {"text": "Build the next version."}
+        ],
+        "hints": [
+          "What do you need before you can test?",
+          "What tells you which part to change?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A trap caught 20 of 40 pieces. What percent is that?",
-        "options": [{ "text": "20 percent" }, { "text": "50 percent" }, { "text": "80 percent" }],
-        "answer": 1,
-        "hints": ["What fraction of 40 is 20?", "It's half."]
-      },
-      {
-        "type": "choose",
-        "say": "Why change only one thing between tests?",
-        "options": [{ "text": "So you know what made the difference" }, { "text": "Because it's less work" }, { "text": "So the trap looks the same" }],
-        "answer": 0,
-        "hints": ["If you change three things and it improves, what do you know?", "One change, one reason."]
-      },
-      {
-        "type": "choose",
-        "say": "A finer net catches more trash but stops the fish. What is this called?",
-        "options": [{ "text": "a baseline" }, { "text": "a failure" }, { "text": "a trade-off" }],
+        "say": "Version 1 caught 14 of 40 pieces. Version 2 caught 24 of 40. How much better is version 2?",
+        "options": [
+          {"text": "10 percentage points, from 14 to 24"},
+          {"text": "40 percentage points, from 20 to 60"},
+          {"text": "25 percentage points, from 35 to 60"},
+          {"text": "60 percentage points, from 0 to 60"}
+        ],
         "answer": 2,
-        "hints": ["One thing got better, and another got worse.", "You trade one for the other."]
+        "hints": [
+          "What part of 40 is 14? How many is that out of 100?",
+          "Do the same for 24, and compare the two."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The goal is to catch at least 80 percent of the trash, let at least 8 of 10 fish through, and pass the water within 30 seconds. Which trap meets it?",
+        "options": [
+          {"text": "95 percent, 4 fish, 41 seconds"},
+          {"text": "78 percent, 10 fish, 15 seconds"},
+          {"text": "82 percent, 8 fish, 29 seconds"},
+          {"text": "88 percent, 9 fish, 34 seconds"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Does the best trash catcher pass on fish and on time?",
+          "Check all three limits for each trap. Which one doesn't fail any?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Zoe changed the mesh, the angle and the height. Her trap went from 50 percent to 70 percent. What does she know now?",
+        "options": [
+          {"text": "All three changes helped."},
+          {"text": "The mesh made the difference, since it does the catching."},
+          {"text": "The new version is better, but not which change did it."},
+          {"text": "Nothing, because the test doesn't count."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Could one of the three have made it worse?",
+          "What would she have to test to find out?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is the test fair or unfair?",
-        "bins": [{ "text": "Fair" }, { "text": "Unfair" }],
+        "say": "Would each one make the test of two versions unfair?",
+        "bins": [{"text": "Still fair"}, {"text": "Unfair"}],
         "items": [
-          { "text": "same water each time", "bin": 0 },
-          { "text": "less trash for version 2", "bin": 1 },
-          { "text": "same tilt each time", "bin": 0 },
-          { "text": "pour faster for version 1", "bin": 1 }
+          {"text": "You change the mesh.", "bin": 0},
+          {"text": "You test each version twice and take the average.", "bin": 0},
+          {"text": "You pour faster for version 2.", "bin": 1},
+          {"text": "You use the same quart of water each time.", "bin": 0},
+          {"text": "You use bigger pieces of trash for version 2.", "bin": 1},
+          {"text": "You prop the pan higher for version 2.", "bin": 1}
         ],
-        "hints": ["What should be the only difference between tests?", "Everything but the design should stay the same."]
+        "hints": [
+          "What is the one thing that ought to be different?",
+          "Would the numbers change even if the trap were the same?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Version 3 is worse than version 2. What now?",
-        "options": [{ "text": "Give up" }, { "text": "Hide the result" }, { "text": "Go back to version 2 and try a different change" }],
-        "answer": 2,
-        "hints": ["Did you learn something from it?", "You still have your best version."]
+        "say": "Version 4 did worse than version 3. What is the best next step?",
+        "options": [
+          {"text": "Leave version 4 out of the log."},
+          {"text": "Keep version 4, because it's the newest."},
+          {"text": "Start again with a new idea and change everything."},
+          {"text": "Go back to version 3, and use what version 4 showed to choose one other change."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Which is the best version that you have?",
+          "What do you know now that you didn't know before?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A trap works well in the pan. Which claim about a real river does the test support?",
+        "options": [
+          {"text": "The idea is good enough for a larger test."},
+          {"text": "It won't harm any fish."},
+          {"text": "It will catch 85 percent of the trash in any river."},
+          {"text": "It will still work in a flood."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What does a real river have that the pan doesn't?",
+          "Did you test any of those things?"
+        ]
       },
       { "type": "done", "say": "That's how good things get better.", "offscreen": "Find something at home that must have had many versions. What did they improve?" }
     ]

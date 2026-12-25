@@ -74,54 +74,115 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 10,
     "screens": [
       { "type": "show", "say": "True numbers can tell a false story. Can you spot how?", "show": [{ "text": "a short graph" }, { "text": "a long graph" }] },
       {
         "type": "choose",
-        "say": "Which record tells you the most about climate?",
-        "options": [{ "text": "yesterday's temperature" }, { "text": "100 years of temperatures" }, { "text": "last summer" }],
-        "answer": 1,
-        "hints": ["Is climate about one day or many years?", "Longer records show the trend under the wobbles."]
+        "say": "A town wants to know whether its climate has changed. Which record would help the most?",
+        "options": [
+          {"text": "the average for every year since 1900"},
+          {"text": "the hottest day of each of the last three summers"},
+          {"text": "every hour of temperatures from last month"},
+          {"text": "what people remember about their childhood winters"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Do you need many readings from a short time, or readings that cover many years?",
+          "What do you need to see the trend under the wobbles?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is it evidence about climate, or just about weather?",
-        "bins": [{ "text": "Climate" }, { "text": "Weather" }],
+        "say": "Is each one evidence about climate, or only about weather?",
+        "bins": [{"text": "Climate"}, {"text": "Weather"}],
         "items": [
-          { "text": "glaciers shrinking for 100 years", "bin": 0 },
-          { "text": "a snowstorm on Tuesday", "bin": 1 },
-          { "text": "lakes freezing later each decade", "bin": 0 },
-          { "text": "one very hot afternoon", "bin": 1 }
+          {"text": "A glacier has shrunk in 9 of the last 10 decades.", "bin": 0},
+          {"text": "It was 20 degrees colder today than yesterday.", "bin": 1},
+          {"text": "The ten-year average has risen four times in a row.", "bin": 0},
+          {"text": "Cherry trees bloom about a week earlier than they did in 1920.", "bin": 0},
+          {"text": "Last July was the hottest anyone here can remember.", "bin": 1},
+          {"text": "A record snowstorm hit on Tuesday.", "bin": 1}
         ],
-        "hints": ["How long did each one take?", "Climate clues cover many years."]
+        "hints": [
+          "How long a time does each one cover?",
+          "Could one odd week or one odd year explain it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Somebody shows only the years that fit their claim. What is this called?",
-        "options": [{ "text": "averaging" }, { "text": "forecasting" }, { "text": "cherry-picking" }],
-        "answer": 2,
-        "hints": ["They took only the ones they liked.", "Think of picking the best fruit and leaving the rest."]
+        "say": "A website shows world temperature for 2016 to 2022 only and says, \"The planet is cooling.\" Which question gets to the trouble fastest?",
+        "options": [
+          {"text": "\"Who drew the graph, and what is their job?\""},
+          {"text": "\"What do the years before and after look like?\""},
+          {"text": "\"Was it measured in Celsius or in Fahrenheit?\""},
+          {"text": "\"Why isn't there a picture of a glacier?\""}
+        ],
+        "answer": 1,
+        "hints": [
+          "Are the numbers false? If not, what else can be wrong with a graph?",
+          "Who chose where it starts and where it stops?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A pond failed to freeze in 10 of 50 winters. What percent is that?",
-        "options": [{ "text": "20 percent" }, { "text": "10 percent" }, { "text": "50 percent" }],
+        "say": "A pond stayed open in 3 of the 60 winters from 1900 to 1959, and in 14 of the 40 winters from 1980 to 2019. What do the percents show?",
+        "options": [
+          {"text": "from 3 percent to 14 percent"},
+          {"text": "from 20 percent to 29 percent"},
+          {"text": "from 57 percent to 26 percent"},
+          {"text": "from 5 percent to 35 percent"}
+        ],
+        "answer": 3,
+        "hints": [
+          "Why can't you just compare 3 with 14?",
+          "What part of 60 is 3? What part of 40 is 14?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sea ice floating in the Arctic melts. So does a glacier on Greenland. What happens to sea level?",
+        "options": [
+          {"text": "Both raise it by the same amount for each ton."},
+          {"text": "The sea ice raises it, and the glacier hardly does."},
+          {"text": "Neither changes it, because ice shrinks as it melts."},
+          {"text": "The glacier raises it, and the sea ice hardly does."}
+        ],
+        "answer": 3,
+        "hints": [
+          "In your two glasses, which level went up?",
+          "Which ice was already taking up its place in the water?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "On a graph, zero stands for the average of 1951 to 1980. The 1900s are at -0.31, and the 2010s are at 0.81. How much warmer were the 2010s?",
+        "options": [
+          {"text": "1.12 degrees"},
+          {"text": "0.81 degrees"},
+          {"text": "0.50 degrees"},
+          {"text": "They can't be compared, because one number is negative."}
+        ],
         "answer": 0,
-        "hints": ["10 out of 50 is the same as how many out of 100?", "Double both numbers."]
+        "hints": [
+          "How far below zero is one? How far above zero is the other?",
+          "What is the whole distance from one to the other?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which melting ice raises the sea the most?",
-        "options": [{ "text": "ice cubes floating in a glass" }, { "text": "floating sea ice" }, { "text": "a glacier on land" }],
+        "say": "A lake record in Japan and a river record in Finland both show ice for less of the year. Why are two such records much stronger than one?",
+        "options": [
+          {"text": "Two records have twice as many numbers in them."},
+          {"text": "Both were kept by experts on the climate."},
+          {"text": "They were made separately, so they can't share the same mistake."},
+          {"text": "Japan and Finland have the same weather."}
+        ],
         "answer": 2,
-        "hints": ["Which glass went up?", "Which ice adds water that wasn't in the sea before?"]
-      },
-      {
-        "type": "order",
-        "say": "Put these ten-year averages in order, from the coolest to the warmest.",
-        "items": [{ "text": "1900s: -0.31" }, { "text": "1940s: 0.04" }, { "text": "1980s: 0.25" }, { "text": "2010s: 0.81" }],
-        "hints": ["Negative numbers are the coolest.", "The farther above zero, the warmer."]
+        "hints": [
+          "What might make one record wrong?",
+          "How likely is it that both went wrong in the same way, when the people had never met?"
+        ]
       },
       { "type": "done", "say": "You ask the right questions.", "offscreen": "Find a graph in the news. Where does it start? Why there?" }
     ]

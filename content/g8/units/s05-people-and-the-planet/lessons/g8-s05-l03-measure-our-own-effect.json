@@ -64,54 +64,114 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 10,
     "screens": [
       { "type": "show", "say": "You can't fix what you can't measure. Where do you start?", "show": [{ "text": "a wish" }, { "text": "a design problem" }] },
       {
         "type": "choose",
-        "say": "Which one is a design problem that you could test?",
-        "options": [{ "text": "Help the ocean" }, { "text": "Waste less" }, { "text": "Cut our food waste from 4 pounds to 2 pounds a week by May" }],
-        "answer": 2,
-        "hints": ["Which one has numbers in it?", "Look for how much and by when."]
+        "say": "Which one is a design problem that somebody could test?",
+        "options": [
+          {"text": "Everybody in the house should waste a lot less food."},
+          {"text": "Cut our food waste from 6 pounds a week to 3 by May 1, for under $10."},
+          {"text": "Throw away less than the neighbors do, starting now."},
+          {"text": "Buy a special bin that costs $40."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Could you check, on a certain day, whether it had been done?",
+          "Which one tells you where you start, where you want to get, by when and what you can't go beyond?"
+        ]
       },
       {
         "type": "order",
         "say": "Put the steps in order.",
-        "items": [{ "text": "measure a baseline" }, { "text": "define the problem" }, { "text": "try a change" }, { "text": "measure again and compare" }],
-        "hints": ["What must you know before you change anything?", "You can only compare at the end."]
+        "items": [
+          {"text": "Measure for an ordinary week."},
+          {"text": "Choose a target and a date."},
+          {"text": "Try one new habit."},
+          {"text": "Measure again in the same way."},
+          {"text": "Compare the two numbers and decide what's next."}
+        ],
+        "hints": [
+          "What must you know before you change anything?",
+          "When can you compare?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is it a goal or a limit?",
-        "bins": [{ "text": "Goal" }, { "text": "Limit" }],
+        "say": "A family wants to use less electricity. What part of the design problem is each one?",
+        "bins": [{"text": "Baseline"}, {"text": "Goal"}, {"text": "Limit"}],
         "items": [
-          { "text": "cut water use by a quarter", "bin": 0 },
-          { "text": "spend no more than $20", "bin": 1 },
-          { "text": "halve our food waste", "bin": 0 },
-          { "text": "take under 5 minutes a day", "bin": 1 }
+          {"text": "We use 30 units a day now.", "bin": 0},
+          {"text": "Be there by June 1.", "bin": 1},
+          {"text": "Get down to 24 units a day.", "bin": 1},
+          {"text": "Keep the house at 66 degrees or warmer.", "bin": 2},
+          {"text": "Spend no more than $50.", "bin": 2}
         ],
-        "hints": ["Which ones say what should change?", "Which ones say what you can't go beyond?"]
+        "hints": [
+          "Which one tells you where they are today?",
+          "Which ones say what should change? Which ones say what they won't give up?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A family of 4 threw out 8 pounds in a day. How much is that each?",
-        "options": [{ "text": "2 pounds" }, { "text": "4 pounds" }, { "text": "32 pounds" }],
-        "answer": 0,
-        "hints": ["Share 8 pounds among 4 people.", "8 divided by 4."]
-      },
-      {
-        "type": "choose",
-        "say": "How could Shanklin's team tell that ozone had gone down?",
-        "options": [{ "text": "They could see a hole with their eyes" }, { "text": "They had readings from earlier years to compare with" }, { "text": "A satellite told them first" }],
+        "say": "A family of 5 threw away 20 pounds in one day, and 6 pounds of it was food. Which is right?",
+        "options": [
+          {"text": "4 pounds each, and 6 percent food"},
+          {"text": "4 pounds each, and 30 percent food"},
+          {"text": "15 pounds each, and 30 percent food"},
+          {"text": "4 pounds each, and 14 percent food"}
+        ],
         "answer": 1,
-        "hints": ["What was in the heap of paper?", "You need a baseline to see a change."]
+        "hints": [
+          "How do you share 20 pounds among 5 people?",
+          "What part of 20 is 6? How many would that be out of 100?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which is the best baseline for a family's trash?",
-        "options": [{ "text": "The day after a birthday party" }, { "text": "A good guess" }, { "text": "The average for an ordinary week" }],
-        "answer": 2,
-        "hints": ["One day might be unusual.", "More days make a fairer picture."]
+        "say": "Shanklin expected his chart to show no change in the ozone, but it showed a drop. What did he do that made the finding trustworthy?",
+        "options": [
+          {"text": "He left out the years that didn't fit."},
+          {"text": "He told the newspapers on the same day."},
+          {"text": "He waited for a satellite to find it first."},
+          {"text": "He looked for mistakes and worked through more years of readings."}
+        ],
+        "answer": 3,
+        "hints": [
+          "What could make one year's reading wrong?",
+          "How can you find out whether it's one odd year or a real change?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A town wants less litter, so it takes away half its trash cans. The cans now hold half as much. What should the town have measured?",
+        "options": [
+          {"text": "the litter on the ground, before and after"},
+          {"text": "how much money it saves on cans"},
+          {"text": "how full each can is on a Friday"},
+          {"text": "how many people say that the town looks better"}
+        ],
+        "answer": 0,
+        "hints": [
+          "What was the problem that they wanted to solve?",
+          "Where might the other half of the trash be?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which would make the best baseline for how much water your family uses?",
+        "options": [
+          {"text": "the average of the daily readings for two ordinary weeks"},
+          {"text": "the highest reading of the whole year"},
+          {"text": "a careful guess from everyone in the house"},
+          {"text": "the day before a trip, because it's quiet"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Would one day be fair if it happened to be odd?",
+          "How do you make sure that later numbers can be compared with it?"
+        ]
       },
       { "type": "done", "say": "Now your problem is sharp enough to solve.", "offscreen": "Tell your family your design problem in one sentence, with a number and a date." }
     ]
