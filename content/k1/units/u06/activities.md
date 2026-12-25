@@ -322,7 +322,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Why:** Stopping and going on a signal is the Pre-K 3 version of games like Red Light, Purple Light, which improved self-regulation in Head Start children.
 
-**Materials:** a red paper circle and a green paper circle (or just your voice), a paper plate "steering wheel" for each driver.
+**Materials:** a red paper circle with a hand drawn on it and a green one with an arrow (or just your voice), a paper plate "steering wheel" for each driver.
 
 **Setup:** Mark a start line and a finish line across the yard or room.
 

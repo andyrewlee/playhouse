@@ -45,6 +45,7 @@ Teaching more than one child? [How to fit two or three into one day](#/help?at=h
 - **Everything is boring, for weeks.** Look at sleep, friends and worry before you look at the lessons. Children of 6 to 12 need 9 to 12 hours of sleep, and teenagers need 8 to 10. If a low mood lasts more than two weeks, talk to their doctor.
 - **When to stop.** Stop when your child is upset, or getting things wrong that they could do ten minutes ago, even in the middle of a step. Pick it up there tomorrow. If a 40-minute lesson has reached an hour, it's done for today.
 - **A unit check that goes badly.** Don't repeat the whole unit. Go back only to the lessons the check names, then ask just those items again.
+- **Some colors look the same to your child?** Some children, more often boys, are born that way. When a lesson asks for two colors, take one dark and one light, or make one solid and the other striped or dashed, and write the name beside each line or part. When it asks what color something turned, name the color yourself; what it means is still theirs to work out. If you're unsure, ask their eye doctor for a color test.
 - **A bad week, a sick week, "I'm not doing it", or trouble with the pencil:** see [When your child is stuck, or upset](#/help?at=help-stuck). Nothing here is ever late.
 
 ## Staying safe

@@ -285,7 +285,7 @@ Each unit has one movement game. Use it as the warm-up of every session in that 
 
 **Say: "Green light, go! Red light, stop!"** **Say: "You stopped right on red, even when you were running fast."**
 
-- **Easier:** Hold up a big green or red paper circle along with your words. Walk instead of run.
+- **Easier:** Hold up a big green or red paper circle along with your words, with an arrow drawn on the green and a hand on the red. Walk instead of run.
 - **Harder (later in the year):** Use new colors, which is the Red Light, Purple Light idea: "Purple means stop, orange means go." Swapping what the colors mean partway through is a Pre-K 4 skill; at Pre-K 3 keep the meanings the same for the whole game.
 
 ### Copy Me, then Simon Says

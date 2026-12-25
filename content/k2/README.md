@@ -51,6 +51,8 @@ The screens take about 5 minutes. Sit beside your child for them. If you follow 
 
 **Hears less well**, or has an ear infection. Turn off the TV and the tap. Sit close, on the side that hears better, with your face in the light: lips show a lot. Say the word before you lift the card, never behind it, and skip "close your eyes and listen". Let them feel /h/, /t/, /p/ and /s/ as air on a hand. With one good ear it is hard to tell where a sound comes from, so ask what it is, not where. If your child often says "what?" or mishears, ask their doctor for a hearing test.
 
+**Red and green look the same.** Some children, more often boys, are born that way. When a lesson asks for two colors, take one dark and one light, or draw stripes on one and dots on the other. When it asks for a color by name, say what else is different: "the round one", "the one on the left". Mixing up the names is ordinary at this age; if matching two reds is hard as well, ask their eye doctor for a color test.
+
 Hungry, tired or poorly children don't learn letters, so read them a story and stop for the day. Nothing here is lost by waiting a week.
 
 ## Food and small things

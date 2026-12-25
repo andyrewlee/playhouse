@@ -13,7 +13,7 @@ In grades 1 and 2 your child met each kind of word on its own. Now they see the 
 About 8 minutes.
 
 - **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-l01-l01-cards-to-cut.pdf), or write them by hand.
-- Give each job a marker color: nouns blue, pronouns purple, verbs red, adjectives green, adverbs orange. Write the five job names on five index cards in their colors.
+- Give each job a marker color: nouns blue, pronouns purple, verbs red, adjectives green, adverbs orange. Write the five job names on five index cards in their colors. If your child can't tell some of these apart, write a short mark on each as well (N, P, V, ADJ, ADV); the marks alone will do.
 - Write "The fluffy dog ran quickly to its bed." on a strip of paper. Keep scissors nearby.
 - Write kindness, courage, friendship and childhood on four more cards.
 - Put a shoebox, a spoon, a sock, a crayon, a flashlight, paper and a pencil on the table.

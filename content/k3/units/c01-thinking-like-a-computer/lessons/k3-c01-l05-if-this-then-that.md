@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Day 1 starts at the fridge. At the table, put 10 small mixed objects in a pile, about half red and half not red (a red crayon, a red block, an apple, a sock, a spoon, a toy car, a cotton ball and so on), and two bowls, one with a red crayon mark on it. Set a cup of water, sticky notes, an index card and a crayon nearby. For the games, cut a red, a yellow and a green circle of paper and lay a towel on the floor as a finish line.
+Five minutes. Day 1 starts at the fridge. At the table, put 10 small mixed objects in a pile, about half red and half not red (a red crayon, a red block, an apple, a sock, a spoon, a toy car, a cotton ball and so on), and two bowls, one with a red crayon mark on it. Set a cup of water, sticky notes, an index card and a crayon nearby. For the games, cut a red, a yellow and a green circle of paper (draw a hand on the red, a snail on the yellow and an arrow on the green, so nobody has to go by color alone) and lay a towel on the floor as a finish line.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 

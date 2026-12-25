@@ -27,7 +27,7 @@ The place matters. "Fit" doesn't mean strong. It means *fits here*. White fur is
 About 15 minutes.
 
 - A large cloth or wrapping paper with a busy pattern, and a second one in quite different colors.
-- Paper dots from a hole punch, 20 of each of four colors. Choose one color that nearly vanishes on the first cloth and one that nearly vanishes on the second.
+- Paper dots from a hole punch, 20 of each of four colors. Choose one color that nearly vanishes on the first cloth and one that nearly vanishes on the second. If some colors look the same to your child, use light, middle and dark grays and a black, on one pale cloth and one dark one.
 - A tray or box lid to keep the dots on the cloth, a timer, graph paper.
 
 ## Questions to ask

@@ -38,7 +38,7 @@ The unit check, played as games during normal play, is on the unit's page.
 
 ## Movement game: Red Light, Green Light
 
-Every warm-up and movement break this unit. Hold up a big green card: your child walks toward you. Hold up a big red card: they stop. Keep the meanings the same all game (swapping them is a Pre-K 4 game). Each lesson gives it an animal twist: walk like a fox, stomp like an elephant, hop like a frog, carry a block. Make it a little harder only after they stop on red about 4 times in 5: walk, then tiptoe fast, then hop or run, then shorter flashes of the red card. Stop-and-go games build the self-control school asks for, and they get harder in small steps.
+Every warm-up and movement break this unit. Hold up a big green card: your child walks toward you. Hold up a big red card: they stop. (Draw a hand on the red one and an arrow on the green one, so a child who can't tell red from green can play too.) Keep the meanings the same all game (swapping them is a Pre-K 4 game). Each lesson gives it an animal twist: walk like a fox, stomp like an elephant, hop like a frog, carry a block. Make it a little harder only after they stop on red about 4 times in 5: walk, then tiptoe fast, then hop or run, then shorter flashes of the red card. Stop-and-go games build the self-control school asks for, and they get harder in small steps.
 
 ## Feelings focus: mad, and the Turtle Technique
 

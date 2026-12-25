@@ -87,6 +87,7 @@ If they clearly don't know, don't make them guess. Show them, and try again anot
 - **Your child wants to be the boss?** Let them hide the things, hold the cards or be the one who catches Teddy's mistakes.
 - **Still in diapers?** That's fine, and no lesson needs anything else. Change them, or try the potty, before you start. If they have to go in the middle, go, and pick up where you were.
 - **Small hands, or a wobbly grip?** Use the biggest cards, blocks and crayons you have, and lay cards flat with space between. Pushing a thing into place counts as putting it there.
+- **Red and green look the same to your child?** Some children, more often boys, are born that way, and it's nobody's fault. When a lesson asks for two colors, take one dark and one light, or draw a face on one kind. When it asks for a color by name, say what else is different: "the round one", "the one on the left". At 3, many children only mix up the names, which is ordinary. If matching two reds is hard as well, ask their eye doctor for a color test.
 - **They want an audience?** Sit Teddy and two friends in a row to watch, and let your child teach them or sing them the answer.
 - **They hate sticky or gritty hands?** Never make them touch it. A paintbrush, a spoon, or dough inside a closed zip bag does the same job.
 - **You're tired, or moving is hard?** Lead from a chair: you call and clap, your child jumps. One part of a lesson is a good day.

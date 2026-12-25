@@ -46,6 +46,7 @@ Teaching more than one child? [How to fit two or three into one day](#/help?at=h
 - **When to stop.** Stop when your child is upset, or getting things wrong that they could do ten minutes ago, even in the middle of a step. Pick it up there tomorrow. If a 40-minute lesson has reached an hour, it's done for today.
 - **A unit check that goes badly.** Don't repeat the whole unit. Go back only to the lessons the check names, then ask just those items again.
 - **With you only some weeks?** Finish a lesson you've started before your child goes, because Day 2 is hard to pick up after a gap. On the first day back, ask the last quick check before anything new. If it's shaky, press **Do this again**. When Prep says to start seeds or leave something for days, choose days when your child is with you. [When your child has two homes](#/help?at=help-homes) says what goes in the bag, and how both homes can use one list.
+- **Some colors look the same to your child?** Some children, more often boys, are born that way. When a lesson asks for two colors, take one dark and one light, or make one solid and the other striped or dashed, and write the name beside each line or part. When it asks what color something turned, name the color yourself; what it means is still theirs to work out. If you're unsure, ask their eye doctor for a color test.
 - **A bad week, a sick week, "I'm not doing it", or trouble with the pencil:** see [When your child is stuck, or upset](#/help?at=help-stuck). Nothing here is ever late.
 
 ## Staying safe

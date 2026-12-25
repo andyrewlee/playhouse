@@ -46,6 +46,8 @@ After each unit, spend one session on the unit check, on the unit's page. The ye
 
 **Hates the pencil.** On a math page, what counts is the number your child says. You can write it, or they can lay down a number card. Save the pencil for the lessons about writing numbers and for handwriting time.
 
+**Red and green look the same.** Some children, more often boys, are born that way. When a lesson asks for two colors, take one dark and one light, or draw stripes on one and dots on the other. When it asks for a color by name, say what else is different: "the round one", "the one on the left". If you're unsure, ask their eye doctor for a color test.
+
 **Can't.** Give one hint. If that isn't enough, show them, do one together, and let them do an easy one to finish. Then use "If your child needs more support" in the lesson. "If not yet", near its end, tells you whether to repeat it or go on.
 
 **Already knows it.** Play the lesson's "Quick check" first. If they get all of it on their own, skip the steps, play one of the lesson's games or an idea from "If your child is ready for more", and take the next lesson tomorrow.

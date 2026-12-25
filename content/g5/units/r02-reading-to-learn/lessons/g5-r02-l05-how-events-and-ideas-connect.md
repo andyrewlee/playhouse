@@ -178,7 +178,7 @@ Two or more players build one paper chain together. Start with an event card, su
 
 **You need:** a large sheet of paper, markers, a family member to interview
 
-Pick one real change in your family's world, such as a new grocery store or a road that closed. Your child writes it in a small circle in the middle, then draws bigger circles for what it caused, and what that caused. They interview a family member for at least one ripple, and color each effect green for who it helped or red for who it made things harder for.
+Pick one real change in your family's world, such as a new grocery store or a road that closed. Your child writes it in a small circle in the middle, then draws bigger circles for what it caused, and what that caused. They interview a family member for at least one ripple, and mark each effect with a plus for who it helped or a minus for who it made things harder for.
 
 ## Connect to life
 

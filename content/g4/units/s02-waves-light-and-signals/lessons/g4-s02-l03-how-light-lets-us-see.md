@@ -191,7 +191,7 @@ One player sets a target on the wall or a chair and puts a book in the way, so t
 
 **You need:** a flashlight, a white card, sheets of bright colored paper
 
-In a dim room, shine the light on the colored paper and hold the white card beside it. What color does the card turn? Your child guesses for each sheet before trying. The color you see is the light the paper *didn't* soak up.
+In a dim room, shine the light on the colored paper and hold the white card beside it. What color does the card turn? Your child guesses for each sheet before trying. (If some colors look the same to them, you name the color, and they say which sheet makes the card brightest.) The color you see is the light the paper *didn't* soak up.
 
 ## Connect to life
 

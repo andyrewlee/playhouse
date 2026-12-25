@@ -15,7 +15,7 @@ About 10 minutes.
 - **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-r02-l04-cards-to-cut.pdf), or write them by hand.
 - Read Our Moon once, then print it in large type with the four parts clearly separated.
 - Four index cards, one structure on each: Time order, Comparison, Cause and effect, Problem and solution.
-- Highlighters or crayons in four colors, one for each card.
+- Highlighters or crayons in four colors, one for each card. (One pencil and four marks do as well: circle, box, underline and wavy line.)
 - A flashlight, an orange or a ball, and a room you can make dim. A small lamp can stay on, away from the ball.
 - For the game: six to eight short pieces from home, such as a recipe, a cereal box, a news story and a page about two animals.
 

@@ -36,6 +36,7 @@ Teaching more than one child? [How to fit two or three into one day](#/help?at=h
 - **Jokes instead of answers.** A child who clowns every time you ask a question is often lost, and hiding it. Stop asking. Say "Let's do this one together", watch what their hands do, and go back to "If your child needs more support".
 - **Only ten minutes?** Do one or two steps and stop at the end of a step. Put the things up high and start there next time. A lesson can take as many sittings as it needs.
 - **A unit check that goes badly.** Don't repeat the whole unit. Go back only to the lessons the check names, then ask just those items again.
+- **Red and green look the same to your child?** Some children, more often boys, are born that way, and it's nobody's fault. When a lesson asks for two colors, take one dark and one light, or draw stripes on one and dots on the other. When it asks for a color by name, say what else is different: "the round one", "the one on the left". If you're unsure, ask their eye doctor for a color test.
 - **A bad week, a sick week, "I'm not doing it", or trouble with the pencil:** see [When your child is stuck, or upset](#/help?at=help-stuck). Nothing here is ever late.
 
 ## Food and small things

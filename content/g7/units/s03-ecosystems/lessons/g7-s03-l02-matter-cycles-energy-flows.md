@@ -79,9 +79,9 @@ Then play 10 more with one change: nothing may ever leave DECOMPOSERS, as if the
 
 ### Step 5. Record: two kinds of arrow (8 min)
 
-**Do:** Your child draws the five places and the sun. They draw matter arrows in one color and energy arrows in another, with energy arrows leaving as heat.
+**Do:** Your child draws the five places and the sun. They draw matter arrows in one color and energy arrows in another (or solid and dashed), with energy arrows leaving as heat.
 
-**Say:** "Which color makes a loop? Which one doesn't?"
+**Say:** "Which kind of arrow makes a loop? Which kind doesn't?"
 
 **Your child:** Often draws an energy arrow from decomposers back to plants. Ask, "What does the plant get from them? Is it atoms or energy?" (Atoms.)
 

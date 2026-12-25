@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. On a sheet of paper, write dog in big letters with go right under it, the two o's lined up. Write go, can, we and my on index cards with room underneath for dots and hearts, and have the 8 earlier snap word cards ready. Cut a red and a green paper circle. Grab a toy dog and a toy cat. For the game, write go, can, we, my, the and see on 12 more index cards, each word twice.
+Five minutes. On a sheet of paper, write dog in big letters with go right under it, the two o's lined up. Write go, can, we and my on index cards with room underneath for dots and hearts, and have the 8 earlier snap word cards ready. Cut a red and a green paper circle, and draw a hand on the red and an arrow on the green. Grab a toy dog and a toy cat. For the game, write go, can, we, my, the and see on 12 more index cards, each word twice.
 
 ## Questions to ask
 

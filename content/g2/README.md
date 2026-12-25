@@ -34,6 +34,7 @@ Teaching more than one child? [How to fit two or three into one day](#/help?at=h
 - **They want to, but they can't.** Give one hint from "If your child is stuck". If that isn't enough, show them, do one together, and finish on one they can do. Tomorrow, start with "If your child needs more support". The quick check at the end tells you whether to repeat the lesson or go on.
 - **When to stop.** Stop when your child is upset, silly or worn out, even in the middle of a step, and pick it up there tomorrow. If a 20-minute lesson has reached 30 minutes, it's done for today.
 - **A unit check that goes badly.** Don't repeat the whole unit. Go back only to the lessons the check names, then ask just those items again.
+- **Red and green look the same to your child?** Some children, more often boys, are born that way, and it's nobody's fault. When a lesson asks for two colors, take one dark and one light, or draw stripes on one and dots on the other. When it asks for a color by name, say what else is different: "the round one", "the one on the left". If you're unsure, ask their eye doctor for a color test.
 - **A bad week, a sick week, "I'm not doing it", or trouble with the pencil:** see [When your child is stuck, or upset](#/help?at=help-stuck). Nothing here is ever late.
 
 ## Food and small things

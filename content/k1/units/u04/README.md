@@ -42,7 +42,7 @@ After week 16, use the unit check on the unit's page as games spread over normal
 
 This is the warm-up for every lesson and the 1-minute break when a session runs long. Games where your child has to stop, wait and listen build the self-control that school learning leans on.
 
-1. **Start:** You hold a big green circle ("Green light, walk!") and a big red circle ("Red light, freeze!"). This is where Unit 3 left off.
+1. **Start:** You hold a big green circle ("Green light, walk!") and a big red circle ("Red light, freeze!"). This is where Unit 3 left off, with a hand drawn on the red one and an arrow on the green one.
 2. **Add slow and fast:** "Green light, slow like a turtle!" "Green light, fast like a bunny!" Red still means freeze.
 3. **Cards only:** Hold up the cards without saying the words.
 4. **Your child holds the cards** and you move.
@@ -141,7 +141,7 @@ Several lessons use real snacks. They are always optional. Counters and pictures
 - The 9 lesson printables in `k1/printables/pdf/` (k1-u04-l1 to l4, k1-u04-m1 to m4, k1-u04-c1)
 
 **From home:**
-- Red and green paper circles for the movement game
+- Red and green paper circles for the movement game (a hand drawn on the red, an arrow on the green)
 - 4 feeling faces (happy, sad, mad, scared) drawn on paper plates
 - A sock or paper bag for a puppet named Chef
 - A teddy bear and 3 other stuffed animals

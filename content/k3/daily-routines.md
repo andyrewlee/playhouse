@@ -247,7 +247,7 @@ That is about 10 to 12 letter attempts. Stop while your child still wants more. 
 |---|---|---|---|
 | Number Sense Warm-Up (1 to 3) | Freeze dance | Freeze when the music stops | Freeze in the pose on a card you hold up; then freeze when the music *starts* and dance when it stops |
 | Numbers 0 to 10 (3 to 7) | Simon Says | Do it only if "Simon says" | Add position words ("Simon says put your hand behind your back"); then Opposite Simon (do the opposite: "touch your head" means touch your toes); then your child is Simon |
-| Comparing Numbers to 10 (7 to 10) | Red Light, Green Light | Green go, red stop | Red Light, Purple Light: new colors mean go and stop; then swap what they mean mid-game; then use shape cards as the signals |
+| Comparing Numbers to 10 (7 to 10) | Red Light, Green Light | Green go, red stop (draw an arrow on the green, a hand on the red) | Red Light, Purple Light: new colors mean go and stop; then swap what they mean mid-game; then use shape cards as the signals |
 | Shapes All Around (10 to 14) | Head-Toes-Knees-Shoulders | "Touch your head" and your child touches their toes (and the other way round) | Add knees and shoulders as a second swapped pair; then change which pairs are swapped each round |
 | Making Numbers to 10 (14 to 17) | Switch sort | Sort shape cards by color | Then sort the same cards by shape; then switch the rule every round (color, shape, number of dots) without warning (Zelazo, 2006) |
 | Addition Within 10 (17 to 21) | Memory match | 6 pairs of numeral and dot cards face down | 8 pairs, then 10, then 12; then match numeral to ten frame |

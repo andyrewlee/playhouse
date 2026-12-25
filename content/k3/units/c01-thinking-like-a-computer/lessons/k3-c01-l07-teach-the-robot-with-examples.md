@@ -91,7 +91,7 @@ On day 2, play Robot Sorting Teacher (below). Then do the worksheet. The app's t
 ## If your child needs more support
 
 - Start with two things that look nothing alike (a banana and a stuffed animal), then add the tricky red ball.
-- Name the robot's rule before every guess: "It looks for the same color and shape."
+- Name the robot's rule before every guess: "It looks for the same color and shape." If your child can't tell the colors apart, say each one: "Red, like the apple."
 - Do the robot voice yourself until your child asks to be the robot.
 
 ## If your child is ready for more

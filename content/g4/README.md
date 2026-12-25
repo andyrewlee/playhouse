@@ -41,6 +41,7 @@ Teaching more than one child? [How to fit two or three into one day](#/help?at=h
 - **"This is boring."** At this age it often means "too hard" or "too easy", so find out which. Ask for the next problem out loud. If they fly through it, do the quick check now, and skip the rest of the page if they pass. If they get stuck, go back a step. If it's neither, change the place or the pace: work on the floor, set a timer, or take turns, one for them and one for you.
 - **When to stop.** Stop when your child is in tears, angry, or getting things wrong that they could do ten minutes ago, even in the middle of a step. Pick it up there tomorrow. If a 30-minute lesson has reached 45 minutes, it's done for today.
 - **A unit check that goes badly.** Don't repeat the whole unit. Go back only to the lessons the check names, then ask just those items again.
+- **Some colors look the same to your child?** Some children, more often boys, are born that way. When a lesson asks for two colors, take one dark and one light, or make one solid and the other striped or dashed, and write the name beside each line or part. When it asks what color something turned, name the color yourself; what it means is still theirs to work out. If you're unsure, ask their eye doctor for a color test.
 - **A bad week, a sick week, "I'm not doing it", or trouble with the pencil:** see [When your child is stuck, or upset](#/help?at=help-stuck). Nothing here is ever late.
 
 ## Staying safe

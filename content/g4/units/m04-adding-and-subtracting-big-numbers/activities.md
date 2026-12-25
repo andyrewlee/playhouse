@@ -40,7 +40,7 @@ Each player writes 100,000 points at the top of their paper. On your turn, roll 
 
 **You need:** index cards, a pencil, a red pencil, a green pencil, three coins or buttons for the detective
 
-One player is the student and writes six big addition and subtraction problems with answers on cards, making some wrong on purpose: some far off (a lost carry in the ten thousands) and some only a little off (a lost carry in the tens). The other player is the detective and gets three clue coins. An estimate is free; checking a card with the inverse operation costs one coin. The detective marks each card green (right) or red (wrong) and fixes every red one. Score 1 point for each correct verdict and 1 for each correct fix; the student scores 1 for every wrong card that slips through. Then swap roles; the higher total wins. With only three coins, the detective has to choose which cards are worth a full check.
+One player is the student and writes six big addition and subtraction problems with answers on cards, making some wrong on purpose: some far off (a lost carry in the ten thousands) and some only a little off (a lost carry in the tens). The other player is the detective and gets three clue coins. An estimate is free; checking a card with the inverse operation costs one coin. The detective marks each card green (right) or red (wrong), or with a check mark or an X, and fixes every wrong one. Score 1 point for each correct verdict and 1 for each correct fix; the student scores 1 for every wrong card that slips through. Then swap roles; the higher total wins. With only three coins, the detective has to choose which cards are worth a full check.
 
 **Make it easier:** Use four-digit numbers, make the wrong answers far off, and give the detective four coins.
 

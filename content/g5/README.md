@@ -44,6 +44,7 @@ Teaching more than one child? [How to fit two or three into one day](#/help?at=h
 - **Three words when the page asks for a paragraph.** Have them say the whole answer first, and ask, "How do you know?" Then they write the best sentence of it: one this week, two next week, until it's a paragraph. "How much to write", above, says what can be spoken.
 - **When to stop.** Stop when your child is in tears, angry, or getting things wrong that they could do ten minutes ago, even in the middle of a step. Pick it up there tomorrow. If a 30-minute lesson has reached 45 minutes, it's done for today.
 - **A unit check that goes badly.** Don't repeat the whole unit. Go back only to the lessons the check names, then ask just those items again.
+- **Some colors look the same to your child?** Some children, more often boys, are born that way. When a lesson asks for two colors, take one dark and one light, or make one solid and the other striped or dashed, and write the name beside each line or part. When it asks what color something turned, name the color yourself; what it means is still theirs to work out. If you're unsure, ask their eye doctor for a color test.
 - **A bad week, a sick week, "I'm not doing it", or trouble with the pencil:** see [When your child is stuck, or upset](#/help?at=help-stuck). Nothing here is ever late.
 
 ## Staying safe

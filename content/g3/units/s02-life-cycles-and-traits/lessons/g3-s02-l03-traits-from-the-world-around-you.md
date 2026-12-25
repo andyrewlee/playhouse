@@ -56,7 +56,7 @@ If the cups dried out or got moldy, you throw them out (don't sniff them) and st
 
 ### Step 3. Measure: collect the evidence (10 min)
 
-**Do:** Your child measures 4 plants in each cup, from the soil to the top, and notes the color of the leaves, how many leaves are open, and whether the stem can hold itself up.
+**Do:** Your child measures 4 plants in each cup, from the soil to the top, and notes the color of the leaves (if your child can't tell yellow from green, tell them, or have them say which is paler), how many leaves are open, and whether the stem can hold itself up.
 
 **Say:** "Let's not trust our eyes alone. What should we measure so we can compare them fairly?"
 

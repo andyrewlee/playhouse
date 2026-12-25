@@ -13,7 +13,7 @@ Reading someone else's graph is one skill; deciding how to show your own data is
 About 9 minutes if you print the cards, 10 if you write them.
 
 - **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m08-l02-cards-to-cut.pdf), or write them by hand.
-- A bowl of 35 LEGO bricks of the same size (or buttons, or colored cereal pieces): 12 red, 8 blue, 5 yellow and 10 green. Any four colors work; just keep those counts.
+- A bowl of 35 LEGO bricks of the same size (or buttons, or colored cereal pieces): 12 red, 8 blue, 5 yellow and 10 green. Any four colors work, or four kinds of dried pasta and beans if your child can't tell some colors apart; just keep those counts.
 - One small index card (3 by 5 inches). Draw a light line down it so it has room for only 6 pictures in a row.
 - An index card with the laps table: Monday 15, Tuesday 25, Wednesday 10, Thursday 30.
 - Plain paper, a pencil and crayons.
