@@ -27,7 +27,7 @@ Kindergarten's Common Core asks children to count to 100 (K.CC.1) and, given a n
 1. Lay the 1-30 number path flat on the floor near a doorway.
 2. Pick a "walk": a stretch of floor about 14 feet (a little over 4 meters) long, like the couch to the front door. In a small home, take half of that and walk it there and back. That is about 25 of your child's baby steps (heel touching toe). Your own feet are longer, so you will need fewer.
 3. Put 12 crackers (or blocks) in a pile, and an empty plate in front of Hungry Bear.
-4. Say the tricky spots once out loud: "thirteen, fourteen, fifteen" (not "fiveteen"), "nineteen, twenty," and "twenty-nine, thirty."
+4. Say the tricky spots once out loud: "thirteen, fourteen, fifteen" (not "fiveteen"; lean on the "teen," because thirteen and thirty sound alike), "nineteen, twenty," and "twenty-nine, thirty."
 
 ## Lesson script
 

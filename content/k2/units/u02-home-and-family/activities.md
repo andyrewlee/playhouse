@@ -159,7 +159,7 @@ Small cut pieces (tiles, counters, cards) are a choking hazard for younger sibli
 1. **Say:** "Detectives, we have a case! Shapes are hiding all over our house." Each detective gets their own color of sticky notes.
 2. Take turns flipping a case card from the pile. Both detectives hunt for that shape at the same time: a rectangle card might find a door, a book cover or a window.
 3. The first detective to find one calls "Found it!", puts their sticky note on it, and proves it: "4 sides, 4 corners." A find only counts with a proof. If the other player spots a reason it doesn't fit ("That plate has no corners!"), the note comes off.
-4. Triangles are the hardest case in most houses (a hanger, a pizza slice, a sandwich cut corner to corner), so whoever flips a triangle card may take one hint from the other player.
+4. Triangles are the hardest case in most houses (a napkin folded corner to corner, a sandwich cut the same way, a roof in a picture book), so whoever flips a triangle card may take one hint from the other player.
 5. After 8 cards, take a "shape tour" of all the notes. The detective with more notes leads the tour.
 **Make it easier:** Carry the shape card along and hold it up next to things to compare.
 **Make it harder:** Find a shape that is turned (a crooked picture frame) or a skinny triangle, and explain why it's still the same shape.

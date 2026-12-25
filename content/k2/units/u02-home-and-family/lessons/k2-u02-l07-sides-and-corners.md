@@ -71,7 +71,7 @@ The Kindergarten standards ask children to name shapes "regardless of their orie
 - **Ask, don't tell:** Turn a square on its point: "What do you think, is it still a square? How do you know?" Then pull one straw out of the straw square: "What if I take this side away? Is it still a square? Why not?"
 - **If your child is stuck:** Count corners first, because they're easier than edges. "Put a dough ball on each corner. How many balls?" Then "Run your finger on each side and count." Then hand over the next card to check alone.
 - **When they get it right:** "Build me a different triangle with straws, one that looks nothing like mine." Then take the spyglass to the kitchen: "Find something with 4 corners. How many sides does it have?"
-- **Come back to it:** In a day or two, on a walk, point to a sign: "How many corners? What shape is it?" Later in the week, cut a sandwich corner to corner: "Is each half still a triangle? Why?"
+- **Come back to it:** In a day or two, on a walk, point to a sign: "How many corners? What shape is it?" Later in the week, cut a sandwich corner to corner: "What shape is each half? How do you know?"
 
 ## Day 2: practice in a new format
 

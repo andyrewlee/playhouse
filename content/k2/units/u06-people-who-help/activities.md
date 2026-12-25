@@ -280,7 +280,7 @@ Hands-on games for Day 3 of each lesson, the review days in week 24, and any tim
 **You need:** a talking stick (a wooden spoon, a paper towel tube or a toy microphone), 2 or 3 stuffed animals for an audience, a few picture cards or toys to talk about, a cup and a few pennies (turn counters)
 
 **How to play:**
-1. Sit in a circle with the stuffed animals. **Say:** "This is our talking circle. Whoever holds the stick talks. Everyone else listens with their eyes and ears."
+1. Sit in a circle with the stuffed animals. **Say:** "This is our talking circle. Whoever holds the stick talks. Everyone else listens."
 2. Make the rules together and say them out loud: "One person talks. Everyone listens. We pass the stick." Let your child add one rule of their own.
 3. Your child picks a topic card (a dog, the park, cake). You start: "I like the park because of the swings." Pass the stick.
 4. **Say:** "Now say something about the park, or ask me a question about it." Every turn that stays on the topic drops a penny in the cup.

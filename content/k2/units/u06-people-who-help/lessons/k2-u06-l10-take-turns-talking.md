@@ -2,7 +2,7 @@
 
 ## At a glance
 
-Your child learns the rules of a good talk: **one person talks, everyone else listens, then we take turns.** You use a "talking stick" (a wooden spoon works): whoever holds it talks, and the others listen with their eyes and ears. Then your child passes it on and says something about what the other person said, so the talk keeps going back and forth.
+Your child learns the rules of a good talk: **one person talks, everyone else listens, then we take turns.** You use a "talking stick" (a wooden spoon works): whoever holds it talks, and the others listen. Then your child passes it on and says something about what the other person said, so the talk keeps going back and forth.
 
 ## Objective
 
@@ -49,7 +49,7 @@ Kindergarten speakers "follow agreed-upon rules for discussions (listening to ot
 **Say:** "Uh-oh. Teddy talked while I was holding the stick. What do you think will happen if everyone talks at once?" **Listen for:** "Nobody can hear." **Say:** "Yes. That's why we take turns. Two rules: one person talks, and everyone else listens. Then we pass the stick."
 
 ### We do: together (4 min)
-**Say:** "Let's try it. I'll start. You listen with your eyes and your ears."
+**Say:** "Let's try it. I'll start. You listen."
 
 **Do:** Hold a picture card (dog). **Say:** "I like dogs because they are soft." Pass the stick.
 **Say:** "Now you say something about dogs, or ask me a question about dogs."
@@ -62,7 +62,7 @@ Kindergarten speakers "follow agreed-upon rules for discussions (listening to ot
 ### You do: your child's turn (3 min)
 **Say:** "Now you start the talk. Pick a picture."
 
-**Do:** Your child picks a card, holds the stick and starts. You listen with big listening eyes, then answer on the topic. Try for 3 turns each. Once, start talking while your child holds the stick, and let your child remind you of the rule.
+**Do:** Your child picks a card, holds the stick and starts. You listen, then answer on the topic. Try for 3 turns each. Once, start talking while your child holds the stick, and let your child remind you of the rule.
 
 **Listen for:** your child waiting for the stick, and saying something that goes with what you said, not something new.
 
@@ -124,7 +124,7 @@ Hold your paper screens up and pretend you are on a video call with Grandma (you
 | Changes the topic ("I have a red car!") | Following someone else's idea takes practice | "That's a new idea. First tell me about the dog, then we can talk about cars." |
 | Says nothing when it's their turn | Not sure what to say | Give a choice: "Do you like dogs, or not?" Then: "Tell me why." |
 | Talks for a long time | Holding the stick feels great | Use a timer: when the sand runs out, the stick moves. |
-| Looks away while you talk | Still learning what listening looks like | "Show me your listening eyes." Praise it: "You looked at me. I could tell you were listening." |
+| Looks away or fidgets while you talk | Many children listen best that way | Ask, "What did I say about the dog?" If they can tell you, they were listening: "You heard every word." If not, move closer and say one short thing. |
 
 ## Check for understanding
 
@@ -138,7 +138,7 @@ Record on the unit check sheet.
 ## Words to use
 
 - **turn**: when it's your time to talk or play
-- **listen**: use your ears and your eyes to take in what someone says
+- **listen**: take in what someone says, and think about it
 - **talking stick**: the thing you hold when it's your turn to talk
 - **conversation**: a talk where people take turns
 - **interrupt**: to talk while someone else is talking

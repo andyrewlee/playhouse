@@ -21,7 +21,7 @@ Sounds are written between slashes. Say them pure: "mmm," "sss," "hhh," and shor
 5. Count the baskets. **Say:** "Who found more?" The explorer with more animals hides them for the next round. **Say:** "Which letter has the most animals?" (A little math sneaks in.)
 
 **Make it easier:** Use only animals and things that start with stretchy sounds (mouse, monkey, seal, and a toy nest or a nose for /n/). Ask "Is it /m/ or /s/?"
-**Make it harder:** No pictures: whisper an animal name and your child names the first sound and runs to the letter. After lesson 3, add o, g and h animals and their letters (octopus, otter, goat, hen, hippo).
+**Make it harder:** No pictures: say an animal name and your child names the first sound and runs to the letter. After lesson 3, add o, g and h animals and their letters (octopus, otter, goat, hen, hippo).
 **Why it works:** Finding, saying and sorting in a new place gives the first-sound skill another day and another setting, which helps it stick [Vlach & Sandhofer 2012].
 
 ---

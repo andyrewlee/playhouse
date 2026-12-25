@@ -34,7 +34,7 @@ Kindergarten asks children to hear and say the separate sounds in short words, s
 **Say:** "One of these doesn't belong. Which one, and why?"
 **Listen for:** Any reason at all: "Moon, it's not an animal." "Seal, it lives in water." Each one gets "Good reason!"
 **Say:** "Here's my reason. Use only your ears: mmmouse, mmmoon, sssseal. Which one sounds different at the very start?"
-**Listen for:** "Seal!" Many 4-year-olds say "moon" again, still thinking about animals. **Say:** "Moon isn't an animal, you're right. Now close your eyes and just listen." Say all three again, stretching the starts.
+**Listen for:** "Seal!" Many 4-year-olds say "moon" again, still thinking about animals. **Say:** "Moon isn't an animal, you're right. Now watch my mouth and just listen." Say all three again, stretching the starts.
 **Do:** Two quick reviews. Hold up letter card c: "Name? Sound?" (k2-u02-l03) If your child says only "see," **Say:** "Yes, C! And C says /k/, like cat." Then **Say:** "What rhymes with pig? A silly word counts." (k2-u02-l01) Wig, dig and zig all win.
 
 ### I do: show (3 min)

@@ -87,7 +87,7 @@
     "screens": [
       {
         "type": "show",
-        "say": "Let's count to 30! Twenty-one is twenty and one.",
+        "say": "This is 30. Let's count all the way up to it!",
         "show": {"numeral": "30"}
       },
       {"type": "listen", "say": "Count with me. 21, 22, 23, 24, 25.", "word": "21 22 23 24 25"},

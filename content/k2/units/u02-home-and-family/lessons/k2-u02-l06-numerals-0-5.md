@@ -65,7 +65,7 @@ The Kindergarten standard K.CC.3 asks children to write numbers and to "represen
 ## Questions to ask
 
 - **Warm-up:** Lay out the numeral cards 0 to 5: "Which one is 3? Put 3 pasta pieces next to it." Names and matches them? Go straight to the bowls. Mixes up 2 and 5? Start with only 0 to 3.
-- **Ask, don't tell:** "What do you think goes in the 0 bowl?" Then cover all but the top of a card: "How do you know this is 4 and not 1?" Then Teddy drops 1 piece in the 0 bowl: "Is Teddy right? Why not?"
+- **Ask, don't tell:** "What do you think goes in the 0 bowl?" Then hold up the 4 card: "How do you know this is 4 and not 1?" Then Teddy drops 1 piece in the 0 bowl: "Is Teddy right? Why not?"
 - **If your child is stuck:** Put the matching dot card right beside the numeral. "Count the dots. Now put in that many." Next round, slide the dot card a little farther away.
 - **When they get it right:** "Show me 5 another way" (fingers, dots, pasta). Then find numerals 0 to 5 on the microwave or a remote: "What does that 3 mean?"
 - **Come back to it:** In a day or two, stick a numeral note on the snack plate: "Put this many crackers here," with no reminder. Later, when a plate is empty, ask "What numeral could we write for this plate?"

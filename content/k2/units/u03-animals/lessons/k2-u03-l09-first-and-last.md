@@ -45,7 +45,7 @@ New York's pre-K standards ask children to use "first" and "last" to tell where 
 ### We do: together (4 min)
 **Say:** "Now a getting-ready line. What goes on first, your sock or your shoe?"
 **Do:** Take the sock, shoe and hat out of the bag. Your child puts them in order from left to right on the table. **Listen for:** "Sock first!" Some children put the shoe first; **Say:** "Let's try it. Shoe on... now the sock? Can it go over the shoe?" Giggles usually settle it.
-**Say:** "Sock first, then shoe. What goes on last?" **Listen for:** "The hat."
+**Say:** "Sock first, then shoe. What goes on last?" **Listen for:** "The hat." (A hat can go on first too. Only the sock has to come before the shoe.)
 **Do:** Line up 3 toys or people for a bath parade. **Say:** "Who is first in line for the bath? Who is last?"
 **Do:** Count the bath line together from first to last: "1, 2, 3. So how many?" Then count from last to first. **Say:** "We started at the other end and still got 3. The last number we say tells how many, whichever end we start from."
 **Listen for:** first and last swapped. **Say:** "First is at the front, where the line is going. Walk your fingers from the front: first... next... next... last."
@@ -119,7 +119,7 @@ Line up Duck, Pig and Goat facing the barn. The barn has room for one animal at 
 ## Check for understanding
 
 **What to do:** In play, line up 4 toy animals toward a box. **Say:** "Who is first? Who is last?" Turn the line around and ask again. Then put a sock, a shoe and a hat in a jumble and **Say:** "Show me what goes on first and what goes on last."
-- **Got it:** Names the first and last animal both ways, and puts sock first and hat (or shoe) last, saying the words first and last.
+- **Got it:** Names the first and last animal both ways, and puts the sock on before the shoe (the hat can go anywhere), saying the words first and last.
 - **Almost:** Gets first and last when the line faces one way, but not after it turns, or points correctly without saying the words.
 - **Not yet:** Mixes up first and last even in a line of 2 or 3 with the barn as a cue.
 

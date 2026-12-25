@@ -49,7 +49,7 @@ Three Kindergarten standards meet here: following print left to right and top to
 
 ### We do: together (4 min)
 **Say:** "Now a note from YOU. Who should get it? What do you want to tell them?"
-**Do:** Help your child choose 3 to 5 words. Trim a long one together: "Let's say: Come play with me."
+**Do:** Help your child choose 3 to 5 words. (Said in another language? Say it back in English, and write that.) Trim a long one together: "Let's say: Come play with me."
 **Say:** "Let's clap it first. Come (clap) play (clap) with (clap) me (clap). Four claps, four words."
 **Do:** Write the sentence on a fresh green-dot strip, saying each word. After each word, your child drops a block into the space: "Space! Block!"
 **Do:** Your child puts a finger on the green dot and you read together, one hop per word.
