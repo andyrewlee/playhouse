@@ -21,7 +21,7 @@ The Mexica didn't invent this. People in Xochimilco (so-chee-MEEL-koh) were farm
 About 10 minutes.
 
 - A glass with about 2 centimeters of water and a few drops of food coloring, and a strip of paper towel 3 centimeters wide and about 20 long.
-- A baking dish, 2 cups of damp soil or sand, 12 toothpicks or twigs, and a cup of water.
+- A baking dish, 2 cups of damp soil or sand, about 30 toothpicks or twigs, and a cup of water.
 - Grid paper (or a drawn grid), a pencil, and blue and green pencils.
 - A clock.
 - The timeline from lesson 1, and one slip for it.
@@ -66,7 +66,7 @@ About 10 minutes.
 
 **Say:** "Before we make waves: which one will slump first? Why?"
 
-**Your child:** The bare edges usually crumble sooner. If both hold, use wetter soil or more tips. "What could a living tree do that a toothpick can't?" (Its roots grow and spread.)
+**Your child:** The bare edges usually crumble sooner. If both hold, tip more. If both slump, set the toothpicks closer. "What could a living tree do that a toothpick can't?" (Its roots grow and spread.)
 
 ### Step 5. Record: a field, cut open (5 min)
 

@@ -184,7 +184,7 @@ Stars are post houses. Race your message from the start to square 30. On your tu
 
 ### Braid a Cable (10 min)
 
-**You need:** 9 strips of paper towel or string, a bag, a few cans
+**You need:** 10 long strips of paper towel, a bag, a few cans
 
 Twist or braid three strips into a cord. Make three cords, then braid those together. Hang a bag from one plain strip and add cans until it tears. Then hang it from your cable, close to the floor, toes clear.
 

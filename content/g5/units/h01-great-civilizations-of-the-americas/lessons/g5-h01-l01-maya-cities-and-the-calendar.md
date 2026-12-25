@@ -183,9 +183,9 @@ Each player builds one Maya number, with beans for dots and sticks for bars. On 
 
 ### Rain Catcher (10 min)
 
-**You need:** a bowl, a tray, a measuring cup, water, a towel
+**You need:** a mug, a big tray, a colander, a measuring cup, water, foil, a towel
 
-Set the bowl on the tray and pour in one cup of water from high up. How much landed in the bowl? Now your child has three minutes to build a "roof" from anything waterproof that makes more of the cup end up in the bowl. Pour again and measure.
+Stand the mug in the middle of the tray. Rain falls everywhere, so pour one cup of water through the colander, over the whole tray. How much landed in the mug? Now your child has three minutes to build a "roof" from foil that leads more of the rain into the mug. Make it rain again and measure.
 
 ## Connect to life
 
