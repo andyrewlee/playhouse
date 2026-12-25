@@ -4,7 +4,7 @@
   "title": "Volume of cylinders, cones and spheres",
   "theme": "See a cylinder as a stack of circles and use V = πr²h, pour rice to discover that a cone holds one third of its cylinder, use Archimedes' ball in a can to explain V = 4/3 × πr³ for a sphere, work backward from a volume to a missing radius or height with square and cube roots, and model real silos, capsules, tanks, ice cream cones and containers with these solids to solve problems about filling, pouring and buying.",
   "lessons": ["g8-m11-l01", "g8-m11-l02", "g8-m11-l03", "g8-m11-l04", "g8-m11-l05"],
-  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md", { "heading": "Harder problems, if your child wants them", "file": "harder-problems.md", "nest": true }],
   "checks": [
     {
       "id": "g8-m11-check-01",

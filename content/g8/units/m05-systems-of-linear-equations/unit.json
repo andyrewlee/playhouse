@@ -4,7 +4,7 @@
   "title": "Systems of linear equations",
   "theme": "Understand that the solution of a system of two linear equations is the point where their graphs cross, because it makes both equations true; solve systems by graphing and estimating, by substitution and by elimination; recognize systems with no solution or infinitely many by inspection; and write and solve systems for real problems, including deciding whether the line through one pair of points crosses the line through another.",
   "lessons": ["g8-m05-l01", "g8-m05-l02", "g8-m05-l03", "g8-m05-l04", "g8-m05-l05", "g8-m05-l06"],
-  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md", { "heading": "Harder problems, if your child wants them", "file": "harder-problems.md", "nest": true }],
   "checks": [
     {
       "id": "g8-m05-check-01",

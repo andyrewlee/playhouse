@@ -4,7 +4,7 @@
   "title": "Equations and inequalities",
   "theme": "Test which values make an equation or inequality true, use variables to write expressions and equations for real problems, solve equations like x + p = q and px = q with whole numbers, fractions and decimals, and write and graph inequalities that have infinitely many solutions.",
   "lessons": ["g6-m09-l01", "g6-m09-l02", "g6-m09-l03", "g6-m09-l04", "g6-m09-l05", "g6-m09-l06"],
-  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md", { "heading": "Harder problems, if your child wants them", "file": "harder-problems.md", "nest": true }],
   "checks": [
     {
       "id": "g6-m09-check-01",

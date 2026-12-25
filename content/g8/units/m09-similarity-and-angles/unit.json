@@ -4,7 +4,7 @@
   "title": "Similarity and angles",
   "theme": "Define similar figures with dilations and rigid motions, describe a sequence of transformations that turns one figure into a similar one on the coordinate plane, use a translation to find the angles where a transversal cuts parallel lines, explain why the angles of every triangle add to 180 degrees and what an exterior angle equals, and use the angle-angle test to prove triangles similar and measure heights with shadows.",
   "lessons": ["g8-m09-l01", "g8-m09-l02", "g8-m09-l03", "g8-m09-l04", "g8-m09-l05"],
-  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md", { "heading": "Harder problems, if your child wants them", "file": "harder-problems.md", "nest": true }],
   "checks": [
     {
       "id": "g8-m09-check-01",

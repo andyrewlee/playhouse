@@ -4,7 +4,7 @@
   "title": "Negative numbers and absolute value",
   "theme": "Use positive and negative numbers for temperatures, elevations and money, say what 0 means in each, find opposites on the number line, place integers, fractions and decimals on number lines and the coordinate plane, compare and order them, find absolute value as distance from 0, and tell statements about order apart from statements about size.",
   "lessons": ["g6-m06-l01", "g6-m06-l02", "g6-m06-l03", "g6-m06-l04", "g6-m06-l05", "g6-m06-l06"],
-  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md", { "heading": "Harder problems, if your child wants them", "file": "harder-problems.md", "nest": true }],
   "checks": [
     {
       "id": "g6-m06-check-01",

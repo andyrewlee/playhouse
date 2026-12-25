@@ -4,7 +4,7 @@
   "title": "Area, surface area and volume",
   "theme": "Find the area of parallelograms, triangles, trapezoids and other polygons by cutting and rearranging them into rectangles, draw polygons on the coordinate plane and measure them from their coordinates, unfold solids into nets to find surface area, and pack boxes with fraction cubes to find volume with fraction edges.",
   "lessons": ["g6-m11-l01", "g6-m11-l02", "g6-m11-l03", "g6-m11-l04", "g6-m11-l05", "g6-m11-l06"],
-  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md", { "heading": "Harder problems, if your child wants them", "file": "harder-problems.md", "nest": true }],
   "checks": [
     {
       "id": "g6-m11-check-01",

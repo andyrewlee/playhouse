@@ -4,7 +4,7 @@
   "title": "Transformations and congruence",
   "theme": "Slide, flip and turn figures with tracing paper and check by measuring that lengths, angles and parallel lines stay the same, describe translations, reflections, rotations and dilations with coordinate rules, and decide whether two figures are congruent by finding a sequence of rigid motions that carries one onto the other.",
   "lessons": ["g8-m08-l01", "g8-m08-l02", "g8-m08-l03", "g8-m08-l04", "g8-m08-l05", "g8-m08-l06"],
-  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md", { "heading": "Harder problems, if your child wants them", "file": "harder-problems.md", "nest": true }],
   "checks": [
     {
       "id": "g8-m08-check-01",

@@ -4,7 +4,7 @@
   "title": "Proportional relationships, lines and slope",
   "theme": "Graph proportional relationships and read the unit rate as the slope, compare two proportional relationships shown in different ways, use similar slope triangles to explain why a line has the same slope everywhere, and derive the equations y = mx and y = mx + b, with grid paper, a ruler, paper triangles, a timer and real rates such as drones, pumps, rain gauges and runners.",
   "lessons": ["g8-m03-l01", "g8-m03-l02", "g8-m03-l03", "g8-m03-l04", "g8-m03-l05"],
-  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md", { "heading": "Harder problems, if your child wants them", "file": "harder-problems.md", "nest": true }],
   "checks": [
     {
       "id": "g8-m03-check-01",

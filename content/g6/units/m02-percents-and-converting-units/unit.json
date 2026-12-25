@@ -4,7 +4,7 @@
   "title": "Percents and converting units",
   "theme": "Read a percent as a rate per 100, find a percent of a quantity and the whole from a part, convert measurement units with ratio tables and unit rates, and keep track of units when multiplying and dividing rates, areas and prices.",
   "lessons": ["g6-m02-l01", "g6-m02-l02", "g6-m02-l03", "g6-m02-l04", "g6-m02-l05"],
-  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md", { "heading": "Harder problems, if your child wants them", "file": "harder-problems.md", "nest": true }],
   "checks": [
     {
       "id": "g6-m02-check-01",

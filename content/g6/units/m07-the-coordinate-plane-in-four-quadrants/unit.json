@@ -4,7 +4,7 @@
   "title": "The coordinate plane in four quadrants",
   "theme": "Extend the coordinate plane to all four quadrants, read the signs of an ordered pair to find its quadrant, reflect points across the axes by changing signs, graph points to model maps and stories, use absolute value to find horizontal and vertical distances, and solve route and perimeter problems.",
   "lessons": ["g6-m07-l01", "g6-m07-l02", "g6-m07-l03", "g6-m07-l04", "g6-m07-l05"],
-  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md", { "heading": "Harder problems, if your child wants them", "file": "harder-problems.md", "nest": true }],
   "checks": [
     {
       "id": "g6-m07-check-01",

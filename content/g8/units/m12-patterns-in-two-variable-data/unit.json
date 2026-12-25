@@ -4,7 +4,7 @@
   "title": "Patterns in two-variable data",
   "theme": "Look for patterns in data where each person or thing gives two answers: make and read scatter plots, describe their direction, form and strength, clusters and outliers, fit a straight line by eye and judge it by its misses, write and use the equation of a linear model with its slope and intercept explained in context, build two-way tables from survey answers, and use relative frequencies to decide whether two categories are associated.",
   "lessons": ["g8-m12-l01", "g8-m12-l02", "g8-m12-l03", "g8-m12-l04", "g8-m12-l05", "g8-m12-l06"],
-  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md", { "heading": "Harder problems, if your child wants them", "file": "harder-problems.md", "nest": true }],
   "checks": [
     {
       "id": "g8-m12-check-01",

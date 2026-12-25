@@ -13,7 +13,7 @@ const root = join(import.meta.dir, "../../..")
 const HEADING = "Harder problems, if your child wants them"
 
 /** Grades whose every math unit has them. */
-const DONE = ["g2", "g3", "g4", "g5"]
+const DONE = ["g2", "g3", "g4", "g5", "g6", "g7", "g8"]
 
 describe("harder problems", () => {
 	for (const id of DONE)

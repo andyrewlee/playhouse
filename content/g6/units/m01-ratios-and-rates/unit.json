@@ -4,7 +4,7 @@
   "title": "Ratios and rates",
   "theme": "Describe how two quantities compare with ratio language, find unit rates and say them with per, build tables and double number lines of equivalent ratios, graph them as straight lines through (0, 0), and solve unit price and constant speed problems with beans, measuring cups, grid paper and real price tags.",
   "lessons": ["g6-m01-l01", "g6-m01-l02", "g6-m01-l03", "g6-m01-l04", "g6-m01-l05"],
-  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md", { "heading": "Harder problems, if your child wants them", "file": "harder-problems.md", "nest": true }],
   "checks": [
     {
       "id": "g6-m01-check-01",

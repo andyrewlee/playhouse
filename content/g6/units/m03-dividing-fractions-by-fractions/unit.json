@@ -4,7 +4,7 @@
   "title": "Dividing fractions by fractions",
   "theme": "Read a division by a fraction as how many groups fit or as how much is in one whole group, model it with tape diagrams, number lines and measuring cups, name leftovers as part of a group, discover why dividing by a fraction is multiplying by its reciprocal, and solve real-world problems with an estimate and a multiplication check.",
   "lessons": ["g6-m03-l01", "g6-m03-l02", "g6-m03-l03", "g6-m03-l04", "g6-m03-l05"],
-  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md", { "heading": "Harder problems, if your child wants them", "file": "harder-problems.md", "nest": true }],
   "checks": [
     {
       "id": "g6-m03-check-01",

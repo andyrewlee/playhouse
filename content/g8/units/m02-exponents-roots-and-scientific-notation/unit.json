@@ -4,7 +4,7 @@
   "title": "Exponents, roots and scientific notation",
   "theme": "Discover and explain the properties of integer exponents, including zero and negative exponents, solve x² = p and x³ = p with square and cube roots and explain why √2 is irrational, estimate huge and tiny quantities as a single digit times a power of 10 and compare them, and add, subtract, multiply and divide in scientific notation, reading calculator output and choosing sensible units.",
   "lessons": ["g8-m02-l01", "g8-m02-l02", "g8-m02-l03", "g8-m02-l04", "g8-m02-l05", "g8-m02-l06"],
-  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md", { "heading": "Harder problems, if your child wants them", "file": "harder-problems.md", "nest": true }],
   "checks": [
     {
       "id": "g8-m02-check-01",

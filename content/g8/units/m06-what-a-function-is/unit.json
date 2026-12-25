@@ -4,7 +4,7 @@
   "title": "What a function is",
   "theme": "Learn that a function gives exactly one output for each input, see its graph as the set of its ordered pairs, understand why y = mx + b always makes a straight line, prove that functions such as A = s² are not linear, and compare functions shown as equations, tables, graphs and words, with tiles, grid paper, phone plans and draining tanks.",
   "lessons": ["g8-m06-l01", "g8-m06-l02", "g8-m06-l03", "g8-m06-l04", "g8-m06-l05"],
-  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md", { "heading": "Harder problems, if your child wants them", "file": "harder-problems.md", "nest": true }],
   "checks": [
     {
       "id": "g8-m06-check-01",

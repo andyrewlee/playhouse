@@ -4,7 +4,7 @@
   "title": "Solving linear equations",
   "theme": "Solve linear equations in one variable with rational coefficients, including equations with the variable on both sides and equations that need the distributive property and collecting like terms; clear fractions and decimals; tell whether an equation has one solution, no solution or infinitely many by simplifying it to x = a, a = a or a = b; and write and solve equations for real comparisons.",
   "lessons": ["g8-m04-l01", "g8-m04-l02", "g8-m04-l03", "g8-m04-l04", "g8-m04-l05"],
-  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md", { "heading": "Harder problems, if your child wants them", "file": "harder-problems.md", "nest": true }],
   "checks": [
     {
       "id": "g8-m04-check-01",

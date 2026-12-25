@@ -4,7 +4,7 @@
   "title": "Fluent division and decimal operations",
   "theme": "Divide multi-digit numbers with long division, first by one-digit and then by two-digit divisors, deciding what each remainder means; then add, subtract, multiply and divide multi-digit decimals with the standard algorithms, placing the decimal point by reasoning and checking every answer with an estimate or the opposite operation.",
   "lessons": ["g6-m04-l01", "g6-m04-l02", "g6-m04-l03", "g6-m04-l04", "g6-m04-l05"],
-  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md", { "heading": "Harder problems, if your child wants them", "file": "harder-problems.md", "nest": true }],
   "checks": [
     {
       "id": "g6-m04-check-01",

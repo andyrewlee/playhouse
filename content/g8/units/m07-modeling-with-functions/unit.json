@@ -4,7 +4,7 @@
   "title": "Modeling with functions",
   "theme": "Build linear functions that model real situations from words, tables, two points and graphs, find and explain the rate of change and the initial value, use models to predict and to work backward, describe graphs in words (increasing, decreasing, constant, linear or nonlinear) and sketch graphs from stories, with bills, tanks, candles, drones, bathtubs and a stack of cups.",
   "lessons": ["g8-m07-l01", "g8-m07-l02", "g8-m07-l03", "g8-m07-l04", "g8-m07-l05"],
-  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md", { "heading": "Harder problems, if your child wants them", "file": "harder-problems.md", "nest": true }],
   "checks": [
     {
       "id": "g8-m07-check-01",

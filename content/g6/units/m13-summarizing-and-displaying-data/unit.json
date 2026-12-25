@@ -4,7 +4,7 @@
   "title": "Summarizing and displaying data",
   "theme": "Display numerical data in histograms and box plots, measure variation with the interquartile range and the mean absolute deviation, write complete summaries that report the count, what was measured and how, the center, the variation, the pattern and any striking departures, and choose the measures that fit the data's shape and setting.",
   "lessons": ["g6-m13-l01", "g6-m13-l02", "g6-m13-l03", "g6-m13-l04", "g6-m13-l05", "g6-m13-l06"],
-  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md", { "heading": "Harder problems, if your child wants them", "file": "harder-problems.md", "nest": true }],
   "checks": [
     {
       "id": "g6-m13-check-01",

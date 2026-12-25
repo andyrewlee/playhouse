@@ -4,7 +4,7 @@
   "title": "Statistical questions and distributions",
   "theme": "Tell statistical questions from questions with one answer, organize data in dot plots and describe each distribution by its center, spread and shape (symmetric, skewed, clusters, gaps and outliers), sum up data with one number for the center (mean and median), and describe its variation with one number (the range).",
   "lessons": ["g6-m12-l01", "g6-m12-l02", "g6-m12-l03", "g6-m12-l04", "g6-m12-l05"],
-  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md", { "heading": "Harder problems, if your child wants them", "file": "harder-problems.md", "nest": true }],
   "checks": [
     {
       "id": "g6-m12-check-01",

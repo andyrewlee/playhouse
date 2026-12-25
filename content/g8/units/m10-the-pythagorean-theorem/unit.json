@@ -4,7 +4,7 @@
   "title": "The Pythagorean theorem",
   "theme": "Build squares on the sides of right triangles and prove that a² + b² = c², prove and use the converse to test for right angles, find missing sides of right triangles in real problems, find lengths inside boxes, pyramids and cones, and find the distance between any two points on the coordinate plane.",
   "lessons": ["g8-m10-l01", "g8-m10-l02", "g8-m10-l03", "g8-m10-l04", "g8-m10-l05"],
-  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md", { "heading": "Harder problems, if your child wants them", "file": "harder-problems.md", "nest": true }],
   "checks": [
     {
       "id": "g8-m10-check-01",

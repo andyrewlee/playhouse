@@ -4,7 +4,7 @@
   "title": "Rational and irrational numbers",
   "theme": "Show that every rational number has a decimal expansion that ends or eventually repeats, turn repeating decimals back into fractions, meet irrational numbers such as √2 and π whose decimals never end or repeat, and use rational approximations to estimate square roots, compare and order irrational numbers, place them on a number line and estimate expressions such as π².",
   "lessons": ["g8-m01-l01", "g8-m01-l02", "g8-m01-l03", "g8-m01-l04", "g8-m01-l05"],
-  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md", { "heading": "Harder problems, if your child wants them", "file": "harder-problems.md", "nest": true }],
   "checks": [
     {
       "id": "g8-m01-check-01",
