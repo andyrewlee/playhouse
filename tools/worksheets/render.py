@@ -73,6 +73,7 @@ FOOT_Y = 0.45 * INCH          # baseline of the lowest footer line
 FOOT_TOP = FOOT_Y + 26        # items stay above this
 POEM_SHORT = 20               # a poem of up to this many lines has every line numbered
 GUTTER = 30                   # room for the item number
+CARRY = 0.3 * INCH            # room above a column sum for carried and regrouped figures
 GAP = 14                      # space between items
 NOTE_PT = 9
 
@@ -168,14 +169,22 @@ def tok_w(t, size, fam="Sans"):
     kind, val, bold = t
     if kind == "blank":
         return val * size / 14
+    if kind == "indent":
+        return val
     return pdfmetrics.stringWidth(val, f"{fam}-Bold" if bold else fam, size)
 
 
+LISTED = re.compile(r"(\d{1,2}[.)]|[\u2022*-]|\([a-z0-9]\)|[A-Ha-h][.)])\s+")
+
+
 def wrap(text, size, width, fam="Sans"):
-    """Rich text -> lines, each a list of tokens (no leading or trailing spaces). Newlines start a line."""
+    """Rich text -> lines, each a list of tokens (no leading or trailing spaces). Newlines start a line.
+    A numbered or bulleted line that wraps goes on under its own words, not under its number."""
     lines = []
     for para in s(text).split("\n"):
         cur, w = [], 0.0
+        mark = LISTED.match(para.lstrip())
+        hang = pdfmetrics.stringWidth(mark.group(1) + " ", fam, size) if mark else 0
         for t in tokens(para):
             tw = tok_w(t, size, fam)
             if t[0] == "space":
@@ -187,7 +196,7 @@ def wrap(text, size, width, fam="Sans"):
                 while cur and cur[-1][0] == "space":
                     cur.pop()
                 lines.append(cur)
-                cur, w = [], 0.0
+                cur, w = ([("indent", hang, False)], hang) if hang else ([], 0.0)
             cur.append(t)
             w += tw
         while cur and cur[-1][0] == "space":
@@ -270,11 +279,20 @@ FRAC_RE = re.compile(r"^(\(?)(\d+)/(\d+)([).,;:]?)$")
 BOXES = {"__", "___", "____", "?", "□"}
 
 
+# "___ / 8", "3 / ?": a fraction with a part to write in, stacked like every other fraction
+FRAC_BLANK_RE = re.compile(r"(?<!\S)(_{2,}|\?|\u25a1|\d+)\s*/\s*(_{2,}|\?|\u25a1|\d+)(?!\S)")
+
+
 def eq_parts(expr):
     out = []
+    expr = FRAC_BLANK_RE.sub(lambda m: m.group(0) if m.group(1).isdigit() and m.group(2).isdigit()
+                             else "\u2044".join(z if z.isdigit() else "?" for z in m.groups()), s(expr))
     for t in re.sub(r"(?<=[\d)\s])-(?=[\s\d(])", "\u2212", s(expr)).split():
         if t in BOXES or BLANK_RE.fullmatch(t):
             out.append(("box", None))
+            continue
+        if "\u2044" in t:
+            out.append(("fracbox", t.split("\u2044")))
             continue
         m = FRAC_RE.match(t)
         if m:
@@ -293,7 +311,23 @@ def box_w(size):
 
 
 def has_fraction(expr):
-    return any(kind == "frac" for kind, _ in eq_parts(expr))
+    return any(kind in ("frac", "fracbox") for kind, _ in eq_parts(expr))
+
+
+def frac_box(size):
+    """(width, height) of the box in a fraction with a part to write in."""
+    return max(size * 2.2, 38), size * 1.6
+
+
+def eq_reach(expr, size, tall=False):
+    """How far an equation goes above and below its middle, where fraction lines and signs sit."""
+    parts = eq_parts(expr)
+    up = down = size * (1.25 if tall or has_fraction(expr) else 0.9)
+    for kind, v in parts:
+        if kind == "fracbox":
+            up = max(up, frac_box(size)[1] + 4 if v[0] == "?" else 0)
+            down = max(down, frac_box(size)[1] + 3 if v[1] == "?" else 0)
+    return up, down
 
 
 def eq_size(expr, size, tall=False):
@@ -301,23 +335,22 @@ def eq_size(expr, size, tall=False):
     parts = eq_parts(expr)
     gap = size * 0.32
     w = 0.0
-    has_frac = tall
     for kind, v in parts:
         if kind == "box":
             w += box_w(size)
         elif kind == "frac":
             w += max(pdfmetrics.stringWidth(v[0], "Sans", size * 0.78), pdfmetrics.stringWidth(v[1], "Sans", size * 0.78)) + 6
-            has_frac = True
+        elif kind == "fracbox":
+            w += frac_box(size)[0]
         else:
             w += pdfmetrics.stringWidth(v, "Sans", size)
         w += gap
-    h = size * (2.5 if has_frac else 1.8)
-    return max(0.0, w - gap), h
+    return max(0.0, w - gap), sum(eq_reach(expr, size, tall))
 
 
 def draw_eq(c, expr, x, top, size, tall=False):
     w, h = eq_size(expr, size, tall)
-    mid = top - h / 2
+    mid = top - eq_reach(expr, size, tall)[0]
     base = mid - size * 0.33
     gap = size * 0.32
     for kind, v in eq_parts(expr):
@@ -338,6 +371,19 @@ def draw_eq(c, expr, x, top, size, tall=False):
             c.setLineWidth(1)
             c.line(x, mid + 0.5, x + fw, mid + 0.5)
             x += fw
+        elif kind == "fracbox":
+            bw, bh = frac_box(size)
+            c.setStrokeColor(INK)
+            c.setLineWidth(1)
+            c.line(x, mid + 0.5, x + bw, mid + 0.5)
+            for z, up in zip(v, (True, False)):
+                if z == "?":
+                    answer_box(c, x + 1, mid + 4 + bh if up else mid - 3, bw - 2, bh)
+                else:
+                    c.setFillColor(INK)
+                    c.setFont("Sans", size * 0.9)
+                    c.drawCentredString(x + bw / 2, mid + size * 0.3 if up else mid - size * 0.98, z)
+            x += bw
         else:
             c.setFillColor(INK)
             c.setFont("Sans", size)
@@ -409,7 +455,7 @@ def vis_size(v, w, g):
     """(width, height) a visual needs inside a column `w` wide."""
     k = v.get("kind")
     if k == "number-line":
-        return min(w, 6.6 * INCH), 46 + (14 if v.get("marks_above") else 0)
+        return min(w, 6.6 * INCH), 46 + (10 if v.get("blank") else 0) + num(v.get("room")) * INCH
     if k == "fraction":
         shape = v.get("shape", "bar")
         n = max(1, int(num(v.get("count"), 1)))
@@ -455,7 +501,8 @@ def vis_size(v, w, g):
         return min(w, n * (sz + 20)), sz + 18
     if k == "angle":
         a = math.radians(num(v.get("degrees"), 45))
-        return 1.25 * INCH * (1 + max(0.0, -math.cos(a))) + 16, 1.25 * INCH * max(0.12, math.sin(a)) + 0.3 * INCH
+        ln = num(v.get("length"), 1.25) * INCH
+        return ln * (1 + max(0.0, -math.cos(a))) + 16, ln * max(0.12, math.sin(a)) + 0.3 * INCH
     if k == "coordinate":
         n = int(num(v.get("size"), 10)) - min(0, int(num(v.get("min"), 0)))
         cell = min(18, (w - 30) / max(n, 1))
@@ -468,7 +515,7 @@ def vis_size(v, w, g):
         rows = max(1, len(v.get("plots") or [])) if not v.get("blank") else max(1, int(num(v.get("rows"), 1)))
         return min(w, 6.6 * INCH), rows * 44 + 52 + (18 if v.get("title") else 0)
     if k == "double-number-line":
-        return min(w, 6.6 * INCH), 104 + (18 if v.get("title") else 0)
+        return min(w, 6.6 * INCH), 104 + (16 if dnl_blank(v) else 0) + (18 if v.get("title") else 0)
     if k == "spinner":
         r = num(v.get("size"), 1.6) * INCH / 2
         return 2 * r + 12, 2 * r + 14 + (18 if v.get("title") else 0)
@@ -521,7 +568,7 @@ def v_number_line(c, v, x, top, w, h, g, color):
     blank = {round(num(z), 6) for z in v.get("blank") or []}
     marks = [num(z) for z in v.get("marks") or []]
     labels = v.get("labels", "all")
-    y = top - h + 26
+    y = top - h + (36 if v.get("blank") and v.get("kind") == "number-line" else 26)
     x0, x1 = x + 12, x + w - 12
     c.setStrokeColor(INK)
     c.setLineWidth(1.4)
@@ -551,7 +598,8 @@ def v_number_line(c, v, x, top, w, h, g, color):
         c.line(tx, y - (8 if whole else 6), tx, y + (8 if whole else 6))
         if round(val, 6) in blank:
             c.setLineWidth(0.9)
-            c.rect(tx - 13, y - 30, 26, 18)
+            bw = max(26, min(40, sp - 6))
+            c.rect(tx - bw / 2, y - 35, bw, 25)
             continue
         show = labels == "all" or (labels == "ends" and i in (0, n)) or (labels == "wholes" and whole)
         if show and (i % every == 0 or i == n):
@@ -996,7 +1044,7 @@ def v_shapes(c, v, x, top, w, h, g, color):
 
 def v_angle(c, v, x, top, w, h, g, color):
     deg = num(v.get("degrees"), 45)
-    ln = 1.25 * INCH
+    ln = num(v.get("length"), 1.25) * INCH
     a = math.radians(deg)
     vx, vy = x + 8 + max(0.0, -ln * math.cos(a)), top - h + 0.15 * INCH
     c.setStrokeColor(INK)
@@ -1147,6 +1195,11 @@ def v_box_plot(c, v, x, top, w, h, g, color):
     v_number_line(c, line, x + 58, y0 - rows * 44 + 2 - 4, w - 58, nh, 5, color)
 
 
+def dnl_blank(v):
+    """Whether a double number line has a box to fill in."""
+    return any(z is None or s(z) == "" for r in (v.get("top") or {}, v.get("bottom") or {}) for z in r.get("values") or [])
+
+
 def v_double_number_line(c, v, x, top, w, h, g, color):
     """Two number lines that share their tick marks: equal steps on one match equal steps on the other.
     `top` and `bottom` are {label, values}; a value of "" or null leaves a box to fill in."""
@@ -1166,7 +1219,7 @@ def v_double_number_line(c, v, x, top, w, h, g, color):
     x0 = x + (labw + 14 if labw else 12)
     x1 = x + w - 22
     sp = (x1 - x0) / (n - 1)
-    ys = (y0 - 34, y0 - 78)
+    ys = (y0 - 38, y0 - 86) if dnl_blank(v) else (y0 - 34, y0 - 78)
     for (r, y, above) in ((rows[0], ys[0], True), (rows[1], ys[1], False)):
         c.setStrokeColor(INK)
         c.setLineWidth(1.4)
@@ -1193,8 +1246,8 @@ def v_double_number_line(c, v, x, top, w, h, g, color):
             if val is None or s(val) == "":
                 c.setStrokeColor(color)
                 c.setLineWidth(0.9)
-                bw = min(30, sp - 6)
-                c.rect(tx - bw / 2, ty - 4, bw, 17, stroke=1, fill=0)
+                bw = min(40, sp - 6)
+                c.rect(tx - bw / 2, y + 9 if above else y - 33, bw, 24, stroke=1, fill=0)
             else:
                 size = fit_size(s(val).replace("-", "−"), "Sans", fs, sp - 4)
                 c.setFont("Sans", size)
@@ -1386,7 +1439,7 @@ SHAPE_NAMES = {"triangle", "square", "hexagon", "pentagon", "octagon", "circle",
                "right-triangle", "rhombus", "parallelogram", "trapezoid", "quadrilateral", "cube", "rectangular-prism",
                "cylinder", "cone", "sphere", "line", "ray", "segment", "point", "parallel", "perpendicular", "intersecting"}
 VISUAL_FIELDS = {
-    "number-line": "from to step labels label_every marks marks_above blank denominator rays",
+    "number-line": "from to step labels label_every marks room blank denominator rays",
     "double-number-line": "top bottom title",
     "box-plot": "from to step denominator labels label_every blank rows title plots",
     "spinner": "size sections title pointer",
@@ -1405,7 +1458,7 @@ VISUAL_FIELDS = {
     "coins": "coins",
     "ruler": "length unit marks object",
     "card": "title text width",
-    "angle": "degrees arc",
+    "angle": "degrees arc length",
 }
 VISUAL_FIELDS = {k: set(v.split()) for k, v in VISUAL_FIELDS.items()}
 FIGURE_PARTS = {"rect", "circle", "poly", "line", "text"}
@@ -1417,7 +1470,7 @@ ITEM_FIELDS = {
     "choice": "text choices visual",
     "info": "title text visual",
     "equation": "text expression expressions box_width work visual",
-    "vertical": "text numbers op rows top bottom work visual",
+    "vertical": "text numbers op rows top bottom",
     "match": "text left right visual",
     "passage": "section part numbered title figures",
 }
@@ -1560,20 +1613,24 @@ def item_parts(it, w, g, code):
     if t == "vertical":
         eq = num(it.get("size"), SIZES[g]["eq"])
         nums = [s(z) for z in (it.get("numbers") or [it.get("top"), it.get("bottom")])]
-        op = s(it.get("op", "+"))
-        cw = pdfmetrics.stringWidth("0", "Sans", eq)
-        width = cw * (max(len(z) for z in nums) + 2) + 6
+        op = s(it.get("op", "+")).replace("-", "\u2212")
+        # each figure in a column of its own, wide enough to write a carried one above it; a comma or point is narrow
+        col = lambda z: 0 if z == " " else eq * (0.42 if z in ",.\u2008" else 0.92)
+        width = max(sum(map(col, z)) for z in nums) + eq * 1.5
         rows = int(num(it.get("rows"), 1))
-        h = eq * 1.25 * len(nums) + 8 + rows * eq * 1.5
+        h = CARRY + eq * 1.25 * len(nums) + 8 + rows * eq * 1.5
 
         def d(c, x, top, w_):
             right = x + width
-            y = top
+            y = top - CARRY
             c.setFillColor(INK)
             c.setFont("Sans", eq)
             for i, z in enumerate(nums):
                 y -= eq * 1.25
-                c.drawRightString(right, y + eq * 0.2, z)
+                xx = right
+                for figure in reversed(z):
+                    xx -= col(figure)
+                    c.drawCentredString(xx + col(figure) / 2, y + eq * 0.2, figure)
                 if i == len(nums) - 1:
                     c.drawString(x, y + eq * 0.2, op)
             c.setStrokeColor(INK)
@@ -1875,10 +1932,13 @@ def passage_blocks(it, md, w, g, code):
             if counts:
                 pno += 1
                 labels[0] = str(pno)
-        # split a long paragraph into chunks of a few lines so it can break across pages
-        for i in range(0, len(lines), 4):
-            chunk = lines[i:i + 4]
-            last = i + 4 >= len(lines)
+        # a long paragraph can break across pages, but never with one of its lines alone; a line that is all bold
+        # or says who wrote the text stays with what follows it
+        leads = not counts and len(lines) == 1 and k + 1 < len(paras)
+        starts = list(range(0, max(1, len(lines) - 1), 2))
+        for i, end in zip(starts, starts[1:] + [len(lines)]):
+            chunk = lines[i:end]
+            last = end == len(lines)
             h = len(chunk) * size * 1.42 + (size * 0.5 if last else 0)
             marks = [labels.get(i + j) if numbered else None for j in range(len(chunk))]
 
@@ -1892,7 +1952,9 @@ def passage_blocks(it, md, w, g, code):
                         c.setFont("Sans-Bold", size - 2)
                         c.setFillColor(SOFT)
                         c.drawRightString(x + gut - size * 0.6, top - size * 1.42 * (j + 1) + size * 0.42, mark)
-            out.append(Block(h, d, sep=False))
+            out.append(Block(h, d, keep_next=leads, sep=False))
+        if len(lines) == 1 and k == len(paras) - 1 and len(out) > 1:
+            out[-2].keep_next = True        # a last paragraph of one line doesn't go to the next page alone
     if out:
         out[-1].sep = True
     return out

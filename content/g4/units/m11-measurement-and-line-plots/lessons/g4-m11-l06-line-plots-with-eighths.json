@@ -63,7 +63,7 @@
           {"type": "info", "title": "Water bottles after a hike", "text": "Liters of water left in 8 bottles: 1/8, 1/4, 1/4, 3/8, 1/2, 1/2, 1/2, 3/4"},
           {"type": "problem", "text": "Write 1/4 in eighths.", "answer": "box"},
           {"type": "problem", "text": "Write 3/4 in eighths.", "answer": "box"},
-          {"type": "problem", "text": "Make a line plot from 0 to 1 liter marked in eighths and place all 8 bottles.", "answer": "none", "visual": [{"kind": "figure", "width": 1, "height": 0.35, "shapes": []}, {"kind": "number-line", "from": 0, "to": 1, "denominator": 8, "marks_above": true}]},
+          {"type": "problem", "text": "Make a line plot from 0 to 1 liter marked in eighths and place all 8 bottles.", "answer": "none", "visual": {"kind": "number-line", "from": 0, "to": 1, "denominator": 8, "room": 0.8}},
           {"type": "problem", "text": "How many bottles have 1/2 liter left?", "answer": "box"},
           {"type": "problem", "text": "How much more water is in the fullest bottle than the emptiest one?", "answer": "box"},
           {"type": "problem", "text": "How much water is in the 1/2 liter bottles all together?", "answer": "box"},

@@ -49,8 +49,8 @@ In any text, `___` (three or more underscores) is a line to write on, and `**bol
 
 | type | fields | draws |
 | --- | --- | --- |
-| `equation` | `expression`, or `expressions` (a list), optional `text`, `visual` | the expression large; `___`, `__` or `?` is a box to write in, `3/4` is a stacked fraction. Runs of plain equations sit two or three to a row. |
-| `vertical` | `numbers` (or `top` and `bottom`), `op`, optional `rows` | column arithmetic with a line and `rows` dashed answer rows (default 1; more for multi-digit multiplication). Runs sit three or four to a row. |
+| `equation` | `expression`, or `expressions` (a list), optional `text`, `visual` | the expression large; `___`, `__` or `?` is a box to write in, `3/4` is a stacked fraction, and `___ / 4` one with a box to fill in. Runs of plain equations sit two or three to a row. |
+| `vertical` | `numbers` (or `top` and `bottom`), `op`, optional `rows` | column arithmetic with room above for carried figures, a line and `rows` dashed answer rows (default 1; more for multi-digit multiplication). Runs sit three or four to a row. |
 | `problem` | `text`, `answer`, optional `lines`, `space`, `work`, `big`, `box_width`, `visual` | the text, then the answer place: `"box"` (an answer box at the right), `"lines"` (`lines` writing lines, default 1), `"space"` (a drawing box `space` inches tall, default 1.5) or `"none"` (the text has its own `___` blanks). `work` adds a dashed work space that many inches tall. `big` prints the text large (a word to read). |
 | `choice` | `text`, `choices`, optional `visual` | the question, then the choices to circle: in a row when they are short, otherwise a list with a bubble each. |
 | `oral` | `text`, optional `visual` | a task your child says or does aloud, with a Done box to tick. |
@@ -70,7 +70,7 @@ Any numbered item and `info` can carry `"visual": {...}` (or a list of them), dr
 
 | kind | fields |
 | --- | --- |
-| `number-line` | `from`, `to`, `step` or `denominator`, `labels` (`"all"`, `"ends"`, `"wholes"`), `label_every` (label every nth tick), `blank` (values shown as empty boxes), `marks` (dots), `rays` (`{"at", "open", "dir"}`: an open or filled circle and a bold arrow to the `left` or `right`, to graph an inequality) |
+| `number-line` | `from`, `to`, `step` or `denominator`, `labels` (`"all"`, `"ends"`, `"wholes"`), `label_every` (label every nth tick), `blank` (values shown as empty boxes), `marks` (dots), `room` (inches kept free above the line, for a line plot's Xs), `rays` (`{"at", "open", "dir"}`: an open or filled circle and a bold arrow to the `left` or `right`, to graph an inequality) |
 | `fraction` | `shape` (`"bar"` or `"circle"`), `parts`, `shaded`, `count` (wholes), `label_parts` |
 | `array` | `rows`, `cols` |
 | `grid` | `rows`, `cols`, `shaded` (the first n cells) or `cells` ([row, col] pairs), `cell` (inches), `cell_width` (inches, for cells wider than they are tall), `edges` (true leaves room above and on the left to label an area model), `label` |
@@ -81,7 +81,7 @@ Any numbered item and `info` can carry `"visual": {...}` (or a list of them), dr
 | `picture-graph` | `labels`, `values`, `each`, `title`, `blank` |
 | `line-plot` | `from`, `to`, `denominator`, `xs` (one X each), `title` |
 | `shapes` | `shapes`: names or `{"name", "label"}`; names: triangle, right-triangle, square, rectangle, rhombus, parallelogram, trapezoid, quadrilateral, pentagon, hexagon, octagon, circle, half-circle, cube, rectangular-prism, cylinder, cone, sphere, point, line, ray, segment, parallel, perpendicular, intersecting |
-| `angle` | `degrees` |
+| `angle` | `degrees`, `length` (inches of each side, default 1.25; 2 to measure with a protractor), `arc` (false leaves out the small arc) |
 | `coordinate` | `size` (the largest value, in squares, default 10), `min` (a negative value draws all four quadrants, e.g. `-6`), `label_every`, `x_step` and `y_step` (what one square stands for on each axis; points and segments are in those units), `x_start` and `y_start` (the values where the axes begin, for data far from 0, first quadrant only), `x_label` and `y_label` (axis titles), `hide_numbers`, `points` (`{"x", "y", "label"}`), `segments` (`{"x1", "y1", "x2", "y2"}`, a line drawn between two points) |
 | `box-plot` | `from`, `to`, `step`, `label_every`, `title`, `plots` (`{"label", "min", "q1", "median", "q3", "max"}`, one row each over a shared number line), or `blank` with `rows` for empty rows to draw on |
 | `double-number-line` | `top` and `bottom`, each `{"label", "values"}`; the two lines share their tick marks, and a value of `""` prints an empty box to fill in; `title` |

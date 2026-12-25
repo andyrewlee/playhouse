@@ -48,16 +48,16 @@
     "worksheets": [
       {
         "title": "Measuring angles with a protractor",
-        "instructions_parent": "Print this page at 100% so the angles measure true. For each angle, your child writes an estimate first, then measures with a protractor and writes the measure. Extend the rays with a ruler if the protractor needs longer ones.",
+        "instructions_parent": "Print this page at 100% so the angles measure true. For each angle, your child writes an estimate first, then measures with a protractor and writes the measure.",
         "items": [
-          {"type": "problem", "answer": "none", "text": "Angle A, Farah's picture frame.      Estimate: ___      Measure: ___", "visual": {"kind": "angle", "degrees": 90}},
-          {"type": "problem", "answer": "none", "text": "Angle B, a slice of 8-slice pizza.      Estimate: ___      Measure: ___", "visual": {"kind": "angle", "degrees": 45}},
-          {"type": "problem", "answer": "none", "text": "Angle C, a 3-blade ceiling fan.      Estimate: ___      Measure: ___", "visual": {"kind": "angle", "degrees": 120}},
-          {"type": "problem", "answer": "none", "text": "Angle D, Tomás's toy car ramp.      Estimate: ___      Measure: ___", "visual": {"kind": "angle", "degrees": 20}},
-          {"type": "problem", "answer": "none", "text": "Angle E, an open laptop lid.      Estimate: ___      Measure: ___", "visual": {"kind": "angle", "degrees": 160}},
-          {"type": "problem", "answer": "none", "text": "Angle F      Estimate: ___      Measure: ___", "visual": {"kind": "angle", "degrees": 75}},
-          {"type": "problem", "answer": "none", "text": "Angle G      Estimate: ___      Measure: ___", "visual": {"kind": "angle", "degrees": 105}},
-          {"type": "problem", "answer": "none", "text": "Angle H      Estimate: ___      Measure: ___", "visual": {"kind": "angle", "degrees": 138}},
+          {"type": "problem", "answer": "none", "text": "Angle A, Farah's picture frame.      Estimate: ___      Measure: ___", "visual": {"kind": "angle", "degrees": 90, "length": 2}},
+          {"type": "problem", "answer": "none", "text": "Angle B, a slice of 8-slice pizza.      Estimate: ___      Measure: ___", "visual": {"kind": "angle", "degrees": 45, "length": 2}},
+          {"type": "problem", "answer": "none", "text": "Angle C, a 3-blade ceiling fan.      Estimate: ___      Measure: ___", "visual": {"kind": "angle", "degrees": 120, "length": 2}},
+          {"type": "problem", "answer": "none", "text": "Angle D, Tomás's toy car ramp.      Estimate: ___      Measure: ___", "visual": {"kind": "angle", "degrees": 20, "length": 2}},
+          {"type": "problem", "answer": "none", "text": "Angle E, an open laptop lid.      Estimate: ___      Measure: ___", "visual": {"kind": "angle", "degrees": 160, "length": 2}},
+          {"type": "problem", "answer": "none", "text": "Angle F      Estimate: ___      Measure: ___", "visual": {"kind": "angle", "degrees": 75, "length": 2}},
+          {"type": "problem", "answer": "none", "text": "Angle G      Estimate: ___      Measure: ___", "visual": {"kind": "angle", "degrees": 105, "length": 2}},
+          {"type": "problem", "answer": "none", "text": "Angle H      Estimate: ___      Measure: ___", "visual": {"kind": "angle", "degrees": 138, "length": 2}},
           {"type": "problem", "text": "Which of your eight angles are wider than a right angle?", "answer": "box", "box_width": 1.8},
           {"type": "problem", "text": "A ray crosses 35 on one scale. What does the other scale read at that spot?", "answer": "box"}
         ]
