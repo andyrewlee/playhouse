@@ -77,39 +77,30 @@
     "screens": [
       {"type": "show", "say": "To find the bigger amount, multiply. To find the smaller amount, or how many times, divide.", "show": [{"text": "bigger amount: multiply"}, {"text": "smaller amount or how many times: divide"}]},
       {
-        "type": "equation",
+        "type": "choose",
         "say": "A cat weighs 9 pounds. A dog weighs 5 times as much as the cat. How many pounds does the dog weigh?",
-        "a": 5,
-        "b": 9,
-        "op": "×",
-        "options": [14, 45, 54],
-        "answer": 45,
+        "options": [{"text": "14"}, {"text": "45"}, {"text": "54"}],
+        "answer": 1,
         "hints": [
           "Does the dog weigh more or less than the cat? Will you multiply or divide?",
           "The dog is 5 copies of the cat. Count by 9s, one count for each copy."
         ]
       },
       {
-        "type": "equation",
+        "type": "choose",
         "say": "A long rope is 48 feet. That is 6 times as long as a jump rope. How many feet long is the jump rope?",
-        "a": 48,
-        "b": 6,
-        "op": "÷",
-        "options": [8, 42, 54],
-        "answer": 8,
+        "options": [{"text": "8"}, {"text": "42"}, {"text": "54"}],
+        "answer": 0,
         "hints": [
           "Is 48 the long rope or the short one? Do you need the bigger or the smaller amount?",
           "Split 48 into 6 equal parts. What times 6 makes 48?"
         ]
       },
       {
-        "type": "equation",
+        "type": "choose",
         "say": "Sam has 63 stamps. Kit has 7 stamps. Sam has how many times as many stamps as Kit?",
-        "a": 63,
-        "b": 7,
-        "op": "÷",
-        "options": [9, 56, 70],
-        "answer": 9,
+        "options": [{"text": "9"}, {"text": "56"}, {"text": "70"}],
+        "answer": 0,
         "hints": [
           "How many copies of Kit's 7 stamps fit into Sam's 63?",
           "Count by 7s until you reach 63. How many counts did you make?"
@@ -136,13 +127,10 @@
         ]
       },
       {
-        "type": "equation",
+        "type": "choose",
         "say": "A toy car costs 6 dollars. A toy train costs 8 times as much as the car. How many dollars does the train cost?",
-        "a": 8,
-        "b": 6,
-        "op": "×",
-        "options": [14, 42, 48],
-        "answer": 48,
+        "options": [{"text": "14"}, {"text": "42"}, {"text": "48"}],
+        "answer": 2,
         "hints": [
           "Does the train cost more or less than the car? Multiply or divide?",
           "Find 8 copies of 6. Count by 6s eight times."

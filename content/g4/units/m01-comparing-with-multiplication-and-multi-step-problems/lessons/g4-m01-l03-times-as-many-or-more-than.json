@@ -85,26 +85,20 @@
         ]
       },
       {
-        "type": "equation",
+        "type": "choose",
         "say": "Ben has 8 marbles. Cal has 3 more marbles than Ben. How many marbles does Cal have?",
-        "a": 8,
-        "b": 3,
-        "op": "+",
-        "options": [5, 11, 24],
-        "answer": 11,
+        "options": [{"text": "5"}, {"text": "11"}, {"text": "24"}],
+        "answer": 1,
         "hints": [
           "Is this a times comparison or a more-than comparison?",
           "Cal has as many as Ben plus a few extra. Start at 8 and count on."
         ]
       },
       {
-        "type": "equation",
+        "type": "choose",
         "say": "Ben has 8 marbles. Ana has 3 times as many marbles as Ben. How many marbles does Ana have?",
-        "a": 3,
-        "b": 8,
-        "op": "×",
-        "options": [11, 24, 38],
-        "answer": 24,
+        "options": [{"text": "11"}, {"text": "24"}, {"text": "38"}],
+        "answer": 1,
         "hints": [
           "Is this a times comparison or a more-than comparison?",
           "Find 3 copies of Ben's marbles. Count by 8s three times."
@@ -138,26 +132,20 @@
         ]
       },
       {
-        "type": "equation",
+        "type": "choose",
         "say": "A puppy weighs 7 pounds. Its mother weighs 42 pounds. How many times as much does the mother weigh?",
-        "a": 42,
-        "b": 7,
-        "op": "÷",
-        "options": [6, 35, 49],
-        "answer": 6,
+        "options": [{"text": "6"}, {"text": "35"}, {"text": "49"}],
+        "answer": 0,
         "hints": [
           "The question asks how many times. Will you divide or subtract?",
           "How many 7s fit into 42? Count by 7s."
         ]
       },
       {
-        "type": "equation",
+        "type": "choose",
         "say": "A puppy weighs 7 pounds. Its mother weighs 42 pounds. How many more pounds does the mother weigh?",
-        "a": 42,
-        "b": 7,
-        "op": "-",
-        "options": [6, 35, 49],
-        "answer": 35,
+        "options": [{"text": "6"}, {"text": "35"}, {"text": "49"}],
+        "answer": 1,
         "hints": [
           "The question asks how many more. Will you divide or subtract?",
           "Find the difference: take the puppy's 7 pounds away from the mother's 42."

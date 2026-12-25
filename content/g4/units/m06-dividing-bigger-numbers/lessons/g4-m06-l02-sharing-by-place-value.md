@@ -94,7 +94,7 @@ Your child works the printed page. Disks are welcome. For problems 6 to 9, they 
 
 **Answer key:** 1. 24. 2. 31. 3. 16. 4. 17. 5. 16. 6. 184. 7. No, 107. Each bag gets 1 hundred; the 3 tens won't share into 5, so trade them: 35 ones, 7 each. The 0 shows no tens. 8. 248. 9. 64 (trade the 2 hundreds first: 25 tens). 10. 75 books.
 
-In the app game, the disks on screen share the same way. Keep the real disks out and have your child say "Can every cup get one more?" before each tap.
+The app game draws the number to share as hundreds, tens and ones blocks. Keep the real disks out and have your child say "Can every cup get one more?" before each tap.
 
 ## If your child needs more support
 

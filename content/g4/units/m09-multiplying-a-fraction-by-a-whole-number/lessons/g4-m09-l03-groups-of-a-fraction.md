@@ -87,7 +87,7 @@ Your child works the printed page, filling in both boxes for each problem. They 
 
 **Answer key:** 1. 4 × 1/5 = 4/5. 2. 6 × 1/3 = 6/3. 3. 8 × 1/4 = 8/4. 4. 9 × 1/10 = 9/10. 5. 10 × 1/6 = 10/6. 6. 12 × 1/8 = 12/8. 7. 12 × 1/12 = 12/12. 8. 4 × 2/6 (= 8/6). 9. Any two of 8 × 1/10, 4 × 2/10, 2 × 4/10 and 1 × 8/10. 10. 4 groups of 2 thirds is 8 thirds: 4 × 2/3 = 8 × 1/3 = 8/3, not 8/12.
 
-The app game shows groups as pictures. Before each answer, ask your child how many plates and how many pieces on each, just like the snack plates.
+The app game asks about groups in words and numbers. Before each answer, ask your child how many plates and how many pieces on each, just like the snack plates.
 
 ## If your child needs more support
 

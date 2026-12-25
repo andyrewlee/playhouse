@@ -88,7 +88,7 @@ Your child works the printed page. Keep the beans on the table so any problem ca
 
 **Answer key:** 1. 12 is 3 times as many as 4. 2. 12 is 4 times as many as 3. 3. 30 = 5 × 6. 4. 63 = 9 × 7. 5. 32 pages. 6. 42 eggs. 7. 8 crayons. 8. One bar of 9, and a long bar of 3 boxes of 9 labeled 27. 9. False: 40 is 8 times as many as 5 (and 5 times as many as 8). 10. 72 is 8 times as many as 9, and 72 is 9 times as many as 8.
 
-The app game for this lesson shows strips like the ones from Step 4. If a screen is tricky, your child can lay out bean rows to match it before tapping.
+The app game for this lesson uses words and numbers. If a screen is tricky, your child can lay out bean rows or draw strips like the ones from Step 4 before tapping.
 
 ## If your child needs more support
 

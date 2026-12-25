@@ -93,7 +93,7 @@ Your child works the printed page, writing each answer as an equation.
 
 **Answer key:** 1. 1/5. 2. 1/8 + 1/8 + 1/8 + 1/8. 3. Any two, such as 1/4 + 2/4 and 1/4 + 1/4 + 1/4. 4. 4/10. 5. 3/8. 6. Any three, such as 1/12 + 5/12, 2/12 + 4/12, 3/12 + 3/12. 7. 4/10. 8. Any, such as 1/6 + 1/6 + 3/6 or 2/6 + 2/6 + 1/6. 9. No: 3/4 + 3/4 is more than 1 whole, and 6/8 is less. The parts must be eighths, such as 3/8 + 3/8. 10. 3 ways: 1/6 + 3/6, 2/6 + 2/6, 3/6 + 1/6.
 
-After the page, the app game shows pieces to split on screen. Ask your child to say the equation out loud before each tap, the way they did with the carton.
+After the page, the app game asks for more ways to break a fraction apart. Ask your child to say the equation out loud before each tap, the way they did with the carton.
 
 ## If your child needs more support
 

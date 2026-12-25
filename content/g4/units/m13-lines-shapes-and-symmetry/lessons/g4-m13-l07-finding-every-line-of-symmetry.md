@@ -82,7 +82,7 @@ Your child works the printed page with thin paper and scissors handy, so any sha
 9. Keiko's garden stepping stone is a regular hexagon, with 6 equal sides and 6 equal angles. How many lines of symmetry does it have?
 10. Draw a shape that has exactly 1 line of symmetry and a shape that has none.
 
-**Answer key:** 1. 2 lines, one down the middle and one across the middle. 2. 4: down, across and both corner-to-corner lines. 3. 2. 4. None. 5. B, C, D or E. 6. 3. 7. 2, from corner to corner both ways. 8. None. 9. 6. 10. For example, a heart (1 line) and the letter F or a leaning parallelogram (none).
+**Answer key:** 1. 2 lines, one down the middle and one across the middle. 2. 4: down, across and both corner-to-corner lines. 3. 2. 4. None. 5. B, C, D, E or K. 6. 3. 7. 2, from corner to corner both ways. 8. None. 9. 6. 10. For example, a heart (1 line) and the letter F or a leaning parallelogram (none).
 
 The app game asks for every line, not just one. Before each answer, have your child name the folds on the checklist they tried.
 

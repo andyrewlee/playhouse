@@ -90,6 +90,7 @@
       {
         "type": "choose",
         "say": "Separate the pieces. What is 7/8 - 3/8?",
+        "look": { "model": { "kind": "fraction", "parts": 8, "shaded": 7 } },
         "options": [{"text": "4/16"}, {"text": "4/8"}, {"text": "10/8"}],
         "answer": 1,
         "hints": [

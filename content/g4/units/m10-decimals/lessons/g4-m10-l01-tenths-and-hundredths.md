@@ -90,7 +90,7 @@ Your child works the printed page with the coins and a small grid beside it. Pro
 
 **Answer key:** 1. 10. 2. 40. 3. 90. 4. 2. 5. 6. 6. 7/10 and 70/100. 7. 80 pennies; 8/10 = 80/100 of a dollar. 8. No: 3/10 is 3 columns (30 small squares, or 30 cents) and 3/100 is 3 small squares (3 cents). 9. 50/100 and 5/10. 10. 20/100 and 1/5 (1/5 = 2/10).
 
-The app game shades columns and squares on screen; before each tap, your child can build the same amount on the penny grid.
+The app game asks the same questions, mostly in numbers; before each tap, your child can build the same amount on the penny grid.
 
 ## If your child needs more support
 

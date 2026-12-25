@@ -80,6 +80,7 @@
       {
         "type": "equation",
         "say": "Share 84 equally into 4 groups. How many in each group?",
+        "look": { "model": { "kind": "base-ten", "hundreds": 0, "tens": 8, "ones": 4 } },
         "a": 84,
         "b": 4,
         "op": "÷",
@@ -93,6 +94,7 @@
       {
         "type": "equation",
         "say": "Share 72 equally into 3 groups. How many in each group?",
+        "look": { "model": { "kind": "base-ten", "hundreds": 0, "tens": 7, "ones": 2 } },
         "a": 72,
         "b": 3,
         "op": "÷",
@@ -116,6 +118,7 @@
       {
         "type": "equation",
         "say": "What is 456 ÷ 3?",
+        "look": { "model": { "kind": "base-ten", "hundreds": 4, "tens": 5, "ones": 6 } },
         "a": 456,
         "b": 3,
         "op": "÷",
@@ -143,6 +146,7 @@
       {
         "type": "equation",
         "say": "Share 312 equally into 4 groups. How many in each group?",
+        "look": { "model": { "kind": "base-ten", "hundreds": 3, "tens": 1, "ones": 2 } },
         "a": 312,
         "b": 4,
         "op": "÷",

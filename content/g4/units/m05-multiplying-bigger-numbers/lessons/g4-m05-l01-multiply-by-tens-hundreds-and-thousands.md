@@ -107,7 +107,7 @@ The app game for this lesson asks the same thing the cups did: before each tap, 
 ## If your child is ready for more
 
 - Find the missing factor: 6 × ___ = 3,000 (500) and ___ × 80 = 5,600 (70).
-- Find every way to make 1,200 as a one-digit number times a multiple of 100 (2 × 600, 3 × 400, 4 × 300, 6 × 200), and explain why 5 isn't on the list.
+- Find every way to make 1,200 as a one-digit number bigger than 1 times a multiple of 100 (2 × 600, 3 × 400, 4 × 300, 6 × 200), and explain why 5 isn't on the list.
 - Try 300 × 40 and 60 × 500, saying the unit of each factor first (12,000 and 30,000).
 
 ## Computer science twist

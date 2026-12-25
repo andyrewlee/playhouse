@@ -88,7 +88,7 @@ Your child works the printed page, estimating first and writing each answer with
 
 **Answer key:** 1. 3 3/4. 2. 4 5/6. 3. 6 9/10. 4. 2 (1 8/8). 5. 4 1/3 (3 4/3). 6. 3 2/5 (2 7/5). 7. 6 3/6 (5 9/6). 8. 7 4/12 (6 16/12). 9. 3 10/8 = 4 2/8; 11/8 + 23/8 = 34/8 = 4 2/8. 10. No: 1/2 + 1/2 = 2/2, a whole, so the sum is 4. Chen added the denominators.
 
-After the page, the app game gives mixed number sums to build. Ask "Can you make another whole?" before your child taps, just like on the clock.
+After the page, the app game gives more mixed numbers to add. Ask "Can you make another whole?" before your child taps, just like on the clock.
 
 ## If your child needs more support
 

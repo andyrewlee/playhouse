@@ -95,7 +95,7 @@ The app game asks the window-test question: would the halves land exactly on eac
 ## If your child is ready for more
 
 - Fold paper in half, then in half again, cut along the folded edges and predict how many lines of symmetry the opened shape will have before unfolding.
-- Ask: "Can you write a word that has a line of symmetry across the middle?" (Words made only of B, C, D, E, H, I, O and X, such as BOX or HIDE, in block capitals.)
+- Ask: "Can you write a word that has a line of symmetry across the middle?" (Words made only of B, C, D, E, H, I, K, O and X, such as BOX or HIDE, in block capitals.)
 - Your child designs a family logo with exactly one line of symmetry.
 
 ## Computer science twist

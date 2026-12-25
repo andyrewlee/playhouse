@@ -87,7 +87,7 @@ Your child works the printed page, writing the steps as an equation where there 
 
 **Answer key:** 1. 6/6. 2. 5/3. 3. 13/5. 4. 13/4. 5. 1 3/4. 6. 1 4/5. 7. 2 2/6. 8. 5/8; 21/8. 9. 8/3, so Sofia (2 1/3 = 7/3, and 8/3 = 2 2/3). 10. Pavel: 10/10 makes 1 whole and 3/10 are left over.
 
-After the page, the app game asks for the same renaming with pictures of wholes. If your child hesitates, hand them the quarters and paper dollars to build the amount first.
+After the page, the app game asks for the same renaming, in numbers. If your child hesitates, hand them the quarters and paper dollars to build the amount first.
 
 ## If your child needs more support
 

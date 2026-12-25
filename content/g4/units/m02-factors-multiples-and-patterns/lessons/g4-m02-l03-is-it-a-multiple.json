@@ -112,7 +112,7 @@
         "options": [{"numeral": 35}, {"numeral": 60}, {"numeral": 72}, {"numeral": 95}],
         "answer": 2,
         "hints": [
-          "Multiples of 5 always end in the same two digits. Which digits?",
+          "Every multiple of 5 ends in one of two digits. Which two?",
           "Look at the last digit of each number. Which one doesn't end in 0 or 5?"
         ]
       },

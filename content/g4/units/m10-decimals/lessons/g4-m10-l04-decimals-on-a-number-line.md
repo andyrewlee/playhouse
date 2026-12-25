@@ -83,7 +83,7 @@ Have a ruler on hand so every line your child adds has equal jumps. The floor ta
 
 **Answer key:** 1. A dot at the third tick mark. 2. A dot at the eighth tick mark. 3. 0.5. 4. A dot at the fifth small tick mark. 5. 0.62. 6. 55 centimeters. 7. 0.24 meter. 8. 0.09 is closer to 0. 9. Yes to both. 10. A dot at the third tick mark after 1.
 
-The app game drops dots on lines; your child can stand at the floor tape and find the same spot before tapping.
+The app game asks where decimals sit on a number line; your child can stand at the floor tape and find the same spot before tapping.
 
 ## If your child needs more support
 

@@ -90,7 +90,7 @@ Your child works the printed page, drawing an area model or an array for every p
 
 **Answer key:** 1. 13 (4 × 10 and 4 × 3). 2. 23. 3. 14 (6 × 10 and 6 × 4). 4. 53. 5. 28 tiles (7 × 20 = 140 and 7 × 8 = 56). 6. 73. 7. 104 notes (7 × 100 and 7 × 4). 8. 82 R2. 9. 38 feet (9 × 30 = 270 and 9 × 8 = 72). 10. Yes, 42 either way, for example 4 × 20, 4 × 20 and 4 × 2, or 4 × 30 and 4 × 12.
 
-The app game shows rectangles with a missing side. Have your child sketch the parts on scrap paper first and tap only once the top edge adds up.
+The app game describes rectangles with a missing side. Have your child sketch the rectangle and its parts on scrap paper first and tap only once the top edge adds up.
 
 ## If your child needs more support
 

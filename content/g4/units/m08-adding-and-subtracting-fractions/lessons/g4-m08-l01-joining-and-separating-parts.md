@@ -99,7 +99,7 @@ Your child works the printed page, building or sketching any problem first.
 
 **Answer key:** 1. 3/5. 2. 3/6. 3. 7/8. 4. 4/10. 5. 11/12. 6. 3/3 - 2/3 = 1/3. 7. 4/4, which is 1 whole. 8. 3/10 + 4/10 = 7/10 used; 10/10 - 7/10 = 3/10 left. 9. No: 2/5 + 2/5 = 4/5. A strip in fifths with 4 pieces shaded is most of the strip, but 4/10 is less than half. 10. 6/8 - 2/8 = 4/8.
 
-After the page, the app game asks the same join or separate questions with pieces on screen. Keep the paper corn bread beside the tablet so your child can build any one before tapping.
+After the page, the app game asks the same join or separate questions, some with a strip drawn on screen. Keep the paper corn bread beside the tablet so your child can build any one before tapping.
 
 ## If your child needs more support
 

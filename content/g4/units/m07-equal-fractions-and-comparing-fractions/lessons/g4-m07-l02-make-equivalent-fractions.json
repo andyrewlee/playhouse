@@ -139,7 +139,7 @@
       },
       {
         "type": "number-line",
-        "say": "1/2 = 2/4 = 3/6 = 4/8 and on. The denominators count by 2s. Which denominators are missing?",
+        "say": "Fractions equal to 1/2 have denominators that count by 2s: 2, then 4 and on. Which denominators are missing?",
         "from": 2,
         "to": 12,
         "step": 2,

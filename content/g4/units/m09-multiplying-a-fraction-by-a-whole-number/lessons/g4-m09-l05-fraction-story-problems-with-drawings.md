@@ -89,7 +89,7 @@ Your child works the printed page. For each story they draw a model in the work 
 
 **Answer key:** 1. 7 × 1/4 = 7/4 cans, between 1 and 2. 2. 4 × 3/5 = 12/5 meters, between 2 and 3. 3. 5 × 3/10 = 15/10 meters, between 1 and 2. 4. 6 × 3/4 = 18/4 hours, between 4 and 5. 5. 9 × 2/8 = 18/8 cups, between 2 and 3. 6. 4 × 5/6 = 20/6 liters, between 3 and 4. 7. 8 × 3/12 = 24/12 pizzas, which is exactly 2 pizzas. 8. Any story of 2 equal groups with 5/8 of something in each, solved as 10/8 with a unit, between 1 and 2.
 
-The app game has short stories with picture models. Before each answer, ask "What repeats, and how many times?"
+The app game has short stories to draw on scrap paper. Before each answer, ask "What repeats, and how many times?"
 
 ## If your child needs more support
 

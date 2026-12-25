@@ -148,7 +148,7 @@ The goal is exactly 500. On your turn, roll both dice. Take one die's number in 
 
 **You need:** 10 pennies, a ruler, paper and a pencil
 
-Stack 10 pennies and measure the tower. It is about 15 millimeters, a little over half an inch. Your child predicts and writes how tall 100 pennies would be, then 1,000, 10,000 and a million, multiplying by 10 each time (about 15 centimeters, 1.5 meters, 15 meters and 1.5 kilometers). Find something at home or nearby that matches each height: a cereal box, a grown-up, a four-story building. A million pennies stacked up would be roughly a mile high.
+Stack 10 pennies and measure the tower. It is about 15 millimeters, a little over half an inch. Your child predicts and writes how tall 100 pennies would be, then 1,000, 10,000, 100,000 and a million, multiplying by 10 each time (about 15 centimeters, 1.5 meters, 15 meters, 150 meters and 1.5 kilometers). Find something at home or nearby that matches each height: a cereal box, a grown-up, a four-story building. A million pennies stacked up would be roughly a mile high.
 
 ## Connect to life
 

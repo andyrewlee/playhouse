@@ -91,7 +91,7 @@ Your child works the printed page. Under each number line they write the two num
 
 **Answer key:** 1. 3,000 (between 3,000 and 4,000). 2. 7,000 (exactly halfway, so up). 3. 19,000. 4. 40,000 (before 40,500). 5. 100,000 (between 99,000 and 100,000). 6. 50,000. 7. 90,000. 8. 240,000 (exactly halfway between 230,000 and 240,000, so up). 9. 300,000 (before 305,000). 10. No. 74,500 is between 70,000 and 80,000, and it is before 75,000, so it rounds to 70,000. Round the number itself, only once.
 
-The app game shows numbers on lines like the one on the floor. Before each tap, have your child say the two ends and halfway out loud.
+The app game starts with a number line like the one on the floor, then asks your child to round without one. Before each tap, have your child say the two ends and halfway out loud.
 
 ## If your child needs more support
 
