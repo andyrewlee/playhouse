@@ -71,7 +71,7 @@
     "screens": [
       {
         "type": "show",
-        "say": "First, she eats porridge. Next, she sleeps. Last, the bears come home!",
+        "say": "First, Goldilocks eats porridge. Next, she sleeps. Last, the bears come home!",
         "hints": ["Watch again.", "Watch Goldilocks.", "First porridge, next bed, last bears."],
         "praise": "You watched the whole story in order.",
         "parentCard": "Point to each card on the table as it plays.",
@@ -79,7 +79,7 @@
       },
       {
         "type": "choose",
-        "say": "What happens first? Tap it.",
+        "say": "In Goldilocks, what happens first? Tap it.",
         "hints": [
           "Hmm, let's think again. What happens first?",
           "First she is hungry. What does she eat?",
@@ -110,7 +110,7 @@
       },
       {
         "type": "choose",
-        "say": "What happens last? Tap it.",
+        "say": "In Goldilocks, what happens last? Tap it.",
         "hints": [
           "Hmm, let's think again. What happens last?",
           "Who comes home at the end?",

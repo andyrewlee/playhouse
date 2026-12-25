@@ -56,10 +56,10 @@
     "screens": [
       {
         "type": "choose",
-        "say": "Who is the story about?",
+        "say": "Who planted the wheat and baked the bread?",
         "hints": [
           "Hmm, let's look again.",
-          "Who planted the wheat and baked bread?",
+          "Think of your book. Who did all the work alone?",
           "The Little Red Hen! Tap the hen."
         ],
         "praise": "You found the hen. The story is about her.",

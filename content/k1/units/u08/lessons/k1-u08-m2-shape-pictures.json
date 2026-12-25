@@ -90,6 +90,7 @@
       {
         "type": "choose",
         "say": "Which shape fits the rocket window?",
+        "look": {"picture": "rocket-outline"},
         "hints": [
           "Hmm, let's look again.",
           "The window is round. Which one is round?",
@@ -102,7 +103,7 @@
       },
       {
         "type": "choose",
-        "say": "This one is turned over. Which one is still a triangle?",
+        "say": "One shape is turned over. Which one is still a triangle?",
         "hints": [
           "Hmm, let's look again.",
           "A triangle has three points. Which one has points?",
