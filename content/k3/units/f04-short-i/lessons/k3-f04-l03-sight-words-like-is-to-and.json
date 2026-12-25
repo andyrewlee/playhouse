@@ -117,8 +117,8 @@
         "options": [{"text": "see"}, {"text": "like"}, {"text": "I"}],
         "answer": 1,
         "hints": [
-          "What is the first letter of each word?",
-          "Look for l at the start and e at the end."
+          "What sound do you hear first in like?",
+          "Look for l at the start, then the heart part, i and e."
         ]
       },
       {
@@ -128,8 +128,8 @@
         "options": [{"text": "it"}, {"text": "is"}, {"text": "in"}],
         "answer": 1,
         "hints": [
-          "What is the last letter of each word?",
-          "Look for i at the start and s at the end."
+          "What buzzes at the end of is?",
+          "Look for the heart letter: it looks like s but it buzzes."
         ]
       },
       {
@@ -139,8 +139,8 @@
         "options": [{"text": "the"}, {"text": "a"}, {"text": "to"}],
         "answer": 2,
         "hints": [
-          "What is the last letter of each word?",
-          "Look for t at the start and o at the end."
+          "Which letter has the heart in to?",
+          "Look for t at the start, then the heart letter o."
         ]
       },
       {
@@ -163,8 +163,8 @@
         "say": "Put the words in order: I like the pig.",
         "items": [{"letter": "I"}, {"text": "like"}, {"text": "the"}, {"text": "pig."}],
         "hints": [
-          "Which word starts with a capital letter?",
-          "Which word has the end mark, so it goes last?"
+          "Which word is the engine, with a capital letter?",
+          "Which word is the caboose, with the period?"
         ]
       },
       {
@@ -207,8 +207,8 @@
         "options": [{"text": "an"}, {"text": "and"}, {"text": "at"}],
         "answer": 1,
         "hints": [
-          "What is the last letter of each word?",
-          "Look for a at the start and d at the end."
+          "Does and have a tricky part, or does every letter say its sound?",
+          "Say all three sounds and listen for the very last one."
         ]
       },
       {
@@ -218,8 +218,8 @@
         "options": [{"text": "the"}, {"text": "to"}, {"text": "see"}],
         "answer": 0,
         "hints": [
-          "What is the first letter of each word?",
-          "Look for t at the start and e at the end."
+          "What does the team of t and h say with your tongue out?",
+          "Look for t and h together, then the heart letter e."
         ]
       },
       {

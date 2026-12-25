@@ -124,8 +124,8 @@
         "options": [{"text": "the"}, {"text": "a"}, {"text": "to"}],
         "answer": 2,
         "hints": [
-          "What is the last letter of each word?",
-          "Look for t at the start and o at the end."
+          "Which letter has the heart in to?",
+          "Look for t at the start, then the heart letter o."
         ]
       },
       {
@@ -135,8 +135,8 @@
         "options": [{"text": "an"}, {"text": "and"}, {"text": "at"}],
         "answer": 1,
         "hints": [
-          "What is the last letter of each word?",
-          "Look for a at the start and d at the end."
+          "Does and have a tricky part, or does every letter say its sound?",
+          "Say all three sounds and listen for the very last one."
         ]
       },
       {
@@ -169,8 +169,8 @@
         "say": "Put the words in order. The capital letter goes first.",
         "items": [{"letter": "I"}, {"text": "see"}, {"letter": "a"}, {"text": "pig."}],
         "hints": [
-          "Which word starts with a capital letter?",
-          "Which word has the end mark, so it goes last?"
+          "Which word is the boss at the front of the line?",
+          "Which word has the dot that means you're done?"
         ]
       },
       {
@@ -178,8 +178,8 @@
         "say": "Put the words in order. The capital letter goes first.",
         "items": [{"text": "The"}, {"text": "cat"}, {"text": "is"}, {"text": "big."}],
         "hints": [
-          "Which word starts with a capital letter?",
-          "Which word has the end mark, so it goes last?"
+          "Which word is the boss at the front of the line?",
+          "Which word has the dot that means you're done?"
         ]
       },
       {

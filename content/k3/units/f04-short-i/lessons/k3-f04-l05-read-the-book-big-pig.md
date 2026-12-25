@@ -25,7 +25,7 @@ Five minutes. Print, fold and staple the Big Pig mini-book and read it once your
 - **Warm-up:** Show pig, dig, pit, nap, Pat, Nat and the snap words. If your child reads them easily, go straight to the book. If they get stuck, spend longer on the story words in Step 3.
 - **Ask, don't tell:** "What do you think Big Pig will do with that pit?" "Why do you think Pat and Big Pig took a nap there?" Then a mistake to catch: Teddy reads "Big Pig did dig a pit" as "Big Pig did dig a pot." Is Teddy right? Which letter shows it?
 - **If your child is stuck:** Point under the word: "Say each sound." Then "Now slide them together. Does it make sense in the story?" Show them, then let them do the next one themselves.
-- **When they get it right:** "How do you know Big Pig dug a pit? Show me the page." Then try it somewhere new: "Tell Grandma the story on the phone: first, next, last."
+- **When they get it right:** "How do you know Big Pig dug a pit? Show me the page." Then try it somewhere new: "Tell the story on the phone to someone who isn't home: first, next, last."
 - **Come back to it:** Two days later at bedtime, ask your child to read their favorite page of Big Pig and tell you why they like it.
 
 ## Day 1: Teach, step by step (about 15 minutes)
