@@ -98,8 +98,8 @@
         "options": [{"picture": "fin"}, {"picture": "fish"}, {"picture": "dish"}],
         "answer": 1,
         "hints": [
-          "Find the letter team first. What one sound do those two letters make?",
-          "Now slide the rest of the sounds after it. Which picture is it?"
+          "What one sound do the two letters in the team make?",
+          "Can you slide all the sounds together?"
         ]
       },
       {
@@ -109,8 +109,8 @@
         "options": [{"picture": "fish"}, {"picture": "dish"}, {"picture": "dig"}],
         "answer": 1,
         "hints": [
-          "Find the letter team first. What one sound do those two letters make?",
-          "Now slide the rest of the sounds after it. Which picture is it?"
+          "What one sound do the two letters in the team make?",
+          "Can you slide all the sounds together?"
         ]
       },
       {
@@ -151,7 +151,7 @@
           {"text": "chips", "bin": 1}
         ],
         "hints": [
-          "Look at the end of the word. Is there an s?",
+          "Is there an s at the end?",
           "Does an s at the end mean one, or more than one?"
         ]
       },

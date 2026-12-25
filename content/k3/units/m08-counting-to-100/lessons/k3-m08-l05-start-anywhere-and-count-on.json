@@ -118,8 +118,8 @@
         "missing": [10],
         "options": [9, 10, 11],
         "hints": [
-          "Put your finger on 7. Don't count 7 again. Hop forward one space at a time. How many hops will you make?",
-          "Say each number you land on, and put up one finger for each hop. Which number are you on after 3 hops?"
+          "Put your finger on 7: where does your first hop land?",
+          "Can you hop forward 3 times and count each hop?"
         ]
       },
       {
@@ -130,8 +130,8 @@
         "missing": [16],
         "options": [15, 16, 17],
         "hints": [
-          "Put your finger on 12. Don't count 12 again. Hop forward one space at a time. How many hops will you make?",
-          "Say each number you land on, and put up one finger for each hop. Which number are you on after 4 hops?"
+          "Put your finger on 12: where does your first hop land?",
+          "Can you hop forward 4 times and count each hop?"
         ]
       },
       {
@@ -142,8 +142,8 @@
         "missing": [31],
         "options": [30, 31, 32],
         "hints": [
-          "Put your finger on 28. Don't count 28 again. Hop forward one space at a time. How many hops will you make?",
-          "Say each number you land on, and put up one finger for each hop. Which number are you on after 3 hops?"
+          "Put your finger on 28: where does your first hop land?",
+          "Can you hop forward 3 times and count each hop?"
         ]
       },
       {
@@ -154,8 +154,8 @@
         "missing": [61],
         "options": [60, 61, 62],
         "hints": [
-          "Put your finger on 56. Don't count 56 again. Hop forward one space at a time. How many hops will you make?",
-          "Say each number you land on, and put up one finger for each hop. Which number are you on after 5 hops?"
+          "Put your finger on 56: where does your first hop land?",
+          "Can you hop forward 5 times and count each hop?"
         ]
       },
       {
@@ -166,8 +166,8 @@
         "missing": [17],
         "options": [16, 17, 18],
         "hints": [
-          "Point to each number and count along out loud. What do you say in the gap?",
-          "What comes just after 16? Say 16, then the next number."
+          "Can you point to each number and count along?",
+          "What number comes just after 16?"
         ]
       },
       {
@@ -178,8 +178,8 @@
         "missing": [35],
         "options": [34, 35, 36],
         "hints": [
-          "Point to each number and count along out loud. What do you say in the gap?",
-          "What comes just after 34? Say 34, then the next number."
+          "Can you point to each number and count along?",
+          "What number comes just after 34?"
         ]
       },
       {
@@ -190,8 +190,8 @@
         "missing": [60],
         "options": [59, 60, 61],
         "hints": [
-          "Point to each number and count along out loud. What do you say in the gap?",
-          "What comes just after 59? Say 59, then the next number."
+          "Can you point to each number and count along?",
+          "What number comes just after 59?"
         ]
       },
       {
@@ -202,8 +202,8 @@
         "missing": [88],
         "options": [87, 88, 89],
         "hints": [
-          "Point to each number and count along out loud. What do you say in the gap?",
-          "What comes just after 87? Say 87, then the next number."
+          "Can you point to each number and count along?",
+          "What number comes just after 87?"
         ]
       },
       {
@@ -216,8 +216,8 @@
         "answer": 8,
         "picture": "apple",
         "hints": [
-          "Count the pictures. How many are in the first group? Hold up 6 fingers.",
-          "Now put up 2 more and count on from 6. How many fingers are up?"
+          "How many are in the first group?",
+          "Can you hold up 6 fingers, then put up 2 more?"
         ]
       },
       {
@@ -230,8 +230,8 @@
         "answer": 12,
         "picture": "bird",
         "hints": [
-          "There are 9 already, so say nine. Put up one finger for each new bird. What do you say after nine?",
-          "Stop when 3 fingers are up. What number did you say on the last one?"
+          "How many birds are there already?",
+          "Can you start at nine and put up 3 fingers, one for each new bird?"
         ]
       },
       {
@@ -244,8 +244,8 @@
         "answer": 14,
         "picture": "frog",
         "hints": [
-          "Picture a full ten frame. That is 10. How many extras are there?",
-          "Start at ten and count on, one number for each extra. Where do you stop?"
+          "How many are there after the ten?",
+          "Can you start at ten and count on, one number for each extra?"
         ]
       },
       {

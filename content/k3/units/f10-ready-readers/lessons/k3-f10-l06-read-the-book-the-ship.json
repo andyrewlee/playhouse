@@ -113,8 +113,8 @@
         "options": [{"text": "here"}, {"text": "what"}, {"text": "we"}, {"text": "where"}],
         "answer": 3,
         "hints": [
-          "Look at the first letter of each word. where starts with w. Which words start with w?",
-          "Now check every letter, one at a time: w, h, e, r, e. Which word has all of them?"
+          "What is the first letter of each word?",
+          "Which one starts with w, ends with e and has 5 letters?"
         ]
       },
       {
@@ -124,8 +124,8 @@
         "options": [{"text": "go"}, {"text": "to"}, {"text": "down"}, {"text": "do"}],
         "answer": 3,
         "hints": [
-          "Look at the first letter of each word. do starts with d. Which words start with d?",
-          "Now look at the last letter. do ends with o. Which word ends that way too?"
+          "What is the first letter of each word?",
+          "Can you look for d at the start and o at the end?"
         ]
       },
       {
@@ -191,7 +191,7 @@
         ],
         "hints": [
           "What happened at the very start?",
-          "What happened at the very end? Put that last, then fill in the middle."
+          "What happened at the very end?"
         ]
       },
       {
@@ -204,7 +204,7 @@
         ],
         "hints": [
           "What happened at the very start?",
-          "What happened at the very end? Put that last, then fill in the middle."
+          "What happened at the very end?"
         ]
       },
       {
@@ -217,7 +217,7 @@
         ],
         "hints": [
           "What happened at the very start?",
-          "What happened at the very end? Put that last, then fill in the middle."
+          "What happened at the very end?"
         ]
       },
       {
@@ -226,8 +226,8 @@
         "options": [{"picture": "cat"}, {"picture": "dog"}, {"picture": "pig"}],
         "answer": 0,
         "hints": [
-          "Think back to the book. What happened in that part?",
-          "Find that page and read it again. What does it say?"
+          "What happened in that part of the book?",
+          "Can you find that page and read it again?"
         ]
       },
       {
@@ -236,8 +236,8 @@
         "options": [{"picture": "box"}, {"picture": "bed"}, {"picture": "hat"}],
         "answer": 0,
         "hints": [
-          "Think back to the book. What happened in that part?",
-          "Find that page and read it again. What does it say?"
+          "What happened in that part of the book?",
+          "Can you find that page and read it again?"
         ]
       },
       {
@@ -246,8 +246,8 @@
         "options": [{"picture": "shoe"}, {"picture": "cake"}, {"picture": "fish"}],
         "answer": 2,
         "hints": [
-          "Think back to the book. What happened in that part?",
-          "Find that page and read it again. What does it say?"
+          "What happened in that part of the book?",
+          "Can you find that page and read it again?"
         ]
       },
       {

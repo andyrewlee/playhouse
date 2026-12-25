@@ -99,8 +99,8 @@
         "answer": 3,
         "arrangement": "scatter",
         "hints": [
-          "Touch each one once. Count the ones on this side first. How many so far?",
-          "Now count the rest, one touch for each. What number did you say on the last one?"
+          "Where will you start counting?",
+          "Can you touch each one once, starting on one side?"
         ]
       },
       {
@@ -113,8 +113,8 @@
         "answer": 0,
         "arrangement": "scatter",
         "hints": [
-          "Look under the basket. Did even one apple come out?",
-          "When there are none at all, what number do we say?"
+          "Did even one apple come out?",
+          "What number means none?"
         ]
       },
       {
@@ -127,8 +127,8 @@
         "answer": 1,
         "arrangement": "line",
         "hints": [
-          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
-          "Count again slowly and stop on the last one. What number did you say on the last one?"
+          "Can you touch each one once as you count?",
+          "Can you start at the first one and stop at the last one?"
         ]
       },
       {
@@ -141,8 +141,8 @@
         "answer": 0,
         "arrangement": "line",
         "hints": [
-          "Look under the basket. Did even one fish come out?",
-          "When there are none at all, what number do we say?"
+          "Did even one fish come out?",
+          "What number means none?"
         ]
       },
       {
@@ -155,8 +155,8 @@
         "answer": 5,
         "arrangement": "dice",
         "hints": [
-          "Look at the four corners first. How many stars are in the corners?",
-          "There is one more in the middle. What number comes after 4?"
+          "How many stars are in the corners?",
+          "Can you count the corners, then count on one more in the middle?"
         ]
       },
       {
@@ -167,8 +167,8 @@
         "missing": [0],
         "options": [0, 1, 2],
         "hints": [
-          "These numbers go down, like a rocket countdown. Say them out loud. What do you say in the gap?",
-          "Count down from 1. What do you say next?"
+          "Are the numbers going up or down?",
+          "Count down from 1: what do you say next?"
         ]
       },
       {
@@ -179,8 +179,8 @@
         "missing": [3],
         "options": [2, 3, 4],
         "hints": [
-          "These numbers go down, like a rocket countdown. Say them out loud. What do you say in the gap?",
-          "Count down from 4. What do you say next?"
+          "Are the numbers going up or down?",
+          "Count down from 4: what do you say next?"
         ]
       },
       {
@@ -191,8 +191,8 @@
         "missing": [2],
         "options": [1, 2, 3],
         "hints": [
-          "Point to each number and count along out loud. What do you say in the gap?",
-          "What comes just after 1? Say 1, then the next number."
+          "Can you point to each number and count along?",
+          "What number comes just after 1?"
         ]
       },
       {
@@ -203,8 +203,8 @@
         "missing": [0],
         "options": [0, 1, 2],
         "hints": [
-          "Read the numbers out loud. What number comes just before them?",
-          "Count up to 1. What did you say just before 1?"
+          "What number comes just before 1?",
+          "Can you count up out loud and stop just before 1?"
         ]
       },
       {
@@ -213,8 +213,8 @@
         "options": [{"numeral": 0}, {"numeral": 1}, {"numeral": 5}],
         "answer": 0,
         "hints": [
-          "Think about the real thing. Are there any at all?",
-          "If there are none, what number do we say?"
+          "Is there even one elephant in your bed?",
+          "What number means none?"
         ]
       },
       {
@@ -223,8 +223,8 @@
         "options": [{"numeral": 2}, {"numeral": 0}, {"numeral": 1}],
         "answer": 1,
         "hints": [
-          "Hold up 2 fingers for the cookies. Fold one down for each cookie you eat. How many fingers are still up?",
-          "If there are none left, what number do we say?"
+          "Hold up 2 fingers: how many do you fold down?",
+          "What number means none?"
         ]
       },
       {
@@ -233,8 +233,8 @@
         "options": [{"numeral": 0}, {"numeral": 2}, {"numeral": 1}],
         "answer": 2,
         "hints": [
-          "Touch your nose. Can you find another one?",
-          "Count noses as you touch them. What number do you stop on?"
+          "Can you touch your nose and count?",
+          "Is there another one to count?"
         ]
       },
       {

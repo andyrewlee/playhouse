@@ -121,8 +121,8 @@
         "answer": 0,
         "phoneme": "a",
         "hints": [
-          "Say each picture name slowly. What sound do you hear first?",
-          "Say the sound again, then say each picture name. Which one starts the same way?"
+          "What sound does each picture name start with?",
+          "Can you say the sound again, then say each picture name?"
         ]
       },
       {
@@ -132,8 +132,8 @@
         "answer": 1,
         "phoneme": "e",
         "hints": [
-          "Say each picture name slowly. What sound do you hear first?",
-          "Say the sound again, then say each picture name. Which one starts the same way?"
+          "What sound does each picture name start with?",
+          "Can you say the sound again, then say each picture name?"
         ]
       },
       {
@@ -142,8 +142,8 @@
         "options": [{"picture": "hat"}, {"picture": "dog"}, {"picture": "sun"}],
         "answer": 0,
         "hints": [
-          "Say cat. Now say each picture name. Which one sounds like cat at the end?",
-          "Listen to the end of cat: -at. Which picture ends with -at too?"
+          "Which picture name sounds like cat at the end?",
+          "Can you listen for -at at the end?"
         ]
       },
       {
@@ -152,8 +152,8 @@
         "options": [{"picture": "fish"}, {"picture": "frog"}, {"picture": "bee"}],
         "answer": 1,
         "hints": [
-          "Say log. Now say each picture name. Which one sounds like log at the end?",
-          "Listen to the end of log: -og. Which picture ends with -og too?"
+          "Which picture name sounds like log at the end?",
+          "Can you listen for -og at the end?"
         ]
       },
       {
@@ -162,8 +162,8 @@
         "options": [{"picture": "goat"}, {"picture": "cake"}, {"picture": "ball"}],
         "answer": 0,
         "hints": [
-          "Say boat. Now say each picture name. Which one sounds like boat at the end?",
-          "Listen to the end of boat: -oat. Which picture ends with -oat too?"
+          "Which picture name sounds like boat at the end?",
+          "Can you listen for -oat at the end?"
         ]
       },
       {
@@ -172,8 +172,8 @@
         "options": [{"picture": "cup"}, {"picture": "fox"}, {"picture": "tree"}],
         "answer": 2,
         "hints": [
-          "Say bee. Now say each picture name. Which one sounds like bee at the end?",
-          "Listen to the end of bee: -ee. Which picture ends with -ee too?"
+          "Which picture name sounds like bee at the end?",
+          "Can you listen for -ee at the end?"
         ]
       },
       {
@@ -182,8 +182,8 @@
         "options": [{"picture": "snake"}, {"picture": "sock"}, {"picture": "moon"}],
         "answer": 0,
         "hints": [
-          "Say cake. Now say each picture name. Which one sounds like cake at the end?",
-          "Listen to the end of cake: -ake. Which picture ends with -ake too?"
+          "Which picture name sounds like cake at the end?",
+          "Can you listen for -ake at the end?"
         ]
       },
       {
@@ -192,8 +192,8 @@
         "options": [{"picture": "box"}, {"picture": "shell"}, {"picture": "hen"}],
         "answer": 1,
         "hints": [
-          "Say bell. Now say each picture name. Which one sounds like bell at the end?",
-          "Listen to the end of bell: -ell. Which picture ends with -ell too?"
+          "Which picture name sounds like bell at the end?",
+          "Can you listen for -ell at the end?"
         ]
       },
       {
@@ -210,8 +210,8 @@
         "options": [{"picture": "hill"}, {"picture": "bell"}, {"picture": "cat"}],
         "answer": 0,
         "hints": [
-          "Say it with me: Jack and Jill went up the... Which word rhymes with Jill?",
-          "Listen to the end of Jill: -ill. Which picture ends with -ill?"
+          "What word rhymes with Jill?",
+          "Can you listen for -ill at the end?"
         ]
       },
       {
@@ -222,7 +222,7 @@
         "answer": 1,
         "hints": [
           "Which word rhymes with frog?",
-          "Listen to the end of frog: -og. Which picture ends with -og?"
+          "Can you listen for -og at the end?"
         ]
       },
       {
@@ -232,8 +232,8 @@
         "options": [{"picture": "car"}, {"picture": "cake"}, {"picture": "star"}],
         "answer": 2,
         "hints": [
-          "Sing it with me. What shines in the sky at night?",
-          "Car rhymes too, but does a car shine in the sky? Which one is in the song?"
+          "Can you sing it with me?",
+          "What shines in the sky at night?"
         ]
       },
       {
@@ -248,8 +248,8 @@
           {"picture": "rat", "bin": 0}
         ],
         "hints": [
-          "Say the picture name. Now say cat and dog. Which one sounds the same at the end?",
-          "Listen to the endings: -at and -og. Which ending does the picture have?"
+          "Which one sounds the same at the end, cat or dog?",
+          "Can you listen for -at or -og at the end?"
         ]
       },
       {
@@ -264,8 +264,8 @@
           {"picture": "lock", "bin": 0}
         ],
         "hints": [
-          "Say the picture name. Now say sock and hen. Which one sounds the same at the end?",
-          "Listen to the endings: -ock and -en. Which ending does the picture have?"
+          "Which one sounds the same at the end, sock or hen?",
+          "Can you listen for -ock or -en at the end?"
         ]
       },
       {
@@ -278,8 +278,8 @@
           {"picture": "lake", "bin": 1}
         ],
         "hints": [
-          "Say the picture name. Now say box and cake. Which one sounds the same at the end?",
-          "Listen to the endings: -ox and -ake. Which ending does the picture have?"
+          "Which one sounds the same at the end, box or cake?",
+          "Can you listen for -ox or -ake at the end?"
         ]
       },
       {

@@ -120,8 +120,8 @@
         "options": [{"picture": "leg"}, {"picture": "log"}, {"picture": "lid"}],
         "answer": 1,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -131,8 +131,8 @@
         "options": [{"picture": "pot"}, {"picture": "pan"}, {"picture": "pin"}],
         "answer": 0,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -141,8 +141,8 @@
         "options": [{"picture": "hat"}, {"picture": "hot"}],
         "answer": 1,
         "hints": [
-          "Listen to the word again. What vowel sound is in the middle?",
-          "Say each picture name. Which one has that middle sound?"
+          "What sound is in the middle of the word?",
+          "Can you say each picture name and listen to the middle?"
         ]
       },
       {
@@ -151,8 +151,8 @@
         "options": [{"picture": "mop"}, {"picture": "map"}],
         "answer": 0,
         "hints": [
-          "Listen to the word again. What vowel sound is in the middle?",
-          "Say each picture name. Which one has that middle sound?"
+          "What sound is in the middle of the word?",
+          "Can you say each picture name and listen to the middle?"
         ]
       },
       {
@@ -161,8 +161,8 @@
         "options": [{"picture": "pin"}, {"picture": "pan"}, {"picture": "pot"}],
         "answer": 1,
         "hints": [
-          "Listen to the word again. What vowel sound is in the middle?",
-          "Say each picture name. Which one has that middle sound?"
+          "What sound is in the middle of the word?",
+          "Can you say each picture name and listen to the middle?"
         ]
       },
       {
@@ -171,8 +171,8 @@
         "word": "top",
         "letters": ["t", "o", "p", "a", "i"],
         "hints": [
-          "Say top slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of top? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in top?",
+          "What sound is in the middle of top, and what sound is last?"
         ]
       },
       {
@@ -181,8 +181,8 @@
         "word": "pin",
         "letters": ["p", "i", "n", "a", "o"],
         "hints": [
-          "Say pin slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of pin? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in pin?",
+          "What sound is in the middle of pin, and what sound is last?"
         ]
       },
       {
@@ -191,8 +191,8 @@
         "word": "hat",
         "letters": ["h", "a", "t", "i", "o"],
         "hints": [
-          "Say hat slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of hat? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in hat?",
+          "What sound is in the middle of hat, and what sound is last?"
         ]
       },
       {
@@ -201,8 +201,8 @@
         "word": "log",
         "letters": ["l", "o", "g", "a", "i"],
         "hints": [
-          "Say log slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of log? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in log?",
+          "What sound is in the middle of log, and what sound is last?"
         ]
       },
       {
@@ -212,8 +212,8 @@
         "wrong": 1,
         "fix": {"letter": "o"},
         "hints": [
-          "Say hot slowly. What sound is in the middle?",
-          "Which vowel says /o/? Is that the one the robot used?"
+          "What sound is in the middle of hot?",
+          "Is that the letter the robot used?"
         ]
       },
       {
@@ -223,8 +223,8 @@
         "wrong": 1,
         "fix": {"letter": "i"},
         "hints": [
-          "Say tip slowly. What sound is in the middle?",
-          "Which vowel says /i/? Is that the one the robot used?"
+          "What sound is in the middle of tip?",
+          "Is that the letter the robot used?"
         ]
       },
       {
@@ -234,8 +234,8 @@
         "options": [{"picture": "map"}, {"picture": "mop"}, {"picture": "mug"}],
         "answer": 0,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -245,8 +245,8 @@
         "options": [{"picture": "map"}, {"picture": "mug"}, {"picture": "mop"}],
         "answer": 2,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -256,8 +256,8 @@
         "options": [{"picture": "pot"}, {"picture": "pan"}, {"picture": "pin"}],
         "answer": 0,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -273,8 +273,8 @@
           {"text": "top", "bin": 2}
         ],
         "hints": [
-          "Find the vowel in the word. Which letter is it?",
-          "Say the word. Does its middle sound match that vowel?"
+          "Which letter is the vowel?",
+          "Can you say the word and listen to the middle?"
         ]
       },
       {
@@ -284,8 +284,8 @@
         "options": [{"picture": "hot"}, {"picture": "hat"}, {"picture": "hut"}],
         "answer": 1,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -295,8 +295,8 @@
         "options": [{"picture": "dig"}, {"picture": "bag"}, {"picture": "dog"}],
         "answer": 2,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {

@@ -111,8 +111,8 @@
         "options": [{"picture": "feather"}, {"picture": "rock"}],
         "answer": 1,
         "hints": [
-          "Picture holding each thing in your hands. Which one pulls your hand down?",
-          "Which would be harder to lift or carry?"
+          "Which one pulls your hand down?",
+          "Which one is harder to lift?"
         ]
       },
       {
@@ -121,8 +121,8 @@
         "options": [{"picture": "elephant"}, {"picture": "mouse"}],
         "answer": 1,
         "hints": [
-          "Lighter means not as heavy. Which one could you lift?",
-          "Picture holding each one. Which one would hardly push your hand down?"
+          "Which one could you lift?",
+          "Which one is not as heavy?"
         ]
       },
       {
@@ -131,7 +131,7 @@
         "options": [{"picture": "cup"}, {"picture": "tub"}],
         "answer": 1,
         "hints": [
-          "Picture filling each one with water. Which one takes longer to fill?",
+          "Which one takes longer to fill?",
           "Which one is big enough to sit in?"
         ]
       },
@@ -141,7 +141,7 @@
         "options": [{"picture": "spoon"}, {"picture": "bucket"}],
         "answer": 0,
         "hints": [
-          "Picture filling each one with water. Which one is full first?",
+          "Which one is full first?",
           "Which one holds only a sip?"
         ]
       },
@@ -151,8 +151,8 @@
         "options": [{"picture": "balloon"}, {"picture": "watermelon"}],
         "answer": 1,
         "hints": [
-          "Picture holding each thing in your hands. Which one pulls your hand down?",
-          "Which would be harder to lift or carry?"
+          "Which one pulls your hand down?",
+          "Which one is harder to lift?"
         ]
       },
       {
@@ -161,8 +161,8 @@
         "options": [{"text": "The side that goes down"}, {"text": "The side that goes up"}],
         "answer": 0,
         "hints": [
-          "Hold something heavy in one hand. Does that hand want to go up or down?",
-          "The heavier thing pulls its side the same way. Which side is that?"
+          "Hold something heavy: which way does your hand want to go?",
+          "Which way does the heavier thing pull its side?"
         ]
       },
       {
@@ -175,8 +175,8 @@
         ],
         "answer": 1,
         "hints": [
-          "All the water from the cup is in the jar now. Is there still room in the jar?",
-          "The one with room left can hold more. Which one is it?"
+          "Is there still room in the jar?",
+          "Which one could hold even more water now?"
         ]
       },
       {
@@ -189,7 +189,7 @@
         ],
         "answer": 2,
         "hints": [
-          "Can you tell how heavy something is just by looking?",
+          "Can you tell how heavy a thing is just by looking?",
           "What could you do with your hands to find out?"
         ]
       },
@@ -204,8 +204,8 @@
           {"picture": "leaf", "bin": 1}
         ],
         "hints": [
-          "Picture holding a shoe in one hand and the thing in the other. Which pulls down more?",
-          "Could you lift the thing as easily as a shoe?"
+          "Which pulls your hand down more, this or a shoe?",
+          "Could you lift it as easily as a shoe?"
         ]
       },
       {
@@ -219,8 +219,8 @@
           {"picture": "coin", "bin": 1}
         ],
         "hints": [
-          "Picture holding a shoe in one hand and the thing in the other. Which pulls down more?",
-          "Could you lift the thing as easily as a shoe?"
+          "Which pulls your hand down more, this or a shoe?",
+          "Could you lift it as easily as a shoe?"
         ]
       },
       {
@@ -234,8 +234,8 @@
           {"picture": "key", "bin": 1}
         ],
         "hints": [
-          "Picture holding a shoe in one hand and the thing in the other. Which pulls down more?",
-          "Could you lift the thing as easily as a shoe?"
+          "Which pulls your hand down more, this or a shoe?",
+          "Could you lift it as easily as a shoe?"
         ]
       },
       {

@@ -119,8 +119,8 @@
         "options": [{"picture": "hat"}, {"picture": "dog"}, {"picture": "sun"}],
         "answer": 0,
         "hints": [
-          "Say cat. Now say each picture name. Which one sounds like cat at the end?",
-          "Listen to the end of cat: -at. Which picture ends with -at too?"
+          "Which picture name sounds like cat at the end?",
+          "Can you listen for -at at the end?"
         ]
       },
       {
@@ -129,8 +129,8 @@
         "options": [{"picture": "fish"}, {"picture": "frog"}, {"picture": "bee"}],
         "answer": 1,
         "hints": [
-          "Say log. Now say each picture name. Which one sounds like log at the end?",
-          "Listen to the end of log: -og. Which picture ends with -og too?"
+          "Which picture name sounds like log at the end?",
+          "Can you listen for -og at the end?"
         ]
       },
       {
@@ -144,8 +144,8 @@
         "options": [{"numeral": 1}, {"numeral": 2}, {"numeral": 3}],
         "answer": 1,
         "hints": [
-          "Put your hand under your chin and say the word. How many times does your chin drop?",
-          "Clap it slowly with me, one clap for each part. How many?"
+          "How many times does your chin drop when you say it?",
+          "Can you clap it slowly, one clap for each part?"
         ]
       },
       {
@@ -159,8 +159,8 @@
         "options": [{"numeral": 1}, {"numeral": 2}, {"numeral": 3}],
         "answer": 0,
         "hints": [
-          "Put your hand under your chin and say the word. How many times does your chin drop?",
-          "Clap it slowly with me, one clap for each part. How many?"
+          "How many times does your chin drop when you say it?",
+          "Can you clap it slowly, one clap for each part?"
         ]
       },
       {
@@ -174,8 +174,8 @@
         "options": [{"numeral": 1}, {"numeral": 2}, {"numeral": 3}],
         "answer": 2,
         "hints": [
-          "Put your hand under your chin and say the word. How many times does your chin drop?",
-          "Clap it slowly with me, one clap for each part. How many?"
+          "How many times does your chin drop when you say it?",
+          "Can you clap it slowly, one clap for each part?"
         ]
       },
       {
@@ -184,8 +184,8 @@
         "options": [{"picture": "robot"}, {"picture": "rabbit"}, {"picture": "rocket"}],
         "answer": 1,
         "hints": [
-          "Say the parts again, closer together. What do you hear?",
-          "Now say them fast, with no stops. Which picture is it?"
+          "What do you hear when you say the parts closer together?",
+          "Can you say the parts fast, with no stops?"
         ]
       },
       {
@@ -194,8 +194,8 @@
         "options": [{"picture": "penguin"}, {"picture": "pencil"}, {"picture": "pizza"}],
         "answer": 1,
         "hints": [
-          "Say the parts again, closer together. What do you hear?",
-          "Now say them fast, with no stops. Which picture is it?"
+          "What do you hear when you say the parts closer together?",
+          "Can you say the parts fast, with no stops?"
         ]
       },
       {
@@ -204,8 +204,8 @@
         "options": [{"picture": "banana"}, {"picture": "basket"}, {"picture": "balloon"}],
         "answer": 0,
         "hints": [
-          "Say the parts again, closer together. What do you hear?",
-          "Now say them fast, with no stops. Which picture is it?"
+          "What do you hear when you say the parts closer together?",
+          "Can you say the parts fast, with no stops?"
         ]
       },
       {
@@ -214,8 +214,8 @@
         "options": [{"picture": "unicorn"}, {"picture": "umbrella"}, {"picture": "octopus"}],
         "answer": 1,
         "hints": [
-          "Say the parts again, closer together. What do you hear?",
-          "Now say them fast, with no stops. Which picture is it?"
+          "What do you hear when you say the parts closer together?",
+          "Can you say the parts fast, with no stops?"
         ]
       },
       {
@@ -224,8 +224,8 @@
         "options": [{"picture": "window"}, {"picture": "watermelon"}, {"picture": "worm"}],
         "answer": 1,
         "hints": [
-          "Say the parts again, closer together. What do you hear?",
-          "Now say them fast, with no stops. Which picture is it?"
+          "What do you hear when you say the parts closer together?",
+          "Can you say the parts fast, with no stops?"
         ]
       },
       {
@@ -241,8 +241,8 @@
           {"picture": "butterfly", "bin": 2}
         ],
         "hints": [
-          "Say the picture name and clap it. How many claps?",
-          "Put your hand under your chin and say it again. How many times does your chin drop?"
+          "Can you clap the picture name?",
+          "Put your hand under your chin: how many times does it drop?"
         ]
       },
       {
@@ -258,8 +258,8 @@
           {"picture": "kangaroo", "bin": 2}
         ],
         "hints": [
-          "Say the picture name and clap it. How many claps?",
-          "Put your hand under your chin and say it again. How many times does your chin drop?"
+          "Can you clap the picture name?",
+          "Put your hand under your chin: how many times does it drop?"
         ]
       },
       {
@@ -275,8 +275,8 @@
           {"picture": "strawberry", "bin": 2}
         ],
         "hints": [
-          "Say the picture name and clap it. How many claps?",
-          "Put your hand under your chin and say it again. How many times does your chin drop?"
+          "Can you clap the picture name?",
+          "Put your hand under your chin: how many times does it drop?"
         ]
       },
       {
@@ -290,8 +290,8 @@
         "options": [{"numeral": 1}, {"numeral": 2}, {"numeral": 3}],
         "answer": 1,
         "hints": [
-          "Put your hand under your chin and say the word. How many times does your chin drop?",
-          "Clap it slowly with me, one clap for each part. How many?"
+          "How many times does your chin drop when you say it?",
+          "Can you clap it slowly, one clap for each part?"
         ]
       },
       {
@@ -305,8 +305,8 @@
         "options": [{"numeral": 1}, {"numeral": 2}, {"numeral": 3}],
         "answer": 2,
         "hints": [
-          "Put your hand under your chin and say the word. How many times does your chin drop?",
-          "Clap it slowly with me, one clap for each part. How many?"
+          "How many times does your chin drop when you say it?",
+          "Can you clap it slowly, one clap for each part?"
         ]
       },
       {

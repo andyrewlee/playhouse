@@ -120,8 +120,8 @@
           {"picture": "duck", "bin": 0}
         ],
         "hints": [
-          "Say the two group names out loud. For each card, ask: which group is it?",
-          "Does the card fit the rule for the first group? If not, try the other group."
+          "What is this a picture of?",
+          "Can you say each group name and ask if it fits?"
         ]
       },
       {
@@ -137,8 +137,8 @@
           {"picture": "lion", "bin": 1}
         ],
         "hints": [
-          "Say the two group names out loud. For each card, ask: which group is it?",
-          "Does the card fit the rule for the first group? If not, try the other group."
+          "What is this a picture of?",
+          "Can you say each group name and ask if it fits?"
         ]
       },
       {
@@ -154,8 +154,8 @@
           {"picture": "corn", "bin": 1}
         ],
         "hints": [
-          "Say the two group names out loud. For each card, ask: which group is it?",
-          "Does the card fit the rule for the first group? If not, try the other group."
+          "What is this a picture of?",
+          "Can you say each group name and ask if it fits?"
         ]
       },
       {
@@ -171,8 +171,8 @@
           {"picture": "pear", "bin": 2}
         ],
         "hints": [
-          "Say each group name. What is the thing on the card?",
-          "Which group has things like this one? Put it there."
+          "What is this a picture of?",
+          "Can you say each group name and ask if it fits?"
         ]
       },
       {
@@ -188,8 +188,8 @@
           {"picture": "ice", "bin": 1}
         ],
         "hints": [
-          "Say each group name. What is the thing on the card?",
-          "Which group has things like this one? Put it there."
+          "What is this a picture of?",
+          "Can you say each group name and ask if it fits?"
         ]
       },
       {
@@ -205,8 +205,8 @@
           {"picture": "whale", "bin": 0}
         ],
         "hints": [
-          "Say each group name. What is the thing on the card?",
-          "Which group has things like this one? Put it there."
+          "What is this a picture of?",
+          "Can you say each group name and ask if it fits?"
         ]
       },
       {
@@ -215,8 +215,8 @@
         "options": [{"picture": "cat"}, {"picture": "dog"}, {"picture": "car"}],
         "answer": 2,
         "hints": [
-          "Say what each picture is. What are most of them?",
-          "Which one is not like the others? Why?"
+          "What are most of them?",
+          "Which one is not like the others?"
         ]
       },
       {
@@ -225,8 +225,8 @@
         "options": [{"picture": "apple"}, {"picture": "shoe"}, {"picture": "banana"}],
         "answer": 1,
         "hints": [
-          "Say what each picture is. What are most of them?",
-          "Which one is not like the others? Why?"
+          "What are most of them?",
+          "Which one is not like the others?"
         ]
       },
       {
@@ -235,8 +235,8 @@
         "options": [{"picture": "cow"}, {"picture": "fish"}, {"picture": "crab"}],
         "answer": 0,
         "hints": [
-          "Say what each picture is. What are most of them?",
-          "Which one is not like the others? Why?"
+          "What are most of them?",
+          "Which one is not like the others?"
         ]
       },
       {
@@ -256,8 +256,8 @@
           {"picture": "pig", "group": 1, "looks": ["pink", "four legs"], "name": "pig"}
         ],
         "hints": [
-          "Is it something we eat, or is it alive and moving? Which group is that?",
-          "The robot looked at the color. Does red mean food? What should it look at instead?"
+          "Is it something we eat, or is it alive and moving?",
+          "Can you look at what it is, not at its color?"
         ]
       },
       {

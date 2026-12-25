@@ -123,8 +123,8 @@
         "answer": 0,
         "phoneme": "s",
         "hints": [
-          "Say each picture name slowly. What sound do you hear first?",
-          "Say the sound again, then say each picture name. Which one starts the same way?"
+          "What sound does each picture name start with?",
+          "Can you say the sound again, then say each picture name?"
         ]
       },
       {
@@ -134,8 +134,8 @@
         "answer": 0,
         "phoneme": "m",
         "hints": [
-          "Say each picture name slowly. What sound do you hear first?",
-          "Say the sound again, then say each picture name. Which one starts the same way?"
+          "What sound does each picture name start with?",
+          "Can you say the sound again, then say each picture name?"
         ]
       },
       {
@@ -145,8 +145,8 @@
         "answer": 1,
         "phoneme": "h",
         "hints": [
-          "Say each picture name slowly. What sound do you hear first?",
-          "Say the sound again, then say each picture name. Which one starts the same way?"
+          "What sound does each picture name start with?",
+          "Can you say the sound again, then say each picture name?"
         ]
       },
       {
@@ -156,8 +156,8 @@
         "answer": 0,
         "phoneme": "a",
         "hints": [
-          "Say each picture name slowly. What sound do you hear first?",
-          "Say the sound again, then say each picture name. Which one starts the same way?"
+          "What sound does each picture name start with?",
+          "Can you say the sound again, then say each picture name?"
         ]
       },
       {
@@ -167,8 +167,8 @@
         "answer": 1,
         "phoneme": "e",
         "hints": [
-          "Say each picture name slowly. What sound do you hear first?",
-          "Say the sound again, then say each picture name. Which one starts the same way?"
+          "What sound does each picture name start with?",
+          "Can you say the sound again, then say each picture name?"
         ]
       },
       {
@@ -178,8 +178,8 @@
         "answer": 0,
         "phoneme": "o",
         "hints": [
-          "Say each picture name slowly. What sound do you hear first?",
-          "Say the sound again, then say each picture name. Which one starts the same way?"
+          "What sound does each picture name start with?",
+          "Can you say the sound again, then say each picture name?"
         ]
       },
       {
@@ -189,8 +189,8 @@
         "answer": 2,
         "phoneme": "u",
         "hints": [
-          "Say each picture name slowly. What sound do you hear first?",
-          "Say the sound again, then say each picture name. Which one starts the same way?"
+          "What sound does each picture name start with?",
+          "Can you say the sound again, then say each picture name?"
         ]
       },
       {
@@ -200,8 +200,8 @@
         "answer": 1,
         "phoneme": "a",
         "hints": [
-          "Say each picture name slowly. What sound do you hear first?",
-          "Say the sound again, then say each picture name. Which one starts the same way?"
+          "What sound does each picture name start with?",
+          "Can you say the sound again, then say each picture name?"
         ]
       },
       {
@@ -220,7 +220,7 @@
           {"letter": "u", "bin": 3}
         ],
         "hints": [
-          "Say the picture name. What sound do you hear first?",
+          "What sound does the picture name start with?",
           "Which letter makes that first sound?"
         ]
       },
@@ -230,7 +230,7 @@
         "bins": [{"picture": "alligator"}, {"picture": "elephant"}, {"picture": "umbrella"}],
         "items": [{"letter": "a", "bin": 0}, {"letter": "e", "bin": 1}, {"letter": "u", "bin": 2}],
         "hints": [
-          "Say the picture name. What sound do you hear first?",
+          "What sound does the picture name start with?",
           "Which letter makes that first sound?"
         ]
       },
@@ -240,7 +240,7 @@
         "bins": [{"picture": "elf"}, {"picture": "ant"}, {"picture": "octopus"}],
         "items": [{"letter": "e", "bin": 0}, {"letter": "a", "bin": 1}, {"letter": "o", "bin": 2}],
         "hints": [
-          "Say the picture name. What sound do you hear first?",
+          "What sound does the picture name start with?",
           "Which letter makes that first sound?"
         ]
       },
@@ -250,7 +250,7 @@
         "options": [{"letter": "a"}, {"letter": "o"}, {"letter": "e"}],
         "answer": 0,
         "hints": [
-          "Say the sound. What word starts with that sound?",
+          "What word starts with that sound?",
           "Which letter starts that word?"
         ]
       },
@@ -260,7 +260,7 @@
         "options": [{"letter": "e"}, {"letter": "i"}, {"letter": "u"}],
         "answer": 1,
         "hints": [
-          "Say the sound. What word starts with that sound?",
+          "What word starts with that sound?",
           "Which letter starts that word?"
         ]
       },
@@ -270,7 +270,7 @@
         "options": [{"letter": "u"}, {"letter": "a"}, {"letter": "o"}],
         "answer": 2,
         "hints": [
-          "Say the sound. What word starts with that sound?",
+          "What word starts with that sound?",
           "Which letter starts that word?"
         ]
       },
@@ -280,7 +280,7 @@
         "options": [{"letter": "i"}, {"letter": "e"}, {"letter": "a"}],
         "answer": 1,
         "hints": [
-          "Say the sound. What word starts with that sound?",
+          "What word starts with that sound?",
           "Which letter starts that word?"
         ]
       },
@@ -290,7 +290,7 @@
         "options": [{"letter": "u"}, {"letter": "o"}, {"letter": "i"}],
         "answer": 0,
         "hints": [
-          "Say the sound. What word starts with that sound?",
+          "What word starts with that sound?",
           "Which letter starts that word?"
         ]
       },

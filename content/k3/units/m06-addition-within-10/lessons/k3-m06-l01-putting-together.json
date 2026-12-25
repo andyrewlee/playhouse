@@ -104,8 +104,8 @@
         "item": "counter",
         "twoColor": true,
         "hints": [
-          "Put some red counters in first and count them. How many red did you put?",
-          "Now add yellow and count on from your red ones. Stop when you say 5. How many in all?"
+          "How many red did you put in?",
+          "Can you add yellow, and stop when you say 5?"
         ]
       },
       {
@@ -116,8 +116,8 @@
         "item": "counter",
         "twoColor": true,
         "hints": [
-          "Put some red counters in first and count them. How many red did you put?",
-          "Now add yellow and count on from your red ones. Stop when you say 7. How many in all?"
+          "How many red did you put in?",
+          "Can you add yellow, and stop when you say 7?"
         ]
       },
       {
@@ -128,8 +128,8 @@
         "item": "counter",
         "twoColor": true,
         "hints": [
-          "Put some red counters in first and count them. How many red did you put?",
-          "Now add yellow and count on from your red ones. Stop when you say 6. How many in all?"
+          "How many red did you put in?",
+          "Can you add yellow, and stop when you say 6?"
         ]
       },
       {
@@ -142,8 +142,8 @@
         "answer": 5,
         "picture": "apple",
         "hints": [
-          "Count the pictures. How many are in the first group? Hold up 3 fingers.",
-          "Now put up 2 more and count on from 3. How many fingers are up?"
+          "How many are in the first group?",
+          "Can you hold up 3 fingers, then put up 2 more?"
         ]
       },
       {
@@ -156,8 +156,8 @@
         "answer": 5,
         "picture": "duck",
         "hints": [
-          "Plus one means just one more. Say 4. What comes next?",
-          "Hold up 4 fingers. Put up one more. How many now?"
+          "What does plus one mean?",
+          "Can you hold up 4 fingers, then put up one more?"
         ]
       },
       {
@@ -170,8 +170,8 @@
         "answer": 6,
         "picture": "cookie",
         "hints": [
-          "Count the pictures. How many are in the first group? Hold up 2 fingers.",
-          "Now put up 4 more and count on from 2. How many fingers are up?"
+          "How many are in the first group?",
+          "Can you hold up 2 fingers, then put up 4 more?"
         ]
       },
       {
@@ -184,8 +184,8 @@
         "answer": 8,
         "picture": "fish",
         "hints": [
-          "Count the pictures. How many are in the first group? Hold up 5 fingers.",
-          "Now put up 3 more and count on from 5. How many fingers are up?"
+          "How many are in the first group?",
+          "Can you hold up 5 fingers, then put up 3 more?"
         ]
       },
       {
@@ -198,8 +198,8 @@
         "answer": 4,
         "picture": "car",
         "hints": [
-          "This is a double: 2 and 2. Can you show 2 on each hand?",
-          "Now count all the fingers you are holding up. How many?"
+          "Are the two numbers the same?",
+          "Can you show 2 fingers on each hand and count them all?"
         ]
       },
       {
@@ -212,8 +212,8 @@
         "answer": 7,
         "picture": "block",
         "hints": [
-          "Count the pictures. How many are in the first group? Hold up 4 fingers.",
-          "Now put up 3 more and count on from 4. How many fingers are up?"
+          "How many are in the first group?",
+          "Can you hold up 4 fingers, then put up 3 more?"
         ]
       },
       {
@@ -226,8 +226,8 @@
         "answer": 7,
         "picture": "balloon",
         "hints": [
-          "Count the pictures. How many are in the first group? Hold up 5 fingers.",
-          "Now put up 2 more and count on from 5. How many fingers are up?"
+          "How many are in the first group?",
+          "Can you hold up 5 fingers, then put up 2 more?"
         ]
       },
       {
@@ -240,8 +240,8 @@
         "answer": 6,
         "picture": "star",
         "hints": [
-          "This is a double: 3 and 3. Can you show 3 on each hand?",
-          "Now count all the fingers you are holding up. How many?"
+          "Are the two numbers the same?",
+          "Can you show 3 fingers on each hand and count them all?"
         ]
       },
       {
@@ -255,8 +255,8 @@
         "wrong": 2,
         "fix": {"numeral": 5, "name": "5 in all"},
         "hints": [
-          "Count the dots in the first two steps. How many is that all together?",
-          "Is it the same number as the robot's last step?"
+          "How many dots are in the first two steps?",
+          "Is that the same as the robot's last number?"
         ]
       },
       {
@@ -271,7 +271,7 @@
         "fix": {"numeral": 5, "name": "5 in all"},
         "hints": [
           "If one more car comes, should the number get bigger?",
-          "Hold up 4 fingers and put up 1 more. How many fingers?"
+          "Can you hold up 4 fingers, then put up 1 more?"
         ]
       },
       {

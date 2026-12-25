@@ -113,8 +113,8 @@
         "item": "counter",
         "twoColor": true,
         "hints": [
-          "Put some red counters in first and count them. How many red did you put?",
-          "Now add yellow and count on from your red ones. Stop when you say 10. How many in all?"
+          "How many red did you put in?",
+          "Can you add yellow, and stop when you say 10?"
         ]
       },
       {
@@ -125,8 +125,8 @@
         "item": "counter",
         "twoColor": true,
         "hints": [
-          "Put some red counters in first and count them. How many red did you put?",
-          "Now add yellow and count on from your red ones. Stop when you say 9. How many in all?"
+          "How many red did you put in?",
+          "Can you add yellow, and stop when you say 9?"
         ]
       },
       {
@@ -137,8 +137,8 @@
         "item": "counter",
         "twoColor": true,
         "hints": [
-          "Put some red counters in first and count them. How many red did you put?",
-          "Now add yellow and count on from your red ones. Stop when you say 10. How many in all?"
+          "How many red did you put in?",
+          "Can you add yellow, and stop when you say 10?"
         ]
       },
       {
@@ -153,8 +153,8 @@
         "resultFirst": true,
         "picture": "teddy",
         "hints": [
-          "Picture a ten frame with 6 filled. How many boxes are still empty?",
-          "Count on from 6 up to 10 and put up a finger for each number. How many fingers?"
+          "Fill 6 boxes of a ten frame: how many are empty?",
+          "Can you count on from 6 to 10, one finger for each number?"
         ]
       },
       {
@@ -169,8 +169,8 @@
         "resultFirst": true,
         "picture": "teddy",
         "hints": [
-          "Picture a ten frame with 8 filled. How many boxes are still empty?",
-          "Count on from 8 up to 10 and put up a finger for each number. How many fingers?"
+          "Fill 8 boxes of a ten frame: how many are empty?",
+          "Can you count on from 8 to 10, one finger for each number?"
         ]
       },
       {
@@ -185,8 +185,8 @@
         "resultFirst": true,
         "picture": "teddy",
         "hints": [
-          "The whole is 9. One part is 5. Hold up 5 fingers. How many more fingers make 9?",
-          "Count on from 5 up to 9, one finger for each number. How many fingers did you put up?"
+          "How many are there in all?",
+          "Can you hold up 5 fingers and count on to 9, one finger for each number?"
         ]
       },
       {
@@ -201,8 +201,8 @@
         "resultFirst": true,
         "picture": "teddy",
         "hints": [
-          "The whole is 9. One part is 7. Hold up 7 fingers. How many more fingers make 9?",
-          "Count on from 7 up to 9, one finger for each number. How many fingers did you put up?"
+          "How many are there in all?",
+          "Can you hold up 7 fingers and count on to 9, one finger for each number?"
         ]
       },
       {
@@ -217,8 +217,8 @@
         "resultFirst": true,
         "picture": "teddy",
         "hints": [
-          "Picture a ten frame with 5 filled. How many boxes are still empty?",
-          "Count on from 5 up to 10 and put up a finger for each number. How many fingers?"
+          "Fill 5 boxes of a ten frame: how many are empty?",
+          "Can you count on from 5 to 10, one finger for each number?"
         ]
       },
       {
@@ -233,8 +233,8 @@
         "resultFirst": true,
         "picture": "bird",
         "hints": [
-          "Picture a ten frame with 7 filled. How many boxes are still empty?",
-          "Count on from 7 up to 10 and put up a finger for each number. How many fingers?"
+          "Fill 7 boxes of a ten frame: how many are empty?",
+          "Can you count on from 7 to 10, one finger for each number?"
         ]
       },
       {
@@ -249,8 +249,8 @@
         "resultFirst": true,
         "picture": "fish",
         "hints": [
-          "The whole is 9. One part is 6. Hold up 6 fingers. How many more fingers make 9?",
-          "Count on from 6 up to 9, one finger for each number. How many fingers did you put up?"
+          "How many are there in all?",
+          "Can you hold up 6 fingers and count on to 9, one finger for each number?"
         ]
       },
       {
@@ -265,8 +265,8 @@
         "resultFirst": true,
         "picture": "cookie",
         "hints": [
-          "Picture a ten frame with 1 filled. How many boxes are still empty?",
-          "Count on from 1 up to 10 and put up a finger for each number. How many fingers?"
+          "Fill 1 box of a ten frame: how many are empty?",
+          "Can you count on from 1 to 10, one finger for each number?"
         ]
       },
       {
@@ -275,8 +275,8 @@
         "options": [{"text": "6 and 3"}, {"text": "6 and 4"}, {"text": "5 and 4"}],
         "answer": 1,
         "hints": [
-          "Hold up the first number and then the second on your fingers. How many fingers are up?",
-          "Is that the number in the question? Try each pair."
+          "How many does the first pair make?",
+          "Can you show each pair on your fingers and count them all?"
         ]
       },
       {
@@ -285,8 +285,8 @@
         "options": [{"text": "5 and 4"}, {"text": "5 and 5"}, {"text": "7 and 1"}],
         "answer": 0,
         "hints": [
-          "Hold up the first number and then the second on your fingers. How many fingers are up?",
-          "Is that the number in the question? Try each pair."
+          "How many does the first pair make?",
+          "Can you show each pair on your fingers and count them all?"
         ]
       },
       {
@@ -295,8 +295,8 @@
         "options": [{"text": "8 and 1"}, {"text": "7 and 2"}, {"text": "8 and 2"}],
         "answer": 2,
         "hints": [
-          "Hold up the first number and then the second on your fingers. How many fingers are up?",
-          "Is that the number in the question? Try each pair."
+          "How many does the first pair make?",
+          "Can you show each pair on your fingers and count them all?"
         ]
       },
       {

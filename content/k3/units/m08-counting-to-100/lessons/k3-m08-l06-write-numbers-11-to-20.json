@@ -121,8 +121,8 @@
         "answer": 12,
         "arrangement": "ten-frame",
         "hints": [
-          "Is the first frame full? A full frame is 10.",
-          "Start at ten and count on, one number for each extra. What number do you say on the last one?"
+          "Is the first frame full?",
+          "Can you start at ten and count on, one number for each extra?"
         ]
       },
       {
@@ -134,8 +134,8 @@
         "answer": 16,
         "arrangement": "ten-frame",
         "hints": [
-          "Is the first frame full? A full frame is 10.",
-          "Start at ten and count on, one number for each extra. What number do you say on the last one?"
+          "Is the first frame full?",
+          "Can you start at ten and count on, one number for each extra?"
         ]
       },
       {
@@ -147,8 +147,8 @@
         "answer": 14,
         "arrangement": "line",
         "hints": [
-          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
-          "Count again slowly and stop on the last one. What number did you say on the last one?"
+          "Can you touch each one once as you count?",
+          "Can you start at the first one and stop at the last one?"
         ]
       },
       {
@@ -160,8 +160,8 @@
         "answer": 19,
         "arrangement": "ten-frame",
         "hints": [
-          "Is the first frame full? A full frame is 10.",
-          "Start at ten and count on, one number for each extra. What number do you say on the last one?"
+          "Is the first frame full?",
+          "Can you start at ten and count on, one number for each extra?"
         ]
       },
       {
@@ -170,8 +170,8 @@
         "options": [{"numeral": 31}, {"numeral": 13}, {"numeral": 3}],
         "answer": 1,
         "hints": [
-          "Does the number say teen? Then there's a ten. Which digit shows one ten?",
-          "Which digit goes first, the 1 for the ten or the extras?"
+          "Which digit shows the one ten?",
+          "Which one has the 1 for the ten first?"
         ]
       },
       {
@@ -180,8 +180,8 @@
         "options": [{"numeral": 17}, {"numeral": 71}, {"numeral": 7}],
         "answer": 0,
         "hints": [
-          "Does the number say teen? Then there's a ten. Which digit shows one ten?",
-          "Which digit goes first, the 1 for the ten or the extras?"
+          "Which digit shows the one ten?",
+          "Which one has the 1 for the ten first?"
         ]
       },
       {
@@ -190,8 +190,8 @@
         "options": [{"numeral": 2}, {"numeral": 12}, {"numeral": 20}],
         "answer": 2,
         "hints": [
-          "Twenty is two tens and no extras. Which digit shows two tens?",
-          "The 2 goes first, and then a 0 for no extras. Which one looks like that?"
+          "How many tens are in twenty?",
+          "Which one has a 2 first, and then a 0 for no extras?"
         ]
       },
       {
@@ -200,8 +200,8 @@
         "options": [{"numeral": 51}, {"numeral": 15}, {"numeral": 50}],
         "answer": 1,
         "hints": [
-          "Does the number say teen? Then there's a ten. Which digit shows one ten?",
-          "Which digit goes first, the 1 for the ten or the extras?"
+          "Which digit shows the one ten?",
+          "Which one has the 1 for the ten first?"
         ]
       },
       {

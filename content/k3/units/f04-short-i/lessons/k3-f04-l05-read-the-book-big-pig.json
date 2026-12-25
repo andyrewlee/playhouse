@@ -100,8 +100,8 @@
         "options": [{"text": "see"}, {"text": "like"}, {"text": "I"}],
         "answer": 1,
         "hints": [
-          "Look at the first letter of each word. like starts with l. Which words start with l?",
-          "Now look at the last letter. like ends with e. Which word ends that way too?"
+          "What is the first letter of each word?",
+          "Can you look for l at the start and e at the end?"
         ]
       },
       {
@@ -111,8 +111,8 @@
         "options": [{"text": "it"}, {"text": "is"}, {"text": "in"}],
         "answer": 1,
         "hints": [
-          "Look at the first letter of each word. is starts with i. Which words start with i?",
-          "Now look at the last letter. is ends with s. Which word ends that way too?"
+          "What is the first letter of each word?",
+          "Can you look for i at the start and s at the end?"
         ]
       },
       {
@@ -122,8 +122,8 @@
         "options": [{"picture": "pig"}, {"picture": "pin"}, {"picture": "bag"}],
         "answer": 0,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -133,8 +133,8 @@
         "options": [{"picture": "dog"}, {"picture": "dig"}, {"picture": "sit"}],
         "answer": 1,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -144,8 +144,8 @@
         "options": [{"picture": "map"}, {"picture": "nap"}, {"picture": "cap"}],
         "answer": 1,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -155,8 +155,8 @@
         "options": [{"picture": "sit"}, {"picture": "six"}, {"picture": "sad"}],
         "answer": 0,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -166,8 +166,8 @@
         "options": [{"picture": "cap"}, {"picture": "bat"}, {"picture": "cat"}],
         "answer": 2,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -217,7 +217,7 @@
         ],
         "hints": [
           "What happened at the very start?",
-          "What happened at the very end? Put that last, then fill in the middle."
+          "What happened at the very end?"
         ]
       },
       {
@@ -226,8 +226,8 @@
         "options": [{"text": "a pit"}, {"text": "a cat"}, {"text": "a map"}],
         "answer": 0,
         "hints": [
-          "Think back to the book. What happened in that part?",
-          "Find that page and read it again. Which answer does it give?"
+          "What happened in that part of the book?",
+          "Can you find that page and read it again?"
         ]
       },
       {
@@ -236,8 +236,8 @@
         "options": [{"picture": "dog"}, {"picture": "cat"}, {"picture": "pig"}],
         "answer": 1,
         "hints": [
-          "Think back to the book. What happened in that part?",
-          "Find that page and read it again. What does it say?"
+          "What happened in that part of the book?",
+          "Can you find that page and read it again?"
         ]
       },
       {
@@ -246,8 +246,8 @@
         "options": [{"picture": "run"}, {"picture": "nap"}, {"picture": "swim"}],
         "answer": 1,
         "hints": [
-          "Think back to the book. What happened in that part?",
-          "Find that page and read it again. What does it say?"
+          "What happened in that part of the book?",
+          "Can you find that page and read it again?"
         ]
       },
       {

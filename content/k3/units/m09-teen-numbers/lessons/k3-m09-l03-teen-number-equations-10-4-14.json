@@ -101,8 +101,8 @@
         "answer": 14,
         "picture": "star",
         "hints": [
-          "Picture a full ten frame. That is 10. How many extras are there?",
-          "Start at ten and count on, one number for each extra. Where do you stop?"
+          "How many are there after the ten?",
+          "Can you start at ten and count on, one number for each extra?"
         ]
       },
       {
@@ -115,8 +115,8 @@
         "answer": 17,
         "picture": "apple",
         "hints": [
-          "Picture a full ten frame. That is 10. How many extras are there?",
-          "Start at ten and count on, one number for each extra. Where do you stop?"
+          "How many are there after the ten?",
+          "Can you start at ten and count on, one number for each extra?"
         ]
       },
       {
@@ -129,8 +129,8 @@
         "answer": 11,
         "picture": "ball",
         "hints": [
-          "Picture a full ten frame. That is 10. How many extras are there?",
-          "Start at ten and count on, one number for each extra. Where do you stop?"
+          "How many are there after the ten?",
+          "Can you start at ten and count on, one number for each extra?"
         ]
       },
       {
@@ -143,8 +143,8 @@
         "answer": 19,
         "picture": "duck",
         "hints": [
-          "Picture a full ten frame. That is 10. How many extras are there?",
-          "Start at ten and count on, one number for each extra. Where do you stop?"
+          "How many are there after the ten?",
+          "Can you start at ten and count on, one number for each extra?"
         ]
       },
       {
@@ -159,8 +159,8 @@
         "resultFirst": true,
         "picture": "cookie",
         "hints": [
-          "13 is ten and some more. Picture a full ten frame. How many extras make 13?",
-          "Count on from ten up to 13 and put up a finger for each number. How many fingers?"
+          "Is one full ten frame enough to make 13?",
+          "Can you count on from ten up to 13, one finger for each number?"
         ]
       },
       {
@@ -175,8 +175,8 @@
         "resultFirst": true,
         "picture": "cookie",
         "hints": [
-          "16 is ten and some more. Picture a full ten frame. How many extras make 16?",
-          "Count on from ten up to 16 and put up a finger for each number. How many fingers?"
+          "Is one full ten frame enough to make 16?",
+          "Can you count on from ten up to 16, one finger for each number?"
         ]
       },
       {
@@ -190,8 +190,8 @@
         "unknown": "b",
         "resultFirst": true,
         "hints": [
-          "18 is ten and some more. Picture a full ten frame. How many extras make 18?",
-          "Count on from ten up to 18 and put up a finger for each number. How many fingers?"
+          "Is one full ten frame enough to make 18?",
+          "Can you count on from ten up to 18, one finger for each number?"
         ]
       },
       {
@@ -205,8 +205,8 @@
         "unknown": "b",
         "resultFirst": true,
         "hints": [
-          "12 is ten and some more. Picture a full ten frame. How many extras make 12?",
-          "Count on from ten up to 12 and put up a finger for each number. How many fingers?"
+          "Is one full ten frame enough to make 12?",
+          "Can you count on from ten up to 12, one finger for each number?"
         ]
       },
       {
@@ -215,8 +215,8 @@
         "options": [{"text": "10 + 5"}, {"text": "10 + 1"}, {"text": "5 + 1"}],
         "answer": 0,
         "hints": [
-          "Every teen number has one ten. Which choice starts with 10?",
-          "Look at the extras in the number. Which choice adds that many to 10?"
+          "Which choices start with a ten?",
+          "Can you look for the same extras as the number?"
         ]
       },
       {
@@ -225,8 +225,8 @@
         "options": [{"text": "1 + 9"}, {"text": "10 + 9"}, {"text": "10 + 10"}],
         "answer": 1,
         "hints": [
-          "Every teen number has one ten. Which choice starts with 10?",
-          "Look at the extras in the number. Which choice adds that many to 10?"
+          "Which choices start with a ten?",
+          "Can you look for the same extras as the number?"
         ]
       },
       {
@@ -235,8 +235,8 @@
         "options": [{"numeral": 103}, {"numeral": 31}, {"numeral": 13}],
         "answer": 2,
         "hints": [
-          "Start at ten and count on 3 more. Where do you stop?",
-          "Which number has one ten and 3 extras?"
+          "What number comes right after ten?",
+          "Can you start at ten and count on 3 more?"
         ]
       },
       {

@@ -90,8 +90,8 @@
         "item": "counter",
         "twoColor": true,
         "hints": [
-          "Put some red counters in first and count them. How many red did you put?",
-          "Now add yellow and count on from your red ones. Stop when you say 5. How many in all?"
+          "How many red did you put in?",
+          "Can you add yellow, and stop when you say 5?"
         ]
       },
       {
@@ -106,8 +106,8 @@
         "resultFirst": true,
         "picture": "teddy",
         "hints": [
-          "The whole is 5. One part is 3. Hold up 3 fingers. How many more fingers make 5?",
-          "Count on from 3 up to 5, one finger for each number. How many fingers did you put up?"
+          "How many are there in all?",
+          "Can you hold up 3 fingers and count on to 5, one finger for each number?"
         ]
       },
       {
@@ -122,8 +122,8 @@
         "resultFirst": true,
         "picture": "teddy",
         "hints": [
-          "The whole is 5. One part is 4. Hold up 4 fingers. How many more fingers make 5?",
-          "Count on from 4 up to 5, one finger for each number. How many fingers did you put up?"
+          "How many are there in all?",
+          "Can you hold up 4 fingers and count on to 5, one finger for each number?"
         ]
       },
       {
@@ -138,8 +138,8 @@
         "resultFirst": true,
         "picture": "teddy",
         "hints": [
-          "The whole is 5. One part is 0. Hold up 0 fingers. How many more fingers make 5?",
-          "Count on from 0 up to 5, one finger for each number. How many fingers did you put up?"
+          "How many are there in all?",
+          "Zero means no fingers yet, so can you count up to 5?"
         ]
       },
       {
@@ -154,8 +154,8 @@
         "resultFirst": true,
         "picture": "teddy",
         "hints": [
-          "The whole is 5. One part is 2. Hold up 2 fingers. How many more fingers make 5?",
-          "Count on from 2 up to 5, one finger for each number. How many fingers did you put up?"
+          "How many are there in all?",
+          "Can you hold up 2 fingers and count on to 5, one finger for each number?"
         ]
       },
       {
@@ -164,8 +164,8 @@
         "options": [{"text": "2 and 3"}, {"text": "2 and 2"}, {"text": "1 and 2"}],
         "answer": 0,
         "hints": [
-          "Hold up the first number on one hand and the second on the other. How many fingers in all?",
-          "Does that make 5? Try the next pair the same way."
+          "How many does the first pair make?",
+          "Can you show each pair on your fingers and count them all?"
         ]
       },
       {
@@ -174,8 +174,8 @@
         "options": [{"text": "3 and 3"}, {"text": "4 and 1"}, {"text": "4 and 0"}],
         "answer": 1,
         "hints": [
-          "Hold up the first number on one hand and the second on the other. How many fingers in all?",
-          "Does that make 5? Try the next pair the same way."
+          "How many does the first pair make?",
+          "Can you show each pair on your fingers and count them all?"
         ]
       },
       {

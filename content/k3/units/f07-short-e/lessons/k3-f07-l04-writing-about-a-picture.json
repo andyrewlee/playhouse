@@ -113,8 +113,8 @@
         "options": [{"picture": "nut"}, {"picture": "net"}, {"picture": "ten"}],
         "answer": 1,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -124,8 +124,8 @@
         "options": [{"picture": "leg"}, {"picture": "log"}, {"picture": "egg"}],
         "answer": 0,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -134,8 +134,8 @@
         "word": "bed",
         "letters": ["b", "e", "d", "i"],
         "hints": [
-          "Say bed slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of bed? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in bed?",
+          "What sound is in the middle of bed, and what sound is last?"
         ]
       },
       {
@@ -144,8 +144,8 @@
         "word": "sun",
         "letters": ["s", "u", "n", "a"],
         "hints": [
-          "Say sun slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of sun? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in sun?",
+          "What sound is in the middle of sun, and what sound is last?"
         ]
       },
       {
@@ -166,8 +166,8 @@
         ],
         "answer": 1,
         "hints": [
-          "Look at the very first letter of each one. Is it a capital?",
-          "Now look at the very end. Is there a period?"
+          "Is the very first letter a capital?",
+          "Is there a period at the very end?"
         ]
       },
       {
@@ -176,8 +176,8 @@
         "options": [{"text": "I see a cat."}, {"text": "i see a cat."}, {"text": "I see a cat"}],
         "answer": 0,
         "hints": [
-          "Look at the very first letter of each one. Is it a capital?",
-          "Now look at the very end. Is there a period?"
+          "Is the very first letter a capital?",
+          "Is there a period at the very end?"
         ]
       },
       {
@@ -186,8 +186,8 @@
         "options": [{"text": "I can hop"}, {"text": "i can hop."}, {"text": "I can hop."}],
         "answer": 2,
         "hints": [
-          "Look at the very first letter of each one. Is it a capital?",
-          "Now look at the very end. Is there a period?"
+          "Is the very first letter a capital?",
+          "Is there a period at the very end?"
         ]
       },
       {
@@ -196,8 +196,8 @@
         "word": "pig",
         "letters": ["p", "i", "g", "e"],
         "hints": [
-          "Say pig slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of pig? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in pig?",
+          "What sound is in the middle of pig, and what sound is last?"
         ]
       },
       {
@@ -206,8 +206,8 @@
         "word": "web",
         "letters": ["w", "e", "b", "d", "o"],
         "hints": [
-          "Say web slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of web? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in web?",
+          "What sound is in the middle of web, and what sound is last?"
         ]
       },
       {

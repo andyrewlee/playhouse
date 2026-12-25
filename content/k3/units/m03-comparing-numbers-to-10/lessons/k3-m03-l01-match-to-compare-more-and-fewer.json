@@ -126,8 +126,8 @@
         "options": [{"picture": "dog", "dots": 5}, {"picture": "bone", "dots": 3}],
         "answer": 0,
         "hints": [
-          "Match them up in your head: one from this side, one from that side. Which side has some left over?",
-          "Count each group. Which number comes later when you count?"
+          "Which group has some left over when you match them up?",
+          "Count each group: which number comes later?"
         ]
       },
       {
@@ -136,8 +136,8 @@
         "options": [{"picture": "bee", "dots": 4}, {"picture": "flower", "dots": 7}],
         "answer": 1,
         "hints": [
-          "Match them up in your head: one from this side, one from that side. Which side has some left over?",
-          "Count each group. Which number comes later when you count?"
+          "Which group has some left over when you match them up?",
+          "Count each group: which number comes later?"
         ]
       },
       {
@@ -146,8 +146,8 @@
         "options": [{"picture": "cat", "dots": 9}, {"picture": "fish", "dots": 6}],
         "answer": 0,
         "hints": [
-          "Match them up in your head: one from this side, one from that side. Which side has some left over?",
-          "Count each group. Which number comes later when you count?"
+          "Which group has some left over when you match them up?",
+          "Count each group: which number comes later?"
         ]
       },
       {
@@ -156,8 +156,8 @@
         "options": [{"picture": "rabbit", "dots": 6}, {"picture": "carrot", "dots": 8}],
         "answer": 1,
         "hints": [
-          "Match them up in your head: one from this side, one from that side. Which side has some left over?",
-          "Count each group. Which number comes later when you count?"
+          "Which group has some left over when you match them up?",
+          "Count each group: which number comes later?"
         ]
       },
       {
@@ -170,8 +170,8 @@
         ],
         "answer": 1,
         "hints": [
-          "Match them up in your head: one from this side, one from that side. Which side runs out first?",
-          "Count each group. Which number comes first when you count?"
+          "Which group runs out first when you match them up?",
+          "Count each group: which number comes first?"
         ]
       },
       {
@@ -184,8 +184,8 @@
         ],
         "answer": 0,
         "hints": [
-          "Match them up in your head: one from this side, one from that side. Which side runs out first?",
-          "Count each group. Which number comes first when you count?"
+          "Which group runs out first when you match them up?",
+          "Count each group: which number comes first?"
         ]
       },
       {
@@ -198,8 +198,8 @@
         ],
         "answer": 2,
         "hints": [
-          "Count each group. Did you get the same number both times?",
-          "Match them up, one from each side. Are any left over? Where?"
+          "How many are in each group?",
+          "Match them up: are any left over?"
         ]
       },
       {
@@ -212,8 +212,8 @@
         ],
         "answer": 1,
         "hints": [
-          "Match them up in your head: one from this side, one from that side. Which side runs out first?",
-          "Count each group. Which number comes first when you count?"
+          "Which group runs out first when you match them up?",
+          "Count each group: which number comes first?"
         ]
       },
       {
@@ -222,8 +222,8 @@
         "options": [{"text": "Yes, every kid gets one"}, {"text": "No, one kid has no chair"}],
         "answer": 1,
         "hints": [
-          "Picture them in two lines, one under the other. Does each one have a partner?",
-          "Which group has some left with no partner? That group has more."
+          "Does each one have a partner?",
+          "Can you draw two lines and match them up?"
         ]
       },
       {
@@ -232,8 +232,8 @@
         "options": [{"text": "No, they are equal"}, {"text": "Yes, 1 is left over"}],
         "answer": 0,
         "hints": [
-          "Picture them in two lines, one under the other. Does each one have a partner?",
-          "Which group has some left with no partner? That group has more."
+          "Does each one have a partner?",
+          "Can you draw two lines and match them up?"
         ]
       },
       {
@@ -242,8 +242,8 @@
         "options": [{"text": "The bunnies"}, {"text": "The carrots"}, {"text": "They are the same"}],
         "answer": 1,
         "hints": [
-          "Picture them in two lines, one under the other. Does each one have a partner?",
-          "Which group has some left with no partner? That group has more."
+          "Does each one have a partner?",
+          "Can you draw two lines and match them up?"
         ]
       },
       {

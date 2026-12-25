@@ -126,8 +126,8 @@
         "options": [{"picture": "cap"}, {"picture": "cape"}, {"picture": "cake"}],
         "answer": 0,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -137,8 +137,8 @@
         "options": [{"picture": "cap"}, {"picture": "cape"}, {"picture": "tape"}],
         "answer": 1,
         "hints": [
-          "Peek at the end of the word first. Is there a silent e?",
-          "A silent e makes the vowel say its name. Say each sound and slide. Which picture is it?"
+          "Is there a silent e at the end?",
+          "What does a silent e make the vowel say?"
         ]
       },
       {
@@ -147,8 +147,8 @@
         "word": "bike",
         "letters": ["b", "i", "k", "e", "a"],
         "hints": [
-          "Say bike slowly. Which sounds do you hear, in order?",
-          "The vowel says its name in bike. Which quiet letter goes at the end to make it do that?"
+          "What sounds do you hear in bike?",
+          "Which quiet letter at the end makes the vowel say its name?"
         ]
       },
       {
@@ -157,8 +157,8 @@
         "word": "bone",
         "letters": ["b", "o", "n", "e", "u"],
         "hints": [
-          "Say bone slowly. Which sounds do you hear, in order?",
-          "The vowel says its name in bone. Which quiet letter goes at the end to make it do that?"
+          "What sounds do you hear in bone?",
+          "Which quiet letter at the end makes the vowel say its name?"
         ]
       },
       {
@@ -167,8 +167,8 @@
         "word": "cube",
         "letters": ["c", "u", "b", "e", "o"],
         "hints": [
-          "Say cube slowly. Which sounds do you hear, in order?",
-          "The vowel says its name in cube. Which quiet letter goes at the end to make it do that?"
+          "What sounds do you hear in cube?",
+          "Which quiet letter at the end makes the vowel say its name?"
         ]
       },
       {
@@ -177,8 +177,8 @@
         "word": "rope",
         "letters": ["r", "o", "p", "e", "i"],
         "hints": [
-          "Say rope slowly. Which sounds do you hear, in order?",
-          "The vowel says its name in rope. Which quiet letter goes at the end to make it do that?"
+          "What sounds do you hear in rope?",
+          "Which quiet letter at the end makes the vowel say its name?"
         ]
       },
       {
@@ -188,8 +188,8 @@
         "wrong": 3,
         "fix": {"letter": "e"},
         "hints": [
-          "In kite, the i says its name. Which letter at the end makes it do that?",
-          "Silent e goes at the end. Which letter is not an e?"
+          "What makes the i in kite say its name?",
+          "Can you look at the last letter the robot used?"
         ]
       },
       {
@@ -199,8 +199,8 @@
         "wrong": 1,
         "fix": {"letter": "o"},
         "hints": [
-          "Say bone slowly. Which vowel says its name in the middle?",
-          "Which letter says /ō/? Is that the one the robot used?"
+          "Which vowel says its name in bone?",
+          "Is that the letter the robot used?"
         ]
       },
       {
@@ -216,8 +216,8 @@
           {"text": "mule", "bin": 2}
         ],
         "hints": [
-          "Find the vowel before the silent e. Which letter is it?",
-          "That vowel says its name. Which box has that letter?"
+          "Which vowel comes before the silent e?",
+          "Can you find the box with that letter?"
         ]
       },
       {
@@ -227,8 +227,8 @@
         "options": [{"picture": "kit"}, {"picture": "kite"}, {"picture": "bike"}],
         "answer": 0,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -238,8 +238,8 @@
         "options": [{"picture": "kit"}, {"picture": "kite"}, {"picture": "hive"}],
         "answer": 1,
         "hints": [
-          "Peek at the end of the word first. Is there a silent e?",
-          "A silent e makes the vowel say its name. Say each sound and slide. Which picture is it?"
+          "Is there a silent e at the end?",
+          "What does a silent e make the vowel say?"
         ]
       },
       {
@@ -249,8 +249,8 @@
         "options": [{"picture": "pin"}, {"picture": "pine"}, {"picture": "dime"}],
         "answer": 1,
         "hints": [
-          "Peek at the end of the word first. Is there a silent e?",
-          "A silent e makes the vowel say its name. Say each sound and slide. Which picture is it?"
+          "Is there a silent e at the end?",
+          "What does a silent e make the vowel say?"
         ]
       },
       {
@@ -260,8 +260,8 @@
         "options": [{"picture": "cub"}, {"picture": "cube"}, {"picture": "tub"}],
         "answer": 0,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -271,8 +271,8 @@
         "options": [{"picture": "tub"}, {"picture": "tube"}, {"picture": "cube"}],
         "answer": 1,
         "hints": [
-          "Peek at the end of the word first. Is there a silent e?",
-          "A silent e makes the vowel say its name. Say each sound and slide. Which picture is it?"
+          "Is there a silent e at the end?",
+          "What does a silent e make the vowel say?"
         ]
       },
       {
@@ -282,8 +282,8 @@
         "options": [{"picture": "robe"}, {"picture": "rope"}, {"picture": "bone"}],
         "answer": 0,
         "hints": [
-          "Peek at the end of the word first. Is there a silent e?",
-          "A silent e makes the vowel say its name. Say each sound and slide. Which picture is it?"
+          "Is there a silent e at the end?",
+          "What does a silent e make the vowel say?"
         ]
       },
       {

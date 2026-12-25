@@ -94,8 +94,8 @@
         "answer": 0,
         "phoneme": "s",
         "hints": [
-          "Say each picture name slowly. What sound do you hear first?",
-          "Say the sound again, then say each picture name. Which one starts the same way?"
+          "What sound does each picture name start with?",
+          "Can you say the sound again, then say each picture name?"
         ]
       },
       {
@@ -105,8 +105,8 @@
         "answer": 0,
         "phoneme": "m",
         "hints": [
-          "Say each picture name slowly. What sound do you hear first?",
-          "Say the sound again, then say each picture name. Which one starts the same way?"
+          "What sound does each picture name start with?",
+          "Can you say the sound again, then say each picture name?"
         ]
       },
       {
@@ -116,7 +116,7 @@
         "answer": 1,
         "hints": [
           "Which one lets you see where each word stops?",
-          "Put your finger in each gap. Which one has gaps?"
+          "Can you put your finger in each gap?"
         ]
       },
       {
@@ -126,7 +126,7 @@
         "answer": 0,
         "hints": [
           "Which one lets you see where each word stops?",
-          "Put your finger in each gap. Which one has gaps?"
+          "Can you put your finger in each gap?"
         ]
       },
       {
@@ -136,7 +136,7 @@
         "answer": 1,
         "hints": [
           "Which one lets you see where each word stops?",
-          "Put your finger in each gap. Which one has gaps?"
+          "Can you put your finger in each gap?"
         ]
       },
       {
@@ -154,8 +154,8 @@
         "options": [{"numeral": 3}, {"numeral": 4}, {"numeral": 5}],
         "answer": 1,
         "hints": [
-          "Touch each word as you read it. How many did you touch?",
-          "Count the spaces between the words, then add one. How many words?"
+          "Can you touch each word as you read?",
+          "Can you use the spaces to see where each word stops?"
         ]
       },
       {
@@ -164,8 +164,8 @@
         "options": [{"numeral": 3}, {"numeral": 2}, {"numeral": 4}],
         "answer": 0,
         "hints": [
-          "Touch each word as you read it. How many did you touch?",
-          "Count the spaces between the words, then add one. How many words?"
+          "Can you touch each word as you read?",
+          "Can you use the spaces to see where each word stops?"
         ]
       },
       {
@@ -174,8 +174,8 @@
         "options": [{"numeral": 4}, {"numeral": 6}, {"numeral": 5}],
         "answer": 2,
         "hints": [
-          "Touch each word as you read it. How many did you touch?",
-          "Count the spaces between the words, then add one. How many words?"
+          "Can you touch each word as you read?",
+          "Can you use the spaces to see where each word stops?"
         ]
       },
       {
@@ -184,8 +184,8 @@
         "options": [{"numeral": 1}, {"numeral": 2}, {"numeral": 3}],
         "answer": 0,
         "hints": [
-          "Touch each word as you read it. How many did you touch?",
-          "Count the spaces between the words, then add one. How many words?"
+          "Can you touch each word as you read?",
+          "Can you use the spaces to see where each word stops?"
         ]
       },
       {

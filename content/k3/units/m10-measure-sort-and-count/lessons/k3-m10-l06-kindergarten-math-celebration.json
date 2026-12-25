@@ -129,8 +129,8 @@
         "options": [4, 5, 6],
         "answer": 5,
         "hints": [
-          "Use your fingers. How many are in the first group? Hold up 2 fingers.",
-          "Now put up 3 more and count on from 2. How many fingers are up?"
+          "What are the two parts?",
+          "Can you hold up 2 fingers, then put up 3 more?"
         ]
       },
       {
@@ -142,8 +142,8 @@
         "options": [2, 3, 4],
         "answer": 3,
         "hints": [
-          "Take away one means the number just before. Count up to the start number. What did you say just before it?",
-          "Hold up 4 fingers and fold down 1. How many are still up?"
+          "What number comes just before the start number?",
+          "Can you hold up 4 fingers, then fold down 1?"
         ]
       },
       {
@@ -155,8 +155,8 @@
         "options": [3, 4, 5],
         "answer": 4,
         "hints": [
-          "Use your fingers. How many are in the first group? Hold up 1 finger.",
-          "Now put up 3 more and count on from 1. How many fingers are up?"
+          "What is the first number?",
+          "Can you hold up 1 finger, then put up 3 more?"
         ]
       },
       {
@@ -168,8 +168,8 @@
         "options": [2, 3, 4],
         "answer": 3,
         "hints": [
-          "Use your fingers. How many were there at the start? Hold up 5 fingers.",
-          "Now fold down 2 fingers. How many are still up?"
+          "What is the first number?",
+          "Can you hold up 5 fingers, then fold down 2?"
         ]
       },
       {
@@ -181,8 +181,8 @@
         "options": [4, 5, 6],
         "answer": 5,
         "hints": [
-          "Use your fingers. How many are in the first group? Zero means no fingers yet.",
-          "Now put up 5 more and count on from 0. How many fingers are up?"
+          "How many are in the first group?",
+          "Zero means no fingers yet, so can you put up 5 fingers?"
         ]
       },
       {
@@ -194,8 +194,8 @@
         "options": [0, 1, 2],
         "answer": 0,
         "hints": [
-          "Start with 3. If all 3 go away, are any left?",
-          "Hold up fingers for the start, then fold them all down. How many are still up?"
+          "If they all go away, are any left?",
+          "Can you hold up 3 fingers, then fold them all down?"
         ]
       },
       {
@@ -207,8 +207,8 @@
         "step": 10,
         "options": [59, 60, 61],
         "hints": [
-          "Each number is ten more than the one before. Read them out loud. What goes in the gap?",
-          "What is ten more than 50? Picture one more bundle of ten."
+          "How much bigger is each number than the one before?",
+          "What is ten more than 50?"
         ]
       },
       {
@@ -220,8 +220,8 @@
         "step": 10,
         "options": [100, 101, 110],
         "hints": [
-          "Each number is ten more than the one before. Read them out loud. What goes in the gap?",
-          "What is ten more than 90? Picture one more bundle of ten."
+          "How much bigger is each number than the one before?",
+          "What is ten more than 90?"
         ]
       },
       {
@@ -232,8 +232,8 @@
         "missing": [60],
         "options": [59, 60, 61],
         "hints": [
-          "Point to each number and count along out loud. What do you say in the gap?",
-          "What comes just after 59? Say 59, then the next number."
+          "Can you point to each number and count along?",
+          "What number comes just after 59?"
         ]
       },
       {
@@ -244,8 +244,8 @@
         "missing": [99],
         "options": [98, 99, 100],
         "hints": [
-          "Point to each number and count along out loud. What do you say in the gap?",
-          "What comes just after 98? Say 98, then the next number."
+          "Can you point to each number and count along?",
+          "What number comes just after 98?"
         ]
       },
       {
@@ -258,8 +258,8 @@
         "answer": 5,
         "picture": "balloon",
         "hints": [
-          "Count the pictures. How many are in the first group? Hold up 3 fingers.",
-          "Now put up 2 more and count on from 3. How many fingers are up?"
+          "How many are in the first group?",
+          "Can you hold up 3 fingers, then put up 2 more?"
         ]
       },
       {
@@ -272,8 +272,8 @@
         "answer": 3,
         "picture": "cupcake",
         "hints": [
-          "Count the pictures. How many were there at the start? Hold up 5 fingers.",
-          "Now fold down 2 fingers. How many are still up?"
+          "How many were there at the start?",
+          "Can you hold up 5 fingers, then fold down 2?"
         ]
       },
       {
@@ -286,8 +286,8 @@
         "answer": 5,
         "picture": "dance",
         "hints": [
-          "Plus one means just one more. Say 4. What comes next?",
-          "Hold up 4 fingers. Put up one more. How many now?"
+          "What does plus one mean?",
+          "Can you hold up 4 fingers, then put up one more?"
         ]
       },
       {
@@ -306,8 +306,8 @@
           "goalPicture": "cake"
         },
         "hints": [
-          "How many squares to the right before the bunny is above the cake?",
-          "Now count the squares down to the cake. How many down arrows?"
+          "Which way does the bunny go first?",
+          "Can you count the squares across, then the squares down?"
         ]
       },
       {

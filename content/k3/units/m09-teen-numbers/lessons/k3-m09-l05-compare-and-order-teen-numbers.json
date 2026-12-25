@@ -120,8 +120,8 @@
         "options": [{"numeral": 13}, {"numeral": 17}],
         "answer": 1,
         "hints": [
-          "Count up from 1. Which do you say later, 13 or 17?",
-          "Picture 13 counters and 17 counters. Which group would have more?"
+          "Count up: which number do you say later?",
+          "Which is more, 13 counters or 17 counters?"
         ]
       },
       {
@@ -130,8 +130,8 @@
         "options": [{"numeral": 19}, {"numeral": 12}],
         "answer": 0,
         "hints": [
-          "Count up from 1. Which do you say later, 19 or 12?",
-          "Picture 19 counters and 12 counters. Which group would have more?"
+          "Count up: which number do you say later?",
+          "Which is more, 19 counters or 12 counters?"
         ]
       },
       {
@@ -140,8 +140,8 @@
         "options": [{"numeral": 15}, {"numeral": 16}],
         "answer": 1,
         "hints": [
-          "Count up from 1. Which do you say later, 15 or 16?",
-          "Picture 15 counters and 16 counters. Which group would have more?"
+          "Count up: which number do you say later?",
+          "Which is more, 15 counters or 16 counters?"
         ]
       },
       {
@@ -150,8 +150,8 @@
         "options": [{"numeral": 18}, {"numeral": 11}],
         "answer": 1,
         "hints": [
-          "Count up from 1. Which do you say first, 18 or 11?",
-          "The number we say first when we count is less. Which one is that?"
+          "Count up: which number do you say first?",
+          "Which group would be smaller, 18 counters or 11 counters?"
         ]
       },
       {
@@ -160,8 +160,8 @@
         "options": [{"picture": "frog", "dots": 6}, {"picture": "frog", "dots": 9}],
         "answer": 1,
         "hints": [
-          "Match them up in your head: one from this side, one from that side. Which side has some left over?",
-          "Count each group. Which number comes later when you count?"
+          "Which group has some left over when you match them up?",
+          "Count each group: which number comes later?"
         ]
       },
       {
@@ -170,8 +170,8 @@
         "options": [{"picture": "bird", "dots": 8}, {"picture": "bird", "dots": 5}],
         "answer": 1,
         "hints": [
-          "Match them up in your head: one from this side, one from that side. Which side runs out first?",
-          "Count each group. Which number comes first when you count?"
+          "Which group runs out first when you match them up?",
+          "Count each group: which number comes first?"
         ]
       },
       {
@@ -184,8 +184,8 @@
         ],
         "answer": 2,
         "hints": [
-          "Count each group. Did you get the same number both times?",
-          "Match them up, one from each side. Are any left over? Where?"
+          "How many are in each group?",
+          "Match them up: are any left over?"
         ]
       },
       {
@@ -194,8 +194,8 @@
         "options": [{"picture": "star", "dots": 14}, {"picture": "star", "dots": 18}],
         "answer": 1,
         "hints": [
-          "Match them up in your head: one from this side, one from that side. Which side has some left over?",
-          "Count each group. Which number comes later when you count?"
+          "Which group has some left over when you match them up?",
+          "Count each group: which number comes later?"
         ]
       },
       {
@@ -203,8 +203,8 @@
         "say": "Put the numbers in order from smallest to biggest.",
         "items": [{"numeral": 11}, {"numeral": 13}, {"numeral": 15}],
         "hints": [
-          "Every number has one ten. Look at the second digit. Which one has the fewest extras?",
-          "Count from 10 out loud. Which card do you say first?"
+          "Which number has the fewest extras?",
+          "Count from 10: which card do you say first?"
         ]
       },
       {
@@ -212,8 +212,8 @@
         "say": "Put the numbers in order from smallest to biggest.",
         "items": [{"numeral": 12}, {"numeral": 14}, {"numeral": 16}, {"numeral": 19}],
         "hints": [
-          "Every number has one ten. Look at the second digit. Which one has the fewest extras?",
-          "Count from 10 out loud. Which card do you say first?"
+          "Which number has the fewest extras?",
+          "Count from 10: which card do you say first?"
         ]
       },
       {
@@ -221,8 +221,8 @@
         "say": "Put the numbers in order from smallest to biggest.",
         "items": [{"numeral": 17}, {"numeral": 18}, {"numeral": 20}],
         "hints": [
-          "Every number has one ten. Look at the second digit. Which one has the fewest extras?",
-          "Count from 10 out loud. Which card do you say first?"
+          "Which number has the fewest extras?",
+          "Count from 10: which card do you say first?"
         ]
       },
       {

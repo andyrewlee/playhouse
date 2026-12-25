@@ -120,8 +120,8 @@
         "options": [{"picture": "hat"}, {"picture": "hot"}, {"picture": "hut"}],
         "answer": 2,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -131,8 +131,8 @@
         "options": [{"picture": "cap"}, {"picture": "cup"}, {"picture": "cat"}],
         "answer": 1,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -142,8 +142,8 @@
         "options": [{"picture": "hug"}, {"picture": "hut"}, {"picture": "hat"}],
         "answer": 0,
         "hints": [
-          "Say the two parts closer and closer together. What word do you hear?",
-          "Now say them fast, with no stop in the middle. Which picture is it?"
+          "What do you hear when you say the parts closer together?",
+          "Can you say the parts fast, with no stop in the middle?"
         ]
       },
       {
@@ -153,8 +153,8 @@
         "options": [{"picture": "sit"}, {"picture": "sun"}, {"picture": "run"}],
         "answer": 1,
         "hints": [
-          "Say the two parts closer and closer together. What word do you hear?",
-          "Now say them fast, with no stop in the middle. Which picture is it?"
+          "What do you hear when you say the parts closer together?",
+          "Can you say the parts fast, with no stop in the middle?"
         ]
       },
       {
@@ -164,8 +164,8 @@
         "options": [{"picture": "net"}, {"picture": "nut"}, {"picture": "hut"}],
         "answer": 1,
         "hints": [
-          "Say the two parts closer and closer together. What word do you hear?",
-          "Now say them fast, with no stop in the middle. Which picture is it?"
+          "What do you hear when you say the parts closer together?",
+          "Can you say the parts fast, with no stop in the middle?"
         ]
       },
       {
@@ -175,8 +175,8 @@
         "options": [{"picture": "jam"}, {"picture": "mug"}, {"picture": "jug"}],
         "answer": 2,
         "hints": [
-          "Say the two parts closer and closer together. What word do you hear?",
-          "Now say them fast, with no stop in the middle. Which picture is it?"
+          "What do you hear when you say the parts closer together?",
+          "Can you say the parts fast, with no stop in the middle?"
         ]
       },
       {
@@ -185,8 +185,8 @@
         "word": "rug",
         "letters": ["r", "u", "g", "b", "m"],
         "hints": [
-          "Say rug slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of rug? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in rug?",
+          "What sound is in the middle of rug, and what sound is last?"
         ]
       },
       {
@@ -195,8 +195,8 @@
         "word": "run",
         "letters": ["r", "u", "n", "s", "f"],
         "hints": [
-          "Say run slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of run? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in run?",
+          "What sound is in the middle of run, and what sound is last?"
         ]
       },
       {
@@ -205,8 +205,8 @@
         "word": "hut",
         "letters": ["h", "u", "t", "n", "c"],
         "hints": [
-          "Say hut slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of hut? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in hut?",
+          "What sound is in the middle of hut, and what sound is last?"
         ]
       },
       {
@@ -221,7 +221,7 @@
           {"text": "bun", "bin": 1},
           {"text": "hut", "bin": 2}
         ],
-        "hints": ["Cover the first letter. What ending is left?", "Which house has that ending?"]
+        "hints": ["What is left when you cover the first letter?", "Which house has that ending?"]
       },
       {
         "type": "choose",
@@ -229,8 +229,8 @@
         "options": [{"picture": "mug"}, {"picture": "dog"}, {"picture": "sun"}],
         "answer": 0,
         "hints": [
-          "Say dug. Now say each picture name. Which one sounds like dug at the end?",
-          "Listen to the end of dug: -ug. Which picture ends with -ug too?"
+          "Which picture name sounds like dug at the end?",
+          "Can you listen for -ug at the end?"
         ]
       },
       {
@@ -239,8 +239,8 @@
         "options": [{"picture": "fan"}, {"picture": "run"}, {"picture": "nut"}],
         "answer": 1,
         "hints": [
-          "Say fun. Now say each picture name. Which one sounds like fun at the end?",
-          "Listen to the end of fun: -un. Which picture ends with -un too?"
+          "Which picture name sounds like fun at the end?",
+          "Can you listen for -un at the end?"
         ]
       },
       {
@@ -249,8 +249,8 @@
         "options": [{"picture": "bug"}, {"picture": "hut"}, {"picture": "bat"}],
         "answer": 1,
         "hints": [
-          "Say but. Now say each picture name. Which one sounds like but at the end?",
-          "Listen to the end of but: -ut. Which picture ends with -ut too?"
+          "Which picture name sounds like but at the end?",
+          "Can you listen for -ut at the end?"
         ]
       },
       {

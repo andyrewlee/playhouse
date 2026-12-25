@@ -125,8 +125,8 @@
         "options": [{"picture": "pan"}, {"picture": "pen"}, {"picture": "pin"}],
         "answer": 1,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -136,8 +136,8 @@
         "options": [{"picture": "pin"}, {"picture": "pen"}, {"picture": "pan"}],
         "answer": 0,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -147,8 +147,8 @@
         "options": [{"picture": "hen"}, {"picture": "pen"}, {"picture": "hat"}],
         "answer": 0,
         "hints": [
-          "Say the two parts closer and closer together. What word do you hear?",
-          "Now say them fast, with no stop in the middle. Which picture is it?"
+          "What do you hear when you say the parts closer together?",
+          "Can you say the parts fast, with no stop in the middle?"
         ]
       },
       {
@@ -158,8 +158,8 @@
         "options": [{"picture": "net"}, {"picture": "jet"}, {"picture": "vet"}],
         "answer": 1,
         "hints": [
-          "Say the two parts closer and closer together. What word do you hear?",
-          "Now say them fast, with no stop in the middle. Which picture is it?"
+          "What do you hear when you say the parts closer together?",
+          "Can you say the parts fast, with no stop in the middle?"
         ]
       },
       {
@@ -169,8 +169,8 @@
         "options": [{"picture": "red"}, {"picture": "web"}, {"picture": "bed"}],
         "answer": 2,
         "hints": [
-          "Say the two parts closer and closer together. What word do you hear?",
-          "Now say them fast, with no stop in the middle. Which picture is it?"
+          "What do you hear when you say the parts closer together?",
+          "Can you say the parts fast, with no stop in the middle?"
         ]
       },
       {
@@ -180,8 +180,8 @@
         "options": [{"picture": "ten"}, {"picture": "net"}, {"picture": "pen"}],
         "answer": 0,
         "hints": [
-          "Say the two parts closer and closer together. What word do you hear?",
-          "Now say them fast, with no stop in the middle. Which picture is it?"
+          "What do you hear when you say the parts closer together?",
+          "Can you say the parts fast, with no stop in the middle?"
         ]
       },
       {
@@ -190,8 +190,8 @@
         "word": "pen",
         "letters": ["p", "e", "n", "h", "t"],
         "hints": [
-          "Say pen slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of pen? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in pen?",
+          "What sound is in the middle of pen, and what sound is last?"
         ]
       },
       {
@@ -200,8 +200,8 @@
         "word": "vet",
         "letters": ["v", "e", "t", "j", "n"],
         "hints": [
-          "Say vet slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of vet? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in vet?",
+          "What sound is in the middle of vet, and what sound is last?"
         ]
       },
       {
@@ -210,8 +210,8 @@
         "word": "red",
         "letters": ["r", "e", "d", "b", "f"],
         "hints": [
-          "Say red slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of red? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in red?",
+          "What sound is in the middle of red, and what sound is last?"
         ]
       },
       {
@@ -228,7 +228,7 @@
           {"text": "red", "bin": 2},
           {"text": "wet", "bin": 0}
         ],
-        "hints": ["Cover the first letter. What ending is left?", "Which house has that ending?"]
+        "hints": ["What is left when you cover the first letter?", "Which house has that ending?"]
       },
       {
         "type": "next-word",
@@ -238,7 +238,7 @@
         "answer": 1,
         "hints": [
           "Where do you sleep at night?",
-          "Which word has /e/ in the middle, like ten and wet?"
+          "Can you listen for the same middle sound as ten and wet?"
         ]
       },
       {
@@ -247,7 +247,7 @@
         "words": "A red hen sat in a",
         "options": [{"text": "pen"}, {"text": "pet"}, {"text": "pin"}],
         "answer": 0,
-        "hints": ["Read each word. Which one rhymes with hen?", "Which word ends with -en?"]
+        "hints": ["Which word rhymes with hen?", "Can you listen for -en at the end?"]
       },
       {
         "type": "sort",
@@ -259,7 +259,7 @@
           {"text": "bed", "bin": 2},
           {"text": "men", "bin": 0}
         ],
-        "hints": ["Say the word. What sound is at the end?", "Which word has the same ending?"]
+        "hints": ["What do you hear at the end of the word?", "Which word has the same ending?"]
       },
       {
         "type": "done",

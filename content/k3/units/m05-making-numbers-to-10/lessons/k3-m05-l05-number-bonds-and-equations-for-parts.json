@@ -113,8 +113,8 @@
         "resultFirst": true,
         "picture": "star",
         "hints": [
-          "The whole is 7. One part is 4. Hold up 4 fingers. How many more fingers make 7?",
-          "Count on from 4 up to 7, one finger for each number. How many fingers did you put up?"
+          "How many are there in all?",
+          "Can you hold up 4 fingers and count on to 7, one finger for each number?"
         ]
       },
       {
@@ -129,8 +129,8 @@
         "resultFirst": true,
         "picture": "star",
         "hints": [
-          "The whole is 9. One part is 5. How many more than 5 do you need to make 9?",
-          "Hold up 5 fingers. Count on up to 9, one finger for each number. How many more did you put up?"
+          "How many are there in all?",
+          "Can you hold up 5 fingers and count on to 9, one finger for each number?"
         ]
       },
       {
@@ -144,8 +144,8 @@
         "unknown": "b",
         "resultFirst": true,
         "hints": [
-          "The whole is 6. One part is 3. Hold up 3 fingers. How many more fingers make 6?",
-          "Count on from 3 up to 6, one finger for each number. How many fingers did you put up?"
+          "How many are there in all?",
+          "Can you hold up 3 fingers and count on to 6, one finger for each number?"
         ]
       },
       {
@@ -159,8 +159,8 @@
         "unknown": "a",
         "resultFirst": true,
         "hints": [
-          "The whole is 10. One part is 2. How many more than 2 do you need to make 10?",
-          "Hold up 2 fingers. Count on up to 10, one finger for each number. How many more did you put up?"
+          "How many are there in all?",
+          "Can you hold up 2 fingers and count on to 10, one finger for each number?"
         ]
       },
       {
@@ -173,8 +173,8 @@
         "answer": 6,
         "picture": "apple",
         "hints": [
-          "Count the pictures. How many are in the first group? Hold up 4 fingers.",
-          "Now put up 2 more and count on from 4. How many fingers are up?"
+          "How many are in the first group?",
+          "Can you hold up 4 fingers, then put up 2 more?"
         ]
       },
       {
@@ -188,8 +188,8 @@
         "resultFirst": true,
         "picture": "apple",
         "hints": [
-          "Count the pictures. How many are in the first group? Hold up 5 fingers.",
-          "Now put up 3 more and count on from 5. How many fingers are up?"
+          "How many are in the first group?",
+          "Can you hold up 5 fingers, then put up 3 more?"
         ]
       },
       {
@@ -201,8 +201,8 @@
         "options": [6, 7, 8],
         "answer": 7,
         "hints": [
-          "Use your fingers. How many are in the first group? Hold up 3 fingers.",
-          "Now put up 4 more and count on from 3. How many fingers are up?"
+          "What are the two parts?",
+          "Can you hold up 3 fingers, then put up 4 more?"
         ]
       },
       {
@@ -215,8 +215,8 @@
         "answer": 9,
         "resultFirst": true,
         "hints": [
-          "Use your fingers. How many are in the first group? Hold up 6 fingers.",
-          "Now put up 3 more and count on from 6. How many fingers are up?"
+          "What are the two parts?",
+          "Can you hold up 6 fingers, then put up 3 more?"
         ]
       },
       {
@@ -229,8 +229,8 @@
           {"text": "6 and 3", "bin": 2}
         ],
         "hints": [
-          "Find the two parts in the equation. Are they the same as the parts on the card?",
-          "Check the whole too. Does it match?"
+          "What are the two parts on the card?",
+          "Can you find the equation with the same parts and the same whole?"
         ]
       },
       {
@@ -243,8 +243,8 @@
           {"text": "8: 2 and 6", "bin": 2}
         ],
         "hints": [
-          "Find the two parts in the equation. Are they the same as the parts on the card?",
-          "Check the whole too. Does it match?"
+          "What are the two parts on the card?",
+          "Can you find the equation with the same parts and the same whole?"
         ]
       },
       {
@@ -257,8 +257,8 @@
           {"text": "5 and 0", "bin": 2}
         ],
         "hints": [
-          "Find the two parts in the equation. Are they the same as the parts on the card?",
-          "Check the whole too. Does it match?"
+          "What are the two parts on the card?",
+          "Can you find the equation with the same parts and the same whole?"
         ]
       },
       {
@@ -267,8 +267,8 @@
         "options": [{"text": "7 = 3 + 4"}, {"text": "7 = 3 + 3"}, {"text": "4 = 3 + 7"}],
         "answer": 0,
         "hints": [
-          "Find the whole and the two parts. Which equation has all three?",
-          "Hold up the parts on your fingers. Do they make the whole?"
+          "Which number is the whole?",
+          "Can you find the equation with the whole and both parts?"
         ]
       },
       {
@@ -277,8 +277,8 @@
         "options": [{"text": "yes, both sides are 8"}, {"text": "no, it's backwards"}],
         "answer": 0,
         "hints": [
-          "Hold up 5 fingers and then 3 more. How many is that?",
-          "Equals means the same amount as. Is 8 the same amount as 5 and 3?"
+          "How many does each side make?",
+          "Are both sides the same amount?"
         ]
       },
       {
@@ -287,8 +287,8 @@
         "options": [{"numeral": 3}, {"numeral": 4}, {"numeral": 5}],
         "answer": 1,
         "hints": [
-          "Hold up 6 fingers. Can you count on up to 10, one finger for each number?",
-          "How many more fingers did you put up after 6?"
+          "Fill 6 boxes of a ten frame: how many are empty?",
+          "Can you count on from 6 to 10, one finger for each number?"
         ]
       },
       {

@@ -106,8 +106,8 @@
         "answer": 4,
         "arrangement": "line",
         "hints": [
-          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
-          "Count again slowly and stop on the last one. What number did you say on the last one?"
+          "Can you touch each one once as you count?",
+          "Can you start at the first one and stop at the last one?"
         ]
       },
       {
@@ -119,8 +119,8 @@
         "answer": 6,
         "arrangement": "line",
         "hints": [
-          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
-          "Count again slowly and stop on the last one. What number did you say on the last one?"
+          "Can you touch each one once as you count?",
+          "Can you start at the first one and stop at the last one?"
         ]
       },
       {
@@ -132,8 +132,8 @@
         "answer": 7,
         "arrangement": "line",
         "hints": [
-          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
-          "Count again slowly and stop on the last one. What number did you say on the last one?"
+          "Can you touch each one once as you count?",
+          "Can you start at the first one and stop at the last one?"
         ]
       },
       {
@@ -145,8 +145,8 @@
         "answer": 8,
         "arrangement": "line",
         "hints": [
-          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
-          "Count again slowly and stop on the last one. What number did you say on the last one?"
+          "Can you touch each one once as you count?",
+          "Can you start at the first one and stop at the last one?"
         ]
       },
       {
@@ -158,8 +158,8 @@
         "answer": 5,
         "arrangement": "scatter",
         "hints": [
-          "Touch each one once. Count the ones on this side first. How many so far?",
-          "Now count the rest, one touch for each. What number did you say on the last one?"
+          "Where will you start counting?",
+          "Can you touch each one once, starting on one side?"
         ]
       },
       {
@@ -171,8 +171,8 @@
         "answer": 7,
         "arrangement": "scatter",
         "hints": [
-          "Touch each one once. Count the ones on this side first. How many so far?",
-          "Now count the rest, one touch for each. What number did you say on the last one?"
+          "Where will you start counting?",
+          "Can you touch each one once, starting on one side?"
         ]
       },
       {
@@ -184,8 +184,8 @@
         "answer": 9,
         "arrangement": "scatter",
         "hints": [
-          "Touch each one once. Count the ones on this side first. How many so far?",
-          "Now count the rest, one touch for each. What number did you say on the last one?"
+          "Where will you start counting?",
+          "Can you touch each one once, starting on one side?"
         ]
       },
       {
@@ -195,8 +195,8 @@
         "container": "ten-frame",
         "item": "counter",
         "hints": [
-          "Put one counter in a box and count it out loud. Then the next one. What number are you on?",
-          "Your number is 4. When you say 4, stop. How many are on the frame?"
+          "How many are in the boxes so far?",
+          "Can you count each one as you put it in, and stop when you say 4?"
         ]
       },
       {
@@ -206,8 +206,8 @@
         "container": "ten-frame",
         "item": "counter",
         "hints": [
-          "Fill the top row first. How many is a full row?",
-          "Now count on from 5 in the bottom row. Stop when you say 7. Did you stop there?"
+          "How many fill the top row?",
+          "Can you start at 5 and count on in the bottom row until you say 7?"
         ]
       },
       {
@@ -217,8 +217,8 @@
         "container": "ten-frame",
         "item": "counter",
         "hints": [
-          "Fill the top row first. How many is a full row?",
-          "Now count on from 5 in the bottom row. Stop when you say 10. Did you stop there?"
+          "How many fill the top row?",
+          "Can you start at 5 and count on in the bottom row until you say 10?"
         ]
       },
       {
@@ -229,8 +229,8 @@
         "wrong": 2,
         "fix": {"numeral": 3},
         "hints": [
-          "Count the ducks yourself: 1, 2... What comes next?",
-          "Say the robot's numbers out loud: 1, 2, 4. Which number did the robot jump to?"
+          "What number comes after 2?",
+          "Can you count the ducks and stop where the robot is different?"
         ]
       },
       {
@@ -241,8 +241,8 @@
         "wrong": 3,
         "fix": {"numeral": 4},
         "hints": [
-          "Count with me: 1, 2, 3... What do we say next?",
-          "The robot said 3, then 5. What number did it skip?"
+          "What number comes after 3?",
+          "Did the robot say the next number after 3?"
         ]
       },
       {

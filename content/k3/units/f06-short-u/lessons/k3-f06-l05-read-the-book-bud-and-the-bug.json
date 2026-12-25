@@ -112,8 +112,8 @@
         "options": [{"text": "my"}, {"text": "you"}, {"text": "to"}],
         "answer": 1,
         "hints": [
-          "Look at the first letter of each word. you starts with y. Which words start with y?",
-          "Now look at the last letter. you ends with u. Which word ends that way too?"
+          "What is the first letter of each word?",
+          "Can you look for y at the start and u at the end?"
         ]
       },
       {
@@ -123,8 +123,8 @@
         "options": [{"text": "said"}, {"text": "sad"}, {"text": "see"}],
         "answer": 0,
         "hints": [
-          "Look at the first letter of each word. said starts with s. Which words start with s?",
-          "Now check every letter, one at a time: s, a, i, d. Which word has all of them?"
+          "What is the first letter of each word?",
+          "Which one starts with s, ends with d and has 4 letters?"
         ]
       },
       {
@@ -134,8 +134,8 @@
         "options": [{"picture": "kit"}, {"picture": "kid"}, {"picture": "lid"}],
         "answer": 1,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -145,8 +145,8 @@
         "options": [{"picture": "bag"}, {"picture": "bug"}, {"picture": "bus"}],
         "answer": 1,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -156,8 +156,8 @@
         "options": [{"picture": "mug"}, {"picture": "mop"}, {"picture": "map"}],
         "answer": 0,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -167,8 +167,8 @@
         "options": [{"picture": "rat"}, {"picture": "ram"}, {"picture": "rug"}],
         "answer": 2,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -178,8 +178,8 @@
         "options": [{"picture": "sun"}, {"picture": "sit"}, {"picture": "sad"}],
         "answer": 0,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -229,7 +229,7 @@
         ],
         "hints": [
           "What happened at the very start?",
-          "What happened at the very end? Put that last, then fill in the middle."
+          "What happened at the very end?"
         ]
       },
       {
@@ -238,8 +238,8 @@
         "options": [{"picture": "kid"}, {"picture": "bug"}, {"picture": "cat"}],
         "answer": 0,
         "hints": [
-          "Think back to the book. What happened in that part?",
-          "Find that page and read it again. What does it say?"
+          "What happened in that part of the book?",
+          "Can you find that page and read it again?"
         ]
       },
       {
@@ -248,8 +248,8 @@
         "options": [{"text": "in a cup"}, {"text": "in a rug"}, {"text": "in a hat"}],
         "answer": 1,
         "hints": [
-          "Think back to the book. What happened in that part?",
-          "Find that page and read it again. Which answer does it give?"
+          "What happened in that part of the book?",
+          "Can you find that page and read it again?"
         ]
       },
       {
@@ -258,8 +258,8 @@
         "options": [{"text": "You have a bug!"}, {"text": "I like the sun!"}],
         "answer": 0,
         "hints": [
-          "Think back to the book. What happened in that part?",
-          "Find that page and read it again. Which answer does it give?"
+          "What happened in that part of the book?",
+          "Can you find that page and read it again?"
         ]
       },
       {

@@ -109,8 +109,8 @@
         "answer": 0,
         "phoneme": "o",
         "hints": [
-          "Say each picture name slowly. What sound do you hear first?",
-          "Say the sound again, then say each picture name. Which one starts the same way?"
+          "What sound does each picture name start with?",
+          "Can you say the sound again, then say each picture name?"
         ]
       },
       {
@@ -120,8 +120,8 @@
         "answer": 2,
         "phoneme": "u",
         "hints": [
-          "Say each picture name slowly. What sound do you hear first?",
-          "Say the sound again, then say each picture name. Which one starts the same way?"
+          "What sound does each picture name start with?",
+          "Can you say the sound again, then say each picture name?"
         ]
       },
       {
@@ -130,8 +130,8 @@
         "options": [{"text": "→"}, {"text": "←"}, {"text": "↑"}],
         "answer": 0,
         "hints": [
-          "Put your finger where we start reading. Where is it?",
-          "Now move your finger the way we read. Which arrow goes that way?"
+          "Where do we start reading?",
+          "Can you move your finger the way we read?"
         ]
       },
       {
@@ -140,8 +140,8 @@
         "options": [{"text": "↑"}, {"text": "↙"}, {"text": "→"}],
         "answer": 1,
         "hints": [
-          "This line is finished. Which side does the next line start on?",
-          "The next line is lower, and it starts back on the left. Which arrow goes down and to the left?"
+          "Which side does the next line start on?",
+          "Which arrow goes down and back to the left?"
         ]
       },
       {
@@ -160,7 +160,7 @@
         ],
         "hints": [
           "What happened at the very start?",
-          "What happened at the very end? Put that last, then fill in the middle."
+          "What happened at the very end?"
         ]
       },
       {
@@ -173,7 +173,7 @@
         ],
         "hints": [
           "What happened at the very start?",
-          "What happened at the very end? Put that last, then fill in the middle."
+          "What happened at the very end?"
         ]
       },
       {
@@ -186,7 +186,7 @@
         ],
         "hints": [
           "What happened at the very start?",
-          "What happened at the very end? Put that last, then fill in the middle."
+          "What happened at the very end?"
         ]
       },
       {
@@ -195,8 +195,8 @@
         "options": [{"text": "↑"}, {"text": "←"}, {"text": "↓"}],
         "answer": 2,
         "hints": [
-          "Put your finger on the first line. Now find the last line. Is it higher or lower?",
-          "The first line is at the top, and the last line is at the bottom. Which arrow goes that way?"
+          "Is the last line higher or lower than the first line?",
+          "Can you put your finger on the first line and move it to the last line?"
         ]
       },
       {
@@ -205,8 +205,8 @@
         "options": [{"text": "←"}, {"text": "↓"}, {"text": "↑"}],
         "answer": 0,
         "hints": [
-          "Turn a page in a real book. Which way does the page move?",
-          "The page on the right moves over to the other side. Which arrow shows that?"
+          "Which way does the page move?",
+          "Can you turn a page in a real book and watch?"
         ]
       },
       {

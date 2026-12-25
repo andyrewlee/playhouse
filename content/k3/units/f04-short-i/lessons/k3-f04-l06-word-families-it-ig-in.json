@@ -124,8 +124,8 @@
         "options": [{"picture": "fan"}, {"picture": "fin"}, {"picture": "fish"}],
         "answer": 1,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -135,8 +135,8 @@
         "options": [{"picture": "fin"}, {"picture": "fan"}, {"picture": "fox"}],
         "answer": 1,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -146,8 +146,8 @@
         "options": [{"picture": "pig"}, {"picture": "pin"}, {"picture": "pan"}],
         "answer": 0,
         "hints": [
-          "Say the two parts closer and closer together. What word do you hear?",
-          "Now say them fast, with no stop in the middle. Which picture is it?"
+          "What do you hear when you say the parts closer together?",
+          "Can you say the parts fast, with no stop in the middle?"
         ]
       },
       {
@@ -157,8 +157,8 @@
         "options": [{"picture": "fan"}, {"picture": "fin"}, {"picture": "fish"}],
         "answer": 1,
         "hints": [
-          "Say the two parts closer and closer together. What word do you hear?",
-          "Now say them fast, with no stop in the middle. Which picture is it?"
+          "What do you hear when you say the parts closer together?",
+          "Can you say the parts fast, with no stop in the middle?"
         ]
       },
       {
@@ -168,8 +168,8 @@
         "options": [{"picture": "kit"}, {"picture": "cat"}, {"picture": "kid"}],
         "answer": 0,
         "hints": [
-          "Say the two parts closer and closer together. What word do you hear?",
-          "Now say them fast, with no stop in the middle. Which picture is it?"
+          "What do you hear when you say the parts closer together?",
+          "Can you say the parts fast, with no stop in the middle?"
         ]
       },
       {
@@ -179,8 +179,8 @@
         "options": [{"picture": "web"}, {"picture": "wig"}, {"picture": "pig"}],
         "answer": 1,
         "hints": [
-          "Say the two parts closer and closer together. What word do you hear?",
-          "Now say them fast, with no stop in the middle. Which picture is it?"
+          "What do you hear when you say the parts closer together?",
+          "Can you say the parts fast, with no stop in the middle?"
         ]
       },
       {
@@ -189,8 +189,8 @@
         "word": "dig",
         "letters": ["d", "i", "g", "w", "p"],
         "hints": [
-          "Say dig slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of dig? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in dig?",
+          "What sound is in the middle of dig, and what sound is last?"
         ]
       },
       {
@@ -199,8 +199,8 @@
         "word": "pin",
         "letters": ["p", "i", "n", "f", "t"],
         "hints": [
-          "Say pin slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of pin? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in pin?",
+          "What sound is in the middle of pin, and what sound is last?"
         ]
       },
       {
@@ -209,8 +209,8 @@
         "word": "sit",
         "letters": ["s", "i", "t", "k", "h"],
         "hints": [
-          "Say sit slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of sit? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in sit?",
+          "What sound is in the middle of sit, and what sound is last?"
         ]
       },
       {
@@ -225,7 +225,7 @@
           {"text": "dig", "bin": 1},
           {"text": "win", "bin": 2}
         ],
-        "hints": ["Cover the first letter. What ending is left?", "Which house has that ending?"]
+        "hints": ["What is left when you cover the first letter?", "Which house has that ending?"]
       },
       {
         "type": "next-word",
@@ -235,7 +235,7 @@
         "answer": 2,
         "hints": [
           "Which word rhymes with big and pig?",
-          "Listen for -ig. Which word ends with -ig?"
+          "Can you listen for -ig at the end?"
         ]
       },
       {
@@ -245,8 +245,8 @@
         "options": [{"text": "jig"}, {"text": "Jim"}, {"text": "jam"}],
         "answer": 0,
         "hints": [
-          "Read each word. Which one rhymes with pig and wig?",
-          "Which word ends with -ig, like big, pig and wig?"
+          "Which word rhymes with pig and wig?",
+          "Can you listen for -ig at the end?"
         ]
       },
       {
@@ -255,8 +255,8 @@
         "options": [{"picture": "pig"}, {"picture": "pin"}, {"picture": "bat"}],
         "answer": 0,
         "hints": [
-          "Say big. Now say each picture name. Which one sounds like big at the end?",
-          "Listen to the end of big: -ig. Which picture ends with -ig too?"
+          "Which picture name sounds like big at the end?",
+          "Can you listen for -ig at the end?"
         ]
       },
       {
@@ -265,8 +265,8 @@
         "options": [{"picture": "sit"}, {"picture": "fin"}, {"picture": "fan"}],
         "answer": 1,
         "hints": [
-          "Say tin. Now say each picture name. Which one sounds like tin at the end?",
-          "Listen to the end of tin: -in. Which picture ends with -in too?"
+          "Which picture name sounds like tin at the end?",
+          "Can you listen for -in at the end?"
         ]
       },
       {
@@ -275,8 +275,8 @@
         "options": [{"picture": "wig"}, {"picture": "kit"}, {"picture": "cat"}],
         "answer": 1,
         "hints": [
-          "Say fit. Now say each picture name. Which one sounds like fit at the end?",
-          "Listen to the end of fit: -it. Which picture ends with -it too?"
+          "Which picture name sounds like fit at the end?",
+          "Can you listen for -it at the end?"
         ]
       },
       {

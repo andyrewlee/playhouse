@@ -109,8 +109,8 @@
         ],
         "answer": 1,
         "hints": [
-          "How many sticks did you hear? Each stick is one side.",
-          "Which shape has that many sides? Count the sides on each one."
+          "How many sticks did you hear?",
+          "If each stick is one side, which shape has that many sides?"
         ]
       },
       {
@@ -123,8 +123,8 @@
         ],
         "answer": 0,
         "hints": [
-          "How many sticks did you hear? Each stick is one side.",
-          "Which shape has that many sides? Count the sides on each one."
+          "How many sticks did you hear?",
+          "If each stick is one side, which shape has that many sides?"
         ]
       },
       {
@@ -137,8 +137,8 @@
         ],
         "answer": 2,
         "hints": [
-          "How many sticks did you hear? Each stick is one side.",
-          "Which shape has that many sides? Count the sides on each one."
+          "How many sticks did you hear?",
+          "If each stick is one side, which shape has that many sides?"
         ]
       },
       {
@@ -151,8 +151,8 @@
         ],
         "answer": 0,
         "hints": [
-          "How many sticks did you hear? Each stick is one side.",
-          "Which shape has that many sides? Count the sides on each one."
+          "How many sticks did you hear?",
+          "If each stick is one side, which shape has that many sides?"
         ]
       },
       {
@@ -165,7 +165,7 @@
         ],
         "answer": 1,
         "hints": [
-          "Sticks are straight. Are all the sides of each shape straight?",
+          "Are all the sides of each shape straight?",
           "Which shape is round all the way?"
         ]
       },
@@ -175,8 +175,8 @@
         "options": [{"numeral": 3}, {"numeral": 4}, {"numeral": 6}],
         "answer": 0,
         "hints": [
-          "Picture the shape. How many sides or corners does it have?",
-          "Each side needs one stick, and each corner needs one clay ball. How many does that make?"
+          "Can you draw the shape in the air?",
+          "If each side is one stick and each corner is one clay ball, how many do you need?"
         ]
       },
       {
@@ -185,8 +185,8 @@
         "options": [{"numeral": 3}, {"numeral": 4}, {"numeral": 5}],
         "answer": 1,
         "hints": [
-          "Picture the shape. How many sides or corners does it have?",
-          "Each side needs one stick, and each corner needs one clay ball. How many does that make?"
+          "Can you draw the shape in the air?",
+          "If each side is one stick and each corner is one clay ball, how many do you need?"
         ]
       },
       {
@@ -195,8 +195,8 @@
         "options": [{"numeral": 4}, {"numeral": 5}, {"numeral": 6}],
         "answer": 2,
         "hints": [
-          "Picture the shape. How many sides or corners does it have?",
-          "Each side needs one stick, and each corner needs one clay ball. How many does that make?"
+          "Can you draw the shape in the air?",
+          "If each side is one stick and each corner is one clay ball, how many do you need?"
         ]
       },
       {
@@ -205,8 +205,8 @@
         "options": [{"picture": "thumbs-up", "text": "Yes"}, {"picture": "no-sign", "text": "No"}],
         "answer": 1,
         "hints": [
-          "Run your finger around the shape. Can your finger fall out at the gap?",
-          "A closed shape has no gaps. Does this one have a gap?"
+          "Can your finger fall out at the gap?",
+          "Does a closed shape have any gaps?"
         ]
       },
       {

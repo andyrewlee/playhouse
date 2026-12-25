@@ -112,8 +112,8 @@
         "answer": 1,
         "phoneme": "b",
         "hints": [
-          "Say each picture name slowly. What sound do you hear first?",
-          "Say the sound again, then say each picture name. Which one starts the same way?"
+          "What sound does each picture name start with?",
+          "Can you say the sound again, then say each picture name?"
         ]
       },
       {
@@ -123,8 +123,8 @@
         "answer": 1,
         "phoneme": "h",
         "hints": [
-          "Say each picture name slowly. What sound do you hear first?",
-          "Say the sound again, then say each picture name. Which one starts the same way?"
+          "What sound does each picture name start with?",
+          "Can you say the sound again, then say each picture name?"
         ]
       },
       {
@@ -133,8 +133,8 @@
         "options": [{"numeral": 3}, {"numeral": 4}, {"numeral": 5}],
         "answer": 1,
         "hints": [
-          "Say the sentence slowly with a finger up for each word. How many fingers?",
-          "Tap the table once for each word. How many taps?"
+          "Can you put up a finger for each word?",
+          "Can you say it slowly and tap once for each word?"
         ]
       },
       {
@@ -143,8 +143,8 @@
         "options": [{"numeral": 3}, {"numeral": 2}, {"numeral": 4}],
         "answer": 0,
         "hints": [
-          "Say the sentence slowly with a finger up for each word. How many fingers?",
-          "Tap the table once for each word. How many taps?"
+          "Can you put up a finger for each word?",
+          "Can you say it slowly and tap once for each word?"
         ]
       },
       {
@@ -153,8 +153,8 @@
         "options": [{"numeral": 4}, {"numeral": 5}, {"numeral": 6}],
         "answer": 2,
         "hints": [
-          "Say the sentence slowly with a finger up for each word. How many fingers?",
-          "Tap the table once for each word. How many taps?"
+          "Can you put up a finger for each word?",
+          "Can you say it slowly and tap once for each word?"
         ]
       },
       {
@@ -163,8 +163,8 @@
         "options": [{"numeral": 1}, {"numeral": 2}, {"numeral": 3}],
         "answer": 0,
         "hints": [
-          "Say the sentence slowly with a finger up for each word. How many fingers?",
-          "Tap the table once for each word. How many taps?"
+          "Can you put up a finger for each word?",
+          "Can you say it slowly and tap once for each word?"
         ]
       },
       {
@@ -174,7 +174,7 @@
         "items": [{"text": "cat", "bin": 0}, {"text": "dog", "bin": 1}, {"text": "sun", "bin": 2}],
         "hints": [
           "What is the first letter of the word?",
-          "Which word starts the same way? Do all the other letters match too?"
+          "Can you find the word with all the same letters?"
         ]
       },
       {
@@ -184,7 +184,7 @@
         "items": [{"text": "map", "bin": 0}, {"text": "pam", "bin": 1}, {"text": "amp", "bin": 2}],
         "hints": [
           "What is the first letter of the word?",
-          "Which word starts the same way? Do all the other letters match too?"
+          "Can you find the word with all the same letters?"
         ]
       },
       {
@@ -194,7 +194,7 @@
         "items": [{"text": "bed", "bin": 0}, {"text": "deb", "bin": 1}, {"text": "hen", "bin": 2}],
         "hints": [
           "What is the first letter of the word?",
-          "Which word starts the same way? Do all the other letters match too?"
+          "Can you find the word with all the same letters?"
         ]
       },
       {
@@ -203,8 +203,8 @@
         "options": [{"text": "cat"}, {"text": "caterpillar"}],
         "answer": 1,
         "hints": [
-          "Say the word. Is it a long word or a short word?",
-          "Long words usually have more letters. Which one is longer?"
+          "Is it a long word or a short word?",
+          "Which word has more letters?"
         ]
       },
       {
@@ -213,8 +213,8 @@
         "options": [{"text": "bee"}, {"text": "butterfly"}],
         "answer": 0,
         "hints": [
-          "Say the word. Is it a long word or a short word?",
-          "Long words usually have more letters. Which one is longer?"
+          "Is it a long word or a short word?",
+          "Which word has more letters?"
         ]
       },
       {
@@ -223,8 +223,8 @@
         "options": [{"text": "watermelon"}, {"text": "fig"}],
         "answer": 0,
         "hints": [
-          "Say the word. Is it a long word or a short word?",
-          "Long words usually have more letters. Which one is longer?"
+          "Is it a long word or a short word?",
+          "Which word has more letters?"
         ]
       },
       {
@@ -233,8 +233,8 @@
         "options": [{"text": "alligator"}, {"text": "ox"}],
         "answer": 1,
         "hints": [
-          "Say the word. Is it a long word or a short word?",
-          "Long words usually have more letters. Which one is longer?"
+          "Is it a long word or a short word?",
+          "Which word has more letters?"
         ]
       },
       {

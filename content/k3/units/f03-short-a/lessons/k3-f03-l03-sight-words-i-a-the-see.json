@@ -111,8 +111,8 @@
         "options": [{"picture": "hat"}, {"picture": "cap"}, {"picture": "cat"}],
         "answer": 0,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -122,8 +122,8 @@
         "options": [{"picture": "can"}, {"picture": "fan"}, {"picture": "pan"}],
         "answer": 2,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -133,8 +133,8 @@
         "options": [{"text": "a"}, {"text": "the"}, {"text": "see"}, {"text": "cat"}],
         "answer": 1,
         "hints": [
-          "Look at the first letter of each word. the starts with t. Which words start with t?",
-          "Now look at the last letter. the ends with e. Which word ends that way too?"
+          "What is the first letter of each word?",
+          "Can you look for t at the start and e at the end?"
         ]
       },
       {
@@ -144,8 +144,8 @@
         "options": [{"text": "sat"}, {"text": "the"}, {"text": "I"}, {"text": "see"}],
         "answer": 3,
         "hints": [
-          "Look at the first letter of each word. see starts with s. Which words start with s?",
-          "Now look at the last letter. see ends with e. Which word ends that way too?"
+          "What is the first letter of each word?",
+          "Can you look for s at the start and e at the end?"
         ]
       },
       {
@@ -154,7 +154,7 @@
         "word": "I",
         "options": [{"text": "a"}, {"text": "I"}, {"text": "the"}, {"text": "see"}],
         "answer": 1,
-        "hints": ["How many letters does the word have?", "Which word is just one letter, I?"]
+        "hints": ["How many letters does the word have?", "Can you find the word that is just one big letter?"]
       },
       {
         "type": "read-word",
@@ -162,7 +162,7 @@
         "word": "a",
         "options": [{"text": "I"}, {"text": "a"}, {"text": "at"}, {"text": "the"}],
         "answer": 1,
-        "hints": ["How many letters does the word have?", "Which word is just one letter, a?"]
+        "hints": ["How many letters does the word have?", "Can you find the word that is just one small letter?"]
       },
       {
         "type": "sort",
@@ -170,8 +170,8 @@
         "bins": [{"text": "the"}, {"text": "see"}, {"letter": "a"}],
         "items": [{"text": "The", "bin": 0}, {"text": "See", "bin": 1}, {"letter": "A", "bin": 2}],
         "hints": [
-          "Big letter or small letter, it's the same word. What letters come after the first one?",
-          "Which word has the same letters in the same order?"
+          "What letters come after the first one?",
+          "Can you find the word with the same letters in the same order?"
         ]
       },
       {
@@ -180,8 +180,8 @@
         "bins": [{"text": "cat"}, {"text": "the"}, {"text": "map"}],
         "items": [{"text": "Cat", "bin": 0}, {"text": "The", "bin": 1}, {"text": "Map", "bin": 2}],
         "hints": [
-          "Big letter or small letter, it's the same word. What letters come after the first one?",
-          "Which word has the same letters in the same order?"
+          "What letters come after the first one?",
+          "Can you find the word with the same letters in the same order?"
         ]
       },
       {
@@ -190,8 +190,8 @@
         "bins": [{"text": "see"}, {"text": "hat"}, {"letter": "a"}],
         "items": [{"text": "See", "bin": 0}, {"text": "Hat", "bin": 1}, {"letter": "A", "bin": 2}],
         "hints": [
-          "Big letter or small letter, it's the same word. What letters come after the first one?",
-          "Which word has the same letters in the same order?"
+          "What letters come after the first one?",
+          "Can you find the word with the same letters in the same order?"
         ]
       },
       {
@@ -205,8 +205,8 @@
         "options": [{"text": "I see a hat."}, {"text": "I see a cat."}, {"text": "I see a map."}],
         "answer": 0,
         "hints": [
-          "What did you see in the picture?",
-          "Read the last word of each sentence. Which one says hat?"
+          "What did you see?",
+          "Can you read the last word of each sentence?"
         ]
       },
       {
@@ -220,8 +220,8 @@
         "options": [{"text": "I see a man."}, {"text": "I see a fan."}, {"text": "I see a van."}],
         "answer": 1,
         "hints": [
-          "What did you see in the picture?",
-          "Read the last word of each sentence. Which one says fan?"
+          "What did you see?",
+          "Can you read the last word of each sentence?"
         ]
       },
       {
@@ -239,8 +239,8 @@
         ],
         "answer": 2,
         "hints": [
-          "What did you see in the picture?",
-          "Read the last word of each sentence. Which one says rat?"
+          "What did you see?",
+          "Can you read the last word of each sentence?"
         ]
       },
       {
@@ -254,8 +254,8 @@
         "options": [{"text": "I see a pan."}, {"text": "I see a can."}, {"text": "I see a cap."}],
         "answer": 0,
         "hints": [
-          "What did you see in the picture?",
-          "Read the last word of each sentence. Which one says pan?"
+          "What did you see?",
+          "Can you read the last word of each sentence?"
         ]
       },
       {
@@ -265,8 +265,8 @@
         "options": [{"text": "tan"}, {"text": "the"}, {"text": "see"}, {"text": "a"}],
         "answer": 1,
         "hints": [
-          "Look at the first letter of each word. the starts with t. Which words start with t?",
-          "Now look at the last letter. the ends with e. Which word ends that way too?"
+          "What is the first letter of each word?",
+          "Can you look for t at the start and e at the end?"
         ]
       },
       {
@@ -276,8 +276,8 @@
         "options": [{"text": "sat"}, {"text": "a"}, {"text": "the"}, {"text": "see"}],
         "answer": 3,
         "hints": [
-          "Look at the first letter of each word. see starts with s. Which words start with s?",
-          "Now look at the last letter. see ends with e. Which word ends that way too?"
+          "What is the first letter of each word?",
+          "Can you look for s at the start and e at the end?"
         ]
       },
       {

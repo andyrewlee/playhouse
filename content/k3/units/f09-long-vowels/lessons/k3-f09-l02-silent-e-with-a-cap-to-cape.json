@@ -101,8 +101,8 @@
         "options": [{"picture": "can"}, {"picture": "fan"}, {"picture": "van"}],
         "answer": 0,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -112,8 +112,8 @@
         "options": [{"picture": "can"}, {"picture": "fan"}, {"picture": "man"}],
         "answer": 1,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -122,8 +122,8 @@
         "options": [{"picture": "cap"}, {"picture": "cape"}],
         "answer": 1,
         "hints": [
-          "Say both words. In which one does the a say its name?",
-          "Listen again: cap, cape. Which one has the a that says its name?"
+          "In which word does the a say its name?",
+          "Can you say both words and listen to the middle?"
         ]
       },
       {
@@ -133,7 +133,7 @@
         "answer": 0,
         "hints": [
           "In which word does the vowel say its name?",
-          "Look for a silent e at the end. Which word has one?"
+          "Can you look for a silent e at the end?"
         ]
       },
       {
@@ -143,7 +143,7 @@
         "answer": 1,
         "hints": [
           "In which word does the vowel say its name?",
-          "Look for a silent e at the end. Which word has one?"
+          "Can you look for a silent e at the end?"
         ]
       },
       {
@@ -153,7 +153,7 @@
         "answer": 0,
         "hints": [
           "In which word does the vowel say its name?",
-          "Look for a silent e at the end. Which word has one?"
+          "Can you look for a silent e at the end?"
         ]
       },
       {
@@ -162,8 +162,8 @@
         "word": "cape",
         "letters": ["c", "a", "p", "e", "t"],
         "hints": [
-          "Say cape slowly. Which sounds do you hear, in order?",
-          "The vowel says its name in cape. Which quiet letter goes at the end to make it do that?"
+          "What sounds do you hear in cape?",
+          "Which quiet letter at the end makes the vowel say its name?"
         ]
       },
       {
@@ -172,8 +172,8 @@
         "word": "cake",
         "letters": ["c", "a", "k", "e", "p"],
         "hints": [
-          "Say cake slowly. Which sounds do you hear, in order?",
-          "The vowel says its name in cake. Which quiet letter goes at the end to make it do that?"
+          "What sounds do you hear in cake?",
+          "Which quiet letter at the end makes the vowel say its name?"
         ]
       },
       {
@@ -182,8 +182,8 @@
         "word": "gate",
         "letters": ["g", "a", "t", "e", "d"],
         "hints": [
-          "Say gate slowly. Which sounds do you hear, in order?",
-          "The vowel says its name in gate. Which quiet letter goes at the end to make it do that?"
+          "What sounds do you hear in gate?",
+          "Which quiet letter at the end makes the vowel say its name?"
         ]
       },
       {
@@ -192,8 +192,8 @@
         "word": "rake",
         "letters": ["r", "a", "k", "e", "m"],
         "hints": [
-          "Say rake slowly. Which sounds do you hear, in order?",
-          "The vowel says its name in rake. Which quiet letter goes at the end to make it do that?"
+          "What sounds do you hear in rake?",
+          "Which quiet letter at the end makes the vowel say its name?"
         ]
       },
       {
@@ -203,8 +203,8 @@
         "options": [{"picture": "cap"}, {"picture": "cape"}, {"picture": "cake"}],
         "answer": 0,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -214,8 +214,8 @@
         "options": [{"picture": "cap"}, {"picture": "cape"}, {"picture": "tape"}],
         "answer": 1,
         "hints": [
-          "Peek at the end of the word first. Is there a silent e?",
-          "A silent e makes the vowel say its name. Say each sound and slide. Which picture is it?"
+          "Is there a silent e at the end?",
+          "What does a silent e make the vowel say?"
         ]
       },
       {
@@ -225,8 +225,8 @@
         "options": [{"picture": "cape"}, {"picture": "tape"}, {"picture": "game"}],
         "answer": 1,
         "hints": [
-          "Peek at the end of the word first. Is there a silent e?",
-          "A silent e makes the vowel say its name. Say each sound and slide. Which picture is it?"
+          "Is there a silent e at the end?",
+          "What does a silent e make the vowel say?"
         ]
       },
       {
@@ -236,8 +236,8 @@
         "options": [{"picture": "gate"}, {"picture": "lake"}, {"picture": "rake"}],
         "answer": 0,
         "hints": [
-          "Peek at the end of the word first. Is there a silent e?",
-          "A silent e makes the vowel say its name. Say each sound and slide. Which picture is it?"
+          "Is there a silent e at the end?",
+          "What does a silent e make the vowel say?"
         ]
       },
       {
@@ -247,8 +247,8 @@
         "options": [{"picture": "rake"}, {"picture": "lake"}, {"picture": "cake"}],
         "answer": 1,
         "hints": [
-          "Peek at the end of the word first. Is there a silent e?",
-          "A silent e makes the vowel say its name. Say each sound and slide. Which picture is it?"
+          "Is there a silent e at the end?",
+          "What does a silent e make the vowel say?"
         ]
       },
       {

@@ -111,8 +111,8 @@
         "options": [{"text": "me"}, {"text": "my"}, {"text": "we"}, {"text": "see"}],
         "answer": 0,
         "hints": [
-          "Look at the first letter of each word. me starts with m. Which words start with m?",
-          "Now look at the last letter. me ends with e. Which word ends that way too?"
+          "What is the first letter of each word?",
+          "Can you look for m at the start and e at the end?"
         ]
       },
       {
@@ -122,8 +122,8 @@
         "options": [{"text": "here"}, {"text": "have"}, {"text": "the"}, {"text": "said"}],
         "answer": 0,
         "hints": [
-          "Look at the first letter of each word. here starts with h. Which words start with h?",
-          "Now check every letter, one at a time: h, e, r, e. Which word has all of them?"
+          "What is the first letter of each word?",
+          "Can you look for h and then e at the start?"
         ]
       },
       {
@@ -133,8 +133,8 @@
         "options": [{"text": "play"}, {"text": "look"}, {"text": "like"}, {"text": "said"}],
         "answer": 0,
         "hints": [
-          "Look at the first letter of each word. play starts with p. Which words start with p?",
-          "Now look at the last letter. play ends with y. Which word ends that way too?"
+          "What is the first letter of each word?",
+          "Can you look for p at the start and y at the end?"
         ]
       },
       {
@@ -144,8 +144,8 @@
         "options": [{"text": "like"}, {"text": "here"}, {"text": "little"}, {"text": "have"}],
         "answer": 2,
         "hints": [
-          "Look at the first letter of each word. little starts with l. Which words start with l?",
-          "Now check every letter, one at a time: l, i, t, t, l, e. Which word has all of them?"
+          "What is the first letter of each word?",
+          "Which one starts with l, ends with e and has 6 letters?"
         ]
       },
       {
@@ -155,8 +155,8 @@
         "options": [{"text": "go"}, {"text": "for"}, {"text": "down"}, {"text": "come"}],
         "answer": 2,
         "hints": [
-          "Look at the first letter of each word. down starts with d. Which words start with d?",
-          "Now look at the last letter. down ends with n. Which word ends that way too?"
+          "What is the first letter of each word?",
+          "Can you look for d at the start and n at the end?"
         ]
       },
       {
@@ -166,8 +166,8 @@
         "options": [{"text": "we"}, {"text": "was"}, {"text": "is"}, {"text": "said"}],
         "answer": 1,
         "hints": [
-          "Look at the first letter of each word. was starts with w. Which words start with w?",
-          "Now look at the last letter. was ends with s. Which word ends that way too?"
+          "What is the first letter of each word?",
+          "Can you look for w at the start and s at the end?"
         ]
       },
       {
@@ -182,7 +182,7 @@
         ],
         "hints": [
           "What is the first letter of the word?",
-          "Which word starts the same way? Do all the other letters match too?"
+          "Can you find the word with all the same letters?"
         ]
       },
       {
@@ -192,8 +192,8 @@
         "options": [{"picture": "pup"}, {"picture": "cat"}, {"picture": "hen"}],
         "answer": 0,
         "hints": [
-          "Point to each word and read it. Which word names an animal or a thing?",
-          "Read that word again, sound by sound. Which picture shows it?"
+          "Which word names an animal or a thing?",
+          "Can you read that word again, sound by sound?"
         ]
       },
       {
@@ -203,8 +203,8 @@
         "options": [{"picture": "van"}, {"picture": "bus"}, {"picture": "jet"}],
         "answer": 1,
         "hints": [
-          "Point to each word and read it. Which word names an animal or a thing?",
-          "Read that word again, sound by sound. Which picture shows it?"
+          "Which word names an animal or a thing?",
+          "Can you read that word again, sound by sound?"
         ]
       },
       {
@@ -214,8 +214,8 @@
         "options": [{"picture": "sun"}, {"picture": "web"}, {"picture": "bug"}],
         "answer": 2,
         "hints": [
-          "Point to each word and read it. Which word names an animal or a thing?",
-          "Read that word again, sound by sound. Which picture shows it?"
+          "Which word names an animal or a thing?",
+          "Can you read that word again, sound by sound?"
         ]
       },
       {
@@ -230,8 +230,8 @@
         "options": [{"text": "play"}, {"text": "was"}, {"text": "down"}, {"text": "little"}],
         "answer": 1,
         "hints": [
-          "Look at the first letter of each word. was starts with w. Which words start with w?",
-          "Now look at the last letter. was ends with s. Which word ends that way too?"
+          "What is the first letter of each word?",
+          "Can you look for w at the start and s at the end?"
         ]
       },
       {
@@ -241,8 +241,8 @@
         "options": [{"text": "was"}, {"text": "play"}, {"text": "down"}, {"text": "little"}],
         "answer": 2,
         "hints": [
-          "Look at the first letter of each word. down starts with d. Which words start with d?",
-          "Now look at the last letter. down ends with n. Which word ends that way too?"
+          "What is the first letter of each word?",
+          "Can you look for d at the start and n at the end?"
         ]
       },
       {

@@ -115,8 +115,8 @@
         "options": [{"text": "a"}, {"text": "the"}, {"text": "see"}, {"text": "cat"}],
         "answer": 1,
         "hints": [
-          "Look at the first letter of each word. the starts with t. Which words start with t?",
-          "Now look at the last letter. the ends with e. Which word ends that way too?"
+          "What is the first letter of each word?",
+          "Can you look for t at the start and e at the end?"
         ]
       },
       {
@@ -126,8 +126,8 @@
         "options": [{"text": "sat"}, {"text": "the"}, {"text": "I"}, {"text": "see"}],
         "answer": 3,
         "hints": [
-          "Look at the first letter of each word. see starts with s. Which words start with s?",
-          "Now look at the last letter. see ends with e. Which word ends that way too?"
+          "What is the first letter of each word?",
+          "Can you look for s at the start and e at the end?"
         ]
       },
       {
@@ -157,8 +157,8 @@
         "word": "pan",
         "letters": ["p", "a", "n", "m"],
         "hints": [
-          "Say pan slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of pan? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in pan?",
+          "What sound is in the middle of pan, and what sound is last?"
         ]
       },
       {
@@ -167,8 +167,8 @@
         "word": "hat",
         "letters": ["h", "a", "t", "c"],
         "hints": [
-          "Say hat slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of hat? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in hat?",
+          "What sound is in the middle of hat, and what sound is last?"
         ]
       },
       {
@@ -177,8 +177,8 @@
         "word": "rat",
         "letters": ["r", "a", "t", "n", "s"],
         "hints": [
-          "Say rat slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of rat? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in rat?",
+          "What sound is in the middle of rat, and what sound is last?"
         ]
       },
       {
@@ -187,8 +187,8 @@
         "word": "cap",
         "letters": ["c", "a", "p", "t"],
         "hints": [
-          "Say cap slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of cap? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in cap?",
+          "What sound is in the middle of cap, and what sound is last?"
         ]
       },
       {
@@ -197,8 +197,8 @@
         "word": "ham",
         "letters": ["h", "a", "m", "n", "p"],
         "hints": [
-          "Say ham slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of ham? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in ham?",
+          "What sound is in the middle of ham, and what sound is last?"
         ]
       },
       {
@@ -212,8 +212,8 @@
         "options": [{"text": "mp"}, {"text": "map"}, {"text": "pam"}],
         "answer": 1,
         "hints": [
-          "Say the word slowly. How many sounds do you hear?",
-          "Which spelling has a letter for each sound, in the right order?"
+          "How many sounds do you hear in the word?",
+          "Can you look for a letter for each sound, in the right order?"
         ]
       },
       {
@@ -227,8 +227,8 @@
         "options": [{"text": "fan"}, {"text": "fn"}, {"text": "naf"}],
         "answer": 0,
         "hints": [
-          "Say the word slowly. How many sounds do you hear?",
-          "Which spelling has a letter for each sound, in the right order?"
+          "How many sounds do you hear in the word?",
+          "Can you look for a letter for each sound, in the right order?"
         ]
       },
       {
@@ -242,8 +242,8 @@
         "options": [{"text": "gab"}, {"text": "bg"}, {"text": "bag"}],
         "answer": 2,
         "hints": [
-          "Say the word slowly. How many sounds do you hear?",
-          "Which spelling has a letter for each sound, in the right order?"
+          "How many sounds do you hear in the word?",
+          "Can you look for a letter for each sound, in the right order?"
         ]
       },
       {
@@ -257,8 +257,8 @@
         "options": [{"text": "van"}, {"text": "fan"}, {"text": "vn"}],
         "answer": 0,
         "hints": [
-          "Say the word slowly. How many sounds do you hear?",
-          "Which spelling has a letter for each sound, in the right order?"
+          "How many sounds do you hear in the word?",
+          "Can you look for a letter for each sound, in the right order?"
         ]
       },
       {

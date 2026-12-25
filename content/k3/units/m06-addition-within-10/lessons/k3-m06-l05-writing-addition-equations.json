@@ -89,8 +89,8 @@
           {"text": "1 bird and 5 more fly in", "bin": 2}
         ],
         "hints": [
-          "Find the numbers in the story. Which equation has the same numbers?",
-          "Check the total. Does the equation say how many in all?"
+          "Which numbers are in the story?",
+          "Can you find the equation with the same numbers?"
         ]
       },
       {
@@ -103,8 +103,8 @@
           {"text": "4 cats and 1 dog", "bin": 2}
         ],
         "hints": [
-          "Find the numbers in the story. Which equation has the same numbers?",
-          "Check the total. Does the equation say how many in all?"
+          "Which numbers are in the story?",
+          "Can you find the equation with the same numbers?"
         ]
       },
       {
@@ -117,8 +117,8 @@
           {"text": "2 dogs and 2 cats", "bin": 2}
         ],
         "hints": [
-          "Find the numbers in the story. Which equation has the same numbers?",
-          "Check the total. Does the equation say how many in all?"
+          "Which numbers are in the story?",
+          "Can you find the equation with the same numbers?"
         ]
       },
       {
@@ -131,8 +131,8 @@
         "answer": 6,
         "picture": "cookie",
         "hints": [
-          "This is a double: 3 and 3. Can you show 3 on each hand?",
-          "Now count all the fingers you are holding up. How many?"
+          "Are the two numbers the same?",
+          "Can you show 3 fingers on each hand and count them all?"
         ]
       },
       {
@@ -145,8 +145,8 @@
         "answer": 5,
         "picture": "fish",
         "hints": [
-          "Count the pictures. How many are in the first group? Hold up 1 finger.",
-          "Now put up 4 more and count on from 1. How many fingers are up?"
+          "How many are in the first group?",
+          "Can you hold up 1 finger, then put up 4 more?"
         ]
       },
       {
@@ -159,8 +159,8 @@
         "answer": 5,
         "picture": "kite",
         "hints": [
-          "Count the pictures. How many are in the first group? Hold up 2 fingers.",
-          "Now put up 3 more and count on from 2. How many fingers are up?"
+          "How many are in the first group?",
+          "Can you hold up 2 fingers, then put up 3 more?"
         ]
       },
       {
@@ -173,8 +173,8 @@
         "answer": 7,
         "picture": "car",
         "hints": [
-          "Count the pictures. How many are in the first group? Hold up 5 fingers.",
-          "Now put up 2 more and count on from 5. How many fingers are up?"
+          "How many are in the first group?",
+          "Can you hold up 5 fingers, then put up 2 more?"
         ]
       },
       {
@@ -189,8 +189,8 @@
         "resultFirst": true,
         "picture": "ball",
         "hints": [
-          "The whole is 7. One part is 5. Hold up 5 fingers. How many more fingers make 7?",
-          "Count on from 5 up to 7, one finger for each number. How many fingers did you put up?"
+          "How many are there in all?",
+          "Can you hold up 5 fingers and count on to 7, one finger for each number?"
         ]
       },
       {
@@ -205,8 +205,8 @@
         "resultFirst": true,
         "picture": "ball",
         "hints": [
-          "The whole is 6. One part is 3. How many more than 3 do you need to make 6?",
-          "Hold up 3 fingers. Count on up to 6, one finger for each number. How many more did you put up?"
+          "How many are there in all?",
+          "Can you hold up 3 fingers and count on to 6, one finger for each number?"
         ]
       },
       {
@@ -219,8 +219,8 @@
         "answer": 8,
         "picture": "ball",
         "hints": [
-          "This is a double: 4 and 4. Can you show 4 on each hand?",
-          "Now count all the fingers you are holding up. How many?"
+          "Are the two numbers the same?",
+          "Can you show 4 fingers on each hand and count them all?"
         ]
       },
       {
@@ -234,8 +234,8 @@
         "resultFirst": true,
         "picture": "ball",
         "hints": [
-          "This is a double: 2 and 2. Can you show 2 on each hand?",
-          "Now count all the fingers you are holding up. How many?"
+          "Are the two numbers the same?",
+          "Can you show 2 fingers on each hand and count them all?"
         ]
       },
       {

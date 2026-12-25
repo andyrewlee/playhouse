@@ -109,8 +109,8 @@
         "missing": [4],
         "options": [3, 4, 5],
         "hints": [
-          "Put your finger on 3. Don't count 3 again. Hop forward one space at a time. How many hops will you make?",
-          "Say each number you land on, and put up one finger for each hop. Which number are you on after 1 hop?"
+          "Which way do you hop to go forward?",
+          "Can you put your finger on 3 and hop forward once?"
         ]
       },
       {
@@ -121,8 +121,8 @@
         "missing": [7],
         "options": [6, 7, 8],
         "hints": [
-          "Put your finger on 6. Don't count 6 again. Hop forward one space at a time. How many hops will you make?",
-          "Say each number you land on, and put up one finger for each hop. Which number are you on after 1 hop?"
+          "Which way do you hop to go forward?",
+          "Can you put your finger on 6 and hop forward once?"
         ]
       },
       {
@@ -133,8 +133,8 @@
         "missing": [9],
         "options": [8, 9, 10],
         "hints": [
-          "Put your finger on 8. Don't count 8 again. Hop forward one space at a time. How many hops will you make?",
-          "Say each number you land on, and put up one finger for each hop. Which number are you on after 1 hop?"
+          "Which way do you hop to go forward?",
+          "Can you put your finger on 8 and hop forward once?"
         ]
       },
       {
@@ -145,8 +145,8 @@
         "missing": [10],
         "options": [8, 9, 10],
         "hints": [
-          "Put your finger on 9. Don't count 9 again. Hop forward one space at a time. How many hops will you make?",
-          "Say each number you land on, and put up one finger for each hop. Which number are you on after 1 hop?"
+          "Which way do you hop to go forward?",
+          "Can you put your finger on 9 and hop forward once?"
         ]
       },
       {
@@ -157,8 +157,8 @@
         "missing": [5],
         "options": [4, 5, 6],
         "hints": [
-          "Point to each number and count along out loud. What do you say in the gap?",
-          "What comes just after 4? Say 4, then the next number."
+          "Can you point to each number and count along?",
+          "What number comes just after 4?"
         ]
       },
       {
@@ -169,8 +169,8 @@
         "missing": [7],
         "options": [6, 7, 8],
         "hints": [
-          "Point to each number and count along out loud. What do you say in the gap?",
-          "What comes just after 6? Say 6, then the next number."
+          "Can you point to each number and count along?",
+          "What number comes just after 6?"
         ]
       },
       {
@@ -181,8 +181,8 @@
         "missing": [9],
         "options": [8, 9, 10],
         "hints": [
-          "Point to each number and count along out loud. What do you say in the gap?",
-          "What comes just after 8? Say 8, then the next number."
+          "Can you point to each number and count along?",
+          "What number comes just after 8?"
         ]
       },
       {
@@ -193,8 +193,8 @@
         "missing": [14],
         "options": [13, 14, 15],
         "hints": [
-          "Point to each number and count along out loud. What do you say in the gap?",
-          "What comes just after 13? Say 13, then the next number."
+          "Can you point to each number and count along?",
+          "What number comes just after 13?"
         ]
       },
       {
@@ -203,8 +203,8 @@
         "options": [{"numeral": 4}, {"numeral": 5}, {"numeral": 6}],
         "answer": 2,
         "hints": [
-          "Hold up fingers for how many there were. Now put up one more. How many fingers?",
-          "What number comes right after the first number in the story?"
+          "Are there more now, or fewer?",
+          "What number comes right after the number at the start?"
         ]
       },
       {
@@ -213,8 +213,8 @@
         "options": [{"numeral": 8}, {"numeral": 9}, {"numeral": 7}],
         "answer": 0,
         "hints": [
-          "Hold up fingers for how many there were. Now put up one more. How many fingers?",
-          "What number comes right after the first number in the story?"
+          "Are there more now, or fewer?",
+          "What number comes right after the number at the start?"
         ]
       },
       {
@@ -223,8 +223,8 @@
         "options": [{"numeral": 9}, {"numeral": 10}, {"numeral": 11}],
         "answer": 1,
         "hints": [
-          "Hold up fingers for how many there were. Now put up one more. How many fingers?",
-          "What number comes right after the first number in the story?"
+          "Are there more now, or fewer?",
+          "What number comes right after the number at the start?"
         ]
       },
       {
@@ -234,8 +234,8 @@
         "wrong": 2,
         "fix": {"dots": 5},
         "hints": [
-          "Count the dots on each step. Does each one have one more than the step before?",
-          "What is one more than 4? Which step does not have that many?"
+          "Does each step have one more than the step before?",
+          "What is one more than 4?"
         ]
       },
       {

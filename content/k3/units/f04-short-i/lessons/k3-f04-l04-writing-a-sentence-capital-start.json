@@ -122,8 +122,8 @@
         "options": [{"text": "the"}, {"text": "a"}, {"text": "to"}],
         "answer": 2,
         "hints": [
-          "Look at the first letter of each word. to starts with t. Which words start with t?",
-          "Now look at the last letter. to ends with o. Which word ends that way too?"
+          "What is the first letter of each word?",
+          "Can you look for t at the start and o at the end?"
         ]
       },
       {
@@ -133,8 +133,8 @@
         "options": [{"text": "an"}, {"text": "and"}, {"text": "at"}],
         "answer": 1,
         "hints": [
-          "Look at the first letter of each word. and starts with a. Which words start with a?",
-          "Now look at the last letter. and ends with d. Which word ends that way too?"
+          "What is the first letter of each word?",
+          "Can you look for a at the start and d at the end?"
         ]
       },
       {
@@ -167,8 +167,8 @@
         "say": "Put the words in order. The capital letter goes first.",
         "items": [{"letter": "I"}, {"text": "see"}, {"letter": "a"}, {"text": "pig."}],
         "hints": [
-          "Which word starts with a capital letter? That one goes first.",
-          "Which word has the end mark? That one goes last. Read it to check."
+          "Which word starts with a capital letter?",
+          "Which word has the end mark, so it goes last?"
         ]
       },
       {
@@ -176,8 +176,8 @@
         "say": "Put the words in order. The capital letter goes first.",
         "items": [{"text": "The"}, {"text": "cat"}, {"text": "is"}, {"text": "big."}],
         "hints": [
-          "Which word starts with a capital letter? That one goes first.",
-          "Which word has the end mark? That one goes last. Read it to check."
+          "Which word starts with a capital letter?",
+          "Which word has the end mark, so it goes last?"
         ]
       },
       {
@@ -186,8 +186,8 @@
         "word": "pig",
         "letters": ["p", "i", "g", "a"],
         "hints": [
-          "Say pig slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of pig? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in pig?",
+          "What sound is in the middle of pig, and what sound is last?"
         ]
       },
       {
@@ -196,8 +196,8 @@
         "word": "bat",
         "letters": ["b", "a", "t", "i"],
         "hints": [
-          "Say bat slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of bat? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in bat?",
+          "What sound is in the middle of bat, and what sound is last?"
         ]
       },
       {
@@ -206,8 +206,8 @@
         "word": "wig",
         "letters": ["w", "i", "g", "a"],
         "hints": [
-          "Say wig slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of wig? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in wig?",
+          "What sound is in the middle of wig, and what sound is last?"
         ]
       },
       {
@@ -216,8 +216,8 @@
         "options": [{"text": "I see a pig."}, {"text": "i see a pig."}],
         "answer": 0,
         "hints": [
-          "Look at the very first letter of each one. Is it a capital?",
-          "Now look for the word I and any names. Do they start with capitals too?"
+          "Is the very first letter a capital?",
+          "Can you look for the word I and any names too?"
         ]
       },
       {
@@ -226,8 +226,8 @@
         "options": [{"text": "tim and i sit."}, {"text": "Tim and I sit."}],
         "answer": 1,
         "hints": [
-          "Look at the very first letter of each one. Is it a capital?",
-          "Now look for the word I and any names. Do they start with capitals too?"
+          "Is the very first letter a capital?",
+          "Can you look for the word I and any names too?"
         ]
       },
       {

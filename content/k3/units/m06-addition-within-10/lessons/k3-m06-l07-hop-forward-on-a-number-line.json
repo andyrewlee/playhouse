@@ -91,8 +91,8 @@
         "missing": [8],
         "options": [7, 8, 9],
         "hints": [
-          "Put your finger on 5. Don't count 5 again. Hop forward one space at a time. How many hops will you make?",
-          "Say each number you land on, and put up one finger for each hop. Which number are you on after 3 hops?"
+          "Put your finger on 5: where does your first hop land?",
+          "Can you hop forward 3 times and count each hop?"
         ]
       },
       {
@@ -103,8 +103,8 @@
         "missing": [6],
         "options": [5, 6, 7],
         "hints": [
-          "Put your finger on 2. Don't count 2 again. Hop forward one space at a time. How many hops will you make?",
-          "Say each number you land on, and put up one finger for each hop. Which number are you on after 4 hops?"
+          "Put your finger on 2: where does your first hop land?",
+          "Can you hop forward 4 times and count each hop?"
         ]
       },
       {
@@ -115,8 +115,8 @@
         "missing": [7],
         "options": [6, 7, 8],
         "hints": [
-          "Put your finger on 6. Don't count 6 again. Hop forward one space at a time. How many hops will you make?",
-          "Say each number you land on, and put up one finger for each hop. Which number are you on after 1 hop?"
+          "Which way do you hop to go forward?",
+          "Can you put your finger on 6 and hop forward once?"
         ]
       },
       {
@@ -127,8 +127,8 @@
         "missing": [10],
         "options": [8, 9, 10],
         "hints": [
-          "Put your finger on 7. Don't count 7 again. Hop forward one space at a time. How many hops will you make?",
-          "Say each number you land on, and put up one finger for each hop. Which number are you on after 3 hops?"
+          "Put your finger on 7: where does your first hop land?",
+          "Can you hop forward 3 times and count each hop?"
         ]
       },
       {
@@ -139,8 +139,8 @@
         "missing": [6],
         "options": [5, 6, 7],
         "hints": [
-          "Put your finger on 4. Don't count 4 again. Hop forward one space at a time. How many hops will you make?",
-          "Say each number you land on, and put up one finger for each hop. Which number are you on after 2 hops?"
+          "Put your finger on 4: where does your first hop land?",
+          "Can you hop forward 2 times and count each hop?"
         ]
       },
       {
@@ -151,8 +151,8 @@
         "missing": [6],
         "options": [5, 6, 7],
         "hints": [
-          "Point to each number and count along out loud. What do you say in the gap?",
-          "What comes just after 5? Say 5, then the next number."
+          "Can you point to each number and count along?",
+          "What number comes just after 5?"
         ]
       },
       {
@@ -163,8 +163,8 @@
         "missing": [9],
         "options": [8, 9, 10],
         "hints": [
-          "Point to each number and count along out loud. What do you say in the gap?",
-          "What comes just after 8? Say 8, then the next number."
+          "Can you point to each number and count along?",
+          "What number comes just after 8?"
         ]
       },
       {
@@ -175,8 +175,8 @@
         "missing": [4],
         "options": [3, 4, 5],
         "hints": [
-          "Point to each number and count along out loud. What do you say in the gap?",
-          "What comes just after 3? Say 3, then the next number."
+          "Can you point to each number and count along?",
+          "What number comes just after 3?"
         ]
       },
       {
@@ -187,8 +187,8 @@
         "missing": [9],
         "options": [8, 9, 10],
         "hints": [
-          "Point to each number and count along out loud. What do you say in the gap?",
-          "What comes just after 8? Say 8, then the next number."
+          "Can you point to each number and count along?",
+          "What number comes just after 8?"
         ]
       },
       {
@@ -201,8 +201,8 @@
         "answer": 7,
         "picture": "kid",
         "hints": [
-          "Count the pictures. How many are in the first group? Hold up 4 fingers.",
-          "Now put up 3 more and count on from 4. How many fingers are up?"
+          "How many are in the first group?",
+          "Can you hold up 4 fingers, then put up 3 more?"
         ]
       },
       {
@@ -215,8 +215,8 @@
         "answer": 8,
         "picture": "balloon",
         "hints": [
-          "Count the pictures. How many are in the first group? Hold up 6 fingers.",
-          "Now put up 2 more and count on from 6. How many fingers are up?"
+          "How many are in the first group?",
+          "Can you hold up 6 fingers, then put up 2 more?"
         ]
       },
       {
@@ -229,8 +229,8 @@
         "answer": 5,
         "picture": "rabbit",
         "hints": [
-          "Count the pictures. How many are in the first group? Hold up 3 fingers.",
-          "Now put up 2 more and count on from 3. How many fingers are up?"
+          "How many are in the first group?",
+          "Can you hold up 3 fingers, then put up 2 more?"
         ]
       },
       {

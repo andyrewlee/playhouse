@@ -110,8 +110,8 @@
         ],
         "answer": 2,
         "hints": [
-          "Count each group. Did you get the same number both times?",
-          "Match them up, one from each side. Are any left over? Where?"
+          "How many are in each group?",
+          "Match them up: are any left over?"
         ]
       },
       {
@@ -124,8 +124,8 @@
         ],
         "answer": 2,
         "hints": [
-          "Count each group. Did you get the same number both times?",
-          "Match them up, one from each side. Are any left over? Where?"
+          "How many are in each group?",
+          "Match them up: are any left over?"
         ]
       },
       {
@@ -138,8 +138,8 @@
         ],
         "answer": 1,
         "hints": [
-          "Count each group. Did you get the same number both times?",
-          "Match them up, one from each side. Are any left over? Where?"
+          "How many are in each group?",
+          "Match them up: are any left over?"
         ]
       },
       {
@@ -152,8 +152,8 @@
         ],
         "answer": 2,
         "hints": [
-          "Count each group. Did you get the same number both times?",
-          "Match them up, one from each side. Are any left over? Where?"
+          "How many are in each group?",
+          "Match them up: are any left over?"
         ]
       },
       {
@@ -165,8 +165,8 @@
         "answer": 6,
         "arrangement": "line",
         "hints": [
-          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
-          "Count again slowly and stop on the last one. What number did you say on the last one?"
+          "Can you touch each one once as you count?",
+          "Can you start at the first one and stop at the last one?"
         ]
       },
       {
@@ -178,8 +178,8 @@
         "answer": 6,
         "arrangement": "circle",
         "hints": [
-          "Pick one to start on and remember it. Where will you stop?",
-          "Count around until you get back to your first one. What was the last number you said?"
+          "Which one will you start on?",
+          "Can you count around and stop before you get back to your first one?"
         ]
       },
       {
@@ -191,8 +191,8 @@
         "answer": 6,
         "arrangement": "ten-frame",
         "hints": [
-          "Look at the top row. Is it full? A full row is 5.",
-          "Start at 5 and count on the ones in the bottom row. What number do you land on?"
+          "How many are in the full top row?",
+          "Can you start at 5 and count on the ones in the bottom row?"
         ]
       },
       {
@@ -204,8 +204,8 @@
         "answer": 6,
         "arrangement": "scatter",
         "hints": [
-          "Touch each one once. Count the ones on this side first. How many so far?",
-          "Now count the rest, one touch for each. What number did you say on the last one?"
+          "Where will you start counting?",
+          "Can you touch each one once, starting on one side?"
         ]
       },
       {
@@ -217,8 +217,8 @@
         "answer": 6,
         "arrangement": "dice",
         "hints": [
-          "The apples stand in two lines. How many are in one line?",
-          "Start at 3 and count on the other line: 4, 5... What number do you land on?"
+          "How many are in one line?",
+          "Can you start there and count on along the other line?"
         ]
       },
       {
@@ -227,8 +227,8 @@
         "options": [{"text": "More than 6"}, {"numeral": 6}, {"text": "Fewer than 6"}],
         "answer": 1,
         "hints": [
-          "Did anyone add more or take any away? Or did they just move?",
-          "If they only moved, is the number the same as before?"
+          "Did anyone add more, or take any away?",
+          "If they only moved, does the number change?"
         ]
       },
       {
@@ -237,8 +237,8 @@
         "options": [{"text": "Sam"}, {"text": "Ana"}, {"text": "They have the same"}],
         "answer": 2,
         "hints": [
-          "How many does Sam have? How many does Ana have?",
-          "Does being big or tiny change how many there are?"
+          "How many does each one have?",
+          "Does the size of a thing change how many there are?"
         ]
       },
       {
@@ -247,8 +247,8 @@
         "options": [{"text": "Yes, more"}, {"text": "No, still 8"}],
         "answer": 1,
         "hints": [
-          "Did anyone add more or take any away? Or did they just move?",
-          "If they only moved, is the number the same as before?"
+          "Did anyone add more, or take any away?",
+          "If they only moved, does the number change?"
         ]
       },
       {

@@ -98,8 +98,8 @@
           {"text": "5 ducks, 1 swims away", "bin": 2}
         ],
         "hints": [
-          "Find the start number in the story. Which equation starts with it?",
-          "How many went away? Does that number come after the minus sign?"
+          "How many were there at the start?",
+          "Can you find the equation that starts with that number?"
         ]
       },
       {
@@ -112,8 +112,8 @@
           {"text": "4 fish, none swim away", "bin": 2}
         ],
         "hints": [
-          "Find the start number in the story. Which equation starts with it?",
-          "How many went away? Does that number come after the minus sign?"
+          "How many were there at the start?",
+          "Can you find the equation that starts with that number?"
         ]
       },
       {
@@ -126,8 +126,8 @@
           {"text": "7 apples, 7 fall", "bin": 2}
         ],
         "hints": [
-          "Find the start number in the story. Which equation starts with it?",
-          "How many went away? Does that number come after the minus sign?"
+          "How many were there at the start?",
+          "Can you find the equation that starts with that number?"
         ]
       },
       {
@@ -140,8 +140,8 @@
         "answer": 5,
         "picture": "crayon",
         "hints": [
-          "Count the pictures. How many were there at the start? Hold up 8 fingers.",
-          "Now fold down 3 fingers. How many are still up?"
+          "How many were there at the start?",
+          "Can you hold up 8 fingers, then fold down 3?"
         ]
       },
       {
@@ -154,8 +154,8 @@
         "answer": 6,
         "picture": "balloon",
         "hints": [
-          "Count the pictures. How many were there at the start? Hold up 10 fingers.",
-          "Now fold down 4 fingers. How many are still up?"
+          "How many were there at the start?",
+          "Can you hold up 10 fingers, then fold down 4?"
         ]
       },
       {
@@ -168,8 +168,8 @@
         "answer": 5,
         "picture": "frog",
         "hints": [
-          "Take away one means the number just before. Count up to the start number. What did you say just before it?",
-          "Hold up 6 fingers and fold down 1. How many are still up?"
+          "What number comes just before the start number?",
+          "Can you hold up 6 fingers, then fold down 1?"
         ]
       },
       {
@@ -182,8 +182,8 @@
         "answer": 0,
         "picture": "car",
         "hints": [
-          "Start with 5. If all 5 go away, are any left?",
-          "Hold up fingers for the start, then fold them all down. How many are still up?"
+          "If they all go away, are any left?",
+          "Can you hold up 5 fingers, then fold them all down?"
         ]
       },
       {
@@ -196,8 +196,8 @@
         "answer": 5,
         "picture": "apple",
         "hints": [
-          "Count the pictures. How many were there at the start? Hold up 7 fingers.",
-          "Now fold down 2 fingers. How many are still up?"
+          "How many were there at the start?",
+          "Can you hold up 7 fingers, then fold down 2?"
         ]
       },
       {
@@ -210,8 +210,8 @@
         "answer": 6,
         "picture": "apple",
         "hints": [
-          "Count the pictures. How many were there at the start? Hold up 9 fingers.",
-          "Now fold down 3 fingers. How many are still up?"
+          "How many were there at the start?",
+          "Can you hold up 9 fingers, then fold down 3?"
         ]
       },
       {
@@ -225,8 +225,8 @@
         "resultFirst": true,
         "picture": "apple",
         "hints": [
-          "Count the pictures. How many were there at the start? Hold up 6 fingers.",
-          "Now fold down 4 fingers. How many are still up?"
+          "How many were there at the start?",
+          "Can you hold up 6 fingers, then fold down 4?"
         ]
       },
       {
@@ -239,7 +239,7 @@
         "answer": 8,
         "picture": "apple",
         "hints": [
-          "Take away zero means nothing went away. How many were there at the start?",
+          "What does take away zero mean?",
           "If none go away, does the number change?"
         ]
       },
@@ -254,8 +254,8 @@
         "wrong": 2,
         "fix": {"dots": 4, "name": "4 are left"},
         "hints": [
-          "Hold up 7 fingers. Fold down 3. How many are still up?",
-          "Is that the same as the robot's last step?"
+          "How many bees were there at the start?",
+          "Can you hold up 7 fingers, then fold down 3?"
         ]
       },
       {

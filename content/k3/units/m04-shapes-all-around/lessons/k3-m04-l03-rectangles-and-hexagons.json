@@ -128,8 +128,8 @@
         ],
         "answer": 1,
         "hints": [
-          "Count the sides on each one. A rectangle has 4. Which ones have 4?",
-          "Test the corners. Are they all square corners, like the corner of a book?"
+          "How many sides does each one have?",
+          "Can you look for square corners, like the corner of a book?"
         ]
       },
       {
@@ -142,8 +142,8 @@
         ],
         "answer": 2,
         "hints": [
-          "Count the sides on each one. A rectangle has 4. Which ones have 4?",
-          "Test the corners. Are they all square corners, like the corner of a book?"
+          "How many sides does each one have?",
+          "Can you look for square corners, like the corner of a book?"
         ]
       },
       {
@@ -156,8 +156,8 @@
         ],
         "answer": 0,
         "hints": [
-          "Count the sides on each one. A rectangle has 4. Which ones have 4?",
-          "Test the corners. Are they all square corners, like the corner of a book?"
+          "How many sides does each one have?",
+          "Can you look for square corners, like the corner of a book?"
         ]
       },
       {
@@ -171,8 +171,8 @@
         ],
         "answer": 2,
         "hints": [
-          "Count the sides on each one. A rectangle has 4. Which ones have 4?",
-          "Test the corners. Are they all square corners, like the corner of a book?"
+          "How many sides does each one have?",
+          "Can you look for square corners, like the corner of a book?"
         ]
       },
       {
@@ -185,8 +185,8 @@
         ],
         "answer": 1,
         "hints": [
-          "Count the sides on each shape with your finger. Which one has 6?",
-          "Count the corners too. Which shape has 6 corners?"
+          "How many sides does each one have?",
+          "Count the corners too: which one has 6?"
         ]
       },
       {
@@ -199,8 +199,8 @@
         ],
         "answer": 2,
         "hints": [
-          "Count the sides on each shape with your finger. Which one has 6?",
-          "Count the corners too. Which shape has 6 corners?"
+          "How many sides does each one have?",
+          "Count the corners too: which one has 6?"
         ]
       },
       {
@@ -213,8 +213,8 @@
         ],
         "answer": 0,
         "hints": [
-          "Count the sides on each shape with your finger. Which one has 6?",
-          "Count the corners too. Which shape has 6 corners?"
+          "How many sides does each one have?",
+          "Count the corners too: which one has 6?"
         ]
       },
       {
@@ -223,8 +223,8 @@
         "options": [{"numeral": 4}, {"numeral": 6}, {"numeral": 3}],
         "answer": 1,
         "hints": [
-          "Picture the shape in your head. Trace it in the air. How many sides did you count?",
-          "Think of a real thing with that shape, like a door or a honeycomb. How many sides does it have?"
+          "Can you draw a hexagon in the air?",
+          "Can you think of one hole in a honeycomb and count its sides?"
         ]
       },
       {
@@ -233,8 +233,8 @@
         "options": [{"numeral": 4}, {"numeral": 3}, {"numeral": 6}],
         "answer": 0,
         "hints": [
-          "Picture a door. It is a rectangle. Can you point to each corner?",
-          "Count the door's corners: two at the top and two at the bottom. How many is that?"
+          "Can you find a door and point to its corners?",
+          "Can you count the two at the top, then the ones at the bottom?"
         ]
       },
       {
@@ -253,8 +253,8 @@
         "options": [{"picture": "thumbs-up", "text": "Yes"}, {"picture": "no-sign", "text": "No"}],
         "answer": 0,
         "hints": [
-          "When I turned it, did any sides or corners go away?",
-          "It still has 4 straight sides and 4 square corners. So what shape is it?"
+          "Did any sides or corners go away?",
+          "Can you count its sides and corners again?"
         ]
       },
       {

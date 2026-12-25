@@ -108,8 +108,8 @@
         "options": [{"picture": "cat"}, {"picture": "bat"}, {"picture": "hat"}],
         "answer": 0,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -119,8 +119,8 @@
         "options": [{"picture": "fan"}, {"picture": "van"}, {"picture": "man"}],
         "answer": 1,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -129,8 +129,8 @@
         "word": "cat",
         "letters": ["c", "a", "t", "m"],
         "hints": [
-          "Say cat slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of cat? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in cat?",
+          "What sound is in the middle of cat, and what sound is last?"
         ]
       },
       {
@@ -139,8 +139,8 @@
         "word": "map",
         "letters": ["m", "a", "p", "s"],
         "hints": [
-          "Say map slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of map? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in map?",
+          "What sound is in the middle of map, and what sound is last?"
         ]
       },
       {
@@ -149,8 +149,8 @@
         "word": "fan",
         "letters": ["f", "a", "n", "t"],
         "hints": [
-          "Say fan slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of fan? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in fan?",
+          "What sound is in the middle of fan, and what sound is last?"
         ]
       },
       {
@@ -159,8 +159,8 @@
         "word": "hat",
         "letters": ["h", "a", "t", "p", "n"],
         "hints": [
-          "Say hat slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of hat? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in hat?",
+          "What sound is in the middle of hat, and what sound is last?"
         ]
       },
       {
@@ -169,8 +169,8 @@
         "word": "bag",
         "letters": ["b", "a", "g", "d"],
         "hints": [
-          "Say bag slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of bag? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in bag?",
+          "What sound is in the middle of bag, and what sound is last?"
         ]
       },
       {
@@ -179,8 +179,8 @@
         "word": "van",
         "letters": ["v", "a", "n", "f", "m"],
         "hints": [
-          "Say van slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of van? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in van?",
+          "What sound is in the middle of van, and what sound is last?"
         ]
       },
       {
@@ -195,8 +195,8 @@
         "options": [{"letter": "r"}, {"letter": "s"}, {"letter": "b"}],
         "answer": 0,
         "hints": [
-          "Say rat slowly. Which sound is missing: the first, the middle or the last?",
-          "What is the first sound in rat? Which letter makes it?"
+          "Is the missing sound first, in the middle or last?",
+          "What is the first sound in rat?"
         ]
       },
       {
@@ -211,8 +211,8 @@
         "options": [{"letter": "t"}, {"letter": "p"}, {"letter": "n"}],
         "answer": 1,
         "hints": [
-          "Say map slowly. Which sound is missing: the first, the middle or the last?",
-          "What is the last sound in map? Which letter makes it?"
+          "Is the missing sound first, in the middle or last?",
+          "What is the last sound in map?"
         ]
       },
       {
@@ -227,8 +227,8 @@
         "options": [{"letter": "a"}, {"letter": "u"}, {"letter": "o"}],
         "answer": 0,
         "hints": [
-          "Say cap slowly. Which sound is missing: the first, the middle or the last?",
-          "What is the middle sound in cap? Which letter makes it?"
+          "Is the missing sound first, in the middle or last?",
+          "What is the middle sound in cap?"
         ]
       },
       {
@@ -243,8 +243,8 @@
         "options": [{"letter": "t"}, {"letter": "m"}, {"letter": "n"}],
         "answer": 2,
         "hints": [
-          "Say pan slowly. Which sound is missing: the first, the middle or the last?",
-          "What is the last sound in pan? Which letter makes it?"
+          "Is the missing sound first, in the middle or last?",
+          "What is the last sound in pan?"
         ]
       },
       {
@@ -254,8 +254,8 @@
         "wrong": 1,
         "fix": {"letter": "a"},
         "hints": [
-          "Say cat slowly. What sound is in the middle?",
-          "Which letter makes the middle sound in cat? Is that the one the robot used?"
+          "What sound is in the middle of cat?",
+          "Is that the letter the robot used?"
         ]
       },
       {
@@ -265,8 +265,8 @@
         "wrong": 2,
         "fix": {"letter": "p"},
         "hints": [
-          "Say map slowly. What sound is at the very end?",
-          "Which letter makes the last sound in map? Is that the one the robot used?"
+          "What sound is at the very end of map?",
+          "Is that the letter the robot used?"
         ]
       },
       {
@@ -276,8 +276,8 @@
         "options": [{"picture": "can"}, {"picture": "cap"}, {"picture": "cat"}],
         "answer": 0,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -287,8 +287,8 @@
         "options": [{"picture": "map"}, {"picture": "cap"}, {"picture": "can"}],
         "answer": 1,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -298,8 +298,8 @@
         "options": [{"picture": "rat"}, {"picture": "ham"}, {"picture": "ram"}],
         "answer": 2,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -309,8 +309,8 @@
         "options": [{"picture": "ham"}, {"picture": "hat"}, {"picture": "jam"}],
         "answer": 0,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -320,8 +320,8 @@
         "options": [{"picture": "hat"}, {"picture": "rat"}, {"picture": "bat"}],
         "answer": 1,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {

@@ -117,8 +117,8 @@
         "step": 10,
         "options": [29, 30, 31],
         "hints": [
-          "Each number is ten more than the one before. Read them out loud. What goes in the gap?",
-          "What is ten more than 20? Picture one more bundle of ten."
+          "How much bigger is each number than the one before?",
+          "What is ten more than 20?"
         ]
       },
       {
@@ -130,8 +130,8 @@
         "step": 10,
         "options": [60, 61, 70],
         "hints": [
-          "Each number is ten more than the one before. Read them out loud. What goes in the gap?",
-          "What is ten more than 50? Picture one more bundle of ten."
+          "How much bigger is each number than the one before?",
+          "What is ten more than 50?"
         ]
       },
       {
@@ -143,8 +143,8 @@
         "step": 10,
         "options": [69, 70, 71],
         "hints": [
-          "Each number is ten more than the one before. Read them out loud. What goes in the gap?",
-          "What is ten more than 60? Picture one more bundle of ten."
+          "How much bigger is each number than the one before?",
+          "What is ten more than 60?"
         ]
       },
       {
@@ -156,8 +156,8 @@
         "step": 10,
         "options": [100, 101, 110],
         "hints": [
-          "Each number is ten more than the one before. Read them out loud. What goes in the gap?",
-          "What is ten more than 90? Picture one more bundle of ten."
+          "How much bigger is each number than the one before?",
+          "What is ten more than 90?"
         ]
       },
       {
@@ -169,8 +169,8 @@
         "step": 10,
         "options": [0, 10, 11],
         "hints": [
-          "Each number is ten more than the one before. Read them out loud. What comes first?",
-          "What is ten less than 20? Take away one bundle of ten."
+          "How much bigger is each number than the one before?",
+          "What is ten less than 20?"
         ]
       },
       {
@@ -178,8 +178,8 @@
         "say": "Put the tens in order, smallest first.",
         "items": [{"numeral": 10}, {"numeral": 20}, {"numeral": 30}],
         "hints": [
-          "Find the smallest number first. Which one do you say first when you count by tens?",
-          "Count by tens out loud: ten, twenty, thirty... Which card comes next?"
+          "Which one do you say first when you count by tens?",
+          "Can you count by tens out loud, and find each card as you say it?"
         ]
       },
       {
@@ -187,8 +187,8 @@
         "say": "Put the tens in order, smallest first.",
         "items": [{"numeral": 40}, {"numeral": 50}, {"numeral": 60}, {"numeral": 70}],
         "hints": [
-          "Find the smallest number first. Which one do you say first when you count by tens?",
-          "Count by tens out loud: ten, twenty, thirty... Which card comes next?"
+          "Which one do you say first when you count by tens?",
+          "Can you count by tens out loud, and find each card as you say it?"
         ]
       },
       {
@@ -196,8 +196,8 @@
         "say": "Put the tens in order, smallest first.",
         "items": [{"numeral": 80}, {"numeral": 90}, {"numeral": 100}],
         "hints": [
-          "Find the smallest number first. Which one do you say first when you count by tens?",
-          "Count by tens out loud: ten, twenty, thirty... Which card comes next?"
+          "Which one do you say first when you count by tens?",
+          "Can you count by tens out loud, and find each card as you say it?"
         ]
       },
       {
@@ -206,8 +206,8 @@
         "options": [{"numeral": 2}, {"numeral": 20}, {"numeral": 12}],
         "answer": 1,
         "hints": [
-          "Each group has ten. Count by tens, one ten for each group. What number do you say last?",
-          "Put up one finger for each group as you say the tens. What ten-word did you stop on?"
+          "How many groups of ten are there?",
+          "Can you put up one finger for each group as you count by tens?"
         ]
       },
       {
@@ -216,8 +216,8 @@
         "options": [{"numeral": 50}, {"numeral": 15}, {"numeral": 5}],
         "answer": 0,
         "hints": [
-          "Each group has ten. Count by tens, one ten for each group. What number do you say last?",
-          "Put up one finger for each group as you say the tens. What ten-word did you stop on?"
+          "How many groups of ten are there?",
+          "Can you put up one finger for each group as you count by tens?"
         ]
       },
       {
@@ -226,8 +226,8 @@
         "options": [{"numeral": 20}, {"numeral": 1000}, {"numeral": 100}],
         "answer": 2,
         "hints": [
-          "Each group has ten. Count by tens, one ten for each group. What number do you say last?",
-          "Put up one finger for each group as you say the tens. What ten-word did you stop on?"
+          "How many groups of ten are there?",
+          "Can you put up one finger for each group as you count by tens?"
         ]
       },
       {
@@ -236,8 +236,8 @@
         "grid": {"size": 5, "start": {"row": 2, "col": 0}, "goal": {"row": 2, "col": 4}},
         "loops": true,
         "hints": [
-          "Count the squares from the bunny to the carrot. How many right arrows would you need?",
-          "A repeat block does the same arrow 2 or 3 times. How could two blocks make 4 hops?"
+          "How many squares is it to the carrot?",
+          "Can you use a repeat block to do the same arrow 2 or 3 times?"
         ]
       },
       {
@@ -247,8 +247,8 @@
         "wrong": 3,
         "fix": {"numeral": 40},
         "hints": [
-          "Count by tens out loud with me: ten, twenty, thirty... What comes next?",
-          "The robot said 30, then 50. Which ten did it skip?"
+          "Count by tens: what comes after thirty?",
+          "Which ten did the robot skip?"
         ]
       },
       {

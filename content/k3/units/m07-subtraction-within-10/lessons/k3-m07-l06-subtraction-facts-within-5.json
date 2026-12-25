@@ -122,8 +122,8 @@
         "options": [2, 3, 4],
         "answer": 3,
         "hints": [
-          "Take away one means the number just before. Count up to the start number. What did you say just before it?",
-          "Hold up 4 fingers and fold down 1. How many are still up?"
+          "What number comes just before the start number?",
+          "Can you hold up 4 fingers, then fold down 1?"
         ]
       },
       {
@@ -135,7 +135,7 @@
         "options": [4, 5, 6],
         "answer": 5,
         "hints": [
-          "Take away zero means nothing went away. How many were there at the start?",
+          "What does take away zero mean?",
           "If none go away, does the number change?"
         ]
       },
@@ -148,8 +148,8 @@
         "options": [0, 1, 2],
         "answer": 0,
         "hints": [
-          "Start with 3. If all 3 go away, are any left?",
-          "Hold up fingers for the start, then fold them all down. How many are still up?"
+          "If they all go away, are any left?",
+          "Can you hold up 3 fingers, then fold them all down?"
         ]
       },
       {
@@ -161,8 +161,8 @@
         "options": [2, 3, 4],
         "answer": 3,
         "hints": [
-          "Use your fingers. How many were there at the start? Hold up 5 fingers.",
-          "Now fold down 2 fingers. How many are still up?"
+          "What is the first number?",
+          "Can you hold up 5 fingers, then fold down 2?"
         ]
       },
       {
@@ -174,8 +174,8 @@
         "options": [1, 2, 3],
         "answer": 2,
         "hints": [
-          "Use your fingers. How many were there at the start? Hold up 4 fingers.",
-          "Now fold down 2 fingers. How many are still up?"
+          "What is the first number?",
+          "Can you hold up 4 fingers, then fold down 2?"
         ]
       },
       {
@@ -187,8 +187,8 @@
         "options": [0, 1, 2],
         "answer": 1,
         "hints": [
-          "Use your fingers. How many were there at the start? Hold up 5 fingers.",
-          "Now fold down 4 fingers. How many are still up?"
+          "What is the first number?",
+          "Can you hold up 5 fingers, then fold down 4?"
         ]
       },
       {
@@ -199,8 +199,8 @@
         "missing": [3],
         "options": [2, 3, 4],
         "hints": [
-          "Put your finger on 5. Don't count 5 again. Hop back one space at a time. How many hops will you make?",
-          "Say each number you land on, and put up one finger for each hop. Which number are you on after 2 hops?"
+          "Put your finger on 5: where does your first hop back land?",
+          "Can you hop back 2 times and count each hop?"
         ]
       },
       {
@@ -211,8 +211,8 @@
         "missing": [3],
         "options": [2, 3, 4],
         "hints": [
-          "Put your finger on 4. Don't count 4 again. Hop back one space at a time. How many hops will you make?",
-          "Say each number you land on, and put up one finger for each hop. Which number are you on after 1 hop?"
+          "Which way do you hop to go back?",
+          "Can you put your finger on 4 and hop back once?"
         ]
       },
       {
@@ -223,8 +223,8 @@
         "missing": [1],
         "options": [0, 1, 2],
         "hints": [
-          "Put your finger on 3. Don't count 3 again. Hop back one space at a time. How many hops will you make?",
-          "Say each number you land on, and put up one finger for each hop. Which number are you on after 2 hops?"
+          "Put your finger on 3: where does your first hop back land?",
+          "Can you hop back 2 times and count each hop?"
         ]
       },
       {
@@ -235,8 +235,8 @@
         "missing": [1],
         "options": [0, 1, 2],
         "hints": [
-          "Put your finger on 5. Don't count 5 again. Hop back one space at a time. How many hops will you make?",
-          "Say each number you land on, and put up one finger for each hop. Which number are you on after 4 hops?"
+          "Put your finger on 5: where does your first hop back land?",
+          "Can you hop back 4 times and count each hop?"
         ]
       },
       {
@@ -249,8 +249,8 @@
           {"text": "4 - 2", "bin": 2}
         ],
         "hints": [
-          "Look at the take-away fact. What is the whole? Which adding fact has that whole?",
-          "Check the parts. Does the adding fact use the same two numbers?"
+          "What is the whole in the take-away fact?",
+          "Can you find the adding fact with the same three numbers?"
         ]
       },
       {
@@ -263,8 +263,8 @@
           {"text": "3 - 1", "bin": 2}
         ],
         "hints": [
-          "Look at the take-away fact. What is the whole? Which adding fact has that whole?",
-          "Check the parts. Does the adding fact use the same two numbers?"
+          "What is the whole in the take-away fact?",
+          "Can you find the adding fact with the same three numbers?"
         ]
       },
       {
@@ -277,8 +277,8 @@
           {"text": "2 - 1", "bin": 2}
         ],
         "hints": [
-          "Look at the take-away fact. What is the whole? Which adding fact has that whole?",
-          "Check the parts. Does the adding fact use the same two numbers?"
+          "What is the whole in the take-away fact?",
+          "Can you find the adding fact with the same three numbers?"
         ]
       },
       {
@@ -288,8 +288,8 @@
         "container": "five-frame",
         "item": "counter",
         "hints": [
-          "Put one counter in a box and count it out loud. Then the next one. What number are you on?",
-          "Your number is 5. When you say 5, stop. How many are on the frame?"
+          "How many are in the boxes so far?",
+          "Can you count each one as you put it in, and stop when you say 5?"
         ]
       },
       {
@@ -299,8 +299,8 @@
         "container": "five-frame",
         "item": "counter",
         "hints": [
-          "Put one counter in a box and count it out loud. Then the next one. What number are you on?",
-          "Your number is 4. When you say 4, stop. How many are on the frame?"
+          "How many are in the boxes so far?",
+          "Can you count each one as you put it in, and stop when you say 4?"
         ]
       },
       {
@@ -310,8 +310,8 @@
         "container": "five-frame",
         "item": "counter",
         "hints": [
-          "Put one counter in a box and count it out loud. Then the next one. What number are you on?",
-          "Your number is 3. When you say 3, stop. How many are on the frame?"
+          "How many are in the boxes so far?",
+          "Can you count each one as you put it in, and stop when you say 3?"
         ]
       },
       {

@@ -127,8 +127,8 @@
           {"picture": "gift", "text": "Mia had 2 left, then got 3 more", "bin": 0}
         ],
         "hints": [
-          "Picture the story. Is anything coming, or is something going away?",
-          "If the group gets bigger or two groups join, we add. If it gets smaller, we subtract. Which is it?"
+          "Is the group getting bigger or smaller?",
+          "Do groups join, so we add, or do some go away, so we subtract?"
         ]
       },
       {
@@ -143,8 +143,8 @@
           {"text": "1 bird, 4 more land", "bin": 0}
         ],
         "hints": [
-          "Picture the story. Is anything coming, or is something going away?",
-          "If the group gets bigger or two groups join, we add. If it gets smaller, we subtract. Which is it?"
+          "Is the group getting bigger or smaller?",
+          "Do groups join, so we add, or do some go away, so we subtract?"
         ]
       },
       {
@@ -159,8 +159,8 @@
           {"text": "8 bees, 5 fly off", "bin": 1}
         ],
         "hints": [
-          "Picture the story. Is anything coming, or is something going away?",
-          "If the group gets bigger or two groups join, we add. If it gets smaller, we subtract. Which is it?"
+          "Is the group getting bigger or smaller?",
+          "Do groups join, so we add, or do some go away, so we subtract?"
         ]
       },
       {
@@ -173,8 +173,8 @@
         "answer": 8,
         "picture": "kid",
         "hints": [
-          "Count the pictures. How many are in the first group? Hold up 6 fingers.",
-          "Now put up 2 more and count on from 6. How many fingers are up?"
+          "How many are in the first group?",
+          "Can you hold up 6 fingers, then put up 2 more?"
         ]
       },
       {
@@ -187,8 +187,8 @@
         "answer": 4,
         "picture": "apple",
         "hints": [
-          "Count the pictures. How many were there at the start? Hold up 9 fingers.",
-          "Now fold down 5 fingers. How many are still up?"
+          "How many were there at the start?",
+          "Can you hold up 9 fingers, then fold down 5?"
         ]
       },
       {
@@ -201,8 +201,8 @@
         "answer": 8,
         "picture": "dog",
         "hints": [
-          "Count the pictures. How many are in the first group? Hold up 3 fingers.",
-          "Now put up 5 more and count on from 3. How many fingers are up?"
+          "How many are in the first group?",
+          "Can you hold up 3 fingers, then put up 5 more?"
         ]
       },
       {
@@ -215,8 +215,8 @@
         "answer": 7,
         "picture": "star",
         "hints": [
-          "Count the pictures. How many are in the first group? Hold up 3 fingers.",
-          "Now put up 4 more and count on from 3. How many fingers are up?"
+          "How many are in the first group?",
+          "Can you hold up 3 fingers, then put up 4 more?"
         ]
       },
       {
@@ -229,8 +229,8 @@
         "answer": 3,
         "picture": "balloon",
         "hints": [
-          "Count the pictures. How many were there at the start? Hold up 10 fingers.",
-          "Now fold down 7 fingers. How many are still up?"
+          "How many were there at the start?",
+          "Can you hold up 10 fingers, then fold down 7?"
         ]
       },
       {
@@ -242,8 +242,8 @@
         "options": [4, 5, 6],
         "answer": 5,
         "hints": [
-          "Use your fingers. How many are in the first group? Hold up 3 fingers.",
-          "Now put up 2 more and count on from 3. How many fingers are up?"
+          "What are the two parts?",
+          "Can you hold up 3 fingers, then put up 2 more?"
         ]
       },
       {
@@ -255,8 +255,8 @@
         "options": [2, 3, 4],
         "answer": 3,
         "hints": [
-          "Use your fingers. How many were there at the start? Hold up 5 fingers.",
-          "Now fold down 2 fingers. How many are still up?"
+          "What is the first number?",
+          "Can you hold up 5 fingers, then fold down 2?"
         ]
       },
       {
@@ -268,8 +268,8 @@
         "options": [2, 3, 4],
         "answer": 3,
         "hints": [
-          "Take away one means the number just before. Count up to the start number. What did you say just before it?",
-          "Hold up 4 fingers and fold down 1. How many are still up?"
+          "What number comes just before the start number?",
+          "Can you hold up 4 fingers, then fold down 1?"
         ]
       },
       {
@@ -281,8 +281,8 @@
         "options": [4, 5, 6],
         "answer": 5,
         "hints": [
-          "Use your fingers. How many are in the first group? Hold up 1 finger.",
-          "Now put up 4 more and count on from 1. How many fingers are up?"
+          "What is the first number?",
+          "Can you hold up 1 finger, then put up 4 more?"
         ]
       },
       {
@@ -294,8 +294,8 @@
         "options": [0, 1, 2],
         "answer": 0,
         "hints": [
-          "Start with 2. If all 2 go away, are any left?",
-          "Hold up fingers for the start, then fold them all down. How many are still up?"
+          "If they all go away, are any left?",
+          "Can you hold up 2 fingers, then fold them all down?"
         ]
       },
       {
@@ -307,8 +307,8 @@
         "options": [3, 4, 5],
         "answer": 4,
         "hints": [
-          "This is a double: 2 and 2. Can you show 2 on each hand?",
-          "Now count all the fingers you are holding up. How many?"
+          "Are the two numbers the same?",
+          "Can you show 2 fingers on each hand and count them all?"
         ]
       },
       {

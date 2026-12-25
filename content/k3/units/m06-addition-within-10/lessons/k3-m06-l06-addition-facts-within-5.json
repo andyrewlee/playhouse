@@ -116,8 +116,8 @@
         "item": "counter",
         "twoColor": true,
         "hints": [
-          "Put some red counters in first and count them. How many red did you put?",
-          "Now add yellow and count on from your red ones. Stop when you say 4. How many in all?"
+          "How many red did you put in?",
+          "Can you add yellow, and stop when you say 4?"
         ]
       },
       {
@@ -128,8 +128,8 @@
         "item": "counter",
         "twoColor": true,
         "hints": [
-          "Put some red counters in first and count them. How many red did you put?",
-          "Now add yellow and count on from your red ones. Stop when you say 5. How many in all?"
+          "How many red did you put in?",
+          "Can you add yellow, and stop when you say 5?"
         ]
       },
       {
@@ -140,8 +140,8 @@
         "item": "counter",
         "twoColor": true,
         "hints": [
-          "Put some red counters in first and count them. How many red did you put?",
-          "Now add yellow and count on from your red ones. Stop when you say 3. How many in all?"
+          "How many red did you put in?",
+          "Can you add yellow, and stop when you say 3?"
         ]
       },
       {
@@ -153,8 +153,8 @@
         "options": [4, 5, 6],
         "answer": 5,
         "hints": [
-          "Plus one means just one more. Say 4. What comes next?",
-          "Hold up 4 fingers. Put up one more. How many now?"
+          "What does plus one mean?",
+          "Can you hold up 4 fingers, then put up one more?"
         ]
       },
       {
@@ -166,8 +166,8 @@
         "options": [3, 4, 5],
         "answer": 4,
         "hints": [
-          "This is a double: 2 and 2. Can you show 2 on each hand?",
-          "Now count all the fingers you are holding up. How many?"
+          "Are the two numbers the same?",
+          "Can you show 2 fingers on each hand and count them all?"
         ]
       },
       {
@@ -179,7 +179,7 @@
         "options": [2, 3, 4],
         "answer": 3,
         "hints": [
-          "Plus zero means nothing more came. How many were there at the start?",
+          "What does plus zero mean?",
           "If no more come, does the number change?"
         ]
       },
@@ -192,8 +192,8 @@
         "options": [3, 4, 5],
         "answer": 4,
         "hints": [
-          "Use your fingers. How many are in the first group? Hold up 1 finger.",
-          "Now put up 3 more and count on from 1. How many fingers are up?"
+          "What is the first number?",
+          "Can you hold up 1 finger, then put up 3 more?"
         ]
       },
       {
@@ -205,8 +205,8 @@
         "options": [4, 5, 6],
         "answer": 5,
         "hints": [
-          "Use your fingers. How many are in the first group? Hold up 3 fingers.",
-          "Now put up 2 more and count on from 3. How many fingers are up?"
+          "What are the two parts?",
+          "Can you hold up 3 fingers, then put up 2 more?"
         ]
       },
       {
@@ -218,8 +218,8 @@
         "options": [2, 3, 4],
         "answer": 3,
         "hints": [
-          "Plus one means just one more. Say 2. What comes next?",
-          "Hold up 2 fingers. Put up one more. How many now?"
+          "What does plus one mean?",
+          "Can you hold up 2 fingers, then put up one more?"
         ]
       },
       {
@@ -234,8 +234,8 @@
           {"text": "2 + 1", "bin": 0}
         ],
         "hints": [
-          "Look at both numbers. Is one of them a 0? Is one of them a 1? Are they the same?",
-          "Which trick goes with that? Put the card in that group."
+          "Are the two numbers the same?",
+          "If they are not the same, is one of them 0 or 1?"
         ]
       },
       {
@@ -250,8 +250,8 @@
           {"text": "5 + 0", "bin": 0}
         ],
         "hints": [
-          "Look at both numbers. Is one of them a 0? Is one of them a 1? Are they the same?",
-          "Which trick goes with that? Put the card in that group."
+          "Are the two numbers the same?",
+          "If they are not the same, is one of them 0 or 1?"
         ]
       },
       {
@@ -266,8 +266,8 @@
           {"text": "3 + 2", "bin": 1}
         ],
         "hints": [
-          "Are both numbers the same? Then it is a double.",
-          "Show both numbers on your fingers. Do they make 5?"
+          "Are the two numbers the same?",
+          "If they are not the same, do they make 5?"
         ]
       },
       {
@@ -276,8 +276,8 @@
         "options": [{"text": "2 + 2"}, {"text": "4 + 1"}, {"text": "3 + 1"}],
         "answer": 1,
         "hints": [
-          "Try each fact on your fingers. How many does it make?",
-          "Which fact makes the number in the question?"
+          "How many does the first one make?",
+          "Can you try each one on your fingers?"
         ]
       },
       {
@@ -286,8 +286,8 @@
         "options": [{"text": "2 + 2"}, {"text": "3 + 2"}, {"text": "1 + 2"}],
         "answer": 0,
         "hints": [
-          "Try each fact on your fingers. How many does it make?",
-          "Which fact makes the number in the question?"
+          "How many does the first one make?",
+          "Can you try each one on your fingers?"
         ]
       },
       {
@@ -296,8 +296,8 @@
         "options": [{"text": "1 + 1"}, {"text": "4 + 0"}, {"text": "2 + 1"}],
         "answer": 2,
         "hints": [
-          "Try each fact on your fingers. How many does it make?",
-          "Which fact makes the number in the question?"
+          "How many does the first one make?",
+          "Can you try each one on your fingers?"
         ]
       },
       {

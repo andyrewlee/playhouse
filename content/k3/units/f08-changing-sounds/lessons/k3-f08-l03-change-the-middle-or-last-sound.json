@@ -128,8 +128,8 @@
         "options": [{"picture": "can"}, {"picture": "fan"}, {"picture": "van"}],
         "answer": 0,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -139,8 +139,8 @@
         "options": [{"picture": "can"}, {"picture": "fan"}, {"picture": "man"}],
         "answer": 1,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -150,8 +150,8 @@
         "answer": 1,
         "phoneme": "a",
         "hints": [
-          "Say the first word. Which sound do we take out?",
-          "Put the new sound in that spot and say the word. Which picture is it?"
+          "Which sound do we take out?",
+          "Can you put the new sound in that spot and say the word?"
         ]
       },
       {
@@ -161,8 +161,8 @@
         "answer": 0,
         "phoneme": "t",
         "hints": [
-          "Say the first word. Which sound do we take out?",
-          "Put the new sound in that spot and say the word. Which picture is it?"
+          "Which sound do we take out?",
+          "Can you put the new sound in that spot and say the word?"
         ]
       },
       {
@@ -172,8 +172,8 @@
         "answer": 2,
         "phoneme": "i",
         "hints": [
-          "Say the first word. Which sound do we take out?",
-          "Put the new sound in that spot and say the word. Which picture is it?"
+          "Which sound do we take out?",
+          "Can you put the new sound in that spot and say the word?"
         ]
       },
       {
@@ -183,8 +183,8 @@
         "answer": 0,
         "phoneme": "a",
         "hints": [
-          "Say the first word. Which sound do we take out?",
-          "Put the new sound in that spot and say the word. Which picture is it?"
+          "Which sound do we take out?",
+          "Can you put the new sound in that spot and say the word?"
         ]
       },
       {
@@ -193,8 +193,8 @@
         "word": "pot",
         "letters": ["p", "o", "t", "e", "g"],
         "hints": [
-          "Say pot slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of pot? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in pot?",
+          "What sound is in the middle of pot, and what sound is last?"
         ]
       },
       {
@@ -203,8 +203,8 @@
         "word": "can",
         "letters": ["c", "a", "n", "p", "u"],
         "hints": [
-          "Say can slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of can? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in can?",
+          "What sound is in the middle of can, and what sound is last?"
         ]
       },
       {
@@ -213,8 +213,8 @@
         "word": "pop",
         "letters": ["p", "o", "p", "t", "a"],
         "hints": [
-          "Say pop slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of pop? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in pop?",
+          "What sound is in the middle of pop, and what sound is last?"
         ]
       },
       {
@@ -224,8 +224,8 @@
         "options": [{"picture": "cat"}, {"picture": "hat"}, {"picture": "cap"}],
         "answer": 0,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -235,8 +235,8 @@
         "options": [{"picture": "hot"}, {"picture": "hat"}, {"picture": "cat"}],
         "answer": 1,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -246,8 +246,8 @@
         "options": [{"picture": "hat"}, {"picture": "hop"}, {"picture": "hot"}],
         "answer": 2,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -257,8 +257,8 @@
         "options": [{"picture": "hop"}, {"picture": "top"}, {"picture": "hot"}],
         "answer": 0,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -268,8 +268,8 @@
         "options": [{"picture": "pot"}, {"picture": "top"}, {"picture": "hop"}],
         "answer": 1,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -278,8 +278,8 @@
         "options": [{"text": "cap"}, {"text": "cup"}],
         "answer": 1,
         "hints": [
-          "Listen to the word again. What sound does it start with?",
-          "Now listen to the middle sound. Which word has the right letter there?"
+          "What sound is in the middle of the word?",
+          "Can you find the word with that letter in the middle?"
         ]
       },
       {
@@ -288,8 +288,8 @@
         "options": [{"text": "hop"}, {"text": "hot"}],
         "answer": 0,
         "hints": [
-          "Listen to the word again. What sound does it start with?",
-          "Now listen to the last sound. Which word ends with that letter?"
+          "What sound does the word start with?",
+          "What sound does the word end with?"
         ]
       },
       {
@@ -298,8 +298,8 @@
         "options": [{"text": "bat"}, {"text": "bag"}],
         "answer": 1,
         "hints": [
-          "Listen to the word again. What sound does it start with?",
-          "Now listen to the last sound. Which word ends with that letter?"
+          "What sound does the word start with?",
+          "What sound does the word end with?"
         ]
       },
       {
@@ -308,8 +308,8 @@
         "options": [{"text": "pen"}, {"text": "pin"}],
         "answer": 0,
         "hints": [
-          "Listen to the word again. What sound does it start with?",
-          "Now listen to the middle sound. Which word has the right letter there?"
+          "What sound is in the middle of the word?",
+          "Can you find the word with that letter in the middle?"
         ]
       },
       {

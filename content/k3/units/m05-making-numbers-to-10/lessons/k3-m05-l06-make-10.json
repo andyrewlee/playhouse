@@ -116,8 +116,8 @@
         "answer": 6,
         "arrangement": "ten-frame",
         "hints": [
-          "Look at the top row. Is it full? A full row is 5.",
-          "Start at 5 and count on the ones in the bottom row. What number do you land on?"
+          "How many are in the full top row?",
+          "Can you start at 5 and count on the ones in the bottom row?"
         ]
       },
       {
@@ -129,8 +129,8 @@
         "answer": 8,
         "arrangement": "ten-frame",
         "hints": [
-          "Look at the top row. Is it full? A full row is 5.",
-          "Start at 5 and count on the ones in the bottom row. What number do you land on?"
+          "How many are in the full top row?",
+          "Can you start at 5 and count on the ones in the bottom row?"
         ]
       },
       {
@@ -142,8 +142,8 @@
         "answer": 3,
         "arrangement": "ten-frame",
         "hints": [
-          "Look at the top row. Is it full, or are some boxes empty?",
-          "Touch each one in the row as you count. What number do you say on the last one?"
+          "Is the top row full?",
+          "Can you touch each one once as you count?"
         ]
       },
       {
@@ -155,8 +155,8 @@
         "answer": 9,
         "arrangement": "ten-frame",
         "hints": [
-          "Look at the top row. Is it full? A full row is 5.",
-          "Start at 5 and count on the ones in the bottom row. What number do you land on?"
+          "How many are in the full top row?",
+          "Can you start at 5 and count on the ones in the bottom row?"
         ]
       },
       {
@@ -170,8 +170,8 @@
         "unknown": "b",
         "picture": "star",
         "hints": [
-          "Picture a ten frame with 6 filled. How many boxes are still empty?",
-          "Count on from 6 up to 10 and put up a finger for each number. How many fingers?"
+          "Fill 6 boxes of a ten frame: how many are empty?",
+          "Can you count on from 6 to 10, one finger for each number?"
         ]
       },
       {
@@ -185,8 +185,8 @@
         "unknown": "b",
         "picture": "star",
         "hints": [
-          "Picture a ten frame with 8 filled. How many boxes are still empty?",
-          "Count on from 8 up to 10 and put up a finger for each number. How many fingers?"
+          "Fill 8 boxes of a ten frame: how many are empty?",
+          "Can you count on from 8 to 10, one finger for each number?"
         ]
       },
       {
@@ -200,8 +200,8 @@
         "unknown": "b",
         "picture": "star",
         "hints": [
-          "Picture a ten frame with 3 filled. How many boxes are still empty?",
-          "Count on from 3 up to 10 and put up a finger for each number. How many fingers?"
+          "Fill 3 boxes of a ten frame: how many are empty?",
+          "Can you count on from 3 to 10, one finger for each number?"
         ]
       },
       {
@@ -216,8 +216,8 @@
         "resultFirst": true,
         "picture": "star",
         "hints": [
-          "Picture a ten frame with 9 filled. How many boxes are still empty?",
-          "Count on from 9 up to 10 and put up a finger for each number. How many fingers?"
+          "Fill 9 boxes of a ten frame: how many are empty?",
+          "Can you count on from 9 to 10, one finger for each number?"
         ]
       },
       {
@@ -230,8 +230,8 @@
         "answer": 5,
         "unknown": "b",
         "hints": [
-          "Picture a ten frame with 5 filled. How many boxes are still empty?",
-          "Count on from 5 up to 10 and put up a finger for each number. How many fingers?"
+          "Fill 5 boxes of a ten frame: how many are empty?",
+          "Can you count on from 5 to 10, one finger for each number?"
         ]
       },
       {
@@ -245,8 +245,8 @@
         "unknown": "b",
         "resultFirst": true,
         "hints": [
-          "Picture a ten frame with 2 filled. How many boxes are still empty?",
-          "Count on from 2 up to 10 and put up a finger for each number. How many fingers?"
+          "Fill 2 boxes of a ten frame: how many are empty?",
+          "Can you count on from 2 to 10, one finger for each number?"
         ]
       },
       {
@@ -260,8 +260,8 @@
         "unknown": "b",
         "picture": "crayon",
         "hints": [
-          "Picture a ten frame with 7 filled. How many boxes are still empty?",
-          "Count on from 7 up to 10 and put up a finger for each number. How many fingers?"
+          "Fill 7 boxes of a ten frame: how many are empty?",
+          "Can you count on from 7 to 10, one finger for each number?"
         ]
       },
       {
@@ -275,8 +275,8 @@
         "unknown": "b",
         "picture": "egg",
         "hints": [
-          "Picture a ten frame with 4 filled. How many boxes are still empty?",
-          "Count on from 4 up to 10 and put up a finger for each number. How many fingers?"
+          "Fill 4 boxes of a ten frame: how many are empty?",
+          "Can you count on from 4 to 10, one finger for each number?"
         ]
       },
       {
@@ -290,8 +290,8 @@
         "unknown": "b",
         "picture": "star",
         "hints": [
-          "Picture a ten frame with 8 filled. How many boxes are still empty?",
-          "Count on from 8 up to 10 and put up a finger for each number. How many fingers?"
+          "Fill 8 boxes of a ten frame: how many are empty?",
+          "Can you count on from 8 to 10, one finger for each number?"
         ]
       },
       {
@@ -300,8 +300,8 @@
         "options": [{"numeral": 3}, {"numeral": 4}, {"numeral": 5}],
         "answer": 1,
         "hints": [
-          "Put the first number on a ten frame in your head. How many boxes are empty?",
-          "Count on from that number up to 10 on your fingers. How many fingers?"
+          "Put the number in a ten frame: how many boxes are empty?",
+          "Can you count on up to 10, one finger for each number?"
         ]
       },
       {
@@ -310,8 +310,8 @@
         "options": [{"numeral": 9}, {"numeral": 8}, {"numeral": 10}],
         "answer": 0,
         "hints": [
-          "Put the first number on a ten frame in your head. How many boxes are empty?",
-          "Count on from that number up to 10 on your fingers. How many fingers?"
+          "Put the number in a ten frame: how many boxes are empty?",
+          "Can you count on up to 10, one finger for each number?"
         ]
       },
       {
@@ -320,8 +320,8 @@
         "options": [{"text": "7 and 2"}, {"text": "4 and 5"}, {"text": "7 and 3"}],
         "answer": 2,
         "hints": [
-          "Put the first number on a ten frame in your head. How many boxes are empty?",
-          "Count on from that number up to 10 on your fingers. How many fingers?"
+          "Put the number in a ten frame: how many boxes are empty?",
+          "Can you count on up to 10, one finger for each number?"
         ]
       },
       {

@@ -107,8 +107,8 @@
         "options": [{"picture": "dog", "dots": 3}, {"picture": "dog", "dots": 6}],
         "answer": 1,
         "hints": [
-          "Match them up in your head: one from this side, one from that side. Which side has some left over?",
-          "Count each group. Which number comes later when you count?"
+          "Which group has some left over when you match them up?",
+          "Count each group: which number comes later?"
         ]
       },
       {
@@ -117,8 +117,8 @@
         "options": [{"picture": "elephant", "dots": 4}, {"picture": "mouse", "dots": 7}],
         "answer": 1,
         "hints": [
-          "Match them up in your head: one from this side, one from that side. Which side has some left over?",
-          "Count each group. Which number comes later when you count?"
+          "Which group has some left over when you match them up?",
+          "Count each group: which number comes later?"
         ]
       },
       {
@@ -127,8 +127,8 @@
         "options": [{"picture": "apple", "dots": 8}, {"picture": "apple", "dots": 5}],
         "answer": 0,
         "hints": [
-          "Match them up in your head: one from this side, one from that side. Which side has some left over?",
-          "Count each group. Which number comes later when you count?"
+          "Which group has some left over when you match them up?",
+          "Count each group: which number comes later?"
         ]
       },
       {
@@ -137,8 +137,8 @@
         "options": [{"picture": "fish", "dots": 2}, {"picture": "fish", "dots": 5}],
         "answer": 0,
         "hints": [
-          "Match them up in your head: one from this side, one from that side. Which side runs out first?",
-          "Count each group. Which number comes first when you count?"
+          "Which group runs out first when you match them up?",
+          "Count each group: which number comes first?"
         ]
       },
       {
@@ -147,8 +147,8 @@
         "options": [{"picture": "bee", "dots": 7}, {"picture": "flower", "dots": 4}],
         "answer": 1,
         "hints": [
-          "Match them up in your head: one from this side, one from that side. Which side runs out first?",
-          "Count each group. Which number comes first when you count?"
+          "Which group runs out first when you match them up?",
+          "Count each group: which number comes first?"
         ]
       },
       {
@@ -157,8 +157,8 @@
         "options": [{"picture": "car", "dots": 6}, {"picture": "truck", "dots": 3}],
         "answer": 1,
         "hints": [
-          "Match them up in your head: one from this side, one from that side. Which side runs out first?",
-          "Count each group. Which number comes first when you count?"
+          "Which group runs out first when you match them up?",
+          "Count each group: which number comes first?"
         ]
       },
       {
@@ -171,8 +171,8 @@
         ],
         "answer": 2,
         "hints": [
-          "Count each group. Did you get the same number both times?",
-          "Match them up, one from each side. Are any left over? Where?"
+          "How many are in each group?",
+          "Match them up: are any left over?"
         ]
       },
       {
@@ -185,8 +185,8 @@
         ],
         "answer": 1,
         "hints": [
-          "Count each group. Did you get the same number both times?",
-          "Match them up, one from each side. Are any left over? Where?"
+          "How many are in each group?",
+          "Match them up: are any left over?"
         ]
       },
       {
@@ -199,8 +199,8 @@
         ],
         "answer": 2,
         "hints": [
-          "Count each group. Did you get the same number both times?",
-          "Match them up, one from each side. Are any left over? Where?"
+          "How many are in each group?",
+          "Match them up: are any left over?"
         ]
       },
       {

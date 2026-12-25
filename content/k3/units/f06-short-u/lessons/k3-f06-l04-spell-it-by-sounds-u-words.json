@@ -116,8 +116,8 @@
         "options": [{"picture": "bus"}, {"picture": "bat"}, {"picture": "box"}],
         "answer": 0,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -127,8 +127,8 @@
         "options": [{"picture": "top"}, {"picture": "tub"}, {"picture": "tag"}],
         "answer": 1,
         "hints": [
-          "Find the vowel in the word. What sound does it make?",
-          "Now start at the first letter and slide all the sounds together. Which picture is it?"
+          "What sound does the vowel make?",
+          "Can you start at the first letter and slide the sounds together?"
         ]
       },
       {
@@ -138,8 +138,8 @@
         "answer": 0,
         "phoneme": "r",
         "hints": [
-          "Say the parts again, closer together. What do you hear?",
-          "Now say them fast, with no stops. Which picture is it?"
+          "What do you hear when you say the parts closer together?",
+          "Can you say the parts fast, with no stops?"
         ]
       },
       {
@@ -149,8 +149,8 @@
         "answer": 1,
         "phoneme": "b",
         "hints": [
-          "Say the parts again, closer together. What do you hear?",
-          "Now say them fast, with no stops. Which picture is it?"
+          "What do you hear when you say the parts closer together?",
+          "Can you say the parts fast, with no stops?"
         ]
       },
       {
@@ -160,8 +160,8 @@
         "answer": 2,
         "phoneme": "m",
         "hints": [
-          "Say the parts again, closer together. What do you hear?",
-          "Now say them fast, with no stops. Which picture is it?"
+          "What do you hear when you say the parts closer together?",
+          "Can you say the parts fast, with no stops?"
         ]
       },
       {
@@ -170,8 +170,8 @@
         "word": "sun",
         "letters": ["s", "u", "n", "o", "m"],
         "hints": [
-          "Say sun slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of sun? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in sun?",
+          "What sound is in the middle of sun, and what sound is last?"
         ]
       },
       {
@@ -180,8 +180,8 @@
         "word": "bug",
         "letters": ["b", "u", "g", "a", "d"],
         "hints": [
-          "Say bug slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of bug? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in bug?",
+          "What sound is in the middle of bug, and what sound is last?"
         ]
       },
       {
@@ -190,8 +190,8 @@
         "word": "cup",
         "letters": ["c", "u", "p", "o", "k"],
         "hints": [
-          "Say cup slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of cup? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in cup?",
+          "What sound is in the middle of cup, and what sound is last?"
         ]
       },
       {
@@ -220,8 +220,8 @@
         "options": [{"text": "sn"}, {"text": "sun"}, {"text": "sin"}],
         "answer": 1,
         "hints": [
-          "Say the word slowly. How many sounds do you hear?",
-          "Which spelling has a letter for each sound, in the right order?"
+          "How many sounds do you hear in the word?",
+          "Can you look for a letter for each sound, in the right order?"
         ]
       },
       {
@@ -230,8 +230,8 @@
         "options": [{"text": "rug"}, {"text": "rg"}, {"text": "rag"}],
         "answer": 0,
         "hints": [
-          "Say the word slowly. How many sounds do you hear?",
-          "Which spelling has a letter for each sound, in the right order?"
+          "How many sounds do you hear in the word?",
+          "Can you look for a letter for each sound, in the right order?"
         ]
       },
       {
@@ -240,8 +240,8 @@
         "options": [{"text": "tb"}, {"text": "tob"}, {"text": "tub"}],
         "answer": 2,
         "hints": [
-          "Say the word slowly. How many sounds do you hear?",
-          "Which spelling has a letter for each sound, in the right order?"
+          "How many sounds do you hear in the word?",
+          "Can you look for a letter for each sound, in the right order?"
         ]
       },
       {
@@ -251,8 +251,8 @@
         "wrong": 1,
         "fix": {"letter": "u"},
         "hints": [
-          "Say bug slowly. What sound is in the middle?",
-          "Which letter says /u/, like umbrella? Is that the one the robot used?"
+          "What sound is in the middle of bug?",
+          "Is that the letter the robot used?"
         ]
       },
       {
@@ -262,8 +262,8 @@
         "wrong": 2,
         "fix": {"letter": "n"},
         "hints": [
-          "Say sun slowly. What sound is at the very end?",
-          "Is the last sound in sun /mmm/ or /nnn/? Which letter makes it?"
+          "What sound is at the very end of sun?",
+          "Is that the letter the robot used?"
         ]
       },
       {
@@ -272,8 +272,8 @@
         "word": "nut",
         "letters": ["n", "u", "t", "o"],
         "hints": [
-          "Say nut slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of nut? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in nut?",
+          "What sound is in the middle of nut, and what sound is last?"
         ]
       },
       {
@@ -282,8 +282,8 @@
         "word": "hut",
         "letters": ["h", "u", "t", "a", "o"],
         "hints": [
-          "Say hut slowly. What sound do you hear first? Find that letter.",
-          "Now what sound is in the middle of hut? Which vowel makes it? Then find the last sound."
+          "What sound do you hear first in hut?",
+          "What sound is in the middle of hut, and what sound is last?"
         ]
       },
       {

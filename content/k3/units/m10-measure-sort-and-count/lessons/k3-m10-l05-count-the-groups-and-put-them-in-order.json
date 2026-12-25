@@ -108,8 +108,8 @@
         "answer": 7,
         "arrangement": "line",
         "hints": [
-          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
-          "Count again slowly and stop on the last one. What number did you say on the last one?"
+          "Can you touch each one once as you count?",
+          "Can you start at the first one and stop at the last one?"
         ]
       },
       {
@@ -121,8 +121,8 @@
         "answer": 4,
         "arrangement": "line",
         "hints": [
-          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
-          "Count again slowly and stop on the last one. What number did you say on the last one?"
+          "Can you touch each one once as you count?",
+          "Can you start at the first one and stop at the last one?"
         ]
       },
       {
@@ -134,8 +134,8 @@
         "answer": 9,
         "arrangement": "line",
         "hints": [
-          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
-          "Count again slowly and stop on the last one. What number did you say on the last one?"
+          "Can you touch each one once as you count?",
+          "Can you start at the first one and stop at the last one?"
         ]
       },
       {
@@ -147,8 +147,8 @@
         "answer": 5,
         "arrangement": "scatter",
         "hints": [
-          "Touch each one once. Count the ones on this side first. How many so far?",
-          "Now count the rest, one touch for each. What number did you say on the last one?"
+          "Where will you start counting?",
+          "Can you touch each one once, starting on one side?"
         ]
       },
       {
@@ -157,8 +157,8 @@
         "options": [{"picture": "dog", "dots": 6}, {"picture": "cat", "dots": 3}],
         "answer": 0,
         "hints": [
-          "Match them up in your head: one from this side, one from that side. Which side has some left over?",
-          "Count each group. Which number comes later when you count?"
+          "Which group has some left over when you match them up?",
+          "Count each group: which number comes later?"
         ]
       },
       {
@@ -167,8 +167,8 @@
         "options": [{"picture": "fish", "dots": 8}, {"picture": "frog", "dots": 10}],
         "answer": 0,
         "hints": [
-          "Match them up in your head: one from this side, one from that side. Which side runs out first?",
-          "Count each group. Which number comes first when you count?"
+          "Which group runs out first when you match them up?",
+          "Count each group: which number comes first?"
         ]
       },
       {
@@ -181,8 +181,8 @@
         ],
         "answer": 2,
         "hints": [
-          "Count each group. Did you get the same number both times?",
-          "Match them up, one from each side. Are any left over? Where?"
+          "How many are in each group?",
+          "Match them up: are any left over?"
         ]
       },
       {
@@ -194,8 +194,8 @@
           {"picture": "block", "dots": 9}
         ],
         "hints": [
-          "Count each group. Which group has the smallest number?",
-          "Count from 1 out loud. Which group's number do you say first? Put that group first."
+          "Which group has the smallest number?",
+          "Can you count each group, then say the numbers in order?"
         ]
       },
       {
@@ -207,8 +207,8 @@
           {"picture": "apple", "dots": 8}
         ],
         "hints": [
-          "Count each group. Which group has the smallest number?",
-          "Count from 1 out loud. Which group's number do you say first? Put that group first."
+          "Which group has the smallest number?",
+          "Can you count each group, then say the numbers in order?"
         ]
       },
       {
@@ -220,8 +220,8 @@
           {"picture": "fish", "dots": 10}
         ],
         "hints": [
-          "Count each group. Which group has the smallest number?",
-          "Count from 1 out loud. Which group's number do you say first? Put that group first."
+          "Which group has the smallest number?",
+          "Can you count each group, then say the numbers in order?"
         ]
       },
       {
@@ -230,7 +230,7 @@
         "options": [{"picture": "apple", "dots": 3}, {"picture": "banana", "dots": 7}, {"picture": "grapes", "dots": 5}],
         "answer": 1,
         "hints": [
-          "Count the votes for each fruit. How many apples, bananas and grapes?",
+          "How many votes does each fruit have?",
           "Which number is biggest: 3, 7 or 5?"
         ]
       },
@@ -240,7 +240,7 @@
         "options": [{"picture": "apple", "dots": 3}, {"picture": "banana", "dots": 7}, {"picture": "grapes", "dots": 5}],
         "answer": 0,
         "hints": [
-          "Fewest means the smallest number. How many votes does each fruit have?",
+          "How many votes does each fruit have?",
           "Which number is smallest: 3, 7 or 5?"
         ]
       },
@@ -253,8 +253,8 @@
         "answer": 5,
         "arrangement": "line",
         "hints": [
-          "Touch each picture once as you count. Did you skip any?",
-          "Count again slowly. What number did you say on the last one?"
+          "Can you touch each picture once as you count?",
+          "Can you start at the first one and stop at the last one?"
         ]
       },
       {

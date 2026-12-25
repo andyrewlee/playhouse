@@ -114,8 +114,8 @@
         "missing": [5],
         "options": [4, 5, 6],
         "hints": [
-          "Put your finger on 3. Don't count 3 again. Hop forward one space at a time. How many hops will you make?",
-          "Say each number you land on, and put up one finger for each hop. Which number are you on after 2 hops?"
+          "Put your finger on 3: where does your first hop land?",
+          "Can you hop forward 2 times and count each hop?"
         ]
       },
       {
@@ -126,8 +126,8 @@
         "missing": [8],
         "options": [7, 8, 9],
         "hints": [
-          "Put your finger on 5. Don't count 5 again. Hop forward one space at a time. How many hops will you make?",
-          "Say each number you land on, and put up one finger for each hop. Which number are you on after 3 hops?"
+          "Put your finger on 5: where does your first hop land?",
+          "Can you hop forward 3 times and count each hop?"
         ]
       },
       {
@@ -138,8 +138,8 @@
         "missing": [10],
         "options": [8, 9, 10],
         "hints": [
-          "Put your finger on 7. Don't count 7 again. Hop forward one space at a time. How many hops will you make?",
-          "Say each number you land on, and put up one finger for each hop. Which number are you on after 3 hops?"
+          "Put your finger on 7: where does your first hop land?",
+          "Can you hop forward 3 times and count each hop?"
         ]
       },
       {
@@ -150,8 +150,8 @@
         "missing": [14],
         "options": [13, 14, 15],
         "hints": [
-          "Put your finger on 12. Don't count 12 again. Hop forward one space at a time. How many hops will you make?",
-          "Say each number you land on, and put up one finger for each hop. Which number are you on after 2 hops?"
+          "Put your finger on 12: where does your first hop land?",
+          "Can you hop forward 2 times and count each hop?"
         ]
       },
       {
@@ -162,8 +162,8 @@
         "missing": [7],
         "options": [6, 7, 8],
         "hints": [
-          "Point to each number and count along out loud. What do you say in the gap?",
-          "What comes just after 6? Say 6, then the next number."
+          "Can you point to each number and count along?",
+          "What number comes just after 6?"
         ]
       },
       {
@@ -174,8 +174,8 @@
         "missing": [8],
         "options": [7, 8, 9],
         "hints": [
-          "Point to each number and count along out loud. What do you say in the gap?",
-          "What comes just after 7? Say 7, then the next number."
+          "Can you point to each number and count along?",
+          "What number comes just after 7?"
         ]
       },
       {
@@ -186,8 +186,8 @@
         "missing": [9],
         "options": [8, 9, 10],
         "hints": [
-          "Point to each number and count along out loud. What do you say in the gap?",
-          "What comes just after 8? Say 8, then the next number."
+          "Can you point to each number and count along?",
+          "What number comes just after 8?"
         ]
       },
       {
@@ -198,8 +198,8 @@
         "missing": [18],
         "options": [17, 18, 19],
         "hints": [
-          "Point to each number and count along out loud. What do you say in the gap?",
-          "What comes just after 17? Say 17, then the next number."
+          "Can you point to each number and count along?",
+          "What number comes just after 17?"
         ]
       },
       {
@@ -208,8 +208,8 @@
         "options": [{"numeral": 4}, {"numeral": 7}],
         "answer": 1,
         "hints": [
-          "Count up from 1. Which do you say later, 4 or 7?",
-          "Picture 4 counters and 7 counters. Which group would have more?"
+          "Count up: which number do you say later?",
+          "Which is more, 4 counters or 7 counters?"
         ]
       },
       {
@@ -218,8 +218,8 @@
         "options": [{"numeral": 9}, {"numeral": 6}],
         "answer": 0,
         "hints": [
-          "Count up from 1. Which do you say later, 9 or 6?",
-          "Picture 9 counters and 6 counters. Which group would have more?"
+          "Count up: which number do you say later?",
+          "Which is more, 9 counters or 6 counters?"
         ]
       },
       {
@@ -228,8 +228,8 @@
         "options": [{"numeral": 3}, {"numeral": 2}],
         "answer": 0,
         "hints": [
-          "Count up from 1. Which do you say later, 3 or 2?",
-          "Picture 3 counters and 2 counters. Which group would have more?"
+          "Count up: which number do you say later?",
+          "Which is more, 3 counters or 2 counters?"
         ]
       },
       {
@@ -238,8 +238,8 @@
         "options": [{"numeral": 8}, {"numeral": 10}],
         "answer": 1,
         "hints": [
-          "Count up from 1. Which do you say later, 8 or 10?",
-          "The number we say later when we count is greater. Which one is that?"
+          "Count up: which number do you say later?",
+          "Which pawn is closer to the end?"
         ]
       },
       {

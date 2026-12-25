@@ -88,8 +88,8 @@
         "options": [{"numeral": 1}, {"numeral": 6}, {"numeral": 7}],
         "answer": 1,
         "hints": [
-          "Listen to Bear again. Did Bear add any or take any away?",
-          "What was the last number Bear said? Does moving them change that?"
+          "Did any get added or taken away?",
+          "Can you listen again for the number Bear got at the end?"
         ]
       },
       {
@@ -98,8 +98,8 @@
         "options": [{"numeral": 4}, {"numeral": 5}, {"numeral": 6}],
         "answer": 1,
         "hints": [
-          "Listen to Bear again. Did Bear add any or take any away?",
-          "What was the last number Bear said? Does moving them change that?"
+          "Did any get added or taken away?",
+          "Can you listen again for the number Bear got at the end?"
         ]
       },
       {
@@ -108,8 +108,8 @@
         "options": [{"numeral": 7}, {"numeral": 8}, {"numeral": 6}],
         "answer": 0,
         "hints": [
-          "Listen to Bear again. Did Bear add any or take any away?",
-          "What was the last number Bear said? Does moving them change that?"
+          "Did any get added or taken away?",
+          "Can you listen again for the number Bear got at the end?"
         ]
       },
       {
@@ -118,8 +118,8 @@
         "options": [{"numeral": 8}, {"numeral": 10}, {"numeral": 9}],
         "answer": 2,
         "hints": [
-          "Listen to Bear again. Did Bear add any or take any away?",
-          "What was the last number Bear said? Does moving them change that?"
+          "Did any get added or taken away?",
+          "Can you listen again for the number Bear got at the end?"
         ]
       },
       {
@@ -131,8 +131,8 @@
         "answer": 7,
         "arrangement": "line",
         "hints": [
-          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
-          "Count again slowly and stop on the last one. What number did you say on the last one?"
+          "Can you touch each one once as you count?",
+          "Can you start at the first one and stop at the last one?"
         ]
       },
       {
@@ -144,8 +144,8 @@
         "answer": 7,
         "arrangement": "circle",
         "hints": [
-          "Pick one to start on and remember it. Where will you stop?",
-          "Count around until you get back to your first one. What was the last number you said?"
+          "Which one will you start on?",
+          "Can you count around and stop before you get back to your first one?"
         ]
       },
       {
@@ -157,8 +157,8 @@
         "answer": 7,
         "arrangement": "scatter",
         "hints": [
-          "Touch each one once. Count the ones on this side first. How many so far?",
-          "Now count the rest, one touch for each. What number did you say on the last one?"
+          "Where will you start counting?",
+          "Can you touch each one once, starting on one side?"
         ]
       },
       {
@@ -171,8 +171,8 @@
         "arrangement": "array",
         "columns": 3,
         "hints": [
-          "Count one row at a time, like reading a book. How many are in the top row?",
-          "Keep counting into the next row. What number do you say on the very last one?"
+          "How many are in the top row?",
+          "Can you keep counting along each row, and stop at the last one?"
         ]
       },
       {

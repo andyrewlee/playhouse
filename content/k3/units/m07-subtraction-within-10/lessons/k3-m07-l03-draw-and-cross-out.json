@@ -105,8 +105,8 @@
         "answer": 3,
         "picture": "kid",
         "hints": [
-          "Count the pictures. How many were there at the start? Hold up 8 fingers.",
-          "Now fold down 5 fingers. How many are still up?"
+          "How many were there at the start?",
+          "Can you hold up 8 fingers, then fold down 5?"
         ]
       },
       {
@@ -119,8 +119,8 @@
         "answer": 0,
         "picture": "duck",
         "hints": [
-          "Start with 6. If all 6 go away, are any left?",
-          "Hold up fingers for the start, then fold them all down. How many are still up?"
+          "If they all go away, are any left?",
+          "Can you hold up 6 fingers, then fold them all down?"
         ]
       },
       {
@@ -133,8 +133,8 @@
         "answer": 7,
         "picture": "apple",
         "hints": [
-          "Count the pictures. How many were there at the start? Hold up 10 fingers.",
-          "Now fold down 3 fingers. How many are still up?"
+          "How many were there at the start?",
+          "Can you hold up 10 fingers, then fold down 3?"
         ]
       },
       {
@@ -147,8 +147,8 @@
         "answer": 3,
         "picture": "crayon",
         "hints": [
-          "Take away one means the number just before. Count up to the start number. What did you say just before it?",
-          "Hold up 4 fingers and fold down 1. How many are still up?"
+          "What number comes just before the start number?",
+          "Can you hold up 4 fingers, then fold down 1?"
         ]
       },
       {
@@ -157,8 +157,8 @@
         "options": [{"text": "O O O X X"}, {"text": "O O O O O O O"}, {"text": "O O X X X"}],
         "answer": 0,
         "hints": [
-          "How many circles should there be at the start? Count the circles and Xs together.",
-          "How many should have an X? Which drawing has that many Xs?"
+          "How many were there at the start?",
+          "Can you look for one X for each one that went away?"
         ]
       },
       {
@@ -167,8 +167,8 @@
         "options": [{"text": "O O O O O O O"}, {"text": "O O O O O X"}, {"text": "O X X X X X"}],
         "answer": 1,
         "hints": [
-          "How many circles should there be at the start? Count the circles and Xs together.",
-          "How many should have an X? Which drawing has that many Xs?"
+          "How many were there at the start?",
+          "Can you look for one X for each one that went away?"
         ]
       },
       {
@@ -177,8 +177,8 @@
         "options": [{"text": "O O O O"}, {"text": "O O X X"}, {"text": "X X X X"}],
         "answer": 2,
         "hints": [
-          "How many circles should there be at the start? Count the circles and Xs together.",
-          "How many should have an X? Which drawing has that many Xs?"
+          "How many were there at the start?",
+          "Can you look for one X for each one that went away?"
         ]
       },
       {

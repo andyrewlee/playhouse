@@ -102,8 +102,8 @@
         "answer": 4,
         "picture": "cookie",
         "hints": [
-          "Count the pictures. How many were there at the start? Hold up 6 fingers.",
-          "Now fold down 2 fingers. How many are still up?"
+          "How many were there at the start?",
+          "Can you hold up 6 fingers, then fold down 2?"
         ]
       },
       {
@@ -116,8 +116,8 @@
         "answer": 4,
         "picture": "balloon",
         "hints": [
-          "Take away one means the number just before. Count up to the start number. What did you say just before it?",
-          "Hold up 5 fingers and fold down 1. How many are still up?"
+          "What number comes just before the start number?",
+          "Can you hold up 5 fingers, then fold down 1?"
         ]
       },
       {
@@ -130,8 +130,8 @@
         "answer": 4,
         "picture": "apple",
         "hints": [
-          "Count the pictures. How many were there at the start? Hold up 7 fingers.",
-          "Now fold down 3 fingers. How many are still up?"
+          "How many were there at the start?",
+          "Can you hold up 7 fingers, then fold down 3?"
         ]
       },
       {
@@ -144,8 +144,8 @@
         "answer": 0,
         "picture": "duck",
         "hints": [
-          "Start with 4. If all 4 go away, are any left?",
-          "Hold up fingers for the start, then fold them all down. How many are still up?"
+          "If they all go away, are any left?",
+          "Can you hold up 4 fingers, then fold them all down?"
         ]
       },
       {
@@ -157,8 +157,8 @@
         "answer": 3,
         "arrangement": "ten-frame",
         "hints": [
-          "Look at the top row. Is it full, or are some boxes empty?",
-          "Touch each one in the row as you count. What number do you say on the last one?"
+          "Is the top row full?",
+          "Can you touch each one once as you count?"
         ]
       },
       {
@@ -170,8 +170,8 @@
         "answer": 5,
         "arrangement": "line",
         "hints": [
-          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
-          "Count again slowly and stop on the last one. What number did you say on the last one?"
+          "Can you touch each one once as you count?",
+          "Can you start at the first one and stop at the last one?"
         ]
       },
       {
@@ -183,8 +183,8 @@
         "answer": 2,
         "arrangement": "line",
         "hints": [
-          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
-          "Count again slowly and stop on the last one. What number did you say on the last one?"
+          "Can you touch each one once as you count?",
+          "Can you start at the first one and stop at the last one?"
         ]
       },
       {
@@ -193,8 +193,8 @@
         "options": [{"text": "More"}, {"text": "Fewer"}],
         "answer": 1,
         "hints": [
-          "Picture the story. Did some go away? Is the group bigger or smaller now?",
-          "Hold up fingers for the start, then fold down the ones that went away. How many are still up?"
+          "Did some come, or did some go away?",
+          "Show the story with your fingers: what changed?"
         ]
       },
       {
@@ -203,8 +203,8 @@
         "options": [{"numeral": 9}, {"numeral": 7}, {"numeral": 1}],
         "answer": 1,
         "hints": [
-          "Picture the story. Did some go away? Is the group bigger or smaller now?",
-          "Hold up fingers for the start, then fold down the ones that went away. How many are still up?"
+          "Did some come, or did some go away?",
+          "Show the story with your fingers: what changed?"
         ]
       },
       {
@@ -213,8 +213,8 @@
         "options": [{"numeral": 0}, {"numeral": 5}, {"numeral": 6}],
         "answer": 2,
         "hints": [
-          "Picture the story. Did some go away? Is the group bigger or smaller now?",
-          "Hold up fingers for the start, then fold down the ones that went away. How many are still up?"
+          "Did some come, or did some go away?",
+          "Show the story with your fingers: what changed?"
         ]
       },
       {
