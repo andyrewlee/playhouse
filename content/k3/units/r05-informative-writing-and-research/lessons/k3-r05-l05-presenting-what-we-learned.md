@@ -48,7 +48,7 @@ Five minutes. Read Leo's Big Share to yourself and mark the line "His cheeks fel
 
 **Your child says or does:** They point and write b, f, w. If an arrow points to the wrong part, ask "Follow your arrow with your finger. Where does it land?"
 
-*Tip:* If you have real things (a feather, seeds, twigs), lay them on a tray beside the poster. Things to touch are visuals too.
+*Tip:* If you have real things (seeds, twigs, a feather from a craft bag), lay them on a tray beside the poster. Leave feathers you find outside where they are: they can carry germs, and in the United States it's against the law to keep most of them. Things to touch are visuals too.
 
 ### Step 4. Rehearse: present to the couch (4 min)
 

@@ -121,7 +121,7 @@
     },
     {
       "id": "k3-r05-check-11",
-      "prompt": "'Write the letter for each sound I say: /m/ ... /e/ ... /k/ ... /o/.'",
+      "prompt": "'Write the letter for each sound I say: /m/ ... /e/ ... /k/ ... /o/.' (Say /e/ as at the start of egg and /o/ as at the start of octopus.)",
       "lookFor": "m, e, c or k, o.",
       "ifNotYet": "Revisit k3-r05-l04, k3-f03-l04, k3-f04-l04, k3-f06-l04, k3-f07-l04. Play: Sound boxes (k3-pr-sound-boxes) then writing: say a word, tap each sound, write a letter for each. Label the house: your child writes the letters they hear on sticky notes (d for door, bd for bed). Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
       "standards": ["L.K.2.c"],

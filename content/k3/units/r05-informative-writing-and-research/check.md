@@ -144,7 +144,7 @@ Tick the score as you go.
 ### Part 6: L.K.2c
 *Write a letter or letters for most consonant and short-vowel sounds.*
 
-**11.** 'Write the letter for each sound I say: /m/ ... /e/ ... /k/ ... /o/.'
+**11.** 'Write the letter for each sound I say: /m/ ... /e/ ... /k/ ... /o/.' (Say /e/ as at the start of egg and /o/ as at the start of octopus.)
 - *You need:* paper
 - *Your child:* Writes letters for consonant and short vowel sounds.
 - *Answer:* m, e, c or k, o.
