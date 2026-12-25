@@ -212,7 +212,7 @@
       },
       {
         "type": "blend",
-        "say": "Listen to the sounds. Tap the word.",
+        "say": "Listen to the sounds. Tap the picture.",
         "parts": ["sh", "i", "p"],
         "options": [{"picture": "ship"}, {"picture": "sit"}, {"picture": "pig"}],
         "answer": 0,
@@ -223,7 +223,7 @@
       },
       {
         "type": "blend",
-        "say": "Listen to the sounds. Tap the word.",
+        "say": "Listen to the sounds. Tap the picture.",
         "parts": ["f", "i", "sh"],
         "options": [{"picture": "fin"}, {"picture": "fish"}, {"picture": "six"}],
         "answer": 1,
@@ -234,7 +234,7 @@
       },
       {
         "type": "blend",
-        "say": "Listen to the sounds. Tap the word.",
+        "say": "Listen to the sounds. Tap the picture.",
         "parts": ["d", "i", "sh"],
         "options": [{"picture": "dig"}, {"picture": "duck"}, {"picture": "dish"}],
         "answer": 2,

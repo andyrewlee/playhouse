@@ -154,7 +154,7 @@ Mark a start spot. Your child hides Ted in a straight line or around one corner 
 
 **You need:** Ted, the card Where is Ted?, the one, two and three index cards, twelve beans
 
-Two players take turns hiding Ted. The seeker starts with six beans and reads Where is Ted? out loud. To move, the seeker pays one bean, flips a step card, reads it and takes that many steps in any direction they pick. The hider says "warm" or "cold" after each move. When the seeker finds Ted, they keep the beans they have left. Swap jobs. After two hunts each, the player who saved more beans wins.
+Two players take turns hiding Ted. The seeker starts with six beans and reads Where is Ted? out loud. To move, the seeker pays one bean, flips a step card, reads it and takes that many steps in any direction they pick. The hider says "warm" or "cold" after each move. When the seeker finds Ted, they keep the beans they have left. If the beans run out first, the hider shows where Ted is and the seeker saves none. Swap jobs, with six new beans. The player who saved more beans wins.
 
 ### Heart Pairs Fishing (6 min)
 

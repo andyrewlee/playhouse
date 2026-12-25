@@ -154,13 +154,13 @@ You are the sensor: say "Beep!" and hand your child one message at a time. They 
 
 **You need:** a sink or tub of water, two plastic lids as boats, a pile of pennies, ten paper slips: ship, fish, chips, then, them, with, wave, The ship can tip!, Pat hid in a box., Nat had three chips!
 
-Each player floats a lid boat. Shuffle the slips face down. On your turn, read a slip. Read it right, and you choose: put a penny on your boat, or play it safe and put it in your bank on the dry counter. When the slips run out, a penny in the bank is worth 1 point and a penny on a boat that is still floating is worth 2. A boat that tips loses its pennies to the water. Most points wins.
+Each player floats a lid boat. Shuffle the slips face down. On your turn, read a slip. Read it right, and you choose: put a penny on your boat, or play it safe and put it in your bank on the dry counter. When the slips run out, a penny in the bank is worth 1 point and a penny on a boat that is still floating is worth 2. A boat that tips loses its pennies to the water. Most points wins. Stay beside your child the whole time there is water out, and empty it when you finish.
 
 ### Ship in a tub (6 min)
 
 **You need:** the tub of water, a toy boat or a plastic container as the ship, small toys as Bud, Mom and their friends
 
-Put the toys on the ship and float it. Your child retells the story while acting it out: everyone gets on, they fish, a big wave comes (they make waves with their hand), Pat hides, the sun comes out and the ship goes home. At each part, they find the page in the book and read it.
+Stay beside your child while the tub has water in it, and empty it when you finish. Put the toys on the ship and float it. Your child retells the story while acting it out: everyone gets on, they fish, a big wave comes (they make waves with their hand), Pat hides, the sun comes out and the ship goes home. At each part, they find the page in the book and read it.
 
 ## Connect to life
 

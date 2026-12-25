@@ -145,8 +145,8 @@ Tick the score as you go.
 - *Answer:* Cats, boxes, buses, dogs.
 - *Score (tick one):*
   - ☐ **2**: All 4, including the -es words.
-  - ☐ **1**: The -s words right, but 'boxs' or 'buss'.
-  - ☐ **0**: 2 or fewer.
+  - ☐ **1**: Cats and dogs are right, but boxes or buses isn't ('boxs' or 'buss').
+  - ☐ **0**: Cats or dogs isn't right ('two cat').
 
 **11.** Show 1 cup, then 3 cups. 'Tell me what you see and how many.' Then 1 box and 2 boxes.
 - *You need:* cups and boxes

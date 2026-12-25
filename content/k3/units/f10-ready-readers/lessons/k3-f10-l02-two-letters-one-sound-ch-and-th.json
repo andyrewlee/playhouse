@@ -164,7 +164,7 @@
       },
       {
         "type": "blend",
-        "say": "Listen to the sounds. Tap the word.",
+        "say": "Listen to the sounds. Tap the picture.",
         "parts": ["ch", "i", "n"],
         "options": [{"picture": "chin"}, {"picture": "fin"}, {"picture": "pin"}],
         "answer": 0,
@@ -175,7 +175,7 @@
       },
       {
         "type": "blend",
-        "say": "Listen to the sounds. Tap the word.",
+        "say": "Listen to the sounds. Tap the picture.",
         "parts": ["b", "a", "th"],
         "options": [{"picture": "bat"}, {"picture": "bath"}, {"picture": "bag"}],
         "answer": 1,
@@ -186,7 +186,7 @@
       },
       {
         "type": "blend",
-        "say": "Listen to the sounds. Tap the word.",
+        "say": "Listen to the sounds. Tap the picture.",
         "parts": ["m", "o", "th"],
         "options": [{"picture": "mop"}, {"picture": "moth"}, {"picture": "math"}],
         "answer": 1,
@@ -197,7 +197,7 @@
       },
       {
         "type": "blend",
-        "say": "Listen to the sounds. Tap the word.",
+        "say": "Listen to the sounds. Tap the picture.",
         "parts": ["p", "a", "th"],
         "options": [{"picture": "path"}, {"picture": "pan"}, {"picture": "bath"}],
         "answer": 0,
