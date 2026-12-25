@@ -167,7 +167,7 @@ describe("Today page view (HtmlScene)", () => {
 				expect(words).toContain("Trip to the lake: no school on Wed, Dec 16; Thu, Dec 17.")
 				expect(words).toContain("Grandma's visit: no school on Mon, Dec 28.")
 				expect(words.match(/Day off: Trip to the lake/g)).toHaveLength(2)
-				const at = new Date(NOW).getTime()
+				const at = Date.parse(NOW)
 				const kept = {
 					...setUp("g2"),
 					daysOff: { "2026-12-28": "Grandma's visit" },
