@@ -96,9 +96,9 @@
         "type": "order",
         "say": "Put the pictures in order: first, next, last.",
         "items": [
-          {"picture": "tooth", "text": "First, the tooth is wiggly."},
-          {"picture": "apple", "text": "Next, a big bite of apple."},
-          {"picture": "happy", "text": "Last, a big proud smile."}
+          {"picture": "tooth", "text": "The tooth is wiggly."},
+          {"picture": "apple", "text": "A big bite of apple."},
+          {"picture": "happy", "text": "A big proud smile."}
         ],
         "hints": ["What happened at the very start of the story?", "What happened at the very end?"]
       },
@@ -106,9 +106,9 @@
         "type": "order",
         "say": "Put the pictures in order: first, next, last.",
         "items": [
-          {"picture": "bread", "text": "First, get the bread."},
-          {"picture": "cheese", "text": "Next, add the cheese."},
-          {"picture": "eat", "text": "Last, eat it!"}
+          {"picture": "bread", "text": "Get the bread."},
+          {"picture": "cheese", "text": "Add the cheese."},
+          {"picture": "eat", "text": "Eat it!"}
         ],
         "hints": ["What happened at the very start of the story?", "What happened at the very end?"]
       },
@@ -116,9 +116,9 @@
         "type": "order",
         "say": "Put the pictures in order: first, next, last.",
         "items": [
-          {"picture": "snowflake", "text": "First, roll a big snowball."},
-          {"picture": "hat-winter", "text": "Next, put a hat on it."},
-          {"picture": "snowman", "text": "Last, you have a snowman!"}
+          {"picture": "snowflake", "text": "Roll a big snowball."},
+          {"picture": "hat-winter", "text": "Put a hat on it."},
+          {"picture": "snowman", "text": "You have a snowman!"}
         ],
         "hints": ["What happened at the very start of the story?", "What happened at the very end?"]
       },

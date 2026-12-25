@@ -248,7 +248,7 @@
       {
         "type": "choose",
         "say": "Listen and choose. I turn a triangle upside down. Is it still a triangle?",
-        "options": [{"picture": "thumbs-up", "text": "yes"}, {"picture": "thumbs-down", "text": "no"}],
+        "options": [{"picture": "thumbs-up", "text": "Yes"}, {"picture": "no-sign", "text": "No"}],
         "answer": 0,
         "hints": [
           "Picture the shape. Trace it in the air with your finger. How many corners?",
@@ -278,7 +278,7 @@
       {
         "type": "choose",
         "say": "A square stands on its point, like a kite. Is it still a square?",
-        "options": [{"picture": "thumbs-up", "text": "yes"}, {"picture": "thumbs-down", "text": "no"}],
+        "options": [{"picture": "thumbs-up", "text": "Yes"}, {"picture": "no-sign", "text": "No"}],
         "answer": 0,
         "hints": [
           "Picture the shape. Trace it in the air with your finger. How many corners?",

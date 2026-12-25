@@ -112,7 +112,7 @@
       {
         "type": "choose",
         "say": "Listen. Is it from a poem or a story? Pitter, patter, on the roof, pitter, patter, plop! Rain is falling on the town, and it will not stop. Poem or story?",
-        "options": [{"picture": "music", "text": "poem"}, {"picture": "book", "text": "story"}],
+        "options": [{"picture": "clap", "text": "poem"}, {"picture": "book", "text": "story"}],
         "answer": 0,
         "hints": [
           "Clap it with me. Does it have a beat?",
@@ -122,7 +122,7 @@
       {
         "type": "choose",
         "say": "Poppy looked at the mess. Flour on the table. Eggs on the floor. Her lip wobbled. Poem or story?",
-        "options": [{"picture": "music", "text": "poem"}, {"picture": "book", "text": "story"}],
+        "options": [{"picture": "clap", "text": "poem"}, {"picture": "book", "text": "story"}],
         "answer": 1,
         "hints": [
           "Clap it with me. Does it have a beat?",
@@ -132,7 +132,7 @@
       {
         "type": "choose",
         "say": "Then the clouds roll far away, sun comes peeking through. Look up high, a rainbow smiles, red and green and blue! Poem or story?",
-        "options": [{"picture": "music", "text": "poem"}, {"picture": "book", "text": "story"}],
+        "options": [{"picture": "clap", "text": "poem"}, {"picture": "book", "text": "story"}],
         "answer": 0,
         "hints": [
           "Clap it with me. Does it have a beat?",
@@ -143,7 +143,7 @@
         "type": "choose",
         "say": "Which one has short lines, rhyming words and a beat?",
         "options": [
-          {"picture": "music", "text": "a poem"},
+          {"picture": "clap", "text": "a poem"},
           {"picture": "book", "text": "a storybook"}
         ],
         "answer": 0,

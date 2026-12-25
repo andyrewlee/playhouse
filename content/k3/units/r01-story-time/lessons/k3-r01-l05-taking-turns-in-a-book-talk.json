@@ -121,7 +121,7 @@
         "say": "You don't understand what someone said. What can you say?",
         "options": [
           {"picture": "sleepy", "text": "Be quiet and say nothing"},
-          {"picture": "ear", "text": "What do you mean?"},
+          {"picture": "question", "text": "What do you mean?"},
           {"picture": "pizza", "text": "I like pizza!"}
         ],
         "answer": 1,
@@ -136,7 +136,7 @@
         "options": [
           {"picture": "dinosaur", "text": "Let's talk about dinosaurs"},
           {"picture": "angry", "text": "No!"},
-          {"picture": "strawberry", "text": "I agree, because they both picked"}
+          {"picture": "thumbs-up", "text": "I agree, because they both picked"}
         ],
         "answer": 2,
         "hints": [

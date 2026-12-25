@@ -182,7 +182,7 @@
         "type": "choose",
         "say": "The moon began to glimmer. What does glimmer mean?",
         "options": [
-          {"picture": "moon", "text": "shine with a soft light"},
+          {"picture": "star", "text": "shine with a soft light"},
           {"picture": "run", "text": "run very fast"},
           {"picture": "sleep", "text": "fall asleep"}
         ],
@@ -212,7 +212,7 @@
         "options": [
           {"picture": "sleepy", "text": "Nothing"},
           {"picture": "run", "text": "I'm done"},
-          {"picture": "ear", "text": "What does that word mean?"}
+          {"picture": "question", "text": "What does that word mean?"}
         ],
         "answer": 2,
         "hints": [

@@ -250,7 +250,7 @@
       {
         "type": "choose",
         "say": "I stand a rectangle up tall. Is it still a rectangle?",
-        "options": [{"picture": "thumbs-up", "text": "yes"}, {"picture": "thumbs-down", "text": "no"}],
+        "options": [{"picture": "thumbs-up", "text": "Yes"}, {"picture": "no-sign", "text": "No"}],
         "answer": 0,
         "hints": [
           "When I turned it, did any sides or corners go away?",

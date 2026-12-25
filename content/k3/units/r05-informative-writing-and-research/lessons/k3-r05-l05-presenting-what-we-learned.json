@@ -120,7 +120,7 @@
       {
         "type": "choose",
         "say": "Think about Leo's Big Share. The first time, Leo whispered. Could his friends hear him?",
-        "options": [{"picture": "thumbs-up", "text": "yes"}, {"picture": "thumbs-down", "text": "no"}],
+        "options": [{"picture": "thumbs-up", "text": "Yes"}, {"picture": "no-sign", "text": "No"}],
         "answer": 1,
         "hints": [
           "What did Leo do on his first try, and on his second try?",
