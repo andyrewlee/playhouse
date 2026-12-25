@@ -143,7 +143,7 @@ Draw a "stadium" shape: a rectangle 10 units long and 4 units tall with a semici
 4. "A wheel has a diameter of 60 cm. How far does it roll in 50 turns?" **Answer:** 50 × 60π = 3,000π, about 9,420 cm or 94.2 m
 5. Bonus: "A ring is the space between circles with radii of 4 and 6. What is its area?" **Answer:** 36π − 16π = 20π, about 62.8 square units
 
-**Mastery:** 3 of 4 correct, with a labeled sketch for each.
+**Mastery:** 3 of 4 correct, with a labeled sketch for each. If not yet, cut a paper plate and run a finger around the whole edge of the piece, naming the curve and each straight side. Play Greedy Slice this week and ask items 2 and 3 again.
 
 ## Hands-on activities
 

@@ -148,7 +148,7 @@ You give pairs to run through the program: 40 and 50, adjacent; 130 and 50, adja
 4. "Two adjacent angles of 40 degrees and 50 degrees share a side. Name two relationships they have." **Answer:** They are adjacent and complementary, so together they make a right angle.
 5. Bonus: "Can two vertical angles also be complementary? When?" **Answer:** Yes, when each one is 45 degrees.
 
-**Mastery:** 3 of 4 correct, with each relationship named.
+**Mastery:** 3 of 4 correct, with each relationship named. If not yet, write "C for corner, 90" and "S for straight, 180" on a card, and cross two pencils to see the opposite angles match. Play Corner or Line and ask items 1 to 3 again.
 
 ## Hands-on activities
 

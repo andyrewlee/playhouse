@@ -149,7 +149,7 @@ Add one more row to the table with a made-up bad reading: "bowl, 40 cm around, 1
 4. "A wheel has a radius of 30 cm. How far does it roll in 10 turns?" **Answer:** One turn is 60π, about 188.4 cm, so 10 turns is about 1,884 cm
 5. Bonus: "Why is circumference divided by diameter the same for every circle?" **Answer:** Every circle is a scaled copy of every other circle, so the distance around grows in proportion to the distance across.
 
-**Mastery:** 3 of 4 correct, with the right unit each time.
+**Mastery:** 3 of 4 correct, with the right unit each time. If not yet, wrap a string around a mug and lay it across the top: about 3 times and a little more. Write "d =" first every time. Play Snip to Fit and ask items 2 and 3 again.
 
 ## Hands-on activities
 

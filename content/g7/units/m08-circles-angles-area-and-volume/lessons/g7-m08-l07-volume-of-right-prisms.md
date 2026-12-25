@@ -150,7 +150,7 @@ Write this procedure on a card: "triangularPrismVolume(triangleBase, triangleHei
 4. "A prism holds 504 cubic inches and its base area is 42 square inches. How tall is it?" **Answer:** 504 ÷ 42 = 12 inches
 5. Bonus: "What happens to a prism's volume if its height is tripled? If every length is doubled?" **Answer:** It becomes 3 times as big; 8 times as big.
 
-**Mastery:** 3 of 4 correct, with the base area found first and cubic units.
+**Mastery:** 3 of 4 correct, with the base area found first and cubic units. If not yet, shade the shape that runs all the way through, find its area by itself, and only then multiply by the length. Play Closest to the Crate and ask items 1 and 2 again.
 
 ## Hands-on activities
 

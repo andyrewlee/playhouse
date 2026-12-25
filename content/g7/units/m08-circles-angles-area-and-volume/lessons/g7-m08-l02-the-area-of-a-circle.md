@@ -152,7 +152,7 @@ Your child marks a center on a grid corner and draws a circle with a radius of 5
 4. "Is the area of a circle with radius 6 twice the area of a circle with radius 3? Explain." **Answer:** No. 36π is 4 times 9π (about 113.04 against 28.26), because the radius is used twice.
 5. Bonus: "Explain why the area of a circle is half its circumference times its radius." **Answer:** The wedges line up into a parallelogram with base half the circumference and height the radius.
 
-**Mastery:** 3 of 4 correct, with square units each time.
+**Mastery:** 3 of 4 correct, with square units each time. If not yet, ask, "Around the rim, or covering the inside?" For covering, write "r =" first, then r times r, then times pi. Play Round Bluff and ask items 1 and 2 again.
 
 ## Hands-on activities
 

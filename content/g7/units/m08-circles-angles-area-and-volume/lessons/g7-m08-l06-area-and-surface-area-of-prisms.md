@@ -140,7 +140,7 @@ On a card, your child writes: "surfaceArea(baseArea, basePerimeter, height): giv
 4. "A box with no lid is 8 in long, 8 in wide and 3 in tall. How much cardboard does it take?" **Answer:** 64 + 4 × 24 = 160 square inches
 5. Bonus: "Why does SA = 2B + Ph work for any right prism?" **Answer:** The lateral faces unroll into one rectangle whose length is the perimeter of the base and whose height is the prism's height, and the two bases add 2B.
 
-**Mastery:** 3 of 4 correct, with every face accounted for.
+**Mastery:** 3 of 4 correct, with every face accounted for. If not yet, list the faces in a table, with the size and area of each, and count them before adding: "Is there a lid?" Play Box Builder Bust and ask items 3 and 4 again.
 
 ## Hands-on activities
 

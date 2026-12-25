@@ -149,7 +149,7 @@ Your child draws a flowchart that starts with "Look at the two (or more) angles.
 4. "A right angle is split into x° and (2x + 9)°. Find each angle." **Answer:** 3x + 9 = 90, so x = 27; the angles are 27 and 63 degrees
 5. Bonus: "Two vertical angles measure (3x + 10)° and (5x − 30)°. Find x and the angles." **Answer:** x = 20, and both angles are 70 degrees
 
-**Mastery:** 3 of 4 correct, with each answer checked in the figure.
+**Mastery:** 3 of 4 correct, with each answer checked in the figure. If not yet, point to the angles and say the sentence first: "These make a straight line, so they add to 180." Then write it. Play x Marks the Job and ask items 2 and 3 again.
 
 ## Hands-on activities
 
