@@ -95,25 +95,23 @@ GTG CAT CTG ACT CCT GAG GAG AAG
 
 ### One Letter
 
-The day after Christmas in 1904, a student named Walter Clement Noel came to a hospital in Chicago. He was 20, he had come from the island of Grenada to learn to be a dentist, and he was having trouble with his breathing. A young doctor named Ernest Irons looked at a drop of his blood through a microscope, and saw something he had never seen in any book. Among the round red cells there were many long, thin ones, curved like the blade of an old farm tool called a sickle.
+*Words to know: a sickle is a farm tool with a curved blade; rigid means stiff; to substitute is to put one thing in the place of another; a parasite is a living thing that lives in or on another and harms it; resistance is the power to hold out against something; a population is all of one kind that live in a place.*
 
-Irons told the older doctor in charge, James Herrick, and they looked after Noel over the next few years. In 1910 Herrick wrote about the strange cells. He couldn't say what caused them. Noel finished his studies and went home to Grenada to work as a dentist.
+On the day after Christmas in 1904, a 20-year-old student named Walter Clement Noel came to a hospital in Chicago because he was having trouble breathing. He had traveled from the island of Grenada to study dentistry. When a young doctor, Ernest Irons, examined a drop of his blood under a microscope, he saw cells that he had never seen described. Among the round red cells were many long, thin ones, curved like the blade of a sickle. Irons and James Herrick, the senior doctor, cared for Noel over the next few years, and in 1910 Herrick published a description of the strange cells. He could not say what had caused them. Noel completed his studies and went home to Grenada to work as a dentist.
 
-We now call it sickle cell disease. It had been known in Africa long before that, under many names. Round red cells are soft, and they squeeze through the tiniest blood vessels. Sickled ones are stiff. They jam, the blood can't get past, and it hurts very much. The cells also break early, so the body runs short of them.
+The condition, which had been known in Africa long before under many names, is now called sickle cell disease. Normal red blood cells are flexible enough to squeeze through the narrowest blood vessels. Sickled cells are rigid. They block the vessels, which causes severe pain, and they break apart early, which leaves the body short of red cells.
 
-It took nearly 50 years to find out why. In 1956 a scientist in England, Vernon Ingram, cut the hemoglobin of healthy people and of people with the disease into small pieces and compared them. Every piece was the same but one. And in that one, a single amino acid was different. Later it was shown that the cause lies in one letter of DNA. Where most people have an A, there is a T, so GAG has turned into GTG. One changed letter, one changed bead, and the whole cell bends.
+The explanation took nearly 50 years. Red blood cells are packed with hemoglobin, the protein that carries oxygen. In 1956 Vernon Ingram, working in England, cut hemoglobin from healthy people and from people with the disease into small fragments and compared them. All the fragments matched except one, and in that one a single amino acid was different. Later research traced the difference to the DNA. In the gene for one part of hemoglobin, a single letter, A, is replaced by T, so the instruction GAG becomes GTG. The cell substitutes valine for glutamic acid. Valine creates a sticky place on the surface of the protein, and when oxygen is low, the hemoglobin molecules stick together in long, stiff fibers that bend the whole cell. A change in one letter alters one amino acid, which alters the behavior of a protein, which alters the shape of a cell, which affects the entire body.
 
-But here's a puzzle. If this change does so much harm, why is it so common? In parts of Africa, India, the Middle East and around the Mediterranean, many people carry it.
+Such a harmful mutation might be expected to stay rare. Yet in parts of Africa, India, the Middle East and the lands around the Mediterranean, it is common. Why?
 
-Remember that you have two copies of the gene, one from each parent. People with two changed copies have the disease. People with one changed copy and one usual copy are nearly always well. They're called carriers. When scientists put the carriers on a map, it looked very like another map that they already had: a map of malaria.
+Every person has two copies of this gene, one from each parent. People with two changed copies have the disease. People with one changed copy and one usual copy, who are called carriers, are nearly always healthy. When scientists marked on a map where carriers were most common, the pattern closely resembled another map that they already had: a map of malaria.
 
-Malaria is a deadly illness that is spread by mosquitoes. The parasite that causes it lives inside red blood cells. And people with one changed copy are much less likely to die of it. In a place full of malaria, then, one copy of this "bad" letter could save your life. More of those children grew up, and had children of their own, and passed the letter on. In a place with no malaria, it does no such good.
+Two similar patterns do not prove that one thing causes the other, so researchers looked for a connection, and they found one. Malaria is a deadly disease caused by a parasite that is spread by mosquitoes and that lives inside red blood cells. Carriers have considerable resistance to it, and are far less likely to die of it. In regions with malaria, therefore, children with one changed copy were more likely to survive, to have children of their own, and to pass the letter on. In regions without malaria the changed letter offers no such advantage.
 
-So is it a harmful mutation or a helpful one? You can't answer until you've asked two more questions. How many copies? And where?
+Is the mutation harmful or helpful? The question cannot be answered until two others have been asked: how many copies does the person have, and in what environment do they live?
 
-There is one more part to the story, and it's new. Now that doctors know exactly which letter is to blame, they can try to do something about it. In December 2023 the United States approved the first two treatments that work by changing the genes in a patient's own blood-forming cells. One of them uses a tool that can cut DNA at a chosen spot. The treatments are hard to go through, and they cost a great deal, so most people who need them can't have them yet. Still, for some patients the terrible attacks of pain have stopped.
-
-It's 119 years from a drop of blood under a microscope to that. It all turned on somebody looking closely and thinking, "That's odd."
+Knowing the exact cause has made new treatments possible. In December 2023 the United States approved the first two that alter the genes in a patient's own blood-forming cells, and one of them uses a tool that cuts DNA at a chosen location. The treatments are demanding and extremely expensive, so most of the people who need them cannot yet obtain them. For some patients, however, the attacks of pain have stopped. Between that result and the drop of blood in Chicago lie 119 years of research, which began when somebody looked closely and noticed that something was odd.
 
 ## Day 2: Read and explain
 
@@ -127,11 +125,11 @@ It's 119 years from a drop of blood under a microscope to that. It all turned on
 
 ### Step 2. Read: One Letter (17 min)
 
-**Do:** Read together. Stop after "a map of malaria."
+**Do:** This text is harder than most, so read it twice. First take turns, looking back at the words to know, and stop after "a map of malaria." After the end, your child rereads the paragraph about Ingram and hemoglobin alone and draws the chain of causes, from the letter to the whole body.
 
-**Say:** "Two maps that match. What could it mean? Is it proof?"
+**Say:** "Two maps that match. What could it mean? Is it proof?" Later: "What makes the cell bend?" "Is this mutation harmful or helpful? What do you need to ask first?"
 
-**Your child:** May jump to "malaria causes it". Good to test: the change is there from before birth. Then read on to find what the link is.
+**Your child:** May jump to "malaria causes it". Good to test: the change is there from before birth. Then read on to find what the link is. The cell bends because the new amino acid is sticky, so the hemoglobin joins up in stiff fibers when oxygen is low. For the last one, they need to know how many copies, and whether there is malaria in that place.
 
 ### Step 3. Connect: a square with three outcomes (10 min)
 
@@ -210,3 +208,4 @@ Hemoglobin isn't the only protein your child can meet at home. Chew plain bread 
 - Charting Crescents, 1910, The Scientist, https://www.the-scientist.com/charting-crescents--1910-64836
 - FDA Approves First Gene Therapies to Treat Patients with Sickle Cell Disease, U.S. Food and Drug Administration, https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease
 - Types of mutations, Understanding Evolution, https://evolution.berkeley.edu/types-of-mutations-side-trip
+- Sickle Cell Disease, MedlinePlus Genetics, National Library of Medicine, https://medlineplus.gov/genetics/condition/sickle-cell-disease

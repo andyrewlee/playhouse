@@ -92,23 +92,23 @@ Run for 3 minutes. Count the finished, correct proteins.
 
 ### A Cell That Tastes Your Breakfast
 
-You eat a bowl of oatmeal. Twenty minutes later, sugar from it begins to reach your blood. Deep behind your stomach, in an organ called the pancreas, some cells are paying attention.
+*Words to know: to detect is to notice or find; a sequence of events is a set of steps that happen in a fixed order; an electric charge is what makes things attract or repel each other, as with static; to extract is to take out; to purify is to remove what isn't wanted.*
 
-They are called beta cells. They sit in little clusters, and each one is far too small to see. A beta cell has one great task. It makes insulin, a protein that tells other cells to take in sugar from the blood. Without insulin, sugar piles up in the blood while the cells around it go hungry.
+About twenty minutes after you eat a bowl of oatmeal, sugar from it begins to enter your blood. Deep behind your stomach, in an organ called the pancreas, small clusters of beta cells detect the change. A beta cell has one main task, which is to produce insulin, a protein that signals other cells to take in sugar from the blood. Without insulin, sugar accumulates in the blood while the cells around it go hungry.
 
-Follow the sugar. It slips through the beta cell's membrane, through gates made of protein that stand open for it. The more sugar there is in the blood, the more comes in. Inside, it is broken down, and the mitochondria use what is left to make a store of energy. So a rise in sugar outside becomes a rise in energy inside. That is how a cell with no eyes and no tongue can tell that you have eaten.
+A single cell has no eyes and no tongue, so how can it detect a meal? The answer lies in the sugar itself. Proteins in the cell's membrane act as open gates for sugar, and the more sugar there is in the blood, the more of it enters. Inside, the sugar is broken down, and the mitochondria use the products to build up a supply of energy. A rise in sugar outside the cell therefore becomes a rise in energy inside it.
 
-The extra energy closes a set of tiny gates in the membrane. That changes the electric charge across it, and other gates spring open. Now calcium rushes in, and that is the signal the cell has been waiting for. Tiny bags of insulin, made earlier and waiting in the cell, move to the edge. They join with the membrane, open to the outside, and the insulin pours into the blood.
+That energy starts a rapid sequence of events. First it causes certain gates in the membrane to close. Closing them alters the electric charge across the membrane, and the altered charge causes a second set of gates to open. Calcium then rushes in from outside. Calcium is the signal that releases the insulin, which was made earlier and has been waiting in tiny bags. The bags move to the membrane, join with it and open outward, so that their contents pour into the blood.
 
-The bags have to be filled again. In the nucleus the recipe for insulin is copied. The copy goes out to the ribosomes, and they build a chain. The first chain isn't insulin yet. It is longer than it needs to be. It is folded, moved along through a set of flat sacs that sort and pack it, and closed up in a bag. There the extra piece is cut out. What is left is insulin.
+The bags must then be refilled, and this involves still more of the cell. In the nucleus, the instructions for insulin are copied from DNA. The copy travels to the ribosomes, which link amino acids into a long chain. The chain at this stage is not yet insulin. It is folded, passed through a stack of flat sacs that sort and package proteins, and enclosed in a bag, where a section from the middle is cut out. Only what remains is working insulin.
 
-Count the parts that helped: the membrane, the mitochondria, the nucleus, the ribosomes, the sacs that pack and the bags that carry. If any one of them stops, the insulin stops. Nobody inside the cell is in charge. Each part does its own job, and the next one takes it from there.
+Consider how many parts have contributed: the membrane, the mitochondria, the nucleus, the ribosomes, the sacs that package and the bags that transport. If any one of them failed, the supply of insulin would fail as well. Yet no single part controls the whole process. Each one responds to what the previous part has done, and the result is something that none of them could accomplish alone. That is what biologists mean when they describe a cell as a system.
 
-In people with type 1 diabetes, the beta cells are destroyed by the body's own defenses. For most of history that meant death, usually within a short time. In January 1922, in Toronto, Canada, a boy of 14 named Leonard Thompson was dying of it. Doctors gave him an extract taken from the pancreas of an animal. The first try hardly helped. The team worked day and night to make it purer, and twelve days later they tried again. This time his blood sugar fell. He lived 13 more years.
+The importance of this system is clearest when it breaks down. In type 1 diabetes, the body's own defenses destroy the beta cells. For most of history the disease was fatal, usually within a short time. In January 1922, in Toronto, Canada, a dying 14-year-old named Leonard Thompson was injected with an extract from the pancreas of an animal. The first injection hardly helped. The researchers worked to purify the extract, and twelve days later they tried again. This time his blood sugar fell, and he lived for 13 more years.
 
-For decades, insulin came from cows and pigs. Then scientists had a thought that only makes sense if you know how a cell works. Every living cell reads the same kind of instructions. So what if you gave the human recipe for insulin to a different cell? In 1978 they put it into bacteria. The bacteria copied it, read it and built the chains, just as they would for a recipe of their own. Since 1982 people with diabetes have been able to use human insulin made this way.
+For decades afterward, insulin had to be extracted from cows and pigs. Then scientists proposed a method that makes sense only if you understand how cells work. Every living cell reads its genetic instructions in almost exactly the same way. If the human instructions for insulin were placed in a different kind of cell, would that cell follow them? In 1978 researchers inserted them into bacteria. The bacteria copied the instructions and built the chains, just as they would have done with instructions of their own. Human insulin produced in this way was approved for patients in 1982.
 
-A bacterium has no use for insulin. It has no blood and has never had breakfast. It makes insulin anyway, because the system works the same way whatever the recipe says.
+A bacterium has no blood, and no use for insulin. It produces the protein anyway, because the machinery that reads the instructions does not depend on what the instructions say.
 
 ## Day 2: Read and explain
 
@@ -122,11 +122,11 @@ A bacterium has no use for insulin. It has no blood and has never had breakfast.
 
 ### Step 2. Read: A Cell That Tastes Your Breakfast (17 min)
 
-**Do:** Read in turns. While you read, your child puts a tick on a list each time a cell part turns up.
+**Do:** This text is harder than most, so read it twice. First take turns, looking back at the words to know, while your child puts a tick on a list each time a cell part turns up. Stop after "a rise in energy inside it." After the end, your child rereads the paragraph that begins "That energy starts" alone and draws its steps as a chain of boxes.
 
-**Say:** "Stop there. How does the cell 'know' you've eaten, if it can't taste?"
+**Say:** "How does the cell 'know' you've eaten, if it can't taste?" Later: "Which gates close, and which open? What does each one lead to?" "Why could bacteria make human insulin?"
 
-**Your child:** Might say the brain tells it. Go back to the third paragraph and trace it: more sugar outside, more energy inside, gates close.
+**Your child:** Might say the brain tells it. Go back and trace it: more sugar outside, more energy inside. The chain is: energy goes up, the first gates close, the charge changes, other gates open, calcium comes in, the bags let out their insulin. Bacteria could do it because every cell reads its instructions in nearly the same way.
 
 ### Step 3. Connect: match the paper to the real thing (10 min)
 

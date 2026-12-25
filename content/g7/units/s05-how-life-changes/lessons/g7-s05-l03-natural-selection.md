@@ -90,25 +90,25 @@ Do this four times.
 
 ### Black Rock, Pale Sand
 
-In the desert near the border of Arizona and Mexico, the ground is mostly pale: sand, and tan-colored rocks. But here and there it's black. Long ago volcanoes poured out lava, and it ran over the sand, cooled and turned to dark, rough stone. From the air these places look like spilled ink.
+*Words to know: lava is melted rock that has reached the surface; a predator is an animal that hunts others; camouflage is coloring that makes something hard to see; a generation is the time from parents to their young; frequency is how common something is; to favor a trait is to make it more likely to be passed on.*
 
-A mouse lives here that you could hold in a tablespoon. It's called the rock pocket mouse. It comes out at night to look for seeds, which it stuffs into its cheeks. Many things would like to eat it, and the worst of them is the owl.
+In the desert near the border of Arizona and Mexico, most of the ground is pale sand and tan rock. In a few places, however, it is black. Long ago, volcanoes poured out lava that flowed across the sand, cooled, and hardened into dark, rough stone.
 
-Most rock pocket mice are the color of sand, with a white belly. On the pale rocks, they're very hard to see. But in the middle of the lava, if you set out little box traps with oats in them and look inside the next morning, most of the mice that you find are nearly black.
+The rock pocket mouse, an animal small enough to sit in a tablespoon, lives on both kinds of ground. It comes out at night to gather seeds, and it is hunted by many predators, especially owls. Most rock pocket mice have sand-colored fur, which is excellent camouflage on pale rock. On the lava, however, scientists who set out harmless box traps find that most of the mice they catch are nearly black.
 
-Do owls really see the difference, at night? About eighty years ago a scientist named Lee Dice tried it with another kind of mouse. He let owls hunt in a dim room where the ground was sometimes light and sometimes dark. They caught more of the mice that didn't match. Color is a matter of life and death, even by starlight.
+Can an owl really distinguish the two colors at night? About eighty years ago a scientist named Lee Dice investigated this question with another kind of mouse. He allowed owls to hunt in a dimly lit room in which the floor was sometimes light and sometimes dark. The owls caught more of the mice that did not match the floor. Even in very weak light, then, color can determine which mice survive.
 
-So how did black rock get black mice? Here's a tempting way to say it: "The mice turned dark to hide." But no mouse can do that. A mouse has the fur that it has.
+How did black rock come to have black mice? It is tempting to say that the mice turned dark in order to hide. But no mouse can do that. A mouse has the fur that it has.
 
-In 2003 a team led by Michael Nachman looked at the genes of mice from one of the lava fields. In a gene that helps to control fur color, the dark mice had four letters that were different from those of the light ones. They were mutations, spelling changes, and they had happened by chance. Such a mutation can turn up anywhere, at any time. A dark mouse can be born on pale sand. There, an owl will most likely have it before it has young of its own. The mutation comes, and it goes.
+In 2003 a team led by Michael Nachman compared the genes of light and dark mice from one of the lava fields. In a gene that helps to control fur color, the dark mice had four differences from the light ones. These differences were mutations, and they had occurred by chance. A mutation of this kind does not appear because it is needed. A dark mouse can just as easily be born on pale sand, where a predator will probably catch it before it has young of its own.
 
-But let one dark mouse be born beside the lava, or wander onto it. Now it's the *others* that the owl can see. This mouse lives a bit longer than most, and has a few more young, and about half of them get the dark version. Those do well, too. After many, many generations, on that patch of black rock, there's hardly a light mouse to be found. A few steps away on the sand, the light ones are still winning.
+On the lava, the same mutation has the opposite effect. There it is the light mice that are conspicuous. A dark mouse is likely to live longer and to leave more offspring, and about half of its young, on average, inherit the dark version of the gene. They too are more likely to survive. The advantage does not have to be large, because it is repeated in every generation. Suppose that dark mice left only 5 percent more young than light mice did. After 100 generations, the number of dark mice for every light one would be more than 100 times what it was at the start. In this way the frequency of a trait can change enormously, although no individual mouse has ever changed its color.
 
-Then the scientists looked at another lava field, hundreds of miles off in New Mexico. The mice there are dark, too. They looked for the same four letters, and the letters weren't there. Those mice had become dark through a change in some other gene. It had happened twice, in two places, by two different roads.
+The scientists then examined mice from another lava field, hundreds of miles away in New Mexico. Those mice are dark as well, and the researchers expected that they might find the same four mutations. They did not. The New Mexico mice must have become dark through changes in some other gene. Dark fur had evolved at least twice, in two separate populations, by two different genetic routes.
 
-Think about what that means. Nobody was steering. The mutations were pure luck, and different luck in each place. But what came after wasn't luck at all. Wherever there was black rock and hungry owls, a dark mouse had a better chance. The rocks and the owls did the choosing, one mouse at a time, night after night, for thousands of years.
+This result helps to separate two parts of evolution that are often confused. The first part is chance. Which mutations occurred, and when, was a matter of luck, and the luck was different in each place. The second part is not chance. Wherever there was black rock with owls hunting above it, dark fur improved a mouse's likelihood of surviving, and so the environment favored it. Natural selection is the combination of the two: variation that arises at random, and survival that does not.
 
-If you'd stood there for one night, you'd have seen nothing but a small animal, and a shadow passing over.
+Nobody was directing the process, and nobody could have watched it happen. An observer who stood on the lava for a single night would have noticed only a small animal, and a shadow passing over it. The change becomes visible only when thousands of such nights are added together.
 
 ## Day 2: Read and explain
 
@@ -122,11 +122,11 @@ If you'd stood there for one night, you'd have seen nothing but a small animal, 
 
 ### Step 2. Read: Black Rock, Pale Sand (15 min)
 
-**Do:** Read, and stop after "A mouse has the fur that it has."
+**Do:** This text is harder than most, so read it twice. First take turns, looking back at the words to know, and stop after "A mouse has the fur that it has." After the end, your child rereads the paragraph with the 5 percent in it alone and explains it in their own words.
 
-**Say:** "So how *did* black rock get black mice? You've got everything you need."
+**Say:** "So how *did* black rock get black mice? You've got everything you need." Later: "How can such a small advantage make such a big change?" "Which part of this story is luck, and which part isn't?"
 
-**Your child:** Builds it from variety, inheritance and survival. Read on and compare.
+**Your child:** Builds it from variety, inheritance and survival. Read on and compare. The small advantage counts again in every generation, as interest does in a bank. A calculator shows it: 1.05 multiplied by itself 100 times is about 131. Which mutations turned up was luck. Which mice lived on the black rock was not.
 
 ### Step 3. Connect: put numbers on it (12 min)
 

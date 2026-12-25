@@ -86,25 +86,23 @@ About 15 minutes.
 
 ### The Window in Alexis St. Martin
 
-Until 200 years ago, doctors still argued about what a stomach did. Some doctors thought it ground food up, like a mill. Others thought food rotted in there, or cooked. How would you find out? You couldn't look.
+*Words to know: to decompose is to rot or break down; gastric means having to do with the stomach; a vial is a small glass bottle; to isolate something is to separate it from everything else; consent is agreement that is given freely; ethical means fair and right.*
 
-Then, on June 6, 1822, a gun went off by accident in a trading post on Mackinac Island, in the Great Lakes. It hit a young Canadian fur trader named Alexis St. Martin from less than a yard away. An army doctor, William Beaumont, did what he could and expected him to die. He didn't. But his wound healed in a way no one had seen before. The edge of the hole in his stomach grew to the edge of the hole in his side. For the rest of his life there was a small opening there, covered by a flap, and a person could push it aside and look in.
+Two hundred years ago, doctors still disagreed about what the stomach does. Some believed that it ground food mechanically, like a mill. Others believed that food decomposed there, or was cooked by the body's heat. The question was difficult to settle, because nobody could observe a living stomach at work.
 
-Beaumont saw a chance to settle an old question. From 1825 he began to do experiments. He tied bits of meat, bread and cabbage to a silk string, put them in through the opening, and pulled them out hours later to see how they had changed. He also drew off some of the sour liquid in the stomach, the gastric juice, and put it in a glass vial with a piece of meat. He kept the vial as warm as a body.
+Then, on June 6, 1822, a gun was fired by accident in a trading post on Mackinac Island, in the Great Lakes. The shot struck a young Canadian fur trader named Alexis St. Martin from less than a yard away. William Beaumont, an army doctor, treated the wound but expected his patient to die. St. Martin survived, although the injury healed in a way no one had seen before. The edge of the hole in his stomach joined the edge of the hole in his side, leaving a small permanent opening. It was covered by a flap that could be pushed aside.
 
-This was the clever part. In the vial there was no stomach to squeeze or grind. There was only the juice. And the meat still came apart. So digestion wasn't grinding, and it wasn't rot. It was chemistry. Something in the juice was changing the food into something else.
+Beaumont recognized an opportunity to investigate digestion directly. Beginning in 1825, he tied pieces of meat, bread and cabbage to a silk string, lowered them through the opening, and removed them hours later to examine how they had changed. These experiments showed that food was altered in the stomach, but not what was altering it. It might have been the squeezing of the stomach's walls, or the liquid inside, or both together.
 
-He did more than 200 experiments, and in the 1830s he wrote them up in a book that doctors all over the world read. A great deal of what we know about the stomach begins there.
+To separate these possibilities, Beaumont drew off some of the sour gastric juice and put it into a glass vial with a piece of meat, keeping the vial as warm as a body. The vial could not squeeze or grind. He had isolated a single factor, the juice, and the meat still came apart. Digestion in the stomach, then, was not simply grinding, and it was not decay. It was chemistry. Beaumont performed more than 200 experiments, and the book he published in the 1830s was read by doctors in many countries.
 
-There is another side to the story, though, and it is Alexis St. Martin's. He was poor and far from home, he couldn't work as he had before, and he couldn't read. Beaumont gave him food, a place to live and pay. He also had him sign a contract that made him a servant and said that he must allow the experiments. They were uncomfortable, and they went on, with long breaks, for years. Was he free to say no? Many people who have studied the case think that he wasn't, not really.
+The scientific achievement was genuine, but so is the other side of the story. St. Martin was poor, far from home, unable to read, and no longer able to do his former work. Beaumont provided him with food, shelter and wages. He also had him sign a contract that made him a servant and required him to permit the experiments, which were often uncomfortable and which continued, with long interruptions, for years. St. Martin had agreed, but was it consent if he had so few alternatives? Many historians who have examined the case doubt it. More than once he returned to his family in Canada, and in 1834 he informed Beaumont that he would not come back. Although the doctor went on asking him for years, he never did.
 
-More than once he went home to Canada, to his family. In 1834 he sent word to Beaumont that he wouldn't come back. The doctor kept asking him for years. He never returned.
+Modern rules for research are designed to prevent such a situation. Before a study involving people may begin, an independent group must decide whether it is safe and ethical. Everyone who takes part must understand the study, agree to it freely, and be able to withdraw at any time.
 
-Today no scientist would be allowed to do what Beaumont did in the way he did it. Before a study with people can begin, a group that has nothing to gain has to check that it is safe and fair. Everyone who takes part has to understand it, agree to it freely, and be able to stop at any time.
+Scientists can now explain what Beaumont observed. Gastric juice contains acid and an enzyme that cuts proteins into shorter pieces. Farther along, in the small intestine, other enzymes break down fats and finish the work on starch that began with the saliva in your mouth. In every case the purpose is the same. Large molecules cannot pass through the wall of the intestine, but the small molecules they are made of can. Those enter the blood, which delivers them to the cells.
 
-We know now what Beaumont couldn't. The juice holds acid, and an enzyme that cuts up proteins. Farther along, other enzymes cut up fats, and finish the starch that your spit began on. The pieces pass through the wall of the small intestine into the blood, and the blood carries them to every cell.
-
-That is where a meal really ends: not in the stomach, but inside trillions of cells, where some of it becomes part of you, and some of it meets the oxygen you just breathed in.
+There the atoms in a meal follow one of two paths. Some of the molecules are assembled into new parts of the body. Others react with the oxygen you breathe in, which releases energy and leaves carbon dioxide and water. A meal, in other words, does not really end in the stomach. It ends inside trillions of cells, and none of its atoms has been destroyed.
 
 ## Day 2: Read and explain
 
@@ -118,11 +116,11 @@ That is where a meal really ends: not in the stomach, but inside trillions of ce
 
 ### Step 2. Read: The Window in Alexis St. Martin (17 min)
 
-**Do:** Read in turns. Stop after "It was chemistry."
+**Do:** This text is harder than most, so read it twice. First take turns, looking back at the words to know, and stop after "It was chemistry." After the end, your child rereads the two paragraphs about the string and the vial alone and says what each experiment could show, and what it couldn't.
 
-**Say:** "Why did he need the vial? What did it rule out?"
+**Say:** "Why did he need the vial? What did it rule out?" After the part about the contract: "He signed. Was that consent? What would have made it fair?" Later: "Why do big molecules have to be cut up at all?"
 
-**Your child:** Might say "to see it better". Ask, "What can a stomach do that a glass can't?" It rules out squeezing. Then, after the part about the contract, ask, "Was this fair? What would have made it fair?" Let them think it through.
+**Your child:** Might say "to see it better". Ask, "What can a stomach do that a glass can't?" It rules out squeezing. The string showed only that food changed. On the contract, let them think it through: he was poor, couldn't read it and had few other choices. On the last one: only small molecules can get through the wall of the intestine into the blood.
 
 ### Step 3. Connect: back to the mountain (9 min)
 

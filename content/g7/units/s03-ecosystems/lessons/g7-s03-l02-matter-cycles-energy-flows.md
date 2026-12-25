@@ -89,25 +89,21 @@ Then play 10 more with one change: nothing may ever leave DECOMPOSERS, as if the
 
 ### A Feast in the Dark
 
-Three kilometers down in the ocean it is black, and only a little above freezing. No plant can live there. Nearly everything that does live there depends on scraps: bits of dead plankton, droppings and dust that drift down from the bright water far above, a slow fall that scientists call marine snow. It's a thin living. An animal down there may go a very long time between meals.
+*Words to know: plankton are tiny living things that drift in the water; a skeleton is all the bones of an animal; a community is all the living things in one place; toxic means poisonous; to transfer is to pass from one to another; abundant means more than enough.*
 
-Then, one day, a whale dies.
+Three kilometers below the surface of the ocean, the water is completely dark and only slightly above freezing. Plants cannot survive there, because there is no light. Most of the animals depend instead on marine snow, a slow, continuous fall of dead plankton, droppings and other fragments from the sunlit water far above. Food is so scarce that an animal may survive for a very long time between meals.
 
-At first the body may float. But in the end it sinks, and it goes on sinking until it lands on the sea floor with everything it ever stored: tons of meat, fat and bone, all in one place. Scientists call it a whale fall. For the creatures on the bottom, it's as if a supermarket had dropped out of the sky.
+Occasionally, however, a whale dies, and its body sinks to the bottom. Tons of meat, fat and bone arrive in a single place, all at once. Scientists call this event a whale fall. In 2019 researchers exploring near an underwater mountain off the coast of California saw one through the cameras of a robot more than 10,000 feet down. The skeleton lay on its back. Octopuses were pulling at the remains, fish and crabs moved around them, and thousands of red worms covered the bones like a carpet.
 
-In 2019 scientists were exploring near an underwater mountain off the coast of California. Their robot was more than 10,000 feet down, sending pictures up to the ship, when its lights picked out a pale shape. It was the skeleton of a whale, lying on its back, and it was covered with life. Octopuses were pulling at it. Fish and crabs were busy all around. And across the bones, like a red carpet, grew thousands of worms.
+The community around a whale fall develops in stages, and each stage uses a part of the whale that the previous one left behind. The first arrivals are large scavengers such as sharks, hagfish and crabs, which remove most of the soft tissue within months. Smaller animals follow. They live on the scraps and in the surrounding mud, which has absorbed so much fat that it can feed them for a year or more. Among the inhabitants of the bones are worms called *Osedax*, a name that means bone-eater. These worms have neither a mouth nor a stomach. They grow structures like roots into the bone, and bacteria living inside those roots help them to obtain food from it.
 
-A whale fall happens in stages. The first guests are the big eaters, such as sharks, hagfish and crabs, which find the body in the dark and take off the soft parts in a matter of months. Small animals come next. They live in the mud around the bones, which has soaked up so much fat that it feeds them for a year or more.
+The final stage lasts the longest. Bacteria deep in the bones decompose the remaining fat and release a chemical called sulfide. Although sulfide is toxic to most animals, certain other bacteria can use it as a source of energy, in somewhat the way that plants use light. Mussels, clams and worms live beside these bacteria or carry them inside their own bodies. A community of this kind can persist for decades.
 
-Then come the worms. *Osedax*, their name, means bone-eater. They have no mouth and no stomach. They grow something like roots down into the bone, and bacteria inside those roots help them to get food out of it.
+To understand what is happening here, it helps to trace two things separately. Follow the matter first. A carbon atom in the whale's fat came from the small animals that the whale ate. They had obtained it from tiny drifting algae, which had taken it from the water near the surface. Now the atom may become part of a worm. Later it will be released into the sea as carbon dioxide, and slow currents may take hundreds of years to return it to the surface, where algae can use it again. The atom has been transferred many times, but it has never been used up.
 
-The last stage is the longest. Bacteria deep in the bones break down the fat that is still there, and they give off a chemical called sulfide. To most animals it's a poison. But some other bacteria can use it for energy, the way that plants use light. Mussels, clams and worms live beside them or carry them inside their bodies. A whole new community grows up that lives on chemicals from old bones, and it can last for decades.
+Energy behaves differently. It entered this food chain as sunlight, which the algae stored in the molecules they built. At each transfer, only about one tenth of the stored energy is passed on, because living things use most of what they eat to move, to grow and to stay alive, and that energy finally leaves them as heat. Suppose that algae had stored 10,000 units of energy. The krill that ate them would store about 1,000, and the whale that ate the krill only about 100. Even so, a whale is so large that what remains in its body can support a crowded community for years. That community spends the energy too, little by little, as faint warmth in very cold water. No process gathers this heat and returns it to the algae.
 
-Follow the matter first. A carbon atom in the whale's fat came from the small animals that it ate, which got it from tiny drifting plants, which took it out of the water near the sunny surface. Now it's in a worm. Later it will be breathed out into the sea, and slow currents may take hundreds of years to bring it back to the top, where something green can use it again. The atom isn't used up. It just has a long way to go.
-
-Now follow the energy. It came in as sunlight, on some summer day, up where it was bright. It was stored in the plankton, then in the krill, then in the whale, and at each step most of it was spent. What reached the bottom keeps a city alive for years, but it's spent there too, bit by bit, as faint warmth in very cold water. Nothing brings it back up. The bones go bare, the crowd thins out, and the dark is quiet again.
-
-Until another whale falls.
+This is why an ecosystem needs a continuous supply of energy but can use the same matter again and again. It is also why the feast must end. When the energy stored in the bones has been spent, the crowd disappears, even though every atom of the whale still exists somewhere in the ocean. At the surface, where light is abundant, algae are already building new molecules out of old atoms. On the bottom, the animals must wait until another whale falls.
 
 ## Day 2: Read and explain
 
@@ -121,11 +117,11 @@ Until another whale falls.
 
 ### Step 2. Read: A Feast in the Dark (16 min)
 
-**Do:** Read it aloud, slowly, with the lights low if your child likes that. Stop just before "Follow the matter first."
+**Do:** This text is harder than most, so read it twice. First take turns, looking back at the words to know, with the lights low if your child likes that. Stop just before "Follow the matter first." After the end, your child rereads the matter paragraph and the energy paragraph alone and tells you one thing that is different about them.
 
-**Say:** "There's no sunlight down there. So where did all of this energy come from?"
+**Say:** "There's no sunlight down there. So where did all of this energy come from?" Later: "If algae stored 50,000 units, about how much would reach the whale?" "Why does the feast end, if no atom is ever lost?"
 
-**Your child:** May say the whale, or chemicals. Ask, "And where did the whale get it?" Keep going back until you reach the sun.
+**Your child:** May say the whale, or chemicals. Ask, "And where did the whale get it?" Keep going back until you reach the sun. For the numbers: about 5,000 in the krill and 500 in the whale. The feast ends because the energy has been spent and has left as heat. The atoms are all still there.
 
 ### Step 3. Connect: trace one atom (9 min)
 
