@@ -151,7 +151,7 @@ Write "Divide first" and "Distribute first" on two cards. Together, list test ca
 4. "A garden fence goes around a rectangle with a perimeter of 46 m and a length of 15 m. Write and solve an equation for its width." **Answer:** 2(w + 15) = 46, w + 15 = 23, w = 8 m
 5. Bonus: "Solve (2/5)(y − 10) = −6." **Answer:** y = −5 (y − 10 = −15)
 
-**Mastery:** 3 of 4 correct, each checked by substitution.
+**Mastery:** 3 of 4 correct, each checked by substitution. If not yet, cover the parentheses with a sticky note: "5 times what is 45?" Then solve what's under it. For the fence, label all four sides. Play Fastest Road and check again.
 
 ## Hands-on activities
 

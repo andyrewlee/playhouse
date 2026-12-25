@@ -144,7 +144,7 @@ Together, draw a flowchart: Start, then a box "Read p, q and r", then a box "Sub
 4. "Solve (3/5)k + 1 = 10." **Answer:** k = 15 ((3/5)k = 9, each fifth is 3)
 5. Bonus: "Solve −(3/4)m − 1/2 = 4." **Answer:** m = −6 (−(3/4)m = 4 1/2)
 
-**Mastery:** 3 of 4 correct, each checked by substitution.
+**Mastery:** 3 of 4 correct, each checked by substitution. If not yet, cover the part with the letter with a sticky note: "What plus 9 makes 37?" Then lift the note. Write each step under both sides. Play Biggest x Wins and try again.
 
 ## Hands-on activities
 

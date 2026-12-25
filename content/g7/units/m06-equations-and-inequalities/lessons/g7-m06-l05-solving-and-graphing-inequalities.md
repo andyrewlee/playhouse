@@ -156,7 +156,7 @@ Write the rule: "if (−2x < 6) AND (−4x + 10 > −6) then say PASS, else say 
 4. "Solve 0.5k − 1 ≥ −2 and describe its graph." **Answer:** k ≥ −2, closed circle at −2, arrow to the right
 5. Bonus: "Solve −(3/4)m + 1 < 7." **Answer:** m > −8 (−(3/4)m < 6, reverse the sign)
 
-**Mastery:** 3 of 4 correct, with a test value checked for at least two.
+**Mastery:** 3 of 4 correct, with a test value checked for at least two. If not yet, solve it as an equation to find the edge, then test a number on each side of it in the first line. Shade where it's true. Play Number Line Capture this week.
 
 ## Hands-on activities
 

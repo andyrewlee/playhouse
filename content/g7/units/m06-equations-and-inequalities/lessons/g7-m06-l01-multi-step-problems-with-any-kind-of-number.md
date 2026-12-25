@@ -143,7 +143,7 @@ Your child rewrites $18.40 as 1840 cents. 10% is 184 cents, 5% is 92 cents, so t
 4. "Omar says 20% off a $35 video game makes it cost $7. Is that reasonable? What is the right price?" **Answer:** No; $7 is the discount, so the game costs $28
 5. Bonus: "It is −2.25 °C and the temperature falls 3/4 degree an hour for 6 hours. What is it then?" **Answer:** −2.25 + 6(−0.75) = −6.75 °C
 
-**Mastery:** 3 of 4 correct, with an estimate said out loud for at least two.
+**Mastery:** 3 of 4 correct, with an estimate said out loud for at least two. If not yet, say the 10% first and build from it, and write two lines: "saved" and "paid". For the mirror, touch both gaps. Play Clearance Rack this week and ask again.
 
 ## Hands-on activities
 

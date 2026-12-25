@@ -140,7 +140,7 @@ Your child is a fruit-sorting program that reads a "ripeness score". Give traini
 4. "In question 2, why isn't the answer 26.28 boxes, or 27?" **Answer:** Boxes come in whole numbers, and 27 boxes plus the operator weigh 1,025 kilograms, which is over the limit
 5. Bonus: "Four friends each pay for a ticket plus a $2.25 fee and want to spend less than $60 in all. What can a ticket cost?" **Answer:** 4(p + 2.25) < 60, p + 2.25 < 15, so less than $12.75
 
-**Mastery:** 3 of 4 correct, each with the meaning in the story explained.
+**Mastery:** 3 of 4 correct, each with the meaning in the story explained. If not yet, put the whole numbers on both sides of the edge back in the story: "Do 22 sales do it? Do 23?" Then finish with a sentence. Play Budget Bust and ask again.
 
 ## Hands-on activities
 

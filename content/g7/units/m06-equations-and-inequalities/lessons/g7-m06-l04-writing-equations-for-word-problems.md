@@ -149,7 +149,7 @@ For the pizza card, your child writes the variables a program would need, each w
 4. "Solve question 1 with arithmetic only." **Answer:** 26.50 − 4 = 22.50 and 22.50 ÷ 2.25 = 10 miles
 5. Bonus: "A rectangle has a perimeter of 27.4 cm and a length of 8.2 cm. What is its width?" **Answer:** 2(w + 8.2) = 27.4, w + 8.2 = 13.7, w = 5.5 cm
 
-**Mastery:** 3 of 4 correct, each with a variable defined and the answer checked in the story.
+**Mastery:** 3 of 4 correct, each with a variable defined and the answer checked in the story. If not yet, have your child ask of each amount, "Once, or for each one?" and write "Let m be ____" before anything else. Then play Bill Detective and try one new story in two days.
 
 ## Hands-on activities
 
