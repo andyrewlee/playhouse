@@ -8,13 +8,13 @@
  */
 import type { PlaySpec, CourseLesson, LevelId } from "@playhouse/curriculum"
 import { Effect, Layer } from "effect"
+import { gradePassages } from "../course/passages"
 import { readingOf } from "../course/reading"
 import { personalize } from "../course/personalize"
 import { recordedIds, canKeepClips } from "../engine/clips"
 import type { Cues } from "../engine/cues"
 import {
 	choiceOf,
-	gradePassages,
 	loadReads,
 	passages,
 	readsOf,

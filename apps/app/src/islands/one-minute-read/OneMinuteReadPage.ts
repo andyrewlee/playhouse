@@ -22,6 +22,7 @@ import { FormField, Select } from "@playhouse/uicontext/FormControls"
 import { SkeletonList } from "@playhouse/uicontext/Skeleton"
 import { ps } from "../../components/parentStyles"
 import { fillText } from "../../course/personalize"
+import { storyPassages } from "../../course/passages"
 import { loadTogether } from "../../course/together"
 import { dayOf, newId } from "../../engine/mastery"
 import {
@@ -32,7 +33,6 @@ import {
 	readsOf,
 	readsStories,
 	scoreRead,
-	storyPassages,
 	weekOf,
 	type FluencyRead,
 	type Meaning,

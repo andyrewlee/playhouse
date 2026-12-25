@@ -8,7 +8,6 @@ import { afterAll, beforeAll, describe, expect, test } from "bun:test"
 import {
 	bareWord,
 	doneThisWeek,
-	gradePassages,
 	growth,
 	loadReads,
 	meaningOf,
@@ -20,11 +19,11 @@ import {
 	saveReads,
 	scoreRead,
 	seasonAt,
-	storyPassages,
 	suggestPassage,
 	weekOf,
 	type FluencyRead,
 } from "./engine/fluency"
+import { gradePassages, storyPassages } from "./course/passages"
 import { planOrder } from "./parent/plan"
 import { englishShare, levelTracks } from "./parent/year"
 import { chartTop } from "./islands/progress/GrowthChart"
