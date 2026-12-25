@@ -19,7 +19,7 @@
   "checks": [
     {
       "id": "g2-w02-check-01",
-      "prompt": "With at least two other people, pass a talking object and discuss for about 4 minutes: 'What should we plant in a family garden?' After two people have given ideas, say to your child: 'How does your idea fit with what we said?'",
+      "prompt": "With at least two other people (one can be a stuffed animal you voice), pass a talking object and discuss for about 4 minutes: 'What should we plant in a family garden?' After two people have given ideas, say to your child: 'How does your idea fit with what we said?'",
       "lookFor": "Your child gets a turn politely (waits for a pause or raises a hand), listens and doesn't talk over anyone, stays on the garden, and links a comment to what two other people said, such as 'Mom said tomatoes and Ben said sunflowers. We could plant both, because the sunflowers can grow at the back.'",
       "ifNotYet": "Revisit g2-w02-l01. Read the talk rules before meals and play Link chain at dinner for a week. Then redo this standard's items on a new day.",
       "standards": ["SL.2.1.a", "SL.2.1.b"],
@@ -153,7 +153,7 @@
     },
     {
       "id": "g2-w02-check-m2",
-      "prompt": "Before writing the camel report from item 8, plan it in a short discussion with at least one other person: 'Which facts should go in our report, and in what order?' Offer one idea of your own.",
+      "prompt": "Before writing the camel report from item 8, plan it in a short discussion with your child and at least one other talker (a stuffed animal you voice is fine): 'Which facts should go in our report, and in what order?' Offer one idea of your own.",
       "lookFor": "Your child suggests facts from the sources, answers your idea by agreeing or disagreeing with a reason, and links ideas from two people, such as 'You said the hump and Dad said the feet. We could start with the hump, because it's the most famous part.' Watch for: does your child keep linking to others while also choosing facts that answer the research question?",
       "ifNotYet": "Revisit g2-w02-l01 and g2-w02-l06. Plan a Question of the week answer out loud with the linking cards before writing. Play this for about a week, then try the mixed item again on a new day.",
       "standards": ["W.2.7", "SL.2.1.b"],

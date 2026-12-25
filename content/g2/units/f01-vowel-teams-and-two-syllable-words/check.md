@@ -9,7 +9,7 @@
 - Wait about five seconds before helping. If your child is stuck, give one light hint, note it, and move on cheerfully.
 - Don't say "wrong". After each answer, say "Thank you" or "Nice reading" and go on.
 - Play the items in the order below, which mixes the skills. If your child gets tired, stop and finish another day; the results still count.
-- Mark each item on the record sheet: **Got it** (right with no help), **Almost** (right after one hint) or **Not yet**. For each standard, three "Got it" items mean secure. Any "Not yet" tells you which lesson to revisit; the unit file lists a game to play for about a week before you check that standard again.
+- Mark each item on the record sheet: **Got it** (right with no help), **Almost** (right after one hint) or **Not yet**. For each standard, three "Got it" items mean secure. Any "Not yet" tells you which lesson to revisit; the unit check in the app lists a game to play for about a week before you check that standard again.
 
 ## The check
 
@@ -23,7 +23,7 @@
 8. Write: hi, him, cute, cut, boat, bat. "Point to each word with a long vowel and read it." **Answer:** hi, cute, boat (RF.2.3.a)
 9. Write: highway, explain, music. "Draw a line where each word splits. Then read it." **Answer:** high | way, ex | plain, mu | sic, each read correctly (RF.2.3.c)
 10. Mixed: Write: tie, tip, toe, top. "Read each word. Which ones have a long vowel? What vowel team makes each one long?" **Answer:** tie (ie) and toe (oe) are long; tip and top are short (RF.2.3.a, RF.2.3.b)
-11. Mixed: Write: playground, toothbrush, highway. "Read each word. Then show me the vowel team in each part." **Answer:** ay and ou in playground, oo in toothbrush, igh and ay in highway (RF.2.3.b, RF.2.3.c)
+11. Mixed: Write: playground, toothbrush, highway. "Read each word. Then show me every vowel team you see." **Answer:** ay and ou in playground, oo in toothbrush (and no team in brush), igh and ay in highway (RF.2.3.b, RF.2.3.c)
 
 ## Record sheet
 

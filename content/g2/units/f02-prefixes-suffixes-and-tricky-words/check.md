@@ -9,7 +9,7 @@
 - Wait about five seconds before helping. If your child is stuck, give one light hint, note it, and move on cheerfully.
 - Don't say "wrong". After each answer, say "Thank you" or "Nice reading" and go on.
 - Play the items in the order below, which mixes the skills. If your child gets tired, stop and finish another day; the results still count.
-- Mark each item on the record sheet: **Got it** (right with no help), **Almost** (right after one hint) or **Not yet**. RF.2.3.d has four items: three "Got it" mean secure. RF.2.3.e and RF.2.3.f have two items each: two "Got it" mean secure. Any "Not yet" tells you which lesson to revisit; the unit file lists a game to play for about a week before you check that standard again.
+- Mark each item on the record sheet: **Got it** (right with no help), **Almost** (right after one hint) or **Not yet**. RF.2.3.d has four items: three "Got it" mean secure. RF.2.3.e and RF.2.3.f have two items each: two "Got it" mean secure. Any "Not yet" tells you which lesson to revisit; the unit check in the app lists a game to play for about a week before you check that standard again.
 
 ## The check
 

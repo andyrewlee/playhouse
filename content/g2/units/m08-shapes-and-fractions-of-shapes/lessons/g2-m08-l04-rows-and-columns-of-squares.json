@@ -27,7 +27,7 @@
   "checks": [
     {
       "id": "g2-m08-l04-c1",
-      "prompt": "Give your child a paper rectangle 3 inches by 4 inches and a ruler. Say: 'Split this into rows and columns of same-size squares. How many squares are there? How did you count?'",
+      "prompt": "Give your child a paper rectangle 3 inches by 4 inches and a ruler. Say: 'Split this into rows and columns of 1-inch squares. How many squares are there? How did you count?'",
       "lookFor": "Lines at every inch, making 3 rows of 4 squares (or 4 rows of 3), and 12, found by adding 4 + 4 + 4 or skip counting rather than counting by 1s.",
       "ifNotYet": "Cover the rectangle with 1-inch paper squares first, then trace the edges of the squares. Do one rectangle a day this way for a few days.",
       "standards": ["2.G.A.2"],

@@ -15,7 +15,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 ## The check
 
 1. **Name shapes (2.G.A.1).** Draw a triangle, a lopsided quadrilateral, a pentagon and a hexagon. "What is each shape called? How do you know?" **Answer:** Triangle, quadrilateral, pentagon, hexagon, named by counting 3, 4, 5 and 6 sides or angles
-2. **Split into squares (2.G.A.2).** Give a 2 inch by 3 inch rectangle and a ruler. "Split this into rows and columns of same-size squares. How many squares?" **Answer:** 2 rows of 3, so 6
+2. **Split into squares (2.G.A.2).** Give a 2 inch by 3 inch rectangle and a ruler. "Split this into rows and columns of 1-inch squares. How many squares?" **Answer:** 2 rows of 3, so 6
 3. **Thirds (2.G.A.3).** Give a paper rectangle. "Split this into thirds. What do you call one share? How many thirds make the whole?" **Answer:** 3 equal strips; a third; 3
 4. **Draw from a clue (2.G.A.1).** "Draw a quadrilateral where all 4 sides are the same length. Show me with the ruler." **Answer:** A square or a diamond with 4 equal sides
 5. **Cubes (2.G.A.1).** Show a die and a cereal box. "Which one is a cube? How do you know? How many faces does a cube have?" **Answer:** The die; all 6 faces are same-size squares

@@ -101,7 +101,7 @@
     },
     {
       "id": "g2-f01-check-m2",
-      "prompt": "Write: playground, toothbrush, highway. 'Read each word. Then show me the vowel team in each part.'",
+      "prompt": "Write: playground, toothbrush, highway. 'Read each word. Then show me every vowel team you see.'",
       "lookFor": "Reads all three. Names ay and ou in playground, oo in toothbrush (and no team in brush), igh and ay in highway.",
       "ifNotYet": "Revisit g2-f01-l02, g2-f01-l03, g2-f01-l04 and g2-f01-l05. Color the teams in two compound words a day before splitting and reading them. Play for about a week, then try the mixed item again on a new day.",
       "standards": ["RF.2.3.b", "RF.2.3.c"],

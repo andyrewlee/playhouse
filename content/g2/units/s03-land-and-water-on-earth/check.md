@@ -5,7 +5,7 @@
 Leave a few days after lesson 4 before you do this. It takes 25 to 30 minutes, and you can split it after item 5.
 
 - Say, "You've made mountains, seas and icebergs. I'd like to hear what you know about them."
-- Have on the table: a towel, a globe or world map, paper, and blue, green and brown pencils. Copy the simple map for item 7 before you begin: brown bumps on the left, a blue line across green, and a wide blue area on the right.
+- Have on the table: a towel, a bowl and a book, a globe or world map, paper, and blue, green and brown pencils. Copy the simple map for item 7 before you begin: brown bumps on the left, a blue line across green, and a wide blue area on the right.
 - Three items ask for a drawing or a model. Judge what it shows and not how neat it is, and ask, "Tell me about this part."
 - Mark each item: **Got it** (right, no help), **Almost** (needed one hint) or **Not yet**.
 - If your child changes their mind as they talk, use the last answer. That's thinking, not guessing.

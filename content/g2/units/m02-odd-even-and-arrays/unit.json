@@ -21,7 +21,7 @@
     {
       "id": "g2-m02-check-02",
       "prompt": "Build an array of 3 rows of 4 counters. Say: 'How many in all? Write a sum of equal addends.'",
-      "lookFor": "4 + 4 + 4 = 12, with one 4 for each row.",
+      "lookFor": "4 + 4 + 4 = 12, with one 4 for each row (or 3 + 3 + 3 + 3 = 12, with one 3 for each column).",
       "ifNotYet": "Revisit g2-m02-l04. Play Array Builder for a week, covering all but one row at a time, then ask again on a new day.",
       "standards": ["2.OA.C.4"],
       "lessons": ["g2-m02-l04"]

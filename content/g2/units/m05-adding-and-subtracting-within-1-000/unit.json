@@ -37,7 +37,7 @@
     {
       "id": "g2-m05-check-04",
       "prompt": "Write 532 - 178. Say: 'Solve this and check your answer by adding.'",
-      "lookFor": "354, breaking a ten into 10 ones and a hundred into 10 tens, and the check 354 + 178 = 532.",
+      "lookFor": "354, breaking a ten into 10 ones and a hundred into 10 tens (or counting up from 178), and the check 354 + 178 = 532.",
       "ifNotYet": "Revisit g2-m05-l04. Play Empty the Jar from that lesson for a week, saying 'Is there enough?' at every place. Then ask again.",
       "standards": ["2.NBT.B.7"],
       "lessons": ["g2-m05-l04"]

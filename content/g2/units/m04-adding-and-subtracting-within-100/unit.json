@@ -21,7 +21,7 @@
     {
       "id": "g2-m04-check-02",
       "prompt": "Write 27 + 18 + 13. Say: 'Find the total. Which two did you add first?'",
-      "lookFor": "58. Your child adds the partners 27 + 13 = 40 first, then 40 + 18.",
+      "lookFor": "58. The quick way is to add the partners 27 + 13 = 40 first, then 40 + 18, but any order that gets to 58 is right.",
       "ifNotYet": "Revisit g2-m04-l06. Play Partner Hunt for a week, circling partners before adding, then ask again.",
       "standards": ["2.NBT.B.6"],
       "lessons": ["g2-m04-l06"]
@@ -29,7 +29,7 @@
     {
       "id": "g2-m04-check-03",
       "prompt": "Write 64 - 27. Say: 'Solve it. Did you need to break a ten?'",
-      "lookFor": "37. Yes: 64 is 5 tens and 14 ones, 14 - 7 = 7, 5 tens - 2 tens = 3 tens. Not 43.",
+      "lookFor": "37. Yes: 64 is 5 tens and 14 ones, 14 - 7 = 7, 5 tens - 2 tens = 3 tens. Not 43. Counting up from 27 to 64 with no ten broken is right too.",
       "ifNotYet": "Revisit g2-m04-l04. Play Snip for Two for a week, saying 'break a ten' at each snip, then ask again.",
       "standards": ["2.NBT.B.5"],
       "lessons": ["g2-m04-l04"]

@@ -15,8 +15,8 @@ Do the check after lesson 7, on a day when your child is rested. It takes about 
 ## The check
 
 1. **Add tens and ones (2.NBT.B.5).** Write 43 + 35. "Solve it. Tell me what you did with the tens and the ones." **Answer:** 78; 40 + 30 = 70 and 3 + 5 = 8
-2. **Add three numbers (2.NBT.B.6).** Write 27 + 18 + 13. "Find the total. Which two did you add first?" **Answer:** 58; 27 + 13 = 40 first
-3. **Break a ten (2.NBT.B.5).** Write 64 - 27. "Solve it. Did you need to break a ten?" **Answer:** 37; yes
+2. **Add three numbers (2.NBT.B.6).** Write 27 + 18 + 13. "Find the total. Which two did you add first?" **Answer:** 58; 27 + 13 = 40 first is quickest, but any order is right
+3. **Break a ten (2.NBT.B.5).** Write 64 - 27. "Solve it. Did you need to break a ten?" **Answer:** 37; yes (or no, if your child counted up from 27)
 4. **Make a new ten (2.NBT.B.5).** Write 38 + 47. "Solve it. Did you make a new ten?" **Answer:** 85; yes
 5. **Subtract and check (2.NBT.B.5).** Write 87 - 52. "Solve it, then check it by adding." **Answer:** 35; 35 + 52 = 87
 6. **Add four numbers (2.NBT.B.6).** Write 22 + 15 + 38 + 13. "Find the total. Show me how you kept track." **Answer:** 88

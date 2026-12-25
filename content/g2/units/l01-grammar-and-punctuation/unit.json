@@ -184,7 +184,7 @@
     {
       "id": "g2-l01-check-20",
       "prompt": "Say: 'Join these two sentences with and, but, or or so: It was cold. We wore our hats.' Then: 'Move the when part to the front: We had pizza after the game.'",
-      "lookFor": "It was cold, so we wore our hats. After the game, we had pizza.",
+      "lookFor": "It was cold, so we wore our hats (and is fine too). After the game, we had pizza.",
       "ifNotYet": "Revisit g2-l01-l04. Play Sentence glue with the four joining word cards for about a week, then redo this standard's items on a new day.",
       "standards": ["L.2.1.f"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",

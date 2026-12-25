@@ -9,7 +9,7 @@
 - Wait about five seconds before helping. If your child is stuck, give one light hint, note it, and move on cheerfully.
 - Don't say "wrong". After each answer, say "Thank you" or "Nice thinking" and go on.
 - Play the items in the order below, which mixes the skills. If your child gets tired, stop and finish another day; the results still count.
-- Mark each item on the record sheet: **Got it** (right with no help), **Almost** (right after one hint) or **Not yet**. Each standard has at least two items; two "Got it" items mean secure. Any "Not yet" tells you which lesson to revisit, and the unit file lists a game to play for about a week before you check that standard again.
+- Mark each item on the record sheet: **Got it** (right with no help), **Almost** (right after one hint) or **Not yet**. Each standard has at least two items; two "Got it" items mean secure. Any "Not yet" tells you which lesson to revisit, and the unit check in the app lists a game to play for about a week before you check that standard again.
 
 ## The check
 
@@ -32,7 +32,7 @@
 17. Hand your child a toy animal. Say: 'Tell me one sentence with an adjective about the animal, and one sentence with an adverb about how it moves.' **Answer:** A fitting adjective for the animal and a fitting adverb for its action, such as The fluffy bunny is small. The bunny hops quickly. (L.2.1.e)
 18. Say: 'Write the name of a holiday you like, the name of our state, and the name of a food you can find in our kitchen.' **Answer:** Each name starts with a capital, such as Thanksgiving, Ohio and Sunny Crunch cereal (the word cereal can stay lowercase). (L.2.2.a)
 19. Say: 'Which is right: He fixed it hisself, or He fixed it himself? Then fill in the gap: The puppies tired ___ out.' **Answer:** He fixed it himself; themselves. (L.2.1.c)
-20. Say: 'Join these two sentences with and, but, or or so: It was cold. We wore our hats.' Then: 'Move the when part to the front: We had pizza after the game.' **Answer:** It was cold, so we wore our hats. After the game, we had pizza. (L.2.1.f)
+20. Say: 'Join these two sentences with and, but, or or so: It was cold. We wore our hats.' Then: 'Move the when part to the front: We had pizza after the game.' **Answer:** It was cold, so we wore our hats (and is fine too). After the game, we had pizza. (L.2.1.f)
 21. Write this note with no commas and ask your child to add them: 'Dear Sam / Thanks for the book. / Your friend / Ava' **Answer:** Dear Sam, and Your friend, with a comma after each and none after Ava. (L.2.2.b)
 22. Say each word, then a sentence with it, and your child writes it: fudge, huge, soil, joy. **Answer:** fudge, huge, soil, joy: 3 or 4 of 4, using dge after the short vowel, ge after the long vowel, oi in the middle and oy at the end. (L.2.2.d)
 23. Say: 'Change this to formal words for a note to your teacher: Hey, I gotta go home early today.' **Answer:** A polite version, such as Good morning. I need to go home early today. (L.2.3.a)

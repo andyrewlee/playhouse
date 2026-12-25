@@ -16,7 +16,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 ## The check
 
 1. **Odd or even with pairs (2.OA.C.3).** Put out 15 counters. "Is this group odd or even? Show me with pairs." **Answer:** odd, 7 pairs and 1 left over
-2. **Add the rows (2.OA.C.4).** Build 3 rows of 4 counters. "How many in all? Write a sum of equal addends." **Answer:** 4 + 4 + 4 = 12
+2. **Add the rows (2.OA.C.4).** Build 3 rows of 4 counters. "How many in all? Write a sum of equal addends." **Answer:** 4 + 4 + 4 = 12 (or 3 + 3 + 3 + 3 = 12, by columns)
 3. **Count by 2s (2.OA.C.3).** "Count by 2s from 0 to 20. Is 18 odd or even? Is 11 odd or even? How do you know?" **Answer:** 0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20; 18 even (you say it), 11 odd (you skip it)
 4. **Rows and columns (2.OA.C.4).** Build 2 rows of 5 counters. "Write a sum for the rows and a sum for the columns. What is the total?" **Answer:** 5 + 5 = 10 and 2 + 2 + 2 + 2 + 2 = 10
 5. **Equal addends (2.OA.C.3).** Write 14 = __ + __ and 20 = __ + __. "Fill in two equal addends for each." **Answer:** 7 + 7 and 10 + 10
@@ -31,7 +31,7 @@ Date: ____________
 | Item | Standard | Answer | Got it, Almost or Not yet | Notes |
 | --- | --- | --- | --- | --- |
 | 1 | 2.OA.C.3 | odd | | |
-| 2 | 2.OA.C.4 | 4 + 4 + 4 = 12 | | |
+| 2 | 2.OA.C.4 | 4 + 4 + 4 = 12 or 3 + 3 + 3 + 3 = 12 | | |
 | 3 | 2.OA.C.3 | 18 even, 11 odd | | |
 | 4 | 2.OA.C.4 | 5 + 5 = 10, 2 + 2 + 2 + 2 + 2 = 10 | | |
 | 5 | 2.OA.C.3 | 7 + 7, 10 + 10 | | |

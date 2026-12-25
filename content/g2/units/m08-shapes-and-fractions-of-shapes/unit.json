@@ -20,7 +20,7 @@
     },
     {
       "id": "g2-m08-check-02",
-      "prompt": "Give your child a paper rectangle 2 inches by 3 inches and a ruler. Say: 'Split this into rows and columns of same-size squares. How many squares are there?'",
+      "prompt": "Give your child a paper rectangle 2 inches by 3 inches and a ruler. Say: 'Split this into rows and columns of 1-inch squares. How many squares are there?'",
       "lookFor": "Lines at every inch making 2 rows of 3 squares, and 6, found by adding 3 + 3 or by columns.",
       "ifNotYet": "Revisit g2-m08-l04. Play Tile the Rectangle for a week, covering rectangles with 1-inch paper squares before drawing lines, then ask again on a new day.",
       "standards": ["2.G.A.2"],

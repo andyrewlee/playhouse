@@ -122,7 +122,7 @@ Write this program together: "Repeat 3 times: put down a row of 4 squares." Your
 
 ## Quick check
 
-1. Give a 2 inch by 4 inch rectangle. "Split it into same-size squares. How many?" **Answer:** 8 squares, 2 rows of 4
+1. Give a 2 inch by 4 inch rectangle. "Split it into 1-inch squares. How many?" **Answer:** 8 squares, 2 rows of 4
 2. "A rectangle has 3 rows of 5 squares. How many squares?" **Answer:** 15
 3. Show a rectangle split into squares with one square bigger. "Same-size squares? Fix it." **Answer:** No; redraw so every square matches
 4. "A rectangle has 4 columns of 2 squares. Write a sum for the total." **Answer:** 2 + 2 + 2 + 2 = 8
