@@ -67,7 +67,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Off the Lawn and The Window together before this game. Keep them nearby, so your child can look back.",
     "screens": [
       {
@@ -186,6 +186,21 @@
         "hints": [
           "Did she really yell and really sit in the window?",
           "So where does Owen go wrong: in what he saw, or in what he thinks it means?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Read the page from Treasure Island. How do we know that Jim is telling this story long after it happened?",
+        "options": [
+          {"text": "He says, \"I remember him as if it were yesterday.\""},
+          {"text": "He says that the man was tall and strong."},
+          {"text": "He was less afraid of the captain than other people were."},
+          {"text": "He tells us that the coat was blue."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which words are about time?",
+          "If it had happened this morning, which words would sound strange?"
         ]
       },
       {

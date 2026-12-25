@@ -77,6 +77,22 @@ Today a boy with a new chain waved.
 I waved back.
 I left the garage door open.
 
+### The real thing: from *Treasure Island*, by Robert Louis Stevenson (1883)
+
+*Jim Hawkins is grown up now, and is telling what happened when he was a boy at his father's inn. A stranger has just arrived. Three dots mark a place where the original has a dash, or where some words are left out.*
+
+*Words to know: a hand-barrow is a flat frame for carrying loads; tarry means sticky with tar, which sailors used on ropes; a sabre is a curved sword; livid here means pale and bluish; a man before the mast was a common sailor; a mate or skipper gave the orders.*
+
+I remember him as if it were yesterday, as he came plodding to the inn door, his sea-chest following behind him in a hand-barrow ... a tall, strong, heavy, nut-brown man, his tarry pigtail falling over the shoulder of his soiled blue coat, his hands ragged and scarred, with black, broken nails, and the sabre cut across one cheek, a dirty, livid white.
+
+*...*
+
+And indeed bad as his clothes were and coarsely as he spoke, he had none of the appearance of a man who sailed before the mast, but seemed like a mate or skipper accustomed to be obeyed or to strike.
+
+*...*
+
+But though I was so terrified by the idea of the seafaring man with one leg, I was far less afraid of the captain himself than anybody else who knew him.
+
 ## Day 1: Teach
 
 ### Step 1. Catch it: my case against the cat (4 min)
@@ -121,6 +137,12 @@ I left the garage door open.
 
 ## Day 2: Practice
 
+**Before the page, read the real thing (10 min).** This is from the first chapter of a real novel, more than a hundred years old, and it is meant to be hard. Your child reads it alone once, marks each word that stops them, looks at the words to know, and reads it again aloud. In the last paragraph, *the seafaring man with one leg* is somebody the captain has paid Jim to watch out for. Then ask:
+
+- "Who is telling this, and how long after it happened?" **Look for:** Jim, years later. "I remember him as if it were yesterday."
+- "What does Jim choose to notice about the man? What does that tell you about Jim?" **Look for:** scars, dirt, broken nails, the sword cut. He is a boy who stares, and is excited as well as a little scared.
+- "Jim guesses that the man used to give orders. What does he base it on? Could he be wrong?" **Look for:** how the man carries himself, in spite of dirty clothes and rough talk. We only have Jim's word for it.
+
 Your child reads The Window aloud, then answers on the printed page.
 
 1. Who narrates Off the Lawn? What does he believe about Mrs. Kowalski in the first paragraph?
@@ -160,6 +182,7 @@ Your child reads The Window aloud, then answers on the printed page.
 - Your child writes Dante's version of the bike morning, with Dante's own beliefs, and explains which details they chose to show them.
 - Your child writes one more stanza of The Window for the day Owen knocks, keeping the speaker's voice.
 - Your child finds a first-person narrator in a book they read alone and makes a three-column chart of what the narrator misreads.
+- Your child reads chapter 1 of *Treasure Island*, free at [Project Gutenberg](https://www.gutenberg.org/ebooks/120), then writes the captain's arrival again as Jim's father would tell it. The book has pirates who drink, fight and kill, so look ahead first if your child minds that.
 
 ## Computer science twist
 

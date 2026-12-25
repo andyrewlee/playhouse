@@ -76,7 +76,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Closing Inventory together before this game, and keep it nearby so your child can find the evidence.",
     "screens": [
       {
@@ -164,6 +164,21 @@
         "hints": [
           "Which clues come before Priya reaches the last shelf?",
           "What does he do with his hands at the very end?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Read the page from Dr. Jekyll and Mr. Hyde. Which set of evidence best supports this idea: Mr. Utterson is kind under a cold surface?",
+        "options": [
+          {"text": "He is lean and long, and his face is rugged."},
+          {"text": "He likes the theater, but he hasn't gone for twenty years."},
+          {"text": "He never smiles, and he says little."},
+          {"text": "He helps people and doesn't scold, and he never changes toward those in trouble."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Which set is about what he does for other people?",
+          "Which sets are only about how he looks, or how he treats himself?"
         ]
       },
       {"type": "done", "say": "You built cases from several pieces of cited evidence, and you knew which pieces belonged.", "offscreen": "Make one claim about a character in a book you're reading. Find three pieces of evidence from the beginning, middle and end, and show a grown-up how they add up."}

@@ -73,7 +73,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Twelve Floors Up together before this game. Keep it nearby, so your child can look back.",
     "screens": [
       {
@@ -193,6 +193,21 @@
         "hints": [
           "Which verbs change the feeling, and which keep it plain or make it cheerful?",
           "What would make you feel invisible on a sidewalk?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Read the page from A Christmas Carol. \"The cold within him froze his old features.\" What does this cold stand for?",
+        "options": [
+          {"text": "The winter weather in London"},
+          {"text": "An illness that Scrooge has caught"},
+          {"text": "A lack of kindness"},
+          {"text": "The ice in his office"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Can the weather outside change Scrooge? What does the second paragraph say?",
+          "What kind of person do we call cold?"
         ]
       },
       {

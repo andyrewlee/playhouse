@@ -71,7 +71,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Low Tide at Crane Point together and draw the story web before this game. Keep it nearby, so your child can look back.",
     "screens": [
       {
@@ -159,6 +159,21 @@
         "hints": [
           "Which ones tell only a place, a plot or a person?",
           "Which one uses a word like \"so\" to join all three?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Read the page from Anne of Green Gables. How does the setting help Mrs. Lynde know everyone's business?",
+        "options": [
+          {"text": "The brook carries sounds from the woods to her."},
+          {"text": "Her house is far from the main road."},
+          {"text": "There is one road in and out, and it passes her window."},
+          {"text": "The woods hide her from the people going by."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Look at the last paragraph. What is on two sides of Avonlea?",
+          "How would somebody have to leave the village?"
         ]
       },
       {"type": "done", "say": "You showed how setting, characters and plot shape each other, with evidence.", "offscreen": "Think of a movie your family likes. Tell a grown-up one way its setting shaped a character and one event that happened because of where they were."}

@@ -104,6 +104,8 @@ The Riverside Players, a community theater, performed The Inspector on stage and
 
 *Tom, Joe and Huck ran away to an island for a few days. The whole town believes they have drowned, and has come to church for their funeral. The three boys have crept back and are hiding upstairs, in the gallery.*
 
+*Words to know: the graces and winning ways are the good and charming things about them; rank rascalities, well deserving of the cowhide are very bad tricks that ought to earn a whipping, as people thought then; pathetic here means sad and touching; anguished means full of pain; transfixed means too surprised to move.*
+
 As the service proceeded, the clergyman drew such pictures of the graces, the winning ways, and the rare promise of the lost lads that every soul there, thinking he recognized these pictures, felt a pang in remembering that he had persistently blinded himself to them always before, and had as persistently seen only faults and flaws in the poor boys. The minister related many a touching incident in the lives of the departed, too, which illustrated their sweet, generous natures, and the people could easily see, now, how noble and beautiful those episodes were, and remembered with grief that at the time they occurred they had seemed rank rascalities, well deserving of the cowhide. The congregation became more and more moved, as the pathetic tale went on, till at last the whole company broke down and joined the weeping mourners in a chorus of anguished sobs, the preacher himself giving way to his feelings, and crying in the pulpit.
 
 There was a rustle in the gallery, which nobody noticed; a moment later the church door creaked; the minister raised his streaming eyes above his handkerchief, and stood transfixed! First one and then another pair of eyes followed the minister's, and then almost with one impulse the congregation rose and stared while the three dead boys came marching up the aisle, Tom in the lead, Joe next, and Huck, a ruin of drooping rags, sneaking sheepishly in the rear! They had been hid in the unused gallery listening to their own funeral sermon!
@@ -154,7 +156,7 @@ There was a rustle in the gallery, which nobody noticed; a moment later the chur
 
 ## Day 2: Practice
 
-**Before the page, read the real thing (10 min).** This is a page from a real novel, about a hundred and fifty years old, and it is meant to be hard. The first sentence is nearly 60 words long. Your child reads it alone once, marks each word that stops them, and reads it again aloud, stopping at each comma. *Rank rascalities, well deserving of the cowhide* means very bad tricks that ought to earn a whipping, as people thought then. *Transfixed* means too surprised to move. Then ask:
+**Before the page, read the real thing (10 min).** This is a page from a real novel, about a hundred and fifty years old, and it is meant to be hard. The first sentence is nearly 60 words long. Your child reads it alone once, marks each word that stops them, looks at the words to know, and reads it again aloud, stopping at each comma. Then ask:
 
 - "What do you know all through the first paragraph that the people in church don't?" **Look for:** the boys are alive, and upstairs listening.
 - "How does that change the crying?" **Look for:** without the secret it would be sad; with it, the sobs and the praise are funny.

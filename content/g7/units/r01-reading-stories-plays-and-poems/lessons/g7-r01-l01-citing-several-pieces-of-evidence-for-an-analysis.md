@@ -76,6 +76,18 @@ He looked at that line for a long time. Then he reached up and unhooked the bras
 
 "Here," he said, and set it in her palm. "Somebody should keep counting."
 
+### The real thing: from *The Strange Case of Dr. Jekyll and Mr. Hyde*, by Robert Louis Stevenson (1886)
+
+*This is how the book begins. Three dots mark a place where the original has a dash, or where some words are left out.*
+
+*Words to know: a countenance is a face, and rugged here means rough and stern; discourse is talk, and sentiment is feeling; austere means strict and plain; tolerance means letting others be as they are; in any extremity means when things were at their worst; to reprove is to scold.*
+
+Mr. Utterson the lawyer was a man of a rugged countenance that was never lighted by a smile; cold, scanty and embarrassed in discourse; backward in sentiment; lean, long, dusty, dreary and yet somehow lovable. At friendly meetings ... something eminently human beaconed from his eye; something indeed which never found its way into his talk, but which spoke not only in these silent symbols of the after-dinner face, but more often and loudly in the acts of his life. He was austere with himself ... and though he enjoyed the theatre, had not crossed the doors of one for twenty years. But he had an approved tolerance for others ... and in any extremity inclined to help rather than to reprove.
+
+*...*
+
+And to such as these, so long as they came about his chambers, he never marked a shade of change in his demeanour.
+
 ## Day 1: Teach
 
 ### Step 1. Hook: the kitchen table mystery (4 min)
@@ -122,6 +134,12 @@ He looked at that line for a long time. Then he reached up and unhooked the bras
 
 ## Day 2: Practice
 
+**Before the page, read the real thing (10 min).** This is the first page of a real novel, more than a hundred years old, and it is meant to be hard: each sentence holds several facts. Your child reads it alone once, marks each word that stops them, looks at the words to know, and reads it again aloud. In the last sentence, *such as these* are people who have ruined their own lives; *his chambers* are his office, and *demeanour* is how he behaves. Then ask:
+
+- "What does the page say outright about how Mr. Utterson seems?" **Look for:** he never smiles, says little, and is dreary.
+- "It also calls him 'somehow lovable.' Give me three pieces of evidence that he is kind." **Look for:** something human shines from his eye; it shows in "the acts of his life"; he helps and doesn't scold; he treats people in trouble just as he did before.
+- "What do the theater and the twenty years add?" **Look for:** he is strict with himself and easy on others. Put with the rest, it shows that his coldness is only on the outside.
+
 Reread the story together; your child reads from "On Friday, Priya reached the last shelf" to "Buy your grandson something" alone. Your child writes each answer with the words quoted and a paragraph number.
 
 1. The new owners want the store's age on a plaque by the door. Quote the sentence that tells them how long the bell has rung.
@@ -157,6 +175,7 @@ Reread the story together; your child reads from "On Friday, Priya reached the l
 - Your child argues a weak claim, "Walt is glad the store is closing," with the best three cards they can find, then explains why the cards for the opposite view are stronger.
 - Your child writes Mrs. Ruiz's diary entry for the night she says goodbye, with a paragraph number beside each detail.
 - Your child uses the evidence frame three times this week with a book they read alone, with one card each from the start, the middle and the end.
+- Your child reads the first chapter, "Story of the Door", free at [Project Gutenberg](https://www.gutenberg.org/ebooks/43), and lists what we learn about Mr. Hyde before we ever meet him. A child is knocked down and hurt in it, and the book grows frightening, so read it first.
 
 ## Computer science twist
 

@@ -70,6 +70,18 @@ The next morning he copied the week's tide times into the front of his notebook,
 
 She thought about it for a long time. Then she started talking, and for once she didn't stop.
 
+### The real thing: from *Anne of Green Gables*, by L. M. Montgomery (1908)
+
+*This is how the novel begins, in a village called Avonlea, on an island in Canada. The first sentence runs on like the brook. Three dots mark a place where the original has a dash, or where some words are left out.*
+
+*Words to know: alders are small trees, and ladies' eardrops are flowers; traversed means crossed; intricate means full of twists; a cascade is a small waterfall; due regard for decency and decorum means being careful to behave properly; ferreted out means hunted out; to run the gauntlet is to pass between people who may hit you.*
+
+Mrs. Rachel Lynde lived just where the Avonlea main road dipped down into a little hollow, fringed with alders and ladies' eardrops and traversed by a brook that had its source away back in the woods of the old Cuthbert place; it was reputed to be an intricate, headlong brook in its earlier course through those woods, with dark secrets of pool and cascade; but by the time it reached Lynde's Hollow it was a quiet, well-conducted little stream, for not even a brook could run past Mrs. Rachel Lynde's door without due regard for decency and decorum; it probably was conscious that Mrs. Rachel was sitting at her window, keeping a sharp eye on everything that passed, from brooks and children up, and that if she noticed anything odd or out of place she would never rest until she had ferreted out the whys and wherefores thereof.
+
+*...*
+
+Since Avonlea occupied a little triangular peninsula jutting out into the Gulf of St. Lawrence, with water on two sides of it, anybody who went out of it or into it had to pass over that hill road and so run the unseen gauntlet of Mrs. Rachel's all-seeing eye.
+
 ## Day 1: Teach
 
 ### Step 1. Hook: lost in the fog (4 min)
@@ -114,6 +126,12 @@ She thought about it for a long time. Then she started talking, and for once she
 
 ## Day 2: Practice
 
+**Before the page, read the real thing (10 min).** This is the first page of a real novel, more than a hundred years old. Its first sentence is nearly 150 words long. Your child reads it alone once, marks each word that stops them, looks at the words to know, and reads it again aloud. At each semicolon, stop and say what has been added. Then ask:
+
+- "How does the brook change, and what does the writer say changed it?" **Look for:** wild and secret in the woods, quiet and well behaved at Mrs. Lynde's door, as if it were afraid of her. It's a joke: brooks slow down on flat ground.
+- "What do you know about Mrs. Lynde before she has said a word?" **Look for:** she watches everyone, wants to know every reason, and people behave when she looks.
+- "Why does the shape of the land matter to her?" **Look for:** with water on two sides and one road, everybody has to pass her window. The setting gives her the power to know everything.
+
 Reread the story together; your child reads from "He looked. The mainland was gone." to "Stay on the black." alone. Your child answers each task in writing and cites evidence each time.
 
 1. A tourist asks why tide times are posted all over Crane Point. Name three ways the tide shapes daily life there. Cite the text.
@@ -153,6 +171,7 @@ Reread the story together; your child reads from "He looked. The mainland was go
 - Your child moves the fog scene to a big city during a blackout and explains which traits and events would have to change, and why.
 - Your child writes the scene where Junie writes on the tide card, showing what the island has taught her to notice.
 - Your child draws a web for a novel they know well with at least two arrows in each direction.
+- Your child reads chapter 1 of *Anne of Green Gables*, free at [Project Gutenberg](https://www.gutenberg.org/ebooks/45), and finds what Mrs. Lynde sees that is out of place. The grown-ups say a few unkind things about orphans and foreigners, as people did then, so talk about them.
 
 ## Computer science twist
 

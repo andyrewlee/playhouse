@@ -81,6 +81,14 @@ When it stopped, the silence was enormous. Water dripped from the gutters, one s
 
 Maddie stood beside him and listened to the dripping, and to the cows, and to the long, low sound of the wind coming back.
 
+### The real thing: from *Bleak House*, by Charles Dickens (1853)
+
+*This is part of the first page. It is November in London, and the river is the Thames.*
+
+*Words to know: aits are small islands in a river; defiled means made dirty; cabooses here are the kitchens on ships, and collier-brigs are ships that carry coal; yards and rigging hold up the sails; gunwales are the top edges of a boat; pensioners are old people living on a pension; wrathful means angry; a 'prentice boy is learning a trade; nether means lower.*
+
+Fog everywhere. Fog up the river, where it flows among green aits and meadows; fog down the river, where it rolls defiled among the tiers of shipping and the waterside pollutions of a great (and dirty) city. Fog on the Essex marshes, fog on the Kentish heights. Fog creeping into the cabooses of collier-brigs; fog lying out on the yards and hovering in the rigging of great ships; fog drooping on the gunwales of barges and small boats. Fog in the eyes and throats of ancient Greenwich pensioners, wheezing by the firesides of their wards; fog in the stem and bowl of the afternoon pipe of the wrathful skipper, down in his close cabin; fog cruelly pinching the toes and fingers of his shivering little 'prentice boy on deck. Chance people on the bridges peeping over the parapets into a nether sky of fog, with fog all round them, as if they were up in a balloon and hanging in the misty clouds.
+
 ## Day 1: Teach
 
 ### Step 1. Hook: what's that sound? (4 min)
@@ -127,6 +135,12 @@ Maddie stood beside him and listened to the dripping, and to the cows, and to th
 
 ## Day 2: Practice
 
+**Before the page, read the real thing (10 min).** This is from the first page of a real novel, more than a hundred and fifty years old, and it is meant to be hard. Your child reads it alone once, marks each word that stops them, looks at the words to know, and reads it again aloud. Take turns with the pieces between the semicolons. Then ask:
+
+- "Count the word *fog*. What does saying it so often do to you?" **Look for:** thirteen times. It works like a refrain: there's no getting away from the word, just as there's no getting away from the fog.
+- "Which verbs make the fog seem alive?" **Look for:** *creeping*, *hovering*, *drooping*, *cruelly pinching*.
+- "Whose toes does it pinch? Why does Dickens tell us that?" **Look for:** the shivering boy on deck, while the skipper sits below with his pipe. The fog reaches everybody, but it's hardest on the poorest.
+
 Your child reads Night Freight aloud on their own, then reads Hail with you. Your child answers each task in writing; for 7, listen as they read the poem's last line aloud.
 
 1. Your cousin Farida says the train in stanza 1 is just a train. What does it do that a person would do? What kind of figurative language is that?
@@ -166,6 +180,7 @@ Your child reads Night Freight aloud on their own, then reads Hail with you. You
 - Your child rewrites stanza 2 with no repeated sounds ("It carries coal and corn and a horn that sounds across the hills") and explains what was lost.
 - Your child writes a six-line stanza about a quiet morning that uses one sound device on purpose and a refrain that breaks at the end.
 - Your child finds a song whose last chorus changes and explains what the change means.
+- Your child writes a paragraph about rain, heat, noise or snow in their own street, with one word repeated at least eight times and four verbs that make it seem alive. Then they read it aloud to somebody.
 
 ## Computer science twist
 

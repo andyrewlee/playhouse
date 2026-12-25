@@ -59,6 +59,16 @@ One night in October, she climbed the fire stairs to the roof with her mother. T
 
 Back in her room, the window still faced the brick wall. But someone across the way had hung a string of tiny lights in their window, and they glowed in the dark like a row of fireflies. Lucia fell asleep to the hum of the city, steady as rain on a farmhouse roof.
 
+### The real thing: from *A Christmas Carol*, by Charles Dickens (1843)
+
+*This is where we first meet Ebenezer Scrooge, who owns a business in London.*
+
+*Words to know: covetous means wanting what isn't yours; flint is a hard stone that makes sparks when steel strikes it; gait is a way of walking; shrewdly here means sharply; rime is frost; the dog-days are the hottest days of summer; entreaty means begging.*
+
+Oh! But he was a tight-fisted hand at the grind-stone, Scrooge! a squeezing, wrenching, grasping, scraping, clutching, covetous, old sinner! Hard and sharp as flint, from which no steel had ever struck out generous fire; secret, and self-contained, and solitary as an oyster. The cold within him froze his old features, nipped his pointed nose, shrivelled his cheek, stiffened his gait; made his eyes red, his thin lips blue; and spoke out shrewdly in his grating voice. A frosty rime was on his head, and on his eyebrows, and his wiry chin. He carried his own low temperature always about with him; he iced his office in the dog-days; and didn't thaw it one degree at Christmas.
+
+External heat and cold had little influence on Scrooge. No warmth could warm, no wintry weather chill him. No wind that blew was bitterer than he, no falling snow was more intent upon its purpose, no pelting rain less open to entreaty.
+
 ## Day 1: Teach
 
 ### Step 1. Notice and wonder: two ads, one apartment (4 min)
@@ -103,6 +113,12 @@ Back in her room, the window still faced the brick wall. But someone across the 
 
 ## Day 2: Practice
 
+**Before the page, read the real thing (10 min).** This is a page from a real book, more than a hundred and fifty years old, and it is meant to be hard. Your child reads it alone once, marks each word that stops them, looks at the words to know, and reads it again aloud. It's fun to read aloud: slow down for the list and let every word bite. Then ask:
+
+- "Find the two similes. What does each one say about Scrooge?" **Look for:** hard and sharp as flint: nothing gets a kind spark out of him. Solitary as an oyster: he lives alone, shut up tight.
+- "Is it really cold inside Scrooge? What does Dickens mean?" **Look for:** no. The cold stands for having no kindness. It keeps going: frost on his head, an iced office, no thaw at Christmas.
+- "Squeezing, wrenching, grasping, scraping, clutching. What do your hands want to do when you say them? Why use five?" **Look for:** they all grab. One would tell us he is greedy; five pile up until we feel it.
+
 Your child reads from "The next week" to the end aloud alone, then answers on the printed page.
 
 1. "The elevator groaned all the way up like an old man climbing stairs." What type of figurative language is this, and what does it suggest?
@@ -140,6 +156,7 @@ Your child reads from "The next week" to the end aloud alone, then answers on th
 - Your child rewrites the first-week paragraph using only neutral words, reads both versions aloud and explains what the story loses.
 - Your child adds five words of their own to the tape that could describe the rooftop scene, and argues for where each one stands.
 - Your child picks five words from a favorite book that were chosen for their feeling and puts them on the tape with a reason for each.
+- Your child reads the first part of *A Christmas Carol*, "Marley's Ghost", free at [Project Gutenberg](https://www.gutenberg.org/ebooks/46), and collects every word that makes Scrooge cold. It is a ghost story, so choose a time of day that suits your child.
 
 ## Computer science twist
 

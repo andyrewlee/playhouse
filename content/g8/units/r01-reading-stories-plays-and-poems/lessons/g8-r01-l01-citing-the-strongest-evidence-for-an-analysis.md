@@ -77,11 +77,13 @@ On the bus home, Noor looked up the route to the Eastside Eye Clinic. Two buses,
 
 *A visitor has left his walking stick behind. Sherlock Holmes has never seen him, but he looks at the stick and tells Dr. Watson about its owner. It is marked as a gift from his friends of "the C.C.H.", which Holmes takes to be a London hospital. Three dots mark a place where the original has a dash, or where a few words are left out.*
 
+*Words to know: a presentation and a testimonial here are gifts that show respect; amiable means friendly; an inference is something you work out from evidence.*
+
 "I think that we might venture a little farther than this. Look at it in this light. On what occasion would it be most probable that such a presentation would be made? When would his friends unite to give him a pledge of their good will? Obviously at the moment when Dr. Mortimer withdrew from the service of the hospital in order to start a practice for himself. We know there has been a presentation. We believe there has been a change from a town hospital to a country practice. Is it, then, stretching our inference too far to say that the presentation was on the occasion of the change?"
 
 "It certainly seems probable."
 
-...
+*...*
 
 "As to the adjectives, I said, if I remember right, amiable, unambitious, and absent-minded. It is my experience that it is only an amiable man in this world who receives testimonials, only an unambitious one who abandons a London career for the country, and only an absent-minded one who leaves his stick and not his visiting-card after waiting an hour in your room."
 
@@ -137,7 +139,7 @@ On the bus home, Noor looked up the route to the Eastside Eye Clinic. Two buses,
 
 ## Day 2: Practice
 
-**Before the page, read the real thing (10 min).** This is a page from a real novel, more than a hundred years old, and it is meant to be hard. Your child reads it alone once, marks each word that stops them, and reads it again aloud. A *presentation* and a *testimonial* here are a gift that shows respect; *amiable* means friendly. Then ask:
+**Before the page, read the real thing (10 min).** This is a page from a real novel, more than a hundred years old, and it is meant to be hard. Your child reads it alone once, marks each word that stops them, looks at the words to know, and reads it again aloud. Then ask:
 
 - "What does Holmes claim about the owner, and what is his evidence for each claim?" **Look for:** friendly, from the gift; not ambitious, because he left London for the country; absent-minded, because he left the stick and no card; has a middle-sized dog, from the tooth marks.
 - "Which claim has the strongest evidence, and which the weakest?" **Look for:** the dog is strongest: the marks are there to see and measure. "Unambitious" is weak: a person can leave London for many reasons.

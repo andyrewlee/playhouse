@@ -67,6 +67,24 @@ When they pulled into the driveway, he held it out to her.
 
 That night, before bed, Ezra turned to the next blank page and wrote two words: *Next Saturday?* Then he left the notebook on the kitchen table, right where Dana would find it with her morning coffee.
 
+### The real thing: from *A Little Princess*, by Frances Hodgson Burnett (1905)
+
+*This is how the novel begins. Three dots mark a place where the original has a dash, or where some words are left out.*
+
+*Words to know: thoroughfares are main streets; queer here means strange; a cab was a carriage pulled by a horse.*
+
+Once on a dark winter's day, when the yellow fog hung so thick and heavy in the streets of London that the lamps were lighted and the shop windows blazed with gas as they do at night, an odd-looking little girl sat in a cab with her father and was driven rather slowly through the big thoroughfares.
+
+She sat with her feet tucked under her, and leaned against her father, who held her in his arm, as she stared out of the window at the passing people with a queer old-fashioned thoughtfulness in her big eyes.
+
+She was such a little girl that one did not expect to see such a look on her small face. It would have been an old look for a child of twelve, and Sara Crewe was only seven. The fact was, however, that she was always dreaming and thinking odd things and could not herself remember any time when she had not been thinking things about grown-up people and the world they belonged to. She felt as if she had lived a long, long time.
+
+*...*
+
+"Is this the place?" Sara whispered, cuddling still closer to him. "Is it, papa?"
+
+"Yes, little Sara, it is. We have reached it at last." And though she was only seven years old, she knew that he felt sad when he said it.
+
 ## Day 1: Teach
 
 ### Step 1. Mystery: what happened on the counter? (4 min)
@@ -111,6 +129,12 @@ That night, before bed, Ezra turned to the next blank page and wrote two words: 
 
 ## Day 2: Practice
 
+**Before the page, read the real thing (10 min).** This is the first page of a real novel, more than a hundred years old, and its first sentence is more than fifty words long. Your child reads it alone once, marks each word that stops them, looks at the words to know, and reads it again aloud. Then ask, and want the words from the page each time:
+
+- "What does the page tell you outright about Sara?" **Look for:** she is seven, she is with her father in London, and she is always thinking about grown-up things.
+- "What does it only suggest about Sara and her father?" **Look for:** they are close (she leans on him, he holds her, she cuddles closer).
+- "Something is about to happen at 'the place'. Is it good or bad? Which words make you think so?" **Look for:** it is probably hard for both of them: he "felt sad", and she whispers and moves closer. The dark, foggy day helps too.
+
 Your child rereads from "At the edge of the water" to "Didn't make a sound" aloud, then answers on the printed page. Each answer needs a quote and a paragraph number.
 
 1. Quote the sentence that tells when Dana married Ezra's dad.
@@ -146,6 +170,7 @@ Your child rereads from "At the edge of the water" to "Didn't make a sound" alou
 - Your child builds a ladder for the weaker answer, "Dana's father moved away," then explains which top card from the real ladder knocks it over.
 - Your child writes Dana's notebook entry for the morning in the story, using only things the story shows, with a paragraph number beside each detail.
 - Your child picks a chapter book they read alone and builds one evidence ladder a day this week for a question the book never answers.
+- Your child reads chapter 1 of *A Little Princess*, free at [Project Gutenberg](https://www.gutenberg.org/ebooks/146), and finds out what the place is and whether their guess was right. Later in the book Sara's father dies, and some people from India are described in an old-fashioned way, so look at it first.
 
 ## Computer science twist
 

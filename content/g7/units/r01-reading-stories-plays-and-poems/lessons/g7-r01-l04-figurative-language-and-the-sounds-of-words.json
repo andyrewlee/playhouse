@@ -78,7 +78,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Night Freight and Hail aloud together before this game, so your child has heard the sounds. Keep them nearby, so your child can look back.",
     "screens": [
       {
@@ -161,6 +161,21 @@
         "hints": [
           "How does the repeated line feel when you read it fast?",
           "How does the slow line feel? What has already happened by then?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Read the page from Bleak House. The word \"fog\" comes again and again. What does that do?",
+        "options": [
+          {"text": "It shows that Dickens couldn't think of another word."},
+          {"text": "It makes the fog feel as if it's everywhere, with no way out."},
+          {"text": "It makes the fog seem small and far away."},
+          {"text": "It shows that only the river has fog."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Read it aloud. How does it feel by the tenth time?",
+          "Is there any place on the page that the fog hasn't reached?"
         ]
       },
       {"type": "done", "say": "You worked out what words mean, what they feel like and how they sound.", "offscreen": "Listen to a favorite song with a grown-up. Find one sound or line that repeats and say what it does to the song."}

@@ -75,7 +75,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Field Notes together before this game, and keep it nearby so your child can find the evidence.",
     "screens": [
       {
@@ -175,6 +175,21 @@
         "hints": [
           "An answer has a claim, a quote, where it is, and one more part. Which part is missing?",
           "What would you say to someone who asks, \"So what does his breath have to do with it?\""
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Read the page from A Little Princess. The page never says that Sara and her father are close. Which words suggest it?",
+        "options": [
+          {"text": "\"The yellow fog hung so thick and heavy.\""},
+          {"text": "\"Sara Crewe was only seven.\""},
+          {"text": "\"She leaned against her father, who held her in his arm.\""},
+          {"text": "\"She was always dreaming and thinking odd things.\""}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which words are about both of them, and not only about Sara or the street?",
+          "What do people do when they feel safe with each other?"
         ]
       },
       {
