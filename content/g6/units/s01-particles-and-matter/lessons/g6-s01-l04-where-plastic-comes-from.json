@@ -151,142 +151,115 @@
       },
       {
         "type": "order",
-        "say": "How does a milk jug get made? Put the steps in order.",
+        "say": "How is a milk jug made? Put the steps in order.",
         "items": [
-          {
-            "text": "natural gas is pumped from the ground"
-          },
-          {
-            "text": "small molecules are made from it"
-          },
-          {
-            "text": "the molecules are linked into long chains"
-          },
-          {
-            "text": "the plastic is shaped into a jug"
-          }
+          {"text": "Natural gas is pumped from the ground."},
+          {"text": "Ethane is taken out of the gas."},
+          {"text": "Heat turns ethane into ethylene."},
+          {"text": "Ethylene molecules are linked into long chains."},
+          {"text": "The plastic is shaped into a jug."}
         ],
         "hints": [
           "Where does it all begin?",
-          "You need the small parts before you can make a chain."
+          "What do you need before you can link up a chain?"
         ]
       },
       {
         "type": "sort",
         "say": "Is it a natural material in a new shape, or a new material made by chemistry?",
-        "bins": [
-          {
-            "text": "Natural, new shape"
-          },
-          {
-            "text": "Made by chemistry"
-          }
-        ],
+        "bins": [{"text": "Natural, new shape"}, {"text": "Made by chemistry"}],
         "items": [
-          {
-            "text": "a wooden spoon",
-            "bin": 0
-          },
-          {
-            "text": "a nylon rope",
-            "bin": 1
-          },
-          {
-            "text": "a cotton sock",
-            "bin": 0
-          },
-          {
-            "text": "a polyethylene bag",
-            "bin": 1
-          },
-          {
-            "text": "a wool hat",
-            "bin": 0
-          }
+          {"text": "a wooden spoon", "bin": 0},
+          {"text": "a nylon rope", "bin": 1},
+          {"text": "a wool hat", "bin": 0},
+          {"text": "dried lumps from hot milk and vinegar", "bin": 1},
+          {"text": "a cotton sock", "bin": 0},
+          {"text": "a polyethylene bag", "bin": 1}
         ],
         "hints": [
           "Is it still the stuff it was when it grew?",
-          "Wood, cotton and wool are only cut, spun or knitted."
+          "A machine can make something without making a new material. Was anything more than the shape changed?"
         ]
       },
       {
         "type": "choose",
-        "say": "What is a polymer?",
+        "say": "You linked 20 paper clips to model a polymer. What does the model show?",
         "options": [
-          {
-            "text": "A very long molecule made of small parts in a chain"
-          },
-          {
-            "text": "Any shiny material"
-          },
-          {
-            "text": "A kind of atom"
-          }
+          {"text": "Polymers are made of metal."},
+          {"text": "Linking the parts together makes new atoms that weren't there before."},
+          {"text": "Every polymer has 20 parts."},
+          {"text": "Polymers are stiff and small."},
+          {"text": "Many small parts can join into a chain that acts in a new way."}
         ],
-        "answer": 0,
+        "answer": 4,
         "hints": [
-          "Think about the paper clips.",
-          "Many small parts hooked together act in a new way."
+          "What could the chain do that a pile of clips couldn't?",
+          "Did you add any new clips? What did change?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which sentence is good reasoning?",
+        "say": "Who made a new material?",
         "options": [
-          {
-            "text": "It's natural, so it must be safe"
-          },
-          {
-            "text": "It's synthetic, so it must be bad"
-          },
-          {
-            "text": "I need evidence about this material"
-          }
+          {"text": "Hana, who melted a crayon into a new shape"},
+          {"text": "Sam, who mixed hot milk and vinegar and got lumps that dry hard"},
+          {"text": "Luis, who froze orange juice overnight and got solid ice pops"},
+          {"text": "Mei, who cut a paper bag into strips"},
+          {"text": "Theo, who stirred sugar into tea"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which ones could be turned back into what they were, or are still the same stuff?",
+          "Whose stuff acts in a way that nothing it started with did?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A shop sign says, \"All natural, so it's safe.\" What is the best answer?",
+        "options": [
+          {"text": "True. Natural things are safe."},
+          {"text": "False. Synthetic things are safer."},
+          {"text": "Some natural things, like poison ivy, can hurt you, so I'd want evidence."},
+          {"text": "True, if it costs more."},
+          {"text": "False, because nothing is really natural."}
         ],
         "answer": 2,
         "hints": [
-          "Is every plant safe to eat?",
-          "Poison ivy is natural, and a bike helmet is synthetic."
+          "Can you think of a plant you shouldn't eat or touch?",
+          "Does knowing where something came from tell you what it does to you?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "The reading asks if plastic was a good trade. Which side does each fact go on?",
+        "bins": [{"text": "Helped"}, {"text": "Harmed"}],
+        "items": [
+          {"text": "Doctors can open a new syringe for every patient.", "bin": 0},
+          {"text": "Most of it ends up as trash.", "bin": 1},
+          {"text": "Light packages save fuel in trucks.", "bin": 0},
+          {"text": "Celluloid caught fire where it was made.", "bin": 1},
+          {"text": "Ordinary people could buy combs and toys.", "bin": 0},
+          {"text": "It hardly rots.", "bin": 1}
+        ],
+        "hints": [
+          "Who is better off because of it? Who or what is worse off?",
+          "If you were a nurse, a factory worker or a sea animal, which side would you choose?"
         ]
       },
       {
         "type": "choose",
-        "say": "You mix hot milk and vinegar and get lumps that dry hard. Why do we say a new material was made?",
+        "say": "You want to know how much plastic gets recycled. Which source is best?",
         "options": [
-          {
-            "text": "It has a new shape"
-          },
-          {
-            "text": "It has different properties from what you started with"
-          },
-          {
-            "text": "It is a solid"
-          }
+          {"text": "a government agency that measures trash each year"},
+          {"text": "an ad from a company that sells plastic bottles"},
+          {"text": "a comment with 2,000 likes"},
+          {"text": "the recycling symbol on a bottle"},
+          {"text": "a friend who recycles everything"}
         ],
-        "answer": 1,
+        "answer": 0,
         "hints": [
-          "Melted wax can get a new shape too. Is it still wax?",
-          "Milk pours and won't set hard. The lumps do."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Which source would you trust most about how much plastic is recycled?",
-        "options": [
-          {
-            "text": "An ad for a plastic company"
-          },
-          {
-            "text": "A government agency that counts waste"
-          },
-          {
-            "text": "A comment under a video"
-          }
-        ],
-        "answer": 1,
-        "hints": [
-          "Which one has nothing to sell?",
-          "Which one measured it and shows its numbers?"
+          "Which one measured it?",
+          "Which ones have something to sell, or tell about only one person?"
         ]
       },
       {

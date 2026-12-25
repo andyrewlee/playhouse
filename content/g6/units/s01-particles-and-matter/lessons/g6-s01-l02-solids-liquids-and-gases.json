@@ -157,144 +157,112 @@
       {
         "type": "sort",
         "say": "Which kind of matter is it?",
-        "bins": [
-          {
-            "text": "Solid"
-          },
-          {
-            "text": "Liquid"
-          },
-          {
-            "text": "Gas"
-          }
-        ],
+        "bins": [{"text": "Solid"}, {"text": "Liquid"}, {"text": "Gas"}],
         "items": [
-          {
-            "text": "particles jiggle in place",
-            "bin": 0
-          },
-          {
-            "text": "particles slide past each other",
-            "bin": 1
-          },
-          {
-            "text": "particles fly far apart",
-            "bin": 2
-          },
-          {
-            "text": "fills any container",
-            "bin": 2
-          },
-          {
-            "text": "keeps its own shape",
-            "bin": 0
-          }
+          {"text": "particles jiggle in place", "bin": 0},
+          {"text": "particles touch but trade places", "bin": 1},
+          {"text": "particles fly far apart", "bin": 2},
+          {"text": "keeps its own shape", "bin": 0},
+          {"text": "takes the shape of a cup, but not more room", "bin": 1},
+          {"text": "fills any container you put it in", "bin": 2}
         ],
         "hints": [
           "Do the particles keep the same neighbors?",
-          "Close and in place, close and sliding, or far apart?"
+          "How much empty space is there between them?"
         ]
       },
       {
         "type": "choose",
-        "say": "Why can you squash a bottle of air but not a bottle of water?",
+        "say": "Why can you squash a bottle of air, but hardly squash a bottle of water?",
         "options": [
-          {
-            "text": "Water is stronger than air"
-          },
-          {
-            "text": "Air particles are softer"
-          },
-          {
-            "text": "There is a lot of empty space between air particles"
-          }
-        ],
-        "answer": 2,
-        "hints": [
-          "Which one has room for its particles to move closer?",
-          "In water the particles are already touching."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A sealed balloon is moved from a warm room to a cold porch. What happens?",
-        "options": [
-          {
-            "text": "It shrinks, because the particles get smaller"
-          },
-          {
-            "text": "It shrinks, because the particles slow down"
-          },
-          {
-            "text": "It grows, because cold air is heavy"
-          }
-        ],
-        "answer": 1,
-        "hints": [
-          "Does the number of particles change? Does their size?",
-          "Slower particles hit the rubber less hard."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A drop of color goes into cold water and another into hot. Nobody stirs. Which spreads faster?",
-        "options": [
-          {
-            "text": "The hot one"
-          },
-          {
-            "text": "The cold one"
-          },
-          {
-            "text": "Both the same"
-          }
+          {"text": "Air has a lot of empty space between its particles."},
+          {"text": "Water is stronger than air."},
+          {"text": "Air particles are softer than water particles."},
+          {"text": "Water particles don't move."},
+          {"text": "Air weighs nothing."}
         ],
         "answer": 0,
         "hints": [
-          "In which glass are the water molecules moving faster?",
-          "Faster molecules bump the color around more."
+          "What has to happen inside a bottle for it to get smaller?",
+          "In which bottle are the particles already touching?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A tied balloon goes from a warm room to a cold porch. It shrinks. Why?",
+        "options": [
+          {"text": "Its particles get smaller."},
+          {"text": "Its particles slow down and hit the rubber less hard."},
+          {"text": "Some particles disappear."},
+          {"text": "Cold air pushes in through the knot."},
+          {"text": "Its particles stop moving."}
+        ],
+        "answer": 1,
+        "hints": [
+          "It is tied shut. Does the number of particles change?",
+          "Temperature tells you about one thing particles do. What is it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A bridge gets longer on a hot day. Which explanation is right?",
+        "options": [
+          {"text": "Its atoms swell in the heat, so each one takes up more room."},
+          {"text": "New atoms grow at the ends."},
+          {"text": "Its atoms melt a little."},
+          {"text": "Its atoms jiggle more and push a little farther apart."},
+          {"text": "Air gets in between its atoms."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Shake the bean tray harder. Did any bean grow?",
+          "What changed in the tray: the beans, or the room they took up?"
         ]
       },
       {
         "type": "order",
         "say": "Put these in order, from the slowest particles to the fastest.",
         "items": [
-          {
-            "text": "water ice from the freezer"
-          },
-          {
-            "text": "cold tap water"
-          },
-          {
-            "text": "hot tea"
-          },
-          {
-            "text": "steam from a kettle"
-          }
+          {"text": "ice from the freezer"},
+          {"text": "cold tap water"},
+          {"text": "tea you can sip"},
+          {"text": "water just starting to boil"}
         ],
         "hints": [
           "Which one is coldest?",
-          "Temperature tells you how fast the particles move. Go from cold to hot."
+          "What does temperature tell you about particles?"
         ]
       },
       {
         "type": "choose",
-        "say": "Pitch cracks when you hit it, but over years it drips. What is it?",
+        "say": "Pitch shatters when you hit it, but over ten years it drips. What is it, and how do you know?",
         "options": [
-          {
-            "text": "A solid, because it cracks"
-          },
-          {
-            "text": "A very thick liquid, because its particles slowly slide past each other"
-          },
-          {
-            "text": "A gas that got stuck"
-          }
+          {"text": "A solid, because it shatters"},
+          {"text": "A liquid, because its particles slowly slide past each other"},
+          {"text": "A gas, because it moves by itself"},
+          {"text": "A solid that melts every ten years"},
+          {"text": "Both, because it changes when you hit it"}
         ],
         "answer": 1,
         "hints": [
-          "Do its particles ever trade places?",
-          "Anything that flows, even very slowly, has particles that slip past each other."
+          "Do its particles keep the same neighbors forever?",
+          "Which matters more here, a test with a hammer or a test with a calendar?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You heat a pot of water until big bubbles rise from the bottom. What is in the bubbles?",
+        "options": [
+          {"text": "air"},
+          {"text": "hydrogen and oxygen, split apart"},
+          {"text": "nothing at all"},
+          {"text": "heat"},
+          {"text": "water, as a gas"}
+        ],
+        "answer": 4,
+        "hints": [
+          "What is in the pot? Could that much of anything else be hiding in it?",
+          "When water boils, do its molecules break, or do they get away from each other?"
         ]
       },
       {

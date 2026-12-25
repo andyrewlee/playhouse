@@ -60,7 +60,7 @@ About 10 minutes. The milk shapes need about two days to dry, so make them on a 
 
 ### Step 4. Make: plastic from the fridge (16 min)
 
-**Do:** Your child adds the vinegar and stirs slowly for a minute. Lumps form and the liquid goes thin. Strain it, let it cool, and press the lumps between paper towels until they stop dripping. Knead for a minute, then press into cookie cutters on waxed paper. Leave the shapes somewhere dry for two days and turn them once.
+**Do:** Your child adds the vinegar and stirs slowly for a minute. Lumps form and the liquid goes thin. Strain it, let it cool, and press the lumps between paper towels until they stop dripping. Knead for a minute, then press into cookie cutters on waxed paper. If one will be a button, poke the holes now with a sharp pencil, while it's soft. Leave the shapes somewhere dry for two days and turn them once.
 
 **Say:** "What could this do that milk can't?"
 
@@ -180,9 +180,9 @@ On your turn, pull out an object. You have one minute to trace it back to a natu
 
 ### Button Factory (10 min)
 
-**You need:** the dried milk plastic, fine sandpaper, water-based paint, a needle or a thin nail
+**You need:** the dried milk plastic, fine sandpaper, water-based paint, string
 
-**Adult only:** if the shape needs a hole, make it with a nail before the plastic is fully dry. Your child sands the edges and paints the shape to make a button, a charm or a game piece. Then test it. Does it survive a drop from the table? A minute in water? Would you trust it to hold a coat shut?
+Holes have to be made while the plastic is still soft, on Day 1. Your child sands the edges and paints the shape to make a button, a charm or a game piece. Then test it. Does it survive a drop from the table? A minute in water? Would you trust it to hold a coat shut?
 
 ## Connect to life
 

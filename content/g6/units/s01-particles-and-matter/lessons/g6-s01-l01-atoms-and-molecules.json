@@ -156,141 +156,110 @@
         ]
       },
       {
-        "type": "choose",
-        "say": "How many atoms are in one molecule of H2O?",
-        "options": [
-          {
-            "text": "1"
-          },
-          {
-            "text": "3"
-          },
-          {
-            "text": "2"
-          }
+        "type": "place",
+        "say": "Match each formula to its atoms.",
+        "items": [
+          {"text": "CO2"},
+          {"text": "CH4"},
+          {"text": "H2O2"}
         ],
-        "answer": 1,
+        "spots": [{"text": "1 carbon, 4 hydrogen"}, {"text": "2 hydrogen, 2 oxygen"}, {"text": "1 carbon, 2 oxygen"}],
+        "answer": [2, 0, 1],
+        "layout": "column",
         "hints": [
-          "How many hydrogens does the 2 count?",
-          "Two hydrogens, plus the oxygen. No number after a letter means one."
+          "Which letter is each small number sitting next to?",
+          "What does it mean when a letter has no number after it?"
         ]
       },
       {
         "type": "choose",
-        "say": "A molecule has 1 carbon atom and 4 hydrogen atoms. What is its formula?",
-        "options": [
-          {
-            "text": "C4H"
-          },
-          {
-            "text": "4CH"
-          },
-          {
-            "text": "CH4"
-          }
-        ],
-        "answer": 2,
+        "say": "Baking soda is NaHCO3. How many atoms are in one unit of it?",
+        "options": [{"text": "3"}, {"text": "4"}, {"text": "5"}, {"text": "6"}, {"text": "7"}],
+        "answer": 3,
         "hints": [
-          "Which atom are there four of?",
-          "The small number goes right after the letter it counts."
+          "How many different letters are there? Na counts as one kind of atom.",
+          "The 3 belongs to one letter only. Which one? Now add up all the atoms."
         ]
       },
       {
         "type": "sort",
         "say": "Is it made of separate molecules, or is it one pattern that keeps going?",
-        "bins": [
-          {
-            "text": "Separate molecules"
-          },
-          {
-            "text": "Pattern that keeps going"
-          }
-        ],
+        "bins": [{"text": "Separate molecules"}, {"text": "Pattern that keeps going"}],
         "items": [
-          {
-            "text": "water",
-            "bin": 0
-          },
-          {
-            "text": "table salt",
-            "bin": 1
-          },
-          {
-            "text": "carbon dioxide",
-            "bin": 0
-          },
-          {
-            "text": "oxygen in the air",
-            "bin": 0
-          },
-          {
-            "text": "a gold bar",
-            "bin": 1
-          }
+          {"text": "water", "bin": 0},
+          {"text": "table salt", "bin": 1},
+          {"text": "carbon dioxide", "bin": 0},
+          {"text": "a gold bar", "bin": 1},
+          {"text": "the oxygen you breathe", "bin": 0},
+          {"text": "sugar", "bin": 0}
         ],
         "hints": [
-          "Could you pick out one small group and say, this is all of it?",
-          "Gases and water come in small groups. Salt and metals can always take another row."
+          "Could you pick out one small group and say, \"This is all of it\"?",
+          "Which ones could always take one more row?"
         ]
       },
       {
         "type": "choose",
-        "say": "Hydrogen peroxide is H2O2 and water is H2O. What is true?",
+        "say": "Priya cuts a grain of salt in half. What does she have?",
         "options": [
-          {
-            "text": "They are different stuff, because the count of atoms is different"
-          },
-          {
-            "text": "They are the same stuff, because they have the same elements"
-          },
-          {
-            "text": "Hydrogen peroxide is just wetter"
-          }
-        ],
-        "answer": 0,
-        "hints": [
-          "What does the last 2 change?",
-          "Change the number of atoms and you have a different molecule. Does it act the same?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "You cut a grain of salt in half. What do you have?",
-        "options": [
-          {
-            "text": "Half a salt molecule on each side"
-          },
-          {
-            "text": "Two smaller pieces of the same pattern"
-          },
-          {
-            "text": "Sodium on one side and chlorine on the other"
-          }
+          {"text": "half a salt molecule on each side"},
+          {"text": "two smaller pieces of the same pattern"},
+          {"text": "sodium on one side and chlorine on the other"},
+          {"text": "two grains that aren't salt any more"},
+          {"text": "two pure atoms"}
         ],
         "answer": 1,
         "hints": [
-          "What did the salt model look like if you took a row away?",
-          "Every piece still has sodium and chlorine taking turns."
+          "What happened to the dough square when you took a row away?",
+          "Look at any small piece of the pattern. Which kinds of atoms are in it?"
         ]
       },
       {
         "type": "choose",
-        "say": "A dough model shows an oxygen atom as a red ball. What does the red tell us?",
+        "say": "Carbon monoxide is CO and carbon dioxide is CO2. Why is one a poison and the other in every breath you let out?",
         "options": [
-          {
-            "text": "Oxygen atoms are red"
-          },
-          {
-            "text": "Oxygen atoms are hot"
-          },
-          {
-            "text": "Nothing about real oxygen; it is only a label"
-          }
+          {"text": "A different number of atoms makes a different molecule."},
+          {"text": "They are made of different elements."},
+          {"text": "CO2 is just twice as much CO."},
+          {"text": "One of them is a solid."},
+          {"text": "The atoms in CO are damaged."}
         ],
-        "answer": 2,
+        "answer": 0,
         "hints": [
-          "Did you choose the colors, or did the atoms?",
-          "One atom has no color. Colors in a model help us tell the kinds apart."
+          "Which elements are in each one? Are they the same?",
+          "What does the 2 change, and what happened when water got one more oxygen?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What does a dough model of water get wrong? Choose every one.",
+        "options": [
+          {"text": "Real atoms aren't red or white."},
+          {"text": "Real atoms are far smaller."},
+          {"text": "Water has two hydrogens and one oxygen."},
+          {"text": "Real atoms aren't held together by sticks."},
+          {"text": "The three atoms are joined."}
+        ],
+        "answer": [0, 1, 3],
+        "hints": [
+          "Compare the dough and a real molecule. What did you choose only because it was handy?",
+          "Which choices are true of real water, and which are only true of dough?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A foil strip is 28 cm long. After about how many cuts in half would it be one atom wide?",
+        "options": [
+          {"text": "about 300"},
+          {"text": "about 3,000"},
+          {"text": "about 1 million"},
+          {"text": "It never gets there."},
+          {"text": "about 30"}
+        ],
+        "answer": 4,
+        "hints": [
+          "What part of the strip is left after 1 cut? After 2 cuts? After 10?",
+          "Ten cuts make it about 1,000 times smaller. What do ten more do to that?"
         ]
       },
       {
