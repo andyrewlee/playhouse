@@ -1091,7 +1091,7 @@
 		max-width: 34ch;
 	}
 	/* One long text on a screen sets the size for all of them, so none looks more important. */
-	.sp:has(.pic-line) :is(.pic-text, .pic-word) {
+	.sp:has(.pic-line) :is(.pic-text, .pic-word):not(.sp-show-one *) {
 		font-size: var(--child-font);
 		font-weight: 600;
 		line-height: 1.35;

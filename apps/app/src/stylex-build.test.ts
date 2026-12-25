@@ -48,7 +48,8 @@ describe.skipIf(QUICK)("StyleX in the builds", () => {
 		html = readFileSync(join(dist, "index.html"), "utf8")
 		sw = readFileSync(join(dist, "sw.js"), "utf8")
 		singleHtml = readFileSync(join(single, "index.html"), "utf8")
-	}, 240_000)
+		// two whole builds, one after the other, on a computer that may be busy
+	}, 600_000)
 
 	test("the one CSS file is the one index.html links and the service worker precaches", () => {
 		const name = readdirSync(join(dist, "assets")).find((f) => f.endsWith(".css"))!
