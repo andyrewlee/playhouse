@@ -549,6 +549,8 @@ export function habitsOf(
 		]
 	}
 	const older = grade >= 6
+	/** The parent reads Grade 1's whole book aloud, so on the day they talk about it, that is the reading aloud. */
+	const bookIsReadAloud = weekday === 3 && english === "g1" && hasBook(english)
 	const out: Habit[] = [
 		weekday === 4 && hasMix(math)
 			? {
@@ -603,15 +605,19 @@ export function habitsOf(
 					? "A book your child can mostly read, out loud to you. Help with a hard word after they have tried it."
 					: "A book your child picked. Ask one real question about it afterward.",
 		},
-		{
-			id: "read-aloud",
-			title: "Read aloud together",
-			minutes: older ? 15 : 20,
-			subject: "english",
-			text: older
-				? "Yes, still. A novel, a poem or a news story a bit above what they'd pick alone, read by either of you, then talked about."
-				: "A book harder than they could read alone. This is where big words and big ideas come from.",
-		},
+		...(bookIsReadAloud
+			? []
+			: [
+					{
+						id: "read-aloud",
+						title: "Read aloud together",
+						minutes: older ? 15 : 20,
+						subject: "english" as const,
+						text: older
+							? "Yes, still. A novel, a poem or a news story a bit above what they'd pick alone, read by either of you, then talked about."
+							: "A book harder than they could read alone. This is where big words and big ideas come from.",
+					},
+				]),
 		weekday % 2 === 0
 			? {
 					id: "move",

@@ -347,6 +347,13 @@ describe("the once-a-week parts", () => {
 		expect(habitsOf("g4", 3, "g3", "g5").map((h) => h.id)).toContain("book:g3")
 		expect(habitsOf("g2", 4, "g1", "g1").map((h) => h.id)).toContain("practice")
 	})
+	test("in Grade 1 the book talk takes the place of reading aloud, so Thursday is no longer", () => {
+		const minutes = (d: number) => habitsOf("g1", d).reduce((n, h) => n + h.minutes, 0)
+		expect(minutes(3)).toBe(minutes(1))
+		expect(habitsOf("g1", 3).map((h) => h.id)).not.toContain("read-aloud")
+		expect(habitsOf("g1", 2).map((h) => h.id)).toContain("read-aloud")
+		expect(habitsOf("g2", 3).map((h) => h.id)).toContain("read-aloud")
+	})
 })
 
 describe("Kindergarten's quick practice", () => {

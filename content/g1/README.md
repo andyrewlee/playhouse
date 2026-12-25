@@ -29,7 +29,7 @@ Today, in the app, makes this list for you:
 - Writing something of their own, 10 minutes.
 - Reading out loud to you, 15 minutes, from a book they can mostly read.
 - Reading aloud together, 20 minutes.
-- On Thursday, 20 minutes to talk about the whole book you are reading together. Use the read-aloud time for the book itself.
+- On Thursday, 20 minutes to talk about the whole book you are reading together, in place of reading aloud. On the other days, use the read-aloud time for the book itself.
 - An hour of moving, or half an hour of art or music, by turns.
 
 On most days that is a little under three hours, with the hour of moving counted in. It doesn't have to be in one go. If there's only time for a little, do math, reading and the read-aloud.
