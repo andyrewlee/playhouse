@@ -13,7 +13,7 @@ Comparing decimals is how you tell which race time won, which package is lighter
 About 5 minutes.
 
 - A ruler with millimeters.
-- Five small things to measure, such as a key, a crayon, a spoon, a pencil and a fork.
+- Four small things to measure, such as a key, a crayon, a spoon and a used pencil, and a strip of paper cut exactly 19 cm long. The strip has to be longer than the other four.
 - Sticky notes and a pencil.
 - Index cards with >, = and <.
 - A deck of playing cards with the face cards taken out (aces are 1, tens are 0).
@@ -46,13 +46,13 @@ About 5 minutes.
 
 ### Step 3. Line up: compare two lengths place by place (8 min)
 
-**Do:** Pick two notes where the shorter-looking number is longer, such as a fork at 0.19 m and a pencil at 0.175 m. Your child writes them one above the other with the points lined up, then compares from the left: ones (both 0), tenths (both 1), hundredths (9 and 7). They place the sign card between them.
+**Do:** Take the notes for the paper strip, 0.19 m, and for the longest of the other things, such as a pencil at 0.175 m. Your child writes them one above the other with the points lined up, then compares from the left: ones (both 0), tenths (both 1), hundredths (9 and 7). They place the sign card between them.
 
 **Say:** "Which place is the first one that's different? Which length wins there?"
 
-**Your child:** Often "the pencil, 175 is more than 19." Lay the real fork and pencil side by side. Then write 0.19 as 0.190 and compare 190 thousandths with 175 thousandths.
+**Your child:** Often "the pencil, 175 is more than 19." Lay the real strip and pencil side by side. Then write 0.19 as 0.190 and compare 190 thousandths with 175 thousandths.
 
-**Tip:** Zeros on the end don't change a decimal. 0.19 m and 0.190 m are the same fork. They just make the numbers the same length.
+**Tip:** Zeros on the end don't change a decimal. 0.19 m and 0.190 m are the same strip. They just make the numbers the same length.
 
 ### Step 4. Order: line up all five (6 min)
 
@@ -68,7 +68,7 @@ About 5 minutes.
 
 **Say:** "Do these say the same thing? Which side of the sign faces the bigger number?"
 
-**Your child:** "The fork is longer than the pencil, and the pencil is shorter than the fork. The open side faces the bigger one."
+**Your child:** "The strip is longer than the pencil, and the pencil is shorter than the strip. The open side faces the bigger one."
 
 ## Day 2: Practice
 

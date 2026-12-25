@@ -80,7 +80,7 @@
     },
     {
       "id": "g5-m01-check-m2",
-      "prompt": "Say: 'Rule A is add 5 and Rule B is add 15, both starting at 0. One A term is 20. Write an expression for the matching B term without working it out. Then work it out and plot the ordered pair on a grid.'",
+      "prompt": "Say: 'Rule A is add 5 and Rule B is add 15, both starting at 0. One A term is 20. Write an expression for the matching B term without working it out. Then work it out and plot the ordered pair on a grid. Number each line of the grid by 10s.'",
       "lookFor": "3 × 20 (or 20 × 3), because each B term is 3 times its A term. Then 60, and the point (20, 60): across 20, then up 60.",
       "ifNotYet": "Revisit g5-m01-l04 and g5-m01-l06. List both patterns side by side and write 'times 3' between each pair, then plot the first few pairs. Do one pair of rules a day for a week, then try the item again.",
       "standards": ["5.OA.A.2", "5.OA.B.3"],

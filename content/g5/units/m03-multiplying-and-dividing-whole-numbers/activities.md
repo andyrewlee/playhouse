@@ -40,7 +40,7 @@ Take turns being the fibber. The fibber writes a multiplication or division on a
 
 **You need:** index cards, paper, a pencil
 
-Write a divisor and a dividend at the top of a page, such as 24 and 2,592, and make a helper list together on an index card (× 1, × 2, × 5, × 10, × 20, × 50, × 100). Players take turns grabbing one group from the list that fits in what is left: say it, write the equation and subtract. Whoever makes what is left smaller than the divisor wins the round. Then both players add up all the groups and check the quotient by multiplying. Strategy matters near the end: if exactly 4 groups of 24 are left on your turn, which grab leaves your opponent unable to finish, whatever they take?
+Write a divisor and a dividend at the top of a page, such as 24 and 2,592, and make a helper list together on an index card (× 1, × 2, × 5, × 10, × 20, × 50, × 100). Players take turns grabbing one group from the list that fits in what is left: say it, write the equation and subtract. Whoever makes what is left smaller than the divisor wins the round. Then both players add up all the groups and check the quotient by multiplying. Strategy matters near the end: if exactly 4 groups of 24 are left on your turn, which grab leaves your opponent unable to finish, whatever they take? (Take 1, so that 3 are left.)
 
 **Make it easier:** Use three-digit dividends and divisors that are easy to double, like 12, 15 or 25.
 

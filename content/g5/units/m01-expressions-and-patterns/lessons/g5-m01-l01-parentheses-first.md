@@ -34,7 +34,7 @@ About 5 minutes.
 
 **Say:** "Two people worked out this bill. One says $17 and one says $21. Which one would you pay?"
 
-**Your child:** Often "17, because 3 times 5 is 15, and 2 more." Ask, "So were the other two juices free?" Don't settle it yet. The cups will.
+**Your child:** Often "17, because 3 times 5 is 15, and 2 more." Ask, "So were the other two juices free?" Don't settle it yet. The cups will. If they say $21 at once, ask, "What would you show the person who says $17?"
 
 ### Step 2. Build: pack the snack bags (7 min)
 

@@ -93,7 +93,7 @@ In the app game, keep the helper cards for 18 on the table and have your child c
 
 ## If your child is ready for more
 
-- Solve 2,592 ÷ 24 in the fewest steps possible, then in a different way with more steps. Compare.
+- Already knows long division? It's right too. Have them do 756 ÷ 18 that way and find the 40 and the 2 inside it. (The 4 is written in the tens place, so it means 40 groups of 18.)
 - Divide a five-digit number: 10,368 ÷ 48. (216.)
 - Write a story problem for 1,536 ÷ 48 and solve it.
 
