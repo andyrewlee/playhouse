@@ -119,8 +119,8 @@
         "say": "Which sentence joins the events with a transition clause and keeps the order clear?",
         "options": [
           {"text": "Just as Owen found the ticket, the train doors slid open."},
-          {"text": "Owen found the ticket and the doors and then."},
-          {"text": "The doors. Owen. Ticket."}
+          {"text": "Owen found the ticket, and then the train doors slid open."},
+          {"text": "Just as Owen found the ticket. The train doors slid open."}
         ],
         "answer": 0,
         "hints": [
