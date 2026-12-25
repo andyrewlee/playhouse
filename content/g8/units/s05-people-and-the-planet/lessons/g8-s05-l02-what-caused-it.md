@@ -88,21 +88,21 @@ About 10 minutes.
 
 ### Mrs. Foote's Two Glass Tubes
 
-In August 1856, some of the best scientists in America met in Albany, New York. One of the papers that day was short, only a page or two. The great Joseph Henry of the Smithsonian Institution stood up to read it aloud. The person who had done the work didn't read it herself. Her name was Eunice Foote.
+*Words to know: apparatus is the equipment used in an experiment; to emit is to give off; to absorb is to take in; infrared is a kind of light we can't see but can feel as heat; concentration is how much of one thing there is in a mixture; isotopes are heavier and lighter forms of the same kind of atom.*
 
-Foote wasn't a professor. Hardly any woman was allowed to be one. Eight years earlier she had gone to Seneca Falls, to the first great meeting for women's rights in the United States, and had put her name to its declaration. At home, with simple tools, she did experiments.
+In August 1856, many of America's leading scientists gathered in Albany, New York. One of the shortest papers presented there was read aloud by Joseph Henry of the Smithsonian Institution, because its author did not read it herself. Her name was Eunice Foote. She was not a professor, at a time when hardly any woman was permitted to become one. Eight years earlier, at Seneca Falls, she had signed the declaration of the first great American meeting for women's rights.
 
-This one was so plain that you could nearly do it on a porch. She took two glass tubes of the same size and put a thermometer in each. She filled them with different gases and stood them in the sunshine. Then she wrote down how hot they became. She tried thin air and thick air, damp air and dry. At last she filled one of the tubes with carbonic acid gas, which is what people then called carbon dioxide.
+Foote's apparatus was simple. She placed a thermometer in each of two glass tubes of equal size, filled the tubes with different gases, set them in the sunshine and recorded their temperatures. She compared thin air with dense air, and damp air with dry. Finally she filled one tube with carbonic acid gas, the name then used for carbon dioxide. It reached 125 degrees Fahrenheit, hotter than any of the others, and after she moved it out of the sun it took many times as long to cool.
 
-It grew hotter than any of the others. The thermometer went up to 125 degrees Fahrenheit. And when she moved the tube out of the sun, it took many times as long to cool down.
+Foote thought about the sky. If a single tube of this gas behaved in this way, what would happen to a planet surrounded by it? "An atmosphere of that gas," she wrote, "would give to our earth a high temperature." As far as historians have discovered, nobody had published that idea before.
 
-Another person might have written down the number and gone in to supper. Foote thought about the sky. If one tube of this gas could hold so much heat, then what about a whole planet wrapped in it? She wrote: "An atmosphere of that gas would give to our earth a high temperature." As far as anybody has found, no one had ever put that idea on paper before.
+Her experiment had a genuine limitation. The heat that matters most for the climate is not sunlight but infrared, the invisible energy that the warm ground emits. Foote's tubes could not separate the two. Three years later, in London, the Irish scientist John Tyndall built a more precise instrument that could. He demonstrated that water vapor and carbon dioxide absorb infrared, whereas nitrogen and oxygen, which make up almost all of the air, let it pass through. Tyndall became famous for this work. Whether he knew about Foote's is uncertain, and her paper was largely forgotten for about 150 years, until a retired geologist noticed it in an old book.
 
-Her experiment had a weakness, and it's fair to say so. The heat that matters for the climate is the invisible kind that the warm ground gives off. Her tubes couldn't separate that from sunlight. Three years later, in London, an Irish scientist named John Tyndall built a much finer machine that could. He showed that carbon dioxide and water vapor catch this invisible heat, while most of the air lets it straight through. He became famous for it. Whether he ever knew of Foote's work, nobody is sure. Her paper was forgotten for about 150 years, until a retired geologist came across it in an old book and realized what he had in his hands.
+By 1860, therefore, scientists knew what carbon dioxide could do. They did not know whether its concentration in the atmosphere was changing. In 1958 a young chemist, Charles David Keeling, began to measure it at Mauna Loa, a volcano in Hawaii, far from cities and factories that might distort the results. Within a few years he had discovered two patterns. The first repeats annually: the concentration falls during the northern summer, when growing plants take in carbon dioxide, and rises again in the colder months, when most of them stop growing and their dead leaves decay. The second pattern does not repeat. Each year's average has been higher than the last, from about 315 parts per million in 1958 to more than 424 in 2024.
 
-So people knew what the gas could do. What nobody knew was whether the amount of it in the air was changing. In 1958 a young chemist, Charles David Keeling, set up a machine to measure it on Mauna Loa, a volcano in Hawaii, far from any city. The reading was about 315 parts per million. The next year it was a little higher. The year after that, it was higher again. He kept at it for the rest of his life, and others have carried it on. The line has never turned back. In 2024 the average for the year was over 424.
+A rising concentration does not, by itself, reveal its source. For that, scientists examined the carbon itself. Carbon has several isotopes, and plants take in slightly less of one of them, carbon-13, than the air contains. Coal and oil, which formed mostly from ancient plants and tiny sea life, are low in carbon-13 for the same reason. If the additional carbon dioxide came from burning them, the proportion of carbon-13 in the air should be falling, and measurements show that it is.
 
-Set the pieces in a row. A gas can hold heat: Foote noticed, and Tyndall proved it. The gas is increasing: Keeling measured it. The planet is warming: the thermometers show it. And the new carbon carries the mark of ancient, buried plants. No one person solved the case. It took more than a hundred years, and it began with a woman and two glass tubes in the sunshine, wondering.
+The complete argument depends on several independent pieces of evidence. Carbon dioxide absorbs infrared, which Tyndall demonstrated in a laboratory. Its concentration is increasing, which Keeling's measurements established. The additional carbon has the chemical signature of fuels formed long ago. The planet is warming, as thermometers on land and at sea record. Any one of these facts, considered alone, would leave room for reasonable doubt. Together they support a single explanation, and they rule out several others. No one person assembled the case. It required more than a century of work, and one of its first pieces was a glass tube, warming in the sunshine.
 
 ## Day 2: Read and explain
 
@@ -116,11 +116,11 @@ Set the pieces in a row. A gas can hold heat: Foote noticed, and Tyndall proved 
 
 ### Step 2. Read: Mrs. Foote's Two Glass Tubes (15 min)
 
-**Do:** Take turns. Stop after "Foote thought about the sky."
+**Do:** This text is harder than most, so read it twice. First take turns, looking back at the words to know, and stop after "Foote thought about the sky." After the end, your child rereads the paragraph about isotopes alone and tells it to you in three sentences.
 
-**Say:** "What would you conclude if you were Foote? What would you want to test next?"
+**Say:** "What would you conclude if you were Foote? What would you want to test next?" Later: "Her tubes had a weakness. Does that make her work useless?" "What do the isotopes tell us that Keeling's measurements couldn't?"
 
-**Your child:** Sees the link to the planet. When you get to the weakness in her experiment, ask, "Does that make her work useless? What did it do?"
+**Your child:** Sees the link to the planet. Her work wasn't useless: it raised the right question, and Tyndall's better instrument answered it. Keeling showed that the gas was increasing, and the isotopes show where it came from: air that is losing its share of carbon-13 is being filled with carbon from ancient plants.
 
 ### Step 3. Question: cross-examine a claim (9 min)
 
@@ -205,3 +205,4 @@ Blankets, car windows and winter coats are all about slowing down heat on its wa
 - How Do We Know the Build-Up of Carbon Dioxide Is Caused by Humans?, NOAA Climate.gov, https://www.climate.gov/news-features/climate-qa/how-do-we-know-build-carbon-dioxide-atmosphere-caused-humans
 - Happy 200th Birthday to Eunice Foote, NOAA Climate.gov, https://www.climate.gov/news-features/features/happy-200th-birthday-eunice-foote-hidden-climate-science-pioneer
 - Stratospheric Cooling and Vertical Fingerprinting, UCLA Newsroom, https://newsroom.ucla.edu/releases/stratospheric-cooling-vertical-fingerprinting
+- The Data: What 13C Tells Us, NOAA Global Monitoring Laboratory, https://gml.noaa.gov/ccgg/isotopes/c13tellsus.html

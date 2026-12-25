@@ -82,23 +82,23 @@ About 15 minutes.
 
 ### The Sea Under Detroit
 
-Under the streets of Detroit, under the houses and the car factories and the river, there is a second city that is made of salt.
+*Words to know: to evaporate is to turn from a liquid into a gas; to be concentrated is to be packed into a small space or a small amount of water; a mineral is a natural solid with its own chemical makeup; subduction is the sinking of one plate beneath another; to dissolve is to break up and mix into a liquid.*
 
-You get there by an elevator that drops about 1,100 feet. At the bottom are roads, wide enough for big trucks, that run between square pillars of rock. The walls glitter gray and white. There is no dripping water, and no weather. The mine covers more than two square miles. Miners cut away the salt in rooms and leave the pillars standing to hold up the roof.
+Beneath the streets of Detroit, beneath the houses, the car factories and the river, lies a second city, which is made of salt. An elevator descends about 1,100 feet to a network of roads, wide enough for large trucks, that run between square pillars of rock. The miners remove the salt in rooms and leave the pillars standing to support the roof. The mine extends under more than two square miles.
 
 How do you get that much salt? You need a sea, and you need to lose it.
 
-About 400 million years ago, the land that is now Michigan lay much nearer to the equator, and it was under warm, shallow water. The rock beneath it was slowly sinking, so it made a broad bowl. Around the rim, reefs grew up and almost cut the bowl off from the open ocean. The sun beat down. Water evaporated, and the salt stayed behind, just as it does in a saucer on a windowsill. The water grew saltier and saltier until it couldn't hold any more, and crystals began to fall to the bottom like snow. Now and then the ocean spilled over the rim and filled the bowl again, and the whole thing was repeated. Layer after layer, over a very long time, the salt piled up hundreds of feet thick.
+About 400 million years ago, the land that is now Michigan lay much closer to the equator and was covered by warm, shallow water. The rock beneath it was gradually sinking, which formed a broad basin, and reefs growing around the rim almost cut the basin off from the open ocean. In the hot, dry climate, water evaporated faster than it was replaced. Because salt does not evaporate, the water that remained became more and more concentrated, until it could hold no more and salt crystals began to settle on the bottom.
 
-Then other seas came, and mud and limy ooze were spread over the top. They hardened to rock, and that rock became a lid. If rain had been able to trickle down to the salt, it would have dissolved it long ago. The lid is why it's still there.
+One drying would not have been enough. Seawater is only about 3.5 percent salt by weight, so if a sea 1,000 feet deep evaporated completely, it would leave a crust only about 17 feet thick, and not all of that would be rock salt. Under parts of Michigan the salt is hundreds of feet thick. The most reasonable explanation is that the ocean spilled over the rim again and again, and that each time it delivered a new supply of salt. The rocks support this. As seawater evaporates, its minerals settle in a predictable order: first limestone, then gypsum, and finally, when only about a tenth of the water is left, rock salt. In the layers of an ancient basin, geologists can read how far each drying went before the sea returned.
 
-So here is a recipe for a salt mine. Take a shallow sea in a hot, dry place. Nearly close it off. Let it dry, over and over. Cover it quickly, and wait. If a place has missed any one of those steps, you can dig as deep as you please and never find salt.
+Forming the salt was only half of the process, because salt that is exposed to rain or to moving groundwater soon dissolves. In Michigan, later seas spread mud and limy sediment over it. These hardened into layers of rock that water could hardly penetrate, and so the deposit was preserved. A salt mine therefore requires a particular history: a shallow sea in a hot, dry climate, a basin that is nearly closed, repeated evaporation, and rapid burial. If any one of these conditions was missing, you could dig as deep as you please and never find a thick bed of salt.
 
-Every other resource has a recipe as well, and they are all different. The copper in the wires of your home was probably gathered by hot water around melted rock, deep under a chain of volcanoes. That is why Chile, which lies along a line where the seafloor is diving under South America, digs up almost a quarter of the world's copper. Detroit has no copper like that. It hasn't had the volcanoes. Chile couldn't have made Detroit's salt with a mountain range. Neither of them was lucky, exactly. They have had different histories.
+Other resources require entirely different histories. Much of the world's copper formed near volcanoes, in regions of subduction. As a plate sinks, water driven out of it causes the hot rock above to melt. The melted rock rises, and as it cools it releases hot, salty water that carries dissolved copper into thousands of narrow cracks, where the copper minerals are deposited. Copper that had been spread thinly through an enormous volume of rock is concentrated in a much smaller one. This is why Chile, which lies along a subduction zone, produces almost a quarter of the world's copper. Detroit has no copper of that kind, because it has not had that history. Neither place was simply lucky.
 
-That is why countries trade, and quite often why they have fought. The things that people want were handed out by oceans and volcanoes that knew nothing about borders.
+The distribution of resources has human consequences. People need materials that were put in place by oceans and volcanoes long before there were any borders, and this is one important reason why nations trade, and one reason why they have sometimes fought.
 
-The mine opened in 1910. At first the salt went mostly to food and to factories. In the 1980s the mine closed, and later it opened again. Today most of the salt goes on roads. On a freezing night in January, a truck goes through a neighborhood in Detroit and throws an old sea across the ice. By spring it has dissolved, and it runs down the drains and the rivers, on its way at last to the ocean.
+The Detroit mine opened in 1910. At first most of its salt went to food companies and factories; today most of it is spread on icy roads. On a freezing night in January, a truck scatters the remains of an ancient sea across a Detroit street. By spring the salt has dissolved, and it is moving through drains and rivers, back toward the ocean. Another deposit like it could form, but it would take far longer than people can wait. That is what it means to call a resource nonrenewable.
 
 ## Day 2: Read and explain
 
@@ -112,11 +112,11 @@ The mine opened in 1910. At first the salt went mostly to food and to factories.
 
 ### Step 2. Read: The Sea Under Detroit (14 min)
 
-**Do:** Take turns. Stop after "You need a sea, and you need to lose it."
+**Do:** This text is harder than most, so read it twice. First take turns, looking back at the words to know, and stop after "You need a sea, and you need to lose it." After the end, your child rereads the paragraph that begins "One drying would not have been enough" alone.
 
-**Say:** "Finish the recipe before we read on. What must happen to that sea?"
+**Say:** "Finish the recipe before we read on. What must happen to that sea?" Later: "What two pieces of evidence show that the sea came back again and again?" "In what way are the salt and the copper made alike, though their histories are so different?"
 
-**Your child:** Says that it dries up. "Once? How thick would the salt be if one shallow sea dried up once?" Only a thin crust. It had to be filled again and again.
+**Your child:** Says that it dries up. The evidence: one drying leaves far too little salt, and the minerals lie in a set order that starts again each time the sea returns. For the last one, help with "spread out" and "packed together": in both, water carried something that was spread thinly and left it packed in one place.
 
 ### Step 3. Map: which place has what? (9 min)
 
@@ -200,3 +200,4 @@ A cell phone holds dozens of different elements, from mines on several continent
 - Evaporites: Gypsum and Halite, Michigan State University Geography, https://project.geo.msu.edu/geogmich/evaporite.html
 - Inside Detroit's Salt Mines, CBS News Detroit, https://www.cbsnews.com/detroit/news/detroit-salt-mines
 - Conventional Petroleum (Oil) and Natural Gas, Maricopa Community Colleges, https://open.maricopa.edu/hazards/chapter/10-4-petroleum/
+- Evaporites, in Sedimentary Geology, SUNY Potsdam and LibreTexts, https://geo.libretexts.org/Courses/SUNY_Potsdam/Sedimentary_Geology:_Rocks_Environments_and_Stratigraphy/07:_Chemical_Biochemical_and_Other_Sedimentary_Rocks/7.01:_Evaporites

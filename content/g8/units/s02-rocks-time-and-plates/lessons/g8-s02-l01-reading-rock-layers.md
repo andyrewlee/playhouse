@@ -86,25 +86,23 @@ About 10 minutes.
 
 ### The Canal Digger's Secret
 
-In the 1790s, England was mad about canals. Factories needed coal, and a horse could pull far more in a boat than in a cart. So men with shovels were cutting long trenches across the countryside, and a young surveyor named William Smith was hired to say where one of them should go.
+*Words to know: a surveyor measures land before something is built on it; strata are layers of rock; a sequence is a fixed order; an excavation is a hole or trench that has been dug; to decay, for an atom, means to change into a different kind of atom.*
 
-It was muddy work, and Smith loved it. Down in the cuts and in the coal mines near Bath, he could see something hidden from everybody walking around on top. The ground was made of layers. They lay on each other like slices of bread and butter, all tilting gently the same way. Mile after mile, the layers came in the same order.
+In the 1790s, Britain was digging canals at a furious rate. Its factories depended on coal, and a horse could pull a far heavier load in a boat than in a cart. A young surveyor named William Smith was hired to help decide where one of these canals, in the southwest of England, should run.
 
-But there was a problem. Many layers looked alike. A gray clay here and a gray clay there might be the same one, or they might be hundreds of feet apart. How could he tell?
+The excavations gave Smith a view that was hidden from everyone walking about on the surface. In the fresh cuts, and in the coal mines near Bath, he could see that the ground was built of strata, stacked like slices of bread and butter and all tilting gently in the same direction. Wherever he went, the strata appeared in the same sequence.
 
-The answer was in his pockets. Smith collected fossils, as many people did, to show off in cabinets. Others sorted theirs by how pretty they were. Smith wrote down which layer each one came from. Slowly he saw it. Each layer had its own set of fossils, and the sets always came in the same order. Two clays might look like twins, but if the shells inside them were different, they were different clays. The fossils were like page numbers.
+There was, however, a serious difficulty. Many of the layers were almost identical. A gray clay in one valley and a gray clay in the next might be parts of a single layer, or they might be separated by hundreds of feet of rock and by millions of years. How could he tell?
 
-This was a powerful secret. A landowner might spend a fortune digging for coal. Smith could look at a handful of shells from the bottom of the hole and say whether coal might lie below, or whether they had already passed it.
+The answer was in the fossils. Plenty of people in Smith's time collected them, but most arranged them by shape or beauty, as decorations for a cabinet. Smith recorded something that other collectors usually ignored: the exact layer from which each fossil had come. Gradually a pattern emerged. Each layer contained its own characteristic group of fossils, and those groups always followed one another in the same order. Two clays that looked like twins could therefore be distinguished by the shells inside them. The fossils worked like page numbers in a book whose pages had been scattered across the country.
 
-He decided to draw a map of all of it, on his own. For years he traveled thousands of miles a year, by coach and on foot, asking about wells and quarries and picking up stones. In 1815 he published it: a map of the rocks of England, Wales and part of Scotland, more than eight feet tall, with each kind of rock painted in its own color. No one had ever mapped so large an area in such detail.
+This knowledge was valuable. A landowner could waste a fortune digging for coal in the wrong place. By examining a handful of shells from the bottom of the shaft, Smith could judge whether the coal layers might still lie below, or whether the diggers were already beneath them and would never find any.
 
-It did not make him rich. Smith had little schooling and few grand friends, and the new Geological Society of London didn't want him as a member. Its president brought out a rival map that sold for less. Smith's debts grew. In the summer of 1819 he was locked up in a debtors' prison for about eleven weeks. When he came out, he had lost his home as well.
+Smith resolved to map the rocks of the whole country, and he did it largely alone, traveling thousands of miles a year by coach and on foot. The map he published in 1815 covered England, Wales and part of Scotland. It was more than eight feet tall, with each kind of rock shown in its own color, and nobody had ever mapped so large an area in such detail. It did not make him rich. The Geological Society of London, whose members were mostly wealthy gentlemen, did not invite him to join, and its president produced a rival map that sold for less. In 1819 Smith's debts put him in prison for about eleven weeks. Recognition came slowly, as other geologists tested his method and found it reliable. In 1831 the same society awarded him its first Wollaston Medal, and its president called him the father of English geology.
 
-He went north and found work, and time was on his side. More and more people were using his method, and it kept being right. In 1831 the same Geological Society gave him its first Wollaston Medal, its highest honor. Its president called him the father of English geology.
+Smith's method had one important limitation. It established relative age, meaning which layer was older, but not absolute age, meaning how many years old a layer was. That became possible only after radioactivity was discovered, near the end of the century. Certain atoms, such as uranium, decay into other atoms at a steady, known rate. When a crystal called zircon forms in melted rock, it takes in some uranium but almost no lead. Uranium decays, step by step, into lead. The lead found in a zircon today must therefore have come from uranium that was once there, and the more lead there is compared with uranium, the older the crystal.
 
-Smith could put the layers in order, but he couldn't say how old they were. Nobody could. That had to wait for the discovery of radioactivity, near the end of the century. Then scientists learned to read the slow clocks in rocks, and numbers could be written next to the layers for the first time. The order that Smith and others had worked out from shells stayed the same. The clocks agreed with it.
-
-Today the numbers go back a very long way. The oldest pieces of Earth that anyone has found are tiny crystals called zircons, from Western Australia. They are about 4.4 billion years old. You could fit hundreds of them on a fingernail.
+Zircons found in Western Australia, small enough for hundreds to fit on a fingernail, have been dated in this way to about 4.4 billion years, which makes them the oldest known pieces of Earth. When geologists dated crystals from layers of ash lying among the fossil layers, the numbers increased downward, just as Smith's order required. Two independent kinds of evidence, shells and atoms, told the same story.
 
 ## Day 2: Read and explain
 
@@ -118,11 +116,11 @@ Today the numbers go back a very long way. The oldest pieces of Earth that anyon
 
 ### Step 2. Read: The Canal Digger's Secret (15 min)
 
-**Do:** Take turns. Stop after "How could he tell?"
+**Do:** This text is harder than most, so read it twice. First take turns, looking back at the words to know, and stop after "How could he tell?" After the end, your child rereads the paragraph about zircons alone and explains it with their own drawing.
 
-**Say:** "You solved this yesterday with three strips of paper. What would you tell him?"
+**Say:** "You solved this yesterday with three strips of paper. What would you tell him?" Later: "Why does it matter that a new zircon has almost no lead in it?" "What could Smith's method never tell him?"
 
-**Your child:** Should say to look at what's in the layers. Let them feel clever. It took Smith years.
+**Your child:** Should say to look at what's in the layers. Let them feel clever: it took Smith years. On zircon: if lead had been there from the start, you couldn't tell how much came from uranium, so you couldn't read the clock. Smith could tell which layer was older, but never by how many years.
 
 ### Step 3. Sort: order or date? (7 min)
 
@@ -206,3 +204,4 @@ Layers are everywhere: paint on an old door, posters on a wall, snow after three
 - William Smith (1769-1839), University of California Museum of Paleontology, https://ucmp.berkeley.edu/history/smith.html
 - Age of the Earth, US Geological Survey, https://pubs.usgs.gov/gip/geotime/age.html
 - Fossils and Rocks, in Geologic Time, US Geological Survey, https://pubs.usgs.gov/gip/geotime/fossils.html
+- Oldest Bit of Crust Firms Up Idea of a Cool Early Earth, University of Wisconsin-Madison, https://ls.wisc.edu/news/oldest-bit-of-crust-firms-up-idea-of-a-cool-early-earth

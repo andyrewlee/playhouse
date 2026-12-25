@@ -97,25 +97,23 @@ About 10 minutes.
 
 ### The Planet Found with a Pen
 
-In 1781, William Herschel found a new planet with a telescope he had built himself. It was Uranus, the first planet discovered since ancient times. Astronomers were delighted. They used Isaac Newton's law of gravity to work out its path, counting the pull of the sun and the smaller tugs of Jupiter and Saturn. Then they sat back to watch Uranus follow the line they had drawn for it.
+*Words to know: a perturbation is a small change in an orbit, caused by the pull of something else; a discrepancy is a gap between what was expected and what was seen; a hypothesis is an explanation that can be tested; inferred means worked out from evidence.*
 
-It wouldn't. Year after year, the planet drifted a little away from its place in the tables. The error was tiny, too small to notice without a telescope. But it was real, and it grew.
+In 1781 William Herschel, using a telescope he had built himself, identified Uranus, the first planet discovered since ancient times. Astronomers immediately set out to calculate its orbit. Their tool was Isaac Newton's law of gravity, which says that every mass attracts every other mass, and that the attraction weakens quickly with distance: at twice the distance it is only one quarter as strong. They included the enormous pull of the sun and the much smaller perturbations caused by Jupiter and Saturn. Then they compared their predictions with the sky.
 
-What do you do when a planet breaks the rules? There were two choices. Perhaps Newton's law was a bit wrong so far from the sun. Or perhaps the law was fine, and something that nobody had seen was pulling on Uranus.
+The planet refused to cooperate. Year after year, Uranus drifted slightly away from the position in the tables. The discrepancy was far too small to notice without a telescope, but it was real, and it grew.
 
-In France, a mathematician named Urbain Le Verrier took the second idea seriously. He worked the problem backward. Usually you know where a planet is and work out its pull on others. Le Verrier knew the pull, or at least what it had done to Uranus, and he tried to work out where the planet must be. In England, John Couch Adams was busy with the same puzzle. Neither had a computer. It took months of calculation by hand.
+What should scientists do when an observation contradicts a prediction? There were two possibilities. Perhaps Newton's law, which had been tested mostly on nearer objects, was not quite accurate so far from the sun. Or perhaps the law was fine, and something that nobody had seen was pulling on Uranus.
 
-At the end of August 1846, Le Verrier announced a position in the sky. Then he wrote to Johann Galle, an astronomer at the Berlin Observatory, and asked him to look there.
+In France, the mathematician Urbain Le Verrier pursued the second hypothesis. Ordinarily an astronomer starts with the position of a planet and calculates its effect on its neighbors. Le Verrier had to reason in the opposite direction, beginning with the effect and working backward to the position of an unknown cause. In England, John Couch Adams was independently attacking the same problem. Because they had no computers, the calculations took months of work by hand.
 
-The letter reached Galle on September 23. He pointed the telescope that same night. With him was a student, Heinrich d'Arrest. At first they looked for something with a round disk, and saw nothing special. So they fetched a new star map of that part of the sky. One of them looked through the telescope and called out the stars, and the other checked them against the map. Before long they came to a point of light that was not on the map at all.
+At the end of August 1846, Le Verrier announced where the unseen planet ought to be, and he then wrote to Johann Galle, an astronomer at the Berlin Observatory, to ask him to look there. The letter arrived on September 23, and Galle pointed the telescope that same night. With him was a student, Heinrich d'Arrest. When they failed to find an object with a visible disk, they turned to a newly made star map. One of them described each star in the telescope while the other checked it against the map, until they came to a point of light that the map did not contain.
 
-It was the eighth planet, Neptune. It was within one degree of the place where Le Verrier had said it would be. One degree is about the width of your little finger held out at arm's length.
+It was Neptune, the eighth planet, and it lay within one degree of the predicted position. One degree is roughly the width of your little finger held at arm's length. A world 30 times as far from the sun as Earth had been located by its gravitational influence on another planet, before anyone had recognized it through a telescope.
 
-Think about what had happened. Someone had found a world 30 times as far from the sun as we are, without leaving his desk, because of what its gravity did to a different planet. A law that had been worked out from falling things and the moon turned out to work at the edge of the solar system too.
+The success was so impressive that Le Verrier tried the same method again. Mercury's orbit also shows a tiny discrepancy, and in 1859 he suggested that another unseen planet, even closer to the sun, was responsible. Astronomers searched for it for decades and found nothing, because it does not exist. This time the other possibility was the right one: very near the sun, where gravity is strongest, Newton's law really is slightly inaccurate. Albert Einstein's new theory of gravity accounted for Mercury's motion in 1915. The same kind of evidence had led to two opposite conclusions, and only further observation could decide between them.
 
-It works much farther out than that. The sun is one of more than 100 billion stars that travel together in a great, flat, turning disk called the Milky Way. Gravity holds the whole thing together. Our sun is on a path around the middle of it, and takes about 230 million years to go around once. The last time we were in this part of the circle, the first dinosaurs were walking around.
-
-Astronomers still use Le Verrier's trick. When they see something move in a way that it shouldn't, they ask what is pulling on it. Stars near the middle of our galaxy whirl around a spot where no star can be seen, and that is how we know that a black hole is there. Whole galaxies turn so fast that the stars we can see don't have enough gravity to hold them together. Something else must be adding to the pull. It has been given a name, dark matter. Nobody yet knows what it is.
+Astronomers still reason as Le Verrier did. On the largest scale, gravity holds together the Milky Way, a rotating disk of more than 100 billion stars, in which our sun needs about 230 million years to complete a single orbit. Near its center, stars race around a location where no star is visible, and from their motion astronomers have inferred that a black hole is there. The outer parts of whole galaxies also rotate so quickly that the matter we can see could not supply enough gravity to hold them. Most astronomers conclude that there is additional, invisible matter, which they call dark matter, although a few have asked whether the law of gravity itself needs another correction. Nobody yet knows what dark matter is. Is it another Neptune, or another Mercury?
 
 ## Day 2: Read and explain
 
@@ -129,11 +127,11 @@ Astronomers still use Le Verrier's trick. When they see something move in a way 
 
 ### Step 2. Read: The Planet Found with a Pen (16 min)
 
-**Do:** Take turns reading. Stop after "Or perhaps the law was fine, and something that nobody had seen was pulling on Uranus."
+**Do:** This text is harder than most, so read it twice. First take turns, looking back at the words to know, and stop after "Or perhaps the law was fine, and something that nobody had seen was pulling on Uranus." After the end, your child rereads the Mercury paragraph alone and tells you what it says.
 
-**Say:** "Which would you bet on, and how would you test it?"
+**Say:** "Which would you bet on, and how would you test it?" Later: "Le Verrier used the same reasoning on Mercury. Why did it fail there? Was it bad science?" "What does the last line of the text mean?"
 
-**Your child:** Either is reasonable, and scientists did argue about both. Ask, "If you're right, what should somebody be able to find?"
+**Your child:** Either bet is reasonable, and scientists did argue about both. On Mercury: there was no hidden planet, because the law itself was slightly off so near the sun. It wasn't bad science, since the idea could be tested and people tested it. The last line asks whether dark matter is something unseen, like Neptune, or a sign that the law needs fixing, as with Mercury.
 
 ### Step 3. Connect: the same rule, three sizes (8 min)
 
@@ -161,10 +159,10 @@ No notes for the first try. The marble and plate can come out again for checking
 4. Saturn is about 1,430 million kilometers from the sun. Use what you know about the planets' speeds: does it move faster or slower than Earth, and why?
 5. An astronaut lets go of a wrench on the space station and it floats. Tessa says, "That's because there is no gravity up there." Explain what is really going on.
 6. What would happen to the moon if Earth's gravity suddenly stopped? What would happen if the moon stopped moving sideways?
-7. How did people know that Neptune was there before anyone had recognized it?
+7. Le Verrier explained the odd motion of Uranus, and later of Mercury, with a planet nobody had seen. What evidence did he have each time? Why was he right only once?
 8. An astronomer sees a star going around and around a spot that looks empty. What could they conclude? What would you want to measure next?
 
-**Answer key:** 1. Sideways motion and the pull of gravity. 2. How much mass they have and how far apart they are. 3. A straight line, in the direction it was moving when it reached the gap. 4. Slower; it is farther out, where the sun's pull is weaker, so a slower speed is enough to stay in orbit. 5. Gravity there is almost as strong as on the ground. The wrench, the astronaut and the station are all falling around Earth together, so the wrench doesn't fall compared with the walls. 6. It would fly off in a straight line; it would fall to Earth. 7. Uranus wasn't following its predicted path, so something unseen had to be pulling on it, and the pull showed where to look. 8. Something with a lot of mass is there that gives off little or no light. They could measure how fast the star moves or how far it is from the spot, to work out the mass.
+**Answer key:** 1. Sideways motion and the pull of gravity. 2. How much mass they have and how far apart they are. 3. A straight line, in the direction it was moving when it reached the gap. 4. Slower; it is farther out, where the sun's pull is weaker, so a slower speed is enough to stay in orbit. 5. Gravity there is almost as strong as on the ground. The wrench, the astronaut and the station are all falling around Earth together, so the wrench doesn't fall compared with the walls. 6. It would fly off in a straight line; it would fall to Earth. 7. Each time, the planet wasn't quite where Newton's law said it should be. Neptune really was there, pulling on Uranus, and it was found close to the predicted place. Nobody found a planet near Mercury: so close to the sun, Newton's law itself is slightly off, and Einstein's theory explained the motion. 8. Something with a lot of mass is there that gives off little or no light. They could measure how fast the star moves or how far it is from the spot, to work out the mass.
 
 ## If your child needs more support
 
@@ -217,3 +215,4 @@ There are thousands of things in orbit right now, and your family uses some of t
 - 175 Years Ago: Astronomers Discover Neptune, the Eighth Planet, NASA, https://www.nasa.gov/history/175-years-ago-astronomers-discover-neptune-the-eighth-planet
 - Planetary Fact Sheet, NASA Goddard Space Flight Center, https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html
 - StarChild Question of the Month: Does the Sun Move Around the Milky Way?, NASA, https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question18.html
+- Solar System: Vulcan, JSTOR Daily, https://daily.jstor.org/solar-system-vulcan

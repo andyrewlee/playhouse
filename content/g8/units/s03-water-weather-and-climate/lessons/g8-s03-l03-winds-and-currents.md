@@ -80,21 +80,21 @@ About 10 minutes.
 
 ### Twenty-Eight Thousand Ducks
 
-In January 1992 a container ship was crossing the North Pacific on its way from Hong Kong to the state of Washington. A storm hit, and the ship rolled so hard that some of its containers went over the side. One of them burst open. Out into the waves came 28,800 bath toys: yellow ducks, blue turtles, green frogs and red beavers.
+*Words to know: an oceanographer is a scientist who studies the ocean; adrift means floating wherever the water goes; to deflect something is to turn it aside from its path; to converge is to come together from different directions; to accumulate is to pile up over time.*
 
-A cargo spill is not good news. But unlike most things that fall into the sea, these floated, and there were no holes in them to let in water. They would go wherever the ocean took them.
+In January 1992 a container ship crossing the North Pacific, from Hong Kong to the state of Washington, was caught in a violent storm. The ship rolled so steeply that several of its containers went overboard, and at least one of them burst open. It released 28,800 plastic bath toys into the ocean: yellow ducks, blue turtles, green frogs and red beavers. Because the toys had no holes to let in water, they did not sink. They would travel wherever the ocean carried them.
 
-Ten months later, a beachcomber near Sitka, Alaska, came across a few plastic animals on the sand. Then more turned up, and more. Word reached Curtis Ebbesmeyer, an oceanographer in Seattle. He was a scientist who studied currents, and he had an unusual way of doing it: he collected reports of lost things. When he and a colleague, James Ingraham, wanted to know how the ocean moved, they could set bottles adrift, a few hundred at a time. Perhaps one or two in a hundred would ever be found. Now chance had dropped nearly 29,000 of them in the water, at a known place, on a known day.
+About ten months later, beachcombers near Sitka, Alaska, began to find plastic animals on the sand. The reports reached Curtis Ebbesmeyer, an oceanographer in Seattle who studied currents partly by tracing lost objects. Scientists had long investigated currents by setting bottles adrift, but they could usually release only a few hundred at a time, and perhaps one or two in every hundred were ever recovered. Now an accident had released nearly 29,000 floating markers at a known place, on a known date.
 
-They asked people on the coast to write in. Soon they had reports of hundreds of toys along the shores of Alaska. Ingraham had built a computer model of the winds and currents of the North Pacific. They put in the date and the place of the spill, and let the model run. It agreed with the ducks. Then they used it to say where the toys would be seen next. Some did turn up in Washington State, as the model had said they would.
+Ebbesmeyer and his colleague James Ingraham asked people along the coast to report what they found, and they soon had records of hundreds of toys. Ingraham had developed a computer model of the winds and surface currents of the North Pacific. When the two men entered the date and position of the spill, the path that the model calculated closely matched the places where the toys had come ashore. It agreed with the ducks. They then used the model to predict where toys would appear next, and some did later reach Washington State, as it had said they would.
 
-What was carrying them? The simple answer is the wind. It pushes on the sea all the time, and it drags the top of the water along. But the water doesn't travel in the same direction as the wind. Earth is turning beneath it, so in the northern half of the world the moving water bends to the right. When it runs into a continent, it has to turn aside. Bend by bend, it is steered into a ring. The great ring of the North Pacific is called a gyre, and it turns clockwise. North of it is a smaller ring that turns the other way. Some of the ducks went around in that one, past Alaska and back again, like luggage that nobody has claimed.
+What force was carrying them? The simple answer is the wind, which drags the surface of the sea along with it. The complete answer is more surprising, because the water does not travel in the same direction as the wind. Earth is rotating beneath the moving water, and as a result, currents in the Northern Hemisphere are deflected to the right. Consider what this does to the North Pacific. Near the equator the trade winds blow toward the west, so the water they drag is deflected northward. Farther north the westerlies blow toward the east, so the water they drag is deflected southward. Between these two belts of wind, surface water converges and piles up in a broad, very low mound. Water that begins to flow down the sides of the mound is deflected in its turn, until it circles the mound instead of running straight down it. The continents turn it aside at the edges, and the result is an immense clockwise ring of current called a gyre.
 
-There are five great gyres in the oceans of the world. They are not garbage chutes, but floating things tend to drift in toward the quiet water in the middle, and so that is where our plastic gathers. The ducks were a cheerful warning of something that isn't cheerful. Whatever we drop in the ocean doesn't go away. It goes around.
+There are five great gyres in the world's oceans. North of the large Pacific gyre lies a smaller one that turns in the opposite direction, and some of the toys traveled around it, past Alaska and back again, like luggage that nobody had claimed. The large gyres have a more troubling effect. Because their surface water converges, floating plastic accumulates near the middle. What we drop in the ocean does not simply disappear.
 
-The gyres carry something else as well, and it matters far more than toys. It is heat. On the western side of each ocean, warm water streams away from the equator. The Gulf Stream does this in the Atlantic, running up the coast of the United States and out toward Europe. On the eastern side, cool water comes back, which is why the sea off California is cold even in August. Together with the winds, the currents take heat from the hot part of the planet and deliver it to the cold part. Without them, the tropics would be hotter than they are, and the north much colder.
+The gyres also transport something far more important than toys: heat. On the western side of each ocean, warm water flows away from the equator. In the Atlantic this current is the Gulf Stream, which runs along the coast of the United States and then out toward Europe. On the eastern side cool water returns, which explains why the sea off California remains cold even in August. Together, winds and currents move heat from the tropics, which receive the most sunlight, toward the poles, which receive the least. Without that transport, the tropics would be hotter than they are, and the far north would be considerably colder.
 
-So a lost box of toys turned out to be a message about the whole planet: how it is heated, and which way it turns. Somewhere out there, the sea may still be carrying a faded duck.
+A lost box of toys had therefore provided evidence about the planet as a whole. The path of each duck was the combined result of uneven heating, which drives the winds, and of Earth's rotation, which steers both the winds and the water.
 
 ## Day 2: Read and explain
 
@@ -108,11 +108,11 @@ So a lost box of toys turned out to be a message about the whole planet: how it 
 
 ### Step 2. Read: Twenty-Eight Thousand Ducks (15 min)
 
-**Do:** Take turns, with the world map open. Follow with a finger. Stop after "It agreed with the ducks."
+**Do:** This text is harder than most, so read it twice. First take turns, with the world map open and a finger on the route, and stop after "It agreed with the ducks." After the end, your child rereads the paragraph that begins "What force was carrying them?" alone, and sketches the two winds and the way each one's water turns.
 
-**Say:** "Why were the ducks so useful to a scientist? What did he know about them that he wouldn't know about other trash?"
+**Say:** "Why were the ducks so useful to a scientist? What did he know about them that he wouldn't know about other trash?" Later: "Show me on your sketch why water piles up in the middle." "Why does that also explain the floating plastic?"
 
-**Your child:** Should find it: where and when they started. "What's the problem with a bottle that has no note in it?"
+**Your child:** Should find that he knew where and when they started. On the sketch, water dragged by the trade winds turns north and water dragged by the westerlies turns south, so they meet in between. Floating things are carried in with the water and stay. If the arrows won't come right, stand behind an arrow, facing the way the wind blows, and turn right.
 
 ### Step 3. Map: draw the ring (9 min)
 
@@ -196,3 +196,4 @@ On a hot day at the beach, the breeze comes in off the water in the afternoon an
 - What Is a Gyre?, NOAA Ocean Service, https://oceanservice.noaa.gov/facts/gyre.html
 - Friendly Floatee Plastic Duck, Science Museum Group, https://collection.sciencemuseumgroup.org.uk/objects/co8063309/the-first-years-friendly-floatee-plastic-duck-1990-1992-toy
 - Rubber Duckies, Ocean, Johns Hopkins Magazine, https://hub.jhu.edu/magazine/2021/summer/rubber-duckies-ocean/
+- Divergence and Convergence, in The Oceans, The Open University, https://www.open.edu/openlearn/science-maths-technology/the-oceans/content-section-4.4
