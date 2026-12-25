@@ -51,6 +51,8 @@ Think out loud: "Both have four letters, but I'm listening, not looking. *Ship*.
 - **Losing a sound in a blend, so *frog* becomes *fog*.** Blends go by so fast that they feel like one sound. Say just the start, "fr", a few times and feel your mouth change, then add the rest.
 - **Reading *ship* as "s-hip".** They have learned one letter, one sound, and are sticking to it. Lay one finger across both letters: one finger, one sound.
 - **Mixing up short e and short i.** The two are made close together in the mouth, and in some accents *pen* and *pin* sound alike. Use *egg* and *itch* as anchors: "egg, bed" and "itch, bid". If they're the same in your own speech, don't worry. Just show your child how each word is spelled.
+- **Not knowing the word.** A child who has never heard *lid* or *vest* can't tell you its middle sound. If your child is still learning English, this will happen often. Point to the thing and name it before you ask, or use a word they do know. And some languages hardly ever put two consonants together, so *plant* may come out as "puh-lant". It isn't carelessness. Say it together, a little closer each time.
+- **Getting stuck on a sound they know, "f-f-frog".** If that happens in everyday talk too, it may be a stutter, and it has nothing to do with reading. A repeated sound still counts as one. Wait, look at them and not at the page, and let them finish. Tapping, pointing or saying it together with you are all good answers in this unit.
 
 ## What a good answer sounds like
 

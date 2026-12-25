@@ -98,7 +98,7 @@ Chad said, "We can come back with a big net!"
 
 ### Step 5. Read: Beth and Chad at the Pond (7 min)
 
-**Do:** Read the title together. Your child reads the story aloud with a finger under the words. Wait five seconds before helping with any word.
+**Do:** Read the title together. Your child reads the story aloud with a finger under the words. Wait five seconds before helping with any word. If your child can read a word but it gets stuck on the way out, don't say it for them. Wait, or read that line together, both voices at once.
 
 **Say:** "When you reach an end mark, take a little breath. How many sentences are in this line: The fish is red. It can swim fast?"
 

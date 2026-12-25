@@ -116,7 +116,7 @@ Write the steps for frog on paper, one sound per line: /f/, /r/, /o/, /g/. Then 
 ## Common mistakes and fixes
 
 - **Dropping the second consonant of a start blend (frog becomes fog).** The vowel pulls the ear forward and the /r/ gets swallowed. Blend the first two sounds alone, "fr", and have your child say "fr" three times before adding "og".
-- **Adding a little vowel between the consonants (fuh-rog).** This comes from saying sounds as "fuh" and "ruh". Hold your hand in front of your mouth: /f/ is only air. Model clean sounds and keep the two consonants close together.
+- **Adding a little vowel between the consonants (fuh-rog).** This comes from saying sounds as "fuh" and "ruh", or from speaking a language that seldom puts two consonants together. Hold your hand in front of your mouth: /f/ is only air. Model clean sounds and keep the two consonants close together.
 - **Saying the sounds back instead of blending.** Your child thinks the job is to repeat. Ask for the word in a sentence: "Tell Teddy, 'I see a...'"
 - **Losing a sound in an end blend (nest becomes ness or net).** Bump two fists together for the last two sounds, and ask, "How many fists did you hear after the vowel?"
 

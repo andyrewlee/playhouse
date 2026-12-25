@@ -47,7 +47,7 @@ Think out loud: "It's long, so I'll look for the vowels. There's u, there's i, a
 
 - **Pronouncing every letter: "cap-ee", "bo-at".** Up to now every letter has made a sound, and skipping one feels like cheating. Tell them the silent letter has a job, and the job is done quietly.
 - **Counting two beats in *cake* or *seat*.** They were told "one beat for each vowel" and counted letters. Say "vowel *sound*" every time, and let the chin settle it.
-- **Reading *jumped* as "jump-ed".** They see e and d, and say both. Read it both ways and ask which one people actually say. Their ear already knows.
+- **Reading *jumped* as "jump-ed".** They see e and d, and say both. Read it both ways and ask which one people actually say. Their ear already knows, unless English is new to them. Then just tell them, and say it together.
 
 ## What a good answer sounds like
 

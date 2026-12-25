@@ -94,7 +94,7 @@ The app game asks the same three questions with pictures. Before your child taps
 
 - Spend a day on first sounds only with the sock, then add last sounds, and save middle sounds for last.
 - Sit in front of a mirror together. Watch the lips close for /m/ and /p/, and open wide for /o/.
-- Keep the real thing on the table while you work on its word, so your child is never holding the word only in their head.
+- Keep the real thing on the table while you work on its word, so your child is never holding the word only in their head. If the word itself is new to them (lid, rug), name the thing and let them say it a few times first.
 
 ## If your child is ready for more
 

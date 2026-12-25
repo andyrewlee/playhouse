@@ -119,7 +119,7 @@ You are a robot that learns from examples. Your child shows you three examples a
 ## Common mistakes and fixes
 
 - **Leaving the ending off (jumped read as jump).** The child reads the word they know and stops. Point to the tail and ask, "What is at the end of this word?" Then reread the sentence so they hear the meaning change.
-- **Reading every -ed as /ed/, as in "jump-ed".** The child sees e and d and says both. Say both versions and ask, "Which one sounds like a real word?"
+- **Reading every -ed as /ed/, as in "jump-ed".** The child sees e and d and says both. Say both versions and ask, "Which one sounds like a real word?" A child who is new to English may not know yet. Tell them, and say it three times together: "jumped, jumped, jumped."
 - **Not finding the base word in a long word like resting.** The word looks brand new. Cover the ending first so only rest shows.
 - **Saying the wrong time (jumping for jumped).** The child reads the base and guesses a tail. Ask, "Is it happening now or already over?" and check the tail card.
 

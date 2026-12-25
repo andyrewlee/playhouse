@@ -102,7 +102,7 @@ The wind came back. Jade ran, and up went the red kite, past the treetops!
 
 **Say:** "Ready, set, read! Any card you're not sure of, skip it and come back."
 
-**Your child:** Usually stalls on of and there, or reads they as "then". Pull those cards out and read them together twice before the second round.
+**Your child:** Usually stalls on of and there, or reads they as "then". Pull those cards out and read them together twice before the second round. If a clock makes your child freeze or stumble over their words, leave it out: lay all eight cards face up, say a word, and let them grab it.
 
 ## Day 2: Practice
 
