@@ -14,16 +14,16 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 
 ## The check
 
-1. **Three ways to say a ratio (6.RP.A.1).** Put 4 red and 10 white beans on a plate. "Describe red to white three ways. Then give red to all the beans." **Answer:** 4:10, 4 to 10, for every 4 red there are 10 white (or for every 2 red there are 5 white); red to all is 4:14
+1. **Three ways to say a ratio (6.RP.A.1).** Put 4 red and 10 white beans on a plate. "Describe red to white three ways. Then give red to all the beans." **Answer:** 4:10, 4 to 10, for every 4 red there are 10 white (or for every 2 red there are 5 white); red to all is 4:14 (or 2:7)
 2. **A unit rate (6.RP.A.2).** "$75 buys 15 hamburgers. What is the unit rate? Say it with per." **Answer:** $5 per hamburger
 3. **Missing values in a table (6.RP.A.3.a).** "Oats to raisins is 3:2. How many cups of raisins go with 12 cups of oats? How many cups of oats go with 10 cups of raisins?" **Answer:** 8 cups of raisins; 15 cups of oats
-4. **The better buy (6.RP.A.3.b).** "A 6-pack of juice boxes costs $3.30 and a 10-pack costs $5.00. Which is the better buy?" **Answer:** The 10-pack: $0.50 per box, against $0.55
+4. **The better buy (6.RP.A.3.b).** "A 6-pack of juice boxes costs $3.30 and a 10-pack costs $5.00. Which is the better buy? Show me the unit prices." **Answer:** The 10-pack: $0.50 per box, against $0.55
 5. **Graph a ratio (6.RP.A.3.a).** "1 cup of juice for every 3 cups of water. Graph four points with juice on the x-axis. What do you notice? How much water for 2 1/2 cups of juice?" **Answer:** (1, 3), (2, 6), (3, 9), (4, 12) in a straight line through (0, 0); 7 1/2 cups of water
 6. **Order matters (6.RP.A.1).** "A shelter has 3 dogs for every 2 cats. Zoe writes cats to dogs as 3:2. Is Zoe right?" **Answer:** No. Cats to dogs is 2:3
 7. **Both unit rates (6.RP.A.2).** "3 cups of flour for every 4 cups of sugar. Tell me both unit rates." **Answer:** 3/4 cup of flour per cup of sugar; 4/3 = 1 1/3 cups of sugar per cup of flour
 8. **Work rate (6.RP.A.3.b).** "If 7 hours of work mows 4 lawns, how many lawns in 35 hours? At what rate?" **Answer:** 20 lawns; 4/7 of a lawn per hour (or 1 3/4 hours per lawn)
-9. **Compare with tables (6.RP.A.3.a).** "Lemonade A is 2 lemon to 3 water. Lemonade B is 3 lemon to 5 water. Which is more lemony?" **Answer:** A: with 15 cups of water, A uses 10 cups of lemon juice and B uses 9
-10. **Compare lines (6.RP.A.3.a).** Two lines from (0, 0), through (2, 6) and (2, 4); hours on x, miles on y. "Which walker is faster? What is each speed?" **Answer:** The line through (2, 6), the steeper one: 3 miles per hour against 2
+9. **Compare with tables (6.RP.A.3.a).** "Lemonade A is 2 lemon to 3 water. Lemonade B is 3 lemon to 5 water. Which is more lemony?" **Answer:** A: with 15 cups of water, A uses 10 cups of lemon juice and B uses 9 (or with 6 cups of lemon juice, A has 9 cups of water and B has 10)
+10. **Compare lines (6.RP.A.3.a).** Two lines from (0, 0), through (2, 6) and (2, 4); hours on x, miles on y. "Which walker is faster? How does the graph show it? What is each speed?" **Answer:** The line through (2, 6), the steeper one: 3 miles per hour against 2
 11. **Constant speed (6.RP.A.3.b).** "A car goes 165 miles in 3 hours at a constant speed. How far in 5 hours? How long for 220 miles?" **Answer:** 275 miles; 4 hours (55 miles per hour)
 12. **Two unit rates in use (6.RP.A.2).** "A hose fills a 12-gallon tub in 4 minutes. What are the two unit rates? How long for 30 gallons?" **Answer:** 3 gallons per minute and 1/3 minute per gallon; 10 minutes
 13. **Mixed: part to whole and a table (6.RP.A.1, 6.RP.A.3.a, MP2).** "Trail mix is 3 cups of peanuts for every 2 cups of raisins. What is raisins to the whole mix? How much of each is in 15 cups of mix?" **Answer:** 2:5; 9 cups of peanuts and 6 cups of raisins
@@ -35,7 +35,7 @@ Date: ____________
 
 | Item | Lesson | Answer | Got it, Almost or Not yet | Notes |
 | --- | --- | --- | --- | --- |
-| 1 | g6-m01-l01 | 4:10 three ways; 4:14 | | |
+| 1 | g6-m01-l01 | 4:10 three ways; 4:14 (or 2:7) | | |
 | 2 | g6-m01-l02 | $5 per hamburger | | |
 | 3 | g6-m01-l03 | 8 cups; 15 cups | | |
 | 4 | g6-m01-l05 | The 10-pack | | |

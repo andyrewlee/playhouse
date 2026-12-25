@@ -34,7 +34,7 @@
     {
       "id": "g6-l01-check-02",
       "prompt": "Say this twice and your child writes it: 'Lake Baikal which is the deepest lake in the world is in Russia.' Then ask: 'Why did you put commas there?'",
-      "lookFor": "Lake Baikal, which is the deepest lake in the world, is in Russia. There is only one Lake Baikal, so the which clause is extra information and gets a comma on each side.",
+      "lookFor": "Lake Baikal, which is the deepest lake in the world, is in Russia. There is only one Lake Baikal, so the which clause is extra information and gets a comma on each side. A pair of parentheses or dashes is also correct.",
       "ifNotYet": "Revisit g6-l01-l05. Play Sentence surgery with two sentences a day for about a week, doing the take-it-out test on each, then redo this standard's items on a new day.",
       "standards": [
         "L.6.2.a"
@@ -47,7 +47,7 @@
     {
       "id": "g6-l01-check-03",
       "prompt": "Write: 'When we got to the concert, you had to show your ticket twice. The tickets were printed on thick cardboard, so it was hard to fold.' Ask your child to find and fix the pronoun shifts.",
-      "lookFor": "we had to show our tickets twice (the paragraph starts with we); they were hard to fold (tickets is plural).",
+      "lookFor": "we had to show our tickets twice (the paragraph starts with we); they were hard to fold (tickets is plural). Using you and your all the way through the first sentence is also a correct fix.",
       "ifNotYet": "Revisit g6-l01-l03. Read one short paragraph a day for about a week, circling each pronoun and checking its person and number against its antecedent, then redo this standard's items on a new day.",
       "standards": [
         "L.6.1.c"
@@ -216,7 +216,7 @@
     {
       "id": "g6-l01-check-16",
       "prompt": "Write: 'If a hiker wants to camp here, you need a permit.' Ask: 'What is the shift? Fix it two different ways.'",
-      "lookFor": "The sentence starts with a hiker (third person) and switches to you (second person). Fixes such as If hikers want to camp here, they need a permit, and If you want to camp here, you need a permit.",
+      "lookFor": "The sentence starts with a hiker (third person) and switches to you (second person). Fixes such as If hikers want to camp here, they need a permit, and If you want to camp here, you need a permit. If a hiker wants to camp here, they need a permit (or he or she needs a permit) is also right.",
       "ifNotYet": "Revisit g6-l01-l03. Rewrite one shifting sentence a day for about a week, once in third person and once in second person, then redo this standard's items on a new day.",
       "standards": [
         "L.6.1.c"

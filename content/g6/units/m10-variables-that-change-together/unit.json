@@ -81,7 +81,7 @@
     {
       "id": "g6-m10-check-10",
       "prompt": "Draw a graph with the points (0, 3), (1, 4), (2, 5) and (3, 6) on a straight line. Say: 'Write a table, an equation and a story for this graph. Someone says its equation is y = 3x. What would you tell them?'",
-      "lookFor": "The table from the points, the equation y = x + 3 and a story where one quantity is always 3 more than the other. y = 3x is wrong: it gives 0 when x is 0, but the graph starts at (0, 3), and it gives 6 when x is 2, but the graph has 5.",
+      "lookFor": "The table from the points, the equation y = x + 3 and a story where one quantity is always 3 more than the other, such as 'A plant is 3 cm tall and grows 1 cm a week.' y = 3x is wrong: it gives 0 when x is 0, but the graph starts at (0, 3), and it gives 6 when x is 2, but the graph has 5.",
       "ifNotYet": "Revisit g6-m10-l05. Read the points into a table first, then test y = 3x row by row with checks and crosses. Practice one 'convince me' claim a day for a week, then ask again.",
       "standards": ["6.EE.C.9", "MP3"],
       "lessons": ["g6-m10-l05"]

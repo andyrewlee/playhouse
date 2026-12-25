@@ -173,7 +173,7 @@
     {
       "id": "g6-ready-18",
       "prompt": "'Write a number for each of these, and tell me what 0 means each time: 8 degrees below zero; a diver 25 feet below sea level; a $40 deposit into a bank account; a $15 withdrawal.'",
-      "lookFor": "−8 degrees, where 0 is zero degrees on the thermometer. −25 feet, where 0 is sea level. +40 (or 40) dollars and −15 dollars, where 0 means no change to the balance.",
+      "lookFor": "−8 degrees, where 0 is zero degrees on the thermometer (in Celsius, the point where water freezes). −25 feet, where 0 is sea level. +40 (or 40) dollars and −15 dollars, where 0 means no change to the balance.",
       "ifNotYet": "Go back to unit M06, lesson 1 (Positive and negative numbers in the world). Look at a thermometer, a weather report or an elevator panel with a basement floor, and say what 0 means there.",
       "standards": [
         "6.NS.C.5"
@@ -272,7 +272,7 @@
     {
       "id": "g6-ready-29",
       "prompt": "Write: 4x + 7y + 9. 'How many terms are there? What are the coefficients? Which term is a constant?' Then write 3(a + 5). 'Describe this with the words product, factor and sum.'",
-      "lookFor": "Three terms: 4x, 7y and 9. The coefficients are 4 and 7. 9 is the constant. 3(a + 5) is a product of two factors, 3 and (a + 5); (a + 5) is one quantity and also a sum of two terms.",
+      "lookFor": "Three terms: 4x, 7y and 9. The coefficients are 4 and 7. 9 is the constant. 3(a + 5) is a product of two factors, 3 and (a + 5); (a + 5) is one quantity and also a sum of two terms. A full answer sounds like 'It is a product. One factor is 3 and the other factor is the sum of a and 5.'",
       "ifNotYet": "Go back to unit M08, lesson 4 (Naming the parts of an expression). Draw a box around each term and a circle around each coefficient, and say the parts out loud.",
       "standards": [
         "6.EE.A.2.b"
@@ -290,7 +290,7 @@
     {
       "id": "g6-ready-31",
       "prompt": "'Write each of these another way: 3(2 + x) without parentheses; 24x + 18y as a number times a sum; y + y + y; 5a + 3 + 2a.'",
-      "lookFor": "6 + 3x. 6(4x + 3y). 3y. 7a + 3.",
+      "lookFor": "6 + 3x. 6(4x + 3y); 2(12x + 9y) and 3(8x + 6y) are right too. 3y. 7a + 3.",
       "ifNotYet": "Go back to unit M08, lesson 6 (Equivalent expressions). Model 3(2 + x) with 3 groups, each of 2 counters and one cup standing for x, then count the counters and the cups.",
       "standards": [
         "6.EE.A.3"
@@ -599,7 +599,7 @@
     {
       "id": "g6-ready-64",
       "prompt": "'What is a theme of The Hum? Which details show it?' Then: 'Summarize the story in 4 or 5 sentences, without giving your own opinion.'",
-      "lookFor": "A theme such as 'Understanding what you fear can turn fear into belonging' or 'You find where you belong by joining in,' shown by Wren's plan to stay away, the bees not stinging, Mrs. Whitcomb's 'There are bees everywhere. That's sort of the point,' and Wren asking for a veil. A short summary of the main events in order, in their own words, with no 'I liked' or 'the best part'.",
+      "lookFor": "A theme such as 'Understanding what you fear can turn fear into belonging' or 'You find where you belong by joining in,' shown by Wren's plan to stay away, the bees not stinging, Mrs. Whitcomb's 'There are bees everywhere' and 'That's sort of the point,' and Wren asking for a veil. A short summary of the main events in order, in their own words, with no 'I liked' or 'the best part'.",
       "ifNotYet": "Go back to unit R01, lesson 2 (Theme and an objective summary). After a story, write the summary on a card that only fits five sentences, and cross out any word that tells what you think rather than what happened.",
       "standards": [
         "RL.6.2"
@@ -671,7 +671,7 @@
     {
       "id": "g6-ready-72",
       "prompt": "'Use the article to tell me what brood and forager mean. Which one is explained right in a sentence?' Then: 'The article says workers fanning their wings work like a living air conditioner. What does that comparison help you understand?' Then: 'Why do you think the writer uses the word frightening for how a swarm looks, but gentle for how it acts?'",
-      "lookFor": "Brood: the young bees growing in the comb, explained in the sentence itself ('the young, which beekeepers call the brood'). Forager: a worker that flies out to gather nectar, pollen and water (in the text and the glossary). The bees cool the hive by moving air through it, the way an air conditioner does, except the machine is made of bees. Frightening shows how a swarm seems to people at first; gentle, a soft and calm word, tells what it is really like, so the contrast corrects the fear.",
+      "lookFor": "Brood: the young bees growing in the comb, explained in the sentence itself ('the young, which beekeepers call the brood'). Forager: a worker that flies out to gather nectar, pollen and water (in the text and the glossary). Saying that the forager sentence explains itself too is fine, since it goes on 'gathering nectar, pollen and water.' The bees cool the hive by moving air through it, the way an air conditioner does, except the machine is made of bees. Frightening shows how a swarm seems to people at first; gentle, a soft and calm word, tells what it is really like, so the contrast corrects the fear.",
       "ifNotYet": "Go back to unit R02, lesson 4 (Technical, figurative and connotative words). Keep a three-column list while reading science: technical words, comparisons, and words with strong feelings attached.",
       "standards": [
         "RI.6.4"
@@ -794,7 +794,7 @@
     {
       "id": "g6-ready-85",
       "prompt": "'The letter says the town pays about $1,800 each time it mows, or $18,000 a summer, and that mowing twice a year would save $14,400. Check the numbers. How many times a summer does the town mow? What would mowing twice cost? Is the claim about saving money supported?'",
-      "lookFor": "$18,000 ÷ $1,800 = 10 times, which matches 'ten times' in the first paragraph. Mowing twice would cost 2 × $1,800 = $3,600, and $18,000 − $3,600 = $14,400. The numbers fit together, so the claim is supported, though the reader is trusting the club's figure of $1,800 a mowing.",
+      "lookFor": "$18,000 ÷ $1,800 = 10 times, which matches 'ten times' in the first paragraph. Mowing twice would cost 2 × $1,800 = $3,600, and $18,000 − $3,600 = $14,400. The numbers fit together, so the claim is supported, though the reader is trusting the club's figure of $1,800 a mowing. Pointing out that mowing strips at the corners would cost a little extra counts too.",
       "ifNotYet": "Go back to unit R02, lesson 6 (Point of view, purpose and argument) and unit M01, lesson 5 (Unit price and constant speed). When a text gives numbers, work out the unit rate and check that the totals agree.",
       "standards": [
         "RI.6.8",
@@ -935,7 +935,7 @@
     },
     {
       "id": "g6-ready-100",
-      "prompt": "Sit beside your child at a computer or tablet with a keyboard. 'Type your colony piece, at least three pages, in this sitting.' Then add one suggestion as a comment, in a writing program on the device or in a shared document you set up yourself, and have your child answer it.",
+      "prompt": "Sit beside your child at a computer or tablet with a keyboard. 'Type your colony piece, at least three double-spaced pages (about 750 words), in this sitting.' Then add one suggestion as a comment, in a writing program on the device or in a shared document you set up yourself, and have your child answer it.",
       "lookFor": "Types at least three pages in one sitting and uses the program's tools (headings, a table or picture, spell check). Reads the comment and replies to it or revises.",
       "ifNotYet": "Go back to unit W02, lesson 6 (Typing three pages, publishing and writing with others online). Type for 15 minutes a few times a week (copying a favorite page is fine), and share one piece with a relative for comments.",
       "standards": [
@@ -1081,7 +1081,7 @@
     {
       "id": "g6-ready-116",
       "prompt": "Write: When beekeepers open a hive, you should move slowly, and they should never swat. We put on our veils because you never know when a bee will land on your face. The bees fanned their wings at the entrance, and it called the rest of the swarm inside. 'Something shifts in each sentence. Fix it.'",
-      "lookFor": "The first two shift in person (beekeepers, then you; we, then you), and the third shifts in number (bees, then it). Fixes: When beekeepers open a hive, they should move slowly and never swat. We put on our veils because we never know when a bee will land on our faces. The bees fanned their wings at the entrance, and they called the rest of the swarm inside.",
+      "lookFor": "The first two shift in person (beekeepers, then you; we, then you), and the third shifts in number (bees, then it). Fixes: When beekeepers open a hive, they should move slowly and never swat. We put on our veils because we never know when a bee will land on our faces. The bees fanned their wings at the entrance, and they called the rest of the swarm inside. Using you, or we, all the way through one of the first two sentences is right too.",
       "ifNotYet": "Go back to unit L01, lesson 3 (Pronoun shifts and vague pronouns). Circle every pronoun in a paragraph in one color and draw an arrow to the word it stands for, checking that each one matches in person and number.",
       "standards": [
         "L.6.1.c"
@@ -1266,8 +1266,8 @@
     },
     {
       "id": "g6-ready-136",
-      "prompt": "Read this aloud once while your child just listens: 'Mrs. Whitcomb weighed hive two on the first day of each month from May to September. It weighed 62, 71, 88, 95 and 84 pounds.' Then: 'Tell me what I said in your own words. What were the median and the mean weights? Why do you think the weight went up and then down?'",
-      "lookFor": "Retells the five weights and the months. Median 84 pounds (in order: 62, 71, 84, 88, 95). Mean 80 pounds (400 ÷ 5). The hive got heavier as the bees stored honey through the summer, and lighter by September, perhaps because fewer flowers were blooming and the bees ate some honey, or the beekeeper took some.",
+      "prompt": "Read this aloud once while your child just listens: 'Mrs. Whitcomb weighed hive two on the first day of each month from May to September. It weighed 62, 71, 88, 95 and 84 pounds.' Then: 'Tell me what I said in your own words.' Then say the five weights again slowly, so your child can write them down. 'What were the median and the mean weights? Why do you think the weight went up and then down?'",
+      "lookFor": "Retells the main point: the hive was weighed each month from May to September, and it got heavier until August, then lighter. Median 84 pounds (in order: 62, 71, 84, 88, 95). Mean 80 pounds (400 ÷ 5). The hive got heavier as the bees stored honey through the summer, and lighter by September, perhaps because fewer flowers were blooming and the bees ate some honey, or the beekeeper took some.",
       "ifNotYet": "Go back to unit W03, lesson 6 (Building a discussion and interpreting media) and unit M13, lesson 5 (Summarizing a data set). Say four or five numbers out loud for your child to jot down, then find the median and the mean together.",
       "standards": [
         "SL.6.2",

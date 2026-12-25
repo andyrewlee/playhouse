@@ -9,7 +9,7 @@
     {
       "id": "g6-w01-check-01",
       "prompt": "Say: 'Our topic is the school day. Tell me three statements about it: one fact, one preference and one claim worth arguing. Then, for your claim, plan an outline with three reasons in an order you can explain and one piece of evidence you could find for each. Then write the introduction.'",
-      "lookFor": "A fact anyone could check (such as the time school starts), a preference (such as liking math best) and a claim that is arguable, specific and supportable. An outline with each reason above its own planned evidence and an order your child can explain. An introduction with background, the claim and a preview that matches the outline.",
+      "lookFor": "A fact anyone could check (such as the time school starts), a preference (such as liking math best) and a claim that is arguable, specific and supportable (such as 'Our school should add a ten-minute outdoor break every morning'). An outline with each reason above its own planned evidence and an order your child can explain. An introduction with background, the claim and a preview that matches the outline.",
       "ifNotYet": "Revisit g6-w01-l01. Play Fact, Taste or Fight and Outline puzzle on most days this week. Then redo this standard's items on a new day.",
       "standards": ["W.6.1.a"],
       "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
@@ -44,7 +44,7 @@
     },
     {
       "id": "g6-w01-check-05",
-      "prompt": "Say these sentences and ask your child to fill each blank with because, therefore, for example or although, and to name each one's job: 'Our school should start a recycling program in the cafeteria ___ the cafeteria throws away about 200 plastic bottles a week.' 'Right now, every one of those bottles goes to the landfill. ___, recycling bins would keep hundreds of bottles a month out of the trash.' 'Students could help in many ways. ___, each homeroom could take a turn emptying the bins.' '___ the program would take some effort, the Green Club has already offered to run it.'",
+      "prompt": "Say these sentences and ask your child to fill each blank with because, therefore, for example or although, using each once, and to name each one's job: 'Our school should start a recycling program in the cafeteria ___ the cafeteria throws away about 200 plastic bottles a week.' 'Right now, every one of those bottles goes to the landfill. ___, recycling bins would keep hundreds of bottles a month out of the trash.' 'Students could help in many ways. ___, each homeroom could take a turn emptying the bins.' '___ the program would take some effort, the Green Club has already offered to run it.'",
       "lookFor": "because (a reason), Therefore (a result), For example (an example), Although (a doubt answered), in that order, with your child able to say that because and although start clauses.",
       "ifNotYet": "Revisit g6-w01-l03. Play Transition toss on most days this week. Then redo this standard's items on a new day.",
       "standards": ["W.6.1.c"],
@@ -81,7 +81,7 @@
     {
       "id": "g6-w01-check-09",
       "prompt": "Read aloud Ridgeview Middle School Should Start at 8:30 from lesson 2 without its last paragraph. Say: 'Write a new concluding section for Maya's argument.'",
-      "lookFor": "A concluding section that follows from Maya's argument: the claim in new words, all three reasons wrapped up (not enough sleep, later starts work, rested students learn better), a final thought or call to action, and no new reason, evidence or overblown promise.",
+      "lookFor": "A concluding section that follows from Maya's argument: the claim in new words, all three reasons wrapped up (not enough sleep, later starts work, rested students learn better), a final thought or call to action, and no new reason, evidence or overblown promise. For example: 'Students need more sleep than a 7:40 start allows, later start times have already given real students more sleep, and rested students learn better. For these reasons, the school board should move Ridgeview's first bell to 8:30 a.m.'",
       "ifNotYet": "Revisit g6-w01-l03. Play Conclusion swap with a short argument this week. Then redo this standard's items on a new day.",
       "standards": ["W.6.1.e"],
       "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
@@ -99,7 +99,7 @@
     {
       "id": "g6-w01-check-11",
       "prompt": "Read aloud Volcanoes: How Earth Builds Mountains of Fire from lesson 4 without its last paragraph. Say: 'Write a new concluding section for Lucia's report. No opinions and no new facts.'",
-      "lookFor": "A concluding section that touches all four sections (what a volcano is, the three kinds, gentle and explosive eruptions, effects), may say why the topic matters, and adds no new facts and no opinion.",
+      "lookFor": "A concluding section that touches all four sections (what a volcano is, the three kinds, gentle and explosive eruptions, effects), may say why the topic matters, and adds no new facts and no opinion. For example: 'From quiet rivers of lava to sudden blasts, volcanoes come in many forms. All of them are openings where melted rock escapes from inside Earth, but their shapes sort them into three main kinds, and the magma inside decides whether they erupt gently or explosively. Because eruptions can both destroy and build, understanding volcanoes matters to everyone who lives near one.'",
       "ifNotYet": "Revisit g6-w01-l06. Play Wrap it up with a nonfiction book this week. Then redo this standard's items on a new day.",
       "standards": ["W.6.2.f"],
       "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
@@ -126,7 +126,7 @@
     {
       "id": "g6-w01-check-14",
       "prompt": "Your child rereads the argument from item 12. Say: 'Finish it. Link your claim, reasons and evidence with at least four transitions, including one clause. Keep a formal style from the first sentence to the last, and end with a concluding section.'",
-      "lookFor": "At least four transitions that fit their relationships, one a clause starting with because, since, although or which; no slang, contractions, text-speak or exaggeration anywhere; and a concluding section that restates the claim in new words, wraps up the reasons and adds nothing new.",
+      "lookFor": "At least four transitions that fit their relationships, one a clause starting with a word such as because, since, although, while or if; no slang, contractions, text-speak or exaggeration anywhere; and a concluding section that restates the claim in new words, wraps up the reasons and adds nothing new.",
       "ifNotYet": "Revisit g6-w01-l03 and g6-w01-l07. Mark a star where ideas meet and write the job above it before choosing transitions, and read the piece aloud with the formal style checklist. Then redo these standards' items on a new day.",
       "standards": ["W.6.1.c", "W.6.1.d", "W.6.1.e"],
       "milestone": "Secure: 2 of 2 items for each standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
@@ -153,7 +153,7 @@
     {
       "id": "g6-w01-check-m1",
       "prompt": "Say these sentences about sleep: 'Our school should start at 8:30 a.m.' 'The American Academy of Sleep Medicine recommends 9 to 12 hours of sleep a night for children ages 6 to 12.' 'Melatonin is a chemical the body makes that helps people feel sleepy.' 'During sleep, the brain sorts and stores memories from the day.' 'Last week, I nearly fell asleep in first period twice.' Ask: 'Which sentences would you use in an argument for a later start, and which in an informative piece called How Sleep Works? Which could go in both, and how would each piece use it?'",
-      "lookFor": "Argument: the claim and the first period detail (as your child's own example for a reason). Informative piece: the melatonin definition and the memory fact. The sleep recommendation fits both: as evidence for a reason in the argument, and as information that teaches in the report. Watch for: does your child explain that the same fact proves a reason in one piece and teaches the reader in the other?",
+      "lookFor": "Argument: the claim and the first period detail (as your child's own example for a reason). Informative piece: the melatonin definition and the memory fact. The sleep recommendation fits both: as evidence for a reason in the argument, and as information that teaches in the report. The memory fact or the melatonin definition can also go in the argument if your child explains how it would support a reason, such as rested students learn better. Watch for: does your child explain that the same fact proves a reason in one piece and teaches the reader in the other?",
       "ifNotYet": "Revisit g6-w01-l02 and g6-w01-l05. Play Two ways to write it with one topic this week, sorting sentence cards into Argument and Informative before writing. Play this for about a week, then try the mixed item again on a new day.",
       "standards": ["W.6.1.b", "W.6.2.b"],
       "lessons": ["g6-w01-l02", "g6-w01-l05"]
@@ -161,7 +161,7 @@
     {
       "id": "g6-w01-check-m2",
       "prompt": "Say: 'Our topic is bike-share programs, where people rent a bicycle from a street station for a short ride. Write two conclusions: one for an argument that claims our town should start a bike-share because it would give people a cheap way to get around, cut traffic downtown and help people stay active; and one for an informative piece with the sections What a Bike-Share Is, How Riders Rent and Return Bikes, and Bike-Shares in Different Cities.'",
-      "lookFor": "The argument conclusion restates the claim in new words, wraps up the three reasons and often ends with a call to action. The informative conclusion touches all three sections and says why the topic matters, with no opinion. Neither adds anything new. Watch for: can your child explain how the two endings do different jobs?",
+      "lookFor": "The argument conclusion restates the claim in new words, wraps up the three reasons and often ends with a call to action. The informative conclusion touches all three sections and says why the topic matters, with no opinion. Neither adds anything new. For example, argument: 'A bike-share would give people a low-cost way to travel, ease traffic downtown and help residents stay active. Our town should start one this year.' Informative: 'Bike-shares let people borrow a bicycle for a short ride. From renting and returning a bike to the way each city runs its program, the details differ, but the purpose is the same. They matter because they give people one more way to make a short trip.' Watch for: can your child explain how the two endings do different jobs?",
       "ifNotYet": "Revisit g6-w01-l03 and g6-w01-l06. Read Theo's and Rosa's conclusions side by side, then play Two ways to write it. Play this for about a week, then try the mixed item again on a new day.",
       "standards": ["W.6.1.e", "W.6.2.f"],
       "lessons": ["g6-w01-l03", "g6-w01-l06"]

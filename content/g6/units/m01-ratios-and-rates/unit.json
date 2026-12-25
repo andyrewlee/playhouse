@@ -9,7 +9,7 @@
     {
       "id": "g6-m01-check-01",
       "prompt": "Put 4 red beans and 10 white beans on a plate. Say: 'Describe how the red beans compare to the white beans with a ratio, three ways. Then give me the ratio of red beans to all the beans.'",
-      "lookFor": "4:10, 4 to 10, and 'for every 4 red beans there are 10 white beans' (or 'for every 2 red beans there are 5 white beans'). Red beans to all the beans is 4:14.",
+      "lookFor": "4:10, 4 to 10, and 'for every 4 red beans there are 10 white beans' (or 'for every 2 red beans there are 5 white beans'). Red beans to all the beans is 4:14 (or 2:7).",
       "ifNotYet": "Revisit g6-m01-l01. Play Bean Ratio Grab from that lesson a few times a week, always saying the color names before the numbers, then ask again on a new day.",
       "standards": ["6.RP.A.1", "MP2"],
       "lessons": ["g6-m01-l01"]
@@ -17,7 +17,7 @@
     {
       "id": "g6-m01-check-02",
       "prompt": "Say: '$75 buys 15 hamburgers. What is the unit rate? Say it in a sentence with per.'",
-      "lookFor": "'$5 per hamburger.' 75 ÷ 15 = 5. Your child names both units, dollars and hamburgers.",
+      "lookFor": "'$5 per hamburger.' 75 ÷ 15 = 5. Your child names both units, dollars and hamburgers. '1/5 of a hamburger per dollar' is a true unit rate too; count it, then ask 'And what does one hamburger cost?'",
       "ifNotYet": "Revisit g6-m01-l02. Ask 'How many dollars for 1 hamburger?' and write the ratio with its units before dividing. Do one price story a day for a week, then ask again.",
       "standards": ["6.RP.A.2", "MP6"],
       "lessons": ["g6-m01-l02"]
@@ -73,7 +73,7 @@
     {
       "id": "g6-m01-check-09",
       "prompt": "Say: 'Lemonade A is 2 cups of lemon juice to 3 cups of water. Lemonade B is 3 cups of lemon juice to 5 cups of water. Which is more lemony? Show it with tables.'",
-      "lookFor": "Lemonade A. With 15 cups of water, A uses 10 cups of lemon juice and B uses 9. Your child builds both tables to a matching amount before comparing.",
+      "lookFor": "Lemonade A. With 15 cups of water, A uses 10 cups of lemon juice and B uses 9. Or with 6 cups of lemon juice, A has 9 cups of water and B has 10. Your child builds both tables to a matching amount before comparing.",
       "ifNotYet": "Revisit g6-m01-l03. Build both tables side by side and circle the water amount they share. Play Taste Test Showdown for a week, then ask again.",
       "standards": ["6.RP.A.3.a", "MP7"],
       "lessons": ["g6-m01-l03"]

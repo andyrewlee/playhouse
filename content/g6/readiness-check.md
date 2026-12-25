@@ -61,7 +61,7 @@ These are written for this check, so you don't need any other books. The town of
 
 ### The Hum
 
-*Your child reads this story (items 60 to 66, 68, 80, 81, 83, 86 and 139, and it comes up again in items 103 and 113). Chapter 1 is 327 words long and chapter 2 is 398.*
+*Your child reads this story (items 60 to 66, 68, 80, 81, 83, 86 and 139, and it comes up again in items 103 and 113). Chapter 1 is 327 words long and chapter 2 is 400.*
 
 #### Chapter 1: The Fortresses
 

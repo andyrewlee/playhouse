@@ -58,7 +58,7 @@
     {
       "id": "g6-s02-check-04",
       "prompt": "Write: 2 CO + O2 → 1 CO2. Say: 'Someone modeled this. Count the atoms on each side. What did they get wrong, and how would you fix it?'",
-      "lookFor": "Before: 2 carbons and 4 oxygens. After: 1 carbon and 2 oxygens. It should be 2 CO2.",
+      "lookFor": "Before: 2 carbons and 4 oxygens. After: 1 carbon and 2 oxygens. It should be 2 CO2. Changing the formula, to C2O4 for example, isn't a fix: you add whole molecules and never change the little numbers.",
       "ifNotYet": "Revisit g6-s02-l02. Build both sides from dough on a tray and use up every ball. Do one card from Atom Accountant a day.",
       "standards": [
         "MS-PS1-5"

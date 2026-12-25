@@ -106,7 +106,7 @@
     {
       "id": "g6-s01-check-08",
       "prompt": "Draw a circle with 6 big dots spread out for 'hot water', and one with 6 tiny dots squeezed together for 'cold water'. Say: 'Someone drew these. What did they get right, and what would you fix?'",
-      "lookFor": "Right: hot particles tend to spread out a little. Fix: the dots should be the same size, liquid particles should nearly touch in both, and the hot ones need to show faster motion.",
+      "lookFor": "Right: hot particles tend to spread out a little (using the same number of dots is right too). Fix: the dots should be the same size, liquid particles should nearly touch in both, and the hot ones need to show faster motion.",
       "ifNotYet": "Revisit g6-s01-l02. Trace one bean for every dot, and draw the same ten particles cold, warm and hot, changing only the motion lines and the gaps.",
       "standards": [
         "MS-PS1-4"

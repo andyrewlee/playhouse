@@ -33,7 +33,7 @@
     {
       "id": "g6-m03-check-04",
       "prompt": "Write (7/10) ÷ (2/5). Say: 'Estimate first. Then solve it with the reciprocal and check with multiplication.'",
-      "lookFor": "More than 1. (7/10) × (5/2) = 35/20 = 7/4 = 1 3/4. Check: (7/4) × (2/5) = 14/20 = 7/10.",
+      "lookFor": "The estimate is more than 1 ('about 1 1/2' and 'about 2' are both fine). (7/10) × (5/2) = 35/20 = 7/4 = 1 3/4. Check: (7/4) × (2/5) = 14/20 = 7/10.",
       "ifNotYet": "Revisit g6-m03-l04. Circle the divisor before inverting it, and say the estimate out loud before every problem. Play Reciprocal Memory from that lesson for a week, then ask again.",
       "standards": ["6.NS.A.1", "MP8"],
       "lessons": ["g6-m03-l04"]
@@ -73,7 +73,7 @@
     {
       "id": "g6-m03-check-09",
       "prompt": "Say: 'Lee says (3/8) ÷ (3/4) = 2. Is Lee right? Explain, and find the right answer.'",
-      "lookFor": "No. 3/8 is less than 3/4, so the answer must be less than 1. Lee inverted the dividend. (3/8) × (4/3) = 12/24 = 1/2.",
+      "lookFor": "No. 3/8 is less than 3/4, so the answer must be less than 1. Lee inverted the dividend (flipped the 3/8, not the 3/4). (3/8) × (4/3) = 12/24 = 1/2.",
       "ifNotYet": "Revisit g6-m03-l04. Before every division, write 'more or less than 1?' and circle the divisor. Find one planted mistake a day for a week, then ask again.",
       "standards": ["6.NS.A.1", "MP8"],
       "lessons": ["g6-m03-l04"]
@@ -98,7 +98,7 @@
       "id": "g6-m03-check-m2",
       "prompt": "Write (3/4) ÷ (1/2). Say: 'Write two stories for this division: one that asks how many groups fit, and one that asks for a whole when you know a part. Solve both and say each answer with its unit.'",
       "lookFor": "Both answers are 3/2 = 1 1/2. For example: 'How many 1/2-cup scoops are in 3/4 cup?' (1 1/2 scoops) and '3/4 mile is 1/2 of a trail. How long is the trail?' (1 1/2 miles). Does your child write two stories with different meanings and give each answer the right unit?",
-      "ifNotYet": "Revisit g6-m03-l03 and g6-m03-l05. For a week, take one division a day and write both kinds of story for it, using the frames 'How many ___ of ___ are in ___?' and '___ is ___ of what?' Then try the item again.",
+      "ifNotYet": "Revisit g6-m03-l01, g6-m03-l03 and g6-m03-l05. For a week, take one division a day and write both kinds of story for it, using the frames 'How many ___ of ___ are in ___?' and '___ is ___ of what?' Then try the item again.",
       "standards": ["6.NS.A.1", "MP2", "MP1"],
       "lessons": ["g6-m03-l01", "g6-m03-l03", "g6-m03-l05"]
     }

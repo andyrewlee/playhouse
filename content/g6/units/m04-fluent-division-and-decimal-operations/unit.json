@@ -17,7 +17,7 @@
     {
       "id": "g6-m04-check-02",
       "prompt": "Say: 'Subtract 58.4 - 19.637. Estimate first, then check with addition.'",
-      "lookFor": "38.763, with 58.4 written as 58.400 and the decimal points lined up. The estimate is about 58 - 20 = 38, and 38.763 + 19.637 = 58.4.",
+      "lookFor": "38.763, with 58.4 written as 58.400 and the decimal points lined up. The estimate is about 58 - 20 = 38 (or 60 - 20 = 40), and 38.763 + 19.637 = 58.4.",
       "ifNotYet": "Revisit g6-m04-l03. Draw place-value columns on grid paper and write the placeholder zeros before subtracting. Do one problem a day for a week, then ask again.",
       "standards": ["6.NS.B.3"],
       "lessons": ["g6-m04-l03"]

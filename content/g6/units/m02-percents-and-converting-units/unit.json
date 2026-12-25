@@ -97,7 +97,7 @@
     {
       "id": "g6-m02-check-m2",
       "prompt": "Say: 'A hiker has walked 6 miles in 2 hours at a steady speed. That is 40% of the trail. How long is the whole trail, and how many hours will the whole hike take at the same speed?'",
-      "lookFor": "The trail is 15 miles (40% is 6, so 10% is 1.5 and 100% is 15). The speed is 6 miles ÷ 2 hours = 3 miles per hour, so 15 miles takes 15 ÷ 3 = 5 hours. Does your child find the whole first and keep the units right in the rate?",
+      "lookFor": "The trail is 15 miles (40% is 6, so 10% is 1.5 and 100% is 15). The speed is 6 miles ÷ 2 hours = 3 miles per hour, so 15 miles takes 15 ÷ 3 = 5 hours. Or 2 hours is 40% of the time, so the whole hike is 5 hours. Does your child find the whole first and keep the units right in the rate?",
       "ifNotYet": "Revisit g6-m02-l03 and g6-m02-l05. For a week, do one trip problem a day: find the whole from a part, then use a rate with its units. Then try the item again.",
       "standards": ["6.RP.A.3.c", "6.RP.A.3.d"],
       "lessons": ["g6-m02-l03", "g6-m02-l05"]

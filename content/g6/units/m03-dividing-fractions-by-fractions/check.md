@@ -15,14 +15,14 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 ## The check
 
 1. **What the division asks (6.NS.A.1, MP4).** "What question does 3 ÷ (3/4) ask? Answer it with a number line and check with multiplication." **Answer:** How many 3/4s fit in 3? 4; 4 × (3/4) = 3
-2. **Whole from a part (6.NS.A.1, MP2).** "1/2 liter of water fills 3/4 of a bottle. How much does the whole bottle hold?" **Answer:** (1/2) ÷ (3/4) = 2/3 liter
+2. **Whole from a part (6.NS.A.1, MP2).** "1/2 liter of water fills 3/4 of a bottle. How much does the whole bottle hold? Draw a tape diagram." **Answer:** (1/2) ÷ (3/4) = 2/3 liter
 3. **Common denominator (6.NS.A.1, MP7).** "Find (2/3) ÷ (3/4) with a common denominator. What does the answer mean?" **Answer:** (8/12) ÷ (9/12) = 8/9, so 8/9 of a group fits
 4. **Reciprocal (6.NS.A.1, MP8).** "Estimate, then solve (7/10) ÷ (2/5) with the reciprocal and check." **Answer:** More than 1; 7/4 = 1 3/4; (7/4) × (2/5) = 7/10
-5. **Servings (6.NS.A.1, MP1).** "How many 3/4-cup servings are in 2/3 cup of yogurt?" **Answer:** (2/3) ÷ (3/4) = 8/9 of a serving
+5. **Servings (6.NS.A.1, MP1).** "How many 3/4-cup servings are in 2/3 cup of yogurt? Write the equation and say what the answer means." **Answer:** (2/3) ÷ (3/4) = 8/9 of a serving
 6. **Drawing a quotient (6.NS.A.1, MP4).** "Find (3/4) ÷ (1/8) with a drawing and prove it with multiplication." **Answer:** 6; 6 × (1/8) = 6/8 = 3/4
 7. **The leftover (6.NS.A.1, MP7).** "How many full groups of 3/4 fit in 2, and what part of a group is left? What is 2 ÷ (3/4)?" **Answer:** 2 full groups and 2/3 of a group, so 2 2/3
-8. **Rate for one hour (6.NS.A.1, MP2).** "A snail crawls 3/10 meter in 1/2 hour. How far in 1 hour?" **Answer:** (3/10) ÷ (1/2) = 3/5 meter
-9. **Find the mistake (6.NS.A.1, MP8).** "Lee says (3/8) ÷ (3/4) = 2. Is Lee right?" **Answer:** No; Lee inverted the dividend. (3/8) × (4/3) = 1/2
+8. **Rate for one hour (6.NS.A.1, MP2).** "A snail crawls 3/10 meter in 1/2 hour. How far in 1 hour? Write the division." **Answer:** (3/10) ÷ (1/2) = 3/5 meter
+9. **Find the mistake (6.NS.A.1, MP8).** "Lee says (3/8) ÷ (3/4) = 2. Is Lee right?" **Answer:** No; Lee inverted the dividend (flipped the 3/8, not the 3/4). (3/8) × (4/3) = 1/2
 10. **Missing side (6.NS.A.1, MP1).** "A rectangle has an area of 2 1/4 square feet and a width of 3/4 foot. How long is it?" **Answer:** 3 feet
 11. **Mixed: model and rule (6.NS.A.1, MP4, MP8).** "Show 2 ÷ (2/5) on a number line, then solve it with the reciprocal. Why do both give the same answer?" **Answer:** 5; 10 fifths in groups of 2 is × 5 then ÷ 2, which is × 5/2
 12. **Mixed: two stories (6.NS.A.1, MP2, MP1).** "Write a how-many-groups story and a whole-from-a-part story for (3/4) ÷ (1/2). Solve both." **Answer:** Both 1 1/2, such as 1 1/2 scoops of 1/2 cup in 3/4 cup, and a trail of 1 1/2 miles when 3/4 mile is half of it
@@ -44,6 +44,6 @@ Date: ____________
 | 9 | g6-m03-l04 | 1/2 | | |
 | 10 | g6-m03-l05 | 3 feet | | |
 | 11 | g6-m03-l01, g6-m03-l04 | 5, with a reason | | |
-| 12 | g6-m03-l03, g6-m03-l05 | 1 1/2 in two stories | | |
+| 12 | g6-m03-l01, g6-m03-l03, g6-m03-l05 | 1 1/2 in two stories | | |
 
 **Total Got it:** ______ of 12

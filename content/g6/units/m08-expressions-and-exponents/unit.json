@@ -73,7 +73,7 @@
     {
       "id": "g6-m08-check-09",
       "prompt": "Write 2(8 + 7). Say: 'Describe this using the words product, factor and sum.'",
-      "lookFor": "It is a product of two factors, 2 and (8 + 7). The factor (8 + 7) is one quantity, 15, and also a sum of two terms, 8 and 7.",
+      "lookFor": "It is a product of two factors, 2 and (8 + 7). The factor (8 + 7) is one quantity, 15, and also a sum of two terms, 8 and 7. A full answer sounds like 'It is a product. One factor is 2 and the other factor is the sum of 8 and 7.'",
       "ifNotYet": "Revisit g6-m08-l04. Cover the parentheses group with a card and ask 'What is 2 multiplied by?' Then lift the card and ask 'What is inside?' Describe one expression a day for a week, then ask again.",
       "standards": ["6.EE.A.2.b"],
       "lessons": ["g6-m08-l04"]

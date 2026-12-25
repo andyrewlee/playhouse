@@ -25,7 +25,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 9. **Find the mistake (6.NS.B.2).** "Ezra says 4,824 ÷ 8 = 63. Is Ezra right?" **Answer:** No, 603 (the 0 in the tens place was skipped)
 10. **Annex zeros (6.NS.B.3).** "Divide 18.9 ÷ 4. Keep going until nothing is left." **Answer:** 4.725
 11. **Mixed: share, then spend (6.NS.B.2, 6.NS.B.3, MP1).** "$3,852 is shared equally among 12 classes. Each class spends $187.65. How much does each class have left?" **Answer:** $133.35 (3,852 ÷ 12 = 321, then 321 - 187.65)
-12. **Mixed: a rate, then a cost (6.NS.B.2, 6.NS.B.3, MP2).** "A printer prints 1,512 pages in 18 minutes. Each page uses $0.035 of ink. How much ink does it use each minute?" **Answer:** $2.94 (1,512 ÷ 18 = 84 pages a minute, then 84 × 0.035)
+12. **Mixed: a rate, then a cost (6.NS.B.2, 6.NS.B.3, MP2).** "A printer prints 1,512 pages in 18 minutes. How many pages is that each minute? Each page uses $0.035 of ink. How much ink does it use each minute?" **Answer:** $2.94 (1,512 ÷ 18 = 84 pages a minute, then 84 × 0.035)
 
 ## Record sheet
 

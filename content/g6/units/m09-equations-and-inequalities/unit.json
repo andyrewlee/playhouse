@@ -33,7 +33,7 @@
     {
       "id": "g6-m09-check-04",
       "prompt": "Say: 'Movie tickets cost $9.50 each. Write an expression for the cost of t tickets. What numbers can t stand for here?'",
-      "lookFor": "9.5t or 9.50 × t dollars. t can be any whole number 0, 1, 2, 3 and so on, because you can't buy part of a ticket. Your child says what t stands for: the number of tickets.",
+      "lookFor": "9.5t or 9.50 × t dollars. t can be any whole number 0, 1, 2, 3 and so on, because you can't buy part of a ticket. Starting at 1 is fine too. Your child says what t stands for: the number of tickets.",
       "ifNotYet": "Revisit g6-m09-l02. Make a table of 1, 2 and 3 tickets first, then ask 'What did you do to the number of tickets every time?' Write one expression from a story each day for a week, then ask again.",
       "standards": ["6.EE.B.6", "MP2"],
       "lessons": ["g6-m09-l02"]

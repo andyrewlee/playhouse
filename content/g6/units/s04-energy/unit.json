@@ -34,7 +34,7 @@
     {
       "id": "g6-s04-check-02",
       "prompt": "Show this. Truck A: mass 2, speed 3. Truck B: mass 4, speed 2. Say: 'Which one has more kinetic energy? If each of them could change just one thing to have a lot less, what would you tell them to change?'",
-      "lookFor": "A: 2 × 3 × 3 = 18. B: 4 × 2 × 2 = 16. So A has a little more. Both should slow down, since speed counts twice.",
+      "lookFor": "A: 2 × 3 × 3 = 18. B: 4 × 2 × 2 = 16. So A has a little more. (With the half in the rule it's 9 against 8, which is right too.) Both should slow down, since speed counts twice.",
       "ifNotYet": "Revisit g6-s04-l01. Play Speed Squares from the activities, and say 'times the speed, times the speed again' as you work.",
       "standards": [
         "MS-PS3-1"
@@ -46,7 +46,7 @@
     {
       "id": "g6-s04-check-03",
       "prompt": "Say: 'Show me with a drawing how you could store energy with gravity, with magnets and with a rubber band. For each one, what would you do to store more?'",
-      "lookFor": "Lift it higher. Push magnets that repel closer together (or pull ones that attract farther apart). Stretch the band further.",
+      "lookFor": "Lift it higher (lifting something heavier counts too). Push magnets that repel closer together (or pull ones that attract farther apart). Stretch the band further.",
       "ifNotYet": "Revisit g6-s04-l02. Do all three by hand and ask each time, 'Which way did you have to work?'",
       "standards": [
         "MS-PS3-2"
@@ -131,7 +131,7 @@
     },
     {
       "id": "g6-s04-check-m2",
-      "prompt": "Say: 'A bike goes twice as fast as usual and then brakes hard. How much more energy has to go somewhere? Where does it go? The rims are metal, and they get much hotter than the same mass of water would. Why?'",
+      "prompt": "Say: 'A bike goes twice as fast as usual and then brakes hard. How many times as much energy has to go somewhere? Where does it go? The rims are metal, and they get much hotter than the same mass of water would. Why?'",
       "lookFor": "Four times as much. It goes into the brakes and rims, as warmth, with some sound. Metal needs much less energy than water for each degree.",
       "ifNotYet": "Revisit g6-s04-l01, g6-s04-l02 and g6-s04-l04. Take the three questions one at a time on three different days, then ask them together.",
       "standards": [

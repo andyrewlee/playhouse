@@ -70,7 +70,7 @@
     {
       "id": "g6-s03-check-05",
       "prompt": "Show this table. Electromagnet with 1 battery: 5 clips. With 2 batteries: 9 clips. With 2 batteries and a plastic core in place of iron: 1 clip. Say: 'What two things matter here? Ask me one question that this table makes you want to test.'",
-      "lookFor": "The current (the batteries) and the iron core. Any question that says what to change and what to measure.",
+      "lookFor": "The current (the batteries) and the iron core. Any question that says what to change and what to measure, such as 'If I wind on twice as many turns of wire, how many clips will it lift?'",
       "ifNotYet": "Revisit g6-s03-l03. Rebuild the electromagnet and try one new question from your child's list.",
       "standards": [
         "MS-PS2-3"
@@ -133,8 +133,8 @@
     },
     {
       "id": "g6-s03-check-m2",
-      "prompt": "Say: 'A magnet holds a steel key up against the bottom of a shelf. What two forces without touching are pulling on the key, and which way? What is a question you could test about how many keys it can hold? Why does each extra key make it harder?'",
-      "lookFor": "The magnet pulls up, and the Earth's gravity pulls down. A question that can be tested, such as what happens with a thicker shelf. Each key adds mass, so gravity pulls harder.",
+      "prompt": "Say: 'A magnet on top of a thin shelf holds a steel key up against the bottom of it. What two forces without touching are pulling on the key, and which way? What is a question you could test about how many keys it can hold? Why does each extra key make it harder?'",
+      "lookFor": "The magnet pulls up, and the Earth's gravity pulls down. A question that can be tested, such as what happens with a thicker shelf. Each key adds mass, so gravity pulls harder. Saying that the lower keys are farther from the magnet, where its field is weaker, counts too.",
       "ifNotYet": "Revisit g6-s03-l03 and g6-s03-l04. Hang clips from a magnet one by one until they fall, and tell the story of the two forces as you go.",
       "standards": [
         "MS-PS2-3",

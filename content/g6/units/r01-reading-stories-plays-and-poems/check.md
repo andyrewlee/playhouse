@@ -88,7 +88,7 @@ see? see? see?
 ### The items
 
 1. (RL.6.1) "How does Mei feel backstage? The story never names the feeling. Give your inference and cite two pieces of evidence." **Answer:** Terrified or very nervous: the music "rolled into a tube so tight it would never lie flat again," "My hands were two blocks of ice," "I hated him a little, for no reason at all," "My legs carried me out there without asking my permission."
-2. (RL.6.3) "Describe how the plot unfolds, episode by episode." **Answer:** Mei waits backstage, terrified; onstage she starts well, then plays a wrong note and stops; her brother calls out and she really looks at the audience (the turning point); she finds middle C and finishes; backstage Ms. Abara hugs her and she doesn't mind the curled music.
+2. (RL.6.3) "Describe how the plot unfolds, episode by episode." **Answer:** Mei waits backstage, terrified; onstage she starts well, then plays a wrong note and stops; her brother calls out and she really looks at the audience (the turning point); she finds middle C and finishes; backstage Ms. Abara hugs her and she doesn't mind the curled music. The wrong note and the silence after it also count as the climax if your child explains why.
 3. (RL.6.4) "My hands were two blocks of ice; the piano sat there like a huge black animal, waiting. What do these comparisons mean, and what feeling do they create?" **Answer:** Her hands are cold and stiff with fear; the piano seems threatening. They create a tense, frightening tone.
 4. (RL.6.2) "What is a theme? Explain how two details convey it." **Answer:** For example, courage means making a mistake and keeping going, or fear makes us imagine others are judging us; details such as "You made a mistake, and you kept going," the friendly faces she sees when she "really looked," her brother's shout, the applause like "rain on a warm night."
 5. (RL.6.6) "How does the author develop Mei's point of view about the audience? How does it change?" **Answer:** Fear makes her describe faces "judging" and imagine "three hundred people deciding I was a failure" without looking; when she "really looked," she notices the nodding man, the girl, her mother, and decides "Nobody was judging. They were waiting."
@@ -137,7 +137,7 @@ M2. (RL.6.3 and RL.6.5) "The story begins and ends with the rolled-up sheet musi
 | M1 | RL.6.4 + RL.6.6 | ☐ | ☐ | ☐ | |
 | M2 | RL.6.3 + RL.6.5 | ☐ | ☐ | ☐ | |
 
-**Reading the results.** For each standard, look at its two items. Both Got it: secure; keep it alive with an occasional question at story time. One Got it, or both with help: developing; play the matching game or activity for a few minutes on most days this week, then redo those two items. Neither: not yet; revisit the lesson named below, practice for about a week, then redo the two items on a new day. If your child is secure on both skills alone but not yet on a mixed item, practice using them together as shown below.
+**Reading the results.** For each standard, look at its two items. Both Got it: secure; keep it alive with an occasional question at story time. One Got it, or both with help: developing; play the matching game or activity for a few minutes on most days this week, then redo those two items. Anything less: not yet; revisit the lesson named below, practice for about a week, then redo the two items on a new day. If your child is secure on both skills alone but not yet on a mixed item, practice using them together as shown below.
 
 ### If not yet
 

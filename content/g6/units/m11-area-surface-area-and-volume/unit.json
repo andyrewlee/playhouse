@@ -65,7 +65,7 @@
     {
       "id": "g6-m11-check-08",
       "prompt": "Say: 'A square pyramid has a base 8 cm on each side. Each triangle face has a base of 8 cm and a height of 5 cm. Draw its net and find its surface area.'",
-      "lookFor": "144 square centimeters: the square is 64 and the four triangles are 20 each, 80 in all.",
+      "lookFor": "144 square centimeters: the square is 64 and the four triangles are 20 each, 80 in all. The net is a square with a triangle on each of its four sides.",
       "ifNotYet": "Revisit g6-m11-l05. Draw the square first, then a triangle on each side, and fold a paper copy into a pyramid. Find one pyramid's surface area a day for a week, then ask again.",
       "standards": ["6.G.A.4"],
       "lessons": ["g6-m11-l05"]
@@ -89,7 +89,7 @@
     {
       "id": "g6-m11-check-11",
       "prompt": "Say: 'A triangular prism has ends that are right triangles with sides 6, 8 and 10 cm, and it is 12 cm long. Draw its net and find its surface area.'",
-      "lookFor": "336 square centimeters: two triangles of 24 (48) and three rectangles, 6 by 12, 8 by 12 and 10 by 12 (72, 96 and 120).",
+      "lookFor": "336 square centimeters: two triangles of 24 (48) and three rectangles, 6 by 12, 8 by 12 and 10 by 12 (72, 96 and 120). The net is the three rectangles side by side, with a triangle at each end of one of them.",
       "ifNotYet": "Revisit g6-m11-l05. List the faces in a table (face, size, area) before adding, and remember the one half for each triangle. Do one prism a day for a week, then ask again.",
       "standards": ["6.G.A.4", "MP4"],
       "lessons": ["g6-m11-l05"]

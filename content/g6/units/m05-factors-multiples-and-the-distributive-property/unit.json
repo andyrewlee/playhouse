@@ -49,7 +49,7 @@
     {
       "id": "g6-m05-check-06",
       "prompt": "Say: 'Is 91 prime or composite? Convince me.'",
-      "lookFor": "Composite: 91 = 7 × 13. Your child tests 2, 3, 5 and 7 in order instead of guessing from how the number looks.",
+      "lookFor": "Composite: 91 = 7 × 13. Your child tests 2, 3, 5 and 7 in order instead of guessing from how the number looks. Going straight to 7 × 13 counts too.",
       "ifNotYet": "Revisit g6-m05-l01. Keep a test card with 2, 3, 5 and 7 on it and test one tricky number a day for a week (51, 57, 87, 91), then ask again.",
       "standards": ["6.NS.B.4"],
       "lessons": ["g6-m05-l01"]

@@ -9,7 +9,7 @@
     {
       "id": "g6-m06-check-01",
       "prompt": "Say: 'Write a number for each one: 8 degrees Celsius below zero, a trail 450 feet above sea level, and a debit of 25 dollars. Then tell me what 0 means in each one.'",
-      "lookFor": "−8 °C, 450 (or +450) feet and −25 dollars. 0 °C is the freezing point of water, 0 feet is sea level, and 0 dollars of change means no money in or out.",
+      "lookFor": "−8 °C, 450 (or +450) feet and −25 dollars. 0 °C is the freezing point of water, 0 feet is sea level, and 0 dollars of change means no money in or out ('no money in the account and nothing owed' counts too).",
       "ifNotYet": "Revisit g6-m06-l01. Before writing each number, ask 'Up or down? In or out?' and point to 0 on a thermometer or number line. Do two situations a day for a week, then ask again.",
       "standards": ["6.NS.C.5", "MP2"],
       "lessons": ["g6-m06-l01"]

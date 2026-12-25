@@ -5,7 +5,7 @@
 Do the check a few days after lesson 4. It takes about 40 minutes, one-on-one, and splits well over two days (items 1 to 5, then 6 to 10).
 
 - Tell your child that drawings count as full answers in this one: "If it's easier to draw than to say, draw it."
-- Have ready: paper, a ruler and a pencil. Draw the wave for item 1 beforehand, and copy the tables for items 4, 5, 7 and 8 onto paper.
+- Have ready: paper, a ruler and a pencil. Draw the wave for item 1 beforehand, and copy the tables for items 4, 5 and 7 onto paper.
 - Read each item in your own voice. Let your child do any adding or multiplying on paper.
 - When they say that something "blocks" a wave, ask "Blocks it how?" once.
 - Mark each item on the record sheet: **Got it** (right, with a reason), **Almost** (right with one hint, or no reason) or **Not yet**.

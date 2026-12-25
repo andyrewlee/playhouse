@@ -17,7 +17,7 @@
     {
       "id": "g6-m12-check-02",
       "prompt": "Show the minutes 11 kids took to finish a puzzle: 16, 12, 18, 15, 30, 16, 14, 17, 15, 18, 16. Say: 'Make a dot plot. Then describe the distribution: its center, its spread and its shape.'",
-      "lookFor": "Center about 16 minutes (the middle value in order). Spread from 12 to 30 minutes, with most kids from 14 to 18. Shape: a peak at 16 (3 dots), the dots pile up from 14 to 18, and one value, 30, is far out on the right as an outlier.",
+      "lookFor": "Center about 16 minutes (the middle value in order), or the mean, 17. Spread from 12 to 30 minutes, with most kids from 14 to 18. Shape: a peak at 16 (3 dots), the dots pile up from 14 to 18, and one value, 30, is far out on the right as an outlier.",
       "ifNotYet": "Revisit g6-m12-l02. Ask one question at a time: 'What is typical?', 'What is the least and the greatest?', 'Where do the dots pile up? Is anything far away?' Describe one small dot plot a day for a week, then ask again.",
       "standards": ["6.SP.A.2", "6.SP.B.4"],
       "lessons": ["g6-m12-l02"]
@@ -89,7 +89,7 @@
     {
       "id": "g6-m12-check-m1",
       "prompt": "Say: 'Jada asked: How many minutes does it take me to walk the dog? Is that a statistical question? Here is the data from 9 days: 20, 15, 22, 40, 18, 21, 24, 20, 22. Make a dot plot and describe the distribution.'",
-      "lookFor": "Yes, it is statistical: it is about one person, but the walks take different times on different days. Center about 21 minutes (the middle value in order). Spread from 15 to 40 minutes, with most walks from 18 to 24. Shape: the dots pile up from 18 to 24, and 40 is an outlier far to the right (maybe a long walk or a day the dog wouldn't come home). Does your child connect the variety in the data to the question being statistical?",
+      "lookFor": "Yes, it is statistical: it is about one person, but the walks take different times on different days. Center about 21 minutes (the middle value in order), or the mean, about 22. Spread from 15 to 40 minutes, with most walks from 18 to 24. Shape: the dots pile up from 18 to 24, and 40 is an outlier far to the right (maybe a long walk or a day the dog wouldn't come home). Does your child connect the variety in the data to the question being statistical?",
       "ifNotYet": "Revisit g6-m12-l01 and g6-m12-l02. For a week, collect one family statistical question a day, write down a few values, and describe the center, spread and shape together. Then try the item again.",
       "standards": ["6.SP.A.1", "6.SP.A.2", "6.SP.B.4"],
       "lessons": ["g6-m12-l01", "g6-m12-l02"]
@@ -97,7 +97,7 @@
     {
       "id": "g6-m12-check-m2",
       "prompt": "Show the weights in pounds of 8 pumpkins: 8, 9, 9, 10, 10, 11, 12, 31. Say: 'Describe the shape of this distribution. Then find the mean and the median. Which one better describes a typical pumpkin, and how does the shape tell you?'",
-      "lookFor": "Shape: most pumpkins are in one cluster from 8 to 12 pounds, and 31 is an outlier far to the right. Mean 100 ÷ 8 = 12.5 pounds. Median 10 pounds (halfway between the two middle values, 10 and 10). The median is better, because the outlier pulls the mean above all but one pumpkin. Does your child use the outlier they found in the shape to choose the measure?",
+      "lookFor": "Shape: most pumpkins are in one cluster from 8 to 12 pounds, and 31 is an outlier far to the right ('skewed right' counts too). Mean 100 ÷ 8 = 12.5 pounds. Median 10 pounds (halfway between the two middle values, 10 and 10). The median is better, because the outlier pulls the mean above all but one pumpkin. Does your child use the outlier they found in the shape to choose the measure?",
       "ifNotYet": "Revisit g6-m12-l03 and g6-m12-l04. For a week, plot one small data set a day, name its shape first, then find the mean and median and say whether the shape explains why they differ. Then try the item again.",
       "standards": ["6.SP.A.2", "6.SP.A.3", "MP3"],
       "lessons": ["g6-m12-l03", "g6-m12-l04"]
