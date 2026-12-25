@@ -86,7 +86,7 @@ So the next time you bite into an apple or a carrot, think about where its food 
 
 **Say:** "A dictionary gives every meaning. You need the one that fits. Try each one in the sentence."
 
-**Your child:** Often a 1 for the first sentence, because the gift meaning comes first. Read it with that meaning: "Each student will a gift a report?" They laugh and switch to 3, prih-ZENT.
+**Your child:** Often a 1 for the first sentence, because the gift meaning comes first. Read it with that meaning: "Each student will a gift a report?" They laugh and switch to 3, prih-ZENT. If they say "I could just ask a phone," agree that it's quicker, then ask "It gives you three meanings too. Who picks the right one?"
 
 ### Step 4. Listen: the leaf passage and its glossary (9 min)
 
