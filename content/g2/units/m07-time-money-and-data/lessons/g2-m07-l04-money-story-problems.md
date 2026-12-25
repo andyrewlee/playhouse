@@ -29,7 +29,7 @@ About 15 minutes, once.
 
 ### Step 1. Catch: the wrong change (3 min)
 
-**Do:** You're the ice pop seller. Put out the "ice pop 65¢" tag. Your child pays with the paper $1 bill. Hand back one dime, cheerfully and with confidence: "Here's your change. Thanks, come again!"
+**Do:** You're the ice pop seller. (If your child hates being tricked, tell them first: "This seller makes mistakes. Catch them.") Put out the "ice pop 65¢" tag. Your child pays with the paper $1 bill. Hand back one dime, cheerfully and with confidence: "Here's your change. Thanks, come again!"
 
 **Say:** "Hmm, did I give you the right change?"
 

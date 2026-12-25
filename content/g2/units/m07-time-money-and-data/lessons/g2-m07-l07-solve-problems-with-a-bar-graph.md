@@ -32,9 +32,9 @@ About 10 minutes.
 
 **Do:** Show the "Our Favorite Games" graph and tell the story.
 
-**Say:** "Our cousins voted on games for game night. Your cousin says, 'Cards and ball together got more votes than puzzles.' Is your cousin right?"
+**Say:** "Here's a story. Some cousins voted on games for game night. One of them says, 'Cards and ball together got more votes than puzzles.' Is that cousin right?"
 
-**Your child:** Usually "No! Puzzles is the tallest bar." Say, "Puzzles is the tallest by itself. But your cousin is putting two bars together. Let's check."
+**Your child:** Usually "No! Puzzles is the tallest bar." Say, "Puzzles is the tallest by itself. But this cousin is putting two bars together. Let's check."
 
 ### Step 2. Fill: a cereal piece in every square (4 min)
 

@@ -72,7 +72,7 @@ About 10 minutes.
 
 ## Day 2: Practice
 
-First, your child measures 6 to 8 leaves, sticks or spoons to the nearest centimeter (or inch), writes the list and makes a line plot with a title and a unit. Then they work the printed page, which shows Marisol's ribbon line plot: a line from 8 to 13 inches, with 1 X above 8, 2 X's above 9, 4 X's above 10, 2 X's above 11, 0 above 12 and 1 X above 13.
+First, your child measures 6 to 8 leaves, sticks or spoons to the nearest centimeter (or inch), writes the list and makes a line plot with a title and a unit. Then they work the printed page, which shows Marisol's ribbon line plot: a line from 8 to 13 inches, with 1 X above 8, 2 X's above 9, 4 X's above 10, 2 X's above 11, 0 above 12 and 1 X above 13. Problem 9 is a second line plot to draw, so keep it for tomorrow if one is enough today.
 
 1. How many ribbons are 10 inches long?
 2. How many ribbons are 12 inches long?

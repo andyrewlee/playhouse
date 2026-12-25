@@ -78,7 +78,7 @@ About 10 minutes.
 
 ## Day 2: Practice
 
-Your child works the printed page with the paper clock and the day line on the table. Before each answer, they say "before noon" or "after noon". If you read 4 to 6 from this page, set the paper clock from the answer key first.
+Your child works the printed page with the paper clock and the day line on the table. Before each answer, they say "before noon" or "after noon". If problem 2 isn't your child's real bedtime, they can write the real one instead. If you read 4 to 6 from this page, set the paper clock from the answer key first.
 
 1. Mei eats breakfast at 7:30. Write it with a.m. or p.m.
 2. You go to bed at 8:15. Write it with a.m. or p.m.
@@ -90,7 +90,7 @@ Your child works the printed page with the paper clock and the day line on the t
 8. Put these in order from earliest to latest: 3:10 p.m., 9:45 a.m., 12:05 p.m., 6:30 a.m.
 9. Rafael says his family eats dinner at 6:00 a.m. What's wrong?
 
-**Answer key:** 1. 7:30 a.m. 2. 8:15 p.m. 3. p.m. 4. 9:20 a.m. 5. 5:35 p.m. 6. 10:50 a.m. 7. Long hand on 5, short hand a little past 2; afternoon. 8. 6:30 a.m., 9:45 a.m., 12:05 p.m., 3:10 p.m. 9. Dinner is in the evening, after noon, so it should be 6:00 p.m.
+**Answer key:** 1. 7:30 a.m. 2. 8:15 p.m., or their own bedtime with p.m. 3. p.m. 4. 9:20 a.m. 5. 5:35 p.m. 6. 10:50 a.m. 7. Long hand on 5, short hand a little past 2; afternoon. 8. 6:30 a.m., 9:45 a.m., 12:05 p.m., 3:10 p.m. 9. Dinner is in the evening, after noon, so it should be 6:00 p.m.
 
 The app's a.m. and p.m. screens are the day line in disguise: before each tap, ask "morning trip or afternoon trip?"
 

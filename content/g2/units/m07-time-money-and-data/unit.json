@@ -45,7 +45,7 @@
     },
     {
       "id": "g2-m07-check-05",
-      "prompt": "Say: 'We eat dinner at twenty past six. Write the time with a.m. or p.m. Then show it on the paper clock.'",
+      "prompt": "Say: 'A family eats dinner at twenty past six. Write the time with a.m. or p.m. Then show it on the paper clock.'",
       "lookFor": "6:20 p.m.; long hand on 4, short hand a little past 6.",
       "ifNotYet": "Revisit g2-m07-l02. Play Day Line with your own family's times for a week, then ask again.",
       "standards": ["2.MD.C.7"],

@@ -10,7 +10,7 @@ In grade 1 your child sorted things into up to three groups and made a simple ch
 
 ## Prep
 
-About 10 minutes.
+About 20 minutes, mostly for the grids and the four cards.
 
 - About 20 small things in up to four colors, mixed in a bowl: LEGO bricks, buttons, crayons or a snack mix.
 - Grid paper, or draw a grid with squares about the size of a block, at least 10 high and 8 wide. Make three sheets for Day 1 and two for Day 2, and two more if you play Suit Graph Race.
@@ -76,7 +76,7 @@ Your child collects new data with up to four categories and makes both graphs. C
 - Favorite seasons: ask family members, by phone or in person, to choose summer, fall, winter or spring.
 - Socks: sort the clean sock pairs by color into up to four groups.
 
-Then your child works the printed page, which uses the data from Ahmed's class vote: apples 5, crackers 8, carrots 3, grapes 6.
+Then your child works the printed page. It has one more graph to draw, so keep it for tomorrow if two are enough today. It uses the data from Ahmed's class vote: apples 5, crackers 8, carrots 3, grapes 6.
 
 1. In a picture graph where each picture is 1, how many pictures go in the crackers row?
 2. Which numbers go up the side of the bar graph? Where does it start?

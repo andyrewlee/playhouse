@@ -18,7 +18,7 @@ Do the check after lesson 7, on a day when your child is rested. It takes about 
 2. **Count coins (2.MD.C.8).** Put out 2 quarters, 1 dime, 2 nickels and 4 pennies, mixed up. "How much money is this? Write it." **Answer:** 74¢
 3. **Make a line plot (2.MD.D.9).** Hand over 6 crayons and a ruler. "Measure each to the nearest inch and show the lengths on a line plot." **Answer:** Lengths from 0 to the nearest inch; evenly spaced whole numbers with the unit; 6 X's
 4. **Draw a bar graph (2.MD.D.10).** "Favorite color: red 3, blue 6, green 4, purple 5. Draw a bar graph." **Answer:** Title, scale from 0 by ones, four labeled bars at 3, 6, 4 and 5
-5. **a.m. and p.m. (2.MD.C.7).** "We eat dinner at twenty past six. Write the time with a.m. or p.m. Then show it on the clock." **Answer:** 6:20 p.m.; long hand on 4, short hand a little past 6
+5. **a.m. and p.m. (2.MD.C.7).** "A family eats dinner at twenty past six. Write the time with a.m. or p.m. Then show it on the clock." **Answer:** 6:20 p.m.; long hand on 4, short hand a little past 6
 6. **Change from a dollar (2.MD.C.8).** "You have $1. You buy a muffin for 45¢. How much change?" **Answer:** 55¢
 7. **Compare and total on a bar graph (2.MD.D.10).** Draw a bar graph: dogs 9, cats 6, fish 2, birds 7. "How many more dogs than cats? How many pets in all?" **Answer:** 3 more; 24 in all
 8. **Read a line plot (2.MD.D.9).** Draw a line plot of leaf lengths in centimeters: 2 X's above 5, 4 above 6, 1 above 7, 2 above 8. "How many leaves? Which length came up most? How much longer is the longest than the shortest?" **Answer:** 9 leaves; 6 centimeters; 3 centimeters
