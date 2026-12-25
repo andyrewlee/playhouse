@@ -54,7 +54,7 @@ About 6 minutes.
 
 **Your child:** "Ate. The bear sat, hid the cracker, ran, went behind the couch and ate it." If they say "hided" again, say, "Hide, hid," and they say the whole sentence again. Then they fix eated and hided on the paper themselves.
 
-**Tip:** Some pairs change just a vowel (sit, sat; run, ran), hide gets shorter, and go turns into a whole new word: went.
+**Tip:** Some pairs change just a vowel (sit, sat; run, ran), hide gets shorter, and go turns into a whole new word: went. If they ask why: these are some of the oldest and most used verbs in English, and they kept their old past forms when most others took -ed.
 
 ### Step 4. Point back: who did it by themselves? (4 min)
 

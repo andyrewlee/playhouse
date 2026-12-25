@@ -44,7 +44,7 @@ About 8 minutes.
 
 **Your child:** "The a left, so the mark goes between I and m."
 
-**Tip:** In books, cannot is usually written as one word. You split it here so your child can see both parts. Will not is the odd one: it becomes won't. Build it last and tell your child it changes its sound, but the apostrophe still sits where the o of not was.
+**Tip:** In books, cannot is usually written as one word. You split it here so your child can see both parts. Will not is the odd one: it becomes won't. Build it last and tell your child it changes its sound (long ago, some people said "woll" for will), but the apostrophe still sits where the o of not was.
 
 ### Step 3. Stretch: read them the long way (3 min)
 
@@ -60,7 +60,7 @@ About 8 minutes.
 
 **Say:** "This apostrophe has a different job. It shows who owns the thing. Who owns the boot? So which word gets the apostrophe and s?"
 
-**Your child:** "Dad. Dad's boot." Some children write boot's. Ask, "Does the boot own something?" and move the apostrophe and s onto Dad.
+**Your child:** "Dad. Dad's boot." Some children write boot's. Ask, "Does the boot own something?" and move the apostrophe and s onto Dad. A name that already ends in s still gets both: James's boot. (Some books write James' boot, so don't mark that wrong.)
 
 ### Step 5. Sort: which job is it doing? (4 min)
 

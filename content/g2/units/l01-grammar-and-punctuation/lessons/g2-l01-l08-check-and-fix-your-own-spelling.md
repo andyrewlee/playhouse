@@ -71,7 +71,7 @@ About 5 minutes.
 
 ## Day 2: Practice
 
-Read each one aloud or hand over the worksheet. Your child keeps the dictionary open for all eight.
+Read each one aloud or hand over the worksheet. Your child keeps the dictionary open for all eight. If each search takes minutes, let them do items 1, 3 and 5 alone, and you find the page for the others.
 
 1. Find the word that is spelled wrong. Check it, then write it right: We played ball at the parck.
 2. Find the word that is spelled wrong. Check it, then write it right: My frend came over after school.

@@ -52,7 +52,7 @@ About 8 minutes.
 
 **Say:** "Where's the sound? Middle or the very end? Which spelling lives there?"
 
-**Your child:** "Coin, the coin goes in the middle, so oi. Enjoy, it's at the end, so oy."
+**Your child:** "Coin, the coin goes in the middle, so oi. Enjoy, it's at the end, so oy." If they ask why, English words hardly ever end in i, so y takes over at the end.
 
 ### Step 4. Find: let the guide words lead (5 min)
 
@@ -143,7 +143,7 @@ Shuffle the word cards face down. On your turn, the other player draws a card, r
 
 **You need:** a dictionary and a list of 10 words (badge, coin, joy, peach, stage, toy, hedge, soil, cage, patch)
 
-Take turns as the finder. The caller picks a word from the list and says it. Before opening the book, the finder bets: front, middle or back. A right bet scores 1 point. Then the finder opens the book, reads the guide words aloud and keeps flipping while the caller counts slowly to 30. Landing a finger on the word in time scores 2 points. First to 10 points wins, or the most points when the list runs out. The caller's choice: pick an easy word or one that shares its first letters with lots of others.
+Take turns as the finder. The caller picks a word from the list and says it. Before opening the book, the finder bets: front, middle or back. A right bet scores 1 point. Then the finder opens the book, reads the guide words aloud and keeps flipping while the caller counts slowly to 30 (60 for a player who is new to dictionaries). Landing a finger on the word in time scores 2 points. First to 10 points wins, or the most points when the list runs out. The caller's choice: pick an easy word or one that shares its first letters with lots of others.
 
 ## Connect to life
 

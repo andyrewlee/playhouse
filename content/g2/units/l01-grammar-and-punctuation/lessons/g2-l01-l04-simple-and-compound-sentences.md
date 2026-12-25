@@ -88,7 +88,7 @@ Your child reads each new sentence aloud, listening for a who, a what-they-did a
 8. Rearrange the parts into a sentence: the / pond / ducks / swam / in / the
 9. Write a compound sentence about the weather today.
 
-**Answer key:** 1. No, it has no action. 2. Answers vary, such as The duck swam across the pond. 3. Answers vary, such as The blue bird sang in the oak tree. 4. Kofi was hungry, so he made a peanut butter sandwich. 5. Mei can walk to the library, or she can ride her scooter. 6. Our soccer game was hard, but we won 3 to 2. 7. After the movie, we went to bed. 8. The ducks swam in the pond. 9. Answers vary, with two complete ideas joined by and, but, or or so. For 4 to 6, count a different joining word as right if your child can say why it fits.
+**Answer key:** 1. No, it has no action. 2. Answers vary, such as The duck swam across the pond. 3. Answers vary, such as The blue bird sang in the oak tree. 4. Kofi was hungry, so he made a peanut butter sandwich. 5. Mei can walk to the library, or she can ride her scooter. 6. Our soccer game was hard, but we won 3 to 2. 7. After the movie, we went to bed. 8. The ducks swam in the pond, or In the pond, the ducks swam. 9. Answers vary, with two complete ideas joined by and, but, or or so. For 4 to 6, count a different joining word as right if your child can say why it fits.
 
 In the app game (about 8 minutes), the joining word screens work like Step 5: your child reads the sentence aloud with each coupling before tapping.
 
@@ -129,7 +129,7 @@ Write three compound sentences on strips: "The bell rang, so we lined up." "I li
 
 1. "Is this a complete sentence? Jumped over the fence." **Answer:** No, it needs who or what jumped.
 2. "Make it longer with where and when: I played." **Answer:** Any complete sentence with a place and a time, such as I played in the yard after lunch.
-3. "Join with a joining word: It was late. We went to bed." **Answer:** It was late, so we went to bed.
+3. "Join with a joining word: It was late. We went to bed." **Answer:** It was late, so we went to bed. (And is right too.)
 4. "Move the where part to the front: We ate lunch at the park." **Answer:** At the park, we ate lunch.
 
 **Mastery:** 3 of 4 correct. If not yet, play Sentence glue for a few days, out loud first, then ask again.

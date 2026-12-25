@@ -55,7 +55,7 @@ Lena and Theo looked at the lopsided cake and grinned.
 
 **Say:** "Zibble isn't a real word. Can we still figure it out?"
 
-**Your child:** Usually "a garden!" If they say "a dog toy" or "a bowl", read the second sentence again: "What do you plant tomatoes in?" Then name it: "The other words were clues."
+**Your child:** Usually "a garden!" A flower bed or a big pot fits too. If they say "a dog toy" or "a bowl", read the second sentence again: "What do you plant tomatoes in?" Then name it: "The other words were clues."
 
 ### Step 2. Cover it: guess the gap (5 min)
 
@@ -73,7 +73,7 @@ Lena and Theo looked at the lopsided cake and grinned.
 
 **Say:** "Scalding. Is the meaning right there in the sentence, or is it an example, an opposite, or what happens next?"
 
-**Your child:** Scalding goes under the equals sign. Citrus goes under the dots: it means juicy fruits like lemons and oranges. Frantic is the tricky one: many children say "it means calm." Point to but: "But says the two people were different. If his sister was calm, Leo was..." For a piece of cake, ask, "Was there any real cake at the test?" It goes under the forward arrow.
+**Your child:** Scalding goes under the equals sign. Citrus goes under the dots: it means juicy fruits like lemons and oranges. Frantic is the tricky one: many children say "it means calm." Point to but: "But says the two people were different. If his sister was calm, Leo was..." For a piece of cake, ask, "Was there any real cake at the test?" It goes under the forward arrow. If they ask why we say it, eating cake is easy and nice. And "hit the hay" on Day 2 comes from when beds were stuffed with hay.
 
 ### Step 4. Read the story: stop at the tricky words (5 min)
 
@@ -145,7 +145,7 @@ Read these one at a time, and after each your child writes a guess: "I saw a bli
 ## Quick check
 
 1. "The puppy was famished, so it gobbled two whole bowls of food. What does famished mean, and what is the clue?" **Answer:** very hungry (clue: gobbled two whole bowls of food)
-2. "Jada was timid at the party, but her brother talked to everyone. What does timid mean?" **Answer:** shy (clue: the opposite of talking to everyone)
+2. "Jada was timid at the party, but her brother talked to everyone. What does timid mean?" **Answer:** shy or quiet (clue: the opposite of talking to everyone)
 3. "After all that soccer, I'm ready to hit the hay. What does hit the hay mean?" **Answer:** go to bed
 4. "Use exhausted in a sentence with a describing word." **Answer:** Any fitting sentence, such as The exhausted runner sat slowly on the cool grass.
 

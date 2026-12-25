@@ -85,7 +85,7 @@ Read each one aloud, or write it for your child to read and answer.
 9. Which is the opposite of appear: reappear or disappear?
 10. Make your own: pick a prefix and a base word, say the new word and tell what it means.
 
-**Answer key:** 1. not kind 2. fill again 3. the opposite of like, not like 4. redraw 5. un (unpack) 6. cut before, cut ahead of time 7. misspelled 8. look at it before you read it 9. disappear 10. Any real word with its right meaning, such as unlucky, not lucky.
+**Answer key:** 1. not kind (mean is right too; ask for it the prefix way as well) 2. fill again 3. the opposite of like, not like 4. redraw 5. un (unpack) 6. cut before, cut ahead of time 7. misspelled (rewrote fits too, if your child means they fixed it) 8. look at it before you read it 9. disappear 10. Any real word with its right meaning, such as unlucky, not lucky.
 
 After the page, play the app's game together. Before each tap, your child covers the prefix with a finger, the way they unclipped the clothespin, and says the base word.
 

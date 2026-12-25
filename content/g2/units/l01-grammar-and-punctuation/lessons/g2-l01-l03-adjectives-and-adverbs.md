@@ -58,7 +58,7 @@ About 6 minutes.
 
 **Say:** "Point first. Is it a thing or an action? Then pick."
 
-**Your child:** "It's about the baby, so happy. It's about laughs, so happily." Look back at the wonder from Step 1: the l-y is there because slowly tells about crawls, an action.
+**Your child:** "It's about the baby, so happy. It's about laughs, so happily." Look back at the wonder from Step 1: the l-y is there because slowly tells about crawls, an action. (It's an old piece of the word like: slowly is "slow-like.")
 
 **Tip:** Most adverbs are an adjective plus -ly, but fast and well tell how with no -ly. The -ly is a clue, not a rule.
 
