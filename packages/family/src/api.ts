@@ -166,6 +166,8 @@ const kid = { kid: Schema.String }
 /** What the app asks of the family's own store, after its worker has named the parent. */
 export class FamilyGroup extends HttpApiGroup.make("family", { topLevel: true }).add(
 	HttpApiEndpoint.get("family", "/api/family", { success: Family }),
+	/** Everything kept about the family, for good. */
+	HttpApiEndpoint.delete("deleteFamily", "/api/family"),
 	HttpApiEndpoint.post("addKid", "/api/kids", {
 		payload: NewKid,
 		success: Family,

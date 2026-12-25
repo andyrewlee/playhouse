@@ -79,6 +79,16 @@ describe("a family", () => {
 		expect((await maths())[0]).toStartWith("g3-m")
 	})
 
+	test("can be deleted whole, and its agent is turned away", async () => {
+		const { json, ask, rpc, tool } = await withAgent()
+		const { id } = (await json("/api/kids", "POST", mia)).kids[0]
+		await ask(`/api/kids/${id}/state/played`, "PUT", { value: { x: 1 } })
+		await tool("edit_lesson", { id: LESSON.id, title: "Dino Rhymes" })
+		expect((await ask("/api/family", "DELETE")).status).toBeLessThan(300)
+		expect(await json("/api/family")).toMatchObject({ kids: [], agents: [], pictures: [] })
+		expect((await rpc("tools/list")).status).toBe(401)
+	})
+
 	test("refuses a kid with no name or a level that isn't one", async () => {
 		const { ask } = await family()
 		expect((await ask("/api/kids", "POST", { name: "  ", level: "k2" })).status).toBe(400)

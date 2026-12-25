@@ -20,6 +20,7 @@ import {
 	Account,
 	accountLayer,
 	addKid,
+	deleteAccount,
 	removeKid,
 	switchKid,
 	updateKid,
@@ -53,6 +54,9 @@ export const KidsMessage = UiSchema.TaggedEnum({
 	ClickedRemove: { kid: Schema.String },
 	CancelledRemove: {},
 	ConfirmedRemove: {},
+	ClickedDelete: {},
+	CancelledDelete: {},
+	ConfirmedDelete: {},
 	Finished: {},
 	Failed: { words: Schema.String },
 })
@@ -100,6 +104,14 @@ export class RemoveKid extends Command.Service<RemoveKid>()("kids/Remove", {
 	)
 }
 
+export class DeleteAccount extends Command.Service<DeleteAccount>()("kids/DeleteAccount", {
+	success: KidsMessage,
+}) {
+	static readonly layer = this.toLayer(() =>
+		answered(deleteAccount).pipe(Effect.provide(accountLayer)),
+	)
+}
+
 const styles = stylex.create({
 	list: {
 		display: "grid",
@@ -115,6 +127,7 @@ const styles = stylex.create({
 	form: { display: "grid", gap: space.xl, marginBlockStart: space.xl },
 	actions: { display: "flex", gap: space.md, justifyContent: "flex-end" },
 	note: { marginBlockStart: space.xl },
+	end: { display: "grid", justifyItems: "start", gap: space.md, marginBlockStart: space.xxl },
 })
 
 const isLevel = (value: string): value is Level => (LEVELS as ReadonlyArray<string>).includes(value)
@@ -125,6 +138,7 @@ export const KidsPageNoDeps = Html.component({
 	model: Schema.Struct({
 		draft: Schema.NullOr(Draft),
 		removing: Schema.NullOr(Schema.String),
+		deleting: Schema.Boolean,
 		busy: Schema.Boolean,
 		failed: Schema.NullOr(Schema.String),
 	}),
@@ -132,7 +146,7 @@ export const KidsPageNoDeps = Html.component({
 	events: KidsEvents,
 	reads: { account: Account },
 }).make({
-	init: () => ({ draft: null, removing: null, busy: false, failed: null }),
+	init: () => ({ draft: null, removing: null, deleting: false, busy: false, failed: null }),
 	update: {
 		ClickedAdd: ($) => {
 			// What was picked before signing in is a good first guess.
@@ -188,7 +202,11 @@ export const KidsPageNoDeps = Html.component({
 				: $.set({ ...$.model, removing: null, busy: true }).run(
 						RemoveKid.make({ kid: $.model.removing }),
 					),
-		Finished: () => ({ draft: null, removing: null, busy: false, failed: null }),
+		ClickedDelete: ($) => ({ ...$.model, deleting: true, failed: null }),
+		CancelledDelete: ($) => ({ ...$.model, deleting: false }),
+		ConfirmedDelete: ($) =>
+			$.set({ ...$.model, deleting: false, busy: true }).run(DeleteAccount.make({})),
+		Finished: () => ({ draft: null, removing: null, deleting: false, busy: false, failed: null }),
 		Failed: ($, { words }) => ({ ...$.model, busy: false, failed: words }),
 	},
 	view: (h, model) => {
@@ -248,6 +266,27 @@ export const KidsPageNoDeps = Html.component({
 				confirmLabel: `Remove ${removing?.name ?? ""}`,
 				onCancel: KidsMessage.CancelledRemove(),
 				onConfirm: KidsMessage.ConfirmedRemove(),
+			}),
+			sx(h.section, undefined, styles.end)
+				.attr("aria-label", "Your account")
+				.children(
+					sx(h.p, undefined, styles.about).children(
+						`Signed in as ${account.device.person}. Leaving Playhouse? You can delete everything it keeps about your family.`,
+					),
+					Button(h, { size: "sm", emphasis: "ghost" })
+						.disabled(model.busy)
+						.on("click", KidsMessage.ClickedDelete())
+						.children("Delete my account"),
+				),
+			ConfirmDialog(h, {
+				key: "delete-account",
+				open: model.deleting,
+				title: "Delete your account?",
+				description:
+					"Every child's progress, school records and changes go for good, on all your devices, with your own pictures and connected agents. Print each child's school records first if you may need them. This can't be undone.",
+				confirmLabel: "Delete everything",
+				onCancel: KidsMessage.CancelledDelete(),
+				onConfirm: KidsMessage.ConfirmedDelete(),
 			}),
 		)
 	},
@@ -351,5 +390,7 @@ function Form(h: H, draft: Draft, busy: boolean) {
 }
 
 export const KidsPage = KidsPageNoDeps.pipe(
-	Component.provide(Layer.mergeAll(SaveKid.layer, TeachKid.layer, RemoveKid.layer)),
+	Component.provide(
+		Layer.mergeAll(SaveKid.layer, TeachKid.layer, RemoveKid.layer, DeleteAccount.layer),
+	),
 )

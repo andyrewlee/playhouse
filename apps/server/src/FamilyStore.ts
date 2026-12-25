@@ -253,6 +253,22 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 					sql.run(`DELETE FROM ${table} WHERE kid = ?`, kid.id)
 			}),
 
+		/** Everything about the family goes. An agent still connected is turned away at its next call. */
+		deleteAll: () =>
+			sql.atomically(() => {
+				for (const table of [
+					"kids",
+					"edits",
+					"history",
+					"state",
+					"attempts",
+					"agents",
+					"pictures",
+					"code",
+				])
+					sql.run(`DELETE FROM ${table}`)
+			}),
+
 		changes: (kid: string, titles: ReadonlyMap<string, string>): ReadonlyArray<Change> => {
 			// what still differs, each named once: by its latest change
 			const standing = new Set(

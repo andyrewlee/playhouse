@@ -46,6 +46,7 @@ globalThis.fetch = (async (input: RequestInfo | URL, init?: RequestInit) => {
 	)
 	const line = `${request.method} ${new URL(request.url).pathname}`
 	asked.push({ line, body: await request.text() })
+	if (line in answers && answers[line] === null) return new Response(null, { status: 204 })
 	return line in answers ? Response.json(answers[line]) : new Response("no", { status: 503 })
 }) as typeof fetch
 
@@ -142,6 +143,21 @@ describe("signed in", () => {
 		await press("Remove Mia", main())
 		expect(asked.some((a) => a.line.startsWith("DELETE"))).toBe(false)
 		expect(document.body.textContent).toContain("This can't be undone")
+	})
+
+	test("deleting the account asks first, then takes everything off this device", async () => {
+		signIn([KID])
+		localStorage.setItem("playhouse-log-v1", "[]")
+		await open("kids")
+		await press("Delete my account", main())
+		expect(document.body.textContent).toContain("Print each child's school records first")
+		expect(asked.some((a) => a.line.startsWith("DELETE"))).toBe(false)
+		expect(audit(document.body)).toEqual([])
+		answers["DELETE /api/family"] = null
+		await press("Delete everything")
+		expect(asked.map((a) => a.line)).toContain("DELETE /api/family")
+		expect(localStorage.getItem("playhouse-log-v1")).toBeNull()
+		expect(localStorage.getItem("playhouse-account-v1")).toBeNull()
 	})
 
 	test("changes say what, who and when, and one can be put back", async () => {

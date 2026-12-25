@@ -446,16 +446,28 @@ export const disconnectAgent = (agent: string) =>
 		settle({ ...(yield* signedIn), family })
 	})
 
+const leaveDevice = Effect.sync(() => {
+	forgetKid()
+	localStorage.removeItem(DEVICE_KEY)
+	location.assign("./")
+})
+
 /** Signs out here: sends what's unsent, then takes the family's work off this device. */
 export const signOut = Effect.gen(function* () {
 	const client = yield* FamilyClient
 	yield* sendHere(yield* signedIn)
 	yield* client.signOut
-	yield* Effect.sync(() => {
-		forgetKid()
-		localStorage.removeItem(DEVICE_KEY)
-		location.assign("./")
-	})
+	yield* leaveDevice
+})
+
+/** Deletes everything kept for the family, on the server and here, and signs out. */
+export const deleteAccount = Effect.gen(function* () {
+	const client = yield* FamilyClient
+	yield* client.deleteFamily()
+	// it is gone by now, so nothing after this may say it failed
+	yield* Effect.ignore(client.signOut)
+	yield* Effect.sync(dropAside)
+	yield* leaveDevice
 })
 
 /** The layer the pages' Commands run with. */

@@ -95,6 +95,7 @@ export const familyFetch = (sql: Sql, files: FamilyFiles, source: Source) =>
 		const handlers = HttpApiBuilder.group(FamilyApi, "family", (each) =>
 			each.handleAll({
 				family: () => family,
+				deleteFamily: () => Effect.sync(() => store.deleteAll()),
 				addKid: ({ payload }) =>
 					Effect.andThen(
 						asking(() => store.addKid(payload)),
