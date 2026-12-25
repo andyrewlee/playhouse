@@ -23,7 +23,7 @@ import {
 	weekOf,
 	type FluencyRead,
 } from "./engine/fluency"
-import { gradePassages, storyPassages } from "./course/passages"
+import { gradePassages, pageGrade, storyPassages } from "./course/passages"
 import { planOrder } from "./parent/plan"
 import { englishShare, levelTracks } from "./parent/year"
 import { chartTop } from "./islands/progress/GrowthChart"
@@ -151,6 +151,18 @@ describe("from Grade 1", () => {
 				expect(p.words.length).toBeGreaterThanOrEqual(80)
 				expect(`${p.title} ${p.words.join(" ")}`).not.toMatch(/[*_|#]|\]\(|your child/i)
 			}
+		}
+	})
+
+	test("a page is about as hard as the grade its speed is held to, so a good reader doesn't look slow", () => {
+		expect(pageGrade("The cat sat. The dog ran.".split(" "))).toBeLessThan(1)
+		for (const level of GRADES) {
+			const grade = Math.min(Number(level[1]), 6)
+			for (const p of gradePassages(planOrder(level)))
+				expect([p.lessonId, Math.abs(pageGrade(p.words) - grade) <= 2.1]).toEqual([
+					p.lessonId,
+					true,
+				])
 		}
 	})
 
