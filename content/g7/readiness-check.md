@@ -53,6 +53,7 @@ Some items are mixed (49 to 58, 103, 148, 159, 160, 169 and 170). They put skill
 - Mark each item **Got it** (right with no help), **Getting there** (right after one hint, or partly right) or **Not yet**. The level page of the lessons app has a Readiness check button that keeps your marks on this device, and the teacher's guide PDF for Grade 7 prints a record sheet with every item.
 - Item 107 (rules and roles in a discussion) is partly something you watch for during the whole check. Mark it at the end.
 - If your child searches online in items 101 and 102, sit beside them and choose the sites together. If you use a shared online document in item 100, set it up yourself through your own account and share it only with family you choose.
+- If your child stutters, is new to English or freezes at a clock, item 60 can mark the voice and not the skill. Before it, see "When talking, or the clock, is the hard part" at the start of this guide.
 - **Stop rule:** stop the moment your child is tired, frustrated or upset, even in the middle. A tired child shows you less than they know.
 
 ## What the results mean
