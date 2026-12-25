@@ -13,7 +13,7 @@ In grade 6 your child explained how word choice creates tone. Grade 7 adds the e
 About 12 minutes.
 
 - Read Night Freight aloud to yourself twice and Hail once. Practice slowing down on the broken refrain at the end of the poem.
-- Print the practice page under Printables. It has both texts, with the poem's stanzas numbered 1 to 4.
+- Print the practice page under Printables. It has both texts, with every fifth line of the poem numbered.
 - Kitchen sound kit: a pot, a wooden spoon, a bowl, a cup of dry rice or beans, and a drinking glass with a metal spoon. Set them out of your child's sight for the hook.
 - Colored pencils in three colors (rhyme, repeated sounds, comparisons).
 - Write the sound frame on an index card: The writer repeats the ___ sound in "___." It sounds like ___, which makes the reader feel ___.
@@ -23,7 +23,7 @@ About 12 minutes.
 
 - **Warm-up:** "Close your eyes. What did that sound like? Make up a word that sounds like it."
 - **Ask, don't tell:** "Which sound in the kitchen kit belongs to this line, and why?" "Read that line aloud. What sound keeps coming back?" "What two things does this comparison put side by side?" "What feeling comes with 'shuttered' that doesn't come with 'closed'?" "What if the last stanza kept the same steady refrain? What would we lose?"
-- **If your child is stuck:** "Read stanza 2, lines 2 and 3, slowly. Which letter starts almost every important word? Breathe that sound out for three seconds. What does it remind you of?"
+- **If your child is stuck:** "Read the second and third lines of stanza 2 slowly. Which letter starts almost every important word? Breathe that sound out for three seconds. What does it remind you of?"
 - **When they get it right:** "Convince me the sounds aren't an accident. What's lost if the writer wrote 'the hail fell on the truck and the gravel and the roof'?" "Why do you think jingles rhyme?"
 - **Come back to it:** In two days, ask "Which stanza of Night Freight moans, and which letter makes it moan?" Next week, when a song or ad sticks in your child's head, ask "What sound or line repeats? Why did they choose it?"
 

@@ -59,7 +59,7 @@ In any text, `___` (three or more underscores) is a line to write on, and `**bol
 
 | type | fields | draws |
 | --- | --- | --- |
-| `passage` | optional `section` (default `"Reading passage"`), `part`, `title`, `numbered` (true prints paragraph numbers in the margin, counting again at each `###` text), `figures` (`{"heading start": visual}`: draws that visual, usually a `figure`, in place of the words of the `###` part whose heading starts that way, for a diagram the text describes) | the teacher's edition's `## Reading passage` section, in a reading type. `part` prints one `###` part only (for lessons with two texts). `####` lines print as headings. A paragraph whose lines are all list items, or all short (a poem), keeps its line breaks; `-` and `*` become bullets. A markdown table prints as a table. |
+| `passage` | optional `section` (default `"Reading passage"`), `part`, `title`, `numbered` (true prints paragraph numbers in the margin, counting again at each `###` text; a poem numbers its lines instead, every line up to 20 lines and every fifth line in a longer one), `figures` (`{"heading start": visual}`: draws that visual, usually a `figure`, in place of the words of the `###` part whose heading starts that way, for a diagram the text describes) | the teacher's edition's `## Reading passage` section, in a reading type. `part` prints one `###` part only (for lessons with two texts). `####` lines print as headings. A paragraph whose lines are all list items, or all short (a poem), keeps its line breaks; `-` and `*` become bullets. A markdown table prints as a table. |
 | `info` | `text`, optional `title`, `visual` | a word bank, a story to read, data, a card: anything the problems below use. |
 
 ### Visuals

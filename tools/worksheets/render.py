@@ -1657,13 +1657,14 @@ def passage_blocks(it, md, w, g, code):
 
             def d(c, x, top, w_, chunk=chunk, marks=marks):
                 y = top
-                for ln, mark in zip(chunk, marks):
+                for ln in chunk:
                     y -= size * 1.42
                     draw_line(c, ln, x + gut, y + size * 0.42, size, INK, "Serif")
+                for j, mark in enumerate(marks):
                     if mark:
                         c.setFont("Sans-Bold", size - 2)
                         c.setFillColor(SOFT)
-                        c.drawRightString(x + gut - size * 0.6, y + size * 0.42, mark)
+                        c.drawRightString(x + gut - size * 0.6, top - size * 1.42 * (j + 1) + size * 0.42, mark)
             out.append(Block(h, d, sep=False))
     if out:
         out[-1].sep = True

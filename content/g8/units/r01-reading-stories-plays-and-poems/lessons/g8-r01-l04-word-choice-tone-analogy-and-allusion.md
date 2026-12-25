@@ -13,7 +13,7 @@ Grade 8 adds two tools writers use constantly: the analogy, which explains somet
 About 12 minutes.
 
 - Read both texts yourself and decide where the tone changes in each.
-- Print the practice page under Printables. It has both, with the story's paragraphs numbered 1 to 12. Number the poem's lines 1 to 16 yourself; the small numbers beside it count the stanzas.
+- Print the practice page under Printables. It has both, with the story's paragraphs numbered 1 to 12 and the poem's lines numbered 1 to 16.
 - Copy the two house ads from Step 1 onto two cards.
 - Write these words on index cards, one word per card: classic, fossil, thrifty, cheap, curious, nosy, confident, arrogant, ancient, vintage.
 - Pick a staircase, or lay a strip of masking tape on the floor if you have no stairs. Put a sticky note reading Insult on the bottom step and Compliment on the top.
