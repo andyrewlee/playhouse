@@ -47,7 +47,7 @@ Some items are mixed (49 to 58, 103, 148, 159, 160, 169 and 170). They put skill
 ## How to run it
 
 - Say what it is: "This shows us what stuck and what to do next. Nobody passes or fails." Sit side by side, with a snack and water nearby.
-- Read each prompt in your own warm voice. You can repeat it once. Wait about 10 seconds before helping.
+- Read each prompt in your own warm voice. Say it again as often as they ask. Wait about 10 seconds before helping.
 - Give at most one small hint, then mark the item and move on. Never say "wrong"; say "Thanks. Let's try another."
 - Praise what your child did ("You checked that answer by putting it back into the equation"), not "smart".
 - Mark each item **Got it** (right with no help), **Getting there** (right after one hint, or partly right) or **Not yet**. The level page of the lessons app has a Readiness check button that keeps your marks on this device, and the teacher's guide PDF for Grade 7 prints a record sheet with every item.
