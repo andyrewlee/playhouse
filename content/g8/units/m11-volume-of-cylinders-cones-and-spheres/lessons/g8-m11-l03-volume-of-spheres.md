@@ -146,7 +146,7 @@ For each object, your child chooses the one simple solid (sphere, cylinder or co
 4. "A ball with a radius of 6 cm fits snugly in a can. How much empty space is around it?" **Answer:** The can is 432π and the ball is 288π, so 144π, about 452.16 cubic cm
 5. Bonus: "A cone, a sphere and a cylinder all fit the same snug can. In what ratio are their volumes?" **Answer:** 1 : 2 : 3
 
-**Mastery:** 3 of 4 correct, with the radius cubed and cubic units.
+**Mastery:** 3 of 4 correct, with the radius cubed and cubic units. If not yet, write "r =" and then r × r × r on its own line. For a dome, find the whole ball first, then half. Play Snowman Standoff and ask items 1 to 3 again.
 
 ## Hands-on activities
 

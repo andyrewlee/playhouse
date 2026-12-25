@@ -154,7 +154,7 @@ Write the target volume without the π, such as 36 for card B. Your child writes
 4. "A cylinder's radius is doubled and its height stays the same. How many times as big is its volume?" **Answer:** 4 times
 5. Bonus: "Two balls have radii of 2 cm and 6 cm. How many small balls hold as much as one big ball?" **Answer:** 3 × 3 × 3 = 27
 
-**Mastery:** 3 of 4 correct, with the equation written and the answer checked.
+**Mastery:** 3 of 4 correct, with the equation written and the answer checked. If not yet, cover the missing letter with a sticky note, fill in every other number and ask, "What times 49 makes 245?" Play Secret Can this week and ask items 1 and 2 again.
 
 ## Hands-on activities
 

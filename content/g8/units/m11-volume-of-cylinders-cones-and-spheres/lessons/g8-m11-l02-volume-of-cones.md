@@ -152,7 +152,7 @@ Write this on a card without saying it has a bug: "coneVolume(radius, height): g
 4. "A cone has a radius of 8 cm and a slant height of 10 cm. What is its volume?" **Answer:** The height is 6 cm, so 1/3 × 64π × 6 = 128π, about 401.92 cubic cm
 5. Bonus: "Why does it take 3 cones, not 2, to fill a cylinder with the same base and height?" **Answer:** The cone gets narrower all the way to a point, so most of its height is much thinner than the cylinder; the rice and the proof both show one third.
 
-**Mastery:** 3 of 4 correct, with the one third taken from the whole volume.
+**Mastery:** 3 of 4 correct, with the one third taken from the whole volume. If not yet, pour rice from the paper cone into its tube, counting three, then find the whole cylinder first and divide by 3. Play Cone Clash this week and ask items 1 and 2 again.
 
 ## Hands-on activities
 

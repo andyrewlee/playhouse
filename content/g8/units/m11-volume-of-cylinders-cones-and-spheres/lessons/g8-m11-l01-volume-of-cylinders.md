@@ -147,7 +147,7 @@ Your child writes on a card: "cylinderVolume(radius, height): give back 3.14 × 
 4. "Which holds more: a cylinder with a radius of 5 and a height of 2, or one with a radius of 2 and a height of 10?" **Answer:** The first (50π compared with 40π)
 5. Bonus: "What happens to a cylinder's volume if both its radius and its height are doubled?" **Answer:** It becomes 8 times as big (2 × 2 for the base, times 2 for the height).
 
-**Mastery:** 3 of 4 correct, with the radius written first and cubic units.
+**Mastery:** 3 of 4 correct, with the radius written first and cubic units. If not yet, stack coins: "How much does one layer cover? How many layers?" Then write "r =", "B =" and "h =" on three lines. Play Hundred Pi and ask items 1 and 2 again.
 
 ## Hands-on activities
 

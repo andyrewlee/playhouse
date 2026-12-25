@@ -147,7 +147,7 @@ Your child writes a card for each of cylinderVolume(radius, height), coneVolume(
 4. "A ball of clay with a radius of 3 cm is rolled into a cylinder with a radius of 3 cm. How tall is the cylinder?" **Answer:** 36π = 9π × h, so 4 cm
 5. Bonus: "Is a container that holds twice as much always the better buy if it costs less than twice as much?" **Answer:** Yes, then its volume per dollar is higher, as long as you will use it all.
 
-**Mastery:** 3 of 4 correct, with each part found on its own line and a sentence answer.
+**Mastery:** 3 of 4 correct, with each part found on its own line and a sentence answer. If not yet, sketch the solid, color each part, and give each its own line, "Cylinder:" and "Cone:", before adding. Ask, "Whole ball or half?" Play Rocket Payload and ask items 1 and 2 again.
 
 ## Hands-on activities
 
