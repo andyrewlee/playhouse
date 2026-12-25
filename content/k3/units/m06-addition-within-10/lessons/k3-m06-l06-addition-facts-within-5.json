@@ -234,7 +234,7 @@
           {"text": "2 + 1", "bin": 0}
         ],
         "hints": [
-          "Look at the second number. Is it a 0, a 1, or the same as the first number?",
+          "Look at both numbers. Is one of them a 0? Is one of them a 1? Are they the same?",
           "Which trick goes with that? Put the card in that group."
         ]
       },
@@ -250,7 +250,7 @@
           {"text": "5 + 0", "bin": 0}
         ],
         "hints": [
-          "Look at the second number. Is it a 0, a 1, or the same as the first number?",
+          "Look at both numbers. Is one of them a 0? Is one of them a 1? Are they the same?",
           "Which trick goes with that? Put the card in that group."
         ]
       },

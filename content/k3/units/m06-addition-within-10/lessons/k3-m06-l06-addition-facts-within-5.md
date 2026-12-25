@@ -25,7 +25,7 @@ Cut two index cards in half and draw a line across the middle of each to make fo
 - **Warm-up:** Flash 3 fingers for two seconds and hide them. "How many? Did you count, or did you just know?"
 - **Ask, don't tell:** "What do you think 3 + 0 is? Why?" "You said 2 + 2 really fast. How did you know?" Then a mistake to catch: "Teddy says 4 + 1 is 4 because plus one doesn't change it. Is Teddy right?"
 - **If your child is stuck:** Put the fact on the five frame: "Red for the first number, yellow for the second. How many boxes are full?" Then ask which trick fits: plus zero, plus one, or a double. Show them, then let them do the next one themselves.
-- **When they get it right:** "How did you know without counting?" "Show me another way to make 5." Then try it in the car: "What's my double? I'm thinking of 2 and 2."
+- **When they get it right:** "How did you know without counting?" "Show me another way to make 5." Then try it in the car: "I'm thinking of a double, 2 and 2. What does it make?"
 - **Come back to it:** Two days later at bath time, ask "What's 4 and one more?" Next week, flash a domino at breakfast without warning.
 
 ## Day 1: Teach, step by step (about 15 minutes)
@@ -156,4 +156,4 @@ Two players. On your turn, spin twice, add the two numbers and say the fact ("2 
 
 ## Connect to life
 
-In the car, take turns: "What's my double? I'm thinking of 2 and 2." While your child counts out spoons for dinner, ask "You have 4. One more for a guest. How many now?"
+In the car, take turns: "I'm thinking of a double, 2 and 2. What does it make?" While your child counts out spoons for dinner, ask "You have 4. One more for a guest. How many now?"

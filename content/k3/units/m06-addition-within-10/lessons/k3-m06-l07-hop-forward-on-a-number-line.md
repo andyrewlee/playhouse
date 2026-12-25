@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Tape a straight line on the floor and lay sticky notes or paper squares numbered 0 to 10 along it, one big step apart, left to right. Print the 0-to-10 number line and pick a small toy to be the hopper. Have Teddy (any stuffed animal) nearby, plus a pencil. If you have stairs, you'll start there.
+Tape a straight line on the floor. Tape sticky notes or paper squares numbered 0 to 10 down beside it, one big step apart, left to right (loose paper slips under a hopping foot). Print the 0-to-10 number line and pick a small toy to be the hopper. Have Teddy (any stuffed animal) nearby, plus a pencil. If you have stairs, you'll start there.
 
 ## Questions to ask
 
