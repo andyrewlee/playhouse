@@ -12,7 +12,13 @@
  * marks the time as up, and the next answer ends the check.
  */
 import * as stylex from "@stylexjs/stylex"
-import { LEVEL_NAMES, LEVEL_IDS, SUBJECT_LEVELS, type LevelId } from "@playhouse/curriculum"
+import {
+	LEVEL_NAMES,
+	LEVEL_IDS,
+	startsFrom,
+	SUBJECT_LEVELS,
+	type LevelId,
+} from "@playhouse/curriculum"
 import { Effect, Schema, Stream } from "effect"
 import { Component, Subscription, UiSchema } from "effect/ui"
 import { Html, HtmlCommand } from "effect/ui/html"
@@ -36,7 +42,8 @@ import {
 	type StrandResult,
 } from "../../parent/placement"
 import { compareLevels, strandLabel } from "../../parent/strands"
-import { withSetup } from "../../state/setup"
+import { levelTracks } from "../../parent/year"
+import { setupOf, withSetup } from "../../state/setup"
 import { Settings } from "../atoms"
 import { sx } from "../sx"
 
@@ -122,7 +129,7 @@ export function unitName(unitId: string): string {
 const lastPhonics = PLACEMENT.findLast((i) => i.strand === "phonics")?.id
 
 /** One plain line per strand for the result. */
-export function strandLine(r: StrandResult, level: LevelId): string {
+export function strandLine(r: StrandResult, level: LevelId, english: LevelId = level): string {
 	if (r.checked && !r.start && r.best && r.strand === "phonics" && r.best.id !== lastPhonics)
 		return `Your child ${r.best.can}. The longer words come up in what they read in ${levelName(level)}, so there's nothing to go back for.`
 	if (r.checked && !r.start && r.best)
@@ -135,11 +142,15 @@ export function strandLine(r: StrandResult, level: LevelId): string {
 	// A subject can come from a grade of its own. Phonics and language are one subject, at the lower of the two.
 	const apart = SUBJECT_LEVELS.includes(r.start.level) && SUBJECT_LEVELS.includes(level)
 	const comes = r.strand === "math" ? "math comes" : "reading and writing come"
-	if (apart && (cmp < 0 || (cmp > 0 && r.strand === "math")))
+	if (apart && (cmp < 0 || (cmp > 0 && (r.strand === "math" || r.start.level === english))))
 		return `${lead} That's ${levelName(r.start.level)}, so ${comes} from there. You can change it in Settings.`
 	const [first] = SUBJECT_LEVELS
 	if (first && cmp < 0 && compareLevels(level, first) > 0)
 		return `${lead} That's before ${levelName(first)}, so ${comes} from the beginning of ${levelName(first)}. You can change it in Settings.`
+	if (apart && cmp > 0)
+		return r.strand === "phonics"
+			? `${lead} That's ahead of the rest of their reading and writing, which starts in ${levelName(english)}. The ${levelName(english)} word lessons come last, as review.`
+			: `${lead} That's ahead of their word reading. The two are taught together, so both start in ${levelName(english)}.`
 	if (cmp > 0)
 		return `${lead} That's ahead of ${levelName(level)}, so its ${levelName(level)} lessons come last, as review.`
 	if (cmp < 0)
@@ -152,6 +163,12 @@ const answers = (model: SetupPageModel): Given[] => model.given.map((g) => ({ ..
 /** The item the check shows now, if it is running and has one left. */
 const currentItem = (model: SetupPageModel) =>
 	model.step === "check" ? nextItem(answers(model), model.level) : null
+
+/** Everything from one unit: its own subject there, and the others as far into the year. */
+const atUnit = (unitId: string, usual: LevelId, age: number | undefined) => {
+	const level = courseUnit(unitId)?.level ?? usual
+	return { level, age, unitId, from: startsFrom(levelTracks(level), unitId) }
+}
 
 /** The check is over: show the suggestion and start at its unit. */
 const finished = (
@@ -233,7 +250,7 @@ export const SetupPage = Html.component({
 							strands: result.strands,
 							placedOn: $.props.today,
 						}
-					: { level: courseUnit(model.unitId)?.level ?? model.level, age, unitId: model.unitId }
+					: atUnit(model.unitId, model.level, age)
 			return $.run(Settings.set(withSetup($.reads.settings, choice))).emit(
 				SetupPageEvents.RequestedPage({ path: "" }),
 			)
@@ -378,6 +395,14 @@ function CheckStep(h: Html.H<SetupPageMessage>, model: SetupPageModel) {
 function ResultStep(h: Html.H<SetupPageMessage>, model: SetupPageModel) {
 	const result = suggestPlacement(answers(model), model.level)
 	const levelIds = courseLevelIds()
+	const english = setupOf(
+		withSetup(h.reads.settings, {
+			level: result.level,
+			unitId: result.unitId,
+			strands: result.strands,
+			placedOn: h.props.today,
+		}),
+	).subjects?.english
 	return sx(h.section, undefined, ps.card, s.step)
 		.key("result")
 		.attrs({ "aria-labelledby": "result-q", "aria-live": "polite" })
@@ -397,12 +422,14 @@ function ResultStep(h: Html.H<SetupPageMessage>, model: SetupPageModel) {
 				result.results.map((r) =>
 					h.li
 						.key(r.strand)
-						.children(h.b(`${strandLabel(r.strand)}:`), ` ${strandLine(r, result.level)}`),
+						.children(h.b(`${strandLabel(r.strand)}:`), ` ${strandLine(r, result.level, english)}`),
 				),
 			),
-			sx(h.p, undefined, ps.small, ps.muted).children(
-				"Lessons before each starting point aren't skipped for good: the review game checks them over the next days.",
-			),
+			// From Grade 1 a start is the beginning of a grade, so nothing in it lies before.
+			!SUBJECT_LEVELS.slice(1).includes(result.level) &&
+				sx(h.p, undefined, ps.small, ps.muted).children(
+					"Lessons before each starting point aren't skipped for good: the review game checks them over the next days.",
+				),
 			model.age !== null &&
 				levelForAge(model.age) !== result.level &&
 				Callout(
@@ -413,7 +440,12 @@ function ResultStep(h: Html.H<SetupPageMessage>, model: SetupPageModel) {
 			sx(h.div, undefined, s.unit).children(
 				FormField(
 					h,
-					{ id: "start-unit", label: "Or choose one place to start everything" },
+					{
+						id: "start-unit",
+						label: "Or choose one place to start everything",
+						description:
+							"Leaving school partway through the year? Choose the math unit your child had reached. The other subjects start as far into the year.",
+					},
 					(attrs) =>
 						Select(h)
 							.attrs(attrs)

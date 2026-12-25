@@ -49,7 +49,7 @@ import { StandardsPage } from "../islands/standards/StandardsPage"
 import { Attempts, CustomLesson, Log, Played, SelfChecks, Settings } from "../islands/atoms"
 import { isStrand, strandsOf } from "../parent/skillmap"
 import { planOrder } from "../parent/plan"
-import { markedLessons, schoolDay } from "../parent/year"
+import { childLessons, markedLessons, schoolDay } from "../parent/year"
 import { reviewGame } from "../parent/review"
 import { ParentGate, gateSum, passedGate } from "./ParentGate"
 import {
@@ -125,7 +125,9 @@ function review(back: string, reads: Reads, once: Once): Opened {
 	const level = reads.settings.current.level
 	// Worked out once, so the game doesn't change under the child as answers are saved.
 	return once("review", () => {
-		const game = reviewGame(reads.attempts, level, dayOf(new Date().toISOString()))
+		const game = reviewGame(reads.attempts, level, dayOf(new Date().toISOString()), {
+			lessons: childLessons(reads.settings),
+		})
 		if (!game) return plain(page(NothingToReviewPage, { back }))
 		return plain(
 			playerPage({

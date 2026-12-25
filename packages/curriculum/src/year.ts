@@ -593,6 +593,8 @@ export function habitsOf(
 	math: LevelId = level,
 	/** Whether Kindergarten's math is past `FACTS_BEGIN`. */
 	facts = false,
+	/** Whether the weekly math mix and the weekly book talk are for this day. */
+	{ mix, book } = { mix: weekday === 4, book: weekday === 3 },
 ): Habit[] {
 	const grade = gradeOfLevel(level) ?? 0
 	if (!isElementary(level)) {
@@ -669,9 +671,9 @@ export function habitsOf(
 	}
 	const older = grade >= 6
 	/** The parent reads Grade 1's whole book aloud, so on the day they talk about it, that is the reading aloud. */
-	const bookIsReadAloud = weekday === 3 && english === "g1" && hasBook(english)
+	const bookIsReadAloud = book && english === "g1" && hasBook(english)
 	const out: Habit[] = [
-		weekday === 4 && hasMix(math)
+		mix && hasMix(math)
 			? {
 					id: mixKey(math),
 					title: "Weekly math mix",
@@ -702,7 +704,7 @@ export function habitsOf(
 					},
 				]
 			: []),
-		...(weekday === 3 && hasBook(english)
+		...(book && hasBook(english)
 			? [
 					{
 						id: bookKey(english),
@@ -852,6 +854,34 @@ export interface PlanInput {
 	readonly today: string
 }
 
+const daysBefore = (day: string, n: number): string => {
+	const d = new Date(`${day}T12:00:00Z`)
+	d.setUTCDate(d.getUTCDate() - n)
+	return d.toISOString().slice(0, 10)
+}
+
+/** How many of a track's steps were done from one day up to another, played lessons with no tick too. */
+function doneSince(
+	track: Track,
+	log: readonly LogEntry[],
+	touched: Touched | undefined,
+	from: string,
+	to: string,
+): number {
+	const during = (day: string) => day >= from && day < to
+	const keys = new Set(track.steps.map((s) => s.key))
+	const ticks = log.filter((e) => keys.has(e.key) && during(e.day)).map((e) => e.key)
+	const ticked = new Set(ticks.map((key) => key.split(":")[0]!))
+	const lessons = new Set(track.steps.flatMap((s) => s.lessonId ?? []))
+	const played =
+		touched instanceof Map
+			? [...(touched as ReadonlyMap<string, string>)].filter(
+					([id, when]) => lessons.has(id) && !ticked.has(id) && during(when.slice(0, 10)),
+				)
+			: []
+	return new Set(ticks).size + played.length
+}
+
 /** 0 Monday to 6 Sunday. */
 export const weekdayOf = (day: string): number => (new Date(`${day}T12:00:00Z`).getUTCDay() + 6) % 7
 
@@ -882,11 +912,28 @@ export function planDay(input: PlanInput): DayPlan {
 	const now = new Set(log.filter((e) => e.day === today).map((e) => e.key))
 	const math = tracks.find((t) => t.id === "math")
 	const facts = pastLesson(math, before, FACTS_BEGIN, input.starts?.math)
-	const weekly = habitsOf(level, weekday, input.english, input.math, facts)
+	// Families who school four days a week miss the same weekday every week. What is for that day comes on the
+	// next one, once. A week with less than three days in it is never made up.
+	const missed = (days: number, kind: string) => {
+		const past = log.filter((e) => e.day < today && e.day >= daysBefore(today, days))
+		return new Set(past.map((e) => e.day)).size >= 3 && !past.some((e) => habitKind(e.key) === kind)
+	}
+	const weekly = habitsOf(level, weekday, input.english, input.math, facts, {
+		mix: weekday === 4 || (weekday === 0 && missed(6, "mix")),
+		book: weekday === 3 || (weekday === 4 && missed(4, "book")),
+	})
 	const lessons = tracks.flatMap((track): Block[] => {
 		// A track starts on whatever day a family does.
 		const begun = track.steps.some((s) => before.has(s.key))
-		const n = Math.max(stepsOn(track.perWeek, weekday), begun ? 0 : 1)
+		const trackLevel = (track.id === "math" ? input.math : input.english) ?? level
+		// A practice day is a lesson instead when the week is a lesson short, so a day off costs none.
+		const short =
+			weekday > 0 &&
+			practiceDay(track, trackLevel, false) !== undefined &&
+			(track.id === "math" || track.id === "english") &&
+			doneSince(track, log, input.touched, daysBefore(today, weekday), today) <
+				[0, 1, 2, 3].slice(0, weekday).reduce((n, d) => n + stepsOn(track.perWeek, d), 0)
+		const n = Math.max(stepsOn(track.perWeek, weekday), begun && !short ? 0 : 1)
 		const steps = nextSteps(track, before, n, input.starts?.[track.id])
 		if (steps.length > 0)
 			return steps.map((step) => ({
@@ -902,7 +949,7 @@ export function planDay(input: PlanInput): DayPlan {
 				? undefined
 				: practiceDay(
 						track,
-						(track.id === "math" ? input.math : input.english) ?? level,
+						trackLevel,
 						nextSteps(track, before, 1, input.starts?.[track.id]).length === 0,
 					)
 		const key = `practice:${track.id}`
@@ -969,10 +1016,33 @@ export function unitWeeks(track: Track, done: ReadonlySet<string>): UnitWeeks[] 
 	return [...out].map(([unitId, u]) => ({ unitId, track: track.id, ...u }))
 }
 
-/** The week of the plan a track has reached: 1 at the start. */
-export function weekReached(track: Track, done: ReadonlySet<string>): number {
-	const n = track.steps.filter((s) => done.has(s.key)).length
+const startOf = (track: Track, from: string | undefined): number =>
+	Math.max(0, from ? track.steps.findIndex((s) => s.lessonId === from) : 0)
+
+/** The week of the plan a track has reached: 1 at the start, or later for a family that began further in. */
+export function weekReached(track: Track, done: ReadonlySet<string>, from?: string): number {
+	const start = startOf(track, from)
+	const n = start + track.steps.slice(start).filter((s) => done.has(s.key)).length
 	return Math.min(YEAR_WEEKS, Math.floor(n / track.perWeek) + 1)
+}
+
+/**
+ * School weeks until a track's lessons are done, with so many school days in each. What lies before where the
+ * family began isn't counted: it comes last, for those who want it.
+ */
+export function weeksLeft(
+	track: Track,
+	done: ReadonlySet<string>,
+	days: number,
+	from?: string,
+): number {
+	const left = track.steps.slice(startOf(track, from)).filter((s) => !done.has(s.key)).length
+	// Math and English have practice days, which make room for the lessons of a day off.
+	const pace =
+		track.id === "math" || (track.id === "english" && track.perWeek > 3)
+			? Math.min(track.perWeek, days)
+			: (track.perWeek * days) / 5
+	return Math.ceil(left / pace)
 }
 
 // ---------------------------------------------------------------- the record

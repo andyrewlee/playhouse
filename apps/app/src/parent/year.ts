@@ -31,6 +31,7 @@ import { dayOf, type Attempt } from "../engine/mastery"
 import type { Played } from "../engine/played"
 import type { Settings } from "../engine/settings"
 import { setupOf } from "../state/setup"
+import { planOrder } from "./plan"
 
 export type { SchoolDay } from "@playhouse/curriculum"
 
@@ -127,6 +128,10 @@ export const yearLessons = (settings: Settings): CourseLesson[] | undefined => {
 	return [...ids].flatMap((id) => courseLesson(id) ?? [])
 }
 
+/** The lessons a child has this year, each subject from its own grade: what the reviews draw on. */
+export const childLessons = (settings: Settings): CourseLesson[] =>
+	yearLessons(settings) ?? planOrder(settings.current.level)
+
 /** Lessons of a level the family marked done on every one of their days. */
 export const markedLessons = (
 	level: LevelId,
@@ -174,6 +179,10 @@ export const touchedBefore = (
 /** Today's list, what to do now, what could come next and what to read tonight. */
 export const schoolDay = (family: Family, today: string): SchoolDay =>
 	schoolDayOf(levelFor(family), childFor(family), today)
+
+/** The lesson each subject starts at, for a family that didn't begin at the beginning. */
+export const startsOf = (family: Family, tracks: readonly Track[]) =>
+	childStarts(childFor(family), tracks)
 
 /** How far a family is through a track. */
 export interface Reached {

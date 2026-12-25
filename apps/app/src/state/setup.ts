@@ -13,6 +13,7 @@ import {
 	type LevelId,
 	type SubjectApart,
 	type SubjectLevels,
+	type TrackId,
 } from "@playhouse/curriculum"
 import { readLevel } from "../engine/fluency"
 import type { Settings } from "../engine/settings"
@@ -23,6 +24,8 @@ export interface Setup {
 	age?: number | undefined
 	/** The starting unit chosen for each level (a course unit id). */
 	starts: Partial<Record<LevelId, string>>
+	/** Where each subject starts, when the family chose a unit partway into the year. */
+	from?: Partial<Record<TrackId, string>>
 	/** Subjects taken from another grade than the child's own. */
 	subjects?: SubjectLevels
 	/** From the placement check: a starting lesson per strand. */
@@ -47,6 +50,7 @@ export function setupOf(s: Settings): Setup {
 	const out: Setup = { done: raw?.done === true, age: raw?.age, starts: raw?.starts ?? {} }
 	const subjects = subjectLevelsOf(s.current.level, raw?.subjects)
 	if (Object.keys(subjects).length > 0) out.subjects = subjects
+	if (raw?.from) out.from = raw.from
 	if (raw?.strands && raw.placedLevel && raw.placedOn) {
 		out.strands = raw.strands
 		out.placedLevel = raw.placedLevel
@@ -76,6 +80,7 @@ export function withSetup(
 		level: LevelId
 		age?: number | undefined
 		unitId?: string | undefined
+		from?: Setup["from"]
 		strands?: StrandStarts | undefined
 		placedOn?: string | undefined
 	},
@@ -84,6 +89,8 @@ export function withSetup(
 	const starts = { ...prev.starts }
 	if (choice.unitId) starts[choice.level] = choice.unitId
 	const setup: Setup = { done: true, age: choice.age ?? prev.age, starts }
+	const from = choice.unitId ? choice.from : prev.from
+	if (from && !choice.strands && Object.keys(from).length > 0) setup.from = from
 	if (choice.strands && choice.placedOn) {
 		setup.strands = choice.strands
 		setup.placedLevel = choice.level

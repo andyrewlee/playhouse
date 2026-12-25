@@ -65,7 +65,7 @@ A lesson takes one to three days. On day 1 you teach it together. On the later d
 
 **When they say "I'm not doing it",** offer two choices you can live with: which lesson comes first, or half now and half after lunch. If it goes on for more than two or three days, look at what they refuse. It is often one skill that has quietly become too hard.
 
-**When someone is sick, or it's a bad week,** stop. Read aloud if they want it. A short week can be one math lesson a day, or only reading. On the first day back, ask the quick check from the last lesson they finished, and do that lesson's last day again if it's shaky.
+**When someone is sick, or it's a bad week,** stop. Read aloud if they want it. A short week can be one math lesson a day, or only reading. On the first day back, even after weeks away, nothing is late: the list goes on from where you stopped. Ask the quick check from the last lesson they finished, and if it's shaky, press **Do this again** on that lesson. After a long break, keep the first few days short: reading, the Review game and one lesson.
 
 **When the writing is the trouble and not the thinking,** let them say the answer while you write it down. Keep the pencil for the writing lessons.
 
@@ -117,7 +117,7 @@ A brand-new skill, like how to divide, needs to be shown first: show one, do one
 
 **Ahead?** Go deeper before you go faster. Each lesson has **If your child is ready for more**. In math from Grade 2 on, each unit's guide ends with **Harder problems, if your child wants them**, with hints and full answers. To skip a unit, give its check first. If they pass, tick it off and go on.
 
-**Ahead in reading only?** Keep the grade's lessons, and put the extra time into longer books. Read the note beside a book first: it can be easy to read and still too old for them.
+**Ahead in reading only?** If they write like other children their age, keep the grade's English and put the extra time into longer books. If the starting check moved English up and the writing is too much, let them say it while you write it down. Read the note beside a book first: it can be easy to read and still too old for them.
 
 They can be in Grade 4 math and Grade 2 writing at the same time. Under Settings, "Each subject's grade" moves one subject. To move everything, change the level at the top of the menu.`,
 	},

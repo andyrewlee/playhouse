@@ -181,6 +181,8 @@ export interface Child {
 	readonly level: LevelId
 	/** The unit the family chose to start each level at. */
 	readonly units: Partial<Record<LevelId, string>>
+	/** Where each subject starts, for a family that began partway into the year (`startsFrom`). */
+	readonly from?: Partial<Record<TrackId, string>> | undefined
 	readonly strands?: StrandStarts | undefined
 	readonly log: readonly LogEntry[]
 	/** Days with no school (a trip, a visit), and what each is for. */
@@ -210,6 +212,59 @@ export function childTracks(level: CourseLevel, child: Pick<Child, "strands" | "
 	})
 }
 
+/**
+ * Where every subject starts when a family begins at a unit further into the year: the unit's own subject at
+ * the unit, and the others as far into their year. Science and history start with a whole unit.
+ */
+export function startsFrom(
+	tracks: readonly Track[],
+	unitId: string,
+): Partial<Record<TrackId, string>> {
+	const own = tracks.find((t) => t.steps.some((s) => s.unitId === unitId))
+	const at = own?.steps.findIndex((s) => s.unitId === unitId && s.lessonId) ?? 0
+	if (!own || at <= 0) return {}
+	const out: Partial<Record<TrackId, string>> = { [own.id]: own.steps[at]!.lessonId! }
+	for (const { id, steps } of tracks) {
+		if (id === own.id) continue
+		const aim = (at / own.steps.length) * steps.length
+		const near = steps
+			.flatMap((s, i) =>
+				s.lessonId &&
+				s.session === 1 &&
+				(id !== "world" || steps.findIndex((x) => x.unitId === s.unitId) === i)
+					? [{ lesson: s.lessonId, off: Math.abs(i - aim) }]
+					: [],
+			)
+			.sort((a, b) => a.off - b.off)[0]
+		if (near) out[id] = near.lesson
+	}
+	return out
+}
+
+/**
+ * A child who reads well past the grade, in a year whose English is still the grade's: its word study comes
+ * after the rest, so they aren't taught what they can do.
+ */
+function knownWordsLast(
+	track: Track,
+	level: CourseLevel,
+	strands: StrandStarts | undefined,
+): Track {
+	const phonics = strands?.phonics
+	if (track.id !== "english" || !phonics) return track
+	const at = LEVEL_IDS.findIndex((id) => phonics.startsWith(`${id}-`))
+	if (at <= LEVEL_IDS.indexOf(level.id)) return track
+	const known = (s: Step) => s.ready === undefined && /^[^-]+-f\d/.test(s.unitId)
+	return {
+		...track,
+		steps: [
+			...track.steps.filter((s) => !known(s) && s.ready === undefined),
+			...track.steps.filter(known),
+			...track.steps.filter((s) => s.ready !== undefined),
+		],
+	}
+}
+
 /** One level's own tracks. */
 function tracksIn(level: CourseLevel, child: Pick<Child, "strands">): Track[] {
 	const titles = new Map(level.units.map((u) => [u.id, u.title]))
@@ -220,12 +275,12 @@ function tracksIn(level: CourseLevel, child: Pick<Child, "strands">): Track[] {
 			levelOrder(level).filter((l) => !skip(l)),
 			child.strands,
 		),
-	})
+	}).map((t) => knownWordsLast(t, level, child.strands))
 }
 
 /** The lesson each track starts at: from the placement check, or the unit the family chose. */
 export function childStarts(
-	child: Pick<Child, "level" | "strands" | "units">,
+	child: Pick<Child, "level" | "strands" | "units" | "from">,
 	tracks: readonly Track[],
 ): Partial<Record<TrackId, string>> {
 	const out: Partial<Record<TrackId, string>> = {}
@@ -241,6 +296,8 @@ export function childStarts(
 	for (const t of tracks) {
 		const first = unit ? t.steps.find((s) => s.unitId === unit) : undefined
 		if (first?.lessonId) out[t.id] = first.lessonId
+		const from = child.from?.[t.id]
+		if (from && t.steps.some((s) => s.lessonId === from)) out[t.id] = from
 	}
 	return out
 }
@@ -389,12 +446,16 @@ export function childOf(
 	/** The day a timestamp falls on where the family is; in UTC when left out. */
 	dayOf: (iso: string) => string = (iso) => iso.slice(0, 10),
 ): Child {
-	const setup = (state.settings as { setup?: { starts?: unknown; strands?: unknown } } | undefined)
-		?.setup
+	const setup = (
+		state.settings as
+			| { setup?: { starts?: unknown; strands?: unknown; from?: unknown } }
+			| undefined
+	)?.setup
 	const object = (x: unknown) => (typeof x === "object" && x !== null ? x : {})
 	return {
 		level,
 		units: object(setup?.starts) as Child["units"],
+		from: setup?.from ? (object(setup.from) as Child["from"]) : undefined,
 		strands: setup?.strands ? (object(setup.strands) as StrandStarts) : undefined,
 		log: state.log ?? [],
 		off: daysOffOf(state.settings),

@@ -8,6 +8,7 @@ import {
 	LEVEL_NAMES,
 	unitWeeks,
 	weekReached,
+	weeksLeft,
 	YEAR_WEEKS,
 	type Track,
 	type UnitWeeks,
@@ -23,7 +24,7 @@ import { ps } from "../../components/parentStyles"
 import { courseUnit } from "../../course/data"
 import { fillText } from "../../course/personalize"
 import { addDays } from "../../engine/mastery"
-import { levelTracks, touchedBefore } from "../../parent/year"
+import { levelTracks, startsOf, touchedBefore } from "../../parent/year"
 import { Attempts, Log, Played, Settings } from "../atoms"
 import { ChoiceRow } from "../shared/ChoiceRow"
 import { sx } from "../sx"
@@ -54,6 +55,14 @@ const styles = stylex.create({
 
 const weeksOf = (u: UnitWeeks) =>
 	u.from === u.to ? `Week ${u.from}` : `Weeks ${u.from} to ${u.to}`
+
+/** "June 4, 2027": the day some weeks from now. */
+const dateIn = (today: string, weeks: number) =>
+	new Date(`${addDays(today, weeks * 7)}T12:00:00`).toLocaleDateString("en-US", {
+		month: "long",
+		day: "numeric",
+		year: "numeric",
+	})
 
 /** The first sentence of a unit's theme: enough to know what it is. */
 const firstSentence = (text: string) => /^.*?[.?!](?=\s|$)/.exec(text)?.[0] ?? text
@@ -115,12 +124,15 @@ export const YearPage = Html.component({
 		const track: Track | undefined = tracks.find((t) => t.id === model.track) ?? tracks[0]
 		if (!track) return sx(h.div, undefined, ps.page).children(h.h1.children("The year"))
 		const done = doneKeys(tracks, log, touchedBefore(attempts, played, addDays(h.props.today, 1)))
+		const from = startsOf({ settings, attempts, played, log }, tracks)[track.id]
+		const days = settings.weeklyGoal > 0 ? settings.weeklyGoal : 5
+		const left = weeksLeft(track, done, days, from)
 		const units = unitWeeks(track, done)
 		const here = units.find((u) => u.done < u.steps)?.unitId
 		return sx(h.div, undefined, ps.page).children(
 			PageHeader(h, {
 				title: "The year",
-				description: `${LEVEL_NAMES[level]}, in ${YEAR_WEEKS} weeks of 5 days. The weeks are a guide. Nothing here is ever late: Today always has the next thing to do.`,
+				description: `${LEVEL_NAMES[level]}, in ${YEAR_WEEKS} weeks of 5 days. Nothing here is ever late: Today always has the next thing to do, and the next grade can begin in any month.`,
 			}),
 			tracks.length > 1
 				? sx(h.div, undefined, styles.switch)
@@ -135,7 +147,7 @@ export const YearPage = Html.component({
 						)
 				: null,
 			sx(h.p, undefined, ps.muted).children(
-				`${track.name}: ${track.perWeek} ${track.perWeek === 1 ? "day" : "days"} a week${track.perWeek < 5 && track.id !== "world" && track.id !== "lessons" ? ", and practice on the others" : ""}. You are in week ${weekReached(track, done)}.`,
+				`${track.name}: ${track.perWeek} ${track.perWeek === 1 ? "day" : "days"} a week${track.perWeek < 5 && track.id !== "world" && track.id !== "lessons" ? ", and practice on the others" : ""}. You are in week ${weekReached(track, done, from)}.${left > 0 ? ` At ${days} school days a week with no weeks off, its lessons last until about ${dateIn(h.props.today, left)}.` : ""}`,
 			),
 			sx(h.ol, undefined, styles.list).children(
 				units.map((u) => UnitRow(h, u, settings.name, u.unitId === here)),

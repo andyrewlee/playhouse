@@ -5,6 +5,7 @@
  */
 import {
 	againKey,
+	childStarts,
 	changeDaysOff,
 	childBy,
 	childOf,
@@ -171,6 +172,7 @@ export function planFor(
 	const done = doneKeys(school.tracks, ticked(child.log), child.touchedBefore(today))
 	const really = doneKeys(school.tracks, ticked(asIs.log), asIs.touchedBefore(today))
 	const weekly = weeklyLevelsOf(kid)
+	const starts = childStarts(child, school.tracks)
 	return {
 		kid: kid.name,
 		level: level.name,
@@ -193,7 +195,7 @@ export function planFor(
 		})),
 		year: school.tracks.map((t) => ({
 			subject: t.name,
-			week: weekReached(t, really),
+			week: weekReached(t, really, starts[t.id]),
 			of: YEAR_WEEKS,
 			stepsDone: t.steps.filter((s) => really.has(s.key)).length,
 			steps: t.steps.length,

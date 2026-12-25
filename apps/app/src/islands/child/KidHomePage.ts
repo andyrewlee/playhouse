@@ -18,9 +18,8 @@ import { dayOf, type Attempt } from "../../engine/mastery"
 import type { Played } from "../../engine/played"
 import { dailyCapMs } from "../../engine/screentime"
 import type { Settings as AppSettings } from "../../engine/settings"
-import { planOrder } from "../../parent/plan"
 import { reviewGame } from "../../parent/review"
-import { nextOnScreen, schoolDay } from "../../parent/year"
+import { childLessons, nextOnScreen, schoolDay } from "../../parent/year"
 import { Attempts, Log, Played as PlayedAtom, Settings } from "../atoms"
 import { sx } from "../sx"
 import { kid, KidCalm, KidTiles, KidTop, type KidTile, type TileColor } from "./Kid"
@@ -69,7 +68,7 @@ export function kidHomeChoice(
 	log: readonly LogEntry[] = [],
 ): KidHomeChoice {
 	const level = settings.current.level
-	const plan = planOrder(level)
+	const plan = childLessons(settings)
 	// The first of today's lessons that has its screen part today, or the next one that does.
 	const step = nextOnScreen(schoolDay({ settings, attempts, played, log }, day))
 	const next = step?.lessonId ? courseLesson(step.lessonId) : undefined
