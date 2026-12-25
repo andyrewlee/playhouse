@@ -10,7 +10,7 @@ A fraction is already a multiplication: 3/8 is 3 × 1/8, the way 30 is 3 × 10. 
 
 ## Prep
 
-About 10 minutes.
+About 10 minutes if you print the cards, 15 if you write them.
 
 - **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m09-l01-cards-to-cut.pdf), or write them by hand.
 - 7 quarters (or 7 matching coins or buttons that you call quarters), hidden in your closed hand.

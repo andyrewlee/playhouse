@@ -12,7 +12,7 @@ Lesson 1 showed a fraction as pieces you can hold. The number line shows the sam
 
 About 10 minutes.
 
-- Make a floor number line in a hallway: a strip of painter's tape about 3 meters long (or a long paper strip). Using a tape measure or meter stick, mark 0, 1, 2 and 3 a meter apart, then mark every third between them (about 33 centimeters apart). Label only 0, 1, 2 and 3 for now.
+- Make a floor number line in a hallway: a strip of painter's tape about 3 meters long (or a long paper strip). Using a tape measure or meter stick, mark 0, 1, 2 and 3 a meter apart, then mark every third between them (about 33 centimeters apart). No hallway? Make it 90 centimeters on a table, with a mark every 10. Label only 0, 1, 2 and 3 for now.
 - A small toy for each player, one sticky note and two dice.
 - On paper, draw a line from 0 to 3 marked in fourths, with only the whole numbers labeled.
 - A marker, index cards, paper and a pencil.

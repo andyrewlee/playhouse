@@ -146,7 +146,7 @@ Each round, each player writes a multiplication such as 3 × 2/5 on a card and p
 
 **You need:** boxes and bags from the kitchen with serving sizes on the label, paper and a pencil
 
-Cereal, oats, rice and pasta labels often list a serving such as 3/4 cup or 2/3 cup. Each player picks a package, writes a story ("Our family of 5 each eats one serving of 3/4 cup of cereal"), draws it and solves it (15/4 cups, between 3 and 4). A solved story with a drawing scores a point, and a story that uses a label nobody else picked scores 2.
+Cereal, oats, rice and pasta labels often list a serving such as 3/4 cup or 2/3 cup. Each player picks a package, writes a story ("5 hungry people each eat one serving of 3/4 cup of cereal"), draws it and solves it (15/4 cups, between 3 and 4). A solved story with a drawing scores a point, and a story that uses a label nobody else picked scores 2.
 
 ## Connect to life
 
