@@ -3,6 +3,7 @@
  * buttons over it, and the printables draw the same lines on paper.
  */
 import type { Paint, Prim } from "@playhouse/art"
+import { figureArt, isFigure } from "./figures"
 import { markName, type Coin, type Model } from "./models"
 
 export interface ModelText {
@@ -69,6 +70,31 @@ const plane = (m: Extract<Model, { kind: "coordinate-plane" }>) => {
 	}
 }
 
+/** Where the line through two points enters and leaves the grid. */
+function across(
+	p: { x: number; y: number },
+	q: { x: number; y: number },
+	min: number,
+	max: number,
+): readonly [readonly [number, number], readonly [number, number]] | undefined {
+	const [dx, dy] = [q.x - p.x, q.y - p.y]
+	if (dx === 0 && dy === 0) return undefined
+	let [from, to] = [-Infinity, Infinity]
+	for (const [start, move] of [
+		[p.x, dx],
+		[p.y, dy],
+	] as const) {
+		if (move === 0) continue
+		const [a, b] = [(min - start) / move, (max - start) / move]
+		from = Math.max(from, Math.min(a, b))
+		to = Math.min(to, Math.max(a, b))
+	}
+	return [
+		[p.x + dx * from, p.y + dy * from],
+		[p.x + dx * to, p.y + dy * to],
+	]
+}
+
 /** Drawn as their real sizes compare: a dime is the smallest. */
 const COIN: Readonly<Record<Coin, { r: number; fill: Paint; worth: string }>> = {
 	penny: { r: 15.5, fill: "orange", worth: "1¢" },
@@ -103,9 +129,20 @@ function barGraph(m: Graph): ModelDrawing {
 	prims.push(line(left, top - 2, left, base, 2.2))
 	m.bars.forEach((bar, i) => {
 		const high = (bar.value / step) * gap
-		const x = left + i * slot + slot * 0.2
+		// the bars of a histogram touch
+		const share = m.as === "histogram" ? 1 : 0.6
+		const x = left + (i + (1 - share) / 2) * slot
 		if (high > 0)
-			prims.push(box(x, base - high, slot * 0.6, high, GRAPH_PAINT[i % GRAPH_PAINT.length]!, 1.6))
+			prims.push(
+				box(
+					x,
+					base - high,
+					slot * share,
+					high,
+					m.as === "histogram" ? "blue" : GRAPH_PAINT[i % GRAPH_PAINT.length]!,
+					1.6,
+				),
+			)
 		texts.push({ x: left + (i + 0.5) * slot, y: base + 9, size: labelSize, text: bar.label })
 	})
 	return { w, h: base + 18, prims, texts }
@@ -140,8 +177,24 @@ function pictureGraph(m: Graph): ModelDrawing {
 
 /** `spare`: how much of an array's empty grid to show, for a child to choose from. */
 export function modelArt(m: Model, spare?: { rows: number; columns: number }): ModelDrawing {
+	if (isFigure(m)) return figureArt(m)
 	switch (m.kind) {
 		case "fraction": {
+			if (m.as === "triangles") {
+				const [a, b, c, d, mid] = ["8 8", "92 8", "92 92", "8 92", "50 50"]
+				const cuts =
+					m.parts === 2
+						? [`M${a} L${c} L${d} Z`, `M${a} L${b} L${c} Z`]
+						: [[a, b] as const, [b, c] as const, [c, d] as const, [d, a] as const].map(
+								([p, q]) => `M${p} L${q} L${mid} Z`,
+							)
+				return {
+					w: 100,
+					h: 100,
+					prims: cuts.map((cut, i) => path(cut, i < m.shaded ? "blue" : "white", 2.5)),
+					texts: [],
+				}
+			}
 			if (m.uneven) {
 				// each part is a different size, the first the largest
 				const sizes = Array.from({ length: m.parts }, (_, i) => m.parts + 1 - i)
@@ -268,10 +321,33 @@ export function modelArt(m: Model, spare?: { rows: number; columns: number }): M
 				)
 				if (v % every !== 0) continue
 				const size = Math.min(7, cell * 0.8)
-				texts.push({ x: at(v, 0)[0], y: at(v, 0)[1] + 6, size, text: String(v) })
-				if (v !== 0) texts.push({ x: at(0, v)[0] - 6, y: at(0, v)[1], size, text: String(v) })
+				// along the edges, where no point covers them
+				texts.push({ x: at(v, min)[0], y: at(v, min)[1] + 6, size, text: String(v) })
+				if (v !== 0 || min < 0)
+					texts.push({ x: at(min, v)[0] - 6, y: at(min, v)[1], size, text: String(v) })
 			}
-			for (const p of m.points) prims.push(dot(...at(p.x, p.y), 3.6, "red", 1.5))
+			const joined = (points: typeof m.points, stroke: Paint, closed: boolean) => {
+				for (let i = closed ? 0 : 1; i < points.length; i++) {
+					const [p, q] = [points.at(i - 1)!, points[i]!]
+					prims.push(line(...at(p.x, p.y), ...at(q.x, q.y), 2, stroke))
+				}
+			}
+			if (m.image) {
+				joined(m.image, "blue", m.image.length > 2)
+				for (const p of m.image) prims.push(dot(...at(p.x, p.y), 2.8, "blue", 1.2))
+			}
+			if (m.join === "line")
+				for (let i = 0; i + 1 < m.points.length; i += 2) {
+					const ends = across(m.points[i]!, m.points[i + 1]!, min, m.max)
+					if (ends)
+						prims.push(line(...at(...ends[0]), ...at(...ends[1]), 2, i === 0 ? "red" : "green"))
+				}
+			else if (m.join) joined(m.points, "red", m.join === "shape")
+			m.points.forEach((p, i) => {
+				const [x, y] = at(p.x, p.y)
+				prims.push(dot(x, y, m.join ? 2.8 : 3.6, "red", 1.5))
+				if (m.names?.[i]) texts.push({ x: x + 6, y: y - 6, size: 8, text: m.names[i] })
+			})
 			return { w: GRID.size, h: GRID.size, prims, texts }
 		}
 		case "clock": {
@@ -340,7 +416,7 @@ export function modelArt(m: Model, spare?: { rows: number; columns: number }): M
 			}
 		}
 		case "graph":
-			return m.as === "bar" ? barGraph(m) : pictureGraph(m)
+			return m.as === "picture" ? pictureGraph(m) : barGraph(m)
 		case "coins": {
 			// biggest coins 40 wide, six to a row
 			const across = Math.min(6, m.coins.length)

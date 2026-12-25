@@ -5,15 +5,27 @@
  * choice, riding a thing in a game, on a worksheet, and as something to work with (the "model"
  * screen, where the child sets the tool and the model is what it should show).
  */
+import {
+	FIGURE_KINDS,
+	FIGURE_SCHEMAS,
+	FIGURE_TOOLS,
+	figureLabel,
+	figureProblem,
+	isFigure,
+	type Figure,
+} from "./figures"
 import * as Schema from "effect/Schema"
 
 export type Model =
-	/** `shaded` of `parts` equal parts of one whole. `uneven`: seen, not set, cut in parts that aren't equal. */
+	/**
+	 * `shaded` of `parts` equal parts of one whole. Seen, not set: `uneven`, cut in parts that aren't
+	 * equal, and "triangles", a square cut corner to corner in 2 or 4.
+	 */
 	| {
 			kind: "fraction"
 			parts: number
 			shaded: number
-			as?: "bar" | "circle"
+			as?: "bar" | "circle" | "triangles"
 			uneven?: boolean
 	  }
 	/**
@@ -24,7 +36,17 @@ export type Model =
 	/** Rows and columns of squares. */
 	| { kind: "array"; rows: number; columns: number }
 	/** Points on a grid from `min` (default 0) to `max` both ways. */
-	| { kind: "coordinate-plane"; min?: number; max: number; points: { x: number; y: number }[] }
+	| {
+			kind: "coordinate-plane"
+			min?: number
+			max: number
+			points: { x: number; y: number }[]
+			/** Seen, not set: a "line" through each two points, a "path" joining them in order, or a closed "shape". */
+			join?: "line" | "path" | "shape"
+			/** Seen, not set: a name by each point, and a second shape, such as where the first one moves to. */
+			names?: string[]
+			image?: { x: number; y: number }[]
+	  }
 	| { kind: "clock"; hour: number; minute: number }
 	| { kind: "base-ten"; hundreds?: number; tens: number; ones: number }
 	/** Seen, not set: an angle of so many degrees. */
@@ -34,13 +56,15 @@ export type Model =
 	/** Seen, not set: a bar graph or a picture graph. Its scale goes up by `step` (default 1). */
 	| {
 			kind: "graph"
-			as: "bar" | "picture"
+			as: "bar" | "picture" | "histogram"
 			title?: string
 			bars: { label: string; value: number }[]
 			step?: number
 	  }
 	/** Seen, not set: coins to count, in the order given. */
 	| { kind: "coins"; coins: Coin[] }
+	/** Seen, not set: the drawings of figures.ts. */
+	| Figure
 
 export const COINS = ["penny", "nickel", "dime", "quarter"] as const
 export type Coin = (typeof COINS)[number]
@@ -67,13 +91,14 @@ export const MODEL_KINDS = [
 	"lines",
 	"graph",
 	"coins",
+	...FIGURE_KINDS,
 ] as const
 
 /** What each math tool shows, with an example: for agents. */
 export const MODEL_TOOLS: { readonly [K in Model["kind"]]: { about: string; example: Model } } = {
 	fraction: {
 		about:
-			'Equal parts of one whole, some colored. as: "bar" (the default) or "circle". uneven: true cuts it in parts that are not equal, to look at.',
+			'Equal parts of one whole, some colored. as: "bar" (the default) or "circle". To look at only: uneven: true cuts it in parts that are not equal, and as: "triangles" is a square cut corner to corner in 2 or 4.',
 		example: { kind: "fraction", parts: 4, shaded: 3 },
 	},
 	"number-line": {
@@ -86,7 +111,9 @@ export const MODEL_TOOLS: { readonly [K in Model["kind"]]: { about: string; exam
 		example: { kind: "array", rows: 3, columns: 4 },
 	},
 	"coordinate-plane": {
-		about: "Points on a grid. Give min for a grid with negative numbers.",
+		about:
+			'Points on a grid. Give min for a grid with negative numbers. To look at only: join draws a "line" through each two points, a "path" from point to point, or a closed "shape"; names puts a letter by each point; image draws a second shape in blue.',
+
 		example: { kind: "coordinate-plane", max: 6, points: [{ x: 2, y: 5 }] },
 	},
 	clock: {
@@ -104,7 +131,7 @@ export const MODEL_TOOLS: { readonly [K in Model["kind"]]: { about: string; exam
 	},
 	graph: {
 		about:
-			'A graph to read. as: "bar" or "picture". Each bar has a short label and a value. step is what one line of the scale, or one picture, stands for (default 1); a picture graph can end in half a picture.',
+			'A graph to read. as: "bar", "picture" or "histogram" (bars that touch, labels such as 10-19). Each bar has a short label and a value. step is what one line of the scale, or one picture, stands for (default 1); a picture graph can end in half a picture.',
 		example: {
 			kind: "graph",
 			as: "bar",
@@ -119,6 +146,7 @@ export const MODEL_TOOLS: { readonly [K in Model["kind"]]: { about: string; exam
 		about: `Coins to look at and count: ${COINS.join(", ")}.`,
 		example: { kind: "coins", coins: ["quarter", "dime", "penny"] },
 	},
+	...FIGURE_TOOLS,
 }
 
 const opt = Schema.optionalKey
@@ -131,12 +159,16 @@ const whole = (min: number, max: number) =>
 		),
 	)
 
+const gridPoints = Schema.mutable(
+	Schema.Array(Schema.Struct({ x: whole(-10, 12), y: whole(-10, 12) })),
+)
+
 export const ModelSchema = Schema.Union([
 	Schema.Struct({
 		kind: Schema.Literal("fraction"),
 		parts: whole(1, 24),
 		shaded: whole(0, 24),
-		as: opt(Schema.Literals(["bar", "circle"])),
+		as: opt(Schema.Literals(["bar", "circle", "triangles"])),
 		uneven: opt(Schema.Boolean),
 	}),
 	Schema.Struct({
@@ -152,7 +184,10 @@ export const ModelSchema = Schema.Union([
 		kind: Schema.Literal("coordinate-plane"),
 		min: opt(whole(-10, 0)),
 		max: whole(2, 12),
-		points: Schema.mutable(Schema.Array(Schema.Struct({ x: whole(-10, 12), y: whole(-10, 12) }))),
+		points: gridPoints,
+		join: opt(Schema.Literals(["line", "path", "shape"])),
+		names: opt(Schema.mutable(Schema.Array(Schema.String))),
+		image: opt(gridPoints),
 	}),
 	Schema.Struct({ kind: Schema.Literal("clock"), hour: whole(1, 12), minute: whole(0, 59) }),
 	Schema.Struct({
@@ -169,7 +204,7 @@ export const ModelSchema = Schema.Union([
 	}),
 	Schema.Struct({
 		kind: Schema.Literal("graph"),
-		as: Schema.Literals(["bar", "picture"]),
+		as: Schema.Literals(["bar", "picture", "histogram"]),
 		title: opt(Schema.String),
 		bars: Schema.mutable(
 			Schema.Array(Schema.Struct({ label: Schema.String, value: whole(0, 1000) })),
@@ -180,15 +215,19 @@ export const ModelSchema = Schema.Union([
 		kind: Schema.Literal("coins"),
 		coins: Schema.mutable(Schema.Array(Schema.Literals(COINS))),
 	}),
+	...FIGURE_SCHEMAS,
 ])
 
 const TICKS = 40
 
 /** What can't be drawn or answered about a model of the right shape, or undefined. */
 export function modelProblem(model: Model): string | undefined {
+	if (isFigure(model)) return figureProblem(model)
 	switch (model.kind) {
 		case "fraction":
 			if (model.uneven && model.parts < 2) return "uneven needs 2 or more parts"
+			if (model.as === "triangles" && (model.uneven || (model.parts !== 2 && model.parts !== 4)))
+				return "triangles are 2 or 4 equal parts"
 			return model.shaded > model.parts ? "shaded can't be more than parts" : undefined
 		case "graph": {
 			const step = model.step ?? 1
@@ -218,7 +257,16 @@ export function modelProblem(model: Model): string | undefined {
 		case "coordinate-plane": {
 			const min = model.min ?? 0
 			if (model.points.length === 0 || model.points.length > 6) return "give 1 to 6 points"
-			return model.points.some((p) => [p.x, p.y].some((n) => n < min || n > model.max))
+			if (model.join === "line" && model.points.length % 2 !== 0) return "a line needs two points"
+			if (model.join === "shape" && model.points.length < 3) return "a shape needs 3 points"
+			if (model.names && model.names.length !== model.points.length)
+				return "give one name for each point"
+			if (model.names?.some((n) => n.length > 3)) return "a point's name takes 3 letters or fewer"
+			if (model.image && (model.image.length < 1 || model.image.length > 6))
+				return "an image has 1 to 6 points"
+			return [...model.points, ...(model.image ?? [])].some((p) =>
+				[p.x, p.y].some((n) => n < min || n > model.max),
+			)
 				? "every point must be on the grid"
 				: undefined
 		}
@@ -253,11 +301,12 @@ export function markName(m: Extract<Model, { kind: "number-line" }>, mark: numbe
 
 /** What a model shows, in words that don't give the answer's name away: for screen readers and speech. */
 export function modelLabel(model: Model): string {
+	if (isFigure(model)) return figureLabel(model)
 	switch (model.kind) {
 		case "fraction":
 			if (model.uneven)
 				return `a ${model.as === "circle" ? "circle" : "bar"} cut in ${model.parts}, with ${model.shaded} shaded`
-			return `a ${model.as === "circle" ? "circle" : "bar"} in ${plural(model.parts, "equal part")}, ${model.shaded} shaded`
+			return `a ${model.as === "circle" ? "circle" : model.as === "triangles" ? "square cut corner to corner" : "bar"} in ${plural(model.parts, "equal part")}, ${model.shaded} shaded`
 		case "number-line":
 			if (model.xs)
 				return `a line plot from ${model.from} to ${model.to}, with ${model.xs
@@ -269,7 +318,16 @@ export function modelLabel(model: Model): string {
 			return `${plural(model.rows, "row")} of ${model.columns}`
 		case "coordinate-plane":
 			if (model.points.length === 0) return "a grid with no points on it"
-			return `a grid with ${model.points.length === 1 ? "a point" : "points"} at ${model.points.map((p) => `(${p.x}, ${p.y})`).join(" and ")}`
+			return [
+				`a grid with ${model.points.length === 1 ? "a point" : "points"} at ${model.points.map((p, i) => `${model.names?.[i] ? `${model.names[i]} ` : ""}(${p.x}, ${p.y})`).join(" and ")}`,
+				model.join === "line" && "with a line through each two",
+				model.join === "path" && "joined in order",
+				model.join === "shape" && "joined in a shape",
+				model.image &&
+					`a second shape at ${model.image.map((p) => `(${p.x}, ${p.y})`).join(" and ")}`,
+			]
+				.filter(Boolean)
+				.join(", ")
 		case "clock":
 			return `a clock, short hand by ${model.hour}, long hand at ${model.minute} minutes`
 		case "base-ten":
@@ -285,7 +343,7 @@ export function modelLabel(model: Model): string {
 		case "lines":
 			return LINES_LOOK[model.show]
 		case "graph":
-			return `a ${model.as} graph${model.title ? `, ${model.title}` : ""}: ${model.bars.map((b) => `${b.label} ${b.value}`).join(", ")}`
+			return `a ${model.as === "histogram" ? "histogram" : `${model.as} graph`}${model.title ? `, ${model.title}` : ""}: ${model.bars.map((b) => `${b.label} ${b.value}`).join(", ")}`
 		case "coins":
 			return model.coins.map((c) => `a ${c}`).join(", ")
 	}
@@ -293,6 +351,7 @@ export function modelLabel(model: Model): string {
 
 /** The tool as the child finds it, before setting it. */
 export function blankModel(model: Model): Model {
+	if (isFigure(model)) return model
 	switch (model.kind) {
 		case "fraction":
 			return { ...model, shaded: 0 }
@@ -321,6 +380,7 @@ export function blankModel(model: Model): Model {
 
 /** Why a child can only look at this tool, or undefined for one they can set. */
 export function seenOnly(model: Model): string | undefined {
+	if (isFigure(model)) return model.kind
 	switch (model.kind) {
 		case "angle":
 		case "lines":
@@ -330,7 +390,13 @@ export function seenOnly(model: Model): string | undefined {
 		case "number-line":
 			return model.xs ? "line plot (xs)" : undefined
 		case "fraction":
-			return model.uneven ? "uneven fraction" : undefined
+			return model.uneven
+				? "uneven fraction"
+				: model.as === "triangles"
+					? "fraction in triangles"
+					: undefined
+		case "coordinate-plane":
+			return model.join || model.names || model.image ? "grid with lines or names" : undefined
 		default:
 			return undefined
 	}

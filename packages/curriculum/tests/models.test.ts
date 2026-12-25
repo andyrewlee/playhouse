@@ -7,6 +7,7 @@ import {
 	modelLabel,
 	modelMatches,
 	modelProblem,
+	seenOnly,
 	modelSpots,
 	modelSteps,
 	type Model,
@@ -112,6 +113,41 @@ describe("math tools", () => {
 		const sizes = modelArt(cut).prims.map((prim) => JSON.stringify(prim))
 		expect(new Set(sizes).size).toBe(3)
 		expect(modelLabel(cut)).toBe("a bar cut in 3, with 0 shaded")
+	})
+
+	test("lines on a grid run to its edges, and names, joins and images can only be looked at", () => {
+		const grid = { kind: "coordinate-plane", min: -4, max: 4 } as const
+		const points = [
+			{ x: 0, y: 1 },
+			{ x: 1, y: 3 },
+		]
+		const drawn = modelArt({ ...grid, points, join: "line" }).prims
+		const slope = drawn.filter((p) => p.t === "line" && p.stroke === "red")
+		expect(slope).toHaveLength(1)
+		// y = 2x + 1 enters at (-2.5, -4) and leaves at (1.5, 4)
+		expect(slope[0]).toMatchObject({ x1: 30, y1: 108, x2: 78, y2: 12 })
+		expect(seenOnly({ ...grid, points })).toBeUndefined()
+		expect(seenOnly({ ...grid, points, join: "line" })).toBeDefined()
+		expect(modelProblem({ ...grid, points: points.slice(1), join: "line" })).toContain("two points")
+		expect(modelProblem({ ...grid, points, names: ["A"] })).toContain("each point")
+	})
+
+	test("a figure that would not fit is refused", () => {
+		const y = { name: "liters", max: 40, step: 10 }
+		const points = [{ x: 60, y: 10 }]
+		expect(
+			modelProblem({ kind: "scatter", x: { name: "minutes", max: 50, step: 10 }, y, points }),
+		).toContain("on the graph")
+		expect(modelProblem({ kind: "transversal", angles: ["x"] })).toContain("8 angles")
+		expect(modelProblem({ kind: "table", head: ["a", "b"], rows: [["1"]] })).toContain(
+			"each heading",
+		)
+		expect(modelProblem({ kind: "ruler", unit: "inches", length: 6, to: 4.3, parts: 4 })).toContain(
+			"on a mark",
+		)
+		expect(modelProblem({ kind: "fraction", as: "triangles", parts: 3, shaded: 0 })).toContain(
+			"2 or 4",
+		)
 	})
 
 	test("each is drawn inside its box, with nothing that isn't a number", () => {

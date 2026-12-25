@@ -71,6 +71,16 @@ A `model` is a math tool drawn the same way on screens, in games and on paper. I
 | Coins, 1 to 12 (seen, never set) | `{ "kind": "coins", "coins": ["quarter", "dime", "penny"] }` |
 | Line plot: how many Xs stand above each mark; the `point` isn't drawn (seen, never set) | `{ "kind": "number-line", "from": 0, "to": 1, "parts": 4, "point": 0, "xs": [0, 2, 3, 1, 0] }` |
 | Parts that are not equal (seen, never set) | `{ "kind": "fraction", "parts": 3, "shaded": 0, "uneven": true }` |
+| A square cut corner to corner in 2 or 4 (seen, never set) | `{ "kind": "fraction", "as": "triangles", "parts": 4, "shaded": 1 }` |
+| Histogram: bars that touch (seen, never set) | `{ "kind": "graph", "as": "histogram", "bars": [{ "label": "0-9", "value": 2 }, { "label": "10-19", "value": 5 }] }` |
+| Lines on a grid: `join` is `line` (through each two points), `path` or `shape` (seen, never set) | `{ "kind": "coordinate-plane", "min": -5, "max": 5, "points": [{ "x": 0, "y": 2 }, { "x": 1, "y": 0 }], "join": "line" }` |
+| A lettered shape on a grid and its `image` (seen, never set) | `{ "kind": "coordinate-plane", "min": -5, "max": 5, "points": [{ "x": 1, "y": 1 }, { "x": 4, "y": 1 }, { "x": 4, "y": 5 }], "names": ["A", "B", "C"], "join": "shape", "image": [{ "x": -1, "y": 1 }, { "x": -4, "y": 1 }, { "x": -4, "y": 5 }] }` |
+| Scatter plot or line graph with named scales; `fit` is a line's two ends, `join` joins the points (seen, never set) | `{ "kind": "scatter", "x": { "name": "minutes", "max": 50, "step": 10 }, "y": { "name": "liters", "max": 40, "step": 10 }, "points": [{ "x": 10, "y": 8 }, { "x": 40, "y": 33 }], "fit": [{ "x": 0, "y": 0 }, { "x": 48, "y": 40 }] }` |
+| Box plot (seen, never set) | `{ "kind": "box-plot", "from": 0, "to": 20, "step": 2, "low": 3, "q1": 6, "median": 10, "q3": 13, "high": 19 }` |
+| Two parallel lines and one across; eight angles, numbered 1 to 8 without `angles` (seen, never set) | `{ "kind": "transversal", "angles": ["110°", "", "", "", "x", "", "", ""] }` |
+| Triangle: `sides` bottom, left, right; `angles` and `corners` bottom left, top, bottom right; also `right`, `outside`, `across` (seen, never set) | `{ "kind": "triangle", "right": true, "sides": ["4", "3", "?"] }` |
+| Table (seen, never set) | `{ "kind": "table", "head": ["", "bus", "walks"], "rows": [["Grade 7", "12", "8"], ["Grade 8", "15", "?"]] }` |
+| A bar on a ruler (seen, never set) | `{ "kind": "ruler", "unit": "inches", "length": 6, "from": 0, "to": 4, "parts": 2 }` |
 
 ### Grids
 
