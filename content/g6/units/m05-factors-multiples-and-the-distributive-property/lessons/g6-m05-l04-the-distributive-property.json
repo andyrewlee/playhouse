@@ -80,79 +80,106 @@
       {
         "type": "choose",
         "say": "Which is the same as 6 × (40 + 7)?",
-        "options": [{"text": "6 × 40 + 6 × 7"}, {"text": "6 × 40 + 7"}, {"text": "6 + 40 + 7"}],
-        "answer": 0,
-        "hints": [
-          "The 6 multiplies everything inside the parentheses. How many parts are inside?",
-          "Is the 7 multiplied by 6 in every choice? Which choice multiplies both the 40 and the 7?"
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "An area model splits a rectangle into two parts: 240 square units and 42 square units. What is the total area?",
-        "a": 240,
-        "b": 42,
-        "op": "+",
-        "options": [272, 282, 292],
-        "answer": 282,
-        "hints": [
-          "Add the tens first: 240 + 40. Then add the last 2.",
-          "240 + 40 is 280. What is 2 more?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A rectangle is 8 units tall. It is split into a part 30 units long and a part 4 units long. What is its total area in square units?",
-        "options": [{"text": "244"}, {"text": "272"}, {"text": "42"}],
+        "options": [
+          {"text": "6 × 40 + 7"},
+          {"text": "6 × 40 + 6 × 7"},
+          {"text": "6 + 40 + 6 + 7"},
+          {"text": "46 × 13"},
+          {"text": "6 × 40 × 7"}
+        ],
         "answer": 1,
         "hints": [
-          "Find the area of each part: 8 × 30 and 8 × 4.",
-          "The parts are 240 and 32 square units. Add them."
+          "Think of 6 piles with 4 dimes and 7 pennies in each. How many piles have pennies?",
+          "Estimate 6 × 47. Which choice comes out close to that?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each product to its two parts.",
+        "items": [
+          {"text": "7 × 23"},
+          {"text": "6 × 47"},
+          {"text": "4 × 58"},
+          {"text": "9 × 34"}
+        ],
+        "spots": [{"text": "240 + 42"}, {"text": "270 + 36"}, {"text": "140 + 21"}, {"text": "200 + 32"}],
+        "answer": [2, 0, 3, 1],
+        "layout": "column",
+        "hints": [
+          "Split the second number into tens and ones. What does each part make?",
+          "Start with the tens: what is 7 × 20? 6 × 40? 4 × 50? 9 × 30?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which is the same as 8 × 99?",
-        "options": [{"text": "8 × 100 − 1"}, {"text": "8 × 9 + 8 × 9"}, {"text": "8 × 100 − 8 × 1"}],
-        "answer": 2,
+        "say": "A pack of gum costs 99 cents. How can you find the cost of 8 packs, in cents?",
+        "options": [{"text": "8 × 100 - 1"}, {"text": "8 × 100 - 8"}, {"text": "8 × 100 + 8"}, {"text": "8 × 90 + 9"}],
+        "answer": 1,
         "hints": [
-          "99 is 100 − 1. The 8 multiplies both the 100 and the 1.",
-          "8 × 9 + 8 × 9 is 8 × 18, not 8 × 99. Which choice takes away 8 groups of 1?"
+          "If each pack cost a whole dollar, what would 8 packs cost?",
+          "How many of the packs are 1 cent cheaper than a dollar?"
         ]
       },
       {
         "type": "order",
-        "say": "Put the steps for 7 × 23 in order, from the problem to the answer.",
+        "say": "Put the steps for 8 × 37 in order, from the problem to the answer.",
         "items": [
-          {"text": "7 × 23"},
-          {"text": "7 × (20 + 3)"},
-          {"text": "7 × 20 + 7 × 3"},
-          {"text": "140 + 21"},
-          {"text": "161"}
+          {"text": "8 × 37"},
+          {"text": "8 × (30 + 7)"},
+          {"text": "8 × 30 + 8 × 7"},
+          {"text": "240 + 56"},
+          {"text": "296"}
         ],
         "hints": [
-          "First split 23 into tens and ones. Which step does that?",
-          "Then multiply each part by 7, then add. Which step has the answer?"
+          "Which step only splits 37, without multiplying yet?",
+          "After the split, which step shows both parts being multiplied? Which step has the products?"
         ]
       },
       {
         "type": "choose",
-        "say": "Leo says 3 × (4 + 5) = 3 × 4 + 5 = 17. What is 3 × (4 + 5) really?",
-        "options": [{"text": "17"}, {"text": "27"}, {"text": "60"}],
-        "answer": 1,
+        "say": "Leo wrote 3 × (4 + 5) = 3 × 4 + 5 = 17. Where is the mistake?",
+        "options": [
+          {"text": "4 + 5 is not 9."},
+          {"text": "Leo should add 3 instead of multiplying."},
+          {"text": "3 × 4 + 5 is not 17."},
+          {"text": "The 5 was not multiplied by 3."}
+        ],
+        "answer": 3,
         "hints": [
-          "Work out the parentheses first. What is 4 + 5? Now multiply by 3.",
-          "Check with the distributive property: what is 3 × 4 + 3 × 5?"
+          "Draw 3 rows, each with 4 dots and then 5 dots. How many dots are there?",
+          "Which part of Leo's work counts all the 4s? Does it count all the 5s?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A garden is 8 feet wide. One part is 30 feet long, and the part next to it is 4 feet long. Choose every way to find the whole area.",
+        "options": [
+          {"text": "8 × 34"},
+          {"text": "8 × 30 + 4"},
+          {"text": "8 × 30 + 8 × 4"},
+          {"text": "8 × 30 × 4"},
+          {"text": "240 + 32"}
+        ],
+        "answer": [0, 2, 4],
+        "hints": [
+          "Draw it. How wide is each part? How long is the whole garden?",
+          "Find each part's area and add them. Which choices make that same number?"
         ]
       },
       {
         "type": "choose",
         "say": "Run it backward. Which is the same as 36 + 8?",
-        "options": [{"text": "4 × (9 + 2)"}, {"text": "4 × (9 + 8)"}, {"text": "4 + (9 + 2)"}],
-        "answer": 0,
+        "options": [
+          {"text": "4 × (9 + 8)"},
+          {"text": "4 × (9 + 2)"},
+          {"text": "4 + (9 + 2)"},
+          {"text": "4 × (32 + 4)"},
+          {"text": "9 × (4 + 8)"}
+        ],
+        "answer": 1,
         "hints": [
           "4 times what is 36? 4 times what is 8?",
-          "36 is 4 × 9 and 8 is 4 × 2. Which choice puts the 9 and the 2 inside the parentheses?"
+          "Work out your choice. Is it equal to 36 + 8?"
         ]
       },
       {

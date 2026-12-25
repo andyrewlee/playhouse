@@ -81,81 +81,88 @@
       {
         "type": "choose",
         "say": "What is the greatest common factor of 24 and 40?",
-        "options": [{"text": "4"}, {"text": "120"}, {"text": "8"}, {"text": "2"}],
+        "options": [{"text": "2"}, {"text": "4"}, {"text": "8"}, {"text": "12"}, {"text": "120"}],
         "answer": 2,
         "hints": [
-          "List the factors of 24. Which of them also divide 40 with nothing left over?",
-          "24 = 2 × 2 × 2 × 3 and 40 = 2 × 2 × 2 × 5. Which primes are in both?"
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "56 is a multiple of 14. How many 14s make 56?",
-        "a": 56,
-        "b": 14,
-        "op": "÷",
-        "options": [3, 4, 7],
-        "answer": 4,
-        "hints": [
-          "Count by 14s until you reach 56. How many did you count?",
-          "14 + 14 = 28, and 28 + 28 = 56. How many 14s is that in all?"
+          "List the factors of 24. Which of them also go into 40 with nothing left over?",
+          "Look for the greatest one in both lists. Could a factor of 24 be bigger than 24?"
         ]
       },
       {
         "type": "choose",
         "say": "60 = 2 × 2 × 3 × 5 and 84 = 2 × 2 × 3 × 7. What is their greatest common factor?",
-        "options": [{"text": "12"}, {"text": "4"}, {"text": "420"}, {"text": "6"}],
-        "answer": 0,
+        "options": [{"text": "6"}, {"text": "12"}, {"text": "35"}, {"text": "60"}, {"text": "420"}],
+        "answer": 1,
         "hints": [
-          "Line up the primes. Which primes appear in both lists, and how many times in each?",
-          "Both lists have two 2s and one 3. Multiply the shared primes together."
+          "Line up the primes. Which ones can you pair up, like socks?",
+          "How many 2s can you pair up? Multiply one prime from each pair."
         ]
       },
       {
         "type": "sort",
-        "say": "Sort the pairs: is their greatest common factor 1, or more than 1?",
-        "bins": [{"text": "GCF is 1"}, {"text": "GCF is more than 1"}],
+        "say": "What is the greatest common factor of each pair?",
+        "bins": [{"text": "1"}, {"text": "4"}, {"text": "7"}],
         "items": [
           {"text": "8 and 15", "bin": 0},
-          {"text": "9 and 21", "bin": 1},
-          {"text": "14 and 25", "bin": 0},
-          {"text": "16 and 40", "bin": 1},
+          {"text": "12 and 20", "bin": 1},
+          {"text": "21 and 28", "bin": 2},
           {"text": "27 and 32", "bin": 0},
-          {"text": "35 and 49", "bin": 1}
+          {"text": "35 and 49", "bin": 2},
+          {"text": "16 and 36", "bin": 1}
         ],
         "hints": [
-          "Make a quick factor tree for each number. Is there any prime in both trees?",
-          "9 and 21 both divide by 3. Look for a shared 2, 3, 5 or 7 in the other pairs."
+          "Write each number as primes. Do the two numbers share any prime at all?",
+          "If they share primes, multiply the shared ones. Did you use a prime twice if it is shared twice?"
         ]
       },
       {
         "type": "choose",
-        "say": "A florist has 48 roses and 36 daisies. She makes identical bouquets and uses every flower. What is the greatest number of bouquets she can make?",
-        "options": [{"text": "6"}, {"text": "12"}, {"text": "4"}, {"text": "84"}],
-        "answer": 1,
-        "hints": [
-          "Every bouquet gets the same number of roses, so the number of bouquets must divide 48. It must divide 36 too. What kind of number is that?",
-          "List the common factors of 48 and 36. Which one is the greatest?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A rectangle is 18 cm by 48 cm. You cover it with the largest square tiles you can, with no gaps and no cut tiles. How long is each side of a tile?",
-        "options": [{"text": "3 cm"}, {"text": "9 cm"}, {"text": "6 cm"}],
+        "say": "A florist has 48 roses and 36 daisies. The bouquets must be identical, and every flower is used. What is the greatest number of bouquets?",
+        "options": [{"text": "4"}, {"text": "6"}, {"text": "12"}, {"text": "24"}, {"text": "84"}],
         "answer": 2,
         "hints": [
-          "The tile's side has to fit evenly along 18 cm and along 48 cm. So it is a common factor of which two numbers?",
-          "Does 9 go into 48 evenly? Which common factor of 18 and 48 is the greatest?"
+          "The number of bouquets has to go into 48. What else does it have to go into?",
+          "List the common factors of 48 and 36. Did you find one bigger than 6?"
         ]
       },
       {
         "type": "choose",
-        "say": "For which pair is the greatest common factor one of the two numbers?",
-        "options": [{"text": "17 and 34"}, {"text": "15 and 28"}, {"text": "20 and 30"}],
-        "answer": 0,
+        "say": "She makes that greatest number of bouquets. What is in each one?",
+        "options": [
+          {"text": "3 roses and 4 daisies"},
+          {"text": "4 roses and 3 daisies"},
+          {"text": "8 roses and 6 daisies"},
+          {"text": "12 roses and 12 daisies"}
+        ],
+        "answer": 1,
         "hints": [
-          "If one number divides the other evenly, what is their greatest common factor?",
-          "Does 15 divide 28? Does 20 divide 30? Does 17 divide 34?"
+          "Share the 48 roses among all the bouquets. How many in each?",
+          "Now share the 36 daisies the same way. Which flower has more in each bouquet?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Remy says 15 and 28 have no greatest common factor, because they share no primes. What is right?",
+        "options": [
+          {"text": "Remy is right."},
+          {"text": "It is 1, because 1 goes into every whole number."},
+          {"text": "It is 0, because they share nothing."},
+          {"text": "It is 420, because 15 × 28 = 420."}
+        ],
+        "answer": 1,
+        "hints": [
+          "List the factors of 15 and of 28. Is any number in both lists?",
+          "Could you pack 15 crackers and 28 grapes into one bag?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A floor is 18 feet by 48 feet. Square tiles must fit with no gaps and no cut tiles. Choose every tile side that works.",
+        "options": [{"text": "2 feet"}, {"text": "4 feet"}, {"text": "6 feet"}, {"text": "9 feet"}, {"text": "12 feet"}],
+        "answer": [0, 2],
+        "hints": [
+          "The side must fit along both edges. Test each one on 18 first.",
+          "Of the ones that go into 18, which also go into 48?"
         ]
       },
       {

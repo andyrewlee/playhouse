@@ -32,6 +32,14 @@ Everything is household or paper. Keep the cards in an envelope for the whole un
 - About 50 dry beans and about 50 pieces of dry pasta
 - A few small cups or bowls
 - A timer or a phone clock
+- About 15 dimes and 25 pennies (or paper slips marked 10¢ and 1¢)
+- A wall calendar or a printed month page
+- Tape
+- A die
+- About 15 dimes and 25 pennies (or paper slips marked 10¢ and 1¢)
+- A wall calendar or a printed month page
+- Tape
+- A die
 
 ## How you'll know it's working
 

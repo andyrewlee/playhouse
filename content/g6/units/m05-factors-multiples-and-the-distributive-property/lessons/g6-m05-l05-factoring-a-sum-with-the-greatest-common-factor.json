@@ -76,83 +76,101 @@
       {"type": "show", "say": "36 and 8 are both multiples of 4. So 36 + 8 is 4 × 9 plus 4 × 2, which is 4 × (9 + 2).", "show": [{"text": "36 + 8"}, {"text": "4 × 9 + 4 × 2"}, {"text": "4 × (9 + 2)"}]},
       {
         "type": "choose",
-        "say": "What is the greatest common factor of 18 and 45?",
-        "options": [{"text": "3"}, {"text": "90"}, {"text": "5"}, {"text": "9"}],
-        "answer": 3,
-        "hints": [
-          "List the factors of 18. Which of them also divide 45?",
-          "18 = 2 × 3 × 3 and 45 = 3 × 3 × 5. Multiply the primes they share."
-        ]
-      },
-      {
-        "type": "choose",
         "say": "Which shows 18 + 45 factored with the greatest common factor?",
-        "options": [{"text": "9 × (2 + 5)"}, {"text": "3 × (6 + 15)"}, {"text": "9 × (2 + 45)"}],
-        "answer": 0,
+        "options": [
+          {"text": "3 × (6 + 15)"},
+          {"text": "9 × (2 + 45)"},
+          {"text": "9 × (2 + 5)"},
+          {"text": "9 × (9 + 27)"},
+          {"text": "18 × (1 + 3)"}
+        ],
+        "answer": 2,
         "hints": [
-          "The number in front should be the greatest common factor of 18 and 45. Which choices start with it?",
-          "Divide each number by the GCF. What is 18 ÷ 9? What is 45 ÷ 9?"
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "To pull 12 out of 36, find 12 times what number makes 36.",
-        "a": 12,
-        "b": 3,
-        "op": "×",
-        "unknown": "b",
-        "options": [3, 4, 24],
-        "answer": 3,
-        "hints": [
-          "Count by 12s until you reach 36. How many 12s?",
-          "12 + 12 = 24, and one more 12 makes 36. How many 12s is that?"
+          "What is the greatest number that goes into both 18 and 45?",
+          "Divide both numbers by it. Then multiply back out: do you get 18 + 45?"
         ]
       },
       {
         "type": "choose",
-        "say": "Mia wrote 24 + 36 = 6 × (4 + 6). What is wrong with it?",
-        "options": [{"text": "Nothing: 6 is the GCF of 24 and 36"}, {"text": "4 and 6 still share a factor of 2, so 6 is not the GCF"}, {"text": "6 × (4 + 6) does not equal 24 + 36"}],
+        "say": "Mia wrote 24 + 36 = 6 × (4 + 6). What is true about Mia's work?",
+        "options": [
+          {"text": "It is not equal to 24 + 36."},
+          {"text": "It is equal, and 6 is the greatest common factor."},
+          {"text": "It is equal, but a greater common factor can come out."},
+          {"text": "It is equal, but the 6 belongs inside."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Work out 6 × (4 + 6). Work out 24 + 36.",
+          "Look at the numbers inside. Do they still share a factor bigger than 1?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "54 + 90 = 18 × (3 + ?). What is the missing number?",
+        "options": [{"text": "4"}, {"text": "5"}, {"text": "6"}, {"text": "9"}, {"text": "72"}],
         "answer": 1,
         "hints": [
-          "Check the sum first: what is 6 × 10? What is 24 + 36?",
-          "Look inside the parentheses. Do 4 and 6 have a common factor bigger than 1?"
+          "18 times what number makes 90?",
+          "Two 18s make 36. How many more do you need to reach 90?"
         ]
       },
       {
         "type": "sort",
-        "say": "Can you pull a factor bigger than 1 out of this sum?",
-        "bins": [{"text": "Yes, GCF is more than 1"}, {"text": "No, GCF is 1"}],
+        "say": "Is each sum factored with the greatest common factor, only partly factored, or not equal?",
+        "bins": [{"text": "Uses the greatest common factor"}, {"text": "Equal, but more can come out"}, {"text": "Not equal"}],
         "items": [
-          {"text": "35 + 14", "bin": 0},
-          {"text": "20 + 21", "bin": 1},
-          {"text": "27 + 63", "bin": 0},
-          {"text": "16 + 9", "bin": 1},
-          {"text": "50 + 75", "bin": 0},
-          {"text": "13 + 22", "bin": 1}
+          {"text": "35 + 14 = 7 × (5 + 2)", "bin": 0},
+          {"text": "40 + 64 = 4 × (10 + 16)", "bin": 1},
+          {"text": "16 + 40 = 8 × (2 + 40)", "bin": 2},
+          {"text": "60 + 84 = 6 × (10 + 14)", "bin": 1},
+          {"text": "27 + 63 = 9 × (3 + 7)", "bin": 0},
+          {"text": "30 + 12 = 6 × (5 + 6)", "bin": 2}
         ],
         "hints": [
-          "For each sum, look for a prime that divides both numbers: 2, 3, 5 or 7.",
-          "35 and 14 both divide by 7. Test the other pairs the same way."
+          "First multiply each one back out. Does it make the sum?",
+          "For the ones that are equal, look inside the parentheses. Do the two numbers share a factor bigger than 1?"
         ]
       },
       {
         "type": "choose",
         "say": "Which sum is equal to 7 × (5 + 2)?",
-        "options": [{"text": "35 + 2"}, {"text": "12 + 9"}, {"text": "35 + 14"}],
+        "options": [{"text": "35 + 2"}, {"text": "12 + 9"}, {"text": "35 + 14"}, {"text": "75 + 72"}, {"text": "5 + 14"}],
         "answer": 2,
         "hints": [
-          "The 7 multiplies both numbers inside the parentheses. What is 7 × 5?",
-          "Now what is 7 × 2? Which choice has both products?"
+          "The 7 multiplies both numbers inside. What is 7 × 5?",
+          "Now what is 7 × 2? Check that your sum matches 7 × 7."
         ]
       },
       {
         "type": "choose",
-        "say": "24 sixth graders and 36 fifth graders split into the greatest number of identical teams. Which shows the teams?",
-        "options": [{"text": "12 × (2 + 3)"}, {"text": "6 × (4 + 6)"}, {"text": "60 × (24 + 36)"}],
+        "say": "30 tomato plants and 45 pepper plants go in identical rows: 30 + 45 = 15 × (2 + 3). What does the 15 mean?",
+        "options": [
+          {"text": "The number of rows"},
+          {"text": "The number of plants in each row"},
+          {"text": "The number of plants in all"},
+          {"text": "How many more peppers than tomatoes"}
+        ],
         "answer": 0,
         "hints": [
-          "The number in front is the number of teams. For the most teams, which common factor of 24 and 36 do you need?",
-          "The numbers inside show one team. How many sixth graders and fifth graders are on each of the teams?"
+          "What does 2 + 3 count? What does each row have in it?",
+          "There are 75 plants in all. 15 groups of 5 plants: what is each group?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is the best way to factor 20 + 21?",
+        "options": [
+          {"text": "2 × (10 + 11)"},
+          {"text": "1 × (20 + 21)"},
+          {"text": "7 × (3 + 3)"},
+          {"text": "20 × (1 + 1)"},
+          {"text": "It can't be written as a product."}
+        ],
+        "answer": 1,
+        "hints": [
+          "List the factors of 20 and of 21. What do they share?",
+          "If two numbers share only one factor, what number has to go in front?"
         ]
       },
       {

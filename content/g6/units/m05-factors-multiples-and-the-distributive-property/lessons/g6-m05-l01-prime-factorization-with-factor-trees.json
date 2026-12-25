@@ -81,73 +81,96 @@
       {"type": "show", "say": "A factor tree splits a number until every branch is prime. 60 is 6 × 10, and 6 × 10 is 2 × 3 × 2 × 5.", "show": [{"text": "60"}, {"text": "6 × 10"}, {"text": "2 × 3 × 2 × 5"}]},
       {
         "type": "choose",
-        "say": "Which of these numbers is prime?",
-        "options": [{"text": "51"}, {"text": "57"}, {"text": "53"}],
+        "say": "Only one of these numbers is prime. Which one?",
+        "options": [{"text": "51"}, {"text": "57"}, {"text": "59"}, {"text": "87"}, {"text": "91"}],
         "answer": 2,
         "hints": [
-          "Try dividing each number by 3. A quick test: add its digits and see whether the total divides by 3.",
-          "5 + 1 = 6 and 5 + 7 = 12 both divide by 3, so those numbers do too. Which number is left?"
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "In a factor tree, 42 splits into 2 and what number?",
-        "a": 2,
-        "b": 21,
-        "op": "×",
-        "unknown": "b",
-        "options": [20, 21, 40],
-        "answer": 21,
-        "hints": [
-          "2 times the missing number has to make 42. What is half of 42?",
-          "Half of 40 is 20, and half of 2 is 1. Put them together."
+          "Which of these have digits that add to a multiple of 3? What does that tell you?",
+          "For the ones that are left, try 5, then 7. Does 7 go into either of them?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which is the prime factorization of 72?",
-        "options": [{"text": "8 × 9"}, {"text": "2 × 2 × 2 × 3 × 3"}, {"text": "2 × 3 × 3 × 4"}],
-        "answer": 1,
+        "say": "Sam's factor tree for 60 ends in 4 and 15. What should Sam do next?",
+        "options": [
+          {"text": "Nothing. 4 × 15 = 60, so the tree is finished."},
+          {"text": "Add a branch for 1 to each number."},
+          {"text": "Start again with 2 × 30, since a tree must start with 2."},
+          {"text": "Split the 4 and the 15, because neither one is prime."}
+        ],
+        "answer": 3,
         "hints": [
-          "A prime factorization has only prime numbers in it. Are 8, 9 and 4 prime?",
-          "8 is 2 × 2 × 2 and 9 is 3 × 3. Which choice has only those primes?"
+          "What must be true about every number at the bottom of a finished tree?",
+          "Can a pile of 4 be split into equal piles bigger than 1? Can a pile of 15?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is the prime factorization of 72?",
+        "options": [
+          {"text": "8 × 9"},
+          {"text": "2 × 3 × 3 × 4"},
+          {"text": "2 × 2 × 3 × 3"},
+          {"text": "2 × 2 × 2 × 3 × 3"},
+          {"text": "2 × 2 × 2 × 2 × 3"}
+        ],
+        "answer": 3,
+        "hints": [
+          "Cross out any choice with a number that is not prime.",
+          "Multiply each one that is left. Which product is really 72?"
         ]
       },
       {
         "type": "sort",
-        "say": "Sort the numbers: prime or composite?",
-        "bins": [{"text": "Prime"}, {"text": "Composite"}],
+        "say": "Sort the numbers: prime, composite or neither?",
+        "bins": [{"text": "Prime"}, {"text": "Composite"}, {"text": "Neither"}],
         "items": [
-          {"text": "17", "bin": 0},
-          {"text": "21", "bin": 1},
-          {"text": "29", "bin": 0},
-          {"text": "39", "bin": 1},
           {"text": "2", "bin": 0},
-          {"text": "91", "bin": 1}
+          {"text": "91", "bin": 1},
+          {"text": "1", "bin": 2},
+          {"text": "47", "bin": 0},
+          {"text": "39", "bin": 1},
+          {"text": "83", "bin": 0},
+          {"text": "49", "bin": 1}
         ],
         "hints": [
-          "Test each number with the small primes 2, 3, 5 and 7. Does any of them divide it evenly?",
-          "21 = 3 × 7, so 21 is composite. Which other numbers can you split into two smaller factors like that?"
+          "How many factors does a prime number have? Count the factors of 1. Count the factors of 2.",
+          "For each big number, try 2, 3, 5 and 7 in order. Does any of them go in evenly?"
         ]
       },
       {
         "type": "choose",
-        "say": "Kai's factor tree for 90 ends in 2, 3, 3 and 5. Nia starts her tree for 90 with 9 × 10. Where does Nia's tree end?",
-        "options": [{"text": "3, 3, 10"}, {"text": "9, 2, 5"}, {"text": "2, 3, 3, 5"}],
+        "say": "Kai's tree for 90 starts 2 × 45. Nia's tree for 90 starts 9 × 10. How will the primes at the bottom compare?",
+        "options": [
+          {"text": "Nia's tree has fewer primes, because 9 and 10 are bigger."},
+          {"text": "Kai's tree has a 5 and Nia's does not."},
+          {"text": "Both trees end in the same primes."},
+          {"text": "It depends on how carefully each one draws."}
+        ],
         "answer": 2,
         "hints": [
-          "Nia keeps going until every branch is prime. Are 9 and 10 prime?",
-          "9 splits into 3 × 3 and 10 splits into 2 × 5. Which list has all four of those primes?"
+          "Finish both trees on paper. Where does each one stop?",
+          "Put each set of primes in order from least to greatest. What do you notice?"
         ]
       },
       {
         "type": "choose",
-        "say": "36 = 2 × 2 × 3 × 3. Which number is NOT a factor of 36?",
-        "options": [{"text": "12"}, {"text": "8"}, {"text": "18"}, {"text": "9"}],
-        "answer": 1,
+        "say": "36 = 2 × 2 × 3 × 3. Without dividing, choose every number that is a factor of 36.",
+        "options": [{"text": "8"}, {"text": "12"}, {"text": "18"}, {"text": "24"}, {"text": "27"}],
+        "answer": [1, 2],
         "hints": [
-          "Write each choice as primes. Can you build it from two 2s and two 3s?",
-          "12 is 2 × 2 × 3, 18 is 2 × 3 × 3 and 9 is 3 × 3. Which choice needs three 2s?"
+          "Write each choice as primes. Can you build it using only the primes of 36?",
+          "How many 2s may you use? How many 3s? Which choices need more than that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A number has the prime factorization 2 × 3 × 3 × 5. Which number is it?",
+        "options": [{"text": "13"}, {"text": "30"}, {"text": "45"}, {"text": "60"}, {"text": "90"}],
+        "answer": 4,
+        "hints": [
+          "Do you add the primes or multiply them?",
+          "Pair them up: what is 2 × 5? What is 3 × 3?"
         ]
       },
       {

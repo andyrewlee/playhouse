@@ -78,76 +78,102 @@
     "screens": [
       {"type": "show", "say": "Multiples of 4: 4, 8, 12, 16. Multiples of 6: 6, 12, 18. The first number in both lists is 12, so the least common multiple of 4 and 6 is 12.", "show": [{"text": "4: 4, 8, 12, 16"}, {"text": "6: 6, 12, 18"}, {"text": "LCM = 12"}]},
       {
-        "type": "number-line",
-        "say": "Count by 8s from 0 to 48. Which multiples of 8 are missing?",
-        "from": 0,
-        "to": 48,
-        "step": 8,
-        "missing": [24, 40],
-        "options": [24, 36, 40],
+        "type": "choose",
+        "say": "Choose every common multiple of 6 and 8.",
+        "options": [{"text": "2"}, {"text": "24"}, {"text": "36"}, {"text": "48"}, {"text": "56"}],
+        "answer": [1, 3],
         "hints": [
-          "Start at 16 and count on by 8. What comes next?",
-          "What is 8 × 3? What is 8 × 5?"
+          "Is each number one you say when you count by 8s?",
+          "Test the ones that are left. Do you also say them when you count by 6s?"
         ]
       },
       {
         "type": "choose",
-        "say": "What is the least common multiple of 6 and 8?",
-        "options": [{"text": "48"}, {"text": "24"}, {"text": "2"}, {"text": "14"}],
-        "answer": 1,
-        "hints": [
-          "List the multiples of 8: 8, 16 and so on. Which is the first one that 6 also divides?",
-          "Does 6 divide 8? Does 6 divide 16? Keep going down the list of multiples of 8."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Hot dogs come 10 to a pack and buns come 8 to a pack. What is the smallest number of each you can buy to have exactly the same number of hot dogs and buns?",
-        "options": [{"text": "80"}, {"text": "18"}, {"text": "40"}, {"text": "2"}],
+        "say": "Dana says the least common multiple of 6 and 9 is 54, because 6 × 9 = 54. What would you tell Dana?",
+        "options": [
+          {"text": "That's right. You always multiply the two numbers."},
+          {"text": "54 is not a multiple of 9."},
+          {"text": "54 is a common multiple, but a smaller number works too."},
+          {"text": "The answer is 3, because 3 goes into both."}
+        ],
         "answer": 2,
         "hints": [
-          "The number of hot dogs is always a multiple of 10. The number of buns is always a multiple of 8. What kind of number is both?",
-          "Count by 10s: 10, 20, 30 and on. Which is the first one that 8 divides evenly?"
+          "Is 54 a multiple of both numbers? Is it the first one?",
+          "Count by 9s: 9, 18, 27. Is any of those also a multiple of 6?"
         ]
       },
       {
-        "type": "equation",
-        "say": "You need 40 hot dogs, and they come 10 to a pack. How many packs of hot dogs do you buy?",
-        "a": 40,
-        "b": 10,
-        "op": "÷",
-        "options": [4, 5, 8],
-        "answer": 4,
+        "type": "choose",
+        "say": "Hot dogs come 10 to a pack and buns come 8 to a pack. You want the same number of each. What is the least you can buy?",
+        "options": [
+          {"text": "2 of each"},
+          {"text": "18 of each"},
+          {"text": "20 of each"},
+          {"text": "40 of each"},
+          {"text": "80 of each"}
+        ],
+        "answer": 3,
         "hints": [
-          "How many groups of 10 are in 40?",
-          "Count by 10s to 40 on your fingers. How many fingers?"
+          "The number of hot dogs is a multiple of 10. What must the number of buns be?",
+          "Count by 10s. Test each number: can you buy exactly that many buns in packs of 8?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "So how many packs is that?",
+        "options": [
+          {"text": "5 packs of hot dogs and 4 packs of buns"},
+          {"text": "4 packs of hot dogs and 5 packs of buns"},
+          {"text": "8 packs of hot dogs and 10 packs of buns"},
+          {"text": "1 pack of each"}
+        ],
+        "answer": 1,
+        "hints": [
+          "How many tens make the number of hot dogs you need?",
+          "How many eights make the number of buns? Do both kinds come out the same?"
         ]
       },
       {
         "type": "sort",
-        "say": "Does each question need the greatest common factor or the least common multiple?",
+        "say": "Does each question need the greatest common factor (GCF) or the least common multiple (LCM)?",
         "bins": [{"text": "GCF"}, {"text": "LCM"}],
         "items": [
-          {"text": "The largest square tiles that cover a floor", "bin": 0},
-          {"text": "When two lights next blink at the same time", "bin": 1},
+          {"text": "The largest square tile that covers a floor", "bin": 0},
+          {"text": "When two buses next leave together", "bin": 1},
           {"text": "The most identical gift bags with nothing left", "bin": 0},
           {"text": "The fewest plates and cups so the counts match", "bin": 1},
-          {"text": "The longest equal pieces cut from two ribbons", "bin": 0},
-          {"text": "The next day two clubs meet on the same day", "bin": 1}
+          {"text": "The longest equal pieces from two ribbons", "bin": 0},
+          {"text": "The next day two clubs both meet", "bin": 1}
         ],
         "hints": [
           "Will the answer be smaller than the numbers in the story, or bigger?",
-          "Splitting into equal groups or pieces gives a smaller answer: a factor. Lining up again or matching packs gives a bigger answer: a multiple."
+          "Are you splitting things into equal parts, or going on until two things line up?"
         ]
       },
       {
         "type": "choose",
-        "say": "What is the least common multiple of 9 and 12?",
-        "options": [{"text": "108"}, {"text": "3"}, {"text": "72"}, {"text": "36"}],
+        "say": "9 = 3 × 3 and 12 = 2 × 2 × 3. Which primes build their least common multiple?",
+        "options": [
+          {"text": "3"},
+          {"text": "2 × 2 × 3"},
+          {"text": "2 × 3 × 3"},
+          {"text": "2 × 2 × 3 × 3"},
+          {"text": "2 × 2 × 3 × 3 × 3"}
+        ],
         "answer": 3,
         "hints": [
-          "List the multiples of 12. Which is the first one that 9 divides evenly?",
-          "9 = 3 × 3 and 12 = 2 × 2 × 3. The LCM needs two 2s and two 3s. Multiply them."
+          "The answer must have all of 9 inside it and all of 12 inside it. How many 3s does 9 need?",
+          "How many 2s does 12 need? Does any prime get used more times than it has to?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Swim club meets every 6 days and art club every 4 days. Both met on Monday the 1st. What is the next date they both meet?",
+        "options": [{"text": "the 3rd"}, {"text": "the 11th"}, {"text": "the 12th"}, {"text": "the 13th"}, {"text": "the 25th"}],
+        "answer": 3,
+        "hints": [
+          "How many days go by before both clubs meet again?",
+          "If today is the 1st, what date is it 2 days from now? Count on from the 1st the same way."
         ]
       },
       {
