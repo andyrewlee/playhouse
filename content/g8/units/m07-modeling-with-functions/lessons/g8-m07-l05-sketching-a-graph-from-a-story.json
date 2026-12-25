@@ -82,62 +82,89 @@
       {"type": "show", "say": "To sketch a graph from a story, break the story into pieces of time. For each piece, decide: up, down or flat? Steep or gentle? Straight or curved?", "show": [{"text": "up, down or flat?"}, {"text": "steep or gentle?"}, {"text": "straight or curved?"}]},
       {
         "type": "choose",
-        "say": "Jun walks to the bus stop at a steady pace, waits for the bus, then rides the bus away from home much faster. Which graph of distance from home over time fits?",
-        "options": [{"text": "Up steeply, flat, then up gently"}, {"text": "Up gently, down, then up steeply"}, {"text": "Up gently, flat, then up steeply"}],
+        "say": "Jun walks to the bus stop at a steady pace, waits for the bus, then rides it away from home, much faster. Which graph of distance from home over time fits?",
+        "options": [
+          {"text": "Up steeply, flat, then up gently"},
+          {"text": "Up gently, down to 0, then up steeply"},
+          {"text": "Up gently, flat, then up steeply"},
+          {"text": "Up gently, flat, then down steeply"}
+        ],
         "answer": 2,
         "hints": [
           "While Jun waits, does the distance from home change? What does that look like?",
-          "Walking is slow and the bus is fast. Which part should be steeper?"
+          "Which part covers more distance in each minute? How does a graph show that?"
         ]
       },
       {
         "type": "choose",
-        "say": "Amira fills a bathtub, turns off the tap, then pulls the plug until the tub is empty. Which graph of water depth over time fits?",
-        "options": [{"text": "Up, flat, then down to zero"}, {"text": "Up, down, then flat"}, {"text": "Flat, up, then down"}],
+        "say": "Amira's graph of water depth goes up in a straight line, then up in a steeper straight line, then flat. What could have happened?",
+        "options": [
+          {"text": "She opened the second tap, then turned both off."},
+          {"text": "She turned the tap down, then pulled the plug."},
+          {"text": "She pulled the plug, then turned the tap off."},
+          {"text": "She opened the second tap, then pulled the plug."}
+        ],
         "answer": 0,
         "hints": [
-          "What happens to the depth first, while the tap is running?",
-          "After the tap is off and before the plug is pulled, does the depth change?"
+          "What does a steeper piece say about how fast the water rises?",
+          "On the flat piece, is water coming in or going out?"
         ]
       },
       {
-        "type": "order",
-        "say": "Ravi rides his bike from home to a friend's house, stays there, then rides home faster. Put the pieces of his distance from home graph in order.",
-        "items": [
-          {"text": "Increasing at a steady rate"},
-          {"text": "Constant"},
-          {"text": "Decreasing steeply back to 0"}
-        ],
+        "type": "model",
+        "say": "A cart starts 2 meters from a wall. It rolls away at 2 meters a second for 3 seconds, stops for 2 seconds, then rolls back at 4 meters a second for 1 second. Plot its distance from the wall at 0, 3, 5 and 6 seconds.",
+        "model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 0, "y": 2}, {"x": 3, "y": 8}, {"x": 5, "y": 8}, {"x": 6, "y": 4}]},
         "hints": [
-          "What does his distance from home do while he rides to the friend's house?",
-          "While he stays at the friend's house, does his distance from home change?"
+          "Where is the cart at 0 seconds? How far has it rolled after 3 seconds?",
+          "What happens to the distance while it is stopped? And on the way back?"
         ]
       },
       {
         "type": "choose",
-        "say": "A ball is dropped from a window. Ellie sketches its height over time as a straight line going down. Is she right?",
-        "options": [{"text": "Yes: the ball goes down, so the graph is a straight line."}, {"text": "No: the ball falls faster and faster, so the graph curves down more and more steeply."}, {"text": "No: the graph should go up, because the ball speeds up."}],
+        "say": "A ball is dropped from a window. Ellie sketches its height over time as a straight line going down. What should Ellie change?",
+        "options": [
+          {"text": "Nothing. A ball that only goes down makes a straight line."},
+          {"text": "The line should curve and get steeper toward the ground."},
+          {"text": "The line should curve and get flatter toward the ground."},
+          {"text": "The line should go up, because the ball speeds up."}
+        ],
         "answer": 1,
         "hints": [
-          "Does a falling ball move at the same speed the whole way, or does it speed up?",
-          "Speeding up means the height drops more each second. Does that make a straight line or a curve?"
+          "Does a falling ball move at the same speed the whole way?",
+          "If it falls faster, how much does the height drop in each second: more, or less?"
         ]
       },
       {
         "type": "sort",
-        "say": "A phone plugged in to charge goes up quickly at first, then more slowly, and stays at 100 percent once full. Sort the features: do they fit the battery graph?",
+        "say": "A phone plugged in at 20 percent charges quickly at first, then more slowly, and stays at 100 percent once full. Do these features fit its battery graph?",
         "bins": [{"text": "Fits the story"}, {"text": "Does not fit"}],
         "items": [
-          {"text": "increasing at first", "bin": 0},
-          {"text": "nonlinear while charging", "bin": 0},
-          {"text": "constant at the end", "bin": 0},
-          {"text": "decreasing at the end", "bin": 1},
-          {"text": "steepest at the end", "bin": 1},
-          {"text": "a straight line all the way", "bin": 1}
+          {"text": "Increasing at first", "bin": 0},
+          {"text": "Constant at the end", "bin": 0},
+          {"text": "Starts at (0, 0)", "bin": 1},
+          {"text": "A straight line all the way", "bin": 1},
+          {"text": "Less and less steep while charging", "bin": 0},
+          {"text": "Starts above 0", "bin": 0},
+          {"text": "Steepest just before it is full", "bin": 1}
         ],
         "hints": [
-          "Does the battery ever go down in this story?",
-          "Charging quickly then slowly means the graph gets less steep. Where is it steepest?"
+          "What is the battery at the start? Does it ever go down?",
+          "When does the battery change the most in one minute? What does the graph look like there?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You pour water into a vase at a steady rate. The graph of water height starts steep, gets gentler, then gets steep again. What shape is the vase?",
+        "options": [
+          {"text": "Straight sides all the way up"},
+          {"text": "Wide at the bottom and the top, narrow in the middle"},
+          {"text": "Narrow at the bottom and the top, wide in the middle"},
+          {"text": "Wide at the bottom, getting narrower to the top"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Think of the bottle. Where did one cup of water raise the height a lot?",
+          "What does a gentle piece say about how wide the vase is there?"
         ]
       },
       {

@@ -78,42 +78,73 @@
       {"type": "show", "say": "A linear function y = mx + b has two numbers that tell its story. The initial value b is where y starts when x is 0. The rate of change m is how much y changes each time x goes up by 1.", "show": [{"text": "y = mx + b"}, {"text": "b: initial value"}, {"text": "m: rate of change"}]},
       {
         "type": "choose",
-        "say": "A climbing gym charges a $15 entry fee plus $4 for each hour you climb. Which function gives the cost c for h hours?",
-        "options": [{"text": "c = 4h + 15"}, {"text": "c = 15h + 4"}, {"text": "c = 19h"}],
-        "answer": 0,
-        "hints": [
-          "Which amount is paid only once, no matter how long you climb?",
-          "Which amount is paid again for every hour? That one gets multiplied by h."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Water drains from a tank. After 0, 1, 2 and 3 minutes, the tank holds 50, 47, 44 and 41 liters. What is the rate of change?",
-        "options": [{"text": "3 liters per minute"}, {"text": "−3 liters per minute"}, {"text": "50 liters per minute"}],
-        "answer": 1,
-        "hints": [
-          "How much does the water change from one minute to the next?",
-          "Is the water going up or going down? A loss gets a minus sign."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Same tank: after 0, 1, 2 and 3 minutes, it holds 50, 47, 44 and 41 liters. What is the initial value?",
-        "options": [{"text": "41 liters"}, {"text": "−3 liters"}, {"text": "50 liters"}],
+        "say": "A climbing gym charges a $15 entry fee plus $4 for each hour you climb. A visit costs $33. How many hours was it?",
+        "options": [
+          {"text": "8.25 hours"},
+          {"text": "2 hours"},
+          {"text": "4.5 hours"},
+          {"text": "7.5 hours"}
+        ],
         "answer": 2,
         "hints": [
-          "The initial value is the amount when x is 0. Which minute is that?",
-          "Find the row for 0 minutes. How much water is in the tank then?"
+          "What function gives the cost for h hours? Which number is paid only once?",
+          "How much of the $33 paid for hours? How many hours does that buy?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Water drains from a tank. After 0, 5, 10 and 15 minutes, it holds 50, 35, 20 and 5 liters. What is the rate of change?",
+        "options": [
+          {"text": "−15 liters per minute"},
+          {"text": "−3 liters per minute"},
+          {"text": "3 liters per minute"},
+          {"text": "−45 liters per minute"}
+        ],
+        "answer": 1,
+        "hints": [
+          "How much does the water change from one row to the next? How many minutes went by?",
+          "How much is that for just 1 minute? Is the water going up or down?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A table shows hours 2, 4 and 6 and dollars left on a gift card 41, 33 and 25. What is the initial value?",
+        "options": [{"text": "$41"}, {"text": "$49"}, {"text": "$45"}, {"text": "$33"}],
+        "answer": 1,
+        "hints": [
+          "What does \"initial value\" mean? Is that x in the table?",
+          "How much does the card lose each hour? How many hours before the first row is hour 0?"
         ]
       },
       {
         "type": "choose",
         "say": "A pizza shop's table shows 2 pizzas cost $31, 4 pizzas cost $55 and 6 pizzas cost $79, including one delivery fee. Which function fits?",
-        "options": [{"text": "c = 12p + 31"}, {"text": "c = 24p + 7"}, {"text": "c = 12p + 7"}],
+        "options": [
+          {"text": "c = 12p + 31"},
+          {"text": "c = 24p + 7"},
+          {"text": "c = 12p + 7"},
+          {"text": "c = 15.5p"}
+        ],
         "answer": 2,
         "hints": [
           "When 2 more pizzas are added, how much more does it cost? So how much is one pizza?",
-          "Take the cost of 2 pizzas away from $31. What is left is the delivery fee."
+          "What part of the $31 is not for pizza?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "Someone wrote a function for this table: x is 3, 5, 9 and y is 20, 26, 38. Tap the line with the first mistake.",
+        "steps": [
+          {"text": "From x = 3 to x = 5, y goes up 6."},
+          {"text": "The rate of change is 6 ÷ 2 = 3."},
+          {"text": "The initial value is 20."},
+          {"text": "The function is y = 3x + 20."}
+        ],
+        "wrong": 2,
+        "fix": {"text": "The initial value is 20 − 3 × 3 = 11, so y = 3x + 11."},
+        "hints": [
+          "Put x = 9 into the last line. Do you get the y from the table?",
+          "Which x goes with 20? Is that where x starts from 0?"
         ]
       },
       {

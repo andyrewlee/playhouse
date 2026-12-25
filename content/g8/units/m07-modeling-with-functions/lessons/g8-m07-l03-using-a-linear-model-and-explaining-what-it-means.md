@@ -101,7 +101,7 @@ Your child works the printed page, answering in full sentences with units and pu
 
 **Answer key:** 1. $330. 2. 18 weeks (450 − 180 = 270, and 270 ÷ 15 = 18). 3. She saves $15 each week, and she had $180 at the start. 4. About 5 degrees (−13 + 18). 5. About 6 kilometers up. 6. 72 percent after 5 hours (−20 + 92); it runs out after 23 hours. 7. Each meal brings in $9 of profit, and the day's costs are $240 before any meal is sold. 27 meals (26 meals is a $6 loss and 27 is a $3 profit). 8. The savings: they go up by the same $15 every week. The bacteria go 100, 200, 400, 800, adding a different amount each hour, so they are not linear. 9. The battery runs out at 23 hours and cannot go below 0 percent, so the model only makes sense from 0 to 23 hours.
 
-The app's game for this lesson (about 9 minutes) reuses the savings and temperature models and ends with a sort like the odd-one-out cards: which situations a straight line can model. Keep a calculator nearby.
+The app's game for this lesson (about 9 minutes) reuses the savings and temperature models and has a sort like the odd-one-out cards: which situations a straight line can model. Keep a calculator nearby.
 
 ## If your child needs more support
 

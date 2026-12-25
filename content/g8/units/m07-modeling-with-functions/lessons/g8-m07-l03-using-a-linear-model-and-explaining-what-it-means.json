@@ -75,59 +75,89 @@
       {"type": "show", "say": "A linear model like s = 15w + 180 tells a story. 15 is the rate of change, 180 is the initial value, and you can use the model to predict forward or work backward.", "show": [{"text": "s = 15w + 180"}, {"text": "15: rate of change"}, {"text": "180: initial value"}]},
       {
         "type": "choose",
-        "say": "Maya's savings are modeled by s = 15w + 180, where s is dollars and w is weeks. What does 15 mean?",
-        "options": [{"text": "She started with $15."}, {"text": "She saves for 15 weeks."}, {"text": "She saves $15 each week."}],
+        "say": "Maya's savings are modeled by s = 15w + 180, where s is dollars and w is weeks. What do 15 and 180 mean?",
+        "options": [
+          {"text": "She started with $15 and saves $180 a week."},
+          {"text": "She saves for 15 weeks to reach $180."},
+          {"text": "She saves $15 a week and started with $180."},
+          {"text": "She saves $15 a week and wants $180."}
+        ],
         "answer": 2,
         "hints": [
-          "Which number gets multiplied by the weeks?",
-          "A number multiplied by w changes the savings every week. Is it a starting amount or an amount per week?"
+          "What does the model give for 0 weeks?",
+          "Which number does each new week add?"
         ]
       },
       {
         "type": "choose",
-        "say": "Maya's savings are s = 15w + 180. After how many weeks will she have $450?",
-        "options": [{"text": "18 weeks"}, {"text": "30 weeks"}, {"text": "12 weeks"}],
-        "answer": 0,
+        "say": "A food truck's daily profit is P = 9n − 240, where n is meals sold. How many meals must it sell to make at least $100?",
+        "options": [{"text": "11 meals"}, {"text": "27 meals"}, {"text": "37 meals"}, {"text": "38 meals"}],
+        "answer": 3,
         "hints": [
-          "How much more money does she need beyond what she started with?",
-          "How many weeks of saving $15 make up that extra amount?"
+          "If the profit is $100, what does 9n have to be?",
+          "Can you sell part of a meal? Try the whole numbers on each side."
         ]
       },
       {
         "type": "choose",
-        "say": "Air temperature in degrees Celsius is about T = −6.5a + 18, where a is kilometers above the ground. What does −6.5 mean?",
-        "options": [{"text": "It is −6.5 degrees at the ground."}, {"text": "The air cools about 6.5 degrees for each kilometer up."}, {"text": "The air warms about 6.5 degrees for each kilometer up."}],
+        "say": "Air temperature in degrees Celsius is about T = −6.5a + 18, where a is kilometers above the ground. Which is true?",
+        "options": [
+          {"text": "It is about −6.5 degrees at the ground."},
+          {"text": "Two kilometers higher is about 13 degrees colder."},
+          {"text": "Two kilometers higher is about 13 degrees warmer."},
+          {"text": "It gets 18 degrees colder with each kilometer."}
+        ],
         "answer": 1,
         "hints": [
-          "Which number is the temperature at the ground, when a is 0?",
-          "The −6.5 is multiplied by the kilometers. Does the minus sign mean warming or cooling?"
+          "Which number is the temperature at the ground?",
+          "What does one more kilometer do to T? What do two do?"
         ]
       },
       {
         "type": "choose",
-        "say": "Using T = −6.5a + 18, about how cold is it 4 kilometers up?",
-        "options": [{"text": "−44 degrees"}, {"text": "8 degrees"}, {"text": "−8 degrees"}],
+        "say": "Using T = −6.5a + 18, at about what height is it −8 degrees?",
+        "options": [
+          {"text": "1.5 kilometers"},
+          {"text": "70 kilometers"},
+          {"text": "4 kilometers"},
+          {"text": "2 kilometers"}
+        ],
         "answer": 2,
         "hints": [
-          "First multiply the rate of change by the kilometers. Is that number positive or negative?",
-          "Now add the ground temperature to that number. Should the answer be warmer or colder than freezing?"
+          "From 18 degrees down to −8 degrees, how many degrees does it cool?",
+          "How many kilometers does it take to cool that much?"
         ]
       },
       {
         "type": "sort",
         "say": "Would a linear function be a good model? Sort each situation.",
-        "bins": [{"text": "Linear: the same change each step"}, {"text": "Not linear"}],
+        "bins": [{"text": "Linear"}, {"text": "Not linear"}],
         "items": [
-          {"text": "A taxi charges $3 plus $2 per mile", "bin": 0},
-          {"text": "A pool drains 40 liters every minute", "bin": 0},
-          {"text": "A colony of bacteria doubles every hour", "bin": 1},
-          {"text": "The height of a ball thrown up in the air", "bin": 1},
-          {"text": "A candle burns down 2 cm every hour", "bin": 0},
-          {"text": "The area of a square as its side grows", "bin": 1}
+          {"text": "Every step of a staircase is 18 cm higher.", "bin": 0},
+          {"text": "An account earns 5 percent a year on all its money.", "bin": 1},
+          {"text": "A taxi charges $3 plus $2 per mile.", "bin": 0},
+          {"text": "Bacteria double every hour.", "bin": 1},
+          {"text": "A pool drains 40 liters every minute.", "bin": 0},
+          {"text": "A ball is thrown up in the air.", "bin": 1}
         ],
         "hints": [
-          "For each one, ask: does it change by the same amount every step?",
-          "Doubling, going up and then down, and multiplying a side by itself do not add the same amount each time."
+          "For each one, picture three steps. Does it change by the same amount each step?",
+          "5 percent of a bigger amount: is that the same number of dollars as before?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "An e-reader's battery is b = −4t + 92 percent after t hours of reading. For which hours does the model make sense?",
+        "options": [
+          {"text": "Every number of hours, because it is an equation"},
+          {"text": "From 0 to 23 hours"},
+          {"text": "From 0 to 92 hours"},
+          {"text": "From 4 to 92 hours"}
+        ],
+        "answer": 1,
+        "hints": [
+          "What can a battery's percent never be?",
+          "When does the model reach 0 percent?"
         ]
       },
       {

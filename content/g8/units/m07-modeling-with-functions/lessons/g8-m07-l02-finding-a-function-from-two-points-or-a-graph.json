@@ -84,56 +84,75 @@
       {
         "type": "choose",
         "say": "A plumber charges $205 for a 3-hour job and $315 for a 5-hour job, with the same fee on every job. What is the rate of change?",
-        "options": [{"text": "$63 per hour"}, {"text": "$55 per hour"}, {"text": "$110 per hour"}],
+        "options": [
+          {"text": "$63 per hour"},
+          {"text": "$55 per hour"},
+          {"text": "$110 per hour"},
+          {"text": "$68.33 per hour"}
+        ],
         "answer": 1,
         "hints": [
           "How much more does the longer job cost, and how many more hours is it?",
-          "Divide the extra dollars by the extra hours."
+          "What does just one of those extra hours cost?"
         ]
       },
       {
         "type": "choose",
-        "say": "The same plumber charges $55 per hour. A 3-hour job costs $205. What is the initial value, and what does it mean?",
-        "options": [{"text": "$40, a call-out fee for coming to the house"}, {"text": "$55, the cost of each hour"}, {"text": "$205, the cost of a 3-hour job"}],
-        "answer": 0,
+        "say": "The same plumber charges $55 per hour, and a 3-hour job costs $205. What would the bill be for coming to the house and doing 0 hours of work?",
+        "options": [{"text": "$0"}, {"text": "$55"}, {"text": "$150"}, {"text": "$40"}],
+        "answer": 3,
         "hints": [
-          "The initial value is the cost for 0 hours. How much of the $205 pays for the 3 hours of work?",
-          "Take the cost of 3 hours of work away from $205. What is left over?"
+          "How much of the $205 pays for the 3 hours of work?",
+          "What is the rest of the bill for? Does it change with the hours?"
         ]
       },
       {
         "type": "choose",
         "say": "A candle is 21 cm tall after 2 hours of burning and 15 cm tall after 5 hours. Which function gives its height h after t hours?",
-        "options": [{"text": "h = 2t + 17"}, {"text": "h = −2t + 21"}, {"text": "h = −2t + 25"}],
+        "options": [
+          {"text": "h = 2t + 17"},
+          {"text": "h = −2t + 21"},
+          {"text": "h = −2t + 25"},
+          {"text": "h = −6t + 33"}
+        ],
         "answer": 2,
         "hints": [
-          "Is the candle getting taller or shorter? Should the rate of change be positive or negative?",
-          "Two hours before it was 21 cm tall, how tall was the candle?"
+          "Is the candle getting taller or shorter? How much does it change in 1 hour?",
+          "Test your choice with both facts: 2 hours and 5 hours."
         ]
       },
       {
         "type": "choose",
-        "say": "A phone bill's graph crosses the y-axis at (0, 6) and passes through (4, 16), with gigabytes on the x-axis and dollars on the y-axis. What is the rate of change?",
-        "options": [{"text": "$4 per gigabyte"}, {"text": "$0.40 per gigabyte"}, {"text": "$2.50 per gigabyte"}],
+        "say": "A phone bill's graph crosses the y-axis at (0, 6) and passes through (4, 16), with gigabytes on the x-axis and dollars on the y-axis. What does 10 gigabytes cost?",
+        "options": [{"text": "$40"}, {"text": "$25"}, {"text": "$31"}, {"text": "$106"}],
         "answer": 2,
         "hints": [
           "From the y-axis to the second point, how far across and how far up does the line go?",
-          "Divide how far up by how far across."
+          "What does 1 gigabyte add? What do you pay before using any?"
+        ]
+      },
+      {
+        "type": "model",
+        "say": "A line goes through (2, 7) and (6, 5). Plot the point where it crosses the y-axis, and the point where x is 10.",
+        "model": {"kind": "coordinate-plane", "max": 12, "points": [{"x": 0, "y": 8}, {"x": 10, "y": 3}]},
+        "hints": [
+          "From the first point to the second, how far across do you go, and how far down?",
+          "So how much does y change for each 2 across? Take steps of 2 both ways."
         ]
       },
       {
         "type": "order",
         "say": "Put the steps for finding a linear function from two points in order.",
         "items": [
-          {"text": "Subtract to find the change in y and the change in x"},
-          {"text": "Divide the change in y by the change in x"},
-          {"text": "Work back to x = 0 to find the initial value"},
+          {"text": "Find the change in y and the change in x"},
+          {"text": "Divide to get the rate of change"},
+          {"text": "Work back to x = 0"},
           {"text": "Write y = mx + b"},
-          {"text": "Check the function with the other point"}
+          {"text": "Test it with the other point"}
         ],
         "hints": [
-          "You need the rate of change before you can work back to x = 0. Which step finds the rate?",
-          "Checking always comes after the function is written."
+          "What do you need to know before you can work back to x = 0?",
+          "When can you test a function: before it is written, or after?"
         ]
       },
       {

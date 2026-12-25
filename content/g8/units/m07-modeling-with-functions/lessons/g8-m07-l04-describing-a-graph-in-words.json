@@ -82,59 +82,97 @@
       {"type": "show", "say": "You can describe a graph without any equation. Read it from left to right: is it going up, going down or flat? Is it steep or gentle? Is it straight or curved?", "show": [{"text": "increasing"}, {"text": "decreasing"}, {"text": "constant"}, {"text": "linear or nonlinear"}]},
       {
         "type": "choose",
-        "say": "A graph joins the points (0, 2), (3, 8), (5, 8) and (7, 1) with straight pieces. Where is it decreasing?",
-        "options": [{"text": "from x = 0 to x = 3"}, {"text": "from x = 3 to x = 5"}, {"text": "from x = 5 to x = 7"}],
+        "say": "A graph joins the points (0, 2), (3, 8), (5, 8) and (7, 1) with straight pieces. Where is it decreasing, and how fast?",
+        "options": [
+          {"text": "From x = 5 to x = 7, by 7 for each 1 in x"},
+          {"text": "From x = 8 to x = 1, by 2 for each 1 in x"},
+          {"text": "From x = 5 to x = 7, by 3.5 for each 1 in x"},
+          {"text": "From x = 3 to x = 5, by 0 for each 1 in x"}
+        ],
         "answer": 2,
         "hints": [
-          "Read the graph from left to right. On which piece do the y values get smaller?",
-          "Compare the y values at the start and end of each piece."
+          "Read from left to right. On which piece do the y values get smaller?",
+          "How far does it drop on that piece, and how many steps across does that take?"
         ]
       },
       {
         "type": "choose",
-        "say": "The same graph joins (0, 2), (3, 8), (5, 8) and (7, 1). Where is it constant?",
-        "options": [{"text": "from x = 3 to x = 5"}, {"text": "from x = 0 to x = 3"}, {"text": "from x = 5 to x = 7"}],
-        "answer": 0,
+        "say": "Which graph is constant for part of the way?",
+        "options": [
+          {"model": {"kind": "coordinate-plane", "max": 6, "points": [{"x": 0, "y": 1}, {"x": 1, "y": 2}, {"x": 2, "y": 4}, {"x": 3, "y": 5}, {"x": 4, "y": 6}]}},
+          {"model": {"kind": "coordinate-plane", "max": 6, "points": [{"x": 0, "y": 6}, {"x": 1, "y": 4}, {"x": 2, "y": 3}, {"x": 3, "y": 4}, {"x": 4, "y": 6}]}},
+          {"model": {"kind": "coordinate-plane", "max": 6, "points": [{"x": 0, "y": 5}, {"x": 1, "y": 3}, {"x": 2, "y": 3}, {"x": 3, "y": 3}, {"x": 4, "y": 1}]}}
+        ],
+        "answer": 2,
         "hints": [
-          "Constant means flat. On which piece does y stay the same?",
-          "Look for two points in a row with the same y value."
+          "What does constant mean: y stays the same, or x stays the same?",
+          "In which graph do some neighbors sit at the same height?"
         ]
       },
       {
         "type": "sort",
-        "say": "Sort each function: linear or nonlinear?",
-        "bins": [{"text": "Linear"}, {"text": "Nonlinear"}],
+        "say": "Describe each function. Is it linear? Does it go up or down?",
+        "bins": [
+          {"text": "Linear, increasing"},
+          {"text": "Linear, decreasing"},
+          {"text": "Nonlinear, increasing"},
+          {"text": "Nonlinear, decreasing"}
+        ],
         "items": [
-          {"text": "y = 4x − 1", "bin": 0},
-          {"text": "y = x² + 1", "bin": 1},
-          {"text": "x 0, 1, 2, 3 and y 5, 8, 11, 14", "bin": 0},
-          {"text": "x 0, 1, 2, 3 and y 1, 2, 4, 8", "bin": 1},
-          {"text": "y = −0.5x + 3", "bin": 0},
-          {"text": "the area of a square, A = s × s", "bin": 1}
+          {"text": "x: 0, 1, 2, 3 and y: 20, 12, 7, 5", "bin": 3},
+          {"text": "y = −0.5x + 3", "bin": 1},
+          {"text": "x: 0, 1, 2 and y: 9, 5, 1", "bin": 1},
+          {"text": "x: 0, 2, 4 and y: 5, 11, 17", "bin": 0},
+          {"text": "x: 0, 1, 2, 3 and y: 1, 2, 4, 8", "bin": 2}
         ],
         "hints": [
-          "Does y change by the same amount each time x goes up by 1?",
-          "An equation like y = mx + b is linear. Squaring x or doubling each time is not."
+          "As x gets bigger, does y get bigger or smaller?",
+          "Does y change by the same amount for each equal step in x?"
         ]
       },
       {
         "type": "choose",
-        "say": "A bathtub graph shows water depth in centimeters over minutes. Which piece shows the water rising the fastest?",
-        "options": [{"text": "the piece from (0, 0) to (2, 30)"}, {"text": "the piece from (2, 30) to (6, 50)"}, {"text": "the piece from (6, 50) to (10, 50)"}],
-        "answer": 0,
+        "say": "A bathtub graph shows water depth in centimeters over minutes. On which piece does the depth change the fastest?",
+        "options": [
+          {"text": "(0, 0) to (4, 40)"},
+          {"text": "(4, 40) to (10, 60)"},
+          {"text": "(18, 60) to (22, 10)"},
+          {"text": "(10, 60) to (18, 60)"}
+        ],
+        "answer": 2,
         "hints": [
-          "Faster change means a steeper piece. How much does the depth change on each piece?",
-          "Divide each change in depth by the minutes it took."
+          "Does \"change the fastest\" mean only going up?",
+          "How much does the depth change in 1 minute on each piece?"
         ]
       },
       {
         "type": "choose",
-        "say": "A graph goes through (0, 10), (2, 6), (4, 4) and (6, 3) in a smooth curve. Which description fits?",
-        "options": [{"text": "Increasing and nonlinear"}, {"text": "Decreasing and linear"}, {"text": "Decreasing and nonlinear, dropping more slowly over time"}],
+        "say": "A curve goes through (0, 10), (2, 6), (4, 4) and (6, 3). Which description fits?",
+        "options": [
+          {"text": "Increasing, and faster and faster"},
+          {"text": "Decreasing by the same amount each step"},
+          {"text": "Decreasing, but more and more slowly"},
+          {"text": "Decreasing, and faster and faster"}
+        ],
         "answer": 2,
         "hints": [
           "Are the y values getting bigger or smaller?",
-          "How much does y drop for each step of 2 in x? Is it the same drop each time?"
+          "How much does y drop on each step of 2? Do the drops grow or shrink?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A graph shows Ana's distance from home during a walk. For 5 minutes the graph is flat at 300 meters. What was Ana doing?",
+        "options": [
+          {"text": "Walking on flat ground"},
+          {"text": "Walking at a steady speed"},
+          {"text": "Resting at home"},
+          {"text": "Standing still, away from home"}
+        ],
+        "answer": 3,
+        "hints": [
+          "What does the graph measure? Is that number changing?",
+          "If Ana were home, what would the distance be?"
         ]
       },
       {
