@@ -119,6 +119,7 @@ Show your child the password card, M, then slide it face down under Munch. Munch
 ## Common mistakes
 
 - **Your child calls S "snake."** It does look like one! Say, "S, /sss/, sun. Its name is S."
+- **Your child uses the letter's name from another language**, like *eme* for M in Spanish. They know this letter! Say, "Yes, eme! In English its name is M." It has two names, and both are right.
 - **Your child mixes up M and W.** W is an upside-down M. Say, "M has its pointy tops up."
 - **Your child says "mmm" when asked the name.** They remembered the sound! Say, "Yes, M says /mmm/. Its name is M."
 - **You quiz the sounds.** "What does S say?" is Pre-K 4 work. You say the sounds; your child doesn't have to.

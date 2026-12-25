@@ -17,7 +17,7 @@ Kindergartners who can copy the basic shapes copy letters better. Each stroke go
 ## Materials
 
 - Stroke cards (to print): rain, road, ball and plus, each with a green start dot.
-- Playdough mats (to print): the cross mat and the circle mat, plus playdough.
+- Playdough mats (to print): the cross mat and the circle mat, plus playdough. If your child doesn't like sticky hands, pieces of yarn or string make the same lines and buns.
 - Big paper taped to the table or a wall, and short or broken crayons. Short crayons invite a finger grip.
 - Optional: a tray of salt or sugar, or a plate with a thin layer of plain yogurt for finger drawing. Check for allergies first.
 - A metal spoon and a pot to ring as the bakery bell.

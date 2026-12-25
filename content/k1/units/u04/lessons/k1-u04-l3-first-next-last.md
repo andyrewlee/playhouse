@@ -55,7 +55,7 @@ Open the app and sit beside your child. They watch the story, tap what happens f
 
 **Porridge Path.** Lay 3 dish towels in a row on the floor, left to right: the path to the bears' house. Put the 3 Goldilocks cards face down in the big bowl.
 1. Take turns. On your turn, pull a card from the bowl, look at it and choose a stone for it: first, next or last.
-2. When all 3 are down, the next player hops the path and tells the story, one stone at a time.
+2. When all 3 are down, the next player hops the path and tells the story, one stone at a time. Not hopping today? Your child hops while you tell it, or acts it out with no words at all.
 3. A card on the wrong stone makes the story silly. Act it out: "She sleeps... then eats the porridge... in bed? Sticky!" The hopper gets to move the card.
 4. The game ends when the story hops right from start to end. The last hopper does Papa Bear's big growl, and everyone hides under the pillow.
 

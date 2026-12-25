@@ -99,7 +99,7 @@
           "Day! Say day with me."
         ],
         "praise": "You said day. Day sounds like away!",
-        "parentCard": "Wait five seconds before helping. Tap Got it when your child says day."
+        "parentCard": "Wait five seconds. If your child stays quiet, say day together. Then tap Got it."
       },
       {
         "type": "choose",
@@ -136,7 +136,7 @@
           "Are! Star, are. Sing it with me."
         ],
         "praise": "You finished the star song. Star and are sound the same!",
-        "parentCard": "Sing it softly together. Tap Got it when your child finishes it."
+        "parentCard": "Sing it softly together. Tap Got it when it's finished, by your child or by both of you."
       },
       {
         "type": "next-word",

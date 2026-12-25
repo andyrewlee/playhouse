@@ -63,7 +63,7 @@ Sit beside your child with the A and T cards in your lap. Hold up the matching c
 
 **Snow Rescue.** Bury A, T, M and S in the snow. You two are the rescue team, and the dish towel is the warm blanket. Take turns digging.
 
-- **On each turn,** the digger pulls out one card and says its name. If your child pauses, name it for them and let them say it back: **Say: That's T. You say it.** Every turn ends with them saying a letter name, so they can't get it wrong.
+- **On each turn,** the digger pulls out one card and says its name. If your child pauses, name it for them: **Say: That's T. Can you say T?** If they'd rather not, say it once more yourself and dig on. Every turn ends with the letter's name in the air, so they can't get it wrong.
 - **A or T?** Rescued! It goes under the blanket.
 - **M or S?** Say it the long way, **Say: M, /mmm/, moon,** and the digger buries it again wherever your child chooses. They will soon learn to bury M right where you're about to dig.
 

@@ -61,7 +61,7 @@ Open the app and sit beside your child. They sort, see a tipped triangle, and sa
 
 *Likely:* your child serves a tipped square to Duck, because a point is up. **Say: "Let's count corners with Bunny. 1, 2, 3, 4. Four corners: a square, even tipped."**
 
-**Printable.** Your child glues each cut-out snack on the plate with the same shape.
+**Printable.** Your child puts each cut-out snack on the plate with the same shape. Glue is optional: laying them down teaches just as much, and you can play again.
 
 **Real things.** With real snacks, sort them, then eat a few together: **Say: "I'm eating a triangle!"**
 

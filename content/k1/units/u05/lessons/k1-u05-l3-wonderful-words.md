@@ -129,6 +129,7 @@ Close your eyes and be a robot whose camera is off: it only has ears. Your child
 A day or two later, without the book, play and listen. **Say: Show me how you make tracks.** Then: **Say: What sound does a cracker make?** Then: **Say: Can you slide like Peter?**
 
 - **Got it:** your child shows or tells the meaning of at least 2 of the 3 words, and during the week you hear them use one on their own.
+- **Hardly talks yet?** Acting out or pointing to all 3 is a "got it" too. Children understand a word long before they say it.
 - **Not yet:** your child looks unsure, or acts out only one.
 - **Format:** hands-on (act it out). Hearing your child use a word on their own counts as everyday; the app counts as a third format.
 - **Record:** each word try as on their own / a little help / not yet. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.

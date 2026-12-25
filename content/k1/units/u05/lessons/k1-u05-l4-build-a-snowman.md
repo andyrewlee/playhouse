@@ -16,7 +16,7 @@ Pre-writing shapes come in a typical order (vertical, horizontal, circle, cross)
 ## Materials
 
 - Snowman shape pieces and guide mat (to print).
-- White playdough and the circle mat (to print).
+- White playdough and the circle mat (to print). Crumpled paper balls stack too, for a child who doesn't like dough on their hands.
 - Short, chunky crayons. Short crayons help your child use their fingers instead of a fist, with no correcting.
 - A big sheet of plain paper with no lines, taped to a wall, door or window at your child's shoulder height. A flattened cardboard box works too.
 - A tray with a thin layer of salt or sugar, for finger drawing.
@@ -93,7 +93,7 @@ If your child is keen, they can make another on the My Snowman page. End by nami
 - Go back to big arm circles in the air and finger circles in the salt.
 - Roll playdough snakes and close them into circles on the circle mat, then stack them.
 - Draw the big circle for your child and let them add arms and dots.
-- If talking is hard, ask one choice question: "Is your snowman happy or sleepy?"
+- If talking is hard, ask one choice question and make both faces: "Is your snowman happy or sleepy?" A point is an answer. Write it down: "Happy."
 
 ## Extend
 

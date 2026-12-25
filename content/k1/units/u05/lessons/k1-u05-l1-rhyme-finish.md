@@ -138,6 +138,7 @@ During a book or song time on another day, pause at the end of 4 familiar rhymin
 - **Not yet:** your child stays quiet, or gives a word that makes sense but does not rhyme.
 - **Format:** everyday (songs and books). The app pause screens count as a second format.
 - **Record:** each rhyme try as on their own / a little help / not yet. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.
+- **Hardly talks yet?** Hold up two rhyme cards as you pause. Pointing to the one that rhymes is real rhyme listening: record it as a little help.
 - **Next:** if not yet, sing the same rhymes daily with the two-card choice and try again in a few days.
 
 ## Everyday moments

@@ -91,6 +91,8 @@ Session B: **Say: "Who found a buddy at the picnic?"** End on a win: **Say: "You
 - Play with 2 guests (cake and spoon) and one "not" card that sounds nothing alike (banana).
 - Stretch the ends and say each pair twice: "caaake... snaaake."
 - Show your thumb first and let your child copy. Copying still counts as a try with a little help.
+- Thumbs fiddly for small hands? A nod or a shake of the head is just as good an answer.
+- You speak another language at home? Try a pair from it too, like *gato, pato* in Spanish. The listening is the same.
 
 ## Extend
 

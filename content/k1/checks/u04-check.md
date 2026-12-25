@@ -44,7 +44,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 3. Show a rectangle and a square. **Say: "One of these is a rectangle. Show me the rectangle."**
 4. **Say: "You put every triangle in the triangle house!"**
 
-- **On their own:** at least 5 of 6 in the right house, and they point to the rectangle. Saying "rectangle" is not needed yet: knowing the word is the Pre-K 3 goal.
+- **On their own:** at least 5 of 6 in the right house. The rectangle is brand new, so write "found it" or "not yet" in the notes; it doesn't change the result. Knowing the word is the goal for the end of the year, and saying it is not needed.
 - **A little help:** 5 of 6 after you ask "How many corners?" about one card.
 - **Not yet:** sorts by color or size, or into one pile. A color sort is still a real sort: note it.
 - **Formats:** App: drag to the shape house. Hands-on: Shape houses. Everyday: sorts crackers or blocks by shape.
@@ -102,7 +102,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 3. **Say: "Tell me the story."** *First the bread, then the cheese, then eat it!*
 4. **Say: "You put it in order and told me what happened."**
 
-- **On their own:** all 3 in order (fixes they make themselves count) and they say something about at least one card.
+- **On their own:** all 3 in order (fixes they make themselves count) and they say or act out something about at least one card.
 - **A little help:** in order after you ask "What do we do first when we make a sandwich?"
 - **Not yet:** any order, or only names the pictures.
 - **Formats:** App: drag first, next, last. Hands-on: sequence cards. Everyday: tells you what you did first and next today.
@@ -256,7 +256,7 @@ In each try box write the date, the format (A app, H hands-on, E everyday) and t
 | Skill | Try 1 | Try 2 | Try 3 | Try 4 | Try 5 | Status | Notes |
 |---|---|---|---|---|---|---|---|
 | Rhyme or Not? (`k1-u04-l1`): 4 of 5 pairs | | | | | | | |
-| Shape Sort (`k1-u04-m1`): 5 of 6 sorted + finds rectangle | | | | | | | |
+| Shape Sort (`k1-u04-m1`): 5 of 6 sorted, rectangle noted | | | | | | | |
 | Meet M and S (`k1-u04-l2`): 2 finds + names both | | | | | | | |
 | More or Fewer? (`k1-u04-m2`): 2 of 2 more picks | | | | | | | |
 | First, Next, Last (`k1-u04-l3`): 3 cards in order + tells | | | | | | | |

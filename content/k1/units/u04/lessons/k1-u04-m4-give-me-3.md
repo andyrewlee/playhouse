@@ -123,7 +123,7 @@ Teddy orders: "2 apples and 1 star, please." Your child serves them one at a tim
 
 **What to do:** On Friday or in a second sitting, put about 8 counters in a pile. **Say: "Can you put 3 on the plate for Teddy?"** Then put them back and ask for 4.
 
-**Got it:** On their own, they put exactly 3 on the plate, stop, and say "3" when you ask how many. Getting 4 is a bonus at Pre-K 3.
+**Got it:** On their own, they put exactly 3 on the plate, stop, and say "3" or hold up 3 fingers when you ask how many. Getting 4 is a bonus at Pre-K 3.
 
 **Not yet:** Your child grabs a handful or keeps going. Play Just-Right Diner with 2s in the next review sessions, and model the stop.
 

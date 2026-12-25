@@ -45,7 +45,7 @@ Lesson days bring the new skill. Warm-ups, Fridays and second sittings are revie
 
 ## Movement game: Five Green and Speckled Frogs
 
-Use it as the warm-up of every session this unit, and as the 1-minute movement break when a session runs long. It is a song with motions that counts down from 5, which builds self-control and working memory through repeated play that slowly gets harder. "Five Little Ducks" works the same way if your child prefers it.
+Use it as the warm-up of every session this unit, and as the 1-minute movement break when a session runs long. It is a song with motions that counts down from 5, which builds self-control and working memory through repeated play that slowly gets harder. "Five Little Ducks" works the same way if your child prefers it. Don't know the tune? Say it like a chant, or use a counting song from your own childhood, in any language.
 
 The song: "Five green and speckled frogs sat on a speckled log, eating the most delicious bugs. Yum, yum! One jumped into the pool, where it was nice and cool. Now there are four green speckled frogs. Glub, glub!" Keep going down to none.
 
@@ -141,6 +141,8 @@ If one is still "not yet" by week 20, that is fine. It stays on the review list 
 - The four books of the week (library)
 
 ## A daily weather window (optional, 1 minute)
+
+No snow where you live? Freeze a bowl of water overnight and tip the ice into a tray. Your child can touch it, slide it and watch it melt, and the week's snow words will mean something.
 
 Each morning, look out the window together. **Say: What is the weather today? Sunny, rainy, cloudy, snowy or windy?** Then add one tiny bit of math or word play: count 3 raindrops on the glass, find something long and something short outside, or use one of this week's book words. Counting and naming groups your child can see is linked to understanding what number words mean.
 

@@ -62,7 +62,7 @@ Open the app and sit beside your child. They pick the piece that goes under each
 
 *Likely:* before a cup comes up your child calls "apple!" every time. Lift it and enjoy the surprise either way: **Say: "A star! Put a star under the star."**
 
-**Printable.** Cut out the snack pieces. Your child glues each one under its match to copy the train.
+**Printable.** Cut out the snack pieces. Your child puts each one under its match to copy the train. Glue is optional.
 
 **Real things.** End with a spoon, cup, spoon, cup train on the table. **Say: "Spoon, cup, spoon, cup. Can you copy it?"**
 
