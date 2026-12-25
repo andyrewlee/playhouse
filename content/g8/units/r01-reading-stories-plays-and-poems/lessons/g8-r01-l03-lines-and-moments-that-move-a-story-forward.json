@@ -65,7 +65,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Found Money together before this game, and keep it nearby.",
     "screens": [
       {
@@ -75,80 +75,99 @@
       },
       {
         "type": "choose",
-        "say": "Which line moves the action forward the most, by trapping Ana and Javi so they can't just hand the money back?",
+        "say": "Which line traps Ana and Javi, so that they can't simply hand the money back?",
         "options": [
-          {"text": "No, ma'am. Sorry."},
-          {"text": "Whoa."},
-          {"text": "That's Mrs. Petrova."}
+          {"text": "\"Whoa.\""},
+          {"text": "\"It says 3B. That's Mrs. Petrova.\""},
+          {"text": "\"No, ma'am. Sorry.\""},
+          {"text": "\"She yells at us for bouncing the ball in the hall.\""}
         ],
-        "answer": 0,
+        "answer": 2,
         "hints": [
-          "Which line turns finding the money into lying about it?",
-          "Why does Javi later say they can't knock on her door?"
-        ],
-        "praise": "Yes. Once they lie, returning the money openly would make them look like thieves."
+          "What does Javi later say will happen if they knock on her door? Why?",
+          "Which line turns finding the money into something worse?"
+        ]
       },
       {
         "type": "sort",
         "say": "What job does each line or moment do most?",
-        "bins": [{"text": "Reveals character"}, {"text": "Forces a decision"}],
+        "bins": [
+          {"text": "Reveals character"},
+          {"text": "Forces a decision"},
+          {"text": "Settles the problem"}
+        ],
         "items": [
-          {"text": "Javi: Anybody could have left it. Anybody could have found it.", "bin": 0},
-          {"text": "Javi: She'll never even notice.", "bin": 0},
-          {"text": "Mrs. Petrova: The landlord said one more time late, and then...", "bin": 1},
-          {"text": "Mrs. Petrova asks if they saw a white envelope with her rent in it.", "bin": 1}
+          {"text": "Ana counts, and forty dollars are missing.", "bin": 1},
+          {"text": "Ana slides the envelope under the door of 3B.", "bin": 2},
+          {"text": "\"She'll never even notice.\"", "bin": 0},
+          {"text": "\"The landlord said one more time late, and then...\"", "bin": 1},
+          {"text": "Javi drops two twenties on the table.", "bin": 2},
+          {"text": "\"Anybody could have left it. Anybody could have found it.\"", "bin": 0}
         ],
         "hints": [
-          "Does the line mostly show what the speaker is like, or does it put a choice in front of Ana?",
+          "Does the line show what someone is like, put a choice in front of Ana, or end a problem?",
           "After which ones does Ana have to choose what to do next?"
-        ],
-        "praise": "Right. Some lines show who people are, and some put a choice in front of a character."
+        ]
       },
       {
         "type": "order",
         "say": "Put the chain of cause and effect in order.",
         "items": [
-          {"text": "Javi tells Mrs. Petrova they didn't see an envelope."},
+          {"text": "Javi says they didn't see an envelope."},
           {"text": "Javi says they can't knock now, or she'll think they stole it."},
-          {"text": "Ana writes Found in the laundry room on the envelope."},
+          {"text": "Ana writes \"Found in the laundry room\" on the envelope."},
           {"text": "Ana counts the money and finds forty dollars missing."},
           {"text": "Javi drops two twenties on the folding table."}
         ],
         "hints": [
-          "Which event starts the whole problem of returning the money?",
-          "What does Ana have to do before she seals the envelope?"
-        ],
-        "praise": "Yes. Each line or moment makes the next one happen."
+          "Which event creates the problem of giving the money back?",
+          "What does Ana do just before she seals the envelope? What does that set off?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which moment most strongly provokes Ana's decision to return the envelope?",
+        "say": "Which moment most strongly pushes Ana to say, \"Then we don't knock\"?",
         "options": [
-          {"text": "Javi says the money could pay for pizza until Christmas."},
-          {"text": "They hear the elevator groan and stop."},
-          {"text": "Ana remembers Mrs. Petrova running her hand along the dryer like checking a sleeping baby's forehead."}
+          {"text": "Javi lists what the money could buy."},
+          {"text": "She hears the elevator groan and stop."},
+          {"text": "She looks at the crack in her phone and thinks about waiting until spring."},
+          {"text": "She remembers Mrs. Petrova's hand on the dryer, like a hand on a sleeping baby."}
+        ],
+        "answer": 3,
+        "hints": [
+          "What is Ana thinking about right before she speaks?",
+          "Which moment shows her how much the envelope matters?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Javi says, \"It's forty dollars. She'll never even notice.\" What does this line reveal most strongly?",
+        "options": [
+          {"text": "He is bad at counting money."},
+          {"text": "He believes Mrs. Petrova is rich."},
+          {"text": "He knows it is wrong and is making it sound small."},
+          {"text": "He was planning to give all of it back to her later."}
         ],
         "answer": 2,
         "hints": [
-          "What does Ana think about right before she says, Then we don't knock?",
-          "Which moment shows how much the money means to Mrs. Petrova?"
-        ],
-        "praise": "Right. That memory comes right before her choice and shows exactly why she makes it."
+          "Where is he looking when he says it? What does that tell you?",
+          "If he thought it was fine, would he need an excuse?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Mrs. Petrova's note says the kids may bounce the ball in the hall. Which earlier line does this connect to?",
+        "say": "Mrs. Petrova's note says, \"You may bounce the ball in the hall.\" What does that show? Tap every one.",
         "options": [
-          {"text": "Twelve hundred."},
-          {"text": "She yells at us for bouncing the ball in the hall."},
-          {"text": "We have to give it back."}
+          {"text": "She has a good idea of who returned the envelope."},
+          {"text": "Ana's excuse for keeping the money turned into her thank-you."},
+          {"text": "She never found the envelope."},
+          {"text": "She is angry about the forty dollars and wants them to know."}
         ],
-        "answer": 1,
+        "answer": [0, 1],
         "hints": [
-          "Which line also talks about the ball in the hall?",
-          "What excuse did Ana use for keeping the money?"
-        ],
-        "praise": "Yes. Ana's excuse for keeping the money turns into her reward for returning it."
+          "Who bounces a ball in that hall?",
+          "What did Ana say about the ball when they were deciding?"
+        ]
       },
       {
         "type": "done",

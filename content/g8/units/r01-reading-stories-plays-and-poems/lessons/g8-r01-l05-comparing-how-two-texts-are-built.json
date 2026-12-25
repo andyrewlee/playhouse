@@ -67,7 +67,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Notes on the Refrigerator and Night Shift together before this game. Keep them nearby, so your child can look back.",
     "screens": [
       {
@@ -80,76 +80,92 @@
         "say": "Which text's structure does each feature belong to?",
         "bins": [{"text": "Notes on the Refrigerator"}, {"text": "Night Shift"}],
         "items": [
+          {"text": "The reader fills the gaps.", "bin": 0},
           {"text": "Two voices take turns.", "bin": 0},
+          {"text": "One voice speaks all the way through.", "bin": 1},
           {"text": "Every part has a day and a time.", "bin": 0},
-          {"text": "The last line repeats the first line.", "bin": 1},
-          {"text": "Three stanzas: leaving, the night, coming home.", "bin": 1}
+          {"text": "The first and third stanzas mirror each other.", "bin": 1},
+          {"text": "The last line returns to the first.", "bin": 1}
         ],
         "hints": [
-          "Which text is a poem in one voice?",
-          "Which text is made of messages that Mom and Eli leave each other?"
-        ],
-        "praise": "Right. Each text has its own blueprint."
+          "Which text is made of messages between two people?",
+          "Which text could you lay out in a circle?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Eli writes, I took the plastic off. Eventually. The smoke alarm works, by the way. What does the reader work out from the gap?",
+        "say": "Eli writes, \"I took the plastic off. Eventually. The smoke alarm works, by the way.\" What happened in the gap?",
         "options": [
-          {"text": "He tested the smoke alarm for fun."},
-          {"text": "He forgot the plastic at first, and it smoked in the oven."},
-          {"text": "He didn't eat dinner at all."}
+          {"text": "He tested the alarm for fun while the lasagna cooked."},
+          {"text": "He took the plastic off at once, as Mom said."},
+          {"text": "He burned the lasagna, threw it away and went to bed hungry."},
+          {"text": "He put it in the oven with the plastic on, and it smoked."}
+        ],
+        "answer": 3,
+        "hints": [
+          "What did Mom's first note warn him about?",
+          "What does \"eventually\" tell you about when he did it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mom writes around 6 in the evening, and Eli writes around 7 in the morning. What do the times show that no note says?",
+        "options": [
+          {"text": "Eli gets up too late for school."},
+          {"text": "One is always leaving as the other settles in."},
+          {"text": "Mom's clock is wrong."},
+          {"text": "They are angry and don't want to talk."}
         ],
         "answer": 1,
         "hints": [
-          "What did Mom's first note tell him to do?",
-          "Why would a smoke alarm go off while cooking?"
-        ],
-        "praise": "Yes. The notes never say it, but the structure lets you piece it together."
+          "Where is Mom at 7 in the morning? Where is Eli at 6:15 in the evening?",
+          "How many hours a day are they both at home and awake?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Stanzas 1 and 3 of Night Shift mirror each other. What changes between them that shows mother and son still miss each other?",
+        "say": "Stanzas 1 and 3 of Night Shift use the same words: \"the way the sun does, a little at a time.\" What is different in stanza 3?",
         "options": [
-          {"text": "She leaves at six-fifteen."},
-          {"text": "The house is his all night."},
-          {"text": "When she comes home, her hand finds the pillow where his head was."}
+          {"text": "She is leaving again, for good."},
+          {"text": "The sun has nothing to do with it."},
+          {"text": "She is coming home, but Eli's pillow is already empty."},
+          {"text": "Eli is waiting for her at the door."}
         ],
         "answer": 2,
         "hints": [
-          "What does she touch when she gets home at seven-twenty?",
-          "Where is Eli by then?"
-        ],
-        "praise": "Right. Even coming home, she arrives after he has gone."
+          "In stanza 1, is she arriving or leaving?",
+          "What does her hand find? Where is Eli by then?"
+        ]
       },
       {
         "type": "choose",
-        "say": "The last line of Night Shift repeats its first line. Why does the poet close the poem this way?",
+        "say": "What does each structure add? Tap every true one.",
         "options": [
-          {"text": "To show the routine is a cycle that keeps repeating."},
-          {"text": "Because the poet ran out of ideas."},
-          {"text": "To show the mother has quit her job."}
+          {"text": "The poem's circle makes the routine feel as if it will go on."},
+          {"text": "The change in the last note shows that Eli has grown."},
+          {"text": "The dates in the notes slow the story down and make it sad."},
+          {"text": "The poem's repeated line shows that Mom has quit her night job."}
         ],
-        "answer": 0,
+        "answer": [0, 1],
         "hints": [
-          "What happens again the next evening at six-fifteen?",
-          "If a poem ends where it began, does anything change?"
-        ],
-        "praise": "Yes. The circle in the poem is the circle of the night shifts."
+          "How does each text end: where it began, or somewhere new?",
+          "Who takes care of whom on Saturday? Who did it all week?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What does the last note in Notes on the Refrigerator show, because of the pattern before it?",
+        "say": "Suppose a narrator told the story of the notes: \"Eli hid his math test, and Mom found it.\" What would be lost?",
         "options": [
-          {"text": "Eli is now the one taking care of Mom, so he has grown during the week."},
-          {"text": "Mom forgot to leave a note on Saturday."},
-          {"text": "Eli is still angry about the math test."}
+          {"text": "The facts of what happened"},
+          {"text": "The order of the days and the times on the clock"},
+          {"text": "The fun of working it out, and hearing both voices"},
+          {"text": "The name of the beagle"}
         ],
-        "answer": 0,
+        "answer": 2,
         "hints": [
-          "Who left the instructions and the food all week?",
-          "Who makes the pancakes and the coffee on Saturday?"
-        ],
-        "praise": "Right. The pattern of notes makes the switch at the end mean more."
+          "Would you still know what happened?",
+          "How did you find out about the test in the notes: were you told, or did you guess?"
+        ]
       },
       {
         "type": "done",

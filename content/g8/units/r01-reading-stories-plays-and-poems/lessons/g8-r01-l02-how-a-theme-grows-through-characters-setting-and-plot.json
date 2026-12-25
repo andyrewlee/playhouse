@@ -66,7 +66,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Dry Year together before this game, and keep it nearby.",
     "screens": [
       {
@@ -76,79 +76,95 @@
       },
       {
         "type": "choose",
-        "say": "Which of these is a theme of Dry Year, not just a topic?",
+        "say": "Which of these is a theme of Dry Year?",
         "options": [
-          {"text": "Drought"},
-          {"text": "A boy and his heifer"},
-          {"text": "Sometimes caring for something means letting it go."}
+          {"text": "Love, loss and drought"},
+          {"text": "A boy sells the heifer he raised because the family's well runs dry."},
+          {"text": "Sometimes caring for something means letting it go."},
+          {"text": "Always do what your father tells you."}
         ],
         "answer": 2,
         "hints": [
-          "Which one is a full sentence?",
-          "Which one says something about life that could be true for other people too?"
-        ],
-        "praise": "Yes. A theme is a full sentence that says something about the topic."
+          "Which ones are full sentences about life, not only about Wes?",
+          "Does the ending show this idea, or only give an order?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is each detail mostly about the setting or about a character's choice?",
-        "bins": [{"text": "Setting"}, {"text": "Character's choice"}],
+        "say": "Is each detail part of the setting, a character's choice, or an event in the plot that nobody chose?",
+        "bins": [{"text": "Setting"}, {"text": "Character's choice"}, {"text": "Event nobody chose"}],
         "items": [
-          {"text": "The pond has shrunk to a brown eye in cracked mud.", "bin": 0},
-          {"text": "The kitchen faucet coughs, spits brown and runs dry.", "bin": 0},
+          {"text": "Penny's ribs begin to show.", "bin": 2},
+          {"text": "The kitchen faucet spits brown and runs dry.", "bin": 2},
+          {"text": "Down on the river, the springs still run.", "bin": 0},
           {"text": "Wes hides Penny in the old horse pen.", "bin": 1},
-          {"text": "Wes unbuckles Penny's halter himself.", "bin": 1}
+          {"text": "Wes unbuckles the halter himself.", "bin": 1},
+          {"text": "The pond is a brown eye in cracked mud.", "bin": 0}
         ],
         "hints": [
-          "Is this about the place and conditions, or about something a person decides to do?",
-          "Did anyone choose for the pond to dry up?"
-        ],
-        "praise": "Right. The setting creates the problem, and the choices carry the theme."
+          "Is this a place, a decision or something that happens?",
+          "Did somebody decide it? Did it happen at one moment in the story?"
+        ]
       },
       {
         "type": "order",
         "say": "Put these moments in the order they build the theme.",
         "items": [
-          {"text": "Wes says, Not Penny."},
+          {"text": "Wes says, \"Not Penny.\""},
           {"text": "Wes hides Penny and hauls water every night."},
-          {"text": "Dad says you can't love a thing into having water."},
-          {"text": "Wes sells Penny to Mrs. Tafoya and gives up the halter."}
+          {"text": "Dad says, \"You can't love a thing into having water.\""},
+          {"text": "Wes tells the buyer which ear Penny likes scratched."},
+          {"text": "Wes leaves the gate of the empty pen open."}
         ],
         "hints": [
-          "Which moment shows what Wes believes before anything is tested?",
-          "Which moment comes right after the well runs dry and Penny gets thin?"
-        ],
-        "praise": "Yes. The theme grows from holding on, to being tested, to letting go."
+          "Which moment shows what Wes believes before anything tests it?",
+          "Which moments come after he has decided to let her go?"
+        ]
       },
       {
         "type": "choose",
-        "say": "How does Mrs. Tafoya's ranch on the river help show the theme?",
+        "say": "How does the ranch on the Purgatoire River help build the theme?",
         "options": [
-          {"text": "It is a place where the springs still run, so letting Penny go there gives her what Wes couldn't."},
-          {"text": "It is far away, so Wes will never think about Penny again."},
-          {"text": "It shows that the drought is over everywhere."}
+          {"text": "It is so far away that Wes will soon forget Penny."},
+          {"text": "It shows that the drought is ending."},
+          {"text": "It proves that Dad was wrong to sell."},
+          {"text": "It can give Penny what Wes's love couldn't."}
         ],
-        "answer": 0,
+        "answer": 3,
         "hints": [
-          "What does Penny need that the Harlan place can't give her?",
-          "What does the story say about the springs on the Purgatoire River?"
-        ],
-        "praise": "Right. The new setting makes letting go the loving choice."
+          "What does Penny need that the Harlan place has run out of?",
+          "What does the last picture in the story show her doing?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence belongs in an objective summary of Dry Year?",
+        "say": "Which sentences belong in an objective summary? Tap every one.",
         "options": [
-          {"text": "Stubborn Wes foolishly hides his heifer."},
+          {"text": "Poor Penny grows thin because Wes is stubborn."},
           {"text": "Wes hides the heifer he raised so she won't be sold."},
-          {"text": "Dad is the wisest character in the story."}
+          {"text": "Dad finds the pen and talks to Wes about water."},
+          {"text": "Dad finally says the wisest thing in the story."}
         ],
-        "answer": 1,
+        "answer": [1, 2],
         "hints": [
-          "Which sentences include a word that judges someone?",
-          "Which one only tells what happened?"
+          "Which words judge someone instead of telling what happened?",
+          "Look for the small ones too. Would a fair reporter use them?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which change would do the most damage to the theme?",
+        "options": [
+          {"text": "Penny has two white socks instead of one."},
+          {"text": "The sale is held on a Sunday, in a different town."},
+          {"text": "It rains hard the night before the sale, and the pond fills."},
+          {"text": "Mrs. Tafoya wears a different hat."}
         ],
-        "praise": "Yes. It tells what happened and leaves your opinion out."
+        "answer": 2,
+        "hints": [
+          "What forces Wes to choose in this story?",
+          "If that were gone, would letting go still be the loving thing to do?"
+        ]
       },
       {
         "type": "done",

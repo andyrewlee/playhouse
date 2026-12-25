@@ -67,7 +67,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Goliath and Sisyphus at the Laundromat together before this game. Keep them nearby, so your child can look back.",
     "screens": [
       {
@@ -77,79 +77,103 @@
       },
       {
         "type": "sort",
-        "say": "Does each word give a positive or a negative feeling?",
-        "bins": [{"text": "Positive"}, {"text": "Negative"}],
+        "say": "Does the word flatter or insult, or could it go either way, depending on the sentence?",
+        "bins": [{"text": "Flatters"}, {"text": "Insults"}, {"text": "Either way"}],
         "items": [
+          {"text": "fossil", "bin": 1},
           {"text": "classic", "bin": 0},
           {"text": "thrifty", "bin": 0},
-          {"text": "fossil", "bin": 1},
-          {"text": "nosy", "bin": 1}
+          {"text": "old", "bin": 2},
+          {"text": "arrogant", "bin": 1},
+          {"text": "ancient", "bin": 2},
+          {"text": "nosy", "bin": 1},
+          {"text": "confident", "bin": 0}
         ],
         "hints": [
-          "Would you like to be called this word?",
-          "What did Grandpa call the bike, and what did Andre call it?"
+          "Would you like someone to use this word about you or your things?",
+          "Try it in two sentences. Does \"an old friend\" feel the same as \"old bread\"?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each phrase to what its old story brings along.",
+        "items": [
+          {"text": "my Achilles' heel"},
+          {"text": "a David and Goliath situation"},
+          {"text": "the tortoise and the hare"},
+          {"text": "rolling the stone like Sisyphus"}
         ],
-        "praise": "Right. Words with the same meaning can carry very different feelings."
+        "spots": [
+          {"text": "work that is never finished"},
+          {"text": "slow and steady beats fast and showy"},
+          {"text": "a small hero against a giant"},
+          {"text": "strong everywhere but one spot"}
+        ],
+        "answer": [3, 2, 1, 0],
+        "hints": [
+          "What happens in each old story? Who wins, and who loses?",
+          "What is Achilles famous for? What happens to the stone near the top of the hill?"
+        ]
       },
       {
         "type": "choose",
-        "say": "The narrator calls the third block her Achilles' heel. What does this allusion mean?",
+        "say": "Grandpa says climbing Goliath is like paying off a debt. What does this analogy change about the way the narrator climbs?",
         "options": [
-          {"text": "It is the fastest part of the hill."},
-          {"text": "It is her one weak spot, the place that defeats her."},
-          {"text": "It is where she hurt her foot."}
+          {"text": "She starts to climb faster than Marcus."},
+          {"text": "She saves up for a lighter bike."},
+          {"text": "She stops caring about ever reaching the top."},
+          {"text": "She adds a few pedal strokes each day."}
         ],
-        "answer": 1,
+        "answer": 3,
         "hints": [
-          "In the Greek myth, where was the hero Achilles able to be hurt?",
-          "What happens to the narrator's legs at the crack shaped like a Y?"
-        ],
-        "praise": "Yes. Achilles was strong everywhere except his heel, so the allusion means one weak spot."
+          "How do you pay for something too big to pay for at once?",
+          "What does she do past the Y, one day after another?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Grandpa says climbing Goliath is like paying off a debt. What does this analogy teach the narrator?",
+        "say": "Which words turn the tone of Goliath from struggle to calm pride? Tap every one.",
         "options": [
-          {"text": "To climb a little farther each day instead of trying to beat the whole hill at once."},
-          {"text": "To borrow a lighter bike from Marcus."},
-          {"text": "That the hill will cost money to climb."}
+          {"text": "burn out like a firework"},
+          {"text": "turning, steady as a clock"},
+          {"text": "small and ordinary"},
+          {"text": "shaking like a newborn deer's"}
         ],
-        "answer": 0,
+        "answer": [1, 2],
         "hints": [
-          "How do you pay off a big debt if you can't pay it all at once?",
-          "What does the narrator do the next day: ten more pedal strokes, then what?"
-        ],
-        "praise": "Right. Small payments every day add up, and so do small climbs."
+          "Which phrases come from the last Saturday in August?",
+          "Which ones would you read in a quiet, sure voice?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which words at the end of Goliath change the tone to calm and proud?",
+        "say": "\"Someone once wrote that we must imagine Sisyphus happy. I don't have to imagine.\" What do these lines do to the poem?",
         "options": [
-          {"text": "wheezing, my legs shaking like a newborn deer's"},
-          {"text": "the hill won"},
-          {"text": "turning, steady as a clock"}
+          {"text": "They show that the mother is being punished."},
+          {"text": "They show that the speaker has never heard the myth."},
+          {"text": "They turn endless work into a picture of love."},
+          {"text": "They show that the laundry is finally done."}
         ],
         "answer": 2,
         "hints": [
-          "Which phrase comes from the last Saturday in August?",
-          "Which one sounds calm instead of struggling?"
-        ],
-        "praise": "Yes. Steady as a clock sounds calm and in control."
+          "Why doesn't the speaker have to imagine? What can they see?",
+          "How do the words sound after this line: heavy, or gentle?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why does the poem allude to Sisyphus, who rolled a stone up a hill forever?",
+        "say": "Why is \"Marcus blasted past me\" a stronger choice than \"Marcus rode past me\"?",
         "options": [
-          {"text": "To show that the laundromat is on a hill."},
-          {"text": "To show the mother's work never ends, and then that she finds happiness in it anyway."},
-          {"text": "To show that the mother is being punished by the gods."}
+          {"text": "\"Blasted\" is the correct word for riding a bike."},
+          {"text": "\"Blasted\" adds noise and showing off, so his burnout hits harder."},
+          {"text": "\"Blasted\" shows that Marcus is a better rider than she is, all the way up."},
+          {"text": "\"Rode\" would mean that he was walking."}
         ],
         "answer": 1,
         "hints": [
-          "What happens to the hamper by Monday?",
-          "What does the speaker say after Someone once wrote that we must imagine Sisyphus happy?"
-        ],
-        "praise": "Right. The allusion shows endless work, and then the poem shows love inside it."
+          "Do both words tell the same fact? What does one add?",
+          "What happens to Marcus on the third block?"
+        ]
       },
       {
         "type": "done",

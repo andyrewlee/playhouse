@@ -77,7 +77,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Sunday Crossword together before this game, and keep it nearby so your child can find the evidence.",
     "screens": [
       {
@@ -90,75 +90,91 @@
         "say": "Does Sunday Crossword say each one outright, or only suggest it?",
         "bins": [{"text": "Says outright"}, {"text": "Suggests"}],
         "items": [
-          {"text": "Grandpa started the Sunday crossword tradition.", "bin": 0},
-          {"text": "Grandma has a follow-up appointment on Thursday.", "bin": 0},
+          {"text": "Grandpa started the Sunday crossword.", "bin": 0},
           {"text": "Grandma is losing her eyesight.", "bin": 1},
-          {"text": "Noor will go to the eye clinic with Grandma.", "bin": 1}
+          {"text": "Grandma's glasses were on top of her head.", "bin": 0},
+          {"text": "Grandma has a follow-up appointment on Thursday.", "bin": 0},
+          {"text": "Noor will go to the clinic with Grandma.", "bin": 1},
+          {"text": "Grandma is afraid of losing her home.", "bin": 1}
         ],
         "hints": [
-          "For each one, can you find a sentence that says exactly that?",
-          "Does the story ever use the words losing her eyesight, or does it show clues?"
-        ],
-        "praise": "Right. You can tell what the text states from what you work out."
+          "For each one, could you put your finger on a sentence that says exactly that?",
+          "Which ones did you work out by adding clues together?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which piece of evidence most strongly supports the inference that Grandma is losing her eyesight?",
+        "say": "Which piece of evidence most strongly supports the idea that Grandma is losing her eyesight?",
         "options": [
-          {"text": "Grandma says her glasses are somewhere."},
-          {"text": "She keeps a brochure called Living Well with Low Vision with a card from the Retina Department."},
-          {"text": "Her cardigan is buttoned one button off."}
+          {"text": "\"My glasses are somewhere,\" she says, with the glasses on her head."},
+          {"text": "The tea rises over the rim of the cup and spills toward the paper."},
+          {"text": "The brochure in her drawer is worn soft: Living Well with Low Vision."},
+          {"text": "Her good blue cardigan is buttoned one button off, so one side hangs low."}
         ],
-        "answer": 1,
+        "answer": 2,
         "hints": [
-          "For each one, ask: could this be explained some other way?",
-          "Which one could only be about her eyes?"
-        ],
-        "praise": "Yes. The brochure and the card point straight at her eyes, and nothing else explains them."
+          "Could a tired person with perfect eyes have done this?",
+          "Which one is hardest to explain any other way?"
+        ]
       },
       {
         "type": "order",
         "say": "Put these clues in order from weakest to strongest evidence that Grandma has trouble seeing.",
         "items": [
-          {"text": "Grandma says her glasses are somewhere."},
-          {"text": "The calendar letters are written an inch tall."},
-          {"text": "She writes ORBIT two rows below where it belongs and doesn't notice."}
+          {"text": "She can't find her glasses."},
+          {"text": "She spills tea and wipes it up without looking down."},
+          {"text": "She writes ORBIT two rows below its place and says, \"Still got it.\""},
+          {"text": "She keeps a follow-up card from the Retina Department."}
         ],
         "hints": [
-          "Which clue could happen to anyone, even someone with perfect eyes?",
-          "Which clue shows her missing something right in front of her?"
-        ],
-        "praise": "Yes. Each clue is harder than the last to explain any other way."
+          "Which one happens to almost everybody?",
+          "Which one is about eyes and nothing else?"
+        ]
       },
       {
         "type": "choose",
         "say": "Why doesn't Grandma want Noor's mother to know? Which quote most strongly supports the answer?",
         "options": [
-          {"text": "Your mother worries."},
-          {"text": "Next Sunday, you read and I think."},
-          {"text": "She'll have me in one of those places with the bingo and the pudding cups by Christmas."}
+          {"text": "\"Your mother worries.\""},
+          {"text": "\"Phone calls. Lists.\""},
+          {"text": "\"Next Sunday, you read and I think. We'll call it a promotion.\""},
+          {"text": "\"She'll have me in one of those places with the bingo.\""}
         ],
-        "answer": 2,
+        "answer": 3,
         "hints": [
-          "Which quote shows what Grandma is afraid will happen?",
-          "Which one tells about the mother, and which one tells about Grandma's fear?"
-        ],
-        "praise": "Right. That line shows exactly what she fears: losing her home and her independence."
+          "Which quote shows what Grandma is afraid will happen to her?",
+          "Whose feelings does each quote show: Grandma's or the mother's?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A reader says Noor will go to the eye clinic on Thursday. Which piece of evidence could be explained another way?",
+        "say": "A reader says Noor will go to the clinic on Thursday. Which evidence could easily be explained another way? Tap every one.",
         "options": [
-          {"text": "Noor watches the city slide past the bus window."},
-          {"text": "Noor looks up the bus route to the Eastside Eye Clinic."},
-          {"text": "Noor figures out she can make it if she leaves after third period."}
+          {"text": "She watches the city slide past the bus window."},
+          {"text": "She works out the time if she leaves right after third period."},
+          {"text": "She says she won't tell her mother yet."},
+          {"text": "She looks up the route: two buses, forty minutes."}
         ],
-        "answer": 0,
+        "answer": [0, 2],
         "hints": [
-          "Which of these could happen on any bus ride, for any reason?",
-          "Which ones name the clinic or the time of the appointment?"
+          "Which of these could happen without any plan for Thursday?",
+          "Which ones name a place, a route or a time?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A reader says, \"Grandma is just tired and clumsy today.\" Which detail is the hardest for that reader to explain?",
+        "options": [
+          {"text": "She buttons her cardigan wrong."},
+          {"text": "The tape on the counters and the polish dots on the stove"},
+          {"text": "She laughs when the tea spills."},
+          {"text": "She closes her eyes to listen to the clues."}
         ],
-        "praise": "Yes. Watching the city is true, but it doesn't point at the clinic the way the other two do."
+        "answer": 1,
+        "hints": [
+          "Which details could belong to one bad day?",
+          "Which one took planning, before today?"
+        ]
       },
       {
         "type": "done",

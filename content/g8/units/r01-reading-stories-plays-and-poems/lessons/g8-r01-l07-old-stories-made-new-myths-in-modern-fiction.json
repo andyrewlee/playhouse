@@ -66,7 +66,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Daedalus and Icarus and Ninety-Two together before this game. Keep them nearby, so your child can look back.",
     "screens": [
       {
@@ -75,65 +75,87 @@
         "show": {"text": "Old myth + new setting + changes = a story made new"}
       },
       {
-        "type": "choose",
-        "say": "In Ninety-Two, what plays the part of the sun that Icarus flew toward?",
-        "options": [
-          {"text": "The radar guns and the scouts behind home plate"},
-          {"text": "The clicker that counts pitches"},
-          {"text": "The garage where Kai does his exercises"}
+        "type": "place",
+        "say": "Match each part of the myth to its partner in Ninety-Two.",
+        "items": [
+          {"text": "the wings"},
+          {"text": "\"Fly the middle path\""},
+          {"text": "the sun"},
+          {"text": "the fall into the sea"}
         ],
-        "answer": 0,
+        "spots": [
+          {"text": "no more than seventy-five pitches"},
+          {"text": "the radar guns and the scouts"},
+          {"text": "the arm Dad \"built\""},
+          {"text": "Kai kneeling and holding his elbow"}
+        ],
+        "answer": [2, 0, 1, 3],
         "hints": [
-          "What does Kai keep climbing toward, pitch after pitch?",
-          "Kai says he liked something better than his dad's rules. What was it?"
-        ],
-        "praise": "Yes. Kai climbs toward the numbers the way Icarus climbs toward the sun."
+          "What did each father make for his son? What did he warn him about?",
+          "What was each son climbing toward, higher and higher?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which rule in Ninety-Two matches Daedalus's warning to fly the middle path?",
+        "say": "Which line best shows that Kai is like Icarus because he chose to ignore the warning, not because he missed it?",
         "options": [
-          {"text": "Kai made the travel team at fifteen."},
-          {"text": "No more than seventy-five pitches in a game."},
-          {"text": "The narrator's job is the clicker."}
+          {"text": "\"The last pitch read ninety-two.\""},
+          {"text": "\"I heard you. I just liked the numbers better.\""},
+          {"text": "\"That's it! Let it fly!\""},
+          {"text": "\"Kai didn't talk for most of the drive home.\""}
         ],
         "answer": 1,
         "hints": [
-          "Daedalus's warning is a limit. Which choice is a limit?",
-          "Which one did Dad set to keep Kai safe?"
-        ],
-        "praise": "Right. Both are limits set by the father who made the wings."
+          "Which line tells you what Kai knew at the time?",
+          "Which one tells you why he went on?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Did Ninety-Two keep each detail from the myth, or change it?",
-        "bins": [{"text": "Kept"}, {"text": "Changed"}],
+        "say": "Did Ninety-Two keep each detail from the myth, change it, or add something new?",
+        "bins": [{"text": "Kept"}, {"text": "Changed"}, {"text": "Added"}],
         "items": [
-          {"text": "A father who is a skilled maker gives his son a warning.", "bin": 0},
+          {"text": "The son lives and gets a second chance.", "bin": 1},
+          {"text": "A little sister tells the story.", "bin": 2},
+          {"text": "What tempts the son is a number on a screen.", "bin": 1},
+          {"text": "A skilled father gives his son a warning.", "bin": 0},
           {"text": "The son goes too high and falls.", "bin": 0},
-          {"text": "The son survives and gets a second chance.", "bin": 1},
-          {"text": "A coach and scouts share the blame.", "bin": 1}
+          {"text": "A coach pushes the son to keep going.", "bin": 2}
         ],
         "hints": [
-          "For each one, does it happen in the myth too?",
-          "What happens to Icarus at the end of the myth?"
-        ],
-        "praise": "Right. The pattern stays, but the ending and the blame are new."
+          "Is it in the myth in the same way, in a different way, or not at all?",
+          "Who tells the myth? Who else is there when Icarus flies?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why might the author let Kai survive instead of following the myth's ending?",
+        "say": "What does letting Kai survive do to the story's meaning?",
         "options": [
-          {"text": "Because baseball is less dangerous than flying."},
-          {"text": "So that Coach Dale can be the hero."},
-          {"text": "So the story can be about learning limits, not only being punished for ignoring them."}
+          {"text": "It shows that limits don't really matter."},
+          {"text": "It makes the coach the hero who saves him."},
+          {"text": "It proves that Dad's rules were wrong."},
+          {"text": "It lets Kai learn the limit and choose it himself."}
+        ],
+        "answer": 3,
+        "hints": [
+          "What does Kai do with the radar gun at the end?",
+          "Could Icarus ever do something like that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which pair of themes fits the two texts best?",
+        "options": [
+          {"text": "Both: Never try anything dangerous."},
+          {"text": "Myth: Inventors are clever. Story: Baseball is hard."},
+          {"text": "Myth: Ignoring wise limits can destroy you. Story: You can learn to respect your limits."},
+          {"text": "Myth: Fathers are always right about everything. Story: Coaches are always wrong about their players."}
         ],
         "answer": 2,
         "hints": [
-          "What does Kai do with the radar gun at the end?",
-          "Can Icarus learn anything after his fall?"
-        ],
-        "praise": "Yes. The second chance lets Kai choose the middle path himself."
+          "What happens to each son after his fall?",
+          "Which pair says something about life that each ending really shows?"
+        ]
       },
       {
         "type": "order",

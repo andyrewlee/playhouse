@@ -68,7 +68,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read The Inspector and the film notes together before this game. Keep them nearby, so your child can look back.",
     "screens": [
       {
@@ -78,80 +78,96 @@
       },
       {
         "type": "choose",
-        "say": "What does the audience learn in the first stage direction that the family doesn't know?",
+        "say": "What does the audience know for almost the whole play that the family does not?",
         "options": [
-          {"text": "Mr. Briggs is a dentist."},
-          {"text": "Uncle Farid mopped yesterday."},
-          {"text": "Ms. Lindqvist is the health inspector."}
+          {"text": "Mr. Briggs is a dentist from Ohio."},
+          {"text": "Uncle Farid mopped the floor yesterday."},
+          {"text": "The restaurant will get a Grade A."},
+          {"text": "The quiet woman with the folder is the inspector."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Which of these do we see before the phone even rings?",
+          "Which ones do we find out at the same moment as the family?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "What does the audience feel most: is it funny or tense, or is it not dramatic irony at all?",
+        "bins": [{"text": "Funny"}, {"text": "Tense"}, {"text": "Not dramatic irony"}],
+        "items": [
+          {"text": "The inspector gives a Grade A.", "bin": 2},
+          {"text": "Mr. Haddad gives Mr. Briggs a free lunch.", "bin": 0},
+          {"text": "Mr. Briggs says he is a dentist.", "bin": 2},
+          {"text": "Lena gives the quiet woman the worst table.", "bin": 0},
+          {"text": "Uncle Farid drops the bread while she watches through the window.", "bin": 1}
+        ],
+        "hints": [
+          "Did we know something here before the character did?",
+          "If we did, does it make you laugh, or hold your breath?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Lena whispers, \"Please don't tell the man in the suit.\" The quiet woman says, \"Your secret is safe with me.\" Why does the audience laugh?",
+        "options": [
+          {"text": "She has not seen the bread fall."},
+          {"text": "She is lying to be polite, and she plans to tell him later."},
+          {"text": "She is the very person who should not have found out."},
+          {"text": "She is afraid of the man in the suit."}
         ],
         "answer": 2,
         "hints": [
-          "What is clipped inside Ms. Lindqvist's folder?",
-          "What does the badge say?"
-        ],
-        "praise": "Yes. We know from the start, and the family doesn't know until the end."
+          "Who does Lena think the danger is?",
+          "Who really decides the grade? What has she just written down?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Does this moment's dramatic irony mostly create humor or suspense?",
-        "bins": [{"text": "Humor"}, {"text": "Suspense"}],
-        "items": [
-          {"text": "Mr. Haddad gives Mr. Briggs everything on the house.", "bin": 0},
-          {"text": "Lena tells Ms. Lindqvist the kitchen table is loud, but she won't mind.", "bin": 0},
-          {"text": "Uncle Farid drops the bread while Ms. Lindqvist watches through the window.", "bin": 1},
-          {"text": "Uncle Farid freezes and looks toward the dining room, not at the window.", "bin": 1}
-        ],
-        "hints": [
-          "Does the moment make you laugh, or make you wait nervously to see what happens?",
-          "Which moments happen in the kitchen while the real inspector is watching?"
-        ],
-        "praise": "Right. The same gap in knowledge can make us laugh or hold our breath."
-      },
-      {
-        "type": "choose",
-        "say": "Ms. Lindqvist tells Lena, Your secret is safe with me. Why is this line funny to the audience?",
-        "options": [
-          {"text": "She is the one person the secret matters to, and Lena doesn't know it."},
-          {"text": "She is a dentist from Ohio."},
-          {"text": "She didn't see anything through the window."}
-        ],
-        "answer": 0,
-        "hints": [
-          "Who is Ms. Lindqvist really?",
-          "Who did Lena think she needed to keep the secret from?"
-        ],
-        "praise": "Yes. The line means one thing to Lena and something else to us."
-      },
-      {
-        "type": "sort",
-        "say": "Is each choice in the filmed version faithful to the script, or a change?",
-        "bins": [{"text": "Faithful"}, {"text": "Changed"}],
+        "say": "Is each choice in the filmed version faithful to the script, an addition, or a cut?",
+        "bins": [{"text": "Faithful"}, {"text": "Addition"}, {"text": "Cut"}],
         "items": [
           {"text": "Mr. Briggs wears a gray suit.", "bin": 0},
+          {"text": "Ms. Lindqvist smiles each time she hears \"sir.\"", "bin": 1},
           {"text": "Every line of the ending is kept.", "bin": 0},
-          {"text": "The badge is not shown at the opening.", "bin": 1},
-          {"text": "Ms. Lindqvist smiles each time Mr. Briggs is called sir.", "bin": 1}
+          {"text": "Mr. Briggs has a camera and a map.", "bin": 1},
+          {"text": "We don't see what happens to the bread.", "bin": 2},
+          {"text": "The audience doesn't see the badge at the opening.", "bin": 2}
         ],
         "hints": [
-          "For each one, does the script say exactly this?",
-          "Does the script say anything about a smile, or about hiding the badge?"
-        ],
-        "praise": "Right. Now you can judge whether each change helps or hurts."
+          "Is it in the script? Is it in the film?",
+          "Did the director put something in, or take something out?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What does cutting the badge from the opening do to the play?",
+        "say": "The film hides the badge until the end. What does that do to the play?",
         "options": [
-          {"text": "It makes the dramatic irony stronger."},
-          {"text": "It removes the dramatic irony, so Lena's lines to Ms. Lindqvist are no longer funny."},
-          {"text": "It changes nothing, because the lines are the same."}
+          {"text": "Nothing, because the lines are the same."},
+          {"text": "The audience gets one surprise but loses the jokes with two meanings."},
+          {"text": "The dramatic irony gets stronger, because the audience has to wait."},
+          {"text": "The family finds out earlier than in the script."}
         ],
         "answer": 1,
         "hints": [
-          "Without the badge, when does the audience find out who Ms. Lindqvist is?",
-          "If we find out at the same time as the family, do we know more than they do?"
+          "Without the badge, who does the audience think the quiet woman is?",
+          "Say Lena's line \"you won't mind, right?\" as if you didn't know. Is it still funny?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which of these is dramatic irony? Tap every one.",
+        "options": [
+          {"text": "We saw the thief hide under the bed. The girl says, \"I feel so safe here.\""},
+          {"text": "The girl opens a box, and she and the audience see a snake at the same time."},
+          {"text": "The girl looks at the rain and says, \"Lovely weather!\" to be funny."},
+          {"text": "We know the party is a surprise. The boy says, \"Everyone forgot my birthday.\""}
         ],
-        "praise": "Yes. Same lines, but without the gap in knowledge they lose their double meaning."
+        "answer": [0, 3],
+        "hints": [
+          "For each one, who knows the truth? Who doesn't?",
+          "Is the speaker joking, or do they really not know?"
+        ]
       },
       {
         "type": "done",
