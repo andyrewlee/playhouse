@@ -210,6 +210,25 @@ describe("the weekly practice goal", () => {
 	})
 })
 
+describe("Next in the player", () => {
+	test("is a new button on each screen, so its pause keeps a second quick tap from skipping one", async () => {
+		await mount("lesson/k2-u01-l02/play")
+		const nextOne = () => document.querySelector<HTMLButtonElement>(".sp-next")
+		const at = () => document.querySelector("[role=progressbar]")?.getAttribute("aria-valuenow")
+		const first = nextOne()
+		expect(first).not.toBeNull()
+		await click(first)
+		// a screen to listen to, with nothing to answer: Next is there at once
+		expect(at()).toBe("1")
+		expect(nextOne()).not.toBeNull()
+		expect(nextOne()).not.toBe(first)
+
+		const css = await Bun.file(new URL("./styles.css", import.meta.url)).text()
+		expect(css).toMatch(/\.sp-actions \.sp-next \{\s*animation: sp-next-pause 0\.5s !important;/)
+		expect(css).toMatch(/@keyframes sp-next-pause \{\s*from,\s*to \{\s*pointer-events: none;/)
+	})
+})
+
 describe("the grown-up's look back after a lesson", () => {
 	/** Plays a lesson's screens to the end, pressing Next and the first choice of scored screens. */
 	async function playToEnd() {

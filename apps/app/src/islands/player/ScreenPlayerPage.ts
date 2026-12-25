@@ -1151,6 +1151,8 @@ export const ScreenPlayerNoDeps = Html.component({
 								.children(warmup ? "Not sure" : "Help"),
 						showNext &&
 							h.button
+								// a new button for each screen, so its short pause (styles.css) starts again
+								.key(`next-${key}`)
 								.class("btn btn-big sp-next")
 								.attr("type", "button")
 								.on("click", Msg.ClickedNext())

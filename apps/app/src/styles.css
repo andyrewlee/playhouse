@@ -466,6 +466,10 @@
 		padding-block: 14px 12px;
 		background: linear-gradient(transparent, var(--background) 14px);
 	}
+	/* A child's second quick tap on Next must not press the next screen's Next too, with "reduce motion" on as well. */
+	.sp-actions .sp-next {
+		animation: sp-next-pause 0.5s !important;
+	}
 	.sp-actions .btn,
 	.sp-done .btn,
 	.sp-check,
@@ -2113,6 +2117,13 @@
 .sp-blank-word.filled {
 	border-bottom-color: var(--kid-green);
 	color: var(--tone-green-ink);
+}
+
+@keyframes sp-next-pause {
+	from,
+	to {
+		pointer-events: none;
+	}
 }
 
 /* On paper a page is only its own words: no gray, card or edge from the app around it. */
