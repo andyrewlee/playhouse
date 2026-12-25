@@ -21,7 +21,7 @@ These can be early signs of **dyscalculia**, a learning difficulty with numbers 
 ### What to change this week
 
 1. **Two short sittings, not one long one.** Ten minutes in the morning and five in the afternoon.
-2. **Go back to the last thing that's solid.** Open the last unit check and start at the first "not yet". In Grade 2: M01 for facts, M03 for hundreds, tens and ones, M04 for two-digit numbers. For tens and ones, go back to the Grade 1 unit M03.
+2. **Go back to the last thing that's solid.** Open the last unit check and start at the first "not yet". In Grade 2: "Fact fluency and word problems" for facts, "Place value to 1,000" for hundreds, tens and ones, "Adding and subtracting within 100" for two-digit numbers. For tens and ones, go back to the Grade 1 unit "Tens and ones to 120".
 3. **Things first, then a drawing, then numbers.** Show it with beans or blocks. Draw it as dots. Only then write it. When the written part goes wrong, go back one step.
 4. **Use a number line every day.** Tape one to the table. Put a finger on the first number and hop. Ask "Which is further along? Then it's more."
 5. **Say the words out loud.** Use the same few words each time, such as *more than*, *less than*, *how many more*, and have your child use them too.

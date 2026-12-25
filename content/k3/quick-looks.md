@@ -3,8 +3,8 @@ A unit check shows whether your child learned what you just taught. It can't sho
 Each look is a few lists, about a minute each. Do the reading one day and the numbers another.
 
 - **Fall look:** weeks 1 and 2, with the beginning of Kindergarten diagnostic.
-- **Winter look:** around week 17, with the unit checks for F05 and M05.
-- **Spring look:** around week 33, with the unit checks for F10 and M10.
+- **Winter look:** around week 17, with the checks of the phonics unit "Short o" and the math unit "Making Numbers to 10".
+- **Spring look:** around week 33, with the checks of the phonics unit "Ready Readers" and the math unit "Measure, Sort and Count".
 
 ### How to do a look
 
@@ -46,7 +46,7 @@ The diagnostic already has your child naming letters and reading numbers. Put a 
 
 **Numbers to say, for the next one:** 3, 6, 1, 8, 4, 9, 2, 7, 5, 10.
 
-Low in fall usually means nobody has taught it yet. Teach first: go through F01 and M01 at the "Take more time" pace in the diagnostic. Look at these lines again in week 8. If they're still in "Extra help now" then, start the extra help.
+Low in fall usually means nobody has taught it yet. Teach first: go through the units "Letters and Sounds Warm-Up" and "Number Sense Warm-Up" at the "Take more time" pace in the diagnostic. Look at these lines again in week 8. If they're still in "Extra help now" then, start the extra help.
 
 **Practice:** five letters at a time, not twenty-six. Hunt for them on cereal boxes and signs. For numbers, count stairs, and ask "What comes next?" while you wait in line.
 

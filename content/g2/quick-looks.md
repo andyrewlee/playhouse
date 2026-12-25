@@ -3,8 +3,8 @@ A unit check shows whether your child learned what you just taught. It can't sho
 Each look is a few lists, about a minute each. Do the reading one day and the numbers another.
 
 - **Fall look:** weeks 1 and 2, before or beside the first lessons.
-- **Winter look:** around weeks 17 to 20, with the unit checks for F02 and M05.
-- **Spring look:** around weeks 28 to 32, with the unit checks for F03 and M08.
+- **Winter look:** around weeks 17 to 20, with the checks of the phonics unit "Prefixes, suffixes and tricky words" and the math unit "Adding and subtracting within 1,000".
+- **Spring look:** around weeks 28 to 32, with the checks of the phonics unit "Reading smoothly" and the math unit "Shapes and fractions of shapes".
 
 ### How to do a look
 

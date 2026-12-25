@@ -21,7 +21,7 @@ These can be early signs of **dyscalculia**, a learning difficulty with numbers 
 ### What to change this week
 
 1. **Two short sittings, not one long one.** Ten minutes in the morning and five in the afternoon.
-2. **Go back to the last thing that's solid.** Open the last unit check and start at the first "not yet". In Grade 1: M01 for adding and subtracting, M03 for tens and ones. For counting and comparing to 10, go back to the Kindergarten units M02 and M03.
+2. **Go back to the last thing that's solid.** Open the last unit check and start at the first "not yet". In Grade 1: "Adding and subtracting within 20" for adding and subtracting, "Tens and ones to 120" for tens and ones. For counting and comparing to 10, go back to the Kindergarten units "Numbers 0 to 10" and "Comparing Numbers to 10".
 3. **Things first, then a drawing, then numbers.** Show it with beans or blocks. Draw it as dots. Only then write it. When the written part goes wrong, go back one step.
 4. **Use a number line every day.** Tape one to the table. Put a finger on the first number and hop. Ask "Which is further along? Then it's more."
 5. **Say the words out loud.** Use the same few words each time, such as *more than*, *less than*, *take away*, and have your child use them too.

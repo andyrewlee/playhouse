@@ -33,7 +33,7 @@ Two rules hold for every routine:
 1. Get a shoe box or recipe box and a pack of index cards.
 2. Make 7 dividers and label them in order: **Tomorrow, 3 days, 1 week, 2 weeks, 1 month, Secure, Stuck**.
 3. Make a card for each thing to review. **Front:** what your child sees or hears, big and clear: a letter (m), a sound to write (/f/), a numeral (14), a dot pattern, a word to read (sat), a heart word (said), a shape to name, or a prompt for you to say ("Show me 7 on your fingers", "Count on from 37", "What's the first sound in fish?"). **Back:** the skill, the lesson id (for example k3-f03-l01), and a row of small boxes for dates and results.
-4. Start the box with a few of the letters, sounds and numbers your child missed on the [beginning diagnostic](assessments/diagnostic/k3-beginning-diagnostic.md), then add 2 or 3 more each day as F01 teaches them, so the warm-up stays at about 8 cards. File new cards behind **Tomorrow** with tomorrow's date in pencil on the top corner.
+4. Start the box with a few of the letters, sounds and numbers your child missed on the [beginning diagnostic](assessments/diagnostic/k3-beginning-diagnostic.md), then add 2 or 3 more each day as "Letters and Sounds Warm-Up" teaches them, so the warm-up stays at about 8 cards. File new cards behind **Tomorrow** with tomorrow's date in pencil on the top corner.
 
 ### Feed it after every lesson (1 minute)
 
@@ -69,7 +69,7 @@ Two rules hold for every routine:
 
 ## 2. Counting routine: 2 minutes a day
 
-**Why.** Counting to 100 by ones and tens and counting on from any number are Kindergarten standards (K.CC.A.1, K.CC.A.2). A little daily dedicated math time and number talk is what the math practice guide recommends (Frye et al., 2013), and children move along the counting trajectory with steady practice (Clements & Sarama, 2014). Your child starts Kindergarten counting to about 20; this routine grows that steadily to 100 by spring, so M08 (week 25) builds on counting they already do every day.
+**Why.** Counting to 100 by ones and tens and counting on from any number are Kindergarten standards (K.CC.A.1, K.CC.A.2). A little daily dedicated math time and number talk is what the math practice guide recommends (Frye et al., 2013), and children move along the counting trajectory with steady practice (Clements & Sarama, 2014). Your child starts Kindergarten counting to about 20; this routine grows that steadily to 100 by spring, so "Counting to 100" (week 25) builds on counting they already do every day.
 
 ### Steps (2 minutes)
 
@@ -144,14 +144,14 @@ That is about 10 to 12 letter attempts. Stop while your child still wants more. 
 
 | Unit | Lesson | Book | About week |
 |---|---|---|---|
-| F03 | k3-f03-l05 | The Fat Cat | 9 |
-| F04 | k3-f04-l05 | Big Pig | 12 |
-| F05 | k3-f05-l05 | Hop, Dog, Hop | 15 |
-| F06 | k3-f06-l05 | Bud and the Bug | 18 |
-| F07 | k3-f07-l05 | Meg the Red Hen | 22 |
-| F08 | k3-f08-l06 | The Fox and the Hen | 25 |
-| F09 | k3-f09-l06 | Jake and the Kite | 29 |
-| F10 | k3-f10-l06 | The Ship | 32 |
+| Short a | k3-f03-l05 | The Fat Cat | 9 |
+| Short i | k3-f04-l05 | Big Pig | 12 |
+| Short o | k3-f05-l05 | Hop, Dog, Hop | 15 |
+| Short u | k3-f06-l05 | Bud and the Bug | 18 |
+| Short e | k3-f07-l05 | Meg the Red Hen | 22 |
+| Changing Sounds | k3-f08-l06 | The Fox and the Hen | 25 |
+| Long Vowels | k3-f09-l06 | Jake and the Kite | 29 |
+| Ready Readers | k3-f10-l06 | The Ship | 32 |
 
 ### Steps (5 minutes)
 
@@ -161,7 +161,7 @@ That is about 10 to 12 letter attempts. Stop while your child still wants more. 
 
 **When your child's stuck on a word:** point to the first letter, "What sound?" Then each letter, then "Blend it," then "Now reread the sentence." Never say "look at the picture" or "what would make sense", because that teaches guessing (Castles, Rastle & Nation, 2018). For a heart word: "That's a heart word. You know it: said." They draw the pictures in the books' picture boxes only after reading the page.
 
-**Before F03 starts (weeks 1 to 6, or about 4 weeks if the diagnostic compressed F01 and F02):** use these 5 minutes for robot talk with letter tiles (k3-pr-letter-tiles): you say /s/ /a/ /t/, your child blends "sat", then pushes one tile per sound. Once F03 starts, they read the words from their current lesson (k3-pr-word-cards) until the first book arrives.
+**Before "Short a" starts (weeks 1 to 6, or about 4 weeks if the diagnostic compressed "Letters and Sounds Warm-Up" and "How Print Works and Hearing Sounds"):** use these 5 minutes for robot talk with letter tiles: you say /s/ /a/ /t/, your child blends "sat", then pushes one tile per sound. Once "Short a" starts, they read the words from their current lesson until the first book arrives.
 
 ---
 
@@ -243,16 +243,16 @@ That is about 10 to 12 letter attempts. Stop while your child still wants more. 
 
 | Unit (weeks) | Game | Start | Make it harder, one step at a time |
 |---|---|---|---|
-| M01 (1 to 3) | Freeze dance | Freeze when the music stops | Freeze in the pose on a card you hold up; then freeze when the music *starts* and dance when it stops |
-| M02 (3 to 7) | Simon Says | Do it only if "Simon says" | Add position words ("Simon says put your hand behind your back"); then Opposite Simon (do the opposite: "touch your head" means touch your toes); then your child is Simon |
-| M03 (7 to 10) | Red Light, Green Light | Green go, red stop | Red Light, Purple Light: new colors mean go and stop; then swap what they mean mid-game; then use shape cards as the signals |
-| M04 (10 to 14) | Head-Toes-Knees-Shoulders | "Touch your head" and your child touches their toes (and the other way round) | Add knees and shoulders as a second swapped pair; then change which pairs are swapped each round |
-| M05 (14 to 17) | Switch sort | Sort shape cards by color | Then sort the same cards by shape; then switch the rule every round (color, shape, number of dots) without warning (Zelazo, 2006) |
-| M06 (17 to 21) | Memory match | 6 pairs of numeral and dot cards face down | 8 pairs, then 10, then 12; then match numeral to ten frame |
-| M07 (21 to 25) | Touch the one I don't say | 3 letter cards out; touch the one you don't name | 4, then 5 cards; then mix letters and numerals; then "touch the one that does NOT start with /m/" |
-| M08 (25 to 28) | Plan, do, review | Your child draws a plan for a block tower, builds it, tells you what they did | A whole block city with 3 buildings; then a plan with numbers ("10 blocks tall"); then your child checks them build against their plan |
-| M09 (28 to 31) | Picture-recipe cooking | A 3-step picture recipe (snack mix, sandwich) | 4 steps, then 5; then you say the steps once and your child remembers them without the picture |
-| M10 (31 to 34) | Your child's favorite | Your child picks any game from the year | Your child makes up a new rule and teaches it to you |
+| Number Sense Warm-Up (1 to 3) | Freeze dance | Freeze when the music stops | Freeze in the pose on a card you hold up; then freeze when the music *starts* and dance when it stops |
+| Numbers 0 to 10 (3 to 7) | Simon Says | Do it only if "Simon says" | Add position words ("Simon says put your hand behind your back"); then Opposite Simon (do the opposite: "touch your head" means touch your toes); then your child is Simon |
+| Comparing Numbers to 10 (7 to 10) | Red Light, Green Light | Green go, red stop | Red Light, Purple Light: new colors mean go and stop; then swap what they mean mid-game; then use shape cards as the signals |
+| Shapes All Around (10 to 14) | Head-Toes-Knees-Shoulders | "Touch your head" and your child touches their toes (and the other way round) | Add knees and shoulders as a second swapped pair; then change which pairs are swapped each round |
+| Making Numbers to 10 (14 to 17) | Switch sort | Sort shape cards by color | Then sort the same cards by shape; then switch the rule every round (color, shape, number of dots) without warning (Zelazo, 2006) |
+| Addition Within 10 (17 to 21) | Memory match | 6 pairs of numeral and dot cards face down | 8 pairs, then 10, then 12; then match numeral to ten frame |
+| Subtraction Within 10 (21 to 25) | Touch the one I don't say | 3 letter cards out; touch the one you don't name | 4, then 5 cards; then mix letters and numerals; then "touch the one that does NOT start with /m/" |
+| Counting to 100 (25 to 28) | Plan, do, review | Your child draws a plan for a block tower, builds it, tells you what they did | A whole block city with 3 buildings; then a plan with numbers ("10 blocks tall"); then your child checks them build against their plan |
+| Teen Numbers (28 to 31) | Picture-recipe cooking | A 3-step picture recipe (snack mix, sandwich) | 4 steps, then 5; then you say the steps once and your child remembers them without the picture |
+| Measure, Sort and Count (31 to 34) | Your child's favorite | Your child picks any game from the year | Your child makes up a new rule and teaches it to you |
 
 **Every 4 to 6 weeks**, note "not yet", "with help" or "on their own" for: plays a rule-switch game with few mistakes; follows game rules, including losing; holds a multi-step task in mind; sticks with a less-liked task for a short while; plans, does and tells what your child did; uses self-talk or a strategy when frustrated. These are observations, not tests.
 

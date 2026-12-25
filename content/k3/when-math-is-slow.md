@@ -21,7 +21,7 @@ These can be early signs of **dyscalculia**, a learning difficulty with numbers 
 ### What to change this week
 
 1. **Two short sittings, not one long one.** Ten minutes in the morning and five in the afternoon.
-2. **Go back to the last thing that's solid.** Open the last unit check and start at the first "not yet". In Kindergarten: M01 for counting, M02 for reading numbers, M03 for more and fewer.
+2. **Go back to the last thing that's solid.** Open the last unit check and start at the first "not yet". In Kindergarten: "Number Sense Warm-Up" for counting, "Numbers 0 to 10" for reading numbers, "Comparing Numbers to 10" for more and fewer.
 3. **Things first, then a drawing, then numbers.** Show it with beans or blocks. Draw it as dots. Only then write it. When the written part goes wrong, go back one step.
 4. **Use a number line every day.** Tape one to the table. Put a finger on the first number and hop. Ask "Which is further along? Then it's more."
 5. **Say the words out loud.** Use the same few words each time, such as *more*, *fewer*, *the same*, and have your child use them too.

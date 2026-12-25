@@ -3,8 +3,8 @@ A unit check shows whether your child learned what you just taught. It can't sho
 Each look is a few lists, about a minute each. Do the reading one day and the numbers another.
 
 - **Fall look:** weeks 1 and 2, before or beside the first lessons.
-- **Winter look:** around week 19, with the unit checks for F02 and M04.
-- **Spring look:** around weeks 27 to 31, with the unit checks for F03 and M06.
+- **Winter look:** around week 19, with the checks of the phonics unit "Long vowels and longer words" and the math unit "Adding and subtracting with tens".
+- **Spring look:** around weeks 27 to 31, with the checks of the phonics unit "Reading smoothly" and the math unit "Shapes and equal shares".
 
 ### How to do a look
 
@@ -67,7 +67,7 @@ red, map, fox, gum, bit, pen, fan, jug, lip, dot, kid, sub.
 | six | what | bike | run | have |
 | ship | come | leg | here | then |
 
-**List 5. Number names.** Reading numbers past 20 is taught in unit M03. If those are the only ones missed, your child is on the way.
+**List 5. Number names.** Reading numbers past 20 is taught in the math unit "Tens and ones to 120". If those are the only ones missed, your child is on the way.
 
 | 4 | 12 | 9 | 20 | 7 | 15 |
 | --- | --- | --- | --- | --- | --- |
