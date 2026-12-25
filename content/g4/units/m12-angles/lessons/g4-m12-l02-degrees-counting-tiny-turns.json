@@ -83,7 +83,7 @@
       },
       {
         "type": "equation",
-        "say": "A clock face has 12 hour marks spread evenly around 360°. How many degrees are between neighboring marks, like the 12 and the 1?",
+        "say": "A clock face has 12 hour marks spread evenly around 360°. How many degrees are between neighboring marks, like the marks the hands point to?",
         "look": {"model": {"kind": "clock", "hour": 1, "minute": 0}},
         "a": 360,
         "b": 12,
@@ -97,7 +97,7 @@
       },
       {
         "type": "equation",
-        "say": "The hour hand moved from the 12 to the 4. That is 4 hour marks, 30° for each mark. How many degrees did it turn?",
+        "say": "The hour hand started at the top and moved across 4 hour marks, 30° for each mark. How many degrees did it turn?",
         "look": {"model": {"kind": "clock", "hour": 4, "minute": 0}},
         "a": 4,
         "b": 30,

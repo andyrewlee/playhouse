@@ -80,7 +80,7 @@
       {"type": "show", "say": "Area covers the inside: length times width. Perimeter goes around: add all four sides.", "show": [{"text": "Area = length × width"}, {"text": "Perimeter = 2 × length + 2 × width"}]},
       {
         "type": "equation",
-        "say": "A garden is 9 meters long and 6 meters wide. Each square is 1 square meter. What is the garden's area in square meters?",
+        "say": "A garden is 9 meters long and 6 meters wide. Each square in the drawing is a square meter. What is the garden's area in square meters?",
         "look": {"model": {"kind": "array", "rows": 6, "columns": 9}},
         "a": 9,
         "b": 6,
