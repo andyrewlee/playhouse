@@ -206,7 +206,7 @@ Write a weak inference: "Walt is closing the store because he is tired of his cu
 3. "Does the story say outright that Uncle Walt will miss the store? What does it show instead?" **Answer:** No. He says "It's just a store," but he says it three times, wipes a counter that is "already clean" and stands "very still inside the hug."
 4. "Which of these does not support the inference that the store mattered to the neighborhood: Mr. Okafor talking every day, the woman asking about her lamp, or Priya counting the wood screws? Why?" **Answer:** Priya counting the screws; it shows how much stock the store has, not what it meant to people.
 
-**Mastery:** 3 of 4 correct, including item 2.
+**Mastery:** 3 of 4 correct, including item 2. If not yet, write one quote on each card with its paragraph number, and check that the numbers are far apart. On the back: "This shows ____." Play Stake Your Claim and ask item 2 again.
 
 ## Hands-on activities
 

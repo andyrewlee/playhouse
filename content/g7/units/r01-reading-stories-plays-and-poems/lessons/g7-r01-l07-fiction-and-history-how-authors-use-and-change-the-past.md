@@ -184,7 +184,7 @@ Your child writes four or five rules: every message starts with the receiver's a
 3. "What does the account give that the story doesn't, and what does the story give that the account doesn't?" **Answer:** The account gives facts, numbers and results (about 21 inches, more than 400 deaths, buried wires, the 1904 subway); the story gives what it felt like and what people did for each other.
 4. "What is the theme of the story, and how does the ending show it?" **Answer:** For example, "Hard times can turn strangers into family"; at the end Mama takes the strangers in, nine people sleep on the floor and Nell thinks the storm "had given them a family."
 
-**Mastery:** 3 of 4 correct, including item 2.
+**Mastery:** 3 of 4 correct, including item 2. If not yet, put one detail beside the true account: is it there, different, or not mentioned? Then finish this: "The author changed it so that ____." Play Spot the Change and ask again.
 
 ## Hands-on activities
 

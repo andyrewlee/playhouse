@@ -212,7 +212,7 @@ Your child encodes the rhyme of each stanza with letters, writing R for the refr
 4. "In Hail, what effect do 'pinging,' 'popping' and 'pounding' have?" **Answer:** The repeated hard p sounds, which also imitate the noise, hit fast like hailstones striking.
 5. "Read Night Freight aloud." **Answer:** Reads all four stanzas with help on no more than two words, keeps the beat of the refrain and slows down for the last two lines.
 
-**Mastery:** 4 of 5 correct, including item 2.
+**Mastery:** 4 of 5 correct, including item 2. If not yet, read the line aloud, hold the sound that keeps coming back and ask, "What in the poem sounds like that?" Then play Sound Steal and ask item 2 again.
 
 ## Hands-on activities
 

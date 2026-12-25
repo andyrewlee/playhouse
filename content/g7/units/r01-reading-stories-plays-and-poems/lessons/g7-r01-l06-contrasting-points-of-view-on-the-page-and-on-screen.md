@@ -200,7 +200,7 @@ Your child writes the log a smart doorbell might make of the door scene, using o
 3. "What does the reader know that Leo doesn't?" **Answer:** For example, Mr. Fenwick is lonely, meant to be kind, oiled his son's baseball glove for Saturday, or the football went flat on his roses.
 4. "In the film version, what does the low camera angle in shot 1 do, and what does the focus in shot 5 do?" **Answer:** The low angle makes the house tower over Leo so we feel his fear; the focus shows Mr. Fenwick's smile while Leo, blurred in the background, misses it, so both views are in one shot.
 
-**Mastery:** 3 of 4 correct, including item 2.
+**Mastery:** 3 of 4 correct, including item 2. If not yet, take one moment, the knock, and read each narrator's line about it aloud. "What do you know that neither of them does?" Then play Two Witnesses and ask again.
 
 ## Hands-on activities
 

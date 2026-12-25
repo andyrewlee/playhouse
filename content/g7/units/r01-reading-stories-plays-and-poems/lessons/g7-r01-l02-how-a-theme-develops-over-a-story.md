@@ -187,7 +187,7 @@ Your child first writes a counting rule for each group: what counts as a guardin
 3. "How do the middle and the end develop it?" **Answer:** The jars overflow and one molds, showing guarding hurts it; the list shows Grandma shared it with thirty-one people; at the end Lena labels the jars *Share*, gives them away, and Dolores says "There's plenty."
 4. "Is this sentence objective: 'Lena finally stops being so stubborn and gives the starter away'? Fix it." **Answer:** No, "finally" and "stubborn" are judgments. For example: "Lena divides the starter and gives jars to her neighbors."
 
-**Mastery:** 3 of 4 correct, including item 3.
+**Mastery:** 3 of 4 correct, including item 3. If not yet, fold a page into beginning, middle and end, and write what Lena thinks about sharing in each. "Where did it first change?" Then play Opinion Buzzer and ask again.
 
 ## Hands-on activities
 

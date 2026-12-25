@@ -208,7 +208,7 @@ Your child writes a plan called buildSonnet with four parts, each with its lines
 3. "Where is the sonnet's turn, and what changes there?" **Answer:** Line 9, "But when he stumbled"; the speaker goes from secretly wanting the lead's place to wanting the lead to succeed.
 4. "What does the couplet do?" **Answer:** It states the decision ("I'd rather hold the door and let him in"), and its tight rhyme makes it sound final.
 
-**Mastery:** 3 of 4 correct, including item 2.
+**Mastery:** 3 of 4 correct, including item 2. If not yet, act the last lines twice, with Kenji's speech and without. "What do you know now that Sam doesn't?" Play Rhyme Lock for the sonnet, then ask items 2 and 3 again.
 
 ## Hands-on activities
 

@@ -201,7 +201,7 @@ Your child writes a short pseudocode program called getHome, using only what Jun
 3. "How does the island help Junie get them home?" **Answer:** She grew up there, so she knows the bell buoy is on the left of the channel and that mussels grow on the high ground; the island's sounds and shells guide them.
 4. "How do the events change Eli? Cite one line from the beginning and one from the end." **Answer:** "Roads don't have schedules" at the start; at the end he copies the tide times "right under his friends' phone numbers" or asks what else the island would tell him.
 
-**Mastery:** 3 of 4 correct, including item 2.
+**Mastery:** 3 of 4 correct, including item 2. If not yet, point to one thing on the island and ask, "What does that make someone do, or know?" Draw it as an arrow. Play Setting Swap and ask item 2 again.
 
 ## Hands-on activities
 
