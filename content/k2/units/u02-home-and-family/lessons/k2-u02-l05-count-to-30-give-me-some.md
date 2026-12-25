@@ -25,7 +25,7 @@ Kindergarten's Common Core asks children to count to 100 (K.CC.1) and, given a n
 ## Before you start (2 minutes)
 
 1. Lay the 1-30 number path flat on the floor near a doorway.
-2. Pick a "walk": a stretch of floor about 25 baby steps long (heel touching toe), like the couch to the front door. Try it once yourself so you know roughly how many it takes.
+2. Pick a "walk": a stretch of floor about 14 feet (a little over 4 meters) long, like the couch to the front door. That is about 25 of your child's baby steps (heel touching toe). Your own feet are longer, so you will need fewer.
 3. Put 12 crackers (or blocks) in a pile, and an empty plate in front of Hungry Bear.
 4. Say the tricky spots once out loud: "thirteen, fourteen, fifteen" (not "fiveteen"), "nineteen, twenty," and "twenty-nine, thirty."
 
@@ -35,7 +35,7 @@ Kindergarten's Common Core asks children to count to 100 (K.CC.1) and, given a n
 **Do:** Stand at the couch together and point to the door.
 **Say:** "How many baby steps, heel touching toe, from here to the door? Guess!"
 **Listen for:** any number. Most children say "5" or "100." Write it on a scrap or just remember it: "You think 5. Let's find out."
-**Do:** Walk it together, heel to toe, counting every step out loud. Count with your child to 20, then slow right down: "twenty ... twenty-ONE ... twenty-TWO." Stop when you touch the door.
+**Do:** Your child walks it, heel to toe, and you walk beside them. Count every one of their steps out loud together. Count with your child to 20, then slow right down: "twenty ... twenty-ONE ... twenty-TWO." Stop when you touch the door.
 **Say:** "We said ... (24)! Was it more or less than your guess? The last number we said tells how many steps." This revisits k2-u01-l05 and k2-u01-l07.
 
 ### I do: show (3 min)
@@ -124,8 +124,8 @@ Bear orders 7. Your child gives you, the robot, the steps, for example: "Remembe
 ## Check for understanding
 
 During Hungry Bear, setting the table or the app: put out a pile of 10 to 12 things and say, "Please give me 5." Then try 7 or 8. Separately, ask, "Count as high as you can."
-- **Got it:** counts out exactly the number asked (5, then 7 or 8) from a bigger pile, stops, and answers "How many?" with the number. Counts to 30 with at most 1 slip, or to 20 alone and past 20 with you.
-- **Almost:** counts out 3 to 5 correctly but goes past bigger numbers, or needs the ten frame; counts to 20 but stops at 29 or says "twenty-ten."
+- **Got it:** counts out exactly the number asked (5, then 7 or 8) from a bigger pile, stops, and answers "How many?" with the number. Counts to 30 with at most 1 slip.
+- **Almost:** counts out 3 to 5 correctly but goes past bigger numbers, or needs the ten frame; counts to 20 alone and past 20 with you, or says "twenty-ten" after 29. (That is right on track for this age.)
 - **Not yet:** grabs without counting, or counts out loud but gives a different number. Stay with "Give me 2" and "Give me 3" for a week, moving each object as you count.
 Record it on the unit check sheet, items **k2-u02-c06** and **k2-u02-c07**. Look for it on two different days before you call it secure.
 

@@ -140,5 +140,5 @@ letter, name, sound, starts with, uppercase, lowercase, hill, open, buzz, click
 
 ## Off-screen and everyday
 
-- **Snack time:** "Crunch, crunch, /k/, cracker! Nibble, nibble, /nnn/, nut!" Your child names one snack and its first sound before eating it.
+- **Snack time:** "Crunch, crunch, /k/, cracker! Slurp, slurp, /nnn/, noodle!" Your child names one snack and its first sound before eating it.
 - **Car ride:** "I spy something that starts with /k/." (car, cow; skip "cloud," which starts with two sounds.) Then /n/: "nose, nest, nine."

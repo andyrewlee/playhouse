@@ -42,8 +42,8 @@
     {
       "id": "k2-u02-l05-check",
       "prompt": "During Hungry Bear, setting the table or the app: put out a pile of 10 to 12 things and say, \"Please give me 5.\" Then try 7 or 8. Separately, ask, \"Count as high as you can.\"",
-      "lookFor": "counts out exactly the number asked (5, then 7 or 8) from a bigger pile, stops, and answers \"How many?\" with the number. Counts to 30 with at most 1 slip, or to 20 alone and past 20 with you.",
-      "ifNotYet": "Almost: counts out 3 to 5 correctly but goes past bigger numbers, or needs the ten frame; counts to 20 but stops at 29 or says \"twenty-ten.\"\nNot yet: grabs without counting, or counts out loud but gives a different number. Stay with \"Give me 2\" and \"Give me 3\" for a week, moving each object as you count.",
+      "lookFor": "counts out exactly the number asked (5, then 7 or 8) from a bigger pile, stops, and answers \"How many?\" with the number. Counts to 30 with at most 1 slip.",
+      "ifNotYet": "Almost: counts out 3 to 5 correctly but goes past bigger numbers, or needs the ten frame; counts to 20 alone and past 20 with you, or says \"twenty-ten\" after 29. (That is right on track for this age.)\nNot yet: grabs without counting, or counts out loud but gives a different number. Stay with \"Give me 2\" and \"Give me 3\" for a week, moving each object as you count.",
       "standards": ["K.CC.A.1", "K.CC.B.5"],
       "ifEasy": "Bigger numbers. Ask for 9, 10, then 12. Use a pile of 15 so your child has to stop.",
       "milestone": "Counts to 30 with no more than 1 slip (to 20 on their own is on track), and counts out exactly 5 (then 6 to 10) from a bigger pile and stops, on 2 different days, in 2 formats (Hungry Bear and setting the table or the app)."
