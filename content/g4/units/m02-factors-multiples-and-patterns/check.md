@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, on a day when your child is rested. It takes about 25 minutes, one-on-one, and can be split over two days.
+Do the check after lesson 6, on a day when your child is rested. It takes about 25 minutes, one-on-one, or 40 if your child writes slowly, and splits well over two days (items 1 to 4, then 5 to 8).
 
 - Call it a game: "Let's see what you know about factors and patterns."
 - Have a hundred chart, 40 counters, 20 toothpicks, paper and a pencil on the table. Your child may use any of them, but not a multiplication chart.

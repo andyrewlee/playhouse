@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, on a day when your child is rested. It takes about 30 minutes, one-on-one, and works well split over two days (items 1 to 7, then items 8 to 14).
+Do the check after lesson 6, on a day when your child is rested. It takes about 30 minutes, one-on-one, or 50 if your child writes slowly, and splits well over two days (items 1 to 7, then 8 to 14).
 
 - Call it a game: "Let's see everything you can do with fractions and multiplying now."
 - Have on the table: paper, a pencil, colored pencils, a ruler and 15 paper pieces of 1/5 (cut 3 strips of the same length into fifths). Before you start, draw a number line from 0 to 2 with every sixth marked.

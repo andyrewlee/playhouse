@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 7, on a day when your child is rested. It takes about 25 minutes, one-on-one, and can be split over two days.
+Do the check after lesson 7, on a day when your child is rested. It takes about 30 minutes, one-on-one, or 45 if your child writes slowly, and splits well over two days (items 1 to 5, then 6 to 10).
 
 - Call it a game: "Let's see everything you know about lines and shapes now."
 - Before you start, cut out paper shapes: a heart, a square, a long rectangle, a leaning rhombus, a leaning parallelogram with two longer sides, a triangle with 3 equal sides and a regular hexagon (the Prep in lesson 4 shows how). Draw the four triangles for item 5. Have a ruler, an index card, paper, scissors and a pencil on the table. Your child may fold, measure or test with the card on any item.

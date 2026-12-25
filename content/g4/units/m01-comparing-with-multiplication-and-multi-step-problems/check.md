@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, on a day when your child is rested. It takes about 25 minutes, one-on-one, and can be split over two days.
+Do the check after lesson 6, on a day when your child is rested. It takes about 25 minutes, one-on-one, or 40 if your child writes slowly, and splits well over two days (items 1 to 5, then 6 to 10).
 
 - Call it a challenge: "Let's see how well you can solve comparison and multi-step problems now."
 - Have paper strips, beans, cups, paper and a pencil on the table. Your child may draw, build or write anything they like.

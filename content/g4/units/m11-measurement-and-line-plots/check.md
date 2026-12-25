@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, on a day when your child is rested. It takes about 25 minutes, one-on-one, and can be split over two days.
+Do the check after lesson 6, on a day when your child is rested. It takes about 35 minutes, one-on-one, or 50 if your child writes slowly, and splits well over two days (items 1 to 5, then 6 to 10).
 
 - Call it a game: "Let's see everything you know about measuring now."
 - Have the unit reference cards, a ruler with eighth-inch marks, grid paper, a paper strip for a line plot, paper and a pencil on the table. Your child may draw a diagram for any item. Before you start, draw the line plot for item 10 on a number line from 0 to 1 marked in fourths.

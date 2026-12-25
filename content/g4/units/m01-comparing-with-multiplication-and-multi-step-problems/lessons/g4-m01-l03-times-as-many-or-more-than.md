@@ -153,7 +153,7 @@ Each round the target is 20. On your turn, roll the die for your starting number
 
 **You need:** paper and a pencil
 
-List the ages of people in your family, or how many letters are in each person's name. Your child picks two and writes two comparing sentences: one by adding ("Dad is 30 years older than me") and, if it works, one by times ("Dad is 4 times as old as me"). Talk about which pairs work for times and which never will, and why.
+List the ages of people your child knows or has read about, or how many letters are in each name. Your child picks two and writes two comparing sentences: one by adding ("My coach is 30 years older than me") and, if it works, one by times ("My coach is 4 times as old as me"). Talk about which pairs work for times and which never will, and why.
 
 ## Connect to life
 

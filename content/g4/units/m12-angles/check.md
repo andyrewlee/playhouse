@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, on a day when your child is rested. It takes about 25 minutes, one-on-one, and can be split over two days.
+Do the check after lesson 6, on a day when your child is rested. It takes about 30 minutes, one-on-one, or 45 if your child writes slowly, and splits well over two days (items 1 to 5, then 6 to 10).
 
 - Call it a game: "Let's see everything you know about angles now."
 - Before you start, draw the angles the items need with a ruler and protractor, rays at least 3 inches long: 35° (item 2), 145° split into 65° and 80° (item 4), two 45° angles, which are 1/8 turns, one with rays 1 inch long and one with rays 4 inches long (item 5), 80° (item 9) and a right angle split into 33° and an unlabeled part (item 10). Measure them yourself first.

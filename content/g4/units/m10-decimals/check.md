@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, on a day when your child is rested. It takes about 30 minutes, one-on-one, and works well split over two days (items 1 to 6, then items 7 to 11).
+Do the check after lesson 6, on a day when your child is rested. It takes about 30 minutes, one-on-one, or 45 if your child writes slowly, and splits well over two days (items 1 to 6, then 7 to 11).
 
 - Call it a game: "Let's see everything you can do with tenths, hundredths and decimals now."
 - Have on the table: 10 dimes, 10 pennies, two hundredths grids, a meter stick, index cards, paper and a pencil. Before you start, draw the two number lines for item 5 (one from 0 to 1 in tenths, one from 0.8 to 0.9 split into 10 equal parts) and write the four decimals for item 9 on cards.
