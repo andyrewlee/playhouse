@@ -158,21 +158,21 @@ describe("Lesson page view (HtmlScene)", () => {
 			}),
 		))
 
-	test("every word to use has what it means there beside it", () =>
-		run(
-			Effect.gen(function* () {
-				const lesson = courseLesson("g2-m07-l06")!
-				const words = lessonWords(lesson, courseUnit(lesson.unitId))
-				const s = yield* scene(lesson.id)
-				s.expect(HtmlLocator.role("heading", { name: "Words to use" })).toExist()
-				const page = Locator.textOf(s.root)
-				expect(words.length).toBeGreaterThan(0)
-				for (const { word, meaning } of words) {
-					expect(meaning, word).toBeDefined()
-					expect(page).toContain(`${word}${meaning}`)
-				}
-			}),
-		))
+	// one with a meaning for every word, and one for a young child with some that need none
+	for (const lessonId of ["g2-m07-l06", id])
+		test(`${lessonId}: every word to use is listed, with what it means there beside it`, () =>
+			run(
+				Effect.gen(function* () {
+					const lesson = courseLesson(lessonId)!
+					const words = lessonWords(lesson, courseUnit(lesson.unitId))
+					const s = yield* scene(lessonId)
+					s.expect(HtmlLocator.role("heading", { name: "Words to use" })).toExist()
+					const page = Locator.textOf(s.root)
+					expect(words.length).toBeGreaterThan(0)
+					for (const { word, meaning } of words) expect(page).toContain(`${word}${meaning ?? ""}`)
+					if (lessonId !== id) expect(words.every((each) => each.meaning)).toBe(true)
+				}),
+			))
 
 	test("a mark is saved through the attempt log and named in the live note", () =>
 		run(
