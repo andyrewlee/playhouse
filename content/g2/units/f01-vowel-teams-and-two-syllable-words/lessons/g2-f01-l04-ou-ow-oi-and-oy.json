@@ -135,7 +135,8 @@
       },
       {
         "type": "build-word",
-        "say": "Spell cloud. Use the team that sits in the middle.",
+        "say": "Spell the name of this picture. Use the team that sits in the middle.",
+        "look": {"picture": "cloud"},
         "word": "cloud",
         "letters": ["c", "l", "o", "u", "d", "w"],
         "hints": ["Say the sounds: /k/ /l/, then the sound in cow, then /d/.", "The sound is in the middle, so use ou, not ow."]

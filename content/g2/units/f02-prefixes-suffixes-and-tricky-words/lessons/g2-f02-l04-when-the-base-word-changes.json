@@ -83,10 +83,10 @@
       },
       {
         "type": "choose",
-        "say": "Which word says hoping?",
+        "say": "Which word fits? Leo is ___ for snow tomorrow.",
         "options": [{"text": "hopping"}, {"text": "hopped"}, {"text": "hoping"}],
         "answer": 2,
-        "hints": ["Hoping comes from hope, with a long o. Does it have one p or two?", "One p means the base word had a silent e. Find the word with one p and -ing."]
+        "hints": ["The word comes from hope, with a long o. Does it have one p or two?", "One p means the base word had a silent e. Find the word with one p and -ing."]
       },
       {
         "type": "sort",
@@ -111,10 +111,10 @@
       },
       {
         "type": "build-word",
-        "say": "Spell sitting. Spell the base word sit, double the t, then add -ing.",
+        "say": "Spell the word that fits: The cat is ___ on my lap. Double the last letter of the base word, then add -ing.",
         "word": "sitting",
         "letters": ["s", "i", "t", "t", "i", "n", "g", "e"],
-        "hints": ["First spell sit: s, i, t.", "Add one more t, then i, n, g."]
+        "hints": ["First spell the base word. It is the opposite of stand.", "Add one more t, then i, n, g."]
       },
       {
         "type": "choose",

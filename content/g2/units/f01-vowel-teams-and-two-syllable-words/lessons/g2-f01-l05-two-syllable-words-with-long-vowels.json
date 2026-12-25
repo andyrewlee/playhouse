@@ -108,10 +108,10 @@
       },
       {
         "type": "build-word",
-        "say": "Spell inside. Spell in, then spell side.",
+        "say": "Spell the word that means the opposite of outside. Spell the first part, then the second.",
         "word": "inside",
         "letters": ["i", "n", "s", "i", "d", "e", "a"],
-        "hints": ["Spell the first part, in. It has a short i.", "The second part, side, has a long i. It needs a silent e."]
+        "hints": ["The first part has a short i. Which two letters spell it?", "The second part has a long i. It needs a silent e."]
       },
       {
         "type": "choose",

@@ -115,10 +115,10 @@
       },
       {
         "type": "build-word",
-        "say": "Spell misread. Start with the prefix, then the base word read.",
+        "say": "Spell the word that fits: I ___ the sign, so we went the wrong way. Start with the prefix, then the base word.",
         "word": "misread",
         "letters": ["m", "i", "s", "r", "e", "a", "d", "p"],
-        "hints": ["The prefix mis comes first: m, i, s.", "Now spell read: r, e, a, d."]
+        "hints": ["The prefix mis comes first: m, i, s.", "Now spell the base word: r, e, a, d."]
       },
       {
         "type": "choose",

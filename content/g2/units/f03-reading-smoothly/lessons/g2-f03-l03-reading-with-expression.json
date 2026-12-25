@@ -69,14 +69,14 @@
       {"type": "show", "say": "Read it the way the character would say it. End marks, said-words and capital letters are your clues.", "show": {"text": "\"Whoa!\" shouted June."}},
       {
         "type": "choose",
-        "say": "Read: Can I try again? Jay whispered. How should your voice sound?",
+        "say": "Read: \"Can I try again?\" Jay whispered. How should your voice sound?",
         "options": [{"text": "loud and proud"}, {"text": "soft, and going up at the end"}, {"text": "flat, like a robot"}],
         "answer": 1,
         "hints": ["Look at the said-word. How do you say something when you whisper?", "Look at the end mark. Is it asking or telling?"]
       },
       {
         "type": "choose",
-        "say": "Read: Oh no, groaned Jay. I ruined it. How does Jay feel?",
+        "say": "Read: \"Oh no,\" groaned Jay. \"I ruined it.\" How does Jay feel?",
         "options": [{"text": "upset"}, {"text": "excited"}, {"text": "sleepy"}],
         "answer": 0,
         "hints": ["What did Jay think happened to the pancake?", "Would you groan if something went well or if something went wrong?"]
@@ -109,12 +109,12 @@
       },
       {
         "type": "choose",
-        "say": "Read: That is the best pancake I have ever seen, said June. Whose voice should you use for those words?",
+        "say": "Read: \"That is the best pancake I have ever seen,\" said June. Whose voice should you use for those words?",
         "options": [{"text": "Dad's"}, {"text": "June's"}, {"text": "Jay's"}],
         "answer": 1,
         "hints": ["Find the said-word. Who is right next to it?", "The words in quotation marks belong to the person who said them. Who said them?"]
       },
-      {"type": "say-aloud", "say": "Read this the way Jay would say it: I did it! cheered Jay. That is the best flip ever!", "hints": ["How does Jay feel when the pancake lands in the pan?", "Look at the end marks and the said-word cheered. Read it again with that feeling."]},
+      {"type": "say-aloud", "say": "Read this the way Jay would say it: \"I did it!\" cheered Jay. \"That is the best flip ever!\"", "hints": ["How does Jay feel when the pancake lands in the pan?", "Look at the end marks and the said-word cheered. Read it again with that feeling."]},
       {"type": "done", "say": "Your voice showed how the characters felt! Now let's read away from the screen.", "offscreen": "Read Pancake Morning to someone at home. Use a different voice for Dad, June and Jay."}
     ]
   }

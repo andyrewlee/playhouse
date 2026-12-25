@@ -65,7 +65,7 @@
   "interactive": {
     "screenMin": 6,
     "screens": [
-      { "type": "show", "say": "A river is rising beside a little house. How could you help?", "show": [{ "picture": "house" }, { "picture": "wave" }] },
+      { "type": "show", "say": "A river is rising beside a little house. How could you help?", "show": [{ "picture": "house" }, { "picture": "water" }] },
       { "type": "sort", "say": "Does it keep the water out, or give it somewhere to go?", "bins": [{ "text": "Keeps it out" }, { "text": "Gives it somewhere to go" }], "items": [{ "text": "a high dike", "bin": 0 }, { "text": "a side channel", "bin": 1 }, { "text": "a row of sandbags", "bin": 0 }, { "text": "a pond that can fill up", "bin": 1 }], "hints": ["Does it block the water or make space for it?", "Which ones could hold water inside them?"] },
       { "type": "choose", "say": "Which shape makes the strongest wall against water?", "options": [{ "text": "wide at the bottom" }, { "text": "thin and very tall" }, { "text": "wide at the top, thin at the bottom" }], "answer": 0, "hints": ["Which one would be the hardest to tip over?", "The water pushes hardest near the bottom. Where should the wall be thick?"] },
       { "type": "order", "say": "What is a good order for solving a problem?", "items": [{ "text": "Look closely at the problem" }, { "text": "Draw a plan" }, { "text": "Build it and test it" }, { "text": "Change one thing and test again" }], "hints": ["What do you need to know before you can plan?", "Can you improve it before you've tried it?"] },

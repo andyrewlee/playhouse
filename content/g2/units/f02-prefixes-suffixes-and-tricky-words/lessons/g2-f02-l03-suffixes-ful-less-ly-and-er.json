@@ -122,10 +122,10 @@
       },
       {
         "type": "build-word",
-        "say": "Spell slowly. Spell the base word slow, then add the suffix.",
+        "say": "Spell the word that fits: A snail moves very ___. Spell the base word, then add the suffix.",
         "word": "slowly",
         "letters": ["s", "l", "o", "w", "l", "y", "e", "r"],
-        "hints": ["First spell slow: s, l, o, w.", "The suffix that tells how is two letters, l and y."]
+        "hints": ["First spell the base word. It is the opposite of fast.", "The suffix that tells how is two letters, l and y."]
       },
       {
         "type": "choose",

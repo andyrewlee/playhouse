@@ -67,10 +67,10 @@
       {"type": "show", "say": "Could is a tricky word. The c and the d follow the rules. The o, u and l say the sound in book. That part we learn by heart.", "show": {"text": "could"}},
       {
         "type": "choose",
-        "say": "Which word says could?",
+        "say": "Which word fits? I ___ hear the rain last night.",
         "options": [{"text": "cold"}, {"text": "could"}, {"text": "cloud"}],
         "answer": 1,
-        "hints": ["Could starts with c and ends with d. All three do. Look at the middle.", "Could has the tricky part o, u, l in the middle."]
+        "hints": ["Read the sentence with each word. Which one makes sense?", "The word you need has the tricky part o, u, l in the middle."]
       },
       {
         "type": "choose",
@@ -81,17 +81,17 @@
       },
       {
         "type": "choose",
-        "say": "Which word says friend?",
+        "say": "Which word fits? Mia is my best ___.",
         "options": [{"text": "friend"}, {"text": "fried"}, {"text": "find"}],
         "answer": 0,
-        "hints": ["Friend ends with n and d. Which words end with n, d?", "Friend has the tricky part i, e in the middle, saying short e."]
+        "hints": ["Read the sentence with each word. Which one makes sense?", "The word you need has the tricky part i, e in the middle, saying short e."]
       },
       {
         "type": "choose",
-        "say": "Which word says does?",
+        "say": "Which word fits? What ___ a frog eat?",
         "options": [{"text": "dose"}, {"text": "does"}, {"text": "goes"}],
         "answer": 1,
-        "hints": ["Does starts with d. Which words start with d?", "Does has o, e in the middle, saying /u/, and ends with s."]
+        "hints": ["Read the sentence with each word. Which one asks about the frog?", "The word you need has o, e in the middle, saying /u/, and ends with s."]
       },
       {
         "type": "sort",
@@ -109,10 +109,10 @@
       },
       {
         "type": "build-word",
-        "say": "Spell laugh. The a and u say short a, and the g and h say /f/.",
+        "say": "Spell the word that tells what you do when a joke is funny. The a and u say short a, and the g and h say /f/.",
         "word": "laugh",
         "letters": ["l", "a", "u", "g", "h", "f"],
-        "hints": ["Laugh starts with l, then the tricky a, u.", "The /f/ at the end is spelled with two letters, g and h."]
+        "hints": ["The word starts with l, then the tricky a, u.", "The /f/ at the end is spelled with two letters, g and h."]
       },
       {
         "type": "choose",
@@ -123,10 +123,10 @@
       },
       {
         "type": "choose",
-        "say": "Which word says once?",
+        "say": "Which word fits? I have been to the beach only ___.",
         "options": [{"text": "one"}, {"text": "ounce"}, {"text": "once"}],
         "answer": 2,
-        "hints": ["Once starts like one. Which words start with o, n?", "Once ends with c, e, and the c says /s/."]
+        "hints": ["The word means one time. Which ones start with o, n?", "The word you need ends with c, e, and the c says /s/."]
       },
       {"type": "done", "say": "You can read second grade tricky words! Now let's play away from the screen.", "offscreen": "Heart word hide and seek: hide the ten tricky word cards around the room. Your child finds each one and reads it out loud."}
     ]

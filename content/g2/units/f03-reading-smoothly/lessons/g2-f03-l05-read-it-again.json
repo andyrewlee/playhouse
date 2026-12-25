@@ -108,7 +108,7 @@
         "answer": 0,
         "hints": ["Was the second fort better or worse than the first?", "What happens to your reading when you read a story again?"]
       },
-      {"type": "say-aloud", "say": "Read this to your grown-up, smooth and with expression: So we build it again, said Eli, but thicker this time.", "hints": ["Read it once slowly, pointing under each word.", "Now read it again the way Eli would say it, sure and ready to try."]},
+      {"type": "say-aloud", "say": "Read this to your grown-up, smooth and with expression: \"So we build it again,\" said Eli, \"but thicker this time.\"", "hints": ["Read it once slowly, pointing under each word.", "Now read it again the way Eli would say it, sure and ready to try."]},
       {"type": "done", "say": "Your reading got smoother each time, and you knew the story better! Now let's read away from the screen.", "offscreen": "Read The Snow Fort one more time and add a bar to your reading chart."}
     ]
   }

@@ -66,7 +66,7 @@
   "interactive": {
     "screenMin": 5,
     "screens": [
-      { "type": "show", "say": "Water can be as hard as a rock. Where on Earth does that happen?", "show": [{ "picture": "ice" }, { "picture": "penguin" }, { "picture": "wave" }] },
+      { "type": "show", "say": "Water can be as hard as a rock. Where on Earth does that happen?", "show": [{ "picture": "ice" }, { "picture": "penguin" }, { "picture": "water" }] },
       { "type": "sort", "say": "Is this water solid or liquid?", "bins": [{ "text": "Solid" }, { "text": "Liquid" }], "items": [{ "text": "an iceberg", "bin": 0 }, { "text": "a river", "bin": 1 }, { "text": "snow on a mountain", "bin": 0 }, { "text": "rain", "bin": 1 }], "hints": ["Could you pour it, or could you hold it like a stone?", "Solid water is frozen. Which ones are frozen?"] },
       { "type": "choose", "say": "Where would you look for water that is frozen all year?", "options": [{ "text": "near the South Pole" }, { "text": "on a warm beach" }, { "text": "in a duck pond" }], "answer": 0, "hints": ["What does water need to stay solid?", "Which place is very cold, all year long?"] },
       { "type": "choose", "say": "A sailor sees a small bit of ice sticking up out of the sea. What is under the water?", "options": [{ "text": "nothing" }, { "text": "a piece of the same size" }, { "text": "a much bigger piece" }], "answer": 2, "hints": ["How did our block of ice float?", "Only a thin slice was above the water. So where was the rest?"] },

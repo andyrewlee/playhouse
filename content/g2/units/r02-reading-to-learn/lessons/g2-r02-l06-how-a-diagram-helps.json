@@ -83,18 +83,18 @@
       },
       {
         "type": "choose",
-        "say": "In the flagpole diagram, where is the pulley?",
+        "say": "Think of the flagpole in the text. Where is the pulley?",
         "options": [{"text": "At the bottom of the pole"}, {"text": "At the very top of the pole"}, {"text": "In the middle of the flag"}],
         "answer": 1,
         "hints": [
-          "Find the label that says pulley. Where does its line point?",
+          "Find the word flagpole in the second part of the text. What does it say about the pulley?",
           "The text says the pulley is fixed to the very... what part of the pole?"
         ],
-        "praise": "Yes. The label shows the pulley at the very top, just like the text says."
+        "praise": "Yes. The pulley is at the very top, just like the text says."
       },
       {
         "type": "choose",
-        "say": "In the diagram, one arrow points down on the side where you pull. Which way does the other arrow point, on the flag's side?",
+        "say": "You draw the flagpole, with an arrow pointing down on the side where you pull. Which way should the arrow on the flag's side point?",
         "options": [{"text": "Up"}, {"text": "Down"}, {"text": "Sideways"}],
         "answer": 0,
         "hints": [
@@ -105,7 +105,7 @@
       },
       {
         "type": "choose",
-        "say": "What does the diagram help you understand better than the words alone?",
+        "say": "What can a diagram of the flagpole show better than the words alone?",
         "options": [
           {"text": "Why flags have stars"},
           {"text": "How tall a flagpole is"},
@@ -113,8 +113,8 @@
         ],
         "answer": 2,
         "hints": [
-          "The words say the rope goes up, over the wheel and back down. What does the drawing let you see?",
-          "Does the diagram show anything about stars, or about the pole's height in feet?"
+          "The words say the rope goes up, over the wheel and back down. What would a drawing let you see?",
+          "Would the diagram show anything about stars, or about the pole's height in feet?"
         ],
         "praise": "Yes. Seeing the rope's path makes the words much clearer."
       },

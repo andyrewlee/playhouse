@@ -66,7 +66,7 @@
   "interactive": {
     "screenMin": 6,
     "screens": [
-      { "type": "show", "say": "Our planet looks blue from far away. Where is all that water?", "show": [{ "picture": "globe" }, { "picture": "wave" }] },
+      { "type": "show", "say": "Our planet looks blue from far away. Where is all that water?", "show": [{ "picture": "globe" }, { "picture": "water" }] },
       { "type": "choose", "say": "Where is most of the water on Earth?", "options": [{ "text": "in rivers" }, { "text": "in the oceans" }, { "text": "in lakes" }], "answer": 1, "hints": ["When you stop a spinning globe, where does your finger mostly land?", "It's salty, and it covers most of the planet."] },
       { "type": "sort", "say": "Is the water salty or fresh?", "bins": [{ "text": "Salty" }, { "text": "Fresh" }], "items": [{ "text": "the Pacific Ocean", "bin": 0 }, { "text": "a mountain stream", "bin": 1 }, { "text": "rain", "bin": 1 }, { "text": "ice on a mountain", "bin": 1 }], "hints": ["Which one would sting your eyes?", "Rain and snow feed streams. Does rain taste salty?"] },
       { "type": "choose", "say": "Which way does a river always flow?", "options": [{ "text": "south" }, { "text": "toward the mountains" }, { "text": "toward lower land" }], "answer": 2, "hints": ["What does a ball do on a slope?", "Water runs downhill, whatever way that is on the map."] },

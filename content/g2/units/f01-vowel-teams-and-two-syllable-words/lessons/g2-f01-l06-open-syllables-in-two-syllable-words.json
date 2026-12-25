@@ -121,10 +121,10 @@
       },
       {
         "type": "build-word",
-        "say": "Spell music. Spell mu, then spell sic.",
+        "say": "Spell the word that means songs and tunes. Spell the first part, then the second.",
         "word": "music",
         "letters": ["m", "u", "s", "i", "c", "k"],
-        "hints": ["The first part is open. Which letters spell mu?", "The second part is /s/ /i/ /k/. At the end of music, the /k/ is spelled with c."]
+        "hints": ["The first part is open. It ends with the vowel u.", "The second part is /s/ /i/ /k/. At the end of this word, the /k/ is spelled with c."]
       },
       {
         "type": "read-word",

@@ -103,7 +103,7 @@
       },
       {
         "type": "choose",
-        "say": "In picture 1, Theo sits on a box by a rainy window, and every box in the room is still taped shut. What does the picture help you understand?",
+        "say": "Picture this: Theo sits on a box by a rainy window, and every box in the room is still taped shut. What do the taped boxes help you understand?",
         "options": [
           {"text": "Theo is not ready to feel at home yet."},
           {"text": "Theo is excited to unpack."},
@@ -112,9 +112,9 @@
         "answer": 0,
         "hints": [
           "If the boxes are still taped shut, has Theo unpacked?",
-          "Theo told Mom, 'I liked our old house.' What does the picture add to that?"
+          "Theo told Mom, 'I liked our old house.' What do the taped boxes add to that?"
         ],
-        "praise": "Yes. The words and the picture together show Theo misses home."
+        "praise": "Yes. The words and the taped boxes together show Theo misses home."
       },
       {
         "type": "choose",
@@ -149,7 +149,7 @@
       },
       {
         "type": "sort",
-        "say": "Where did we learn it? Sort each detail.",
+        "say": "A picture shows Theo and Rosa drawing a rocket, a small dog on Rosa's porch, and Mom smiling on Theo's porch. Which details does the story tell us in words too?",
         "bins": [{"text": "The words tell us"}, {"text": "Only the picture shows us"}],
         "items": [
           {"text": "Rosa is drawing a rocket.", "bin": 0},

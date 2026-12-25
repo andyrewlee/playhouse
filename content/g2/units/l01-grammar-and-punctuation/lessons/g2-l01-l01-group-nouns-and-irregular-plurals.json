@@ -78,16 +78,16 @@
       {
         "type": "choose",
         "say": "Which group noun fits? A ___ of cows walked across the field.",
-        "options": [{"text": "herd"}, {"text": "swarm"}, {"text": "bunch"}],
+        "options": [{"text": "herd"}, {"text": "swarm"}, {"text": "school"}],
         "answer": 0,
-        "hints": ["Is this a group of bugs, a group of fruit, or a group of big farm animals?", "A swarm is for bees and a bunch is for grapes. Which word is left for cows?"]
+        "hints": ["Is this a group of bugs, a group of fish, or a group of big farm animals?", "A swarm is for bees and a school is for fish. Which word is left for cows?"]
       },
       {
         "type": "choose",
         "say": "Which group noun fits? Our ___ won the soccer game.",
-        "options": [{"text": "team"}, {"text": "flock"}, {"text": "bunch"}],
+        "options": [{"text": "team"}, {"text": "flock"}, {"text": "herd"}],
         "answer": 0,
-        "hints": ["Who plays soccer: birds, grapes or players?", "Which word names a group of players who play together?"]
+        "hints": ["Who plays soccer: birds, cows or players?", "Which word names a group of players who play together?"]
       },
       {
         "type": "sort",

@@ -122,7 +122,7 @@ Your child reads the third paragraph aloud, then works the printed page with the
 9. Step 4: lay the string over the spool so it rests between the spool's edges.
 10. Answers vary. Look for labels such as spool, string and cup, a down arrow where you pull, an up arrow by the cup, and a caption that tells what the drawing shows.
 
-**In the app:** The game asks about the same diagram. When your child answers, ask "Show me that on the paper diagram," so the screen and the drawing work together.
+**In the app:** The game asks about the flagpole and its pulley. When your child answers, ask "Show me that on the paper diagram," so the screen and the drawing work together.
 
 ## If your child needs more support
 

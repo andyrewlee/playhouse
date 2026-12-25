@@ -66,7 +66,7 @@
   "interactive": {
     "screenMin": 6,
     "screens": [
-      { "type": "show", "say": "Some changes are so slow that nobody can see them happen. How do we know they do?", "show": [{ "picture": "rock" }, { "picture": "wave" }] },
+      { "type": "show", "say": "Some changes are so slow that nobody can see them happen. How do we know they do?", "show": [{ "picture": "rock" }, { "picture": "water" }] },
       { "type": "sort", "say": "Is this change fast or very slow?", "bins": [{ "text": "Fast" }, { "text": "Very slow" }], "items": [{ "text": "a landslide", "bin": 0 }, { "text": "a river cutting a canyon", "bin": 1 }, { "text": "an earthquake", "bin": 0 }, { "text": "a mountain wearing down", "bin": 1 }], "hints": ["Could you watch the whole thing happen?", "Does it take minutes, or much longer than a person's life?"] },
       { "type": "choose", "say": "You find a smooth, round stone in a river. What probably made it smooth?", "options": [{ "text": "It was born that way" }, { "text": "Somebody painted it" }, { "text": "It was knocked and rubbed for a very long time" }], "answer": 2, "hints": ["What happened to the sugar cubes in the jar?", "The river rolls stones along the bottom. What happens to their corners?"] },
       { "type": "order", "say": "Put these in order, from the shortest time to the longest.", "items": [{ "text": "an earthquake" }, { "text": "a volcano that erupts for nine years" }, { "text": "a river cutting a deep canyon" }], "hints": ["Which one is over in minutes?", "Which one takes millions of years?"] },

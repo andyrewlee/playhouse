@@ -128,10 +128,10 @@
       },
       {
         "type": "build-word",
-        "say": "Spell city. The /s/ sound is spelled with a c.",
+        "say": "Spell the word that means a very big town. The /s/ sound is spelled with a c.",
         "word": "city",
         "letters": ["c", "i", "t", "y", "s", "e"],
-        "hints": ["City starts with c, then i. What comes next?", "City ends with a y that says long e."]
+        "hints": ["The word starts with c, then i. What comes next?", "The word ends with a y that says long e."]
       },
       {
         "type": "choose",

@@ -139,7 +139,7 @@
       },
       {
         "type": "build-word",
-        "say": "Spell hope. Which letter makes the o long?",
+        "say": "Spell the word that fits: I ___ it snows tomorrow. Which letter makes the o long?",
         "word": "hope",
         "letters": ["h", "o", "p", "e", "a"],
         "hints": ["Say the sounds: /h/ /o/ /p/. Which letters make them?", "The o says its name, so it needs a helper at the end of the word."]

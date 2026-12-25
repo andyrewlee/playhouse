@@ -116,17 +116,17 @@
       },
       {
         "type": "choose",
-        "say": "Which word says unhappy?",
+        "say": "Which word means not happy?",
         "options": [{"text": "happy"}, {"text": "happily"}, {"text": "unhappy"}],
         "answer": 2,
-        "hints": ["Unhappy starts with a prefix. Which words start with u?", "Look for un, then the base word happy."]
+        "hints": ["The prefix un means not. Which words start with u?", "Look for un, then the base word happy."]
       },
       {
         "type": "build-word",
-        "say": "Spell refill. Start with the prefix, then the base word fill.",
+        "say": "Spell the word that fits: My cup is empty. Please ___ it. Start with the prefix, then the base word.",
         "word": "refill",
         "letters": ["r", "e", "f", "i", "l", "l", "u", "n"],
-        "hints": ["The prefix re comes first: r, e.", "Now spell fill: f, i, l, l."]
+        "hints": ["The prefix re comes first: r, e.", "Now spell the base word: f, i, l, l."]
       },
       {
         "type": "choose",

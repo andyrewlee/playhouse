@@ -111,7 +111,8 @@
       },
       {
         "type": "build-word",
-        "say": "Spell pie. Use the long i team that sits at the end of short words.",
+        "say": "Spell the name of this picture. Use the long i team that sits at the end of short words.",
+        "look": {"picture": "pie"},
         "word": "pie",
         "letters": ["p", "i", "e", "g", "h"],
         "hints": ["Say the sounds: /p/ and long i. Which team says i at the end of a short word?", "Use the team with two letters, not three."]

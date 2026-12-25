@@ -108,7 +108,7 @@
       },
       {
         "type": "choose",
-        "say": "Kai checked the dictionary. Which spelling matches the entry word?",
+        "say": "Kai is looking up the word for someone you like to play with. Which spelling will the dictionary show?",
         "options": [{"text": "friend"}, {"text": "frend"}, {"text": "freind"}],
         "answer": 0,
         "hints": ["This word has a vowel you don't hear. Which two vowels are in it?", "The dictionary shows i before e in this word. Which choice has i then e?"]

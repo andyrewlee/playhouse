@@ -99,9 +99,9 @@
       },
       {
         "type": "order",
-        "say": "Put the two words in order to make sunflower.",
+        "say": "Put the two words in order to name a tall yellow flower.",
         "items": [{"text": "sun"}, {"text": "flower"}],
-        "hints": ["Say sunflower slowly. What do you hear first?", "Sun comes first, then flower."]
+        "hints": ["Say the two words both ways. Which way makes a word you know?", "The last part names the thing. What kind of thing is it?"]
       },
       {
         "type": "choose",

@@ -111,12 +111,12 @@
       },
       {
         "type": "choose",
-        "say": "The baker says, 'Put the dough in a warm place for about an hour.' Your cousin asks, 'How long does the dough rest?' What do you answer?",
-        "options": [{"text": "About a minute."}, {"text": "About an hour."}, {"text": "About a week."}],
+        "say": "The baker says, 'Put the dough in a warm place for about an hour before you bake it.' Your cousin asks, 'Can we bake it right now?' What do you answer?",
+        "options": [{"text": "Yes, bake it now."}, {"text": "Not yet. It has to rest first."}, {"text": "No. We never bake it."}],
         "answer": 1,
         "hints": [
-          "Think back to what the baker said about the warm place.",
-          "The baker said longer than a minute, but much shorter than a week."
+          "Think back to what the baker said has to happen first.",
+          "Dough needs a rest before it goes in the oven. How long did the baker say?"
         ],
         "praise": "Right. You listened and answered from what the speaker said."
       },
