@@ -80,74 +80,128 @@
     "screens": [
       {"type": "show", "say": "Many English words are built from Greek and Latin parts. Find the root, then the prefix and the suffix, put their meanings together, and check it in the sentence.", "show": {"text": "aud = hear: audience, auditory, audible. spect = look. port = carry. rupt = break. graph = write. chron = time. -ible = can be. -ion = the act of. -ist = one who."}},
       {
-        "type": "choose",
-        "say": "Aud means hear, and the suffix -ible means can be. What does audible mean?",
-        "options": [{"text": "loud enough to be heard"}, {"text": "easy to see"}, {"text": "full of music"}],
-        "answer": 0,
-        "hints": ["Start with the root. What does aud have to do with?", "Can be plus heard. Put the two parts together."],
-        "praise": "Yes. Can be heard: audible. You put the root and the suffix together."
-      },
-      {
-        "type": "choose",
-        "say": "Spect means look, and intro- means inward. After losing the championship, the team captain became introspective. What does introspective mean?",
-        "options": [{"text": "looking inward at your own thoughts and feelings"}, {"text": "inspecting the other team's players"}, {"text": "unable to see clearly"}],
-        "answer": 0,
-        "hints": ["Spect is about looking. Intro- tells which way the looking goes. Which way?", "Looking inward, after a loss. What would the captain be looking at?"],
-        "praise": "Right. Looking inward, at your own thoughts."
-      },
-      {
-        "type": "sort",
-        "say": "Sort each word by the meaning of its root.",
-        "bins": [{"text": "carry (port)"}, {"text": "write (scrib, script, graph)"}, {"text": "break (rupt)"}],
+        "type": "place",
+        "say": "Match each word to its meaning. Port means carry.",
         "items": [
-          {"text": "transport", "bin": 0},
-          {"text": "portable", "bin": 0},
-          {"text": "inscription", "bin": 1},
-          {"text": "autograph", "bin": 1},
-          {"text": "erupt", "bin": 2},
-          {"text": "interrupt", "bin": 2}
+          {"text": "import"},
+          {"text": "export"},
+          {"text": "transport"},
+          {"text": "portable"}
         ],
-        "hints": ["Find the root letters inside each word: port, scrip, graph or rupt.", "Ins-crip-tion has scrip in the middle, and auto-graph ends with graph. Where does writing go?"],
-        "praise": "Great sorting. You found the root hiding inside longer words."
+        "spots": [{"text": "able to be carried"}, {"text": "carry across"}, {"text": "carry in"}, {"text": "carry out"}],
+        "answer": [2, 3, 1, 0],
+        "layout": "column",
+        "hints": [
+          "What do im-, ex- and trans- each mean? Which one means out?",
+          "Which word ends in a part that means can be?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Geo means earth, -logy means the study of, and -ist means one who. Which word names a person who studies the earth's rocks and layers?",
-        "options": [{"text": "geography"}, {"text": "biologist"}, {"text": "geologist"}],
+        "say": "Spect means look, and intro- means inward. After losing the championship, the team captain became introspective. What was the captain doing?",
+        "options": [
+          {"text": "looking over the other team's players"},
+          {"text": "looking for someone to blame"},
+          {"text": "thinking about their own feelings and choices"},
+          {"text": "watching the game again from the stands"}
+        ],
         "answer": 2,
-        "hints": ["You need geo for earth. Which choices start with geo?", "You want a person, so look for the suffix that means one who."],
-        "praise": "Yes. Geo plus logy plus ist: one who studies the earth."
+        "hints": [
+          "Which way does the looking go?",
+          "What would you find if you looked inward?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Geo means earth, -logy means the study of, and -ist means one who. Which words name a person? Choose every one.",
+        "options": [
+          {"text": "geology"},
+          {"text": "geologist"},
+          {"text": "biology"},
+          {"text": "biologist"},
+          {"text": "geography"}
+        ],
+        "answer": [1, 3],
+        "hints": [
+          "Which part tells you the word is about a person?",
+          "Where does that part go: at the front or at the end?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put the parts of the word transportation in order.",
-        "items": [{"text": "trans- (across)"}, {"text": "port (carry)"}, {"text": "-ation (the act of)"}],
-        "hints": ["Say the word slowly: trans, port, ation. Which part comes first?", "The suffix always goes last. What sits between the prefix and the suffix?"],
-        "praise": "Right. The act of carrying across: transportation."
+        "say": "Put the pieces in the order you would say their meanings: the act of, carrying, across.",
+        "items": [
+          {"text": "-ation (the act of)"},
+          {"text": "port (carry)"},
+          {"text": "trans- (across)"}
+        ],
+        "hints": [
+          "Is transportation a thing, an action or a describing word? Which piece tells you that?",
+          "Which piece did you start with when you laid the cut pieces on the table?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is the part really there, or does the word only look like it?",
+        "bins": [{"text": "A real word part"}, {"text": "It only looks like one"}],
+        "items": [
+          {"text": "preheat: pre- (before)", "bin": 0},
+          {"text": "precious: pre- (before)", "bin": 1},
+          {"text": "inspector: spect (look)", "bin": 0},
+          {"text": "ditch: dict (say)", "bin": 1},
+          {"text": "interrupt: rupt (break)", "bin": 0},
+          {"text": "ready: re- (again)", "bin": 1}
+        ],
+        "hints": [
+          "Take the part off. Does what is left mean anything?",
+          "Put the part's meaning into the word. Does heat before make sense? What about ady again?"
+        ]
       },
       {
         "type": "choose",
-        "say": "The volunteers' help was invaluable; we could never have finished the playground without them. What does invaluable mean here?",
-        "options": [{"text": "worth nothing at all"}, {"text": "worth more than anyone could measure"}, {"text": "not finished yet"}],
+        "say": "The volunteers' help was invaluable; we could never have finished the playground without them. What does invaluable mean, and how do you know?",
+        "options": [
+          {"text": "not valuable, because in- always means not"},
+          {"text": "worth more than you could measure, because the sentence shows the help mattered"},
+          {"text": "not finished, because the playground took a long time"},
+          {"text": "valuable inside, because in- means into"}
+        ],
         "answer": 1,
-        "hints": ["In- often means not, but check the sentence. Did the help matter?", "They could never have finished without it. Would help like that be worth nothing?"],
-        "praise": "Yes. You checked the parts against the sentence. In- doesn't always mean not."
+        "hints": [
+          "Build a meaning from the parts first. Does it fit the rest of the sentence?",
+          "Could they have built the playground without the help? What does that say about how much it was worth?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Mal means bad. When the dishwasher had a malfunction, water spilled across the kitchen floor. What is a malfunction?",
-        "options": [{"text": "a new setting that works faster"}, {"text": "a failure to work the right way"}, {"text": "a kind of soap"}],
-        "answer": 1,
-        "hints": ["Mal means bad. A function is the job something does. What is a bad function?", "Water spilled on the floor. Did the dishwasher do its job well?"],
-        "praise": "Right. A bad function: the machine didn't work the right way."
+        "say": "Mal means bad and bene means good. Which sentence uses its word correctly?",
+        "options": [
+          {"text": "The dishwasher's malfunction kept the floor nice and dry."},
+          {"text": "The benefit of the storm was that our roof leaked."},
+          {"text": "A malfunction in the brakes made the car safer."},
+          {"text": "One benefit of biking to school is a stronger heart."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Bad or good: which part is in each word? Does the thing in the sentence help or hurt?",
+          "If something works badly, what happens to the floor or the car?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Chron means time and syn- means together. The swimmers synchronize their kicks. What does synchronize mean?",
-        "options": [{"text": "make things happen at the same time"}, {"text": "move very slowly"}, {"text": "write down a list"}],
-        "answer": 0,
-        "hints": ["Find the two parts: syn and chron. What does each mean?", "Together plus time. What would the swimmers do with their kicks?"],
-        "praise": "Yes. Together in time: synchronize."
+        "say": "Chron means time and syn- means together. Which sentence shows swimmers who synchronize their kicks?",
+        "options": [
+          {"text": "They all kick as fast as they can."},
+          {"text": "They each take a turn kicking."},
+          {"text": "They count how many kicks they do."},
+          {"text": "They kick for a long time."},
+          {"text": "They all kick at the very same moment."}
+        ],
+        "answer": 4,
+        "hints": [
+          "What does each part mean? What do you get when you put them together?",
+          "If you filmed them, what would you see all the legs doing?"
+        ]
       },
       {"type": "done", "say": "You took long words apart and put their meanings back together!", "offscreen": "Pick one root, like spect, port or graph. List as many words with it as you can find in five minutes, then check two of them in the dictionary."}
     ]

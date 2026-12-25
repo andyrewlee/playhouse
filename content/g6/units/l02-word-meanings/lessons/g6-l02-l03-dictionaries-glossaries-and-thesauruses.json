@@ -84,67 +84,111 @@
     "screens": [
       {"type": "show", "say": "A dictionary entry tells you how to say a word, its part of speech and its meanings. Read every meaning, then choose the one that fits your sentence.", "show": {"text": "con·duct. 1. (KON-dukt) noun: the way a person behaves. 2. (kuhn-DUKT) verb: to lead or direct. 3. (kuhn-DUKT) verb: to let heat or electricity pass through. 4. (kuhn-DUKT) verb: to carry out or do."}},
       {
-        "type": "choose",
-        "say": "Copper wires conduct electricity from the power plant to your home. Which meaning of conduct fits?",
-        "options": [{"text": "the way a person behaves"}, {"text": "to lead or direct a group"}, {"text": "to let heat or electricity pass through"}],
-        "answer": 2,
-        "hints": ["What is doing the conducting in this sentence: a person or a wire?", "The electricity goes through the wires to your home. Which meaning is about something passing through?"],
-        "praise": "Yes. You tried each meaning in the sentence and chose the one that fits."
-      },
-      {
-        "type": "choose",
-        "say": "The principal praised the class for its excellent conduct on the field trip. How do you say conduct here?",
-        "options": [{"text": "KON-dukt, a noun"}, {"text": "kuhn-DUKT, a verb"}],
-        "answer": 0,
-        "hints": ["Is conduct here something the class does, or something the class has? Look at the word its in front of it.", "Excellent describes it, so it names a thing. Which pronunciation goes with the noun?"],
-        "praise": "Right. The noun has the stress on the first syllable: KON-dukt."
-      },
-      {
-        "type": "choose",
-        "say": "The scientist used a microscope to study a minute insect egg. How do you say minute here, and what does it mean?",
-        "options": [{"text": "MIN-it: sixty seconds"}, {"text": "my-NOOT: extremely small"}],
-        "answer": 1,
-        "hints": ["Minute describes the insect egg here. Is it a length of time or a size?", "You needed a microscope to see the egg. Which meaning fits something that tiny?"],
-        "praise": "Yes. The same spelling, a different word: my-NOOT, extremely small."
+        "type": "place",
+        "say": "Match each sentence to the meaning of conduct that fits.",
+        "items": [
+          {"text": "Copper wires conduct electricity."},
+          {"text": "Mr. Patel will conduct the choir."},
+          {"text": "Our class will conduct a survey."},
+          {"text": "The team was praised for its conduct."}
+        ],
+        "spots": [{"text": "the way a person behaves"}, {"text": "to carry out or do"}, {"text": "to let heat or electricity pass through"}, {"text": "to lead or direct"}],
+        "answer": [2, 3, 1, 0],
+        "layout": "column",
+        "hints": [
+          "In which sentence is conduct a thing instead of an action?",
+          "For the three actions, ask who or what is doing it: a wire, a leader or a class."
+        ]
       },
       {
         "type": "sort",
-        "say": "Which reference would you open first? Sort each question.",
+        "say": "Say each sentence aloud. Which syllable do you stress in the word in parentheses?",
+        "bins": [{"text": "First syllable"}, {"text": "Second syllable"}],
+        "items": [
+          {"text": "Let's record the song. (record)", "bin": 1},
+          {"text": "That object is heavy. (object)", "bin": 0},
+          {"text": "Her conduct was perfect. (conduct)", "bin": 0},
+          {"text": "I object to that plan. (object)", "bin": 1},
+          {"text": "He broke the school record. (record)", "bin": 0},
+          {"text": "They conduct tests. (conduct)", "bin": 1}
+        ],
+        "hints": [
+          "Is the word a thing or an action in each sentence?",
+          "Clap it both ways. Which clap pattern goes with most nouns?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The scientist used a microscope to study a minute insect egg. Which dictionary line fits?",
+        "options": [
+          {"text": "(MIN-it) noun: a unit of time equal to sixty seconds"},
+          {"text": "(MIN-it) noun: a short time"},
+          {"text": "(my-NOOT) adjective: extremely small"},
+          {"text": "(my-NOOT) verb: to make smaller"}
+        ],
+        "answer": 2,
+        "hints": [
+          "What does minute tell you about the egg? So what is its part of speech?",
+          "Why did the scientist need a microscope?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which reference would you open first?",
         "bins": [{"text": "Dictionary"}, {"text": "Glossary"}, {"text": "Thesaurus"}],
         "items": [
           {"text": "How do you say quinoa?", "bin": 0},
-          {"text": "Is record a noun or a verb in my sentence, and how is it said?", "bin": 0},
+          {"text": "What does this bold word mean in my science chapter?", "bin": 1},
+          {"text": "What is a more exact word than happy?", "bin": 2},
+          {"text": "Is record a noun or a verb here, and how do I say it?", "bin": 0},
           {"text": "What does era mean in this one history book?", "bin": 1},
-          {"text": "What does a bold word in my science chapter mean in that chapter?", "bin": 1},
-          {"text": "What is a stronger word than happy for my story?", "bin": 2},
-          {"text": "What other words could I use instead of said?", "bin": 2}
+          {"text": "What could I use instead of said?", "bin": 2}
         ],
-        "hints": ["A thesaurus gives other words with a similar meaning. Which questions ask for a different word?", "A glossary sits in one book and gives that book's meaning. Which questions are about one book?"],
-        "praise": "Great sorting. You know which tool does which job."
+        "hints": [
+          "Which questions ask for a different word with a close meaning?",
+          "Which questions are about the way one book uses a word?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Use the thesaurus notes. Sleep is ___ for your health; without it, your body cannot repair itself. Which word is most exact?",
-        "options": [{"text": "essential: absolutely needed"}, {"text": "prominent: well known"}, {"text": "major: bigger or more serious than others"}],
-        "answer": 0,
-        "hints": ["Read the part after the semicolon. What happens without sleep?", "Which word means you can't do without it?"],
-        "praise": "Right. You read the notes and chose the most exact synonym."
+        "say": "A thesaurus lists these for important: essential (absolutely needed), prominent (well known and easy to notice), major (bigger or more serious than others), crucial (deciding whether something succeeds or fails). The last question was ___; whoever got it right won the game. Which is most exact?",
+        "options": [{"text": "essential"}, {"text": "prominent"}, {"text": "major"}, {"text": "crucial"}],
+        "answer": 3,
+        "hints": [
+          "What did the last question do to the game?",
+          "Read each note in the sentence. Which one is about winning or losing?"
+        ]
       },
       {
         "type": "choose",
-        "say": "In a dictionary entry, what does the label adj. tell you?",
-        "options": [{"text": "The word is very old."}, {"text": "The word can be an adjective, a describing word."}, {"text": "The word has two spellings."}],
+        "say": "Kai wrote, \"The kitchen has a big table,\" and swapped big for a thesaurus word: \"The kitchen has a grown-up table.\" What should Kai have done first?",
+        "options": [
+          {"text": "Picked the longest word in the list."},
+          {"text": "Looked the new word up and read its meaning in the sentence."},
+          {"text": "Used the first word in the list."},
+          {"text": "Never used a thesaurus."}
+        ],
         "answer": 1,
-        "hints": ["The short labels n., v., adj. and adv. all name parts of speech.", "Which part of speech starts with the letters adj?"],
-        "praise": "Yes. The label tells the word's job, which helps you pick the right meaning."
+        "hints": [
+          "Grown-up can be close to big when you talk about a sister. Is it close when you talk about a table?",
+          "How can you find out whether a new word fits before you use it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A dictionary respells the verb conduct as kuhn-DUKT. Which syllable do you stress?",
-        "options": [{"text": "the first syllable, kuhn"}, {"text": "the second syllable, DUKT"}],
-        "answer": 1,
-        "hints": ["Respellings show the strong syllable in a special way. Look for the letters that are different.", "Capital letters mark the stress. Which syllable is in capitals?"],
-        "praise": "Right. Capitals show the stressed syllable."
+        "say": "A science book's glossary says a conductor is a material that lets heat or electricity pass through easily. Which are conductors in that sense? Choose every one.",
+        "options": [
+          {"text": "a copper pan"},
+          {"text": "the leader of an orchestra"},
+          {"text": "a wooden spoon"},
+          {"text": "an iron nail"},
+          {"text": "a person who checks train tickets"}
+        ],
+        "answer": [0, 3],
+        "hints": [
+          "Which choices are materials, or things made of one, and which are people?",
+          "Which handle would get hot fast: metal or wood?"
+        ]
       },
       {"type": "done", "say": "You found how to say a word, its job and its exact meaning!", "offscreen": "Look up one word from today's reading. Read the respelling aloud, name its part of speech, and pick the meaning that fits the sentence."}
     ]

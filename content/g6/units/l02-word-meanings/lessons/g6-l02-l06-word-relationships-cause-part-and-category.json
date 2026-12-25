@@ -83,74 +83,104 @@
     "screens": [
       {"type": "show", "say": "Words are related in different ways. Try a test sentence to find out how.", "show": {"text": "Cause and effect: A can cause B. Part and whole: A is part of B. Item and category: A is a kind of B."}},
       {
-        "type": "choose",
-        "say": "How are pollen and sneezing related?",
-        "options": [{"text": "cause and effect"}, {"text": "part and whole"}, {"text": "item and category"}],
-        "answer": 0,
-        "hints": ["Try the test sentences. Is sneezing a kind of pollen? Is pollen part of a sneeze?", "Try: Pollen can cause sneezing. Does that sentence make sense?"],
-        "praise": "Yes. Pollen can cause sneezing: cause and effect."
-      },
-      {
-        "type": "choose",
-        "say": "How are a lens and a camera related?",
-        "options": [{"text": "cause and effect"}, {"text": "part and whole"}, {"text": "item and category"}],
-        "answer": 1,
-        "hints": ["Is a lens a kind of camera? Does a lens make a camera happen?", "Try: A lens is part of a camera. Does that fit?"],
-        "praise": "Right. A lens is one piece of the whole camera."
-      },
-      {
         "type": "sort",
-        "say": "Sort each pair by how the words are related.",
-        "bins": [{"text": "Cause and effect"}, {"text": "Part and whole"}, {"text": "Item and category"}],
+        "say": "Which test sentence is true for each pair?",
+        "bins": [{"text": "A can cause B."}, {"text": "A is part of B."}, {"text": "A is a kind of B."}],
         "items": [
-          {"text": "flood and damage", "bin": 0},
-          {"text": "practice and improvement", "bin": 0},
-          {"text": "chapter and novel", "bin": 1},
-          {"text": "petal and flower", "bin": 1},
-          {"text": "falcon and bird", "bin": 2},
-          {"text": "trumpet and brass instrument", "bin": 2}
+          {"text": "pollen, sneezing", "bin": 0},
+          {"text": "petal, flower", "bin": 1},
+          {"text": "trumpet, brass instrument", "bin": 2},
+          {"text": "enamel, tooth", "bin": 1},
+          {"text": "molar, tooth", "bin": 2},
+          {"text": "practice, improvement", "bin": 0}
         ],
-        "hints": ["Say each test sentence with the pair: can cause, is part of, is a kind of.", "A falcon is not a piece of a bird. Which test sentence fits a falcon and a bird?"],
-        "praise": "Great sorting. Your test sentences did the work."
-      },
-      {
-        "type": "choose",
-        "say": "A molar is a kind of tooth. Enamel is the hard outer layer of a tooth. Which pair shows item and category?",
-        "options": [{"text": "enamel and tooth"}, {"text": "molar and tooth"}],
-        "answer": 1,
-        "hints": ["Item and category uses the test sentence is a kind of. Which word is a kind of tooth?", "Enamel is a layer that covers a tooth. Is that a kind of tooth, or part of one?"],
-        "praise": "Yes. A molar is a kind of tooth; enamel is part of a tooth."
-      },
-      {
-        "type": "order",
-        "say": "Build a category ladder. Put these in order from the most general to the most specific.",
-        "items": [{"text": "living thing"}, {"text": "animal"}, {"text": "bird"}, {"text": "bird of prey"}, {"text": "falcon"}],
-        "hints": ["Which word covers the most things of all? Start there.", "Each step down is a kind of the step above. A falcon is a kind of bird of prey."],
-        "praise": "Right. Each word is a kind of the one above it."
+        "hints": [
+          "Say all three test sentences with the pair. Which one sounds true?",
+          "Think of one tooth and a row of teeth. Which word is a layer of every tooth, and which is one of the row?"
+        ]
       },
       {
         "type": "choose",
         "say": "Page is to book as petal is to what?",
-        "options": [{"text": "bee"}, {"text": "flower"}, {"text": "garden"}],
-        "answer": 1,
-        "hints": ["First say how page and book are related, using a test sentence.", "A page is part of a book. A petal is part of what?"],
-        "praise": "Yes. Both pairs are part and whole."
+        "options": [{"text": "bee"}, {"text": "garden"}, {"text": "stem"}, {"text": "leaf"}, {"text": "flower"}],
+        "answer": 4,
+        "hints": [
+          "Say how a page and a book are related. Which test sentence did you use?",
+          "Put petal into that very same sentence. What does it need at the end?"
+        ]
       },
       {
         "type": "choose",
         "say": "Hurricane is to destruction as exercise is to what?",
-        "options": [{"text": "sneakers"}, {"text": "gym"}, {"text": "strength"}],
+        "options": [{"text": "sneakers"}, {"text": "gym"}, {"text": "strength"}, {"text": "jumping jacks"}, {"text": "sport"}],
         "answer": 2,
-        "hints": ["How is a hurricane related to destruction? Try the test sentences.", "A hurricane can cause destruction. What can exercise cause?"],
-        "praise": "Right. Both pairs are cause and effect."
+        "hints": [
+          "Which test sentence is true for a hurricane and destruction?",
+          "Which choice is something that exercise makes happen, and not a place, a tool or a kind of exercise?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Build a category ladder. Put the most general word first.",
+        "items": [
+          {"text": "living thing"},
+          {"text": "animal"},
+          {"text": "bird"},
+          {"text": "bird of prey"},
+          {"text": "falcon"},
+          {"text": "peregrine falcon"}
+        ],
+        "hints": [
+          "Which word covers the most things of all?",
+          "At each step ask: is this a kind of the one above it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "In some farming regions, a drought that lasts two years can cause famine. Using cause and effect, what is famine most likely?",
-        "options": [{"text": "a serious shortage of food"}, {"text": "too much rain"}, {"text": "a kind of crop"}],
+        "say": "In some farming regions, a drought that lasts two years can cause famine. What is famine most likely?",
+        "options": [
+          {"text": "a serious shortage of food"},
+          {"text": "too much rain"},
+          {"text": "a long time without rain"},
+          {"text": "a kind of farm"},
+          {"text": "a crop that needs little water"}
+        ],
         "answer": 0,
-        "hints": ["What happens to crops when there is no rain for two years?", "If crops fail on farms for two years, what would people run short of?"],
-        "praise": "Yes. You used the cause to understand the effect."
+        "hints": [
+          "Is famine the cause here, or the effect? What is the other word?",
+          "What happens to crops with no rain for two years? What would people run out of then?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which pairs are in the order cause, then effect? Choose every one.",
+        "options": [
+          {"text": "thunder, lightning"},
+          {"text": "flood, damage"},
+          {"text": "sneezing, pollen"},
+          {"text": "earthquake, tsunami"},
+          {"text": "sunburn, too much sun"}
+        ],
+        "answer": [1, 3],
+        "hints": [
+          "Say A can cause B with each pair, in the order it is written.",
+          "Which of the two things has to happen first?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Rosa finishes an analogy: Wheel is to bicycle as wing is to feather. What went wrong?",
+        "options": [
+          {"text": "Nothing. A wing has feathers."},
+          {"text": "A wheel is part of a bicycle, but a wing isn't part of a feather. It should be airplane or bird."},
+          {"text": "It should be a kind of wing, such as an eagle's."},
+          {"text": "Wheel and bicycle are cause and effect."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Say the test sentence for the first pair. Now say it with wing and feather.",
+          "Which one is the whole and which one is the part in each pair? Are they in the same order?"
+        ]
       },
       {"type": "done", "say": "You used word relationships to understand both words in a pair!", "offscreen": "At dinner, name something on the table and ask: what is it a kind of, what is it part of, and what can it cause?"}
     ]

@@ -81,68 +81,118 @@
       {"type": "show", "say": "Personification gives human actions or feelings to something that isn't human. Ask three questions: what is it about, what human action is it given, and what does it really mean here?", "show": {"text": "The wind whispered through the pines. What? the wind. Human action? whispered. Really? The wind made a soft, quiet rustling sound."}},
       {
         "type": "choose",
-        "say": "The old floorboards groaned under Grandpa's heavy boots. What does groaned really mean here?",
-        "options": [{"text": "made a low creaking sound"}, {"text": "complained out loud in words"}, {"text": "broke into pieces"}],
-        "answer": 0,
-        "hints": ["Floorboards can't talk. What sound do old boards make when someone steps on them?", "A groan is a low, long sound. Which choice is a sound old wood could really make?"],
-        "praise": "Yes. You turned the human action back into what really happened."
+        "say": "The old floorboards groaned under Grandpa's heavy boots. What really happened?",
+        "options": [
+          {"text": "The floorboards were in pain."},
+          {"text": "The boards broke into pieces."},
+          {"text": "Grandpa groaned because his boots were heavy."},
+          {"text": "The floor was completely silent."},
+          {"text": "The boards made a low creak as he stepped on them."}
+        ],
+        "answer": 4,
+        "hints": [
+          "What is the sentence about, and what human action is it given?",
+          "What sound do old boards make? How is it like a groan?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence uses personification?",
-        "options": [{"text": "The wind was as cold as ice."}, {"text": "The wind blew at forty miles an hour."}, {"text": "The wind tugged at my scarf and tried to steal it."}],
+        "say": "Which sentences use personification? Choose every one.",
+        "options": [
+          {"text": "The wind tugged at my scarf and tried to steal it."},
+          {"text": "The wind was as cold as ice."},
+          {"text": "The wind blew at forty miles an hour."},
+          {"text": "The fire swallowed the dry grass."},
+          {"text": "The wind broke a branch."}
+        ],
+        "answer": [0, 3],
+        "hints": [
+          "In which sentences does something that isn't human do what a person does?",
+          "Is blowing something wind really does? Is trying to steal?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A road crew worked all afternoon with no shade. Which sentence shows how the sun felt to them?",
+        "options": [
+          {"text": "The sun smiled down on the crew."},
+          {"text": "The sun tickled the crew's shoulders."},
+          {"text": "The sun glared down at the crew."},
+          {"text": "The sun peeked at the crew from behind a cloud."},
+          {"text": "The sun was a gold coin."}
+        ],
         "answer": 2,
-        "hints": ["Look for a non-human thing doing something only a person usually does.", "Being cold and blowing are things wind really does. Which sentence gives the wind a human action?"],
-        "praise": "Right. Trying to steal is a human action, given to the wind."
-      },
-      {
-        "type": "choose",
-        "say": "After two weeks of rain, the sun smiled down on our picnic. What does the personification show?",
-        "options": [{"text": "The sunshine felt warm and welcome."}, {"text": "The sun was dangerously hot."}, {"text": "The picnic was canceled."}],
-        "answer": 0,
-        "hints": ["When does a person smile at you? How does it make you feel?", "Think about the context: two weeks of rain, then sunshine. How would that feel?"],
-        "praise": "Yes. A smile makes the sunshine feel friendly and welcome."
-      },
-      {
-        "type": "choose",
-        "say": "The sun glared down on the road crew, who had no shade all afternoon. What does glared show here?",
-        "options": [{"text": "The sun felt gentle and friendly."}, {"text": "The sun felt harsh and punishing."}, {"text": "Clouds covered the sun."}],
-        "answer": 1,
-        "hints": ["How does a person look at you when they glare? Is it friendly?", "The crew had no shade all afternoon. How would the heat feel to them?"],
-        "praise": "Right. Same sun, different human action, a very different meaning and mood."
+        "hints": [
+          "Was the heat kind to them or hard on them?",
+          "Act out each action. Which face would you make at someone you want to punish?"
+        ]
       },
       {
         "type": "sort",
-        "say": "What kind of figure of speech is each one? Sort them.",
+        "say": "What kind of figure of speech is each one?",
         "bins": [{"text": "Personification"}, {"text": "Simile"}, {"text": "Metaphor"}, {"text": "Hyperbole"}],
         "items": [
-          {"text": "The alarm clock screamed at six in the morning.", "bin": 0},
-          {"text": "The stars winked at us from the dark sky.", "bin": 0},
+          {"text": "The alarm clock screamed at six.", "bin": 0},
           {"text": "The lake was as smooth as glass.", "bin": 1},
-          {"text": "Our dog ran like a racehorse across the yard.", "bin": 1},
-          {"text": "After the fire drill, the classroom was a zoo.", "bin": 2},
-          {"text": "My little brother is a night owl.", "bin": 2},
+          {"text": "After the drill, the classroom was a zoo.", "bin": 2},
           {"text": "My backpack weighs a ton.", "bin": 3},
-          {"text": "I've told you a million times.", "bin": 3}
+          {"text": "The stars winked at us.", "bin": 0},
+          {"text": "My brother is a night owl.", "bin": 2},
+          {"text": "I've told you a million times.", "bin": 3},
+          {"text": "Our dog ran like a racehorse.", "bin": 1}
         ],
-        "hints": ["A simile uses like or as. Personification gives a thing a human action. Find those first.", "Of the rest: is it saying one thing is another thing (metaphor), or is it a huge exaggeration (hyperbole)?"],
-        "praise": "Great sorting. You can name each figure of speech, not just spot it."
+        "hints": [
+          "Which ones use like or as? Which give a thing a human action?",
+          "Of the rest, which call one thing another thing? Which are giant exaggerations?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each river sentence to what it really means.",
+        "items": [
+          {"text": "The river had stopped talking."},
+          {"text": "The river roared."},
+          {"text": "The river crawled along."},
+          {"text": "The river sulked under gray clouds."}
+        ],
+        "spots": [{"text": "It moved very slowly."}, {"text": "It looked dull and gloomy."}, {"text": "It was loud and fast."}, {"text": "It froze, so there was no sound of water."}],
+        "answer": [3, 2, 0, 1],
+        "layout": "column",
+        "hints": [
+          "What does a person sound or look like when they do each action?",
+          "Which action has no sound at all? Which one is slow?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Read: Winter crept into the valley on silent feet. It breathed frost onto every window. What does crept on silent feet tell you about how winter arrived?",
-        "options": [{"text": "slowly and quietly, without anyone noticing"}, {"text": "all at once, with a loud blizzard"}, {"text": "for just one day"}],
+        "say": "Winter crept into the valley on silent feet. It breathed frost onto every window. How would the meaning change if winter stomped into the valley?",
+        "options": [
+          {"text": "It would mean winter came suddenly and hard."},
+          {"text": "It would mean winter came slowly."},
+          {"text": "It would mean winter had real feet."},
+          {"text": "It would mean winter ended early."},
+          {"text": "It wouldn't change, because both are personification."}
+        ],
         "answer": 0,
-        "hints": ["How does a person move when they creep on silent feet?", "If winter moves like that, would people hear it coming?"],
-        "praise": "Yes. Winter came slowly and quietly, like someone sneaking in."
+        "hints": [
+          "Creep across the room, then stomp. What would someone in the next room notice?",
+          "So what does each action say about how the cold arrived?"
+        ]
       },
       {
         "type": "choose",
-        "say": "By morning the river had stopped talking; it lay frozen and still under the gray sky. What does stopped talking mean here?",
-        "options": [{"text": "People stopped talking about the river."}, {"text": "The river froze, so its rushing water made no more sound."}, {"text": "The river dried up because of summer heat."}],
-        "answer": 1,
-        "hints": ["A river can't talk. What sound does a river really make?", "The next words say it lay frozen and still. What happens to the sound of the water?"],
-        "praise": "Right. You used the rest of the sentence to interpret the figure."
+        "say": "Noor's teacher asks, \"What does 'Opportunity knocked' mean?\" Noor says, \"It's personification, because knocking is a human action.\" What is missing?",
+        "options": [
+          {"text": "The name of the figure of speech."},
+          {"text": "Who was at the door."},
+          {"text": "A word such as like or as."},
+          {"text": "What it really means: a good chance came along."}
+        ],
+        "answer": 3,
+        "hints": [
+          "There are three questions to ask about every personification. Which two did Noor answer?",
+          "What would the sentence say in plain words?"
+        ]
       },
       {"type": "done", "say": "You interpreted personification and other figures of speech in context!", "offscreen": "Look out the window together. Your child describes the weather with personification, then says what it really means."}
     ]

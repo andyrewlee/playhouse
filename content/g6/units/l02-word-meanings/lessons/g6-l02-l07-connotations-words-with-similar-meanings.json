@@ -83,65 +83,114 @@
       {"type": "show", "say": "Words can share a denotation, a dictionary meaning, and still carry different connotations, or feelings. Thrifty is a compliment. Stingy is not.", "show": {"text": "Not spending much: stingy, scrimping, economical, unwasteful, thrifty. Same basic meaning, different feelings."}},
       {
         "type": "choose",
-        "say": "Stingy and thrifty have similar denotations. What basic meaning do they share?",
-        "options": [{"text": "spending little money"}, {"text": "being very rich"}, {"text": "giving lots of gifts"}],
-        "answer": 0,
-        "hints": ["Forget the feelings for a moment. What do a stingy person and a thrifty person both do with money?", "Both of them hold on to their money. Which choice matches that?"],
-        "praise": "Yes. That shared meaning is the denotation."
-      },
-      {
-        "type": "choose",
-        "say": "Which word for careful with money gives the most positive feeling?",
-        "options": [{"text": "stingy"}, {"text": "thrifty"}, {"text": "cheap"}],
-        "answer": 1,
-        "hints": ["Which of these would you like someone to call you?", "Stingy and cheap sound like you won't share. Which word sounds wise instead?"],
-        "praise": "Right. Thrifty is a compliment; stingy and cheap are not."
+        "say": "Chuckle, giggle and cackle share a denotation. What is it?",
+        "options": [
+          {"text": "to be mean"},
+          {"text": "to be happy all day"},
+          {"text": "to make a joke"},
+          {"text": "to laugh"},
+          {"text": "to whisper"}
+        ],
+        "answer": 3,
+        "hints": [
+          "Forget the feelings. What do all three words say a person is doing?",
+          "Which choice is true of all three, even the one a villain does?"
+        ]
       },
       {
         "type": "order",
-        "say": "These words all name something you notice with your nose. Put them in order from most unpleasant to most pleasant.",
-        "items": [{"text": "stench"}, {"text": "smell"}, {"text": "aroma"}],
-        "hints": ["Which one would you use for a garbage truck on a hot day?", "Which one would you use for fresh bread? Put the plain word in the middle."],
-        "praise": "Yes. Stench is negative, smell is neutral, and aroma is positive."
+        "say": "These words describe someone who doesn't spend much. Order them from most negative to most positive.",
+        "items": [
+          {"text": "stingy"},
+          {"text": "economical"},
+          {"text": "thrifty"}
+        ],
+        "hints": [
+          "Which one would hurt your feelings if someone said it about you?",
+          "Which one sounds like a compliment? Which is plain enough for a car ad?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Each pair has a similar meaning. Sort each word by its feeling.",
-        "bins": [{"text": "Positive"}, {"text": "Negative"}],
+        "say": "Sort each word by its feeling.",
+        "bins": [{"text": "Positive"}, {"text": "Neutral"}, {"text": "Negative"}],
         "items": [
-          {"text": "inquisitive", "bin": 0},
-          {"text": "nosy", "bin": 1},
-          {"text": "determined", "bin": 0},
-          {"text": "stubborn", "bin": 1},
+          {"text": "aroma", "bin": 0},
+          {"text": "smell", "bin": 1},
+          {"text": "stench", "bin": 2},
+          {"text": "mob", "bin": 2},
+          {"text": "group", "bin": 1},
           {"text": "confident", "bin": 0},
-          {"text": "arrogant", "bin": 1}
+          {"text": "arrogant", "bin": 2},
+          {"text": "young", "bin": 1}
         ],
-        "hints": ["Match the pairs first: inquisitive and nosy, determined and stubborn, confident and arrogant.", "In each pair, which word would a teacher use to praise someone?"],
-        "praise": "Great sorting. You heard the feeling under each word."
+        "hints": [
+          "What does each set share: something you smell, a lot of people, being sure of yourself?",
+          "Which word in each set would you choose to praise, and which to complain?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Ms. Lee wants to praise a student who kept asking smart questions in science class. Which word should she use?",
-        "options": [{"text": "nosy"}, {"text": "pushy"}, {"text": "inquisitive"}],
-        "answer": 2,
-        "hints": ["She wants to praise the student. Which words would feel like a complaint?", "Nosy and pushy sound annoying. Which word means eager to learn, in a good way?"],
-        "praise": "Right. The purpose, praise, decided the word."
-      },
-      {
-        "type": "choose",
-        "say": "Two ads describe the same small apartment. Which one is trying to get you to rent it?",
-        "options": [{"text": "A cramped apartment with a tiny kitchen."}, {"text": "A cozy apartment with a compact kitchen."}],
+        "say": "Marisol writes a thank-you note to her swim coach. Which sentence says what she means and keeps the facts?",
+        "options": [
+          {"text": "Your practices were demanding and harsh."},
+          {"text": "Your practices were challenging and made me stronger."},
+          {"text": "Your practices were easy and short."},
+          {"text": "Your practices were bossy but fine."}
+        ],
         "answer": 1,
-        "hints": ["Both ads say the apartment is small. Which words make small sound nice?", "Cramped sounds uncomfortable. How does cozy sound?"],
-        "praise": "Yes. Same facts, warmer words. That's connotation at work."
+        "hints": [
+          "What is the purpose of the note?",
+          "Which choices change the feeling, and which one changes the facts?"
+        ]
       },
       {
         "type": "choose",
-        "say": "One news story calls the people outside city hall a mob. Another calls them a crowd. What does the word mob suggest?",
-        "options": [{"text": "The people were wild and maybe dangerous."}, {"text": "The people were calm and friendly."}, {"text": "Exactly how many people were there."}],
+        "say": "An ad must stay true but sound good. The facts: a small, old apartment on a noisy street. Which ad follows the rule?",
+        "options": [
+          {"text": "A cozy, historic apartment on a lively street."},
+          {"text": "A cramped, worn-out apartment on a loud street."},
+          {"text": "A cozy, brand-new apartment on a quiet street."},
+          {"text": "A huge apartment with lots of charm."}
+        ],
         "answer": 0,
-        "hints": ["Crowd just means a lot of people. What extra feeling does mob add?", "Would you feel safe walking past a mob? What does that tell you about the word?"],
-        "praise": "Right. Mob carries a negative feeling that crowd doesn't, so readers should notice the word choice."
+        "hints": [
+          "Check the facts first. Which ads say something that isn't true?",
+          "Of the ones that are true, which would make you want to visit?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "One headline says, \"Mob gathers outside city hall.\" Another says, \"Crowd gathers outside city hall.\" What is the difference?",
+        "options": [
+          {"text": "The first says there were more people."},
+          {"text": "The second says the people were happy."},
+          {"text": "They describe two different days."},
+          {"text": "There is no difference, because the words are synonyms."},
+          {"text": "The first makes the people sound dangerous; the second just says there were many."}
+        ],
+        "answer": 4,
+        "hints": [
+          "What do mob and crowd both say about the number of people?",
+          "Which one would make you cross the street? Is that a fact, or a feeling from the word?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each loaded word to the plain word with the same denotation.",
+        "items": [
+          {"text": "nosy"},
+          {"text": "cramped"},
+          {"text": "scrawny"},
+          {"text": "miserly"}
+        ],
+        "spots": [{"text": "thin"}, {"text": "small"}, {"text": "careful with money"}, {"text": "interested in others"}],
+        "answer": [3, 1, 0, 2],
+        "layout": "column",
+        "hints": [
+          "Say what each word means without the feeling.",
+          "Which word is about a body, which about a room, and which about spending?"
+        ]
       },
       {"type": "done", "say": "You heard the feelings inside words and chose the exact one you meant!", "offscreen": "Find one ad or product label at home. Circle two words chosen for their positive feelings, and think of a plain or negative word with the same meaning."}
     ]

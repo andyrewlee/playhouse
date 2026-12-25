@@ -81,66 +81,114 @@
       {"type": "show", "say": "Context clues can be anywhere: in the same sentence, in the next sentence, or in the word's job. Ask what the whole passage is saying, and what job the word is doing.", "show": {"text": "Overall meaning: what is the whole sentence or paragraph saying? Function: is the word naming, acting or describing?"}},
       {
         "type": "choose",
-        "say": "Mrs. Ortiz's garden had been parched all August. The soil cracked, the leaves curled, and the tomatoes shriveled on the vine. When rain finally came, the plants seemed to sigh with relief. What does parched mean?",
-        "options": [{"text": "very dry"}, {"text": "flooded"}, {"text": "shady and cool"}],
-        "answer": 0,
-        "hints": ["The clue isn't in the first sentence. Read the second one. What happened to the soil and the leaves?", "Cracked soil, curled leaves, and relief when it finally rained. What had the garden been missing?"],
-        "praise": "Yes. You used the whole paragraph, not just one sentence."
+        "say": "Mrs. Ortiz's garden had been parched all August. The soil cracked, the leaves curled, and the tomatoes shriveled on the vine. When rain finally came, the plants seemed to sigh with relief. Which words are clues to parched? Choose every one.",
+        "options": [
+          {"text": "all August"},
+          {"text": "The soil cracked"},
+          {"text": "the leaves curled"},
+          {"text": "Mrs. Ortiz's garden"},
+          {"text": "When rain finally came"}
+        ],
+        "answer": [1, 2, 4],
+        "hints": [
+          "What is the whole paragraph mostly saying about this garden?",
+          "Which details would still be true of a healthy garden? Those can't be clues."
+        ]
       },
       {
         "type": "choose",
-        "say": "The tired hikers trudged up the muddy hill. What job does trudged do in this sentence?",
-        "options": [{"text": "It names a thing."}, {"text": "It shows what the hikers did."}, {"text": "It describes the hill."}],
+        "say": "At first the new student seemed aloof. She sat alone at lunch, didn't answer when people said hello, and kept her eyes on her book. Later we learned she was just nervous and missed her old school. What does aloof mean?",
+        "options": [
+          {"text": "nervous and worried"},
+          {"text": "cool and distant"},
+          {"text": "missing an old home"},
+          {"text": "fond of reading"},
+          {"text": "mean and rude"}
+        ],
         "answer": 1,
-        "hints": ["Who is the sentence about? Now find the word that tells what they did.", "Trudged comes right after the hikers and ends in -ed, like walked. What kind of word is that?"],
-        "praise": "Right. Trudged is a verb: a slow, heavy kind of walking."
+        "hints": [
+          "How would she look to someone who said hello and got no answer?",
+          "Does the last sentence tell what aloof means, or does it tell why she acted that way?"
+        ]
       },
       {
         "type": "sort",
-        "say": "These made-up words have no meaning, but their position shows their job. Sort each one.",
+        "say": "These made-up words have no meaning, but their place shows their job. Sort each one.",
         "bins": [{"text": "Names a thing (noun)"}, {"text": "Shows an action (verb)"}, {"text": "Describes a noun (adjective)"}],
         "items": [
           {"text": "glimp: The glimp rolled under the couch.", "bin": 0},
-          {"text": "vorp: A tiny vorp sat on the windowsill.", "bin": 0},
-          {"text": "splonk: My brother will splonk the dishes after dinner.", "bin": 1},
-          {"text": "flurch: Please don't flurch the paint before it dries.", "bin": 1},
-          {"text": "drindy: We tiptoed across the drindy floor.", "bin": 2},
-          {"text": "quirble: The quirble kitten hid behind the curtain.", "bin": 2}
+          {"text": "splonk: My brother will splonk the dishes.", "bin": 1},
+          {"text": "quirble: The quirble kitten hid.", "bin": 2},
+          {"text": "vorp: A tiny vorp flurched away.", "bin": 0},
+          {"text": "flurched: A tiny vorp flurched away.", "bin": 1},
+          {"text": "drindy: We crossed the drindy floor.", "bin": 2}
         ],
-        "hints": ["Look at the word just before the made-up word. After the or a, a word often names a thing. After will or don't, it is usually an action.", "If the made-up word sits between the and a real thing, like floor or kitten, it is describing that thing."],
-        "praise": "Great sorting. You read a word's job from where it sits."
+        "hints": [
+          "Which word tells what somebody did or will do?",
+          "Does the made-up word sit right before a real thing, such as a kitten? What job do words in that spot do?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Water poured through a crack in the old rowboat, so the crew had to bail fast to keep it from sinking. What does bail mean here?",
-        "options": [{"text": "money paid so someone can leave jail before a trial"}, {"text": "scoop water out with a bucket or can"}, {"text": "give up on a plan at the last minute"}],
-        "answer": 1,
-        "hints": ["All three are real meanings of bail. What is the problem in this sentence?", "Water is coming into the boat and they want it not to sink. Which meaning solves that problem?"],
-        "praise": "Yes. The situation picks the meaning of a word that has several."
-      },
-      {
-        "type": "choose",
-        "say": "At first the new student seemed aloof. She sat alone at lunch, didn't answer when people said hello, and kept her eyes on her book. Later we learned she was just nervous and missed her old school. What did aloof seem to mean?",
-        "options": [{"text": "cool and distant, keeping away from others"}, {"text": "loud and full of jokes"}, {"text": "sick and tired"}],
-        "answer": 0,
-        "hints": ["Read the second sentence. What did the student do at lunch and when people said hello?", "Sitting alone and not answering hello. How would that look to the other students?"],
-        "praise": "Right. The paragraph's examples showed what aloof looks like."
-      },
-      {
-        "type": "choose",
-        "say": "Eight hours of sleep can bolster your memory before a big test. Which clue best shows that bolster is a verb?",
-        "options": [{"text": "It ends in -er, like teacher."}, {"text": "It comes right after can and tells what sleep does."}, {"text": "It is near the start of the sentence."}],
-        "answer": 1,
-        "hints": ["Ask what the sleep does. Which word answers that?", "Words after can, will and should are usually actions. Does that fit bolster?"],
-        "praise": "Yes. Its position after can shows it is an action. Bolster means to make stronger."
-      },
-      {
-        "type": "choose",
-        "say": "Our class decided to table the plan for a class pet until after the winter break. What does table mean here?",
-        "options": [{"text": "a piece of furniture with legs"}, {"text": "a chart of numbers in rows and columns"}, {"text": "put off talking about something until later"}],
+        "say": "Eight hours of sleep can bolster your memory before a big test. Which meaning has the right job and fits the sentence?",
+        "options": [
+          {"text": "a long pillow"},
+          {"text": "stronger and better"},
+          {"text": "to make stronger"},
+          {"text": "to tire out"},
+          {"text": "a good night's rest"}
+        ],
         "answer": 2,
-        "hints": ["Here table comes after to. Is it naming a thing or showing an action?", "The class waited until after the break. Which meaning is an action that fits that?"],
-        "praise": "Right. Its job as a verb ruled out the noun meanings."
+        "hints": [
+          "What word comes right before bolster? What kind of word can follow it?",
+          "Two of the choices are actions. Would sleep help your memory or hurt it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Water poured through a crack in the old rowboat, so the crew had to bail fast. In which sentence does bail have the same meaning?",
+        "options": [
+          {"text": "We used a bucket to bail out the flooded basement."},
+          {"text": "The judge set bail at five hundred dollars."},
+          {"text": "Our friends bailed on the picnic at the last minute."},
+          {"text": "The pilot had to bail out of the burning plane."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What is the crew trying to get rid of? How do they do it?",
+          "Act out bail in each sentence. Which one moves your arms the same way?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Our class decided to table the plan for a class pet until after the winter break. What did the class do?",
+        "options": [
+          {"text": "They put the plan on a piece of furniture."},
+          {"text": "They made a chart of the plan."},
+          {"text": "They voted against the plan."},
+          {"text": "They put off the plan until later."},
+          {"text": "They agreed to the plan right away."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Table comes after to. Is it a thing here, or an action?",
+          "Which words tell you when they will talk about the pet? Is the answer yes, no or not yet?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Lee read: \"The museum guard was vigilant all night. She walked every hallway each hour and checked every lock twice.\" Lee says vigilant means tired, because it was night. What went wrong?",
+        "options": [
+          {"text": "Lee used one detail and skipped the next sentence, which shows how the guard acted."},
+          {"text": "Lee should have picked a noun."},
+          {"text": "Lee read too many sentences."},
+          {"text": "Nothing. Anyone who works all night is vigilant."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Put tired in place of vigilant. Does the second sentence fit a tired guard?",
+          "Where are the best clues here: in the first sentence or in the next one?"
+        ]
       },
       {"type": "done", "say": "You used whole paragraphs and word jobs to unlock new words!", "offscreen": "In your next read-aloud, stop at one new word. Your child reads the sentence before and after, says what job the word does, and gives a meaning."}
     ]

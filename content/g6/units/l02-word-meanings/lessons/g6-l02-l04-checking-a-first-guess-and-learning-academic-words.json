@@ -84,64 +84,110 @@
       {
         "type": "order",
         "say": "Put the steps for checking a first guess in order.",
-        "items": [{"text": "Make a first guess from clues."}, {"text": "Put the guess in the sentence and reread."}, {"text": "Try the guess where the word is used again."}, {"text": "Look the word up and compare."}, {"text": "Keep your meaning, or change it."}],
-        "hints": ["You can't check a guess until you have one. What comes first?", "Check in the text before you go to a reference. The last step is deciding."],
-        "praise": "Right. Guess, test it in the text, look it up, then decide."
+        "items": [
+          {"text": "Make a first guess from clues."},
+          {"text": "Put the guess in the sentence and reread."},
+          {"text": "Try the guess where the word is used again."},
+          {"text": "Look the word up and compare."},
+          {"text": "Keep your meaning, or change it."}
+        ],
+        "hints": [
+          "You can't check a guess until you have one. What comes first?",
+          "Do you check in the text before or after you open the dictionary? What is the last thing you decide?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Ty guessed that epidemic means any illness. Then Ty read on: Thousands of Londoners died in the outbreaks of 1832, 1849 and 1854. Which meaning fits better?",
-        "options": [{"text": "a disease that spreads quickly to many people at the same time"}, {"text": "a cold that one person catches"}, {"text": "a medicine for a disease"}],
+        "say": "Ty guesses that epidemic means any illness. The passage says: Thousands of Londoners died in the outbreaks of 1832, 1849 and 1854. How should Ty change the guess?",
+        "options": [
+          {"text": "Keep it. An epidemic is any illness."},
+          {"text": "a disease that only doctors get"},
+          {"text": "a year when something bad happens"},
+          {"text": "a medicine that stops a disease"},
+          {"text": "a disease that spreads quickly to many people at once"}
+        ],
+        "answer": 4,
+        "hints": [
+          "Would one person with a cold be an epidemic? What is missing from the guess?",
+          "How many people were sick in each outbreak?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Nia guesses that contaminated means cleaned. Which words in this sentence show that the guess is wrong? Snow suspected that cholera spread through water contaminated with waste from people who were already sick.",
+        "options": [
+          {"text": "with waste from people who were already sick"},
+          {"text": "Snow suspected"},
+          {"text": "cholera spread through water"},
+          {"text": "that"}
+        ],
         "answer": 0,
-        "hints": ["How many people died in each outbreak: one, or thousands?", "Any illness is too small a meaning. Which choice includes many people at once?"],
-        "praise": "Yes. You checked the guess against the text and made it more exact."
-      },
-      {
-        "type": "choose",
-        "say": "Nia guessed that contaminated means cleaned. Check it: Snow suspected that cholera spread through water contaminated with waste from people who were already sick. Does the guess fit?",
-        "options": [{"text": "Yes. Cleaned water makes sense here."}, {"text": "No. Water with waste in it has been made dirty, not cleaned."}],
-        "answer": 1,
-        "hints": ["Put cleaned in the sentence and read it again. What is in the water?", "Would waste from sick people make water cleaner or dirtier?"],
-        "praise": "Right. The guess failed the test, so you changed it."
-      },
-      {
-        "type": "choose",
-        "say": "Snow went door to door and marked every death on a map. The deaths clustered around one water pump. What does clustered mean?",
-        "options": [{"text": "spread out evenly over the city"}, {"text": "gathered close together in a group"}, {"text": "stopped completely"}],
-        "answer": 1,
-        "hints": ["Where were the deaths on the map: everywhere, or near one place?", "Think of a cluster of grapes. How are grapes in a bunch arranged?"],
-        "praise": "Yes. And a cluster of grapes is a second use that checks it."
+        "hints": [
+          "Put cleaned in the sentence and read it aloud. Where does it stop making sense?",
+          "What was in the water? Would you clean something with that?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Some academic words are useful in many subjects. Others belong mostly to one subject. Sort them.",
-        "bins": [{"text": "Useful in many subjects"}, {"text": "Mostly science and health"}],
+        "say": "Each guess was tested in the passage. Does it pass?",
+        "bins": [{"text": "Passes the test"}, {"text": "Fails the test"}],
         "items": [
-          {"text": "evidence", "bin": 0},
-          {"text": "conclusion", "bin": 0},
-          {"text": "persuade", "bin": 0},
-          {"text": "cholera", "bin": 1},
-          {"text": "sanitation", "bin": 1},
-          {"text": "bacterium", "bin": 1}
+          {"text": "clustered: gathered close together. The deaths clustered around one pump.", "bin": 0},
+          {"text": "intercepted: sped up. The sewers intercepted the waste before it reached the river.", "bin": 1},
+          {"text": "persuaded: talked someone into it. Snow persuaded officials to remove the handle.", "bin": 0},
+          {"text": "sanitation: a medicine. Sanitation is the safe removal of human waste.", "bin": 1},
+          {"text": "conclusion: an idea reached by thinking. Scientists later accepted Snow's conclusion.", "bin": 0}
         ],
-        "hints": ["Could you use the word in a history report, a book review and a science lab?", "Cholera is a disease. Which other words are about germs, waste and health?"],
-        "praise": "Great sorting. Both kinds of words are worth collecting."
+        "hints": [
+          "Read each sentence with the guess in place of the word. Does it still make sense?",
+          "If the waste was sped up, would it reach the river or not?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence uses hypothesis correctly?",
-        "options": [{"text": "My hypothesis is that bean plants grow taller in sunlight, so I will test it with two pots."}, {"text": "The hypothesis of the book is the town where the story takes place."}, {"text": "We swept the hypothesis before the guests arrived."}],
-        "answer": 0,
-        "hints": ["A hypothesis is an idea. Which sentence treats it as an idea?", "Snow's hypothesis was something he could test. Which sentence has a test?"],
-        "praise": "Right. A hypothesis is an idea that can be tested."
+        "say": "Which sentences use the word correctly? Choose every one.",
+        "options": [
+          {"text": "My hypothesis is that beans grow taller in sunlight, so I will test two pots."},
+          {"text": "The crumbs on the couch are evidence that someone ate the cookies."},
+          {"text": "We swept up the hypothesis after dinner."},
+          {"text": "The evidence of the book is a small town."}
+        ],
+        "answer": [0, 1],
+        "hints": [
+          "Put the checked meaning in each sentence: an idea that can be tested, or facts that show something is true.",
+          "Can you sweep up an idea? Can a town be a set of facts?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Infrastructure means the basic systems a city depends on, often hidden. Which is part of a city's infrastructure?",
-        "options": [{"text": "a painting in the art museum"}, {"text": "a favorite song on the radio"}, {"text": "the water pipes under the streets"}],
-        "answer": 2,
-        "hints": ["Which one is a system the whole city needs to work every day?", "Bazalgette's sewers were infrastructure. Which choice is most like sewers?"],
-        "praise": "Yes. Pipes, tunnels, roads and power lines are infrastructure."
+        "say": "John Snow thought contaminated water spread cholera. Most doctors blamed bad air. Which fact was the best evidence for Snow?",
+        "options": [
+          {"text": "The river smelled terrible in the summer."},
+          {"text": "Brewery workers near the pump drank well water and mostly stayed healthy."},
+          {"text": "Lawmakers hung curtains soaked in chemicals."},
+          {"text": "Cholera made many people very sick."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Did the brewery workers breathe the same air as their neighbors?",
+          "Which fact would be hard to explain if bad air were the cause?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Infrastructure means the basic systems a city depends on. Which are infrastructure? Choose every one.",
+        "options": [
+          {"text": "water pipes under the street"},
+          {"text": "a painting in a museum"},
+          {"text": "a highway bridge"},
+          {"text": "power lines"},
+          {"text": "a song on the radio"}
+        ],
+        "answer": [0, 2, 3],
+        "hints": [
+          "Which ones would leave the city stuck if they stopped working for a week?",
+          "Bazalgette's sewers are one example. Which choices are systems like that?"
+        ]
       },
       {"type": "done", "say": "You checked your guesses and learned new academic words!", "offscreen": "Add two words to your word log this week from your own reading: your first guess, how you checked it, and a sentence of your own."}
     ]
