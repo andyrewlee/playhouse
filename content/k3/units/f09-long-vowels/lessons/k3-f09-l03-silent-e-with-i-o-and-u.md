@@ -31,13 +31,13 @@ Five minutes. Put one ice cube in a small bowl in the freezer. Pull the letter t
 
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them.*
 
-### Step 1. Review sounds: which one doesn't belong? (2 min)
+### Step 1. Review sounds: is an e hiding under my thumb? (2 min)
 
-**Do:** Lay out four cards: cape, tape, made, cap. Your child reads them. Then ask which one doesn't belong.
+**Do:** Hold up four cards one at a time: cape, cap, tape, made. Keep your thumb over the e, or just after the p on cap. Say the word. Your child says whether an e is hiding, then you lift your thumb and they read the word.
 
-> **Say:** “One of these is the odd one out. Which one, and why? There's more than one good answer.”
+> **Say:** “This word says cape. You can only see c, a, p. Is a quiet e hiding under my thumb? How do you know?”
 
-**Your child says or does:** "Cap, it has no e." Or "Made, it doesn't end in p." Both are right; ask for a second reason. If they read cape as "cap", point to the e: "What does this quiet e do?"
+**Your child says or does:** "Yes! The a says its name." On cap they may say yes again. Say it with a fist: "Cap. Sound or name?" Then lift your thumb: nothing there.
 
 ### Step 2. New today: a real cube (4 min)
 

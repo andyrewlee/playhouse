@@ -171,7 +171,7 @@
           {"text": "pine", "bin": 1}
         ],
         "hints": [
-          "Is there a silent e at the end?",
+          "Which finger fits: a letter after the vowel, vowel last, or quiet e?",
           "Say the word: does the vowel say its name?"
         ]
       },
@@ -188,7 +188,7 @@
           {"text": "hen", "bin": 0}
         ],
         "hints": [
-          "Is there a silent e at the end?",
+          "Which finger fits: a letter after the vowel, vowel last, or quiet e?",
           "Say the word: does the vowel say its name?"
         ]
       },
@@ -205,7 +205,7 @@
           {"text": "cute", "bin": 1}
         ],
         "hints": [
-          "Is there a silent e at the end?",
+          "Which finger fits: a letter after the vowel, vowel last, or quiet e?",
           "Say the word: does the vowel say its name?"
         ]
       },
@@ -260,7 +260,7 @@
         "options": [{"picture": "hop"}, {"picture": "home"}, {"picture": "mop"}],
         "answer": 0,
         "hints": [
-          "What sound does the first letter make?",
+          "Is there a silent e at the end?",
           "Start at the first letter and slide the sounds together."
         ]
       },

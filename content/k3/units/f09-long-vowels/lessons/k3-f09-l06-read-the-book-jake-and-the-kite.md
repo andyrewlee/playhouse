@@ -33,17 +33,17 @@ Ten minutes. Print, fold and staple this unit's mini-book (Jake and the Kite) an
 
 ### Step 1. Review sounds: stepping stones to the lake (3 min)
 
-**Do:** Lay the 17 cards in a winding path that ends at the blue towel. Before your child starts, ask for a guess and write it on the sticky note. They step on each card and read it to cross.
+**Do:** Lay the 17 cards in a winding path that ends at the blue towel. Your child steps on each card and reads it to get to the lake. If a stone is slow, read it together, then they read it alone and step on.
 
-> **Say:** “Jake the fox is going to the lake with a new kite, and you're going with him. How many of these stones do you think you can read without help? Guess, and I'll write it down.”
+> **Say:** “Jake the fox is going to the lake with a new kite, and you're going with him. Read each stone to step on it. If one wobbles, I'll hold your hand.”
 
-**Your child says or does:** A guess, then they read. The classic mix-up is came read as "come". Point to the a and the e: "Is this the heart word come? Look at the vowel."
+**Your child says or does:** They read and step. The classic mix-up is came read as "come". Point to the a and the e: "Is this the heart word come? Look at the vowel."
 
-*Tip:* Count the stones your child read alone and compare with their guess at the lake. Most children beat their own guess.
+*Tip:* Pick up the wobbly stones on your way and lay them down again last, close to the lake.
 
 ### Step 2. New today: who's in this book? (2 min)
 
-**Do:** Show the cover. Read the title together, pointing under each word. Remind your child of the red kite lying by the fox at the end of The Fox and the Hen. Write their prediction on the back of the sticky note.
+**Do:** Show the cover. Read the title together, pointing under each word. Remind your child of the red kite lying by the fox at the end of The Fox and the Hen. Write their prediction on the sticky note.
 
 > **Say:** “The fox has a name now: Jake! What do Jake and kite both have? Silent e. What do you think will happen to Jake's kite? I'll write it down, and we'll check.”
 
