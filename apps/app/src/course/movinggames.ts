@@ -9,6 +9,7 @@ import {
 	SKILL_GAMES,
 	WORD_GAMES,
 	type CourseLesson,
+	type CourseUnit,
 	type PlaySpec,
 	type UnitWord,
 } from "@playhouse/curriculum"
@@ -40,26 +41,74 @@ function allGames(lesson: CourseLesson): MovingGame[] {
 				]
 			: [],
 	)
-	const ready = PLAY_STYLES.map(({ id, about, spec }) => ({
-		id,
-		about,
-		own: false,
-		spec: { ...spec, ask: { from: "lesson" as const, lesson: lesson.id } },
-	}))
-	const skill = SKILL_GAMES.filter(({ codes }) =>
-		lesson.standards.some((s) => codes.some((code) => s === code || s.startsWith(`${code}.`))),
-	)
-	const words = wordsBy(lesson).length < FEWEST_WORDS ? [] : WORD_GAMES
-	const made = [...skill, ...words].map(({ id, about, spec }) => ({
-		id,
-		about,
-		own: false,
-		spec: ofLesson(spec, lesson) as PlaySpec,
-	}))
-	return [...own, ...made, ...(hasQuestions(lesson) ? ready : [])]
+	const made = (ids: readonly Ready[]): MovingGame[] =>
+		ids.map(({ id, about, spec }) => ({
+			id,
+			about,
+			own: false,
+			spec: ofLesson(spec, lesson) as PlaySpec,
+		}))
+	return [
+		...own,
+		...made([...skillGames(lesson), ...wordGames(lesson)]),
+		...(hasQuestions(lesson) ? made(STYLES) : []),
+	]
 }
 
-export const movingGames = allGames
+type Ready = Pick<MovingGame, "id" | "about" | "spec">
+
+const STYLES: readonly Ready[] = PLAY_STYLES.map(({ id, about, spec }) => ({
+	id,
+	about,
+	spec: { ...spec, ask: { from: "lesson" } },
+}))
+
+const skillGames = (lesson: CourseLesson): readonly Ready[] =>
+	SKILL_GAMES.filter(({ codes }) =>
+		lesson.standards.some((s) => codes.some((code) => s === code || s.startsWith(`${code}.`))),
+	)
+
+const wordGames = (lesson: CourseLesson): readonly Ready[] =>
+	wordsBy(lesson).length < FEWEST_WORDS ? [] : WORD_GAMES
+
+/** `list` starting `by` places on, and round to its start. */
+const turned = <T>(list: readonly T[], by: number): readonly T[] =>
+	list.map((_, i) => list[(i + by) % list.length]!)
+
+/**
+ * The order a unit's lessons offer the ready games in, by id. Lessons of one unit share their skills, so
+ * without this the same game would come first in all of them: each is led by the one that has led the
+ * unit least, and has one of the word games, in turn. After it come the skill's own, the words, and the
+ * styles from a new place each time.
+ */
+function turnsOf(unit: CourseUnit): ReadonlyMap<string, readonly string[]> {
+	const led = new Map<string, number>()
+	const all = new Map<string, readonly string[]>()
+	unit.lessons
+		.toSorted((a, b) => a.order - b.order)
+		.forEach((lesson, i) => {
+			const ids = [
+				...skillGames(lesson),
+				...turned(wordGames(lesson), i).slice(0, 1),
+				...turned(STYLES, i + 3 * unit.number),
+			].map(({ id }) => id)
+			const least = Math.min(...ids.map((id) => led.get(id) ?? 0))
+			const lead = ids.find((id) => (led.get(id) ?? 0) === least)!
+			led.set(lead, least + 1)
+			all.set(lesson.id, [lead, ...ids.filter((id) => id !== lead)])
+		})
+	return all
+}
+
+/** The games offered for a lesson, the family's own first and then the ready ones in their turn. */
+export function movingGames(lesson: CourseLesson): MovingGame[] {
+	const all = allGames(lesson)
+	const unit = courseUnit(lesson.unitId)
+	const order = unit && turnsOf(unit).get(lesson.id)
+	if (!order) return all
+	const ready = order.flatMap((id) => all.find((game) => !game.own && game.id === id) ?? [])
+	return [...all.filter((game) => game.own), ...ready]
+}
 
 /** With fewer words than this there is nothing to choose between. */
 const FEWEST_WORDS = 4

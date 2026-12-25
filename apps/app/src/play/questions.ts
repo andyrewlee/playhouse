@@ -298,10 +298,16 @@ function resultOf(s: { a: number; b: number; op: "+" | "-" | "×" | "÷" }): num
 /** What the practice page lets a child do and a moving game doesn't: its picture can't be tapped or hidden. */
 const ON_ITS_OWN_PAGE = / (Tap each one to count\.|Look quickly, no counting!)$/
 
+/** A group drawn to the size of the thing it is on: the practice page's is made of pictures of one size. */
+const fitted = (visual: Visual): Visual =>
+	visual.t === "group" && visual.n > 0 && !visual.gone
+		? { t: "course", v: { picture: visual.pic, ...(visual.n > 1 && { dots: visual.n }) } }
+		: visual
+
 /** A practice game's rounds as questions. */
 export function fromGame(spec: GameSpec, pace: Pace, seed: number): Question[] {
 	return generateRounds(spec, { pace, seed }).flatMap((round): Question[] => {
-		const choices = round.choices.map(({ visual, label }) => ({ visual, label }))
+		const choices = round.choices.map(({ visual, label }) => ({ visual: fitted(visual), label }))
 		const answer = round.choices.findIndex((choice) => choice.id === round.answer)
 		// a round with one choice only meets the thing; there is nothing to find
 		// (nor can sizes be told apart on things that come and go, so choices with one name are left out)

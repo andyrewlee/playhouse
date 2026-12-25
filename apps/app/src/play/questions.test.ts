@@ -19,7 +19,7 @@ import {
 } from "@playhouse/curriculum"
 import { Schema } from "effect"
 import { COURSE } from "../course/data"
-import { askFrom, movingGames, wordsBy } from "../course/movinggames"
+import { askFrom, movingGame, movingGames, wordsBy } from "../course/movinggames"
 import { Play } from "./engine"
 import {
 	COUNTED_MOVING,
@@ -154,7 +154,11 @@ describe("made questions", () => {
 			const questions = asked(skill, seed)
 			expect(questions).toHaveLength(ROUNDS_PER_GAME)
 			for (const q of questions)
-				if (/group/.test(q.say)) expect(countsHere(spec(skill), q)).toBe(true)
+				if (q.aim === "pick" && /group/.test(q.say)) {
+					expect(countsHere(spec(skill), q)).toBe(true)
+					// drawn to fit the thing it is on
+					expect(q.choices.every(({ visual }) => visual.t === "course")).toBe(true)
+				}
 		}
 	})
 
@@ -389,6 +393,22 @@ describe("what an agent is told", () => {
 			problemsWith(spec({ from: "numbers", rule: "multiples-of", min: 1, max: 9 })).join(),
 		).toContain('needs "of"')
 	})
+
+	test("no game leads a unit twice while another could, and each lesson has one word game", () => {
+		for (const unit of COURSE.units.values()) {
+			const led = unit.lessons
+				.map((lesson) => COURSE.lessons.get(lesson.id)!)
+				.flatMap((lesson) => movingGames(lesson).slice(0, 1))
+				.map((game) => game.id)
+			expect([unit.id, new Set(led).size]).toEqual([unit.id, led.length])
+		}
+		const lesson = COURSE.lessons.get("g4-l01-l05")!
+		const ids = movingGames(lesson).map((game) => game.id)
+		expect(new Set(ids).size).toBe(ids.length)
+		expect(ids.filter((id) => id.startsWith("word-"))).toHaveLength(1)
+		// the other one still opens from an address kept from before
+		for (const id of ["word-flight", "word-freeze"]) expect(movingGame(id, lesson)).toBeDefined()
+	}, 60_000)
 
 	test("a lesson's own games come before the ready ones", () => {
 		const lesson = {

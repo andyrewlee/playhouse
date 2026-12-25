@@ -635,6 +635,10 @@ const Over = (h: H, props: PlayProps, model: PlayModel) =>
 			),
 		)
 
+/** Pictures that need more room above the game than a word or one thing does. */
+const tall = (show: Visual) =>
+	show.t === "course" ? show.v.model !== undefined : show.t === "group" && show.n > 10
+
 const Face = (h: H, visual: Visual, unit = "var(--r)") => {
 	const words = wordsOf(visual)
 	return words === null
@@ -718,12 +722,7 @@ function Game(
 				.children("🔊"),
 		),
 		snap?.show &&
-			sx(
-				h.div,
-				"play-show",
-				s.show,
-				snap.show.t === "course" && snap.show.v.model !== undefined && s.showModel,
-			)
+			sx(h.div, "play-show", s.show, tall(snap.show) && s.showTall)
 				.key(`show-${snap.index}-${snap.again}-${snap.got}`)
 				.children(Face(h, snap.show, "4.6rem")),
 		sx(h.div, "play-stage", s.stage, places[place], kidFocus.ring)
@@ -990,8 +989,8 @@ const s = stylex.create({
 		height: "clamp(70px, 15vh, 130px)",
 		"--r": "4rem",
 	},
-	/** A graph or a number line has marks and words to read. */
-	showModel: { height: "clamp(110px, 26vh, 230px)" },
+	/** A graph has marks and words to read, and a big group is counted one by one. */
+	showTall: { height: "clamp(110px, 26vh, 230px)" },
 	stage: {
 		position: "relative",
 		flexGrow: 1,
