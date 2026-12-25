@@ -77,95 +77,91 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 10,
     "screens": [
       {"type": "show", "say": "A fraction is a division. 3 divided by 8 is 0.375, and the division ends because the remainder reaches 0.", "show": [{"text": "3/8"}, {"text": "= 3 ÷ 8"}, {"text": "= 0.375"}]},
       {
         "type": "choose",
-        "say": "What is 5/8 as a decimal?",
-        "options": [{"text": "0.58"}, {"text": "0.625"}, {"text": "1.6"}, {"text": "0.6"}],
-        "answer": 1,
+        "say": "What is −3/40 as a decimal? Work it out on paper.",
+        "options": [{"text": "−0.75"}, {"text": "−13.33..."}, {"text": "−0.34"}, {"text": "−0.075"}],
+        "answer": 3,
         "hints": [
-          "Divide 5 by 8, not 8 by 5. 50 divided by 8 is 6 with 2 left over.",
-          "Bring down a 0: 20 divided by 8 is 2 with 4 left over. Then 40 divided by 8 is 5."
+          "Are you sharing 3 among 40, or 40 among 3? Is each share bigger or smaller than 1?",
+          "How many 40s are in 30 tenths? What do you write in the tenths place?"
         ]
       },
       {
         "type": "choose",
-        "say": "What is 2/3 as a decimal?",
-        "options": [{"text": "0.666... (the 6 repeats)"}, {"text": "0.23"}, {"text": "0.67, exactly"}, {"text": "1.5"}],
-        "answer": 0,
+        "say": "What is 5/6 as a decimal? Work it out on paper.",
+        "options": [{"text": "0.838383..., where the 83 repeats"}, {"text": "0.8333..., where only the 3 repeats"}, {"text": "0.83 exactly"}, {"text": "1.2"}],
+        "answer": 1,
         "hints": [
-          "Divide 2 by 3. 20 divided by 3 is 6 with 2 left over.",
-          "The remainder is 2 again, so the next step is the same as the last one. Does it ever stop?"
+          "What remainder do you get after the first digit? After the second?",
+          "Which remainder comes back? Which digit does it make each time?"
         ]
       },
       {
         "type": "sort",
-        "say": "Does each fraction's decimal form end, or repeat forever?",
+        "say": "Does each fraction's decimal end, or repeat forever?",
         "bins": [{"text": "Ends"}, {"text": "Repeats"}],
         "items": [
-          {"text": "1/4", "bin": 0},
-          {"text": "3/5", "bin": 0},
-          {"text": "1/3", "bin": 1},
-          {"text": "7/8", "bin": 0},
-          {"text": "5/6", "bin": 1},
-          {"text": "2/11", "bin": 1},
-          {"text": "9/20", "bin": 0}
+          {"text": "7/20", "bin": 0},
+          {"text": "3/16", "bin": 0},
+          {"text": "5/11", "bin": 1},
+          {"text": "4/15", "bin": 1},
+          {"text": "9/12", "bin": 0},
+          {"text": "7/9", "bin": 1}
         ],
         "hints": [
-          "Divide each one. If a remainder of 0 shows up, the decimal ends.",
-          "Try 1/3: 10 divided by 3 is 3 with 1 left over, again and again, so it repeats. Check each of the others the same way."
+          "Can any of these fractions be made simpler first?",
+          "Divide and watch the remainder. Does it reach 0, or does an old one come back?"
         ]
       },
       {
         "type": "choose",
-        "say": "When you divide 1 by 7, the remainders are 3, 2, 6, 4, 5 and then 1 again. What happens next?",
-        "options": [
-          {"text": "The digits start repeating, because the division is back to where it started."},
-          {"text": "The division ends."},
-          {"text": "The digits keep changing forever and never repeat."}
-        ],
+        "say": "You divide 5 by 11. The first remainder is 6 and the next one is 5. What does that tell you?",
+        "options": [{"text": "You are back where you started, so the same two digits repeat."}, {"text": "The division is almost finished."}, {"text": "Only the digit 5 will repeat."}, {"text": "The next digit will be one you haven't seen."}],
         "answer": 0,
         "hints": [
-          "The very first step was 1 divided by 7. What is the remainder now?",
-          "With the same remainder, the next steps are exactly the same as before, so the same digits come out."
+          "Which number did you begin the division with?",
+          "If the same remainder comes back, what happens in the next step?"
         ]
       },
       {
         "type": "choose",
-        "say": "What is −7/12 as a decimal?",
-        "options": [{"text": "0.58333... (the 3 repeats)"}, {"text": "−0.712"}, {"text": "−1.714..."}, {"text": "−0.58333... (the 3 repeats)"}],
-        "answer": 3,
-        "hints": [
-          "The fraction is negative, so the decimal is negative. Now divide 7 by 12.",
-          "70 divided by 12 is 5 with 10 left over, 100 divided by 12 is 8 with 4 left over, and then 40 divided by 12 keeps giving 3 with 4 left over."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Which fraction's decimal form repeats?",
-        "options": [{"text": "3/16"}, {"text": "7/25"}, {"text": "4/15"}],
+        "say": "You divide 1 by 13 and never reach 0. At most, how many digits could the repeating block have?",
+        "options": [{"text": "13"}, {"text": "1"}, {"text": "12"}, {"text": "There is no limit."}],
         "answer": 2,
         "hints": [
-          "Divide each one. 3/16 is 0.1875 and 7/25 is 0.28. Do they end?",
-          "4 divided by 15: 40 divided by 15 is 2 with 10 left over, then 100 divided by 15 is 6 with 10 left over again."
+          "Which remainders are possible when you divide by 13?",
+          "Take away the remainder that would end the division. How many are left to use up?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy types 2 ÷ 3 and the calculator shows 0.6666667. He says the decimal ends in 7. What is really going on?",
+        "options": [{"text": "Teddy is right, because calculators are exact."}, {"text": "The 6s go on forever. The calculator ran out of room and rounded up."}, {"text": "The decimal is 0.66 and the rest is a mistake."}, {"text": "The 7 shows that the digits never settle into a pattern."}],
+        "answer": 1,
+        "hints": [
+          "What remainder do you get each time you divide 20 by 3?",
+          "Can that remainder ever become 0? What must a small screen do?"
         ]
       },
       {
         "type": "order",
         "say": "Write each number as a decimal, then put them in order from least to greatest.",
-        "items": [{"text": "−2/3"}, {"text": "−5/8"}, {"text": "−0.6"}, {"text": "−1/2"}, {"text": "3/10"}],
+        "items": [
+          {"text": "−2/3"},
+          {"text": "−5/8"},
+          {"text": "−0.6"},
+          {"text": "−7/12"}
+        ],
         "hints": [
-          "Negative 2/3 is negative 0.666... and negative 5/8 is negative 0.625.",
-          "For negative numbers, the one farther from 0 is less. Negative 0.666... is farthest left."
+          "How far does each one go below 0? Two or three decimal places are enough.",
+          "Which one is farthest from 0? For numbers below 0, is that the least or the greatest?"
         ]
       },
-      {
-        "type": "done",
-        "say": "You turned fractions into decimals and explained why they end or repeat.",
-        "offscreen": "Pick a fraction with a denominator of 7, 9, 11 or 13, divide it by hand, and then check it on a calculator. Does the calculator show the whole repeating block?"
-      }
+      {"type": "done", "say": "You turned fractions into decimals and explained why they end or repeat.", "offscreen": "Pick a fraction with a denominator of 7, 9, 11 or 13, divide it by hand, and then check it on a calculator. Does the calculator show the whole repeating block?"}
     ]
   }
 }

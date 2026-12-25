@@ -75,92 +75,84 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 10,
     "screens": [
       {"type": "show", "say": "Plan first, then solve. A diver at negative 12.5 meters goes down 0.75 meters a second for 8 seconds, and ends at negative 18.5 meters.", "show": [{"text": "−12.5 + 8(−0.75)"}, {"text": "= −12.5 + (−6)"}, {"text": "= −18.5"}]},
       {
         "type": "choose",
-        "say": "A diver at −12.5 meters goes down 0.75 meters each second for 8 seconds. Which expression gives the diver's new depth?",
-        "options": [{"text": "−12.5 + 8(−0.75)"}, {"text": "−12.5 + 8(0.75)"}, {"text": "(−12.5 + 8)(−0.75)"}],
-        "answer": 0,
+        "say": "A submarine at −45 meters rises 3.5 meters each minute for 6 minutes. Which expression gives its new depth?",
+        "options": [{"text": "(−45 + 6)(3.5)"}, {"text": "−45 + 6(−3.5)"}, {"text": "−45 + 6 + 3.5"}, {"text": "−45 + 6(3.5)"}],
+        "answer": 3,
         "hints": [
-          "Going down is a negative change. What is the change each second?",
-          "The diver starts at negative 12.5 and then adds 8 equal changes. Which expression starts at negative 12.5 and adds 8 groups of negative 0.75?"
+          "Where does it start? What does the 6 count?",
+          "Is each change up or down? How many of those changes are there?"
         ]
       },
       {
         "type": "choose",
-        "say": "What is −12.5 + 8(−0.75)?",
-        "options": [{"text": "−6.5"}, {"text": "−18.5"}, {"text": "3.375"}, {"text": "18.5"}],
-        "answer": 1,
-        "hints": [
-          "Multiply before you add. What is 8 times negative 0.75?",
-          "8 times negative 0.75 is negative 6. Now add negative 12.5 and negative 6."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "The temperature falls from 4 °C to −11 °C over 6 hours at a steady rate. What is the change each hour?",
-        "options": [{"text": "2.5 °C"}, {"text": "−15 °C"}, {"text": "−2.5 °C"}, {"text": "−1.25 °C"}],
+        "say": "Overnight the temperature went from 3.5 °C to −8.5 °C over 8 hours, at a steady rate. What was the change each hour?",
+        "options": [{"text": "−0.625 °C"}, {"text": "1.5 °C"}, {"text": "−1.5 °C"}, {"text": "−12 °C"}],
         "answer": 2,
         "hints": [
-          "First find the whole change: from 4 down to negative 11. How far is that, and which way?",
-          "The whole change is negative 15. Split it into 6 equal hours."
+          "How far is it from 3.5 down to 0, and then on to −8.5?",
+          "Split that whole change into 8 equal parts. Which way does it go?"
         ]
       },
       {
         "type": "choose",
-        "say": "Five daily low temperatures were −3, 2, −5.5, −1 and −2.5 degrees Celsius. What was the mean low temperature?",
-        "options": [{"text": "−2 °C"}, {"text": "2 °C"}, {"text": "−10 °C"}, {"text": "−2.8 °C"}],
+        "say": "Aroha has $120. She buys 4 games at $18.75 each and gets a $15 refund. What does she have now?",
+        "options": [{"text": "$60"}, {"text": "$30"}, {"text": "$116.25"}, {"text": "$45"}],
         "answer": 0,
         "hints": [
-          "Add all five temperatures first. Negative 3 plus 2 is negative 1. Keep going.",
-          "The five temperatures add to negative 10. Now divide by how many days there were."
+          "Which changes are losses, and which is a gain?",
+          "What do the 4 games cost together? About how much should be left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam works out (−18.2)(4.9) and gets 89.18. Without doing it exactly, what can you say?",
+        "options": [{"text": "It looks right."}, {"text": "The sign is right, but the size is too big."}, {"text": "Both the size and the sign are wrong."}, {"text": "The size is about right, but the sign is wrong."}],
+        "answer": 3,
+        "hints": [
+          "What easy numbers are close to 18.2 and 4.9?",
+          "One factor is negative. What does that do to the product?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The mean of four temperatures is −2 °C. Three of them are −5, 1 and −3.5. What is the fourth?",
+        "options": [{"text": "−7.5 °C"}, {"text": "−0.5 °C"}, {"text": "5.5 °C"}, {"text": "−8 °C"}],
+        "answer": 1,
+        "hints": [
+          "If four numbers have a mean of −2, what do they add up to?",
+          "What do the three you know add up to? How far is that from the total you need?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A balloon's height changes by −1 1/2 meters each second. How many seconds until it has changed by −24 meters?",
+        "options": [{"text": "16"}, {"text": "−16"}, {"text": "36"}, {"text": "22 1/2"}],
+        "answer": 0,
+        "hints": [
+          "How many groups of 1 1/2 fit in 24?",
+          "Can a number of seconds be negative? What do two negatives do in a division?"
         ]
       },
       {
         "type": "order",
-        "say": "Jordan has 42.50 dollars and pays for 3 subscriptions of 8.75 dollars each. Put the steps of the plan in order.",
+        "say": "Work out each one, then put them in order from least to greatest.",
         "items": [
-          {"text": "Understand: Jordan starts with 42.50 dollars and has 3 charges of 8.75 dollars."},
-          {"text": "Estimate: about 42 − 3 × 9 = 15 dollars."},
-          {"text": "Solve: 42.50 + 3(−8.75) = 42.50 − 26.25 = 16.25 dollars."},
-          {"text": "Check: 16.25 dollars is close to the estimate and is positive, so Jordan still has money."}
+          {"text": "−8 + 6(−1.5)"},
+          {"text": "5 + 4.5(−3.2)"},
+          {"text": "2 + 3(−2.5)"},
+          {"text": "−4 + 8(0.5)"}
         ],
         "hints": [
-          "What do you need to know before you can do anything else?",
-          "The estimate comes before solving, and the check compares the answer with the estimate."
+          "What do you do first: the adding or the multiplying?",
+          "Which one starts below 0 and goes even lower?"
         ]
       },
-      {
-        "type": "choose",
-        "say": "A pool's water level changes by −1 1/4 inches each hour. How many hours until the level has changed by −7 1/2 inches?",
-        "options": [{"text": "−6 hours"}, {"text": "9 3/8 hours"}, {"text": "6 hours"}, {"text": "8 3/4 hours"}],
-        "answer": 2,
-        "hints": [
-          "How many groups of negative 1 1/4 make negative 7 1/2? Which operation finds that?",
-          "Write both as fractions: negative 15/2 divided by negative 5/4. A count of hours can't be negative."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Sam says (−18.2)(4.9) is about 9. Is that reasonable?",
-        "options": [
-          {"text": "Yes. 18 ÷ 2 is 9."},
-          {"text": "No. It is about (−18)(5), so it should be about −90."},
-          {"text": "No. It should be about 90, because both numbers are big."}
-        ],
-        "answer": 1,
-        "hints": [
-          "Round each factor to an easy number. What is 4.9 close to?",
-          "Negative 18 times 5 is negative 90. Check both the size and the sign."
-        ]
-      },
-      {
-        "type": "done",
-        "say": "You planned, estimated, solved and checked real problems with positive and negative numbers.",
-        "offscreen": "Look at a 5-day weather forecast with some temperatures below 0, and find the mean low temperature. Estimate first."
-      }
+      {"type": "done", "say": "You planned, estimated, solved and checked real problems with positive and negative numbers.", "offscreen": "Look at a 5-day weather forecast with some temperatures below 0, and find the mean low temperature. Estimate first."}
     ]
   }
 }

@@ -74,91 +74,91 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "Division undoes multiplication. 6 times negative 4 is negative 24, so negative 24 divided by 6 is negative 4.", "show": [{"text": "6 × (−4) = −24"}, {"text": "−24 ÷ 6 = −4"}]},
       {
         "type": "choose",
-        "say": "What is −35 ÷ 7?",
-        "options": [{"text": "5"}, {"text": "−28"}, {"text": "−5"}],
-        "answer": 2,
+        "say": "Four cousins split a $15 debt equally. What is each cousin's share, −15 ÷ 4?",
+        "options": [{"text": "3.75"}, {"text": "−0.267"}, {"text": "−60"}, {"text": "−3.75"}],
+        "answer": 3,
         "hints": [
-          "What number times 7 gives negative 35?",
-          "7 × 5 is 35. To get negative 35, the missing factor must be negative."
+          "Is each share money owed, or money they have?",
+          "How many whole dollars each? What do you do with the 3 dollars left over?"
         ]
       },
       {
         "type": "choose",
-        "say": "What is −48 ÷ (−8)?",
-        "options": [{"text": "6"}, {"text": "−6"}, {"text": "−40"}],
-        "answer": 0,
+        "say": "Kwame owes $52.50. Each payment takes away $7.50 of debt. Which division finds the number of payments?",
+        "options": [{"text": "−52.50 ÷ (−7.50) = −7"}, {"text": "−52.50 ÷ 7.50 = −7"}, {"text": "−52.50 ÷ (−7.50) = 7"}, {"text": "−52.50 − 7.50 = −60"}],
+        "answer": 2,
         "hints": [
-          "What number times negative 8 gives negative 48?",
-          "First find what times 8 makes 48. Same signs give a positive quotient, so keep that number positive."
+          "Can a number of payments be negative?",
+          "Check with multiplying: how many groups of −7.50 make −52.50?"
         ]
       },
       {
         "type": "sort",
-        "say": "Is each quotient positive, negative, zero, or undefined?",
-        "bins": [{"text": "Positive"}, {"text": "Negative"}, {"text": "Zero"}, {"text": "Undefined"}],
+        "say": "Is each one positive, negative, zero, or without an answer?",
+        "bins": [{"text": "Positive"}, {"text": "Negative"}, {"text": "Zero"}, {"text": "No answer"}],
         "items": [
-          {"text": "−20 ÷ 4", "bin": 1},
+          {"text": "−4.5 ÷ (−1.5)", "bin": 0},
           {"text": "18 ÷ (−3)", "bin": 1},
-          {"text": "−30 ÷ (−5)", "bin": 0},
           {"text": "0 ÷ (−6)", "bin": 2},
-          {"text": "9 ÷ 0", "bin": 3},
-          {"text": "−4.5 ÷ (−1.5)", "bin": 0}
+          {"text": "−7 ÷ 0", "bin": 3},
+          {"text": "(−9)/(−10)", "bin": 0},
+          {"text": "−(5/8)", "bin": 1}
         ],
         "hints": [
-          "Check the divisor first. Dividing by 0 has no answer, but dividing 0 by a number is 0.",
-          "Same signs give a positive quotient. Different signs give a negative quotient."
+          "Look for a 0 first. Is it being divided, or is it the number you divide by?",
+          "For the rest, how many negative signs does each one have?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which one is NOT equal to −(3/4)?",
-        "options": [{"text": "(−3)/4"}, {"text": "(−3)/(−4)"}, {"text": "3/(−4)"}, {"text": "−0.75"}],
-        "answer": 1,
-        "hints": [
-          "Read each fraction as a division. What is the sign of each quotient?",
-          "Negative 3 divided by negative 4 has two negative signs. Is that quotient positive or negative?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "What is −7 ÷ 2 written as a decimal?",
-        "options": [{"text": "3.5"}, {"text": "−0.35"}, {"text": "−3.5"}, {"text": "−2.7"}],
-        "answer": 2,
-        "hints": [
-          "Different signs give a negative quotient. Now, what is 7 ÷ 2?",
-          "7 ÷ 2 is 3 and a half. Write a half as a decimal."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A submarine changes depth by −96 meters in 8 minutes at a steady rate. What is the change in depth each minute?",
-        "options": [{"text": "−12 meters"}, {"text": "12 meters"}, {"text": "−88 meters"}, {"text": "−768 meters"}],
+        "say": "Which one is NOT equal to −(2/5)?",
+        "options": [{"text": "(−2)/(−5)"}, {"text": "(−2)/5"}, {"text": "2/(−5)"}, {"text": "−0.4"}],
         "answer": 0,
         "hints": [
-          "Split the change of negative 96 meters into 8 equal parts. Which operation is that?",
-          "96 ÷ 8 is 12. Is the submarine going up or down each minute?"
+          "Read each fraction bar as \"divided by\". What sign does each one get?",
+          "Three of them are below 0. Which one isn't?"
         ]
       },
       {
         "type": "choose",
-        "say": "Lena says 6 ÷ 0 is 0. Is Lena right?",
-        "options": [{"text": "Yes. Dividing by 0 always gives 0."}, {"text": "No. No number times 0 makes 6, so 6 ÷ 0 has no answer."}, {"text": "No. 6 ÷ 0 is 6."}],
-        "answer": 1,
+        "say": "Lena says 6 ÷ 0 and 0 ÷ 6 are both 0. What is really true?",
+        "options": [{"text": "6 ÷ 0 = 0, but 0 ÷ 6 has no answer."}, {"text": "0 ÷ 6 = 0, and 6 ÷ 0 = 6."}, {"text": "Lena is right. Both are 0."}, {"text": "0 ÷ 6 = 0, but 6 ÷ 0 has no answer."}],
+        "answer": 3,
         "hints": [
-          "Turn it into a multiplication: 0 times what number gives 6?",
-          "0 times any number is 0, never 6. So is there any answer at all?"
+          "Turn each one into a multiplication. What number times 6 makes 0?",
+          "What number times 0 makes 6? Can you find one?"
         ]
       },
       {
-        "type": "done",
-        "say": "You divided signed numbers, wrote negative fractions three ways and explained why you can't divide by 0.",
-        "offscreen": "Find a weather report with a temperature drop over a few hours and work out the average change per hour, with its sign."
-      }
+        "type": "choose",
+        "say": "The quotient a ÷ b is positive, but the sum a + b is negative. What do you know about a and b?",
+        "options": [{"text": "Both are positive."}, {"text": "Both are negative."}, {"text": "a is negative and b is positive."}, {"text": "One of them is 0."}],
+        "answer": 1,
+        "hints": [
+          "What do the signs of two numbers have to be for their quotient to be positive?",
+          "Of those choices, which one can add up to less than 0?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these in order from least to greatest.",
+        "items": [
+          {"text": "36 ÷ (−4)"},
+          {"text": "−20 ÷ 8"},
+          {"text": "0 ÷ (−7)"},
+          {"text": "−1.5 ÷ (−3)"}
+        ],
+        "hints": [
+          "Decide the sign of each one first. Is any of them exactly 0?",
+          "Of the ones below 0, which is farther from 0?"
+        ]
+      },
+      {"type": "done", "say": "You divided signed numbers, wrote negative fractions three ways and explained why you can't divide by 0.", "offscreen": "Find a weather report with a temperature drop over a few hours and work out the average change per hour, with its sign."}
     ]
   }
 }

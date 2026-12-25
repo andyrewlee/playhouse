@@ -77,93 +77,91 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "4 groups of negative 3 make negative 12. A positive number times a negative number is negative.", "show": [{"text": "4 × (−3)"}, {"text": "= −12"}]},
       {
-        "type": "number-line",
-        "say": "Start at 0 and jump 3 to the left, four times. The line counts by 3s. Which landing spots are missing?",
-        "from": -12,
-        "to": 0,
-        "step": 3,
-        "missing": [-9, -6],
-        "options": [-9, -8, -6, -4],
-        "hints": [
-          "The first jump from 0 lands on negative 3. Where does the second jump land?",
-          "Count by 3s to the left of 0, saying each landing spot out loud, until you reach negative 12."
-        ]
-      },
-      {
         "type": "choose",
-        "say": "What is 5 × (−6)?",
-        "options": [{"text": "30"}, {"text": "−11"}, {"text": "−30"}],
+        "say": "What is 6 × (−2.25)?",
+        "options": [{"text": "−1.35"}, {"text": "−3.75"}, {"text": "−13.5"}, {"text": "13.5"}],
         "answer": 2,
         "hints": [
-          "Think of 5 groups of negative 6. Is the total above 0 or below 0?",
-          "What is 5 × 6? Now give it the sign of 5 drops of 6."
+          "About how much is 6 drops of a bit more than 2?",
+          "Which side of 0 do 6 drops leave you on? Are you adding, or making equal groups?"
         ]
       },
       {
         "type": "choose",
-        "say": "3 × 2 = 6, 3 × 1 = 3 and 3 × 0 = 0. Keep the pattern going. What is 3 × (−1)?",
-        "options": [{"text": "−3"}, {"text": "3"}, {"text": "0"}, {"text": "−1"}],
-        "answer": 0,
+        "say": "What is the missing factor? ___ × (−0.2) = −3",
+        "options": [{"text": "−15"}, {"text": "15"}, {"text": "1.5"}, {"text": "0.6"}],
+        "answer": 1,
         "hints": [
-          "Each time the second factor goes down by 1, how much does the product go down?",
-          "The products go 6, 3, 0. Take 3 away from 0 one more time."
+          "Will the missing factor be positive or negative?",
+          "How many groups of 0.2 make 1? So how many make 3?"
         ]
       },
       {
         "type": "sort",
-        "say": "Is each product negative, positive or zero?",
-        "bins": [{"text": "Negative"}, {"text": "Positive"}, {"text": "Zero"}],
+        "say": "Compare each product with −12.",
+        "bins": [{"text": "Less than −12"}, {"text": "Exactly −12"}, {"text": "Greater than −12"}],
         "items": [
-          {"text": "7 × (−2)", "bin": 0},
-          {"text": "(−4) × 3", "bin": 0},
-          {"text": "6 × 5", "bin": 1},
-          {"text": "0 × (−9)", "bin": 2},
-          {"text": "(−1) × 8", "bin": 0},
-          {"text": "2.5 × 4", "bin": 1}
+          {"text": "8 × (−1.5)", "bin": 1},
+          {"text": "(−2.5) × 5", "bin": 0},
+          {"text": "1/2 × (−20)", "bin": 2},
+          {"text": "6 × (−2.1)", "bin": 0},
+          {"text": "(−1/3) × 36", "bin": 1},
+          {"text": "(−1) × 11.5", "bin": 2}
         ],
         "hints": [
-          "Look for a factor of 0 first. Anything times 0 is 0.",
-          "If exactly one factor is negative, the product is negative. If both are positive, it is positive."
+          "Find each product. Is it farther from 0 than −12, or closer?",
+          "Below 0, does \"less\" mean farther from 0 or closer to it?"
         ]
       },
       {
         "type": "choose",
-        "say": "A pond's water level drops 1.5 centimeters each day for 4 days. Which multiplication shows the change in the water level?",
-        "options": [{"text": "4 × 1.5 = 6"}, {"text": "4 × (−1.5) = −6"}, {"text": "4 + (−1.5) = 2.5"}],
-        "answer": 1,
+        "say": "Which story matches 4 × (−1.5)?",
+        "options": [{"text": "A pond is 4 cm deep and drops 1.5 cm."}, {"text": "A pond rises 1.5 cm a day for 4 days."}, {"text": "A pond drops 4 cm, then rises 1.5 cm."}, {"text": "A pond drops 1.5 cm a day for 4 days."}],
+        "answer": 3,
         "hints": [
-          "Is the water level going up or down? So is each day's change positive or negative?",
-          "There are 4 equal changes of negative 1.5. Is that adding once, or multiplying?"
+          "What does the 4 count? What happens each time?",
+          "Which story has 4 equal changes that all go down?"
         ]
       },
       {
         "type": "choose",
-        "say": "What is (−1) × 4.7?",
-        "options": [{"text": "−4.7"}, {"text": "4.7"}, {"text": "−5.7"}],
+        "say": "Which is greater, 0.5 × (−8) or 2 × (−8), and why?",
+        "options": [{"text": "2 × (−8), because 2 is greater than 0.5"}, {"text": "2 × (−8), because it is farther from 0"}, {"text": "0.5 × (−8), because half a drop leaves you closer to 0"}, {"text": "They are equal, because both are negative"}],
+        "answer": 2,
+        "hints": [
+          "Find both products. Where does each one land on the number line?",
+          "Which one is farther to the right?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is always true about n × (−1), for any number n?",
+        "options": [{"text": "It is the opposite of n."}, {"text": "It is always negative."}, {"text": "It is always 1 less than n."}, {"text": "It is always less than n."}],
         "answer": 0,
         "hints": [
-          "Switch the order: 4.7 groups of negative 1. Is the product above or below 0?",
-          "Multiplying by negative 1 gives the opposite of a number. What is the opposite of 4.7?"
+          "Try n = 12. Then try n = 0. Which statements still work?",
+          "Try n = 0.4 too. Which statement is left?"
         ]
       },
       {
         "type": "order",
         "say": "Put these products in order from least to greatest.",
-        "items": [{"text": "5 × (−4)"}, {"text": "(−5) × 3"}, {"text": "2 × (−4)"}, {"text": "(−1) × 1"}, {"text": "3 × 2"}],
+        "items": [
+          {"text": "5 × (−4)"},
+          {"text": "(−0.5) × 30"},
+          {"text": "2.5 × (−4)"},
+          {"text": "(−1) × 0.5"}
+        ],
         "hints": [
-          "Work out each product first. 5 × (−4) is negative 20.",
-          "Negative 5 times 3 is negative 15. For negative products, the one farther from 0 is less."
+          "Work out each product. Which one is the biggest drop?",
+          "The biggest drop is the least number. Which is closest to 0?"
         ]
       },
-      {
-        "type": "done",
-        "say": "You multiplied positive and negative numbers and told what the sign means.",
-        "offscreen": "Spot a repeated loss today, such as a phone battery that drops a few percent each hour, and say the multiplication out loud."
-      }
+      {"type": "done", "say": "You multiplied positive and negative numbers, and told what the sign and the size mean.", "offscreen": "Spot a repeated loss today, such as a phone battery that drops a few percent each hour, and say the multiplication out loud."}
     ]
   }
 }
