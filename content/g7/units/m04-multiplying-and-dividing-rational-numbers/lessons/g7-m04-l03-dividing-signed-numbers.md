@@ -30,7 +30,7 @@ About 10 minutes.
 
 ### Step 1. Hook: who owes Grandma what? (4 min)
 
-**Do:** Tell the story as if it really happened: "Four of us ordered pizza, and Grandma paid the 38-dollar bill on her card. Now each of us owes her an equal share."
+**Do:** Tell the story: "Suppose four of us order pizza, and Grandma pays the 38-dollar bill on her card. Now each of us owes her an equal share."
 
 **Say:** "What happens to each person's money? Is it more or less than 10 dollars each? Write your guess with a sign."
 
