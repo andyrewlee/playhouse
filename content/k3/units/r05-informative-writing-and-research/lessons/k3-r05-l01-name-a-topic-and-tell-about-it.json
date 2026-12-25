@@ -113,8 +113,8 @@
         "options": [{"picture": "elephant"}, {"picture": "mouse"}, {"picture": "fish"}],
         "answer": 0,
         "hints": [
-          "Listen to the clues again. Which animal or thing could do all of them?",
-          "Think about the first clue. Which picture has that?"
+          "Which picture fits every one of the clues?",
+          "Which pictures fit the first clue?"
         ]
       },
       {
@@ -123,8 +123,8 @@
         "options": [{"picture": "dog"}, {"picture": "bird"}, {"picture": "cat"}],
         "answer": 1,
         "hints": [
-          "Listen to the clues again. Which animal or thing could do all of them?",
-          "Think about the first clue. Which picture has that?"
+          "Which picture fits every one of the clues?",
+          "Which pictures fit the first clue?"
         ]
       },
       {
@@ -133,8 +133,8 @@
         "options": [{"picture": "sun"}, {"picture": "flower"}, {"picture": "snowflake"}],
         "answer": 2,
         "hints": [
-          "Listen to the clues again. Which animal or thing could do all of them?",
-          "Think about the first clue. Which picture has that?"
+          "Which picture fits every one of the clues?",
+          "Which pictures fit the first clue?"
         ]
       },
       {
@@ -143,8 +143,8 @@
         "options": [{"picture": "book"}, {"picture": "ball"}, {"picture": "bed"}],
         "answer": 0,
         "hints": [
-          "Listen to the clues again. Which animal or thing could do all of them?",
-          "Think about the first clue. Which picture has that?"
+          "Which picture fits every one of the clues?",
+          "Which pictures fit the first clue?"
         ]
       },
       {
@@ -160,7 +160,7 @@
           {"picture": "cake", "bin": 1},
           {"picture": "shoe", "bin": 1}
         ],
-        "hints": ["Is it a bug? Does it have six legs?", "Would you find it in a book about bugs?"]
+        "hints": ["Does it have six legs, like a bug?", "Would you find it in a book about bugs?"]
       },
       {
         "type": "say-aloud",

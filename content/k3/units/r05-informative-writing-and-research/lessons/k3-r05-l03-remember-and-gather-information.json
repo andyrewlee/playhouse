@@ -130,7 +130,7 @@
         ],
         "hints": [
           "What does the bird need before it can make a nest?",
-          "Where do the eggs go? Can they come before that?"
+          "Can the eggs come before there is a place to put them?"
         ]
       },
       {
@@ -179,7 +179,7 @@
         "options": [{"picture": "pup"}, {"picture": "chick"}, {"picture": "cub"}],
         "answer": 1,
         "hints": [
-          "A baby dog is a pup. What do we call a baby bird?",
+          "If a baby dog is a pup, what is a baby bird?",
           "Which one hatches out of an egg and says cheep?"
         ]
       },
@@ -199,8 +199,8 @@
         "options": [{"text": "sky blue"}, {"text": "red"}, {"text": "black"}],
         "answer": 0,
         "hints": [
-          "Think about the nest book. What color did it say?",
-          "Look up on a sunny day. What color do you see?"
+          "What color did the nest book say?",
+          "What color do you see when you look up on a sunny day?"
         ]
       },
       {"type": "say-aloud", "say": "Remember and tell! Tell how a bird builds a nest."},

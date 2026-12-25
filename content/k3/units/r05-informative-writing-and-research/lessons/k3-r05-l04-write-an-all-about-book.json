@@ -158,21 +158,21 @@
         "say": "Birds eat these! Build the word, one letter for each sound. Make the word bug.",
         "word": "bug",
         "letters": ["b", "u", "g", "a", "t"],
-        "hints": ["Say the word slowly. What is the first sound?", "What sound comes at the end?"]
+        "hints": ["When you say the word slowly, what is the first sound?", "What sound comes at the end?"]
       },
       {
         "type": "build-word",
         "say": "Make the word nut.",
         "word": "nut",
         "letters": ["n", "u", "t", "o", "m"],
-        "hints": ["Say the word slowly. What is the first sound?", "What sound comes at the end?"]
+        "hints": ["When you say the word slowly, what is the first sound?", "What sound comes at the end?"]
       },
       {
         "type": "build-word",
         "say": "Make the word log.",
         "word": "log",
         "letters": ["l", "o", "g", "i", "s"],
-        "hints": ["Say the word slowly. What is the first sound?", "What sound comes at the end?"]
+        "hints": ["When you say the word slowly, what is the first sound?", "What sound comes at the end?"]
       },
       {
         "type": "choose",
@@ -180,7 +180,7 @@
         "say": "Listen to the words on the page. Birds make nests. Which picture matches?",
         "options": [{"picture": "nest"}, {"picture": "cake"}, {"picture": "bus"}],
         "answer": 0,
-        "hints": ["Listen to the words again. What do they say?", "Which picture shows that?"]
+        "hints": ["What do the words on the page say?", "Which picture shows that?"]
       },
       {
         "type": "choose",
@@ -188,7 +188,7 @@
         "say": "The next page says: Birds eat worms. Which picture matches?",
         "options": [{"picture": "shoe"}, {"picture": "worm"}, {"picture": "car"}],
         "answer": 1,
-        "hints": ["Listen to the words again. What do they say?", "Which picture shows that?"]
+        "hints": ["What do the words on the page say?", "Which picture shows that?"]
       },
       {
         "type": "choose",
@@ -196,7 +196,7 @@
         "say": "The next page says: Birds have feathers. Which picture matches?",
         "options": [{"picture": "rock"}, {"picture": "ball"}, {"picture": "feather"}],
         "answer": 2,
-        "hints": ["Listen to the words again. What do they say?", "Which picture shows that?"]
+        "hints": ["What do the words on the page say?", "Which picture shows that?"]
       },
       {
         "type": "choose",
@@ -204,7 +204,7 @@
         "say": "The next page says: Baby birds hatch from eggs. Which picture matches?",
         "options": [{"picture": "egg"}, {"picture": "apple"}, {"picture": "hat"}],
         "answer": 0,
-        "hints": ["Listen to the words again. What do they say?", "Which picture shows that?"]
+        "hints": ["What do the words on the page say?", "Which picture shows that?"]
       },
       {
         "type": "trace",
