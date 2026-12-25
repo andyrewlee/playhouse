@@ -188,7 +188,7 @@ Put the map, globe and passage away. The grid for problems 4 and 5 is on the pri
 
 **You need:** two grids like the one you made (small ones are fine), 2 pencils
 
-Each player secretly marks 3 treasure chests on their own grid, each one where two lines cross. Take turns calling out an address, latitude first. The other player says "gold!" if you hit, "warm" if a chest is one line away in any direction, or "cold". You may not say the address by pointing. Mark every call, because warm calls are clues. First to find all 3 wins.
+Each player secretly marks 3 treasure chests on their own grid, each one where two lines cross. Take turns calling out an address, latitude first. The other player says "gold!" if you hit, "warm" if a chest is one line away in any direction, or "cold". You may not say the address by pointing. Mark every call, because warm calls are clues. First to find all 3 wins. For a short game, hide only one.
 
 ### Continent Hop (8 min)
 

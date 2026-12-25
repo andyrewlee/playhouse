@@ -26,7 +26,7 @@ About 8 minutes.
 - 4 or 5 thick books you can cover with a plastic bag, to be a mountain.
 - Paper, a pencil and crayons.
 - A globe or world map.
-- A flashlight, if you want to show slanted light again.
+- A flashlight, for Day 2.
 
 ## Questions to ask
 
@@ -116,7 +116,7 @@ That is why "How far is it from the equator?" is a good question about a place, 
 
 ### Step 3. Solve: three mystery places (8 min)
 
-**Do:** Read one clue card at a time. **A:** far north, low, beside a frozen sea. **B:** halfway to the pole, just past a big mountain range that the sea wind has to cross. **C:** on the equator, low, near a warm sea.
+**Do:** Shine the flashlight straight down on a sheet of paper, then tip it. The spot spreads out and gets dimmer: that's sunlight near the equator, then near the poles. Now read one clue at a time. **A:** far north, low, beside a frozen sea. **B:** halfway to the pole, just past a big mountain range that the sea wind has to cross. **C:** on the equator, low, near a warm sea.
 
 **Say:** "Hot, cold, wet or dry? Which cause tells you?"
 
