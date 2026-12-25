@@ -94,7 +94,7 @@
     {
       "id": "g3-ready-15",
       "prompt": "'Subtract and show me how: 803 - 457, and 640 - 285.' Then: 'Check one of them with addition.'",
-      "lookFor": "346 and 355, regrouping across the zero in 803 correctly. Checks with addition, such as 457 + 346 = 803.",
+      "lookFor": "346 and 355, by regrouping across the zero in 803 or another way that works and that your child can explain. Checks with addition, such as 457 + 346 = 803.",
       "ifNotYet": "Go back to the unit 'Rounding, adding and subtracting to 1,000', lessons 4 and 5 (Subtract fluently within 1,000; Choose a smart strategy and check). Practice regrouping across a zero with a drawing of hundreds, tens and ones, and always check with addition.",
       "standards": [
         "3.NBT.A.2"

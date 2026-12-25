@@ -27,3 +27,21 @@
 | Research, talking and listening | W.3.7, W.3.8, SL.3.1.a, SL.3.1.b, SL.3.1.c, SL.3.1.d, SL.3.2, SL.3.3, SL.3.4, SL.3.5, SL.3.6 |
 | Grammar and punctuation | L.3.1.a, L.3.1.b, L.3.1.c, L.3.1.d, L.3.1.e, L.3.1.f, L.3.1.g, L.3.1.h, L.3.1.i, L.3.2.a, L.3.2.b, L.3.2.c, L.3.2.d, L.3.2.e, L.3.2.f, L.3.2.g, L.3.3.a, L.3.3.b |
 | Word meanings | L.3.4.a, L.3.4.b, L.3.4.c, L.3.4.d, L.3.5.a, L.3.5.b, L.3.5.c, L.3.6 |
+
+## Science
+
+| Unit | Standards it covers |
+| --- | --- |
+| Forces and magnets | 3-5-ETS1-1, 3-PS2-1, 3-PS2-2, 3-PS2-3, 3-PS2-4 |
+| Life cycles and traits | 3-LS1-1, 3-LS3-1, 3-LS3-2, 3-LS4-2 |
+| Surviving together, now and long ago | 3-LS2-1, 3-LS4-1, 3-LS4-3, 3-LS4-4 |
+| Weather and climate | 3-5-ETS1-2, 3-ESS2-1, 3-ESS2-2, 3-ESS3-1 |
+
+## History
+
+| Unit | Standards it covers |
+| --- | --- |
+| Reading the world | D2.Geo.1.3-5, D2.Geo.10.3-5, D2.Geo.2.3-5, D2.Geo.3.3-5 |
+| Greece and Rome | D2.Civ.11.3-5, D2.Geo.2.3-5, D2.His.1.3-5, D2.His.2.3-5, D2.His.4.3-5 |
+| Native nations and newcomers | D2.Geo.4.3-5, D2.Geo.7.3-5, D2.Geo.8.3-5, D2.His.14.3-5, D2.His.5.3-5, D2.His.6.3-5 |
+| Your community at work | D2.Civ.1.3-5, D2.Civ.13.3-5, D2.Civ.6.3-5, D2.Civ.7.3-5, D2.Civ.9.3-5 |

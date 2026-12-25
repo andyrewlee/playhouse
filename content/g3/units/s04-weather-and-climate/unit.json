@@ -52,7 +52,7 @@
     },
     {
       "id": "g3-s04-check-06",
-      "prompt": "Give your child a flashlight. Say: 'Show me why it's warmer at the equator than near the poles. Then tell me: is that about weather or climate?'",
+      "prompt": "Give your child a flashlight and a ball. Say: 'Show me why it's warmer at the equator than near the poles. Then tell me: is that about weather or climate?'",
       "lookFor": "Shines it straight for the equator and at a slant for the poles, and says slanted light is spread out. It's about climate, because it's true year after year.",
       "ifNotYet": "Revisit g3-s04-l02. Trace the straight and the slanted spots again and count squares, then have your child teach it to someone else.",
       "standards": ["3-ESS2-2"],
