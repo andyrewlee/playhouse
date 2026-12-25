@@ -1,4 +1,4 @@
-# F01 unit check: Vowel teams and two-syllable words
+# Unit check: Vowel teams and two-syllable words
 
 ## How to run the check
 

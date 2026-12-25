@@ -1,4 +1,4 @@
-# F02 Prefixes, suffixes and tricky words: activities and games
+# Prefixes, suffixes and tricky words: activities and games
 
 ## Word part builders
 

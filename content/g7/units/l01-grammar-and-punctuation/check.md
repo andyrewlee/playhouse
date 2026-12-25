@@ -1,4 +1,4 @@
-# L01 unit check: Grammar and punctuation
+# Unit check: Grammar and punctuation
 
 ## How to run the check
 

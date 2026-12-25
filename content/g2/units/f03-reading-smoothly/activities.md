@@ -1,4 +1,4 @@
-# F03 Reading smoothly: activities and games
+# Reading smoothly: activities and games
 
 ## Question first
 

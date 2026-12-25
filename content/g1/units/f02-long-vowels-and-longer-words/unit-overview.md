@@ -1,4 +1,4 @@
-# F02 Long vowels and longer words
+# Long vowels and longer words
 
 ## What this unit is about
 

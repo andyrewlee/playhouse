@@ -1,4 +1,4 @@
-# F01 Sounds and spelling patterns: activities and games
+# Sounds and spelling patterns: activities and games
 
 ## Sound detectives
 

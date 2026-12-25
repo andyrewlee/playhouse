@@ -1,4 +1,4 @@
-# F01 Vowel teams and two-syllable words: activities and games
+# Vowel teams and two-syllable words: activities and games
 
 ## Clue detectives
 

@@ -1,4 +1,4 @@
-# F02 Long vowels and longer words: activities and games
+# Long vowels and longer words: activities and games
 
 ## Sound Twins
 

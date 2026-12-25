@@ -748,6 +748,9 @@ SIGHT_WORDS = ["I", "a", "the", "see", "like", "is", "to", "and", "go", "can", "
                "you", "said", "look", "have", "me", "here", "for", "come", "play", "little",
                "down", "was", "she", "they", "are", "what", "where", "do", "one", "two",
                "three", "with"]
+# What people read on a card or a book for a unit, in place of its code.
+PHONICS_NAME = {"F03": "Short a", "F04": "Short i", "F05": "Short o", "F06": "Short u", "F07": "Short e",
+                "F08": "Changing Sounds", "F09": "Long Vowels", "F10": "Ready Readers"}
 SIGHT_UNIT = {}
 for _u, _ws in [("F03", "I a the see"), ("F04", "like is to and"), ("F05", "go can we my"),
                 ("F06", "you said look have"), ("F07", "me here for come"),
@@ -1700,7 +1703,7 @@ def word_card(c, cb, word, color, tag=None, vowels=True, size=44):
         # unit tag for the grown-up (when to add the card to their pile)
         c.setFont("Txt", 9)
         c.setFillColor(SOFT)
-        c.drawRightString(inner.x1, inner.y0 + 1, tag)
+        c.drawRightString(inner.x1, inner.y0 + 1, PHONICS_NAME[tag])
 
 
 @builder("k3-pr-word-cards",
@@ -1709,13 +1712,13 @@ def build_word_cards(doc):
     for i, (unit, title, words) in enumerate(WORD_UNITS[:5]):
         card_sheet(doc, words.split(), 3, 6,
                    lambda c, cb, w, col=CARD_COLORS[i], unit=unit: word_card(c, cb, w, col, unit),
-                   f"Word cards {unit}: {title}",
+                   f"Word cards: {title}",
                    "They read each word by touching each letter, saying each sound, then sliding their finger under the word to blend it. Vowels are red.")
     # word families (F08)
     c = doc.c
     rows_per = 8
     for start in range(0, len(FAMILY_UNIT), rows_per):
-        b = doc.new_page("Word cards F08: word families",
+        b = doc.new_page("Word cards: word families",
                          "Each row is a word family. The gold card is the family ending. Change only the first sound to make a new word.")
         cols = 5
         cw, ch = b.w / cols, b.h / rows_per
@@ -1736,7 +1739,7 @@ def build_word_cards(doc):
     for i, (unit, title, words) in enumerate(WORD_UNITS[5:]):
         card_sheet(doc, words.split(), 3, 6,
                    lambda c, cb, w, col=CARD_COLORS[(i + 2) % 6], unit=unit: word_card(c, cb, w, col, unit),
-                   f"Word cards {unit}: {title}", notes[title])
+                   f"Word cards: {title}", notes[title])
 
 
 def bingo_board(c, b, words, title, seed):
@@ -3135,7 +3138,7 @@ def _book_half(doc, hb, kind, book, page=None, num=None):
         c.line(inner.x0 + 0.75 * IN, inner.y0 + 0.28 * IN, inner.x0 + 4.2 * IN, inner.y0 + 0.28 * IN)
         c.setFont("Txt", 10)
         c.setFillColor(SOFT)
-        tag = f"Phonics unit {unit.upper().replace('K3-', '')}" if unit else ""
+        tag = f"Phonics unit: {PHONICS_NAME[unit.upper().replace('K3-', '')]}" if unit else ""
         c.drawRightString(inner.x1 - 0.2 * IN, inner.y0 + 0.3 * IN, tag)
     elif kind == "page":
         text = kid(page.get("text", ""))

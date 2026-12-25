@@ -1,4 +1,4 @@
-# F01 unit check: Word study and reading smoothly
+# Unit check: Word study and reading smoothly
 
 ## How to run the check
 

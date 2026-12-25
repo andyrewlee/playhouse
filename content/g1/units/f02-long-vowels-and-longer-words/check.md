@@ -1,4 +1,4 @@
-# F02 unit check: Long vowels and longer words
+# Unit check: Long vowels and longer words
 
 ## How to run the check
 

@@ -1,4 +1,4 @@
-# F03 unit check: Reading smoothly
+# Unit check: Reading smoothly
 
 ## How to run the check
 

@@ -1,4 +1,4 @@
-# L01 Grammar and punctuation
+# Grammar and punctuation
 
 ## What this unit is about
 

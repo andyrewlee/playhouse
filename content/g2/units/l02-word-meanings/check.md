@@ -1,4 +1,4 @@
-# L02 unit check: Word meanings
+# Unit check: Word meanings
 
 ## How to run the check
 

@@ -1,4 +1,4 @@
-# F01 Word study and reading smoothly
+# Word study and reading smoothly
 
 ## What this unit is about
 

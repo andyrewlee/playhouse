@@ -1,4 +1,4 @@
-# L01 Grammar and punctuation: activities and games
+# Grammar and punctuation: activities and games
 
 ## Tricky word bingo
 

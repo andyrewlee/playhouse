@@ -297,7 +297,7 @@ def obs_week_cell(c, row, x, y, w, h):
 
 
 def unit_row_text(row, w):
-    out = text_lines(f"{row['title']}  ({row['id']})", "K1-Bold", 8.5, w)
+    out = text_lines(row["title"], "K1-Bold", 8.5, w)
     lab = "Exposure: " if row.get("exposure") else "On their own: "
     out += text_lines(lab + row["line"], "K1", 8, w, SOFT)
     return out
@@ -346,7 +346,7 @@ def tries_page(c, unit, data, with_observed=True, title_suffix=""):
         child = f"Weeks {w1} to {w2}  ·  feeling focus: {unit['feeling_focus']}"
     if unit["number"] == 1:
         child = "Tries from week 5, when these skills join review"
-    note = (MARKS + " " + SECURE + f" Games and Say: lines: checks/{unit['id']}-check.md.")
+    note = (MARKS + " " + SECURE + " The games and what to say are in this unit's check guide.")
     y = start_page(c, title, f"checks/{unit['id']}-check.md", child, note)
     obs = data["observed"] if with_observed else []
     obs_h = (HEAD_H + 26 * len(obs) + 14) if obs else 0
@@ -360,13 +360,13 @@ def tries_page(c, unit, data, with_observed=True, title_suffix=""):
 def exposure_page(c, unit, data):
     note = ("Unit 1 is a settling-in month: exposure only, nothing scored. Write the dates your child "
             "played each game and anything you want to remember. From week 5 these skills join "
-            "review and their tries go on the next page. Games: checks/u01-check.md.")
+            "review and their tries go on the next page. The games are in this unit's check guide.")
     y = start_page(c, f"Unit 1: {unit['title']}", "checks/u01-check.md",
                    "Exposure log, weeks 1 to 4  ·  nothing scored", note)
     cols = [("Skill", 190), ("Played it (dates)", 150), ("What your child did", 200)]
 
     def text(r, w):
-        return (text_lines(f"{r['title']}  ({r['id']})", "K1-Bold", 8.5, w)
+        return (text_lines(r["title"], "K1-Bold", 8.5, w)
                 + text_lines(r["line"], "K1", 8, w, SOFT))
     obs = data["observed"]
     obs_h = HEAD_H + 26 * len(obs) + 14

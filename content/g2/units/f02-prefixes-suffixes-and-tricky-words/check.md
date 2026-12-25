@@ -1,4 +1,4 @@
-# F02 unit check: Prefixes, suffixes and tricky words
+# Unit check: Prefixes, suffixes and tricky words
 
 ## How to run the check
 

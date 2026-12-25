@@ -1,4 +1,4 @@
-# F02 Prefixes, suffixes and tricky words
+# Prefixes, suffixes and tricky words
 
 ## What this unit is about
 

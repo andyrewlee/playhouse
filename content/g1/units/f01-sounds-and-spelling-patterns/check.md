@@ -1,4 +1,4 @@
-# F01 unit check: Sounds and spelling patterns
+# Unit check: Sounds and spelling patterns
 
 ## How to run the check
 

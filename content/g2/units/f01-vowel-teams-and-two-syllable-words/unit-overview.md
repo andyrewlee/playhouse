@@ -1,4 +1,4 @@
-# F01 Vowel teams and two-syllable words
+# Vowel teams and two-syllable words
 
 ## What this unit is about
 

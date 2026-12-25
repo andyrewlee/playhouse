@@ -1,4 +1,4 @@
-# L02 Word meanings: activities and games
+# Word meanings: activities and games
 
 ## Word case files
 

@@ -1,4 +1,4 @@
-# L02 Word meanings
+# Word meanings
 
 ## What this unit is about
 

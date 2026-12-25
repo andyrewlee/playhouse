@@ -1,4 +1,4 @@
-# F01 Word study and reading smoothly: activities and games
+# Word study and reading smoothly: activities and games
 
 ## Long word builders
 
