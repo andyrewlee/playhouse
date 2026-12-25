@@ -85,7 +85,7 @@ Write each word in big letters, or use the printed page. You read the small word
 9. Spell: chip
 10. Zainab finds a shell at the beach. Spell: shell
 
-**Answer key:** 1. shop 2. chin 3. bath 4. when 5. thick 6. much 7. dash 8. which 9. chip 10. shell
+**Answer key:** 1. shop 2. chin 3. bath 4. when 5. thick 6. much 7. dash 8. which 9. chip 10. shell (one l at the end, shel, is fine for now: the team sh is what counts)
 
 In the app game, your child says the team's sound out loud before tapping. On the spelling screens, remind them that a team goes on one tile, just like the team card in one box.
 
@@ -128,7 +128,7 @@ Show a weak password first: "cat". Ask if it would be easy to guess. Then your c
 2. Show "wh". "What sound?" **Answer:** /w/ (or /hw/)
 3. "Read this word: shed." **Answer:** shed
 4. "Read this word: with." **Answer:** with
-5. "Spell chick." **Answer:** chick
+5. "Spell chin." **Answer:** chin
 
 **Mastery:** 4 of 5 correct, including one reading item. If not yet, play Team flip every day for a week, doing each team's move.
 

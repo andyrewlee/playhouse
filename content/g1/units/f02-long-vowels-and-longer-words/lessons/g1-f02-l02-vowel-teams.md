@@ -140,7 +140,7 @@ A password like "cat" is easy to guess, but four words in a row that don't go to
 
 **You need:** the 12 word cards, and three plates for each player labeled long a, long e and long o (or three circles drawn on a sheet of paper)
 
-Shuffle the word cards face down. On your turn, flip two cards and read both. Keep one and put it on your plate for its sound; slide the other back under the pile. A plate holds only two cards, so if you can't use either one, slide both back. Which one you keep matters: you need two cards on every plate, so take the sound you're missing. A misread card goes back under the pile. The first player with two cards on each of their three plates wins. To make it easier, play first with only the ee and oa words.
+Shuffle the word cards face down. On your turn, flip two cards and read both. Keep one and put it on your plate for its sound; slide the other back under the pile. A plate holds only two cards, so if you can't use either one, slide both back. Which one you keep matters: you need two cards on every plate, so take the sound you're missing. A misread card goes back under the pile. The first player with two cards on each of their three plates wins. To make it easier, play first with only the long e and long o words and those two plates.
 
 ### Pantry team hunt (5 min)
 
