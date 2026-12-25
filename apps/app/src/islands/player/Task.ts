@@ -128,6 +128,17 @@ export const itemLabel = (it: GridItem): string =>
 				? it.t.replace(/[-_]+/g, " ")
 				: it.t
 
+/** What size a picture is among choices that differ only in size: "the small crayon". */
+export function sizedLabel(items: ReadonlyArray<GridItem>, i: number): string {
+	const label = itemLabel(items[i]!)
+	const sizeOf = (it: GridItem) => (it._tag === "Visual" ? ((it.v as Visual).size ?? 1) : 1)
+	const alike = items.filter((it) => it._tag === "Visual" && itemLabel(it) === label)
+	const sizes = [...new Set(alike.map(sizeOf))].toSorted((a, b) => a - b)
+	if (alike.length < 2 || sizes.length !== alike.length || sizes.length > 3) return label
+	const at = sizes.indexOf(sizeOf(items[i]!))
+	return `the ${at === 0 ? "small" : at === sizes.length - 1 ? "big" : "middle"} ${label}`
+}
+
 export const ItemArt = <M>(h: Html.H<M>, it: GridItem) =>
 	it._tag === "Visual"
 		? Pic(h, it.v as Visual)
@@ -164,7 +175,7 @@ export const ChoiceGrid = Html.component({
 			if (props.solved || model.found.includes(i)) return $.run(unlock())
 			const item = props.items[i]
 			if (!item) return $.run(unlock())
-			const label = itemLabel(item)
+			const label = sizedLabel(props.items, i)
 			const need = props.correct.filter((c) => c < props.items.length)
 			if (need.includes(i)) {
 				const found = [...model.found, i]
@@ -210,7 +221,7 @@ export const ChoiceGrid = Html.component({
 						found && "right",
 						show && "show-answer",
 					)
-					.attrs({ type: "button", "aria-label": itemLabel(it) })
+					.attrs({ type: "button", "aria-label": sizedLabel(props.items, i) })
 					.on("click", ChoiceGridMessage.Tapped({ i }))
 					.children(ItemArt(h, it), Mark(h, { on: found, hint: show }))
 			}),

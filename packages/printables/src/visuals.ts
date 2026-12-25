@@ -3,7 +3,7 @@
  * computing.ts, which reads the course from disk: the server draws families' pages with this, and a
  * Worker has no disk.
  */
-import { PALETTE, shapeArt, type Paint, type ShapeName } from "@playhouse/art"
+import { PALETTE, SHAPE_NAMES, shapeArt, type Paint, type ShapeName } from "@playhouse/art"
 import { modelLabel, type Direction, type Visual } from "@playhouse/curriculum"
 import { ACCENT, arrow, dotPattern, drawModel, drawPrims, tenFrame, type Doc } from "./draw"
 import { drawOwnPicture, ownPictureName } from "./own-pictures"
@@ -17,30 +17,19 @@ export const DX: Record<Direction, [number, number]> = {
 	right: [1, 0],
 }
 
-const SHAPES = new Set([
-	"circle",
-	"square",
-	"triangle",
-	"rectangle",
-	"oval",
-	"star",
-	"heart",
-	"diamond",
-	"hexagon",
-	"sphere",
-	"cube",
-	"cylinder",
-	"cone",
-])
+const SHAPES: ReadonlySet<string> = new Set(SHAPE_NAMES)
 const isPaint = (c: string): c is Paint => c in PALETTE
 
 /** The word for a visual or step, for answer keys: its name, picture word, arrow or shape. */
 export function visualWord(v: Visual & { arrow?: Direction; name?: string }): string {
 	if (v.name) return v.name
 	if (v.arrow) return v.arrow
-	if (v.picture) return pictureWord(v.picture)
+	if (v.picture)
+		return v.dots !== undefined && v.dots > 1
+			? `${v.dots} x ${pictureWord(v.picture)}`
+			: pictureWord(v.picture)
 	if (v.text) return v.text
-	if (v.shape) return v.shape
+	if (v.shape) return v.shape.replace(/-/g, " ")
 	if (v.token) return v.token.replace(/-/g, " ")
 	if (v.numeral !== undefined) return String(v.numeral)
 	if (v.letter) return v.letter
@@ -66,6 +55,18 @@ export function drawVisual(
 	}
 	if (v.arrow) {
 		arrow(doc, cx, cy, DX[v.arrow][0], DX[v.arrow][1], s * 0.75, ACCENT)
+		return true
+	}
+	if (v.picture && v.dots !== undefined && v.dots > 1) {
+		// a group to count: rows of five
+		const across = Math.min(5, v.dots)
+		const rows = Math.ceil(v.dots / 5)
+		const cell = s / Math.max(across, rows)
+		for (let i = 0; i < v.dots; i++) {
+			const x = cx + ((i % 5) - (across - 1) / 2) * cell
+			const y = cy + (Math.floor(i / 5) - (rows - 1) / 2) * cell
+			drawVisual(doc, { picture: v.picture }, x, y, cell * 0.9)
+		}
 		return true
 	}
 	if (v.picture) {

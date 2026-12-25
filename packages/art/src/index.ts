@@ -544,20 +544,26 @@ export const CVC_PICTURES: PictureName[] = (Object.keys(WORDS) as PictureName[])
 )
 
 // ------------------------------------------------------------------ shapes and faces
-export type ShapeName =
-	| "circle"
-	| "square"
-	| "triangle"
-	| "rectangle"
-	| "oval"
-	| "star"
-	| "heart"
-	| "diamond"
-	| "hexagon"
-	| "sphere"
-	| "cube"
-	| "cylinder"
-	| "cone"
+/** Every shape there is a drawing for. */
+export const SHAPE_NAMES = [
+	"circle",
+	"square",
+	"triangle",
+	"rectangle",
+	"oval",
+	"star",
+	"heart",
+	"diamond",
+	"hexagon",
+	"sphere",
+	"cube",
+	"cylinder",
+	"cone",
+	"trapezoid",
+	"rhombus",
+	"rectangular-prism",
+] as const
+export type ShapeName = (typeof SHAPE_NAMES)[number]
 
 export function shapeArt(shape: ShapeName, fill: Paint = "blue"): Prim[] {
 	switch (shape) {
@@ -595,6 +601,17 @@ export function shapeArt(shape: ShapeName, fill: Paint = "blue"): Prim[] {
 				P("M14 34 L62 34 L62 86 L14 86 Z", fill),
 				P("M14 34 L38 14 L86 14 L62 34 Z", "white"),
 				P("M62 34 L86 14 L86 66 L62 86 Z", fill),
+			]
+		case "trapezoid":
+			return [P("M28 24 L72 24 L94 78 L6 78 Z", fill)]
+		case "rhombus":
+			// four sides of 60, leaning, so it isn't taken for a square on its corner
+			return [P("M35 24 L95 24 L65 76 L5 76 Z", fill)]
+		case "rectangular-prism":
+			return [
+				P("M5 42 L73 42 L73 82 L5 82 Z", fill),
+				P("M5 42 L27 20 L95 20 L73 42 Z", "white"),
+				P("M73 42 L95 20 L95 60 L73 82 Z", fill),
 			]
 		case "cylinder":
 			return [P("M20 22 L20 78 A30 10 0 0 0 80 78 L80 22 Z", fill), E(50, 22, 30, 10, "white")]

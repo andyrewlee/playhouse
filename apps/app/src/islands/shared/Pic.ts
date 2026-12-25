@@ -20,6 +20,7 @@ import {
 	picture,
 	sceneLabel,
 	scenePicture,
+	SHAPE_NAMES,
 	shapeArt,
 	type MoodName,
 	type Paint,
@@ -31,23 +32,10 @@ import { modelArt, modelLabel, type Model, type Visual } from "@playhouse/curric
 import type { Html } from "effect/ui/html"
 import { fallbackFor, wordFor } from "../../course/emoji"
 import { myPicture } from "../../course/pictures"
+import { plural } from "../../course/plural"
 
 /** Shapes @playhouse/art draws. */
-export const SHAPES: ReadonlySet<string> = new Set([
-	"circle",
-	"square",
-	"triangle",
-	"rectangle",
-	"oval",
-	"star",
-	"heart",
-	"diamond",
-	"hexagon",
-	"sphere",
-	"cube",
-	"cylinder",
-	"cone",
-])
+export const SHAPES: ReadonlySet<string> = new Set(SHAPE_NAMES)
 /** Feelings faces @playhouse/art draws. */
 export const MOODS: ReadonlySet<string> = new Set([
 	"happy",
@@ -118,17 +106,23 @@ export function barred(text: string): { lead: string; block: string } | undefine
 	return lead === m[1] ? undefined : { lead, block }
 }
 
+/** How many of its picture a visual shows, when it is a group to count: `{ picture: "apple", dots: 12 }`. */
+export const groupOf = (v: Visual): number | undefined =>
+	v.picture && v.dots !== undefined && v.dots > 1 ? v.dots : undefined
+
 /** Words for a visual, for speech and for the button's accessible name. */
 export function visualLabel(v: Visual): string {
 	if (v.text) return v.text
-	if (v.picture)
+	if (v.picture) {
+		if (groupOf(v)) return `${v.dots} ${plural(wordFor(v.picture))}`
 		return (
 			(!(v.picture.trim().toLowerCase() in PICTURES) && sceneLabel(v.picture)) || wordFor(v.picture)
 		)
+	}
 	if (v.letter) return v.letter
 	if (v.numeral !== undefined) return String(v.numeral)
 	if (v.dots !== undefined) return `${v.dots} dots`
-	if (v.shape) return v.shape
+	if (v.shape) return v.shape.replace(/-/g, " ")
 	if (v.model) return modelLabel(v.model)
 	if (v.token) return v.token.replace(/[-_]+/g, " ")
 	return "picture"
@@ -376,9 +370,22 @@ export const ModelArt = <M>(
 /** Up to this many letters a text is shown big, like a word card; longer ones are set as reading text. */
 const SHORT_TEXT = 14
 
+/** A group to count: rows of five, every picture the same size, so two groups can be matched up. */
+const PictureGroup = <M>(h: Html.H<M>, name: string, n: number) =>
+	h.span
+		.class("pic-group")
+		.attrs({ role: "img", "aria-label": `${n} ${plural(wordFor(name))}` })
+		.children(
+			Array.from({ length: n }, (_, i) =>
+				h.span.key(String(i)).attr("aria-hidden", "true").children(PictureArt(h, name)),
+			),
+		)
+
 /** What a course Visual shows, without its frame. */
 const PicInner = <M>(h: Html.H<M>, v: Visual) => {
 	const scale = v.size !== undefined ? Math.max(0.4, Math.min(1, v.size)) : undefined
+	const many = groupOf(v)
+	if (v.picture && many) return PictureGroup(h, v.picture, many)
 	if (v.picture) return PictureArt(h, v.picture, scale)
 	if (v.letter) return h.span.class("pic-glyph").children(v.letter)
 	if (v.numeral !== undefined) return h.span.class("pic-glyph").children(digits(v.numeral))

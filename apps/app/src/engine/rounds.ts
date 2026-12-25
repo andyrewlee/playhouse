@@ -23,9 +23,11 @@ import {
 	sayLetterSound,
 	soundOut,
 } from "./phonics"
+import { plural } from "../course/plural"
 import type { Choice, GenOptions, Pace, Round, Visual } from "./types"
 
 export { nearNumbers } from "./rng"
+export { plural }
 
 export function roundCount(pace: Pace): number {
 	return pace === "gentle" ? 5 : pace === "steady" ? 6 : 8
@@ -100,13 +102,6 @@ const MOOD_SCENES: Record<MoodName, { scene: string; help: string }> = {
 }
 
 // ------------------------------------------------------------------ helpers
-export function plural(word: string, n = 2): string {
-	if (n === 1) return word
-	if (/(s|x|sh|ch)$/.test(word)) return `${word}es`
-	if (/[^aeiou]y$/.test(word)) return `${word.slice(0, -1)}ies`
-	return `${word}s`
-}
-
 function numChoice(n: number): Choice {
 	return { id: `n${n}`, visual: { t: "text", text: String(n), size: "big" }, label: String(n) }
 }

@@ -1,3 +1,4 @@
+import { SHAPE_NAMES } from "@playhouse/art"
 import {
 	DIRECTIONS,
 	equationProblem,
@@ -42,10 +43,14 @@ const isInt = (n: unknown): n is number => typeof n === "number" && Number.isInt
 const stepOk = (st: DebugStep): boolean =>
 	st.arrow !== undefined ? DIRECTIONS.includes(st.arrow) : visualOk(st)
 
-/** Math tools drawn anywhere on a screen (a picture, a choice, a bin) that can't be drawn. */
+const SHAPES: ReadonlySet<string> = new Set(SHAPE_NAMES)
+
+/** Math tools and shapes anywhere on a screen (a picture, a choice, a bin) that can't be drawn. */
 function toolProblems(value: unknown): string[] {
 	if (value === null || typeof value !== "object") return []
 	return Object.entries(value).flatMap(([key, inner]) => {
+		if (key === "shape" && typeof inner === "string")
+			return SHAPES.has(inner) ? [] : [`there is no drawing of the shape "${inner}"`]
 		if (key !== "model") return toolProblems(inner)
 		const problem = modelProblem(inner as Model)
 		return problem ? [`model ${(inner as Model).kind}: ${problem}`] : []

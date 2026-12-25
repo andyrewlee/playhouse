@@ -521,6 +521,39 @@
 	.sp-choice > .pic > .pic-model {
 		max-width: none;
 	}
+	/* A group to count: rows of five, and two groups side by side so they can be matched up. */
+	.pic-group {
+		display: grid;
+		grid-template-columns: repeat(5, minmax(0, 1fr));
+		gap: 3px;
+		width: 100%;
+		container-type: inline-size;
+	}
+	.pic-group > span {
+		display: grid;
+		place-items: center;
+		aspect-ratio: 1;
+		min-width: 0;
+	}
+	.pic-group .pic-emoji {
+		font-size: 15cqw;
+	}
+	.sp-choices:has(.pic-group) {
+		align-items: stretch;
+		gap: 10px;
+	}
+	.sp-choices .sp-choice:has(> .pic > .pic-group) {
+		width: min(44vw, 340px, 55vh);
+		height: auto;
+		padding: 6px;
+	}
+	.pic:has(> .pic-group) {
+		align-items: start;
+	}
+	.sp-choices:has(.pic-group) .sp-choice:not(:has(.pic-group)) {
+		align-self: center;
+		height: var(--tap);
+	}
 	@media (max-width: 480px) {
 		.sp-choices .sp-choice:has(> .pic > .pic-model) {
 			width: 40vw;
@@ -1095,7 +1128,8 @@
 		min-width: clamp(var(--tap), 20vw, 200px);
 		min-height: clamp(var(--tap), 20vw, 200px);
 	}
-	.sp .sp-choices .sp-choice:has(.pic-line) {
+	/* A number alone needs the width, not the height: Help and Next stay in sight below it. */
+	.sp .sp-choices .sp-choice:has(.pic-line, > .pic-glyph) {
 		min-height: var(--tap);
 	}
 	.sp

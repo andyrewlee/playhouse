@@ -8,6 +8,7 @@ import { Effect, Schema, Stream } from "effect"
 import { Subscription, UiSchema } from "effect/ui"
 import { Html } from "effect/ui/html"
 import { wordFor } from "../../course/emoji"
+import { plural } from "../../course/plural"
 import { DotCard, numberWord, PictureArt } from "../shared/Pic"
 import { arrayColumns, DICE_CELLS, diceGroups, withAnswer, type Of } from "./rules"
 import {
@@ -89,7 +90,7 @@ export const CountTask = Html.component({
 					on && h.span.class("sp-count-badge").children(String(at + 1)),
 				)
 		}
-		const label = `${screen.count} ${wordFor(screen.picture)} to count`
+		const label = `${screen.count} ${plural(wordFor(screen.picture), screen.count)} to count`
 		let things
 		if (arrangement === "dice") {
 			let first = 0
