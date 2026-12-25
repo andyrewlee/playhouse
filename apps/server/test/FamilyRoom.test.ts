@@ -128,9 +128,10 @@ describe("a family", () => {
 			],
 		})
 		expect((await tool("set_worksheets", page("a".repeat(201)))).text).toContain("Put spaces")
-		expect((await tool("set_worksheets", page("How many? ".repeat(400), 30))).text).toContain(
-			"too much for",
-		)
+		// as many pages, items and letters as each may have
+		const full = page("How many? ".repeat(59), 30)
+		const all = { ...full, pages: Array.from({ length: 20 }, () => full.pages[0]) }
+		expect((await tool("set_worksheets", all)).text).toContain("too much for")
 		const long = "a ".repeat(200)
 		for (const [name, given] of [
 			["edit_lesson", { id: LESSON.id, title: long }],
