@@ -66,7 +66,7 @@ Cooler sidewalks, cleaner air and birds singing outside our windows are what mor
 
 ### Step 3. Build: a sticky-note outline on the door (8 min)
 
-**Do:** Your child picks a real request for a real family reader, such as "Grandpa should take us fishing this spring" or "Our family should have pancake breakfast every Sunday." The opinion goes on a note at the top of the door, three reason notes in a row below it, then idea notes (facts, small stories, examples) under the reason each one helps. Add one note of your own that fits nowhere, such as "I like syrup" under "It saves money."
+**Do:** Your child picks a real request for a real family reader, such as "Grandpa should take us fishing this spring" or "Our family should have pancake breakfast every Sunday." Pick something that could really happen, and make sure the reader gives an answer. The opinion goes on a note at the top of the door, three reason notes in a row below it, then idea notes (facts, small stories, examples) under the reason each one helps. Add one note of your own that fits nowhere, such as "I like syrup" under "It saves money."
 
 **Say:** "Which reason does this note help? Is there one that helps none? What should happen to it?"
 

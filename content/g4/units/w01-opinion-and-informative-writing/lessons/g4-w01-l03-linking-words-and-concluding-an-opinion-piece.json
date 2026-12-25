@@ -33,7 +33,7 @@
     {
       "id": "g4-w01-l03-c1",
       "prompt": "Say these sentences and ask your child to fill each blank with in order to, in addition, for instance or as a result: 'Kids should learn to ride a bike. ___, they could ride to the park with friends.' '___ stay safe, every rider needs a helmet.' 'Biking is good exercise. ___, it doesn't need any gas.' 'I practiced every day for a week. ___, I can ride without training wheels now.'",
-      "lookFor": "For instance, In order to, In addition, As a result, in that order, and your child can say what job each one does (example, goal, adds one more, result).",
+      "lookFor": "For instance, In order to, In addition, As a result, in that order, and your child can say what job each one does (example, goal, adds one more, result). As a result also works in the first blank if they can say why.",
       "ifNotYet": "Lay out the four cards with their jobs written under them: example, goal, one more, what happened. For each blank, ask 'What is this sentence doing?' and let your child choose the card that does that job.",
       "standards": ["W.4.1.c"],
       "milestone": "Chooses the linking phrase that fits how two ideas connect, and explains its job."

@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, over four sittings of about 30 minutes each: items 1 to 4, then items 5 to 9, and the last two for one new piece of writing. Writing whole pieces is tiring, so never ask for two on one day.
+Do the check after lesson 6, over four sittings of about 30 minutes each: items 1 to 4, then items 5 to 9, and the last two for one new piece of writing. Writing whole pieces is tiring, so never ask for two on one day. If your child writes slowly, give items 1, 2 and 4 a day each, and do two or three of the others a day. A check spread over two weeks is as good as one done in four days.
 
 - **Count what your child has already written.** Items 10 and 12 ask for a whole opinion piece, and items 11, 13 and 14 for a whole informative piece. Look in the writing folder first. If your child wrote one of these in the unit mostly on their own, with a hint or two at most, score those items from it and don't ask for it again. Use the last two sittings for the kind you can't judge from the folder. If you need both, do the second a step a day in the daily writing time. M1 and M2 are extra: leave them out if your child has had enough.
 - **Before you start:** have lined paper, a pencil, index cards, colored pencils, a book your child has read, and the model pieces from lessons 3 and 6 (Every Kid Should Learn to Play Chess and Camels: Made for the Desert) ready. Read the items below yourself.
