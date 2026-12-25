@@ -1,5 +1,5 @@
 /**
- * More pictures, for words starting g to o. Same rules as index.ts: a 100 x 100 box, y runs down,
+ * More pictures, for words starting g to o, and a firefighter. Same rules as index.ts: a 100 x 100 box, y runs down,
  * bold simple shapes a 3-year-old can name, and a WORDS entry for each picture.
  */
 import type { Paint } from "./paint"
@@ -44,6 +44,22 @@ const kidHead = (x: number, y: number, hair: Paint = "brown"): Prim[] => [
 const limb = (x1: number, y1: number, x2: number, y2: number): Prim => L(x1, y1, x2, y2, "ink", 5)
 
 export const MORE_PICTURES_B = {
+	firefighter: [
+		P("M12 98 Q12 70 50 70 Q88 70 88 98 Z", "yellow"),
+		P("M19 85 L81 85", "none", 5, "gray"),
+		P("M50 71 L50 98", "none", 3),
+		P("M38 70 L50 80 L62 70 Z", "red", 2.5),
+		C(26, 46, 5, "tan", 2.5),
+		C(74, 46, 5, "tan", 2.5),
+		C(50, 46, 24, "tan"),
+		eye(41, 45),
+		eye(59, 45),
+		P("M42 57 Q50 64 58 57", "none", 3),
+		P("M26 32 Q24 5 50 5 Q76 5 74 32 Z", "red"),
+		P("M50 5 L50 14 M36 9 Q32 18 32 30 M64 9 Q68 18 68 30", "none", 2.5),
+		P("M12 36 Q20 27 50 27 Q80 27 88 36 Q70 33 50 33 Q30 33 12 36 Z", "red"),
+		P("M41 12 L59 12 L59 22 Q58 29 50 32 Q42 29 41 22 Z", "yellow", 2.5),
+	],
 	game: [
 		P("M14 34 L62 34 L62 86 L14 86 Z", "red"),
 		P("M14 34 L38 14 L86 14 L62 34 Z", "red"),
@@ -817,6 +833,7 @@ export const MORE_WORDS_B: Record<
 	keyof typeof MORE_PICTURES_B,
 	{ word: string; syllables: number }
 > = {
+	firefighter: { word: "firefighter", syllables: 4 },
 	game: { word: "game", syllables: 1 },
 	garage: { word: "garage", syllables: 2 },
 	gate: { word: "gate", syllables: 1 },

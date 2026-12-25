@@ -4,6 +4,7 @@ import { PICTURES, WORDS, picture, toSvg, type PictureName } from "../src/index"
 
 /** Picture keys that lessons use, starting g to o, that used to fall back to emoji. */
 const KEYS = [
+	"firefighter",
 	"game",
 	"garage",
 	"gate",
@@ -85,7 +86,7 @@ const KEYS = [
 
 describe("more pictures, g to o", () => {
 	test("every key has a picture and a spoken word", () => {
-		expect(KEYS.length).toBe(77)
+		expect(KEYS.length).toBe(78)
 		for (const k of KEYS) {
 			expect(k in PICTURES, k).toBe(true)
 			const w = WORDS[k as PictureName]

@@ -175,9 +175,9 @@
       },
       {
         "type": "choose",
-        "say": "Who helps you when you are sick?",
+        "say": "Who puts out fires?",
         "options": [
-          {"picture": "doctor", "text": "a doctor"},
+          {"picture": "firefighter", "text": "a firefighter"},
           {"picture": "house", "text": "in a house"},
           {"picture": "clock", "text": "at noon"}
         ],
