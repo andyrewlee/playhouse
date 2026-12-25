@@ -111,7 +111,7 @@
       {
         "type": "choose",
         "say": "My neighbor gave me a cold look when my ball landed in her garden. What does cold mean here?",
-        "options": [{"text": "unfriendly"}, {"text": "freezing"}, {"text": "wet"}],
+        "options": [{"text": "unfriendly"}, {"text": "freezing"}, {"text": "quick"}],
         "answer": 0,
         "hints": ["Can a look have a temperature?", "The ball landed in her garden. Was the neighbor happy or upset?"],
         "praise": "Yes. A cold look is an unfriendly look."

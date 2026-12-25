@@ -85,7 +85,7 @@
       {
         "type": "choose",
         "say": "Which person is being helpful?",
-        "options": [{"text": "Jon carries the heavy bag for his neighbor."}, {"text": "Jon watches TV all afternoon."}, {"text": "Jon eats an apple."}],
+        "options": [{"text": "Jon carries the heavy bag for his neighbor."}, {"text": "Jon watches his neighbor carry a heavy bag."}, {"text": "Jon tells his neighbor that the bag looks heavy."}],
         "answer": 0,
         "hints": ["Helpful means doing something that makes things easier for someone else.", "Which one makes life easier for another person?"],
         "praise": "Yes. Carrying the bag for someone is helpful."
@@ -132,9 +132,9 @@
       {
         "type": "choose",
         "say": "Mom cooked the pasta. ___, Dad set the table. Which word shows these happened at the same time?",
-        "options": [{"text": "Meanwhile"}, {"text": "Last year"}, {"text": "Nearby"}],
+        "options": [{"text": "Meanwhile"}, {"text": "After that"}, {"text": "Nearby"}],
         "answer": 0,
-        "hints": ["Which word means at the same time?", "Nearby tells where. Last year was long ago. Which one is at the same time?"],
+        "hints": ["Which word means at the same time?", "Nearby tells where. After that means later. Which one is at the same time?"],
         "praise": "Yes. Meanwhile means at the same time."
       },
       {

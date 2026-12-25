@@ -130,7 +130,7 @@
         "say": "You are using a dictionary website with your grown-up. A box says: Type your name, birthday and email to see the full meaning. What should you do?",
         "options": [{"text": "stop and show your grown-up"}, {"text": "type it all in"}, {"text": "type a friend's information instead"}],
         "answer": 0,
-        "hints": ["Is your name and birthday private information?", "Who should decide what to do when a website asks about you?"],
+        "hints": ["Are your name and birthday private information?", "Who should decide what to do when a website asks about you?"],
         "praise": "Right. Your private information stays private. A grown-up helps you decide."
       },
       {

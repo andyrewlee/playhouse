@@ -83,7 +83,7 @@
       {
         "type": "choose",
         "say": "Nora is nimble, which means she can move quickly and easily. What does nimble mean?",
-        "options": [{"text": "slow and careful"}, {"text": "quick and light on your feet"}, {"text": "very tall"}],
+        "options": [{"text": "slow and careful"}, {"text": "quick and light on your feet"}, {"text": "too nervous to move"}],
         "answer": 1,
         "hints": ["Look right after the words which means. The author tells you.", "The sentence says she can move quickly and easily. Which choice matches?"],
         "praise": "Yes. The words which means gave you the meaning right there."
@@ -99,7 +99,7 @@
       {
         "type": "choose",
         "say": "Unlike his timid little brother, Marco talked to everyone at the party. What does timid mean?",
-        "options": [{"text": "loud and friendly"}, {"text": "shy and nervous"}, {"text": "hungry"}],
+        "options": [{"text": "loud and friendly"}, {"text": "shy and nervous"}, {"text": "small for his age"}],
         "answer": 1,
         "hints": ["The word unlike tells you the brother is the opposite of Marco.", "Marco talked to everyone. What is the opposite of that?"],
         "praise": "Yes. Unlike was an opposite clue."
