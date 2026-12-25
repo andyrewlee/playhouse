@@ -6,7 +6,7 @@ Your child will factor linear expressions by running the distributive property b
 
 ## Why it matters
 
-Expanding and factoring are two directions on the same road, and strong algebra students move both ways without thinking twice. In grade 6 your child factored with whole numbers, like 24x + 18y = 6(4x + 3y). This year the factor can be negative or a fraction, which matters later: solving (1/2)x + 3 = 10 is easier once you see it as (1/2)(x + 6) = 10. Factoring is also the first place where rewriting an expression tells you something new. 4x + 12 and 4(x + 3) are equal, but only the second one shows you the side of the square.
+Split a dinner bill, find the side of a square from the fence around it, or work out one person's share of a group order, and you are factoring: finding what repeats and how many times. In grade 6 your child factored with whole numbers, like 24x + 18y = 6(4x + 3y). This year the factor can be negative or a fraction, which matters later: solving (1/2)x + 3 = 10 is easier once you see it as (1/2)(x + 6) = 10. Factoring is also the first place where rewriting an expression tells you something new. 4x + 12 and 4(x + 3) are equal, but only the second one shows you the side of the square.
 
 ## Prep
 

@@ -6,13 +6,13 @@ Your child will expand expressions with the distributive property when the facto
 
 ## Why it matters
 
-Your child used the distributive property in grade 6 with whole numbers, like 3(2 + x) = 6 + 3x, and in the last unit to multiply negative numbers in their head. Expanding with negative and fractional factors is where most algebra sign mistakes happen, so this lesson slows down and makes the signs visible. Expanding is the tool your child will use in the next lesson to subtract whole expressions, and later this year to solve equations like −2(x − 3) = 14. Getting the signs right every time is a matter of precision, and precision is a habit your child can build now.
+Five shirts at $20 with $3 off each is 5(20 − 3), and a store that takes the $3 off only once has cheated you out of $12. Multiplying everything in the parentheses is the whole idea. Your child did it in grade 6 with whole numbers, like 3(2 + x) = 6 + 3x. Expanding with negative and fractional factors is where most algebra sign mistakes happen, so this lesson slows down and makes the signs visible. Expanding is the tool your child will use in the next lesson to subtract whole expressions, and later this year to solve equations like −2(x − 3) = 14. Getting the signs right every time is a matter of precision, and precision is a habit your child can build now.
 
 ## Prep
 
 About 10 minutes.
 
-- Gather 10 envelopes (or 10 squares of paper folded into pockets), about 40 pennies or dried beans, a few paper clips, and the 5 "IOU 1 penny" slips from lesson 1. Write 17 more penny IOU slips, for 22 in all.
+- Gather 10 envelopes (or 10 squares of paper folded into pockets), about 40 pennies or dried beans, and a few paper clips. Write 4 slips: "IOU 5 pennies" on three of them and "IOU 7 pennies" on the last.
 - Before the lesson, secretly put 4 pennies into each of 3 envelopes and seal them. Your child must not see how many.
 - Have grid paper, colored pencils in two colors, paper and a pencil.
 
@@ -36,13 +36,13 @@ About 10 minutes.
 
 ### Step 2. Take away: packets that leave the pile (9 min)
 
-**Do:** Make a new kind of packet: 2 empty envelopes clipped together with 5 penny IOUs. Write 2x − 5 on a slip beside it. Make three of these.
+**Do:** Make a new kind of packet: 2 empty envelopes clipped together with an "IOU 5 pennies" slip. Write 2x − 5 on a slip beside it. Make three of these.
 
 **Say:** "Now someone takes away all three packets. What does your pile lose?"
 
 **Your child:** "6 envelopes. And 15 IOUs." Ask "Losing 15 IOUs: is that good or bad for you?" Most children pause here, then say "Good. I don't owe them anymore, so it's like getting 15."
 
-**Do:** Write it: −3(2x − 5) = (−3)(2x) + (−3)(−5) = −6x + 15. The likely slip is −6x − 15; point back to the IOUs leaving the table. Then take away one packet made of 1 envelope and 7 IOUs: −(x − 7). Ask "What number is the minus sign multiplying by?" (−1.) So −x + 7.
+**Do:** Write it: −3(2x − 5) = (−3)(2x) + (−3)(−5) = −6x + 15. The likely slip is −6x − 15; point back to the IOUs leaving the table. Then take away one packet made of 1 envelope and the "IOU 7 pennies" slip: −(x − 7). Ask "What number is the minus sign multiplying by?" (−1.) So −x + 7.
 
 ### Step 3. Split: half the pile (7 min)
 

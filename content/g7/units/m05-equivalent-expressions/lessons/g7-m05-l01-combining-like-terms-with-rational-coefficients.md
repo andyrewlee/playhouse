@@ -6,7 +6,7 @@ Your child will add and subtract linear expressions by combining like terms when
 
 ## Why it matters
 
-In grade 6 your child combined like terms with whole numbers, like 5a + 2 + 3a = 8a + 2. This year they have learned to add and subtract positive and negative fractions and decimals, and this lesson puts the two together. It is the first move in almost every algebra problem from here on: the next lessons expand, subtract and factor expressions, and every one of them ends with combining like terms. The habit that makes it work is the same one from the rational numbers unit: turn subtraction into adding the opposite, so a term and its sign travel together and can be moved safely.
+In grade 6 your child combined like terms with whole numbers, like 5a + 2 + 3a = 8a + 2. This year they have learned to add and subtract positive and negative fractions and decimals, and this lesson puts the two together. It is how anyone keeps a tally when some things come in and others go out: hours worked and money spent, points won and lost, stock on a shelf. It is also the last step of almost every algebra problem from here on. The habit that makes it work is the same one from the rational numbers unit: turn subtraction into adding the opposite, so a term and its sign travel together and can be moved safely.
 
 ## Prep
 
