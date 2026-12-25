@@ -20,7 +20,7 @@ People also chose different sides for good reasons of their own. An enslaved man
 
 ## Prep
 
-About 10 minutes, plus a read-through of the passage on your own.
+About 10 minutes, plus a read-through of the passage on your own. In it a woman swings a hot shovel at a girl in her kitchen. If your child has seen someone hurt at home, tell them that's coming and who stops it.
 
 - Copy the four voices from Day 1, Step 3 onto four cards.
 - Write "all men are created equal" on a strip of paper and tape it up where you'll work.
