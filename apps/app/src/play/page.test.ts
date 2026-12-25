@@ -421,7 +421,7 @@ describe("the moving games", () => {
 		for (let i = 0; i < 40 && seen < 2; i++) {
 			await key("ArrowDown")
 			await turn(0.2)
-			if (/^That's/.test(caption() ?? "")) {
+			if (caption()?.startsWith("That's")) {
 				seen++
 				// so soon after an answer, another move doesn't count
 				await turn(0.5)

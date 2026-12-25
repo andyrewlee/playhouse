@@ -61,7 +61,7 @@ globalThis.fetch = (async (input: RequestInfo | URL, init?: RequestInit) => {
 	return new Response("no", { status: 404 })
 }) as typeof fetch
 
-const run = (effect: Effect.Effect<unknown, unknown, never>) => Effect.runPromiseExit(effect)
+const run = <A, E>(effect: Effect.Effect<A, E>) => Effect.runPromiseExit(effect)
 const inUse = () => {
 	const account = accountNow()
 	return account._tag === "SignedIn" ? account.device.kid : null
