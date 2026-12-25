@@ -208,4 +208,5 @@ Hemoglobin isn't the only protein your child can meet at home. Chew plain bread 
 - Charting Crescents, 1910, The Scientist, https://www.the-scientist.com/charting-crescents--1910-64836
 - FDA Approves First Gene Therapies to Treat Patients with Sickle Cell Disease, U.S. Food and Drug Administration, https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease
 - Types of mutations, Understanding Evolution, https://evolution.berkeley.edu/types-of-mutations-side-trip
+- Sickle Cell Disease: Causes and Risk Factors (the stiff strands when oxygen is low), National Heart, Lung, and Blood Institute, https://www.nhlbi.nih.gov/health/sickle-cell-disease/causes
 - Sickle Cell Disease, MedlinePlus Genetics, National Library of Medicine, https://medlineplus.gov/genetics/condition/sickle-cell-disease

@@ -81,7 +81,7 @@ About 12 minutes.
 
 *Words to know: an electron is a tiny part of an atom that has a negative charge; positive and negative are the names of the two kinds of electric charge; artificial means made by people; to detect is to notice or find; a pattern is the way something is arranged; nectar is the sweet liquid that flowers make.*
 
-A bumblebee flying across a garden can see the flowers and smell them. It is also receiving a third kind of information, which nobody suspected until a few years ago.
+A bumblebee flying across a garden can see the flowers and smell them. It is also receiving a third kind of information, which scientists confirmed only a few years ago.
 
 As a bee flies, it bumps into dust and other tiny particles in the air, and these collisions can knock electrons off its body. Electrons carry a negative charge, so a bee that has lost some of them is left with a small positive charge. A flower, in contrast, is rooted in damp soil, and on a clear day it usually has a slight negative charge compared with the air around it. Opposite charges attract. Scientists have filmed the result: before a bee has even landed, grains of pollen leap from the flower, cross the gap and stick to its fur.
 

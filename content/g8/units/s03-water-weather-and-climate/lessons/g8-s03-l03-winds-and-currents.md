@@ -84,7 +84,7 @@ About 10 minutes.
 
 In January 1992 a container ship crossing the North Pacific, from Hong Kong to the state of Washington, was caught in a violent storm. The ship rolled so steeply that several of its containers went overboard, and at least one of them burst open. It released 28,800 plastic bath toys into the ocean: yellow ducks, blue turtles, green frogs and red beavers. Because the toys had no holes to let in water, they did not sink. They would travel wherever the ocean carried them.
 
-About ten months later, beachcombers near Sitka, Alaska, began to find plastic animals on the sand. The reports reached Curtis Ebbesmeyer, an oceanographer in Seattle who studied currents partly by tracing lost objects. Scientists had long investigated currents by setting bottles adrift, but they could usually release only a few hundred at a time, and perhaps one or two in every hundred were ever recovered. Now an accident had released nearly 29,000 floating markers at a known place, on a known date.
+About ten months later, beachcombers near Sitka, Alaska, began to find plastic animals on the sand. The reports reached Curtis Ebbesmeyer, an oceanographer in Seattle who studied currents partly by tracing lost objects. Scientists had long investigated currents by setting bottles adrift, but they usually released only 500 to 1,000 at a time, and only about two in every hundred were ever recovered. Now an accident had released nearly 29,000 floating markers at a known place, on a known date.
 
 Ebbesmeyer and his colleague James Ingraham asked people along the coast to report what they found, and they soon had records of hundreds of toys. Ingraham had developed a computer model of the winds and surface currents of the North Pacific. When the two men entered the date and position of the spill, the path that the model calculated closely matched the places where the toys had come ashore. It agreed with the ducks. They then used the model to predict where toys would appear next, and some did later reach Washington State, as it had said they would.
 
@@ -195,5 +195,6 @@ On a hot day at the beach, the breeze comes in off the water in the afternoon an
 - Currents: The Coriolis Effect, NOAA Ocean Service, https://oceanservice.noaa.gov/education/tutorial_currents/04currents2.html
 - What Is a Gyre?, NOAA Ocean Service, https://oceanservice.noaa.gov/facts/gyre.html
 - Friendly Floatee Plastic Duck, Science Museum Group, https://collection.sciencemuseumgroup.org.uk/objects/co8063309/the-first-years-friendly-floatee-plastic-duck-1990-1992-toy
+- Rubber Duckies, Curtis Ebbesmeyer, Beachcombers' Alert, https://www.beachcombersalert.org/RubberDuckies.html
 - Rubber Duckies, Ocean, Johns Hopkins Magazine, https://hub.jhu.edu/magazine/2021/summer/rubber-duckies-ocean/
 - Divergence and Convergence, in The Oceans, The Open University, https://www.open.edu/openlearn/science-maths-technology/the-oceans/content-section-4.4

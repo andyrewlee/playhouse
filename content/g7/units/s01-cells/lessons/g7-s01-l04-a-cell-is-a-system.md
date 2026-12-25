@@ -94,7 +94,7 @@ Run for 3 minutes. Count the finished, correct proteins.
 
 *Words to know: to detect is to notice or find; a sequence of events is a set of steps that happen in a fixed order; an electric charge is what makes things attract or repel each other, as with static; to extract is to take out; to purify is to remove what isn't wanted.*
 
-About twenty minutes after you eat a bowl of oatmeal, sugar from it begins to enter your blood. Deep behind your stomach, in an organ called the pancreas, small clusters of beta cells detect the change. A beta cell has one main task, which is to produce insulin, a protein that signals other cells to take in sugar from the blood. Without insulin, sugar accumulates in the blood while the cells around it go hungry.
+Soon after you eat a bowl of oatmeal, sugar from it begins to enter your blood. Deep behind your stomach, in an organ called the pancreas, small clusters of beta cells detect the change. A beta cell has one main task, which is to produce insulin, a protein that signals other cells to take in sugar from the blood. Without insulin, sugar accumulates in the blood while the cells around it go hungry.
 
 A single cell has no eyes and no tongue, so how can it detect a meal? The answer lies in the sugar itself. Proteins in the cell's membrane act as open gates for sugar, and the more sugar there is in the blood, the more of it enters. Inside, the sugar is broken down, and the mitochondria use the products to build up a supply of energy. A rise in sugar outside the cell therefore becomes a rise in energy inside it.
 

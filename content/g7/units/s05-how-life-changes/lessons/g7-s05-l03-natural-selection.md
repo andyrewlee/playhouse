@@ -94,7 +94,7 @@ Do this four times.
 
 In the desert near the border of Arizona and Mexico, most of the ground is pale sand and tan rock. In a few places, however, it is black. Long ago, volcanoes poured out lava that flowed across the sand, cooled, and hardened into dark, rough stone.
 
-The rock pocket mouse, an animal small enough to sit in a tablespoon, lives on both kinds of ground. It comes out at night to gather seeds, and it is hunted by many predators, especially owls. Most rock pocket mice have sand-colored fur, which is excellent camouflage on pale rock. On the lava, however, scientists who set out harmless box traps find that most of the mice they catch are nearly black.
+The rock pocket mouse, an animal that weighs only about half an ounce, lives on both kinds of ground. It comes out at night to gather seeds, and it is hunted by many predators, especially owls. Most rock pocket mice have sand-colored fur, which is excellent camouflage on pale rock. On the lava, however, scientists who set out harmless box traps find that most of the mice they catch are nearly black.
 
 Can an owl really distinguish the two colors at night? About eighty years ago a scientist named Lee Dice investigated this question with another kind of mouse. He allowed owls to hunt in a dimly lit room in which the floor was sometimes light and sometimes dark. The owls caught more of the mice that did not match the floor. Even in very weak light, then, color can determine which mice survive.
 

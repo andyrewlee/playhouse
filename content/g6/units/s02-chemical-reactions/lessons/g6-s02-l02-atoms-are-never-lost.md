@@ -97,7 +97,7 @@ In Paris, in the 1770s, a wealthy young man named Antoine Lavoisier was doing so
 
 Lavoisier was investigating a puzzle. When a metal such as tin is heated in air, its surface changes into a dull powder, and that powder weighs more than the metal did. The best explanation of the time could not account for this. According to that explanation, a burning substance releases an invisible material called phlogiston. But if the tin had lost something, why had it become heavier?
 
-To find the answer, Lavoisier needed to control everything that could enter or leave. He placed some tin in a glass vessel, sealed it with the air still inside, and weighed the whole thing. Then he heated it until part of the tin had changed to powder, let it cool, and weighed it again. The weight was exactly the same. This was an important result. It meant that nothing had come in from the fire, and nothing had escaped through the glass.
+To find the answer, Lavoisier needed to control everything that could enter or leave. He placed some tin in a glass vessel, sealed it with the air still inside, and weighed the whole thing. Then he heated it until part of the tin had changed to powder, let it cool, and weighed it again. The weight had not changed. This was an important result. It meant that nothing had come in from the fire, and nothing had escaped through the glass.
 
 Next he opened the vessel. Air rushed in with a hiss, and when he weighed it once more, now it was heavier.
 

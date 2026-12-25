@@ -90,7 +90,7 @@ About 10 minutes.
 
 *Words to know: apparatus is the equipment used in an experiment; to emit is to give off; to absorb is to take in; infrared is a kind of light we can't see but can feel as heat; concentration is how much of one thing there is in a mixture; isotopes are heavier and lighter forms of the same kind of atom.*
 
-In August 1856, many of America's leading scientists gathered in Albany, New York. One of the shortest papers presented there was read aloud by Joseph Henry of the Smithsonian Institution, because its author did not read it herself. Her name was Eunice Foote. She was not a professor, at a time when hardly any woman was permitted to become one. Eight years earlier, at Seneca Falls, she had signed the declaration of the first great American meeting for women's rights.
+In August 1856, many of America's leading scientists gathered in Albany, New York. One very short paper was read aloud by Joseph Henry of the Smithsonian Institution, because its author did not read it herself. Her name was Eunice Foote. She was not a professor, at a time when hardly any woman was permitted to become one. Eight years earlier, at Seneca Falls, she had signed the declaration of the first great American meeting for women's rights.
 
 Foote's apparatus was simple. She placed a thermometer in each of two glass tubes of equal size, filled the tubes with different gases, set them in the sunshine and recorded their temperatures. She compared thin air with dense air, and damp air with dry. Finally she filled one tube with carbonic acid gas, the name then used for carbon dioxide. It reached 125 degrees Fahrenheit, hotter than any of the others, and after she moved it out of the sun it took many times as long to cool.
 
@@ -205,4 +205,6 @@ Blankets, car windows and winter coats are all about slowing down heat on its wa
 - How Do We Know the Build-Up of Carbon Dioxide Is Caused by Humans?, NOAA Climate.gov, https://www.climate.gov/news-features/climate-qa/how-do-we-know-build-carbon-dioxide-atmosphere-caused-humans
 - Happy 200th Birthday to Eunice Foote, NOAA Climate.gov, https://www.climate.gov/news-features/features/happy-200th-birthday-eunice-foote-hidden-climate-science-pioneer
 - Stratospheric Cooling and Vertical Fingerprinting, UCLA Newsroom, https://newsroom.ucla.edu/releases/stratospheric-cooling-vertical-fingerprinting
+- Carbon Dioxide (it rises and falls with the seasons), NASA, https://science.nasa.gov/earth/explore/earth-indicators/carbon-dioxide/
+- Signers of the Declaration of Sentiments, National Park Service, https://www.nps.gov/wori/learn/historyculture/signers-of-the-declaration-of-sentiments.htm
 - The Data: What 13C Tells Us, NOAA Global Monitoring Laboratory, https://gml.noaa.gov/ccgg/isotopes/c13tellsus.html
