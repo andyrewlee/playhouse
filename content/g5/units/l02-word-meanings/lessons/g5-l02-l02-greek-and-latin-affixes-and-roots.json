@@ -90,7 +90,11 @@
       {
         "type": "choose",
         "say": "Inter means between, rupt means break, and -ion means the act of. What is an interruption?",
-        "options": [{"text": "the act of breaking something in half"}, {"text": "a rest between two jobs"}, {"text": "the act of breaking in between, like cutting into someone's talking"}],
+        "options": [
+          {"text": "the act of breaking something in half"},
+          {"text": "a place where two roads cross"},
+          {"text": "a break in the middle of something"}
+        ],
         "answer": 2,
         "hints": ["Say the meaning of each part: inter, rupt, -ion.", "Between plus break plus the act of. Which choice puts those together?"],
         "praise": "Right. You put three parts together to build the meaning."
@@ -115,7 +119,10 @@
         "say": "Aud means hear, in- means not, and -ible means can be. What does inaudible mean?",
         "options": [{"text": "too quiet to be heard"}, {"text": "unable to be seen"}, {"text": "very loud"}],
         "answer": 0,
-        "hints": ["Start with the root aud. What does it mean?", "Not plus hear plus can be: something that cannot be heard. Which choice says that?"],
+        "hints": [
+          "Start with the root aud. What does it mean?",
+          "Not, hear, can be: put the three parts together. What can't people do?"
+        ],
         "praise": "Yes. In- flipped the meaning to not."
       },
       {

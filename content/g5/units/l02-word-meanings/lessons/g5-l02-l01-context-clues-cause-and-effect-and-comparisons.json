@@ -83,7 +83,11 @@
       {
         "type": "choose",
         "say": "Because the town had almost no rain for four months, there was a drought, and the farmers' crops dried up. What is a drought?",
-        "options": [{"text": "a long time with little or no rain"}, {"text": "a big flood after a storm"}, {"text": "a field of dead crops"}],
+        "options": [
+          {"text": "a long time with little or no rain"},
+          {"text": "a big flood that follows a storm"},
+          {"text": "a field that is full of dead crops"}
+        ],
         "answer": 0,
         "hints": ["Find the signal word because. What caused the drought?", "No rain for months made the crops dry up. Which choice matches that cause?"],
         "praise": "Yes. The cause told you what a drought is. That's a cause-and-effect clue."
@@ -91,7 +95,11 @@
       {
         "type": "choose",
         "say": "Leo is frugal, just like his grandmother, who saves every rubber band and never buys anything she does not need. What does frugal mean?",
-        "options": [{"text": "careless with money"}, {"text": "careful not to waste money or things"}, {"text": "old, like a grandmother"}],
+        "options": [
+          {"text": "careless with money and other things"},
+          {"text": "careful not to waste money or things"},
+          {"text": "old and wise, like a grandmother"}
+        ],
         "answer": 1,
         "hints": ["The words just like compare Leo to someone. Who is it?", "Grandma saves rubber bands and buys only what she needs. What is she careful about?"],
         "praise": "Right. The comparison to Grandma showed you what frugal means."
@@ -138,7 +146,7 @@
       {
         "type": "choose",
         "say": "My cousin's room is chaotic, unlike my room, where everything is in its place. What does chaotic mean?",
-        "options": [{"text": "very small"}, {"text": "very messy and disorganized"}, {"text": "neat and tidy"}],
+        "options": [{"text": "very small"}, {"text": "very messy"}, {"text": "neat and tidy"}],
         "answer": 1,
         "hints": ["Find unlike. The cousin's room is the opposite of whose room?", "In my room everything is in its place. What is the opposite of that?"],
         "praise": "Right. The contrast told you chaotic is the opposite of neat."

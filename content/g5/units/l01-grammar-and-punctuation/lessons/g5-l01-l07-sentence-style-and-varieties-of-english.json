@@ -87,16 +87,26 @@
       {
         "type": "choose",
         "say": "Which sentence adds when and where? The dog barked.",
-        "options": [{"text": "The dog barked loudly."}, {"text": "At midnight, the dog barked at the gate."}, {"text": "The big dog barked."}],
+        "options": [
+          {"text": "The big, sleepy brown dog barked loudly."},
+          {"text": "At midnight, the dog barked at the gate."},
+          {"text": "Our neighbor's dog barked and growled."}
+        ],
         "answer": 1,
-        "hints": ["Which choice tells a time?", "At midnight tells when. At the gate tells where."]
+        "hints": [
+          "Which choice tells a time?",
+          "Which choice also tells a place?"
+        ]
       },
       {
         "type": "choose",
         "say": "Which sentence combines these best? The owl hooted. The owl was in the oak tree.",
         "options": [{"text": "The owl hooted, the owl was in the oak tree."}, {"text": "The owl in the oak tree hooted."}, {"text": "The owl hooted and the owl was in the oak."}],
         "answer": 1,
-        "hints": ["Which choice says the owl only once?", "Move in the oak tree next to owl and cut the repeat."]
+        "hints": [
+          "Which choice says the owl only once?",
+          "Which owl hooted? Could you put the words that tell where right after owl?"
+        ]
       },
       {
         "type": "choose",
@@ -115,7 +125,11 @@
       {
         "type": "choose",
         "say": "Which line uses a formal register?",
-        "options": [{"text": "Hey, what's up?"}, {"text": "Good morning. May I help you find something?"}, {"text": "No way, that's so cool!"}],
+        "options": [
+          {"text": "Hey, what's up? Need a hand with that?"},
+          {"text": "Good morning. May I help you find something?"},
+          {"text": "No way, that's so cool! Where'd you get it?"}
+        ],
         "answer": 1,
         "hints": ["Which line sounds like someone at work talking to a visitor?", "Formal language uses complete sentences and polite words like may and please."]
       },

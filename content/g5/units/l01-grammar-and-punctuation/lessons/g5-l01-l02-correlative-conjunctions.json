@@ -87,14 +87,20 @@
         "say": "Which word finishes the pair? Neither the cat ___ the dog woke up.",
         "options": [{"text": "nor"}, {"text": "or"}, {"text": "and"}],
         "answer": 0,
-        "hints": ["The sentence starts with neither. Which word is its partner?", "Neither and nor both start with n. Which option is it?"]
+        "hints": [
+          "The sentence starts with neither. Which word is its partner?",
+          "Say it out loud with each choice. Neither and its partner start with the same letter."
+        ]
       },
       {
         "type": "choose",
         "say": "Which word starts the pair? ___ Sam and Lee play the drums, so our house is loud.",
         "options": [{"text": "Either"}, {"text": "Both"}, {"text": "Neither"}],
         "answer": 1,
-        "hints": ["The pair ends with and. Which first word goes with and?", "Our house is loud, so do both play, one plays, or neither plays?"]
+        "hints": [
+          "The pair ends with and. Which first word goes with and?",
+          "The house is loud. Is one of them playing, or are they playing together?"
+        ]
       },
       {
         "type": "choose",
@@ -119,7 +125,11 @@
       {
         "type": "choose",
         "say": "What does this sentence mean? Neither Ava nor Ben finished the puzzle.",
-        "options": [{"text": "Only Ava finished it."}, {"text": "Ava and Ben both finished it."}, {"text": "Ava and Ben both did not finish it."}],
+        "options": [
+          {"text": "Only Ava finished it, without Ben."},
+          {"text": "Ava and Ben finished it together."},
+          {"text": "It wasn't finished by Ava or by Ben."}
+        ],
         "answer": 2,
         "hints": ["Neither and nor say no to how many people?", "If it is no to Ava and no to Ben, who finished?"]
       },

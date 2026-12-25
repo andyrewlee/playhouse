@@ -115,7 +115,10 @@
         "say": "Sort each verb: past perfect, present perfect or future perfect?",
         "bins": [{"text": "Past perfect"}, {"text": "Present perfect"}, {"text": "Future perfect"}],
         "items": [{"text": "had eaten", "bin": 0}, {"text": "has gone", "bin": 1}, {"text": "will have finished", "bin": 2}, {"text": "had flown", "bin": 0}, {"text": "have seen", "bin": 1}, {"text": "will have grown", "bin": 2}],
-        "hints": ["Look only at the helping verbs. Which ones use had?", "Has and have are present perfect. Will have is future perfect."]
+        "hints": [
+          "Look only at the helping verbs. Which ones use had?",
+          "Which helping verbs connect to right now? Which ones look ahead?"
+        ]
       },
       {
         "type": "choose",

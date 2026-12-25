@@ -116,7 +116,10 @@
         "say": "Thin, slender and scrawny are synonyms. Which one sounds like a compliment?",
         "options": [{"text": "slender"}, {"text": "scrawny"}, {"text": "thin"}],
         "answer": 0,
-        "hints": ["Say each word in a sentence about a person. Which one sounds nicest?", "Scrawny sounds too thin and weak, and thin is plain. Which one sounds graceful?"],
+        "hints": [
+          "Say each word in a sentence about a person. Which one sounds nicest?",
+          "Which one sounds weak? Which one is plain? Which one would you like someone to say about you?"
+        ],
         "praise": "Yes. Synonyms can give different feelings. Slender sounds kind."
       },
       {
@@ -137,7 +140,11 @@
       {
         "type": "choose",
         "say": "Read: The desert was dry and empty. A good friend will never desert you. What does desert mean in the second sentence?",
-        "options": [{"text": "a dry, sandy place"}, {"text": "a sweet treat after dinner"}, {"text": "to leave someone alone when they need you"}],
+        "options": [
+          {"text": "a dry, sandy place"},
+          {"text": "to leave someone who needs you"},
+          {"text": "a sweet treat after dinner"}
+        ],
         "answer": 1,
         "hints": ["In the second sentence, is desert a place or something a friend does?", "A good friend will never do this to you. Which meaning fits?"],
         "praise": "Right. In the second sentence it's an action, said dih-ZURT."
@@ -145,7 +152,11 @@
       {
         "type": "choose",
         "say": "The baby slept soundly all night, unlike her restless twin, who tossed and turned until morning. What does restless mean?",
-        "options": [{"text": "unable to stay still or calm"}, {"text": "very sleepy"}, {"text": "happy and quiet"}],
+        "options": [
+          {"text": "unable to stay calm or still"},
+          {"text": "very sleepy after a long day"},
+          {"text": "happy and quiet"}
+        ],
         "answer": 0,
         "hints": ["Restless is the opposite of which words about the first baby?", "One baby slept soundly. The other tossed and turned. What is restless?"],
         "praise": "Yes. Slept soundly and restless are opposites, and each helps explain the other."

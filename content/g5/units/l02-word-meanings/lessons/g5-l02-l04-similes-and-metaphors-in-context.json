@@ -88,7 +88,11 @@
       {
         "type": "choose",
         "say": "After the argument, Jada's voice was ice when she said hello. What does the metaphor mean?",
-        "options": [{"text": "she was shivering"}, {"text": "her voice was cold and unfriendly"}, {"text": "she had a sore throat"}],
+        "options": [
+          {"text": "she was shivering with cold"},
+          {"text": "her voice sounded unfriendly"},
+          {"text": "she had a very sore throat"}
+        ],
         "answer": 1,
         "hints": ["What is compared to ice?", "There was just an argument. How might Jada sound when she says hello?"],
         "praise": "Yes. Ice is cold, and after an argument her voice felt cold and unfriendly."
@@ -127,7 +131,11 @@
       {
         "type": "choose",
         "say": "Read: Our classroom was a beehive before the science fair. Students buzzed from table to table, and every desk hummed with work. What does this extended metaphor show?",
-        "options": [{"text": "there were bugs in the room"}, {"text": "the room was busy and full of activity"}, {"text": "the room was quiet and calm"}],
+        "options": [
+          {"text": "there were bugs in the room"},
+          {"text": "the room was busy and lively"},
+          {"text": "the room was quiet and calm"}
+        ],
         "answer": 1,
         "hints": ["The classroom is a beehive, students buzzed, desks hummed. What are bees in a hive like?", "Bees in a hive are always moving and working. What does that say about the classroom?"],
         "praise": "Right. The metaphor kept going for three ideas, all showing a busy room."
@@ -135,7 +143,11 @@
       {
         "type": "choose",
         "say": "The old floorboards groaned as we tiptoed up the stairs. What do the floorboards really do?",
-        "options": [{"text": "make a creaking sound under our weight"}, {"text": "feel tired and sore"}, {"text": "break apart"}],
+        "options": [
+          {"text": "creak under our weight"},
+          {"text": "feel tired and sore"},
+          {"text": "break apart under our feet"}
+        ],
         "answer": 0,
         "hints": ["Can floorboards really feel or groan like a person?", "When you step on old wood, what sound does it make?"],
         "praise": "Yes. That's personification. The boards creaked, like a person groaning."

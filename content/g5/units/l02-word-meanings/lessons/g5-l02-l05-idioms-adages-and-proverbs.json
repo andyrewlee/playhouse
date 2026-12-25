@@ -81,7 +81,11 @@
       {
         "type": "choose",
         "say": "I'm on thin ice with my teacher after forgetting my homework twice this week. What does on thin ice mean?",
-        "options": [{"text": "ice skating on a pond"}, {"text": "in a risky spot, close to getting in trouble"}, {"text": "being treated coldly by the teacher"}],
+        "options": [
+          {"text": "ice skating on a pond"},
+          {"text": "close to getting in trouble"},
+          {"text": "being treated coldly by the teacher"}
+        ],
         "answer": 1,
         "hints": ["What could happen if you walk on thin ice?", "Forgetting homework twice could lead to what? Which choice matches that danger?"],
         "praise": "Yes. Thin ice could crack, and one more missed homework could mean trouble."
@@ -89,7 +93,11 @@
       {
         "type": "choose",
         "say": "Mia wanted to join four clubs, play soccer and learn guitar this fall. Her mom warned her not to bite off more than she could chew. What does the idiom mean?",
-        "options": [{"text": "don't take on more than you can handle"}, {"text": "don't eat too fast"}, {"text": "don't try anything new"}],
+        "options": [
+          {"text": "don't take on too much at once"},
+          {"text": "don't eat so fast that you choke"},
+          {"text": "don't ever try anything new"}
+        ],
         "answer": 0,
         "hints": ["Is this really about food? What is Mia trying to do?", "Too big a bite is too much to chew. What is too much for Mia?"],
         "praise": "Right. The situation shows it's about too many activities, not food."
@@ -97,7 +105,11 @@
       {
         "type": "choose",
         "say": "Don't count your chickens before they hatch. When would someone say this proverb?",
-        "options": [{"text": "when a friend is feeding chickens on a farm"}, {"text": "when a friend finishes chores early"}, {"text": "when a friend spends prize money before the contest is even over"}],
+        "options": [
+          {"text": "when a friend is feeding chickens on a farm"},
+          {"text": "when a friend finishes her chores early"},
+          {"text": "when a friend spends a prize before winning it"}
+        ],
         "answer": 2,
         "hints": ["Not every egg hatches. What is the advice about being sure too soon?", "Which friend is acting as if something good already happened before it really has?"],
         "praise": "Yes. The proverb warns: don't be sure of something before it happens."
@@ -128,7 +140,11 @@
       {
         "type": "choose",
         "say": "Losing the first game was a blessing in disguise, because the team practiced harder and won the next five. What does a blessing in disguise mean?",
-        "options": [{"text": "a gift wrapped in a costume"}, {"text": "a trick someone plays on you"}, {"text": "something that seems bad at first but turns out good"}],
+        "options": [
+          {"text": "a gift wrapped in a costume"},
+          {"text": "a trick that someone plays on you"},
+          {"text": "a bad thing that turns out good"}
+        ],
         "answer": 2,
         "hints": ["Was losing good or bad at first? What happened because of it?", "A disguise hides what something really is. What was hiding inside the loss?"],
         "praise": "Yes. The loss looked bad but led to something good."
@@ -136,7 +152,11 @@
       {
         "type": "choose",
         "say": "What does the saying Don't judge a book by its cover mean?",
-        "options": [{"text": "don't decide what something or someone is like just from how it looks"}, {"text": "always read a book before you buy it"}, {"text": "books with plain covers are the best ones"}],
+        "options": [
+          {"text": "looks can fool you, so find out more"},
+          {"text": "always read a book before you buy it"},
+          {"text": "books with plain covers are the best ones"}
+        ],
         "answer": 0,
         "hints": ["Is this saying only about books?", "A plain cover can hide a great story. How could that be true of people or things?"],
         "praise": "Right. It's about people and things, not just books."

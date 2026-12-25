@@ -110,7 +110,11 @@
       {
         "type": "choose",
         "say": "Your science book about plants uses the word stomata. Where should you look first to find what it means in that book?",
-        "options": [{"text": "the glossary at the back of the book"}, {"text": "a thesaurus"}, {"text": "the table of contents"}],
+        "options": [
+          {"text": "the glossary at the back"},
+          {"text": "a thesaurus in the library"},
+          {"text": "the table of contents"}
+        ],
         "answer": 0,
         "hints": ["Which reference explains the important words of one book?", "A thesaurus gives synonyms. Which tool gives a meaning written for this book?"],
         "praise": "Right. A glossary explains words the way that book uses them."

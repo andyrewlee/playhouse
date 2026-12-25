@@ -105,9 +105,17 @@
       {
         "type": "choose",
         "say": "Which sentence shows the song title correctly?",
-        "options": [{"text": "We sang \"The Star-Spangled Banner\" at the game."}, {"text": "We sang The Star-Spangled Banner at the game."}, {"text": "We sang the star-spangled banner at the game."}],
-        "answer": 0,
-        "hints": ["A song is a short work. What marks does it need?", "Which choice has quotation marks and capital letters?"]
+        "options": [
+          {"text": "\"We sang The Star-Spangled Banner at the game.\""},
+          {"text": "We sang The Star-Spangled Banner at the game."},
+          {"text": "We sang \"the star-spangled banner\" at the game."},
+          {"text": "We sang \"The Star-Spangled Banner\" at the game."}
+        ],
+        "answer": 3,
+        "hints": [
+          "A song is a short work. What marks does it need?",
+          "Do the marks go around the title or around the whole sentence? Which words of a title get capitals?"
+        ]
       },
       {
         "type": "choose",
@@ -128,7 +136,10 @@
         "say": "Add -ness to happy. Which spelling is correct?",
         "options": [{"text": "happyness"}, {"text": "happiness"}, {"text": "happness"}],
         "answer": 1,
-        "hints": ["Happy ends in a consonant and then y. What happens to that y before most suffixes?", "Change the y to i, then add -ness."]
+        "hints": [
+          "Happy ends in a consonant and then y. What happens to that y before most suffixes?",
+          "What letter does it turn into? Is every other letter still there?"
+        ]
       },
       {"type": "done", "say": "You showed titles the right way and checked tricky spellings.", "offscreen": "Write the titles of your three favorite books and one favorite song, showing each one correctly."}
     ]

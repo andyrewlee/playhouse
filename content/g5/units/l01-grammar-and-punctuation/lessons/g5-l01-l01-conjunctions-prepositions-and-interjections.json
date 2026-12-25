@@ -84,7 +84,11 @@
       {
         "type": "choose",
         "say": "In this sentence, what job does but do? We hiked up the hill, but we never reached the top.",
-        "options": [{"text": "It joins two ideas and shows a contrast."}, {"text": "It tells where we hiked."}, {"text": "It shows a sudden feeling."}],
+        "options": [
+          {"text": "It shows that two ideas contrast."},
+          {"text": "It tells where and when we hiked."},
+          {"text": "It shows a sudden, strong feeling."}
+        ],
         "answer": 0,
         "hints": ["Look at the words on each side of but. Are they two whole ideas?", "Do the two ideas agree, or does the second one go against what you'd expect?"]
       },
