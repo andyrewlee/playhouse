@@ -222,10 +222,26 @@ describe("Next in the player", () => {
 		expect(at()).toBe("1")
 		expect(nextOne()).not.toBeNull()
 		expect(nextOne()).not.toBe(first)
+		expect(nextOne()?.classList.contains("sp-next-first")).toBe(true)
 
 		const css = await Bun.file(new URL("./styles.css", import.meta.url)).text()
-		expect(css).toMatch(/\.sp-actions \.sp-next \{\s*animation: sp-next-pause 0\.5s !important;/)
+		expect(css).toMatch(
+			/\.sp-actions \.sp-next-first \{\s*animation: sp-next-pause 0\.5s !important;/,
+		)
 		expect(css).toMatch(/@keyframes sp-next-pause \{\s*from,\s*to \{\s*pointer-events: none;/)
+	})
+})
+
+describe("Next after an answer", () => {
+	test("works at once: there is no pause on it", async () => {
+		await mount("lesson/g3-m01-l01/play")
+		for (let i = 0; i < 6 && !document.querySelector(".sp-help"); i++)
+			await click(document.querySelector(".sp-next"))
+		for (let h = 0; h < 3; h++) await click(document.querySelector(".sp-help"))
+		await click(document.querySelector(".sp-body button.show-answer"))
+		const next = document.querySelector(".sp-next")
+		expect(next).not.toBeNull()
+		expect(next?.classList.contains("sp-next-first")).toBe(false)
 	})
 })
 

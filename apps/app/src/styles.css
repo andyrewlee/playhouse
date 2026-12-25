@@ -466,8 +466,9 @@
 		padding-block: 14px 12px;
 		background: linear-gradient(transparent, var(--background) 14px);
 	}
-	/* A child's second quick tap on Next must not press the next screen's Next too, with "reduce motion" on as well. */
-	.sp-actions .sp-next {
+	/* A child's second quick tap on Next must not press the next screen's Next too, with "reduce motion" on as well.
+	   Only where Next is there from the start: after an answer a quick tap on it is meant. */
+	.sp-actions .sp-next-first {
 		animation: sp-next-pause 0.5s !important;
 	}
 	.sp-actions .btn,

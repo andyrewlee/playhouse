@@ -1153,7 +1153,8 @@ export const ScreenPlayerNoDeps = Html.component({
 							h.button
 								// a new button for each screen, so its short pause (styles.css) starts again
 								.key(`next-${key}`)
-								.class("btn btn-big sp-next")
+								// there as the screen opens; after an answer it comes when it is wanted
+								.class("btn btn-big sp-next", !scored && "sp-next-first")
 								.attr("type", "button")
 								.on("click", Msg.ClickedNext())
 								.children(
