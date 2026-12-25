@@ -2459,7 +2459,7 @@ def trace_cell(c, it, box, ctx):
             model = to_int(it.get("model_lines"), 0) or 0
             cm = to_int(it.get("size_cm")) if round_or_cross else None
             if cm:      # one, as big as it asks for (or as the box allows, which warns below)
-                side = min(cm * CM / 0.84, bh * 1.1, bw)
+                side = min(cm * CM / 0.8, bh * 1.1, bw)
                 bx, by, bw, bh, default_n = bx + (bw - side) / 2, by + (bh - side) / 2, side, side, 1
             length = draw_stroke(c, stroke, bx, by, bw, bh, n_str or default_n, None if under else pf,
                                  None if under else pt, ctx, guide=guide, under=under, model=model)
