@@ -116,8 +116,8 @@
         "options": [{"picture": "bus"}, {"picture": "bat"}, {"picture": "box"}],
         "answer": 0,
         "hints": [
-          "What sound does the middle letter make?",
-          "Start at the first letter and slide the sounds together."
+          "What sound lives at the middle letter?",
+          "Drive your finger slowly over every letter, then zoom back and say it fast."
         ]
       },
       {
@@ -127,8 +127,8 @@
         "options": [{"picture": "top"}, {"picture": "tub"}, {"picture": "tag"}],
         "answer": 1,
         "hints": [
-          "What sound does the middle letter make?",
-          "Start at the first letter and slide the sounds together."
+          "What sound lives at the middle letter?",
+          "Drive your finger slowly over every letter, then zoom back and say it fast."
         ]
       },
       {
@@ -138,8 +138,8 @@
         "answer": 0,
         "phoneme": "r",
         "hints": [
-          "Can you say the sounds a little closer together?",
-          "Say them fast, like one word."
+          "What is the robot trying to say?",
+          "Push the three robot sounds together, fast, into one word."
         ]
       },
       {
@@ -149,8 +149,8 @@
         "answer": 1,
         "phoneme": "b",
         "hints": [
-          "Can you say the sounds a little closer together?",
-          "Say them fast, like one word."
+          "What is the robot trying to say?",
+          "Push the three robot sounds together, fast, into one word."
         ]
       },
       {
@@ -160,8 +160,8 @@
         "answer": 2,
         "phoneme": "m",
         "hints": [
-          "Can you say the sounds a little closer together?",
-          "Say them fast, like one word."
+          "What is the robot trying to say?",
+          "Push the three robot sounds together, fast, into one word."
         ]
       },
       {
@@ -188,7 +188,7 @@
         "type": "build-word",
         "say": "Make the word cup.",
         "word": "cup",
-        "letters": ["c", "u", "p", "o", "k"],
+        "letters": ["c", "u", "p", "o", "t"],
         "hints": [
           "What sound do you hear first in cup?",
           "What sound is in the middle of cup, and what sound is last?"

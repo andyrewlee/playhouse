@@ -112,8 +112,8 @@
         "options": [{"text": "my"}, {"text": "you"}, {"text": "to"}],
         "answer": 1,
         "hints": [
-          "What is the first letter of each word?",
-          "Look for y at the start and u at the end."
+          "What sound do you hear first in you?",
+          "Look for y at the start, then the heart part, o and u."
         ]
       },
       {
@@ -123,8 +123,8 @@
         "options": [{"text": "said"}, {"text": "sad"}, {"text": "see"}],
         "answer": 0,
         "hints": [
-          "What is the last letter of each word?",
-          "Which one starts with s, ends with d and has 4 letters?"
+          "What sound do you hear first in said?",
+          "Look for s first, d last, and two heart letters in the middle."
         ]
       },
       {
@@ -145,8 +145,8 @@
         "options": [{"picture": "bag"}, {"picture": "bug"}, {"picture": "bus"}],
         "answer": 1,
         "hints": [
-          "What sound does the middle letter make?",
-          "Start at the first letter and slide the sounds together."
+          "What sound lives at the middle letter?",
+          "Drive your finger slowly over every letter, then zoom back and say it fast."
         ]
       },
       {
@@ -156,8 +156,8 @@
         "options": [{"picture": "mug"}, {"picture": "mop"}, {"picture": "map"}],
         "answer": 0,
         "hints": [
-          "What sound does the middle letter make?",
-          "Start at the first letter and slide the sounds together."
+          "What sound lives at the middle letter?",
+          "Drive your finger slowly over every letter, then zoom back and say it fast."
         ]
       },
       {
@@ -167,8 +167,8 @@
         "options": [{"picture": "rat"}, {"picture": "ram"}, {"picture": "rug"}],
         "answer": 2,
         "hints": [
-          "What sound does the middle letter make?",
-          "Start at the first letter and slide the sounds together."
+          "What sound lives at the middle letter?",
+          "Drive your finger slowly over every letter, then zoom back and say it fast."
         ]
       },
       {
@@ -178,8 +178,8 @@
         "options": [{"picture": "sun"}, {"picture": "sit"}, {"picture": "sad"}],
         "answer": 0,
         "hints": [
-          "What sound does the middle letter make?",
-          "Start at the first letter and slide the sounds together."
+          "What sound lives at the middle letter?",
+          "Drive your finger slowly over every letter, then zoom back and say it fast."
         ]
       },
       {

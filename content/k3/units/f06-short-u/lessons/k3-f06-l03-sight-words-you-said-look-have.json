@@ -114,8 +114,8 @@
         "options": [{"text": "to"}, {"text": "go"}, {"text": "dog"}],
         "answer": 1,
         "hints": [
-          "What is the first letter of each word?",
-          "Look for g at the start and o at the end."
+          "What sound do you hear first in go?",
+          "Look for g at the start, then the heart letter o."
         ]
       },
       {
@@ -125,8 +125,8 @@
         "options": [{"text": "can"}, {"text": "cat"}, {"text": "and"}],
         "answer": 0,
         "hints": [
-          "What is the last letter of each word?",
-          "Look for c at the start and n at the end."
+          "Does can have a tricky part, or does every letter say its sound?",
+          "Say all three sounds and listen for the very last one."
         ]
       },
       {
@@ -136,8 +136,8 @@
         "options": [{"text": "my"}, {"text": "you"}, {"text": "to"}],
         "answer": 1,
         "hints": [
-          "What is the first letter of each word?",
-          "Look for y at the start and u at the end."
+          "What sound do you hear first in you?",
+          "Look for y at the start, then the heart part, o and u."
         ]
       },
       {
@@ -147,8 +147,8 @@
         "options": [{"text": "said"}, {"text": "sad"}, {"text": "see"}],
         "answer": 0,
         "hints": [
-          "What is the last letter of each word?",
-          "Which one starts with s, ends with d and has 4 letters?"
+          "What sound do you hear first in said?",
+          "Look for s first, d last, and two heart letters in the middle."
         ]
       },
       {
@@ -158,8 +158,8 @@
         "options": [{"text": "like"}, {"text": "log"}, {"text": "look"}],
         "answer": 2,
         "hints": [
-          "What is the last letter of each word?",
-          "Look for l at the start and k at the end."
+          "What are the two letters in the heart part of look?",
+          "Look for l first, k last, and two o's in the middle."
         ]
       },
       {
@@ -235,8 +235,8 @@
         "options": [{"text": "have"}, {"text": "hat"}, {"text": "is"}],
         "answer": 0,
         "hints": [
-          "What is the last letter of each word?",
-          "Look for h at the start and e at the end."
+          "What sound do you hear first in have?",
+          "Look for h at the start and the quiet heart letter e at the end."
         ]
       },
       {
@@ -246,8 +246,8 @@
         "options": [{"text": "look"}, {"text": "like"}, {"text": "is"}],
         "answer": 1,
         "hints": [
-          "What is the last letter of each word?",
-          "Look for l at the start and e at the end."
+          "What sound do you hear first in like?",
+          "Look for l at the start, then the heart part, i and e."
         ]
       },
       {

@@ -31,13 +31,13 @@ Find a picture book where characters talk a lot, and a two-page spread with said
 
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them.*
 
-### Step 1. Review sounds: old snap words, then a guess (3 min)
+### Step 1. Review sounds: old snap words, then who is talking? (3 min)
 
-**Do:** Flash the 12 earlier snap words (I, a, the, see, like, is, to, and, go, can, we, my) in mixed order, fast. Then open the picture book to your two pages, show your child the said card, and ask for a guess before you count together with your finger.
+**Do:** Flash the 12 earlier snap words (I, a, the, see, like, is, to, and, go, can, we, my) in mixed order, fast. Then read your two picture book pages aloud. Your child listens for one little word that comes back every time someone talks, and puts a hand by their mouth when they hear it. Then show them the said card.
 
-> **Say:** "Snap them fast! ... This word is said. It's in almost every story. Guess: how many times is it on these two pages?"
+> **Say:** "Snap them fast! ... Now listen. One little word keeps coming back when someone talks. What is it?"
 
-**Your child says or does:** Guesses run wild, from 2 to "a hundred". Write their guess down. Count together; it's usually 3 to 6. Say "Close! By the end of today, you'll read every one of them yourself."
+**Your child says or does:** "Said!" Some children say a name, because names come back too. Read one line again and lean on it: "'Hello,' SAID the bear." Then: "By the end of today, you'll read every said yourself."
 
 ### Step 2. New today: map look and have (3 min)
 
@@ -75,9 +75,9 @@ Find a picture book where characters talk a lot, and a two-page spread with said
 
 ### Step 6. Quick check: back to the book (1 min)
 
-**Do:** Open the picture book to the same two pages. Your child finds and reads every said, and you read the rest. Check their guess from Step 1.
+**Do:** Open the picture book to the same two pages. Your child finds and reads every said, and you read the rest.
 
-> **Say:** "Your turn to read every said. I'll read everything else. Was your guess close?"
+> **Say:** "Your turn to read every said. I'll read everything else."
 
 **Your child says or does:** They read each said as you reach it. Add the four new cards to their snap word envelope.
 

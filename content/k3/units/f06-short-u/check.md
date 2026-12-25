@@ -344,7 +344,7 @@ Tick the score as you go.
 **L.K.1a** (Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%).)
 - Revisit: k3-f06-l04, k3-f03-l04
 - Letter formation practice (k3-pr-handwriting): 3 letters a day, start at the dot, say the strokes.
-- Write in fun materials: shaving cream, chalk, a steamy window.
+- Write in fun materials: a tray of sugar or sand, chalk, a steamy window.
 - Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.
 
 **RF.K.4** (Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%).)
