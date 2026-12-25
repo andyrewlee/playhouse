@@ -139,7 +139,7 @@ Fold paper into three columns: Job, Print, Online. List jobs: find a word fast; 
 4. "In a dictionary entry, what does a label such as Law or Biology before a meaning tell you?" **Answer:** that this meaning is the one used in that subject
 5. "The magazine prints a digest of the best letters each month. How do you say digest, and what does it mean?" **Answer:** DY-jest, a noun meaning a short summary or collection
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, ask, "Naming word or action?" before looking at how it is said, then read each meaning aloud in the sentence. Play Stress switch this week and ask items 1 and 5 again.
 
 ## Hands-on activities
 

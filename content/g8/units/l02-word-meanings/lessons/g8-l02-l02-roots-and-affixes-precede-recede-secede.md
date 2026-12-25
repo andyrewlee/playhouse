@@ -128,7 +128,7 @@ Write: "PROCEDURE cedeWord(prefix): SAY prefix + cede. SAY meaning of prefix + g
 4. "Ab- means away and duc means lead. In the old story, pirates abduct the princess. What does abduct mean?" **Answer:** to take someone away by force, to kidnap
 5. "Which is spelled correctly: procede, proceed or proseed?" **Answer:** proceed
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, put the parts on cards, move a coin to act each one out, then try the meaning in the sentence. Exceed, proceed and succeed go on their own card. Play Root relay race and ask again.
 
 ## Hands-on activities
 

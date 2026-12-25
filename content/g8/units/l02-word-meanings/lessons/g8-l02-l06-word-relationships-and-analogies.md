@@ -133,7 +133,7 @@ Draw a flowchart together. Start: read the first pair. Box: write a bridge sente
 4. "How are vaccine and immunity related?" **Answer:** cause and effect: a vaccine helps cause immunity to a disease
 5. "Not a mild disagreement but a feud: the two families hadn't spoken in forty years. What is a feud, and what relationship helped?" **Answer:** a long, bitter quarrel between people or families; degree, signaled by not a mild disagreement but
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, say the first pair as a sentence, "An odometer measures distance," then put the second pair into the same sentence, in the same order. Play Analogy chains and ask items 1 and 3 again.
 
 ## Hands-on activities
 

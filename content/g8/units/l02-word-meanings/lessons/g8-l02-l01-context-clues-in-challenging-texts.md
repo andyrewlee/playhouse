@@ -134,7 +134,7 @@ Write a rule: "IF the word comes right after to, THEN it is an action." Test it 
 4. "The lifeguards will patrol the beach until sunset. What job does patrol do, how do you know, and what does it mean?" **Answer:** a verb, because it comes after will and tells what the lifeguards will do; it means to walk or move around an area to watch over it
 5. "After two hours of shouting, the meeting was in chaos. People talked over each other, someone knocked over the coffee, and no one could remember the first item on the list. What does chaos mean?" **Answer:** complete confusion and disorder; inferred from the whole paragraph
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, circle every clue word near the hard one: unlike, because, or. Then put your child's meaning in its place and read it aloud. Play Clue type sort and ask the missed ones again.
 
 ## Hands-on activities
 

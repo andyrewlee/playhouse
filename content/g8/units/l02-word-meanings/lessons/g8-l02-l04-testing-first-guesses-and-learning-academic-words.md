@@ -149,7 +149,7 @@ Start with "significant means big." Write five test cases on cards: "The deciphe
 4. "Is papyrus a word useful in many subjects, or mostly in one? Why?" **Answer:** mostly one (history of ancient Egypt), because it names the paper ancient Egyptians made from a reed
 5. "Use significant in a sentence about your own life." **Answer:** any sentence where significant means important or large enough to matter, such as: Moving to a new school was a significant change for me.
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, put the first guess into the sentence and ask, "Does it still make sense?" Then use the word about something at home. Play Academic word talk show and ask items 1 and 2 again.
 
 ## Hands-on activities
 

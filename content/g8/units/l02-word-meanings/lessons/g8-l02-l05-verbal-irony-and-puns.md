@@ -148,7 +148,7 @@ Your child plays a robot that understands only the literal words. You read a car
 4. "A sign at the pool says No swimming. Is that a pun, irony or neither? What would make it situational irony?" **Answer:** neither, it is a literal rule; it would be situational irony if, for example, the lifeguard who put up the sign were the first person caught swimming
 5. "What is the difference between verbal irony and situational irony?" **Answer:** verbal irony is something a person says that means something different from the words; situational irony is an event that turns out the opposite of what was expected
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, ask two things: "Did somebody say it, or did it just happen? What would an honest person say here?" Play Irony radio this week and ask items 1, 3 and 5 again.
 
 ## Hands-on activities
 

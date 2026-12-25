@@ -132,7 +132,7 @@ Write the program's rules: add 2 points for resolute, confident, leader, persist
 4. "A company says its product is gently used. What is the plain meaning, and why might it choose those words?" **Answer:** it is used or secondhand; gently used sounds better and makes buyers feel the item is in good condition
 5. "Headline A: Team owner explains decision to move team. Headline B: Team owner defends decision to move team. Which headline suggests the decision is under attack, and how?" **Answer:** Headline B, because defends suggests the owner is answering criticism or attacks
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, say each word about your child, "You're so bullheaded, you're so resolute," and ask how each one feels. Play Compliment or complaint this week and ask items 1 and 5 again.
 
 ## Hands-on activities
 
