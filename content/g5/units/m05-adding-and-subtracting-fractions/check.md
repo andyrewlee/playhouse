@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, on a day when your child is rested. It takes about 30 minutes, one-on-one, and can be split over two days.
+Do the check after lesson 6, on a day when your child is rested. It takes about 40 minutes, one-on-one, and works well split over two days (items 1 to 5, then items 6 to 10).
 
 - Call it a game: "Let's see how well you can add and subtract fractions now."
 - Have paper, a pencil and the fraction strips on the table. Your child may draw a model or write steps for any item, unless the item says not to work it out exactly.
