@@ -10,7 +10,7 @@ This is what division really is: sharing a number fairly, one place at a time. T
 
 ## Prep
 
-About 5 minutes.
+About 5 minutes, or about 12 if the 1s and 10s from last lesson still have to be cut.
 
 - Get out the place-value disks (last lesson's paper money): about 40 each of 1 and 10, and 10 of 100. Put the spare disks in a bowl: that's the bank.
 - Get 6 cups or small plates. Day 1 uses 4 at most.

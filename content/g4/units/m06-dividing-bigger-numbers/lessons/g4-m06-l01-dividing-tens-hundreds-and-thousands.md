@@ -97,7 +97,7 @@ The app game asks the same question over and over: which unit? Before each tap, 
 
 ## If your child needs more support
 
-- Stay with tens for a few days (60 ÷ 2, 150 ÷ 5, 280 ÷ 4) and deal real $10 bills into envelopes before writing anything.
+- Stay with tens for a few days (60 ÷ 2, 150 ÷ 5, 280 ÷ 4) and deal paper $10 bills into envelopes before writing anything.
 - Write the unit as a word under every number: "24 hundreds", "4 hundreds". Drop the words when your child says them without looking.
 - If a basic fact is slow, practice just that family for a few minutes a day. 24 ÷ 6 has to be quick before 2,400 ÷ 6 can be.
 
@@ -154,4 +154,4 @@ Your child picks a basic fact, such as 42 ÷ 7 = 6, and writes it on the bottom 
 
 ## Connect to life
 
-Big round numbers get split all the time. A grandparent's $300 birthday gift shared by 3 cousins, a pack of 1,200 stickers split between 4 kids, a 1,200-piece puzzle sorted into 4 bowls by color. When one comes up, ask "What basic fact is hiding in there, and what unit?" Let your child find the share in their head, then check it by multiplying.
+Big round numbers get split all the time. A $300 prize shared by 3 winners, a pack of 1,200 stickers split between 4 kids, a 1,200-piece puzzle sorted into 4 bowls by color. When one comes up, ask "What basic fact is hiding in there, and what unit?" Let your child find the share in their head, then check it by multiplying.

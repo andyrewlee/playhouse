@@ -33,7 +33,7 @@ About 5 minutes.
 
 **Say:** "Will 38 share evenly into 4 bowls? Guess first. Then deal them out, one round at a time."
 
-**Your child:** They deal 9 into each bowl and hold 2. Some want to keep dealing: "One more each!" Ask "Can every bowl get one more?" Write 38 ÷ 4 = 9 R2 and say "R means remainder, the part left over."
+**Your child:** They deal 9 into each bowl and hold 2. (If the pasta comes out even, add one piece and deal again.) Some want to keep dealing: "One more each!" Ask "Can every bowl get one more?" Write 38 ÷ 4 = 9 R2 and say "R means remainder, the part left over."
 
 ### Step 2. Share: 75 with disks, and know when to stop (7 min)
 
@@ -151,7 +151,7 @@ Two or more players. Each round, one player rolls one die for the divisor (rerol
 
 **You need:** packaged food from the pantry or fridge, paper, a pencil
 
-Your child hunts for things that come in packs: eggs in a carton of 12, granola bars in a box of 6, yogurt cups in a 4-pack, juice boxes in an 8-pack. For each, you name a number of people or days ("Grandma's 5 visitors this weekend", "the 7 school days until the next shop") and your child writes the division, the remainder and what the remainder means: "12 eggs for 5 people is 2 each with 2 left for the cook." Score 1 point for each pack with a right check. Beat yesterday's score.
+Your child hunts for things that come in packs: eggs in a carton of 12, granola bars in a box of 6, yogurt cups in a 4-pack, juice boxes in an 8-pack. For each, you name a number of people or days ("5 visitors this weekend", "the 7 school days until the next shop") and your child writes the division, the remainder and what the remainder means: "12 eggs for 5 people is 2 each with 2 left for the cook." Score 1 point for each pack with a right check. Beat yesterday's score.
 
 ## Connect to life
 
