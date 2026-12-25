@@ -42,6 +42,7 @@ import {
 import { equationText, isSolved, stepsFrom, stepsLeft, type Equation } from "./solving"
 import {
 	inSentence,
+	nameSize,
 	spokenQuestion,
 	wordSize,
 	wordsOf,
@@ -273,6 +274,12 @@ const USUAL_TALL = 600
 const EASY_LETTERS = 40
 const SLOWEST = 0.5
 const HERO_R = 78
+/** How high the boxes are when they stand in one row, in two and in three. */
+const BIN_ROWS = [180, 120, 90] as const
+const BIN_GAP = 24
+/** What the edge of a box and the room inside it take of its width, and the least its name can be, in pixels. */
+const BIN_EDGES = 28
+const BIN_READABLE = 15
 /** What a hero needs around it to start on nothing, and for how long. */
 const HERO_CLEAR = HERO_R + 20
 const CLEAR_SECONDS = 12
@@ -410,6 +417,8 @@ export class Play {
 	phase: Phase = "ask"
 	things: Thing[] = []
 	bins: Bin[] = []
+	/** How big the names on the boxes are, in the stage's own measure. */
+	binWords = 0
 	options: Option[] = []
 	heroes: Hero[] = []
 	/** Goes up each time what is on screen changes other than by moving. */
@@ -923,15 +932,37 @@ export class Play {
 	}
 
 	private layBins(q: Extract<Question, { aim: "sort" }>): void {
-		const w = this.width / q.bins.length
+		const n = q.bins.length
+		const names = q.bins.flatMap(({ visual }) => wordsOf(visual) ?? [])
+		const pixel = HEIGHT / this.tall
+		const ways = BIN_ROWS.map((h, i) => {
+			const columns = Math.ceil(n / (i + 1))
+			const wide = this.width / columns - BIN_GAP - BIN_EDGES * pixel
+			const size = Math.min(80, nameSize(names, Math.max(1, wide), h - 10 * pixel - 14))
+			return { h, columns, rows: i + 1, size }
+		}).filter(
+			({ rows, columns }) =>
+				rows === 1 ||
+				(this.width < HEIGHT && Math.ceil(n / columns) === rows && (n > 4 || n % columns === 0)),
+		)
+		const { h, columns, rows, size } =
+			ways.find((way) => way.size >= BIN_READABLE * pixel) ??
+			ways.toSorted((a, b) => b.size - a.size)[0]!
+		const w = this.width / columns
+		this.binWords = size
 		this.bins = q.bins.map((item, i) => ({
 			key: `bin:${i}`,
 			item,
-			x: w * (i + 0.5),
-			y: 895,
-			w: w - 24,
-			h: 180,
+			x: w * ((i % columns) + 0.5),
+			y: 985 - h / 2 - (rows - 1 - Math.floor(i / columns)) * (h + 10),
+			w: w - BIN_GAP,
+			h,
 		}))
+	}
+
+	/** Where the boxes begin: everything else stays above them. */
+	private get binTop(): number {
+		return Math.min(HEIGHT, ...this.bins.map((bin) => bin.y - bin.h / 2))
 	}
 
 	/** Puts what can be got on screen, in the free slots, always with something right among it. */
@@ -1328,7 +1359,7 @@ export class Play {
 		const { width: w, slots: n } = this
 		const { slot } = thing
 		const age = this.time - thing.born
-		const bottom = this.bins.length > 0 ? 780 : 970
+		const bottom = this.bins.length > 0 ? this.binTop - 25 : 970
 		const top = 30
 		const most = this.biggest
 		if (this.you === "hop") {
@@ -1501,7 +1532,7 @@ export class Play {
 		const x =
 			this.you === "hop"
 				? this.width * (0.24 + 0.12 * player)
-				: clamp(want?.x ?? 0.5, 0, 1) * this.width
+				: clamp(want?.x ?? this.between, 0, 1) * this.width
 		const q = this.question
 		if (q?.aim === "place") {
 			const at = placeOf(q, this.spot, this.width)
@@ -1525,7 +1556,7 @@ export class Play {
 						? 170
 						: 860
 					: this.bins.length > 0
-						? 650
+						? this.binTop - 155
 						: 860
 		const y = this.you === "steer" && want?.y !== undefined ? clamp(want.y, 0, 1) * HEIGHT : usual
 		const at = this.you === "steer" && want?.x === undefined ? this.clearOf(x, y) : { x, y }
@@ -1533,6 +1564,12 @@ export class Play {
 		this.heroes.push(hero)
 		this.version++
 		return hero
+	}
+
+	/** Where a runner starts: in the middle, or between two lanes when one comes down there, so it hides none. */
+	private get between(): number {
+		const n = this.slots
+		return this.waves && n > 1 && n % 2 === 1 ? (n - 1) / 2 / n : 0.5
 	}
 
 	/**
@@ -1550,7 +1587,7 @@ export class Play {
 		this.time = now
 		const room = (at: { x: number; y: number }) =>
 			Math.min(...ways.map((thing) => Math.hypot(thing.x - at.x, thing.y - at.y) - thing.r))
-		const most = this.bins.length > 0 ? 650 : HEIGHT - HERO_R
+		const most = this.bins.length > 0 ? this.binTop - 155 : HEIGHT - HERO_R
 		let best = { x, y }
 		for (let i = 0; i <= 8; i++)
 			for (let j = 0; j <= 8 && room(best) < HERO_CLEAR; j++) {
@@ -1638,9 +1675,11 @@ export class Play {
 	}
 
 	private binAt(x: number, y: number): number {
-		return this.bins.findIndex(
-			(bin) => Math.abs(x - bin.x) <= bin.w / 2 && Math.abs(y - bin.y) <= bin.h / 2 + 30,
-		)
+		const from = (bin: Bin) => Math.abs(y - bin.y)
+		const near = this.bins
+			.filter((bin) => Math.abs(x - bin.x) <= bin.w / 2 && from(bin) <= bin.h / 2 + 30)
+			.toSorted((a, b) => from(a) - from(b))[0]
+		return near ? this.bins.indexOf(near) : -1
 	}
 
 	private reachHands(dt: number, hands: readonly Hand[]): void {
@@ -1650,7 +1689,11 @@ export class Play {
 				const held = hands.some((hand) => hand.id === thing.heldBy)
 				thing.unheld = held ? 0 : thing.unheld + dt
 				// a finger lifts at once; a hand the camera loses for a moment still has it
-				if (!held && (thing.by === "pointer" || thing.unheld > LOST_HAND_SECONDS)) this.letGo(thing)
+				if (!held && (thing.by === "pointer" || thing.unheld > LOST_HAND_SECONDS)) {
+					// put down on a box that has another above it, which it was carried over
+					if (thing.by === "pointer" && thing.over.bin >= 0) this.place(thing, thing.over.bin)
+					else this.letGo(thing)
+				}
 			}
 		for (const hand of hands) {
 			const carried = this.things.find((thing) => thing.heldBy === hand.id && thing.carried)
@@ -1773,11 +1816,15 @@ export class Play {
 		this.version++
 	}
 
-	/** Carried over a place, or none. A body may be on its way to another, so it has to stay a moment. */
+	/**
+	 * Carried over a place, or none. A body may be on its way to another, so it has to stay a moment. A
+	 * finger puts it there at once, or when it lifts if the boxes are in rows and one is in the way.
+	 */
 	private over(thing: Thing, bin: number, dt: number): void {
 		thing.over = { bin, seconds: thing.over.bin === bin ? thing.over.seconds + dt : 0 }
-		if (bin >= 0 && (thing.by === "pointer" || thing.over.seconds >= PLACE_SECONDS))
-			this.place(thing, bin)
+		const inRows = this.bins.some((each) => each.y !== this.bins[0]!.y)
+		const placed = thing.by === "pointer" ? !inRows : thing.over.seconds >= PLACE_SECONDS
+		if (bin >= 0 && placed) this.place(thing, bin)
 	}
 
 	/** Put down short of a place: it goes back to its path, still the one picked. */

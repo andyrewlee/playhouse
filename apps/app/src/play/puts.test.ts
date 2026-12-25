@@ -1,16 +1,9 @@
 import { describe, expect, test } from "bun:test"
 import type { CourseLesson, PlaySpec } from "@playhouse/curriculum"
 import { makeRng } from "../engine/rng"
+import { Play, type PlayEvent } from "./engine"
 import { fewAtOnce, longestIn, placeByPlace, spelled } from "./puts"
-import {
-	biggestGroup,
-	boxSize,
-	fromRound,
-	inSentence,
-	kept,
-	type Item,
-	type Question,
-} from "./questions"
+import { biggestGroup, fromRound, inSentence, kept, type Item, type Question } from "./questions"
 
 const thing = (label: string): Item => ({ visual: { t: "text", text: label }, label })
 const sort = (counts: readonly number[]): Question => ({
@@ -64,9 +57,43 @@ describe("what is sorted and put in order", () => {
 		expect(longestIn("order", spec("hop"))).toBeLessThan(longestIn("order", spec("hands", true)))
 	})
 
-	test("names on boxes are smaller the longer they are", () => {
-		const size = (name: string) => Number(/ ([\d.]+)cqw\)/.exec(boxSize([name, "no"]))![1])
-		expect(size("Trees give animals a home")).toBeLessThan(size("yes"))
+	test("long names on four boxes stand in two rows on a phone, and a finger puts a card down where it lifts", () => {
+		const names = ["Interrogative", "Declarative", "Imperative", "Exclamatory"]
+		const sort = fromRound({
+			aim: "sort",
+			say: "",
+			bins: names.map((text) => ({ text })),
+			items: [{ text: "Who?", bin: 2 }],
+		})
+		const on = (width: number, tall: number) =>
+			new Play({
+				spec: { you: "hands", things: { path: "still" } },
+				questions: [sort],
+				seed: 1,
+				width,
+				tall,
+			})
+		const rows = (game: Play) => new Set(game.bins.map((bin) => bin.y)).size
+		const phone = on(585, 640)
+		expect(rows(phone)).toBe(2)
+		expect((phone.binWords * 640) / 1000).toBeGreaterThanOrEqual(15)
+		expect(rows(on(1600, 640))).toBe(1)
+
+		for (let i = 0; i < 40; i++) phone.step(0.05)
+		const events: PlayEvent[] = []
+		const hand = (x: number, y: number, tap: boolean) => ({
+			hands: [{ id: "p", x, y, by: "pointer" as const, tap, speed: 0 }],
+			heroes: [],
+			moves: [],
+		})
+		const card = phone.things[0]!
+		const [above, goal] = [phone.bins[0]!, phone.bins[2]!]
+		events.push(...phone.step(0.05, hand(card.x, card.y, true)))
+		events.push(...phone.step(0.05, hand(above.x, above.y, false)))
+		events.push(...phone.step(0.05, hand(goal.x, goal.y, false)))
+		expect(events).toEqual([])
+		events.push(...phone.step(0.05))
+		expect(events.map((event) => event.t)).toContain("right")
 	})
 
 	test("a short sum stays on one line, and a longer one breaks before its sign", () => {

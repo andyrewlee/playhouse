@@ -32,7 +32,6 @@ import { REVIEW_NOTE } from "../../parent/plan"
 import type { Fit } from "../../play/bodies"
 import type { Missed, PlayEvent } from "../../play/engine"
 import {
-	boxSize,
 	cardSize,
 	inSentence,
 	kept,
@@ -841,8 +840,8 @@ function Game(
 	const checking = model.camera && !model.began
 	const waiting = watching && model.began && model.seen !== true && !paused
 	const sorting = (snap?.bins.length ?? 0) > 0
-	/** The boxes stand in a row, so their names are all of one size. */
-	const binSize = boxSize((snap?.bins ?? []).flatMap(({ visual }) => wordsOf(visual) ?? []))
+	/** The boxes stand side by side, so their names are all of one size. */
+	const binSize = `${((snap?.binWords ?? 0) * 100).toFixed(2)}cqh`
 	const amongGroups = (snap?.most ?? 0) > 1
 	return sx(h.div, "play", s.page).children(
 		sx(h.div, undefined, s.top).children(
@@ -970,11 +969,19 @@ function Game(
 										"data-act": bin.key,
 										"aria-label": `Put it in ${bin.label}`,
 									})
-									.style({ left: `${bin.left * 100}%`, width: `${bin.width * 100}%` })
+									.style({
+										left: `${bin.left * 100}%`,
+										top: `${bin.top * 100}%`,
+										width: `${bin.width * 100}%`,
+										height: `${bin.height * 100}%`,
+									})
 									.children(
 										wordsOf(bin.visual) === null
 											? sx(h.span, undefined, s.binPicture)
-													.style({ "--wide": `${(76 / snap.bins.length).toFixed(1)}cqw` })
+													.style({
+														"--wide": `${(bin.width * 80).toFixed(1)}cqw`,
+														"--high": `${(bin.height * 100).toFixed(1)}cqh`,
+													})
 													.children(Face(h, bin.visual))
 											: Face(h, bin.visual, { unit: binSize, size: 1 }),
 									),
@@ -1271,8 +1278,9 @@ const s = stylex.create({
 	},
 	bin: {
 		position: "absolute",
-		bottom: "1.5%",
-		height: "18%",
+		boxSizing: "border-box",
+		paddingBlock: 0,
+		paddingInline: 8,
 		borderWidth: 5,
 		borderStyle: "dashed",
 		borderColor: "rgba(31, 43, 45, 0.55)",
@@ -1287,8 +1295,8 @@ const s = stylex.create({
 	},
 	/** A picture is a square that fits its box, whichever way round the phone is. */
 	binPicture: {
-		width: "min(18cqh - 14px, 15cqh, var(--wide))",
-		height: "min(18cqh - 14px, 15cqh, var(--wide))",
+		width: "min(var(--high) - 14px, 15cqh, var(--wide))",
+		height: "min(var(--high) - 14px, 15cqh, var(--wide))",
 	},
 	inFront: { zIndex: 1, backgroundColor: "#fff" },
 	hero: {

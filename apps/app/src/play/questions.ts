@@ -218,21 +218,15 @@ function widthOn(words: string, lines: number): number {
 	while (linesAt(room) > lines) room += 0.2
 	return room
 }
-/**
- * The size of the names on boxes that stand side by side across the foot of the stage, as CSS: the biggest
- * at which every one of them fits its box, on up to three lines.
- */
-export function boxSize(names: readonly string[]): string {
-	const wide = 86 / Math.max(1, names.length)
-	const each = names.map((name) => {
-		const fits = [1, 2, 3].map(
-			(lines) =>
-				`min(${(14 / (lines * LINE)).toFixed(2)}cqh, ${(wide / widthOn(name, lines)).toFixed(2)}cqw)`,
-		)
-		return `max(${fits.join(", ")})`
-	})
-	return `min(${["8cqh", ...each].join(", ")})`
-}
+/** The biggest size at which every one of some names fits a box that is `wide` by `high`, on up to three lines. */
+export const nameSize = (names: readonly string[], wide: number, high: number): number =>
+	Math.min(
+		...names.map((name) =>
+			Math.max(
+				...[1, 2, 3].map((lines) => Math.min(high / (lines * LINE), wide / widthOn(name, lines))),
+			),
+		),
+	)
 
 /**
  * The size of the answers on the cards of a whole-body game, as CSS: every one fits the room its card

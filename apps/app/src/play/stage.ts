@@ -68,7 +68,18 @@ export const Snap = Schema.Struct({
 			picked: Schema.Boolean,
 		}),
 	),
-	bins: Schema.Array(Schema.Struct({ ...Named, left: Schema.Finite, width: Schema.Finite })),
+	/** Each box's place and size, as shares of the stage. */
+	bins: Schema.Array(
+		Schema.Struct({
+			...Named,
+			left: Schema.Finite,
+			top: Schema.Finite,
+			width: Schema.Finite,
+			height: Schema.Finite,
+		}),
+	),
+	/** How big their names are, as a share of the stage's height. */
+	binWords: Schema.Finite,
 	options: Schema.Array(
 		Schema.Struct({
 			...Named,
@@ -147,8 +158,11 @@ export const snapOf = (play: Play): Snap => {
 			label: bin.item.label,
 			visual: bin.item.visual,
 			left: (bin.x - bin.w / 2) / play.width,
+			top: (bin.y - bin.h / 2) / HEIGHT,
 			width: bin.w / play.width,
+			height: bin.h / HEIGHT,
 		})),
+		binWords: play.binWords / HEIGHT,
 		options: play.options.map((option) => ({
 			key: option.key,
 			label: option.item.label,
