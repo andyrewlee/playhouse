@@ -167,7 +167,7 @@ Your child lists what a phone or tablet in the bedroom helps with (an alarm, an 
 3. "Give one claim that is supported and its evidence, and one claim that is not supported." **Answer:** For example, supported: later start times work where they have been tried (Seattle students slept about 34 more minutes and grades went up). Not supported: "Everyone knows that early mornings are the main reason teenagers are grumpy."
 4. "Which of the author's answers to worries is weakest, and why?" **Answer:** The answer about sports: "our teams will adjust just fine" gives no reason or evidence, unlike the answers about buses and parents.
 
-**Mastery:** 3 of 4 correct, including item 3.
+**Mastery:** 3 of 4 correct, including item 3. If not yet, take one claim and ask, "What fact or number comes right after it? Could someone check that?" No answer means no support. Play Prove It or Lose It and ask item 3 again.
 
 ## Hands-on activities
 

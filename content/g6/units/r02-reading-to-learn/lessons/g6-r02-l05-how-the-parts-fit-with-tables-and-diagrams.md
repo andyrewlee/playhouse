@@ -193,7 +193,7 @@ Your child writes a plain-words program to take a boat up the five Lockport lock
 3. "Using the diagram, how does a lock lift a boat?" **Answer:** The boat enters, the low gates close, water flows in from the upper canal so the boat rises, and when it is level the high gates open and the boat leaves.
 4. "Use the words and the table together: how did the canal change shipping and New York City?" **Answer:** Shipping a ton of goods dropped from about $100 to about $10 (table), and New York City became the busiest port (text), growing about four times from 1820 to 1850 (table), though immigration also helped (text).
 
-**Mastery:** 3 of 4 correct, including item 4.
+**Mastery:** 3 of 4 correct, including item 4. If not yet, name where to look: "Panel 3 shows what? And the first row of the table?" Then join the two answers with "and". Play Section shuffle this week and try item 4 again.
 
 ## Hands-on activities
 

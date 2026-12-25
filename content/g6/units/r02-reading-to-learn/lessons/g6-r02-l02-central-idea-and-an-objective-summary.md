@@ -167,7 +167,7 @@ Your child writes one part per card: Find the central idea ("Read the first and 
 3. "Which sentence does not belong in an objective summary, and why? (a) The government paid farmers to try new methods. (b) The plains farmers made a terrible mistake." **Answer:** (b), because "terrible mistake" is a judgment, not a report of what the text says.
 4. "Summarize the article in three or four sentences." **Answer:** For example: A long drought in the 1930s turned the southern plains into the Dust Bowl. Farmers had plowed up the grass whose roots held the soil, so the wind blew the bare soil away in huge storms, and many families left. The government taught and paid farmers to use methods such as contour plowing and shelterbelts that protect the soil. Central idea, key points, own words, no opinions.
 
-**Mastery:** 3 of 4 correct, including item 4.
+**Mastery:** 3 of 4 correct, including item 4. If not yet, write "The Dust Bowl ____" and have your child finish it so that it covers every section's headline. For the summary, cross out any word a news anchor wouldn't say. Play Opinion Smuggler.
 
 ## Hands-on activities
 

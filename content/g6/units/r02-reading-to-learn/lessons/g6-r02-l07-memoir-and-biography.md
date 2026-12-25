@@ -173,7 +173,7 @@ Write this pretend chatbot answer on the card: "While the Golden Gate Bridge was
 3. "Why might the memoir leave out the details of February 17, 1937, while the biography includes them?" **Answer:** It was too painful for Frank, whose friends died, and a memoir shares what the writer chooses; the biography's purpose is a full, factual history.
 4. "What does the memoir give a reader that the biography does not?" **Answer:** What it felt like to be there: the fog, the wind, the fear and relief of the fall, going back to work, walking across with his mother.
 
-**Mastery:** 3 of 4 correct, including item 2.
+**Mastery:** 3 of 4 correct, including item 2. If not yet, lay the two accounts of one event side by side and ask, "Which words would only Frank use? Which only a museum?" Then play Trust It or Bust It and ask item 2 again.
 
 ## Hands-on activities
 

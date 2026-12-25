@@ -169,7 +169,7 @@ Your child writes a protocol for a satellite message, such as "satellite number 
 3. "Why does the author say the satellites 'only broadcast' instead of saying they 'track' people?" **Answer:** Track suggests following someone; broadcast is neutral and accurate, because the satellites only send signals and cannot receive anything or know who is listening.
 4. "Read A constellation in orbit aloud, then tell me what constellation means there." **Answer:** Reads with help on no more than two or three words; constellation means the group of GPS satellites arranged around the Earth.
 
-**Mastery:** 3 of 4 correct, including item 3.
+**Mastery:** 3 of 4 correct, including item 3. If not yet, put your child's meaning in place of the word and read the sentence aloud. Does it make sense? If not, look one sentence before and after. Play Spin Doctor and ask again.
 
 ## Hands-on activities
 

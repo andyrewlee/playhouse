@@ -170,7 +170,7 @@ Your child draws a flowchart for a day of fossil hunting, starting with a diamon
 3. "Give one example that shows she was a serious scientist, and explain it." **Answer:** For example, she "cut apart modern fish and cuttlefish to compare their bodies with the fossils," which is how scientists compare anatomy.
 4. "How does the reader's picture of Mary change by the end?" **Answer:** From a poor girl selling fossils, to a self-taught expert whose finds changed science, to someone left out in her time but honored later as a scientist.
 
-**Mastery:** 3 of 4 correct, including item 4.
+**Mastery:** 3 of 4 correct, including item 4. If not yet, take one story about Mary and ask, "What word describes someone who does that? Why did the author put it here?" Do one card a day, play Character cards and ask again.
 
 ## Hands-on activities
 

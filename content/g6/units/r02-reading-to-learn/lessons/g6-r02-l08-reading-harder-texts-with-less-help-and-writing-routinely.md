@@ -189,7 +189,7 @@ Read the story's dialogue aloud in a flat robot voice, pronouncing Tomas as "Toe
 4. "You hit a hard paragraph in a biography. What do you try first, and then?" **Answer:** Rung 1 fix-ups, then rung 2, moving up one rung at a time.
 5. "Show me a quick piece and your extended plan. Who is each for?" **Answer:** One of each, with a reader and purpose.
 
-**Mastery:** 4 of 5 correct, including item 2.
+**Mastery:** 4 of 5 correct, including item 2. If not yet, keep up the reading log with a book one step easier this week, and ask each day, "What does it never say outright?" Play Fewest Rungs, then ask items 2 and 4 about a new chapter.
 
 ## Hands-on activities
 
