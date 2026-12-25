@@ -79,7 +79,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Coral Reefs: Living Walls Under the Sea together before this game. Keep it nearby, so your child can look back. Your child picks the preview that matches Jonah's parts, sorts subheadings into broader categories, orders the parts, finds a subheading in the wrong place and chooses the graphic that teaches best.",
     "screens": [
       {
@@ -91,93 +91,93 @@
         "type": "choose",
         "say": "Which preview matches the three parts of Jonah's report?",
         "options": [
-          {"text": "This report explains what builds a reef, the main kinds of reefs and the dangers reefs face today."},
-          {"text": "This report explains polyps, algae, fringing reefs, barrier reefs, atolls, bleaching and parrotfish."},
-          {"text": "Coral reefs are the most beautiful places on Earth."}
+          {"text": "This report explains polyps, algae, atolls, bleaching and parrotfish."},
+          {"text": "This report explains the dangers reefs face, what builds them and why they matter."},
+          {"text": "This report explains what builds a reef, the kinds of reefs and the dangers they face."},
+          {"text": "This report explains why coral reefs are the most beautiful places on Earth."}
         ],
-        "answer": 0,
+        "answer": 2,
         "hints": [
-          "A preview names the big parts, not every small detail. Which one is a long list, and which one is an opinion?",
-          "Which preview names exactly three parts in the order Jonah wrote them?"
-        ],
-        "praise": "Yes! It names the broad categories in order, so the reader knows the plan."
+          "Which previews name the big parts, not a pile of small facts?",
+          "Do the parts come in the same order as in the report?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Which broader category does each subheading belong in?",
+        "say": "Which broader category does each fact belong in?",
         "bins": [{"text": "The Builders"}, {"text": "Kinds of Reefs"}, {"text": "Reefs in Danger"}],
         "items": [
-          {"text": "Coral polyps", "bin": 0},
-          {"text": "Algae partners", "bin": 0},
-          {"text": "Barrier reefs", "bin": 1},
-          {"text": "Atolls", "bin": 1},
-          {"text": "Warming water and bleaching", "bin": 2},
-          {"text": "Pollution and overfishing", "bin": 2}
+          {"text": "A fringing reef lies close to shore.", "bin": 1},
+          {"text": "Polyps make cups of limestone.", "bin": 0},
+          {"text": "Overheated coral pushes out its algae.", "bin": 2},
+          {"text": "Seaweed spreads when grazing fish are gone.", "bin": 2},
+          {"text": "Algae share their food with the coral.", "bin": 0},
+          {"text": "An atoll rings a lagoon.", "bin": 1}
         ],
         "hints": [
-          "Try the test: 'One example of this category is...' Does each subheading make sense there?",
-          "Living things that make a reef are builders, shapes of reefs are kinds, and things that harm reefs are dangers."
+          "Try this test: \"One example of this category is...\" Does the fact fit?",
+          "Is the fact about how a reef is made, what shape it takes or what harms it?"
         ]
       },
       {
         "type": "order",
-        "say": "Put the parts of Jonah's report in order, the way the preview promises.",
+        "say": "Put these parts in an order that lets a reader understand each one.",
         "items": [
           {"text": "Introduction with a preview"},
-          {"text": "Part 1: The Builders"},
-          {"text": "Part 2: Kinds of Reefs"},
-          {"text": "Part 3: Reefs in Danger"},
-          {"text": "Conclusion"}
+          {"text": "What coral polyps and their algae do"},
+          {"text": "The three shapes reefs grow into"},
+          {"text": "What happens when warm water drives the algae out"},
+          {"text": "Conclusion that pulls the parts together"}
         ],
         "hints": [
-          "The preview names the parts in order: builders, kinds, dangers. What comes before and after them?",
-          "A reader needs to know what builds a reef before learning the shapes reefs take and what harms them."
+          "What must a reader know about algae before bleaching makes sense?",
+          "Where does a reader need the plan for the whole report?"
         ]
       },
       {
         "type": "choose",
-        "say": "Under the category Kinds of Reefs, which subheading is in the wrong place?",
+        "say": "Amir plans a part called Kinds of Reefs with these subheadings. Which one is on the wrong branch?",
         "options": [
-          {"text": "Fringing reefs"},
-          {"text": "Atolls"},
-          {"text": "Bleaching"}
+          {"text": "Reefs beside the shore"},
+          {"text": "Reefs behind a lagoon"},
+          {"text": "Reefs that have bleached"},
+          {"text": "Reefs in a ring"}
         ],
         "answer": 2,
         "hints": [
-          "Say 'One example of a kind of reef is...' before each one. Which one doesn't make sense?",
-          "Which subheading is about something that harms a reef, not a shape of reef?"
-        ],
-        "praise": "Right. It belongs under Reefs in Danger, since it harms reefs."
+          "Which ones tell you the shape and place of a reef?",
+          "Could a reef of any shape have this one happen to it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which graphic would teach the most in Part 1, about coral polyps?",
+        "say": "Which graphic would teach the most in the part about how a polyp lives?",
         "options": [
-          {"text": "A photo of Jonah wearing a snorkel"},
-          {"text": "A labeled diagram showing a polyp's mouth, tentacles and limestone cup"},
-          {"text": "A pie chart of Jonah's favorite ocean animals"}
-        ],
-        "answer": 1,
-        "hints": [
-          "A graphic should teach something about the section's topic. Which ones are about Jonah instead?",
-          "Which graphic shows the parts of a polyp that are hard to picture from words?"
-        ],
-        "praise": "Yes. A labeled diagram shows the parts in a way words alone can't."
-      },
-      {
-        "type": "choose",
-        "say": "Why did Jonah put the three kinds of reefs in a table?",
-        "options": [
-          {"text": "Every report must have a table."},
-          {"text": "Tables make a report longer."},
-          {"text": "A table lets a reader compare where each kind grows and an example, side by side."}
+          {"text": "A photo of a colorful reef taken from a boat"},
+          {"text": "A table that compares three oceans"},
+          {"text": "A labeled drawing of a polyp cut in half"},
+          {"text": "A pie chart of ocean animals that visitors like best"}
         ],
         "answer": 2,
         "hints": [
-          "Is a table ever required? Does length help a reader?",
-          "What does a reader want to do with three kinds of reef that a table makes easy?"
+          "What is hard to picture from the words alone in this part?",
+          "Which graphic is about a polyp, and which are about something bigger or something else?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Jonah used a table for the three kinds of reefs. Which of these would also work better as a table than as a paragraph?",
+        "options": [
+          {"text": "The story of how one island sank and became an atoll"},
+          {"text": "The reason algae need sunlight"},
+          {"text": "The size, depth and location of five famous reefs"},
+          {"text": "A diver's description of the sounds on a reef"}
         ],
-        "praise": "Right. Jonah chose the table because it helps the reader compare."
+        "answer": 2,
+        "hints": [
+          "Which one has the same few facts about several things?",
+          "Which one would a reader want to look across and compare?"
+        ]
       },
       {
         "type": "done",

@@ -79,7 +79,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 10,
     "parentIntro": "Read Give Ashford's Teenagers a Station of Their Own together before this game. Keep it nearby, so your child can look back. Your child picks links for a result, a counterclaim and a rebuttal, sorts links by job, orders the moves of Marisol's counterclaim paragraph and chooses a conclusion that follows from the argument.",
     "screens": [
       {
@@ -89,95 +89,116 @@
       },
       {
         "type": "choose",
-        "say": "Which link best fits the blank? 'Some council members argue that restoring an old building is a waste of money. ___, the restoration would not be cheap.'",
+        "say": "\"Some council members argue that restoring an old building is a waste of money. ___, the restoration would not be cheap.\" Which link fits the blank?",
         "options": [
           {"text": "For instance"},
+          {"text": "Even so"},
           {"text": "It is true that"},
           {"text": "Consequently"}
         ],
-        "answer": 1,
+        "answer": 2,
         "hints": [
-          "Is Marisol giving an example, a result, or admitting the other side has a point?",
-          "Which link grants a point before Marisol answers it?"
-        ],
-        "praise": "Yes. Marisol admits the cost before answering it, so the reader trusts the answer."
+          "Does the second sentence agree with the council members or push back?",
+          "Is it an example, a result, or something Marisol admits?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which link turns the paragraph back to Marisol's answer? '___, this argument overlooks two facts.'",
+        "say": "\"___, this argument overlooks two facts.\" The sentence before it admits that the work would cost $1.2 million. Which link fits?",
         "options": [
-          {"text": "Even so"},
+          {"text": "As a result"},
           {"text": "In addition"},
-          {"text": "For this reason"}
+          {"text": "Admittedly"},
+          {"text": "Even so"}
         ],
-        "answer": 0,
+        "answer": 3,
         "hints": [
-          "The sentence before admitted the other side had a point. What job does this sentence do?",
-          "Which link means 'that may be true, but here is my answer'?"
-        ],
-        "praise": "Right. That link marks the turn from the other side to the rebuttal."
+          "Is Marisol still granting a point, or has she started to answer?",
+          "Which link means \"that may be true, but\"?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Does each link introduce the other side, or answer it?",
-        "bins": [{"text": "Introduces the other side"}, {"text": "Answers the other side"}],
+        "say": "What job does each link do?",
+        "bins": [
+          {"text": "Brings in the other side"},
+          {"text": "Turns back to your answer"},
+          {"text": "Shows a result"}
+        ],
         "items": [
-          {"text": "Admittedly", "bin": 0},
-          {"text": "Critics contend that", "bin": 0},
-          {"text": "Nevertheless", "bin": 1},
-          {"text": "This argument overlooks", "bin": 1},
-          {"text": "It is true that", "bin": 0},
-          {"text": "Even so", "bin": 1}
+          {"text": "admittedly", "bin": 0},
+          {"text": "which means that", "bin": 2},
+          {"text": "this argument overlooks", "bin": 1},
+          {"text": "consequently", "bin": 2},
+          {"text": "nevertheless", "bin": 1},
+          {"text": "critics contend that", "bin": 0},
+          {"text": "even so", "bin": 1},
+          {"text": "it is true that", "bin": 0}
         ],
         "hints": [
-          "Ask of each one: does it grant the other side something, or push back against it?",
-          "Links that admit or report a view introduce the other side. Links that turn against it answer."
+          "After this link, whose idea does the reader expect to hear?",
+          "Try it at the start of a sentence. Are you giving in, pushing back or adding up?"
         ]
       },
       {
         "type": "order",
-        "say": "Put the moves of Marisol's counterclaim paragraph in order.",
+        "say": "Put the moves of Marisol's fourth paragraph in order.",
         "items": [
-          {"text": "Counterclaim: restoring the station wastes money."},
-          {"text": "Concession: the restoration would cost $1.2 million."},
-          {"text": "Rebuttal: a grant could pay up to half."},
-          {"text": "More evidence: a new building would cost $3.5 million."},
-          {"text": "Result: restoring is the affordable choice."}
+          {"text": "The council's view: restoring wastes money."},
+          {"text": "What she admits: it would cost $1.2 million."},
+          {"text": "Her first answer: a grant could pay up to half."},
+          {"text": "Her second answer: a new center would cost $3.5 million."},
+          {"text": "What it adds up to: restoring is the affordable choice."}
         ],
         "hints": [
-          "Before Marisol can answer, what must the reader hear?",
-          "The paragraph grants a point, then answers with two facts, then states what those facts add up to."
+          "Whose idea does the reader have to hear before Marisol can answer it?",
+          "Which sentence can only come after both numbers have been compared?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which sentence uses a clause to join a counterclaim and its answer?",
+        "say": "Which sentence uses a clause to join the other side's point to Marisol's answer?",
         "options": [
-          {"text": "A parking garage might earn money. It could never give back what Ashford would lose."},
-          {"text": "Although a parking garage might earn the town some money, it could never give back what Ashford would lose."},
-          {"text": "A parking garage might earn money, and also it is a garage."}
+          {"text": "A garage might earn money. It could never replace the station."},
+          {"text": "Although a garage might earn money, it could never replace the station."},
+          {"text": "A garage might earn money, for instance, from shoppers."},
+          {"text": "Consequently, a garage might earn money for the town."}
         ],
         "answer": 1,
         "hints": [
-          "A clause has its own subject and verb and starts with a word like although or since. Which sentences have no such word?",
-          "Which sentence holds the other side and the answer together, with the relationship shown?"
-        ],
-        "praise": "Yes. The although-clause grants the other side and answers it in one sentence."
+          "Which sentence holds both ideas at once?",
+          "Which word warns you, right at the start, that a \"but\" is coming?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which ending follows from Marisol's argument and supports it?",
+        "say": "Which ending grows out of Marisol's argument best?",
         "options": [
           {"text": "The station would also be perfect for the summer festival, which draws 5,000 people."},
-          {"text": "That is my opinion. Thank you for reading."},
-          {"text": "A restored station would give teenagers a place of their own, keep a landmark standing and cost far less than building new, so the council should vote yes on a youth center."}
+          {"text": "That is why I think the council should agree with me. Thank you for reading."},
+          {"text": "A restored station would serve teenagers, save a landmark and cost less. The council should vote yes."},
+          {"text": "In conclusion, there are good points on both sides, and only the council can decide."}
         ],
         "answer": 2,
         "hints": [
-          "A conclusion uses only what the body already proved. Which ending brings in something new, and which does no work at all?",
-          "Which ending pulls all three reasons together and asks for action?"
+          "Where in the letter did she prove each idea in the ending?",
+          "Which ending still stands up for her claim and says what should happen next?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "\"Some neighbors say a dog park would be noisy. Consequently, the nearest house is 400 feet away.\" What is wrong with the link?",
+        "options": [
+          {"text": "The two sentences should not be joined at all."},
+          {"text": "\"Consequently\" is too formal for a letter."},
+          {"text": "The second sentence is an answer, not a result."},
+          {"text": "The first sentence needs a link, not the second."}
         ],
-        "praise": "Right. It restates the claim, gathers the reasons and asks for action, with nothing new."
+        "answer": 2,
+        "hints": [
+          "Did the neighbors' worry cause the house to be 400 feet away?",
+          "What does the 400 feet do to the neighbors' worry?"
+        ]
       },
       {
         "type": "done",

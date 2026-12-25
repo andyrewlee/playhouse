@@ -80,7 +80,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Lena's first draft and Linking a Continent together before this game. Keep them nearby, so your child can look back. Your child picks the best-chosen fact, sorts information by kind, picks the precise word, chooses the sentence that explains an expert word smoothly and finds what Lena should cut.",
     "screens": [
       {
@@ -90,78 +90,96 @@
       },
       {
         "type": "choose",
-        "say": "Which fact is best chosen to show that the Sierra Nevada slowed the Central Pacific?",
+        "say": "Which fact is best chosen to show how much the Sierra Nevada slowed the Central Pacific?",
         "options": [
-          {"text": "The mountains were very difficult."},
-          {"text": "In the hardest granite of the Summit Tunnel, crews sometimes advanced only a few inches a day."},
-          {"text": "The Sierra Nevada is in California."}
+          {"text": "The Sierra Nevada is a mountain range in California."},
+          {"text": "Crossing the mountains was extremely difficult work."},
+          {"text": "The Union Pacific laid track across flatter land."},
+          {"text": "In the hardest granite, crews sometimes advanced only inches a day."}
         ],
-        "answer": 1,
+        "answer": 3,
         "hints": [
-          "All three are true. Which one only repeats the point, and which is off the point?",
-          "Which fact gives a detail a reader can picture and measure?"
-        ],
-        "praise": "Yes! It is specific and concrete, so the reader can see just how slow the work was."
+          "Which one can you picture and measure?",
+          "Which one says \"it was hard\" without showing it?"
+        ]
       },
       {
         "type": "sort",
-        "say": "What kind of information is each one from Lena's report?",
+        "say": "What kind of information is each one?",
         "bins": [{"text": "Definition"}, {"text": "Concrete detail"}, {"text": "Quotation"}],
         "items": [
-          {"text": "Trestles are tall wooden frameworks that carry track across a valley.", "bin": 0},
           {"text": "Workers drilled holes in the granite by hand.", "bin": 1},
-          {"text": "The telegraph message read \"DONE.\"", "bin": 2},
+          {"text": "Heavy snow buried the camps in winter.", "bin": 1},
+          {"text": "The telegraph said, \"DONE.\"", "bin": 2},
+          {"text": "The law was \"An Act to aid in the Construction of a Railroad.\"", "bin": 2},
           {"text": "The grade is the steepness of the track.", "bin": 0},
-          {"text": "Heavy snows buried the mountain camps in winter.", "bin": 1}
+          {"text": "Trestles are tall frameworks that carry track over a valley.", "bin": 0}
         ],
         "hints": [
-          "A definition tells what a word means. A quotation gives someone's exact words. A concrete detail lets you picture something.",
-          "Look for 'is' or 'are' explaining a word, and look for quotation marks."
+          "Does it tell what a word means, repeat somebody's exact words or help you picture something?",
+          "What do the quotation marks tell you?"
         ]
       },
       {
         "type": "choose",
-        "say": "Lena's first draft said, 'They had to blow up rocks a lot.' Which words name exactly what the workers used?",
+        "say": "\"They used strong stuff to get through the rock.\" Which rewrite is the most precise?",
         "options": [
-          {"text": "Some things that go boom"},
-          {"text": "Strong materials"},
-          {"text": "Black powder and nitroglycerin"}
+          {"text": "They used some very powerful materials to get through the hard rock."},
+          {"text": "They used explosives and other things to get through the mountain."},
+          {"text": "They blasted through the granite with black powder and nitroglycerin."},
+          {"text": "They worked with incredible force to defeat the mighty mountain."}
         ],
         "answer": 2,
         "hints": [
-          "Precise words name exactly what was used. Which choices are still vague?",
-          "Which answer names the actual explosives?"
-        ],
-        "praise": "Right. Naming the exact explosives tells the reader what workers really used."
+          "Which words name exactly what was used, and on what?",
+          "Which sentence sounds exciting but tells you nothing new?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence explains an expert word without stopping the flow?",
+        "say": "Which sentence explains the expert word without stopping the flow?",
         "options": [
-          {"text": "Engineers kept the grade, or steepness of the track, as gentle as possible."},
-          {"text": "Engineers kept the grade gentle. Grade is a word. It means steepness."},
-          {"text": "Engineers kept the grade gentle."}
+          {"text": "Crews built trestles. Trestles is a word. It means tall wooden frameworks."},
+          {"text": "Crews built trestles, which are explained in many books about railroads."},
+          {"text": "Crews built trestles wherever the land dropped away."},
+          {"text": "Crews built trestles, tall wooden frameworks, where the land dropped away."}
         ],
-        "answer": 0,
+        "answer": 3,
         "hints": [
-          "One sentence never explains the word, and one breaks into choppy pieces. Which is left?",
-          "Which sentence tucks the meaning right next to the word?"
-        ],
-        "praise": "Yes. The explanation sits inside the sentence, so the reader learns the word and keeps reading."
+          "After which sentences would a reader know what a trestle is?",
+          "Which one teaches the word and keeps moving?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Should Lena keep or cut each sentence from the first draft?",
-        "bins": [{"text": "Keep and make precise"}, {"text": "Cut"}],
+        "say": "What should Lena do with each sentence from her first draft?",
+        "bins": [{"text": "Keep the idea, but make it exact"}, {"text": "Cut it"}],
         "items": [
+          {"text": "They finished it and put in a gold nail.", "bin": 0},
           {"text": "A lot of workers built it.", "bin": 0},
-          {"text": "My grandpa has a model train set in his basement.", "bin": 1},
           {"text": "It was one of the coolest things America ever did.", "bin": 1},
-          {"text": "After that people could get places way faster.", "bin": 0}
+          {"text": "People could get places way faster.", "bin": 0},
+          {"text": "My grandpa has a model train set.", "bin": 1},
+          {"text": "It was a really big deal.", "bin": 1}
         ],
         "hints": [
-          "Ask of each one: does it teach about the railroad, or is it about Lena or Lena's opinion?",
-          "Workers and travel time are part of the topic. A family story and a feeling are not."
+          "Does the sentence hold a fact that a source could make exact?",
+          "Does it teach about the railroad, or about Lena and what she feels?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Lena found four true facts about the workers. She has room for one more sentence about how unfairly the Chinese workers were treated. Which fact is best chosen?",
+        "options": [
+          {"text": "Thousands of Chinese workers were on the job by 1867."},
+          {"text": "The two companies hired different groups of workers."},
+          {"text": "They earned less for the same job and had to buy their own food."},
+          {"text": "They worked in the mountains east of Sacramento."}
+        ],
+        "answer": 2,
+        "hints": [
+          "What point does this sentence have to prove?",
+          "Which fact compares how two groups were treated?"
         ]
       },
       {

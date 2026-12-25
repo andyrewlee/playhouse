@@ -85,7 +85,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Our School Should Compost Its Cafeteria Food Scraps and Keisha's source log together before this game. Keep them nearby, so your child can look back. Your child picks the most credible source, sorts sources Keisha should and shouldn't use, names faulty reasoning, orders a chain of reasoning and picks the best explanation of evidence.",
     "screens": [
       {
@@ -95,92 +95,99 @@
       },
       {
         "type": "choose",
-        "say": "Keisha needs a fact about how much food goes to landfills in the United States. Which source is most credible?",
+        "say": "Keisha needs a fact about how much food goes to landfills across the country. Which source is most credible?",
         "options": [
-          {"text": "A website that sells compost bins, with no date"},
-          {"text": "A web page from the U.S. Environmental Protection Agency"},
-          {"text": "A post from a student at another school"}
+          {"text": "A compost-bin store whose page is full of numbers"},
+          {"text": "A report by the U.S. Environmental Protection Agency"},
+          {"text": "Her own five-day count in the cafeteria"},
+          {"text": "A 1994 encyclopedia article about garbage"}
         ],
         "answer": 1,
         "hints": [
-          "Ask who wrote each one and why. Which one has a reason to exaggerate?",
-          "Which source is a science agency whose job is to study waste and inform the public?"
-        ],
-        "praise": "Yes! An expert agency that informs, and Keisha checked its facts in a second source."
+          "Which one is recent and covers the whole country?",
+          "Which one would gain if you believed it?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Should Keisha use each source, or leave it out?",
-        "bins": [{"text": "Use it"}, {"text": "Leave it out"}],
+        "say": "How should Keisha use each source?",
+        "bins": [{"text": "Use it"}, {"text": "Use it for some facts only"}, {"text": "Leave it out"}],
         "items": [
-          {"text": "Keisha's own five-day scale count with the lunch manager", "bin": 0},
-          {"text": "A bin seller's page that says composting erases your carbon footprint", "bin": 1},
-          {"text": "A university extension page about methane from landfills", "bin": 0},
-          {"text": "An undated post that says schools waste a billion pounds a day", "bin": 1}
+          {"text": "an EPA page that matches a university page", "bin": 0},
+          {"text": "a bin seller's page with no date", "bin": 2},
+          {"text": "her own scale count, with the method explained", "bin": 0},
+          {"text": "a post that says schools waste a billion pounds a day", "bin": 2},
+          {"text": "the director of the compost company, on pickup days", "bin": 1}
         ],
         "hints": [
-          "Run the tests: who wrote it, why, when, is the evidence shown, and do others agree?",
-          "A seller with a reason to exaggerate and a post with no date and a wild number both fail several tests."
+          "What does this person know firsthand? What do they gain if you believe them?",
+          "Could a careful reader check the fact somewhere else?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Name the trap in each argument.",
+        "items": [
+          {"text": "\"Test scores rose after we began recycling, so recycling raised them.\""},
+          {"text": "\"Compost every scrap, or admit you don't care about the planet.\""},
+          {"text": "\"My two friends never finish lunch, so nobody does.\""},
+          {"text": "\"Lots of schools compost, so we should too.\""}
+        ],
+        "spots": [
+          {"text": "Hasty generalization"},
+          {"text": "False choice"},
+          {"text": "False cause"},
+          {"text": "Bandwagon"}
+        ],
+        "answer": [2, 1, 0, 3],
+        "hints": [
+          "Does the argument use too few cases, or does it count on how many people do something?",
+          "Does it say that one thing made another happen, or that there are only two ways to go?"
         ]
       },
       {
         "type": "choose",
-        "say": "What is wrong with this reasoning? 'The school started recycling paper last year, and test scores went up, so recycling raised test scores.'",
+        "say": "A basketball star says, \"This compost is the best for tomatoes.\" When would that be good evidence?",
         "options": [
-          {"text": "It is a false cause: one thing came first, but that does not prove it caused the other."},
-          {"text": "It is a hasty generalization: it uses only one student."},
-          {"text": "Nothing is wrong with it."}
-        ],
-        "answer": 0,
-        "hints": [
-          "Does the argument talk about too few people, or about one thing causing another?",
-          "Could test scores have gone up for some other reason, like new books or teachers?"
-        ],
-        "praise": "Right. Two things happening in a row is not proof that one caused the other."
-      },
-      {
-        "type": "choose",
-        "say": "What is wrong with this reasoning? 'Either we compost every scrap, or we might as well not care about the planet at all.'",
-        "options": [
-          {"text": "It quotes the wrong expert."},
-          {"text": "It is a false choice: it pretends there are only two options."},
-          {"text": "It uses too many statistics."}
-        ],
-        "answer": 1,
-        "hints": [
-          "How many choices does the sentence offer? Are there really only that many?",
-          "Could a school compost some scraps, or care about the planet in other ways too?"
-        ],
-        "praise": "Yes. Real problems usually have more than two choices, so a false choice is unfair."
-      },
-      {
-        "type": "order",
-        "say": "Put Keisha's reasoning about methane in order, from the evidence to the reason it proves.",
-        "items": [
-          {"text": "Evidence: the EPA says landfills are a top source of methane."},
-          {"text": "This shows: buried food breaks down without oxygen and makes methane."},
-          {"text": "This matters: methane traps far more heat than carbon dioxide."},
-          {"text": "Reason: food in a landfill harms the environment."}
-        ],
-        "hints": [
-          "The chain starts with the fact from the source. What does it end with?",
-          "After the fact, Keisha explains what happens in a landfill, then why that matters, then returns to the reason."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Keisha weighed an average of 41 pounds of scraps a day. Which sentence best explains why that matters?",
-        "options": [
-          {"text": "That is a lot of pounds."},
-          {"text": "Our cafeteria has a very good scale."},
-          {"text": "Over a 180-day year, that is more than three and a half tons from one school, so our share of the problem is large enough to act on."}
+          {"text": "If the star is famous enough that everybody knows the name"},
+          {"text": "If many fans agree with the star"},
+          {"text": "If the star has tested composts on tomatoes and shows the results"},
+          {"text": "If the star isn't paid to say it"}
         ],
         "answer": 2,
         "hints": [
-          "A good explanation connects the number to the reason. Which sentences just repeat or wander off?",
-          "Which sentence turns the daily number into something a reader can weigh, and ties it to the reason?"
+          "What does the star know a lot about?",
+          "What would make anybody, famous or not, worth believing about tomatoes?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the links of Keisha's reasoning in order, from evidence to reason.",
+        "items": [
+          {"text": "The EPA says landfills are a top source of methane."},
+          {"text": "This shows that food buried without oxygen turns into methane."},
+          {"text": "This matters because methane traps far more heat than carbon dioxide."},
+          {"text": "So food in a landfill harms the environment."}
         ],
-        "praise": "Right. The explanation does the math and links the number back to the reason."
+        "hints": [
+          "Which link is a fact with a source? Which one is the point she wants to prove?",
+          "What does the reader need to know about methane before \"harms the environment\" makes sense?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Keisha weighed scraps for five days in March. Which conclusion does her evidence support best?",
+        "options": [
+          {"text": "Every school in the country wastes about 41 pounds of food a day."},
+          {"text": "Fairview throws away roughly three and a half tons of scraps in a school year."},
+          {"text": "Fairview wastes more food in March than in any other month."},
+          {"text": "Students at Fairview don't like the food in the cafeteria."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which school did she measure, and for how long?",
+          "Which conclusions need evidence that she never collected?"
+        ]
       },
       {
         "type": "done",

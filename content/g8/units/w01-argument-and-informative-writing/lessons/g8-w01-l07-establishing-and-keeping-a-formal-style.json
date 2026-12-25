@@ -81,7 +81,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read both of Sofia's drafts together before this game. Keep them nearby, so your child can look back. Your child picks formal sentences, sorts formal and informal sentences, finds where a paragraph drifts, chooses a respectful way to describe the other side and picks the plain formal version of a wordy sentence.",
     "screens": [
       {
@@ -91,79 +91,95 @@
       },
       {
         "type": "choose",
-        "say": "Which sentence is the formal version of Sofia's idea?",
+        "say": "Which sentence keeps Sofia's point and makes it formal?",
         "options": [
-          {"text": "Nobody learns anything from staring at a screen for an hour lol."},
-          {"text": "A video can show a vote, but it cannot give students the experience of watching their representatives decide."},
-          {"text": "Virtual tours are literally the worst."}
+          {"text": "Nobody learns anything from staring at a screen for an hour."},
+          {"text": "Virtual tours are, in all honesty, a terrible idea."},
+          {"text": "A video can show a vote, but not the experience of being there."},
+          {"text": "It is imperative that the board not utilize a virtual modality."}
         ],
-        "answer": 1,
+        "answer": 2,
         "hints": [
-          "Look for slang, text-speak and words like nobody or worst. Which sentences have them?",
-          "Which sentence makes the point with a reason instead of a feeling?"
-        ],
-        "praise": "Yes! It keeps Sofia's strong point and states it with a reason, in a formal style."
+          "Which ones exaggerate or judge?",
+          "Formal writing should also be clear. Which one would you have to read twice?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is each sentence formal or informal?",
-        "bins": [{"text": "Formal"}, {"text": "Informal"}],
+        "say": "Is each sentence ready for a letter to the school board?",
+        "bins": [{"text": "Ready"}, {"text": "Needs fixing"}],
         "items": [
-          {"text": "I urge the board to keep the trip.", "bin": 0},
-          {"text": "Please don't ruin this for us!!!", "bin": 1},
+          {"text": "Of 160 students, 71 had never seen the capital.", "bin": 0},
+          {"text": "We don't want a virtual tour!!", "bin": 1},
+          {"text": "Everyone agrees that the trip is the best part of the year.", "bin": 1},
           {"text": "These are reasonable points.", "bin": 0},
-          {"text": "I get that buses cost money or whatever.", "bin": 1},
-          {"text": "Seventy-one of 160 students had never visited the state capital.", "bin": 0}
+          {"text": "I urge the board to keep the trip.", "bin": 0},
+          {"text": "The board obviously didn't think this through.", "bin": 1}
         ],
         "hints": [
-          "Check each one against the checklist: contractions, slang, extra punctuation, feelings instead of reasons.",
-          "Don't, whatever and three exclamation points are signs of informal writing."
+          "Look for a contraction, an insult, a word like \"everyone\" or extra punctuation. Do you see one?",
+          "Could somebody on the board show that the sentence isn't exactly true?"
         ]
       },
       {
         "type": "choose",
-        "say": "This paragraph starts formal and then drifts. Which sentence is the slip?",
+        "say": "Which sentence is the slip in this report about recycling?",
         "options": [
           {"text": "The town collects recycling every other Tuesday."},
           {"text": "Residents place sorted materials at the curb by 7 a.m."},
-          {"text": "Unfortunately, a lot of people totally mess this up, which is so annoying."}
+          {"text": "You would be surprised how many people sort glass incorrectly."},
+          {"text": "Workers remove items that cannot be recycled."}
         ],
         "answer": 2,
         "hints": [
-          "Read each sentence against the checklist. Which one has slang or a feeling word?",
-          "Slips often appear at the end. Look for totally and annoying."
-        ],
-        "praise": "Right. The last sentence drifts into slang and feelings, so it needs fixing."
+          "A report speaks about facts, not to the reader. Which sentence talks to somebody?",
+          "Which one gives a feeling where a number should be?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence describes the other side respectfully?",
+        "say": "Which sentence describes the other side the way they would describe themselves?",
         "options": [
-          {"text": "The people who think a video is just as good obviously never went on the trip."},
-          {"text": "Anyone who wants a virtual tour is clueless."},
-          {"text": "I recognize that a virtual tour would cost less and would include students who cannot travel."}
+          {"text": "Supporters of the virtual tour just want to save money."},
+          {"text": "Some people, for whatever reason, prefer a virtual tour."},
+          {"text": "Supporters of the virtual tour have never been on the trip."},
+          {"text": "Supporters point out that a virtual tour costs less and includes everyone."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Read each one as if you wanted the virtual tour. Would you nod?",
+          "Which words, like \"just\" or \"for whatever reason,\" sneer a little?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "\"It is imperative that residents utilize the aforementioned receptacles to facilitate expeditious collection.\" Which version is plain and still formal?",
+        "options": [
+          {"text": "Folks should toss stuff in the bins so it gets picked up fast."},
+          {"text": "Residents should use these bins so that collection goes quickly."},
+          {"text": "Residents must utilize said receptacles expeditiously."},
+          {"text": "Use the bins, people. It isn't hard."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which ones would sound odd at a town meeting, because they are too casual or too rude?",
+          "Which one would every reader understand the first time?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "\"Everyone hates the new schedule, and it's ruining our lives.\" What should the writer do first to make this formal?",
+        "options": [
+          {"text": "Add more long words, so that it sounds serious."},
+          {"text": "Take out \"it's\" and leave the rest as it is."},
+          {"text": "Swap the exaggeration for something that can be checked."},
+          {"text": "Add an exclamation point to show how strongly students feel."}
         ],
         "answer": 2,
         "hints": [
-          "Respectful writing states the other side's real reasons. Which sentences mock or insult instead?",
-          "Which sentence would a board member who supports the virtual tour agree describes their view fairly?"
-        ],
-        "praise": "Yes. It states the other side's real reasons, the way they would state them."
-      },
-      {
-        "type": "choose",
-        "say": "Which is the plain, formal way to say 'Residents should utilize the aforementioned receptacles in order to facilitate expeditious collection'?",
-        "options": [
-          {"text": "Residents should use these bins so that recycling can be collected quickly."},
-          {"text": "Ppl should use the bins so stuff gets picked up fast."},
-          {"text": "Residents must utilize said receptacles expeditiously."}
-        ],
-        "answer": 0,
-        "hints": [
-          "One choice is too casual, and one is still stuffed with long words. Which is left?",
-          "Formal writing is exact and clear. Which sentence would any reader understand at once?"
-        ],
-        "praise": "Right. Formal doesn't mean fancy: plain, exact words are clearer and still formal."
+          "Is it exactly true that everyone hates it? How could the writer find out?",
+          "Which change turns a feeling into a reason?"
+        ]
       },
       {
         "type": "done",

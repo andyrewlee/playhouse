@@ -81,7 +81,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Riverton Should Let Students Ride City Buses for Free together before this game. Keep it nearby, so your child can look back. Your child finds Daniel's claim, picks the sentence that distinguishes it from the half-price pass, sorts claims, orders Daniel's outline and explains where Daniel answers the cost objection.",
     "screens": [
       {
@@ -91,95 +91,96 @@
       },
       {
         "type": "choose",
-        "say": "Which sentence is Daniel's claim?",
+        "say": "Which sentence from the introduction is Daniel's claim?",
         "options": [
-          {"text": "A round trip on the bus costs $3.50."},
-          {"text": "Riverton should let every student under 18 ride city buses for free."},
-          {"text": "Some council members argue that fares should stay the same for everyone."}
-        ],
-        "answer": 1,
-        "hints": [
-          "A claim is what the writer wants to happen. Which sentence is a plain fact, and which reports someone else's view?",
-          "Look for the sentence that says what Daniel thinks the city should do."
-        ],
-        "praise": "Yes! That is the claim: precise, arguable and about something the city could actually do."
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence best distinguishes Daniel's claim from the half-price pass?",
-        "options": [
-          {"text": "Some people have other ideas about bus fares."},
-          {"text": "The half-price pass is a bad idea."},
-          {"text": "Unlike a half-price pass, which still costs $315 a year and needs an application, free rides remove both the cost and the paperwork."}
+          {"text": "\"The Route 6 bus pulls up ... with more empty seats than full ones.\""},
+          {"text": "\"Others propose a half-price student pass.\""},
+          {"text": "\"Riverton should let every student under 18 ride city buses for free.\""},
+          {"text": "\"This claim is different from two other ideas the city council is weighing.\""}
         ],
         "answer": 2,
         "hints": [
-          "To distinguish, a sentence has to name the other claim and say how it differs. Which sentences only wave at the other idea?",
-          "Which sentence tells a reader what the pass would do and what free rides would do differently?"
+          "Which sentence says who should do what?",
+          "Which ones only set the scene, or report somebody else's idea?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence best separates Daniel's claim from the half-price pass?",
+        "options": [
+          {"text": "\"A half-price pass is a bad idea that no family in Riverton would want.\""},
+          {"text": "\"Some people on the council have other ideas about what bus fares should be.\""},
+          {"text": "\"Unlike a pass, which still costs $315 a year, free rides end the cost.\""},
+          {"text": "\"Free rides would be much better for students than any other plan.\""}
         ],
-        "praise": "Right. It names the other claim, grants what it does and shows the exact difference."
+        "answer": 2,
+        "hints": [
+          "Which sentences could be about any rival idea at all?",
+          "After which one do you know what the pass would do and what free rides would do instead?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is each one Daniel's claim, an opposing claim or an alternate claim?",
+        "say": "Is each statement Daniel's claim, an opposing claim or an alternate claim?",
         "bins": [{"text": "Daniel's claim"}, {"text": "Opposing claim"}, {"text": "Alternate claim"}],
         "items": [
-          {"text": "Students under 18 should ride city buses for free.", "bin": 0},
+          {"text": "The city should not give up any fare money.", "bin": 1},
+          {"text": "Students under 18 should ride free.", "bin": 0},
+          {"text": "The schools should run their own vans after school.", "bin": 2},
+          {"text": "Families who earn little should ride free, whatever their age.", "bin": 2},
           {"text": "Fares should stay the same for everyone.", "bin": 1},
-          {"text": "Students should get a half-price bus pass.", "bin": 2},
-          {"text": "The city cannot afford to give up any fare money.", "bin": 1},
-          {"text": "The schools should run their own after-school vans instead.", "bin": 2}
+          {"text": "Students should get a half-price pass.", "bin": 2}
         ],
         "hints": [
-          "Ask of each one: does it say no to free rides, or does it offer a different fix for the same problem?",
-          "Keeping fares the same and protecting fare money both reject Daniel's idea. A pass and school vans are other solutions."
+          "Does the person want things to stay as they are?",
+          "If they want a change, is it Daniel's change or a different one?"
         ]
       },
       {
         "type": "order",
-        "say": "Put the parts of Daniel's argument in the order Daniel wrote them.",
+        "say": "Put the parts in the order Daniel chose.",
         "items": [
-          {"text": "Introduction: the claim, the two other ideas and a preview"},
-          {"text": "Reason 1: reaching the library, college and jobs"},
-          {"text": "Reason 2: saving families money, with the half-price pass answered"},
-          {"text": "Reason 3: building lifelong riders"},
+          {"text": "Introduction: the claim and two rival ideas"},
+          {"text": "Free rides reach the library, college and jobs."},
+          {"text": "Free rides save families money, more than a pass would."},
+          {"text": "Free rides build lifelong riders."},
           {"text": "The cost objection, granted and answered"},
-          {"text": "Conclusion and a call to the city council"}
+          {"text": "Conclusion and a request to the council"}
         ],
         "hints": [
-          "The introduction comes first and the conclusion last. Which reason does Daniel call most important?",
-          "Daniel answers the cost objection once the reader knows all three benefits. Where does that put it?"
+          "Which reason does Daniel call \"most important for the city's future\"? What comes just after it?",
+          "What should the council already know before Daniel talks about the $180,000?"
         ]
       },
       {
         "type": "choose",
-        "say": "Why does Daniel answer the half-price pass inside the paragraph about saving money?",
+        "say": "A council member already thinks the city can't afford this. Daniel moves the cost objection up to second place. What is the best reason for that?",
         "options": [
-          {"text": "The reader is already thinking about cost there, so the difference is easy to see."},
-          {"text": "Alternate claims always go in the second paragraph."},
-          {"text": "Daniel ran out of room in the introduction."}
+          {"text": "The strongest reason must always come last."},
+          {"text": "Objections belong right after the introduction in every argument."},
+          {"text": "That reader may not listen to the benefits until the worry is answered."},
+          {"text": "It makes the cost look larger than it really is."}
         ],
-        "answer": 0,
+        "answer": 2,
         "hints": [
-          "What is the main difference between a half-price pass and free rides?",
-          "Is Daniel following a fixed rule, or putting the answer where the reader needs it?"
-        ],
-        "praise": "Yes. Daniel placed the answer on purpose, where it fits the reader's thinking."
+          "What is this reader thinking about while reading the first reason?",
+          "Is there one fixed rule for order, or does it depend on the reader?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence about the cost objection is fair and distinguishes Daniel's claim?",
+        "say": "Which answer to the cost objection is fair and still defends Daniel's claim?",
         "options": [
-          {"text": "People who worry about cost just don't care about students."},
-          {"text": "The real question is not whether free rides cost something, but whether $180,000 a year is worth reaching hundreds of students."},
-          {"text": "Money doesn't matter when it comes to buses."}
+          {"text": "\"People who worry about the cost don't care about students.\""},
+          {"text": "\"Free rides won't cost the city anything at all.\""},
+          {"text": "\"The cost is a real problem, so the council should drop the plan.\""},
+          {"text": "\"Fares do help pay for buses, but student fares are under 1 percent of the budget.\""}
         ],
-        "answer": 1,
+        "answer": 3,
         "hints": [
-          "A fair answer grants what is true about the objection. Which sentences pretend there is no cost, or insult people?",
-          "Which sentence admits the cost and then says what the real disagreement is about?"
-        ],
-        "praise": "Right. Daniel grants the cost and moves the argument to where the claims truly differ."
+          "Which ones insult the other side, or say something that isn't true?",
+          "Which one admits a real point and then puts it in proportion?"
+        ]
       },
       {
         "type": "done",
