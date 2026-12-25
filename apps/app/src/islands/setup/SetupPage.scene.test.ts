@@ -8,7 +8,12 @@ import { Effect, type Scope } from "effect"
 import { Component } from "effect/ui"
 import { HtmlCommand } from "effect/ui/html"
 import { HtmlLocator, HtmlScene } from "effect/ui/html/testing"
-import { ToggleGroup as KitToggleGroup, ToggleGroupEvents } from "effect/ui/kit"
+import {
+	RadioGroup as KitRadioGroup,
+	RadioGroupEvents,
+	ToggleGroup as KitToggleGroup,
+	ToggleGroupEvents,
+} from "effect/ui/kit"
 import { Locator } from "effect/ui/testing"
 import { courseLevel } from "../../course/data"
 import { DEFAULT_SETTINGS } from "../../engine/settings"
@@ -68,6 +73,39 @@ describe("Setup page view (HtmlScene)", () => {
 					.expectExact(Settings.set(saved))
 					.emitted(SetupPageEvents.RequestedPage({ path: "" }))
 					.resolve(Settings.set(saved), Component.noop)
+			}),
+		))
+
+	test("math two grades behind is one question with two answers, and saving waits for one", () =>
+		run(
+			Effect.gen(function* () {
+				const s = yield* scene()
+				s.click(button(/^Grade 6/))
+					.click(button("Try the quick check"))
+					.resolve(HtmlCommand.Focus, { found: true })
+				const given: { itemId: string; answer: "easily" | "not-yet" }[] = []
+				for (let item = nextItem(given, "g6"); item; item = nextItem(given, "g6")) {
+					const answer =
+						item.strand === "math" && !/^(k|g[123])/.test(item.lessonId) ? "not-yet" : "easily"
+					given.push({ itemId: item.id, answer })
+					s.click(button(answer === "easily" ? "Easily" : "Not yet")).resolve(HtmlCommand.Focus, {
+						found: true,
+					})
+				}
+				const missing = Locator.text("First choose one of the two ways for math", { exact: false })
+				const save = button("Use this and go to Today")
+				s.expect(Locator.text("Math starts in Grade 4.", { exact: false }))
+					.toExist()
+					.expect(Locator.text("the units Grade 6 is built on, about 52 weeks", { exact: false }))
+					.toExist()
+					.expect(Locator.text("Every unit of Grades 4 and 5, about 76 weeks", { exact: false }))
+					.toExist()
+					.expect(Locator.text("That's at 4 school days a week", { exact: false }))
+					.toExist()
+				s.click(save).expectNone().expect(missing).toExist()
+				s.childEmit(KitRadioGroup, RadioGroupEvents.Picked({ value: "every" }))
+					.expect(missing)
+					.toBeAbsent()
 			}),
 		))
 

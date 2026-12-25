@@ -538,11 +538,6 @@ function ResultStep(
 						sx(h.p, undefined, ps.small, ps.muted).children(
 							`That's at ${settings.weeklyGoal > 0 ? settings.weeklyGoal : 5} school days a week, with every lesson done on its day. ${NO_SHAME}`,
 						),
-						model.wayMissing &&
-							h.p
-								.key("missing")
-								.attr("role", "alert")
-								.children(h.b("Choose one of the two for math first.")),
 					),
 			offer?.reading &&
 				sx(h.div, undefined, s.unit)
@@ -591,6 +586,11 @@ function ResultStep(
 							),
 				),
 			),
+			model.wayMissing &&
+				h.p
+					.key("missing")
+					.attr("role", "alert")
+					.children(h.b("First choose one of the two ways for math, above.")),
 			sx(h.div, undefined, ps.actions).children(
 				Button(h, { tone: "primary", size: "lg" })
 					.on("click", SetupPageMessage.ClickedSave())
