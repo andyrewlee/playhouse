@@ -19,6 +19,7 @@ import { Html } from "effect/ui/html"
 import {
 	Account,
 	accountLayer,
+	type AccountState,
 	addKid,
 	deleteAccount,
 	removeKid,
@@ -142,6 +143,24 @@ const nothingOpen = {
 	failed: null,
 }
 
+/** A kid to add. What was picked before signing in is a good first guess for the first. */
+const newKid = (account: Extract<AccountState, { _tag: "SignedIn" }>): Draft => {
+	const first = account.device.kid === null
+	const { name, current } = loadSettings()
+	return {
+		kid: null,
+		name: first ? name : "",
+		level: first ? current.level : "k3",
+		interests: [],
+		notes: "",
+	}
+}
+
+/** The open form. With no kids yet, the form to add one is the page. */
+const draftOn = (draft: Draft | null, account: AccountState): Draft | null =>
+	draft ??
+	(account._tag === "SignedIn" && account.device.family.kids.length === 0 ? newKid(account) : null)
+
 const isLevel = (value: string): value is Level => (LEVELS as ReadonlyArray<string>).includes(value)
 
 export const KidsPageNoDeps = Html.component({
@@ -163,20 +182,10 @@ export const KidsPageNoDeps = Html.component({
 	init: () => nothingOpen,
 	update: {
 		ClickedAdd: ($) => {
-			// What was picked before signing in is a good first guess.
-			const { name, current } = loadSettings()
-			const first = $.reads.account._tag === "SignedIn" && $.reads.account.device.kid === null
-			return {
-				...$.model,
-				failed: null,
-				draft: {
-					kid: null,
-					name: first ? name : "",
-					level: first ? current.level : "k3",
-					interests: [],
-					notes: "",
-				},
-			}
+			const { account } = $.reads
+			return account._tag === "SignedIn"
+				? { ...$.model, failed: null, draft: newKid(account) }
+				: $.model
 		},
 		ClickedEdit: ($, { kid: id }) => {
 			const { account } = $.reads
@@ -189,16 +198,25 @@ export const KidsPageNoDeps = Html.component({
 			return { ...$.model, failed: null, draft: { kid: id, name, level, interests, notes } }
 		},
 		ClickedCancel: ($) => ({ ...$.model, draft: null, failed: null }),
-		ChangedName: ($, { name }) =>
-			$.model.draft ? { ...$.model, failed: null, draft: { ...$.model.draft, name } } : $.model,
-		PickedLevel: ($, { level }) =>
-			$.model.draft ? { ...$.model, draft: { ...$.model.draft, level } } : $.model,
-		ChangedInterests: ($, { interests }) =>
-			$.model.draft ? { ...$.model, draft: { ...$.model.draft, interests } } : $.model,
-		ChangedNotes: ($, { notes }) =>
-			$.model.draft ? { ...$.model, draft: { ...$.model.draft, notes } } : $.model,
+		ChangedName: ($, { name }) => {
+			const draft = draftOn($.model.draft, $.reads.account)
+			return draft ? { ...$.model, failed: null, draft: { ...draft, name } } : $.model
+		},
+		PickedLevel: ($, { level }) => {
+			const draft = draftOn($.model.draft, $.reads.account)
+			return draft ? { ...$.model, draft: { ...draft, level } } : $.model
+		},
+		ChangedInterests: ($, { interests }) => {
+			const draft = draftOn($.model.draft, $.reads.account)
+			return draft ? { ...$.model, draft: { ...draft, interests } } : $.model
+		},
+		ChangedNotes: ($, { notes }) => {
+			const draft = draftOn($.model.draft, $.reads.account)
+			return draft ? { ...$.model, draft: { ...draft, notes } } : $.model
+		},
 		Submitted: ($) => {
-			const { draft, busy } = $.model
+			const { busy } = $.model
+			const draft = draftOn($.model.draft, $.reads.account)
 			if (draft === null || busy) return $.model
 			if (draft.name.trim() === "")
 				return { ...$.model, failed: "Give them a name or nickname first." }
@@ -240,13 +258,16 @@ export const KidsPageNoDeps = Html.component({
 				}),
 			)
 		const { kids } = account.device.family
-		const adding = model.draft !== null && model.draft.kid === null
+		const draft = draftOn(model.draft, account)
+		const adding = draft !== null && draft.kid === null
 		const removing = kids.find((k) => k.id === model.removing)
 		return sx(h.div, undefined, ps.page).children(
 			PageHeader(h, {
 				title: "Kids",
 				description:
-					"Their level, what they like and your notes. Your agent reads these before it changes a lesson.",
+					kids.length === 0
+						? "Who are you teaching? This keeps their progress, on every device you sign in on."
+						: "Their level, what they like and your notes. Your agent reads these before it changes a lesson.",
 				actions:
 					kids.length > 0 && !adding
 						? Button(h, { tone: "primary" })
@@ -255,22 +276,16 @@ export const KidsPageNoDeps = Html.component({
 						: undefined,
 			}),
 			model.failed !== null && Callout(h, { tone: "danger", style: styles.note }, model.failed),
-			adding && Form(h, model.draft!, model.busy),
-			kids.length === 0 && !adding
-				? EmptyState(h, {
-						title: "Who are you teaching?",
-						hint: "Add a kid to keep their progress and make the lessons theirs.",
-						actions: Button(h, { tone: "primary" })
-							.on("click", KidsMessage.ClickedAdd())
-							.children("Add a kid"),
-					})
+			adding && Form(h, draft, model.busy, kids.length > 0),
+			kids.length === 0
+				? null
 				: sx(h.ul, undefined, styles.list).children(
 						kids.map((kid) =>
 							h.li
 								.key(kid.id)
 								.children(
 									model.draft?.kid === kid.id
-										? Form(h, model.draft, model.busy)
+										? Form(h, model.draft, model.busy, true)
 										: KidCard(h, kid, account.device.kid === kid.id),
 								),
 						),
@@ -362,7 +377,7 @@ function KidCard(h: H, kid: Kid, inUse: boolean) {
 	)
 }
 
-function Form(h: H, draft: Draft, busy: boolean) {
+function Form(h: H, draft: Draft, busy: boolean, canCancel: boolean) {
 	return sx(h.form, undefined, ps.card, styles.form)
 		.attr("aria-label", draft.kid === null ? "Add a kid" : `Edit ${draft.name}`)
 		.on("submit", KidsMessage.Submitted())
@@ -420,7 +435,7 @@ function Form(h: H, draft: Draft, busy: boolean) {
 							.on("input", ({ value }) => KidsMessage.ChangedNotes({ notes: value })),
 				),
 			sx(h.div, undefined, styles.actions).children(
-				Button(h, {}).on("click", KidsMessage.ClickedCancel()).children("Cancel"),
+				canCancel && Button(h, {}).on("click", KidsMessage.ClickedCancel()).children("Cancel"),
 				Button(h, { tone: "primary", type: "submit" })
 					.disabled(busy)
 					.children(ButtonLabel(h, busy, draft.kid === null ? "Add kid" : "Save", "Saving…")),

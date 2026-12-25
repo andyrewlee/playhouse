@@ -276,7 +276,7 @@ export const LibraryPageNoDeps = Html.component({
 					? isCodeQuery(ask.q)
 						? codeText(ask.q)
 						: undefined
-					: "Lessons, games, activities, worksheets and checks that follow the Common Core, from pre-K to Grade 8.",
+					: "Pre-K 3 to Grade 8. Math and English follow the Common Core: the list, used in most US states, of what a child should be able to do by the end of each grade.",
 			}),
 			Filters(h, ask),
 			model.failed

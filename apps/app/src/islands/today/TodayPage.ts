@@ -30,6 +30,7 @@ import {
 	type Block,
 	type LevelId,
 	type LogEntry,
+	type CourseLesson,
 	type Step,
 	habitKind,
 	weekdayOf,
@@ -90,7 +91,7 @@ import { askAgainToday, type AskAgain } from "../../parent/questions"
 import { reviewGame, reviewedOn } from "../../parent/review"
 import { dayAgo, stepBacks, wentBadly } from "../../parent/stepback"
 import { placedFrom } from "../../parent/strands"
-import { setupOf, skipSetup, withSetup } from "../../state/setup"
+import { setupOf, withSetup } from "../../state/setup"
 import {
 	Attempts,
 	Log,
@@ -111,7 +112,6 @@ import { EveryoneToday } from "./EveryoneToday"
 
 export const TodayPageMessage = UiSchema.TaggedEnum({
 	ClickedAge: { age: Schema.Finite },
-	ClickedSkipSetup: {},
 	ClickedHoliday: { monday: Schema.String },
 	ClickedSchoolOn: { days: Schema.Array(Schema.String) },
 	ClickedPage: { path: Schema.String },
@@ -212,10 +212,14 @@ const styles = stylex.create({
 	foldTitle: {
 		cursor: "pointer",
 		fontWeight: 600,
-		minHeight: 44,
-		display: "flex",
-		alignItems: "center",
+		// Not flex: that takes away the arrow that shows it opens.
+		display: "list-item",
+		listStylePosition: "inside",
+		lineHeight: 1.5,
+		paddingBlock: 10,
 	},
+	/** A closed line inside a card. */
+	foldIn: { marginTop: 4 },
 	foldBody: { paddingBottom: 12 },
 	alsoTitle: { marginTop: 0 },
 	strip: {
@@ -324,8 +328,6 @@ export const TodayPageNoDeps = Html.component({
 			notYetKnown($.reads.account)
 				? $
 				: $.run(Settings.set(withSetup($.reads.settings, { level: levelForAge(age), age }))),
-		ClickedSkipSetup: ($) =>
-			notYetKnown($.reads.account) ? $ : $.run(Settings.set(skipSetup($.reads.settings))),
 		ClickedHoliday: ($, { monday }) => {
 			const settings = $.reads.settings
 			return $.run(
@@ -377,6 +379,7 @@ export const TodayPageNoDeps = Html.component({
 		const seeds = levelSeeds(level, attempts, today)
 		const family = { settings, attempts, played, log }
 		const day = schoolDay(family, today)
+		const firstWeek = inFirstWeek(family, today)
 		const week = schoolWeek(family, today, name)
 		const year = yearLessons(settings)
 		const g = glance(year ?? core, attempts, played, seeds, markedLessons(level, settings, log))
@@ -399,8 +402,9 @@ export const TodayPageNoDeps = Html.component({
 				: []
 		const look = looks.find((l) => lookStatus(h.reads.progress, l) === undefined)
 		// One note above the list, the most important first.
+		const untouched = log.length + attempts.length + Object.keys(played).length === 0
 		const note =
-			setup.age && log.length + attempts.length + Object.keys(played).length === 0
+			setup.age && untouched
 				? JustStarted(h, level, setup.age, setup.placedOn !== undefined)
 				: slow.length > 0
 					? slow
@@ -423,7 +427,7 @@ export const TodayPageNoDeps = Html.component({
 		const reviews = dueWithCredit(attempts, plan, level, today, REVIEW_BUDGET[level], seeds)
 		const game = reviewGame(attempts, level, today, { lessons: plan, seeds }) !== null
 		const waiting = [
-			looks.length > 0 ? "a look at how your child is keeping up" : null,
+			looks.length > 0 ? "a quick look" : null,
 			back.length > 0 ? "a step back" : null,
 			reviews.due.length > 0 ? count(reviews.due.length, "review") : null,
 			again.length > 0 ? `${count(again.length, "question")} to ask again` : null,
@@ -471,6 +475,7 @@ export const TodayPageNoDeps = Html.component({
 							: "not due",
 				new Set(Object.keys(played).filter((id) => played[id]?.last === today)),
 				off,
+				firstWeek ? model.open : null,
 			),
 			trips.filter(({ days }) => days.includes(today)).map(trip),
 			sx(h.p, undefined, ps.small, ps.muted, styles.hardDay).children(
@@ -482,7 +487,8 @@ export const TodayPageNoDeps = Html.component({
 					.children(awayLong(family, today) ? "The first days back" : "What to do on a hard day"),
 			),
 			AgainNote(h, day, { attempts, played, log }, name, today),
-			Tonight(h, day, name),
+			// The first evening is for the list itself. This one starts once something is done.
+			untouched ? null : Tonight(h, day, name, model.open, firstWeek),
 
 			waiting.length > 0
 				? Fold(h, model.open, "ten-minutes", `When you have ten minutes: ${inWords(waiting)}`, [
@@ -608,16 +614,39 @@ const count = (n: number, what: string): string => `${n} ${what}${n === 1 ? "" :
 const inWords = (parts: readonly string[]): string =>
 	parts.length < 2 ? parts.join("") : `${parts.slice(0, -1).join(", ")} and ${parts.at(-1)}`
 
-/** Two weeks or more with nothing done, before today. */
-const awayLong = ({ log, attempts, played }: Family, today: string): boolean => {
-	const last = [
+/** The days before today with something done, the earliest first. */
+const daysBefore = ({ log, attempts, played }: Family, today: string): string[] =>
+	[
 		...log.map((e) => e.day),
 		...attempts.map((a) => dayOf(a.timestamp)),
 		...Object.values(played).map((p) => p.last),
 	]
 		.filter((day) => day < today)
 		.sort()
-		.at(-1)
+
+/** Until a week after the first thing was done: a lesson or two and a story are enough (help, "start"). */
+const inFirstWeek = (family: Family, today: string): boolean => {
+	const first = daysBefore(family, today)[0]
+	return first === undefined || first > addDays(today, -7)
+}
+
+/** The tracks a first week is made of. Science and history can wait. */
+const inFirstTracks = (track: string): boolean => track !== "world"
+
+/** What a day of the first week asks for: the first lesson of each main subject, and the story. */
+function firstThings(blocks: readonly Block[]): readonly Block[] {
+	const tracks = new Set<string>()
+	return blocks.filter((b) => {
+		if (b.kind === "habit") return b.habit.id === "read-aloud"
+		if (b.kind !== "step" || !inFirstTracks(b.track.id) || tracks.has(b.track.id)) return false
+		tracks.add(b.track.id)
+		return true
+	})
+}
+
+/** Two weeks or more with nothing done, before today. */
+const awayLong = (family: Family, today: string): boolean => {
+	const last = daysBefore(family, today).at(-1)
 	return last !== undefined && last <= addDays(today, -14)
 }
 
@@ -628,8 +657,9 @@ const Fold = (
 	key: string,
 	title: string,
 	children: ReadonlyArray<View.Input<TodayPageMessage>>,
+	inCard = false,
 ) =>
-	sx(h.details, "today-fold", ps.card, styles.fold)
+	sx(h.details, "today-fold", !inCard && ps.card, inCard ? styles.foldIn : styles.fold)
 		.key(key)
 		.attr("open", opened.includes(key) ? "" : undefined)
 		.children(
@@ -656,15 +686,16 @@ function Welcome(h: H) {
 	return h.div.children(
 		h.h1("Teach your child at home, from age 3 to Grade 8"),
 		sx(h.p, undefined, styles.lead).children(
-			"Playhouse is a free, complete school program. Each day it gives you a short list: what to teach, the words to say, and what to have ready. You do the teaching, together with your child. You don't need to have taught before.",
+			"Playhouse is a complete school program, and it's free. You do the teaching. Each day it tells you what to teach, what to say and what to have ready. No training needed.",
+		),
+		sx(h.p, undefined, ps.muted).children(
+			"It can't teach without you, and it can't promise how your child will do.",
 		),
 		sx(h.section, undefined, ps.card, styles.welcome)
 			.attr("aria-labelledby", "welcome-title")
 			.children(
 				h.h2.id("welcome-title").children("Start here: how old is your child?"),
-				sx(h.p, undefined, ps.muted).children(
-					"We'll pick a level to start with. You can change it any time.",
-				),
+				sx(h.p, undefined, ps.muted).children("This picks a level. You can change it any time."),
 				sx(h.div, undefined, ps.ages)
 					.attrs({ role: "group", "aria-label": "Child's age" })
 					.children(
@@ -675,20 +706,12 @@ function Welcome(h: H) {
 								.children(a === ages.at(-1) ? `${a} or older` : String(a)),
 						),
 					),
-				sx(h.p, undefined, styles.welcomeLinks).children(
-					sx(h.a, undefined, ps.tapLink)
-						.attr("href", "#/setup")
-						.children(`Not sure? Try the short "Where should we start?" check`),
-				),
 			),
 		sx(h.p, undefined, styles.welcomeLinks).children(
 			sx(h.a, undefined, ps.tapLink)
 				.attr("href", "#/library")
 				.children("Look at the lessons first"),
 			sx(h.a, undefined, ps.tapLink).attr("href", "#/help").children("How it works"),
-			Button(h, { tone: "primary", emphasis: "ghost", size: "sm" })
-				.on("click", TodayPageMessage.ClickedSkipSetup())
-				.children("Skip for now"),
 		),
 	)
 }
@@ -809,10 +832,46 @@ function DayList(
 	review: ReviewNow,
 	playedIds: ReadonlySet<string>,
 	off: string | undefined,
+	/** In the first week, which closed lines are open: the list is short, and the rest is behind one. */
+	firstWeek: readonly string[] | null,
 ) {
-	const { blocks } = day.plan
+	const first = firstWeek ? firstThings(day.plan.blocks) : []
+	const blocks = first.length > 0 ? first : day.plan.blocks
+	const rest = day.plan.blocks.filter((b) => !blocks.includes(b))
 	const done = blocks.filter((b) => b.done).length
-	const all = done === blocks.length
+	const all = day.plan.blocks.every((b) => b.done)
+	const now = blocks.find((b) => !b.done) ?? day.now
+	const minutes = blocks.reduce((n, b) => n + minutesOf(b), 0)
+	const row = (b: Block) => {
+		const { title, about, path } = line(b, name)
+		const open = b === now
+		const minutes = minutesOf(b)
+		return sx(h.li, undefined, styles.block, open && styles.blockOpen)
+			.key(b.key)
+			.attr("aria-current", open ? "step" : undefined)
+			.children(
+				Checkbox(h, {
+					key: `tick ${b.key}`,
+					checked: b.done,
+					ariaLabel: `Done: ${title}`,
+					onToggle: () => TodayPageMessage.ToggledDone({ key: b.key, minutes }),
+					style: styles.tick,
+				}),
+				sx(h.div, undefined, styles.blockBody).children(
+					sx(h.div, undefined, styles.blockHead).children(
+						path && !open
+							? sx(h.a, undefined, styles.blockTitle, b.done && styles.blockDone)
+									.attr("href", `#/${path}`)
+									.children(title)
+							: sx(h.h3, undefined, styles.blockTitle, b.done && styles.blockDone).children(title),
+						sx(h.span, undefined, ps.small, ps.muted).children(
+							`${about} · ${minutes} min${onTheirOwn(level, b) ? " · on their own" : ""}`,
+						),
+					),
+					open ? NowPart(h, b, name, review, playedIds) : null,
+				),
+			)
+	}
 	return sx(h.section, undefined, ps.card, styles.todayCard)
 		.attr("aria-labelledby", "today-list")
 		.children(
@@ -829,7 +888,7 @@ function DayList(
 				off === undefined &&
 					sx(h.p, undefined, styles.meta).children(
 						Icon(h, "clock", { size: 18 }),
-						`About ${duration(day.plan.minutes)}. ${done} of ${blocks.length} done.`,
+						`About ${duration(minutes)}. ${done} of ${blocks.length} done.`,
 					),
 			),
 			off !== undefined &&
@@ -839,40 +898,33 @@ function DayList(
 			day.plan.weekend
 				? sx(h.p, undefined, ps.muted).children("Rest, or get ahead: this is Monday's list.")
 				: null,
-			sx(h.ol, "day-list", styles.dayList).children(
-				blocks.map((b) => {
-					const { title, about, path } = line(b, name)
-					const open = b === day.now
-					const minutes = minutesOf(b)
-					return sx(h.li, undefined, styles.block, open && styles.blockOpen)
-						.key(b.key)
-						.attr("aria-current", open ? "step" : undefined)
-						.children(
-							Checkbox(h, {
-								key: `tick ${b.key}`,
-								checked: b.done,
-								ariaLabel: `Done: ${title}`,
-								onToggle: () => TodayPageMessage.ToggledDone({ key: b.key, minutes }),
-								style: styles.tick,
-							}),
-							sx(h.div, undefined, styles.blockBody).children(
-								sx(h.div, undefined, styles.blockHead).children(
-									path && !open
-										? sx(h.a, undefined, styles.blockTitle, b.done && styles.blockDone)
-												.attr("href", `#/${path}`)
-												.children(title)
-										: sx(h.h3, undefined, styles.blockTitle, b.done && styles.blockDone).children(
-												title,
-											),
-									sx(h.span, undefined, ps.small, ps.muted).children(
-										`${about} · ${minutes} min${onTheirOwn(level, b) ? " · on their own" : ""}`,
-									),
-								),
-								open ? NowPart(h, b, name, review, playedIds) : null,
-							),
-						)
-				}),
-			),
+			rest.length > 0 &&
+				off === undefined &&
+				sx(h.p, undefined, ps.muted)
+					.key("first-week")
+					.children(
+						"In your first week, this is enough. Starting tomorrow? It will still be here.",
+					),
+			sx(h.ol, "day-list", styles.dayList).children(blocks.map(row)),
+			rest.length > 0 && done === blocks.length && !all
+				? Callout(
+						h,
+						{ tone: "success", style: ps.my3 },
+						"That's enough for today. Well done, both of you.",
+					)
+						.key("enough")
+						.attr("role", "note")
+				: null,
+			rest.length > 0
+				? Fold(
+						h,
+						firstWeek ?? [],
+						"the-rest",
+						`The rest of a full day, for when you're ready: ${rest.length} more`,
+						[sx(h.ol, "day-list", styles.dayList).children(rest.map(row))],
+						true,
+					)
+				: null,
 			all
 				? Callout(
 						h,
@@ -916,6 +968,9 @@ const NO_REVIEW: Readonly<Record<Exclude<ReviewNow, "ready">, string>> = {
 	"none yet":
 		"A round of math facts. There are no old lessons to review yet: they join in here once you've taught a few.",
 }
+
+/** The goal in one sentence. The lesson's page has all of it. */
+const firstSentence = (text: string): string => /^.+?[.!?](?=\s+[A-Z])/su.exec(text)?.[0] ?? text
 
 /** The open line: what it is for, its buttons and what to have ready. */
 function NowPart(h: H, b: Block, name: string, review: ReviewNow, playedIds: ReadonlySet<string>) {
@@ -976,7 +1031,7 @@ function NowPart(h: H, b: Block, name: string, review: ReviewNow, playedIds: Rea
 		step.session === 1
 			? sx(h.p, undefined, styles.objective)
 					.key("objective")
-					.children(fillText(lesson.objective, name))
+					.children(firstSentence(fillText(lesson.objective, name)))
 			: null,
 		sx(h.div, undefined, ps.actions, styles.actions)
 			.key("actions")
@@ -1009,24 +1064,65 @@ function NowPart(h: H, b: Block, name: string, review: ReviewNow, playedIds: Rea
 	]
 }
 
+interface Soon {
+	readonly step: Step
+	readonly lesson: CourseLesson
+	readonly things: readonly string[]
+	readonly start: string | null
+}
+
+const SoonList = (h: H, find: readonly Soon[], name: string) =>
+	find.length === 0
+		? null
+		: sx(h.ul, "tonight-soon", ps.stack).children(
+				find.map(({ step, lesson, things, start }) =>
+					h.li
+						.key(step.key)
+						.children(
+							h.a
+								.attr("href", `#/${lessonPath(lesson.id)}?at=prep`)
+								.children(fillText(lesson.title, name)),
+							start
+								? h.strong.children(
+										` Something in it has to be started ${start} ahead. Open it now.`,
+									)
+								: null,
+							things.length > 0
+								? sx(h.span, undefined, ps.small, ps.muted).children(` ${things.join("; ")}.`)
+								: null,
+						),
+				),
+			)
+
 /**
  * This evening's ten minutes: the parent's own page for a unit that starts next, what each lesson of the
  * next school day needs on the table, and what to look for in time for the days after it.
  */
-function Tonight(h: H, day: SchoolDay, name: string) {
-	const units = day.tonight.flatMap((id) => courseUnit(id) ?? [])
+function Tonight(
+	h: H,
+	day: SchoolDay,
+	name: string,
+	opened: readonly string[],
+	firstWeek: boolean,
+) {
+	const wanted = (steps: readonly Step[]) =>
+		firstWeek ? steps.filter((step) => inFirstTracks(step.track)) : steps
+	const next = wanted(day.next.steps)
+	const units = day.tonight
+		.filter((id) => !firstWeek || next.some((step) => step.unitId === id))
+		.flatMap((id) => courseUnit(id) ?? [])
 	const lessonsOf = (steps: readonly Step[]) =>
 		steps.flatMap((step) => {
 			const lesson = courseLesson(step.lessonId ?? "")
 			return lesson ? [{ step, lesson }] : []
 		})
-	const find = lessonsOf(day.soon).flatMap(({ step, lesson }) => {
+	const find = lessonsOf(wanted(day.soon)).flatMap(({ step, lesson }) => {
 		const things = step.session === 1 ? findAhead(lesson, name) : []
 		const { days } = startsEarly(lesson)
 		const start = step.session === 1 ? days : null
 		return things.length > 0 || start ? [{ step, lesson, things, start }] : []
 	})
-	if (units.length === 0 && day.next.steps.length === 0) return null
+	if (units.length === 0 && next.length === 0) return null
 	return sx(h.section, "tonight", ps.card, styles.tonight)
 		.attr("aria-labelledby", "tonight-title")
 		.children(
@@ -1053,7 +1149,7 @@ function Tonight(h: H, day: SchoolDay, name: string) {
 							),
 						)
 				: null,
-			day.next.steps.length > 0
+			next.length > 0
 				? sx(h.p, undefined, ps.m0)
 						.key("next-day")
 						.children(
@@ -1063,7 +1159,7 @@ function Tonight(h: H, day: SchoolDay, name: string) {
 			sx(h.ul, undefined, ps.stack)
 				.key("next")
 				.children(
-					...day.next.steps.map((step) => {
+					...next.map((step) => {
 						const lesson = courseLesson(step.lessonId ?? "")
 						const needs = lesson ? needsFor(lesson, name) : []
 						return h.li
@@ -1090,33 +1186,27 @@ function Tonight(h: H, day: SchoolDay, name: string) {
 							)
 					}),
 				),
-			find.length > 0
-				? sx(h.p, undefined, ps.m0)
-						.key("soon-text")
-						.children("In the days after that. Look for these now:")
-				: null,
-			find.length > 0
-				? sx(h.ul, "tonight-soon", ps.stack)
-						.key("soon")
-						.children(
-							...find.map(({ step, lesson, things, start }) =>
-								h.li
-									.key(step.key)
-									.children(
-										h.a
-											.attr("href", `#/${lessonPath(lesson.id)}?at=prep`)
-											.children(fillText(lesson.title, name)),
-										start
-											? h.strong.children(
-													` Something in it has to be started ${start} ahead. Open it now.`,
-												)
-											: null,
-										things.length > 0
-											? sx(h.span, undefined, ps.small, ps.muted).children(` ${things.join("; ")}.`)
-											: null,
-									),
+			// What has to be started days ahead can't wait behind a closed line.
+			SoonList(
+				h,
+				find.filter((f) => f.start !== null),
+				name,
+			),
+			find.some((f) => f.start === null)
+				? Fold(
+						h,
+						opened,
+						"soon",
+						"In the days after that: things to look for now",
+						[
+							SoonList(
+								h,
+								find.filter((f) => f.start === null),
+								name,
 							),
-						)
+						],
+						true,
+					)
 				: null,
 		)
 }

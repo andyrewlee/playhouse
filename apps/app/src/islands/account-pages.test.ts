@@ -121,7 +121,7 @@ describe("signed in", () => {
 		signIn([])
 		await open("kids")
 		expect(main().textContent).toContain("Who are you teaching?")
-		await press("Add a kid")
+		// With nobody there yet, the form is open already.
 		await press("Add kid")
 		expect(main().textContent).toContain("Give them a name")
 		expect(asked.filter((a) => a.line === "POST /api/kids")).toHaveLength(0)

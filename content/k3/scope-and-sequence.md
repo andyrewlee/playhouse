@@ -10,6 +10,8 @@
 
 You don't have to start with the whole day below. In week 1, one math lesson, one phonics lesson and a story are enough. Add the other blocks one at a time.
 
+In the first two weeks, along with the diagnostic, do the fall look in "Three quick looks a year", further down this guide. It finds a child who needs more help early. Today reminds you, then and for the winter and spring looks.
+
 ## About Kindergarten
 
 By the end of this year your child has met every line of the Kindergarten part of the **Common Core**, the list most US states use for what children learn in reading and math in each grade. You need no teaching background: every lesson gives you the words to say. Each unit's page has its lessons, its weeks and what it teaches.

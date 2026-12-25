@@ -31,7 +31,7 @@ export const SlowNotes = <M>(
 			? sx(h.div, undefined, ps.header)
 					.key("slow reading")
 					.children(
-						Callout(h, { tone: "info", title: "Reading is taking a while" }, [
+						Callout(h, { tone: "info", title: "Reading is slow to come" }, [
 							"The latest reading checks came back mostly \"Not yet\". That's common, and it isn't your fault or your child's. ",
 							h.a
 								.attr("href", `#/level/${levels.reading}?at=slow-reading`)
@@ -53,18 +53,16 @@ const LowNote = <M>(h: Html.H<M>, { look, again }: LowLook, onBetter?: (look: Lo
 				h,
 				{
 					tone: "info",
-					title: early
-						? `${subject}: teach it first, then look again`
-						: `${subject}: more help now`,
+					title: early ? `${subject}: teach first, then look again` : `${subject}: extra help now`,
 				},
 				[
 					early
-						? "A line of the fall look was low. That usually means nobody has taught it yet. Go slowly through the first unit, and look at that line again in week 8. Still low then? Open "
-						: `A line of the ${look.season} look was low. That's common, and it isn't your fault or your child's. Start the short list in `,
+						? 'A line of the fall look came out in "Extra help now". In fall that usually means nobody has taught it yet. Take more time over the first unit, and look at that line again in week 8. The same then? Start the list in '
+						: `A line of the ${look.season} look came out in "Extra help now". That's common, and it isn't your fault or your child's. Start the list in `,
 					link(`"${guide}"`),
 					early ? "." : " this week, and look at that line again every 2 weeks.",
 					again
-						? " If the same line was low last time too, ask for an evaluation now. That page says who to ask and what to write."
+						? " If the same line was there last time too, ask for an evaluation now. That page says who to ask and what to write."
 						: null,
 					onBetter
 						? sx(h.div, undefined, ps.actions, ps.my3).children(

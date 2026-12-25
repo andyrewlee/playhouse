@@ -272,6 +272,8 @@ export const HARDER_HEADING = "Harder problems, if your child wants them"
 export const sectionId = (heading: string): string | undefined => {
 	const day = /^Day (\d)\b/.exec(heading)
 	if (day) return `day-${day[1]}`
+	// Pre-K 3 and Pre-K 4 name day 1 another way. "Teach day 1" on Today leads here.
+	if (heading === "Teach it" || heading === "Lesson script") return "day-1"
 	if (/^prep\b/i.test(heading)) return "prep"
 	if (heading === SLOW_READING_HEADING) return "slow-reading"
 	if (heading === SLOW_MATH_HEADING) return "slow-math"

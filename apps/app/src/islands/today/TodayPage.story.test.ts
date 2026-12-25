@@ -11,7 +11,7 @@ import { newDevice } from "../../account/Device"
 import { emptyProgress } from "../../engine/progress"
 import { DEFAULT_SETTINGS, type Settings as SettingsValue } from "../../engine/settings"
 import { levelForAge } from "../../parent/placement"
-import { skipSetup, withSetup } from "../../state/setup"
+import { withSetup } from "../../state/setup"
 import { Attempts, Played, ProgressNotes, SelfChecks, Settings } from "../atoms"
 import { TodayPageEvents, TodayPageMessage, TodayPageNoDeps } from "./TodayPage"
 
@@ -37,7 +37,7 @@ const run = <A>(effect: Effect.Effect<A, never, Scope.Scope>) =>
 	Effect.runPromise(Effect.scoped(effect))
 
 describe("Today page update (Story)", () => {
-	test("the welcome's age picks a level and saves the setup; Skip for now only marks it done", () =>
+	test("the welcome's age picks a level and saves the setup", () =>
 		run(
 			Effect.gen(function* () {
 				const s = yield* story()
@@ -45,10 +45,6 @@ describe("Today page update (Story)", () => {
 				expect(picked.current.level).toBe("k2")
 				s.send(TodayPageMessage.ClickedAge({ age: 4 })).expectExact(Settings.set(picked))
 				s.resolve(Settings.set(picked), Component.noop)
-				const skipped = skipSetup(DEFAULT_SETTINGS)
-				s.send(TodayPageMessage.ClickedSkipSetup()).expectExact(Settings.set(skipped))
-				expect(s.pending[0]?.command.args).toEqual({ value: skipped })
-				s.resolve(Settings.set(skipped), Component.noop)
 			}),
 		))
 
@@ -71,7 +67,6 @@ describe("Today page update (Story)", () => {
 				] satisfies AccountState[]) {
 					const s = yield* story(DEFAULT_SETTINGS, account)
 					s.send(TodayPageMessage.ClickedAge({ age: 4 }))
-					s.send(TodayPageMessage.ClickedSkipSetup())
 					expect(s.pending).toHaveLength(0)
 				}
 			}),

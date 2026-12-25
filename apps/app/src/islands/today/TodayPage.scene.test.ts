@@ -61,8 +61,10 @@ describe("Today page view (HtmlScene)", () => {
 					.toExist()
 					.expect(HtmlLocator.role("group", { name: "Child's age" }))
 					.toExist()
-					.expect(HtmlLocator.role("link", { name: /Where should we start/ }))
-					.toHaveAttribute("href", "#/setup")
+					.expect(Locator.text("it's free", { exact: false }))
+					.toExist()
+					.expect(Locator.text("it can't promise how your child will do", { exact: false }))
+					.toExist()
 				const picked = withSetup(DEFAULT_SETTINGS, { level: levelForAge(4), age: 4 })
 				s.click(button("4"))
 					.expectExact(Settings.set(picked))
@@ -102,15 +104,42 @@ describe("Today page view (HtmlScene)", () => {
 			}),
 		))
 
+	test("a first week asks for two lessons and a story, with the rest of the day behind one line", () =>
+		run(
+			Effect.gen(function* () {
+				const s = yield* scene(setUp("g2"))
+				const rest = fold("The rest of a full day, for when you're ready: 6 more")
+				const science = HtmlLocator.role("checkbox", { name: /Sort by properties/ })
+				s.expect(Locator.text("0 of 3 done", { exact: false }))
+					.toExist()
+					.expect(rest)
+					.toExist()
+					.expect(science)
+					.toBeAbsent()
+				s.click(rest).expect(science).toExist()
+
+				const later = yield* scene(setUp("g2"))
+				later
+					.shared(Log, [{ day: "2026-12-01", key: "read-aloud", minutes: 20 }])
+					.expect(Locator.text("The rest of a full day", { exact: false }))
+					.toBeAbsent()
+					.expect(science)
+					.toExist()
+			}),
+		))
+
 	test("this evening: tomorrow's things, and what to look for in the days after", () =>
 		run(
 			Effect.gen(function* () {
 				const s = yield* scene(setUp("g4"))
+				// The first evening is for the first list.
+				s.expect(HtmlLocator.role("region", { name: "Tonight, for you" })).toBeAbsent()
+				s.shared(Log, [{ day: "2026-12-16", key: "read-aloud", minutes: 15 }])
 				s.expect(HtmlLocator.role("region", { name: "Tonight, for you" }))
 					.toExist()
 					.expect(Locator.text("For Thursday: read what comes first"))
 					.toExist()
-					.expect(Locator.text("In the days after that. Look for these now:"))
+					.expect(fold("In the days after that: things to look for now"))
 					.toExist()
 			}),
 		))
@@ -170,6 +199,7 @@ describe("Today page view (HtmlScene)", () => {
 		run(
 			Effect.gen(function* () {
 				const s = yield* scene(setUp("g2"))
+				s.shared(Log, [{ day: "2026-12-01", key: "read-aloud", minutes: 20 }])
 				const [a, b] = corePlan("g2")
 				const look = lookCheck(lookOf("g2-look-fall-math")!)
 				s.shared(Played, {
@@ -179,7 +209,10 @@ describe("Today page view (HtmlScene)", () => {
 					ProgressNotes,
 					recordCheck(emptyProgress("g2"), look.place, look.item, "not-yet", "2026-12-15"),
 				)
-				const folds = s.all(Locator.className("today-fold"))
+				// One more is inside Tonight: what to look for in the days after tomorrow.
+				const folds = s
+					.all(Locator.className("today-fold"))
+					.filter((f) => !Locator.textOf(f).startsWith("In the days after that"))
 				expect(folds).toHaveLength(2)
 				const [ten, week] = folds.map(Locator.textOf)
 				expect(ten).toStartWith("When you have ten minutes: ")
@@ -188,10 +221,10 @@ describe("Today page view (HtmlScene)", () => {
 				// What has to be ready for tomorrow, and a low look, are never behind a line.
 				for (const text of folds.map(Locator.textOf)) {
 					expect(text).not.toContain("Tonight, for you")
-					expect(text).not.toContain("Math: more help now")
+					expect(text).not.toContain("Math: extra help now")
 				}
 				s.expect(HtmlLocator.role("region", { name: "Tonight, for you" })).toExist()
-				expect(Locator.textOf(s.root)).toContain("Math: more help now")
+				expect(Locator.textOf(s.root)).toContain("Math: extra help now")
 			}),
 		))
 

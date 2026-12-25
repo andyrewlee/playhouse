@@ -73,7 +73,7 @@ const askEmail = (then: string, status = 200, words?: string) =>
 		status,
 		"Sign in",
 		`<h1>Sign in to Playhouse</h1>
-<p>For the grown-up. We'll email you a code, and make your family's space if you're new.</p>
+<p>For the grown-up, new here or back again. We'll email you a code. It's free, and there is no password.</p>
 ${problem(words)}
 ${form(
 	then,

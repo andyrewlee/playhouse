@@ -466,6 +466,10 @@ export const addKid = (kid: typeof NewKid.Type) =>
 		const added = family.kids.find((k) => !known.has(k.id))?.id ?? null
 		if (device.kid !== null) return settle({ ...device, family })
 		yield* activate({ ...device, family }, added, false)
+		// The first child is added to start teaching them: their day comes next.
+		yield* Effect.sync(() => {
+			location.hash = "#/"
+		})
 		yield* reload
 	})
 

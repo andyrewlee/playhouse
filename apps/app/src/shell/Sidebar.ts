@@ -311,9 +311,9 @@ export const Sidebar = Html.component({
 									.children("Sign out"),
 							)
 						: account.reachable &&
-								ButtonLink(h, signInHref("connect"), { style: styles.wide }).children(
-									account.was === null ? "Sign in" : "Sign in again",
-								),
+								ButtonLink(h, signInHref(account.was === null ? "kids" : ""), {
+									style: styles.wide,
+								}).children(account.was === null ? "Sign in" : "Sign in again"),
 				),
 			)
 		},
