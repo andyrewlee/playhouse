@@ -5,7 +5,7 @@
 Do the check a few days after lesson 4. It takes about 35 minutes, one-on-one. The first item needs drawing, so you may want to do it alone on one day and the rest on the next.
 
 - Begin with, "Today you're the weather scientist, and I need your advice."
-- You need squared paper, a ruler, a pencil and a flashlight. Write the numbers for items 2 and 5 on paper so your child can see them.
+- You need squared paper, a ruler, a pencil, a flashlight and a ball. Write the numbers for items 2 and 5 on paper so your child can see them.
 - Read each item in your own voice. Repeat it as often as your child asks. It's a check of science, not of memory for numbers.
 - Mark each item on the record sheet: **Got it** (right, with a reason, without help), **Almost** (right with one hint, or no reason) or **Not yet**.
 - Your child's designs won't match the examples. Accept any that would really work and that they can defend.
@@ -19,7 +19,7 @@ Do the check a few days after lesson 4. It takes about 35 minutes, one-on-one. T
 3. **The underground room (3-ESS3-1).** "A town where tornadoes happen builds a strong underground room at the school. Everyone fits, and it takes 4 minutes to get in. Warnings usually come 10 minutes ahead. Is it a good design? What is a weak point?" **Answer:** Yes, 4 is less than 10; a weak point such as people who aren't at school
 4. **Hats in the wind (3-5-ETS1-2).** "Hats keep blowing off at a windy bus stop. The answer has to cost less than 2 dollars and be comfortable. Give me two different ideas, and tell me which fits better." **Answer:** Two ideas that differ, compared by cost and comfort
 5. **A week in January (3-ESS2-1).** "The highs one week in January were 31, 29, 33, 55, 30, 28 and 32. What's a typical high that week? Which day would fool you if it were the only one you had?" **Answer:** About 30; the 55
-6. **The flashlight (3-ESS2-2).** Give your child a flashlight. "Show me why it's warmer at the equator than near the poles. Then tell me: is that about weather or climate?" **Answer:** Straight light is strong, slanted light is spread out; climate
+6. **The flashlight (3-ESS2-2).** Give your child a flashlight and a ball. "Show me why it's warmer at the equator than near the poles. Then tell me: is that about weather or climate?" **Answer:** Straight light is strong, slanted light is spread out; climate
 7. **After the flood (3-ESS3-1).** "After a flood, one town built a wall. Another moved its houses up the hill and made a park by the river. Give me one good point and one weak point for each. What do you do if water covers the road?" **Answer:** A fair point each way; turn around and don't go in
 8. **The sandbox cover (3-5-ETS1-2).** "We need a cover for a sandbox. It must keep rain out, and one kid must be able to lift it. Cover A kept all the rain out but takes two grown-ups to lift. Cover B let in a few drops, and a kid can lift it. Cover C is light but let the rain pour in. Compare them." **Answer:** B fits both goals best; A is too heavy and C lets rain in
 9. **Mixed: the first day (3-ESS2-1, 3-ESS2-2).** "My friend moved to a new city. It snowed the first day, so they said it has a snowy climate. What would you tell them? What records would you look at, and how would you show them what you found?" **Answer:** One day is weather; look at many years of records and show them in a table or graph
