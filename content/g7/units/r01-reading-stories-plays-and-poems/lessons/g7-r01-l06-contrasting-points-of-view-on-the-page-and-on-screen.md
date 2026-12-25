@@ -112,7 +112,7 @@ After I shut the door, I stood in the hall for some time. Then I went to the gar
 
 **Say:** "Same moment, two views. How does the author make them so different? What do you know that neither of them does?"
 
-**Your child:** "Football: Leo believes he 'stabbed it with a garden fork.' Mr. Fenwick says it went flat on his roses and his knee was bad. Knock: Leo, 'like I'd knocked on a coffin.' Mr. Fenwick is glad, because 'not one of them had ever come through the hedge.' Gloves: Leo feels 'sentenced,' but Mr. Fenwick oils his son's old glove." Many children decide one narrator is lying. Ask "Does Leo really believe it? Does Mr. Fenwick? Can both be honest?" Point out their styles: Leo exaggerates ("deciding what to do with my body"); Mr. Fenwick is formal. If they ask what happened to his wife and son, the story doesn't say. Ask "What makes you wonder?"
+**Your child:** "Football: Leo believes he 'stabbed it with a garden fork.' Mr. Fenwick says it went flat on his roses and his knee was bad. Knock: Leo, 'like I'd knocked on a coffin.' Mr. Fenwick is glad, because 'not one of them had ever come through the hedge.' Gloves: Leo feels 'sentenced,' but Mr. Fenwick oils his son's old glove." Many children decide one narrator is lying. Ask "Does Leo really believe it? Does Mr. Fenwick? Can both be honest?" Point out their styles: Leo exaggerates ("deciding what to do with my body"); Mr. Fenwick is formal. If they ask what happened to his wife and son, the story doesn't say. Ask "What makes you wonder?" If they say it's creepy for a man to ask a boy over, agree: in real life Leo should tell a parent before he goes. Then ask "What do we know about Mr. Fenwick that Leo can't?"
 
 ### Step 4. Shoot: the door scene in your own doorway (10 min)
 
@@ -218,4 +218,4 @@ For a movie night. Your child picks a scene they remember from the book and pred
 
 ## Connect to life
 
-When two kids come home with different versions of who started it, both may be honest. When you hear one side of a story this week, ask together "How might the other person tell it?" And when a show makes you nervous or happy, notice one camera angle or sound and ask "Why did they choose that?"
+When two kids come home with different versions of who started it, both may be honest. When you hear one side of a story this week, ask together "How might the other person tell it?" If the two people are in your own family, just listen, and don't argue your side. And when a show makes you nervous or happy, notice one camera angle or sound and ask "Why did they choose that?"

@@ -123,7 +123,7 @@ Fog everywhere. Fog up the river, where it flows among green aits and meadows; f
 
 **Say:** "Both mean the mills aren't open. Which one makes the town feel sadder, and why?"
 
-**Your child:** "'A river made of iron bars' is the train, because it keeps flowing past car after car, and it's metal." On the cards: "Shuttered sounds like it's been closed a long time, like nobody's coming back. So the town is struggling, and that's part of why the speaker wants to leave."
+**Your child:** "'A river made of iron bars' is the train, because it keeps flowing past car after car, and it's metal." On the cards: "Shuttered sounds like it's been closed a long time, like nobody's coming back. So the town is struggling, and that's part of why the speaker wants to leave." If they say "It's two in the morning, of course they're closed," that is a fair reading of the shops. Ask "Which word would you pick for a mill that opens again at seven?"
 
 ### Step 5. Storm on the page: Hail aloud (10 min)
 

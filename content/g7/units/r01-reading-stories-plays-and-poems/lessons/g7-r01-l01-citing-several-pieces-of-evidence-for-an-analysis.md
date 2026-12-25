@@ -122,7 +122,7 @@ And to such as these, so long as they came about his chambers, he never marked a
 
 **Say:** "At least three cards, from different parts of the story. For each one, tell me what it adds."
 
-**Your child:** "Walt forgave the debts. The ink 'looked new' and every *Paid* was 'exactly alike, as if they had all been written on the same night' (paragraph 12), so he didn't write them as people paid. 'Pay when you can' (paragraph 13) shows he already let people wait. And 'You don't owe me anything... Check the book' (paragraph 15) shows the book says she paid when she never did." A common slip is three cards all from paragraph 12. Say "Those are all one moment. Is there anything later that points the same way?"
+**Your child:** "Walt forgave the debts. The ink 'looked new' and every *Paid* was 'exactly alike, as if they had all been written on the same night' (paragraph 12), so he didn't write them as people paid. 'Pay when you can' (paragraph 13) shows he already let people wait. And 'You don't owe me anything... Check the book' (paragraph 15) shows the book says she paid when she never did." A common slip is three cards all from paragraph 12. Say "Those are all one moment. Is there anything later that points the same way?" If they say "So he lied in his own books," agree that the notes aren't true, and ask "Who did it cost, and who did it help? Which line tells you?"
 
 ### Step 5. Solo: read the ending and make a second case (6 min)
 

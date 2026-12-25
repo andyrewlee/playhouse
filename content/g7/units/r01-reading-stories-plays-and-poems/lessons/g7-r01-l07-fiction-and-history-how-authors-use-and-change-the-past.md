@@ -88,7 +88,7 @@ More than 400 people died in the storm, about 200 of them in New York City. Afte
 
 **Say:** "Read the story for what it felt like. Read the account for the facts. Notice anything that sounds familiar the second time."
 
-**Your child:** May not know an elevated train: tracks raised above the street on iron legs, before the subway.
+**Your child:** May not know an elevated train: tracks raised above the street on iron legs, before the subway. If they ask "How do we know the account is right?", that's the question a historian asks. Notice where it says "about" and "more than", then pick one number and look it up together.
 
 ### Step 3. Sort: twelve details into three bowls (11 min)
 

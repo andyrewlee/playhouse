@@ -124,7 +124,7 @@
       {
         "type": "choose",
         "say": "Someone says, \"Walt is closing because he is tired of the store.\" Which line answers that best?",
-        "options": [{"text": "\"It's just a store, Pri.\""}, {"text": "\"The new owners want a list.\""}, {"text": "\"People buy their hammers online now.\""}, {"text": "\"The rent would have doubled.\""}],
+        "options": [{"text": "\"It's just a store, Pri.\""}, {"text": "\"The new owners want a list.\""}, {"text": "\"Every screw, every hinge, every can of paint.\""}, {"text": "\"The rent would have doubled.\""}],
         "answer": 3,
         "hints": [
           "What reason does the claim give? What reason does the story give?",

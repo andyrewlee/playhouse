@@ -106,7 +106,7 @@ Since Avonlea occupied a little triangular peninsula jutting out into the Gulf o
 
 **Say:** "Read me the line that tells you where this goes before you put it down."
 
-**Your child:** Often puts the bell buoy on the wrong side, or anywhere. Ask "Which side does Junie say it's on, and why does that matter?" ("It's on the left side of the channel.")
+**Your child:** Often puts the bell buoy on the wrong side, or anywhere. Ask "Which side does Junie say it's on, and why does that matter?" ("It's on the left side of the channel": the left hand of someone walking home to the mug.)
 
 ### Step 4. Walk it: move Eli and Junie home (9 min)
 
