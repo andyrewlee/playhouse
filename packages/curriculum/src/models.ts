@@ -112,7 +112,7 @@ export const MODEL_TOOLS: { readonly [K in Model["kind"]]: { about: string; exam
 	},
 	"coordinate-plane": {
 		about:
-			'Points on a grid. Give min for a grid with negative numbers. To look at only: join draws a "line" through each two points, a "path" from point to point, or a closed "shape"; names puts a letter by each point; image draws a second shape in blue.',
+			'Points on a grid. Give min for a grid with negative numbers. To look at only: join draws a "line" through each two points, a "path" from point to point, or a closed "shape"; names puts a letter by each point; image draws a second shape in blue, with open points.',
 
 		example: { kind: "coordinate-plane", max: 6, points: [{ x: 2, y: 5 }] },
 	},

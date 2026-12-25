@@ -1761,6 +1761,8 @@ PATTERNS = [  # (A, B, index of the missing cell)
 def pattern_item(c, item, x, y, s):
     if isinstance(item, tuple):
         shape(c, item[0], x + s / 2, y + s / 2, s * 0.65, fill=item[1], width=2)
+        if item == ("circle", "blue"):      # red and blue print as the same gray, so blue has a white middle
+            shape(c, item[0], x + s / 2, y + s / 2, s * 0.28, fill=white, width=2)
     else:
         pic(c, item, x + s * 0.12, y + s * 0.12, s * 0.76)
 

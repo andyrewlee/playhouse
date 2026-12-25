@@ -333,8 +333,9 @@ export function modelArt(m: Model, spare?: { rows: number; columns: number }): M
 				}
 			}
 			if (m.image) {
+				// open points, so the two shapes are told apart on a page printed in black and white
 				joined(m.image, "blue", m.image.length > 2)
-				for (const p of m.image) prims.push(dot(...at(p.x, p.y), 2.8, "blue", 1.2))
+				for (const p of m.image) prims.push(dot(...at(p.x, p.y), 2.8, "white", 1.2))
 			}
 			if (m.join === "line")
 				for (let i = 0; i + 1 < m.points.length; i += 2) {
