@@ -125,7 +125,7 @@ Reread both texts together. Then read each item aloud. Your child answers out lo
 ## If your child needs more support
 
 - This text may have spellings your child hasn't been taught yet. Read it to them, and let them read back one short sentence from each paragraph, pointing at the words. That counts as taking a turn.
-- Teach the two standards on separate days: reasons on Day 1, comparing on Day 2.
+- Teach the two skills on separate days: reasons on Day 1, comparing on Day 2.
 - For reasons, read each sentence and ask "Does this tell why to wash?" with a thumbs up or down.
 - For comparing, compare one thing at a time: first the pictures, then the numbers, then what each one tells.
 

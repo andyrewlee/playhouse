@@ -43,6 +43,7 @@ Some items are mixed (25 to 28, 61 to 65, 94 to 99, 108, 109, 118 and 119). They
 - Praise what your child did ("You made a ten first!"), not "smart".
 - Mark each item **Got it** (right with no help), **Getting there** (right after one hint, or partly right) or **Not yet**. In items 49 and 51, help with a few words still counts as Got it. The level page of the lessons app has a Readiness check button that keeps your marks on this device, and the teacher's guide PDF for Grade 1 prints a record sheet with every item.
 - Item 76 (listening and taking turns) is something you watch for during the whole check. Mark it at the end.
+- **Forty minutes is long for a six-year-old.** Two sittings of 20 minutes, one in the morning and one after lunch or the next day, are as good as one.
 - **Stop rule:** stop the moment your child is tired, silly or upset, even in the middle. A tired child shows you less than they know.
 
 ## What the results mean

@@ -10,7 +10,7 @@ Do the check a few days after lesson 4. It takes about 30 minutes, so split it i
 - Your child may talk, draw or act. Nothing has to be written.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right after one question from you) or **Not yet**.
 - When you ask for possible reasons, any that would fit ancient Egypt are right. "A car crash" isn't.
-- **Ready to move on:** 7 or more of 9 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use the "if not yet" idea in that item for about a week, then ask again with a new object or story.
+- **Ready to move on:** 7 or more of 9 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then ask again with a new object or story.
 
 ## The check
 

@@ -154,7 +154,7 @@ Ask your child for the steps a reader takes when mixed up, and write them as a n
 4. "What can you do when you're mixed up about a story?" **Answer:** go back and reread
 5. Your child reads two paragraphs of the story. **Answer:** no more than 1 uncorrected mistake, with expression
 
-**Mastery:** 4 of 5 correct, including item 1.
+**Mastery:** 4 of 5 correct, including item 1. If not yet, play Clue hunt with a short, easy story for a few days, then ask again.
 
 ## Hands-on activities
 

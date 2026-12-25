@@ -133,7 +133,7 @@ Write three steps: "1. Look at the last letter. 2. If it is an e, the vowel says
 4. "Spell the word home." **Answer:** home
 5. "Why does the o in rope say its name?" **Answer:** because of the silent e at the end
 
-**Mastery:** 4 of 5 correct, including the spelling item.
+**Mastery:** 4 of 5 correct, including the spelling item. If not yet, play Silent e flip for a few days, then ask the ones they missed again.
 
 ## Hands-on activities
 

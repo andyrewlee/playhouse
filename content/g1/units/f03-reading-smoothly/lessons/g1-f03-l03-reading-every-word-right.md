@@ -151,7 +151,7 @@ Cover part of four words in the story: the ed of looked, the a in asked, the s o
 3. "How should reading sound?" **Answer:** like talking, not too slow and not too fast
 4. Your child reads one paragraph of the story. **Answer:** no more than 1 uncorrected mistake
 
-**Mastery:** 3 of 4 correct, including item 4.
+**Mastery:** 3 of 4 correct, including item 4. If not yet, play Spot my slip for a few days, then try again with a paragraph they find easier.
 
 ## Hands-on activities
 

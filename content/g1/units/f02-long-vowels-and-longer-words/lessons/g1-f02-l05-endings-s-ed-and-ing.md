@@ -131,7 +131,7 @@ You are a robot that learns from examples. Your child shows you three examples a
 4. "Read this word: landed." **Answer:** landed, with /ed/ as its own syllable
 5. "What is the base word in resting?" **Answer:** rest
 
-**Mastery:** 4 of 5 correct, including item 4.
+**Mastery:** 4 of 5 correct, including item 4. If not yet, play Ending switch with one ending at a time for a few days, then ask again.
 
 ## Hands-on activities
 

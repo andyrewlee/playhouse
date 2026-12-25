@@ -128,7 +128,7 @@ Your child reads all 14 cards and counts the syllables in each. First they make 
 4. "How many syllables are in the word banana?" (show it written) **Answer:** 3
 5. "Why does cake have only one syllable?" **Answer:** the e is silent, so it has one vowel sound
 
-**Mastery:** 4 of 5 correct, including item 3 or item 5.
+**Mastery:** 4 of 5 correct, including item 3 or item 5. If not yet, play Syllable jumps for a few days, with a hand under the chin for each beat, then ask again.
 
 ## Hands-on activities
 

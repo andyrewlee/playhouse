@@ -10,7 +10,7 @@ Do the check a few days after lesson 4. It takes about 25 minutes and is mostly 
 - Give them time to try something that doesn't work. Watch what they do next, since that is what you want to see.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or it works but they can't say why) or **Not yet**.
 - Don't say "wrong". Say "Show me what happens," and note it down.
-- **Ready to move on:** 6 or more of 8 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use the "if not yet" idea in that item for about a week, then ask just that item again.
+- **Ready to move on:** 6 or more of 8 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then ask just that item again.
 
 ## The check
 

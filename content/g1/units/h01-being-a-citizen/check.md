@@ -10,7 +10,7 @@ Do the check a few days after lesson 4. It takes about 25 minutes. Split it into
 - Many items have more than one good answer. You are listening for the reason.
 - Mark each item on the record sheet: **Got it** (a good answer with a reason, without help), **Almost** (right after one question from you) or **Not yet**.
 - Don't argue with an answer that you don't share. Ask "What makes it fair?" or "What would the other person say?"
-- **Ready to move on:** 6 or more of 8 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use the "if not yet" idea in that item for about a week, then ask again with a new story.
+- **Ready to move on:** 6 or more of 8 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then ask again with a new story.
 
 ## The check
 

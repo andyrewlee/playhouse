@@ -129,7 +129,7 @@ You are a robot that splits words. Your steps: "1. Find the vowels. 2. Split rig
 4. "Where does basket split?" **Answer:** bas | ket, between s and k
 5. "How many syllables does picnic have?" **Answer:** 2
 
-**Mastery:** 4 of 5 correct, including two of the first three words.
+**Mastery:** 4 of 5 correct, including two of the first three words. If not yet, play Split and read with three or four words a day for a week, then ask again.
 
 ## Hands-on activities
 

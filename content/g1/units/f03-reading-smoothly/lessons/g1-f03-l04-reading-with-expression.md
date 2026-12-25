@@ -164,7 +164,7 @@ You are a talking robot that reads every sentence in the same flat voice. Read t
 4. "What do quotation marks tell you?" **Answer:** a character is talking; these are the words they say
 5. Your child reads four lines of the story with talking in them. **Answer:** every word right, with a voice that fits each character
 
-**Mastery:** 4 of 5 correct, including item 5.
+**Mastery:** 4 of 5 correct, including item 5. If not yet, play End mark flip for a few days, then ask again.
 
 ## Hands-on activities
 

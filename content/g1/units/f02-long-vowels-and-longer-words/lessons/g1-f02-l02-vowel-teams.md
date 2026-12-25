@@ -132,7 +132,7 @@ A password like "cat" is easy to guess, but four words in a row that don't go to
 5. "Spell the word tree." **Answer:** tree
 6. Bonus: "Read this word: snail." **Answer:** snail
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, play Team up for a few days with just one team, such as ai, then add the others and ask again.
 
 ## Hands-on activities
 

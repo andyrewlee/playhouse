@@ -164,7 +164,7 @@ You are a reading robot that knows only the sound rules. Your child holds up car
 4. "Read this word: one." **Answer:** one
 5. "Read this sentence: Come and have one." **Answer:** every word read correctly
 
-**Mastery:** 4 of 5 correct, including the sentence.
+**Mastery:** 4 of 5 correct, including the sentence. If not yet, keep only the words they missed, play Heart word hide and seek with those for a few days, and ask again.
 
 ## Hands-on activities
 

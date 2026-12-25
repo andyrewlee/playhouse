@@ -161,7 +161,7 @@ Look at the chart with your child: for example, 6, then 3, then 1. Ask what patt
 4. "Why did the snail win?" **Answer:** it did not stop
 5. "Why do we read a story more than once?" **Answer:** to make it smoother and understand it better
 
-**Mastery:** 4 of 5 correct, including item 1.
+**Mastery:** 4 of 5 correct, including item 1. If not yet, play Three-star reading with a shorter, easier story for a few days, then come back to this one.
 
 ## Hands-on activities
 

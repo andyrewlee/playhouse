@@ -148,7 +148,7 @@ You are a pretend answer machine. Your child asks you questions about frogs, and
 4. "What happens to the tail?" **Answer:** it shrinks
 5. "Read to find out why the dog is wet: 'The dog is wet. It ran in the rain.'" **Answer:** it ran in the rain
 
-**Mastery:** 4 of 5 correct, including item 5.
+**Mastery:** 4 of 5 correct, including item 5. If not yet, play Question first with an easier book for a few days, then ask again.
 
 ## Hands-on activities
 

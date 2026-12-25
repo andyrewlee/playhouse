@@ -16,7 +16,7 @@ About 5 minutes.
 - Find a coin or button to slide from box to box.
 - Drop a mug, a lid, a pen and a cup into a clean sock, without your child seeing. Keep the sock behind your back.
 - Fill a small bowl with buttons or dry beans for keeping score in the games.
-- Lay 3 sheets of paper on the floor in a row for Sound box hop.
+- Tape 3 sheets of paper to the floor in a row for Sound box hop. Loose paper slides.
 - Say /m/ to yourself as a short hum and /p/ as a tiny puff, not "muh" and "puh". Clipped sounds are much easier for your child to hear.
 
 ## Questions to ask

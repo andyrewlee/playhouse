@@ -159,7 +159,7 @@ You are a robot that only looks at the first letter of each word and guesses the
 4. "When a word doesn't make sense, what do you do?" **Answer:** go back, look at all the letters and read it again
 5. Write: "Bess put on a cape." Cover cape. "What word makes sense? Now check the letters." **Answer:** cape, or a sensible guess fixed to cape after looking
 
-**Mastery:** 4 of 5 correct, including item 1.
+**Mastery:** 4 of 5 correct, including item 1. If not yet, play Silly sentence switch for a few days, then ask again.
 
 ## Hands-on activities
 
