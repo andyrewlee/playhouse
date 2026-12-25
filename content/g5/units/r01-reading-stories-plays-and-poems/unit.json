@@ -52,8 +52,8 @@
     },
     {
       "id": "g5-r01-check-05",
-      "prompt": "Ask: 'Maya tells this story. How does her point of view shape the way the stopped clock is described? What can't she tell us?'",
-      "lookFor": "Maya grew up hearing the clock and thought the house was alive, so she describes the silence as something wrong, like a heart stopping. She treats it as a mystery and notices clues like the dust. She can't tell us what Grandma thinks; she can only describe what Grandma does, like looking at Grandpa's empty chair.",
+      "prompt": "Ask: 'Maya tells this story. How does her point of view shape the way the stopped clock is described? What can't she tell us? Why does the dust on the clock seem strange to her?'",
+      "lookFor": "Maya grew up hearing the clock and thought the house was alive, so she describes the silence as something wrong, like a heart stopping. She treats it as a mystery and notices clues like the dust. She can't tell us what Grandma thinks; she can only describe what Grandma does, like looking at Grandpa's empty chair. The dust seems strange to Maya because Grandma dusts everything, so it hints that Grandma has been avoiding the clock.",
       "ifNotYet": "Revisit g5-r01-l06. Retell a small family event this week from two people's points of view, and ask 'What did each one notice and feel?' Then redo this standard's items on a new day.",
       "standards": ["RL.5.6"],
       "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
@@ -89,7 +89,7 @@
     {
       "id": "g5-r01-check-09",
       "prompt": "Ask your child to read Part 1 of The Clock That Stopped aloud.",
-      "lookFor": "Reads Part 1 on their own with help on no more than three words, reads Leo's lines with excitement and Grandma's quietly, and the reading sounds natural.",
+      "lookFor": "Reads Part 1 on their own with help on no more than four words, reads Leo's lines with excitement and Grandma's quietly, and the reading sounds natural.",
       "ifNotYet": "Revisit g5-r01-l01 and g5-r01-l04. Take turns reading paragraphs of a chapter book every day this week, then let your child read a whole page alone. Then redo this standard's items on a new day.",
       "standards": ["RL.5.10"],
       "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",

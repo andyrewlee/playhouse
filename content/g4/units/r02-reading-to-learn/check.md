@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 8, over two sittings of about 25 minutes and a third sitting for items 21 to 24. Sit side by side and call it a reading game, not a test.
+Do the check after lesson 8, over two sittings of about 30 minutes and a third sitting for items 21 to 24. Sit side by side and call it a reading game, not a test.
 
 - **Before you start:** read Sea Turtles: Ocean Travelers and The Night the Sand Moved (below) yourself. Copy them in large type. Draw the timeline A nest's story on a long strip of paper, and the diagram Which way to the sea? on its own sheet, as described after the first text. Simple shapes and arrows are fine.
 - **Sitting 1 (items 1 to 10):** read Sea Turtles: Ocean Travelers aloud together, taking turns by part, with the timeline and the diagram beside it. Read The Night the Sand Moved together before item 6. Your child reads alone in item 10.
@@ -30,6 +30,12 @@ During nesting season, a female sea turtle crawls out of the ocean onto a sandy 
 
 The eggs stay warm in the sand for about two months. The warmth of the sand matters: warmer sand produces more female turtles, and cooler sand produces more males. When the baby turtles, called hatchlings, break out of their shells, they dig up through the sand together. They usually wait just below the surface until night, when the sand is cooler and fewer birds and crabs are hunting. Then they burst out and race for the water.
 
+#### A Map Nobody Can See
+
+What happens to the hatchlings next was a mystery for a very long time. They swim out into the open ocean, and people rarely see them again until they are much larger. Many loggerhead turtles that hatch in Florida ride the currents across the Atlantic Ocean and back, a journey that takes years. Later, grown females usually return to nest in the same general area where they hatched. How do they find their way, with no signs, no roads and nothing around them but water?
+
+Scientists have found one important clue. Earth acts like a giant magnet, and its pull is slightly different from place to place. People can't feel it, but sea turtles can. In one experiment, scientists put hatchlings that had never been in the ocean into a tank of water. Then they used coils of wire to copy the magnetic pull of a place on the far side of the Atlantic. Most of the hatchlings turned and swam in a direction that would have kept them on their route. It seems that a sea turtle is born with a kind of map inside it, although scientists are still working out how its body senses Earth's pull.
+
 #### Lost in the Lights
 
 Hatchlings find the ocean by crawling toward the brightest horizon, the line where the sky seems to meet the land or sea. On a natural beach, the brightest horizon is over the water, where moonlight and starlight shine on the waves. But bright lights from houses, hotels and streets can confuse them. As a result, hatchlings may crawl away from the sea, toward roads and parking lots, where they can dry out or be run over.
@@ -45,7 +51,7 @@ Draw a long line with four marks, labeled from left to right:
 - **Night 1:** The mother digs a nest and lays about 100 eggs.
 - **About 2 months later:** The hatchlings break out of their shells and dig up through the sand.
 - **That night:** The hatchlings race to the sea.
-- **Many years later:** A grown female may return to nest on the same beach where she hatched.
+- **Many years later:** A grown female may return to nest in the same area where she hatched.
 
 ### Diagram: Which way to the sea?
 
@@ -86,12 +92,12 @@ The waves knock me over. I swim.
 4. (RI.4.4) "What do clutch and hatchlings mean? Which clue helped?" **Answer:** Clutch: a group of eggs laid at one time ("or group"). Hatchlings: baby turtles that have just broken out of their eggs ("the baby turtles, called hatchlings", and the word part hatch).
 5. (RI.4.5) "How is Sea Turtles and Land Turtles organized? Show me the signal words." **Answer:** Comparison; both, however, different, unlike, but.
 6. (RI.4.6) Read The Night the Sand Moved together. "Which text is firsthand and which is secondhand? How is the focus of each different?" **Answer:** Jonah's story is firsthand, about what he saw and felt at one nest; the article is secondhand, about facts for all sea turtles and why lights are dangerous.
-7. (RI.4.7) Show the timeline. "About how long after the eggs are laid do the hatchlings dig out? What does the timeline show that the text doesn't?" **Answer:** About two months; it shows the events in order on one line and adds that a grown female may return to the same beach many years later.
+7. (RI.4.7) Show the timeline. "About how long after the eggs are laid do the hatchlings dig out? What does the timeline help you see more easily than the text?" **Answer:** About two months; it puts events from two parts of the article in order on one line, so you can see how many years pass before a grown female comes back to nest.
 8. (RI.4.8) "What is the author's point in Keep the Beach Dark? Give the reasons and the evidence for each." **Answer:** Keep nesting beaches dark at night in nesting season. Lights put hatchlings in danger (volunteers found hatchlings on roads and parking lots); the solution is simple (towns with lights off or dim, low, red or amber lights have hatchlings that find the sea).
 9. (RI.4.9) "Why did Jonah's hatchlings head for the silvery water, and why did one turn toward the house? Use both texts." **Answer:** Hatchlings crawl toward the brightest horizon (article); the moon on the waves made the water brightest, and the porch light was brighter still until it went off (Jonah).
 10. (RI.4.10) Your child reads From Egg to Ocean aloud alone. **Answer:** No more than two or three words of help, and your child can tell what the hatchlings do when they come out.
-11. (RI.4.1) "What might happen to the hatchlings from a nest in a very hot summer? Which details help you infer?" **Answer:** More would be female; the eggs sit in the warm sand for about two months, and warmer sand produces more females.
-12. (RI.4.2) "Summarize Sea Turtles: Ocean Travelers in three or four sentences." **Answer:** For example: Sea turtles are ocean reptiles that breathe air and have flippers. Females lay eggs in beach nests, and about two months later the hatchlings race to the sea at night. Bright lights can lead hatchlings the wrong way, so the author thinks beaches should stay dark in nesting season.
+11. (RI.4.1) "What might happen to the hatchlings from a nest in a very hot summer? Which details help you infer?" Then, about A Map Nobody Can See: "Why did the scientists choose hatchlings that had never been in the ocean?" **Answer:** More would be female; the eggs sit in the warm sand for about two months, and warmer sand produces more females. The hatchlings had no chance to learn the way, so the map must be something they are born with.
+12. (RI.4.2) "Summarize Sea Turtles: Ocean Travelers in three or four sentences." **Answer:** For example: Sea turtles are ocean reptiles that breathe air and have flippers. Females lay eggs in beach nests, and about two months later the hatchlings race to the sea at night. They seem to be born with a kind of map that uses Earth's magnetic pull. Bright lights can lead hatchlings the wrong way, so the author thinks beaches should stay dark in nesting season.
 13. (RI.4.3) "Explain how hatchlings get from their eggs to the ocean, step by step. Why do they wait below the surface?" **Answer:** They break out, dig up together, wait just below the surface, then burst out at night and race to the water; they wait for night because the sand is cooler and fewer birds and crabs are hunting.
 14. (RI.4.4) "What do horizon and nesting season mean? How did you figure them out?" **Answer:** Horizon: the line where the sky seems to meet the land or sea (the meaning after the comma). Nesting season: the time of year sea turtles come ashore to lay eggs (word parts and the sentences that follow).
 15. (RI.4.5) "How is Lost in the Lights organized? How is that different from From Egg to Ocean?" **Answer:** Cause and effect (but, as a result); From Egg to Ocean is time order (first, next, then, when).

@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 7, over two sittings of about 35 minutes. Sit side by side and call it a reading conversation, not a test.
+Do the check after lesson 7, over two sittings of about 40 minutes. Sit side by side and call it a reading conversation, not a test.
 
 - **Before you start:** read the story Middle C and the poem The High Dive (below) yourself, and practice the two performances described here, so you can do them smoothly. Reread Three Mornings at Cutter's Landing from lesson 3.
 - **Sitting 1 (items 1 to 9):** read Middle C together, taking turns by paragraph. Your child reads Part 1 alone in item 7.
@@ -22,17 +22,19 @@ Do the check after lesson 7, over two sittings of about 35 minutes. Sit side by 
 
 **Part 1: Backstage**
 
+**Part 1: Backstage**
+
 From backstage, the auditorium sounded like the ocean, a low roar of three hundred people rustling programs and whispering. I stood behind the curtain with my sheet music rolled into a tube so tight it would never lie flat again.
 
 "You're next after Elijah," said Ms. Abara, my piano teacher, squeezing my shoulder. "You know this piece cold, Mei."
 
-I did know it. I had played the same sonatina every day since February, until my little brother begged me to learn a new song, any new song. But knowing it in our living room and knowing it in front of three hundred strangers were two different things.
+I did know it. I had played the same sonatina every day since February, until my little brother begged me to learn a new song, any new song, and offered me his entire Halloween bag if I would. I could have played it in the dark, or upside down, or in the middle of an earthquake. But knowing it in our living room, where the only audience was a cat who left at the loud parts, and knowing it in front of three hundred strangers were two different things.
 
 I peeked around the curtain. The stage was a bare, bright island, and the piano sat in the middle of it like a huge black animal, waiting. The stage lights were so hot I could feel them from the wings. Out in the dark, rows and rows of faces stared up, judging every note Elijah played.
 
-My hands were two blocks of ice. I tucked them under my arms. It didn't help.
+My hands were two blocks of ice. I tucked them under my arms, where they were supposed to thaw. It didn't help.
 
-Elijah finished. The applause sounded like a hailstorm on a tin roof. He walked past me grinning, and I hated him a little, for no reason at all.
+Elijah, who had never in his life looked nervous about anything, finished with a flourish. The applause sounded like a hailstorm on a tin roof. He walked past me grinning, and I hated him a little, for no reason at all.
 
 "Mei Chen," a voice announced.
 
@@ -40,25 +42,29 @@ My legs carried me out there without asking my permission.
 
 **Part 2: Onstage**
 
-The bench was colder than I expected. I set the music on the stand, smoothed it flat with both palms and looked at the first line. The notes swam. I found middle C, the way Ms. Abara taught me at my very first lesson, when I was six: Find home first. Then everything else is just a walk from home.
+The bench was colder than I expected. I set the music on the stand, smoothed it flat with both palms, watched it curl up again and looked at the first line. The notes swam. I found middle C, the way Ms. Abara taught me at my very first lesson, when I was six and my feet hung a long way above the floor: Find home first. Then everything else is just a walk from home.
 
-I played the first phrase. It came out fine. I played the second. Also fine. Then, in the fast run at the top of the second page, my fourth finger slipped, and a wrong note rang out, sour and loud, and hung in the air for what felt like a full year.
+I played the first phrase. It came out fine. I played the second, and that was fine too, and for almost a whole page I let myself believe that I was going to get away with it. Then, in the fast run at the top of the second page, my fourth finger slipped, and a wrong note rang out, sour and loud, and hung in the air for what felt like a full year.
 
-I stopped. The whole auditorium went silent. My face burned. I could feel three hundred people deciding I was a failure.
+I stopped. The whole auditorium went silent. My face burned. I could feel three hundred people deciding I was a failure, and I began to work out how many steps it was from the bench to the curtain, and whether anyone would try to stop me if I ran.
 
 And then, from somewhere in the third row, a small voice said, "You got this, Mei!"
 
 My brother. Of course. Someone shushed him. A few people laughed, softly. Not the mean kind of laugh. The kind people laugh when they're on your side.
 
-I looked out, really looked, for the first time. In the front row, an old man was nodding at me, slowly, the way you'd nod at a nervous horse. A girl a few seats down, maybe eight, held her program in both fists like she was watching a scary movie and wanted the hero to win. My mother had both hands pressed together under her chin.
+I looked out, really looked, for the first time. In the front row, an old man was nodding at me, slowly, the way you'd nod at a nervous horse. A girl a few seats down, maybe eight, held her program in both fists as if she were watching a scary movie and wanted the hero to win. Elijah had come around from backstage and was standing in the side aisle, and he wasn't grinning now; he was biting his thumbnail. My mother had both hands pressed together under her chin.
 
-Nobody was judging. They were waiting. They wanted me to keep going.
+I had been so busy deciding what all of these people thought of me that I had never once checked. Nobody was judging. They were waiting. They wanted me to keep going.
 
-I found middle C. Home. I went back to the start of the run, and this time my fingers walked it like a staircase they'd climbed a thousand times. I played the rest without looking up once.
+I found middle C. Home. I went back to the start of the run, and this time my fingers walked it like a staircase they'd climbed a thousand times, which, when I thought about it later, they had. I played the rest without looking up once.
 
 When I finished, the applause didn't sound like hail. It sounded like rain on a warm night.
 
 Backstage, Ms. Abara hugged me. "You made a mistake, and you kept going," she said. "That's the hardest thing in music. That's the hardest thing in anything."
+
+"I almost didn't," I said.
+
+"I know," said Ms. Abara. "I was counting the steps to the curtain too."
 
 I unrolled my sheet music. It wouldn't lie flat. I decided I didn't mind.
 
@@ -91,9 +97,9 @@ see? see? see?
 2. (RL.6.3) "Describe how the plot unfolds, episode by episode." **Answer:** Mei waits backstage, terrified; onstage she starts well, then plays a wrong note and stops; her brother calls out and she really looks at the audience (the turning point); she finds middle C and finishes; backstage Ms. Abara hugs her and she doesn't mind the curled music. The wrong note and the silence after it also count as the climax if your child explains why.
 3. (RL.6.4) "My hands were two blocks of ice; the piano sat there like a huge black animal, waiting. What do these comparisons mean, and what feeling do they create?" **Answer:** Her hands are cold and stiff with fear; the piano seems threatening. They create a tense, frightening tone.
 4. (RL.6.2) "What is a theme? Explain how two details convey it." **Answer:** For example, courage means making a mistake and keeping going, or fear makes us imagine others are judging us; details such as "You made a mistake, and you kept going," the friendly faces she sees when she "really looked," her brother's shout, the applause like "rain on a warm night."
-5. (RL.6.6) "How does the author develop Mei's point of view about the audience? How does it change?" **Answer:** Fear makes her describe faces "judging" and imagine "three hundred people deciding I was a failure" without looking; when she "really looked," she notices the nodding man, the girl, her mother, and decides "Nobody was judging. They were waiting."
+5. (RL.6.6) "How does the author develop Mei's point of view about the audience? How does it change? What does she mean by I had never once checked?" **Answer:** Fear makes her describe faces "judging" and imagine "three hundred people deciding I was a failure" without looking; when she "really looked," she notices the nodding man, the girl, her mother, and decides "Nobody was judging. They were waiting." "I had never once checked" means she had decided what people thought without looking at them.
 6. (RL.6.5) "How does the brother's shout fit the structure of the story?" **Answer:** It is the turning point at the moment of greatest tension, right after the silence; it makes her look up, and everything after follows from it. It brings back the brother from Part 1.
-7. (RL.6.10) "Read Part 1 to me." **Answer:** Reads Part 1 with help on no more than three words, in a way that shows Mei's nerves.
+7. (RL.6.10) "Read Part 1 to me." **Answer:** Reads Part 1 with help on no more than four words, in a way that shows Mei's nerves.
 8. (RL.6.1) "Mei never says she is proud at the end. What's your inference and your strongest evidence?" **Answer:** She is proud or at peace: "It wouldn't lie flat. I decided I didn't mind," answering the first paragraph; also the applause "like rain on a warm night" and "without looking up once."
 9. (RL.6.3) "How does Mei respond to her mistake, and how is she different by the end?" **Answer:** She freezes ("I stopped," "My face burned"), then after her brother's shout she looks up, finds middle C, restarts and finishes "without looking up once"; she changes from frozen and afraid of being judged to calm and confident.
 10. (RL.6.4) "Applause like a hailstorm on a tin roof, then like rain on a warm night. How does the change in word choice affect the tone?" **Answer:** The same sound goes from harsh and threatening to gentle and comforting, showing the tone and Mei's feelings shift from fear to calm happiness.

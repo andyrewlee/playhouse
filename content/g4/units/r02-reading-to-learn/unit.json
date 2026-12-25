@@ -66,8 +66,8 @@
     },
     {
       "id": "g4-r02-check-07",
-      "prompt": "Show the timeline A nest's story. Ask: 'About how long after the eggs are laid do the hatchlings dig out? What does the timeline show that the text doesn't?'",
-      "lookFor": "About two months. The timeline shows all the events in order on one line, and adds that many years later a grown female may come back to nest on the same beach.",
+      "prompt": "Show the timeline A nest's story. Ask: 'About how long after the eggs are laid do the hatchlings dig out? What does the timeline help you see more easily than the text?'",
+      "lookFor": "About two months. The timeline puts all the events in order on one line, from two different parts of the article, so you can see at a glance how short the first night is and how many years pass before a grown female comes back to nest.",
       "ifNotYet": "Revisit g4-r02-l05. Read a timeline in any history book or museum sign together, one mark at a time. Then redo this standard's items on a new day.",
       "standards": ["RI.4.7"],
       "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
@@ -102,8 +102,8 @@
     },
     {
       "id": "g4-r02-check-11",
-      "prompt": "Ask: 'What do you think might happen to the hatchlings from a nest in a very hot summer? The text doesn't say. Which details help you infer?'",
-      "lookFor": "More of them would be female. Details: the eggs stay in the warm sand for about two months, and warmer sand produces more females.",
+      "prompt": "Ask: 'What do you think might happen to the hatchlings from a nest in a very hot summer? The text doesn't say. Which details help you infer?' Then point to A Map Nobody Can See: 'Why did the scientists choose hatchlings that had never been in the ocean?'",
+      "lookFor": "More of them would be female. Details: the eggs stay in the warm sand for about two months, and warmer sand produces more females. The hatchlings had no chance to learn the way, so if they still swim in a useful direction, the map must be something they are born with.",
       "ifNotYet": "Revisit g4-r02-l01. Ask 'What does the text say about warm sand? What would a hot summer do to the sand?' and put the two together. Then redo this standard's items on a new day.",
       "standards": ["RI.4.1"],
       "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
@@ -112,7 +112,7 @@
     {
       "id": "g4-r02-check-12",
       "prompt": "Ask: 'Summarize Sea Turtles: Ocean Travelers in three or four sentences of your own.'",
-      "lookFor": "For example: Sea turtles are ocean reptiles that breathe air and have flippers instead of legs. Females lay their eggs in nests on beaches, and about two months later the hatchlings race to the sea at night. Bright lights can lead hatchlings the wrong way, so the author thinks beaches should stay dark in nesting season. The main idea first, key details in order, no opinions of the reader's own.",
+      "lookFor": "For example: Sea turtles are ocean reptiles that breathe air and have flippers instead of legs. Females lay their eggs in nests on beaches, and about two months later the hatchlings race to the sea at night. They seem to be born with a kind of map that uses Earth's magnetic pull. Bright lights can lead hatchlings the wrong way, so the author thinks beaches should stay dark in nesting season. The main idea first, key details in order, no opinions of the reader's own.",
       "ifNotYet": "Revisit g4-r02-l02. Play Squeeze it down with any article. Then redo this standard's items on a new day.",
       "standards": ["RI.4.2"],
       "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",

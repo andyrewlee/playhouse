@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 7, over two sittings of about 25 minutes. Sit side by side and call it a reading game, not a test.
+Do the check after lesson 7, over two sittings of about 30 minutes. Sit side by side and call it a reading game, not a test.
 
 - **Before you start:** read The Clock That Stopped and the poem Sunday Morning (below) yourself, and reread The Case of the Missing Trophy and The Flour Footprints from lesson 7. Draw the check picture on a sheet of paper, as described after the poem. Stick figures are fine, but add color: warm yellow for the sunlight.
 - **Sitting 1 (items 1 to 9):** read The Clock That Stopped together, taking turns by paragraph. Before item 7, show the check picture. Before item 8, remind your child of The Case of the Missing Trophy; you may reread it together, but don't retell it. Your child reads alone in item 9.
@@ -20,37 +20,41 @@ Do the check after lesson 7, over two sittings of about 25 minutes. Sit side by 
 
 **Part 1: Silence**
 
-Grandma's house has always had a heartbeat. It comes from the tall clock in the front hall, a wooden giant with a brass pendulum that swings back and forth behind a little glass door. Tick, tock. When I was small, I thought the house was alive.
+**Part 1: Silence**
+
+Grandma's house has always had a heartbeat. It comes from the tall clock in the front hall, a wooden giant with a brass pendulum that swings back and forth behind a little glass door. Tick, tock. You can hear it from the kitchen, from the porch and, if you hold your breath, from under the quilts in the attic bedroom. When I was small, I thought the house was alive.
 
 This summer, when my brother Leo and I arrived for our two weeks, the house was silent.
 
 "The clock stopped, Maya," Leo announced, as if he'd discovered a dinosaur. "At 3:15. I bet it's haunted."
 
-"Clocks aren't haunted," I said. But I looked anyway. The hands pointed to 3:15. The pendulum hung perfectly still, like a held breath. Dust covered the little glass door, so thick I could have written my name in it.
+"Clocks aren't haunted," I said. But I looked anyway. The hands pointed to 3:15. The pendulum hung perfectly still, like a held breath. Dust covered the little glass door, so thick I could have written my name in it, which was strange, because Grandma dusts everything, including the tops of the doorframes that nobody but a giraffe could see.
 
 At dinner, I asked Grandma about it. She set down her fork. For a moment she looked past me, toward Grandpa's empty chair at the end of the table. "It does that," she said quietly. "Eat your peas."
 
-That night I couldn't sleep without the ticking. I lay awake making a list of clues. One: the clock had stopped, but nothing looked broken. Two: the dust meant nobody had opened that little door in weeks. Three: Grandpa had died in the spring, and Grandma still hadn't moved his coat from the hook by the door.
+I ate my peas. Leo opened his mouth to say something about ghosts, and I kicked him under the table.
 
-Then I remembered something else. Every Sunday morning, Grandpa used to open the little door and do something with a small brass key. I had never asked what.
+That night I couldn't sleep without the ticking. The silence seemed to have a weight, as though somebody had laid an extra blanket over the whole house, and I lay awake underneath it making a list of clues. One: the clock had stopped, but nothing looked broken. Two: the dust meant nobody had opened that little door in weeks. Three: Grandpa had died in the spring, and Grandma still hadn't moved his coat from the hook by the door.
+
+Then I remembered something else. Every Sunday morning, while the pancakes were cooking and the rest of us were arguing about syrup, Grandpa used to open the little door and do something with a small brass key. I had never asked what.
 
 **Part 2: The Key**
 
-On Sunday, I checked the pockets of Grandpa's coat. In the left one, under a crumpled grocery list, my fingers closed around something small and cold. A brass key.
+I didn't tell Leo what I was looking for, partly because he would have announced it, and partly because I wasn't sure I ought to be looking. On Sunday, while he was still asleep, I checked the pockets of Grandpa's coat. It still smelled like him, of peppermint and sawdust, and I had to stop for a minute before I could go on. In the left pocket, under a crumpled grocery list, my fingers closed around something small and cold. A brass key.
 
-I carried it to the kitchen. Grandma saw it and sat down slowly, as if her legs had gotten tired all at once.
+I carried it to the kitchen on my open hand, the way you would carry an injured bird. Grandma saw it and sat down slowly, as if her legs had gotten tired all at once.
 
 "He wound it every Sunday," she said. "Eight days, it runs, and then it needs winding. After he was gone, I couldn't do it. It felt like his job." She turned the key over in her palm. "So I let it stop."
 
-"Could you show me?" I asked.
+I thought of all the things I could say, and none of them seemed big enough. So I asked a question instead. "Could you show me?"
 
-We opened the little door together. Grandma showed me where the key fits in the clock's face and how to turn it, slow and even, until it felt snug, never forcing it. Then she touched the pendulum with one finger and set it swinging.
+We opened the little door together. Grandma showed me where the key fits in the clock's face and how to turn it, slow and even, until it felt snug, never forcing it. "He used to count the turns under his breath," she said, "and he always lost count." Then she touched the pendulum with one finger and set it swinging.
 
 Tick. Tock.
 
 Leo came thundering down the stairs. "It's not haunted anymore!"
 
-Grandma laughed, the first real laugh I'd heard all week. That evening she moved Grandpa's coat to the closet, all except the key, which now hangs on a hook beside the clock.
+Grandma laughed, the first real laugh I'd heard all week. That evening she wiped the dust from the glass and moved Grandpa's coat to the closet. She kept out only the key, which now hangs on a hook beside the clock, low enough for me to reach.
 
 Next Sunday, it's my job.
 
@@ -76,11 +80,11 @@ The front hall on Sunday morning. Maya stands in front of the tall clock, turnin
 2. (RL.5.3) "Compare and contrast how Maya and Leo respond to the stopped clock." **Answer:** Leo jumps to a ghost and is excited ("I bet it's haunted"); Maya says "Clocks aren't haunted," looks for clues and checks the coat. Both notice the silence and are glad when it ticks.
 3. (RL.5.4) "Grandma's house has always had a heartbeat. What does that metaphor mean?" **Answer:** The clock's ticking made the house seem alive; when it stops, the house's heart seems to stop.
 4. (RL.5.2) "What is a theme of the story? Which details show it?" **Answer:** For example, carrying on what a loved one did keeps their memory alive, or sharing sadness helps you heal; Grandma couldn't wind it, Maya finds the key, they wind it together, Grandma laughs, now it's Maya's job.
-5. (RL.5.6) "How does Maya's point of view shape how the stopped clock is described? What can't she tell us?" **Answer:** She grew up thinking the house was alive, so the silence feels wrong and she treats it as a mystery; she can't tell Grandma's thoughts, only what Grandma does.
+5. (RL.5.6) "How does Maya's point of view shape how the stopped clock is described? What can't she tell us? Why does the dust seem strange to her?" **Answer:** She grew up thinking the house was alive, so the silence feels wrong and she treats it as a mystery; she can't tell Grandma's thoughts, only what Grandma does. Grandma dusts everything else, so the dust hints that she has been avoiding the clock.
 6. (RL.5.5) "How do Part 1 and Part 2 fit together?" **Answer:** Part 1 sets up the mystery and sadness and ends with the key memory; Part 2 follows that clue, solves it and shows Grandma healing.
 7. (RL.5.7) Show the check picture. "What does the picture add to the story?" **Answer:** Grandpa's photo, which the story never mentions, makes him part of the moment; warm sunlight gives a hopeful tone; Leo peeking adds fun.
 8. (RL.5.9) "What mystery features do this story and The Case of the Missing Trophy share? How is the clock mystery's answer different?" **Answer:** A puzzle, a careful detective with clues, a wrong explanation, a solution; in the clock story nothing is missing and nobody is blamed for taking anything, and its answer is about grief.
-9. (RL.5.10) "Read Part 1 to me." **Answer:** Reads Part 1 with help on no more than three words, with voices that fit Leo and Grandma.
+9. (RL.5.10) "Read Part 1 to me." **Answer:** Reads Part 1 with help on no more than four words, with voices that fit Leo and Grandma.
 10. (RL.5.1) "Why did the clock stop? Quote the words that explain it." **Answer:** "He wound it every Sunday," "Eight days, it runs, and then it needs winding," "After he was gone, I couldn't do it," "So I let it stop."
 11. (RL.5.3) "Compare the house at the start of the story with the house at the end." **Answer:** Start: silent, still pendulum, dust, Grandpa's coat on the hook, Grandma sad. End: ticking, Grandma laughs, coat moved, key by the clock.
 12. (RL.5.4) "The pendulum hung perfectly still, like a held breath. Simile or metaphor? What does it mean?" **Answer:** A simile; the house feels frozen and tense, as if waiting.

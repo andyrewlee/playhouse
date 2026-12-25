@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 7, over two sittings of about 25 minutes. Sit side by side and call it a reading game, not a test.
+Do the check after lesson 7, over two sittings of about 30 minutes. Sit side by side and call it a reading game, not a test.
 
 - **Before you start:** read The Kite That Wouldn't Fly, the scene Festival Day and the poem Kite (below) yourself, and reread Theseus and the Minotaur and Momotaro from lesson 7. Draw the check picture on a sheet of paper, as described after the scene. Stick figures are fine. Practice the scene once so you can perform it.
 - **Sitting 1 (items 1 to 9):** your child reads The Kite That Wouldn't Fly with you, taking turns by paragraph. Before item 6, hand your child the scene; before item 7, perform it. Before item 8, remind your child of the two tale titles; you may reread them together, but don't retell them. Your child reads alone in item 9.
@@ -19,27 +19,33 @@ Do the check after lesson 7, over two sittings of about 25 minutes. Sit side by 
 
 Patience is my Achilles' heel. Grandpa Joe says so, and he's right. I can do almost anything, as long as it doesn't take long.
 
-So when Grandpa and I decided to build a kite for the Spring Kite Festival, I wanted it done in an afternoon. Grandpa had other ideas. He spread newspaper across the garage floor and laid out two thin wooden sticks, a roll of string, a sheet of red plastic and a pair of scissors. On the shelf behind him sat a dusty photo of a boy on a beach, grinning and holding a huge diamond-shaped kite. The boy had Grandpa's ears.
+So when Grandpa and I decided to build a kite for the Spring Kite Festival, I wanted it done in an afternoon. Grandpa had other ideas. He spread newspaper across the garage floor as neatly as a tablecloth and laid out two thin wooden sticks, a roll of string, a sheet of red plastic and a pair of scissors. On the shelf behind him sat a dusty photo of a boy on a beach, grinning and holding a huge diamond-shaped kite. The boy had Grandpa's ears.
 
 "First we measure," Grandpa said. "Twice."
 
-I measured once. I cut the plastic a little crooked. I tied the sticks in a cross so fast that the knot was lumpy. By dinner, we had a kite.
+I measured once. While he was hunting for his glasses, I cut the plastic a little crooked, and I tied the sticks in a cross so fast that the knot was lumpy. By dinner, we had a kite. I thought it was beautiful. Grandpa looked at it for a while, rubbed his chin and said, "Well, it's certainly red."
 
-On Saturday morning we tested it in the field behind the school. I ran, the kite rose, and then it spun in wild circles and crashed nose-first into the grass. I tried again. Spin, spin, crash.
+On Saturday morning we tested it in the field behind the school. I ran as fast as I could, the kite rose, and then, just as I was about to cheer, it spun in wild circles and crashed nose-first into the grass. I tried again, and then I tried a third time, running so hard that my side ached. Spin, spin, crash.
 
 I threw the string down. "It's broken. The festival is tomorrow. Fixing it would be a Herculean task."
 
-Grandpa picked up the kite and turned it over in his hands. He didn't say anything for a long time. Then he pointed at the tail, a short strip of plastic no longer than my arm. "Not Herculean," he said. "Just one more ribbon. A kite needs a long tail to keep it steady. Who told you this one was long enough, Ava?"
+Grandpa picked up the kite and turned it over in his hands. I waited for him to mention the crooked edge or the lumpy knot, and I got my excuses ready. He didn't say anything for a long time. Then he pointed at the tail, a short strip of plastic no longer than my arm. "Not Herculean," he said. "Just one more ribbon. A kite needs a long tail to keep it steady. Who told you this one was long enough, Ava?"
 
 "Nobody," I admitted. "I was in a hurry."
 
-We spent the afternoon tying strips of an old blue sheet into a tail as long as the garage. This time I measured twice.
+"I was in a hurry once," said Grandpa. "The ocean never gave it back." He didn't explain what he meant, but he smiled up at the empty sky for a moment as if he could still see something there.
 
-On festival day the wind was weak and gusty. All around the park, kites dipped and dove into the ground. A little boy beside us kept running with a dragon kite that flipped over every time. His face was getting redder and redder.
+We spent the afternoon tying strips of an old blue sheet into a tail as long as the garage. It was slow, fussy work, because every strip had to be the same width and every knot had to be small and tight. This time I measured twice.
 
-I let out our string. Our red kite climbed, wobbled, then steadied, its blue tail snapping behind it like a flag. Grandpa squeezed my shoulder.
+On festival day the wind was weak and gusty. One minute it was hardly strong enough to lift a leaf, and the next it snatched the hats off people's heads. All around the park, kites dipped and dove into the ground. A little boy beside us kept running with a dragon kite that flipped over every time. His face was getting redder and redder.
 
-Then I looked at the little boy again. I pulled our extra strips of sheet out of my pocket. "Here," I said. "Your kite needs a longer tail. Trust me."
+I let out our string a bit at a time, although my fingers wanted to let it all go at once. Our red kite climbed, wobbled, then steadied, its blue tail snapping behind it like a flag. Grandpa squeezed my shoulder.
+
+I could have stood there all day. Then I looked at the little boy again. He had stopped running, and he was holding his string in one fist as if he was just about to throw it down.
+
+I knew exactly how that felt. I gave Grandpa our string and pulled our extra strips of sheet out of my pocket. "Here," I said. "Your kite needs a longer tail. Trust me."
+
+He wanted to run as soon as I had tied on the first strip. "Not yet," I told him. "Two more."
 
 Ten minutes later, there were two kites over the park that weren't falling down.
 
@@ -87,8 +93,8 @@ to one small piece of sky: my kite.
 
 ### The items
 
-1. (RL.4.1) "Has Grandpa Joe built kites before? The story never says. What makes you think so?" **Answer:** Yes: the photo of a boy with Grandpa's ears holding a huge kite, the right materials laid out, and he knows at once that the tail is too short.
-2. (RL.4.3) "Describe Ava in depth: a trait at the start and at the end, with proof from what she thinks, says or does." **Answer:** Impatient at the start (patience is her Achilles' heel, measures once, cuts crooked, throws the string down); patient and generous at the end (measures twice, gives the boy her extra strips, "Trust me").
+1. (RL.4.1) "Has Grandpa Joe built kites before? The story never says. What makes you think so?" **Answer:** Yes: the photo of a boy with Grandpa's ears holding a huge kite, the right materials laid out, "The ocean never gave it back," and he knows at once that the tail is too short.
+2. (RL.4.3) "Describe Ava in depth: a trait at the start and at the end, with proof from what she thinks, says or does." **Answer:** Impatient at the start (patience is her Achilles' heel, measures once, cuts crooked, throws the string down); patient and generous at the end (measures twice, gives the boy her extra strips, "Trust me," tells him "Not yet").
 3. (RL.4.4) "Patience is my Achilles' heel. What does that mean? Where does the phrase come from?" **Answer:** Patience is her weak spot; from the Greek hero Achilles, who could be hurt only in his heel.
 4. (RL.4.2) "What is a theme of the story? Which details show it?" **Answer:** Taking your time and fixing mistakes pays off, or share what you learn; the rushed kite crashed, they made a long tail carefully, it flew, she helped the boy.
 5. (RL.4.6) "First or third person? How do you know? What can't this narrator tell us?" **Answer:** First person, Ava says I and my; she can't tell what Grandpa or the boy is thinking.
