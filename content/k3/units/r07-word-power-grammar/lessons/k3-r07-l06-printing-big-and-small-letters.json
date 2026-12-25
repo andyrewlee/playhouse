@@ -115,7 +115,7 @@
         "say": "Which letter starts with a magic c?",
         "options": [{"letter": "d"}, {"letter": "l"}, {"letter": "v"}],
         "answer": 0,
-        "hints": ["Which letter has a round part on the left side?", "Draw a c in the air. Which letter starts that way?"]
+        "hints": ["Which letter has a round part on the left side?", "If you draw a c in the air, which letter starts that way?"]
       },
       {
         "type": "sort",

@@ -110,7 +110,7 @@
           {"picture": "bus", "text": "bus", "bin": 1}
         ],
         "hints": [
-          "Say the word for more than one. Clap it. One beat or two?",
+          "When you clap the word for more than one, is it one beat or two?",
           "Does the word end with a hiss, like box and dish?"
         ]
       },
@@ -125,7 +125,7 @@
           {"picture": "fox", "text": "fox", "bin": 1}
         ],
         "hints": [
-          "Say the word for more than one. Clap it. One beat or two?",
+          "When you clap the word for more than one, is it one beat or two?",
           "Does the word end with a hiss, like box and dish?"
         ]
       },
@@ -140,7 +140,7 @@
           {"picture": "brush", "text": "brush", "bin": 1}
         ],
         "hints": [
-          "Say the word for more than one. Clap it. One beat or two?",
+          "When you clap the word for more than one, is it one beat or two?",
           "Does the word end with a hiss, like box and dish?"
         ]
       },
@@ -153,8 +153,8 @@
         "answer": 4,
         "arrangement": "line",
         "hints": [
-          "Can you touch each one as you count? How many are there?",
-          "Count again slowly. What number did you stop on?"
+          "If you touch each one once, how many are there?",
+          "What is the word for more than one, and what number did you stop on?"
         ]
       },
       {
@@ -166,8 +166,8 @@
         "answer": 3,
         "arrangement": "scatter",
         "hints": [
-          "Can you touch each one as you count? How many are there?",
-          "Count again slowly. What number did you stop on?"
+          "If you touch each one once, how many are there?",
+          "What is the word for more than one, and what number did you stop on?"
         ]
       },
       {
@@ -179,8 +179,8 @@
         "answer": 2,
         "arrangement": "line",
         "hints": [
-          "Can you touch each one as you count? How many are there?",
-          "Count again slowly. What number did you stop on?"
+          "If you touch each one once, how many are there?",
+          "What is the word for more than one, and what number did you stop on?"
         ]
       },
       {
@@ -192,8 +192,8 @@
         "answer": 5,
         "arrangement": "dice",
         "hints": [
-          "Can you touch each one as you count? How many are there?",
-          "Count again slowly. What number did you stop on?"
+          "If you touch each one once, how many are there?",
+          "What is the word for more than one, and what number did you stop on?"
         ]
       },
       {
@@ -202,8 +202,8 @@
         "options": [{"text": "box"}, {"text": "boxes"}],
         "answer": 1,
         "hints": [
-          "Say both words out loud. Which one sounds right?",
-          "Does the word end with a hiss? Then it gets an extra beat."
+          "When you say both out loud, which one sounds right?",
+          "Does the word end with a hiss, so that it needs an extra beat?"
         ]
       },
       {
@@ -212,8 +212,8 @@
         "options": [{"text": "cups"}, {"text": "cup"}],
         "answer": 0,
         "hints": [
-          "Say both words out loud. Which one sounds right?",
-          "Is there just one, or more than one? What do you hear at the end when there are more?"
+          "When you say both out loud, which one sounds right?",
+          "What do you hear at the end when there is more than one?"
         ]
       },
       {
@@ -222,8 +222,8 @@
         "options": [{"text": "dish"}, {"text": "dishes"}],
         "answer": 1,
         "hints": [
-          "Say both words out loud. Which one sounds right?",
-          "Does the word end with a hiss? Then it gets an extra beat."
+          "When you say both out loud, which one sounds right?",
+          "Does the word end with a hiss, so that it needs an extra beat?"
         ]
       },
       {
@@ -232,8 +232,8 @@
         "options": [{"text": "zib"}, {"text": "zibs"}],
         "answer": 1,
         "hints": [
-          "Say both words out loud. Which one sounds right?",
-          "Is there just one, or more than one? What do you hear at the end when there are more?"
+          "When you say both out loud, which one sounds right?",
+          "What do you hear at the end when there is more than one?"
         ]
       },
       {"type": "say-aloud", "say": "Finish the sentence out loud. One brush. Two..."},

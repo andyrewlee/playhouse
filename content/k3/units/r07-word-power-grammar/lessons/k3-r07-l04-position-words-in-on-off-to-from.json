@@ -97,21 +97,21 @@
         "say": "Listen to the sentence. Which little word fits? The fish swims ___ the water. In, off or from?",
         "options": [{"text": "in"}, {"text": "off"}, {"text": "from"}],
         "answer": 0,
-        "hints": ["Act it out with a toy. Where does it go?", "Inside, on top, or away?"]
+        "hints": ["If you act it out with a toy, where does it go?", "Inside, on top, or away?"]
       },
       {
         "type": "choose",
         "say": "The hat is ___ my head. To, on or from?",
         "options": [{"text": "to"}, {"text": "on"}, {"text": "from"}],
         "answer": 1,
-        "hints": ["Act it out with a toy. Where does it go?", "Inside, on top, or away?"]
+        "hints": ["If you act it out with a toy, where does it go?", "Inside, on top, or away?"]
       },
       {
         "type": "choose",
         "say": "The cup fell ___ the table. Off, in or to?",
         "options": [{"text": "off"}, {"text": "in"}, {"text": "to"}],
         "answer": 0,
-        "hints": ["Act it out with a toy. Where does it go?", "Inside, on top, or away?"]
+        "hints": ["If you act it out with a toy, where does it go?", "Inside, on top, or away?"]
       },
       {
         "type": "choose",

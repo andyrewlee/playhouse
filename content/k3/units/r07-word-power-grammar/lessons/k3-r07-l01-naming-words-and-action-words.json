@@ -114,7 +114,7 @@
           {"picture": "ball", "text": "ball", "bin": 0},
           {"picture": "swim", "text": "swim", "bin": 1}
         ],
-        "hints": ["Can you point to it, or can you do it?", "Try to do it with your body. Can you?"]
+        "hints": ["Can you point to it, or can you do it?", "If you try to do it with your body, does it work?"]
       },
       {
         "type": "sort",
@@ -126,7 +126,7 @@
           {"picture": "baby", "text": "baby", "bin": 0},
           {"picture": "sleep", "text": "sleep", "bin": 1}
         ],
-        "hints": ["Can you point to it, or can you do it?", "Try to do it with your body. Can you?"]
+        "hints": ["Can you point to it, or can you do it?", "If you try to do it with your body, does it work?"]
       },
       {
         "type": "sort",
@@ -138,7 +138,7 @@
           {"picture": "tree", "text": "tree", "bin": 0},
           {"picture": "kick", "text": "kick", "bin": 1}
         ],
-        "hints": ["Can you point to it, or can you do it?", "Try to do it with your body. Can you?"]
+        "hints": ["Can you point to it, or can you do it?", "If you try to do it with your body, does it work?"]
       },
       {
         "type": "choose",
@@ -149,7 +149,7 @@
           {"picture": "tree", "text": "tree"}
         ],
         "answer": 1,
-        "hints": ["Which one can you do with your body?", "Can you cup? Can you run? Can you tree?"]
+        "hints": ["Which one can you do with your body?", "Can you cup, can you run, or can you tree?"]
       },
       {
         "type": "choose",
@@ -162,7 +162,7 @@
         "answer": 0,
         "hints": [
           "Which one can you do with your body?",
-          "Try each one. Can you clap? Can you hat? Can you car?"
+          "Can you clap, can you hat, or can you car?"
         ]
       },
       {
@@ -175,7 +175,7 @@
         ],
         "answer": 2,
         "hints": [
-          "Two of these are things you do. Which one is a thing?",
+          "If two of these are things you do, which one is a thing?",
           "Which one can you hold in your hand and point to?"
         ]
       },
@@ -189,7 +189,7 @@
         ],
         "answer": 0,
         "hints": [
-          "Two of these are things you do. Which one is a person?",
+          "If two of these are things you do, which one is a person?",
           "Which one could you point to and say hello?"
         ]
       },
@@ -223,7 +223,7 @@
           {"picture": "music", "bin": 2}
         ],
         "hints": [
-          "What does it do, or what do you do with it? Act it out.",
+          "What does it do, or what do you do with it?",
           "Which action goes with it, like a fish and swim?"
         ]
       },
@@ -237,7 +237,7 @@
           {"picture": "pot", "bin": 2}
         ],
         "hints": [
-          "What does it do, or what do you do with it? Act it out.",
+          "What does it do, or what do you do with it?",
           "Which action goes with it, like a fish and swim?"
         ]
       },

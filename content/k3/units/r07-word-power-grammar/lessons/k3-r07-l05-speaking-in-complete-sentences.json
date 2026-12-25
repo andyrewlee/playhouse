@@ -124,8 +124,8 @@
         "say": "Put the words in order to make a sentence.",
         "items": [{"text": "The"}, {"picture": "dog", "text": "dog"}, {"text": "runs."}],
         "hints": [
-          "Which word tells who? Put it near the start.",
-          "Which word tells what they do? Where does the dot go?"
+          "Which word tells who, and could go near the start?",
+          "Which word tells what they do, and which has the dot after it?"
         ]
       },
       {
@@ -133,8 +133,8 @@
         "say": "Put the words in order to make a sentence.",
         "items": [{"letter": "A"}, {"picture": "fish", "text": "fish"}, {"text": "swims."}],
         "hints": [
-          "Which word tells who? Put it near the start.",
-          "Which word tells what they do? Where does the dot go?"
+          "Which word tells who, and could go near the start?",
+          "Which word tells what they do, and which has the dot after it?"
         ]
       },
       {
@@ -147,8 +147,8 @@
           {"picture": "sun", "text": "sun."}
         ],
         "hints": [
-          "Which word tells who? Put it near the start.",
-          "Which word tells what they do? Where does the dot go?"
+          "Which word tells who, and could go near the start?",
+          "Which word tells what they do, and which has the dot after it?"
         ]
       },
       {
