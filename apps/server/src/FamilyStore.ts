@@ -1,5 +1,5 @@
 import type { FamilyEdits } from "@playhouse/curriculum"
-import { emptyFamily } from "@playhouse/curriculum"
+import { emptyFamily, SUBJECTS_APART } from "@playhouse/curriculum"
 import type {
 	Agent,
 	AskCode,
@@ -13,8 +13,9 @@ import type {
 	ProveCode,
 	StateKey,
 } from "@playhouse/family/api"
+import { LEVEL_NAMES } from "@playhouse/family/api"
 import { familyPicturesIn, NotSaved } from "@playhouse/family/session"
-import type { EditStore, HistoryEntry, OwnerEdit, OwnerKind } from "@playhouse/family/store"
+import type { EditStore, OwnerEdit, OwnerKind, SavedChange } from "@playhouse/family/store"
 import { mergeWork } from "@playhouse/family/work"
 import type { Bind, Sql } from "./Sql.ts"
 
@@ -40,6 +41,22 @@ export interface PictureBytes {
 	readonly type: string
 	readonly bytes: ArrayBuffer
 }
+
+/** What a change to a kid replaced: only the parts it touched. */
+type KidBefore = Partial<Pick<Kid, "name" | "level" | "interests" | "notes">> & {
+	readonly subjects?: SubjectLevels
+}
+type SubjectLevels = Readonly<Record<string, unknown>>
+/** A picture as history keeps it. */
+interface PictureBefore {
+	readonly label: string
+	readonly type: string
+	readonly base64: string
+}
+/** What history keeps a picture's changes under, for they are every kid's. */
+const EVERY_KID = ""
+/** How long what was replaced about a kid, or in a picture, can be put back. */
+const DAYS_KEPT = 30
 
 interface AttemptRow {
 	readonly attempt_id: string
@@ -109,6 +126,44 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 		return row === undefined ? undefined : (JSON.parse(row.value) as unknown)
 	}
 
+	const putState = (kid: string, key: StateKey, value: unknown, replace = false) => {
+		// answers are added one by one, so two devices never write over each other's
+		if (key === "attempts") {
+			const given = Array.isArray(value) ? value.filter(isAttempt) : []
+			sql.atomically(() => {
+				for (const row of given)
+					sql.run(
+						"INSERT OR IGNORE INTO attempts (kid, id, at, skill, row) VALUES (?, ?, ?, ?, ?)",
+						kid,
+						row.attempt_id,
+						row.timestamp,
+						row.skill_id,
+						JSON.stringify(row),
+					)
+				sql.run(
+					`DELETE FROM attempts WHERE kid = ?1 AND rowid NOT IN
+						(SELECT rowid FROM attempts WHERE kid = ?1 ORDER BY at DESC LIMIT ?2)`,
+					kid,
+					MOST.attempts,
+				)
+				keepNewest(kid, ["attempts", "row", "at"], MOST_LETTERS.attempts)
+			})
+			return
+		}
+		// two devices and an agent all write, each from its own copy, so what is here and what comes are put together
+		const text = JSON.stringify(replace ? value : mergeWork(key, stateOf(kid, key), value))
+		// a row holds 2 MB at most, and ten full years of a school log come to less than this
+		if (new TextEncoder().encode(text).length > 1_900_000)
+			throw new NotSaved("That is more than Playhouse can keep for one child.")
+		sql.run(
+			`INSERT INTO state (kid, key, value) VALUES (?, ?, ?)
+			ON CONFLICT (kid, key) DO UPDATE SET value = excluded.value`,
+			kid,
+			key,
+			text,
+		)
+	}
+
 	const pictures = (): ReadonlyArray<Picture> =>
 		rows<Picture>("SELECT name, label, version FROM pictures ORDER BY name")
 
@@ -145,27 +200,15 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 		)
 	}
 
-	const recent = (
-		kid: string,
-		most: number,
-	): ReadonlyArray<HistoryEntry & { readonly n: number }> =>
-		rows<{
-			n: number
-			at: string
-			kind: OwnerKind
-			id: string
-			summary: string
-			by_agent: string | null
-			before: string | null
-		}>("SELECT * FROM history WHERE kid = ? ORDER BY n DESC LIMIT ?", kid, most).map((row) => ({
-			n: row.n,
-			at: row.at,
-			kind: row.kind,
-			id: row.id,
-			summary: row.summary,
-			by: row.by_agent,
-			before: row.before === null ? null : (JSON.parse(row.before) as OwnerEdit),
-		}))
+	/** A kid's changes with those to the family's pictures, newest first. */
+	const recent = (kid: string, most: number): ReadonlyArray<SavedChange & { readonly n: number }> =>
+		rows<SavedChange & { readonly n: number }>(
+			`SELECT n, at, kind, id, summary, by_agent AS "by" FROM history
+			WHERE kid IN (?, ?) ORDER BY n DESC LIMIT ?`,
+			kid,
+			EVERY_KID,
+			most,
+		)
 
 	/** Lets the oldest of a kid's rows go, once the newer ones are more than `most` letters. */
 	const keepNewest = (
@@ -194,6 +237,106 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 			: "ended"
 	}
 
+	/** Lets go what was replaced about a kid or in a picture too long ago to want back. */
+	const forgetOld = () =>
+		sql.run(
+			"DELETE FROM history WHERE kind IN ('kid', 'picture') AND at < ?",
+			new Date(source.now().getTime() - DAYS_KEPT * 24 * 60 * MINUTE).toISOString(),
+		)
+
+	const remember = (kid: string, change: SavedChange, before: object | null) => {
+		sql.run(
+			"INSERT INTO history (kid, at, kind, id, summary, by_agent, before) VALUES (?, ?, ?, ?, ?, ?, ?)",
+			kid,
+			change.at,
+			change.kind,
+			change.id,
+			change.summary,
+			change.by,
+			before === null ? null : JSON.stringify(before),
+		)
+		sql.run(
+			`DELETE FROM history WHERE kid = ?1 AND n NOT IN
+				(SELECT n FROM history WHERE kid = ?1 ORDER BY n DESC LIMIT ?2)`,
+			kid,
+			MOST.history,
+		)
+		keepNewest(kid, ["history", "before", "n"], MOST_LETTERS.history)
+		forgetOld()
+	}
+	const timeNow = () => source.now().toISOString()
+
+	const writeKid = (id: string, next: Pick<Kid, "name" | "level" | "interests" | "notes">) =>
+		sql.run(
+			"UPDATE kids SET name = ?, level = ?, interests = ?, notes = ? WHERE id = ?",
+			next.name,
+			next.level,
+			JSON.stringify(next.interests),
+			next.notes,
+			id,
+		)
+
+	/** The grades of a kid's subjects, kept where the app's own Settings page keeps them. */
+	const subjectsOf = (kid: string): SubjectLevels =>
+		(stateOf(kid, "settings") as { setup?: { subjects?: SubjectLevels } } | undefined)?.setup
+			?.subjects ?? {}
+	const writeSubjects = (kid: string, subjects: SubjectLevels) => {
+		const settings = (stateOf(kid, "settings") ?? {}) as { setup?: object }
+		putState(kid, "settings", {
+			...settings,
+			setup: { done: true, starts: {}, ...settings.setup, subjects },
+		})
+	}
+
+	const pictureRow = (name: string) =>
+		rows<PictureBytes>("SELECT label, type, bytes FROM pictures WHERE name = ?", name)[0]
+	const writePicture = (name: string, picture: PictureBytes) => {
+		if (
+			pictureRow(name) === undefined &&
+			count("SELECT count(*) AS n FROM pictures") >= MOST.pictures
+		)
+			throw new NotSaved(`A family can keep ${MOST.pictures} pictures. Remove one first.`)
+		sql.run(
+			`INSERT INTO pictures (name, label, type, bytes, version) VALUES (?, ?, ?, ?, ?)
+			ON CONFLICT (name) DO UPDATE SET label = excluded.label, type = excluded.type,
+				bytes = excluded.bytes, version = max(excluded.version, version + 1)`,
+			name,
+			picture.label,
+			picture.type,
+			picture.bytes,
+			// the time, so a picture made again under an old name is never taken for the old one
+			source.now().getTime(),
+		)
+	}
+	/** Takes a picture away, unless some kid's lesson or unit still shows it. */
+	const dropPicture = (name: string) => {
+		for (const kid of kids()) {
+			const { lessons, units } = edits(kid.id)
+			for (const [kind, owners] of Object.entries({ lesson: lessons, unit: units })) {
+				const used = Object.entries(owners).find(([, edit]) =>
+					familyPicturesIn(edit).includes(name),
+				)
+				if (used !== undefined)
+					throw new NotSaved(
+						`${kid.name}'s ${kind} ${used[0]} still shows the picture "${name}". Change that first.`,
+					)
+			}
+		}
+		sql.run("DELETE FROM pictures WHERE name = ?", name)
+	}
+	const pictureBefore = (name: string): PictureBefore | null => {
+		const had = pictureRow(name)
+		return had === undefined
+			? null
+			: {
+					label: had.label,
+					type: had.type,
+					base64: btoa(
+						Array.from(new Uint8Array(had.bytes), (byte) => String.fromCharCode(byte)).join(""),
+					),
+				}
+	}
+
 	/** One kid's version of the course, as a session reads and writes it. */
 	const editStore = (kid: string): EditStore => ({
 		read: () => edits(kid),
@@ -210,47 +353,78 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 					throw new NotSaved(
 						"Not saved: this child's own version is as big as a browser can keep. Put back lessons they have finished with revert, then try again.",
 					)
-				sql.run(
-					"INSERT INTO history (kid, at, kind, id, summary, by_agent, before) VALUES (?, ?, ?, ?, ?, ?, ?)",
-					kid,
-					entry.at,
-					kind,
-					id,
-					entry.summary,
-					entry.by,
-					entry.before === null ? null : JSON.stringify(entry.before),
-				)
-				sql.run(
-					`DELETE FROM history WHERE kid = ?1 AND n NOT IN
-						(SELECT n FROM history WHERE kid = ?1 ORDER BY n DESC LIMIT ?2)`,
-					kid,
-					MOST.history,
-				)
-				keepNewest(kid, ["history", "before", "n"], MOST_LETTERS.history)
+				remember(kid, entry, entry.before)
 			}),
 		recent: (most) => recent(kid, most),
 		undo: () =>
 			sql.atomically(() => {
 				const last = recent(kid, 1)[0]
 				if (last === undefined) return null
-				put(kid, last.kind, last.id, last.before)
+				const kept = rows<{ before: string | null }>(
+					"SELECT before FROM history WHERE n = ?",
+					last.n,
+				)[0]?.before
+				const before = kept === null || kept === undefined ? null : (JSON.parse(kept) as unknown)
+				if (last.kind === "kid") {
+					const { subjects, ...was } = before as KidBefore
+					writeKid(kid, { ...kidOf(kid), ...was })
+					if (subjects !== undefined) writeSubjects(kid, subjects)
+				} else if (last.kind === "picture") {
+					const was = before as PictureBefore | null
+					if (was === null) dropPicture(last.id)
+					else
+						writePicture(last.id, {
+							...was,
+							bytes: Uint8Array.from(atob(was.base64), (c) => c.charCodeAt(0)).buffer,
+						})
+				} else put(kid, last.kind, last.id, before as OwnerEdit | null)
 				sql.run("DELETE FROM history WHERE n = ?", last.n)
 				return last
 			}),
 	})
 
-	const updateKid = (id: string, change: typeof KidChange.Type) => {
-		const kid = kidOf(id)
-		const next = { ...kid, ...change }
-		sql.run(
-			"UPDATE kids SET name = ?, level = ?, interests = ?, notes = ? WHERE id = ?",
-			next.name.trim(),
-			next.level,
-			JSON.stringify(next.interests.map((each) => each.trim()).filter((each) => each !== "")),
-			next.notes.trim(),
-			kid.id,
-		)
-	}
+	/** Changes what is kept about a kid, and remembers what was there. */
+	const updateKid = (
+		id: string,
+		{ subjects, ...change }: typeof KidChange.Type & { readonly subjects?: SubjectLevels },
+		by: string | null = null,
+	) =>
+		sql.atomically(() => {
+			const kid = kidOf(id)
+			const next = {
+				name: (change.name ?? kid.name).trim(),
+				level: change.level ?? kid.level,
+				interests: (change.interests ?? kid.interests)
+					.map((each) => each.trim())
+					.filter((each) => each !== ""),
+				notes: (change.notes ?? kid.notes).trim(),
+			}
+			const had = subjectsOf(kid.id)
+			const before: KidBefore = {
+				...(next.name === kid.name ? {} : { name: kid.name }),
+				...(next.level === kid.level ? {} : { level: kid.level }),
+				...(JSON.stringify(next.interests) === JSON.stringify(kid.interests)
+					? {}
+					: { interests: kid.interests }),
+				...(next.notes === kid.notes ? {} : { notes: kid.notes }),
+				...(subjects === undefined || SUBJECTS_APART.every((each) => subjects[each] === had[each])
+					? {}
+					: { subjects: had }),
+			}
+			const what = [
+				before.name !== undefined && "the name",
+				before.level !== undefined &&
+					`the level from ${LEVEL_NAMES[kid.level]} to ${LEVEL_NAMES[next.level]}`,
+				before.interests !== undefined && "what they like",
+				before.notes !== undefined && "the notes",
+				before.subjects !== undefined && "a subject's grade",
+			].filter((each) => each !== false)
+			if (what.length === 0) return
+			writeKid(kid.id, next)
+			if (before.subjects !== undefined && subjects !== undefined) writeSubjects(kid.id, subjects)
+			const summary = `Changed ${what.join(", ")}`
+			remember(kid.id, { at: timeNow(), kind: "kid", id: kid.id, summary, by }, before)
+		})
 
 	return {
 		family: (): Family => ({
@@ -272,6 +446,7 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 			pictures: [...pictures()],
 		}),
 		kidOf,
+		forgetOld,
 		editStore,
 		edits,
 		updateKid,
@@ -352,15 +527,21 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 				rows<{ id: string }>("SELECT id FROM edits WHERE kid = ?", kid).map((row) => row.id),
 			)
 			const now = edits(kid)
+			const labels = new Map(pictures().map(({ name, label }) => [name, label]))
+			const { name } = kidOf(kid)
 			return recent(kid, 100).map(({ at, kind, id, summary, by }) => ({
 				at,
 				kind,
 				id,
 				// as the lesson is called now, which may be the change itself
 				title:
-					(kind === "lesson" ? now.lessons[id]?.title : now.units[id]?.title) ??
-					titles.get(id) ??
-					id,
+					kind === "kid"
+						? `About ${name}`
+						: kind === "picture"
+							? (labels.get(id) ?? id)
+							: ((kind === "lesson" ? now.lessons[id]?.title : now.units[id]?.title) ??
+								titles.get(id) ??
+								id),
 				// the title says which; agents get the id in the same words
 				summary: summary.replace(new RegExp(` (?:of|for|in) ${RegExp.escape(id)}`), ""),
 				by,
@@ -401,38 +582,31 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 		// ---- pictures
 
 		pictures,
-		picture: (name: string) =>
-			rows<PictureBytes>("SELECT label, type, bytes FROM pictures WHERE name = ?", name)[0],
+		picture: pictureRow,
 		/** The family's pictures that these pages or screens name, by name. */
 		picturesIn: (shown: unknown) =>
 			new Map(
 				[...new Set(familyPicturesIn(shown))].flatMap((name) => {
-					const kept = rows<PictureBytes>(
-						"SELECT label, type, bytes FROM pictures WHERE name = ?",
-						name,
-					)[0]
+					const kept = pictureRow(name)
 					return kept === undefined
 						? []
 						: [[name, { type: kept.type, bytes: new Uint8Array(kept.bytes) }] as const]
 				}),
 			),
-		putPicture: (name: string, picture: PictureBytes) => {
-			const known = count("SELECT count(*) AS n FROM pictures WHERE name = ?", name) > 0
-			if (!known && count("SELECT count(*) AS n FROM pictures") >= MOST.pictures)
-				throw new NotSaved(`A family can keep ${MOST.pictures} pictures. Remove one first.`)
-			sql.run(
-				`INSERT INTO pictures (name, label, type, bytes, version) VALUES (?, ?, ?, ?, ?)
-				ON CONFLICT (name) DO UPDATE SET label = excluded.label, type = excluded.type,
-					bytes = excluded.bytes, version = max(excluded.version, version + 1)`,
-				name,
-				picture.label,
-				picture.type,
-				picture.bytes,
-				// the time, so a picture made again under an old name is never taken for the old one
-				source.now().getTime(),
-			)
-		},
-		removePicture: (name: string) => sql.run("DELETE FROM pictures WHERE name = ?", name),
+		putPicture: (name: string, picture: PictureBytes, by: string | null) =>
+			sql.atomically(() => {
+				const before = pictureBefore(name)
+				writePicture(name, picture)
+				const summary = `${before === null ? "Added" : "Replaced"} the picture "${name}"`
+				remember(EVERY_KID, { at: timeNow(), kind: "picture", id: name, summary, by }, before)
+			}),
+		removePicture: (name: string, by: string | null) =>
+			sql.atomically(() => {
+				const before = pictureBefore(name)
+				dropPicture(name)
+				const summary = `Took away the picture "${name}"`
+				remember(EVERY_KID, { at: timeNow(), kind: "picture", id: name, summary, by }, before)
+			}),
 
 		// ---- where the family is
 
@@ -458,43 +632,7 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 				? all
 				: { ...all, attempts: attempts.map((each) => JSON.parse(each.row) as unknown) }
 		},
-		putState: (kid: string, key: StateKey, value: unknown, replace = false) => {
-			// answers are added one by one, so two devices never write over each other's
-			if (key === "attempts") {
-				const given = Array.isArray(value) ? value.filter(isAttempt) : []
-				sql.atomically(() => {
-					for (const row of given)
-						sql.run(
-							"INSERT OR IGNORE INTO attempts (kid, id, at, skill, row) VALUES (?, ?, ?, ?, ?)",
-							kid,
-							row.attempt_id,
-							row.timestamp,
-							row.skill_id,
-							JSON.stringify(row),
-						)
-					sql.run(
-						`DELETE FROM attempts WHERE kid = ?1 AND rowid NOT IN
-							(SELECT rowid FROM attempts WHERE kid = ?1 ORDER BY at DESC LIMIT ?2)`,
-						kid,
-						MOST.attempts,
-					)
-					keepNewest(kid, ["attempts", "row", "at"], MOST_LETTERS.attempts)
-				})
-				return
-			}
-			// two devices and an agent all write, each from its own copy, so what is here and what comes are put together
-			const text = JSON.stringify(replace ? value : mergeWork(key, stateOf(kid, key), value))
-			// a row holds 2 MB at most, and ten full years of a school log come to less than this
-			if (new TextEncoder().encode(text).length > 1_900_000)
-				throw new NotSaved("That is more than Playhouse can keep for one child.")
-			sql.run(
-				`INSERT INTO state (kid, key, value) VALUES (?, ?, ?)
-				ON CONFLICT (kid, key) DO UPDATE SET value = excluded.value`,
-				kid,
-				key,
-				text,
-			)
-		},
+		putState,
 
 		/** What a kid tried lately, by lesson: the newest first. */
 		progress: (kid: string) =>

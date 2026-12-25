@@ -14,7 +14,7 @@ import * as stylex from "@stylexjs/stylex"
 import { Effect, Layer, Schema } from "effect"
 import { Command, Component, UiSchema } from "effect/ui"
 import { Html } from "effect/ui/html"
-import { Account, accountLayer, accountNow, showVersion } from "../../account/Account"
+import { Account, accountLayer, accountNow, showUndone, showVersion } from "../../account/Account"
 import { FamilyClient, wordsFor } from "../../account/Client"
 import { ps } from "../../components/parentStyles"
 import { beforeLesson } from "../../course/before"
@@ -61,7 +61,7 @@ export class LoadChanges extends Command.Service<LoadChanges>()("changes/Load", 
 	)
 }
 
-/** Takes back the last change, then lays out the course again as it now is. */
+/** Takes back the last change, then shows what it put back. */
 export class Undo extends Command.Service<Undo>()("changes/Undo", {
 	args: kidArg,
 	success: ChangesMessage,
@@ -69,7 +69,7 @@ export class Undo extends Command.Service<Undo>()("changes/Undo", {
 	static readonly layer = this.toLayer(({ kid }) =>
 		answered(
 			Effect.flatMap(FamilyClient, (client) => client.undo({ params: { kid } })).pipe(
-				Effect.tap(() => showVersion),
+				Effect.tap(() => showUndone),
 			),
 		).pipe(Effect.provide(accountLayer)),
 	)
@@ -131,12 +131,16 @@ const styles = stylex.create({
 		textUnderlineOffset: "0.2em",
 		overflowWrap: "anywhere",
 	},
+	name: { fontSize: font.base, fontWeight: weight.semibold, overflowWrap: "anywhere" },
 	what: { fontSize: font.base, overflowWrap: "anywhere" },
 	meta: { fontSize: font.meta, color: color.muted },
 	note: { marginBlockStart: space.xl },
 })
 
-const hrefFor = ({ kind, id }: ChangeValue) => `#/${kind}/${encodeURIComponent(id)}`
+/** Where to see what was changed. A picture has no page of its own. */
+const hrefFor = ({ kind, id }: ChangeValue) =>
+	kind === "picture" ? null : kind === "kid" ? "#/kids" : `#/${kind}/${encodeURIComponent(id)}`
+const BADGES = { lesson: null, unit: "Unit", level: "Level", kid: "Child", picture: "Picture" }
 
 export const ChangesPageNoDeps = Html.component({
 	name: "ChangesPage",
@@ -204,7 +208,7 @@ export const ChangesPageNoDeps = Html.component({
 		return sx(h.div, undefined, ps.page).children(
 			PageHeader(h, {
 				title: "Changes",
-				description: `What was changed for ${kid.name}, newest first. The course itself never changes, so you can put any lesson back as it was.`,
+				description: `What was changed for ${kid.name}, newest first. The course itself never changes, so you can put any lesson back as it was. Undo also puts back notes, what they like, their level and pictures, for 30 days.`,
 				actions:
 					changes !== null && changes.length > 0
 						? Button(h, {})
@@ -238,9 +242,11 @@ export const ChangesPageNoDeps = Html.component({
 									.key(`${change.at}:${i}`)
 									.children(
 										sx(h.div, undefined, styles.words).children(
-											sx(h.a, undefined, styles.title)
-												.attr("href", hrefFor(change))
-												.children(change.title),
+											hrefFor(change) === null
+												? sx(h.span, undefined, styles.name).children(change.title)
+												: sx(h.a, undefined, styles.title)
+														.attr("href", hrefFor(change) ?? "")
+														.children(change.title),
 											sx(h.span, undefined, styles.what).children(change.summary),
 											sx(h.span, undefined, styles.meta).children(
 												[
@@ -254,8 +260,8 @@ export const ChangesPageNoDeps = Html.component({
 													.join(" · "),
 											),
 										),
-										change.kind !== "lesson" &&
-											Badge(h, {}).children(change.kind === "unit" ? "Unit" : "Level"),
+										BADGES[change.kind] !== null &&
+											Badge(h, {}).children(BADGES[change.kind] ?? ""),
 										change.stands &&
 											change.kind === "lesson" &&
 											Button(h, { size: "sm", emphasis: "ghost" })

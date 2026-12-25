@@ -530,7 +530,7 @@ describe("an agent", () => {
 		)
 		expect((await add({ svg: bomb.replace("<path", '<path id="a0"') })).text).toContain("too much")
 		expect((await add({ svg })).failed).toBe(false)
-		// another of that name takes the first away for good, so it has to be meant
+		// another of that name shows in every lesson, so it has to be meant
 		expect((await add({ svg, label: "Cat" })).text).toContain("already has a picture")
 		expect((await add({ svg, replace: true })).failed).toBe(false)
 		const served = await ask("/api/pictures/rex")
@@ -546,7 +546,9 @@ describe("an agent", () => {
 				{ type: "done", say: "Bye!" },
 			],
 		})
-		expect((await tool("remove_picture", { name: "rex" })).text).toContain("still shows it")
+		expect((await tool("remove_picture", { name: "rex" })).text).toContain(
+			"still shows the picture",
+		)
 		await tool("undo")
 		expect((await tool("remove_picture", { name: "my:rex" })).failed).toBe(false)
 		expect((await ask("/api/pictures/rex")).status).toBe(404)
@@ -574,7 +576,7 @@ describe("an agent", () => {
 	})
 
 	test("prints the family's own picture, and keeps it while a page shows it", async () => {
-		const { json, ask, tool } = await withAgent()
+		const { json, ask, tool, wait } = await withAgent()
 		const { id } = (await json("/api/kids", "POST", mia)).kids[0]
 		const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 9 9"><circle cx="4" cy="4" r="3"/></svg>`
 		await tool("add_picture", { name: "rex", label: "Rex", svg })
@@ -587,11 +589,22 @@ describe("an agent", () => {
 		]
 		expect((await tool("set_worksheets", { id: LESSON.id, pages })).failed).toBe(false)
 		expect((await ask(`/api/kids/${id}/pages/${LESSON.id}.pdf`)).status).toBe(200)
-		expect((await tool("remove_picture", { name: "rex" })).text).toContain("still shows it")
+		expect((await tool("remove_picture", { name: "rex" })).text).toContain(
+			"still shows the picture",
+		)
 		expect((await tool("get_lesson", { id: LESSON.id })).text).toContain("coursePages")
-		// a page that shows a picture taken away since says so
+		// undo brings back the picture, then the page that shows it
 		await tool("revert", { id: LESSON.id })
 		await tool("remove_picture", { name: "rex" })
+		await tool("undo")
+		await tool("undo")
+		expect((await ask(`/api/kids/${id}/pages/${LESSON.id}.pdf`)).status).toBe(200)
+		// a page whose picture went too long ago to come back says so
+		await tool("revert", { id: LESSON.id })
+		await tool("remove_picture", { name: "rex" })
+		wait(31 * 24 * 3_600_000)
+		await tool("update_kid", { interests: ["boats"] })
+		await tool("undo")
 		await tool("undo")
 		const lost = await ask(`/api/kids/${id}/pages/${LESSON.id}.pdf`)
 		expect([lost.status, await lost.text()]).toEqual([
@@ -668,11 +681,85 @@ describe("an agent", () => {
 		const half = await tool("update_kid", { interests: ["boats"], subjects: { math: "k1" } })
 		expect(half.failed).toBe(true)
 		expect((await json("/api/family")).kids[0].interests).toEqual(["trains"])
-		// what was there is said, because undo doesn't reach it
+		// what was there is said, as well as kept for undo
 		await tool("update_kid", { notes: "Loves birthday cake. Reads best before lunch." })
 		expect((await tool("update_kid", { notes: "Reads in 3/4 time." })).text).toContain(
 			"notes: Loves birthday cake.",
 		)
+	})
+
+	test("undo puts back a child's notes, level and grades, and pictures, each in its turn", async () => {
+		const { json, ask, tool, wait } = await withAgent()
+		const { id } = (await json("/api/kids", "POST", mia)).kids[0]
+		const kid = async () => (await json("/api/family")).kids[0]
+		const math = async () =>
+			(await json(`/api/kids/${id}/state`)).settings?.setup?.subjects?.math ?? null
+		const undo = async () => (await tool("undo")).text
+		await tool("update_kid", { notes: "Hates loud noise." })
+		await tool("update_kid", { notes: "Tires fast.", level: "g2", subjects: { math: "g3" } })
+		// what the parent changes is remembered too, so undo never writes over it unseen
+		await ask(`/api/kids/${id}`, "PATCH", { name: "Mia", level: "g2", notes: "Mine." })
+		// saying again what is there is no change
+		await ask(`/api/kids/${id}`, "PATCH", { name: "Mia", level: "g2", notes: "Mine." })
+		const svg = (r: number) =>
+			`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 9 9"><circle r="${r}"/></svg>`
+		const add = (r: number, more = {}) =>
+			tool("add_picture", { name: "rex", label: "Rex", svg: svg(r), ...more })
+		const shown = async () => {
+			const answer = await ask("/api/pictures/rex")
+			return answer.status === 200 ? answer.text() : null
+		}
+		await add(1)
+		await add(2, { replace: true })
+		await tool("remove_picture", { name: "rex" })
+
+		const listed = await json(`/api/kids/${id}/changes`)
+		expect(listed.map((each: { title: string; summary: string }) => each.summary)).toEqual([
+			'Took away the picture "rex"',
+			'Replaced the picture "rex"',
+			'Added the picture "rex"',
+			"Changed the notes",
+			"Changed the level from Pre-K 4 to Grade 2, the notes, a subject's grade",
+			"Changed the notes",
+		])
+		expect(listed.some((each: { stands: boolean }) => each.stands)).toBe(false)
+
+		expect(await undo()).toContain("Undid: Took away the picture")
+		expect(await shown()).toBe(svg(2))
+		await undo()
+		expect(await shown()).toBe(svg(1))
+		await undo()
+		expect(await shown()).toBeNull()
+		await undo()
+		expect(await kid()).toMatchObject({ notes: "Tires fast.", level: "g2" })
+		expect(await math()).toBe("g3")
+		await undo()
+		expect(await kid()).toMatchObject({ notes: "Hates loud noise.", level: "k2" })
+		expect(await math()).toBeNull()
+		// what was replaced long ago is let go at the next change
+		wait(31 * 24 * 3_600_000)
+		await tool("update_kid", { interests: ["boats"] })
+		await undo()
+		expect(await undo()).toContain("nothing to undo")
+	})
+
+	test("undo doesn't take away a picture another child's lesson shows", async () => {
+		const { json, tool } = await withAgent()
+		await json("/api/kids", "POST", mia)
+		await json("/api/kids", "POST", leo)
+		const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 9 9"><circle r="3"/></svg>`
+		await tool("add_picture", { name: "rex", label: "Rex", svg })
+		const pages = [
+			{
+				kind: "questions",
+				title: "Rex",
+				items: [{ type: "problem", text: "How many legs?", show: { picture: "my:rex" } }],
+			},
+		]
+		await tool("set_worksheets", { kid: "Leo", id: LESSON.id, pages })
+		expect((await tool("undo", { kid: "Mia" })).text).toContain("Leo's lesson")
+		await tool("undo", { kid: "Leo" })
+		expect((await tool("undo", { kid: "Mia" })).text).toContain('Undid: Added the picture "rex"')
 	})
 
 	test("can't keep a birthdate or a last name, and is told to leave them out", async () => {

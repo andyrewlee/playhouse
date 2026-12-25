@@ -479,6 +479,13 @@ export const showVersion = Effect.gen(function* () {
 	if (latest.moved) yield* reload
 })
 
+/** Everything an undo may have put back: the course, and the kid's level, notes and grades too. */
+export const showUndone = Effect.gen(function* () {
+	mayBeOld = true
+	yield* catchUp
+	yield* showLatest
+})
+
 export const disconnectAgent = (agent: string) =>
 	Effect.gen(function* () {
 		const client = yield* FamilyClient

@@ -82,6 +82,8 @@ export const familyFetch = (sql: Sql, files: FamilyFiles, source: Source) =>
 		// the person is the object's own name, so any call may say it
 		const storeFor = (person: string) => makeFamilyStore(sql, person, source)
 		const store = storeFor("")
+		// an object starts again each time the family comes back, so this needs no clock of its own
+		store.forgetOld()
 		const parts = { ...files, store, now: source.now }
 		const deskFor = (caller: Caller) => openDesk(parts, caller)
 		const parent = (appUrl = "") => deskFor({ by: null, mayWrite: true, appUrl })

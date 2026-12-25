@@ -6,12 +6,7 @@ import {
 } from "@playhouse/curriculum"
 import { LEVEL_NAMES, LEVELS } from "@playhouse/family/api"
 import type { Family, Level } from "@playhouse/family/api"
-import {
-	FamilySession,
-	familyPicturesIn,
-	NotSaved,
-	PICTURE_PREFIX,
-} from "@playhouse/family/session"
+import { FamilySession, NotSaved, PICTURE_PREFIX } from "@playhouse/family/session"
 import {
 	daysOffFor,
 	markFor,
@@ -178,23 +173,23 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 					if (!SUBJECT_LEVELS.includes(asked))
 						throw new NotSaved("A subject's grade is Kindergarten or higher.")
 			}
-			store.updateKid(kid.id, {
-				level,
-				...(change.interests === undefined ? {} : { interests: change.interests }),
-				...(change.notes === undefined ? {} : { notes: change.notes }),
-			})
-			if (change.subjects) {
-				// Kept where the app's own Settings page keeps it, with the rest of the kid's settings.
-				const settings = (store.state(kid.id)["settings"] ?? {}) as {
-					setup?: { starts?: unknown; subjects?: object }
-				}
-				const subjects = subjectLevelsOf(level, { ...settings.setup?.subjects, ...given })
-				store.putState(kid.id, "settings", {
-					...settings,
-					setup: { done: true, starts: {}, ...settings.setup, subjects },
-				})
-			}
-			// undo doesn't reach these, so what was there is said, to be put back if the parent wants it
+			const settings = store.state(kid.id)["settings"] as
+				| { setup?: { subjects?: object } }
+				| undefined
+			store.updateKid(
+				kid.id,
+				{
+					level,
+					...(change.interests === undefined ? {} : { interests: change.interests }),
+					...(change.notes === undefined ? {} : { notes: change.notes }),
+					...(change.subjects
+						? {
+								subjects: { ...subjectLevelsOf(level, { ...settings?.setup?.subjects, ...given }) },
+							}
+						: {}),
+				},
+				caller.by,
+			)
 			const was = [
 				change.level !== undefined && level !== kid.level && `level: ${LEVEL_NAMES[kid.level]}`,
 				change.interests !== undefined &&
@@ -203,7 +198,7 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 				change.notes !== undefined && kid.notes !== "" && `notes: ${kid.notes}`,
 			].filter((each) => each !== false)
 			if (was.length > 0)
-				return `Saved for ${kid.name}. Before, to put back if the parent wants it:\n- ${was.join("\n- ")}`
+				return `Saved for ${kid.name}. undo puts back what was there before:\n- ${was.join("\n- ")}`
 			return `Saved for ${kid.name}.`
 		},
 		progress: async (asked) => {
@@ -247,30 +242,17 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 			const had = store.pictures().find((each) => each.name === name)
 			if (had !== undefined && given.replace !== true)
 				throw new NotSaved(
-					`Not saved: the family already has a picture "${name}" (${had.label}). Choose another name, or pass replace: true if the parent wants the old one gone for good.`,
+					`Not saved: the family already has a picture "${name}" (${had.label}). Choose another name, or pass replace: true if the parent wants this one in its place.`,
 				)
-			store.putPicture(name, picture)
+			store.putPicture(name, picture, caller.by)
 			return `Saved. Use it in a screen, a moving game or a questions page as "${PICTURE_PREFIX}${name}".`
 		},
 		removePicture: (given) => {
 			mustWrite()
 			const name = given.trim().toLowerCase().replace(/^my:/u, "")
 			if (!pictureNames().has(name)) throw new NotSaved(`There is no family picture "${name}".`)
-			for (const kid of store.family().kids) {
-				const edits = store.edits(kid.id)
-				const used = Object.entries(edits.lessons).find(([, edit]) =>
-					familyPicturesIn(edit).includes(name),
-				)
-				if (used !== undefined)
-					throw new NotSaved(`${kid.name}'s lesson ${used[0]} still shows it. Change that first.`)
-				const unit = Object.entries(edits.units).find(([, edit]) =>
-					familyPicturesIn(edit).includes(name),
-				)
-				if (unit !== undefined)
-					throw new NotSaved(`${kid.name}'s unit ${unit[0]} still shows it. Change that first.`)
-			}
-			store.removePicture(name)
-			return `Removed ${PICTURE_PREFIX}${name}.`
+			store.removePicture(name, caller.by)
+			return `Removed ${PICTURE_PREFIX}${name}. undo brings it back.`
 		},
 		session: async (asked, ids, access) => {
 			if (access === "write") mustWrite()

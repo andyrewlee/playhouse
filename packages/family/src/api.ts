@@ -127,7 +127,8 @@ export type Family = typeof Family.Type
 
 export const Change = Schema.Struct({
 	at: Schema.String,
-	kind: Schema.Literals(["lesson", "unit", "level"]),
+	/** A part of the course, what is kept about the kid, or one of the family's pictures. */
+	kind: Schema.Literals(["lesson", "unit", "level", "kid", "picture"]),
 	id: Schema.String,
 	title: Schema.String,
 	summary: Schema.String,

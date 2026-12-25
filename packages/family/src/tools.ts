@@ -428,7 +428,7 @@ const Revert = Tool.make("revert", {
 
 const Undo = Tool.make("undo", {
 	description:
-		"Undo the kid's last saved change, whoever made it. It takes back one change at a time: when one request was saved as several, call it once for each. The answer says which change came before. It doesn't reach update_kid, set_days_off, mark_done or pictures.",
+		"Undo the kid's last saved change, whoever made it. It takes back one change at a time: when one request was saved as several, call it once for each. The answer says which change came before. It reaches lessons, units, levels, update_kid and the family's pictures (a picture comes back, or goes, for every kid; what update_kid or a picture replaced can be put back for 30 days). It doesn't reach set_days_off or mark_done: take those back with their own remove: true.",
 	parameters: Schema.Struct({ kid }),
 	success: text,
 	failure: Problem,
@@ -442,7 +442,7 @@ const ListKids = Tool.make("list_kids", {
 }).annotate(Tool.Readonly, true)
 
 const UpdateKid = Tool.make("update_kid", {
-	description: `Keep what the parent tells you about a kid, so every later session knows it: what they like, notes on how they learn, the level they are on, or a grade for one subject when they are ahead or behind in it (subjects: math, english, or world for science and history; from Kindergarten up). A subject given the kid's own level goes back to it. Give only what changed. Interests and notes replace what is there, so read them in list_kids first and keep the parent's own words. undo doesn't reach these: the answer says what was there before. ${KEEP_OUT}`,
+	description: `Keep what the parent tells you about a kid, so every later session knows it: what they like, notes on how they learn, the level they are on, or a grade for one subject when they are ahead or behind in it (subjects: math, english, or world for science and history; from Kindergarten up). A subject given the kid's own level goes back to it. Give only what changed. Interests and notes replace what is there, so read them in list_kids first and keep the parent's own words. undo puts back what was there, and the answer says what that was. ${KEEP_OUT}`,
 	parameters: Schema.Struct({
 		kid,
 		level: opt(levelId),
@@ -543,7 +543,7 @@ const GetTeachingGuide = Tool.make("get_teaching_guide", {
 
 const AddPicture = Tool.make("add_picture", {
 	description:
-		'Keep one of the family\'s own pictures, to use as "my:<name>" wherever a picture key goes in screens, moving games and "questions" worksheets (which print SVG, PNG and JPEG, not WebP). Give an SVG as text, or a PNG, JPEG or WebP as base64. At most 256 KB, and 2048 dots each way. A drawing, a pet or a thing, never a photo of a child; no last name or birthdate in it either. A name already used is refused, unless replace is true: then the old picture is gone for good, in the lessons of every kid.',
+		'Keep one of the family\'s own pictures, to use as "my:<name>" wherever a picture key goes in screens, moving games and "questions" worksheets (which print SVG, PNG and JPEG, not WebP). Give an SVG as text, or a PNG, JPEG or WebP as base64. At most 256 KB, and 2048 dots each way. A drawing, a pet or a thing, never a photo of a child; no last name or birthdate in it either. A name already used is refused, unless replace is true: then the new picture shows in the lessons of every kid, and undo brings the old one back.',
 	parameters: Schema.Struct({
 		name: Schema.String.annotate({
 			description: 'Lowercase letters, numbers and dashes, such as "rex" or "our-cat".',
@@ -568,7 +568,7 @@ const AddPicture = Tool.make("add_picture", {
 
 const RemovePicture = Tool.make("remove_picture", {
 	description:
-		"Take away one of the family's own pictures, for good: undo doesn't bring it back. Refused while a lesson still shows it.",
+		"Take away one of the family's own pictures. undo brings it back, for 30 days. Refused while a lesson still shows it.",
 	parameters: Schema.Struct({ name: Schema.String }),
 	success: text,
 	failure: Problem,
