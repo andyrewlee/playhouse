@@ -21,7 +21,9 @@ const SHAPES: ReadonlySet<string> = new Set(SHAPE_NAMES)
 const isPaint = (c: string): c is Paint => c in PALETTE
 
 /** The word for a visual or step, for answer keys: its name, picture word, arrow or shape. */
-export function visualWord(v: Visual & { arrow?: Direction; name?: string }): string {
+export function visualWord(
+	v: Omit<Visual, "text"> & { text?: string | undefined; arrow?: Direction; name?: string },
+): string {
 	if (v.name) return v.name
 	if (v.arrow) return v.arrow
 	if (v.picture)

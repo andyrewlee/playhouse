@@ -1409,7 +1409,7 @@ VISUAL_FIELDS = {
 }
 VISUAL_FIELDS = {k: set(v.split()) for k, v in VISUAL_FIELDS.items()}
 FIGURE_PARTS = {"rect", "circle", "poly", "line", "text"}
-FIGURE_FIELDS = FIGURE_PARTS | {"at", "fill", "stroke", "width", "dash", "arrow", "size", "bold", "align"}
+FIGURE_FIELDS = FIGURE_PARTS | {"at", "fill", "stroke", "color", "width", "dash", "arrow", "size", "bold", "align"}
 ITEM_FIELDS = {
     "problem": "text answer big lines box_width space work visual",
     "write": "text lines visual",

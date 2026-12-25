@@ -6,11 +6,11 @@ Your child will solve a real problem, keeping a paper note dry in the rain, by c
 
 ## Understand it first
 
-When you have a problem to solve, it's worth asking, "Is there an animal or a plant that already has this problem?" Ducks sit in water all day and stay dry. Burs hang on to a dog's fur without glue. Living things have been at it for a very long time, and their parts are full of ideas we can borrow. Grown-ups call this **biomimicry**, which just means "copying life."
+When you have a problem to solve, it's worth asking, "Is there an animal or a plant that already has this problem?" Ducks sit in water all day and stay dry. Burs hang on to a dog's fur without glue. Living things have done this for ages, and their parts are full of ideas we can borrow. Grown-ups call this **biomimicry**, which just means "copying life."
 
 You don't copy the whole animal. You copy the *one thing about the part* that does the job. A plane has wings, as birds do, but it doesn't lay eggs. So the useful question is, "What is it about this part that works?"
 
-Take today's duck. Two things keep its feathers dry. First, tiny hooks zip the parts of a feather together into a tight sheet, and a duck spreads oil from near its tail over its feathers, which helps keep them in good shape and helps water slide off. Second, the feathers overlap like roof tiles, each one lying over the one below, so that a drop runs from feather to feather and never finds a gap.
+Take today's duck. Two things keep its feathers dry. First, tiny hooks zip the parts of a feather together into a tight sheet, and a duck spreads oil from near its tail over its feathers, which helps keep them in good shape and helps water slide off. Second, the feathers overlap like roof tiles, each one lying over the one below, so a drop runs from feather to feather and never finds a gap.
 
 Your child will copy both ideas with paper and crayon wax. Wax, like oil, doesn't mix with water, so water beads up on it and rolls away.
 
@@ -22,10 +22,10 @@ About 6 minutes.
 
 - 8 strips of plain paper about as long and wide as your hand. Paper cut from a brown bag works best.
 - Wax crayons (a light color shows drops well), or a white candle, unlit.
-- A cup of water and a spoon, and a bowl of water for Day 2.
+- A cup of water, a spoon and a bowl.
 - 2 paper towels, a tray or baking sheet, and tape.
 - A book to prop one end of the tray on.
-- A bird's feather if you can find one to look at. Look, and wash hands after touching it.
+- A bird's feather, if you can find one. Wash hands after touching it.
 - Try it first: rub crayon on a scrap *hard*, until it shines, and drip water on it. The drop should sit up like a bead. If it soaks in, press harder.
 
 ## Questions to ask
@@ -68,7 +68,7 @@ About 6 minutes.
 
 **Say:** "You're the duck now. Where could the rain sneak in?"
 
-**Your child:** Often starts at the top, so that the lower row covers the upper one and water runs underneath. Let it leak. "Where did it get in? Look at your fingers again. Which one is on top?"
+**Your child:** Often starts at the top, so the lower row covers the upper one and water runs underneath. Let it leak. "Where did it get in? Look at your fingers again. Which one is on top?"
 
 ### Step 5. Record: we copied this (3 min)
 
