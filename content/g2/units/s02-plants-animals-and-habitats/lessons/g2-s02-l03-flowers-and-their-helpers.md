@@ -23,7 +23,7 @@ About 10 minutes.
 - Two small cups and two sheets of colored paper to make big flowers around them. Cut petals and tape them to the rims.
 - About a teaspoon each of two dry powders in different colors, such as cocoa and cornmeal or flour. Choose ones nobody in your home is allergic to. Don't let anybody breathe them in.
 - A loop of sticky tape (sticky side out) stood up in the middle of each cup, for the sticky top.
-- 6 small treats or beads to put at the bottom of the cups, for nectar.
+- 6 small wrapped treats or beads to put at the bottom of the cups, for nectar. Wrapped, because raw flour isn't safe to eat.
 - A pair of fuzzy gloves, or a cotton ball taped to a finger, for the bee.
 - If you can get one, a real flower with big parts, such as a lily, tulip or alstroemeria. A supermarket bunch is fine. **Lilies are very poisonous to cats**, so choose another flower if you have one.
 - Newspaper for the table.

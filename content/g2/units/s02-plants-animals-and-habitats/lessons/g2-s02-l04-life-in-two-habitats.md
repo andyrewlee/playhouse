@@ -174,7 +174,7 @@ Put away the circles and the reading. In problem 4 the trick is in the word *kin
 
 **You need:** 16 slips of paper, two sheets marked *rain forest* and *desert*
 
-Write 12 living things or features on slips, six for each habitat: *banana slug, moss, fern, big damp leaves, a tree on a log, slimy skin* and *saguaro, elf owl, woodpecker, skin that folds, long roots for water, sleeps all day*. Write *storm* on the other four. Each player owns one habitat and is dealt 4 slips. On your turn, put a slip into your habitat if it fits, and draw a new one. If it doesn't fit, either trade it with the other player for a slip you can't see, or throw it away. A *storm* sends one slip from the other player's habitat back to the pile, unless they can say how that living thing gets through bad weather. First to 5 in a habitat wins.
+Write 12 living things or features on slips, six for each habitat: *banana slug, moss, fern, big damp leaves, a tree on a log, slimy skin* and *saguaro, elf owl, woodpecker, skin that folds, long roots for water, sleeps all day*. Write *storm* on the other four. Each player owns one habitat and is dealt 4 slips. On your turn, put a slip into your habitat if it fits, and draw a new one. If it doesn't fit, either trade it with the other player for a slip you can't see, or put it at the bottom of the pile and draw a new one. A *storm* sends one slip from the other player's habitat back to the pile, unless they can say how that living thing gets through bad weather. First to 5 in a habitat wins.
 
 ### Midnight Visitor (10 min)
 

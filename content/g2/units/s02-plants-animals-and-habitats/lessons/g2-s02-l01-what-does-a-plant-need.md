@@ -178,7 +178,7 @@ Put the diary away. Give your child a minute with problem 4 before you say anyth
 
 **You need:** 20 slips of paper (8 *sun*, 8 *rain*, 4 *cloudy week*), a pencil
 
-Each player draws a seed at the bottom of a page. On your turn, draw a slip and keep it, face up. Trade in one sun and one rain together to draw one more leaf. If you're holding more than four slips, you must put two back. A *cloudy week* card makes you choose: lose all your sun, or lose one leaf. First to five leaves wins. Two suns are no use without rain, so watch what you keep.
+Each player draws a seed at the bottom of a page. On your turn, draw a slip and keep it, face up. Trade in one sun and one rain together to draw one more leaf. If you're holding more than four slips, you must put two back. A *cloudy week* card makes you choose: lose all your sun, or lose one leaf. When the pile runs out, shuffle the used slips and go on. First to five leaves wins. Two suns are no use without rain, so watch what you keep.
 
 ### Leaf Mask (5 min)
 
