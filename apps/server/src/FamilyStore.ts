@@ -18,6 +18,11 @@ import type { Bind, Sql } from "./Sql.ts"
 
 /** The most of each a family may keep: far past real use, and it bounds what a loop can write. */
 const MOST = { kids: 12, pictures: 200, agents: 50, history: 500, attempts: 20_000 } as const
+/**
+ * The most letters of each for one kid. A browser keeps 5 million in all, and a kid's own version has
+ * to fit there with their work, so lessons open offline.
+ */
+const MOST_LETTERS = { edits: 3_000_000, history: 10_000_000, attempts: 12_000_000 } as const
 
 interface KidRow {
 	readonly id: string
@@ -160,6 +165,22 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 			before: row.before === null ? null : (JSON.parse(row.before) as OwnerEdit),
 		}))
 
+	/** Lets the oldest of a kid's rows go, once the newer ones are more than `most` letters. */
+	const keepNewest = (
+		kid: string,
+		[table, column, order]:
+			| readonly ["history", "before", "n"]
+			| readonly ["attempts", "row", "at"],
+		most: number,
+	) =>
+		sql.run(
+			`DELETE FROM ${table} WHERE rowid IN (SELECT id FROM (
+				SELECT rowid AS id, sum(length(${column})) OVER (ORDER BY ${order} DESC, rowid DESC) AS letters
+				FROM ${table} WHERE kid = ?1) WHERE letters > ?2)`,
+			kid,
+			most,
+		)
+
 	/** One kid's version of the course, as a session reads and writes it. */
 	const editStore = (kid: string): EditStore => ({
 		read: () => edits(kid),
@@ -168,6 +189,14 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 				// they may have been removed while a change was being checked
 				kidOf(kid)
 				put(kid, kind, id, next)
+				const size = (edit: OwnerEdit | null) => (edit === null ? 0 : JSON.stringify(edit).length)
+				if (
+					size(next) > size(entry.before) &&
+					count("SELECT sum(length(edit)) AS n FROM edits WHERE kid = ?", kid) > MOST_LETTERS.edits
+				)
+					throw new NotSaved(
+						"Not saved: this child's own version is as big as a browser can keep. Put back lessons they have finished with revert, then try again.",
+					)
 				sql.run(
 					"INSERT INTO history (kid, at, kind, id, summary, by_agent, before) VALUES (?, ?, ?, ?, ?, ?, ?)",
 					kid,
@@ -184,6 +213,7 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 					kid,
 					MOST.history,
 				)
+				keepNewest(kid, ["history", "before", "n"], MOST_LETTERS.history)
 			}),
 		recent: (most) => recent(kid, most),
 		undo: () =>
@@ -416,6 +446,7 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 						kid,
 						MOST.attempts,
 					)
+					keepNewest(kid, ["attempts", "row", "at"], MOST_LETTERS.attempts)
 				})
 				return
 			}

@@ -98,6 +98,65 @@ describe("a family", () => {
 		expect((await ask(PROVE_PATH, "POST", { digest: "waiting" })).status).toBe(403)
 	})
 
+	test("an agent can't fill the family's room, or hand it pages that take for ever", async () => {
+		const { json, ask, tool } = await withAgent()
+		const { id } = (await json("/api/kids", "POST", mia)).kids[0]
+		const lessons = course.levels.flatMap((l) => l.units.flatMap((u) => u.lessons)).slice(0, 8)
+		const big = (lesson: string, letter = "a") =>
+			tool("set_lesson_section", {
+				id: lesson,
+				heading: "Hands-on",
+				markdown: letter.repeat(450_000),
+			})
+		const saved = []
+		for (const { id: lesson } of lessons) saved.push(await big(lesson))
+		expect(saved.map((each) => each.failed)).toEqual([...Array<boolean>(6).fill(false), true, true])
+		expect(saved.at(-1)!.text).toContain("as big as a browser can keep")
+		expect((await json("/api/family")).kids[0].changes).toBe(6)
+		// what is there can be put back, and then there is room again
+		expect((await tool("revert", { id: lessons[0]!.id })).failed).toBe(false)
+		expect((await big(lessons[6]!.id)).failed).toBe(false)
+
+		const page = (text: string, more = 1) => ({
+			id: LESSON.id,
+			pages: [
+				{
+					kind: "questions",
+					title: "Q",
+					items: Array.from({ length: more }, () => ({ type: "problem", text })),
+				},
+			],
+		})
+		expect((await tool("set_worksheets", page("a".repeat(201)))).text).toContain("Put spaces")
+		expect((await tool("set_worksheets", page("How many? ".repeat(400), 30))).text).toContain(
+			"too much for",
+		)
+		const long = "a ".repeat(200)
+		for (const [name, given] of [
+			["edit_lesson", { id: LESSON.id, title: long }],
+			["edit_lesson", { id: LESSON.id, title: "Hi", note: "a ".repeat(400) }],
+			["set_lesson_section", { id: LESSON.id, heading: long, markdown: "Hi" }],
+			["edit_unit", { unit: "k2-u01", theme: long }],
+		] as const)
+			expect((await tool(name, given)).text).toContain("letters or fewer")
+		const many = { id: LESSON.id, screens: Array<object>(101).fill({}) }
+		expect((await tool("set_lesson_screens", many)).text).toContain("At most 100 screens")
+
+		// of a flood of answers, the newest stay
+		const state = `/api/kids/${id}/state`
+		const value = Array.from({ length: 1300 }, (_, i) => ({
+			attempt_id: `a${i}`,
+			skill_id: LESSON.id,
+			timestamp: new Date(Date.UTC(2026, 0, 1) + i * 1000).toISOString(),
+			asked: "a".repeat(9800),
+		}))
+		await ask(`${state}/attempts`, "PUT", { value })
+		const { attempts } = await json(state)
+		expect(attempts.length).toBeGreaterThan(1100)
+		expect(attempts.length).toBeLessThan(1250)
+		expect(attempts.at(-1).attempt_id).toBe("a1299")
+	})
+
 	test("once deleted, no sign-in from before brings it back, and a new one starts empty", async () => {
 		const { json, ask, wait, now, left } = await family()
 		const { id } = (await json("/api/kids", "POST", mia)).kids[0]
@@ -321,10 +380,18 @@ describe("an agent", () => {
 		expect((await add({ svg, base64: "AAAA" })).failed).toBe(true)
 		expect((await add({ name: "../rex", svg })).failed).toBe(true)
 		expect((await add({ svg: svg.replace("M0", "M".repeat(300_000)) })).text).toContain("KB")
+		const twice = (i: number) => `<g id="a${i + 1}"><use href="#a${i}"/><use href="#a${i}"/></g>`
+		const bomb = svg.replace(
+			"</svg>",
+			`${Array.from({ length: 30 }, (_, i) => twice(i)).join("")}</svg>`,
+		)
+		expect((await add({ svg: bomb.replace("<path", '<path id="a0"') })).text).toContain("too much")
 		expect((await add({ svg })).failed).toBe(false)
 		const served = await ask("/api/pictures/rex")
 		expect(await served.text()).toBe(svg)
 		expect(served.headers.get("content-type")).toContain("image/svg+xml")
+		// opened by itself, with a script in it, it runs none
+		expect(served.headers.get("content-security-policy")).toMatch(/default-src 'none'.*sandbox/)
 		expect(served.headers.get("content-security-policy")).toContain("sandbox")
 		await tool("set_lesson_screens", {
 			id: LESSON.id,

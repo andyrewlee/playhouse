@@ -91,6 +91,24 @@ const PARENT_WORDING = new Map(
 	]),
 )
 
+/** The longest a name (a title, a heading) and a note may be: they are shown on one line, and printed. */
+const LONGEST = { name: 200, note: 500 } as const
+const notTooLong = (what: string, words: string, most: number): string => {
+	if (words.length > most)
+		throw new NotSaved(`Keep the ${what} to ${most} letters or fewer: that is ${words.length}.`)
+	return words
+}
+
+/** The most screens in one lesson. */
+const MOST_SCREENS = 100
+
+/** What a set of pages may hold before it is drawn. The course's longest is under a tenth of this. */
+const PAGES_MOST = { letters: 100_000, word: 200 } as const
+const holdsLongWord = (value: unknown): boolean =>
+	typeof value === "string"
+		? value.split(/\s/u).some((word) => word.length > PAGES_MOST.word)
+		: value !== null && typeof value === "object" && Object.values(value).some(holdsLongWord)
+
 /** A failed request: nothing was saved, and the message says why. */
 export class NotSaved extends Error {}
 
@@ -325,7 +343,9 @@ export class FamilySession {
 		const course = applyFamily(this.course, edits)
 		const inLevel = options.level?.trim() ? this.level(options.level).id : undefined
 		const inUnit = options.unit?.trim() ? this.unit(options.unit).id : undefined
-		const words = (options.search ?? "").toLowerCase().split(/\s+/).filter(Boolean)
+		const words = [
+			...new Set((options.search ?? "").slice(0, 200).toLowerCase().split(/\s+/).filter(Boolean)),
+		]
 		const out: object[] = []
 		for (const level of course.levels) {
 			if (inLevel !== undefined && level.id !== inLevel) continue
@@ -530,7 +550,7 @@ export class FamilySession {
 			if (v === undefined) continue
 			if (!v.trim())
 				throw new NotSaved(`${key} can't be empty. To go back to the course's ${key}, use revert.`)
-			next[key] = v.trim()
+			next[key] = key === "title" ? notTooLong(key, v.trim(), LONGEST.name) : v.trim()
 		}
 		if (fields.durationMin !== undefined) {
 			if (
@@ -566,6 +586,10 @@ export class FamilySession {
 		if (screens.length === 0)
 			throw new NotSaved(
 				"A lesson needs at least one screen. To go back to the course's screens, use revert.",
+			)
+		if (screens.length > MOST_SCREENS)
+			throw new NotSaved(
+				`At most ${MOST_SCREENS} screens for one lesson: a child has had enough by then.`,
 			)
 		const decoded: Screen[] = []
 		const errors: string[] = []
@@ -809,7 +833,7 @@ export class FamilySession {
 			if (v === undefined) continue
 			if (!v.trim())
 				throw new NotSaved(`${key} can't be empty. To go back to the course's ${key}, use revert.`)
-			next[key] = v.trim()
+			next[key] = notTooLong(key, v.trim(), LONGEST.name)
 		}
 		if (Object.keys(next).length === 0)
 			throw new NotSaved("Nothing to change: give title or theme.")
@@ -1032,6 +1056,14 @@ export class FamilySession {
 		)
 		const missing = this.missingPictures(decoded)
 		if (missing.length) throw new NotSaved(`Not saved: ${missing.join("; ")}`)
+		if (JSON.stringify(decoded).length > PAGES_MOST.letters)
+			throw new NotSaved(
+				"Not saved: that is too much for one lesson's pages. Make fewer, or shorter ones.",
+			)
+		if (holdsLongWord(decoded))
+			throw new NotSaved(
+				`Not saved: a word on a page is over ${PAGES_MOST.word} letters long. Put spaces in it.`,
+			)
 		try {
 			await this.options.draw(level as CourseLesson["level"], id, decoded)
 		} catch (e) {
@@ -1107,6 +1139,8 @@ export class FamilySession {
 	}
 
 	private save(next: OwnerEdit | null, entry: Omit<HistoryEntry, "at" | "by">): void {
+		if (next?.note !== undefined && next.note !== entry.before?.note)
+			notTooLong("note", next.note, LONGEST.note)
 		this.options.store.save(entry.kind, entry.id, next, {
 			at: this.now().toISOString(),
 			by: this.options.by,
@@ -1162,7 +1196,7 @@ function emDashWarning(edit: object): string {
 function sectionHeading(heading: string, missing = "Give the section's heading."): string {
 	const h = heading.trim()
 	if (!h) throw new NotSaved(missing)
-	return h
+	return notTooLong("heading", h, LONGEST.name)
 }
 
 function hasKey(o: Record<string, unknown> | undefined, key: string): boolean {
