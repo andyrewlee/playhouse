@@ -17,9 +17,9 @@
     "Paper and a pencil"
   ],
   "vocabulary": [
-    {"word": "prime number", "meaning": "A whole number bigger than 1 with exactly two factors, 1 and itself. 7 is prime: only 1 × 7 makes 7."},
-    {"word": "composite number", "meaning": "A whole number with more than two factors. 8 is composite: 1 × 8 and 2 × 4 both make 8."},
-    {"word": "neither", "meaning": "Not one and not the other. The number 1 is neither prime nor composite."}
+    {"word": "prime number", "meaning": "A whole number bigger than 1 with exactly two factors, 1 and itself, like 7."},
+    {"word": "composite number", "meaning": "A whole number with more than two factors, like 8, which has 1, 2, 4 and 8."},
+    {"word": "neither", "meaning": "Not one and not the other, as the number 1 is not prime and not composite."}
   ],
   "prerequisites": ["g4-m02-l03", "g4-m02-l02"],
   "checks": [

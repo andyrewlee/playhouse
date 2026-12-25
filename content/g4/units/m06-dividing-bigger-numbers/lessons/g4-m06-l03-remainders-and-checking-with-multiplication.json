@@ -18,10 +18,10 @@
     "Paper and a pencil"
   ],
   "vocabulary": [
-    {"word": "remainder", "meaning": "What is left over when a number can't be shared into equal groups exactly. It is always less than the divisor."},
+    {"word": "remainder", "meaning": "What is left over when a number can't be shared into equal groups exactly."},
     {"word": "R", "meaning": "Short for remainder. 18 R3 means 18 with 3 left over."},
-    {"word": "check", "meaning": "Make sure an answer is right. For division: multiply the quotient by the divisor, then add the remainder. You should get the dividend."},
-    {"word": "divisor", "meaning": "The number you divide by, which is the number of equal groups or the size of each group."}
+    {"word": "check", "meaning": "Make sure you are right. Multiply the quotient by the divisor, then add the remainder."},
+    {"word": "divisor", "meaning": "The number you share by: how many equal groups, or the size of each group."}
   ],
   "prerequisites": ["g4-m06-l02"],
   "checks": [

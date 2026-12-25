@@ -16,8 +16,8 @@
     "Paper and a pencil"
   ],
   "vocabulary": [
-    {"word": "round", "meaning": "Find a nearby number that is easier to work with. 4,670 rounded to the nearest thousand is 5,000."},
-    {"word": "halfway", "meaning": "The point exactly in the middle of two numbers. Halfway between 4,000 and 5,000 is 4,500."},
+    {"word": "round", "meaning": "Find a nearby number that is easier to work with, like 5,000 for 4,670."},
+    {"word": "halfway", "meaning": "The point exactly in the middle of two numbers, like 4,500 for 4,000 and 5,000."},
     {"word": "nearest thousand", "meaning": "The number that ends in 000 that is closest to your number."}
   ],
   "prerequisites": ["g4-m03-l04", "g3-m05-l02"],

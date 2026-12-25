@@ -20,8 +20,8 @@
   ],
   "vocabulary": [
     {"word": "unknown angle", "meaning": "An angle whose measure you have to find. A letter, such as a or x, can stand for it."},
-    {"word": "equation", "meaning": "A number sentence with an equal sign, such as a + 35 = 90."},
-    {"word": "straight angle", "meaning": "An angle of 180°, whose two rays make a straight line."},
+    {"word": "equation", "meaning": "A number sentence that says two sides are the same, such as a + 35 = 90."},
+    {"word": "straight angle", "meaning": "A half turn, 180°, whose two rays make one line."},
     {"word": "full turn", "meaning": "All the way around a point: 360°."}
   ],
   "prerequisites": ["g4-m12-l05"],

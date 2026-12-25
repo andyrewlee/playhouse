@@ -20,12 +20,12 @@
     "A science book or nonfiction book"
   ],
   "vocabulary": [
-    {"word": "root", "meaning": "The main part of a word that carries its meaning. Many English roots come from old Greek or Latin words."},
+    {"word": "root", "meaning": "The main part of a word that carries its meaning, often from old Greek or Latin."},
     {"word": "affix", "meaning": "A word part added to the front of a root (a prefix) or to the end (a suffix) that changes its meaning."},
-    {"word": "Greek and Latin", "meaning": "Languages spoken long ago in Greece and Rome. English borrowed many word parts from them."},
-    {"word": "autograph", "meaning": "A person's name written by that person: auto (self) and graph (write)."},
-    {"word": "telescope", "meaning": "A tool for seeing things far away: tele (far) and scope (see)."},
-    {"word": "transport", "meaning": "To carry from one place to another: trans (across) and port (carry)."}
+    {"word": "Greek and Latin", "meaning": "Two languages of long ago that gave English many of its word parts, such as tele and port."},
+    {"word": "autograph", "meaning": "A person's name written by that person. Its two parts mean self and write."},
+    {"word": "telescope", "meaning": "A tool for seeing things far away. Its two parts mean far and see."},
+    {"word": "transport", "meaning": "To carry from one place to another. Its two parts mean across and carry."}
   ],
   "prerequisites": ["g4-l02-l01", "g4-f01-l02"],
   "checks": [

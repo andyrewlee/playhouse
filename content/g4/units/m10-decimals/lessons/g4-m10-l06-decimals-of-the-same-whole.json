@@ -22,8 +22,8 @@
   ],
   "vocabulary": [
     {"word": "the whole", "meaning": "The one thing a fraction or decimal is part of, such as 1 meter, 1 dollar or 1 pizza."},
-    {"word": "same whole", "meaning": "When two amounts are parts of wholes that are the same size, so they can be fairly compared."},
-    {"word": "meter", "meaning": "A length of 100 centimeters. A centimeter is 0.01 of a meter."}
+    {"word": "same whole", "meaning": "What two amounts must be parts of to be compared fairly, such as two pizzas of one size."},
+    {"word": "meter", "meaning": "A length of 100 centimeters, a little more than a yard."}
   ],
   "prerequisites": ["g4-m10-l05", "g4-m07-l06"],
   "checks": [

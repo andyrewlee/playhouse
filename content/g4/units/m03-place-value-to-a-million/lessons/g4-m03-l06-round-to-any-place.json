@@ -18,9 +18,9 @@
     "Paper and a pencil"
   ],
   "vocabulary": [
-    {"word": "rounding place", "meaning": "The place you are rounding to, such as the nearest hundred or the nearest ten thousand."},
+    {"word": "rounding place", "meaning": "The spot that tells how exact to be, such as the nearest hundred or ten thousand."},
     {"word": "estimate", "meaning": "A close guess that is easy to work with, often made by rounding."},
-    {"word": "about", "meaning": "A word that tells you a number has been rounded: about 48,000 people."}
+    {"word": "about", "meaning": "A word that tells you a number isn't exact, as in 48,000 for a crowd of 48,213."}
   ],
   "prerequisites": ["g4-m03-l05"],
   "checks": [

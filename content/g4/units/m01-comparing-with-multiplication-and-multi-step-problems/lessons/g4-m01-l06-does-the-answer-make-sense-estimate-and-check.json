@@ -20,8 +20,8 @@
   ],
   "vocabulary": [
     {"word": "estimate", "meaning": "A close guess made with friendly numbers, to know about what the answer should be."},
-    {"word": "round", "meaning": "Change a number to the nearest ten or hundred to make it easier to work with. 298 rounds to 300."},
-    {"word": "reasonable", "meaning": "Makes sense. A reasonable answer is close to the estimate and fits the story."},
+    {"word": "round", "meaning": "Change a number to the nearest ten or hundred, like 298 to 300, to make it easier to use."},
+    {"word": "reasonable", "meaning": "Making sense: close to the estimate, and a good fit for the story."},
     {"word": "mental math", "meaning": "Working a problem out in your head with easy numbers."}
   ],
   "prerequisites": ["g4-m01-l05", "g3-m04-l04"],

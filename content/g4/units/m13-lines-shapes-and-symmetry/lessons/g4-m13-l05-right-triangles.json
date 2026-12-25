@@ -19,9 +19,9 @@
     "A red colored pencil"
   ],
   "vocabulary": [
-    {"word": "right triangle", "meaning": "A triangle with one right angle."},
-    {"word": "acute triangle", "meaning": "A triangle whose three angles are all acute."},
-    {"word": "obtuse triangle", "meaning": "A triangle with one obtuse angle."}
+    {"word": "right triangle", "meaning": "A shape with three sides and one square corner."},
+    {"word": "acute triangle", "meaning": "A shape with three sides whose angles are all smaller than a right angle."},
+    {"word": "obtuse triangle", "meaning": "A shape with three sides and one angle bigger than a right angle."}
   ],
   "prerequisites": ["g4-m13-l04"],
   "checks": [

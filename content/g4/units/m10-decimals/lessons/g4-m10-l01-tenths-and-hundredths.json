@@ -23,9 +23,9 @@
   ],
   "vocabulary": [
     {"word": "tenth", "meaning": "One of 10 equal parts of a whole. Written 1/10."},
-    {"word": "hundredth", "meaning": "One of 100 equal parts of a whole. Written 1/100. It takes 10 hundredths to make 1 tenth."},
+    {"word": "hundredth", "meaning": "One of 100 equal parts of a whole. Written 1/100, it is smaller than a tenth."},
     {"word": "equivalent fractions", "meaning": "Fractions that name the same amount of the same whole, such as 3/10 and 30/100."},
-    {"word": "hundredths grid", "meaning": "A square split into 10 columns and 100 small squares, so each column is a tenth and each small square is a hundredth."}
+    {"word": "hundredths grid", "meaning": "A big square split into 100 small squares. Each small one is 1/100, and each column is 1/10."}
   ],
   "prerequisites": ["g4-m07-l02"],
   "checks": [

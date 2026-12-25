@@ -21,7 +21,7 @@
   "vocabulary": [
     {"word": "common denominator", "meaning": "A denominator that two fractions share, so their pieces are the same size, as 8/12 and 9/12 share twelfths."},
     {"word": "rename", "meaning": "Write a fraction as an equivalent fraction with a different denominator, such as 2/3 as 8/12."},
-    {"word": "multiple", "meaning": "A number you land on when you count by another number. 12 is a multiple of 3 and of 4."},
+    {"word": "multiple", "meaning": "A number you land on when you count by another, like 12 when you count by 3s or 4s."},
     {"word": "equal to (=)", "meaning": "The sign that shows two amounts are the same, as in 3/10 = 30/100."}
   ],
   "prerequisites": ["g4-m07-l03", "g4-m07-l02"],

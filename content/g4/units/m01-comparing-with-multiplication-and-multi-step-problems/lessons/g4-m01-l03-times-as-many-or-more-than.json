@@ -19,9 +19,9 @@
     "One die"
   ],
   "vocabulary": [
-    {"word": "more than", "meaning": "Compares by adding. 3 more than 6 is 9, because 6 + 3 = 9."},
-    {"word": "times as many", "meaning": "Compares by multiplying. 3 times as many as 6 is 18, because 3 × 6 = 18."},
-    {"word": "twice as many", "meaning": "2 times as many. Twice as many as 7 is 14."},
+    {"word": "more than", "meaning": "Compares by adding. 9 is 3 bigger than 6, because 6 + 3 = 9."},
+    {"word": "times as many", "meaning": "Compares by multiplying. 18 is 3 copies of 6, because 3 × 6 = 18."},
+    {"word": "twice as many", "meaning": "Double another amount, the way 14 is double 7."},
     {"word": "difference", "meaning": "How much more one amount is than another, found by subtracting."}
   ],
   "prerequisites": ["g4-m01-l02"],

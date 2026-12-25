@@ -21,7 +21,7 @@
   "vocabulary": [
     {"word": "pattern", "meaning": "Numbers or shapes that follow a rule, so you can tell what comes next."},
     {"word": "rule", "meaning": "What you do each time to get the next number or shape, like add 4."},
-    {"word": "term", "meaning": "One number or shape in a pattern. In 5, 9, 13, the second term is 9."},
+    {"word": "term", "meaning": "One number or shape in a pattern, like the 5, the 9 or the 13 in 5, 9, 13."},
     {"word": "growing pattern", "meaning": "A shape pattern where each shape gets bigger in the same way."}
   ],
   "prerequisites": ["g4-m02-l03", "g3-m04-l05"],

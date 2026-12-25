@@ -21,8 +21,8 @@
   ],
   "vocabulary": [
     {"word": "product", "meaning": "The answer when you multiply."},
-    {"word": "factor", "meaning": "One of the numbers you multiply. In 6 × 400, the factors are 6 and 400."},
-    {"word": "unit", "meaning": "What you are counting: ones, tens, hundreds or thousands. 24 hundreds has the unit hundreds."}
+    {"word": "factor", "meaning": "One of the numbers you multiply, like the 6 or the 400 in 6 × 400."},
+    {"word": "unit", "meaning": "What you are counting: ones, tens, hundreds or thousands. In 24 hundreds, it is hundreds."}
   ],
   "prerequisites": ["g4-m03-l02", "g3-m03-l05"],
   "checks": [

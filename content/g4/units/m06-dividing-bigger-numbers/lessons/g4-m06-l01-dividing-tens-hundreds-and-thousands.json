@@ -18,11 +18,11 @@
     "Tape"
   ],
   "vocabulary": [
-    {"word": "dividend", "meaning": "The number you divide up. In 80 ÷ 4, the dividend is 80."},
-    {"word": "divisor", "meaning": "The number you divide by. In 80 ÷ 4, the divisor is 4."},
-    {"word": "quotient", "meaning": "The answer to a division problem. In 80 ÷ 4 = 20, the quotient is 20."},
+    {"word": "dividend", "meaning": "The number being shared out, like the 80 in 80 ÷ 4."},
+    {"word": "divisor", "meaning": "The number you share by, like the 4 in 80 ÷ 4."},
+    {"word": "quotient", "meaning": "The answer to a division problem. In 80 ÷ 4 = 20, it is the 20."},
     {"word": "basic fact", "meaning": "A small multiplication or division fact you know by heart, such as 24 ÷ 6 = 4."},
-    {"word": "unit", "meaning": "What you are counting. 24 hundreds counts hundreds, so the unit is hundreds."}
+    {"word": "unit", "meaning": "What you are counting. In 24 hundreds, it is hundreds."}
   ],
   "prerequisites": ["g4-m03-l02", "g4-m01-l05"],
   "checks": [

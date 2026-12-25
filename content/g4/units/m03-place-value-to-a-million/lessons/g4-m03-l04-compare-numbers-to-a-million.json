@@ -17,9 +17,9 @@
     "Paper and a pencil"
   ],
   "vocabulary": [
-    {"word": "greater than", "meaning": "Worth more. The sign > means greater than: 352,410 > 352,140."},
-    {"word": "less than", "meaning": "Worth less. The sign < means less than: 99,999 < 105,000."},
-    {"word": "equal to", "meaning": "Worth the same. The sign = means equal to: 300,000 + 40,000 + 5 = 340,005."},
+    {"word": "greater than", "meaning": "Worth more. The sign > says this, as in 352,410 > 352,140."},
+    {"word": "less than", "meaning": "Not worth as much. The sign < says this, as in 99,999 < 105,000."},
+    {"word": "equal to", "meaning": "Worth the same. The sign = says this."},
     {"word": "compare", "meaning": "Decide which of two numbers is greater, or whether they are equal."}
   ],
   "prerequisites": ["g4-m03-l03"],

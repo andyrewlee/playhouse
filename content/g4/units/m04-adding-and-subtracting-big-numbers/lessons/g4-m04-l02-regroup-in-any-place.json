@@ -24,7 +24,7 @@
   "vocabulary": [
     {"word": "regroup", "meaning": "Trade 10 of one place for 1 of the next place to the left, such as 10 thousands for 1 ten thousand."},
     {"word": "carry", "meaning": "Write the regrouped 1 at the top of the next place so you remember to add it."},
-    {"word": "period", "meaning": "A group of three places, such as the thousands period: hundred thousands, ten thousands and thousands."}
+    {"word": "period", "meaning": "A group of three places in a big number, set off by a comma, such as the thousands."}
   ],
   "prerequisites": ["g4-m04-l01"],
   "checks": [

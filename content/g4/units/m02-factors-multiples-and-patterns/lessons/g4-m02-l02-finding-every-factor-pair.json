@@ -21,7 +21,7 @@
   "vocabulary": [
     {"word": "factor pair", "meaning": "Two whole numbers that multiply to make a number, like 4 and 9 for 36."},
     {"word": "organized list", "meaning": "A list made in an order, so you can tell nothing is missing."},
-    {"word": "square number", "meaning": "A number you get by multiplying a number by itself, like 36 = 6 × 6. It makes a square of tiles."}
+    {"word": "square number", "meaning": "What you get when you multiply a number by itself, like 36 = 6 × 6."}
   ],
   "prerequisites": ["g4-m02-l01"],
   "checks": [

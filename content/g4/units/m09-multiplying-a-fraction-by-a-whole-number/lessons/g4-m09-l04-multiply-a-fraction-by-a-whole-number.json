@@ -19,8 +19,8 @@
   ],
   "vocabulary": [
     {"word": "numerator", "meaning": "The top number of a fraction. It counts the pieces, so it is the number that gets multiplied."},
-    {"word": "denominator", "meaning": "The bottom number of a fraction. It names the size of the pieces, so it stays the same when you multiply by a whole number."},
-    {"word": "product", "meaning": "The answer to a multiplication. The product of 4 × 2/3 is 8/3."},
+    {"word": "denominator", "meaning": "The bottom number of a fraction. It stays the same when you multiply by a whole number."},
+    {"word": "product", "meaning": "The answer to a multiplication. For 4 × 2/3, it is 8/3."},
     {"word": "whole number", "meaning": "A counting number or zero: 0, 1, 2, 3 and so on."}
   ],
   "prerequisites": ["g4-m09-l03"],

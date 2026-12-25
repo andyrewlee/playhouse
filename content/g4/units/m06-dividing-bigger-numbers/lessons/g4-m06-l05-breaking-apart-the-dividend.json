@@ -19,8 +19,8 @@
   "vocabulary": [
     {"word": "break apart", "meaning": "Split a number into parts that add up to it, such as 156 = 120 + 36."},
     {"word": "partial quotient", "meaning": "Part of the answer. In 156 ÷ 6, the partial quotients 20 and 6 add up to the whole quotient, 26."},
-    {"word": "multiple", "meaning": "A number you get by multiplying by a whole number. 120 is a multiple of 6, because 6 × 20 = 120."},
-    {"word": "strategy", "meaning": "A way to solve a problem. Different strategies can give the same right answer."}
+    {"word": "multiple", "meaning": "A number you land on when you skip-count, like 120 when you count by 6s."},
+    {"word": "strategy", "meaning": "A way to solve a problem. Two different ones can give the same right answer."}
   ],
   "prerequisites": ["g4-m06-l04"],
   "checks": [

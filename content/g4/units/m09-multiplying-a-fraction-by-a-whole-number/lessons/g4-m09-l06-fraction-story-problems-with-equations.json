@@ -21,9 +21,9 @@
   ],
   "vocabulary": [
     {"word": "unknown", "meaning": "The amount a story asks you to find. We can write a letter for it, such as p for pounds."},
-    {"word": "equation", "meaning": "A number sentence with an equal sign, such as 5 × 3/8 = p."},
+    {"word": "equation", "meaning": "A number sentence that says two amounts are the same, such as 5 × 3/8 = p."},
     {"word": "estimate", "meaning": "A close guess you can make quickly, to check that an answer makes sense."},
-    {"word": "enough", "meaning": "As much as you need, or more. 15/8 pounds is enough if you have 2 pounds, because 2 pounds is 16/8."}
+    {"word": "enough", "meaning": "As much as you need, or more, like having 2 pounds when you need 15/8 pounds."}
   ],
   "prerequisites": ["g4-m09-l05"],
   "checks": [

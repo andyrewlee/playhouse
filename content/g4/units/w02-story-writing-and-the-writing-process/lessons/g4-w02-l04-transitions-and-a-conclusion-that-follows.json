@@ -23,11 +23,11 @@
     "Two or three picture books or short chapter books"
   ],
   "vocabulary": [
-    {"word": "transition", "meaning": "A word or phrase that carries the reader from one event to the next and shows when or where it happens, like the next morning or meanwhile."},
+    {"word": "transition", "meaning": "Words that carry the reader from one event to the next, like the next morning or later."},
     {"word": "meanwhile", "meaning": "A transition that means at the same time, somewhere else. It lets the story switch to another place."},
     {"word": "sequence", "meaning": "The order that events happen in."},
-    {"word": "conclusion", "meaning": "The ending of a story. A good one follows from the events: it shows how things turned out and how the characters were changed by what happened."},
-    {"word": "follow from", "meaning": "To grow out of what came before. An ending that follows from the events makes sense because of what the characters did."}
+    {"word": "conclusion", "meaning": "The ending of a story. It shows how things turned out and how the characters were changed."},
+    {"word": "follow from", "meaning": "To grow out of what came before, as a good ending grows out of what the characters did."}
   ],
   "prerequisites": ["g4-w02-l03", "g4-w02-l01"],
   "checks": [

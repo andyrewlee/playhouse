@@ -21,10 +21,10 @@
     "Paper and a pencil"
   ],
   "vocabulary": [
-    {"word": "decimal", "meaning": "A way to write tenths and hundredths using places after a decimal point, such as 0.7 or 0.62."},
+    {"word": "decimal", "meaning": "A number written with a dot to show parts smaller than one, such as 0.7 or 0.62."},
     {"word": "decimal point", "meaning": "The dot that separates the whole number from the parts smaller than one."},
-    {"word": "tenths place", "meaning": "The first place to the right of the decimal point. It tells how many tenths."},
-    {"word": "hundredths place", "meaning": "The second place to the right of the decimal point. It tells how many hundredths."}
+    {"word": "tenths place", "meaning": "The first spot to the right of the decimal point, where the 7 is in 0.7."},
+    {"word": "hundredths place", "meaning": "The second spot to the right of the decimal point, where the 2 is in 0.62."}
   ],
   "prerequisites": ["g4-m10-l02", "g4-m03-l02"],
   "checks": [

@@ -25,8 +25,8 @@
     {"word": "relative pronoun", "meaning": "A word such as who, whose, whom, which or that which starts a part of a sentence telling more about a noun."},
     {"word": "relative adverb", "meaning": "The word where, when or why starting a part of a sentence that tells more about a place, a time or a reason."},
     {"word": "relative clause", "meaning": "The part of the sentence that starts with a relative word and describes a noun: the girl who won the race."},
-    {"word": "whom", "meaning": "The form of who used when the person receives the action or comes after a word like to or with: the friend whom I called, the coach to whom we wrote."},
-    {"word": "whose", "meaning": "A relative word that shows something belongs to someone: the boy whose bike is red."}
+    {"word": "whom", "meaning": "The form of who used after words like to or with, or when the person receives the action."},
+    {"word": "whose", "meaning": "A relative word that shows who something belongs to."}
   ],
   "prerequisites": ["g4-l01-l01"],
   "checks": [

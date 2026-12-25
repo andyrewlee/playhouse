@@ -23,7 +23,7 @@
   "vocabulary": [
     {"word": "unknown", "meaning": "The number in a problem that you don't know yet and have to find."},
     {"word": "letter for the unknown", "meaning": "A letter, like n, that stands for the unknown number in an equation, as in 4 × 9 = n."},
-    {"word": "times as many", "meaning": "Made of copies of another amount. 15 is 3 times as many as 5."},
+    {"word": "times as many", "meaning": "Comparing by copies of another amount: 15 is made of 3 copies of 5."},
     {"word": "strip diagram", "meaning": "A drawing of equal bars that shows how two amounts compare."}
   ],
   "prerequisites": ["g4-m01-l01", "g3-m04-l03"],

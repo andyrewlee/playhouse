@@ -21,9 +21,9 @@
   ],
   "vocabulary": [
     {"word": "comparison", "meaning": "Telling how two amounts are different, such as which is bigger and by how much."},
-    {"word": "times as many", "meaning": "Made of copies of another amount. 15 is 3 times as many as 5, because 3 fives make 15."},
+    {"word": "times as many", "meaning": "Comparing by copies of another amount: 15 is 3 copies of 5."},
     {"word": "strip diagram", "meaning": "A drawing of equal bars that shows how two amounts compare."},
-    {"word": "equation", "meaning": "A number sentence with an equal sign, like 35 = 5 × 7."}
+    {"word": "equation", "meaning": "A number sentence that says two sides are the same, like 35 = 5 × 7."}
   ],
   "prerequisites": ["g3-m03-l06", "g3-m01-l03"],
   "checks": [

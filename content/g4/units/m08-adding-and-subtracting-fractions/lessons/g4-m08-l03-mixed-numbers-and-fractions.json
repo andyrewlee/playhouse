@@ -25,7 +25,7 @@
   "vocabulary": [
     {"word": "mixed number", "meaning": "A whole number and a fraction together, such as 2 1/8, which means 2 wholes and 1/8 more."},
     {"word": "fraction greater than 1", "meaning": "A fraction with a numerator bigger than its denominator, such as 9/4. It is more than one whole."},
-    {"word": "whole", "meaning": "All the pieces of one thing. One whole can be written 4/4, 8/8 or 10/10."},
+    {"word": "whole", "meaning": "All the pieces of one thing together, such as 4/4, 8/8 or 10/10."},
     {"word": "rename", "meaning": "Write the same amount a different way, such as 1 3/4 as 7/4."}
   ],
   "prerequisites": ["g4-m08-l02"],

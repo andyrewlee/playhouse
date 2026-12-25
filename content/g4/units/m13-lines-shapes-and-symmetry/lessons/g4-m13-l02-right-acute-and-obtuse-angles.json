@@ -19,11 +19,11 @@
     "A die"
   ],
   "vocabulary": [
-    {"word": "angle", "meaning": "Two rays that start at the same point. The size of the angle is how wide it opens."},
+    {"word": "angle", "meaning": "Two rays that start at the same point. Its size is how wide they open."},
     {"word": "vertex", "meaning": "The point where the two rays of an angle meet."},
     {"word": "right angle", "meaning": "An angle that makes a square corner, like the corner of a sheet of paper."},
     {"word": "acute angle", "meaning": "An angle smaller than a right angle."},
-    {"word": "obtuse angle", "meaning": "An angle bigger than a right angle but smaller than a straight line."}
+    {"word": "obtuse angle", "meaning": "An angle bigger than a right angle but smaller than a half turn."}
   ],
   "prerequisites": ["g4-m13-l01"],
   "checks": [

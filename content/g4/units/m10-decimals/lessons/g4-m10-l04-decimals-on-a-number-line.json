@@ -18,9 +18,9 @@
     "Colored pencils"
   ],
   "vocabulary": [
-    {"word": "number line", "meaning": "A line with numbers placed in order, with equal spaces for equal amounts."},
+    {"word": "number line", "meaning": "A straight path with points marked in order, with equal spaces for equal amounts."},
     {"word": "tick mark", "meaning": "A short line across a number line that marks a number."},
-    {"word": "interval", "meaning": "The space between two tick marks. Equal intervals mean equal jumps."},
+    {"word": "interval", "meaning": "The space from one tick mark to the next."},
     {"word": "zoom in", "meaning": "Look closely at one small part of the number line and split it into smaller equal parts."}
   ],
   "prerequisites": ["g4-m10-l03"],

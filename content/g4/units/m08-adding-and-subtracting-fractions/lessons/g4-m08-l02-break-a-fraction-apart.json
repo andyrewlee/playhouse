@@ -22,8 +22,8 @@
   ],
   "vocabulary": [
     {"word": "decompose", "meaning": "Break a number into smaller parts that add up to it, such as 5/6 = 2/6 + 3/6."},
-    {"word": "sum", "meaning": "The answer when you add. 1/8 + 2/8 is a sum, and it equals 3/8."},
-    {"word": "equation", "meaning": "A number sentence with an equal sign that shows two amounts are the same, such as 3/8 = 1/8 + 2/8."},
+    {"word": "sum", "meaning": "The answer when you add. For 1/8 + 2/8, it is 3/8."},
+    {"word": "equation", "meaning": "A number sentence that says two amounts are the same, such as 3/8 = 1/8 + 2/8."},
     {"word": "unit fraction", "meaning": "A fraction with 1 on top, such as 1/8. It is one piece of the whole."}
   ],
   "prerequisites": ["g4-m08-l01"],

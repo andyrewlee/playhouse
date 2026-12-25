@@ -23,8 +23,8 @@
   "vocabulary": [
     {"word": "definition", "meaning": "A sentence that tells what a word means, such as 'Magma is melted rock under the ground.'"},
     {"word": "concrete detail", "meaning": "An exact detail a reader can picture or measure, such as a number, a size, a color or a name."},
-    {"word": "quotation", "meaning": "The exact words someone said or wrote, inside quotation marks, with the name of who said them."},
-    {"word": "precise", "meaning": "Exact. A precise word says just what you mean, like lava instead of hot stuff."},
+    {"word": "quotation", "meaning": "The exact words someone said or wrote, with the name of who said them."},
+    {"word": "precise", "meaning": "Exact: just what you mean, like lava instead of hot stuff."},
     {"word": "subject vocabulary", "meaning": "The special words experts use for a topic, such as magma, crater and erupt for volcanoes."}
   ],
   "prerequisites": ["g4-w01-l04"],

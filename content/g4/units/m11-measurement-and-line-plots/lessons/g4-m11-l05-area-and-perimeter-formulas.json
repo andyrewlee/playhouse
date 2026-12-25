@@ -24,7 +24,7 @@
     {"word": "area", "meaning": "How many unit squares cover a flat shape, like square centimeters or square meters."},
     {"word": "perimeter", "meaning": "The distance all the way around a shape."},
     {"word": "formula", "meaning": "A rule written with words or letters that works every time, like area = length × width."},
-    {"word": "square unit", "meaning": "A square that is 1 unit on each side, used to measure area, like 1 square meter."}
+    {"word": "square unit", "meaning": "The space a tile covers when each side is 1 unit long, used to measure area."}
   ],
   "prerequisites": ["g4-m11-l04", "g3-m10-l02", "g3-m09-l04"],
   "checks": [

@@ -21,8 +21,8 @@
   "vocabulary": [
     {"word": "unit fraction", "meaning": "A fraction with 1 on top, such as 1/4. It is one equal piece of a whole."},
     {"word": "numerator", "meaning": "The top number of a fraction. It tells how many unit fractions you have."},
-    {"word": "denominator", "meaning": "The bottom number of a fraction. It tells how many equal pieces make one whole, so it names the size of each piece."},
-    {"word": "multiple", "meaning": "What you get when you take a number some whole number of times. 5/4 is a multiple of 1/4, because it is 5 × 1/4."}
+    {"word": "denominator", "meaning": "The bottom number of a fraction. It tells how many equal pieces make one whole."},
+    {"word": "multiple", "meaning": "A number you land on when you count by another. Counting by 1/4, you land on 5/4."}
   ],
   "prerequisites": ["g4-m07-l01"],
   "checks": [

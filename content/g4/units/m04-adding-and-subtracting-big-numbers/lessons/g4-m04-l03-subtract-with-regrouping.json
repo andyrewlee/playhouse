@@ -22,7 +22,7 @@
   "vocabulary": [
     {"word": "difference", "meaning": "The answer when you subtract."},
     {"word": "regroup", "meaning": "In subtraction, break 1 of a bigger place into 10 of the next smaller place, such as 1 hundred into 10 tens."},
-    {"word": "top number", "meaning": "The number you start with and subtract from, written on top in columns."}
+    {"word": "top number", "meaning": "The one you start with and subtract from, written above the other."}
   ],
   "prerequisites": ["g4-m04-l02", "g3-m05-l04"],
   "checks": [

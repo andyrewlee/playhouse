@@ -18,9 +18,9 @@
     "Paper and a pencil"
   ],
   "vocabulary": [
-    {"word": "array", "meaning": "Things set out in equal rows. 3 rows of 16 dots is an array of 48."},
-    {"word": "area", "meaning": "How many square units cover a flat shape. A rectangle's area is its length times its width."},
-    {"word": "area model", "meaning": "A rectangle drawn to show multiplication or division. For division, the area and one side are known, and you find the other side."},
+    {"word": "array", "meaning": "Things set out in equal rows, like 3 rows of 16 dots."},
+    {"word": "area", "meaning": "How many square units cover a flat shape. For a rectangle, it is length times width."},
+    {"word": "area model", "meaning": "A rectangle drawn to show a division. You know one side and the space inside, and find the other side."},
     {"word": "friendly part", "meaning": "A piece that is easy to multiply, such as 4 × 20 or 6 × 100."}
   ],
   "prerequisites": ["g4-m06-l03"],

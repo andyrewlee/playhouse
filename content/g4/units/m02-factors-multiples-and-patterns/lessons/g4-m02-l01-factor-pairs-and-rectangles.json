@@ -19,9 +19,9 @@
     "Paper and a pencil"
   ],
   "vocabulary": [
-    {"word": "factor", "meaning": "A whole number you multiply to get another number. 3 and 4 are factors of 12 because 3 × 4 = 12."},
-    {"word": "factor pair", "meaning": "Two factors that multiply to make a number. 3 and 4 are a factor pair of 12."},
-    {"word": "product", "meaning": "The answer to a multiplication. In 3 × 4 = 12, the product is 12."},
+    {"word": "factor", "meaning": "A whole number you multiply to get another number, like 3 or 4 for 12."},
+    {"word": "factor pair", "meaning": "Two whole numbers that multiply to make another number, like 3 and 4 for 12."},
+    {"word": "product", "meaning": "The answer to a multiplication. In 3 × 4 = 12, it is the 12."},
     {"word": "array", "meaning": "Things set out in equal rows and columns, like tiles in a rectangle."}
   ],
   "prerequisites": ["g3-m02-l04", "g3-m09-l04"],

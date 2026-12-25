@@ -21,10 +21,10 @@
     "Paper and a pencil"
   ],
   "vocabulary": [
-    {"word": "number line", "meaning": "A line with numbers in order, evenly spaced, where every point stands for a number."},
+    {"word": "number line", "meaning": "A straight path with points marked in order, evenly spaced, such as 0, 1, 2, 3."},
     {"word": "unit fraction", "meaning": "A fraction with 1 on top, such as 1/3. On a number line it is the length of one small jump."},
     {"word": "whole number", "meaning": "A counting number or zero: 0, 1, 2, 3 and so on."},
-    {"word": "between", "meaning": "In the space after one number and before the next. 7/3 is between 2 and 3."}
+    {"word": "between", "meaning": "In the space after one number and before the next, where 7/3 is for 2 and 3."}
   ],
   "prerequisites": ["g4-m09-l01"],
   "checks": [

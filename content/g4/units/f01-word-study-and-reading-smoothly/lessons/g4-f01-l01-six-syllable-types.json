@@ -24,7 +24,7 @@
     {"word": "closed syllable", "meaning": "A syllable that ends in a consonant, which closes the vowel in and makes it short, like nap in napkin."},
     {"word": "open syllable", "meaning": "A syllable that ends with its vowel, so the vowel can say its name, like ro in robot."},
     {"word": "r-controlled", "meaning": "A syllable where an r right after the vowel changes its sound, like mar in market or bird."},
-    {"word": "consonant-le", "meaning": "A last syllable made of a consonant and le, like ble in table or zle in puzzle."}
+    {"word": "consonant-le", "meaning": "A last syllable like ble in table or zle in puzzle."}
   ],
   "prerequisites": ["g3-f01-l04"],
   "checks": [

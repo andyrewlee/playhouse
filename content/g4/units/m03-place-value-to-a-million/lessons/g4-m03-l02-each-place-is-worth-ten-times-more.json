@@ -21,8 +21,8 @@
     "Paper and a pencil"
   ],
   "vocabulary": [
-    {"word": "value", "meaning": "How much a digit is worth in its place. In 4,000 the 4 has a value of 4,000."},
-    {"word": "ten times", "meaning": "Ten groups of the same amount. Ten times 300 is 3,000."},
+    {"word": "value", "meaning": "How much a digit is worth in its place. For the 4 in 4,000, it is 4,000."},
+    {"word": "ten times", "meaning": "As big as 10 copies of an amount. For 300, that is 3,000."},
     {"word": "regroup", "meaning": "Trade 10 of one unit for 1 of the next bigger unit, or 1 for 10 going back."}
   ],
   "prerequisites": ["g4-m03-l01", "g3-m03-l05"],
