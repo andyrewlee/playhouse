@@ -115,7 +115,7 @@
         "options": [{"picture": "clap", "text": "poem"}, {"picture": "book", "text": "story"}],
         "answer": 0,
         "hints": [
-          "Clap it with me. Does it have a beat?",
+          "When you clap along, does it have a beat?",
           "Do the end words sound the same, like plop and stop?"
         ]
       },
@@ -125,7 +125,7 @@
         "options": [{"picture": "clap", "text": "poem"}, {"picture": "book", "text": "story"}],
         "answer": 1,
         "hints": [
-          "Clap it with me. Does it have a beat?",
+          "When you clap along, does it have a beat?",
           "Do the end words sound the same, like plop and stop?"
         ]
       },
@@ -135,7 +135,7 @@
         "options": [{"picture": "clap", "text": "poem"}, {"picture": "book", "text": "story"}],
         "answer": 0,
         "hints": [
-          "Clap it with me. Does it have a beat?",
+          "When you clap along, does it have a beat?",
           "Do the end words sound the same, like plop and stop?"
         ]
       },
@@ -158,8 +158,8 @@
         "options": [{"picture": "mop"}, {"picture": "sun"}, {"picture": "cat"}],
         "answer": 0,
         "hints": [
-          "Say the word slowly. What sound is at the end?",
-          "Say both words. Do they end the same way?"
+          "When you say the word slowly, what do you hear at the end?",
+          "When you say both words, do they end the same way?"
         ]
       },
       {
@@ -168,8 +168,8 @@
         "options": [{"picture": "fish"}, {"picture": "goat"}, {"picture": "bed"}],
         "answer": 1,
         "hints": [
-          "Say the word slowly. What sound is at the end?",
-          "Say both words. Do they end the same way?"
+          "When you say the word slowly, what do you hear at the end?",
+          "When you say both words, do they end the same way?"
         ]
       },
       {
@@ -178,8 +178,8 @@
         "options": [{"picture": "chair"}, {"picture": "dog"}, {"picture": "cup"}],
         "answer": 0,
         "hints": [
-          "Say the word slowly. What sound is at the end?",
-          "Say both words. Do they end the same way?"
+          "When you say the word slowly, what do you hear at the end?",
+          "When you say both words, do they end the same way?"
         ]
       },
       {
@@ -188,8 +188,8 @@
         "options": [{"picture": "hat"}, {"picture": "shoe"}, {"picture": "pig"}],
         "answer": 1,
         "hints": [
-          "Say the word slowly. What sound is at the end?",
-          "Say both words. Do they end the same way?"
+          "When you say the word slowly, what do you hear at the end?",
+          "When you say both words, do they end the same way?"
         ]
       },
       {
@@ -198,8 +198,8 @@
         "options": [{"picture": "train"}, {"picture": "box"}, {"picture": "sun"}],
         "answer": 0,
         "hints": [
-          "Say the word slowly. What sound is at the end?",
-          "Say both words. Do they end the same way?"
+          "When you say the word slowly, what do you hear at the end?",
+          "When you say both words, do they end the same way?"
         ]
       },
       {
@@ -235,7 +235,7 @@
         ],
         "answer": 2,
         "hints": [
-          "All three rhyme with dock. Which one is in the rhyme you know?",
+          "If they all rhyme with dock, which one is in the rhyme you know?",
           "What goes tick, tock?"
         ]
       },
