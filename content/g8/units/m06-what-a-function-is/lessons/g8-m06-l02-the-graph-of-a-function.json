@@ -148,7 +148,7 @@
         "answer": 2,
         "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 8}, {"x": 2, "y": 5}, {"x": 4, "y": 2}]}},
         "hints": [
-          "Which way across or up are the inputs, the minutes? Read that number first.",
+          "Are the minutes across or up? Which number of a dot tells you them?",
           "Does the second number tell how much is in the tank, or how much has gone?"
         ]
       },
