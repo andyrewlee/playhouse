@@ -88,12 +88,13 @@
       },
       {
         "type": "choose",
-        "say": "It rained 1/4 inch on each of 3 days and 1/8 inch on each of 4 days. What was the total on those 7 days?",
+        "say": "Each X is one day of rain, in inches. What was the total on all the days?",
+        "look": {"model": {"kind": "number-line", "from": 0, "to": 1, "parts": 8, "point": 0, "xs": [0, 4, 3, 0, 0, 0, 0, 0, 0]}},
         "options": [{"text": "1 1/4 inches"}, {"text": "7/12 inch"}, {"text": "1 1/2 inches"}],
         "answer": 0,
         "hints": [
-          "Find each group's total first: 3 × 1/4 and 4 × 1/8.",
-          "3/4 is 6/8 and 4 × 1/8 is 4/8. Add the eighths and write the answer as a mixed number."
+          "How many days had each amount? Find each group's total first.",
+          "3 × 1/4 is 6/8 and 4 × 1/8 is 4/8. Add the eighths and write the answer as a mixed number."
         ]
       },
       {
@@ -118,12 +119,13 @@
       },
       {
         "type": "choose",
-        "say": "The wettest day had 3/4 inch of rain. Another day had 3/8 inch. How much more rain fell on the wettest day?",
+        "say": "Each X is one day of rain, in inches. How much more rain fell on the wettest day than on the next wettest?",
+        "look": {"model": {"kind": "number-line", "from": 0, "to": 1, "parts": 8, "point": 0, "xs": [0, 3, 0, 1, 0, 0, 1, 0, 0]}},
         "options": [{"text": "1/8 inch"}, {"text": "1 1/8 inches"}, {"text": "3/8 inch"}],
         "answer": 2,
         "hints": [
-          "Write 3/4 in eighths first.",
-          "Subtract 3/8 from 6/8."
+          "Find the X farthest to the right, then the next one in. How much rain does each show?",
+          "Write 3/4 in eighths, then subtract 3/8."
         ]
       },
       {

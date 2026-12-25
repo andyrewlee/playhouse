@@ -131,11 +131,12 @@
       },
       {
         "type": "choose",
-        "say": "A box has a base area of 8 square units and a height of 6 units. What is its volume?",
+        "say": "This is the base of a box, in square units. The box is 6 units high. What is its volume?",
+        "look": {"model": {"kind": "array", "rows": 2, "columns": 4}},
         "options": [{"text": "14 cubic units"}, {"text": "48 cubic units"}, {"text": "48 square units"}],
         "answer": 1,
         "hints": [
-          "How many cubes fit in one layer on the base?",
+          "What is the area of the base? How many cubes fit in one layer on it?",
           "How many layers are there? Multiply, and use a cubic unit."
         ]
       },

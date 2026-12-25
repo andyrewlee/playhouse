@@ -110,7 +110,8 @@
       },
       {
         "type": "choose",
-        "say": "The points (2, 6) and (9, 6) are on the same horizontal line. How many units apart are they?",
+        "say": "These two points are on the same horizontal line. How many units apart are they?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 2, "y": 6}, {"x": 9, "y": 6}]}},
         "options": [{"text": "7 units"}, {"text": "4 units"}, {"text": "11 units"}],
         "answer": 0,
         "hints": [
@@ -130,12 +131,13 @@
       },
       {
         "type": "choose",
-        "say": "A rectangle has vertices at (1, 2), (6, 2) and (6, 5). Which point is the fourth vertex?",
+        "say": "These points are three vertices of a rectangle. Which point is the fourth vertex?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 1, "y": 2}, {"x": 6, "y": 2}, {"x": 6, "y": 5}]}},
         "options": [{"text": "(1, 5)"}, {"text": "(5, 1)"}, {"text": "(6, 6)"}],
         "answer": 0,
         "hints": [
-          "The missing vertex is straight above (1, 2). Which coordinate will it share with (1, 2)?",
-          "It is also level with (6, 5). Which coordinate will it share with (6, 5)?"
+          "The missing vertex is straight above the point on the left. Which coordinate will it share with that point?",
+          "The point on the left is (1, 2) and the top point is (6, 5). What does the missing vertex share with each one?"
         ]
       },
       {

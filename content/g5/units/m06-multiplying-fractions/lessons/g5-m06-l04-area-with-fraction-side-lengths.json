@@ -72,7 +72,8 @@
       {"type": "show", "say": "A unit square cut into 3 rows of 3 has 9 small squares. Each small square is 1/3 unit on a side, and its area is 1/9 of a square unit.", "show": [{"text": "1/3 × 1/3 = 1/9"}]},
       {
         "type": "equation",
-        "say": "A unit square is cut into 3 rows of 3 small squares. How many small squares fill it?",
+        "say": "Here is a unit square, cut into small squares. How many small squares fill it?",
+        "look": {"model": {"kind": "array", "rows": 3, "columns": 3}},
         "a": 3,
         "b": 3,
         "op": "×",
@@ -85,7 +86,8 @@
       },
       {
         "type": "choose",
-        "say": "Each small square is 1/3 unit on each side. What is its area?",
+        "say": "The whole square is still 1 unit on each side. What is the area of one small square?",
+        "look": {"model": {"kind": "array", "rows": 3, "columns": 3}},
         "options": [{"text": "1/3 square unit"}, {"text": "1/6 square unit"}, {"text": "1/9 square unit"}],
         "answer": 2,
         "hints": [
@@ -95,7 +97,8 @@
       },
       {
         "type": "equation",
-        "say": "A rectangle is 4 small squares long and 2 small squares wide. How many small squares cover it?",
+        "say": "How many small squares cover this rectangle?",
+        "look": {"model": {"kind": "array", "rows": 2, "columns": 4}},
         "a": 4,
         "b": 2,
         "op": "×",
@@ -108,11 +111,12 @@
       },
       {
         "type": "choose",
-        "say": "That rectangle is 4/3 units long and 2/3 unit wide, and each small square is 1/9 of a square unit. What is its area?",
+        "say": "Each small square is 1/3 unit long and 1/3 unit wide. What is the area of the rectangle?",
+        "look": {"model": {"kind": "array", "rows": 2, "columns": 4}},
         "options": [{"text": "6/9 square unit"}, {"text": "8/9 square unit"}, {"text": "8/3 square units"}],
         "answer": 1,
         "hints": [
-          "How many small squares cover the rectangle?",
+          "Think back to the unit square. How many of these small squares filled it?",
           "Each small square is one ninth. How many ninths cover the rectangle?"
         ]
       },
@@ -127,7 +131,8 @@
       },
       {
         "type": "choose",
-        "say": "A rug is 2 1/2 meters by 1 1/2 meters. Tiled with half-meter squares, it is 5 squares by 3 squares. What is its area?",
+        "say": "This rug is tiled with squares that are 1/2 meter on each side. What is its area?",
+        "look": {"model": {"kind": "array", "rows": 3, "columns": 5}},
         "options": [{"text": "3 3/4 square meters"}, {"text": "7 1/2 square meters"}, {"text": "4 square meters"}],
         "answer": 0,
         "hints": [

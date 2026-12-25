@@ -98,7 +98,8 @@
       },
       {
         "type": "choose",
-        "say": "Each small box is one hundredth. So what is 0.3 × 0.4?",
+        "say": "Here is the overlap for 0.3 × 0.4. Each small box is one hundredth. What is the product?",
+        "look": {"model": {"kind": "array", "rows": 3, "columns": 4}},
         "options": [{"text": "1.2"}, {"text": "0.12"}, {"text": "0.7"}],
         "answer": 1,
         "hints": [
@@ -118,11 +119,16 @@
       },
       {
         "type": "choose",
-        "say": "Tom says 0.2 × 0.3 = 0.6. Use the grid. Is Tom right?",
-        "options": [{"text": "Yes, Tom is right."}, {"text": "No. It is 6."}, {"text": "No. The overlap is 6 boxes, which is 0.06."}],
+        "say": "Tom says 0.2 × 0.3 = 0.6. Here is the overlap on a hundredths grid. Is Tom right?",
+        "look": {"model": {"kind": "array", "rows": 2, "columns": 3}},
+        "options": [
+          {"text": "Yes, Tom is right."},
+          {"text": "No. It is 6."},
+          {"text": "No. The overlap is 6 boxes, which is 0.06."}
+        ],
         "answer": 2,
         "hints": [
-          "Shade 2 tenths one way and 3 tenths the other way. How many small boxes overlap?",
+          "How many small boxes are in the overlap? What is each box worth?",
           "Each small box is a hundredth. Are 6 hundredths the same as 6 tenths?"
         ]
       },

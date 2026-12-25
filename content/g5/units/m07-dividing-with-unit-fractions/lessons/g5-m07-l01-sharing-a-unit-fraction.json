@@ -84,7 +84,8 @@
       },
       {
         "type": "choose",
-        "say": "So what fraction of the whole strip is each small part? (1/2) ÷ 3 = ?",
+        "say": "One small part of the strip is shaded. What fraction of the whole strip is it? (1/2) ÷ 3 = ?",
+        "look": {"model": {"kind": "fraction", "parts": 6, "shaded": 1}},
         "options": [{"text": "1/6"}, {"text": "1/3"}, {"text": "3/2"}],
         "answer": 0,
         "hints": [
@@ -94,12 +95,16 @@
       },
       {
         "type": "choose",
-        "say": "Which drawing matches (1/3) ÷ 2?",
-        "options": [{"text": "One half split into 3 equal parts"}, {"text": "2 whole strips split into thirds"}, {"text": "One third split into 2 equal parts"}],
+        "say": "Which strip has (1/3) ÷ 2 shaded?",
+        "options": [
+          {"model": {"kind": "fraction", "parts": 6, "shaded": 2}},
+          {"model": {"kind": "fraction", "parts": 3, "shaded": 2}},
+          {"model": {"kind": "fraction", "parts": 6, "shaded": 1}}
+        ],
         "answer": 2,
         "hints": [
-          "What are you starting with: a third or a half?",
-          "Dividing by 2 means splitting into 2 equal parts. Which drawing splits a third?"
+          "Start with one third of a strip. What does ÷ 2 do to that third?",
+          "Split every third into 2 equal parts. How many parts does the strip have now, and how many do you shade?"
         ]
       },
       {

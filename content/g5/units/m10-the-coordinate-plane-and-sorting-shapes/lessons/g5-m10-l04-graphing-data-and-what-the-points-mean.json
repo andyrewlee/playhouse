@@ -86,11 +86,12 @@
       },
       {
         "type": "choose",
-        "say": "A graph shows a plant's height. The x-axis is weeks and the y-axis is height in centimeters. What does the point (4, 14) mean?",
+        "say": "This graph shows a plant's height. The x-axis is weeks and the y-axis is height in centimeters. What does the point mean?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 3, "y": 8}]}},
         "options": [
-          {"text": "After 14 weeks, the plant was 4 centimeters tall"},
-          {"text": "After 4 weeks, the plant was 14 centimeters tall"},
-          {"text": "The plant grew 18 centimeters"}
+          {"text": "After 8 weeks, the plant was 3 centimeters tall"},
+          {"text": "After 3 weeks, the plant was 8 centimeters tall"},
+          {"text": "The plant grew 11 centimeters"}
         ],
         "answer": 1,
         "hints": [
@@ -100,7 +101,8 @@
       },
       {
         "type": "choose",
-        "say": "On the same plant graph, what does the point (0, 2) mean?",
+        "say": "Here is another point for the same plant. What does it mean?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 2}]}},
         "options": [
           {"text": "The plant was 2 centimeters tall at the start"},
           {"text": "The plant did not grow at all"},
@@ -108,7 +110,7 @@
         ],
         "answer": 0,
         "hints": [
-          "The x-coordinate is 0. How many weeks have passed at week 0?",
+          "How far along the weeks axis is the point? How many weeks have passed there?",
           "The y-coordinate is the height. How tall was the plant when no weeks had passed?"
         ]
       },
@@ -124,7 +126,8 @@
       },
       {
         "type": "choose",
-        "say": "A hike graph has the points (2, 6) and (3, 8). The x-axis is hours and the y-axis is miles walked. How many miles did the hikers walk during the third hour?",
+        "say": "This graph shows a hike. The x-axis is hours and the y-axis is miles walked. How many miles did the hikers walk during the third hour?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 2, "y": 6}, {"x": 3, "y": 8}]}},
         "options": [{"text": "2 miles"}, {"text": "3 miles"}, {"text": "14 miles"}],
         "answer": 0,
         "hints": [
@@ -134,7 +137,8 @@
       },
       {
         "type": "choose",
-        "say": "The hike graph also has the points (3, 8) and (4, 8). What happened between hour 3 and hour 4?",
+        "say": "Here is the hike graph with one more hour. What happened between hour 3 and hour 4?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 2, "y": 6}, {"x": 3, "y": 8}, {"x": 4, "y": 8}]}},
         "options": [
           {"text": "The hikers walked 8 more miles"},
           {"text": "The hikers stopped: their miles stayed at 8"},

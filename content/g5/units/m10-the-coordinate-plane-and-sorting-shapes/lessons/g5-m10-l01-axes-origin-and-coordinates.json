@@ -114,11 +114,12 @@
       },
       {
         "type": "choose",
-        "say": "Point A is 5 units from the origin along the x-axis, then 2 units in the direction of the y-axis. Which ordered pair names point A?",
+        "say": "Which ordered pair names this point?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 5, "y": 2}]}},
         "options": [{"text": "(2, 5)"}, {"text": "(5, 2)"}, {"text": "(5, 0)"}],
         "answer": 1,
         "hints": [
-          "Which number in an ordered pair goes with the x-axis: the first or the second?",
+          "Start at the origin. How far do you go along the x-axis to get under the point?",
           "Write the distance along the x-axis first, then the distance in the direction of the y-axis."
         ]
       },
@@ -161,11 +162,12 @@
       },
       {
         "type": "choose",
-        "say": "Teddy plotted a point by going up 3 units and then right 8 units. Which ordered pair names the point Teddy really plotted?",
-        "options": [{"text": "(3, 8)"}, {"text": "(8, 3)"}, {"text": "(11, 0)"}],
+        "say": "Teddy says this point is (3, 7). Which ordered pair really names it?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 7, "y": 3}]}},
+        "options": [{"text": "(3, 7), Teddy is right"}, {"text": "(7, 3)"}, {"text": "(7, 0)"}],
         "answer": 1,
         "hints": [
-          "Teddy went right 8 units. Which coordinate tells how far right a point is?",
+          "How far right of the origin is the point? Which coordinate tells that?",
           "The x-coordinate tells how far right and comes first. The y-coordinate tells how far up and comes second."
         ]
       },

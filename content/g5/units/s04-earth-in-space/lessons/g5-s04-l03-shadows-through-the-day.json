@@ -134,10 +134,14 @@
       },
       {
         "type": "choose",
-        "say": "A shadow was 30 centimeters at 10:00 and 18 at 12:00, its shortest. About how long is it at 2:00?",
+        "say": "The shadow was shortest at 12:00. About how long will it be at 2:00?",
+        "look": {"model": {"kind": "graph", "as": "bar", "title": "A shadow in centimeters", "bars": [{"label": "10:00", "value": 30}, {"label": "11:00", "value": 22}, {"label": "12:00", "value": 18}], "step": 5}},
         "options": [{"text": "12 centimeters"}, {"text": "18 centimeters"}, {"text": "30 centimeters"}],
         "answer": 2,
-        "hints": ["Does the afternoon look like the morning, backward?", "2:00 is as long after noon as 10:00 is before it."]
+        "hints": [
+          "Does the afternoon look like the morning, backward?",
+          "2:00 is as long after noon as 10:00 is before it."
+        ]
       },
       {
         "type": "choose",

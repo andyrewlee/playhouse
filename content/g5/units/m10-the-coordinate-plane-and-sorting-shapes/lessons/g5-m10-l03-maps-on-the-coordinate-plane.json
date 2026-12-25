@@ -95,7 +95,8 @@
       },
       {
         "type": "choose",
-        "say": "On a town map, the town square is at the origin, the x-axis points east, the y-axis points north and each unit is 1 block. The bakery is at (8, 4). What does that tell you?",
+        "say": "On this town map, the town square is at the origin and each unit is 1 block. The x-axis points east and the y-axis points north. The point is the bakery. Where is it?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 8, "y": 4}]}},
         "options": [
           {"text": "4 blocks east and 8 blocks north of the town square"},
           {"text": "8 blocks east and 4 blocks north of the town square"},
@@ -109,7 +110,8 @@
       },
       {
         "type": "choose",
-        "say": "On the same map, the school is at (2, 6) and the library is at (5, 6). How many blocks apart are they?",
+        "say": "On the same map, these points are the school and the library. How many blocks apart are they?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 2, "y": 6}, {"x": 5, "y": 6}]}},
         "options": [{"text": "3 blocks"}, {"text": "6 blocks"}, {"text": "7 blocks"}],
         "answer": 0,
         "hints": [
@@ -119,12 +121,9 @@
       },
       {
         "type": "choose",
-        "say": "The library is at (5, 6) and the pool is at (5, 1). How do you walk from the library to the pool?",
-        "options": [
-          {"text": "5 blocks north"},
-          {"text": "1 block west"},
-          {"text": "5 blocks south"}
-        ],
+        "say": "The top point is the library and the bottom point is the pool. How do you walk from the library to the pool?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 5, "y": 6}, {"x": 5, "y": 1}]}},
+        "options": [{"text": "5 blocks north"}, {"text": "1 block west"}, {"text": "5 blocks south"}],
         "answer": 2,
         "hints": [
           "Which coordinate changes from the library to the pool? Does it get bigger or smaller?",
@@ -143,7 +142,8 @@
       },
       {
         "type": "choose",
-        "say": "A fire station is 3 blocks west of the bakery at (8, 4). Where should you plot it?",
+        "say": "The point is the bakery. A fire station is 3 blocks west of it. Where should you plot the fire station?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 8, "y": 4}]}},
         "options": [{"text": "(11, 4)"}, {"text": "(5, 4)"}, {"text": "(8, 1)"}],
         "answer": 1,
         "hints": [
