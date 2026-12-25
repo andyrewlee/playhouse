@@ -94,7 +94,7 @@ Two Kindergarten standards meet here: comparing two groups of up to 10 objects b
 ## If it's easy (extend)
 
 1. **How many more?** "7 is more than 4. How many more?" Count the counters with no partners (3).
-2. **Three numbers:** put out 3 cards and order them from fewest to most.
+2. **Bigger numbers:** for a child who counts far, "14 or 17? 29 or 31?" Check on the 1-50 number path.
 3. **Tricky groups:** 6 small buttons next to 4 big blocks. "Which group has more?" The blocks take up more room, so count or match to check.
 
 ## Computer science twist
