@@ -6,7 +6,7 @@ Your child will learn that a negative number times a negative number is positive
 
 ## Why it matters
 
-"A negative times a negative is a positive" is one of the most famous rules in school math, and one of the most often memorized without a reason. Without a reason it gets mixed up with adding ("two negatives make a positive, so −3 + (−4) is 7"), which is a common and costly mistake. This lesson makes the rule something your child can rebuild on their own. The distributive property argument is also your child's first real taste of how mathematicians decide what must be true: the rules for negative numbers are chosen so that the properties they already trust keep working. Next, the same sign rules carry straight over to division.
+"A negative times a negative is a positive" is one of the most famous rules in school math, and one of the most often memorized without a reason. Without a reason it gets mixed up with adding ("two negatives make a positive, so −3 + (−4) is 7"), which is a common and costly mistake. This lesson makes the rule something your child can rebuild on their own. It is also at work in every ball that bounces in a video game. The program keeps the ball's speed as a number, positive one way and negative the other, and at a wall it multiplies that number by −1. After two walls the ball is going the first way again, because two negatives have made a positive.
 
 ## Prep
 

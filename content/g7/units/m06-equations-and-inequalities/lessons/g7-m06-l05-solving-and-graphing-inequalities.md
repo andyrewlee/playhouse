@@ -6,7 +6,7 @@ Your child will solve inequalities of the form px + q > r and px + q < r, such a
 
 ## Why it matters
 
-In Grade 6 your child graphed inequalities such as x > 0.5. Now they take two steps to solve, and the numbers can be negative. Almost everything carries over from equations, with one exception: multiplying or dividing by a negative number flips the order of numbers, so the sign must flip too. Understanding why, rather than memorizing a rule, means your child can always check by testing a value. In the next lesson these inequalities answer real questions about goals and limits.
+Many real questions ask for a limit, not one number. A bus card holds $50, each ride takes $2.75, and you want at least $10 left: how many rides can you take? That is 50 − 2.75r ≥ 10, and the number of rides is being multiplied by a negative number. Almost everything carries over from equations, with one exception: multiplying or dividing by a negative number flips the order of numbers, so the sign must flip too. Understanding why means your child can always check by testing a value.
 
 ## Prep
 

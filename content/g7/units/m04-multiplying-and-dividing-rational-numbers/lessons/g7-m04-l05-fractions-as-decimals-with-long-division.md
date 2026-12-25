@@ -6,7 +6,7 @@ Your child will convert fractions and mixed numbers, positive and negative, to d
 
 ## Why it matters
 
-In the lesson on dividing signed numbers earlier in this unit, your child learned that every quotient of integers is a rational number. This lesson shows what those numbers look like as decimals, which is how calculators, spreadsheets, prices and measurements usually show them. The big idea, that the decimal of a fraction must end or repeat because there are only so many possible remainders, is a real piece of mathematical reasoning your child can explain on their own. It sets up grade 8, where your child will meet numbers like the square root of 2 and pi, whose decimals go on forever and never repeat, and learn that this is exactly what makes them irrational.
+A drill bit is marked 3/8 inch, and the digital tool that measures the hole says 0.375. A player who makes 2 shots of every 3 has a shooting percentage of 66.7, and a calculator shows 0.6666667. Which of these is exact, and which has been rounded? Your child will be able to tell. The big idea, that the decimal of a fraction must end or repeat because there are only so many possible remainders, is a real piece of mathematical reasoning your child can explain on their own. It sets up grade 8, where your child will meet numbers like the square root of 2 and pi, whose decimals go on forever and never repeat, and learn that this is exactly what makes them irrational.
 
 ## Prep
 

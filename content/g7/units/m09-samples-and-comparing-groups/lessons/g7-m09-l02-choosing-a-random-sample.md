@@ -6,7 +6,7 @@ Your child will choose a random sample in a planned way: number every member of 
 
 ## Why it matters
 
-"Random" is easy to say and hard to do: people picking by eye lean toward whatever stands out. This lesson turns random sampling into a method with steps and tools, the one survey takers and scientists use. The 36-word grid made today is a small population your child keeps using in lessons 3 and 4.
+"Random" is easy to say and hard to do: people picking by eye lean toward whatever stands out. That is why courts in the United States draw names at random for jury duty: nobody gets to choose the people they like. Survey takers and scientists do the same. Your child learns the method, step by step, on a grid of 36 words that comes back in lessons 3 and 4.
 
 ## Prep
 
