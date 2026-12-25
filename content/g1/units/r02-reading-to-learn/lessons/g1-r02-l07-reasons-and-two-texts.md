@@ -177,7 +177,7 @@ Take turns. On your turn, say one way the two things are the same or different a
 
 **You need:** a pinch of glitter or flour, a little lotion, soap, a sink, a towel
 
-Rub a little lotion on your child's hands and sprinkle on glitter as pretend germs. Shake hands, touch a toy, pick up a cup, then look where the "germs" went. Next, rinse with water only and look again, then wash with soap using the steps from Text 2. Ask "Which of the author's reasons did this show? Did water alone get the germs off?"
+Rub a little lotion on your child's hands and sprinkle on glitter as pretend germs. Hands stay away from eyes and mouths until they are washed. Shake hands, touch a toy, pick up a cup, then look where the "germs" went. Next, rinse with water only and look again, then wash with soap using the steps from Text 2. Ask "Which of the author's reasons did this show? Did water alone get the germs off?"
 
 ## Connect to life
 
