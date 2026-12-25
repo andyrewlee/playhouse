@@ -139,6 +139,14 @@ describe("math tools", () => {
 			modelProblem({ kind: "scatter", x: { name: "minutes", max: 50, step: 10 }, y, points }),
 		).toContain("on the graph")
 		expect(modelProblem({ kind: "transversal", angles: ["x"] })).toContain("8 angles")
+		expect(modelProblem({ kind: "crossing", angles: ["x"] })).toContain("4 angles")
+		expect(modelProblem({ kind: "split-angle", degrees: [120, 70], angles: ["a", "b"] })).toContain(
+			"180",
+		)
+		expect(
+			modelProblem({ kind: "inequality", from: 0, to: 5, step: 1, at: 7, side: "left" }),
+		).toContain("between")
+		expect(modelProblem({ kind: "spinner", sections: ["a", "b"], sizes: [1] })).toContain("size")
 		expect(modelProblem({ kind: "table", head: ["a", "b"], rows: [["1"]] })).toContain(
 			"each heading",
 		)

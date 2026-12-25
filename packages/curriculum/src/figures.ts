@@ -1,6 +1,6 @@
 /**
- * Drawings a child reads but never sets: scatter plots, box plots, angles made by a line across two
- * parallel lines, triangles with their labels, tables, and a thing on a ruler. They are math tools
+ * Drawings a child reads but never sets: scatter plots, box plots, angles where lines meet,
+ * triangles with their labels, tables, spinners, and a thing on a ruler. They are math tools
  * like the rest (models.ts), kept here with their shape, their rules, their words and their drawing.
  */
 import type { Paint, Prim } from "@playhouse/art"
@@ -17,21 +17,46 @@ export interface Scale {
 	step: number
 }
 
+/** The five numbers a box plot shows. */
+export interface Five {
+	low: number
+	q1: number
+	median: number
+	q3: number
+	high: number
+}
+
 export type Figure =
 	/** Points between two scales that start at 0. `fit`: the two ends of a line. `join`: joined in order. */
 	| { kind: "scatter"; x: Scale; y: Scale; points: Spot[]; fit?: Spot[]; join?: boolean }
-	/** A box plot over a number line. */
-	| {
+	/** A box plot over a number line, or two with `second`; `names` says whose each one is. */
+	| ({
 			kind: "box-plot"
 			from: number
 			to: number
 			step: number
-			low: number
-			q1: number
-			median: number
-			q3: number
-			high: number
+			second?: Five
+			names?: string[]
+	  } & Five)
+	/** Two lines that cross. `angles`: what is written at the top, right, bottom and left. */
+	| { kind: "crossing"; angles: string[]; right?: boolean }
+	/**
+	 * Angles side by side at one point, drawn to size from the right around to the left: 180 degrees
+	 * in all make a straight line, 90 a square corner. `angles`: what is written in each.
+	 */
+	| { kind: "split-angle"; degrees: number[]; angles: string[] }
+	/** All the numbers on one side of `at` on a number line; `open`: not `at` itself. */
+	| {
+			kind: "inequality"
+			from: number
+			to: number
+			step: number
+			at: number
+			side: "left" | "right"
+			open?: boolean
 	  }
+	/** A spinner cut in sections, equal unless `sizes` says how big each is beside the others. */
+	| { kind: "spinner"; sections: string[]; sizes?: number[] }
 	/**
 	 * Two parallel lines and one across them: eight angles, 1 to 4 where it meets the top line (top
 	 * left, top right, bottom left, bottom right) and 5 to 8 below. `angles`: what is written in each.
@@ -66,6 +91,10 @@ export type Figure =
 export const FIGURE_KINDS = [
 	"scatter",
 	"box-plot",
+	"crossing",
+	"split-angle",
+	"inequality",
+	"spinner",
 	"transversal",
 	"triangle",
 	"table",
@@ -98,7 +127,7 @@ export const FIGURE_TOOLS: {
 	},
 	"box-plot": {
 		about:
-			"A box plot over a number line: the lowest and highest values, the quartiles, the median.",
+			"A box plot over a number line: the lowest and highest values, the quartiles, the median. second (the same five numbers) draws another one under it, and names says whose each is.",
 		example: {
 			kind: "box-plot",
 			from: 0,
@@ -111,6 +140,34 @@ export const FIGURE_TOOLS: {
 			high: 19,
 		},
 	},
+	crossing: {
+		about:
+			'Two lines that cross. angles writes something in the angles at the top, right, bottom and left; "" leaves one empty. right: true makes them cross at square corners.',
+		example: { kind: "crossing", angles: ["", "105°", "", "x"] },
+	},
+	"split-angle": {
+		about:
+			"2 to 4 angles side by side at one point, drawn to size, from the right around to the left. degrees that add up to 180 make a straight line, and 90 a square corner. angles is what is written in each.",
+		example: { kind: "split-angle", degrees: [70, 110], angles: ["70°", "x"] },
+	},
+	inequality: {
+		about:
+			"Every number on one side of at, on a number line: a thick arrow to the left or right from a filled circle, or an open one with open: true when at itself isn't in it.",
+		example: {
+			kind: "inequality",
+			from: -5,
+			to: 5,
+			step: 1,
+			at: 2,
+			side: "right",
+			open: true,
+		},
+	},
+	spinner: {
+		about:
+			"A spinner cut in 2 to 10 sections. They are equal unless sizes gives a number for each; a section named for a color gets that color.",
+		example: { kind: "spinner", sections: ["red", "blue", "green"], sizes: [3, 2, 1] },
+	},
 	transversal: {
 		about:
 			'Two parallel lines with a line across them. angles writes something in each of the 8 angles (top left, top right, bottom left, bottom right, at the top line and then the bottom one); "" leaves one empty. Without it they are numbered 1 to 8.',
@@ -122,7 +179,7 @@ export const FIGURE_TOOLS: {
 		example: { kind: "triangle", right: true, sides: ["4", "3", "?"] },
 	},
 	table: {
-		about: "A table to read: 2 to 5 columns, 1 to 6 rows, short words or numbers.",
+		about: "A table to read: 2 to 7 columns, 1 to 6 rows, short words or numbers.",
 		example: {
 			kind: "table",
 			head: ["", "bus", "walks"],
@@ -148,6 +205,14 @@ const ScaleSchema = Schema.Struct({
 })
 const spots = Schema.mutable(Schema.Array(SpotSchema))
 const strings = Schema.mutable(Schema.Array(Schema.String))
+const numbers = Schema.mutable(Schema.Array(Schema.Finite))
+const five = {
+	low: Schema.Finite,
+	q1: Schema.Finite,
+	median: Schema.Finite,
+	q3: Schema.Finite,
+	high: Schema.Finite,
+}
 
 export const FIGURE_SCHEMAS = [
 	Schema.Struct({
@@ -163,12 +228,26 @@ export const FIGURE_SCHEMAS = [
 		from: Schema.Finite,
 		to: Schema.Finite,
 		step: Schema.Finite,
-		low: Schema.Finite,
-		q1: Schema.Finite,
-		median: Schema.Finite,
-		q3: Schema.Finite,
-		high: Schema.Finite,
+		...five,
+		second: opt(Schema.Struct(five)),
+		names: opt(strings),
 	}),
+	Schema.Struct({
+		kind: Schema.Literal("crossing"),
+		angles: strings,
+		right: opt(Schema.Boolean),
+	}),
+	Schema.Struct({ kind: Schema.Literal("split-angle"), degrees: numbers, angles: strings }),
+	Schema.Struct({
+		kind: Schema.Literal("inequality"),
+		from: Schema.Finite,
+		to: Schema.Finite,
+		step: Schema.Finite,
+		at: Schema.Finite,
+		side: Schema.Literals(["left", "right"]),
+		open: opt(Schema.Boolean),
+	}),
+	Schema.Struct({ kind: Schema.Literal("spinner"), sections: strings, sizes: opt(numbers) }),
 	Schema.Struct({ kind: Schema.Literal("transversal"), angles: opt(strings) }),
 	Schema.Struct({
 		kind: Schema.Literal("triangle"),
@@ -195,6 +274,7 @@ export const FIGURE_SCHEMAS = [
 ] as const
 
 const long = (texts: readonly string[], most: number) => texts.some((t) => t.length > most)
+const sum = (numbers: readonly number[]) => numbers.reduce((a, b) => a + b, 0)
 
 /** What can't be drawn, or undefined. */
 export function figureProblem(m: Figure): string | undefined {
@@ -219,11 +299,39 @@ export function figureProblem(m: Figure): string | undefined {
 		case "box-plot": {
 			if (!(m.step > 0) || (m.to - m.from) / m.step > 12 || m.to <= m.from)
 				return "from to to must be 1 to 12 steps"
-			const five = [m.from, m.low, m.q1, m.median, m.q3, m.high, m.to]
-			return five.some((v, i) => i > 0 && v < five[i - 1]!)
-				? "low, q1, median, q3 and high must go up, between from and to"
-				: undefined
+			for (const p of m.second ? [m, m.second] : [m]) {
+				const row = [m.from, p.low, p.q1, p.median, p.q3, p.high, m.to]
+				if (row.some((v, i) => i > 0 && v < row[i - 1]!))
+					return "low, q1, median, q3 and high must go up, between from and to"
+			}
+			if (m.names && m.names.length !== (m.second ? 2 : 1)) return "give one name for each box plot"
+			return m.names && long(m.names, 24) ? "a name takes 24 letters or fewer" : undefined
 		}
+		case "crossing":
+			if (m.angles.length !== 4) return 'give 4 angles, with "" for an empty one'
+			return long(m.angles, 12) ? "write 12 letters or fewer in an angle" : undefined
+		case "split-angle": {
+			if (m.degrees.length < 2 || m.degrees.length > 4) return "give 2 to 4 angles"
+			if (m.angles.length !== m.degrees.length) return 'write something, or "", in each angle'
+			if (m.degrees.some((d) => d < 10)) return "each angle is 10 degrees or more"
+			if (sum(m.degrees) > 180) return "together the angles are 180 degrees or less"
+			return long(m.angles, 12) ? "write 12 letters or fewer in an angle" : undefined
+		}
+		case "inequality": {
+			const marks = (m.to - m.from) / m.step
+			if (
+				!(m.step > 0) ||
+				!(marks >= 1 && marks <= 20) ||
+				Math.abs(marks - Math.round(marks)) > 1e-6
+			)
+				return "from to to must be 1 to 20 whole steps"
+			return m.at <= m.from || m.at >= m.to ? "at must be between from and to" : undefined
+		}
+		case "spinner":
+			if (m.sections.length < 2 || m.sections.length > 10) return "give 2 to 10 sections"
+			if (m.sizes && (m.sizes.length !== m.sections.length || m.sizes.some((n) => !(n > 0))))
+				return "give one size above 0 for each section"
+			return long(m.sections, 8) ? "a section takes 8 letters or fewer" : undefined
 		case "transversal":
 			if (m.angles && m.angles.length !== 8) return 'give 8 angles, with "" for an empty one'
 			return m.angles && long(m.angles, 6) ? "write 6 letters or fewer in an angle" : undefined
@@ -235,7 +343,7 @@ export function figureProblem(m: Figure): string | undefined {
 				? "an angle or a corner takes 5 letters or fewer"
 				: undefined
 		case "table":
-			if (m.head.length < 2 || m.head.length > 5) return "give 2 to 5 columns"
+			if (m.head.length < 2 || m.head.length > 7) return "give 2 to 7 columns"
 			if (m.rows.length < 1 || m.rows.length > 6) return "give 1 to 6 rows"
 			if (m.rows.some((r) => r.length !== m.head.length))
 				return "every row needs one cell for each heading"
@@ -261,7 +369,24 @@ export function figureLabel(m: Figure): string {
 		case "scatter":
 			return `a graph of ${m.y.name} against ${m.x.name}, with points at ${m.points.map((p) => `(${p.x}, ${p.y})`).join(", ")}${m.fit ? ", and a line through them" : ""}`
 		case "box-plot":
-			return `a box plot from ${m.low} to ${m.high}, the box from ${m.q1} to ${m.q3}, its line at ${m.median}`
+			return (m.second ? [m, m.second] : [m])
+				.map(
+					(p, i) =>
+						`${m.names?.[i] ? `${m.names[i]}: ` : ""}a box plot from ${p.low} to ${p.high}, the box from ${p.q1} to ${p.q3}, its line at ${p.median}`,
+				)
+				.join("; ")
+		case "crossing":
+			return `two lines that cross${m.right ? " at square corners" : ""}${said(m.angles) && `, with the angles ${m.angles.flatMap((a, i) => (a ? [`${["top", "right", "bottom", "left"][i]} ${a}`] : [])).join(", ")}`}`
+		case "split-angle": {
+			const all = sum(m.degrees)
+			return `${all === 180 ? "a straight line" : all === 90 ? "a square corner" : "an angle"} split into ${m.degrees.length} angles: ${m.angles.map((a) => a || "blank").join(", ")}`
+		}
+		case "inequality":
+			return `a number line with ${m.open ? "an open" : "a filled"} circle at ${m.at} and an arrow to the ${m.side}`
+		case "spinner": {
+			const all = sum(m.sizes ?? [])
+			return `a spinner with ${m.sections.length} ${m.sizes ? "" : "equal "}sections: ${m.sections.map((s, i) => (m.sizes ? `${s} ${Math.round((m.sizes[i]! / all) * 100)}%` : s)).join(", ")}`
+		}
 		case "transversal":
 			return `two parallel lines with a line across them, and ${m.angles ? `angles marked ${m.angles.flatMap((a, i) => (a ? [`${["top left", "top right", "bottom left", "bottom right"][i % 4]} at the ${i < 4 ? "top" : "bottom"} line ${a}`] : [])).join(", ")}` : "angles numbered 1 to 8"}`
 		case "triangle":
@@ -320,6 +445,9 @@ const dot = (cx: number, cy: number, r: number, fill: Paint, sw = 1.4): Prim => 
 	fill,
 	sw,
 })
+/** A spinner's section named for one of these is that color; the others take turns. */
+const COLORS = ["red", "blue", "green", "yellow", "orange", "purple", "pink", "white"] as const
+const SECTIONS = ["sky", "yellow", "pink", "white"] as const
 /** About how wide a text is. */
 const wide = (text: string, size: number) => text.length * size * 0.58
 const steps = (from: number, to: number, step: number) =>
@@ -356,21 +484,128 @@ export function figureArt(m: Figure): Drawing {
 			return { w, h, prims, texts }
 		}
 		case "box-plot": {
-			const [w, h, left, right, y] = [236, 74, 14, 222, 52]
+			const both = m.second ? [m, m.second] : [m]
+			const each = m.names ? 46 : 38
+			const [w, left, right, y] = [236, 14, 222, 14 + each * both.length]
 			const at = (v: number) => left + ((v - m.from) / (m.to - m.from)) * (right - left)
 			prims.push(line(left - 6, y, right + 6, y, 2))
 			for (const v of steps(m.from, m.to, m.step)) {
 				prims.push(line(at(v), y - 4, at(v), y + 4, 1.4))
 				write(String(v), at(v), y + 13, 9)
 			}
+			both.forEach((p, i) => {
+				const top = 10 + i * each + (m.names ? 8 : 0)
+				const mid = top + 13
+				const name = m.names?.[i] ?? ""
+				write(name, left - 6 + wide(name, 9) / 2, top - 9, 9)
+				prims.push(
+					line(at(p.low), mid, at(p.q1), mid, 2),
+					line(at(p.q3), mid, at(p.high), mid, 2),
+					line(at(p.low), mid - 6, at(p.low), mid + 6, 2),
+					line(at(p.high), mid - 6, at(p.high), mid + 6, 2),
+					box(at(p.q1), top, at(p.q3) - at(p.q1), 26, i ? "yellow" : "sky", 2),
+					line(at(p.median), top, at(p.median), top + 26, 3),
+				)
+			})
+			return { w, h: y + 22, prims, texts }
+		}
+		case "crossing": {
+			const [w, h, cx, cy] = [220, 140, 110, 70]
+			const [dx, dy] = m.right ? [62, 62] : [84, 52]
 			prims.push(
-				line(at(m.low), 24, at(m.q1), 24, 2),
-				line(at(m.q3), 24, at(m.high), 24, 2),
-				line(at(m.low), 17, at(m.low), 31, 2),
-				line(at(m.high), 17, at(m.high), 31, 2),
-				box(at(m.q1), 10, at(m.q3) - at(m.q1), 28, "sky", 2),
-				line(at(m.median), 10, at(m.median), 38, 3),
+				line(cx - dx, cy + dy, cx + dx, cy - dy, 2.4),
+				line(cx - dx, cy - dy, cx + dx, cy + dy, 2.4),
 			)
+			if (m.right) prims.push(path(`M${cx - 9} ${cy - 9} l9 -9 l9 9`, "none", 1.6))
+			const [top, right, bottom, left] = m.angles
+			write(top, cx, cy - (m.right ? 34 : 32), 11)
+			write(bottom, cx, cy + 32, 11)
+			if (right) write(right, cx + 24 + wide(right, 11) / 2, cy, 11)
+			if (left) write(left, cx - 24 - wide(left, 11) / 2, cy, 11)
+			return { w, h, prims, texts }
+		}
+		case "split-angle": {
+			const [w, h, cx, cy, ray] = [240, 136, 120, 118, 92]
+			const to = (degrees: number, r: number): Spot => {
+				const a = (degrees * Math.PI) / 180
+				return { x: cx + Math.cos(a) * r, y: cy - Math.sin(a) * r }
+			}
+			const all = sum(m.degrees)
+			let turned = 0
+			prims.push(line(cx, cy, cx + ray, cy, 2.4))
+			m.degrees.forEach((d, i) => {
+				const text = m.angles[i]!
+				const end = to(turned + d, ray)
+				const last = i === m.degrees.length - 1
+				prims.push(line(cx, cy, end.x, end.y, 2.4, last ? "ink" : "blue"))
+				const middle = turned + d / 2
+				const [a, half] = [(middle * Math.PI) / 180, wide(text, 11) / 2 + 3]
+				// As near the corner as the words fit between the two sides, or outside when they don't.
+				const slim = Math.abs(Math.sin(a)) * half + Math.abs(Math.cos(a)) * 8
+				const r = Math.max(34, slim / Math.tan(Math.min(d / 2, 80) * (Math.PI / 180)))
+				const out = ray + 6 + Math.abs(Math.cos(a)) * half + Math.abs(Math.sin(a)) * 6
+				const spot = to(middle, r > 74 ? out : r)
+				write(text, Math.min(w - half, Math.max(half, spot.x)), Math.max(8, spot.y), 11)
+				turned += d
+			})
+			if (all === 90) prims.push(path(`M${cx} ${cy - 11} l11 0 l0 11`, "none", 1.6))
+			if (all === 180) prims.push(dot(cx, cy, 2.6, "ink"))
+			return { w, h, prims, texts }
+		}
+		case "inequality": {
+			const [w, h, left, right, y] = [240, 52, 18, 222, 24]
+			const at = (v: number) => left + ((v - m.from) / (m.to - m.from)) * (right - left)
+			prims.push(line(left - 12, y, right + 12, y, 2))
+			const all = steps(m.from, m.to, m.step)
+			const every = all.length > 12 ? 2 : 1
+			// On a crowded line every other mark has its number, and the one with the circle always has.
+			const first = Math.max(
+				0,
+				all.findIndex((v) => Math.abs(v - m.at) < 1e-6),
+			)
+			all.forEach((v, i) => {
+				prims.push(line(at(v), y - 5, at(v), y + 5, 1.4))
+				if ((i - first) % every === 0) write(String(v).replace("-", "−"), at(v), y + 16, 9)
+			})
+			const way = m.side === "right" ? 1 : -1
+			const end = way > 0 ? right + 14 : left - 14
+			prims.push(
+				line(at(m.at), y, end, y, 5, "blue"),
+				line(end, y, end - way * 9, y - 7, 4, "blue"),
+				line(end, y, end - way * 9, y + 7, 4, "blue"),
+				dot(at(m.at), y, 6, m.open ? "white" : "blue", 2.4),
+			)
+			return { w, h, prims, texts }
+		}
+		case "spinner": {
+			const [w, h, cx, cy, r] = [140, 136, 70, 68, 60]
+			const sizes = m.sizes ?? m.sections.map(() => 1)
+			const all = sum(sizes)
+			const to = (part: number, far: number) => {
+				const a = part * 2 * Math.PI - Math.PI / 2
+				return [n2(cx + Math.cos(a) * far), n2(cy + Math.sin(a) * far)] as const
+			}
+			const names = [...new Set(m.sections)]
+			let done = 0
+			m.sections.forEach((name, i) => {
+				const part = sizes[i]! / all
+				const [from, till] = [to(done, r), to(done + part, r)]
+				const fill =
+					COLORS.find((c) => c === name.toLowerCase()) ??
+					SECTIONS[names.indexOf(name) % SECTIONS.length]!
+				prims.push(
+					path(
+						`M${cx} ${cy} L${from.join(" ")} A${r} ${r} 0 ${part > 0.5 ? 1 : 0} 1 ${till.join(" ")} Z`,
+						fill,
+						2,
+					),
+				)
+				write(name, ...to(done + part / 2, 42), m.sections.length > 6 ? 9 : 10.5)
+				done += part
+			})
+			const tip = to(0.07, 25)
+			prims.push(line(cx, cy, ...tip, 3.4), line(...tip, ...to(0.025, 17), 2.6))
+			prims.push(line(...tip, ...to(0.135, 17), 2.6), dot(cx, cy, 4.5, "ink"))
 			return { w, h, prims, texts }
 		}
 		case "transversal": {
@@ -435,10 +670,13 @@ export function figureArt(m: Figure): Drawing {
 		case "table": {
 			const size = 11
 			const widths = m.head.map((_, c) =>
-				Math.max(34, ...[m.head, ...m.rows].map((r) => wide(r[c]!, size) + 12)),
+				Math.max(
+					m.head.length > 5 ? 28 : 34,
+					...[m.head, ...m.rows].map((r) => wide(r[c]!, size) + 12),
+				),
 			)
 			const row = 20
-			const total = widths.reduce((sum, n) => sum + n, 0)
+			const total = sum(widths)
 			const all = [m.head, ...m.rows]
 			prims.push(box(2, 2, total, row * all.length, "white", 2), box(2, 2, total, row, "sky", 2))
 			for (let i = 1; i < all.length; i++)

@@ -77,9 +77,14 @@ A `model` is a math tool drawn the same way on screens, in games and on paper. I
 | A lettered shape on a grid and its `image` (seen, never set) | `{ "kind": "coordinate-plane", "min": -5, "max": 5, "points": [{ "x": 1, "y": 1 }, { "x": 4, "y": 1 }, { "x": 4, "y": 5 }], "names": ["A", "B", "C"], "join": "shape", "image": [{ "x": -1, "y": 1 }, { "x": -4, "y": 1 }, { "x": -4, "y": 5 }] }` |
 | Scatter plot or line graph with named scales; `fit` is a line's two ends, `join` joins the points (seen, never set) | `{ "kind": "scatter", "x": { "name": "minutes", "max": 50, "step": 10 }, "y": { "name": "liters", "max": 40, "step": 10 }, "points": [{ "x": 10, "y": 8 }, { "x": 40, "y": 33 }], "fit": [{ "x": 0, "y": 0 }, { "x": 48, "y": 40 }] }` |
 | Box plot (seen, never set) | `{ "kind": "box-plot", "from": 0, "to": 20, "step": 2, "low": 3, "q1": 6, "median": 10, "q3": 13, "high": 19 }` |
+| Two box plots on one line, to compare (seen, never set) | `{ "kind": "box-plot", "from": 0, "to": 20, "step": 2, "low": 3, "q1": 6, "median": 10, "q3": 13, "high": 19, "second": { "low": 1, "q1": 4, "median": 7, "q3": 9, "high": 14 }, "names": ["Team A", "Team B"] }` |
+| Two lines that cross; `angles` top, right, bottom, left; `right` for square corners (seen, never set) | `{ "kind": "crossing", "angles": ["", "105°", "", "x"] }` |
+| Angles side by side, drawn to size from the right around to the left: 180 in all is a straight line, 90 a square corner (seen, never set) | `{ "kind": "split-angle", "degrees": [70, 110], "angles": ["70°", "x"] }` |
+| Every number on one `side` of `at`; `open` leaves `at` out (seen, never set) | `{ "kind": "inequality", "from": -5, "to": 5, "step": 1, "at": 2, "side": "right", "open": true }` |
+| Spinner, equal sections unless `sizes` says otherwise (seen, never set) | `{ "kind": "spinner", "sections": ["red", "blue", "green"], "sizes": [3, 2, 1] }` |
 | Two parallel lines and one across; eight angles, numbered 1 to 8 without `angles` (seen, never set) | `{ "kind": "transversal", "angles": ["110°", "", "", "", "x", "", "", ""] }` |
 | Triangle: `sides` bottom, left, right; `angles` and `corners` bottom left, top, bottom right; also `right`, `outside`, `across` (seen, never set) | `{ "kind": "triangle", "right": true, "sides": ["4", "3", "?"] }` |
-| Table (seen, never set) | `{ "kind": "table", "head": ["", "bus", "walks"], "rows": [["Grade 7", "12", "8"], ["Grade 8", "15", "?"]] }` |
+| Table, 2 to 7 columns and 1 to 6 rows (seen, never set) | `{ "kind": "table", "head": ["", "bus", "walks"], "rows": [["Grade 7", "12", "8"], ["Grade 8", "15", "?"]] }` |
 | A bar on a ruler (seen, never set) | `{ "kind": "ruler", "unit": "inches", "length": 6, "from": 0, "to": 4, "parts": 2 }` |
 
 ### Grids
