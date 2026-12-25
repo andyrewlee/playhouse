@@ -108,6 +108,7 @@ The app's game asks which place is cozy, which thing is noisy and which food is 
 
 - Use one word per day, and only words your child can touch, taste or hear right then.
 - Give two choices: "Is the couch cozy, or is the floor cozy?"
+- If you speak another language at home, ask for its word too: "How do we say cozy?" A word they already know in one language is much quicker to learn in the next.
 - Reread the story and stop at each new word: "Close your eyes. What does a drizzle look like?"
 
 ## If your child is ready for more
