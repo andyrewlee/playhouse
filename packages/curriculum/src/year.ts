@@ -111,7 +111,14 @@ const READY_DAYS = {
 } as const
 type ReadyTrack = keyof (typeof READY_DAYS)["grades"]
 /** Grades whose check ends with one more English day: new texts read alone and one piece written from them, as public tests ask. */
-export const ALONE_DAY: ReadonlySet<LevelId> = new Set<LevelId>(["g4"])
+export const ALONE_DAY: ReadonlySet<LevelId> = new Set<LevelId>([
+	"g3",
+	"g4",
+	"g5",
+	"g6",
+	"g7",
+	"g8",
+])
 /** Grades whose check ends the math with a day of longer problems worked alone, in writing, as public tests ask. */
 export const ALONE_MATH_DAY: ReadonlySet<LevelId> = new Set<LevelId>([
 	"g3",
@@ -131,12 +138,12 @@ const LONG_READY: Partial<
 > = {
 	k3: { world: 20 },
 	g2: { english: [80, 40, 80, 80] },
-	g3: { math: [40, 40, 40, 60], english: [40, 40, 40, 80] },
+	g3: { math: [40, 40, 40, 60], english: [40, 40, 40, 80, 100] },
 	g4: { math: [40, 40, 40, 60], english: [40, 40, 40, 80, 120] },
-	g5: { math: [40, 40, 40, 60], english: 80 },
-	g6: { math: 80, english: 100 },
-	g7: { math: [60, 60, 60, 80], english: 120, world: 60 },
-	g8: { math: [60, 60, 60, 80], english: 60, world: 60 },
+	g5: { math: [40, 40, 40, 60], english: [80, 80, 80, 80, 130] },
+	g6: { math: 80, english: [100, 100, 100, 100, 140] },
+	g7: { math: [60, 60, 60, 80], english: [120, 120, 120, 120, 150], world: 60 },
+	g8: { math: [60, 60, 60, 80], english: [60, 60, 60, 60, 150], world: 60 },
 }
 const readyMinutes = (level: LevelId, track: ReadyTrack, day: number): number => {
 	const long = LONG_READY[level]?.[track] ?? READY_MINUTES

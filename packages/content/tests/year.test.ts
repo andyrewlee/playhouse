@@ -43,7 +43,7 @@ describe("the year's tracks", () => {
 				.map((s) => s.minutes)
 		expect(minutes("g1", "english")).toEqual([40, 40, 40, 40])
 		expect(minutes("g2", "english")).toEqual([80, 40, 80, 80])
-		expect(minutes("g3", "english")).toEqual([40, 40, 40, 80])
+		expect(minutes("g3", "english")).toEqual([40, 40, 40, 80, 100])
 		expect(minutes("g6", "math")).toEqual([80, 80, 80, 80])
 		expect(minutes("g7", "math")).toEqual([60, 60, 60, 80])
 		expect(minutes("g7", "english")).toEqual([120, 120, 120, 120])

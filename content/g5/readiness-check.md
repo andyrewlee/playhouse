@@ -2,13 +2,13 @@
 
 ## What this is for
 
-At the end of Grade 5, this check answers one question: is your child ready for 6th grade and middle school, and if a few things are still wobbly, what should you go back to? It looks at all 107 Common Core Grade 5 standards (34 math and 73 English language arts) in 138 short items, and then at the big ideas of the year's science and history in 21 more. The last 10 items are longer math problems that your child works alone. That makes 169 items over 10 days, all but that one played side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
+At the end of Grade 5, this check answers one question: is your child ready for 6th grade and middle school, and if a few things are still wobbly, what should you go back to? It looks at all 107 Common Core Grade 5 standards (34 math and 73 English language arts) in 138 short items, and then at the big ideas of the year's science and history in 21 more. Another 10 items are longer math problems, and the last 10 are new texts to read and a piece to write from them. Your child does those 20 alone. That makes 179 items over 11 days, all but two of the days played side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
 
-**When:** after the last units, or whenever your child has finished Grade 5. Spread the 10 days over two or three weeks, one day of the check at a time.
+**When:** after the last units, or whenever your child has finished Grade 5. Spread the 11 days over two or three weeks, one day of the check at a time.
 
 ## How to split it
 
-Today gives this check 10 days: 4 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Each math, science and history day takes about 40 minutes or less, and you can split those in two as well. The English days take longer, often an hour or more with the reading and talking, so play each one in two sittings, such as morning and afternoon.
+Today gives this check 11 days: 4 for the math, after the last math unit, 5 for the English, after the last English unit, and 2 for science and history, after the last of those units. Each math, science and history day takes about 40 minutes or less, and you can split those in two as well. The English days take longer, often an hour or more with the reading and talking, so play each one in two sittings, such as morning and afternoon.
 
 - **Math day 1:** items 1 to 19 (expressions, patterns, place value, and multiplying and dividing whole numbers and decimals).
 - **Math day 2:** items 20 to 35 (fractions, converting measurements and line plots).
@@ -18,10 +18,13 @@ Today gives this check 10 days: 4 for the math, after the last math unit, 4 for 
 - **English day 2:** items 68 to 85 (five fact texts, a poem and mixed items).
 - **English day 3:** items 86 to 103 (writing and research).
 - **English day 4:** items 104 to 138 (speaking, listening, language and mixed items).
+- **English day 5:** items 170 to 179 (three new texts read alone, and one piece written from them in one sitting).
 - **Science day 1:** items 139 to 149 (matter, food and energy, Earth's systems and water, the sun and stars).
 - **History day 1:** items 150 to 159 (the Americas before and after 1492, the growing nation, slavery and the Civil War, and how an economy works).
 
 Math day 4 stands by itself and takes about an hour, in two sittings. Do it last of the math days. **Math day 4: on your own**, below, says how to run it and how to score it.
+
+English day 5 stands by itself too and takes about two hours and 10 minutes, in two sittings. Do it last of the English days. **English day 5: on your own**, below, says how to run it and how to score the writing.
 
 The science and history days don't decide whether your child moves on to 6th grade. They show what stuck from the year and what is worth another look. A few of these items talk about slavery, hunger and people forced from their land, so read them first and choose a calm time.
 
@@ -35,6 +38,7 @@ Some items are mixed (47 to 54, 78 to 85, 131 to 138, 149, 158 and 159). They pu
 
 - **Math days:** paper and a pencil, grid paper, a hundredths grid (a 10 by 10 square drawn on grid paper), paper strips, 12 small cubes of the same size (centimeter cubes, sugar cubes or building blocks), a small box, and a ruler.
 - **Math day 4:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper.
+- **English day 5:** Losing the Night, Why We Light the Streets, Six Streets in the Dark (with its table), and the two pages after them, copied out or printed; paper and a pencil; a computer or tablet with a keyboard and a simple writing program, with the spelling checker off; a clock.
 - **Science and history days:** paper and a pencil. Some items ask you to copy a small table or a few lines onto paper first. Have a world map or globe near for the history day.
 - **English, reading:** the texts at the end of this page, copied out or printed (with the diagram, the timeline, the bar graph, the table and the three comic panels drawn as described); paper and a pencil.
 - **English, writing, speaking and language:** paper, a pencil and crayons; a computer or tablet with a keyboard and a simple writing program; a voice recorder on a phone or tablet that works without the internet; a children's dictionary and thesaurus, in print or as an app that works without the internet; the texts from English days 1 and 2.
@@ -86,6 +90,91 @@ A right answer with no reason isn't enough where the problem says explain, prove
 **What the marks mean.** Seven or more marked Got it or Getting there means your child can take a new, hard problem and work on it alone. Fewer than that is common when a child is used to help, and it isn't a reason to wait with 6th grade. Look at what the misses share. If the arithmetic was wrong, go to the lesson each item names. If the reasons were missing, ask "How do you know?" once in every lesson, and have the answer written down. If they gave up early, give one hard problem a week to work alone for 10 minutes before you say a word.
 
 **The next day.** Choose two problems, one they are proud of and one that went wrong. Ask them to teach you the first. For the second, say "Show me where you were sure and where you weren't," and let them try again.
+
+## English day 5: on your own
+
+On the other days you sit side by side, and you can give a hint. Today your child works alone, on purpose. Public schools test reading every year from Grade 3 to Grade 8. Those tests ask for things the other days of this check don't: reading new texts with nobody to talk to, answering in writing, and writing a whole piece from the texts in one sitting. Middle school asks for the same. Today shows whether your child can do that.
+
+### Running the day
+
+- **Before you start.** Print or copy the three texts, Questions to Answer on Your Own and Your Writing Task, from the end of this page. Don't read or talk about them first. Say: "Today you're the only one working. I can't help, and that's fine. Do what you can."
+- **First sitting, about 50 minutes.** Your child reads the three texts and answers the six questions on paper. They may look back, underline and write in the margins.
+- **Second sitting, about 80 minutes.** Do it after a long break or the next morning. Your child reads the writing task, plans on paper for about 10 minutes, types the piece, then reads it over and fixes it for about 10 minutes. The texts and their answers stay on the table.
+- **What you may do.** Read the directions aloud, help with the computer, and say "Keep going" or "Take a break."
+- **What you may not do.** Explain a text, say what a word means, spell a word, or say which side you would choose. Turn off the spelling checker and any program that writes for people.
+- **Time.** The clock is there to help you plan, not to stop anyone. If your child is still working well when the time is up, let them finish, and write down how long it took.
+- **If typing is still slow.** Your child can write by hand. Mark item 179 Not yet, and score the writing the same way.
+- **If the first text is too hard.** Stop there. Mark items 170 to 175 Not yet and leave the writing for another month. A child who is worn out by the reading can't show you their writing.
+
+### Scoring the writing
+
+You don't need training to score this. Read the three samples below first. Then read your child's piece twice: once for what it says, and once for how the sentences are made. Give three scores, one at a time. For each, ask which description, and which sample, it is most like. If you can't decide between two scores, give the lower one and say what would have made it the higher one. Don't score the side your child chose. Yes, no and "only on some streets" can all earn full marks.
+
+**Opinion and order (item 176)**
+
+- **4:** The opening gives the topic and a clear opinion. Each reason has its own paragraph, in an order that builds. Linking words show how reasons and facts connect. The ending does more than repeat the opinion.
+- **3:** A clear opinion, reasons in a sensible order, an opening and an ending. Some links are plain (first, second, also), or the ending only repeats.
+- **2:** There is an opinion, but the reasons overlap or wander, or the opening or the ending is missing.
+- **1:** An opinion with no real reasons, or no clear opinion.
+
+**Facts that support the reasons (item 177)**
+
+- **4:** Exact facts from all three texts, in your child's own words, each fitted to the right reason. The piece names the texts and explains what the facts show.
+- **3:** True facts that fit, from at least two texts. The piece names one or two of the texts and explains some of the facts.
+- **2:** The facts are true but listed with little explaining, or the reader can't tell which text they came from, or they all come from one text.
+- **1:** Only one or two facts, or facts that are wrong, or sentences mostly copied from the texts.
+
+**Sentences and spelling (item 178)**
+
+- **2:** Most sentences are complete and not all alike, with correct capitals, commas and end marks. Grade 5 words are mostly spelled right. A few slips don't slow the reader.
+- **1:** Several run-ons, fragments, tense shifts or misspelled words. The reader has to slow down.
+- **0:** So many mistakes that parts can't be understood.
+
+**What the scores mean.** For opinion and for facts, 4 or 3 is Got it, 2 is Getting there and 1 is Not yet. For sentences, 2 is Got it, 1 is Getting there and 0 is Not yet. A child with a 3, a 3 and a 2 is ready to write from sources in middle school.
+
+### Three samples to score by
+
+These were written for this guide. Children didn't write them.
+
+#### Sample A: opinion 4, facts 4, sentences 2
+
+> **Turn Them Down, Not Off**
+>
+> At two in the morning, almost everyone in Alder Falls is asleep, but 1,200 streetlights are wide awake. I think the town should dim its streetlights by half from midnight to 5 a.m. on small streets, and keep them bright at busy corners.
+>
+> The first reason is that too much light harms living things. "Losing the Night" explains that many birds fly at night when they migrate, and that bright buildings can pull them off course. In October 2023, nearly 1,000 birds died in one night at a single building in Chicago. Alder Falls is much smaller than Chicago, but birds fly over small towns too.
+>
+> Another reason is money. According to the report on the Alder Falls test, dimming would save the town about $18,000 a year. That is one fifth of what it pays for streetlights now. The town could use that money for something people are awake to enjoy.
+>
+> Some people worry about safety, and they have a point. "Why We Light the Streets" says that lights at intersections cut crashes that hurt people by about 27 percent. That is exactly why I would leave the corners bright. It also says that serious crime went down in New York when very bright lights were added, but those lights were much brighter than a normal streetlight, so we can't be sure what a normal one does. In our own town's test, there were two crashes before and two crashes during the dimming. The test was only three months long, so the town should keep counting.
+>
+> We don't have to choose between a safe town and a dark sky. If we put the light where people need it, we can have both, and maybe we will look up and see something we have been missing.
+
+**Why.** The opinion is exact, and each paragraph has its own reason. The facts come from all three texts, the texts are named, and each fact is explained ("That is exactly why..."). It is fair to the other side and careful about what the short test can prove.
+
+#### Sample B: opinion 3, facts 2, sentences 2
+
+> I think Alder Falls should dim the streetlights at night. There are three reasons why.
+>
+> First, it is better for animals. Birds can get confused by lights and crash into buildings. A lot of birds died in Chicago.
+>
+> Second, it saves money. The town would save $18,000. That is alot of money that could be used for other things like parks.
+>
+> Third, you can see more stars. Most people in North America can't see the Milky Way. In Flagstaff they have a law about lights so they can see the stars. It would be cool to see the Milky Way here.
+>
+> Some people think it is not safe. But in the test there were not more crashes. So it is safe.
+>
+> In conclusion, Alder Falls should dim the streetlights because it is better for animals, saves money, and you can see more stars.
+
+**Why.** It is clear and complete, with three separate reasons, so the opinion is a 3. The facts are true, but they are listed. The reader can't tell which text they came from, and "So it is safe" claims more than a three-month test on six streets can show. To reach a 3 for facts, it needs phrases such as "In 'Losing the Night,' I read that," and a sentence after two of the facts that says what they show.
+
+#### Sample C: opinion 2, facts 1, sentences 1
+
+> I think they should not turn off the lights because it is scary in the dark. when I walk my dog at night I like the lights on. What if somebody trips and they get hurt then they would be mad at the town. Also my cousin lives in a place with no streetlights and you cant see anything there. She has a trampoline. So the lights should stay on and maybe get more lights.
+
+**Why.** There is an opinion and one reason, but the cousin's trampoline has nothing to do with it, and there is no real opening. Nothing comes from the texts, though "Why We Light the Streets" is full of facts that would help this side. The task asks about dimming after midnight, not turning lights off. One sentence runs on, and a capital and an apostrophe are missing.
+
+**What to do next.** Tell your child one thing that worked, in their own words from the page. Then choose one thing to work on, from the lowest score, and do the lesson that item names. In a month, try a new question on two articles your child hasn't read, with the same guide.
 
 ## The texts
 
@@ -452,3 +541,117 @@ C. A bag costs $3.75. The store takes $25 off any order over $300. What does the
 D. Each bag weighs 40 pounds. A cart can carry 500 pounds at most. How many trips does the cart make?
 
 E. Half of the top of one bed is planted with tomatoes. One third of the rest is planted with basil. How many square feet are basil?
+
+### Losing the Night
+
+*English day 5. Your child reads this and the next two texts alone (items 170 to 179). The facts are real.*
+
+Go outside on a clear night, far from any town, and you may see a pale band of light stretched across the whole sky. That band is the Milky Way, the huge family of stars that our Sun belongs to. For most of human history, anyone could see it by looking up. Today, nearly 80 of every 100 people in North America live where they can't see it at all, even when there are no clouds.
+
+The stars haven't gone anywhere. They are hidden by light. Streetlights, signs, parking lots and windows send some of their light upward, where it bounces off tiny drops of water and dust and makes the sky glow. Scientists call this glow light pollution. Just as a loud party can drown out a quiet song, the glow of a city drowns out the stars.
+
+#### More Than a Pretty View
+
+Losing the stars is sad for people who love to look at them, but animals can lose much more. Many songbirds migrate at night, flying in the dark for hundreds of miles between their summer and winter homes. Bright buildings can pull them off course, and tired, confused birds fly into the glass. In October 2023, nearly 1,000 birds died in a single night at one large building beside a lake in Chicago.
+
+Night-flying insects have trouble too. Moths that should be visiting flowers circle a lamp until morning instead. Even trees can be fooled. Next to a bright streetlight, some trees keep their leaves later into the fall than the trees around them.
+
+#### A City That Chose the Dark
+
+Flagstaff, Arizona, has scientists who study the stars, and in 1958 it became one of the first cities in the world to pass a law about outdoor light. In 2001 it was named the first International Dark Sky City. Flagstaff isn't a dark place to live. People there still drive to work, walk home and play ball at night. Many of its lamps have **shields**, covers that send the light down to the ground, where it is useful, and not up into the sky, where it is wasted.
+
+On a clear night, people in the middle of Flagstaff can still look up and see the Milky Way.
+
+### Why We Light the Streets
+
+*The facts are real.*
+
+Imagine walking home through a town three hundred years ago. After sunset, most streets were black. People carried lanterns, or paid a boy with a torch to walk in front of them, and they watched for holes, puddles and thieves. When cities began to put up lamps, first with oil, then with gas and finally with electricity, people were delighted. A lighted street stayed alive after dark. Shops could stay open, and neighbors could visit one another.
+
+Light still does important work at night. The first job is to keep people from being hurt. Drivers can't avoid what they can't see. Engineers who study roads have found that putting lights at intersections, the places where roads cross, cuts crashes that injure people by about 27 percent.
+
+#### Does Light Stop Crime?
+
+Many people feel safer on a bright street, but feeling safer and being safer aren't always the same. In 2016, New York City tried a careful experiment. Workers put tall, very bright lights outside some groups of apartment buildings and not outside others, and researchers compared the two. Where the lights were added, serious crimes outdoors at night fell by about 36 percent.
+
+That is strong evidence, but it comes with a warning. The lights in the experiment were much brighter than ordinary streetlights, and everybody noticed them. The researchers couldn't say whether ordinary lamps would do as much, or whether the effect would last for years.
+
+#### Better Light, Not Just More Light
+
+More light isn't always better light. A lamp that shines straight into a driver's eyes causes glare, which makes it harder to see a person at the edge of the road. A lamp that shines up at the clouds helps nobody. Today, engineers can aim a lamp downward, choose a softer color and turn it down when few people are out. A good streetlight, they say, is one you don't notice. You notice only the sidewalk.
+
+### Six Streets in the Dark
+
+*A report from the Alder Falls town newsletter. The town and its numbers are made up. Copy the table with the text.*
+
+The Alder Falls town council will soon decide whether to dim the town's 1,200 streetlights by half every night from midnight to 5 a.m. The lights wouldn't go out. They would shine half as brightly.
+
+To see how it would work, the town tried it on six streets for three months, from September through November. Here is what the town learned.
+
+| What the town looked at | What it found |
+| --- | --- |
+| Cost of all the streetlights now | $90,000 a year |
+| Money saved if all of them were dimmed | about $18,000 a year |
+| Crashes on the six streets, same three months last year | 2 |
+| Crashes on the six streets during the test | 2 |
+| Neighbors who liked the change | 58 of 100 asked |
+| Neighbors who didn't like it | 30 of 100 asked |
+| Neighbors who had no opinion | 12 of 100 asked |
+
+Neighbors had plenty to say. "I slept better, and one night I counted eleven stars from my own front steps," said Priya Raman, who lives on Mill Street. Ed Kowalski, who leaves for his job at the bakery at 3:30 in the morning, felt differently. "Most people never saw the difference, because they were in bed," he said. "I'm the one walking in it."
+
+The council will vote on the first Tuesday in March. It is asking people of every age to write and say what they think.
+
+### Questions to Answer on Your Own
+
+*Hand this page to your child with the three texts. The answers are in items 170 to 175.*
+
+You may look back at the texts as often as you like. Write your answers on paper.
+
+**1.** Part A: Which sentence tells a main idea of Losing the Night?
+
+- A. Flagstaff has more scientists who study the stars than other cities do.
+- B. Too much light at night hides the stars and harms living things.
+- C. People long ago enjoyed looking at the sky more than people do now.
+- D. Birds should be kept away from tall buildings while they migrate.
+
+Part B: Which **two** details best support that main idea?
+
+- A. Nearly 80 of every 100 people in North America can't see the Milky Way.
+- B. People in Flagstaff still play ball at night.
+- C. The Milky Way is the family of stars that our Sun belongs to.
+- D. Bright buildings can pull songbirds off course, and they fly into the glass.
+- E. Flagstaff was named the first International Dark Sky City in 2001.
+
+**2.** Part A: The text says "the glow of a city drowns out the stars." What two things does the writer compare in that sentence, and what does "drowns out" mean here?
+
+Part B: In Why We Light the Streets, what does **glare** mean?
+
+- A. an angry look that lasts a long time
+- B. a lamp that has stopped working at night
+- C. a soft light that is easy to look at
+- D. a strong light that makes it hard to see
+
+**3.** In Why We Light the Streets, the writer doesn't want readers to be too sure about the experiment in New York City. Copy one sentence that shows this, and explain it in your own words.
+
+**4.** Losing the Night says that too much light is bad for several kinds of living things. For which one does the writer give the strongest evidence? For which one does the writer give none that you could check? Explain.
+
+**5.** Losing the Night and Why We Light the Streets are about different sides of the same subject. Write one thing that both writers agree on. Give a detail from each text that shows it.
+
+**6.** Somebody says, "The test in Alder Falls proves that dimming the lights is safe." Do you agree? Use two facts from the table or the report. Write three or four sentences.
+
+### Your Writing Task
+
+*Hand this page to your child at the start of the second sitting.*
+
+The Alder Falls town council is asking people of every age what they think.
+
+**Should Alder Falls dim its streetlights by half from midnight to 5 a.m.? Write an opinion piece for the council.**
+
+- State your opinion clearly in your opening. You may say yes, no, or only in some places.
+- Give at least two reasons. Put each one in its own paragraph.
+- Support your reasons with facts from all three texts, and say which text each fact came from.
+- Tell what somebody who disagrees might say, and answer it.
+- End in a way that leaves the council with something to think about.
+
+Plan for about 10 minutes. Type your piece. Then read it from the top, as if you were on the council, and fix what you find.

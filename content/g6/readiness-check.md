@@ -2,13 +2,13 @@
 
 ## What this is for
 
-At the end of Grade 6, this check answers one question: is your child ready for 7th grade, and if a few things are still wobbly, what should you go back to? It looks at all 121 Common Core Grade 6 standards (42 math and 79 English language arts, including 10 for reading history) in 151 short items. Another 22 items look back at the year's five science units and four history units. The last 10 items are longer math problems that your child works alone. That makes 183 items over 10 days, all but that one played side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
+At the end of Grade 6, this check answers one question: is your child ready for 7th grade, and if a few things are still wobbly, what should you go back to? It looks at all 121 Common Core Grade 6 standards (42 math and 79 English language arts, including 10 for reading history) in 151 short items. Another 22 items look back at the year's five science units and four history units. Another 10 items are longer math problems, and the last 10 are new texts to read and a piece to write from them. Your child does those 20 alone. That makes 193 items over 11 days, all but two of the days played side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
 
-**When:** after the last units, or whenever your child has finished Grade 6. Spread the 10 days over two or three weeks, one day of the check at a time.
+**When:** after the last units, or whenever your child has finished Grade 6. Spread the 11 days over two or three weeks, one day of the check at a time.
 
 ## How to split it
 
-Today gives this check 10 days: 4 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Each math day has about 20 items with drawing and graphing in many of them, so split it into two sittings of about 40 minutes, on the same day or the next. The English days hold more reading and writing, so split each one into two or three sittings of about 40 minutes. The science day and the history day take about 40 minutes each.
+Today gives this check 11 days: 4 for the math, after the last math unit, 5 for the English, after the last English unit, and 2 for science and history, after the last of those units. Each math day has about 20 items with drawing and graphing in many of them, so split it into two sittings of about 40 minutes, on the same day or the next. The English days hold more reading and writing, so split each one into two or three sittings of about 40 minutes. The science day and the history day take about 40 minutes each.
 
 - **Math day 1:** items 1 to 17 (ratios, rates, percents, dividing fractions, decimals, factors and multiples).
 - **Math day 2:** items 18 to 38 (negative numbers, the coordinate plane, expressions and equations).
@@ -18,10 +18,13 @@ Today gives this check 10 days: 4 for the math, after the last math unit, 4 for 
 - **English day 2:** items 69 to 86 and 123 to 130 (four fact texts, mixed items and word meanings).
 - **English day 3:** items 87 to 105, 111 to 113 and 131 to 135 (writing and research, then presenting and polishing it).
 - **English day 4:** items 106 to 110 and 140 to 151 (a discussion, listening, and reading history).
+- **English day 5:** items 184 to 193 (four new sources read alone, and one piece written from them in one sitting).
 - **Science day 1:** items 152 to 164 (particles, chemical reactions, forces, energy, waves and signals).
 - **History day 1:** items 165 to 173 (early people and farming, Mesopotamia and Egypt, India and China, Greece and Rome).
 
 Math day 4 stands by itself and takes about an hour and 20 minutes, in two sittings. Do it last of the math days. **Math day 4: on your own**, below, says how to run it and how to score it.
+
+English day 5 stands by itself too and takes about two hours and 20 minutes, in two sittings. Do it last of the English days. **English day 5: on your own**, below, says how to run it and how to score the writing.
 
 The science and history days don't decide whether your child moves on. They show what has stuck and what is worth another look. Most items use a made-up place or a new set of numbers, so your child has to use the idea and can't just remember the lesson.
 
@@ -35,6 +38,7 @@ Some items are mixed (51 to 59, 79 to 86, 131 to 139, 150 to 151, 162 to 164 and
 
 - **Math days:** paper and a pencil, grid paper (with some sheets showing all four quadrants, axes from −10 to 10), a hundredths grid (a 10 by 10 square drawn on grid paper), and a ruler.
 - **Math day 4:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper.
+- **English day 5:** The Road in the Way, Built for Hooves and Paws, The Camera Checker's Notebook, Three Roads, Before and After, and the two pages after them, copied out or printed; paper and a pencil; a computer or tablet with a keyboard and a simple writing program, with the spelling and grammar checkers off; a clock.
 - **English, reading:** the texts at the end of this page, copied out or printed (with the table and the bar graph drawn as described); paper and a pencil. You'll read two parts in the play.
 - **English, any day (writing, speaking and language):** paper and a pencil; a computer or tablet with a keyboard and a simple writing program; a voice recorder on a phone or tablet that works without the internet; a dictionary and a thesaurus, in print or as an app that works without the internet; the texts from English days 1 and 2; for the research project, a library book about honeybees and a website you choose together; and the honey harvest graph for item 109, drawn as that item describes.
 - **English day 4:** Walking to Freedom, its timeline, the walker's diary and the newspaper column, from the end of this page, copied out or printed; your child's History reading log from unit R03; paper and a pencil.
@@ -87,6 +91,89 @@ A right answer with no reason isn't enough where the problem says explain, prove
 **What the marks mean.** Seven or more marked Got it or Getting there means your child can take a new, hard problem and work on it alone. Fewer than that is common when a child is used to help, and it isn't a reason to wait with 7th grade. Look at what the misses share. If the arithmetic was wrong, go to the lesson each item names. If the reasons were missing, ask "How do you know?" once in every lesson, and have the answer written down. If they gave up early, give one hard problem a week to work alone for 10 minutes before you say a word.
 
 **The next day.** Choose two problems, one they are proud of and one that went wrong. Ask them to teach you the first. For the second, say "Show me where you were sure and where you weren't," and let them try again.
+
+## English day 5: on your own
+
+On the other days you sit side by side, and you can give a hint. Today your child works alone, on purpose. Public schools test reading every year from Grade 3 to Grade 8. Those tests ask for things the other days of this check don't: reading new sources with nobody to talk to, answering in writing, and writing a whole piece from the sources in one sitting. Today shows whether your child can do that too.
+
+### Running the day
+
+- **Before you start.** Print or copy the four sources, Questions to Answer on Your Own and Your Writing Task, from the end of this page. Don't read or talk about them first. Say: "You're on your own today. I can't help with the reading or the writing. Do what you can, and tell me when you're done."
+- **First sitting, about 60 minutes.** Your child reads the four sources and answers the six questions in writing. They may look back, underline and write in the margins.
+- **Second sitting, about 80 minutes.** Do it after a long break or the next morning. Your child reads the writing task, plans for about 10 minutes, types the piece, then reads it over and revises for about 15 minutes. The sources and their answers stay on the table.
+- **What you may do.** Read the directions aloud, help with the computer, and say "Keep going" or "Take a break."
+- **What you may not do.** Explain a source, say what a word means, spell a word or suggest an idea. Turn off the spelling and grammar checkers and any program that writes for people.
+- **Time.** The clock is there to help you plan, not to stop anyone. If your child is still working well when the time is up, let them finish, and write down how long it took.
+- **If typing is still slow.** Your child can write by hand. Mark item 193 Not yet, and score the writing the same way.
+- **If the first source is too hard.** Stop there. Mark items 184 to 189 Not yet and leave the writing for another month.
+
+### Scoring the writing
+
+You don't need training to score this. Read the three samples below first. Then read your child's piece twice: once for what it says, and once for how the sentences are made. Give three scores, one at a time. For each, ask which description, and which sample, it is most like. If you can't decide between two scores, give the lower one and say what would have made it the higher one.
+
+**Ideas and order (item 190)**
+
+- **4:** The opening tells what the piece will explain and why it matters. Each paragraph has one job, and each leads to the next. Links show how ideas connect (as a result, however, for the same reason). The ending grows out of the explanation. The style is formal.
+- **3:** A clear topic, paragraphs in a sensible order, an opening and an ending. Some links are plain (first, also, next), or the ending only repeats. The style is mostly formal.
+- **2:** You can tell the topic, but the piece answers only part of the task, or ideas are mixed together, or the opening or the ending is missing.
+- **1:** A few sentences that don't add up to an explanation.
+
+**Evidence and explaining (item 191)**
+
+- **4:** Well-chosen facts from at least three sources, in your child's own words, with the sources named. The writing explains how each fact fits, and puts facts from different sources together.
+- **3:** Facts that fit from at least two sources, with one or two sources named. The writing explains most of them.
+- **2:** Facts are listed with little explaining, or come from one source, or the reader can't tell where they came from.
+- **1:** Only one or two facts, or facts that are wrong, or sentences mostly copied.
+
+**Sentences and spelling (item 192)**
+
+- **2:** Most sentences are complete and varied, with correct punctuation. Grade 6 words are mostly spelled right. A few slips don't slow the reader.
+- **1:** Several run-ons, fragments, unclear pronouns or misspelled words. The reader has to slow down.
+- **0:** So many mistakes that parts can't be understood.
+
+**What the scores mean.** For ideas and for evidence, 4 or 3 is Got it, 2 is Getting there and 1 is Not yet. For sentences, 2 is Got it, 1 is Getting there and 0 is Not yet. A child with a 3, a 3 and a 2 can explain a new subject from sources the way Grade 6 asks.
+
+### Three samples to score by
+
+These were written for this guide. Students didn't write them.
+
+#### Sample A: ideas 4, evidence 4, sentences 2
+
+> **A Road for Everyone**
+>
+> For a driver, a highway joins two places. For a deer, it cuts one place in half. Wildlife crossings, which are bridges and tunnels built for animals, solve a problem that hurts both people and wildlife, but they work only when they are designed for the way animals really behave.
+>
+> The first part of the problem is easy to see. "The Road in the Way" reports that drivers in Wyoming hit about 7,600 large animals a year, and that an average crash with a deer costs about $11,600. The second part is harder to see. Many animals never try to cross at all. When a group of bears is trapped on one side of a highway, it cannot find new mates, and over many years the whole group grows weaker. In other words, a road can harm an animal that no car ever touches.
+>
+> Crossings help with both problems. On Highway 191 near Pinedale, Wyoming, the table shows about 85 collisions a year before crossings were built and about 17 a year after. That is a drop of 80 percent. In Banff National Park in Canada, crashes with elk and deer fell by more than 96 percent.
+>
+> A bridge by itself, however, is not enough. Animals have to find it, so builders put up miles of fence that lead to it like a funnel. In another part of Wyoming, a fence was built with no safe crossing, and almost as many deer were killed as before. The shape matters too. "Built for Hooves and Paws" explains that grizzly bears and deer like crossings that are high, wide and short, while black bears and cougars choose ones that are long, low and narrow. Finally, people have to be patient. Some grizzlies took five years to trust the crossings, and the writer of "The Camera Checker's Notebook" watched a young deer stop, sniff and turn back many times before it walked over.
+>
+> A good crossing is not really a bridge. It is an invitation, and the animals decide whether to accept it. When engineers learn to think like a deer or a bear, the road can finally belong to everyone.
+
+**Why.** It answers all three parts of the task, and each paragraph leads to the next. It uses all four sources and names most of them. It puts facts together from different places: the five years from one source and the young deer from another make one point about patience.
+
+#### Sample B: ideas 3, evidence 2, sentences 2
+
+> Wildlife crossings are bridges and tunnels that help animals get across roads. This essay will explain why roads are a problem and how crossings help.
+>
+> Roads are a problem because animals get hit by cars. In Wyoming about 7,600 animals get hit every year. It also costs a lot of money. A crash with a deer costs $11,600. Animals also can't get to the other side to find food or mates.
+>
+> Crossings help because animals can go over or under the road. In Banff there are 6 overpasses and 38 underpasses. There are also fences so the animals don't go on the road. Collisions went down by 80 percent. In Wyoming they built 8 crossings and collisions went down there too.
+>
+> Different animals like different crossings. Grizzly bears like big ones and black bears like small ones. It took five years for some animals to use them.
+>
+> In conclusion, wildlife crossings are a good solution. They help animals and people be safe.
+
+**Why.** It covers the whole task in a sensible order, so the ideas earn a 3. The facts are right, but they come one after another with no source named, and hardly any "why": why do fences matter, and why did it take five years? To reach a 3 for evidence, it needs the names of two sources and a sentence after some of the facts that explains them.
+
+#### Sample C: ideas 2, evidence 1, sentences 1
+
+> Animals get hit by cars alot and its really sad. I saw a dead raccoon by the road one time and my mom said dont look. They should make more bridges for animals because they have them in Canada and they work good. The bears use them and the deer. If I was a bear I would use it. People should also slow down when they drive because they go way to fast and it is dangerous for everybody not just animals.
+
+**Why.** The topic is there, but it answers only part of the task and drifts to fast drivers. There is no real opening. Only one fact comes from the sources (Canada has crossings that work), with no number and no source named. Several words and apostrophes are wrong, and the style is chatty.
+
+**What to do next.** Tell your child one thing that worked, in their own words from the page. Then choose one thing to work on, from the lowest score, and do the lesson that item names. In a month, try a new question on two or three articles your child hasn't read, with the same guide.
 
 ## The texts
 
@@ -475,3 +562,118 @@ C. The tank is filled to 4/5 of its volume. One cubic foot is about 7.5 gallons.
 D. A hose puts in 3 gallons every 2 minutes. How long does it take?
 
 E. Each fish needs 2.5 gallons of water. There are 4 red fish for every 5 blue fish. If the tank has as many fish as it can, how many of each color are there?
+
+### The Road in the Way
+
+*English day 5, source 1. Your child reads this and the next three sources alone (items 184 to 193). The facts are real.*
+
+A highway connects people. It lets a family visit relatives three hundred miles away and brings oranges to towns where no orange tree could grow. For the animals that lived there before the pavement did, the same highway may be the most dangerous thing in the landscape.
+
+The danger is easiest to see in places where large animals travel. In Wyoming, herds of mule deer and pronghorn, a fast, tan-and-white animal that looks something like an antelope, walk long distances each spring and fall between their summer and winter ranges. Their routes are far older than the roads that now cross them. From 2016 to 2020, drivers in Wyoming hit an average of about 7,600 large wild animals a year. Most of them were deer. When repairs and injuries are added together, an average crash with a deer costs about $11,600, and some crashes cost lives.
+
+#### The animals that never cross
+
+Collisions, however, are only the part of the problem that we can count from the roadside. Traffic also stops animals from crossing at all. Biologists who fit deer, elk and pronghorn with radio collars can follow their movements on a map, and in some places the dots gather along a highway as if they had come to a brick wall. The animals are alive, but they can't reach the grass, the water or the shelter on the other side.
+
+Over many years, this quiet kind of harm can grow serious. When a small group of bears is cut off by a busy highway, its members can't find mates from other groups. Each new generation becomes more closely related than the last, and the group grows weaker and less able to survive disease. Scientists say that it may take fifty years to measure what a road has done to a population of grizzly bears. By then, of course, the damage has already been done.
+
+A road, in other words, can **fragment** a wilderness: it can turn one large home into several small ones, none of them quite big enough.
+
+### Built for Hooves and Paws
+
+*Source 2. The facts are real.*
+
+The Trans-Canada Highway runs straight through Banff National Park, in the Rocky Mountains. When engineers began widening it from two lanes to four in the 1980s, they faced a question that few road builders had ever taken seriously. How do you persuade a wolf to use a bridge?
+
+Today the park has 44 crossings made for wildlife: six wide overpasses and 38 underpasses. The overpasses don't look like bridges to a person driving beneath them, and they aren't meant to look like bridges to a wolf. They are covered with soil, grass, shrubs and trees, so that an animal can walk across the highway without leaving the forest. Tall fences run along both sides of the road for about 50 miles. The fences do two jobs. They keep animals off the pavement, and they guide them, like a funnel, toward the nearest crossing.
+
+#### Did it work?
+
+Since the fences and crossings were built, collisions between vehicles and wildlife in the park have fallen by more than 80 percent. For elk and deer alone, they have fallen by more than 96 percent. Tracks and cameras have recorded eleven kinds of large mammals using the crossings, more than 150,000 times by 2012.
+
+The animals didn't all agree about when to begin. Elk were bold enough to use some crossings while workers were still building them. Grizzly bears and wolves were far more wary, and some took as long as five years to trust the new structures. Had the park measured success after a single year, it might have decided that the crossings were a failure.
+
+#### One size doesn't fit all
+
+The animals didn't agree about design, either. Grizzly bears, wolves, elk, moose and deer choose crossings that are high, wide and short, where they can see what lies ahead. Black bears and cougars tend to prefer the opposite: long, low, narrow underpasses, where they can stay hidden. A park that built only one kind of crossing would be helping only some of its animals.
+
+Researchers noticed one more thing. When people used a crossing, animals used it less. For that reason, people aren't allowed on Banff's overpasses at all. The best thing visitors can do for the crossings, it turns out, is to stay off them.
+
+### The Camera Checker's Notebook
+
+*Source 3. The writer and the place are made up, but the way the animals behave comes from real studies.*
+
+**April 6.** My first day as a volunteer at the new overpass. My job is to climb up once a week, change the memory cards in the two cameras, and write down what they saw. The overpass opened last month. It looks like a strip of hillside somebody laid across the highway. This week's visitors: one coyote, four magpies, and me.
+
+**April 20.** Deer! Nine of them, all gathered at the west end. In the pictures, they stand at the edge for twenty minutes. One young buck walks a few steps out, lifts his nose, and runs back. He does it again. And again. By morning, all nine have gone back the way they came. I was so disappointed that I almost forgot to write down the time.
+
+**May 11.** The young buck crossed. The camera caught him at 5:14 in the morning, in the middle of the bridge, with one ear turned toward the trucks below. At 5:21, six others followed. My supervisor, Dr. Imani Brooks, says that deer learn from one another. "You don't have to convince the whole herd," she told me. "You have to convince the first one."
+
+**July 2.** Bad week. Somebody has been riding a bicycle over the overpass, though the sign says not to. After each ride, the cameras show no deer for two or three nights. I have moved the sign to where nobody can miss it.
+
+**October 19.** The fall migration has started. This week we counted 212 deer and 31 pronghorn. They hardly slow down now. A fawn born this summer trotted over the highway behind her mother as if the bridge had always been there. To her, it has.
+
+### Three Roads, Before and After
+
+*Source 4. The numbers for the two roads in Wyoming are real and rounded. Copy the table.*
+
+| Place | What was built | Before | After |
+| --- | --- | --- | --- |
+| Highway 191 near Pinedale, Wyoming | 2 overpasses, 6 underpasses, fences | about 85 collisions a year | about 17 collisions a year |
+| Highway 30 at Nugget Canyon, Wyoming (12 miles), first try | fences and flashing lights, no safe crossing | about 130 deer killed a year | almost as many as before |
+| Highway 30 at Nugget Canyon, Wyoming, second try | 7 underpasses, fences | about 130 deer killed a year | fewer than 26 deer killed a year |
+
+**What it costs.** One underpass costs roughly $675,000 to $950,000, and fences cost about $200,000 a mile. A large project with several crossings can cost as much as $30 million. Engineers expect a crossing to last about 75 years.
+
+### Questions to Answer on Your Own
+
+*Hand this page to your child with the four sources. The answers are in items 184 to 189.*
+
+You may look back at the sources as often as you like. Write your answers on paper or type them.
+
+**1.** Part A: What is the central idea of The Road in the Way?
+
+- A. Drivers in Wyoming should slow down during the spring and fall.
+- B. Highways harm wild animals by killing some and by cutting others off.
+- C. Bears are in more danger from highways than deer and pronghorn are.
+- D. Radio collars have taught scientists where animals like to travel.
+
+Part B: Which **two** sentences from the source together best support that idea?
+
+- A. "From 2016 to 2020, drivers in Wyoming hit an average of about 7,600 large wild animals a year."
+- B. "It lets a family visit relatives three hundred miles away and brings oranges to towns where no orange tree could grow."
+- C. "Their routes are far older than the roads that now cross them."
+- D. "The animals are alive, but they can't reach the grass, the water or the shelter on the other side."
+
+**2.** Part A: What does **fragment** mean in the last paragraph of The Road in the Way?
+
+- A. to make something larger than it was
+- B. to protect something from harm
+- C. to break something into pieces
+- D. to travel through something quickly
+
+Part B: The last sentence of The Camera Checker's Notebook says, "To her, it has." What does the writer mean? Why is it a good ending?
+
+**3.** Built for Hooves and Paws says, "Had the park measured success after a single year, it might have decided that the crossings were a failure." What can you infer about judging a new project? Use a detail from this source and a detail from The Camera Checker's Notebook.
+
+**4.** Use the table in Three Roads, Before and After. What do the two tries at Nugget Canyon show about what a fence can do by itself? Which sentence in Built for Hooves and Paws explains why?
+
+**5.** Built for Hooves and Paws and The Camera Checker's Notebook both tell about people using an overpass. How does each writer tell it? What does the notebook give a reader that the article doesn't, and what does the article give that the notebook doesn't?
+
+**6.** Somebody says, "Thirty million dollars is too much to spend on deer." Use numbers from at least two sources to write an answer. Write three to five sentences.
+
+### Your Writing Task
+
+*Hand this page to your child at the start of the second sitting.*
+
+A science museum is planning a room about roads and wildlife. You are writing the article that visitors will read at the door.
+
+**Explain why highways are a problem for wild animals, how wildlife crossings help, and what makes a crossing work well.**
+
+- Answer all three parts, and organize them so that each one leads to the next.
+- Use facts from at least three of the sources, and name the sources.
+- Use your own words. If you use a writer's exact words, keep them short and put them in quotation marks.
+- Explain your facts. Tell the reader what each one shows.
+- Use a formal style, with an opening and an ending.
+
+Plan for about 10 minutes. Type your article. Then read it as a visitor who knows nothing about the subject would, and revise it.

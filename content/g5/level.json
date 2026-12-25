@@ -1597,6 +1597,113 @@
         "5.NBT.B.6",
         "5.NF.B.6"
       ]
+    },
+    {
+      "id": "g5-ready-170",
+      "prompt": "Give your child Losing the Night, Why We Light the Streets, Six Streets in the Dark and Questions to Answer on Your Own (in the readiness check guide). They read all three and answer in writing, with no help. Question 1: 'Which sentence tells a main idea of Losing the Night? Which two details best support it?'",
+      "lookFor": "Part A: B, too much light at night hides the stars and harms living things. Part B: A and D, one detail for each half of the main idea. All three right is Got it; Part A with one of the two details is Getting there.",
+      "ifNotYet": "Go back to Grade 5 unit R02, lesson 2 (Two main ideas and a summary). Read one page of a fact book, write its main idea in one line, and cross out every detail on the page that doesn't help it.",
+      "standards": [
+        "RI.5.2",
+        "RI.5.1",
+        "RI.5.10"
+      ]
+    },
+    {
+      "id": "g5-ready-171",
+      "prompt": "On their own, in writing. Question 2: 'What two things does the writer compare in the glow of a city drowns out the stars, and what does drowns out mean here? What does glare mean in Why We Light the Streets?'",
+      "lookFor": "Part A: a loud party that hides a quiet song, and city light that hides the stars. Drowns out means covers up something weaker so nobody can notice it. Part B: D, a strong light that makes it hard to see. The clue is that it shines straight into a driver's eyes and makes it harder to see a person. One part right is Getting there.",
+      "ifNotYet": "Go back to unit L02, lesson 1 (Context clues: cause and effect and comparisons) and lesson 4 (Similes and metaphors in context). When you meet a comparison in a book, stop and say the two things and what they share.",
+      "standards": [
+        "RI.5.4",
+        "L.5.4.a",
+        "L.5.5.a"
+      ]
+    },
+    {
+      "id": "g5-ready-172",
+      "prompt": "On their own, in writing. Question 3: 'The writer doesn't want readers to be too sure about the experiment in New York City. Copy one sentence that shows this, and explain it in your own words.'",
+      "lookFor": "One of these, copied exactly: 'That is strong evidence, but it comes with a warning.' 'The lights in the experiment were much brighter than ordinary streetlights, and everybody noticed them.' 'The researchers couldn't say whether ordinary lamps would do as much, or whether the effect would last for years.' The explanation says that normal lights might not work as well, or that nobody knows how long it lasts. A right sentence with no explanation is Getting there.",
+      "ifNotYet": "Go back to unit R02, lesson 1 (Quoting a science text to explain and infer). Find one sentence in a news story that begins to doubt something, and say what the writer isn't sure about.",
+      "standards": [
+        "RI.5.1",
+        "RI.5.8"
+      ]
+    },
+    {
+      "id": "g5-ready-173",
+      "prompt": "On their own, in writing. Question 4: 'For which living thing does the writer of Losing the Night give the strongest evidence? For which one does the writer give none that you could check? Explain.'",
+      "lookFor": "Strongest: birds, because there is a real number, a date and a place (nearly 1,000 birds in one night, October 2023, one building in Chicago). None to check: moths, or trees, because the writer says what happens but gives no number, place or study. Naming the birds with no reason is Getting there.",
+      "ifNotYet": "Go back to unit R02, lesson 7 (Reasons, evidence and several sources). Read an advertisement or a letter to a newspaper, underline each reason, and draw a line to its evidence. Which reasons have no line?",
+      "standards": [
+        "RI.5.8",
+        "RI.5.1"
+      ]
+    },
+    {
+      "id": "g5-ready-174",
+      "prompt": "On their own, in writing. Question 5: 'Write one thing that both writers agree on. Give a detail from each text that shows it.'",
+      "lookFor": "Both say that light should go where people need it, and that light shining up is wasted. From Losing the Night: shields send the light down to the ground, not up into the sky. From Why We Light the Streets: a lamp that shines up at the clouds helps nobody, or engineers can aim a lamp downward. Another true answer: both say you can have useful light without having more of it. The idea with a detail from only one text is Getting there.",
+      "ifNotYet": "Go back to unit R02, lesson 6 (Several accounts, several points of view). Draw two circles that overlap, read two short texts on one subject, and fill the middle first.",
+      "standards": [
+        "RI.5.9",
+        "RI.5.6"
+      ]
+    },
+    {
+      "id": "g5-ready-175",
+      "prompt": "On their own, in writing. Question 6: 'Somebody says, The test in Alder Falls proves that dimming the lights is safe. Do you agree? Use two facts from the table or the report.'",
+      "lookFor": "A strong answer says no, or not yet: crashes stayed at 2, which is good news, but the test was on only six streets and lasted only three months, and 2 is too small a number to show much. It may add that the test counted only crashes, not falls or crime, or that Mr. Kowalski, who is out at 3:30, didn't like it. 'Yes, because crashes stayed the same' with nothing about how small the test was is Getting there.",
+      "ifNotYet": "Go back to unit R02, lesson 7 (Reasons, evidence and several sources). Flip a coin 4 times and then 40 times. Ask which one tells you more about the coin, and why.",
+      "standards": [
+        "RI.5.7",
+        "RI.5.8"
+      ]
+    },
+    {
+      "id": "g5-ready-176",
+      "prompt": "Give your child Your Writing Task (in the readiness check guide). They plan, type and check the piece in one sitting, with no help. Score the opinion and order from 4 to 1, with the scoring guide and the samples beside you.",
+      "lookFor": "4 or 3 is Got it: a clear opinion in the opening, each reason in its own paragraph, a sensible order, linking words and an ending. 2 is Getting there: the reasons overlap or wander, or the opening or ending is missing. 1 is Not yet. Any side can earn full marks.",
+      "ifNotYet": "Go back to unit W01, lesson 1 (Introducing an opinion and choosing a structure) and lesson 3 (Linking clauses and concluding an opinion piece). Write only a plan, in five minutes: one opinion, two reasons and one fact under each.",
+      "standards": [
+        "W.5.1.a",
+        "W.5.1.c",
+        "W.5.1.d",
+        "W.5.4"
+      ]
+    },
+    {
+      "id": "g5-ready-177",
+      "prompt": "Read the same piece again. Score the facts that support the reasons from 4 to 1, with the scoring guide and the samples beside you.",
+      "lookFor": "4 or 3 is Got it: true facts from at least two of the texts, in your child's own words, some of them explained, and at least one with the name of the text it came from. 2 is Getting there: true facts in a list, or no sign of where they came from, or all from one text. 1 is Not yet.",
+      "ifNotYet": "Go back to unit W01, lesson 2 (Logically ordered reasons with facts and details) and unit W03, lesson 2 (Summarizing, paraphrasing and listing sources). Take three facts from the texts and write one sentence after each that begins 'This shows' or 'That is why'.",
+      "standards": [
+        "W.5.1.b",
+        "W.5.8",
+        "W.5.9.b"
+      ]
+    },
+    {
+      "id": "g5-ready-178",
+      "prompt": "Read the piece a third time, only for sentences, capitals, punctuation and spelling. Score it 2, 1 or 0 with the scoring guide.",
+      "lookFor": "2 is Got it: most sentences are complete and not all alike, punctuation is mostly right, and so are Grade 5 words. A few slips are fine in a first draft written alone. 1 is Getting there: several run-ons, fragments, tense shifts or misspelled words. 0 is Not yet.",
+      "ifNotYet": "Go back to unit L01, lesson 4 (Verb tense for time, order and conditions, and fixing tense shifts), lesson 6 (Titles of works and spelling with references) and lesson 7 (Sentence style and varieties of English). Read the piece aloud together and mark every place that makes your voice trip.",
+      "standards": [
+        "L.5.1.d",
+        "L.5.2.e",
+        "L.5.3.a"
+      ]
+    },
+    {
+      "id": "g5-ready-179",
+      "prompt": "Look at how the piece was made: the plan, the typing and the time. Did your child plan first, type the whole piece in one sitting, and go back to fix something?",
+      "lookFor": "A plan on paper, even a few words. A whole typed piece of more than one page, about 300 words or more, in one sitting of about 80 minutes. At least one thing changed while reading it over. A typed piece that needed a second day, or no plan, is Getting there.",
+      "ifNotYet": "Go back to unit W02, lesson 6 (Typing two pages, publishing and writing with others online) and lesson 5 (Revising for your reader and trying a new approach). Once a week, read one short article, plan for 5 minutes and write about it for 25.",
+      "standards": [
+        "W.5.6",
+        "W.5.10",
+        "W.5.5"
+      ]
     }
   ]
 }

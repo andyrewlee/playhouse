@@ -1557,6 +1557,114 @@
         "3.OA.D.8",
         "3.NBT.A.2"
       ]
+    },
+    {
+      "id": "g3-ready-167",
+      "prompt": "Give your child Hens in the Backyard, The Bell Family Votes and Questions to Answer on Your Own (in the readiness check guide). They read both and answer on paper, with no help. Question 1: 'What is the main idea of Hens in the Backyard? Which two details help tell it?'",
+      "lookFor": "Part A: B, hens give a family good things but need a lot of care. Part B: A and D, one good thing and one kind of care. All three right is Got it; Part A with one of the two details is Getting there.",
+      "ifNotYet": "Go back to Grade 3 unit R02, lesson 2 (Main idea and key details). After a page of a fact book, each of you says what the whole page was about in one sentence, and then finds two details that fit it.",
+      "standards": [
+        "RI.3.2",
+        "RI.3.1",
+        "RI.3.10"
+      ]
+    },
+    {
+      "id": "g3-ready-168",
+      "prompt": "On their own, on paper. Question 2: 'What is a coop? Write the words in the text that tell you. What does the writer mean by A hen isn't a machine that makes breakfast?'",
+      "lookFor": "Part A: a small, dry house for hens; the words are 'a small, dry house with a door that shuts.' Part B: a hen is alive, so you can't just use her for eggs. She needs care, and she won't lay eggs every day forever. One part right is Getting there.",
+      "ifNotYet": "Go back to unit L02, lesson 1 (Clues in the sentence) and lesson 5 (Literal and nonliteral meanings). When you meet a new word in a book, cover it and guess what it means from the words around it.",
+      "standards": [
+        "RI.3.4",
+        "L.3.4.a",
+        "L.3.5.a"
+      ]
+    },
+    {
+      "id": "g3-ready-169",
+      "prompt": "On their own, on paper. Question 3: 'Why might a family get fewer eggs in December than in June? Copy the sentence that tells you.'",
+      "lookFor": "The days are short in winter, and hens need many hours of light to make eggs. The sentence: 'She also lays less in winter, when the days are short, because hens need many hours of light to make eggs.' A right reason with no sentence, or the sentence alone, is Getting there.",
+      "ifNotYet": "Go back to unit R02, lesson 3 (How events, ideas and steps connect). Play Because: one of you says something that happened today, and the other adds because and the reason.",
+      "standards": [
+        "RI.3.3",
+        "RI.3.8",
+        "RI.3.1"
+      ]
+    },
+    {
+      "id": "g3-ready-170",
+      "prompt": "On their own, on paper. Question 4: 'In The Bell Family Votes, what is Dad worried about when he asks who will want a hen in January? Use a detail from the story.'",
+      "lookFor": "He is worried that the children want hens now because chicks are cute, but won't want to do the work when it is cold and dark. A detail: the chicks are small and yellow in April, or it is dark and the water is frozen in January. The worry with no detail is Getting there.",
+      "ifNotYet": "Go back to unit R01, lesson 1 (Asking and answering questions with proof). When you read a story together, stop once and ask 'What is this person worried about, and how do you know?'",
+      "standards": [
+        "RL.3.1",
+        "RL.3.3",
+        "RL.3.10"
+      ]
+    },
+    {
+      "id": "g3-ready-171",
+      "prompt": "On their own, on paper. Question 5: 'Why does Nora's face turn pink when Theo says You promised to feed the fish? What does it help you understand about why Theo doesn't want hens?'",
+      "lookFor": "She is embarrassed, because she made a promise about the fish and didn't keep it. Theo thinks the same thing may happen with the hens, and somebody else will have to do the work. Only how Nora feels is Getting there.",
+      "ifNotYet": "Go back to unit R01, lesson 2 (Characters and what the pictures show). Act out a feeling with only your face, and let your child guess the feeling and what might have caused it.",
+      "standards": [
+        "RL.3.3",
+        "RL.3.1"
+      ]
+    },
+    {
+      "id": "g3-ready-172",
+      "prompt": "On their own, on paper. Question 6: 'Find one thing that both texts tell about keeping hens. Then find one thing that only The Bell Family Votes tells.'",
+      "lookFor": "Both: hens need care every day, or coops smell, or towns have rules about hens and roosters, or hens can be a joy to have. Only the story: a coop costs a lot to build, or camping trips are a problem, or the first month was hard for Mrs. Ortiz. One of the two is Getting there.",
+      "ifNotYet": "Go back to unit R02, lesson 7 (Points of view and two texts on one topic). Read two short books about one animal, and make two lists: both books say, and only this book says.",
+      "standards": [
+        "RI.3.9",
+        "RI.3.1"
+      ]
+    },
+    {
+      "id": "g3-ready-173",
+      "prompt": "Give your child Your Writing Task (in the readiness check guide). They plan, write and check the piece in one sitting, with no help. Score the opinion and order from 4 to 1, with the scoring guide and the samples beside you.",
+      "lookFor": "4 or 3 is Got it: a clear opinion at the start, at least two separate reasons, some linking words and an ending. 2 is Getting there: one real reason, reasons mixed together, or no ending. 1 is Not yet. Yes and no can both earn full marks.",
+      "ifNotYet": "Go back to unit W01, lesson 1 (Introducing an opinion and planning the reasons) and lesson 3 (Linking words and strong conclusions). Say an opinion about dinner and hold up a finger for each reason. Can you get to three without saying the same thing twice?",
+      "standards": [
+        "W.3.1.a",
+        "W.3.1.c",
+        "W.3.1.d",
+        "W.3.4"
+      ]
+    },
+    {
+      "id": "g3-ready-174",
+      "prompt": "Read the same piece again. Score the facts that support the reasons from 4 to 1, with the scoring guide and the samples beside you.",
+      "lookFor": "4 or 3 is Got it: at least two true facts from the texts that fit the reasons, with at least one explained. 2 is Getting there: only one fact from the texts, or facts in a list that don't help a reason. 1 is Not yet.",
+      "ifNotYet": "Go back to unit W01, lesson 2 (Reasons that support an opinion) and unit W03, lesson 2 (Sorting notes and sharing what you learned). Write one reason on a card, then hunt through a short text for the fact that helps it most.",
+      "standards": [
+        "W.3.1.b",
+        "W.3.8"
+      ]
+    },
+    {
+      "id": "g3-ready-175",
+      "prompt": "Read the piece a third time, only for sentences, capitals, end marks and spelling. Score it 2, 1 or 0 with the scoring guide.",
+      "lookFor": "2 is Got it: most sentences are complete, with capitals and end marks, and common words are right. A few slips are fine in a first draft written alone. 1 is Getting there: several sentences run together or are missing a part, or many common words are misspelled. 0 is Not yet.",
+      "ifNotYet": "Go back to unit L01, lesson 5 (Conjunctions and simple, compound and complex sentences) and lesson 7 (Spelling with suffixes, patterns and the dictionary). Read the piece aloud together and tap the table at each end mark. Does your voice stop where the marks are?",
+      "standards": [
+        "L.3.1.i",
+        "L.3.2.e",
+        "L.3.2.f"
+      ]
+    },
+    {
+      "id": "g3-ready-176",
+      "prompt": "Look at how the piece was made: the plan, the time and the typing. Did your child plan first, finish the piece in one sitting, go back to fix something, and type at least the first few sentences?",
+      "lookFor": "A plan on paper, even a few words. A whole piece of about 100 words or more in one sitting of about an hour. At least one thing changed while reading it over. A few sentences typed, with help only for the computer. Two or three of these is Getting there.",
+      "ifNotYet": "Go back to unit W02, lesson 4 (Revising and editing with a writing partner) and lesson 6 (Typing, publishing and writing together). Once a week, read one short article, plan for 3 minutes and write about it for 15.",
+      "standards": [
+        "W.3.5",
+        "W.3.6",
+        "W.3.10"
+      ]
     }
   ]
 }

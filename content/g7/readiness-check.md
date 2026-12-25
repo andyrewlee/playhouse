@@ -2,13 +2,13 @@
 
 ## What this is for
 
-At the end of Grade 7, this check answers one question: is your child ready for 8th grade, and if a few things are still wobbly, what should you go back to? It looks at all 113 Common Core Grade 7 standards (37 math, 66 English language arts and 10 for reading in science and technical subjects), and at the big ideas of this year's science and history, in 170 short items. The last 10 items are longer math problems that your child works alone. That makes 180 items over 10 days, all but that one done side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
+At the end of Grade 7, this check answers one question: is your child ready for 8th grade, and if a few things are still wobbly, what should you go back to? It looks at all 113 Common Core Grade 7 standards (37 math, 66 English language arts and 10 for reading in science and technical subjects), and at the big ideas of this year's science and history, in 170 short items. Another 10 items are longer math problems, and the last 10 are new texts to read and a piece to write from them. Your child does those 20 alone. That makes 190 items over 11 days, all but two of the days done side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
 
-**When:** after the last units, or whenever your child has finished Grade 7. Spread the 10 days over two or three weeks, one day of the check at a time. If you need another day or two, take it.
+**When:** after the last units, or whenever your child has finished Grade 7. Spread the 11 days over two or three weeks, one day of the check at a time. If you need another day or two, take it.
 
 ## How to split it
 
-Today gives this check 10 days: 4 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Most items at this grade take 2 to 4 minutes, because your child shows how they know, so plan on about an hour for a math, science or history day, and up to two hours for an English day, which has long texts to read as well. Split any day over two or three sittings: stop after 40 minutes and finish that day's items the next day.
+Today gives this check 11 days: 4 for the math, after the last math unit, 5 for the English, after the last English unit, and 2 for science and history, after the last of those units. Most items at this grade take 2 to 4 minutes, because your child shows how they know, so plan on about an hour for a math, science or history day, and up to two hours for an English day, which has long texts to read as well. Split any day over two or three sittings: stop after 40 minutes and finish that day's items the next day.
 
 - **Math day 1:** items 1 to 20 (unit rates, percents, and positive and negative numbers).
 - **Math day 2:** items 21 to 37 (expressions, equations, inequalities and geometry).
@@ -18,10 +18,13 @@ Today gives this check 10 days: 4 for the math, after the last math unit, 4 for 
 - **English day 2:** items 69 to 86, 122 to 127, 134 and 135 (articles, opinion pieces, mixed items and word meanings).
 - **English day 3:** items 87 to 105 (writing and research).
 - **English day 4:** items 106 to 113, 128 to 133 and 136 to 148 (speaking, listening, polishing the writing, and science reading).
+- **English day 5:** items 181 to 190 (four new sources read alone, and one argument written from them in one sitting).
 - **Science day 1:** items 149 to 160 (cells, body systems, ecosystems, genes, and how life changes).
 - **History day 1:** items 161 to 170 (the medieval world, new ideas and an ocean crossed, revolutions, and the modern world).
 
 Math day 4 stands by itself and takes about an hour and 20 minutes, in two sittings. Do it last of the math days. **Math day 4: on your own**, below, says how to run it and how to score it.
+
+English day 5 stands by itself too and takes about two and a half hours, in two sittings. Do it last of the English days. **English day 5: on your own**, below, says how to run it and how to score the writing.
 
 The science and history days don't decide whether your child moves on. They show what has stuck since the units, and what is worth another look. Every item is a new situation, so your child has to use the ideas, not remember a page.
 
@@ -35,6 +38,7 @@ Some items are mixed (49 to 58, 79 to 86, 128 to 137, 148, 159, 160, 169 and 170
 
 - **Math days:** paper and a pencil, grid paper, a ruler, a protractor, strips of paper or straws cut to 3, 4, 5, 6, 8 and 9 cm, modeling clay with dental floss or a plastic knife, a number line drawn from −10 to 10, and 7 slips of paper in a bag.
 - **Math day 4:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper, and a simple calculator for the second sitting.
+- **English day 5:** A River Runs Free, What Dams Do, Keep the Pond, The Town Engineer's Report on the Harlow Dam, and the two pages after them, copied out or printed; paper and a pencil; a computer or tablet with a keyboard and a writing program, with the spelling and grammar checkers off; a clock.
 - **English, reading:** the texts at the end of this page, copied out or printed (with the diagram drawn as described and the lines of the sonnet numbered); paper and a pencil; a pencil to tap for the radio program.
 - **English, any day (writing, speaking and language):** paper and a pencil; a computer or tablet with a keyboard and a writing program; a dictionary and a thesaurus, in print or online; a library book or two about the Pony Express or the telegraph, if you can get them; a voice recorder on a phone or tablet that works without the internet; note cards; the texts from English days 1 and 2.
 - **English day 4:** Tap It Out (with its code chart) and Morse Code Today, copied out or printed; How the Wire Talked and its diagram from English day 2; a stopwatch or a phone timer; two slips of paper; paper and a pencil.
@@ -89,6 +93,93 @@ A right answer with no reason isn't enough where the problem says explain, prove
 **What the marks mean.** Seven or more marked Got it or Getting there means your child can take a new, hard problem and work on it alone. Fewer than that is common when a child is used to help, and it isn't a reason to wait with 8th grade. Look at what the misses share. If the arithmetic was wrong, go to the lesson each item names. If the reasons were missing, ask "How do you know?" once in every lesson, and have the answer written down. If they gave up early, give one hard problem a week to work alone for 10 minutes before you say a word.
 
 **The next day.** Choose two problems, one they are proud of and one that went wrong. Ask them to teach you the first. For the second, say "Show me where you were sure and where you weren't," and let them try again.
+
+## English day 5: on your own
+
+On the other days you sit side by side, and you can give a hint. Today your child works alone, on purpose. Public schools test reading every year from Grade 3 to Grade 8. Those tests ask for things the other days of this check don't: reading new sources with nobody to talk to, answering in writing, and writing a whole argument from the sources in one sitting. Today shows whether your child can do that too.
+
+### Running the day
+
+- **Before you start.** Print or copy the four sources, Questions to Answer on Your Own and Your Writing Task, from the end of this page. Don't read or talk about them first. Say: "You're on your own today. I can't help with the reading or the writing. Do your best work and tell me when you're done."
+- **First sitting, about 60 minutes.** Your child reads the four sources and answers the six questions in writing. They may look back, underline and write in the margins.
+- **Second sitting, about 90 minutes.** Do it after a long break or the next morning. Your child reads the writing task, plans for about 15 minutes, types the argument, then reads it over and revises for about 15 minutes. The sources and their answers stay on the table.
+- **What you may do.** Read the directions aloud, help with the computer, and suggest a break.
+- **What you may not do.** Explain a source, say what a word means, suggest a side or react to one. Turn off the spelling and grammar checkers and any program that writes for people.
+- **Time.** The clock is there to help you plan, not to stop anyone. If your child is still working well when the time is up, let them finish, and write down how long it took.
+- **If typing is still slow.** Your child can write by hand. Mark item 190 Not yet, and score the writing the same way.
+- **If the first source is too hard.** Stop there. Mark items 181 to 186 Not yet and leave the writing for another month.
+
+### Scoring the writing
+
+You don't need training to score this. Read the three samples below first. Then read your child's argument twice: once for what it says, and once for how the sentences are made. Give three scores, one at a time. For each, ask which description, and which sample, it is most like. If you can't decide between two scores, give the lower one and say what would have made it the higher one. Don't score the side your child chose. Removing the dam and repairing it can both earn full marks.
+
+**Claim and order (item 187)**
+
+- **4:** A clear claim, and everything serves it. The reasons come in an order that builds. The other side is stated fairly and answered. Links show how ideas connect (however, for this reason, even if). The ending grows out of the argument. The style is formal.
+- **3:** A clear claim and separate reasons in a sensible order. The other side is named and gets a short answer. There is an opening and an ending. The style is mostly formal.
+- **2:** There is a claim, but it shifts, or the reasons overlap. The other side is missing, or is mentioned and dropped. The opening or the ending is thin.
+- **1:** An opinion with no real reasons, or no clear claim.
+
+**Evidence and reasoning (item 188)**
+
+- **4:** Well-chosen facts from at least three sources, each named, in your child's own words. The writing explains how each fact supports the point, and says where a fact may not fit this town.
+- **3:** Facts that fit from at least two sources, with most sources named. The writing explains most of them.
+- **2:** Facts are dropped in with little explaining, or come from one source, or the reader can't tell whose they are.
+- **1:** Almost no facts, or facts that are wrong, or sentences mostly copied.
+
+**Sentences and spelling (item 189)**
+
+- **2:** Sentences are complete and varied, with correct punctuation. Words are mostly spelled right. A few slips don't slow the reader.
+- **1:** Several run-ons, fragments, misplaced phrases or misspelled words. The reader has to slow down.
+- **0:** So many mistakes that parts can't be understood.
+
+**What the scores mean.** For the claim and for evidence, 4 or 3 is Got it, 2 is Getting there and 1 is Not yet. For sentences, 2 is Got it, 1 is Getting there and 0 is Not yet. A child with a 3, a 3 and a 2 can argue from sources the way Grade 7 asks.
+
+### Three samples to score by
+
+These were written for this guide. Students didn't write them.
+
+#### Sample A: claim 4, evidence 4, sentences 2
+
+> **Let the Brook Go By**
+>
+> The Harlow Dam has not turned a machine since 1961. It makes no electricity and stops no floods, and yet the town must soon pay for it. Harlow should remove the dam, because removal costs less over time, makes the valley safer and gives the fish a way home.
+>
+> Money comes first, since it is what the council has to vote on. According to the town engineer's report, repairs would cost $1.9 million, and the town would pay another $40,000 every year to look after the dam. Removal would cost $2.6 million once. Repair looks cheaper by $700,000, but at $40,000 a year that difference is gone in less than eighteen years. After that, the repaired dam goes on costing money, and the missing one does not.
+>
+> Safety is the second reason. The engineer rates the dam "poor" and says that 60 homes stand below it. A repaired dam is a safer dam, but it still has to be watched forever. A dam that is gone cannot break.
+>
+> The brook would gain the most. "A River Runs Free" describes how fish returned to the Kennebec River in Maine after the Edwards Dam came out in 1999. Harlow is a much smaller place, so we should not expect millions of fish. Still, the engineer found that 22 miles of stream lie above our dam, and today no fish from the sea can reach any of them.
+>
+> Ruth Adeyemi, who writes in "Keep the Pond," is right that something real would be lost. Four generations have skated on Mill Pond, and no report can put a price on that. A pond held up by a failing wall, however, was never going to last by itself. The town could honor it by building a riverside path and saving the old mill wheel, so that people still have a reason to meet at the water.
+>
+> The people who built the dam in 1874 did what their town needed. We should do the same for ours, and let the brook go by.
+
+**Why.** The claim names its three reasons and keeps to them. It does arithmetic that no source does for it, and explains what the answer means. It says where the Maine evidence may not fit a small town. It treats the other side with respect, and then answers it.
+
+#### Sample B: claim 3, evidence 2, sentences 2
+
+> I believe that Harlow should repair the dam and not remove it. There are several reasons for this.
+>
+> First, the pond is important to the town. People skate there in the winter and fish there in the summer. If the dam is removed the pond will be gone forever. Kids would not have a place to skate.
+>
+> Second, repairing the dam is cheaper. It costs $1.9 million to repair it and $2.6 million to remove it. That is a big difference, and the town could use the money for other things.
+>
+> Third, the pond is good for fire trucks. They can get water from it.
+>
+> Some people say the dam is bad for fish. In Maine they took out a dam and millions of fish came back. But this is a small river so it probably would not be the same.
+>
+> In conclusion, the town should repair the dam because the pond is important, it is cheaper, and it helps the fire department.
+
+**Why.** The claim is clear, each reason has its own paragraph, and the other side gets a short, sensible answer, so it earns a 3. The evidence is a 2. No source is named, and the money paragraph leaves out the $40,000 a year, which a reader on the other side would point to at once. To reach a 3, it needs to name its sources and deal with the fact that hurts its case.
+
+#### Sample C: claim 2, evidence 1, sentences 1
+
+> They should take the dam out because its old and it could break. If it broke that would be really bad for the people that live there. I dont know why they didnt fix it before. Fish can't get past it either which isn't fair to the fish. But the pond is nice so maybe they could keep the pond and just take out the dam. My uncle has a pond and it doesn't have a dam. Dams are also bad because sometimes people fall in.
+
+**Why.** There is a claim, but it shifts: the writer wants the dam gone and the pond kept, and the sources say that can't happen here. No source is named and no number is used. Several apostrophes are missing, one sentence has a loose "which" tacked on the end, and the style is chatty.
+
+**What to do next.** Tell your child one thing that worked, in their own words from the page. Then choose one thing to work on, from the lowest score, and do the lesson that item names. In a month, find two articles that disagree about something in your town, and write again with the same guide.
 
 ## The texts
 
@@ -427,3 +518,125 @@ C. How much money should the booth make from 200 players after paying for prizes
 D. On the day, 72 of the 200 players won. The owner says, 'That proves the spinner is unfair.' Is that right?
 
 E. How much did the booth really make? What percent less is that than you expected?
+
+### A River Runs Free
+
+*English day 5, source 1. Your child reads this and the next three sources alone (items 181 to 190). The facts are real.*
+
+On the first of July, 1999, a crowd gathered beside the Kennebec River in Augusta, Maine, to watch a machine dig a hole in a wall. The wall was the Edwards Dam, which had stood across the river since 1837. As the digger scraped away the last of the earth and gravel, a trickle of brown water found the gap. The trickle became a stream, the stream became a torrent, and the Kennebec began to run freely past Augusta for the first time in 162 years.
+
+Dams had been taken down before, but this one was different. The Edwards Dam still made electricity, and its owners wanted to keep it. The United States government had weighed what the dam produced against what it cost the river, and for the first time it had ordered a working hydroelectric dam to be removed.
+
+#### What the dam gave, and what it took
+
+The scales were not evenly balanced. By the 1990s, the dam supplied less than one thousandth of the electricity that Maine used. Meanwhile, it closed the river to fish that live in the ocean but swim up rivers to lay their eggs, such as alewives, shad, salmon and sturgeon. A fish ladder, a kind of staircase of small pools, might have helped some of them to climb past. The government estimated that building one would cost more than taking the whole dam away.
+
+The fish did not need to be invited twice. They returned to the 17 miles of river above Augusta, and alewives, a small silver herring, came back in numbers that surprised even hopeful scientists. In 2014, more than two million of them were counted at a single dam farther upstream. Ospreys and eagles followed the fish.
+
+#### A longer wait in the West
+
+Not every river answers so quickly. In Washington State, two much taller dams on the Elwha River were removed between 2011 and 2014. The Lower Elwha Klallam Tribe, whose people had fished the river long before there were dams, had asked for this for decades. Removing the dams opened more than 70 miles of river and streams to salmon. It also **released** millions of tons of sand and mud that had piled up behind them for a century. For a time the water below ran thick and brown, and many of the small creatures that live on the river bottom disappeared. They have been coming back, but scientists expect the full recovery to take many more years.
+
+The whole Elwha project cost about $350 million. Whether that was a high price or a fair one depends partly on how a person values a river, and partly on how long that person is willing to wait.
+
+### What Dams Do
+
+*Source 2. The facts are real.*
+
+The United States has more than 90,000 dams on its official list, and many smaller ones that no list includes. They are so common that most people drive past them without noticing, but if every dam vanished tonight, everyone would notice by morning.
+
+Some dams store water for the dry months, so that farms can grow food and cities can fill their pipes. Others hold back floods, or create lakes where people swim, fish and row. Only a small share of dams generate electricity, but those few provide about 6 percent of all the electricity the country uses, and they do it without burning coal or gas.
+
+#### Growing old
+
+The trouble is that dams, like bridges and people, grow old. The average dam in the United States has been standing for more than 60 years, long enough for concrete to crack, for earth walls to leak and for iron gates to rust in place. Nearly 17,000 dams stand where a failure could cost lives, and repairing all the dams that need attention would take many billions of dollars.
+
+The owner of an aging dam has three choices. The first is to repair it, and to keep repairing it for as long as it stands. The second is to remove it. The third is to do nothing and hope, which is the cheapest choice until the day it becomes the most expensive one.
+
+#### No simple rule
+
+Which of the first two choices is better? Engineers dislike the question, because it leaves out the only thing that matters, which is the particular dam in question. A dam that supplies a city with drinking water may be worth almost any repair, while a dam that once turned the wheels of a mill, and now turns nothing, may not be worth even a small one. The same dam can harm fish and protect a town at the same time, and an old mill pond that nobody planned to keep may have become a home for herons, turtles and frogs.
+
+Since 1912, more than 2,000 American dams have been taken down, most of them small and many of them no longer doing the work they were built to do. Tens of thousands remain. Each is a separate argument.
+
+### Keep the Pond
+
+*Source 3. A letter to the Harlow newspaper by Ruth Adeyemi, who lives beside Mill Pond. The writer and the town are made up.*
+
+My grandmother learned to skate on Mill Pond, and so did my mother, and so did I. Last January I stood on the bank and watched my grandson wobble across the same ice with a kitchen chair for balance. Now the town council tells us that the pond is a "structure in poor condition."
+
+I don't argue with the engineer, who tells us that the dam holding our pond is about 150 years old and needs a great deal of work. But when a roof leaks, sensible people mend the roof. They don't knock down the house.
+
+Those who want the dam removed talk about fish in Maine. I'm glad for the fish in Maine, but the Kennebec is a mighty river, and Harlow Brook is a stream that a child can throw a stone across. Nobody has shown us that a single salmon is waiting below our dam. What we know for certain is what already lives here: the herons that fish at the north end, the turtles on the log, and the frogs that keep my whole street awake in April. If we drain the pond, they will lose their home in exchange for a promise that something else might move in.
+
+They also talk about money. According to the town's own report, repairs would cost $1.9 million and removal would cost $2.6 million, and after thirty years of teaching arithmetic, I know which of those is smaller.
+
+Then there is something that doesn't fit in a report. Harlow has no theater and no town square, but it has the pond, where people gather when there is good news and also when there is bad. A town can buy many things, but it can't buy back the place where it became a town.
+
+Mend the dam. Keep the pond. Our great-grandchildren will need somewhere to fall down on the ice.
+
+### The Town Engineer's Report on the Harlow Dam
+
+*Source 4. The town and its numbers are made up. Copy the table.*
+
+The dam was built in 1874 to power a woolen mill. The mill closed in 1961. The dam makes no electricity and is too small to hold back a flood. State inspectors rate its condition "poor." If it failed during a heavy storm, water could reach 60 homes. The council must repair or remove it within three years. Because the dam alone makes the pond, removing one removes the other.
+
+| Question | Repair the dam | Remove the dam |
+| --- | --- | --- |
+| Cost to do the work | $1,900,000 | $2,600,000 |
+| Cost each year afterward | $40,000 | $0 |
+| State grant the town could ask for | none | up to $800,000, not promised |
+| Mill Pond (11 acres) | stays | becomes a stream and a meadow |
+| Stream open to fish from the sea | 0 miles | 22 miles |
+| Water for fire trucks | from the pond | from a new tank, included in the cost |
+
+**What we don't know.** We haven't tested the mud at the bottom of the pond. Mills once used dyes and other chemicals. If the mud isn't clean, removal could cost more. We also can't say how many fish would come.
+
+### Questions to Answer on Your Own
+
+*Hand this page to your child with the four sources. The answers are in items 181 to 186.*
+
+You may look back at the sources as often as you like. Write your answers on paper or type them.
+
+**1.** Part A: Which **two** sentences state central ideas of A River Runs Free?
+
+- A. Fish ladders are a better answer than taking a dam away.
+- B. Removing a dam can bring a river back to life.
+- C. The Edwards Dam was the first dam ever taken down in the United States.
+- D. Recovery can be slow and costly, so its value depends on what people care about.
+- E. Alewives are the most important fish in the rivers of Maine.
+
+Part B: Copy one sentence from the source that supports each of the two ideas.
+
+**2.** Part A: What does **released** mean in A River Runs Free?
+
+- A. made known to the public
+- B. let go something that was held
+- C. forgave somebody for a mistake
+- D. cleaned something that was dirty
+
+Part B: What Dams Do says that doing nothing "is the cheapest choice until the day it becomes the most expensive one." Explain what the writer means.
+
+**3.** How is What Dams Do organized? Explain what the section called "Growing old" adds to the first section, and why the writer ends with "Each is a separate argument."
+
+**4.** Ruth Adeyemi writes, "But when a roof leaks, sensible people mend the roof. They don't knock down the house." What is she comparing? Is it a fair comparison? Give a reason from another source.
+
+**5.** Adeyemi says that repairs cost less than removal. Use the engineer's report to explain what she leaves out. About how many years would it take for the repaired dam to cost as much as removing it, without any grant?
+
+**6.** A River Runs Free and Keep the Pond both use the Kennebec River. How does each writer use it? Which facts does each one stress, and why?
+
+### Your Writing Task
+
+*Hand this page to your child at the start of the second sitting.*
+
+The Harlow town council will hold a meeting about the dam. It has invited people of all ages to send in their arguments.
+
+**Write an argument to the council. Should Harlow repair its dam or remove it?**
+
+- State your claim clearly and support it with reasons.
+- Use evidence from at least three of the sources, and name the source each time.
+- Explain how your evidence supports your claim.
+- Tell the best point on the other side, and answer it.
+- Write in a formal style, with an opening and an ending.
+
+Plan for about 15 minutes. Type your argument. Then read it as somebody on the other side would, and revise it.

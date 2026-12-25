@@ -2,13 +2,13 @@
 
 ## What this is for
 
-At the end of Grade 8, this check answers one question: is your child ready for 9th grade and high school, and if a few things are still wobbly, what should you go back to? It looks at all 101 Common Core Grade 8 standards (33 math and 68 English language arts), plus the 18 grades 6 to 8 standards for writing in history, science and technical subjects, in 144 short items. Another 22 items look at the big ideas of the year's science and history. The last 10 items are longer math problems that your child works alone. That makes 176 items over 10 days, all but that one done side by side. It is not a test and there is no pass or fail. Most teenagers are solid on most standards and still growing on a few, and that is normal.
+At the end of Grade 8, this check answers one question: is your child ready for 9th grade and high school, and if a few things are still wobbly, what should you go back to? It looks at all 101 Common Core Grade 8 standards (33 math and 68 English language arts), plus the 18 grades 6 to 8 standards for writing in history, science and technical subjects, in 144 short items. Another 22 items look at the big ideas of the year's science and history. Another 10 items are longer math problems, and the last 10 are new texts to read and a piece to write from them. Your child does those 20 alone. That makes 186 items over 11 days, all but two of the days done side by side. It is not a test and there is no pass or fail. Most teenagers are solid on most standards and still growing on a few, and that is normal.
 
-**When:** after the last units, or whenever your child has finished Grade 8. Spread the 10 days over two or three weeks, one day of the check at a time. If you need another day or two, take it.
+**When:** after the last units, or whenever your child has finished Grade 8. Spread the 11 days over two or three weeks, one day of the check at a time. If you need another day or two, take it.
 
 ## How to split it
 
-Today gives this check 10 days: 4 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Most items at this grade take 2 to 4 minutes, because your child shows how they know, so plan on an hour or a little more a day. If that is too long, stop after 40 minutes and finish that day's items the next day.
+Today gives this check 11 days: 4 for the math, after the last math unit, 5 for the English, after the last English unit, and 2 for science and history, after the last of those units. Most items at this grade take 2 to 4 minutes, because your child shows how they know, so plan on an hour or a little more a day. If that is too long, stop after 40 minutes and finish that day's items the next day.
 
 - **Math day 1:** items 1 to 19 (irrational numbers, exponents, scientific notation, slope and linear equations).
 - **Math day 2:** items 20 to 38 (systems, functions, transformations, similarity and angles).
@@ -18,10 +18,13 @@ Today gives this check 10 days: 4 for the math, after the last math unit, 4 for 
 - **English day 2:** items 65 to 82, 104, 105, 116 to 119, 125, 126 and 129 (four fact texts, mixed items, judging speeches and word meanings).
 - **English day 3:** items 83 to 101, 124, 128 and 130 (writing and research, then polishing it).
 - **English day 4:** items 102, 103, 106, 107, 127 and 131 to 144 (speaking and listening, and writing in history and science).
+- **English day 5:** items 177 to 186 (five new sources read alone, and one argument written from them in one sitting).
 - **Science day 1:** items 145 to 157 (space, rocks and plates, weather and climate, resources and hazards, and people and the planet).
 - **History day 1:** items 158 to 166 (the Constitution and rights, slavery and the Civil War, jobs and movements, and citizens and the economy today).
 
 Math day 4 stands by itself and takes about an hour and 20 minutes, in two sittings. Do it last of the math days. **Math day 4: on your own**, below, says how to run it and how to score it.
+
+English day 5 stands by itself too and takes about two and a half hours, in two sittings. Do it last of the English days. **English day 5: on your own**, below, says how to run it and how to score the writing.
 
 The science and history days don't decide whether your child moves on. They show what stuck and what is worth another look. Nobody needs names or dates by heart for them: every fact your child needs is in the item. Science and history items take 4 or 5 minutes each.
 
@@ -37,6 +40,7 @@ Some items are mixed (48 to 55, 75 to 82, 123 to 130, 143 to 144, 156, 157 and 1
 
 - **Math days:** paper and a pencil, grid paper, tracing paper (or baking paper), a ruler and a protractor, and a calculator for checking at the end only. Keep its square root key off limits for items 4, 5, 8 and 49.
 - **Math day 4:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper, a ruler, and a simple calculator for the second sitting.
+- **English day 5:** The Price of a Late Book, Benjamin Franklin Remembers, Let the Fines Go, A Fair Reminder, the memo to the Fairmont library board, and the two pages after them, copied out or printed; paper and a pencil; a computer with a keyboard and a writing program, with the spelling and grammar checkers off; a clock.
 - **English, reading:** the texts at the end of this page, copied out or printed; paper and a pencil.
 - **English, any day (writing, speaking and language):** paper and a pencil; a computer or tablet with a keyboard and a writing program; a dictionary and thesaurus, in print or as an app that works without the internet; index cards for speaking notes; a few library books or websites you choose together for the research project; grid paper for item 129; the texts from English days 1 and 2. A third person for the discussion in items 102 and 103 helps but is not needed.
 - **English day 4:** paper and a pencil; a white paper, a black paper and a piece of foil for the sunny spot test in items 134 and 135; a computer with a writing program; a library book or websites you choose together for the research project; a short newspaper or magazine article on a science or history topic for item 141.
@@ -90,9 +94,94 @@ A right answer with no reason isn't enough where the problem says explain, prove
 
 **The next day.** Choose two problems, one they are proud of and one that went wrong. Ask them to teach you the first. For the second, say "Show me where you were sure and where you weren't," and let them try again.
 
+## English day 5: on your own
+
+On the other days you sit side by side, and you can give a hint. Today your child works alone, on purpose. Public schools test reading every year from Grade 3 to Grade 8, and high school goes on asking for the same thing: read sources you have never seen, judge them, and write an argument from them in one sitting. Today shows whether your child can do that.
+
+### Running the day
+
+- **Before you start.** Print or copy the five sources, Questions to Answer on Your Own and Your Writing Task, from the end of this page. Don't read or talk about them first. Say: "You're on your own today. I can't help with the reading or the writing. Do your best work and tell me when you're done."
+- **First sitting, about 60 minutes.** Your child reads the five sources and answers the six questions in writing. They may look back, underline and write in the margins.
+- **Second sitting, about 90 minutes.** Do it after a long break or the next morning. Your child reads the writing task, plans for about 15 minutes, types the argument, then reads it over and revises for about 15 minutes. The sources and their answers stay on the table.
+- **What you may do.** Read the directions aloud, help with the computer, and suggest a break.
+- **What you may not do.** Explain a source, say what a word means, suggest a side or react to one. Turn off the spelling and grammar checkers and any program that writes for people.
+- **Time.** The clock is there to help you plan, not to stop anyone. If your child is still working well when the time is up, let them finish, and write down how long it took.
+- **If typing is still slow.** Your child can write by hand. Mark item 186 Not yet, and score the writing the same way.
+- **If the first source is too hard.** Stop there. Mark items 177 to 182 Not yet and leave the writing for another month.
+
+### Scoring the writing
+
+You don't need training to score this. Read the three samples below first. Then read your child's argument twice: once for what it says, and once for how the sentences are made. Give three scores, one at a time. For each, ask which description, and which sample, it is most like. If you can't decide between two scores, give the lower one and say what would have made it the higher one. Don't score the side your child chose. All three choices in the task can earn full marks.
+
+**Claim and order (item 183)**
+
+- **4:** A clear claim that answers the task, and everything serves it. The reasons come in an order that builds. The strongest point of the other side is stated fairly and answered. Links show how ideas connect (however, even so, because of this). The ending says why it matters. The style is formal throughout.
+- **3:** A clear claim and separate reasons in a sensible order. The other side is named and gets an answer, though a short one. There is an opening and an ending. The style is mostly formal.
+- **2:** There is a claim, but it shifts, or the reasons overlap. The other side is missing, or is mentioned and dropped. The opening or the ending is thin.
+- **1:** An opinion with no real reasons, or no clear claim.
+
+**Evidence and reasoning (item 184)**
+
+- **4:** Well-chosen facts from at least three sources, each named. The writing explains how each fact supports the point, and is honest about what a fact can't prove.
+- **3:** Facts that fit from at least two sources, with most sources named. The writing explains most of them.
+- **2:** Facts are dropped in with little explaining, or come from one source, or the reader can't tell whose they are.
+- **1:** Almost no facts, or facts that are wrong, or sentences mostly copied.
+
+**Sentences and spelling (item 185)**
+
+- **2:** Sentences are complete and varied, with correct punctuation. Words are spelled right. A few slips don't slow the reader.
+- **1:** Several run-ons, fragments, shifts or misspelled words. The reader has to slow down.
+- **0:** So many mistakes that parts can't be understood.
+
+**What the scores mean.** For the claim and for evidence, 4 or 3 is Got it, 2 is Getting there and 1 is Not yet. For sentences, 2 is Got it, 1 is Getting there and 0 is Not yet. A teenager with a 3, a 3 and a 2 can walk into a high school English or history class and write what is asked.
+
+### Three samples to score by
+
+These were written for this guide. Students didn't write them.
+
+#### Sample A: claim 4, evidence 4, sentences 2
+
+> **Stop Fining the Readers We Have Lost**
+>
+> A library has two jobs: to lend books, and to get them back. Late fines were supposed to help with the second job. In Fairmont, they are now getting in the way of the first. The library board should end late fines for all borrowers and keep charging the full price of books that never return.
+>
+> The best reason is the number of people fines have shut out. According to the board's own memo, 2,300 of the library's 18,400 cards are blocked because of fines. That is one card in every eight. Of those, 690 belong to people under eighteen, most of whom cannot drive to the library or earn the money to pay. A fine is meant to bring back a book. A blocked card keeps away a reader, and often the book stays away too.
+>
+> The money is also smaller than it looks. Fines brought in $38,000 last year, but the memo says the staff time spent collecting them cost about $14,000. The real gain was about $24,000, a little more than 1 percent of a budget of $1.9 million. That is worth something, but it is not worth one reader in eight.
+>
+> Marcus Oyelaran, a board member, raises the strongest argument on the other side. In "A Fair Reminder," he points out that Chicago's returned books were already six months late, so they tell us nothing about a book that is one week late while somebody waits. He is right about that. The North Carolina study even suggests that without fines, more books do come back a little late. However, the same study found that fewer came back very late. A book that is five days late makes a reader wait. A book that is gone for a year makes everyone wait. If the board is worried about short delays, it can send reminders and stop a borrower from taking new books until the late one is home. That is a consequence, and it costs a child nothing but the trip back.
+>
+> No one can promise that Fairmont will see what Chicago saw. As "The Price of a Late Book" warns, libraries with good news are the ones that tell it. That is a reason to count carefully for a year, not a reason to wait. The board should end the fines, measure what happens, and welcome 2,300 of its neighbors back.
+
+**Why.** The claim is exact, and every paragraph serves it. It uses four of the five sources, names them, does the subtraction the memo leaves out, and says what each number means. It gives the other side its best point, agrees with part of it and answers the rest. It admits what the evidence can't prove.
+
+#### Sample B: claim 3, evidence 2, sentences 2
+
+> I think that the Fairmont library should get rid of late fines for kids under 18. Fines are not fair to kids, and they do not work very well.
+>
+> First of all, kids do not have money. A lot of kids do not have jobs, so if they get a fine they can't pay it. Then their card gets blocked. There are 690 kids with blocked cards. This is unfair because kids need to read.
+>
+> Second, fines do not work. In Chicago they got rid of fines and people brought back more books, 1,650 every month. In another study there was no difference between libraries with fines and libraries without them.
+>
+> Some people say that fines teach responsibility. But kids can learn responsibility in other ways, like chores.
+>
+> Adults should still pay because they have jobs and they should know better. Also the library still needs some money. If the library only stops fines for kids it will still get money from adults.
+>
+> In conclusion, the library should stop late fines for people under 18. This would help kids read more, and the library would still have money.
+
+**Why.** The claim is clear, the reasons are in order, and the other side gets a short answer, so it earns a 3. The evidence is a 2. The numbers are dropped in: the reader isn't told that 1,650 was up from about 900, or that those books were already six months late, or where any of it came from. "No difference" leaves out half of what the study found. To reach a 3, it needs the names of its sources and one sentence after each number that says what it shows.
+
+#### Sample C: claim 2, evidence 1, sentences 1
+
+> Library fines are kind of dumb in my opinion. If you forget a book its not like you did it on purpose, everybody forgets stuff. One time I had a book for like a month because it was under my bed and I had to pay for it. Other people think you should have fines because then people bring back the books. Which is true sometimes. The library makes alot of money from fines so they probably wont stop. But they should because people would go more. They should also have more video games there and be open later.
+
+**Why.** There is a claim, but it drifts to video games. The other side is mentioned and dropped. No source is used, and "a lot of money" is the opposite of what the memo shows. There is a run-on, a fragment and several misspelled words, and the style is a chat with a friend.
+
+**What to do next.** Tell your child one thing that worked, in their own words from the page. Then choose one thing to work on, from the lowest score, and do the lesson that item names. In a month, find two articles that disagree about something in your town, and write again with the same guide.
+
 ## The texts
 
-These are written for this check, so you don't need any other books. Mara, her grandfather, the town of Callis, Pike Hill, the Hollis section and everyone in them are made up, and so are the two books the authors are quoted from, the online exhibit and the letter. The myth is a real one from ancient Greece, retold here. The facts about the Dust Bowl, the Soil Conservation Service, Hugh Hammond Bennett and the Shelterbelt are real. Copy or print the texts in a clear, large type.
+These are written for this check, so you don't need any other books. Mara, her grandfather, the town of Callis, Pike Hill, the Hollis section and everyone in them are made up, and so are the two books the authors are quoted from, the online exhibit and the letter. The myth is a real one from ancient Greece, retold here. The passage by Benjamin Franklin is his own. The facts about the Dust Bowl, the Soil Conservation Service, Hugh Hammond Bennett and the Shelterbelt are real. Copy or print the texts in a clear, large type.
 
 ### The Ceiling
 
@@ -419,3 +508,146 @@ C. The owner uses the line y = 2.5x + 20 to predict how many are sold on a day w
 D. On an 18-degree day, 58 were sold. How far off was the prediction?
 
 E. One day, 28 of 70 adults and 35 of 50 children chose the cone, and the rest chose the tub. Is there an association between age and size? Use percents.
+
+### The Price of a Late Book
+
+*English day 5, source 1. Your child reads this and the next four sources alone (items 177 to 186). The facts about Chicago, San Francisco and the North Carolina study are real.*
+
+For more than a century, most American libraries ran on a simple bargain: anyone could borrow a book for nothing, but anyone who kept it past its due date paid a little for each extra day. The fine was usually small, yet it carried a message that a book on a library shelf belongs to everybody and that somebody else may be waiting for it.
+
+In recent years, hundreds of libraries have torn up that bargain. San Francisco, which had stopped fining children and teenagers back in 1974, stopped fining everyone in September 2019, and Chicago followed two weeks later. Borrowers in those cities are still charged for a book they lose; they are simply no longer charged for a book that comes home late.
+
+#### What fines were supposed to do
+
+Libraries have traditionally defended fines for three reasons. Fines were expected to bring books back on time, to raise money, and to teach borrowers a sense of responsibility toward other readers.
+
+Each of these has been questioned. Consider the money. Before Chicago's library changed its policy, it was collecting between $800,000 and $900,000 a year in late fees, an amount that sounds enormous until it is compared with what a city of nearly three million people spends on its libraries. Collecting fines also has a cost of its own, since employees must be paid to send the notices, handle the payments and listen to the arguments.
+
+The first reason is the one people dispute most, because it sounds like common sense. If being late costs something, surely people will be late less often.
+
+#### What the numbers show, and what they don't
+
+After Chicago eliminated its fines, old books came home. The library had been recovering about 900 books a month that were at least six months overdue; in each of the next five months, it recovered about 1,650. Borrowing also rose, by 7 percent over the same months of the previous year. Then, in March 2020, the pandemic closed the branches, and it became impossible to say how long the improvement would have lasted.
+
+Older research is less tidy. In the 1980s, two researchers compared public libraries in North Carolina, some of which charged fines and some of which did not. Overall, they found no significant difference in the share of books that came back late. When they looked more closely, however, a pattern appeared: in libraries without fines, more books were slightly late, but fewer were extremely late.
+
+One further caution belongs here. A library that eliminates its fines and is pleased with the result has every reason to announce it, while a library that is disappointed may say nothing at all. A collection of success stories, however sincere, is not the same as a fair test.
+
+#### Who pays
+
+A fine of 25 cents a day is identical for every borrower, and yet its effects are not. To one family, a bill of ten dollars is a nuisance; to another, it is a reason to stop visiting. Many libraries also block a card once its fines pass a certain limit, which means that the borrower can take nothing home until the bill is paid. In the year after Chicago erased its old fines, about 11,000 people who had owed more than ten dollars returned to renew or replace their cards.
+
+Whether those readers matter more than the reader who waits an extra week for a new book is not a question that numbers can settle. It depends on what a community believes a library is for.
+
+### Benjamin Franklin Remembers
+
+*Source 2. From the Autobiography of Benjamin Franklin, in his own words, with some spelling made modern. Franklin and his friends in Philadelphia started this library in 1731. Members paid to join. A promissory note is a written promise to pay.*
+
+So few were the readers at that time in Philadelphia, and the majority of us so poor, that I was not able, with great industry, to find more than fifty persons, mostly young tradesmen, willing to pay down for this purpose forty shillings each, and ten shillings per annum. On this little fund we began. The books were imported; the library was opened one day in the week for lending to the subscribers, on their promissory notes to pay double the value if not **duly** returned. The institution soon manifested its utility, was imitated by other towns, and in other provinces. The libraries were augmented by donations; reading became fashionable; and our people, having no public amusements to divert their attention from study, became better acquainted with books, and in a few years were observed by strangers to be better instructed and more intelligent than people of the same rank generally are in other countries.
+
+### Let the Fines Go
+
+*Source 3. A column in the Fairmont newspaper by Dana Whitlock, a children's librarian. The writer and the town are made up. The facts about Chicago and North Carolina are real.*
+
+Last spring, a boy I will call J. stood at my desk holding a book about sharks in both hands. He was nine years old, and his card was blocked because of $11.50 in fines from a winter when his family had moved twice. I had to take the book back from him. In sixteen years at this library, I have never felt less like a librarian.
+
+We tell children that the library is the one place in town where everything is free. Then we lock the door on the ones who can least afford a key.
+
+Some of my neighbors worry that our shelves will empty if we abandon fines, but the evidence suggests otherwise. When Chicago ended its fines, the number of long-overdue books coming back nearly doubled, from about 900 a month to about 1,650. It isn't difficult to imagine why. A borrower with a book that is seven months late and a bill of thirty dollars does the sensible thing and hides. Forgive the bill, and that borrower comes back, book in hand, slightly embarrassed and ready to borrow again. Researchers in North Carolina reached the same conclusion decades ago, when they reported that fines made no significant difference in how many books came back late.
+
+Then there is the question of what we are teaching. Defenders of fines insist that they teach responsibility, but they teach it only to people without money. A family that can spare the change pays without a thought and learns nothing at all, except perhaps that lateness is something you can buy.
+
+Fairmont's library has a great deal to be proud of. Our summer concerts drew the largest crowds in ten years, and the new reading garden is lovely. We could be equally proud of this: ending late fines for everyone, erasing the old ones, and keeping one plain rule, which is that if you lose a book, you replace it.
+
+J. hasn't been back. I kept the shark book on my desk for a month, in case.
+
+### A Fair Reminder
+
+*Source 4. A column in the Fairmont newspaper by Marcus Oyelaran, a member of the library board. The writer and the town are made up. The facts about Chicago and North Carolina are real.*
+
+Nobody loves a fine, and I have paid my share of them. Before Fairmont throws ours away, however, I would like to speak for a person who has hardly been mentioned in this debate: the next reader.
+
+At our library, a popular new book has a waiting list, and every borrower who keeps it an extra week pushes back everyone behind them. A fine of ten cents a day is not a punishment. It is a tap on the shoulder that says, "Other people are waiting."
+
+Supporters of ending fines point to Chicago, and I admit that Chicago's numbers are cheerful. Consider what they actually measure, though. Those 1,650 books a month had already been missing for at least half a year; they are the books at the back of the closet. They tell us nothing about the new mystery that is five days late while eleven people wait for it. For that, we must turn to the study in North Carolina, where the news is less cheerful, because libraries that charged no fines had more books come back slightly late. That is precisely the kind of lateness a waiting reader feels.
+
+I take seriously the objection that fines fall hardest on the families who have the least. It troubles me, and it ought to trouble all of us. The remedy, though, is to help those families, not to drop the rule for everyone, including people who could easily pay and simply can't be bothered. A child could work off a fine by reading in the library for an hour, and the front desk could erase any bill when a family is having a difficult year.
+
+Finally, there is the matter of money. Fines brought in $38,000 last year, and a board that gives up $38,000 must be honest about what else it will give up. Would we buy fewer new books, or close earlier on Saturdays? If the people who want to end fines have an answer, I haven't heard it.
+
+A library is a promise that strangers make to one another. A small fine is how we remind each other to keep it.
+
+### Memo to the Fairmont Library Board
+
+*Source 5. The town and its numbers are made up.*
+
+**Subject:** Facts for the vote on late fines
+
+The board will choose one of three plans at its next meeting: keep fines as they are, end fines for borrowers under eighteen, or end fines for everyone. Under every plan, a borrower who loses a book pays for it. The staff has gathered these facts from last year.
+
+| Fact | Last year |
+| --- | --- |
+| Total library budget | $1,900,000 |
+| Money collected in late fines | $38,000 |
+| Cost of staff time spent collecting fines | $14,000 |
+| Library cards in use or blocked | 18,400 |
+| Cards blocked because of fines | 2,300 |
+| Blocked cards that belong to people under 18 | 690 |
+| Items returned on time | 86 of every 100 |
+| Items returned 1 to 7 days late | 9 of every 100 |
+| Items returned 8 or more days late | 5 of every 100 |
+
+**Note.** A card is blocked when its fines reach $10. The staff doesn't know how many blocked borrowers have moved away or stopped using the library for other reasons.
+
+### Questions to Answer on Your Own
+
+*Hand this page to your child with the five sources. The answers are in items 177 to 182.*
+
+You may look back at the sources as often as you like. Write your answers on paper or type them.
+
+**1.** Part A: Which sentence best states the central idea of The Price of a Late Book?
+
+- A. Libraries in big cities have proved that fines were a mistake from the start.
+- B. Libraries should bring back fines now that the pandemic is over.
+- C. The evidence about fines is mixed, and the choice also depends on what people value.
+- D. Libraries charged fines mainly because they needed the money to buy books.
+
+Part B: Which sentence from the source is the strongest evidence for your answer?
+
+- A. "Collecting fines also has a cost of its own, since employees must be paid to send the notices, handle the payments and listen to the arguments."
+- B. "Whether those readers matter more than the reader who waits an extra week for a new book is not a question that numbers can settle."
+- C. "Borrowing also rose, by 7 percent over the same months of the previous year."
+- D. "San Francisco, which had stopped fining children and teenagers back in 1974, stopped fining everyone in September 2019, and Chicago followed two weeks later."
+
+**2.** Part A: Franklin says that a borrower had to pay double the value of a book that was not **duly** returned. What does duly mean here?
+
+- A. by the person who wrote it
+- B. in a way that was promised, and on time
+- C. two times instead of once
+- D. without saying anything about it
+
+Part B: Whitlock writes, "Then we lock the door on the ones who can least afford a key." Oyelaran calls a fine "a tap on the shoulder." Explain what each comparison makes a reader feel about fines, and why each writer chose it.
+
+**3.** How does Oyelaran answer the evidence from Chicago? Explain what he accepts, what he doesn't, and whether his answer is a good one.
+
+**4.** One detail in the fifth paragraph of Let the Fines Go has nothing to do with whether fines work. What is it? Then name one claim in that column that needs more evidence, and say what evidence would help.
+
+**5.** Both columns use the study from North Carolina. Whitlock says it shows one thing, and Oyelaran says it shows another. What does each writer leave out? Is this a disagreement about the facts or about what the facts mean?
+
+**6.** Oyelaran says that ending fines would cost the library $38,000. Use the memo to explain why the real cost might be different. Use at least two numbers.
+
+### Your Writing Task
+
+*Hand this page to your child at the start of the second sitting.*
+
+The Fairmont library board will vote next week. It has asked people of all ages to write to it.
+
+**Write an argument to the board. Which plan should it choose: keep late fines as they are, end them for borrowers under eighteen, or end them for everyone?**
+
+- State your claim clearly and support it with reasons.
+- Use evidence from at least three of the sources, and name the source each time.
+- Explain how your evidence supports your claim. A number can't speak for itself.
+- State the strongest point against your claim, and answer it.
+- Write in a formal style, with an opening and an ending.
+
+Plan for about 15 minutes. Type your argument. Then read it as a board member who disagrees with you would, and revise it.
