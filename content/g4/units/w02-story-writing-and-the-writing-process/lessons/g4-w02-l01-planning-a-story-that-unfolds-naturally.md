@@ -138,7 +138,7 @@ Your child works the printed page. Read any item aloud; sticky notes help with 8
 
 - Your child talks the plan while you write the sticky notes, then reads them back with so or but and moves any that don't fit.
 - Give a frame for the top of the arc: "___ was at ___ and wanted ___, but ___."
-- Plan a family story your child knows by heart before inventing one.
+- Plan a story your child knows by heart, from a book, a show or real life, before inventing one.
 
 ## If your child is ready for more
 

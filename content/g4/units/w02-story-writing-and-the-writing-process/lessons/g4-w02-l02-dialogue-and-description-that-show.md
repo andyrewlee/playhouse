@@ -64,9 +64,9 @@ Backstage, Marcus held up a drumstick like a trophy. "Told you," he said with a 
 
 ### Step 1. Hook: the empty yogurt cup (3 min)
 
-**Do:** Without a word, open the fridge (or a cupboard), find the empty yogurt cup, look inside it, turn it upside down, then set it down slowly, cross your arms and stare at your child.
+**Do:** Say, "Watch. I'm going to act something out." Then, without a word, open the fridge (or a cupboard), find the empty yogurt cup, look inside it, turn it upside down, then set it down slowly, cross your arms and glare at the cup.
 
-**Say:** "What just happened? How do I feel? What told you?"
+**Say:** "What just happened? How does the person I'm playing feel? What told you?"
 
 **Your child:** Usually laughs: "Someone ate your yogurt and you're mad!" Ask "How do you know? I never said mad." They'll name the clues: the upside-down cup, the crossed arms, the stare. Say "Those clues are description. Today you'll put them on paper."
 

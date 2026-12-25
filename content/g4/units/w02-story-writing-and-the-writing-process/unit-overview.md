@@ -10,6 +10,8 @@ The unit is built around one long project: the unit story. Your child plans it i
 
 Every lesson has short model stories written for it, so no library trip is needed. Plan on two sessions of about 30 minutes for each lesson: day 1 teaches, day 2 practices. The Today page mixes these 7 lessons with the other reading, writing and language lessons, about four English days a week, so expect the unit to stretch over a few months. Spelling the best they can is fine while drafting; capitals, punctuation (including dialogue) and spelling of known words get checked in lesson 6. Grammar and punctuation have their own unit later in the year.
 
+A story can be made up from start to finish. Your child never has to write about their own life, and what they do write about it is theirs to share or not. If a prompt lands too close, such as a friend moving away in lesson 2, change what happens and keep the job: any piece of news will do.
+
 Keep a writing folder for the unit story and its drafts, and a separate notebook for quick writes. The colored-pencil drafts show how much the story grows.
 
 ## Lessons at a glance

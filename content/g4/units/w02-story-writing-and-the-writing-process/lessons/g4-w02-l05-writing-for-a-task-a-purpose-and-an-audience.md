@@ -20,7 +20,7 @@ About 12 minutes.
 
 ## Questions to ask
 
-- **Warm-up:** "Which of these four pieces of writing is the odd one out? Why? Now make a case for the list."
+- **Warm-up:** "It's my friend's birthday. Can I send them this grocery list? It's neat, and every word is spelled right."
 - **Ask, don't tell:** "All three pieces are about one pumpkin. Who is each for? Why is the note so short? Why does the bedtime story say small, small, small? What would happen if Theo sent the numbered steps to his 5-year-old cousin?"
 - **If your child is stuck:** Hold up one card at a time. "What kind of writing is it? Who will read it? Why are you writing it?" Then "What does that reader want to know first?"
 - **When they get it right:** "How did you change your writing for this reader?" And "Show me a sentence that connects to your purpose."
@@ -71,13 +71,13 @@ Good luck with your own pumpkins next year!
 
 ## Day 1: Teach
 
-### Step 1. Hook: which one doesn't belong? (4 min)
+### Step 1. Hook: the wrong reader (4 min)
 
-**Do:** Lay the four pieces of writing on the table: the grocery list, the card, the recipe or box directions, and your phone showing a text.
+**Do:** Lay the four pieces of writing on the table: the grocery list, the card, the recipe or box directions, and your phone showing a text. Pick up the grocery list and read it out like a birthday card.
 
-**Say:** "Which one doesn't belong? Now find a reason a different one doesn't belong."
+**Say:** "Happy birthday! Milk. Eggs. Toilet paper. I'm sending this to my friend. It's neat, and every word is spelled right. What's wrong with it?"
 
-**Your child:** Often "The phone, because it's not paper." Push for more: "The list is only for me." "The card is the only one with a feeling in it." "The recipe has numbers in order." Say "Every reason you found is about who reads it and why. That's what today is about."
+**Your child:** "That's for you! They want something nice." Say "So good writing for one reader can be useless to another." Now it's their turn to give one of the four to the wrong reader and read it aloud. Ask "What did that reader need?" You'll hear things like "The recipe has steps, but they only wanted to know if you're coming." Then: "Who reads it, and why. That's what today is about."
 
 ### Step 2. Sort: three pumpkins, three readers (7 min)
 

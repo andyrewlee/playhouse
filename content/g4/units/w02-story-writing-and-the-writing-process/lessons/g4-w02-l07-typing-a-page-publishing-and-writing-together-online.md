@@ -16,7 +16,7 @@ About 15 minutes, some of it before Day 2.
 - Write the home row on paper and tape it above the keyboard: A S D F for the left hand, J K L ; for the right, "bumps on F and J."
 - A chapter book from the shelf, a timer and your child's revised and edited unit story from lesson 6.
 - For the game: draw a keyboard on a sheet of paper, three rows of letter keys, about the real size. Under it, write which finger takes which keys. Left hand: pinky Q A Z, ring finger W S X, middle finger E D C, pointer R F V T G B. Right hand: pointer Y H N U J M, middle finger I K, ring finger O L, pinky P and the semicolon.
-- For Day 2, set up a shared online document through your own account and share it only with one family member you choose. Plan a private way to publish: printing copies, or sending it yourself.
+- For Day 2, set up a shared online document through your own account and share it only with one person you choose. You can be that person, on another device or taking turns on the same one. Plan a private way to publish: printing copies, or sending it yourself.
 
 ## Questions to ask
 
