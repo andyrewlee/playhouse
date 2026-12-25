@@ -155,4 +155,4 @@ Trace half of the bowl's rim along a straight edge of the cardboard and cut out 
 
 ## Connect to life
 
-When your child builds a block ramp for toy cars, ask them to draw the ramp's angle first and then build to match. Kites, ladders against a wall and the slant of a roof on a drawing of your house all start as an angle someone drew. Ask "About 30° or about 60°? Show me," then measure.
+When your child builds a block ramp for toy cars, ask them to draw the ramp's angle first and then build to match. Kites, ladders against a wall and the slant of a roof on a drawing of a house all start as an angle someone drew. Ask "About 30° or about 60°? Show me," then measure.
