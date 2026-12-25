@@ -8,6 +8,7 @@
  */
 import type { PlaySpec, CourseLesson, LevelId } from "@playhouse/curriculum"
 import { Effect, Layer } from "effect"
+import { readingOf } from "../course/reading"
 import { personalize } from "../course/personalize"
 import { recordedIds, canKeepClips } from "../engine/clips"
 import type { Cues } from "../engine/cues"
@@ -270,6 +271,7 @@ export function playerProps(p: PlayerOptions): ScreenPlayerProps {
 		handedToChild: p.handedToChild === true,
 		// The lesson's "Questions to ask", worded for the grown-up. None in the warm-up, which doesn't teach.
 		questions: warmup || settings.questions === false ? [] : questionsToAsk(raw, settings.name),
+		reading: warmup ? null : readingOf(lesson),
 		cues: [...cues],
 		recorded: [...recordedIds()],
 		usedAtStart: usedToday(),

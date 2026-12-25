@@ -4,7 +4,13 @@
  * calm "All done" screen every lesson ends on, and what is said aloud on each screen. The player
  * (ScreenPlayerPage.ts) and its screens (one file per kind) use these; tests use them too.
  */
-import type { CourseLesson, LevelId, Screen } from "@playhouse/curriculum"
+import {
+	EQUATION_WORDS,
+	equationResult,
+	type CourseLesson,
+	type LevelId,
+	type Screen,
+} from "@playhouse/curriculum"
 import { isSpoken, SPOKEN_HINTS } from "../../engine/saymark"
 import { visualLabel } from "../shared/Pic"
 import { spellWithTiles } from "../../engine/phonics"
@@ -74,6 +80,33 @@ export const DEFAULT_PRAISE: Partial<Record<Screen["type"], string>> = {
 	"teach-robot": "You taught the robot with examples!",
 	"next-word": "You guessed the next word from the words before it!",
 }
+
+/** The same for Grade 4 and up, in words that don't sound like a younger child's. */
+const OLDER_PRAISE: Partial<Record<Screen["type"], string>> = {
+	choose: "Yes, that's the one.",
+	count: "Yes, you counted them all.",
+	flash: "Yes, you saw how many without counting.",
+	sort: "Yes, every one is in the right group.",
+	build: "Yes, that's the right amount.",
+	order: "Yes, that's the right order.",
+	pattern: "Yes, you found the rule.",
+	equation: "Yes, that's the number that fits.",
+	"number-line": "Yes, that's the right spot on the line.",
+	model: "Yes, your model shows it.",
+	place: "Yes, that's where it goes.",
+	program: "Your program worked.",
+	debug: "You found the bug.",
+	"teach-robot": "The robot learned from your examples.",
+	"next-word": "Yes, that word fits.",
+}
+
+/** Grade 1 is 1, Grade 8 is 8; Kindergarten and younger are 0. */
+export const gradeOf = (level: LevelId): number =>
+	level.startsWith("g") ? Number(level.slice(1)) : 0
+
+/** What a right answer hears when the screen has no line of its own. */
+export const praiseFor = (level: LevelId, type: Screen["type"]): string =>
+	(gradeOf(level) >= 4 ? OLDER_PRAISE[type] : undefined) ?? DEFAULT_PRAISE[type] ?? "You did it!"
 
 /** What the robot says after a next-word screen, unless the screen gives its own line. */
 export const NEXT_WORD_ROBOT =
@@ -269,6 +302,32 @@ export function namesToSay(screen: Screen): string[] {
 const sentences = (names: ReadonlyArray<string>) =>
 	names.map((n) => `${n[0]!.toUpperCase()}${n.slice(1)}.`).join(" ")
 
+/** An equation in words: "6 equals 4 plus what", and with the number in it once it is found. */
+export function equationWords(screen: Of<"equation">, solved: boolean): string {
+	const said = (slot: "a" | "b" | "result") =>
+		slot === (screen.unknown ?? "result") && !solved
+			? "what"
+			: String(slot === "result" ? equationResult(screen) : screen[slot])
+	// "plus", "take away", "times", "divided by"
+	const sum = [said("a"), EQUATION_WORDS[screen.op], said("b")].join(" ")
+	return screen.resultFirst ? `${said("result")} equals ${sum}` : `${sum} equals ${said("result")}`
+}
+
+const NUMBER_WORDS =
+	"zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty".split(
+		" ",
+	)
+
+/** Whether an equation screen's own line already says every number the child is given. */
+function saysItsNumbers(screen: Of<"equation">): boolean {
+	const line = screen.say.toLowerCase().replace(/(\d),(?=\d{3})/g, "$1")
+	const heard = new Set<string>(line.match(/[a-z]+|\d+/g) ?? [])
+	return (["a", "b", "result"] as const)
+		.filter((slot) => slot !== (screen.unknown ?? "result"))
+		.map((slot) => (slot === "result" ? equationResult(screen) : screen[slot]))
+		.every((n) => heard.has(String(n)) || heard.has(NUMBER_WORDS[n] ?? ""))
+}
+
 /** What a screen says aloud: a story page's line, the done screen's goodbye, a build-word's word. */
 export function spokenLine(screen: Screen, page: number): string {
 	if (screen.type === "story") return screen.pages[page]?.say ?? screen.say
@@ -276,6 +335,10 @@ export function spokenLine(screen: Screen, page: number): string {
 		return `${screen.say} ${screen.offscreen ? `Now, away from the screen: ${screen.offscreen}` : ""}`
 	if (screen.type === "build-word" && !new RegExp(`\\b${screen.word}\\b`, "i").test(screen.say))
 		return `${screen.say} The word is ${screen.word}.`
+	if (screen.type === "equation" && !saysItsNumbers(screen)) {
+		const words = equationWords(screen, false)
+		return `${screen.say} ${words[0]!.toUpperCase()}${words.slice(1)}?`
+	}
 	const names = namesToSay(screen)
 	if (names.length > 0) return `${screen.say} ${sentences(names)}`
 	return screen.say

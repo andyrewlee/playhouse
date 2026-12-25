@@ -507,6 +507,15 @@
 		width: clamp(var(--tap), 20vw, 200px);
 		height: clamp(var(--tap), 20vw, 200px);
 	}
+	/* A clock or a cut circle has marks to read, so it gets more room than a picture. */
+	.sp-choices .sp-choice:has(> .pic > .pic-model) {
+		width: clamp(136px, 26vw, 260px);
+		height: auto;
+		min-height: var(--tap);
+	}
+	.sp-choice > .pic > .pic-model {
+		max-width: none;
+	}
 	@media (max-width: 480px) {
 		/* The bar gets a line of its own, so a child can see how far there is to go. */
 		.sp-top {
@@ -1392,6 +1401,10 @@
 	border-radius: 14px;
 	padding: 10px 14px;
 	font-size: 1rem;
+}
+.sp-reading-panel {
+	max-height: 55dvh;
+	font-size: 1.15rem;
 }
 .sp-questions-head {
 	display: flex;

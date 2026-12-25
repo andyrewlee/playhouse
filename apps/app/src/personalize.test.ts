@@ -23,4 +23,25 @@ describe("personalize", () => {
 		expect(personalize(screen, "Tom").options[1]).toEqual({ letter: "P" })
 		expect(personalize(screen, "").options[0]).toEqual({ letter: "A" })
 	})
+
+	test("a name with an accent or another alphabet starts with its own first letter", () => {
+		const first = (name: string) =>
+			personalize({ options: [{ picture: "letter-first" }, { picture: "decoy-letter" }] }, name)
+				.options
+		expect(first("Élise")).toEqual([{ letter: "E" }, { letter: "T" }] as never)
+		expect(first("Øyvind")[0]).toEqual({ letter: "O" } as never)
+		expect(first("Łukasz")[0]).toEqual({ letter: "L" } as never)
+		expect(first("美玲")).toEqual([{ letter: "美" }, { letter: "Q" }] as never)
+		expect(first("Том")).toEqual([{ letter: "Т" }, { letter: "Q" }] as never)
+	})
+
+	test("a child called Zelda or Bruno gets only one card with their name", () => {
+		const cards = (other: string, name: string) =>
+			personalize({ options: [{ text: other }, { text: "{{child_name}}" }] }, name).options.map(
+				(o) => o.text,
+			)
+		expect(cards("Zelda", "Mia")).toEqual(["Zelda", "Mia"])
+		expect(cards("Zelda", "Zelda")).toEqual(["Bruno", "Zelda"])
+		expect(cards("Bruno", "bruno")).toEqual(["Zelda", "bruno"])
+	})
 })

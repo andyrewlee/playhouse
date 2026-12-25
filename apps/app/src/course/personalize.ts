@@ -4,15 +4,41 @@
  * letter) and "decoy-letter", "letter-other" and "letter-other-1" (a letter not in the name) used by
  * the name lessons. With no name set, parent text says "your child" and child text says "your name".
  */
+/** Letters that are not a plain letter with a mark on it, as English writes them. */
+const PLAIN: Readonly<Record<string, string>> = {
+	Ø: "O",
+	Æ: "AE",
+	Œ: "OE",
+	Ł: "L",
+	Đ: "D",
+	Ð: "D",
+	Þ: "TH",
+	ẞ: "SS",
+}
+
+/**
+ * The letters of a name, each once, as the letter lessons teach them: Élise starts with E. A name
+ * with no A to Z in it, such as 美玲 or Соня, keeps its own letters.
+ */
 function letters(name: string): string[] {
-	return [
-		...new Set(
-			name
-				.toUpperCase()
-				.replace(/[^A-Z]/g, "")
-				.split(""),
-		),
-	]
+	const own = name.toUpperCase().match(/\p{L}\p{M}*/gu) ?? []
+	const plain = own.flatMap((l) => [...(PLAIN[l] ?? l.normalize("NFD")).replace(/[^A-Z]/g, "")])
+	return [...new Set(plain.length > 0 ? plain : own)]
+}
+
+/** The made-up children on the name lessons' cards. A child with one of these names meets another. */
+const CARD_NAMES = ["Zelda", "Bruno", "Olive"]
+const sameName = (a: string, b: string) => a.trim().toLowerCase() === b.trim().toLowerCase()
+const textOf = (v: unknown) =>
+	v && typeof v === "object" && "text" in v && typeof v.text === "string" ? v.text : ""
+
+/** Name cards to choose from: the child's own, and never a second one with the same name on it. */
+function ownNameOnce(cards: unknown[], name: string): unknown[] {
+	if (!name.trim() || !cards.some((c) => /^\{\{\s*child_name\s*\}\}$/.test(textOf(c)))) return cards
+	const other = CARD_NAMES.find(
+		(n) => !sameName(n, name) && !cards.some((c) => sameName(textOf(c), n)),
+	)
+	return cards.map((c) => (sameName(textOf(c), name) ? { ...(c as object), text: other } : c))
 }
 
 export function fillText(
@@ -30,6 +56,8 @@ export function fillText(
 
 function decoyFor(name: string): string {
 	const used = new Set(letters(name))
+	// Other alphabets have letters that look just like T, P or M; none has one that looks like Q.
+	if (used.size > 0 && ![...used].some((c) => /[A-Z]/.test(c))) return "Q"
 	for (const c of "TPMSBKDXZ") if (!used.has(c)) return c
 	return "Q"
 }
@@ -38,7 +66,7 @@ function decoyFor(name: string): string {
 export function personalize<T>(value: T, name: string, audience: "parent" | "child" = "child"): T {
 	const walk = (v: unknown): unknown => {
 		if (typeof v === "string") return fillText(v, name, audience)
-		if (Array.isArray(v)) return v.map(walk)
+		if (Array.isArray(v)) return ownNameOnce(v, name).map(walk)
 		if (v && typeof v === "object") {
 			const o = v as Record<string, unknown>
 			if (o.picture === "letter-first-initial" || o.picture === "letter-first") {

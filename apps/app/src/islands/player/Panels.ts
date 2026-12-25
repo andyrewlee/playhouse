@@ -16,6 +16,7 @@ import { Html, HtmlCommand } from "effect/ui/html"
 import { SELF_CHECK_QUESTIONS } from "../../engine/selfcheck"
 import { AddSelfCheck } from "../atoms"
 import { HoldButton } from "../shared/HoldButton"
+import { Markdown } from "../shared/Markdown"
 import { QuestionList } from "../shared/Questions"
 
 export const PANEL_TITLE = "Questions for you"
@@ -139,6 +140,84 @@ export const QuestionsPanel = Html.component({
 						),
 			)
 	},
+})
+
+// ---------------------------------------------------------------- the passage
+
+export const READING_TITLE = "Read it again"
+const READING_ID = "sp-reading-panel"
+const READING_TITLE_ID = "sp-reading-title"
+
+const ReadingRef = Html.ref("ReadingPanel.title", "h2")
+
+/**
+ * The passage the lesson's questions are about, for the child to look back at. It opens over the
+ * screen the way "Questions for you" does and stays open from one screen to the next.
+ */
+export const ReadingPanel = Html.component({
+	name: "ReadingPanel",
+	props: Schema.Struct({ text: Schema.String }),
+	model: Schema.Struct({ open: Schema.Boolean, asked: Schema.Finite }),
+	message: QuestionsMessage,
+}).make({
+	init: () => ({ open: false, asked: 0 }),
+	update: {
+		ClickedToggle: ($) =>
+			$.model.open
+				? $.evolve({ asked: (n) => n + 1 })
+				: $.evolve({ open: true }).run(
+						HtmlCommand.focus(ReadingRef, () => QuestionsMessage.Noted()),
+					),
+		ClickedClose: ($) => ($.model.open ? $.evolve({ asked: (n) => n + 1 }) : $.model),
+		Refocused: ($, { asked }) => (asked === $.model.asked ? $.evolve({ open: false }) : $.model),
+		Noted: ($) => $.model,
+	},
+	view: (h, model) =>
+		h.span.class("sp-questions").children(
+			h.span
+				.class("sp-questions-toggle-wrap")
+				.onMount(
+					FocusToggle({ asked: model.asked }).pipe(
+						Mount.map((asked) => QuestionsMessage.Refocused({ asked })),
+					),
+				)
+				.children(
+					h.button
+						.class("btn btn-soft sp-questions-toggle")
+						.attrs({
+							type: "button",
+							"aria-expanded": model.open ? "true" : "false",
+							"aria-controls": model.open ? READING_ID : undefined,
+						})
+						.on("click", QuestionsMessage.ClickedToggle())
+						.children(h.span.attr("aria-hidden", "true").children("📖"), ` ${READING_TITLE}`),
+				),
+			model.open &&
+				h.aside
+					.class("sp-questions-panel sp-reading-panel")
+					.attrs({ id: READING_ID, "aria-labelledby": READING_TITLE_ID })
+					.on(
+						"keydown",
+						({ key }) => (key === "Escape" ? QuestionsMessage.ClickedClose() : undefined),
+						{ preventDefault: true },
+					)
+					.children(
+						h.div
+							.class("sp-questions-head")
+							.children(
+								h.h2
+									.ref(ReadingRef)
+									.attrs({ id: READING_TITLE_ID, tabindex: "-1" })
+									.children(READING_TITLE),
+								h.button
+									.class("btn btn-soft sp-questions-close")
+									.attr("type", "button")
+									.on("click", QuestionsMessage.ClickedClose())
+									.children("Close"),
+							),
+						Markdown(h, h.props.text, 3),
+					),
+		),
 })
 
 // ---------------------------------------------------------------- the look back

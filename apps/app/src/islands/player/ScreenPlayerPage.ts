@@ -15,7 +15,6 @@
 import {
 	LEVEL_NAMES,
 	EQUATION_SIGNS,
-	EQUATION_WORDS,
 	equationResult,
 	LEVEL_IDS,
 	type LevelId,
@@ -45,10 +44,12 @@ import { DrawPad } from "./DrawPad"
 import { KeepFocus } from "./Mounts"
 import { ModelTask } from "./ModelTask"
 import { NumberLineTask } from "./NumberLineTask"
-import { QuestionSchema, QuestionsPanel, SelfCheckCard } from "./Panels"
+import { QuestionSchema, QuestionsPanel, ReadingPanel, SelfCheckCard } from "./Panels"
 import { PlaceTask, SortTask } from "./PlaceTask"
 import {
-	DEFAULT_PRAISE,
+	equationWords,
+	gradeOf,
+	praiseFor,
 	isScored,
 	isSoundScreen,
 	ladderLine,
@@ -127,6 +128,8 @@ export const ScreenPlayerProps = Schema.Struct({
 	handedToChild: Schema.Boolean,
 	/** The lesson's "Questions to ask", worded for the grown-up; none in the warm-up. */
 	questions: Schema.Array(QuestionSchema),
+	/** The passage the lesson reads (course/reading.ts), to look back at; none in the warm-up. */
+	reading: Schema.NullOr(Schema.String),
 	/** Letter groups to highlight on reading screens, with their strength (engine/cues.ts). */
 	cues: Schema.Array(Schema.Tuple([Schema.String, Schema.Finite])),
 	/** The grown-up's recorded sounds when the player opened (engine/clips.ts ids). */
@@ -283,6 +286,8 @@ function miss(props: P, model: M, label?: string, lead?: string): Outcome | null
 		}
 	}
 	const next = Math.min(3, model.hint + 1) as HintLevel
+	// Older children hear plainly that it isn't right yet; younger ones hear only the smaller question.
+	const notYet = label && !lead && gradeOf(props.level as LevelId) >= 3 ? "Not yet. " : ""
 	return {
 		next: {
 			...model,
@@ -290,7 +295,7 @@ function miss(props: P, model: M, label?: string, lead?: string): Outcome | null
 			maxHint: maxOf(model.maxHint, next),
 			chose: label ? [...model.chose, label] : model.chose,
 		},
-		text: ladderLine(screenOf(props, model.index), next, label, lead),
+		text: notYet + ladderLine(screenOf(props, model.index), next, label, lead),
 		row: null,
 		roll: null,
 	}
@@ -327,7 +332,7 @@ function solve(
 	const praise =
 		used >= 3
 			? "That's it! You kept trying."
-			: (screen.praise ?? DEFAULT_PRAISE[screen.type] ?? "You did it!")
+			: (screen.praise ?? praiseFor(props.level as LevelId, screen.type))
 	return {
 		next,
 		text: [r.note, praise, r.after].filter(Boolean).join(" "),
@@ -409,18 +414,11 @@ function EquationBody(h: H, screen: Of<"equation">, base: TaskBaseProps): Body {
 		slot === "a" ? screen.a : slot === "b" ? screen.b : result
 	const shown = (slot: "a" | "b" | "result") =>
 		slot === unknown && !solved ? "?" : digits(value(slot))
-	const said = (slot: "a" | "b" | "result") =>
-		slot === unknown && !solved ? "what" : String(value(slot))
-	// Spoken and read aloud: "plus", "take away", "times", "divided by".
-	const opWord = EQUATION_WORDS[screen.op]
 	const parts = [shown("a"), EQUATION_SIGNS[screen.op], shown("b")].join(" ")
-	const words = [said("a"), opWord, said("b")].join(" ")
 	const text = screen.resultFirst
 		? `${shown("result")} = ${parts}`
 		: `${parts} = ${shown("result")}`
-	const label = screen.resultFirst
-		? `${said("result")} equals ${words}`
-		: `${words} equals ${said("result")}`
+	const label = equationWords(screen, solved)
 	const pic = screen.picture
 	const cell = (key: string, blank: boolean, faded = false) =>
 		blank
@@ -468,9 +466,16 @@ function EquationBody(h: H, screen: Of<"equation">, base: TaskBaseProps): Body {
 								h.span.key("op").class("sp-op").children("+"),
 								...group(screen.b, "b", unknown === "b"),
 							]
-						: Array.from({ length: screen.a }, (_, i) =>
-								cell(`a${i}`, false, i >= screen.a - screen.b),
-							),
+						: // What is taken away is faded. When that is the missing number, nothing is faded until she
+							// finds it; when the start is missing, what was taken away is empty boxes to put back.
+							Array.from({ length: screen.a }, (_, i) => {
+								const gone = i >= result
+								return cell(
+									`a${i}`,
+									gone && unknown === "a" && !solved,
+									gone && (unknown !== "b" || solved),
+								)
+							}),
 				),
 		h.p
 			.key("sum")
@@ -958,6 +963,8 @@ export const ScreenPlayerNoDeps = Html.component({
 							.attrs({ type: "button", "aria-label": "Say it again" })
 							.on("click", Msg.ClickedReplay())
 							.children("🔊"),
+						props.reading !== null &&
+							ReadingPanel(h, { key: "reading", props: { text: props.reading } }),
 						props.questions.length > 0 &&
 							QuestionsPanel(h, {
 								key: "questions",

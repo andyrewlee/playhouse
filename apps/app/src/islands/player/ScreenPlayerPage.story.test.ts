@@ -56,6 +56,7 @@ const PROPS: ScreenPlayerProps = {
 	stepMs: 450,
 	handedToChild: false,
 	questions: [],
+	reading: null,
 	cues: [],
 	recorded: [],
 	usedAtStart: 0,

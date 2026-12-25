@@ -82,6 +82,16 @@ describe("what the app says aloud", () => {
 		)
 	})
 
+	test("an equation is read out when the screen's own line leaves its numbers out", () => {
+		const sum = { type: "equation", a: 4, b: 2, op: "+", options: [2, 3], answer: 2 } as const
+		const hidden = { ...sum, unknown: "b", resultFirst: true } as const
+		expect(spokenLine({ ...hidden, say: "Which number fits?" } as unknown as Screen, 0)).toBe(
+			"Which number fits? 6 equals 4 plus what?",
+		)
+		const story = "Six kids. 4 have hats. How many don't?"
+		expect(spokenLine({ ...hidden, say: story } as unknown as Screen, 0)).toBe(story)
+	})
+
 	test("a wrong answer is said back as a sentence, whether it is a word or a sentence", () => {
 		const s: Screen = { type: "listen", say: "Listen.", hints: ["Touch the bell."] }
 		expect(ladderLine({ ...s, hints: ["It rings."] }, 1, "drum")).toBe(
