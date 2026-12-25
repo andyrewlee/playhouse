@@ -77,7 +77,7 @@ About 10 minutes, once.
 
 ## Day 2: Practice
 
-Your child works the printed page. For 1 to 6 they write the product and the fact they started from.
+Your child works the printed page. For 1 to 6 they write the product and the fact they started from. If they know one by heart, they write a fact that would get somebody else there.
 
 1. Tomás buys 4 packs of juice boxes with 5 in each pack. 4 × 5 = ___
 2. A tricycle has 3 wheels. How many wheels on 7 tricycles? 3 × 7 = ___

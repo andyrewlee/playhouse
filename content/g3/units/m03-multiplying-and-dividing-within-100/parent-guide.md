@@ -87,3 +87,5 @@ And one to watch for:
 ## Where this fits
 
 Units 1 and 2 gave these facts their meaning. Area, fractions and nearly all of Grade 4 math lean on them, so a few cheerful minutes most days is time well spent, long after this unit ends. If your child still counts every fact from the beginning, stay with the 2s, 5s and 10s until those come easily.
+
+Some children understand all of this and still can't hold the facts, whatever you try. It's common in children who also find reading hard. Don't stop the year for it. Let them keep the chart they filled in beside them for problems, fractions and area, and practice three facts a day apart from that.

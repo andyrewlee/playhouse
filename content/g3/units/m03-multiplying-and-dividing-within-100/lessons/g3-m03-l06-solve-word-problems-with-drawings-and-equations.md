@@ -73,7 +73,7 @@ About 10 minutes, once.
 
 ## Day 2: Practice
 
-Your child works the printed page. For each problem they draw it, write an equation with a ? for the unknown, solve it and answer in a sentence.
+Your child works the printed page. For each problem they draw it, write an equation with a ? for the unknown, solve it and answer in a sentence. If the first three are right and easy, they draw only where they aren't sure, and still write every equation.
 
 1. There are 4 plates with 5 cookies on each plate. How many cookies are there?
 2. 18 socks are put into pairs. How many pairs are there?

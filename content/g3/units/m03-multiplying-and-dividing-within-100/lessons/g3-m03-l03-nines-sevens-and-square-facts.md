@@ -135,7 +135,7 @@ Write the robot's steps for 9 × a number: "Step 1. Multiply 10 by the number. S
 4. "A crate holds 9 rows of 8 apples. How many apples?" **Answer:** 72
 5. "What is 56 ÷ 8? Which fact did you use?" **Answer:** 7, because 8 × 7 = 56
 
-**Mastery:** 4 of 5 correct, most answers from memory. If not yet, play Break It Apart with the practice pile cards for a week.
+**Mastery:** 4 of 5 correct, from memory or with a quick strategy. Knowing them all by heart is for the end of the year. If not yet, play Break It Apart with the practice pile cards for a week.
 
 ## Hands-on activities
 
