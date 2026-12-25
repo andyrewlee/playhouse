@@ -56,7 +56,7 @@ About 10 minutes.
 
 **Do:** Tell the story: "A $50 jacket goes up 10%. Then the new price goes down 10%. Is it back to $50?"
 
-**Your child:** Nearly every child says yes. Let them check: 50 × 1.1 = 55, and 10% of 55 is 5.50, so $49.50.
+**Your child:** Many say yes. If yours remembers the bike from the percent unit and says no, go straight to the algebra. If not, let them check: 50 × 1.1 = 55, and 10% of 55 is 5.50, so $49.50.
 
 **Say:** "Let's see why with algebra. The price is p. After the rise it's 1.1p. After the cut, it's 0.9 times that. What does 0.9(1.1p) come to?"
 

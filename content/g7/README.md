@@ -71,7 +71,7 @@ If a stutter has lasted more than a few months or bothers your child, ask their 
 
 ## Ahead or behind in one subject
 
-In Settings, under "Each subject's grade", you can take math, English, or science and history from another grade. Nothing already done is lost. [Is my child behind, or ahead?](#/help?at=help-ahead) says when to move, and what to try first. If math is easy, ask the lesson's quick check first. When they pass, give "If your child is ready for more" and one of the unit's harder problems in place of the lesson, and talk about how they solved it. If that goes on for a whole unit, move math up. If reading is slow, look at "When reading is slow to come" in this guide before you move anything.
+In Settings, under "Each subject's grade", you can take math, English, or science and history from another grade. Nothing already done is lost. [Is my child behind, or ahead?](#/help?at=help-ahead) says when to move, and what to try first. If math is easy, ask the lesson's quick check first. When they pass, give "If your child is ready for more" and one of the unit's harder problems in place of the lesson, and talk about how they solved it. Or have them write a hard one for a friend, and check the friend's answer. If that goes on for a whole unit, move math up. If reading is slow, look at "When reading is slow to come" in this guide before you move anything.
 
 ## Other people
 
