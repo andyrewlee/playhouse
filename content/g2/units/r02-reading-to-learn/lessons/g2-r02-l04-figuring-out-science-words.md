@@ -61,7 +61,7 @@ Migrate, hibernate, store food or change color: each animal has its own way to m
 
 ### Step 3. Hunt: three clue spots (6 min)
 
-**Do:** Lay out the three clue strips. Work through survive, burrow and hibernate together. For each, your child finds the clue and lays its card on the right strip.
+**Do:** Lay out the three clue strips, and write survive on a scrap of paper, since it has no card. Work through survive, burrow and hibernate together. For each, your child finds the clue and lays its card on the right strip.
 
 **Say:** "Survive, or stay alive. What comes right after or? Burrow, a tunnel it dug under the ground. What comes after the comma? Now hibernate. Is the meaning right next to it, or in the sentences after?"
 

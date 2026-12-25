@@ -199,7 +199,7 @@ Your child picks five words from the mini-book that are not in its index yet, su
 
 **You need:** two information books that have an index, a timer, a pencil and paper for the score
 
-Each player takes one book. On your turn, call out a topic from the other player's index without showing them, such as "volcanoes" or "puppies". Start the timer. The other player races to find a page about it using the index, and you count out loud. Found in under 20 seconds: 2 points. Under 40: 1 point. Swap after each turn. After five turns each, the most points wins. The choice: a word near the start of the alphabet is easy to find; a tricky one like "whiskers" may stump them.
+Each player takes one book. On your turn, call out a topic from the other player's index without showing them, such as "volcanoes" or "puppies". Start the timer. The other player races to find a page about it using the index, and you count out loud. Found in under 20 seconds: 2 points. Under 40: 1 point. Give a player who still sounds words out twice as long. Swap after each turn. After five turns each, the most points wins. The choice: a word near the start of the alphabet is easy to find; a tricky one like "whiskers" may stump them.
 
 ### Caption it (7 min)
 
