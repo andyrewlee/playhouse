@@ -86,6 +86,7 @@
           {"text": "Lucia said the lettuce turned bitter in July, but the green beans gave a good harvest all summer long."}
         ],
         "answer": 1,
+        "look": {"model": {"kind": "table", "head": ["pounds", "June", "July", "August", "total"], "rows": [["lettuce", "12", "3", "0", "15"], ["green beans", "6", "10", "5", "21"], ["tomatoes", "4", "18", "25", "47"]]}},
         "hints": [
           "A good summary pulls ideas from every format. Which choice has an idea from the talk, a number from the table and a place from the map?",
           "One choice uses only the table, and one uses only the talk. Which one tells what happened and why, with numbers and a place?"
@@ -94,12 +95,13 @@
       },
       {
         "type": "equation",
-        "say": "The table shows 4 pounds of tomatoes in June and 18 pounds in July. How many pounds of tomatoes were picked in June and July together?",
+        "say": "How many pounds of tomatoes were picked in June and July together?",
         "a": 4,
         "b": 18,
         "op": "+",
         "options": [14, 22, 25],
         "answer": 22,
+        "look": {"model": {"kind": "table", "head": ["pounds", "June", "July", "August", "total"], "rows": [["lettuce", "12", "3", "0", "15"], ["green beans", "6", "10", "5", "21"], ["tomatoes", "4", "18", "25", "47"]]}},
         "hints": [
           "Together means add the June pounds and the July pounds.",
           "Start at 18 and count on 4 more."
@@ -161,6 +163,7 @@
           {"text": "We should stop having a garden, because the lettuce turned bitter."}
         ],
         "answer": 1,
+        "look": {"model": {"kind": "table", "head": ["pounds", "June", "July", "August", "total"], "rows": [["lettuce", "12", "3", "0", "15"], ["green beans", "6", "10", "5", "21"], ["tomatoes", "4", "18", "25", "47"]]}},
         "hints": [
           "A conclusion puts the facts and the discussion together into a decision. Which plan fits the whole harvest table?",
           "One choice is just a feeling, and one forgets the crops that did well. Which conclusion uses the evidence?"
