@@ -11,7 +11,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says about how they solved it; the explanation tells you more than the score.
 - Play the items in the order below. It mixes the skills on purpose.
 - This unit asks for fluency, so notice speed as well as accuracy: a right answer that took several minutes of counting by ones is Almost. Note it, and keep practicing that skill a little each day.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no more than one Not yet for either standard. For a standard that isn't there yet, use the "if not yet" game in its items for about a week, then check just that standard again on a new day.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no more than one Not yet for either standard. For a standard that isn't there yet, use its items' "If not yet" games (they are with the unit check in the app) for about a week, then check just that standard again on a new day.
 
 ## The check
 

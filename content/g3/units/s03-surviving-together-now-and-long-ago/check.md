@@ -10,7 +10,7 @@ Do the check a few days after lesson 4. It takes about 35 minutes, one-on-one, b
 - Mark each item on the record sheet: **Got it** (right, with a reason, without help), **Almost** (right with one hint, or no reason) or **Not yet**.
 - Many items have more than one good answer. Mark the thinking. If your child's example isn't one you know, ask how they know, and look it up together later.
 - Write down one sentence your child says that you want to remember.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use the "if not yet" idea in that item for about a week, then ask just that item again on a new day.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then ask just that item again on a new day.
 
 ## The check
 

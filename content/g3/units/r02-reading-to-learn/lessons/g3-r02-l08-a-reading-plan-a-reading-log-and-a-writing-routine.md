@@ -81,7 +81,7 @@ A rain gauge measures how much rain falls in one place. You can make one at home
 
 **Do:** After the warm-up, your child sorts the pile into made-up (stories, plays, poems) and true (history, science, how-to), naming each kind.
 
-**Say:** "Grade 3 readers read all six kinds. Today you'll plan how to keep all six going all year."
+**Say:** "Grade 3 readers read all six kinds. Today you'll plan how to keep all six going from now on, summer too."
 
 **Your child:** Often says the thickest book is hardest. Hand them the instructions: "Short, but could you build the toy from it? Short isn't the same as easy."
 
@@ -105,7 +105,7 @@ A rain gauge measures how much rain falls in one place. You can make one at home
 
 **Do:** Your child labels the boxes Stories, Plays, Poems, History, Science and How-to and writes today's texts in theirs. Teach the one-page test: read a middle page quietly, hold up a finger for each word you can't read or don't know, then say what happened. 0 or 1 finger: easy. 2 to 4 and you can tell it: a stretch to read alone. 5 or more, or you can't tell it: read it with a grown-up for now. Your child tests one book and writes two log lines.
 
-**Say:** "A stretch book is the high end of grade 3. By June, most of your log should say Stretch. What goes in the Proof box?"
+**Say:** "A stretch book is the high end of grade 3. A few months from now, most of your log should say Stretch. What goes in the Proof box?"
 
 **Your child:** Writes "It was good." Ask "Could someone who never read it write that?" and help them write what happened: "Grandpa says puddles can't measure rain, so they make a gauge."
 

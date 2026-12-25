@@ -10,7 +10,7 @@ Do the check a few days after lesson 4, so that you see what has stayed. It take
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer with no reason) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and write down the words your child used. The reason tells you more than the answer.
 - For any item that asks for a question or a problem, there are many right answers. Look for something you could really test.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use the "if not yet" idea in that item for about a week, then ask just that item again on a new day.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then ask just that item again on a new day.
 
 ## The check
 

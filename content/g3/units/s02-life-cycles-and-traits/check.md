@@ -10,7 +10,7 @@ Wait a few days after lesson 4, so that you see what has lasted. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer with no reason) or **Not yet**.
 - When an answer is short, ask "How do you know?" once. Then go on without correcting, and write down your child's own words.
 - Listen for "it wanted to" or "it had to" in items 4, 8 and 10. That is a sign to go back to lesson 4.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use the "if not yet" idea in that item for about a week, then ask just that item again on a new day.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then ask just that item again on a new day.
 
 ## The check
 

@@ -8,7 +8,7 @@ At the end of Grade 3, this check answers one question: is your child ready for 
 
 ## How to split it
 
-Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Most days take about 40 minutes. English day 4 takes about twice that, so do items 96 to 116 in one sitting and 117 to 136 in another, later that day or the next day.
+Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Most days take about 40 minutes. Two sittings of 20 minutes, one in the morning and one after lunch or the next day, are as good as one. English day 4 takes about twice that, so do items 96 to 116 in one sitting and 117 to 136 in another, later that day or the next day.
 
 - **Math day 1:** items 1 to 16 (multiplying and dividing, two-step problems, rounding and adding to 1,000).
 - **Math day 2:** items 17 to 30 (fractions, time, mass, liquid volume and graphs).
