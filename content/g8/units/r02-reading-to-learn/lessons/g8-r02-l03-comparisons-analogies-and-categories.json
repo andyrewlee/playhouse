@@ -82,7 +82,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Two Kinds of Current together before this game. Keep it nearby, so your child can look back. Your child matches the parts of an analogy, finds where it breaks down, sorts uses of electricity into categories and explains how the people in the story are connected.",
     "screens": [
       {
@@ -91,81 +91,103 @@
         "show": {"text": "Compare, analogy, category"}
       },
       {
-        "type": "choose",
-        "say": "In the water-in-a-pipe analogy, what does voltage match?",
-        "options": [
-          {"text": "The amount of water flowing through the pipe"},
-          {"text": "The water pressure, the push behind the flow"},
-          {"text": "The pipe itself"}
+        "type": "place",
+        "say": "Match each part of the author's comparisons to what it stands for.",
+        "items": [
+          {"text": "water pressure"},
+          {"text": "the amount of water moving"},
+          {"text": "one huge highway truck"},
+          {"text": "small neighborhood vans"}
         ],
-        "answer": 1,
+        "spots": [
+          {"text": "low voltage near homes"},
+          {"text": "voltage"},
+          {"text": "current"},
+          {"text": "high voltage on long wires"}
+        ],
+        "answer": [1, 2, 3, 0],
         "hints": [
-          "Reread the last sentence of the first paragraph of Edison's direct current.",
-          "Current is the amount of water moving. What is the push behind it?"
-        ],
-        "praise": "Yes. Voltage is the push, like water pressure."
+          "Which part is the push, and which part is what gets pushed?",
+          "When is power moved in one big load, and when is it split up into safer ones?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Where does the water-in-a-pipe analogy break down?",
+        "say": "Which mismatch would give someone a wrong idea about how alternating current moves?",
         "options": [
-          {"text": "Alternating current reverses direction many times a second, but water in a pipe flows one way."},
-          {"text": "Wires are made of copper, and pipes can be made of copper too."},
-          {"text": "Water and electricity both move."}
+          {"text": "Water is wet, and electricity is not."},
+          {"text": "Pipes are wider than wires."},
+          {"text": "Water in a pipe keeps flowing one way."},
+          {"text": "You can see water, but not electricity."}
         ],
-        "answer": 0,
+        "answer": 2,
         "hints": [
-          "An analogy breaks where the two things stop matching. Which choice names a difference?",
-          "How does alternating current move? Does water in a pipe do that?"
-        ],
-        "praise": "Exactly. The analogy fits direct current better than alternating current."
+          "Every analogy has differences. Which one is about the way the thing moves?",
+          "What does alternating current do 60 times every second?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Sort each use into the kind of current it uses, according to the article.",
+        "say": "According to the article, which kind of current is each one?",
         "bins": [{"text": "Alternating current"}, {"text": "Direct current"}],
         "items": [
-          {"text": "An American wall outlet", "bin": 0},
-          {"text": "Power sent from Niagara Falls to Buffalo in 1896", "bin": 0},
-          {"text": "The insides of a phone", "bin": 1},
-          {"text": "A solar panel", "bin": 1},
-          {"text": "A battery", "bin": 1}
+          {"text": "some long cables under the sea today", "bin": 1},
+          {"text": "a solar panel", "bin": 1},
+          {"text": "the lights of the 1893 Chicago fair", "bin": 0},
+          {"text": "power sent from Niagara Falls to Buffalo in 1896", "bin": 0},
+          {"text": "an American wall outlet", "bin": 0},
+          {"text": "the inside of a laptop", "bin": 1},
+          {"text": "Pearl Street Station in 1882", "bin": 1}
         ],
         "hints": [
-          "Look in the last section and in A battle for the public.",
-          "Batteries and solar panels produce one kind. Wall outlets give the other."
-        ],
-        "praise": "Nice sorting. Each current has its own jobs."
+          "Which side used AC: Edison's or Westinghouse's? What did each one build?",
+          "What does the last section say that batteries, solar panels and some long lines have in common?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why does the author tell us that Edison had invested heavily in DC?",
+        "say": "The author writes that Edison \"had a point\" and then \"But his side went further.\" What distinction is this?",
         "options": [
-          {"text": "To show that Edison was the richest inventor of his time."},
-          {"text": "To explain why Edison's side fought so hard against AC."},
-          {"text": "To prove that DC was safer than AC."}
+          {"text": "between Edison's early work and his later work"},
+          {"text": "between a real danger and an unfair way of using it"},
+          {"text": "between what Edison said and what Tesla said in public"},
+          {"text": "between safe currents and deadly currents"}
         ],
         "answer": 1,
         "hints": [
-          "What did Edison stand to lose if AC won?",
-          "Read the sentences right after it. What did his side do?"
-        ],
-        "praise": "Right. His money in DC connects to his campaign against AC."
+          "What was true about high-voltage wires over the streets?",
+          "What did Harold Brown do that was more than a warning?"
+        ]
       },
       {
         "type": "choose",
-        "say": "How does the author distinguish Tesla from Westinghouse?",
+        "say": "Tesla and Westinghouse were on the same side. How does the author tell them apart?",
         "options": [
-          {"text": "Tesla designed the AC motor; Westinghouse was the businessman who bought the patents and built systems."},
-          {"text": "Tesla supported DC; Westinghouse supported AC."},
-          {"text": "Tesla built Pearl Street Station; Westinghouse lit the Chicago fair."}
+          {"text": "By what each believed about DC"},
+          {"text": "By how famous each man is with readers of today"},
+          {"text": "By the job each did: inventing, or buying and building"},
+          {"text": "By which city each one lit first"}
         ],
-        "answer": 0,
+        "answer": 2,
         "hints": [
-          "Both were on the same side. What different job did each one do?",
-          "Reread the second paragraph of the Alternating current section."
+          "What did each man bring that the other one needed?",
+          "Who held the patents first, and who paid for them?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How does sorting today's uses into AC and DC change the answer to \"Which current won?\"",
+        "options": [
+          {"text": "It shows that DC won after all."},
+          {"text": "It shows that the war never really happened."},
+          {"text": "It shows that AC is now used for every job in the home."},
+          {"text": "It shows that each current is best for different jobs."}
         ],
-        "praise": "Yes. Same side, different roles: inventor and businessman."
+        "answer": 3,
+        "hints": [
+          "Where do you find DC in your home right now?",
+          "Does the author still think one answer fits every use?"
+        ]
       },
       {
         "type": "done",

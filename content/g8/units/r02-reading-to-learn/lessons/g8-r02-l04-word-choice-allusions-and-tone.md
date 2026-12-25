@@ -68,7 +68,7 @@ The cane toad is now a warning taught around the world. Australia has strict rul
 
 ### Step 2. Read: 102 toads (9 min)
 
-**Do:** You read the opening and A failed recruit. Your child reads Marching west and A poisoned meal aloud on their own. You read Fighting back together, taking turns by paragraph.
+**Do:** You read the opening and A failed recruit. Your child reads Marching west and A poisoned meal aloud on their own. Read Fighting back together, taking turns by paragraph.
 
 **Say:** "While you read, notice when the article starts to feel different. Put a small mark in the margin wherever the mood changes."
 

@@ -64,7 +64,7 @@ AC became the standard way to deliver electricity, and it still is: the power in
 
 **Say:** "Every one of these could be the odd one out. You just have to pick the category."
 
-**Your child:** "The lamp, because it's the only one you plug in." Then: "The charger, because it doesn't make light." Push for one more: "The battery, because it's the only one that stores power." Say: "You just sorted the same four things three ways. The article's author does that on purpose, and it changes the ending."
+**Your child:** "The flashlight, because it's the only one that gives light without a cord." Then: "The charger, because it's the only one a phone needs." Push for one more: "The battery, because it goes inside the others." Say: "You just sorted the same four things three ways. The article's author does that on purpose, and it changes the ending."
 
 ### Step 2. Read: the war of the currents (9 min)
 

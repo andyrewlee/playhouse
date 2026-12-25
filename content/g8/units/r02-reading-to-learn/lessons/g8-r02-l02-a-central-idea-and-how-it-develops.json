@@ -81,7 +81,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Mending the Sky's Shield together before this game. Keep it nearby, so your child can look back. Your child picks the central idea, puts the article's sections in order, matches supporting ideas to their jobs and chooses the objective summary sentence.",
     "screens": [
       {
@@ -93,78 +93,93 @@
         "type": "choose",
         "say": "Which sentence states the central idea of the whole article?",
         "options": [
-          {"text": "CFCs were invented in 1928 to cool refrigerators."},
-          {"text": "When scientists showed CFCs were destroying ozone, nations worked together to stop them, and the ozone layer is slowly healing."},
-          {"text": "Scientists found a hole in the ozone layer over Antarctica in 1985."}
-        ],
-        "answer": 1,
-        "hints": [
-          "Which choice covers the whole article, from beginning to end, and not just one section?",
-          "Two choices are single details. Which one is a full idea about the whole story?"
-        ],
-        "praise": "Yes. It covers the cause, the solution and the result."
-      },
-      {
-        "type": "order",
-        "say": "Put the steps of the central idea in the order the article develops them.",
-        "items": [
-          {"text": "A useful chemical spreads into everyday products."},
-          {"text": "Two chemists warn that it could destroy ozone."},
-          {"text": "Scientists find the ozone hole and the chlorine that caused it."},
-          {"text": "Countries sign an agreement to stop making the chemical."},
-          {"text": "The ozone layer slowly heals, but a new problem appears."}
-        ],
-        "hints": [
-          "Use the section headings: chemical, warning, hole, agreement, healing.",
-          "Something has to be invented and used before anyone can warn about it."
-        ],
-        "praise": "Right. Cause, warning, proof, solution, result."
-      },
-      {
-        "type": "sort",
-        "say": "Does this supporting idea help explain the problem, or make solving it harder?",
-        "bins": [{"text": "Explains the problem"}, {"text": "Makes solving it harder"}],
-        "items": [
-          {"text": "CFCs lasted for decades once released.", "bin": 0},
-          {"text": "Chlorine from CFCs can destroy many thousands of ozone molecules.", "bin": 0},
-          {"text": "Some chemical companies dismissed the theory as unproven.", "bin": 1},
-          {"text": "The chemicals that replaced CFCs add to climate change.", "bin": 1}
-        ],
-        "hints": [
-          "Ask of each one: does it tell why the ozone was being destroyed?",
-          "Which ones slowed the fix down or created a new problem?"
-        ],
-        "praise": "Good sorting. Causes explain the problem; complications make it harder to solve."
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence most strongly supports the idea that the whole world worked together?",
-        "options": [
-          {"text": "In 1978 the United States banned CFCs in most spray cans."},
-          {"text": "Molina and Rowland received the 1995 Nobel Prize in Chemistry."},
-          {"text": "The Montreal Protocol became the first United Nations treaty approved by every member country."}
+          {"text": "CFCs were a useful invention that spread into everyday products for fifty years."},
+          {"text": "Scientists found a hole in the ozone layer over Antarctica and proved what caused it."},
+          {"text": "People nearly destroyed the ozone layer, then acted together on the evidence to save it."},
+          {"text": "The Montreal Protocol was signed in 1987 and approved by every member country in 2009."}
         ],
         "answer": 2,
         "hints": [
-          "Which choice is about one country, and which is about every country?",
-          "A prize honors scientists. Which choice shows nations agreeing?"
+          "Which section of the article would each sentence cover?",
+          "Which one would still be true to both the first paragraph and the last?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps in the order the article uses to build its central idea.",
+        "items": [
+          {"text": "CFCs seem perfect and spread into everyday products."},
+          {"text": "Two chemists warn that chlorine from CFCs could destroy ozone."},
+          {"text": "A station in Antarctica reports that ozone is falling sharply."},
+          {"text": "Countries sign the Montreal Protocol."},
+          {"text": "The ozone layer slowly heals, but HFCs bring a new problem."}
         ],
-        "praise": "Exactly. Every member country approving it is the strongest proof of cooperation."
+        "hints": [
+          "What has to be in use before anyone can warn about it?",
+          "Which came first: the warning, or the hole that showed the danger was real?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "What job does each supporting idea do for the central idea?",
+        "bins": [{"text": "Cause"}, {"text": "Evidence"}, {"text": "Complication"}, {"text": "Result"}],
+        "items": [
+          {"text": "Antarctic ozone may return to its 1980 level around 2066.", "bin": 3},
+          {"text": "Chlorine was found exactly where ozone was lowest.", "bin": 1},
+          {"text": "Some companies dismissed the theory as unproven.", "bin": 2},
+          {"text": "Ozone in spring was a third lower than in the 1960s.", "bin": 1},
+          {"text": "CFCs lasted for decades and drifted up into the sky.", "bin": 0},
+          {"text": "Chemicals that replaced CFCs trap heat.", "bin": 2}
+        ],
+        "hints": [
+          "Does it explain why, prove something, get in the way or show how things turned out?",
+          "Is the new heat problem something good the fix brought, or a new trouble?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which summary sentence is objective?",
+        "say": "Which detail most strongly supports the idea that the whole world worked together?",
         "options": [
-          {"text": "In 1987 countries signed the Montreal Protocol to cut the production of CFCs."},
-          {"text": "Sadly, careless companies poisoned the sky for fifty years."},
-          {"text": "The Montreal Protocol was the best idea in history."}
+          {"text": "\"In 1978 the United States banned CFCs in most spray cans.\" Many other uses went on."},
+          {"text": "Three scientists shared the 1995 Nobel Prize in Chemistry."},
+          {"text": "\"Wealthy countries stopped making most CFCs by 1996.\""},
+          {"text": "It was the first UN treaty \"approved by every member country.\""}
         ],
-        "answer": 0,
+        "answer": 3,
         "hints": [
-          "Look for words that show feelings or judgments, like sadly, careless or best.",
-          "Which sentence only reports what happened?"
+          "How many countries does each detail talk about?",
+          "Which one leaves nobody out?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentences could go in an objective summary? Tap every one.",
+        "options": [
+          {"text": "Luckily, scientists noticed the danger just in time."},
+          {"text": "Some companies warned that banning CFCs would cost jobs."},
+          {"text": "Greedy companies tried to hide the truth."},
+          {"text": "The ozone layer is recovering slowly."}
         ],
-        "praise": "Yes. It reports the facts without telling us how to feel."
+        "answer": [1, 3],
+        "hints": [
+          "Which words tell you how the writer feels?",
+          "Which sentences could the companies and the scientists both agree to?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Suppose the author had stopped after the Nobel Prize. How would the central idea change?",
+        "options": [
+          {"text": "It would be about chemistry instead of the sky."},
+          {"text": "It would sound as if the problem was finished in 1995."},
+          {"text": "It would no longer say that countries worked together."},
+          {"text": "It would say that CFCs had never been harmful."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What does the last section add that comes nowhere else?",
+          "What does the author say about the day an agreement is signed?"
+        ]
       },
       {
         "type": "done",

@@ -77,7 +77,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Opening Pandora's Box together before this game. Keep it nearby, so your child can look back. Your child works out technical words from context, explains allusions, sorts words by their feeling and names the tone.",
     "screens": [
       {
@@ -87,80 +87,99 @@
       },
       {
         "type": "choose",
-        "say": "What does biological control mean in the article?",
+        "say": "The article never defines \"toxin.\" Which words nearby give the best clue to its meaning?",
         "options": [
-          {"text": "Controlling animals with poison sprays"},
-          {"text": "Using one living thing to control another"},
-          {"text": "Studying how living things grow"}
+          {"text": "\"two large bulges called parotoid glands\""},
+          {"text": "\"can kill it quickly\""},
+          {"text": "\"a large lizard\""},
+          {"text": "\"never lived alongside cane toads\""}
         ],
         "answer": 1,
         "hints": [
-          "Find the words biological control in the first paragraph.",
-          "Read what comes right after the colon."
-        ],
-        "praise": "Yes. The author defines it right after the colon."
+          "What does the word name: a place, an animal or a substance?",
+          "What happens to the goanna that bites the toad?"
+        ]
       },
       {
-        "type": "choose",
-        "say": "The author says the toad is a Trojan horse for predators. What does that mean?",
-        "options": [
-          {"text": "The toad is very large, like a horse."},
-          {"text": "The toad came from the ancient city of Troy."},
-          {"text": "The toad looks like an easy meal but carries a toxin that kills the predator."}
+        "type": "place",
+        "say": "Match each old story to what it says about the toads.",
+        "items": [
+          {"text": "Pandora's box"},
+          {"text": "The Trojan horse"},
+          {"text": "The Sorcerer's Apprentice"}
         ],
-        "answer": 2,
+        "spots": [
+          {"text": "Helpers were set to work and would not stop."},
+          {"text": "It looks like a gift but hides something deadly."},
+          {"text": "Once let out, the trouble can't be put back."}
+        ],
+        "answer": [2, 1, 0],
         "hints": [
-          "In the story, the wooden horse looked like a gift but hid soldiers inside.",
-          "What looks like a gift to a hungry lizard? What is hidden inside it?"
-        ],
-        "praise": "Exactly. A gift on the outside, danger on the inside."
+          "What happens in each story? Who opens, accepts or starts something?",
+          "Which one is about a hungry lizard, and which are about people?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Does this word make the toads sound harmless, or threatening?",
-        "bins": [{"text": "Sounds harmless"}, {"text": "Sounds threatening"}],
+        "say": "Sort each word or phrase from the article by what it makes the toads sound like.",
+        "bins": [{"text": "Harmless visitors or helpers"}, {"text": "An army or a danger"}],
         "items": [
-          {"text": "travelers", "bin": 0},
+          {"text": "carries death inside", "bin": 1},
           {"text": "gobble up", "bin": 0},
+          {"text": "marching west", "bin": 1},
           {"text": "invasion", "bin": 1},
-          {"text": "marching", "bin": 1},
-          {"text": "carries death inside", "bin": 1}
+          {"text": "travelers", "bin": 0},
+          {"text": "the front", "bin": 1},
+          {"text": "brought for a job", "bin": 0}
         ],
         "hints": [
-          "Say each word aloud. Does it make you picture guests, or an army?",
-          "Travelers and gobbling sound almost cute. Which words sound like war or danger?"
-        ],
-        "praise": "Nice ear. The author starts light and turns threatening."
+          "Would you use this word for guests, or for soldiers?",
+          "Which ones come early in the article, before the trouble shows?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why does the author compare Australians to the apprentice in The Sorcerer's Apprentice?",
+        "say": "Why is it effective to call the toads \"travelers\" in the first sentence?",
         "options": [
-          {"text": "Because, like the apprentice with the broom, they started something to help with a job and could not make it stop."},
-          {"text": "Because Australians used magic to fight the toads."},
-          {"text": "Because the toads carried water from pond to pond."}
+          {"text": "Because the toads chose to come to Australia."},
+          {"text": "Because the author likes toads and wants to defend them here."},
+          {"text": "Because it is the scientific word for new species."},
+          {"text": "Because it sounds friendly, so the damage later hits harder."}
         ],
-        "answer": 0,
+        "answer": 3,
         "hints": [
-          "In the poem, the apprentice makes a broom carry water. What goes wrong?",
-          "What job were the toads brought for, and could people stop them?"
-        ],
-        "praise": "Right. Both started something helpful that ran out of control."
+          "What does the title already tell you about how this will turn out?",
+          "How does your feeling about that word change by the end?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which word best names the tone of the last paragraph?",
+        "say": "Swap \"ooze\" for \"release\" and \"crashed\" for \"went down.\" What changes?",
         "options": [
-          {"text": "Cheerful"},
-          {"text": "Cautionary, like a warning"},
-          {"text": "Bored"}
+          {"text": "The facts change, but the tone stays the same."},
+          {"text": "The tone turns calmer, but the facts stay the same."},
+          {"text": "Both the facts and the tone change, so it tells a new story."},
+          {"text": "Nothing changes, because the words mean the same."}
         ],
         "answer": 1,
         "hints": [
-          "Reread the first sentence of the last paragraph.",
-          "The author says the country is still paying for a lesson. Does that sound cheerful?"
+          "Would the numbers of toads and quolls be any different?",
+          "Read both versions aloud. Which one makes you more uneasy?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these phrases in order to show how the tone moves from the start of the article to the end.",
+        "items": [
+          {"text": "Light and a little ironic: \"a small group of travelers\""},
+          {"text": "Alarmed: \"carries death inside\""},
+          {"text": "Cautiously hopeful: \"The most hopeful work\""},
+          {"text": "Warning: \"a lesson it is still paying for\""}
         ],
-        "praise": "Yes. The author ends by turning the story into a warning."
+        "hints": [
+          "Which phrase belongs to the arrival of the toads?",
+          "Does the article end with the hope, or with something after it?"
+        ]
       },
       {
         "type": "done",

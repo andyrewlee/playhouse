@@ -71,7 +71,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Set Our Clocks by the Sun together before this game. Keep it nearby, so your child can look back. Your child names the author's purpose, finds how she responds to the other side and sorts her evidence into relevant and irrelevant.",
     "screens": [
       {
@@ -81,79 +81,98 @@
       },
       {
         "type": "choose",
-        "say": "What is Gloria Hendricks's purpose?",
+        "say": "What does Gloria Hendricks want her readers to do?",
         "options": [
-          {"text": "To explain how daylight saving time was invented."},
-          {"text": "To persuade readers to ask for permanent standard time."},
-          {"text": "To describe her work as a school nurse."}
+          {"text": "Keep switching the clocks twice a year."},
+          {"text": "Ask for later sunsets all winter."},
+          {"text": "Learn how daylight saving time began."},
+          {"text": "Ask for standard time all year."}
         ],
-        "answer": 1,
+        "answer": 3,
         "hints": [
-          "Read the last paragraph. What does she ask readers to do?",
-          "She mentions her job, but what does she want to happen?"
-        ],
-        "praise": "Yes. She writes to persuade, and she says exactly what she wants."
+          "What does she ask for in her last paragraph?",
+          "Which clock would give children lighter winter mornings?"
+        ]
       },
       {
         "type": "choose",
-        "say": "How does she respond to research that robberies drop when evenings are lighter?",
+        "say": "How does she handle the research that robberies drop when evenings are lighter?",
         "options": [
-          {"text": "She says the research is fake."},
-          {"text": "She ignores it completely."},
-          {"text": "She admits it, then says the winter evening light costs an hour of dark mornings for children."}
+          {"text": "She shows that the research was done badly."},
+          {"text": "She changes the subject and never answers it."},
+          {"text": "She admits it, then names what it costs in the morning."},
+          {"text": "She admits it and changes her mind about winter."}
         ],
         "answer": 2,
         "hints": [
-          "Find the sentence I do not dismiss those findings.",
-          "What comes right after the word But in that paragraph?"
-        ],
-        "praise": "Right. She acknowledges the evidence and answers it with a trade-off."
+          "What does she say just before the word \"But\"?",
+          "What does she say just after it?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is this evidence relevant to choosing standard time over daylight time, or irrelevant?",
-        "bins": [{"text": "Relevant"}, {"text": "Irrelevant"}],
+        "say": "The question is whether to choose permanent standard time or permanent daylight time. Whom does each fact help?",
+        "bins": [
+          {"text": "Helps standard time"},
+          {"text": "Helps both, because the switching ends"},
+          {"text": "Helps neither"}
+        ],
         "items": [
-          {"text": "Sleep doctors have called for permanent standard time.", "bin": 0},
-          {"text": "In 1974 the country tried daylight time all winter and dropped it.", "bin": 0},
-          {"text": "Students would wait for buses in the dark.", "bin": 0},
-          {"text": "Benjamin Franklin was only joking in a 1784 letter.", "bin": 1}
+          {"text": "Winter sunrise would come after 8:30 on daylight time.", "bin": 0},
+          {"text": "Franklin was only joking in 1784.", "bin": 2},
+          {"text": "Sleep doctors call for permanent standard time.", "bin": 0},
+          {"text": "Tired students fill her office the week after the clocks change.", "bin": 1},
+          {"text": "Fatal crashes rise about 6 percent after the spring change.", "bin": 1}
         ],
         "hints": [
-          "Ask of each one: does it help decide which time our state should choose?",
-          "Does a joke from 1784 tell us which time is healthier or safer today?"
-        ],
-        "praise": "Nice catch. A famous name doesn't make a fact relevant."
+          "Would this fact still be true if the state chose permanent daylight time?",
+          "Does the fact tell you anything about which time is better today?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why doesn't the 6 percent crash statistic prove that standard time is better than daylight time?",
+        "say": "The nurse gives no numbers about children being hurt on dark mornings. What does that do to her answer to the robbery research?",
         "options": [
-          {"text": "Because the study is too old."},
-          {"text": "Because it is about the switch, and permanent daylight time would end the switch too."},
-          {"text": "Because car crashes have nothing to do with sleep."}
+          {"text": "It proves that dark mornings are safe."},
+          {"text": "It makes her answer irrelevant."},
+          {"text": "It leaves her answer reasonable but not fully supported."},
+          {"text": "It means that the robbery research must be wrong after all."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Does missing evidence show that a claim is false?",
+          "What does the other side offer that she doesn't?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which statements claim more than she could prove? Tap every one.",
+        "options": [
+          {"text": "It \"would be a disaster for every family in this state.\""},
+          {"text": "\"Hawaii and most of Arizona have stayed on standard time.\""},
+          {"text": "\"Anyone who has ever tried to wake a teenager in the dark knows\" it."},
+          {"text": "\"In 1974 ... support collapsed, and Congress voted to return.\""}
+        ],
+        "answer": [0, 2],
+        "hints": [
+          "Which ones could you check in a record or a law?",
+          "Which ones speak for people she has never met?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which new evidence would help her argument most?",
+        "options": [
+          {"text": "A poll showing that most people hate switching the clocks twice a year"},
+          {"text": "A study comparing morning accidents under each permanent time"},
+          {"text": "A letter from another nurse who agrees with her"},
+          {"text": "A second story about Benjamin Franklin"}
         ],
         "answer": 1,
         "hints": [
-          "When did the crashes rise? Right after what?",
-          "Would there still be a spring switch under permanent daylight time?"
-        ],
-        "praise": "Exactly. It supports ending the switch, but not choosing between the two options."
-      },
-      {
-        "type": "choose",
-        "say": "Which claim has no evidence behind it?",
-        "options": [
-          {"text": "Permanent daylight time would be a disaster for every family in this state."},
-          {"text": "Hawaii and most of Arizona have stayed on standard time all year."},
-          {"text": "Our bodies' internal clocks are set mostly by morning light."}
-        ],
-        "answer": 0,
-        "hints": [
-          "Which choice is a fact you could check? Which is a sweeping prediction?",
-          "Every family? How could she know that?"
-        ],
-        "praise": "Yes. A sweeping claim needs far more than one person's experience."
+          "Where is the gap in her answer to the other side?",
+          "Which one compares the two choices that voters really have?"
+        ]
       },
       {
         "type": "done",

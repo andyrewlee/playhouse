@@ -76,7 +76,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Closing Time and The Year I Stopped Asking before this game. Keep them nearby, so your child can look back. Your child catches a fluent but wrong summary, finds the dramatic irony, explains the essay's central idea, chooses a self-check that needs no helper and sorts writing by its time frame.",
     "screens": [
       {
@@ -86,79 +86,94 @@
       },
       {
         "type": "choose",
-        "say": "A reader reads the essay's first paragraph smoothly, then says the narrator loved the book right away. What went wrong?",
+        "say": "A reader finishes the essay's first paragraph and says, \"They loved the book right away.\" Which check would catch the mistake?",
         "options": [
-          {"text": "Nothing. Smooth reading means good understanding."},
-          {"text": "The reader said the words but missed the meaning: by page twelve, the narrator was drowning."},
-          {"text": "The reader read too slowly."}
-        ],
-        "answer": 1,
-        "hints": [
-          "Can someone say every word right and still not understand?",
-          "Find what the narrator says happened by page twelve."
-        ],
-        "praise": "Yes. Fluent isn't the same as understood, so an independent reader checks."
-      },
-      {
-        "type": "choose",
-        "say": "In Closing Time, what does the audience know that June doesn't?",
-        "options": [
-          {"text": "Mr. Patel is selling the building."},
-          {"text": "Mrs. Ruiz's watch is broken again."},
-          {"text": "Oskar is losing his eyesight."}
+          {"text": "Read the paragraph again, faster."},
+          {"text": "Count how many words were hard."},
+          {"text": "Say in five words what happened by page twelve."},
+          {"text": "Read the paragraph aloud with more feeling."}
         ],
         "answer": 2,
         "hints": [
-          "Read only the stage directions. What does Oskar do with the tiny screw?",
-          "What happens when he reaches for his coat, and who sees it?"
-        ],
-        "praise": "Right. That's dramatic irony, and it changes every line Oskar says."
+          "Can someone read every word smoothly and still miss the meaning?",
+          "Which check makes the reader show what they understood?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What is the central idea of The Year I Stopped Asking?",
+        "say": "Which stage directions show the audience what June doesn't see? Tap every one.",
         "options": [
-          {"text": "Working through hard texts on your own builds the ability to read them."},
-          {"text": "Old books are better than new ones."},
-          {"text": "You should always ask a teacher for help."}
+          {"text": "Oskar holds a tiny screw close, then farther away, then puts it down."},
+          {"text": "June flips the sign on the door to CLOSED."},
+          {"text": "He reaches for his coat and misses the hook on the first try."},
+          {"text": "She squints through the loupe and makes a face."}
         ],
-        "answer": 0,
+        "answer": [0, 2],
         "hints": [
-          "What changed for the narrator past page one hundred, and why?",
-          "Read the last two sentences. What is difficulty compared to?"
-        ],
-        "praise": "Yes. The weather comparison sums it up: you learn to walk through it."
+          "What is Oskar hiding? What would it make hard for him?",
+          "For which ones does the script say that she isn't looking?"
+        ]
       },
       {
         "type": "choose",
-        "say": "You finish a hard chapter alone. Which self-check needs no helper?",
+        "say": "What does the narrator mean by \"I had gotten longer\"?",
         "options": [
-          {"text": "Answer the questions you wrote before reading, and write a claim with a quote."},
-          {"text": "Wait for someone to quiz you."},
-          {"text": "Count how many pages you read."}
+          {"text": "They had grown taller over the summer."},
+          {"text": "They had learned to read faster."},
+          {"text": "The book's chapters had become longer."},
+          {"text": "They could keep more of the book in mind at once."}
         ],
-        "answer": 0,
+        "answer": 3,
         "hints": [
-          "An independent reader is their own question asker.",
-          "Which choice uses the questions from the before step of the routine?"
+          "The sentences in the book did not get shorter. So what changed?",
+          "What does the narrator say right after \"if that makes sense\"?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which of these is a claim about what lies under the surface of Closing Time, not a retelling?",
+        "options": [
+          {"text": "Oskar closes his shop after forty-one years."},
+          {"text": "June asks Oskar to teach her his work on Saturdays."},
+          {"text": "Oskar talks about watches when he really means himself."},
+          {"text": "Oskar tells June to bring her own loupe."}
         ],
-        "praise": "Right. Your own questions and a supported claim show you understood."
+        "answer": 2,
+        "hints": [
+          "Which sentences could you point to on the page?",
+          "Which one would you have to prove with a quote?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is each writing job on demand or extended?",
-        "bins": [{"text": "On demand: one sitting or a day or two"}, {"text": "Extended: weeks, with research and revision"}],
+        "say": "Is each writing job on demand, or extended?",
+        "bins": [{"text": "On demand"}, {"text": "Extended"}],
         "items": [
-          {"text": "A timed response to a history document", "bin": 0},
-          {"text": "A lab conclusion", "bin": 0},
-          {"text": "A feature article on saving the train station, with interviews and sources", "bin": 1},
-          {"text": "A personal essay revised after two rounds of feedback", "bin": 1}
+          {"text": "a paragraph on what Oskar thinks the hard part is", "bin": 0},
+          {"text": "a personal essay revised after two rounds of feedback", "bin": 1},
+          {"text": "one sitting or a day or two: a timed answer about a history document", "bin": 0},
+          {"text": "weeks, with research and revision: a feature article with interviews and sources", "bin": 1},
+          {"text": "a lab conclusion", "bin": 0}
         ],
         "hints": [
-          "Does the job need interviews, sources or several rounds of feedback?",
-          "Timed and lab pieces are written in one go. What about the other two?"
+          "Could you finish it well in one sitting?",
+          "Does it need other people's answers or comments before it is done?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "At the end, June sets the clocks to the same time. Which evidence best supports the claim that she is taking her place in the shop?",
+        "options": [
+          {"text": "\"Mr. Patel says the shop is yours as long as you want it.\""},
+          {"text": "\"Lock up, apprentice. Saturday, nine sharp.\""},
+          {"text": "\"You're not tired.\""},
+          {"text": "\"Dozens of clocks tick on the walls.\""}
         ],
-        "praise": "Good sorting. High school asks for both, often in the same week."
+        "answer": 1,
+        "hints": [
+          "What does Oskar call her just before he leaves?",
+          "Which line gives her a job and a time to begin?"
+        ]
       },
       {
         "type": "done",

@@ -79,7 +79,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read The Blast in the Forest together before this game. Keep it nearby, so your child can look back. Your child tells what the article says outright from what it suggests, and picks the evidence that most strongly supports each inference.",
     "screens": [
       {
@@ -92,75 +92,90 @@
         "say": "Does the article state this outright, or do you have to infer it?",
         "bins": [{"text": "Stated outright"}, {"text": "Inferred"}],
         "items": [
-          {"text": "There was no crater.", "bin": 0},
-          {"text": "Trees were knocked flat over more than 2,000 square kilometers.", "bin": 0},
+          {"text": "Kulik was disappointed by what he found.", "bin": 1},
+          {"text": "Scientists still debate some details.", "bin": 0},
           {"text": "Kulik was wrong about what happened.", "bin": 1},
-          {"text": "Kulik was disappointed by what he found.", "bin": 1}
+          {"text": "There was no crater.", "bin": 0},
+          {"text": "A blast like this over a city today would hurt many people.", "bin": 1},
+          {"text": "Many trees at the center were still standing.", "bin": 0}
         ],
         "hints": [
-          "For each one, try to put your finger on a sentence that says it.",
-          "Does the article ever use the words wrong or disappointed about Kulik?"
-        ],
-        "praise": "Yes. You can point to the first two. The last two you worked out from clues."
+          "For each one, could you put one finger on one sentence that says it?",
+          "Which ones need two fingers, because you put two sentences together?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which evidence most strongly supports the idea that the object exploded in the air?",
+        "say": "Which evidence most strongly supports the claim that the object exploded in the air?",
         "options": [
-          {"text": "People saw a ball of fire streak across the sky."},
-          {"text": "Kulik believed a giant iron meteorite had crashed there."},
-          {"text": "At the very center, trees were still standing, with their branches torn away."}
+          {"text": "\"There was no crater.\""},
+          {"text": "People saw \"a ball of fire streak across the sky.\""},
+          {"text": "Kulik dug for years but \"never found a large piece of meteorite.\""},
+          {"text": "At the center, trees were standing with \"their branches torn away.\""}
+        ],
+        "answer": 3,
+        "hints": [
+          "Which ones could still fit a crash, if a marsh had filled in the hole?",
+          "From which direction does a blast have to come to strip a tree but leave it standing?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which quote most strongly shows how powerful the explosion was?",
+        "options": [
+          {"text": "\"Several witnesses later said it was brighter than the sun.\""},
+          {"text": "\"Seismographs in Russia registered shaking in the ground.\""},
+          {"text": "Trees lay flat over \"more than 2,000 square kilometers.\""},
+          {"text": "\"a flash of heat so strong that he felt as if his shirt were on fire\""}
         ],
         "answer": 2,
         "hints": [
-          "Which one could only happen if the blast came from directly above?",
-          "A fireball shows something came from the sky, but not where it exploded. What about the trees?"
-        ],
-        "praise": "Exactly. Standing, stripped trees mean the blast hit them from straight above."
+          "Which one tells you what one person felt, and which one measures damage?",
+          "If you had to compare this blast with another, which quote gives you something to compare?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which evidence most strongly shows how powerful the explosion was?",
+        "say": "Priya says, \"The trees in the middle were just a tougher kind.\" Which fact from the article answers that best?",
         "options": [
-          {"text": "Several witnesses said it was brighter than the sun."},
-          {"text": "About 80 million trees were knocked flat."},
-          {"text": "Seismographs in Russia registered shaking in the ground."}
+          {"text": "The forest had pine and larch trees growing among swamps and hills."},
+          {"text": "Trees farther out all fell pointing away from the center."},
+          {"text": "An estimated 80 million trees were knocked flat."},
+          {"text": "The trees at the center lost their branches, too."}
         ],
         "answer": 1,
         "hints": [
-          "Which one measures the actual damage the blast did?",
-          "Brightness and shaking show something happened. Which one shows how much it destroyed?"
-        ],
-        "praise": "Right. A measured count of damage is stronger than how bright something looked."
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence most strongly shows that scientists are not certain what the object was?",
-        "options": [
-          {"text": "Scientists still debate some details."},
-          {"text": "This kind of event is called an airburst."},
-          {"text": "Very few people were hurt or killed."}
-        ],
-        "answer": 0,
-        "hints": [
-          "Which sentence talks about scientists disagreeing?",
-          "Look at the start of the last paragraph of An explosion in the air."
-        ],
-        "praise": "Yes. It says outright that scientists still argue."
+          "If toughness decided which trees fell, what pattern would the fallen ones make?",
+          "Which fact shows that place, not kind of tree, made the difference?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put these in order, from the strongest evidence that the object came from space to the weakest.",
+        "say": "Put these in order from the weakest to the strongest evidence that the object came from space.",
         "items": [
-          {"text": "Tiny melted spheres in the soil hold metals far more common in space rocks."},
-          {"text": "Witnesses saw a ball of fire streak across the sky."},
-          {"text": "Kulik believed a giant iron meteorite had crashed there."}
+          {"text": "Kulik believed that an iron meteorite had crashed there."},
+          {"text": "Witnesses saw a ball of fire cross the sky."},
+          {"text": "Tiny melted spheres in the soil hold metals that are common in space rocks."}
         ],
         "hints": [
-          "Which one is physical material scientists tested? Which is only what someone believed?",
-          "Strongest is something measured, then something seen, then something only believed."
+          "Which one is only what somebody thought?",
+          "Which one could you test in a laboratory today?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which quotes support the inference that the Tunguska event still matters today? Tap every one.",
+        "options": [
+          {"text": "\"Its blast shattered windows across the city.\""},
+          {"text": "\"For almost twenty years, no scientist reached the site.\""},
+          {"text": "\"Astronomers search the sky for asteroids that cross Earth's path.\""},
+          {"text": "\"Some people said they could read outdoors near midnight.\""}
         ],
-        "praise": "Great ranking. Tested material beats what people saw, and what people saw beats what one person believed."
+        "answer": [0, 2],
+        "hints": [
+          "Which quotes are about our own time, and which are about long ago?",
+          "What do people do now because this could happen again?"
+        ]
       },
       {
         "type": "done",

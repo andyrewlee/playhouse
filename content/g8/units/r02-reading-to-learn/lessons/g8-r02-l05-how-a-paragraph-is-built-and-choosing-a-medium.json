@@ -73,7 +73,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read the Hubble article and perform the video script before this game. Keep them nearby, so your child can look back. Your child names the job of sentences in the key paragraph, puts the paragraph in order and weighs what print and video each do best.",
     "screens": [
       {
@@ -82,81 +82,104 @@
         "show": {"text": "What is this sentence doing?"}
       },
       {
-        "type": "choose",
-        "say": "What job does the first sentence of What went wrong do: The problem was not a crack, a scratch or a speck of dust?",
-        "options": [
-          {"text": "It clears away wrong ideas so the real cause stands out."},
-          {"text": "It gives the exact measurement of the error."},
-          {"text": "It explains how the telescope was repaired."}
+        "type": "place",
+        "say": "Match each sentence of the paragraph to its job.",
+        "items": [
+          {"text": "\"The problem was not a crack...\""},
+          {"text": "\"It was the shape of the mirror itself.\""},
+          {"text": "\"A telescope mirror must be curved...\""},
+          {"text": "\"...too flat by about 2.2 micrometers\""},
+          {"text": "\"...smearing every image\""}
         ],
-        "answer": 0,
+        "spots": [
+          {"text": "Gives an exact measurement"},
+          {"text": "States the key idea"},
+          {"text": "Gives background"},
+          {"text": "Shows the result"},
+          {"text": "Clears away wrong guesses"}
+        ],
+        "answer": [4, 1, 2, 0, 3],
         "hints": [
-          "Does this sentence say what the problem was, or what it was not?",
-          "Readers might guess damage or dirt. What does this sentence do to those guesses?"
-        ],
-        "praise": "Yes. It clears the way for the real cause in the next sentence."
+          "For each one, what would the reader lose if you covered it?",
+          "Which one says what the problem was, and which one says what it was not?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put these sentences of the paragraph in the order that builds the idea.",
+        "say": "Put these sentences in the order that builds the idea.",
         "items": [
           {"text": "It was the shape of the mirror itself."},
           {"text": "A telescope mirror must be curved to an exact shape."},
           {"text": "Near its edge, it was too flat by about 2.2 micrometers."},
-          {"text": "Light from the edge and the center came into focus at different points."},
-          {"text": "Hubble was made with great precision to the wrong prescription."}
+          {"text": "Because of that tiny error, light came into focus at different points."},
+          {"text": "It was like eyeglasses ground perfectly for someone else's eyes."}
         ],
         "hints": [
-          "First state the problem, then explain how a mirror should work.",
-          "The measurement comes before the result, and the eyeglasses comparison sums it all up."
-        ],
-        "praise": "Right. State, explain, measure, show the result, sum up."
+          "Which sentence would make no sense until you know how a mirror should be curved?",
+          "\"That tiny error\" points back to something. What has to come before it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "How is the key idea refined by the end of the paragraph?",
+        "say": "How is the key idea more refined by the end of the paragraph?",
         "options": [
-          {"text": "It changes from a crack in the mirror to dust on the mirror."},
-          {"text": "It stays exactly the same from start to finish."},
-          {"text": "It grows from 'the shape was wrong' to 'made very precisely, but to the wrong curve.'"}
+          {"text": "It moves from Hubble to telescopes in general."},
+          {"text": "It changes from the shape of the mirror to how smooth its surface was."},
+          {"text": "It grows from \"wrong shape\" to \"precisely made, to the wrong curve.\""},
+          {"text": "It goes from an exact number to a rough estimate."}
         ],
         "answer": 2,
         "hints": [
-          "Refine means make sharper and more exact.",
-          "Compare sentence 2 with the last sentence. What do we know by the end?"
-        ],
-        "praise": "Exactly. The idea gets more precise with every sentence."
+          "What did you know after sentence 2? What do you know now?",
+          "Was the mirror made carelessly? Where does the paragraph tell you?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Which medium does this better: the video or the print article?",
-        "bins": [{"text": "The video"}, {"text": "The print article"}],
+        "say": "Which does each job better: the print article or the video?",
+        "bins": [{"text": "The article"}, {"text": "The video"}],
         "items": [
-          {"text": "Shows the blurry and sharp galaxy side by side", "bin": 0},
-          {"text": "Creates suspense with music and silence", "bin": 0},
-          {"text": "Explains the testing instrument that caused the error", "bin": 1},
-          {"text": "Lets you reread an exact number whenever you need it", "bin": 1}
+          {"text": "Explains the testing instrument that caused the error", "bin": 0},
+          {"text": "Tells which warnings were set aside", "bin": 0},
+          {"text": "Shows light missing the focus point", "bin": 1},
+          {"text": "Shows the galaxy before and after the repair", "bin": 1},
+          {"text": "Uses silence to make the bad news sink in", "bin": 1},
+          {"text": "Lets you go back to an exact number", "bin": 0}
         ],
         "hints": [
-          "Which one has pictures and sound? Which one has more explanation?",
-          "Did the video say anything about how the mistake happened?"
-        ],
-        "praise": "Good weighing. Video shows and makes you feel; print explains and lets you reread."
+          "Does this job need explaining, or does it need seeing and hearing?",
+          "Did the narrator ever say how the mistake happened?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What is one disadvantage of the video compared with the article?",
+        "say": "A friend watched only the video. Which question could they not answer?",
         "options": [
-          {"text": "It has no pictures of Hubble."},
-          {"text": "It leaves out why the mirror was shaped wrong."},
-          {"text": "It never says the telescope was fixed."}
+          {"text": "How much too flat was the edge of the mirror?"},
+          {"text": "What did the astronauts do for Hubble in December 1993?"},
+          {"text": "How long has Hubble been sending pictures?"},
+          {"text": "Why did the makers polish the mirror to the wrong curve?"}
+        ],
+        "answer": 3,
+        "hints": [
+          "Look at the pictures and the words on the screen as well as the narrator's lines. Which facts are there?",
+          "Which answer is about a cause that the video skips?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You must teach a class why the mirror failed and show how well the repair worked. Which plan fits both jobs best?",
+        "options": [
+          {"text": "Play the video twice, so that no one misses anything."},
+          {"text": "Read the paragraph together, then show the slider from the video."},
+          {"text": "Read the whole article aloud, with no pictures at all."},
+          {"text": "Show the slider, then ask the class to guess the cause."}
         ],
         "answer": 1,
         "hints": [
-          "Think about the section of the article about the testing instrument.",
-          "The video shows the blur and the fix. Does it say what caused the mistake?"
-        ],
-        "praise": "Yes. The video shows what happened, but not why."
+          "Which medium explains the cause? Which one shows the difference?",
+          "Does the plan use each medium for what it does best?"
+        ]
       },
       {
         "type": "done",

@@ -70,7 +70,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read both passages about the Library of Alexandria together before this game. Keep them nearby, so your child can look back. Your child finds where they agree and disagree, labels disagreements as fact or interpretation, and picks the strongest evidence.",
     "screens": [
       {
@@ -79,80 +79,95 @@
         "show": {"text": "One night, or a slow fade?"}
       },
       {
-        "type": "choose",
-        "say": "Which fact do both passages agree on?",
-        "options": [
-          {"text": "The library held 700,000 scrolls."},
-          {"text": "Arab conquerors burned the last books in 642."},
-          {"text": "Julius Caesar's fire happened in 48 BCE and spread from ships in the harbor."}
+        "type": "sort",
+        "say": "Which passage says it: only A, only B, or both?",
+        "bins": [{"text": "Only A"}, {"text": "Both"}, {"text": "Only B"}],
+        "items": [
+          {"text": "Strabo described a working community of scholars.", "bin": 2},
+          {"text": "The flames swept into the great library.", "bin": 0},
+          {"text": "A king drove many scholars out in 145 BCE.", "bin": 2},
+          {"text": "Caesar's fire happened in 48 BCE.", "bin": 1},
+          {"text": "The scholars scattered after the fire.", "bin": 0},
+          {"text": "The fire spread from ships in the harbor.", "bin": 1}
         ],
-        "answer": 2,
         "hints": [
-          "Passage B doubts the scroll number and calls the 642 story a legend.",
-          "What does Passage B admit was real?"
-        ],
-        "praise": "Yes. Both accept the fire. They disagree about what it burned."
+          "Would both authors nod if you read the sentence aloud?",
+          "Which passage names writers who lived in ancient times?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is this a disagreement about facts, or about interpretation?",
+        "say": "Is each clash about fact, or about interpretation?",
         "bins": [{"text": "Matter of fact"}, {"text": "Matter of interpretation"}],
         "items": [
-          {"text": "Whether Caesar's fire burned the library or warehouses near the docks", "bin": 0},
-          {"text": "Whether the bathhouse burning in 642 really happened", "bin": 0},
-          {"text": "Whether the library's end was a sudden disaster or a slow decline", "bin": 1},
-          {"text": "What lesson people should learn from the library's loss", "bin": 1}
+          {"text": "whether the fire reached the library or only warehouses", "bin": 0},
+          {"text": "whether to call the loss a disaster or a slow fade", "bin": 1},
+          {"text": "whether books were burned for the bathhouses in 642", "bin": 0},
+          {"text": "whether an army or a careless society deserves the blame", "bin": 1},
+          {"text": "whether scholars were still at work twenty years later", "bin": 0}
         ],
         "hints": [
-          "Ask of each one: could a document from the time settle it?",
-          "Questions about what happened are facts. Questions about what it means are interpretation."
-        ],
-        "praise": "Good sorting. Facts can be checked; interpretations are about meaning."
+          "With a time machine and a camera, could you settle it?",
+          "Which ones ask what the events mean, even after everyone agrees on them?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which evidence most strongly supports Passage B's claim that the library survived Caesar's fire?",
+        "say": "Which evidence most strongly supports the claim that the library survived Caesar's fire?",
         "options": [
-          {"text": "Estimates of the collection vary wildly."},
-          {"text": "Strabo lived in Alexandria twenty years later and described scholars still working there."},
-          {"text": "Eratosthenes worked out the size of the Earth."}
+          {"text": "Seneca wrote that 40,000 books were destroyed."},
+          {"text": "Ancient estimates run from 40,000 to 700,000 scrolls."},
+          {"text": "The Serapeum, which once held a smaller library, was destroyed in 391."},
+          {"text": "Strabo lived there twenty years later and saw scholars at work."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Who was in Alexandria closest in time to the fire?",
+          "Which one tells you about the library after the fire, not about the number of books?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these sources in order, from the one closest in time to the event it describes to the one farthest away.",
+        "items": [
+          {"text": "Strabo, about twenty years after Caesar's fire"},
+          {"text": "Seneca, about a century after Caesar's fire"},
+          {"text": "The story about 642, first written down more than five hundred years later"}
+        ],
+        "hints": [
+          "How many years lie between each writer and the event they describe?",
+          "Which writer could have talked with people who saw the fire?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Emeka says, \"Passage A names no sources, so everything in it is false.\" What is the best reply?",
+        "options": [
+          {"text": "He is right, because true accounts always name every one of their sources."},
+          {"text": "It may be partly true, but we can't check how its author knows."},
+          {"text": "Sources don't matter as long as the story makes sense."},
+          {"text": "He is wrong, because A gives exact numbers."}
         ],
         "answer": 1,
         "hints": [
-          "Which choice is about someone who was actually in Alexandria after the fire?",
-          "Eratosthenes worked there before the fire. What happened after it?"
-        ],
-        "praise": "Exactly. An eyewitness after the fire is the strongest evidence."
+          "Do A and B agree on anything?",
+          "Is \"we can't check it\" the same as \"it is false\"?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why is Passage B better supported than Passage A?",
+        "say": "A sign says, \"The library was destroyed by fire in 48 BCE.\" Which rewrite is the most careful?",
         "options": [
-          {"text": "Because it names sources and dates, while Passage A names none."},
-          {"text": "Because it is longer."},
-          {"text": "Because its story is more exciting."}
+          {"text": "The library may never have existed at all."},
+          {"text": "Caesar's soldiers burned all 700,000 of the library's scrolls in one night."},
+          {"text": "The library was not harmed by any fire."},
+          {"text": "A fire in 48 BCE burned books, but the library seems to have lasted longer."}
         ],
-        "answer": 0,
+        "answer": 3,
         "hints": [
-          "Which passage tells you who wrote about the library, and when?",
-          "Find Seneca and Strabo. Which passage mentions them?"
-        ],
-        "praise": "Right. Showing how you know makes an account stronger."
-      },
-      {
-        "type": "choose",
-        "say": "How does Passage B treat the story that the last books were burned in 642?",
-        "options": [
-          {"text": "As a fact, with the exact number of bathhouses."},
-          {"text": "It does not mention the story at all."},
-          {"text": "As a legend that first appears more than five hundred years later."}
-        ],
-        "answer": 2,
-        "hints": [
-          "Find the paragraph in Passage B that begins As for the story.",
-          "When does Passage B say the story was first written down?"
-        ],
-        "praise": "Yes. A story written down centuries later is weak evidence."
+          "Which part of the sign do both passages accept?",
+          "Which words show that the evidence is good but not certain?"
+        ]
       },
       {
         "type": "done",
