@@ -102,11 +102,11 @@ Day 3: use "Mitten Match Clothesline" or "Snow Writing" from the unit's Activiti
 
 **You need:** the mitten letters or letter cards for B b, U u, S s, M m, O o, P p, and a box or a closed door for the "lock"
 
-Put a small toy in a box. You are the lock, a machine that checks letters exactly. Whisper the password to your child: "Bus, the book way: big B, little u, little s." Your child finds the 3 cards and lays them out in order. Check each one out loud, robot style: "Big B, yes. Little u, yes. Little s, yes. Open!" Next round, the password is "Mop" (big M, little o, little p). If your child lays down a big O, the lock stays shut: "Beep. Wrong letter." Your child finds the size that is wrong and swaps in its partner. Then your child makes up a password from the cards and you try to open the lock; get one size wrong so your child can catch it.
+Put a small toy in a box. You are the lock, a machine that checks letters exactly. Tell your child the password in secret, close to them: "Bus, the book way: big B, little u, little s." Your child finds the 3 cards and lays them out in order. Check each one out loud, robot style: "Big B, yes. Little u, yes. Little s, yes. Open!" Next round, the password is "Mop" (big M, little o, little p). If your child lays down a big O, the lock stays shut: "Beep. Wrong letter." Your child finds the size that is wrong and swaps in its partner. Then your child makes up a password from the cards and you try to open the lock; get one size wrong so your child can catch it.
 
 > **Say:** “I am a password lock. I am very picky: I check every letter, and big and little letters are different to me. The password is Mop, big M first, then little letters. Can you build it?”
 
-**Look for:** Your child picks the big letter for the first spot and little letters after, swaps a wrong-size letter for its partner instead of starting over, and keeps the password secret by whispering it.
+**Look for:** Your child picks the big letter for the first spot and little letters after, swaps a wrong-size letter for its partner instead of starting over, and keeps the password secret from Teddy.
 
 ## Common mistakes and what to do
 

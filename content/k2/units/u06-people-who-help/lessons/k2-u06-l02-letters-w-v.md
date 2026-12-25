@@ -123,7 +123,7 @@ You are the sorting machine, and a machine only follows its rules. Help your chi
 | What you might see | Why it happens | What to do |
 |---|---|---|
 | Says "double-u" or "duh" for the sound of W | The name of W has a /d/ at the start, and no /w/ sound | Show the mirror: "The name is double-u, but the sound is /w/, round lips." Use the web picture as a hook every time. |
-| Mixes up /v/ and /f/ | They use the same mouth shape | Hands on throats: V buzzes, F does not. Play "Buzz or quiet?" |
+| Mixes up /v/ and /f/ | They use the same mouth shape, and some languages have only one of the two | Hands on throats: V buzzes, F does not. Play "Buzz or quiet?" |
 | Turns M upside down and calls it W | M and W are the same shape flipped | Lay M and W side by side. "M has mountains, peaks up. W has valleys, points down." |
 | Writes V or W with extra strokes or wobbly lines | Diagonal lines are new and hard for young hands | That is normal at 4 to 5. Praise the try, write big in salt or the air, and don't correct neatness. |
 

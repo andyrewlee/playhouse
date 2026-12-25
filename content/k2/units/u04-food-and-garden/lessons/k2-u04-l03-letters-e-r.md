@@ -35,7 +35,7 @@ By the end of Kindergarten your child should name all upper- and lowercase lette
 
 ### Warm-up: quick review (2 min)
 **Do:** Lean close and whisper, very softly, "I have an egg behind my back."
-**Listen for:** "Eh? What?" Nearly every child says it. If yours just stares, whisper again even softer, then ask "Did you hear me? What do you say when you can't hear?"
+**Listen for:** "Eh? What?" Many children say it. If yours stares or strains to hear, stop whispering, bring out the egg and say it slowly: "Eh... eh... egg!" Let your child copy you.
 **Say (normal voice):** "You said *eh*! That's the sound of a brand-new letter. Eh, eh, egg." Bring out the egg.
 **Do:** Quick review while your child holds the egg: flash f, l, g, h, i, a, t. **Say:** "Name and sound?" Say any miss together once. Linger on i: "I says /i/, like *it*. Keep that one in mind."
 
@@ -66,11 +66,11 @@ By the end of Kindergarten your child should name all upper- and lowercase lette
 
 ### Wrap-up (1 min)
 **Do:** Hold the egg in one hand and the rabbit in the other. **Say:** "Egg starts with..." (/e/) "Rabbit starts with..." (/r/) "Which letter for egg? For rabbit?"
-**Do:** Whisper one last thing: "You did great." When your child says "Eh?", grin: "That's E's sound again."
+**Say:** "You did great. That was eh, eh, *egg*-cellent!" and grin: "That's E's sound again."
 
 ## Questions to ask
 
-- **Warm-up:** Hold up E and R and ask "What sound does each make?" Gives /e/ and /r/? Go to the rice garden. Says "ee" or "er"? Start with the whisper and the little engine.
+- **Warm-up:** Hold up E and R and ask "What sound does each make?" Gives /e/ and /r/? Go to the rice garden. Says "ee" or "er"? Start with the egg and the little engine.
 - **Ask, don't tell:** Ask "If I say egg and it, which do you think starts with /e/?" and "Why is the E card red?" Then say "Elephant starts with /i/, like it." Ask "Is that right? How do you know?"
 - **If your child is stuck:** Narrow it: "Look in the mirror. Does your jaw drop for eh?" Then a choice: "Ring: /e/ or /r/?" Do one word together, then let your child do the next.
 - **When they get it right:** Ask "How do you know this is r and not n?" (one leg and a little bump). Then try it somewhere new: "Find something in the fridge that starts with /e/" and draw e in rice.

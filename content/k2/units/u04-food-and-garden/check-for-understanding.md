@@ -149,7 +149,7 @@ These two games put two skills from this unit into one task. Play them last, wit
 - **Next step:** Ask "Which do you like? Why?" at snack time, and flash the ten-frame dot cards for a two-second quick look (k2-u04-l07) each day for a week.
 
 ## If you're worried
-Every child grows at a different pace, and Pre-K 4 goals are set a little above typical so your child is ready for Kindergarten. A "not yet" here usually just means more time and play. If your child can't tell a simple story with at least two events, can't count to 10 by age 5, or you have other concerns about language, attention or development, those are worth talking about with your pediatrician [CDC Milestones 2022].
+Every child grows at a different pace, and Pre-K 4 goals are set a little above typical so your child is ready for Kindergarten. A "not yet" here usually just means more time and play. If your child can't tell a simple story with at least two events in any language, can't count to 10 by age 5, or you have other concerns about language, attention or development, those are worth talking about with your pediatrician [CDC Milestones 2022].
 
 ## Printable record sheet (for you, not your child)
 
