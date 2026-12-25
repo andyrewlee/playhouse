@@ -83,7 +83,7 @@ Day 2 starts with Mark Slap (below). Then your child reads you their First sente
 ## If your child needs more support
 
 - Put a green dot where your child's sentence starts and a red dot where it ends before they write.
-- Your child says their sentence, you write it in highlighter, and they trace it, adding the capital and period themselves.
+- If their hand is tired, your child says the sentence and you write it, leaving the capital and the period for them.
 - Build their own sentence with the word cards first, then copy it onto paper.
 
 ## If your child is ready for more

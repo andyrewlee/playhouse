@@ -86,6 +86,7 @@ Open day 2 with Penny Sound Shop (below). Then your child writes their Last sent
 
 - Push counters in the sound boxes for each new word in your child's sentence before they write it.
 - Say the word one sound at a time while your child writes each letter as you say it.
+- Save their hand for the story. On the printable page and in the Penny Sound Shop, they can build each word with letter tiles and you copy it down.
 - For long words, first and last sounds are enough (s-d for sled); keep all three sounds for short words.
 
 ## If your child is ready for more
