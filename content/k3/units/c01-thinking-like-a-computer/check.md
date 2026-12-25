@@ -14,7 +14,7 @@ This check covers: **PK.CS** (Program-level computer science goal (not a Common 
 - Call it Robot Test Day: you are the robot, and your child is the programmer who tests you.
 - Pick a time when your child is rested and fed. Sit or stand side by side, so it feels like playing together.
 - Call it a game, never a test. Say: 'I want to see all the things you've learned. Let's play robots!'
-- Read your lines in the 'Say' parts in your own natural voice. You can repeat any question once.
+- Read your lines in the 'Say' parts in your own natural voice. Say any question again whenever your child asks.
 - Give your child time to think (count to 5 in your head) before you help. If they are stuck, give one light hint, score the item, and move on cheerfully.
 - Don't say 'wrong'. After each answer, just say 'Thank you!' or 'Nice thinking!' and go on. As the robot, do exactly what the program says, even when it's silly.
 - Praise effort and strategies ('You tested your program and fixed the bug!'), not 'smart'.
@@ -71,7 +71,7 @@ Tick the score as you go.
   - ☐ **0**: Not yet.
 
 **04.** 'Here's an if-then rule: if I hold up red, you freeze. If I hold up green, you walk.' Hold up green, then red.
-- *You need:* a red and a green paper circle or crayon
+- *You need:* a red and a green paper circle or crayon (if your child can't tell them apart, say the color as you hold it up)
 - *Your child:* Follows an if-then rule.
 - *Answer:* Walks on green, freezes on red.
 - *Score (tick one):*
