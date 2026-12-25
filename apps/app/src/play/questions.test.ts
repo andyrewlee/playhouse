@@ -117,6 +117,39 @@ describe("made questions", () => {
 		]
 		const lesson = { ...[...COURSE.lessons.values()][0]!, interactive: { screens } }
 		expect(fromScreens(lesson)).toMatchObject([{ aim: "pick", show: { t: "course", v: look } }])
+		// the numbers of an equation about a graph are for the child to find there
+		const equation = {
+			type: "equation" as const,
+			say: "How many more cats than dogs?",
+			look,
+			a: 7,
+			b: 4,
+			op: "-" as const,
+			options: [3, 11],
+			answer: 3,
+		}
+		const [sum] = fromScreens({ ...lesson, interactive: { screens: [equation] } })
+		expect(sum).toMatchObject({ show: { t: "course", v: look } })
+		expect(spokenQuestion(sum!)).toBe("How many more cats than dogs?")
+	})
+
+	test("things to count out come with how many", () => {
+		const build = (say: string) => ({ type: "build" as const, say, item: "cow", target: 5 })
+		const screens = [build("Fill the barn. How many make it full?"), build("Put in 5 cows.")]
+		const lesson = { ...[...COURSE.lessons.values()][0]!, interactive: { screens } }
+		expect(fromScreens(lesson)).toMatchObject([{ aim: "do", say: "Put in 5 cows.", times: 5 }])
+	})
+
+	test("a game stays with its lesson's skill: its own subject only, and the words last", () => {
+		for (const [id, lesson] of COURSE.lessons) {
+			if (!/^(k2|g2|g5|g8)-/.test(id)) continue
+			const context = askFrom(3, "steady")
+			expect(context.before(lesson).every(({ strand }) => strand === lesson.strand)).toBe(true)
+			const words = asked({ from: "lesson", lesson: id }, 3).map(({ say }) =>
+				say.startsWith("Which word means this?"),
+			)
+			expect([id, words]).toEqual([id, words.toSorted()])
+		}
 	})
 
 	test("no game replays a question its lesson's story has to answer", () => {
@@ -235,6 +268,9 @@ describe("made questions", () => {
 			expect(q.target).toBeLessThanOrEqual(99)
 			expect(reaches(q.target, q.values)).toBe(true)
 		}
+		// a number built from hundreds, tens and ones has hundreds in it
+		for (const q of asked({ from: "sums", values: [1, 10, 100], upTo: 500 }))
+			expect(q.aim === "make" && q.target > 100 && reaches(q.target, q.values)).toBe(true)
 		const decimals = asked({ from: "sums", values: [0.1, 0.25, 0.5], upTo: 2 })
 		for (const q of decimals) expect(q.aim === "make" && reaches(q.target, q.values)).toBe(true)
 
@@ -409,6 +445,13 @@ describe("what an agent is told", () => {
 		// the other one still opens from an address kept from before
 		for (const id of ["word-flight", "word-freeze"]) expect(movingGame(id, lesson)).toBeDefined()
 	}, 60_000)
+
+	test("adding stays within five before Kindergarten", () => {
+		const lesson = COURSE.lessons.get("k2-u05-l06")!
+		const adding = movingGame("add-up", lesson)!
+		for (const q of questionsFor(adding, askFrom(1, "steady")))
+			expect(q.aim === "make" && q.target <= 5 && reaches(q.target, q.values)).toBe(true)
+	})
 
 	test("a lesson's own games come before the ready ones", () => {
 		const lesson = {

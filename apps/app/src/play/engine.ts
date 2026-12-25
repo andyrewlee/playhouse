@@ -230,6 +230,9 @@ const GRAVITY = 3300
 const ASK_SECONDS = 1.1
 const CHEER_SECONDS = 1.5
 const NUDGE_SECONDS = 14
+/** Longer for a question with numbers to work out: this much for each digit after the first few. */
+const DIGIT_SECONDS = 2
+const EASY_DIGITS = 3
 /** Somebody who should be marching and isn't may think they have frozen already. */
 const MARCH_NUDGE_SECONDS = 7
 /** The voice says this many letters a second, and before the first question also how to play. */
@@ -934,7 +937,9 @@ export class Play {
 			else this.reachHeroes(seconds)
 			// never while the question is still being said
 			const said = this.aloud.length / SPOKEN_LETTERS + (this.index === 0 ? HOW_SECONDS : 0)
-			if (this.quiet > said + (this.parade ? MARCH_NUDGE_SECONDS : NUDGE_SECONDS)) {
+			const digits = this.aloud.match(/\d/g)?.length ?? 0
+			const work = DIGIT_SECONDS * Math.max(0, digits - EASY_DIGITS)
+			if (this.quiet > said + (this.parade ? MARCH_NUDGE_SECONDS : NUDGE_SECONDS + work)) {
 				this.quiet = 0
 				const say = this.aloud
 				this.events.push({ t: "nudge", say: this.parade ? `March along! ${say}` : say })

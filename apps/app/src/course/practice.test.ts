@@ -16,7 +16,13 @@ import { settingsAtom } from "../state/atoms"
 import { generateRounds } from "../engine/rounds"
 import { factResult, isGradeSpec, type GameSpec } from "../engine/gradegames"
 import { COURSE, courseLevelIds } from "./data"
-import { gamesForLesson, gamesForLessons, practiceUnit, unitWeeks } from "./practice"
+import {
+	gamesForLesson,
+	gamesForLessons,
+	gradeGamesForLesson,
+	practiceUnit,
+	unitWeeks,
+} from "./practice"
 
 /** Every level's practice games (the test preload adds every level's part first). */
 const levels = practiceLevels()
@@ -300,6 +306,20 @@ describe("grade games come from the lesson's own screens", () => {
 			interactive: { screens },
 			...over,
 		})
+
+	test("a word blended from sounds is spelled as its picture is", () => {
+		const blend: Screen = {
+			type: "blend",
+			say: "k ... at. Which one?",
+			parts: ["k", "at"],
+			options: [{ picture: "bed" }, { picture: "cat" }],
+			answer: 1,
+		}
+		const games = gradeGamesForLesson(g([blend]))
+		expect(games.map(({ spec }) => spec)).toMatchObject([
+			{ kind: "read-words", words: [{ word: "cat" }] },
+		])
+	})
 
 	test("equation screens make a facts game, times and divided by included", () => {
 		const l = g([

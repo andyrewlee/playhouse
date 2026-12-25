@@ -84,7 +84,7 @@ export interface AskContext {
 	readonly games: (lesson: CourseLesson) => readonly GameSpec[]
 	/** The words with meanings taught by the end of a lesson, its own first. */
 	readonly words: (lesson: CourseLesson) => readonly UnitWord[]
-	/** The lessons before one in its unit, the nearest first. */
+	/** The lessons of its subject before one, those of its unit first. */
 	readonly before: (lesson: CourseLesson) => readonly CourseLesson[]
 }
 
@@ -198,6 +198,9 @@ export const countsHere = (spec: PlaySpec, q: Question): boolean =>
 	spec.things?.path === "still" ||
 	things(q).every((each) => groupIn(each) <= COUNTED_MOVING)
 
+/** "Fill the barn" says how many only to a child who sees the barn. */
+const A_NUMBER = /\d|\b(one|two|three|four|five|six|seven|eight|nine|ten)\b/i
+
 /** A lesson's own screens as questions: those that ask for something a moving thing can be. */
 export function fromScreens(lesson: CourseLesson): Question[] {
 	const out: Question[] = []
@@ -205,7 +208,7 @@ export function fromScreens(lesson: CourseLesson): Question[] {
 		if (reads(items) && once(items)) out.push(question)
 	}
 	for (const s of lesson.interactive?.screens ?? []) {
-		// an equation shows its own fact, whatever story or graph it is about
+		// an equation tells its own fact, whatever story it is about
 		if (s.say.length > 160) continue
 		if (s.type !== "equation" && !standsAlone(lesson, s.say, s.look !== undefined)) continue
 		// A picture the question is about comes along where a game can show one; without it nobody could answer.
@@ -260,8 +263,9 @@ export function fromScreens(lesson: CourseLesson): Question[] {
 						{
 							aim: "pick",
 							say: s.say,
-							aloud: spokenLine(s, 0),
-							show: {
+							aloud: look ? s.say : spokenLine(s, 0),
+							// its graph or table has the numbers, and finding them there is the question
+							show: look ?? {
 								t: "text",
 								text: s.resultFirst ? `${result} = ${fact}` : `${fact} = ${result}`,
 							},
@@ -273,7 +277,7 @@ export function fromScreens(lesson: CourseLesson): Question[] {
 				break
 			}
 			case "build":
-				if (s.target >= 1 && s.target <= 20)
+				if (s.target >= 1 && s.target <= 20 && A_NUMBER.test(s.say))
 					out.push({
 						aim: "do",
 						say: s.say,
@@ -439,11 +443,13 @@ const tidy = (value: number) => Number(value.toFixed(3))
 /** Totals that can be made, each from a few of the values, all different while there are enough. */
 function sums(ask: From<"sums">, rng: Rng, n: number): Question[] {
 	const { values, upTo, unit } = ask
+	// tens and ones build a number with tens in it, or there is nothing to learn from its places
+	const places = values.length > 1 && values.every((v, i) => i === 0 || v === values[i - 1]! * 10)
 	const totals = new Set<number>()
 	const out: number[] = []
 	for (let tries = 0; out.length < n && tries < n * 30; tries++) {
-		let total = 0
-		for (let i = randInt(rng, 2, 6); i > 0; i--) {
+		let total = places ? values.at(-1)! : 0
+		for (let i = randInt(rng, places ? 1 : 2, places ? 5 : 6); i > 0; i--) {
 			const room = values.filter((v) => tidy(total + v) <= upTo)
 			if (room.length > 0) total = tidy(total + room[randInt(rng, 0, room.length - 1)]!)
 		}
@@ -577,10 +583,21 @@ function fresh(lesson: CourseLesson, rng: Rng, seed: number, n: number): Questio
 
 /** How many of a game's questions are new ones, when the lesson has a skill or words to make them from. */
 const FRESH = { usual: 0.4, most: 0.6 }
+/** Fewer when they are a math lesson's words: a game of it is for doing the math. */
+const FRESH_MATH_WORDS = 0.2
+
+/** The choices and the right one: a bare fact ("4 + 18 = ?") with those of a story asks the story again. */
+const answersOf = (q: Question): string =>
+	q.aim === "pick"
+		? JSON.stringify([q.choices[q.answer]!.label, q.choices.map(({ label }) => label).toSorted()])
+		: q.say
+const askedIn = (q: Question, asked: ReadonlySet<string>): boolean =>
+	asked.has(q.say) || (q.aim === "pick" && q.show?.t === "text" && asked.has(answersOf(q)))
 
 /**
  * A lesson's questions: its screens' own, and new ones beside them, so the next game isn't the same
- * again. A short lesson is made up with what came before it in its unit.
+ * again. A short lesson is made up with what came before it in its subject. The rounds on what the lesson
+ * teaches come one after another, and the words it used after them, so that a skill is stayed with.
  */
 function fromLesson(
 	lesson: CourseLesson,
@@ -592,33 +609,37 @@ function fromLesson(
 	const own = shuffle(rng, fromScreens(lesson).filter(suits))
 	const problems = fresh(lesson, rng, context.seed, want)
 	const made = problems.length > 0 ? problems : meanings(context.words(lesson), rng, want)
+	const usual = problems.length === 0 && lesson.strand === "math" ? FRESH_MATH_WORDS : FRESH.usual
 	const share = Math.max(
-		Math.floor(want * FRESH.usual),
+		Math.floor(want * usual),
 		Math.min(want - own.length, Math.ceil(want * FRESH.most)),
 	)
 	const beside = made.slice(0, share)
-	const out = shuffle(rng, [...own.slice(0, want - beside.length), ...beside])
-	const asked = new Set(out.map((each) => each.say))
+	const skilled = problems.length > 0 ? beside : []
+	const worded = problems.length > 0 ? [] : beside
+	const out = shuffle(rng, [...own.slice(0, want - beside.length), ...skilled])
+	const asked = new Set([...out, ...worded].flatMap((each) => [each.say, answersOf(each)]))
+	const room = () => out.length + worded.length < want
 	const add = (more: readonly Question[]) => {
 		for (const each of more)
-			if (out.length < want && !asked.has(each.say) && suits(each)) {
-				asked.add(each.say)
+			if (room() && !askedIn(each, asked) && suits(each)) {
+				asked.add(each.say).add(answersOf(each))
 				out.push(each)
 			}
 	}
-	if (out.length < want)
+	if (room())
 		add(
 			shuffle(
 				rng,
 				context.games(lesson).flatMap((game) => fromGame(game, context.pace, context.seed)),
 			),
 		)
-	// a lesson that asks only about its story is played with what its unit taught before it
+	// a lesson that asks only about its story is played with what its subject taught before it
 	const asks = lesson.interactive?.screens.some(({ type }) => type === "choose" || type === "sort")
-	if ((out.length > 0 || asks) && out.length < want)
+	if ((out.length > 0 || worded.length > 0 || asks) && room())
 		for (const each of context.before(lesson)) add(shuffle(rng, fromScreens(each)))
 	add(made)
-	return out
+	return [...out, ...worded]
 }
 
 /** The questions of one game, or none when there is nothing here a moving game can ask. */

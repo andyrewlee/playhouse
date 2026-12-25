@@ -16,6 +16,9 @@ describe("a question asked on its own", () => {
 			"The story never says it outright. What kind of shop did Mr. Haddad most likely have?",
 			"Tap its twin.",
 			"Which picture goes with the picture?",
+			"Think back. Before the walk, did it rain or did it snow?",
+			"Compare Poppy and Benny. How were Poppy and Benny the same?",
+			"Pip's friend asked who lives in the house. What did Pip add?",
 		])
 			expect([say, standsAlone(literacy, say)]).toEqual([say, false])
 		for (const say of [
@@ -23,6 +26,8 @@ describe("a question asked on its own", () => {
 			"Which number is right under 12 on the chart?",
 			"On the same strawberry graph, what does the point (1, 4) tell you?",
 			"Use the graph.",
+			"Where did Hen look first? Under the...",
+			"Hen looked behind something. Tap the thing Hen looked behind.",
 		])
 			expect([say, standsAlone(math, say)]).toEqual([say, false])
 	})

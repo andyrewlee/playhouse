@@ -229,7 +229,7 @@ function scan(lesson: CourseLesson): Found {
 				f.patterns.push(patternKind(s.sequence))
 				break
 			case "blend":
-				add(f.words, s.parts.join("").toLowerCase())
+				add(f.words, blended(s))
 				s.options.forEach(visual)
 				break
 			case "build-word":
@@ -252,6 +252,12 @@ function scan(lesson: CourseLesson): Found {
 		}
 	}
 	return f
+}
+
+/** The word a blend makes, spelled as its picture is: its parts are sounds, and "k" and "at" make "cat". */
+function blended(s: { parts: readonly string[]; options?: readonly Visual[]; answer?: number }) {
+	const drawn = s.options?.[s.answer ?? -1]?.picture
+	return drawn && isPicture(drawn) ? WORDS[drawn].word : s.parts.join("").toLowerCase()
 }
 
 // ---------------------------------------------------------------- grade games from a lesson's screens
@@ -295,7 +301,7 @@ export function gradeGamesForLesson(
 				break
 			case "blend":
 				if (pictureChoices(s.options, s.answer))
-					read.push({ word: s.parts.join(""), options: s.options, answer: s.answer })
+					read.push({ word: blended(s), options: s.options, answer: s.answer })
 				break
 			case "build-word":
 				spell.push({ word: s.word, tiles: s.letters })

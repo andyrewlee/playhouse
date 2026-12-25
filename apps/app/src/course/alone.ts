@@ -8,11 +8,11 @@ import type { CourseLesson } from "@playhouse/curriculum"
 
 /** The picture, the chart or the word was on another screen. A question that brings its picture may say so. */
 const ANOTHER_SCREEN =
-	/you heard\.$|^tap the pictures?\.$|(goes with|for) (the|this) picture\?$|^us(e|ing) the (table|graph|chart|map|diagram)\b|\bin the picture\b|same order as the story|^(tap|find) its\b|\bpicture \d|\btable numbers\b|\bin the other \w+\?$/i
+	/^think back\b|you heard\.$|^tap the pictures?\.$|(goes with|for) (the|this) picture\?$|^us(e|ing) the (table|graph|chart|map|diagram)\b|\bin the picture\b|same order as the story|^(tap|find) its\b|\bpicture \d|\btable numbers\b|\bin the other \w+\?$/i
 
 /** What was read is asked about: nothing told in the question itself makes up for that. */
 const ABOUT_THE_TEXT =
-	/\b(never|doesn't) says? it outright|\busing the (article|text|story)\b|\bwhich quote\b|\bfrom the (story|book|poem|play|article|text)\b|\bwhich book told\b|\b(did|do) both (stories|texts|versions|books|tales|passages)\b|^remember .*\bstory\b|\bbook \d\b/i
+	/\b(never|doesn't) says? it outright|\busing the (article|text|story)\b|\bwhich quote\b|\bfrom the (story|book|poem|play|article|text)\b|\bwhich book told\b|\b(did|do) both (stories|texts|versions|books|tales|passages)\b|^remember .*\bstory\b|\bbook \d\b|\b(behind|under|inside) something\.|\bremembers? most\b|\bwho liked to\b|\bwhat did \w+ (add|ask about)\?/i
 
 /** A story, an article or a chart is named, but not told. */
 const NAMES_A_TEXT =
@@ -21,6 +21,10 @@ const NAMES_A_TEXT =
 /** Somebody did something, or it happened: only who heard about it can say. */
 const PAST =
 	/^((who|what|where|when|why|how|which)\b.*\b(did|was|were|had|could|happened|made|came|grew|got)|who ([a-z]{3,}ed|is (in|on|under)|ran|hid|gave|sat|took|found|said|told|went|won|lost|ate|saw|fell|kept|left)) |^who [a-z]{3,}ed\?/i
+
+/** The same in a math lesson, where "which could be true" and "how many were left" are the math. */
+const SOMEBODY_DID =
+	/^((who|where|when) (did|was|were)\b|(what|which)\b.* did\b|who [a-z]{3,}ed\b)/i
 
 /** The parts, the people and the happenings of a story or an article that isn't named. */
 const ITS_PARTS =
@@ -34,7 +38,7 @@ const PEOPLE_COUNTED = /^how many (kids|children|people|friends|votes)\b/i
 
 /** "Tap", "Sort them", "Listen to the question": telling a child what to do says nothing about the answer. */
 const TO_DO =
-	/^(now |quick look|quick check|help|tap|put|sort|find|choose|pick|think|listen|answer|order|match|look|read|show|say|use|remember|act|start|get ready)\b/i
+	/^(now |a question about|compare|quick look|quick check|help|tap|put|sort|find|choose|pick|think|listen|answer|order|match|look|read|show|say|use|remember|act|start|get ready)\b/i
 
 const SENTENCES = /(?<=[.!?])\s+/
 
@@ -45,7 +49,9 @@ function parts(say: string): { tells: boolean; asks: string[] } {
 	const tells =
 		// "Read: Marco thought for a minute." and "We ___ in the pool." bring what they ask about along
 		/: |_{2,}|["“'‘][^"”'’]{2,}["”'’]/.test(say) ||
-		all.some((sentence) => !sentence.endsWith("?") && !TO_DO.test(sentence) && /\w/.test(sentence))
+		all.some(
+			(sentence) => !/(\?|\.\.\.)$/.test(sentence) && !TO_DO.test(sentence) && /\w/.test(sentence),
+		)
 	return { tells, asks }
 }
 
@@ -63,7 +69,9 @@ export function standsAlone(
 	const { tells, asks } = parts(say)
 	if (tells || withPicture) return true
 	if (NAMES_A_TEXT.test(say) || PEOPLE_COUNTED.test(say)) return false
-	// what happened in history or in an experiment is what the lesson teaches; in a story it is only told
+	// what happened in history or in an experiment is what the lesson teaches; in a story it is only told,
+	// and so it is where a math lesson says what somebody did
+	if (lesson.strand === "math" && asks.some((ask) => SOMEBODY_DID.test(ask))) return false
 	return (
 		lesson.strand !== "literacy" ||
 		!(

@@ -5,6 +5,7 @@
  */
 import {
 	gradeOfLevel,
+	isPrekLevel,
 	PLAY_STYLES,
 	SKILL_GAMES,
 	WORD_GAMES,
@@ -18,7 +19,7 @@ import { personalize } from "./personalize"
 import { gamesForLesson, ofLesson } from "./practice"
 import type { Pace } from "../engine/types"
 import { fromScreens, questionsFor, type AskContext } from "../play/questions"
-import { courseLesson, courseUnit } from "./data"
+import { COURSE, courseLesson, courseUnit } from "./data"
 
 export interface MovingGame {
 	readonly id: string
@@ -63,9 +64,16 @@ const STYLES: readonly Ready[] = PLAY_STYLES.map(({ id, about, spec }) => ({
 	spec: { ...spec, ask: { from: "lesson" } },
 }))
 
+/** Before Kindergarten children add within five. */
+const WITHIN_FIVE = { from: "sums", values: [1, 2], upTo: 5 } as const
+
 const skillGames = (lesson: CourseLesson): readonly Ready[] =>
 	SKILL_GAMES.filter(({ codes }) =>
 		lesson.standards.some((s) => codes.some((code) => s === code || s.startsWith(`${code}.`))),
+	).map((game) =>
+		game.id === "add-up" && isPrekLevel(lesson.level)
+			? { ...game, spec: { ...game.spec, ask: WITHIN_FIVE } }
+			: game,
 	)
 
 const wordGames = (lesson: CourseLesson): readonly Ready[] =>
@@ -129,10 +137,35 @@ export function wordsBy(lesson: CourseLesson): readonly UnitWord[] {
 	return [...taught.filter(isOwn), ...taught.filter((word) => !isOwn(word))]
 }
 
-/** The lessons before this one in its unit, the nearest first. */
+/** How many lessons of the units before are looked through. */
+const LOOKS_BACK = 6
+
+/**
+ * The lessons of its subject before this one in its unit: those with a skill of this one's first, and
+ * the nearest first. A unit for a young child has letters and numbers side by side, and a counting
+ * game is no place for rhymes. After them come the last few of its subject in the units before, for a
+ * lesson that is the first of its own.
+ */
 function lessonsBefore(lesson: CourseLesson): readonly CourseLesson[] {
 	const all = courseUnit(lesson.unitId)?.lessons ?? []
-	return all.filter((each) => each.order < lesson.order).toSorted((a, b) => b.order - a.order)
+	const level = COURSE.ordered.get(lesson.level) ?? []
+	const earlier = level
+		.slice(
+			0,
+			Math.max(
+				0,
+				level.findIndex((each) => each.unitId === lesson.unitId),
+			),
+		)
+		.filter((each) => each.strand === lesson.strand && each.domain === lesson.domain)
+	const shares = (each: CourseLesson) =>
+		each.standards.some((code) => lesson.standards.includes(code)) ? 1 : 0
+	return [
+		...all
+			.filter((each) => each.order < lesson.order && each.strand === lesson.strand)
+			.toSorted((a, b) => shares(b) - shares(a) || b.order - a.order),
+		...earlier.slice(-LOOKS_BACK).toReversed(),
+	]
 }
 
 export const movingGame = (id: string, lesson: CourseLesson): PlaySpec | undefined =>

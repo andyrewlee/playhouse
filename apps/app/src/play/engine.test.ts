@@ -200,6 +200,22 @@ describe("words to read while moving", () => {
 		expect(nudged[0]).toBeLessThan(35)
 	})
 
+	test("a question with numbers to work out isn't said again as soon as an easy one", () => {
+		const firstNudge = (say: string) => {
+			const made = new Play({
+				spec: { you: "hands" },
+				questions: [fromRound({ aim: "pick", say, choices: long, answer: 1 })],
+				seed: 3,
+			})
+			while (made.time < 90)
+				if (made.step(0.1).some((event) => event.t === "nudge")) return made.time
+			return Infinity
+		}
+		const easy = firstNudge("What is 2 plus 3?")
+		const hard = firstNudge("What is 492 x 17?")
+		expect(hard - easy).toBeCloseTo(4, 0)
+	})
+
 	test("come more slowly than single words", () => {
 		const fell = (choices: { text: string }[]) => {
 			const made = words("slide", "fall", choices)
