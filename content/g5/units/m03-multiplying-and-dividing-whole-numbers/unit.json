@@ -4,7 +4,7 @@
   "title": "Multiplying and dividing whole numbers",
   "theme": "Multiply multi-digit whole numbers fluently with the standard algorithm and check with estimates, then divide numbers up to four digits by two-digit numbers with place value, partial quotients, equations and area models, including remainders.",
   "lessons": ["g5-m03-l01", "g5-m03-l02", "g5-m03-l03", "g5-m03-l04", "g5-m03-l05", "g5-m03-l06"],
-  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md", { "heading": "Harder problems, if your child wants them", "file": "harder-problems.md", "nest": true }],
   "checks": [
     {
       "id": "g5-m03-check-01",

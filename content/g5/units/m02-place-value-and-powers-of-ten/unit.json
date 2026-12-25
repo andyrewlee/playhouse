@@ -4,7 +4,7 @@
   "title": "Place value and powers of ten",
   "theme": "See that each place is worth 10 times the place to its right and 1/10 of the place to its left, multiply and divide by powers of 10 with exponents, then read, write, compare and round decimals to thousandths.",
   "lessons": ["g5-m02-l01", "g5-m02-l02", "g5-m02-l03", "g5-m02-l04", "g5-m02-l05", "g5-m02-l06"],
-  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md", { "heading": "Harder problems, if your child wants them", "file": "harder-problems.md", "nest": true }],
   "checks": [
     {
       "id": "g5-m02-check-01",

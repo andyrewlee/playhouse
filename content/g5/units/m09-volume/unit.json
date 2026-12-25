@@ -4,7 +4,7 @@
   "title": "Volume",
   "theme": "See volume as the space a solid takes up, measure it by packing unit cubes in cubic centimeters, inches, feet and made-up units, turn layers of cubes into the formulas V = l × w × h and V = b × h, and add the volumes of two boxes that make one solid.",
   "lessons": ["g5-m09-l01", "g5-m09-l02", "g5-m09-l03", "g5-m09-l04", "g5-m09-l05", "g5-m09-l06"],
-  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md", { "heading": "Harder problems, if your child wants them", "file": "harder-problems.md", "nest": true }],
   "checks": [
     {
       "id": "g5-m09-check-01",

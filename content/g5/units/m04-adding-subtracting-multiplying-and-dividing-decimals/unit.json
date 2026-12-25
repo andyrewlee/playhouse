@@ -4,7 +4,7 @@
   "title": "Adding, subtracting, multiplying and dividing decimals",
   "theme": "Add, subtract, multiply and divide decimals to hundredths with hundredths grids, place-value disks, money, area models and number lines, using place value strategies (line up the places, think in tenths and hundredths, rename in the same unit) and explaining the reasoning with estimates and inverse checks.",
   "lessons": ["g5-m04-l01", "g5-m04-l02", "g5-m04-l03", "g5-m04-l04", "g5-m04-l05", "g5-m04-l06"],
-  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md", { "heading": "Harder problems, if your child wants them", "file": "harder-problems.md", "nest": true }],
   "checks": [
     {
       "id": "g5-m04-check-01",

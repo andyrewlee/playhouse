@@ -4,7 +4,7 @@
   "title": "Dividing with unit fractions",
   "theme": "Understand and compute a unit fraction divided by a whole number, such as (1/3) ÷ 4 = 1/12, and a whole number divided by a unit fraction, such as 4 ÷ (1/5) = 20, with strips, drawings and number lines, check every quotient with multiplication, and solve sharing and how-many-fit story problems with models and equations.",
   "lessons": ["g5-m07-l01", "g5-m07-l02", "g5-m07-l03", "g5-m07-l04", "g5-m07-l05", "g5-m07-l06"],
-  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md", { "heading": "Harder problems, if your child wants them", "file": "harder-problems.md", "nest": true }],
   "checks": [
     {
       "id": "g5-m07-check-01",

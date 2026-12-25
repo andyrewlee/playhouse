@@ -4,7 +4,7 @@
   "title": "The coordinate plane and sorting shapes",
   "theme": "Build a coordinate plane from two perpendicular number lines, locate and name points with ordered pairs, graph maps and real data in the first quadrant and say what each point means, then see that properties pass down from a family of shapes to every shape inside it and sort shapes into a hierarchy.",
   "lessons": ["g5-m10-l01", "g5-m10-l02", "g5-m10-l03", "g5-m10-l04", "g5-m10-l05", "g5-m10-l06"],
-  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md", { "heading": "Harder problems, if your child wants them", "file": "harder-problems.md", "nest": true }],
   "checks": [
     {
       "id": "g5-m10-check-01",

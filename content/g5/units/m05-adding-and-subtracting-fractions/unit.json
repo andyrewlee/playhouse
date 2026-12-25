@@ -4,7 +4,7 @@
   "title": "Adding and subtracting fractions",
   "theme": "Rewrite fractions with a common denominator, add and subtract fractions and mixed numbers with unlike denominators (trading a whole when needed), estimate with the benchmark fractions 0, 1/2 and 1 to judge whether an answer is reasonable, and solve story problems about fractions of the same whole with models and equations.",
   "lessons": ["g5-m05-l01", "g5-m05-l02", "g5-m05-l03", "g5-m05-l04", "g5-m05-l05", "g5-m05-l06"],
-  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md"],
+  "guide": [{ "heading": "Learn it yourself first", "file": "parent-guide.md", "nest": true }, "unit-overview.md", "check.md", { "heading": "Harder problems, if your child wants them", "file": "harder-problems.md", "nest": true }],
   "checks": [
     {
       "id": "g5-m05-check-01",
