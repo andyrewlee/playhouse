@@ -50,7 +50,7 @@
       "id": "g6-m08-check-06",
       "prompt": "Write 30 − 2 × 3². Say: 'Evaluate this. Rewrite it after each step.'",
       "lookFor": "12. 30 − 2 × 9, then 30 − 18, then 12. Your child does the exponent, then the multiplication, then the subtraction.",
-      "ifNotYet": "Revisit g6-m08-l02. Write a small 1 over the exponent, a 2 over the multiplication and a 3 over the subtraction before working, and do them in that order. Do one expression a day for a week, then ask again.",
+      "ifNotYet": "Revisit g6-m08-l02. Write a small 1 under the exponent, a 2 under the multiplication and a 3 under the subtraction before working, and do them in that order. Do one expression a day for a week, then ask again.",
       "standards": ["6.EE.A.1"],
       "lessons": ["g6-m08-l02"]
     },
