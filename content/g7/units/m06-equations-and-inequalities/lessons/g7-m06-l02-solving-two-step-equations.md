@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Your child will solve equations of the form px + q = r, such as 3x + 7 = 25, 2.5x + 4 = 19, (2/3)x − 5 = 7 and −4x + 9 = −11. They will undo the operations in reverse order, first the adding or subtracting and then the multiplying, show the steps with a balance and a tape diagram, and check every solution by substitution. The numbers p, q and r can be positive or negative integers, fractions or decimals.
+Your child will solve equations of the form px + q = r, such as 3x + 7 = 25, 2.5x + 4 = 19, (2/3)x − 5 = 7 and −4x + 9 = −11. They will undo the operations in reverse order, first the adding or subtracting and then the multiplying, show the steps with a balance and a tape diagram, and check every solution by substitution (putting the answer back in for x). The numbers p, q and r can be positive or negative integers, fractions or decimals.
 
 ## Why it matters
 

@@ -13,7 +13,7 @@ Tracing paper is good for seeing a move, but it can't tell a computer what to do
 About 10 minutes.
 
 - On grid paper, draw x- and y-axes crossing near the middle, numbered from −8 to 8. Make three copies.
-- On card stock or a cereal box, draw and cut out a right triangle with legs of 3 and 4 grid squares (its long side is 5). This is the "game piece".
+- On card stock or a cereal box, draw and cut out a right triangle with legs (the two sides that make the square corner) of 3 and 4 grid squares (its long side is 5). This is the "game piece".
 - On the first grid, draw triangle JKL with corners J(1, 2), K(4, 2) and L(1, 6), the same size as the cutout.
 - On paper, draw a before and after table with five columns: point, x, y, new x, new y.
 - On an index card, write the four "odd one out" rules: A (x, y) → (x + 3, y); B (x, y) → (x, y − 2); C (x, y) → (−x, y); D (x, y) → (x + 1, y + 1).
@@ -90,7 +90,7 @@ Your child sketches on grid paper when it helps and checks at least one point of
 9. In a drawing app, a sticker slides so its corner A(2, 3) lands on A'(−1, 0). Write the rule. Where do the sticker's corners B(5, 3) and C(5, 7) go?
 10. Reflect (4, 1) across the x-axis, then reflect that image across the y-axis. Where does it end up? Write one rule that does both moves at once.
 
-**Answer key:** 1. (8, 1). 2. (−7, −3). 3. (7, 2). 4. (6, −3). 5. (x, y) → (x − 8, y + 1). 6. A translation 10 units down. 7. (−5, 3), (−2, 3), (−2, 6) and (−5, 6); the side length is still 3. 8. (−3, 8). 9. (x, y) → (x − 3, y − 3); B'(2, 0) and C'(2, 4). 10. First (4, −1), then (−4, −1); the rule is (x, y) → (−x, −y). (Next lesson shows that this is a half turn around the origin.)
+**Answer key:** 1. (8, 1). 2. (−7, −3). 3. (7, 2): across the x-axis, only the second number changes sign. 4. (6, −3): across the y-axis, only the first number does. 5. (x, y) → (x − 8, y + 1). 6. A translation 10 units down. 7. (−5, 3), (−2, 3), (−2, 6) and (−5, 6); the side length is still 3. 8. (−3, 8). 9. (x, y) → (x − 3, y − 3); B'(2, 0) and C'(2, 4). 10. First (4, −1), then (−4, −1); the rule is (x, y) → (−x, −y). (Next lesson shows that this is a half turn around the origin.)
 
 The app game (about 10 minutes) asks for images and rules, like the table did. Keep the table nearby: for a tricky screen, your child adds a row and looks down the columns.
 

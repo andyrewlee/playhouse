@@ -6,7 +6,7 @@ Your child will use rational numbers to pin down irrational square roots. First 
 
 ## Why it matters
 
-An irrational number's decimal never ends, so in real life we always work with a rational approximation, and the skill is knowing how good that approximation is. Estimating square roots makes sense of calculator answers, catches mistakes (√200 can't be 100), and is needed all through the Pythagorean theorem unit later this year, where many side lengths are square roots. The squeeze is also a real algorithm, the same idea computers use: guess, check by squaring, and narrow the gap.
+An irrational number's decimal never ends, so in real life we always work with a rational approximation, and the skill is knowing how good that approximation is. Estimating square roots makes sense of calculator answers, catches mistakes (√200 can't be 100), and is needed all through the Pythagorean theorem unit later this year, where many side lengths are square roots. The squeeze is also a real algorithm (a list of steps that always works), the same idea computers use: guess, check by squaring, and narrow the gap.
 
 ## Prep
 

@@ -112,7 +112,7 @@ Print the page, or copy these onto paper. Your child gives every answer in scien
 9. Mateus reads that one grain of sand weighs about 0.0006 grams. How many grams do 7 × 10⁹ grains weigh?
 10. Sunlight travels about 1.5 × 10¹¹ meters to Earth at about 3 × 10⁸ meters per second. How many seconds does it take? About how many minutes?
 
-**Answer key:** 1. 5.2 × 10⁴. 2. 3.08 × 10⁻³ meters. 3. 710,000. 4. 0.000406. 5. 8 × 10⁸. 6. 30 × 10⁵ = 3 × 10⁶. 7. 3 × 10⁸. 8. 0.3 × 10⁻⁸ = 3 × 10⁻⁹. 9. (6 × 10⁻⁴)(7 × 10⁹) = 42 × 10⁵ = 4.2 × 10⁶ grams (about 4,200 kilograms). 10. 5 × 10² = 500 seconds, a bit more than 8 minutes (8 minutes 20 seconds).
+**Answer key:** 1. 5.2 × 10⁴. 2. 3.08 × 10⁻³ meters. 3. 710,000. 4. 0.000406. 5. 8 × 10⁸ (2 × 4 = 8, and 3 + 5 = 8). 6. 30 × 10⁵ = 3 × 10⁶. 7. 3 × 10⁸ (9.6 ÷ 3.2 = 3, and 12 − 4 = 8). 8. 0.3 × 10⁻⁸ = 3 × 10⁻⁹ (1.2 ÷ 4 = 0.3, and −5 − 3 = −8). 9. (6 × 10⁻⁴)(7 × 10⁹) = 42 × 10⁵ = 4.2 × 10⁶ grams (about 4,200 kilograms). 10. 5 × 10² = 500 seconds, a bit more than 8 minutes (8 minutes 20 seconds).
 
 The app game for this lesson multiplies and divides in scientific notation (about 9 minutes). Keep the two colored pencils out, so your child can color the front numbers and the powers of 10 on paper first.
 

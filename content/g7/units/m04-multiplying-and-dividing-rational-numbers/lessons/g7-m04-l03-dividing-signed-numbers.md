@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Your child will learn to divide positive and negative numbers by thinking of division as undoing multiplication: −24 ÷ 6 = −4 because 6 × (−4) = −24. They will see that the sign rules for division are the same as for multiplication, explain why dividing by 0 has no answer, and learn that every quotient of two integers (with a divisor that is not 0) is a rational number, such as −7 ÷ 2 = −7/2 = −3.5. They will also learn that −(3/4), (−3)/4 and 3/(−4) all name the same number, and use division for rates, shared debts and depths.
+Your child will learn to divide positive and negative numbers by thinking of division as undoing multiplication: −24 ÷ 6 = −4 because 6 × (−4) = −24. They will see that the sign rules for division are the same as for multiplication, explain why dividing by 0 has no answer, and learn that every quotient of two integers (with a divisor, the number you divide by, that is not 0) is a rational number, such as −7 ÷ 2 = −7/2 = −3.5. They will also learn that −(3/4), (−3)/4 and 3/(−4) all name the same number, and use division for rates, shared debts and depths.
 
 ## Why it matters
 

@@ -6,7 +6,7 @@ Your child will write an equation of the form y = kx for a proportional relation
 
 ## Why it matters
 
-A table only lists a few pairs and a graph is only as exact as its drawing, but an equation holds every pair at once: t = 1.25n gives the cost of 7 pens, 70 pens or 7,000 pens. In Grade 6 your child wrote equations from tables of two variables; now every proportional relationship gets the same short form, y = kx, with the constant from the last lesson as k. Equations like these drive the rest of Grade 7: percent problems (tax is 0.08 times the price), scale drawings and the equations unit. In Grade 8 your child will meet y = mx + b, the equations that add a starting amount, and will already know why those are not proportional.
+A table only lists a few pairs and a graph is only as exact as its drawing, but an equation holds every pair at once: t = 1.25n gives the cost of 7 pens, 70 pens or 7,000 pens. In Grade 6 your child wrote equations from tables of two variables (amounts that can change); now every proportional relationship gets the same short form, y = kx, with the constant from the last lesson as k. Equations like these drive the rest of Grade 7: percent problems (tax is 0.08 times the price), scale drawings and the equations unit. In Grade 8 your child will meet y = mx + b, the equations that add a starting amount, and will already know why those are not proportional.
 
 ## Prep
 
@@ -91,7 +91,7 @@ For every equation, your child writes what each letter stands for, then checks t
 9. Gas costs $3.40 a gallon. Write an equation for the cost c of g gallons, and find the cost of 12 gallons.
 10. Write a second equation for d = 12h that gives the hours h from the distance d.
 
-**Answer key:** 1. c = 9t. 2. y = 3.5x. 3. y = 2.5x. 4. w = 45m; 270 words. 5. 42 miles. 6. 4.5 hours (54 ÷ 12). 7. 4.5 cups of flour; 4 cups of milk (6 ÷ 1.5). 8. y = 6x and y = x/3. 9. c = 3.4g; $40.80. 10. h = d ÷ 12, or h = (1/12)d.
+**Answer key:** 1. c = 9t. 2. y = 3.5x (7 ÷ 2 = 3.5). 3. y = 2.5x (10 ÷ 4 = 2.5). 4. w = 45m; 270 words (45 × 6). 5. 42 miles (12 × 3.5). 6. 4.5 hours (54 ÷ 12). 7. 4.5 cups of flour; 4 cups of milk (6 ÷ 1.5). 8. y = 6x and y = x/3. 9. c = 3.4g; $40.80 (3.4 × 12). 10. h = d ÷ 12, or h = (1/12)d.
 
 The app game (about 8 minutes) asks your child to pick and use equations. Keep the shop's price tags in view and ask "Which of our tags is this most like?" when a screen is tricky.
 

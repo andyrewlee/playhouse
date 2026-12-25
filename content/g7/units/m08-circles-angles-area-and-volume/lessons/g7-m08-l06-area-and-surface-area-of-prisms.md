@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Your child will find the area of composite shapes, then the surface area of right prisms with rectangle, triangle, trapezoid and other polygon bases. They will discover the shortcut surface area = 2 × base area + perimeter of the base × height of the prism, explain it from the net, and solve real problems such as open boxes, tents and painting a shed.
+Your child will find the area of composite shapes (shapes made of simpler ones), then the surface area of right prisms with rectangle, triangle, trapezoid and other polygon (straight-sided) bases. They will discover the shortcut surface area = 2 × base area + perimeter of the base × height of the prism, explain it from the net, and solve real problems such as open boxes, tents and painting a shed.
 
 ## Why it matters
 

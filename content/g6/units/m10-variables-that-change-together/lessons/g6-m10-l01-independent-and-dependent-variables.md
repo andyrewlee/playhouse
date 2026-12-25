@@ -6,7 +6,7 @@ Your child will find two quantities that change together and decide which one de
 
 ## Why it matters
 
-Until now a letter stood for one unknown number, like x in x + 7 = 12. Here a letter is a quantity that can take many values and moves when another quantity moves. Every science experiment has something you change on purpose (the independent variable) and something you measure (the dependent variable), and every spreadsheet formula works the same way. Telling the two apart opens the tables, equations and graphs in the rest of this unit, and functions in Grade 8.
+Until now a letter stood for one unknown number, like x in x + 7 = 12. Here a letter is a quantity that can take many values and moves when another quantity moves. Every science experiment has something you change on purpose (the independent variable) and something you measure (the dependent variable), and every spreadsheet formula works the same way. Telling the two apart opens the tables, equations and graphs in the rest of this unit, and functions (rules that give exactly one output for each input) in Grade 8.
 
 ## Prep
 

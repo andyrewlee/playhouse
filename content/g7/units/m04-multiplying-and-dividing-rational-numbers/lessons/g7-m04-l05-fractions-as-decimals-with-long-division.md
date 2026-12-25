@@ -118,7 +118,7 @@ The app's game for this lesson (about 9 minutes) asks for divisions like the one
 
 ## If your child is ready for more
 
-- Ask "Look at the fractions that ended: 1/8, 7/20, 9/16, 3/40. Factor each denominator into primes. What do you notice?" (Only 2s and 5s. A fraction in lowest terms ends exactly when its denominator has no prime factors other than 2 and 5.)
+- Ask "Look at the fractions that ended: 1/8, 7/20, 9/16, 3/40. Factor each denominator into primes. What do you notice?" (Only 2s and 5s. A fraction in lowest terms, simplified as far as it goes, ends exactly when its denominator has no prime factors other than 2 and 5.)
 - Ask "1/7 = 0.142857.... Without dividing, what is 2/7? 3/7?" (The same six digits, starting in a different place: 0.285714... and 0.428571....)
 - Ask "Find a fraction equal to 0.999.... What does that tell you?" (3 × 1/3 = 3 × 0.333... = 0.999..., which equals 1.)
 

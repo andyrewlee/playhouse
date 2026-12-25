@@ -91,7 +91,7 @@ Your child expands each expression on the printed page, drawing arrows from the 
 9. Chen starts a phone game with 4 coins, then plays 3 levels. Each level earns 2x coins but costs 1 coin to enter. Simplify 4 + 3(2x − 1).
 10. −6(0.5x + 2) + 4x
 
-**Answer key:** 1. 3x + 15. 2. 12y − 6. 3. −2a − 8. 4. −15 + 5n (or 5n − 15): −5 times 3 is negative, and −5 times −n is positive. 5. −4k + 9. 6. 3x + 4. 7. 4m − 3. 8. 4p − 6. 9. 6x + 1 (4 + 6x − 3). 10. x − 12 (−3x − 12 + 4x).
+**Answer key:** 1. 3x + 15. 2. 12y − 6. 3. −2a − 8. 4. −15 + 5n (or 5n − 15): −5 times 3 is negative, and −5 times −n is positive. 5. −4k + 9 (the minus sign flips both signs inside). 6. 3x + 4. 7. 4m − 3. 8. 4p − 6 (2/5 of 10p is 4p, and 2/5 of 15 is 6). 9. 6x + 1 (4 + 6x − 3). 10. x − 12 (−3x − 12 + 4x).
 
 The lessons app game (about 9 minutes) asks for the same sign decisions as Step 2. Before each tap, have your child say the sign of each product out loud.
 
@@ -145,7 +145,7 @@ Think of k as how many packets and ax + b as what is clipped in one packet. Toge
 
 **You need:** 8 factor cards (−4, −3, −2, −1, −1/2, 1/2, 2, 3), 8 inside cards ((x + 4), (2x − 6), (x − 5), (3x + 2), (4 − x), (6x − 10), (−x − 3), (8x + 2)), paper, a pencil
 
-Shuffle each pile. Lay 3 inside cards face up. On your turn, flip a factor card, choose one of the 3 face-up inside cards, and expand the product out loud. You score its constant term: −2(x − 5) = −2x + 10 scores 10, but 3(x − 5) scores −15. The other player checks; a wrong expansion scores 0. Put a new inside card face up to replace the one you took. The choice is everything: a negative factor wants an inside card with a negative constant. After 5 turns each, the higher total wins.
+Shuffle each pile. Lay 3 inside cards face up. On your turn, flip a factor card, choose one of the 3 face-up inside cards, and expand the product out loud. You score its constant term (the number with no letter): −2(x − 5) = −2x + 10 scores 10, but 3(x − 5) scores −15. The other player checks; a wrong expansion scores 0. Put a new inside card face up to replace the one you took. The choice is everything: a negative factor wants an inside card with a negative constant. After 5 turns each, the higher total wins.
 
 ### Sign Detectives (8 min)
 

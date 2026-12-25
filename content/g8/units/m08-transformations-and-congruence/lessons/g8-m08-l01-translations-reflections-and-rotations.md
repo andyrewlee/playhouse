@@ -17,7 +17,7 @@ About 15 minutes.
 - On Room A's bottom wall, draw the door: a segment HD 3 cm long, with H the hinge.
 - From card or a cereal box, cut a "bed" 4 cm by 2 cm.
 - Cut tracing paper (or baking parchment) into about 8 squares, 15 cm across.
-- Have a ruler, a protractor, a pushpin with a piece of cardboard under the floor plan, colored pencils, index cards and a marker.
+- Have a ruler, a protractor (the half-circle tool that measures angles), a pushpin with a piece of cardboard under the floor plan, colored pencils, index cards and a marker.
 
 ## Questions to ask
 

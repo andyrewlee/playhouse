@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Your child will work out what a zero exponent and a negative exponent must mean, in two ways that agree: a pattern in which each step down divides by the base, and the dividing rule from the last lesson. They will learn that 5⁰ = 1 and 2⁻³ = 1/2³ = 1/8 (a small positive number, not a negative one), and use all the properties of integer exponents to write equivalent expressions, such as 3² × 3⁻⁵ = 3⁻³ = 1/27.
+Your child will work out what a zero exponent and a negative exponent must mean, in two ways that agree: a pattern in which each step down divides by the base, and the dividing rule from the last lesson. They will learn that 5⁰ = 1 and 2⁻³ = 1/2³ = 1/8 (a small positive number, not a negative one), and use all the properties of integer exponents to write equivalent expressions (different ways to write the same value), such as 3² × 3⁻⁵ = 3⁻³ = 1/27.
 
 ## Why it matters
 

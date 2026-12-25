@@ -96,7 +96,7 @@ Your child works the printed page. Before each one they say whether the answer w
 9. A ribbon 10.5 meters long is cut into 7 equal pieces. Write and solve an equation for the length of each piece.
 10. Zara says 4x = 2 has no answer because 2 is smaller than 4. Is Zara right? Explain.
 
-**Answer key:** 1. 9. 2. 8.4. 3. 24 bottles (12 ÷ 0.5 = 24). 4. 6 walks. 5. 20 (each fifth is 4). 6. 20. 7. 1/8 of the pan (3/4 ÷ 6 = 3/24 = 1/8). 8. 5/6 (5/8 × 4/3 = 20/24). 9. 7r = 10.5, r = 1.5 meters. 10. No. x = 1/2, because 4 × 1/2 = 2. When the right side is smaller than the number multiplying x, the answer is less than 1.
+**Answer key:** 1. 9 (72 ÷ 8). 2. 8.4 (42 ÷ 5). 3. 24 bottles (12 ÷ 0.5 = 24). 4. 6 walks (9 ÷ 1.5). 5. 20 (2 fifths are 8, so each fifth is 4, and 5 × 4 = 20). 6. 20 (3 fifths are 12, so each fifth is 4). 7. 1/8 of the pan (3/4 ÷ 6 = 3/24 = 1/8). 8. 5/6 (5/8 × 4/3 = 20/24). 9. 7r = 10.5, r = 10.5 ÷ 7 = 1.5 meters. 10. No. x = 1/2, because 4 × 1/2 = 2. When the right side is smaller than the number multiplying x, the answer is less than 1.
 
 The app's game (about 8 minutes) asks the same "more or less?" question before each equation. Have your child say their prediction out loud before tapping.
 

@@ -113,7 +113,7 @@ In the app's game (about 10 minutes), have your child say "add" or "subtract" ou
 ## If your child is ready for more
 
 - Ask "A 65 inch TV is 65 inches on the diagonal, and its width and height are in the ratio 16 to 9. About how wide and tall is it?" ((16k)² + (9k)² = 65², so 337k² = 4,225 and k is about 3.54: about 56.7 by 31.9 inches.)
-- Ask "An equilateral triangle has sides of 2. How tall is it, exactly?" (4 − 1 = 3, so √3, about 1.7.) Then "with sides of 10?" (√75, about 8.7.)
+- Ask "An equilateral triangle (all sides equal) has sides of 2. How tall is it, exactly?" (The height splits the base into 1 and 1: 4 − 1 = 3, so √3, about 1.7.) Then "with sides of 10?" (√75, about 8.7.)
 - Ask your child to find every right triangle with whole-number sides and a hypotenuse of 25. (7, 24, 25 and 15, 20, 25.)
 
 ## Computer science twist

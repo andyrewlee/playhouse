@@ -6,7 +6,7 @@ Your child will write repeated multiplication with an exponent (3 × 3 × 3 × 3
 
 ## Why it matters
 
-In grade 5 your child wrote powers of ten with exponents (10³ = 1,000). Now any number can be the base. Exponents are a short way to write a long multiplication, and they show up everywhere from here on: square and cubic units, the order of operations in the next lesson, formulas like V = s³ later in this unit, scientific notation in grade 8, and the way computers count in powers of 2. The most common mistake in middle school algebra is reading 3⁴ as 3 × 4, so today a sheet of paper settles that question for good.
+In grade 5 your child wrote powers of ten with exponents (10³ = 1,000). Now any number can be the base. Exponents are a short way to write a long multiplication, and they show up everywhere from here on: square and cubic units, the order of operations in the next lesson, formulas like V = s³ later in this unit, scientific notation (writing 45,000 as 4.5 × 10⁴) in grade 8, and the way computers count in powers of 2. The most common mistake in middle school algebra is reading 3⁴ as 3 × 4, so today a sheet of paper settles that question for good.
 
 ## Prep
 

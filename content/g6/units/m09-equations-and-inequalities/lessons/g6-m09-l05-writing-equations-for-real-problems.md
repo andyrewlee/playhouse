@@ -98,7 +98,7 @@ Your child works the printed page. For each story, they write "Let ___ be...", a
 9. 4 friends split a bill equally, and each pays $13.25. Write an equation using a fraction, and find the bill.
 10. Write and solve your own story for 2.5x = 10.
 
-**Answer key:** 1. s + 19 = 47, s = 28 shells. 2. 6b = 4.5, b = 0.75 kilogram. 3. 2.75r = 22, r = 8 rides. 4. d + 1.6 = 5.5, d = 3.9 kilometers. 5. (3/5)c = 18, c = 30 students. 6. (3/4)b = 4 1/2, b = 6 batches. 7. p + 5 1/2 = 8 1/4, p = 2 3/4 feet. 8. t + 7.5 = 64, t = 56.5 degrees. 9. (1/4)b = 13.25, b = $53. 10. Any matching story, such as "Apples are $2.50 a pound and I spent $10. How many pounds?" x = 4.
+**Answer key:** 1. s + 19 = 47, s = 47 - 19 = 28 shells. 2. 6b = 4.5, b = 4.5 ÷ 6 = 0.75 kilogram. 3. 2.75r = 22, r = 22 ÷ 2.75 = 8 rides. 4. d + 1.6 = 5.5, d = 5.5 - 1.6 = 3.9 kilometers. 5. (3/5)c = 18, c = 30 students (3 fifths are 18, so each fifth is 6, and 5 × 6 = 30). 6. (3/4)b = 4 1/2, b = 9/2 × 4/3 = 36/6 = 6 batches. 7. p + 5 1/2 = 8 1/4, p = 2 3/4 feet (8 1/4 is 7 5/4, and 7 5/4 - 5 2/4 = 2 3/4). 8. t + 7.5 = 64, t = 64 - 7.5 = 56.5 degrees. 9. (1/4)b = 13.25, b = 4 × 13.25 = $53. 10. Any matching story, such as "Apples are $2.50 a pound and I spent $10. How many pounds?" x = 4.
 
 In the app's game (about 9 minutes), your child chooses the equation that fits each story. Ask "parts or equal groups?" out loud before each tap, as with the receipt.
 

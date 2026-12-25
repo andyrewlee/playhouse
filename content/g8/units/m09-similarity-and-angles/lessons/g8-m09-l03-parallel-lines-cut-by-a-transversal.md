@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Your child will learn what happens to the eight angles made when a line, called a transversal, cuts across two parallel lines. They will argue that corresponding angles are equal by sliding one crossing onto the other along the transversal, then use vertical and supplementary angles to show that alternate interior angles are equal and that same-side interior angles add to 180 degrees. They will find all eight angles from one, solve angle equations, and explain why none of this works when the lines aren't parallel.
+Your child will learn what happens to the eight angles made when a line, called a transversal, cuts across two parallel lines. They will argue that corresponding angles are equal by sliding one crossing onto the other along the transversal, then use vertical angles (across from each other where two lines cross) and supplementary angles (two that make a straight line) to show that alternate interior angles are equal and that same-side interior angles add to 180 degrees. They will find all eight angles from one, solve angle equations, and explain why none of this works when the lines aren't parallel.
 
 ## Why it matters
 
@@ -111,7 +111,7 @@ The app's game (about 9 minutes) gives one angle and asks for the others, then a
 
 ## If your child is ready for more
 
-- Ask "If a transversal makes equal corresponding angles with two lines, must the lines be parallel?" (Yes. Builders use this converse to check boards.)
+- Ask "If a transversal makes equal corresponding angles with two lines, must the lines be parallel?" (Yes. Builders use this converse, the rule read backward, to check boards.)
 - Draw two parallel lines with a bent path from one to the other, making 30° at the top line and 45° at the bottom, same side. Ask "What is the angle at the bend?" (75°: draw a third parallel line through the bend and use alternate interior angles twice.)
 - Add a third parallel tape strip on the floor. Ask "How many angles now, and how many sizes?" (12 angles, still 2 sizes.)
 

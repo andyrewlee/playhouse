@@ -6,14 +6,14 @@ Your child will check by experiment that translations, reflections and rotations
 
 ## Why it matters
 
-Last lesson your child found that rigid motions keep every length. But lengths are only part of a shape: a square and a rhombus can have the same four sides and still look different, because their angles differ. Today finishes the list of what a rigid motion keeps. Lengths, angles and parallel lines together are why a moved figure is exactly the same shape as the original, which is what congruence will mean later in this unit. Next unit, your child uses today's facts to prove why a triangle's angles add to 180°.
+Last lesson your child found that rigid motions keep every length. But lengths are only part of a shape: a square and a rhombus (a square pushed over to one side) can have the same four sides and still look different, because their angles differ. Today finishes the list of what a rigid motion keeps. Lengths, angles and parallel lines together are why a moved figure is exactly the same shape as the original, which is what congruence will mean later in this unit. Next unit, your child uses today's facts to prove why a triangle's angles add to 180°.
 
 ## Prep
 
 About 10 minutes.
 
 - Tape two pencils together at their eraser ends so they open like scissors. This is the "pencil angle".
-- On plain paper, draw angle ABC of 50° with the protractor, each ray about 6 cm long, B at the vertex. Open the pencil angle to lie exactly along it.
+- On plain paper, draw angle ABC of 50° with the protractor, each ray about 6 cm long, B at the vertex (the corner). Open the pencil angle to lie exactly along it.
 - On a second sheet, run a pencil along both edges of a ruler to draw two parallel lines. Draw a third line crossing both at 60° to the top line (measure it). Mark a dot O between the parallel lines, off to one side.
 - Cut 6 tracing paper squares. Have a protractor, a pushpin with cardboard under the paper, colored pencils, index cards and a marker.
 

@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Your child will find the area of any triangle. A right triangle is half of a rectangle, cut along the diagonal. Any other triangle is half of a parallelogram, because two copies of it fit together into one. So the area of a triangle is 1/2 × base × height. Your child will find the height of every kind of triangle, including an obtuse triangle whose height falls outside it, and will argue why the one half belongs in the formula.
+Your child will find the area of any triangle. A right triangle is half of a rectangle, cut along the diagonal. Any other triangle is half of a parallelogram, because two copies of it fit together into one. So the area of a triangle is 1/2 × base × height. Your child will find the height of every kind of triangle, including an obtuse triangle (one angle is wider than a square corner) whose height falls outside it, and will argue why the one half belongs in the formula.
 
 ## Why it matters
 
@@ -14,7 +14,7 @@ About 10 minutes.
 
 - On grid paper, draw a right triangle with legs of 8 squares and 6 squares. Leave the rest of the rectangle around it blank for now.
 - Cut a sheet of plain paper into a rectangle about 8 inches by 6 inches (trim a letter-size sheet), for cutting in half.
-- On plain paper, draw an acute triangle with a base of 10 cm and a height of 7 cm (put the top corner above a point 3 cm from the left end of the base). Stack two sheets and cut, so you have two copies.
+- On plain paper, draw an acute triangle (every angle is smaller than a square corner) with a base of 10 cm and a height of 7 cm (put the top corner above a point 3 cm from the left end of the base). Stack two sheets and cut, so you have two copies.
 - Do the same for an obtuse triangle: a base of 6 cm, with the top corner 5 cm above the base line but 3 cm past the right end of the base.
 - An index card for square corners, a ruler, scissors, colored pencils, a pencil.
 
@@ -129,7 +129,7 @@ You play a program that secretly multiplies the base by the shorter of the other
 ## Common mistakes and fixes
 
 - **Leaving out the one half.** The child multiplies base by height because that is what worked for parallelograms yesterday. Have them draw the rectangle or parallelogram around the triangle and shade the part that is not the triangle.
-- **Using a slanted side as the height.** In a right triangle drawn tipped over, the hypotenuse looks like "the tall side." Stand the card on the base and ask "Does this side meet the base at a square corner?" For a right triangle, the two legs are a base and its height.
+- **Using a slanted side as the height.** In a right triangle drawn tipped over, the hypotenuse (the long side, across from the square corner) looks like "the tall side." Stand the card on the base and ask "Does this side meet the base at a square corner?" For a right triangle, the two legs are a base and its height.
 - **Deciding an obtuse triangle has no height.** The top corner isn't above the base, so the child can't see where to measure. Extend the base with a dotted line and slide the card along it to the top corner.
 - **Halving twice when working backward.** For a missing side, the child divides the area by the known side and then halves again. Say "Double the triangle first to get the parallelogram, then divide."
 

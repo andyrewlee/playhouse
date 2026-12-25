@@ -6,7 +6,7 @@ Your child will use the distributive property, a × (b + c) = a × b + a × c, t
 
 ## Why it matters
 
-Your child has used this idea since grade 3, when they split 7 × 8 into 7 × 5 + 7 × 3, and again in grade 5 with partial products in the standard algorithm. Now it gets its name and becomes a tool they can use on purpose: for fast mental math, for checking work, and, run backward, for factoring a sum, which is the last lesson of this unit. In algebra later this year, the same property turns 3 × (x + 4) into 3x + 12 and back again, so a clear picture of it now pays off for years.
+Your child has used this idea since grade 3, when they split 7 × 8 into 7 × 5 + 7 × 3, and again in grade 5 with partial products (multiplying by the ones and the tens separately, then adding) in the standard algorithm, the usual stacked way. Now it gets its name and becomes a tool they can use on purpose: for fast mental math, for checking work, and, run backward, for factoring a sum, which is the last lesson of this unit. In algebra later this year, the same property turns 3 × (x + 4) into 3x + 12 and back again, so a clear picture of it now pays off for years.
 
 ## Prep
 

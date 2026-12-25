@@ -79,7 +79,7 @@ About 5 minutes.
 
 ## Day 2: Practice
 
-Your child works the printed page: for each problem they show the sample space (a list, a table or a tree), circle the outcomes in the event and write the fraction in simplest form. They fill in the printed two-cube table once and use it for problems 5, 6 and 7.
+Your child works the printed page: for each problem they show the sample space (a list, a table or a tree), circle the outcomes in the event and write the fraction in simplest form (3/6 becomes 1/2). They fill in the printed two-cube table once and use it for problems 5, 6 and 7.
 
 1. You flip two coins. What is the probability of two heads?
 2. Ravi and Ama each flip a coin. What is the probability that one gets heads and the other gets tails?

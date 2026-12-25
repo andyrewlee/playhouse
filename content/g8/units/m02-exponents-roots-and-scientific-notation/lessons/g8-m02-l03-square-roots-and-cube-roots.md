@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Your child will undo squaring and cubing. They will solve equations such as x² = 196 (x = 14 or x = −14) and x³ = 343 (x = 7), write the solutions with the symbols √ and ∛, and find the roots of perfect squares up to 225, perfect cubes up to 1,000, and fractions and decimals made from them, such as √(25/49) = 5/7 and ∛0.001 = 0.1. They will also squeeze √2 between decimals and explain why no fraction can ever equal it, which is what it means for √2 to be irrational.
+Your child will undo squaring and cubing. They will solve equations such as x² = 196 (x = 14 or x = −14) and x³ = 343 (x = 7), write the solutions with the symbols √ and ∛, and find the roots of perfect squares up to 225 (15 × 15), perfect cubes up to 1,000 (10 × 10 × 10), and fractions and decimals made from them, such as √(25/49) = 5/7 and ∛0.001 = 0.1. They will also squeeze √2 between decimals and explain why no fraction can ever equal it, which is what it means for √2 to be irrational.
 
 ## Why it matters
 

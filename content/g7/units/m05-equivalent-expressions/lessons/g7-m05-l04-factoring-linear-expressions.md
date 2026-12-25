@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Your child will factor linear expressions by running the distributive property backward. They will pull out the greatest common factor (12x + 18 = 6(2x + 3)), a negative factor (−4x − 8 = −4(x + 2)) and a fraction or decimal factor ((1/2)x + 3 = (1/2)(x + 6) and 0.3n − 1.2 = 0.3(n − 4)), and check every answer by expanding it again. They will also read what a factored form says in a real situation: a square with a perimeter of 4x + 12 has sides of x + 3.
+Your child will factor linear expressions by running the distributive property backward. They will pull out the greatest common factor, the biggest number that divides every term (12x + 18 = 6(2x + 3)), a negative factor (−4x − 8 = −4(x + 2)) and a fraction or decimal factor ((1/2)x + 3 = (1/2)(x + 6) and 0.3n − 1.2 = 0.3(n − 4)), and check every answer by expanding it again. They will also read what a factored form says in a real situation: a square with a perimeter of 4x + 12 has sides of x + 3.
 
 ## Why it matters
 

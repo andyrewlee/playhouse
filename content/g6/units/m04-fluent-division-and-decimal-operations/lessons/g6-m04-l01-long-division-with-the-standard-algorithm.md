@@ -6,7 +6,7 @@ Your child will divide multi-digit numbers by a one-digit divisor with the stand
 
 ## Why it matters
 
-In grade 5 your child divided with partial quotients and area models, which show why division works but take many steps. Grade 6 asks for fluency: a fast, reliable written method that works for any numbers. Long division is that method, and it is the same partial quotients idea written more compactly: each digit of the quotient is one partial quotient (1 thousand, 3 hundreds, 1 ten, 4 ones). Your child needs it in the next lesson for two-digit divisors, and later in this unit for dividing decimals, where the exact same steps carry on past the decimal point. It also returns in grade 7, when your child turns fractions into decimals by long division.
+In grade 5 your child divided with partial quotients (taking out easy chunks and adding them up) and area models (a rectangle cut into easier parts), which show why division works but take many steps. Grade 6 asks for fluency: a fast, reliable written method that works for any numbers. Long division is that method, and it is the same partial quotients idea written more compactly: each digit of the quotient is one partial quotient (1 thousand, 3 hundreds, 1 ten, 4 ones). Your child needs it in the next lesson for two-digit divisors, and later in this unit for dividing decimals, where the exact same steps carry on past the decimal point. It also returns in grade 7, when your child turns fractions into decimals by long division.
 
 ## Prep
 

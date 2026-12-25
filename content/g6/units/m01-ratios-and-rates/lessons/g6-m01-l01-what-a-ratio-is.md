@@ -6,7 +6,7 @@ Your child will learn that a ratio compares two quantities and describe one thre
 
 ## Why it matters
 
-Ratios are the big new idea of Grade 6, and they run through middle school: unit rates in this unit, percents in the next, proportional relationships in Grade 7 and slope in Grade 8. A ratio says how two amounts go together, so you can make more of a mix (a recipe, a paint color, a team) and keep it the same.
+Ratios are the big new idea of Grade 6, and they run through middle school: unit rates in this unit, percents in the next, proportional relationships (two amounts that always keep the same ratio) in Grade 7 and slope (how steep a line is) in Grade 8. A ratio says how two amounts go together, so you can make more of a mix (a recipe, a paint color, a team) and keep it the same.
 
 ## Prep
 

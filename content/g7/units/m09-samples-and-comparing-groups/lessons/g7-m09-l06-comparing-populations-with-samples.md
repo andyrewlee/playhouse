@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Your child will use random samples from two populations to compare them: choose measures that fit the data (medians and IQRs for skewed data, means and MADs for roughly symmetric data), compare the centers against the spread, and write a careful conclusion about the populations, such as "words in this grade 7 book tend to be longer than words in this grade 4 book, though many words in both are short." They will explain why a small gap is not evidence of a difference, and why repeated samples that agree make a conclusion stronger.
+Your child will use random samples from two populations to compare them: choose measures that fit the data (medians and IQRs for skewed data, which has a long tail on one side; means and MADs for roughly symmetric data, whose two halves nearly match), compare the centers against the spread, and write a careful conclusion about the populations, such as "words in this grade 7 book tend to be longer than words in this grade 4 book, though many words in both are short." They will explain why a small gap is not evidence of a difference, and why repeated samples that agree make a conclusion stronger.
 
 ## Why it matters
 
@@ -53,7 +53,7 @@ About 15 minutes.
 
 **Your child:** "Medians and IQRs, because a few long words would pull the mean up."
 
-**Do:** Your child finds both five-number summaries and draws both box plots above the 0 to 13 line, one per color.
+**Do:** Your child finds both five-number summaries (the least value, Q1, the median, Q3 and the greatest value) and draws both box plots above the 0 to 13 line, one per color. For each one, the box goes from Q1 to Q3 with a line across it at the median, and a thin line on each side reaches out to the least and the greatest value.
 
 **Your child:** "Grade 7: 2, 4, 6, 8, 12. Grade 4: 2, 3, 4, 6, 8. Medians 2 apart, IQRs 4 and 3, boxes overlapping from 4 to 6."
 

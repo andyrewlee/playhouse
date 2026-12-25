@@ -6,7 +6,7 @@ Your child will decide whether two quantities are in a proportional relationship
 
 ## Why it matters
 
-In Grade 6 your child built tables of equivalent ratios and saw that their graphs are straight lines through (0, 0). Grade 7 turns that around: given any table, graph or story, is it proportional at all? Many relationships look proportional and are not, such as a phone plan with a monthly fee or a taxi with a starting charge. Knowing the difference keeps your child from using a unit rate where it doesn't belong, and it sets up the rest of the unit: only proportional relationships have a constant of proportionality and an equation of the form y = kx. In Grade 8 the straight lines that miss (0, 0) get their own study as linear functions.
+In Grade 6 your child built tables of equivalent ratios (such as 2:3 and 4:6) and saw that their graphs are straight lines through (0, 0). Grade 7 turns that around: given any table, graph or story, is it proportional at all? Many relationships look proportional and are not, such as a phone plan with a monthly fee or a taxi with a starting charge. Knowing the difference keeps your child from using a unit rate where it doesn't belong, and it sets up the rest of the unit: only proportional relationships have a constant of proportionality and an equation of the form y = kx. In Grade 8 the straight lines that miss (0, 0) get their own study as linear functions.
 
 ## Prep
 

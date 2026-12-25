@@ -6,7 +6,7 @@ Your child will learn that every ratio a:b (with b not 0) has a unit rate a/b: h
 
 ## Why it matters
 
-The unit rate is the most useful number a ratio has. Once you know the amount for 1, you can find the amount for any number: that is how unit prices, speeds, pay per hour and recipe scaling work. It is Grade 5's "a fraction is a division" put to work (3/4 is 3 ÷ 4), and it becomes the constant of proportionality in Grade 7 and the slope of a line in Grade 8.
+The unit rate is the most useful number a ratio has. Once you know the amount for 1, you can find the amount for any number: that is how unit prices, speeds, pay per hour and recipe scaling work. It is Grade 5's "a fraction is a division" put to work (3/4 is 3 ÷ 4), and it becomes the constant of proportionality (the one number you always multiply by) in Grade 7 and the slope, or steepness, of a line in Grade 8.
 
 ## Prep
 

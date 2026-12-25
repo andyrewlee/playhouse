@@ -6,7 +6,7 @@ Your child will draw shapes that fit given conditions, freehand and exactly with
 
 ## Why it matters
 
-Bridges, roof trusses, cranes and bicycle frames are built from triangles because a triangle with fixed sides can't change shape, while a square frame can be pushed flat. That rigidity is what your child discovers today: three side lengths fix one triangle. Knowing which lengths can't work at all is a first taste of proving something impossible. Next lesson adds angles and sorts conditions into one triangle, many or none; in Grade 8 these ideas grow into congruent figures.
+Bridges, roof trusses, cranes and bicycle frames are built from triangles because a triangle with fixed sides can't change shape, while a square frame can be pushed flat. That rigidity is what your child discovers today: three side lengths fix one triangle. Knowing which lengths can't work at all is a first taste of proving something impossible. Next lesson adds angles and sorts conditions into one triangle, many or none; in Grade 8 these ideas grow into congruent figures (exact copies of each other).
 
 ## Prep
 
@@ -84,7 +84,7 @@ About 12 minutes.
 
 **Say:** "Sketch, freehand, two different shapes the square frame can make. Do four side lengths fix one quadrilateral?"
 
-**Your child:** Sketches a square and a leaning rhombus. "No. Four 8 cm sides make lots of shapes, but three sides make only one triangle. That's why bridges use triangles."
+**Your child:** Sketches a square and a leaning rhombus (four equal sides). "No. Four 8 cm sides make lots of shapes, but three sides make only one triangle. That's why bridges use triangles."
 
 ## Day 2: Practice
 

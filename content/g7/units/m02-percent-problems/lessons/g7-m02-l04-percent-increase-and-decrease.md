@@ -93,7 +93,7 @@ Your child writes the change and the original amount for each problem before div
 9. From 40 to 100. What is the percent increase?
 10. A town's population fell from 5,000 to 4,600, then rose back to 5,000. What was the percent decrease? What was the percent increase back? Why are they different?
 
-**Answer key:** 1. 25%. 2. 25%. 3. 20%. 4. 25%. 5. 2,760 people. 6. 75% (9 ÷ 12). 7. 20% (13 ÷ 65). 8. 40 members (52 ÷ 1.3). 9. 150% (60 ÷ 40). 10. An 8% decrease (400 ÷ 5,000), then about an 8.7% increase (400 ÷ 4,600 is about 0.087). The change is 400 both times, but the original amount is smaller the second time.
+**Answer key:** 1. 25% (5 ÷ 20). 2. 25% (20 ÷ 80). 3. 20% (10 ÷ 50). 4. 25% (30 ÷ 120). 5. 2,760 people (2,400 × 1.15). 6. 75% (9 ÷ 12). 7. 20% (13 ÷ 65). 8. 40 members (52 ÷ 1.3). 9. 150% (60 ÷ 40). 10. An 8% decrease (400 ÷ 5,000), then about an 8.7% increase (400 ÷ 4,600 is about 0.087). The change is 400 both times, but the original amount is smaller the second time.
 
 In the lessons app (about 9 minutes), your child puts changes in order from the smallest percent increase to the largest, which is the brick-chunk question asked without the bricks.
 

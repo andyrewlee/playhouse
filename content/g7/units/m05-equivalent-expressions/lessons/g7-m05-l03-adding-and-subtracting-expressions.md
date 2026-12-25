@@ -99,7 +99,7 @@ On the printed page, your child writes the line without parentheses before simpl
 9. 5(2t − 1) − (4t + 3)
 10. Phone plan A costs 20 + 0.10m dollars for m minutes. Plan B costs 5 + 0.25m dollars. Write and simplify an expression for how much more plan B costs than plan A.
 
-**Answer key:** 1. 6x − 4. 2. 5y + 3. 3. 4a + 8. 4. −4n + 10. 5. 5p (the constants cancel: 3 − 3 = 0). 6. w − 6.5. 7. (1/2)c + 3. 8. x + 11 (4x + 8 − 3x + 3). 9. 6t − 8 (10t − 5 − 4t − 3). 10. (5 + 0.25m) − (20 + 0.10m) = 0.15m − 15. Plan B costs 15 cents more for each minute but starts 15 dollars lower.
+**Answer key:** 1. 6x − 4 (4x + 2x, and 3 − 7). 2. 5y + 3 (8y + 5 − 3y − 2). 3. 4a + 8 (6a − 1 − 2a + 9). 4. −4n + 10 (n + 4 − 5n + 6). 5. 5p (−2p + 3 + 7p − 3; the constants cancel). 6. w − 6.5 (1.5w − 2 − 0.5w − 4.5). 7. (1/2)c + 3 ((3/4)c + 1 − (1/4)c + 2). 8. x + 11 (4x + 8 − 3x + 3). 9. 6t − 8 (10t − 5 − 4t − 3). 10. (5 + 0.25m) − (20 + 0.10m) = 0.15m − 15. Plan B costs 15 cents more for each minute but starts 15 dollars lower.
 
 In the lessons app game (about 9 minutes), the ordering screen is the written version of Step 3's flip: have your child say what happened between each pair of lines.
 
@@ -152,7 +152,7 @@ Your child turns the tile flipping into a flowchart with at least one question d
 
 **You need:** 8 index cards with expressions (3x + 5, 2x − 4, −x + 6, 5x − 1, 0.5x + 2, 4 − 3x, x − 7, −2x − 3), a die, paper, a pencil
 
-Each round, both players draw two cards. You choose the order: first card minus second, or second minus first. Write the line without parentheses and simplify. Then one player rolls the die, and that number is x for both of you. Evaluate your difference; the bigger value wins the round, but only if the other player agrees your line is right. The choice is the fun part: you have to guess which order will come out bigger before you know x. Shuffle the cards back after each round. First to win 4 rounds wins.
+Each round, both players draw two cards. You choose the order: first card minus second, or second minus first. Write the line without parentheses and simplify. Then one player rolls the die, and that number is x for both of you. Evaluate your difference (put that number in for x and work it out); the bigger value wins the round, but only if the other player agrees your line is right. The choice is the fun part: you have to guess which order will come out bigger before you know x. Shuffle the cards back after each round. First to win 4 rounds wins.
 
 ### How Much More? (8 min)
 

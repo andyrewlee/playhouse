@@ -6,7 +6,7 @@ Your child will write one equation for every percent problem, part = percent × 
 
 ## Why it matters
 
-In grade 6 your child found percents with double number lines, tape diagrams and benchmarks such as 10% and 25%. Those tools still work, but they get slow when the numbers are awkward. One equation handles every case, and it shows something new: the part is proportional to the whole, and the percent (as a decimal) is the constant of proportionality from the unit before this one. Every lesson in this unit, from tax and tips to interest and percent error, is this same equation with a story around it.
+In grade 6 your child found percents with double number lines, tape diagrams (bars cut into equal parts) and benchmarks (easy percents to start from) such as 10% and 25%. Those tools still work, but they get slow when the numbers are awkward. One equation handles every case, and it shows something new: the part is proportional to the whole, and the percent (as a decimal) is the constant of proportionality from the unit before this one. Every lesson in this unit, from tax and tips to interest and percent error, is this same equation with a story around it.
 
 ## Prep
 

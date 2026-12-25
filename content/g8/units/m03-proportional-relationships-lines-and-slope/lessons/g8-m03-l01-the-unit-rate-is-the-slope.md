@@ -6,7 +6,7 @@ Your child will graph a proportional relationship from a table, an equation or a
 
 ## Why it matters
 
-In Grade 7 your child found the constant of proportionality k, the unit rate every pair shares, and saw it at the point (1, k) on a graph. Grade 8 gives that same number a geometric name: the slope, the steepness of the line. Seeing the unit rate as steepness lets your child compare speeds, prices and rates at a glance, and it is the first step toward the equations y = mx and y = mx + b later in this unit, and toward linear functions later this year.
+In Grade 7 your child found the constant of proportionality k, the unit rate every pair shares, and saw it at the point (1, k) on a graph. Grade 8 gives that same number a geometric name: the slope, the steepness of the line. Seeing the unit rate as steepness lets your child compare speeds, prices and rates at a glance, and it is the first step toward the equations y = mx and y = mx + b later in this unit, and toward linear functions (rules whose graphs are straight lines) later this year.
 
 ## Prep
 

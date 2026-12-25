@@ -6,14 +6,14 @@ Your child will learn that a scaled copy multiplies every length of the original
 
 ## Why it matters
 
-Photos printed at two sizes, model airplanes and maps are scaled copies; a photo squeezed to fit a frame is the classic one that isn't. A scaled copy is the Grade 6 idea of equivalent ratios (multiply, never add) drawn as a picture, and the scale factor is a constant of proportionality. Every later lesson in this unit leans on it, and in Grade 8 it returns as dilations and similar figures.
+Photos printed at two sizes, model airplanes and maps are scaled copies; a photo squeezed to fit a frame is the classic one that isn't. A scaled copy is the Grade 6 idea of equivalent ratios (multiply, never add) drawn as a picture, and the scale factor is a constant of proportionality. Every later lesson in this unit leans on it, and in Grade 8 it returns as dilations (enlarging or shrinking from one point) and similar figures (the same shape at any size).
 
 ## Prep
 
 About 10 minutes.
 
 - From a cereal box or card stock, cut four rectangles and write the size on the back of each: 4 cm by 6 cm, 6 cm by 9 cm, 8 cm by 12 cm and 6 cm by 8 cm. Mix them up face down.
-- On plain paper, draw a right triangle with legs of 6 cm and 8 cm (its slanted side is 10 cm). Label it "Triangle A".
+- On plain paper, draw a right triangle with legs (the two sides that make the square corner) of 6 cm and 8 cm (its slanted side is 10 cm). Label it "Triangle A".
 - Have a long ruler or a piece of uncooked spaghetti, a centimeter ruler, a protractor, scissors, grid paper with 1 cm squares, colored pencils and a pencil.
 
 ## Questions to ask

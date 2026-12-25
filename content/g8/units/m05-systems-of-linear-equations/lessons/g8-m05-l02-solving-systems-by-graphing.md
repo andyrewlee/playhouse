@@ -102,7 +102,7 @@ In the app game (about 9 minutes) your child picks crossings and estimates, the 
 
 - Keep the yarn grid up for a few days and lay each practice system in yarn before drawing it.
 - Make a small table (x = 0, 1, 2, 3) for each line and plot from the table before using slope steps.
-- Stick to crossings with whole-number coordinates in the first quadrant for a day, then move to other quadrants.
+- Stick to crossings with whole-number coordinates in the first quadrant (both numbers positive) for a day, then move to other quadrants.
 
 ## If your child is ready for more
 

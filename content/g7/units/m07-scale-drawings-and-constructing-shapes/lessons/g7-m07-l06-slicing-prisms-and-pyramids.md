@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Your child will predict, then check by slicing clay, the flat shapes made when a box (a right rectangular prism) or a pyramid with a rectangle base (a right rectangular pyramid) is cut straight through. A slice parallel to a face of a box matches that face; slanted slices can be triangles, rectangles, pentagons or hexagons; a pyramid sliced parallel to its base gives a smaller scaled copy of the base; and straight-down slices of a pyramid give triangles or trapezoids. Your child will explain why a slice can never have more sides than the solid has faces.
+Your child will predict, then check by slicing clay, the flat shapes made when a box (a right rectangular prism) or a pyramid with a rectangle base (a right rectangular pyramid) is cut straight through. A slice parallel to a face of a box matches that face; slanted slices can be triangles, rectangles, pentagons or hexagons; a pyramid sliced parallel to its base gives a smaller scaled copy of the base; and straight-down slices of a pyramid give triangles or trapezoids (four sides, with one pair parallel). Your child will explain why a slice can never have more sides than the solid has faces.
 
 ## Why it matters
 

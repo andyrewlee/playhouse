@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Your child will describe the overall shape of a distribution with precise words: symmetric, skewed left or skewed right (named by the side of the long tail), one peak or more, clusters, gaps and outliers. They will explain each shape with the real situation, such as a family's ages forming two clusters, one of children and one of grown-ups.
+Your child will describe the overall shape of a distribution with precise words: symmetric (the two halves nearly match), skewed left or skewed right (named by the side of the long tail), one peak or more, clusters, gaps and outliers. They will explain each shape with the real situation, such as a family's ages forming two clusters, one of children and one of grown-ups.
 
 ## Why it matters
 

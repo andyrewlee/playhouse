@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Your child will compare two numerical data sets with about the same variability by drawing them on one scale, finding the gap between their means, and measuring that gap in MADs (a 6-foot gap with MADs of 3 feet is 2 MADs). They will judge informally how much the groups overlap: a gap of about 1 MAD or less means lots of overlap, about 2 MADs means a noticeable separation, and 3 or more means the groups barely overlap.
+Your child will compare two numerical data sets with about the same variability (how spread out the values are) by drawing them on one scale, finding the gap between their means, and measuring that gap in MADs (a 6-foot gap with MADs of 3 feet is 2 MADs). They will judge informally how much the groups overlap: a gap of about 1 MAD or less means lots of overlap, about 2 MADs means a noticeable separation, and 3 or more means the groups barely overlap.
 
 ## Why it matters
 

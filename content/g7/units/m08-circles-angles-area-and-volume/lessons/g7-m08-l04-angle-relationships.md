@@ -136,7 +136,7 @@ You give pairs to run through the program: 40 and 50, adjacent; 130 and 50, adja
 ## Common mistakes and fixes
 
 - **Mixing up complementary and supplementary.** Hold up the corner card and the ruler: C for Corner (90), S for Straight (180).
-- **Thinking vertical angles are angles that point up and down.** "Vertical" here means they share a vertex, across from each other. Lay the spaghetti at a slant, so no angle points up, and find the matching pairs.
+- **Thinking vertical angles are angles that point up and down.** "Vertical" here means they share a vertex (the corner point), across from each other. Lay the spaghetti at a slant, so no angle points up, and find the matching pairs.
 - **Thinking angles must touch to be complementary or supplementary.** Only their sum matters. Picture D from the hook shows a complementary pair that never touches.
 - **Using 180 for angles all the way around a point.** Ask "Is this a straight line or a full turn?" A full turn is two straight lines' worth, 360.
 

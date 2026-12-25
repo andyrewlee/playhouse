@@ -6,7 +6,7 @@ Your child will use the properties of operations to write equivalent expressions
 
 ## Why it matters
 
-Equivalent expressions are the heart of algebra. Every time your child simplifies, solves an equation or rewrites a formula, they replace an expression with an equivalent one. The distributive property connects to the factors unit earlier this year, where your child wrote 36 + 8 as 4(9 + 2); now the same move works with variables. This lesson also asks your child to prove something: "Are these always equal?" is a question about every number at once. Learning that one counterexample settles a "no", while a "yes" needs a reason, is a habit used in all of mathematics and science.
+Equivalent expressions are the heart of algebra. Every time your child simplifies, solves an equation or rewrites a formula, they replace an expression with an equivalent one. The distributive property connects to the factors unit earlier this year, where your child wrote 36 + 8 as 4(9 + 2); now the same move works with variables. This lesson also asks your child to prove something: "Are these always equal?" is a question about every number at once. Learning that one counterexample (one number that makes the two sides different) settles a "no", while a "yes" needs a reason, is a habit used in all of mathematics and science.
 
 ## Prep
 

@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Your child will find, from paper they tear and a table of examples, why dividing by a fraction is multiplying by its reciprocal. 3 ÷ (3/4) means: tear 3 wholes into fourths (× 4 = 12 pieces), then pile them in threes (÷ 3 = 4 piles). Multiplying by 4 and dividing by 3 is multiplying by 4/3. Then your child uses the rule on any fractions and mixed numbers, estimating first and checking with multiplication.
+Your child will find, from paper they tear and a table of examples, why dividing by a fraction is multiplying by its reciprocal. 3 ÷ (3/4) means: tear 3 wholes into fourths (× 4 = 12 pieces), then pile them in threes (÷ 3 = 4 piles). Multiplying by 4 and dividing by 3 is multiplying by 4/3. Then your child uses the rule on any fractions and mixed numbers (such as 3 1/2), estimating first and checking with multiplication.
 
 ## Why it matters
 
@@ -71,7 +71,7 @@ About 10 minutes.
 
 **Say:** "Estimate first. Then solve, and prove your answer with a multiplication."
 
-**Your child:** "(5/6) × (3/2) = 15/12 = 1 1/4, and (5/4) × (2/3) = 10/12 = 5/6. (7/10) × (5/2) = 35/20 = 1 3/4." On the mixed numbers, the usual slip is flipping 1 1/4 into 1 4/1. Have them rewrite both as improper fractions first: (7/2) × (4/5) = 28/10 = 2 4/5, which fits an estimate of "a bit less than 3."
+**Your child:** "(5/6) × (3/2) = 15/12 = 1 1/4, and (5/4) × (2/3) = 10/12 = 5/6. (7/10) × (5/2) = 35/20 = 1 3/4." On the mixed numbers, the usual slip is flipping 1 1/4 into 1 4/1. Have them rewrite both as improper fractions (one top number over one bottom number) first: (7/2) × (4/5) = 28/10 = 2 4/5, which fits an estimate of "a bit less than 3."
 
 ## Day 2: Practice
 

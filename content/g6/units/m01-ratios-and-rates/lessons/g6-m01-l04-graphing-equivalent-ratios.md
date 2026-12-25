@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Your child will turn the rows of a ratio table into ordered pairs and plot them, with the first quantity on the x-axis and the second on the y-axis. They will see that equivalent ratios fall on a straight line through (0, 0), read new ratios off the line (including the unit rate at x = 1), test whether a point belongs to a ratio, and compare two ratios by which line is steeper.
+Your child will turn the rows of a ratio table into ordered pairs, such as (2, 5), and plot them, with the first quantity on the x-axis (the line that goes across) and the second on the y-axis (the line that goes up). They will see that equivalent ratios fall on a straight line through (0, 0), read new ratios off the line (including the unit rate at x = 1), test whether a point belongs to a ratio, and compare two ratios by which line is steeper.
 
 ## Why it matters
 

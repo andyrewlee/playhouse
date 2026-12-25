@@ -6,7 +6,7 @@ Your child will learn that a measure of variation describes how the values vary 
 
 ## Why it matters
 
-A center alone never tells the whole story. In one town with a mean high of 70 you'd wear a T-shirt all week; in another you'd need a coat on Monday and shorts on Friday. A measure of variation puts that difference into one number, and together with a center it gives a short, honest summary of any data set. In the next unit, your child learns the interquartile range and the mean absolute deviation, which aren't fooled by outliers the way the range is.
+A center alone never tells the whole story. In one town with a mean high of 70 you'd wear a T-shirt all week; in another you'd need a coat on Monday and shorts on Friday. A measure of variation puts that difference into one number, and together with a center it gives a short, honest summary of any data set. In the next unit, your child learns the interquartile range (how wide the middle half is) and the mean absolute deviation (the average distance from the mean), which aren't fooled by outliers the way the range is.
 
 ## Prep
 

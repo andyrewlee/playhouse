@@ -6,7 +6,7 @@ Your child will learn to use the properties of operations as strategies for addi
 
 ## Why it matters
 
-Strong math students rarely work a long problem left to right. They look at it first and ask "What goes together?" This lesson gives your child permission, and the reasons, to do that with signed numbers. The properties are not new (your child has used them since grade 1), but now they need care: subtraction can't be switched around, so the first move is always to rewrite it as addition. That single habit is what algebra runs on. Collecting like terms in 3x − 5 + 2x + 9, simplifying expressions and solving equations all depend on knowing when it is safe to move a term and why.
+Strong math students rarely work a long problem left to right. They look at it first and ask "What goes together?" This lesson gives your child permission, and the reasons, to do that with signed numbers. The properties are not new (your child has used them since grade 1), but now they need care: subtraction can't be switched around, so the first move is always to rewrite it as addition. That single habit is what algebra runs on. Collecting like terms (the x's together, the plain numbers together) in 3x − 5 + 2x + 9, simplifying expressions and solving equations all depend on knowing when it is safe to move a term and why.
 
 ## Prep
 

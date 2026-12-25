@@ -6,7 +6,7 @@ Your child will learn that the distance between two rational numbers on the numb
 
 ## Why it matters
 
-"How far apart?" and "How much did it change?" are two of the most common questions in science, sports and everyday life, and when negative numbers are involved, counting on your fingers gets slow and error-prone. This lesson ties together the whole unit so far: subtracting by adding the opposite gives the difference, and absolute value from last year turns it into a distance. The sign of the difference still tells which number is greater, so one subtraction answers two questions. Later your child will use the same idea to find distances on the coordinate plane, measure how far a prediction was from the truth in statistics, and talk about error and tolerance in science.
+"How far apart?" and "How much did it change?" are two of the most common questions in science, sports and everyday life, and when negative numbers are involved, counting on your fingers gets slow and error-prone. This lesson ties together the whole unit so far: subtracting by adding the opposite gives the difference, and absolute value from last year turns it into a distance. The sign of the difference still tells which number is greater, so one subtraction answers two questions. Later your child will use the same idea to find distances on the coordinate plane (the grid with an x-axis and a y-axis), measure how far a prediction was from the truth in statistics, and talk about error and tolerance in science.
 
 ## Prep
 

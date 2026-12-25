@@ -6,7 +6,7 @@ Your child will break any whole number up to 100 into a product of prime numbers
 
 ## Why it matters
 
-In grade 4 your child found factor pairs and sorted numbers into prime and composite. Prime factorization puts those two ideas together: the primes are the building blocks, and every whole number greater than 1 is built from them in exactly one way. That one fact powers the rest of this unit. The greatest common factor of two numbers is the primes they share, the least common multiple is built from the primes of both, and factoring a sum like 36 + 8 = 4 × (9 + 2) starts with seeing the shared factor. Later, in algebra, factoring expressions works the same way, and primes are at the heart of the codes that keep information safe online.
+In grade 4 your child found factor pairs and sorted numbers into prime and composite. Prime factorization puts those two ideas together: the primes are the building blocks, and every whole number greater than 1 is built from them in exactly one way. That one fact powers the rest of this unit. The greatest common factor of two numbers is the primes they share, the least common multiple is built from the primes of both, and factoring a sum like 36 + 8 = 4 × (9 + 2) starts with seeing the shared factor. Later, in algebra, factoring expressions (writing 2x + 6 as 2(x + 3)) works the same way, and primes are at the heart of the codes that keep information safe online.
 
 ## Prep
 

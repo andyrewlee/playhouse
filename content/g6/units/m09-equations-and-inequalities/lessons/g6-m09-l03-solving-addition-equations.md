@@ -98,7 +98,7 @@ Your child works the printed page, writing the step done to both sides and check
 9. Oskar solved x + 12 = 30 and got 42. What did Oskar do wrong? What is the right answer?
 10. Write your own story for an equation x + p = q whose solution is x = 6.25.
 
-**Answer key:** 1. 14. 2. 13. 3. 5.4. 4. 2.45, so $2.45 was on the card. 5. 3/5. 6. 2 2/3 cups. 7. 1 5/12 (2 1/4 = 27/12 and 5/6 = 10/12, so 27/12 - 10/12 = 17/12). 8. h + 3.8 = 21.5, h = 17.7 centimeters. 9. Oskar added 12 instead of subtracting it; check: 42 + 12 = 54, not 30. The answer is 18. 10. Any matching story, such as "Dmitri had some savings and was given $3.75 more. Now he has $10. How much was there at first?" (x + 3.75 = 10, x = 6.25.)
+**Answer key:** 1. 14 (23 - 9). 2. 13 (31 - 18). 3. 5.4 (10 - 4.6). 4. 2.45 (3.2 - 0.75), so $2.45 was on the card. 5. 3/5 (5/5 - 2/5). 6. 2 2/3 cups (3 3/3 - 1 1/3). 7. 1 5/12 (2 1/4 = 27/12 and 5/6 = 10/12, so 27/12 - 10/12 = 17/12). 8. h + 3.8 = 21.5, h = 21.5 - 3.8 = 17.7 centimeters. 9. Oskar added 12 instead of subtracting it; check: 42 + 12 = 54, not 30. The answer is 18. 10. Any matching story, such as "Dmitri had some savings and was given $3.75 more. Now he has $10. How much was there at first?" (x + 3.75 = 10, x = 6.25.)
 
 The app's game (about 8 minutes) shows the same balance idea on screen. Before each answer, your child says what comes off both sides, as with the mug.
 

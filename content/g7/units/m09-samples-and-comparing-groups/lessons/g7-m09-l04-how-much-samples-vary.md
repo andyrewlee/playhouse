@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Your child will take many random samples of the same size from one population, make a dot plot of the estimates, and use it to give a best estimate and to judge how far off a single sample might be. They will see, and explain, that random samples vary, that the estimates still cluster around the true value, and that bigger samples give estimates that vary less.
+Your child will take many random samples of the same size from one population, make a dot plot of the estimates (one dot for each, over a number line), and use it to give a best estimate and to judge how far off a single sample might be. They will see, and explain, that random samples vary, that the estimates still cluster around the true value, and that bigger samples give estimates that vary less.
 
 ## Why it matters
 

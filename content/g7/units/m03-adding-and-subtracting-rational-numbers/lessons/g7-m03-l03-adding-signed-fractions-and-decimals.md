@@ -116,7 +116,7 @@ The lessons app's game for this lesson (about 7 minutes) mixes fractions, decima
 ## If your child needs more support
 
 - Stay with quarters in the measuring cup and with dollars and quarters in money for a day or two before thirds, sixths and hundredths.
-- Change fractions to a common denominator before any adding, and say the denominator as the scoop size: "these are quarter-cup scoops".
+- Change fractions to a common denominator (the same bottom number) before any adding, and say the denominator as the scoop size: "these are quarter-cup scoops".
 - Read every negative decimal as money owed: −2.5 is "I owe 2 dollars and 50 cents".
 
 ## If your child is ready for more

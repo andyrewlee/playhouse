@@ -72,7 +72,7 @@ About 10 minutes.
 
 **Your child:** "If you start with less than one group, it's less than 1. (5/8) ÷ (7/8) = 5/7, (7/8) ÷ (5/8) = 7/5 = 1 2/5, (1/2) ÷ (3/4) = (2/4) ÷ (3/4) = 2/3, and (5/6) ÷ (1/4) = (10/12) ÷ (3/12) = 10/3 = 3 1/3."
 
-**Tip:** When the denominators already match, the quotient is just the numerators as a fraction: (5/8) ÷ (7/8) = 5/7. Let your child spot this pattern rather than telling it.
+**Tip:** When the denominators already match, the quotient is just the numerators (the top numbers) as a fraction: (5/8) ÷ (7/8) = 5/7. Let your child spot this pattern rather than telling it.
 
 ## Day 2: Practice
 
