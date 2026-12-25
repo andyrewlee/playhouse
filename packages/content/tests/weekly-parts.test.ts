@@ -76,7 +76,6 @@ describe.each(LEVELS)("%s", (level) => {
 		})
 		expect(bad).toEqual([])
 	})
-
 })
 
 describe.each<LevelId>(["g1", ...LEVELS])("%s", (level) => {
