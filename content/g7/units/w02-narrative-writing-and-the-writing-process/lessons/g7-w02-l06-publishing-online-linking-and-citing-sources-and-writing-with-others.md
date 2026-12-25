@@ -12,7 +12,7 @@ Even made-up stories lean on real facts: how fast a tide comes in, how a radio s
 
 About 15 minutes, once.
 
-- Set up the computer or tablet with a simple writing program, 12-point font, double spacing and page numbers, and find out how it makes a link.
+- Set up the computer or tablet with a simple writing program, 12-point font, double spacing and page numbers, and find out how it makes a link. No computer at home? A library's will do for Steps 2 and 5, with you beside your child.
 - Set up a shared online document yourself, shared only with your child and one family member who agreed to write with them. Find its comment button, suggesting mode and version history.
 - "Low Tide" from lesson 1. A sticky note, a pencil, the revised unit story, the lesson 1 plan, the quick write notebook, the calendar page, a timer and colored pencils. Sit with your child for any searching online.
 

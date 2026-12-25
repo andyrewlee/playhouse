@@ -68,7 +68,7 @@ About 12 minutes.
 
 ## Day 2: Practice
 
-Your child writes on the printed page; items 8 to 10 need the most room and time.
+Your child writes on the printed page; items 8 to 10 need the most room and time. If time or patience is short, they write 7, 8 and 10 and say the rest.
 
 1. What are three kinds of shifts a transition can signal in a narrative?
 2. Word, phrase or clause? (a) "Meanwhile" (b) "On the other side of the door" (c) "As soon as the bus pulled away"

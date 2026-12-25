@@ -135,7 +135,7 @@ The next Monday, Dev showed up at 7:40 holding five index cards of his own. They
 
 ## Day 2: Practice
 
-Your child works the printed page. Items 9 and 10 need the most time.
+Your child works the printed page. Items 9 and 10 need the most time. If time or patience is short, they write 6, 9 and 10 and say the rest.
 
 1. Name the three tools in this lesson, and say in a few words what each one does for a story.
 2. Fast or slow? "The rest of the semester went by in a blur of quizzes and rainy bus rides."

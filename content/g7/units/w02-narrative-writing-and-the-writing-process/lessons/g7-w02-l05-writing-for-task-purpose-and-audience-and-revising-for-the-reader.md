@@ -82,7 +82,7 @@ About 10 minutes.
 
 ## Day 2: Practice
 
-Your child works the printed page. Items 9 and 10 take the longest.
+Your child works the printed page. Items 9 and 10 take the longest. If time or patience is short, they write 3, 9 and 10 and say the rest.
 
 1. What do task, audience and purpose decide about a piece of writing? Name three things.
 2. Formal or informal? "I am writing to request a change to Thursday's practice time."

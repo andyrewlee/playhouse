@@ -124,7 +124,7 @@ That afternoon Wren drew the octopus eight times, once for each arm. I used to t
 
 **Say:** "What does your character want and fear? What do they choose when it goes wrong? Whose window will the reader look through, and what will it hide?"
 
-**Your child:** Something like "Third person limited, inside Ava, so we don't know her brother's plan. She wants to win the robotics match. The battery dies, so she borrows one from a rival, but it doesn't fit..." If a clip won't go on, ask "Who chose it?" An event no one chose and nothing planted probably doesn't belong.
+**Your child:** Something like "Third person limited, inside Ava, so we don't know her brother's plan. She wants to win the robotics match. The battery dies, so she borrows one from a rival, but it doesn't fit..." If a clip won't go on, ask "Who chose it?" An event no one chose and nothing planted probably doesn't belong. No idea at all? Start from a real day when a game, a trip or a chore went wrong, and change how it ends. A story set inside a game world counts too, as long as one thing in it is true in the real world and can be checked.
 
 ### Step 5. Try: two openings, one keeper (7 min)
 
@@ -136,7 +136,7 @@ That afternoon Wren drew the octopus eight times, once for each arm. I used to t
 
 ## Day 2: Practice
 
-Your child writes on the printed page. Leave the most time for items 9 and 10.
+Your child writes on the printed page. Leave the most time for items 9 and 10. If time or patience is short, they write 7, 9 and 10 and say the rest.
 
 1. Name the three points of view in this lesson and say what the reader can know with each one.
 2. Which point of view? "Ms. Lee smiled at the class, but inside she was worried that the field trip bus would never come. In the back row, Carlos was hoping the same thing for a completely different reason."

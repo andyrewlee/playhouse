@@ -71,7 +71,7 @@ About 10 minutes.
 
 ## Day 2: Practice
 
-Your child writes on the printed page. Item 9 is a timed 15-minute quick write, so start it when there is a clear stretch of time.
+Your child writes on the printed page. Item 9 is a timed 15-minute quick write, so start it when there is a clear stretch of time. If time or patience is short, they write 7, 9 and 10 and say the rest.
 
 1. Replace the vague verb with three precise ones that each tell a different story: "The dog went across the yard."
 2. What is the difference in connotation between "a thin boy" and "a scrawny boy"?
