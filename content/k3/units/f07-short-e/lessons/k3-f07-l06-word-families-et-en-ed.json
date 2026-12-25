@@ -125,8 +125,8 @@
         "options": [{"picture": "pan"}, {"picture": "pen"}, {"picture": "pin"}],
         "answer": 1,
         "hints": [
-          "What sound does the middle letter make?",
-          "Start at the first letter and slide the sounds together."
+          "Does your chin drop at the middle letter?",
+          "Say the middle sound first, then slide all three."
         ]
       },
       {
@@ -136,8 +136,8 @@
         "options": [{"picture": "pin"}, {"picture": "pen"}, {"picture": "pan"}],
         "answer": 0,
         "hints": [
-          "What sound does the middle letter make?",
-          "Start at the first letter and slide the sounds together."
+          "Does your chin drop at the middle letter?",
+          "Say the middle sound first, then slide all three."
         ]
       },
       {
@@ -147,8 +147,8 @@
         "options": [{"picture": "hen"}, {"picture": "pen"}, {"picture": "hat"}],
         "answer": 0,
         "hints": [
-          "Can you say the parts a little closer together?",
-          "Say them fast, like one word."
+          "What is the first part?",
+          "Clap your hands together and say both parts as one word."
         ]
       },
       {
@@ -158,8 +158,8 @@
         "options": [{"picture": "net"}, {"picture": "jet"}, {"picture": "vet"}],
         "answer": 1,
         "hints": [
-          "Can you say the parts a little closer together?",
-          "Say them fast, like one word."
+          "What is the first part?",
+          "Clap your hands together and say both parts as one word."
         ]
       },
       {
@@ -169,8 +169,8 @@
         "options": [{"picture": "red"}, {"picture": "web"}, {"picture": "bed"}],
         "answer": 2,
         "hints": [
-          "Can you say the parts a little closer together?",
-          "Say them fast, like one word."
+          "What is the first part?",
+          "Clap your hands together and say both parts as one word."
         ]
       },
       {
@@ -180,18 +180,18 @@
         "options": [{"picture": "ten"}, {"picture": "net"}, {"picture": "pen"}],
         "answer": 0,
         "hints": [
-          "Can you say the parts a little closer together?",
-          "Say them fast, like one word."
+          "What is the first part?",
+          "Clap your hands together and say both parts as one word."
         ]
       },
       {
         "type": "build-word",
-        "say": "Make the word. The chunk is already there. Find the first letter. Make the word pen.",
+        "say": "Make the word. Put the first sound first, then the chunk. Make the word pen.",
         "word": "pen",
         "letters": ["p", "e", "n", "h", "t"],
         "hints": [
-          "What sound do you hear first in pen?",
-          "What sound is in the middle of pen, and what sound is last?"
+          "What is the first sound, before the chop?",
+          "After the first letter, add the two letters of the chunk."
         ]
       },
       {
@@ -200,8 +200,8 @@
         "word": "vet",
         "letters": ["v", "e", "t", "j", "n"],
         "hints": [
-          "What sound do you hear first in vet?",
-          "What sound is in the middle of vet, and what sound is last?"
+          "What is the first sound, before the chop?",
+          "After the first letter, add the two letters of the chunk."
         ]
       },
       {
@@ -210,8 +210,8 @@
         "word": "red",
         "letters": ["r", "e", "d", "b", "f"],
         "hints": [
-          "What sound do you hear first in red?",
-          "What sound is in the middle of red, and what sound is last?"
+          "What is the first sound, before the chop?",
+          "After the first letter, add the two letters of the chunk."
         ]
       },
       {

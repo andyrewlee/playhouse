@@ -167,8 +167,8 @@
         ],
         "answer": 1,
         "hints": [
-          "Is the very first letter a capital?",
-          "Is there a period at the very end?"
+          "Finger one: is there a capital at the start?",
+          "Finger two: is there a period at the very end?"
         ]
       },
       {
@@ -177,8 +177,8 @@
         "options": [{"text": "I see a cat."}, {"text": "i see a cat."}, {"text": "I see a cat"}],
         "answer": 0,
         "hints": [
-          "Is the very first letter a capital?",
-          "Is there a period at the very end?"
+          "Finger one: is there a capital at the start?",
+          "Finger two: is there a period at the very end?"
         ]
       },
       {
@@ -187,8 +187,8 @@
         "options": [{"text": "I can hop"}, {"text": "i can hop."}, {"text": "I can hop."}],
         "answer": 2,
         "hints": [
-          "Is the very first letter a capital?",
-          "Is there a period at the very end?"
+          "Finger one: is there a capital at the start?",
+          "Finger two: is there a period at the very end?"
         ]
       },
       {

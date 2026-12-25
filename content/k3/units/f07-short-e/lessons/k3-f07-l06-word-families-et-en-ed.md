@@ -31,13 +31,13 @@ Ten minutes. Draw three houses on paper and write -et, -en and -ed on the roofs.
 
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them.*
 
-### Step 1. Review sounds: which one doesn't belong? (2 min)
+### Step 1. Review sounds: who isn't in the family? (2 min)
 
-**Do:** Lay out the picture cards hen, pen, cat and ten. Name each one slowly, then ask which picture doesn't belong. Take any answer that has a reason, then ask about the sounds at the end.
+**Do:** Lay out the picture cards hen, pen, cat and ten. Tell your child that three of them are one word family, because their names end the same way. Name each one slowly. Your child sends away the one that isn't in the family.
 
-> **Say:** "Hen, pen, cat, ten. One of these doesn't belong. Which one, and why? ... Now listen only to the ends: h-en, p-en, c-at, t-en."
+> **Say:** "Hen, pen, cat, ten. Three are a family and one is only visiting. Listen to the ends: h-en, p-en, c-at, t-en. Who is visiting?"
 
-**Your child says or does:** Often "Ten, it's a number" or "Pen, you write with it." Both are good reasons. Then steer to the ends: "Cat ends with -at. The other three end with -en. They rhyme."
+**Your child says or does:** "Cat!" Some children send ten away, because it's a number. Good thinking, but say, "Shut your eyes and only listen: hen, ten. Same end?" Then: "Cat ends with -at. The other three end with -en. They rhyme."
 
 ### Step 2. New today: first sound plus chunk (3 min)
 
@@ -141,7 +141,7 @@ You are a sorting machine that learns from examples. Your child shows you two in
 1. "Chop it: pen. What is the first sound? What is the chunk?" **Answer:** /p/ ... en
 2. "Join it: /g/ ... et." **Answer:** get
 3. Show the word card fed. "Read it. Which family?" **Answer:** fed; the -ed family
-4. "Tell me a word that rhymes with ten." **Answer:** hen, pen, men, den, Ben (nonsense rhymes like "zen" also show the skill)
+4. "Tell me a word that rhymes with ten." **Answer:** hen, pen, men, den, Ben (silly rhymes like "sen" also show the skill)
 5. Bonus, not counted in the mastery rule: "A red hen sat in a..." What word comes next? How do you know? **Answer:** pen. It rhymes with hen and makes sense.
 
 **Mastery:** 4 of 4 correct, or 3 of 4 with a quick self-correction.
@@ -158,7 +158,7 @@ Two players. Mix the cards and spread them face down as a pond. On your turn, ca
 
 **You need:** nothing; good for the car or a walk
 
-Two or more players. Pick a family, like -en. Take turns saying a new word in that family: hen, pen, ten, men, den. Silly words count if they rhyme (zen, ken). The player who can't think of a new one, or repeats a word, loses the round, and the other player chooses the next family. The first to win three rounds wins.
+Two or more players. Pick a family, like -en. Take turns saying a new word in that family: hen, pen, ten, men, den. Silly words count if they rhyme (sen, gen). The player who can't think of a new one, or repeats a word, loses the round, and the other player chooses the next family. The first to win three rounds wins.
 
 ## Connect to life
 

@@ -98,7 +98,7 @@ On day 2, do the four vowel moves for a minute, then play Swap the Middle. After
 ## If your child needs more support
 
 - Work with two vowels at a time, o and u first since they get mixed up most, then add a and i.
-- Tape the four sound chart pictures (apple, insect, octopus, umbrella) above the bowls so your child can check.
+- Tape the four sound chart pictures (apple, igloo, octopus, umbrella) above the bowls so your child can check.
 - Sort picture cards into the bowls by ear first, then word cards.
 
 ## If your child is ready for more

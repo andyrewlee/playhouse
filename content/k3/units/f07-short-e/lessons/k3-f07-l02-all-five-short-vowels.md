@@ -34,7 +34,7 @@ Five minutes. Put the five vowel keyword picture cards (apple, egg, igloo, octop
 
 ### Step 1. Review sounds: the vowel chant and the hidden letter (2 min)
 
-**Do:** Point to each keyword plate and chant the vowel with a motion: bite an apple, crack an egg, make an igloo roof with your hands, wiggle octopus arms, open an umbrella. Then hold up the b_g strip with the sticky note over the middle.
+**Do:** Point to each keyword plate and chant the vowel with a motion: chomp an apple, crack an egg, scratch an itchy nose, open wide for octopus, put an umbrella up. Then hold up the b_g strip with the sticky note over the middle.
 
 > **Say:** "A, apple, /a/! E, egg, /e/! ... Now look: b, something, g. A vowel is hiding under here. How many real words do you think it could be? Guess, and we'll find out today."
 

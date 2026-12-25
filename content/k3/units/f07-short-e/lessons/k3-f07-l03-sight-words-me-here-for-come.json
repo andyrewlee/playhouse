@@ -103,8 +103,8 @@
         "options": [{"text": "my"}, {"text": "you"}, {"text": "to"}],
         "answer": 1,
         "hints": [
-          "What is the first letter of each word?",
-          "Look for y at the start and u at the end."
+          "What sound do you hear first in you?",
+          "Look for y at the start, then the heart part, o and u."
         ]
       },
       {
@@ -114,8 +114,8 @@
         "options": [{"text": "said"}, {"text": "sad"}, {"text": "see"}],
         "answer": 0,
         "hints": [
-          "What is the last letter of each word?",
-          "Which one starts with s, ends with d and has 4 letters?"
+          "What sound do you hear first in said?",
+          "Look for s first, d last, and two heart letters in the middle."
         ]
       },
       {
@@ -125,8 +125,8 @@
         "options": [{"text": "me"}, {"text": "my"}, {"text": "we"}, {"text": "see"}],
         "answer": 0,
         "hints": [
-          "What is the first letter of each word?",
-          "Look for m at the start and e at the end."
+          "What sound do you hear first in me?",
+          "Look for m at the start, then the heart letter e."
         ]
       },
       {
@@ -136,8 +136,8 @@
         "options": [{"text": "the"}, {"text": "have"}, {"text": "here"}, {"text": "said"}],
         "answer": 2,
         "hints": [
-          "What is the first letter of each word?",
-          "Look for h and then e at the start."
+          "What sound do you hear first in here?",
+          "Look for h and then e at the start, with a quiet e at the end."
         ]
       },
       {
@@ -147,8 +147,8 @@
         "options": [{"text": "to"}, {"text": "for"}, {"text": "go"}, {"text": "look"}],
         "answer": 1,
         "hints": [
-          "What is the first letter of each word?",
-          "Look for f at the start and r at the end."
+          "What sound do you hear first in for?",
+          "Look for f at the start, then the heart part, o and r."
         ]
       },
       {
@@ -158,8 +158,8 @@
         "options": [{"text": "can"}, {"text": "come"}, {"text": "like"}, {"text": "you"}],
         "answer": 1,
         "hints": [
-          "What is the first letter of each word?",
-          "Look for c at the start and e at the end."
+          "What sound do you hear first in come?",
+          "Look for c first, m near the end, and a quiet e last."
         ]
       },
       {
@@ -222,8 +222,8 @@
         "options": [{"text": "for"}, {"text": "me"}, {"text": "here"}, {"text": "come"}],
         "answer": 3,
         "hints": [
-          "What is the first letter of each word?",
-          "Look for c at the start and e at the end."
+          "What sound do you hear first in come?",
+          "Look for c first, m near the end, and a quiet e last."
         ]
       },
       {
@@ -233,8 +233,8 @@
         "options": [{"text": "me"}, {"text": "here"}, {"text": "come"}, {"text": "for"}],
         "answer": 0,
         "hints": [
-          "What is the first letter of each word?",
-          "Look for m at the start and e at the end."
+          "What sound do you hear first in me?",
+          "Look for m at the start, then the heart letter e."
         ]
       },
       {
