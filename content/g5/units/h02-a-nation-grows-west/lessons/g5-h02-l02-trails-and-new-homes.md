@@ -131,7 +131,7 @@ After that the family crossed the Columbia. Her husband traded two pairs of oxen
 
 **Say:** "Show me the river in your paragraph. Now show me the evidence."
 
-**Your child:** May leave out Native nations. "Your trail goes through somebody's home. Put them in."
+**Your child:** May write "Rivers had water" and stop. "Who needed it, and how do we know?" Or may leave out Native nations. "Your trail goes through somebody's home. Put them in."
 
 ## Day 3: Show what you know
 
