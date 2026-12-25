@@ -103,7 +103,7 @@
         ],
         "hints": [
           "What do you need on the brush before you can brush?",
-          "Rinsing comes at the very end. What comes before it?"
+          "Which one do you do at the very end?"
         ]
       },
       {
@@ -128,8 +128,8 @@
           {"picture": "eat", "text": "Eat it"}
         ],
         "hints": [
-          "Where does the jam go? What do you need first?",
-          "Eating is the very last step. What comes before it?"
+          "What does the jam go on?",
+          "Which one can you only do when the sandwich is made?"
         ]
       },
       {
@@ -165,7 +165,7 @@
         "options": [{"picture": "thumbs-up", "text": "Yes"}, {"picture": "no-sign", "text": "No"}],
         "answer": 1,
         "hints": [
-          "Try it in your head: shoes on first. Can the socks go on now?",
+          "If your shoes are on first, can the socks still go on?",
           "Which goes on your feet first?"
         ]
       },
@@ -175,7 +175,7 @@
         "grid": {"size": 3, "start": {"row": 1, "col": 0}, "goal": {"row": 1, "col": 2}},
         "hints": [
           "Which way is the carrot?",
-          "Count the squares to the carrot. Tap one arrow for each square."
+          "How many hops does it take to land on the carrot?"
         ]
       },
       {

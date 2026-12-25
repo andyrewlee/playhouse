@@ -109,8 +109,8 @@
           {"picture": "cow", "bin": 0}
         ],
         "hints": [
-          "Look at one picture. Can you eat it, or is it an animal?",
-          "A dog is an animal. Where does it go?"
+          "Can you eat it, or is it an animal?",
+          "Would it go in a barn or on a plate?"
         ]
       },
       {
@@ -121,7 +121,10 @@
         "options": [4, 5, 6],
         "answer": 5,
         "arrangement": "line",
-        "hints": ["Touch each dog as you count.", "What number did you say on the last dog?"]
+        "hints": [
+          "If you touch each dog once, how many do you count?",
+          "What number did you say on the last dog?"
+        ]
       },
       {
         "type": "count",
@@ -131,7 +134,10 @@
         "options": [2, 3, 4],
         "answer": 3,
         "arrangement": "line",
-        "hints": ["Touch each cat once.", "Start at the first cat: 1..."]
+        "hints": [
+          "If you touch each cat once, how many do you count?",
+          "What number did you say on the last cat?"
+        ]
       },
       {
         "type": "count",
@@ -141,35 +147,50 @@
         "options": [6, 7, 8],
         "answer": 7,
         "arrangement": "line",
-        "hints": ["Point to each fish as you count.", "Count again slowly and say the last number."]
+        "hints": [
+          "If you touch each fish once, how many do you count?",
+          "What number did you say on the last fish?"
+        ]
       },
       {
         "type": "choose",
         "say": "Look at the two groups. Answer the question. Which group has more?",
         "options": [{"picture": "apple", "dots": 6}, {"picture": "banana", "dots": 4}],
         "answer": 0,
-        "hints": ["Count the apples. Now count the bananas.", "Which number is bigger?"]
+        "hints": [
+          "How many are in each group?",
+          "Which number is bigger?"
+        ]
       },
       {
         "type": "choose",
         "say": "Which group has fewer?",
         "options": [{"picture": "car", "dots": 7}, {"picture": "ball", "dots": 3}],
         "answer": 1,
-        "hints": ["Count each group. Which number is smaller?"]
+        "hints": [
+          "How many are in each group?",
+          "Which number is smaller?"
+        ]
       },
       {
         "type": "choose",
         "say": "Here are all the votes. Each picture is one vote. Which pet has the most votes?",
         "options": [{"picture": "dog", "dots": 5}, {"picture": "cat", "dots": 3}, {"picture": "fish", "dots": 7}],
         "answer": 2,
-        "hints": ["Count the votes for each pet.", "Which number is biggest: 5, 3 or 7?"]
+        "hints": [
+          "How many votes did each pet get?",
+          "Which number is biggest: 5, 3 or 7?"
+        ]
       },
       {
         "type": "choose",
         "say": "Which pet has the fewest votes?",
         "options": [{"picture": "dog", "dots": 5}, {"picture": "cat", "dots": 3}, {"picture": "fish", "dots": 7}],
         "answer": 1,
-        "hints": ["Fewest means the smallest number. Count the votes for each pet.", "Which number is smallest: 5, 3 or 7?"]
+        "hints": [
+          "How many votes did each pet get?",
+          "Which number is smallest: 5, 3 or 7?"
+        ]
       },
       {
         "type": "done",

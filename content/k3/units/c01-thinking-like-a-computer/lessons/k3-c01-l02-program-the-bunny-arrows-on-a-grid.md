@@ -37,7 +37,7 @@ Ten minutes, once: the grid stays down for lessons 3 and 4. Tape a 3 by 3 grid o
 
 > **Say:** "Where is the carrot now: in front of you, behind you or next to you? Which way do you hop?"
 
-**Your child says or does:** Hops, counting landings with you: "One. Two." Left and right will wobble; tap the sticker: "This side is right." Back to their guess: "You guessed 3 and it took 2. Why?" Many say "I counted where I started." Say "A hop is a landing. The start isn't a landing."
+**Your child says or does:** Hops, counting landings with you: "One. Two." Left and right will wobble; tap the sticker: "This side is right." Back to the first carrot: "Lots of people say 3, and it takes 2. Why do you think that is?" Many say "They counted where they started." Say "A hop is a landing. The start isn't a landing."
 
 ### Step 3. Plan: lay the arrows before anything moves (4 min)
 

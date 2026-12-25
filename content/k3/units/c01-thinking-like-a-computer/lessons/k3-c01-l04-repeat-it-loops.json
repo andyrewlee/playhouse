@@ -103,7 +103,8 @@
         "options": ["clap", "jump", "sleep"],
         "answer": 1,
         "hints": [
-          "Say it with me: clap, jump, clap, jump, clap... What did we say after every clap?"
+          "What comes after every clap?",
+          "If you clap and jump along, what do you do next?"
         ]
       },
       {
@@ -122,7 +123,7 @@
         "answer": 1,
         "hints": [
           "What comes after each red circle?",
-          "Red circle, blue square, blue square. Which part repeats?"
+          "Which part keeps coming round again?"
         ]
       },
       {
@@ -133,7 +134,7 @@
         "answer": 1,
         "hints": [
           "How many stars come before each circle?",
-          "We have had two stars. What comes after two stars?"
+          "What comes when you have had two stars?"
         ]
       },
       {
@@ -144,7 +145,10 @@
         "options": [3, 4, 5],
         "answer": 4,
         "arrangement": "line",
-        "hints": ["Touch each clap as you count it.", "Start at the first one: 1..."]
+        "hints": [
+          "If you touch each clap once, how many do you count?",
+          "What number do you say on the last clap?"
+        ]
       },
       {
         "type": "count",
@@ -155,8 +159,8 @@
         "answer": 6,
         "arrangement": "line",
         "hints": [
-          "Count each jump once, touching each one.",
-          "Count them in twos: 2, then 2 more, then 2 more."
+          "How many jumps are in one time round?",
+          "If you count 2, then 2 more, then 2 more, where do you stop?"
         ]
       },
       {
@@ -167,7 +171,10 @@
         "options": [4, 5, 6],
         "answer": 5,
         "arrangement": "line",
-        "hints": ["Point to each hop as you count.", "What number did you say on the last one?"]
+        "hints": [
+          "If you touch each hop once, how many do you count?",
+          "What number did you say on the last one?"
+        ]
       },
       {
         "type": "program",
@@ -175,7 +182,10 @@
         "grid": {"size": 5, "start": {"row": 2, "col": 0}, "goal": {"row": 2, "col": 4}},
         "loops": true,
         "maxSteps": 2,
-        "hints": ["How many squares to the right?", "Try right 2 times, and right 2 times again."]
+        "hints": [
+          "How many squares to the right?",
+          "What does right 2 times, done twice, add up to?"
+        ]
       },
       {
         "type": "program",
@@ -184,8 +194,8 @@
         "loops": true,
         "maxSteps": 2,
         "hints": [
-          "Count the squares across, then the squares down.",
-          "Tap Repeat 3 times, then the right arrow."
+          "How many squares across, and how many squares down?",
+          "Which repeat goes with the right arrow, and which goes with down?"
         ]
       },
       {
@@ -199,8 +209,8 @@
         },
         "loops": true,
         "hints": [
-          "Can the bunny go straight up first? How many squares?",
-          "Up 3 times, then right 3 times."
+          "How many squares can the bunny go straight up?",
+          "When it is level with the carrot, how many squares across?"
         ]
       },
       {

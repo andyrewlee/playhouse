@@ -111,8 +111,8 @@
           {"picture": "ball", "bin": 1}
         ],
         "hints": [
-          "Look at one picture. Can you eat it, or do you play with it?",
-          "A ball is round like an apple, but can you eat it?"
+          "Can you eat it, or do you play with it?",
+          "If it is round like an apple, does that make it a fruit?"
         ]
       },
       {
@@ -131,8 +131,8 @@
           {"picture": "cherry", "group": 0, "looks": ["red", "round", "small", "sweet"]}
         ],
         "hints": [
-          "Look at the robot's guess. Is a ball a fruit or a toy?",
-          "The robot only looks at color and shape. Show it where the ball goes."
+          "Did the robot put it where you would?",
+          "Could you eat a ball, or do you play with it?"
         ],
         "praise": "You found the robot's mistake and taught it with one more example!"
       },
@@ -155,8 +155,8 @@
           {"picture": "horse", "group": 1, "looks": ["legs", "fur", "big"]}
         ],
         "hints": [
-          "Can a penguin fly? It has wings, but does it fly?",
-          "The robot saw wings and guessed. Show it where the penguin really goes."
+          "Did the robot put it where you would?",
+          "If a penguin has wings, does that mean it can fly?"
         ],
         "praise": "You were the teacher. One more example fixed the robot's mistake."
       },
@@ -165,7 +165,10 @@
         "say": "Think about the robot. The robot put the ball with the fruit. Was the robot right?",
         "options": [{"picture": "thumbs-up", "text": "Yes"}, {"picture": "no-sign", "text": "No"}],
         "answer": 1,
-        "hints": ["Can you eat a ball?", "The robot only saw that it was round, like an apple. Was that enough?"]
+        "hints": [
+          "Can you eat a ball?",
+          "The robot only saw a round shape, so was that enough to know?"
+        ]
       },
       {
         "type": "choose",
@@ -188,7 +191,7 @@
         "answer": 0,
         "hints": [
           "How did we teach the robot at the start?",
-          "We showed it examples. What can we show it now?"
+          "What did we put in the toy bowl to fix its mistake?"
         ]
       },
       {

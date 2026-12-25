@@ -1,5 +1,5 @@
 # Unit check: Robot Test Day
-*Thinking Like a Computer · Extra: Computer Science and AI (optional) · about 15 minutes · one-on-one · after the unit (week 25 or whenever you finish it)*
+*Thinking Like a Computer · Extra: Computer Science and AI (optional) · about 25 minutes · one-on-one · after the unit (week 25 or whenever you finish it)*
 
 Child's name: ______________________   Date: ____________   Done in one sitting? ☐ yes ☐ no, split over ___ days
 

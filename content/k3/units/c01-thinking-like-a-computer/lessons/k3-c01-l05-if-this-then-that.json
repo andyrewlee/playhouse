@@ -102,7 +102,10 @@
           {"picture": "snowflake", "bin": 1},
           {"picture": "night", "bin": 2}
         ],
-        "hints": ["Start with the rain. What keeps you dry?", "What do you need when it is dark?"]
+        "hints": [
+          "What keeps you dry in the rain?",
+          "What do you need when it is dark?"
+        ]
       },
       {
         "type": "sort",
@@ -132,8 +135,8 @@
         "options": [{"picture": "thumbs-up", "text": "Yes"}, {"picture": "no-sign", "text": "No"}],
         "answer": 1,
         "hints": [
-          "Look at the 'if' part. Is the cup empty?",
-          "The cup is full, so is the 'if' true?"
+          "Is the cup empty, yes or no?",
+          "When the if is not true, what does the machine do?"
         ]
       },
       {
@@ -142,8 +145,8 @@
         "options": [{"picture": "thumbs-up", "text": "Yes"}, {"picture": "no-sign", "text": "No"}],
         "answer": 0,
         "hints": [
-          "Is it raining? Yes or no?",
-          "When the 'if' part is true, the 'then' part happens."
+          "Is it raining, yes or no?",
+          "When the if is true, does the then happen?"
         ]
       },
       {
@@ -159,8 +162,8 @@
           {"picture": "leaf", "bin": 1}
         ],
         "hints": [
-          "Look at one picture at a time. Is it red? Yes or no?",
-          "Yes goes in Red. No goes in Not red."
+          "Is this one red, yes or no?",
+          "Which side does the rule give to things that are not red?"
         ]
       },
       {
@@ -175,7 +178,10 @@
           {"picture": "bee", "bin": 0},
           {"picture": "car", "bin": 1}
         ],
-        "hints": ["Ask about each one: can it fly? Yes or no?", "Does a car fly? Where does it go?"]
+        "hints": [
+          "Can this one fly, yes or no?",
+          "Does it have to stay on the ground?"
+        ]
       },
       {
         "type": "done",

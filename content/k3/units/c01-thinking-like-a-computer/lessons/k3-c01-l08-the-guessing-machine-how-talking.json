@@ -96,7 +96,10 @@
         "words": "Twinkle, twinkle, little",
         "options": [{"picture": "car"}, {"picture": "star"}, {"picture": "cake"}],
         "answer": 1,
-        "hints": ["Sing it: twinkle, twinkle, little...", "It shines in the sky at night."]
+        "hints": [
+          "How does the song go when you sing it?",
+          "What shines in the sky at night?"
+        ]
       },
       {
         "type": "next-word",
@@ -112,7 +115,10 @@
         "words": "Hickory, dickory, dock. The mouse ran up the",
         "options": [{"picture": "dog"}, {"picture": "tree"}, {"picture": "clock"}],
         "answer": 2,
-        "hints": ["Dock... what rhymes with dock?", "It goes tick, tock."]
+        "hints": [
+          "Which one rhymes with dock?",
+          "Which one goes tick, tock?"
+        ]
       },
       {
         "type": "next-word",
@@ -120,7 +126,10 @@
         "words": "Hey diddle diddle, the cow jumped over the",
         "options": [{"picture": "moon"}, {"picture": "sun"}, {"picture": "car"}],
         "answer": 0,
-        "hints": ["It is up in the sky at night."]
+        "hints": [
+          "How does the song go when you sing it?",
+          "Which one is up in the sky at night?"
+        ]
       },
       {
         "type": "next-word",
@@ -152,7 +161,7 @@
         "answer": 1,
         "hints": [
           "Did our guessing machine ever sound sure and get it wrong?",
-          "Sounding sure is not the same as being right. We check."
+          "If a voice sounds sure, do we still check?"
         ]
       },
       {
@@ -171,14 +180,20 @@
         "say": "Rhyme time. Which one rhymes with star?",
         "options": [{"picture": "car"}, {"picture": "sun"}, {"picture": "dog"}],
         "answer": 0,
-        "hints": ["Say them: star, car. Star, sun. Which sounds the same at the end?"]
+        "hints": [
+          "Which one ends the same way as star?",
+          "If you stretch star out slowly, which word has the same ending?"
+        ]
       },
       {
         "type": "choose",
         "say": "Which one rhymes with moon?",
         "options": [{"picture": "spoon"}, {"picture": "cat"}, {"picture": "bus"}],
         "answer": 0,
-        "hints": ["Say them: moon, spoon. Moon, cat. Which ends the same?"]
+        "hints": [
+          "Which one ends the same way as moon?",
+          "If you stretch moon out slowly, which word has the same ending?"
+        ]
       },
       {
         "type": "sort",
@@ -193,8 +208,8 @@
           {"picture": "car", "bin": 1}
         ],
         "hints": [
-          "Does it grow and eat? Then it is alive.",
-          "Does a robot eat and grow? Where does it go?"
+          "Does it grow and eat?",
+          "If it can talk but never eats or grows, is it alive?"
         ]
       },
       {

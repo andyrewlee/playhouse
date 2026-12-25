@@ -94,7 +94,10 @@
         "say": "Which arrow? The carrot is up. Which arrow points up?",
         "options": [{"text": "↓"}, {"text": "↑"}, {"text": "→"}],
         "answer": 1,
-        "hints": ["Point to the sky. Which arrow points the same way?"]
+        "hints": [
+          "Which way is the sky?",
+          "Which arrow points to the top of the screen?"
+        ]
       },
       {
         "type": "choose",
@@ -102,8 +105,8 @@
         "options": [{"numeral": 2}, {"numeral": 3}, {"numeral": 4}],
         "answer": 1,
         "hints": [
-          "Hold up one finger for each arrow: right, right, down.",
-          "How many fingers are up?"
+          "If you hold up one finger for each arrow, how many are up?",
+          "How many times does the bunny land?"
         ]
       },
       {
@@ -118,14 +121,17 @@
         "grid": {"size": 3, "start": {"row": 0, "col": 0}, "goal": {"row": 2, "col": 2}},
         "hints": [
           "Does the bunny need to go down, across, or both?",
-          "Try going across first. How many squares? Then down: how many?"
+          "How many hops across, and then how many hops down?"
         ]
       },
       {
         "type": "program",
         "say": "Now the carrot is at the top. Which arrow will you use?",
         "grid": {"size": 4, "start": {"row": 3, "col": 0}, "goal": {"row": 0, "col": 0}},
-        "hints": ["Is the carrot above the bunny or below it?", "Count the squares going up."]
+        "hints": [
+          "Is the carrot above the bunny or below it?",
+          "How many hops up does it take to land on the carrot?"
+        ]
       },
       {
         "type": "program",
@@ -137,8 +143,8 @@
           "rocks": [{"row": 0, "col": 2}]
         },
         "hints": [
-          "The bunny can't hop on the rock. Could it go down a row, then across?",
-          "Go down one, across past the rock, then up."
+          "Where could the bunny go so it misses the rock?",
+          "If it goes down a row and across, how does it get back up?"
         ]
       },
       {
@@ -153,8 +159,8 @@
           "goalPicture": "bone"
         },
         "hints": [
-          "Can the dog go all the way up the side first?",
-          "Up, up, up, up, then across to the bone."
+          "Is there a side with no rocks on it?",
+          "If the dog goes all the way up first, which way is the bone?"
         ]
       },
       {

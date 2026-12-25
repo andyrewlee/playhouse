@@ -113,7 +113,7 @@
         "fix": {"picture": "cup", "name": "Rinse with water"},
         "hints": [
           "What do you use to rinse your mouth?",
-          "Look at the last step. Is cake for rinsing?"
+          "Which step would leave crumbs on your teeth?"
         ]
       },
       {
@@ -127,8 +127,8 @@
         "wrong": 1,
         "fix": {"picture": "read", "name": "Read a story"},
         "hints": [
-          "These are bedtime steps. Which one would keep everyone awake?",
-          "What is a quiet thing to do before bed?"
+          "Which one would keep everyone awake?",
+          "Which step is too noisy for bedtime?"
         ]
       },
       {
@@ -139,8 +139,8 @@
         "fix": {"arrow": "right"},
         "grid": {"size": 3, "start": {"row": 0, "col": 0}, "goal": {"row": 0, "col": 2}},
         "hints": [
-          "The carrot is in the same row. Should the bunny go down?",
-          "Which arrow points away from the carrot?"
+          "After each arrow, is the bunny closer to the carrot or farther away?",
+          "Which arrow takes the bunny out of the carrot's row?"
         ]
       },
       {
@@ -151,8 +151,8 @@
         "fix": {"arrow": "right"},
         "grid": {"size": 3, "start": {"row": 2, "col": 0}, "goal": {"row": 0, "col": 2}},
         "hints": [
-          "Follow the arrows with your finger. Where does the bunny end up?",
-          "After it goes right, should it go back left?"
+          "After each arrow, is the bunny closer to the carrot or farther away?",
+          "Which arrow undoes the hop before it?"
         ]
       },
       {
@@ -174,8 +174,8 @@
           "rocks": [{"row": 1, "col": 1}]
         },
         "hints": [
-          "Where is the rock? Which arrow makes the bunny bump it?",
-          "Test the first two arrows. Where does the bunny stop?"
+          "If you test one arrow at a time, where does the bunny get stuck?",
+          "Which arrow bumps the bunny into the rock?"
         ]
       },
       {
@@ -184,8 +184,8 @@
         "options": [{"picture": "thumbs-up", "text": "Yes"}, {"picture": "no-sign", "text": "No"}],
         "answer": 0,
         "hints": [
-          "Say each step. Does each one make sense?",
-          "Socks, then shoes, then the door. Is anything silly?"
+          "If you do each step in your head, does it work?",
+          "Is there any step that is silly or too early?"
         ]
       },
       {

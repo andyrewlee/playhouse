@@ -23,17 +23,17 @@ Five minutes. Print the picture graph mat. The squares on the mat are small. Whe
 
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them.*
 
-### Step 1. Guess: which kind is there most of? (2 min)
+### Step 1. Wonder: how can we find out? (2 min)
 
-**Do:** Dump the mixed pile on the table in one heap. Give your child a few seconds to look, then cover it again.
+**Do:** Dump the mixed pile on the table in one heap. Teddy leans over to look.
 
-> **Say:** "Blocks, animals and crayons, all mixed up. Which kind do you think there is the most of? Just guess."
+> **Say:** "Blocks, animals and crayons, all mixed up. Teddy wants to know which kind there is the most of. How could we find out for sure?"
 
-**Your child says or does:** Very often "blocks", because they take up the most room. Write their guess on paper: "We'll check it."
+**Your child says or does:** "Count them!" or "Put them in piles!" Say "Let's do that." Many just say "blocks", because they take up the most room. "You might be right. How could we show Teddy?"
 
 ### Step 2. Sort: three piles on the table (3 min)
 
-**Do:** Uncover the heap. Your child sorts it into three piles: blocks, animals, crayons.
+**Do:** Your child sorts it into three piles: blocks, animals, crayons.
 
 > **Say:** "Let's sort first. Every block goes in the block pile, every animal in the animal pile, every crayon in the crayon pile."
 
@@ -61,7 +61,7 @@ Five minutes. Print the picture graph mat. The squares on the mat are small. Whe
 
 **Do:** Put the paper graph next to the mat. Ask the questions one at a time and let your child point.
 
-> **Say:** "Which kind has the most? Which has the fewest? Put them in order, most to fewest. Was your guess right? What should we tell Teddy?"
+> **Say:** "Which kind has the most? Which has the fewest? Put them in order, most to fewest. What should we tell Teddy?"
 
 **Your child says or does:** "Crayons, then blocks, then animals. Teddy, big doesn't mean more!" If they mix up most and fewest, spread your arms wide for most and bring your hands close for fewest.
 
