@@ -93,8 +93,8 @@
         "options": [{"text": "300 + 147"}, {"text": "290 + 145"}, {"text": "300 + 143"}],
         "answer": 2,
         "hints": [
-          "Move 2 from 145 over to 298. What does 298 become?",
-          "If 145 gives away 2, how much does it have left?"
+          "How many more does 298 need to make 300?",
+          "Move that many over from 145: how many are left there?"
         ]
       },
       {
@@ -106,8 +106,8 @@
         "options": [433, 443, 453],
         "answer": 443,
         "hints": [
-          "Make 298 into a friendly hundred first. How much does it need?",
-          "Take that much from 145. Now add the hundreds, then the tens and ones."
+          "How many more does 298 need to make 300?",
+          "Move 2 from the 145 to the 298, then add."
         ],
         "praise": "You made a friendly number and kept the total the same."
       },
@@ -120,8 +120,8 @@
         ],
         "answer": 0,
         "hints": [
-          "Build both sums with pieces. Do you have the same pieces each time?",
-          "Add each one. Do you get the same total both times?"
+          "Are the same two numbers in both sums?",
+          "Add each one: do you get the same total?"
         ]
       },
       {
@@ -130,8 +130,8 @@
         "options": [{"text": "324 + 561"}, {"text": "324 + 237"}, {"text": "561 + 237"}],
         "answer": 1,
         "hints": [
-          "Adding undoes taking away. Which two numbers should add up to 561?",
-          "What is left after taking away, and what was taken away? Put those two together."
+          "Which two numbers should add up to 561?",
+          "Put together what was left and what was taken away."
         ]
       },
       {
@@ -143,8 +143,8 @@
         "options": [205, 215, 305],
         "answer": 205,
         "hints": [
-          "Add 2 to both numbers: 505 take away 300. Is that easier?",
-          "Take away 3 hundreds from 505. What is left?"
+          "How many more does 298 need to make 300?",
+          "Add 2 to both numbers, then take away."
         ]
       },
       {
@@ -157,8 +157,8 @@
         ],
         "answer": 1,
         "hints": [
-          "Add the ones: 5 and 8. What do you do with 13 ones?",
-          "Add the tens: 7 and 4 and the new ten. Did Max write that?"
+          "What do the ones make, 5 and 8?",
+          "Did Max add the new ten from the ones, and the new hundred from the tens?"
         ]
       },
       {

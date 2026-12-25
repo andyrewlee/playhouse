@@ -80,8 +80,8 @@
         "options": [7, 8, 9],
         "answer": 8,
         "hints": [
-          "Touch one pair at a time and count by 2s.",
-          "Count the socks on the left side, then keep counting on the right side."
+          "How many socks are in each pair?",
+          "Touch one pair at a time and count by 2s."
         ]
       },
       {
@@ -91,7 +91,7 @@
         "answer": 1,
         "hints": [
           "Does every sock have a partner?",
-          "Even means every one has a partner. Odd means one is left over. Which fits these socks?"
+          "Even means every one has a partner, and odd means one is left over."
         ]
       },
       {
@@ -104,8 +104,8 @@
         "options": [6, 7, 8],
         "answer": 7,
         "hints": [
-          "Count the pairs first, then the shoe at the end.",
-          "Each full row has 2 shoes. Count on 1 for the shoe with no partner."
+          "Which shoe has no partner?",
+          "Count the pairs by 2s, then count on 1."
         ]
       },
       {
@@ -115,7 +115,7 @@
         "answer": 1,
         "hints": [
           "Is any shoe left without a partner?",
-          "Think of the rule. What does one left over tell you?"
+          "Even means every one has a partner, and odd means one is left over."
         ]
       },
       {
@@ -124,8 +124,8 @@
         "options": [{"numeral": 0}, {"numeral": 1}, {"numeral": 2}],
         "answer": 0,
         "hints": [
-          "Make pairs as you count: 2, 4, 6 and keep going. Do you land on 12?",
-          "12 buttons make 6 pairs. Is any button without a partner?"
+          "Count by 2s: do you land on 12?",
+          "12 buttons make 6 pairs: is any button without a partner?"
         ]
       },
       {
@@ -141,8 +141,8 @@
           {"numeral": 16, "bin": 1}
         ],
         "hints": [
-          "Make pairs in your head or with your fingers for each number.",
-          "Try 5 first: 2 pairs, and how many left over?"
+          "Can you make pairs with that many fingers?",
+          "Is one left over, or none?"
         ]
       },
       {
@@ -151,8 +151,8 @@
         "options": [{"text": "11 apples"}, {"text": "13 apples"}, {"text": "18 apples"}],
         "answer": 2,
         "hints": [
-          "Picture pairing each group. Which groups have one apple without a partner?",
-          "11 and 13 each have one left over. Check the last group."
+          "Which groups have one apple without a partner?",
+          "Count by 2s: which of these numbers do you land on?"
         ]
       },
       {

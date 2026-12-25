@@ -74,14 +74,14 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "ou and ow can say the sound in cloud and cow. oi and oy say the sound in coin and boy.", "show": [{"text": "ou"}, {"text": "ow"}, {"text": "oi"}, {"text": "oy"}]},
+      {"type": "show", "say": "ou and ow can say the sound in loud and cow. oi and oy say the sound in oil and boy.", "show": [{"text": "ou"}, {"text": "ow"}, {"text": "oi"}, {"text": "oy"}]},
       {
         "type": "read-word",
         "say": "Read the word. Then find its picture.",
         "word": "mouse",
         "options": [{"picture": "moth"}, {"picture": "mouse"}],
         "answer": 1,
-        "hints": ["Find the team after the m. What does ou say in cloud?", "Read m, then ou as in cloud, then s. The e is silent."]
+        "hints": ["Which letters work together as a team?", "The team ou says the sound in loud, and the e is silent."]
       },
       {
         "type": "read-word",
@@ -89,14 +89,14 @@
         "word": "coin",
         "options": [{"picture": "coin"}, {"picture": "corn"}],
         "answer": 0,
-        "hints": ["Look at the letters after the o. Is it oi or or?", "oi says the sound in boy. Read c, then oi, then n."]
+        "hints": ["Which two letters come after the first letter?", "The team oi says the sound in boy."]
       },
       {
         "type": "choose",
         "say": "Which word has the sound you hear in boy?",
         "options": [{"text": "join"}, {"text": "jog"}, {"text": "joke"}],
         "answer": 0,
-        "hints": ["Look at the letters after the o in each word.", "One word has a short o and one has silent e. Which one has o and i together?"]
+        "hints": ["What letter comes after the o in each word?", "Look for o and i side by side."]
       },
       {
         "type": "sort",
@@ -110,28 +110,28 @@
           {"text": "toy", "bin": 1},
           {"text": "point", "bin": 1}
         ],
-        "hints": ["Find the team in each word first.", "ou and ow say the sound in cow. oi and oy say the sound in boy."]
+        "hints": ["Which vowel team is in the word?", "The teams ou and ow go with cow, and oi and oy go with boy."]
       },
       {
         "type": "choose",
         "say": "oy usually comes at the end of a word. Which word is spelled the right way?",
         "options": [{"text": "enjoi"}, {"text": "enjoy"}],
         "answer": 1,
-        "hints": ["Where is the sound in this word: in the middle or at the end?", "The sound is at the end, so use the team that sits at the end."]
+        "hints": ["Is the sound in the middle of the word or at the end?", "Use the team that sits at the end of a word."]
       },
       {
         "type": "choose",
         "say": "Read the sentence: The clown has a red nose. Which word in it has ow as in cow?",
         "options": [{"text": "nose"}, {"text": "red"}, {"text": "clown"}],
         "answer": 2,
-        "hints": ["Which words have the letters o and w together?", "Only one word has ow. Read it with the sound in cow."]
+        "hints": ["Which of these words has o and w together?", "Read each word and listen for the sound in cow."]
       },
       {
         "type": "choose",
         "say": "ow can say o, as in snow. Which word has ow saying o?",
         "options": [{"text": "growl"}, {"text": "grow"}, {"text": "gown"}],
         "answer": 1,
-        "hints": ["Read each word with the sound in cow first. Which one is not a real word that way?", "Now read that word with long o, as in snow."]
+        "hints": ["Which one is not a real word with the sound in cow?", "Now read it with the name of o, as in snow."]
       },
       {
         "type": "build-word",
@@ -139,7 +139,7 @@
         "look": {"picture": "cloud"},
         "word": "cloud",
         "letters": ["c", "l", "o", "u", "d", "w"],
-        "hints": ["Say the sounds: /k/ /l/, then the sound in cow, then /d/.", "The sound is in the middle, so use ou, not ow."]
+        "hints": ["What sounds do you hear in the name?", "The sound in cow is in the middle here, so use ou."]
       },
       {"type": "done", "say": "You can read ou, ow, oi and oy! Now let's play away from the screen.", "offscreen": "Cow or boy: read word cards like loud, town, boil, joy, found and frown. Your child puts each one on the cow plate or the boy plate and points to the team."}
     ]

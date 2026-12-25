@@ -78,7 +78,7 @@
         "options": [52, 62, 72],
         "answer": 62,
         "hints": [
-          "Take away the tens first. 86 minus 20 is how many?",
+          "What is 86 take away 2 tens?",
           "Now take 4 ones away from 66."
         ],
         "praise": "You took away tens, then ones."
@@ -93,7 +93,7 @@
         "answer": 22,
         "hints": [
           "5 tens take away 3 tens is how many tens?",
-          "9 ones take away 7 ones is how many ones?"
+          "Now take 7 ones away from 9 ones, and put the two parts together."
         ]
       },
       {
@@ -102,8 +102,8 @@
         "options": [{"numeral": 27}, {"numeral": 63}, {"numeral": 25}],
         "answer": 0,
         "hints": [
-          "Count back by tens from 67: 57, 47 and so on. How many jumps is 4 tens?",
-          "After 3 jumps you are on 37. Jump one more ten."
+          "Count back by tens: what comes after 67?",
+          "Say 57, 47, and keep going until you have jumped 4 times."
         ]
       },
       {
@@ -126,8 +126,8 @@
         "options": [{"text": "25 + 23 = 48"}, {"text": "48 + 23 = 71"}, {"text": "25 + 48 = 73"}],
         "answer": 0,
         "hints": [
-          "A check adds the answer to the number you took away. What did you take away?",
-          "Look for the fact that comes back to the number you started with."
+          "Which number did you take away?",
+          "Add the answer and that number: do you get back to the start?"
         ]
       },
       {

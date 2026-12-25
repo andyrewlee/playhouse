@@ -77,7 +77,7 @@
         "answer": 17,
         "hints": [
           "How far is it from 37 to 40?",
-          "From 40 to 54 is how far? Add the two jumps."
+          "Now how far is it from 40 to 54?"
         ],
         "praise": "You counted up through the next ten."
       },
@@ -91,7 +91,7 @@
         "answer": 5,
         "hints": [
           "How far is it from 66 to 70?",
-          "70 to 71 is 1 more. Add the jumps."
+          "Now how far is it from 70 to 71?"
         ]
       },
       {
@@ -103,8 +103,8 @@
         "options": [36, 44, 46],
         "answer": 36,
         "hints": [
-          "Count up from 64. How far is it to 70?",
-          "How many tens from 70 to 100? Add that to your first jump."
+          "How far is it from 64 to 70?",
+          "Now how many tens from 70 to 100?"
         ]
       },
       {
@@ -113,7 +113,7 @@
         "options": [{"text": "35 + 47 = 82"}, {"text": "82 + 35 = 117"}, {"text": "35 + 45 = 80"}],
         "answer": 0,
         "hints": [
-          "In 82 minus 35, the whole is 82. In an addition fact, where does the whole go?",
+          "Which number is the whole in 82 minus 35?",
           "Find the fact where 35 and another number make 82."
         ]
       },
@@ -123,8 +123,8 @@
         "options": [{"text": "Yes"}, {"text": "No"}],
         "answer": 1,
         "hints": [
-          "Add the answer and the part taken away: 73 and 27. What do 3 ones and 7 ones make?",
-          "Does 73 plus 27 come back to 90?"
+          "What do you get when you add 73 and 27?",
+          "Is that the 90 you started with?"
         ]
       },
       {
@@ -136,8 +136,8 @@
         "options": [28, 32, 38],
         "answer": 28,
         "hints": [
-          "29 plus 1 is 30. How far is it from 30 to 57?",
-          "Add the 1 to that jump."
+          "How far is it from 29 to 30?",
+          "Now how far is it from 30 to 57?"
         ]
       },
       {

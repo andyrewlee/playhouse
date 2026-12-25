@@ -80,8 +80,8 @@
         "options": [{"text": "penny"}, {"text": "nickel"}, {"text": "dime"}, {"text": "quarter"}],
         "answer": 2,
         "hints": [
-          "This coin is the smallest in size, but it is not worth the least.",
-          "A nickel is 5¢. Which coin is worth the same as two nickels?"
+          "How much is each coin worth?",
+          "Which coin is worth the same as two nickels?"
         ]
       },
       {
@@ -91,8 +91,8 @@
         "options": [{"text": "7¢"}, {"text": "34¢"}, {"text": "43¢"}],
         "answer": 1,
         "hints": [
-          "Count the dimes by 10s. How many cents are the dimes worth?",
-          "Now count on 1 for each penny from there."
+          "How much are the dimes worth?",
+          "Now count on 1 for each penny."
         ]
       },
       {
@@ -101,8 +101,8 @@
         "options": [{"text": "27¢"}, {"text": "45¢"}, {"text": "50¢"}],
         "answer": 1,
         "hints": [
-          "Start with the quarter, because it's worth the most. What do you say first?",
-          "From 25, count on 10 for each dime. Where do you land?"
+          "Which coin is worth the most?",
+          "Start at 25 and count on 10 for each dime."
         ],
         "praise": "You started with the quarter and counted on. That's the fast way."
       },
@@ -113,8 +113,8 @@
         "options": [{"text": "53¢"}, {"text": "58¢"}, {"text": "63¢"}],
         "answer": 1,
         "hints": [
-          "Start with the coins worth the most. Count them first, then count on.",
-          "The two quarters are 25, 50. Count on 5 for the nickel, then 1 for each penny."
+          "Which coins are worth the most?",
+          "Say 25, 50, then count on 5 for the nickel and 1 for each penny."
         ]
       },
       {
@@ -123,8 +123,8 @@
         "options": [{"model": {"kind": "coins", "coins": ["quarter", "nickel"]}}, {"model": {"kind": "coins", "coins": ["nickel", "nickel", "nickel"]}}, {"model": {"kind": "coins", "coins": ["dime", "dime", "penny"]}}],
         "answer": 0,
         "hints": [
-          "Count each set, starting with its biggest coin.",
-          "3 nickels is 5, 10, 15. Is that enough? Try the quarter and the nickel."
+          "How much is the first set worth?",
+          "Count each set, starting with its biggest coin."
         ]
       },
       {
@@ -133,8 +133,8 @@
         "options": [{"text": "Kai"}, {"text": "Lena"}, {"text": "They have the same"}],
         "answer": 0,
         "hints": [
-          "More coins doesn't always mean more money. Count Kai's dimes by 10s.",
-          "Now count Lena's coins: start at 25 and count on by 5s. Whose number is bigger?"
+          "How much are Kai's dimes worth?",
+          "Now count Lena's coins: start at 25 and count on by 5s."
         ]
       },
       {
@@ -143,8 +143,8 @@
         "options": [{"text": "45¢"}, {"text": "$45"}, {"text": "¢45"}],
         "answer": 0,
         "hints": [
-          "The dollar sign is for dollars. Is forty-five cents dollars or cents?",
-          "The cent sign goes after the number, like 10¢. Which card does that?"
+          "Is forty-five cents dollars or cents?",
+          "The cent sign goes after the number."
         ]
       },
       {

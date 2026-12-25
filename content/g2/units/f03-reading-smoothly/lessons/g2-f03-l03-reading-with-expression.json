@@ -72,7 +72,7 @@
         "say": "Read: \"Can I try again?\" Jay whispered. How should your voice sound?",
         "options": [{"text": "loud and proud"}, {"text": "soft, and going up at the end"}, {"text": "flat, like a robot"}],
         "answer": 1,
-        "hints": ["Look at the said-word. How do you say something when you whisper?", "Look at the end mark. Is it asking or telling?"]
+        "hints": ["How do you say something when you whisper?", "Now look at the end mark: is it asking or telling?"]
       },
       {
         "type": "choose",
@@ -86,14 +86,14 @@
         "say": "Which said-word tells you to read a line in a loud, happy voice?",
         "options": [{"text": "whispered"}, {"text": "groaned"}, {"text": "cheered"}],
         "answer": 2,
-        "hints": ["Say each word out loud. Which one is quiet?", "Which one do people do at a game when their team wins?"]
+        "hints": ["How does each of these words sound out loud?", "Which one do people do at a game when their team wins?"]
       },
       {
         "type": "choose",
         "say": "Read: He lifted it slowly... and turned it over. What do the three dots tell your voice?",
         "options": [{"text": "Pause, like something is about to happen."}, {"text": "Read faster."}, {"text": "The story is over."}],
         "answer": 0,
-        "hints": ["Is the sentence over at the three dots? What comes after them?", "Jay is being careful. Do you rush or wait a moment?"]
+        "hints": ["Is the sentence over at the three dots?", "Jay is being careful: do you rush or wait a moment?"]
       },
       {
         "type": "sort",
@@ -105,16 +105,16 @@
           {"text": "Just one more time?", "bin": 0},
           {"text": "Whoa!", "bin": 1}
         ],
-        "hints": ["Look at the end mark of each line.", "A question mark asks. An exclamation mark is strong and excited."]
+        "hints": ["What mark is at the end of the line?", "A question mark asks, and an exclamation mark is excited."]
       },
       {
         "type": "choose",
         "say": "Read: \"That is the best pancake I have ever seen,\" said June. Whose voice should you use for those words?",
         "options": [{"text": "Dad's"}, {"text": "June's"}, {"text": "Jay's"}],
         "answer": 1,
-        "hints": ["Find the said-word. Who is right next to it?", "The words in quotation marks belong to the person who said them. Who said them?"]
+        "hints": ["Who is right next to the said-word?", "The words in quotation marks belong to the person who said them."]
       },
-      {"type": "say-aloud", "say": "Read this the way Jay would say it: \"I did it!\" cheered Jay. \"That is the best flip ever!\"", "hints": ["How does Jay feel when the pancake lands in the pan?", "Look at the end marks and the said-word cheered. Read it again with that feeling."]},
+      {"type": "say-aloud", "say": "Read this the way Jay would say it: \"I did it!\" cheered Jay. \"That is the best flip ever!\"", "hints": ["How does Jay feel when the pancake lands in the pan?", "Look at the end marks and the word cheered, then read it again."]},
       {"type": "done", "say": "Your voice showed how the characters felt! Now let's read away from the screen.", "offscreen": "Read Pancake Morning to someone at home. Use a different voice for Dad, June and Jay."}
     ]
   }

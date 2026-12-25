@@ -70,28 +70,28 @@
         "say": "The page says: An octopus has eight arms. Mia read: An octopus has eight ants. Why should Mia go back?",
         "options": [{"text": "It doesn't make sense."}, {"text": "She read it too slowly."}, {"text": "She read every word right."}],
         "answer": 0,
-        "hints": ["Think about an octopus. What does it really have?", "Does an octopus having eight ants make sense?"]
+        "hints": ["What does an octopus really have eight of?", "Does an octopus having eight ants make sense?"]
       },
       {
         "type": "choose",
         "say": "The page says: The suckers help it grab food. Which reading looks right and makes sense?",
         "options": [{"text": "The sockets help it grab food."}, {"text": "The stickers help it grab food."}, {"text": "The suckers help it grab food."}],
         "answer": 2,
-        "hints": ["Look at the first letters of the word on the page: s, u. Which readings start that way?", "Now check the rest of the letters, c, k, e, r, s."]
+        "hints": ["What are the first letters of the long word on the page?", "Now check the rest of its letters, c, k, e, r, s."]
       },
       {
         "type": "choose",
         "say": "Read: An octopus can ___ through a very small gap. Which word fits the blank?",
         "options": [{"text": "sneeze"}, {"text": "squeeze"}, {"text": "squeak"}],
         "answer": 1,
-        "hints": ["Try each word in the sentence. Which one tells how an octopus gets through a gap?", "An octopus has no bones, so it can press its soft body small. Which word means that?"]
+        "hints": ["Which one tells how to get through a small gap?", "An octopus has no bones, so it can press its body small."]
       },
       {
         "type": "choose",
         "say": "Ben read: The octopus swim away fast. It does not sound right. What should Ben fix?",
         "options": [{"text": "Change fast to slow."}, {"text": "Change swim to swims."}, {"text": "Change octopus to fish."}],
         "answer": 1,
-        "hints": ["Say it out loud. Which word sounds wrong?", "Which word tells what the octopus does? Does it need an ending, like jumps or runs?"]
+        "hints": ["Which word sounds wrong when you say it out loud?", "Does the word that tells what the octopus does need an ending?"]
       },
       {
         "type": "sort",
@@ -103,7 +103,7 @@
           {"text": "It hides by changing its color.", "bin": 0},
           {"text": "The octopus lives in the oven.", "bin": 1}
         ],
-        "hints": ["Picture each sentence in your head. Could it really happen?", "Look for a word that doesn't fit the ocean."]
+        "hints": ["Could it really happen?", "Look for a word that doesn't fit the ocean."]
       },
       {
         "type": "choose",
@@ -112,7 +112,7 @@
         "answer": 2,
         "hints": ["If you skip the page, will you know what it said?", "What can the other words in the sentence tell you?"]
       },
-      {"type": "say-aloud", "say": "Read this to your grown-up. If something sounds wrong, go back and fix it: When danger comes near, the octopus squirts a cloud of ink and swims away.", "hints": ["Read it once, pointing under each word. Did every word make sense?", "Read it again and check the endings on squirts and swims."]},
+      {"type": "say-aloud", "say": "Read this to your grown-up. If something sounds wrong, go back and fix it: When danger comes near, the octopus squirts a cloud of ink and swims away.", "hints": ["Did every word make sense?", "Read it again and check the endings on squirts and swims."]},
       {"type": "done", "say": "You caught your mistakes and fixed them, just like a strong reader! Now let's read away from the screen.", "offscreen": "Silly sentence switch: a grown-up reads a sentence with one wrong word, and you catch it and fix it."}
     ]
   }

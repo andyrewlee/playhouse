@@ -82,8 +82,8 @@
         "options": [8, 15, 18],
         "answer": 15,
         "hints": [
-          "How many hearts are in one column, from top to bottom?",
-          "There are 5 columns of 3. Add 3 + 3 + 3 + 3 + 3."
+          "How many hearts are in one column, top to bottom?",
+          "Count by 3s, once for each column."
         ]
       },
       {
@@ -93,8 +93,8 @@
         "options": [{"text": "4 + 4"}, {"text": "2 + 2 + 2 + 2"}, {"text": "2 + 4"}],
         "answer": 1,
         "hints": [
-          "A column goes up and down. How many are in each column?",
-          "There are 4 columns. Write the number in one column 4 times."
+          "How many squares are in one column?",
+          "Write that number once for every column."
         ]
       },
       {
@@ -104,8 +104,8 @@
         "options": [{"text": "3 + 3 + 3"}, {"text": "5 + 3"}, {"text": "3 + 3 + 3 + 3 + 3"}],
         "answer": 2,
         "hints": [
-          "A column goes up and down. How many columns are there?",
-          "Each column has 3, one from each row. Write a 3 for every column."
+          "How many squares are in one column?",
+          "Write that number once for every column."
         ]
       },
       {
@@ -114,8 +114,8 @@
         "options": [{"text": "Yes"}, {"text": "No"}],
         "answer": 0,
         "hints": [
-          "Work out 5 + 5 + 5 + 5 first.",
-          "Now work out 4 + 4 + 4 + 4 + 4. Are the two totals the same?"
+          "What do four 5s make?",
+          "Now what do five 4s make?"
         ]
       },
       {
@@ -128,8 +128,8 @@
         "options": [12, 16, 20],
         "answer": 16,
         "hints": [
-          "How many coins in one row? How many rows?",
-          "4 + 4 is 8. Add the other two rows of 4."
+          "How many coins are in one row?",
+          "4 and 4 make 8: now add the other two rows."
         ]
       },
       {
@@ -138,8 +138,8 @@
         "options": [{"numeral": 9}, {"numeral": 20}, {"numeral": 24}],
         "answer": 1,
         "hints": [
-          "Write a 4 for each column: 4 + 4 + 4 + 4 + 4.",
-          "4 + 4 is 8, and two more columns make 16. Add the last column."
+          "How many crayons are in one column?",
+          "Write a 4 for each of the 5 columns and add them."
         ]
       },
       {
@@ -148,8 +148,8 @@
         "options": [{"text": "3 + 3"}, {"text": "2 + 3"}, {"text": "2 + 2"}],
         "answer": 0,
         "hints": [
-          "2 + 2 + 2 means 3 rows of 2. How many columns does that make?",
-          "Each column has one from every row. How many are in each column?"
+          "How many rows are there in 2 + 2 + 2?",
+          "Draw 3 rows of 2 dots, then count down each column."
         ]
       },
       {

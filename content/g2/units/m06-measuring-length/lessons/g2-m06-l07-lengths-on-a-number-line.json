@@ -87,8 +87,8 @@
         "missing": [30, 70],
         "options": [30, 35, 70],
         "hints": [
-          "Count by tens from 0 and point to each mark as you say it.",
-          "What comes after 20 when you count by tens? What comes after 60?"
+          "Count by tens: what comes after 20?",
+          "Now what comes after 60?"
         ]
       },
       {
@@ -100,8 +100,8 @@
         "missing": [15, 40],
         "options": [15, 40, 42],
         "hints": [
-          "Count by fives from 0 and point to each mark.",
-          "What comes after 10 when you count by fives? What comes after 35?"
+          "Count by fives: what comes after 10?",
+          "Now what comes after 35?"
         ]
       },
       {
@@ -111,8 +111,8 @@
         "options": [{"text": "9 spaces"}, {"text": "10 spaces"}, {"text": "8 spaces"}],
         "answer": 0,
         "hints": [
-          "Count the spaces between the marks, not the marks.",
-          "Put your finger on 0. Jump one space at a time and count each jump until you reach the dot."
+          "Can you count the spaces, not the marks?",
+          "Put your finger on 0 and count each jump to the dot."
         ]
       },
       {
@@ -124,7 +124,7 @@
         "options": [51, 61, 71],
         "answer": 61,
         "hints": [
-          "Jump the tens first. Where do you land after 2 jumps of ten?",
+          "Where do you land after 2 jumps of ten?",
           "Now jump the 5 ones from there, one at a time."
         ]
       },
@@ -138,7 +138,7 @@
         "answer": 44,
         "hints": [
           "Are you jumping forward or back?",
-          "Jump back by tens: the first jump lands on 64. Keep going."
+          "Jump back 3 tens, one at a time."
         ]
       },
       {
@@ -151,8 +151,8 @@
         "options": [35, 45, 131],
         "answer": 35,
         "hints": [
-          "Jump to the next ten first: from 48 to 50.",
-          "Then count the tens from 50 to 80, then the ones to 83. Add up your jumps."
+          "How far is it from 48 to 50?",
+          "Now jump from 50 to 80, then on to 83."
         ]
       },
       {
@@ -161,8 +161,8 @@
         "options": [{"text": "Start at 25 and jump back 60."}, {"text": "Start at 60 and jump forward 25."}, {"text": "Start at 60 and jump back 25."}],
         "answer": 2,
         "hints": [
-          "Where does a take-away start: at the first number or the second?",
-          "Taking away makes the number smaller. Which way do you jump?"
+          "Where does a take-away start, at the first number or the second?",
+          "Taking away makes the number smaller: which way do you jump?"
         ]
       },
       {

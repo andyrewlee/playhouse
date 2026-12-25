@@ -87,8 +87,8 @@
         "options": [49, 59, 69],
         "answer": 59,
         "hints": [
-          "Draw a bar for each ribbon, end to end. Does the whole get longer or shorter?",
-          "Add the tens: 20 and 30. Then add the ones: 4 and 5."
+          "Does the ribbon get longer or shorter?",
+          "Add the tens, 20 and 30, then the ones, 4 and 5."
         ]
       },
       {
@@ -114,8 +114,8 @@
         "options": [26, 36, 56],
         "answer": 26,
         "hints": [
-          "Which do you know: the first part, the second part or the whole?",
-          "15 plus what makes 41? Jump to 20 first, then on to 41."
+          "Do you know how far the snail crawled in all?",
+          "Jump from 15 to 20, then on to 41."
         ]
       },
       {
@@ -128,7 +128,7 @@
         "answer": 35,
         "hints": [
           "Which snake is longer, the green or the blue?",
-          "The blue snake is shorter by 17. Take away 10, then take away 7."
+          "The blue snake is 17 shorter, so take away 10, then 7."
         ]
       },
       {
@@ -137,8 +137,8 @@
         "options": [{"text": "90 + 65 = ?"}, {"text": "90 - ? = 65"}, {"text": "65 - 90 = ?"}],
         "answer": 1,
         "hints": [
-          "What do you know: the board before, the piece, or the board after?",
-          "Start with the whole board, take away the piece you don't know, and what is left?"
+          "How long was the board at the start?",
+          "Start with the whole board and take away the piece you don't know."
         ]
       },
       {
@@ -152,7 +152,7 @@
         "answer": 19,
         "hints": [
           "Was the pencil longer or shorter before it was sharpened?",
-          "What number take away 6 leaves 13? Count on 6 from 13."
+          "Put the 6 back: count on 6 from 13."
         ]
       },
       {

@@ -77,8 +77,8 @@
         "options": [{"numeral": 8}, {"numeral": 6}, {"numeral": 12}],
         "answer": 0,
         "hints": [
-          "How many rows are there? How many eggs in each row?",
-          "Write a 4 for each row: 4 + 4."
+          "How many eggs are in one row?",
+          "Write a 4 for each row and add them."
         ]
       },
       {
@@ -87,8 +87,8 @@
         "options": [{"text": "5 + 3 = 8"}, {"text": "3 + 3 + 3 = 9"}, {"text": "3 + 3 + 3 + 3 + 3 = 15"}],
         "answer": 2,
         "hints": [
-          "How many rows did Sam plant? Each row needs its own addend.",
-          "Each row has 3 carrots. Which equation has a 3 for every row?"
+          "How many rows did Sam plant?",
+          "Which equation has a 3 for every row?"
         ]
       },
       {
@@ -101,7 +101,7 @@
         "options": [7, 10, 12],
         "answer": 10,
         "hints": [
-          "How many rows of crayons? How many in each row?",
+          "How many crayons are in one row?",
           "Add the rows: 5 + 5."
         ]
       },
@@ -111,8 +111,8 @@
         "options": [{"numeral": 8}, {"numeral": 16}, {"numeral": 12}],
         "answer": 1,
         "hints": [
-          "Write a 4 for each row. How many 4s?",
-          "4 + 4 is 8. Two more rows of 4 make another 8."
+          "How many stickers are in one row?",
+          "4 and 4 make 8: now add the other two rows."
         ]
       },
       {
@@ -121,8 +121,8 @@
         "options": [{"text": "They set out the same number"}, {"text": "Ana"}, {"text": "Ben"}],
         "answer": 0,
         "hints": [
-          "Add Ana's rows: 5 + 5.",
-          "Now add Ben's rows: 2 + 2 + 2 + 2 + 2. Compare the two totals."
+          "How many chairs are in Ana's rows?",
+          "Now add Ben's rows: five 2s."
         ]
       },
       {
@@ -135,8 +135,8 @@
         "options": [12, 16, 20],
         "answer": 16,
         "hints": [
-          "How many cupcakes in one row? How many rows?",
-          "4 + 4 is 8. Add the other two rows."
+          "How many cupcakes are in one row?",
+          "4 and 4 make 8: now add the other two rows."
         ]
       },
       {
@@ -145,7 +145,7 @@
         "options": [{"numeral": 9}, {"numeral": 25}, {"numeral": 20}],
         "answer": 2,
         "hints": [
-          "Write a 5 for each row: 5 + 5 + 5 + 5.",
+          "How many tulips are in one row?",
           "Count by 5s, once for each row."
         ]
       },

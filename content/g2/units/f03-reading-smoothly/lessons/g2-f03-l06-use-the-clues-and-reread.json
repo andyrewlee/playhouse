@@ -66,20 +66,20 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "Some words can be said two ways. Use the words around them as clues. If you get mixed up, go back and reread.", "show": {"text": "She saw a tear in the sail. A tear rolled down her cheek."}},
+      {"type": "show", "say": "Some words can be said two ways. Use the words around them as clues.", "show": {"text": "She saw a tear in the sail. A tear rolled down her cheek."}},
       {
         "type": "choose",
         "say": "Read: Ava saw a small tear in the sail. What does tear mean in this sentence?",
         "options": [{"text": "a rip or a hole"}, {"text": "a drop of water from your eye"}],
         "answer": 0,
-        "hints": ["Where is the tear? Look at the words after it.", "Can a sail cry? What could be wrong with a sail?"]
+        "hints": ["Where is the tear?", "Can a sail cry?"]
       },
       {
         "type": "choose",
         "say": "Read: A tear rolled down her cheek. What does tear mean in this sentence?",
         "options": [{"text": "a rip or a hole"}, {"text": "a drop of water from your eye"}],
         "answer": 1,
-        "hints": ["Where is the tear now? Find the word cheek.", "What rolls down your cheek when you are sad?"]
+        "hints": ["Where is the tear now?", "What rolls down your cheek when you are sad?"]
       },
       {
         "type": "choose",
@@ -93,7 +93,7 @@
         "say": "Read: The wind filled Ava's sail, and her little boat glided across the lake. What does glided mean?",
         "options": [{"text": "sank to the bottom"}, {"text": "moved smoothly and easily"}, {"text": "stopped still"}],
         "answer": 1,
-        "hints": ["The wind filled the sail. What does a boat do when the wind fills its sail?", "Read the next sentence: It passed one boat, then two. Was the boat moving?"]
+        "hints": ["What does a boat do when the wind fills its sail?", "Try each choice in the sentence in place of glided."]
       },
       {
         "type": "sort",
@@ -105,23 +105,23 @@
           {"text": "We read that book last week.", "bin": 0},
           {"text": "Will you read to me?", "bin": 1}
         ],
-        "hints": ["Look for time clue words like yesterday, last week or will.", "If it already happened, read sounds like the color red."]
+        "hints": ["Is there a time word, like yesterday or will?", "If it already happened, read sounds like the color red."]
       },
       {
         "type": "choose",
         "say": "Read: Then Ava wound a long string onto a spool, so she could pull the boat back to shore. What was the string for?",
         "options": [{"text": "to tie up her hair"}, {"text": "to fix the sail"}, {"text": "to pull the boat back"}],
         "answer": 2,
-        "hints": ["Read the part after the word so. It tells why.", "What did Ava want to do with the boat after the race?"]
+        "hints": ["What comes after the word so?", "The part after so tells why."]
       },
       {
         "type": "choose",
         "say": "You finish a page and you're mixed up about why Ava cried. What should you do?",
         "options": [{"text": "Guess and keep going."}, {"text": "Skip to the end."}, {"text": "Go back and reread the part just before she cried."}],
         "answer": 2,
-        "hints": ["If you guess, will you know what really happened?", "The answer is in words you already read. Where should you look?"]
+        "hints": ["If you guess, will you know what really happened?", "The answer is in words you already read."]
       },
-      {"type": "say-aloud", "say": "Read this to your grown-up: On race day, the wind was strong. Ava saw a small tear in the sail. Then tell what tear means here.", "hints": ["Read it once. Which way did you say tear? Does it rhyme with hair or with here?", "Where is the tear? Use that clue and read it again."]},
+      {"type": "say-aloud", "say": "Read this to your grown-up: On race day, the wind was strong. Ava saw a small tear in the sail. Then tell what tear means here.", "hints": ["Which way did you say tear?", "Where is the tear: in a sail or on a cheek?"]},
       {"type": "done", "say": "You used the clues and went back to reread, like a real reading detective! Now let's read away from the screen.", "offscreen": "Two-way word detective: a grown-up writes a sentence with read, wind, tear or close. You find the clue and read it the right way."}
     ]
   }

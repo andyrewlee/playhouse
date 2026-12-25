@@ -72,21 +72,21 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "More vowel teams! igh and ie say i, as in night and pie. ow and oe say o, as in snow and toe. ue and ew say the long u sound, as in blue and new.", "show": [{"text": "igh"}, {"text": "ie"}, {"text": "ow"}, {"text": "oe"}, {"text": "ue"}, {"text": "ew"}]},
+      {"type": "show", "say": "More vowel teams! igh and ie say i, as in right and lie. ow and oe say o, as in snow and toe. ue and ew say the long u sound, as in true and few.", "show": [{"text": "igh"}, {"text": "ie"}, {"text": "ow"}, {"text": "oe"}, {"text": "ue"}, {"text": "ew"}]},
       {
         "type": "read-word",
         "say": "Read the word. Then find its picture.",
         "word": "night",
         "options": [{"picture": "night"}, {"picture": "nest"}],
         "answer": 0,
-        "hints": ["Find the team first. The letters i, g and h work together.", "igh says the name of i. Read n, then igh, then t."]
+        "hints": ["Which letters work together as a team?", "The team igh says the name of i."]
       },
       {
         "type": "choose",
         "say": "Which word has the long i sound?",
         "options": [{"text": "light"}, {"text": "lift"}, {"text": "lit"}],
         "answer": 0,
-        "hints": ["Look for a vowel team in each word.", "Two words have one i closed in by a consonant. Which one has the igh team?"]
+        "hints": ["Which word has a vowel team?", "The team igh says the name of i."]
       },
       {
         "type": "sort",
@@ -100,14 +100,14 @@
           {"text": "blue", "bin": 2},
           {"text": "new", "bin": 2}
         ],
-        "hints": ["Find the team in the word, then say its sound.", "igh and ie say i. ow and oe say o. ue and ew say the u sound in blue."]
+        "hints": ["Which vowel team is in the word?", "Say the word and listen for the name of i, o or u."]
       },
       {
         "type": "choose",
         "say": "Snow and toe both have a long o. Which word spells long o with ow?",
         "options": [{"text": "goat"}, {"text": "go"}, {"text": "grow"}],
         "answer": 2,
-        "hints": ["All three have a long o. Look at the letters after the o in each word.", "One word has oa and one has the o at the end. Which word has o and w together?"]
+        "hints": ["Which letters come after the first sounds in each word?", "Look for o and w side by side."]
       },
       {
         "type": "build-word",
@@ -115,7 +115,7 @@
         "look": {"picture": "pie"},
         "word": "pie",
         "letters": ["p", "i", "e", "g", "h"],
-        "hints": ["Say the sounds: /p/ and long i. Which team says i at the end of a short word?", "Use the team with two letters, not three."]
+        "hints": ["What sounds do you hear in the name?", "Use the long i team with two letters, not three."]
       },
       {
         "type": "read-word",
@@ -123,21 +123,21 @@
         "word": "bowl",
         "options": [{"picture": "bell"}, {"picture": "bowl"}],
         "answer": 1,
-        "hints": ["Find the team. What sound does ow make in snow?", "ow says o here. Read b, then ow, then l."]
+        "hints": ["Which letters work together as a team?", "The team ow says the name of o here."]
       },
       {
         "type": "choose",
         "say": "Read the sentence: The wind ___ my hat off. Which word fits?",
         "options": [{"text": "blue"}, {"text": "blew"}],
         "answer": 1,
-        "hints": ["Both words sound the same. Which one is a color?", "The other word tells what the wind did. It is spelled with ew."]
+        "hints": ["Which one is a color?", "The other word tells what the wind did."]
       },
       {
         "type": "choose",
         "say": "Which word has a long u sound?",
         "options": [{"text": "drop"}, {"text": "drum"}, {"text": "drew"}],
         "answer": 2,
-        "hints": ["Look for a vowel team in each word.", "Two words have one vowel closed in by a consonant. Which one has a team?"]
+        "hints": ["Which word has a vowel team?", "The team ew says the long u sound."]
       },
       {"type": "done", "say": "You can read six new vowel teams! Now let's play away from the screen.", "offscreen": "Team plates: read word cards like fight, pie, slow, toe, true and chew. Your child drops each card in the long i, long o or long u cup and points to the team that made the sound."}
     ]

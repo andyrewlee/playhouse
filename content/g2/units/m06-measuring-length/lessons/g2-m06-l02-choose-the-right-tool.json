@@ -109,8 +109,8 @@
         "options": [13, 24, 36],
         "answer": 24,
         "hints": [
-          "How many inches long is the ruler each time?",
-          "12 inches and 12 inches more. Add the tens, then the ones."
+          "How long is the ruler each time?",
+          "Add 12 and 12: the tens, then the ones."
         ]
       },
       {
@@ -120,7 +120,7 @@
         "answer": 1,
         "hints": [
           "Which unit does Nell want: inches or centimeters?",
-          "Which tool is marked in centimeters, and is long enough for a table?"
+          "Which tool is marked in centimeters and long enough for a table?"
         ]
       },
       {
@@ -129,8 +129,8 @@
         "options": [{"text": "a yardstick"}, {"text": "a meter stick"}, {"text": "They are the same length."}],
         "answer": 1,
         "hints": [
-          "A yardstick is 36 inches. A meter stick is 100 centimeters. Can you compare them side by side at home?",
-          "A meter is about 39 inches. Which is more inches, 36 or 39?"
+          "Can you put a yardstick and a meter stick side by side?",
+          "A yardstick is 36 inches, and a meter is about 39 inches."
         ]
       },
       {

@@ -66,34 +66,34 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "Each time you read a story again, it gets smoother, and you understand it better.", "show": {"text": "Read it. Read it again. Read it one more time!"}},
+      {"type": "show", "say": "Today you read a story again. Each time, listen for what changes.", "show": {"text": "Read it. Read it again. Read it one more time!"}},
       {
         "type": "choose",
         "say": "Why do good readers read a story more than once?",
         "options": [{"text": "to make it smoother and understand it better"}, {"text": "because they read it wrong"}, {"text": "to go as fast as they can"}],
         "answer": 0,
-        "hints": ["Think about your reading chart. What happened on your second reading?", "Is the point to race, or to sound good and understand the story?"]
+        "hints": ["What happened on your second reading?", "Is the point to race, or to sound good and understand the story?"]
       },
       {
         "type": "choose",
         "say": "Kim read a page three times. First reading: 7 slips. Second reading: 4 slips. Third reading: 1 slip. Which reading was the smoothest?",
         "options": [{"text": "the first reading"}, {"text": "the second reading"}, {"text": "the third reading"}],
         "answer": 2,
-        "hints": ["A slip is a bump. Does a smooth reading have lots of bumps or only a few?", "Find the reading with the fewest slips."]
+        "hints": ["Does a smooth reading have lots of bumps or only a few?", "Find the reading with the fewest slips."]
       },
       {
         "type": "choose",
         "say": "Why did the first snow fort fall down?",
         "options": [{"text": "A dog knocked it over."}, {"text": "The walls were too thin at the top."}, {"text": "The sun melted it."}],
         "answer": 1,
-        "hints": ["Was there a dog or a sunny sky in the story?", "Grace looked at the part still standing. What did she say about the walls?"]
+        "hints": ["Was there a dog or a sunny sky in the story?", "Think about what Grace said about the part still standing."]
       },
       {
         "type": "choose",
         "say": "What did Eli and Grace change when they built the fort again?",
         "options": [{"text": "They made a bigger window."}, {"text": "They built it inside the house."}, {"text": "They made the bottom of each wall wide and strong."}],
         "answer": 2,
-        "hints": ["Did the second fort have a bigger window or a smaller one?", "Think about what Grace said held up the first time. What did they make stronger?"]
+        "hints": ["Did the second fort have a bigger window or a smaller one?", "Think about which part held up the first time."]
       },
       {
         "type": "order",
@@ -108,7 +108,7 @@
         "answer": 0,
         "hints": ["Was the second fort better or worse than the first?", "What happens to your reading when you read a story again?"]
       },
-      {"type": "say-aloud", "say": "Read this to your grown-up, smooth and with expression: \"So we build it again,\" said Eli, \"but thicker this time.\"", "hints": ["Read it once slowly, pointing under each word.", "Now read it again the way Eli would say it, sure and ready to try."]},
+      {"type": "say-aloud", "say": "Read this to your grown-up, smooth and with expression: \"So we build it again,\" said Eli, \"but thicker this time.\"", "hints": ["Can you point under each word as you read?", "Read it again the way Eli would say it, sure and ready to try."]},
       {"type": "done", "say": "Your reading got smoother each time, and you knew the story better! Now let's read away from the screen.", "offscreen": "Read The Snow Fort one more time and add a bar to your reading chart."}
     ]
   }

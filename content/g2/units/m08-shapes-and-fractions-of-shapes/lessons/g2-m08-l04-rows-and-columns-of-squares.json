@@ -81,7 +81,7 @@
         "options": [6, 8, 10],
         "answer": 8,
         "hints": [
-          "How many tiles are in the top row? How many rows are there?",
+          "How many tiles are in the top row?",
           "Add the rows: 4 + 4."
         ]
       },
@@ -94,7 +94,7 @@
         "options": [7, 10, 12],
         "answer": 10,
         "hints": [
-          "Each row has 5 squares. How many rows are there?",
+          "How many rows are there?",
           "Add the two rows: 5 + 5."
         ]
       },
@@ -105,8 +105,8 @@
         "options": [{"text": "3 + 3"}, {"text": "3 + 1"}, {"text": "3 + 3 + 3"}],
         "answer": 2,
         "hints": [
-          "How many squares are in one row? Write that number once for each row.",
-          "There are 3 rows, so you need three 3s."
+          "How many squares are in one row?",
+          "Write that number once for every row."
         ]
       },
       {
@@ -115,8 +115,8 @@
         "options": [{"numeral": 6}, {"numeral": 8}, {"numeral": 10}],
         "answer": 1,
         "hints": [
-          "Each row has one square for each column. How many squares are in a row?",
-          "Write a 2 for each of the 4 rows: 2 + 2 + 2 + 2."
+          "How many squares are in one row?",
+          "Write a 2 for each of the 4 rows and add them."
         ]
       },
       {
@@ -125,8 +125,8 @@
         "options": [{"text": "No, the squares must be the same size"}, {"text": "Yes, they are all squares"}],
         "answer": 0,
         "hints": [
-          "Look at the size of each square. Do they all match?",
-          "Same-size squares means every square is exactly the same. Is the big one the same?"
+          "Are all the squares the same size?",
+          "To count squares fairly, every square has to match."
         ]
       },
       {
@@ -139,8 +139,8 @@
         "options": [8, 15, 20],
         "answer": 15,
         "hints": [
-          "How many tiles in one row? How many rows?",
-          "Skip count by the rows: 5, 10, and one more row."
+          "How many tiles are in one row?",
+          "Count by 5s, once for each row."
         ]
       },
       {

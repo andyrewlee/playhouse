@@ -68,13 +68,13 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "To read a long word, find the vowel sounds. A vowel team counts as one. Split between the consonants in the middle. Rain, bow. Rainbow.", "show": [{"text": "rain"}, {"text": "bow"}]},
+      {"type": "show", "say": "To read a long word, find the vowel sounds. A vowel team counts as one. Split between the consonants in the middle. Rain, coat. Raincoat.", "show": [{"text": "rain"}, {"text": "coat"}]},
       {
         "type": "choose",
         "say": "Where does sailboat split into syllables?",
         "options": [{"text": "sa | ilboat"}, {"text": "sail | boat"}, {"text": "sailb | oat"}],
         "answer": 1,
-        "hints": ["Find the two vowel teams. Each team stays together.", "The teams are ai and oa. Split between the l and the b."]
+        "hints": ["Which two vowel teams are in the word?", "Split between the two consonants in the middle."]
       },
       {
         "type": "read-word",
@@ -82,14 +82,14 @@
         "word": "rainbow",
         "options": [{"picture": "raindrop"}, {"picture": "rainbow"}],
         "answer": 1,
-        "hints": ["Both pictures start with rain. Read the second part.", "The second part is b, then ow as in snow."]
+        "hints": ["What does the second part of the word say?", "Both pictures start the same, so read what comes after rain."]
       },
       {
         "type": "choose",
         "say": "Where does mistake split into syllables?",
         "options": [{"text": "mist | ake"}, {"text": "m | istake"}, {"text": "mis | take"}],
         "answer": 2,
-        "hints": ["Find the vowels. The silent e stays with the last part.", "Two consonants, s and t, sit between the vowel sounds. Split between them."]
+        "hints": ["Which vowels do you hear in the word?", "Split between the two consonants in the middle."]
       },
       {
         "type": "read-word",
@@ -97,35 +97,35 @@
         "word": "snowman",
         "options": [{"picture": "snowman"}, {"picture": "snowball"}],
         "answer": 0,
-        "hints": ["Both pictures start with snow. Read the second part.", "The second part has a short a: /m/ /a/ /n/."]
+        "hints": ["What does the second part of the word say?", "Both pictures start the same, so read what comes after snow."]
       },
       {
         "type": "choose",
         "say": "Read the parts: ex, plain. Which word do they make?",
         "options": [{"text": "explain"}, {"text": "explore"}, {"text": "expect"}],
         "answer": 0,
-        "hints": ["All three start with ex. Read the second part of each word.", "Look for the word whose second part has the ai team."]
+        "hints": ["What comes after ex in each word?", "Look for the ai team in the second part."]
       },
       {
         "type": "build-word",
         "say": "Spell the word that means the opposite of outside. Spell the first part, then the second.",
         "word": "inside",
         "letters": ["i", "n", "s", "i", "d", "e", "a"],
-        "hints": ["The first part has a short i. Which two letters spell it?", "The second part has a long i. It needs a silent e."]
+        "hints": ["What are the two sounds in the first part?", "The second part has a long i, so it needs a silent e."]
       },
       {
         "type": "choose",
         "say": "How many vowel sounds are in seaweed?",
         "options": [{"numeral": 2}, {"numeral": 4}, {"numeral": 3}],
         "answer": 0,
-        "hints": ["Find the vowel teams. Does a team make one sound, or a sound for each letter?", "ea makes one sound and ee makes one sound. Count the teams."]
+        "hints": ["Which vowel teams are in the word?", "Each team makes one sound, so count the teams."]
       },
       {
         "type": "choose",
         "say": "Which word has a long vowel in both syllables?",
         "options": [{"text": "sunset"}, {"text": "napkin"}, {"text": "daydream"}],
         "answer": 2,
-        "hints": ["Split each word and look for vowel teams or silent e.", "Two words have short vowels closed in by consonants. Which one has a team in each part?"]
+        "hints": ["Which words have a vowel team or a silent e?", "Look for a team in each part of the word."]
       },
       {"type": "done", "say": "You can read long words with long vowels! Now let's play away from the screen.", "offscreen": "Split and read: write mailbox, cupcake and highway on paper strips. Your child cuts each word between the syllables, reads the parts, then puts them back together and reads the word."}
     ]

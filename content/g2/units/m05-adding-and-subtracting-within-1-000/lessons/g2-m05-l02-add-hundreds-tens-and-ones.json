@@ -78,8 +78,8 @@
         "options": [667, 677, 687],
         "answer": 677,
         "hints": [
-          "Add the hundreds first: 4 hundreds and 2 hundreds. How many hundreds?",
-          "Now the tens: 1 ten and 6 tens. Then the ones: 3 and 4. Put the three parts together."
+          "What do the hundreds make, 400 and 200?",
+          "Now add the tens, then the ones."
         ],
         "praise": "You added each place to the same place."
       },
@@ -89,8 +89,8 @@
         "options": [{"text": "500 + 70 + 7"}, {"text": "5 + 7 + 7"}, {"text": "400 + 70 + 7"}],
         "answer": 0,
         "hints": [
-          "Add the hundreds first: 400 and 100. How much is that?",
-          "Now the tens: 2 tens and 5 tens. How many tens? Write them as a tens number."
+          "What do the hundreds make, 400 and 100?",
+          "Now add 2 tens and 5 tens, and write them as a tens number."
         ]
       },
       {
@@ -102,8 +102,8 @@
         "options": [870, 880, 890],
         "answer": 880,
         "hints": [
-          "6 hundreds and 2 hundreds make how many hundreds?",
-          "1 ten and 7 tens make how many tens? There are no ones to add."
+          "What do the hundreds make, 600 and 200?",
+          "Now add 1 ten and 7 tens."
         ]
       },
       {
@@ -116,8 +116,8 @@
         "options": [434, 444, 454],
         "answer": 444,
         "hints": [
-          "Start with the hundreds. 2 hundreds and how many more make 6 hundreds?",
-          "Do the same for the tens (5 tens and how many make 9 tens?) and the ones (4 and how many make 8?)."
+          "2 hundreds and how many more make 6 hundreds?",
+          "Now do the same for the tens, then the ones."
         ]
       },
       {
@@ -129,8 +129,8 @@
         "options": [877, 887, 897],
         "answer": 887,
         "hints": [
-          "705 has no tens. So how many tens are there in all?",
-          "Add the hundreds: 7 and 1. Add the ones: 5 and 2. The tens come only from 182."
+          "How many tens does 705 have?",
+          "Add the hundreds, then the tens, then the ones."
         ]
       },
       {
@@ -144,7 +144,7 @@
         "answer": 0,
         "hints": [
           "What is the 4 in 45 worth?",
-          "Teddy's answer has 7 hundreds. Where did the extra hundreds come from?"
+          "Is the 7 in 762 hundreds, tens or ones?"
         ],
         "praise": "You found the mistake by thinking about what the 4 is worth."
       },

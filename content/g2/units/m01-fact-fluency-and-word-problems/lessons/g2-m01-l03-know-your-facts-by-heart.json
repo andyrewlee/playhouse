@@ -78,8 +78,8 @@
         "options": [16, 17, 18],
         "answer": 17,
         "hints": [
-          "Make a ten: 9 needs 1. What is left of the 8?",
-          "10 + 7 is the same as 9 + 8. What is 10 + 7?"
+          "How many does 9 need to make 10?",
+          "Take 1 from the 8 to fill the ten: how many are left to add?"
         ]
       },
       {
@@ -91,8 +91,8 @@
         "options": [12, 13, 14],
         "answer": 13,
         "hints": [
-          "Which double is close by, 6 + 6 or 7 + 7?",
-          "6 + 6 is 12. Add 1 more."
+          "Which double is close to 6 + 7?",
+          "Work out 6 + 6, then add 1 more."
         ]
       },
       {
@@ -104,8 +104,8 @@
         "options": [11, 12, 13],
         "answer": 12,
         "hints": [
-          "Turn it around and start from the 8.",
-          "8 needs 2 to make 10. How many are left of the 4?"
+          "Which number is bigger, 4 or 8?",
+          "Take 2 from the 4 to make the 8 a ten: how many are left to add?"
         ]
       },
       {
@@ -117,8 +117,8 @@
         "options": [13, 14, 15],
         "answer": 14,
         "hints": [
-          "9 needs 1 to make 10.",
-          "Take 1 from the 5. What is 10 + 4?"
+          "How many does 9 need to make 10?",
+          "Take 1 from the 5 to fill the ten: how many are left to add?"
         ]
       },
       {
@@ -130,8 +130,8 @@
         "options": [14, 15, 16],
         "answer": 15,
         "hints": [
-          "Which double is close by?",
-          "7 + 7 is 14, and 8 is 1 more than 7."
+          "Which double is close to 8 + 7?",
+          "Work out 7 + 7, then add 1 more."
         ]
       },
       {
@@ -140,8 +140,8 @@
         "options": [{"text": "14 - 6 = 8"}, {"text": "14 - 4 = 10"}, {"text": "8 - 6 = 2"}],
         "answer": 0,
         "hints": [
-          "A fact family uses the same three numbers. What are they?",
-          "The numbers are 6, 8 and 14. Which fact uses only those?"
+          "Which three numbers are in this family?",
+          "Look for the fact with 6, 8 and 14 in it."
         ]
       },
       {
@@ -154,8 +154,8 @@
         "options": [8, 9, 10],
         "answer": 9,
         "hints": [
-          "What goes with 8 to make 17? Try a double first.",
-          "8 + 8 is 16. You need 1 more than that."
+          "Which double is close to 17?",
+          "Work out 8 + 8, then see how many more you need."
         ]
       },
       {

@@ -75,8 +75,8 @@
     "screens": [
       {
         "type": "show",
-        "say": "An even number splits into two equal groups. These 12 squares are 6 and 6, so 12 = 6 + 6.",
-        "show": {"model": {"kind": "array", "rows": 2, "columns": 6}}
+        "say": "An even number splits into two equal groups. These 8 squares are 4 and 4, so 8 = 4 + 4.",
+        "show": {"model": {"kind": "array", "rows": 2, "columns": 4}}
       },
       {
         "type": "equation",
@@ -88,8 +88,8 @@
         "answer": 18,
         "picture": "apple",
         "hints": [
-          "Think of 10 + 10 first. Is 9 + 9 more or less?",
-          "Each 9 is 1 less than 10. Take 2 away from 20."
+          "Is 9 + 9 more or less than 10 + 10?",
+          "Each 9 is 1 less than 10, so take 2 away from 20."
         ]
       },
       {
@@ -98,8 +98,8 @@
         "options": [{"text": "7 + 7"}, {"text": "6 + 8"}, {"text": "8 + 8"}],
         "answer": 0,
         "hints": [
-          "Equal addends are the same number. Which sums add a number to itself?",
-          "8 + 8 is 16. Which double makes 14?"
+          "Which sums add a number to itself?",
+          "Work out each double: which one makes 14?"
         ]
       },
       {
@@ -108,8 +108,8 @@
         "options": [{"numeral": 6}, {"numeral": 8}, {"numeral": 9}],
         "answer": 1,
         "hints": [
-          "Deal the counters one to Ana, one to Ben, back and forth.",
-          "Try 7 + 7. Is that 16, or too few?"
+          "Can you deal 16 counters, one to Ana and one to Ben?",
+          "Try 7 and 7: is that 16, or too few?"
         ]
       },
       {
@@ -118,8 +118,8 @@
         "options": [{"numeral": 10}, {"numeral": 20}, {"numeral": 15}],
         "answer": 2,
         "hints": [
-          "Try sharing each number. Which one has a counter left over?",
-          "10 is 5 + 5 and 20 is 10 + 10. What about the other number?"
+          "Which number has one left over when two teams share it?",
+          "Count by 2s: which of these do you skip?"
         ]
       },
       {
@@ -128,8 +128,8 @@
         "options": [{"text": "18 = 9 + 9"}, {"text": "18 = 10 + 8"}, {"text": "18 = 8 + 8"}],
         "answer": 0,
         "hints": [
-          "Equal addends are the same number. Which equations add a number to itself?",
-          "8 + 8 makes 16, not 18. Check the other double."
+          "Which equations add a number to itself?",
+          "Work out each double: which one makes 18?"
         ]
       },
       {
@@ -145,8 +145,8 @@
           {"text": "9 + 8", "bin": 1}
         ],
         "hints": [
-          "Look at both numbers in each sum. Are they the same?",
-          "5 + 5 uses 5 twice. Does 4 + 6 use one number twice?"
+          "Are the two numbers in the sum the same?",
+          "Does this sum use one number twice?"
         ]
       },
       {
@@ -155,8 +155,8 @@
         "options": [{"text": "Odd"}, {"text": "Even"}],
         "answer": 1,
         "hints": [
-          "6 + 6 is two equal teams of 6. Is a counter left over?",
-          "What do we call a number that shares into two equal teams with none left over?"
+          "Is a counter left over when 12 is 6 and 6?",
+          "Two equal teams with none left over: what do we call that number?"
         ]
       },
       {

@@ -66,27 +66,27 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "Hop and hope can both take -ing. Hop doubles its p: hopping. Hope drops its e: hoping. The spelling is a clue to the base word.", "show": [{"text": "hop"}, {"text": "hopping"}, {"text": "hope"}, {"text": "hoping"}]},
+      {"type": "show", "say": "Tap and tape can both take -ing. Tap doubles its p: tapping. Tape drops its e: taping. The spelling is a clue to the base word.", "show": [{"text": "tap"}, {"text": "tapping"}, {"text": "tape"}, {"text": "taping"}]},
       {
         "type": "choose",
         "say": "What is the base word in hopping?",
         "options": [{"text": "hop"}, {"text": "hope"}, {"text": "hopp"}],
         "answer": 0,
-        "hints": ["Hopping has two p letters. Take one away with the -ing.", "Is the o long or short in hopping? Which base word has a short o?"]
+        "hints": ["Is the o long or short in hopping?", "Hopping doubled its last letter before -ing."]
       },
       {
         "type": "choose",
         "say": "What is the base word in baking?",
         "options": [{"text": "bak"}, {"text": "bake"}, {"text": "back"}],
         "answer": 1,
-        "hints": ["The a in baking says its name. Which base word has a long a?", "Bake dropped a letter before -ing. Which letter?"]
+        "hints": ["Is the a long or short in baking?", "Baking dropped a quiet letter before -ing."]
       },
       {
         "type": "choose",
         "say": "Which word fits? Leo is ___ for snow tomorrow.",
         "options": [{"text": "hopping"}, {"text": "hopped"}, {"text": "hoping"}],
         "answer": 2,
-        "hints": ["The word comes from hope, with a long o. Does it have one p or two?", "One p means the base word had a silent e. Find the word with one p and -ing."]
+        "hints": ["What is Leo doing, jumping or wishing?", "One p means the base word had a silent e."]
       },
       {
         "type": "sort",
@@ -100,28 +100,28 @@
           {"text": "baked", "bin": 1},
           {"text": "babies", "bin": 2}
         ],
-        "hints": ["Find the base word first: run, ride, cry, big, bake, baby.", "Now look at the long word. Is a letter doubled, is the e gone, or is there an i where the y was?"]
+        "hints": ["What is the base word?", "Is a letter doubled, is an e gone, or is there an i in place of y?"]
       },
       {
         "type": "choose",
         "say": "What is the base word in happily?",
         "options": [{"text": "happ"}, {"text": "hap"}, {"text": "happy"}],
         "answer": 2,
-        "hints": ["Cover the suffix -ly. What is left?", "When a word ends with i before a suffix, the base word may end with y."]
+        "hints": ["What is left when you cover the suffix -ly?", "An i before a suffix often comes from a y."]
       },
       {
         "type": "build-word",
         "say": "Spell the word that fits: The cat is ___ on my lap. Double the last letter of the base word, then add -ing.",
         "word": "sitting",
         "letters": ["s", "i", "t", "t", "i", "n", "g", "e"],
-        "hints": ["First spell the base word. It is the opposite of stand.", "Add one more t, then i, n, g."]
+        "hints": ["What is the opposite of stand?", "Double its last letter, then add -ing."]
       },
       {
         "type": "choose",
         "say": "Read each sentence. Which one is spelled the right way?",
         "options": [{"text": "Mom is bakeing a cake."}, {"text": "Mom is baking a cake."}, {"text": "Mom is bakking a cake."}],
         "answer": 1,
-        "hints": ["Bake ends with a silent e. What happens to it before -ing?", "Bake has a long a, so the k is not doubled."]
+        "hints": ["What happens to the silent e in bake before -ing?", "Bake has a long a, so the k is not doubled."]
       },
       {"type": "done", "say": "You can find the base word even when it changes! Now let's play away from the screen.", "offscreen": "Change it: take the base word card hop. Your child writes hopping and hopped, then takes hope and writes hoping and hoped, and reads all four."}
     ]

@@ -91,8 +91,8 @@
         "options": [3, 4, 10],
         "answer": 4,
         "hints": [
-          "Line them up at 0. Which one sticks out past the other?",
-          "3 plus what makes 7? Count up from 3."
+          "Which one is longer?",
+          "Count up from 3 to 7."
         ]
       },
       {
@@ -104,7 +104,7 @@
         "options": [14, 16, 34],
         "answer": 16,
         "hints": [
-          "Which toy is longer? Start from that one.",
+          "Which toy is longer?",
           "Count up from 9 to 10, then from 10 to 25."
         ]
       },
@@ -114,8 +114,8 @@
         "options": [{"text": "Nothing. Ben is right."}, {"text": "Ben took away wrong."}, {"text": "The lengths are in different units."}],
         "answer": 2,
         "hints": [
-          "Look at the unit after each number. Are they the same?",
-          "Can you compare inches and centimeters by just taking away the numbers?"
+          "Which unit comes after each number?",
+          "Is one inch the same as one centimeter?"
         ]
       },
       {
@@ -137,7 +137,7 @@
         "options": [{"text": "5 inches"}, {"text": "6 inches"}, {"text": "17 inches"}],
         "answer": 0,
         "hints": [
-          "Where does the short stick end? Where does the long stick end?",
+          "Where does each stick end?",
           "Count the inch spaces from the 6 to the 11."
         ]
       },

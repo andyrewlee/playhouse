@@ -73,7 +73,7 @@
         "options": [{"text": "Yes"}, {"text": "No"}],
         "answer": 0,
         "hints": [
-          "Look at the ones. Is 3 more or less than 8?",
+          "How many ones does 63 have?",
           "Can you take 8 ones away from 3 ones?"
         ]
       },
@@ -86,8 +86,8 @@
         "options": [27, 33, 37],
         "answer": 27,
         "hints": [
-          "Can you take 4 ones from 1 one? Break a ten: 61 is 5 tens and 11 ones.",
-          "11 minus 4 is how many ones? 5 tens minus 3 tens is how many tens?"
+          "Can you take 4 ones from 1 one?",
+          "Break a ten: 61 is 5 tens and 11 ones."
         ],
         "praise": "You broke a ten to get enough ones."
       },
@@ -100,8 +100,8 @@
         "options": [34, 44, 46],
         "answer": 34,
         "hints": [
-          "80 has 0 ones. Break a ten: 80 is 7 tens and 10 ones.",
-          "10 minus 6 is how many ones? 7 tens minus 4 tens is how many tens?"
+          "Can you take 6 ones from 0 ones?",
+          "Break a ten: 80 is 7 tens and 10 ones."
         ]
       },
       {
@@ -110,7 +110,7 @@
         "options": [{"text": "Yes"}, {"text": "No"}],
         "answer": 1,
         "hints": [
-          "Teddy took 2 away from 8. Is that what 72 minus 38 asks?",
+          "Can you take 8 ones from 2 ones?",
           "Check by adding: does 46 plus 38 come back to 72?"
         ]
       },
@@ -123,8 +123,8 @@
         "options": [36, 44, 46],
         "answer": 36,
         "hints": [
-          "Break a ten: 93 is 8 tens and 13 ones.",
-          "13 minus 7 is how many ones? 8 tens minus 5 tens is how many tens?"
+          "Can you take 7 ones from 3 ones?",
+          "Break a ten: 93 is 8 tens and 13 ones."
         ]
       },
       {
@@ -136,8 +136,8 @@
         "options": [26, 34, 36],
         "answer": 26,
         "hints": [
-          "19 is close to 20. What is 45 minus 20?",
-          "Taking away 20 took 1 too many. Add 1 back to 25."
+          "Which ten is close to 19?",
+          "Take away 20, then put 1 back."
         ]
       },
       {

@@ -87,8 +87,8 @@
         "options": [{"text": "a half"}, {"text": "a third"}, {"text": "a fourth"}],
         "answer": 1,
         "hints": [
-          "Count the shares. Which word goes with that many equal shares?",
-          "A half goes with 2 and a fourth goes with 4. Which name is left?"
+          "How many equal shares are there?",
+          "Two shares are halves and four shares are fourths, so what are these?"
         ]
       },
       {
@@ -98,8 +98,8 @@
         "options": [{"text": "a third"}, {"text": "a half"}, {"text": "a fourth"}],
         "answer": 2,
         "hints": [
-          "How many equal shares are there? Which word sounds like that number?",
-          "Four, fourth. The words sound alike."
+          "How many equal shares are there?",
+          "Which word sounds like that number?"
         ]
       },
       {
@@ -108,8 +108,8 @@
         "options": [{"numeral": 3}, {"numeral": 2}, {"numeral": 4}],
         "answer": 0,
         "hints": [
-          "Thirds come from cutting a whole into equal shares. How many shares does that make?",
-          "Put every third back together. How many pieces do you use to make the whole?"
+          "Can you draw a circle and cut it into thirds?",
+          "Count the pieces you put back together to make the whole."
         ]
       },
       {
@@ -119,7 +119,7 @@
         "answer": 0,
         "hints": [
           "Which pancake is cut into more shares?",
-          "More shares of the same pancake means each share is smaller. Which share is from fewer shares?"
+          "More shares of the same pancake means each share is smaller."
         ]
       },
       {
@@ -133,7 +133,7 @@
           {"model": {"kind": "fraction", "parts": 2, "shaded": 0, "as": "circle", "uneven": true}, "bin": 1}
         ],
         "hints": [
-          "Equal shares are all the same size. Look at the shares in each shape. Do they match?",
+          "Are all the shares in this shape the same size?",
           "If any share is bigger or smaller than another, the shares are not equal."
         ]
       },
@@ -147,7 +147,7 @@
         "answer": 2,
         "hints": [
           "How many fourths make the whole sandwich?",
-          "Start with 4 fourths. Take away the ones Ana ate."
+          "Take away the 2 fourths Ana ate."
         ]
       },
       {

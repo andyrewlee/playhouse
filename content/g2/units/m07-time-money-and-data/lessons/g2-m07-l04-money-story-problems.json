@@ -83,7 +83,7 @@
         "options": [15, 55, 65],
         "answer": 55,
         "hints": [
-          "Both means put the two prices together. Do you add or subtract?",
+          "Do you put the two prices together or take one away?",
           "Start at 35 and count on 2 tens."
         ]
       },
@@ -94,7 +94,7 @@
         "answer": 1,
         "hints": [
           "$1 is the same as how many cents?",
-          "Count up from 60 to 100 by 10s. How many tens did you count?"
+          "Count up by tens from 60 to 100."
         ]
       },
       {
@@ -116,8 +116,8 @@
         "options": [12, 18, 28],
         "answer": 12,
         "hints": [
-          "Lena pays more than the book costs. Do you add or subtract to find the change?",
-          "Count up from 8 to 10 first, then from 10 to 20. Put the two jumps together."
+          "Does Lena pay more than the book costs, or less?",
+          "Count up from 8 to 10, then from 10 to 20."
         ],
         "praise": "You counted up to find the change, just like a shopkeeper."
       },
@@ -131,8 +131,8 @@
         "options": [15, 25, 125],
         "answer": 25,
         "hints": [
-          "Jo has some and needs more to get to the price. Start at 50. Where do you need to get to?",
-          "Count up from 50 to 75 by 5s. How far did you go?"
+          "What number do you count up to from 50?",
+          "Count up by 5s from 50 to 75."
         ]
       },
       {
@@ -142,7 +142,7 @@
         "answer": 0,
         "hints": [
           "Is the price in dollars or in cents?",
-          "The cent sign goes after the number. Which tag has the cent sign after it?"
+          "The cent sign goes after the number."
         ]
       },
       {
@@ -152,8 +152,8 @@
         "options": [{"text": "No, Ben needs 5¢ more"}, {"text": "Yes, exactly enough"}, {"text": "Yes, with 5¢ left over"}],
         "answer": 2,
         "hints": [
-          "Count Ben's coins first. Start with the ones worth the most.",
-          "Now compare Ben's money with 55¢. Which is more, and by how much?"
+          "How much money does Ben have?",
+          "Is that more than 55¢, and by how much?"
         ]
       },
       {

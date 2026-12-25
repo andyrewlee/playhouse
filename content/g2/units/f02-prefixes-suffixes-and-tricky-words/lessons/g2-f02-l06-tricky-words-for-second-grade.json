@@ -70,28 +70,28 @@
         "say": "Which word fits? I ___ hear the rain last night.",
         "options": [{"text": "cold"}, {"text": "could"}, {"text": "cloud"}],
         "answer": 1,
-        "hints": ["Read the sentence with each word. Which one makes sense?", "The word you need has the tricky part o, u, l in the middle."]
+        "hints": ["Which word makes sense in the sentence?", "Look for the tricky part, o, u, l."]
       },
       {
         "type": "choose",
         "say": "Which word has the same tricky part as could?",
         "options": [{"text": "cold"}, {"text": "cloud"}, {"text": "should"}],
         "answer": 2,
-        "hints": ["The tricky part in could is o, u, l, d. Look for those four letters at the end.", "Cold has o, l, d and cloud has o, u, d. Which word has all four?"]
+        "hints": ["Which four letters are the tricky part of could?", "Look for those four letters at the end of a word."]
       },
       {
         "type": "choose",
         "say": "Which word fits? Mia is my best ___.",
         "options": [{"text": "friend"}, {"text": "fried"}, {"text": "find"}],
         "answer": 0,
-        "hints": ["Read the sentence with each word. Which one makes sense?", "The word you need has the tricky part i, e in the middle, saying short e."]
+        "hints": ["Which word makes sense in the sentence?", "Look for the tricky part, i and e, that says short e."]
       },
       {
         "type": "choose",
         "say": "Which word fits? What ___ a frog eat?",
         "options": [{"text": "dose"}, {"text": "does"}, {"text": "goes"}],
         "answer": 1,
-        "hints": ["Read the sentence with each word. Which one asks about the frog?", "The word you need has o, e in the middle, saying /u/, and ends with s."]
+        "hints": ["Which word makes sense in the sentence?", "The word sounds like it has a short u in the middle."]
       },
       {
         "type": "sort",
@@ -105,28 +105,28 @@
           {"text": "city", "bin": 0},
           {"text": "been", "bin": 1}
         ],
-        "hints": ["Sound out the word. Does it come out right?", "Laugh would sound like /law/ /g/ /h/ by the rules. Is that how we say it?"]
+        "hints": ["Does the word come out right when you sound it out?", "A tricky word has a part we learn by heart."]
       },
       {
         "type": "build-word",
         "say": "Spell the word that tells what you do when a joke is funny. The a and u say short a, and the g and h say /f/.",
         "word": "laugh",
         "letters": ["l", "a", "u", "g", "h", "f"],
-        "hints": ["The word starts with l, then the tricky a, u.", "The /f/ at the end is spelled with two letters, g and h."]
+        "hints": ["What sound does the word start with?", "The /f/ at the end is spelled with two letters."]
       },
       {
         "type": "choose",
         "say": "Read each sentence. Which one is spelled the right way?",
         "options": [{"text": "My friend could come again."}, {"text": "My frend could come agen."}, {"text": "My friend cud come again."}],
         "answer": 0,
-        "hints": ["Look at friend in each sentence. It has an i before the e.", "Now check could and again. Could has o, u, l, and again has a, i."]
+        "hints": ["How is friend spelled in each sentence?", "Now check how could and again are spelled."]
       },
       {
         "type": "choose",
         "say": "Which word fits? I have been to the beach only ___.",
         "options": [{"text": "one"}, {"text": "ounce"}, {"text": "once"}],
         "answer": 2,
-        "hints": ["The word means one time. Which ones start with o, n?", "The word you need ends with c, e, and the c says /s/."]
+        "hints": ["Which word means one time?", "The c at the end says /s/."]
       },
       {"type": "done", "say": "You can read second grade tricky words! Now let's play away from the screen.", "offscreen": "Heart word hide and seek: hide the ten tricky word cards around the room. Your child finds each one and reads it out loud."}
     ]

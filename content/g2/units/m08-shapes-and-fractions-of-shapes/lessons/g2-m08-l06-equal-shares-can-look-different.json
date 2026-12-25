@@ -78,9 +78,9 @@
     "screens": [
       {
         "type": "show",
-        "say": "Equal shares of the same whole can be different shapes. This square is cut into 4 triangles. Cut a square of the same size into 4 small squares, and those are fourths too.",
+        "say": "Equal shares of the same whole can be different shapes. This square is cut into 4 equal triangles. How else could you cut it into 4 equal shares?",
         "look": {"model": {"kind": "fraction", "parts": 4, "shaded": 1, "as": "triangles"}},
-        "show": {"text": "Same whole, different cuts, still fourths."}
+        "show": {"text": "Same square, 4 equal shares."}
       },
       {
         "type": "choose",
@@ -89,8 +89,8 @@
         "options": [{"text": "No, they are different shapes"}, {"text": "Yes, each one is a fourth of the same size cracker"}],
         "answer": 1,
         "hints": [
-          "Both crackers are the same size, and both are cut into 4 equal shares. What is each share called?",
-          "A fourth of a cracker is a fourth of a cracker, whatever its shape. Does the shape change the amount?"
+          "What is each share called when there are 4 equal shares?",
+          "The crackers are the same size, and each is cut into 4 equal shares."
         ]
       },
       {
@@ -103,7 +103,7 @@
         "options": [5, 6, 9],
         "answer": 6,
         "hints": [
-          "How many squares are in one row? How many rows?",
+          "How many squares are in one row?",
           "Add the rows: 3 + 3."
         ]
       },
@@ -114,8 +114,8 @@
         "options": [{"text": "3 shares of 2 squares each"}, {"text": "2 shares of 3 squares each"}, {"text": "3 shares of 1, 2 and 3 squares"}],
         "answer": 0,
         "hints": [
-          "Thirds means 3 shares. Which choices have 3 shares?",
-          "Thirds must be equal shares. Which choice has the same number of squares in every share?"
+          "How many shares do thirds make?",
+          "Now look for the same number of squares in every share."
         ]
       },
       {
@@ -125,8 +125,8 @@
         "options": [{"numeral": 4}, {"numeral": 8}, {"numeral": 2}],
         "answer": 2,
         "hints": [
-          "Every share must have the same number of squares.",
-          "Share the 8 squares into 4 groups, one at a time. Count one group."
+          "How many squares are there in all?",
+          "Share the 8 squares into 4 groups, one at a time."
         ]
       },
       {
@@ -137,7 +137,7 @@
         "answer": 1,
         "hints": [
           "Did Ella and Ty start with the same size square?",
-          "Both cut the same size square into 2 equal shares. What is each share called?"
+          "What is each share called when there are 2 equal shares?"
         ]
       },
       {
@@ -146,7 +146,7 @@
         "options": [{"text": "No, the pizzas are not the same size"}, {"text": "Yes, they both have a half"}],
         "answer": 0,
         "hints": [
-          "Equal shares are only equal when the wholes are the same size. Are the pizzas the same size?",
+          "Are the two pizzas the same size?",
           "Is a half of something big the same as a half of something small?"
         ]
       },

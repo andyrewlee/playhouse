@@ -70,20 +70,20 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "Three more prefixes. Dis means not, mis means wrong, and pre means before. Dislike, misread, preheat.", "show": [{"text": "dislike"}, {"text": "misread"}, {"text": "preheat"}]},
+      {"type": "show", "say": "Three more prefixes. Dis means not, mis means wrong, and pre means before. Dishonest, misuse, prewash.", "show": [{"text": "dishonest"}, {"text": "misuse"}, {"text": "prewash"}]},
       {
         "type": "choose",
         "say": "Which word means the opposite of like?",
         "options": [{"text": "like"}, {"text": "dislike"}, {"text": "liked"}],
         "answer": 1,
-        "hints": ["The opposite needs a prefix. Which word has letters in front of like?", "The prefix dis means not. Look for d, i, s at the start."]
+        "hints": ["Which word has a prefix in front of like?", "The prefix dis means not."]
       },
       {
         "type": "choose",
         "say": "Which word means to heat before you cook?",
         "options": [{"text": "reheat"}, {"text": "preheat"}, {"text": "heater"}],
         "answer": 1,
-        "hints": ["Re means again. Which prefix means before?", "Pre means before. Look for p, r, e at the start."]
+        "hints": ["Which prefix means before?", "Look for that prefix in front of heat."]
       },
       {
         "type": "sort",
@@ -97,35 +97,35 @@
           {"text": "mismatch", "bin": 1},
           {"text": "precut", "bin": 2}
         ],
-        "hints": ["Cover the base word with your finger. What is left at the front?", "Look at the first letter: d, m or p?"]
+        "hints": ["Which three letters are at the front?", "Cover them: is a real word left?"]
       },
       {
         "type": "choose",
         "say": "Misspell has two s letters in the middle. Why?",
         "options": [{"text": "The prefix mis ends with s, and spell starts with s."}, {"text": "The word miss has two s letters."}, {"text": "It is a mistake."}],
         "answer": 0,
-        "hints": ["Find the base word in misspell. What is it?", "Cover mis. What is left, and what letter does it start with?"]
+        "hints": ["What is the base word in misspell?", "Look at the last letter of the prefix and the first letter of the base word."]
       },
       {
         "type": "choose",
         "say": "Only one of these has a prefix. Cover the start. Which one leaves a real word?",
         "options": [{"text": "dish"}, {"text": "mist"}, {"text": "prepay"}],
         "answer": 2,
-        "hints": ["Cover dis, mis or pre in each word. Read what is left: h, t, pay.", "Only one of those is a word you know. Which one?"]
+        "hints": ["What is left when you cover the first three letters?", "Only one of them leaves a word you know."]
       },
       {
         "type": "build-word",
         "say": "Spell the word that fits: I ___ the sign, so we went the wrong way. Start with the prefix, then the base word.",
         "word": "misread",
         "letters": ["m", "i", "s", "r", "e", "a", "d", "p"],
-        "hints": ["The prefix mis comes first: m, i, s.", "Now spell the base word: r, e, a, d."]
+        "hints": ["Which prefix means wrong?", "The base word is what you do with a book."]
       },
       {
         "type": "choose",
         "say": "Read each sentence. Which one makes sense?",
         "options": [{"text": "We preheat the oven before we bake."}, {"text": "We dislike the oven before we bake."}, {"text": "We misplace the oven before we bake."}],
         "answer": 0,
-        "hints": ["Read each sentence out loud. What do we do to an oven before we bake?", "The sentence says before. Which prefix means before?"]
+        "hints": ["What do we do to an oven before we bake?", "Which prefix means before?"]
       },
       {"type": "done", "say": "You can read words with dis, mis and pre! Now let's play away from the screen.", "offscreen": "Prefix match: lay out the base word cards. Your child picks a prefix card, finds a base word it fits, and reads the new word."}
     ]

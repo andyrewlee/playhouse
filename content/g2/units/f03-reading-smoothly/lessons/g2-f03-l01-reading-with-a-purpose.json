@@ -74,21 +74,21 @@
         "say": "You want to find out how bees make honey. Which part of Busy Bees should you read first?",
         "options": [{"text": "Making Honey"}, {"text": "A Home Called a Hive"}, {"text": "The Bee Dance"}],
         "answer": 0,
-        "hints": ["Say your question out loud. What is the most important word in it?", "Read each heading. Which heading has a word from your question?"]
+        "hints": ["What is the most important word in your question?", "Look for a word from your question in each heading."]
       },
       {
         "type": "choose",
         "say": "Read: Worker bees drink a sweet juice called nectar. Back at the hive, they turn the nectar into honey. What do bees make honey from?",
         "options": [{"text": "pollen"}, {"text": "wax"}, {"text": "nectar"}],
         "answer": 2,
-        "hints": ["Find the word honey. What do the bees turn into honey?", "Look at the first sentence. What sweet juice do the bees drink?"]
+        "hints": ["What do the bees turn into honey?", "Look at the first sentence: what do the bees drink?"]
       },
       {
         "type": "choose",
         "say": "You want to know what the queen bee does. Which sentence answers your question?",
         "options": [{"text": "A bee has four wings."}, {"text": "The queen bee lays all the eggs."}, {"text": "Honey is food for the winter."}],
         "answer": 1,
-        "hints": ["Your question is about the queen. Which sentence talks about the queen?", "Does that sentence tell what the queen does, her job?"]
+        "hints": ["Who is your question about?", "Look for a sentence that tells what that bee does."]
       },
       {
         "type": "choose",
@@ -107,7 +107,7 @@
           {"text": "The dance shows which way to fly.", "bin": 0},
           {"text": "A honeybee has six legs.", "bin": 1}
         ],
-        "hints": ["Read the question again. Is the sentence about finding flowers?", "Does the sentence tell how one bee shows the others the way?"]
+        "hints": ["Is this sentence about finding flowers?", "Does the sentence tell how one bee shows the others the way?"]
       },
       {
         "type": "choose",

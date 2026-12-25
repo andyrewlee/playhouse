@@ -81,7 +81,7 @@
         "options": [6, 9, 12],
         "answer": 9,
         "hints": [
-          "How many stars are in one row? How many rows are there?",
+          "How many stars are in one row?",
           "Add one row at a time: 3, then 3 more, then 3 more."
         ]
       },
@@ -92,8 +92,8 @@
         "options": [{"text": "3 + 5"}, {"text": "5 + 5 + 5"}, {"text": "3 + 3 + 3"}],
         "answer": 1,
         "hints": [
-          "Each row has the same number. How many are in one row?",
-          "Write that number once for every row. How many rows are there?"
+          "How many squares are in one row?",
+          "Write that number once for every row."
         ]
       },
       {
@@ -106,7 +106,7 @@
         "options": [7, 10, 15],
         "answer": 10,
         "hints": [
-          "How many rows are there? How many apples in each row?",
+          "How many apples are in one row?",
           "Add the two rows: 5 + 5."
         ]
       },
@@ -116,8 +116,8 @@
         "options": [{"numeral": 12}, {"numeral": 7}, {"numeral": 15}],
         "answer": 0,
         "hints": [
-          "Write one 3 for each row: 3 + 3 + 3 + 3.",
-          "3 + 3 is 6. Add the other two rows of 3."
+          "How many chairs are in one row?",
+          "Write a 3 for each of the 4 rows and add them."
         ]
       },
       {
@@ -130,8 +130,8 @@
         "options": [9, 15, 20],
         "answer": 20,
         "hints": [
-          "How many eggs in one row? How many rows?",
-          "5 + 5 is 10. Now add the other two rows of 5."
+          "How many eggs are in one row?",
+          "5 and 5 make 10: now add the other two rows."
         ]
       },
       {
@@ -141,8 +141,8 @@
         "options": [{"text": "5 + 5 + 5 + 5"}, {"text": "5 + 5"}, {"text": "5 + 5 + 5 + 5 + 5"}],
         "answer": 2,
         "hints": [
-          "How many tiles are in one row? Write that number once for each row.",
-          "There are 5 rows. Which sum has a 5 for every row?"
+          "How many tiles are in one row?",
+          "Write that number once for every row."
         ]
       },
       {
@@ -151,8 +151,8 @@
         "options": [{"numeral": 25}, {"numeral": 20}, {"numeral": 30}],
         "answer": 0,
         "hints": [
-          "Count by 5s, one 5 at a time.",
-          "5, 10, 15. Keep going until you have counted every 5."
+          "Can you count by 5s?",
+          "Say 5, 10, 15 and keep going until you have counted every 5."
         ]
       },
       {

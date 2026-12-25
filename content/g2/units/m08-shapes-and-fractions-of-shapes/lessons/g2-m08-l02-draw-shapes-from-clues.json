@@ -76,8 +76,8 @@
         "options": [{"shape": "square"}, {"shape": "hexagon"}, {"shape": "triangle"}],
         "answer": 2,
         "hints": [
-          "Count the angles of each shape. Where do two sides meet?",
-          "A square has 4 angles. Which shape has fewer than a square?"
+          "How many angles does each shape have?",
+          "Touch each place where two sides meet and count."
         ]
       },
       {
@@ -86,8 +86,8 @@
         "options": [{"shape": "rectangle"}, {"shape": "square"}, {"shape": "triangle"}],
         "answer": 1,
         "hints": [
-          "First, which shapes have 4 sides?",
-          "A rectangle has 2 long sides and 2 short sides. Which 4-sided shape has every side the same?"
+          "Which shapes have 4 sides?",
+          "Now look for the one with every side the same length."
         ]
       },
       {
@@ -96,8 +96,8 @@
         "options": [{"text": "a pentagon"}, {"text": "a quadrilateral"}, {"text": "a hexagon"}],
         "answer": 2,
         "hints": [
-          "A shape has the same number of sides as angles. How many sides will it have?",
-          "Hex means 6. Which word starts with hex?"
+          "How many sides will the shape have?",
+          "Hex means 6."
         ]
       },
       {
@@ -107,7 +107,7 @@
         "answer": 1,
         "hints": [
           "A shape with 5 sides has how many angles?",
-          "The clue says 4 angles. Is that the same as the number Leo drew?"
+          "The clue says 4 angles: is that the same?"
         ]
       },
       {
@@ -116,8 +116,8 @@
         "options": [{"numeral": 2}, {"numeral": 3}, {"numeral": 0}],
         "answer": 0,
         "hints": [
-          "Look for sides with the same number of inches.",
-          "Find each side that is 3 inches long. Count those sides."
+          "Which sides have the same number of inches?",
+          "Count the sides that are 3 inches long."
         ]
       },
       {
@@ -132,8 +132,8 @@
           {"shape": "square", "bin": 0}
         ],
         "hints": [
-          "Count the angles of each shape. The clue says 4.",
-          "Any shape with 4 sides has 4 angles. Which shapes have 4 sides?"
+          "How many angles does the shape have?",
+          "A shape with 4 sides has 4 angles."
         ]
       },
       {

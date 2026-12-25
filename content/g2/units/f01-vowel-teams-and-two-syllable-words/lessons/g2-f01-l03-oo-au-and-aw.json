@@ -81,7 +81,7 @@
           {"text": "good", "bin": 1},
           {"text": "foot", "bin": 1}
         ],
-        "hints": ["Read the word with the moon sound. Is it a real word? Now try the book sound.", "Keep the sound that makes a word you know, then match it to moon or book."]
+        "hints": ["Does the word sound right with the oo in moon?", "Now try the oo in book, and keep the one that makes a real word."]
       },
       {
         "type": "read-word",
@@ -89,28 +89,28 @@
         "word": "boot",
         "options": [{"picture": "boot"}, {"picture": "foot"}],
         "answer": 0,
-        "hints": ["Look at the first letter, then the oo team.", "Read b, then oo as in moon, then t."]
+        "hints": ["What sound does the first letter make?", "The oo here sounds like the oo in moon."]
       },
       {
         "type": "choose",
         "say": "Which word has the sound you hear in saw?",
         "options": [{"text": "strap"}, {"text": "stray"}, {"text": "straw"}],
         "answer": 2,
-        "hints": ["Look at the letters after the a in each word.", "ay says the name of a. Which word has the aw team?"]
+        "hints": ["What letter comes after the a in each word?", "The team aw makes the sound in saw."]
       },
       {
         "type": "choose",
         "say": "Read the sentence: The cat licked its ___. Which word fits?",
         "options": [{"text": "paw"}, {"text": "pay"}],
         "answer": 0,
-        "hints": ["Read both words. Which one is part of a cat?", "One word has the aw team, as in saw."]
+        "hints": ["Which one is part of a cat?", "The team aw makes the sound in saw."]
       },
       {
         "type": "choose",
         "say": "Which word spells the saw sound with au?",
         "options": [{"text": "lawn"}, {"text": "launch"}, {"text": "lunch"}],
         "answer": 1,
-        "hints": ["Look for the letters a and u side by side.", "One word has aw and one has just a u. Which one has a and u together?"]
+        "hints": ["What letter comes after the a or the l in each word?", "Look for a and u side by side."]
       },
       {
         "type": "read-word",
@@ -118,21 +118,21 @@
         "word": "yawn",
         "options": [{"picture": "sleepy"}, {"picture": "yawn"}],
         "answer": 1,
-        "hints": ["Find the team. What sound does aw make?", "Read y, then aw as in saw, then n."]
+        "hints": ["Which letters work together as a team?", "The team aw makes the sound in saw."]
       },
       {
         "type": "build-word",
         "say": "Spell the word that names something with pages that you read. Use the oo team.",
         "word": "book",
         "letters": ["b", "o", "o", "k", "u"],
-        "hints": ["Say the sounds: /b/, the oo sound, /k/.", "The middle sound is spelled with two o's."]
+        "hints": ["What sounds do you hear in the word?", "The middle sound is spelled with two letters the same."]
       },
       {
         "type": "choose",
         "say": "Read the sentence: We swim in the ___. Which word fits?",
         "options": [{"text": "pool"}, {"text": "pull"}, {"text": "poll"}],
         "answer": 0,
-        "hints": ["Where do people swim? Read each word.", "The word you need has the oo team, as in moon."]
+        "hints": ["Where do people swim?", "The word has the oo team, as in moon."]
       },
       {"type": "done", "say": "You can read oo two ways, and au and aw too! Now let's play away from the screen.", "offscreen": "Spoon or book: read word cards like food, hook, tooth, wood, zoo and cook. Your child reads each word both ways if needed, then puts it by the spoon or by the book."}
     ]

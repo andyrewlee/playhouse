@@ -81,8 +81,8 @@
         "options": [{"text": "70"}, {"text": "700"}, {"text": "7,000"}],
         "answer": 1,
         "hints": [
-          "A hundreds number has three digits. Which options have three digits?",
-          "The 7 goes in the hundreds place. What goes in the tens and ones places when there are none?"
+          "How many digits does a hundreds number have?",
+          "Write a 0 for no tens and a 0 for no ones."
         ],
         "praise": "7 hundreds, 0 tens, 0 ones. You wrote both zeros."
       },
@@ -92,8 +92,8 @@
         "options": [{"text": "6 hundreds, 0 tens, 0 ones"}, {"text": "6 hundreds, 6 tens, 6 ones"}, {"text": "60 hundreds"}],
         "answer": 0,
         "hints": [
-          "Read the digits of 600 from the left. What is the hundreds digit?",
-          "The tens digit and the ones digit are both 0. How many tens and ones is that?"
+          "What is the hundreds digit of 600?",
+          "The other two digits are both 0."
         ]
       },
       {
@@ -103,8 +103,8 @@
         "options": [{"text": "2"}, {"text": "20"}, {"text": "200"}],
         "answer": 1,
         "hints": [
-          "One hundred is ten tens. How many hundreds are in 200?",
-          "Each hundred square is covered by 10 tens strips. Count the strips on 2 hundred squares by tens."
+          "How many tens cover one hundred square?",
+          "Count the tens on the first square, then on the second."
         ]
       },
       {
@@ -116,8 +116,8 @@
         "missing": [400, 800],
         "options": [400, 480, 800],
         "hints": [
-          "Say the hundreds from the start: 100, 200, 300. What comes after 300?",
-          "After 700 comes the next hundred. How many hundreds will that be?"
+          "Count by hundreds: what comes after 300?",
+          "Now what comes after 700?"
         ]
       },
       {
@@ -127,8 +127,8 @@
         "options": [{"text": "8"}, {"text": "80"}, {"text": "800"}, {"text": "808"}],
         "answer": 2,
         "hints": [
-          "Each big square is a hundred. How many are there? Do you see any tens or ones?",
-          "A hundreds number has three digits. With no tens and no ones, which digits go in those places?"
+          "How many big squares are there?",
+          "There are no tens and no ones, so what goes in those places?"
         ]
       },
       {
@@ -136,7 +136,7 @@
         "say": "Put these numbers in order, smallest first.",
         "items": [{"numeral": 200}, {"numeral": 500}, {"numeral": 700}, {"numeral": 900}],
         "hints": [
-          "Look at the hundreds digit of each number. Which has the fewest hundreds?",
+          "Which number has the fewest hundreds?",
           "Count by hundreds and put each number where you say it."
         ]
       },

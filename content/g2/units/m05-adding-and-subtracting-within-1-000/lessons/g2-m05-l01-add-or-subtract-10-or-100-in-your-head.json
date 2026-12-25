@@ -97,8 +97,8 @@
         "options": [463, 472, 562],
         "answer": 472,
         "hints": [
-          "Adding 10 adds one ten. Which digit tells the tens in 462?",
-          "The tens digit is 6. One more ten makes how many tens?"
+          "Which digit of 462 tells the tens?",
+          "Make the 6 tens one more ten."
         ],
         "praise": "You changed only the tens digit. No counting by ones!"
       },
@@ -111,8 +111,8 @@
         "options": [548, 539, 638],
         "answer": 638,
         "hints": [
-          "Adding 100 adds one hundred. Which digit tells the hundreds?",
-          "The hundreds digit is 5. What digit comes after 5? The tens and ones stay the same."
+          "Which digit of 538 tells the hundreds?",
+          "Make the 5 hundreds one more hundred."
         ]
       },
       {
@@ -124,8 +124,8 @@
         "options": [650, 740, 749],
         "answer": 740,
         "hints": [
-          "Taking away 10 takes away one ten. Which digit changes?",
-          "The tens digit is 5. What is one less than 5?"
+          "Which digit of 750 tells the tens?",
+          "Make the 5 tens one ten less."
         ]
       },
       {
@@ -137,8 +137,8 @@
         "options": [721, 811, 921],
         "answer": 721,
         "hints": [
-          "Taking away 100 takes away one hundred. Which digit changes?",
-          "The hundreds digit is 8. Take one hundred away. The 2 and the 1 stay."
+          "Which digit of 821 tells the hundreds?",
+          "Make the 8 hundreds one hundred less."
         ]
       },
       {
@@ -151,8 +151,8 @@
         "options": [1, 10, 100],
         "answer": 100,
         "hints": [
-          "Compare 286 and 386 digit by digit. Which digit changed?",
-          "Only the hundreds digit went up, by 1. What number do you add to make that happen?"
+          "Which digit changed from 286 to 386?",
+          "Is that digit in the ones, the tens or the hundreds place?"
         ]
       },
       {
@@ -164,8 +164,8 @@
         "options": [305, 396, 405],
         "answer": 405,
         "hints": [
-          "395 has 9 tens. Add one more ten. How many tens is that?",
-          "10 tens make a new hundred. How many hundreds now, and how many tens are left?"
+          "How many tens are there when you add one to 9 tens?",
+          "10 tens make a new hundred, and no tens are left."
         ],
         "praise": "You made a new hundred. That is the tricky kind!"
       },

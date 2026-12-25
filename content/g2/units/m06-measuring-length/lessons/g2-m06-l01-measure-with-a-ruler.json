@@ -88,8 +88,8 @@
         "options": [{"text": "5 inches"}, {"text": "4 centimeters"}, {"text": "4 inches"}],
         "answer": 2,
         "hints": [
-          "Where does the crayon start? Where does it end?",
-          "The ruler is marked in inches. Which number is right at the end, and which unit goes with it?"
+          "Where does the orange bar start and end?",
+          "Read the number right at the end, and look at which unit the ruler shows."
         ]
       },
       {
@@ -99,8 +99,8 @@
         "options": [{"text": "8 inches"}, {"text": "6 inches"}, {"text": "10 inches"}],
         "answer": 1,
         "hints": [
-          "Did the spoon start at the zero mark?",
-          "Count the inch spaces from the 2 to the 8, one jump at a time."
+          "Does the orange bar start at the zero mark?",
+          "Count the spaces from the 2 to the 8."
         ]
       },
       {
@@ -110,8 +110,8 @@
         "options": [{"numeral": 7}, {"numeral": 10}, {"numeral": 4}],
         "answer": 2,
         "hints": [
-          "Look at both ends of the key. Does it start at 0?",
-          "Count the spaces from 3 up to 7, or take 3 from 7."
+          "Does the orange bar start at the zero mark?",
+          "Count the spaces from the 3 to the 7."
         ]
       },
       {
@@ -121,7 +121,7 @@
         "answer": 0,
         "hints": [
           "Where do the inches on a ruler start counting from?",
-          "If the pencil starts somewhere else, will the number at the end tell its length?"
+          "The number at the end only tells the length if you start in the right place."
         ]
       },
       {
@@ -131,8 +131,8 @@
         "options": [{"text": "about 5 inches"}, {"text": "about 6 inches"}, {"text": "about 11 inches"}],
         "answer": 1,
         "hints": [
-          "The end is between two marks. Which two?",
-          "Nearest means the mark the end is closer to. Which mark is that?"
+          "Which two marks is the end between?",
+          "Which of those two marks is the end closer to?"
         ]
       },
       {
@@ -142,7 +142,7 @@
         "answer": 0,
         "hints": [
           "On which edge are the marks closer together?",
-          "The centimeter edge has more marks in the same space. Are those spaces big or small?"
+          "More marks in the same space means each space is smaller."
         ]
       },
       {

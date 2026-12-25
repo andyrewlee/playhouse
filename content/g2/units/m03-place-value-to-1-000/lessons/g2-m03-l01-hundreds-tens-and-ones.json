@@ -74,15 +74,15 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "Ten tens make one hundred. These blocks show 243. The 2 means 2 hundreds.", "look": {"model": {"kind": "base-ten", "hundreds": 2, "tens": 4, "ones": 3}}, "show": {"text": "243 = 2 hundreds, 4 tens, 3 ones"}},
+      {"type": "show", "say": "These blocks show 243. The 4 means 4 tens.", "look": {"model": {"kind": "base-ten", "hundreds": 2, "tens": 4, "ones": 3}}, "show": {"text": "243 = 2 hundreds, 4 tens, 3 ones"}},
       {
         "type": "choose",
         "say": "Ten tens make how many ones?",
         "options": [{"text": "10"}, {"text": "100"}, {"text": "1,000"}],
         "answer": 1,
         "hints": [
-          "Count the tens by tens: 10, 20, 30. Keep going until you have counted ten tens.",
-          "Ten tens make one big bundle. What do we call that bundle?"
+          "What do you say when you count ten tens by tens?",
+          "Say 10, 20, 30 and keep going until ten fingers are up."
         ],
         "praise": "Ten tens is a hundred. You counted by tens."
       },
@@ -92,8 +92,8 @@
         "options": [{"text": "2 ones"}, {"text": "2 tens"}, {"text": "2 hundreds"}],
         "answer": 2,
         "hints": [
-          "265 has three digits. Which place is the left digit in?",
-          "The left digit of a three-digit number tells the hundreds. Where is the 2?"
+          "Which place is the left digit in?",
+          "Say the places from the right: ones, tens, then what?"
         ]
       },
       {
@@ -103,8 +103,8 @@
         "options": [{"text": "157"}, {"text": "517"}, {"text": "571"}],
         "answer": 1,
         "hints": [
-          "Each big square is a hundred. Count them first. Which numbers start with that digit?",
-          "Next count the tens strips. That digit goes in the middle."
+          "How many big squares are there?",
+          "Each big square is a hundred, so that digit comes first."
         ]
       },
       {
@@ -113,8 +113,8 @@
         "options": [{"text": "0"}, {"text": "7"}, {"text": "8"}],
         "answer": 0,
         "hints": [
-          "The ones are on the right. Which place comes next to the ones?",
-          "The tens place is in the middle of a three-digit number. What is in the middle of 708?"
+          "Which place is next to the ones?",
+          "The tens place is in the middle."
         ]
       },
       {
@@ -126,8 +126,8 @@
         "options": [625, 652, 6025],
         "answer": 625,
         "hints": [
-          "600 is 6 hundreds. 25 is 2 tens and 5 ones.",
-          "Write the hundreds digit, then the tens digit, then the ones digit. Which number has three digits in that order?"
+          "How many hundreds are in 600?",
+          "Write the hundreds digit, then the tens digit, then the ones digit."
         ],
         "praise": "6 hundreds, 2 tens, 5 ones. You put each digit in its place."
       },
@@ -137,8 +137,8 @@
         "options": [{"text": "2 hundreds, 3 tens, 0 ones"}, {"text": "2 hundreds, 0 tens, 3 ones"}, {"text": "23 ones"}],
         "answer": 0,
         "hints": [
-          "Read the digits from the left: hundreds, tens, ones. What is the middle digit?",
-          "The last digit of 230 is a 0. How many ones does that mean?"
+          "What is the middle digit of 230?",
+          "The digits go hundreds, tens, ones."
         ]
       },
       {

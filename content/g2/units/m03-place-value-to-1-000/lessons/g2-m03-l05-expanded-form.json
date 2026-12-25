@@ -80,8 +80,8 @@
         "options": [{"text": "400 + 70 + 5"}, {"text": "4 + 7 + 5"}, {"text": "400 + 7 + 5"}],
         "answer": 0,
         "hints": [
-          "The 4 is in the hundreds place. What is it worth?",
-          "The 7 is in the tens place, so it is worth 7 tens. What number is 7 tens?"
+          "What is the 4 in 475 worth?",
+          "The 7 is in the tens place, so what is it worth?"
         ],
         "praise": "Each digit is worth its place. You wrote 4 hundreds as 400."
       },
@@ -95,8 +95,8 @@
         "options": [4, 40, 400],
         "answer": 40,
         "hints": [
-          "640 is 6 hundreds and 4 tens. 600 is the hundreds. What is left?",
-          "The 4 is in the tens place. Count by tens 4 times: 10, 20, 30. What comes next?"
+          "Which digit of 640 is not in 600?",
+          "The 4 is in the tens place, so count by tens 4 times."
         ]
       },
       {
@@ -105,8 +105,8 @@
         "options": [{"text": "37"}, {"text": "370"}, {"text": "307"}],
         "answer": 2,
         "hints": [
-          "300 is 3 hundreds. Are there any tens in 300 + 7?",
-          "The 7 is ones, so it goes in the ones place. What goes in the empty tens place?"
+          "Are there any tens in 300 + 7?",
+          "The 7 goes in the ones place, so what goes in the tens place?"
         ]
       },
       {
@@ -118,8 +118,8 @@
         "options": [92, 902, 920],
         "answer": 902,
         "hints": [
-          "900 is 9 hundreds. 2 is 2 ones. How many tens are there?",
-          "Write a digit for the hundreds, the tens and the ones. The tens place is empty."
+          "Are there any tens in 900 and 2?",
+          "Write a digit for the hundreds, for the tens and for the ones."
         ]
       },
       {
@@ -128,8 +128,8 @@
         "options": [{"text": "800 + 6"}, {"text": "800 + 60"}, {"text": "80 + 60"}],
         "answer": 1,
         "hints": [
-          "What is the 8 in 860 worth? What is the 6 worth?",
-          "The 6 is in the tens place, so it is worth 6 tens. There are no ones to add."
+          "What is the 8 in 860 worth?",
+          "The 6 is in the tens place, so what is it worth?"
         ]
       },
       {
@@ -142,8 +142,8 @@
         "options": [5, 50, 500],
         "answer": 500,
         "hints": [
-          "Take the 19 away from 519. How many hundreds are left?",
-          "The 5 in 519 is in the hundreds place. Write 5 hundreds as a number."
+          "What is left when you take 19 away from 519?",
+          "The 5 is in the hundreds place, so what is it worth?"
         ]
       },
       {

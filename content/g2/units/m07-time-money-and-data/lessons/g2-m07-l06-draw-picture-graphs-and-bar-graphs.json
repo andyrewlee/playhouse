@@ -89,8 +89,8 @@
           {"picture": "lemon", "bin": 1}
         ],
         "hints": [
-          "Look at each fruit. What color is it?",
-          "Strawberries and cherries are red. Where do the other two go?"
+          "What color is this fruit?",
+          "Find the group with that color name."
         ]
       },
       {
@@ -99,8 +99,8 @@
         "options": [{"numeral": 5}, {"numeral": 6}, {"numeral": 7}],
         "answer": 1,
         "hints": [
-          "A bundle of tally marks has 5 marks. Each mark is one answer.",
-          "Count on from 5 for the extra mark."
+          "How many marks are in one bundle?",
+          "Start at 5 and count on the extra mark."
         ]
       },
       {
@@ -109,8 +109,8 @@
         "options": [{"text": "0, 1, 2, 3, 4, 5"}, {"text": "0, 2, 4, 6, 8"}, {"text": "1, 3, 4, 7, 9"}],
         "answer": 0,
         "hints": [
-          "Counting by ones means each number is 1 more than the one below it.",
-          "Check each list. Does it go up by 1 every time, starting at 0?"
+          "How much bigger is each number when you count by ones?",
+          "Which list goes up by 1 every time?"
         ]
       },
       {
@@ -119,8 +119,8 @@
         "options": [{"model": {"kind": "graph", "as": "bar", "title": "Our Blocks", "bars": [{"label": "blue", "value": 5}, {"label": "red", "value": 3}]}}, {"model": {"kind": "graph", "as": "bar", "title": "Our Blocks", "bars": [{"label": "blue", "value": 3}, {"label": "red", "value": 5}]}}, {"model": {"kind": "graph", "as": "bar", "title": "Our Blocks", "bars": [{"label": "blue", "value": 4}, {"label": "red", "value": 3}]}}],
         "answer": 0,
         "hints": [
-          "The number where a bar stops tells how many. How many blue blocks are there?",
-          "Find the graphs where the blue bar stops at 5. Now check the red bar."
+          "Where should the blue bar stop?",
+          "Now check where the red bar stops."
         ]
       },
       {
@@ -130,8 +130,8 @@
         "options": [{"text": "Our Favorite Pets"}, {"text": "How Tall We Are"}, {"text": "Things in the Kitchen"}],
         "answer": 0,
         "hints": [
-          "A title tells what the whole graph is about. What do cat, dog, fish and bird have in common?",
-          "They're all animals people keep at home."
+          "What do cat, dog, fish and bird have in common?",
+          "These are all animals people keep at home."
         ]
       },
       {
@@ -141,8 +141,8 @@
         "options": [{"numeral": 12}, {"numeral": 14}, {"numeral": 15}],
         "answer": 1,
         "hints": [
-          "Every answer is in one bar, so add all four bars.",
-          "Look for bars that make 10 together first, such as 5, 3 and 2. Then add the one that is left."
+          "Which bars do you count to find everyone?",
+          "Look for bars that make 10 first, then add the one that is left."
         ]
       },
       {
@@ -151,8 +151,8 @@
         "options": [{"text": "Yes, the apple row is longer"}, {"text": "No, there are 4 of each"}, {"text": "No, there are more bananas"}],
         "answer": 1,
         "hints": [
-          "Count the pictures in each row. Don't look at how long the row is.",
-          "Pictures in a graph should be the same size and lined up. Why does that matter?"
+          "How many pictures are in each row?",
+          "Count the pictures, and don't look at how long the row is."
         ],
         "praise": "You counted instead of trusting how long the row looked."
       },

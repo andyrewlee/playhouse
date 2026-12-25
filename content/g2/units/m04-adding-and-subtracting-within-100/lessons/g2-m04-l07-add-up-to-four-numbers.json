@@ -75,8 +75,8 @@
         "options": [{"numeral": 60}, {"numeral": 87}, {"numeral": 80}],
         "answer": 2,
         "hints": [
-          "How many tens are in each number? 3, 2, 1 and 2.",
-          "3 tens and 2 tens and 1 ten and 2 tens is how many tens?"
+          "How many tens are in each number?",
+          "Add 3 tens, 2 tens, 1 ten and 2 tens."
         ]
       },
       {
@@ -85,7 +85,7 @@
         "options": [{"numeral": 80}, {"numeral": 87}, {"numeral": 97}],
         "answer": 1,
         "hints": [
-          "The ones are 1, 2, 4 and 0. How many ones is that?",
+          "What do the ones make, 1, 2, 4 and 0?",
           "Put the tens and the ones together."
         ],
         "praise": "You added the tens, then the ones."
@@ -97,7 +97,7 @@
         "answer": 0,
         "hints": [
           "Which ones digits make 10 together?",
-          "5 and 5 make 10. Which numbers end in 5?"
+          "5 and 5 make 10, so look for numbers that end in 5."
         ]
       },
       {
@@ -106,8 +106,8 @@
         "options": [{"numeral": 90}, {"numeral": 80}, {"numeral": 100}],
         "answer": 0,
         "hints": [
-          "15 and 35 make 50. What do 28 and 12 make?",
-          "Now add the two tens numbers."
+          "Which numbers are partners?",
+          "15 and 35 make 50: what do 28 and 12 make?"
         ]
       },
       {
@@ -116,8 +116,8 @@
         "options": [{"numeral": 86}, {"numeral": 106}, {"numeral": 96}],
         "answer": 2,
         "hints": [
-          "Add the tens: 20, 10, 30 and 20.",
-          "Now the ones: 3, 8, 0 and 5. Then put the tens and ones together."
+          "What do the tens make?",
+          "Now add the ones, 3, 8, 0 and 5."
         ]
       },
       {

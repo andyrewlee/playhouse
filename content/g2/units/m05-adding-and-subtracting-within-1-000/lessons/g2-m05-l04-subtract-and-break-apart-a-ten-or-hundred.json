@@ -90,8 +90,8 @@
         "options": [323, 333, 639],
         "answer": 333,
         "hints": [
-          "Take away the ones first: 6 take away 3.",
-          "Now the tens: 8 tens take away 5 tens. Then the hundreds: 4 take away 1."
+          "What is 6 ones take away 3 ones?",
+          "Now take away the tens, then the hundreds."
         ]
       },
       {
@@ -104,7 +104,7 @@
         "answer": 324,
         "hints": [
           "Can you take 8 ones away from 2 ones?",
-          "Break 1 of the 5 tens into 10 ones. Now you have 12 ones and 4 tens. Take away from each place."
+          "Break a ten, so there are 4 tens and 12 ones."
         ],
         "praise": "You broke a ten apart when you needed more ones."
       },
@@ -118,8 +118,8 @@
         ],
         "answer": 0,
         "hints": [
-          "She needs more tens. Which bigger piece can be broken into tens?",
-          "1 hundred is the same as 10 tens. How many tens would she have then?"
+          "Which bigger piece can be broken into tens?",
+          "1 hundred is the same as 10 tens."
         ]
       },
       {
@@ -131,8 +131,8 @@
         "options": [344, 444, 464],
         "answer": 344,
         "hints": [
-          "The tens need a trade. Break 1 of the 6 hundreds into 10 tens.",
-          "Now there are 5 hundreds and 12 tens. Take away the ones, then the tens, then the hundreds."
+          "Can you take 8 tens away from 2 tens?",
+          "Break a hundred, so there are 5 hundreds and 12 tens."
         ]
       },
       {
@@ -144,8 +144,8 @@
         "options": [246, 346, 354],
         "answer": 246,
         "hints": [
-          "There are no tens in 403. Break a hundred into 10 tens first.",
-          "Now break a ten into 10 ones, so there are 13 ones. Take away 7 ones, then 5 tens, then 1 hundred."
+          "Are there any tens in 403 to break?",
+          "Break a hundred into tens, then break one of those tens into ones."
         ]
       },
       {
@@ -158,8 +158,8 @@
         "options": [324, 336, 580],
         "answer": 324,
         "hints": [
-          "This asks the same thing as 452 take away 128.",
-          "You solved 452 take away 128 earlier in this game. Does that answer plus 128 make 452?"
+          "What did you get for 452 take away 128?",
+          "Add 128 to that answer: do you get 452?"
         ]
       },
       {

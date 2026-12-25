@@ -69,7 +69,7 @@
       {
         "type": "show",
         "say": "When you count by 2s, you say the even numbers. The numbers you skip are odd.",
-        "show": {"text": "0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20"}
+        "show": {"text": "0, 2, 4, 6"}
       },
       {
         "type": "number-line",
@@ -80,8 +80,8 @@
         "missing": [8, 14],
         "options": [7, 8, 13, 14],
         "hints": [
-          "Count by 2s out loud from 0 and point to each number.",
-          "What comes after 6? What comes after 12?"
+          "Count by 2s: what comes after 6?",
+          "Now what comes after 12?"
         ]
       },
       {
@@ -94,8 +94,8 @@
         "options": [10, 12, 14],
         "answer": 12,
         "hints": [
-          "Touch one row at a time. Each row has 2 mittens.",
-          "Say 2, 4, 6 and keep going until you run out of rows."
+          "How many mittens are in each row?",
+          "Touch one row at a time and count by 2s."
         ]
       },
       {
@@ -104,8 +104,8 @@
         "options": [{"text": "No"}, {"text": "Yes"}],
         "answer": 0,
         "hints": [
-          "Say them: 0, 2, 4, 6, 8, 10, 12. What comes next?",
-          "After 12 you say 14. Did you skip a number?"
+          "Count by 2s: what comes after 12?",
+          "Did you say 13, or skip it?"
         ]
       },
       {
@@ -114,8 +114,8 @@
         "options": [{"text": "Even"}, {"text": "Odd"}],
         "answer": 1,
         "hints": [
-          "Numbers you say when you count by 2s are even. Did you say 13?",
-          "Make 13 with pairs: 6 pairs and how many left over?"
+          "Do you say odd numbers or even numbers when you count by 2s?",
+          "Make 13 with pairs: is one left over?"
         ]
       },
       {
@@ -131,7 +131,7 @@
           {"numeral": 11, "bin": 0}
         ],
         "hints": [
-          "Count by 2s to 20 slowly. Which of these numbers do you say?",
+          "Do you say this number when you count by 2s?",
           "The ones you skip go with odd."
         ]
       },
@@ -141,8 +141,8 @@
         "options": [{"numeral": 9}, {"numeral": 19}, {"numeral": 16}],
         "answer": 2,
         "hints": [
-          "Count by 2s from 10: 10, 12, 14. Keep going. Which of these do you say?",
-          "Do you say 9 when you count by 2s? Do you say 19?"
+          "Which of these do you say when you count by 2s?",
+          "Count by 2s from 10 and listen for one of them."
         ]
       },
       {
@@ -155,8 +155,8 @@
         "options": [14, 15, 16],
         "answer": 15,
         "hints": [
-          "Count the full rows by 2s first.",
-          "The last cookie has no partner. Count on 1 more after the full rows."
+          "Which cookie has no partner?",
+          "Count the full rows by 2s, then count on 1."
         ]
       },
       {
@@ -165,8 +165,8 @@
         "options": [{"numeral": 17}, {"numeral": 12}, {"numeral": 20}],
         "answer": 0,
         "hints": [
-          "Count by 2s to 20. Which of these numbers do you skip?",
-          "You say 12 and you say 20. What about the other number?"
+          "Which of these do you skip when you count by 2s?",
+          "Count by 2s to 20 and listen for each one."
         ]
       },
       {

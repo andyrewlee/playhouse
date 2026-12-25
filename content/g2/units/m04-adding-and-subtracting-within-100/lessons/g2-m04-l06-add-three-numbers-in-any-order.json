@@ -74,8 +74,8 @@
         "options": [{"text": "17 + 13"}, {"text": "17 + 25"}, {"text": "25 + 13"}],
         "answer": 0,
         "hints": [
-          "Look at the ones digits: 7, 5 and 3. Which two ones make 10?",
-          "7 needs 3 to make 10. Which number ends in 3?"
+          "Which two ones digits make 10?",
+          "7 needs 3 to make 10, so look for a number that ends in 3."
         ]
       },
       {
@@ -84,8 +84,8 @@
         "options": [{"numeral": 45}, {"numeral": 55}, {"numeral": 65}],
         "answer": 1,
         "hints": [
-          "Add the partners 17 and 13 first. What tens number do they make?",
-          "Now add 25 to that tens number."
+          "Which two numbers are easy to add first?",
+          "Add 17 and 13, then add 25."
         ],
         "praise": "You found partners first."
       },
@@ -95,8 +95,8 @@
         "options": [{"numeral": 79}, {"numeral": 87}, {"numeral": 97}],
         "answer": 2,
         "hints": [
-          "20 and 30 and 40 make how many?",
-          "1 and 4 and 2 make how many ones? Put the tens and ones together."
+          "What do the tens make, 20 and 30 and 40?",
+          "Now add the ones, 1 and 4 and 2."
         ]
       },
       {
@@ -115,8 +115,8 @@
         "options": [{"numeral": 85}, {"numeral": 75}, {"numeral": 95}],
         "answer": 0,
         "hints": [
-          "Which two are easy to add first? Try 18 and 22.",
-          "18 and 22 make 40. Add 45 to 40."
+          "Which two numbers are easy to add first?",
+          "18 and 22 make 40: now add 45."
         ]
       },
       {

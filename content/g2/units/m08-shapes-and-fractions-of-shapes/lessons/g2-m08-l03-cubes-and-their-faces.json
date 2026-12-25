@@ -75,8 +75,8 @@
     "screens": [
       {
         "type": "show",
-        "say": "This is a cube. It has 6 faces. Every face is a square, and all 6 squares are the same size.",
-        "show": [{"shape": "cube"}, {"shape": "square"}]
+        "say": "This is a cube. Each flat side is called a face. Find the faces you can see, and think about the ones at the back.",
+        "show": {"shape": "cube"}
       },
       {
         "type": "choose",
@@ -84,7 +84,7 @@
         "options": [{"shape": "cylinder"}, {"shape": "cone"}, {"shape": "cube"}],
         "answer": 2,
         "hints": [
-          "A cube has only flat faces. Which shape has no curved part?",
+          "Which shape has no curved part?",
           "Look for the shape whose faces are squares."
         ]
       },
@@ -94,8 +94,8 @@
         "options": [{"numeral": 4}, {"numeral": 6}, {"numeral": 8}],
         "answer": 1,
         "hints": [
-          "Count the top and the bottom first. Then count the faces all the way around.",
-          "Top and bottom make 2. Around the sides there are 4 more. Add them."
+          "How many are the top and the bottom together?",
+          "Now count the faces all the way around the sides."
         ]
       },
       {
@@ -104,8 +104,8 @@
         "options": [{"shape": "square"}, {"shape": "triangle"}, {"shape": "circle"}],
         "answer": 0,
         "hints": [
-          "A face of a cube has straight sides. How many?",
-          "Each face has 4 equal sides and 4 square corners. What shape is that?"
+          "How many straight sides does one face have?",
+          "Each face has 4 equal sides and 4 square corners."
         ]
       },
       {
@@ -114,7 +114,7 @@
         "options": [{"text": "No, its faces are not all the same size"}, {"text": "Yes, it has 6 faces"}],
         "answer": 0,
         "hints": [
-          "A cube needs 6 faces, and every face must be a square of the same size. Check both.",
+          "Every face of a cube is a square of the same size.",
           "Are a big rectangle and a thin rectangle the same size?"
         ]
       },
@@ -124,8 +124,8 @@
         "options": [{"numeral": 4}, {"numeral": 8}, {"numeral": 6}],
         "answer": 1,
         "hints": [
-          "Count the corners on the top face first.",
-          "The top face has 4 corners. The bottom face has the same number. Add them."
+          "How many corners are on the top face?",
+          "The bottom face has just as many, so add them."
         ]
       },
       {
@@ -140,8 +140,8 @@
           {"shape": "cone", "bin": 1}
         ],
         "hints": [
-          "A cube has 6 flat faces. Does it have any curved parts?",
-          "Every face of a cube is the same size. Are all the faces of a cereal box the same size?"
+          "Does it have any curved parts?",
+          "Every face of a cube is a square of the same size."
         ]
       },
       {

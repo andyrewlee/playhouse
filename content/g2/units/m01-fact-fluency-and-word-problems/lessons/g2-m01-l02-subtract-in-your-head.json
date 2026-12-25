@@ -85,8 +85,8 @@
         "options": [5, 6, 7],
         "answer": 6,
         "hints": [
-          "Think addition. 8 plus what makes 14?",
-          "8 + 2 is 10. How many more from 10 to 14? Put the 2 with those."
+          "8 plus what makes 14?",
+          "8 and 2 make 10: how many more from 10 to 14?"
         ]
       },
       {
@@ -99,7 +99,7 @@
         "answer": 8,
         "hints": [
           "How many do you take away to get back to 10?",
-          "13 - 3 is 10. You still need to take 2 more. What is 10 - 2?"
+          "Take away 3 to get to 10, then take away 2 more."
         ]
       },
       {
@@ -111,8 +111,8 @@
         "options": [6, 7, 8],
         "answer": 7,
         "hints": [
-          "Think addition. 9 plus what makes 16?",
-          "9 + 1 is 10. How far is it from 10 to 16? Add the 1 to that."
+          "9 plus what makes 16?",
+          "9 and 1 make 10: how many more from 10 to 16?"
         ]
       },
       {
@@ -121,8 +121,8 @@
         "options": [{"text": "7 + 7 = 14"}, {"text": "7 + 8 = 15"}, {"text": "5 + 7 = 12"}],
         "answer": 1,
         "hints": [
-          "Look for a fact that has both 7 and 15 in it.",
-          "15 - 7 asks: 7 plus what makes 15? Which fact answers that?"
+          "7 plus what makes 15?",
+          "Look for a fact with both 7 and 15 in it."
         ]
       },
       {
@@ -135,8 +135,8 @@
         "options": [7, 8, 9],
         "answer": 8,
         "hints": [
-          "Think addition. 4 plus what makes 12?",
-          "4 + 6 is 10. How many more to get to 12? Put those together with the 6."
+          "4 plus what makes 12?",
+          "4 and 6 make 10: how many more from 10 to 12?"
         ]
       },
       {
@@ -149,7 +149,7 @@
         "answer": 8,
         "hints": [
           "How many do you take away to get back to 10?",
-          "11 - 1 is 10. Now take away 2 more from 10."
+          "Take away 1 to get to 10, then take away 2 more."
         ]
       },
       {
@@ -161,8 +161,8 @@
         "options": [7, 8, 9],
         "answer": 8,
         "hints": [
-          "Think addition. 9 plus what makes 17?",
-          "9 + 1 is 10, and 10 + 7 is 17. Add the 1 and the 7."
+          "9 plus what makes 17?",
+          "9 and 1 make 10: how many more from 10 to 17?"
         ]
       },
       {

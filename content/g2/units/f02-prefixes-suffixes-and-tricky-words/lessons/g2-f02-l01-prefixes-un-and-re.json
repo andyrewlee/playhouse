@@ -78,20 +78,20 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "Lock is the base word. Add the prefix un, and it says unlock. Find the base word first, then add the prefix.", "show": [{"text": "un"}, {"text": "lock"}, {"text": "unlock"}]},
+      {"type": "show", "say": "Do is the base word. Add the prefix un, and it says undo. Find the base word first, then add the prefix.", "show": [{"text": "un"}, {"text": "do"}, {"text": "undo"}]},
       {
         "type": "choose",
         "say": "Which word has the prefix un?",
         "options": [{"text": "lock"}, {"text": "unlock"}, {"text": "locked"}],
         "answer": 1,
-        "hints": ["Look at the front of each word. What letters come before lock?", "The prefix un is two letters at the very start: u and n."]
+        "hints": ["Which letters come before the base word?", "The prefix goes at the very start of the word."]
       },
       {
         "type": "choose",
         "say": "Which word means to read again?",
         "options": [{"text": "read"}, {"text": "reading"}, {"text": "reread"}],
         "answer": 2,
-        "hints": ["The prefix re means again. Which word has re in front of read?", "Cover the first re in each word. Which word still says read after you cover it?"]
+        "hints": ["Which prefix means again?", "Look for that prefix in front of read."]
       },
       {
         "type": "sort",
@@ -105,35 +105,35 @@
           {"text": "unsafe", "bin": 0},
           {"text": "retell", "bin": 1}
         ],
-        "hints": ["Cover the base word with your finger. What two letters are left at the front?", "Is it u and n, or r and e?"]
+        "hints": ["Which two letters are at the front?", "Cover them: is a real word left?"]
       },
       {
         "type": "choose",
         "say": "Only one of these has a prefix. Cover the first two letters. Which one leaves a real word?",
         "options": [{"text": "unzip"}, {"text": "uncle"}, {"text": "under"}],
         "answer": 0,
-        "hints": ["Cover un in each word. Read what is left: cle, zip, der.", "Only one of those is a word you know. Which one?"]
+        "hints": ["What is left when you cover the first two letters?", "Only one of them leaves a word you know."]
       },
       {
         "type": "choose",
         "say": "Which word means not happy?",
         "options": [{"text": "happy"}, {"text": "happily"}, {"text": "unhappy"}],
         "answer": 2,
-        "hints": ["The prefix un means not. Which words start with u?", "Look for un, then the base word happy."]
+        "hints": ["Which prefix means not?", "Look for that prefix in front of happy."]
       },
       {
         "type": "build-word",
         "say": "Spell the word that fits: My cup is empty. Please ___ it. Start with the prefix, then the base word.",
         "word": "refill",
         "letters": ["r", "e", "f", "i", "l", "l", "u", "n"],
-        "hints": ["The prefix re comes first: r, e.", "Now spell the base word: f, i, l, l."]
+        "hints": ["Which prefix means again?", "The base word rhymes with hill."]
       },
       {
         "type": "choose",
         "say": "Read each sentence. Which one makes sense?",
         "options": [{"text": "It is bedtime, so I will unlock my pillow."}, {"text": "We got home, so I will unpack my bag."}, {"text": "It is cold, so I will repaint my hat."}],
         "answer": 1,
-        "hints": ["Read each sentence out loud. Think about what un and re mean.", "Unpack means take things out. When do you take things out of a bag?"]
+        "hints": ["Which one could really happen?", "To unpack means to take things out."]
       },
       {"type": "done", "say": "You can read words with un and re! Now let's play away from the screen.", "offscreen": "Prefix flip: lay down a base word card like lock. Your child puts the un card in front and reads the new word, then tries re. Is relock a word too?"}
     ]

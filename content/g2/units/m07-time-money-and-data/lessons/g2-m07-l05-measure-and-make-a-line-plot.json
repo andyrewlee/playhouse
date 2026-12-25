@@ -81,8 +81,8 @@
         "say": "These pencils measured 6, 3, 7, 5 and 4 inches. Put the numbers for the line in order, from smallest to largest.",
         "items": [{"numeral": 3}, {"numeral": 4}, {"numeral": 5}, {"numeral": 6}, {"numeral": 7}],
         "hints": [
-          "A line plot's numbers go in order, like a ruler. Which number is smallest?",
-          "Count up by 1 from the smallest number. What comes next each time?"
+          "Which number is the smallest?",
+          "Count up by 1 from the smallest number."
         ]
       },
       {
@@ -91,8 +91,8 @@
         "options": [{"numeral": 2}, {"numeral": 6}, {"numeral": 3}],
         "answer": 2,
         "hints": [
-          "Put your finger on each number in the list. Is it a 6?",
-          "Only count the 6s, not the 5s or the 7."
+          "Can you point to each number and say if it is a 6?",
+          "Count only the 6s."
         ]
       },
       {
@@ -101,8 +101,8 @@
         "options": [{"text": "4 to 7"}, {"text": "0 to 3"}, {"text": "5 to 6"}],
         "answer": 0,
         "hints": [
-          "Find the shortest leaf and the longest leaf in the list.",
-          "Every leaf needs a number to sit above, so the line must reach from the shortest to the longest."
+          "How long are the shortest leaf and the longest leaf?",
+          "Every leaf needs a number to sit above."
         ]
       },
       {
@@ -112,8 +112,8 @@
         "options": [{"numeral": 6}, {"numeral": 7}, {"numeral": 9}],
         "answer": 1,
         "hints": [
-          "Each X is one leaf. So count all the X's, not the numbers on the line.",
-          "Start with the biggest pile of X's and count on the others."
+          "What does each X stand for?",
+          "Start with the tallest pile of X's and count on the others."
         ]
       },
       {
@@ -123,8 +123,8 @@
         "options": [{"text": "3 centimeters"}, {"text": "2 centimeters"}, {"text": "4 centimeters"}],
         "answer": 0,
         "hints": [
-          "Look for the tallest stack of X's.",
-          "Which number on the line has the most X's above it?"
+          "Which stack of X's is the tallest?",
+          "Read the number under the tallest stack."
         ]
       },
       {
@@ -134,8 +134,8 @@
         "options": [{"numeral": 6}, {"numeral": 17}, {"numeral": 5}],
         "answer": 2,
         "hints": [
-          "Find the first X and the last X on the line. What length is each shoe?",
-          "Count up on the line from 6 to 11. How many jumps?"
+          "Which lengths have the first X and the last X?",
+          "Count the jumps on the line from 6 to 11."
         ]
       },
       {
@@ -144,7 +144,7 @@
         "options": [{"model": {"kind": "number-line", "from": 29, "to": 32, "point": 30, "xs": [0, 1, 3, 0]}}, {"model": {"kind": "number-line", "from": 29, "to": 32, "point": 30, "xs": [0, 4, 0, 0]}}, {"model": {"kind": "number-line", "from": 29, "to": 32, "point": 30, "xs": [0, 3, 1, 0]}}],
         "answer": 2,
         "hints": [
-          "Each measurement gets one X. How many times does 30 come up in the list?",
+          "How many times does 30 come up in the list?",
           "Now how many times does 31 come up?"
         ],
         "praise": "One thing measured four times still gets four X's. You put each one in its place."

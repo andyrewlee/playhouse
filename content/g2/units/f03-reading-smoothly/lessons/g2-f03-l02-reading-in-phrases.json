@@ -65,34 +65,34 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "Smooth readers read in phrases, little groups of words that go together. A comma means a tiny pause.", "show": {"text": "On a cool fall morning, / Rosa and Theo / went to the farm."}},
+      {"type": "show", "say": "Smooth readers read in phrases, little groups of words that go together.", "show": {"text": "On a cool fall morning, / Rosa and Theo / went to the farm."}},
       {
         "type": "choose",
         "say": "Which way splits the sentence into phrases that go together?",
         "options": [{"text": "The corn stalks / were taller / than Dad."}, {"text": "The corn / stalks were / taller than / Dad."}, {"text": "The / corn stalks were taller than / Dad."}],
         "answer": 0,
-        "hints": ["Say each way out loud. Which one sounds like talking?", "What were taller than Dad? Keep those words together."]
+        "hints": ["Which one sounds like talking?", "Say each way out loud, and rest at each line."]
       },
       {
         "type": "choose",
         "say": "The page says: Rosa unfolded the map. Which reading is exactly right?",
         "options": [{"text": "Rosa folded the map."}, {"text": "Rosa unfolded a map."}, {"text": "Rosa unfolded the map."}],
         "answer": 2,
-        "hints": ["Look at the start of the long word. Is there a prefix?", "Now check the word just before map. Is it a or the?"]
+        "hints": ["Is there a prefix at the start of the long word?", "Now check the word just before map."]
       },
       {
         "type": "choose",
         "say": "The page says: Then Theo spotted a bright orange pumpkin. Ana read: Then Theo spotted an orange pumpkin. What did Ana do?",
         "options": [{"text": "She skipped a word."}, {"text": "She read an ending wrong."}, {"text": "She read every word right."}],
         "answer": 0,
-        "hints": ["Point to each word on the page while you say Ana's words. Where does your finger get stuck?", "Look at the words between a and orange."]
+        "hints": ["Can you point to each word while you say Ana's words?", "Look at the words between a and orange."]
       },
       {
         "type": "choose",
         "say": "What should your voice do at a comma?",
         "options": [{"text": "stop and start a new sentence"}, {"text": "take a tiny pause"}, {"text": "go faster"}],
         "answer": 1,
-        "hints": ["A period ends a sentence. Does a comma end a sentence?", "Read: When she caught up, she looked around. Where did your voice rest for a moment?"]
+        "hints": ["Does a comma end a sentence?", "Read this and listen to your voice: When she caught up, she looked around."]
       },
       {
         "type": "choose",
@@ -105,9 +105,9 @@
         "type": "order",
         "say": "Put the phrases in order to make a sentence.",
         "items": [{"text": "At the first scarecrow,"}, {"text": "they turned left"}, {"text": "and walked on."}],
-        "hints": ["Which phrase starts with a capital letter? It goes first.", "Which phrase has the period? It goes last."]
+        "hints": ["Which phrase starts with a capital letter?", "The phrase with the period goes last."]
       },
-      {"type": "say-aloud", "say": "Read this to your grown-up in phrases, at a talking pace: When she caught up, she looked around. There was corn on every side.", "hints": ["Read it once, sliding your finger under each phrase: When she caught up, / she looked around.", "Now read it again, a little smoother, with a tiny pause at the comma."]},
+      {"type": "say-aloud", "say": "Read this to your grown-up in phrases, at a talking pace: When she caught up, she looked around. There was corn on every side.", "hints": ["Can you slide your finger under each phrase as you read?", "Read it again, a little smoother, with a tiny pause at the comma."]},
       {"type": "done", "say": "You read in phrases, and every word was right! Now let's read away from the screen.", "offscreen": "Read The Corn Maze to someone at home. Read it in phrases, like you are telling the story."}
     ]
   }

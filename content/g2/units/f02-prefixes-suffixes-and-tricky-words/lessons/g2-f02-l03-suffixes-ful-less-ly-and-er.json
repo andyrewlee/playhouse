@@ -77,13 +77,13 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "A suffix goes at the end. Help is the base word. Add -ful, and it says helpful. Find the base word first, then add the suffix.", "show": [{"text": "help"}, {"text": "ful"}, {"text": "helpful"}]},
+      {"type": "show", "say": "A suffix goes at the end. Color is the base word. Add -ful, and it says colorful. Find the base word first, then add the suffix.", "show": [{"text": "color"}, {"text": "ful"}, {"text": "colorful"}]},
       {
         "type": "choose",
         "say": "Which word ends with -less?",
         "options": [{"text": "careless"}, {"text": "careful"}, {"text": "care"}],
         "answer": 0,
-        "hints": ["All three have the base word care. Look at what comes after care.", "The suffix -less is four letters: l, e, s, s."]
+        "hints": ["What comes after the base word care?", "The suffix -less has four letters."]
       },
       {
         "type": "sort",
@@ -97,42 +97,42 @@
           {"text": "endless", "bin": 1},
           {"text": "quickly", "bin": 2}
         ],
-        "hints": ["Cover the base word with your finger. What is left at the end?", "Is it f, u, l or l, e, s, s or l, y?"]
+        "hints": ["What is left when you cover the base word?", "Find the group with the same letters."]
       },
       {
         "type": "choose",
         "say": "Which word means full of help?",
         "options": [{"text": "helper"}, {"text": "helpless"}, {"text": "helpful"}],
         "answer": 2,
-        "hints": ["Which suffix means full of?", "Look for the suffix f, u, l at the end."]
+        "hints": ["Which suffix means full of?", "Look for that suffix after help."]
       },
       {
         "type": "choose",
         "say": "A painter is a person who paints. Which word means a person who farms?",
         "options": [{"text": "farming"}, {"text": "farmer"}, {"text": "farmed"}],
         "answer": 1,
-        "hints": ["Look at painter. What suffix did it use for a person?", "Find the word that ends with e, r."]
+        "hints": ["Which suffix does painter have?", "Look for that suffix after farm."]
       },
       {
         "type": "choose",
         "say": "Only one of these has the suffix -er. Cover the e and r. Which one leaves a real word?",
         "options": [{"text": "under"}, {"text": "never"}, {"text": "singer"}],
         "answer": 2,
-        "hints": ["Cover er in each word. Read what is left: und, nev, sing.", "Only one of those is a word you know. Which one?"]
+        "hints": ["What is left when you cover the e and r?", "Only one of them leaves a word you know."]
       },
       {
         "type": "build-word",
         "say": "Spell the word that fits: A snail moves very ___. Spell the base word, then add the suffix.",
         "word": "slowly",
         "letters": ["s", "l", "o", "w", "l", "y", "e", "r"],
-        "hints": ["First spell the base word. It is the opposite of fast.", "The suffix that tells how is two letters, l and y."]
+        "hints": ["What is the opposite of fast?", "Now add the suffix that tells how, l and y."]
       },
       {
         "type": "choose",
         "say": "Read each sentence. Which one makes sense?",
         "options": [{"text": "The turtle walked slowly."}, {"text": "The turtle walked slowful."}, {"text": "The turtle walked slowless."}],
         "answer": 0,
-        "hints": ["Read each sentence out loud. Which one sounds like real talk?", "Which suffix tells how something is done?"]
+        "hints": ["Which one sounds like real talk?", "Which suffix tells how something is done?"]
       },
       {"type": "done", "say": "You can read words with suffixes! Now let's play away from the screen.", "offscreen": "Suffix switch: lay down the base word card care. Your child puts -ful, -less and -ly after it, one at a time, and reads careful, careless and carely. Which one is not a real word?"}
     ]

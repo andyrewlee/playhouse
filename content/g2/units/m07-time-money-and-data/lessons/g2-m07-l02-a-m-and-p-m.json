@@ -87,8 +87,8 @@
           {"text": "Bedtime story at 7:45", "bin": 1}
         ],
         "hints": [
-          "Is each thing in the morning, or in the afternoon and evening?",
-          "Breakfast and school happen in the morning, before noon. Dinner and bedtime happen after noon."
+          "Do you do this before noon or after noon?",
+          "The morning is a.m., and the afternoon and evening are p.m."
         ]
       },
       {
@@ -98,8 +98,8 @@
         "options": [{"text": "6:10 p.m."}, {"text": "2:30 a.m."}, {"text": "6:10 a.m."}],
         "answer": 2,
         "hints": [
-          "Which hand tells the hour? Count the long hand by 5s for the minutes.",
-          "Waking up happens in the morning. Is the morning before noon or after noon?"
+          "What time do the hands show?",
+          "Is waking up before noon or after noon?"
         ]
       },
       {
@@ -110,7 +110,7 @@
         "answer": 1,
         "hints": [
           "Did noon already happen today?",
-          "a.m. goes from midnight to noon. Is Sam playing before noon or after it?"
+          "The time from midnight to noon is a.m."
         ]
       },
       {
@@ -120,7 +120,7 @@
         "answer": 0,
         "hints": [
           "Is 9:00 p.m. in the morning or at night?",
-          "9 o'clock at night is late. Which of these do you do late at night?"
+          "9 o'clock at night is late, so what are you doing then?"
         ]
       },
       {
@@ -133,8 +133,8 @@
         ],
         "answer": 0,
         "hints": [
-          "Count by 5s to 35. Which number does the long hand point to?",
-          "It is still the 3 o'clock hour. Has the short hand reached 4 yet?"
+          "Which number does the long hand point to for 35 minutes?",
+          "Has the short hand reached 4 yet?"
         ]
       },
       {
@@ -143,8 +143,8 @@
         "options": [{"text": "10:25 p.m."}, {"text": "10:25 a.m."}, {"text": "10:05 a.m."}],
         "answer": 1,
         "hints": [
-          "Twenty-five past ten means 25 minutes after 10. What goes after the colon?",
-          "In the morning means before noon. a.m. or p.m.?"
+          "How many minutes after 10 is it?",
+          "Is the morning before noon or after noon?"
         ]
       },
       {
@@ -152,8 +152,8 @@
         "say": "Put Ben's day in order, from the earliest time to the latest.",
         "items": [{"text": "7:00 a.m."}, {"text": "11:30 a.m."}, {"text": "2:15 p.m."}, {"text": "8:40 p.m."}],
         "hints": [
-          "All the a.m. times come before all the p.m. times in one day. Which times are a.m.?",
-          "Now put the a.m. times in order, then the p.m. times."
+          "Which times are a.m.?",
+          "All the a.m. times come before the p.m. times."
         ]
       },
       {

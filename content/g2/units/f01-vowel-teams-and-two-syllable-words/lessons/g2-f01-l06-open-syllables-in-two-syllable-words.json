@@ -74,21 +74,21 @@
         "word": "tiger",
         "options": [{"picture": "lion"}, {"picture": "tiger"}],
         "answer": 1,
-        "hints": ["Split after the i. Read the first part with the name of i.", "The parts are ti and ger. Put them together."]
+        "hints": ["What does the first part say, up to the i?", "The i is at the end of its part, so it says its name."]
       },
       {
         "type": "choose",
         "say": "Where does paper split into syllables?",
         "options": [{"text": "pap | er"}, {"text": "p | aper"}, {"text": "pa | per"}],
         "answer": 2,
-        "hints": ["Try the first vowel long. Where must the split go so the a is at the end of a part?", "Split right after the a, before the p. Read pa with the name of a."]
+        "hints": ["Does the a in paper say its name?", "The a has to be at the end of its part."]
       },
       {
         "type": "choose",
         "say": "Which word has an open first syllable with a long vowel?",
         "options": [{"text": "muffin"}, {"text": "music"}, {"text": "mitten"}],
         "answer": 1,
-        "hints": ["Look between the first two vowels. Is there one consonant or two?", "Two of these words have double letters that close the first vowel in. Which word has only one consonant after its first vowel?"]
+        "hints": ["How many consonants come after the first vowel in each word?", "Double letters close the first vowel in."]
       },
       {
         "type": "read-word",
@@ -96,7 +96,7 @@
         "word": "spider",
         "options": [{"picture": "spider"}, {"picture": "snail"}],
         "answer": 0,
-        "hints": ["Split after the i. Read the first part, spi, with the name of i.", "The parts are spi and der. Put them together."]
+        "hints": ["What does the first part say, up to the i?", "The i is at the end of its part, so it says its name."]
       },
       {
         "type": "sort",
@@ -110,21 +110,21 @@
           {"text": "lemon", "bin": 1},
           {"text": "seven", "bin": 1}
         ],
-        "hints": ["Try the first vowel long. Is it a real word? If not, try it short.", "Cover everything after the first vowel and say its name. Then read the whole word. Is it a word you know, or does it need a short vowel?"]
+        "hints": ["Is it a real word when the first vowel says its name?", "Now try it with a short first vowel."]
       },
       {
         "type": "choose",
         "say": "Look at robin. Try ro, bin, with a long o. Then try rob, in, with a short o. Which way makes the bird's name?",
         "options": [{"text": "rob | in, with a short o"}, {"text": "ro | bin, with a long o"}],
         "answer": 0,
-        "hints": ["Say both ways out loud. Which one sounds like a bird you know?", "The long way sounds like a word you've never heard. Try the short way."]
+        "hints": ["Which way sounds like a bird you know?", "Say both ways out loud."]
       },
       {
         "type": "build-word",
         "say": "Spell the word that means songs and tunes. Spell the first part, then the second.",
         "word": "music",
         "letters": ["m", "u", "s", "i", "c", "k"],
-        "hints": ["The first part is open. It ends with the vowel u.", "The second part is /s/ /i/ /k/. At the end of this word, the /k/ is spelled with c."]
+        "hints": ["What sounds do you hear in the first part?", "The /k/ at the end of this word is spelled with one letter, c."]
       },
       {
         "type": "read-word",
@@ -132,7 +132,7 @@
         "word": "tulip",
         "options": [{"picture": "rose"}, {"picture": "tulip"}],
         "answer": 1,
-        "hints": ["Split after the u. Read the first part with the name of u.", "The parts are tu and lip. Put them together."]
+        "hints": ["What does the first part say, up to the u?", "The u is at the end of its part, so it says its name."]
       },
       {"type": "done", "say": "You can read open syllables and flex when you need to! Now let's play away from the screen.", "offscreen": "Flex it: write pilot, camel, zero and wagon on cards. Your child reads each first vowel long, then short if needed, and keeps the way that makes a real word."}
     ]

@@ -81,8 +81,8 @@
         "options": [{"text": "650"}, {"text": "615"}, {"text": "6,015"}],
         "answer": 1,
         "hints": [
-          "Six hundred means 6 hundreds, so the first digit is 6. What are the tens and ones in fifteen?",
-          "Fifteen is 1 ten and 5 ones. A number to 999 has only three digits."
+          "Which digit comes first for six hundred?",
+          "Fifteen is 1 ten and 5 ones."
         ],
         "praise": "6 hundreds, 1 ten, 5 ones. You heard the teen number."
       },
@@ -92,8 +92,8 @@
         "options": [{"text": "three hundred forty-two"}, {"text": "three hundred twenty-four"}, {"text": "thirty-four two"}],
         "answer": 0,
         "hints": [
-          "Read the hundreds first. What does the 3 in 342 mean?",
-          "The 4 is in the tens place, so it is forty, not four. Which name says forty?"
+          "What does the 3 in 342 mean?",
+          "The 4 is in the tens place, so which ten is that?"
         ]
       },
       {
@@ -102,8 +102,8 @@
         "options": [{"text": "84"}, {"text": "840"}, {"text": "804"}],
         "answer": 2,
         "hints": [
-          "Eight hundred four has hundreds, so it needs three digits. Which options have three digits?",
-          "There are no tens in eight hundred four. What digit goes in the tens place?"
+          "How many digits does a number with hundreds need?",
+          "There are no tens, so what goes in the tens place?"
         ]
       },
       {
@@ -112,8 +112,8 @@
         "options": [{"text": "503"}, {"text": "530"}, {"text": "5,030"}],
         "answer": 1,
         "hints": [
-          "Thirty is 3 tens. Which place does the 3 go in?",
-          "There are no ones in five hundred thirty. What digit goes in the ones place?"
+          "Which place does the 3 of thirty go in?",
+          "There are no ones, so what goes in the ones place?"
         ]
       },
       {
@@ -122,8 +122,8 @@
         "word": "forty",
         "letters": ["f", "o", "r", "t", "y", "u"],
         "hints": [
-          "Say it slowly: for-ty. The first part sounds like the word for.",
-          "Forty is a tricky word. It has no u, even though four does."
+          "What do you hear in the first part of forty?",
+          "Forty is tricky: it has no u, even though four does."
         ]
       },
       {
@@ -132,8 +132,8 @@
         "options": [{"text": "999"}, {"text": "990"}, {"text": "9,099"}],
         "answer": 0,
         "hints": [
-          "Nine hundred is 9 hundreds. Ninety-nine is 9 tens and 9 ones. How many digits does it need?",
-          "Every place has a 9. Which numeral has three digits, all the same?"
+          "How many digits does the number need?",
+          "Write a 9 for the hundreds, for the tens and for the ones."
         ]
       },
       {

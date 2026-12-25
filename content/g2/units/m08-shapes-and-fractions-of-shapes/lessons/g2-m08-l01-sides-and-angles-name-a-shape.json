@@ -88,8 +88,8 @@
         "options": [{"shape": "triangle"}, {"shape": "hexagon"}, {"shape": "square"}],
         "answer": 1,
         "hints": [
-          "Count the sides of each shape. Put your finger on one side and go around.",
-          "Which shape has more sides than a square?"
+          "How many sides does each shape have?",
+          "Put your finger on one side and count all the way around."
         ]
       },
       {
@@ -98,8 +98,8 @@
         "options": [{"text": "a quadrilateral"}, {"text": "a pentagon"}, {"text": "a triangle"}],
         "answer": 0,
         "hints": [
-          "A triangle has 3 sides and a pentagon has 5. Which name is left?",
-          "Quad means 4. Which word starts with quad?"
+          "How many sides does a triangle have, and how many does a pentagon have?",
+          "Quad means 4."
         ]
       },
       {
@@ -108,8 +108,8 @@
         "options": [{"shape": "triangle"}, {"shape": "circle"}, {"shape": "diamond"}],
         "answer": 2,
         "hints": [
-          "A quadrilateral has 4 straight sides. Count the sides of each shape.",
-          "A circle has no straight sides. Count the sides of the other two."
+          "How many straight sides does each shape have?",
+          "A quadrilateral has 4 straight sides."
         ]
       },
       {
@@ -118,8 +118,8 @@
         "options": [{"text": "a hexagon"}, {"text": "a pentagon"}, {"text": "a quadrilateral"}],
         "answer": 1,
         "hints": [
-          "A hexagon has 6 sides and a quadrilateral has 4. Is either of those 5?",
-          "Penta means 5. Which word starts with penta?"
+          "How many sides does a hexagon have?",
+          "Penta means 5."
         ]
       },
       {
@@ -134,8 +134,8 @@
           {"shape": "diamond", "bin": 0}
         ],
         "hints": [
-          "A quadrilateral has exactly 4 sides. Count each shape's sides.",
-          "Squares, rectangles and diamonds all have 4 sides. Triangles and hexagons don't."
+          "How many sides does the shape have?",
+          "A quadrilateral has 4 straight sides."
         ]
       },
       {
@@ -145,7 +145,7 @@
         "answer": 0,
         "hints": [
           "Does a circle have any straight sides?",
-          "A circle is one curved line all the way around. Is there anywhere two sides meet?"
+          "A circle is one curved line all the way around."
         ]
       },
       {

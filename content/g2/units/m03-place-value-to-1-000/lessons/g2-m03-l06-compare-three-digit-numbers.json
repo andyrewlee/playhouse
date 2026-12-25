@@ -82,8 +82,8 @@
         "options": [{"text": "412"}, {"text": "389"}],
         "answer": 0,
         "hints": [
-          "Look at the hundreds first. How many hundreds does each number have?",
-          "More hundreds means a greater number, even if the tens and ones are small. Which has more hundreds?"
+          "How many hundreds does each number have?",
+          "More hundreds means a greater number, even with small tens and ones."
         ],
         "praise": "You looked at the hundreds first."
       },
@@ -93,8 +93,8 @@
         "options": [{"text": ">"}, {"text": "="}, {"text": "<"}],
         "answer": 2,
         "hints": [
-          "Both numbers have 6 hundreds. When the hundreds are the same, what do you look at next?",
-          "645 has 4 tens and 654 has 5 tens. The open side of the sign faces the greater number."
+          "The hundreds are the same, so what do you look at next?",
+          "The open side of the sign faces the number with more tens."
         ]
       },
       {
@@ -103,8 +103,8 @@
         "options": [{"text": "="}, {"text": ">"}, {"text": "<"}],
         "answer": 1,
         "hints": [
-          "Compare the hundreds. 802 has 8 hundreds. How many hundreds does 798 have?",
-          "The first number has more hundreds. Which sign says the first number is greater?"
+          "How many hundreds does each number have?",
+          "The open side of the sign faces the greater number."
         ]
       },
       {
@@ -113,8 +113,8 @@
         "options": [{"text": ">"}, {"text": "="}, {"text": "<"}],
         "answer": 1,
         "hints": [
-          "Check the hundreds, then the tens, then the ones. Is any place different?",
-          "When two numbers are the same amount, which sign do we use?"
+          "Is any digit different?",
+          "Which sign means the same amount?"
         ]
       },
       {
@@ -123,8 +123,8 @@
         "options": [{"text": "167"}, {"text": "176"}],
         "answer": 0,
         "hints": [
-          "The hundreds are the same. Look at the tens next. How many tens does each have?",
-          "Fewer tens means a smaller number when the hundreds match. Which has fewer tens?"
+          "The hundreds are the same, so what do you look at next?",
+          "Fewer tens means a smaller number here."
         ]
       },
       {
@@ -132,8 +132,8 @@
         "say": "Put these numbers in order, smallest first.",
         "items": [{"numeral": 199}, {"numeral": 291}, {"numeral": 309}, {"numeral": 390}],
         "hints": [
-          "Look at the hundreds digit of each number. Which has the fewest hundreds?",
-          "Two numbers have 3 hundreds. Compare their tens to see which comes first."
+          "Which number has the fewest hundreds?",
+          "Two numbers have 3 hundreds, so compare their tens."
         ]
       },
       {

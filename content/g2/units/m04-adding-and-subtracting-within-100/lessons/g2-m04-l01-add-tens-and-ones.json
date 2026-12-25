@@ -77,8 +77,8 @@
         "options": [67, 77, 87],
         "answer": 77,
         "hints": [
-          "Add the tens first. 40 and 30 make how many?",
-          "Now add the ones, 2 and 5. Put the tens and the ones together."
+          "What do the tens make, 40 and 30?",
+          "Now add the ones, 2 and 5, and put the two parts together."
         ],
         "praise": "You added tens to tens and ones to ones."
       },
@@ -91,8 +91,8 @@
         "options": [69, 79, 97],
         "answer": 79,
         "hints": [
-          "50 and 20 make how many tens?",
-          "3 ones and 6 ones make how many ones?"
+          "What do the tens make, 50 and 20?",
+          "Now add the ones, 3 and 6, and put the two parts together."
         ]
       },
       {
@@ -101,8 +101,8 @@
         "options": [{"text": "60 + 20 and 1 + 8"}, {"text": "6 + 2 and 1 + 8"}, {"text": "60 + 8 and 1 + 20"}],
         "answer": 0,
         "hints": [
-          "The 6 in 61 is in the tens place. What is it worth?",
-          "The 2 in 28 is in the tens place too. Which choice keeps tens with tens?"
+          "What is the 6 in 61 worth?",
+          "Tens go with tens, and ones go with ones."
         ]
       },
       {
@@ -115,8 +115,8 @@
         "options": [32, 42, 43],
         "answer": 42,
         "hints": [
-          "How many tens does 4 tens need to get to 8 tens?",
-          "How many ones does 5 need to get to 7?"
+          "4 tens and how many more make 8 tens?",
+          "Now 5 ones and how many more make 7 ones?"
         ]
       },
       {
@@ -128,8 +128,8 @@
         "options": [78, 88, 98],
         "answer": 88,
         "hints": [
-          "Start at 72 and jump 1 ten. Where do you land?",
-          "Now jump the 6 ones from 82."
+          "Where do you land when you jump 10 from 72?",
+          "Now jump the 6 ones."
         ]
       },
       {

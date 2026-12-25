@@ -97,8 +97,8 @@
         "missing": [445, 645],
         "options": [445, 455, 645, 654],
         "hints": [
-          "Each jump adds 100. Only the hundreds digit changes.",
-          "The tens and ones stay 4 and 5 in every number. Which hundreds are not shown?"
+          "Which digit changes on each jump?",
+          "The tens and ones stay the same, so which hundreds are not shown?"
         ]
       },
       {
@@ -110,8 +110,8 @@
         "missing": [692, 712],
         "options": [612, 692, 712, 721],
         "hints": [
-          "Each jump adds 1 ten. The ones digit stays 2 the whole way.",
-          "Look at 702 on the line. What is 10 less than it? What is 10 more?"
+          "Which digit changes on each jump?",
+          "Look at 702 on the line: what is 10 less, and what is 10 more?"
         ]
       },
       {
@@ -123,8 +123,8 @@
         "options": [662, 672, 682],
         "answer": 672,
         "hints": [
-          "Jump 2 hundreds from 432. Where do you land?",
-          "Now jump 4 tens from there, one ten at a time."
+          "Where do you land when you jump 2 hundreds from 432?",
+          "Now jump 4 tens from there, one at a time."
         ]
       },
       {
@@ -136,8 +136,8 @@
         "options": [383, 423, 483],
         "answer": 383,
         "hints": [
-          "Jump back 1 hundred from 523. Where do you land?",
-          "Now jump back 4 tens, one at a time. Be careful when you cross below a hundred."
+          "Where do you land when you jump back 1 hundred from 523?",
+          "Now jump back 4 tens from there, one at a time."
         ]
       },
       {
@@ -149,8 +149,8 @@
         "options": [405, 415, 505],
         "answer": 405,
         "hints": [
-          "Count up from 298. How far is it to 300?",
-          "From 300 to 700 is how many hundreds? Then how far from 700 to 703? Add your jumps."
+          "How far is it from 298 to 300?",
+          "Now jump from 300 to 700, then on to 703."
         ],
         "praise": "Counting up made a hard take-away easy."
       },
@@ -163,8 +163,8 @@
         "options": [805, 895, 904],
         "answer": 895,
         "hints": [
-          "905 has 0 tens. Break 1 hundred into 10 tens.",
-          "Now take away 1 ten. How many hundreds and tens are left?"
+          "Are there any tens in 905 to take away?",
+          "Break 1 hundred into 10 tens, then take 1 ten away."
         ]
       },
       {
@@ -177,8 +177,8 @@
         "options": [10, 100, 1000],
         "answer": 100,
         "hints": [
-          "Compare 470 and 570. Which digit changed?",
-          "The tens and ones stayed the same. Only the hundreds digit went up, by 1. What jump does that?"
+          "Which digit changed from 470 to 570?",
+          "Is that digit in the ones, the tens or the hundreds place?"
         ]
       },
       {

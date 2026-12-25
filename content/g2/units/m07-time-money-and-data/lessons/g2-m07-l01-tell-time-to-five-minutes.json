@@ -85,8 +85,8 @@
         "missing": [25, 40, 50],
         "options": [24, 25, 40, 50],
         "hints": [
-          "Point to each mark and count by 5s from 0. What do you say after 20?",
-          "Counting by 5s, every number ends in 0 or 5. Which option does not?"
+          "Count by 5s: what comes after 20?",
+          "Every number you say ends in 0 or 5."
         ]
       },
       {
@@ -96,8 +96,8 @@
         "options": [{"numeral": 7}, {"numeral": 30}, {"numeral": 35}],
         "answer": 2,
         "hints": [
-          "Start at the 1 and count by 5s, touching each number until you reach the long hand.",
-          "At the 6 you have 30 minutes. Count one more 5. Where do you land?"
+          "Which number does the long hand point to?",
+          "Start at the 1 and count by 5s to the long hand."
         ]
       },
       {
@@ -107,8 +107,8 @@
         "options": [{"text": "4:10"}, {"text": "2:20"}, {"text": "4:02"}],
         "answer": 0,
         "hints": [
-          "The short hand tells the hour. Which number has it just passed?",
-          "The long hand on 2 means count by 5s two times. How many minutes is that?"
+          "Which number has the short hand just passed?",
+          "Start at the 1 and count by 5s to the long hand."
         ],
         "praise": "You used the short hand for the hour and counted by 5s for the minutes."
       },
@@ -119,8 +119,8 @@
         "options": [{"text": "9:45"}, {"text": "8:45"}, {"text": "8:09"}],
         "answer": 1,
         "hints": [
-          "The short hand is between two numbers. Which one has it already passed?",
-          "Count by 5s from the 1 to the long hand. How many minutes is that?"
+          "Which number has the short hand already passed?",
+          "Start at the 1 and count by 5s to the long hand."
         ]
       },
       {
@@ -129,8 +129,8 @@
         "options": [{"text": "To the 5"}, {"text": "To the 6"}, {"text": "To the 25"}],
         "answer": 0,
         "hints": [
-          "Is there a 25 on the clock? The long hand has to point to a number that is there.",
-          "Count by 5s around the clock: 5, 10, 15, 20, 25. Which number were you touching when you said 25?"
+          "Is there a 25 on the clock?",
+          "Count by 5s around the clock and stop when you say 25."
         ]
       },
       {
@@ -140,8 +140,8 @@
         "options": [{"text": "3:55"}, {"text": "2:55"}, {"text": "11:15"}],
         "answer": 1,
         "hints": [
-          "The short hand is almost at a number, but it has not got there yet. Which hour is it still?",
-          "The long hand on 11 is one number before the top. Count by 5s to the 11. How many minutes?"
+          "Has the short hand reached the 3 yet?",
+          "Start at the 1 and count by 5s to the long hand."
         ],
         "praise": "You read the hour carefully, even with the short hand so close to the next number."
       },
@@ -150,8 +150,8 @@
         "say": "Put these times in order, from the earliest to the latest.",
         "items": [{"text": "7:05"}, {"text": "7:20"}, {"text": "7:35"}, {"text": "7:50"}],
         "hints": [
-          "They are all in the 7 o'clock hour. Look at the minutes. Which is the smallest?",
-          "More minutes after 7 means later. Put the minutes in order from small to big."
+          "Which time has the fewest minutes after 7?",
+          "More minutes after 7 means later."
         ]
       },
       {

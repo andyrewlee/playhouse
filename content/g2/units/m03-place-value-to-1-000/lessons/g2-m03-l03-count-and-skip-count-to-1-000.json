@@ -82,8 +82,8 @@
         "options": [{"text": "400"}, {"text": "300"}, {"text": "3,100"}],
         "answer": 0,
         "hints": [
-          "399 has 9 tens and 9 ones. One more one makes ten ones. What happens to the tens?",
-          "Ten tens make a new hundred. How many hundreds will there be now?"
+          "What does one more make of the 9 ones?",
+          "Ten tens make a new hundred, so how many hundreds are there now?"
         ],
         "praise": "You crossed into a new hundred."
       },
@@ -96,8 +96,8 @@
         "missing": [245, 265],
         "options": [244, 245, 265],
         "hints": [
-          "Counting by fives, the ones digit goes 0, 5, 0, 5. What comes after 240?",
-          "Say the numbers from 255 by fives. What comes after 260?"
+          "Count by fives: what comes after 240?",
+          "Now what comes after 260?"
         ]
       },
       {
@@ -106,8 +106,8 @@
         "options": [{"text": "4,100"}, {"text": "491"}, {"text": "500"}],
         "answer": 2,
         "hints": [
-          "We are counting by tens. 490 has 9 tens. What do ten tens make?",
-          "After 9 tens, the tens go back to 0 and the hundreds go up by one. How many hundreds?"
+          "What are we counting by?",
+          "Ten tens make a new hundred, so how many hundreds are there now?"
         ]
       },
       {
@@ -116,8 +116,8 @@
         "options": [{"text": "370"}, {"text": "460"}, {"text": "1,360"}],
         "answer": 1,
         "hints": [
-          "Counting by hundreds, only one digit changes. Which digit changed from 160 to 260?",
-          "Add one more hundred to 360. The tens and ones stay the same."
+          "Which digit changed from 160 to 260?",
+          "Add one more hundred to 360, and keep the tens and ones."
         ]
       },
       {
@@ -125,8 +125,8 @@
         "say": "Count by tens. Put these numbers in order, smallest first.",
         "items": [{"numeral": 780}, {"numeral": 790}, {"numeral": 800}, {"numeral": 810}],
         "hints": [
-          "Which number has the fewest hundreds? Start there.",
-          "After 9 tens comes a new hundred. Where does the number with 8 hundreds go?"
+          "Which numbers have the fewest hundreds?",
+          "When the hundreds are the same, look at the tens."
         ]
       },
       {
@@ -138,8 +138,8 @@
         "missing": [980, 1000],
         "options": [980, 1000, 9100],
         "hints": [
-          "What comes after 970 when you count by tens?",
-          "After 990 comes ten hundreds. That number has four digits."
+          "Count by tens: what comes after 970?",
+          "After 990 comes ten hundreds, and that number has four digits."
         ]
       },
       {

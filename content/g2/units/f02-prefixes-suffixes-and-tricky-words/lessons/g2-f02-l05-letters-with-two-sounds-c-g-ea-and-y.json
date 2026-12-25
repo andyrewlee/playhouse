@@ -68,7 +68,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "Some letters can make two sounds. C says /k/ in cat and /s/ in city. Look at the letter after the c.", "show": [{"text": "cat"}, {"text": "city"}]},
+      {"type": "show", "say": "Some letters can make two sounds. C says /k/ in cat and /s/ in ice. Look at the letter after the c.", "show": [{"text": "cat"}, {"text": "ice"}]},
       {
         "type": "sort",
         "say": "Read each word. Does the c say /k/ or /s/?",
@@ -81,14 +81,14 @@
           {"text": "cot", "bin": 0},
           {"text": "pencil", "bin": 1}
         ],
-        "hints": ["Look at the letter right after the c. Is it e, i or y?", "When e, i or y comes after c, the c usually says /s/."]
+        "hints": ["Which letter comes right after the c?", "When e, i or y comes after c, the c usually says /s/."]
       },
       {
         "type": "choose",
         "say": "Which word has a g that sounds like /j/?",
         "options": [{"text": "gum"}, {"text": "giant"}, {"text": "gate"}],
         "answer": 1,
-        "hints": ["Look at the letter right after each g.", "G often says /j/ when e, i or y comes next. Which g has an i after it?"]
+        "hints": ["Which letter comes right after each g?", "G often says /j/ when e, i or y comes next."]
       },
       {
         "type": "read-word",
@@ -96,21 +96,21 @@
         "word": "giraffe",
         "options": [{"picture": "giraffe"}, {"picture": "goat"}],
         "answer": 0,
-        "hints": ["The g comes before i. Try /j/ for the g.", "Read it in parts: gi, raffe. Which animal is it?"]
+        "hints": ["Which letter comes right after the first g?", "Try /j/ for the g, then read on to the next part."]
       },
       {
         "type": "choose",
         "say": "Read: The girl got a gift. What sound does each g make?",
         "options": [{"text": "/g/ as in go"}, {"text": "/j/ as in gem"}],
         "answer": 0,
-        "hints": ["Try /j/ for the g in girl. Is that a word?", "Some g words break the clue. Try /g/ in girl and gift."]
+        "hints": ["Is girl a word when you try /j/ for the g?", "Some g words break the clue, so try /g/."]
       },
       {
         "type": "choose",
         "say": "In which word does ea say short e, as in bed?",
         "options": [{"text": "seat"}, {"text": "bread"}, {"text": "team"}],
         "answer": 1,
-        "hints": ["Read each word with a long e first. Which one is not a real word that way?", "Try short e in each one. Which word do you know?"]
+        "hints": ["Which one is not a real word with a long e?", "Now try short e in that word."]
       },
       {
         "type": "sort",
@@ -124,21 +124,21 @@
           {"text": "sky", "bin": 0},
           {"text": "funny", "bin": 1}
         ],
-        "hints": ["Clap each word. Does it have one syllable or two?", "Y at the end of a one-syllable word says long i. At the end of a longer word, it says long e."]
+        "hints": ["Does the word have one syllable or two?", "Y says long i in a short word and long e in a longer one."]
       },
       {
         "type": "build-word",
         "say": "Spell the word that means a very big town. The /s/ sound is spelled with a c.",
         "word": "city",
         "letters": ["c", "i", "t", "y", "s", "e"],
-        "hints": ["The word starts with c, then i. What comes next?", "The word ends with a y that says long e."]
+        "hints": ["What sounds do you hear in the first part?", "The word ends with a y that says long e."]
       },
       {
         "type": "choose",
         "say": "Which word fits? I put jam on my ___.",
         "options": [{"text": "bread"}, {"text": "bead"}],
         "answer": 0,
-        "hints": ["Read both words. Do you put jam on a bead?", "Try short e in the first word. What do you eat with jam?"]
+        "hints": ["Which one can you put jam on?", "Try short e in the first word."]
       },
       {"type": "done", "say": "You can read letters that make two sounds! Now let's play away from the screen.", "offscreen": "Soft or hard: lay out the cat, city, go and gem sheets. Your child reads word cards like cent, cup, gem and gum and puts each on the sheet with the same sound."}
     ]
