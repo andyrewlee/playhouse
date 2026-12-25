@@ -16,7 +16,7 @@ This is not a test. It is six short games, played at the end of the unit or a fe
 ### c01. Give steps in order
 **Lessons:** k2-u09-l01 · **CCSS:** PK.CS, K.G.1
 **Play:** Robot Treasure Map. You are the robot on a 3 by 3 floor grid; a toy is the treasure.
-**You need:** a floor grid of tape or paper, a small toy, a cushion for a rock
+**You need:** a floor grid of tape or taped-down paper, a small toy, a cushion for a rock
 **Say:** "Beep! I'm a robot. Tell me all the steps to get to the treasure, then I'll do them."
 - **Got it:** gives 3 or more single steps in order that reach the toy, going around the rock. **Next:** try a 4 by 4 grid with 2 rocks, or have your child draw the plan as arrows.
 - **Almost:** gives one step at a time while you move, or needs one fix after you follow the plan. **Next:** play Robot Chef twice more this week; ask "What's the first step? And next?"

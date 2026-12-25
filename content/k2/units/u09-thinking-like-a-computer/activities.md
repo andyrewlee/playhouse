@@ -22,7 +22,7 @@ Hands-on games for Day 3 of each lesson, for the Unit 9 check and for any time. 
 
 **Skill:** step-by-step directions, position words (k2-u09-l01, k2-u09-l03)
 **Time:** 10 to 15 minutes
-**You need:** masking tape or 16 sheets of paper for a 4 by 4 floor grid, a small "treasure" toy, 2 cushions for rocks, two small toys to be robots, a pad of sticky notes with arrows
+**You need:** masking tape, or 16 sheets of paper taped down, for a 4 by 4 floor grid, a small "treasure" toy, 2 cushions for rocks, two small toys to be robots, a pad of sticky notes with arrows
 **How to play:**
 1. Make the grid. Put the treasure in one corner and both robots together on the opposite corner square. Set the rocks on two squares in between.
 2. **Say:** "Two robots race to the treasure. On your turn, lay down one arrow note and move your robot one square that way."
@@ -41,7 +41,7 @@ Hands-on games for Day 3 of each lesson, for the Unit 9 check and for any time. 
 **You need:** 4 or 5 household obstacles (a pillow to step over, a chair to go around, a table to crawl under), paper and a crayon, 6 paper "bugs" (scraps with a drawn ladybug)
 **How to play:**
 1. Set up the course. Draw a simple plan as pictures in a row: over the pillow, around the chair, under the table.
-2. **Say:** "My robot plan has a bug hiding in it. If you find it and fix it, you win a paper bug." Swap two steps or draw one wrong ("over the table").
+2. **Say:** "My robot plan has a bug hiding in it. If you find it and fix it, you win a paper bug." Swap two steps or draw one wrong ("under the pillow"). Never draw climbing on the furniture: your child will do exactly what the plan says.
 3. Your child walks the plan exactly, stops where it goes wrong, and fixes the drawing.
 4. They run it again to test. A bug that is found, fixed and tested earns them a paper bug.
 5. Swap: they draw a plan with a bug for you to find. Hunt for it out loud and sometimes point to the wrong step: "Is that the bug?" If you miss it, they keep that paper bug. Whoever has more bugs after 3 rounds each wins.

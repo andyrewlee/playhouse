@@ -13,7 +13,7 @@
   "checks": [
     {
       "id": "k2-u09-c01",
-      "prompt": "Make a floor grid of 9 squares, 3 rows of 3, with tape or paper. Stand on a corner square. Put a toy on the corner across from you, and a cushion as a rock on the middle square. Say: 'Beep! I'm a robot. Tell me all the steps to get to the treasure, then I'll do them.' Wait for the whole plan. Then do exactly what they said.",
+      "prompt": "Make a floor grid of 9 squares, 3 rows of 3, with tape or taped-down paper. Stand on a corner square. Put a toy on the corner across from you, and a cushion as a rock on the middle square. Say: 'Beep! I'm a robot. Tell me all the steps to get to the treasure, then I'll do them.' Wait for the whole plan. Then do exactly what they said.",
       "lookFor": "The toy is 4 steps away: for example forward, forward, turn right, forward, forward. Pointing words such as 'that way' with a finger are fine. Got it: at least 3 single steps in order, all said before you move, that reach the toy without going through the rock.",
       "ifNotYet": "Go back to Step by Step (k2-u09-l01). Put the toy 2 squares away in a straight line, and walk the path together before planning it.",
       "standards": ["PK.CS", "K.G.A.1"],

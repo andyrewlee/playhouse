@@ -17,7 +17,7 @@ Step-by-step plans, called algorithms, are the first idea in the CSTA K-2 comput
 
 - Two slices of bread, a spread (jam, butter or hummus) and a spoon or butter knife, on a plate
 - A toy rabbit (or any small toy) and a carrot (real, or a paper one)
-- A 3 by 3 floor grid: masking tape squares, or 9 sheets of paper in 3 rows
+- A 3 by 3 floor grid: masking tape squares, or 9 sheets of paper in 3 rows, taped down so nobody slips
 - A cushion or shoe to be a rock
 - For Day 2: the 3 sandwich cards cut from this lesson's page, or 3 quick drawings of the steps for washing hands
 - Optional: **position-cards** (on, next to, behind), to go with the warm-up words
