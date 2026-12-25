@@ -62,56 +62,90 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "In 1789, nearly nine of every ten people in this colony were enslaved. By 1804 they had made it a country.", "show": [{ "text": "Saint-Domingue, 1789" }, { "text": "Haiti, 1804" }] },
       {
         "type": "choose",
-        "say": "Who planned and began the rising of August 1791?",
-        "options": [{ "text": "The French king" }, { "text": "The planters" }, { "text": "Enslaved people in the north" }],
-        "answer": 2,
-        "hints": ["Who had the most to gain from freedom?", "Leaders carried messages from plantation to plantation. Who lived there and did the work?"]
+        "say": "Of 570,000 people in the colony, 40,000 were white and 30,000 were free people of color. The rest were enslaved. About what percent is that?",
+        "options": [{"text": "88%"}, {"text": "47%"}, {"text": "70%"}, {"text": "93%"}],
+        "answer": 0,
+        "hints": [
+          "How many people are left when you take away both free groups?",
+          "Is that more or less than nine in ten?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "\"Men are born and remain free and equal in rights.\" A ship brings this news in 1789. Which group had the most to gain from it, and wasn't asked?",
+        "options": [{"text": "Rich white planters"}, {"text": "Sugar merchants in France"}, {"text": "Free people of color who owned plantations"}, {"text": "Enslaved people"}],
+        "answer": 3,
+        "hints": [
+          "For whom would these words change everything?",
+          "Who wanted the words to mean only themselves?"
+        ]
       },
       {
         "type": "order",
         "say": "Put these in order, from first to last.",
-        "items": [{ "text": "The rising begins" }, { "text": "France abolishes slavery" }, { "text": "Napoleon's army arrives" }, { "text": "Haiti declares independence" }, { "text": "France demands payment" }],
-        "hints": ["It began in 1791. The warships with the bill came long after independence.", "Napoleon came to take back control after slavery had been ended."]
+        "items": [
+          {"text": "The rising begins in the north."},
+          {"text": "France abolishes slavery."},
+          {"text": "Napoleon's army arrives."},
+          {"text": "Haiti declares independence."},
+          {"text": "France demands payment."}
+        ],
+        "hints": [
+          "Did freedom become law before or after people rose up?",
+          "What did Napoleon want to take back?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is it a reason it began in 1791, or a reason it could beat Napoleon in 1803?",
-        "bins": [{ "text": "Why it began" }, { "text": "Why Napoleon lost" }],
+        "say": "Does it help explain why the rising began, or why Napoleon's army lost?",
+        "bins": [{"text": "Why it began in 1791"}, {"text": "Why Napoleon lost"}],
         "items": [
-          { "text": "cruel treatment for generations", "bin": 0 },
-          { "text": "yellow fever in the French army", "bin": 1 },
-          { "text": "an army joined under Dessalines", "bin": 1 },
-          { "text": "rumors that slavery had been ended", "bin": 0 }
+          {"text": "Rumors that slavery had been ended", "bin": 0},
+          {"text": "Planters, and free people of color, fighting each other", "bin": 0},
+          {"text": "Yellow fever in the French camps", "bin": 1},
+          {"text": "News that slavery was back in Guadeloupe", "bin": 1}
         ],
-        "hints": ["Which came before the first fires, and which came ten years later?", "Napoleon's army arrived in 1802. What was happening then?"]
+        "hints": [
+          "Which of these came more than ten years after the first fires?",
+          "Which would make people who had stopped fighting begin again?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence weighs one cause against another?",
-        "options": [{ "text": "There were many causes" }, { "text": "Disease weakened the French, but it was the fighters' refusal to give up that used it" }, { "text": "Yellow fever is spread by mosquitoes" }],
+        "say": "\"Yellow fever won Haiti's freedom.\" Which answer weighs the causes best?",
+        "options": [{"text": "That's true, because disease kills more than guns do."}, {"text": "Disease weakened the French, but it took an army that wouldn't give up to beat them."}, {"text": "That's false, because nobody was sick."}, {"text": "There were many causes, and they were all the same."}],
         "answer": 1,
-        "hints": ["Which one compares two causes?", "Look for a word such as but, more or without."]
+        "hints": [
+          "What would the French have done if nobody had been fighting them?",
+          "Which answer says how two causes worked together?"
+        ]
       },
       {
         "type": "choose",
-        "say": "In 1825, who had to pay, and for what?",
-        "options": [{ "text": "France paid Haiti for its work" }, { "text": "Haiti was made to pay for what slaveholders had lost" }, { "text": "The United States paid both" }],
-        "answer": 1,
-        "hints": ["Who sent the warships?", "The bill was 150 million francs. It arrived in Haiti."]
-      },
-      {
-        "type": "choose",
-        "say": "Which question helps you decide how significant an event was?",
-        "options": [{ "text": "How long did its effects last, and for whom?" }, { "text": "What was the weather?" }, { "text": "How do you spell it?" }],
+        "say": "In 1825 French warships came to Haiti with a bill for 150 million francs. What was it for?",
+        "options": [{"text": "What slaveholders said they had lost, including the people they had enslaved"}, {"text": "Work that Haiti's people had done without pay"}, {"text": "Ships that Haiti had sunk"}, {"text": "Food that France had sent"}],
         "answer": 0,
-        "hints": ["Significant means that it mattered. To whom? How much?", "Which answer would tell you if the event changed lives?"]
+        "hints": [
+          "Who was made to pay whom?",
+          "What had the slaveholders lost when people became free?"
+        ]
       },
-      { "type": "done", "say": "You can say how Haiti won its freedom, and why it matters.", "offscreen": "Tell someone what happened in 1825. Watch their face, and answer their first question." }
+      {
+        "type": "choose",
+        "say": "You want to judge how important the Haitian Revolution was. Which question helps most?",
+        "options": [{"text": "What was the weather on the first night?"}, {"text": "How many letters are in Toussaint's name?"}, {"text": "Whose lives did it change, far away as well as near, and for how long?"}, {"text": "Which general had the best horse?"}],
+        "answer": 2,
+        "hints": [
+          "What does \"important\" mean: to whom, and how much?",
+          "Which answer would change what goes into a history book?"
+        ]
+      },
+      {"type": "done", "say": "You can say how Haiti won its freedom, and why it matters.", "offscreen": "Tell someone what happened in 1825. Watch their face, and answer their first question."}
     ]
   }
 }

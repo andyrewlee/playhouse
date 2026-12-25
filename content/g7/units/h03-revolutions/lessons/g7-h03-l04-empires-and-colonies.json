@@ -62,58 +62,85 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "One country set the tax on cloth at both ends of the trip. Whose cloth do you think won?", "show": [{ "text": "Indian cloth into Britain: a high tax" }, { "text": "British cloth into India: a low tax" }] },
       {
         "type": "choose",
-        "say": "A foreign plate costs $10. A 40 percent tariff is added. What does it cost now?",
-        "options": [{ "text": "$6" }, { "text": "$14" }, { "text": "$40" }],
+        "say": "A foreign plate costs $20, and one made at home costs $27. A 40 percent tariff is added to the foreign plate. Which is cheaper now, and by how much?",
+        "options": [{"text": "The foreign one, by $7"}, {"text": "The home-made one, by $1"}, {"text": "The home-made one, by $33"}, {"text": "Neither, because they cost the same"}],
         "answer": 1,
-        "hints": ["Find 40 percent of 10 first.", "The tariff is added to the price."]
+        "hints": [
+          "How many dollars is 40 percent of 20?",
+          "What does the foreign plate cost after you add it?"
+        ]
       },
       {
         "type": "sort",
-        "say": "A country puts a high tariff on foreign cloth. Who gains there, and who loses?",
-        "bins": [{ "text": "Gains" }, { "text": "Loses" }],
+        "say": "A country puts a high tariff on foreign cloth. Who gains, and who loses?",
+        "bins": [{"text": "Gains"}, {"text": "Loses"}],
         "items": [
-          { "text": "cloth makers at home", "bin": 0 },
-          { "text": "shoppers at home", "bin": 1 },
-          { "text": "weavers abroad", "bin": 1 },
-          { "text": "the government that collects the tax", "bin": 0 }
+          {"text": "Cloth makers in that country", "bin": 0},
+          {"text": "The government that collects the tax", "bin": 0},
+          {"text": "Shoppers in that country", "bin": 1},
+          {"text": "Weavers abroad", "bin": 1}
         ],
-        "hints": ["Who pays the higher price? Who faces less competition?", "Weavers abroad sell less. The tax money goes to someone."]
+        "hints": [
+          "Who sells more when foreign cloth costs more?",
+          "Who has to pay the higher price?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why could Britain set the tariff in India too?",
-        "options": [{ "text": "India asked it to" }, { "text": "All countries share one tariff" }, { "text": "It ruled India" }],
-        "answer": 2,
-        "hints": ["Who made the laws in a colony?", "Think of a runner who also places the hurdles."]
-      },
-      {
-        "type": "place",
-        "say": "Match each decision with what it changed in the valley.",
-        "items": [{ "text": "Plant only cotton" }, { "text": "Dig canals" }, { "text": "Build a railroad to the port" }],
-        "spots": [{ "text": "more mosquitoes and malaria" }, { "text": "goods leave, but towns aren't joined" }, { "text": "families must buy their food" }],
-        "answer": [2, 0, 1],
-        "hints": ["What can't you eat? What does still water breed?", "Where does the railroad begin, and where does it end?"]
-      },
-      {
-        "type": "choose",
-        "say": "In Amharic, Article 17 said that Menelik could use Italy to speak for him. What did the Italian version say?",
-        "options": [{ "text": "That he agreed to" }, { "text": "That he must never" }, { "text": "Nothing at all" }],
+        "say": "In the early 1800s Britain taxed Indian cloth heavily, and India taxed British cloth hardly at all. Why didn't India raise its tariff?",
+        "options": [{"text": "Britain ruled there and set the rate for both."}, {"text": "Indian weavers had stopped making cloth."}, {"text": "India didn't want British cloth."}, {"text": "Tariffs hadn't been invented there."}],
         "answer": 0,
-        "hints": ["Italy used it to claim that Ethiopia was under its control.", "One version was an offer. The other was a promise."]
+        "hints": [
+          "Who made the laws in a colony?",
+          "Would Indian weavers have chosen that rate?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What did the victory at Adwa show?",
-        "options": [{ "text": "Every colony could easily win" }, { "text": "An African country could defeat a European army and stay independent" }, { "text": "Italy ruled Ethiopia" }],
-        "answer": 1,
-        "hints": ["What did the new treaty of October 1896 say?", "Ethiopia had mountains, rifles, a large army and time. Did everyone?"]
+        "say": "A colonial railroad runs from a cotton district straight to a port and misses the towns on the way. What does that tell you?",
+        "options": [{"text": "The engineers got lost."}, {"text": "The towns had refused to have trains."}, {"text": "It was built to carry goods out, not to join the people living there."}, {"text": "Cotton can only travel in a straight line."}],
+        "answer": 2,
+        "hints": [
+          "What was put on the train, and where did it go next?",
+          "Who chose the route?"
+        ]
       },
-      { "type": "done", "say": "You can follow a rule from a far-off office to a field and a kitchen.", "offscreen": "Pick one thing with cotton, cocoa or rubber in it. Where was it grown, and who decided that?" }
+      {
+        "type": "choose",
+        "say": "A valley is made to grow only cotton. Then the price of cotton falls by half. Why are families there worse off than when they grew several foods?",
+        "options": [{"text": "They have too much to eat."}, {"text": "They must buy their food, and now they have less money for it."}, {"text": "Cotton grows more slowly than food."}, {"text": "They can now sell their cloth."}],
+        "answer": 1,
+        "hints": [
+          "What did they eat before, and where did it come from?",
+          "What do they eat now, and how do they pay?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In one language Article 17 said that Menelik \"could\" use Italy to speak for Ethiopia. In the other it said that he \"agreed to\". Why did it matter so much?",
+        "options": [{"text": "The Italian text was easier to read."}, {"text": "One was a poem, and the other was a law."}, {"text": "It decided which language Ethiopians had to speak."}, {"text": "Italy could use the second one to claim that it controlled Ethiopia."}],
+        "answer": 3,
+        "hints": [
+          "Which one is an offer, and which one is a promise?",
+          "What is a country that may speak only through another?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ethiopia won at Adwa in 1896. What is the most careful thing to say about other countries that were conquered?",
+        "options": [{"text": "They didn't try to resist."}, {"text": "They could have won if they had been braver."}, {"text": "Many fought too, but few had mountains, new rifles, a large army and time to prepare."}, {"text": "They had wanted to be ruled."}],
+        "answer": 2,
+        "hints": [
+          "What did Menelik have on his side?",
+          "Does losing show that somebody didn't fight?"
+        ]
+      },
+      {"type": "done", "say": "You can follow a rule from a far-off office to a field and a kitchen.", "offscreen": "Pick one thing with cotton, cocoa or rubber in it. Where was it grown, and who decided that?"}
     ]
   }
 }

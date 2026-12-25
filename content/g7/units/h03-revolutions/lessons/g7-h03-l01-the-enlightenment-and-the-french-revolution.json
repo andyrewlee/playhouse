@@ -61,57 +61,95 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "In old France there were three groups, and each group had one vote. Who wins if two of them agree?", "show": [{ "text": "clergy: 1 in 100" }, { "text": "nobles: 4 in 100" }, { "text": "everyone else: 95 in 100" }] },
       {
         "type": "place",
         "say": "Put each American idea beside the French line that says nearly the same.",
-        "items": [{ "text": "all men are created equal" }, { "text": "the consent of the governed" }, { "text": "the right to alter or abolish" }],
-        "spots": [{ "text": "resistance to oppression" }, { "text": "born free and equal in rights" }, { "text": "sovereignty resides in the nation" }],
-        "answer": [1, 2, 0],
-        "hints": ["Look for the same word, or the same thought in other words.", "Consent means that the people have the final say. Which French line says who has the final say?"]
+        "items": [
+          {"text": "all men are created equal"},
+          {"text": "the consent of the governed"},
+          {"text": "the right to alter or abolish"}
+        ],
+        "spots": [{"text": "sovereignty resides in the nation"}, {"text": "resistance to oppression"}, {"text": "born free and equal in rights"}],
+        "answer": [2, 0, 1],
+        "hints": [
+          "Which French line is about who has the final say?",
+          "Which pair is about what people may do when a government is bad?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which part of the US Constitution shows Montesquieu's idea?",
-        "options": [{ "text": "Power is split into three branches" }, { "text": "The capital city" }, { "text": "The number of states" }],
-        "answer": 0,
-        "hints": ["What did Montesquieu fear about power?", "Who makes laws, who carries them out, and who judges?"]
+        "say": "Each of three groups has one vote. The clergy are 1 in 100 people, the nobles 4, and everyone else 95. What did the third group ask for in 1789?",
+        "options": [{"text": "Two votes for the king"}, {"text": "No votes for the clergy"}, {"text": "One vote for each person, not for each group"}, {"text": "A fourth group of its own"}],
+        "answer": 2,
+        "hints": [
+          "How many people could two small groups outvote?",
+          "What would you have to count to change that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Montesquieu feared what happens when one person has all the power. Which part of the US Constitution is closest to his idea?",
+        "options": [{"text": "There is one capital city."}, {"text": "One group makes the laws, another carries them out, and another judges."}, {"text": "The states have different sizes."}, {"text": "It begins with \"We the People\"."}],
+        "answer": 1,
+        "hints": [
+          "What would he want to do with power?",
+          "Where do you see it divided?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Dry wood or a match? Sort the causes.",
-        "bins": [{ "text": "Built up for years" }, { "text": "Sudden" }],
+        "say": "Dry wood or a match? Sort the causes of 1789.",
+        "bins": [{"text": "Built up for years"}, {"text": "Sudden"}],
         "items": [
-          { "text": "the king's debts", "bin": 0 },
-          { "text": "the harvest of 1788 fails", "bin": 1 },
-          { "text": "unfair taxes", "bin": 0 },
-          { "text": "a rumor of soldiers near Paris", "bin": 1 }
+          {"text": "The king's debts", "bin": 0},
+          {"text": "Nobles pay few taxes.", "bin": 0},
+          {"text": "Books about rights and reason", "bin": 0},
+          {"text": "The harvest of 1788 fails.", "bin": 1},
+          {"text": "A rumor of soldiers near Paris", "bin": 1}
         ],
-        "hints": ["Could it happen in a single season or a single day?", "Debts and taxes had been there for a long time."]
+        "hints": [
+          "Could it happen in one season, or in one day?",
+          "Which would you have found there twenty years earlier too?"
+        ]
       },
       {
         "type": "choose",
-        "say": "There had been bad harvests before 1788. Why was this one different?",
-        "options": [{ "text": "It was the first ever" }, { "text": "People liked the king more" }, { "text": "It came on top of debt, unfair taxes and new ideas" }],
-        "answer": 2,
-        "hints": ["One cause is seldom enough. What else was going on?", "What does a match do in a wet forest? In a dry one?"]
+        "say": "There had been hungry years before with no revolution. Which sentence best explains why 1788 was different?",
+        "options": [{"text": "It was the first bad harvest in France."}, {"text": "Hunger always leads to a revolution in the end."}, {"text": "The king had just become popular."}, {"text": "Hunger hit poor people who already paid most of the taxes, while a broke king couldn't help."}],
+        "answer": 3,
+        "hints": [
+          "What else was wrong in France at that time?",
+          "How does an unfair tax make dear bread worse?"
+        ]
       },
       {
         "type": "order",
         "say": "Put these in order, from first to last.",
-        "items": [{ "text": "The Bastille is stormed" }, { "text": "The king is executed" }, { "text": "The Terror" }, { "text": "Napoleon becomes emperor" }],
-        "hints": ["The Bastille fell in the first summer, in 1789.", "Napoleon came after the Terror had ended."]
+        "items": [
+          {"text": "The Bastille is stormed."},
+          {"text": "The Assembly writes the Declaration of the Rights of Man."},
+          {"text": "The king is executed."},
+          {"text": "Napoleon makes himself emperor."}
+        ],
+        "hints": [
+          "Which happened in July, and which in August, of the first year?",
+          "Could a general take over while a king still ruled?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What did Olympe de Gouges show by rewriting the Declaration?",
-        "options": [{ "text": "That it was badly spelled" }, { "text": "That it left out women" }, { "text": "That kings should rule" }],
-        "answer": 1,
-        "hints": ["Which word did she notice?", "Who got the vote, and who didn't?"]
+        "say": "Olympe de Gouges changed very few words when she rewrote the Declaration for women. Why was that a strong way to argue?",
+        "options": [{"text": "It saved her the trouble of writing."}, {"text": "It showed that the Declaration was badly written."}, {"text": "If the reasons were good for men, her readers had to say why they weren't good for women."}, {"text": "It hid what she meant from the government."}],
+        "answer": 2,
+        "hints": [
+          "What happens when somebody repeats your own rule back to you?",
+          "Which one word did she test?"
+        ]
       },
-      { "type": "done", "say": "You can trace an idea across an ocean, and sort a slow cause from a sudden one.", "offscreen": "Find one rule that says 'everyone' or 'all'. Does it really mean everyone?" }
+      {"type": "done", "say": "You can trace an idea across an ocean, and sort a slow cause from a sudden one.", "offscreen": "Find one rule that says \"everyone\" or \"all\". Does it really mean everyone?"}
     ]
   }
 }

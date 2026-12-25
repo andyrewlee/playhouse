@@ -62,57 +62,90 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "The same worker, with a better tool, makes twice as much in an hour. Where could the extra go?", "show": [{ "text": "lower prices" }, { "text": "higher pay" }, { "text": "profit" }] },
       {
         "type": "choose",
-        "say": "Three workers make 30 baskets in 2 hours. How many is that per worker per hour?",
-        "options": [{ "text": "5" }, { "text": "10" }, { "text": "15" }],
-        "answer": 0,
-        "hints": ["First find how many worker-hours there were.", "3 workers for 2 hours is 6 worker-hours. Now divide 30 by 6."]
+        "say": "Four workers make 48 baskets in 3 hours. With a new tool the same four make 72 in 3 hours. How does output per worker per hour change?",
+        "options": [{"text": "From 12 to 18"}, {"text": "From 4 to 6"}, {"text": "From 16 to 24"}, {"text": "From 4 to 28"}],
+        "answer": 1,
+        "hints": [
+          "How many hours of work do four people do in 3 hours?",
+          "How many baskets does each of those hours give?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Output goes from 8 chairs per worker to 12. By what percent did productivity rise?",
+        "options": [{"text": "4%"}, {"text": "33%"}, {"text": "150%"}, {"text": "50%"}],
+        "answer": 3,
+        "hints": [
+          "How many more chairs does each worker make?",
+          "What part of the first number is that?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Which of these raise productivity?",
-        "bins": [{ "text": "More per hour" }, { "text": "Just more hours" }],
+        "say": "Does it raise productivity, or only add hours?",
+        "bins": [{"text": "More made in each hour"}, {"text": "Only more hours"}],
         "items": [
-          { "text": "a machine that spins many threads at once", "bin": 0 },
-          { "text": "staying two hours later", "bin": 1 },
-          { "text": "dividing the work into steps", "bin": 0 },
-          { "text": "working on Sunday too", "bin": 1 }
+          {"text": "A machine spins many threads at once.", "bin": 0},
+          {"text": "Each person does the step they are fastest at.", "bin": 0},
+          {"text": "Everyone stays until nine at night.", "bin": 1},
+          {"text": "The mill opens on Sundays too.", "bin": 1}
         ],
-        "hints": ["Does each hour make more, or are there only more hours?", "A longer day gives more in total. Does each hour change?"]
+        "hints": [
+          "If you watched for one hour, would you count more?",
+          "Does the total grow only because the day does?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why can higher productivity raise the standard of living?",
-        "options": [{ "text": "Everyone has to work longer" }, { "text": "Things become harder to find" }, { "text": "More is made with the same work, so people can have more" }],
+        "say": "From 1780 to 1840, output per British worker rose about 46 percent, and what their pay could buy rose about 12 percent. What is the best reading?",
+        "options": [{"text": "Workers became poorer, because 12 is less than 46."}, {"text": "Workers made less each year."}, {"text": "Workers made much more, and little of the gain reached their pay."}, {"text": "Machines had no effect at all."}],
         "answer": 2,
-        "hints": ["If one hour makes two shirts, what may happen to the price of a shirt?", "Think of the notebooks. What could you do with the extra?"]
-      },
-      {
-        "type": "choose",
-        "say": "From 1780 to 1840 output per worker rose 46 percent and real wages only 12 percent. What is the best reading?",
-        "options": [{ "text": "Workers got all of the gain" }, { "text": "Workers made much more but got little of the gain" }, { "text": "Workers made less" }],
-        "answer": 1,
-        "hints": ["Compare the two numbers. Which grew faster?", "If you made 46 percent more and your pay could buy 12 percent more, who got the rest?"]
-      },
-      {
-        "type": "order",
-        "say": "Put Harriet's story in order.",
-        "items": [{ "text": "She starts work at ten" }, { "text": "The company makes workers pay more for room and board" }, { "text": "She leads her room out on strike" }, { "text": "Her mother loses her job" }],
-        "hints": ["What made the workers angry?", "Her mother was punished for what Harriet had done. So which came first?"]
+        "hints": [
+          "Did pay go up or down?",
+          "If the extra didn't go to pay, who could have kept it?"
+        ]
       },
       {
         "type": "place",
-        "say": "Who feels it, and how? Match each decision with its effect.",
-        "items": [{ "text": "The owner cuts pay" }, { "text": "Parliament bars children under nine" }, { "text": "The mill lowers its cloth price" }],
-        "spots": [{ "text": "families can buy more clothes" }, { "text": "workers can buy less" }, { "text": "owners need older workers" }],
-        "answer": [1, 2, 0],
-        "hints": ["Follow the money for each one. Who has more, and who has less?", "Which decision is about age? Which one is about what you pay in a shop?"]
+        "say": "Match each decision with its effect.",
+        "items": [
+          {"text": "The owner raises the rent for workers' rooms"},
+          {"text": "Parliament bars children under nine"},
+          {"text": "The mill sells its cloth for less"}
+        ],
+        "spots": [{"text": "families can buy more clothes"}, {"text": "mills must hire older workers"}, {"text": "workers have less left to spend"}],
+        "answer": [2, 1, 0],
+        "hints": [
+          "Who has more after each decision, and who has less?",
+          "Which decision is about age, and which one is met in a shop?"
+        ]
       },
-      { "type": "done", "say": "You can explain how making more can help people, and why it doesn't always reach them.", "offscreen": "Time one chore two ways. What will you do with the minutes you save?" }
+      {
+        "type": "choose",
+        "say": "The Lowell mills gave many young women their first pay, and spun cotton that enslaved people had picked. What is the fairest sentence about the mills?",
+        "options": [{"text": "Some people gained, and some of that gain rested on people who were paid nothing."}, {"text": "They helped everybody they touched."}, {"text": "They harmed everybody they touched."}, {"text": "They had nothing to do with slavery."}],
+        "answer": 0,
+        "hints": [
+          "Where did the cotton come from?",
+          "Can one person's better pay and another's forced work belong to one story?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A new oven lets a baker make twice as much bread in an hour. Which of these does NOT happen by itself?",
+        "options": [{"text": "More bread can be made with the same work."}, {"text": "The bread could be sold for less."}, {"text": "The baker could work shorter days."}, {"text": "The baker is paid twice as much."}],
+        "answer": 3,
+        "hints": [
+          "What does the oven change, and what does a person have to decide?",
+          "Who might keep the extra?"
+        ]
+      },
+      {"type": "done", "say": "You can explain how making more can help people, and why it doesn't always reach them.", "offscreen": "Time one chore two ways. What will you do with the minutes you save?"}
     ]
   }
 }
