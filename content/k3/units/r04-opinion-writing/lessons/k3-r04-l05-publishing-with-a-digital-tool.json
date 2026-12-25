@@ -114,7 +114,10 @@
         "say": "Listen to the question. Tap the best answer. Which tool can record your voice?",
         "options": [{"picture": "phone"}, {"picture": "spoon"}, {"picture": "shoe"}],
         "answer": 0,
-        "hints": ["What can you talk into?", "Which one could you use to call Grandma?"]
+        "hints": [
+          "What can you talk into?",
+          "Which one could you use to call someone far away?"
+        ]
       },
       {
         "type": "choose",

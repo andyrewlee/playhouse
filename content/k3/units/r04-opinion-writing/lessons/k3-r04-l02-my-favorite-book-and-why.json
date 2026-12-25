@@ -114,8 +114,8 @@
         "options": [{"letter": "i"}, {"letter": "I"}],
         "answer": 1,
         "hints": [
-          "Does a sentence start with a big letter or a small one?",
-          "Is the word I a tall line with a hat and shoes?"
+          "Is the word I a short line with a dot, or a tall line?",
+          "Which one is a tall line with a hat and shoes?"
         ]
       },
       {
@@ -124,8 +124,8 @@
         "options": [{"text": "I like the cat."}, {"text": "i like the cat."}],
         "answer": 0,
         "hints": [
-          "Does a sentence start with a big letter or a small one?",
-          "Is the word I a tall line with a hat and shoes?"
+          "Look at the first letter of each sentence, is it big or small?",
+          "Which one has the word I standing up tall?"
         ]
       },
       {
@@ -134,8 +134,8 @@
         "options": [{"text": "my dog is big."}, {"text": "My dog is big."}],
         "answer": 1,
         "hints": [
-          "Does a sentence start with a big letter or a small one?",
-          "Is the word I a tall line with a hat and shoes?"
+          "Look at the first letter of each sentence, is it big or small?",
+          "Which first letter would you write in red?"
         ]
       },
       {
@@ -144,8 +144,8 @@
         "options": [{"text": "The sun is hot."}, {"text": "the sun is hot."}],
         "answer": 0,
         "hints": [
-          "Does a sentence start with a big letter or a small one?",
-          "Is the word I a tall line with a hat and shoes?"
+          "Look at the first letter of each sentence, is it big or small?",
+          "Which first letter would you write in red?"
         ]
       },
       {

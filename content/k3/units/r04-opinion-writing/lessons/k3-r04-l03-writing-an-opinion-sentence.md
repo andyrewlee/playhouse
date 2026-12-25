@@ -23,13 +23,13 @@ Five minutes. Print the three-box sound mat and a page of writing paper with a p
 
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. The poem 'Things I Like' is at the end of the lesson, under Read-aloud.*
 
-### Step 1. Guess: how many sounds in sock? (3 min)
+### Step 1. Hook: how many sounds in sock? (3 min)
 
-**Do:** Hold up the sock. Your child guesses how many sounds are in the word 'sock' and shows that many fingers. Then say it slowly together while they push one coin into a box for each sound. (The middle sound is the o at the start of octopus, not "oh".)
+**Do:** Hold up the sock. Say the word slowly together, like a snail, while your child pushes one coin into a box for each sound they hear. Then they count the coins. (The middle sound is the o at the start of octopus, not "oh".)
 
-> **Say:** “How many sounds do you think are in sock? Show me on your fingers. Now let's check: sssss... o... k.”
+> **Say:** “This is a sock. Let's find every sound hiding in that word. Say it with me and push a coin for each one: sssss... o... k. How many coins?”
 
-**Your child says or does:** Many children hold up 1 finger (it's one beat) or 4 (they're thinking of letters). After the coins: '3! /s/ /o/ /k/.' Say: 'Three sounds, three coins. Each sound gets a letter when we write.'
+**Your child says or does:** '3! /s/ /o/ /k/.' Some push only one coin (it's one beat), or reach for a fourth (they're thinking of the letters). Say it again, slower, and touch a box for each sound. Then: 'Three sounds, three coins. Each sound gets a letter when we write.'
 
 ### Step 2. Stretch: your child's word, one coin per sound (4 min)
 
@@ -197,4 +197,4 @@ On the weekend grocery list, your child writes one thing they like by sounds ('a
 - **Ask, don't tell:** With the sock: "How many sounds do you think? How do you know it's three and not one?" While your child stretches: "What sound comes next?" Then: "Teddy wrote 'Ilikecats' with no spaces. Is Teddy right? What would help a reader?"
 - **If your child is stuck:** "Say it like a snail. What's the very first sound?" Push one coin with them for that sound, then: "Push the next coin. What sound is that?"
 - **When they get it right:** "Tap each word as you read it. Why did you put the space stick there?" Then try a new place: your child writes an 'I like' sticky note for their lunch box.
-- **Come back to it:** Two days later, at snack time, your child writes one 'I like' sentence about the snack with no help. A week later, hold up a new object: "Guess how many sounds?"
+- **Come back to it:** Two days later, at snack time, your child writes one 'I like' sentence about the snack with no help. A week later, hold up a new object: "Push a finger for each sound. How many?"

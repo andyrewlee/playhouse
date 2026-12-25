@@ -1,5 +1,5 @@
 # Unit check: My Opinion Show
-*Opinion Writing · Reading, Writing, Speaking and Language · about 15 minutes · one-on-one · after week 16*
+*Opinion Writing · Reading, Writing, Speaking and Language · about 30 minutes, best over two days · one-on-one · after week 16*
 
 Child's name: ______________________   Date: ____________   Done in one sitting? ☐ yes ☐ no, split over ___ days
 
@@ -22,7 +22,7 @@ This check covers: **W.K.1** (Use drawing, dictating and writing to compose opin
 - Praise your child's effort and their strategies ('You lined them up so you didn't lose track!'), not 'smart'.
 - Write scores on the record sheet as you go, or right after. Notes about how your child did it are gold.
 - **Stop rule:** Stop as soon as your child seems tired, silly, upset or wiggly, even in the middle. Finish the rest another day; the score still counts. A check done on a hard day tells you about the day, not about them.
-- **Splitting it:** Play the order up to item 04 (talk, draw, write and check) one day and the rest (improve, publish, present) the next. That is also how real writers work!
+- **Splitting it:** Play the order up to item 04 (talk, draw, write and check) one day and the rest (improve, publish, present) the next. That is also how real writers work! If writing is slow for your child, stop after item 02, take a break, and look at the page together later.
 
 ## Unit check: What you need
 
@@ -184,7 +184,7 @@ Tick the score as you go.
   - ☐ **1**: Types one word or your child's name with a lot of help.
   - ☐ **0**: Not interested today.
 
-**16.** 'Let's publish it! Take a photo of your drawing and send it to Grandma (or save it).' Your child presses the buttons with you.
+**16.** 'Let's publish it! Take a photo of your drawing and send it to someone who loves you (or save it).' Your child presses the buttons with you.
 - *You need:* phone or tablet
 - *Your child:* Explores a digital tool to publish.
 - *Answer:* Takes the photo and sends or saves it with your guidance.

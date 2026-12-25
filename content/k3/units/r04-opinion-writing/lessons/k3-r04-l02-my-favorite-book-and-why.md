@@ -25,9 +25,9 @@ Five minutes. Read 'Two Book Reviews' once. Pull 4 of your child's books and a s
 
 ### Step 1. Hook: only one book fits (3 min)
 
-**Do:** Line up the 4 books next to the bag. Tell a small problem: someone is going on a trip and the bag only holds one book.
+**Do:** Line up the 4 books next to the bag. Tell a small pretend problem: a trip, and a bag that only holds one book.
 
-> **Say:** “You're going on a long bus ride, and this bag has room for ONE book. Which one goes? You have to convince me.”
+> **Say:** “Pretend you're going on a long bus ride, and this bag has room for ONE book. Which one goes? You have to convince me.”
 
 **Your child says or does:** They grab one: 'This one!' Most children stop there. Ask 'Why that one and not this one?' until they give a reason: 'Because the bear is funny.'
 
