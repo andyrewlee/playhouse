@@ -146,7 +146,7 @@ Your child traces three orders: $30 (shipping $5, total 35 × 1.06 = $37.10), $4
 4. "After 4% sales tax, the total is $78. What was the price before tax?" **Answer:** $75
 5. Bonus: "A $50 order has a 10% service fee, then 8% tax on the order plus the fee. What is the total?" **Answer:** $59.40
 
-**Mastery:** 3 of 4 correct, with money written to the cent.
+**Mastery:** 3 of 4 correct, with money written to the cent. If not yet, find 1% or 10% first and build up from it. If item 4 gave $74.88, ask, "Was the 4% taken of the price or of the total?" Play Tip Jar Gamble and ask again.
 
 ## Hands-on activities
 

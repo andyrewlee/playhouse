@@ -139,7 +139,7 @@ Your child runs it by hand and gets a tip of 600 for a $40 bill, which can't be 
 4. "What is 0.8% of 250?" **Answer:** 2
 5. Bonus: "90 is 125% of what number?" **Answer:** 72
 
-**Mastery:** 3 of 4 correct, each with an equation and a check.
+**Mastery:** 3 of 4 correct, each with an equation and a check. If not yet, underline the number after "of" and label it the whole. Then ask, "Will the answer be more or less than that?" Play Equation Swap this week and check again.
 
 ## Hands-on activities
 

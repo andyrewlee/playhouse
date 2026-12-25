@@ -138,7 +138,7 @@ Draw a table of visitors to three websites in two months: Site A, 200 then 260; 
 4. "After a 20% decrease, a price is $36. What was the original price?" **Answer:** $45
 5. Bonus: "From 25 to 100. What is the percent increase?" **Answer:** 300%
 
-**Mastery:** 3 of 4 correct, each with the change compared with the original amount.
+**Mastery:** 3 of 4 correct, each with the change compared with the original amount. If not yet, circle the amount that came first, because the change is always compared with that one. Draw it as a bar and mark the change on it. Then play Change Target.
 
 ## Hands-on activities
 

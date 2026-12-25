@@ -139,7 +139,7 @@ Tell your child a library uses a program that learned from last year's sign-up s
 4. "A table is measured as 2.4 meters long. It is really 2.5 meters. What is the percent error?" **Answer:** 4%
 5. Bonus: "$600 earns $54 of simple interest in 3 years. What is the yearly rate?" **Answer:** 3%
 
-**Mastery:** 3 of 4 correct, with the right base for each percent.
+**Mastery:** 3 of 4 correct, with the right base for each percent. If not yet, for interest make a table with a row for each year. For percent error, circle the true amount and divide by that one. Play Estimation Station and ask again in two days.
 
 ## Hands-on activities
 

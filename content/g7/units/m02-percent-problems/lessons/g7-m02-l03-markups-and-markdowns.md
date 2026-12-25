@@ -137,7 +137,7 @@ A markup uses a positive percent and a markdown uses a negative one. Your child 
 4. "A $200 item is 10% off, then 10% off the sale price. What is the final price?" **Answer:** $162
 5. Bonus: "An $80 item is marked up 50%, then marked down 50%. What is the final price?" **Answer:** $60
 
-**Mastery:** 3 of 4 correct, each with a multiplier written for every change.
+**Mastery:** 3 of 4 correct, each with a multiplier written for every change. If not yet, ask, "If 30% comes off, what percent is left?" and multiply by that. Fold a paper strip to see it. Play Store Owner and ask items 1 and 3 again.
 
 ## Hands-on activities
 
