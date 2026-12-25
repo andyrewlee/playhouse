@@ -118,7 +118,7 @@ That last part matters. When every shop had to follow the same rule, the careful
 
 **Say:** "Which round of our market is this? What would you do, alone? What would you do with a thousand others?"
 
-**Your child:** Says Round 2. After the fire, give them a minute before you ask anything.
+**Your child:** Says Round 2. After the fire, give them a minute before you ask anything. If they ask why the door was locked: "Probably so nobody could slip out early or carry off cloth. The owners were tried for it, and a jury found them not guilty."
 
 ### Step 3. Sort: who does what? (12 min)
 
