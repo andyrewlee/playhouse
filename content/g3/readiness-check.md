@@ -88,6 +88,8 @@ A right answer with no reason isn't enough where the problem says explain, prove
 
 **What the marks mean.** Seven or more marked Got it or Getting there means your child can take a new, hard problem and work on it alone. Fewer than that is common when a child is used to help, and it isn't a reason to wait with 4th grade. Look at what the misses share. If the arithmetic was wrong, go to the lesson each item names. If the reasons were missing, ask "How do you know?" once in every lesson, and have the answer written down. If they gave up early, give one hard problem a week to work alone for 10 minutes before you say a word.
 
+**If a problem goes wrong, or you stop early.** A few skills are asked only on this day, inside a harder problem: rounding, multiplying by tens, equal fractions, breaking a times fact or an area into two parts, number patterns, and the families of four-sided shapes. Before you decide that one of them is a Not yet, ask the plain questions about it from its unit check. Each item says which unit.
+
 **The next day.** Choose two problems, one they are proud of and one that went wrong. Ask them to teach you the first. For the second, say "Show me where you were sure and where you weren't," and let them try again.
 
 ## English day 4: on your own

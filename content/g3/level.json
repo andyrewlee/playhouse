@@ -165,7 +165,7 @@
     },
     {
       "id": "g3-ready-29",
-      "prompt": "Draw a bar graph titled Garden Harvest, with a scale that counts by 5s: tomatoes 35, beans 20, peppers 15, squash 25. 'How many more tomatoes than peppers did the garden grow? How many fewer beans than tomatoes and peppers together?' Keep this graph for English day 4.",
+      "prompt": "Draw a bar graph titled Garden Harvest, with a scale that counts by 5s: tomatoes 35, beans 20, peppers 15, squash 25. 'How many more tomatoes than peppers did the garden grow? How many fewer beans than tomatoes and peppers together?'",
       "lookFor": "20 more. Tomatoes and peppers together are 50, and 50 - 20 = 30 fewer.",
       "ifNotYet": "Go back to unit M08, lessons 3 and 4 (Scaled bar graphs; How many more and how many fewer). Read one bar at a time, write its number at the top, then ask one how many more question a day.",
       "standards": [
