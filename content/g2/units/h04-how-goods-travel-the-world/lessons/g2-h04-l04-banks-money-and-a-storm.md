@@ -75,7 +75,7 @@ About 10 minutes.
 
 **Say:** "Which of these would you fix first? Why that one?"
 
-**Your child:** May want to fix homes. "And how will the wood get there?" There's more than one good answer. End with your own plan: "If a storm came here, this is what we'd do."
+**Your child:** May want to fix homes. "And how will the wood get there?" There's more than one good answer. End with your own plan: "If a storm came here, this is what we'd do." If they ask whether one will come, don't promise that it won't. Say how likely it is where you live, and that people watch the weather and send warnings.
 
 ## Reading passage
 

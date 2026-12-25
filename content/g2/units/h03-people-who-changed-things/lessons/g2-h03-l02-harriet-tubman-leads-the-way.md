@@ -55,7 +55,7 @@ About 10 minutes.
 
 **Say:** "Minty was made to leave her mother and work when she was about six. Her sisters were sold, and she never saw them again. It was wrong, and people knew that it was wrong. What are you thinking?"
 
-**Your child:** May ask, "Why did people do that?" A true answer is, "They got rich from other people's work, and they made laws to protect themselves." May also say nothing. That's fine too.
+**Your child:** May ask, "Why did people do that?" A true answer is, "They got rich from other people's work, and they made laws to protect themselves." May also say nothing. That's fine too. Some children make a joke when a thing is too big. Keep your voice even, don't scold, and say the true sentence again.
 
 ### Step 3. Look: how far? (4 min)
 
@@ -117,7 +117,7 @@ She was called Minty once, and somebody claimed to own her. Now there are parks 
 
 **Say:** "What do you think she's thinking about here?"
 
-**Your child:** Has the slips to draw on. Read on, and stop whenever they want to talk.
+**Your child:** Has the slips to draw on. Read on, and stop whenever they want to talk. If they ask why it was called a railroad when it had no trains, the helpers borrowed railroad words: guides were conductors, safe houses were stations and people getting free were passengers.
 
 ### Step 3. Check: which reasons hold up? (6 min)
 

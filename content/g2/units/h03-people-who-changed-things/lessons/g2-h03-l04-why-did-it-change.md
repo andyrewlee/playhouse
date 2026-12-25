@@ -50,7 +50,7 @@ About 10 minutes.
 
 **Say:** "Which reasons have a clue? Which one could still be true, but has nothing to back it up?"
 
-**Your child:** Spots the ice. Put the reasons in a line from *least likely* to *most likely*. Then wipe the floor dry, so nobody slips.
+**Your child:** Spots the ice. Put the reasons in a line from *least likely* to *most likely*. Then own up: "I put it there, to give us a mystery." Wipe the floor dry, so nobody slips.
 
 ### Step 3. Predict: coins in the jar (6 min)
 

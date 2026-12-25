@@ -24,7 +24,7 @@ About 10 minutes.
 - 40 dried beans, a spoon and 2 bowls.
 - 4 small cups or boxes with lids, or cups covered with foil.
 - A tray for the "ship".
-- 6 crackers, and 3 grapes cut in half lengthwise. If a child under 5 will be eating too, cut the grapes into quarters.
+- 6 crackers, and 3 grapes cut in half lengthwise. If a child under 5 will be eating too, cut the grapes into quarters. Any two snacks your child likes will do, since nobody trades for food they won't eat.
 - A timer and a world map.
 
 ## Questions to ask
