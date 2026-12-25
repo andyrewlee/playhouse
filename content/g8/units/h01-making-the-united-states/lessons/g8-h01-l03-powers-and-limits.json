@@ -63,61 +63,119 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 10,
     "screens": [
       { "type": "show", "say": "Three branches, and each can stop the others. How well do you know them?", "show": [{ "text": "Congress" }, { "text": "President" }, { "text": "Courts" }] },
       {
         "type": "sort",
-        "say": "Which branch does this?",
-        "bins": [{ "text": "Congress" }, { "text": "President" }, { "text": "Courts" }],
+        "say": "Which branch has each power?",
+        "bins": [{"text": "Congress"}, {"text": "President"}, {"text": "Courts"}],
         "items": [
-          { "text": "vote on a bill", "bin": 0 },
-          { "text": "sign or veto a bill", "bin": 1 },
-          { "text": "decide what a law means in a case", "bin": 2 },
-          { "text": "approve the budget", "bin": 0 },
-          { "text": "command the army", "bin": 1 }
+          {"text": "decide what a law means in a case", "bin": 2},
+          {"text": "rule that an act breaks the Constitution", "bin": 2},
+          {"text": "choose a person for the Supreme Court", "bin": 1},
+          {"text": "veto a bill", "bin": 1},
+          {"text": "declare war", "bin": 0},
+          {"text": "decide how much money the army gets", "bin": 0},
+          {"text": "override a veto", "bin": 0},
+          {"text": "command the army", "bin": 1}
         ],
-        "hints": ["Which branch votes on bills?", "Judges settle cases. The president runs the agencies that put laws to work."]
+        "hints": [
+          "Is it making a rule, carrying one out, or saying what one means?",
+          "Declaring a war and running one are two different jobs. Why were they split?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Who has the power to declare war?",
-        "options": [{ "text": "The president" }, { "text": "The Supreme Court" }, { "text": "Congress" }],
-        "answer": 2,
-        "hints": ["It isn't the one who commands the army.", "It takes a vote by many people, not an order from one."]
-      },
-      {
-        "type": "choose",
-        "say": "The president vetoes a bill. How can it still become law?",
-        "options": [{ "text": "Two thirds of each house vote for it" }, { "text": "The Supreme Court signs it" }, { "text": "It can't, ever" }],
+        "say": "The president vetoes a bill. In the House, 435 members vote, and in the Senate, 100. The House votes 300 to 135 to override, and the Senate votes 64 to 36. What happens?",
+        "options": [
+          {"text": "It doesn't become law, because the Senate fell short."},
+          {"text": "It becomes law, because the House had enough."},
+          {"text": "It becomes law, because both houses voted yes."},
+          {"text": "The Supreme Court has to decide."}
+        ],
         "answer": 0,
-        "hints": ["Which branch wrote the bill?", "Congress can override, but it needs more than a simple majority."]
+        "hints": [
+          "What part of each house has to say yes?",
+          "What is two thirds of 100? Did the Senate get there?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The president wants to pay for a new bridge, but Congress has refused the money. What can the president do?",
+        "options": [
+          {"text": "Order the Treasury to pay for it."},
+          {"text": "Ask a judge to approve the money."},
+          {"text": "Make the states pay for it."},
+          {"text": "Try to persuade Congress and the voters."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Which branch controls the money?",
+          "If you can't do something alone, what is left?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Which level of government usually does this?",
-        "bins": [{ "text": "National" }, { "text": "State" }],
+        "say": "Is this usually a job for the national government or for a state?",
+        "bins": [{"text": "National"}, {"text": "State"}],
         "items": [
-          { "text": "print money", "bin": 0 },
-          { "text": "issue driver's licenses", "bin": 1 },
-          { "text": "make treaties", "bin": 0 },
-          { "text": "run elections", "bin": 1 }
+          {"text": "run the army", "bin": 0},
+          {"text": "run elections", "bin": 1},
+          {"text": "issue a driver's license", "bin": 1},
+          {"text": "set the rules for schools", "bin": 1},
+          {"text": "print money", "bin": 0},
+          {"text": "make a treaty with Japan", "bin": 0}
         ],
-        "hints": ["Whose name is printed on it?", "Dealing with other countries is national. Licenses and polling places are run by states."]
+        "hints": [
+          "Who deals with other countries?",
+          "Whose name is on a driver's license?"
+        ]
       },
       {
         "type": "choose",
-        "say": "In 1952, why did the Court say the president couldn't take over steel mills?",
-        "options": [{ "text": "Steel wasn't important" }, { "text": "No law and no part of the Constitution gave him that power" }, { "text": "The war was over" }],
-        "answer": 1,
-        "hints": ["Where does a president's power have to come from?", "It must come from the Constitution or from a law passed by Congress."]
-      },
-      {
-        "type": "choose",
-        "say": "A governor breaks a law and has to go to court like anyone else. Which idea is that?",
-        "options": [{ "text": "federalism" }, { "text": "veto" }, { "text": "rule of law" }],
+        "say": "In 1952 Truman said that he had to seize the steel mills because of a war. What question did the Court ask?",
+        "options": [
+          {"text": "Is steel important for the war?"},
+          {"text": "Do most people agree with the president?"},
+          {"text": "What law gives him the power to do this?"},
+          {"text": "Were the workers being paid fairly?"}
+        ],
         "answer": 2,
-        "hints": ["Is this about levels of government, or about who must obey?", "It is the idea that leaders are under the law too."]
+        "hints": [
+          "Where must a president's power come from?",
+          "Did Congress give him this power in 1947, or did it decide not to?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A mayor gets a speeding ticket. She tells the police that she runs the city, so she doesn't have to pay. Which idea does this break?",
+        "options": [
+          {"text": "the rule of law"},
+          {"text": "separation of powers"},
+          {"text": "federalism"},
+          {"text": "popular sovereignty"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Is this about how power is shared, or about who has to obey?",
+          "What would it mean if the people who make the rules could skip them?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Truman gave the mills back at once, although he commanded an army and the Court had none. What does that show?",
+        "options": [
+          {"text": "He had come to agree with the Court."},
+          {"text": "The Court has more soldiers than people think."},
+          {"text": "The strike was already over."},
+          {"text": "Limits work only if leaders accept them."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Did he think that the ruling was right?",
+          "What would have happened to the Court's power if he had simply ignored it?"
+        ]
       },
       { "type": "done", "say": "You can tell who has the power, and who can say no.", "offscreen": "Find a headline about a leader. Ask: can they do that alone?" }
     ]

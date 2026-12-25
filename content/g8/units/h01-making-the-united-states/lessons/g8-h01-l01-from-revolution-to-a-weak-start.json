@@ -62,58 +62,114 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 10,
     "screens": [
       { "type": "show", "say": "Before the Constitution, the United States had another set of rules. What do you remember about it?", "show": [{ "text": "1781" }, { "text": "1787" }] },
       {
         "type": "choose",
-        "say": "Why was the first national government made so weak?",
-        "options": [{ "text": "The writers ran out of time" }, { "text": "People feared a strong ruler like the king" }, { "text": "Britain ordered it" }],
-        "answer": 1,
-        "hints": ["What had these people just fought a war against?", "They didn't want a new government that could tax them the way Parliament had."]
+        "say": "A friend says, \"The men who wrote the Articles forgot to give Congress the power to tax.\" What is the best reply?",
+        "options": [
+          {"text": "They left it out on purpose, for fear of a new Parliament."},
+          {"text": "They ran out of time before the war ended."},
+          {"text": "They did give it that power, but Congress never used it."},
+          {"text": "They knew that the states had plenty of money already."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What had these people just fought a war about?",
+          "What would they fear in a new, strong government?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Under the Articles of Confederation, could Congress do this by itself?",
-        "bins": [{ "text": "Yes" }, { "text": "No" }],
+        "say": "It is 1785. What can Congress do about each of these?",
+        "bins": [{"text": "It can do this"}, {"text": "It can't do this"}],
         "items": [
-          { "text": "ask states for money", "bin": 0 },
-          { "text": "collect a tax", "bin": 1 },
-          { "text": "make a state pay", "bin": 1 },
-          { "text": "plan land the states agreed on", "bin": 0 }
+          {"text": "Organize western land, once the states agree.", "bin": 0},
+          {"text": "Change the Articles when 12 of 13 states say yes.", "bin": 1},
+          {"text": "Collect a tax on goods from ships.", "bin": 1},
+          {"text": "Ask the states for money.", "bin": 0},
+          {"text": "Make Georgia pay its share.", "bin": 1}
         ],
-        "hints": ["Does it need the states to go along, or can it force them?", "Congress could ask and plan. It couldn't tax or force."]
+        "hints": [
+          "Does it need the states to go along? What if one of them won't?",
+          "Which clause would you point to for each one?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Thirteen states must all agree to change a rule. Twelve say yes. What happens?",
-        "options": [{ "text": "The rule changes" }, { "text": "The biggest state decides" }, { "text": "Nothing changes" }],
-        "answer": 2,
-        "hints": ["What does it mean if all must agree?", "This happened with a tax on imports, when Rhode Island said no."]
+        "say": "\"All charges... shall be defrayed out of a common treasury, which shall be supplied by the several States.\" What did this mean in practice?",
+        "options": [
+          {"text": "Congress sent each state a bill and had to hope that it paid."},
+          {"text": "The richest state had to pay for the others."},
+          {"text": "Congress could tax each person in the states."},
+          {"text": "The states could take what they needed from the treasury."}
+        ],
+        "answer": 0,
+        "hints": [
+          "\"Defrayed\" means paid. Who puts the money in?",
+          "What happens if one of them doesn't?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put these in order, first to last.",
-        "items": [{ "text": "Independence is declared" }, { "text": "The Articles take effect" }, { "text": "Farmers march on Springfield" }, { "text": "Delegates meet in Philadelphia" }],
-        "hints": ["Which one is from 1776?", "The Articles came in 1781. The march was in January 1787, and the meeting in May."]
+        "say": "Put this chain of causes in order.",
+        "items": [
+          {"text": "The war leaves the states with debts."},
+          {"text": "Massachusetts raises its taxes."},
+          {"text": "Farmers without coin face losing their land."},
+          {"text": "Crowds stop the courts from opening."},
+          {"text": "Marchers head for the arsenal at Springfield."}
+        ],
+        "hints": [
+          "Why did the state need more money?",
+          "Why would a farmer want a court to stay shut?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why did farmers stop the courts in Massachusetts?",
-        "options": [{ "text": "To keep courts from taking their farms" }, { "text": "To bring back the king" }, { "text": "To end all laws" }],
-        "answer": 0,
-        "hints": ["What could a court do to a farmer who couldn't pay?", "No court meant no order to take the land."]
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence is the best history?",
+        "say": "Read this claim: \"Shays' Rebellion caused the convention in Philadelphia.\" Which fact is the strongest reason to doubt that it was the only cause?",
         "options": [
-          { "text": "The rebellion was the only cause of the Constitution" },
-          { "text": "The rebellion had nothing to do with it" },
-          { "text": "Debt and trade were problems already, and the rebellion added alarm" }
+          {"text": "Shays escaped and was pardoned in 1788."},
+          {"text": "The rebels wore evergreen in their hats."},
+          {"text": "Annapolis had already called for a convention."},
+          {"text": "Four marchers were killed at Springfield."}
         ],
         "answer": 2,
-        "hints": ["Did anyone want change before the rebellion?", "A meeting in Annapolis had already called for a convention."]
+        "hints": [
+          "Which fact tells you about the order of events?",
+          "If people wanted a change earlier, what else must have been pushing them?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Washington wrote that \"Influence is no Government.\" What did he mean?",
+        "options": [
+          {"text": "A good leader should never use influence."},
+          {"text": "A country needs real powers, not one respected man."},
+          {"text": "He was too old to have any influence."},
+          {"text": "The states had more influence than Congress did."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What had his friend asked him to do?",
+          "What would happen on the day when the respected man wasn't there?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A government's people have agreed to it, but it can't pay its soldiers or keep order. Which test of a good government does it fail?",
+        "options": [
+          {"text": "the consent of the governed"},
+          {"text": "being able to do its job"},
+          {"text": "being strong enough to frighten its people"},
+          {"text": "being the oldest government in the region"}
+        ],
+        "answer": 1,
+        "hints": [
+          "What did the Declaration say gives a government its right to rule? Does this one have that?",
+          "So what is still missing?"
+        ]
       },
       { "type": "done", "say": "You can explain a government that most people have forgotten.", "offscreen": "Ask someone at home what the country's rules were before the Constitution." }
     ]

@@ -61,55 +61,115 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 10,
     "screens": [
       { "type": "show", "say": "Rights sound simple until two people need different things. You be the judge.", "show": [{ "text": "a right" }, { "text": "a reason to limit it" }] },
       {
         "type": "sort",
-        "say": "Does the First Amendment stop this person or group from limiting speech?",
-        "bins": [{ "text": "Yes, it's government" }, { "text": "No, it's private" }],
+        "say": "Could the First Amendment be a problem for each of these?",
+        "bins": [{"text": "Yes, it's the government"}, {"text": "No, it's private"}],
         "items": [
-          { "text": "a city council", "bin": 0 },
-          { "text": "a game website", "bin": 1 },
-          { "text": "a public school", "bin": 0 },
-          { "text": "a parent", "bin": 1 }
+          {"text": "A state fines people for a blog post about a law.", "bin": 0},
+          {"text": "A city council bans signs that criticize the mayor.", "bin": 0},
+          {"text": "A game company deletes a rude comment.", "bin": 1},
+          {"text": "A shop tells workers not to wear slogans.", "bin": 1},
+          {"text": "A public school suspends a student for a peaceful button.", "bin": 0},
+          {"text": "A parent takes away a phone after an argument.", "bin": 1}
         ],
-        "hints": ["Who is paid for by taxes and run by the public?", "The Bill of Rights holds back the government, not families or companies."]
+        "hints": [
+          "Who is doing the limiting?",
+          "Is it run by the public, or does it belong to a person or a company?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Students wear armbands as a quiet protest. Class goes on as usual. Can a public school suspend them?",
-        "options": [{ "text": "Yes, if the principal dislikes the message" }, { "text": "Yes, if anyone is offended" }, { "text": "No, not without real disruption" }],
+        "say": "Students at a public school wear green ribbons to protest a new law. The principal bans them because \"there might be trouble\". Class goes on as usual. How would the Court in the Des Moines case rule?",
+        "options": [
+          {"text": "for the principal, because schools must prevent trouble"},
+          {"text": "for the principal, because students have no rights in school"},
+          {"text": "for the students, because fear of trouble isn't enough"},
+          {"text": "for the students, because schools can never limit speech"}
+        ],
         "answer": 2,
-        "hints": ["Did anything stop the class from learning?", "In 1969 the Court said that fear of trouble isn't enough."]
+        "hints": [
+          "What would the school have to show?",
+          "Was there any real disruption?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A vice principal has good reason to think a student has cigarettes in her bag. May the school search it?",
-        "options": [{ "text": "Yes, with reasonable grounds" }, { "text": "No, never" }, { "text": "Yes, any bag at any time for no reason" }],
-        "answer": 0,
-        "hints": ["Does the Fourth Amendment ban all searches, or only some?", "It bans unreasonable searches. A school needs a real reason."]
+        "say": "A teacher sees a student put what looks like a vape in a backpack. The vice principal searches that backpack. Then he searches all 30 backpacks in the room. Which part is hardest to defend?",
+        "options": [
+          {"text": "the first search, because schools can never search"},
+          {"text": "the first search, because he needed a police officer"},
+          {"text": "neither; a school may search anything"},
+          {"text": "the other 29, because he had no reason to suspect those students"}
+        ],
+        "answer": 3,
+        "hints": [
+          "Which searches does the Fourth Amendment ban?",
+          "What was the reason for the first search? What was the reason for the others?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why did Clarence Gideon get a second trial?",
-        "options": [{ "text": "New evidence proved he was innocent" }, { "text": "He had no lawyer the first time" }, { "text": "The judge had been rude" }],
+        "say": "What did the Supreme Court decide in 1963 about Clarence Gideon?",
+        "options": [
+          {"text": "that he hadn't broken into the poolroom"},
+          {"text": "that five years was too long"},
+          {"text": "that his trial wasn't fair, because he had no lawyer"},
+          {"text": "that the witnesses had lied"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Was the Court judging the crime or the trial?",
+          "What did he ask for in August 1961, and what was he told?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two dogs without leashes scared children at a playground. Which rule fits the problem best?",
+        "options": [
+          {"text": "Ban dogs from the whole city."},
+          {"text": "Keep dogs out of the playground."},
+          {"text": "Close the playground until it is safe."},
+          {"text": "Put up a sign that says \"Be careful\"."}
+        ],
         "answer": 1,
-        "hints": ["What did he ask the judge for?", "The Court said a trial isn't fair if a poor person must face it with no lawyer."]
+        "hints": [
+          "Exactly what went wrong, and where?",
+          "Which rule fixes that and leaves everybody else alone? Which one doesn't fix it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "People keep leaving trash at one picnic table. Which rule fits the problem best?",
-        "options": [{ "text": "Close the whole park" }, { "text": "Ban all food in the city" }, { "text": "Put a bin and a sign at that table" }],
-        "answer": 2,
-        "hints": ["How big is the problem? How big is each rule?", "A good rule fixes the problem and touches as little else as it can."]
+        "say": "You have ruled that a student may wear an armband with a message you like. How can you test whether your rule is fair?",
+        "options": [
+          {"text": "Ask whether your friends agree with it."},
+          {"text": "Ask whether the student is a good person."},
+          {"text": "Check whether the rule makes everyone happy."},
+          {"text": "Try it with a message that you can't stand."}
+        ],
+        "answer": 3,
+        "hints": [
+          "What stays the same in both cases? What changes?",
+          "If your answer flips, what were you really judging?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What makes a judge's rule fair?",
-        "options": [{ "text": "It works the same for people you like and people you don't" }, { "text": "It lets your side win" }, { "text": "Everybody is happy with it" }],
+        "say": "A student posts a rude message about her team on a Saturday, from home. Which change would make the school's case strongest?",
+        "options": [
+          {"text": "The post threatened a classmate in class."},
+          {"text": "The post had a spelling mistake."},
+          {"text": "The post was seen by all of her cousins."},
+          {"text": "The post was deleted after an hour."}
+        ],
         "answer": 0,
-        "hints": ["Try it with a message you can't stand. Does it still hold?", "Someone always loses a case. Fair means the same test for everyone."]
+        "hints": [
+          "Why did the Court side with the student in the cheerleading case?",
+          "Which change brings the harm into school and makes it serious?"
+        ]
       },
       { "type": "done", "say": "You ruled with reasons. That's what judges do.", "offscreen": "Find a posted rule in your town. What problem do you think came first?" }
     ]

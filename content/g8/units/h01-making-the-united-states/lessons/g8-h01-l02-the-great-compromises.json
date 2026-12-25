@@ -62,55 +62,108 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 10,
     "screens": [
       { "type": "show", "say": "In 1787, delegates argued about who gets how many votes. See what you can bring back.", "show": [{ "text": "House" }, { "text": "Senate" }] },
       {
         "type": "sort",
-        "say": "Which house of Congress does this describe?",
-        "bins": [{ "text": "House of Representatives" }, { "text": "Senate" }],
+        "say": "Which house of Congress does each one describe?",
+        "bins": [{"text": "House of Representatives"}, {"text": "Senate"}],
         "items": [
-          { "text": "seats go by population", "bin": 0 },
-          { "text": "two for every state", "bin": 1 },
-          { "text": "large states liked this best", "bin": 0 },
-          { "text": "small states insisted on this", "bin": 1 }
+          {"text": "A state with few people has as much say as a state with many.", "bin": 1},
+          {"text": "It keeps something of the old Articles, with equal votes.", "bin": 1},
+          {"text": "Virginia got far more seats than Delaware.", "bin": 0},
+          {"text": "A state that grows fast can gain seats.", "bin": 0}
         ],
-        "hints": ["Which one treats every state the same?", "The House counts people. The Senate counts states."]
+        "hints": [
+          "Which house counts people? Which one counts states?",
+          "How were votes shared out under the Articles?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A state has 60,000 free people and 50,000 enslaved people. How many people are counted under the three-fifths rule?",
-        "options": [{ "text": "66,000" }, { "text": "110,000" }, { "text": "90,000" }],
-        "answer": 2,
-        "hints": ["Take three fifths of only one of the two groups. Which one?", "Three fifths of 50,000 is 30,000. Add the free people."]
-      },
-      {
-        "type": "choose",
-        "say": "Who gained power from the three-fifths rule?",
-        "options": [{ "text": "States where slavery was widespread" }, { "text": "The enslaved people who were counted" }, { "text": "The smallest states in the north" }],
-        "answer": 0,
-        "hints": ["Who got extra seats, and who got to vote for them?", "Enslaved people couldn't vote. The extra seats went to the states that held them."]
-      },
-      {
-        "type": "choose",
-        "say": "What would have weakened the slaveholding states most in the House?",
-        "options": [{ "text": "Counting enslaved people fully" }, { "text": "Not counting them for seats at all" }, { "text": "Counting three fifths" }],
+        "say": "A state has 120,000 free people and 100,000 enslaved people. There is one seat for every 30,000 people counted. How many seats does it get under the three-fifths rule?",
+        "options": [{"text": "4 seats"}, {"text": "6 seats"}, {"text": "7 seats"}, {"text": "3 seats"}],
         "answer": 1,
-        "hints": ["Does counting more people give a state more seats, or fewer?", "Fewer people counted means fewer seats."]
+        "hints": [
+          "Which of the two groups do you take three fifths of? How many is that?",
+          "Add the free people. How many times does 30,000 go into the total?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why did a delegate from Delaware want equal votes for states?",
-        "options": [{ "text": "Delaware had the most people" }, { "text": "Delaware wanted a king" }, { "text": "Delaware was small and would be outvoted" }],
-        "answer": 2,
-        "hints": ["How many people lived in Delaware, compared with Virginia?", "Votes by population would leave a small state with almost no say."]
+        "say": "Which rule would have given the slaveholding states the fewest seats in the House?",
+        "options": [
+          {"text": "counting every enslaved person"},
+          {"text": "counting none of them"},
+          {"text": "counting half of them"},
+          {"text": "counting three fifths of them"}
+        ],
+        "answer": 1,
+        "hints": [
+          "What happens to a state's seats as more people are counted?",
+          "Who would use those seats? Could the people who were being counted vote?"
+        ]
       },
       {
         "type": "choose",
-        "say": "How was Congress under the Articles different from the new one?",
-        "options": [{ "text": "It had one house, and each state had one vote" }, { "text": "It had two houses and a president" }, { "text": "It counted three fifths of enslaved people for seats" }],
+        "say": "Morris asked, \"Are they men? Then make them Citizens and let them vote.\" What was he attacking?",
+        "options": [
+          {"text": "using people for extra seats and giving them no rights"},
+          {"text": "the idea that large states should have more seats"},
+          {"text": "the idea that enslaved people were human"},
+          {"text": "the plan to have two houses instead of one"}
+        ],
         "answer": 0,
-        "hints": ["Which came first, one house or two?", "Under the Articles, every state had an equal vote in a single Congress."]
+        "hints": [
+          "What did the southern delegates want to count? What did they refuse to give?",
+          "Does his question make their position look fair or unfair?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "On July 16, five states voted yes, four voted no, and one was split. One of the yes states changes to no. What happens?",
+        "options": [
+          {"text": "The plan still passes, 5 to 4."},
+          {"text": "The split state decides."},
+          {"text": "The plan fails, 4 to 5."},
+          {"text": "The large states win by population."}
+        ],
+        "answer": 2,
+        "hints": [
+          "How many yes votes are left?",
+          "How many no votes are there now? Does a split state count for either side?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Madison said the real division was between states with slavery and states without it. He held people in slavery himself. How should a historian use his words?",
+        "options": [
+          {"text": "Throw them out, because he was a hypocrite."},
+          {"text": "Use them, but check them against the votes."},
+          {"text": "Accept everything he wrote, because he was there."},
+          {"text": "Use them only to learn about Virginia."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What could he see from inside the room?",
+          "What might his own interest lead him to say or leave out? How could you check?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence about the compromises does the evidence support best?",
+        "options": [
+          {"text": "Everybody gave up a little, so the deal was fair to everyone."},
+          {"text": "The small states got nothing that they wanted."},
+          {"text": "They ended the argument about slavery."},
+          {"text": "They held the union together, at a cost to people with no voice."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Who was in the room, and who wasn't?",
+          "What came seventy-four years later?"
+        ]
       },
       { "type": "done", "say": "You know what was decided in that hot room, and who wasn't there.", "offscreen": "Find out the names of your two senators and your representative." }
     ]
