@@ -4,7 +4,7 @@
 
 Do the check after lesson 8, over four sittings. The first takes about 40 minutes, the second about an hour (stop after item 15 if you need to, and finish another day), and the last two about 40 minutes each. Sit side by side and call it a reading challenge, not a test.
 
-- **Before you start:** read the check article, the audio guide script, the two authors' passages and the letter (below) yourself, and practice reading the audio guide aloud once with its pauses. Copy the article, the two passages and the letter in large type, each on its own sheet. Keep the audio guide script for yourself; your child hears it before seeing it.
+- **Before you start:** read the check article, the audio guide script, the two authors' passages and the letter (below) yourself, and practice reading the audio guide aloud once with its pauses. [Print the article, the two passages, the letter and the check poem](/printables/g7/printables/checks/g7-r02-check-texts.pdf). Keep the audio guide script for yourself; your child hears it before seeing it.
 - **Sitting 1 (items 1 to 10):** your child reads The Longitude Problem on their own first, then you read it aloud together. Perform the audio guide before item 7, read the letter together before item 6 and the two authors' passages before item 9. Your child reads alone in item 10.
 - **Sitting 2 (items 11 to 20 and the mixed items):** reread all the texts together first and perform the audio guide once more. Your child reads alone in item 20.
 - **Sitting 3 (items 21 and 22):** these use a hard book from home your child hasn't read and the check poem. Have the help menu card and five coins on the table.

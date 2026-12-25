@@ -46,7 +46,7 @@ from reportlab.pdfgen import canvas as rl_canvas
 INCH = R.INCH
 GUT = 34
 # a note to the grown-up, or one that answers a question ("Is this a primary or a secondary source?")
-FOR_PARENT = re.compile(r"\b(your child|items? \d|draw|copy|sketch|day \d|words long|headings|(primary|secondary) source)", re.I)
+FOR_PARENT = re.compile(r"\b(your child|items? \d|draw|copy|sketch|day \d|number the lines|words long|headings|(primary|secondary) source)", re.I)
 BREAK = re.compile(r"^\*Take a long break here")
 
 
@@ -72,6 +72,9 @@ def paragraphs(text):
 
 def for_child(par):
     """A paragraph without its notes to the grown-up; '' when nothing is left."""
+    note = re.match(r"\*([^*]+)\*\s+(?=\S)", par)               # a note, then the text itself
+    if note and FOR_PARENT.search(note.group(1)):
+        return par[note.end():]
     if not re.fullmatch(r"\*[^*].*[^*]\*", par, re.S):
         return par
     kept = [z for z in re.split(r"(?<=[.!?)]) (?=[A-Z])", par[1:-1]) if not FOR_PARENT.search(z)]
@@ -191,13 +194,13 @@ def texts_of(md, sheet):
     out = []
     for heading in sheet["texts"]:
         md_, first = "", True
-        name = re.sub(r"^The (check |second |magazine )?\w+: ", "", heading)
+        name = re.sub(r"^The ((check|second|magazine) [\w ]+?|\w+): ", "", heading)
 
         def flush():
             nonlocal md_, first
             if md_.strip():
                 out.append(Piece({"type": "passage", "section": "Text", "md": "## Text\n\n" + md_,
-                                  "title": name if first and name != sheet.get("title") else None,
+                                  "title": name if first and name.lower() != sheet.get("title", "").lower() else None,
                                   **({"numbered": True} if sheet.get("numbered") else {})}))
                 first = False
             md_ = ""

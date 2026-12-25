@@ -37,11 +37,11 @@ Some items are mixed (49 to 58, 103, 148, 159, 160, 169 and 170). They put skill
 ## What you need
 
 - **Math days 1 and 2:** paper and a pencil, and a ruler.
-- **Math day 3:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper, and a simple calculator for the second sitting.
-- **English day 4:** A River Runs Free, What Dams Do, Keep the Pond, The Town Engineer's Report on the Harlow Dam, and the two pages after them, copied out or printed; paper and a pencil; a computer or tablet with a keyboard and a writing program, with the spelling and grammar checkers off; a clock.
-- **English, reading:** the texts at the end of this page, copied out or printed (with the diagram drawn as described and the lines of the sonnet numbered); paper and a pencil; a pencil to tap for the radio program.
+- **Math day 3:** [Problems to Work Alone, printed with room to work](/printables/g7/printables/checks/g7-year-end-math-alone.pdf); extra paper and a pencil; grid paper, and a simple calculator for the second sitting.
+- **English day 4:** [the sources and questions, printed with room to answer](/printables/g7/printables/checks/g7-year-end-reading-alone.pdf); [the writing task, with a plan box and lines](/printables/g7/printables/checks/g7-year-end-writing-alone.pdf); a pencil; a computer or tablet with a keyboard and a writing program, with the spelling and grammar checkers off; a clock.
+- **English, reading:** [the texts for days 1 to 3, printed](/printables/g7/printables/checks/g7-year-end-texts.pdf), with the diagram (the radio program is yours to perform, from this page); paper and a pencil; a pencil to tap for the radio program.
 - **English, any day (writing, speaking and language):** paper and a pencil; a computer or tablet with a keyboard and a writing program; a dictionary and a thesaurus, in print or online; a library book or two about the Pony Express or the telegraph, if you can get them; a voice recorder on a phone or tablet that works without the internet; note cards; the texts from English days 1 and 2.
-- **English day 3:** Tap It Out (with its code chart), copied out or printed; How the Wire Talked and Morse Code Today from English day 2; a stopwatch or a phone timer; two slips of paper; paper and a pencil.
+- **English day 3:** Tap It Out (with its code chart), from the same printed texts, with a second copy of its page for the receiver; How the Wire Talked and Morse Code Today from English day 2; a stopwatch or a phone timer; two slips of paper; paper and a pencil.
 - **Science day and history day:** paper and a pencil; a world map or globe; the tables, lists and short sources in the items, copied out beforehand so that your child can look back at them.
 
 ## How to run it
@@ -71,7 +71,7 @@ On the other math days you sit side by side, most questions are about one skill,
 
 ### Running the day
 
-- **Before you start.** Print or copy Problems to Work Alone, from the end of this page. Don't talk about them first. Say: "Today you're the only one working. Some of these are hard, and I can't help. Show me how you think on the paper."
+- **Before you start.** [Print Problems to Work Alone](/printables/g7/printables/checks/g7-year-end-math-alone.pdf). The same problems are at the end of this page. Don't talk about them first. Say: "Today you're the only one working. Some of these are hard, and I can't help. Show me how you think on the paper."
 - **Two sittings, about 40 minutes each.** Problems 171 to 175 in the first, and 176 to 180 after a long break or the next morning. The last problem is the longest.
 - **What your child does.** They write the steps, the answer with its unit, and a sentence or a drawing wherever a problem asks why. If one is too hard, they circle it, go on and come back at the end.
 - **What you may do.** Read a problem aloud, as often as they ask, and say "Keep going" or "Take a break."
@@ -102,7 +102,7 @@ On the other days you sit side by side, and you can give a hint. Today your chil
 
 ### Running the day
 
-- **Before you start.** Print or copy the four sources, Questions to Answer on Your Own and Your Writing Task, from the end of this page. Don't read or talk about them first. Say: "You're on your own today. I can't help with the reading or the writing. Do your best work and tell me when you're done."
+- **Before you start.** Print [the four sources and the questions](/printables/g7/printables/checks/g7-year-end-reading-alone.pdf) and [the writing task](/printables/g7/printables/checks/g7-year-end-writing-alone.pdf). The same words are at the end of this page. Don't read or talk about them first. Say: "You're on your own today. I can't help with the reading or the writing. Do your best work and tell me when you're done."
 - **First sitting, about 60 minutes.** Your child reads the four sources and answers the six questions in writing. They may look back, underline and write in the margins.
 - **Second sitting, about 90 minutes.** Do it after a long break or the next morning. Your child reads the writing task, plans for about 15 minutes, types the argument, then reads it over and revises for about 15 minutes. The sources and their answers stay on the table.
 - **What you may do.** Read the directions aloud, help with the computer, and suggest a break.
@@ -523,7 +523,7 @@ E. How much did the booth really make? What percent less is that than you expect
 
 ### A River Runs Free
 
-*English day 4, source 1. Your child reads this and the next three sources alone (items 181 to 190). The facts are real.*
+*Source 1. Your child reads this and the next three sources alone on English day 4 (items 181 to 190). The facts are real.*
 
 On the first of July, 1999, a crowd gathered beside the Kennebec River in Augusta, Maine, to watch a machine dig a hole in a wall. The wall was the Edwards Dam, which had stood across the river since 1837. As the digger scraped away the last of the earth and gravel, a trickle of brown water found the gap. The trickle became a stream, the stream became a torrent, and the Kennebec began to run freely past Augusta for the first time in 162 years.
 
@@ -598,7 +598,7 @@ The dam was built in 1874 to power a woolen mill. The mill closed in 1961. The d
 
 *Hand this page to your child with the four sources. The answers are in items 181 to 186.*
 
-You may look back at the sources as often as you like. Write your answers on paper or type them.
+You may look back at the sources as often as you like. Write your answers or type them.
 
 **1.** Part A: Which **two** sentences state central ideas of A River Runs Free?
 

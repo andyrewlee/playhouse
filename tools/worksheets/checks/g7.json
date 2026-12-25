@@ -1,5 +1,562 @@
 [
 	{
+		"id": "g7-year-end-math-alone",
+		"from": "readiness-check.md",
+		"strand": "m",
+		"label": "End-of-year check · Math day 3",
+		"note": "Your child works alone, in two sittings: the second half starts on a page of its own. Extra paper is fine. How to run and score this day is in the end-of-year check.",
+		"sheets": [
+			{
+				"title": "Problems to work alone: first half",
+				"problems": "Problems to Work Alone",
+				"half": 1,
+				"room": {
+					"171": "w2.6 l3",
+					"172A": "w1 l1",
+					"172B": "w.8 l3",
+					"172C": "w.8 l1",
+					"173A": "l2",
+					"173B": "l2",
+					"173C": "l2",
+					"173D": "l2",
+					"174A": "w1.7 l2",
+					"174B": "l4",
+					"174C": "w1.7 l1",
+					"175A": "l2",
+					"175B": "w.8 l2",
+					"175C": "l2",
+					"175D": "l2"
+				},
+				"visual": {}
+			},
+			{
+				"title": "Problems to work alone: second half",
+				"problems": "Problems to Work Alone",
+				"half": 2,
+				"room": {
+					"176A": "w1 l1",
+					"176B": "w.7 l2",
+					"176C": "w.8 l1",
+					"177A": "w.6 l1",
+					"177B": "w.6 l1",
+					"177C": "w.6 l3",
+					"178A": "w1 l1",
+					"178B": "l2",
+					"178C": "w.6 l2",
+					"179A": "w.6 l1",
+					"179B": "l2",
+					"179C": "l2",
+					"179D": "w.6 l1",
+					"179E": "l2",
+					"180A": "w.8 l2",
+					"180B": "w.5 l1",
+					"180C": "w.7 l1",
+					"180D": "l3",
+					"180E": "w.8 l2"
+				},
+				"visual": {}
+			}
+		]
+	},
+	{
+		"id": "g7-year-end-reading-alone",
+		"from": "readiness-check.md",
+		"strand": "r",
+		"label": "End-of-year check · English day 4",
+		"note": "The first sitting. Your child reads and answers alone and may write in the margins. How to run and score this day is in the end-of-year check.",
+		"sheets": [
+			{
+				"title": "A River Runs Free",
+				"texts": ["A River Runs Free"]
+			},
+			{
+				"title": "What Dams Do",
+				"texts": ["What Dams Do"]
+			},
+			{
+				"title": "Keep the Pond",
+				"texts": ["Keep the Pond"]
+			},
+			{
+				"title": "The Town Engineer's Report on the Harlow Dam",
+				"texts": ["The Town Engineer's Report on the Harlow Dam"]
+			},
+			{
+				"title": "Questions to answer on your own",
+				"questions": "Questions to Answer on Your Own",
+				"room": {
+					"1B": "l4",
+					"2B": "l3",
+					"3": "l6",
+					"4": "l5",
+					"5": "l6",
+					"6": "l6"
+				}
+			}
+		]
+	},
+	{
+		"id": "g7-year-end-writing-alone",
+		"from": "readiness-check.md",
+		"strand": "w",
+		"label": "End-of-year check · English day 4",
+		"note": "The second sitting. Put the texts and their answers on the table too. If your child types the piece, print only page 1.",
+		"sheets": [
+			{
+				"title": "Your writing task",
+				"task": "Your Writing Task",
+				"plan": 2.6,
+				"pages": 3
+			}
+		]
+	},
+	{
+		"id": "g7-year-end-texts",
+		"from": "readiness-check.md",
+		"strand": "r",
+		"label": "End-of-year check · Texts to read",
+		"note": "The texts for English days 1 to 3. The check tells you which items go with each one.",
+		"sheets": [
+			{
+				"title": "The Last Mochila",
+				"texts": ["The Last Mochila"]
+			},
+			{
+				"title": "The Singing Wire",
+				"texts": ["The Singing Wire"],
+				"numbered": true
+			},
+			{
+				"title": "The Storm Scene on Film",
+				"texts": ["The Storm Scene on Film"]
+			},
+			{
+				"title": "The Pony Express: Eighteen Months on the Trail",
+				"texts": ["The Pony Express: Eighteen Months on the Trail"]
+			},
+			{
+				"title": "How the Wire Talked",
+				"texts": ["How the Wire Talked"],
+				"figures": {
+					"**Diagram": {
+						"title": "Diagram: A Telegraph Line",
+						"text": "The arrows show the current.",
+						"visual": {
+							"kind": "figure",
+							"width": 7,
+							"height": 2.75,
+							"shapes": [
+								{
+									"line": [0.95, 1.9, 3.05, 1.9],
+									"width": 1.8
+								},
+								{
+									"line": [3.05, 0.7, 0.5, 0.7, 0.5, 1.9, 0.62, 1.9],
+									"width": 1.8
+								},
+								{
+									"line": [3.95, 1.9, 6.05, 1.9],
+									"width": 1.8
+								},
+								{
+									"line": [6.4, 1.9, 6.6, 1.9, 6.6, 0.7, 3.95, 0.7],
+									"width": 1.8
+								},
+								{
+									"line": [1.6, 2.02, 2.3, 2.02],
+									"arrow": "end",
+									"width": 1.4
+								},
+								{
+									"line": [2.3, 0.58, 1.95, 0.58],
+									"arrow": "end",
+									"width": 1.4
+								},
+								{
+									"line": [4.6, 2.02, 5.3, 2.02],
+									"arrow": "end",
+									"width": 1.4
+								},
+								{
+									"line": [5.9, 0.58, 5.5, 0.58],
+									"arrow": "end",
+									"width": 1.4
+								},
+								{
+									"rect": [0.55, 1.72, 0.5, 0.1],
+									"fill": "wood"
+								},
+								{
+									"line": [0.62, 1.9, 0.98, 2.08],
+									"width": 2.4
+								},
+								{
+									"circle": [1.0, 2.11, 0.07],
+									"fill": "dark"
+								},
+								{
+									"circle": [0.62, 1.9, 0.05],
+									"fill": "dark"
+								},
+								{
+									"circle": [0.95, 1.9, 0.05],
+									"fill": "dark"
+								},
+								{
+									"rect": [1.15, 0.5599999999999999, 0.6, 0.28],
+									"fill": "yellow"
+								},
+								{
+									"rect": [1.75, 0.6399999999999999, 0.06, 0.12],
+									"fill": "dark"
+								},
+								{
+									"text": "+",
+									"at": [1.63, 0.6399999999999999],
+									"size": 11,
+									"align": "center"
+								},
+								{
+									"text": "−",
+									"at": [1.27, 0.6399999999999999],
+									"size": 11,
+									"align": "center"
+								},
+								{
+									"rect": [4.55, 0.5599999999999999, 0.6, 0.28],
+									"fill": "yellow"
+								},
+								{
+									"rect": [5.1499999999999995, 0.6399999999999999, 0.06, 0.12],
+									"fill": "dark"
+								},
+								{
+									"text": "+",
+									"at": [5.029999999999999, 0.6399999999999999],
+									"size": 11,
+									"align": "center"
+								},
+								{
+									"text": "−",
+									"at": [4.67, 0.6399999999999999],
+									"size": 11,
+									"align": "center"
+								},
+								{
+									"rect": [3.05, 0.5, 0.9, 1.6],
+									"fill": "light"
+								},
+								{
+									"circle": [3.5, 1.3, 0.24],
+									"fill": "#ffffff"
+								},
+								{
+									"line": [3.32, 1.42, 3.68, 1.42]
+								},
+								{
+									"line": [3.28, 1.3, 3.72, 1.3]
+								},
+								{
+									"line": [3.32, 1.18, 3.68, 1.18]
+								},
+								{
+									"rect": [6.02, 1.7, 0.42, 0.16],
+									"fill": "wood"
+								},
+								{
+									"rect": [6.08, 1.86, 0.3, 0.16],
+									"fill": "dark"
+								},
+								{
+									"line": [6.0, 2.12, 6.46, 2.12],
+									"width": 2.4
+								},
+								{
+									"text": "Key",
+									"at": [0.8, 2.3],
+									"bold": true,
+									"align": "center",
+									"size": 11
+								},
+								{
+									"text": "Relay",
+									"at": [3.5, 2.3],
+									"bold": true,
+									"align": "center",
+									"size": 11
+								},
+								{
+									"text": "Sounder",
+									"at": [6.23, 2.3],
+									"bold": true,
+									"align": "center",
+									"size": 11
+								},
+								{
+									"text": "Battery",
+									"at": [1.45, 0.3],
+									"bold": true,
+									"align": "center",
+									"size": 11
+								},
+								{
+									"text": "Battery",
+									"at": [4.85, 0.3],
+									"bold": true,
+									"align": "center",
+									"size": 11
+								},
+								{
+									"text": "first circuit",
+									"at": [1.85, 1.3],
+									"bold": false,
+									"align": "center",
+									"size": 11
+								},
+								{
+									"text": "second circuit",
+									"at": [5.25, 1.3],
+									"bold": false,
+									"align": "center",
+									"size": 11
+								}
+							]
+						}
+					}
+				}
+			},
+			{
+				"title": "Two Views of the Pony Express",
+				"texts": ["Two Views of the Pony Express"]
+			},
+			{
+				"title": "News Across the Country, 1860 and 1861",
+				"texts": ["News Across the Country, 1860 and 1861"],
+				"drop": ["*A table."]
+			},
+			{
+				"title": "Tap It Out: A Telegraph Simulation",
+				"texts": ["Tap It Out: A Telegraph Simulation"],
+				"drop": ["*A procedure."]
+			},
+			{
+				"title": "Morse Code Today",
+				"texts": ["Morse Code Today"]
+			}
+		]
+	},
+	{
+		"id": "g7-m01-on-your-own",
+		"from": "units/m01-proportional-relationships/check.md",
+		"strand": "m",
+		"label": "Proportional relationships · unit check, item 13",
+		"sheets": [
+			{
+				"title": "On your own: add one to both?",
+				"own": true,
+				"room": {
+					"A": "w1 l1",
+					"B": "l1",
+					"C": "w1.6 l2"
+				}
+			}
+		]
+	},
+	{
+		"id": "g7-m02-on-your-own",
+		"from": "units/m02-percent-problems/check.md",
+		"strand": "m",
+		"label": "Percent problems · unit check, item 13",
+		"sheets": [
+			{
+				"title": "On your own: what did the store earn?",
+				"own": true,
+				"room": {
+					"A": "w1 l1",
+					"B": "w1 l2",
+					"C": "w1 l1"
+				}
+			}
+		]
+	},
+	{
+		"id": "g7-m03-on-your-own",
+		"from": "units/m03-adding-and-subtracting-rational-numbers/check.md",
+		"strand": "m",
+		"label": "Adding and subtracting rational numbers · unit check, item 15",
+		"sheets": [
+			{
+				"title": "On your own: how far apart?",
+				"own": true,
+				"room": {
+					"A": "w.8 l1",
+					"B": "l4",
+					"C": "w.8 l1"
+				},
+				"visual": {
+					"B": {
+						"kind": "number-line",
+						"from": -4,
+						"to": 3,
+						"step": 1,
+						"labels": "all"
+					}
+				}
+			}
+		]
+	},
+	{
+		"id": "g7-m04-on-your-own",
+		"from": "units/m04-multiplying-and-dividing-rational-numbers/check.md",
+		"strand": "m",
+		"label": "Multiplying and dividing rational numbers · unit check, item 14",
+		"sheets": [
+			{
+				"title": "On your own: the diver",
+				"own": true,
+				"room": {
+					"A": "l4",
+					"B": "w1 l1",
+					"C": "w.8 l1"
+				}
+			}
+		]
+	},
+	{
+		"id": "g7-m05-on-your-own",
+		"from": "units/m05-equivalent-expressions/check.md",
+		"strand": "m",
+		"label": "Equivalent expressions · unit check, item 15",
+		"sheets": [
+			{
+				"title": "On your own: a number trick",
+				"own": true,
+				"room": {
+					"A": "w1.2 l2",
+					"B": "w1.4 l1",
+					"C": "w.8 l2"
+				}
+			}
+		]
+	},
+	{
+		"id": "g7-m06-on-your-own",
+		"from": "units/m06-equations-and-inequalities/check.md",
+		"strand": "m",
+		"label": "Equations and inequalities · unit check, item 15",
+		"sheets": [
+			{
+				"title": "On your own: check and fix",
+				"own": true,
+				"room": {
+					"A": "w.8 l1",
+					"B": "w1 l2",
+					"C": "w1.2 l1"
+				}
+			}
+		]
+	},
+	{
+		"id": "g7-m07-on-your-own",
+		"from": "units/m07-scale-drawings-and-constructing-shapes/check.md",
+		"strand": "m",
+		"label": "Scale drawings and constructing shapes · unit check, item 15",
+		"sheets": [
+			{
+				"title": "On your own: two maps",
+				"own": true,
+				"room": {
+					"A": "w.6 l1",
+					"B": "w.6 l1",
+					"C": "l2",
+					"D": "w1 l1"
+				}
+			}
+		]
+	},
+	{
+		"id": "g7-m08-on-your-own",
+		"from": "units/m08-circles-angles-area-and-volume/check.md",
+		"strand": "m",
+		"label": "Circles, angles, area and volume · unit check, item 15",
+		"sheets": [
+			{
+				"title": "On your own: which pizza?",
+				"own": true,
+				"room": {
+					"A": "w.9 l1",
+					"B": "w.8 l1",
+					"C": "w.6 l2",
+					"D": "w.5 l1"
+				}
+			}
+		]
+	},
+	{
+		"id": "g7-m09-on-your-own",
+		"from": "units/m09-samples-and-comparing-groups/check.md",
+		"strand": "m",
+		"label": "Samples and comparing groups · unit check, item 15",
+		"sheets": [
+			{
+				"title": "On your own: tagged fish",
+				"own": true,
+				"room": {
+					"A": "w1.4 l1",
+					"B": "l2",
+					"C": "l4"
+				}
+			}
+		]
+	},
+	{
+		"id": "g7-m10-on-your-own",
+		"from": "units/m10-probability/check.md",
+		"strand": "m",
+		"label": "Probability · unit check, item 17",
+		"sheets": [
+			{
+				"title": "On your own: at least once",
+				"own": true,
+				"room": {
+					"A": "s2.3 l2",
+					"B": "w.8 l3",
+					"C": "l2"
+				}
+			}
+		]
+	},
+	{
+		"id": "g7-r01-check-texts",
+		"from": "units/r01-reading-stories-plays-and-poems/check.md",
+		"strand": "r",
+		"label": "Reading stories, plays and poems · unit check",
+		"sheets": [
+			{
+				"title": "The Warm Wednesday",
+				"texts": ["The check story: The Warm Wednesday"],
+				"numbered": true
+			},
+			{
+				"title": "The Great Molasses Flood",
+				"texts": ["The check account: The Great Molasses Flood"]
+			},
+			{
+				"title": "Rosa Alone",
+				"texts": ["The check scene: Rosa Alone"]
+			},
+			{
+				"title": "A shot list for the moment the tank bursts",
+				"texts": ["The check film version: a shot list for the moment the tank bursts"]
+			},
+			{
+				"title": "January Thaw, 1919",
+				"texts": ["The check poem: January Thaw, 1919"],
+				"numbered": true
+			}
+		]
+	},
+	{
 		"id": "g7-r01-check-alone",
 		"from": "units/r01-reading-stories-plays-and-poems/check.md",
 		"strand": "r",
@@ -26,6 +583,68 @@
 			{
 				"title": "Your writing task",
 				"item": "M4",
+				"plan": 3,
+				"pages": 3
+			}
+		]
+	},
+	{
+		"id": "g7-r02-check-texts",
+		"from": "units/r02-reading-to-learn/check.md",
+		"strand": "r",
+		"label": "Reading to learn · unit check",
+		"sheets": [
+			{
+				"title": "The Longitude Problem",
+				"texts": ["The check text: The Longitude Problem"]
+			},
+			{
+				"title": "Two authors",
+				"texts": ["Two authors"]
+			},
+			{
+				"title": "Bring Back the Compass",
+				"texts": ["The letter: Bring Back the Compass"]
+			},
+			{
+				"title": "Ship's Clock",
+				"texts": ["The check poem: Ship's Clock"]
+			}
+		]
+	},
+	{
+		"id": "g7-r03-check-texts",
+		"from": "units/r03-reading-science-and-technical-texts/check.md",
+		"strand": "r",
+		"label": "Reading science and technical texts · unit check",
+		"sheets": [
+			{
+				"title": "What a Seed Needs",
+				"texts": ["The check text: What a Seed Needs"]
+			},
+			{
+				"title": "The bean soak card",
+				"texts": ["The bean soak card"]
+			}
+		]
+	},
+	{
+		"id": "g7-w03-check-alone",
+		"from": "units/w03-research-discussion-and-presentation/check.md",
+		"strand": "w",
+		"label": "Research, discussion and presentation · unit check",
+		"sheets": [
+			{
+				"title": "The Day of Two Noons",
+				"texts": ["The Day of Two Noons"]
+			},
+			{
+				"title": "One Country, One Clock",
+				"texts": ["One Country, One Clock"]
+			},
+			{
+				"title": "Your writing task",
+				"item": "M3",
 				"plan": 3,
 				"pages": 3
 			}
