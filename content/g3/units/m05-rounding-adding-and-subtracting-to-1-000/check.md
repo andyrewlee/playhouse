@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, on a day when your child is rested. It takes about 25 minutes, one-on-one, and can be split over two days.
+Do the check after lesson 6, on a day when your child is rested. It takes about 25 minutes, one-on-one, or 35 if your child writes slowly, and splits well over two days (items 1 to 5, then 6 to 10).
 
 - Call it a game: "Let's see how well you can round, add and subtract big numbers now."
 - Have paper, a pencil, the place-value pieces and a strip of paper for a number line on the table. Your child may use any of them or draw, unless the item says to do it in your head.

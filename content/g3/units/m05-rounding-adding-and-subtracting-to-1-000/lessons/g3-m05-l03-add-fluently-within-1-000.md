@@ -32,7 +32,7 @@ About 10 minutes.
 
 **Do:** Write 386 and 247 on paper.
 
-**Say:** "You've saved 386 cents. Grandma sends you 247 cents for your birthday. The kite you want costs 600 cents. Without adding exactly, do you think you have enough?"
+**Say:** "Pretend you've saved 386 cents, and then you earn 247 more. The kite you want costs 600 cents. Without adding exactly, do you think you have enough?"
 
 **Your child:** Often "No, 3 and 2 is only 5 dollars." Ask "What about the 86 cents and the 47 cents? Could those make another dollar?" Write down their guess.
 
