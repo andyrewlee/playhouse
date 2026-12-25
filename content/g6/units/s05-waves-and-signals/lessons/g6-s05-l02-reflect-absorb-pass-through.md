@@ -69,7 +69,7 @@ About 10 minutes.
 
 **Say:** "Black paper kept the light. If light is energy, what should we find?"
 
-**Your child:** Predicts that the black one will be warmer. It should be, by a degree or a few. The energy of the light has become warmth.
+**Your child:** Predicts that the black one will be warmer. It should be, by a degree or a few. (If the two still match, give them another half hour in stronger sun. An LED lamp gives too little heat for this. An old-style bulb works, but it gets hot enough to burn, so keep paper and hands well away from it.) The energy of the light has become warmth.
 
 ### Step 5. Record: arrows that add up (7 min)
 
@@ -117,7 +117,7 @@ They wouldn't need to copy the moth exactly. A bat's squeak is much higher than 
 
 ### Step 2. Read: The Moth in the Quiet Coat (15 min)
 
-**Do:** This text is harder than most, so read it twice. Take turns reading. Stop after "If you were a moth, what would you do about it?" Then your child rereads the paragraph that begins "How strong is this evidence?" alone and says what is known and what isn't.
+**Do:** This text has a story and an argument in it, so read it twice. Take turns reading. Stop after "If you were a moth, what would you do about it?" Then your child rereads the paragraph that begins "How strong is this evidence?" alone and says what is known and what isn't.
 
 **Say:** "You can't hear the bat. What sort of coat would help you?" Later: "Why can't engineers just copy the moth's scale exactly?"
 

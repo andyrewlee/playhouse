@@ -59,7 +59,7 @@ About 10 minutes. You'll need these things again next week, so buy enough for bo
 
 **Say:** "How many degrees would count as working? In how many minutes?"
 
-**Your child:** Writes "It has to be warm." Ask, "How would you test *warm*?" A fair goal is to change 2 tablespoons of water by at least 5 °C within 5 minutes. The limits: only these ingredients, nothing sealed, and it can't touch the food or drink itself.
+**Your child:** Writes "It has to be warm." Ask, "How would you test *warm*?" A fair goal is to change 2 tablespoons of water within 5 minutes: by at least 5 °C for a warmer, or at least 2 °C for a cooler. (These cold mixtures are weaker than the hot one.) The limits: only these ingredients, nothing sealed, and it can't touch the food or drink itself.
 
 ### Step 4. Build: version 1 (10 min)
 
@@ -111,7 +111,7 @@ This is common in design. A useful product is seldom perfect. It does the job th
 
 ### Step 2. Read: Dinner Without a Fire (15 min)
 
-**Do:** This text is harder than most, so read it twice. Before reading, your child guesses what must be on the designers' list. Then take turns reading and tick off the ones they guessed. Then your child rereads the paragraph that begins "An early version fell short" alone and says how the two results can both be right.
+**Do:** This text has a story and an argument in it, so read it twice. Before reading, your child guesses what must be on the designers' list. Then take turns reading and tick off the ones they guessed. Then your child rereads the paragraph that begins "An early version fell short" alone and says how the two results can both be right.
 
 **Say:** "What's on their list that we never thought about?" Later: "Why couldn't they just get rid of the hydrogen?"
 
@@ -170,7 +170,7 @@ Notes away, but leave the thermometer out as a prop. Numbers 6 to 8 are about de
 
 1. "My fingers feel cold on this cup. Is the reaction inside taking in heat or giving it off?" **Answer:** Taking it in; it's endothermic
 2. "Where does the heat in the yeast mixture come from?" **Answer:** From the reaction, as peroxide breaks up into water and oxygen; more energy comes out than went in
-3. "Turn this into something we can test: 'The cooler should work well.'" **Answer:** Anything with a number, such as "cools the water by 5 °C in 5 minutes"
+3. "Turn this into something we can test: 'The cooler should work well.'" **Answer:** Anything with a number, such as "cools the water by 2 °C in 5 minutes"
 4. "Why must we never close the lid on these mixtures?" **Answer:** They make gas, and the pressure could burst the container
 
 **Mastery:** 3 of 4 correct, and question 4 must be right before you go on. If not yet, run the hottest and the coldest mixtures once more, and have your child draw the heat arrows while they hold the cup.

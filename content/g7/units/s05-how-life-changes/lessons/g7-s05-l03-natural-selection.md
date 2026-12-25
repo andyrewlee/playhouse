@@ -60,7 +60,7 @@ Do this four times.
 
 **Say:** "No searching on purpose. You're hungry, so take the first one you see."
 
-**Your child:** Sees one or two colors spread and others vanish. If a color is lost, it's lost. "Can it come back?" Only through a mutation, or if one flies in from somewhere else.
+**Your child:** Sees one or two colors spread and others vanish. If a color is lost, it's lost. "Can it come back?" Only through a mutation, or if one flies in from somewhere else. If the numbers hardly change, the bird is looking too carefully or the cloth is too plain: dim the light, stand farther back and grab faster.
 
 ### Step 3. Predict: change the place (4 min)
 
@@ -122,7 +122,7 @@ Nobody was directing the process, and nobody could have watched it happen. An ob
 
 ### Step 2. Read: Black Rock, Pale Sand (15 min)
 
-**Do:** This text is harder than most, so read it twice. First take turns, looking back at the words to know, and stop after "A mouse has the fur that it has." After the end, your child rereads the paragraph with the 5 percent in it alone and explains it in their own words.
+**Do:** This text has a story and an argument in it, so read it twice. First take turns, looking back at the words to know, and stop after "A mouse has the fur that it has." After the end, your child rereads the paragraph with the 5 percent in it alone and explains it in their own words.
 
 **Say:** "So how *did* black rock get black mice? You've got everything you need." Later: "How can such a small advantage make such a big change?" "Which part of this story is luck, and which part isn't?"
 

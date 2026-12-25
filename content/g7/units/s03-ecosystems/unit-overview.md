@@ -25,7 +25,7 @@ There is a good deal of data in this unit. Slow down for the tables. "What do yo
 - A bright lamp or sunny window, a timer
 - About 60 dry beans, some rice and short pasta, 20 coins, buttons, a die
 - A liter jug, clear containers in several sizes, a bucket
-- Three trays or milk cartons, garden soil, a piece of turf or moss, dead leaves
+- Three empty 2-liter bottles or tall milk cartons, garden soil, a piece of turf or moss, dead leaves
 - Graph paper, colored pencils, cards and strips of paper
 
 ## How you'll know it's working

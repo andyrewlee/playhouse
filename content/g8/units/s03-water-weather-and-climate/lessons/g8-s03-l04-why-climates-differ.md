@@ -24,7 +24,7 @@ They work together. To explain a place, ask about each one in turn.
 About 10 minutes.
 
 - Two identical cups or small dark bowls, one filled with dry sand or soil and the other with water. Leave them side by side in the room for an hour so that they start at the same temperature.
-- A desk lamp, or a sunny windowsill. **Adult only:** position the lamp, and keep it away from paper. It gets hot.
+- A sunny windowsill, or a desk lamp with an old-style bulb that gives off heat. An LED bulb stays too cool for this test. **Adult only:** position the lamp, and keep it away from paper. It gets hot.
 - A kitchen thermometer, and a timer.
 - A world map or globe.
 - Copy the puzzle table in Step 4 onto paper.

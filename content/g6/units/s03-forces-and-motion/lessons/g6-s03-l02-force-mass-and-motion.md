@@ -26,7 +26,7 @@ About 12 minutes.
 - About 40 quarters (or washers, all the same kind).
 - A smooth table at least 1 meter long, and a towel on the floor.
 - 1 meter of string, tape and a small paper cup.
-- Tape one end of the string to the front of the truck. Hang the cup from the other end, over the edge of the table. With coins in it, the cup falls and pulls the truck.
+- Tape one end of the string to the front of the truck. Hang the cup from the other end, over the edge of the table. With coins in it, the cup falls and pulls the truck. At the start line the cup should hang just below the edge of the table. If it lands on the floor before the truck finishes, shorten the string or put the strips closer together.
 - Two strips of tape on the table, 60 centimeters apart, for start and finish. Stop the truck by hand before the edge.
 - A phone for timing. The slow-motion camera is best.
 
@@ -62,7 +62,7 @@ About 12 minutes.
 
 **Say:** "Before you let go, will the time go up or down?"
 
-**Your child:** Sometimes mixes up *time* and *speed*: "The number got smaller, so it's slower." Ask, "If you ran a race in fewer seconds, were you faster or slower?" If the truck won't start with 4 coins, friction is winning. Write that down and use 6.
+**Your child:** Sometimes mixes up *time* and *speed*: "The number got smaller, so it's slower." Ask, "If you ran a race in fewer seconds, were you faster or slower?" If the truck won't start with 4 coins, friction is winning. Write that down and use 6. If all the times come out nearly alike, the truck is too quick for a thumb: film it in slow motion, or start with 10 more coins on board.
 
 ### Step 4. Test: change the mass (10 min)
 

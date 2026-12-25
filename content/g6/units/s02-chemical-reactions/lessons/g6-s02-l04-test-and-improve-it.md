@@ -44,9 +44,9 @@ About 10 minutes.
 
 | Cooler | Fall in 2 minutes | Fall after 10 minutes | Spilled? |
 | --- | --- | --- | --- |
-| Ana's | 7 °C | 1 °C | no |
-| Ben's | 3 °C | 3 °C | no |
-| Cleo's | 6 °C | 4 °C | yes |
+| Ana's | 5 °C | 1 °C | no |
+| Ben's | 2 °C | 2 °C | no |
+| Cleo's | 4 °C | 3 °C | yes |
 
 **Say:** "Three people built coolers. Who won?"
 

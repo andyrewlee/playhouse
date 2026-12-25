@@ -60,7 +60,7 @@ About 15 minutes.
 
 **Say:** "Before we shake them: which one will do better? Where will it break?"
 
-**Your child:** Usually bets on the one they built. Write down both bets. If a tower won't stand up by itself, that's a result, too. Let them fix the base.
+**Your child:** Usually bets on the one they built. Write down both bets. If a tower won't stand up by itself, that's a result, too. Let them fix the base. If it sags because the marshmallows are soft, leave it for an hour or two: they stiffen as they dry.
 
 ### Step 4. Shake: a fair test (10 min)
 
