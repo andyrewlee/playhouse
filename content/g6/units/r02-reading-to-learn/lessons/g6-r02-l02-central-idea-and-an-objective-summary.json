@@ -84,78 +84,113 @@
         "type": "choose",
         "say": "Which sentence best states the central idea of the whole article?",
         "options": [
-          {"text": "Black Sunday was a huge dust storm on April 14, 1935."},
-          {"text": "Drought plus farming that stripped away the grass caused the Dust Bowl, and people learned to protect the soil."},
-          {"text": "The farmers of the plains should have known better than to plow."}
+          {"text": "Black Sunday, on April 14, 1935, was one of the worst dust storms ever to hit the southern plains."},
+          {"text": "Drought and farming that stripped away the grass caused the Dust Bowl, and people learned to protect the soil."},
+          {"text": "The Dust Bowl"},
+          {"text": "A long drought caused the Dust Bowl."},
+          {"text": "Farmers should have known better than to plow the plains."}
         ],
         "answer": 1,
         "hints": [
-          "Does the sentence cover every section, or only the opening?",
-          "Is the sentence reporting what the article explains, or judging people?"
-        ],
-        "praise": "Yes. That sentence covers the causes and the response, with no judgment."
+          "Lay each choice beside your section headlines. Which one covers all of them?",
+          "The first paragraph says drought alone doesn't explain it. Which choices leave something out, and which one judges people?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which detail best shows that drought alone does not explain the dust storms?",
+        "say": "Which details show that drought alone does not explain the storms? Choose every one.",
         "options": [
-          {"text": "One storm carried dust to cities on the East Coast."},
-          {"text": "Families hung wet sheets over windows."},
-          {"text": "Grass roots held the soil in place, even through dry years."}
+          {"text": "The roots held the soil \"even through dry years.\""},
+          {"text": "Farmers plowed up millions of acres of grassland."},
+          {"text": "Dust sifted in around windows."},
+          {"text": "One storm carried dust to the East Coast."},
+          {"text": "Crop prices were low."}
         ],
-        "answer": 2,
+        "answer": [0, 1],
         "hints": [
-          "Which detail tells what kept the soil from blowing away before the farms came?",
-          "Look for the detail that mentions dry years from long before the 1930s."
-        ],
-        "praise": "Right. The land had survived dry years before, while the grass was still there."
-      },
-      {
-        "type": "sort",
-        "say": "Which sentences belong in an objective summary?",
-        "bins": [{"text": "Belongs in an objective summary"}, {"text": "Leave it out"}],
-        "items": [
-          {"text": "Farmers plowed up millions of acres of prairie grass to grow wheat.", "bin": 0},
-          {"text": "A long drought left the bare fields to blow away in dust storms.", "bin": 0},
-          {"text": "The farmers were greedy and foolish.", "bin": 1},
-          {"text": "I think the shelterbelts were the best idea of all.", "bin": 1}
-        ],
-        "hints": [
-          "For each sentence, ask: does it report what the article says, or what someone thinks?",
-          "Look for judging words such as greedy, foolish, best and I think."
-        ],
-        "praise": "Well sorted. You kept the facts and left out the opinions."
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence is the objective way to report the author's judgment?",
-        "options": [
-          {"text": "The author concludes that human choices made the natural disaster worse."},
-          {"text": "Human choices were the worst thing about the Dust Bowl."},
-          {"text": "Everyone agrees the farmers caused the Dust Bowl."}
-        ],
-        "answer": 0,
-        "hints": [
-          "Which sentence tells whose idea it is?",
-          "Which sentence matches what the last paragraph says, without adding to it?"
-        ],
-        "praise": "Exactly. You reported the author's view without adding your own."
+          "What was different on the plains in earlier dry years?",
+          "Which details tell why the soil was loose, and which tell what the dust did?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put the chain of events in the order the article explains it.",
+        "say": "Put the chain of causes in order.",
         "items": [
-          {"text": "Prairie grasses hold the soil for thousands of years."},
-          {"text": "Farmers plow up millions of acres to plant wheat."},
-          {"text": "A long drought leaves the fields bare."},
-          {"text": "Black blizzards blow the dry soil away."},
-          {"text": "Farmers learn contour plowing and plant shelterbelts."}
+          {"text": "Prairie roots hold the soil, even in dry years."},
+          {"text": "High wheat prices and tractors lead farmers to plow the grass."},
+          {"text": "A long drought leaves the plowed fields bare."},
+          {"text": "The wind lifts the dry soil into black blizzards."},
+          {"text": "Farmers learn to plow in curves and plant trees."}
         ],
         "hints": [
-          "What was on the plains before the settlers came?",
-          "Which had to happen first: the fields being plowed, or the soil blowing away?"
+          "What covered the plains before the farms?",
+          "Could the wind have lifted the soil if the grass had still been there?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Does each sentence belong in an objective summary?",
+        "bins": [{"text": "Keep it"}, {"text": "Leave it out or fix it"}],
+        "items": [
+          {"text": "Workers planted long rows of trees to slow the wind.", "bin": 0},
+          {"text": "Sadly, many families had to leave.", "bin": 1},
+          {"text": "A drought left the plowed fields bare.", "bin": 0},
+          {"text": "Contour plowing is the smartest idea in farming.", "bin": 1},
+          {"text": "The government paid farmers who tried new methods.", "bin": 0},
+          {"text": "Greedy farmers tore up the grass.", "bin": 1}
         ],
-        "praise": "Nice work. That chain is the backbone of a good summary."
+        "hints": [
+          "Would a news anchor who has no opinion read it this way?",
+          "Is there one small word that tells how the writer feels?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The article says the Dust Bowl was \"a natural disaster made far worse by human choices.\" How should a summary report that?",
+        "options": [
+          {"text": "The author concludes that people made it worse."},
+          {"text": "Human choices were terrible."},
+          {"text": "Everyone agrees that farmers caused the Dust Bowl."},
+          {"text": "I think people made the disaster worse."},
+          {"text": "The Dust Bowl was only a natural disaster."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Is that sentence a fact anyone can count, or the author's judgment?",
+          "How can you report a judgment and make clear whose it is?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which headline fits the whole section Learning to hold the soil?",
+        "options": [
+          {"text": "200 million trees"},
+          {"text": "Congress in 1935"},
+          {"text": "New farming methods protect the soil"},
+          {"text": "The rain comes back"},
+          {"text": "Farmers plow in curves"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which choices name just one example from the section?",
+          "What do the curved rows, the stubble and the trees all do?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Fatima has room for one more sentence in her summary. Which one would a reader miss most?",
+        "options": [
+          {"text": "Birds flew ahead of the storm."},
+          {"text": "The storm on April 14 came in the afternoon."},
+          {"text": "Families hung wet sheets over the windows."},
+          {"text": "The plowed fields had no roots left to hold the soil."},
+          {"text": "The trees stretched from North Dakota to Texas."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Without which sentence would a reader not understand why the storms happened?",
+          "Which ones are vivid details, and which one holds up the central idea?"
+        ]
       },
       {
         "type": "done",

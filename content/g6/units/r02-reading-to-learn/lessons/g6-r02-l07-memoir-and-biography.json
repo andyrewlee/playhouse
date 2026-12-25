@@ -86,80 +86,118 @@
         "show": {"text": "Memoir and biography: same events, different tellings"}
       },
       {
-        "type": "choose",
-        "say": "Which event do both texts describe?",
-        "options": [
-          {"text": "Frank's fall into the safety net in 1936"},
-          {"text": "Frank's mother crying on the bridge"},
-          {"text": "Frank's job heating rivets in a furnace"}
-        ],
-        "answer": 0,
-        "hints": [
-          "For each choice, check: is it in the memoir? Is it in the biography?",
-          "Which choice has a date in the biography and feelings in the memoir?"
-        ],
-        "praise": "Yes. Both texts tell it, but in very different ways."
-      },
-      {
         "type": "sort",
         "say": "Which text gives each detail?",
-        "bins": [{"text": "Only the memoir"}, {"text": "Only the biography"}],
+        "bins": [{"text": "Memoir only"}, {"text": "Biography only"}, {"text": "Both"}],
         "items": [
-          {"text": "The fog was so thick you could not see ten feet away.", "bin": 0},
-          {"text": "He never told his mother about the fall.", "bin": 0},
-          {"text": "Payroll records list him as a heater.", "bin": 1},
-          {"text": "Ten men died when a work platform tore through the net.", "bin": 1}
+          {"text": "thick fog and wind", "bin": 0},
+          {"text": "the date February 17, 1937", "bin": 1},
+          {"text": "the fall into the net", "bin": 2},
+          {"text": "He never told his mother.", "bin": 0},
+          {"text": "Payroll records call him a heater.", "bin": 1},
+          {"text": "the Halfway to Hell Club", "bin": 2},
+          {"text": "the bridge opening in May 1937", "bin": 2}
         ],
         "hints": [
-          "Is the detail about Frank's feelings and senses, or about records and dates?",
-          "The memoir says it will not describe the terrible day. Which text gives what happened?"
-        ],
-        "praise": "Nice sorting. Each text includes things the other leaves out."
+          "Check both texts before you choose. Did you read the biography's second paragraph?",
+          "Is it something only Frank could feel or remember, or something written in a record?"
+        ]
       },
       {
         "type": "choose",
-        "say": "The texts disagree about how many men the net saved. Which is more reliable?",
+        "say": "Which text would you trust for each point? Choose every pair that makes sense.",
         "options": [
-          {"text": "The memoir, because Frank was there"},
-          {"text": "The biography, because it uses construction records from the time"},
-          {"text": "Neither, because they disagree"}
+          {"text": "The memoir for how the fall felt"},
+          {"text": "The memoir for how many men the net saved"},
+          {"text": "The biography for how many men the net saved"},
+          {"text": "The biography for Frank's job in 1936"},
+          {"text": "The memoir for his exact job title"}
         ],
-        "answer": 1,
+        "answer": [0, 2, 3],
         "hints": [
-          "When did Frank write his memoir, and what words does he use right after his number?",
-          "Which author checked something written down while the bridge was being built?"
-        ],
-        "praise": "Right. Records made at the time beat a guess made fifty years later."
+          "When did Frank write his memoir? What does he say right after his number?",
+          "What can a payroll list tell you? What can it never tell you?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why might Frank's memoir call him a riveter in 1936?",
+        "say": "The memoir says, \"I was a riveter.\" Payroll records list him as a heater until spring 1937. What is the most likely reason?",
         "options": [
-          {"text": "He became a riveter a few months later and was proud of it, so his memory may have blended the two."},
-          {"text": "Heaters and riveters were the same job."},
-          {"text": "The payroll records were made up."}
+          {"text": "He soon became a riveter and was proud of it, so his memory blended the two."},
+          {"text": "Frank lied to get a better job."},
+          {"text": "Heaters and riveters are the same job."},
+          {"text": "The payroll records were made fifty years later."},
+          {"text": "The biography is about a different Frank."}
         ],
         "answer": 0,
         "hints": [
-          "What does the biography say about when Frank became a full riveter?",
-          "How does Frank feel about being a riveter in the memoir?"
+          "What does the biography say happened in the spring of 1937?",
+          "How does Frank sound when he says he was a riveter? What can fifty years do to a memory?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each quote to what it shows about how its author presents the fall.",
+        "items": [
+          {"text": "\"like landing in a giant hammock\""},
+          {"text": "\"one of 19 men it saved\""},
+          {"text": "\"shaking and laughing like a fool\""}
         ],
-        "praise": "Good thinking. Memories can blend over fifty years, especially about something we're proud of."
+        "spots": [{"text": "a number checked in the records"}, {"text": "how the net felt to his body"}, {"text": "his fear and relief just afterward"}],
+        "answer": [1, 0, 2],
+        "layout": "column",
+        "hints": [
+          "Which quote could only come from someone who was there?",
+          "Which quote tells a feeling, and which tells a touch?"
+        ]
       },
       {
         "type": "choose",
-        "say": "How do the texts present the terrible day in the winter of 1937 differently?",
+        "say": "Frank says of one day, \"a day I will not write about.\" The biography gives the date and how many died. What best explains the difference?",
         "options": [
-          {"text": "The memoir gives every detail, and the biography skips it."},
-          {"text": "The memoir refuses to describe it, and the biography gives the date and how many died."},
-          {"text": "Neither text mentions it."}
+          {"text": "Frank forgot what happened."},
+          {"text": "The biography made the day up."},
+          {"text": "The memory hurt Frank, but a biography's job is a full record."},
+          {"text": "Frank wasn't working on the bridge that winter, so he didn't know."},
+          {"text": "Nobody knew about it in 1987."}
         ],
-        "answer": 1,
+        "answer": 2,
         "hints": [
-          "Find the sentence in the memoir that begins There was one terrible day. What does Frank say he will not do?",
-          "Find February 17, 1937 in the biography. What does it tell?"
+          "What does Frank say right after that line?",
+          "What is each author trying to do for the reader?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Aisha's report says, \"The net saved more than forty men.\" How should she fix it?",
+        "options": [
+          {"text": "Leave it. Frank was there."},
+          {"text": "\"The net saved about 30 men,\" halfway between the two."},
+          {"text": "\"Nobody knows if the net saved anyone.\""},
+          {"text": "\"Records show the net saved 19 men, though one worker remembered more.\""},
+          {"text": "\"The net saved 19 men, so nothing in the memoir can be trusted.\""}
         ],
-        "praise": "Exactly. Each author's purpose shapes what they choose to tell."
+        "answer": 3,
+        "hints": [
+          "Which number was written down while the bridge was being built?",
+          "Can she use the better number and still say something true about the memoir?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence compares how the two texts present the bridge, not just what they are about?",
+        "options": [
+          {"text": "Both texts are about building the Golden Gate Bridge."},
+          {"text": "Frank Moreno was born in 1912."},
+          {"text": "The memoir is shorter, so it is better."},
+          {"text": "The bridge opened in 1937."},
+          {"text": "The memoir uses feelings; the biography uses records."}
+        ],
+        "answer": 4,
+        "hints": [
+          "Which choices would be true even if both texts were written in the same way?",
+          "Which one tells what each author does?"
+        ]
       },
       {
         "type": "done",

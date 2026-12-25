@@ -86,80 +86,114 @@
         "show": {"text": "Who, why, and where's the evidence?"}
       },
       {
-        "type": "choose",
-        "say": "What is the author's purpose in Let Them Sleep?",
-        "options": [
-          {"text": "To explain how melatonin works in the brain"},
-          {"text": "To persuade the school board to start the middle school later"},
-          {"text": "To tell a funny story about her office"}
+        "type": "place",
+        "say": "Hang each piece of evidence under the reason it supports.",
+        "items": [
+          {"text": "Melatonin is released later at night in the teen years."},
+          {"text": "A student asleep at 11 and up at 6:15 gets just over 7 hours."},
+          {"text": "Seattle students slept about 34 more minutes, and grades went up."}
         ],
-        "answer": 1,
+        "spots": [{"text": "Later start times work where they have been tried."}, {"text": "Teen bodies are built to sleep later."}, {"text": "Students aren't getting the sleep they need."}],
+        "answer": [1, 2, 0],
+        "layout": "column",
         "hints": [
-          "Find the sentence that begins I believe. What does it ask for?",
-          "Is the author mainly teaching facts, or trying to get readers to do something?"
-        ],
-        "praise": "Yes. She says outright what she wants the school board to do."
-      },
-      {
-        "type": "choose",
-        "say": "Which phrase best shows that the author is defending teenagers against being called lazy?",
-        "options": [
-          {"text": "Bus schedules would need to change."},
-          {"text": "This is biology, not laziness."},
-          {"text": "In 2019, California passed a law."}
-        ],
-        "answer": 1,
-        "hints": [
-          "Which choice uses the word lazy, or a word like it?",
-          "Which sentence argues that sleeping late is not the teenager's fault?"
-        ],
-        "praise": "Right. That short sentence shows her point of view as a doctor on the teenagers' side."
+          "Which evidence is about the body, which is about hours, and which is about a school that changed?",
+          "Look right after \"My first reason,\" \"My second reason\" and \"My third reason.\""
+        ]
       },
       {
         "type": "sort",
-        "say": "Is each claim supported by reasons or evidence in the piece?",
-        "bins": [{"text": "Supported"}, {"text": "Not supported"}],
+        "say": "Tree or ground? Does the piece give support for each claim?",
+        "bins": [{"text": "Tree: supported"}, {"text": "Ground: no support"}],
         "items": [
-          {"text": "Many teenagers have trouble falling asleep before about 11 at night.", "bin": 0},
-          {"text": "Later start times work where they have been tried.", "bin": 0},
-          {"text": "Everyone knows early mornings are the main reason teenagers are grumpy.", "bin": 1},
-          {"text": "Our sports teams will adjust just fine.", "bin": 1}
+          {"text": "Many teens have trouble falling asleep before about 11.", "bin": 0},
+          {"text": "Everyone knows early mornings make teens grumpy.", "bin": 1},
+          {"text": "Bus schedules can be changed.", "bin": 0},
+          {"text": "Our teams will adjust just fine.", "bin": 1},
+          {"text": "A later start would make every student happier.", "bin": 1},
+          {"text": "Later start times have worked elsewhere.", "bin": 0}
         ],
         "hints": [
-          "After each claim, ask: does the piece give a fact, a number or a study for it?",
-          "Melatonin and the Seattle study are evidence. Which claims have nothing like that behind them?"
-        ],
-        "praise": "Well judged. You separated claims with support from claims that only sound convincing."
+          "After each claim, look for a fact, a number, a study or an example.",
+          "Don't ask whether you agree. Ask what proof she gives right there."
+        ]
       },
       {
         "type": "choose",
-        "say": "Which evidence best supports the reason that later start times work?",
+        "say": "What is Dr. Alvarez's purpose, and how do you know?",
         "options": [
-          {"text": "Seattle students slept about 34 more minutes, and their grades went up."},
+          {"text": "To inform: she explains what melatonin is."},
+          {"text": "To entertain: she writes about zombies."},
+          {"text": "To persuade: she wants readers to buy better alarm clocks."},
+          {"text": "To persuade: she urges the school board to vote for a later start."},
+          {"text": "To complain about students who are lazy."}
+        ],
+        "answer": 3,
+        "hints": [
+          "What does she ask the reader to do at the end?",
+          "Why does she explain melatonin: just to teach it, or to help her get something?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which phrases show that she sees the issue as a doctor who takes the students' side? Choose every one.",
+        "options": [
+          {"text": "\"This is biology, not laziness.\""},
+          {"text": "\"In my office, I see the results every week\""},
+          {"text": "\"Bus schedules would need to change.\""},
+          {"text": "\"Sleep is not a luxury.\""},
+          {"text": "\"In 2019, California passed a law\""}
+        ],
+        "answer": [0, 1, 3],
+        "hints": [
+          "Which phrases tell where she stands, and which only report a fact?",
+          "Which words defend the students, or show what her job lets her see?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "How strong is the evidence that later start times work? Put the strongest first.",
+        "items": [
+          {"text": "Researchers measured sleep and grades after Seattle's high schools changed."},
           {"text": "California passed a law about start times."},
-          {"text": "Tired kids are miserable kids."}
+          {"text": "Dr. Alvarez says every student would be happier."}
         ],
-        "answer": 0,
         "hints": [
-          "Which choice shows what actually happened after a school changed its start time?",
-          "A law shows people agreed. Which choice measured results?"
-        ],
-        "praise": "Exactly. Researchers measured the change, so it is the strongest evidence that it works."
+          "Which one measured what really happened after a change?",
+          "A law shows that people agreed. Is that more or less than a claim with nothing behind it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which worry does the author answer without any reason or evidence?",
+        "say": "The Seattle study looked at high schools. What should a careful school board member ask?",
         "options": [
-          {"text": "Bus schedules would need to change."},
-          {"text": "Parents leave for work early."},
-          {"text": "After-school sports would end later."}
+          {"text": "Is Seattle a big city?"},
+          {"text": "Would the results be the same for middle schoolers?"},
+          {"text": "Did the students like their teachers?"},
+          {"text": "Why didn't she write about pizza?"},
+          {"text": "Nothing. One study settles it."}
         ],
-        "answer": 2,
+        "answer": 1,
         "hints": [
-          "For each worry, what solution does the author offer?",
-          "Look for the answer that only says things will be fine, without saying how."
+          "Which school does Dr. Alvarez want to change?",
+          "How are the students in the study different from the students in Maple Grove Middle School?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A soccer coach wants to answer her. Which claim has the best support?",
+        "options": [
+          {"text": "Everyone knows that practice matters far more to a team than sleep."},
+          {"text": "A later start is a terrible idea."},
+          {"text": "Our players would be miserable."},
+          {"text": "Coaches never like changes."},
+          {"text": "In November the sun sets before 5:00, so later games would end in the dark."}
         ],
-        "praise": "Yes. The bus and parent worries get real answers, but the sports worry does not."
+        "answer": 4,
+        "hints": [
+          "Which claim could the school board check?",
+          "Which one gives a reason and a fact, not just a feeling?"
+        ]
       },
       {
         "type": "done",

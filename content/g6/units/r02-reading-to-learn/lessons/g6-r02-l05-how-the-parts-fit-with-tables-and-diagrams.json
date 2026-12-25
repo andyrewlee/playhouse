@@ -84,95 +84,117 @@
         "show": {"text": "Words + diagram + table = the full picture"}
       },
       {
-        "type": "choose",
-        "say": "What job does the opening paragraph do in the article?",
-        "options": [
-          {"text": "It describes the canal's opening day."},
-          {"text": "It explains how a lock works."},
-          {"text": "It presents the problem the canal was built to solve."}
+        "type": "place",
+        "say": "Match each part of the article to its job.",
+        "items": [
+          {"text": "the opening"},
+          {"text": "A ditch or a dream?"},
+          {"text": "Climbing with water"},
+          {"text": "What changed"}
         ],
-        "answer": 2,
+        "spots": [{"text": "shows the results"}, {"text": "presents the plan and the doubts"}, {"text": "sets up the problem"}, {"text": "explains how the problem was solved"}],
+        "answer": [2, 1, 3, 0],
+        "layout": "column",
         "hints": [
-          "What stood between the farms in the west and the cities in the east?",
-          "The rest of the article tells how people solved something. What did the opening set up?"
-        ],
-        "praise": "Yes. The whole article answers the problem the opening describes."
-      },
-      {
-        "type": "choose",
-        "say": "Why does the author include Jefferson calling the plan little short of madness?",
-        "options": [
-          {"text": "To show that Jefferson designed the canal"},
-          {"text": "To show how doubtful the plan seemed, so its success seems bigger"},
-          {"text": "To explain why the canal was 40 feet wide"}
-        ],
-        "answer": 1,
-        "hints": [
-          "Did Jefferson think the plan was a good idea?",
-          "Later the canal is a great success. How does an early doubt make that ending stronger?"
-        ],
-        "praise": "Right. The doubts build tension that the ending pays off."
+          "Don't ask what each part says. Ask why a reader needs it.",
+          "Where do you learn about the mountains? Where do you learn about locks?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put the steps of the lock diagram in order for lifting a boat.",
+        "say": "Put the steps in order for lifting a boat.",
         "items": [
           {"text": "The boat floats in through the open low gates."},
-          {"text": "The low gates close behind the boat."},
+          {"text": "The low gates close."},
           {"text": "Water pours in from the upper canal, and the boat rises."},
-          {"text": "The high gates open, and the boat floats out."}
+          {"text": "The high gates open."},
+          {"text": "The boat floats out on the higher level."}
         ],
         "hints": [
-          "Where is the boat before it can rise: inside the lock or outside it?",
-          "The water must stay in the chamber while it fills. Which gates have to close first?"
-        ],
-        "praise": "Well done. You read the diagram step by step."
+          "Where does the boat have to be before the water can lift it?",
+          "What would happen if the water came in while the low gates were still open?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Use the table. About how many times cheaper was it to ship a ton of goods after the canal?",
+        "say": "How would a lock lower a boat instead?",
         "options": [
-          {"text": "About 10 times cheaper"},
-          {"text": "About 2 times cheaper"},
-          {"text": "About 90 times cheaper"}
+          {"text": "The low gates open first, and the boat drops."},
+          {"text": "Workers tie ropes to the boat and let it down."},
+          {"text": "More water is poured in from the upper canal."},
+          {"text": "The boat has to be carried around the lock."},
+          {"text": "Water is let out into the lower canal, and the boat sinks with it."}
         ],
-        "answer": 0,
+        "answer": 4,
         "hints": [
-          "Find the cost before and the cost after in the first table.",
-          "Divide the cost before by the cost after."
-        ],
-        "praise": "Yes. The words say prices dropped sharply, and the table shows by how much."
+          "What made the boat rise? What would do the opposite?",
+          "Read the line under the diagram. Which way does the water go?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Where does each piece of information come from: the words or the table?",
-        "bins": [{"text": "The words of the article"}, {"text": "The table"}],
+        "say": "Where did each piece of information come from?",
+        "bins": [{"text": "The words"}, {"text": "The diagram"}, {"text": "The table"}],
         "items": [
           {"text": "Mules pulled the boats along a towpath.", "bin": 0},
+          {"text": "New York City had 515,547 people in 1850.", "bin": 2},
+          {"text": "Openings in the high gates let water in.", "bin": 1},
+          {"text": "A ton of goods cost about $10 to ship after the canal.", "bin": 2},
           {"text": "The canal needed 83 locks.", "bin": 0},
-          {"text": "New York City had 515,547 people in 1850.", "bin": 1},
-          {"text": "Shipping a ton of goods cost about $10 after the canal.", "bin": 1}
+          {"text": "The low gates close behind the boat.", "bin": 1}
         ],
         "hints": [
-          "Is it a number in a row and column, or a fact in a sentence?",
-          "Check the table: which of these numbers appear in it?"
-        ],
-        "praise": "Nice sorting. Knowing where information lives helps you put it together."
+          "Is it a number in a row and a column?",
+          "Is it a step in how one lock works, or a fact about the whole canal?"
+        ]
       },
       {
         "type": "choose",
-        "say": "The words say New York City became the busiest port. What does the table add?",
+        "say": "The words say the canal climbed more than 550 feet with 83 locks. If the locks shared the climb equally, about how far did each one lift a boat?",
         "options": [
-          {"text": "That the canal was 363 miles long"},
-          {"text": "That the city's population grew about four times from 1820 to 1850"},
-          {"text": "That immigrants caused all of the growth"}
+          {"text": "about 1 foot"},
+          {"text": "about 7 feet"},
+          {"text": "about 83 feet"},
+          {"text": "about 470 feet"},
+          {"text": "about 550 feet"}
         ],
         "answer": 1,
         "hints": [
-          "Which choice is shown by numbers in the second table?",
-          "Compare the population in 1820 with the population in 1850."
+          "Is 550 feet the climb of one lock, or of all of them?",
+          "How many times does 83 go into 550? Try 80 × 5, 80 × 6 and 80 × 7."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Max says, \"The table proves that the canal made New York City grow.\" What is the best answer?",
+        "options": [
+          {"text": "The table shows how much the city grew, not why. The words name another cause."},
+          {"text": "Max is right. The numbers go up after 1825."},
+          {"text": "The table is wrong, because cities don't grow that fast."},
+          {"text": "The table shows that the city stayed the same size."},
+          {"text": "The canal had nothing to do with the city."}
         ],
-        "praise": "Exactly. The table shows how much the city grew, and the words remind you why it may have."
+        "answer": 0,
+        "hints": [
+          "What can you read in the table: how many people, or why they came?",
+          "What does the section What changed say about the city's growth?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The article ends, \"Clinton's Ditch had become the road west.\" What does this sentence do?",
+        "options": [
+          {"text": "It explains how the canal was dug."},
+          {"text": "It adds a new fact about roads."},
+          {"text": "It brings back the critics' insult and turns it into a success."},
+          {"text": "It shows that the canal was only a ditch."},
+          {"text": "It repeats the title."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Where did you see Clinton's Ditch before? Who used it, and how did they mean it?",
+          "How does the name feel now that you know what happened?"
+        ]
       },
       {
         "type": "done",

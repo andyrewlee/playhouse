@@ -92,94 +92,113 @@
       },
       {
         "type": "choose",
-        "say": "Which sentence from the article says outright what the length of the waggle run shows?",
+        "say": "Which card copies the article exactly and answers the question: How did von Frisch tell the bees apart?",
         "options": [
-          {"text": "Straight up on the comb stands for the direction of the sun."},
-          {"text": "The length of the waggle run shows the distance."},
-          {"text": "Other bees crowd close behind the dancer."}
+          {"text": "\"he painted small dots on the bees\""},
+          {"text": "\"marked the visiting bees with tiny dots of paint\""},
+          {"text": "\"built hives with glass walls\""},
+          {"text": "\"marked the visiting bees with little dots of paint\""},
+          {"text": "\"studied bees for more than fifty years\""}
         ],
         "answer": 1,
         "hints": [
-          "The question asks about length. Which sentence talks about how long the bee waggles?",
-          "Look in the section A map made of motion, at the start of its second paragraph."
-        ],
-        "praise": "Yes. That sentence answers the question in the author's own words."
+          "Which choices are about telling one bee from another?",
+          "Put a finger on the sentence. Does every single word match?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Does the article say it outright, or do you infer it from clues?",
-        "bins": [{"text": "The article says it outright"}, {"text": "You infer it from clues"}],
+        "say": "Does the article state it, or do you infer it?",
+        "bins": [{"text": "The article states it"}, {"text": "You infer it"}],
         "items": [
-          {"text": "Bees do a round dance when food is close to the hive.", "bin": 0},
+          {"text": "Bees do a round dance when food is close.", "bin": 0},
+          {"text": "Following a dance saves bees time.", "bin": 1},
           {"text": "Von Frisch built hives with glass walls.", "bin": 0},
-          {"text": "Following a dance saves bees time searching for food.", "bin": 1},
-          {"text": "A bee waggling straight down means the food is away from the sun.", "bin": 1}
+          {"text": "Straight down means away from the sun.", "bin": 1},
+          {"text": "A longer waggle run means farther food.", "bin": 0},
+          {"text": "Von Frisch was patient.", "bin": 1}
         ],
         "hints": [
-          "For each one, ask: can I put my finger on a sentence that says this?",
-          "If you have to put two clues together to reach it, it is an inference."
-        ],
-        "praise": "Nice sorting. You kept what the author says apart from what you figured out."
+          "Can you put your finger on a sentence that says this?",
+          "Did you have to join two clues to get there? Then who drew the conclusion?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which quote is the strongest evidence that von Frisch was a patient scientist?",
+        "say": "A bee waggles straight down the comb. Which sentence is the best evidence for where the food is?",
         "options": [
-          {"text": "Beekeepers had noticed for centuries that bees sometimes seemed to dance."},
-          {"text": "The debate went on for years."},
-          {"text": "He studied bees for more than fifty years."}
-        ],
-        "answer": 2,
-        "hints": [
-          "Which quotes are about von Frisch himself, and which are about other people?",
-          "Patience means sticking with something for a long time. Which quote shows that about him?"
-        ],
-        "praise": "Right. That quote is about von Frisch and shows long, steady work."
-      },
-      {
-        "type": "choose",
-        "say": "A bee waggles straight down the comb. What can you infer about the food?",
-        "options": [
-          {"text": "It is directly away from the sun."},
-          {"text": "It is toward the sun."},
-          {"text": "It is very close to the hive."}
+          {"text": "\"Straight up on the comb stands for the direction of the sun.\""},
+          {"text": "\"The farther away the food, the longer the bee waggles.\""},
+          {"text": "\"She runs straight forward while shaking her body from side to side.\""},
+          {"text": "\"Then they fly out to find the flowers themselves.\""},
+          {"text": "\"The honeycomb hangs straight up and down.\""}
         ],
         "answer": 0,
         "hints": [
-          "What does straight up on the comb stand for?",
-          "Straight down is the opposite of straight up. What is the opposite of toward the sun?"
-        ],
-        "praise": "Yes. The article never says it, but its rule about straight up proves it."
+          "Is the question about how far the food is, or which way?",
+          "What does the opposite of straight up have to stand for? Which sentence lets you work that out?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which evidence best shows that bees follow the dance and not just the smell of the food?",
+        "say": "At 9 in the morning and at 3 in the afternoon, a bee dances for the same flower patch. What changes on the comb, and why?",
         "options": [
-          {"text": "The scent of the flowers clings to the dancer's body."},
-          {"text": "Moved bees still flew the direction and distance the dance had shown."},
-          {"text": "Some researchers argued that the dance meant nothing."}
+          {"text": "The length, because the flowers move away."},
+          {"text": "Nothing, because the flowers are in the same place."},
+          {"text": "The angle, because the sun has moved across the sky."},
+          {"text": "The kind of dance, because it is afternoon."},
+          {"text": "The angle, because the bee is tired."}
         ],
-        "answer": 1,
+        "answer": 2,
         "hints": [
-          "Which choice is about what bees did in a test, not what someone believed?",
-          "If smell were guiding them, where would the moved bees have flown?"
-        ],
-        "praise": "Exactly. The moved bees could not have been following the smell."
+          "Did the flowers move? What did move between 9 and 3?",
+          "The angle on the comb is measured from straight up. What does straight up stand for?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put von Frisch's experiment in order, as the article tells it.",
+        "say": "Rank the evidence for this claim, strongest first: Von Frisch was a patient, careful scientist.",
         "items": [
-          {"text": "He set out dishes of sugar water."},
-          {"text": "He marked the visiting bees with dots of paint."},
-          {"text": "A marked bee returned to the hive and danced."},
-          {"text": "Other bees left the hive and arrived at his dish."}
+          {"text": "\"studied bees for more than fifty years\""},
+          {"text": "\"The answer came from the careful work of Karl von Frisch\""},
+          {"text": "\"Not every scientist was convinced.\""}
         ],
         "hints": [
-          "What did the bees need to find before they could be marked?",
-          "Reread Watching through glass from its first sentence and follow it step by step."
+          "Which one shows him being patient, instead of just saying a nice word?",
+          "Which one isn't about how he worked at all?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In 2005, scientists moved the bees before letting them go. Why was that step so clever?",
+        "options": [
+          {"text": "It gave the bees time to rest."},
+          {"text": "It let the bees find a better flower patch, closer to their new home."},
+          {"text": "It made the bees dance again."},
+          {"text": "Bees following only smell would not have flown the way the dance showed."},
+          {"text": "It showed that bees can't smell."}
         ],
-        "praise": "Well done. You followed the steps exactly as the article gives them."
+        "answer": 3,
+        "hints": [
+          "From the new spot, did the dance's direction still lead to the food?",
+          "What would a bee that only followed its nose do? What did these bees do?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Priya writes: \"The text says that a colony with good dancers gathers more food.\" What should Priya change?",
+        "options": [
+          {"text": "Nothing. It is a good quote."},
+          {"text": "Take out the word colony."},
+          {"text": "Add that bees are amazing."},
+          {"text": "Copy the whole last paragraph as proof."},
+          {"text": "Write \"The text suggests,\" and give the clues that led there."}
+        ],
+        "answer": 4,
+        "hints": [
+          "Can you find a sentence that says that outright?",
+          "If it is a good conclusion but not stated, what does it need under it?"
+        ]
       },
       {
         "type": "done",

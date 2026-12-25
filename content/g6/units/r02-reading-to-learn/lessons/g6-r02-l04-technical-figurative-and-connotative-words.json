@@ -87,94 +87,114 @@
         "show": {"text": "Technical, figurative, connotative"}
       },
       {
-        "type": "choose",
-        "say": "What does constellation mean in this article?",
-        "options": [
-          {"text": "A pattern of stars in the night sky"},
-          {"text": "The group of GPS satellites arranged around the Earth"},
-          {"text": "A map app on a phone"}
+        "type": "sort",
+        "say": "Sort the words from the article.",
+        "bins": [{"text": "Technical"}, {"text": "Figurative"}, {"text": "Chosen for feeling"}],
+        "items": [
+          {"text": "trilateration", "bin": 0},
+          {"text": "the heartbeat of GPS", "bin": 1},
+          {"text": "atomic clock", "bin": 0},
+          {"text": "satellites calling out the time", "bin": 1},
+          {"text": "orbit", "bin": 0},
+          {"text": "only broadcast (not track)", "bin": 2}
         ],
-        "answer": 1,
         "hints": [
-          "Read the sentences just before the word. What is the author describing?",
-          "The author says engineers borrowed the word. What did they borrow it for?"
-        ],
-        "praise": "Yes. In this article the word has its technical meaning."
+          "Which ones have an exact meaning in science?",
+          "Which ones can't be true word for word? Which one could have been a scarier word?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What is trilateration?",
+        "say": "A constellation is a pattern of stars. What does the word mean in this article?",
         "options": [
-          {"text": "Finding a position from distances to several points"},
-          {"text": "Launching three satellites at once"},
-          {"text": "Correcting the clock in a phone"}
+          {"text": "A pattern of stars used to find your way"},
+          {"text": "One satellite"},
+          {"text": "The six paths in the sky"},
+          {"text": "A map of the night sky"},
+          {"text": "The group of GPS satellites spread out around the Earth"}
+        ],
+        "answer": 4,
+        "hints": [
+          "What had the author just described before using the word?",
+          "The author says engineers borrowed it. What do the satellites have in common with a group of stars?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You know your distance from two cups on the floor. What do you know about where you are?",
+        "options": [
+          {"text": "Exactly where you are"},
+          {"text": "That you are at one of the spots where two circles cross"},
+          {"text": "That you are somewhere on one circle"},
+          {"text": "Nothing at all"},
+          {"text": "That you are halfway between the cups"}
+        ],
+        "answer": 1,
+        "hints": [
+          "With one string, where could you be? Draw it.",
+          "Now draw the second circle. How many places are on both?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What does \"Precise time is the heartbeat of GPS\" tell you that \"Precise time is important\" doesn't?",
+        "options": [
+          {"text": "That time is steady, and without it the system stops."},
+          {"text": "That GPS is alive."},
+          {"text": "That GPS makes a beating sound."},
+          {"text": "That the clocks are shaped like hearts."},
+          {"text": "That time is only one small part of how GPS works."}
         ],
         "answer": 0,
         "hints": [
-          "Find the sentence that ends with the word trilateration. What method does it describe?",
-          "Tri means three. What did the three satellites help the receiver find?"
-        ],
-        "praise": "Right. The author defined it right in the sentence."
-      },
-      {
-        "type": "sort",
-        "say": "Is each one a technical term or figurative language?",
-        "bins": [{"text": "Technical term"}, {"text": "Figurative language"}],
-        "items": [
-          {"text": "atomic clock", "bin": 0},
-          {"text": "orbit", "bin": 0},
-          {"text": "the heartbeat of GPS", "bin": 1},
-          {"text": "satellites calling out the time", "bin": 1}
-        ],
-        "hints": [
-          "Could it be true word for word, or is it a comparison?",
-          "Can a machine really call out, or a system really have a heart?"
-        ],
-        "praise": "Nice sorting. You can tell science words from comparisons."
-      },
-      {
-        "type": "choose",
-        "say": "What does the author mean by \"Precise time is the heartbeat of GPS\"?",
-        "options": [
-          {"text": "The satellites have hearts that beat."},
-          {"text": "Exact time keeps the whole system working, as a heart keeps a body alive."},
-          {"text": "GPS works faster when you are excited."}
-        ],
-        "answer": 1,
-        "hints": [
-          "Can a system really have a heartbeat? So the author is comparing.",
-          "What happens to a body if the heart stops? What would happen to GPS without exact time?"
-        ],
-        "praise": "Exactly. The comparison shows how much everything depends on precise time."
+          "What does a heart do for a body? What happens if it stops?",
+          "How does a heartbeat sound? What else is steady like that?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put these words in order from most neutral to most negative.",
+        "say": "Put these from most neutral to most threatening.",
         "items": [
           {"text": "locate"},
           {"text": "track"},
           {"text": "spy on"}
         ],
         "hints": [
-          "Which word just means find where something is?",
-          "Which word sounds sneaky and secret?"
-        ],
-        "praise": "Well done. Words with the same meaning can carry very different feelings."
+          "Which one could a map use about a town?",
+          "Which one would a villain do in a movie?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why does the author say the satellites only broadcast?",
+        "say": "Which sentence says the same thing but makes GPS sound more threatening?",
         "options": [
-          {"text": "To show that the satellites send signals out and cannot follow anyone"},
-          {"text": "To show that the satellites are like television shows"},
-          {"text": "To make GPS sound more dangerous"}
+          {"text": "The satellites send out signals."},
+          {"text": "The satellites transmit radio signals to Earth."},
+          {"text": "The satellites hang over us, beaming signals into every home."},
+          {"text": "The satellites help drivers find their way."},
+          {"text": "The satellites send out about 30 signals."}
         ],
-        "answer": 0,
+        "answer": 2,
         "hints": [
-          "What worry does the author mention just before this word?",
-          "Can the satellites receive anything from your phone?"
+          "Which choices are plain, and which one makes you uneasy?",
+          "Which words did that writer pick, and what plainer words could have been used?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why does GPS need a fourth satellite?",
+        "options": [
+          {"text": "The first three often break."},
+          {"text": "Four is the number of corners on a map."},
+          {"text": "The fourth one tells the phone the weather."},
+          {"text": "Your phone's clock isn't precise, and the fourth signal lets it correct the error."},
+          {"text": "Three satellites can't be above the horizon together."}
         ],
-        "praise": "Yes. The neutral word fits the facts better than track."
+        "answer": 3,
+        "hints": [
+          "What do the first three distances give you?",
+          "How does your phone's clock compare with an atomic clock? Why would that matter when time is distance?"
+        ]
       },
       {
         "type": "done",

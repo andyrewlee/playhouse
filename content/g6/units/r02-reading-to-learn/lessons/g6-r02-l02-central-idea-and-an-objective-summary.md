@@ -126,7 +126,7 @@ Reread the article, with your child reading Drought and dust aloud on their own.
 9. "The Dust Bowl had been a natural disaster made far worse by human choices." In a summary: "The author concludes that human choices made the natural disaster much worse."
 10. Answers vary. Look for the central idea, a key point from each section, own words and no opinion words.
 
-**In the app:** the Dust Bowl game picks up where the sticky-note column left off: your child chooses the central idea from three close choices, picks the detail that best holds it up, and throws opinion sentences out of a summary.
+**In the app:** the Dust Bowl game picks up where the sticky-note column left off: your child chooses the central idea from close choices, picks the detail that best holds it up, and throws opinion sentences out of a summary.
 
 ## If your child needs more support
 

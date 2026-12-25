@@ -86,80 +86,118 @@
         "show": {"text": "Rung 1: alone. Rung 6: together. Start low."}
       },
       {
-        "type": "choose",
-        "say": "The Second Chair has short, everyday words. Why can it still be hard?",
-        "options": [
-          {"text": "Its meaning is hidden in what Mara feels but never says."},
-          {"text": "It is full of rare music words."},
-          {"text": "It has very long sentences on every line."}
+        "type": "sort",
+        "say": "What makes each one hard?",
+        "bins": [{"text": "The words and sentences"}, {"text": "The hidden or built meaning"}, {"text": "What the reader needs to know"}],
+        "items": [
+          {"text": "Characters never say what they feel.", "bin": 1},
+          {"text": "Many rare words and very long sentences", "bin": 0},
+          {"text": "It expects you to know about World War I.", "bin": 2},
+          {"text": "The story jumps back and forth in time.", "bin": 1},
+          {"text": "Sentences that run on for six lines", "bin": 0},
+          {"text": "It assumes you know how a cello is played.", "bin": 2}
         ],
-        "answer": 0,
         "hints": [
-          "Did the words slow you down, or was it something else?",
-          "Does the story ever tell you outright why Mara quit?"
-        ],
-        "praise": "Yes. The hardest part of a story is often what it leaves unsaid."
+          "Could you count it on the page, like long words?",
+          "Would the problem go away if someone told you a few facts first?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Mara says she quit because of the hours. What is the rest of the truth the story suggests?",
+        "say": "Mara says she quit because of the hours. Which details suggest the rest of the truth? Choose every one.",
         "options": [
-          {"text": "She was afraid of the hard climb, and maybe of playing it in front of people."},
-          {"text": "Her brother wanted the cello."},
-          {"text": "The cello was broken."}
+          {"text": "the climb \"had always made her hands shake\""},
+          {"text": "\"the kind of true that is easiest to say out loud\""},
+          {"text": "The cello was in the hall closet."},
+          {"text": "\"You squeeze when you're scared of the note\""},
+          {"text": "Tomas was eleven."}
         ],
-        "answer": 0,
+        "answer": [0, 1, 3],
         "hints": [
-          "Find the line about the kind of true that is easiest to say out loud.",
-          "What does the story say the long climb always did to her hands?"
-        ],
-        "praise": "Right. You used two details to infer what Mara never admits."
+          "What does the story hint that Mara felt about the hard part?",
+          "How does she know what being scared of a note does to your thumb?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Kai is reading a hard biography and loses the meaning twice on the first page. What should Kai try next?",
+        "say": "At the end, Mara doesn't take the bow. She says, \"Play it again,\" and sits on the floor to listen. What has changed?",
         "options": [
-          {"text": "Ask a grown-up to read the whole book aloud."},
-          {"text": "Move up one rung: read the first and last paragraphs, predict, then try again."},
-          {"text": "Give up on the book."}
+          {"text": "Nothing. She still can't stand the cello."},
+          {"text": "She lets the music in, though she isn't ready to play."},
+          {"text": "She has decided to take the cello back and play in the concert."},
+          {"text": "She wants Tomas to quit."},
+          {"text": "She thinks Tomas plays badly."}
         ],
         "answer": 1,
         "hints": [
-          "The ladder says to take the least help that works.",
-          "Which choice is only one rung up from reading alone?"
+          "What did Mara do every evening at seven when the story began?",
+          "Does she say yes or no to the bow? What does she do instead?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kai loses the meaning twice on the first page of a hard biography. Kai has already reread it. What is the next rung?",
+        "options": [
+          {"text": "Preview: read the first and last paragraphs, predict, and try again."},
+          {"text": "Ask a grown-up to read the whole book aloud while Kai listens to it."},
+          {"text": "Read together, taking turns."},
+          {"text": "Pick an easier book."},
+          {"text": "Skip to the last chapter."}
         ],
-        "praise": "Yes. One rung at a time keeps most of the work in Kai's hands."
+        "answer": 0,
+        "hints": [
+          "Which rung is Kai on now? Which one is just above it?",
+          "What does the ladder say about how much help to take?"
+        ]
       },
       {
         "type": "choose",
         "say": "What is the central idea of Learning the Dark?",
         "options": [
-          {"text": "City lights are bright."},
-          {"text": "Some things can only be seen or understood if you give them time."},
-          {"text": "Astronomers use red flashlights."}
+          {"text": "City lights hide the stars."},
+          {"text": "Eyes need about half an hour to get used to the dark."},
+          {"text": "Some things can be understood only if you stay and give them time."},
+          {"text": "Astronomers use red flashlights."},
+          {"text": "It is better to live in the country."}
         ],
-        "answer": 1,
+        "answer": 2,
         "hints": [
-          "A central idea covers the whole essay, not one fact.",
-          "Reread the last paragraph. What is the author really talking about?"
-        ],
-        "praise": "Right. The stars are the example; patience is the idea."
+          "Which choices are facts from the essay that help explain something bigger?",
+          "Read the last paragraph. Is the author still talking only about stars?"
+        ]
       },
       {
         "type": "sort",
         "say": "Is each writing job quick or extended?",
         "bins": [{"text": "Quick: one sitting or a day or two"}, {"text": "Extended: weeks, with research and revision"}],
         "items": [
-          {"text": "A lab observation of ice melting", "bin": 0},
-          {"text": "A paragraph answering a history question", "bin": 0},
-          {"text": "A personal essay about a family move, built from interviews", "bin": 1},
-          {"text": "A speech for a club, revised after a practice run", "bin": 1}
+          {"text": "notes on ice melting", "bin": 0},
+          {"text": "an essay about a family move, built from interviews", "bin": 1},
+          {"text": "a paragraph that answers a history question", "bin": 0},
+          {"text": "a club speech, revised after a practice run", "bin": 1},
+          {"text": "how you solved one math problem", "bin": 0},
+          {"text": "a report that uses three books", "bin": 1}
         ],
         "hints": [
-          "Does the job need interviews, research or a practice run first?",
-          "The essay needs interviews and the speech needs a practice run. What about the other two?"
+          "Does the job need interviews, several books or a practice run?",
+          "Could you finish it well before dinner?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which log line shows that the reader understood what the text never says outright?",
+        "options": [
+          {"text": "The Second Chair: a story about a cello."},
+          {"text": "The Second Chair: Mara's brother plays the cello."},
+          {"text": "The Second Chair: I liked it."},
+          {"text": "The Second Chair: Mara misses the music she says she is glad to be rid of."},
+          {"text": "The Second Chair: 12 minutes, rung 1."}
         ],
-        "praise": "Good sorting. A writing routine needs both kinds every week."
+        "answer": 3,
+        "hints": [
+          "Which ones could you write after reading only the first few lines?",
+          "Which one tells a feeling that nobody in the story says aloud?"
+        ]
       },
       {
         "type": "done",

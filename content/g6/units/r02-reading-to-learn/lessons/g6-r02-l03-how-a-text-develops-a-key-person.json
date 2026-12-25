@@ -86,80 +86,116 @@
       },
       {
         "type": "choose",
-        "say": "How does the author first introduce Mary Anning?",
+        "say": "Why does the author open with Mary on the beach and not with her birth?",
         "options": [
-          {"text": "With a scene of her as a girl searching the rocks for a skeleton."},
-          {"text": "With a list of the dates of her life."},
-          {"text": "With a quote from a famous French scientist."}
+          {"text": "The author didn't know what year she was born in."},
+          {"text": "The beach is where she was born."},
+          {"text": "A biography must start with an anecdote."},
+          {"text": "It proves she was a genius from birth."},
+          {"text": "The scene shows her patience and makes readers curious."}
         ],
-        "answer": 0,
+        "answer": 4,
         "hints": [
-          "Reread the very first paragraph. Where is Mary, and what is she doing?",
-          "Is the first paragraph a list, a quote, or a little story about one moment?"
-        ],
-        "praise": "Yes. The author opens with an anecdote that shows her doing the work that made her famous."
-      },
-      {
-        "type": "choose",
-        "say": "Why does the author tell the story of the landslide that killed Tray?",
-        "options": [
-          {"text": "To explain where fossils come from."},
-          {"text": "To show that Mary did not like the cliffs."},
-          {"text": "To show the danger of her work and that she kept going anyway."}
-        ],
-        "answer": 2,
-        "hints": [
-          "What did Mary do after the landslide?",
-          "Read the sentence that begins with Still. What does it show about her?"
-        ],
-        "praise": "Right. The anecdote shows danger and her determination in one short story."
+          "What is Mary doing in that scene? What do you think of her after reading it?",
+          "What would you know about her if the first line gave only a year?"
+        ]
       },
       {
         "type": "sort",
         "say": "What does each detail show about Mary?",
-        "bins": [{"text": "Her skill as a scientist"}, {"text": "How she was left out"}],
+        "bins": [{"text": "A skilled scientist"}, {"text": "Brave and determined"}, {"text": "Left out by others"}],
         "items": [
           {"text": "She cut apart modern fish to compare them with fossils.", "bin": 0},
-          {"text": "She copied scientific papers by hand, drawings and all.", "bin": 0},
-          {"text": "She could not join the Geological Society of London.", "bin": 1},
-          {"text": "Scientists described her fossils without mentioning her name.", "bin": 1}
+          {"text": "She went back to the cliffs after the landslide.", "bin": 1},
+          {"text": "She could not join the Geological Society.", "bin": 2},
+          {"text": "She copied out scientific papers, drawings and all.", "bin": 0},
+          {"text": "Papers described her fossils without her name.", "bin": 2},
+          {"text": "She freed one skeleton over many months.", "bin": 1}
         ],
         "hints": [
-          "Is the detail about something Mary did, or something other people did to her?",
-          "Learning to see shows her skill. Which details come from the section Left out?"
-        ],
-        "praise": "Nice work. The author uses both kinds of details to build a fuller picture of her."
+          "Is the detail about her mind, her courage or how others treated her?",
+          "For each one, finish the sentence: This shows that Mary was..."
+        ]
       },
       {
         "type": "choose",
-        "say": "What does the story about Georges Cuvier show about Mary's plesiosaur?",
+        "say": "What does the story about Georges Cuvier do in the biography?",
         "options": [
-          {"text": "It was a fake made of different bones."},
-          {"text": "It was so new and strange that a famous expert doubted it at first."},
-          {"text": "Cuvier found it before Mary did."}
+          {"text": "It shows that Mary's plesiosaur was really a fake after all."},
+          {"text": "It shows how strange the find was: even an expert doubted it."},
+          {"text": "It shows that Cuvier taught Mary."},
+          {"text": "It shows that Mary was jealous of him."},
+          {"text": "It explains how plesiosaurs swam."}
         ],
         "answer": 1,
         "hints": [
-          "What did Cuvier decide after he studied the skeleton more closely?",
-          "If a famous expert can hardly believe a find, what does that say about the find?"
+          "What did Cuvier think at first? What did he decide later?",
+          "If a famous expert can hardly believe a find, what does that tell a reader about it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The author says of the lightning story, \"no one can prove that.\" Why include the story anyway?",
+        "options": [
+          {"text": "To share what townspeople said, while being honest about it."},
+          {"text": "To prove that the lightning made her clever and lively."},
+          {"text": "To fill space in the section."},
+          {"text": "To warn readers about storms."},
+          {"text": "To show that the author doesn't trust Mary."}
         ],
-        "praise": "Exactly. His doubt shows how surprising and important her discovery was."
+        "answer": 0,
+        "hints": [
+          "Who told this story? What did they think it explained?",
+          "What do the words \"no one can prove that\" tell a careful reader?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put these events from Mary's life in the order they happened, not the order the text tells them.",
+        "say": "Put these in the order they happened, not the order the author tells them.",
         "items": [
+          {"text": "Mary is born."},
           {"text": "Her father dies and leaves the family in debt."},
-          {"text": "She finds the rest of the fish lizard skeleton."},
-          {"text": "She finds the first complete plesiosaur skeleton."},
+          {"text": "She frees the rest of the fish lizard."},
+          {"text": "She finds a complete plesiosaur."},
           {"text": "A landslide kills her dog, Tray."},
-          {"text": "Scientists raise money to give her a yearly income."}
+          {"text": "The Royal Society names her as one of ten women who shaped science."}
         ],
         "hints": [
-          "Look for the year beside each event in the biography.",
-          "Her father died in 1810, and the skeleton search began around 1811. Which of the others has the smallest year?"
+          "Look for a year beside each event. Which has the smallest?",
+          "The biography opens on the beach. Which two events in the list came before that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How would a reader's picture of Mary change if the section Left out came first?",
+        "options": [
+          {"text": "It wouldn't change, because the facts are the same."},
+          {"text": "Readers would think she was rich."},
+          {"text": "Readers wouldn't know yet what she had done, so it might hit less hard."},
+          {"text": "Readers would be sure that she never found anything important."},
+          {"text": "Readers would like the biography more."}
         ],
-        "praise": "Well done. The author started in the middle of her story, but you put it back in time order."
+        "answer": 2,
+        "hints": [
+          "What have you learned about her by the time you reach that section now?",
+          "When does being left out feel most unfair: before or after you know what someone did?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence analyzes how the author shows Mary's courage, instead of just retelling?",
+        "options": [
+          {"text": "Mary was born in 1799 and found fossils."},
+          {"text": "In 1833 a landslide killed her dog, Tray, and she barely escaped being buried herself."},
+          {"text": "Mary was a very brave person."},
+          {"text": "The author tells about the landslide, then writes \"Still, she went back,\" to show she kept going in spite of danger."},
+          {"text": "The cliffs were dangerous after storms."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Which choices tell only what happened?",
+          "Which one says what the author does and why, with words from the text?"
+        ]
       },
       {
         "type": "done",
