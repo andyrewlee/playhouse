@@ -421,7 +421,7 @@ function singular(word: string): string {
 	if (/(ss|us)$/.test(word)) return word
 	if (word.endsWith("ies"))
 		return IE_WORDS.has(word.slice(0, -1)) ? word.slice(0, -1) : `${word.slice(0, -3)}y`
-	if (/(ches|shes|xes|sses)$/.test(word)) return word.slice(0, -2)
+	if (/(ches|shes|xes|sses|buses|puses)$/.test(word)) return word.slice(0, -2)
 	if (word.endsWith("s")) return word.slice(0, -1)
 	return word
 }

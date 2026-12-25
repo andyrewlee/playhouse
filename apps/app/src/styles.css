@@ -690,6 +690,21 @@
 	.sp-show .pic {
 		width: clamp(100px, 22vw, 200px);
 	}
+	/* To see which is longer, the ends have to start at the same place. */
+	.sp-show.sp-show-lined {
+		flex-direction: column;
+		align-items: flex-start;
+		width: clamp(200px, 60vw, 340px);
+		gap: 0;
+		border-left: 3px dashed color-mix(in oklab, var(--foreground) 30%, transparent);
+	}
+	.sp-show.sp-show-lined .pic {
+		width: 100%;
+		height: auto;
+	}
+	.sp-show.sp-show-lined .pic > .pic-svg {
+		max-width: none;
+	}
 	/* Things to count together: rows of five, all in sight. */
 	.sp-show.sp-show-many {
 		display: grid;
@@ -879,6 +894,13 @@
 	.sp-tray .sp-choice {
 		width: var(--tap);
 		height: var(--tap);
+	}
+	/* A cut shape or a clock to sort is big enough to see its parts. */
+	.sp-tray .sp-choice:has(> .pic > .pic-model) {
+		width: clamp(120px, 20vw, 190px);
+		height: auto;
+		min-height: var(--tap);
+		padding: 8px;
 	}
 	.sp-bins {
 		display: flex;

@@ -87,7 +87,7 @@
         ],
         "praise": "You watched them line up. Now it's fair!",
         "parentCard": "Line up your two real scarves at the same time.",
-        "show": [{"picture": "scarf", "size": 1}, {"picture": "scarf", "size": 0.5}]
+        "show": [{"picture": "long-scarf", "size": 1}, {"picture": "long-scarf", "size": 0.5}]
       },
       {
         "type": "choose",

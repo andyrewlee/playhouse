@@ -339,7 +339,7 @@ export const PictureArt = <M>(h: Html.H<M>, name: string, scale?: number) => {
 }
 
 /** A pattern token such as "circle-red" or "red": a coloured shape, else a picture, else the word. */
-export const TokenArt = <M>(h: Html.H<M>, token: string) => {
+export const TokenArt = <M>(h: Html.H<M>, token: string, scale?: number) => {
 	const parts = token.toLowerCase().split(/[-_\s]+/)
 	const shape = parts.find((p) => SHAPES.has(p))
 	const color = parts.find((p) => COLORS.has(p))
@@ -348,8 +348,9 @@ export const TokenArt = <M>(h: Html.H<M>, token: string) => {
 			h,
 			shapeArt((shape ?? "circle") as ShapeName, (color ?? "blue") as Paint),
 			token.replace(/[-_]+/g, " "),
+			scale,
 		)
-	return PictureArt(h, token)
+	return PictureArt(h, token, scale)
 }
 
 /** A math tool (curriculum models.ts): a fraction bar, a number line, a clock. `room` shows an array's empty grid. */
@@ -418,7 +419,7 @@ const PicArt = <M>(h: Html.H<M>, v: Visual) => {
 			? picSvg(h, shapeArt(v.shape as ShapeName), v.shape, scale)
 			: h.span.class("pic-word").children(v.shape)
 	if (v.model) return ModelArt(h, v.model)
-	if (v.token) return TokenArt(h, v.token)
+	if (v.token) return TokenArt(h, v.token, scale)
 	if (v.text) {
 		const bar = barred(v.text)
 		return h.span

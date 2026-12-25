@@ -522,6 +522,12 @@ const oneEach = (v: Visual): ReadonlyArray<Visual> =>
 				.map((text) => ({ ...v, text }))
 		: [v]
 
+/** The same thing in different sizes: one under the other from the same edge, so the longer one shows. */
+export const linedUp = (vs: ReadonlyArray<Visual>): boolean =>
+	vs.length > 1 &&
+	vs.every((v) => v.picture !== undefined && v.picture === vs[0]!.picture) &&
+	new Set(vs.map((v) => v.size ?? 1)).size > 1
+
 /** One screen's body: a picture to look at, or the task to do. */
 function ScreenBody(h: H, screen: Screen, base: TaskBaseProps, key: string): Body {
 	const cues = new Map(base.cues)
@@ -531,6 +537,15 @@ function ScreenBody(h: H, screen: Screen, base: TaskBaseProps, key: string): Bod
 			const vs = (Array.isArray(screen.show) ? screen.show : [screen.show]).flatMap(oneEach)
 			const one = vs.length === 1 && (vs[0]!.text?.length ?? 99) <= 40
 			const many = vs.length > 4 && vs.every((v) => v.picture !== undefined)
+			if (linedUp(vs))
+				return h.div.class("sp-show sp-show-lined").children(
+					vs.map(({ size = 1, ...v }, i) =>
+						h.span
+							.key(String(i))
+							.style({ width: `${Math.max(0.3, Math.min(1, size)) * 100}%` })
+							.children(Pic(h, v)),
+					),
+				)
 			return h.div
 				.class("sp-show", many && "sp-show-many", one && "sp-show-one")
 				.children(vs.map((v, i) => h.span.key(String(i)).children(Pic(h, v))))

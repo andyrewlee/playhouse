@@ -640,6 +640,11 @@ export const MORE_PICTURES_C = {
 		P("M46 20 L46 60 L18 60 Z", "red"),
 		P("M10 64 L90 64 L76 84 L24 84 Z", "brown"),
 	],
+	/** Laid flat from side to side, to compare how long two are. */
+	"long-scarf": [
+		P("M4 40 L96 40 L96 60 L4 60 Z", "red"),
+		P("M18 40 L28 40 L28 60 L18 60 Z M72 40 L82 40 L82 60 L72 60 Z", "yellow", 2),
+	],
 	scarf: [
 		P("M60 46 L72 46 L76 86 L62 86 Z", "red"),
 		P("M20 30 Q50 44 80 30 L82 42 Q50 58 18 42 Z", "red"),
@@ -1344,6 +1349,7 @@ export const MORE_WORDS_C: Record<
 	run: { word: "run", syllables: 1 },
 	sad: { word: "sad", syllables: 1 },
 	sailboat: { word: "sailboat", syllables: 2 },
+	"long-scarf": { word: "scarf", syllables: 1 },
 	scarf: { word: "scarf", syllables: 1 },
 	school: { word: "school", syllables: 1 },
 	scissors: { word: "scissors", syllables: 2 },
