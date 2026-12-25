@@ -65,7 +65,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 8,
     "parentIntro": "Read Found Money together before this game, and keep it nearby.",
     "screens": [
       {
@@ -167,6 +167,21 @@
         "hints": [
           "Who bounces a ball in that hall?",
           "What did Ana say about the ball when they were deciding?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Read the page from Jane Eyre. Mrs. Reed asks, \"What more have you to say?\" in the tone she would use to a grown-up opponent. What does this moment show?",
+        "options": [
+          {"text": "Mrs. Reed is sorry and wants to hear Jane's side at last."},
+          {"text": "Jane has some power over her for the first time."},
+          {"text": "Mrs. Reed has not been listening to what Jane said."},
+          {"text": "Jane has said all that she wanted to say to her aunt."}
+        ],
+        "answer": 1,
+        "hints": [
+          "How did Mrs. Reed speak to Jane before this? What is different now?",
+          "Would you use that tone to somebody whose words didn't matter?"
         ]
       },
       {

@@ -66,7 +66,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 8,
     "parentIntro": "Read Daedalus and Icarus and Ninety-Two together before this game. Keep them nearby, so your child can look back.",
     "screens": [
       {
@@ -171,6 +171,21 @@
           "Which moment happens in the car after the doctor?"
         ],
         "praise": "Right. The theme grows from a warning, to a mistake, to a choice."
+      },
+      {
+        "type": "choose",
+        "say": "Read the page from Frankenstein. In the myth, Prometheus makes people and then helps them. What is the most important thing that Mary Shelley changed?",
+        "options": [
+          {"text": "The maker works alone at one in the morning by the light of a candle."},
+          {"text": "The maker is a student and not a god."},
+          {"text": "The maker is horrified by what he made and leaves it."},
+          {"text": "The maker works for nearly two years."}
+        ],
+        "answer": 2,
+        "hints": [
+          "What does Frankenstein do as soon as the creature opens its eye?",
+          "Which change alters what the story means, and not only where it happens?"
+        ]
       },
       {
         "type": "done",

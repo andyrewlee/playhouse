@@ -87,6 +87,32 @@ Three days later, there was a new note on the laundry room bulletin board, betwe
 
 *TO WHOEVER RETURNED MY ENVELOPE: THANK YOU. YOU MAY BOUNCE THE BALL IN THE HALL. NOT AFTER 9.*
 
+### The real thing: from *Jane Eyre*, by Charlotte Brontë (1847)
+
+*Jane is ten. She is an orphan, and she lives with her aunt, Mrs. Reed, who has just told a visitor that Jane is a liar. Mrs. Reed has ordered her out of the room. Jane goes to the door, and then she comes back. Three dots mark a place where the original has a dash, or where a few words are left out.*
+
+*Words to know: to be trodden on is to be stepped on; retaliation is hitting back; an antagonist is an enemy or opponent; an antipathy is a strong dislike; to affirm is to say firmly that something is true; to exult is to feel joy at winning; a bond here is something that ties a person up.*
+
+*Speak* I must: I had been trodden on severely, and *must* turn: but how? What strength had I to dart retaliation at my antagonist? I gathered my energies and launched them in this blunt sentence ...
+
+"I am not deceitful: if I were, I should say I loved *you*; but I declare I do not love you: I dislike you the worst of anybody in the world except John Reed; and this book about the liar, you may give to your girl, Georgiana, for it is she who tells lies, and not I."
+
+Mrs. Reed's hands still lay on her work inactive: her eye of ice continued to dwell freezingly on mine.
+
+"What more have you to say?" she asked, rather in the tone in which a person might address an opponent of adult age than such as is ordinarily used to a child.
+
+That eye of hers, that voice stirred every antipathy I had. Shaking from head to foot, thrilled with ungovernable excitement, I continued ...
+
+"I am glad you are no relation of mine: I will never call you aunt again as long as I live. I will never come to see you when I am grown up; and if any one asks me how I liked you, and how you treated me, I will say the very thought of you makes me sick, and that you treated me with miserable cruelty."
+
+"How dare you affirm that, Jane Eyre?"
+
+"How dare I, Mrs. Reed? How dare I? Because it is the *truth*. You think I have no feelings, and that I can do without one bit of love or kindness; but I cannot live so: and you have no pity."
+
+*...*
+
+Ere I had finished this reply, my soul began to expand, to exult, with the strangest sense of freedom, of triumph, I ever felt. It seemed as if an invisible bond had burst, and that I had struggled out into unhoped-for liberty.
+
 ## Day 1: Teach
 
 ### Step 1. Story problem: the extra change (4 min)
@@ -157,6 +183,12 @@ Reread the story together, this time with your child reading Javi's and Mrs. Pet
 7. The counting reveals that forty dollars is missing, which reveals that Javi secretly kept some. It also reveals Ana is careful like her mother, "her mother counted everything twice" (paragraph 22). It sets in motion the second decision: Ana confronts Javi, and he puts the money back.
 8. Answers vary. A strong answer: the note shows Mrs. Petrova is grateful and has a sense of humor, and that she still has rules ("NOT AFTER 9"). It connects to Ana's line "She yells at us for bouncing the ball in the hall" (paragraph 7): the thing Ana used as an excuse to keep the money becomes the gift she gets for returning it. The "shaky blue capitals" also connect the note to the writing on the envelope, so the reader knows it is really from her.
 
+**The real thing, last:** Your child reads the page from *Jane Eyre* alone, twice: once for what happens, and once for the hard words.
+
+**Say:** "Which line of Mrs. Reed's shows that something has changed between them? What does Jane's answer cost her, and what does it give her?"
+
+**Your child:** Look for "What more have you to say?" in their own words: Mrs. Reed asks it as she would ask a grown-up opponent, so Jane has power for the first time. Jane can never take the words back, but she feels free, "as if an invisible bond had burst". If the long sentences are hard, stop at each semicolon and say that part in plain words.
+
 **In the app:** Play this lesson's game. Your child sorts lines of dialogue by the job they do, picks the line that moves the action forward, finds the moment that forces a decision, puts the chain of cause and effect in order and chooses the strongest evidence for what a line reveals about a character.
 
 ## If your child needs more support
@@ -167,6 +199,7 @@ Reread the story together, this time with your child reading Javi's and Mrs. Pet
 
 ## If your child is ready for more
 
+- Your child reads chapter 4 of *Jane Eyre*, free at [Project Gutenberg](https://www.gutenberg.org/ebooks/1260), and finds the line that changes what will happen to Jane next. Adults are cruel to a child in it, so read it first.
 - Your child rewrites paragraph 13 so Javi tells the truth, writes the next three paragraphs and explains how one changed line changes the plot.
 - Your child writes the scene from Javi's side using only his dialogue and actions, no thoughts, to reveal what he feels.
 
