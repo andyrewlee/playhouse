@@ -97,7 +97,7 @@ Your child writes on the worksheet. The sources stay on the table; items 6 to 8 
 2. Ifeoma's poster for the library's history night says only "The Erie Canal was important." Turn it into a precise claim.
 3. Write one sentence that acknowledges the opposing claim and one that distinguishes your claim from it.
 4. The freight cost fell from about $100 to about $10 a ton. By what percent did it fall? Write a sentence that uses this fact as evidence and says where the data comes from.
-5. Your friend's argument gives these reasons in this order: (a) trade through New York City's port boomed; (b) shipping got cheap; (c) towns along the route grew. Put them in a more logical order and explain why.
+5. A draft argument gives these reasons in this order: (a) trade through New York City's port boomed; (b) shipping got cheap; (c) towns along the route grew. Put them in a more logical order and explain why.
 6. Which evidence is relevant to the claim "Railroads were better than canals for moving freight by the 1850s"? (a) Railroads could run in winter, when canals froze. (b) The Erie Canal opened in 1825. (c) Railroads could be built over hills where canals needed many locks.
 7. Tomasz's essay says: "The Erie Canal was worth it because my teacher says so." What is wrong with this support, and how could Tomasz fix it?
 8. Your town council votes next month on spending $1.2 million to turn the closed 1910 train station into a museum. Plan an argument for the public comment night. Write a claim, an opposing claim, two reasons in a logical order and the kind of evidence you would need for each, and where you could find it.

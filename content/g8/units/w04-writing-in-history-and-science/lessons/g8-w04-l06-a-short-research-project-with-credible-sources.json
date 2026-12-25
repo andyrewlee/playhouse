@@ -5,18 +5,16 @@
   "strand": "literacy",
   "domain": "Writing",
   "standards": ["WHST.6-8.7", "WHST.6-8.8"],
-  "objective": "Your child conducts a short research project to answer a history and science question, how families kept food cold before electric refrigerators, and then a question of their own, drawing on several sources and generating additional related, focused questions that open several avenues of exploration. They gather relevant information from print and digital sources with effective search terms, assess each source's credibility and accuracy, quote or paraphrase the data and conclusions of others without plagiarism, and cite every source in MLA format.",
-  "objectiveChild": "I can answer a research question from several sources, judge which sources to trust, quote and paraphrase with citations, and grow new focused questions to explore next.",
+  "objective": "Your child conducts a short research project to answer a question whose credible sources seem to disagree, when American families stopped using the icebox, and then a question of their own, drawing on several sources and generating additional related, focused questions that open several avenues of exploration. They gather relevant information from print and digital sources with effective search terms, assess what each source can and can't be trusted about, quote or paraphrase the data and conclusions of others without plagiarism, and cite every source in MLA format.",
+  "objectiveChild": "I can explain why good sources disagree, write one answer that fits them all, give credit for every fact and idea, and grow new focused questions to explore next.",
   "durationMin": 40,
   "sessions": 2,
   "materials": [
-    "The four sources about keeping food cold in this lesson, copied or printed",
-    "12 index cards for note cards",
-    "12 index cards for the source game",
+    "The practice page, with the four sources about iceboxes and refrigerators",
+    "20 coins of one kind, or 20 dried beans",
     "A sheet of paper for a source chart",
-    "A card with the MLA pattern for a web page and a book",
-    "A sheet of paper for a question tree",
-    "Markers",
+    "A blank index card",
+    "Lined paper",
     "A pencil",
     "A timer",
     "A computer or tablet for searches you do together, or a library visit"
@@ -24,10 +22,10 @@
   "vocabulary": [
     {"word": "research question", "meaning": "A question small enough to answer from a few good sources."},
     {"word": "search terms", "meaning": "The words you type into a search engine or library catalog; names of real things and dates get precise results."},
-    {"word": "credibility", "meaning": "How much you can trust a source, based on who made it, what they know, when and why."},
-    {"word": "accuracy", "meaning": "Whether a source's facts are right, which you check by comparing it with other trusted sources."},
+    {"word": "credibility", "meaning": "How much you can trust a source, and about what, based on who made it, when, why and how they know."},
+    {"word": "firsthand account", "meaning": "A report from somebody who was there."},
+    {"word": "census", "meaning": "A count of all the people and homes in a country."},
     {"word": "paraphrase", "meaning": "Someone else's idea in your own words and your own sentence shape, with credit."},
-    {"word": "plagiarism", "meaning": "Using someone else's words, data or ideas without giving them credit."},
     {"word": "citation", "meaning": "The credit for a source: the author's name in the text, and a full entry in the Works Cited list."},
     {"word": "icebox", "meaning": "A wooden cabinet lined with metal that kept food cold with a block of ice, used before electric refrigerators."}
   ],
@@ -35,17 +33,17 @@
   "checks": [
     {
       "id": "g8-w04-l06-c1",
-      "prompt": "Say: 'Write a short answer to our research question that uses at least two sources, with a citation for each fact. Then show me your question tree: three branches, a focused question on each, and the one you would research next.'",
-      "lookFor": "An answer that combines facts from at least two credible sources (cutting ice in winter, icehouses packed with sawdust, the iceman and the icebox, refrigerators common by the 1930s and 1940s), each credited; and at least three branches (such as science, technology, people, places), each with a related question small enough for a few sources, and a next avenue chosen with a reason.",
-      "ifNotYet": "Write one sentence from Source A and one from Source B together, each with its author's name. For the tree, offer the branch names and ask 'What would you wonder about here, after what you learned?'",
+      "prompt": "Say: 'When did American families stop using the icebox? Write a short answer that fits at least three of our sources, with a citation for each fact. Then draw a question tree: three branches, a focused question on each, and the one you would research next.'",
+      "lookFor": "An answer that joins the sources and doesn't pick a winner (the last ice company in Lakeview closed in 1938, about 27 percent of homes in the country still used ice in 1940, about 15 percent of farm homes had a mechanical refrigerator, and some farms never had an icebox), each fact credited; and at least three branches (such as farms, cities, science, people), each with a related question small enough for a few sources, and a next avenue chosen with a reason.",
+      "ifNotYet": "Write one sentence about Lakeview and one about farms, each with its author's name, and join them with 'but'. For the tree, point to the last column of the source chart: each thing a source can't tell is a question.",
       "standards": ["WHST.6-8.7"],
       "milestone": "Conducts a short research project to answer a question, drawing on several sources and generating additional related, focused questions."
     },
     {
       "id": "g8-w04-l06-c2",
-      "prompt": "Say: 'Give me a precise search for this question. Rank the four sources by credibility with a reason for each, and show me one claim that is not accurate and which sources prove it. Then write one quotation, one paraphrased conclusion and the Works Cited list.'",
-      "lookFor": "Precise search terms (such as icebox ice harvesting 1800s); A and B ranked above C and D with reasons; Source C's 'only kings had it' or 'before 1950, nobody' shown wrong by A and B; a quotation in quotation marks with the author's name; a paraphrased conclusion in new words and shape, credited; and two MLA entries in alphabetical order: Calloway, Ruth. \"Harvesting Winter.\" Lakeview Historical Society Museum, 2023. Ortiz, Daniel. Cold Comfort: Food and Ice Before Refrigerators. Brightwater Press, 2018.",
-      "ifNotYet": "Judge one source at a time with two questions: 'Who made it?' and 'Does it match Source A?' For the paraphrase, turn the source over, say the idea aloud, then write it. Fill the MLA card one blank at a time.",
+      "prompt": "Say: 'Give me a precise search for how farm families kept food cold. Tell me what each of the four sources can be trusted about, and show me the sentence that goes too far and the number that proves it. Then write one paraphrased conclusion and the Works Cited list for Sources A, B and C.'",
+      "lookFor": "Precise search terms (such as springhouse milk farm 1930s); a reason to trust each source and a limit for each (one city, one year, no exact numbers, one family); 'by 1940 nobody needed the iceman' shown to go too far by the 27.1 percent of homes that used ice; a paraphrased conclusion in new words and shape, credited; and three MLA entries in alphabetical order: Calloway, Ruth. \"The Last Iceman.\" Lakeview Historical Society Museum, 2023. Ortiz, Daniel. Cold Comfort: Food and Ice Before Refrigerators. Brightwater Press, 2018. U.S. Bureau of the Census. Housing: General Characteristics. Government Printing Office, 1943.",
+      "ifNotYet": "Take one source at a time with two questions: 'Who could it see?' and 'Who couldn't it see?' For the paraphrase, turn the source over, say the idea aloud, then write it. Use the pattern card on the practice page for the entries, one blank at a time.",
       "standards": ["WHST.6-8.8"],
       "milestone": "Gathers information with effective search terms, assesses credibility and accuracy, quotes or paraphrases data and conclusions without plagiarism, and cites in a standard format."
     }
@@ -55,89 +53,162 @@
     "worksheets": [
       {
         "title": "A short research project with credible sources",
-        "instructions_parent": "Keep the four sources on the table. Your child writes each answer on the page. Items 1 to 7 are one sitting. Item 8 is your child's own project: give it two or three more days, and sit beside them for any online search, or go to the library together.",
+        "instructions_parent": "Items 1 to 7 use the four sources and are one sitting. Item 8 is your child's own project: give it two or three more days, and sit beside them for any online search, or go to the library together.",
         "items": [
-          {"type": "problem", "text": "Put these searches in order from least to most precise:\n(a) icehouse sawdust insulation\n(b) ice\n(c) how ice was stored long ago", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Give two reasons Source B is credible and one question you would still ask about it.", "answer": "lines", "lines": 3},
-          {"type": "problem", "text": "Source C says \"only kings had\" ice. Which sources show this is inaccurate, and how?", "answer": "lines", "lines": 3},
-          {"type": "problem", "text": "Which is data and which is a conclusion?\n(a) ______________ \"In 1833 one of his ships carried ice all the way to Calcutta.\"\n(b) ______________ \"Cold storage changed the American diet long before electricity reached the kitchen.\"", "answer": "none"},
-          {"type": "problem", "text": "Marisol copied this sentence from Source B into a report with no quotation marks and no credit: \"Sawdust worked so well because it traps air, and still air is a poor conductor of heat.\" Fix it.", "answer": "lines", "lines": 3},
-          {"type": "problem", "text": "Write the MLA entry for a book called Ice on the River by Grace Kim, published by Northfield Press in 2020.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Yusuf's great-grandmother grew up on a farm with a root cellar. Add two related, focused questions to Yusuf's research question: \"How did people preserve food before canning was invented?\"", "answer": "lines", "lines": 3},
-          {"type": "problem", "text": "Start your own short research project. Write your question, three sets of search terms, at least three sources in a source chart, two note cards with citations, a Works Cited list, and a question tree with at least three branches.", "answer": "lines", "lines": 6, "visual": [{"kind": "card", "title": "MLA Works Cited pattern", "text": "Web page: Last name, First name. \"Title of Page.\" Website, Year.\nBook: Last name, First name. Title of Book. Publisher, Year.\nIn the text: (Last name) after the borrowed fact or idea."}, {"kind": "table", "rows": [["Source", "Who made it?", "When?", "Why?", "Facts match?", "Trust 1 to 5"], ["", "", "", "", "", ""], ["", "", "", "", "", ""], ["", "", "", "", "", ""]], "size": 15, "min_cell": 1.0}]}
+          {"type": "passage"},
+          {"type": "problem", "text": "The search \"icebox history\" brings up only pages about cities. Write two better searches for how farm families kept milk cold in the 1930s.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Source A says that \"by 1940 nobody needed the iceman any more.\" Which number in Source B shows that this goes too far? Change the sentence so that it's true.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Out of 20 farm homes in 1940, about how many had a mechanical refrigerator? Does Lena Hart's memory fit with that? Explain.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "The census counted a home with a box on the window ledge as \"none\". Why does that matter to someone who uses the number 27.4 percent?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Marisol wrote this in a report: \"Sawdust did its job so well because it traps air, and still air is a bad conductor of heat.\" Compare it with Source C. Name two things that are wrong, and fix it.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Write a Works Cited list for Sources A, B and C, in alphabetical order.", "answer": "lines", "lines": 5, "visual": [{"kind": "card", "title": "MLA Works Cited pattern", "text": "Web page: Last name, First name. \"Title of Page.\" Website, Year.\nBook: Last name, First name. Title of Book. Publisher, Year.\nA report by an office: Name of the Office. Title of Report. Publisher, Year.\nIn the text: (Last name) or (Name of the Office) after the borrowed fact or idea.\nTitles of books, reports and websites are underlined by hand, or in italics when typed."}]},
+          {"type": "problem", "text": "Yusuf found two honest sources about one city. City records say that the last streetcar horse retired in 1897. A photograph from 1945 shows a horse pulling a milk wagon down Main Street. How can both be right? Write the question Yusuf should look into next.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Start your own short research project on a history or science question. Write your question, three sets of search terms, a source chart with at least three sources, two note cards with citations, a Works Cited list, and a question tree with at least three branches. Try to find two good sources that don't quite agree, and explain why.", "answer": "lines", "lines": 6, "visual": [{"kind": "table", "rows": [["Source", "Who and when?", "About where?", "How do they know?", "What can't it tell?", "Trust 1 to 5"], ["", "", "", "", "", ""], ["", "", "", "", "", ""], ["", "", "", "", "", ""]], "size": 15, "min_cell": 1.0}]}
         ]
       }
     ]
   },
   "interactive": {
     "screenMin": 8,
-    "parentIntro": "Read the four sources about keeping food cold together before this game. Your child picks the most precise search, sorts details into reasons to trust and warning signs, catches an inaccurate claim, picks a true paraphrase with credit, picks a correct MLA entry and picks a focused follow-up question.",
+    "parentIntro": "Read the four sources about iceboxes and refrigerators together before this game. Keep them nearby, so your child can look back. Your child turns a census number into kitchens, chooses which source to ask, finds a sentence that goes too far, picks an answer that fits every source, picks a true paraphrase, puts a citation in order and picks a new focused question.",
     "screens": [
       {
         "type": "show",
-        "say": "Research means searching well, judging every source, giving credit for words, data and ideas, and ending with new questions worth exploring.",
-        "show": {"text": "Search. Judge. Credit. Answer. Ask again."}
+        "say": "Good sources can disagree. Ask what each one could see, then write an answer that fits them all.",
+        "show": {
+          "text": "Who? When? Where? How do they know?"
+        }
       },
       {
         "type": "choose",
-        "say": "You want to know how icehouses kept ice frozen all summer. Which search is most precise?",
+        "say": "In 1940, 27.1 percent of American homes used ice. Out of 20 kitchens, about how many is that?",
         "options": [
-          {"text": "how did people keep ice cold a long time ago"},
-          {"text": "icehouse sawdust insulation 1800s"},
-          {"text": "history of refrigerators"},
-          {"text": "best way to keep ice from melting"}
+          {
+            "text": "2"
+          },
+          {
+            "text": "5"
+          },
+          {
+            "text": "7"
+          },
+          {
+            "text": "14"
+          }
         ],
         "answer": 1,
         "hints": [
-          "Which one uses the names of real things, and a time?",
-          "Which ones would bring up coolers for sale, or kitchens?"
+          "About how many homes in every 100 is it? How many groups of 20 are there in 100?",
+          "A quarter of 20 is a good place to start. Is 27.1 percent near a quarter?"
         ]
       },
       {
         "type": "sort",
-        "say": "What does each detail tell you about a source?",
+        "say": "Which source would you ask first?",
         "bins": [
-          {"text": "Reason to trust it"},
-          {"text": "Reason to doubt it"},
-          {"text": "Doesn't settle it"}
+          {
+            "text": "The museum page"
+          },
+          {
+            "text": "The census table"
+          },
+          {
+            "text": "The interview"
+          }
         ],
         "items": [
-          {"text": "Its dates match a historian's book.", "bin": 0},
-          {"text": "A named museum curator wrote it.", "bin": 0},
-          {"text": "It has a lot of numbers in it.", "bin": 2},
-          {"text": "It repeats what somebody's great grandpa said.", "bin": 1},
-          {"text": "It ends with \"Order now and save 30 percent!\"", "bin": 1},
-          {"text": "It has no author and no date.", "bin": 1},
-          {"text": "It was the first search result.", "bin": 2}
+          {
+            "text": "When did Lakeview's last ice company close?",
+            "bin": 0
+          },
+          {
+            "text": "What was it like to fetch milk with no icebox?",
+            "bin": 2
+          },
+          {
+            "text": "Did more city homes than farm homes have refrigerators?",
+            "bin": 1
+          },
+          {
+            "text": "What share of all homes still used ice in 1940?",
+            "bin": 1
+          },
+          {
+            "text": "How many ice customers did one city have in 1925?",
+            "bin": 0
+          },
+          {
+            "text": "How did one family feel about town people?",
+            "bin": 2
+          }
         ],
         "hints": [
-          "Does it tell you who made it, how they know or why they made it?",
-          "Could a cooler ad have this, too? Could a museum page?"
+          "Is the question about one city, one family or the whole country?",
+          "Does it ask for a share of many homes, for a company's records or for a memory?"
         ]
       },
       {
         "type": "choose",
-        "say": "Source C says, \"Before 1950, NOBODY could keep food cold!\" Which evidence shows best that this is wrong?",
+        "say": "The curator wrote, \"By 1940 nobody needed the iceman any more.\" Which evidence shows best that this goes too far?",
         "options": [
-          {"text": "Source C wants to sell coolers, so it has a reason to exaggerate."},
-          {"text": "Source A says that icemen brought ice to families in the 1800s."},
-          {"text": "Source D says that the iceman was the richest person in town."},
-          {"text": "Source B says that ice cut from polluted rivers could carry germs."}
+          {
+            "text": "The curator never met Lena Hart, who grew up outside the city."
+          },
+          {
+            "text": "The museum has the account books of only three ice companies."
+          },
+          {
+            "text": "The census found that about 27 percent of homes used ice in 1940."
+          },
+          {
+            "text": "The historian says that refrigerators became common in the 1930s and 1940s."
+          }
+        ],
+        "answer": 2,
+        "hints": [
+          "Which one shows people who did still need an iceman in that very year?",
+          "Which ones are true, but fit with what the curator wrote?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "When did families stop using the icebox? Which answer fits all four sources?",
+        "options": [
+          {
+            "text": "It ended in 1938, when the last ice company closed its doors."
+          },
+          {
+            "text": "There is no single date, because it depended on where they lived."
+          },
+          {
+            "text": "It ended in 1947, when the power line reached the farms."
+          },
+          {
+            "text": "Nobody can know, because the sources don't agree."
+          }
         ],
         "answer": 1,
         "hints": [
-          "Which ones give a reason for doubt, but no proof?",
-          "Which source can you trust, and what does it say ordinary families had?"
+          "Which ones take one source's date and use it for the whole country?",
+          "Does disagreeing mean that nobody knows? What was different about the places?"
         ]
       },
       {
         "type": "choose",
-        "say": "Source B says, \"Sawdust worked so well because it traps air, and still air is a poor conductor of heat.\" Which sentence is honest and well paraphrased?",
+        "say": "The historian wrote, \"Sawdust worked so well because it traps air, and still air is a poor conductor of heat.\" Which sentence is honest and well paraphrased?",
         "options": [
-          {"text": "Sawdust worked so well because it holds air, and still air is a bad conductor of heat (Ortiz)."},
-          {"text": "Heat moves slowly through still air, so the air caught in sawdust protected the ice."},
-          {"text": "Heat moves slowly through still air, so the air caught in sawdust protected the ice (Ortiz)."},
-          {"text": "Sawdust kept ice frozen because it is naturally a very cold material (Ortiz)."}
+          {
+            "text": "Sawdust worked so well because it holds air, and still air is a bad conductor of heat (Ortiz)."
+          },
+          {
+            "text": "Heat moves slowly through still air, so the air caught in sawdust protected the ice."
+          },
+          {
+            "text": "Heat moves slowly through still air, so the air caught in sawdust protected the ice (Ortiz)."
+          },
+          {
+            "text": "Sawdust kept ice frozen because it is naturally a very cold material (Ortiz)."
+          }
         ],
         "answer": 2,
         "hints": [
@@ -149,11 +220,21 @@
         "type": "order",
         "say": "Put the parts of the Works Cited entry for the museum's web page in MLA order.",
         "items": [
-          {"text": "Calloway,"},
-          {"text": "Ruth."},
-          {"text": "\"Harvesting Winter.\""},
-          {"text": "Lakeview Historical Society Museum,"},
-          {"text": "2023."}
+          {
+            "text": "Calloway,"
+          },
+          {
+            "text": "Ruth."
+          },
+          {
+            "text": "\"The Last Iceman.\""
+          },
+          {
+            "text": "Lakeview Historical Society Museum,"
+          },
+          {
+            "text": "2023."
+          }
         ],
         "hints": [
           "The list is in alphabetical order by author. What must come first?",
@@ -162,23 +243,31 @@
       },
       {
         "type": "choose",
-        "say": "You have finished the report on ice. Which question is related, focused and new?",
+        "say": "Which question do these four sources leave open, and is small enough for a short project?",
         "options": [
-          {"text": "How did families keep food cold before electric refrigerators?"},
-          {"text": "How has food changed all over the world since ancient times?"},
-          {"text": "Was the iceman's job a good one or a bad one?"},
-          {"text": "How did Tudor keep ice from melting on the way to India?"}
+          {
+            "text": "How did people keep food from spoiling in every country in the past?"
+          },
+          {
+            "text": "What share of farm homes had a mechanical refrigerator in 1940?"
+          },
+          {
+            "text": "Was life better with an icebox or with a refrigerator?"
+          },
+          {
+            "text": "When did power lines reach most American farms?"
+          }
         ],
         "answer": 3,
         "hints": [
-          "Which one have you already answered? Which one would fill a shelf of books?",
+          "Which one has a source already answered? Which one would fill a shelf of books?",
           "Which one could a few sources answer with facts, not only opinions?"
         ]
       },
       {
         "type": "done",
-        "say": "You researched like a historian and a scientist: precise searches, trusted sources, credit for every idea and new questions to chase!",
-        "offscreen": "Pick one question from your question tree. With a grown-up, find one book or website that might answer it, and write down who made it."
+        "say": "Four honest sources, one answer that fits them all!",
+        "offscreen": "Ask two people at home about the same day. If their stories differ, find out what each one could see."
       }
     ]
   }

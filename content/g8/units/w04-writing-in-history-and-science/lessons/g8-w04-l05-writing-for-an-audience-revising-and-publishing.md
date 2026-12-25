@@ -14,7 +14,7 @@ About 10 minutes.
 
 - Copy or print the background and the three drafts below. The practice page under Printables has the background.
 - A globe or a ball and a flashlight, to show the Sun lighting one side of the Earth.
-- A computer, laptop or tablet with a writing program that can make a table. It doesn't need to be online. Learn where Insert table, headings and Save as PDF are. (5 min, once)
+- A computer, laptop or tablet with a writing program that can make a table. It doesn't need to be online. Find Insert table, headings and Save as PDF together; your child may well be the one who shows you. No computer? Do Step 5 on another day at a library, or on a phone.
 - Write a feedback card with three questions: Who is this for, and how can I tell? What does the reader need that isn't here yet? What could be cut or moved?
 - Lined paper, a pencil, a red pen.
 
@@ -101,7 +101,7 @@ Your child works on the worksheet, with the background and their typed piece nea
 3. A friend read Haruto's science fair panel on time zones and wrote: "A judge won't know why 15 degrees matters." Write one sentence you could add to fix it.
 4. The Earth turns 1 degree every 4 minutes. Philadelphia is about 2 degrees east of Washington, D.C. About what time was it in Philadelphia when it was noon in Washington? Explain in one sentence.
 5. Which is the better way to show the four time zones and one city in each: a paragraph, a table or a map? Explain your choice.
-6. Your homeschool group is making signs about why we have leap years (the Earth takes about 365 and a quarter days to go around the Sun). Write one sentence for a museum label for adults and one for a 7-year-old.
+6. Suppose a homeschool group is making signs about why we have leap years (the Earth takes about 365 and a quarter days to go around the Sun). Write one sentence for a museum label for adults and one for a 7-year-old.
 7. Ingrid's first draft for the history fair, on the Pony Express, is a list of 12 facts with no order. A friend says "I couldn't tell what your main point was." Name two ways to revise it, including one new approach.
 8. Choose a reader (a younger cousin, a grandparent or a museum visitor) and write a short explanation of why your area is in the time zone it is in. Then type it on a computer with a grown-up, with a heading and a table or a picture, and print it or save it.
 

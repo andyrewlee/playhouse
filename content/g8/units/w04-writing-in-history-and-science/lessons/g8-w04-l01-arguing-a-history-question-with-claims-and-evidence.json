@@ -60,7 +60,7 @@
           {"type": "problem", "text": "Ifeoma's poster for the library's history night says only \"The Erie Canal was important.\" Turn it into a precise claim.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Write one sentence that acknowledges the opposing claim and one that distinguishes your claim from it.", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "The freight cost fell from about $100 to about $10 a ton. By what percent did it fall? Write a sentence that uses this fact as evidence and says where the data comes from.", "answer": "lines", "lines": 3, "work": 0.5},
-          {"type": "problem", "text": "Your friend's argument gives these reasons in this order: (a) trade through New York City's port boomed; (b) shipping got cheap; (c) towns along the route grew. Put them in a more logical order and explain why.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "A draft argument gives these reasons in this order: (a) trade through New York City's port boomed; (b) shipping got cheap; (c) towns along the route grew. Put them in a more logical order and explain why.", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "Which evidence is relevant to the claim \"Railroads were better than canals for moving freight by the 1850s\"?\n(a) Railroads could run in winter, when canals froze.\n(b) The Erie Canal opened in 1825.\n(c) Railroads could be built over hills where canals needed many locks.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Tomasz's essay says: \"The Erie Canal was worth it because my teacher says so.\" What is wrong with this support, and how could Tomasz fix it?", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "Your town council votes next month on spending $1.2 million to turn the closed 1910 train station into a museum. Plan an argument for the public comment night. Write a claim, an opposing claim, two reasons in a logical order, the evidence you would need for each, and where you could find it.", "answer": "lines", "lines": 8}
@@ -163,7 +163,7 @@
         "options": [
           {"text": "Source C can't be trusted, because it disagrees with Source A."},
           {"text": "Source C is about other canals, and it says that New York's was a success."},
-          {"text": "Your friend is right, because one failure proves that all canals fail."},
+          {"text": "The friend is right, because one failure proves that all canals fail."},
           {"text": "Other states' canals did not really lose any money."}
         ],
         "answer": 1,
