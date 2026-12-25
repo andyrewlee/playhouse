@@ -148,6 +148,9 @@ FORMULA = re.compile(r"\b(?:H2O2|H2O|CO2|O2|H2|N2|NH3|CH4|NaHCO3|C12H22O11|C6H12
 TERM = r"[\d)\u25a1_]|(?<![A-Za-z'])[A-Za-z]"
 
 
+SLANT = 0.2                                              # how far slanted words lean
+
+
 def tidy(text):
     """Text as it should be set: a true minus sign, small figures in formulas, and a number kept on one line
     with its fraction or its unit, and a pair of coordinates with itself."""
@@ -163,19 +166,22 @@ def tidy(text):
 
 
 def tokens(text):
-    """Text -> [(kind, value, bold)]: kind is 'word', 'blank' (a write-in line) or 'space'.
-    **bold** is kept; single * or _ emphasis marks are dropped."""
+    """Text -> [(kind, value, style)]: kind is 'word', 'blank' (a write-in line) or 'space'; style is 1 for **bold**,
+    2 for *slanted* and 3 for both. Only a passage prints the slant; everywhere else it stays upright."""
     text = tidy(s(text).replace("—", ", "))
     out = []
-    bold = False
+    bold = 0
     for part in re.split(r"(\*\*)", text):
         if part == "**":
-            bold = not bold
+            bold ^= 1
             continue
-        part = re.sub(r"(?<![\w*])\*(?!\s)([^*]+?)\*(?!\w)", r"\1", part)
-        for m in re.finditer(r"_{3,}|\s+|[^\s_]+(?:_(?!__)[^\s_]*)*|_{1,2}", part):
+        part = re.sub(r"(?<![\w*])\*(?!\s)([^*]+?)\*(?!\w)", "\x01\\1\x02", part)
+        bold &= 1
+        for m in re.finditer(r"[\x01\x02]|_{3,}|\s+|[^\s_\x01\x02]+(?:_(?!__)[^\s_\x01\x02]*)*|_{1,2}", part):
             t = m.group(0)
-            if t.isspace():
+            if t in "\x01\x02":
+                bold = bold | 2 if t == "\x01" else bold & 1
+            elif t.isspace():
                 out.append(("space", " ", bold))
             elif BLANK_RE.fullmatch(t):
                 out.append(("blank", min(200, 24 * len(t)), bold))
@@ -190,7 +196,7 @@ def tok_w(t, size, fam="Sans"):
         return val * size / 14
     if kind == "indent":
         return val
-    return pdfmetrics.stringWidth(val, f"{fam}-Bold" if bold else fam, size)
+    return pdfmetrics.stringWidth(val, f"{fam}-Bold" if bold & 1 else fam, size)
 
 
 TICKED = re.compile(r"_{3,}\s+(?=\([a-z0-9]\)|[A-Ha-h][.)]|\d{1,2}[.)])")
@@ -245,9 +251,17 @@ def draw_line(c, line, x, y, size, color=INK, font_family="Sans"):
         kind, val, bold = t
         tw = tok_w(t, size, font_family)
         if kind == "word":
-            c.setFont(f"{font_family}-Bold" if bold else font_family, size)
+            font = f"{font_family}-Bold" if bold & 1 else font_family
+            c.setFont(font, size)
             c.setFillColor(color)
-            c.drawString(x, y, val)
+            if bold & 2 and font_family == "Serif":      # stage directions, titles of books and words from other languages
+                t_ = c.beginText()
+                t_.setFont(font, size)
+                t_.setTextTransform(1, 0, SLANT, 1, x, y)
+                t_.textOut(val)
+                c.drawText(t_)
+            else:
+                c.drawString(x, y, val)
         elif kind == "blank":
             c.setStrokeColor(INK)
             c.setLineWidth(0.9)
@@ -747,11 +761,7 @@ def v_clock(c, v, x, top, w, h, g, color):
         ln = 7 if i % 5 == 0 else 3
         c.setLineWidth(1.2 if i % 5 == 0 else 0.5)
         c.line(cx + (rad - ln) * math.cos(a), cy + (rad - ln) * math.sin(a), cx + rad * math.cos(a), cy + rad * math.sin(a))
-    c.setFont("Sans", rad * 0.22)
     c.setFillColor(INK)
-    for i in range(1, 13):
-        a = math.radians(90 - i * 30)
-        c.drawCentredString(cx + rad * 0.74 * math.cos(a), cy + rad * 0.74 * math.sin(a) - rad * 0.08, str(i))
     if v.get("hour") is not None:
         hh, mm = num(v.get("hour")) % 12, num(v.get("minute"), 0)
         ah = math.radians(90 - (hh + mm / 60) * 30)
@@ -759,7 +769,24 @@ def v_clock(c, v, x, top, w, h, g, color):
         c.setLineWidth(3)
         c.line(cx, cy, cx + rad * 0.5 * math.cos(ah), cy + rad * 0.5 * math.sin(ah))
         c.setLineWidth(1.8)
-        c.line(cx, cy, cx + rad * 0.8 * math.cos(am), cy + rad * 0.8 * math.sin(am))
+        c.line(cx, cy, cx + rad * 0.87 * math.cos(am), cy + rad * 0.87 * math.sin(am))
+    # the numbers go over the hands on a white edge, so a hand that points at one never hides it
+    for i in range(1, 13):
+        a = math.radians(90 - i * 30)
+        nx, ny = cx + rad * 0.74 * math.cos(a), cy + rad * 0.74 * math.sin(a) - rad * 0.08
+        nw = pdfmetrics.stringWidth(str(i), "Sans", rad * 0.22)
+        c.setStrokeColor(colors.white)
+        c.setLineWidth(3)
+        t = c.beginText(nx - nw / 2, ny)
+        t.setFont("Sans", rad * 0.22)
+        t.setTextRenderMode(1)
+        t.textOut(str(i))
+        t.setTextRenderMode(0)
+        c.drawText(t)
+        c.setFont("Sans", rad * 0.22)
+        c.setFillColor(INK)
+        c.drawCentredString(nx, ny, str(i))
+    c.setStrokeColor(INK)
     c.circle(cx, cy, 2.5, stroke=0, fill=1)
 
 
@@ -1514,7 +1541,7 @@ ITEM_FIELDS = {
     "oral": "text big visual",
     "choice": "text choices visual",
     "info": "title text visual",
-    "equation": "text expression expressions box_width work visual",
+    "equation": "text expression expressions work visual",
     "vertical": "text numbers op rows top bottom",
     "match": "text left right visual",
     "passage": "section part numbered title figures",
@@ -1628,6 +1655,17 @@ def answer_spec(it, default):
     return a if a in ("box", "lines", "space", "none", "work") else default
 
 
+def work_space(c, x, top, w, h):
+    c.setStrokeColor(FAINT)
+    c.setLineWidth(0.8)
+    c.setDash(3, 3)
+    c.roundRect(x, top - h, w, h, 5)
+    c.setDash()
+    c.setFont("Sans", 8.5)
+    c.setFillColor(SOFT)
+    c.drawString(x + 6, top - 11, "Work space")
+
+
 def item_parts(it, w, g, code):
     """Measure an item: return (height, draw function)."""
     t = it.get("type")
@@ -1644,7 +1682,8 @@ def item_parts(it, w, g, code):
         tall = any(has_fraction(e) for e in exprs)
         sizes = [eq_size(e, eq, tall) for e in exprs]
         vh = sum(vis_size(z, w, g)[1] + 8 for z in vis)
-        h = th + vh + sum(z[1] + 6 for z in sizes)
+        work = num(it.get("work"), 0) * INCH
+        h = th + vh + sum(z[1] + 6 for z in sizes) + (work + 8 if work else 0)
 
         def d(c, x, top, w_):
             y = top
@@ -1654,6 +1693,8 @@ def item_parts(it, w, g, code):
                 y -= draw_vis(c, z, x, y, w_, g, color) + 8
             for e in exprs:
                 y -= draw_eq(c, e, x, y, eq, tall) + 6
+            if work:
+                work_space(c, x, y - 2, w_, work)
         return h, d
 
     if t == "vertical":
@@ -1803,14 +1844,7 @@ def item_parts(it, w, g, code):
                 y -= draw_vis(c, z, x, y, w_ - (box_w + 14 if ans == "box" and y > top - box_h - 8 else 0), g, color)
             if work:
                 y -= 8
-                c.setStrokeColor(FAINT)
-                c.setLineWidth(0.8)
-                c.setDash(3, 3)
-                c.roundRect(x, y - work, w_, work, 5)
-                c.setDash()
-                c.setFont("Sans", 8.5)
-                c.setFillColor(SOFT)
-                c.drawString(x + 6, y - 11, "Work space")
+                work_space(c, x, y, w_, work)
                 y -= work + 4
             if ans == "lines":
                 writing_lines(c, x, y - (6 if vis and not work else 0), w_, nlines, g)
@@ -1979,9 +2013,14 @@ def passage_blocks(it, md, w, g, code):
                 pno += 1
                 labels[0] = str(pno)
         # a long paragraph can break across pages, but never with one of its lines alone; a line that is all bold
-        # or says who wrote the text stays with what follows it
-        leads = not counts and len(lines) == 1 and k + 1 < len(paras)
+        # or says who wrote the text, or a short setting under a heading, stays with what follows it
+        opens = k > 0 and (paras[k - 1][0] in ("head", "part") or s(paras[k - 1][1]).startswith("**") and s(paras[k - 1][1]).endswith("**"))
+        leads = not counts and len(lines) <= (2 if opens else 1) and k + 1 < len(paras)
         starts = list(range(0, max(1, len(lines) - 1), 2))
+        if not poem and re.match(r"(\u2022|\d+[.)])\s", text):     # and a list breaks between its items, not inside one
+            starts = [0]
+            for ln in text.split("\n")[:-1]:
+                starts.append(starts[-1] + len(wrap(ln, size, w - gut, "Serif")))
         for i, end in zip(starts, starts[1:] + [len(lines)]):
             chunk = lines[i:end]
             last = end == len(lines)

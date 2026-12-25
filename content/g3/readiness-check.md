@@ -178,6 +178,7 @@ These are written for this check, so you don't need any other books except the p
 ### The Corner Garden
 
 *Your child reads this story (items 52 to 58, and it comes up again in items 60 and 64). Chapter 1 is 219 words long and chapter 2 is 242.*
+
 #### Chapter 1: A Lost Cause
 
 The empty lot on the corner of our street was the ugliest place in town. It was full of weeds, broken bottles and an old tire that had been there longer than I had. So when Ms. Reyes from next door said she wanted to turn it into a garden, I laughed.
