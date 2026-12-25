@@ -84,7 +84,7 @@
       {
         "type": "choose",
         "say": "How do you show the title of a whole book when you type it?",
-        "options": [{"text": "quotation marks"}, {"text": "italics"}],
+        "options": [{"text": "quotation marks"}, {"text": "italics"}, {"text": "italics and quotation marks together"}],
         "answer": 1,
         "hints": ["Is a book a long, whole work or a short piece?", "Long, whole works get slanted letters when typed."]
       },
@@ -119,7 +119,7 @@
       {
         "type": "choose",
         "say": "Add -ing to begin. Which spelling is correct?",
-        "options": [{"text": "beginning"}, {"text": "begining"}, {"text": "beginnning"}],
+        "options": [{"text": "beginning"}, {"text": "begining"}, {"text": "beggining"}],
         "answer": 0,
         "hints": ["Begin ends with one vowel and one consonant, and you say the last part strongly: be-GIN.", "When that happens, double the last consonant once before -ing."]
       },

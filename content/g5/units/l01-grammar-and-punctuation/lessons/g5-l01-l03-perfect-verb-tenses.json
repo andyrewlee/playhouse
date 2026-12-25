@@ -120,7 +120,7 @@
       {
         "type": "choose",
         "say": "Which action happened first? When Mom got home, I had cleaned my room.",
-        "options": [{"text": "I cleaned my room."}, {"text": "Mom got home."}],
+        "options": [{"text": "I cleaned my room."}, {"text": "Mom got home."}, {"text": "They happened at the same time."}],
         "answer": 0,
         "hints": ["Which verb uses had?", "Had shows the action that was already finished. Which one is that?"]
       },

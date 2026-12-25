@@ -96,7 +96,7 @@
       {
         "type": "choose",
         "say": "Which one shows that you are talking to Grandma?",
-        "options": [{"text": "Let's eat Grandma!"}, {"text": "Let's eat, Grandma!"}],
+        "options": [{"text": "Let's eat Grandma!"}, {"text": "Let's eat, Grandma!"}, {"text": "Let's, eat Grandma!"}],
         "answer": 1,
         "hints": ["When we talk to someone by name, a comma sets the name off.", "Which sentence has a comma before Grandma?"]
       },

@@ -128,7 +128,7 @@
       {
         "type": "choose",
         "say": "This verb tells a state, not an action. Which one sounds right? This old bike ___ to my cousin.",
-        "options": [{"text": "belongs"}, {"text": "is belonging"}],
+        "options": [{"text": "belongs"}, {"text": "is belonging"}, {"text": "belong"}],
         "answer": 0,
         "hints": ["Is belonging something you do for a while, or something that just is?", "State verbs like know, own and belong usually skip the -ing form."]
       },

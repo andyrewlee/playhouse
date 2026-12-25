@@ -129,7 +129,7 @@
       {
         "type": "choose",
         "say": "Why does an author write a character's words in a dialect?",
-        "options": [{"text": "to show where the character is from and who they are"}, {"text": "because the author made spelling mistakes"}, {"text": "to make the story shorter"}],
+        "options": [{"text": "to show where the character is from and who they are"}, {"text": "because the author does not know the rules of grammar"}, {"text": "to show that the character is not smart"}],
         "answer": 0,
         "hints": ["What did Grandpa's words tell you about him?", "Dialect is a real way people speak. What does it help readers know about a character?"]
       },
