@@ -4,7 +4,7 @@
 
 Do this a few days after lesson 4. It takes about 20 minutes, and it's best over two days: items 1 to 4, then items 5 to 8.
 
-- Have ready: two small toys, a block, a book, the talking spoon, a cup and some beans.
+- Have ready: two small toys, a block, the talking spoon, a cup and some coins.
 - Say each item in your own words if that helps. Your child can answer by talking, showing with the toys or drawing.
 - Count slowly to five before you help. These questions need thinking time.
 - Mark each item on the record sheet: **Got it** (without help), **Almost** (with one hint, or right with no reason) or **Not yet**.
