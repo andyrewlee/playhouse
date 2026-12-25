@@ -56,6 +56,23 @@ Think out loud: "What's going on? No one says it. I think Lucy has noticed that 
 - **Saying what a line says, not what it does.** "He says he's fine." Push once more: "And because he said that...?"
 - **Listing surface changes in a retelling.** "It's set in a school now." That's the costume. Ask about the ending and who gets the blame. That's where the meaning moved.
 
+## What a good answer sounds like
+
+You ask, "What does Lucy's question do in the scene?"
+
+- **Good:** *It gets the keys from Granddad without shaming him. She has seen that he's forgetful, because he pats the same pocket twice with "the keys... in his hand". Asking for practice lets him feel he is helping her.* It says what the line causes, what it shows, and the strongest proof.
+- **Nearly:** *It shows that Lucy is kind.* True. Ask, "How? What would have happened if she'd just said, 'Give me the keys'?"
+- **Not yet:** *She wants to practice driving.* That's what she says. Ask, "Why now?"
+
+**To mark a written analysis**, ask:
+
+1. Is the main idea a sentence someone could disagree with?
+2. Is this the best proof, or only the first they found? Try to explain it another way.
+3. Does it say what a line *does*, and not only what it says?
+4. Does it follow the theme from start to end?
+
+An answer can be well written and still only retell. Cross out every sentence of plot. What's left is the analysis. If there's little left, ask the "What does it do?" question again.
+
 ## Try it yourself
 
 1. Which is a theme: "growing old" or "Growing old can mean learning to accept help"?

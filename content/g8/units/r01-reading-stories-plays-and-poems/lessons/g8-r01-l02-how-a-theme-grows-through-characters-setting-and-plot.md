@@ -78,6 +78,20 @@ Dad let Wes do the talking. When the deal was done, Wes unbuckled Penny's halter
 
 On the drive home, the sky stayed the same hard, empty blue. The pond would keep shrinking. The well would come back slowly, if it came back at all. But that night, when Wes walked out to the horse pen, he didn't fill the trough. He left the gate open and stood there in the dark, holding the halter, and thought about a red heifer with one white sock standing knee-deep in a cold creek eighty miles away, drinking as much as she wanted.
 
+### The real thing: from *O Pioneers!*, by Willa Cather (1913)
+
+*Alexandra Bergson's father died and left her in charge of the family's farm on the Divide, a stretch of high, dry prairie in Nebraska. Lou and Oscar are two of her brothers, and Emil is the youngest. The first part tells what the drought did to everybody. In the second part, Alexandra has been to look at the easier land by the river, and she is driving home. Three dots mark a place where the original has a dash, or where a few words are left out.*
+
+*Words to know: drouth is an old spelling of drought; to encroach is to move in little by little; a plowshare is the blade of a plow; a foreclosure is when a bank takes land because a debt was not paid; to demoralize is to take away hope; habitable means fit to live in; a genius here is the spirit of a place.*
+
+For the first three years after John Bergson's death, the affairs of his family prospered. Then came the hard times that brought every one on the Divide to the brink of despair; three years of drouth and failure, the last struggle of a wild soil against the encroaching plowshare. The first of these fruitless summers the Bergson boys bore courageously. The failure of the corn crop made labor cheap. Lou and Oscar hired two men and put in bigger crops than ever before. They lost everything they spent. The whole country was discouraged. Farmers who were already in debt had to give up their land. A few foreclosures demoralized the county. The settlers sat about on the wooden sidewalks in the little town and told each other that the country was never meant for men to live in; the thing to do was to get back to Iowa, to Illinois, to any place that had been proved habitable. The Bergson boys, certainly, would have been happier with their uncle Otto, in the bakery shop in Chicago. Like most of their neighbors, they were meant to follow in paths already marked out for them, not to break trails in a new country. A steady job, a few holidays, nothing to think about, and they would have been very happy. It was no fault of theirs that they had been dragged into the wilderness when they were little boys. A pioneer should have imagination, should be able to enjoy the idea of things more than the things themselves.
+
+*...*
+
+"There's nothing in it for us down there, Emil. There are a few fine farms, but they are owned by the rich men in town, and couldn't be bought. Most of the land is rough and hilly. They can always scrape along down there, but they can never do anything big. Down there they have a little certainty, but up with us there is a big chance. We must have faith in the high land, Emil. I want to hold on harder than ever, and when you're a man you'll thank me." She urged Brigham forward.
+
+When the road began to climb the first long swells of the Divide, Alexandra hummed an old Swedish hymn, and Emil wondered why his sister looked so happy. Her face was so radiant that he felt shy about asking her. For the first time, perhaps, since that land emerged from the waters of geologic ages, a human face was set toward it with love and yearning. It seemed beautiful to her, rich and strong and glorious. Her eyes drank in the breadth of it, until her tears blinded her. Then the Genius of the Divide, the great, free spirit which breathes across it, must have bent lower than it ever bent to a human will before. The history of every country begins in the heart of a man or a woman.
+
 ## Day 1: Teach
 
 ### Step 1. Odd one out: topic, theme or summary? (4 min)
@@ -148,6 +162,12 @@ Reread the story together; your child reads Part 2 alone. Then read each task al
 7. For example: "Wes hides the heifer he raised so she won't be sold."
 8. Answers vary. A strong answer states a theme, such as "Sometimes caring for something means letting it go," and traces it: setting, the drought and dry well force the sale; character, Wes moves from "Not Penny" to unbuckling the halter himself and telling Mrs. Tafoya about the left ear; plot, hiding Penny makes her thinner, Dad's words turn him, and the sale gives her water. The ending, Penny "drinking as much as she wanted," shows the theme most clearly.
 
+**The real thing, last:** Your child reads the page from *O Pioneers!* alone, twice: once for what happens, and once for the hard words.
+
+**Say:** "Both families are losing to the same kind of weather. What does Wes learn to do? What does Alexandra decide to do? Can both be right?"
+
+**Your child:** Wes learns to let go, and Alexandra decides "to hold on harder than ever". The setting is alike, but the characters choose differently, so the themes differ. A theme that fits: "It takes imagination to stay with something before it has given anything back." If they say that Alexandra is just stubborn, ask, "What did she go and do before she decided?" She spent days looking at the other land and asking the farmers questions.
+
 **In the app:** Play this lesson's game. Your child tells a topic from a theme, matches parts of the setting, characters and plot to how they build the theme, puts the theme's growth in order and picks the objective summary sentence.
 
 ## If your child needs more support
@@ -158,6 +178,7 @@ Reread the story together; your child reads Part 2 alone. Then read each task al
 
 ## If your child is ready for more
 
+- Your child reads part 1 of *O Pioneers!*, free at [Project Gutenberg](https://www.gutenberg.org/ebooks/24), and finds the first place where Alexandra sees something in the land that her brothers don't.
 - Your child finds a second theme in Dry Year, about Dad or about the ranchers at the sale barn, and builds its three End cards.
 - Your child writes an objective summary of a book they are reading in exactly 50 words, then trades with you to hunt for any opinion that slipped in.
 - Your child reads a whole famous short story in one sitting: *The Gift of the Magi*, by O. Henry (1905), free at [Project Gutenberg](https://www.gutenberg.org/ebooks/7256). The last paragraph nearly says the theme out loud. They put it in their own words and find two places earlier in the story where it was already growing.

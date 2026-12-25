@@ -13,7 +13,7 @@ Grade 8 puts two texts side by side and asks how each is built. A story told in 
 About 15 minutes.
 
 - Read both texts yourself and notice how the poem's last line connects to its first.
-- Print the practice page under Printables. It has both texts, with the notes numbered 1 to 10 and the poem's lines numbered 1 to 18.
+- Print the practice page under Printables. It has both texts and a page from *Dracula*, with the notes numbered 1 to 10 and the poem's lines numbered 1 to 18.
 - Print a second copy of Notes on the Refrigerator and cut the ten notes apart. Have tape or magnets ready at the refrigerator.
 - Print a second copy of Night Shift and cut it into its three stanzas. Have a piece of string or yarn about 3 feet long.
 - Sticky notes in a second color and a large sheet of paper.
@@ -73,6 +73,28 @@ before the bus. Then the note she'll leave me,
 and the note I'll leave her,
 and the empty kitchen, and the door
 that clicks shut at six-fifteen.
+
+### The real thing: from *Dracula*, by Bram Stoker (1897)
+
+*The whole novel is made of letters, diaries and newspaper stories. These lines are from the log of a sailing ship, written by its captain, on the way from the Black Sea to England with a cargo of sand and large boxes of earth. No one aboard knows what is traveling with them. The page is meant to frighten you. Three dots mark a place where the original has a dash, and some of the captain's entries are left out.*
+
+*Words to know: a log is a ship's diary; a mate is an officer under the captain; hands here are sailors; larboard is the left side of a ship; a bunk is a sailor's bed; downcast means sad; a round robin is a letter that everybody signs; stolidly means without showing feeling.*
+
+On 13 July passed Cape Matapan. Crew dissatisfied about something. Seemed scared, but would not speak out.
+
+On 14 July was somewhat anxious about crew. Men all steady fellows, who sailed with me before. Mate could not make out what was wrong; they only told him there was *something*, and crossed themselves. Mate lost temper with one of them that day and struck him. Expected fierce quarrel, but all was quiet.
+
+On 16 July mate reported in the morning that one of crew, Petrofsky, was missing. Could not account for it. Took larboard watch eight bells last night; was relieved by Abramoff, but did not go to bunk. Men more downcast than ever. All said they expected something of the kind, but would not say more than there was *something* aboard. Mate getting very impatient with them; feared some trouble ahead.
+
+*22 July.* Rough weather last three days, and all hands busy with sails ... no time to be frightened. Men seem to have forgotten their dread. Mate cheerful again, and all on good terms. Praised men for work in bad weather. Passed Gibralter and out through Straits. All well.
+
+*24 July.* There seems some doom over this ship. Already a hand short, and entering on the Bay of Biscay with wild weather ahead, and yet last night another man lost ... disappeared. Like the first, he came off his watch and was not seen again. Men all in a panic of fear; sent a round robin, asking to have double watch, as they fear to be alone. Mate angry. Fear there will be some trouble, as either he or the men will do some violence.
+
+*29 July.* Another tragedy. Had single watch to-night, as crew too tired to double. When morning watch came on deck could find no one except steersman. Raised outcry, and all came on deck. Thorough search, but no one found. Are now without second mate, and crew in a panic. Mate and I agreed to go armed henceforth and wait for any sign of cause.
+
+*30 July.* Last night. Rejoiced we are nearing England. Weather fine, all sails set. Retired worn out; slept soundly; awaked by mate telling me that both man of watch and steersman missing. Only self and mate and two hands left to work ship.
+
+*1 August.* Two days of fog, and not a sail sighted. Had hoped when in the English Channel to be able to signal for help or get in somewhere. Not having power to work sails, have to run before wind. Dare not lower, as could not raise them again. We seem to be drifting to some terrible doom. Mate now more demoralised than either of men. His stronger nature seems to have worked inwardly against himself. Men are beyond fear, working stolidly and patiently, with minds made up to worst. They are Russian, he Roumanian.
 
 ## Day 1: Teach
 
@@ -142,6 +164,12 @@ Reread both texts together, switching parts in Text 1. Then read each task aloud
 7. It ends where it began, so the poem is a circle, like the routine of night shifts that repeats every day. The circular structure suggests the pattern won't change soon, which makes the poem feel lonely but also steady.
 8. Answers vary. A strong answer: both texts show a mother and son who love each other but rarely see each other. Text 1 uses two alternating voices, dates and gaps, so the reader pieces the week together, the style is quick and funny, and the ending shows change as Eli takes care of Mom. Text 2 uses one voice, mirrored stanzas and a circular ending, so the style is slow and reflective, and the shape shows a cycle that repeats rather than a change.
 
+**The real thing, last:** This page is frightening, so read it yourself first. Then your child reads the page from *Dracula* alone, twice: once for what happens, and once for the hard words.
+
+**Say:** "How is this built like the notes on the refrigerator? What does the captain not know, and how does the shape of the text let you guess it?"
+
+**Your child:** Both have dated entries and gaps, and the real story happens in the gaps. The notes make you smile, and the log makes you afraid, because as the days go by there are fewer and fewer men. The captain writes on each day without knowing what comes next. A narrator who knew the ending could have told us. If they miss the gaps, ask, "What happened on the night before 30 July? Did the captain see it?" Two more men are gone, and he slept through it.
+
 **In the app:** Play this lesson's game. Your child sorts features into the two structures, works out an event from the gaps between notes, matches the poem's mirrored stanzas, explains the circular ending and chooses what each structure adds to meaning.
 
 ## If your child needs more support
@@ -152,6 +180,7 @@ Reread both texts together, switching parts in Text 1. Then read each task aloud
 
 ## If your child is ready for more
 
+- Your child reads the whole log of the *Demeter* in chapter 7 of *Dracula*, free at [Project Gutenberg](https://www.gutenberg.org/ebooks/345), and marks the day when they first guess what is aboard. It gets darker toward the end, so read it first.
 - Your child rewrites four notes as a regular story with a narrator and explains what the new structure gained and lost.
 - Your child writes a poem about their own week that ends with its first line, then explains what the circle adds.
 

@@ -66,7 +66,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 8,
     "parentIntro": "Read Dry Year together before this game, and keep it nearby.",
     "screens": [
       {
@@ -164,6 +164,21 @@
         "hints": [
           "What forces Wes to choose in this story?",
           "If that were gone, would letting go still be the loving thing to do?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Read the page from O Pioneers! Both stories begin with a drought. Why do they end with different themes?",
+        "options": [
+          {"text": "The drought in Dry Year lasts for many more years."},
+          {"text": "Alexandra has no choice, because nobody will buy her farm."},
+          {"text": "Wes learns to let go, and Alexandra chooses to hold on."},
+          {"text": "Dry Year is about animals, and O Pioneers! is about crops."}
+        ],
+        "answer": 2,
+        "hints": [
+          "What does each of them decide to do about the thing they love?",
+          "The place is alike in both stories. So what must be different?"
         ]
       },
       {

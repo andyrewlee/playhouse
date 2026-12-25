@@ -80,7 +80,7 @@ At his first game back, I brought the clicker. Kai brought something too. He han
 
 ### The real thing: from *Frankenstein; or, The Modern Prometheus*, by Mary Shelley (1818)
 
-*In Greek myth, Prometheus shaped the first people out of clay. He also stole fire from the gods to give to them, and Zeus punished him for it. Mary Shelley put his name in her title. Here Victor Frankenstein, a young student, tells how he finished his secret work. The page is frightening, so read it first yourself. Three dots mark a place where a few words are left out.*
+*In Greek myth, Prometheus shaped the first people out of clay. He also stole fire from the gods to give to them, and Zeus punished him for it. Mary Shelley put his name in her title. Here Victor Frankenstein, a young student, tells how he finished his secret work. The page is meant to frighten you. Three dots mark a place where a few words are left out.*
 
 *Words to know: toils are hard work; to infuse is to put into; convulsive means jerking without control; inanimate means not alive; ardour is burning eagerness; moderation is keeping within limits; an aspect here is the way something looks; to traverse is to walk across.*
 
@@ -158,7 +158,7 @@ Your child reads the myth aloud alone, then reads Ninety-Two silently. Then read
 7. The radar gun measures speed, the thing that tempted Kai. Leaving it in the backpack means he no longer pitches for the numbers; he pitches within limits. It shows the theme that talent needs limits, and that Kai has learned the lesson Dad taught: "Knowing when to stop is the hard part."
 8. Answers vary. A strong answer names something kept (the maker father, the warned son, the warning about a limit, the rise and the fall), two changes (the son survives and learns; the blame is shared by the father, the coach and the scouts; a sister narrates; the "sun" is a radar gun) and explains that the changes shift the theme from a warning about pride to a story about learning limits and the responsibility of the people who give us our gifts.
 
-**The real thing, last:** Your child reads the page from *Frankenstein* alone, twice: once for what happens, and once for the hard words.
+**The real thing, last:** This page is frightening, so read it yourself first. Then your child reads the page from *Frankenstein* alone, twice: once for what happens, and once for the hard words.
 
 **Say:** "What did Mary Shelley keep from Prometheus? What did she change?" Then: "Which words tell you that Frankenstein went past a limit?"
 
