@@ -107,7 +107,7 @@ Grandpa Lee: "My worry is water. We had a dry summer three years ago, and the to
 Your child answers on the printed page, with the media pieces beside them. Items 7 and 8 use the pieces you collected for day 2; item 8 is a family discussion.
 
 1. For each, name the motive (commercial, political or social): (a) a sports drink ad with a famous athlete; (b) a poster from a group trying to save a local wetland; (c) a mailer that says "Re-elect Mayor Chen."
-2. Your neighbor Ravi saw the ad and is ready to vote yes. The ad says the building "will be powered by 100 percent renewable energy." Write two questions Ravi should ask to check that claim.
+2. Suppose a neighbor, Ravi, saw the ad and is ready to vote yes. The ad says the building "will be powered by 100 percent renewable energy." Write two questions Ravi should ask to check that claim.
 3. What does the radio interview offer that the table can't? What does the table offer that the interview can't?
 4. On the hottest days, Larkfield as a whole uses about 6 million gallons. What percent of that would the data center use at its peak? Round to the nearest whole percent.
 5. Write a question that connects the ideas of Theo and Grandpa Lee.

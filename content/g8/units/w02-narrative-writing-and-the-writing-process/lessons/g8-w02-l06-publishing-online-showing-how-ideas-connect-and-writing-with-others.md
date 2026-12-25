@@ -152,7 +152,7 @@ Take turns being the asker. The asker names a set of facts the family knows (eve
 
 **You need:** the shared online document you set up, family members who have agreed to write
 
-Over a few weeks, each family member adds one true family story with a first name only, a short author's note and, where it helps, a small table or timeline. Your child keeps the task list up to date, builds the table of contents with each title linking to its story, and leaves a kind comment on every story. Do a privacy scan together before anything is shared beyond the family.
+Over a few weeks, each writer adds one true story, about their family or anyone they know, with a first name only, a short author's note and, where it helps, a small table or timeline. Your child keeps the task list up to date, builds the table of contents with each title linking to its story, and leaves a kind comment on every story. Do a privacy scan together before anything is shared beyond the family.
 
 ## Connect to life
 

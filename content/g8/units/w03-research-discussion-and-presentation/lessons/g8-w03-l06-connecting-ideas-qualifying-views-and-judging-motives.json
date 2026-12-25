@@ -62,7 +62,7 @@
         "items": [
           {"type": "passage", "numbered": true},
           {"type": "problem", "text": "For each, name the motive (commercial, political or social):\n(a) ______________ a sports drink ad with a famous athlete\n(b) ______________ a poster from a group trying to save a local wetland\n(c) ______________ a mailer that says \"Re-elect Mayor Chen.\"", "answer": "none"},
-          {"type": "problem", "text": "Your neighbor Ravi saw the ad and is ready to vote yes. The ad says the building \"will be powered by 100 percent renewable energy.\" Write two questions Ravi should ask to check that claim.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Suppose a neighbor, Ravi, saw the ad and is ready to vote yes. The ad says the building \"will be powered by 100 percent renewable energy.\" Write two questions Ravi should ask to check that claim.", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "What does the radio interview offer that the table can't? What does the table offer that the interview can't?", "answer": "lines", "lines": 4},
           {"type": "problem", "text": "On the hottest days, Larkfield as a whole uses about 6 million gallons. What percent of that would the data center use at its peak? Round to the nearest whole percent.", "answer": "box", "box_width": 1.6, "work": 0.6},
           {"type": "problem", "text": "Write a question that connects the ideas of Theo and Grandpa Lee.", "answer": "lines", "lines": 3},

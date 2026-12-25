@@ -137,7 +137,7 @@
     },
     {
       "id": "g8-w03-check-10",
-      "prompt": "Say: \"Formal English or relaxed talk? Thanking a judge after the science fair. Chatting with a teammate on the bus. Reading a report on the school's morning announcements. Playing a video game with your brother.\" Then say: \"Make this formal: So, like, volcanoes are basically mountains that explode and stuff. Then explain volcanoes to a 6-year-old without saying anything false.\"",
+      "prompt": "Say: \"Formal English or relaxed talk? Thanking a judge after the science fair. Chatting with a teammate on the bus. Reading a report on the school's morning announcements. Playing a video game with a friend.\" Then say: \"Make this formal: So, like, volcanoes are basically mountains that explode and stuff. Then explain volcanoes to a 6-year-old without saying anything false.\"",
       "lookFor": "Formal: the judge and the morning announcements. Relaxed: the bus and the video game. A formal sentence such as \"A volcano is an opening in Earth's crust where melted rock, gas and ash escape, sometimes explosively.\" A simple, true version such as \"Deep under the ground it is so hot that rock melts. A volcano is a place where that hot, melted rock can come out.\"",
       "ifNotYet": "Revisit g8-w03-l07. Play Same idea, three audiences on most days this week. Then redo this standard's items on a new day.",
       "standards": [

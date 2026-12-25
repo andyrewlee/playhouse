@@ -204,9 +204,9 @@ Two or more players build one story aloud, a sentence each, after a starting lin
 
 ### Then and now (10 min)
 
-**You need:** a family story your child has heard many times
+**You need:** a true story your child has heard many times
 
-Your child tells the family story twice: as the youngest person in it, in the moment, then as that person twenty years later. Your child names one thing the older teller knew that the young one couldn't, and one thing the in-the-moment version did better.
+Your child tells the story twice: as the youngest person in it, in the moment, then as that person twenty years later. Your child names one thing the older teller knew that the young one couldn't, and one thing the in-the-moment version did better.
 
 ## Connect to life
 
