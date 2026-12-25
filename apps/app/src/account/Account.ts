@@ -215,10 +215,10 @@ const refresh = Effect.gen(function* () {
 	}
 	const { person } = me
 	const family = yield* client.family().pipe(
-		Effect.catchTag("AccountDeleted", () =>
-			Effect.as(signedOutElsewhere(person, wipeDevice), null),
-		),
-		Effect.catchTag("SignInEnded", () => Effect.as(signedOutElsewhere(person, clearDevice), null)),
+		Effect.catchTags({
+			AccountDeleted: () => Effect.as(signedOutElsewhere(person, wipeDevice), null),
+			SignInEnded: () => Effect.as(signedOutElsewhere(person, clearDevice), null),
+		}),
 	)
 	if (family === null) return
 	// The answers took a while: another kid may be on the way here, or here already.
