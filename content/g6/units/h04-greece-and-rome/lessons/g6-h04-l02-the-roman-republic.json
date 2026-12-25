@@ -66,72 +66,117 @@
     "screens": [
       { "type": "show", "say": "The Romans didn't want a king. So they split power up and gave people ways to say no.", "show": [{ "text": "2 consuls" }, { "text": "Senate" }, { "text": "assemblies" }, { "text": "10 tribunes" }] },
       {
+        "type": "place",
+        "say": "Who in Rome could do each thing?",
+        "items": [
+          {"text": "Lead the army for one year"},
+          {"text": "Say \"I forbid\" to protect common people"},
+          {"text": "Elect officials and vote on laws"}
+        ],
+        "spots": [{"text": "the assemblies"}, {"text": "a consul"}, {"text": "a tribune"}],
+        "answer": [1, 2, 0],
+        "layout": "column",
+        "hints": [
+          "Which office was won when the plebeians walked out?",
+          "Which one was a crowd of citizens, and not one person?"
+        ]
+      },
+      {
         "type": "choose",
-        "say": "Why did Rome have two consuls and not one?",
+        "say": "One consul orders an attack for tomorrow. The other consul says no. What happens?",
         "options": [
-          { "text": "So that each could stop the other" },
-          { "text": "So that one could sleep" },
-          { "text": "So that they could rule for life" }
+          {"text": "The attack can be stopped, since each can block the other."},
+          {"text": "The older consul decides."},
+          {"text": "The attack goes ahead, but with half the army."},
+          {"text": "The Senate becomes king."},
+          {"text": "They toss a coin."}
         ],
         "answer": 0,
-        "hints": ["What were Romans afraid of?", "One person alone might act like a king."]
+        "hints": [
+          "Why did Romans want two consuls and not one?",
+          "On your map, where do the red arrows between the consuls point?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What does 'veto' mean in Latin?",
+        "say": "The president vetoes a law. How is this different from a tribune's veto?",
         "options": [
-          { "text": "I vote" },
-          { "text": "I obey" },
-          { "text": "I forbid" }
-        ],
-        "answer": 2,
-        "hints": ["A tribune said it to stop something.", "It isn't the same as a vote. One veto was enough."]
-      },
-      {
-        "type": "sort",
-        "say": "Which branch of the U.S. government does this?",
-        "bins": [{ "text": "Congress" }, { "text": "President" }, { "text": "Courts" }],
-        "items": [
-          { "text": "carries out the laws", "bin": 1 },
-          { "text": "passes laws", "bin": 0 },
-          { "text": "decides if a law breaks the Constitution", "bin": 2 },
-          { "text": "commands the armed forces", "bin": 1 }
-        ],
-        "hints": ["Making, carrying out and judging are three different jobs.", "The House and Senate make laws. Judges decide what they mean."]
-      },
-      {
-        "type": "choose",
-        "say": "The president vetoes a law. What can Congress do?",
-        "options": [
-          { "text": "Nothing at all" },
-          { "text": "Pass it anyway with two thirds of each house" },
-          { "text": "Send the president to Rome" }
+          {"text": "It isn't. Neither one can ever be overturned."},
+          {"text": "Congress can still pass the law with two thirds of each house."},
+          {"text": "The president may only veto one law a year."},
+          {"text": "A tribune had to ask the president first."},
+          {"text": "A veto in the United States is only advice."}
         ],
         "answer": 1,
-        "hints": ["Our veto has a limit.", "If enough members agree, the veto can be overturned."]
+        "hints": [
+          "Could anyone in Rome outvote a tribune who said \"Veto\"?",
+          "What does the table say about two thirds?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Does this check a leader's power?",
-        "bins": [{ "text": "Checks power" }, { "text": "Adds power" }],
+        "say": "Which part of the U.S. government does this?",
+        "bins": [{"text": "Congress"}, {"text": "President"}, {"text": "Courts"}],
         "items": [
-          { "text": "The term is only one year", "bin": 0 },
-          { "text": "The leader picks all the judges and can fire them", "bin": 1 },
-          { "text": "Another official can say no", "bin": 0 },
-          { "text": "The army obeys just one man", "bin": 1 }
+          {"text": "passes laws", "bin": 0},
+          {"text": "commands the armed forces", "bin": 1},
+          {"text": "decides if a law breaks the Constitution", "bin": 2},
+          {"text": "can overturn a veto", "bin": 0},
+          {"text": "sees that the laws are carried out", "bin": 1},
+          {"text": "rules on what a law means", "bin": 2}
         ],
-        "hints": ["Would a would-be king like this?", "Short terms and other people's 'no' hold a leader back."]
+        "hints": [
+          "Is it about making a law, carrying it out or judging it?",
+          "Which part has two houses?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Livy wrote about the plebeians' walkout over 400 years later. How should we read his story?",
+        "say": "A made-up republic has a leader for life, who picks the council and can dismiss the judges. Which changes would add a check? Choose every one.",
         "options": [
-          { "text": "As exact, word for word" },
-          { "text": "As worthless" },
-          { "text": "As a Roman tradition that may hold some truth" }
+          {"text": "Elect a leader every four years."},
+          {"text": "Give the leader a bigger army."},
+          {"text": "Let the people choose the council."},
+          {"text": "Let the leader write the laws alone."},
+          {"text": "Protect judges from being dismissed by the leader."}
         ],
-        "answer": 2,
-        "hints": ["Was he there?", "He had old records and legends. It shows what Romans believed about themselves."]
+        "answer": [0, 2, 4],
+        "hints": [
+          "After the change, can somebody say no to the leader?",
+          "Would a would-be king like this change or hate it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Livy wrote about the plebeians' walkout more than 450 years after it was supposed to have happened. How should we read his story?",
+        "options": [
+          {"text": "as exact, word for word"},
+          {"text": "as worthless, since he wasn't there"},
+          {"text": "as proof that the belly fable was really told"},
+          {"text": "as a Roman tradition that may hold some truth"},
+          {"text": "as a story made up in our own time"}
+        ],
+        "answer": 3,
+        "hints": [
+          "What did Livy have to work from?",
+          "Even if a scene is made up, what can it tell you about the people who loved it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A general marches his own army into Rome and ignores every veto. What does this show about written rules?",
+        "options": [
+          {"text": "They never do any good."},
+          {"text": "Rome should have had one more consul to say no to him."},
+          {"text": "The Senate had voted for it."},
+          {"text": "Vetoes should be longer."},
+          {"text": "They work only when people, and armies, are willing to keep them."}
+        ],
+        "answer": 4,
+        "hints": [
+          "Which of the six slips could your map not stop?",
+          "What does a rule need that isn't on the paper?"
+        ]
       },
       { "type": "done", "say": "You can find the brakes in a government!", "offscreen": "Draw who can say no to whom in your home, your team or your town." }
     ]

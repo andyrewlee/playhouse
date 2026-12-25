@@ -68,70 +68,116 @@
       {
         "type": "sort",
         "say": "Who could vote in ancient Athens?",
-        "bins": [{ "text": "Could vote" }, { "text": "Couldn't vote" }],
+        "bins": [{"text": "Could vote"}, {"text": "Couldn't vote"}],
         "items": [
-          { "text": "a citizen's wife", "bin": 1 },
-          { "text": "a poor man who was a citizen", "bin": 0 },
-          { "text": "an enslaved miner", "bin": 1 },
-          { "text": "a rich trader from another city", "bin": 1 }
+          {"text": "a poor man from an Athenian family", "bin": 0},
+          {"text": "a citizen's wife", "bin": 1},
+          {"text": "a rich trader from another city", "bin": 1},
+          {"text": "a potter whose family was Athenian", "bin": 0},
+          {"text": "a man enslaved in the mines", "bin": 1},
+          {"text": "a citizen's grown daughter", "bin": 1}
         ],
-        "hints": ["You had to be a man, free, and from an Athenian family.", "Being rich didn't help a foreigner. Being poor didn't stop a citizen."]
+        "hints": [
+          "Did being rich help a foreigner? Did being poor stop a citizen?",
+          "Check three things: a man, free, and from an Athenian family. Is one missing?"
+        ]
       },
       {
         "type": "choose",
-        "say": "In a direct democracy, who votes on a new law?",
+        "say": "In Athens, a new law was voted on by the citizens themselves. In the United States, who votes on a new national law?",
         "options": [
-          { "text": "One king" },
-          { "text": "A congress that people elected" },
-          { "text": "The citizens themselves" }
-        ],
-        "answer": 2,
-        "hints": ["Direct means that nobody stands in between.", "The people don't pick someone to vote for them."]
-      },
-      {
-        "type": "choose",
-        "say": "Why did Athens draw names by lot for many jobs?",
-        "options": [
-          { "text": "So that each citizen had an equal chance" },
-          { "text": "So that the best general would win" },
-          { "text": "So that kings could choose" }
+          {"text": "people the citizens have elected"},
+          {"text": "every citizen, by raising a hand"},
+          {"text": "people drawn by lot"},
+          {"text": "the president alone"},
+          {"text": "the judges"}
         ],
         "answer": 0,
-        "hints": ["Does a hat care who is rich?", "In elections the famous often win. In a lottery anyone can."]
+        "hints": [
+          "Do people in your home vote on each law that is passed?",
+          "What makes a republic different from a direct democracy?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Athens drew lots for most jobs, but it elected its generals. What is the best reason?",
+        "options": [
+          {"text": "Nobody wanted to be a general."},
+          {"text": "Generals were less important than jurors."},
+          {"text": "Lots could not be drawn for one person."},
+          {"text": "For most jobs a fair turn mattered most, but in war skill did."},
+          {"text": "Generals had to be foreigners."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Whose name kept coming up in your election? How many different names came out in your lottery?",
+          "Which job would you be most worried to give to just anybody?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Which way fits best?",
-        "bins": [{ "text": "Draw lots" }, { "text": "Choose for skill" }],
+        "say": "Which way of deciding fits best?",
+        "bins": [{"text": "Everyone votes"}, {"text": "Draw lots"}, {"text": "Choose for skill"}],
         "items": [
-          { "text": "who takes the first turn", "bin": 0 },
-          { "text": "who flies the plane", "bin": 1 },
-          { "text": "whose name is called for a jury", "bin": 0 },
-          { "text": "who sets a broken arm", "bin": 1 }
+          {"text": "a rule that touches the whole town", "bin": 0},
+          {"text": "who sets a broken arm", "bin": 2},
+          {"text": "whose name is called for a jury", "bin": 1},
+          {"text": "where the club goes on its trip", "bin": 0},
+          {"text": "who flies the plane", "bin": 2},
+          {"text": "which player goes first", "bin": 1}
         ],
-        "hints": ["Would you mind if anybody at all did it?", "When training matters, chance is a bad way to pick."]
+        "hints": [
+          "Does it affect everybody, or does it need training, or is it only a matter of whose turn it is?",
+          "Would you mind if anybody at all did it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What happened to an Athenian who was ostracized?",
+        "say": "190 bits of pot carry one man's name in only 14 kinds of handwriting. Which explanations fit this clue? Choose every one.",
         "options": [
-          { "text": "He became king" },
-          { "text": "He had to leave for ten years" },
-          { "text": "He lost his house forever" }
+          {"text": "Enemies made ready-to-use votes to hand out."},
+          {"text": "Each of 190 voters scratched his own."},
+          {"text": "A few people wrote votes for those who couldn't write."},
+          {"text": "Only 14 people lived in Athens."},
+          {"text": "The man wrote all of them himself."}
         ],
-        "answer": 1,
-        "hints": ["Names were scratched on bits of pot.", "He kept his property, but he couldn't stay."]
+        "answer": [0, 2],
+        "hints": [
+          "If each voter had written his own, how many kinds of handwriting would you expect?",
+          "How could a few hands make many votes? Is there an honest way as well as a sneaky one?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which part of life in the United States today is most like Athens?",
+        "say": "An Athenian was ostracized. Which sentence is true?",
         "options": [
-          { "text": "The president serves for four years" },
-          { "text": "Jurors are called by chance" },
-          { "text": "Congress has two houses" }
+          {"text": "He had been found guilty by a jury."},
+          {"text": "He lost his house and his money for good."},
+          {"text": "He could stay in Athens after all, if he paid a large enough fine."},
+          {"text": "He became a slave."},
+          {"text": "He had to leave for ten years, though nobody had to prove a crime."}
         ],
-        "answer": 1,
-        "hints": ["Look for something done by lot.", "In both, ordinary people can be drawn to judge a case."]
+        "answer": 4,
+        "hints": [
+          "What was written on the bits of pot? Was there a charge?",
+          "What could he keep, and what couldn't he do?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "About 15 in every 100 people in Athens could vote. Which conclusion is the fairest?",
+        "options": [
+          {"text": "Athens was just like a kingdom."},
+          {"text": "Everybody in Athens had a say."},
+          {"text": "It was a real step toward rule by the people, but most people were shut out."},
+          {"text": "Voting there meant nothing, because the rich decided everything."},
+          {"text": "It was fairer than any country today."}
+        ],
+        "answer": 2,
+        "hints": [
+          "In a kingdom, how many squares of your grid decide?",
+          "What would the 15 say? What would the other 85 say?"
+        ]
       },
       { "type": "done", "say": "You can weigh up different ways to decide. That's what citizens do!", "offscreen": "Make one family decision today by lot and one by vote. Which felt fairer?" }
     ]

@@ -68,65 +68,108 @@
       {
         "type": "sort",
         "say": "Rome gives free grain to many of its citizens. Where is each effect felt?",
-        "bins": [{ "text": "In the city of Rome" }, { "text": "Far away" }],
+        "bins": [{"text": "In the city of Rome"}, {"text": "Far away"}],
         "items": [
-          { "text": "Fields in Egypt grow wheat for export", "bin": 1 },
-          { "text": "Citizens line up for grain", "bin": 0 },
-          { "text": "Farmers by the Nile load ships", "bin": 1 },
-          { "text": "The emperor is cheered in the streets", "bin": 0 }
+          {"text": "Citizens line up for grain.", "bin": 0},
+          {"text": "Fields by the Nile grow wheat to send away.", "bin": 1},
+          {"text": "The crowd cheers the emperor.", "bin": 0},
+          {"text": "Farm workers load ships in Egypt.", "bin": 1},
+          {"text": "Bakers have plenty to bake.", "bin": 0},
+          {"text": "A bad harvest in Africa worries the emperor's men there.", "bin": 1}
         ],
-        "hints": ["Where did the grain grow? Where was it eaten?", "Egypt sent the grain. People in Rome received it."]
+        "hints": [
+          "Where was the grain eaten? Where did it grow?",
+          "Put a finger on the map for each one. Is it on the city or not?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Follow the chain, from the decision to the clue.",
+        "items": [
+          {"text": "Rome wants more silver coins."},
+          {"text": "Enslaved miners dig ore in Spain."},
+          {"text": "Smoke from melting the ore carries lead into the air."},
+          {"text": "Wind drops the lead on Greenland's ice."},
+          {"text": "Scientists drill into the ice and find it."}
+        ],
+        "hints": [
+          "What must happen before there is any smoke?",
+          "Read each step with \"so\" before the next. Does it make sense?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Scientists found more lead in layers of Greenland ice from Roman times. What is the best explanation?",
-        "options": [
-          { "text": "Romans lived in Greenland" },
-          { "text": "Smoke from smelting silver drifted there" },
-          { "text": "The ice is made of lead" }
-        ],
-        "answer": 1,
-        "hints": ["What did Rome want for its coins?", "Silver ore held lead, and wind carried the dust far away."]
+        "say": "News travels 37 miles a day. A trip is 1,110 miles. How many days does the news take?",
+        "options": [{"text": "3 days"}, {"text": "25 days"}, {"text": "30 days"}, {"text": "37 days"}, {"text": "300 days"}],
+        "answer": 2,
+        "hints": [
+          "How far does the news get in 10 days?",
+          "How many lots of 370 miles are there in 1,110 miles?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Which faith does each sentence describe?",
-        "bins": [{ "text": "Judaism" }, { "text": "Christianity" }],
+        "say": "Which belief or practice belongs to which faith?",
+        "bins": [{"text": "Judaism"}, {"text": "Christianity"}, {"text": "Both"}],
         "items": [
-          { "text": "Followers believe that Jesus is the Son of God", "bin": 1 },
-          { "text": "The Torah is at the center, and the Temple stood in Jerusalem", "bin": 0 },
-          { "text": "Paul wrote letters to its groups in many cities", "bin": 1 },
-          { "text": "People meet to pray and study in a synagogue", "bin": 0 }
+          {"text": "belief in one God", "bin": 2},
+          {"text": "belief that Jesus is the Son of God", "bin": 1},
+          {"text": "meeting in a synagogue to study the Torah", "bin": 0},
+          {"text": "letters from Paul to its groups", "bin": 1},
+          {"text": "the Temple in Jerusalem as its holiest place", "bin": 0},
+          {"text": "the Hebrew Bible as holy scripture", "bin": 2}
         ],
-        "hints": ["Who meets in a synagogue?", "Jews follow the Torah. Christians follow Jesus."]
+        "hints": [
+          "What did you say was \"in the middle\" of the two columns?",
+          "Paul wrote to people who believed what about Jesus?"
+        ]
       },
       {
         "type": "order",
         "say": "Put these in order, earliest first.",
-        "items": [{ "text": "Paul writes letters" }, { "text": "Rome destroys the Temple" }, { "text": "Constantine allows Christian worship" }, { "text": "Christianity becomes the official religion" }],
-        "hints": ["Paul wrote in the 50s, and the Temple fell in 70.", "Legal came before official: 313, then 380."]
+        "items": [
+          {"text": "Jesus teaches in Judaea."},
+          {"text": "Paul writes letters to groups in many cities."},
+          {"text": "Rome destroys the Temple in Jerusalem."},
+          {"text": "Constantine allows Christians to worship freely."},
+          {"text": "Christianity becomes the official religion."}
+        ],
+        "hints": [
+          "Did Paul write before or after the Temple fell?",
+          "Which comes first: being allowed, or being official?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why could one letter reach people from many lands in the empire?",
+        "say": "Roads didn't make anyone believe anything. What else helped the Christian message to spread? Choose every one.",
         "options": [
-          { "text": "Many of them shared the Greek language" },
-          { "text": "Everybody could read minds" },
-          { "text": "Letters were delivered free to every home" }
+          {"text": "Many people in different cities could speak Greek."},
+          {"text": "The army forced people to believe from the first year."},
+          {"text": "Letters were copied and shared."},
+          {"text": "People in many cities welcomed travelers into their homes."},
+          {"text": "Every home had free mail."}
         ],
-        "answer": 0,
-        "hints": ["What do you need besides a road?", "A traveler could be understood in many cities by speaking Greek."]
+        "answer": [0, 2, 3],
+        "hints": [
+          "How did Phoebe's letter reach people, and who was at the other end?",
+          "Who was the government's postal service for?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A message goes 30 miles a day. How far does it get in 12 days?",
+        "say": "The Temple was gone, but Jewish life went on. What made that possible?",
         "options": [
-          { "text": "42 miles" },
-          { "text": "300 miles" },
-          { "text": "360 miles" }
+          {"text": "Rome built a new Temple in the next year."},
+          {"text": "Prayer, study and home life could go on wherever Jews lived."},
+          {"text": "All Jews moved to Rome."},
+          {"text": "Jews stopped following the Torah."},
+          {"text": "The emperor became Jewish."}
         ],
-        "answer": 2,
-        "hints": ["Multiply the daily distance by the days.", "30 times 10 is 300. Add 2 more days."]
+        "answer": 1,
+        "hints": [
+          "What can you take with you when a building is gone?",
+          "What did people do in a synagogue?"
+        ]
       },
       { "type": "done", "say": "You can follow a decision from Rome to the edge of the world!", "offscreen": "Find something in your home that changed a place far away. How?" }
     ]

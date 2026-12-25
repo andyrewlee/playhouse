@@ -67,64 +67,108 @@
       {
         "type": "sort",
         "say": "Did this trouble come from inside the empire or from outside?",
-        "bins": [{ "text": "Inside" }, { "text": "Outside" }],
+        "bins": [{"text": "Inside"}, {"text": "Outside"}],
         "items": [
-          { "text": "Generals fight each other to be emperor", "bin": 0 },
-          { "text": "Goths sack the city of Rome", "bin": 1 },
-          { "text": "Rich men dodge their taxes", "bin": 0 },
-          { "text": "Vandals take Carthage", "bin": 1 }
+          {"text": "Generals fight each other to be emperor.", "bin": 0},
+          {"text": "Vandals take Carthage.", "bin": 1},
+          {"text": "Rich men dodge their taxes.", "bin": 0},
+          {"text": "Goths sack the city of Rome.", "bin": 1},
+          {"text": "Emperors change every few years.", "bin": 0},
+          {"text": "The Huns attack.", "bin": 1}
         ],
-        "hints": ["Who is doing it, Romans or newcomers?", "Civil war and tax dodging are troubles among Romans themselves."]
+        "hints": [
+          "Who is doing it?",
+          "Is it Romans against Romans, or people who came from beyond the borders?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put this chain in order. The first step is already bad news: a province is lost.",
-        "items": [{ "text": "Rome loses a province" }, { "text": "Less tax comes in" }, { "text": "Rome pays fewer soldiers" }, { "text": "The next province is easier to take" }],
-        "hints": ["Where does the money for soldiers come from?", "Lost land means lost tax, then fewer soldiers, then more lost land."]
-      },
-      {
-        "type": "choose",
-        "say": "Eight provinces each pay 2 coins. An army costs 3. How many whole armies can Rome pay for?",
-        "options": [
-          { "text": "5" },
-          { "text": "6" },
-          { "text": "8" }
+        "say": "Put this chain in order. It starts with bad news: a province is lost.",
+        "items": [
+          {"text": "Rome loses a province."},
+          {"text": "Less tax comes in."},
+          {"text": "Rome pays fewer soldiers."},
+          {"text": "The borders are guarded more thinly."},
+          {"text": "The next province is easier to take."}
         ],
-        "answer": 0,
-        "hints": ["First find how many coins come in.", "16 coins. How many threes fit into 16?"]
+        "hints": [
+          "Where does the money for soldiers come from?",
+          "What has to happen before the borders are thin?"
+        ]
       },
       {
         "type": "choose",
-        "say": "The east had weak emperors and enemies too, but it lasted until 1453. Why does this matter for your argument?",
+        "say": "Each province pays 2 coins, and an army costs 3. Rome drops from 9 provinces to 7. How many whole armies does it lose?",
+        "options": [{"text": "1"}, {"text": "2"}, {"text": "3"}, {"text": "4"}, {"text": "6"}],
+        "answer": 1,
+        "hints": [
+          "How many armies can 9 provinces pay for? Now work out 7.",
+          "If coins are left over but there aren't 3 of them, can they buy an army?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The east had weak emperors and enemies too, but it lasted until 1453. What must a good argument do with this fact?",
         "options": [
-          { "text": "It proves that nothing happened in 476" },
-          { "text": "It shows that the west had no problems" },
-          { "text": "A good cause should explain why the west fell and the east didn't" }
+          {"text": "Leave it out, because it spoils things."},
+          {"text": "Say that the east was only lucky."},
+          {"text": "Explain why the same troubles hurt the west more."},
+          {"text": "Decide that the west never fell."},
+          {"text": "Prove that weak emperors are good for an empire."}
         ],
         "answer": 2,
-        "hints": ["If two places share a problem, can that problem alone explain the difference?", "Look for what was different: money, land, walls."]
+        "hints": [
+          "If two places share a problem, can that problem alone explain the difference?",
+          "What did the east have that the west didn't?"
+        ]
       },
       {
         "type": "choose",
         "say": "Which is the strongest argument?",
         "options": [
-          { "text": "Rome fell because it was old" },
-          { "text": "Lost provinces mattered most, because without their taxes Rome couldn't pay soldiers" },
-          { "text": "Rome fell because of the Huns, and that's that" }
+          {"text": "Lost provinces mattered most, because without their taxes Rome couldn't pay its soldiers."},
+          {"text": "Rome fell because all empires fall in the end, and Rome was very old by then."},
+          {"text": "Rome fell because of the Huns, and everyone who has studied it knows that."},
+          {"text": "Many things happened to Rome, and each of them was as important as the others."},
+          {"text": "Romans were lazy, which people had been saying for hundreds of years."}
         ],
-        "answer": 1,
-        "hints": ["Look for a claim with a 'because' that really explains.", "Which one shows how the cause leads to the effect?"]
+        "answer": 0,
+        "hints": [
+          "Which one shows how the cause leads to the effect?",
+          "Look for a \"because\" with a reason you could check."
+        ]
       },
       {
         "type": "choose",
-        "say": "Someone says, 'Civil wars mattered more than you think.' What is the best answer?",
+        "say": "You say lost taxes mattered most. Someone says, \"Civil wars mattered more, because they used up soldiers.\" Which answer is best?",
         "options": [
-          { "text": "You're right that they cost soldiers. Even so, taxes paid for all soldiers" },
-          { "text": "No, they didn't" },
-          { "text": "I'm not listening" }
+          {"text": "\"No, they didn't. Lost taxes mattered most, as I said.\""},
+          {"text": "\"You're right. I give up my whole argument now.\""},
+          {"text": "\"There weren't any civil wars in Rome at that time.\""},
+          {"text": "\"They did use up soldiers. Even so, with taxes Rome could have hired more.\""},
+          {"text": "\"You only say that because you like stories about battles.\""}
         ],
-        "answer": 0,
-        "hints": ["Show that you've heard the other side.", "A good answer accepts the true part and then gives a reason."]
+        "answer": 3,
+        "hints": [
+          "Which answer shows that you listened?",
+          "After you accept the true part, what do you still need to give?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A baker in Rome lived through the year 476. What would the baker most likely have noticed that week?",
+        "options": [
+          {"text": "The whole empire vanished, east and west."},
+          {"text": "The baths, the taxes and the Senate all stopped at once."},
+          {"text": "Everyone stopped speaking Latin."},
+          {"text": "Constantinople fell to its enemies."},
+          {"text": "Not much. Bread was still baked, and taxes were still due."}
+        ],
+        "answer": 4,
+        "hints": [
+          "What did the Senate go on doing after the boy was sent away?",
+          "Was the change more like a cliff or a slope?"
+        ]
       },
       { "type": "done", "say": "You can argue like a historian: firmly and fairly!", "offscreen": "Rank three causes of something small that went wrong this week." }
     ]
