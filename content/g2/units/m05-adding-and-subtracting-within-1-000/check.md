@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, on a day when your child is rested. It takes about 25 minutes, one-on-one, and can be split over two days.
+Do the check after lesson 6, on a day when your child is rested. It takes 25 to 45 minutes, one-on-one. If your child builds every number, stop after item 5 and do the rest the next day.
 
 - Call it a game: "Let's see all the ways you can add and take away big numbers."
 - Have these on the table: the place-value pieces, paper, a pencil and a strip of paper for a number line. Your child may use the pieces or drawings unless the item says "in your head".

@@ -62,7 +62,7 @@ About 5 minutes.
 
 **Say:** "403 has no tens at all. You need more ones. What can you break first?"
 
-**Your child:** Often stuck: "There's nothing to break!" Ask "What's the next biggest piece?" They break a hundred into 10 tens, then one ten into 10 ones: 3 hundreds, 9 tens, 13 ones. Then 13 - 7 = 6, 9 - 5 = 4, 3 - 1 = 2. "246." Count the pieces with them if they doubt it is still 403.
+**Your child:** Often stuck: "There's nothing to break!" Ask "What's the next biggest piece?" They break a hundred into 10 tens, then one ten into 10 ones: 3 hundreds, 9 tens, 13 ones. Then 13 - 7 = 6, 9 - 5 = 4, 3 - 1 = 2. "246." Count the pieces with them if they doubt it is still 403. If breaking one ten was plenty for today, leave 403 for another day.
 
 ### Step 5. Sort: enough or not? (2 min)
 

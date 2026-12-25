@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 7, on a day when your child is rested. It takes about 20 minutes, one-on-one, and can be split over two days.
+Do the check after lesson 7, on a day when your child is rested. It takes 20 to 35 minutes, one-on-one. If your child builds every number, stop after item 5 and do the rest the next day.
 
 - Call it a game: "Let's see all the adding and subtracting you can do now."
 - Have the tens strips and ones squares, the hundred chart (face down until an item needs it), paper and a pencil on the table. Your child may use pieces, a number line or a drawing for any item unless it asks for an answer in their head.

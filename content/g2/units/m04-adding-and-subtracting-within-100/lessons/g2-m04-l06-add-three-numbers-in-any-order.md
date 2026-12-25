@@ -37,11 +37,11 @@ About 10 minutes, most of it counting beans.
 
 ### Step 2. Pour: does the order change the beans? (4 min)
 
-**Do:** Your child pours 26 and 14 into the bowl and counts them in groups of ten. Exactly 4 tens, no leftovers: 40. Then pour in the 35 and count on: 75. Put the beans back and pour 35 and 26 first this time. You count this round, to save time: 61, with a loose bean left over, then 14 more, 75 again.
+**Do:** Your child pours 26 and 14 into the bowl and counts them in groups of ten. Exactly 4 tens, no leftovers: 40. Then pour in the 35 and count on: 75. Try the other order with strips and squares, which is quicker than counting beans again: 35 and 26 first make 61, then 14 more, 75 again.
 
-**Say:** "Which order was easier to count? Did any beans disappear when we changed the order?"
+**Say:** "Which order was easier? Did the total change when we changed the order?"
 
-**Your child:** "26 and 14 was easier, it made 40 with nothing left over. It's still 75." If they think a new order might give a new total, ask "Did we add or take away any beans?"
+**Your child:** "26 and 14 was easier, it made 40 with nothing left over. It's still 75." If they think a new order might give a new total, ask "Did we add or take away anything?"
 
 ### Step 3. Circle: find the partners on paper (4 min)
 

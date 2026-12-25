@@ -120,7 +120,7 @@ Write the robot's steps: "1. Add the ones. Write the ones digit. If there is a t
 - **Writing a two-digit total in one place (247 + 135 = 3712).** The child doesn't yet believe a place can hold only one digit. Ask "Can the ones place show 12?" and make the trade with pieces, so 12 ones become 1 ten and 2 ones.
 - **Writing the small 1 but not adding it (458 + 276 = 624).** The 1 looks like a note, not a number. Say each column out loud starting with the 1: "1 and 5 and 7 is 13."
 - **Sending the wrong digit over (8 + 6 = 14, writing 1 in the ones and 4 over the tens).** Ask "What is the 1 in 14 worth?" Hold up a tens strip: the ten moves, the 4 ones stay.
-- **Starting on the left.** The child writes the hundreds first, then has to go back and fix them when a new hundred appears. Do one sum both ways with pieces and let them feel how starting with the ones saves erasing.
+- **Starting a column on the left.** The child writes the hundreds first, then has to go back and fix them when a new hundred appears. (In the parts way, hundreds first is fine.) Do one sum both ways with pieces and let them feel how starting with the ones saves erasing.
 
 ## Quick check
 
