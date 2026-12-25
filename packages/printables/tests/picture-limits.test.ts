@@ -37,6 +37,44 @@ const png = (width: number, height: number, raw: number): Uint8Array => {
 	])
 }
 
+/** A JPEG's frame that says it is this big, drawn in this many goes, after a header with a small copy. */
+const jpeg = (width: number, height: number, goes = 1): Uint8Array => {
+	const two = (n: number) => [n >> 8, n & 255]
+	const frame = [0xff, 0xc2, ...two(11), 8, ...two(height), ...two(width), 1, 1, 0x11, 0]
+	const small = [0xff, 0xc0, ...two(11), 8, ...two(9), ...two(9), 1, 1, 0x11, 0]
+	const go = [0xff, 0xda, ...two(8), 1, 1, 0, 0, 63, 0, 0x12, 0xff, 0x00, 0x34, 0xff, 0xd0, 0x56]
+	return Uint8Array.from([
+		...[0xff, 0xd8, 0xff, 0xe1, ...two(2 + small.length), ...small],
+		...frame,
+		...Array.from({ length: goes }, () => go).flat(),
+		...[0xff, 0xd9],
+	])
+}
+
+/** A WebP made of these parts, each a name and its bytes. */
+const webp = (...parts: ReadonlyArray<readonly [string, ReadonlyArray<number>]>): Uint8Array => {
+	const part = ([name, bytes]: readonly [string, ReadonlyArray<number>]) => {
+		const size = Buffer.alloc(4)
+		size.writeUInt32LE(bytes.length)
+		return Buffer.concat([Buffer.from(name), size, Buffer.from(bytes)])
+	}
+	return part(["RIFF", [...Buffer.from("WEBP"), ...Buffer.concat(parts.map(part))]])
+}
+const low = (n: number, bytes: number) =>
+	Array.from({ length: bytes }, (_, i) => (n >> (8 * i)) & 255)
+const lossy = (width: number, height: number) =>
+	["VP8 ", [0, 0, 0, 0x9d, 1, 0x2a, ...low(width, 2), ...low(height, 2), 0, 0]] as const
+const lossless = (width: number, height: number) =>
+	["VP8L", [0x2f, ...low((width - 1) | ((height - 1) << 14), 4), 0, 0, 0, 0, 0, 0, 0]] as const
+const canvas = (width: number, height: number) =>
+	["VP8X", [0, 0, 0, 0, ...low(width - 1, 3), ...low(height - 1, 3), 0, 0]] as const
+
+/** Eight dots by four, written by cwebp: one that loses a little, and one that doesn't. */
+const REAL = [
+	"UklGRjwAAABXRUJQVlA4IDAAAADQAQCdASoIAAQAAgA0JaACdLoB+AADsAD+8Oj3/yC5YXXI1/8gP+MqfGVP+PIAAAA=",
+	"UklGRhwAAABXRUJQVlA4TA8AAAAvB8AAAAcQ5Y/+ByKi/wEA",
+]
+
 describe("a picture that is too much to draw", () => {
 	const marker =
 		'<marker id="m"><path d="M0 0h1"/></marker><path marker-mid="url(#m)" d="M0 0HERE"/>'
@@ -60,6 +98,16 @@ describe("a picture that is too much to draw", () => {
 		"a style that draws a big shape for every small one": svg(
 			`<style>path{mask:url(#big)}</style><mask id="big">${"<path/>".repeat(200)}</mask>${"<path/>".repeat(200)}`,
 		),
+		"thousands of rules for thousands of shapes": svg(
+			`<style>${"a{b:c}".repeat(20_000)}</style>${"<path/>".repeat(2000)}`,
+		),
+		"the same, wrapped and split so it looks like less": svg(
+			`<style a="</style>"><![CDATA[${"a{b:c}".repeat(10_000)}]]><b/>${"a{b:c}".repeat(10_000)}</style>${"<path/>".repeat(2000)}`,
+		),
+		"rules held against thousands of classes": svg(
+			`<style>${".a{b:c}".repeat(10_000)}</style><path class="${"b ".repeat(50_000)}"/>`,
+		),
+		"a book of text, wrapped": svg(`<text><![CDATA[${"a>".repeat(100_000)}]]></text>`),
 	}
 	for (const [name, bomb] of Object.entries(bombs))
 		test(name, () => {
@@ -77,6 +125,38 @@ describe("a picture that is too much to draw", () => {
 		expect(pictureProblem("image/png", png(10, 10, 5_000_000))).toContain("unpacked")
 		expect(pictureProblem("image/png", png(40, 40, 161 * 40))).toBeUndefined()
 	})
+
+	test("a JPEG with too many dots, by its own frame and not the small copy in its header", () => {
+		const problem = (bytes: Uint8Array) => pictureProblem("image/jpeg", bytes)
+		expect(problem(jpeg(2048, 2048, 12))).toBeUndefined()
+		expect(problem(jpeg(65_000, 10))).toContain("65000 by 10")
+		expect(problem(jpeg(10, 2049))).toContain("10 by 2049")
+		expect(problem(jpeg(10, 0))).toContain("how big")
+		expect(problem(jpeg(10, 10, 1000))).toContain("too many times")
+		const both = Buffer.concat([jpeg(10, 10).subarray(0, -2), jpeg(9000, 9000).subarray(2)])
+		expect(problem(both)).toContain("one picture")
+		for (let cut = 3; cut < 36; cut++) expect(problem(jpeg(10, 10).subarray(0, cut))).toBeDefined()
+	})
+
+	test("a WebP with too many dots, in any frame", () => {
+		const problem = (bytes: Uint8Array) => pictureProblem("image/webp", bytes)
+		for (const real of REAL) {
+			expect(problem(Buffer.from(real, "base64"))).toBeUndefined()
+			for (let cut = 12; cut < 30; cut++)
+				expect(problem(Buffer.from(real, "base64").subarray(0, cut))).toBeDefined()
+		}
+		for (const kind of [lossy, lossless]) {
+			expect(problem(webp(kind(2048, 2048)))).toBeUndefined()
+			expect(problem(webp(kind(16_000, 10)))).toContain("16000 by 10")
+			expect(problem(webp(canvas(10, 10), kind(10, 16_000)))).toContain("10 by 16000")
+			const [name, bytes] = kind(9000, 9000)
+			const inside = [...Buffer.from(name), ...low(bytes.length, 4), ...bytes]
+			const frame = [...low(0, 6), ...low(9, 3), ...low(9, 3), ...low(0, 4), ...inside]
+			expect(problem(webp(canvas(10, 10), kind(10, 10), ["ANMF", frame]))).toContain("9000 by 9000")
+		}
+		expect(problem(webp(canvas(1_000_000, 10), lossy(10, 10)))).toContain("1000000 by 10")
+		expect(problem(webp(canvas(10, 10)))).toContain("whole WebP")
+	})
 })
 
 test("honest pictures pass, however they are written", () => {
@@ -86,6 +166,9 @@ test("honest pictures pass, however they are written", () => {
 		svg('<circle cx="40" cy="40" r="30"/>'),
 		svg(`<path d="M0 0${"l1.25 2.5 ".repeat(20_000)}"/>`),
 		svg(`<defs>${shade}</defs>${css}${'<path class="a" d="M0 0h9"/>'.repeat(500)}`),
+		svg(
+			`<style>${Array.from({ length: 40 }, (_, i) => `.c${i}{fill:#abc;stroke:#${i}00}`).join("")}</style>${'<path class="c1 c2" d="M0 0h9"/>'.repeat(1500)}`,
+		),
 		svg('<g id="leg"><path d="M0 0h1"/></g><use href="#leg" x="3"/><use href="#leg" x="6"/>'),
 		// one that shows itself is drawn no further, and unfinished ones are read as far as they go
 		svg('<g id="a"><use href="#a"/></g>'),
