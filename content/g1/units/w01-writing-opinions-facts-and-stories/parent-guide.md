@@ -16,7 +16,7 @@ Notice that all three have a beginning that says what this is about, a middle th
 
 Then there's what happens after the first try. Writers call it a **draft**, because it isn't finished. A reader asks questions, and the writer decides what to add or take out. That's **revising**. It is not neat handwriting, and it isn't fixing spelling.
 
-Which brings us to spelling. During this unit, let your child write words as they sound. "I wnt to the bech" can be read, and stopping at every word would kill the story. Spelling has its own lessons.
+Which brings us to spelling. During this unit, let your child write words as they sound. "I wnt to the bech" can be read, and stopping at every word would kill the story. Spelling has its own lessons. The same goes for small words. A child who is newer to English may write "I have dog. He run fast." Answer what it says ("How fast?"), and let your own sentence show the missing words.
 
 Your best tool is a real question. "Good job" ends a conversation. "What did the wave do to your shoe?" gets you another sentence.
 

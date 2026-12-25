@@ -5,7 +5,7 @@
 Do the check after lesson 6, over two or three short sittings of about 15 minutes each. Writing is tiring at this age, so spread it out: for example, items 1 to 4 on one day, items 5 to 8 on the next, and the rest on a third.
 
 - **Before you start:** have lined paper, a pencil, a favorite book, three index cards and the computer or tablet with a simple writing program ready. Read the items below yourself.
-- **Your child writes on their own.** Sound spelling is fine; you are checking the parts of each piece, not the spelling. If you can't read a word, ask your child to read it to you.
+- **Your child writes on their own.** Sound spelling is fine; you are checking the parts of each piece, not the spelling. If you can't read a word, ask your child what it says. When a piece has to be read aloud, you can be the one to read it.
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
 - **W.1.5 and W.1.6 expect your guidance.** For items 4, 5, 9 and 10, asking the question, making the suggestion or sitting beside your child at the keyboard is part of the task and does not count as help. Score "with help" only when you have to do the thinking for your child.
 - **Don't say "wrong".** Say "Thanks!" or "I like how you..." after each piece.
