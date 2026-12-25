@@ -43,7 +43,7 @@ import {
 } from "../../parent/placement"
 import { compareLevels, strandLabel } from "../../parent/strands"
 import { levelTracks } from "../../parent/year"
-import { setupOf, withSetup } from "../../state/setup"
+import { placedSubjects, withSetup } from "../../state/setup"
 import { Settings } from "../atoms"
 import { sx } from "../sx"
 
@@ -395,14 +395,7 @@ function CheckStep(h: Html.H<SetupPageMessage>, model: SetupPageModel) {
 function ResultStep(h: Html.H<SetupPageMessage>, model: SetupPageModel) {
 	const result = suggestPlacement(answers(model), model.level)
 	const levelIds = courseLevelIds()
-	const english = setupOf(
-		withSetup(h.reads.settings, {
-			level: result.level,
-			unitId: result.unitId,
-			strands: result.strands,
-			placedOn: h.props.today,
-		}),
-	).subjects?.english
+	const { english } = placedSubjects(result.level, result.strands)
 	return sx(h.section, undefined, ps.card, s.step)
 		.key("result")
 		.attrs({ "aria-labelledby": "result-q", "aria-live": "polite" })

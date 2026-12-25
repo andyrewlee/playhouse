@@ -112,7 +112,7 @@ export function withSetup(
  * The grades a placement found apart from its level: math by its lesson, English by the lower of its
  * two. A start before Kindergarten is Kindergarten's beginning, the first grade a subject can come from.
  */
-function placedSubjects(level: LevelId, strands: StrandStarts): SubjectLevels {
+export function placedSubjects(level: LevelId, strands: StrandStarts): SubjectLevels {
 	const of = (lesson: string | undefined) => {
 		const at = LEVEL_IDS.find((l) => lesson?.startsWith(`${l}-`))
 		return at && !SUBJECT_LEVELS.includes(at) ? SUBJECT_LEVELS[0] : at
