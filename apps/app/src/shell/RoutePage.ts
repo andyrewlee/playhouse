@@ -332,6 +332,11 @@ export function openRoute(route: AppRoute, reads: Reads, once: Once): Opened {
 			const level = setupOf(settings).subjects?.english ?? settings.current.level
 			return plain(once(`words ${level}`, () => weeklyPage("words", level)))
 		}
+		case "WordsOf": {
+			const { level } = route.params
+			if (!isLevelId(level)) return plain(notFoundPage())
+			return plain(once(`words ${level}`, () => weeklyPage("words", level)))
+		}
 		case "Mix": {
 			const level = setupOf(settings).subjects?.math ?? settings.current.level
 			return plain(once(`mix ${level}`, () => weeklyPage("mix", level)))

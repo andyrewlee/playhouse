@@ -10,8 +10,9 @@ import { checkKey, type Progress } from "../engine/progress"
 /**
  * The levels with that guide, and how many checks in a row it takes. Kindergarten checks phonics every three
  * weeks or so, and one hard unit is ordinary. The grades have one to three long checks in a whole year.
+ * Grades 6 to 8 have the guide too, but no word reading in their checks to go by.
  */
-const IN_A_ROW: Partial<Record<LevelId, number>> = { k3: 2, g1: 1, g2: 1, g3: 1 }
+const IN_A_ROW: Partial<Record<LevelId, number>> = { k3: 2, g1: 1, g2: 1, g3: 1, g4: 1, g5: 1 }
 
 /** The guide's heading. */
 export const SLOW_READING_HEADING = "When reading is slow to come"

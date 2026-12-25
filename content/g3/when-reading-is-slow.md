@@ -33,7 +33,7 @@ Keep math, science and history at their own pace. They don't have to wait for re
 
 ### More easy reading
 
-A child who reads slowly needs far more pages at the same step, not harder ones. Go back to Word work in Grade 1 or 2, at the first week that isn't easy. Each week has three stories, and many are true pieces about animals and space, so they don't feel like baby books. When those run out, these are free.
+A child who reads slowly needs far more pages at the same step, not harder ones. Go back to Word work in [Grade 1](#/words/g1) or [Grade 2](#/words/g2), at the first week that isn't easy. Each week has three stories, and many are true pieces about animals and space, so they don't feel like baby books. When those run out, these are free.
 
 - [UFLI Foundations Toolbox](https://ufli.education.ufl.edu/foundations/toolbox/), from the University of Florida. One-page passages to print, sorted by the spelling they practice. Pick a group of lessons and look for "Decodable". For short words, open [Lessons 35 to 41](https://ufli.education.ufl.edu/foundations/toolbox/35-41/). For vowel teams such as *ai* and *ee*, open [Lessons 84 to 88](https://ufli.education.ufl.edu/foundations/toolbox/84-88/).
 - [Reading Doctor](https://www.readingdoctor.com.au/decodable-readers). Little books that start with three-letter words. Each one names the letters it uses.

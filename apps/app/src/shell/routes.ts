@@ -29,6 +29,8 @@ export const AppRoute = Route.union({
 	Year: Route.make("/year"),
 	Together: Route.make("/together"),
 	Words: Route.make("/words"),
+	/** Word work of another grade, for a child who needs to go back a way. */
+	WordsOf: Route.make("/words/:level", { params: { level: Schema.String } }),
 	Mix: Route.make("/mix"),
 	Book: Route.make("/book"),
 	Records: Route.make("/records"),

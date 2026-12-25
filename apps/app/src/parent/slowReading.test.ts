@@ -31,13 +31,13 @@ describe("when reading is slow", () => {
 		expect(readingIsSlow(answer(one, "k3", 1, "emerging"), "k3")).toBe(false)
 	})
 
-	for (const level of ["g1", "g2", "g3"] as const)
+	for (const level of ["g1", "g2", "g3", "g4", "g5"] as const)
 		test(`${level}: one long check of "Not yet" is enough`, () => {
 			expect(readingIsSlow(answer(emptyProgress(level), level, 0, "not-yet"), level)).toBe(true)
 			expect(readingIsSlow(answer(emptyProgress(level), level, 0, "emerging"), level)).toBe(false)
 		})
 
-	for (const level of ["k3", "g1", "g2", "g3"] as const)
+	for (const level of ["k3", "g1", "g2", "g3", "g4", "g5", "g6", "g7", "g8"] as const)
 		test(`${level} has the guide it points to`, () => {
 			expect(courseLevel(level)!.guide.map((s) => s.heading)).toContain(SLOW_READING_HEADING)
 		})

@@ -67,6 +67,26 @@ describe("router", () => {
 		expect(h1()).toContain("Pre-K 3")
 	})
 
+	test("Word work opens at another grade, and not at one the course doesn't have", async () => {
+		const { weeks } = await Bun.file(
+			new URL("../../../content/words/g2.json", import.meta.url),
+		).json()
+		const { setTogetherLoader } = await import("./course/together")
+		setTogetherLoader(async (level) => ({ words: level === "g2" ? weeks : [] }) as never)
+		await act(async () => {
+			go("words/g2")
+			await sleep(50)
+		})
+		expect(h1()).toBe("Word work")
+		expect(text()).toContain("Grade 2. About ten minutes a day.")
+		expect(text()).toContain("Week 1: Short vowels, blends and double letters")
+		await act(async () => {
+			go("words/g12")
+			await sleep(10)
+		})
+		expect(text()).toContain("That page isn't here.")
+	})
+
 	test("an unknown page says so, with a way back", async () => {
 		await act(async () => {
 			go("no/such/page")

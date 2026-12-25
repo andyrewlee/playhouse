@@ -18,7 +18,7 @@ Two of these at once is common. Start with the one that is higher in the table.
 
 ### If it's the words
 
-1. **Go back in Word work.** In Settings, under "Each subject's grade", take reading and writing from Grade 2 for now, or from Grade 1 if short words are hard too. Then open Word work from Today, and begin at the first week that isn't easy. Ten minutes a day. The stories there are short, and many are true pieces about animals and space, so they don't feel like baby books. Go on reading this grade's stories aloud to them, and move reading and writing back up when the words come. Nothing marked done is lost.
+1. **Go back in Word work, not in everything.** Open Word work for [Grade 1](#/words/g1), [Grade 2](#/words/g2) or [Grade 3](#/words/g3), and begin at the first week that isn't easy. The Later button turns to the next week; write down the one you're on. Ten minutes a day. The stories there are short, and many are true pieces about animals and space, so they don't feel like baby books. Go on with this grade's lessons, and read the long pieces aloud to them.
 2. **Break long words up.** Cover all but the first part: *un*, *un-com*, *un-com-fort*, *un-com-fort-a-ble*. Say each part, slide them together, then ask, "Is that a word you know?" Do five long words from today's reading before they read it.
 3. **Don't let a guess go by.** Say, "Look at the middle of that word," and wait. If it still won't come after a few seconds, just tell them.
 
