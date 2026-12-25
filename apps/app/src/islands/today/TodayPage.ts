@@ -44,7 +44,6 @@ import { Checkbox } from "@playhouse/uicontext/Checkbox"
 import { Icon } from "../../components/Icon"
 import { ps } from "../../components/parentStyles"
 import { COURSE, courseLesson, courseLevel, courseUnit } from "../../course/data"
-import { Account, type AccountState } from "../../account/Account"
 import { fillText } from "../../course/personalize"
 import { dayOf, REVIEW_BUDGET, type Attempt } from "../../engine/mastery"
 import type { Played as PlayedLog } from "../../engine/played"
@@ -204,8 +203,6 @@ const styles = stylex.create({
 	},
 	blockTitle: { fontSize: 15, fontWeight: 600, margin: 0, lineHeight: 1.45 },
 	blockDone: { color: "var(--muted-foreground)", fontWeight: 400 },
-	hardDay: { marginTop: 0, marginInline: 0, marginBottom: 16 },
-	tonight: { marginBottom: 20 },
 	fold: { marginBottom: 12, paddingBlock: 4 },
 	foldTitle: {
 		cursor: "pointer",
@@ -312,18 +309,13 @@ export const TodayPageNoDeps = Html.component({
 		selfChecks: SelfChecks,
 		log: Log,
 		progress: ProgressNotes,
-		account: Account,
 	},
 }).make({
 	init: () => ({ open: [] }),
 	update: {
-		// A child in use has a level already: the welcome never writes over it.
 		ClickedAge: ($, { age }) =>
-			notYetKnown($.reads.account)
-				? $
-				: $.run(Settings.set(withSetup($.reads.settings, { level: levelForAge(age), age }))),
-		ClickedSkipSetup: ($) =>
-			notYetKnown($.reads.account) ? $ : $.run(Settings.set(skipSetup($.reads.settings))),
+			$.run(Settings.set(withSetup($.reads.settings, { level: levelForAge(age), age }))),
+		ClickedSkipSetup: ($) => $.run(Settings.set(skipSetup($.reads.settings))),
 		ClickedHoliday: ($, { monday }) => {
 			const settings = $.reads.settings
 			return $.run(
@@ -361,10 +353,7 @@ export const TodayPageNoDeps = Html.component({
 	view: (h, model) => {
 		const { settings, attempts, played, selfChecks, log } = h.reads
 		// Before there is a child to plan for, the welcome is the whole page.
-		if (!setupOf(settings).done)
-			return sx(h.div, "today-page", ps.page).children(
-				notYetKnown(h.reads.account) ? Waiting(h) : Welcome(h),
-			)
+		if (!setupOf(settings).done) return sx(h.div, "today-page", ps.page).children(Welcome(h))
 		const now = new Date(h.props.now)
 		const level = settings.current.level
 		const setup = setupOf(settings)
@@ -471,7 +460,7 @@ export const TodayPageNoDeps = Html.component({
 				off,
 			),
 			trips.filter(({ days }) => days.includes(today)).map(trip),
-			sx(h.p, undefined, ps.small, ps.muted, styles.hardDay).children(
+			sx(h.p, undefined, ps.small, ps.muted).children(
 				'Tears, a sick day or "I\'m not doing it"? ',
 				h.a.attr("href", "#/help?at=help-stuck").children("What to do on a hard day"),
 			),
@@ -620,16 +609,6 @@ const Fold = (
 				.children(title),
 			sx(h.div, undefined, styles.foldBody).children(...children),
 		)
-
-/** Whose day this is isn't here yet: the first answer is slow, or a child's own settings are on their way. */
-const notYetKnown = (account: AccountState): boolean =>
-	account._tag === "SignedIn" ? account.device.kid !== null : account.asking === true
-
-const Waiting = (h: H) =>
-	h.div.children(
-		h.h1("Today"),
-		sx(h.p, undefined, styles.lead).attr("role", "status").children("Getting your day ready..."),
-	)
 
 /** The first page a new family sees: what this is, and the child's age, which picks a level to start with. */
 function Welcome(h: H) {
@@ -807,11 +786,10 @@ function DayList(
 								? "It's the weekend"
 								: "Today's school day",
 					),
-				off === undefined &&
-					sx(h.p, undefined, styles.meta).children(
-						Icon(h, "clock", { size: 18 }),
-						`About ${duration(day.plan.minutes)}. ${done} of ${blocks.length} done.`,
-					),
+				sx(h.p, undefined, styles.meta).children(
+					Icon(h, "clock", { size: 18 }),
+					`About ${duration(day.plan.minutes)}. ${done} of ${blocks.length} done.`,
+				),
 			),
 			off !== undefined &&
 				sx(h.p, undefined, ps.muted).children(
@@ -1008,7 +986,7 @@ function Tonight(h: H, day: SchoolDay, name: string) {
 		return things.length > 0 || start ? [{ step, lesson, things, start }] : []
 	})
 	if (units.length === 0 && day.next.steps.length === 0) return null
-	return sx(h.section, "tonight", ps.card, styles.tonight)
+	return sx(h.section, "tonight", ps.card)
 		.attr("aria-labelledby", "tonight-title")
 		.children(
 			sx(h.h2, undefined, ps.subTitle, styles.alsoTitle)
