@@ -230,7 +230,10 @@ function catchingUp(
 		const under = new Set(levels.flatMap((l) => l.units.filter(standsUnder).map((u) => u.id)))
 		const track: Track = {
 			...own,
-			steps: [...below(math, "math", (id) => under.has(id)), ...own.steps],
+			steps: [
+				...below(math, "math", (id) => catchUp.math === "every" || under.has(id)),
+				...own.steps,
+			],
 			perWeek: catchUp.extraMath ? 9 : 5,
 			catchUp: level.id,
 		}

@@ -14,14 +14,14 @@ import { Schema } from "effect"
 import { UiSchema } from "effect/ui"
 import { Html } from "effect/ui/html"
 import { ps } from "../../components/parentStyles"
-import { gradeReached } from "../../parent/year"
+import { gradeReached, mathWays } from "../../parent/year"
 import { setupOf, withCatchUp } from "../../state/setup"
 import { Attempts, Log, Played, Settings } from "../atoms"
 import { SettingCheck } from "../shared/SettingCheck"
 import { sx } from "../sx"
 
 const Message = UiSchema.TaggedEnum({
-	ToggledMath: { on: Schema.Boolean },
+	PickedMath: { way: Schema.Literals(["stay", "quick", "every"]) },
 	ToggledExtra: { on: Schema.Boolean },
 	PickedWords: { level: Schema.NullOr(Schema.Literals(LEVEL_IDS)) },
 })
@@ -52,10 +52,11 @@ export const CatchUpCard = Html.component({
 }).make({
 	init: () => null,
 	update: {
-		ToggledMath: ($, { on }) => {
+		PickedMath: ($, { way }) => {
 			const settings = $.reads.settings
-			const { math: _, extraMath: __, ...rest } = setupOf(settings).catchUp ?? {}
-			return $.run(Settings.set(withCatchUp(settings, on ? { ...rest, math: true } : rest)))
+			const { math: _, ...rest } = setupOf(settings).catchUp ?? {}
+			const math = way === "quick" ? true : way
+			return $.run(Settings.set(withCatchUp(settings, math === "stay" ? rest : { ...rest, math })))
 		},
 		ToggledExtra: ($, { on }) => {
 			const settings = $.reads.settings
@@ -91,13 +92,33 @@ export const CatchUpCard = Html.component({
 				),
 			),
 			behind &&
-				SettingCheck<Message>(h, {
-					id: "set-catch-up",
-					label: `Math: only what ${LEVEL_NAMES[own]} is built on`,
-					description: `Starts in ${LEVEL_NAMES[math]}, skips what later math needs least, then does all of ${LEVEL_NAMES[own]}. ${leftOut(own)}`,
-					checked: catchUp.math === true,
-					onToggle: (on) => Message.ToggledMath({ on }),
-				}),
+				FormField(
+					h,
+					{
+						id: "set-catch-up",
+						label: `Getting math from ${LEVEL_NAMES[math]} to ${LEVEL_NAMES[own]}`,
+						description: `We suggest the faster way. ${leftOut(own)}`,
+					},
+					(attrs) =>
+						Select(h)
+							.attrs(attrs)
+							.value(catchUp.math === true ? "quick" : (catchUp.math ?? "stay"))
+							.on("change", ({ value }) =>
+								Message.PickedMath({
+									way: value === "quick" || value === "every" ? value : "stay",
+								}),
+							)
+							.children(
+								h.option
+									.key("stay")
+									.attr("value", "stay")
+									.children(`Only ${LEVEL_NAMES[math]} for now`),
+								mathWays(h.reads, h.props.today).map(({ way, label }) => {
+									const value = way === true ? "quick" : way
+									return h.option.key(value).attr("value", value).children(label)
+								}),
+							),
+				),
 			catchUp.math &&
 				SettingCheck<Message>(h, {
 					id: "set-extra-math",

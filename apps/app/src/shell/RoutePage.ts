@@ -10,7 +10,7 @@
  *
  * Every page asks for another page with a `RequestedPage` event, which this passes up to the app.
  */
-import { wordKey, type LessonSpec, type LevelId, type LogEntry } from "@playhouse/curriculum"
+import type { LessonSpec, LevelId, LogEntry } from "@playhouse/curriculum"
 import { Schema } from "effect"
 import { UiSchema, type View } from "effect/ui"
 import { Html } from "effect/ui/html"
@@ -49,7 +49,14 @@ import { StandardsPage } from "../islands/standards/StandardsPage"
 import { Attempts, CustomLesson, Log, Played, SelfChecks, Settings } from "../islands/atoms"
 import { isStrand, strandsOf } from "../parent/skillmap"
 import { planOrder } from "../parent/plan"
-import { childLessons, markedLessons, schoolDay, taughtLessons } from "../parent/year"
+import {
+	childLessons,
+	markedLessons,
+	minuteReadLevel,
+	schoolDay,
+	taughtLessons,
+	wordDaysDone,
+} from "../parent/year"
 import { reviewGame } from "../parent/review"
 import { ParentGate, gateSum, passedGate } from "./ParentGate"
 import {
@@ -76,7 +83,7 @@ import {
 	yearPage,
 	type Page,
 } from "./pages"
-import { readLevelOf, setupOf } from "../state/setup"
+import { setupOf } from "../state/setup"
 import { AppRoute } from "./routes"
 
 /** What the page reads from the app's atoms. */
@@ -108,14 +115,15 @@ const parts = (path: string): string[] => path.split("/").filter(Boolean)
 
 const plain = (p: Page): Opened => ({ page: p })
 
-/** The one-minute read, in the grade the child does English in. */
-function minuteRead({ settings, attempts, played, log }: Reads): Page {
+/** The one-minute read, in the grade the child reads words in. */
+function minuteRead(reads: Reads): Page {
+	const { settings, attempts, played, log } = reads
 	const { starts, strands, placedLevel } = setupOf(settings)
-	const level = readLevelOf(settings)
+	const level = minuteReadLevel(reads, dayOf(new Date().toISOString()))
 	return oneMinuteReadPage(attempts, played, {
 		level,
 		marked: markedLessons(level, settings, log),
-		wordDays: new Set(log.filter((e) => e.key === wordKey(level)).map((e) => e.day)).size,
+		wordDays: wordDaysDone(reads, level),
 		start: (placedLevel === level ? strands?.phonics : undefined) ?? starts[level],
 	})
 }

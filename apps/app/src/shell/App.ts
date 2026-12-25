@@ -21,11 +21,11 @@ import { levelsForPage } from "../course/parts"
 import { dayOf } from "../engine/mastery"
 import { touchedSet } from "../parent/plan"
 import { hrefOf } from "../router"
-import { readLevelOf } from "../state/setup"
+import { minuteReadLevel } from "../parent/year"
 import { Cover } from "../account/Account"
 import { AccountNotice } from "../islands/account/AccountNotice"
 import { Covered } from "../islands/account/Covered"
-import { Attempts, Played, Settings } from "../islands/atoms"
+import { Attempts, Log, Played, Settings } from "../islands/atoms"
 import { BreakReminder } from "./BreakReminder"
 import { LevelGate } from "./LevelGate"
 import { RoutePage } from "./RoutePage"
@@ -115,7 +115,7 @@ export const App = Html.component({
 	props: AppState,
 	model: AppState,
 	message: AppMessage,
-	reads: { settings: Settings, attempts: Attempts, played: Played, cover: Cover },
+	reads: { settings: Settings, attempts: Attempts, played: Played, log: Log, cover: Cover },
 }).make({
 	init: ($) => ({ route: $.props.route, visit: $.props.visit }),
 	update: {
@@ -137,7 +137,7 @@ export const App = Html.component({
 		),
 	],
 	view: (h, model) => {
-		const { settings, attempts, played, cover } = h.reads
+		const { settings, attempts, played, log, cover } = h.reads
 		const { route } = model
 		const path = pathOf(route)
 		const p = parts(path)
@@ -155,7 +155,9 @@ export const App = Html.component({
 					settings.current.level as LevelId,
 					touchedSet(attempts, played),
 					undefined,
-					readLevelOf(settings),
+					p[0] === "one-minute-read"
+						? minuteReadLevel({ settings, attempts, played, log }, dayOf(new Date().toISOString()))
+						: undefined,
 				)
 		const page = [
 			LevelGate(h, {

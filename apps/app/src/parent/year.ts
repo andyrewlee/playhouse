@@ -14,6 +14,13 @@ import {
 	stepName,
 	SUBJECTS_APART,
 	weeksToGrade,
+	wordKey,
+	YEAR_DAYS,
+	isBelow,
+	LEVEL_NAMES,
+	levelOfId,
+	levelsUpTo,
+	nextSteps,
 	ticked,
 	wasDone,
 	type Child,
@@ -33,7 +40,7 @@ import { fillText } from "../course/personalize"
 import { addDays, dayOf, type Attempt } from "../engine/mastery"
 import type { Played } from "../engine/played"
 import type { Settings } from "../engine/settings"
-import { setupOf } from "../state/setup"
+import { readLevelOf, setupOf, withCatchUp } from "../state/setup"
 import { planOrder } from "./plan"
 
 export type { SchoolDay } from "@playhouse/curriculum"
@@ -210,14 +217,111 @@ export const dateIn = (today: string, weeks: number): string =>
 
 /** When a catching-up track reaches the child's own grade, if every lesson is done on its day; null once there. */
 export function gradeReached(family: Family, id: TrackId, today: string): string | null {
+	const weeks = weeksToReach(family, id, today)
+	return weeks > 0 ? dateIn(today, weeks) : null
+}
+
+/** School weeks until then, at the days a week the family keeps; 0 once there, or when it isn't catching up. */
+export function weeksToReach(family: Family, id: TrackId, today: string): number {
 	const { settings, attempts, played, log } = family
 	const tracks = levelTracks(settings.current.level, settings)
 	const track = tracks.find((t) => t.id === id && t.catchUp)
-	if (!track) return null
+	if (!track) return 0
 	const done = doneKeys(tracks, log, touchedBefore(attempts, played, addDays(today, 1)))
 	const days = settings.weeklyGoal > 0 ? settings.weeklyGoal : 5
-	const weeks = weeksToGrade(track, done, days, startsOf(family, tracks)[id])
-	return weeks > 0 ? dateIn(today, weeks) : null
+	return weeksToGrade(track, done, days, startsOf(family, tracks)[id])
+}
+
+/** The two ways to catch up in math, in words, with the weeks each would take from today. */
+export function mathWays(
+	family: Family,
+	today: string,
+): readonly { readonly way: true | "every"; readonly label: string; readonly weeks: number }[] {
+	const { settings } = family
+	const own = LEVEL_NAMES[settings.current.level]
+	const from = setupOf(settings).subjects?.math
+	if (!from) return []
+	const between = levelsUpTo(from, settings.current.level).map((l) => LEVEL_NAMES[l])
+	const weeks = (way: true | "every") => {
+		const catchUp = { ...setupOf(settings).catchUp, math: way }
+		return weeksToReach({ ...family, settings: withCatchUp(settings, catchUp) }, "math", today)
+	}
+	const about = (way: true | "every") => {
+		const n = weeks(way)
+		return { weeks: n, time: n > 0 ? `, about ${n} weeks` : "" }
+	}
+	const [quick, whole] = [about(true), about("every")]
+	return [
+		{
+			way: true,
+			weeks: quick.weeks,
+			label: `Catch up faster: only the units ${own} is built on${quick.time}`,
+		},
+		{ way: "every", weeks: whole.weeks, label: `Every unit of ${inWords(between)}${whole.time}` },
+	]
+}
+/** "Grade 4", "Grades 4 and 5", "Kindergarten, Grade 1 and Grade 2". */
+const inWords = (names: readonly string[]): string => {
+	const all = names.length > 1 && names.every((n) => n.startsWith("Grade "))
+	const short = all ? names.map((n) => n.slice(6)) : names
+	const list =
+		short.length < 2 ? short.join("") : `${short.slice(0, -1).join(", ")} and ${short.at(-1)}`
+	return all ? `Grades ${list}` : list
+}
+
+/** The grade of the one-minute read: the word lessons', for a child catching up in them, else the child's English. */
+export function minuteReadLevel(family: Family, today: string): LevelId {
+	const { settings, attempts, played, log } = family
+	const usual = readLevelOf(settings)
+	if (!setupOf(settings).catchUp?.reading) return usual
+	const tracks = levelTracks(settings.current.level, settings)
+	const words = tracks.find((t) => t.id === "phonics" && t.catchUp)
+	if (!words) return usual
+	const done = doneKeys(tracks, log, touchedBefore(attempts, played, addDays(today, 1)))
+	const next = nextSteps(words, done, 1, startsOf(family, tracks).phonics)[0]
+	return (next && isBelow(words, next) && levelOfId(next.unitId)) || usual
+}
+
+/**
+ * How many days of a grade's Word work a child has behind them, which picks the Grade 1 one-minute stories.
+ * Catching up, the word lessons take its place, so it is as far as they have come through that grade's.
+ */
+export function wordDaysDone({ settings, log }: Family, level: LevelId): number {
+	const words = levelTracks(settings.current.level, settings).find(
+		(t) => t.id === "phonics" && t.catchUp,
+	)
+	const steps = words?.steps.filter((s) => levelOfId(s.unitId) === level) ?? []
+	const marked = new Set(ticked(log).map((e) => e.key))
+	const share = steps.length > 0 ? steps.filter((s) => marked.has(s.key)).length / steps.length : 0
+	const days = new Set(ticked(log).flatMap((e) => (e.key === wordKey(level) ? [e.day] : []))).size
+	return Math.max(days, Math.floor(share * YEAR_DAYS))
+}
+
+/**
+ * What to do before a lesson: those it builds on from below the child's grade that the quick way through math
+ * leaves out, and that aren't done.
+ */
+export function leftOutBefore(
+	lesson: Pick<CourseLesson, "prerequisites">,
+	family: Family,
+): CourseLesson[] {
+	const { settings, attempts, played, log } = family
+	const { catchUp, subjects } = setupOf(settings)
+	if (catchUp?.math !== true || !subjects?.math) return []
+	const below = new Set(levelsUpTo(subjects.math, settings.current.level))
+	const planned = new Set(
+		levelTracks(settings.current.level, settings).flatMap((t) =>
+			t.steps.flatMap((s) => s.lessonId ?? []),
+		),
+	)
+	const marked = new Set(ticked(log).map((e) => e.key))
+	return lesson.prerequisites.flatMap((id) => {
+		const l = courseLesson(id)
+		if (!l || l.strand !== "math" || !below.has(l.level) || planned.has(id)) return []
+		const days = daysOf(l, marked)
+		const seen = id in played || attempts.some((a) => a.skill_id === id)
+		return days.done >= days.of || seen ? [] : [l]
+	})
 }
 
 /** How far a family is through a track. */

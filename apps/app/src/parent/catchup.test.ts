@@ -11,10 +11,19 @@ import {
 	type SchoolDay,
 	type Step,
 } from "@playhouse/curriculum"
-import { courseLevel } from "../course/data"
+import { courseLesson, courseLevel } from "../course/data"
 import { DEFAULT_SETTINGS, type Settings } from "../engine/settings"
 import { catchUpFor, setupOf, withCatchUp, withSetup, withSubject } from "../state/setup"
-import { childLessons, gradeReached, levelTracks, schoolDay } from "./year"
+import {
+	childLessons,
+	gradeReached,
+	leftOutBefore,
+	levelTracks,
+	mathWays,
+	minuteReadLevel,
+	schoolDay,
+	wordDaysDone,
+} from "./year"
 
 const START = "2027-01-04"
 const at = (level: LevelId): Settings => ({
@@ -111,6 +120,48 @@ describe("math, two grades behind", () => {
 		expect(stepsIn(dayOn(settings, log, next), "math")[0]?.unitId).toBe("g4-m03")
 	})
 
+	test("every unit, for a parent who chooses that, and each way says its weeks", () => {
+		const every = withCatchUp(withSubject(at("g6"), "math", "g4"), { math: "every" })
+		const math = levelTracks("g6", every).find((t) => t.id === "math")!.steps
+		for (const id of ["g4-m02", "g4-m13", "g5-m10"])
+			expect(math.some((s) => s.unitId === id)).toBe(true)
+		const family = { settings: every, attempts: [], played: {}, log: [] }
+		expect(mathWays(family, START).map((w) => w.label)).toEqual([
+			"Catch up faster: only the units Grade 6 is built on, about 42 weeks",
+			"Every unit of Grades 4 and 5, about 61 weeks",
+		])
+	})
+
+	test("a lesson names what the quick way left out before it, until that is done", () => {
+		const lesson = courseLesson("g6-m10-l01")!
+		const family = { settings: behindInMath(), attempts: [], played: {}, log: [] as LogEntry[] }
+		const first = leftOutBefore(lesson, family)
+		expect(first.length).toBeGreaterThan(0)
+		expect(first.every((l) => /^g[45]-m/.test(l.id))).toBe(true)
+		const log = first.flatMap((l) =>
+			Array.from({ length: l.sessions ?? 1 }, (_, i) => ({
+				day: START,
+				key: `${l.id}:${i + 1}`,
+				minutes: 1,
+			})),
+		)
+		expect(leftOutBefore(lesson, { ...family, log })).toEqual([])
+		// nothing for a family that isn't on the quick way
+		const usual = withSubject(at("g6"), "math", "g4")
+		expect(leftOutBefore(lesson, { ...family, settings: usual })).toEqual([])
+	})
+
+	test("a check ticked early in the child's own grade takes no lesson off the plan", () => {
+		const settings = behindInMath()
+		const math = levelTracks("g6", settings).find((t) => t.id === "math")!.steps
+		// everything below Grade 6 is done, and so is the check of its first unit, but none of its lessons
+		const log = math
+			.filter((s) => !s.unitId.startsWith("g6-") || (s.unitId === "g6-m01" && !s.lessonId))
+			.map((s): LogEntry => ({ day: START, key: s.key, minutes: 1 }))
+		const next = dayOn(settings, log, nextSchoolDay(START))
+		expect(stepsIn(next, "math")[0]?.key).toBe("g6-m01-l01:1")
+	})
+
 	test("work already done in Grade 6 doesn't jump over the lower grades", () => {
 		const log: LogEntry[] = [{ day: START, key: "g6-m01-l01:1", minutes: 40 }]
 		const day = dayOn(behindInMath(), log, nextSchoolDay(START))
@@ -144,6 +195,45 @@ describe("reading words, in Grade 4", () => {
 		expect(day.plan.minutes).toBeLessThan(dayOn(at("g4"), [], START).plan.minutes + 20)
 	})
 
+	test("the one-minute read follows the word lessons up, then goes back to their English", () => {
+		const words = levelTracks("g4", settings).find((t) => t.id === "phonics")!.steps
+		const read = (until: string) =>
+			minuteReadLevel(
+				{
+					settings,
+					attempts: [],
+					played: {},
+					log: words
+						.slice(
+							0,
+							words.findIndex((s) => s.unitId === until),
+						)
+						.map((s) => ({ day: START, key: s.key, minutes: 1 })),
+				},
+				START,
+			)
+		expect(["g1-f01", "g2-f01", "g3-f01", "g4-f01"].map(read)).toEqual(["g1", "g2", "g3", "g4"])
+	})
+
+	test("the Grade 1 stories move on with the word lessons", () => {
+		const words = levelTracks("g4", settings).find((t) => t.id === "phonics")!.steps
+		const g1 = words.filter((s) => s.unitId.startsWith("g1-"))
+		const after = (n: number) =>
+			wordDaysDone(
+				{
+					settings,
+					attempts: [],
+					played: {},
+					log: g1.slice(0, n).map((s) => ({ day: START, key: s.key, minutes: 1 })),
+				},
+				"g1",
+			)
+		expect([after(0), after(g1.length)]).toEqual([0, 180])
+		const half = after(Math.floor(g1.length / 2))
+		expect(half).toBeGreaterThan(80)
+		expect(half).toBeLessThanOrEqual(90)
+	})
+
 	test("the reviews draw on both", () => {
 		const ids = childLessons(settings).map((l) => l.id)
 		expect(ids).toContain("g1-f01-l01")
@@ -175,16 +265,22 @@ describe("settings saved before catching up", () => {
 })
 
 describe("what the starting check offers", () => {
-	test("math from two grades back, words from one, and nothing for a child who isn't behind", () => {
-		expect(catchUpFor("g6", "g6", { math: "g4-m01-l01" })).toEqual({
-			level: "g6",
-			catchUp: { math: true },
-		})
+	test("math is asked about from two grades back, words offered from one, and neither to a child who is there", () => {
+		expect(catchUpFor("g6", "g6", { math: "g4-m01-l01" })).toEqual({ level: "g6", math: "g4" })
 		expect(catchUpFor("g6", "g6", { math: "g5-m01-l01" })).toBeNull()
-		expect(catchUpFor("g4", "g4", { phonics: "g1-f01-l01" })?.catchUp).toEqual({ reading: "g1" })
+		expect(catchUpFor("g4", "g4", { phonics: "g1-f01-l01" })).toEqual({
+			level: "g4",
+			reading: "g1",
+		})
+		// math one grade back isn't asked about, and nothing is left out of it unasked
+		expect(
+			catchUpFor("g4", "g4", { phonics: "g1-f01-l01", math: "g3-m01-l01" })?.math,
+		).toBeUndefined()
 		expect(catchUpFor("g4", "g4", { math: "g5-m01-l01" })).toBeNull()
 		// all of it two grades back: they still aim for their own grade
 		expect(catchUpFor("g6", "g4", { math: "g4-m01-l01", language: "g4-w01-l01" })?.level).toBe("g6")
+		// all of it one grade back: that grade, whole
+		expect(catchUpFor("g4", "g3", { math: "g3-m01-l01", phonics: "g3-f01-l01" })).toBeNull()
 	})
 
 	test("is kept, and reading words no longer holds the rest of English back", () => {

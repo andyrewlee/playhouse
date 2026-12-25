@@ -30,10 +30,9 @@ import { hasFacts } from "../../engine/facts"
 import { downloadProgress } from "../../engine/progress"
 import { glance, masteryMap, planOrder, touchedSet } from "../../parent/plan"
 import { commonCoreRows, countStates, prekRows } from "../../parent/standards"
-import { markedLessons } from "../../parent/year"
+import { markedLessons, minuteReadLevel } from "../../parent/year"
 import { attemptsAtom, progressAtom } from "../../state/atoms"
 import { Attempts, Log, Played, ProgressNotes, Reads, SetLevel, Settings } from "../atoms"
-import { readLevelOf } from "../../state/setup"
 import { MeaningLine } from "../shared/MeaningLine"
 import { sx } from "../sx"
 import { Badge } from "@playhouse/uicontext/Badge"
@@ -154,6 +153,7 @@ export const ProgressPageNoDeps = Html.component({
 	view: (h) => {
 		const { settings, attempts, played, progress, reads, log } = h.reads
 		const level = settings.current.level
+		const readLevel = minuteReadLevel({ settings, attempts, played, log }, h.props.today)
 		const lv = courseLevel(level)
 		const plan = planOrder(level)
 		const g = glance(plan, attempts, played, undefined, markedLessons(level, settings, log))
@@ -228,7 +228,7 @@ export const ProgressPageNoDeps = Html.component({
 				button("Export progress (JSON)", ProgressPageMessage.ClickedExport(), true),
 			),
 			(!isPrekLevel(level) || reads.length > 0) &&
-				ReadSection(h, readsOf(reads, readLevelOf(settings)), readLevelOf(settings), h.props.today),
+				ReadSection(h, readsOf(reads, readLevel), readLevel, h.props.today),
 			sx(h.h2, undefined, styles.sectionTitle).children(`${lv?.name ?? ""} by unit`),
 			sx(h.ul, "progress-units", styles.units).children(
 				(lv?.units ?? []).map((u) => {

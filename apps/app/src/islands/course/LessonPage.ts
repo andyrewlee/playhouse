@@ -41,7 +41,13 @@ import { levelSeeds } from "../../parent/plan"
 import { isQuestionsSection, questionsToAsk } from "../../parent/questions"
 import { leadsTo, skillMapPath } from "../../parent/skillmap"
 import { dayAgo, dayName, wentBadly } from "../../parent/stepback"
-import { lessonDays, levelTracks, taughtLessons, touchedBefore } from "../../parent/year"
+import {
+	leftOutBefore,
+	lessonDays,
+	levelTracks,
+	taughtLessons,
+	touchedBefore,
+} from "../../parent/year"
 import { addAttemptsAtom } from "../../state/atoms"
 import { Attempts, Log, Played, Settings, ToggleLog } from "../atoms"
 import { Crumbs, type Crumb } from "../shared/Crumbs"
@@ -444,6 +450,11 @@ export const LessonPageNoDeps = Html.component({
 					Icon(h, "clock", { size: 18 }),
 					`About ${lesson.durationMin} minutes${lesson.sessions && lesson.sessions > 1 ? ` a day for ${lesson.sessions} days` : ""}${lesson.interactive?.screenMin ? `, with ${lesson.interactive.screenMin} on screen in all` : ""}, plus getting ready.`,
 				),
+			),
+			LessonLinks(
+				h,
+				leftOutBefore(found, { settings, attempts, played, log }).map((l) => l.id),
+				"Do this first. It isn't in your child's plan, and this lesson builds on it",
 			),
 			SampleNote(h, lesson.level),
 			TimerNote(h, settings, lesson),

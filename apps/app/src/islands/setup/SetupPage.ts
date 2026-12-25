@@ -26,10 +26,12 @@ import { Html, HtmlCommand } from "effect/ui/html"
 import { Button } from "@playhouse/uicontext/Button"
 import { Callout } from "@playhouse/uicontext/Callout"
 import { FormField, Select } from "@playhouse/uicontext/FormControls"
+import { RadioGroup } from "@playhouse/uicontext/RadioGroup"
 import { ToggleGroup } from "@playhouse/uicontext/ToggleGroup"
 import { ps, statusBtn } from "../../components/parentStyles"
 import { COURSE, courseLesson, courseLevel, courseLevelIds, courseUnit } from "../../course/data"
 import { fillText } from "../../course/personalize"
+import type { Settings as SettingsValue } from "../../engine/settings"
 import {
 	ANSWERS,
 	firstUnit,
@@ -43,8 +45,8 @@ import {
 	type StrandResult,
 } from "../../parent/placement"
 import { compareLevels, strandLabel } from "../../parent/strands"
-import { levelTracks } from "../../parent/year"
-import { catchUpFor, placedSubjects, withSetup } from "../../state/setup"
+import { levelTracks, mathWays } from "../../parent/year"
+import { catchUpFor, placedSubjects, withSetup, type CatchUpOffer } from "../../state/setup"
 import { Settings } from "../atoms"
 import { leftOut, NO_SHAME } from "../settings/CatchUpCard"
 import { SettingCheck } from "../shared/SettingCheck"
@@ -52,6 +54,7 @@ import { sx } from "../sx"
 
 const Level = Schema.Literals(LEVEL_IDS)
 const Answer = Schema.Literals(["not-yet", "sometimes", "easily", "skip"])
+const MathWay = Schema.Literals(["quick", "every"])
 const Step = Schema.Literals(["level", "check", "result"])
 
 /** Why the check ended early: the grown-up stopped it, or it reached its time limit. */
@@ -76,8 +79,12 @@ export const SetupPageModel = Schema.Struct({
 	timeUp: Schema.Boolean,
 	stopped: Stopped,
 	unitId: Schema.String,
-	/** Whether a child well behind catches up, when the result offers it. */
-	catchUp: Schema.Boolean,
+	/** Whether word lessons from a lower grade are taken, when the result offers them. */
+	wordLessons: Schema.Boolean,
+	/** How math catches up, when the result asks: the parent's own choice, so none until they make it. */
+	mathWay: Schema.NullOr(MathWay),
+	/** Saving was pressed with that still open. */
+	wayMissing: Schema.Boolean,
 })
 
 type SetupPageModel = typeof SetupPageModel.Type
@@ -93,7 +100,8 @@ export const SetupPageMessage = UiSchema.TaggedEnum({
 	ClickedBack: {},
 	ChangedUnit: { unitId: Schema.String },
 	ClickedSave: {},
-	ToggledCatchUp: { on: Schema.Boolean },
+	ToggledWords: { on: Schema.Boolean },
+	PickedWay: { way: MathWay },
 	ReachedTimeLimit: {},
 })
 
@@ -184,6 +192,14 @@ const atUnit = (unitId: string, usual: LevelId, age: number | undefined) => {
 	return { level, age, unitId, from: startsFrom(levelTracks(level), unitId) }
 }
 
+/** What the parent has said yes to of the offer. */
+const catchUpIn = (model: SetupPageModel, offer: CatchUpOffer | null): CatchUp => ({
+	...(offer?.math && model.mathWay
+		? { math: model.mathWay === "quick" ? (true as const) : ("every" as const) }
+		: {}),
+	...(offer?.reading && model.wordLessons ? { reading: offer.reading } : {}),
+})
+
 /** The check is over: show the suggestion and start at its unit. */
 const finished = (
 	model: SetupPageModel,
@@ -209,7 +225,9 @@ export const SetupPage = Html.component({
 		age: $.props.age,
 		level: $.props.level,
 		step: "level" as const,
-		catchUp: true,
+		wordLessons: true,
+		mathWay: null,
+		wayMissing: false,
 		given: [],
 		attempt: 0,
 		timeUp: false,
@@ -256,9 +274,10 @@ export const SetupPage = Html.component({
 			const { model } = $
 			const result = suggestPlacement(answers(model), model.level)
 			const age = model.age ?? undefined
-			const offer = model.catchUp
-				? catchUpFor(model.level, result.level, result.strands)
-				: undefined
+			const offer = catchUpFor(model.level, result.level, result.strands)
+			// The quick way leaves units out, so nobody is given it, or refused it, without being asked.
+			if (offer?.math && !model.mathWay && model.unitId === result.unitId)
+				return $.set({ ...model, wayMissing: true })
 			const choice =
 				model.unitId === result.unitId
 					? {
@@ -267,14 +286,15 @@ export const SetupPage = Html.component({
 							unitId: model.unitId,
 							strands: result.strands,
 							placedOn: $.props.today,
-							catchUp: offer?.catchUp,
+							catchUp: catchUpIn(model, offer),
 						}
 					: atUnit(model.unitId, model.level, age)
 			return $.run(Settings.set(withSetup($.reads.settings, choice))).emit(
 				SetupPageEvents.RequestedPage({ path: "" }),
 			)
 		},
-		ToggledCatchUp: ($, { on }) => $.set({ ...$.model, catchUp: on }),
+		ToggledWords: ($, { on }) => $.set({ ...$.model, wordLessons: on }),
+		PickedWay: ($, { way }) => $.set({ ...$.model, mathWay: way, wayMissing: false }),
 		ReachedTimeLimit: ($) => $.set({ ...$.model, timeUp: true }),
 	},
 	subscriptions: ({ model }) => [
@@ -299,7 +319,7 @@ export const SetupPage = Html.component({
 				),
 			model.step === "level" && LevelStep(h, model, h.props.age !== null),
 			model.step === "check" && CheckStep(h, model),
-			model.step === "result" && ResultStep(h, model),
+			model.step === "result" && ResultStep(h, model, h.reads.settings, h.props.today),
 		),
 })
 
@@ -446,12 +466,17 @@ function CheckStep(h: Html.H<SetupPageMessage>, model: SetupPageModel) {
 }
 
 /** The suggestion: a line per strand, a note when it differs from the age's level, and the save. */
-function ResultStep(h: Html.H<SetupPageMessage>, model: SetupPageModel) {
+function ResultStep(
+	h: Html.H<SetupPageMessage>,
+	model: SetupPageModel,
+	settings: SettingsValue,
+	today: string,
+) {
 	const result = suggestPlacement(answers(model), model.level)
 	const levelIds = courseLevelIds()
 	const offer = catchUpFor(model.level, result.level, result.strands)
-	const taken = model.catchUp && offer ? offer : { level: result.level, catchUp: {} }
-	const { level, catchUp } = taken
+	const level = offer?.level ?? result.level
+	const catchUp = catchUpIn(model, offer)
 	const { english } = placedSubjects(level, result.strands, catchUp)
 	return sx(h.section, undefined, ps.card, s.step)
 		.key("result")
@@ -478,25 +503,57 @@ function ResultStep(h: Html.H<SetupPageMessage>, model: SetupPageModel) {
 						),
 				),
 			),
-			offer &&
+			offer?.math &&
 				sx(h.div, undefined, s.unit)
-					.key("catch-up")
+					.key("math-way")
+					.children(
+						RadioGroup(h, {
+							id: "math-way",
+							name: "math-way",
+							label: `Math starts in ${levelName(offer.math)}. How should it get to ${levelName(level)}?`,
+							value: model.mathWay,
+							options: mathWays(
+								{
+									settings: withSetup(settings, {
+										level,
+										strands: result.strands,
+										placedOn: today,
+									}),
+									attempts: [],
+									played: {},
+									log: [],
+								},
+								today,
+							).map(({ way, label }) => ({
+								value: way === true ? "quick" : way,
+								label,
+								description:
+									way === true
+										? `What we suggest. ${leftOut(level)}`
+										: "Slower. Leaves nothing out.",
+							})),
+							onChange: (value) =>
+								SetupPageMessage.PickedWay({ way: value === "quick" ? "quick" : "every" }),
+						}),
+						sx(h.p, undefined, ps.small, ps.muted).children(
+							`That's at ${settings.weeklyGoal > 0 ? settings.weeklyGoal : 5} school days a week, with every lesson done on its day. ${NO_SHAME}`,
+						),
+						model.wayMissing &&
+							h.p
+								.key("missing")
+								.attr("role", "alert")
+								.children(h.b("Choose one of the two for math first.")),
+					),
+			offer?.reading &&
+				sx(h.div, undefined, s.unit)
+					.key("word-lessons")
 					.children(
 						SettingCheck<SetupPageMessage>(h, {
-							id: "catch-up",
-							label: `Catch up to ${levelName(offer.level)}`,
-							description: [
-								offer.catchUp.math &&
-									`In math, do only the earlier units that ${levelName(offer.level)} is built on, then all of ${levelName(offer.level)}. ${leftOut(offer.level)}`,
-								offer.catchUp.reading &&
-									`For reading words, one short lesson a day from ${levelName(offer.catchUp.reading)}. The rest of their English stays in ${levelName(placedSubjects(offer.level, result.strands, offer.catchUp).english ?? offer.level)}: read its texts aloud to them.`,
-								NO_SHAME,
-								"Settings shows about when they'd get there.",
-							]
-								.filter((each) => typeof each === "string")
-								.join(" "),
-							checked: model.catchUp,
-							onToggle: (on) => SetupPageMessage.ToggledCatchUp({ on }),
+							id: "word-lessons",
+							label: `A short word lesson a day, from ${levelName(offer.reading)}`,
+							description: `The rest of their English stays in ${levelName(placedSubjects(level, result.strands, { reading: offer.reading }).english ?? level)}: read its texts aloud to them.`,
+							checked: model.wordLessons,
+							onToggle: (on) => SetupPageMessage.ToggledWords({ on }),
 						}),
 					),
 			// From Grade 1 a start is the beginning of a grade, so nothing in it lies before.

@@ -151,10 +151,10 @@ describe("Setup page update (Story)", () => {
 			}),
 		))
 
-	test("a child two grades behind in math is offered catching up, which the parent can turn off", () =>
+	test("a child two grades behind in math isn't saved until the parent says how it catches up", () =>
 		run(
 			Effect.gen(function* () {
-				for (const on of [true, false]) {
+				for (const way of ["quick", "every"] as const) {
 					const s = yield* story()
 					s.send(SetupPageMessage.ClickedLevel({ level: "g6" }))
 					s.send(SetupPageMessage.ClickedTryCheck()).resolve(HtmlCommand.Focus, { found: true })
@@ -169,13 +169,15 @@ describe("Setup page update (Story)", () => {
 							{ found: true },
 						)
 					}
-					if (!on) s.send(SetupPageMessage.ToggledCatchUp({ on }))
+					s.send(SetupPageMessage.ClickedSave()).expectNone()
+					expect(s.model.wayMissing).toBe(true)
+					s.send(SetupPageMessage.PickedWay({ way }))
 					s.send(SetupPageMessage.ClickedSave()).emitted(
 						SetupPageEvents.RequestedPage({ path: "" }),
 					)
 					const { value } = s.pending[0]!.command.args as { value: typeof DEFAULT_SETTINGS }
 					expect(setupOf(value).subjects?.math).toBe("g4")
-					expect(setupOf(value).catchUp).toEqual(on ? { math: true } : undefined)
+					expect(setupOf(value).catchUp).toEqual({ math: way === "quick" ? true : "every" })
 					s.resolve(Settings.set(value), Component.noop)
 				}
 			}),

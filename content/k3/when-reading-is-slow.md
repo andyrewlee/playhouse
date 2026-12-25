@@ -29,7 +29,7 @@ Do these before you slow the whole year down:
 4. **Out loud first.** Push a button for each sound in *sun*, then slide them together, with no letters. Then put the letters on the buttons.
 5. **Letters, not pictures.** When your child guesses, cover the picture and touch the first letter. "Say each sound. Now slide."
 6. **Read a book made of words they can sound out, every day.** Read yesterday's again before today's. Easy and smooth is the goal, not new.
-7. **You read the rest.** Go on reading them stories, science and history far above what they can read. Let them tell you answers while you write. Slow reading must not hold back everything else they can learn.
+7. **You read the rest.** Go on reading them stories, science and history far above what they can read. Let them tell you answers while you write. Slow reading must not hold back everything else they can learn. From Grade 2 on, "Catching up" under [Settings](#/settings) can plan it: a short word lesson a day from a lower grade, beside their own grade's stories.
 
 Keep math, science and history at their own pace. They don't have to wait for reading.
 

@@ -103,7 +103,7 @@ export function withSetup(
 		setup.placedLevel = choice.level
 		setup.placedOn = choice.placedOn
 		setup.subjects = placedSubjects(choice.level, choice.strands, choice.catchUp)
-		if (choice.catchUp) setup.catchUp = choice.catchUp
+		if (choice.catchUp && Object.keys(choice.catchUp).length > 0) setup.catchUp = choice.catchUp
 	} else if (!choice.unitId && prev.strands) {
 		setup.strands = prev.strands
 		setup.placedLevel = prev.placedLevel
@@ -143,29 +143,37 @@ function gradeOf(lesson: string | undefined): LevelId | undefined {
 	return at && !SUBJECT_LEVELS.includes(at) ? SUBJECT_LEVELS[0] : at
 }
 
+/** What the starting check offers a child who is well behind. */
+export interface CatchUpOffer {
+	/** The grade they catch up to: the level the family starts in. */
+	readonly level: LevelId
+	/** The grade math starts from, when the parent is asked how it catches up. */
+	readonly math?: LevelId | undefined
+	/** The grade the word lessons start from. */
+	readonly reading?: LevelId | undefined
+}
+
 /**
- * What the starting check offers a child who is well behind their usual grade: math from Grade 2 when it is two
- * grades back or more, word lessons from Grade 3 when reading words is behind at all. Null when neither is.
+ * Math two grades back or more is asked about, for the quick way leaves units out: the family then starts in the
+ * child's usual grade, whatever else is behind. Word lessons, which leave nothing out, are offered from Grade 3
+ * when reading words is behind the level at all. Null when there is neither.
  */
 export function catchUpFor(
 	usual: LevelId,
 	placed: LevelId,
 	strands: StrandStarts,
-): { readonly level: LevelId; readonly catchUp: CatchUp } | null {
+): CatchUpOffer | null {
 	const at = (l: LevelId) => LEVEL_IDS.indexOf(l)
-	const level = at(placed) > at(usual) ? placed : usual
-	const behind = (lesson: string | undefined) => {
-		const from = gradeOf(lesson)
-		return from && SUBJECT_LEVELS.includes(level) ? at(level) - at(from) : 0
-	}
-	const math = behind(strands.math)
-	const words = at(level) >= at("g3") && behind(strands.phonics) > 0
-	if (math < 2 && !words) return null
-	const catchUp = catchUpOf(level, gradeOf(strands.math), {
-		math: true,
-		...(words ? { reading: gradeOf(strands.phonics) } : {}),
-	})
-	return { level, catchUp }
+	const behind = (level: LevelId, from: LevelId | undefined) =>
+		from && SUBJECT_LEVELS.includes(level) ? at(level) - at(from) : 0
+	const goal = at(placed) > at(usual) ? placed : usual
+	const [math, words] = [gradeOf(strands.math), gradeOf(strands.phonics)]
+	const asked = behind(goal, math) >= 2
+	const level = asked ? goal : placed
+	const reading = at(level) >= at("g3") && behind(level, words) > 0
+	return asked || reading
+		? { level, ...(asked ? { math } : {}), ...(reading ? { reading: words } : {}) }
+		: null
 }
 
 /** Settings with the family's way of catching up. */

@@ -466,12 +466,12 @@ const UpdateKid = tool("update_kid", {
 		),
 		catchUp: opt(
 			Schema.Struct({
-				math: opt(Schema.Boolean),
+				math: opt(Schema.Union([Schema.Boolean, Schema.Literal("every")])),
 				extraMath: opt(Schema.Boolean),
 				reading: opt(Schema.String),
 			}).annotate({
 				description:
-					"For a kid behind their own level, when the parent wants to catch up; keep level at the grade they are catching up to. math: true, with subjects.math at the grade math starts from, takes only the units later math is built on, then all of their own level's; it leaves out most shapes, measuring and charts, so say so. extraMath: true adds a second math lesson on four days a week. reading: a level (or \"none\" to stop) gives one short word lesson a day from there, for a kid who can't read words smoothly, while the rest of their English stays and its texts are read aloud to them. get_plan says how many weeks are left to their own level: pass it on as the pace if every lesson is done, never as a promise, and say that it can take more than a year and is no shame. A unit the kid already knows: give its check first (get_unit) and, if they pass, mark_done with its check keys from get_plan (passOver); its lessons are then passed over.",
+					'For a kid behind their own level, when the parent wants to catch up; keep level at the grade they are catching up to. math: true, with subjects.math at the grade math starts from, takes only the units later math is built on, then all of their own level\'s; it leaves out most shapes, measuring and charts. math: "every" takes every unit of the grades between, which is slower and leaves nothing out. Ask the parent which, and never choose for them. extraMath: true adds a second math lesson on four days a week. reading: a level (or "none" to stop) gives one short word lesson a day from there, for a kid who can\'t read words smoothly, while the rest of their English stays and its texts are read aloud to them. get_plan says how many weeks are left to their own level: pass it on as the pace if every lesson is done, never as a promise, and say that it can take more than a year and is no shame. A unit the kid already knows: give its check first (get_unit) and, if they pass, mark_done with its check keys from get_plan (passOver); its lessons are then passed over.',
 			}),
 		),
 		timers: opt(
@@ -688,7 +688,7 @@ export interface FamilyDesk {
 			readonly timers?: boolean | undefined
 			readonly catchUp?:
 				| {
-						readonly math?: boolean | undefined
+						readonly math?: boolean | "every" | undefined
 						readonly extraMath?: boolean | undefined
 						readonly reading?: string | undefined
 				  }

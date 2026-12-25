@@ -735,6 +735,8 @@ describe("an agent", () => {
 		expect((await tool("update_kid", { catchUp: { reading: "g7" } })).failed).toBe(true)
 		await tool("undo")
 		expect(await kept()).toEqual({ math: true })
+		await tool("update_kid", { catchUp: { math: "every" } })
+		expect(await kept()).toEqual({ math: "every" })
 	})
 
 	test("undo puts back a child's notes, level and grades, and pictures, each in its turn", async () => {

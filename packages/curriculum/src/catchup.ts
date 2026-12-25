@@ -1,10 +1,11 @@
 /**
  * Catching up: the shortest honest way back to a child's own grade, for a family that asks for it.
  *
- * Math: from the grade where the child is, only the units that are the major work of their grade, then all of
- * the child's own grade. Which work is major is Student Achievement Partners' list for the Common Core ("Focus
- * in Mathematics", achievethecore.org/page/634). It adds the two units behind a fluency those pages ask for that
- * isn't major work. The same pages warn that what is left out leaves gaps, so the app says that it is left out.
+ * Math: from the grade where the child is, only the units that are the major work of their grade, or every unit
+ * if the parent would rather, then all of the child's own grade. Which work is major is Student Achievement
+ * Partners' list for the Common Core ("Focus in Mathematics", achievethecore.org/page/634). It adds the units
+ * behind fluencies those pages ask for that aren't major work. The same pages warn that what is left out leaves
+ * gaps, so the app says that it is left out.
  *
  * Reading: the word lessons of the lower grades, a few minutes a day beside the child's own grade's English,
  * whose texts the grown-up reads aloud.
@@ -15,8 +16,8 @@ import type { LevelId } from "./types"
 import type { Step, Track } from "./year"
 
 export interface CatchUp {
-	/** Math goes by the units the child's grade stands on, from the grade math is in now. */
-	readonly math?: true
+	/** Math goes up to the child's grade from the one it is in now: by the units that grade stands on, or by every unit. */
+	readonly math?: true | "every"
 	/** A second math lesson on four days a week. */
 	readonly extraMath?: true
 	/** The grade the word lessons start from. */
@@ -34,8 +35,8 @@ export function catchUpOf(level: LevelId, math: LevelId | undefined, kept: unkno
 	const from = LEVEL_IDS.find((l) => l === reading)
 	const behind = math !== undefined && at(math) >= FIRST && at(math) < at(level)
 	return {
-		...(on === true && behind ? { math: true } : {}),
-		...(on === true && behind && extraMath === true ? { extraMath: true } : {}),
+		...((on === true || on === "every") && behind ? { math: on } : {}),
+		...((on === true || on === "every") && behind && extraMath === true ? { extraMath: true } : {}),
 		...(from && at(from) >= FIRST && at(from) < at(level) ? { reading: from } : {}),
 	}
 }
@@ -44,6 +45,10 @@ export function catchUpOf(level: LevelId, math: LevelId | undefined, kept: unkno
 export const levelsUpTo = (from: LevelId, to: LevelId): LevelId[] =>
 	LEVEL_IDS.slice(at(from), at(to))
 
+/**
+ * The clusters marked "Major" in Student Achievement Partners' "Where to Focus" pages for Kindergarten to Grade 8
+ * (achievethecore.org/page/634), read from the marks on the pages themselves.
+ */
 const MAJOR = new Set(
 	[
 		"K.CC.A K.CC.B K.CC.C K.OA.A K.NBT.A",
@@ -54,6 +59,7 @@ const MAJOR = new Set(
 		"5.NBT.A 5.NBT.B 5.NF.A 5.NF.B 5.MD.C",
 		"6.RP.A 6.NS.A 6.NS.C 6.EE.A 6.EE.B 6.EE.C",
 		"7.RP.A 7.NS.A 7.EE.A 7.EE.B",
+		"8.EE.A 8.EE.B 8.EE.C 8.F.A 8.F.B 8.G.A 8.G.B",
 	].flatMap((grade) => grade.split(" ")),
 )
 /** Fluencies the same pages require that aren't in a major cluster: adding to 1,000, long division, decimals. */
@@ -79,7 +85,10 @@ export const isBelow = (track: Track, step: Pick<Step, "unitId">): boolean => {
 const checksOf = (track: Track, unitId: string) =>
 	track.steps.filter((s) => s.unitId === unitId && !s.lessonId && !s.ready)
 
-/** Units of catching-up tracks whose check is done and whose lessons aren't all: the child knew the rest. */
+/**
+ * Units below the child's own grade whose check is done and whose lessons aren't all: the child knew the rest.
+ * In the child's own grade a check ticked early takes nothing off the plan.
+ */
 export function passedOver(
 	tracks: readonly Track[],
 	done: ReadonlySet<string>,
@@ -87,6 +96,7 @@ export function passedOver(
 	return tracks.flatMap((track) => {
 		if (!track.catchUp) return []
 		return [...new Set(track.steps.map((s) => s.unitId))].flatMap((unitId) => {
+			if (!isBelow(track, { unitId })) return []
 			const checks = checksOf(track, unitId)
 			const left = track.steps.some((s) => s.unitId === unitId && s.lessonId && !done.has(s.key))
 			const passed = checks.length > 0 && checks.every((s) => done.has(s.key))

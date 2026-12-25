@@ -18,7 +18,7 @@ const scene = Effect.fnUntraced(function* (settings: typeof DEFAULT_SETTINGS) {
 	return s.shared(Settings, settings).shared(Attempts, []).shared(Played, {}).shared(Log, [])
 })
 const says = (words: string) => Locator.text(words, { exact: false })
-const math = HtmlLocator.role("checkbox", { name: "Math: only what Grade 6 is built on" })
+const math = HtmlLocator.label("Getting math from Grade 4 to Grade 6")
 
 describe("Catching up, in Settings", () => {
 	test("is offered below the child's grade, and says when it gets there", () =>
@@ -32,8 +32,13 @@ describe("Catching up, in Settings", () => {
 					const s = yield* scene(behind)
 					const words = HtmlLocator.label("Word lessons from a lower grade")
 					const picked = Settings.set(withCatchUp(behind, { reading: "g2" }))
+					const every = Settings.set(withCatchUp(behind, { math: "every" }))
+					;(yield* scene(behind))
+						.change(math, "every")
+						.expectExact(every)
+						.resolve(every, Component.noop)
 					s.expect(math)
-						.toExist()
+						.toHaveValue("stay")
 						.expect(says("Reaches Grade 6 math about"))
 						.toBeAbsent()
 						.change(words, "g2")
