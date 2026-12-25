@@ -32,7 +32,7 @@ Each lesson runs over two days of about 30 minutes: day 1 teaches, day 2 practic
 - A tablet or computer with a children's dictionary, used together with you, if you have one
 - A glass of ice water
 - A paper bag and 10 small objects in two colors, such as crayons or blocks
-- A small toy to hide, and family photos if you have them
+- A small toy to hide, and photos of people doing things, yours or from a magazine
 - A chapter book or nonfiction book your child is reading
 - Paper and pencils
 

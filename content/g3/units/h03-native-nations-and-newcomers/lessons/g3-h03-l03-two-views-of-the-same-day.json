@@ -56,7 +56,7 @@
           { "type": "problem", "text": "Why might about 90 Wampanoag men have come to Plymouth that day?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Battiste Good's band chose one picture for each year. What can a record like that do well? What can't it do?", "answer": "lines", "lines": 3 },
           { "type": "problem", "text": "A new road is opened. The mayor writes about it, and so does a woman whose shop was knocked down for it. What will each one put in? Why?", "answer": "lines", "lines": 3 },
-          { "type": "problem", "text": "Draw one picture to stand for your last year. Then write who else in your family might have chosen a different picture, and what it would be.", "answer": "space", "space": 2.4 }
+          { "type": "problem", "text": "Draw one picture to stand for your last year. Then write who else you know might have chosen a different picture, and what it would be.", "answer": "space", "space": 2.4 }
         ]
       }
     ]
@@ -113,7 +113,7 @@
         "answer": 0,
         "hints": ["Whose memories was it meant to keep?", "Could one person remember what mattered to everybody?"]
       },
-      { "type": "done", "say": "You can ask good questions about who made a record, and why.", "offscreen": "Find a family photo. Who took it? What might they have been thinking?" }
+      { "type": "done", "say": "You can ask good questions about who made a record, and why.", "offscreen": "Find a photo of people. Who took it? What might they have been thinking?" }
     ]
   }
 }

@@ -13,7 +13,7 @@ Grade 5 compares stories in the same genre. When two stories share a genre and a
 About 12 minutes.
 
 - Read both mysteries yourself once. Print them in large type. (5 min)
-- Set up a tiny mystery: move the salt shaker (or the TV remote) into a cupboard. Where it usually sits, leave a red herring, such as a pet's toy or a sibling's sock, and a real clue: a sticky note in your handwriting that says "Refill." (2 min)
+- Set up a tiny mystery: move the salt shaker (or the TV remote) into a cupboard. Where it usually sits, leave a red herring, such as a pet's toy or a stuffed animal, and a real clue: a sticky note in your handwriting that says "Refill." (2 min)
 - On a large sheet of paper, draw a chart with three columns, The Missing Trophy, Both and The Flour Footprints, and five rows: What's missing, Who is blamed and why, Clues and red herrings, How it's solved, Theme. (3 min)
 - Gather sticky notes and a pencil. (2 min)
 
@@ -87,9 +87,9 @@ Biscuit got a dog biscuit. He didn't seem to think it was a fair trade.
 
 **Do:** Bring your child to the empty spot. Say the salt is missing and you need it for dinner.
 
-**Say:** "We have a mystery. Who took it? What's your evidence?"
+**Say:** "We have a mystery, and you're the detective. Who took it? What's your evidence?"
 
-**Your child:** Almost always grabs the toy or sock: "The dog did it!" Ask "Is that proof, or just near the spot? What else is here?" When they read the note and find the shaker, say "The toy was a red herring, a clue that points the wrong way. Both of today's mysteries have one."
+**Your child:** Almost always grabs the toy: "The dog did it!" Ask "Is that proof, or just near the spot? What else is here?" When they read the note and find the shaker, say "The toy was a red herring, a clue that points the wrong way. Both of today's mysteries have one."
 
 ### Step 2. Predict: two mysteries, two stopping points (9 min)
 

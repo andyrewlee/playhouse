@@ -33,7 +33,7 @@ About 10 minutes.
 
 **Do:** Hand your child the empty jar. Act puzzled.
 
-**Say:** "This was full of crackers yesterday. What happened?"
+**Say:** "I need a detective. This was full of crackers yesterday. What happened?"
 
 **Your child:** Almost always, "You ate them!" Ask, "Do you know that, or do you think that? Did you see me eat them?" ("No... I just think so.") "So right now, you don't know. You wonder, or maybe you suspect. Let's find out."
 

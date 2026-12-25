@@ -173,9 +173,9 @@ The grown-up writes a cause on each card: five from the lesson ("Workers had to 
 
 ### Before and after timeline (10 min)
 
-**You need:** a long strip of paper, a marker, crayons, a grandparent or older relative to call
+**You need:** a long strip of paper, a marker, crayons, someone older to ask
 
-Your child calls an older relative and asks "What changed in your life because of something new, like a highway or a cell phone?" They draw a timeline with the new thing in the middle, life before it on the left and after it on the right, and write two effects that start with "As a result". Then they add the railroad the same way: a wagon and "5 or 6 months" before 1869, a train and "about a week" after.
+Your child calls or visits someone older, such as a grandparent or a neighbor, and asks "What changed in your life because of something new, like a highway or a cell phone?" They draw a timeline with the new thing in the middle, life before it on the left and after it on the right, and write two effects that start with "As a result". Then they add the railroad the same way: a wagon and "5 or 6 months" before 1869, a train and "about a week" after.
 
 ## Connect to life
 

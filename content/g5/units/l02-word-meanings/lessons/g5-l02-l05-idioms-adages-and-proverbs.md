@@ -23,8 +23,8 @@ About 6 minutes if you print the cards, 10 if you write them.
 - **Warm-up:** "When Aunt Lila says break a leg, does she want anyone hurt? So what does she want?"
 - **Ask, don't tell:** "What would it mean word for word? What does the situation tell you it really means?" "Is this a phrase tucked inside a sentence, or a whole sentence of advice?" "Who might say this saying, and when?" "What will happen if you take Grandma's saying literally?"
 - **If your child is stuck:** Picture the literal version together first ("a cloud sitting on top of you"), laugh, then ask, "Now, what's going on in the sentence? Is the person at a party or at home in bed?"
-- **When they get it right:** "Which part of the sentence gave it away? How do you know it's not the word-for-word meaning?" Then: "Tell me a time in our family when someone could have said that."
-- **Come back to it:** In two days, use one idiom at dinner without warning and see if your child catches it. Next week, ask an older relative for a saying from their childhood and what it means.
+- **When they get it right:** "Which part of the sentence gave it away? How do you know it's not the word-for-word meaning?" Then: "Tell me a time when someone we know could have said that."
+- **Come back to it:** In two days, use one idiom at dinner without warning and see if your child catches it. Next week, ask someone older for a saying from their childhood and what it means.
 
 ## Day 1: Teach
 
@@ -95,7 +95,7 @@ In the app's game, have your child say the word-for-word meaning first and the r
 
 ## If your child is ready for more
 
-- Ask a relative for a saying from another language and compare it with an English one that means the same thing.
+- Ask someone you know for a saying from another language and compare it with an English one that means the same thing.
 - Your child writes a three-line scene where a character uses a saying that turns out to be wrong for the moment.
 - Find two sayings that disagree (Haste makes waste, but the early bird catches the worm) and decide when each one wins.
 

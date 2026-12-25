@@ -187,7 +187,7 @@ This game is about everyday events, not the hard history in this lesson. Write s
 
 **You need:** dominoes
 
-Set up a line and take away one piece from the middle before you push. What didn't happen? Now think of a real "missing domino" in your family's story.
+Set up a line and take away one piece from the middle before you push. What didn't happen? Now think of a real "missing domino" in a story you know well, your own or one from a book.
 
 ## Connect to life
 

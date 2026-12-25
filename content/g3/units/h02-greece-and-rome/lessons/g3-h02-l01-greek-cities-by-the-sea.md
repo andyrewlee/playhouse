@@ -153,7 +153,7 @@ Clear away the model, the timeline and the passage. For problem 6, the timeline 
 ## If your child needs more support
 
 - Use only two cities and one ridge in the model, and act out the donkey and the ship with your fingers.
-- Do the timeline with your child's own life first: three family events above the line and three things a friend did below it.
+- Do the timeline with your child's own life first: three things they remember above the line and three things a friend did below it.
 
 ## If your child is ready for more
 

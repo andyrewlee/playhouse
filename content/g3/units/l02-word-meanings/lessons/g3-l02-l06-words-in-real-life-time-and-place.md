@@ -13,7 +13,7 @@ Knowing a word means more than knowing its definition. A child owns the word gen
 About 8 minutes if you print the cards, 10 if you write them.
 
 - **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-l02-l06-cards-to-cut.pdf), or write them by hand.
-- Find two or three family photos where people are doing something (a birthday, a trip, cooking), on paper or a phone.
+- Find two or three photos, yours or from a magazine, where people are doing something (a birthday, a trip, cooking), on paper or a phone.
 - On index cards, write these people words, one per card: friendly, helpful, patient, generous, curious, honest, brave, cheerful.
 - On cards with a star in the corner, write time words: first, later, meanwhile, after that, until, during, the next morning, after dinner that night.
 - On cards with a circle in the corner, write place words: beneath, beside, nearby, across, behind, above, in the distance, throughout.
@@ -22,7 +22,7 @@ About 8 minutes if you print the cards, 10 if you write them.
 
 ## Questions to ask
 
-- **Warm-up:** With a family photo: "What do you notice? What do you wonder?"
+- **Warm-up:** With a photo: "What do you notice? What do you wonder?"
 - **Ask, don't tell:** "Who do you know who is patient? What did they do that shows it?" "Is that helpful, or is it generous? Why?" "Does this card answer when, or where?" "What if I took meanwhile out of the sentence? What would change?"
 - **If your child is stuck:** Give a family example first: "When you shared your crayons with your cousin, you were generous." Then shrink it: "Who shared something with you this week?" For time and place: "Does it answer the question when? Or where?"
 - **When they get it right:** "How do you know that word fits? Tell me what they did." Then somewhere new: "Is there a character in your book who is curious? Show me the page."
@@ -30,9 +30,9 @@ About 8 minutes if you print the cards, 10 if you write them.
 
 ## Day 1: Teach
 
-### Step 1. Hook: notice and wonder with a family photo (4 min)
+### Step 1. Hook: notice and wonder with a photo (4 min)
 
-**Do:** Show a family photo where people are doing something. Write down what your child says.
+**Do:** Show a photo where people are doing something. Write down what your child says.
 
 **Say:** "What do you notice? What do you wonder?"
 

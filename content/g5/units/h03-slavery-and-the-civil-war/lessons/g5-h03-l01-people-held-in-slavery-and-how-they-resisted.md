@@ -192,7 +192,7 @@ Choose one person from this list: Frederick Douglass, Harriet Tubman, William St
 
 ## Connect to life
 
-Ask an older relative about something that everyone in the family tells differently. What did each person see? If your family's own history runs through slavery, you may have names, or gaps where names should be. Both are worth talking about.
+Ask someone older about a day that everyone who was there tells differently. What did each person see? If your family's own history runs through slavery, you may have names, or gaps where names should be. Both are worth talking about.
 
 ## Sources
 

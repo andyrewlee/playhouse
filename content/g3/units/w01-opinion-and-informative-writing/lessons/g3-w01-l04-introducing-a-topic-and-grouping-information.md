@@ -156,7 +156,7 @@ Add a card: "Penguins live on fish, squid and krill." (To live on something mean
 1. "What does the introduction of an informative piece do?" **Answer:** Names the topic, gets the reader interested and tells what the reader will learn.
 2. "What's a heading for?" **Answer:** It tells the reader what one section is about, so the facts that belong together are together.
 3. "Sort these into two groups and name them: 'Cows eat grass.' 'Cows live on farms.' 'Horses eat hay.' 'Horses live in stables.'" **Answer:** What they eat (grass, hay) and Where they live (farms, stables). Cows and Horses is fine too if your child explains it.
-4. "Plan an informative piece about a holiday your family celebrates: an introduction and two headings with facts under each." **Answer:** Answers vary. An introduction that names the topic and previews the sections, two headings that each name a group, and facts that fit under each.
+4. "Plan an informative piece about a holiday or a special day you know well: an introduction and two headings with facts under each." **Answer:** Answers vary. An introduction that names the topic and previews the sections, two headings that each name a group, and facts that fit under each.
 
 **Mastery:** 3 of 4 correct, including item 4 with grouped facts under two fitting headings. If not yet, play Fact sort race with the penguin cards and try item 4 again with a new topic.
 

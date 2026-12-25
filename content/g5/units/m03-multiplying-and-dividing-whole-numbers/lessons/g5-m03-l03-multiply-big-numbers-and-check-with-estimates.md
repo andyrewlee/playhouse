@@ -21,7 +21,7 @@ About 5 minutes.
 - **Warm-up:** "Round 3,948 to the nearest thousand. What is 4,000 × 20? 4,000 × 25?" If 4,000 × 25 is hard, think of 4 quarters making a dollar: 4 × 25 = 100, so 4,000 × 25 = 100,000.
 - **Ask, don't tell:** "Before we multiply, about how many hours old do you think you are? More than 10,000? More than a million?" "365 × 144 has a three-digit second factor. How many rows do you predict? How many zeros will the last row start with?" "Why can an estimate catch my mistake even though it isn't exact?"
 - **If your child is stuck:** Narrow it to the next row: "You've done 365 × 4. Put your finger on the 4 in the middle of 144. What is it worth? So this row is 365 times what?" Write "× ones", "× tens" and "× hundreds" beside the rows together.
-- **When they get it right:** "How do you know your answer is reasonable?" "Which rounded numbers did you choose, and why?" Try it somewhere new: "How many hours old is your grandparent? Estimate first."
+- **When they get it right:** "How do you know your answer is reasonable?" "Which rounded numbers did you choose, and why?" Try it somewhere new: "How many hours old is the oldest person you know? Estimate first."
 - **Come back to it:** Two days later, ask for an estimate and the exact product of 2,748 × 63. (About 180,000; 173,124.) Next week, write a made-up wrong product and ask your child how they can tell without solving it.
 
 ## Day 1: Teach

@@ -34,7 +34,7 @@ What is freedom worth? The people in this unit answered with what they were read
 ## What children get wrong, and why
 
 - **"Lincoln freed everyone."** One hero is easier to remember than thousands. Ask who else was working on it.
-- **"It was long ago, and it's fixed."** A century is hard to imagine at ten. Use the timeline, and ask who in your family was alive in 1965.
+- **"It was long ago, and it's fixed."** A century is hard to imagine at ten. Use the timeline, and ask who you both know that was alive in 1965.
 - **"They were just sad."** Books often show only suffering. Ask, "What was that person planning?"
 
 ## Try it yourself

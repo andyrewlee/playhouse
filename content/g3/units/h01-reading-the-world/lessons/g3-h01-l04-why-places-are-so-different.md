@@ -188,7 +188,7 @@ Breathe on the cold metal. Where did the drops come from? They were in your brea
 
 ## Connect to life
 
-Look at the weather for three places your family cares about: where a grandparent lives, where a favorite team plays, where a food in your kitchen was grown. Before you open the app, everyone guesses which is warmest, and gives a reason from the three causes.
+Look at the weather for three places your family cares about: where a friend or relative lives, where a favorite team plays, where a food in your kitchen was grown. Before you open the app, everyone guesses which is warmest, and gives a reason from the three causes.
 
 ## Sources
 

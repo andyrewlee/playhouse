@@ -42,7 +42,7 @@ About 10 minutes, before your child sees anything.
 
 **Do:** Put out X and Y with no explanation.
 
-**Say:** "Somebody took the labels off. One of our four white powders is in this cup. If I guess wrong, the cookies are ruined. What should I do?"
+**Say:** "The labels have come off. One of our four white powders is in this cup. If I guess wrong, the cookies are ruined. What should I do?"
 
 **Your child:** "Taste it!" Say, "What if it had come from under the sink? Find me a way that would always be safe."
 

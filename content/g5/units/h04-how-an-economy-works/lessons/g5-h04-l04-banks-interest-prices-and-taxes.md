@@ -179,9 +179,9 @@ One of you is the banker, with 20 beans. The other is a town of savers and build
 
 ### The Same Basket (10 min)
 
-**You need:** a store flyer or website, an older relative, paper
+**You need:** a store flyer or website, someone older to ask, paper
 
-Choose five ordinary things, such as bread, milk, a stamp, a haircut and a movie ticket. Write down what they cost now. Ask an older relative what each cost when they were ten. Did they all rise by about the same amount? Then ask what people earned back then. Why does that matter?
+Choose five ordinary things, such as bread, milk, a stamp, a haircut and a movie ticket. Write down what they cost now. Ask the older person what each cost when they were ten. Did they all rise by about the same amount? Then ask what people earned back then. Why does that matter?
 
 ## Connect to life
 

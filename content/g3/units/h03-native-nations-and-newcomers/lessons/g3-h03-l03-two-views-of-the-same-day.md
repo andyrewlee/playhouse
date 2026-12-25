@@ -145,7 +145,7 @@ Put away the notes and the passage. Tell your child, "Some of these are about 16
 5. Why might about 90 Wampanoag men have come to Plymouth that day?
 6. Battiste Good's band chose one picture for each year. What can a record like that do well? What can't it do?
 7. A new road is opened. The mayor writes about it, and so does a woman whose shop was knocked down for it. What will each one put in? Why?
-8. Draw one picture to stand for your last year. Then write who else in your family might have chosen a different picture, and what it would be.
+8. Draw one picture to stand for your last year. Then write who else you know might have chosen a different picture, and what it would be.
 
 **Answer key:** 1. Something from the past that tells us about it, such as a letter, a picture or a story passed down. 2. Edward Winslow, to a friend in England. 3. About half the English had died in the first year; sicknesses from Europe had killed most of the people in many Wampanoag towns. 4. So that more people would come and help the town. 5. They probably heard the guns and came to see what was wrong, since they had agreed to help each other. 6. It helps a people remember their years in order; it can't give every detail unless someone tells the story. 7. The mayor might write about faster travel; the shop owner about what she lost. Each writes what the road did for them. 8. Any picture, with another person's choice and a reason.
 
@@ -188,7 +188,7 @@ Learn from the winter count keepers, who talked with their people before a year 
 
 ## Connect to life
 
-Ask two relatives about the same day. If your family keeps Thanksgiving, your child might like to tell everyone what Winslow wrote and what he didn't. Native people spend that day in different ways, some with a family meal and some in mourning.
+Ask two people about the same day. If your family keeps Thanksgiving, your child might like to tell everyone what Winslow wrote and what he didn't. Native people spend that day in different ways, some with a family meal and some in mourning.
 
 ## Sources
 
