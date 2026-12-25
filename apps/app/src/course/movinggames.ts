@@ -11,6 +11,7 @@ import {
 	WORD_GAMES,
 	type CourseLesson,
 	type CourseUnit,
+	type LevelId,
 	type PlaySpec,
 	type UnitWord,
 } from "@playhouse/curriculum"
@@ -18,8 +19,15 @@ import { isMoving } from "../engine/gradegames"
 import { personalize } from "./personalize"
 import { gamesForLesson, ofLesson } from "./practice"
 import type { Pace } from "../engine/types"
-import { fromScreens, questionsFor, type AskContext } from "../play/questions"
+import {
+	fromScreens,
+	questionsFor,
+	ROUNDS_PER_GAME,
+	wordsToAsk,
+	type AskContext,
+} from "../play/questions"
 import { COURSE, courseLesson, courseUnit } from "./data"
+import { smallRounds } from "./small"
 
 export interface MovingGame {
 	readonly id: string
@@ -67,17 +75,38 @@ const STYLES: readonly Ready[] = PLAY_STYLES.map(({ id, about, spec }) => ({
 /** Before Kindergarten children add within five. */
 const WITHIN_FIVE: PlaySpec["ask"] = { from: "sums", values: [1, 2], upTo: 5 }
 
+/** And count a little further each time, always from one. */
+const COUNT_TO: Partial<Record<LevelId, readonly number[]>> = { k1: [5, 8, 10], k2: [8, 10, 12] }
+/** A Kindergarten lesson says how far it counts; until the ones about a hundred that is to twenty. */
+const FAR = /\b(?:to|than|past) (?:about )?(\d{2,3})\b/g
+
+/** The counting march, as far as the lesson counts. */
+function countFor(lesson: CourseLesson, ask: PlaySpec["ask"]): PlaySpec["ask"] {
+	const ends = COUNT_TO[lesson.level]
+	if (ends)
+		return {
+			from: "mine",
+			rounds: ends.map((times) => ({ aim: "do", say: `March and count to ${times}.`, times })),
+		}
+	if (ask.from !== "count" || lesson.level !== "k3") return ask
+	const says = `${lesson.title}. ${lesson.objective}`
+	const upTo = Math.max(20, ...[...says.matchAll(FAR)].map((m) => Number(m[1])))
+	return upTo < 100 && !/\bhundred\b/.test(says) ? { ...ask, by: [1], upTo } : ask
+}
+
 const skillGames = (lesson: CourseLesson): readonly Ready[] =>
 	SKILL_GAMES.filter(({ codes }) =>
 		lesson.standards.some((s) => codes.some((code) => s === code || s.startsWith(`${code}.`))),
 	).map((game) =>
 		game.id === "add-up" && isPrekLevel(lesson.level)
 			? { ...game, spec: { ...game.spec, ask: WITHIN_FIVE } }
-			: game,
+			: game.id === "count-march"
+				? { ...game, spec: { ...game.spec, ask: countFor(lesson, game.spec.ask) } }
+				: game,
 	)
 
 const wordGames = (lesson: CourseLesson): readonly Ready[] =>
-	wordsBy(lesson).length < FEWEST_WORDS ? [] : WORD_GAMES
+	wordsToAsk(wordsBy(lesson)) < ROUNDS_PER_GAME ? [] : WORD_GAMES
 
 /** `list` starting `by` places on, and round to its start. */
 const turned = <T>(list: readonly T[], by: number): readonly T[] =>
@@ -118,8 +147,6 @@ export function movingGames(lesson: CourseLesson): MovingGame[] {
 	return [...all.filter((game) => game.own), ...ready]
 }
 
-/** With fewer words than this there is nothing to choose between. */
-const FEWEST_WORDS = 4
 /** Children read the words themselves from here on. */
 const READS_WORDS = 2
 
@@ -184,6 +211,7 @@ export const askFrom = (seed: number, pace: Pace, name = ""): AskContext => ({
 	},
 	words: wordsBy,
 	before: (lesson) => lessonsBefore(lesson).map((each) => personalize(each, name)),
+	small: smallRounds,
 	games: (lesson) => {
 		const made = { ...lesson }
 		delete made.games
@@ -191,19 +219,22 @@ export const askFrom = (seed: number, pace: Pace, name = ""): AskContext => ({
 	},
 })
 
-/** Whether the lesson has questions of its own a moving game can ask. */
-const hasQuestions = (lesson: CourseLesson): boolean =>
-	fromScreens(lesson).length > 0 ||
-	questionsFor(
-		{
-			kind: "play",
-			title: "",
-			you: "hands",
-			rounds: 1,
-			ask: { from: "lesson", lesson: lesson.id },
-		},
-		askFrom(1, "steady"),
-	).length > 0
+const enough = new WeakMap<CourseLesson, boolean>()
+
+/** Whether a moving game has enough to ask from the lesson: one that is over at once only disappoints. */
+function hasQuestions(lesson: CourseLesson): boolean {
+	if (fromScreens(lesson).length >= ROUNDS_PER_GAME) return true
+	const known = enough.get(lesson)
+	if (known !== undefined) return known
+	const has =
+		questionsFor(
+			{ kind: "play", title: "", you: "hands", ask: { from: "lesson", lesson: lesson.id } },
+			askFrom(1, "steady"),
+		).length >= ROUNDS_PER_GAME
+	// its screens come with its level's part of the course; before that nothing is known
+	if (lesson.interactive?.screens) enough.set(lesson, has)
+	return has
+}
 
 /** Whether there is any moving game to play for a lesson. */
 export const canMove = (lesson: CourseLesson): boolean =>

@@ -21,7 +21,7 @@ import {
 } from "@playhouse/curriculum"
 import { standsAlone } from "../course/alone"
 import type { GameSpec } from "../engine/gradegames"
-import { makeRng, nearNumbers, randInt, shuffle, type Rng } from "../engine/rng"
+import { cycle, makeRng, nearNumbers, randInt, shuffle, type Rng } from "../engine/rng"
 import { generateRounds } from "../engine/rounds"
 import type { Pace, Visual } from "../engine/types"
 import { choicesToRead, namesToSay, spokenLine } from "../islands/player/rules"
@@ -86,6 +86,8 @@ export interface AskContext {
 	readonly words: (lesson: CourseLesson) => readonly UnitWord[]
 	/** The lessons of its subject before one, those of its unit first. */
 	readonly before: (lesson: CourseLesson) => readonly CourseLesson[]
+	/** Rounds for what a young child's lesson teaches that no practice game asks (course/small.ts). */
+	readonly small: (lesson: CourseLesson) => readonly PlayRound[]
 }
 
 /** The words of a thing that is only words, or null when it has a picture. */
@@ -329,6 +331,9 @@ export function fromGame(spec: GameSpec, pace: Pace, seed: number): Question[] {
 	})
 }
 
+/** Times tables go up to this. */
+const TABLES = 10
+
 type From<K> = Extract<PlaySpec["ask"], { from: K }>
 
 function facts(ask: From<"facts">, rng: Rng, n: number): Question[] {
@@ -345,8 +350,10 @@ function facts(ask: From<"facts">, rng: Rng, n: number): Question[] {
 			const answer = table === undefined ? randInt(rng, 0, upTo - b) : randInt(rng, 0, upTo)
 			return { fact: `${answer + b} − ${b}`, answer }
 		}
-		const a = table ?? randInt(rng, 2, Math.max(2, Math.floor(upTo / 2)))
-		const b = randInt(rng, 1, table === undefined ? Math.max(1, Math.floor(upTo / a)) : upTo)
+		// facts to know by heart are those of the tables: 6 × 7 and 56 ÷ 8, never 33 × 3
+		const most = Math.min(Math.floor(upTo / 2), Math.max(TABLES, Math.floor(Math.sqrt(upTo))))
+		const a = table ?? randInt(rng, 2, most)
+		const b = randInt(rng, 1, table === undefined ? Math.min(most, Math.floor(upTo / a)) : upTo)
 		return op === "×"
 			? { fact: `${a} × ${b}`, answer: a * b }
 			: { fact: `${a * b} ÷ ${a}`, answer: b }
@@ -394,11 +401,19 @@ const OTHER_WORDS: Partial<Record<Numbers["rule"], (of: number) => string>> = {
 const SORTED = 3
 
 function numbers(ask: Numbers, rng: Rng, n: number): Question[] {
+	if (ask.ofs !== undefined) {
+		// a new number to go by each time
+		const { ofs, ...rest } = ask
+		return cycle(rng, ofs, n).flatMap((of) => numbers({ ...rest, of }, rng, 1))
+	}
 	const of = ask.of ?? 1
 	const { rule } = ask
 	if (rule === "makes")
-		return Array.from({ length: n }, () => {
-			const have = randInt(rng, 1, of - 1)
+		return cycle(
+			rng,
+			Array.from({ length: of - 1 }, (_, i) => i + 1),
+			n,
+		).map((have) => {
 			const answer = of - have
 			const others = nearNumbers(rng, answer, 3, 0, of)
 			const choices = shuffle(rng, [answer, ...others.filter((v) => v !== answer)])
@@ -411,7 +426,9 @@ function numbers(ask: Numbers, rng: Rng, n: number): Question[] {
 			}
 		})
 	const name = RULE_WORDS[rule](of)
-	const all = Array.from({ length: ask.max - ask.min + 1 }, (_, i) => ask.min + i)
+	// nobody looks for a factor of 12 among numbers past 12
+	const max = rule === "factors-of" ? Math.min(ask.max, of) : ask.max
+	const all = Array.from({ length: max - ask.min + 1 }, (_, i) => ask.min + i)
 	const fits = all.filter((v) => followsRule(rule, v, of))
 	const others = all.filter((v) => !followsRule(rule, v, of))
 	if (ask.sort) {
@@ -468,11 +485,16 @@ function sums(ask: From<"sums">, rng: Rng, n: number): Question[] {
 
 function counts(ask: From<"count">, rng: Rng, n: number): Question[] {
 	const steps = shuffle(rng, ask.by)
+	const long = (by: number) => Math.min(ask.times ?? 10, Math.floor(ask.upTo / by))
+	const starts = (by: number) => Math.floor(ask.upTo / by) - long(by) + 1
+	// a count that can only begin at its beginning comes once, while there are others
+	const more = steps.filter((by) => starts(by) > 1)
+	const next = more.length > 0 ? more : steps
 	return Array.from({ length: n }, (_, i) => {
-		const by = steps[i % steps.length]!
-		const times = Math.min(ask.times ?? 10, Math.floor(ask.upTo / by))
+		const by = steps[i] ?? next[(i - steps.length) % next.length]!
+		const times = long(by)
 		// each step begins at its beginning, and further on when it comes again
-		const start = i < steps.length ? 1 : randInt(rng, 1, Math.floor(ask.upTo / by) - times + 1)
+		const start = i < steps.length ? 1 : randInt(rng, Math.min(2, starts(by)), starts(by))
 		return {
 			aim: "do",
 			say: `Count${by === 1 ? "" : ` by ${by}s`} from ${start * by} to ${(start + times - 1) * by}.`,
@@ -489,8 +511,15 @@ function lineUps(ask: From<"line-up">, rng: Rng, n: number): Question[] {
 	const all = Array.from({ length: Math.floor((max - min) / step + 1e-6) + 1 }, (_, i) =>
 		tidy(min + i * step),
 	)
+	// numbers from both sides of zero, when there are any: that is what there is to learn
+	const below = all.filter((v) => v < 0)
+	const above = all.filter((v) => v >= 0)
 	return Array.from({ length: n }, () => {
-		const some = shuffle(rng, all)
+		const sure =
+			below.length > 0 && above.length > 0
+				? [...shuffle(rng, below).slice(0, 1), ...shuffle(rng, above).slice(0, 1)]
+				: []
+		const some = [...sure, ...shuffle(rng, all).filter((v) => !sure.includes(v))]
 			.slice(0, many)
 			.toSorted((a, b) => (down ? b - a : a - b))
 		return {
@@ -501,26 +530,39 @@ function lineUps(ask: From<"line-up">, rng: Rng, n: number): Question[] {
 	})
 }
 
+const clue = ({ meaning }: UnitWord) => {
+	const whole = `Which word means this? ${meaning}`
+	return whole.length <= 160
+		? whole
+		: `Which word means this? ${/^.*?[.!?](?=\s|$)/.exec(meaning)?.[0] ?? meaning}`
+}
+const canBeAsked = (each: UnitWord) =>
+	each.word.length <= LONGEST && fairClue(each.word, each.meaning) && clue(each).length <= 160
+
+/** How many of some words a game can ask by their meanings. */
+export const wordsToAsk = (words: readonly UnitWord[]): number => words.filter(canBeAsked).length
+
+const contentOf = (meaning: string) => new Set(meaning.toLowerCase().match(/[a-z]{4,}/g) ?? [])
+/** How much of what is asked another word's meaning says too, before both could be right. */
+const SAME_MEANING = 0.6
+/** "Facts that use the same three numbers" is a fact family as much as it is related facts. */
+const couldBeToo = (asked: UnitWord, other: UnitWord): boolean => {
+	const said = contentOf(asked.meaning)
+	const too = contentOf(other.meaning)
+	return [...said].filter((word) => too.has(word)).length >= SAME_MEANING * Math.max(3, said.size)
+}
+
 /** The words a unit has taught, each found by its meaning. */
 function meanings(words: readonly UnitWord[], rng: Rng, n: number): Question[] {
-	const clue = ({ meaning }: UnitWord) => {
-		const whole = `Which word means this? ${meaning}`
-		return whole.length <= 160
-			? whole
-			: `Which word means this? ${/^.*?[.!?](?=\s|$)/.exec(meaning)?.[0] ?? meaning}`
-	}
 	const usable = words.filter((each) => each.word.length <= LONGEST)
-	const asked = usable.filter(
-		(each) => fairClue(each.word, each.meaning) && clue(each).length <= 160,
-	)
+	const asked = usable.filter(canBeAsked)
 	if (usable.length < 3) return []
 	// the lesson's own words come first in the list, and more often in the game
 	const first = shuffle(rng, asked.slice(0, n))
 	return [...first, ...shuffle(rng, asked.slice(n))].slice(0, n).map((each) => {
-		const others = shuffle(
-			rng,
-			usable.filter((other) => other.word !== each.word),
-		).slice(0, 3)
+		const rest = usable.filter((other) => other.word !== each.word)
+		const clear = rest.filter((other) => !couldBeToo(each, other))
+		const others = shuffle(rng, clear.length > 1 ? clear : rest).slice(0, 3)
 		const choices = shuffle(rng, [each, ...others])
 		return {
 			aim: "pick",
@@ -591,8 +633,26 @@ const answersOf = (q: Question): string =>
 	q.aim === "pick"
 		? JSON.stringify([q.choices[q.answer]!.label, q.choices.map(({ label }) => label).toSorted()])
 		: q.say
+/** What is asked: "How many ducks?" of two ducks and of three are two questions. */
+const wholeOf = (q: Question): string => {
+	switch (q.aim) {
+		case "pick":
+			return JSON.stringify([q.say, q.show, q.choices[q.answer]!.label])
+		case "sort":
+			return JSON.stringify([q.say, q.items.map(({ label }) => label).toSorted()])
+		default:
+			return q.say
+	}
+}
 const askedIn = (q: Question, asked: ReadonlySet<string>): boolean =>
-	asked.has(q.say) || (q.aim === "pick" && q.show?.t === "text" && asked.has(answersOf(q)))
+	asked.has(wholeOf(q)) || (q.aim === "pick" && q.show?.t === "text" && asked.has(answersOf(q)))
+
+/** The choices in another order: they are written with the right one first. */
+const mixed = (q: Question, rng: Rng): Question => {
+	if (q.aim !== "pick") return q
+	const choices = shuffle(rng, q.choices)
+	return { ...q, choices, answer: choices.indexOf(q.choices[q.answer]!) }
+}
 
 /**
  * A lesson's questions: its screens' own, and new ones beside them, so the next game isn't the same
@@ -618,12 +678,12 @@ function fromLesson(
 	const skilled = problems.length > 0 ? beside : []
 	const worded = problems.length > 0 ? [] : beside
 	const out = shuffle(rng, [...own.slice(0, want - beside.length), ...skilled])
-	const asked = new Set([...out, ...worded].flatMap((each) => [each.say, answersOf(each)]))
+	const asked = new Set([...out, ...worded].flatMap((each) => [wholeOf(each), answersOf(each)]))
 	const room = () => out.length + worded.length < want
 	const add = (more: readonly Question[]) => {
 		for (const each of more)
 			if (room() && !askedIn(each, asked) && suits(each)) {
-				asked.add(each.say).add(answersOf(each))
+				asked.add(wholeOf(each)).add(answersOf(each))
 				out.push(each)
 			}
 	}
@@ -634,6 +694,7 @@ function fromLesson(
 				context.games(lesson).flatMap((game) => fromGame(game, context.pace, context.seed)),
 			),
 		)
+	if (room()) add(shuffle(rng, context.small(lesson)).map((round) => mixed(fromRound(round), rng)))
 	// a lesson that asks only about its story is played with what its subject taught before it
 	const asks = lesson.interactive?.screens.some(({ type }) => type === "choose" || type === "sort")
 	if ((out.length > 0 || worded.length > 0 || asks) && room())

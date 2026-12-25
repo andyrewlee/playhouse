@@ -78,7 +78,16 @@ export type Ask =
 	/** Fresh number facts: one table (`table` 6: 6 × 1 up to 6 × `upTo`), or answers up to `upTo`. */
 	| { from: "facts"; op: "+" | "-" | "×" | "÷"; upTo: number; table?: number }
 	/** Numbers from `min` to `max` and a rule: get every one that follows it, or `sort` those that do from the rest. */
-	| { from: "numbers"; rule: NumberRule; of?: number; min: number; max: number; sort?: boolean }
+	| {
+			from: "numbers"
+			rule: NumberRule
+			of?: number
+			/** Several to take turns as `of`, a new one each time. */
+			ofs?: number[]
+			min: number
+			max: number
+			sort?: boolean
+	  }
 	/** Get numbers of these values that add up to a total, a new one each time and never more than `upTo`. */
 	| { from: "sums"; values: number[]; upTo: number; unit?: string }
 	/** Count on by one of these steps, `times` times, never past `upTo`: a jump, a step or a pop each. */
@@ -192,6 +201,7 @@ export const AskSchema = Schema.Union([
 		from: Schema.Literal("numbers"),
 		rule: Schema.Literals(NUMBER_RULES),
 		of: opt(within(1, 200)),
+		ofs: opt(some(within(1, 200), 2, 10)),
 		min: within(0, 200),
 		max: within(1, 200),
 		sort: opt(Schema.Boolean),
@@ -338,16 +348,17 @@ export function problemsWith(spec: PlaySpec): string[] {
 	const { ask } = spec
 	if (ask.from === "numbers") {
 		if (ask.min >= ask.max) out.push("ask: min must be less than max")
-		if (NEEDS_OF.has(ask.rule) && ask.of === undefined)
+		const ofs = ask.ofs ?? [ask.of]
+		if (NEEDS_OF.has(ask.rule) && ofs.includes(undefined))
 			out.push(`ask: the rule "${ask.rule}" needs "of", such as 6`)
 		else if (ask.rule === "makes") {
-			if ((ask.of ?? 0) < 2) out.push('ask: "makes" needs an "of" of 2 or more')
+			if (ofs.some((of) => (of ?? 0) < 2)) out.push('ask: "makes" needs an "of" of 2 or more')
 			if (ask.sort) out.push('ask: "makes" can\'t be sorted')
 		} else {
 			const all = range(ask.min, ask.max)
-			const fits = all.filter((n) => followsRule(ask.rule, n, ask.of))
-			if (fits.length === 0) out.push("ask: no number from min to max follows the rule")
-			if (fits.length === all.length) out.push("ask: every number from min to max follows the rule")
+			const fits = ofs.map((of) => all.filter((n) => followsRule(ask.rule, n, of)).length)
+			if (fits.includes(0)) out.push("ask: no number from min to max follows the rule")
+			if (fits.includes(all.length)) out.push("ask: every number from min to max follows the rule")
 		}
 	}
 	if (
@@ -740,14 +751,26 @@ export const SKILL_GAMES: readonly SkillGame[] = [
 		rounds: 3,
 		look: { place: "paper" },
 	}),
-	skillGame("factors", "Factor hunt", "Slice every factor of 24.", ["4.OA.B.4", "6.NS.B.4"], {
-		you: "hands",
-		do: "slice",
-		things: { path: "arc" },
-		ask: { from: "numbers", rule: "factors-of", of: 24, min: 1, max: 24 },
-		rounds: 3,
-		look: { on: "ball", place: "sky" },
-	}),
+	skillGame(
+		"factors",
+		"Factor hunt",
+		"Slice every factor of the number.",
+		["4.OA.B.4", "6.NS.B.4"],
+		{
+			you: "hands",
+			do: "slice",
+			things: { path: "arc" },
+			ask: {
+				from: "numbers",
+				rule: "factors-of",
+				ofs: [12, 18, 20, 24, 28, 30, 36],
+				min: 1,
+				max: 36,
+			},
+			rounds: 3,
+			look: { on: "ball", place: "sky" },
+		},
+	),
 	skillGame(
 		"squares",
 		"Perfect squares",
@@ -821,7 +844,7 @@ export const PLAY_BLOCKS = {
 		skill:
 			'fresh questions of a practice game kind: {"from":"skill","skill":{"kind":"add","within":10}}',
 		facts: 'number facts: {"from":"facts","op":"×","table":6,"upTo":10}',
-		numbers: `every number that follows a rule: {"from":"numbers","rule":"multiples-of","of":6,"min":1,"max":60}. Rules: ${NUMBER_RULES.join(", ")}. "makes" asks for pairs that add up to "of". Add "sort":true to carry each number to its place instead`,
+		numbers: `every number that follows a rule: {"from":"numbers","rule":"multiples-of","of":6,"min":1,"max":60}. Rules: ${NUMBER_RULES.join(", ")}. "makes" asks for pairs that add up to "of". "ofs":[12,18,24] in place of "of" takes a new one each time. Add "sort":true to carry each number to its place instead`,
 		sums: 'numbers that add up to a new total each time: {"from":"sums","values":[1,5,10,25],"upTo":99,"unit":"cents"}',
 		count: 'counting on by one of these steps: {"from":"count","by":[2,5],"upTo":100,"times":10}',
 		"line-up":

@@ -265,6 +265,53 @@ describe("made questions", () => {
 		])
 	})
 
+	test("facts to know by heart stay in the tables, and a rule can take a new number each time", () => {
+		for (const op of ["×", "÷"] as const)
+			for (const seed of [1, 2, 3, 4, 5])
+				for (const q of asked({ from: "facts", op, upTo: 100 }, seed)) {
+					if (q.aim !== "pick" || q.show?.t !== "text") throw new Error("no fact")
+					const [a, , b] = q.show.text.split(" ").map(Number)
+					expect([q.say, op === "×" ? Math.max(a!, b!) <= 10 : a! / b! <= 10 && b! <= 10]).toEqual([
+						q.say,
+						true,
+					])
+				}
+		const factors = asked({
+			from: "numbers",
+			rule: "factors-of",
+			ofs: [12, 18, 20, 24, 30],
+			min: 1,
+			max: 36,
+		})
+		expect(new Set(factors.map((q) => q.say)).size).toBe(5)
+		for (const q of factors) {
+			if (q.aim !== "every") throw new Error(q.aim)
+			const of = Number(/\d+/.exec(q.say)![0])
+			for (const { label } of q.fits) expect(of % Number(label)).toBe(0)
+			for (const { label } of q.others) expect(of % Number(label)).not.toBe(0)
+		}
+		const pairs = asked({ from: "numbers", rule: "makes", of: 10, min: 0, max: 10 })
+		expect(new Set(pairs.map((q) => q.say)).size).toBe(5)
+	})
+
+	test("a line-up over zero has numbers from both sides of it", () => {
+		for (const q of asked({ from: "line-up", min: -12, max: 12, many: 5 })) {
+			const values = labels(q).map((label) => Number(label.replace("−", "-")))
+			expect([values[0]! < 0, values.at(-1)! >= 0]).toEqual([true, true])
+		}
+	})
+
+	test("no lesson's game is over at once", () => {
+		const thin: string[] = []
+		for (const lesson of COURSE.lessons.values()) {
+			const game = movingGame("pop", lesson)
+			if (!game) continue
+			const n = questionsFor(game, askFrom(3, "steady")).length
+			if (n < ROUNDS_PER_GAME) thin.push(`${lesson.id} ${n}`)
+		}
+		expect(thin).toEqual([])
+	}, 30_000)
+
 	test("totals, counts and line-ups are right, and new each time", () => {
 		const sums = asked({ from: "sums", values: [1, 5, 10, 25], upTo: 99, unit: "cents" })
 		expect(sums).toHaveLength(5)

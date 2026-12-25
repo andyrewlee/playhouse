@@ -51,6 +51,17 @@ describe("a question asked on its own", () => {
 			expect([say, standsAlone({ strand: "history" }, say)]).toEqual([say, true])
 	})
 
+	test("one that sends the child back to what was read is left out", () => {
+		for (const say of [
+			"Is the answer right there in one sentence, or do you have to put clues together?",
+			"Where does each sentence come from? Paper-making moved west from China.",
+			"Who uses each fact?",
+			"Who rang a bell at the end? Ring, ring! Who rang the bell?",
+			"Put Poppy's story in order: first, next, last.",
+		])
+			expect([say, standsAlone(literacy, say)]).toEqual([say, false])
+	})
+
 	test("a question that brings its picture may be about it", () => {
 		const say = "How many kids like grapes?"
 		expect(standsAlone(math, say)).toBe(false)

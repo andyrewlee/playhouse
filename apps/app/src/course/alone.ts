@@ -12,7 +12,7 @@ const ANOTHER_SCREEN =
 
 /** What was read is asked about: nothing told in the question itself makes up for that. */
 const ABOUT_THE_TEXT =
-	/\b(never|doesn't) says? it outright|\busing the (article|text|story)\b|\bwhich quote\b|\bfrom the (story|book|poem|play|article|text)\b|\bwhich book told\b|\b(did|do) both (stories|texts|versions|books|tales|passages)\b|^remember .*\bstory\b|\bbook \d\b|\b(behind|under|inside) something\.|\bremembers? most\b|\bwho liked to\b|\bwhat did \w+ (add|ask about)\?/i
+	/\b(never|doesn't) says? it outright|\busing the (article|text|story)\b|\bwhich quote\b|\bfrom the (story|book|poem|play|article|text)\b|\bwhich book told\b|\b(did|do) both (stories|texts|versions|books|tales|passages)\b|^remember .*\bstory\b|\bbook \d\b|\b(behind|under|inside) something\.|\bremembers? most\b|\bwho liked to\b|\bwhat did \w+ (add|ask about)\?|\bput clues together\b|^where does each (sentence|fact|detail) come from\b|^who uses each fact\b|\bwhat does \w+['’]s rule tell\b|^who\b[^?]* at the end\?|^put \w+['’]s (story|day|trip) in order\b/i
 
 /** A story, an article or a chart is named, but not told. */
 const NAMES_A_TEXT =
