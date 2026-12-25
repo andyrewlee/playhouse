@@ -92,7 +92,9 @@ describe("School records", () => {
 					.shared(Attempts, [])
 					.shared(ProgressNotes, p)
 					.shared(Log, [])
-				expect(Locator.textOf(s.root)).toContain("Grade 8, year-end check")
+				// one row a subject, told apart by name where a phone leaves the Subject column out
+				expect(Locator.textOf(s.root)).toContain("Grade 8, year-end check: Math")
+				expect(Locator.textOf(s.root)).toContain("Grade 8, year-end check: English")
 			}),
 		))
 

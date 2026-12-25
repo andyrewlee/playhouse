@@ -340,10 +340,16 @@ export const RecordsPageNoDeps = Html.component({
 							rowHeader: true,
 							cell: (r) =>
 								r.unit === null
-									? `${LEVEL_NAMES[r.level]}, year-end check`
+									? `${LEVEL_NAMES[r.level]}, year-end check: ${SUBJECT_NAMES[r.subject]}`
 									: `${LEVEL_NAMES[r.level]}, ${fillText(r.unit, name)}`,
 						},
-						{ key: "subject", heading: "Subject", cell: (r) => SUBJECT_NAMES[r.subject] },
+						// a phone has room for the three counts and not much more
+						{
+							key: "subject",
+							heading: "Subject",
+							optional: true,
+							cell: (r) => SUBJECT_NAMES[r.subject],
+						},
 						...(["got-it", "emerging", "not-yet"] as const).map((status) => ({
 							key: status,
 							heading: STATUS_LABEL[status],
@@ -354,6 +360,7 @@ export const RecordsPageNoDeps = Html.component({
 							key: "marked",
 							heading: "Asked",
 							numeric: true,
+							optional: true,
 							cell: (r) =>
 								`${r.counts["got-it"] + r.counts.emerging + r.counts["not-yet"]} of ${r.of}`,
 						},
