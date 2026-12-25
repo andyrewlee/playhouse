@@ -108,7 +108,7 @@ const deviceNow = (): Device | null => (state._tag === "SignedIn" ? state.device
  * all of them, so what is in it is no longer the work of the kid this page knows: it must send none of
  * it, write nothing down, and start again.
  */
-const elsewhere = (): boolean => {
+export const elsewhere = (): boolean => {
 	const device = deviceNow()
 	if (device === null) return false
 	const kept = readDevice()
@@ -326,7 +326,7 @@ export const waitFor = (ms: number): void => {
 const reload = Effect.sync(() => location.reload())
 
 /** Something a new page would cut off: a lesson being played, or words being typed. */
-const busy = (): boolean =>
+export const busy = (): boolean =>
 	document.querySelector(".app-child, dialog[open]") !== null ||
 	/^(?:input|textarea|select)$/iu.test(document.activeElement?.tagName ?? "")
 

@@ -286,30 +286,6 @@ export const ps = stylex.create({
 	plainList: { listStyle: "none", padding: 0 },
 })
 
-/** A mastery badge: "Secure", "On the way" and the rest (was .mastery and its tones). */
-export const mastery = stylex.create({
-	base: {
-		display: "inline-block",
-		borderRadius: 999,
-		paddingBlock: 2,
-		paddingInline: 10,
-		fontSize: 12,
-		fontWeight: 500,
-		backgroundColor: "var(--secondary)",
-	},
-	emerging: { backgroundColor: "var(--tone-blue-bg)", color: "var(--tone-blue-ink)" },
-	developing: { backgroundColor: "var(--tone-yellow-bg)", color: "var(--tone-yellow-ink)" },
-	secure: { backgroundColor: "var(--tone-green-bg)", color: "var(--tone-green-ink)" },
-	slipping: { backgroundColor: "var(--tone-red-bg)", color: "var(--tone-red-ink)" },
-})
-
-/** The tone of a mastery badge, or none for the plain one. */
-export type MasteryTone = "emerging" | "developing" | "secure" | "slipping" | null
-
-/** Props for a mastery badge of that tone. */
-export const masteryBadge = (tone: MasteryTone) =>
-	sx(undefined, mastery.base, tone !== null && mastery[tone])
-
 /** Breadcrumbs (was .crumbs): links get a 44 px tall target without changing how the line looks. */
 export const crumbs = stylex.create({
 	nav: { marginBottom: 8, fontSize: 13, color: "var(--muted-foreground)" },

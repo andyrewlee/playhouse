@@ -4,8 +4,8 @@
  * Getting there or Got it; what they tap is saved in the shared check notes (this device only),
  * and the next step or the stretch shows under it.
  *
- * It keeps no state of its own: the check notes come through the shared atom, and a tap writes
- * them back through it (state/atoms.ts recordCheckAtom).
+ * The check notes come through the shared atom, and a tap writes them back through it
+ * (state/atoms.ts recordCheckAtom). The page itself only remembers which days were marked on it.
  */
 import { LEVEL_IDS, type CheckItem } from "@playhouse/curriculum"
 import { Button } from "@playhouse/uicontext/Button"
@@ -102,28 +102,39 @@ export function checkOf(props: CheckPageProps) {
 	return { level, unit, place, items, title, back }
 }
 
+/** The days a year-end check is spread over; none for a week's or a unit's. */
+function daysOf({ level, unit, items }: NonNullable<ReturnType<typeof checkOf>>) {
+	const course = courseLevel(level.id)
+	return unit || !course ? [] : checkDays(course.guide, items)
+}
+
 const isStatus = (value: string | undefined): value is Status =>
 	(STATUS_ORDER as ReadonlyArray<string>).includes(value ?? "")
 
 export const CheckPage = Html.component({
 	name: "CheckPage",
 	props: CheckPageProps,
-	model: Schema.Null,
+	/** The days with something marked on this visit: they stay open, so the next step can be read. */
+	model: Schema.Struct({ marked: Schema.Array(Schema.String) }),
 	message: CheckPageMessage,
 	events: CheckPageEvents,
 	reads: { progress: ProgressNotes },
 }).make({
-	init: () => null,
+	init: () => ({ marked: [] }),
 	update: {
 		ClickedPage: ($, { path }) => $.emit(CheckPageEvents.RequestedPage({ path })),
 		ChoseStatus: ($, { item: id, status }) => {
 			const check = checkOf($.props)
 			const item = check?.items.find((i) => i.id === id)
 			if (!check || !item) return $
-			return $.run(RecordCheck.set({ place: check.place, item, status }))
+			const day = daysOf(check).find((d) => d.items.includes(item))?.name
+			const { marked } = $.model
+			return $.set({
+				marked: day === undefined || marked.includes(day) ? marked : [...marked, day],
+			}).run(RecordCheck.set({ place: check.place, item, status }))
 		},
 	},
-	view: (h) => {
+	view: (h, model) => {
 		const check = checkOf(h.props)
 		if (!check) return NotFoundView(h, CheckPageMessage.ClickedPage({ path: "" }))
 		const { level, unit, place, items, title, back } = check
@@ -135,7 +146,7 @@ export const CheckPage = Html.component({
 		if (unit) crumbs.push([`Unit ${unit.number}`, `practice/level/${level.id}/unit/${unit.number}`])
 		crumbs.push(["Check", ""])
 		const course = courseLevel(level.id)
-		const days = unit || !course ? [] : checkDays(course.guide, items)
+		const days = daysOf(check)
 		/** The first day with something still to ask. */
 		const next = days.find((d) =>
 			d.items.some((i) => progress.checks[checkKey(place, i.id)] === undefined),
@@ -216,7 +227,7 @@ export const CheckPage = Html.component({
 							).length
 							return sx(h.details, undefined, ps.card)
 								.key(day.name)
-								.attrs({ open: day === next ? "" : undefined })
+								.attrs({ open: day === next || model.marked.includes(day.name) ? "" : undefined })
 								.children(
 									sx(h.summary, undefined, styles.day).children(
 										`${day.name}: ${day.about}`,

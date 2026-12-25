@@ -40,7 +40,7 @@ const scene = Effect.fnUntraced(function* (
 })
 
 describe("Math facts", () => {
-	test("a round: right ones go straight on, a miss is shown and comes back, and the end saves", () =>
+	test("a round: right ones go straight on, a miss is shown and comes back, and each is saved at once", () =>
 		run(
 			Effect.gen(function* () {
 				const s = yield* scene("g3", taught())
@@ -49,6 +49,15 @@ describe("Math facts", () => {
 					s
 						.resolve(ReadTime, FactsMessage.Shown({ now }))
 						.resolve(HtmlCommand.Focus, { found: true })
+				/** Every answer is saved as it is given, so leaving in the middle loses none. */
+				let kept: FactsKept = {}
+				const saved = () => {
+					const save = s.pending.find((p) => "value" in (p.command.args as object))
+					const { value } = save!.command.args as { readonly value: FactsKept }
+					expect(Object.keys(value)).toHaveLength(1)
+					kept = { ...kept, ...value }
+					s.resolve(SaveFacts.set(value), Component.noop)
+				}
 				s.click(button("Start"))
 				let missed = ""
 				let asked = 0
@@ -68,18 +77,18 @@ describe("Math facts", () => {
 							.click(button("9"))
 							.click(button("Check"))
 							.resolve(ReadTime, FactsMessage.Answered({ now }))
-							.resolve(HtmlCommand.Focus, { found: true })
+						saved()
+						s.resolve(HtmlCommand.Focus, { found: true })
 						expect(Locator.textOf(s.root)).toContain(`${ask} = ${answer}`)
 						s.click(button("Next"))
 						continue
 					}
 					for (const d of String(answer)) s.click(button(d))
 					s.resolve(ReadTime, FactsMessage.Answered({ now }))
+					saved()
 					if (asked === 20) break
 				}
-				const save = s.pending.find((p) => "value" in (p.command.args as object))
-				const kept = (save!.command.args as { readonly value: FactsKept }).value
-				s.resolve(SaveFacts.set(kept), Component.noop).resolve(HtmlCommand.Focus, { found: true })
+				s.resolve(HtmlCommand.Focus, { found: true })
 				expect(Locator.textOf(s.root)).toContain("19 of 20")
 				expect(Locator.textOf(s.root)).toContain(missed)
 				expect(Object.keys(kept).length).toBe(19)

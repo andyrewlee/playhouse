@@ -36,7 +36,7 @@ describe("Check page update (Story)", () => {
 				})
 				s.send(CheckPageMessage.ChoseStatus({ item: item.id, status: "got-it" })).expectExact(saved)
 				s.resolve(saved, Component.noop)
-				expect(s.model).toBeNull()
+				expect(s.model).toEqual({ marked: [] })
 			}),
 		))
 

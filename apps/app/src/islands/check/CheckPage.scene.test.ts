@@ -9,8 +9,10 @@ import { Component } from "effect/ui"
 import { HtmlLocator, HtmlScene } from "effect/ui/html/testing"
 import { ToggleGroup as KitToggleGroup, ToggleGroupEvents } from "effect/ui/kit"
 import { Locator } from "effect/ui/testing"
+import { courseLevel } from "../../course/data"
 import { findLevel } from "../../data"
 import { emptyProgress, recordCheck, type Progress } from "../../engine/progress"
+import { checkDays } from "../../parent/checkDays"
 import { ProgressNotes, RecordCheck } from "../atoms"
 import { CheckPage, CheckPageEvents } from "./CheckPage"
 
@@ -42,6 +44,30 @@ describe("Check page view (HtmlScene)", () => {
 				expect(text).toContain("English day 4: ")
 				expect(text).toContain("Item 20")
 				expect(text).toContain("What you need, and anything to read or copy out")
+			}),
+		))
+
+	test("marking the last item of a day keeps the day open, with what to do next", () =>
+		run(
+			Effect.gen(function* () {
+				const course = courseLevel("g3")!
+				const items = findLevel("g3")!.readiness
+				const [day] = checkDays(course.guide, items)
+				const at = { level: "g3" as const, unit: 0, week: 0 }
+				const before = day!.items
+					.slice(0, -1)
+					.reduce((kept, item) => recordCheck(kept, at, item, "got-it"), emptyProgress("g3"))
+				const s = yield* HtmlScene.make(CheckPage, { level: "g3", unit: null, week: null })
+				const last = day!.items.at(-1)!
+				const first = () => Locator.all(s.root, Locator.tag("details"))[0]!.attrs.open
+				s.shared(ProgressNotes, before)
+				expect(first()).toBe("")
+				const mark = RecordCheck.set({ place: at, item: last, status: "not-yet" })
+				s.childEmit(KitToggleGroup, last.id, ToggleGroupEvents.Toggled({ value: ["not-yet"] }))
+				s.resolve(mark, Component.noop)
+				s.shared(ProgressNotes, recordCheck(before, at, last, "not-yet"))
+				expect(first()).toBe("")
+				s.expect(Locator.text("Next: ")).toHaveCount(1)
 			}),
 		))
 

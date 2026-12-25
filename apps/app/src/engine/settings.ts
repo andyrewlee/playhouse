@@ -1,5 +1,6 @@
 import type { ChangedAt, LevelId } from "@playhouse/curriculum"
 import { noteCleared } from "./cleared"
+import { keptRecord } from "./kept"
 import type { Pace } from "./types"
 
 /** Saved only in this browser's localStorage. Nothing is sent anywhere. */
@@ -85,22 +86,25 @@ export function loadSettings(): Settings {
 }
 
 export function saveSettings(s: Settings): void {
-	store()?.setItem(KEY, JSON.stringify(s))
+	try {
+		store()?.setItem(KEY, JSON.stringify(s))
+	} catch {
+		// a full store: the change holds until the page is left
+	}
 }
 
 /** Lessons finished, keyed like "k1/1/2/0", so the week list can say which were played. Kept on this device only. */
-export function loadDone(): Record<string, number> {
-	try {
-		return JSON.parse(store()?.getItem(DONE_KEY) ?? "{}") as Record<string, number>
-	} catch {
-		return {}
-	}
-}
+export const loadDone = (): Record<string, number> =>
+	keptRecord(DONE_KEY, (n): n is number => typeof n === "number")
 
 export function markDone(key: string): Record<string, number> {
 	const done = loadDone()
 	done[key] = (done[key] ?? 0) + 1
-	store()?.setItem(DONE_KEY, JSON.stringify(done))
+	try {
+		store()?.setItem(DONE_KEY, JSON.stringify(done))
+	} catch {
+		// a full store: the game still counts until the page is left
+	}
 	return done
 }
 

@@ -14,10 +14,11 @@
 import type { LevelId } from "@playhouse/curriculum"
 import { AppShell } from "@playhouse/uicontext/AppShell"
 import { only } from "@playhouse/uicontext/Emit"
-import { Effect, Schema } from "effect"
-import { Command, Router, UiSchema } from "effect/ui"
+import { Effect, Schema, Stream } from "effect"
+import { Command, Router, Subscription, UiSchema } from "effect/ui"
 import { Html } from "effect/ui/html"
 import { levelsForPage } from "../course/parts"
+import { dayOf } from "../engine/mastery"
 import { touchedSet } from "../parent/plan"
 import { hrefOf } from "../router"
 import { readLevelOf } from "../state/setup"
@@ -40,6 +41,31 @@ const SCREEN_HEADS = new Set(["review", "child-review", "child-lesson", "warmup"
 /** Pages that read only the course's outline, so they open without waiting for a level. */
 const OUTLINE_HEADS = new Set(["library", "lessons", "search", "kids", "changes", "connect"])
 
+/** Pages laid out for a day: what is on today's list, and the day a tick goes down on. */
+const DATED_HEADS = new Set([
+	...["today", "year", "together", "words", "mix", "book", "records", "progress", "child"],
+	...["lesson", "lessons", "facts"],
+])
+
+const today = () => dayOf(new Date().toISOString())
+
+/** Something a page laid out afresh would take away: an open dialog, a round of facts, or words being typed. */
+const inHand = () =>
+	document.querySelector("dialog[open], .fact-ask") !== null ||
+	/^(?:input|textarea|select)$/iu.test(document.activeElement?.tagName ?? "")
+
+/** A page can stay open overnight: tells the app once its day is over and nothing is in hand on it. */
+const nextDay = Stream.suspend(() => {
+	const opened = today()
+	return Stream.merge(
+		Stream.tick("30 seconds"),
+		Stream.fromEventListener(document, "visibilitychange"),
+	).pipe(
+		Stream.filter(() => today() !== opened && !inHand()),
+		Stream.take(1),
+	)
+})
+
 /** The path split into parts. */
 const parts = (path: string): string[] => path.split("/").filter(Boolean)
 
@@ -48,6 +74,10 @@ function isCoursePlay(p: string[]): boolean {
 		((p[0] === "lesson" || p[0] === "lessons") && p[2] === "play") || SCREEN_HEADS.has(p[0] ?? "")
 	)
 }
+
+/** Whether a page is laid out for a day. A lesson being played is not: it goes on past midnight. */
+const isDated = (p: string[]): boolean =>
+	p.length === 0 || (DATED_HEADS.has(p[0]!) && !isCoursePlay(p))
 
 /** Where the "All done" of a break goes: the child's own home when the child started the game there. */
 function breakHome(p: string[]): string {
@@ -74,6 +104,8 @@ export class OpenPage extends Command.Service<OpenPage>()("app/OpenPage", {
 
 export const AppMessage = UiSchema.TaggedEnum({
 	ChangedRoute: { route: AppRoute, visit: Schema.String },
+	/** The day the page was laid out for is over. */
+	DayPassed: { visit: Schema.String },
 	RequestedPage: { path: Schema.String },
 })
 
@@ -93,9 +125,14 @@ export const App = Html.component({
 			AppRoute.print(route) === AppRoute.print($.model.route)
 				? { ...$.model, route }
 				: { route, visit },
+		DayPassed: ($, { visit }) => ({ ...$.model, visit }),
 		RequestedPage: ($, { path }) => $.run(OpenPage.make({ path })),
 	},
 	subscriptions: ({ model }) => [
+		isDated(parts(pathOf(model.route))) &&
+			Subscription.make("day", model.visit, () =>
+				Stream.map(nextDay, () => AppMessage.DayPassed({ visit: newVisit() })),
+			),
 		Router.subscription(AppRoute, model.route, (route) =>
 			AppMessage.ChangedRoute({ route, visit: newVisit() }),
 		),
@@ -143,7 +180,8 @@ export const App = Html.component({
 			}),
 		]
 		const calm = settings.reduceMotion ? "reduce-motion" : undefined
-		if (child)
+		// A child's page waits under the cover too while another kid's day is on its way.
+		if (child && cover === null)
 			return h.main
 				.key("child")
 				.attrs({ id: "main", tabindex: "-1" })

@@ -13,11 +13,7 @@ const read = (): ReadonlyMap<string, Picture> =>
 		? new Map()
 		: new Map((readDevice()?.pictures ?? []).map((p) => [p.name, p]))
 
-let mine = read()
-/** Reads the list again, for tests. */
-export const readPictures = (): void => {
-	mine = read()
-}
+const mine = read()
 
 const nameOf = (key: string): string | null => {
 	const name = key.trim().toLowerCase()

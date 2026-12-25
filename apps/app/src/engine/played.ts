@@ -1,15 +1,16 @@
 /** Course lessons whose screen part was played to the end, with the day, kept on this device only. */
+import { hasFields, keptRecord } from "./kept"
+
 const KEY = "playhouse-course-played-v1"
 
-export type Played = Record<string, { times: number; last: string }>
-
-export function loadPlayed(): Played {
-	try {
-		return JSON.parse(localStorage.getItem(KEY) ?? "{}") as Played
-	} catch {
-		return {}
-	}
+interface Times {
+	times: number
+	last: string
 }
+export type Played = Record<string, Times>
+
+export const loadPlayed = (): Played =>
+	keptRecord(KEY, (e): e is Times => hasFields(e, { times: "number", last: "string" }))
 
 export function markPlayed(id: string, day: string): Played {
 	const p = loadPlayed()

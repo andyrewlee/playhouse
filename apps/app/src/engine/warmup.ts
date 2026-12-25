@@ -10,6 +10,7 @@
  */
 import type { CourseLesson, Screen } from "@playhouse/curriculum"
 import type { Attempt } from "./mastery"
+import { hasFields, keptRecord } from "./kept"
 import { reviewScreen } from "./review"
 
 /** Items in a warm-up: 3 to 5. */
@@ -128,14 +129,12 @@ export function warmupSummary(
 
 const KEY = "playhouse-warmup-v1"
 
-export function loadWarmups(): Record<string, WarmupRecord> {
-	try {
-		const raw = typeof localStorage !== "undefined" ? localStorage.getItem(KEY) : null
-		return raw ? (JSON.parse(raw) as Record<string, WarmupRecord>) : {}
-	} catch {
-		return {}
-	}
-}
+export const loadWarmups = (): Record<string, WarmupRecord> =>
+	keptRecord(
+		KEY,
+		(e): e is WarmupRecord =>
+			hasFields(e, { day: "string", marks: "object" }) && (e as WarmupRecord).marks !== null,
+	)
 
 /** Save a unit's warm-up (the latest one replaces the one before). */
 export function saveWarmup(unitId: string, record: WarmupRecord): Record<string, WarmupRecord> {

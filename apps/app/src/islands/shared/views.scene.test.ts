@@ -67,7 +67,9 @@ describe("Art: a game's stimulus or choice", () => {
 			[{ t: "frames", n: 7 }, 'aria-label="ten frame with 7"'],
 			[{ t: "claps", n: 2 }, 'aria-label="2 claps"'],
 			[{ t: "blank" }, 'aria-label="missing"'],
-			[{ t: "group", pic: "cat", n: 3 }, 'aria-label="3 cat"'],
+			[{ t: "group", pic: "cat", n: 3 }, 'aria-label="3 cats"'],
+			// the picture's own word, not its file's name
+			[{ t: "group", pic: "hat-winter", n: 1 }, 'aria-label="1 winter hat"'],
 			[{ t: "text", text: "A", size: "huge" }, ">A<"],
 		]
 		for (const [v, has] of cases) {
@@ -130,7 +132,7 @@ describe("Art: counting a group (HtmlScene)", () => {
 			Effect.gen(function* () {
 				const s = yield* HtmlScene.make(CountProbe, {})
 				const cat = (n: number) => HtmlLocator.role("button", { name: `cat ${n}` })
-				s.expect(HtmlLocator.role("group", { name: "3 cat" }))
+				s.expect(HtmlLocator.role("group", { name: "3 cats" }))
 					.toExist()
 					.expect(cat(1))
 					.toHaveAttribute("class", /\bcountable\b/)

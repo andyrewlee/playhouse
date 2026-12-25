@@ -2,7 +2,8 @@
  * One play of a lesson, behind a service: the clock it started on, the scored rows (the attempt
  * log, engine/mastery.ts), the screen time it used and what is saved when it ends. A Session is
  * built for each player as it mounts and closed when it unmounts, so a child who leaves mid-lesson
- * is recorded as "left" with the rows she earned.
+ * is recorded as "left" with the rows she earned. A reload or a phone that shuts the tab unmounts
+ * nothing, so what there is so far is also saved whenever the page goes out of sight.
  *
  * What is saved goes through the app's atoms (state/atoms.ts), the same as everywhere else, and
  * only on this device: a lesson's rows and "played today", the Review game's rows back on the
@@ -12,6 +13,7 @@ import type { LevelId } from "@playhouse/curriculum"
 import { Context, Effect, Layer, Schema } from "effect"
 import { AtomRegistry } from "effect/reactivity"
 import { Command } from "effect/ui"
+import { elsewhere } from "../../account/Account"
 import {
 	dayOf,
 	newId,
@@ -174,15 +176,43 @@ export const sessionLayer = (place: SessionPlace, options: SessionOptions = {}) 
 			const rows: Attempt[] = []
 			const roll = options.random ?? makeRng(seedFrom(id))
 			let ended = false
+			/** How many rows, and how much of the time, are saved already. */
+			let kept = 0
+			let counted = start
+			const keep = (how: FinishHow) => {
+				const now = clock()
+				addUsed(now - counted)
+				counted = now
+				// a warm-up is marked from all its rows at once, at its end
+				save(registry, place, place.record._tag === "Warmup" ? rows : rows.slice(kept), how)
+				kept = rows.length
+			}
 			const finish = (how: FinishHow) =>
 				Effect.sync(() => {
 					if (ended) return
 					ended = true
-					addUsed(clock() - start)
-					save(registry, place, rows, how)
+					keep(how)
 					options.onFinish?.(rows, how)
 				})
 			yield* Effect.addFinalizer(() => finish("left"))
+			const goingAway = ({ type }: Event) => {
+				// in another tab another kid may be in use by now: storage is theirs
+				if (ended || elsewhere()) return
+				if (type === "pagehide" || document.visibilityState === "hidden") keep("left")
+			}
+			// the player's own tests mount it with no page around it
+			if (typeof window !== "undefined")
+				yield* Effect.acquireRelease(
+					Effect.sync(() => {
+						window.addEventListener("pagehide", goingAway)
+						document.addEventListener("visibilitychange", goingAway)
+					}),
+					() =>
+						Effect.sync(() => {
+							window.removeEventListener("pagehide", goingAway)
+							document.removeEventListener("visibilitychange", goingAway)
+						}),
+				)
 			return {
 				log: (r) => Effect.sync(() => void rows.push(scoredRow(place, id, clock(), r))),
 				logPractice: (note) =>

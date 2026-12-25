@@ -241,31 +241,33 @@ export const FactsPageNoDeps = Html.component({
 				right: numberOf(round.typed) === found.fact.answer,
 				ms: Math.max(0, now - (round.since ?? now)),
 			}
+			const fact = learned(
+				round.kept[found.fact.id],
+				answer,
+				quickMs(level, found.fact),
+				$.props.today,
+			)
+			// Saved at once: a round may be left at any question.
+			const save = SaveFacts.set({ [found.fact.id]: fact })
 			const next = {
 				...round,
-				kept: {
-					...round.kept,
-					[found.fact.id]: learned(
-						round.kept[found.fact.id],
-						answer,
-						quickMs(level, found.fact),
-						$.props.today,
-					),
-				},
+				kept: { ...round.kept, [found.fact.id]: fact },
 				asked: [...round.asked, { id: found.fact.id, ...answer }],
 			}
 			if (!answer.right)
 				return $.evolve({ round: { ...next, step: "missed" as const } }).run(
+					save,
 					HtmlCommand.focus(NextRef, () => Component.noop),
 				)
 			const on = onward(next, level, $.props.today, openFor($.reads, $.props.today))
 			return on.fact
 				? $.evolve({ round: on }).run(
+						save,
 						ReadTime.make({ at: "Shown" }),
 						HtmlCommand.focus(AnswerRef, () => Component.noop),
 					)
 				: $.evolve({ round: on }).run(
-						SaveFacts.set(on.kept),
+						save,
 						HtmlCommand.focus(DoneRef, () => Component.noop),
 					)
 		},
@@ -279,17 +281,9 @@ export const FactsPageNoDeps = Html.component({
 						ReadTime.make({ at: "Shown" }),
 						HtmlCommand.focus(AnswerRef, () => Component.noop),
 					)
-				: $.evolve({ round: on }).run(
-						SaveFacts.set(on.kept),
-						HtmlCommand.focus(DoneRef, () => Component.noop),
-					)
+				: $.evolve({ round: on }).run(HtmlCommand.focus(DoneRef, () => Component.noop))
 		},
-		ClickedStop: ($) => {
-			const { round } = $.model
-			return round && round.asked.length > 0
-				? $.evolve({ round: null }).run(SaveFacts.set(round.kept))
-				: $.evolve({ round: null })
-		},
+		ClickedStop: ($) => $.evolve({ round: null }),
 	},
 	view: (h, model) => {
 		const { settings, facts } = h.reads

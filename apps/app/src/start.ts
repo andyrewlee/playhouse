@@ -4,6 +4,7 @@ import { AtomRegistry } from "effect/reactivity"
 // Before the app: where each level's part of the course comes from (course/parts.ts).
 import "./course/level-chunks"
 import { onWork } from "./account/Account"
+import { followTabs } from "./account/tabs"
 import { loadClips } from "./engine/clips"
 import { appLayer } from "./shell/host"
 import { WORK_ATOMS } from "./state/atoms"
@@ -16,6 +17,7 @@ export const start = (root: HTMLElement): void => {
 				onWork((changed) => {
 					for (const key of changed) registry.refresh<unknown>(WORK_ATOMS[key])
 				})
+				followTabs(registry)
 				return appLayer(root, { registry })
 			}),
 		).pipe(Layer.provide(AtomRegistry.layer)),

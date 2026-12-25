@@ -18,6 +18,8 @@ import { faceArt, picture, shapeArt } from "@playhouse/art"
 import * as stylex from "@stylexjs/stylex"
 import type { View } from "effect/ui"
 import type { Html } from "effect/ui/html"
+import { wordFor } from "../../course/emoji"
+import { plural } from "../../course/plural"
 import type { Visual } from "../../engine/types"
 import { sx } from "../sx"
 import { ArtSvg, DICE, Pic } from "./Pic"
@@ -222,7 +224,7 @@ const Group = <M>(
 	const size = v.n > 12 ? s.xs : v.n > 6 ? s.sm : s.md
 	const counted = count?.counted.filter((c) => c.startsWith(`${path}#`)) ?? []
 	return sx(h.div, undefined, s.group)
-		.attrs({ role: "group", "aria-label": `${v.n} ${v.pic}` })
+		.attrs({ role: "group", "aria-label": `${v.n} ${plural(wordFor(v.pic), v.n)}` })
 		.children(
 			Array.from({ length: v.n }, (_, i) => {
 				const isGone = i >= v.n - gone
@@ -241,7 +243,7 @@ const Group = <M>(
 					return sx(h.button, "group-item", s.item, s.countable, order >= 0 && s.counted)
 						.class("countable", order >= 0 && "counted")
 						.key(String(i))
-						.attrs({ type: "button", "aria-label": `${v.pic} ${i + 1}` })
+						.attrs({ type: "button", "aria-label": `${wordFor(v.pic)} ${i + 1}` })
 						.on("click", () => (order >= 0 ? undefined : count.onCount(item)))
 						.children(inner)
 				return sx(h.span, "group-item", s.item, isGone && s.gone)

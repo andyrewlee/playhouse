@@ -9,6 +9,7 @@
  * Everything in this file is a pure function except the small localStorage helpers at the end.
  */
 import { isPrekLevel, type LevelId } from "@playhouse/curriculum"
+import { hasFields, keptList } from "./kept"
 
 export type Source = "app" | "printable" | "hands_on" | "everyday"
 export type PromptType = "recognize_choice" | "recall_say" | "produce_write" | "apply_new_example"
@@ -482,14 +483,10 @@ export function newId(): string {
 export const ATTEMPTS_KEY = "playhouse-attempts-v1"
 const KEY = ATTEMPTS_KEY
 
-export function loadAttempts(): Attempt[] {
-	try {
-		const raw = typeof localStorage !== "undefined" ? localStorage.getItem(KEY) : null
-		return raw ? (JSON.parse(raw) as Attempt[]) : []
-	} catch {
-		return []
-	}
-}
+export const loadAttempts = (): Attempt[] =>
+	keptList(KEY, (row): row is Attempt =>
+		hasFields(row, { attempt_id: "string", skill_id: "string", timestamp: "string" }),
+	)
 
 /**
  * Keeps the answers on this device. After some years they no longer fit: then the oldest go from here,

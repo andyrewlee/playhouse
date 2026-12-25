@@ -1,0 +1,60 @@
+/** What an old version, another program or a half-written save left in storage never stops a page. */
+import { afterAll, expect, test } from "bun:test"
+
+const store = new Map<string, string>()
+const before = globalThis.localStorage
+globalThis.localStorage = {
+	getItem: (key: string) => store.get(key) ?? null,
+	setItem: (key: string, value: string) => void store.set(key, value),
+	removeItem: (key: string) => void store.delete(key),
+} as Storage
+afterAll(() => {
+	globalThis.localStorage = before
+})
+
+const { loadPlayed, markPlayed } = await import("./played")
+const { loadDone, loadSettings, markDone, saveSettings, DEFAULT_SETTINGS } =
+	await import("./settings")
+const { loadWarmups } = await import("./warmup")
+const { loadAttempts } = await import("./mastery")
+
+const BROKEN = ["null", "7", '"x"', "[null]", '{"a":null}', "{", '[{"a":1}]']
+
+test("a broken record reads as nothing kept", () => {
+	for (const raw of BROKEN) {
+		store.set("playhouse-course-played-v1", raw)
+		store.set("playhouse-done-v1", raw)
+		store.set("playhouse-warmup-v1", raw)
+		store.set("playhouse-attempts-v1", raw)
+		store.set("playhouse-settings-v1", raw)
+		expect([raw, loadPlayed(), loadDone(), loadWarmups(), loadAttempts()]).toEqual([
+			raw,
+			{},
+			{},
+			{},
+			[],
+		])
+		expect(loadSettings().current).toEqual(DEFAULT_SETTINGS.current)
+	}
+})
+
+test("a full store never stops the end of a game or a change of settings", () => {
+	store.clear()
+	const { setItem } = localStorage
+	localStorage.setItem = () => {
+		throw new DOMException("full", "QuotaExceededError")
+	}
+	expect(markDone("k1/1/1/0")).toEqual({ "k1/1/1/0": 1 })
+	expect(() => saveSettings(DEFAULT_SETTINGS)).not.toThrow()
+	localStorage.setItem = setItem
+})
+
+test("the good parts of a record are kept beside a broken one", () => {
+	const good = { times: 2, last: "2026-12-24" }
+	store.set("playhouse-course-played-v1", JSON.stringify({ one: good, two: null }))
+	expect(loadPlayed()).toEqual({ one: good })
+	expect(markPlayed("one", "2026-12-25").one).toEqual({ times: 3, last: "2026-12-25" })
+	const row = { attempt_id: "a", skill_id: "g1-m01-l01", timestamp: "2026-12-24T15:00:00.000Z" }
+	store.set("playhouse-attempts-v1", JSON.stringify([row, null, { attempt_id: "b" }]))
+	expect(loadAttempts() as unknown).toEqual([row])
+})

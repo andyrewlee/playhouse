@@ -3,7 +3,7 @@
  * comes next (picking up where the family left off), what it needs, its off-screen part, the daily
  * routines, this week's five days and progress at a glance.
  */
-import { isElementary, type CourseLesson, type LevelId } from "@playhouse/curriculum"
+import type { CourseLesson, LevelId } from "@playhouse/curriculum"
 import { COURSE, courseLevel, courseUnit, type CourseIndex } from "../course/data"
 import { fillText } from "../course/personalize"
 import { dayOf, reviewState, type Attempt, type MasteryState, type Seed } from "../engine/mastery"
@@ -212,63 +212,6 @@ export function offscreenFor(lesson: CourseLesson, name = ""): string {
 	return check
 		? clip(fillText(plain(check), name))
 		: "Do the activity in the lesson guide together, away from the screen."
-}
-
-// ---------------------------------------------------------------- daily routines
-
-export interface Routine {
-	title: string
-	text: string
-}
-
-/** The short daily routines from the level guides that sit outside the lessons. */
-export function dailyRoutines(level: LevelId): Routine[] {
-	if (isElementary(level)) {
-		return [
-			{
-				title: "Reading",
-				text: "About 20 minutes with a book your child picks: they read to you, you read to them, or both. Talk about one part.",
-			},
-			{
-				title: "Math talk",
-				text: "One number question in your day: how many more, how much change, how many in each group.",
-			},
-			{
-				title: "Writing",
-				text: "A few sentences in a notebook: a list, a note, a story or something your child noticed.",
-			},
-		]
-	}
-	if (level === "k3") {
-		return [
-			{
-				title: "Read aloud",
-				text: "About 15 minutes of a story or a fact book. Ask one question about it.",
-			},
-			{
-				title: "Counting",
-				text: "Count on from any number while you walk, set the table or wait.",
-			},
-			{ title: "Song or rhyme", text: "Sing a song or say a rhyme together. Clap the beats." },
-		]
-	}
-	return [
-		{
-			title: "Book of the week",
-			text: "Read this week's book again. Pause, ask a question and add a word to what your child says.",
-		},
-		{
-			title: "Counting",
-			text: "Count something in your day: stairs, snack crackers, toes in the bath.",
-		},
-		{
-			title: "Song or rhyme",
-			text:
-				level === "k1"
-					? "Sing a counting song or a nursery rhyme together."
-					: "Sing the alphabet song while pointing at the letters, or a counting song.",
-		},
-	]
 }
 
 // ---------------------------------------------------------------- this week
