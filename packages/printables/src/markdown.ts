@@ -140,7 +140,10 @@ export function parseBlocks(md: string): Block[] {
 	return out
 }
 
-/** Split inline Markdown into styled runs. */
+/**
+ * Split inline Markdown into styled runs. Two underscores or more are a blank to write on, never bold,
+ * and one is italic only right around its words.
+ */
 export function parseInline(text: string, base: { bold?: boolean; italic?: boolean } = {}): Span[] {
 	const s = text
 		.replace(/<br\s*\/?>/gi, " ")
@@ -149,14 +152,14 @@ export function parseInline(text: string, base: { bold?: boolean; italic?: boole
 		.replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
 		.replace(/\\([*_`|\\[\]])/g, "$1")
 	const re =
-		/(\*\*|__)(?=\S)([\s\S]+?)(?<=\S)\1|(?<![\w*])([*_])(?=\S)([\s\S]+?)(?<=\S)\3(?![\w*])|`([^`]+)`/g
+		/(\*\*)(?=\S)([\s\S]+?)(?<=\S)\1|(?<![\w*])(?:(\*)(?=\S)([\s\S]+?)(?<=\S)\*|_(?=[^_\s])([^_]*)(?<=[^_\s])_)(?![\w*])|`([^`]+)`/g
 	const out: Span[] = []
 	let last = 0
 	for (let m = re.exec(s); m; m = re.exec(s)) {
 		if (m.index > last) out.push({ text: s.slice(last, m.index), ...base })
 		if (m[1]) out.push(...parseInline(m[2]!, { ...base, bold: true }))
-		else if (m[3]) out.push(...parseInline(m[4]!, { ...base, italic: true }))
-		else out.push({ text: m[5]!, ...base })
+		else if (m[3] || m[5]) out.push(...parseInline(m[4] ?? m[5]!, { ...base, italic: true }))
+		else out.push({ text: m[6]!, ...base })
 		last = m.index + m[0].length
 	}
 	if (last < s.length) out.push({ text: s.slice(last), ...base })

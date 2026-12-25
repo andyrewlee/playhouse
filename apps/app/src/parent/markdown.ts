@@ -30,15 +30,23 @@ export type Inline =
 			readonly children: ReadonlyArray<Inline>
 	  }
 
-/** Inline Markdown: `code`, **bold** / __bold__, *italic* / _italic_, [text](href). */
+/**
+ * Inline Markdown: `code`, **bold**, *italic* / _italic_, [text](href). Two underscores or more are a
+ * blank to write on, never bold, and one is italic only right around its words. A backslash before a
+ * mark ("\_") keeps it as it is.
+ */
 export function inlineTokens(text: string): Inline[] {
 	const out: Inline[] = []
+	const say = (words: string) => {
+		if (typeof out.at(-1) === "string") out.push(`${out.pop() as string}${words}`)
+		else if (words !== "") out.push(words)
+	}
 	const re =
-		/(`[^`]+`)|(\*\*[^*]+\*\*|__[^_]+__)|(\*[^*\s][^*]*\*|_[^_\s][^_]*_)|(\[[^\]]+\]\([^)\s]+\))/g
+		/(`[^`]+`)|(\*\*[^*]+\*\*)|(\*[^*\s][^*]*\*|(?<!\w)_(?=[^_\s])[^_]*(?<=[^_\s])_(?!\w))|(\[[^\]]+\]\([^)\s]+\))|\\[_*`[\]<>\\]/g
 	let last = 0
 	let m: RegExpExecArray | null
 	while ((m = re.exec(text))) {
-		if (m.index > last) out.push(text.slice(last, m.index))
+		if (m.index > last) say(text.slice(last, m.index))
 		const tok = m[0]
 		if (m[1]) out.push({ kind: "code", text: tok.slice(1, -1) })
 		else if (m[2]) out.push({ kind: "strong", children: inlineTokens(tok.slice(2, -2)) })
@@ -51,10 +59,10 @@ export function inlineTokens(text: string): Inline[] {
 				text: lm[1]!,
 				children: inlineTokens(lm[1]!),
 			})
-		}
+		} else say(tok.slice(1))
 		last = m.index + tok.length
 	}
-	if (last < text.length) out.push(text.slice(last))
+	if (last < text.length) say(text.slice(last))
 	return out
 }
 

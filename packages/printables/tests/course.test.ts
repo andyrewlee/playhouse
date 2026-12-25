@@ -88,6 +88,16 @@ describe("markdown", () => {
 		expect((blocks[7] as { text: string }).text).toBe("keep me")
 	})
 
+	test("keeps every blank to write on", () => {
+		for (const line of [
+			"3 × 1 = ___, 3 × 2 = ___, 3 × 3 = __.",
+			"__at and c__",
+			"c _ t, _ + _ = 5",
+		])
+			expect(parseInline(line)).toEqual([{ text: line }])
+		expect(parseInline("_By Five Years._")).toEqual([{ text: "By Five Years.", italic: true }])
+	})
+
 	test("inline: bold, italic, code, links", () => {
 		const spans = parseInline("a **b** *c* `d` [e](http://x)")
 		expect(spans.find((s) => s.text === "b")?.bold).toBe(true)
