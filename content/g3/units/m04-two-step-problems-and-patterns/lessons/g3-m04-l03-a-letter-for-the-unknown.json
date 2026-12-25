@@ -78,14 +78,11 @@
         "hints": ["4 packs of 6 are equal groups. Should that part use + or ×?", "Giving 3 away makes fewer. Should the 3 be added or taken away?"]
       },
       {
-        "type": "equation",
+        "type": "choose",
         "say": "In p + 15 = 40, what number is p?",
-        "a": 25,
-        "b": 15,
-        "op": "+",
-        "unknown": "a",
-        "options": [25, 55, 35],
-        "answer": 25,
+        "look": {"text": "p + 15 = 40"},
+        "options": [{"numeral": 25}, {"numeral": 55}, {"numeral": 35}],
+        "answer": 0,
         "hints": [
           "Think: what number plus 15 makes 40?",
           "Count up from 15: first to 20, then by tens. How far did you go in all?"
@@ -109,14 +106,11 @@
         "hints": ["Kim got more cards, so do we add or take away the packs?", "Say Max had c marbles, then got 2 bags of 5 and has 13 now. You would write c + 2 × 5 = 13."]
       },
       {
-        "type": "equation",
+        "type": "choose",
         "say": "Kim got 18 cards and now has 27. In c + 18 = 27, what number is c?",
-        "a": 9,
-        "b": 18,
-        "op": "+",
-        "unknown": "a",
-        "options": [9, 45, 19],
-        "answer": 9,
+        "look": {"text": "c + 18 = 27"},
+        "options": [{"numeral": 9}, {"numeral": 45}, {"numeral": 19}],
+        "answer": 0,
         "hints": ["Kim had fewer than 27 at first. Which answers are less than 27?", "What number plus 18 makes 27? Count up from 18."]
       },
       {

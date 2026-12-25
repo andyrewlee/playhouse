@@ -641,8 +641,12 @@
 		"label": "Word study and reading smoothly · unit check",
 		"sheets": [
 			{
-				"title": "Two texts to read",
-				"texts": ["Monarchs on the Move", "Last Bell"]
+				"title": "Monarchs on the Move",
+				"texts": ["Monarchs on the Move"]
+			},
+			{
+				"title": "Last Bell",
+				"texts": ["Last Bell"]
 			}
 		]
 	},
