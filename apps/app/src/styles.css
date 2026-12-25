@@ -847,7 +847,7 @@
 		.sp .sp-slots:has(> :nth-child(6)):not(:has(> :nth-child(7))) {
 			gap: 8px;
 		}
-		.sp .sp-slots:has(> :nth-child(6)):not(:has(> :nth-child(7))) > .sp-cell {
+		.sp .sp-slots:has(> :nth-child(6)):not(:has(> :nth-child(7))) > :is(.sp-blank, .sp-letter) {
 			width: 48px;
 			height: 48px;
 		}
