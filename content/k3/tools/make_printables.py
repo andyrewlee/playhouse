@@ -52,7 +52,7 @@ EXTRA_PICS = {
     "pr-question": "❓", "pr-person": "\U0001F9D1", "pr-sparkles": "✨",
     "pr-tree-deciduous": "\U0001F333", "pr-car-blue": "\U0001F699", "pr-hand-point": "\U0001F449",
     "pr-snowman": "☃️", "pr-ice-cream": "\U0001F366", "pr-magnifier": "\U0001F50D",
-    "pr-ear": "\U0001F442", "pr-down": "\u2B07\uFE0F", "pr-books": "\U0001F4DA", "pr-world": "\U0001F30E",
+    "pr-ear": "\U0001F442", "pr-down": "\u2B07\uFE0F", "pr-books": "\U0001F4DA", "pr-world": "\U0001F30E", "pr-page": "\U0001F4C4",
 }
 
 # ---------------------------------------------------------------------------- fonts
@@ -1478,9 +1478,9 @@ def build_ten_sticks(doc):
          "Cardstock. Cut out each card exactly on the dashed lines (the 10 cards are twice as wide). To show 14, lay the small 4 card on top of the 0 of a 10 card: you see 14, and the dots show ten and four more.")
 def build_teen_cards(doc):
     c = doc.c
-    b = doc.new_page("Teen number hide-zero cards", "Lay a small card on top of the 0 on a 10 card. 10 and 4 makes 14. Lift the small card to see the ten again.")
+    b = doc.new_page("Teen number hide-zero cards", "Lay a small card on top of the 0 on a 10 card. 10 and 4 make 14. Lift the small card to see the ten again.")
     uw = 1.75 * IN
-    uh = 2.25 * IN
+    uh = 2.22 * IN
     layout = [["10", 1, 2], ["10", 3, 4], ["10", 5, 6], [7, 8, 9]]
     first = True
     for j, row in enumerate(layout):
@@ -2292,10 +2292,14 @@ def build_pattern_blocks(doc):
 
 
 # ---------------------------------------------------------------------------- position, measure, sort, graph
-def draw_box3d(c, x, y, w, h, front=True):
+def draw_box3d(c, x, y, w, h, front=True, inside=None):
+    """A box. `inside` opens the top: it is called to draw what stands in the box, before the near sides hide its feet."""
     d = w * 0.25
     if front:
-        poly(c, [(x, y + h), (x + w, y + h), (x + w + d, y + h + d * 0.6), (x + d, y + h + d * 0.6)], stroke=INK, fill=HexColor("#C89A6A"), lw=2)
+        poly(c, [(x, y + h), (x + w, y + h), (x + w + d, y + h + d * 0.6), (x + d, y + h + d * 0.6)], stroke=INK,
+             fill=HexColor("#6B4A2E" if inside else "#C89A6A"), lw=2)
+        if inside:
+            inside()
         poly(c, [(x + w, y), (x + w + d, y + d * 0.6), (x + w + d, y + h + d * 0.6), (x + w, y + h)], stroke=INK, fill=HexColor("#B5875A"), lw=2)
         rrect(c, x, y, w, h, r=2, stroke=INK, fill=HexColor("#DDB07F"), lw=2)
 
@@ -2351,8 +2355,7 @@ def build_position_cards(doc):
             pic(c, "cat", bx + bw / 2 + 0.1 * IN, g + bh + cs * 0.22, cs)
             draw_box3d(c, bx, g, bw, bh)
         elif w == "in":
-            pic(c, "cat", bx + bw / 2 + 0.1 * IN, g + bh + 0.42 * IN, cs * 0.9)
-            draw_box3d(c, bx, g, bw, bh)
+            draw_box3d(c, bx, g, bw, bh, inside=lambda: pic(c, "cat", bx + bw / 2 + 0.08 * IN, g + bh + 0.16 * IN, cs * 0.9))
         elif w == "on":
             draw_box3d(c, bx, g, bw, bh)
             pic(c, "cat", bx + bw / 2 + 0.1 * IN, g + bh + 0.16 * IN + cs / 2, cs)
@@ -2361,7 +2364,7 @@ def build_position_cards(doc):
             pic(c, "cat", bx + bw + 0.45 * IN, g + bh * 0.9, cs * 0.9)
             motion_lines(c, bx + bw + 0.05 * IN, g + bh + 0.25 * IN, ang=150)
         elif w == "out":
-            draw_box3d(c, bx - 0.3 * IN, g, bw, bh)
+            draw_box3d(c, bx - 0.3 * IN, g, bw, bh, inside=lambda: None)
             pic(c, "cat", bx + bw * 0.75, g + bh + 0.55 * IN, cs * 0.85)
             c.setStrokeColor(SOFT)
             c.setLineWidth(2)
@@ -2425,9 +2428,9 @@ def build_measure_cards(doc):
         rrect(c, x + 3, y + 3, L * IN - 6, sh - 6, r=6, stroke=None, fill=cols[i], lw=0)
         circle(c, x + 0.25 * IN, y + sh / 2, 6, stroke=None, fill=white)
     cards = [("Which is longer?", "pencils", None), ("Which is shorter?", "pencils2", None),
-             ("Which is taller?", ("giraffe", 1.5), ("mouse", 0.55)), ("Which is taller?", ("tree", 1.5), ("flower", 0.6)),
+             ("Which is taller?", ("giraffe", 1.2), ("mouse", 0.45)), ("Which is taller?", ("tree", 1.2), ("flower", 0.5)),
              ("Which is heavier?", "bal1", None), ("Which is lighter?", "bal2", None),
-             ("Which holds more?", ("bucket", 1.25), ("cup-tea", 0.7)), ("Which holds less?", ("bath", 1.35), ("spoon", 0.75))]
+             ("Which holds more?", ("bucket", 1.15), ("cup-tea", 0.6)), ("Which holds less?", ("bath", 1.2), ("spoon", 0.65))]
 
     def draw(c, cb, it):
         q, a, bb = it
@@ -2438,9 +2441,9 @@ def build_measure_cards(doc):
             draw_pencil(c, inner.x0 + 0.3 * IN, inner.cy + 0.1 * IN, inner.w - 0.6 * IN, col=BLUE if a == "pencils" else GOLD)
             draw_pencil(c, inner.x0 + 0.3 * IN, inner.cy - 0.5 * IN, inner.w * 0.4, col=TEAL if a == "pencils" else RED)
         elif a == "bal1":
-            draw_balance(c, inner.cx, g, inner.w * 0.7, True, "elephant", "pr-feather", 0.75 * IN, 0.5 * IN)
+            draw_balance(c, inner.cx, g - 0.12 * IN, inner.w * 0.7, True, "elephant", "pr-feather", 0.7 * IN, 0.4 * IN)
         elif a == "bal2":
-            draw_balance(c, inner.cx, g, inner.w * 0.7, False, "balloon", "watermelon", 0.6 * IN, 0.75 * IN)
+            draw_balance(c, inner.cx, g - 0.12 * IN, inner.w * 0.7, False, "balloon", "watermelon", 0.44 * IN, 0.7 * IN)
         else:
             (k1, s1), (k2, s2) = a, bb
             pic(c, k1, inner.cx - inner.w * 0.22, g + s1 * IN / 2, s1 * IN)
@@ -2792,7 +2795,7 @@ def draw_book(c, x, y, w, h):
 def build_book_parts(doc):
     c = doc.c
     labels = [("front cover", "book"), ("back cover", "book"), ("spine", "pr-books"), ("title", "pr-pencil"),
-              ("title page", "letter"), ("author", "write"), ("illustrator", "paint")]
+              ("title page", "pr-page"), ("author", "write"), ("illustrator", "paint")]
     b = doc.new_page("Parts of a book labels", "Cut out the labels. Read each one to them and have them stick it on the right part of a real book. The author writes the words; the illustrator makes the pictures.")
     cols, rows = 2, 7
     cw, ch = b.w / cols, b.h / rows
