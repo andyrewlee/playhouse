@@ -79,7 +79,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Phones Belong in Lockers During the School Day together before this game. Keep it nearby, so your child can look back. Your child finds Priya's claim, picks a fair opposing claim, sorts the two sides, orders the parts of Priya's answer to the other side and explains where Priya placed it.",
     "screens": [
       {
@@ -89,82 +89,86 @@
       },
       {
         "type": "choose",
-        "say": "Which sentence is Priya's claim?",
-        "options": [{"text": "Lakeview Middle School should require students to store their phones in their lockers from the first bell to the last."}, {"text": "A phone buzzed inside a backpack during science lab."}, {"text": "Every classroom at Lakeview has a phone."}],
-        "answer": 0,
+        "say": "Which sentence could be the claim of an argument?",
+        "options": [{"text": "Lakeview has about 600 students and 30 classrooms."}, {"text": "Many schools have rules about phones."}, {"text": "Lakeview should start school at 9 a.m. instead of 8."}, {"text": "Have you ever been too tired to think?"}],
+        "answer": 2,
         "hints": [
-          "A claim is something people could disagree with. Could anyone argue with a phone buzzing?",
-          "Look for the sentence that tells the reader what Priya wants the school to do."
-        ],
-        "praise": "Yes! That is the claim: arguable, specific and about something the school could do."
+          "Could two sensible people disagree about each one?",
+          "Which one tells readers what should be done?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which is the strongest opposing claim to Priya's argument?",
-        "options": [{"text": "Phones are cool."}, {"text": "Students should keep their phones so families can reach them in an emergency."}, {"text": "Lockers are painted blue."}],
+        "say": "Claim: Our town should ban leaf blowers on Sunday mornings. Which is the strongest opposing claim?",
+        "options": [{"text": "Some people just love noise."}, {"text": "Many people work six days a week and have only Sunday for yard work."}, {"text": "Leaf blowers were invented a long time ago."}, {"text": "The town should ban them on Saturdays too."}],
         "answer": 1,
         "hints": [
-          "An opposing claim disagrees with Priya and gives a real reason. Which one gives a reason?",
-          "Which statement would a worried parent actually say at a school board meeting?"
-        ],
-        "praise": "Right. Safety is a real reason people disagree, so a fair writer has to answer it."
+          "Who would vote no, and what would they really worry about?",
+          "Which one would be the hardest to answer?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Does each sentence support Priya's claim, or support the other side?",
-        "bins": [{"text": "Supports Priya"}, {"text": "Supports the other side"}],
+        "say": "Claim: Our school should sell no soda. What is each sentence?",
+        "bins": [{"text": "Opposing claim"}, {"text": "Alternate claim"}, {"text": "Concession"}],
         "items": [
-          {"text": "Phones buzzed 63 times in one week of classes.", "bin": 0},
-          {"text": "Parents want to reach their children right away.", "bin": 1},
-          {"text": "A teacher spends 5 minutes a class on phone reminders.", "bin": 0},
-          {"text": "Students sometimes use phones to arrange rides home.", "bin": 1}
+          {"text": "Students should be free to choose their drinks.", "bin": 0},
+          {"text": "Soda sales pay for the band's trips.", "bin": 0},
+          {"text": "Sell soda only at evening games.", "bin": 1},
+          {"text": "Sell smaller cans instead.", "bin": 1},
+          {"text": "It is true that the band needs the money.", "bin": 2},
+          {"text": "That is a fair worry.", "bin": 2}
         ],
         "hints": [
-          "Ask of each one: would this make a reader want phones in lockers, or want phones kept nearby?",
-          "Interruptions and lost teaching time are problems phones cause. Reaching family and arranging rides are reasons to keep them."
+          "Which ones say no to the claim, and give a reason?",
+          "Which ones fix the problem another way? Which ones admit the other side has a point?"
         ]
       },
       {
         "type": "order",
-        "say": "Put the parts of Priya's answer to the other side in the order Priya wrote them.",
+        "say": "Build a paragraph that answers the other side.",
         "items": [
-          {"text": "Opposing claim: parents want to reach their children"},
-          {"text": "Concession: that is an understandable concern"},
-          {"text": "Response: families can still call the office"},
-          {"text": "Alternate claim answered: the middle-ground rule is not working"}
+          {"text": "Some neighbors say a skate park would be noisy at night."},
+          {"text": "That is a fair worry, since homes are close by."},
+          {"text": "However, the park could lock its gate at 8 p.m."},
+          {"text": "With quiet evenings, neighbors and skaters could both be happy."}
         ],
         "hints": [
-          "Before you can answer the other side, what do you have to tell the reader?",
-          "The word However starts the response. Does it come before or after Priya grants the fair point?"
+          "What does the reader need to hear before an answer makes sense?",
+          "Which sentence turns the paragraph around? What comes just before a turn?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which sentence acknowledges the other side fairly?",
-        "options": [{"text": "Only people who don't care about learning want phones in class."}, {"text": "Some people disagree, but they are wrong."}, {"text": "Many parents want to reach their children in an emergency, and that is an understandable concern."}],
-        "answer": 2,
+        "say": "Which sentence is a straw man, a weak version of the other side that is easy to knock down?",
+        "options": [{"text": "Some parents say uniforms cost too much for families with three children."}, {"text": "Some students say uniforms keep them from showing who they are."}, {"text": "Some teachers say checking uniforms takes class time."}, {"text": "People who dislike uniforms want students to look messy."}],
+        "answer": 3,
         "hints": [
-          "A fair acknowledgment says what the other side thinks and why it makes sense to them.",
-          "Which sentence would not make a parent who disagrees feel insulted?"
-        ],
-        "praise": "Yes. Naming the real worry and granting it makes readers trust the rest of your argument."
+          "Would a real person on the other side say each one?",
+          "Which one gives them a silly reason?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Priya answers the other side after all three reasons. Why is that a logical place?",
-        "options": [{"text": "The other side always goes last in every argument."}, {"text": "By then the reader knows the benefits, so the answer can weigh them against the worry."}, {"text": "It is the shortest paragraph."}],
-        "answer": 1,
+        "say": "Most of your readers already hate your idea. Where would answering their worry help most?",
+        "options": [{"text": "In the last sentence, as a surprise"}, {"text": "Nowhere, so they don't notice it"}, {"text": "Right after the introduction, before your reasons"}, {"text": "In the title"}],
+        "answer": 2,
         "hints": [
-          "What does the reader already know by the time they reach that paragraph?",
-          "Is Priya's choice about a fixed rule, about length, or about what the reader needs first?"
-        ],
-        "praise": "Right. Priya chose the spot on purpose, and you can explain why."
+          "What is a reader who disagrees thinking about while reading your reasons?",
+          "When would they be ready to listen to you?"
+        ]
       },
       {
-        "type": "done",
-        "say": "You found the claim, named the other side fairly and explained how Priya organized the answer!",
-        "offscreen": "Tell a grown-up a claim about your school, then say the strongest thing someone on the other side would say, and how you would answer it."
-      }
+        "type": "choose",
+        "say": "Which introduction does everything it should?",
+        "options": [{"text": "Trash fills our park each Monday. The town should add six bins. Some say bins cost too much, but they would save cleanup time and protect the ducks."}, {"text": "Our park is nice. Parks have trees. I like parks."}, {"text": "The town should add six bins to the park. Anyone who disagrees doesn't care about ducks."}, {"text": "Some people say bins cost too much. They may be right. Who knows?"}],
+        "answer": 0,
+        "hints": [
+          "Which ones have a claim you can point to?",
+          "Of those, which one treats the other side fairly and tells what is coming?"
+        ]
+      },
+      {"type": "done", "say": "You found claims, named the other side fairly and put the answer where it helps most.", "offscreen": "Tell a grown-up a claim about your school, then say the strongest thing someone on the other side would say, and how you would answer it."}
     ]
   }
 }

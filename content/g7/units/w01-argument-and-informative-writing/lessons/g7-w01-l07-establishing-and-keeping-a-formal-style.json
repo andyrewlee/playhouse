@@ -77,7 +77,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Owen's two drafts together before this game. Keep them nearby, so your child can look back. Your child picks a formal greeting, sorts formal from casual sentences, chooses a respectful answer to the other side, picks an objective sentence for a report, names a loaded word and finds the slip in a formal paragraph.",
     "screens": [
       {
@@ -87,79 +87,83 @@
       },
       {
         "type": "choose",
-        "say": "Which greeting starts Owen's letter in a formal style?",
-        "options": [{"text": "Hey Town Council!!"}, {"text": "Yo, council people,"}, {"text": "Dear Members of the Brookside Town Council,"}],
-        "answer": 2,
+        "say": "Which sentence keeps a formal style?",
+        "options": [{"text": "Students wait an average of 14 minutes in the lunch line."}, {"text": "The lunch line is, like, a million miles long."}, {"text": "The lunch line's way too long!!"}, {"text": "Honestly, the lunch line is a joke."}],
+        "answer": 0,
         "hints": [
-          "A formal letter starts the way you'd greet someone you respect but don't know well.",
-          "Which one uses Dear and the council's full name, with no extra punctuation?"
-        ],
-        "praise": "Yes. Dear and the full name set a respectful, formal tone from the first line."
+          "Which ones have chatty words, a contraction or an exaggeration?",
+          "Which one gives a fact a reader could check?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is each sentence formal, or does it slip out of a formal style?",
-        "bins": [{"text": "Formal"}, {"text": "Slips"}],
+        "say": "What slip does each sentence make?",
+        "bins": [{"text": "Slang"}, {"text": "Exaggeration"}, {"text": "Insult"}, {"text": "Opinion in a report"}],
         "items": [
-          {"text": "The council should install flashing beacons at the crosswalk.", "bin": 0},
-          {"text": "It's not rocket science.", "bin": 1},
-          {"text": "That is a reasonable concern.", "bin": 0},
-          {"text": "Anyone who says that obviously doesn't care about kids.", "bin": 1}
+          {"text": "The new rule is a no-brainer.", "bin": 0},
+          {"text": "The vote was super chill.", "bin": 0},
+          {"text": "The hallway is literally a war zone.", "bin": 1},
+          {"text": "It takes a million years to get lunch.", "bin": 1},
+          {"text": "Only a fool would vote no.", "bin": 2},
+          {"text": "Jupiter is the prettiest planet.", "bin": 3},
+          {"text": "The Pony Express was a sad story.", "bin": 3}
         ],
         "hints": [
-          "Listen for contractions, sayings people use when chatting, and insults.",
-          "Would a council member who worries about cost feel respected by the last sentence?"
+          "Is it a chatty saying, or a claim too big to be true?",
+          "Does it attack someone, or tell the writer's feelings about a topic?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which sentence answers the other side in a formal, respectful way?",
-        "options": [{"text": "Some members may be concerned about cost, and that is reasonable. However, beacons cost far less than a full traffic signal."}, {"text": "The cost thing is a lame excuse."}, {"text": "Obviously, only a grump would worry about money at a time like this."}],
-        "answer": 0,
-        "hints": [
-          "A respectful answer grants the other side a fair point before answering it.",
-          "Which choice uses no insults and gives a reason?"
-        ],
-        "praise": "Right. It grants the concern, then answers it with a fact, with no insults."
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence keeps an objective, formal style for an informative report?",
-        "options": [{"text": "So get this: a giant tank of molasses literally exploded in Boston, which is honestly kind of wild."}, {"text": "On January 15, 1919, a storage tank holding about 2.3 million gallons of molasses burst in Boston, Massachusetts."}, {"text": "The Boston molasses flood was the weirdest disaster ever."}],
-        "answer": 1,
-        "hints": [
-          "Objective writing gives facts and leaves out the writer's feelings.",
-          "Which choice has a date, a place and a number, and no words like wild or weirdest?"
-        ],
-        "praise": "Yes. It sticks to precise facts with no opinion, so it is formal and objective."
-      },
-      {
-        "type": "choose",
-        "say": "Owen's first draft calls the crossing literally a death trap. What is the problem?",
-        "options": [{"text": "It is too precise."}, {"text": "It is a quotation from an expert."}, {"text": "It is a loaded exaggeration that stirs up feelings instead of giving facts."}],
+        "say": "Some people say a new bridge costs too much. Which answer is formal and fair?",
+        "options": [{"text": "That's a lame excuse."}, {"text": "Clearly, those people never cross the river."}, {"text": "The cost is a real concern. However, repairs to the old bridge cost more each year."}, {"text": "Whatever it costs, we need it!!"}],
         "answer": 2,
         "hints": [
-          "Is the crossing truly a trap where everyone dies? Does the phrase give the reader a fact?",
-          "Owen's revision uses counts of students and drivers instead. Why?"
-        ],
-        "praise": "Right. Facts like the counts convince readers better than loaded words."
+          "Which ones grant the other side a point?",
+          "Which one gives a reason instead of a feeling?"
+        ]
       },
       {
         "type": "choose",
-        "say": "This paragraph is formal except for one sentence. Which one slips?",
-        "options": [{"text": "Basically, drivers can't miss it."}, {"text": "A pedestrian-activated beacon flashes when a person presses a button."}, {"text": "The lights alert drivers that someone is about to cross."}],
-        "answer": 0,
+        "say": "Which word in this sentence is loaded? The company plans to dump apartments on our quiet street.",
+        "options": [{"text": "company"}, {"text": "dump"}, {"text": "plans"}, {"text": "street"}],
+        "answer": 1,
         "hints": [
-          "Look for a chatty word or a contraction.",
-          "Basically and can't are things people say in conversation. Which sentence has them?"
-        ],
-        "praise": "Yes. Keeping a formal style means catching the one sentence that slips."
+          "What is the plain word for what the company will do?",
+          "Which word is there to make you angry?"
+        ]
       },
       {
-        "type": "done",
-        "say": "You set a formal tone, kept it steady and treated the other side with respect!",
-        "offscreen": "Say one sentence about dinner the way you'd text a friend, then say it again as a formal sentence for a newspaper."
-      }
+        "type": "choose",
+        "say": "Which sentence is formal but has a tone problem?",
+        "options": [{"text": "We ask the board to extend the hours."}, {"text": "Some families cannot visit before six."}, {"text": "The survey included 100 card holders."}, {"text": "Obviously, any thoughtful person will agree with this plan."}],
+        "answer": 3,
+        "hints": [
+          "Read each one as someone who disagrees. How do you feel?",
+          "What does one of them say about you if you don't agree?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which version is objective and still vivid?",
+        "options": [{"text": "The flood was the craziest thing ever."}, {"text": "There was a flood. It was bad."}, {"text": "The river rose 20 feet in an hour and carried a barn downstream."}, {"text": "The heartbreaking flood ruined a lovely town."}],
+        "answer": 2,
+        "hints": [
+          "Which ones tell you how to feel?",
+          "Which one lets you see it, using only facts?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Find the sentence that slips out of the formal style. (A) The library closes at six. (B) Many parents work until six. (C) So yeah, they can't get there. (D) A later closing time would help them.",
+        "options": [{"text": "C"}, {"text": "A"}, {"text": "B"}, {"text": "D"}],
+        "answer": 0,
+        "hints": [
+          "Read them aloud in a news reader's voice. Which one sounds wrong?",
+          "Which one has a contraction and a chatty opener?"
+        ]
+      },
+      {"type": "done", "say": "You set a formal tone, kept it steady and treated the other side with respect.", "offscreen": "Say one sentence about dinner the way you'd text a friend, then say it again as a formal sentence for a newspaper."}
     ]
   }
 }

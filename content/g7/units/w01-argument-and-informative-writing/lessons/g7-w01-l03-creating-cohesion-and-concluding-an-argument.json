@@ -76,7 +76,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Let Kestrel Falls See the Stars Again together before this game. Keep it nearby, so your child can look back. Your child picks transitions that fit, sorts linking words by job, finds a linking clause, chooses a conclusion that follows from the argument, spots what doesn't belong in a conclusion and orders Elena's ending.",
     "screens": [
       {
@@ -86,82 +86,86 @@
       },
       {
         "type": "choose",
-        "say": "Fill the blank: Unshielded lights shine sideways and upward. ___, they light the sky instead of the ground.",
-        "options": [{"text": "For example"}, {"text": "As a result"}, {"text": "Admittedly"}],
-        "answer": 1,
+        "say": "The garden club has 40 members. ___, only six came to plant on Saturday. Which link fits?",
+        "options": [{"text": "For this reason"}, {"text": "For instance"}, {"text": "In addition"}, {"text": "Even so"}],
+        "answer": 3,
         "hints": [
-          "Does the second sentence give an example, admit the other side, or tell what happens because of the first?",
-          "Lighting the sky is what happens because the lights point up. Which phrase shows a result?"
-        ],
-        "praise": "Yes. As a result shows that the second idea is caused by the first."
+          "With so many members, how many would you expect?",
+          "Does the second sentence follow from the first, or go against it?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Does each linking word add a result, or grant the other side a point?",
-        "bins": [{"text": "Shows a result"}, {"text": "Grants the other side a point"}],
+        "say": "What job does each link do?",
+        "bins": [{"text": "Adds a reason"}, {"text": "Shows a result"}, {"text": "Gives an example"}, {"text": "Grants a point"}],
         "items": [
-          {"text": "consequently", "bin": 0},
-          {"text": "admittedly", "bin": 1},
-          {"text": "for this reason", "bin": 0},
-          {"text": "it is true that", "bin": 1}
+          {"text": "furthermore", "bin": 0},
+          {"text": "consequently", "bin": 1},
+          {"text": "which means that", "bin": 1},
+          {"text": "for instance", "bin": 2},
+          {"text": "admittedly", "bin": 3},
+          {"text": "it is true that", "bin": 3}
         ],
         "hints": [
-          "Which words could start a sentence that tells what happens because of something?",
-          "Elena wrote: Admittedly, some residents worry. Is that a result, or a point for the other side?"
+          "Try each one after \"Our town needs a new bridge.\" What must come next?",
+          "Which ones let the other side have a point?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which one is a clause, with its own subject and verb, that links two ideas?",
-        "options": [{"text": "In addition"}, {"text": "For this reason"}, {"text": "Although some residents worry that less light means less safety"}],
+        "say": "Which sentence joins the ideas with a clause that has its own subject and verb?",
+        "options": [{"text": "In addition, bright signs waste power."}, {"text": "Because of the cost, some shops say no."}, {"text": "Because bright signs use power all night, bills go up."}, {"text": "For this reason, bills go up."}],
         "answer": 2,
         "hints": [
-          "A clause has someone or something doing an action. Which choice has a subject and a verb?",
-          "Find who does something in each choice. Who worries?"
-        ],
-        "praise": "Right. Residents is the subject and worry is the verb, so it is a clause."
+          "What comes right after the link in each one?",
+          "In which one is something doing an action in the opening part?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which conclusion follows from Elena's argument?",
-        "options": [{"text": "Shielded lights would protect birds, save money and bring back the stars without darkening our streets, so the council should pass the rule this year."}, {"text": "Also, light pollution may harm sea turtles in Florida, and astronomers need dark skies for their telescopes."}, {"text": "That is all I have to say about lights. The end."}],
+        "say": "Which use of \"consequently\" is wrong?",
+        "options": [{"text": "Our park has a pond. Consequently, it has a slide."}, {"text": "The path floods each spring. Consequently, walkers use the road."}, {"text": "Two buses broke down. Consequently, forty students were late."}, {"text": "The lights shine upward. Consequently, the stars are hard to see."}],
         "answer": 0,
         "hints": [
-          "A conclusion wraps up the reasons the writer already gave. Which choice mentions birds, money and stars?",
-          "Does the second choice add new evidence the argument never gave?"
-        ],
-        "praise": "Yes. It wraps up every reason, recalls the answer about safety and asks the council to act."
+          "Put \"because of that\" in place of the link. Does it still make sense?",
+          "Which second idea wasn't caused by the first?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which of these does not belong in an argument's conclusion?",
-        "options": [{"text": "The claim in new words"}, {"text": "A brand-new statistic the argument never mentioned"}, {"text": "A call to action"}],
+        "say": "Which version makes it clear that the writer hasn't changed sides?",
+        "options": [{"text": "A later closing time costs more. We should do it."}, {"text": "However, a later closing time costs more. Admittedly, a fee would help."}, {"text": "A later closing time costs more, and families need it, and a fee would help."}, {"text": "Admittedly, a later closing time costs more. However, a small fee would cover it."}],
+        "answer": 3,
+        "hints": [
+          "Which idea belongs to the other side? Which link should come before it?",
+          "Which link should bring in the writer's answer?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "An argument for a bike lane gave two reasons: safer rides and less traffic. Which ending follows from it?",
+        "options": [{"text": "Bike lanes also make people healthier, so build one."}, {"text": "A bike lane would protect riders and clear the road, so the council should vote yes in May."}, {"text": "That is why we should build it. The end."}, {"text": "Bike lanes are safe. Bike lanes are safe for riders."}],
         "answer": 1,
         "hints": [
-          "A conclusion follows from what came before it.",
-          "If a reader meets a fact for the first time in the last paragraph, where was the proof for it?"
-        ],
-        "praise": "Right. New evidence belongs in a body paragraph, not the ending."
+          "Which reasons must the ending touch?",
+          "Does any ending bring in something new or leave a reason out?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put the parts of Elena's conclusion in the order Elena wrote them.",
+        "say": "Put this conclusion in order.",
         "items": [
-          {"text": "The reasons wrapped up: birds, money, the night sky"},
-          {"text": "The worry recalled: without leaving our streets in the dark"},
-          {"text": "Call to action: the city council should pass the rule this year"},
-          {"text": "Final image: every child could see the stars"}
+          {"text": "Shaded playgrounds would keep children safe and let them play longer."},
+          {"text": "They would do it for less than the cost of one new slide."},
+          {"text": "So the parks department should plant trees this fall."},
+          {"text": "Then, one July, a child could run here without squinting."}
         ],
         "hints": [
-          "What does Elena remind the reader of first: the reasons, or what to do?",
-          "The very last sentence goes back to the state park from the beginning."
+          "Which sentence wraps up the reasons? Which answers a worry about cost?",
+          "Which comes first: asking for action, or picturing what happens after it?"
         ]
       },
-      {
-        "type": "done",
-        "say": "You linked ideas with words, phrases and clauses, and found a conclusion that follows!",
-        "offscreen": "Tell a grown-up a two-sentence argument about bedtime that uses although and consequently."
-      }
+      {"type": "done", "say": "You linked ideas with words, phrases and clauses, and found a conclusion that follows.", "offscreen": "Tell a grown-up a two-sentence argument about bedtime that uses although and consequently."}
     ]
   }
 }

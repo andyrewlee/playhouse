@@ -78,7 +78,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Every Seventh Grader Should Learn CPR together before this game. Keep it nearby, so your child can look back. Your child picks the most credible source, sorts logical from faulty reasoning, names a reasoning trap, chooses the sentence that explains the evidence, orders a body paragraph and decides how to check a fact.",
     "screens": [
       {
@@ -88,82 +88,86 @@
       },
       {
         "type": "choose",
-        "say": "Marcus needs the number of cardiac arrests that happen outside hospitals each year. Which source is most credible?",
-        "options": [{"text": "A comment under a video, with no name"}, {"text": "The American Heart Association, a group of doctors and scientists who study the heart"}, {"text": "An ad for a company that sells CPR practice dummies"}],
-        "answer": 1,
+        "say": "You need to know how many students in your town walk to school. Which source is best?",
+        "options": [{"text": "a shoe store's ad that says \"Everybody walks!\""}, {"text": "your three closest friends"}, {"text": "a report from another country, from 1985"}, {"text": "this year's survey of all families by the school district"}],
+        "answer": 3,
         "hints": [
-          "Ask: who knows the subject, and how do they know?",
-          "Which source collects real data and isn't trying to sell you something?"
-        ],
-        "praise": "Yes. Experts who study the heart and gather data are a credible source."
+          "Who asked the most people, and the right people?",
+          "Which ones are too few, too old or trying to sell something?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is each one logical reasoning or faulty reasoning?",
-        "bins": [{"text": "Logical"}, {"text": "Faulty"}],
+        "say": "Which trap is each one?",
+        "bins": [{"text": "One example"}, {"text": "False cause"}, {"text": "Everyone thinks so"}, {"text": "Only two choices"}],
         "items": [
-          {"text": "About 7 in 10 of these cardiac arrests happen at home, so family members are often the ones nearby.", "bin": 0},
-          {"text": "My cousin learned CPR in one afternoon, so everyone can.", "bin": 1},
-          {"text": "Everyone in my class likes the idea, so it must be right.", "bin": 1},
-          {"text": "CPR pushes blood to the brain, so it can buy time until help arrives.", "bin": 0}
+          {"text": "My aunt never wore a seat belt and is fine, so belts don't matter.", "bin": 0},
+          {"text": "I washed the car, and then it rained. Washing cars brings rain.", "bin": 1},
+          {"text": "Sales rose after we painted the door, so the paint did it.", "bin": 1},
+          {"text": "Most of my class believes it, so it must be true.", "bin": 2},
+          {"text": "Either you join the team or you hate sports.", "bin": 3},
+          {"text": "We buy a new bus or nobody gets to school.", "bin": 3}
         ],
         "hints": [
-          "Faulty reasoning sounds sure but doesn't follow. Is one cousin enough to prove something about everyone?",
-          "Does lots of people liking an idea prove it is right? Which sentences connect a real fact to what follows from it?"
+          "Does the sentence lean on one story, or on what came first?",
+          "Does it lean on how many people agree, or leave out other choices?"
         ]
       },
       {
         "type": "choose",
-        "say": "Our school added a CPR class, and the next year our soccer team won more games. Someone says the CPR class made us better players. What is the problem?",
-        "options": [{"text": "One example stretched to everyone"}, {"text": "Everyone believes it, so it must be true"}, {"text": "Happened after, so it must be the cause"}],
-        "answer": 2,
+        "say": "Reason: Our school should add a water fountain near the gym. Which evidence proves the reason best?",
+        "options": [{"text": "Water is made of hydrogen and oxygen."}, {"text": "On 9 of 10 days, students were late to class after waiting at the only fountain."}, {"text": "The gym was built in 1998."}, {"text": "My friend says the gym is the best place in school."}],
+        "answer": 1,
         "hints": [
-          "Did anyone show that the CPR class changed how the team played, or did one thing just come after the other?",
-          "Could new players or a new coach explain the wins instead?"
-        ],
-        "praise": "Right. That's a false cause: coming after something doesn't prove it was caused by it."
+          "Is each one about needing a fountain there?",
+          "Which one did somebody count?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Reason: CPR saves lives. Evidence: CPR given right away can double or triple a person's chance of survival. Which sentence explains the evidence best?",
-        "options": [{"text": "This means that more bystanders who know CPR could mean more people who survive."}, {"text": "The American Heart Association has a website."}, {"text": "CPR stands for cardiopulmonary resuscitation."}],
+        "say": "Evidence: 42 students stay after school, but the last bus leaves before any club ends. Which sentence explains it?",
+        "options": [{"text": "This shows that students without a ride can't join a club."}, {"text": "Buses are yellow so that drivers can see them."}, {"text": "Many students stay after school for clubs."}, {"text": "So the school should buy new buses."}],
         "answer": 0,
         "hints": [
-          "An explaining sentence says what the evidence shows about the reason.",
-          "Which sentence connects doubling survival to why students should learn CPR?"
-        ],
-        "praise": "Yes. That sentence links the evidence back to the reason and the claim."
+          "What does this fact mean for a student who needs the bus?",
+          "Which choice only says the fact again? Which one jumps too far?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "One credible source says a river is 312 miles long. Another says about 315. What is an honest way to write it?",
+        "options": [{"text": "The river is 350 miles long."}, {"text": "The river is 313 miles long, which is in the middle."}, {"text": "The river is a little over 310 miles long, by two sources."}, {"text": "Nobody knows how long the river is."}],
+        "answer": 2,
+        "hints": [
+          "Which sentences say something neither source says?",
+          "Which one stays true, whichever source is closer?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put the parts of a strong body paragraph in order.",
+        "say": "Put the parts of this body paragraph in order.",
         "items": [
-          {"text": "Reason: CPR training prepares students for emergencies at home."},
-          {"text": "Evidence: about 7 in 10 of these cardiac arrests happen in homes, says the American Heart Association."},
-          {"text": "Explanation: the person nearby is often a family member, sometimes a kid."},
-          {"text": "Link to the claim: so every seventh grader should be ready to help."}
+          {"text": "A later start would help students learn."},
+          {"text": "In a survey of our school, 6 in 10 students said they sleep under 7 hours."},
+          {"text": "This shows that most students begin the day tired."},
+          {"text": "That is why the school should start at 9 a.m."}
         ],
         "hints": [
-          "Which part tells the reader what the paragraph will prove?",
-          "Evidence comes before the sentences that explain what it shows."
+          "Which sentence says what the paragraph will prove?",
+          "Which one could you not write until you had the number?"
         ]
       },
       {
         "type": "choose",
-        "say": "Marcus wants to be sure the number 350,000 is accurate. What should Marcus do?",
-        "options": [{"text": "Ask a friend whether it sounds right"}, {"text": "Find the same number in a second credible source and check how recent it is"}, {"text": "Round it up to 400,000 to be safe"}],
+        "say": "When the town sells more ice cream, more people need a lifeguard's help. What should you conclude?",
+        "options": [{"text": "Ice cream makes people swim badly."}, {"text": "Hot days probably cause both."}, {"text": "The town should close the ice cream stand."}, {"text": "Being helped by a lifeguard makes people hungry."}],
         "answer": 1,
         "hints": [
-          "An accurate fact matches a trustworthy source and is still true today.",
-          "Which choice checks the number against another expert source?"
-        ],
-        "praise": "Right. Checking a second source and the date is how careful writers make sure a fact is accurate."
+          "Did anyone show that one of these causes the other?",
+          "What else changes at the same time as both?"
+        ]
       },
-      {
-        "type": "done",
-        "say": "You judged sources, caught faulty reasoning and built a paragraph that proves its point!",
-        "offscreen": "Tell a grown-up one fact you heard this week. Then say who said it, how they know, and where you could check it."
-      }
+      {"type": "done", "say": "You judged sources, caught faulty reasoning and built a paragraph that proves its point.", "offscreen": "Tell a grown-up one fact you heard this week. Then say who said it, how they know, and where you could check it."}
     ]
   }
 }

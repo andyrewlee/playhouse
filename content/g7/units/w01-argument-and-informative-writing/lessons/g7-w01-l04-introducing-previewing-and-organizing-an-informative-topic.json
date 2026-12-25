@@ -78,7 +78,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Hurricanes: Giant Engines of Wind and Water together before this game. Keep it nearby, so your child can look back. Your child names a section's strategy, sorts signal words, chooses a preview that matches the headings, orders how a hurricane forms and picks a graphic and a video that would help.",
     "screens": [
       {
@@ -87,83 +87,83 @@
         "show": {"text": "Introduction with a preview  →  Heading  →  Heading  →  Heading  →  Conclusion"}
       },
       {
-        "type": "choose",
-        "say": "The section Measuring a Hurricane's Strength sorts storms into five categories by wind speed. Which strategy is that?",
-        "options": [{"text": "Classification"}, {"text": "Comparison and contrast"}, {"text": "Definition"}],
-        "answer": 0,
-        "hints": [
-          "Does the section explain what one thing is, how two things differ, or which group each storm belongs to?",
-          "Sorting into categories has a name that sounds like class, as in a group."
-        ],
-        "praise": "Yes. Classification sorts things into groups: Categories 1 through 5."
-      },
-      {
         "type": "sort",
-        "say": "Do these signal words usually show comparison and contrast, or cause and effect?",
-        "bins": [{"text": "Compare and contrast"}, {"text": "Cause and effect"}],
+        "say": "Which strategy would each section use?",
+        "bins": [{"text": "Definition"}, {"text": "Classification"}, {"text": "Compare and contrast"}, {"text": "Cause and effect"}],
         "items": [
-          {"text": "the only difference is", "bin": 0},
-          {"text": "like", "bin": 0},
-          {"text": "because", "bin": 1},
-          {"text": "as a result", "bin": 1}
+          {"text": "What Is an Eclipse?", "bin": 0},
+          {"text": "Four Kinds of Bridges", "bin": 1},
+          {"text": "The Main Groups of Clouds", "bin": 1},
+          {"text": "Rabbits and Hares", "bin": 2},
+          {"text": "Why Ships Float", "bin": 3},
+          {"text": "What Happened After the Dam Broke", "bin": 3}
         ],
         "hints": [
-          "Which words show how things are alike or different, and which show why something happens?",
-          "Samir wrote: Because Earth spins, the incoming air curves. Is that about a difference or a reason?"
+          "What question does each heading answer?",
+          "Does it ask what, what kinds, how they differ, or why?"
         ]
       },
       {
         "type": "choose",
-        "say": "Samir's report has five sections: what a hurricane is, how one forms, measuring strength, comparing hurricanes with typhoons and cyclones, and landfall. Which preview matches?",
-        "options": [{"text": "This report is about hurricanes."}, {"text": "This report explains what a hurricane is, how one forms, how scientists measure its strength, how hurricanes compare with typhoons and cyclones, and what happens when one reaches land."}, {"text": "Hurricanes are the scariest thing in nature, and everyone should fear them."}],
-        "answer": 1,
-        "hints": [
-          "A preview tells the reader what each section will cover, in order.",
-          "Which choice names five things, and is there an opinion in any of them?"
-        ],
-        "praise": "Right. It names every section in order, with no opinion."
-      },
-      {
-        "type": "order",
-        "say": "Put the steps of how a hurricane forms in order.",
-        "items": [
-          {"text": "Warm ocean water heats the air above it and adds moisture."},
-          {"text": "The warm, moist air rises and cools."},
-          {"text": "Water vapor condenses into clouds and releases heat, so the air rises faster."},
-          {"text": "More air rushes in, and Earth's spin turns the storm."}
-        ],
-        "hints": [
-          "Where does the storm get its energy before anything rises?",
-          "Clouds form when rising air cools. What happens after the clouds release heat?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Which graphic would help a reader most in the section on measuring a hurricane's strength?",
-        "options": [{"text": "A table of the five categories with their wind speeds"}, {"text": "Clip art of a smiling rain cloud"}, {"text": "A photo of Samir's school"}],
+        "say": "A report has these headings: What Is an Earthquake?, Why the Ground Shakes, Measuring Earthquakes. Which preview fits?",
+        "options": [{"text": "This report explains what an earthquake is, why the ground shakes and how scientists measure it."}, {"text": "This report explains why the ground shakes, what an earthquake is and how to stay safe."}, {"text": "This report is about earthquakes, which are scary."}, {"text": "This report explains how scientists measure earthquakes."}],
         "answer": 0,
         "hints": [
-          "A helpful graphic teaches something faster than words can.",
-          "Which one lets a reader compare five categories at a glance?"
-        ],
-        "praise": "Yes. A table lines up the categories so a reader can compare them in seconds."
+          "How many promises should the preview make?",
+          "Are they the same promises, in the same order?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which piece of multimedia would help a reader understand how a hurricane spins around its eye?",
-        "options": [{"text": "A song about rainy days"}, {"text": "A list of hurricane names"}, {"text": "A short satellite video of a hurricane turning over the ocean"}],
+        "say": "Which sentence belongs in the introduction of an informative piece on owls?",
+        "options": [{"text": "Everyone should love owls as much as I do."}, {"text": "We must stop people from cutting down owls' trees."}, {"text": "An owl can find a mouse under the snow without seeing it."}, {"text": "Owls are way better than hawks."}],
         "answer": 2,
         "hints": [
-          "Multimedia should show something that still words and pictures can't.",
-          "Which one lets the reader watch the storm move?"
-        ],
-        "praise": "Right. A satellite video shows the spinning motion that a still picture can't."
+          "Which ones tell what the writer feels or wants?",
+          "Which one teaches a reader something and makes them curious?"
+        ]
       },
       {
-        "type": "done",
-        "say": "You matched a preview to the headings, named the strategies and chose graphics that teach!",
-        "offscreen": "Pick a topic you know well. Tell a grown-up four headings for a report on it and say which strategy each section would use."
-      }
+        "type": "choose",
+        "say": "A section compares the length of a day on eight planets. What would help a reader most?",
+        "options": [{"text": "a photo of a sunset"}, {"text": "a table with a row for each planet"}, {"text": "the name of each planet in bold"}, {"text": "a drawing of planets with faces"}],
+        "answer": 1,
+        "hints": [
+          "What does the reader need to compare?",
+          "Which one lets them do it at a glance?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A section explains how a lock lifts a boat from low water to high water. What would teach it best?",
+        "options": [{"text": "a list of famous canals"}, {"text": "a photo of a captain"}, {"text": "a song about boats"}, {"text": "a short animation of the water rising in the lock"}],
+        "answer": 3,
+        "hints": [
+          "What is hard to picture from words alone here?",
+          "Which one shows something changing?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A section is called Kinds of Volcanoes. Which sentence shows its strategy?",
+        "options": [{"text": "A volcano is an opening in Earth's crust."}, {"text": "Because gas builds up, the magma bursts out."}, {"text": "Scientists sort volcanoes into groups by shape."}, {"text": "Unlike Mauna Loa, Mount St. Helens is steep."}],
+        "answer": 2,
+        "hints": [
+          "What question does the heading ask?",
+          "Which sentence starts to answer that question?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A report on whales has five headings. A reader wants to know only what whales eat. Which heading would help?",
+        "options": [{"text": "What Whales Eat"}, {"text": "Yum!"}, {"text": "More Facts"}, {"text": "A Whale of a Time"}],
+        "answer": 0,
+        "hints": [
+          "If you saw only the headings, where would you turn?",
+          "What is a heading for: to be funny, or to help someone find things?"
+        ]
+      },
+      {"type": "done", "say": "You matched previews to headings, named strategies and chose graphics that teach.", "offscreen": "Pick a topic you know well. Tell a grown-up four headings for a report on it and say which strategy each section would use."}
     ]
   }
 }

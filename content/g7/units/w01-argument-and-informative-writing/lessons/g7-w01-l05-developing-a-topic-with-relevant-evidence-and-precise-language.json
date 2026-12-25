@@ -77,7 +77,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read both drafts of Letters That Changed the World together before this game. Keep them nearby, so your child can look back. Your child sorts relevant from off-topic sentences, names a kind of information, picks precise wording, finds a sentence that explains an expert word, chooses a quotation done correctly and sorts vague from precise words.",
     "screens": [
       {
@@ -87,83 +87,88 @@
       },
       {
         "type": "sort",
-        "say": "Does each sentence belong in the section How Gutenberg's Press Worked?",
-        "bins": [{"text": "Relevant"}, {"text": "Doesn't belong"}],
+        "say": "What kind of information is each one?",
+        "bins": [{"text": "Definition"}, {"text": "Concrete detail"}, {"text": "Quotation"}, {"text": "Example"}],
         "items": [
-          {"text": "A hand mold let workers cast thousands of identical metal letters.", "bin": 0},
-          {"text": "Gutenberg made an oil-based ink that stuck to metal type.", "bin": 0},
-          {"text": "I went to a museum once and it was fun.", "bin": 1},
-          {"text": "I think printing is the best invention ever.", "bin": 1}
+          {"text": "A glacier is a river of slowly moving ice.", "bin": 0},
+          {"text": "The ice is blue and as tall as a ten-story building.", "bin": 1},
+          {"text": "Cracks wide enough to swallow a truck run across it.", "bin": 1},
+          {"text": "\"It groans all night,\" said the guide, Ana Ruiz.", "bin": 2},
+          {"text": "One such glacier, Hubbard, reaches the sea in Alaska.", "bin": 3},
+          {"text": "Yosemite Valley was carved this way.", "bin": 3}
         ],
         "hints": [
-          "Ask of each one: does it teach how the press worked?",
-          "A memory about a fun trip and an opinion don't teach the reader anything about the press."
+          "Which one tells what a word means? Which one has a speaker?",
+          "Which ones could you draw? Which ones name one real case?"
         ]
       },
       {
         "type": "choose",
-        "say": "What kind of information is this? Movable type is a set of small blocks, each with one raised letter, that can be arranged into words and rearranged.",
-        "options": [{"text": "A definition"}, {"text": "A quotation"}, {"text": "An opinion"}],
+        "say": "The section is How Bees Find Flowers. Which true sentence should be cut?",
+        "options": [{"text": "Bees can see colors that people can't."}, {"text": "A bee remembers the smell of a good flower."}, {"text": "A returning bee dances to show the way."}, {"text": "Beekeepers wear white suits and veils."}],
+        "answer": 3,
+        "hints": [
+          "What question does the heading ask?",
+          "Which sentence doesn't help to answer it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence teaches the most?",
+        "options": [{"text": "A really big wave hit a town a long time ago."}, {"text": "In 1946, a wave as tall as a four-story building struck Hilo, Hawaii."}, {"text": "An enormous, gigantic wave hit a town in the past."}, {"text": "A terrible natural disaster affected many people."}],
+        "answer": 1,
+        "hints": [
+          "Which one tells when, where and how big?",
+          "Do bigger adjectives teach more than a name or a number?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence explains its expert word best for a new reader?",
+        "options": [{"text": "The luthier, a person who makes and repairs stringed instruments, fixed the violin."}, {"text": "The luthier fixed the instrument."}, {"text": "The luthier, a skilled luthier, fixed the violin."}, {"text": "The person who does that fixed the violin."}],
         "answer": 0,
         "hints": [
-          "Are these someone's exact words in quotation marks, a feeling, or an explanation of what a term means?",
-          "The sentence begins Movable type is. What does that kind of sentence do?"
-        ],
-        "praise": "Yes. It explains exactly what movable type is, so it is a definition."
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence is the most precise?",
-        "options": [{"text": "A guy made a thing that printed lots of stuff."}, {"text": "Johannes Gutenberg built a printing press that could make hundreds of identical pages."}, {"text": "Someone invented printing a long time ago, and it was a big deal."}],
-        "answer": 1,
-        "hints": [
-          "Precise writing names exactly who, what and how many.",
-          "Which sentence gives a real name, a real machine and a number?"
-        ],
-        "praise": "Right. A name, an exact machine and a number make it precise."
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence uses an expert word and explains it for the reader?",
-        "options": [{"text": "Before printing, every book was a manuscript."}, {"text": "Before printing, books were kind of hard to get."}, {"text": "Before printing, every book was a manuscript, a book copied by hand."}],
-        "answer": 2,
-        "hints": [
-          "Look for the word an expert would use. Which choice also tells you what it means?",
-          "The explanation can come right after the word, set off by a comma."
-        ],
-        "praise": "Yes. The phrase after the comma explains manuscript right where it first appears."
-      },
-      {
-        "type": "choose",
-        "say": "Which quotation is done correctly?",
-        "options": [{"text": "Printing changed the whole face and state of things throughout the world."}, {"text": "In 1620, Francis Bacon wrote that printing, gunpowder and the compass \"have changed the whole face and state of things throughout the world.\""}, {"text": "Francis Bacon said \"printing is totally amazing.\""}],
-        "answer": 1,
-        "hints": [
-          "A correct quotation names who said it and puts their exact words in quotation marks.",
-          "One choice has no speaker or marks, and one changes the words. Which one is left?"
-        ],
-        "praise": "Right. The writer is named and the exact words are inside quotation marks."
-      },
-      {
-        "type": "sort",
-        "say": "Is each word vague, or precise and subject-specific?",
-        "bins": [{"text": "Vague"}, {"text": "Precise"}],
-        "items": [
-          {"text": "stuff", "bin": 0},
-          {"text": "compositor", "bin": 1},
-          {"text": "a lot", "bin": 0},
-          {"text": "alloy", "bin": 1}
-        ],
-        "hints": [
-          "Could the word mean almost anything? Then it is vague.",
-          "Compositor and alloy are words a printing expert would use. What do stuff and a lot tell you?"
+          "Which ones use the expert word?",
+          "Of those, which one tells you what it means?"
         ]
       },
       {
-        "type": "done",
-        "say": "You chose relevant information, precise words and an exact quotation, just like Ana's revision!",
-        "offscreen": "Pick an object in your kitchen. Tell a grown-up its exact name, one expert word about how it works, and what that word means."
-      }
+        "type": "choose",
+        "say": "The coach's exact words were: \"We lost because we stopped passing.\" Which sentence quotes them correctly?",
+        "options": [{"text": "The coach said \"they lost because of bad passing.\""}, {"text": "\"We lost because we stopped passing.\""}, {"text": "The coach said the team lost \"because we stopped passing.\""}, {"text": "The coach said that \"nobody passed the ball.\""}],
+        "answer": 2,
+        "hints": [
+          "Check the words inside the marks, one at a time. Are they the coach's?",
+          "Does the sentence tell who said them?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Swap each vague part for a precise one.",
+        "items": [
+          {"text": "a sickness"},
+          {"text": "a machine"},
+          {"text": "a lot of people"},
+          {"text": "a while ago"}
+        ],
+        "spots": [{"text": "a steam engine"}, {"text": "malaria"}, {"text": "in 1914"}, {"text": "21,000 workers"}],
+        "answer": [1, 0, 3, 2],
+        "hints": [
+          "Is each vague part about who, what, when or how many?",
+          "Which answers are names, and which are numbers?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence should a careful writer look up before using it?",
+        "options": [{"text": "A manuscript is copied by hand."}, {"text": "The first press printed exactly 1,000 pages an hour."}, {"text": "Movable type can be used again."}, {"text": "Ink for metal type must stick to metal."}],
+        "answer": 1,
+        "hints": [
+          "Which ones follow from what a word means or how a thing works?",
+          "Which one has a number that someone must have measured?"
+        ]
+      },
+      {"type": "done", "say": "You chose relevant information, precise words and exact quotations.", "offscreen": "Pick an object in your kitchen. Tell a grown-up its exact name, one expert word about how it works, and what that word means."}
     ]
   }
 }
