@@ -462,7 +462,7 @@ class Doc:
         c.setLineWidth(0.6)
         # footer text sits 0.47 in up from the bottom edge, so no text is within 0.4 in of it
         c.line(M, FOOT_Y + 11, self.W - M, FOOT_Y + 11)
-        ltext(c, f"{self.footer_title}  ·  Kindergarten", M, FOOT_Y, "Txt", 8, SOFT)
+        ltext(c, f"{self.footer_title}  ·  Kindergarten  ·  Print at full size (100%), on one side of the paper", M, FOOT_Y, "Txt", 8, SOFT)
         c.setFont("Txt", 8)
         c.drawRightString(self.W - M, FOOT_Y, f"page {self.n}")
 
