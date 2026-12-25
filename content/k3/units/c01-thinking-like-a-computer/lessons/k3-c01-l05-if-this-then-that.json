@@ -119,9 +119,9 @@
         "type": "choose",
         "say": "Follow the rule. Rule: if the light is green, then we go. The light is green! What do we do?",
         "options": [
-          {"picture": "walk", "text": "Go"},
-          {"picture": "sleep", "text": "Sleep"},
-          {"picture": "eat", "text": "Eat"}
+          {"picture": "walk"},
+          {"picture": "sleep"},
+          {"picture": "eat"}
         ],
         "answer": 0,
         "hints": ["What does green tell us to do?"]

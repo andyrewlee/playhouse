@@ -103,10 +103,9 @@
           { "text": "ants dig a hill", "bin": 0 },
           { "text": "rain makes a puddle", "bin": 1 },
           { "text": "people build a road", "bin": 0 },
-          { "text": "snow covers the grass", "bin": 1 },
-          { "text": "a beaver makes a dam", "bin": 0 }
+          { "text": "snow covers the grass", "bin": 1 }
         ],
-        "hints": ["Who did it? Is it alive?", "Ants, people and beavers are alive. Rain and snow aren't."]
+        "hints": ["Who did it? Is it alive?", "Ants and people are alive. Rain and snow aren't."]
       },
       {
         "type": "choose",
