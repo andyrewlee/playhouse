@@ -32,9 +32,9 @@ About 10 minutes.
 
 **Do:** Hand your child the Spearfish card and let them read it.
 
-**Say:** "This really happened. What do you notice? What do you wonder? Then guess: how many degrees did it go up in those two minutes?"
+**Say:** "This really happened, and you can look it up. What do you notice? What do you wonder? Then guess: how many degrees did it go up in those two minutes?"
 
-**Your child:** Noticings like "it's only two minutes" or "it went from below zero to warm". The most common guess is 41, from 45 − 4. Write the guess on the card and say "We'll check that at the end."
+**Your child:** Noticings like "it's only two minutes" or "it went from below zero to warm". The most common guess is 41, from 45 − 4. Write the guess on the card and say "We'll check that at the end." If they say 49 and why, measure one pair on the tape and go to Step 3.
 
 ### Step 2. Measure: coins on a tape measure (10 min)
 

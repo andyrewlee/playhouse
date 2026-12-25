@@ -35,7 +35,7 @@ About 10 minutes.
 
 **Say:** "Which one doesn't belong? There's more than one good answer."
 
-**Your child:** Reasons like "2 is the only plain number", "5 − (−3) is the only subtraction", "5 + 3 has no negatives", "−3 + 5 starts with a negative". Then ask "Which ones are equal?" Many say 5 − (−3) is 2. Write their answer on a scrap of paper and say "Hold that thought."
+**Your child:** Reasons like "2 is the only plain number", "5 − (−3) is the only subtraction", "5 + 3 has no negatives", "−3 + 5 starts with a negative". Then ask "Which ones are equal?" Many say 5 − (−3) is 2. Write their answer on a scrap of paper and say "Hold that thought." If they say 8, ask "Why?" A child who only knows "two minuses make a plus" still needs Steps 2 and 3. One with a real reason can start at Step 4.
 
 ### Step 2. Pattern: keep the list going (6 min)
 

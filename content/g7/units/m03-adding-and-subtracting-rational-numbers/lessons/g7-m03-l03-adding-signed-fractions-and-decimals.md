@@ -34,7 +34,7 @@ About 15 minutes.
 
 **Say:** "I'll scoop out 3/4 cup, then pour back 1/2 cup. Guess: will the water end up above the 0 line or below it, and by how much? Write it down."
 
-**Your child:** Many guess "above, because we poured some back." Any guess is fine. Writing it down makes the pour worth watching.
+**Your child:** Many guess "above, because we poured some back." Any guess is fine. Writing it down makes the pour worth watching. A child who says "1/4 cup below" and tells you why can pour it once as proof, then go to Step 3.
 
 ### Step 2. Pour: test the guess (10 min)
 
