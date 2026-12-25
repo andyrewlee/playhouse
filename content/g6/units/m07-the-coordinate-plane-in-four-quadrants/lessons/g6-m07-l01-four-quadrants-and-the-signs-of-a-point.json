@@ -79,70 +79,85 @@
     "screens": [
       {"type": "show", "say": "The axes cut the plane into four quadrants. The signs of a point tell you which one it is in.", "show": [{"text": "Quadrant I: (+, +)"}, {"text": "Quadrant II: (−, +)"}, {"text": "Quadrant III: (−, −)"}, {"text": "Quadrant IV: (+, −)"}]},
       {
-        "type": "choose",
-        "say": "Which quadrant is the point (−4, 3) in?",
-        "options": [{"text": "Quadrant I"}, {"text": "Quadrant III"}, {"text": "Quadrant IV"}, {"text": "Quadrant II"}],
-        "answer": 3,
-        "hints": [
-          "Look at the x-coordinate first. Is it positive or negative? Do you go left or right from the origin?",
-          "Now the y-coordinate. Do you go up or down? Which quadrant is left of the y-axis and above the x-axis?"
-        ]
-      },
-      {
         "type": "sort",
-        "say": "Sort each point into its quadrant.",
+        "say": "Read the signs. Which quadrant is each point in?",
         "bins": [{"text": "Quadrant I"}, {"text": "Quadrant II"}, {"text": "Quadrant III"}, {"text": "Quadrant IV"}],
         "items": [
-          {"text": "(2, 5)", "bin": 0},
           {"text": "(−3, 1)", "bin": 1},
-          {"text": "(−6, −2)", "bin": 2},
           {"text": "(4, −7)", "bin": 3},
+          {"text": "(−6, −2)", "bin": 2},
+          {"text": "(2, 5)", "bin": 0},
+          {"text": "(1/2, −3/4)", "bin": 3},
           {"text": "(−1.5, 4)", "bin": 1},
-          {"text": "(1/2, −3/4)", "bin": 3}
+          {"text": "(−0.1, −20)", "bin": 2}
         ],
         "hints": [
-          "For each point, say the two signs out loud, like 'minus, plus'.",
-          "Both positive is quadrant I. Then go counterclockwise: II is minus, plus; III is minus, minus; IV is plus, minus."
+          "For each point, does the first number send you left or right? Does the second send you up or down?",
+          "The quadrants start at the top right and go counterclockwise. What signs does each one have?"
         ]
       },
       {
-        "type": "choose",
-        "say": "Which point is in quadrant III?",
-        "options": [{"text": "(2, −8)"}, {"text": "(−2, −8)"}, {"text": "(−2, 8)"}],
-        "answer": 1,
+        "type": "model",
+        "say": "Plot these three points: (−4, 3), (2, −5) and (0, −3).",
+        "model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": -4, "y": 3}, {"x": 2, "y": -5}, {"x": 0, "y": -3}]},
         "hints": [
-          "Quadrant III is down and to the left of the origin. What signs do left and down have?",
-          "Find the point where both numbers are negative."
+          "Start at the origin each time. Which number tells you how far to go left or right?",
+          "For the last point, how far left or right do you go? So which line is it on?"
         ]
       },
       {
         "type": "choose",
-        "say": "Where is the point (0, −5)?",
-        "options": [{"text": "On the y-axis"}, {"text": "On the x-axis"}, {"text": "In quadrant IV"}],
-        "answer": 0,
-        "hints": [
-          "The x-coordinate is 0. How far left or right of the origin do you move?",
-          "If you don't move left or right at all, and then go down, which axis are you standing on?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A point has a positive x-coordinate and a negative y-coordinate. Which quadrant is it in?",
-        "options": [{"text": "Quadrant I"}, {"text": "Quadrant II"}, {"text": "Quadrant IV"}, {"text": "Quadrant III"}],
+        "say": "Jules says (−1, −9) is in quadrant II, because it has a negative number. What would you say?",
+        "options": [
+          {"text": "Jules is right."},
+          {"text": "It is in quadrant I, because two negatives make a positive."},
+          {"text": "It is in quadrant III, because both numbers are negative."},
+          {"text": "It is in quadrant IV, because it is far below."}
+        ],
         "answer": 2,
         "hints": [
-          "Positive x: do you go left or right? Negative y: do you go up or down?",
-          "Right and down is the bottom right part of the plane. Count the quadrants counterclockwise from the top right."
+          "What are the two signs of a point in quadrant II?",
+          "Walk it: which way does negative 1 send you? Which way does negative 9 send you?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which point is not in any quadrant?",
-        "options": [{"text": "(3, 0)"}, {"text": "(3, −1)"}, {"text": "(−3, 1)"}],
+        "say": "Choose every point that is not in any quadrant.",
+        "options": [{"text": "(3, 0)"}, {"text": "(−3, 1)"}, {"text": "(0, −5)"}, {"text": "(0.5, −0.5)"}, {"text": "(0, 0)"}],
+        "answer": [0, 2, 4],
+        "hints": [
+          "What are the axes: part of a quadrant, or the walls between them?",
+          "What number must a point have in it to sit on an axis?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A point is on the y-axis, 4 units below the origin. What are its coordinates?",
+        "options": [{"text": "(−4, 0)"}, {"text": "(0, 4)"}, {"text": "(0, −4)"}, {"text": "(4, 0)"}, {"text": "(−4, −4)"}],
+        "answer": 2,
+        "hints": [
+          "To stay on the y-axis, how far left or right can you move?",
+          "Which of the two numbers tells how far down? What sign does down have?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The point (a, b) is in quadrant IV. Choose everything that must be true.",
+        "options": [{"text": "a is positive"}, {"text": "b is positive"}, {"text": "a is negative"}, {"text": "b is negative"}],
+        "answer": [0, 3],
+        "hints": [
+          "Is quadrant IV on the left or the right? At the top or the bottom?",
+          "Write down one point in quadrant IV. What are its signs?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Start at (−2, 3). Change only the sign of the first number. Which quadrant are you in now?",
+        "options": [{"text": "Quadrant I"}, {"text": "Quadrant II"}, {"text": "Quadrant III"}, {"text": "Quadrant IV"}],
         "answer": 0,
         "hints": [
-          "A point on an axis is not inside any quadrant. Which point has a 0 in it?",
-          "A y-coordinate of 0 means you don't go up or down at all. Where do you land?"
+          "What is the opposite of negative 2? Write the new point.",
+          "Which way did you cross: over the y-axis or over the x-axis?"
         ]
       },
       {

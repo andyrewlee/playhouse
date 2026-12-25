@@ -80,69 +80,88 @@
       {"type": "show", "say": "Change one sign or both, and the point flips across an axis.", "show": [{"text": "(3, 5)"}, {"text": "Across the x-axis: (3, −5)"}, {"text": "Across the y-axis: (−3, 5)"}, {"text": "Across both axes: (−3, −5)"}]},
       {
         "type": "choose",
-        "say": "Reflect (4, 2) across the x-axis. Where does the image land?",
-        "options": [{"text": "(−4, 2)"}, {"text": "(−4, −2)"}, {"text": "(4, −2)"}],
-        "answer": 2,
-        "hints": [
-          "The x-axis is the mirror. Does the point flip up and down, or left and right?",
-          "Flipping up and down changes only the up-and-down number. Which coordinate is that, and what happens to its sign?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Reflect (−5, 1) across the y-axis. Where does the image land?",
-        "options": [{"text": "(5, 1)"}, {"text": "(−5, −1)"}, {"text": "(5, −1)"}],
-        "answer": 0,
-        "hints": [
-          "The y-axis is the mirror. Does the point flip left and right, or up and down?",
-          "A left-and-right flip changes only the x-coordinate's sign. The height stays the same."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "(−3, −6) and (3, 6) are reflections of each other. Across which axis?",
-        "options": [{"text": "The x-axis"}, {"text": "Both axes"}, {"text": "The y-axis"}],
+        "say": "Reflect (4, 2) across the x-axis. Where does its image land?",
+        "options": [{"text": "(−4, 2)"}, {"text": "(4, −2)"}, {"text": "(−4, −2)"}, {"text": "(2, 4)"}],
         "answer": 1,
         "hints": [
-          "Compare the x-coordinates. Did their sign change? Now compare the y-coordinates.",
-          "If only the y changes, the mirror is the x-axis. If only the x changes, the mirror is the y-axis. What if both change?"
+          "The x-axis is the fold. Does the hole move up and down, or left and right?",
+          "Which of the two numbers tells how high the point is? What happens to it?"
+        ]
+      },
+      {
+        "type": "model",
+        "say": "Reflect (−5, 1) across the y-axis. Plot its image.",
+        "model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": 5, "y": 1}]},
+        "hints": [
+          "The y-axis is the mirror. Does the point stay at the same height?",
+          "How far is the point from the mirror? Go that far on the other side."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "(−3, −6) and (3, 6) are mirror images. Across what?",
+        "options": [
+          {"text": "The x-axis only"},
+          {"text": "The y-axis only"},
+          {"text": "Both axes"},
+          {"text": "They are not reflections."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Did the sign of the first number change? Did the sign of the second?",
+          "Which fold changes the first number? Which fold changes the second?"
         ]
       },
       {
         "type": "sort",
-        "say": "Each pair of points is a reflection. Sort the pairs by their mirror.",
-        "bins": [{"text": "Across the x-axis"}, {"text": "Across the y-axis"}, {"text": "Across both axes"}],
+        "say": "Sort the pairs by their mirror.",
+        "bins": [{"text": "The x-axis"}, {"text": "The y-axis"}, {"text": "Both axes"}],
         "items": [
           {"text": "(1, 4) and (1, −4)", "bin": 0},
           {"text": "(−7, 2) and (7, 2)", "bin": 1},
           {"text": "(5, −3) and (−5, 3)", "bin": 2},
           {"text": "(−2, −6) and (−2, 6)", "bin": 0},
-          {"text": "(0.5, −8) and (−0.5, −8)", "bin": 1},
-          {"text": "(−1.5, 2.5) and (1.5, −2.5)", "bin": 2}
+          {"text": "(−1.5, 2.5) and (1.5, −2.5)", "bin": 2},
+          {"text": "(0.5, −8) and (−0.5, −8)", "bin": 1}
         ],
         "hints": [
-          "For each pair, ask: which coordinate changed its sign, the first, the second or both?",
-          "A changed y-coordinate means an up-and-down flip, across the x-axis. A changed x-coordinate means a left-and-right flip, across the y-axis."
+          "For each pair, which number changed its sign: the first, the second or both?",
+          "If only the height changed, did the point flip up and down or side to side? Which axis is that fold?"
         ]
       },
       {
         "type": "choose",
-        "say": "A point in quadrant II is reflected across the x-axis. Which quadrant is its image in?",
-        "options": [{"text": "Quadrant I"}, {"text": "Quadrant III"}, {"text": "Quadrant II"}, {"text": "Quadrant IV"}],
+        "say": "A point in quadrant III is reflected across the y-axis. Which quadrant does it land in?",
+        "options": [{"text": "Quadrant I"}, {"text": "Quadrant II"}, {"text": "Quadrant III"}, {"text": "Quadrant IV"}],
+        "answer": 3,
+        "hints": [
+          "Pick a point in quadrant III, such as one with two negative numbers. Which number changes?",
+          "After the flip, is it on the left or the right? Is it still below the x-axis?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Reflect each point across the x-axis. Choose every point that doesn't move.",
+        "options": [{"text": "(6, 0)"}, {"text": "(0, 6)"}, {"text": "(−2.5, 0)"}, {"text": "(3, 3)"}, {"text": "(0, 0)"}],
+        "answer": [0, 2, 4],
+        "hints": [
+          "If you poke a hole exactly on the fold, how many holes do you get?",
+          "Which points sit on the x-axis? What is their second number?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Jo reflects (3, −5) across the x-axis and writes (−3, −5). What went wrong?",
+        "options": [
+          {"text": "Jo should have changed both signs."},
+          {"text": "Jo changed the sideways number, not the height."},
+          {"text": "Jo should have swapped the two numbers."},
+          {"text": "Nothing went wrong."}
+        ],
         "answer": 1,
         "hints": [
-          "Quadrant II is top left. Flipping across the x-axis moves a point from top to bottom, or bottom to top. Does it stay on the left?",
-          "Which quadrant is bottom left?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Which point stays exactly where it is when it is reflected across the x-axis?",
-        "options": [{"text": "(6, 0)"}, {"text": "(0, 6)"}, {"text": "(6, 6)"}],
-        "answer": 0,
-        "hints": [
-          "A point that is on the mirror line doesn't move when you flip. Which points are on the x-axis?",
-          "Points on the x-axis have no height at all. Which y-coordinate means no height?"
+          "Fold on the x-axis. Does the hole move sideways?",
+          "Plot Jo's two points. Which axis is the mirror between them?"
         ]
       },
       {

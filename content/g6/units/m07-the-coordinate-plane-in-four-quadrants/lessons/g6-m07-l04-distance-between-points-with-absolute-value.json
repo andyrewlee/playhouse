@@ -119,117 +119,89 @@
         ]
       },
       {
-        "type": "equation",
-        "say": "Two points on a horizontal line are on opposite sides of the y-axis. One is 4 units from it and the other is 2 units from it. How far apart are the points?",
-        "a": 4,
-        "b": 2,
-        "op": "+",
-        "options": [
-          2,
-          6,
-          8
-        ],
-        "answer": 6,
+        "type": "choose",
+        "say": "How far apart are (−4, 2) and (5, 2)?",
+        "options": [{"text": "1 unit"}, {"text": "4 units"}, {"text": "7 units"}, {"text": "9 units"}, {"text": "20 units"}],
+        "answer": 3,
         "hints": [
-          "Draw the path from one point to the other. Does it pass through the y-axis?",
-          "The path has two parts, one on each side of the y-axis. Add the two parts."
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "Two points on a horizontal line are both left of the y-axis. One is 9 units from it and the other is 2 units from it. How far apart are the points?",
-        "a": 9,
-        "b": 2,
-        "op": "-",
-        "options": [
-          5,
-          7,
-          11
-        ],
-        "answer": 7,
-        "hints": [
-          "Both points are on the same side, so the path never reaches the y-axis. Which point is farther from it?",
-          "Take the shorter distance away from the longer one."
+          "Do the points sit on the same side of the y-axis or on opposite sides?",
+          "How far is each point from the y-axis? Do the two parts of the path overlap?"
         ]
       },
       {
         "type": "choose",
-        "say": "How far apart are (3, 6) and (3, −4)?",
-        "options": [
-          {
-            "text": "2 units"
-          },
-          {
-            "text": "10 units"
-          },
-          {
-            "text": "7 units"
-          }
-        ],
+        "say": "How far apart are (−9, 1) and (−2, 1)?",
+        "options": [{"text": "−7 units"}, {"text": "7 units"}, {"text": "9 units"}, {"text": "11 units"}, {"text": "18 units"}],
         "answer": 1,
         "hints": [
-          "The x-coordinates match, so the path is straight up and down. Is one point above the x-axis and one below?",
-          "How far is each point from the x-axis? Opposite sides means you add."
+          "Does the path between them reach the y-axis?",
+          "One point is 9 from the axis. How much of that is past the other point?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "To find each distance, do you add or subtract the absolute values?",
+        "bins": [{"text": "Add"}, {"text": "Subtract"}],
+        "items": [
+          {"text": "(3, 6) and (3, −4)", "bin": 0},
+          {"text": "(−1.5, −2) and (−1.5, −8)", "bin": 1},
+          {"text": "(−7, −2) and (−1, −2)", "bin": 1},
+          {"text": "(−3, 5) and (6, 5)", "bin": 0},
+          {"text": "(4, 2) and (4, 9)", "bin": 1},
+          {"text": "(0.5, −3) and (0.5, 8)", "bin": 0}
+        ],
+        "hints": [
+          "Cover the number that is the same in both points. What signs do you see in the other two?",
+          "If the path crosses 0, are there two parts to put together? If it doesn't, what do you do?"
         ]
       },
       {
         "type": "choose",
-        "say": "How far apart are (−1.5, −2) and (−1.5, −8)?",
+        "say": "Mia says (−3, 2) and (5, 2) are 2 units apart, because 5 − 3 = 2. What did Mia miss?",
         "options": [
-          {
-            "text": "6 units"
-          },
-          {
-            "text": "10 units"
-          },
-          {
-            "text": "6.5 units"
-          }
+          {"text": "The points are on opposite sides of the y-axis."},
+          {"text": "The points are on the same side of the y-axis."},
+          {"text": "Mia should use the 2s instead."},
+          {"text": "The distance should be negative 2."}
         ],
         "answer": 0,
         "hints": [
-          "Both y-coordinates are negative. Are the points on the same side of the x-axis or opposite sides?",
-          "Same side means you subtract the distances from the x-axis. The −1.5 doesn't change the distance."
+          "How far is it from the first point to the y-axis? How far from there to the second point?",
+          "Ride the elevator from floor negative 3 to floor 5. How many floors is that?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which point is exactly 5 units from (−2, 1)?",
-        "options": [
-          {
-            "text": "(−2, −3)"
-          },
-          {
-            "text": "(3, 6)"
-          },
-          {
-            "text": "(3, 1)"
-          }
-        ],
-        "answer": 2,
+        "say": "Choose every point that is exactly 6 units from (−1, 3) on the same horizontal line.",
+        "options": [{"text": "(5, 3)"}, {"text": "(−1, 9)"}, {"text": "(−7, 3)"}, {"text": "(6, 3)"}, {"text": "(7, 3)"}],
+        "answer": [0, 2],
         "hints": [
-          "Today's method only works for points that share a coordinate. Check each choice: how far from (−2, 1) is it?",
-          "(−2, −3) is straight below. Is that 5 units? Count from 1 down past 0."
+          "Which number stays the same on a horizontal line?",
+          "Go 6 to the right of negative 1. Now go 6 to the left. Where do you land each time?"
+        ]
+      },
+      {
+        "type": "model",
+        "say": "Point A is at (−2, 6). Point B is 8 units straight below A. Plot point B.",
+        "model": {"kind": "coordinate-plane", "min": -8, "max": 8, "points": [{"x": -2, "y": -2}]},
+        "hints": [
+          "Does moving straight down change how far left or right you are?",
+          "How far is it from A down to the x-axis? How much farther do you still have to go?"
         ]
       },
       {
         "type": "choose",
-        "say": "Mia says (−3, 2) and (5, 2) are 2 units apart, because 5 − 3 = 2. What is the true distance?",
+        "say": "Which pair is too slanted for today's method?",
         "options": [
-          {
-            "text": "2 units"
-          },
-          {
-            "text": "5 units"
-          },
-          {
-            "text": "8 units"
-          }
+          {"text": "(0, 7) and (0, −7)"},
+          {"text": "(1, 2) and (4, 6)"},
+          {"text": "(−3, −5) and (−3, 4)"},
+          {"text": "(−2.5, 3) and (4, 3)"}
         ],
-        "answer": 2,
+        "answer": 1,
         "hints": [
-          "Are the points on the same side of the y-axis or opposite sides?",
-          "How far is each point from the y-axis? Should you add or subtract those distances?"
+          "Today's method needs two points that share a number. Which pairs do?",
+          "Sketch each pair. Which line is not straight across and not straight up and down?"
         ]
       },
       {

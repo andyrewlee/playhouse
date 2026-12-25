@@ -122,119 +122,89 @@
       },
       {
         "type": "choose",
-        "say": "A rectangle has corners (−2, 5), (3, 5), (3, −3) and (−2, −3). How wide is it?",
+        "say": "A rectangle has corners (−2, 5), (3, 5), (3, −3) and (−2, −3). What are its width and height?",
         "options": [
-          {
-            "text": "1 unit"
-          },
-          {
-            "text": "5 units"
-          },
-          {
-            "text": "6 units"
-          }
+          {"text": "1 wide and 2 tall"},
+          {"text": "1 wide and 8 tall"},
+          {"text": "5 wide and 2 tall"},
+          {"text": "5 wide and 8 tall"},
+          {"text": "6 wide and 9 tall"}
         ],
-        "answer": 1,
+        "answer": 3,
         "hints": [
-          "The width runs from x = −2 to x = 3. Are those on the same side of the y-axis or opposite sides?",
-          "How far is each one from the y-axis? Opposite sides means you add."
+          "Which two corners are the ends of the top side? Is the y-axis between them?",
+          "Now look at the right side. Does it cross the x-axis? So do you add or subtract?"
         ]
       },
       {
         "type": "choose",
-        "say": "How tall is that same rectangle, with corners (−2, 5), (3, 5), (3, −3) and (−2, −3)?",
-        "options": [
-          {
-            "text": "8 units"
-          },
-          {
-            "text": "2 units"
-          },
-          {
-            "text": "5 units"
-          }
-        ],
-        "answer": 0,
-        "hints": [
-          "The height runs from y = 5 down to y = −3. Does it cross the x-axis?",
-          "Add how far 5 is above the x-axis and how far −3 is below it."
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "For that rectangle, the width plus the height makes 13 units. The perimeter goes around 2 widths and 2 heights, so it is 2 times 13. What is the perimeter?",
-        "a": 2,
-        "b": 13,
-        "op": "×",
-        "options": [
-          13,
-          26,
-          40
-        ],
-        "answer": 26,
-        "hints": [
-          "Going all the way around, you pass each width once and each height once. How many of each are there?",
-          "Two groups of 13: add 13 and 13."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Streets run only east-west and north-south. How many blocks is the shortest walk along the streets from (−4, 3) to (2, −1)?",
-        "options": [
-          {
-            "text": "4 blocks"
-          },
-          {
-            "text": "6 blocks"
-          },
-          {
-            "text": "10 blocks"
-          }
-        ],
+        "say": "What is the perimeter of that rectangle, 5 units wide and 8 units tall?",
+        "options": [{"text": "13 units"}, {"text": "21 units"}, {"text": "26 units"}, {"text": "40 units"}],
         "answer": 2,
         "hints": [
-          "Split the walk into two parts. How many blocks east from x = −4 to x = 2?",
-          "Now how many blocks south from y = 3 to y = −1? Put the two parts together."
+          "How many sides does the fence go along? Which ones are the same length?",
+          "Walk all the way around and add each side. Did you count every side once?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A pen has corners (−8, 3), (−2, 3), (−2, −1) and (−8, −1), in meters. How much fence goes around it?",
+        "options": [{"text": "10 meters"}, {"text": "20 meters"}, {"text": "24 meters"}, {"text": "28 meters"}],
+        "answer": 1,
+        "hints": [
+          "Are the ends of the top side on the same side of the y-axis or on opposite sides?",
+          "How tall is the pen? After you have the width and the height, how many of each does the fence need?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Streets run only east-west and north-south. How many blocks is the shortest walk from (−4, 3) to (2, −1)?",
+        "options": [
+          {"text": "4 blocks"},
+          {"text": "6 blocks"},
+          {"text": "8 blocks"},
+          {"text": "10 blocks"},
+          {"text": "24 blocks"}
+        ],
+        "answer": 3,
+        "hints": [
+          "How many blocks east do you need to go? Do you cross the north-south street through 0?",
+          "How many blocks south? Now put the two parts of the walk together."
         ]
       },
       {
         "type": "choose",
         "say": "Ari walks from (−6, −2) to the park at (1, −2). Bo walks from (1, 6) to the same park. Who walks farther?",
         "options": [
-          {
-            "text": "Bo, by 1 block"
-          },
-          {
-            "text": "Ari, by 1 block"
-          },
-          {
-            "text": "They walk the same distance"
-          }
+          {"text": "Ari, by 1 block"},
+          {"text": "Ari, by 3 blocks"},
+          {"text": "Bo, by 1 block"},
+          {"text": "Bo, by 4 blocks"},
+          {"text": "They walk the same distance."}
         ],
-        "answer": 0,
+        "answer": 2,
         "hints": [
-          "Ari's walk is straight across. How many blocks from x = −6 to x = 1?",
-          "Bo's walk is straight down. How many blocks from y = 6 to y = −2? Compare the two walks."
+          "Whose walk goes straight across? Whose goes straight down?",
+          "Each walk crosses an axis. Find both parts of each walk, then compare the totals."
+        ]
+      },
+      {
+        "type": "model",
+        "say": "The top side of a rectangle goes from (−4, 1) to (2, 1). Its perimeter is 20 units, and it hangs below the top side. Plot the two bottom corners.",
+        "model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": -4, "y": -3}, {"x": 2, "y": -3}]},
+        "hints": [
+          "How long is the top side? How much do the top and the bottom use up together?",
+          "How much is left for the two short sides? So how far down does each one go?"
         ]
       },
       {
         "type": "choose",
-        "say": "A pen has corners (−6, 2), (−1, 2), (−1, −2) and (−6, −2), in meters. How much fence goes all the way around it?",
-        "options": [
-          {
-            "text": "20 meters"
-          },
-          {
-            "text": "18 meters"
-          },
-          {
-            "text": "9 meters"
-          }
-        ],
-        "answer": 1,
+        "say": "A bike goes from the shop at (0, 0) to (0, 3), then to (−5, 3), then to (−5, −2), and back to the shop along the streets. How long is the route?",
+        "options": [{"text": "13 blocks"}, {"text": "18 blocks"}, {"text": "20 blocks"}, {"text": "25 blocks"}],
+        "answer": 2,
         "hints": [
-          "The width runs from x = −6 to x = −1, both left of the y-axis. Add or subtract? How wide is the pen?",
-          "The height runs from y = 2 to y = −2. How tall is it? Then add all four sides, not just two."
+          "Write the length of each leg on a sketch. How many legs are there?",
+          "The last leg is not one straight line. How many blocks east is it, and how many north?"
         ]
       },
       {

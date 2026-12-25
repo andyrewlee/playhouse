@@ -81,69 +81,86 @@
     "screens": [
       {"type": "show", "say": "On this map, town hall is at the origin. Each unit is 1 block.", "show": [{"text": "Town hall (0, 0)"}, {"text": "East is +x, west is −x"}, {"text": "North is +y, south is −y"}]},
       {
-        "type": "choose",
-        "say": "The library is 4 blocks east and 3 blocks south of town hall. What are its coordinates?",
-        "options": [{"text": "(4, −3)"}, {"text": "(−4, 3)"}, {"text": "(−3, 4)"}],
-        "answer": 0,
+        "type": "model",
+        "say": "Town hall is at the origin, and each square is 1 block. Plot the library, 4 blocks east and 3 blocks south of town hall.",
+        "model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": 4, "y": -3}]},
         "hints": [
-          "East or west tells the x-coordinate. Is east positive or negative?",
-          "North or south tells the y-coordinate. Is south positive or negative?"
+          "Is east to the right or to the left on this map? Is south up or down?",
+          "Which move comes first in the ordered pair? What sign does south have?"
         ]
       },
       {
         "type": "choose",
-        "say": "Start at (−2, 4). Move 6 units down. Where are you now?",
-        "options": [{"text": "(4, 4)"}, {"text": "(−2, 10)"}, {"text": "(−2, −2)"}],
-        "answer": 2,
-        "hints": [
-          "Moving down doesn't change how far left or right you are. Which coordinate stays the same?",
-          "On the y-axis, start at 4 and count down 6. You pass 0 on the way."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Three corners of a rectangle are (−4, 3), (2, 3) and (2, −1). Where is the fourth corner?",
-        "options": [{"text": "(−1, −4)"}, {"text": "(−4, −1)"}, {"text": "(4, −1)"}],
+        "say": "Your marker is at (−5, 2). It moves 7 blocks south. Where is it now?",
+        "options": [{"text": "(−12, 2)"}, {"text": "(−5, −5)"}, {"text": "(−5, 5)"}, {"text": "(−5, 9)"}, {"text": "(2, 2)"}],
         "answer": 1,
         "hints": [
-          "The missing corner is straight below (−4, 3). Which coordinate does it share with that point?",
-          "It is also straight across from (2, −1). Which coordinate does it share with that point?"
-        ]
-      },
-      {
-        "type": "sort",
-        "say": "Is each place north or south of town hall?",
-        "bins": [{"text": "North of town hall"}, {"text": "South of town hall"}],
-        "items": [
-          {"text": "(5, 2)", "bin": 0},
-          {"text": "(−3, −4)", "bin": 1},
-          {"text": "(−6, 1)", "bin": 0},
-          {"text": "(2, −7)", "bin": 1},
-          {"text": "(0.5, 3.5)", "bin": 0},
-          {"text": "(−1, −0.5)", "bin": 1}
-        ],
-        "hints": [
-          "Only one coordinate tells north or south. Is it the first number or the second?",
-          "A positive y-coordinate is above the x-axis, which is north on this map."
+          "Does a move south change how far east or west you are?",
+          "Start at 2 on the north-south line and count down. Do you pass 0?"
         ]
       },
       {
         "type": "choose",
-        "say": "A gull is at (2, 15) and a diver is at (2, −12). The x-coordinate is kilometers east of the dock, and the y-coordinate is meters above sea level. Which is true?",
-        "options": [{"text": "The diver is directly below the gull"}, {"text": "The diver is east of the gull"}, {"text": "The gull is below sea level"}],
-        "answer": 0,
+        "say": "The marker is at (6, −2). Which trip takes it to (−5, 2)?",
+        "options": [
+          {"text": "1 block west and 0 blocks north"},
+          {"text": "1 block east and 4 blocks south"},
+          {"text": "11 blocks west and 4 blocks north"},
+          {"text": "11 blocks east and 4 blocks south"}
+        ],
+        "answer": 2,
         "hints": [
-          "Compare the x-coordinates. Are the gull and the diver the same distance east of the dock?",
-          "A negative height means below sea level. Which one has a negative y-coordinate?"
+          "How many blocks is it from 6 to 0? And from 0 to negative 5?",
+          "Is negative 2 to 2 a move up or down? How many blocks?"
+        ]
+      },
+      {
+        "type": "model",
+        "say": "Three corners of a park are at (−2, 5), (3, 5) and (3, −2). The park is a rectangle. Plot the fourth corner.",
+        "model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": -2, "y": -2}]},
+        "hints": [
+          "The missing corner is straight below one of these. Which one?",
+          "It is also straight across from another corner. Which number does it share with each of them?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "x is kilometers east of the dock, and y is meters above sea level. A pelican is at (−3, 10), a crab at (−3, −6) and a boat at (4, 0). Choose every true sentence.",
+        "options": [
+          {"text": "The crab is 6 meters below sea level."},
+          {"text": "The pelican is right above the crab."},
+          {"text": "The boat is under the water."},
+          {"text": "The pelican is 3 kilometers west of the dock."}
+        ],
+        "answer": [0, 1, 3],
+        "hints": [
+          "What does the second number tell you? What does 0 mean for it?",
+          "Which two animals have the same first number? What does that tell you?"
         ]
       },
       {
         "type": "order",
-        "say": "Put the points in order from farthest west to farthest east.",
-        "items": [{"text": "(−6, 1)"}, {"text": "(−2.5, −4)"}, {"text": "(0, 3)"}, {"text": "(1.5, −2)"}, {"text": "(4, 4)"}],
+        "say": "Put these places in order from farthest west to farthest east.",
+        "items": [
+          {"text": "(−6, 1)"},
+          {"text": "(−2.5, −4)"},
+          {"text": "(0, 3)"},
+          {"text": "(1.5, −2)"},
+          {"text": "(4, −7)"}
+        ],
         "hints": [
-          "Only the x-coordinate tells east or west. Cover the y-coordinates.",
-          "Put the x-coordinates on a number line. West is left, so the smallest x comes first."
+          "Which number in the pair tells east or west? Cover the other one.",
+          "Put the numbers you see on a number line. Which is farthest left?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Start at (−4, −2). Go 7 blocks east, then 9 blocks north, then 3 blocks west. Where are you?",
+        "options": [{"text": "(0, 7)"}, {"text": "(3, 7)"}, {"text": "(6, 7)"}, {"text": "(0, −11)"}, {"text": "(−14, 7)"}],
+        "answer": 0,
+        "hints": [
+          "Take one move at a time and write the new point. Which number changes when you go east?",
+          "After 7 blocks east and 3 blocks west, how far east did you go in all?"
         ]
       },
       {
