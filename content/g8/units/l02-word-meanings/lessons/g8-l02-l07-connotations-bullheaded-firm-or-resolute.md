@@ -62,7 +62,7 @@ About 10 minutes.
 
 **Say:** "Loaded words push your feelings without changing the facts. Euphemisms make something unpleasant sound gentle. Neither is always wrong, but a careful reader asks: what's the plain word?"
 
-**Your child:** "Stands by sounds loyal, clings to sounds desperate. Attack sounds violent; raise concerns sounds fair. Rightsizing means firing people." Many children circle only adjectives and miss the verbs. Ask, "What is the council member doing in each headline?"
+**Your child:** "Stands by sounds loyal, clings to sounds desperate. Attack sounds violent; raise concerns sounds fair. Rightsizing means firing people." The other plain words are used, died, out of work and lying. Many children circle only adjectives and miss the verbs. Ask, "What is the council member doing in each headline?"
 
 ### Step 5. Write it twice: the group project (9 min)
 
