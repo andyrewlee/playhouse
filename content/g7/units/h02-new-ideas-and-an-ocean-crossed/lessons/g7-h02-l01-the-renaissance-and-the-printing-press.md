@@ -88,7 +88,7 @@ Gutenberg's Bible had more than a thousand pages, and he printed about 180 copie
 
 The same feature that made printing powerful also made it risky. A scribe needed little more than a pen, ink and something to write on. A printer had to pay for type, paper, a press and workers before a single copy could be sold. If buyers were slow to appear, the debt came due first. Something of this kind happened to Gutenberg. Fust, who had taken Gutenberg's best workman as his partner, continued in the trade and prospered. The invention had succeeded even though the inventor's business had not.
 
-Knowledge of the technique could not be kept in one town, because it traveled with the workers who possessed it. By 1500 there were presses in more than 200 towns from Portugal to Poland, and they had produced millions of books, more than all the scribes in Europe could have copied in the same period.
+The secret could not be kept in one town, because it walked away in the heads of the workers who knew it. By 1500 there were presses in more than 200 towns from Portugal to Poland, and they had produced millions of books, more than all the scribes in Europe could have copied in the same period.
 
 What did people want to read? In Italy, many were interested in the ancient world. Cities such as Florence and Venice had grown rich through trade and banking, and wealthy families spent money on art, sculpture and libraries. Scholars searched monasteries for forgotten Latin works. After the Ottoman Turks captured Constantinople in 1453, more Greek scholars moved west and brought Greek books with them. Other ancient learning arrived through Arabic, by way of the translators of Baghdad and Spain.
 
@@ -96,7 +96,7 @@ In Venice a teacher named Aldus Manutius recognized an opportunity in this inter
 
 What was the most important effect of printing? Historians do not all agree. One well-known answer is that hundreds of copies were now nearly the same. Others reply that early printed copies still differed from one another, and that readers had good reason not to trust all of them. Even so, a student in Kraków and a doctor in Lisbon could now consult almost the same page, with the same diagram in the same position, and write to each other about it. An error noticed by one reader could be reported to the others and corrected in the next edition. Scholarship had become something that people in distant cities could do together.
 
-Printing also weakened the control that authorities had over ideas. A book copied by hand spread slowly, and there was time to decide whether it should be permitted. A printed text could be distributed to fifty towns before anyone had made that decision. This worried some people, and they were right to regard it as important. In 1517 a professor in a small German town would discover how rapidly a printed page could travel.
+Printing also weakened the control that authorities had over ideas. A book copied by hand spread slowly, and there was time to decide whether it should be permitted. A printed text could be on sale in fifty towns before anyone had made that decision, and nobody could collect all the copies and lock them up again. In 1517 a professor in a small German town would write a list of arguments against something his Church was doing, and find out how fast a printed page could travel.
 
 ## Day 2: Read and explain
 
