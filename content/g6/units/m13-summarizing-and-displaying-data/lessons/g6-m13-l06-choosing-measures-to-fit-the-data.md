@@ -147,7 +147,7 @@ Write the app's past delivery times, in minutes, on a card: 22, 25, 24, 26, 23, 
 4. "A family wants to know the total cost of 4 weeks of groceries from its weekly costs. Which measure of center helps, and how?" **Answer:** The mean: mean weekly cost × 4 = the total
 5. Bonus: "For 4, 5, 5, 6, 30, find the IQR." **Answer:** Q1 4.5, Q3 18, IQR 13.5
 
-**Mastery:** 3 of 4 correct.
+**Mastery:** 3 of 4 correct. If not yet, mark the mean and the median on the tape in two colors: "Which one is near most of the values? What pulled the other?" Play Pick Your Measures this week and ask again.
 
 ## Hands-on activities
 

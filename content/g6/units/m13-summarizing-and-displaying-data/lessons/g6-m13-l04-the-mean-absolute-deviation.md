@@ -155,7 +155,7 @@ Your child makes a trace table with the columns total, count, mean and distanceT
 4. "Bus B's MAD is 3 minutes. What does that mean?" **Answer:** On average, a day's lateness is 3 minutes away from the mean of 5 minutes
 5. Bonus: "Make a data set of 4 values with a mean of 10 and a MAD of 0." **Answer:** 10, 10, 10, 10
 
-**Mastery:** 3 of 4 correct.
+**Mastery:** 3 of 4 correct. If not yet, put coins on a number line and a pencil at the mean. Count the spaces from each coin, add them and share by the number of coins, even those at 0. Then play Target Toss.
 
 ## Hands-on activities
 

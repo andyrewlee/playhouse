@@ -139,7 +139,7 @@ Write this log on a card: "Backyard weather station, temperature at noon, degree
 4. "One student in a class's mile times is 6 minutes slower than everyone else. The teacher's notes say that student ran with a sprained ankle. What should the summary say?" **Answer:** Keep the time, name it as a striking departure, and explain it with the sprained ankle
 5. Bonus: "For the sleep data, find the mean. Why is it equal to the median?" **Answer:** 81 ÷ 9 = 9 hours; the data is symmetric around 9
 
-**Mastery:** 3 of 4 correct.
+**Mastery:** 3 of 4 correct. If not yet, count the sticky notes, not the numbers on them, and ask, "What was measured, how, and in what unit?" For Q1 and Q3, look back at lesson 2. Then play Full Report.
 
 ## Hands-on activities
 

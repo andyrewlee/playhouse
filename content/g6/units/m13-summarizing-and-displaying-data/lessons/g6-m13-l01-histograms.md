@@ -149,7 +149,7 @@ Your child writes one rule card per decade, such as "IF year ≥ 2010 AND year <
 4. "Why do the bars of a histogram touch?" **Answer:** Each bar is an interval of numbers, and the intervals run into each other with no gaps
 5. Bonus: "In the test score histogram, which interval holds the median?" **Answer:** 60 to 69 (the 10th and 11th scores; 4 are below 60 and 4 + 9 = 13 are below 70)
 
-**Mastery:** 3 of 4 correct.
+**Mastery:** 3 of 4 correct. If not yet, lay sticky notes over interval cards and count them: a bar's height is how many values, not a value. Read both ends of a card aloud for 20 and 30. Then play Shape Race.
 
 ## Hands-on activities
 

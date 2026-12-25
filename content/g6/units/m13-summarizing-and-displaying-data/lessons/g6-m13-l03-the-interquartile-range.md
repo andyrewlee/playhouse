@@ -151,7 +151,7 @@ Your child writes the procedure on one card: "MEDIAN(list): put the list in orde
 4. "Why doesn't one outlier change the IQR much?" **Answer:** The IQR uses only the middle half of the data; an outlier sits at an end
 5. Bonus: "A data set's box plot has a box from 20 to 35 and whiskers from 5 to 90. Find the range and the IQR." **Answer:** Range 85, IQR 15
 
-**Mastery:** 3 of 4 correct.
+**Mastery:** 3 of 4 correct. If not yet, draw the box plot first and ask, "How wide is the box?" Then slide the greatest value far out and see what moves. Play Stretch the Whisker this week and ask again.
 
 ## Hands-on activities
 
