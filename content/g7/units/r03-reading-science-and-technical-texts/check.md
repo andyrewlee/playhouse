@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 7, over two sittings of about 50 minutes, about 12 hours apart (an evening and the next morning works well). Sit side by side and call it a science reading challenge, not a test.
+Do the check after lesson 7, over two sittings about 12 hours apart (an evening and the next morning works well). The first takes about 50 minutes. The second takes a little over an hour, so stop after item 16 if you need to, and do the rest another day. Sit side by side and call it a science reading challenge, not a test.
 
 - **Before you start:** read the check text and the bean soak card (below) yourself. [Print the text and the card](/printables/g7/printables/checks/g7-r03-check-texts.pdf). Have 6 dry beans, a ruler with millimeters, a clear glass, a measuring cup, water, a plate, a paper towel, a sticky note, a pencil and paper (graph paper helps for item 17) ready.
 - **Sitting 1 (items 1 to 8, item 10, then item 3 last):** your child reads What a Seed Needs on their own first, then you read it aloud together. Your child reads alone in item 10. Hand over the bean soak card for item 3 at the end of the sitting, and leave the beans soaking.

@@ -120,7 +120,7 @@ Your child rereads the article, reading What the evidence points to and Still a 
 
 **Answer key:**
 
-1. Any two: there are three species of zebra; they all live wild in Africa; the skin under the fur is black; no two have the same pattern. Check by looking (skin, patterns), counting species in a reference book, or comparing photographs.
+1. Any two: there are three species of zebra; they all live wild in Africa; the skin under the fur is black; no two have the same pattern. Check by looking (skin, patterns), counting species in a reference book, or comparing photographs. If your child says nobody has compared every zebra, so the last one is really a judgment, that is a good catch.
 2. Speculation. "Might" shows it is a possibility, and at that point no test is described. It is a suggested explanation, not a finding.
 3. The striped barrels did not stay cooler than the gray ones. That is a fact: a measured result of an experiment.
 4. "Most researchers who study the question now judge that protection from biting flies is the best-supported explanation." It is based on the horse farm experiments and filming, the coat tests and the maps of flies and stripes.

@@ -155,7 +155,7 @@ Your child rereads the text on their own, including the table, graph and diagram
 ## If your child is ready for more
 
 - Your child turns the What happened section into a flowchart of cause and effect: hot drink, four kinds of heat loss, what a lid and a vacuum bottle block, results.
-- Your child adds a column to the table: degrees lost in each 10 minutes, for the open mug, and explains what the shrinking numbers mean.
+- Your child adds a column to the table: how far the open mug is above the 21°C kitchen (49, 36, 27, 20, 15, 11, 8). Ask "What happens to that gap every 10 minutes?" (About three quarters of it is left each time.) Then they predict 70 minutes.
 - With a grown-up, your child finds a graph in a science book or newspaper and writes the sentences it could replace.
 
 ## Computer science twist

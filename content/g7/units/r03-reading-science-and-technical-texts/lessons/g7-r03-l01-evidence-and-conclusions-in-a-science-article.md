@@ -91,7 +91,7 @@ The yellows and oranges change less from year to year, because they do not depen
 
 **Say:** "A science claim needs a home in the text. If you can't put a finger on the words, it goes under I already knew or I think."
 
-**Your child:** Usually sorts 1 and 4 quickly. Statement 2 is a trap: it feels like outside knowledge, but the article says "the same family of pigments that makes carrots orange." Statement 6 is the hook guess. Ask "What does the article say the cooler air does?" Your child should land on "Trees respond to these signals... by slowing and then stopping the work of making new chlorophyll." Cold is a signal, not a paintbrush.
+**Your child:** Usually sorts 1 and 4 quickly. Statement 2 is a trap: it feels like outside knowledge, but the article says "the same family of pigments that makes carrots orange." Statement 6 is the hook guess, and it goes under I think. Ask "What does the article say the cooler air does?" Your child should land on "Trees respond to these signals... by slowing and then stopping the work of making new chlorophyll." Cold is a signal, not a paintbrush.
 
 ### Step 4. Conclude: what the evidence adds up to (9 min)
 
