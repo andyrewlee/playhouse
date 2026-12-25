@@ -22,12 +22,10 @@ People change places, too. The Haudenosaunee cleared forest for fields of corn, 
 
 About 8 minutes if you print the cards, 10 if you write them.
 
-- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-h02-l02-cards-to-cut.pdf), or write them by hand.
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-h02-l02-cards-to-cut.pdf), or write them.
 - 8 straws, chopsticks or thin sticks, and rubber bands or tape.
-- A dish towel.
-- A small toy to live in the home.
-- A fan, or something to wave for wind.
-- Two paper cups, two ice cubes, a thick towel and one sheet of paper.
+- A dish towel, a toy to live in the home, and a fan or something to wave.
+- Two paper cups, two ice cubes, a thick towel, a sheet of paper.
 - Three slips: *A: Open grassland. Few trees. Wind. The animals you eat keep moving. B: Forest. Cold winters. Your cornfields are here. Lots of cousins. C: Dry and sunny. Hot days, cold nights. Lots of clay. Few trees close by.*
 
 ## Questions to ask
@@ -176,7 +174,7 @@ Take away the slips, sticks and drawings. If your child wants to sketch while th
 
 **You need:** 15 cards, a die
 
-Make 6 material cards: *hides, elm bark, clay, cedar boards, snow, grass*. Make 5 need cards: *stay cool, stay warm, move often, keep out rain, fit many cousins*. Make 4 place cards: *grassland, forest, dry valley, rainy coast*. Put a place in the middle. Each player gets 2 material cards and 1 need card, and the rest wait in two piles. On your turn, either swap one card, or lay down a material and a need and say how they make a good home in this place. The other player rolls the die and names a problem: *1 or 2, a storm; 3 or 4, a heat wave; 5 or 6, more family comes*. If you can answer it with what you've laid down, score 2. If not, score 1. Put the cards you used at the bottom of their piles, draw new ones and change the place. First to 6 wins. Is it better to wait for the right card, or make the most of the ones you have?
+Six material cards: *hides, elm bark, clay, cedar boards, snow, grass*. Five need cards: *stay cool, stay warm, move often, keep out rain, fit many cousins*. Four place cards: *grassland, forest, dry valley, rainy coast*. Put a place in the middle. Each player gets 2 material cards and 1 need card, and the rest wait in two piles. On your turn, either swap one card, or lay down a material and a need and say how they make a good home in this place. The other player rolls the die and names a problem: *1 or 2, a storm; 3 or 4, a heat wave; 5 or 6, more family comes*. If you can answer it with what you've laid down, score 2. If not, score 1. Put used cards under their piles, draw new ones and change the place. First to 6 wins. Do you wait for the right card, or use what you have?
 
 ### Mud Works (10 min)
 

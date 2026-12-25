@@ -18,13 +18,12 @@ Your child's test may bring a surprise. The seedlings in the dark will probably 
 
 ## Prep
 
-About 9 minutes if you print the cards, 10 if you write them, **four or five days before Day 1**. Then leave about a week between Day 1 and Day 2. Today will offer Day 2 sooner; leave it unticked. Meanwhile, teach lesson 2 from its own page, and tick its days there, under "We did this".
+About 9 minutes if you print the cards, 10 if you write them, **four or five days before Day 1**. Then leave about a week between Day 1 and Day 2. Today will offer Day 2 sooner; leave it unticked. Meanwhile, teach lesson 2 from its own page, and tick its days there.
 
-- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-s02-l01-cards-to-cut.pdf), or write them by hand.
-- Plant 8 radish seeds in each of three clear cups, on damp cotton or in potting soil. Keep all three together, and damp, until most have sprouted. Bean or cress seeds work too. If white fuzz grows on the cotton or the soil, it's too wet: start that cup again.
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-s02-l01-cards-to-cut.pdf), or write them.
+- Plant 8 radish seeds in each of three clear cups, on damp cotton or in potting soil. Keep all three together, and damp, until most have sprouted. Bean or cress seeds work too. If white fuzz grows, it's too wet: start that cup again.
 - Tape, a marker, a tablespoon, and a cupboard that stays dark.
-- A few spare seeds for Step 1.
-- Paper for a week's record.
+- Paper, and a few spare seeds for Step 1.
 - Use seeds sold for the garden or kitchen, and don't eat them. Wash hands after planting.
 
 ## Questions to ask
@@ -179,7 +178,7 @@ Put the diary away. Give your child a minute with problem 4 before you say anyth
 
 **You need:** 20 slips of paper (8 *sun*, 8 *rain*, 4 *cloudy week*), a pencil
 
-Each player draws a seed at the bottom of a page. On your turn, draw a slip and keep it, face up. Trade in one sun and one rain together to draw one more leaf. If you're holding more than four slips, you must put two back. A *cloudy week* card makes you choose: lose all your sun, or lose one leaf. When the pile runs out, shuffle the used slips and go on. First to five leaves wins. Two suns are no use without rain, so watch what you keep.
+Each player draws a seed at the bottom of a page. On your turn, draw a slip and keep it, face up. Trade in one sun and one rain together to draw one more leaf. If you're holding more than four slips, you must put two back. A *cloudy week* card makes you choose: lose all your sun, or lose one leaf. Reshuffle when the pile runs out. First to five leaves wins. Two suns are no use without rain, so watch what you keep.
 
 ### Leaf Mask (5 min)
 

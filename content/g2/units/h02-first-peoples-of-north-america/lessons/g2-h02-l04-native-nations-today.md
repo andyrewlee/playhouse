@@ -20,14 +20,13 @@ They kept asking for the river back. In 1992 Congress agreed. By 2014 the dams w
 
 About 10 minutes.
 
-- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-h02-l04-cards-to-cut.pdf), or write them by hand.
-- A baking tray or shallow tub, and a jug of water.
-- Modeling clay, foil or damp sand to make a dam.
-- About 10 small paper fish or beans.
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-h02-l04-cards-to-cut.pdf), or write them.
+- A baking tray, a jug of water, and clay, foil or damp sand for a dam.
+- 10 paper fish or beans.
 - A few small toys or blocks for a town.
-- 4 cards with dates: *long ago, 1913, 2014, today*.
+- Four dates: *long ago, 1913, 2014, today*.
 - Paper and a pencil.
-- If you can, find the website of a Native nation near you.
+- If you can, a website of a Native nation near you.
 
 ## Questions to ask
 

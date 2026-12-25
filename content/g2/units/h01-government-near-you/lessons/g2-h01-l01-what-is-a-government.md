@@ -20,11 +20,10 @@ Clubs, companies and families also make rules. The difference is who has to foll
 
 About 8 minutes if you print the cards, 10 if you write them.
 
-- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-h01-l01-cards-to-cut.pdf), or write them by hand.
-- 10 small toys, blocks with faces or buttons. These are the townspeople.
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-h01-l01-cards-to-cut.pdf), or write them.
+- 10 small toys or buttons, for the townspeople.
 - A blanket or rug, with a strip of paper or a scarf across the middle as a river.
 - A flat book, box lid or ruler to be the bridge.
-- 5 slips of paper with the problems from Day 1, Step 3.
 - Paper, a pencil and crayons.
 
 ## Questions to ask
@@ -179,7 +178,7 @@ Put the passage and drawing away. Read the questions aloud if that helps, and le
 
 **You need:** the rug town, 12 coins or beans, a die, 6 slips of paper
 
-Write a shared problem on each slip and a price from 2 to 4: *bridge 4, street light 2, trash 3, well 4, road hole 2, fallen tree 3*. Lay them face up. Each player governs one side of the river and starts with 3 coins. On your turn, roll the die: on 1 to 3 take 1 coin, on 4 to 6 take 2. Then either save, or pay to fix one problem and keep its slip. But look out: when you roll a 6, a storm hits, and the *other* player picks any unfixed problem and makes it cost 1 more. Fix cheap things fast, or save for a big one? When all six are fixed, the player whose slips have the higher prices printed on them wins, and has to say why the town needed each one.
+Each slip has a shared problem and its price: *bridge 4, street light 2, trash 3, well 4, road hole 2, fallen tree 3*. Lay them face up. Each player governs one side of the river and starts with 3 coins. On your turn, roll the die: on 1 to 3 take 1 coin, on 4 to 6 take 2. Then either save, or pay to fix one problem and keep its slip. But look out: when you roll a 6, a storm hits, and the *other* player picks any unfixed problem and makes it cost 1 more. Fix cheap things fast, or save for a big one? When all six are fixed, the player whose slips have the higher prices printed on them wins, and has to say why the town needed each one.
 
 ### Government Spotting (8 min)
 

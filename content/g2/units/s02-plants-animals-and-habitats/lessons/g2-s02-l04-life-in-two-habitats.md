@@ -20,8 +20,8 @@ Scientists use the word **diversity** for how many different *kinds* of living t
 
 About 8 minutes if you print the cards, 10 if you write them.
 
-- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-s02-l04-cards-to-cut.pdf), or write them by hand.
-- Two pieces of string, each tied into a loop about as wide as your child's arms can spread.
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-s02-l04-cards-to-cut.pdf), or write them.
+- Two loops of string, each about as wide as your child's arms can spread.
 - Choose two places close to each other that aren't alike: a sunny patch of grass and a shady corner under a bush or beside a log. A park or a sidewalk with one tree works too.
 - A clipboard or stiff card, a pencil, and a plain spoon for turning over leaves.
 - Sunscreen (SPF 15 or higher), put on 15 minutes before you go out, and a hat.
@@ -176,7 +176,7 @@ Put away the circles and the reading. In problem 4 the trick is in the word *kin
 
 **You need:** 16 slips of paper, two sheets marked *rain forest* and *desert*
 
-Write 12 living things or features on slips, six for each habitat: *banana slug, moss, fern, big damp leaves, a tree on a log, slimy skin* and *saguaro, elf owl, woodpecker, skin that folds, long roots for water, sleeps all day*. Write *storm* on the other four. Each player owns one habitat and is dealt 4 slips. On your turn, put a slip into your habitat if it fits, and draw a new one. If it doesn't fit, either trade it with the other player for a slip you can't see, or put it at the bottom of the pile and draw a new one. A *storm* sends one slip from the other player's habitat back to the pile, unless they can say how that living thing gets through bad weather. First to 5 in a habitat wins.
+Twelve slips are living things or features, six for each habitat: *banana slug, moss, fern, big damp leaves, a tree on a log, slimy skin* and *saguaro, elf owl, woodpecker, skin that folds, long roots for water, sleeps all day*. The other four say *storm*. Each player owns one habitat and is dealt 4 slips. On your turn, put a slip into your habitat if it fits, and draw a new one. If it doesn't fit, either trade it for one of the other player's, unseen, or swap it with the pile. A *storm* sends one slip from the other player's habitat back to the pile, unless they can say how that living thing gets through bad weather. First to 5 in a habitat wins.
 
 ### Midnight Visitor (10 min)
 

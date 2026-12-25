@@ -22,11 +22,11 @@ A new color, a new smell or smoke are clues that something new has been made.
 
 About 15 minutes, some of it the day before.
 
-- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-s01-l04-cards-to-cut.pdf), or write them by hand.
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-s01-l04-cards-to-cut.pdf), or write them.
 - **The day before:** freeze a few ice cubes. **Adult only:** boil an egg for 10 minutes and chill it.
 - Three small zip bags that seal well: one with an ice cube, one with a teaspoon of butter pressed flat, one empty.
 - A slice of bread and a toaster. **Adult only:** you work the toaster.
-- A bowl of warm tap water, as warm as a bath and no hotter, and a bowl of cold water with ice in it.
+- A bowl of tap water, as warm as a bath and no hotter, and a bowl of cold water with ice in it.
 - A raw egg and a clear glass. **Wash hands after touching raw egg**, and don't let anyone taste it.
 - Check for food allergies. Chocolate or a bit of candle can stand in for the butter.
 
@@ -179,7 +179,7 @@ Put the chart and the reading away. For each "can it go back?" answer, ask your 
 
 **You need:** 16 slips of paper, two coins
 
-Together, write a change on each slip: *ice melts, egg fries, juice freezes, paper burns, chocolate melts, cake bakes, lake freezes, bread toasts*, and eight of your own. Shuffle them face down. On your turn, look at a slip and either play it for 1 point by saying whether it can be undone, or put a coin on it and play for 3 by also saying exactly how you'd undo it, or what new stuff was made. The other player can challenge. If you can't back it up, you score nothing. Most points when the pile runs out wins.
+The changes: *ice melts, egg fries, juice freezes, paper burns, chocolate melts, cake bakes, lake freezes, bread toasts*, and eight of your own. Shuffle them face down. On your turn, look at a slip and either play it for 1 point by saying whether it can be undone, or put a coin on it and play for 3 by also saying exactly how you'd undo it, or what new stuff was made. The other player can challenge. If you can't back it up, you score nothing. Most points when the pile runs out wins.
 
 ### Crayon Rescue (20 min)
 
