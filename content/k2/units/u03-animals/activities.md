@@ -181,7 +181,7 @@ Sounds are written between slashes. Say them pure: "mmm," "sss," "hhh," and shor
 2. On your turn, roll the die. **Say:** "How many? Look fast!"
 3. Move one square at a time and **say the number on each square**: "4, 5, 6!" **Say:** "What number are you on?"
 4. First animal to the barn wins. Play again so the other animal can win.
-5. Use the 1 to 2 spinner some days instead of the die, as the race board's how-to page suggests; small moves give more number-saying. On a spinner day, add a choice: before you spin, you may call "Hay bale!" to skip your move and make the other player move back 1.
+5. Use the 1 to 2 spinner some days instead of the die, as the race board's how-to page suggests; small moves give more number-saying. Some days, play as one team: both animals have to be in the barn before a 3-minute timer rings.
 
 **Make it easier:** Use the 1 to 2 spinner only, and say the numbers together.
 **Make it harder:** Use the 1 to 20 board. Ask "Who is ahead? How do you know?" (the bigger number).

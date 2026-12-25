@@ -62,7 +62,7 @@ Kindergarten asks children to hear and say the separate sounds in short words, s
 
 ### Wrap-up (1 min)
 **Say:** "One last visitor wants in, and it's you! What's the first sound of your name?"
-**Do:** Say your child's name with the first sound stretched or bounced. **Listen for:** that sound alone.
+**Do:** Say your child's name with the first sound stretched or bounced. **Listen for:** that sound alone. Go by what you hear, not the letter: Chloe starts with /k/, and Shawn with /sh/.
 **Say:** "Every word has a first sound. Tomorrow we hop to them."
 
 ## Questions to ask
