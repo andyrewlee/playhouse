@@ -28,7 +28,7 @@ const Message = UiSchema.TaggedEnum({
 	ClickedUndo: { unit: Schema.String },
 })
 
-const styles = stylex.create({ line: { marginBottom: 16 }, press: { minHeight: 44 } })
+const styles = stylex.create({ line: { marginBottom: 16 }, press: { minHeight: 44, marginTop: 8 } })
 
 interface Props {
 	readonly today: string
@@ -90,13 +90,15 @@ export const KnownUnit = Html.component({
 		const title = (unit: string) => courseUnit(unit)?.title ?? unit
 		return h.div.children(
 			past.map(({ unit }) =>
-				sx(h.p, undefined, ps.small, styles.line)
+				sx(h.div, undefined, ps.small, styles.line)
 					.key(`past-${unit}`)
 					.attr("role", "status")
 					.children(
-						`You went past "${title(unit)}" today. If you gave its check, add the time in `,
-						h.a.attr("href", "#/records").children("School records"),
-						". ",
+						h.p.children(
+							`You went past "${title(unit)}" today. If you gave its check, add the time in `,
+							h.a.attr("href", "#/records").children("School records"),
+							".",
+						),
 						Button(h, { size: "sm", style: styles.press })
 							.attr("aria-label", `Undo going past "${title(unit)}"`)
 							.on("click", Message.ClickedUndo({ unit }))
@@ -104,14 +106,16 @@ export const KnownUnit = Html.component({
 					),
 			),
 			toTry.map(({ unit }) =>
-				sx(h.p, undefined, ps.small, styles.line)
+				sx(h.div, undefined, ps.small, styles.line)
 					.key(unit)
 					.children(
-						`Do they know "${title(unit)}" already? `,
-						h.a
-							.attr("href", `#/unit/${encodeURIComponent(unit)}?at=checks`)
-							.children("Give its check first"),
-						". If they pass, leave out its lessons: ",
+						h.p.children(
+							`Do they know "${title(unit)}" already? `,
+							h.a
+								.attr("href", `#/unit/${encodeURIComponent(unit)}?at=checks`)
+								.children("Give its check first"),
+							". If they pass, leave out its lessons.",
+						),
 						Button(h, { size: "sm", style: styles.press })
 							.on("click", Message.ClickedKnown({ unit }))
 							.children("Go past this unit"),
