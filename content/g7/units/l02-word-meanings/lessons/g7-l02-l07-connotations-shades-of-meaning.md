@@ -128,7 +128,7 @@ Write a swap list on a card: bad becomes could be better, cheap becomes affordab
 4. "One newspaper says the mayor gave a diplomatic answer. Another says she gave an evasive answer. What does each writer think?" **Answer:** the first thinks she answered tactfully; the second thinks she dodged on purpose
 5. "Is aggressive positive or negative in: The team's aggressive defense forced five turnovers? And in: The aggressive dog lunged at the mail carrier?" **Answer:** positive for the defense; negative for the dog
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, cover the word and ask, "Is this sentence praising or criticizing?" Then put the word back and place it on the line. Play Spin doctor and ask again.
 
 ## Hands-on activities
 

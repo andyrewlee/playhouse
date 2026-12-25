@@ -129,7 +129,7 @@ Draw a grid with rows labeled rain, wind and heat and columns labeled mild, medi
 4. "Is abundant a synonym or an antonym of plentiful? Of scarce?" **Answer:** a synonym of plentiful and an antonym of scarce
 5. "Finish the analogy and name the relationship: Architect is to blueprint as composer is to ___." **Answer:** music (a song or a score); worker and product
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, say the first pair as a sentence, "To devour is to nibble a lot more," then use the same sentence for the second. Play Analogy chains this week and ask again.
 
 ## Hands-on activities
 

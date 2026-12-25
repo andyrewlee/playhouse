@@ -129,7 +129,7 @@ Write irreversibly at the top of a page. Your child draws branches down to its p
 4. "Which of these have the root path, meaning feeling: empathy, pathway, apathy?" **Answer:** empathy and apathy (pathway is just a path)
 5. "What is an antebellum house? What does antibacterial soap do?" **Answer:** a house built before a war (usually before the Civil War); the soap works against bacteria
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, split the word on paper, say what each part means, then ask, "What does the sentence add?" Ante is before and anti is against. Play Root relay this week.
 
 ## Hands-on activities
 

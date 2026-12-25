@@ -157,7 +157,7 @@ Your child tallies every word of four or more letters that appears at least twic
 4. "Is a consequence always a punishment? Give an example from the passage." **Answer:** No; it is any result, such as dust burying fences or families leaving their farms.
 5. "Use sustainable correctly in a sentence about something other than farming." **Answer:** Any correct use, such as: Catching only a few fish from the lake each year is sustainable.
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, take one word from their own reading through the steps each day, and write down where the first guess failed. Then play Dust Bowl radio interview with the words they missed.
 
 ## Hands-on activities
 

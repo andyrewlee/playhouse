@@ -131,7 +131,7 @@ Encode refuse the verb as 01 (ri-FYOOZ) and the noun as 10 (REF-yoos). Your chil
 4. "Which reference would you use to find what plate means in your Earth science chapter, and why?" **Answer:** the glossary, because it gives the book's meaning, not dinner plates
 5. "Use the thesaurus card. After the sprinklers soaked the picnic for the third time, Grandpa was ___." **Answer:** exasperated, bothered again and again
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, ask first, "Is it a thing or an action here?" That settles how it's said and which meanings are left. Play Dictionary detectives and ask items 1 to 3 again.
 
 ## Hands-on activities
 

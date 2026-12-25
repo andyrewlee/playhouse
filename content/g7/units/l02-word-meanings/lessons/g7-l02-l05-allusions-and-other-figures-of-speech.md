@@ -140,7 +140,7 @@ Write five made-up messages on cards: "Click here to claim your free phone!" "Yo
 4. "The free app turned out to be a Trojan horse. What does that mean?" **Answer:** it looked like a gift but hid harm
 5. "The little bookstore next to the giant superstore was called a David and Goliath story. What does that say about the bookstore?" **Answer:** it is small but holding its own against a giant
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, tell the old story in two sentences and ask, "Which moment is like this one?" Do one a day, play Allusion match-up and ask again.
 
 ## Hands-on activities
 

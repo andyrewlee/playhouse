@@ -127,7 +127,7 @@ Write two templates with typed slots: "The [ADJECTIVE] [NOUN] will [VERB] tomorr
 4. "Raising the price of a candy bar by one cent was a drop in the bucket compared with the cost of the new gym. What does a drop in the bucket mean?" **Answer:** a very small amount compared with what is needed
 5. "The grolp skindled the pibbish frasp. Which made-up word is the adjective, and how do you know?" **Answer:** pibbish: it sits between the and a noun and has the -ish ending
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, look for the turn word, such as but or unlike, and the details after it. The guess must fit those too. Play Turn word detective with their own book and ask again.
 
 ## Hands-on activities
 
