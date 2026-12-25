@@ -46,7 +46,7 @@ import {
 import { lessonsInOrder } from "./course"
 import { label } from "./renderers/common"
 import { pictureByKey, pictureWord } from "./util"
-import { DX, drawVisual, visualWord } from "./visuals"
+import { DX, captionOf, drawVisual, visualWord } from "./visuals"
 
 export { drawVisual, visualWord } from "./visuals"
 
@@ -274,6 +274,18 @@ function mustDraw(
 		throw new Error(`there is no drawing for ${JSON.stringify(v)}`)
 }
 
+/** The words under a picture, when they say more than it does. */
+function under(
+	doc: Doc,
+	v: Parameters<typeof captionOf>[0],
+	cx: number,
+	y: number,
+	width: number,
+): void {
+	const words = captionOf(v)
+	if (words) label(doc, words, cx - width / 2, y, 20, { width, align: "center" })
+}
+
 /** A curved "repeat" arrow centered at (cx, cy). */
 function loopMark(doc: Doc, cx: number, cy: number, r: number): void {
 	doc
@@ -418,6 +430,7 @@ export function debugPages(ctx: PageCtx, strips: DebugStrip[]): void {
 				const bx = x + j * (bw + gap)
 				box(doc, bx, by, bw, bw, { lw: 2, r: 8 })
 				mustDraw(doc, st, bx + bw / 2, by + bw / 2, bw * 0.78)
+				under(doc, st, bx + bw / 2, by + bw - 1, bw + gap)
 			})
 			const fx = x + s.steps.length * (bw + gap) + 16
 			dashedRect(doc, fx, by, bw, bw, ACCENT, 8)
@@ -493,7 +506,9 @@ export function robotPages(ctx: PageCtx, sorts: RobotSort[]): void {
 		items.forEach((it, i) => {
 			const cx = MARGIN + ((i % cols) + 0.5) * cw
 			const cy = top + (Math.floor(i / cols) + 0.5) * ch
-			mustDraw(cards, it, cx, cy, Math.min(cw, ch) * 0.7)
+			const size = Math.min(cw, ch) * 0.7
+			mustDraw(cards, it, cx, cy, size)
+			under(cards, it, cx, cy + size / 2, cw - 12)
 		})
 	}
 }

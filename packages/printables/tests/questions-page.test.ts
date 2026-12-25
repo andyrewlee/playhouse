@@ -60,6 +60,34 @@ describe("a page of the family's own questions", () => {
 		}
 	}, 30_000)
 
+	test("prints the words that go with a picture, once, and only when they say more than it does", async () => {
+		const { createDoc } = await import("../src/page")
+		const { renderSpec } = await import("../src/renderers")
+		const doc = createDoc("captions")
+		const printed: string[] = []
+		const text = doc.text.bind(doc) as (...a: unknown[]) => typeof doc
+		doc.text = ((...a: unknown[]) => {
+			printed.push(String(a[0]))
+			return text(...a)
+		}) as typeof doc.text
+		const items = [
+			{
+				type: "choice",
+				text: "Which one?",
+				show: { picture: "frog", text: "Information" },
+				choices: [
+					{ picture: "egg", text: "Book 1" },
+					{ picture: "cat", text: "Cat" },
+				],
+				answer: 0,
+			},
+		]
+		renderSpec({ doc, level: "k3", seed: "s", label: "x" }, page(items))
+		const times = (words: string) => printed.filter((t) => t === words).length
+		expect([times("Information"), times("Book 1"), times("Cat")]).toEqual([1, 1, 0])
+		expect(printed.some((t) => t.includes("A. Book 1"))).toBe(true)
+	})
+
 	test("goes on to more pages, and prints no answer page without answers", async () => {
 		const items = Array.from({ length: 12 }, () => ({
 			type: "problem",

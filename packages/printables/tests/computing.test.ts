@@ -200,6 +200,8 @@ describe("computing screens on paper", () => {
 		expect(visualWord({ arrow: "left" } as never)).toBe("left")
 		expect(visualWord({ token: "star-yellow" })).toBe("star yellow")
 		expect(visualWord({ numeral: 4 })).toBe("4")
+		// the word printed under the picture, not the picture's own
+		expect(visualWord({ picture: "jacket", text: "coat" })).toBe("coat")
 	})
 
 	test("every kind of visual draws", async () => {

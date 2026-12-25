@@ -5,7 +5,7 @@ import {
 	type PageItem,
 	type Visual,
 } from "@playhouse/curriculum"
-import { drawVisual, visualWord } from "../visuals"
+import { captionOf, drawVisual, visualWord } from "../visuals"
 import { drawModel, INK, MUTED, type Doc } from "../draw"
 import { ownPictureName } from "../own-pictures"
 import { linesAsked } from "../asked-lines"
@@ -85,12 +85,20 @@ function checked(v: Visual): Visual {
 function shown(doc: Doc, v: Visual, x: number, width: number): Block {
 	checked(v)
 	const height = v.model ? 120 : 110
+	const caption = captionOf(v)
+	const beside = height + 14
+	const said =
+		caption === undefined
+			? undefined
+			: words(doc, caption, x + beside, width - beside, childMin(doc), false)
+	const tall = Math.max(height, said?.height ?? 0)
 	return {
-		height: height + 10,
+		height: tall + 10,
 		draw: (y) => {
 			if (v.model) drawModel(doc, v.model, x + width / 2, y + 6 + height / 2, width, height)
 			else if (!drawVisual(doc, v, x + height / 2, y + 6 + height / 2, height))
 				throw new Error("a picture to show is empty")
+			said?.draw(y + 6 + Math.max(0, (height - said.height) / 2))
 		},
 	}
 }
@@ -156,13 +164,22 @@ function choices(doc: Doc, all: readonly Visual[], x: number, width: number): Bl
 		}
 	}
 	const box = Math.min(104, cell - 12)
+	doc.font("Regular").fontSize(size)
+	const under = { width: cell - 8, align: "center" } as const
+	const captions = all.map((v) => captionOf(v))
+	const room = Math.max(0, ...captions.map((c) => (c ? doc.heightOfString(c, under) + 4 : 0)))
 	return {
-		height: box + 16 + r * 2,
+		height: box + room + 16 + r * 2,
 		draw: (y) =>
 			all.forEach((v, i) => {
 				const cx = x + cell * i + cell / 2
 				if (!drawVisual(doc, v, cx, y + 8 + box / 2, box)) throw new Error("a choice is empty")
-				mark(i, cx, y + box + 16 + r)
+				const caption = captions[i]
+				if (caption) {
+					doc.font("Regular").fontSize(size).fillColor(INK)
+					doc.text(caption, cx - under.width / 2, y + box + 12, under)
+				}
+				mark(i, cx, y + box + room + 16 + r)
 			}),
 	}
 }
@@ -292,7 +309,10 @@ function answerOf(item: PageItem): string | undefined {
 	if (item.type === "sums") return item.answers?.map((a, i) => `${item.sums[i]} ${a}`).join("     ")
 	if (item.type !== "choice" || item.answer === undefined) return undefined
 	const right = item.choices[item.answer]!
-	const word = onlyWords(right) ?? (right.picture?.startsWith("my:") ? "" : visualWord(right))
+	const word =
+		onlyWords(right) ??
+		captionOf(right) ??
+		(right.picture?.startsWith("my:") ? "" : visualWord(right))
 	return `${LETTERS[item.answer]}${word ? `. ${word}` : ""}`
 }
 

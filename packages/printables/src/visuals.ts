@@ -20,11 +20,31 @@ export const DX: Record<Direction, [number, number]> = {
 const SHAPES: ReadonlySet<string> = new Set(SHAPE_NAMES)
 const isPaint = (c: string): c is Paint => c in PALETTE
 
-/** The word for a visual or step, for answer keys: its name, picture word, arrow or shape. */
+/**
+ * The words that go under a picture or a shape: only when they say something it doesn't ("Book 1" on an
+ * egg, none for a cat called "cat"), the same rule as the screens (captionOf in the app's Pic.ts).
+ * drawVisual leaves them to whoever lays out the page, who knows how much room there is.
+ */
+export function captionOf(v: {
+	[K in "picture" | "shape" | "text" | "dots"]?: Visual[K] | undefined
+}) {
+	const drawn = v.picture ?? v.shape
+	const words = v.text?.trim()
+	if (!drawn || !words || (v.picture && (v.dots ?? 0) > 1)) return undefined
+	const plain = (s: string) => s.toLowerCase().replace(/[-_]+/g, " ")
+	const names = v.picture
+		? [v.picture, ownPictureName(v.picture) ?? pictureWord(v.picture)]
+		: [drawn]
+	return names.some((name) => plain(name) === plain(words)) ? undefined : words
+}
+
+/** The word for a visual or step, for answer keys: its name, the words under it, picture word, arrow or shape. */
 export function visualWord(
 	v: Omit<Visual, "text"> & { text?: string | undefined; arrow?: Direction; name?: string },
 ): string {
 	if (v.name) return v.name
+	const caption = captionOf(v)
+	if (caption) return caption
 	if (v.arrow) return v.arrow
 	if (v.picture)
 		return v.dots !== undefined && v.dots > 1
