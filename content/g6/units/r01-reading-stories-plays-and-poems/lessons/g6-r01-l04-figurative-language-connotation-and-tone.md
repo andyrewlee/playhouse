@@ -186,7 +186,7 @@ Your child picks two describing words from each of five parts: the opening, the 
 3. "How does the author's word choice change the tone from the first week to the end?" **Answer:** Harsh, negative words ("wailed," "snarled," "shoved") create a lonely, tense tone; soft, positive words ("glittering," "glowed," "hum") create a warm, peaceful tone.
 4. "What does Lucia mean when she says 'I'm drowning here'?" **Answer:** She feels overwhelmed by the city, as if it is too much to handle.
 
-**Mastery:** 3 of 4 correct, including item 3.
+**Mastery:** 3 of 4 correct, including item 3. If not yet, put the word and a plain one side by side: "Which would you rather have outside your window?" Then name the feeling with a word more exact than good or bad. Play Mood dealer.
 
 ## Hands-on activities
 

@@ -192,7 +192,7 @@ Your child highlights real history in one color (the date, the Panhandle, the cl
 3. "Quote one line from each text that expresses the theme." **Answer:** Story: "I can't stop the wind... But I can decide what I do the morning after." Poem: "Hope is not a feeling" or "It is a thing you do with your hands."
 4. "Now summarize the poem in one or two sentences, with no opinions." **Answer:** For example: "A gardener plants seeds every spring even though the ground has failed before. The gardener says hope is something you do, and that a plant opens however hard the winter was."
 
-**Mastery:** 3 of 4 correct, including item 2.
+**Mastery:** 3 of 4 correct, including item 2. If not yet, hold up the bean: "What does the story say about it? What does the poem say?" Then ask how each one says it, with one line from each. Play Tool draft and ask again.
 
 ## Hands-on activities
 

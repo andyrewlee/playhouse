@@ -200,7 +200,7 @@ Your child draws a flowchart from "An answer about the story" to "Said outright,
 3. "Does the story say outright that Ezra wants to go again? What is your evidence?" **Answer:** No, it is suggested. He writes "*Next Saturday?*" and leaves the notebook "right where Dana would find it."
 4. "Which is stronger evidence that the heron amazes Ezra: 'Ezra realized he had been holding his breath' or 'He lifted the binoculars and saw mostly mist'? Why?" **Answer:** Holding his breath, because it shows he was so caught up he forgot to breathe; the mist sentence comes before he even sees the heron.
 
-**Mastery:** 3 of 4 correct, including item 2.
+**Mastery:** 3 of 4 correct, including item 2. If not yet, hand over the pencil: "Underline the sentence that says so." Nothing to underline? Then it's a guess, and it needs the line that led to it. Play Evidence auction, then ask item 2 again.
 
 ## Hands-on activities
 

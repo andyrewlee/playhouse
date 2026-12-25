@@ -223,7 +223,7 @@ Your child writes one procedure: lightCue(brightness, source, seconds), where br
 3. "How does Noah switching off the lights fit the structure of the play?" **Answer:** It answers the blackout: the darkness was forced on them in Scene 2, and now they choose it, which shows the change lasts and completes the theme.
 4. "Name one thing a performance of Scene 2 gives you that reading it doesn't fully give." **Answer:** Any one with detail: the real length of the pauses, the actors' tones of voice, the slap of cards, the dim light on faces.
 
-**Mastery:** 3 of 4 correct, including item 3.
+**Mastery:** 3 of 4 correct, including item 3. If not yet, hide one scene and read on without it: "What don't we understand now?" That is the scene's job. Play Line roulette this week, then ask items 1 and 3 again.
 
 ## Hands-on activities
 

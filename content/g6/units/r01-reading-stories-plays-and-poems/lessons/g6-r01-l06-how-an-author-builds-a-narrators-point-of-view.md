@@ -212,7 +212,7 @@ Draw a pretend phone screen called Birch Court Neighbors. Mrs. Kowalski's house 
 3. "How is the speaker's point of view in The Window different from Owen's?" **Answer:** She is lonely and misses her son; she watches the children because she loves the sound of them and shouts because it is easier than asking them to stay. Owen thinks she watches to catch them.
 4. "How does the author show Owen starting to change at the end?" **Answer:** Through his actions: he doesn't ride on her lawn and he waves, even though he still says he doesn't know who fixed the bike.
 
-**Mastery:** 3 of 4 correct, including item 2.
+**Mastery:** 3 of 4 correct, including item 2. If not yet, split one of Owen's paragraphs in two columns: what happened, and what Owen says it means. "Which side could be wrong?" Then play Narrator's blind spot and ask item 2 again.
 
 ## Hands-on activities
 

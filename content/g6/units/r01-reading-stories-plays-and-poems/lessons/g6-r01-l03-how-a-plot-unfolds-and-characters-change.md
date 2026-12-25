@@ -185,7 +185,7 @@ Your child writes Caleb's Monday rule in IF, AND, OR form, for example: IF someo
 3. "How does Caleb change, and what's your evidence?" **Answer:** From avoiding the water ("he said he was fine") to acting bravely while afraid ("he zipped up his life jacket, dragged the last kayak into the water and paddled"; "the calmest voice he had ever used").
 4. "What is the resolution?" **Answer:** The girl is safe, and Ruth paints Caleb's name on the staff board.
 
-**Mastery:** 3 of 4 correct, including item 3.
+**Mastery:** 3 of 4 correct, including item 3. If not yet, make two columns, Monday Caleb and Saturday Caleb, and find one line from the story for each. Then ask, "What happened in between?" Play Because-so chain and ask again.
 
 ## Hands-on activities
 

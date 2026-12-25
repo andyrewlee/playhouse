@@ -179,7 +179,7 @@ Your child reads the summary line by line against the story and marks three kind
 3. "Which sentence belongs in an objective summary: 'Hana paints over Jonah's purple sun' or 'Hana cruelly paints over Jonah's sun'?" **Answer:** "Hana paints over Jonah's purple sun." The other has an opinion word.
 4. "Summarize the story in four sentences." **Answer:** Key events in order with no opinions: her design is picked; she won't let Jonah help and paints over his sun; Mrs. Ortiz shows her the wall of mismatched gifts, including Hana's childhood drawing; she lets the kids paint fish and says the mural isn't only hers.
 
-**Mastery:** 3 of 4 correct, including item 2.
+**Mastery:** 3 of 4 correct, including item 2. If not yet, write "Art ____" and have your child finish the sentence, then swap Hana for someone you know. Is it still true? That's a theme. Play Sneaky opinion before the next summary.
 
 ## Hands-on activities
 
