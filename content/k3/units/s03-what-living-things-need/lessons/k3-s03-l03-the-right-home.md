@@ -20,10 +20,10 @@ The champion is the beaver. Beavers build a dam of sticks and mud across a strea
 
 15 minutes. It gets wet, so go outside or work by the bathtub.
 
-- A long baking pan or a plastic tub lid with sides, with a book under one end.
+- A long baking pan or a plastic tub lid with sides, with one thin book under one end. If it's too steep, the water jumps the dam.
 - Modeling clay, playdough or thick mud.
 - A handful of twigs or craft sticks, broken short.
-- A cup of water, and a towel.
+- A cup of water, and a towel. Afterward, put the clay or mud in the trash or the yard, because it can block a drain.
 - A small toy animal to be the beaver, if you have one.
 - Four sticky notes or scraps of paper.
 - Paper and crayons.

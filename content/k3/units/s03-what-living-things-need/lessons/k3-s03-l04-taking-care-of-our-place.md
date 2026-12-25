@@ -55,7 +55,7 @@ A child this age needs things they can really do, today, and see. "Save the plan
 
 **Say:** "Count each one out loud. Is it more than your guess, or less?"
 
-**Your child:** Is often amazed, because it may be four or five cups. Then say, "We brush our teeth for a lot longer than ten counts. We do it for *twelve times* as long! What do you think about that?"
+**Your child:** Is often amazed, because it's usually three to six cups. Then say, "We brush our teeth for a lot longer than ten counts. We do it for *twelve times* as long! What do you think about that?"
 
 ### Step 3. Test: tap off (4 min)
 

@@ -60,7 +60,7 @@ Pulls work the same way. A small tug on a wagon makes it creep, and a hard tug m
 
 **Say:** "Back to the line each time. Why do we start at the same place?"
 
-**Your child:** Will want to keep doing giant pushes, and may run along with a hand on the car. Say, "Push, then let go! Let's see what the car does." If a medium push goes farther than a giant one, it's news: "Hmm! What could have happened there?" (Maybe it hit a bump, or the push went sideways.)
+**Your child:** Will want to keep doing giant pushes, and may run along with a hand on the car. Say, "Push, then let go! Let's see what the car does." If a medium push goes farther than a giant one, it's news: "Hmm! What could have happened there?" (Maybe it hit a bump, or the push went sideways.) If the giant push hits the wall, the road is too short: start farther back, or roll the car on a rug, which stops it sooner. Then do all six pushes again on the new road.
 
 ### Step 4. Look: find the pattern (2 min)
 

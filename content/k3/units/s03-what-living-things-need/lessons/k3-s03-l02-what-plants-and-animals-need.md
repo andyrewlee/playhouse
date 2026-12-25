@@ -65,7 +65,7 @@ Today you'll put one little plant in the light and one in the dark, and there's 
 
 ### Step 4. Predict and set up: light or dark? (5 min)
 
-**Do:** Plant two sprouted beans in each cup of soil, just under the top, and give both cups the same small drink. One goes in the sunny window. One goes in the dark cupboard. Both get the same water every time.
+**Do:** Plant two sprouted beans in each cup of soil, root down and just under the top, and give both cups the same small drink. (If only two or three beans sprouted, plant one in each cup.) Hold them by the bean, because the root snaps easily. One goes in the sunny window. One goes in the dark cupboard. Both get the same water every time.
 
 **Say:** "This one gets light. This one gets none. Everything else is the same. What do you think each one will look like next week?"
 
@@ -77,7 +77,7 @@ Today you'll put one little plant in the light and one in the dark, and there's 
 
 **Say:** "Show me your guess. We'll open the cupboard and check in one week."
 
-**Your child:** Will want to peek every hour. Pick a peeking time together: once a day, when you water, and then shut the door quickly.
+**Your child:** Will want to peek every hour. Pick a peeking time together: once a day, when you water, and then shut the door quickly. If nothing is above the soil after a week, wait another three or four days.
 
 ## Reading passage
 

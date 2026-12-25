@@ -69,11 +69,11 @@ Some things were alive and aren't now, such as a wooden spoon, a dried leaf or a
 
 ### Step 4. Set it up: water for both (5 min)
 
-**Do:** Wet both paper towels and squeeze them out, so that they're damp and not dripping. Fold each into a bag. Put 5 beans in one and 5 pebbles in the other, where you can see them. Zip them shut and tape them up side by side where it's warm.
+**Do:** Wet both paper towels and squeeze them out, so that they're damp and not dripping. Fold each into a bag. Put 6 beans in one and 5 pebbles in the other, where you can see them. Leave a finger's width of each zip open for air, and tape them up side by side where it's warm.
 
 **Say:** "Same water, same towel, same spot. What's the only thing that's different?"
 
-**Your child:** Wants something to happen now. "Living things take their time. What do you think we'll see tomorrow?" Roots usually show in 3 to 7 days. If the towels dry out, add a spoonful of water to both.
+**Your child:** Wants something to happen now. "Living things take their time. What do you think we'll see tomorrow?" Roots usually show in 3 to 7 days. If the towels dry out, add a spoonful of water to both. If the beans turn slimy or grow fuzz, they were too wet: throw that bag away, and start again with new beans and a towel that is only damp. No roots after 7 days? The beans may be old. Try another bag from the store.
 
 ### Step 5. Record: Day 0 (2 min)
 

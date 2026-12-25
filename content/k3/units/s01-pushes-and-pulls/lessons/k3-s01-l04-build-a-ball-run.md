@@ -23,7 +23,7 @@ Saying the musts first matters, because then the test is honest. The run isn't g
 - Four or more cardboard tubes from paper towels or gift wrap. **Adult only:** cut them in half the long way, to make open channels.
 - Masking tape that peels off the wall or sofa.
 - A ball that sits in the channel, such as a ping-pong ball. If anyone in the house still puts things in their mouth, don't use marbles.
-- A cup or a metal bowl, for the ball to land in.
+- A cup or a metal bowl, for the ball to land in. Put a folded sock in the bottom, or the ball bounces out again.
 - Books or cushions, for holding things up.
 - A small sheet of paper with two empty boxes on it for the "musts", and a crayon.
 

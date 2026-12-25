@@ -12,11 +12,13 @@ Save the first one for a dry, sunny day after lesson 2. The last is the unit pro
 
 **You need:** a cup, water, chalk, a dry sidewalk or patio with some sun and some shade
 
-Each player gets the same small cup of water and chooses a place to pour it out, making a puddle. Draw around your puddle with chalk. Whose will be gone first? Before you pour, look around and think: sun or shade, smooth or bumpy? Then make one more puddle together, right in the shade.
+Each player gets the same 2 big spoonfuls of water and chooses a place to pour it out, making a puddle. (A whole cup can take hours to dry.) Draw around your puddle with chalk. Whose will be gone first? Before you pour, look around and think: sun or shade, smooth or bumpy? Then make one more puddle together, right in the shade.
 
 Every ten minutes, come back and draw a new line around what's left. The first player's puddle to disappear wins. Then race again, and this time the *last* puddle wins. Where would you pour it now? You may build something to protect it.
 
 Ask, "What did the sun do to the puddle?" (It warmed the water, and the water went up into the air.)
+
+If the puddles have hardly changed after half an hour, the day is too cool or too damp. Race with wet handprints instead.
 
 **Make it easier:** Paint wet handprints on the ground, and see which one fades first.
 
