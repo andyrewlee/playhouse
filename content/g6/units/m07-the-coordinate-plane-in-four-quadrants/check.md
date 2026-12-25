@@ -23,7 +23,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 6. **Fence a garden (6.NS.C.8).** "A garden has corners (−4, 3), (2, 3), (2, −5) and (−4, −5), in meters. How much fence goes around it?" **Answer:** 28 meters
 7. **Read a reflection (6.NS.C.6.b).** "Across which axis or axes is (−2, −5) reflected to get (2, 5)? To get (−2, 5)?" **Answer:** Both axes; the x-axis
 8. **Missing corner (6.NS.C.8).** "Three corners of a rectangle are (−5, −1), (3, −1) and (3, 4). Find the fourth." **Answer:** (−5, 4)
-9. **Diver and boat (6.NS.C.8).** "A diver is at (2, −14) and a boat at (2, 3), where y is meters above sea level. How far below the boat is the diver?" **Answer:** 17 meters
+9. **Diver and gull (6.NS.C.8).** "A diver is at (2, −14) and a gull at (2, 3), where y is meters above sea level. How far below the gull is the diver?" **Answer:** 17 meters
 10. **Street walk (6.NS.C.8).** "How many blocks is the shortest walk along the streets from (−3, −2) to (4, 5)?" **Answer:** 14 blocks
 11. **Mixed: reflection and distance (6.NS.C.6.b, 6.NS.C.8).** "Reflect (−3, 5) across the y-axis, and separately across the x-axis. How far is each image from (−3, 5)?" **Answer:** (3, 5) is 6 units away; (−3, −5) is 10 units away
 12. **Mixed: mystery point (6.NS.C.6.b, 6.NS.C.8).** "A point in quadrant II is 4 units from the y-axis and 7 from the x-axis. Find it, reflect it across both axes, and find the street walk from the point to its image." **Answer:** (−4, 7) and (4, −7); 8 + 14 = 22 blocks
