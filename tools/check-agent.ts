@@ -250,6 +250,16 @@ if (import.meta.main) {
 		})
 		console.log(`    ${sheet.text.slice(0, 160)}`)
 		must(!sheet.failed, "set_worksheets draws and saves a page")
+		for (const page of [
+			{ kind: "fresh", skill: "g3-arrays", step: 3, seed: 41 },
+			{ kind: "label", diagram: "plant-parts", bank: false },
+		]) {
+			const made = await tool("set_worksheets", { ...on, id: lesson, pages: [page] })
+			if (made.failed) console.log(`    ${made.text.slice(0, 300)}`)
+			must(!made.failed, `it makes a "${page.kind}" page with its answers`)
+			const printed = await app(`/api/kids/${kid.id}/pages/${lesson}.pdf`)
+			must(printed.headers.get("content-type") === "application/pdf", "which prints")
+		}
 		const show = { picture: "my:rex" }
 		const own = await tool("set_worksheets", {
 			...on,
