@@ -538,11 +538,11 @@ No gaps.
 
 | Standard | Domain | Lessons | Interactive (lessons / games) | Hands-on (lessons / activities) | Checks (lesson / unit) | Socratic | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| RL.3.1 | Reading: Literature | 2 | 2 / 0 | 2 / 1 | 4 / 2 | 2 | covered |
+| RL.3.1 | Reading: Literature | 2 | 2 / 0 | 2 / 1 | 4 / 3 | 2 | covered |
 | RL.3.2 | Reading: Literature | 2 | 2 / 0 | 2 / 1 | 3 / 3 | 2 | covered |
-| RL.3.3 | Reading: Literature | 2 | 2 / 0 | 2 / 1 | 3 / 2 | 2 | covered |
-| RL.3.4 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
-| RL.3.5 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
+| RL.3.3 | Reading: Literature | 2 | 2 / 0 | 2 / 1 | 3 / 3 | 2 | covered |
+| RL.3.4 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 3 / 4 | 1 | covered |
+| RL.3.5 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 2 / 4 | 1 | covered |
 | RL.3.6 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
 | RL.3.7 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 1 / 2 | 1 | covered |
 | RL.3.9 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 2 / 2 | 1 | covered |
@@ -667,10 +667,10 @@ No gaps.
 
 | Standard | Domain | Lessons | Interactive (lessons / games) | Hands-on (lessons / activities) | Checks (lesson / unit) | Socratic | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| RL.4.1 | Reading: Literature | 2 | 2 / 0 | 2 / 1 | 4 / 2 | 2 | covered |
-| RL.4.2 | Reading: Literature | 2 | 2 / 0 | 2 / 2 | 5 / 2 | 2 | covered |
-| RL.4.3 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
-| RL.4.4 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
+| RL.4.1 | Reading: Literature | 2 | 2 / 0 | 2 / 1 | 4 / 3 | 2 | covered |
+| RL.4.2 | Reading: Literature | 2 | 2 / 0 | 2 / 2 | 5 / 3 | 2 | covered |
+| RL.4.3 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 2 / 4 | 1 | covered |
+| RL.4.4 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 3 / 4 | 1 | covered |
 | RL.4.5 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
 | RL.4.6 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
 | RL.4.7 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 1 / 2 | 1 | covered |
@@ -793,11 +793,11 @@ No gaps.
 
 | Standard | Domain | Lessons | Interactive (lessons / games) | Hands-on (lessons / activities) | Checks (lesson / unit) | Socratic | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| RL.5.1 | Reading: Literature | 2 | 2 / 0 | 2 / 1 | 4 / 2 | 2 | covered |
-| RL.5.2 | Reading: Literature | 2 | 2 / 0 | 2 / 2 | 5 / 2 | 2 | covered |
+| RL.5.1 | Reading: Literature | 2 | 2 / 0 | 2 / 1 | 4 / 3 | 2 | covered |
+| RL.5.2 | Reading: Literature | 2 | 2 / 0 | 2 / 2 | 5 / 3 | 2 | covered |
 | RL.5.3 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
-| RL.5.4 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
-| RL.5.5 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
+| RL.5.4 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 2 / 4 | 1 | covered |
+| RL.5.5 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 3 / 4 | 1 | covered |
 | RL.5.6 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 1 / 3 | 1 | covered |
 | RL.5.7 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 2 / 2 | 1 | covered |
 | RL.5.9 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 2 / 2 | 1 | covered |
@@ -917,10 +917,10 @@ No gaps.
 
 | Standard | Domain | Lessons | Interactive (lessons / games) | Hands-on (lessons / activities) | Checks (lesson / unit) | Socratic | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| RL.6.1 | Reading: Literature | 2 | 2 / 0 | 2 / 1 | 3 / 2 | 2 | covered |
-| RL.6.2 | Reading: Literature | 2 | 2 / 0 | 2 / 2 | 3 / 2 | 2 | covered |
-| RL.6.3 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
-| RL.6.4 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
+| RL.6.1 | Reading: Literature | 2 | 2 / 0 | 2 / 1 | 3 / 3 | 2 | covered |
+| RL.6.2 | Reading: Literature | 2 | 2 / 0 | 2 / 2 | 3 / 3 | 2 | covered |
+| RL.6.3 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 2 / 4 | 1 | covered |
+| RL.6.4 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 2 / 4 | 1 | covered |
 | RL.6.5 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 1 / 3 | 1 | covered |
 | RL.6.6 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
 | RL.6.7 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 1 / 2 | 1 | covered |
@@ -1055,10 +1055,10 @@ No gaps.
 
 | Standard | Domain | Lessons | Interactive (lessons / games) | Hands-on (lessons / activities) | Checks (lesson / unit) | Socratic | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| RL.7.1 | Reading: Literature | 2 | 2 / 0 | 2 / 1 | 3 / 2 | 2 | covered |
-| RL.7.2 | Reading: Literature | 2 | 2 / 0 | 2 / 2 | 3 / 2 | 2 | covered |
-| RL.7.3 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
-| RL.7.4 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
+| RL.7.1 | Reading: Literature | 2 | 2 / 0 | 2 / 1 | 3 / 3 | 2 | covered |
+| RL.7.2 | Reading: Literature | 2 | 2 / 0 | 2 / 2 | 3 / 3 | 2 | covered |
+| RL.7.3 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 2 / 4 | 1 | covered |
+| RL.7.4 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 2 / 4 | 1 | covered |
 | RL.7.5 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
 | RL.7.6 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 1 / 3 | 1 | covered |
 | RL.7.7 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 1 / 2 | 1 | covered |
@@ -1185,10 +1185,10 @@ No gaps.
 
 | Standard | Domain | Lessons | Interactive (lessons / games) | Hands-on (lessons / activities) | Checks (lesson / unit) | Socratic | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| RL.8.1 | Reading: Literature | 2 | 2 / 0 | 2 / 1 | 3 / 2 | 2 | covered |
-| RL.8.2 | Reading: Literature | 2 | 2 / 0 | 2 / 1 | 3 / 2 | 2 | covered |
-| RL.8.3 | Reading: Literature | 1 | 1 / 0 | 1 / 2 | 2 / 3 | 1 | covered |
-| RL.8.4 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
+| RL.8.1 | Reading: Literature | 2 | 2 / 0 | 2 / 1 | 3 / 3 | 2 | covered |
+| RL.8.2 | Reading: Literature | 2 | 2 / 0 | 2 / 1 | 3 / 3 | 2 | covered |
+| RL.8.3 | Reading: Literature | 1 | 1 / 0 | 1 / 2 | 2 / 4 | 1 | covered |
+| RL.8.4 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 2 / 4 | 1 | covered |
 | RL.8.5 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
 | RL.8.6 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 1 / 3 | 1 | covered |
 | RL.8.7 | Reading: Literature | 1 | 1 / 0 | 1 / 1 | 1 / 2 | 1 | covered |
