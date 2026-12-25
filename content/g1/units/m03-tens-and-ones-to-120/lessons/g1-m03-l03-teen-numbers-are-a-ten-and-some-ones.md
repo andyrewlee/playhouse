@@ -138,7 +138,7 @@ You are a robot that follows three steps: "1. Put down 1 bundle. 2. Put down the
 
 **You need:** 1 bundle of ten, 9 loose sticks, a dish towel, paper for points
 
-Players take turns being the flasher. The flasher secretly lays out 1 bundle and some loose sticks under the towel to make a teen number, then lifts the towel for 3 seconds and covers it again. The guesser names the number. Right on one peek scores 2 points. The guesser may ask for a second peek first, but then a right answer scores only 1. The first to 10 points wins. The flasher's choice: make it easy, or build 18 right after 19 to try to trip the guesser.
+Players take turns being the builder. The builder secretly lays out 1 bundle and some loose sticks under the towel to make a teen number, then lifts the towel for 3 seconds and covers it again. The guesser names the number. Right on one peek scores 2 points. The guesser may ask for a second peek first, but then a right answer scores only 1. The first to 10 points wins. The builder's choice: make it easy, or build 18 right after 19 to try to trip the guesser.
 
 ### Bundle and Loose Grab (5 min)
 

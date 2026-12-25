@@ -145,7 +145,7 @@ The first to 60 points wins. On your turn, flip two cards. A match is a double: 
 
 **You need:** the two ten frames, pennies and beans, number cards 4 to 9, a sheet of paper to cover the frames
 
-Take turns as the flasher. The flasher draws three cards, picks the two that will be hardest to see, builds them out of sight, uncovers them for 3 seconds and covers them again. The answerer says the total and how they saw it: "9 and 1 make 10, and 4 left, 14." Lift to check. A right answer with a trick scores 1 for the answerer; a wrong one scores 1 for the flasher. First to 5 wins.
+Take turns as the dealer. The dealer draws three cards, picks the two that will be hardest to see, builds them out of sight, uncovers them for 3 seconds and covers them again. The answerer says the total and how they saw it: "9 and 1 make 10, and 4 left, 14." Lift to check. A right answer with a trick scores 1 for the answerer; a wrong one scores 1 for the dealer. First to 5 wins.
 
 ## Connect to life
 
