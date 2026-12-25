@@ -186,7 +186,7 @@ Your child copies the open mug column and makes a new column next to it: degrees
 3. "A camping mug has a lid and double walls but no vacuum. Using the diagram, which kinds of heat loss does it still allow, compared with a vacuum bottle?" **Answer:** Air between the walls still lets heat cross by conduction and convection; the lid still stops evaporation. If its walls aren't shiny, more heat leaves by radiation too.
 4. "At 20 minutes, the text sentence and the table should agree. Write one true sentence about all three containers at 20 minutes." **Answer:** For example: "At 20 minutes, the open mug was 48°C, the covered mug 55°C and the vacuum bottle 69°C."
 
-**Mastery:** 3 of 4 correct, including item 3.
+**Mastery:** 3 of 4 correct, including item 3. If not yet, lay a ruler under the table's row, and touch the part of the drawing that each sentence is about. Play Three-way match this week and ask item 3 again.
 
 ## Hands-on activities
 

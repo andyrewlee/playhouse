@@ -187,7 +187,7 @@ Your child plays a summary program that follows one rule: copy the first sentenc
 3. "In two sentences, what does the article conclude?" **Answer:** Yellows and oranges are uncovered when chlorophyll fades, while reds are made new from sugar in fall; sunny days and cool nights make the reds brightest.
 4. "Read Reds made new aloud, then explain it." **Answer:** Reads with help on no more than two or three words, and explains that red comes from anthocyanins made in fall from sugar, and many scientists think they protect the leaf while the tree takes back nutrients.
 
-**Mastery:** 3 of 4 correct, including item 2.
+**Mastery:** 3 of 4 correct, including item 2. If not yet, ask, "Finger on the words?" after each answer. No words means your child already knew it or guessed. Play Said it or brought it? and ask item 2 about a new article.
 
 ## Hands-on activities
 

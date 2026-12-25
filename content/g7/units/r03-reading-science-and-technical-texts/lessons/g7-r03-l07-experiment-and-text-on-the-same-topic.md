@@ -156,7 +156,7 @@ Your child writes model 1: "Every object falls at the same speed." They run it o
 3. "A classmate watched a video of a bowling ball and feathers in a vacuum chamber, and you read this text. What would each of you learn that the other didn't?" **Answer:** The video shows it happening (convincing to see); the text gives the reason, the history and the rate of 9.8 meters per second every second.
 4. "Read Testing an old idea aloud on your own and tell me the gist." **Answer:** Reads with help on no more than two or three words: the Pisa story may not have happened, but Galileo's ramps and Stevin's drop both showed weight doesn't change how things fall.
 
-**Mastery:** 3 of 4 correct, including item 3.
+**Mastery:** 3 of 4 correct, including item 3. If not yet, do the drop once more and ask, "What did you see that the text doesn't say? What does it say that you couldn't see?" Play Drop duel and ask item 3 again.
 
 ## Hands-on activities
 

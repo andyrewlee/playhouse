@@ -178,7 +178,7 @@ Your child invents a code no longer than six characters that records a battery's
 3. "What does circuit mean in the article? Which clue told you?" **Answer:** A complete loop that current can flow around. Clue: "in a complete loop, called a circuit."
 4. "A charger label shows a wavy line. What does it mean?" **Answer:** Alternating current, the kind from a home outlet, which reverses direction many times a second.
 
-**Mastery:** 3 of 4 correct, including item 3.
+**Mastery:** 3 of 4 correct, including item 3. If not yet, make a card for the word, with the everyday meaning on the left, the science meaning on the right and the article's sentence below. Play Label hunt bingo and ask item 3 again.
 
 ## Hands-on activities
 

@@ -195,7 +195,7 @@ Your child writes steps 8 to 10 as pseudocode, for example: "START timer. REPEAT
 3. "You count 21 beats in 15 seconds. What's your heart rate?" **Answer:** 21 × 4 = 84 beats per minute.
 4. "Why must both bottles get the same water at the same temperature?" **Answer:** So the only difference is the sugar; then any difference in the balloons can be blamed on the sugar.
 
-**Mastery:** 3 of 4 correct, including item 2.
+**Mastery:** 3 of 4 correct, including item 2. If not yet, cook something small together. Your child first reads it all, boxes every number and underlines words like "until", then starts. Play Build it blind and ask item 2 with a new recipe.
 
 ## Hands-on activities
 

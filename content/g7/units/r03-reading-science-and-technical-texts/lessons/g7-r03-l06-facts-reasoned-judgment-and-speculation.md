@@ -172,7 +172,7 @@ Read this pretend chatbot answer aloud and write it on the card: "Zebras have st
 3. "Label this: 'Perhaps stripes do more than one job.' How could someone start to test it?" **Answer:** Speculation; for example, test stripes for flies and for confusing predators in the same study.
 4. "A nature show says, 'Scientists believe these birds may use the stars to find their way, after tests in a planetarium.' Which kind of statement is it?" **Answer:** Reasoned judgment: it is cautious ("believe," "may") but based on research findings (planetarium tests).
 
-**Mastery:** 3 of 4 correct, including item 4.
+**Mastery:** 3 of 4 correct, including item 4. If not yet, ask of each sentence, "Could you check it by looking? Is there a study behind it? Or has nobody tested it?" Play Bet your beans and ask item 4 again.
 
 ## Hands-on activities
 

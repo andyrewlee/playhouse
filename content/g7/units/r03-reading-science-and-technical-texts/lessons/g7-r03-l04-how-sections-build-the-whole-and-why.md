@@ -176,7 +176,7 @@ Your child lists Pasteur's four steps (pour in broth, heat and bend the neck, bo
 3. "A new article about a vaccine has sections called: The disease, Testing the vaccine, What the tests showed, Who gets it now. Which section discusses an experiment, and which describes a procedure?" **Answer:** What the tests showed discusses an experiment; Testing the vaccine most likely describes the procedure.
 4. "How do the sections build understanding from start to finish?" **Answer:** From a question, to the old belief, to a first test, to a complication, to a better test, to its results, to why it matters today.
 
-**Mastery:** 3 of 4 correct, including item 2.
+**Mastery:** 3 of 4 correct, including item 2. If not yet, cover the section and ask, "What would a reader not understand now?" For the flask: "What did the critics say was unfair?" Play Job card race and ask item 2 again.
 
 ## Hands-on activities
 
