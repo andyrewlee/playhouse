@@ -117,7 +117,7 @@
       {
         "type": "choose",
         "say": "Two matching lamps are lit. One looks dimmer. What is the best guess?",
-        "options": [{"text": "It is farther away"}, {"text": "It is broken"}, {"text": "It is asleep"}],
+        "options": [{"text": "It is farther away"}, {"text": "It is broken"}, {"text": "It has a weaker bulb"}],
         "answer": 0,
         "hints": [
           "They match. So what else could be different?",
@@ -128,7 +128,7 @@
         "type": "choose",
         "say": "What does light do as it travels away from a lamp?",
         "options": [
-          { "text": "It gets tired" },
+          { "text": "It gets used up and stops" },
           { "text": "It turns into heat right away" },
           { "text": "It spreads over a bigger area" }
         ],
@@ -147,7 +147,7 @@
       {
         "type": "choose",
         "say": "Proxima is the nearest star after the sun, but you can't see it without a telescope. Why?",
-        "options": [{"text": "It gives out very little light"}, {"text": "It hides by day"}, {"text": "It's the biggest"}],
+        "options": [{"text": "It gives out very little light"}, {"text": "It is farther away than the stars we can see"}, {"text": "It is only up in the daytime"}],
         "answer": 0,
         "hints": ["If it isn't the distance, what's the other reason?", "A small, dim star can be near and still look faint."]
       },

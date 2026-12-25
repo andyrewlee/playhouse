@@ -128,14 +128,14 @@
       {
         "type": "choose",
         "say": "It's morning, and the sun is in the east. Which way does your shadow point?",
-        "options": [{"text": "west"}, {"text": "east"}, {"text": "straight up"}],
+        "options": [{"text": "west"}, {"text": "east"}, {"text": "south"}],
         "answer": 0,
         "hints": ["Does a shadow point toward the light or away from it?", "It falls on the side opposite the sun."]
       },
       {
         "type": "choose",
         "say": "A shadow was 30 centimeters at 10:00 and 18 at 12:00, its shortest. About how long is it at 2:00?",
-        "options": [{"text": "5 centimeters"}, {"text": "18 centimeters"}, {"text": "30 centimeters"}],
+        "options": [{"text": "12 centimeters"}, {"text": "18 centimeters"}, {"text": "30 centimeters"}],
         "answer": 2,
         "hints": ["Does the afternoon look like the morning, backward?", "2:00 is as long after noon as 10:00 is before it."]
       },

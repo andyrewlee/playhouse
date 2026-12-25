@@ -148,7 +148,7 @@
       {
         "type": "choose",
         "say": "You see Leo in the evening this April. When will you see it there again?",
-        "options": [{"text": "next April"}, {"text": "in 10 years"}, {"text": "never"}],
+        "options": [{"text": "next April"}, {"text": "in October, half a year later"}, {"text": "next winter, along with Orion"}],
         "answer": 0,
         "hints": ["How long does one trip around the sun take?", "In a year, the Earth is back in the same place."]
       },
