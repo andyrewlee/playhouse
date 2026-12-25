@@ -151,7 +151,7 @@ Your child imagines a pyramid with a square base 8 cm on each side and a height 
 3. "A square pyramid is sliced straight down through its top point. What shape is the slice?" **Answer:** A triangle
 4. "Can a slice of a box be a circle? Why or why not?" **Answer:** No; the faces are flat, so every edge of the slice is a straight line
 
-**Mastery:** 3 of 4 correct, including item 4 with a reason.
+**Mastery:** 3 of 4 correct, including item 4 with a reason. If not yet, make the solid from clay, guess the cut face, cut it with floss and press the face on paper to trace. Play Guess the Slice and ask items 2 and 3 again.
 
 ## Hands-on activities
 

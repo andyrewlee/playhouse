@@ -144,7 +144,7 @@ Draw a 4 by 4 grid and shade a small ring: the middle two squares of the top and
 3. "A shape with an area of 10 square cm is copied with a scale factor of 3. What is the area of the copy?" **Answer:** 90 square cm
 4. "A yard is 9 cm by 6 cm on a plan at 1 cm represents 2 m. Redraw it at 1 cm represents 3 m. What are the new lengths?" **Answer:** 6 cm by 4 cm (the real yard is 18 m by 12 m)
 
-**Mastery:** 3 of 4 correct, with square units named in items 1 to 3.
+**Mastery:** 3 of 4 correct, with square units named in items 1 to 3. If not yet, draw one square centimeter and write the real length on each side: 5 m by 5 m. "So how much ground is this one square?" Play Backyard Bidding and ask items 1 and 2 again.
 
 ## Hands-on activities
 

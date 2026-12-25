@@ -141,7 +141,7 @@ On grid paper, draw a small town with roads along the grid lines: home in one co
 3. "A drawing has a scale of 1:100. A shed is 7 cm long on the drawing. How long is the real shed, in meters?" **Answer:** 7 m (700 cm)
 4. "Which is longer in real life: 3 cm on a plan at 1 cm represents 5 m, or 4 cm on a plan at 1 cm represents 3 m?" **Answer:** The first; 15 m is longer than 12 m
 
-**Mastery:** 3 of 4 correct, with units named every time.
+**Mastery:** 3 of 4 correct, with units named every time. If not yet, make a table with "on the plan" over "in real life" and fill in 1, 2 and 3 first. Then ask, "Which one am I looking for?" Play Fuel Tank Road Trip and ask item 2 again.
 
 ## Hands-on activities
 

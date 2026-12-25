@@ -144,7 +144,7 @@ Write a program on a card: "isTriangle(a, b, c): if a + b > c, say YES, otherwis
 3. "Two sides of a triangle are 4 cm and 9 cm. What could the third side be?" **Answer:** More than 5 cm and less than 13 cm
 4. "How many different triangles have sides of 5 cm, 6 cm and 7 cm? How do you know?" **Answer:** One; any copy matches it after a turn or a flip, because the arcs cross in only one place above the base
 
-**Mastery:** 3 of 4 correct, including item 4 with a reason.
+**Mastery:** 3 of 4 correct, including item 4 with a reason. If not yet, circle the longest side, add the other two and compare, then try to build it from paper strips. Play Triangle Hand this week and ask items 1 and 3 with new lengths.
 
 ## Hands-on activities
 

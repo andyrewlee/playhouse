@@ -144,7 +144,7 @@ Your child writes the procedure on a card: "scaledCopy(sides, factor): for each 
 3. "A triangle has a 40° angle. In a scaled copy with a scale factor of 5, what is the matching angle?" **Answer:** 40°
 4. "Is a 6 by 9 rectangle a scaled copy of a 4 by 6 rectangle? How do you know?" **Answer:** Yes; 6 ÷ 4 = 1.5 and 9 ÷ 6 = 1.5, so every side was multiplied by 1.5
 
-**Mastery:** 3 of 4 correct, including item 4 with a reason.
+**Mastery:** 3 of 4 correct, including item 4 with a reason. If not yet, color the matching sides, divide each copy side by its original and write the answers in a row: "The same every time?" Play Grow to Twelve and ask items 2 and 4 again.
 
 ## Hands-on activities
 

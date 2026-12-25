@@ -149,7 +149,7 @@ Your child draws a flowchart with diamonds for questions and boxes for answers. 
 4. "Two angles of a triangle are 35° and 85°. What is the third angle?" **Answer:** 60°
 5. "A 10 cm side with angles of 30° and 40° at its ends. How many triangles?" **Answer:** Exactly one
 
-**Mastery:** 4 of 5 correct, with a reason or a drawing for each.
+**Mastery:** 4 of 5 correct, with a reason or a drawing for each. If not yet, draw the same three angles on a 4 cm base and on an 8 cm base, and lay one on the other: same shape, two sizes. Play Hundred and Eighty and ask items 1 and 3 again.
 
 ## Hands-on activities
 
