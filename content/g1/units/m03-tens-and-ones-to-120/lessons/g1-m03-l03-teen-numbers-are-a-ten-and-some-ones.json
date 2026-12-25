@@ -141,6 +141,18 @@
       },
       {
         "type": "choose",
+        "say": "Which number do the blocks show?",
+        "look": {"model": {"kind": "base-ten", "tens": 1, "ones": 5}},
+        "options": [{"numeral": 6}, {"numeral": 51}, {"numeral": 15}],
+        "answer": 2,
+        "hints": [
+          "The long blue block is a ten. How many small yellow blocks are there?",
+          "Say 10 for the long block. Then count on one for each small block. Where do you stop?"
+        ],
+        "praise": "One ten and some ones. You read the blocks."
+      },
+      {
+        "type": "choose",
         "say": "How many ones does 17 have, after its ten?",
         "options": [{"text": "7"}, {"text": "1"}, {"text": "17"}],
         "answer": 0,

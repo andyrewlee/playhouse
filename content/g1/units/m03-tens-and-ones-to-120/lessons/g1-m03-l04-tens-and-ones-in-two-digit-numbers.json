@@ -121,6 +121,18 @@
       },
       {
         "type": "choose",
+        "say": "Which number do the blocks show?",
+        "look": {"model": {"kind": "base-ten", "tens": 4, "ones": 6}},
+        "options": [{"numeral": 64}, {"numeral": 46}, {"numeral": 10}],
+        "answer": 1,
+        "hints": [
+          "Each long blue block is a ten. Count the long ones by tens.",
+          "Now count on one for each small yellow block. Where do you stop?"
+        ],
+        "praise": "You counted the tens first, then the ones."
+      },
+      {
+        "type": "choose",
         "say": "38 is how many tens and ones?",
         "options": [{"text": "3 tens, 8 ones"}, {"text": "8 tens, 3 ones"}, {"text": "3 tens, 0 ones"}],
         "answer": 0,
