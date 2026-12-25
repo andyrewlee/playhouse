@@ -167,7 +167,7 @@ Two or more players build triangles from dice. On your turn, roll both dice and 
 
 **You need:** chalk outside, or masking tape on the floor
 
-Mark a large triangle on the ground. Your child walks along one side and, at each corner, stops, turns to face along the next side, and estimates how far they turned. After three corners they face the way they started. Ask "How far did you turn in all?" (A full turn, 360°.) Each turn is an exterior angle, so your child just felt the three exterior angles add to 360°. Then walk a skinny triangle: the turns change, but the total doesn't.
+Mark a large triangle on the ground. Your child goes along one side, on foot or on wheels, and, at each corner, stops, turns to face along the next side, and estimates how far they turned. After three corners they face the way they started. Ask "How far did you turn in all?" (A full turn, 360°.) Each turn is an exterior angle, so your child just felt the three exterior angles add to 360°. Then walk a skinny triangle: the turns change, but the total doesn't.
 
 ## Connect to life
 

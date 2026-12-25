@@ -12,7 +12,7 @@ Parallel lines are everywhere people build: rails of a track, edges of a road, f
 
 About 10 minutes.
 
-- On the floor, lay two strips of masking tape about 1 meter long and about 50 cm apart. Measure the gap at both ends with the ruler so it is the same: the strips are parallel. Lay a third strip diagonally across both.
+- On the floor, lay two strips of masking tape about 1 meter long and about 50 cm apart. (Or use a table, if your child reaches that better, and make everything half as big.) Measure the gap at both ends with the ruler so it is the same: the strips are parallel. Lay a third strip diagonally across both.
 - Number eight sticky notes 1 to 8. At the top crossing, the angles are 1 (top left), 2 (top right), 3 (bottom left) and 4 (bottom right); at the bottom crossing, 5 to 8 in the same spots.
 - Have a sheet of thin printer paper, scissors, lined notebook paper, a pencil, the protractor and colored pencils.
 
