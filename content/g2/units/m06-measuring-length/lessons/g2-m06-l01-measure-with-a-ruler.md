@@ -102,7 +102,7 @@ In the app game (about 7 minutes), an orange bar stands for the object on a rule
 ## If your child is ready for more
 
 - "Break" the ruler: cover the first 2 inches with a sticky note. Your child measures from the 2 by counting inch spaces.
-- Ask: "Your clip ruler said 3 and the real ruler said 5 for the same crayon. Which is bigger, a clip or an inch? How can you tell?"
+- Ask: "Your clip ruler said 3 and the real ruler said 4 for the same crayon. Which is bigger, a clip or an inch? How can you tell?"
 
 ## Computer science twist
 

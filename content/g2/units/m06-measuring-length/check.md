@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 7, on a day when your child is rested. It takes about 25 minutes, one-on-one, and works well split over two days (items 1 to 7, then items 8 to 14).
+Do the check after lesson 7, on a day when your child is rested. There is a lot of real measuring in it, so it takes 30 to 50 minutes, one-on-one. Split it over two days (items 1 to 7, then items 8 to 14).
 
 - Call it a game: "Let's see all the measuring you can do now."
 - Have on the table: a 12-inch ruler with inches and centimeters, a yardstick or meter stick, a measuring tape, a crayon, a pencil, two spoons of different sizes, a book, a ball, paper and a pencil. Choose a wall to point to. Use a different crayon, pencil, book and spoons from the ones in the lessons if you can.

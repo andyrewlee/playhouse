@@ -89,7 +89,7 @@ Have the ruler, the long stick and the measuring tape out. Your child measures f
 9. Haruto says, "I'll measure the soccer field with my ruler." What would you tell Haruto?
 10. Choose a tool and measure the longest thing you can find in your bedroom. Write what you measured, the tool and the length with its unit.
 
-**Answer key:** 1. A ruler. 2. A measuring tape, because it bends. 3. 12 inches. 4. 3 feet; 36 inches. 5. 100 centimeters. 6. A meter stick. 7. 29 inches (12 + 12 + 5). 8. Answers vary; a number with a unit. 9. A ruler would take a very long time and it's easy to slip; use a long measuring tape (or a trundle wheel if you have one). 10. Answers vary; a sensible tool and a length with its unit.
+**Answer key:** 1. A ruler; a tape works too. 2. A measuring tape, because it bends. 3. 12 inches. 4. 3 feet; 36 inches. 5. 100 centimeters. 6. A meter stick. 7. 29 inches (12 + 12 + 5). 8. Answers vary; a number with a unit. 9. A ruler would take a very long time and it's easy to slip; use a long measuring tape (or a trundle wheel if you have one). 10. Answers vary; a sensible tool and a length with its unit.
 
 The app game (about 7 minutes) asks which tool fits each job. When your child isn't sure, let them try the job with the real tools first.
 
