@@ -111,8 +111,8 @@
         "options": [{"text": "me"}, {"text": "my"}, {"text": "we"}, {"text": "see"}],
         "answer": 0,
         "hints": [
-          "What is the first letter of each word?",
-          "Look for m at the start and e at the end."
+          "What sound do you hear first in me?",
+          "Look for m at the start, then the heart letter e."
         ]
       },
       {
@@ -122,8 +122,8 @@
         "options": [{"text": "here"}, {"text": "have"}, {"text": "the"}, {"text": "said"}],
         "answer": 0,
         "hints": [
-          "What is the first letter of each word?",
-          "Look for h and then e at the start."
+          "What sound do you hear first in here?",
+          "Look for h and then e at the start, with a quiet e at the end."
         ]
       },
       {
@@ -133,8 +133,8 @@
         "options": [{"text": "play"}, {"text": "look"}, {"text": "like"}, {"text": "said"}],
         "answer": 0,
         "hints": [
-          "What is the first letter of each word?",
-          "Look for p at the start and y at the end."
+          "What two sounds do you hear at the start of play?",
+          "Look for p and l at the start, then the heart part, a and y."
         ]
       },
       {
@@ -144,8 +144,8 @@
         "options": [{"text": "like"}, {"text": "here"}, {"text": "little"}, {"text": "have"}],
         "answer": 2,
         "hints": [
-          "What is the first letter of each word?",
-          "Which one starts with l, ends with e and has 6 letters?"
+          "What sound do you hear first in little?",
+          "Look for a long word: l, i, two t's, and a quiet e last."
         ]
       },
       {
@@ -155,8 +155,8 @@
         "options": [{"text": "go"}, {"text": "for"}, {"text": "down"}, {"text": "come"}],
         "answer": 2,
         "hints": [
-          "What is the first letter of each word?",
-          "Look for d at the start and n at the end."
+          "What sound do you hear first in down?",
+          "Look for d first, n last, and the ouch part in the middle."
         ]
       },
       {
@@ -166,8 +166,8 @@
         "options": [{"text": "we"}, {"text": "was"}, {"text": "is"}, {"text": "said"}],
         "answer": 1,
         "hints": [
-          "What is the first letter of each word?",
-          "Look for w at the start and s at the end."
+          "What sound do you hear first in was?",
+          "Start at the left: look for w first and the buzzing s last."
         ]
       },
       {
@@ -230,8 +230,8 @@
         "options": [{"text": "play"}, {"text": "was"}, {"text": "down"}, {"text": "little"}],
         "answer": 1,
         "hints": [
-          "What is the first letter of each word?",
-          "Look for w at the start and s at the end."
+          "What sound do you hear first in was?",
+          "Start at the left: look for w first and the buzzing s last."
         ]
       },
       {
@@ -241,8 +241,8 @@
         "options": [{"text": "was"}, {"text": "play"}, {"text": "down"}, {"text": "little"}],
         "answer": 2,
         "hints": [
-          "What is the first letter of each word?",
-          "Look for d at the start and n at the end."
+          "What sound do you hear first in down?",
+          "Look for d first, n last, and the ouch part in the middle."
         ]
       },
       {

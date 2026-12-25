@@ -135,8 +135,8 @@
         "answer": 0,
         "phoneme": "h",
         "hints": [
-          "What is the short word?",
-          "Say the new sound and then the short word, fast."
+          "What does the new shoe at the front say?",
+          "Say the new sound, then walk right into the short word."
         ]
       },
       {
@@ -146,8 +146,8 @@
         "answer": 1,
         "phoneme": "v",
         "hints": [
-          "What is the short word?",
-          "Say the new sound and then the short word, fast."
+          "What does the new shoe at the front say?",
+          "Say the new sound, then walk right into the short word."
         ]
       },
       {
@@ -157,8 +157,8 @@
         "answer": 2,
         "phoneme": "p",
         "hints": [
-          "What is the short word?",
-          "Say the new sound and then the short word, fast."
+          "What does the new shoe at the front say?",
+          "Say the new sound, then walk right into the short word."
         ]
       },
       {
@@ -168,8 +168,8 @@
         "answer": 0,
         "phoneme": "f",
         "hints": [
-          "What is the short word?",
-          "Say the new sound and then the short word, fast."
+          "What does the new shoe at the front say?",
+          "Say the new sound, then walk right into the short word."
         ]
       },
       {
@@ -179,8 +179,8 @@
         "answer": 1,
         "phoneme": "f",
         "hints": [
-          "What is the short word?",
-          "Say the new sound and then the short word, fast."
+          "What does the new shoe at the front say?",
+          "Say the new sound, then walk right into the short word."
         ]
       },
       {
@@ -233,7 +233,10 @@
           {"text": "up", "bin": 2},
           {"text": "ox", "bin": 3}
         ],
-        "hints": ["What is the short word?", "Which longer word ends with those same letters?"]
+        "hints": [
+          "What is the short word?",
+          "Which longer word has that whole short word at its end?"
+        ]
       },
       {
         "type": "read-word",
@@ -242,8 +245,8 @@
         "options": [{"picture": "sit"}, {"picture": "kit"}, {"picture": "six"}],
         "answer": 0,
         "hints": [
-          "What sound does the first letter make?",
-          "Start at the first letter and slide the sounds together."
+          "What little word do you see if you cover the first letter?",
+          "Put the first sound in front of the little word."
         ]
       },
       {
@@ -253,8 +256,8 @@
         "options": [{"picture": "kid"}, {"picture": "kit"}, {"picture": "sit"}],
         "answer": 1,
         "hints": [
-          "What sound does the first letter make?",
-          "Start at the first letter and slide the sounds together."
+          "What little word do you see if you cover the first letter?",
+          "Put the first sound in front of the little word."
         ]
       },
       {
@@ -264,8 +267,8 @@
         "options": [{"picture": "rat"}, {"picture": "bat"}, {"picture": "ram"}],
         "answer": 0,
         "hints": [
-          "What sound does the first letter make?",
-          "Start at the first letter and slide the sounds together."
+          "What little word do you see if you cover the first letter?",
+          "Put the first sound in front of the little word."
         ]
       },
       {
@@ -275,8 +278,8 @@
         "options": [{"picture": "map"}, {"picture": "van"}, {"picture": "man"}],
         "answer": 2,
         "hints": [
-          "What sound does the first letter make?",
-          "Start at the first letter and slide the sounds together."
+          "What little word do you see if you cover the first letter?",
+          "Put the first sound in front of the little word."
         ]
       },
       {

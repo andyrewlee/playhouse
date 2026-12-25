@@ -128,8 +128,8 @@
         "options": [{"picture": "can"}, {"picture": "fan"}, {"picture": "van"}],
         "answer": 0,
         "hints": [
-          "What sound does the first letter make?",
-          "Start at the first letter and slide the sounds together."
+          "Only the first letter changes: what sound does it make?",
+          "Put that sound on the front of the same ending."
         ]
       },
       {
@@ -139,8 +139,8 @@
         "options": [{"picture": "can"}, {"picture": "fan"}, {"picture": "man"}],
         "answer": 1,
         "hints": [
-          "What sound does the first letter make?",
-          "Start at the first letter and slide the sounds together."
+          "Only the first letter changes: what sound does it make?",
+          "Put that sound on the front of the same ending."
         ]
       },
       {
@@ -150,8 +150,8 @@
         "answer": 1,
         "phoneme": "a",
         "hints": [
-          "Which sound do we take out?",
-          "Put the new sound in that spot and say the word."
+          "Which brick changes: first, middle or last?",
+          "Put the new sound in that brick's place and say all three."
         ]
       },
       {
@@ -161,8 +161,8 @@
         "answer": 0,
         "phoneme": "t",
         "hints": [
-          "Which sound do we take out?",
-          "Put the new sound in that spot and say the word."
+          "Which brick changes: first, middle or last?",
+          "Put the new sound in that brick's place and say all three."
         ]
       },
       {
@@ -172,8 +172,8 @@
         "answer": 2,
         "phoneme": "i",
         "hints": [
-          "Which sound do we take out?",
-          "Put the new sound in that spot and say the word."
+          "Which brick changes: first, middle or last?",
+          "Put the new sound in that brick's place and say all three."
         ]
       },
       {
@@ -183,8 +183,8 @@
         "answer": 0,
         "phoneme": "a",
         "hints": [
-          "Which sound do we take out?",
-          "Put the new sound in that spot and say the word."
+          "Which brick changes: first, middle or last?",
+          "Put the new sound in that brick's place and say all three."
         ]
       },
       {
@@ -235,8 +235,8 @@
         "options": [{"picture": "hot"}, {"picture": "hat"}, {"picture": "cat"}],
         "answer": 1,
         "hints": [
-          "What sound does the first letter make?",
-          "Start at the first letter and slide the sounds together."
+          "Which letter changed from the last rung: first, middle or last?",
+          "Say every letter's sound, right to the end, then blend."
         ]
       },
       {
@@ -246,8 +246,8 @@
         "options": [{"picture": "hat"}, {"picture": "hop"}, {"picture": "hot"}],
         "answer": 2,
         "hints": [
-          "What sound does the middle letter make?",
-          "Start at the first letter and slide the sounds together."
+          "Which letter changed from the last rung: first, middle or last?",
+          "Say every letter's sound, right to the end, then blend."
         ]
       },
       {
@@ -257,8 +257,8 @@
         "options": [{"picture": "hop"}, {"picture": "top"}, {"picture": "hot"}],
         "answer": 0,
         "hints": [
-          "What sound does the first letter make?",
-          "Start at the first letter and slide the sounds together."
+          "Which letter changed from the last rung: first, middle or last?",
+          "Say every letter's sound, right to the end, then blend."
         ]
       },
       {
@@ -268,8 +268,8 @@
         "options": [{"picture": "pot"}, {"picture": "top"}, {"picture": "hop"}],
         "answer": 1,
         "hints": [
-          "What sound does the first letter make?",
-          "Start at the first letter and slide the sounds together."
+          "Which letter changed from the last rung: first, middle or last?",
+          "Say every letter's sound, right to the end, then blend."
         ]
       },
       {
@@ -278,8 +278,8 @@
         "options": [{"text": "cap"}, {"text": "cup"}],
         "answer": 1,
         "hints": [
-          "What sound is in the middle of the word?",
-          "Find the word with that letter in the middle."
+          "Which letter is different in the two words?",
+          "Say the word slowly and listen for the sound in that same spot."
         ]
       },
       {
@@ -288,8 +288,8 @@
         "options": [{"text": "hop"}, {"text": "hot"}],
         "answer": 0,
         "hints": [
-          "What sound does the word start with?",
-          "What sound does the word end with?"
+          "Which letter is different in the two words?",
+          "Say the word slowly and listen for the sound in that same spot."
         ]
       },
       {
@@ -298,8 +298,8 @@
         "options": [{"text": "bat"}, {"text": "bag"}],
         "answer": 1,
         "hints": [
-          "What sound does the word start with?",
-          "What sound does the word end with?"
+          "Which letter is different in the two words?",
+          "Say the word slowly and listen for the sound in that same spot."
         ]
       },
       {
@@ -308,8 +308,8 @@
         "options": [{"text": "pen"}, {"text": "pin"}],
         "answer": 0,
         "hints": [
-          "What sound is in the middle of the word?",
-          "Find the word with that letter in the middle."
+          "Which letter is different in the two words?",
+          "Say the word slowly and listen for the sound in that same spot."
         ]
       },
       {
