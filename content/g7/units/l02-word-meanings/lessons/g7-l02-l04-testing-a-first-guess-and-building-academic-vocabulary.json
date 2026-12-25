@@ -91,80 +91,85 @@
         "type": "order",
         "say": "Put the steps for testing a first guess in order.",
         "items": [
-          {"text": "Make a first guess from clues and rate how sure you are."},
+          {"text": "Guess from the clues and rate how sure you are."},
           {"text": "Put the guess in the sentence and reread."},
-          {"text": "Try the guess everywhere the word or its family appears."},
-          {"text": "Look the word up in a dictionary or glossary and compare."},
-          {"text": "Keep, adjust or replace your meaning."}
+          {"text": "Try the guess everywhere the word appears."},
+          {"text": "Look the word up and compare."},
+          {"text": "Keep, change or replace your meaning."}
         ],
-        "hints": ["You can't test a guess until you have one. What comes first?", "Test in the text before you go to a reference. The last step is deciding."],
-        "praise": "Right. Guess, test it in the text, check a reference, then decide."
+        "hints": [
+          "What must you have before you can test anything?",
+          "Do you test in the text or in a reference first? What do you do last?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Yusra knows factor from math: a number you multiply. Then she reads: Historians point to several factors that worked together to cause the Dust Bowl. Which meaning fits here?",
-        "options": [{"text": "numbers multiplied together"}, {"text": "farm machines"}, {"text": "things that help cause a result"}],
+        "say": "Your guess for yield is \"stop for other cars\". Test it: In dry years, the same field yields half as much wheat. What does your test show?",
+        "options": [{"text": "It passes, because fields stop growing."}, {"text": "It passes, because farmers drive in fields."}, {"text": "It fails; here yields means produces."}, {"text": "It fails; here yields means needs."}],
         "answer": 2,
-        "hints": ["Put numbers multiplied together in the sentence. Does it make sense in a history passage?", "The factors worked together to cause something. Which choice is about causing a result?"],
-        "praise": "Yes. You noticed that a word from math has a different meaning in history."
+        "hints": [
+          "Put your guess into the sentence and read it aloud. What happens?",
+          "What does a field do with wheat?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Kenji read: In 1935, the government created the Soil Conservation Service. He guessed it was a group that holds conversations about soil. What went wrong?",
-        "options": [{"text": "Nothing; the group talked to farmers, so his guess is right."}, {"text": "He misread conservation as conversation; conservation means protecting natural resources."}, {"text": "He should have guessed that soil means dirt on clothes."}],
+        "say": "Kenji read \"Soil Conservation Service\" and guessed it was a group that talks about soil. What went wrong?",
+        "options": [{"text": "Kenji used a meaning from another subject."}, {"text": "Kenji read the word as conversation."}, {"text": "Kenji took an allusion literally."}, {"text": "Nothing. The guess fits."}],
         "answer": 1,
-        "hints": ["Point to each letter. Is the word conversation or conservation?", "The passage says what conservation is. What does the service protect?"],
-        "praise": "Right. Reading a word carefully is part of testing a guess."
+        "hints": [
+          "Read the word slowly, letter by letter. What does it say?",
+          "Which word that looks like it is about talking?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Their thick, deep roots anchored the soil, holding it in place through dry years and fierce winds. What does anchored mean here?",
-        "options": [{"text": "held firmly in place"}, {"text": "stopped a ship"}, {"text": "dug up and carried away"}],
-        "answer": 0,
-        "hints": ["Is there a ship in this sentence? Test that guess.", "Read the words right after anchored the soil. What did the roots do to the soil?"],
-        "praise": "Yes. A familiar noun showed up as a verb with a new meaning."
+        "say": "With no roots to anchor it, the dry topsoil was easy for the wind to lift. Which clue best shows what anchor means here?",
+        "options": [{"text": "\"dry\", because anchors are used at sea"}, {"text": "\"topsoil\", because soil is heavy"}, {"text": "\"wind\", because ships need wind"}, {"text": "\"easy to lift\", because that happened without an anchor"}],
+        "answer": 3,
+        "hints": [
+          "What happened to the soil when nothing anchored it?",
+          "So what must roots do when they are there?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Jo guessed that consequences means punishments. Then Jo read: The consequences were severe. Dust buried fences and farm machines, and many families lost their farms. Does the guess pass the test?",
-        "options": [{"text": "Yes. The dust was punishing the farmers."}, {"text": "No. Consequences are results of an event, and nobody was being punished."}],
-        "answer": 1,
-        "hints": ["Put punishments in the sentence. Who would be doing the punishing?", "Buried fences and lost farms happened because of the dust storms. Are those punishments or results?"],
-        "praise": "Right. The guess failed the test, so you adjusted it."
+        "say": "Which sentence uses consequence correctly?",
+        "options": [{"text": "One consequence of the dust storms was years of plowing."}, {"text": "One consequence of the wheat was high prices for wheat."}, {"text": "One consequence of the drought was that crops withered."}, {"text": "A consequence is always a punishment for a crime."}],
+        "answer": 2,
+        "hints": [
+          "Which came first in each sentence, and which followed?",
+          "Does the thing named as the consequence come after its cause?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Some academic words are useful in many subjects. Others belong mostly to one. Sort them.",
-        "bins": [{"text": "Useful in many subjects"}, {"text": "Mostly Earth science and farming"}],
+        "say": "What part does each one play in the story of the Dust Bowl?",
+        "bins": [{"text": "Factor"}, {"text": "Consequence"}, {"text": "Conservation method"}],
         "items": [
-          {"text": "factor", "bin": 0},
-          {"text": "consequence", "bin": 0},
-          {"text": "ultimately", "bin": 0},
-          {"text": "severe", "bin": 0},
-          {"text": "erosion", "bin": 1},
-          {"text": "topsoil", "bin": 1},
-          {"text": "contour plowing", "bin": 1}
+          {"text": "Farmers plowed up the grass.", "bin": 0},
+          {"text": "Little rain fell for years.", "bin": 0},
+          {"text": "Dust buried fences.", "bin": 1},
+          {"text": "Families left their farms.", "bin": 1},
+          {"text": "Farmers planted cover crops.", "bin": 2},
+          {"text": "Rows of trees slowed the wind.", "bin": 2}
         ],
-        "hints": ["Could you use the word in a history report, a science report and a book review?", "Factor, consequence and ultimately fit any subject. Which words are about soil and farms?"],
-        "praise": "Great sorting. General words travel across every subject."
+        "hints": [
+          "Which ones came before the dust storms and helped cause them?",
+          "Of the rest, which happened to people, and which did people do to protect the soil?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Contour plowing and cover crops let farmers use the same land year after year without ruining the soil. Which word describes farming like that?",
-        "options": [{"text": "severe"}, {"text": "sporadic"}, {"text": "sustainable"}],
-        "answer": 2,
-        "hints": ["Which word means able to go on for a long time without using up what it depends on?", "Farming that can continue for years without ruining the soil. Which word has sustain inside it?"],
-        "praise": "Yes. Sustainable farming can go on for years."
-      },
-      {
-        "type": "choose",
-        "say": "Your first guess for severe is strict, like a severe teacher. Test it: The consequences were severe. Dust buried fences, cattle died, and families lost their farms. What does severe mean here?",
-        "options": [{"text": "very serious and harmful"}, {"text": "strict about rules"}, {"text": "small and easy to fix"}],
+        "say": "Which plan is sustainable?",
+        "options": [{"text": "Cut some trees each year and plant new ones."}, {"text": "Catch every fish this year while prices are high."}, {"text": "Plant wheat in the same bare field until the soil gives out."}, {"text": "Pump the well dry before summer ends."}],
         "answer": 0,
-        "hints": ["Can consequences be strict about rules? Put strict in the sentence.", "Cattle died and families lost farms. How bad were the consequences?"],
-        "praise": "Right. You tested the guess and chose the meaning that fits this sentence."
+        "hints": [
+          "Imagine each plan going on for fifty years. What is left?",
+          "Which plan puts back what it takes?"
+        ]
       },
-      {"type": "done", "say": "You tested your guesses and used academic words like a scientist!", "offscreen": "This week, your child adds three words from their own reading to the word log, each with a word family and a G or S."}
+      {"type": "done", "say": "You tested your guesses and used academic words like a scientist.", "offscreen": "This week, your child adds three words from their own reading to the word log, each with a word family and a G or S."}
     ]
   }
 }

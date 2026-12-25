@@ -89,75 +89,82 @@
       {"type": "show", "say": "Words are related: the same, the opposite, or stronger and weaker. For an analogy, make a bridge sentence for the first pair, then use it on the second.", "show": {"text": "Synonym: nearly the same. Antonym: opposite. Degree: stronger or weaker. Chilly is to frigid as warm is to scorching: each second word is a much stronger first word."}},
       {
         "type": "choose",
-        "say": "Unlike his talkative sister, Theo was taciturn at dinner, answering every question with a nod or a single word. What does taciturn mean?",
-        "options": [{"text": "quiet, saying very little"}, {"text": "loud and funny"}, {"text": "hungry"}],
-        "answer": 0,
-        "hints": ["Find the signal word. Does unlike point to a word that is the same or the opposite?", "Theo is the opposite of his talkative sister, and he only nods. Which choice fits?"],
-        "praise": "Yes. You used an antonym clue to unlock a new word."
-      },
-      {
-        "type": "choose",
-        "say": "The guide warned us that the trail was treacherous, or dangerous, after the rain. How are treacherous and dangerous related?",
-        "options": [{"text": "They are synonyms."}, {"text": "They are antonyms."}, {"text": "One is a tool and one is a user."}],
-        "answer": 0,
-        "hints": ["What does the word or do in this sentence?", "The writer explains treacherous with another word right after or. Do they mean the same or the opposite?"],
-        "praise": "Right. The writer gave you a synonym as a clue."
-      },
-      {
-        "type": "order",
-        "say": "Put these on a scale from coldest to hottest.",
-        "items": [{"text": "frigid"}, {"text": "cool"}, {"text": "lukewarm"}, {"text": "warm"}, {"text": "scorching"}],
-        "hints": ["Find the two ends first. Which word is the coldest? The hottest?", "Lukewarm is barely warm. Does it go before or after warm?"],
-        "praise": "Great. Many opposites sit on a scale with shades in between."
+        "say": "The first speech was verbose, but the second was brief and clear. What does verbose mean?",
+        "options": [{"text": "loud"}, {"text": "short"}, {"text": "well written"}, {"text": "too wordy"}],
+        "answer": 3,
+        "hints": [
+          "Which signal word joins the two halves? What does it tell you?",
+          "What is the second speech like? What would the opposite be?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Are these pairs synonyms or antonyms? Sort them.",
-        "bins": [{"text": "Synonyms (nearly the same)"}, {"text": "Antonyms (opposites)"}],
+        "say": "How are the two words in each pair related?",
+        "bins": [{"text": "Nearly the same"}, {"text": "Opposites"}, {"text": "Weaker and stronger"}],
         "items": [
-          {"text": "abundant and plentiful", "bin": 0},
           {"text": "conceal and hide", "bin": 0},
           {"text": "novice and beginner", "bin": 0},
-          {"text": "conceal and reveal", "bin": 1},
-          {"text": "ascend and descend", "bin": 1},
-          {"text": "lenient and strict", "bin": 1}
+          {"text": "lenient and strict", "bin": 1},
+          {"text": "scarce and plentiful", "bin": 1},
+          {"text": "chilly and frigid", "bin": 2},
+          {"text": "nibble and devour", "bin": 2}
         ],
-        "hints": ["Try a bridge sentence for each pair: does one mean nearly the same as the other, or the opposite?", "Conceal appears twice. Hide is a synonym. What does reveal mean?"],
-        "praise": "Nice sorting. You named each relationship."
+        "hints": [
+          "Could you swap one word for the other and keep the meaning?",
+          "If not, do they pull in opposite directions, or does one go further the same way?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Chilly is to frigid as tired is to what?",
-        "options": [{"text": "energetic"}, {"text": "sleepy"}, {"text": "exhausted"}],
+        "say": "Annoyed is to furious as damp is to what?",
+        "options": [{"text": "dry"}, {"text": "moist"}, {"text": "soaked"}, {"text": "rainy"}],
         "answer": 2,
-        "hints": ["Make a bridge sentence for chilly and frigid first. Are they opposites, or is one stronger?", "Frigid is a much stronger chilly. Which word is a much stronger tired?"],
-        "praise": "Yes. Degree: exhausted is a much stronger tired."
+        "hints": [
+          "What is your bridge sentence for the first pair?",
+          "Is the second word in that pair an opposite, or a much stronger word?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Gavel is to judge as paintbrush is to painter. What is the relationship?",
-        "options": [{"text": "synonyms"}, {"text": "a tool and the person who uses it"}, {"text": "a worker and what the worker makes"}],
-        "answer": 1,
-        "hints": ["Make a bridge sentence: what does a judge do with a gavel?", "A judge uses a gavel, and a painter uses a paintbrush. Is the gavel made by the judge or used by the judge?"],
-        "praise": "Right. Tool and user."
+        "say": "Which pair has the same bridge as \"sculptor is to statue\"?",
+        "options": [{"text": "poet is to poem"}, {"text": "painter is to brush"}, {"text": "statue is to museum"}, {"text": "teacher is to student"}],
+        "answer": 0,
+        "hints": [
+          "What does a sculptor do with a statue? Say it as a sentence.",
+          "Put each pair into that same sentence. Where does it still work?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Drizzle is to downpour as breeze is to gale. Use the analogy. What is a gale?",
-        "options": [{"text": "a light, gentle wind"}, {"text": "a very strong wind"}, {"text": "a heavy rain"}],
-        "answer": 1,
-        "hints": ["How are drizzle and downpour related? Which is stronger?", "A downpour is much stronger than a drizzle. A breeze is a light wind. So a gale is a much stronger what?"],
-        "praise": "Yes. You used a relationship to learn a new word."
+        "say": "Generous is to stingy as lethargic is to energetic. What does lethargic mean?",
+        "options": [{"text": "a little energetic"}, {"text": "full of energy"}, {"text": "giving a lot"}, {"text": "slow, with no energy"}],
+        "answer": 3,
+        "hints": [
+          "How are generous and stingy related?",
+          "So how must lethargic be related to energetic?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Ally is to adversary as ascend is to descend. An ally is a friend on your side. What is an adversary?",
-        "options": [{"text": "another friend"}, {"text": "an enemy or opponent"}, {"text": "a teacher"}],
+        "say": "A friend says, \"Page is to book as author is to novel.\" What is wrong?",
+        "options": [{"text": "Nothing. Both pairs are about books."}, {"text": "A page is part of a book, but an author isn't part of a novel."}, {"text": "A book and a novel aren't the same length."}, {"text": "Page and author are not synonyms."}],
         "answer": 1,
-        "hints": ["How are ascend and descend related?", "They are opposites, so ally and adversary are opposites too. What is the opposite of a friend on your side?"],
-        "praise": "Right. The analogy taught you adversary."
+        "hints": [
+          "What bridge sentence fits the first pair?",
+          "Try that sentence on the second pair. Is it true?"
+        ]
       },
-      {"type": "done", "say": "You used synonyms, antonyms and analogies to understand words better!", "offscreen": "On your next car ride, take turns making analogies. Before anyone answers, they say the bridge sentence."}
+      {
+        "type": "choose",
+        "say": "The word light has more than one opposite. In which sentence is its opposite \"heavy\"?",
+        "options": [{"text": "The box was light enough for a toddler."}, {"text": "We painted the room a light blue."}, {"text": "It was still light at eight o'clock."}, {"text": "Turn on the light, please."}],
+        "answer": 0,
+        "hints": [
+          "What is light telling you about in each sentence?",
+          "Put \"heavy\" in each one. Which sentence now says the opposite and still makes sense?"
+        ]
+      },
+      {"type": "done", "say": "You used synonyms, antonyms and analogies to understand words better.", "offscreen": "On your next car ride, take turns making analogies. Before anyone answers, they say the bridge sentence."}
     ]
   }
 }

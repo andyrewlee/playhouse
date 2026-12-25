@@ -84,77 +84,86 @@
       {"type": "show", "say": "Words can share a denotation, a dictionary meaning, and still carry different connotations, or feelings. Context can change the feeling too.", "show": {"text": "Polite and condescending: both mean having manners toward others. Polite feels positive. Condescending feels negative: acting as if you are better."}},
       {
         "type": "choose",
-        "say": "Mr. Patel was polite to the new neighbors. Mr. Patel was condescending to the new neighbors. What is different about the second sentence?",
-        "options": [{"text": "Mr. Patel was rude and shouted at them."}, {"text": "Mr. Patel had manners but acted as if he were better than them."}, {"text": "Mr. Patel was extra kind to them."}],
-        "answer": 1,
-        "hints": ["Both sentences say he had manners. What feeling does condescending add?", "Condescending means talking down to someone. Which choice says that?"],
-        "praise": "Yes. Same manners, very different feeling."
-      },
-      {
-        "type": "choose",
-        "say": "The class president settled an argument between two groups without upsetting either one. Which word praises the president best?",
-        "options": [{"text": "condescending"}, {"text": "diplomatic"}, {"text": "cocky"}],
-        "answer": 1,
-        "hints": ["You want a positive word. Which choices feel negative?", "Which word means handling people carefully so no one is upset?"],
-        "praise": "Right. Diplomatic is exactly the skill the president showed."
+        "say": "\"How clever of you to tie your own shoes,\" the clerk said to the teenager. Which word describes the clerk's tone?",
+        "options": [{"text": "polite"}, {"text": "respectful"}, {"text": "condescending"}, {"text": "diplomatic"}],
+        "answer": 2,
+        "hints": [
+          "Would a teenager feel praised by this?",
+          "Which word means the manners are only on the surface?"
+        ]
       },
       {
         "type": "order",
-        "say": "These words all mean having little weight. Put them in order from most positive to most negative.",
-        "items": [{"text": "slender"}, {"text": "thin"}, {"text": "skinny"}, {"text": "scrawny"}],
-        "hints": ["Which word would be a compliment? Which sounds like something is wrong?", "Thin is plain and neutral. Skinny is a little negative. Where do slender and scrawny go?"],
-        "praise": "Great. Same meaning, four different feelings."
+        "say": "These words share a basic meaning. Put them in order from most positive to most negative.",
+        "items": [
+          {"text": "self-assured"},
+          {"text": "bold"},
+          {"text": "cocky"},
+          {"text": "arrogant"}
+        ],
+        "hints": [
+          "Which one would you put in a letter praising someone?",
+          "Which is worse: a bit too pleased with yourself, or thinking everyone is beneath you?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Sort each word by its usual feeling.",
-        "bins": [{"text": "Positive"}, {"text": "Negative"}],
+        "say": "Is the word in brackets praise or criticism in its sentence?",
+        "bins": [{"text": "Praise"}, {"text": "Criticism"}],
         "items": [
-          {"text": "self-assured", "bin": 0},
-          {"text": "youthful", "bin": 0},
-          {"text": "candid", "bin": 0},
-          {"text": "unique", "bin": 0},
-          {"text": "arrogant", "bin": 1},
-          {"text": "childish", "bin": 1},
-          {"text": "tactless", "bin": 1},
-          {"text": "bizarre", "bin": 1}
+          {"text": "Her [aggressive] defense won the game.", "bin": 0},
+          {"text": "The [ambitious] garden fed forty families.", "bin": 0},
+          {"text": "An [aggressive] driver forced us off the road.", "bin": 1},
+          {"text": "The plan was too [ambitious] and fell apart.", "bin": 1},
+          {"text": "He gave a [diplomatic] answer and dodged the question.", "bin": 1},
+          {"text": "Her [diplomatic] words ended the fight.", "bin": 0}
         ],
-        "hints": ["Ask yourself: would I like to be called this?", "Each positive word has a negative partner with a similar meaning: self-assured and arrogant, youthful and childish. Which one in each pair is the compliment?"],
-        "praise": "Nice sorting. You heard the feeling inside each word."
+        "hints": [
+          "What happened in each sentence: something good or something bad?",
+          "Is the word itself enough to tell you?"
+        ]
       },
       {
         "type": "choose",
-        "say": "The team's aggressive defense forced five turnovers and won the game. Is aggressive positive or negative here?",
-        "options": [{"text": "positive: bold and forceful in a good way"}, {"text": "negative: threatening and dangerous"}],
-        "answer": 0,
-        "hints": ["Read the whole sentence. Is it praising the team or criticizing it?", "The defense forced turnovers and won. Is that good for the team?"],
-        "praise": "Yes. For a driver, aggressive would be negative. Context decides."
-      },
-      {
-        "type": "choose",
-        "say": "Writer A: A lively gathering of residents came to city hall and candidly shared their concerns. Writer B: A rowdy throng of residents descended on city hall and bluntly aired their complaints. Which writer approves of the residents?",
-        "options": [{"text": "Writer A"}, {"text": "Writer B"}, {"text": "Neither; the words mean exactly the same."}],
-        "answer": 0,
-        "hints": ["Compare the word pairs: lively gathering and rowdy throng. Which sounds friendlier?", "Candidly shared and concerns, or bluntly aired and complaints. Which writer chose the positive words?"],
-        "praise": "Right. The facts were the same; the word choices showed each writer's attitude."
-      },
-      {
-        "type": "choose",
-        "say": "A store wants you to buy its low-priced phone. Which word would the store's ad most likely use?",
-        "options": [{"text": "cheap"}, {"text": "affordable"}, {"text": "flimsy"}],
+        "say": "You want people to adopt a very thin dog, and you must be honest. Which sentence works best?",
+        "options": [{"text": "This scrawny mutt needs a home."}, {"text": "This slender, gentle dog needs a home and regular meals."}, {"text": "This plump, healthy dog needs a home."}, {"text": "This dog needs a home."}],
         "answer": 1,
-        "hints": ["The store wants you to feel good about the price. Which words sound like a bad buy?", "Cheap can suggest poor quality. Which word says low price in a positive way?"],
-        "praise": "Yes. Affordable makes a low price sound like a smart choice."
+        "hints": [
+          "Which sentences hide or change a fact?",
+          "Of the honest ones, which makes a reader want to help?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which word shows that the questioning was harsh and unfriendly? The officer ___ the witness for three hours.",
-        "options": [{"text": "asked"}, {"text": "questioned"}, {"text": "interrogated"}],
-        "answer": 2,
-        "hints": ["All three mean asked questions. Which one sounds the most intense?", "Which word makes you picture a bright light and a tough, unfriendly officer?"],
-        "praise": "Right. Interrogated carries the harshest connotation."
+        "say": "Writer A: The crowd poured into the street to celebrate. Writer B: The mob spilled into the street and made a racket. Which facts do both writers agree on?",
+        "options": [{"text": "The people were dangerous."}, {"text": "The people had a good reason to be there."}, {"text": "Neighbors were upset by the noise."}, {"text": "Many people went into the street and were noisy or joyful."}],
+        "answer": 3,
+        "hints": [
+          "What plain word is under both \"crowd\" and \"mob\"?",
+          "Which choices are one writer's opinion, or not said at all?"
+        ]
       },
-      {"type": "done", "say": "You heard the feelings inside words and saw how writers use them!", "offscreen": "Read an ad or a menu together. Your child finds one word chosen for its feeling and names the plain word underneath it."}
+      {
+        "type": "choose",
+        "say": "A review says: The restaurant is cramped, but the food is honest and filling. What does the writer think?",
+        "options": [{"text": "Likes the room and the food"}, {"text": "Dislikes the room and the food"}, {"text": "Dislikes the room, likes the food"}, {"text": "Likes the room, dislikes the food"}],
+        "answer": 2,
+        "hints": [
+          "What plain word is under \"cramped\"? Is it a kind way to say it?",
+          "Would \"honest and filling\" make you want to eat there?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Your cousin asks what you think of a story that drags. Which reply is honest and diplomatic?",
+        "options": [{"text": "The start is strong. The middle could move faster."}, {"text": "It's perfect. Don't change a word."}, {"text": "It's boring."}, {"text": "I haven't read it yet."}],
+        "answer": 0,
+        "hints": [
+          "Which replies tell the truth?",
+          "Of those, which one helps your cousin without hurting?"
+        ]
+      },
+      {"type": "done", "say": "You heard the feelings inside words and saw how writers use them.", "offscreen": "Read an ad or a menu together. Your child finds one word chosen for its feeling and names the plain word underneath it."}
     ]
   }
 }

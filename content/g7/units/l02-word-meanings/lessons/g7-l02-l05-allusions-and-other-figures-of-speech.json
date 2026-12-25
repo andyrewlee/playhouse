@@ -83,78 +83,89 @@
       {"type": "show", "say": "An allusion is a short reference to a story the writer expects you to know. Ask three questions.", "show": {"text": "1. What is the reference to: a myth, the Bible or a famous story? 2. What happens in that story? 3. What does it mean here?"}},
       {
         "type": "choose",
-        "say": "Our offense was unstoppable, but our slow defense was our Achilles' heel. What does Achilles' heel mean here?",
-        "options": [{"text": "a weak spot in something otherwise strong"}, {"text": "an injured foot"}, {"text": "the fastest player on a team"}],
-        "answer": 0,
-        "hints": ["Is this sentence about anyone's real foot? Read what the team was good at and what it wasn't.", "Achilles could be hurt only in his heel. The team was strong except for one part. Which choice says that?"],
-        "praise": "Yes. One weak spot in a strong team."
+        "say": "The castle had thick walls and a deep moat, but its unlocked kitchen door was its Achilles' heel. What does the allusion say about the door?",
+        "options": [{"text": "It was where a soldier hurt his foot."}, {"text": "It was the strongest part of the castle."}, {"text": "It was built by the Greeks."}, {"text": "It was the one weak spot in a strong place."}],
+        "answer": 3,
+        "hints": [
+          "In the myth, where could Achilles be hurt?",
+          "What was the rest of the castle like?"
+        ]
       },
       {
         "type": "choose",
-        "say": "When Mr. Lee asked one question about the budget, he opened Pandora's box; soon everyone was arguing about every expense. What does opened Pandora's box mean?",
-        "options": [{"text": "found a surprise gift"}, {"text": "solved a hard problem quickly"}, {"text": "started something that caused many problems no one expected"}],
-        "answer": 2,
-        "hints": ["What happened after Mr. Lee's question?", "In the myth, troubles flew out when the box was opened. Which choice matches the arguing?"],
-        "praise": "Right. One question let out a whole box of trouble."
-      },
-      {
-        "type": "choose",
-        "say": "The tiny school's chess club against the state champions was a real David and Goliath match. What does the allusion tell you?",
-        "options": [{"text": "Both teams are the same size and strength."}, {"text": "The chess club is small and weak against a much stronger opponent."}, {"text": "The champions are sure to lose."}],
+        "say": "Letting one student hand in homework late opened Pandora's box. What probably happened next?",
+        "options": [{"text": "The student finally did good work."}, {"text": "Lots of students wanted more time, and arguments began."}, {"text": "The teacher found a surprise in a box."}, {"text": "Nothing changed for anyone else."}],
         "answer": 1,
-        "hints": ["In the story, who was small and who was a giant?", "Match the tiny school to David and the champions to Goliath. Which choice describes that contest?"],
-        "praise": "Yes. And since David won, the allusion hints that an upset could happen."
+        "hints": [
+          "What came out when Pandora opened what she was told to leave shut?",
+          "Which choice has troubles nobody expected?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Where does each allusion come from? Sort them.",
-        "bins": [{"text": "Greek myth"}, {"text": "The Bible"}, {"text": "Literature or fables"}],
+        "say": "Where does each allusion come from?",
+        "bins": [{"text": "Greek myth"}, {"text": "The Bible"}, {"text": "A book or fable"}],
         "items": [
-          {"text": "a Trojan horse", "bin": 0},
-          {"text": "a Herculean task", "bin": 0},
           {"text": "the Midas touch", "bin": 0},
+          {"text": "a Trojan horse", "bin": 0},
           {"text": "a Good Samaritan", "bin": 1},
           {"text": "the writing on the wall", "bin": 1},
           {"text": "a Scrooge", "bin": 2},
-          {"text": "the boy who cried wolf", "bin": 2},
-          {"text": "Jekyll and Hyde", "bin": 2}
+          {"text": "sour grapes", "bin": 2}
         ],
-        "hints": ["Gods and heroes of ancient Greece belong in the myth bin. Which allusions name a Greek hero, king or the city of Troy?", "Scrooge is from a story by Charles Dickens, and the boy who cried wolf is a fable from Aesop. Where do they go?"],
-        "praise": "Great sorting. You know where each story comes from."
+        "hints": [
+          "Which ones make you think of a king, a hero or a war in ancient Greece?",
+          "Which ones come from Aesop or Charles Dickens?"
+        ]
       },
       {
         "type": "choose",
-        "say": "My uncle is a real Scrooge about the thermostat; he keeps the house at 60 degrees all winter. What does Scrooge mean here?",
-        "options": [{"text": "a stingy person who hates spending money"}, {"text": "a person who loves cold weather"}, {"text": "a person who tells scary stories"}],
+        "say": "The sign said \"Free puppy!\", but the puppy came with a contract to buy $900 of dog food. Which allusion fits best?",
+        "options": [{"text": "a Trojan horse"}, {"text": "a Good Samaritan"}, {"text": "the Midas touch"}, {"text": "a David and Goliath match"}],
         "answer": 0,
-        "hints": ["Why might someone keep the heat so low?", "Ebenezer Scrooge in A Christmas Carol hated to spend money. Which choice matches that?"],
-        "praise": "Right. A literary allusion to Dickens's famous miser."
+        "hints": [
+          "What did the offer look like? What was hidden in it?",
+          "In which story does something harmful hide inside a gift?"
+        ]
       },
       {
         "type": "choose",
-        "say": "The free prize email was a Trojan horse. When Dad clicked the link, a program slipped onto the computer and began stealing passwords. Why is the email called a Trojan horse?",
-        "options": [{"text": "It was about horses."}, {"text": "It looked like a gift but hid something harmful inside."}, {"text": "It came from a country far away."}],
-        "answer": 1,
-        "hints": ["In the myth, what was hidden inside the wooden horse?", "The horse looked like a gift but hid soldiers. What did the email look like, and what did it hide?"],
-        "praise": "Yes. Computer experts use the same allusion for harmful programs in disguise."
-      },
-      {
-        "type": "choose",
-        "say": "When sales dropped for six months in a row, the store owner saw the writing on the wall and started looking for a new job. What does the writing on the wall mean?",
-        "options": [{"text": "a sign painted on the store"}, {"text": "a list of jobs that are open"}, {"text": "a clear sign that failure is coming"}],
+        "say": "Which sentence uses its allusion wrongly?",
+        "options": [{"text": "She saw the writing on the wall and started looking for a new job."}, {"text": "Moving that piano up five floors was a Herculean job."}, {"text": "He got the part he wanted and thanked everyone. Sour grapes!"}, {"text": "A Good Samaritan pushed our car out of the snow."}],
         "answer": 2,
-        "hints": ["What did six months of falling sales tell the owner?", "In the story, words on a wall warned a king that his kingdom would fall. Which choice is a warning?"],
-        "praise": "Right. A biblical allusion for a clear warning sign."
+        "hints": [
+          "What does the fox in the fable say about the grapes, and why?",
+          "Which person in these sentences did NOT miss out on anything?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Name each figure of speech.",
+        "items": [
+          {"text": "The wind whispered secrets."},
+          {"text": "I've waited a million years."},
+          {"text": "Her desk is a museum."},
+          {"text": "He's as quiet as snow."},
+          {"text": "She has the Midas touch."}
+        ],
+        "spots": [{"text": "allusion"}, {"text": "hyperbole"}, {"text": "simile"}, {"text": "personification"}, {"text": "metaphor"}],
+        "answer": [3, 1, 4, 2, 0],
+        "hints": [
+          "Which one names a story? Which one uses \"as\"?",
+          "Which one can't be true because it is too big? Which one gives a thing a human action?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence uses an allusion?",
-        "options": [{"text": "After three fake alarms, Kai was the boy who cried wolf."}, {"text": "The thunder grumbled all night."}, {"text": "I've told you a million times."}, {"text": "He ran like a cheetah."}],
-        "answer": 0,
-        "hints": ["An allusion points to a particular story, person or event. Which sentence names one?", "The other sentences use personification, hyperbole and a simile. Which one refers to a fable?"],
-        "praise": "Yes. You told an allusion apart from its cousins."
+        "say": "A writer says, \"The mayor has the Midas touch, and like Midas, the mayor may soon be hungry.\" What is the writer hinting?",
+        "options": [{"text": "The mayor skips lunch to work."}, {"text": "The mayor's success could bring trouble too."}, {"text": "The mayor will be rich forever."}, {"text": "The mayor should open a restaurant."}],
+        "answer": 1,
+        "hints": [
+          "What happened when Midas sat down to eat?",
+          "Was his gift good, bad or both?"
+        ]
       },
-      {"type": "done", "say": "You interpreted allusions to myths, the Bible and famous stories!", "offscreen": "This week, listen for allusions in sports reports, movies or the news. When you hear one, your child names the story and explains what it means there."}
+      {"type": "done", "say": "You interpreted allusions to myths, the Bible and famous stories.", "offscreen": "This week, listen for allusions in sports reports, movies or the news. When you hear one, your child names the story and explains what it means there."}
     ]
   }
 }

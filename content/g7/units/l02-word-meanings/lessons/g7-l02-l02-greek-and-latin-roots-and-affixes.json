@@ -82,78 +82,87 @@
       {"type": "show", "say": "Greek and Latin parts give a strong first guess. Find the root, add the prefix and suffix, then test the meaning in the sentence.", "show": {"text": "bell = war. vert or vers = turn. ject = throw. path = feeling. ante- = before. anti- = against. -cracy = rule by."}},
       {
         "type": "choose",
-        "say": "Bell means war. The belligerent customer shouted at the cashier and threatened to throw a chair. What does belligerent mean?",
-        "options": [{"text": "hostile and eager to fight"}, {"text": "loud and cheerful"}, {"text": "confused and lost"}],
-        "answer": 0,
-        "hints": ["What does the root bell mean?", "Shouting and threatening to throw a chair. Which meaning has war or fighting in it?"],
-        "praise": "Yes. The root bell, war, is inside belligerent."
-      },
-      {
-        "type": "choose",
-        "say": "Rebel comes from re-, meaning again, and bell, meaning war. In history books, what does a rebel do?",
-        "options": [{"text": "rings a bell to call people together"}, {"text": "fights against the people in power"}, {"text": "writes the laws for a country"}],
+        "say": "Bell means war. The two bellicose kings turned down every offer to talk. What does bellicose mean?",
+        "options": [{"text": "rich and powerful"}, {"text": "eager to fight"}, {"text": "fond of music"}, {"text": "worn out by war"}],
         "answer": 1,
-        "hints": ["Is bell here the thing that rings, or the Latin root?", "Making war again against those in charge. Which choice is a kind of fighting?"],
-        "praise": "Right. A rebel rises up and fights against those in power."
+        "hints": [
+          "Which part of the word do you know?",
+          "What kind of king would refuse to talk?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Sort each word by its root: turn, throw or call.",
-        "bins": [{"text": "vert or vers (turn)"}, {"text": "ject (throw)"}, {"text": "voc or vok (call, voice)"}],
+        "say": "Which root does each word have?",
+        "bins": [{"text": "turn"}, {"text": "throw"}, {"text": "call"}, {"text": "speak"}],
         "items": [
-          {"text": "reverse", "bin": 0},
           {"text": "divert", "bin": 0},
-          {"text": "introvert", "bin": 0},
-          {"text": "reject", "bin": 1},
+          {"text": "versatile", "bin": 0},
           {"text": "projectile", "bin": 1},
           {"text": "interject", "bin": 1},
-          {"text": "provoke", "bin": 2},
-          {"text": "advocate", "bin": 2}
+          {"text": "advocate", "bin": 2},
+          {"text": "eloquent", "bin": 3}
         ],
-        "hints": ["Look for the root letters in each word: vert, vers, ject, voc or vok.", "Provoke has vok and advocate has voc. Which bin do they go in?"],
-        "praise": "Great sorting. You found the root inside each long word."
+        "hints": [
+          "Look in the middle of each word. Can you find vert, vers, ject, voc or loqu?",
+          "What does each word have to do with turning, throwing, calling or speaking?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Ante- means before and anti- means against. The antebellum mansion was built in 1850, eleven years before the Civil War began. What does antebellum mean?",
-        "options": [{"text": "against war"}, {"text": "before the war"}, {"text": "after the war"}],
-        "answer": 1,
-        "hints": ["Look closely at the prefix. Is it ante- or anti-?", "Ante- means before. The house was built in 1850, and the war began in 1861. Which choice fits?"],
-        "praise": "Yes. You told apart two prefixes that look like twins."
-      },
-      {
-        "type": "choose",
-        "say": "A- means without and path means feeling. The club's apathy was clear: only 12 of its 300 members came to vote. What does apathy mean?",
-        "options": [{"text": "great excitement"}, {"text": "lack of interest or caring"}, {"text": "deep sadness"}],
-        "answer": 1,
-        "hints": ["Without feeling. What did most members feel about the vote?", "Only 12 of 300 came. Did most members care?"],
-        "praise": "Right. The parts and the sentence agree."
-      },
-      {
-        "type": "choose",
-        "say": "Which word does NOT contain the Greek root path, meaning feeling?",
-        "options": [{"text": "sympathy"}, {"text": "empathy"}, {"text": "pathway"}],
-        "answer": 2,
-        "hints": ["Try the meaning feeling in each word. Where does it make sense?", "Sympathy and empathy are about sharing feelings. What is a pathway?"],
-        "praise": "Yes. Pathway just means a trail. Letters can look like a root without being one."
-      },
-      {
-        "type": "choose",
-        "say": "Dem means people and -cracy means rule by. What is a democracy?",
-        "options": [{"text": "a government ruled by the people"}, {"text": "a government ruled by one king"}, {"text": "a group of people who study history"}],
+        "say": "Ante- means before and anti- means against. Which sentence uses its word correctly?",
+        "options": [{"text": "They waited in the anteroom before the judge called them."}, {"text": "We waited in the antiroom before the judge called us."}, {"text": "The antebacterial soap killed the germs."}, {"text": "The snake bite was treated with antevenom."}],
         "answer": 0,
-        "hints": ["Start with the suffix. -cracy means rule by whom?", "Rule by plus people. Which choice puts them together?"],
-        "praise": "Right. You built the meaning from the suffix and the root."
+        "hints": [
+          "What is each thing for: does it come before something or fight something?",
+          "Look at the letter after the t in each word. Is it the one you need?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Pac means peace. Match each word with its sentence.",
+        "items": [
+          {"text": "pacify"},
+          {"text": "pacifist"},
+          {"text": "pacific"}
+        ],
+        "spots": [{"text": "A ___ refuses to fight."}, {"text": "It was a calm, ___ bay."}, {"text": "He tried to ___ the crying baby."}],
+        "answer": [2, 0, 1],
+        "hints": [
+          "Does each gap need an action, a person or a describing word?",
+          "What does each ending tell you: -ify, -ist, -ic?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Omni- means all and vor means eat. A bear eats berries, fish, roots and insects. Why is a bear called an omnivore?",
-        "options": [{"text": "It eats only meat."}, {"text": "It eats only plants."}, {"text": "It eats all kinds of food, plants and animals."}],
+        "say": "Three of these words come from the root path, meaning feeling. Which one only looks as if it does?",
+        "options": [{"text": "a sympathetic friend"}, {"text": "an apathetic voter"}, {"text": "a winding footpath"}, {"text": "an empathetic nurse"}],
         "answer": 2,
-        "hints": ["What does omni- mean?", "Berries and roots are plants; fish and insects are animals. Which choice includes both?"],
-        "praise": "Yes. Eats all: an omnivore."
+        "hints": [
+          "What does each word tell you about someone's feelings?",
+          "Try \"feeling\" inside each meaning. Where does it stop making sense?"
+        ]
       },
-      {"type": "done", "say": "You split long words into Greek and Latin parts and checked every meaning!", "offscreen": "Hunt for a word with anti- or ante- on a label or in a book. Your child splits it and explains what it means."}
+      {
+        "type": "choose",
+        "say": "Re- means back, vers means turn, -ible means can be, and ir- means not. What is an irreversible decision?",
+        "options": [{"text": "one that is made twice"}, {"text": "one that can't be undone"}, {"text": "one that turns out badly"}, {"text": "one that can be changed later"}],
+        "answer": 1,
+        "hints": [
+          "Start in the middle. What does reversible mean, as with a jacket?",
+          "What does the first part do to that meaning?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "De- means down and ject means throw. After the last goal, the dejected fans walked home in silence. Your parts say \"thrown down\". What does dejected mean here?",
+        "options": [{"text": "pushed to the ground"}, {"text": "thrown out of the stadium"}, {"text": "tired from cheering"}, {"text": "sad and discouraged"}],
+        "answer": 3,
+        "hints": [
+          "Did anyone get pushed in this sentence?",
+          "What is \"down\" about people who walk home in silence?"
+        ]
+      },
+      {"type": "done", "say": "You split long words into Greek and Latin parts and checked every meaning.", "offscreen": "Hunt for a word with anti- or ante- on a label or in a book. Your child splits it and explains what it means."}
     ]
   }
 }
