@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Read the text once to yourself. Put a small snack (three crackers, a few raisins) in a jar with a screw-on lid and close it firmly but not too tight. On a sheet of paper, trace your child's hand with fingers spread and write 'Octopuses are amazing!' on the palm. For day 2, draw eight quick topic pictures on scraps of paper: pizza, rain, dogs, bedtime, bath, the playground, broccoli, snow.
+Five minutes. Read the text once to yourself. Put a small snack (three crackers, a few raisins) in a plastic jar with a screw-on lid and close it firmly but not too tight. On a sheet of paper, trace your child's hand with fingers spread and write 'Octopuses are amazing!' on the palm. For day 2, draw eight quick topic pictures on scraps of paper: pizza, rain, dogs, bedtime, bath, the playground, broccoli, snow.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
@@ -53,7 +53,7 @@ Five minutes. Read the text once to yourself. Put a small snack (three crackers,
 
 **Do:** Say a mix of sentences. Thumbs up if it is a reason octopuses are amazing, thumbs down if it is not.
 
-> **Say:** "An octopus can squirt ink and zoom away. My shoes are red. An octopus can fit through a tiny hole. It is raining today. An octopus lives in the ocean."
+> **Say:** "An octopus can squirt ink and zoom away. Toast is crunchy. An octopus can fit through a tiny hole. Rain is wet. An octopus lives in the ocean."
 
 **Your child says or does:** Up, down, up, down... and on the last one, usually up. Ask, "Lots of fish live in the ocean too. Does living there make an octopus amazing?" This one is hard. It's true, but it doesn't show the point.
 

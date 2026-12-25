@@ -26,9 +26,9 @@ Five minutes. Read the text once to yourself. Put a glass in the fridge 10 minut
 
 ### Step 1. Puzzle: the puddle that vanished (2 min)
 
-**Do:** Tell this as a true mystery, with a puzzled face.
+**Do:** Tell this as a mystery, with a puzzled face.
 
-> **Say:** "After the big rain, there was a giant puddle by our door. At lunch it was gone. Nobody mopped it. Nobody drank it. Where did the water go?"
+> **Say:** "Pretend it rained all night, and there was a giant puddle by our door. By lunch it was gone. Nobody mopped it. Nobody drank it. Where did the water go?"
 
 **Your child says or does:** "It went in the ground!" or "A dog drank it!" Some does soak in: "Maybe some. Where did the rest go? Let's test it."
 

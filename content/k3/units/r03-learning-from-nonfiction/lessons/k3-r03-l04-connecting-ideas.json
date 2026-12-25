@@ -196,7 +196,10 @@
           {"picture": "seed", "bin": 2},
           {"picture": "egg", "bin": 3}
         ],
-        "hints": ["What happens next, after that?", "If it is cold out, what do you put on?"]
+        "hints": [
+          "If it got cold, so we needed something warm, what did we put on?",
+          "What comes out of an egg when it hatches?"
+        ]
       },
       {
         "type": "sort",
@@ -207,7 +210,10 @@
           {"picture": "snowflake", "bin": 1},
           {"picture": "caterpillar", "bin": 2}
         ],
-        "hints": ["What happens next, after that?", "If it is cold out, what do you put on?"]
+        "hints": [
+          "If the sun was hot, so we got hot too, which face shows that?",
+          "What does a caterpillar turn into?"
+        ]
       },
       {
         "type": "sort",
@@ -218,7 +224,10 @@
           {"picture": "ice", "bin": 1},
           {"picture": "bee", "bin": 2}
         ],
-        "hints": ["What happens next, after that?", "If it is cold out, what do you put on?"]
+        "hints": [
+          "If the ice got warm, so it melted, what did it become?",
+          "What happens when the drops in a cloud get heavy?"
+        ]
       },
       {
         "type": "say-aloud",

@@ -56,7 +56,7 @@ Five minutes. Read 'All About Penguins' to yourself once. Fill a pillowcase with
 
 **Do:** Read the last two paragraphs. Then say three 'facts' and slip in one that is not about penguins. Thumbs up if it goes under the umbrella, down if not.
 
-> **Say:** "Thumbs up or down? Penguins slide on their tummies. Our car needs gas. Penguin dads keep the egg on their feet."
+> **Say:** "Thumbs up or down? Penguins slide on their tummies. A car needs gas. Penguin dads keep the egg on their feet."
 
 **Your child says or does:** Up, down (with a giggle), up. If they give the car a thumbs up, ask, "Is the car a penguin fact? Would it get a raindrop?"
 
