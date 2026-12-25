@@ -37,7 +37,7 @@ About 10 minutes, or 5 with grid paper.
 
 ### Step 2. Fill: the table, row by row (7 min)
 
-**Do:** Give your child the empty grid. The square in the 3 row and the 5 column holds 3 + 5 = 8. That is a lot of squares, so share the writing: they fill one row, then you write the next while they call out the sums.
+**Do:** Give your child the empty grid. The square in the 3 row and the 5 column holds 3 + 5 = 8. That is a lot of squares, so share the writing: they fill one row, then you write the next while they call out the sums. If small writing wears them out, fill three rows and go on with the finished table on the printed page.
 
 **Say:** "Did you have to add every one, or did you find a shortcut?"
 

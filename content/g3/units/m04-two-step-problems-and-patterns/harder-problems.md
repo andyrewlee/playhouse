@@ -8,11 +8,13 @@ These three problems are for a child who finds this unit easy and likes to think
 
 ## The problems
 
-**1. Three in a row** (after lesson 7)
+**1. Four in a row** (after lesson 7)
 
-Add three numbers in a row, such as 4 + 5 + 6. Do it a few times. Is the total always in the 3s? Why?
+On the practice page you found that three numbers in a row, such as 4 + 5 + 6, always make a total in the 3s.
 
-Now try four numbers in a row. Is the total ever in the 4s?
+Now add four numbers in a row, such as 4 + 5 + 6 + 7. Do it a few times. Is the total ever in the 4s? Why?
+
+What about five numbers in a row, and the 5s?
 
 **2. Crayons in boxes** (after lesson 3)
 
@@ -28,17 +30,17 @@ Add the two numbers across one slant: 12 + 20. Add the two across the other slan
 
 ## Hints and answers
 
-### 1. Three in a row
+### 1. Four in a row
 
-- **Hint 1:** Work out 4 + 5 + 6, 7 + 8 + 9 and 10 + 11 + 12. Divide each total by 3. What do you get?
-- **Hint 2:** Make towers of 4, 5 and 6 blocks. Can you move one block to make them all the same?
-- **Hint 3:** Make towers of 4, 5, 6 and 7. Move blocks to make them as even as you can. What's left?
+- **Hint 1:** Make towers of 4, 5 and 6 blocks. How did you make them all the same?
+- **Hint 2:** Make towers of 4, 5, 6 and 7. Move blocks to make them as even as you can. What's left?
+- **Hint 3:** Now add a tower of 8. Which two towers can help each other? Which other two?
 
-**Answer:** The total of three in a row is always in the 3s. Take 1 from the biggest number and give it to the smallest. Now all three are the same as the middle one. 4 + 5 + 6 is 5 + 5 + 5. This works for any three in a row.
+**Answer:** Four in a row is never in the 4s. With 4, 5, 6 and 7, move 1 from the 6 to the 4, so the towers are 5, 5, 5 and 7. That is four 5s and 2 extra. There are always 2 extra, and 2 can't be shared by 4 towers.
 
-Four in a row is never in the 4s. With 4, 5, 6 and 7, move 1 from the 6 to the 4, so the towers are 5, 5, 5 and 7. That is four 5s and 2 extra. There are always 2 extra, and 2 can't be shared by 4 towers.
+Five in a row is always in the 5s. With 4, 5, 6, 7 and 8, the 8 gives 2 to the 4, and the 7 gives 1 to the 5. Now all five towers are 6, the middle number. That works for any five in a row.
 
-**What good thinking sounds like:** "I can move one block and then they're all the same." Three examples that work are not a reason yet. The blocks are the reason.
+**What good thinking sounds like:** "With five, they can all help each other. With four, there are always 2 left." Three examples that work are not a reason yet. The blocks are the reason.
 
 ### 2. Crayons in boxes
 

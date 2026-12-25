@@ -13,6 +13,7 @@ Grade 3 asks children to find patterns in the multiplication table and explain t
 About 10 minutes, or 5 with grid paper.
 
 - On grid paper, or with a ruler, draw a grid 11 squares across and 11 down. Leave the top left square empty, and write 1 to 10 along the top row and down the left column.
+- Still have the full chart from unit 3? Use that instead of drawing a new one. In Steps 2 to 5 your child then finds each pattern in it and colors it, with no filling in.
 - On an index card, write this 9s list with one mistake in it: 9, 18, 27, 36, 45, 54, 64, 72, 81, 90.
 - Find one or two empty egg cartons that hold 12 (2 rows of 6). If you only have one, your child can draw the second.
 - Put out 40 dried beans, colored pencils, paper and a pencil. For the game, find a die.
@@ -33,7 +34,7 @@ About 10 minutes, or 5 with grid paper.
 
 **Say:** "I wrote the 9s for you last night, and I'm sure every one is right. Do you agree?"
 
-**Your child:** Many don't know 9 × 7 yet, so they say "Yes" or shrug. Ask "Do you notice anything about the digits as you go along?" Some spot that 64 breaks the pattern. Either way, say "Keep this card. By the end of today you'll be able to prove it."
+**Your child:** Many don't have 9 × 7 by heart yet, so they say "Yes" or shrug. Ask "Do you notice anything about the digits as you go along?" Some spot that 64 breaks the pattern. Either way, say "Keep this card. By the end of today you'll be able to prove it."
 
 ### Step 2. Turn: spin the egg carton (6 min)
 

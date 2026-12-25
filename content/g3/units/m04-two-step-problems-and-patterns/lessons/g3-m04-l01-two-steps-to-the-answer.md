@@ -73,7 +73,7 @@ About 5 minutes.
 
 ## Day 2: Practice
 
-Read each story aloud if that helps. Your child draws a bar model, writes both steps and an answer sentence.
+Read each story aloud if that helps. Your child draws a bar model, writes both steps and an answer sentence. If the first two are right and easy, they draw only where they aren't sure. Problems 5 and 8 catch most children, so ask for a drawing there.
 
 1. Kofi has 27 marbles. He finds 12 more under the couch, then wins 10 more at recess. How many marbles does Kofi have now?
 2. A city bus has 50 seats. 18 people get on at the first stop and 15 at the next stop. How many seats are still empty?
@@ -139,7 +139,7 @@ Each player writes "100 cents" at the top of their paper. Shuffle the price card
 
 ### Reading Log Countdown (5 min a day for a week)
 
-**You need:** a chapter book your child is reading, a sticky note
+**You need:** a chapter book your child is reading, or one you read to them, and a sticky note
 
 Your child writes the book's last page number on a sticky note inside the cover. Every two days, they add the pages read on those days and work out the pages left: "12 and 15 is 27, and 140 - 27 = 113 to go." At the end of the week, they predict the day they'll finish.
 
