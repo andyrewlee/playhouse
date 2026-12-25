@@ -144,7 +144,7 @@
       },
       {
         "type": "choose",
-        "say": "A tent's front is a triangle with sloping sides of 13 feet each and a floor 10 feet wide. How tall is it in the middle?",
+        "say": "This is the front of a tent, with the pole in the middle left out. How tall is the tent in the middle?",
         "options": [
           {"text": "13 feet"},
           {"text": "about 8.3 feet"},
@@ -152,6 +152,7 @@
           {"text": "12 feet"}
         ],
         "answer": 3,
+        "look": {"model": {"kind": "triangle", "sides": ["10 ft", "13 ft", "13 ft"]}},
         "hints": [
           "Draw the pole. Which two right triangles does it make?",
           "How long is the floor of just one of them?"
