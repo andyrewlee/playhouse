@@ -196,8 +196,7 @@
           },
           {
             "say": "\"Come and play!\" said Meg. \"We can play tag.\"",
-            "text": "\"Come and play!\" said Meg. \"We can play tag.\"",
-            "picture": "tag"
+            "text": "\"Come and play!\" said Meg. \"We can play tag.\""
           },
           {
             "say": "Dot, Nat and Big Pig ran to play. Can Dot get the fox?",
@@ -218,7 +217,7 @@
           {"picture": "log", "text": "The fox sat on a log."},
           {"picture": "box", "text": "The hen hid in a box."},
           {"picture": "sad", "text": "The fox was sad."},
-          {"picture": "tag", "text": "We can play tag."}
+          {"picture": "run", "text": "We can play tag."}
         ],
         "hints": [
           "What happened at the very start?",
