@@ -42,7 +42,7 @@ Week numbers in this guide are the plan's pace, not dates. If a week slips, the 
 
 ## Movement game and feelings
 
-**Movement game: Red Light, Green Light where your child holds the cards.** In Units 3 and 4 you held the cards. Now they are the boss: they hold a big red card and a big green card, and you move on green and freeze on red. Each lesson gives it a theme (march like a parade, crawl like a baby, giant steps). Wobble on red sometimes so they can catch you. This is the warm-up of every session and the 1-minute movement break when a session runs past 10 minutes. Make it a little harder only after they run it well about 4 times in 5: first they move too and have to freeze on their own red card, then they switch the cards faster. Games that practice stopping on a signal, played often and made a bit harder over time, build self-regulation.
+**Movement game: Red Light, Green Light where your child holds the cards.** In Units 3 and 4 you held the cards. Now they are the boss: they hold a big red card and a big green card, and you move on green and freeze on red. Each lesson gives it a theme (march like a parade, crawl like a baby, giant steps). Wobble on red sometimes so they can catch you. Tired knees? Do your part from a chair with big arms, or let Teddy march, crawl and hop for you: your child is the boss either way. This is the warm-up of every session and the 1-minute movement break when a session runs past 10 minutes. Make it a little harder only after they run it well about 4 times in 5: first they move too and have to freeze on their own red card, then they switch the cards faster. Games that practice stopping on a signal, played often and made a bit harder over time, build self-regulation.
 
 **Feelings focus: all four feelings.** Happy, sad, mad and scared all come back this month. Every warm-up ends with a 10-second check-in: lay out 4 feeling faces and ask, "How do you feel right now?" Every answer is fine. If your child picks sad or mad, offer a turtle breath or "tell me about it." Practice the turtle once a day while they are calm (notice the feeling, stop, tuck in and take 3 breaths, come out and think), and keep flower-and-candle breathing too. Each book of the week has one "How does she feel?" pause. Knowing feelings at 3 to 4 predicts getting along with others in kindergarten.
 
@@ -50,7 +50,7 @@ Week numbers in this guide are the plan's pace, not dates. If a week slips, the 
 
 ## Number Road this month
 
-Play Number Road (`number-road`: the straight 1 to 10 board, two pawns and the 1-2 spinner) once or twice a week as a math review session. This month's board is a growing road: tape a baby picture at 1 and a big-kid picture at 10. Your child spins, says the number they will land on (the "harder road" from k1-u06-m2), then moves and says each number they land on. A few short sessions of a straight number board game improved counting, number reading and comparing, and it only worked when the numbers ran in a straight line.
+Play Number Road (`number-road`: the straight 1 to 10 board, two pawns and the 1-2 spinner) once or twice a week as a math review session. This month's board is a growing road: tape a baby picture at 1 and a big-kid picture at 10 (drawings are fine). Your child spins, says the number they will land on (the "harder road" from k1-u06-m2), then moves and says each number they land on. A few short sessions of a straight number board game improved counting, number reading and comparing, and it only worked when the numbers ran in a straight line.
 
 ## Book of the week
 
@@ -59,7 +59,7 @@ Read the book of the week at least 3 times, and make at least 3 of those talking
 | Week | Book | Target words | Pre-K 3 prompt card |
 |---|---|---|---|
 | 29 | **Leo the Late Bloomer** by Robert Kraus | **bloom**: to grow and get ready, like a flower opening. **late**: after the usual time. **watch**: to keep looking at something. | Completion: "Then one day, in his own good time, Leo..." *bloomed!* Open-ended: "What is happening on this page?" "What do you think Leo will do next?" Who/what/where: "Who is watching Leo?" "Where is Leo now?" Feelings: "Leo can't draw yet. How does Leo feel? Point to a face." |
-| 30 | **Is Your Mama a Llama?** by Deborah Guarino | **llama**: a furry animal with a long neck. **guess**: to say what you think when you're not sure. | Completion: "Is your mama a..." *llama?* Open-ended: "What do you see on this page?" "Who do you think his mama is?" Who/what/where: "Who is the little llama asking?" "Where does this animal live?" Feelings: "The little llama finds his mama. How does he feel?" |
+| 30 | **Is Your Mama a Llama?** by Deborah Guarino | **llama**: a furry animal with a long neck. **guess**: to say what you think when you're not sure. | Completion: "Is your mama a..." *llama?* Open-ended: "What do you see on this page?" "Who do you think his mama is?" Who/what/where: "Who is the little llama asking?" "Where does this animal live?" Feelings: "The little llama finds his mama. How does he feel?" (If a book about finding mama is a hard one for your child, read any rhyming book they love.) |
 | 31 | **Peter's Chair** by Ezra Jack Keats | **cradle**: a little rocking bed for a baby. **fit**: to be the right size to go in. **paint**: to color with a brush. | Completion: "Peter tried to sit in his chair, but he was too..." *big!* Open-ended: "What is Peter doing here?" "What do you think he will do with his chair?" Who/what/where: "Who is the new baby?" "Where did Peter take his chair?" Feelings: "His old cradle is painted pink. How does Peter feel?" |
 | 32 | **Titch** by Pat Hutchins | **tiny**: very, very little. **pinwheel**: a toy that spins in the wind. **grew**: got bigger. | Completion: "Pete had a great big bike. Mary had a big bike. And Titch had a little..." *tricycle!* Open-ended: "What is happening here?" "What do you think the seed will do?" Who/what/where: "Who is the littlest?" "What did Titch hold?" Feelings: "Titch has the littlest toy. How does Titch feel?" |
 
@@ -87,7 +87,7 @@ Most of this you already have. All the cards are on this unit's page, under the 
 - Pattern strips.
 - More-fewer cards, big-little cards, long-short strips and heavy-light cards.
 - For every warm-up: a big red card, a big green card and 4 feeling faces (happy, sad, mad, scared).
-- From home: a pot or toy drum, a gift bag, a stuffed animal, a shoebox or basket, a baby photo and a recent photo, something your child wore as a baby, a tray of salt or sand, short crayons, big paper, and a stapler or yarn for the book.
+- From home: a pot or toy drum, a gift bag, a stuffed animal, a shoebox or basket, a baby photo and a recent photo (no baby photo is fine), something your child wore as a baby or has outgrown, a tray of salt or sand, short crayons, big paper, and a stapler or yarn for the book.
 - The lesson pages: each lesson has one to print, at the end of its own page here.
 
 ## By the end of Pre-K 3, your child can usually...

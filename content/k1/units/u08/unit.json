@@ -22,7 +22,7 @@
     {
       "id": "k1-u08-check-k1-u08-l1",
       "prompt": "You need: letter cards for your child's name ({{name_letters}}) and M, S, A, T, P, I, each letter once, shuffled. One try: the whole pile, about 6 to 10 cards, each named once. Game: Letter parade. 1. March one card at a time across the table. Say: \"Here comes the parade! Who's this?\" (M!) 2. Say the name, sound and keyword back: \"M, /mmm/, moon!\" Only the name counts. 3. A card your child doesn't know goes to a \"say hello later\" pile, with no fuss. 4. Say: \"You named so many letters! Look at this pile!\"",
-      "lookFor": "On their own: names at least 6 letters, including the first letter of your child's name and at least 4 of M, S, A, T, P, I. A little help: reaches 6 after you give the keyword for one or two.",
+      "lookFor": "On their own: names at least 6 letters, including the first letter of your child's name and at least 4 of M, S, A, T, P, I. A little help: reaches 6 after you give the keyword for one or two, or doesn't say the names but finds 6 when you call them.",
       "ifNotYet": "Not yet looks like: fewer than 6, even with keywords. Write which letters your child knew: that is their starting list for Pre-K 4. Secure: letter hunts everywhere. Not yet twice: parade only their name letters plus 2 others, and add one a week.",
       "milestone": "Names the letters your child has learned when they are mixed up.",
       "skills": ["abc-letter-names-upper"],
@@ -32,7 +32,7 @@
     {
       "id": "k1-u08-check-k1-u08-m1",
       "prompt": "You need: 10 apple counters (or blocks); a plate; number cards 1 to 5; dot cards 1 to 5. One try: 1 count of 5, 1 \"give me 3\", and all 5 number cards matched to dots. Game: The number shop. Your child is the shopkeeper. 1. Put 5 apples in a row. Say: \"Shopkeeper, how many apples do you have? Count them.\" (1, 2, 3, 4, 5.) Say: \"So how many apples?\" (Five!) 2. Put out all 10 apples and the plate. Say: \"I'd like 3 apples, please.\" (Your child puts 3 on the plate and stops.) Then, for your notes only: \"Now 4, please.\" 3. Lay out the dot cards and shuffle the number cards. Say: \"Put each price tag with the right number of dots.\" 4. Say: \"You counted 5, gave me exactly 3 and matched every number. Thank you, shopkeeper!\"",
-      "lookFor": "On their own: all three: says \"five\" without recounting, gives exactly 3, and matches 5 of 5 numerals. Giving 4 is still coming at this age: just note it. A little help: all three after one light hint on one part.",
+      "lookFor": "On their own: all three: says \"five\" (or holds up five fingers) without recounting, gives exactly 3, and matches 5 of 5 numerals. Giving 4 is still coming at this age: just note it. A little help: all three after one light hint on one part.",
       "ifNotYet": "Not yet looks like: one part fell apart even with a hint. Write which one. Secure: play shop with real snacks. Not yet twice: replay the part that wasn't there: Count the Animals and How Many? (counting), Give Me 3 (giving), Numerals 4 and 5 (matching).",
       "milestone": "Counts sets to 5, gives sets on request and matches numerals 1 to 5.",
       "skills": ["cc-how-many", "cc-count-out", "cc-numeral-recognize"],
@@ -52,7 +52,7 @@
     {
       "id": "k1-u08-check-k1-u08-m2",
       "prompt": "You need: the house outline mat and its shape pieces (to print). One try: 1 picture on the mat. Game: Build it. 1. Put the pieces beside the mat. Say: \"Can you build the house? Find the piece that fits each shape.\" Turning a piece to fit is great. 2. Say: \"What shapes did you use?\" (A square and a triangle roof!) 3. Say: \"You turned the triangle until it fit the roof!\"",
-      "lookFor": "On their own: fills the outline with the right pieces (a hint like \"try turning it\" counts as on their own here) and names one shape they used. A little help: fills it after you hand them the right piece to place.",
+      "lookFor": "On their own: fills the outline with the right pieces (a hint like \"try turning it\" counts as on their own here) and names one shape they used. A little help: fills it after you hand them the right piece to place, or fills it and points to the shape you name.",
       "ifNotYet": "Not yet looks like: pieces near the outline but not on it, even with the right piece in hand. Secure: free-build with blocks and shape pieces. Not yet twice: start with the snowman (three circles, then the hat). Spatial play is worth doing for its own sake.",
       "milestone": "Puts shapes together to make a picture.",
       "skills": ["geo-compose-shapes"],
@@ -62,7 +62,7 @@
     {
       "id": "k1-u08-check-k1-u08-l3",
       "prompt": "You need: My Book About Me, the book your child has been making (their drawings with their own words written under them). One try: 1 reading of at least 3 pages. Game: Author's reading. Your child reads the book to you or to Teddy. 1. Say: \"You're the author! Will you read your book to me?\" 2. Say: \"Show me where the words are. Can you read them with your finger?\" (Your child points to the words and slides along them.) 3. Say: \"You read your own book, and your finger went along the words!\"",
-      "lookFor": "On their own: points to the words (not the picture) on most pages, moves their finger along them left to right on at least one page, and tells something about each page. Their words don't need to match the print: pretend reading is exactly right at 3 and 4. A little help: points and tells after you put your finger under the words for theirs to \"ride\" on.",
+      "lookFor": "On their own: points to the words (not the picture) on most pages, moves their finger along them left to right on at least one page, and tells or acts out something about each page. Their words don't need to match the print: pretend reading is exactly right at 3 and 4. A little help: points and tells after you put your finger under the words for theirs to \"ride\" on.",
       "ifNotYet": "Not yet looks like: points to the pictures, or tells the pages without pointing. Secure: your child shows it to family in week 36. Not yet twice: read each page to them first, finger under the words.",
       "milestone": "Makes a book with drawings and dictated words and 'reads' it back, pointing to the print.",
       "skills": ["wr-dictate", "wr-informative", "ph-emergent-reading", "print-directionality"],
@@ -82,7 +82,7 @@
     {
       "id": "k1-u08-check-k1-u08-l4",
       "prompt": "You need: paper; a fat crayon; your child's name card. One try: 1 \"sign your work\" on a drawing, then the letters on the name card. No copying from the card, and no fixing their marks. Game: Sign your work. Your child signs a drawing like an artist. 1. Keep the name card out of sight. Say: \"Artists sign their pictures. Can you put your name on yours, your way?\" Any marks are right. 2. Say: \"Tell me what it says.\" ({{child_name}}!) 3. Now show the name card. Say: \"Let's say the letters in your name.\" (Your child points and names them.) 4. Say: \"You signed your picture, and you know the letters in your name!\"",
-      "lookFor": "On their own: makes marks and says they are their name, and names most of the letters on their name card. Any marks count: writing the name correctly comes in Pre-K 4. A little help: makes marks after you say \"Any lines or circles you like\", or names most letters after you start the first one.",
+      "lookFor": "On their own: makes marks and says they are their name, and names most of the letters on their name card. Any marks count: writing the name correctly comes in Pre-K 4. A little help: makes marks after you say \"Any lines or circles you like\", or names most letters after you start the first one, or points to each letter as you name it.",
       "ifNotYet": "Not yet looks like: doesn't want to make marks for their name, or names few letters on their card even with a start. Note which letters they knew. Secure: let them sign every drawing. Keep this page in their folder. Not yet twice: sign drawings yourself and talk about it, and name their letters whenever you see them.",
       "milestone": "Makes their own marks to stand for their name, then names the letters on their name card.",
       "skills": ["wr-own-name", "abc-letter-names-upper"],
@@ -92,7 +92,7 @@
     {
       "id": "k1-u08-check-k1-u08-m4",
       "prompt": "You need: 4 pairs: two groups of blocks, 2 and 6 (or the picture cards with 2 and 6); a big and a little spoon or shoe; two strips or ribbons, one much longer; a full can and a sock. One try: 1 question for each pair, in mixed order. Game: Compare challenge. 1. Show the groups. Say: \"Which has more?\" (The 6.) 2. Show the spoons. Say: \"Which is bigger?\" 3. Show the strips. Say: \"Which is longer?\" Let your child line them up. 4. Hand over the can and the sock. Say: \"Which is heavier?\" (The can.) 5. After each one, say: \"How do you know?\" 6. Say: \"You lined them up and held them. You compared them all!\"",
-      "lookFor": "On their own: 4 of 4 right, and your child uses at least two compare words themselves (\"This one's longer\"). A little help: 3 or 4 right after a reminder to line them up or hold them.",
+      "lookFor": "On their own: 4 of 4 right, and your child uses at least two compare words themselves (\"This one's longer\"). A little help: 3 or 4 right after a reminder to line them up or hold them, or all 4 right by pointing, without the words.",
       "ifNotYet": "Not yet looks like: 2 or fewer right, even with the reminder. Secure: compare things all day. Not yet twice: one kind of compare a day, with huge differences.",
       "milestone": "Compares groups and objects using more, fewer, bigger, longer and heavier.",
       "skills": ["cc-compare-groups", "md-compare-direct"],

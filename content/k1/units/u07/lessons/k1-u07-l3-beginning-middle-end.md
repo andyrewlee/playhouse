@@ -66,7 +66,7 @@ Sit beside your child. The app shows story pictures and asks short questions. Ke
 
 **Act it out.** Your child is the hen. The other animals are a surprise behind your back.
 
-- **Each turn:** your child picks the hen's job: plant, cut or bake. Then you bring out one animal they can't see yet. **"Who will help me plant the wheat?"** they ask. The animal shouts **"Not I!"** They say **"Then I'll do it myself!"** and act it: pat the dirt, chop chop, open a pretend oven.
+- **Each turn:** your child picks the hen's job: plant, cut or bake. Then you bring out one animal they can't see yet. **"Who will help me plant the wheat?"** they ask (or you ask for the hen, and they do the work). The animal shouts **"Not I!"** They say **"Then I'll do it myself!"** and act it: pat the dirt, chop chop, open a pretend oven.
 - **Swap once:** you are the hen and your child makes the animals shout. Then borrow the dog for one turn and make it say "I'll help!" They will tell you that's not what the dog said.
 - **The end:** when all three jobs are done, the hen eats the bread. Then Teddy wakes up again: **"What happened? I missed it!"** Your child tells Teddy one thing, or acts it with the toys.
 

@@ -32,7 +32,7 @@
     {
       "id": "k1-u04-check-k1-u04-m1",
       "prompt": "You need: shape cards: 2 circles, 2 squares, 2 triangles (usual positions, mixed sizes and colors), 2 rectangles, plus one turned triangle and one not-triangle for play; 3 plates or sheets of paper with a circle, a square and a triangle drawn on them. One try: 6 cards into 3 shape houses, then \"Show me the rectangle\" with 2 cards. Game: Shape houses. The 3 plates are the houses. 1. Say: \"Every shape wants to go home. Where does this one live?\" Let your child sort without correcting. 2. Say: \"Let's check each house.\" Strays your child moves themselves count. 3. Show a rectangle and a square. Say: \"One of these is a rectangle. Show me the rectangle.\" 4. Say: \"You put every triangle in the triangle house!\"",
-      "lookFor": "On their own: at least 5 of 6 in the right house, and your child points to the rectangle. Saying \"rectangle\" is not needed yet: knowing the word is the Pre-K 3 goal. A little help: 5 of 6 after you ask \"How many corners?\" about one card.",
+      "lookFor": "On their own: at least 5 of 6 in the right house. Note whether your child points to the rectangle too: that part is still new and doesn't change the result. A little help: 5 of 6 after you ask \"How many corners?\" about one card.",
       "ifNotYet": "Not yet looks like: sorts by color or size, or into one pile. A color sort is still a real sort: note it. Secure: sort snacks by shape. Not yet twice: sort 2 shapes only (circles and squares), same color.",
       "milestone": "Sorts circles, squares and triangles into groups and meets the rectangle.",
       "skills": ["geo-shapes-2d-name", "md-sort-classify"],
@@ -62,7 +62,7 @@
     {
       "id": "k1-u04-check-k1-u04-l3",
       "prompt": "You need: sequence cards your child has played with (making a sandwich, bath time). One try: 1 set of 3 cards. Game: Fix the mixed-up story. 1. Lay the set out in the wrong order. Say: \"Oh no, the story got mixed up! What happens first?\" 2. Say: \"What happens next? And last?\" Your child puts them in a row, left to right. 3. Say: \"Tell me the story.\" (First the bread, then the cheese, then eat it!) 4. Say: \"You put it in order and told me what happened.\"",
-      "lookFor": "On their own: all 3 in order (fixes your child makes themselves count) and they say something about at least one card. A little help: in order after you ask \"What do we do first when we make a sandwich?\"",
+      "lookFor": "On their own: all 3 in order (fixes your child makes themselves count) and they say or act out something about at least one card. A little help: in order after you ask \"What do we do first when we make a sandwich?\"",
       "ifNotYet": "Not yet looks like: any order, or only names the pictures. Secure: talk through your day (\"First we ate, next we walked\"). Not yet twice: use only first and last, and act the steps out for real.",
       "milestone": "Puts 3 picture cards from a familiar story in order and tells what happened.",
       "skills": ["rc-retell"],

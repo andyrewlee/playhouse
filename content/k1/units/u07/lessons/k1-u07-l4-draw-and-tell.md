@@ -24,7 +24,7 @@ Telling an adult what to write about a drawing is the expected Pre-K 3 step on t
 ## Before you start
 
 - Write "By {{child_name}}" at the top of the printable before they start.
-- Decide now to write every word your child says, in their order, even the silly ones.
+- Decide now to write every word your child says, in their order, even the silly ones. Write in whatever language they say it.
 
 ## Teach it
 
@@ -72,7 +72,7 @@ Sit beside your child. The app shows a picture and some words, and asks which is
 
 - **Your child's turn:** they draw on the printable, anything from the garden or the plant. **"Tell me about your picture. What should I write?"** *That's a big flower and a bee. The bee is eating.* Write it **exactly**, saying each word, then read it back, pointing.
 - **Your turn:** you draw something quick on big paper, like a worm or a sun. Now your child is the boss of the words: **"What should I write under my picture?"** Write what they say, even "That's a silly worm."
-- **The end:** your child chooses who gets each picture (Grandma by video, Dad, the fridge) and delivers them. **"Ding-dong, mail!"** The person who gets it reads it out loud, finger under the words.
+- **The end:** your child chooses who gets each picture (someone at home, a friend by video, the fridge) and delivers them. **"Ding-dong, mail!"** The person who gets it reads it out loud, finger under the words.
 
 *Your child may say only one word, like "bee."* Write "Bee." One word is a real message. Ask one more question if they're keen: **"What is the bee doing?"**
 
@@ -90,7 +90,7 @@ End on what your child did: **"You drew a bee and told me what it was doing. Bye
 
 **Goal for you:** help your child tell at least one idea about their drawing, in their own words.
 
-**Ask:** "Tell me about your picture." "What is happening here?" "What do you think Grandma will say when she reads it?"
+**Ask:** "Tell me about your picture." "What is happening here?" "Who will read it? What do you think they'll say?"
 
 **Then:** follow your child's lead on what to draw and say, and fade your help by asking fewer questions each time.
 
@@ -99,13 +99,13 @@ End on what your child did: **"You drew a bee and told me what it was doing. Bye
 - **Warm-up:** Show a book page and ask "Where is the picture? Where are the words?" If your child points to both, start drawing; if not, play "find the words" on two more pages first.
 - **Ask, don't tell:** "What should we write about your bee?" "How do you know those are words and not a picture?" "Why do we write words down?" Spot the mistake: Teddy points at the flower and says "These are the words!" "Is Teddy right?"
 - **If your child is stuck:** "Find the little black marks. Are they in the picture or under it?" Then: "Tell me one thing about your drawing, and I'll write it." Show them, then let them do the next one themselves.
-- **When they get it right:** "How do you know I read your words right this time? Show me where they are." Then take it somewhere new: "Where are the words on this card from Grandma?"
+- **When they get it right:** "How do you know I read your words right this time? Show me where they are." Then take it somewhere new: "Where are the words on this birthday card?"
 - **Come back to it:** Two days later, read your child's garden mail back to them and ask "What does this say?" A week later, make one more page.
 
 ## Scaffold
 
 1. If your child won't draw, they trace around a real leaf with their finger, then tell about it.
-2. If your child won't talk, give a starter: "This is a..." Write whatever they finish it with. One word counts.
+2. If your child won't talk, give a starter: "This is a..." Write whatever they finish it with. One word counts. Still quiet? Offer two, "Flower or bug?", and write the one they point to.
 3. Let your child tell first and draw second.
 
 ## Extend

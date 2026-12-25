@@ -57,7 +57,7 @@ No screen? Make air name marks together, then name your child's first letter on 
 **Session B.** Steps 1 and 2 are the lesson. Do step 3 if your child is still happy, and keep the page and the letter hunt for Friday.
 
 1. **Air and salt:** **Say: "Make your name in the air. Big as you can!"** *Your child swoops their arm.* Then their finger makes their name marks in the salt tray. Shake to erase and try again if they like.
-2. **Crayon:** **Say: "Make marks that say your name, your way."** Stay quiet and keep your hands in your lap. Then **Say: "Read it to me."** *"That says me!"* Describe what you see: **Say: "You made a tall line and a round one."** Write the date in the corner.
+2. **Crayon:** **Say: "Make marks that say your name, your way."** Stay quiet and keep your hands in your lap. Then **Say: "Read it to me."** *"That says me!"*, or a tap on their own chest. Describe what you see: **Say: "You made a tall line and a round one."** Write the date in the corner.
 3. **Tile Knock:** now turn the name card over and lay your child's name tiles face down in a row under it. Take turns: knock on any tile you choose, flip it, and name it. If the flipper names it, they slide it under its twin on the card; if not, name it together and turn it back over for a later knock. **Say: "Knock knock! Who's there?"** *"E!"* On your turns, name one wrong ("This is a... pizza!") so they can fix you.
 4. The game ends when the whole name is lined up under the card. Your child runs their finger along the tiles and says their name as loud as they like.
 5. Printable: name marks in the big box, then, on the second page, write their name in big, spread-out capitals in the box; they name each letter and put a crayon dot under it.
@@ -84,7 +84,7 @@ No screen? Make air name marks together, then name your child's first letter on 
 ## Scaffold
 
 - Do only the air and salt steps today.
-- Swap the crayon for a fat marker or paint.
+- Swap the crayon for a fat marker or paint. If salt on their fingers bothers them, give them a dry paintbrush or a spoon handle to draw with.
 - For Tile Knock, use only your child's first two letters; you name the rest together.
 
 ## Extend

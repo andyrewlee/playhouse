@@ -43,7 +43,7 @@
     {
       "id": "k1-u07-check-k1-u07-l2",
       "prompt": "You need: real print with big, clear capitals: a cereal box, a book cover or a sign. One try: 2 letters your child finds and names, then 1 letter you ask for. Game: Letter detectives. 1. Say: \"Detective time! Find a letter you know on this box. What's it called?\" Then ask for one more. 2. Choose a letter that is on the box, from your child's name or M, S, A, T, P, I. Say: \"Can you find an M?\" (Your child points to it.) 3. Say: \"You found M on the cereal box. M, /mmm/, moon!\"",
-      "lookFor": "On their own: finds and names 2 letters your child knows, and finds the one you ask for. A little help: all three after you point to the line of print to look in.",
+      "lookFor": "On their own: finds and names 2 letters your child knows, and finds the one you ask for. A little help: all three after you point to the line of print to look in, or finds them all but doesn't say the names.",
       "ifNotYet": "Not yet looks like: no letters found or named, even with a hint. Secure: letter hunts on walks. Not yet twice: hunt only your child's first letter for a few days.",
       "milestone": "Finds letters your child knows on signs, boxes and books.",
       "skills": ["abc-letter-names-upper", "print-meaning"],

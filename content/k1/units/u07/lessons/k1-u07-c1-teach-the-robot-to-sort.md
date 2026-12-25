@@ -109,7 +109,7 @@ End by sorting something real: **Say: Can you sort the spoons and forks for me?*
 
 **What to do:** In play, put a fruit and a toy in two baskets. Hand your child 4 more things, one at a time. Then let the box robot put one in the wrong basket. **Say: Is the robot right?**
 
-- **Got it:** sorts at least 3 of 4 by the rule and says the robot is wrong and moves the thing, on their own.
+- **Got it:** sorts at least 3 of 4 by the rule and tells or shows you the robot is wrong and moves the thing, on their own.
 - **Not yet:** puts things anywhere, or agrees with the robot's mistake even after you ask "Can you eat it?"
 - **Format:** hands-on (the app's sort and teach-the-robot screens are another format). Record each try as on their own, a little help or not yet.
 - **Next:** if they got it, try a new rule, like things that grow and things that don't. If not yet, sort with 2 very different groups for a few days.

@@ -86,6 +86,7 @@ No screen? Do the same with 2 cards on the table: **Say: "Which one is S?"**
 - Shrink the route to 3 cards: your child's first letter plus two they know well.
 - Drummer stops, then offers two choices: "Is this P or T?"
 - Match first: your child finds a card's twin between two tiles, then you name it together.
+- Hardly talking yet? Swap jobs: you call "Where's M?" and your child marches to it. Finding the letter you name is real knowing. Mark it a little help, and carry on.
 
 ## Extend
 

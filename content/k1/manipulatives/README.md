@@ -13,7 +13,7 @@ These are the hands-on pieces for Pre-K 3 (age 3 to 4). Each one is a PDF in thi
 
 ## Print your child's name
 
-The name cards print with the words NAME HERE and a blank card to write your child's name on. To print their real name instead, run this in `k1/printables/src`:
+The name cards print with the words NAME HERE and a blank card to write your child's name on. Writing it by hand is all you need. If you are at home with running scripts, you can print their real name instead with this, in `k1/printables/src`:
 
 ```
 python3 manipulatives.py --only name-cards --name YOURCHILDSNAME

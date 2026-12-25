@@ -438,7 +438,7 @@ These are not tried, scored or made secure. Read the "Observed" tables of the un
 - **S2 Stop:** stops when the music stops in freeze dance.
 - **S3 Turns:** waits a few seconds for a turn with a reminder, for example in the Number Road game.
 
-**When to ask someone.** These lines are not a screening tool. CDC advises talking with your child's doctor if they aren't reaching one or more milestones, have lost skills they once had, or if you have other concerns, for example tantrums that are very frequent, long or unsafe, or little interest in shared play.
+**When to ask someone.** These lines are not a screening tool. CDC advises talking with your child's doctor if they aren't reaching one or more milestones, have lost skills they once had, or if you have other concerns, for example very few words, talk that people outside the family mostly can't understand, tantrums that are very frequent, long or unsafe, or little interest in shared play.
 
 ---
 
@@ -530,6 +530,7 @@ The Pre-K 3 scope says your child moves to Pre-K 4 when **most** Pre-K 3 benchma
 - **Developing is real progress.** A skill that is developing or emerging is on its way. Write its status on the carry list so Pre-K 4 starts there, not at the beginning.
 - **Look at the pattern, not the number.** Several rows not yet secure in one area (for example all the rhyme rows) tell you where Pre-K 4's early weeks should lean. In the sounds strand, step back one rung of the ladder (rhyme back to syllables) before moving up.
 - **Some Pre-K 3 skills often arrive late.** Give 4, quick look 4 and 3-syllable clapping often come right around age 4. They are noted, not counted.
+- **If your child knows things but hardly says them,** many rows will read "a little help" (they find M when you say it, but don't name it). Don't hold them back for that. When you choose a line in the table above, count those rows as known, write "finds it, doesn't say it yet" on the carry list, and ask about their talking and hearing if you haven't yet ("When to ask someone", above).
 - **Don't drill.** A skill that isn't secure gets play, not practice sheets or quiz rounds.
 - **Tell your child what they can do,** never what they can't. "You can count to 10 and clap long words!"
 

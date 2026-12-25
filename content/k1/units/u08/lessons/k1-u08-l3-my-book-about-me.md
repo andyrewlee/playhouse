@@ -15,7 +15,7 @@ Early writing should be meaningful, with adults modeling it in play, and a book 
 ## Materials
 
 - Book pages (to print; cover plus 4 pages), or plain paper folded in half.
-- Crayons, a baby photo of your child and a recent photo.
+- Crayons, a baby photo of your child and a recent photo. No baby photo? Many families don't have one. Draw a small round baby face for the hook, and let your child draw the baby page.
 - Your child's name card (to print) for the cover.
 - For the crawl-and-walk warm-up: your child's red and green cards and the 4 feeling faces (happy, sad, mad, scared).
 - A stapler or yarn for the end of the unit.
@@ -31,7 +31,7 @@ Session A (day 1) is parts 1, 2, 3, a 3-minute first round of 4, and 5. Session 
 
 ### 1. Warm-up (1-2 min)
 
-**Session A and session B.** Baby and big-kid edition: your child holds the cards. On green, you crawl like a baby and coo; on the next green, you walk tall like a big kid. **Say: "Green, I go. Red, this baby freezes!"** *They giggle and flip red while you are mid-crawl.* After about 4 good rounds in 5, they crawl too and freeze on their own red card.
+**Session A and session B.** Baby and big-kid edition: your child holds the cards. On green, you crawl like a baby and coo (or make Teddy crawl); on the next green, you walk tall like a big kid. **Say: "Green, I go. Red, this baby freezes!"** *They giggle and flip red while you are mid-crawl.* After about 4 good rounds in 5, they crawl too and freeze on their own red card.
 
 Feelings check-in, 10 seconds. Lay out the 4 faces. **Say: "How do you feel right now?"** *Your child points to happy.* Every answer is fine. For sad or mad, **Say: "Thanks for telling me. Want to tuck in like a turtle together, or tell me about it?"**
 
@@ -55,7 +55,7 @@ No screen? Open any picture book. **Say: "Show me the words. Where do we start?"
 
 1. Make the cover. **Say: "Every book has a cover with the author's name. You're the author."** Your child glues on their name card or makes their own name marks.
 2. Page 1 is "This is me." Your child draws themselves. Any marks count. **Say: "Tell me about your picture. What should the words say?"**
-3. Write your child's exact words big, saying each word as you write it. *"Me with my red shoes and my dog."* If they say a long story, write the first sentence and say, "That part can go on another page."
+3. Write your child's exact words big, in whatever language they say them, saying each word as you write it. *"Me with my red shoes and my dog."* If they say a long story, write the first sentence and say, "That part can go on another page."
 4. Finger ride: your child's finger is a little car and the words are the road. **Say: "Drive your car along the words and read it to me."** *Often they drive straight onto the picture.* **Say: "Beep beep, that's the picture! The road is down here,"** and park their finger on the first word. *They sweep along and say their sentence, maybe with different words.* Pretend reading is exactly right.
 5. Then one page a day on the days after: "When I was a baby" (glue or draw the baby photo), a drawing for the "Now I can" words, and "I like."
 6. End with real things: your child finds the words on the cover of one of their own books and drives their finger along the title.
@@ -82,6 +82,7 @@ No screen? Open any picture book. **Say: "Show me the words. Where do we start?"
 
 - Offer two ideas: "Do you want to draw your shoes or your bed?"
 - Write just one or two words ("Me jumping") and read them with your hand over your child's.
+- If your child points or acts it out, that is telling. Say it, ask "Is that right?", and write it down after the nod.
 - If your child has no idea for today's page, look at a photo of them together and ask "What is happening here?" They can draw from the photo.
 
 ## Extend
@@ -97,7 +98,7 @@ No screen? Open any picture book. **Say: "Show me the words. Where do we start?"
 
 **You need:** a picture book, a blank page for the back of your child's book, a crayon, your pen
 
-Look at the cover of the picture book together and point to the names: the author wrote the words and the illustrator made the pictures. Then make a credit page for your child's book. Ask them: who drew the pictures? Who told the words? Who took the baby photo? Who wrote the words down? Write each answer as they say it, such as "Pictures by me. Words by me. Baby photo by Grandma. Writing down by Dad." They make their name marks next to their parts.
+Look at the cover of the picture book together and point to the names: the author wrote the words and the illustrator made the pictures. Then make a credit page for your child's book. Ask them: who drew the pictures? Who told the words? Who took the baby photo? Who wrote the words down? Write each answer as they say it, such as "Pictures by me. Words by me. Baby photo by Auntie. Writing down by my grown-up." They make their name marks next to their parts.
 
 > **Say:** “Real books say who made them. Who made the pictures in your book? Who took the baby photo? Let's give everyone credit.”
 

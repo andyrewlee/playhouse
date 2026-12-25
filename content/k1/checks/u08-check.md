@@ -24,7 +24,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 3. **Say: "You named so many letters! Look at this pile!"**
 
 - **On their own:** names at least 6 letters, including the first letter of their name and at least 4 of M, S, A, T, P, I (the Pre-K 3 benchmark is about 6 to 10 uppercase letters, Scope and sequence in the level guide).
-- **A little help:** reaches 6 after you give the keyword for one or two.
+- **A little help:** reaches 6 after you give the keyword for one or two, or doesn't say the names but finds 6 when you call them.
 - **Not yet:** fewer than 6, even with keywords. Write which letters your child knew: that is their starting list for Pre-K 4.
 - **Formats:** App: hear and tap the letter. Hands-on: Letter parade. Everyday: names letters on signs, boxes and books.
 - **What next:** Secure: letter hunts everywhere. Not yet twice: parade only your child's name letters plus 2 others, and add one a week.
@@ -43,7 +43,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 3. **Say: "Put each price tag with the right number of dots."**
 4. **Say: "You counted 5, gave me exactly 3 and matched every number. Thank you, shopkeeper!"**
 
-- **On their own:** all three: says "five" without recounting, gives exactly 3, and matches 5 of 5 numerals. Give 4 is noted as emerging.
+- **On their own:** all three: says "five" (or holds up five fingers) without recounting, gives exactly 3, and matches 5 of 5 numerals. Give 4 is noted as emerging.
 - **A little help:** all three after one light hint on one part.
 - **Not yet:** one part fell apart even with a hint. Write which one.
 - **Formats:** App: count, give and match screens. Hands-on: the number shop. Everyday: "There are five ducks!" or gives you 3 crackers when asked.
@@ -82,7 +82,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 3. **Say: "You turned the triangle until it fit the roof!"**
 
 - **On their own:** fills the outline with the right pieces (a hint like "try turning it" counts as on their own here) and names one shape they used. Filling outlines piece by piece is the Pre-K 3 level.
-- **A little help:** fills it after you hand your child the right piece to place.
+- **A little help:** fills it after you hand your child the right piece to place, or fills it and points to the shape you name.
 - **Not yet:** pieces near the outline but not on it, even with the right piece in hand.
 - **Formats:** App: drag the shapes into the outline. Hands-on: Build it. Everyday: makes a picture from blocks or shapes in free play.
 - **What next:** Secure: free-build with blocks and shape pieces. Not yet twice: start with the snowman (three circles, then the hat). Spatial play is worth doing for its own sake.
@@ -100,7 +100,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 2. **Say: "Show me where the words are. Can you read them with your finger?"**
 3. **Say: "You read your own book, and your finger went along the words!"**
 
-- **On their own:** points to the words (not the picture) on most pages, moves their finger along them left to right on at least one page, and tells something about each page. Their words don't need to match the print: pretend reading is exactly right at 3 and 4.
+- **On their own:** points to the words (not the picture) on most pages, moves their finger along them left to right on at least one page, and tells or acts out something about each page. Their words don't need to match the print: pretend reading is exactly right at 3 and 4.
 - **A little help:** points and tells after you put your finger under the words for theirs to "ride" on.
 - **Not yet:** points to the pictures, or tells the pages without pointing.
 - **Formats:** App: tap the words and tell the page. Hands-on: Author's reading. Everyday: "reads" their book to someone else.
@@ -141,7 +141,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 4. **Say: "You signed your picture, and you know the letters in your name!"**
 
 - **On their own:** makes marks and says they are their name, and names most of the letters on their name card. Any marks count: writing their name correctly is a Pre-K 4 goal (Scope and sequence in the level guide, "Not in Pre-K 3").
-- **A little help:** makes marks after you say "Any lines or circles you like", or names most letters after you start the first one.
+- **A little help:** makes marks after you say "Any lines or circles you like", or names most letters after you start the first one, or points to each letter as you name it.
 - **Not yet:** doesn't want to make marks for their name, or names few letters on their card even with a start. Note which letters they knew.
 - **Formats:** App: say the letters in your name. Hands-on: Sign your work. Everyday: "writes" their name on a card or drawing on their own.
 - **What next:** Secure: let your child sign every drawing. Keep this page in their folder. Not yet twice: sign drawings yourself and talk about it, and name their letters whenever you see them.
@@ -159,7 +159,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 2. **Say: "You lined them up and held them. You compared them all!"**
 
 - **On their own:** 4 of 4 right, and they use at least two compare words themselves (*"This one's longer"*).
-- **A little help:** 3 or 4 right after a reminder to line them up or hold them.
+- **A little help:** 3 or 4 right after a reminder to line them up or hold them, or all 4 right by pointing, without the words.
 - **Not yet:** 2 or fewer right, even with the reminder.
 - **Formats:** App: tap more, bigger, longer, heavier. Hands-on: Compare challenge. Everyday: "My shoe is bigger than yours!"
 - **What next:** Secure: compare things all day. Not yet twice: one kind of compare a day, with huge differences.

@@ -94,7 +94,7 @@ Once in each unit, on a page where a character's face shows a feeling, stop and 
 - If your child wiggles, let them act out the story or stand while you read. Listening counts even when they're moving.
 - Read the book of the week at a calm time, not right after a screen.
 
-**Make it easier:** Use books with one picture and a few words per page. Ask "what's that?" and name it if your child doesn't.
+**Make it easier:** Use books with one picture and a few words per page. Ask "what's that?" and name it if your child doesn't. A point, a nod or a sound is an answer: say the words for them and turn the page.
 
 **Make it harder:** Pause longer before you expand, and let your child fill in more completion words. Stay with completion, open-ended and who/what/where prompts.
 
@@ -162,7 +162,7 @@ Once in each unit, on a page where a character's face shows a feeling, stop and 
 
 **Why:** Familiar rhymes let your child fill in the last word of a line, which is the completion prompt from dialogic reading, and they give your child lots of easy rhyme exposure before the rhyme lessons ask them to judge rhymes. Songs with motions and counting-down verses are also good practice in self-control and memory.
 
-**How:** Sing it a few times all the way through. Once your child knows it, pause before a rhyming word or a number and let them fill it in. Add actions. You don't need a good voice; they won't mind.
+**How:** Sing it a few times all the way through. Once your child knows it, pause before a rhyming word or a number and let them fill it in. Add actions. You don't need a good voice; they won't mind. The songs you grew up with, in any language, work just as well as the ones below.
 
 **Traditional nursery rhymes** (all old, traditional rhymes that are free to use):
 

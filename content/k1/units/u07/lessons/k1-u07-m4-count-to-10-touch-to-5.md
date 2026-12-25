@@ -133,6 +133,7 @@ Put 5 apples on the 5-mat. Be a counting robot: "Repeat: touch one apple, say th
 ## Common mistakes
 
 - **Your child says numbers faster than they touch.** Their mouth and their finger run at different speeds. Have them move each apple as they say its number.
+- **Your child touches each one but says nothing.** Be the voice: say one number each time their finger lands. Then ask "How many?" and let them show you on their fingers. Mark it a little help.
 - **Your child skips one or touches one twice, often in a messy pile.** Counting things that aren't in a line is hard. Use a counting mat or "pick up and plant."
 - **Your child counts again when you ask how many.** They don't yet know the last number is the answer. Say: "You said five at the end. So there are five."
 - **Your child jumps from 6 to 9, or says "eleventeen."** The words after 5 are still new. Sing or march to 10 every day; don't count objects past 6 on their own yet.

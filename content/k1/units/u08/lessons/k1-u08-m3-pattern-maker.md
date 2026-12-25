@@ -31,7 +31,7 @@ Session A (day 1) is parts 1, 2, 3, a 3-minute first round of 4, and 5. Session 
 
 ### 1. Warm-up (1-2 min)
 
-**Session A and session B.** Step-hop edition: your child holds the cards. On green you move in a pattern down the hall: step, hop, step, hop. **Say: "Green, I step and hop. Red, I freeze, even on one foot!"** *They wait until you are mid-hop to flash red.* After about 4 good rounds in 5, they step-hop too and freeze on their own red card.
+**Session A and session B.** Step-hop edition: your child holds the cards. On green you move in a pattern down the hall: step, hop, step, hop (or in a chair: stomp, clap, stomp, clap). **Say: "Green, I step and hop. Red, I freeze, even on one foot!"** *They wait until you are mid-hop to flash red.* After about 4 good rounds in 5, they step-hop too and freeze on their own red card.
 
 Feelings check-in, 10 seconds. Lay out the 4 faces. **Say: "How do you feel right now?"** *Your child points to happy.* Every answer is fine. Sad or mad? **Say: "Turtles tuck in when they need a break. Want to tuck in with me, or tell me about it?"**
 

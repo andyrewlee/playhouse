@@ -61,7 +61,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 3. **Say: "You found M on the cereal box. M, /mmm/, moon!"**
 
 - **On their own:** finds and names 2 letters they know, and finds the one you ask for.
-- **A little help:** all three after you point to the line of print to look in.
+- **A little help:** all three after you point to the line of print to look in, or finds them all but doesn't say the names.
 - **Not yet:** no letters found or named, even with a hint.
 - **Formats:** App: tap the letter you hear. Hands-on: Letter detectives. Everyday: names a letter on a shop sign on their own.
 - **What next:** Secure: letter hunts on walks. Not yet twice: hunt only your child's first letter for a few days.
@@ -246,7 +246,7 @@ These two games put two of this unit's skills together in one task. Play each on
 - **On their own:** tells at least one thing about the picture and counts up to 5 flowers right.
 - **A little help:** tells after a choice question ("Is it sunny or rainy?"), or counts after you slow your child's hand.
 - **Not yet:** no telling, or skips flowers when counting, even with help. Keep the picture either way.
-- **Formats:** Hands-on: garden picture. Everyday: tells Grandma about a drawing and how many suns it has.
+- **Formats:** Hands-on: garden picture. Everyday: tells someone about a drawing and how many suns it has.
 - **What next:** Secure alone but not mixed: ask "How many?" about one thing in each drawing this week. Not yet: draw and tell one day, count real flowers another.
 
 ---

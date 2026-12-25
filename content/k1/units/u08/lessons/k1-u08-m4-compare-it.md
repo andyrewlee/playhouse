@@ -17,7 +17,7 @@ Children's math grows in a predictable order, and matching one to one to compare
 - More-fewer cards (to print) with groups like 2 and 6.
 - Big-little cards, long-short strips and heavy-light cards (to print).
 - Counters (to print), about 10.
-- Something your child wore as a baby (a sock or hat), one of their shoes and one of yours, a basket.
+- Something your child wore as a baby (a sock or hat), or anything tiny they have outgrown, one of their shoes and one of yours, a basket.
 - A real heavy-light pair to hold: a can of soup and a sock.
 - For the giant-and-tiny-steps warm-up: your child's red and green cards and the 4 feeling faces (happy, sad, mad, scared).
 - Printable (to print) and a crayon.
@@ -39,7 +39,7 @@ Feelings check-in, 10 seconds. Lay out the 4 faces. **Say: "How do you feel righ
 
 ### 2. Hook (2 min, off screen)
 
-**Session A.** Pull the baby sock out of your pocket. **Say: "Look what I found. You wore this when you were a baby! Guess: is it bigger or littler than your foot now?"** *Some children say "bigger," because it was theirs and they picture it fitting.* **Say: "Let's find out. Put it right next to your foot."** *Your child sees their toes stick out past it: "Littler!"* **Say: "Your foot is bigger now. You've grown so much. Today we're Compare Detectives."**
+**Session A.** Pull the baby sock out of your pocket. **Say: "Look what I found. You wore this when you were little! Guess: is it bigger or littler than your foot now?"** *Some children say "bigger," because it was theirs and they picture it fitting.* **Say: "Let's find out. Put it right next to your foot."** *Your child sees their toes stick out past it: "Littler!"* **Say: "Your foot is bigger now. You've grown so much. Today we're Compare Detectives."**
 
 ### 3. Screen time (3-5 min, never over 7)
 

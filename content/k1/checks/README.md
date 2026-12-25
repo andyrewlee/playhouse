@@ -26,6 +26,8 @@ Each time a skill comes up, tap (in the app) or write (on paper) one of three re
 | **A little help** | ~ | Your child got there after one light hint: pointing to where to look, starting the word, or "try touching each one". | 1 |
 | **Not yet** | ○ | Your child needed you to narrow the choices or show them, or it didn't happen today. | 2 or 3 |
 
+A child who knows it but doesn't say it yet (finds the M when you say M, but won't name it) gets "a little help". Write "finds it" in the notes and carry on.
+
 The hint levels match the app's 3-step hint ladder (replay, narrow, model) and the progress record in research/spacing-retrieval-mastery.md ("Progress record design").
 
 ## The format of each try
