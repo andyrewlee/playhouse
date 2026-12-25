@@ -557,6 +557,10 @@ export function childOf(
 				if ((out.get(id) ?? "") < when) out.set(id, when)
 			}
 			const played = object(state.played) as Record<string, { last?: unknown } | null>
+			const finished = (id: string) => {
+				const last = played[id]?.last
+				return typeof last === "string" ? last : ""
+			}
 			for (const [id, p] of Object.entries(played))
 				if (typeof p?.last === "string" && p.last < day) add(id, momentOf({ day: p.last }))
 			for (const a of Array.isArray(state.attempts) ? state.attempts : [])
@@ -566,7 +570,7 @@ export function childOf(
 					!String(a.note ?? "").startsWith("review") &&
 					dayOf(a.timestamp) < day &&
 					// screens left halfway are not a lesson done: the game has to have been finished since
-					(a.source !== "app" || String(played[a.skill_id]?.last ?? "") >= dayOf(a.timestamp))
+					(a.source !== "app" || finished(a.skill_id) >= dayOf(a.timestamp))
 				)
 					add(a.skill_id, momentOf({ day: dayOf(a.timestamp), at: a.timestamp }))
 			return out
