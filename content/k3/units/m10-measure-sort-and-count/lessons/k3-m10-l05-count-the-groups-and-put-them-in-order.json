@@ -189,69 +189,72 @@
         "type": "order",
         "say": "Put the groups in order from fewest to most.",
         "items": [
-          {"picture": "ball", "text": "2 balls"},
-          {"picture": "car", "text": "6 cars"},
-          {"picture": "block", "text": "9 blocks"}
+          {"picture": "ball", "dots": 2},
+          {"picture": "car", "dots": 6},
+          {"picture": "block", "dots": 9}
         ],
         "hints": [
-          "Read the number on each card. Which one is the smallest?",
-          "Count from 1 out loud. Which number do you say first? Put that card first."
+          "Count each group. Which group has the smallest number?",
+          "Count from 1 out loud. Which group's number do you say first? Put that group first."
         ]
       },
       {
         "type": "order",
         "say": "Put the groups in order from fewest to most.",
         "items": [
-          {"picture": "lemon", "text": "3 lemons"},
-          {"picture": "pear", "text": "5 pears"},
-          {"picture": "apple", "text": "8 apples"}
+          {"picture": "lemon", "dots": 3},
+          {"picture": "pear", "dots": 5},
+          {"picture": "apple", "dots": 8}
         ],
         "hints": [
-          "Read the number on each card. Which one is the smallest?",
-          "Count from 1 out loud. Which number do you say first? Put that card first."
+          "Count each group. Which group has the smallest number?",
+          "Count from 1 out loud. Which group's number do you say first? Put that group first."
         ]
       },
       {
         "type": "order",
         "say": "Put the groups in order from fewest to most.",
         "items": [
-          {"picture": "dog", "text": "4 dogs"},
-          {"picture": "cat", "text": "7 cats"},
-          {"picture": "fish", "text": "10 fish"}
+          {"picture": "dog", "dots": 4},
+          {"picture": "cat", "dots": 7},
+          {"picture": "fish", "dots": 10}
         ],
         "hints": [
-          "Read the number on each card. Which one is the smallest?",
-          "Count from 1 out loud. Which number do you say first? Put that card first."
+          "Count each group. Which group has the smallest number?",
+          "Count from 1 out loud. Which group's number do you say first? Put that group first."
         ]
       },
       {
         "type": "choose",
-        "say": "Listen. 3 kids like apples, 7 bananas, 5 grapes. Which fruit has the most votes?",
-        "options": [{"picture": "apple"}, {"picture": "banana"}, {"picture": "grapes"}],
+        "say": "Here are all the votes. Each picture is one vote. Which fruit has the most votes?",
+        "options": [{"picture": "apple", "dots": 3}, {"picture": "banana", "dots": 7}, {"picture": "grapes", "dots": 5}],
         "answer": 1,
         "hints": [
-          "Listen to the numbers again: 3 apples, 7 bananas, 5 grapes. Which number is biggest? Smallest?",
-          "Picture the three groups as towers. Which tower is tallest? Shortest?"
+          "Count the votes for each fruit.",
+          "Which number is biggest: 3, 7 or 5?"
         ]
       },
       {
         "type": "choose",
         "say": "Which fruit has the fewest votes?",
-        "options": [{"picture": "apple"}, {"picture": "banana"}, {"picture": "grapes"}],
+        "options": [{"picture": "apple", "dots": 3}, {"picture": "banana", "dots": 7}, {"picture": "grapes", "dots": 5}],
         "answer": 0,
         "hints": [
-          "Listen to the numbers again: 3 apples, 7 bananas, 5 grapes. Which number is biggest? Smallest?",
-          "Picture the three groups as towers. Which tower is tallest? Shortest?"
+          "Fewest means the smallest number. Count the votes for each fruit.",
+          "Which number is smallest: 3, 7 or 5?"
         ]
       },
       {
-        "type": "choose",
-        "say": "How many kids like grapes?",
-        "options": [{"numeral": 3}, {"numeral": 7}, {"numeral": 5}],
-        "answer": 2,
+        "type": "count",
+        "say": "Each picture is one vote. How many kids voted for grapes?",
+        "picture": "grapes",
+        "count": 5,
+        "options": [3, 7, 5],
+        "answer": 5,
+        "arrangement": "line",
         "hints": [
-          "Listen to the numbers again: 3 apples, 7 bananas, 5 grapes. Which number is biggest? Smallest?",
-          "Picture the three groups as towers. Which tower is tallest? Shortest?"
+          "Touch each picture once as you count.",
+          "Count again slowly. What number did you say on the last one?"
         ]
       },
       {
