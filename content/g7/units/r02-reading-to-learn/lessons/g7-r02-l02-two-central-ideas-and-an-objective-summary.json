@@ -90,7 +90,7 @@
       {
         "type": "choose",
         "say": "Which sentence is a central idea of the whole article?",
-        "options": [{"text": "The Thames runs through the heart of London."}, {"text": "Cholera and sewers in the 1800s"}, {"text": "Bazalgette was the greatest engineer of his time."}, {"text": "The sewers ended cholera even though they were built to fight the wrong cause."}],
+        "options": [{"text": "The Thames runs through the heart of London."}, {"text": "Cholera and sewers in the 1800s"}, {"text": "Bazalgette was the greatest engineer of his time, and London should be proud."}, {"text": "The sewers ended cholera even though they were built to fight the wrong cause."}],
         "answer": 3,
         "hints": [
           "Which one is a topic, not a sentence? Which one is a small fact?",
@@ -117,7 +117,7 @@
       {
         "type": "choose",
         "say": "Why is the 1866 outbreak such strong evidence that dirty water was the cause?",
-        "options": [{"text": "It killed more people than any other outbreak."}, {"text": "It hit hardest where people still drank polluted river water."}, {"text": "It happened after the main system opened."}, {"text": "It happened in a part of London with bad smells."}],
+        "options": [{"text": "It killed more people than any other outbreak."}, {"text": "It hit hardest where people still drank polluted river water."}, {"text": "It happened after the main system opened."}, {"text": "It happened in a part of London that had always had bad smells."}],
         "answer": 1,
         "hints": [
           "What was different about that part of the city?",
@@ -127,7 +127,7 @@
       {
         "type": "choose",
         "say": "Which detail belongs to both central ideas?",
-        "options": [{"text": "Lawmakers feared the smell because they thought it carried disease."}, {"text": "The project used more than 300 million bricks."}, {"text": "Embankments made room for roads and gardens."}, {"text": "Cesspits were holes in the ground."}],
+        "options": [{"text": "Lawmakers feared the smell because they thought it carried disease."}, {"text": "The project used more than 300 million bricks."}, {"text": "Embankments made room for roads and gardens beside the river."}, {"text": "Cesspits were holes in the ground."}],
         "answer": 0,
         "hints": [
           "Which detail shows why Parliament hurried?",
@@ -137,7 +137,7 @@
       {
         "type": "choose",
         "say": "Which sentence is objective?",
-        "options": [{"text": "Parliament finally came to its senses."}, {"text": "Sadly, few experts were smart enough to believe Snow."}, {"text": "Snow argued that cholera spread through water, but few experts were convinced."}, {"text": "Bazalgette's brilliant plan saved everyone."}],
+        "options": [{"text": "Parliament finally came to its senses."}, {"text": "Sadly, few experts at that time were smart enough to believe Snow's evidence."}, {"text": "Snow argued that cholera spread through water, but few experts were convinced."}, {"text": "Bazalgette's brilliant plan saved everyone."}],
         "answer": 2,
         "hints": [
           "Which words tell you what the writer feels?",
@@ -147,7 +147,7 @@
       {
         "type": "choose",
         "say": "This summary is missing something: \"London's river stank in 1858. Parliament passed a law, and Bazalgette built new sewers. The work took years.\" What should be added?",
-        "options": [{"text": "How many miles of street sewers were built"}, {"text": "That the sewers also ended cholera, which spread through water"}, {"text": "The name of the pump that John Snow studied"}, {"text": "That the smell got into people's homes"}],
+        "options": [{"text": "How many miles of street sewers were built"}, {"text": "That the sewers also ended cholera, which spread through water"}, {"text": "The name of the pump that John Snow studied"}, {"text": "That the smell got into people's homes and Parliament's rooms"}],
         "answer": 1,
         "hints": [
           "Which central idea does the summary already cover?",

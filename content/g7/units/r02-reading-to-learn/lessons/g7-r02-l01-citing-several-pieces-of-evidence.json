@@ -96,7 +96,7 @@
       {
         "type": "choose",
         "say": "Point: Tambora changed weather far from Indonesia. You already have \"the haze spread around the planet.\" Which quote adds the most?",
-        "options": [{"text": "\"Ash buried farms and villages\""}, {"text": "\"The mountain itself lost about a third of its height.\""}, {"text": "\"In Europe the summer was not as frozen, but it was cold and soaked with rain.\""}, {"text": "\"There the gas formed a thin haze of tiny droplets\""}],
+        "options": [{"text": "\"Ash buried farms and villages\""}, {"text": "\"The mountain itself lost about a third of its height.\""}, {"text": "\"In Europe the summer was not as frozen, but it was cold and soaked with rain.\""}, {"text": "\"There the gas formed a thin haze of tiny droplets that spread around the planet.\""}],
         "answer": 2,
         "hints": [
           "Which quotes are about the island or the mountain itself?",
@@ -122,7 +122,7 @@
       {
         "type": "choose",
         "say": "Why did the haze last more than a year when the ash did not?",
-        "options": [{"text": "The haze was heavier than the ash."}, {"text": "The haze was above the rain, and nothing washed it out."}, {"text": "The volcano kept erupting all year."}, {"text": "Cold air froze the haze in place."}],
+        "options": [{"text": "The haze was heavier than the ash."}, {"text": "The haze was above the rain, and nothing washed it out."}, {"text": "The volcano kept erupting all year and made new haze."}, {"text": "Cold air froze the haze in place."}],
         "answer": 1,
         "hints": [
           "What clears ash out of the lower air?",
@@ -142,7 +142,7 @@
       {
         "type": "choose",
         "say": "Which clue rules out the idea that some small volcano near Greenland left the extra sulfur?",
-        "options": [{"text": "The sulfur was in ice."}, {"text": "The layers were deep."}, {"text": "The same layers were found at both ends of the Earth."}, {"text": "The layers were found by drilling."}],
+        "options": [{"text": "The sulfur was in ice."}, {"text": "The layers were deep."}, {"text": "The same layers were found at both ends of the Earth."}, {"text": "The layers were found by drilling deep into the ice."}],
         "answer": 2,
         "hints": [
           "Where would ash or gas from a small, nearby volcano end up?",
@@ -152,7 +152,7 @@
       {
         "type": "choose",
         "say": "A student writes: Tambora caused hunger. \"Wheat rotted in the fields.\" The end. What is missing?",
-        "options": [{"text": "A sentence that explains how the quote proves the point"}, {"text": "A longer quote"}, {"text": "The page number of the article"}, {"text": "A quote from a different book"}],
+        "options": [{"text": "A sentence that explains how the quote proves the point"}, {"text": "A longer quote"}, {"text": "The page number of the article"}, {"text": "A quote from a different book that says the same thing"}],
         "answer": 0,
         "hints": [
           "Read the quote. Does it name Tambora?",

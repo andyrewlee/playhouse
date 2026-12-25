@@ -95,7 +95,7 @@
       {
         "type": "choose",
         "say": "A friend says, \"The account doesn't name Nell, so the author got it wrong.\" What is the best answer?",
-        "options": [{"text": "Yes. Every detail must be in the account."}, {"text": "No. Nell is invented, and that is part of historical fiction."}, {"text": "No. The account is the one that is wrong."}, {"text": "Yes. Nell should have been a real person."}],
+        "options": [{"text": "Yes. Every detail must be in the account."}, {"text": "No. Nell is invented, and that is part of historical fiction."}, {"text": "No. The account is wrong, because the story came out later."}, {"text": "Yes. Nell should have been a real person."}],
         "answer": 1,
         "hints": [
           "What is the difference between \"wrong\" and \"made up\"?",
@@ -105,7 +105,7 @@
       {
         "type": "choose",
         "say": "In the story, the storm seems to start from nothing on Monday. What does this change let the author do?",
-        "options": [{"text": "Teach readers when the rain fell"}, {"text": "Leave the date out of the story"}, {"text": "Show that the forecast was right"}, {"text": "Let Tom set out before anyone knows how bad it will be"}],
+        "options": [{"text": "Teach readers when the rain fell"}, {"text": "Leave the date out of the story"}, {"text": "Show that the weather forecast had been right all along"}, {"text": "Let Tom set out before anyone knows how bad it will be"}],
         "answer": 3,
         "hints": [
           "If snow had fallen all night, what would Mama have said to Tom?",
@@ -125,7 +125,7 @@
       {
         "type": "choose",
         "say": "Real people charged for ladders. In the story the ladder man says, \"Your brother's free.\" Why might the author mix the two?",
-        "options": [{"text": "To set real greed next to an invented kindness that fits the theme"}, {"text": "To show that nobody was ever charged"}, {"text": "To make the ladder man seem foolish"}, {"text": "To explain how ladders were made"}],
+        "options": [{"text": "To set real greed next to an invented kindness that fits the theme"}, {"text": "To show that the account was wrong and nobody was ever charged"}, {"text": "To make the ladder man seem foolish"}, {"text": "To explain how ladders were made"}],
         "answer": 0,
         "hints": [
           "Which part is in the account? Which part isn't?",
@@ -150,7 +150,7 @@
       {
         "type": "choose",
         "say": "Which sentence could go in an objective summary?",
-        "options": [{"text": "Brave Nell heroically saves her brother."}, {"text": "The storm is terrifying, but everyone is wonderful."}, {"text": "Mama should not have let Nell go out."}, {"text": "Nell follows the elevated tracks and finds Tom on a stopped train."}],
+        "options": [{"text": "Brave Nell heroically saves her brother."}, {"text": "The storm is terrifying, but everyone in the city is wonderful."}, {"text": "Mama should not have let Nell go out."}, {"text": "Nell follows the elevated tracks and finds Tom on a stopped train."}],
         "answer": 3,
         "hints": [
           "Which words are judgments, not events?",

@@ -137,7 +137,7 @@
       {
         "type": "choose",
         "say": "In 1936 a magazine got 2.4 million ballots back, mostly from people with phones or cars, and picked the wrong winner. What would have helped most?",
-        "options": [{"text": "A random sample of all voters, even a much smaller one"}, {"text": "Mailing twice as many ballots to the same lists"}, {"text": "Counting the ballots more carefully"}, {"text": "Asking the same people a second time"}],
+        "options": [{"text": "A random sample of all voters, even a much smaller one"}, {"text": "Mailing twice as many ballots to the very same lists of people"}, {"text": "Counting the ballots more carefully"}, {"text": "Asking the same people a second time"}],
         "answer": 0,
         "hints": [
           "Who was left off the lists?",

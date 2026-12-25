@@ -172,7 +172,7 @@
       {
         "type": "choose",
         "say": "\"Most researchers judge that flies are the best-supported explanation.\" Why isn't this just an opinion?",
-        "options": [{"text": "Because researchers said it"}, {"text": "Because it rests on tests, films and maps"}, {"text": "Because it uses the word \"best\""}, {"text": "Because everyone agrees with it"}],
+        "options": [{"text": "Because researchers said it"}, {"text": "Because it rests on tests, films and maps"}, {"text": "Because it uses the word \"best\""}, {"text": "Because everyone who reads it agrees with it"}],
         "answer": 1,
         "hints": [
           "What makes a judgment stronger than a favorite color?",
@@ -192,7 +192,7 @@
       {
         "type": "choose",
         "say": "What did the barrel test do to the cooling idea?",
-        "options": [{"text": "It proved the idea."}, {"text": "It showed that stripes make animals hotter."}, {"text": "It counted against it, because striped barrels were no cooler."}, {"text": "It showed nothing, because barrels aren't zebras."}],
+        "options": [{"text": "It proved the idea."}, {"text": "It showed that stripes make animals hotter."}, {"text": "It counted against it, because striped barrels were no cooler."}, {"text": "It showed nothing at all, because barrels aren't real zebras."}],
         "answer": 2,
         "hints": [
           "What did the cooling idea predict about striped surfaces?",
@@ -226,7 +226,7 @@
       {
         "type": "choose",
         "say": "How could you turn \"stripes help zebras know one another\" from speculation into a judgment?",
-        "options": [{"text": "Ask many people whether they agree."}, {"text": "Write it without the word \"may\"."}, {"text": "Count how many stripes each zebra has."}, {"text": "Test whether zebras respond differently to pictures of familiar and strange patterns."}],
+        "options": [{"text": "Ask as many people as you can whether they agree that it is likely to be true."}, {"text": "Write it without the word \"may\"."}, {"text": "Count how many stripes each zebra has."}, {"text": "Test whether zebras respond differently to pictures of familiar and strange patterns."}],
         "answer": 3,
         "hints": [
           "What is missing from speculation?",

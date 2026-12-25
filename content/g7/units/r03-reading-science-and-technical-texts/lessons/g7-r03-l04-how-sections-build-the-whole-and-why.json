@@ -105,7 +105,7 @@
       {
         "type": "choose",
         "say": "\"The broth was the same, and the air was the same.\" What job does this sentence do?",
-        "options": [{"text": "It repeats the procedure so that readers remember it."}, {"text": "It admits that the experiment had failed."}, {"text": "It shows that only one thing had changed, so the dust must be the cause."}, {"text": "It tells readers what broth is made of."}],
+        "options": [{"text": "It repeats what the procedure said, so that readers will remember the steps."}, {"text": "It admits that the experiment had failed."}, {"text": "It shows that only one thing had changed, so the dust must be the cause."}, {"text": "It tells readers what broth is made of."}],
         "answer": 2,
         "hints": [
           "What is the author ruling out?",
@@ -131,7 +131,7 @@
       {
         "type": "choose",
         "say": "Move The problem of the broth to the end of the article. What goes wrong?",
-        "options": [{"text": "The article gets too long."}, {"text": "Readers meet the bent, open neck without knowing why it was needed."}, {"text": "Readers never learn who Redi was."}, {"text": "The results no longer match the procedure."}],
+        "options": [{"text": "The article gets too long."}, {"text": "Readers meet the bent, open neck without knowing why it was needed."}, {"text": "Readers never learn who Redi was or what he did with meat."}, {"text": "The results no longer match the procedure."}],
         "answer": 1,
         "hints": [
           "What does that section prepare you for?",
@@ -141,7 +141,7 @@
       {
         "type": "choose",
         "say": "Which detail would help a reader most to judge whether Pasteur's test was fair?",
-        "options": [{"text": "Where he was born"}, {"text": "What his flasks cost"}, {"text": "How long the article is"}, {"text": "How many flasks he left whole and how many he broke"}],
+        "options": [{"text": "Where he was born"}, {"text": "What his flasks cost"}, {"text": "How long the article is, and who printed it"}, {"text": "How many flasks he left whole and how many he broke"}],
         "answer": 3,
         "hints": [
           "What would another scientist want to know before trusting the result?",
@@ -151,7 +151,7 @@
       {
         "type": "choose",
         "say": "The article begins with a bowl of soup. Why does its closing section mention canned soup?",
-        "options": [{"text": "To advertise canned food"}, {"text": "To show that Pasteur invented the can"}, {"text": "To show that the answer to the opening question is still at work today"}, {"text": "To ask the first question all over again"}],
+        "options": [{"text": "To advertise canned food"}, {"text": "To show that Pasteur invented the can and grew rich from selling soup"}, {"text": "To show that the answer to the opening question is still at work today"}, {"text": "To ask the first question all over again"}],
         "answer": 2,
         "hints": [
           "What did the first paragraph ask?",

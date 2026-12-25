@@ -102,7 +102,7 @@
       {
         "type": "choose",
         "say": "A cliff has trilobites in one layer and ferns far above, with no fossils between. What can you say?",
-        "options": [{"text": "Nothing was alive in between."}, {"text": "The ferns grew out of the trilobites."}, {"text": "The layers must have been turned over."}, {"text": "Nothing in this cliff tells us. Look at rocks of the same age somewhere else."}],
+        "options": [{"text": "Nothing was alive in between, because living things always leave some fossils behind."}, {"text": "The ferns grew out of the trilobites."}, {"text": "The layers must have been turned over."}, {"text": "Nothing in this cliff tells us. Look at rocks of the same age somewhere else."}],
         "answer": 3,
         "hints": [
           "Do most living things leave a fossil?",
@@ -128,7 +128,7 @@
       {
         "type": "choose",
         "say": "Why did finding Tiktaalik count for more than finding a strange fossil by luck?",
-        "options": [{"text": "It was the first fossil found in the Arctic."}, {"text": "It proved to be the parent of all four-legged animals."}, {"text": "Its age, its kind of rock and its features had been predicted first."}, {"text": "It took several summers of hard work."}],
+        "options": [{"text": "It was the first fossil found in the Arctic."}, {"text": "It proved to be the great-great-grandparent of all four-legged animals."}, {"text": "Its age, its kind of rock and its features had been predicted first."}, {"text": "It took several summers of hard work."}],
         "answer": 2,
         "hints": [
           "What did the team say before they went?",
@@ -138,7 +138,7 @@
       {
         "type": "choose",
         "say": "A rabbit bone is found in a layer with trilobites. What should scientists do first?",
-        "options": [{"text": "Check whether the rock was disturbed or the rabbit dug in later."}, {"text": "Throw out everything we know about the order."}, {"text": "Hide it, because it doesn't fit."}, {"text": "Decide that rabbits lived with trilobites."}],
+        "options": [{"text": "Check whether the rock was disturbed or the rabbit dug in later."}, {"text": "Throw out everything we know about the order."}, {"text": "Hide it, because it doesn't fit."}, {"text": "Decide that rabbits lived with trilobites, and rewrite the books."}],
         "answer": 0,
         "hints": [
           "How could something young get into something old?",

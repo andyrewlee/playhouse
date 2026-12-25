@@ -89,7 +89,7 @@
       {
         "type": "choose",
         "say": "You need to know how many students in your town walk to school. Which source is best?",
-        "options": [{"text": "a shoe store's ad that says \"Everybody walks!\""}, {"text": "your three closest friends"}, {"text": "a report from another country, from 1985"}, {"text": "this year's survey of all families by the school district"}],
+        "options": [{"text": "a shoe store's ad that says \"Everybody walks!\""}, {"text": "your three closest friends"}, {"text": "a long government report from another country, from 1985"}, {"text": "this year's survey of all families by the school district"}],
         "answer": 3,
         "hints": [
           "Who asked the most people, and the right people?",
@@ -116,7 +116,7 @@
       {
         "type": "choose",
         "say": "Reason: Our school should add a water fountain near the gym. Which evidence proves the reason best?",
-        "options": [{"text": "Water is made of hydrogen and oxygen."}, {"text": "On 9 of 10 days, students were late to class after waiting at the only fountain."}, {"text": "The gym was built in 1998."}, {"text": "My friend says the gym is the best place in school."}],
+        "options": [{"text": "Water is made of hydrogen and oxygen."}, {"text": "On 9 of 10 days, students were late to class after waiting at the only fountain."}, {"text": "The gym was built in 1998."}, {"text": "My friend says that the gym gets hot and that everyone there is always thirsty."}],
         "answer": 1,
         "hints": [
           "Is each one about needing a fountain there?",
@@ -126,7 +126,7 @@
       {
         "type": "choose",
         "say": "Evidence: 42 students stay after school, but the last bus leaves before any club ends. Which sentence explains it?",
-        "options": [{"text": "This shows that students without a ride can't join a club."}, {"text": "Buses are yellow so that drivers can see them."}, {"text": "Many students stay after school for clubs."}, {"text": "So the school should buy new buses."}],
+        "options": [{"text": "This shows that students without a ride can't join a club."}, {"text": "Buses are yellow so that drivers can see them."}, {"text": "Many students stay after school on most days for clubs."}, {"text": "So the school should buy new buses."}],
         "answer": 0,
         "hints": [
           "What does this fact mean for a student who needs the bus?",

@@ -89,7 +89,7 @@
       {
         "type": "choose",
         "say": "\"It hauls a hollow, hungry horn that howls across the sleeping hills.\" What do the h sounds do?",
-        "options": [{"text": "They tap quickly, like rain."}, {"text": "They bang, like a hammer."}, {"text": "They breathe out, like wind or a horn far away."}, {"text": "They hiss, like steam."}],
+        "options": [{"text": "They tap quickly, like rain on a tin roof."}, {"text": "They bang, like a hammer."}, {"text": "They breathe out, like wind or a horn far away."}, {"text": "They hiss, like steam."}],
         "answer": 2,
         "hints": [
           "Say the h words slowly. What does your breath do?",
@@ -146,7 +146,7 @@
       {
         "type": "choose",
         "say": "In Hail, the sentence \"Stalks bent, snapped, folded over\" has no \"and\". What does that do?",
-        "options": [{"text": "It makes the damage come fast, one hit after another."}, {"text": "It makes the hail seem gentle."}, {"text": "It shows that only three stalks broke."}, {"text": "It gives the reader time to rest."}],
+        "options": [{"text": "It makes the damage come fast, one hit after another."}, {"text": "It makes the hail seem gentle."}, {"text": "It shows that only three of the stalks were broken."}, {"text": "It gives the reader time to rest."}],
         "answer": 0,
         "hints": [
           "Read it aloud with an \"and\", then without. Which is quicker?",

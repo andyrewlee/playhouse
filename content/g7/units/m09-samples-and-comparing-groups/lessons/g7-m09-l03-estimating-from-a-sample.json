@@ -147,7 +147,7 @@
       {
         "type": "choose",
         "say": "Which sentence reports an estimate honestly?",
-        "options": [{"text": "Exactly 144 households have a dog."}, {"text": "9 households in town have a dog."}, {"text": "Based on a random sample of 25 households, about 144 of the town's 400 have a dog."}, {"text": "Most households have a dog, because we asked."}],
+        "options": [{"text": "Exactly 144 households have a dog."}, {"text": "9 households in town have a dog."}, {"text": "Based on a random sample of 25 households, about 144 of the town's 400 have a dog."}, {"text": "Most of the 400 households in town have a dog, because we asked 25 of them and 9 said yes."}],
         "answer": 2,
         "hints": [
           "Did anyone count every household?",

@@ -115,7 +115,7 @@
       {
         "type": "choose",
         "say": "Random samples of commutes: Eastville has a mean of 48 minutes and Westville 36 minutes. Both MADs are 6 minutes. Which sentence is the most careful?",
-        "options": [{"text": "Everyone in Eastville has a longer trip than everyone in Westville."}, {"text": "The samples show no real difference."}, {"text": "The 48-minute people live farther away."}, {"text": "Commutes in Eastville tend to be longer, though some in Westville take longer than some in Eastville."}],
+        "options": [{"text": "Everyone in Eastville has a longer trip than everyone in Westville, because the mean is 12 minutes higher."}, {"text": "The samples show no real difference."}, {"text": "The 48-minute people live farther away."}, {"text": "Commutes in Eastville tend to be longer, though some in Westville take longer than some in Eastville."}],
         "answer": 3,
         "hints": [
           "How many MADs fit in the gap?",
@@ -152,7 +152,7 @@
       {
         "type": "choose",
         "say": "A company tests its new running shoe on a track team and its old shoe on adults picked at random. The new-shoe runners are faster by 4 MADs. What is the problem?",
-        "options": [{"text": "The runners may be faster because of who they are, not because of the shoe."}, {"text": "The gap is too small to mean anything."}, {"text": "They should have used medians."}, {"text": "There is no problem. 4 MADs settles it."}],
+        "options": [{"text": "The runners may be faster because of who they are, not because of the shoe."}, {"text": "The gap is too small to mean anything."}, {"text": "They should have compared medians, because running times always have outliers."}, {"text": "There is no problem. 4 MADs settles it."}],
         "answer": 0,
         "hints": [
           "What is different about the two groups besides the shoes?",

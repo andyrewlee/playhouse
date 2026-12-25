@@ -83,7 +83,7 @@
       {
         "type": "choose",
         "say": "Otters vanished from an open bay but stayed the same in a lagoon that killer whales couldn't enter. Why is the lagoon so useful to scientists?",
-        "options": [{"text": "It is a safer place to swim."}, {"text": "It is like the bay except for the whales, so it works as a comparison."}, {"text": "It has more urchins."}, {"text": "It proves that disease killed the otters."}],
+        "options": [{"text": "It is a safer place to swim."}, {"text": "It is like the bay except for the whales, so it works as a comparison."}, {"text": "It has more urchins."}, {"text": "It proves that disease, and not hunting, had killed the otters in the bay."}],
         "answer": 1,
         "hints": [
           "What was the same in both places?",
@@ -130,7 +130,7 @@
       {
         "type": "choose",
         "say": "A crop has five kinds of pollinator. One dies out. When would this do the most harm?",
-        "options": [{"text": "When only that kind could reach into this flower"}, {"text": "When the other four visit the same flowers"}, {"text": "When the crop is grown in rows"}, {"text": "When the kind that died was the smallest"}],
+        "options": [{"text": "When only that kind could reach into this flower"}, {"text": "When the other four visit the same flowers"}, {"text": "When the crop is grown in rows"}, {"text": "When the kind that died was the smallest of the five"}],
         "answer": 0,
         "hints": [
           "Who else can do the job?",
@@ -140,7 +140,7 @@
       {
         "type": "choose",
         "say": "Divers clear urchins by hand, and kelp grows back in months. A year later the urchins are back. What does this suggest about the plan?",
-        "options": [{"text": "It doesn't work at all."}, {"text": "It works for good after one try."}, {"text": "Kelp attracts divers."}, {"text": "It works fast, but something has to keep the urchins down afterward."}],
+        "options": [{"text": "It doesn't work at all."}, {"text": "It works for good after one try, so the count must be wrong this time."}, {"text": "Kelp attracts divers."}, {"text": "It works fast, but something has to keep the urchins down afterward."}],
         "answer": 3,
         "hints": [
           "What did the plan do well?",

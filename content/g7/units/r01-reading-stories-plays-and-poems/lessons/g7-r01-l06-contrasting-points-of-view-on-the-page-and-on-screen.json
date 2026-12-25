@@ -96,7 +96,7 @@
       {
         "type": "choose",
         "say": "Leo says he \"knocked on a coffin\". Mr. Fenwick says the boy \"knocked so hard the lion rattled\". What does the difference show?",
-        "options": [{"text": "One of them is lying."}, {"text": "They are talking about different days."}, {"text": "Leo hears his own fear, and Mr. Fenwick hears a nervous boy."}, {"text": "Mr. Fenwick didn't hear the knock."}],
+        "options": [{"text": "One of them is lying."}, {"text": "They are talking about two different days at the same door."}, {"text": "Leo hears his own fear, and Mr. Fenwick hears a nervous boy."}, {"text": "Mr. Fenwick didn't hear the knock."}],
         "answer": 2,
         "hints": [
           "What feeling is in the word \"coffin\"?",
@@ -116,7 +116,7 @@
       {
         "type": "choose",
         "say": "Mr. Fenwick's words came out \"stiff and short\". Why does the author give him the reason in Part 2, after we read Leo's part?",
-        "options": [{"text": "So we never learn what he meant"}, {"text": "Because Leo asked him to explain"}, {"text": "To show that he dislikes children"}, {"text": "So we first feel Leo's fear, then see how wrong it was"}],
+        "options": [{"text": "So we never learn what he meant"}, {"text": "Because Leo asked him to explain himself in Part 1"}, {"text": "To show that he dislikes children"}, {"text": "So we first feel Leo's fear, then see how wrong it was"}],
         "answer": 3,
         "hints": [
           "What did you think of \"Bring gloves\" the first time?",
@@ -136,7 +136,7 @@
       {
         "type": "choose",
         "say": "Which part would be hardest to film without a voice-over?",
-        "options": [{"text": "Mr. Fenwick remembering how his wife called their son"}, {"text": "The ball breaking the glass"}, {"text": "Leo saying sorry six times"}, {"text": "Mr. Fenwick shutting the door"}],
+        "options": [{"text": "Mr. Fenwick remembering how his wife called their son"}, {"text": "The ball breaking the glass and rolling across the floor"}, {"text": "Leo saying sorry six times"}, {"text": "Mr. Fenwick shutting the door"}],
         "answer": 0,
         "hints": [
           "Which ones can you see or hear?",

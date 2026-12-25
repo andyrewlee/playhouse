@@ -91,7 +91,7 @@
       {
         "type": "choose",
         "say": "\"Keep it. I never wear it anyway,\" Jo said, and watched the jacket all the way to the door. What is the subtext?",
-        "options": [{"text": "Jo hates the jacket."}, {"text": "Jo wants the friend to hurry."}, {"text": "Jo thinks the jacket is stolen."}, {"text": "Jo is giving away something that matters."}],
+        "options": [{"text": "Jo hates the jacket."}, {"text": "Jo wants the friend to hurry up and go home."}, {"text": "Jo thinks the jacket is stolen."}, {"text": "Jo is giving away something that matters."}],
         "answer": 3,
         "hints": [
           "What do Jo's words say? What do Jo's eyes do?",
@@ -127,7 +127,7 @@
       {
         "type": "choose",
         "say": "A story covers a month of training and a race won by a step. How should the writer share out the page?",
-        "options": [{"text": "A few lines on the month, most on the last ten seconds"}, {"text": "The same space for each day"}, {"text": "Most of it on the training, day by day"}, {"text": "Most of it on the drive to the race"}],
+        "options": [{"text": "A few lines on the month, most on the last ten seconds"}, {"text": "The same space for each day"}, {"text": "Most of it on the training, day by day"}, {"text": "Most of it on the drive to the race and the weather that day"}],
         "answer": 0,
         "hints": [
           "Where will the reader hold their breath?",
@@ -147,7 +147,7 @@
       {
         "type": "choose",
         "say": "In Dead Air, Lucía's hands are still while she is on the air and shake after the red light goes off. What does this show?",
-        "options": [{"text": "She was never scared."}, {"text": "She held her fear back until it was safe to let go."}, {"text": "The studio was cold."}, {"text": "She was angry with Dev."}],
+        "options": [{"text": "She was never scared."}, {"text": "She held her fear back until it was safe to let go."}, {"text": "The studio was cold, and she had forgotten her coat."}, {"text": "She was angry with Dev."}],
         "answer": 1,
         "hints": [
           "What had she just done without her cards?",
@@ -157,7 +157,7 @@
       {
         "type": "choose",
         "say": "Which line of dialogue does two jobs, showing who Ben is and changing what happens?",
-        "options": [{"text": "\"Hi,\" said Ben. \"Hi,\" said Ava."}, {"text": "\"It is raining,\" said Ben."}, {"text": "\"I am a selfish person,\" said Ben."}, {"text": "\"I told Coach you'd run in my place,\" Ben said. \"You're welcome.\""}],
+        "options": [{"text": "\"Hi,\" said Ben. \"Hi,\" said Ava."}, {"text": "\"It is raining, and it rained yesterday as well,\" said Ben."}, {"text": "\"I am a selfish person,\" said Ben."}, {"text": "\"I told Coach you'd run in my place,\" Ben said. \"You're welcome.\""}],
         "answer": 3,
         "hints": [
           "After which line does Ava have a new problem?",

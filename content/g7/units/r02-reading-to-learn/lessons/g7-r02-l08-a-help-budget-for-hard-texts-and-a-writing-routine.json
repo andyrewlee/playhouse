@@ -102,7 +102,7 @@
       {
         "type": "choose",
         "say": "Priya has reread the first stanza and the subtitle. She still can't picture stars in a sheet of glass. What is her best next step?",
-        "options": [{"text": "Pay 3 coins to talk through the poem."}, {"text": "Skip to the last stanza and guess."}, {"text": "Ask a friend for a summary."}, {"text": "Read the biography, which describes glass plates."}],
+        "options": [{"text": "Pay 3 coins to talk through the poem from the start."}, {"text": "Skip to the last stanza and guess."}, {"text": "Ask a friend for a summary."}, {"text": "Read the biography, which describes glass plates."}],
         "answer": 3,
         "hints": [
           "Has she used up the free fixes yet?",
@@ -122,7 +122,7 @@
       {
         "type": "choose",
         "say": "The poem says men \"used her columns as a measuring tape\". What does the biography say this measuring tape was?",
-        "options": [{"text": "Her rule that links a star's rhythm to its true brightness"}, {"text": "A long ruler kept at the observatory"}, {"text": "A list of the brightest stars"}, {"text": "The distance between two glass plates"}],
+        "options": [{"text": "Her rule that links a star's rhythm to its true brightness"}, {"text": "A long ruler kept at the observatory"}, {"text": "A list of the brightest stars"}, {"text": "The distance between two glass plates in the collection"}],
         "answer": 0,
         "hints": [
           "What did astronomers work out with her numbers?",
@@ -142,7 +142,7 @@
       {
         "type": "choose",
         "say": "\"Hers, for a long time, was small print.\" Which detail in the biography supports this line best?",
-        "options": [{"text": "She worked with thousands of glass plates."}, {"text": "A mathematician wanted to nominate her and didn't know that she had died."}, {"text": "One telescope was in Peru."}, {"text": "She published her finding in 1912."}],
+        "options": [{"text": "She worked with thousands of glass plates and was paid by the hour for it."}, {"text": "A mathematician wanted to nominate her and didn't know that she had died."}, {"text": "One telescope was in Peru."}, {"text": "She published her finding in 1912."}],
         "answer": 1,
         "hints": [
           "What does small print say about how well known a person is?",

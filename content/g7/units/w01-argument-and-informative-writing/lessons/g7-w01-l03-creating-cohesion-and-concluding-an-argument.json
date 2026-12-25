@@ -144,7 +144,7 @@
       {
         "type": "choose",
         "say": "An argument for a bike lane gave two reasons: safer rides and less traffic. Which ending follows from it?",
-        "options": [{"text": "Bike lanes also make people healthier, so build one."}, {"text": "A bike lane would protect riders and clear the road, so the council should vote yes in May."}, {"text": "That is why we should build it. The end."}, {"text": "Bike lanes are safe. Bike lanes are safe for riders."}],
+        "options": [{"text": "Bike lanes also make people healthier and happier, so the town should build one soon."}, {"text": "A bike lane would protect riders and clear the road, so the council should vote yes in May."}, {"text": "That is why we should build it. The end."}, {"text": "Bike lanes are safe. Bike lanes are safe for riders."}],
         "answer": 1,
         "hints": [
           "Which reasons must the ending touch?",

@@ -98,7 +98,7 @@
       {
         "type": "choose",
         "say": "Italy was in an alliance with Germany and Austria-Hungary, yet it stayed out in 1914. What does that do to the claim \"The alliances caused the war\"?",
-        "options": [{"text": "It proves that alliances had no effect."}, {"text": "It proves that Italy caused the war."}, {"text": "It weakens it, because leaders could still choose what to do about a promise."}, {"text": "It makes no difference, because Italy was far away."}],
+        "options": [{"text": "It proves that alliances had no effect."}, {"text": "It proves that Italy caused the war."}, {"text": "It weakens it, because leaders could still choose what to do about a promise."}, {"text": "It makes no difference to the claim, because Italy was far from the fighting."}],
         "answer": 2,
         "hints": [
           "Did the promise force Italy to fight?",
@@ -108,7 +108,7 @@
       {
         "type": "choose",
         "say": "Which sentence weighs the causes, and doesn't only list them?",
-        "options": [{"text": "There were alliances, arms, empires and nationalism."}, {"text": "The shooting decided when, but war plans made it spread, because no one dared to wait."}, {"text": "A driver took a wrong turn in Sarajevo."}, {"text": "Every cause mattered exactly as much as every other."}],
+        "options": [{"text": "There were alliances, arms, empires and nationalism."}, {"text": "The shooting decided when, but war plans made it spread, because no one dared to wait."}, {"text": "A driver took a wrong turn in Sarajevo."}, {"text": "Every cause mattered exactly as much as every other, so nobody can say more than that."}],
         "answer": 1,
         "hints": [
           "Which one says what each cause did?",
@@ -118,7 +118,7 @@
       {
         "type": "choose",
         "say": "Germany planned to beat France fast, before Russia was ready. Why did that plan make peace harder once Russia called up its army?",
-        "options": [{"text": "It meant that Russia had already lost."}, {"text": "It meant that France had to join Germany."}, {"text": "It gave everybody more time to talk."}, {"text": "Every day that Germany waited seemed to bring its defeat nearer."}],
+        "options": [{"text": "It meant that Russia had already lost."}, {"text": "It meant that France would have to join the German side."}, {"text": "It gave everybody more time to talk."}, {"text": "Every day that Germany waited seemed to bring its defeat nearer."}],
         "answer": 3,
         "hints": [
           "What did the plan need Russia to be?",
@@ -138,7 +138,7 @@
       {
         "type": "choose",
         "say": "In 1919 the winners made Germany take the blame, give up land and pay a huge sum. Which effect of that did many people fear?",
-        "options": [{"text": "Anger in Germany could help to bring on another war."}, {"text": "Germany would forget the war too soon."}, {"text": "Germany would become too friendly with France."}, {"text": "The old empires would all come back."}],
+        "options": [{"text": "Anger in Germany could help to bring on another war."}, {"text": "Germany would forget the war too soon."}, {"text": "Germany would become too friendly with France and Britain."}, {"text": "The old empires would all come back."}],
         "answer": 0,
         "hints": [
           "How do people feel about a peace they think is unfair?",

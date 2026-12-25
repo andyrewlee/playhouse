@@ -83,7 +83,7 @@
       {
         "type": "choose",
         "say": "Your pulse goes from 80 to 160 when you run. What does that do for a muscle cell?",
-        "options": [{"text": "It gives the cell twice as much blood to keep."}, {"text": "It makes the cell twice as big."}, {"text": "It brings sugar and oxygen, and takes carbon dioxide away, more often."}, {"text": "It cools the cell so that it can rest."}],
+        "options": [{"text": "It gives the cell twice as much blood, and the cell stores it for later."}, {"text": "It makes the cell twice as big."}, {"text": "It brings sugar and oxygen, and takes carbon dioxide away, more often."}, {"text": "It cools the cell so that it can rest."}],
         "answer": 2,
         "hints": [
           "What does blood carry to a cell, and what does it carry off?",
@@ -103,7 +103,7 @@
       {
         "type": "choose",
         "say": "Two people run hard for 2 minutes. After 2 minutes of rest, A has gone from 170 to 100, and B from 170 to 140. What is the best reading?",
-        "options": [{"text": "B is fitter, because B's heart is still working."}, {"text": "A didn't run at all."}, {"text": "Their resting pulses must be equal."}, {"text": "A recovers faster, which often goes with regular exercise."}],
+        "options": [{"text": "B is fitter, because B's heart is still working hard for longer."}, {"text": "A didn't run at all."}, {"text": "Their resting pulses must be equal."}, {"text": "A recovers faster, which often goes with regular exercise."}],
         "answer": 3,
         "hints": [
           "Whose pulse fell more in the same time?",
@@ -123,7 +123,7 @@
       {
         "type": "choose",
         "say": "You hold your breath. What mostly makes you want to breathe again?",
-        "options": [{"text": "Carbon dioxide is building up in your blood."}, {"text": "Your lungs are empty."}, {"text": "Your blood has run out of oxygen."}, {"text": "Your heart has stopped to wait."}],
+        "options": [{"text": "Carbon dioxide is building up in your blood."}, {"text": "Your lungs are empty."}, {"text": "Your blood has run completely out of oxygen."}, {"text": "Your heart has stopped to wait."}],
         "answer": 0,
         "hints": [
           "What do cells go on making while you hold your breath?",
@@ -133,7 +133,7 @@
       {
         "type": "choose",
         "say": "Which sentence is the best evidence that systems work together?",
-        "options": [{"text": "Exercise makes me tired."}, {"text": "My pulse at rest is 78."}, {"text": "The heart is an important organ."}, {"text": "My pulse and my breathing both rose while my legs worked, and both fell when I stopped."}],
+        "options": [{"text": "Exercise makes me tired."}, {"text": "My pulse at rest is 78 beats a minute, and my heart is a very strong and important organ."}, {"text": "The heart is an important organ."}, {"text": "My pulse and my breathing both rose while my legs worked, and both fell when I stopped."}],
         "answer": 3,
         "hints": [
           "Which sentences are about only one thing?",

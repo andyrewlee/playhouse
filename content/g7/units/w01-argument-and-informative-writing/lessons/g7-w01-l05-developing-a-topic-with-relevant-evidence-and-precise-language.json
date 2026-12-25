@@ -115,7 +115,7 @@
       {
         "type": "choose",
         "say": "Which sentence teaches the most?",
-        "options": [{"text": "A really big wave hit a town a long time ago."}, {"text": "In 1946, a wave as tall as a two-story house struck Hilo, Hawaii."}, {"text": "An enormous, gigantic wave hit a town in the past."}, {"text": "A terrible natural disaster affected many people."}],
+        "options": [{"text": "A really big wave hit a town a long time ago."}, {"text": "In 1946, a wave as tall as a two-story house struck Hilo, Hawaii."}, {"text": "An enormous, gigantic, truly huge wave once hit a town by the sea."}, {"text": "A terrible natural disaster affected many people."}],
         "answer": 1,
         "hints": [
           "Which one tells when, where and how big?",
@@ -125,7 +125,7 @@
       {
         "type": "choose",
         "say": "Which sentence explains its expert word best for a new reader?",
-        "options": [{"text": "The luthier, a person who makes and repairs stringed instruments, fixed the violin."}, {"text": "The luthier fixed the instrument."}, {"text": "The luthier, a skilled luthier, fixed the violin."}, {"text": "The person who does that fixed the violin."}],
+        "options": [{"text": "The luthier, a person who makes and repairs stringed instruments, fixed the violin."}, {"text": "The luthier fixed the instrument."}, {"text": "The luthier, a very skilled luthier with years of practice, fixed the violin."}, {"text": "The person who does that fixed the violin."}],
         "answer": 0,
         "hints": [
           "Which ones use the expert word?",
@@ -135,7 +135,7 @@
       {
         "type": "choose",
         "say": "The coach's exact words were: \"We lost because we stopped passing.\" Which sentence quotes them correctly?",
-        "options": [{"text": "The coach said \"they lost because of bad passing.\""}, {"text": "\"We lost because we stopped passing.\""}, {"text": "The coach said the team lost \"because we stopped passing.\""}, {"text": "The coach said that \"nobody passed the ball.\""}],
+        "options": [{"text": "The coach said \"they lost the game because of bad passing.\""}, {"text": "\"We lost because we stopped passing.\""}, {"text": "The coach said the team lost \"because we stopped passing.\""}, {"text": "The coach said that \"nobody passed the ball.\""}],
         "answer": 2,
         "hints": [
           "Check the words inside the marks, one at a time. Are they the coach's?",

@@ -128,7 +128,7 @@
       {
         "type": "choose",
         "say": "One section ends: \"A full glacier weighs millions of tons.\" The next is How Glaciers Shape the Land. Which first sentence links them best?",
-        "options": [{"text": "Because it is so heavy, a glacier grinds down the rock beneath it."}, {"text": "Glaciers shape the land in many ways."}, {"text": "Next, here is some more about glaciers."}, {"text": "Yosemite Valley is in California."}],
+        "options": [{"text": "Because it is so heavy, a glacier grinds down the rock beneath it."}, {"text": "Glaciers shape the land in many ways, and this section is about them."}, {"text": "Next, here is some more about glaciers."}, {"text": "Yosemite Valley is in California."}],
         "answer": 0,
         "hints": [
           "What idea does the first section leave you with?",
@@ -138,7 +138,7 @@
       {
         "type": "choose",
         "say": "Where does \"in other words\" belong?",
-        "options": [{"text": "The bus was late. ___, we missed the show."}, {"text": "Mix the flour and eggs. ___, add the milk."}, {"text": "Cats sleep a lot. ___, dogs need long walks."}, {"text": "The trip takes 86,400 seconds. ___, it takes a whole day."}],
+        "options": [{"text": "The bus was late. ___, we missed the show."}, {"text": "Mix the flour and the eggs well. ___, add the milk."}, {"text": "Cats sleep a lot. ___, dogs need long walks."}, {"text": "The trip takes 86,400 seconds. ___, it takes a whole day."}],
         "answer": 3,
         "hints": [
           "Which second sentence says the same thing in an easier way?",
@@ -148,7 +148,7 @@
       {
         "type": "choose",
         "say": "A report has three sections: how paper was invented, how it is made today and how it is recycled. Which conclusion follows from it?",
-        "options": [{"text": "Paper is amazing, and everyone should use less of it."}, {"text": "From an early invention to modern mills and recycling bins, paper keeps changing, and knowing how helps people use it well."}, {"text": "Paper was invented in China long ago."}, {"text": "Paper also comes in many colors, and some banknotes are made of cotton."}],
+        "options": [{"text": "Paper is amazing, and everyone should use less of it."}, {"text": "From an early invention to modern mills and recycling bins, paper keeps changing, and knowing how helps people use it well."}, {"text": "Paper was invented in China long ago."}, {"text": "Paper also comes in many colors and weights, and some of the banknotes that people carry are made of cotton and not wood."}],
         "answer": 1,
         "hints": [
           "Does the conclusion touch all three sections?",

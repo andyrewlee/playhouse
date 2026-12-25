@@ -77,7 +77,7 @@
       {
         "type": "choose",
         "say": "After ten years of catching the biggest, the fish are smaller on average. A friend says, \"Then each fish must have shrunk.\" What is the best reply?",
-        "options": [{"text": "Yes, from being chased."}, {"text": "No, the scale is wrong."}, {"text": "No. The small ones were left to have young, and the young took after them."}, {"text": "Yes, but only the old ones."}],
+        "options": [{"text": "Yes, from being chased."}, {"text": "No, the scale is wrong."}, {"text": "No. The small ones were left to have young, and the young took after them."}, {"text": "Yes. Being chased every year wears a fish down, and the old ones shrink most."}],
         "answer": 2,
         "hints": [
           "Who were the parents each year?",
@@ -112,7 +112,7 @@
       {
         "type": "choose",
         "say": "A test uses three kinds of tank: take the largest fish, take the smallest, and take fish at random. What is the random tank for?",
-        "options": [{"text": "It gives the workers a rest."}, {"text": "It makes the fish grow faster."}, {"text": "It shows which rule is the kindest."}, {"text": "It shows what happens when size isn't being chosen."}],
+        "options": [{"text": "It gives the workers a rest."}, {"text": "It makes the fish in the other two tanks grow faster."}, {"text": "It shows which rule is the kindest."}, {"text": "It shows what happens when size isn't being chosen."}],
         "answer": 3,
         "hints": [
           "What is different about how fish are taken from it?",
@@ -132,7 +132,7 @@
       {
         "type": "choose",
         "say": "Droughts came in 1977 and in 2004. Deep beaks won the first time and lost the second. What had changed?",
-        "options": [{"text": "A bigger finch now took most of the big seeds."}, {"text": "The second drought wasn't a real one."}, {"text": "Beaks were no longer passed on."}, {"text": "The finches remembered the first drought."}],
+        "options": [{"text": "A bigger finch now took most of the big seeds."}, {"text": "The second drought wasn't a real one."}, {"text": "Beaks were no longer passed on from parents to young."}, {"text": "The finches remembered the first drought."}],
         "answer": 0,
         "hints": [
           "What do deep beaks help with?",

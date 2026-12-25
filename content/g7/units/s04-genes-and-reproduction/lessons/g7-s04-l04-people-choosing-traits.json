@@ -108,7 +108,7 @@
       {
         "type": "choose",
         "say": "Every plant in a field is a copy of one plant. You choose the best ten each year as parents. What will happen to the average?",
-        "options": [{"text": "It will climb quickly."}, {"text": "It will climb slowly."}, {"text": "It will drop every year."}, {"text": "It won't move much, because there is no variety to choose from."}],
+        "options": [{"text": "It will climb quickly."}, {"text": "It will climb slowly, because the best ten are chosen every time."}, {"text": "It will drop every year."}, {"text": "It won't move much, because there is no variety to choose from."}],
         "answer": 3,
         "hints": [
           "Do the best ten have different genes from the rest?",
@@ -118,7 +118,7 @@
       {
         "type": "choose",
         "say": "You bred only from the two sweetest plants. Now a mold kills nearly all of them. What probably went wrong?",
-        "options": [{"text": "Sweet plants always catch mold."}, {"text": "Choosing wore out their genes."}, {"text": "The plants that could fight the mold weren't chosen as parents."}, {"text": "The mold changed the plants' genes."}],
+        "options": [{"text": "Sweet plants always catch mold."}, {"text": "Choosing wore out their genes."}, {"text": "The plants that could fight the mold weren't chosen as parents."}, {"text": "The mold changed the plants' genes so that they couldn't fight."}],
         "answer": 2,
         "hints": [
           "What did you check when you picked parents?",
@@ -128,7 +128,7 @@
       {
         "type": "choose",
         "say": "Which is a criterion that two strangers could check and agree on?",
-        "options": [{"text": "Nine of ten hens stay healthy through a week at 35 degrees."}, {"text": "The hens must be happy."}, {"text": "The hens should lay plenty of eggs."}, {"text": "The hens must cost very little."}],
+        "options": [{"text": "Nine of ten hens stay healthy through a week at 35 degrees."}, {"text": "The hens must be happy."}, {"text": "The hens should lay plenty of eggs and be happy in warm weather."}, {"text": "The hens must cost very little."}],
         "answer": 0,
         "hints": [
           "Which words could mean different things to different people?",
@@ -138,7 +138,7 @@
       {
         "type": "choose",
         "say": "A seed company's page says its corn is safe. Which source would help you most to check?",
-        "options": [{"text": "Another page from the same company"}, {"text": "An ad with a farmer's smiling face"}, {"text": "A post that says all modified food is poison"}, {"text": "A study by scientists the company doesn't pay, with its data shown"}],
+        "options": [{"text": "Another page from the same company"}, {"text": "An ad with a farmer's smiling face"}, {"text": "A post with thousands of likes that says all modified food is poison"}, {"text": "A study by scientists the company doesn't pay, with its data shown"}],
         "answer": 3,
         "hints": [
           "Who gains if you believe each one?",

@@ -83,7 +83,7 @@
       {
         "type": "choose",
         "say": "A poison blocks oxygen. The recipe, the ribosomes and the pieces are all fine. Why does protein building stop?",
-        "options": [{"text": "Ribosomes breathe oxygen themselves."}, {"text": "The recipe falls apart without oxygen."}, {"text": "The membrane closes for good."}, {"text": "Mitochondria can't make enough energy to link the pieces."}],
+        "options": [{"text": "Ribosomes breathe oxygen themselves."}, {"text": "The recipe in the nucleus falls apart when there is no oxygen."}, {"text": "The membrane closes for good."}, {"text": "Mitochondria can't make enough energy to link the pieces."}],
         "answer": 3,
         "hints": [
           "Which part of the paper cell used the oxygen slips?",
@@ -119,7 +119,7 @@
       {
         "type": "choose",
         "say": "Why does the cell copy the recipe and not send out the DNA?",
-        "options": [{"text": "The only full set of instructions stays safe."}, {"text": "DNA is too heavy to move."}, {"text": "Ribosomes can read only small letters."}, {"text": "The copy has more information."}],
+        "options": [{"text": "The only full set of instructions stays safe."}, {"text": "DNA is too heavy to move."}, {"text": "Ribosomes can read only very small pieces of paper."}, {"text": "The copy has more information."}],
         "answer": 0,
         "hints": [
           "What could happen to a cookbook in a busy kitchen?",
@@ -129,7 +129,7 @@
       {
         "type": "choose",
         "say": "After a meal, a beta cell lets out insulin. What tells it to?",
-        "options": [{"text": "The brain counts the bites."}, {"text": "The stomach sends it a protein recipe."}, {"text": "The nucleus sees the food."}, {"text": "More sugar comes in, so its mitochondria make more energy."}],
+        "options": [{"text": "The brain counts the bites and sends the pancreas an order for insulin."}, {"text": "The stomach sends it a protein recipe."}, {"text": "The nucleus sees the food."}, {"text": "More sugar comes in, so its mitochondria make more energy."}],
         "answer": 3,
         "hints": [
           "What reaches the blood after you eat?",
@@ -139,7 +139,7 @@
       {
         "type": "choose",
         "say": "Someone says that the nucleus is the boss of the cell. Which fact goes against it best?",
-        "options": [{"text": "The nucleus is near the middle."}, {"text": "Signals from outside the cell help decide which recipes are copied."}, {"text": "The nucleus holds the DNA."}, {"text": "All cells are small."}],
+        "options": [{"text": "The nucleus is near the middle of the cell and is easy to see when it is stained."}, {"text": "Signals from outside the cell help decide which recipes are copied."}, {"text": "The nucleus holds the DNA."}, {"text": "All cells are small."}],
         "answer": 1,
         "hints": [
           "What would a boss who depends on nobody look like?",

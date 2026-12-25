@@ -102,7 +102,7 @@
       {
         "type": "choose",
         "say": "An editor cuts A fight over the Eastern Scheldt. Which idea disappears from the article?",
-        "options": [{"text": "The storm killed many people."}, {"text": "The coast was made shorter."}, {"text": "The sea may rise in the future."}, {"text": "Safety had to be balanced with nature and people's jobs."}],
+        "options": [{"text": "The storm killed many people."}, {"text": "The coast was made shorter by building dams across it."}, {"text": "The sea may rise in the future."}, {"text": "Safety had to be balanced with nature and people's jobs."}],
         "answer": 3,
         "hints": [
           "Who protested in that section, and why?",
@@ -112,7 +112,7 @@
       {
         "type": "choose",
         "say": "Why does the article put the flood before the Delta Committee?",
-        "options": [{"text": "Floods are more exciting than committees."}, {"text": "The flood is the reason the committee was formed."}, {"text": "The committee was formed before the flood."}, {"text": "The article is in order of importance."}],
+        "options": [{"text": "Floods are more exciting to read about than committees are."}, {"text": "The flood is the reason the committee was formed."}, {"text": "The committee was formed before the flood."}, {"text": "The article is in order of importance."}],
         "answer": 1,
         "hints": [
           "When was the committee formed?",
@@ -139,7 +139,7 @@
       {
         "type": "choose",
         "say": "The radio script says \"more than eighteen hundred people.\" The article says 1,836. What is the best reason for the difference?",
-        "options": [{"text": "A listener can take in a round number at once, but a reader can stop and study an exact one."}, {"text": "The radio makers didn't know the number."}, {"text": "The article made the number larger."}, {"text": "Radio is not allowed to give exact numbers."}],
+        "options": [{"text": "A listener can take in a round number at once, but a reader can stop and study an exact one."}, {"text": "The radio makers didn't know the number."}, {"text": "The article made the number larger, so that readers would take the storm more seriously."}, {"text": "Radio is not allowed to give exact numbers."}],
         "answer": 0,
         "hints": [
           "Can a listener go back and look at the number?",
@@ -149,7 +149,7 @@
       {
         "type": "choose",
         "say": "You move the three seconds of silence to after Pieter's lines about the gates. What does the show lose?",
-        "options": [{"text": "The facts about the barrier"}, {"text": "The sound of the storm"}, {"text": "The moment that makes listeners feel the weight of the deaths"}, {"text": "Anna's memory of the attic"}],
+        "options": [{"text": "The facts about how the barrier's gates open and close"}, {"text": "The sound of the storm"}, {"text": "The moment that makes listeners feel the weight of the deaths"}, {"text": "Anna's memory of the attic"}],
         "answer": 2,
         "hints": [
           "What does the narrator say right after the silence now?",
@@ -159,7 +159,7 @@
       {
         "type": "choose",
         "say": "Which ending matches its version?",
-        "options": [{"text": "The article ends with a survivor who sleeps well."}, {"text": "The article ends by looking ahead, and the radio show ends with one person's peace."}, {"text": "The radio show ends with plans for the next century."}, {"text": "Both end with a warning about rising seas."}],
+        "options": [{"text": "The article ends with a survivor who sleeps well, and the radio show with plans for later."}, {"text": "The article ends by looking ahead, and the radio show ends with one person's peace."}, {"text": "The radio show ends with plans for the next century."}, {"text": "Both end with a warning about rising seas."}],
         "answer": 1,
         "hints": [
           "Who speaks last on the radio?",

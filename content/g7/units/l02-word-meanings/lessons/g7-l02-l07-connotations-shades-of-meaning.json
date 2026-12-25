@@ -126,7 +126,7 @@
       {
         "type": "choose",
         "say": "You want people to adopt a very thin dog, and you must be honest. Which sentence works best?",
-        "options": [{"text": "This scrawny mutt needs a home."}, {"text": "This slender, gentle dog needs a home and regular meals."}, {"text": "This plump, healthy dog needs a home."}, {"text": "This dog needs a home."}],
+        "options": [{"text": "This scrawny mutt needs a home."}, {"text": "This slender, gentle dog needs a home and regular meals."}, {"text": "This plump, healthy dog has never missed a single meal."}, {"text": "This dog needs a home."}],
         "answer": 1,
         "hints": [
           "Which sentences hide or change a fact?",
@@ -136,7 +136,7 @@
       {
         "type": "choose",
         "say": "Writer A: The crowd poured into the street to celebrate. Writer B: The mob spilled into the street and made a racket. Which facts do both writers agree on?",
-        "options": [{"text": "The people were dangerous."}, {"text": "The people had a good reason to be there."}, {"text": "Neighbors were upset by the noise."}, {"text": "Many people went into the street and were noisy or joyful."}],
+        "options": [{"text": "The people were dangerous."}, {"text": "The people had a good reason to be out in the street that day."}, {"text": "Neighbors were upset by the noise."}, {"text": "Many people went into the street and were noisy or joyful."}],
         "answer": 3,
         "hints": [
           "What plain word is under both \"crowd\" and \"mob\"?",
@@ -156,7 +156,7 @@
       {
         "type": "choose",
         "say": "Your cousin asks what you think of a story that drags. Which reply is honest and diplomatic?",
-        "options": [{"text": "The start is strong. The middle could move faster."}, {"text": "It's perfect. Don't change a word."}, {"text": "It's boring."}, {"text": "I haven't read it yet."}],
+        "options": [{"text": "The start is strong. The middle could move faster."}, {"text": "It's perfect as it is. Don't change one single word."}, {"text": "It's boring."}, {"text": "I haven't read it yet."}],
         "answer": 0,
         "hints": [
           "Which replies tell the truth?",

@@ -108,7 +108,7 @@
       {
         "type": "choose",
         "say": "Omar gripped the rope. When he was six, he had fallen from one just like it. ___ Which sentence brings the reader back most clearly?",
-        "options": [{"text": "His arm had been in a cast for weeks."}, {"text": "It had been a hot day."}, {"text": "Now he wrapped his legs around the knot and climbed."}, {"text": "His mother had driven him to the doctor."}],
+        "options": [{"text": "His arm had been in a cast for weeks after that summer."}, {"text": "It had been a hot day."}, {"text": "Now he wrapped his legs around the knot and climbed."}, {"text": "His mother had driven him to the doctor."}],
         "answer": 2,
         "hints": [
           "Which sentences are still inside the memory?",
@@ -153,7 +153,7 @@
       {
         "type": "choose",
         "say": "Max finds a wallet, almost keeps it, then returns it. Which ending reflects without preaching?",
-        "options": [{"text": "Honesty is the best policy."}, {"text": "Then Max went home. The end."}, {"text": "Max walked home past the shop windows, and for once he didn't mind his own reflection."}, {"text": "Suddenly Max won the lottery."}],
+        "options": [{"text": "Max had learned that day that honesty is the best policy, and that everyone should be honest."}, {"text": "Then Max went home. The end."}, {"text": "Max walked home past the shop windows, and for once he didn't mind his own reflection."}, {"text": "Suddenly Max won the lottery."}],
         "answer": 2,
         "hints": [
           "Which one could be glued to any story about honesty?",

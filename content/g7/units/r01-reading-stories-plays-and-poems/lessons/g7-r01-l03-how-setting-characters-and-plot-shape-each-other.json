@@ -99,7 +99,7 @@
       {
         "type": "choose",
         "say": "Which two things together put the cousins in danger?",
-        "options": [{"text": "The cold air, and Junie's quietness"}, {"text": "The heavy buckets, and Aunt Ro's rule"}, {"text": "The fog and tide, and Eli losing track of time"}, {"text": "The phone, and the mussel shells"}],
+        "options": [{"text": "The cold air, and Junie's quietness"}, {"text": "The heavy buckets, and Aunt Ro's rule about eleven"}, {"text": "The fog and tide, and Eli losing track of time"}, {"text": "The phone, and the mussel shells"}],
         "answer": 2,
         "hints": [
           "What did the sea and the sky do?",
@@ -119,7 +119,7 @@
       {
         "type": "choose",
         "say": "Why does knowing about mussels help Junie more than a map helps Eli?",
-        "options": [{"text": "Mussels are easier to see in fog than land."}, {"text": "The map is out of date."}, {"text": "Junie likes animals more than phones."}, {"text": "Mussels mark the high ground, and the map can't show the rising water."}],
+        "options": [{"text": "Mussels are easier to see in fog than land."}, {"text": "The map is years out of date, and it leaves out the mussel beds."}, {"text": "Junie likes animals more than phones."}, {"text": "Mussels mark the high ground, and the map can't show the rising water."}],
         "answer": 3,
         "hints": [
           "What does Eli's map show? What does it leave out?",
@@ -129,7 +129,7 @@
       {
         "type": "choose",
         "say": "Suppose the fog never came. What would most likely be lost from the story?",
-        "options": [{"text": "The rule about being back by eleven"}, {"text": "Junie showing what the island had taught her"}, {"text": "Eli thinking tide times are silly"}, {"text": "The clams in the buckets"}],
+        "options": [{"text": "The rule about being back by eleven o'clock"}, {"text": "Junie showing what the island had taught her"}, {"text": "Eli thinking tide times are silly"}, {"text": "The clams in the buckets"}],
         "answer": 1,
         "hints": [
           "What could Eli see before the fog?",
@@ -154,7 +154,7 @@
       {
         "type": "choose",
         "say": "Which sentence explains how setting, character and plot work together here?",
-        "options": [{"text": "Island life taught Junie to listen, so she can lead them home, and Eli learns to respect the tide."}, {"text": "The story is set on an island with a causeway."}, {"text": "Eli and Junie go clamming, get lost and come home."}, {"text": "Junie is quiet, and Eli is from Boston."}],
+        "options": [{"text": "Island life taught Junie to listen, so she can lead them home, and Eli learns to respect the tide."}, {"text": "The story is set on an island with a causeway."}, {"text": "Eli and Junie go clamming on an island, get lost in the fog on the flats and come home late but safe."}, {"text": "Junie is quiet, and Eli is from Boston."}],
         "answer": 0,
         "hints": [
           "Which ones tell only a place, a plot or a person?",

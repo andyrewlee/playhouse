@@ -112,7 +112,7 @@
       {
         "type": "choose",
         "say": "A shaved patch on a Siamese cat grows back white under a warm jacket. What does this show?",
-        "options": [{"text": "The jacket changed the cat's genes."}, {"text": "The same genes gave a different color where the skin was warmer."}, {"text": "The cat was getting old."}, {"text": "White dye came off the jacket."}],
+        "options": [{"text": "The jacket changed the genes in that part of the cat's skin."}, {"text": "The same genes gave a different color where the skin was warmer."}, {"text": "The cat was getting old."}, {"text": "White dye came off the jacket."}],
         "answer": 1,
         "hints": [
           "Where on the cat does the fur usually grow dark?",
@@ -132,7 +132,7 @@
       {
         "type": "choose",
         "say": "A country's adults became 10 cm taller, on average, in 80 years. Why isn't a change in genes the likely cause?",
-        "options": [{"text": "Height has nothing to do with genes."}, {"text": "Genes never change."}, {"text": "Eighty years is only a few generations, and food and health changed a lot."}, {"text": "Ten centimeters is too little to notice."}],
+        "options": [{"text": "Height has nothing to do with genes, because children eat what their parents eat."}, {"text": "Genes never change."}, {"text": "Eighty years is only a few generations, and food and health changed a lot."}, {"text": "Ten centimeters is too little to notice."}],
         "answer": 2,
         "hints": [
           "How many times could genes be passed on in 80 years?",

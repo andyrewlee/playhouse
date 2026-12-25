@@ -103,7 +103,7 @@
       {
         "type": "choose",
         "say": "The story moves the name \"Dust Bowl\" one day early. What does the scene gain?",
-        "options": [{"text": "Readers learn the correct date of the news report."}, {"text": "The storm seems less serious."}, {"text": "Della hears the name just when it fits what she lived through."}, {"text": "The author avoids having to do research."}],
+        "options": [{"text": "Readers learn the correct date on which the news report was printed."}, {"text": "The storm seems less serious."}, {"text": "Della hears the name just when it fits what she lived through."}, {"text": "The author avoids having to do research."}],
         "answer": 2,
         "hints": [
           "What has Della just seen when the radio speaks?",
@@ -123,7 +123,7 @@
       {
         "type": "choose",
         "say": "Papa wants to go to California, and Mama wants to stay. A reader says, \"So most families left.\" What would you show that reader?",
-        "options": [{"text": "The part where Papa turns his hat"}, {"text": "The part where the truck sparks"}, {"text": "The date of the storm"}, {"text": "The history's line that most families did not leave"}],
+        "options": [{"text": "The part where Papa turns his hat and says nothing"}, {"text": "The part where the truck sparks"}, {"text": "The date of the storm"}, {"text": "The history's line that most families did not leave"}],
         "answer": 3,
         "hints": [
           "Can one made-up family show what most people did?",
@@ -133,7 +133,7 @@
       {
         "type": "choose",
         "say": "Which sentence best begins a comparison of the two texts?",
-        "options": [{"text": "Black Sunday is a story about Della."}, {"text": "Both texts show the storm's power, but the story makes you feel it and the history explains it."}, {"text": "The history account has many facts."}, {"text": "I liked the story better than the history."}],
+        "options": [{"text": "Black Sunday is a story about Della."}, {"text": "Both texts show the storm's power, but the story makes you feel it and the history explains it."}, {"text": "The history account has many facts, and the story has a girl named Della, her parents and a truck."}, {"text": "I liked the story better than the history."}],
         "answer": 1,
         "hints": [
           "Which sentences are about only one text?",

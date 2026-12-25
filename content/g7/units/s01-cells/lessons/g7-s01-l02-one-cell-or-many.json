@@ -80,7 +80,7 @@
       {
         "type": "choose",
         "say": "Neither balloon fills after an hour. What is the best next step?",
-        "options": [{"text": "Check the date on the yeast and the heat of the water, and try again."}, {"text": "Write that yeast isn't alive."}, {"text": "Write down what you had expected to see."}, {"text": "Add sugar to the second bottle too."}],
+        "options": [{"text": "Check the date on the yeast and the heat of the water, and try again."}, {"text": "Write that yeast isn't alive."}, {"text": "Write down what you had expected to see."}, {"text": "Add more sugar and more yeast to both of the bottles, and wait for longer."}],
         "answer": 0,
         "hints": [
           "What could stop living yeast from waking up?",
@@ -106,7 +106,7 @@
       {
         "type": "choose",
         "say": "A cube-shaped cell gets twice as wide. Its surface is 4 times as big, and its inside is 8 times as big. What is the problem?",
-        "options": [{"text": "It has too much surface to protect."}, {"text": "It becomes too light."}, {"text": "Each bit of its inside has less surface to feed it."}, {"text": "Its inside shrinks."}],
+        "options": [{"text": "It has more surface than it needs to protect itself."}, {"text": "It becomes too light."}, {"text": "Each bit of its inside has less surface to feed it."}, {"text": "Its inside shrinks."}],
         "answer": 2,
         "hints": [
           "How does food get into a cell?",
@@ -116,7 +116,7 @@
       {
         "type": "choose",
         "say": "The slime mold is one cell as big as your hand. How does it keep its middle fed?",
-        "options": [{"text": "It has a tiny stomach in the middle."}, {"text": "It stays flat and thin, and its contents flow."}, {"text": "It eats only once a year."}, {"text": "Its cells take turns eating."}],
+        "options": [{"text": "It has a tiny stomach and a heart in the middle."}, {"text": "It stays flat and thin, and its contents flow."}, {"text": "It eats only once a year."}, {"text": "Its cells take turns eating."}],
         "answer": 1,
         "hints": [
           "How far is the middle of a thin sheet from its surface?",
@@ -136,7 +136,7 @@
       {
         "type": "choose",
         "say": "A pond creature is a ball of cells. The outer cells swim, and a few inside make new balls. Neither kind lasts long alone. What is it?",
-        "options": [{"text": "One cell with many walls"}, {"text": "A crowd of single-celled living things"}, {"text": "A many-celled living thing with specialized cells"}, {"text": "Not a living thing at all"}],
+        "options": [{"text": "One cell with many walls"}, {"text": "A crowd of single-celled living things that have met by chance"}, {"text": "A many-celled living thing with specialized cells"}, {"text": "Not a living thing at all"}],
         "answer": 2,
         "hints": [
           "Do all of its cells do the same job?",

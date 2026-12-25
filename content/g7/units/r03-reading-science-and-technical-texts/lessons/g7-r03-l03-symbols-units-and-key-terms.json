@@ -154,7 +154,7 @@
       {
         "type": "choose",
         "say": "A plug says INPUT 120 V ~ 60 Hz. What do the last two symbols tell you?",
-        "options": [{"text": "The current flows one way for 60 hours."}, {"text": "The current reverses direction, 60 cycles each second."}, {"text": "The plug can hold 60 volts."}, {"text": "It uses 60 watts of power."}],
+        "options": [{"text": "The current flows one way for 60 hours, and then it stops."}, {"text": "The current reverses direction, 60 cycles each second."}, {"text": "The plug can hold 60 volts."}, {"text": "It uses 60 watts of power."}],
         "answer": 1,
         "hints": [
           "What does the wavy line stand for?",

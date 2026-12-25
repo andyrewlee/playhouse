@@ -160,7 +160,7 @@
       {
         "type": "choose",
         "say": "You look up a word online. Which page should you trust most?",
-        "options": [{"text": "a known publisher's page with respellings and example sentences"}, {"text": "the first one in the list, marked Sponsored"}, {"text": "a page that asks you to download a word app"}, {"text": "a post where many people liked the answer"}],
+        "options": [{"text": "a known publisher's page with respellings and example sentences"}, {"text": "the first one in the list, marked Sponsored"}, {"text": "a page that asks you to download a free word app before it answers"}, {"text": "a post where many people liked the answer"}],
         "answer": 0,
         "hints": [
           "What parts does a real dictionary entry have?",

@@ -86,7 +86,7 @@
       {
         "type": "choose",
         "say": "Paint cans stood on the stairs. Socks hung from a lamp. Mail was stacked in the bathtub. Nobody could say where anything belonged, because everything had been put down in a haphazard way. What does haphazard mean?",
-        "options": [{"text": "dirty and smelly"}, {"text": "quick and cheerful"}, {"text": "without any plan or order"}, {"text": "on purpose, as a joke"}],
+        "options": [{"text": "dirty and smelly"}, {"text": "quick and cheerful"}, {"text": "without any plan or order"}, {"text": "on purpose, as a joke on visitors"}],
         "answer": 2,
         "hints": [
           "What do the stairs, the lamp and the bathtub have in common?",
@@ -106,7 +106,7 @@
       {
         "type": "choose",
         "say": "Which clue proves best that frugal means careful with money? My grandfather was frugal. He wore a green coat. He saved string, mended his socks twice and never bought what he could borrow. He laughed often.",
-        "options": [{"text": "He was a grandfather."}, {"text": "He wore a green coat."}, {"text": "He laughed often."}, {"text": "He mended his socks and borrowed things."}],
+        "options": [{"text": "He was a grandfather."}, {"text": "He wore a green coat and laughed often."}, {"text": "He laughed often."}, {"text": "He mended his socks and borrowed things."}],
         "answer": 3,
         "hints": [
           "Which details would change if he loved to spend?",
@@ -143,7 +143,7 @@
       {
         "type": "choose",
         "say": "The band had played together for years, but the drummer's last-minute exit sent them back to square one. They had to find a new drummer and learn every song again. What does back to square one mean?",
-        "options": [{"text": "to the start, with the work to do over"}, {"text": "to the place where they first met"}, {"text": "to a smaller stage"}, {"text": "to an old argument"}],
+        "options": [{"text": "to the start, with the work to do over"}, {"text": "to the place where the band had first met"}, {"text": "to a smaller stage"}, {"text": "to an old argument"}],
         "answer": 0,
         "hints": [
           "Forget the words of the phrase. What does the band have to do now?",
@@ -153,7 +153,7 @@
       {
         "type": "choose",
         "say": "A friend reads this and says novel means a book. The engineers tried a novel approach: nobody had ever cooled a computer with seawater before. What would you show your friend?",
-        "options": [{"text": "Engineers don't have time to read books."}, {"text": "The sentence is about seawater, so novel means salty."}, {"text": "Novel follows the word a, so it must be a thing."}, {"text": "Novel describes the approach, and nobody had tried it before."}],
+        "options": [{"text": "Engineers don't have time to read books."}, {"text": "The sentence is about seawater, so novel probably means salty here."}, {"text": "Novel follows the word a, so it must be a thing."}, {"text": "Novel describes the approach, and nobody had tried it before."}],
         "answer": 3,
         "hints": [
           "What job does the word do here? Look at the word after it.",

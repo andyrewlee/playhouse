@@ -95,7 +95,7 @@
       {
         "type": "choose",
         "say": "On a graph of total cost, the hand-copying line starts at zero, and the printing line starts high. What is that height in real life?",
-        "options": [{"text": "The price a buyer pays"}, {"text": "The money spent before the first copy can be sold"}, {"text": "The number of copies sold"}, {"text": "The time a reader needs"}],
+        "options": [{"text": "The price a buyer pays"}, {"text": "The money spent before the first copy can be sold"}, {"text": "The number of copies sold"}, {"text": "The time a reader needs to get through one copy"}],
         "answer": 1,
         "hints": [
           "What does a printer own after one hour of work, and no copies?",
@@ -119,7 +119,7 @@
       {
         "type": "choose",
         "say": "Gutenberg had the great invention and lost his money. What does his story show best?",
-        "options": [{"text": "Inventions seldom work."}, {"text": "Lenders should never be paid back."}, {"text": "Nobody wanted printed books."}, {"text": "An invention also needs money up front and buyers in time."}],
+        "options": [{"text": "Inventions seldom work."}, {"text": "Lenders should never be paid back if a book is beautiful."}, {"text": "Nobody wanted printed books."}, {"text": "An invention also needs money up front and buyers in time."}],
         "answer": 3,
         "hints": [
           "What had to be paid for before one Bible was sold?",
@@ -129,7 +129,7 @@
       {
         "type": "choose",
         "say": "A student in Poland and a doctor in Portugal can argue by letter about one diagram. What made that possible?",
-        "options": [{"text": "Everybody in Europe had learned to read."}, {"text": "The roads had become shorter."}, {"text": "Their printed copies were the same, down to the page."}, {"text": "Scribes had stopped making mistakes."}],
+        "options": [{"text": "Everybody in Europe had learned to read and write by then."}, {"text": "The roads had become shorter."}, {"text": "Their printed copies were the same, down to the page."}, {"text": "Scribes had stopped making mistakes."}],
         "answer": 2,
         "hints": [
           "What might differ between two copies made by hand?",
@@ -139,7 +139,7 @@
       {
         "type": "choose",
         "say": "The Chinese used carved wooden blocks long after movable type was known. Which reason fits best?",
-        "options": [{"text": "Their writing uses thousands of different characters, so the type costs far more to make."}, {"text": "Nobody in China read books."}, {"text": "Wood prints without ink."}, {"text": "Paper was not known there."}],
+        "options": [{"text": "Their writing uses thousands of different characters, so the type costs far more to make."}, {"text": "Nobody in China read books, so it made no difference how fast they were printed."}, {"text": "Wood prints without ink."}, {"text": "Paper was not known there."}],
         "answer": 0,
         "hints": [
           "How many different letters does an alphabet need?",

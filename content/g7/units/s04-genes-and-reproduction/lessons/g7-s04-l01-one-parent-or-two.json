@@ -113,7 +113,7 @@
       {
         "type": "choose",
         "say": "A mold arrives that kills plants with a certain weak point. Which field is most likely to be all alive or all dead afterward?",
-        "options": [{"text": "A field grown from mixed seeds"}, {"text": "A field with ten kinds of strawberry"}, {"text": "A field grown from the runners of one plant"}, {"text": "A wild meadow"}],
+        "options": [{"text": "A field grown from mixed seeds"}, {"text": "A field with ten kinds of strawberry in mixed rows"}, {"text": "A field grown from the runners of one plant"}, {"text": "A wild meadow"}],
         "answer": 2,
         "hints": [
           "Where do all the plants share the same genes?",
@@ -123,7 +123,7 @@
       {
         "type": "choose",
         "say": "Bowers with more blue things get more visits. Which test shows whether blue causes the visits?",
-        "options": [{"text": "Take blue things from some bowers, leave others alone, and count visits."}, {"text": "Find the bluest bower and watch it longer."}, {"text": "Count how many blue things there are in the forest."}, {"text": "Ask which bower people like best."}],
+        "options": [{"text": "Take blue things from some bowers, leave others alone, and count visits."}, {"text": "Find the bluest bower and watch it longer."}, {"text": "Count how many blue things there are in the whole forest, and make a map."}, {"text": "Ask which bower people like best."}],
         "answer": 0,
         "hints": [
           "What could make a strong bird good at collecting and at dancing too?",
@@ -133,7 +133,7 @@
       {
         "type": "choose",
         "say": "A plant spends a lot of its sugar on nectar that it never uses. How could that raise its chance of having young?",
-        "options": [{"text": "Nectar feeds its own seeds."}, {"text": "Nectar keeps its roots wet."}, {"text": "Nectar scares away animals."}, {"text": "Nectar brings insects that carry its pollen to other flowers."}],
+        "options": [{"text": "Nectar feeds its own seeds."}, {"text": "Nectar keeps its roots wet."}, {"text": "Nectar scares away the animals that would eat its flowers."}, {"text": "Nectar brings insects that carry its pollen to other flowers."}],
         "answer": 3,
         "hints": [
           "Who comes for the nectar?",

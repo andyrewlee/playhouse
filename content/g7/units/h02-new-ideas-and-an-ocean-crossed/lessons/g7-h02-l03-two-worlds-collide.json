@@ -85,7 +85,7 @@
       {
         "type": "choose",
         "say": "Why did smallpox kill a far larger share of people in Mexico than in Spain?",
-        "options": [{"text": "Mexico had fewer towns."}, {"text": "The Spanish kept a cure secret."}, {"text": "The disease started in Mexico."}, {"text": "In Spain many adults had lived through it already, and in Mexico nobody had."}],
+        "options": [{"text": "Mexico had fewer towns."}, {"text": "The Spanish knew of a cure for it and kept it secret from everybody in Mexico."}, {"text": "The disease started in Mexico."}, {"text": "In Spain many adults had lived through it already, and in Mexico nobody had."}],
         "answer": 3,
         "hints": [
           "What happens to most people who catch smallpox once and live?",
@@ -120,7 +120,7 @@
       {
         "type": "choose",
         "say": "Cortés wrote to the king in October 1520, while smallpox was reaching the city. He didn't mention it. What is the best thing to conclude?",
-        "options": [{"text": "A source can leave out something important, so look for a second one."}, {"text": "There was no smallpox in 1520."}, {"text": "The Nahua writers made it up."}, {"text": "Nothing in his letters is true."}],
+        "options": [{"text": "A source can leave out something important, so look for a second one."}, {"text": "There can't have been any smallpox in Mexico as early as 1520."}, {"text": "The Nahua writers made it up."}, {"text": "Nothing in his letters is true."}],
         "answer": 0,
         "hints": [
           "What did he want from the reader of his letter?",
@@ -130,7 +130,7 @@
       {
         "type": "choose",
         "say": "The Nahua writers from Tlatelolco say that the Tlatelolcans fought most bravely. How should a historian treat that?",
-        "options": [{"text": "Throw the whole book away."}, {"text": "Accept it, because they were there."}, {"text": "Accept it, because it is written in two languages."}, {"text": "Use the book, and check that claim against other accounts."}],
+        "options": [{"text": "Throw the whole book away."}, {"text": "Accept it, because they were there and historians weren't."}, {"text": "Accept it, because it is written in two languages."}, {"text": "Use the book, and check that claim against other accounts."}],
         "answer": 3,
         "hints": [
           "Which part of the city did the writers come from?",
@@ -140,7 +140,7 @@
       {
         "type": "choose",
         "say": "Somebody calls the Columbian Exchange \"a fair trade\". Which question tests that best?",
-        "options": [{"text": "How many foods went each way?"}, {"text": "Who got to choose what crossed, and who didn't?"}, {"text": "How long did the ships take?"}, {"text": "Which side had better food?"}],
+        "options": [{"text": "How many kinds of food went in each direction?"}, {"text": "Who got to choose what crossed, and who didn't?"}, {"text": "How long did the ships take?"}, {"text": "Which side had better food?"}],
         "answer": 1,
         "hints": [
           "What makes a trade fair?",

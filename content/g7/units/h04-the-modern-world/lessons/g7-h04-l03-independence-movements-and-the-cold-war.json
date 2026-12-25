@@ -70,7 +70,7 @@
       {
         "type": "choose",
         "say": "Some of Gandhi's friends thought salt was too small a thing to protest about. What did they miss?",
-        "options": [{"text": "Salt was worth more than gold."}, {"text": "The British never used salt."}, {"text": "Only the rich had to pay the tax."}, {"text": "Everybody needed it, so everybody could join in, without a weapon."}],
+        "options": [{"text": "Salt was worth more than gold."}, {"text": "The British never used salt."}, {"text": "Only the rich had to pay the salt tax, and they had the most power."}, {"text": "Everybody needed it, so everybody could join in, without a weapon."}],
         "answer": 3,
         "hints": [
           "Whose kitchen has no salt in it?",
@@ -95,7 +95,7 @@
       {
         "type": "choose",
         "say": "The Salt March didn't end the salt law. Which fact is the best evidence that it still mattered?",
-        "options": [{"text": "Gandhi was sixty years old."}, {"text": "The march was 240 miles long."}, {"text": "Millions took part, and newspapers around the world showed how they were treated."}, {"text": "Salt was still sold in shops."}],
+        "options": [{"text": "Gandhi was sixty years old."}, {"text": "The march was about 240 miles long, and it took Gandhi and the others 24 days."}, {"text": "Millions took part, and newspapers around the world showed how they were treated."}, {"text": "Salt was still sold in shops."}],
         "answer": 2,
         "hints": [
           "What did people know in December that they hadn't known in March?",
@@ -121,7 +121,7 @@
       {
         "type": "choose",
         "say": "In the Cold War the United States and the Soviet Union never fought each other directly. How did people in Korea and Vietnam see it?",
-        "options": [{"text": "As real war, with each giant backing a different side"}, {"text": "As a peaceful time"}, {"text": "As a quarrel about the weather"}, {"text": "As something that had nothing to do with them"}],
+        "options": [{"text": "As real war, with each giant backing a different side"}, {"text": "As a peaceful time"}, {"text": "As a quarrel about the weather"}, {"text": "As something far away that had nothing to do with them"}],
         "answer": 0,
         "hints": [
           "What did the two giants do in other people's countries?",
@@ -131,7 +131,7 @@
       {
         "type": "choose",
         "say": "It is 1957, and your new country is offered weapons by both giants. Why might you take neither side?",
-        "options": [{"text": "Because you have no need of any trade"}, {"text": "Because the two giants are the same country"}, {"text": "Because the giants have asked you not to"}, {"text": "Because you have just got free of one power, and don't want another giving you orders"}],
+        "options": [{"text": "Because you already have more weapons than either of the giants could give you"}, {"text": "Because the two giants are the same country"}, {"text": "Because the giants have asked you not to"}, {"text": "Because you have just got free of one power, and don't want another giving you orders"}],
         "answer": 3,
         "hints": [
           "What might the giver ask for in return?",
@@ -141,7 +141,7 @@
       {
         "type": "choose",
         "say": "Britain denied abuse in Kenya's camps in the 1950s, and admitted torture there in 2013. Which sentence explains the change?",
-        "options": [{"text": "The events had changed."}, {"text": "Survivors went to court, and files that had been hidden came out."}, {"text": "Sixty years had gone by."}, {"text": "People are always kinder later on."}],
+        "options": [{"text": "The events had changed."}, {"text": "Survivors went to court, and files that had been hidden came out."}, {"text": "Sixty years had gone by, and time always changes people's minds."}, {"text": "People are always kinder later on."}],
         "answer": 1,
         "hints": [
           "Which answer points to something people did?",

@@ -117,7 +117,7 @@
       {
         "type": "choose",
         "say": "What does cooler fall air do, according to the article?",
-        "options": [{"text": "It paints the leaf red."}, {"text": "It is one of the signals to stop making chlorophyll."}, {"text": "It freezes the green pigment."}, {"text": "It makes carotenoids form."}],
+        "options": [{"text": "It paints the leaf red."}, {"text": "It is one of the signals to stop making chlorophyll."}, {"text": "It freezes the green pigment inside the leaf."}, {"text": "It makes carotenoids form."}],
         "answer": 1,
         "hints": [
           "Find \"signals\" in the article. What do trees do when they get them?",
@@ -127,7 +127,7 @@
       {
         "type": "choose",
         "say": "A town had warm, sunny days and cool nights above freezing. Why should its reds be bright?",
-        "options": [{"text": "Cool nights break down the yellow pigment."}, {"text": "Sunny days protect the chlorophyll."}, {"text": "The trees took in more water at night."}, {"text": "The leaves made plenty of sugar and kept more of it."}],
+        "options": [{"text": "Cool nights break down the yellow pigment."}, {"text": "Sunny days protect the chlorophyll."}, {"text": "The trees took in more water at night than by day."}, {"text": "The leaves made plenty of sugar and kept more of it."}],
         "answer": 3,
         "hints": [
           "What is red pigment made from?",
@@ -137,7 +137,7 @@
       {
         "type": "choose",
         "say": "Which sentence reports the sunscreen idea accurately?",
-        "options": [{"text": "Red pigment is sunscreen for leaves."}, {"text": "Nobody has any idea why leaves turn red."}, {"text": "Many scientists think that red pigment shields the leaf from strong light."}, {"text": "Leaves turn red to get more sunlight."}],
+        "options": [{"text": "Red pigment is sunscreen for leaves."}, {"text": "Nobody has any idea at all why some trees turn red in the fall."}, {"text": "Many scientists think that red pigment shields the leaf from strong light."}, {"text": "Leaves turn red to get more sunlight."}],
         "answer": 2,
         "hints": [
           "How sure do the article's words sound?",
@@ -147,7 +147,7 @@
       {
         "type": "choose",
         "say": "Why do yellows change less from year to year than reds?",
-        "options": [{"text": "Yellow only needs the green to fade, and red depends on sugar made that fall."}, {"text": "Yellow leaves fall later than red ones."}, {"text": "Yellow pigment is stronger than red."}, {"text": "Yellow trees live where the weather never changes."}],
+        "options": [{"text": "Yellow only needs the green to fade, and red depends on sugar made that fall."}, {"text": "Yellow leaves fall later than red ones."}, {"text": "Yellow pigment is stronger than red."}, {"text": "Yellow trees grow in places where the weather hardly ever changes from fall to fall."}],
         "answer": 0,
         "hints": [
           "Which color was already in the leaf?",

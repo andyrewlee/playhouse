@@ -116,7 +116,7 @@
       {
         "type": "choose",
         "say": "Which sentence belongs in the introduction of an informative piece on owls?",
-        "options": [{"text": "Everyone should love owls as much as I do."}, {"text": "We must stop people from cutting down owls' trees."}, {"text": "An owl can find a mouse under the snow without seeing it."}, {"text": "Owls are way better than hawks."}],
+        "options": [{"text": "Everyone should love owls as much as I do."}, {"text": "We must stop people from cutting down the trees that owls need."}, {"text": "An owl can find a mouse under the snow without seeing it."}, {"text": "Owls are way better than hawks."}],
         "answer": 2,
         "hints": [
           "Which ones tell what the writer feels or wants?",
@@ -136,7 +136,7 @@
       {
         "type": "choose",
         "say": "A section explains how a lock lifts a boat from low water to high water. What would teach it best?",
-        "options": [{"text": "a list of famous canals"}, {"text": "a photo of a captain"}, {"text": "a song about boats"}, {"text": "a short animation of the water rising in the lock"}],
+        "options": [{"text": "a list of famous canals"}, {"text": "a photo of a captain at the wheel of a boat"}, {"text": "a song about boats"}, {"text": "a short animation of the water rising in the lock"}],
         "answer": 3,
         "hints": [
           "What is hard to picture from words alone here?",

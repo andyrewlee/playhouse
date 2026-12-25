@@ -81,7 +81,7 @@
       {
         "type": "choose",
         "say": "Tomorrow's talk is about deep-sea mining. Which prep note will help you most?",
-        "options": [{"text": "Mining seems bad."}, {"text": "The article has nine paragraphs."}, {"text": "Ask people what they think."}, {"text": "Paragraph 6: tracks from 1989 still showed 26 years later. How could a mine prove it is safe?"}],
+        "options": [{"text": "Mining seems bad."}, {"text": "The article has nine paragraphs, and I read every one of them. It was mostly about metal and the sea."}, {"text": "Ask people what they think."}, {"text": "Paragraph 6: tracks from 1989 still showed 26 years later. How could a mine prove it is safe?"}],
         "answer": 3,
         "hints": [
           "Which note has something you can point to?",
@@ -91,7 +91,7 @@
       {
         "type": "choose",
         "say": "Which question is probing?",
-        "options": [{"text": "Is mining good or bad?"}, {"text": "If recycling could supply the metal, why mine at all?"}, {"text": "How deep is the ocean there?"}, {"text": "Did you like the article?"}],
+        "options": [{"text": "Is mining good or bad?"}, {"text": "If recycling could supply the metal, why mine at all?"}, {"text": "How many meters deep is the ocean at the place in the article?"}, {"text": "Did you like the article?"}],
         "answer": 1,
         "hints": [
           "Which ones could be answered in one word or one number?",
@@ -118,7 +118,7 @@
       {
         "type": "choose",
         "say": "At minute 5, the group has the best reason for one side only. What should the progress tracker say?",
-        "options": [{"text": "\"That goal is partly done. Two more minutes for the other side, then we move on?\""}, {"text": "\"We failed. Let's stop.\""}, {"text": "\"Never mind, keep going on whatever you like.\""}, {"text": "Nothing, so as not to interrupt"}],
+        "options": [{"text": "\"That goal is partly done. Two more minutes for the other side, then we move on?\""}, {"text": "\"We failed. Let's stop.\""}, {"text": "\"Never mind the other side. We have one good reason, so let's go on to the next question.\""}, {"text": "Nothing, so as not to interrupt"}],
         "answer": 0,
         "hints": [
           "Which choices help the group decide what to do?",
@@ -144,7 +144,7 @@
       {
         "type": "choose",
         "say": "You strongly support mining. Why should you prepare evidence against it?",
-        "options": [{"text": "So you can hide it from the group"}, {"text": "Because you should always change your mind"}, {"text": "So you can answer the other side, or change your mind if it is strong"}, {"text": "Because the other side is always right"}],
+        "options": [{"text": "So you can hide it from the group"}, {"text": "Because a good member of a group should always change sides at least once"}, {"text": "So you can answer the other side, or change your mind if it is strong"}, {"text": "Because the other side is always right"}],
         "answer": 2,
         "hints": [
           "What will people who disagree bring up?",
@@ -154,7 +154,7 @@
       {
         "type": "choose",
         "say": "Which comment uses preparation to answer Omar? Omar says, \"Careful rules will keep the seafloor safe.\"",
-        "options": [{"text": "\"Rules are boring.\""}, {"text": "\"Paragraph 7 says clouds of mud can drift for miles. What rule would stop that?\""}, {"text": "\"You're wrong, Omar.\""}, {"text": "\"I read the whole article twice.\""}],
+        "options": [{"text": "\"Rules are boring.\""}, {"text": "\"Paragraph 7 says clouds of mud can drift for miles. What rule would stop that?\""}, {"text": "\"You're wrong, Omar.\""}, {"text": "\"I read the whole article twice last night, Omar, and I took more notes than you did.\""}],
         "answer": 1,
         "hints": [
           "Which ones answer Omar's idea, not Omar?",

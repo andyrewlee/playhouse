@@ -126,7 +126,7 @@
       {
         "type": "choose",
         "say": "Both authors mention Soviet robot probes. What does each one do with them?",
-        "options": [{"text": "Both use them to show that robots are better."}, {"text": "Reyes points to how little they brought back, and Marsh to how safe and cheap they were."}, {"text": "Reyes says that they failed, and Marsh says that they won the race."}, {"text": "Reyes leaves out the result, and Marsh leaves out the cost."}],
+        "options": [{"text": "Both use them to show that robots are better."}, {"text": "Reyes points to how little they brought back, and Marsh to how safe and cheap they were."}, {"text": "Reyes says that they failed, and Marsh says that they won the race."}, {"text": "Reyes leaves out what the probes found, and Marsh leaves out what they had cost to build."}],
         "answer": 1,
         "hints": [
           "Find \"less than a pound\". What is it being compared with?",
@@ -136,7 +136,7 @@
       {
         "type": "choose",
         "say": "Marsh ends, \"Apollo was a magnificent achievement. It was also a choice.\" What does the first sentence do for her argument?",
-        "options": [{"text": "It shows that she has changed her mind."}, {"text": "It proves that Apollo was worth the money."}, {"text": "It repeats Reyes's main point by mistake."}, {"text": "It shows that she is fair, so readers may trust her doubts more."}],
+        "options": [{"text": "It shows that she has changed her mind by the end of the piece."}, {"text": "It proves that Apollo was worth the money."}, {"text": "It repeats Reyes's main point by mistake."}, {"text": "It shows that she is fair, so readers may trust her doubts more."}],
         "answer": 3,
         "hints": [
           "Would you trust someone who saw nothing good in it?",
@@ -146,7 +146,7 @@
       {
         "type": "choose",
         "say": "Which fact, if it is true, would help Marsh most?",
-        "options": [{"text": "Many visitors go to see Apollo's Moon rocks."}, {"text": "Apollo's crews trained for years."}, {"text": "A robot mission could have answered the same questions for far less money."}, {"text": "The first Earth Day drew huge crowds."}],
+        "options": [{"text": "Many visitors to museums still stand in line to see the Moon rocks."}, {"text": "Apollo's crews trained for years."}, {"text": "A robot mission could have answered the same questions for far less money."}, {"text": "The first Earth Day drew huge crowds."}],
         "answer": 2,
         "hints": [
           "What is Marsh's main question about Apollo?",

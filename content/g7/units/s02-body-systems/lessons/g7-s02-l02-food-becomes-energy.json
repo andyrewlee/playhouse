@@ -68,7 +68,7 @@
       {
         "type": "choose",
         "say": "Glass S got a spoon of spit, and glass W got a spoon of water. S turned runny and W stayed thick. What does W rule out?",
-        "options": [{"text": "That spit has an enzyme in it"}, {"text": "That the extra water made the starch thin"}, {"text": "That starch is made of sugar pieces"}, {"text": "That the starch was warm"}],
+        "options": [{"text": "That spit has an enzyme in it"}, {"text": "That the extra water made the starch thin"}, {"text": "That starch is made of many sugar pieces"}, {"text": "That the starch was warm"}],
         "answer": 1,
         "hints": [
           "What did both glasses get?",
@@ -105,7 +105,7 @@
       {
         "type": "choose",
         "say": "A bird flies over the sea for three days without food and lands much lighter. Where did most of its stored fat go?",
-        "options": [{"text": "It turned into energy."}, {"text": "It turned into feathers."}, {"text": "It was breathed out as carbon dioxide, or left as water."}, {"text": "It dropped into the sea as solid waste."}],
+        "options": [{"text": "It turned into energy."}, {"text": "It turned into feathers."}, {"text": "It was breathed out as carbon dioxide, or left as water."}, {"text": "It dropped into the sea as solid waste while the bird flew on."}],
         "answer": 2,
         "hints": [
           "What does stored fat react with in cells?",
@@ -130,7 +130,7 @@
       {
         "type": "choose",
         "say": "Beaumont put meat in a warm glass vial of stomach juice, and the meat came apart. Why did the vial matter?",
-        "options": [{"text": "It let him add more food."}, {"text": "It ruled out squeezing and grinding by the stomach."}, {"text": "It kept the meat from going bad."}, {"text": "It proved that heat alone digests food."}],
+        "options": [{"text": "It let him add more food."}, {"text": "It ruled out squeezing and grinding by the stomach."}, {"text": "It kept the meat from going bad."}, {"text": "It proved that heat alone is enough to digest any food."}],
         "answer": 1,
         "hints": [
           "What can a stomach do that a glass can't?",
@@ -140,7 +140,7 @@
       {
         "type": "choose",
         "say": "You ate beans, and some of the protein is now in your hair. What happened in between?",
-        "options": [{"text": "The bean protein moved to your hair unchanged."}, {"text": "Energy from the beans turned into hair."}, {"text": "Your hair soaked up the beans from your skin."}, {"text": "It was cut into pieces, and cells linked the pieces into new protein."}],
+        "options": [{"text": "The bean protein traveled through your blood to your hair and stayed as it was."}, {"text": "Energy from the beans turned into hair."}, {"text": "Your hair soaked up the beans from your skin."}, {"text": "It was cut into pieces, and cells linked the pieces into new protein."}],
         "answer": 3,
         "hints": [
           "Can a big protein pass through the gut wall whole?",

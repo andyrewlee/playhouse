@@ -90,7 +90,7 @@
       {
         "type": "choose",
         "say": "Chemo- has to do with chemicals. Photo- has to do with light. Plants use photosynthesis. What is the difference at the vents?",
-        "options": [{"text": "Vent bacteria get the energy to make food from chemicals."}, {"text": "Vent bacteria use heat to cook their food."}, {"text": "Vent bacteria need more light than plants do."}, {"text": "Vent bacteria make chemicals and not food."}],
+        "options": [{"text": "Vent bacteria get the energy to make food from chemicals."}, {"text": "Vent bacteria use the heat of the water to cook their food."}, {"text": "Vent bacteria need more light than plants do."}, {"text": "Vent bacteria make chemicals and not food."}],
         "answer": 0,
         "hints": [
           "What does \"synthesis\" mean in both words?",

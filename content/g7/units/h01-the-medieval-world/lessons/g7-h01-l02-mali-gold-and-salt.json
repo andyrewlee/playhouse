@@ -130,7 +130,7 @@
       {
         "type": "choose",
         "say": "Al-Umari wrote about twelve years after the visit. What would best help a historian check his claim that gold was still cheap?",
-        "options": [{"text": "Price records written down in Cairo in each of those years"}, {"text": "A painting of the king with a gold ball"}, {"text": "A second person who had read al-Umari's book"}, {"text": "A modern film about Mansa Musa"}],
+        "options": [{"text": "Price records written down in Cairo in each of those years"}, {"text": "A painting of the king with a gold ball"}, {"text": "A second writer who had learned about it from al-Umari's book"}, {"text": "A modern film about Mansa Musa"}],
         "answer": 0,
         "hints": [
           "Was al-Umari in Cairo when the king came?",
@@ -140,7 +140,7 @@
       {
         "type": "choose",
         "say": "Ibn Battuta describes houses of salt, and gives one line to the enslaved people who dug it. What should a careful reader take from that?",
-        "options": [{"text": "Their work wasn't important."}, {"text": "There were only a few of them."}, {"text": "The wealth rested on forced work, and writers often said little about the workers."}, {"text": "He made them up."}],
+        "options": [{"text": "Their work wasn't important."}, {"text": "There were probably only a few of them, or he would have written more about it."}, {"text": "The wealth rested on forced work, and writers often said little about the workers."}, {"text": "He made them up."}],
         "answer": 2,
         "hints": [
           "Who made the trade possible?",

@@ -103,7 +103,7 @@
       {
         "type": "choose",
         "say": "From 1780 to 1840, output per British worker rose about 46 percent, and what their pay could buy rose about 12 percent. What is the best reading?",
-        "options": [{"text": "Workers became poorer, because 12 is less than 46."}, {"text": "Workers made less each year."}, {"text": "Workers made much more, and little of the gain reached their pay."}, {"text": "Machines had no effect at all."}],
+        "options": [{"text": "Workers became poorer each year, because 12 is a smaller number than 46."}, {"text": "Workers made less each year."}, {"text": "Workers made much more, and little of the gain reached their pay."}, {"text": "Machines had no effect at all."}],
         "answer": 2,
         "hints": [
           "Did pay go up or down?",
@@ -128,7 +128,7 @@
       {
         "type": "choose",
         "say": "The Lowell mills gave many young women their first pay, and spun cotton that enslaved people had picked. What is the fairest sentence about the mills?",
-        "options": [{"text": "Some people gained, and some of that gain rested on people who were paid nothing."}, {"text": "They helped everybody they touched."}, {"text": "They harmed everybody they touched."}, {"text": "They had nothing to do with slavery."}],
+        "options": [{"text": "Some people gained, and some of that gain rested on people who were paid nothing."}, {"text": "They helped everybody they touched, because cheap cloth is good for everyone."}, {"text": "They harmed everybody they touched."}, {"text": "They had nothing to do with slavery."}],
         "answer": 0,
         "hints": [
           "Where did the cotton come from?",

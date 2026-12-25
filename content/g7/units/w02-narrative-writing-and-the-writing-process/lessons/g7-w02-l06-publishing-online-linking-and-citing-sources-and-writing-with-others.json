@@ -155,7 +155,7 @@
       {
         "type": "choose",
         "say": "Which author's note is safe and useful?",
-        "options": [{"text": "The town is made up, but the 1900 storm was real. See the sources below. Ana"}, {"text": "I'm Ana Lopez from Hill School. Write to me at home!"}, {"text": "Everything in this story is true. Trust me."}, {"text": "This story has facts in it."}],
+        "options": [{"text": "The town is made up, but the 1900 storm was real. See the sources below. Ana"}, {"text": "I'm Ana Lopez, and I go to Hill School. Write to me at home, at 12 Oak Street!"}, {"text": "Everything in this story is true. Trust me."}, {"text": "This story has facts in it."}],
         "answer": 0,
         "hints": [
           "Which one tells a reader what is real and what isn't?",

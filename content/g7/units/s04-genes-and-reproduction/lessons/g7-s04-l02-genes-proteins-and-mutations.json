@@ -118,7 +118,7 @@
       {
         "type": "choose",
         "say": "Why is the sickle letter more common where malaria is common?",
-        "options": [{"text": "Malaria changes people's DNA."}, {"text": "Hot weather makes the letter appear."}, {"text": "People with one copy more often survived malaria and passed the letter on."}, {"text": "People there needed it, so their genes made it."}],
+        "options": [{"text": "Malaria changes people's DNA."}, {"text": "Hot weather makes the letter appear."}, {"text": "People with one copy more often survived malaria and passed the letter on."}, {"text": "People there needed protection, so their genes changed to give it to them."}],
         "answer": 2,
         "hints": [
           "Is the letter there before a person catches malaria, or after?",

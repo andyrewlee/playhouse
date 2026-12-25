@@ -85,7 +85,7 @@
       {
         "type": "choose",
         "say": "Mill Creek had 0.8 inches of rain and 18 dry days in 2021. In 2023 it had 3 beaver dams, 0.9 inches of rain and no dry days. Why is this a useful pair of years?",
-        "options": [{"text": "The bird counts are the same."}, {"text": "Both years had beavers."}, {"text": "It rained far more in 2023."}, {"text": "The rain was nearly equal, so rain doesn't explain the change."}],
+        "options": [{"text": "The bird counts are the same."}, {"text": "Both years had beavers."}, {"text": "It rained far more in 2023, so the two years are very different."}, {"text": "The rain was nearly equal, so rain doesn't explain the change."}],
         "answer": 3,
         "hints": [
           "What stayed almost the same in the two years?",
@@ -95,7 +95,7 @@
       {
         "type": "choose",
         "say": "In 2022 there was 1 dam, 1.9 inches of rain and 6 dry days. Why can't 2022 alone show that the dam helped?",
-        "options": [{"text": "One dam is too small to count."}, {"text": "Six dry days is too many."}, {"text": "The extra rain could have kept the creek flowing."}, {"text": "The volunteers skipped that year."}],
+        "options": [{"text": "One dam is too small to make any difference at all."}, {"text": "Six dry days is too many."}, {"text": "The extra rain could have kept the creek flowing."}, {"text": "The volunteers skipped that year."}],
         "answer": 2,
         "hints": [
           "Compare the rain with 0.8 inches the year before. What changed?",
@@ -132,7 +132,7 @@
       {
         "type": "choose",
         "say": "Your aunt says, \"Beavers are just trouble.\" Which question would get the most out of her?",
-        "options": [{"text": "Do you hate beavers?"}, {"text": "Aren't they cute, though?"}, {"text": "Is trouble bad?"}, {"text": "What have they done near you, and what would fix it?"}],
+        "options": [{"text": "Do you hate beavers?"}, {"text": "Aren't they cute, though, with those big flat tails?"}, {"text": "Is trouble bad?"}, {"text": "What have they done near you, and what would fix it?"}],
         "answer": 3,
         "hints": [
           "Which ones can she answer with yes or no?",
@@ -152,7 +152,7 @@
       {
         "type": "choose",
         "say": "You want the beavers to stay. Then you learn that they blocked a pipe and flooded a road. Which reply weighs the news best?",
-        "options": [{"text": "\"I didn't know that. I still say stay, but someone must guard that pipe.\""}, {"text": "\"That doesn't matter. They should stay.\""}, {"text": "\"Then you're right about everything.\""}, {"text": "\"I don't believe it.\""}],
+        "options": [{"text": "\"I didn't know that. I still say stay, but someone must guard that pipe.\""}, {"text": "\"That doesn't matter. They should stay.\""}, {"text": "\"Then you're right about everything, and I was wrong from the start.\""}, {"text": "\"I don't believe it.\""}],
         "answer": 0,
         "hints": [
           "Which reply says out loud that the news is new?",

@@ -108,7 +108,7 @@
       {
         "type": "choose",
         "say": "You want people to see that deaths fell from 14,000 to 5,600. Which visual works best?",
-        "options": [{"text": "a photo of a sewer"}, {"text": "a bar chart with the last bar in a second color"}, {"text": "a page of text with all the dates"}, {"text": "a table with 40 numbers in it"}],
+        "options": [{"text": "a photo of a sewer"}, {"text": "a bar chart with the last bar in a second color"}, {"text": "a page of text that gives all the dates and numbers"}, {"text": "a table with 40 numbers in it"}],
         "answer": 1,
         "hints": [
           "Which one could someone understand in five seconds?",
@@ -118,7 +118,7 @@
       {
         "type": "choose",
         "say": "\"The sewers basically fixed the whole sick thing, like, by accident.\" Which version is formal and still says the same?",
-        "options": [{"text": "The sewers fixed the sickness thing by accident."}, {"text": "The sewers were a remarkable triumph of the human spirit."}, {"text": "The sewers ended all disease in London on purpose."}, {"text": "The sewers helped to end cholera, although that was not their purpose."}],
+        "options": [{"text": "The sewers fixed the sickness thing by accident."}, {"text": "The sewers were a remarkable triumph of the human spirit."}, {"text": "The sewers ended every disease in London, which was exactly their purpose."}, {"text": "The sewers helped to end cholera, although that was not their purpose."}],
         "answer": 3,
         "hints": [
           "Which ones still have chatty or vague words?",
@@ -128,7 +128,7 @@
       {
         "type": "choose",
         "say": "You explain the sewers to a six-year-old. Which version is simple and true?",
-        "options": [{"text": "Bad smells made people sick, so workers got rid of the smell."}, {"text": "Intercepting tunnels diverted effluent downstream."}, {"text": "Dirty water made people sick, so workers built big pipes to carry it away."}, {"text": "Magic pipes killed all the germs."}],
+        "options": [{"text": "Bad smells in the air made people sick, so workers got rid of all the smells."}, {"text": "Intercepting tunnels diverted effluent downstream."}, {"text": "Dirty water made people sick, so workers built big pipes to carry it away."}, {"text": "Magic pipes killed all the germs."}],
         "answer": 2,
         "hints": [
           "Which ones would a six-year-old understand?",

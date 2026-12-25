@@ -449,7 +449,7 @@
       {
         "type": "choose",
         "say": "The table says the covered mug was 62°C at 10 minutes and 55°C at 20. Which sentence matches it?",
-        "options": [{"text": "The covered mug lost 7 degrees in the second 10 minutes."}, {"text": "The covered mug was 7°C at 20 minutes."}, {"text": "The covered mug lost 7 degrees in 20 minutes."}, {"text": "The covered mug warmed by 7 degrees."}],
+        "options": [{"text": "The covered mug lost 7 degrees in the second 10 minutes."}, {"text": "The covered mug was 7°C at 20 minutes."}, {"text": "The covered mug lost 7 degrees over the whole 20 minutes."}, {"text": "The covered mug warmed by 7 degrees."}],
         "answer": 0,
         "hints": [
           "Do these numbers give a temperature or a change?",
@@ -521,7 +521,7 @@
       {
         "type": "choose",
         "say": "A bottle loses its vacuum, and air fills the gap. What changes?",
-        "options": [{"text": "Nothing. The shiny walls do all the work."}, {"text": "Only evaporation speeds up."}, {"text": "Heat can cross the gap by conduction and convection again."}, {"text": "The drink gets colder than the room."}],
+        "options": [{"text": "Nothing changes, because the shiny walls do all of the work."}, {"text": "Only evaporation speeds up."}, {"text": "Heat can cross the gap by conduction and convection again."}, {"text": "The drink gets colder than the room."}],
         "answer": 2,
         "hints": [
           "What was the empty gap stopping?",

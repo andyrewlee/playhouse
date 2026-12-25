@@ -70,7 +70,7 @@
       {
         "type": "choose",
         "say": "A lord has wide lands and hardly any cash. Why does giving land to a fighter solve his problem year after year?",
-        "options": [{"text": "Land can be taken back every evening."}, {"text": "The land goes on paying for the fighter's horses and armor."}, {"text": "Fighters like farming more than fighting."}, {"text": "Land was worth nothing at that time."}],
+        "options": [{"text": "Land can be taken back every evening."}, {"text": "The land goes on paying for the fighter's horses and armor."}, {"text": "Fighters would sooner grow wheat than go to war again."}, {"text": "Land was worth nothing at that time."}],
         "answer": 1,
         "hints": [
           "What does a horse need every winter?",
@@ -97,7 +97,7 @@
       {
         "type": "choose",
         "say": "How was a serf different from an enslaved person?",
-        "options": [{"text": "A serf could move to town whenever they liked."}, {"text": "A serf owned the lord's fields."}, {"text": "There was no difference at all."}, {"text": "A serf usually couldn't be sold away, but couldn't leave without permission."}],
+        "options": [{"text": "A serf could move to town or marry whenever they liked, but had to pay a fee."}, {"text": "A serf owned the lord's fields."}, {"text": "There was no difference at all."}, {"text": "A serf usually couldn't be sold away, but couldn't leave without permission."}],
         "answer": 3,
         "hints": [
           "Could a serf be parted from the land?",
@@ -107,7 +107,7 @@
       {
         "type": "choose",
         "say": "Suenaga fought bravely, but no official had written it down. Why did he sell his horses to reach the shogun's headquarters?",
-        "options": [{"text": "He wanted to leave the shogun's service."}, {"text": "He was ordered to pay a fine."}, {"text": "Only deeds that were reported earned a reward, and he lived on rewards."}, {"text": "He wanted to see the city."}],
+        "options": [{"text": "He wanted to leave the shogun's service and live as a farmer."}, {"text": "He was ordered to pay a fine."}, {"text": "Only deeds that were reported earned a reward, and he lived on rewards."}, {"text": "He wanted to see the city."}],
         "answer": 2,
         "hints": [
           "What did the shogun owe a samurai who served?",
@@ -117,7 +117,7 @@
       {
         "type": "choose",
         "say": "Japan and Europe grew similar bargains with no contact. What is the best explanation?",
-        "options": [{"text": "Both had weak central rule and little cash, and needed mounted fighters."}, {"text": "Travelers must have carried the idea in secret."}, {"text": "All people everywhere live the same way."}, {"text": "It was a coincidence with no cause."}],
+        "options": [{"text": "Both had weak central rule and little cash, and needed mounted fighters."}, {"text": "Travelers must have carried the idea from one to the other in secret."}, {"text": "All people everywhere live the same way."}, {"text": "It was a coincidence with no cause."}],
         "answer": 0,
         "hints": [
           "What problem did rulers in both places have?",
@@ -137,7 +137,7 @@
       {
         "type": "choose",
         "say": "Which sentence is fair to a craft guild?",
-        "options": [{"text": "It only helped people, by checking quality."}, {"text": "It trained workers and checked quality, and it also decided who could open a shop."}, {"text": "It only harmed people, by keeping them out."}, {"text": "It was a kind of church."}],
+        "options": [{"text": "It only helped people, by checking quality."}, {"text": "It trained workers and checked quality, and it also decided who could open a shop."}, {"text": "It only harmed people, by keeping out anybody who wasn't born into the craft."}, {"text": "It was a kind of church."}],
         "answer": 1,
         "hints": [
           "What did a buyer gain from a guild?",

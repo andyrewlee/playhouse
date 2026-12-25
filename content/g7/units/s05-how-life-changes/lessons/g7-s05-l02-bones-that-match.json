@@ -98,7 +98,7 @@
       {
         "type": "choose",
         "say": "An engineer designs a paddle from nothing and puts no finger bones in it. Why does a whale's flipper have them?",
-        "options": [{"text": "Whales use them to hold fish."}, {"text": "Water can't be pushed without them."}, {"text": "Whales are fish that are growing hands."}, {"text": "Whales inherited the plan from ancestors with hands or feet, and it changed over time."}],
+        "options": [{"text": "Whales use them to hold fish."}, {"text": "Water can't be pushed without them."}, {"text": "Whales are fish that are slowly growing hands, which they will use to hold their food."}, {"text": "Whales inherited the plan from ancestors with hands or feet, and it changed over time."}],
         "answer": 3,
         "hints": [
           "Does a shark swim well without them?",
@@ -108,7 +108,7 @@
       {
         "type": "choose",
         "say": "Ichthyosaurs were reptiles that lived in the sea. They had a dolphin's shape. What does the shape alone tell you?",
-        "options": [{"text": "They were the ancestors of dolphins."}, {"text": "They probably swam in a similar way, and no more than that."}, {"text": "They were a kind of fish."}, {"text": "They fed their young on milk."}],
+        "options": [{"text": "They were the ancestors of dolphins, since the two look alike."}, {"text": "They probably swam in a similar way, and no more than that."}, {"text": "They were a kind of fish."}, {"text": "They fed their young on milk."}],
         "answer": 1,
         "hints": [
           "What does a smooth, pointed body help with?",
@@ -138,7 +138,7 @@
       {
         "type": "choose",
         "say": "Someone asks, \"If people came from chimpanzees, why are there still chimpanzees?\" What is the best reply?",
-        "options": [{"text": "They will turn into people later."}, {"text": "We didn't. Both came from an older ancestor, and both have changed since."}, {"text": "Only some of them changed."}, {"text": "People and chimpanzees aren't related."}],
+        "options": [{"text": "They will turn into people later."}, {"text": "We didn't. Both came from an older ancestor, and both have changed since."}, {"text": "Only some of the chimpanzees changed, and the others were left as they were."}, {"text": "People and chimpanzees aren't related."}],
         "answer": 1,
         "hints": [
           "Is your cousin your grandparent?",

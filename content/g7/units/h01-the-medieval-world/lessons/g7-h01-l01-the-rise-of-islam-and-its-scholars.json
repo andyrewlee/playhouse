@@ -84,7 +84,7 @@
       {
         "type": "choose",
         "say": "Why does a string on a globe from New York to Mecca set off toward the northeast, though Mecca is farther south?",
-        "options": [{"text": "The string is stretched too tight."}, {"text": "The globe is tilted."}, {"text": "The Earth is round, and the shortest path over a ball can curve toward the pole first."}, {"text": "Mecca has moved since old maps were made."}],
+        "options": [{"text": "The string is stretched too tight."}, {"text": "The globe is tilted on its stand, so every direction on it is turned a little to the north."}, {"text": "The Earth is round, and the shortest path over a ball can curve toward the pole first."}, {"text": "Mecca has moved since old maps were made."}],
         "answer": 2,
         "hints": [
           "Which has the shape of the Earth: a flat map, or a globe?",
@@ -108,7 +108,7 @@
       {
         "type": "choose",
         "say": "\"Muslim scholars only kept Greek learning safe for Europe.\" Which fact goes against that most strongly?",
-        "options": [{"text": "Hunayn translated the works of Galen."}, {"text": "Al-Khwarizmi wrote a book that made algebra a subject of its own."}, {"text": "Baghdad was laid out as a circle."}, {"text": "Caliphs paid for translations."}],
+        "options": [{"text": "Hunayn translated the works of Galen."}, {"text": "Al-Khwarizmi wrote a book that made algebra a subject of its own."}, {"text": "Baghdad was laid out as a circle."}, {"text": "Caliphs paid for translations of Greek books on medicine and geometry."}],
         "answer": 1,
         "hints": [
           "Which of these is keeping, and which is making something new?",
@@ -133,7 +133,7 @@
       {
         "type": "choose",
         "say": "How did praying toward one town help connect people from Spain to Central Asia?",
-        "options": [{"text": "It made them all speak Arabic at home."}, {"text": "It meant that they all lived near Mecca."}, {"text": "It stopped all wars between them."}, {"text": "It gave them one act and one center in common, however far apart they were."}],
+        "options": [{"text": "It made them all speak Arabic at home."}, {"text": "It meant that everyone had to move to a town close to Mecca in the end."}, {"text": "It stopped all wars between them."}, {"text": "It gave them one act and one center in common, however far apart they were."}],
         "answer": 3,
         "hints": [
           "What did a person in Spain and a person in Persia both do each day?",
@@ -143,7 +143,7 @@
       {
         "type": "choose",
         "say": "Christians and Jews in the empire could generally keep their faith if they paid a special tax. Most people turned to Islam over many generations. What does this suggest?",
-        "options": [{"text": "Everybody changed faith in the year of the conquest."}, {"text": "Nobody was ever conquered by force."}, {"text": "Conquest was quick, but the change in people's faith was slow."}, {"text": "The rulers didn't care what anybody did."}],
+        "options": [{"text": "Everybody changed faith within a few years of being conquered."}, {"text": "Nobody was ever conquered by force."}, {"text": "Conquest was quick, but the change in people's faith was slow."}, {"text": "The rulers didn't care what anybody did."}],
         "answer": 2,
         "hints": [
           "Which took about a hundred years, and which took longer?",

@@ -103,7 +103,7 @@
       {
         "type": "choose",
         "say": "Why does step 8 say \"Immediately\"?",
-        "options": [{"text": "The water would get too hot."}, {"text": "The balloon would lose its stretch."}, {"text": "The sugar would sink to the bottom."}, {"text": "Gas would escape before the balloon could catch it."}],
+        "options": [{"text": "The water would get too hot."}, {"text": "The balloon would lose its stretch."}, {"text": "The sugar would sink to the bottom and stay there."}, {"text": "Gas would escape before the balloon could catch it."}],
         "answer": 3,
         "hints": [
           "What does yeast start to do once it has water and food?",
@@ -159,7 +159,7 @@
       {
         "type": "choose",
         "say": "Which step could a stranger follow and get the same result as you?",
-        "options": [{"text": "Heat the milk until it is nice and warm."}, {"text": "Stir in 2 level tablespoons of cocoa for 30 seconds."}, {"text": "Stir in some cocoa."}, {"text": "Let it sit for a while, then drink it."}],
+        "options": [{"text": "Heat the milk until it is nice and warm."}, {"text": "Stir in 2 level tablespoons of cocoa for 30 seconds."}, {"text": "Stir in some cocoa."}, {"text": "Let it sit for a while, and drink it when it feels right."}],
         "answer": 1,
         "hints": [
           "Which words could mean different things to different people?",

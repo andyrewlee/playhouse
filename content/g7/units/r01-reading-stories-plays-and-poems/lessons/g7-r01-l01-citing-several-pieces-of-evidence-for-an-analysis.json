@@ -124,7 +124,7 @@
       {
         "type": "choose",
         "say": "Someone says, \"Walt is closing because he is tired of the store.\" Which line answers that best?",
-        "options": [{"text": "\"Every screw.\""}, {"text": "\"Count everything.\""}, {"text": "\"You wanted a summer job.\""}, {"text": "\"The rent would have doubled.\""}],
+        "options": [{"text": "\"Every screw.\""}, {"text": "\"Count everything.\""}, {"text": "\"You wanted a summer job. It's a job.\""}, {"text": "\"The rent would have doubled.\""}],
         "answer": 3,
         "hints": [
           "What reason does the claim give? What reason does the story give?",
@@ -134,7 +134,7 @@
       {
         "type": "choose",
         "say": "Walt says \"It's just a store\" three times. Which reading fits the rest of his actions best?",
-        "options": [{"text": "He wants customers to stop coming."}, {"text": "He has forgotten that he said it."}, {"text": "He is trying to talk himself into believing it."}, {"text": "He thinks stores are silly."}],
+        "options": [{"text": "He wants customers to stop coming in to say goodbye."}, {"text": "He has forgotten that he said it."}, {"text": "He is trying to talk himself into believing it."}, {"text": "He thinks stores are silly."}],
         "answer": 2,
         "hints": [
           "What does he do with the clean counter and in the hug?",
@@ -144,7 +144,7 @@
       {
         "type": "choose",
         "say": "Priya writes \"Value: not countable\" beside the ledgers. Which explanation uses the evidence best?",
-        "options": [{"text": "She saw what Walt gave people, and no number could show it."}, {"text": "She ran out of time to add up the sums."}, {"text": "The writing was too faded to read."}, {"text": "Ledgers can't be sold in a store."}],
+        "options": [{"text": "She saw what Walt gave people, and no number could show it."}, {"text": "She ran out of time to add up everything that people owed."}, {"text": "The writing was too faded to read."}, {"text": "Ledgers can't be sold in a store."}],
         "answer": 0,
         "hints": [
           "What had she read in those books, and whom had she seen hug Walt?",

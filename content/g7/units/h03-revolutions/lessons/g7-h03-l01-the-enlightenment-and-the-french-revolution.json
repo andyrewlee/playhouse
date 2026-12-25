@@ -82,7 +82,7 @@
       {
         "type": "choose",
         "say": "Each of three groups has one vote. The clergy are 1 in 100 people, the nobles 4, and everyone else 95. What did the third group ask for in 1789?",
-        "options": [{"text": "Two votes for the king"}, {"text": "No votes for the clergy"}, {"text": "One vote for each person, not for each group"}, {"text": "A fourth group of its own"}],
+        "options": [{"text": "Two votes for the king"}, {"text": "No votes for the clergy"}, {"text": "One vote for each person, not for each group"}, {"text": "A fourth group of its own, for the poorest people"}],
         "answer": 2,
         "hints": [
           "How many people could two small groups outvote?",
@@ -92,7 +92,7 @@
       {
         "type": "choose",
         "say": "Montesquieu feared what happens when one person has all the power. Which part of the US Constitution is closest to his idea?",
-        "options": [{"text": "There is one capital city."}, {"text": "One group makes the laws, another carries them out, and another judges."}, {"text": "The states have different sizes."}, {"text": "It begins with \"We the People\"."}],
+        "options": [{"text": "There is one capital city."}, {"text": "One group makes the laws, another carries them out, and another judges."}, {"text": "The states have different sizes, and each has its own capital city."}, {"text": "It begins with \"We the People\"."}],
         "answer": 1,
         "hints": [
           "What would he want to do with power?",
@@ -118,7 +118,7 @@
       {
         "type": "choose",
         "say": "There had been hungry years before with no revolution. Which sentence best explains why 1788 was different?",
-        "options": [{"text": "It was the first bad harvest in France."}, {"text": "Hunger always leads to a revolution in the end."}, {"text": "The king had just become popular."}, {"text": "Hunger hit poor people who already paid most of the taxes, while a broke king couldn't help."}],
+        "options": [{"text": "It was the first bad harvest in France."}, {"text": "Hunger always leads to a revolution in the end, and by 1788 it had simply gone on long enough."}, {"text": "The king had just become popular."}, {"text": "Hunger hit poor people who already paid most of the taxes, while a broke king couldn't help."}],
         "answer": 3,
         "hints": [
           "What else was wrong in France at that time?",
@@ -142,7 +142,7 @@
       {
         "type": "choose",
         "say": "Olympe de Gouges changed very few words when she rewrote the Declaration for women. Why was that a strong way to argue?",
-        "options": [{"text": "It saved her the trouble of writing."}, {"text": "It showed that the Declaration was badly written."}, {"text": "If the reasons were good for men, her readers had to say why they weren't good for women."}, {"text": "It hid what she meant from the government."}],
+        "options": [{"text": "It saved her the trouble of writing."}, {"text": "It showed that the Declaration was badly written."}, {"text": "If the reasons were good for men, her readers had to say why they weren't good for women."}, {"text": "It hid what she meant from the government, which would think it was the old Declaration."}],
         "answer": 2,
         "hints": [
           "What happens when somebody repeats your own rule back to you?",

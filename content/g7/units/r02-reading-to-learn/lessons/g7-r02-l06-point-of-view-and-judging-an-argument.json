@@ -108,7 +108,7 @@
       {
         "type": "choose",
         "say": "Why does she mention stargazers who want the lights off, though she loves stars too?",
-        "options": [{"text": "To show that she has changed her mind"}, {"text": "To make fun of her own club"}, {"text": "To prove that dark streets are safe"}, {"text": "To make her own plan sound like the reasonable middle"}],
+        "options": [{"text": "To show that she has changed her mind"}, {"text": "To make fun of her own club"}, {"text": "To prove that dark streets are as safe as bright ones"}, {"text": "To make her own plan sound like the reasonable middle"}],
         "answer": 3,
         "hints": [
           "Where does her plan sit between the two groups?",
@@ -134,7 +134,7 @@
       {
         "type": "choose",
         "say": "The bird number is true. Which fact would make it fit her second reason much better?",
-        "options": [{"text": "How many kinds of birds migrate"}, {"text": "How tall the buildings are"}, {"text": "How many birds are harmed where streetlights are bright compared with where they are shielded"}, {"text": "How many birds live in Millbrook"}],
+        "options": [{"text": "How many different kinds of birds fly over Millbrook at night in spring and fall"}, {"text": "How tall the buildings are"}, {"text": "How many birds are harmed where streetlights are bright compared with where they are shielded"}, {"text": "How many birds live in Millbrook"}],
         "answer": 2,
         "hints": [
           "What does she need to prove about streetlights?",
@@ -164,7 +164,7 @@
       {
         "type": "choose",
         "say": "Which advice would strengthen her weakest paragraph the most?",
-        "options": [{"text": "Add another story about her walks."}, {"text": "Give crime numbers from several towns before and after they changed their lights."}, {"text": "Say more firmly that the worry is misplaced."}, {"text": "Take out the neighbors' worry."}],
+        "options": [{"text": "Add another story about her walks."}, {"text": "Give crime numbers from several towns before and after they changed their lights."}, {"text": "Say more firmly, near the start of the paragraph, that the worry is misplaced."}, {"text": "Take out the neighbors' worry."}],
         "answer": 1,
         "hints": [
           "Which paragraph rests on one person's feelings?",

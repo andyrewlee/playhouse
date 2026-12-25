@@ -86,7 +86,7 @@
       {
         "type": "choose",
         "say": "The tendon in a wing is cut. You pull the muscle, and the elbow stays still. What does this show?",
-        "options": [{"text": "The muscle has died."}, {"text": "Tendons are what pull the bones by themselves."}, {"text": "A pull is no use unless something passes it on to the bone."}, {"text": "Bones can move without muscles."}],
+        "options": [{"text": "The muscle has died."}, {"text": "Tendons pull the bones by themselves, and the muscle only watches over them."}, {"text": "A pull is no use unless something passes it on to the bone."}, {"text": "Bones can move without muscles."}],
         "answer": 2,
         "hints": [
           "What did the muscle do before the cut? Does it still do it?",
@@ -126,7 +126,7 @@
       {
         "type": "choose",
         "say": "Which finding best shows that bone is living tissue?",
-        "options": [{"text": "It has blood vessels and mends itself after a break."}, {"text": "It is hard and white."}, {"text": "It has the mineral calcium in it."}, {"text": "It lasts for hundreds of years in the ground."}],
+        "options": [{"text": "It has blood vessels and mends itself after a break."}, {"text": "It is hard and white."}, {"text": "It has the mineral calcium in it."}, {"text": "It can last for hundreds or thousands of years in the ground."}],
         "answer": 0,
         "hints": [
           "Which of these could also be said of a stone or a shell?",
@@ -136,7 +136,7 @@
       {
         "type": "choose",
         "say": "Your nerves tell your leg to stand. Which pair shows one system giving another what it needs?",
-        "options": [{"text": "Bones are hard, and muscles are soft."}, {"text": "Skin covers the leg, and the stomach is empty."}, {"text": "Nerves are thin, and tendons are tough."}, {"text": "Blood brings oxygen to the muscles that pull the bones."}],
+        "options": [{"text": "Bones are hard, and muscles are soft."}, {"text": "Skin covers the leg, and the stomach is empty before lunch."}, {"text": "Nerves are thin, and tendons are tough."}, {"text": "Blood brings oxygen to the muscles that pull the bones."}],
         "answer": 3,
         "hints": [
           "Which choices only describe parts?",

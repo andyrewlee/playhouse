@@ -91,7 +91,7 @@
       {
         "type": "choose",
         "say": "The Soviet planners weren't stupid, and the cotton was real. What was wrong with how they decided?",
-        "options": [{"text": "They counted the gain in cotton, and gave little weight to what others would lose."}, {"text": "They planted the wrong color of cotton."}, {"text": "They didn't know where the rivers ran."}, {"text": "They asked too many fishing families."}],
+        "options": [{"text": "They counted the gain in cotton, and gave little weight to what others would lose."}, {"text": "They planted the wrong color of cotton."}, {"text": "They didn't know where the two rivers ran or which sea they ended in."}, {"text": "They asked too many fishing families."}],
         "answer": 0,
         "hints": [
           "Who got the cotton, and who got the dust?",
@@ -116,7 +116,7 @@
       {
         "type": "choose",
         "say": "Bangladesh sews a large share of the world's clothes. Which reason is about people and their skills, not about the land?",
-        "options": [{"text": "It is flat, with many rivers."}, {"text": "It has heavy rain for part of the year."}, {"text": "It has a very old tradition of making cloth, and many trained workers."}, {"text": "It is warm all year."}],
+        "options": [{"text": "It is flat, with many rivers."}, {"text": "It has heavy rain for part of the year, and wide, flat fields."}, {"text": "It has a very old tradition of making cloth, and many trained workers."}, {"text": "It is warm all year."}],
         "answer": 2,
         "hints": [
           "Which of these would still be true if nobody lived there?",
@@ -136,7 +136,7 @@
       {
         "type": "choose",
         "say": "Two people agree on every number about that tariff and still disagree about whether it was wise. How can that be?",
-        "options": [{"text": "One of them must be bad at arithmetic."}, {"text": "One of them must be lying."}, {"text": "Numbers never help with a decision."}, {"text": "They care about different things, such as a town's jobs or a buyer's costs."}],
+        "options": [{"text": "One of them must have made a mistake in the arithmetic and not noticed."}, {"text": "One of them must be lying."}, {"text": "Numbers never help with a decision."}, {"text": "They care about different things, such as a town's jobs or a buyer's costs."}],
         "answer": 3,
         "hints": [
           "Can a number tell you what matters most?",

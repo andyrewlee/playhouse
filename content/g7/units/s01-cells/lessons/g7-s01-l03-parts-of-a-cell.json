@@ -90,7 +90,7 @@
       {
         "type": "choose",
         "say": "A cell from under the skin of a white potato has a wall, a nucleus and mitochondria, but no chloroplasts. What does that tell you?",
-        "options": [{"text": "It is a plant cell that lives in the dark."}, {"text": "It is an animal cell."}, {"text": "It is dead."}, {"text": "It doesn't need energy."}],
+        "options": [{"text": "It is a plant cell that lives in the dark."}, {"text": "It is an animal cell that got into the potato."}, {"text": "It is dead."}, {"text": "It doesn't need energy."}],
         "answer": 0,
         "hints": [
           "Which of those parts does an animal cell never have?",
@@ -100,7 +100,7 @@
       {
         "type": "choose",
         "say": "A strip was 50 mm. After a night in salty water it is 46 mm. What happened?",
-        "options": [{"text": "Salt moved in and pushed the cells apart."}, {"text": "The cell walls dissolved."}, {"text": "The cells used up their sugar."}, {"text": "Water moved out of the cells through their membranes."}],
+        "options": [{"text": "Salt moved into the cells, filled them up and pushed them apart."}, {"text": "The cell walls dissolved."}, {"text": "The cells used up their sugar."}, {"text": "Water moved out of the cells through their membranes."}],
         "answer": 3,
         "hints": [
           "Did the strip gain something or lose something?",
@@ -110,7 +110,7 @@
       {
         "type": "choose",
         "say": "You move the limp strip from salty water into plain water. What do you expect?",
-        "options": [{"text": "It gets even shorter."}, {"text": "It gets longer and firmer as water moves into the cells."}, {"text": "Nothing, because the cells are full of salt."}, {"text": "It dissolves."}],
+        "options": [{"text": "It gets even shorter."}, {"text": "It gets longer and firmer as water moves into the cells."}, {"text": "Nothing, because the cells are already full of salt from the first bowl."}, {"text": "It dissolves."}],
         "answer": 1,
         "hints": [
           "Which side has more dissolved salt now: inside the cells or outside?",
@@ -120,7 +120,7 @@
       {
         "type": "choose",
         "say": "In the model, you tip water out of the small bag, and the box feels soft. Which part of a real plant does this show?",
-        "options": [{"text": "The vacuole losing water, so nothing presses on the wall"}, {"text": "The nucleus shrinking"}, {"text": "The wall melting"}, {"text": "The mitochondria stopping"}],
+        "options": [{"text": "The vacuole losing water, so nothing presses on the wall"}, {"text": "The nucleus shrinking"}, {"text": "The wall melting"}, {"text": "The mitochondria stopping, so the cell has no more energy"}],
         "answer": 0,
         "hints": [
           "What does the small bag stand for?",
@@ -130,7 +130,7 @@
       {
         "type": "choose",
         "say": "What finding best supported the idea that chloroplasts were once free-living bacteria?",
-        "options": [{"text": "They are small and round."}, {"text": "They are found in green parts of plants."}, {"text": "Their DNA is more like that of some bacteria than like the plant's own."}, {"text": "They need light."}],
+        "options": [{"text": "They are small and round."}, {"text": "They are found in the green parts of plants, which is where the light reaches."}, {"text": "Their DNA is more like that of some bacteria than like the plant's own."}, {"text": "They need light."}],
         "answer": 2,
         "hints": [
           "Which finding could have come out the other way?",
@@ -140,7 +140,7 @@
       {
         "type": "choose",
         "say": "It is midnight. How does a leaf cell get its energy?",
-        "options": [{"text": "It doesn't need any until morning."}, {"text": "Its mitochondria use sugar made in the day."}, {"text": "Its chloroplasts work from moonlight."}, {"text": "It takes heat from the air."}],
+        "options": [{"text": "It doesn't need any until morning."}, {"text": "Its mitochondria use sugar made in the day."}, {"text": "Its chloroplasts go on working from moonlight."}, {"text": "It takes heat from the air."}],
         "answer": 1,
         "hints": [
           "What do chloroplasts need that is missing now?",

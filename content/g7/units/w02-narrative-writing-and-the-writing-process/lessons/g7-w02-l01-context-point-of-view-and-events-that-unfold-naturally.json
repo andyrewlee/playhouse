@@ -129,7 +129,7 @@
       {
         "type": "choose",
         "say": "A story ends with a boy opening a locked shed by using his grandmother's hairpin. Which early detail plants this best?",
-        "options": [{"text": "The shed was built in 1950."}, {"text": "The boy loves pancakes."}, {"text": "His grandmother lives far away."}, {"text": "He pockets the hairpin his grandmother drops at breakfast."}],
+        "options": [{"text": "The shed was built in 1950."}, {"text": "The boy loves pancakes."}, {"text": "His grandmother lives far away and hardly ever comes to visit."}, {"text": "He pockets the hairpin his grandmother drops at breakfast."}],
         "answer": 3,
         "hints": [
           "What does the ending need him to have?",
@@ -139,7 +139,7 @@
       {
         "type": "choose",
         "say": "Mina's kite is stuck in a tree before the contest. Which event grows out of a choice?",
-        "options": [{"text": "A strong wind blows the kite down."}, {"text": "The contest is put off for a week."}, {"text": "Mina trades her lunch for a ride on her brother's shoulders."}, {"text": "A stranger gives her a better kite."}],
+        "options": [{"text": "A strong wind blows the kite down."}, {"text": "The contest is put off for a week."}, {"text": "Mina trades her lunch for a ride on her brother's shoulders."}, {"text": "A stranger walks by and gives her a much better kite."}],
         "answer": 2,
         "hints": [
           "Ask of each event, \"Who chose this?\"",
@@ -164,7 +164,7 @@
       {
         "type": "choose",
         "say": "Which opening tells the most about who, where and what is wrong, without explaining?",
-        "options": [{"text": "The last bus had gone, and Tia's cello was still on it."}, {"text": "This story is about a girl who was brave."}, {"text": "It was a day like any other day."}, {"text": "Suddenly, everything went wrong!"}],
+        "options": [{"text": "The last bus had gone, and Tia's cello was still on it."}, {"text": "This is a story about a girl who learned to be brave one night."}, {"text": "It was a day like any other day."}, {"text": "Suddenly, everything went wrong!"}],
         "answer": 0,
         "hints": [
           "Which ones could begin almost any story?",

@@ -87,7 +87,7 @@
       {
         "type": "choose",
         "say": "A 5-pound willow grows for years in a pot. The tree gains more than 160 pounds, and the soil loses 2 ounces. What does this rule out?",
-        "options": [{"text": "That the tree needed water"}, {"text": "That the tree needed light"}, {"text": "That the tree is built mostly from soil"}, {"text": "That the tree took in minerals"}],
+        "options": [{"text": "That the tree needed water"}, {"text": "That the tree needed light"}, {"text": "That the tree is built mostly from soil"}, {"text": "That the tree took in minerals from the soil"}],
         "answer": 2,
         "hints": [
           "How much did the soil lose, compared with what the tree gained?",
@@ -107,7 +107,7 @@
       {
         "type": "choose",
         "say": "Floating circles are moved into the dark. After an hour most have sunk again. Why?",
-        "options": [{"text": "The dark made them heavy."}, {"text": "Oxygen turned into light."}, {"text": "Their chloroplasts made more water."}, {"text": "Their cells used up the oxygen to get energy from sugar."}],
+        "options": [{"text": "The dark made them heavy."}, {"text": "Oxygen turned into light."}, {"text": "Their chloroplasts made more water, and the water weighed them down."}, {"text": "Their cells used up the oxygen to get energy from sugar."}],
         "answer": 3,
         "hints": [
           "What do leaf cells need, day and night?",
@@ -127,7 +127,7 @@
       {
         "type": "choose",
         "say": "Priestley's mint mended the air on some days and not on others. What should a scientist think first?",
-        "options": [{"text": "Something was different on those days, and nobody has noticed it yet."}, {"text": "The good days prove it, so forget the bad ones."}, {"text": "Mint can't really mend air."}, {"text": "The candle was broken."}],
+        "options": [{"text": "Something was different on those days, and nobody has noticed it yet."}, {"text": "The good days prove that he was right, so he can forget about the bad ones."}, {"text": "Mint can't really mend air."}, {"text": "The candle was broken."}],
         "answer": 0,
         "hints": [
           "Did he do anything different on purpose?",
@@ -137,7 +137,7 @@
       {
         "type": "choose",
         "say": "Fertilizer has minerals but no sugar. Why does a plant with plenty of it still die in a dark room?",
-        "options": [{"text": "It gets too much energy from the minerals."}, {"text": "Its roots can't work without light."}, {"text": "Fertilizer works only in the sun."}, {"text": "Minerals can't give it energy, and it can't make sugar."}],
+        "options": [{"text": "It gets too much energy from the minerals."}, {"text": "Its roots can't take in any water or minerals without light."}, {"text": "Fertilizer works only in the sun."}, {"text": "Minerals can't give it energy, and it can't make sugar."}],
         "answer": 3,
         "hints": [
           "Where does a plant's energy come from to begin with?",

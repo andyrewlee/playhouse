@@ -106,7 +106,7 @@
       {
         "type": "choose",
         "say": "Two kinds of sunflowers have mean heights of 150 cm and 162 cm. Both MADs are 6 cm. Which sentence fits?",
-        "options": [{"text": "The second kind is noticeably taller on average, but some of the first kind beat some of the second."}, {"text": "Every flower of the second kind is taller than every flower of the first."}, {"text": "The two kinds are about the same height."}, {"text": "The second kind is 12 MADs taller."}],
+        "options": [{"text": "The second kind is noticeably taller on average, but some of the first kind beat some of the second."}, {"text": "Every flower of the second kind is taller than every flower of the first, because its mean is higher."}, {"text": "The two kinds are about the same height."}, {"text": "The second kind is 12 MADs taller."}],
         "answer": 0,
         "hints": [
           "How many MADs apart are the means?",
@@ -153,7 +153,7 @@
       {
         "type": "choose",
         "say": "Jumps in old shoes: 140, 144, 146, 150 cm. In new shoes: 143, 148, 150, 155 cm. Lin says, \"The new mean is 4 cm higher, so every jump in new shoes beats the old ones.\" What shows that Lin is wrong?",
-        "options": [{"text": "The means are not really 4 cm apart."}, {"text": "The 155 cm jump beats all the old ones."}, {"text": "Nothing does. Only the means matter."}, {"text": "The 143 cm jump in new shoes loses to 144, 146 and 150 in old shoes."}],
+        "options": [{"text": "The means are not really 4 cm apart."}, {"text": "The 155 cm jump beats all the old ones."}, {"text": "Nothing does. The means settle it, and single jumps don't matter."}, {"text": "The 143 cm jump in new shoes loses to 144, 146 and 150 in old shoes."}],
         "answer": 3,
         "hints": [
           "Is Lin right about the means? Is the rest of the sentence true?",

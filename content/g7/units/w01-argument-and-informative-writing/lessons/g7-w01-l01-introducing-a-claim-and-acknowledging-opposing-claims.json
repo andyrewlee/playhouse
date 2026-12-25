@@ -100,7 +100,7 @@
       {
         "type": "choose",
         "say": "Claim: Our town should ban leaf blowers on Sunday mornings. Which is the strongest opposing claim?",
-        "options": [{"text": "Some people just love noise."}, {"text": "Many people work six days a week and have only Sunday for yard work."}, {"text": "Leaf blowers were invented a long time ago."}, {"text": "The town should ban them on Saturdays too."}],
+        "options": [{"text": "Some people just love noise and would like more of it on Sundays."}, {"text": "Many people work six days a week and have only Sunday for yard work."}, {"text": "Leaf blowers were invented a long time ago."}, {"text": "The town should ban them on Saturdays too."}],
         "answer": 1,
         "hints": [
           "Who would vote no, and what would they really worry about?",
@@ -151,7 +151,7 @@
       {
         "type": "choose",
         "say": "Most of your readers already hate your idea. Where would answering their worry help most?",
-        "options": [{"text": "In the last sentence, as a surprise"}, {"text": "Nowhere, so they don't notice it"}, {"text": "Right after the introduction, before your reasons"}, {"text": "In the title"}],
+        "options": [{"text": "In the last sentence of all, so it comes as a surprise"}, {"text": "Nowhere, so they don't notice it"}, {"text": "Right after the introduction, before your reasons"}, {"text": "In the title"}],
         "answer": 2,
         "hints": [
           "What is a reader who disagrees thinking about while reading your reasons?",
@@ -161,7 +161,7 @@
       {
         "type": "choose",
         "say": "Which introduction does everything it should?",
-        "options": [{"text": "Trash fills our park each Monday. The town should add six bins. Some say bins cost too much, but they would save cleanup time and protect the ducks."}, {"text": "Our park is nice. Parks have trees. I like parks."}, {"text": "The town should add six bins to the park. Anyone who disagrees doesn't care about ducks."}, {"text": "Some people say bins cost too much. They may be right. Who knows?"}],
+        "options": [{"text": "Trash fills our park each Monday. The town should add six bins. Some say bins cost too much, but they would save cleanup time and protect the ducks."}, {"text": "Our park is nice. Parks have trees. I like parks."}, {"text": "The town should add six bins to the park, because trash is ugly and bins are not. Anyone who disagrees doesn't care about ducks, or about the town."}, {"text": "Some people say bins cost too much. They may be right. Who knows?"}],
         "answer": 0,
         "hints": [
           "Which ones have a claim you can point to?",

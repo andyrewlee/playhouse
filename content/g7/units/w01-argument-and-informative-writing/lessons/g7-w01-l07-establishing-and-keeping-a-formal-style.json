@@ -88,7 +88,7 @@
       {
         "type": "choose",
         "say": "Which sentence keeps a formal style?",
-        "options": [{"text": "Students wait an average of 14 minutes in the lunch line."}, {"text": "The lunch line is, like, a million miles long."}, {"text": "The lunch line's way too long!!"}, {"text": "Honestly, the lunch line is a joke."}],
+        "options": [{"text": "Students wait an average of 14 minutes in the lunch line."}, {"text": "The lunch line is, like, about a million miles long every day."}, {"text": "The lunch line's way too long!!"}, {"text": "Honestly, the lunch line is a joke."}],
         "answer": 0,
         "hints": [
           "Which ones have chatty words, a contraction or an exaggeration?",
@@ -116,7 +116,7 @@
       {
         "type": "choose",
         "say": "Some people say a new bridge costs too much. Which answer is formal and fair?",
-        "options": [{"text": "That's a lame excuse."}, {"text": "Clearly, those people never cross the river."}, {"text": "The cost is a real concern. However, repairs to the old bridge cost more each year."}, {"text": "Whatever it costs, we need it!!"}],
+        "options": [{"text": "That's a lame excuse."}, {"text": "Clearly, those people never cross the river, or they would know better than to say so."}, {"text": "The cost is a real concern. However, repairs to the old bridge cost more each year."}, {"text": "Whatever it costs, we need it!!"}],
         "answer": 2,
         "hints": [
           "Which ones grant the other side a point?",
@@ -136,7 +136,7 @@
       {
         "type": "choose",
         "say": "Which sentence is formal but has a tone problem?",
-        "options": [{"text": "We ask the board to extend the hours."}, {"text": "Some families cannot visit before six."}, {"text": "The survey included 100 card holders."}, {"text": "Obviously, any thoughtful person will agree with this plan."}],
+        "options": [{"text": "We ask the board to keep the library open for two more hours."}, {"text": "Some families cannot visit before six."}, {"text": "The survey included 100 card holders."}, {"text": "Obviously, any thoughtful person will agree with this plan."}],
         "answer": 3,
         "hints": [
           "Read each one as someone who disagrees. How do you feel?",
@@ -146,7 +146,7 @@
       {
         "type": "choose",
         "say": "Which version is objective and still vivid?",
-        "options": [{"text": "The flood was the craziest thing ever."}, {"text": "There was a flood. It was bad."}, {"text": "The river rose 20 feet in an hour and carried a barn downstream."}, {"text": "The heartbreaking flood ruined a lovely town."}],
+        "options": [{"text": "The flood was the craziest thing ever."}, {"text": "There was a flood. It was bad."}, {"text": "The river rose 20 feet in an hour and carried a barn downstream."}, {"text": "The heartbreaking, unbelievable flood ruined a lovely little town."}],
         "answer": 2,
         "hints": [
           "Which ones tell you how to feel?",

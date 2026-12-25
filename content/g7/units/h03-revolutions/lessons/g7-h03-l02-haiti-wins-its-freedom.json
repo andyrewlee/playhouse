@@ -118,7 +118,7 @@
       {
         "type": "choose",
         "say": "\"Yellow fever won Haiti's freedom.\" Which answer weighs the causes best?",
-        "options": [{"text": "That's true, because disease kills more than guns do."}, {"text": "Disease weakened the French, but it took an army that wouldn't give up to beat them."}, {"text": "That's false, because nobody was sick."}, {"text": "There were many causes, and they were all the same."}],
+        "options": [{"text": "That's true. Disease always kills more soldiers than guns do, so the fighting didn't matter."}, {"text": "Disease weakened the French, but it took an army that wouldn't give up to beat them."}, {"text": "That's false, because nobody was sick."}, {"text": "There were many causes, and they were all the same."}],
         "answer": 1,
         "hints": [
           "What would the French have done if nobody had been fighting them?",
@@ -128,7 +128,7 @@
       {
         "type": "choose",
         "say": "In 1825 French warships came to Haiti with a bill for 150 million francs. What was it for?",
-        "options": [{"text": "What slaveholders said they had lost, including the people they had enslaved"}, {"text": "Work that Haiti's people had done without pay"}, {"text": "Ships that Haiti had sunk"}, {"text": "Food that France had sent"}],
+        "options": [{"text": "What slaveholders said they had lost, including the people they had enslaved"}, {"text": "Work that Haiti's people had done for France without being paid for it"}, {"text": "Ships that Haiti had sunk"}, {"text": "Food that France had sent"}],
         "answer": 0,
         "hints": [
           "Who was made to pay whom?",

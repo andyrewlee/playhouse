@@ -127,7 +127,7 @@
       {
         "type": "choose",
         "say": "Every lizard on an island is a copy of one lizard. A new disease comes that this kind can't fight. What is most likely?",
-        "options": [{"text": "They change their genes in time."}, {"text": "The strongest few get through."}, {"text": "The disease makes them stronger."}, {"text": "They may all die, because there is no variety to sort."}],
+        "options": [{"text": "They change their genes in time, because they need to live."}, {"text": "The strongest few get through."}, {"text": "The disease makes them stronger."}, {"text": "They may all die, because there is no variety to sort."}],
         "answer": 3,
         "hints": [
           "If one can't fight it, what about its copies?",
@@ -137,7 +137,7 @@
       {
         "type": "choose",
         "say": "Two lava fields both have dark mice, but different genes had changed. What does this show?",
-        "options": [{"text": "One of the studies must be wrong."}, {"text": "The changes came by chance, and the same kind of place kept dark fur both times."}, {"text": "The rock itself changed the genes."}, {"text": "The mice walked from one field to the other."}],
+        "options": [{"text": "One of the studies must be wrong."}, {"text": "The changes came by chance, and the same kind of place kept dark fur both times."}, {"text": "The rock itself changed the genes, first in one place and then in the other."}, {"text": "The mice walked from one field to the other."}],
         "answer": 1,
         "hints": [
           "If the rock caused the changes, would you expect the same letters or different ones?",

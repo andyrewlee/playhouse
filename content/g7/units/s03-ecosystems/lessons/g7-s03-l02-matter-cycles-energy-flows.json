@@ -93,7 +93,7 @@
       {
         "type": "choose",
         "say": "\"The fox dies, and its energy goes back to the plants through the soil.\" What is the best correction?",
-        "options": [{"text": "Its atoms can go back, but decomposers use the energy and it leaves as heat."}, {"text": "Nothing goes back to the plants."}, {"text": "Its energy goes back, but its atoms are lost."}, {"text": "The energy waits in the soil until spring."}],
+        "options": [{"text": "Its atoms can go back, but decomposers use the energy and it leaves as heat."}, {"text": "Nothing goes back to the plants."}, {"text": "Its energy goes back as they say, but its atoms are used up and lost for good."}, {"text": "The energy waits in the soil until spring."}],
         "answer": 0,
         "hints": [
           "What do decomposers live on?",
@@ -128,7 +128,7 @@
       {
         "type": "choose",
         "say": "On the dark sea floor, worms live on a dead whale's bones. A friend says, \"This food web doesn't need the sun.\" What is the best answer?",
-        "options": [{"text": "True. There is no light down there."}, {"text": "The whale's fat was built from food that began with sunlight near the surface."}, {"text": "True. The worms make their own food from cold water."}, {"text": "The sun shines through the water to the bones."}],
+        "options": [{"text": "True. There is no light down there."}, {"text": "The whale's fat was built from food that began with sunlight near the surface."}, {"text": "True. The worms make their own food from cold water and never eat anything else."}, {"text": "The sun shines through the water to the bones."}],
         "answer": 1,
         "hints": [
           "What did the whale eat? What did that eat?",
@@ -138,7 +138,7 @@
       {
         "type": "choose",
         "say": "Decomposers stop working, but the sun shines as before. What will plants run short of in the end?",
-        "options": [{"text": "Energy"}, {"text": "Heat"}, {"text": "Space in the sky"}, {"text": "Atoms, such as the carbon and minerals locked in dead things"}],
+        "options": [{"text": "Energy"}, {"text": "Heat"}, {"text": "Energy, because dead things are where plants get most of it"}, {"text": "Atoms, such as the carbon and minerals locked in dead things"}],
         "answer": 3,
         "hints": [
           "What do decomposers put back?",

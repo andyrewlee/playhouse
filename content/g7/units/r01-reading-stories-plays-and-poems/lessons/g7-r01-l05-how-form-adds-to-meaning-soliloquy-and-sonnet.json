@@ -82,7 +82,7 @@
       {
         "type": "choose",
         "say": "Which of these is a soliloquy?",
-        "options": [{"text": "A captain gives orders to her crew."}, {"text": "A king, alone at night, says aloud that he is afraid."}, {"text": "Two friends whisper about a plan."}, {"text": "A narrator reads the setting to the audience."}],
+        "options": [{"text": "A captain gives orders to her crew."}, {"text": "A king, alone at night, says aloud that he is afraid."}, {"text": "Two friends whisper about a plan while others sleep."}, {"text": "A narrator reads the setting to the audience."}],
         "answer": 1,
         "hints": [
           "Who else is on stage each time?",
@@ -102,7 +102,7 @@
       {
         "type": "choose",
         "say": "Why is the soliloquy placed after Ms. Farrell leaves and before Sam comes in?",
-        "options": [{"text": "The actor playing Sam needs time to rest."}, {"text": "The audience needs to learn who Ms. Farrell is."}, {"text": "It is the one moment when Kenji can choose in secret."}, {"text": "A play must have a long speech in the middle."}],
+        "options": [{"text": "The actor playing Sam needs time to rest."}, {"text": "The audience needs to learn who Ms. Farrell is."}, {"text": "It is the one moment when Kenji can choose in secret."}, {"text": "A play must have one long speech somewhere in the middle."}],
         "answer": 2,
         "hints": [
           "What news has Kenji just heard?",
@@ -153,7 +153,7 @@
       {
         "type": "choose",
         "say": "Sam says, \"You know all my lines, don't you?\" Kenji pauses. What does the audience understand that Sam doesn't?",
-        "options": [{"text": "Kenji never learned the lines."}, {"text": "Kenji is still angry with Ms. Farrell."}, {"text": "Kenji plans to take the part tomorrow."}, {"text": "Kenji wanted the part badly and is helping anyway."}],
+        "options": [{"text": "Kenji never learned the lines."}, {"text": "Kenji is still angry with Ms. Farrell and means to quit."}, {"text": "Kenji plans to take the part tomorrow."}, {"text": "Kenji wanted the part badly and is helping anyway."}],
         "answer": 3,
         "hints": [
           "What did we hear when Kenji was alone?",

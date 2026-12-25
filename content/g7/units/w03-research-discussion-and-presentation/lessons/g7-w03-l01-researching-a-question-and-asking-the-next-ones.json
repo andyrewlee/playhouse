@@ -92,7 +92,7 @@
       {
         "type": "choose",
         "say": "Source 1 says a town's bees vanished in 2010. Source 2 says a farm nearby changed its weed spray that year. Which sentence puts the two together honestly?",
-        "options": [{"text": "Source 1 is about bees. Source 2 is about spray."}, {"text": "The bees vanished in 2010 [1], the year a nearby farm changed its spray [2]."}, {"text": "The new spray killed the town's bees."}, {"text": "Bees are important to farms."}],
+        "options": [{"text": "Source 1 is about bees. Source 2 is about spray."}, {"text": "The bees vanished in 2010 [1], the year a nearby farm changed its spray [2]."}, {"text": "The new weed spray killed the town's bees in 2010 [2], as both sources prove."}, {"text": "Bees are important to farms."}],
         "answer": 1,
         "hints": [
           "Which ones use facts from both sources?",
@@ -129,7 +129,7 @@
       {
         "type": "choose",
         "say": "\"How did trains change America?\" is too big. Which version is the right size?",
-        "options": [{"text": "How did trains change the world?"}, {"text": "What color was the first train in Kansas?"}, {"text": "How did the first railroad change farming in Kansas in the 1870s?"}, {"text": "Did trains change America?"}],
+        "options": [{"text": "How did trains change the world?"}, {"text": "What color was the first train that ever crossed the state of Kansas?"}, {"text": "How did the first railroad change farming in Kansas in the 1870s?"}, {"text": "Did trains change America?"}],
         "answer": 2,
         "hints": [
           "What can you name to make a question smaller: a place, a time, a part?",
@@ -154,7 +154,7 @@
       {
         "type": "choose",
         "say": "You have read three sources, and none of them says where the waste went. What does that tell you?",
-        "options": [{"text": "You have found an open question to look into."}, {"text": "Your question was a bad one."}, {"text": "The sources can't be trusted."}, {"text": "It isn't important."}],
+        "options": [{"text": "You have found an open question to look into."}, {"text": "Your question was a bad one."}, {"text": "The sources can't be trusted about anything else."}, {"text": "It isn't important."}],
         "answer": 0,
         "hints": [
           "Is a gap in a source the same as a mistake?",

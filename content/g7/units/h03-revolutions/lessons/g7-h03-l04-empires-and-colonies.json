@@ -93,7 +93,7 @@
       {
         "type": "choose",
         "say": "In the early 1800s Britain taxed Indian cloth heavily, and India taxed British cloth hardly at all. Why didn't India raise its tariff?",
-        "options": [{"text": "Britain ruled there and set the rate for both."}, {"text": "Indian weavers had stopped making cloth."}, {"text": "India didn't want British cloth."}, {"text": "Tariffs hadn't been invented there."}],
+        "options": [{"text": "Britain ruled there and set the rate for both."}, {"text": "Indian weavers had stopped making cloth to sell abroad."}, {"text": "India didn't want British cloth."}, {"text": "Tariffs hadn't been invented there."}],
         "answer": 0,
         "hints": [
           "Who made the laws in a colony?",
@@ -103,7 +103,7 @@
       {
         "type": "choose",
         "say": "A colonial railroad runs from a cotton district straight to a port and misses the towns on the way. What does that tell you?",
-        "options": [{"text": "The engineers got lost."}, {"text": "The towns had refused to have trains."}, {"text": "It was built to carry goods out, not to join the people living there."}, {"text": "Cotton can only travel in a straight line."}],
+        "options": [{"text": "The engineers got lost."}, {"text": "The towns along the way had all refused to let a railroad come near."}, {"text": "It was built to carry goods out, not to join the people living there."}, {"text": "Cotton can only travel in a straight line."}],
         "answer": 2,
         "hints": [
           "What was put on the train, and where did it go next?",
@@ -113,7 +113,7 @@
       {
         "type": "choose",
         "say": "A valley is made to grow only cotton. Then the price of cotton falls by half. Why are families there worse off than when they grew several foods?",
-        "options": [{"text": "They have too much to eat."}, {"text": "They must buy their food, and now they have less money for it."}, {"text": "Cotton grows more slowly than food."}, {"text": "They can now sell their cloth."}],
+        "options": [{"text": "They have too much to eat."}, {"text": "They must buy their food, and now they have less money for it."}, {"text": "Cotton grows more slowly than food does and needs more sun."}, {"text": "They can now sell their cloth."}],
         "answer": 1,
         "hints": [
           "What did they eat before, and where did it come from?",
@@ -123,7 +123,7 @@
       {
         "type": "choose",
         "say": "In one language Article 17 said that Menelik \"could\" use Italy to speak for Ethiopia. In the other it said that he \"agreed to\". Why did it matter so much?",
-        "options": [{"text": "The Italian text was easier to read."}, {"text": "One was a poem, and the other was a law."}, {"text": "It decided which language Ethiopians had to speak."}, {"text": "Italy could use the second one to claim that it controlled Ethiopia."}],
+        "options": [{"text": "The Italian text was easier to read."}, {"text": "One was a poem, and the other was a law."}, {"text": "It decided which of the two languages Ethiopians had to speak at home."}, {"text": "Italy could use the second one to claim that it controlled Ethiopia."}],
         "answer": 3,
         "hints": [
           "Which one is an offer, and which one is a promise?",
@@ -133,7 +133,7 @@
       {
         "type": "choose",
         "say": "Ethiopia won at Adwa in 1896. What is the most careful thing to say about other countries that were conquered?",
-        "options": [{"text": "They didn't try to resist."}, {"text": "They could have won if they had been braver."}, {"text": "Many fought too, but few had mountains, new rifles, a large army and time to prepare."}, {"text": "They had wanted to be ruled."}],
+        "options": [{"text": "They didn't try to resist."}, {"text": "They could have won too, if their people had been as brave as the Ethiopians were."}, {"text": "Many fought too, but few had mountains, new rifles, a large army and time to prepare."}, {"text": "They had wanted to be ruled."}],
         "answer": 2,
         "hints": [
           "What did Menelik have on his side?",

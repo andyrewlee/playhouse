@@ -104,7 +104,7 @@
       {
         "type": "choose",
         "say": "Your purpose is to make a ten-year-old feel scared, then relieved. Which comment helps you most?",
-        "options": [{"text": "I loved it!"}, {"text": "You spelled \"ghost\" wrong on page two."}, {"text": "Make it longer."}, {"text": "I was scared in the cellar, but it ended before I could breathe out."}],
+        "options": [{"text": "I loved it! It's the best ghost story anyone in our class has ever written."}, {"text": "You spelled \"ghost\" wrong on page two."}, {"text": "Make it longer."}, {"text": "I was scared in the cellar, but it ended before I could breathe out."}],
         "answer": 3,
         "hints": [
           "Which comment tells you what the reader felt, and where?",
@@ -141,7 +141,7 @@
       {
         "type": "choose",
         "say": "Your story for a six-year-old says, \"The vessel capsized.\" Which revision fits the reader and keeps the event?",
-        "options": [{"text": "The little boat tipped over, splash!"}, {"text": "The vessel overturned rapidly."}, {"text": "Something happened to the boat."}, {"text": "The boat went on a nice trip."}],
+        "options": [{"text": "The little boat tipped over, splash!"}, {"text": "The vessel overturned rapidly in the swell."}, {"text": "Something happened to the boat."}, {"text": "The boat went on a nice trip."}],
         "answer": 0,
         "hints": [
           "Which words would a six-year-old know?",
@@ -161,7 +161,7 @@
       {
         "type": "choose",
         "say": "A reader says, \"I didn't know why she ran away.\" What should the writer do first?",
-        "options": [{"text": "Explain it to the reader out loud"}, {"text": "Add a moment that shows what she was afraid of"}, {"text": "Fix the commas in that scene"}, {"text": "Tell the reader to read it again"}],
+        "options": [{"text": "Explain it to the reader out loud"}, {"text": "Add a moment that shows what she was afraid of"}, {"text": "Fix the commas in that scene"}, {"text": "Tell the reader to go back and read it again slowly"}],
         "answer": 1,
         "hints": [
           "Will the writer be there when the next person reads it?",

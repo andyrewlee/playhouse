@@ -109,7 +109,7 @@
       {
         "type": "choose",
         "say": "\"Princes joined the Reformation only to get land.\" Which fact is the best answer to that?",
-        "options": [{"text": "Monasteries owned a lot of land."}, {"text": "Some princes held to it even when it cost them their lands."}, {"text": "The emperor was a Catholic."}, {"text": "Printers sold many books."}],
+        "options": [{"text": "Monasteries owned a lot of land, and it was good land."}, {"text": "Some princes held to it even when it cost them their lands."}, {"text": "The emperor was a Catholic."}, {"text": "Printers sold many books."}],
         "answer": 1,
         "hints": [
           "What would a person do who cared only about land?",
@@ -119,7 +119,7 @@
       {
         "type": "choose",
         "say": "Farmers asked to be freed from serfdom unless someone could show them from the Bible that it was right. Why did that sound like Luther?",
-        "options": [{"text": "He too had said he would give way only if shown from the Bible."}, {"text": "He had been a serf himself."}, {"text": "He had written their demands."}, {"text": "He had led their army."}],
+        "options": [{"text": "He too had said he would give way only if shown from the Bible."}, {"text": "He had been a serf himself."}, {"text": "He had written their demands and led their army himself."}, {"text": "He had led their army."}],
         "answer": 0,
         "hints": [
           "What did Luther say when he was told to take back his writings?",
@@ -129,7 +129,7 @@
       {
         "type": "choose",
         "say": "After the peace of 1555, a Lutheran family lived under a Catholic ruler in Germany. What did the agreement mean for them?",
-        "options": [{"text": "They could vote on the ruler's religion."}, {"text": "They could open their own church next door."}, {"text": "They were expected to follow the ruler's church or move away."}, {"text": "The pope would choose for them."}],
+        "options": [{"text": "They could vote on the ruler's religion."}, {"text": "They could open their own church next door to the ruler's."}, {"text": "They were expected to follow the ruler's church or move away."}, {"text": "The pope would choose for them."}],
         "answer": 2,
         "hints": [
           "Who was given the choice?",
@@ -139,7 +139,7 @@
       {
         "type": "choose",
         "say": "Which sentence explains a change of view, and doesn't just give a date?",
-        "options": [{"text": "In 1521 Luther was put out of the Church."}, {"text": "Told to take his words back, Luther began to question the pope's right to order it."}, {"text": "In 1999 a statement was signed."}, {"text": "Luther changed because four years had passed."}],
+        "options": [{"text": "In 1521 Luther was put out of the Church."}, {"text": "Told to take his words back, Luther began to question the pope's right to order it."}, {"text": "In 1999 a statement was signed."}, {"text": "Luther changed his mind about the pope because four years had gone by since 1517."}],
         "answer": 1,
         "hints": [
           "Which one says what happened to a person, and what it did to their thinking?",

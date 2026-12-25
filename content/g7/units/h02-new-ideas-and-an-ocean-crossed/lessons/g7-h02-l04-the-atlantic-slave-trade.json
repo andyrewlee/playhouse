@@ -88,7 +88,7 @@
       {
         "type": "choose",
         "say": "The trader Robert Norris called the space where captives were chained their \"apartments\". What does the word tell us best?",
-        "options": [{"text": "What the space was like"}, {"text": "How he wanted Parliament to picture it"}, {"text": "That he had never seen a ship"}, {"text": "That captives had their own rooms"}],
+        "options": [{"text": "What the space was like"}, {"text": "How he wanted Parliament to picture it"}, {"text": "That he had never seen a ship"}, {"text": "That each captive had a room of their own"}],
         "answer": 1,
         "hints": [
           "Whom was he speaking to?",
@@ -98,7 +98,7 @@
       {
         "type": "choose",
         "say": "Norris wanted to protect the trade, yet he admitted that people were chained. Why does a historian value that?",
-        "options": [{"text": "It shows that he was always honest."}, {"text": "It shows that he was against the trade."}, {"text": "It is the only source that mentions chains."}, {"text": "He had every reason to hide it, so it is hard to doubt."}],
+        "options": [{"text": "It shows that he was always honest."}, {"text": "It shows that he had secretly turned against the trade."}, {"text": "It is the only source that mentions chains."}, {"text": "He had every reason to hide it, so it is hard to doubt."}],
         "answer": 3,
         "hints": [
           "Did saying it help his side?",
@@ -122,7 +122,7 @@
       {
         "type": "choose",
         "say": "Two old records say that Equiano was born in South Carolina, not in Africa. What do careful historians do?",
-        "options": [{"text": "Stop using his book."}, {"text": "Hide the records."}, {"text": "Say what isn't certain, and check what he says about the ships against other witnesses."}, {"text": "Decide that nobody can know anything about the trade."}],
+        "options": [{"text": "Stop using his book."}, {"text": "Hide the records."}, {"text": "Say what isn't certain, and check what he says about the ships against other witnesses."}, {"text": "Decide that nobody can really know anything about what happened on the ships."}],
         "answer": 2,
         "hints": [
           "Which parts of his story do surgeons and sailors also describe?",
@@ -132,7 +132,7 @@
       {
         "type": "choose",
         "say": "Which of these is an argument, with its sources joined together?",
-        "options": [{"text": "People knew it was cruel: Equiano described it, surgeons agreed, and even a trader admitted the chains."}, {"text": "There was a trader, a survivor and a drawing."}, {"text": "The trade was terrible, and everybody should know it."}, {"text": "Equiano wrote a book in 1789. Wilberforce spoke in 1789."}],
+        "options": [{"text": "People knew it was cruel: Equiano described it, surgeons agreed, and even a trader admitted the chains."}, {"text": "There was a trader, a survivor and a drawing."}, {"text": "The trade was terrible, and everybody should know it."}, {"text": "Equiano wrote a book in 1789. Wilberforce made a speech in 1789. A drawing of a ship was printed in 1788."}],
         "answer": 0,
         "hints": [
           "Which one makes a claim that somebody could disagree with?",

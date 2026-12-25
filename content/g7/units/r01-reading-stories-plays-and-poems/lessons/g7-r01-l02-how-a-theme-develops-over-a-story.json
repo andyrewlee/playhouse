@@ -80,7 +80,7 @@
       {
         "type": "choose",
         "say": "Which sentence is a theme and not a topic, an order or a piece of the plot?",
-        "options": [{"text": "Family and memory"}, {"text": "Never hide things from your brother."}, {"text": "Lena finds thirty-one names on a card."}, {"text": "Holding on too tightly can hurt what you want to protect."}],
+        "options": [{"text": "Family and memory"}, {"text": "Never hide things from your brother."}, {"text": "Lena finds thirty-one names on the back of a recipe card."}, {"text": "Holding on too tightly can hurt what you want to protect."}],
         "answer": 3,
         "hints": [
           "Which one is only a word or two? Which one tells you what to do?",
@@ -106,7 +106,7 @@
       {
         "type": "choose",
         "say": "Why does the moldy jar matter to the theme?",
-        "options": [{"text": "It shows that Lena is careless."}, {"text": "It shows that guarding can harm the thing you guard."}, {"text": "It shows that starter is hard to make."}, {"text": "It shows that Theo was right to be angry."}],
+        "options": [{"text": "It shows that Lena is careless."}, {"text": "It shows that guarding can harm the thing you guard."}, {"text": "It shows that starter is hard to make."}, {"text": "It shows that Theo was right to be angry with Lena."}],
         "answer": 1,
         "hints": [
           "Why didn't Lena take good care of that jar?",
@@ -116,7 +116,7 @@
       {
         "type": "choose",
         "say": "Lena had read the front of the card a hundred times and never turned it over. What does this detail add?",
-        "options": [{"text": "It shows that Lena knew the recipe but had missed what mattered most."}, {"text": "It shows that Grandma hid the names on purpose."}, {"text": "It shows that the card was too old to read."}, {"text": "It shows that Lena can't bake."}],
+        "options": [{"text": "It shows that Lena knew the recipe but had missed what mattered most."}, {"text": "It shows that Grandma hid the names on purpose, to test the family."}, {"text": "It shows that the card was too old to read."}, {"text": "It shows that Lena can't bake."}],
         "answer": 0,
         "hints": [
           "What is on the front? What is on the back?",
@@ -126,7 +126,7 @@
       {
         "type": "choose",
         "say": "At the start Grandma says, \"It'll outlive us all.\" Which later moment shows best that this was true?",
-        "options": [{"text": "Lena feeds the jar at seven each morning."}, {"text": "Lena moves the starter to a bigger jar."}, {"text": "Dolores says hers has been going for more than twenty years."}, {"text": "The loaf comes out a little flat."}],
+        "options": [{"text": "Lena feeds the jar at seven each morning, as she was taught."}, {"text": "Lena moves the starter to a bigger jar."}, {"text": "Dolores says hers has been going for more than twenty years."}, {"text": "The loaf comes out a little flat."}],
         "answer": 2,
         "hints": [
           "Which moments are about one jar in one kitchen?",
@@ -146,7 +146,7 @@
       {
         "type": "choose",
         "say": "A friend's summary goes from the funeral straight to Lena giving jars away. Which event must be added?",
-        "options": [{"text": "She is late to swim practice."}, {"text": "She stirs exactly twenty times."}, {"text": "The loaf has a dark crust."}, {"text": "She finds the list of people Grandma shared with."}],
+        "options": [{"text": "She is late to swim practice because of the jar."}, {"text": "She stirs exactly twenty times."}, {"text": "The loaf has a dark crust."}, {"text": "She finds the list of people Grandma shared with."}],
         "answer": 3,
         "hints": [
           "What makes Lena change what she does?",

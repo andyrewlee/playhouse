@@ -113,7 +113,7 @@
       {
         "type": "choose",
         "say": "Others had heard the milkmaid saying too. What did Jenner do that changed it from a saying into a proven method?",
-        "options": [{"text": "He was the first person to notice cowpox."}, {"text": "He told more farmers about it."}, {"text": "He tested it, repeated the test and published the results."}, {"text": "He gave it a Latin name."}],
+        "options": [{"text": "He was the first person to notice cowpox."}, {"text": "He told many more farmers and milkmaids about it."}, {"text": "He tested it, repeated the test and published the results."}, {"text": "He gave it a Latin name."}],
         "answer": 2,
         "hints": [
           "What does the article say that no one had done before?",
@@ -123,7 +123,7 @@
       {
         "type": "choose",
         "say": "Why did vaccination spread faster than variolation?",
-        "options": [{"text": "It rarely killed, and it could not pass smallpox to others."}, {"text": "It was easier to keep fresh at sea."}, {"text": "Cartoonists helped people to trust it."}, {"text": "It was the first method that protected anyone."}],
+        "options": [{"text": "It rarely killed, and it could not pass smallpox to others."}, {"text": "It was easier to keep fresh at sea."}, {"text": "Cartoonists helped people to trust it."}, {"text": "It was the first method that had ever protected anyone from smallpox."}],
         "answer": 0,
         "hints": [
           "What were the two dangers of variolation?",

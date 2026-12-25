@@ -125,7 +125,7 @@
       {
         "type": "choose",
         "say": "With no roots to anchor it, the dry topsoil was easy for the wind to lift. Which clue best shows what anchor means here?",
-        "options": [{"text": "\"dry\", because anchors are used at sea"}, {"text": "\"topsoil\", because soil is heavy"}, {"text": "\"wind\", because ships need wind"}, {"text": "\"easy to lift\", because that happened without an anchor"}],
+        "options": [{"text": "\"dry\", because anchors are used at sea"}, {"text": "\"topsoil\", because soil is heavy"}, {"text": "\"wind\", because ships need both wind and an anchor"}, {"text": "\"easy to lift\", because that happened without an anchor"}],
         "answer": 3,
         "hints": [
           "What happened to the soil when nothing anchored it?",

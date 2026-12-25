@@ -95,7 +95,7 @@
       {
         "type": "choose",
         "say": "The ruler falls 10 cm in 0.14 s and 20 cm in 0.20 s. Why isn't the second time double the first?",
-        "options": [{"text": "The ruler speeds up, so the second 10 cm takes less time."}, {"text": "The ruler gets heavier as it falls."}, {"text": "You react faster to longer falls."}, {"text": "The table must be wrong."}],
+        "options": [{"text": "The ruler speeds up, so the second 10 cm takes less time."}, {"text": "The ruler gets heavier as it falls."}, {"text": "You react faster when you know that the fall will be longer."}, {"text": "The table must be wrong."}],
         "answer": 0,
         "hints": [
           "How long did the second 10 cm take?",
@@ -105,7 +105,7 @@
       {
         "type": "choose",
         "say": "You touch a hot pan. Your hand jerks back, and then you feel the pain. Why in that order?",
-        "options": [{"text": "The pan got hotter after you let go."}, {"text": "Your eyes warned your hand first."}, {"text": "Your hand has a small brain of its own."}, {"text": "The spinal cord gave the order while the pain signal was still on its way."}],
+        "options": [{"text": "The pan got hotter after you let go."}, {"text": "Your eyes saw that the pan was hot and warned your hand before the brain knew."}, {"text": "Your hand has a small brain of its own."}, {"text": "The spinal cord gave the order while the pain signal was still on its way."}],
         "answer": 3,
         "hints": [
           "Which is nearer to your hand along the nerves: the spinal cord or the brain?",
@@ -141,7 +141,7 @@
       {
         "type": "choose",
         "say": "Your mean was 19 cm for sound and 20 cm for sight, with five drops each. What can you claim?",
-        "options": [{"text": "The gap is too small to be sure of with so few drops."}, {"text": "Everyone hears faster than they see."}, {"text": "Sound travels faster than light."}, {"text": "My ears are better than my eyes."}],
+        "options": [{"text": "The gap is too small to be sure of with so few drops."}, {"text": "Everyone hears faster than they see."}, {"text": "Sound travels faster than light."}, {"text": "My ears are better than my eyes, because 19 is less than 20."}],
         "answer": 0,
         "hints": [
           "How much did your own drops differ from one another?",

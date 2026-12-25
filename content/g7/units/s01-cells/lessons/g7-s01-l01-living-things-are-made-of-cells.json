@@ -97,7 +97,7 @@
       {
         "type": "choose",
         "say": "You see neat tiles in onion skin. How could you find out whether tiles have to do with life?",
-        "options": [{"text": "Look at the same onion again, more closely."}, {"text": "Look at things that were alive and things that never were."}, {"text": "Look at ten more onions."}, {"text": "Ask people what they think the tiles are."}],
+        "options": [{"text": "Look at the same onion again, more closely."}, {"text": "Look at things that were alive and things that never were."}, {"text": "Look at ten more onions."}, {"text": "Ask as many people as you can what they think the tiles are."}],
         "answer": 1,
         "hints": [
           "If salt had the same tiles, what would you think?",
@@ -117,7 +117,7 @@
       {
         "type": "choose",
         "say": "You looked at an onion and a leaf, and both had cells. Which sentence says exactly what you showed?",
-        "options": [{"text": "All living things are made of cells."}, {"text": "All plants are made of cells."}, {"text": "The two plant parts that I checked are made of cells."}, {"text": "Cells come only from other cells."}],
+        "options": [{"text": "All living things, from bacteria to whales, are made of cells."}, {"text": "All plants are made of cells."}, {"text": "The two plant parts that I checked are made of cells."}, {"text": "Cells come only from other cells."}],
         "answer": 2,
         "hints": [
           "How many living things did you look at?",
@@ -137,7 +137,7 @@
       {
         "type": "choose",
         "say": "What would make biologists change cell theory?",
-        "options": [{"text": "One more plant that is made of cells"}, {"text": "Someone who says that it's only a theory"}, {"text": "A better photograph of an onion"}, {"text": "A living thing, checked by many people, with no cells"}],
+        "options": [{"text": "One more plant that is made of cells"}, {"text": "Someone who says that, after all, it's only a theory"}, {"text": "A better photograph of an onion"}, {"text": "A living thing, checked by many people, with no cells"}],
         "answer": 3,
         "hints": [
           "Which finding would the theory not be able to explain?",

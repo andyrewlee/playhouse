@@ -109,7 +109,7 @@
       {
         "type": "choose",
         "say": "In 1941 the killers wrote a secret report for their own bosses, with numbers for each region. Why is it strong evidence?",
-        "options": [{"text": "Officials never make mistakes."}, {"text": "They had no reason to invent a crime of their own, and other sources agree with it."}, {"text": "It was printed in the newspapers."}, {"text": "It is the only evidence there is."}],
+        "options": [{"text": "Officials are trained to write exact numbers, so their reports never have mistakes."}, {"text": "They had no reason to invent a crime of their own, and other sources agree with it."}, {"text": "It was printed in the newspapers."}, {"text": "It is the only evidence there is."}],
         "answer": 1,
         "hints": [
           "Who was meant to read it?",
@@ -129,7 +129,7 @@
       {
         "type": "choose",
         "say": "A survivor speaks on film 45 years later and gives a date that a record from the time doesn't match. What should a historian do?",
-        "options": [{"text": "Throw away the whole interview."}, {"text": "Change the record to fit the interview."}, {"text": "Use the record for the date, and the interview for what it was like."}, {"text": "Decide that neither can be trusted."}],
+        "options": [{"text": "Throw away the whole interview."}, {"text": "Change the record so that it fits what the survivor remembers."}, {"text": "Use the record for the date, and the interview for what it was like."}, {"text": "Decide that neither can be trusted."}],
         "answer": 2,
         "hints": [
           "What do people remember all their lives, and what do they mix up?",
@@ -139,7 +139,7 @@
       {
         "type": "choose",
         "say": "Somebody online says, \"Nobody can really know what happened.\" Which answer is the strongest?",
-        "options": [{"text": "Everybody knows that it happened."}, {"text": "We know from the killers' own papers, from hidden diaries, from survivors and from population counts, and they agree."}, {"text": "One book says so."}, {"text": "You shouldn't ask about it."}],
+        "options": [{"text": "Everybody knows that it happened."}, {"text": "We know from the killers' own papers, from hidden diaries, from survivors and from population counts, and they agree."}, {"text": "One long and famous book says that it happened, so there is no need to look at anything else."}, {"text": "You shouldn't ask about it."}],
         "answer": 1,
         "hints": [
           "Which answer names its evidence?",

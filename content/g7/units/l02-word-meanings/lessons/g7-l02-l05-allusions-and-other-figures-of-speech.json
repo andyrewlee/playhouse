@@ -94,7 +94,7 @@
       {
         "type": "choose",
         "say": "Letting one student hand in homework late opened Pandora's box. What probably happened next?",
-        "options": [{"text": "The student finally did good work."}, {"text": "Lots of students wanted more time, and arguments began."}, {"text": "The teacher found a surprise in a box."}, {"text": "Nothing changed for anyone else."}],
+        "options": [{"text": "The student finally did good work."}, {"text": "Lots of students wanted more time, and arguments began."}, {"text": "The teacher found a surprise present in a box on the desk."}, {"text": "Nothing changed for anyone else."}],
         "answer": 1,
         "hints": [
           "What came out when Pandora opened what she was told to leave shut?",
@@ -158,7 +158,7 @@
       {
         "type": "choose",
         "say": "A writer says, \"The mayor has the Midas touch, and like Midas, the mayor may soon be hungry.\" What is the writer hinting?",
-        "options": [{"text": "The mayor skips lunch to work."}, {"text": "The mayor's success could bring trouble too."}, {"text": "The mayor will be rich forever."}, {"text": "The mayor should open a restaurant."}],
+        "options": [{"text": "The mayor skips lunch to work."}, {"text": "The mayor's success could bring trouble too."}, {"text": "The mayor will be rich and lucky forever."}, {"text": "The mayor should open a restaurant."}],
         "answer": 1,
         "hints": [
           "What happened when Midas sat down to eat?",

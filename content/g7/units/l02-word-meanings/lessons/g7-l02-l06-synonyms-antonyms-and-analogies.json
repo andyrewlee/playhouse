@@ -147,7 +147,7 @@
       {
         "type": "choose",
         "say": "A friend says, \"Page is to book as author is to novel.\" What is wrong?",
-        "options": [{"text": "Nothing. Both pairs are about books."}, {"text": "A page is part of a book, but an author isn't part of a novel."}, {"text": "A book and a novel aren't the same length."}, {"text": "Page and author are not synonyms."}],
+        "options": [{"text": "Nothing. Both pairs are about books, so they match well."}, {"text": "A page is part of a book, but an author isn't part of a novel."}, {"text": "A book and a novel aren't the same length."}, {"text": "Page and author are not synonyms."}],
         "answer": 1,
         "hints": [
           "What bridge sentence fits the first pair?",

@@ -105,7 +105,7 @@
       {
         "type": "choose",
         "say": "A well-known newspaper says a stadium opened in 1994. The city's records say 1996. What is true of the newspaper?",
-        "options": [{"text": "It is not credible, so throw it out."}, {"text": "It is credible, but this fact needs another check."}, {"text": "It must be right, because it is well known."}, {"text": "The two dates average to 1995, so use that."}],
+        "options": [{"text": "It is not credible, so throw it out."}, {"text": "It is credible, but this fact needs another check."}, {"text": "It must be right about the date, because it is well known."}, {"text": "The two dates average to 1995, so use that."}],
         "answer": 1,
         "hints": [
           "Is trusting a source the same as trusting each fact in it?",
@@ -142,7 +142,7 @@
       {
         "type": "choose",
         "say": "A book says cholera killed about 10,700 people in one outbreak and 5,600 in the next. Which sentence needs no fix?",
-        "options": [{"text": "Deaths fell by about half between the two outbreaks."}, {"text": "Exactly 10,700 people died (somebody's book)."}, {"text": "Deaths fell from about 10,700 to about 5,600 (Adeyemi 112)."}, {"text": "Deaths fell a lot (Thomas, page 112)."}],
+        "options": [{"text": "Deaths fell by about half between one outbreak and the one after it."}, {"text": "Exactly 10,700 people died (somebody's book)."}, {"text": "Deaths fell from about 10,700 to about 5,600 (Adeyemi 112)."}, {"text": "Deaths fell a lot (Thomas, page 112)."}],
         "answer": 2,
         "hints": [
           "Do borrowed numbers need credit, as borrowed words do?",

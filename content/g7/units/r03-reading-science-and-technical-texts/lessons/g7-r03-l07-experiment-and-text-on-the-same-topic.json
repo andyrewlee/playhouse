@@ -219,7 +219,7 @@
       {
         "type": "choose",
         "say": "You crumple the sheet and drop it again. It now lands with the book. What does this rule out?",
-        "options": [{"text": "That air slows things down"}, {"text": "That the sheet was slow because it was light"}, {"text": "That gravity pulls on paper"}, {"text": "That shape matters"}],
+        "options": [{"text": "That air slows things down"}, {"text": "That the sheet was slow because it was light"}, {"text": "That gravity pulls on paper"}, {"text": "That the shape of the sheet makes a difference"}],
         "answer": 1,
         "hints": [
           "Did crumpling change the weight?",
@@ -229,7 +229,7 @@
       {
         "type": "choose",
         "say": "Two boxes have the same size and shape. One is empty and one is full of books. From a tall building, the full one lands a little sooner. What explains it?",
-        "options": [{"text": "Air slows the empty box more, because it has less weight for its surface."}, {"text": "Gravity speeds up heavy things more."}, {"text": "The empty box was dropped first."}, {"text": "The text is wrong about weight."}],
+        "options": [{"text": "Air slows the empty box more, because it has less weight for its surface."}, {"text": "Gravity speeds up heavy things more, just as Aristotle taught."}, {"text": "The empty box was dropped first."}, {"text": "The text is wrong about weight."}],
         "answer": 0,
         "hints": [
           "Is there air in the way?",
@@ -259,7 +259,7 @@
       {
         "type": "choose",
         "say": "The text says many historians doubt the Leaning Tower story. Which part of the case against heavy-falls-faster still stands without it?",
-        "options": [{"text": "Nothing. The whole case depends on the tower."}, {"text": "Aristotle's teaching"}, {"text": "The hammer and the feather falling in a kitchen"}, {"text": "Galileo's ramps, Stevin's two lead balls and the Moon drop"}],
+        "options": [{"text": "Nothing. The whole case depends on whether Galileo climbed the tower."}, {"text": "Aristotle's teaching"}, {"text": "The hammer and the feather falling in a kitchen"}, {"text": "Galileo's ramps, Stevin's two lead balls and the Moon drop"}],
         "answer": 3,
         "hints": [
           "What other tests does the text describe?",

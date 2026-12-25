@@ -94,7 +94,7 @@
       {
         "type": "choose",
         "say": "London is much farther from Caffa than Moscow is. Why did plague reach London first?",
-        "options": [{"text": "London was colder."}, {"text": "London had more doctors to notice it."}, {"text": "Many more ships linked London with ports that were already struck."}, {"text": "Moscow had closed its gates to everybody."}],
+        "options": [{"text": "London was colder."}, {"text": "London had more doctors to notice it."}, {"text": "Many more ships linked London with ports that were already struck."}, {"text": "Moscow had closed its gates to every traveler from the south."}],
         "answer": 2,
         "hints": [
           "What did the rats and fleas ride on?",
@@ -104,7 +104,7 @@
       {
         "type": "choose",
         "say": "After the plague, a third of the workers were gone, and the fields were all still there. In 1351 England passed a law to hold wages down. What does the law suggest?",
-        "options": [{"text": "Workers were asking for less."}, {"text": "Wages were rising, because workers were scarce."}, {"text": "There was too little land to work on."}, {"text": "Lords wanted to pay more."}],
+        "options": [{"text": "Workers were asking for less."}, {"text": "Wages were rising, because workers were scarce."}, {"text": "There was too little land for everybody to work on."}, {"text": "Lords wanted to pay more."}],
         "answer": 1,
         "hints": [
           "Why would anybody forbid something?",

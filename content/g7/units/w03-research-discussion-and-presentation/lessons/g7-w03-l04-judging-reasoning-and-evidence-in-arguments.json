@@ -113,7 +113,7 @@
       {
         "type": "choose",
         "say": "A club says shade cools the playground. Which evidence would be strongest?",
-        "options": [{"text": "One reading, on one hot day"}, {"text": "A student who feels cooler in the shade"}, {"text": "Readings in shade and sun, at noon, on eight days"}, {"text": "A picture of a tree in summer"}],
+        "options": [{"text": "One reading, on one hot day"}, {"text": "A student who says that she always feels cooler there"}, {"text": "Readings in shade and sun, at noon, on eight days"}, {"text": "A picture of a tree in summer"}],
         "answer": 2,
         "hints": [
           "Which ones compare shade with sun?",
@@ -123,7 +123,7 @@
       {
         "type": "choose",
         "say": "Leah says a district saved 1.5 percent of its budget. The district spends $20 million a year. Which judgment is fair?",
-        "options": [{"text": "It proves that every district would save money."}, {"text": "It is relevant, but it is a small saving in only one place."}, {"text": "It isn't relevant, because it is about money."}, {"text": "It is false, because 1.5 percent is small."}],
+        "options": [{"text": "It proves that every district in the country would save money."}, {"text": "It is relevant, but it is a small saving in only one place."}, {"text": "It isn't relevant, because it is about money."}, {"text": "It is false, because 1.5 percent is small."}],
         "answer": 1,
         "hints": [
           "Is the evidence about the thing Leah claims?",
@@ -133,7 +133,7 @@
       {
         "type": "choose",
         "say": "In 2020 a town added a skate park. In 2021 fewer windows were broken. What would best show that the park made the difference?",
-        "options": [{"text": "The mayor says the park is popular."}, {"text": "Broken windows cost $200 each."}, {"text": "The park has six ramps."}, {"text": "Similar towns with no new park saw no drop."}],
+        "options": [{"text": "The mayor says the park is popular."}, {"text": "Broken windows cost $200 each."}, {"text": "The park has six ramps, and the mayor says it's popular."}, {"text": "Similar towns with no new park saw no drop."}],
         "answer": 3,
         "hints": [
           "What else might have changed in that year?",
@@ -143,7 +143,7 @@
       {
         "type": "choose",
         "say": "Which sentence judges an argument instead of retelling it?",
-        "options": [{"text": "Mateo gives four reasons for planting trees."}, {"text": "Mateo ends by asking for support."}, {"text": "The heat reason is strong, because the club measured it on four days."}, {"text": "Mateo's school has two trees."}],
+        "options": [{"text": "Mateo gives four reasons for planting trees, and the first is heat."}, {"text": "Mateo ends by asking for support."}, {"text": "The heat reason is strong, because the club measured it on four days."}, {"text": "Mateo's school has two trees."}],
         "answer": 2,
         "hints": [
           "Which ones could you write without deciding anything?",
@@ -153,7 +153,7 @@
       {
         "type": "choose",
         "say": "\"Either we plant a forest, or students will keep getting sick at recess.\" Which change makes this fair?",
-        "options": [{"text": "\"A forest is one of several ways to give students shade.\""}, {"text": "\"We must plant a forest, or else!\""}, {"text": "\"Everyone agrees that we should plant a forest.\""}, {"text": "\"Without a forest, the school will have to close.\""}],
+        "options": [{"text": "\"A forest is one of several ways to give students shade.\""}, {"text": "\"We must plant a forest, or else!\""}, {"text": "\"Everyone agrees that we should plant a forest.\""}, {"text": "\"Without a forest, the school will surely have to close.\""}],
         "answer": 0,
         "hints": [
           "What other ways are there to keep students cool?",
