@@ -18,7 +18,7 @@ About 10 minutes.
 - Two plates or sheets, one marked cow and one marked boy.
 - Draw three boxes in a row on paper, labeled start, middle and end. Have a few coins handy.
 - Paper and a pencil.
-- Know the place helper: ou and oi usually sit in the middle of a word (cloud, coin); ow and oy usually come at the end (cow, boy). ow also comes before n or l (down, owl).
+- Know the place helper: ou and oi usually sit in the middle of a word (cloud, coin); ow and oy usually come at the end (cow, boy). ow also comes before an n or l that ends the word (down, owl). Before nd it is ou (round).
 
 ## Questions to ask
 
@@ -52,7 +52,7 @@ About 10 minutes.
 
 **Say:** "Coin. Where's the /oy/? Middle. Middle sounds usually get oi. Cow: where's the /ow/?"
 
-**Your child:** "At the end. ow." Down trips children up: the /ow/ is in the middle but uses ow. Say, "ow likes to sit right before n or l too. That's its other spot."
+**Your child:** "At the end. ow." Down trips children up: the /ow/ is in the middle but uses ow. Say, "ow likes to sit right before a last n or l too. That's its other spot." (In round and found the n isn't last, so they use ou.)
 
 ### Step 4. Flip: ow's second sound (3 min)
 
@@ -68,7 +68,7 @@ About 10 minutes.
 
 **Say:** "Fix my note first. Then write one for me. I'll follow it, so spell it right!"
 
-**Your child:** Writes "Go out the door. Look down under the mat. Find a coin!" If they write "doun", ask, "Is the sound right before an n? Which team likes that spot?"
+**Your child:** Writes "Go out the door. Look down under the mat. Find a coin!" If they write "doun", ask, "Is there one last n after the sound? Which team likes that spot?"
 
 ## Day 2: Practice
 

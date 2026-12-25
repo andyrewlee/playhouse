@@ -67,7 +67,7 @@ About 10 minutes.
 
 **Say:** "Read my list. Is every word spelled right? What should I fix?"
 
-**Your child:** "Spoon has oo, not uu. Draw has aw at the end." Then answer the wonder together: "oo has two sounds, so we try both."
+**Your child:** "Spoon has oo, not uu. Draw has aw at the end." Then answer the wonder: "Long ago all these words had a long oo. In some of them, like book, people began to say it shorter, and the spelling stayed. So we try both."
 
 ## Day 2: Practice
 
@@ -137,7 +137,7 @@ Your child teaches the robot by putting three cards by each key: look, cook and 
 
 **You need:** the oo word cards dealt into two face-down piles, the spoon and the book in the middle, 2 players
 
-Each player has a pile. Both players flip their top card at the same time and read it. If both words have the same oo sound (zoo and food), race to grab the right key: the spoon for the moon sound, the book for the book sound. The first to grab it and read both words keeps both cards. If the sounds differ, each player keeps their own card. Grab the wrong key and the other player wins the pair. When the piles run out, the player with more cards wins. Before grabbing, you have to choose: read slowly and be sure, or grab fast and risk it.
+Each player has a pile. Both players flip their top card at the same time and read it. If both words have the same oo sound (zoo and food), race to grab the right key: the spoon for the moon sound, the book for the book sound. The first to grab it and read both words keeps both cards. If the sounds differ, each player keeps their own card. Grab the wrong key and the other player wins the pair. If one of you needs longer to read, wait for both to say "ready" before anyone grabs. When the piles run out, the player with more cards wins. Before grabbing, you have to choose: read slowly and be sure, or grab fast and risk it.
 
 ### Sketch and spell (6 min)
 

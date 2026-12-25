@@ -98,7 +98,7 @@ In the app game, your child says the clue out loud before each tap: closed, sile
 
 - Read longer one-syllable words with blends and teams: splash, scrape, stream, throat, strict, shrine.
 - Sort the cards by clue instead of long or short: closed, silent e, open and team piles.
-- Hunt for rule breakers like have, give and done, and talk about why they're tricky.
+- Hunt for rule breakers like have, give and done. If they ask why have needs an e: English words hardly ever end in v, so the e is there to follow the v, not to make the a long.
 
 ## Computer science twist
 

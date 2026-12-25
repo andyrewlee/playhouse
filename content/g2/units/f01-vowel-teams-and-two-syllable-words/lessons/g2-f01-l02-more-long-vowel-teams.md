@@ -43,7 +43,7 @@ About 10 minutes.
 
 **Say:** "Three letters in igh, but only one sound. The g and h are quiet. Which two teams both say o?"
 
-**Your child:** "ow and oe." If they read ow as "ow!" like a stubbed toe, say, "ow can say that, and we'll meet it soon. Today it says o, like snow."
+**Your child:** "ow and oe." If they read ow as "ow!" like a stubbed toe, say, "ow can say that, and we'll meet it soon. Today it says o, like snow." If they ask why the g and h are there at all: long ago people said them, with a rough sound in the throat. The sound went away and the letters stayed.
 
 ### Step 3. Grab bag: name it, find its team (5 min)
 

@@ -16,7 +16,7 @@ Your child already knows ai, ay, ee, ea and oa. Here are the rest, with how to s
 - **ou, ow**: "ow!", as if you'd stubbed your toe. *Cloud, cow*.
 - **oi, oy**: start with your lips round and slide into a smile. *Coin, boy*.
 
-Place helps with spelling. *Oi* and *ou* tend to sit in the middle, while *oy* and *ow* go at the end. (*Ow* also likes to sit before n or l: *down, owl*.)
+Place helps with spelling. *Oi* and *ou* tend to sit in the middle, while *oy* and *ow* go at the end. (*Ow* also likes to sit before a last n or l: *down, owl*.)
 
 You'll have noticed that ow and oo each have two sounds. No rule settles it. So the reader **tries one, then the other**, and keeps the one that makes a real word.
 

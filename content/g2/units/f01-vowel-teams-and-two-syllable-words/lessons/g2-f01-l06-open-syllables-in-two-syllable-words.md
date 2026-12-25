@@ -101,7 +101,7 @@ So they did.
 
 **Say:** "Long first. Is it a word? Then it's open. Did you have to slide the door? Then it's a flex."
 
-**Your child:** "Ro | bin? Roe-bin? No. Rob | in. Flex." Count the tallies: "Which column won? So which way should you try first?"
+**Your child:** "Ro | bin? Roe-bin? No. Rob | in. Flex." Count the tallies together: four and four. "It's a tie! So can you tell just by looking? No. Try long first, and always check for a real word."
 
 ## Day 2: Practice
 
