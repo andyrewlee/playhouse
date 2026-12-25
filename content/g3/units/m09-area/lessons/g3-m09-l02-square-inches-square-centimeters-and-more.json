@@ -70,8 +70,8 @@
           {"type": "choice", "text": "Which unit would you use for the area of a phone screen?", "choices": ["square centimeters", "square meters"]},
           {"type": "choice", "text": "Which unit would you use for the area of a soccer field?", "choices": ["square inches", "square meters"]},
           {"type": "problem", "text": "A doormat is covered by 4 newspaper squares, each 1 foot on every side, with no gaps and no overlaps. What is its area?", "answer": "box", "box_width": 2.0},
-          {"type": "problem", "text": "Femi covers a table with 16 sticky notes. Would it take Femi more or fewer index cards to cover it?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Yuki measured a book and wrote \"Area = 20\". What is missing? Fix Yuki's answer if each unit was a square inch.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Femi covers a table with 16 sticky notes. Would it take Femi more or fewer index cards to cover it?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Yuki measured a book and wrote \"Area = 20\". What is missing? Fix Yuki's answer if each unit was a square inch.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "A square inch has sides of 1 inch. How many square inches fit inside a square foot along one row? (Hint: how many inches are in a foot?)", "answer": "box"},
           {"type": "problem", "text": "Cover a book or a picture frame with sticky notes. Write its area with your unit.", "answer": "lines", "lines": 1}
         ]

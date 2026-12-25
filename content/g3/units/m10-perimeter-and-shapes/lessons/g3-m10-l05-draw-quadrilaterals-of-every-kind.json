@@ -59,9 +59,9 @@
           {"type": "choice", "text": "A square is a rectangle.", "choices": ["always", "sometimes", "never"]},
           {"type": "choice", "text": "A rectangle is a rhombus.", "choices": ["always", "sometimes", "never"]},
           {"type": "choice", "text": "A rhombus has 4 square corners.", "choices": ["always", "sometimes", "never"]},
-          {"type": "problem", "text": "Joaquin cut a paper shape with sides of 2 cm, 4 cm, 2 cm and 5 cm. Can it be a rhombus? Why?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Joaquin cut a paper shape with sides of 2 cm, 4 cm, 2 cm and 5 cm. Can it be a rhombus? Why?", "answer": "lines", "lines": 2},
           {"type": "choice", "text": "Nia says, \"A shape with 4 square corners and 4 sides of 6 cm is a square, a rhombus and a rectangle.\" Is Nia right?", "choices": ["yes", "no"]},
-          {"type": "problem", "text": "Draw a quadrilateral that is not a rhombus, rectangle or square, and write two sentences that explain why.", "answer": "space", "space": 2.0}
+          {"type": "problem", "text": "Draw a quadrilateral that is not a rhombus, rectangle or square, and write two sentences that explain why.", "answer": "lines", "lines": 3, "work": 1.1}
         ]
       }
     ]

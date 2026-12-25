@@ -125,7 +125,7 @@ Your child rereads both texts on their own, then answers these on the page.
 
 1. Write the kind of text next to each: The Puddle Question; How to Make a Rain Gauge; a book of sea poems; a book about the first railroad across the United States; a book about volcanoes; a mystery chapter book.
 2. Why does Grandpa say a puddle is "a terrible ruler"? Copy the words that tell you.
-3. In The Puddle Question, what do the slanted words inside parentheses tell you?
+3. In The Puddle Question, what do the words inside parentheses tell you?
 4. Why should a rain gauge be away from trees and roofs?
 5. Where does the 0 on the ruler go, and why?
 6. Jun opens a new book to a middle page, holds up 6 fingers and can't say what happened. What should Jun do?

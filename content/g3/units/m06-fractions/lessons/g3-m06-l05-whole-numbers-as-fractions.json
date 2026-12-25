@@ -64,7 +64,7 @@
           {"type": "problem", "text": "Write 6 as a fraction with 1 on the bottom.", "answer": "box"},
           {"type": "problem", "text": "What whole number is 9/1?", "answer": "box"},
           {"type": "choice", "text": "Which of these equal 1? Circle them.", "choices": ["2/2", "2/8", "6/6", "1/6"]},
-          {"type": "problem", "text": "On a number line from 0 to 2 in halves, label every mark.", "answer": "none", "visual": {"kind": "number-line", "from": 0, "to": 2, "denominator": 2, "labels": "ends", "blank": [0.5, 1, 1.5, 2]}},
+          {"type": "problem", "text": "On a number line from 0 to 2 in halves, label every mark.", "answer": "none", "visual": {"kind": "number-line", "from": 0, "to": 2, "denominator": 2, "labels": "ends"}},
           {"type": "equation", "expression": "8/4 = ___"},
           {"type": "problem", "text": "Malia cuts 2 sandwiches into thirds for a picnic. How many thirds are in 2 wholes?", "answer": "box"},
           {"type": "equation", "expression": "3 = ___ / 2", "text": "Coach cuts 3 oranges in half for the team. How many halves?"},

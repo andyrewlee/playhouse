@@ -51,11 +51,11 @@
           {"type": "choice", "text": "5 × 7", "choices": ["even", "odd"]},
           {"type": "choice", "text": "6 × 3", "choices": ["even", "odd"]},
           {"type": "choice", "text": "9 × 9", "choices": ["even", "odd"]},
-          {"type": "problem", "text": "Explain why 4 times any number is even.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Explain why 4 times any number is even.", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "Ayaan has 2 bags with the same number of marbles in each bag. Explain why his total is always even, whatever that number is.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Thandiwe says 7 × 8 = 54. Can even and odd catch the mistake? What is 7 × 8?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Rustam says, \"Every product in the 5s row ends in 5.\" Find a counterexample.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "4 + 5 + 6 is 15, which is 3 × 5. 7 + 8 + 9 is 24, which is 3 × 8. Is the sum of three numbers in a row always 3 times the middle number? Explain.", "answer": "lines", "lines": 3}
+          {"type": "problem", "text": "Rustam says, \"Every product in the 5s row ends in 5.\" Find a counterexample.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "4 + 5 + 6 is 15, which is 3 × 5. 7 + 8 + 9 is 24, which is 3 × 8. Is the sum of three numbers in a row always 3 times the middle number? Explain.", "answer": "lines", "lines": 4}
         ]
       }
     ]

@@ -62,10 +62,10 @@
           {"type": "choice", "text": "Dialogue, action, thought or feeling? \"Jamal kicked a pebble all the way home from the bus stop.\"", "choices": ["dialogue", "action", "thought", "feeling"]},
           {"type": "choice", "text": "Dialogue, action, thought or feeling? \"'I'll race you to the swings!' Mei shouted.\"", "choices": ["dialogue", "action", "thought", "feeling"]},
           {"type": "choice", "text": "Dialogue, action, thought or feeling? \"I hope nobody saw me trip, Nora thought.\"", "choices": ["dialogue", "action", "thought", "feeling"]},
-          {"type": "problem", "text": "Show this feeling without naming it, in one sentence: \"Rafael was tired after his first day of soccer camp.\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Show this feeling without naming it, in one sentence: \"Rafael was tired after his first day of soccer camp.\"", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Add quotation marks to this sentence: Look at that rainbow! said Grandpa.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Two friends find a twenty-dollar bill on the sidewalk. Write one line of dialogue for each friend that shows they respond differently.", "answer": "lines", "lines": 2},
-          {"type": "write", "text": "Turn this into showing, using at least three of the four tools: \"Ingrid was nervous about her first swim race. She won. She was happy.\"", "lines": 5},
+          {"type": "problem", "text": "Two friends find a twenty-dollar bill on the sidewalk. Write one line of dialogue for each friend that shows they respond differently.", "answer": "lines", "lines": 3},
+          {"type": "write", "text": "Turn this into showing, using at least three of the four tools: \"Ingrid was nervous about her first swim race. She won. She was happy.\"", "lines": 8},
           {"type": "oral", "text": "Finish your unit story draft. Make sure the most exciting part has dialogue, actions, a thought and a feeling."}
         ]
       }

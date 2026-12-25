@@ -52,16 +52,16 @@
         "title": "Perimeter: the distance around",
         "instructions_parent": "Read the problems aloud if that helps. Your child ticks off each side on the pictures as they add (the pictures are not to scale) and writes the perimeter with its unit. Have a ruler and an index card ready for 5 and 10.",
         "items": [
-          {"type": "problem", "text": "A triangle has sides of 2 cm, 3 cm and 4 cm. What is its perimeter?", "answer": "box", "visual": {"kind": "shapes", "shapes": [{"name": "triangle", "label": "2 cm, 3 cm, 4 cm"}], "size": 0.9}},
-          {"type": "problem", "text": "A square has sides of 5 inches. What is its perimeter?", "answer": "box", "visual": {"kind": "shapes", "shapes": [{"name": "square", "label": "5 in each side"}], "size": 0.9}},
-          {"type": "problem", "text": "A rectangle is 7 cm long and 4 cm wide. What is its perimeter?", "answer": "box", "visual": {"kind": "shapes", "shapes": [{"name": "rectangle", "label": "7 cm by 4 cm"}], "size": 0.9}},
+          {"type": "problem", "text": "A triangle has sides of 2 cm, 3 cm and 4 cm. What is its perimeter?", "answer": "box", "visual": {"kind": "figure", "width": 2.9, "height": 1.15, "shapes": [{"poly": [0.6, 0.3, 2.3, 0.3, 1.184, 0.917], "fill": "light"}, {"text": "4 cm", "at": [1.45, 0.06], "size": 12, "align": "center"}, {"text": "2 cm", "at": [0.72, 0.66], "size": 12, "align": "right"}, {"text": "3 cm", "at": [1.85, 0.68], "size": 12, "align": "left"}]}},
+          {"type": "problem", "text": "A square has sides of 5 inches. What is its perimeter?", "answer": "box", "visual": {"kind": "figure", "width": 2.9, "height": 1.25, "shapes": [{"rect": [0.8, 0.3, 0.9, 0.9], "fill": "light"}, {"text": "5 inches", "at": [1.25, 0.06], "size": 12, "align": "center"}]}},
+          {"type": "problem", "text": "A rectangle is 7 cm long and 4 cm wide. What is its perimeter?", "answer": "box", "visual": {"kind": "figure", "width": 2.9, "height": 1.15, "shapes": [{"rect": [0.8, 0.3, 1.4, 0.8], "fill": "light"}, {"text": "7 cm", "at": [1.5, 0.06], "size": 12, "align": "center"}, {"text": "4 cm", "at": [2.3, 0.66], "size": 12, "align": "left"}]}},
           {"type": "problem", "text": "A playground has 5 sides: 6 m, 3 m, 4 m, 7 m and 5 m. What is its perimeter?", "answer": "box", "work": 0.5},
           {"type": "problem", "text": "Measure the sides of an index card in inches and find its perimeter.", "answer": "box", "work": 0.5},
           {"type": "problem", "text": "Ayesha's garden is a rectangle 12 feet by 9 feet. How much fence goes around it?", "answer": "box", "work": 0.5},
           {"type": "problem", "text": "A shape has 6 sides, and each side is 8 cm long. What is its perimeter?", "answer": "box", "visual": {"kind": "shapes", "shapes": [{"name": "hexagon", "label": "8 cm each side"}], "size": 0.9}},
           {"type": "problem", "text": "Bao says a rectangle 10 cm long and 5 cm wide has a perimeter of 15 cm. Is Bao right? Explain.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "A picture frame is a square with sides of 25 cm. How much trim goes all the way around it?", "answer": "box", "work": 0.5},
-          {"type": "problem", "text": "Draw any shape with straight sides on paper. Measure every side in centimeters and find its perimeter.", "answer": "lines", "lines": 1, "work": 1.6}
+          {"type": "problem", "text": "Draw any shape with straight sides on paper. Measure every side in centimeters and find its perimeter.", "answer": "lines", "lines": 2, "work": 2.6}
         ]
       }
     ]

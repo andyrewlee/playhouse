@@ -59,15 +59,15 @@
         "title": "Tell time to the nearest minute",
         "instructions_parent": "Read the problems aloud if that helps. Your child reads each clock and writes the answer in the box, and draws both hands on the empty clocks for 8 and 9.",
         "items": [
-          {"type": "problem", "text": "Look only at the long hand. How many minutes after the hour is it?", "answer": "box", "visual": {"kind": "clock", "hour": 4, "minute": 17, "size": 1.0}},
-          {"type": "problem", "text": "Now this clock. How many minutes after the hour is it?", "answer": "box", "visual": {"kind": "clock", "hour": 7, "minute": 49, "size": 1.0}},
+          {"type": "problem", "text": "Look only at the long hand. How many minutes after the hour is it?", "answer": "box", "visual": {"kind": "clock", "hour": 4, "minute": 17, "size": 1.5}},
+          {"type": "problem", "text": "Now this clock. How many minutes after the hour is it?", "answer": "box", "visual": {"kind": "clock", "hour": 7, "minute": 49, "size": 1.5}},
           {"type": "problem", "text": "Kenji's dinner is at 23 minutes after the hour. Where is the long hand?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "This is the clock at the library. What time is it?", "answer": "box", "visual": {"kind": "clock", "hour": 1, "minute": 31, "size": 1.0}},
-          {"type": "problem", "text": "The bell rings. What time is it?", "answer": "box", "visual": {"kind": "clock", "hour": 8, "minute": 3, "size": 1.0}},
-          {"type": "problem", "text": "Find the last number each hand passed. What time is it?", "answer": "box", "visual": {"kind": "clock", "hour": 10, "minute": 44, "size": 1.0}},
-          {"type": "problem", "text": "Look closely at the short hand. What time is it?", "answer": "box", "visual": {"kind": "clock", "hour": 6, "minute": 59, "size": 1.0}},
-          {"type": "problem", "text": "Lunch starts at 12:16. Draw the hands on the clock.", "answer": "none", "visual": {"kind": "clock", "size": 1.0}},
-          {"type": "problem", "text": "Set the clock to 5:52.", "answer": "none", "visual": {"kind": "clock", "size": 1.0}},
+          {"type": "problem", "text": "This is the clock at the library. What time is it?", "answer": "box", "visual": {"kind": "clock", "hour": 1, "minute": 31, "size": 1.5}},
+          {"type": "problem", "text": "The bell rings. What time is it?", "answer": "box", "visual": {"kind": "clock", "hour": 8, "minute": 3, "size": 1.5}},
+          {"type": "problem", "text": "Find the last number each hand passed. What time is it?", "answer": "box", "visual": {"kind": "clock", "hour": 10, "minute": 44, "size": 1.5}},
+          {"type": "problem", "text": "Look closely at the short hand. What time is it?", "answer": "box", "visual": {"kind": "clock", "hour": 6, "minute": 59, "size": 1.5}},
+          {"type": "problem", "text": "Lunch starts at 12:16. Draw the hands on the clock.", "answer": "none", "visual": {"kind": "clock", "size": 1.5}},
+          {"type": "problem", "text": "Set the clock to 5:52.", "answer": "none", "visual": {"kind": "clock", "size": 2.2}},
           {"type": "problem", "text": "Which is later: 6:47 p.m. or 6:51 p.m.? ________\nWhich is earlier: 8:15 a.m. or 8:15 p.m.? ________", "answer": "none"}
         ]
       }

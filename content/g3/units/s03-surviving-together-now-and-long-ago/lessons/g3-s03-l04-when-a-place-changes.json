@@ -57,7 +57,7 @@
           { "type": "problem", "text": "A town tried two plans to help turtles cross a road. Plan A: 20 turtles tried, 18 got across, cost $9,000. Plan B: 20 turtles tried, 10 got across, cost $500. Which plan would you choose? Give a reason, and one thing against your choice.", "answer": "lines", "lines": 3, "visual": { "kind": "table", "rows": [["Plan", "Tried", "Got across", "Cost"], ["A", "20", "18", "$9,000"], ["B", "20", "10", "$500"]] } },
           { "type": "problem", "text": "Draw a place before and after a change. Show one living thing that does better after the change and one that does worse.", "answer": "space", "space": 2 },
           { "type": "problem", "text": "A pond is drying up because of a long drought. Someone says, \"Let's move all the fish to the next lake.\" Name one question you should ask before you do it, and say why.", "answer": "lines", "lines": 3 },
-          { "type": "problem", "text": "A wood is cut down for a parking lot, and 50 birds lose their nests. Come up with a plan to help the birds. Then say how you would find out whether it works.", "answer": "lines", "lines": 3 }
+          { "type": "problem", "text": "A wood is cut down for a parking lot, and 50 birds lose their nests. Come up with a plan to help the birds. Then say how you would find out whether it works.", "answer": "lines", "lines": 5 }
         ]
       }
     ]

@@ -59,7 +59,7 @@
           {"type": "problem", "text": "Dad says \"Migrating is a lot of work for a bird.\" Link a comment to what Dad said, and agree with a reason.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Now link a comment to Dad's idea and disagree kindly, with a reason.", "answer": "lines", "lines": 2},
           {"type": "choice", "text": "Dmitri's family is talking about snowshoe hares. Which question stays on topic?", "choices": ["(a) \"Why does its coat turn white?\"", "(b) \"Can we get a pet bunny?\""]},
-          {"type": "problem", "text": "Finish this, using something from today's discussion:\n\"I used to think ______________________,\nbut now I think ______________________\nbecause ______________________.\"", "answer": "none"},
+          {"type": "problem", "text": "Finish this, using something from today's discussion:\n\"I used to think ________ ______,\nbut now I think ________ ______\nbecause ________ ________.\"", "answer": "none"},
           {"type": "oral", "text": "Hold a 5 minute discussion with the talking token and the talk move cards. Use at least one Check card and two Link cards."},
           {"type": "oral", "text": "After the discussion, explain what you think now and which comment made you think it."}
         ]

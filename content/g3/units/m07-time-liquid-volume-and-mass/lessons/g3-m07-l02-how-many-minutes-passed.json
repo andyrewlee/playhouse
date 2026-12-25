@@ -58,14 +58,14 @@
         "title": "How many minutes passed?",
         "instructions_parent": "Your child draws a quick number line in each work space, jumping to the next hour when it helps, and writes the number of minutes in the box. Read 9 and 10 aloud if that helps.",
         "items": [
-          {"type": "problem", "text": "Nadia's bath: from 5:10 to 5:45", "answer": "box", "work": 0.55},
-          {"type": "problem", "text": "From 8:20 to 8:53", "answer": "box", "work": 0.55},
-          {"type": "problem", "text": "Kwame's soccer practice: from 1:40 to 2:00", "answer": "box", "work": 0.55},
-          {"type": "problem", "text": "From 3:35 to 4:10", "answer": "box", "work": 0.55},
-          {"type": "problem", "text": "Bread bakes in the oven: from 9:48 to 10:15", "answer": "box", "work": 0.55},
-          {"type": "problem", "text": "From 6:25 p.m. to 7:05 p.m.", "answer": "box", "work": 0.55},
-          {"type": "problem", "text": "Mei's family eats at the noodle shop: from 11:37 a.m. to 12:16 p.m.", "answer": "box", "work": 0.55},
-          {"type": "problem", "text": "From 2:15 to 3:30", "answer": "box", "work": 0.55},
+          {"type": "problem", "text": "Nadia's bath: from 5:10 to 5:45", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "From 8:20 to 8:53", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "Kwame's soccer practice: from 1:40 to 2:00", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "From 3:35 to 4:10", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "Bread bakes in the oven: from 9:48 to 10:15", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "From 6:25 p.m. to 7:05 p.m.", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "Mei's family eats at the noodle shop: from 11:37 a.m. to 12:16 p.m.", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "From 2:15 to 3:30", "answer": "box", "work": 0.7},
           {"type": "problem", "text": "Which takes longer: a bike ride from 1:50 to 2:25, or a swim from 3:05 to 3:38? By how many minutes?", "answer": "lines", "lines": 1, "work": 0.6},
           {"type": "problem", "text": "Teddy says it is 60 minutes from 4:45 to 5:05, because 505 − 445 = 60. Is Teddy right? Fix it.", "answer": "lines", "lines": 2}
         ]

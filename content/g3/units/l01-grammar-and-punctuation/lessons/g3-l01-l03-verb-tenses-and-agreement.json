@@ -65,11 +65,11 @@
           {"type": "problem", "text": "Write the past: write.", "answer": "box", "box_width": 2.6},
           {"type": "problem", "text": "At next week's recital, Lucía ________ a solo. Write the future of sing.", "answer": "none"},
           {"type": "problem", "text": "Finish with fly: Last summer we ________ to see our cousins in Manila. Next summer we ________ again.", "answer": "none"},
-          {"type": "problem", "text": "Fix the tense: Yesterday Sione rides his scooter and falls off.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix the tense: Yesterday Sione rides his scooter and falls off.", "answer": "lines", "lines": 2},
           {"type": "choice", "text": "Pick one: The children ___ tag at recess.", "choices": ["play", "plays"]},
           {"type": "choice", "text": "Pick one: The bag of oranges ___ too heavy to carry.", "choices": ["is", "are"]},
           {"type": "choice", "text": "Pick one: The cat licked ___ paws.", "choices": ["its", "their"]},
-          {"type": "problem", "text": "Write three sentences about a pet or toy: one in the past, one in the present and one in the future.", "answer": "lines", "lines": 3}
+          {"type": "problem", "text": "Write three sentences about a pet or toy: one in the past, one in the present and one in the future.", "answer": "lines", "lines": 4}
         ]
       }
     ]

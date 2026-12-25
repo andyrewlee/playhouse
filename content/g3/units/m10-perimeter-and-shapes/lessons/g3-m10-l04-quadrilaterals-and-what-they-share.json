@@ -56,11 +56,11 @@
           {"type": "problem", "text": "A tile on Sione's kitchen wall has 4 sides, each 5 cm long, and no square corners. Name its shape.", "answer": "box", "box_width": 2.0},
           {"type": "problem", "text": "Freya's coaster has 4 sides, each 10 cm long, and 4 square corners. Give three names for its shape.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Is every rectangle a square? Explain.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Is every square a rhombus? Explain.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "A sandwich cut from corner to corner makes pieces with 3 sides. Is each piece a quadrilateral? Why?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Is every square a rhombus? Explain.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A sandwich cut from corner to corner makes pieces with 3 sides. Is each piece a quadrilateral? Why?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "What attribute do a rhombus and a rectangle always share?", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Find three things at home that are rectangles. Is any of them also a square?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Draw a rhombus that is not a square.", "answer": "space", "space": 1.3}
+          {"type": "problem", "text": "Draw a rhombus that is not a square.", "answer": "space", "space": 2.2}
         ]
       }
     ]

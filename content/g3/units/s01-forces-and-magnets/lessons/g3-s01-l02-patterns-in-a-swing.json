@@ -54,7 +54,7 @@
         "items": [
           { "type": "problem", "text": "What counts as one full swing of a pendulum?", "answer": "lines", "lines": 1 },
           { "type": "choice", "text": "You want a pendulum to make more swings in 15 seconds. What should you change?", "choices": ["use a shorter string", "use a heavier weight", "pull it back a little farther"] },
-          { "type": "problem", "text": "A pendulum made 17 swings with a 20 centimeter string, 12 with a 40 centimeter string and 10 with a 60 centimeter string, all in the same amount of time. Predict the count for 50 centimeters. How did you decide?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A pendulum made 17 swings with a 20 centimeter string, 12 with a 40 centimeter string and 10 with a 60 centimeter string, all in the same amount of time. Predict the count for 50 centimeters. How did you decide?", "answer": "lines", "lines": 3 },
           { "type": "problem", "text": "Draw two pendulums side by side. Make A swing more times in a minute than B. Label them.", "answer": "space", "space": 1.6 },
           { "type": "problem", "text": "Leo tested 1 washer on a short string and 3 washers on a long string. He says, \"Heavier pendulums swing slower.\" What is wrong with his test?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "A pendulum clock is running slow. Should its pendulum be made longer or shorter? Why?", "answer": "lines", "lines": 2 },

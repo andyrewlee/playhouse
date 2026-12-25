@@ -58,15 +58,15 @@
         "title": "Equal groups and the times sign",
         "instructions_parent": "Read the problems aloud if your child wants help. They write each answer on the page and draw circles and dots in the space when it helps. Have cups and beans nearby for building a fact.",
         "items": [
-          {"type": "problem", "text": "Draw 2 × 4. What is the product?", "answer": "space", "space": 1.3},
+          {"type": "problem", "text": "Draw 2 × 4. What is the product?", "answer": "space", "space": 1.6},
           {"type": "problem", "text": "Amara packs 4 lunch bags with 5 grapes in each bag. Write a times equation for the grapes.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "What does 3 × 6 mean? What is the total?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What does 3 × 6 mean? What is the total?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Kenji's bike shop has 5 tricycles. Each tricycle has 3 wheels. Write the equation.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Is 2 × 7 the same as 2 + 7? Find both.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Is 2 × 7 the same as 2 + 7? Find both.", "answer": "lines", "lines": 2},
           {"type": "equation", "expression": "6 × 5 = ___", "text": "Find the product. Say what each number means."},
-          {"type": "problem", "text": "A drawing has 7 circles with 2 dots in each. Write the equation.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A drawing has 7 circles with 2 dots in each. Write the equation.", "answer": "lines", "lines": 1, "visual": {"kind": "figure", "width": 5.5, "height": 0.72, "shapes": [{"circle": [0.35, 0.36, 0.3]}, {"circle": [0.24, 0.36, 0.055], "fill": "color", "stroke": "none"}, {"circle": [0.46, 0.36, 0.055], "fill": "color", "stroke": "none"}, {"circle": [1.15, 0.36, 0.3]}, {"circle": [1.04, 0.36, 0.055], "fill": "color", "stroke": "none"}, {"circle": [1.26, 0.36, 0.055], "fill": "color", "stroke": "none"}, {"circle": [1.95, 0.36, 0.3]}, {"circle": [1.84, 0.36, 0.055], "fill": "color", "stroke": "none"}, {"circle": [2.06, 0.36, 0.055], "fill": "color", "stroke": "none"}, {"circle": [2.75, 0.36, 0.3]}, {"circle": [2.64, 0.36, 0.055], "fill": "color", "stroke": "none"}, {"circle": [2.86, 0.36, 0.055], "fill": "color", "stroke": "none"}, {"circle": [3.55, 0.36, 0.3]}, {"circle": [3.44, 0.36, 0.055], "fill": "color", "stroke": "none"}, {"circle": [3.66, 0.36, 0.055], "fill": "color", "stroke": "none"}, {"circle": [4.35, 0.36, 0.3]}, {"circle": [4.24, 0.36, 0.055], "fill": "color", "stroke": "none"}, {"circle": [4.46, 0.36, 0.055], "fill": "color", "stroke": "none"}, {"circle": [5.15, 0.36, 0.3]}, {"circle": [5.04, 0.36, 0.055], "fill": "color", "stroke": "none"}, {"circle": [5.26, 0.36, 0.055], "fill": "color", "stroke": "none"}]}},
           {"type": "choice", "text": "Which is more juice boxes?", "choices": ["4 packs of 3", "3 packs of 5"]},
-          {"type": "problem", "text": "Write a times equation with a product of 12. Say what the groups could be.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a times equation with a product of 12. Say what the groups could be.", "answer": "lines", "lines": 2},
           {"type": "equation", "expression": "8 × 4 = ___", "text": "Kenji gives his dog 4 treats a day for 8 days. Skip count to find 8 × 4."}
         ]
       }

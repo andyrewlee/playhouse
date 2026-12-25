@@ -58,8 +58,8 @@
           {"type": "problem", "text": "A pack of juice boxes has 7 rows of 4, so 7 × 4 = 28. Write the two division facts it gives you.", "answer": "lines", "lines": 1},
           {"type": "equation", "expressions": ["54 ÷ 9 = ___", "54 ÷ 6 = ___"], "text": "A muffin tray has 9 rows of 6, so 9 × 6 = 54. What is 54 ÷ 9? What is 54 ÷ 6?"},
           {"type": "choice", "text": "Which fact is not in the family of 5, 8 and 40?", "choices": ["40 ÷ 8 = 5", "8 × 5 = 40", "40 ÷ 4 = 10"]},
-          {"type": "problem", "text": "Yuki says 63 stickers shared by 7 friends gives 9 each, so 63 ÷ 7 = 9. Check by multiplying: is Yuki right?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Felix packs 64 crayons into 8 boxes and says each box gets 7, so 64 ÷ 8 = 7. Check by multiplying. If it's wrong, fix it.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Yuki says 63 stickers shared by 7 friends gives 9 each, so 63 ÷ 7 = 9. Check by multiplying: is Yuki right?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Felix packs 64 crayons into 8 boxes and says each box gets 7, so 64 ÷ 8 = 7. Check by multiplying. If it's wrong, fix it.", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "Write the fact family for 6, 6 and 36. How many facts are there?", "answer": "lines", "lines": 2}
         ]
       }

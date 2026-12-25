@@ -68,8 +68,8 @@
           {"type": "choice", "text": "At the farm, Arjun's uncle holds the horses while the vet checks their teeth.", "choices": ["literal", "nonliteral"]},
           {"type": "choice", "text": "I'm feeling under the weather, so I'll skip soccer today.", "choices": ["literal", "nonliteral"]},
           {"type": "choice", "text": "Please keep an eye on the cookies so they don't burn.", "choices": ["literal", "nonliteral"]},
-          {"type": "problem", "text": "Write a sentence that uses heavy in a literal way and a sentence that uses it in a nonliteral way.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Choose one phrase from this lesson and explain why people might say it instead of saying the meaning plainly.", "answer": "lines", "lines": 2}
+          {"type": "problem", "text": "Write a sentence that uses heavy in a literal way and a sentence that uses it in a nonliteral way.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Choose one phrase from this lesson and explain why people might say it instead of saying the meaning plainly.", "answer": "lines", "lines": 3}
         ]
       }
     ]

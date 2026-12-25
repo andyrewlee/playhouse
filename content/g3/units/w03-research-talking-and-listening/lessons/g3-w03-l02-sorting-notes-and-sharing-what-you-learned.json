@@ -55,14 +55,14 @@
         "title": "Sorting notes and sharing what you learned",
         "instructions_parent": "Your child finishes their research project from lesson 1, using category mats that fit their topic (for an animal: Body, Home, Food and Babies). They write answers for 1 to 5 on the page, sort and add note cards for 6 and 7, and write the report for 8 on the lines or on paper.",
         "items": [
-          {"type": "problem", "text": "Tariq took these notes about frogs. Sort them into Body or Home: \"has smooth, wet skin\", \"lives in ponds\", \"four legs\", \"rests under rocks\".\nBody: ______________________\nHome: ______________________", "answer": "none"},
+          {"type": "problem", "text": "Tariq took these notes about frogs. Sort them into Body or Home: \"has smooth, wet skin\", \"lives in ponds\", \"four legs\", \"rests under rocks\".\nBody: ________ ________\nHome: ________ ________", "answer": "none"},
           {"type": "choice", "text": "Which category fits \"eats insects and worms\"?", "choices": ["Food", "Babies"]},
-          {"type": "problem", "text": "Turn Tariq's note into a full sentence for his report: \"tadpoles hatch from eggs in water\".", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Turn Tariq's note into a full sentence for his report: \"tadpoles hatch from eggs in water\".", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Ingrid writes \"I saw a frog jump into our pond\" on a note card. Is that a source? What kind?", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Write two or three notes from your own experience about your topic, with \"Source: what I saw\" or \"Source: what I did\" on each.", "answer": "lines", "lines": 3},
           {"type": "oral", "text": "Sort all your project notes onto the category mats. Put any note that doesn't fit in a Maybe later envelope."},
           {"type": "oral", "text": "Find the category with the fewest notes. Look in your print or digital source for one or two more facts, and add the cards."},
-          {"type": "write", "text": "Write a short report: a first sentence or two that tells your topic and your research question, a short section for each category with its heading, and an ending that answers the question and names your sources.", "lines": 10}
+          {"type": "write", "text": "Write a short report: a first sentence or two that tells your topic and your research question, a short section for each category with its heading, and an ending that answers the question and names your sources.", "lines": 18}
         ]
       }
     ]

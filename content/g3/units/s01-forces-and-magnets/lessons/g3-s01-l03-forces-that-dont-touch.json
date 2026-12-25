@@ -60,8 +60,8 @@
           { "type": "problem", "text": "Sofia holds a balloon over bits of tissue and nothing happens. She rubs the balloon on her sweater and tries again. Now the bits jump. What caused the change?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Draw a magnet and a paper clip that are not touching. Use an arrow to show the pull on the clip. Then show where you would move the magnet to make the pull weaker.", "answer": "space", "space": 1.5 },
           { "type": "choice", "text": "Which question could you test at your kitchen table?", "choices": ["Are magnets good?", "Does a magnet pull a clip through 10 sheets of paper?", "Who had the first magnet ever?"] },
-          { "type": "problem", "text": "Two rubbed balloons hang side by side on strings, and they push away from each other. What does that tell you about their charges?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "A toy train car rolls away whenever another car comes near its back end, before they touch. Write a \"What happens if\" question you could test to find out why.", "answer": "lines", "lines": 2 }
+          { "type": "problem", "text": "Two rubbed balloons hang side by side on strings, and they push away from each other. What does that tell you about their charges?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A toy train car rolls away whenever another car comes near its back end, before they touch. Write a \"What happens if\" question you could test to find out why.", "answer": "lines", "lines": 3 }
         ]
       }
     ]

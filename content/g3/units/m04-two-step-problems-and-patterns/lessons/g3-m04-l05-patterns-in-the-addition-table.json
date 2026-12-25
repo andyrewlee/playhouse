@@ -50,13 +50,13 @@
         "items": [
           {"type": "info", "title": "Addition table", "text": "", "visual": {"kind": "table", "rows": [["+", "0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10"], ["0", "0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10"], ["1", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11"], ["2", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"], ["3", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13"], ["4", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14"], ["5", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15"], ["6", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16"], ["7", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17"], ["8", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18"], ["9", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19"], ["10", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20"]], "min_cell": 0.42, "size": 11}},
           {"type": "problem", "text": "Write row 6 of the table, from 6 + 0 to 6 + 10.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Elif has 9 grapes to put into two bowls. Find three different ways to split them, and find each one in the table.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Kwame has 7 red cars and 2 blue cars. His brother has 2 red cars and 7 blue cars. Who has more cars? Why?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Elif has 9 grapes to put into two bowls. Find three different ways to split them, and find each one in the table.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Kwame has 7 red cars and 2 blue cars. His brother has 2 red cars and 7 blue cars. Who has more cars? Why?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Even or odd: 8 + 6, 5 + 9, 4 + 7.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Color the doubles line. What do you notice about all the sums on it?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Sofia's class has 25 kids and Amaru's class has 37. Can the two classes walk to the library together in pairs with nobody left over? How do you know without adding?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "A bookcase has 48 books on the top shelf and 23 on the bottom. Can Nour stack them all in piles of 2 with none left over? How do you know without adding?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Explain why the sum of two odd numbers is always even.", "answer": "lines", "lines": 2}
+          {"type": "problem", "text": "Sofia's class has 25 kids and Amaru's class has 37. Can the two classes walk to the library together in pairs with nobody left over? How do you know without adding?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "A bookcase has 48 books on the top shelf and 23 on the bottom. Can Nour stack them all in piles of 2 with none left over? How do you know without adding?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Explain why the sum of two odd numbers is always even.", "answer": "lines", "lines": 3}
         ]
       }
     ]

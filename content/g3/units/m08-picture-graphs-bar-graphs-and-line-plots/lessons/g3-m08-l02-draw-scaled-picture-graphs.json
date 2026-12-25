@@ -54,7 +54,7 @@
           {"type": "problem", "text": "The key says each picture = 10 pages. Diego read 70 pages this week. How many pictures go in Diego's row?", "answer": "box"},
           {"type": "problem", "text": "The key says each picture = 2. How many pictures show 11?", "answer": "box"},
           {"type": "problem", "text": "The key says each picture = 10. How many pictures show 45?", "answer": "box"},
-          {"type": "problem", "text": "Your data are 20, 35, 15 and 40. Which key fits best: 2, 5 or 3? How many pictures go in each row?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Your data are 20, 35, 15 and 40. Which key fits best: 2, 5 or 3? How many pictures go in each row?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Draw a picture graph with a title, labels and a key for this table, with each picture = 2.", "answer": "space", "space": 2.4, "visual": {"kind": "table", "rows": [["Car color", "Cars"], ["Red", "6"], ["Blue", "9"], ["White", "12"]]}},
           {"type": "problem", "text": "Nia wants to show 30 shells with a key of 10, and Nia drew 30 pictures. How many pictures should Nia draw?", "answer": "box"},
           {"type": "problem", "text": "Three classes collected 50, 80 and 30 bottle caps. Why is a key of 10 better than a key of 2?", "answer": "lines", "lines": 2},

@@ -63,9 +63,9 @@
           {"type": "problem", "text": "What three things does a situation tell the reader?", "answer": "lines", "lines": 2},
           {"type": "choice", "text": "Who is the narrator? \"I pressed my ear to my sister's door. Was she wrapping my present?\"", "choices": ["a character inside the story", "a narrator outside the story"]},
           {"type": "choice", "text": "Who is the narrator? \"Hamid pressed his ear to his sister's door. Was she wrapping his present?\"", "choices": ["a character inside the story", "a narrator outside the story"]},
-          {"type": "problem", "text": "Rewrite item 2 with a narrator outside the story. Give the character a name.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rewrite item 2 with a narrator outside the story. Give the character a name.", "answer": "lines", "lines": 2},
           {"type": "choice", "text": "Which opening sets up the situation better?", "choices": ["(a) \"This is my story. I hope you like it.\"", "(b) \"The morning of the science fair, I opened the fridge and found that my volcano had been eaten.\""]},
-          {"type": "problem", "text": "Find the event that doesn't grow out of the problem, and fix it: \"Problem: Dmitri's soccer ball sails over the fence into Mrs. Okafor's tomato garden. Event 1: Dmitri knocks on Mrs. Okafor's door. Event 2: Dmitri learns to ride a bike. Event 3: Mrs. Okafor hands the ball back over the fence.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Find the event that doesn't grow out of the problem, and fix it: \"Problem: Dmitri's soccer ball sails over the fence into Mrs. Okafor's tomato garden. Event 1: Dmitri knocks on Mrs. Okafor's door. Event 2: Dmitri learns to ride a bike. Event 3: Mrs. Okafor hands the ball back over the fence.\"", "answer": "lines", "lines": 4},
           {"type": "oral", "text": "Plan a story on a new story mountain from this idea: \"A kid wakes up and finds that the family's goldfish can talk.\" Name the narrator at the top."},
           {"type": "oral", "text": "Tell your plan from item 7 to a grown-up. Ask them for one question, and change one sticky note to answer it."}
         ]

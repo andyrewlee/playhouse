@@ -58,7 +58,7 @@
           { "type": "problem", "text": "On the same grid, draw a circle at 30°S, 60°E and a triangle at 60°N, 90°W.", "answer": "none" },
           { "type": "problem", "text": "A fishing boat sends for help and gives only \"40° north\". Why can't the rescue ship find it?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Why does a flat map of the world always stretch or tear something?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Draw a map of a small island you make up, on a grid with your own numbers. Put on it a beach, a hill and a well. Then write the address of the well.", "answer": "space", "space": 2.6 }
+          { "type": "problem", "text": "Draw a map of a small island you make up, on a grid with your own numbers. Put on it a beach, a hill and a well. Then write the address of the well.", "answer": "space", "space": 4.5 }
         ]
       }
     ]

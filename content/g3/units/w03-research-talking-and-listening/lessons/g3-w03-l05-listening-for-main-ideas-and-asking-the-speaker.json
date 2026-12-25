@@ -53,11 +53,11 @@
         "instructions_parent": "First watch a short educational video together or listen to a family member give a 2 minute talk. Read each item aloud (read the owl paragraph in 2 aloud); your child writes short answers for 1 to 6, and 7 and 8 are out loud.",
         "items": [
           {"type": "problem", "text": "What is the difference between a main idea and a supporting detail?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Listen to Zainab's talk for her nature club: \"Owls hunt at night. Their big eyes help them see in the dark. Their soft feathers make almost no sound when they fly. Their sharp ears can hear a mouse moving in the grass.\" What is her main idea?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Listen to Zainab's talk for her nature club: \"Owls hunt at night. Their big eyes help them see in the dark. Their soft feathers make almost no sound when they fly. Their sharp ears can hear a mouse moving in the grass.\" What is her main idea?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Name two details that support it.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Omar kept this chart for his class weather station: \"Rainy days in March: 9. Rainy days in April: 12. Rainy days in May: 7.\" Which month had the most rainy days? What does the chart show about April?", "answer": "lines", "lines": 2, "visual": {"kind": "table", "rows": [["Month", "Rainy days"], ["March", "9"], ["April", "12"], ["May", "7"]]}},
           {"type": "problem", "text": "Tell the main idea of today's video or talk in one sentence.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Give two details from the video or talk that support it, one from something you saw (a picture, a chart, a number) if there was one.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Give two details from the video or talk that support it, one from something you saw (a picture, a chart, a number) if there was one.", "answer": "lines", "lines": 3},
           {"type": "oral", "text": "Ask the speaker (or me, about the video) two questions that ask for more information."},
           {"type": "oral", "text": "Grandma calls and asks \"What did you learn today?\" Answer with the main idea, a detail and an example."}
         ]

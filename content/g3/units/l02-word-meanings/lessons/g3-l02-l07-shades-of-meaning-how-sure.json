@@ -72,8 +72,8 @@
           {"type": "choice", "text": "Which word fits: Diego looked up at the stars from his tent and ___ how far away they were.", "choices": ["knew", "wondered"]},
           {"type": "problem", "text": "The ground is wet and there are puddles everywhere. Did it maybe, probably or definitely rain? Why?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Hana says, \"I know the ice cream shop is open.\" Hana's friend told her this. Which word should Hana use instead?", "answer": "box", "box_width": 1.8},
-          {"type": "problem", "text": "Write one sentence about something you know and one about something you wonder.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "A scientist says, \"We believe this dinosaur had feathers.\" Why might the scientist say believe instead of know?", "answer": "lines", "lines": 2}
+          {"type": "problem", "text": "Write one sentence about something you know and one about something you wonder.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "A scientist says, \"We believe this dinosaur had feathers.\" Why might the scientist say believe instead of know?", "answer": "lines", "lines": 3}
         ]
       }
     ]

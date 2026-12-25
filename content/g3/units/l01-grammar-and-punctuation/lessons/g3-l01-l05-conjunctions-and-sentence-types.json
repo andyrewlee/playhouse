@@ -60,16 +60,16 @@
         "title": "Conjunctions and simple, compound and complex sentences",
         "instructions_parent": "Read the items aloud if that helps. Your child writes each joined sentence on the line, circles the answers for 6 to 8 and adds the comma right in sentence 9.",
         "items": [
-          {"type": "problem", "text": "Join with but: Hana likes soccer. Her brother likes basketball.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Join with so: The power went out. We lit a candle.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Join with or: We can walk to the library. We can ride our bikes.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Join with because: Malik was happy. He found his lost kite.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Join with when, putting the when part first: The movie ended. Everyone clapped.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Join with but: Hana likes soccer. Her brother likes basketball.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Join with so: The power went out. We lit a candle.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Join with or: We can walk to the library. We can ride our bikes.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Join with because: Malik was happy. He found his lost kite.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Join with when, putting the when part first: The movie ended. Everyone clapped.", "answer": "lines", "lines": 2},
           {"type": "choice", "text": "Pick the joining word: You can't go outside ___ you finish your chores.", "choices": ["unless", "because"]},
           {"type": "choice", "text": "Simple, compound or complex? The baby cried because she was hungry.", "choices": ["simple", "compound", "complex"]},
           {"type": "choice", "text": "Simple, compound or complex? The puppy and the kitten slept on the rug.", "choices": ["simple", "compound", "complex"]},
           {"type": "problem", "text": "Add the comma: Before we ate Grandma Lin's dumplings we washed our hands.", "answer": "none"},
-          {"type": "problem", "text": "Write one complex sentence about the weather today.", "answer": "lines", "lines": 1}
+          {"type": "problem", "text": "Write one complex sentence about the weather today.", "answer": "lines", "lines": 2}
         ]
       }
     ]

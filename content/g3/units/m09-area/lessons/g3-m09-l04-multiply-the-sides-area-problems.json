@@ -59,15 +59,15 @@
         "title": "Multiply the sides: area problems",
         "instructions_parent": "Your child sketches each rectangle in the work space, labels the sides, and writes the equation with the unit on the line. Problems 7 and 8 are drawn on the grids.",
         "items": [
-          {"type": "problem", "text": "Kwame's school photo is 4 inches by 6 inches. What is its area?", "answer": "lines", "lines": 1, "work": 0.6},
-          {"type": "problem", "text": "A garden bed is 3 feet by 8 feet. What is its area?", "answer": "lines", "lines": 1, "work": 0.6},
-          {"type": "problem", "text": "Rosa's new rug is 6 feet by 9 feet. What is its area?", "answer": "lines", "lines": 1, "work": 0.6},
-          {"type": "problem", "text": "A bulletin board is 4 feet tall and 7 feet wide. What is its area?", "answer": "lines", "lines": 1, "work": 0.6},
-          {"type": "problem", "text": "A sandbox is 5 feet by 5 feet. What is its area?", "answer": "lines", "lines": 1, "work": 0.6},
-          {"type": "problem", "text": "A parking space is 3 meters by 6 meters. What is its area?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Kwame's school photo is 4 inches by 6 inches. What is its area?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "A garden bed is 3 feet by 8 feet. What is its area?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "Rosa's new rug is 6 feet by 9 feet. What is its area?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "A bulletin board is 4 feet tall and 7 feet wide. What is its area?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "A sandbox is 5 feet by 5 feet. What is its area?", "answer": "lines", "lines": 1, "work": 0.7},
+          {"type": "problem", "text": "A parking space is 3 meters by 6 meters. What is its area?", "answer": "lines", "lines": 1, "work": 0.7},
           {"type": "problem", "text": "Draw a rectangle on grid paper to show 4 × 7. What is its area?", "answer": "box", "visual": {"kind": "grid", "rows": 6, "cols": 10, "cell": 0.22}, "box_width": 1.9},
           {"type": "problem", "text": "Draw two different rectangles that each have an area of 12 square units.", "answer": "none", "visual": {"kind": "grid", "rows": 7, "cols": 22, "cell": 0.22}},
-          {"type": "problem", "text": "Lin says a 6 by 4 rectangle has an area of 10 square units. Fix Lin's work.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Lin says a 6 by 4 rectangle has an area of 10 square units. Fix Lin's work.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "A tablecloth covers 36 square feet. It is 4 feet wide. How long is it?", "answer": "box"}
         ]
       }

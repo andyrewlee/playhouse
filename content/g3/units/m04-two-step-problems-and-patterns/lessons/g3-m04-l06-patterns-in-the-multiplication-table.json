@@ -52,13 +52,13 @@
           {"type": "info", "title": "Multiplication table", "text": "", "visual": {"kind": "table", "rows": [["×", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10"], ["1", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10"], ["2", "2", "4", "6", "8", "10", "12", "14", "16", "18", "20"], ["3", "3", "6", "9", "12", "15", "18", "21", "24", "27", "30"], ["4", "4", "8", "12", "16", "20", "24", "28", "32", "36", "40"], ["5", "5", "10", "15", "20", "25", "30", "35", "40", "45", "50"], ["6", "6", "12", "18", "24", "30", "36", "42", "48", "54", "60"], ["7", "7", "14", "21", "28", "35", "42", "49", "56", "63", "70"], ["8", "8", "16", "24", "32", "40", "48", "56", "64", "72", "80"], ["9", "9", "18", "27", "36", "45", "54", "63", "72", "81", "90"], ["10", "10", "20", "30", "40", "50", "60", "70", "80", "90", "100"]], "min_cell": 0.45, "size": 11}},
           {"type": "problem", "text": "Write the 6s row, from 6 × 1 to 6 × 10.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Compare the 6s row with the 3s row. What do you notice?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "A box of crayons has 2 rows of 8. Mariam has 2 boxes, which is 4 rows of 8. Use 2 × 8 to find how many crayons she has.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Pool tickets cost 7 dollars each. Use 10 × 7 to find what 9 tickets cost for Jae-won's birthday party.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Check 9 × 8 = 72 with the 9s digit pattern.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A box of crayons has 2 rows of 8. Mariam has 2 boxes, which is 4 rows of 8. Use 2 × 8 to find how many crayons she has.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Pool tickets cost 7 dollars each. Use 10 × 7 to find what 9 tickets cost for Jae-won's birthday party.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Check 9 × 8 = 72 with the 9s digit pattern.", "answer": "lines", "lines": 2},
           {"type": "choice", "text": "Bruno counts his nickels by 5s. Which of these totals in cents could he reach? Circle them.", "choices": ["40", "45", "52", "65"]},
-          {"type": "problem", "text": "Find 6 × 7 by doubling 3 × 7.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Find every place in the table where 24 appears.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Explain why the table matches on both sides of the square numbers.", "answer": "lines", "lines": 2}
+          {"type": "problem", "text": "Find 6 × 7 by doubling 3 × 7.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Find every place in the table where 24 appears.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Explain why the table matches on both sides of the square numbers.", "answer": "lines", "lines": 3}
         ]
       }
     ]

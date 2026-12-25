@@ -82,7 +82,7 @@ Your child works the printed page. Read any item aloud.
 5. Which word tells when: beside, across, earlier?
 6. Choose a time word to finish: ___ the movie ended, Nadia and her dad walked home. (After, Beneath, Beside)
 7. Choose a place phrase to finish: From Elif's balcony, we could see the mountains ___. (in the distance, until, meanwhile)
-8. Finish the sentence with meanwhile: Dad washed the dishes. ___
+8. Finish the sentence with meanwhile: Dad washed the dishes. Meanwhile, ...
 9. Write two sentences about a real person you know who is generous or patient. Say what they did.
 10. Write three sentences about your morning, with two time words and one place word.
 

@@ -70,7 +70,7 @@
           {"type": "problem", "text": "What does a friendly note need at the start and at the end?", "answer": "lines", "lines": 2},
           {"type": "choice", "text": "One sitting or many days? \"A comic book with five chapters about a superhero cat.\"", "choices": ["one sitting", "many days"]},
           {"type": "choice", "text": "One sitting or many days? \"A list of what to pack for a picnic.\"", "choices": ["one sitting", "many days"]},
-          {"type": "write", "text": "Write a thank-you note of three to five sentences to someone who helped you this month.", "lines": 5},
+          {"type": "write", "text": "Write a thank-you note of three to five sentences to someone who helped you this month.", "lines": 8},
           {"type": "oral", "text": "Do a 10-minute quick write from a starter in the jar. Then tell a grown-up who could read it if you turned it into a longer piece."}
         ]
       }

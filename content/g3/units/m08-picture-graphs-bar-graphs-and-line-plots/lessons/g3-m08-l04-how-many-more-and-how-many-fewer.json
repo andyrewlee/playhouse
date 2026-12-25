@@ -59,7 +59,7 @@
           {"type": "problem", "text": "How many votes did tacos get?", "answer": "box"},
           {"type": "problem", "text": "How many more votes did tacos and soup get together than pizza?", "answer": "box", "work": 0.6},
           {"type": "problem", "text": "How many fewer votes did soup get than tacos and salad together?", "answer": "box", "work": 0.6},
-          {"type": "problem", "text": "Which is more: the cans in week 3, or the cans in weeks 2 and 4 together? By how many?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which is more: the cans in week 3, or the cans in weeks 2 and 4 together? By how many?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Write your own two-step question about the cans graph. Solve it and show your plan cards.", "answer": "lines", "lines": 3}
         ]
       }

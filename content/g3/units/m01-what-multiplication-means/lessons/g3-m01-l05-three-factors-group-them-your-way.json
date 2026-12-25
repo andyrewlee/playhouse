@@ -56,9 +56,9 @@
           {"type": "equation", "expression": "4 × 5 = 2 × 2 × 5 = ___", "text": "What is it?"},
           {"type": "equation", "expression": "3 × 3 × 3 = ___", "text": "Tomas plants 3 garden boxes. Each box has 3 rows with 3 seeds in each row. How many seeds?"},
           {"type": "equation", "expression": "2 × 8 × 5 = ___", "text": "A bakery packs muffins in boxes of 2 rows of 5. Tomas buys 8 boxes. How many muffins?"},
-          {"type": "problem", "text": "A shelf has 3 boxes. Each box has 2 rows of 4 toy cars. How many toy cars?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Find 2 × 4 × 5 two different ways.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Farah says 3 × 2 × 5 is 10. What mistake did Farah make? What is the right product?", "answer": "lines", "lines": 2}
+          {"type": "problem", "text": "A shelf has 3 boxes. Each box has 2 rows of 4 toy cars. How many toy cars?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Find 2 × 4 × 5 two different ways.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Farah says 3 × 2 × 5 is 10. What mistake did Farah make? What is the right product?", "answer": "lines", "lines": 3}
         ]
       }
     ]

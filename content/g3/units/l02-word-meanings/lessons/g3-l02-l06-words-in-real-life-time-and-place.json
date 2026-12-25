@@ -64,16 +64,16 @@
         "title": "Words in real life, and words for time and place",
         "instructions_parent": "Read each item aloud if that helps. Your child circles the word that fits in 2, 4 to 7 and writes the rest on the lines.",
         "items": [
-          {"type": "problem", "text": "Name a real person who is friendly and say one thing they do.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Name a real person who is friendly and say one thing they do.", "answer": "lines", "lines": 2},
           {"type": "choice", "text": "Kofi picked up all the papers his classmate dropped. Is Kofi helpful or curious?", "choices": ["helpful", "curious"]},
-          {"type": "problem", "text": "Name a crowded place and a peaceful place you have been.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Name a crowded place and a peaceful place you have been.", "answer": "lines", "lines": 2},
           {"type": "choice", "text": "Which word tells where?", "choices": ["during", "beneath", "until"]},
           {"type": "choice", "text": "Which word tells when?", "choices": ["beside", "across", "earlier"]},
           {"type": "choice", "text": "Choose a time word to finish: ___ the movie ended, Nadia and her dad walked home.", "choices": ["After", "Beneath", "Beside"]},
           {"type": "choice", "text": "Choose a place phrase to finish: From Elif's balcony, we could see the mountains ___.", "choices": ["in the distance", "until", "meanwhile"]},
-          {"type": "problem", "text": "Finish the sentence with meanwhile: Dad washed the dishes. ___", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Write two sentences about a real person you know who is generous or patient. Say what they did.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Write three sentences about your morning, with two time words and one place word.", "answer": "lines", "lines": 3}
+          {"type": "problem", "text": "Finish the sentence with meanwhile: Dad washed the dishes. Meanwhile, ...", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write two sentences about a real person you know who is generous or patient. Say what they did.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Write three sentences about your morning, with two time words and one place word.", "answer": "lines", "lines": 4}
         ]
       }
     ]

@@ -59,15 +59,15 @@
         "title": "Time story problems",
         "instructions_parent": "Read each story aloud if that helps. Your child first writes what the story asks for (end time, start time or minutes), then solves it with a number line or an equation in the work space and writes the answer.",
         "items": [
-          {"type": "problem", "text": "A movie starts at 2:20 and lasts 45 minutes. When does it end?\nThe story asks for: _______   Answer: _____", "answer": "none", "work": 0.5},
-          {"type": "problem", "text": "Dinner goes in the oven at 5:35 and bakes for 40 minutes. When is it done?\nThe story asks for: _______   Answer: _____", "answer": "none", "work": 0.5},
-          {"type": "problem", "text": "Recess ended at 10:50. It lasted 25 minutes. When did it start?\nThe story asks for: _______   Answer: _____", "answer": "none", "work": 0.5},
-          {"type": "problem", "text": "A piano lesson ended at 4:10. It lasted 30 minutes. When did it start?\nThe story asks for: _______   Answer: _____", "answer": "none", "work": 0.5},
-          {"type": "problem", "text": "Ines practices piano for 18 minutes and guitar for 26 minutes. How many minutes in all?\nThe story asks for: _______   Answer: _____", "answer": "none", "work": 0.5},
-          {"type": "problem", "text": "A puzzle took 52 minutes. Bilal worked on it for 37 minutes before lunch and finished it after lunch. How many minutes after lunch?\nThe story asks for: _______   Answer: _____", "answer": "none", "work": 0.5},
-          {"type": "problem", "text": "School starts at 8:30. The walk takes 22 minutes. What is the latest time to leave home?\nThe story asks for: _______   Answer: _____", "answer": "none", "work": 0.5},
-          {"type": "problem", "text": "A train leaves at 11:48 a.m. The ride is 36 minutes. When does it arrive?\nThe story asks for: _______   Answer: _____", "answer": "none", "work": 0.5},
-          {"type": "problem", "text": "Hana's swim lesson was from 9:15 to 9:50. Rafi's swim lesson was 40 minutes. Whose lesson was longer, and by how many minutes?\nThe story asks for: _______   Answer: _____", "answer": "none", "work": 0.5},
+          {"type": "problem", "text": "A movie starts at 2:20 and lasts 45 minutes. When does it end?\nThe story asks for: _______   Answer: _____", "answer": "none", "work": 0.7},
+          {"type": "problem", "text": "Dinner goes in the oven at 5:35 and bakes for 40 minutes. When is it done?\nThe story asks for: _______   Answer: _____", "answer": "none", "work": 0.7},
+          {"type": "problem", "text": "Recess ended at 10:50. It lasted 25 minutes. When did it start?\nThe story asks for: _______   Answer: _____", "answer": "none", "work": 0.7},
+          {"type": "problem", "text": "A piano lesson ended at 4:10. It lasted 30 minutes. When did it start?\nThe story asks for: _______   Answer: _____", "answer": "none", "work": 0.7},
+          {"type": "problem", "text": "Ines practices piano for 18 minutes and guitar for 26 minutes. How many minutes in all?\nThe story asks for: _______   Answer: _____", "answer": "none", "work": 0.7},
+          {"type": "problem", "text": "A puzzle took 52 minutes. Bilal worked on it for 37 minutes before lunch and finished it after lunch. How many minutes after lunch?\nThe story asks for: _______   Answer: _____", "answer": "none", "work": 0.7},
+          {"type": "problem", "text": "School starts at 8:30. The walk takes 22 minutes. What is the latest time to leave home?\nThe story asks for: _______   Answer: _____", "answer": "none", "work": 0.7},
+          {"type": "problem", "text": "A train leaves at 11:48 a.m. The ride is 36 minutes. When does it arrive?\nThe story asks for: _______   Answer: _____", "answer": "none", "work": 0.7},
+          {"type": "problem", "text": "Hana's swim lesson was from 9:15 to 9:50. Rafi's swim lesson was 40 minutes. Whose lesson was longer, and by how many minutes?\nThe story asks for: _______   Answer: _____", "answer": "none", "work": 0.7},
           {"type": "problem", "text": "Femi says, \"The cake goes in at 6:40 and bakes for 35 minutes, so it's done at 6:75.\" Fix Femi's answer.", "answer": "lines", "lines": 2}
         ]
       }

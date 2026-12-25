@@ -66,10 +66,10 @@
           {"type": "problem", "text": "Draw a square 3 squares on each side. What is its area?", "answer": "box", "visual": {"kind": "grid", "rows": 4, "cols": 8, "cell": 0.25}, "box_width": 1.9},
           {"type": "problem", "text": "A bath mat is covered by 11 square tiles with no gaps and no overlaps. What is its area in square units?", "answer": "box", "box_width": 1.9},
           {"type": "problem", "text": "Draw a shape that is not a rectangle with an area of 8 square units.", "answer": "none", "visual": {"kind": "grid", "rows": 4, "cols": 12, "cell": 0.25}},
-          {"type": "problem", "text": "Keanu covered a shape with 10 paper squares but left a gap inside it where 1 more square would fit. Keanu says the area is 10 square units. Is Keanu right?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Keanu covered a shape with 10 paper squares but left a gap inside it where 1 more square would fit. Keanu says the area is 10 square units. Is Keanu right?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Zara counted 9 squares on a shape, but 2 of those squares were sitting right on top of other squares. What is the area?", "answer": "box", "box_width": 1.9},
           {"type": "problem", "text": "Draw two different shapes that each have an area of 6 square units.", "answer": "none", "visual": {"kind": "grid", "rows": 4, "cols": 16, "cell": 0.25}},
-          {"type": "problem", "text": "Which is a unit square: a square with sides of 1 inch or a square with sides of 2 inches? How many of the small squares fit inside the big one?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which is a unit square: a square with sides of 1 inch or a square with sides of 2 inches? How many of the small squares fit inside the big one?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Cover a coaster or a sticky note with your paper squares. About how many square units is its area?", "answer": "lines", "lines": 1}
         ]
       }

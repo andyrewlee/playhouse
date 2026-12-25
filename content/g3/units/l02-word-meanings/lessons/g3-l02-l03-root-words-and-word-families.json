@@ -61,12 +61,12 @@
         "instructions_parent": "Read each item aloud if that helps. Your child circles right on the page for 1 and 8, draws the word web for 9 in the box and writes the other answers on the lines.",
         "items": [
           {"type": "problem", "text": "Circle the root word: actor, reaction, active. What root do they share?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Wen and Rafael have been friends since kindergarten, and their friendship is still strong. You know friend. What does friendship mean?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Grandma Aisha grew up on a farm, and she tells stories about her childhood there. You know child. What does childhood mean?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "At Rafael's birthday party, a magician pulled a coin from behind his ear. You know magic. What is a magician?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "A cyclist rode past us on the trail. What is a cyclist?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Wen and Rafael have been friends since kindergarten, and their friendship is still strong. You know friend. What does friendship mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Grandma Aisha grew up on a farm, and she tells stories about her childhood there. You know child. What does childhood mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "At Rafael's birthday party, a magician pulled a coin from behind his ear. You know magic. What is a magician?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A cyclist rode past us on the trail. What is a cyclist?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "The crossing guard gave a signal to stop. How is signal like sign?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "You know govern, which means to run a country, state or town. What is a governor?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "You know govern, which means to run a country, state or town. What is a governor?", "answer": "lines", "lines": 2},
           {"type": "choice", "text": "Which word is not in the family of car? (Hint: a carport is a roof to park a car under.)", "choices": ["carpet", "cars", "carport"]},
           {"type": "problem", "text": "Make a word web for play with at least four family words.", "answer": "space", "space": 1.6},
           {"type": "problem", "text": "I took my aunt's companion, a small brown dog, for a walk. Who or what was the companion, and how do you know what the word means?", "answer": "lines", "lines": 2}

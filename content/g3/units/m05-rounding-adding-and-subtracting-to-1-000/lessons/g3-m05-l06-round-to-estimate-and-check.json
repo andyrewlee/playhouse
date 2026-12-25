@@ -67,12 +67,12 @@
           {"type": "equation", "expression": "___ − ___ = ___", "text": "A school has 678 students, and 215 of them ride the bus. Estimate how many do not ride the bus by rounding to the nearest hundred."},
           {"type": "equation", "expression": "___ + ___ = ___", "text": "Estimate 145 + 252 by rounding to the nearest ten."},
           {"type": "equation", "expression": "___ − ___ = ___", "text": "Estimate 823 − 378 by rounding to the nearest hundred."},
-          {"type": "problem", "text": "Is 457 + 338 = 795 reasonable?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Is 905 − 487 = 518 reasonable?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Is 264 + 371 = 5135 reasonable?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Is 457 + 338 = 795 reasonable?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Is 905 − 487 = 518 reasonable?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Is 264 + 371 = 5135 reasonable?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Yusuf's family drives 389 miles on Saturday and 412 miles on Sunday. About how far do they drive?", "answer": "box", "box_width": 1.6},
-          {"type": "problem", "text": "Lucía has 750 cents. A toy costs 289 cents and a book costs 348 cents. Estimate: can Lucía buy both? Then find the exact total.", "answer": "lines", "lines": 2, "work": 0.7},
-          {"type": "problem", "text": "Elif's class collected 478 cans on Monday and 316 on Tuesday. Elif says the total is 804, and it must be right because it is close to the estimate of 800. Is Elif right?", "answer": "lines", "lines": 2}
+          {"type": "problem", "text": "Lucía has 750 cents. A toy costs 289 cents and a book costs 348 cents. Estimate: can Lucía buy both? Then find the exact total.", "answer": "lines", "lines": 2, "work": 1.1},
+          {"type": "problem", "text": "Elif's class collected 478 cans on Monday and 316 on Tuesday. Elif says the total is 804, and it must be right because it is close to the estimate of 800. Is Elif right?", "answer": "lines", "lines": 3}
         ]
       }
     ]

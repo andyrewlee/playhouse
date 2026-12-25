@@ -69,7 +69,7 @@
           {"type": "problem", "text": "What's wrong with this sentence? \"Dogs are loyal. For example, everyone should have a dog.\"", "answer": "lines", "lines": 2},
           {"type": "choice", "text": "Which is the stronger conclusion for a piece about why kids should play outside?", "choices": ["(a) \"Also, my favorite color is green.\"", "(b) \"Playing outside keeps kids healthy, builds friendships and is just plain fun. That is why every kid should get outside every day.\""]},
           {"type": "problem", "text": "What's wrong with this conclusion? \"In conclusion, bikes are great. Also, bikes are cheaper than cars.\"", "answer": "lines", "lines": 2},
-          {"type": "write", "text": "Write a short opinion piece on \"Should kids have a set bedtime?\" with at least three different linking words and a concluding section.", "lines": 10}
+          {"type": "write", "text": "Write a short opinion piece on \"Should kids have a set bedtime?\" with at least three different linking words and a concluding section.", "lines": 18}
         ]
       }
     ]

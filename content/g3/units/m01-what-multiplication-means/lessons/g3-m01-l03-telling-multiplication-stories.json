@@ -58,16 +58,16 @@
         "title": "Telling multiplication stories",
         "instructions_parent": "Read each story aloud. For 1 to 6, your child writes the times equation and answers in a sentence. For 7 and 8 they tell a story out loud, and for 9 and 10 they write their answer.",
         "items": [
-          {"type": "problem", "text": "There are 3 cars in the driveway. Each car has 4 wheels. How many wheels?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Kwame's garden has 5 rows of tomato plants with 6 plants in each row. How many plants?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Ximena buys 4 packs of juice boxes. Each pack has 3 juice boxes. How many juice boxes?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "A ladybug has 6 legs. How many legs do 5 ladybugs have?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Hana's teacher puts 7 desks in each row. There are 4 rows. How many desks?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Dev puts 2 flowers in each of 8 vases for a party. How many flowers?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "There are 3 cars in the driveway. Each car has 4 wheels. How many wheels?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Kwame's garden has 5 rows of tomato plants with 6 plants in each row. How many plants?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Ximena buys 4 packs of juice boxes. Each pack has 3 juice boxes. How many juice boxes?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A ladybug has 6 legs. How many legs do 5 ladybugs have?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Hana's teacher puts 7 desks in each row. There are 4 rows. How many desks?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Dev puts 2 flowers in each of 8 vases for a party. How many flowers?", "answer": "lines", "lines": 2},
           {"type": "oral", "text": "Tell a story for 3 × 9 and solve it."},
           {"type": "oral", "text": "Tell a story for 6 × 4 about an array."},
-          {"type": "problem", "text": "Is this a times story? \"Dev has 6 blue pens and 2 red pens.\" Why or why not?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Fix this story so it matches 5 × 4: \"5 kids have 4 apples.\"", "answer": "lines", "lines": 2}
+          {"type": "problem", "text": "Is this a times story? \"Dev has 6 blue pens and 2 red pens.\" Why or why not?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Fix this story so it matches 5 × 4: \"5 kids have 4 apples.\"", "answer": "lines", "lines": 3}
         ]
       }
     ]

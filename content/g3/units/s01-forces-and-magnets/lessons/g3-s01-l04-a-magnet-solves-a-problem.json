@@ -52,14 +52,14 @@
         "title": "A magnet solves a problem",
         "instructions_parent": "Keep the design sheets out of sight. Your child writes from memory. Questions 6 to 8 have many right answers, so listen for the reasons.",
         "items": [
-          { "type": "problem", "text": "What does an engineer do?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What does an engineer do?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Name two things a magnet can do that tape can't.", "answer": "lines", "lines": 2 },
           { "type": "choice", "text": "A family says, \"Our cupboard door swings open and the dog gets in.\" Which is the best \"It must\" for this problem?", "choices": ["It must be nice.", "It must stay shut when the dog pushes it.", "It must be made by Friday."] },
           { "type": "choice", "text": "\"We have only 2 magnets and 10 minutes.\" What does this tell you?", "choices": ["what success looks like", "what the limits are"] },
-          { "type": "problem", "text": "A box latch stays shut when the box is turned over, but a child can't pull it open. What would you change, and why?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "A box latch stays shut when the box is turned over, but a child can't pull it open. What would you change, and why?", "answer": "lines", "lines": 3 },
           { "type": "problem", "text": "Draw a design that uses a magnet to keep a pencil from rolling off a desk. Label the magnet and what it pulls on.", "answer": "space", "space": 1.6 },
           { "type": "problem", "text": "Two toy boats keep bumping and scratching each other. How could magnets help? Which way would you turn them?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Think of a problem magnets could solve in a car, a school or a shop. Write the problem, one thing the answer must do, and one limit.", "answer": "lines", "lines": 3 }
+          { "type": "problem", "text": "Think of a problem magnets could solve in a car, a school or a shop. Write the problem, one thing the answer must do, and one limit.", "answer": "lines", "lines": 4 }
         ]
       }
     ]

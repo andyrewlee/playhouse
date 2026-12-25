@@ -90,7 +90,7 @@
           { "type": "problem", "text": "You are at the library in Port Rosa and want to walk to the harbor. Which map do you need? Why?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "A family wants to know if Hill Town is closer to the mountains or to the sea. Which map helps, and what is the answer?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Why did Marshall Islands navigators make one chart of a whole chain of islands and another of just a few?", "answer": "lines", "lines": 3 },
-          { "type": "problem", "text": "Draw two maps of the same place that you know well, one zoomed in and one zoomed out. Put one thing on each that can't be seen on the other.", "answer": "space", "space": 2.4 }
+          { "type": "problem", "text": "Draw two maps of the same place that you know well, one zoomed in and one zoomed out. Put one thing on each that can't be seen on the other.", "answer": "space", "space": 4 }
         ]
       }
     ]

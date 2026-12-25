@@ -59,16 +59,16 @@
         "title": "Solve word problems with drawings and equations",
         "instructions_parent": "Read each problem aloud if that helps. In the work space your child draws a quick picture and writes an equation with a box or ? for the unknown, then writes the answer in a sentence on the line.",
         "items": [
-          {"type": "problem", "text": "There are 4 plates with 5 cookies on each plate. How many cookies are there?", "answer": "lines", "lines": 1, "work": 0.5},
-          {"type": "problem", "text": "18 socks are put into pairs. How many pairs are there?", "answer": "lines", "lines": 1, "work": 0.5},
-          {"type": "problem", "text": "A board is 30 inches long. It is cut into 6 equal pieces. How long is each piece?", "answer": "lines", "lines": 1, "work": 0.5},
-          {"type": "problem", "text": "Kwame's garden has 7 rows of carrots with 8 carrots in each row. How many carrots are there?", "answer": "lines", "lines": 1, "work": 0.5},
-          {"type": "problem", "text": "63 books are put on 9 shelves, the same number on each shelf. How many books are on each shelf?", "answer": "lines", "lines": 1, "work": 0.5},
-          {"type": "problem", "text": "A bag of rice has a mass of 3 kilograms. What is the mass of 9 bags?", "answer": "lines", "lines": 1, "work": 0.5},
-          {"type": "problem", "text": "A pitcher holds 2 liters. How many pitchers can be filled from 16 liters of juice?", "answer": "lines", "lines": 1, "work": 0.5},
-          {"type": "problem", "text": "Some pencils are packed in 6 boxes with 7 pencils in each box. How many pencils are there?", "answer": "lines", "lines": 1, "work": 0.5},
-          {"type": "problem", "text": "Hana has 56 photos. She puts 8 photos on each page. How many pages does she fill?", "answer": "lines", "lines": 1, "work": 0.5},
-          {"type": "problem", "text": "Omar read problem 5 and wrote 63 × 9 = ?. Is Omar right? Fix it.", "answer": "lines", "lines": 2}
+          {"type": "problem", "text": "There are 4 plates with 5 cookies on each plate. How many cookies are there?", "answer": "lines", "lines": 1, "work": 0.95},
+          {"type": "problem", "text": "18 socks are put into pairs. How many pairs are there?", "answer": "lines", "lines": 1, "work": 0.95},
+          {"type": "problem", "text": "A board is 30 inches long. It is cut into 6 equal pieces. How long is each piece?", "answer": "lines", "lines": 1, "work": 0.95},
+          {"type": "problem", "text": "Kwame's garden has 7 rows of carrots with 8 carrots in each row. How many carrots are there?", "answer": "lines", "lines": 1, "work": 0.95},
+          {"type": "problem", "text": "63 books are put on 9 shelves, the same number on each shelf. How many books are on each shelf?", "answer": "lines", "lines": 1, "work": 0.95},
+          {"type": "problem", "text": "A bag of rice has a mass of 3 kilograms. What is the mass of 9 bags?", "answer": "lines", "lines": 1, "work": 0.95},
+          {"type": "problem", "text": "A pitcher holds 2 liters. How many pitchers can be filled from 16 liters of juice?", "answer": "lines", "lines": 1, "work": 0.95},
+          {"type": "problem", "text": "Some pencils are packed in 6 boxes with 7 pencils in each box. How many pencils are there?", "answer": "lines", "lines": 1, "work": 0.95},
+          {"type": "problem", "text": "Hana has 56 photos. She puts 8 photos on each page. How many pages does she fill?", "answer": "lines", "lines": 1, "work": 0.95},
+          {"type": "problem", "text": "Omar read problem 5 and wrote 63 × 9 = ?. Is Omar right? Fix it.", "answer": "lines", "lines": 3}
         ]
       }
     ]

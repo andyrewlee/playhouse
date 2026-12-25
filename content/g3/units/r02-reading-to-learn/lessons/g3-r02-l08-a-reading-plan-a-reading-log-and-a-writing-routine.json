@@ -64,14 +64,14 @@
           {"type": "passage"},
           {"type": "problem", "text": "Write the kind of text next to each: The Puddle Question; How to Make a Rain Gauge; a book of sea poems; a book about the first railroad across the United States; a book about volcanoes; a mystery chapter book.", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "Why does Grandpa say a puddle is \"a terrible ruler\"? Copy the words that tell you.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "In The Puddle Question, what do the slanted words inside parentheses tell you?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "In The Puddle Question, what do the words inside parentheses tell you?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Why should a rain gauge be away from trees and roofs?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Where does the 0 on the ruler go, and why?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Jun opens a new book to a middle page, holds up 6 fingers and can't say what happened. What should Jun do?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "\"Line up the 0 with the inside bottom of the jar\" doesn't make sense to you. Name two things from the Stuck card you could try.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Write one reading log line for something you read today, with a Proof sentence.", "answer": "none", "visual": {"kind": "table", "rows": [["Date", "Title", "Kind", "Minutes", "Easy or Stretch", "Proof"], ["", "", "", "", "", ""]]}},
+          {"type": "problem", "text": "Write one reading log line for something you read today, with a Proof sentence.", "answer": "lines", "lines": 2, "visual": {"kind": "table", "rows": [["Date", "Title", "Kind", "Minutes", "Easy or Stretch"], ["", "                                ", "", "", ""]]}},
           {"type": "problem", "text": "Which of these fit in one sitting, and which take a week or more? A thank-you note to a neighbor; a poem about thunder; a report on a week of rain, checked and fixed before you share it; a letter to the town about the giant puddle at the bus stop, with facts you collect first.", "answer": "lines", "lines": 3},
-          {"type": "problem", "text": "Plan your Rain Report: who is it for, and why? What will you do on the research, reflection and revision days?", "answer": "lines", "lines": 4}
+          {"type": "problem", "text": "Plan your Rain Report: who is it for, and why? What will you do on the research, reflection and revision days?", "answer": "lines", "lines": 6}
         ]
       }
     ]

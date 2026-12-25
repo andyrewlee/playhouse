@@ -63,14 +63,14 @@
         "items": [
           {"type": "equation", "expression": "3 × 7 = 3 × 5 + 3 × 2 = ___"},
           {"type": "equation", "expression": "6 × 6 = 6 × 5 + 6 × 1 = ___"},
-          {"type": "problem", "text": "Aiyana reads 7 pages a night for 4 nights. Find 4 × 7 by breaking the 7 into 5 and 2.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Find 7 × 7 by breaking it apart your way.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Aiyana reads 7 pages a night for 4 nights. Find 4 × 7 by breaking the 7 into 5 and 2.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Find 7 × 7 by breaking it apart your way.", "answer": "lines", "lines": 2},
           {"type": "equation", "expression": "8 × 9 = ___", "text": "Bilal's soccer team has 8 players, and each player gets 9 orange slices. 8 × 5 = 40 and 8 × 4 = 32. How many orange slices?"},
           {"type": "problem", "text": "A garden has 5 rows with 8 lettuce plants in each row. Draw the array, split it into two parts and find the total.", "answer": "space", "space": 1.6},
           {"type": "problem", "text": "Find 9 × 6 two different ways.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Movie tickets cost 9 dollars each, and Aiyana's family buys 6. Find 6 × 9 as 6 × 10 take away one 6.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Movie tickets cost 9 dollars each, and Aiyana's family buys 6. Find 6 × 9 as 6 × 10 take away one 6.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Teddy says 7 × 8 = 7 × 5 + 3 = 38. Fix Teddy's work.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Pick a fact that is hard for you. Break it apart and find the product.", "answer": "lines", "lines": 2}
+          {"type": "problem", "text": "Pick a fact that is hard for you. Break it apart and find the product.", "answer": "lines", "lines": 3}
         ]
       }
     ]

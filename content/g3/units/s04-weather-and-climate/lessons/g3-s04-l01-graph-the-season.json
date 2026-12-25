@@ -53,10 +53,10 @@
           { "type": "problem", "text": "Why do scientists use many years of records and not only one?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "A town's highs one week in May were 70, 72, 69, 71, 48, 73 and 70. What is a typical high that week? Which day was odd?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "In Phoenix there are usually 12 wet days in winter, 6 in spring, 9 in summer and 7 in fall. Draw a bar graph. Give it a title and labels.", "answer": "space", "space": 2.6 },
-          { "type": "problem", "text": "Use your graph. Which season in Phoenix has the most wet days? How many more than spring?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Seattle has about 53 wet days in winter and 19 in summer. How many fewer wet days does summer have?", "answer": "box" },
+          { "type": "problem", "text": "Use your graph. Which season in Phoenix has the most wet days? How many more than spring?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Seattle has about 53 wet days in winter and 19 in summer. How many fewer wet days does summer have?", "answer": "box", "work": 0.9 },
           { "type": "problem", "text": "It snowed in a town on April 20. Kai says, \"Spring here is snowy.\" What would you ask Kai before you agree?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "You want to know if fall in your own town is windier than spring. Plan how you would find out. What would you measure, when, and for how long?", "answer": "lines", "lines": 3 }
+          { "type": "problem", "text": "You want to know if fall in your own town is windier than spring. Plan how you would find out. What would you measure, when, and for how long?", "answer": "lines", "lines": 4 }
         ]
       }
     ]

@@ -59,7 +59,7 @@
           {"type": "problem", "text": "Write a possessive for the nests that belong to the birds.", "answer": "box", "box_width": 2.6},
           {"type": "problem", "text": "Write a possessive for the coats that belong to the women.", "answer": "box", "box_width": 2.6},
           {"type": "problem", "text": "Fix the sentence: Our cat licked it's paw.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Yuki wrote this note. Fix it: Both babys' blankets are in the two boys room.", "answer": "lines", "lines": 1}
+          {"type": "problem", "text": "Yuki wrote this note. Fix it: Both babys' blankets are in the two boys room.", "answer": "lines", "lines": 2}
         ]
       }
     ]

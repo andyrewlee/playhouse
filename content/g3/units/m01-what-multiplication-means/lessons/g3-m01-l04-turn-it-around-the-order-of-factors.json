@@ -54,12 +54,12 @@
           {"type": "equation", "expression": "___ × ___ = ___", "text": "Write the turn-around fact for 2 × 7 = 14."},
           {"type": "equation", "expression": "8 × 2 = ___", "text": "Ingrid buys 8 packs of gum with 2 pieces in each pack. How many pieces? Turn it around if it helps."},
           {"type": "equation", "expression": "4 × 6 = ___", "text": "6 × 4 = 24. What is 4 × 6?"},
-          {"type": "problem", "text": "Rafael has 9 dimes. Each dime is worth 10 cents. How many cents? Which order did you count by?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rafael has 9 dimes. Each dime is worth 10 cents. How many cents? Which order did you count by?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Draw an array for 2 × 5. Draw its turn-around. What is the product of each?", "answer": "space", "space": 1.5},
-          {"type": "problem", "text": "Is 4 × 9 equal to 9 × 4? How do you know?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Is 4 × 9 equal to 9 × 4? How do you know?", "answer": "lines", "lines": 2},
           {"type": "equation", "expression": "7 × 3 = 3 × ___", "text": "Fill in the blank."},
-          {"type": "problem", "text": "Rafael's family buys 3 bags of oranges with 8 oranges in each bag. Would you count by 8s or by 3s? Find the total.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "8 × 6 = 48. Write the turn-around fact and tell a story for each.", "answer": "lines", "lines": 3}
+          {"type": "problem", "text": "Rafael's family buys 3 bags of oranges with 8 oranges in each bag. Would you count by 8s or by 3s? Find the total.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "8 × 6 = 48. Write the turn-around fact and tell a story for each.", "answer": "lines", "lines": 5}
         ]
       }
     ]

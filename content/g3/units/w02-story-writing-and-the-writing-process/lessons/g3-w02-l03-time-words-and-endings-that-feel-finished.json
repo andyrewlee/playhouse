@@ -66,10 +66,10 @@
           {"type": "choice", "text": "Which time phrase tells how long something took?", "choices": ["Meanwhile", "For three whole days", "Last night"]},
           {"type": "problem", "text": "Fill in a phrase that means at the same time: \"Dad was cooking pancakes. ____________, the dog was sneaking toward the table.\"", "answer": "none"},
           {"type": "choice", "text": "Put these in order. Write 1, 2 and 3 in the circles.", "choices": ["\"By lunchtime, the whole fence was painted.\"", "\"Early that morning, we opened the paint cans.\"", "\"For the next two hours, we painted board after board.\""]},
-          {"type": "problem", "text": "Rewrite with different time phrases: \"And then we packed the car. And then we drove to the lake. And then we set up the tent.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Rewrite with different time phrases: \"And then we packed the car. And then we drove to the lake. And then we set up the tent.\"", "answer": "lines", "lines": 4},
           {"type": "choice", "text": "Which ending gives closure?", "choices": ["(a) \"Suddenly, the lights went out again.\"", "(b) \"From that day on, I always check the weather before a picnic.\""]},
           {"type": "choice", "text": "Name the way this ending gives closure: \"I learned that being brave doesn't mean you aren't scared.\"", "choices": ["a feeling", "a lesson", "a look ahead", "coming back to the beginning"]},
-          {"type": "write", "text": "Write a new ending for this story: \"Kenji lost his lucky baseball cap the day before the big game. He searched everywhere. At the last minute, he found it under the car seat.\"", "lines": 4},
+          {"type": "write", "text": "Write a new ending for this story: \"Kenji lost his lucky baseball cap the day before the big game. He searched everywhere. At the last minute, he found it under the car seat.\"", "lines": 5},
           {"type": "oral", "text": "Read your unit story aloud. Count your different time words and phrases. If you have fewer than four, add more. Then check your ending for closure."}
         ]
       }

@@ -67,10 +67,10 @@
           {"type": "vertical", "numbers": ["389", "246"], "op": "+"},
           {"type": "vertical", "numbers": ["495", "307"], "op": "+"},
           {"type": "vertical", "numbers": ["658", "79"], "op": "+"},
-          {"type": "problem", "text": "Rosa fits 277 puzzle pieces on Saturday and 723 on Sunday. How many pieces is that?", "answer": "box", "work": 0.9},
-          {"type": "problem", "text": "A bakery sells 146 bagels on Friday, 238 on Saturday and 315 on Sunday. How many bagels in all?", "answer": "box", "work": 1.1},
-          {"type": "problem", "text": "Kwame's school library has 467 picture books and 385 chapter books. How many books does it have?", "answer": "box", "work": 0.9},
-          {"type": "problem", "text": "The third grade collected 548 cans in October and 376 in November. Bashir says that's 824 cans. Is Bashir right? Fix it and say what was forgotten.", "answer": "lines", "lines": 2, "work": 0.8}
+          {"type": "problem", "text": "Rosa fits 277 puzzle pieces on Saturday and 723 on Sunday. How many pieces is that?", "answer": "box", "work": 1.15},
+          {"type": "problem", "text": "A bakery sells 146 bagels on Friday, 238 on Saturday and 315 on Sunday. How many bagels in all?", "answer": "box", "work": 1.15},
+          {"type": "problem", "text": "Kwame's school library has 467 picture books and 385 chapter books. How many books does it have?", "answer": "box", "work": 1.15},
+          {"type": "problem", "text": "The third grade collected 548 cans in October and 376 in November. Bashir says that's 824 cans. Is Bashir right? Fix it and say what was forgotten.", "answer": "lines", "lines": 2, "work": 1.1}
         ]
       }
     ]

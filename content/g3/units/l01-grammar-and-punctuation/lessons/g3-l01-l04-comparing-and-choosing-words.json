@@ -65,9 +65,9 @@
           {"type": "choice", "text": "Pick one: Of all the dancers in the show, Aroha moved the ___.", "choices": ["more gracefully", "most gracefully"]},
           {"type": "choice", "text": "Pick one: Emeka is a ___ swimmer than his cousin.", "choices": ["better", "best"]},
           {"type": "choice", "text": "Choose the stronger verb and say why: The baby ___ at the puppy.", "choices": ["laughed", "giggled"]},
-          {"type": "problem", "text": "Rewrite with a stronger verb: The crossing guard said, \"Stop right there!\"", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Rewrite with a stronger verb: The crossing guard said, \"Stop right there!\"", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Rewrite in written English: I gotta finish my homework 'cause it's kinda late.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Name one thing people do when they talk that they don't do when they write.", "answer": "lines", "lines": 1}
+          {"type": "problem", "text": "Name one thing people do when they talk that they don't do when they write.", "answer": "lines", "lines": 2}
         ]
       }
     ]

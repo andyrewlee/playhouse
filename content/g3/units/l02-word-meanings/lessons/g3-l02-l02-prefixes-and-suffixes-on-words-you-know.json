@@ -61,15 +61,15 @@
         "instructions_parent": "Read each item aloud if that helps. Your child names the parts out loud and writes what each word means on the line.",
         "items": [
           {"type": "problem", "text": "The frozen pizza box says, \"Preheat the oven to 425 degrees.\" What does preheat mean?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Fatima's little brother said he ate one cookie, but there were crumbs from three. That was dishonest. What does dishonest mean?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Dmitri's water bottle was empty after the hike, so he refilled it at the fountain. What does refill mean?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Grandpa misplaced his glasses, and Haruto found them in the fridge. What does misplace mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fatima's little brother said he ate one cookie, but there were crumbs from three. That was dishonest. What does dishonest mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Dmitri's water bottle was empty after the hike, so he refilled it at the fountain. What does refill mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Grandpa misplaced his glasses, and Haruto found them in the fridge. What does misplace mean?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "What does hopeless mean? What does hopeful mean?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "The train to the city runs nonstop, so the ride takes only 40 minutes. What does nonstop mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "The train to the city runs nonstop, so the ride takes only 40 minutes. What does nonstop mean?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "The tag on this raincoat says washable. What does washable mean?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "agree, agreeable, disagreeable: Put the three words in a sentence that shows what disagreeable means.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "agree, agreeable, disagreeable: Put the three words in a sentence that shows what disagreeable means.", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "Build a word that means not able to be broken.", "answer": "box", "box_width": 2.4},
-          {"type": "problem", "text": "Is uncle made of the prefix un and a base word? How do you know?", "answer": "lines", "lines": 2}
+          {"type": "problem", "text": "Is uncle made of the prefix un and a base word? How do you know?", "answer": "lines", "lines": 3}
         ]
       }
     ]

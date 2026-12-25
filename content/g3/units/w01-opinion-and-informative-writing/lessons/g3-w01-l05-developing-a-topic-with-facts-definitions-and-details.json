@@ -62,7 +62,7 @@
           {"type": "choice", "text": "Which detail makes this fact clearer: \"Elephants are big\"?", "choices": ["(a) \"An adult elephant can weigh more than a car.\"", "(b) \"I like elephants.\""]},
           {"type": "problem", "text": "Which word in this sentence should the writer define? \"Bears hibernate in winter.\"", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Add a detail with a number to this fact: \"A spider spins a web.\" (Hint: think about how many legs it uses, or how many threads.)", "answer": "lines", "lines": 2},
-          {"type": "write", "text": "Develop this thin section: \"Cats. Cats have whiskers. Cats are awesome.\" Take out the opinion, define one word and add two details.", "lines": 5}
+          {"type": "write", "text": "Develop this thin section: \"Cats. Cats have whiskers. Cats are awesome.\" Take out the opinion, define one word and add two details.", "lines": 8}
         ]
       }
     ]

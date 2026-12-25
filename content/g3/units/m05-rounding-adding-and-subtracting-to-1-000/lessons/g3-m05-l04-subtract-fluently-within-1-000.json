@@ -73,10 +73,10 @@
           {"type": "vertical", "numbers": ["823", "467"], "op": "−"},
           {"type": "vertical", "numbers": ["700", "254"], "op": "−"},
           {"type": "vertical", "numbers": ["605", "138"], "op": "−"},
-          {"type": "problem", "text": "A box holds 1,000 craft sticks. Nkechi's class used 482 of them. How many are left?", "answer": "box", "work": 0.9},
-          {"type": "problem", "text": "A farm stand had 910 ears of corn. By Sunday night, 76 were left. How many were sold?", "answer": "box", "work": 0.9},
-          {"type": "problem", "text": "Tavita's school has 512 children. 278 of them are at recess. How many are not at recess?", "answer": "box", "work": 0.9},
-          {"type": "problem", "text": "Teddy had 503 stickers and gave 167 to a friend. Teddy says 464 are left. Is Teddy right? Fix it and check by adding.", "answer": "lines", "lines": 2, "work": 0.8}
+          {"type": "problem", "text": "A box holds 1,000 craft sticks. Nkechi's class used 482 of them. How many are left?", "answer": "box", "work": 1.05},
+          {"type": "problem", "text": "A farm stand had 910 ears of corn. By Sunday night, 76 were left. How many were sold?", "answer": "box", "work": 1.05},
+          {"type": "problem", "text": "Tavita's school has 512 children. 278 of them are at recess. How many are not at recess?", "answer": "box", "work": 1.05},
+          {"type": "problem", "text": "Teddy had 503 stickers and gave 167 to a friend. Teddy says 464 are left. Is Teddy right? Fix it and check by adding.", "answer": "lines", "lines": 2, "work": 1.05}
         ]
       }
     ]

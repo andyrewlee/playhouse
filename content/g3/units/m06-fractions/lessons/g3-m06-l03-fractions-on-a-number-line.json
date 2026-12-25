@@ -66,7 +66,7 @@
           {"type": "choice", "text": "Two toy cars race from 0 to 1. The red car stops at 2/8 and the blue car stops at 6/8. Which one went farther from 0?", "choices": ["2/8", "6/8"], "visual": {"kind": "number-line", "from": 0, "to": 1, "denominator": 8, "labels": "ends"}},
           {"type": "problem", "text": "Show 2/3 on a number line. How many lengths of 1/3 did you mark off?", "answer": "box", "visual": {"kind": "number-line", "from": 0, "to": 1, "denominator": 3, "labels": "ends"}},
           {"type": "problem", "text": "Femi counted the marks from 0 on a fourths line: \"0 is 1/4, the next mark is 2/4.\" What went wrong?", "answer": "lines", "lines": 2, "visual": {"kind": "number-line", "from": 0, "to": 1, "denominator": 4, "labels": "all"}},
-          {"type": "problem", "text": "Which point is closer to 1: 1/8 or 7/8? How do you know?", "answer": "lines", "lines": 1, "visual": {"kind": "number-line", "from": 0, "to": 1, "denominator": 8, "labels": "all"}}
+          {"type": "problem", "text": "Which point is closer to 1: 1/8 or 7/8? How do you know?", "answer": "lines", "lines": 2, "visual": {"kind": "number-line", "from": 0, "to": 1, "denominator": 8, "labels": "all"}}
         ]
       }
     ]

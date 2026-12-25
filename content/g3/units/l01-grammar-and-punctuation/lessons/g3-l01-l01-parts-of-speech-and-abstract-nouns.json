@@ -71,7 +71,7 @@
           {"type": "problem", "text": "Name the job of each word after The: The sleepy baby giggled loudly.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Is run a noun or a verb in each sentence? Grandpa Dmitri went for a long run. We run to the park every Saturday.", "answer": "lines", "lines": 1},
           {"type": "choice", "text": "Which nouns are abstract? Circle them.", "choices": ["honesty", "ladder", "curiosity", "sandwich", "fear"]},
-          {"type": "problem", "text": "Make an abstract noun from each word: kind, free, friend, child.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Make an abstract noun from each word: kind, free, friend, child.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Write a sentence about a birthday that uses the abstract noun happiness.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Ingrid says hard is always an adjective. Is Ingrid right? Name the job of fast and of hard: The fast runner worked hard.", "answer": "lines", "lines": 2}
         ]

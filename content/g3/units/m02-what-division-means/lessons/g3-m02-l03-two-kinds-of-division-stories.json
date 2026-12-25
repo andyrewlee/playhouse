@@ -55,8 +55,8 @@
           {"type": "problem", "text": "Tariq puts 27 marbles in bags of 3. How many bags? **Sharing or grouping?**", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "36 seeds are planted in 6 equal rows in the garden. How many seeds are in each row? **Sharing or grouping?**", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "48 cards are dealt equally to 8 players. How many cards does each player get? **Sharing or grouping?**", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Write a sharing story for 30 ÷ 6.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Write a grouping story for 30 ÷ 6.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a sharing story for 30 ÷ 6.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Write a grouping story for 30 ÷ 6.", "answer": "lines", "lines": 4},
           {"type": "choice", "text": "Which story does not fit 35 ÷ 7? Circle it. Then tell why.", "choices": ["35 kids in 7 equal teams", "35 kids in teams of 7", "35 kids and 7 go home"]}
         ]
       }

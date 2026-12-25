@@ -52,11 +52,11 @@
           {"type": "problem", "text": "Round 38 to the nearest ten.", "answer": "box", "visual": {"kind": "number-line", "from": 30, "to": 40, "step": 1, "labels": "all", "marks": [38]}},
           {"type": "problem", "text": "Round 74 to the nearest ten.", "answer": "box", "visual": {"kind": "number-line", "from": 70, "to": 80, "step": 1, "labels": "all", "marks": [74]}},
           {"type": "problem", "text": "Round 65 to the nearest ten.", "answer": "box", "visual": {"kind": "number-line", "from": 60, "to": 70, "step": 1, "labels": "all", "marks": [65]}},
-          {"type": "problem", "text": "48 + 31 − 22\nEstimate: _____    Exact: _____    Sense? ___", "answer": "none", "work": 0.6},
-          {"type": "problem", "text": "Osei had 89 cents. He spent 42 cents on a pencil and 27 cents on an eraser. How much does he have left?\nEstimate: _____    Exact: _____    Sense? ___", "answer": "none", "work": 0.6},
-          {"type": "problem", "text": "Leilani says 6 packs of 8 stickers, minus 9 stickers she used, leaves 57 stickers. Is her answer reasonable? What is the right answer?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "A school has 58 boys and 46 girls. 31 children go home early for a dentist visit or a game. How many are still at school?\nEstimate: _____    Exact: _____    Sense? ___", "answer": "none", "work": 0.6},
-          {"type": "problem", "text": "Check by undoing: 83 − 27 − 18 = 38.", "answer": "lines", "lines": 1, "work": 0.5}
+          {"type": "problem", "text": "48 + 31 − 22\nEstimate: _____    Exact: _____    Sense? ___", "answer": "none", "work": 0.95},
+          {"type": "problem", "text": "Osei had 89 cents. He spent 42 cents on a pencil and 27 cents on an eraser. How much does he have left?\nEstimate: _____    Exact: _____    Sense? ___", "answer": "none", "work": 0.95},
+          {"type": "problem", "text": "Leilani says 6 packs of 8 stickers, minus 9 stickers she used, leaves 57 stickers. Is her answer reasonable? What is the right answer?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "A school has 58 boys and 46 girls. 31 children go home early for a dentist visit or a game. How many are still at school?\nEstimate: _____    Exact: _____    Sense? ___", "answer": "none", "work": 0.95},
+          {"type": "problem", "text": "Check by undoing: 83 − 27 − 18 = 38.", "answer": "lines", "lines": 1, "work": 0.95}
         ]
       }
     ]
