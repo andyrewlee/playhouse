@@ -28,7 +28,7 @@ About 5 minutes.
 
 ### Step 1. Story: the train that fell off the track (4 min)
 
-**Do:** Tell the story while you roll the car along the tape. "Grandpa laid these rails for a toy train. The train's wheels are 2 inches apart."
+**Do:** Tell the story while you roll the car along the tape. "Omar laid these rails for a toy train. The train's wheels are 2 inches apart."
 
 **Say:** "Will the train make it all the way along? Look closely before you answer."
 
