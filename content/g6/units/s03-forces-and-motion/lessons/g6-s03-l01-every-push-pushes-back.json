@@ -146,137 +146,116 @@
         ]
       },
       {
+        "type": "place",
+        "say": "Find the partner of each push.",
+        "items": [
+          {"text": "The bat pushes the ball."},
+          {"text": "Your foot pushes the ground back."},
+          {"text": "The rocket pushes gas down."}
+        ],
+        "spots": [{"text": "The gas pushes the rocket up."}, {"text": "The ball pushes the bat."}, {"text": "The ground pushes your foot forward."}],
+        "answer": [1, 2, 0],
+        "layout": "column",
+        "hints": [
+          "Swap the two names around. What do you get?",
+          "A partner is always a push on the OTHER thing. Which way does it point?"
+        ]
+      },
+      {
         "type": "choose",
-        "say": "You push on a wall with 20 newtons. How hard does the wall push on you?",
+        "say": "A truck hits a parked bicycle. Which feels the bigger force?",
         "options": [
-          {
-            "text": "20 newtons"
-          },
-          {
-            "text": "0 newtons"
-          },
-          {
-            "text": "10 newtons"
-          }
+          {"text": "the bicycle, because it is wrecked"},
+          {"text": "the truck, because it is bigger"},
+          {"text": "the bicycle, because it was standing still"},
+          {"text": "Neither. The two forces are the same size."},
+          {"text": "the truck, because it was moving"}
+        ],
+        "answer": 3,
+        "hints": [
+          "Think of the two rubber bands. Did one ever stretch more?",
+          "Is damage the same thing as force?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The forces are equal. So why does the bicycle fly off while the truck hardly slows?",
+        "options": [
+          {"text": "The truck pushed first."},
+          {"text": "The bicycle has far less mass."},
+          {"text": "The forces cancel on the truck."},
+          {"text": "The bicycle pushed back too late."},
+          {"text": "The truck has an engine."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Do the two pushes happen one after the other, or at the same moment?",
+          "The force is the same for both. What isn't?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You stand still on the floor. Which two forces are a third-law pair?",
+        "options": [
+          {"text": "Your shoes push the floor down, and the floor pushes you up."},
+          {"text": "Gravity pulls you down, and the floor pushes you up."},
+          {"text": "Gravity pulls you down, and your shoes push the floor down."},
+          {"text": "Your left foot pushes, and your right foot pushes."},
+          {"text": "The floor pushes you up, and the ceiling pushes down."}
         ],
         "answer": 0,
         "hints": [
-          "Would you fall over if the wall didn't push back?",
-          "The two forces in a pair are always the same size."
+          "In a pair, the same two things push on each other. Which choice names just two things?",
+          "Swap the names in \"the floor pushes you.\" What do you get?"
         ]
       },
       {
         "type": "choose",
-        "say": "A truck hits a parked bicycle. Which one feels the bigger force?",
+        "say": "Omar says a rocket can't work in space, because there is no air to push on. What is he missing?",
         "options": [
-          {
-            "text": "The bicycle"
-          },
-          {
-            "text": "The forces are equal"
-          },
-          {
-            "text": "The truck"
-          }
+          {"text": "There is a little air in space, and that is enough to push on."},
+          {"text": "The rocket pushes on the Earth."},
+          {"text": "Rockets don't need any force."},
+          {"text": "The Sun pulls it along."},
+          {"text": "The rocket pushes on its own gas, and the gas pushes back."}
         ],
-        "answer": 1,
+        "answer": 4,
         "hints": [
-          "Think about the two rubber bands. Did one ever stretch more?",
-          "The damage is different. The forces are the same."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "So why does the bicycle fly away while the truck hardly slows?",
-        "options": [
-          {
-            "text": "The bicycle was pushed harder"
-          },
-          {
-            "text": "The truck pushed first"
-          },
-          {
-            "text": "The bicycle has much less mass"
-          }
-        ],
-        "answer": 2,
-        "hints": [
-          "The forces are equal. What isn't equal?",
-          "The same force changes the motion of a small mass more."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "What pushes a rocket forward in space?",
-        "options": [
-          {
-            "text": "The air behind it"
-          },
-          {
-            "text": "The gas that it throws out backward"
-          },
-          {
-            "text": "Nothing; it just goes"
-          }
-        ],
-        "answer": 1,
-        "hints": [
-          "There's no air in space. What does the rocket push on?",
-          "The rocket pushes the gas back, and the gas pushes the rocket forward."
+          "What comes out of the back of a rocket?",
+          "Think of the balloon you let go. What did it push on?"
         ]
       },
       {
         "type": "sort",
         "say": "Which would make a crash gentler for both sides?",
-        "bins": [
-          {
-            "text": "Gentler"
-          },
-          {
-            "text": "No help"
-          }
-        ],
+        "bins": [{"text": "Gentler"}, {"text": "No help"}],
         "items": [
-          {
-            "text": "a foam bumper",
-            "bin": 0
-          },
-          {
-            "text": "a steel bar",
-            "bin": 1
-          },
-          {
-            "text": "a nose that crumples",
-            "bin": 0
-          },
-          {
-            "text": "a stiff wooden board",
-            "bin": 1
-          }
+          {"text": "a foam bumper", "bin": 0},
+          {"text": "a thick steel bar", "bin": 1},
+          {"text": "a nose that crumples", "bin": 0},
+          {"text": "a stiff wooden board", "bin": 1},
+          {"text": "a pad of loose, crushed paper", "bin": 0},
+          {"text": "a coat of slippery paint on a wall you hit head on", "bin": 1}
         ],
         "hints": [
           "Which ones squash?",
-          "Squashing makes the stop take longer, so the force is smaller."
+          "Which ones make the stop take longer?"
         ]
       },
       {
         "type": "choose",
-        "say": "Your foot pushes backward on the ground. What is the partner force?",
+        "say": "The DART spacecraft hit an asteroid, and rubble flew back the way the craft had come. What did the rubble do?",
         "options": [
-          {
-            "text": "The ground pushes your foot forward"
-          },
-          {
-            "text": "Gravity pulls you down"
-          },
-          {
-            "text": "Your other foot pushes too"
-          }
+          {"text": "It slowed the asteroid's change."},
+          {"text": "It gave the asteroid a second push the same way as the crash."},
+          {"text": "It canceled the crash."},
+          {"text": "It pulled the asteroid backward."},
+          {"text": "It did nothing, because it was only dust."}
         ],
-        "answer": 0,
+        "answer": 1,
         "hints": [
-          "Swap the words around: foot pushes ground...",
-          "...ground pushes foot, the other way."
+          "The asteroid pushed the rubble one way. What did the rubble do to the asteroid?",
+          "Draw both pushes on the asteroid. Do they point the same way or opposite ways?"
         ]
       },
       {

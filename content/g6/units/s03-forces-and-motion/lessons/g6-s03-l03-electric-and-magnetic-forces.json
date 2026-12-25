@@ -176,140 +176,109 @@
       },
       {
         "type": "choose",
-        "say": "Two rubbed balloons hang side by side. What do they do?",
+        "say": "Two balloons are rubbed on the same sweater and hung close together. What will they do, and why?",
         "options": [
-          {
-            "text": "Pull together"
-          },
-          {
-            "text": "Push apart"
-          },
-          {
-            "text": "Nothing"
-          }
+          {"text": "Pull together, because both are charged"},
+          {"text": "Push apart, because they have the same kind of charge"},
+          {"text": "Push apart, because they are full of air"},
+          {"text": "Nothing, because rubber isn't a metal"},
+          {"text": "Pull together, because opposites attract"}
         ],
         "answer": 1,
         "hints": [
-          "Do they have the same kind of charge or different kinds?",
-          "The same kind of charge pushes apart."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "How can you make an electromagnet stronger?",
-        "options": [
-          {
-            "text": "Paint the nail"
-          },
-          {
-            "text": "Use a wooden core"
-          },
-          {
-            "text": "Use more turns of wire"
-          }
-        ],
-        "answer": 2,
-        "hints": [
-          "What did your clip table show?",
-          "Every turn adds its own bit of field."
+          "Were they rubbed on the same thing? So is their charge the same or opposite?",
+          "What do like charges do?"
         ]
       },
       {
         "type": "sort",
         "say": "Will a magnet pull it?",
-        "bins": [
-          {
-            "text": "Yes"
-          },
-          {
-            "text": "No"
-          }
-        ],
+        "bins": [{"text": "Yes"}, {"text": "No"}],
         "items": [
-          {
-            "text": "an iron nail",
-            "bin": 0
-          },
-          {
-            "text": "foil",
-            "bin": 1
-          },
-          {
-            "text": "a steel paper clip",
-            "bin": 0
-          },
-          {
-            "text": "a copper wire",
-            "bin": 1
-          },
-          {
-            "text": "a plastic cup",
-            "bin": 1
-          }
+          {"text": "an iron nail", "bin": 0},
+          {"text": "a soda can made of aluminum", "bin": 1},
+          {"text": "a steel paper clip", "bin": 0},
+          {"text": "a copper wire", "bin": 1},
+          {"text": "a gold ring", "bin": 1},
+          {"text": "a steel can lid", "bin": 0}
         ],
         "hints": [
           "Is there iron in it?",
-          "Aluminum, copper and plastic aren't pulled."
+          "Being a metal isn't enough. Which metals did the magnet ignore?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which of these is a question you can test?",
+        "say": "An electromagnet lifts 3 clips with 10 turns, 7 with 20 turns and 10 with 30 turns. About how many with 25 turns?",
+        "options": [{"text": "8 or 9"}, {"text": "3 or 4"}, {"text": "5 or 6"}, {"text": "11 or 12"}, {"text": "25"}],
+        "answer": 0,
+        "hints": [
+          "Which two rows does 25 sit between?",
+          "What number of clips is about halfway between those two rows?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Lena uses a small battery with 15 turns, then a big battery with 40 turns, once each. The big one wins. What is wrong with her test? Choose every one.",
         "options": [
-          {
-            "text": "What happens to the number of clips if I use a thicker nail?"
-          },
-          {
-            "text": "Why do magnets like iron?"
-          },
-          {
-            "text": "Are magnets fun?"
-          }
+          {"text": "She changed the turns as well as the battery."},
+          {"text": "She tried each one only once."},
+          {"text": "She used an iron nail."},
+          {"text": "She counted the clips."},
+          {"text": "She should have used a magnet from the fridge."}
+        ],
+        "answer": [0, 1],
+        "hints": [
+          "What was she trying to find out? What else was different?",
+          "Could one lucky lift have fooled her?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which question could you test with the nail, the wire and the clips?",
+        "options": [
+          {"text": "Why do magnets like iron?"},
+          {"text": "Are electromagnets better than other magnets?"},
+          {"text": "Who found the first magnet?"},
+          {"text": "What happens to the number of clips if I use a thicker nail?"},
+          {"text": "What is a field really made of?"}
+        ],
+        "answer": 3,
+        "hints": [
+          "Which one tells you what to change and what to count?",
+          "Could you have an answer in ten minutes, right here on the table?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The bees chose the charged flowers about 81 times in 100. Then the scientists switched off only the charge, and the bees went back to guessing. Why was that step so important?",
+        "options": [
+          {"text": "It gave the bees a rest."},
+          {"text": "It proved that bees like sugar."},
+          {"text": "It made the flowers safer."},
+          {"text": "It showed that bees learn slowly."},
+          {"text": "It ruled out smell and color as the reason."}
+        ],
+        "answer": 4,
+        "hints": [
+          "What stayed the same when the charge went off?",
+          "If the bees had used smell, what would they have done after the switch?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You move a compass around a magnet on a table. Which result is evidence of a field?",
+        "options": [
+          {"text": "The needle turns in a pattern, though nothing touches it."},
+          {"text": "The compass is round."},
+          {"text": "The needle is painted red."},
+          {"text": "The magnet feels cold."},
+          {"text": "The needle always points the same way."}
         ],
         "answer": 0,
         "hints": [
-          "Which one tells you what to change and what to count?",
-          "It should say what changes and what you measure."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "The bees chose charged flowers. Then the charge was switched off, and they went back to guessing. What does that show?",
-        "options": [
-          {
-            "text": "They were tired"
-          },
-          {
-            "text": "They were using the electric field"
-          },
-          {
-            "text": "They could smell the sugar"
-          }
-        ],
-        "answer": 1,
-        "hints": [
-          "What was the only thing that changed?",
-          "If they'd used smell, switching off the charge wouldn't matter."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "You lifted 7 clips, once. What should you do before you trust it?",
-        "options": [
-          {
-            "text": "Round it up to 10"
-          },
-          {
-            "text": "Tell everyone"
-          },
-          {
-            "text": "Repeat it a few times"
-          }
-        ],
-        "answer": 2,
-        "hints": [
-          "Could it have been luck?",
-          "If you get about the same number again, you can trust it more."
+          "What would the needle do on an empty table?",
+          "Which result needs something in the space around the magnet to explain it?"
         ]
       },
       {

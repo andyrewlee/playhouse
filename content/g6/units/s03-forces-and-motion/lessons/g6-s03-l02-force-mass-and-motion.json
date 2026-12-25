@@ -172,136 +172,112 @@
       },
       {
         "type": "choose",
-        "say": "You push an empty cart, then a full one, just as hard. Which one speeds up more?",
+        "say": "A cart is pushed right with 25 newtons. Friction pushes left with 10. What is the total force?",
         "options": [
-          {
-            "text": "The empty cart"
-          },
-          {
-            "text": "The full cart"
-          },
-          {
-            "text": "They are the same"
-          }
+          {"text": "15 newtons right"},
+          {"text": "35 newtons right"},
+          {"text": "15 newtons left"},
+          {"text": "25 newtons right"},
+          {"text": "10 newtons left"}
         ],
         "answer": 0,
         "hints": [
-          "Which has less mass to move?",
-          "The same force changes a small mass more."
+          "Do the two forces help each other or fight each other?",
+          "How much is left over, and which side wins?"
         ]
       },
       {
         "type": "choose",
-        "say": "A box is pulled right with 12 newtons. Friction pulls left with 5. What is the total force?",
+        "say": "A sled is already sliding. You pull with 40 newtons, and friction pulls back with 40. What does the sled do?",
         "options": [
-          {
-            "text": "17 newtons right"
-          },
-          {
-            "text": "5 newtons left"
-          },
-          {
-            "text": "7 newtons right"
-          }
+          {"text": "It stops at once."},
+          {"text": "It slows down bit by bit."},
+          {"text": "It speeds up."},
+          {"text": "It slides backward."},
+          {"text": "It keeps going at the same speed."}
         ],
-        "answer": 2,
+        "answer": 4,
         "hints": [
-          "The two forces point opposite ways. Add or subtract?",
-          "Take 5 away from 12. The bigger force decides the direction."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A puck slides over perfect ice with no friction at all. What does it do?",
-        "options": [
-          {
-            "text": "Slows down and stops"
-          },
-          {
-            "text": "Keeps going at the same speed"
-          },
-          {
-            "text": "Speeds up"
-          }
-        ],
-        "answer": 1,
-        "hints": [
-          "Is any force acting to change its motion?",
-          "No total force means no change."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "You test two ramps with two different cars. The red car wins. What do you know?",
-        "options": [
-          {
-            "text": "The red car is better"
-          },
-          {
-            "text": "The red car's ramp is better"
-          },
-          {
-            "text": "You can't tell, because two things changed"
-          }
-        ],
-        "answer": 2,
-        "hints": [
-          "What was different, besides the ramp?",
-          "Use one car on both ramps to make it fair."
+          "What is the total force?",
+          "A force changes motion. If nothing is left over, what changes?"
         ]
       },
       {
         "type": "sort",
-        "say": "Testing if mass changes how a cart moves: change it or keep it the same?",
-        "bins": [
-          {
-            "text": "Change"
-          },
-          {
-            "text": "Keep the same"
-          }
-        ],
+        "say": "You test whether MASS changes how the truck moves. What do you change, keep or measure?",
+        "bins": [{"text": "Change"}, {"text": "Keep the same"}, {"text": "Measure"}],
         "items": [
-          {
-            "text": "the load in the cart",
-            "bin": 0
-          },
-          {
-            "text": "how hard you pull",
-            "bin": 1
-          },
-          {
-            "text": "the floor",
-            "bin": 1
-          },
-          {
-            "text": "the distance",
-            "bin": 1
-          }
+          {"text": "coins in the truck", "bin": 0},
+          {"text": "coins in the hanging cup", "bin": 1},
+          {"text": "the length of the track", "bin": 1},
+          {"text": "the time to cross", "bin": 2},
+          {"text": "the surface of the table", "bin": 1}
         ],
         "hints": [
-          "What is the question about?",
-          "Only the thing you're asking about should change."
+          "Which one is the question about?",
+          "Which one tells you the answer? What happens to everything else?"
         ]
       },
       {
         "type": "choose",
-        "say": "Why does a freight train need more than a mile to stop?",
+        "say": "Jada slides a heavy sled down an icy hill and a light sled down a grassy one. The heavy sled wins. What can she say?",
         "options": [
-          {
-            "text": "Its brakes are broken"
-          },
-          {
-            "text": "It has a huge mass, so the brakes change its motion slowly"
-          },
-          {
-            "text": "Trains have no friction"
-          }
+          {"text": "Heavy sleds are faster than light ones on any hill."},
+          {"text": "Light sleds are faster."},
+          {"text": "Nothing about mass yet, because two things were different."},
+          {"text": "Ice doesn't matter."},
+          {"text": "She needs a third hill."}
         ],
-        "answer": 1,
+        "answer": 2,
         "hints": [
-          "What is so different about a train and a car?",
-          "More mass means less change for the same force."
+          "What was different about the two runs? Is that all?",
+          "If you changed only the sled, which hill would you use for both?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The same truck is pulled by coins. 5 coins: 2.0 seconds. 10 coins: 1.4 seconds. 15 coins: 1.1 seconds. What is a good guess for 12 coins?",
+        "options": [
+          {"text": "0.9 seconds"},
+          {"text": "1.1 seconds"},
+          {"text": "1.3 seconds"},
+          {"text": "1.5 seconds"},
+          {"text": "1.8 seconds"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Does more pull make the time longer or shorter?",
+          "Which two rows does 12 sit between? What times do they have?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A full cart has twice the mass of an empty one. How can you make it speed up just as quickly?",
+        "options": [
+          {"text": "Push just as hard."},
+          {"text": "Push half as hard."},
+          {"text": "Push twice as hard."},
+          {"text": "Push for half as long."},
+          {"text": "It can't be done."}
+        ],
+        "answer": 2,
+        "hints": [
+          "With the same push, what would twice the mass do to the change?",
+          "What would you need to do to get that change back?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "The same push acts on each one. Order them from the biggest change in motion to the smallest.",
+        "items": [
+          {"text": "an empty wagon"},
+          {"text": "a wagon with one child"},
+          {"text": "a wagon with three children"},
+          {"text": "a loaded car"}
+        ],
+        "hints": [
+          "The push never changes. What does?",
+          "Which would be the easiest to get moving?"
         ]
       },
       {

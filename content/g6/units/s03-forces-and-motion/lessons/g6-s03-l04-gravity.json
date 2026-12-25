@@ -178,143 +178,115 @@
       },
       {
         "type": "choose",
-        "say": "Two planets are the same distance from a probe. One has 3 times the mass. How does its pull compare?",
+        "say": "Moon P has 2 units of mass and pulls a probe with 6 newtons. Moon Q has 4 units and pulls with 12. Moon R has 7 units and is just as far away. What is its pull?",
         "options": [
-          {
-            "text": "The same"
-          },
-          {
-            "text": "A third as strong"
-          },
-          {
-            "text": "3 times as strong"
-          }
+          {"text": "14 newtons"},
+          {"text": "15 newtons"},
+          {"text": "18 newtons"},
+          {"text": "21 newtons"},
+          {"text": "42 newtons"}
         ],
-        "answer": 2,
+        "answer": 3,
         "hints": [
-          "What did the planet table show?",
-          "More mass, more pull, in step with each other."
+          "How much pull does each unit of mass give?",
+          "Does that work for P and for Q? Now use it for R."
         ]
       },
       {
         "type": "choose",
-        "say": "You fly to the Moon. What changes?",
+        "say": "Ty flies to the Moon and weighs less there. What happened?",
         "options": [
-          {
-            "text": "Your weight"
-          },
-          {
-            "text": "Your mass"
-          },
-          {
-            "text": "Both"
-          }
-        ],
-        "answer": 0,
-        "hints": [
-          "Did you lose any matter on the way?",
-          "The Moon pulls less, so you weigh less. There's as much of you as ever."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A golf ball and a ping-pong ball are dropped together from table height. What happens?",
-        "options": [
-          {
-            "text": "The golf ball lands much sooner"
-          },
-          {
-            "text": "They land at almost the same time"
-          },
-          {
-            "text": "The ping-pong ball lands much sooner"
-          }
+          {"text": "He lost mass on the way."},
+          {"text": "The Moon pulls on him less hard."},
+          {"text": "There is no gravity on the Moon."},
+          {"text": "His mass and his weight both dropped."},
+          {"text": "The scale is lighter there."}
         ],
         "answer": 1,
         "hints": [
-          "The heavy one is pulled harder. What else does it have more of?",
-          "More pull but more mass to move. The two cancel out."
+          "Did any of Ty get left behind?",
+          "Which one depends on where you are, mass or weight?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The Earth pulls a bowling ball much harder than a tennis ball. Why do they land at almost the same time?",
+        "options": [
+          {"text": "Air holds the bowling ball up."},
+          {"text": "Gravity pulls equally hard on everything that falls."},
+          {"text": "The bowling ball also has much more mass to get moving."},
+          {"text": "The tennis ball is rounder."},
+          {"text": "Heavy things fall more slowly."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Think of the truck with a big pull and a big load. What happened?",
+          "It is pulled harder. What else does it have more of?"
         ]
       },
       {
         "type": "sort",
-        "say": "Gravity, a magnet or both?",
-        "bins": [
-          {
-            "text": "True of gravity"
-          },
-          {
-            "text": "True of magnets"
-          },
-          {
-            "text": "True of both"
-          }
-        ],
+        "say": "Is it true of gravity, of magnets or of both?",
+        "bins": [{"text": "Gravity"}, {"text": "Magnets"}, {"text": "Both"}],
         "items": [
-          {
-            "text": "can push things apart",
-            "bin": 1
-          },
-          {
-            "text": "acts on anything with mass",
-            "bin": 0
-          },
-          {
-            "text": "works without touching",
-            "bin": 2
-          },
-          {
-            "text": "only pulls",
-            "bin": 0
-          },
-          {
-            "text": "gets weaker with distance",
-            "bin": 2
-          }
+          {"text": "acts on anything with mass", "bin": 0},
+          {"text": "can push things apart", "bin": 1},
+          {"text": "works without touching", "bin": 2},
+          {"text": "only ever pulls", "bin": 0},
+          {"text": "ignores copper and wood", "bin": 1},
+          {"text": "gets weaker with distance", "bin": 2}
         ],
         "hints": [
           "Can gravity ever push?",
-          "Both reach across a gap and fade as you move away."
+          "Which ones could you say about each of them, one at a time?"
         ]
       },
       {
         "type": "choose",
-        "say": "Why does a string with a weight lean slightly toward a big mountain?",
+        "say": "A weight on a string leans a tiny bit toward a big mountain. What would you expect beside a mountain of the same size made of much lighter rock?",
         "options": [
-          {
-            "text": "The wind blows it"
-          },
-          {
-            "text": "The mountain has mass, so it pulls on the weight"
-          },
-          {
-            "text": "The string is bent"
-          }
+          {"text": "It would lean more."},
+          {"text": "It would lean away."},
+          {"text": "It would lean just as much."},
+          {"text": "It would lean less."},
+          {"text": "It would swing in circles."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Which mountain has more mass?",
+          "What does the size of the pull depend on?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why do astronauts float inside the space station?",
+        "options": [
+          {"text": "There is no gravity up there."},
+          {"text": "They have no mass in space."},
+          {"text": "The air inside holds them up."},
+          {"text": "The Moon pulls them up as hard as the Earth pulls down."},
+          {"text": "They and the station are falling around the Earth together."}
+        ],
+        "answer": 4,
+        "hints": [
+          "The station is only about 250 miles up. What keeps it from flying off in a straight line?",
+          "If you and the floor fall together, does the floor push on your feet?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Someone says, \"Gravity is just air pressing down.\" Which evidence answers that best?",
+        "options": [
+          {"text": "Things feel heavy."},
+          {"text": "A hammer and a feather fall on the Moon, where there is no air."},
+          {"text": "Air has mass too."},
+          {"text": "A flat sheet of paper falls slowly, and a crumpled one falls fast."},
+          {"text": "The Earth is round."}
         ],
         "answer": 1,
         "hints": [
-          "What did Newton say about anything with mass?",
-          "A mountain has a lot of mass."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Why don't astronauts on the space station feel their weight?",
-        "options": [
-          {
-            "text": "They and the station are falling around the Earth together"
-          },
-          {
-            "text": "There is no gravity there"
-          },
-          {
-            "text": "They are too far away"
-          }
-        ],
-        "answer": 0,
-        "hints": [
-          "What keeps the station from flying off into space?",
-          "Gravity is still pulling. Everything there falls together."
+          "If that were true, what would happen in a place with no air?",
+          "Do we know of a place like that? What was dropped there?"
         ]
       },
       {
