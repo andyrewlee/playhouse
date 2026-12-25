@@ -96,7 +96,7 @@
       {
         "type": "choose",
         "say": "From her short answers, reporters decided the scientist was bored. In fact, she was reticent. Asked about her work, she blushed, said a few words and looked at the floor. What does reticent mean?",
-        "options": [{"text": "bored and annoyed"}, {"text": "shy about speaking"}, {"text": "proud of her work"}, {"text": "too busy to stop"}],
+        "options": [{"text": "bored and annoyed"}, {"text": "holding back from saying much"}, {"text": "proud of her work"}, {"text": "too busy to stop"}],
         "answer": 1,
         "hints": [
           "Which words tell you the first idea was wrong?",

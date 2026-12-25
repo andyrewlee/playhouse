@@ -20,7 +20,7 @@ About 10 minutes.
 
 ## Questions to ask
 
-- **Warm-up:** Read the nonsense sentence in a serious voice. "None of these are real words. What do you know anyway? How do you know?"
+- **Warm-up:** Read the nonsense sentence in a serious voice. "Most of these words are made up. What do you know anyway? How do you know?"
 - **Ask, don't tell:** "What is this paragraph mostly about, in one sentence?" "Your guess changed with the new strip. Why?" "Is there a turn word? What does it flip?" "What comes right before the word, and what is its ending?" "Forget the words of the phrase. What is happening to the people?"
 - **If your child is stuck:** Cover the word with a sticky note and read the sentence with "blank" in its place. Ask one narrow question: "Did any of Tomasz's tries work?" or "Is $600 a lot next to $2 million?" Then offer two choices ("useless or successful?") and ask which one the strips prove.
 - **When they get it right:** "Show me the exact words that prove it." Then: "Your cousin read only the first two strips and says affable means harsh. Is your cousin right? What would you show them?"

@@ -51,7 +51,7 @@ About 20 minutes. Short of time? For Day 1 you need only bell, vert, ject, vor, 
 
 **Say:** "Ante- and anti- look like twins. One means before, one means against. Which word means before the war? What does an omnivore eat, if omni- means all and vor means eat?"
 
-**Your child:** The common mix-up: "Antebellum is against war." Point to the e: "Ante with an e is before. Anti with an i is against." Then: "An antebellum house was built before a war, before the Civil War in American history. An omnivore eats everything, plants and meat."
+**Your child:** The common mix-up: "Antebellum is against war." Point to the e: "Ante with an e is before. Anti with an i is against." Then: "An antebellum house was built before a war, before the Civil War in American history. An omnivore eats everything, plants and meat." If a sharp child offers anticipate, they are right that it means looking ahead: it is a rare word where ante- came to be spelled with an i. That is why the sentence and the dictionary get the last word.
 
 ### Step 4. Stretch: same root, new job (8 min)
 
