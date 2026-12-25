@@ -74,83 +74,91 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "To add p plus q, start at p. Move the distance |q|: to the right if q is positive, to the left if q is negative. Start at negative 3 and move 5 to the right. You land on 2.", "show": [{"text": "−3 + 5 = 2"}]},
       {
-        "type": "number-line",
-        "say": "On this line, negative 3 plus 5 starts at negative 3 and lands on 2. Fill in the missing numbers.",
-        "from": -5,
-        "to": 5,
-        "missing": [-3, 2],
-        "options": [-3, -2, 2, 3, 8],
+        "type": "choose",
+        "say": "What is −14 + 9?",
+        "options": [{"text": "5"}, {"text": "−23"}, {"text": "23"}, {"text": "−5"}],
+        "answer": 3,
         "hints": [
-          "Numbers to the left of 0 are negative. Count left from 0 to find the start.",
-          "From negative 3, count 5 steps to the right: −2, −1, 0, 1, 2."
+          "Which way do you move from −14? Do you get as far as 0?",
+          "Which number is farther from 0? How much farther?"
         ]
       },
       {
         "type": "choose",
-        "say": "What is negative 2 plus negative 6?",
-        "options": [{"text": "−8"}, {"text": "4"}, {"text": "−4"}, {"text": "8"}],
-        "answer": 0,
-        "hints": [
-          "Start at negative 2. The second number is negative, so which way do you move?",
-          "Move 6 to the left from negative 2. You go farther from 0 on the negative side."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "What is 4 plus negative 7?",
-        "options": [{"text": "3"}, {"text": "11"}, {"text": "−3"}, {"text": "−11"}],
-        "answer": 2,
-        "hints": [
-          "Start at 4 and move 7 to the left. How many steps does it take to reach 0?",
-          "4 steps take you to 0. You still have 3 steps to go to the left."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Which sum is equal to 0?",
-        "options": [{"text": "−9 + (−9)"}, {"text": "−9 + 9"}, {"text": "9 + 9"}],
+        "say": "What number goes in the blank? 9 + ___ = −2",
+        "options": [{"text": "7"}, {"text": "−11"}, {"text": "−7"}, {"text": "11"}],
         "answer": 1,
         "hints": [
-          "A number plus its opposite is 0. Which pair are opposites?",
-          "Start at negative 9. Which move brings you exactly back to 0?"
+          "Which way do you have to move from 9 to reach −2?",
+          "How many steps to 0? How many more after that?"
         ]
       },
       {
         "type": "sort",
-        "say": "Sort the sums. Is each sum positive or negative?",
-        "bins": [{"text": "Sum is positive"}, {"text": "Sum is negative"}],
+        "say": "Sort the sums without working them out exactly.",
+        "bins": [{"text": "Positive"}, {"text": "Zero"}, {"text": "Negative"}],
         "items": [
-          {"text": "−2 + 10", "bin": 0},
-          {"text": "7 + (−5)", "bin": 0},
-          {"text": "12 + (−3)", "bin": 0},
-          {"text": "−8 + 3", "bin": 1},
-          {"text": "6 + (−9)", "bin": 1},
-          {"text": "−1 + (−4)", "bin": 1}
+          {"text": "−38 + 25", "bin": 2},
+          {"text": "−15 + 40", "bin": 0},
+          {"text": "62 + (−26)", "bin": 0},
+          {"text": "−31 + 31", "bin": 1},
+          {"text": "19 + (−91)", "bin": 2},
+          {"text": "−7 + (−7)", "bin": 2}
         ],
         "hints": [
-          "When the signs are different, the number farther from 0 wins the tug of war. Which one is farther from 0?",
-          "Two negatives always land on the negative side. For the others, compare the absolute values."
+          "Which number in each sum is farther from 0?",
+          "Do any of the sums have two numbers pulling the same way?"
         ]
       },
       {
         "type": "choose",
-        "say": "It is negative 4 degrees Celsius in the morning. The temperature rises 9 degrees. What is the new temperature?",
-        "options": [{"text": "−13 °C"}, {"text": "13 °C"}, {"text": "−5 °C"}, {"text": "5 °C"}],
-        "answer": 3,
+        "say": "A diver at −25 feet swims down 15 feet, then up 22 feet. Where is the diver now?",
+        "options": [{"text": "−18 feet"}, {"text": "12 feet"}, {"text": "−62 feet"}, {"text": "18 feet"}],
+        "answer": 0,
         "hints": [
-          "Rising is moving up, the positive direction. Write the addition: −4 + 9.",
-          "From negative 4, it takes 4 degrees to reach 0. How many of the 9 degrees are left after that?"
+          "Swimming down adds a negative number. Where is the diver after the first move?",
+          "Does going up 22 feet from there reach the surface?"
         ]
       },
       {
-        "type": "done",
-        "say": "You added positive and negative numbers by moving on the number line, and you saw why a number plus its opposite is 0.",
-        "offscreen": "Look at a weather forecast together. Start at tonight's low and ask: what number do we add to reach tomorrow's high?"
-      }
+        "type": "order",
+        "say": "Put the sums in order from least to greatest. Try it without finding every answer.",
+        "items": [
+          {"text": "−47 + (−52)"},
+          {"text": "47 + (−52)"},
+          {"text": "−47 + 47"},
+          {"text": "−47 + 52"}
+        ],
+        "hints": [
+          "Which sum moves farther and farther from 0 on the negative side?",
+          "Which one is exactly 0? Which are just a little below or above it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tomas says 4 + (−7) = 11, because 4 and 7 make 11. What should he think about?",
+        "options": [{"text": "The answer needs a minus sign, so it is −11."}, {"text": "He should start at 7 instead of 4."}, {"text": "The second move goes back toward 0, so the distances don't add."}, {"text": "A sum can never be more than both numbers."}],
+        "answer": 2,
+        "hints": [
+          "Stand on 4. Which way does −7 send you?",
+          "Do you get farther from 0 right away, or closer to it first?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "One number is negative and one is positive. The positive one is farther from 0. What do you know about their sum?",
+        "options": [{"text": "It is always negative."}, {"text": "It is always positive."}, {"text": "It is always 0."}, {"text": "You can't tell without the numbers."}],
+        "answer": 1,
+        "hints": [
+          "Make up two numbers that fit, such as a small negative and a bigger positive. What happens?",
+          "Try a second pair. Is there any way to make it come out differently?"
+        ]
+      },
+      {"type": "done", "say": "You added positive and negative numbers by moving on the number line, and you predicted the sign before you worked it out.", "offscreen": "Look at a weather forecast together. Start at tonight's low and ask: what number do we add to reach tomorrow's high?"}
     ]
   }
 }

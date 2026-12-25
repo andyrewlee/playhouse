@@ -74,89 +74,96 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "First change subtraction to adding the opposite. Then you can move and group the numbers to find opposites and friendly totals.", "show": [{"text": "−8 + 13 + 8 = (−8 + 8) + 13 = 13"}]},
       {
         "type": "choose",
-        "say": "What is negative 8 plus 13 plus 8? Look for opposites first.",
-        "options": [{"text": "−3"}, {"text": "29"}, {"text": "13"}, {"text": "3"}],
+        "say": "Which grouping makes 2.7 − 5 + 0.3 easy and still gives the right value?",
+        "options": [{"text": "2.7 − (5 + 0.3)"}, {"text": "(5 − 2.7) + 0.3"}, {"text": "(2.7 + 0.3) + (−5)"}, {"text": "(2.7 − 0.3) − 5"}],
         "answer": 2,
         "hints": [
-          "Negative 8 and 8 are opposites. What do they add to?",
-          "Move the 8 next to the negative 8. Then 0 plus 13 is what?"
+          "Rewrite the problem with only plus signs. What sign does each number carry?",
+          "Which grouping keeps all three signs the same?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which grouping makes 2.7 minus 5 plus 0.3 easy and gives the right value?",
-        "options": [
-          {"text": "(2.7 + 0.3) + (−5)"},
-          {"text": "2.7 − (5 + 0.3)"},
-          {"text": "(2.7 − 0.3) + 5"}
-        ],
-        "answer": 0,
+        "say": "What is 38 − 49 + 62 − 41?",
+        "options": [{"text": "92"}, {"text": "10"}, {"text": "0"}, {"text": "−10"}],
+        "answer": 1,
         "hints": [
-          "Rewrite the problem as 2.7 + (−5) + 0.3 first. Which numbers stay positive and which stays negative?",
-          "2.7 and 0.3 are both added, and 5 is subtracted. Which grouping keeps every sign the same?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "What is 25 minus 37 plus 75 minus 63?",
-        "options": [{"text": "−100"}, {"text": "200"}, {"text": "50"}, {"text": "0"}],
-        "answer": 3,
-        "hints": [
-          "Rewrite it as 25 + (−37) + 75 + (−63). Group the positives and group the negatives.",
-          "25 + 75 is 100. What is −37 + (−63)?"
+          "Which two numbers make a friendly total? Which two others do?",
+          "Are both of the subtracted numbers negative when you group them?"
         ]
       },
       {
         "type": "sort",
-        "say": "Sort the expressions. Which ones have the same value as negative 12 plus 7?",
-        "bins": [{"text": "Same value as −12 + 7"}, {"text": "Different value"}],
+        "say": "Which ones have the same value as 10 − 4 − 3?",
+        "bins": [{"text": "Same value"}, {"text": "Different value"}],
         "items": [
-          {"text": "7 + (−12)", "bin": 0},
-          {"text": "7 − 12", "bin": 0},
-          {"text": "−(12 − 7)", "bin": 0},
-          {"text": "12 − 7", "bin": 1},
-          {"text": "−12 − 7", "bin": 1},
-          {"text": "−7 + 12", "bin": 1}
+          {"text": "10 + (−4) + (−3)", "bin": 0},
+          {"text": "−3 + 10 − 4", "bin": 0},
+          {"text": "10 − (4 − 3)", "bin": 1},
+          {"text": "10 − (4 + 3)", "bin": 0},
+          {"text": "4 − 10 − 3", "bin": 1},
+          {"text": "3 − 4 − 10", "bin": 1}
         ],
         "hints": [
-          "−12 + 7 is negative 5. Work out each card and compare it to negative 5.",
-          "Switching the order of an addition keeps the value. Switching the order of a subtraction does not."
+          "What is 10 − 4 − 3? Work out each card and compare.",
+          "In the ones with brackets, what happens to the 3?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each step of −3/4 + 5 − 1/4 with the reason it is allowed.",
+        "items": [
+          {"text": "−3/4 + 5 + (−1/4)"},
+          {"text": "−3/4 + (−1/4) + 5"},
+          {"text": "(−3/4 + (−1/4)) + 5"}
+        ],
+        "spots": [{"text": "Associative: the grouping can change"}, {"text": "Subtracting is adding the opposite"}, {"text": "Commutative: the order can change"}],
+        "answer": [1, 2, 0],
+        "hints": [
+          "In which step does a minus sign turn into something else?",
+          "In which step do numbers trade places? In which one do only the brackets change?"
         ]
       },
       {
         "type": "choose",
-        "say": "Ana says 6 minus 9 is the same as 9 minus 6, because you can switch the numbers when you add. Is Ana right?",
-        "options": [
-          {"text": "Yes. Subtraction can be done in any order"},
-          {"text": "No. 6 − 9 = −3 and 9 − 6 = 3. You can switch only after rewriting it as 6 + (−9)"},
-          {"text": "Yes. Both are equal to 3"}
-        ],
-        "answer": 1,
+        "say": "One afternoon the temperature changes by +4.75, −8, +0.25 and −2 degrees. What is the total change?",
+        "options": [{"text": "5 degrees"}, {"text": "15 degrees"}, {"text": "−11 degrees"}, {"text": "−5 degrees"}],
+        "answer": 3,
         "hints": [
-          "Work out 6 − 9 and 9 − 6 on the number line. Do they land in the same place?",
-          "The commutative property is about adding. What do you need to do to a subtraction before you can switch the order?"
+          "Which two changes add to a whole number?",
+          "How much does it go up in all? How much does it go down in all?"
         ]
       },
       {
         "type": "choose",
-        "say": "What is negative 3/4 plus 5 minus 1/4?",
-        "options": [{"text": "6"}, {"text": "−4"}, {"text": "4"}, {"text": "5 1/2"}],
+        "say": "Bilal writes 7 − 15 + 3 = 7 − 18 = −11. What went wrong?",
+        "options": [{"text": "He should have done 15 − 7 first, because 15 is bigger."}, {"text": "Nothing. −11 is right."}, {"text": "He took the 3 away when it should be added."}, {"text": "He should have written 7 + 15 − 3."}],
         "answer": 2,
         "hints": [
-          "Rewrite it as −3/4 + 5 + (−1/4). Which two numbers make a whole number together?",
-          "−3/4 + (−1/4) is negative 1. What is negative 1 plus 5?"
+          "Rewrite it with only plus signs. What sign does the 3 carry?",
+          "What do you get if you just work from left to right?"
         ]
       },
       {
-        "type": "done",
-        "say": "You reordered and grouped numbers to find opposites and friendly totals, and you explained why that is allowed.",
-        "offscreen": "Next time you add up a list of prices with a discount or a refund, look for numbers that make a whole dollar or cancel out before you add."
-      }
+        "type": "order",
+        "say": "Put these in order from least to greatest. Regroup to make each one quick.",
+        "items": [
+          {"text": "−2/3 − 7 − 1/3"},
+          {"text": "3.6 − 7 + 1.4 − 3"},
+          {"text": "−19 + 6 + 19"},
+          {"text": "−13 + 28 + 13"}
+        ],
+        "hints": [
+          "Look for opposites, and for parts that make a whole.",
+          "Which ones end up below 0? Which of those is farther down?"
+        ]
+      },
+      {"type": "done", "say": "You reordered and grouped numbers to find opposites and friendly totals, and you explained why that is allowed.", "offscreen": "Next time you add up a list of prices with a discount or a refund, look for numbers that make a whole dollar or cancel out before you add."}
     ]
   }
 }

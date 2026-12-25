@@ -72,71 +72,91 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "The distance between two numbers is the absolute value of their difference. The distance between negative 4 and 7 is 11.", "show": [{"text": "|−4 − 7| = |−11| = 11"}]},
       {
         "type": "choose",
-        "say": "What is the distance between negative 9 and negative 2 on the number line?",
-        "options": [{"text": "7"}, {"text": "11"}, {"text": "−7"}],
-        "answer": 0,
+        "say": "What is the distance between −9 and −2.5?",
+        "options": [{"text": "11.5"}, {"text": "−6.5"}, {"text": "6.5"}, {"text": "7.5"}],
+        "answer": 2,
         "hints": [
-          "Subtract them: −2 − (−9) is −2 + 9. A distance is never negative.",
-          "Count the steps from negative 9 to negative 2 on the number line."
+          "Are both numbers on the same side of 0? Does the gap reach across 0?",
+          "Can a distance be negative? Can the gap be bigger than 9 here?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which expression gives the distance between 5 and negative 3?",
-        "options": [{"text": "|5 + (−3)|"}, {"text": "5 − 3"}, {"text": "|5 − (−3)|"}],
-        "answer": 2,
+        "say": "Two numbers are 5 apart. One of them is −1.5. What could the other one be?",
+        "options": [{"text": "3.5 or −6.5"}, {"text": "Only 3.5"}, {"text": "6.5 or −3.5"}, {"text": "3.5 or −3.5"}],
+        "answer": 0,
         "hints": [
-          "Distance is the absolute value of a difference. Which one subtracts the two numbers?",
-          "The two numbers are 5 and negative 3. Subtract one from the other, then take the absolute value."
+          "How many directions can you walk from −1.5?",
+          "Take 5 steps each way. Where do you land each time?"
         ]
       },
       {
         "type": "sort",
-        "say": "Sort the pairs of numbers by the distance between them.",
-        "bins": [{"text": "Distance 6"}, {"text": "Distance 4"}],
+        "say": "How far apart are the numbers in each pair?",
+        "bins": [{"text": "Less than 5"}, {"text": "Exactly 5"}, {"text": "More than 5"}],
         "items": [
-          {"text": "−2 and 4", "bin": 0},
-          {"text": "−10 and −4", "bin": 0},
-          {"text": "−2.5 and 3.5", "bin": 0},
-          {"text": "−3 and 1", "bin": 1},
-          {"text": "−7 and −3", "bin": 1},
-          {"text": "1.5 and −2.5", "bin": 1}
+          {"text": "−2 and 3", "bin": 1},
+          {"text": "−8 and −3.5", "bin": 0},
+          {"text": "−12 and −7", "bin": 1},
+          {"text": "−2.75 and 2.5", "bin": 2},
+          {"text": "1/2 and −4", "bin": 0},
+          {"text": "−1 and −7", "bin": 2}
         ],
         "hints": [
-          "For each pair, subtract and take the absolute value. For −2 and 4, try |4 − (−2)|.",
-          "When one number is negative and one is positive, add their distances from 0. When both are negative, take the smaller distance from the larger."
+          "Do the two numbers sit on the same side of 0 or on opposite sides?",
+          "On opposite sides, what do you do with their distances from 0? On the same side?"
         ]
       },
       {
         "type": "choose",
-        "say": "In 1943, the temperature in Spearfish, South Dakota, went from negative 4 degrees Fahrenheit to 45 degrees Fahrenheit in two minutes. How many degrees did it rise?",
-        "options": [{"text": "41 degrees"}, {"text": "49 degrees"}, {"text": "−49 degrees"}],
+        "say": "Which expression gives the distance between −6 and 4?",
+        "options": [{"text": "|−6 + 4|"}, {"text": "|6 − 4|"}, {"text": "−6 − 4"}, {"text": "|−6 − 4|"}],
+        "answer": 3,
+        "hints": [
+          "Count the steps from −6 to 4. Which expression gives that number?",
+          "Distance is the absolute value of a difference. Which ones really subtract one number from the other?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A freezer is at −18 °C and the kitchen is at 21 °C. Ben says the kitchen is 3 degrees warmer. What did he do?",
+        "options": [{"text": "He forgot that the freezer is colder."}, {"text": "He subtracted 18, but the gap goes from −18 up to 0 and then on to 21."}, {"text": "He should have multiplied the two numbers."}, {"text": "Nothing. 21 − 18 is 3, so he is right."}],
         "answer": 1,
         "hints": [
-          "Find |45 − (−4)|. What is 45 + 4?",
-          "It rose 4 degrees to reach 0, then 45 more."
+          "How many degrees is it from −18 up to 0?",
+          "How many more from 0 up to 21? Is the total anywhere near Ben's answer?"
         ]
       },
       {
         "type": "choose",
-        "say": "Badwater Basin is at negative 282 feet. The top of Mount Whitney is at 14,505 feet. How much higher is the top of Mount Whitney?",
-        "options": [{"text": "14,223 feet"}, {"text": "−14,787 feet"}, {"text": "14,787 feet"}],
-        "answer": 2,
+        "say": "Someone works out x − y and gets −8.5. What does that tell you?",
+        "options": [{"text": "x is 8.5 less than y."}, {"text": "x is 8.5 more than y."}, {"text": "x must be a negative number."}, {"text": "x and y are −8.5 apart."}],
+        "answer": 0,
         "hints": [
-          "Find |14,505 − (−282)|. Subtracting a negative is adding.",
-          "Climb 282 feet to reach sea level, then 14,505 feet more."
+          "Try 1.5 − 10. Which number is bigger?",
+          "Which part of −8.5 tells how far apart they are? What does the sign tell you?"
         ]
       },
       {
-        "type": "done",
-        "say": "You found distances between numbers as the absolute value of a difference, from a number line to a record-breaking temperature.",
-        "offscreen": "Check today's low and high temperatures and find how many degrees apart they are."
-      }
+        "type": "order",
+        "say": "Put the pairs in order from closest together to farthest apart.",
+        "items": [
+          {"text": "−15 and −12"},
+          {"text": "−2 and 2.5"},
+          {"text": "−9 and −2"},
+          {"text": "3 and −5"}
+        ],
+        "hints": [
+          "Big numbers aren't always far apart. How far is it from one to the other?",
+          "Which pairs have 0 in between them?"
+        ]
+      },
+      {"type": "done", "say": "You found distances between numbers as the absolute value of a difference, and saw what the sign of a difference tells you.", "offscreen": "Check today's low and high temperatures and find how many degrees apart they are."}
     ]
   }
 }

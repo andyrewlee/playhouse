@@ -75,85 +75,77 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 8,
     "screens": [
       {"type": "show", "say": "Opposite quantities combine to make 0. A hydrogen atom has a proton with a charge of positive 1 and an electron with a charge of negative 1. Together they make 0.", "show": [{"text": "+1 + (−1) = 0"}]},
       {
         "type": "choose",
-        "say": "A helium atom has 2 protons, each with a charge of positive 1, and 2 electrons, each with a charge of negative 1. What is the atom's total charge?",
-        "options": [{"text": "4"}, {"text": "0"}, {"text": "−2"}],
-        "answer": 1,
+        "say": "An atom has 8 protons, each worth +1, and 10 electrons, each worth −1. What is its total charge?",
+        "options": [{"text": "18"}, {"text": "2"}, {"text": "−2"}, {"text": "0"}],
+        "answer": 2,
         "hints": [
-          "Pair each proton with one electron. What is each pair worth?",
-          "Two pairs, and each pair is +1 + (−1). What do two zeros make?"
+          "How many zero pairs can you make? What is each pair worth?",
+          "What kind of particle is left over, and how many?"
         ]
       },
       {
         "type": "choose",
-        "say": "Maya earns 15 dollars on Saturday and spends some of it on Sunday. Her net change for the weekend is 0 dollars. How much did she spend?",
-        "options": [{"text": "15 dollars"}, {"text": "0 dollars"}, {"text": "30 dollars"}],
-        "answer": 0,
+        "say": "A pile has 12 + tiles and some − tiles. The whole pile is worth −4. How many − tiles are there?",
+        "options": [{"text": "4"}, {"text": "16"}, {"text": "8"}, {"text": "12"}],
+        "answer": 1,
         "hints": [
-          "A net change of 0 means the money in and the money out cancel. What must cancel 15 dollars in?",
-          "The opposite of earning 15 dollars is spending how much?"
+          "How many − tiles would make the pile worth 0?",
+          "Now it has to go below 0. Do you need more − tiles or fewer?"
         ]
       },
       {
         "type": "sort",
-        "say": "Sort each story. Does it combine to make 0?",
-        "bins": [{"text": "Makes 0"}, {"text": "Does not make 0"}],
+        "say": "Where does each pair of changes leave you?",
+        "bins": [{"text": "Back at 0"}, {"text": "Above 0"}, {"text": "Below 0"}],
         "items": [
-          {"text": "Climb 12 m, then go down 12 m", "bin": 0},
-          {"text": "Earn 10 dollars, then spend 10 dollars", "bin": 0},
-          {"text": "+8 and −8", "bin": 0},
-          {"text": "Lose 6 points, then lose 6 more", "bin": 1},
-          {"text": "+5 and −4", "bin": 1},
-          {"text": "Warm up 3 degrees, then warm up 3 more", "bin": 1}
+          {"text": "Lose 9 yards, then gain 9 yards", "bin": 0},
+          {"text": "Warm up 5 degrees, then cool 8 degrees", "bin": 2},
+          {"text": "Owe $12, then get $15", "bin": 1},
+          {"text": "Lose 7 points, then lose 7 more", "bin": 2},
+          {"text": "Rise 0.4 m, then sink 0.4 m", "bin": 0},
+          {"text": "Climb 30 m, then go down 18 m", "bin": 1}
         ],
         "hints": [
-          "To make 0, the two amounts must be the same size. What else must be true?",
-          "Same size and opposite directions make 0. Do both parts go the same way, or opposite ways?"
+          "Do the two changes go the same way or opposite ways?",
+          "If they go opposite ways, which one is bigger? What is left over?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which situation combines to make 0?",
-        "options": [
-          {"text": "A diver goes down 20 feet, then down 20 more feet"},
-          {"text": "A diver goes up 20 feet, then up 20 more feet"},
-          {"text": "A diver goes down 20 feet, then up 20 feet"}
-        ],
+        "say": "You rub a balloon on your hair and 3 electrons move onto the balloon. Both started at 0. What is true now?",
+        "options": [{"text": "The balloon is −3 and the hair is still 0."}, {"text": "The balloon is +3 and the hair is −3."}, {"text": "Both are −3."}, {"text": "The balloon is −3 and the hair is +3."}],
+        "answer": 3,
+        "hints": [
+          "What did the hair lose? What does that leave without a partner?",
+          "Nothing was made or destroyed. What must the two charges add up to?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which three amounts together make 0?",
+        "options": [{"text": "9, −4 and 5"}, {"text": "−9, −4 and 5"}, {"text": "−9, 4 and 5"}, {"text": "9, 4 and −5"}],
         "answer": 2,
         "hints": [
-          "Which diver ends up back at the starting depth?",
-          "Down 20 is −20. Which move is its opposite?"
+          "Put the positive amounts together. Put the negative amounts together.",
+          "The two sides must be the same size. In which set are they?"
         ]
       },
       {
         "type": "choose",
-        "say": "You have 7 positive tiles and 4 negative tiles. After you remove all the zero pairs, what is left?",
-        "options": [{"text": "3 positive tiles"}, {"text": "3 negative tiles"}, {"text": "11 positive tiles"}],
+        "say": "Can a pile of 21 tiles, some + and some −, ever be worth 0?",
+        "options": [{"text": "No, because one tile would always be left without a partner."}, {"text": "Yes, if there are more − tiles than + tiles."}, {"text": "Yes, any pile can be made to cancel."}, {"text": "No, because 21 is too many tiles."}],
         "answer": 0,
         "hints": [
-          "Each zero pair uses one positive and one negative tile. How many pairs can you make?",
-          "4 pairs use up all the negative tiles. How many positive tiles are still there?"
+          "How many tiles does each zero pair use up?",
+          "Try a small pile first: can 3 tiles be worth 0? Can 5?"
         ]
       },
-      {
-        "type": "choose",
-        "say": "A football team loses 9 yards on one play. What happens on the next play if the total for the two plays is 0 yards?",
-        "options": [{"text": "A loss of 9 yards"}, {"text": "A gain of 9 yards"}, {"text": "A gain of 0 yards"}],
-        "answer": 1,
-        "hints": [
-          "A loss of 9 yards is −9. What adds to −9 to make 0?",
-          "The opposite of losing 9 yards is gaining how many?"
-        ]
-      },
-      {
-        "type": "done",
-        "say": "You found opposite quantities that cancel to make 0, from atoms to football plays.",
-        "offscreen": "Look for a zero pair today: money in and out, a walk there and back, or a score that goes up and down by the same amount."
-      }
+      {"type": "done", "say": "You found opposite quantities that cancel to make 0, and worked out what is left when they don't.", "offscreen": "Look for a zero pair today: money in and out, a walk there and back, or a score that goes up and down by the same amount."}
     ]
   }
 }
