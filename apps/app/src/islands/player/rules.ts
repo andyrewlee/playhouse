@@ -415,7 +415,7 @@ export function spokenLine(screen: Screen, page: number): string {
 const heardBack = (label: string) =>
 	/[.!?]["”']?$/.test(label)
 		? `You picked: ${label} `
-		: /[a-z]{2}\S* +\S*[a-z]{2}/i.test(label)
+		: /[a-z]{2}\S* +\S*[a-z]{2}/i.test(label) && !/^(an?|the|all) |\. /.test(label)
 			? `You picked: ${label}. `
 			: `That's ${label}. `
 
