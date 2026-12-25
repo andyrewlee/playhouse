@@ -12,7 +12,7 @@ Until now, every number your child has worked with has been 0 or more. Negative 
 
 About 10 minutes.
 
-- Open a weather app or site that lists several cities, or write this December morning list on paper: Fairbanks, Alaska −24 °C; Toronto −6 °C; Oslo −4 °C; London 7 °C; Sydney 26 °C.
+- Open a weather app or site that lists several cities, set to Celsius (this lesson uses Celsius because its 0 is where water freezes; in Fahrenheit that is 32), or write this December morning list on paper: Fairbanks, Alaska −24 °C; Toronto −6 °C; Oslo −4 °C; London 7 °C; Sydney 26 °C.
 - Have a strip of masking tape about 1 meter long, a ruler and a marker ready by a door frame. Your child will put it up in Step 2.
 - Write four sticky-note labels for 0: "water freezes", "sea level", "ground floor", "no money in or out".
 - Write six story cards on index cards: a cave 6 m below sea level; a lookout 9 m above sea level; a parking level 3 floors below the ground floor; a rooftop pool 7 floors up; spent 5 dollars at the book fair; got 10 dollars for raking leaves.

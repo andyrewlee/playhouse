@@ -30,7 +30,7 @@ About 10 minutes.
 
 ### Step 1. Catch: a confident mistake (4 min)
 
-**Do:** Look at your phone and say, cheerfully and with total confidence: "Good news! My balance went up. Last week it was −30 dollars, now it's −60. 60 is more than 30!"
+**Do:** Look at your phone and say, cheerfully and with total confidence (tell your child afterward that you made it up): "Good news! My balance went up. Last week it was −30 dollars, now it's −60. 60 is more than 30!"
 
 **Say:** "Did my money situation get better? Convince me either way."
 

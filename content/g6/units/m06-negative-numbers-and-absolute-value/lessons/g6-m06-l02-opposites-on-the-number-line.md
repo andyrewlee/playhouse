@@ -69,7 +69,7 @@ About 10 minutes.
 
 ### Step 5. Catch: Teddy's two claims (10 min)
 
-**Do:** Sit Teddy (any stuffed animal) at the table and write his two claims on paper: "The opposite of a number is always negative." and "−(−5) is −5, because two minus signs make it extra negative."
+**Do:** Teddy is a kid who is always sure. Write Teddy's two claims on paper: "The opposite of a number is always negative." and "−(−5) is −5, because two minus signs make it extra negative."
 
 **Say:** "Teddy sounds very sure. Is Teddy right? Find a number that proves each claim wrong, and show Teddy with the coin."
 

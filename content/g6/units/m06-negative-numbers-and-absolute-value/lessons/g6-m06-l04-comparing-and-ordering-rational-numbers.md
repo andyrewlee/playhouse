@@ -158,4 +158,4 @@ Your child picks five cities around the world where it is below freezing today (
 
 ## Connect to life
 
-When you check the weather before school, compare today's low with yesterday's: "−3 this morning, −6 yesterday. Which morning was colder?" If the family has a freezer and a fridge thermometer, compare the two settings and say which is greater. At the pool or on a hike with an elevation sign, ask your child to say which of two spots is higher as an inequality.
+When you check the weather in the morning, compare today's low with yesterday's: "−3 this morning, −6 yesterday. Which morning was colder?" If the family has a freezer and a fridge thermometer, compare the two settings and say which is greater. At the pool or on a hike with an elevation sign, ask your child to say which of two spots is higher as an inequality.

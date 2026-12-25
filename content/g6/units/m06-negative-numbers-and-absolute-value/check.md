@@ -49,7 +49,7 @@ Date: ____________
 | 8 | g6-m06-l01 | −15 and 15 | | |
 | 9 | g6-m06-l02 | 0; negative | | |
 | 10 | g6-m06-l03 | Three points and −7.5 | | |
-| 11 | g6-m06-l05 | 4.8 and −4.8; submarine | | |
+| 11 | g6-m06-l05 | 4.8 and −4.8; no; −320 meters | | |
 | 12 | g6-m06-l04 | −3, −1.6, −4/5, −1/5, 0.25 | | |
 | 13 | g6-m06-l04 | −25 > −60 | | |
 | 14 | g6-m06-l06 | Both statements | | |
