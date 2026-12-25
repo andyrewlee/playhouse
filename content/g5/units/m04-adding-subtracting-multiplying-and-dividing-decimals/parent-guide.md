@@ -1,6 +1,6 @@
 # Learn it yourself first
 
-Most adults were taught decimals as rules about the dot: line it up here, count places there, move it over in the next kind of problem. There's a calmer way. If you say the *name* of what you're counting, the dot mostly looks after itself.
+Many adults were taught decimals as rules about the dot: line it up here, count places there, move it over in the next kind of problem. There's a calmer way. If you say the *name* of what you're counting, the dot mostly looks after itself.
 
 ## The big idea in plain words
 

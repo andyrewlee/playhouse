@@ -1,12 +1,12 @@
 # Learn it yourself first
 
-You probably know how to multiply 58 by 34 on paper. Could you say why the second row starts with a zero? Many of us were never told. By the end of this page you'll know, and you'll have an easy way into division by two-digit numbers, which has made plenty of people put down the pencil.
+Perhaps you can multiply 58 by 34 on paper. Could you say why the second row starts with a zero? Many of us were never told. By the end of this page you'll know, and you'll have an easy way into division by two-digit numbers, which has made plenty of people put down the pencil.
 
 ## The big idea in plain words
 
 Big multiplications are several small ones added together. Imagine a floor that is 58 tiles long and 34 tiles wide. Rope off a strip 4 tiles wide. That leaves a piece 30 tiles wide. Count each piece, add them, and you have the whole floor.
 
-The written method most of us learned, called the **standard algorithm**, does just that. The first row is 58 × 4, the narrow strip. The second row is 58 × 30, the wide piece. Its zero is there because multiplying by 30 means multiplying by 3 *tens*, so there are no ones to write. The little carried digits are part of the pieces as well: 4 × 8 is 32, so you write the 2 and save the 3 tens to add to the tens place.
+The usual written method, called the **standard algorithm**, does just that. The first row is 58 × 4, the narrow strip. The second row is 58 × 30, the wide piece. Its zero is there because multiplying by 30 means multiplying by 3 *tens*, so there are no ones to write. The little carried digits are part of the pieces as well: 4 × 8 is 32, so you write the 2 and save the 3 tens to add to the tens place.
 
 Division runs this backward. Now you know how many tiles there are and one side of the floor, and you want the other side. 1,000 ÷ 32 asks, "How many 32s are in 1,000?"
 

@@ -2,7 +2,7 @@
 
 ## What this unit is about
 
-This is the third math unit of Grade 5. In Grade 4 your child multiplied with area models and partial products and divided by one-digit numbers. This unit takes both a big step further. By the end, your child multiplies multi-digit whole numbers fluently with the standard algorithm (the usual written method most adults learned) and divides numbers with up to four digits by two-digit numbers, explaining each division with equations and area models.
+This is the third math unit of Grade 5. In Grade 4 your child multiplied with area models and partial products and divided by one-digit numbers. This unit takes both a big step further. By the end, your child multiplies multi-digit whole numbers fluently with the standard algorithm (the usual written method) and divides numbers with up to four digits by two-digit numbers, explaining each division with equations and area models.
 
 The first three lessons are about multiplying. Your child sees that the standard algorithm is the partial products they already know, written in a shorter way: each carried digit is part of a partial product, and the 0 at the start of the second row is there because that row multiplies by tens. Then the numbers grow to four digits by two digits and three digits by three digits, and every product is paired with an estimate so a slip stands out. Fluent means correct and steady, not fast; there are no timed drills here.
 
