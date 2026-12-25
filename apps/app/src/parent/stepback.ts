@@ -2,7 +2,8 @@
  * Step back when stuck (after Math Academy).
  *
  * A lesson is "hard twice" when its last two sittings were both below the mastery bar: in each,
- * half or more of its scored screens were missed or finished only after the answer was shown
+ * half or more of its scored screens were missed or finished only after the answer was shown, or
+ * fewer than half were right on the first try, as when a child taps choices until one is right
  * (engine/mastery.ts `sittings`). Review game rows don't count, since one review item is not a
  * sitting of the lesson. Then the parent sees a suggestion, never a block: try the lesson it
  * builds on first, and come back to this one a few days later.
@@ -56,7 +57,8 @@ export function lessonSittings(attempts: Attempt[], id: string): Sitting[] {
 export function hardTwice(attempts: Attempt[], id: string): [Sitting, Sitting] | null {
 	const list = lessonSittings(attempts, id)
 	const [a, b] = list.slice(-2)
-	if (!a || !b || a.correct || b.correct) return null
+	const hard = (s: Sitting | undefined) => s !== undefined && !(s.correct && s.firstTry)
+	if (!a || !b || !hard(a) || !hard(b)) return null
 	return [a, b]
 }
 

@@ -114,6 +114,8 @@ export interface Sitting {
 	source: Source
 	recall: boolean
 	correct: boolean
+	/** At least half of its screens were right on the first try; guessing gets through with less. */
+	firstTry: boolean
 	hint: HintLevel
 }
 
@@ -165,6 +167,8 @@ export function sittings(attempts: Attempt[], skill?: string): Sitting[] {
 			source: first.source,
 			recall: rows.some((r) => r.prompt_type !== "recognize_choice"),
 			correct: correct * 2 > rows.length,
+			firstTry:
+				rows.filter((r) => countsAsCorrect(r) && r.hint_level === 0).length * 2 >= rows.length,
 			hint,
 		})
 	}

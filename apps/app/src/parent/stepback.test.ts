@@ -93,6 +93,18 @@ describe("step back when stuck", () => {
 		expect(hardTwice([...sitting("d", "2026-12-01", 1), ...review], "d")).toBeNull()
 	})
 
+	test("tapping until one is right is hard too; one slip or a single hint is not", () => {
+		const tries = (day: string, ...hints: (0 | 1 | 2)[]): Attempt[] =>
+			sitting("d", day, hints.length, hints.length).map((a, i) => ({
+				...a,
+				hint_level: hints[i]!,
+			}))
+		const guess = [...tries("2026-12-01", 0, 1, 2, 2), ...tries("2026-12-02", 1, 0, 1, 2)]
+		expect(hardTwice(guess, "d")).not.toBeNull()
+		const slip = [...tries("2026-12-01", 0, 1, 0, 0), ...tries("2026-12-02", 0, 0, 1, 1)]
+		expect(hardTwice(slip, "d")).toBeNull()
+	})
+
 	test("steps back to a prerequisite in the course, else the lesson before it in the unit", () => {
 		const hard = (id: string) => [...sitting(id, "2026-12-01", 0), ...sitting(id, "2026-12-02", 1)]
 		const c = stepBack(C, hard("c"), "2026-12-03", INDEX)!
