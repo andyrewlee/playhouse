@@ -139,6 +139,15 @@
         ]
       },
       {
+        "type": "model",
+        "say": "Three corners of a rectangle are (2, 3), (8, 3) and (8, 9). Plot the fourth corner.",
+        "model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 2, "y": 9}]},
+        "hints": [
+          "The missing corner is straight above (2, 3). Which number does it share with that point?",
+          "It is level with (8, 9). How high up is it?"
+        ]
+      },
+      {
         "type": "sort",
         "say": "Sort the points: on the x-axis or on the y-axis.",
         "bins": [{"text": "On the x-axis"}, {"text": "On the y-axis"}],

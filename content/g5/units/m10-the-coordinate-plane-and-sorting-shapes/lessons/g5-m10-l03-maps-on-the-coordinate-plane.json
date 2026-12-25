@@ -152,6 +152,15 @@
         ]
       },
       {
+        "type": "model",
+        "say": "The town square is at (0, 0). The bank is 3 blocks east and 5 blocks north of it. The museum is 2 blocks north of the bank. Plot the bank and the museum.",
+        "model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 3, "y": 5}, {"x": 3, "y": 7}]},
+        "hints": [
+          "East is along the x-axis and north is up. What are the bank's two numbers?",
+          "Going north changes only the second number. What is 2 more than 5?"
+        ]
+      },
+      {
         "type": "choose",
         "say": "On a garden plan, each unit is 1 meter. A row of beans starts at (1, 2) and ends at (1, 9). How long is the row?",
         "options": [{"text": "7 meters"}, {"text": "9 meters"}, {"text": "10 meters"}],

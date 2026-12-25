@@ -107,9 +107,9 @@
         "type": "choose",
         "say": "All rectangles have 4 right angles. A square is a rectangle. What must be true about every square?",
         "options": [
-          {"text": "It has exactly 2 right angles"},
+          {"text": "It has 2 long sides and 2 short sides"},
           {"text": "It has 4 right angles"},
-          {"text": "It has no right angles"}
+          {"text": "It might not have any right angles"}
         ],
         "answer": 1,
         "hints": [
@@ -136,7 +136,7 @@
         "say": "All rhombuses have 4 equal sides, and every rhombus is a parallelogram. Does every parallelogram have 4 equal sides?",
         "options": [
           {"text": "No. Rhombuses are parallelograms, but not every parallelogram is a rhombus"},
-          {"text": "Yes. Properties pass up from rhombuses to parallelograms"}
+          {"text": "Yes. Properties pass up from rhombuses to parallelograms"}, {"text": "No. A rhombus is not really a parallelogram"}
         ],
         "answer": 0,
         "hints": [
@@ -149,7 +149,7 @@
         "say": "Teddy says a rectangle has 4 right angles, so it can't be a parallelogram. Is Teddy right?",
         "options": [
           {"text": "No. A rectangle has 2 pairs of parallel sides, so it is a parallelogram"},
-          {"text": "Yes. Parallelograms never have right angles"}
+          {"text": "Yes. Parallelograms never have right angles"}, {"text": "Yes. A shape can only be in one family"}
         ],
         "answer": 0,
         "hints": [

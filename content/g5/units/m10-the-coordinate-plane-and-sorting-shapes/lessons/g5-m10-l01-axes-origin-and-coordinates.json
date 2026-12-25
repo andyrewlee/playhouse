@@ -137,6 +137,15 @@
         ]
       },
       {
+        "type": "model",
+        "say": "Plot (2, 7) and (7, 2).",
+        "model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 2, "y": 7}, {"x": 7, "y": 2}]},
+        "hints": [
+          "Start at the origin. Which number in (2, 7) tells you how far to go along the x-axis?",
+          "For (2, 7), go 2 along and 7 up. How will (7, 2) be different?"
+        ]
+      },
+      {
         "type": "choose",
         "say": "What makes the two axes of a coordinate plane?",
         "options": [

@@ -157,6 +157,15 @@
         ]
       },
       {
+        "type": "model",
+        "say": "Bus rides cost $2 each. Along the bottom is the number of rides. Up the side is the cost in dollars. Plot the points for 1, 2, 3 and 4 rides.",
+        "model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 1, "y": 2}, {"x": 2, "y": 4}, {"x": 3, "y": 6}, {"x": 4, "y": 8}]},
+        "hints": [
+          "How much does 1 ride cost? The number of rides goes first in the pair.",
+          "Each new ride adds 2 dollars. How much do 2 rides cost? How about 3 and 4?"
+        ]
+      },
+      {
         "type": "order",
         "say": "Put the steps for graphing a table of data in order.",
         "items": [
