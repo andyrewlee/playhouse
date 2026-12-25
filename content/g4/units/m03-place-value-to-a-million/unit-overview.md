@@ -30,7 +30,7 @@ Everything is household or paper. Keep these in the math box for the whole unit:
 - A place-value chart drawn on paper with six columns: Hundred thousands, Ten thousands, Thousands, Hundreds, Tens and Ones
 - Two sets of digit cards from 0 to 9 on index cards, and a comma card
 - Paper place-value disks: about 12 circles each labeled 1, 10, 100, 1,000, 10,000 and 100,000
-- Arrow cards cut from index cards, for every place from the ones to the hundred thousands
+- Arrow cards cut from index cards (lesson 3 lists the ones to make)
 - Index cards with >, = and <, and five place cards (ten, hundred, thousand, ten thousand, hundred thousand)
 - A long strip of paper for a number line, small sticky notes and a highlighter
 - A deck of playing cards, a die, paper and a pencil

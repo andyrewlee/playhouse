@@ -10,10 +10,10 @@ Prime numbers are the building blocks of every whole number: each composite numb
 
 ## Prep
 
-About 20 minutes. Your child can number the cards and draw the chart.
+About 10 minutes if your child numbers the cards.
 
 - Cut 30 small paper squares, all the same size.
-- Draw a hundred chart on paper (10 rows of 10, 1 to 100).
+- A fresh hundred chart (10 rows of 10, 1 to 100). There is one to print on the unit's page.
 - Colored pencils in 4 colors.
 - Index cards numbered 1 to 60, one number on each. Make 39 and 51 easy to find for Step 5.
 - Paper and a pencil.

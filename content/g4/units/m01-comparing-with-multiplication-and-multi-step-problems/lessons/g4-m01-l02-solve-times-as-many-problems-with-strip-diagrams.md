@@ -39,7 +39,7 @@ About 10 minutes.
 
 ### Step 2. Measure: trace and copy your shoe (8 min)
 
-**Do:** Your child stands on scrap paper while you trace around their shoe. They measure the tracing from heel to toe, to the nearest inch, cut it out and trace 8 more copies (9 in all). Lay the 9 copies heel to toe down the hallway.
+**Do:** Your child stands on scrap paper while you trace around their shoe. They measure the tracing from heel to toe, to the nearest inch, cut it out and trace 8 more copies (9 in all). Lay the 9 copies heel to toe down the hallway. Tired of tracing after three or four? Step the one cutout down the hallway 9 times instead, and mark each heel with tape.
 
 **Say:** "Your shoe is 8 inches. The giant's foot is 9 copies of it. How long is that? Does it fit?"
 

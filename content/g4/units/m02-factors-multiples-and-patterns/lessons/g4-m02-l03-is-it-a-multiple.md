@@ -12,7 +12,7 @@ Knowing fast that 72 is a multiple of 8 and 58 isn't one of 6 speeds up division
 
 About 5 minutes.
 
-- Three copies of a hundred chart, drawn on paper (10 rows of 10, numbers 1 to 100). One is for the game.
+- Three copies of a hundred chart (10 rows of 10, numbers 1 to 100). There is one to print on the unit's page, under "Materials for the unit". One copy is for the game.
 - Colored pencils in 3 colors.
 - 60 counters, such as dried beans or buttons, and 10 small cups or bowls.
 - On a sheet of paper, write four numbers in a square: 15, 24, 30, 42.
@@ -57,7 +57,7 @@ About 5 minutes.
 
 ### Step 4. Spot: the 2, 5 and 10 shortcuts (5 min)
 
-**Do:** On the second chart, your child colors multiples of 10 in one color, multiples of 5 in another and multiples of 2 in a third (some squares get two or three colors).
+**Do:** On the second chart, your child colors multiples of 10 in one color, multiples of 5 in another and multiples of 2 in a third (some squares get two or three colors). Three rows are enough. Then ask, "What will the rest of the chart look like?"
 
 **Say:** "What do the last digits do? Could you tell if 85 is a multiple of 5 without counting?"
 

@@ -27,7 +27,7 @@ Everything is household or paper. Keep these in the math box:
 
 - 36 small paper squares, all the same size, or square crackers
 - Grid paper
-- Two or three hundred charts drawn on paper (10 rows of 10, numbers 1 to 100)
+- Six hundred charts (10 rows of 10, numbers 1 to 100). [Print page 1 of this chart](/printables/k3/printables/pdf/k3-pr-hundred-chart.pdf) six times, or have your child draw them
 - Colored pencils or crayons
 - 40 counters, such as buttons or dried beans
 - 40 toothpicks, or paper strips of the same length

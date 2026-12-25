@@ -12,7 +12,7 @@ In Grade 3, 5 × 7 meant 5 groups of 7. Grade 4 adds a second meaning: one amoun
 
 About 5 minutes.
 
-- A cup of dried beans (35 for Day 1, more for the game).
+- A cup of dried beans: 7 for your child's row and 35 for your pile, counted out before you start. The game needs more.
 - Paper, a pencil and crayons.
 - Five index cards. Write one fact on each: 24 = 6 × 4, 18 = 3 × 6, 40 = 8 × 5, 36 = 4 × 9, 28 = 4 × 7.
 - A deck of playing cards with the face cards and tens taken out (aces count as 1), for Bean Claim Grid.

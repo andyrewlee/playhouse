@@ -10,9 +10,9 @@ Expanded form makes place value visible: it shows exactly what every digit is wo
 
 ## Prep
 
-About 20 minutes, once.
+About 15 minutes, once.
 
-- Make arrow cards from index cards cut into strips of six lengths, one length per place. Write 100,000 to 900,000 on the longest strips, then 10,000 to 90,000, 1,000 to 9,000, 100 to 900, 10 to 90, and 1 to 9 on the shortest. Line the digits up so the right ends match. Stacked with right ends even, the cards show one number; pulled apart, they show expanded form.
+- Make arrow cards from index cards cut into strips, longer for a bigger place. Day 1 needs only these: 300,000; 70,000; 40,000; 8,000; 5,000; 600; 300; 90; 70; 8; 2. Space the digits evenly and close to the right end. Stacked with right ends even, the cards show one number; pulled apart, they show expanded form. For any other number, your child makes the cards it needs.
 - Have the place-value chart, digit cards and the hundreds and thousands disks from lesson 2.
 - Find a stuffed animal to play Teddy.
 - On a sheet of paper, write Teddy's homework: 70,000 + 300 + 8 = 7,308.
