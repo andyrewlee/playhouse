@@ -149,7 +149,7 @@
       {
         "type": "sort",
         "say": "You are a sorting machine. Rule: if it is red, it goes in Red. If not, it goes in Not red.",
-        "bins": [{"text": "Red"}, {"text": "Not red"}],
+        "bins": [{"token": "circle-red", "text": "Red"}, {"text": "Not red"}],
         "items": [
           {"picture": "apple", "bin": 0},
           {"picture": "banana", "bin": 1},
@@ -166,7 +166,7 @@
       {
         "type": "sort",
         "say": "New rule: if it can fly, it goes in Can fly. If not, it goes in Can't fly.",
-        "bins": [{"text": "Can fly"}, {"text": "Can't fly"}],
+        "bins": [{"picture": "cloud", "text": "Can fly"}, {"picture": "foot", "text": "Can't fly"}],
         "items": [
           {"picture": "bird", "bin": 0},
           {"picture": "dog", "bin": 1},

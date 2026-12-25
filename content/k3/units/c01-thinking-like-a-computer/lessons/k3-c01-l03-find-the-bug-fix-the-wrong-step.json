@@ -90,7 +90,7 @@
     "screens": [
       {
         "type": "debug",
-        "say": "One step is silly. Tap the bug.",
+        "say": "These steps grow a plant. One step is wrong. A wrong step is called a bug. Tap the bug.",
         "steps": [
           {"picture": "seed", "name": "Plant a seed"},
           {"picture": "fire", "name": "Put it in a fire"},
@@ -102,7 +102,7 @@
       },
       {
         "type": "debug",
-        "say": "One step is silly. Tap the bug.",
+        "say": "These steps clean your teeth. One step is wrong. Tap the bug.",
         "steps": [
           {"picture": "toothbrush", "name": "Put paste on the brush"},
           {"picture": "teeth", "name": "Brush your teeth"},
@@ -117,7 +117,7 @@
       },
       {
         "type": "debug",
-        "say": "One step is silly. Tap the bug.",
+        "say": "These steps get you ready to sleep. One step is wrong. Tap the bug.",
         "steps": [
           {"picture": "bath", "name": "Take a bath"},
           {"picture": "drum", "name": "Play loud drums"},
@@ -179,9 +179,9 @@
       },
       {
         "type": "choose",
-        "say": "Is it a bug? Teddy's steps to go outside: put on socks, put on shoes, open the door. Is there a bug?",
+        "say": "Teddy's steps to go outside: put on socks, put on shoes, open the door. Are Teddy's steps right?",
         "options": [{"picture": "thumbs-up", "text": "Yes"}, {"picture": "no-sign", "text": "No"}],
-        "answer": 1,
+        "answer": 0,
         "hints": [
           "Say each step. Does each one make sense?",
           "Socks, then shoes, then the door. Is anything silly?"
@@ -189,9 +189,9 @@
       },
       {
         "type": "choose",
-        "say": "Teddy's steps for a sandwich: eat it, get the bread, spread the jam. Is there a bug?",
+        "say": "Teddy's steps for a sandwich: eat it, get the bread, spread the jam. Are Teddy's steps right?",
         "options": [{"picture": "thumbs-up", "text": "Yes"}, {"picture": "no-sign", "text": "No"}],
-        "answer": 0,
+        "answer": 1,
         "hints": ["Can you eat a sandwich before you make it?", "Which step is in the wrong place?"]
       },
       {

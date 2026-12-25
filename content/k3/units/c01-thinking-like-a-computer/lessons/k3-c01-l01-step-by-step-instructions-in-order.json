@@ -171,7 +171,7 @@
       },
       {
         "type": "program",
-        "say": "Robot steps! Tap the arrows to tell the bunny each step, then press Go.",
+        "say": "Robot steps! Help the bunny get to the carrot. Tap an arrow for each step, then press Go.",
         "grid": {"size": 3, "start": {"row": 1, "col": 0}, "goal": {"row": 1, "col": 2}},
         "hints": [
           "Which way is the carrot?",

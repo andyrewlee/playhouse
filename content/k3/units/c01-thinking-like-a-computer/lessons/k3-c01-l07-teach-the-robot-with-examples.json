@@ -101,7 +101,7 @@
       {
         "type": "sort",
         "say": "First you sort. Fruit here, toys there.",
-        "bins": [{"text": "Fruit"}, {"text": "Toys"}],
+        "bins": [{"picture": "pear", "text": "Fruit"}, {"picture": "block", "text": "Toys"}],
         "items": [
           {"picture": "apple", "bin": 0},
           {"picture": "car", "bin": 1},
@@ -118,16 +118,16 @@
       {
         "type": "teach-robot",
         "say": "Teach the robot with examples. Teach the robot: fruit or toys? Sort the examples. Then check the robot's guesses.",
-        "groups": [{"picture": "basket", "text": "Fruit"}, {"picture": "box", "text": "Toys"}],
+        "groups": [{"picture": "pear", "text": "Fruit"}, {"picture": "block", "text": "Toys"}],
         "examples": [
           {"picture": "apple", "group": 0, "looks": ["red", "round", "sweet"]},
-          {"picture": "car", "group": 1, "looks": ["blue", "wheels"]},
+          {"picture": "car", "group": 1, "looks": ["red", "wheels"]},
           {"picture": "banana", "group": 0, "looks": ["yellow", "long", "sweet"]},
           {"picture": "teddy", "group": 1, "looks": ["brown", "soft"]}
         ],
         "tests": [
           {"picture": "strawberry", "group": 0, "looks": ["red", "small", "sweet"]},
-          {"picture": "ball", "group": 1, "looks": ["red", "round", "bouncy"]},
+          {"picture": "ball", "group": 1, "looks": ["round", "bouncy"]},
           {"picture": "cherry", "group": 0, "looks": ["red", "round", "small", "sweet"]}
         ],
         "hints": [
@@ -162,10 +162,10 @@
       },
       {
         "type": "choose",
-        "say": "Think about the robot. The robot put the red ball with the fruit. Was the robot right?",
+        "say": "Think about the robot. The robot put the ball with the fruit. Was the robot right?",
         "options": [{"picture": "thumbs-up", "text": "Yes"}, {"picture": "no-sign", "text": "No"}],
         "answer": 1,
-        "hints": ["Can you eat a ball?", "The robot only looked at red and round. Was that enough?"]
+        "hints": ["Can you eat a ball?", "The robot only saw that it was round, like an apple. Was that enough?"]
       },
       {
         "type": "choose",
@@ -182,7 +182,7 @@
         "say": "The robot made a mistake. What helps it?",
         "options": [
           {"picture": "ball", "text": "Show it one more example"},
-          {"picture": "no-sign", "text": "Shout at it"},
+          {"picture": "angry", "text": "Shout at it"},
           {"picture": "sleep", "text": "Go to sleep"}
         ],
         "answer": 0,

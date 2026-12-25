@@ -67,7 +67,7 @@ Five minutes. Print the picture graph mat. The squares on the mat are small. Whe
 
 ## Day 2: Practice
 
-On day 2, play Snack Data (below). Then do the worksheet. The app's graph screens show votes as columns of squares; ask your child to touch and count each square, just as they did on the mat.
+On day 2, play Snack Data (below). Then do the worksheet. In the app, each picture is one vote; ask your child to touch and count each one, just as they did on the mat.
 
 ### Worksheet: Our Picture Graph
 

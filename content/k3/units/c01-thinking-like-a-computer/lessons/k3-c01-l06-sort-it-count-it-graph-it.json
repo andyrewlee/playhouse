@@ -98,7 +98,7 @@
       {
         "type": "sort",
         "say": "Sort the data. Animals here, food there.",
-        "bins": [{"text": "Animals"}, {"text": "Food"}],
+        "bins": [{"picture": "pig", "text": "Animals"}, {"picture": "plate", "text": "Food"}],
         "items": [
           {"picture": "dog", "bin": 0},
           {"picture": "apple", "bin": 1},
@@ -115,7 +115,7 @@
       },
       {
         "type": "count",
-        "say": "Count each group on the graph. How many children voted for dogs?",
+        "say": "Each dog is one vote. How many children voted for dogs?",
         "picture": "dog",
         "count": 5,
         "options": [4, 5, 6],
@@ -125,7 +125,7 @@
       },
       {
         "type": "count",
-        "say": "How many voted for cats?",
+        "say": "Now each cat is one vote. How many voted for cats?",
         "picture": "cat",
         "count": 3,
         "options": [2, 3, 4],
@@ -135,7 +135,7 @@
       },
       {
         "type": "count",
-        "say": "How many voted for fish?",
+        "say": "Now each fish is one vote. How many voted for fish?",
         "picture": "fish",
         "count": 7,
         "options": [6, 7, 8],
@@ -159,17 +159,17 @@
       },
       {
         "type": "choose",
-        "say": "Read the graph. 5 votes for dogs, 3 for cats, 7 for fish. Which pet has the most votes?",
-        "options": [{"picture": "dog"}, {"picture": "cat"}, {"picture": "fish"}],
+        "say": "Here are all the votes. Each picture is one vote. Which pet has the most votes?",
+        "options": [{"picture": "dog", "dots": 5}, {"picture": "cat", "dots": 3}, {"picture": "fish", "dots": 7}],
         "answer": 2,
-        "hints": ["Which number is biggest: 5, 3 or 7?", "Which column would be the tallest?"]
+        "hints": ["Count the votes for each pet.", "Which number is biggest: 5, 3 or 7?"]
       },
       {
         "type": "choose",
         "say": "Which pet has the fewest votes?",
-        "options": [{"picture": "dog"}, {"picture": "cat"}, {"picture": "fish"}],
+        "options": [{"picture": "dog", "dots": 5}, {"picture": "cat", "dots": 3}, {"picture": "fish", "dots": 7}],
         "answer": 1,
-        "hints": ["Which number is smallest: 5, 3 or 7?"]
+        "hints": ["Fewest means the smallest number. Count the votes for each pet.", "Which number is smallest: 5, 3 or 7?"]
       },
       {
         "type": "done",

@@ -159,9 +159,9 @@
         "type": "choose",
         "say": "You are not sure if something a computer said is true. What can you do?",
         "options": [
-          {"picture": "kid", "text": "Ask a grown-up"},
+          {"picture": "grandma", "text": "Ask a grown-up"},
           {"picture": "sleep", "text": "Go to sleep"},
-          {"picture": "no-sign", "text": "Nothing"}
+          {"picture": "no-sign", "text": "Do nothing"}
         ],
         "answer": 0,
         "hints": ["Who can help us find out if it's true?"]
@@ -183,7 +183,7 @@
       {
         "type": "sort",
         "say": "Alive or not alive? A computer is a machine.",
-        "bins": [{"text": "Alive"}, {"text": "Not alive"}],
+        "bins": [{"picture": "flower", "text": "Alive"}, {"picture": "rock", "text": "Not alive"}],
         "items": [
           {"picture": "dog", "bin": 0},
           {"picture": "robot", "bin": 1},
