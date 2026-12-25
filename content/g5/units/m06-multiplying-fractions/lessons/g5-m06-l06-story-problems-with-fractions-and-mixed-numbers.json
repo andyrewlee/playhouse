@@ -26,7 +26,7 @@
     {"word": "estimate", "meaning": "A close guess, made before solving, that tells you about how big the answer should be."},
     {"word": "equation", "meaning": "A number sentence with = that says two amounts are the same, such as 3/2 × 2/3 = 1."}
   ],
-  "prerequisites": ["g5-m06-l05", "g5-m06-l04"],
+  "prerequisites": ["g5-m06-l05", "g5-m06-l04", "g4-m09-l06"],
   "checks": [
     {
       "id": "g5-m06-l06-c1",

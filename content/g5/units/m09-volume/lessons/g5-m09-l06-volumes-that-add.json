@@ -24,7 +24,7 @@
     {"word": "non-overlapping", "meaning": "Touching without sharing any space, so no part is counted twice."},
     {"word": "right rectangular prism", "meaning": "A box shape with six rectangle faces and square corners."}
   ],
-  "prerequisites": ["g5-m09-l05"],
+  "prerequisites": ["g5-m09-l05", "g3-m09-l06"],
   "checks": [
     {
       "id": "g5-m09-l06-c1",

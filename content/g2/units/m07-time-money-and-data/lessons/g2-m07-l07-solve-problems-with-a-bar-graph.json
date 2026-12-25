@@ -27,7 +27,7 @@
     {"word": "compare", "meaning": "Find how many more or how many fewer one group has than another."},
     {"word": "difference", "meaning": "How much bigger one number is than another."}
   ],
-  "prerequisites": ["g2-m07-l06", "g2-m01-l05"],
+  "prerequisites": ["g2-m07-l06", "g2-m01-l05", "g1-m05-l07"],
   "checks": [
     {
       "id": "g2-m07-l07-c1",

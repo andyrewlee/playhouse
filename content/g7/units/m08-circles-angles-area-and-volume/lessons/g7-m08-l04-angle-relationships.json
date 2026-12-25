@@ -25,7 +25,7 @@
     {"word": "vertical angles", "meaning": "The two angles across from each other where two straight lines cross. They are always equal."},
     {"word": "straight angle", "meaning": "A 180-degree angle. Its two sides make one line."}
   ],
-  "prerequisites": ["g7-m08-l03"],
+  "prerequisites": ["g7-m08-l03", "g4-m12-l06"],
   "checks": [
     {
       "id": "g7-m08-l04-c1",

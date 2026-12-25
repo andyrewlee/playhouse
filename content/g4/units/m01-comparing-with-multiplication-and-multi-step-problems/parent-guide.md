@@ -10,7 +10,7 @@ You can compare by **adding**. Ben has 6 stickers, and Ada has 3 *more than* Ben
 
 Or you can compare by **multiplying**. Ben has 6 stickers, and Ada has 3 *times as many as* Ben. Now Ada has 3 full copies of Ben's pile: 6, 6 and 6, which makes 18.
 
-A drawing settles it. In a **strip diagram**, Ben is one box with a 6 in it. In the first story, Ada's strip is Ben's box plus a little piece. In the second, Ada's strip is three whole boxes, each the size of Ben's.
+A drawing settles it. A **strip diagram** is the bar model from Grades 2 and 3, with one bar for each person. Ben is one box with a 6 in it. In the first story, Ada's strip is Ben's box plus a little piece. In the second, Ada's strip is three whole boxes, each the size of Ben's.
 
 The same drawing tells you what to do. If you know the small amount, multiply to get the big one. If you know the big amount, divide to get the small one. If you know both, divide to find how many times as many.
 
@@ -52,7 +52,7 @@ Think out loud: "It says *times*, so I might want to multiply. Wait. Who is bigg
 ## What children get wrong, and why
 
 - **Multiplying as soon as they see "times as many".** The word *times* has always meant multiply. Ask, "Is the one we're looking for bigger or smaller?" before they write anything.
-- **Answering a story with "6 R2".** That was a full answer on last year's worksheet. Ask, "So how many cars should I order?"
+- **Answering a story with "6 R2".** It is the full answer when the page only asks for 20 ÷ 3. Ask, "So how many cars should I order?"
 - **Doing the numbers in the order they appear.** We read left to right, so it seems fair. Have them act the story out with play money, and see what really happens first.
 
 ## Try it yourself

@@ -52,7 +52,7 @@ About 10 minutes.
 
 **Your child:** "15 coins. 14 has the tallest stack." A common slip is to put the first catch above 1, the second above 2, and so on, as if the line counted drops. Ask "This catch was 14 centimeters. Where is 14 on the line?"
 
-**Do:** Your child copies the coins onto paper as a dot plot: one dot for each coin, all the same size, stacked evenly.
+**Do:** Your child copies the coins onto paper as a dot plot: one dot for each coin, all the same size, stacked evenly. It is the line plot they made in Grades 2 to 5, with dots in place of Xs.
 
 **Say:** "This picture is the distribution: which values happened and how often."
 

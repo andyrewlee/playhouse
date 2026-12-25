@@ -24,7 +24,7 @@
     {"word": "miss", "meaning": "How far a dot is above or below the line, measured straight up or down: the actual value minus the line's value. Statisticians call it a residual."},
     {"word": "fit", "meaning": "How well a line matches the data. It is good when the misses are small, above and below the line all along it."}
   ],
-  "prerequisites": ["g8-m12-l02"],
+  "prerequisites": ["g8-m12-l02", "g8-m07-l02"],
   "checks": [
     {
       "id": "g8-m12-l03-c1",

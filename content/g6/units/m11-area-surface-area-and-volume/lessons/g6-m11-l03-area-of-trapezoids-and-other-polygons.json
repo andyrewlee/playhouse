@@ -28,7 +28,7 @@
     {"word": "compose", "meaning": "Put shapes together to make a bigger shape."},
     {"word": "composite shape", "meaning": "A shape made of several simpler shapes, such as an L-shaped room."}
   ],
-  "prerequisites": ["g6-m11-l02"],
+  "prerequisites": ["g6-m11-l02", "g3-m09-l06"],
   "checks": [
     {
       "id": "g6-m11-l03-c1",

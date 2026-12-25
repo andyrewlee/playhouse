@@ -24,7 +24,7 @@
     {"word": "perfect cube", "meaning": "A number that is a whole number used as a factor three times, such as 1, 8, 27, 64, 125 and 1,000."},
     {"word": "irrational number", "meaning": "A number that can't be written as a fraction of two integers. Its decimal goes on forever without repeating, like √2 = 1.41421356..."}
   ],
-  "prerequisites": ["g8-m02-l01"],
+  "prerequisites": ["g8-m02-l01", "g8-m01-l04"],
   "checks": [
     {
       "id": "g8-m02-l03-c1",

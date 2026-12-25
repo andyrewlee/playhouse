@@ -6,7 +6,7 @@ Your child will unfold a real box into a flat net, draw nets made of rectangles 
 
 ## Why it matters
 
-Surface area is where the first part of this unit pays off: every face of a prism or pyramid is a rectangle or a triangle, and your child now knows how to find the area of both. A net turns a 3D problem into a flat one you can already solve. Surface area comes back in grades 7 and 8 with more solids, and in science when your child learns why small animals lose heat faster than big ones.
+Surface area is where the first part of this unit pays off: every face of a prism or pyramid is a rectangle or a triangle, and your child now knows how to find the area of both. A net turns a 3D problem into a flat one you can already solve. Surface area comes back in grade 7 with more solids, and in science when your child learns why small animals lose heat faster than big ones.
 
 ## Prep
 

@@ -26,7 +26,7 @@
     {"word": "scale factor", "meaning": "The number every length is multiplied by to make a bigger or smaller copy of a shape."},
     {"word": "inverse operation", "meaning": "An operation that undoes another, such as dividing to undo multiplying."}
   ],
-  "prerequisites": ["g8-m11-l03", "g8-m11-l01"],
+  "prerequisites": ["g8-m11-l03", "g8-m11-l01", "g8-m02-l03"],
   "checks": [
     {
       "id": "g8-m11-l04-c1",

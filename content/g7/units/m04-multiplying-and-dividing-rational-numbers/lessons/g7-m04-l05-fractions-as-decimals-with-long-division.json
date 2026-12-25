@@ -27,7 +27,7 @@
     {"word": "bar notation", "meaning": "A short way to write a repeating decimal: a bar over the digits that repeat. 0.666... is written 0.6 with a bar over the 6."},
     {"word": "long division", "meaning": "A way to divide step by step, one digit at a time, bringing down a 0 after the decimal point when needed."}
   ],
-  "prerequisites": ["g7-m04-l03"],
+  "prerequisites": ["g7-m04-l03", "g6-m04-l05"],
   "checks": [
     {
       "id": "g7-m04-l05-c1",

@@ -23,7 +23,7 @@
     {"word": "less than (<)", "meaning": "The sign that shows the first number is smaller, as in 3/8 < 4/6."},
     {"word": "compare", "meaning": "Decide which amount is bigger, or whether they are equal, and say how you know."}
   ],
-  "prerequisites": ["g4-m07-l02"],
+  "prerequisites": ["g4-m07-l02", "g3-m06-l06"],
   "checks": [
     {
       "id": "g4-m07-l03-c1",

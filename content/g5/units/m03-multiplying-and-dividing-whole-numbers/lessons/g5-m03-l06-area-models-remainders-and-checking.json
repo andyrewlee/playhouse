@@ -26,7 +26,7 @@
     {"word": "array", "meaning": "Things set out in equal rows, like chairs in rows of 24."},
     {"word": "remainder", "meaning": "What is left over when a number can't be shared into equal groups exactly. It is always less than the divisor."}
   ],
-  "prerequisites": ["g5-m03-l05"],
+  "prerequisites": ["g5-m03-l05", "g4-m06-l04"],
   "checks": [
     {
       "id": "g5-m03-l06-c1",

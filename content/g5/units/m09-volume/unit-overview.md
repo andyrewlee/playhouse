@@ -2,7 +2,7 @@
 
 ## What this unit is about
 
-This is the ninth math unit of Grade 5. In unit 8 your child converted measurements and made line plots; in Grade 4 they found the area of rectangles by covering them with unit squares and with the formula length × width. Now they add a third direction, height, and measure how much space a solid takes up: its volume.
+This is the ninth math unit of Grade 5. In unit 8 your child converted measurements and made line plots; in Grades 3 and 4 they found the area of rectangles, first by covering them with unit squares and then with the formula length × width. Now they add a third direction, height, and measure how much space a solid takes up: its volume.
 
 The unit starts with the tool. A unit cube is a cube whose edges are all 1 unit long, and its volume is 1 cubic unit. Your child folds a paper cubic inch, learns to tell a unit cube from a block that only looks solid, and sorts measurements into lengths, areas and volumes. Then they use the tool the way a ruler's inches are used: a solid packed with unit cubes, with no gaps and no overlaps, has a volume equal to the number of cubes. Counting by layers becomes a habit, and your child sees that very different shapes can have the same volume.
 

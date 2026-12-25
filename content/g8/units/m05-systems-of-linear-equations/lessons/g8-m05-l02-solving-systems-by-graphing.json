@@ -27,7 +27,7 @@
     {"word": "x-intercept", "meaning": "The point where a line crosses the x-axis, where y is 0."},
     {"word": "estimate", "meaning": "A close value that is not exact, such as reading a crossing as about (1.3, 2.3) when it falls between grid lines."}
   ],
-  "prerequisites": ["g8-m05-l01"],
+  "prerequisites": ["g8-m05-l01", "g8-m03-l05"],
   "checks": [
     {
       "id": "g8-m05-l02-c1",

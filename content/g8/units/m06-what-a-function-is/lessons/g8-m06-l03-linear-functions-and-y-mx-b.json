@@ -26,7 +26,7 @@
     {"word": "initial value", "meaning": "The output when the input is 0. In y = mx + b it is b, where the line crosses the y-axis."},
     {"word": "y-intercept", "meaning": "The point where a graph crosses the y-axis, (0, b)."}
   ],
-  "prerequisites": ["g8-m06-l02"],
+  "prerequisites": ["g8-m06-l02", "g8-m03-l05"],
   "checks": [
     {
       "id": "g8-m06-l03-c1",

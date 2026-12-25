@@ -82,7 +82,7 @@ About 10 minutes.
 
 ## Day 2: Practice
 
-Your child works the printed page and shows a double number line, a tape diagram or the 10% steps for each problem.
+Your child works the printed page and shows a double number line, a tape diagram or the 10% steps for each problem. A tape diagram is the bar model from earlier grades (Grade 4 called it a strip diagram): one bar for the whole, cut into equal parts.
 
 1. 50% of 48
 2. 10% of 350

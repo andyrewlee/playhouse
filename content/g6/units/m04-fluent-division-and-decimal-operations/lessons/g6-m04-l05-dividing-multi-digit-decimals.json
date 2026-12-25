@@ -27,7 +27,7 @@
     {"word": "annex a zero", "meaning": "To write a 0 at the end of a decimal, such as 23.4 as 23.40, so you can keep dividing."},
     {"word": "equivalent division", "meaning": "A division with the same quotient, such as 16.38 ÷ 0.42 and 1,638 ÷ 42."}
   ],
-  "prerequisites": ["g6-m04-l04", "g6-m04-l02"],
+  "prerequisites": ["g6-m04-l04", "g6-m04-l02", "g5-m04-l06"],
   "checks": [
     {
       "id": "g6-m04-l05-c1",

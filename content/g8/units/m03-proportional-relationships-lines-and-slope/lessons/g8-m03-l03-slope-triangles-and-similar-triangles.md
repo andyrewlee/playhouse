@@ -6,7 +6,7 @@ Your child will draw slope triangles between pairs of points on a line and use s
 
 ## Why it matters
 
-So far your child has trusted that a line has the same slope everywhere because checking a few pairs always worked. This lesson gives the reason, the heart of the Grade 8 standard: any two slope triangles on one line are similar, so their sides are in the same ratio. That reason lets your child write one equation for a whole line in the next two lessons.
+So far your child has trusted that a line has the same slope everywhere because checking a few pairs always worked. This lesson gives the reason, the heart of the Grade 8 standard: any two slope triangles on one line are similar, so their sides are in the same ratio. Similar is the math word for the scaled copies your child made in Grade 7, and unit 9 comes back to it in full. That reason lets your child write one equation for a whole line in the next two lessons.
 
 ## Prep
 

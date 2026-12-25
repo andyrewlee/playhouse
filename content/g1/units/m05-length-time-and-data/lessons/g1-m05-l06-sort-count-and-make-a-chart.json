@@ -24,7 +24,7 @@
     {"word": "chart", "meaning": "A picture that shows data so it is easy to read."},
     {"word": "total", "meaning": "How many there are in all."}
   ],
-  "prerequisites": ["g1-m05-l05", "k3-m10-l04"],
+  "prerequisites": ["g1-m05-l05", "k3-m10-l04", "k3-m10-l05"],
   "checks": [
     {
       "id": "g1-m05-l06-c1",

@@ -29,7 +29,7 @@
     {"word": "mass", "meaning": "How heavy something is, measured in grams or kilograms."},
     {"word": "bar diagram", "meaning": "A drawing of bars that shows the parts and the whole in a problem."}
   ],
-  "prerequisites": ["g4-m11-l02"],
+  "prerequisites": ["g4-m11-l02", "g3-m07-l06"],
   "checks": [
     {
       "id": "g4-m11-l03-c1",

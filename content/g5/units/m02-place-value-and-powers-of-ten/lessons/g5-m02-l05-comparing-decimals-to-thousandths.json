@@ -23,7 +23,7 @@
     {"word": "equal (=)", "meaning": "Worth exactly the same. 0.6 = 0.600."},
     {"word": "line up", "meaning": "Write numbers one above the other so the decimal points and the places are in the same columns."}
   ],
-  "prerequisites": ["g5-m02-l04"],
+  "prerequisites": ["g5-m02-l04", "g4-m10-l05"],
   "checks": [
     {
       "id": "g5-m02-l05-c1",

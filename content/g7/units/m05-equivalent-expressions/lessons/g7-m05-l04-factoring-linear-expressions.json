@@ -24,7 +24,7 @@
     {"word": "factored form", "meaning": "An expression written as a product, such as 6(2x + 3). The expanded form of the same expression is 12x + 18."},
     {"word": "common factor", "meaning": "A number that every term can be divided by evenly. It can be negative, or a fraction or decimal, as in 0.3n − 1.2 = 0.3(n − 4)."}
   ],
-  "prerequisites": ["g7-m05-l02"],
+  "prerequisites": ["g7-m05-l02", "g6-m08-l06"],
   "checks": [
     {
       "id": "g7-m05-l04-c1",

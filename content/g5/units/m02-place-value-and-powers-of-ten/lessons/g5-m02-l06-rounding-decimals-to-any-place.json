@@ -24,7 +24,7 @@
     {"word": "halfway", "meaning": "Exactly in the middle of two numbers, as 4.25 is between 4.2 and 4.3. We round up from there."},
     {"word": "estimate", "meaning": "A close answer that is good enough for the job, often found with rounded numbers."}
   ],
-  "prerequisites": ["g5-m02-l05"],
+  "prerequisites": ["g5-m02-l05", "g4-m03-l06"],
   "checks": [
     {
       "id": "g5-m02-l06-c1",

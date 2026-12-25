@@ -29,7 +29,7 @@
     {"word": "corresponding sides", "meaning": "Sides in the same position in two similar triangles, such as the two runs or the two rises."},
     {"word": "negative slope", "meaning": "How steep a line is when it goes down from left to right, such as −2."}
   ],
-  "prerequisites": ["g8-m03-l02", "g8-m03-l01"],
+  "prerequisites": ["g8-m03-l02", "g8-m03-l01", "g7-m07-l01"],
   "checks": [
     {
       "id": "g8-m03-l03-c1",

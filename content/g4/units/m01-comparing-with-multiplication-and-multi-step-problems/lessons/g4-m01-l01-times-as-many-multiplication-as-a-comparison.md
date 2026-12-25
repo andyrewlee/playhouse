@@ -57,7 +57,7 @@ About 5 minutes.
 
 ### Step 4. Draw: beans become strips (6 min)
 
-**Do:** Your child draws the bean rows as a strip diagram: one short bar labeled 7 on top, and under it a long bar split into 5 equal boxes, each labeled 7, with 35 written at the end. Then you draw one for 36 = 4 × 9, but label the short bar 4 by mistake.
+**Do:** Your child draws the bean rows as a strip diagram, which is the bar model from Grade 3 with a bar for each amount: one short bar labeled 7 on top, and under it a long bar split into 5 equal boxes, each labeled 7, with 35 written at the end. Then you draw one for 36 = 4 × 9, but label the short bar 4 by mistake.
 
 **Say:** "Each box in your long bar is a copy of the short bar. Now check mine. Does it show 36 is 4 times as many as 9?"
 

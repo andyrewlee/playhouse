@@ -26,7 +26,7 @@
     {"word": "factor out", "meaning": "To pull what every term shares to the front of parentheses: 24x + 18y = 6(4x + 3y)."},
     {"word": "counterexample", "meaning": "One example that shows a statement is false. One value that gives two expressions different results shows they are not equivalent."}
   ],
-  "prerequisites": ["g6-m08-l05", "g6-m08-l04"],
+  "prerequisites": ["g6-m08-l05", "g6-m08-l04", "g6-m05-l05"],
   "checks": [
     {
       "id": "g6-m08-l06-c1",

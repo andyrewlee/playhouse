@@ -22,7 +22,7 @@
     {"word": "less than", "meaning": "Fewer. 29 < 92 says 29 is less than 92."},
     {"word": "equal to", "meaning": "The same amount. 45 = 45 says 45 is equal to 45."}
   ],
-  "prerequisites": ["g1-m03-l05", "g1-m03-l04"],
+  "prerequisites": ["g1-m03-l05", "g1-m03-l04", "k3-m09-l05"],
   "checks": [
     {
       "id": "g1-m03-l06-c1",

@@ -25,7 +25,7 @@
     {"word": "initial value", "meaning": "The value of y when x is 0: the starting amount. It is b in y = mx + b."},
     {"word": "model", "meaning": "A function that describes a real situation, so you can use it to answer questions about that situation."}
   ],
-  "prerequisites": ["g7-m01-l05", "g7-m06-l04"],
+  "prerequisites": ["g7-m01-l05", "g7-m06-l04", "g8-m06-l03"],
   "checks": [
     {
       "id": "g8-m07-l01-c1",

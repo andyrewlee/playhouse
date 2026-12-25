@@ -29,7 +29,7 @@
     {"word": "cent", "meaning": "One hundredth of a dollar. It takes 125 of them to make $1.25."},
     {"word": "change", "meaning": "The money you get back when you pay more than something costs."}
   ],
-  "prerequisites": ["g4-m11-l03"],
+  "prerequisites": ["g4-m11-l03", "g4-m10-l03"],
   "checks": [
     {
       "id": "g4-m11-l04-c1",
