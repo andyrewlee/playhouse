@@ -12,7 +12,7 @@ This is what division really is: sharing a number fairly, one place at a time. T
 
 About 5 minutes.
 
-- Count out place-value disks: about 40 each of 1 and 10, and 10 of 100. Put the spare disks in a bowl: that's the bank.
+- Get out the place-value disks (last lesson's paper money): about 40 each of 1 and 10, and 10 of 100. Put the spare disks in a bowl: that's the bank.
 - Get 6 cups or small plates. Day 1 uses 4 at most.
 - Write these on a sheet of paper, spaced out: 72 ÷ 3, 456 ÷ 3, 312 ÷ 4, 525 ÷ 5.
 - For the games: a die, about 150 craft sticks or straws, rubber bands, and 3 small bowls.

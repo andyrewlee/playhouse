@@ -23,7 +23,7 @@ Each lesson takes two days (day 1 teaches, day 2 practices), and the unit check 
 
 Everything is household or paper. Keep the disks and cups in a box for the whole unit:
 
-- Paper place-value disks for 1, 10, 100 and 1,000: about 40 each of 1 and 10, 30 of 100 and a few of 1,000 (circles of paper with the value written on each, or coins or colored squares, one color for each place)
+- Paper place-value disks for 1, 10, 100 and 1,000: about 40 each of 1 and 10, 35 of 100 and 4 of 1,000. Lesson 1 shows a quick way to make them (circles of paper with the value written on each, or coins or colored squares, one color for each place)
 - Paper cups or small plates, about 9
 - A place-value chart drawn on paper with thousands, hundreds, tens and ones columns
 - Centimeter grid paper, or plain paper with a grid drawn on it
