@@ -70,7 +70,7 @@
       { "type": "show", "say": "Two men described the first shots of the Revolution, and their stories didn't match. How do historians handle that?", "show": [{ "text": "agree" }, { "text": "disagree" }, { "text": "don't know" }] },
       {
         "type": "choose",
-        "say": "Captain Parker and Major Pitcairn were on opposite sides at Lexington. What did both men say?",
+        "say": "Captain Parker wrote that he ordered his militia 'to disperse and not to fire.' Major Pitcairn, on the other side, wrote, 'I instantly called to the soldiers not to fire.' What did both men say?",
         "options": [
           { "text": "My own side fired first" },
           { "text": "I told my men not to fire" },

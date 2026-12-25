@@ -68,7 +68,7 @@
       { "type": "show", "say": "The Declaration said all men are created equal. Many people heard those words and asked, what about us?", "show": [{ "text": "Abigail Adams" }, { "text": "Prince Hall" }, { "text": "Elizabeth Freeman" }] },
       {
         "type": "choose",
-        "say": "Who could vote in most colonies in 1776?",
+        "say": "In 1776, women, enslaved people and most people without property could not vote. So who could vote in most colonies?",
         "options": [
           { "text": "Every grown-up" },
           { "text": "Mostly white men who owned property" },
@@ -79,7 +79,7 @@
       },
       {
         "type": "sort",
-        "say": "Who did each of these things?",
+        "say": "Prince Hall was a free Black man in Boston who wrote to lawmakers. The Oneida Nation helped Washington's army. Who did each of these things?",
         "bins": [{ "text": "Prince Hall" }, { "text": "Oneida Nation" }],
         "items": [
           { "text": "Signed a petition to end slavery", "bin": 0 },
@@ -91,7 +91,7 @@
       },
       {
         "type": "choose",
-        "say": "Why did the petition of 1777 use the word unalienable?",
+        "say": "In 1776 the Declaration said that people have 'unalienable rights.' In 1777 Prince Hall and others sent their lawmakers a petition to end slavery, and it used the word unalienable too. Why?",
         "options": [
           { "text": "It was the lawmakers' own idea, used to ask for freedom" },
           { "text": "It was a word only lawyers could understand" },
@@ -126,9 +126,9 @@
         "type": "choose",
         "say": "Which is the strongest history question about a loyalist family?",
         "options": [
-          { "text": "How many children did they have?" },
+          { "text": "How many children did they have, and how old were they?" },
           { "text": "Why did they stay loyal, and what did it cost them?" },
-          { "text": "What month did they leave?" }
+          { "text": "What month did they leave, and on which ship?" }
         ],
         "answer": 1,
         "hints": ["Which question asks about reasons?", "A strong question needs more than one word to answer."]

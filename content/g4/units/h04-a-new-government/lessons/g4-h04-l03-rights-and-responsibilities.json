@@ -70,14 +70,14 @@
       { "type": "show", "say": "One sentence in the Constitution protects five freedoms. How many can you remember?", "show": [{ "text": "religion" }, { "text": "speech" }, { "text": "press" }, { "text": "assembly" }, { "text": "petition" }] },
       {
         "type": "choose",
-        "say": "Who does the First Amendment give a rule to?",
+        "say": "The First Amendment begins, 'Congress shall make no law.' Who is it a rule for?",
         "options": [
           { "text": "Children" },
           { "text": "Newspapers" },
           { "text": "The government" }
         ],
         "answer": 2,
-        "hints": ["The first words are 'Congress shall make no law'. What is Congress?", "It protects people from someone powerful. Who?"]
+        "hints": ["What is Congress? What is its job?", "It protects people from someone powerful. Who?"]
       },
       {
         "type": "sort",

@@ -72,9 +72,9 @@
         "type": "choose",
         "say": "How was slavery different from an indentured servant's contract?",
         "options": [
-          { "text": "It lasted seven years" },
+          { "text": "It lasted seven years and then ended" },
           { "text": "It was for life, and passed to children" },
-          { "text": "People signed up for it" }
+          { "text": "People signed up for it to pay for a trip" }
         ],
         "answer": 1,
         "hints": ["Which one had an end date?", "Think of the 1662 law about mothers and children."]
@@ -83,8 +83,8 @@
         "type": "choose",
         "say": "You want to know how it felt to be taken from your family. Which source would help most?",
         "options": [
-          { "text": "a list of names" },
-          { "text": "a law" },
+          { "text": "a list of the people on a ship" },
+          { "text": "a law about who was enslaved" },
           { "text": "a book by someone it happened to" }
         ],
         "answer": 2,

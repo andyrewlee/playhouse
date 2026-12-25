@@ -71,7 +71,7 @@
       { "type": "show", "say": "A stamp on a pack of cards helped start a revolution. What do you remember?", "show": [{ "text": "tax" }, { "text": "boycott" }, { "text": "repeal" }] },
       {
         "type": "choose",
-        "say": "What bothered many colonists most about the Stamp Act?",
+        "say": "Colonists said there should be no taxation without representation. What bothered many of them most about the Stamp Act?",
         "options": [
           { "text": "They had no one in Parliament to speak for them" },
           { "text": "They had never paid any tax before" },

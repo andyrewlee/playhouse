@@ -90,9 +90,9 @@
         "type": "choose",
         "say": "What did the Americans with Disabilities Act do?",
         "options": [
-          { "text": "Paid to put a ramp on every house" },
+          { "text": "Paid to put a ramp on every house in the country" },
           { "text": "Made it against the law to refuse a job because of a disability" },
-          { "text": "Lowered the voting age" }
+          { "text": "Promised a job to every person with a disability" }
         ],
         "answer": 1,
         "hints": ["What did the people climbing the Capitol steps want?", "It was about jobs, buses and buildings. Who had been shut out?"]
@@ -122,18 +122,18 @@
       },
       {
         "type": "choose",
-        "say": "Mr. Ortiz wants dogs kept on a leash. Dee wants them to run free. What best explains it?",
+        "say": "A dog knocked Mr. Ortiz down last year. He wants dogs kept on a leash in the park. Dee lives in a small apartment with a big, bouncy dog. Dee wants dogs to run free there. What best explains it?",
         "options": [
           { "text": "Mr. Ortiz is mean to animals" },
           { "text": "Dee doesn't care about people" },
           { "text": "They have had different experiences with dogs" }
         ],
         "answer": 2,
-        "hints": ["What happened to Mr. Ortiz last year?", "Where does Dee live? What does her dog need?"]
+        "hints": ["What happened to Mr. Ortiz? How might that change what he wants?", "Where does Dee live? What would a big dog need?"]
       },
       {
         "type": "choose",
-        "say": "You write to the town and nobody answers. What is a good next step?",
+        "say": "A sign in your park says No Ball Games, and you want that rule changed. You write to the town, and nobody answers. What is a good next step?",
         "options": [
           { "text": "Decide laws can't be changed" },
           { "text": "Get neighbors to sign a petition" },
