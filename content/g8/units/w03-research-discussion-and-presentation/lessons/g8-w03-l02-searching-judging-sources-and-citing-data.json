@@ -74,7 +74,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read the four sources about the 1989 Quebec blackout together before this game. Keep them nearby, so your child can look back. Your child picks the sharpest search terms, sorts details into credible and not credible, catches an inaccurate claim by checking sources against each other, picks a true paraphrase, picks a correct MLA entry and sorts examples into plagiarism and honest use with credit.",
     "screens": [
       {
@@ -84,96 +84,97 @@
       },
       {
         "type": "choose",
-        "say": "You want to know how a solar storm caused the 1989 blackout in Quebec. Which search terms will give the most precise results?",
+        "say": "You want to know how a solar storm caused the 1989 blackout in Quebec. Which search is most precise?",
         "options": [
-          {"text": "blackout"},
-          {"text": "why did the lights go out a long time ago"},
-          {"text": "\"Hydro-Québec\" 1989 geomagnetic storm blackout"}
+          {"text": "why did all the lights go out in Canada"},
+          {"text": "solar storm facts for students"},
+          {"text": "Quebec blackout pictures"},
+          {"text": "\"Hydro-Québec\" 1989 geomagnetic storm"}
         ],
-        "answer": 2,
+        "answer": 3,
         "hints": [
-          "Precise search terms name the exact company, year and cause you want.",
-          "One choice would bring up every blackout ever. Another uses vague words. Which one names the company and the year?"
-        ],
-        "praise": "Yes. The exact name in quotation marks, the year and the scientific word narrow the results to what you need."
+          "Which search names the company, the year and the cause?",
+          "Which words would a scientist use that a joke page wouldn't?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Sort each detail about a source: a reason to trust it, or a warning sign?",
-        "bins": [{"text": "Reason to trust"}, {"text": "Warning sign"}],
+        "say": "Does each detail give you a reason to trust the source, a warning sign or neither?",
+        "bins": [{"text": "Reason to trust"}, {"text": "Warning sign"}, {"text": "Tells you nothing"}],
         "items": [
-          {"text": "Written by a named physicist at a university", "bin": 0},
-          {"text": "No author, and the page sells survival kits", "bin": 1},
-          {"text": "Updated in 2025", "bin": 0},
-          {"text": "Its facts match two other reliable sources", "bin": 0},
-          {"text": "A post that says my uncle told me", "bin": 1},
-          {"text": "Lots of exclamation marks and the word definitely", "bin": 1}
+          {"text": "\"My uncle told me so.\"", "bin": 1},
+          {"text": "Its facts match two other sources.", "bin": 0},
+          {"text": "It says a disaster is \"definitely\" coming.", "bin": 1},
+          {"text": "It was the first result in the search.", "bin": 2},
+          {"text": "A named physicist at a university wrote it.", "bin": 0},
+          {"text": "The page has beautiful photos.", "bin": 2},
+          {"text": "The page sells survival kits.", "bin": 1}
         ],
         "hints": [
-          "Ask who made it, what they know, when they made it, why, and whether the facts match other sources.",
-          "A named expert, a recent date and facts that match are reasons to trust. No author, selling something, hearsay and shouting are warning signs."
+          "Does it tell you what the writer knows, or what the writer wants?",
+          "Could an unreliable page have this, too?"
         ]
       },
       {
         "type": "choose",
-        "say": "Source C says the 1989 storm blacked out all of Canada for two weeks. What do Source A and Source B show?",
+        "say": "Source C says the 1989 storm \"blacked out ALL of Canada for TWO WEEKS.\" How do you know that is wrong?",
         "options": [
-          {"text": "Source C is accurate, because it sounds very sure."},
-          {"text": "Source C is wrong: both other sources say the blackout hit Quebec, and most people had power back in about nine hours."},
-          {"text": "We can't tell, because sources always disagree."}
+          {"text": "Sources A and B each say it was Quebec, for about nine hours."},
+          {"text": "Source C sells kits, and sellers never tell the truth."},
+          {"text": "Source C uses capital letters, and true facts are never shouted."},
+          {"text": "Source D says that the blackout was a secret test."}
         ],
-        "answer": 1,
+        "answer": 0,
         "hints": [
-          "Accuracy is about whether the facts match other reliable sources, not how sure a source sounds.",
-          "Look at where and how long in Source A and Source B. Do they agree with each other? Do they agree with Source C?"
-        ],
-        "praise": "Right. Two independent, credible sources agree with each other and not with Source C."
+          "Which reason is about the facts themselves, not about the style or the seller?",
+          "What does it mean when two sources that you trust agree with each other?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Source A says: Lines that run for hundreds of miles across rock that conducts electricity poorly are the most exposed. Which is a true paraphrase with credit?",
+        "say": "Singh wrote, \"Lines that run for hundreds of miles across rock that conducts electricity poorly are the most exposed.\" Which is an honest paraphrase?",
         "options": [
-          {"text": "Lines that go for hundreds of miles over rock that conducts electricity badly are the most at risk."},
-          {"text": "The greatest danger falls on very long power lines built over rock that carries current poorly (Singh)."},
+          {"text": "Lines that go for hundreds of miles over rock that conducts electricity badly are the most at risk (Singh)."},
+          {"text": "The danger is greatest for very long lines built over rock that carries current poorly (Singh)."},
+          {"text": "Very long lines built over rock that carries current poorly face the greatest danger."},
           {"text": "Lines that run for hundreds of miles across rock that conducts electricity poorly are the most exposed (Singh)."}
         ],
         "answer": 1,
         "hints": [
-          "A paraphrase changes the words and the sentence shape, and it still needs credit.",
-          "One choice swaps a few words and gives no credit. One copies the sentence exactly without quotation marks. Which one is new words, a new shape and a citation?"
-        ],
-        "praise": "Yes. New words, a new sentence shape, the same idea and the author's name."
+          "Which ones keep Singh's sentence and only swap a few words, or none?",
+          "Of the rest, which one tells the reader whose idea it is?"
+        ]
       },
       {
-        "type": "choose",
-        "say": "Which Works Cited entry for Source B follows MLA format?",
-        "options": [
-          {"text": "Tremblay, Luc. \"Quebec Wakes Up in the Dark.\" Montreal Morning Ledger, 13 Mar. 2019."},
-          {"text": "Quebec Wakes Up in the Dark, by Luc Tremblay, it was in a newspaper."},
-          {"text": "Luc Tremblay. Montreal Morning Ledger. Quebec Wakes Up in the Dark. 2019."}
+        "type": "order",
+        "say": "Put the parts of the Works Cited entry in MLA order.",
+        "items": [
+          {"text": "Tremblay,"},
+          {"text": "Luc."},
+          {"text": "\"Quebec Wakes Up in the Dark.\""},
+          {"text": "Montreal Morning Ledger,"},
+          {"text": "13 Mar. 2019."}
         ],
-        "answer": 0,
         "hints": [
-          "MLA starts with the author's last name, then first name, then the title in quotation marks.",
-          "After the title comes the publication and the date. Which choice follows Last, First. \"Title.\" Publication, date?"
-        ],
-        "praise": "Exactly. Last name first, the title in quotation marks, then the newspaper and the date."
+          "The list is in alphabetical order. Which part has to come first to make that work?",
+          "Which is smaller: the article, or the newspaper it is in? Which comes first?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Plagiarism, or honest use with credit?",
-        "bins": [{"text": "Plagiarism"}, {"text": "Honest use with credit"}],
+        "say": "Is each one honest, or is it plagiarism?",
+        "bins": [{"text": "Honest"}, {"text": "Plagiarism"}],
         "items": [
-          {"text": "Using Source A's number of six million people with no citation", "bin": 0},
-          {"text": "Copying a sentence and changing two words, with no quotation marks", "bin": 0},
-          {"text": "Putting the exact words in quotation marks with the author's name", "bin": 1},
-          {"text": "Restating the author's conclusion in new words, with a citation", "bin": 1},
-          {"text": "Presenting the author's conclusion as your own idea", "bin": 0},
-          {"text": "Listing every source you used in a Works Cited list", "bin": 1}
+          {"text": "your own sum, with credit for the numbers in it", "bin": 0},
+          {"text": "the author's conclusion in your own words, with a citation", "bin": 0},
+          {"text": "\"six million people\" with no citation", "bin": 1},
+          {"text": "a copied sentence with two words changed", "bin": 1},
+          {"text": "the author's conclusion in your own words, with no citation", "bin": 1},
+          {"text": "exact words in quotation marks, with the author's name", "bin": 0}
         ],
         "hints": [
-          "Data and conclusions belong to the person who found them, just like their words. Does each one give credit?",
-          "No citation, swapped words and taking someone's conclusion as your own are plagiarism. Quotation marks, a citation and a Works Cited list give credit."
+          "Who did the measuring or the thinking? Does the reader find out?",
+          "Do new words make an idea yours?"
         ]
       },
       {

@@ -71,7 +71,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read the three Carrington Event sources together before this game. Keep them nearby, so your child can look back. Your child picks a research question that several sources can answer, picks an answer that synthesizes sources, sorts further questions into ready and not ready, sorts questions onto the branches of a question tree, orders the steps of a short research project and picks the question that opens a new avenue.",
     "screens": [
       {
@@ -81,94 +81,109 @@
       },
       {
         "type": "choose",
-        "say": "Which question is ready for a short research project with several sources?",
+        "say": "Which question is ready for a one-week project that uses several sources?",
         "options": [
-          {"text": "What is space?"},
-          {"text": "What happened during the Carrington Event, and could a storm like it cause serious damage today?"},
-          {"text": "In what year did the Carrington Event happen?"}
+          {"text": "How did the 1989 storm shut down Quebec's power grid?"},
+          {"text": "On what date did Carrington see the flare?"},
+          {"text": "How has electricity changed the world?"},
+          {"text": "Are solar storms scarier than earthquakes?"}
         ],
-        "answer": 1,
+        "answer": 0,
         "hints": [
-          "A good research question is not so big that it could fill a library, and not so small that one fact answers it.",
-          "One choice covers everything in the universe. Another is answered by a single year. Which one needs several sources?"
-        ],
-        "praise": "Yes. It is about one event, and it takes several sources to answer both halves."
+          "Which one could be answered with a single fact? Which one would fill a library?",
+          "Which one asks how something happened, and can be answered with evidence, not opinion?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which answer synthesizes facts from more than one source?",
+        "say": "Which answer joins facts from more than one source into a new idea?",
         "options": [
-          {"text": "Source 1 is about a solar flare. Source 2 is about telegraphs. Source 3 is about power grids."},
-          {"text": "The Carrington Event was very interesting."},
-          {"text": "The 1859 storm sent current through telegraph wires strong enough to carry messages without batteries [2], and a smaller storm in 1989 knocked out power for about six million people in Quebec [3], so a storm that size could do far more harm today."}
+          {"text": "Source 1 is about the flare, Source 2 is about telegraphs and Source 3 is about today's storms and power grids."},
+          {"text": "The 1859 storm was the strongest on record, it lit up the sky as far south as the Caribbean, and miners woke up early [1]."},
+          {"text": "The storm that ran telegraphs without batteries [2] was far stronger than the one that blacked out Quebec [3], so our grids are at risk."},
+          {"text": "Solar storms are among the most powerful and frightening events that human beings have ever seen [1, 2, 3]."}
         ],
         "answer": 2,
         "hints": [
-          "To synthesize, you join facts from different sources into one new idea. Which answer puts facts side by side and draws a conclusion?",
-          "One choice only lists what each source is about, and one gives no facts at all. Which one uses facts from Source 2 and Source 3 together?"
-        ],
-        "praise": "Right. It joins two sources and reaches a conclusion neither one says alone."
-      },
-      {
-        "type": "sort",
-        "say": "Sort each question for further research: related and focused, or not ready yet?",
-        "bins": [{"text": "Related and focused"}, {"text": "Not ready yet"}],
-        "items": [
-          {"text": "How do power companies protect their transformers when a solar storm is coming?", "bin": 0},
-          {"text": "Why did the 1859 cloud of particles reach Earth in less than a day?", "bin": 0},
-          {"text": "What is the history of electricity?", "bin": 1},
-          {"text": "What was Richard Carrington's favorite food?", "bin": 1},
-          {"text": "How did the May 2024 storm affect farmers who use GPS-guided tractors?", "bin": 0},
-          {"text": "Why is the Sun hot?", "bin": 1}
-        ],
-        "hints": [
-          "Ask two things about each: does it grow out of what the sources said, and could a few sources answer it in a short project?",
-          "The history of electricity is too big. A favorite food has nothing to do with solar storms. Why the Sun is hot is a different topic. The other three grow from facts in the sources."
+          "Which ones only list, or stay inside one source?",
+          "Which one says something that no single source says by itself?"
         ]
       },
       {
         "type": "sort",
-        "say": "Put each new question on its branch of the question tree.",
-        "bins": [{"text": "Science branch"}, {"text": "Technology branch"}, {"text": "History branch"}],
+        "say": "Is each question ready to go on the tree?",
+        "bins": [
+          {"text": "Ready"},
+          {"text": "Too big or off the point"},
+          {"text": "One fact answers it"}
+        ],
         "items": [
-          {"text": "What makes some clouds of solar particles travel faster than others?", "bin": 0},
-          {"text": "How does the SOLAR-1 satellite measure a storm before it reaches Earth?", "bin": 1},
-          {"text": "How did newspapers in 1859 explain the strange auroras to their readers?", "bin": 2},
-          {"text": "Why do auroras glow in different colors?", "bin": 0},
-          {"text": "What did people who saw the 1859 auroras write in their letters and diaries?", "bin": 2},
-          {"text": "How do engineers protect long power lines during a solar storm?", "bin": 1}
+          {"text": "How far away is the SOLAR-1 satellite?", "bin": 2},
+          {"text": "Why did the 1859 cloud arrive in only 18 hours?", "bin": 0},
+          {"text": "In what year was the Quebec blackout?", "bin": 2},
+          {"text": "How did the May 2024 storm affect GPS on tractors?", "bin": 0},
+          {"text": "What is the history of electricity?", "bin": 1},
+          {"text": "How do power companies protect transformers during a storm?", "bin": 0},
+          {"text": "What was Carrington's favorite food?", "bin": 1}
         ],
         "hints": [
-          "Science asks how nature works. Technology asks how machines and systems work or are protected. History asks what people did and thought in the past.",
-          "Particles and aurora colors are nature. A satellite and power lines are machines and systems. Newspapers, letters and diaries from 1859 are the past."
+          "Could one line in one source answer it?",
+          "If not, could a few good sources answer it in a week?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which branch does each new question belong on?",
+        "bins": [
+          {"text": "Science"},
+          {"text": "Technology"},
+          {"text": "History"},
+          {"text": "People today"}
+        ],
+        "items": [
+          {"text": "What makes some solar clouds travel faster?", "bin": 0},
+          {"text": "Why do auroras glow in different colors?", "bin": 0},
+          {"text": "How can long power lines be protected?", "bin": 1},
+          {"text": "How should a hospital plan for a week without power?", "bin": 3},
+          {"text": "How did newspapers explain the lights in 1859?", "bin": 2},
+          {"text": "How does SOLAR-1 measure a storm?", "bin": 1},
+          {"text": "What did telegraph operators write in their reports?", "bin": 2}
+        ],
+        "hints": [
+          "Is it about how nature works, how a machine works, what people did then or who is affected now?",
+          "Who would you ask: a physicist, an engineer, a historian or a nurse?"
         ]
       },
       {
         "type": "order",
         "say": "Put the steps of a short research project in order.",
         "items": [
-          {"text": "Ask a focused research question"},
-          {"text": "Find several sources of different kinds"},
-          {"text": "Take notes and mark what each source adds"},
-          {"text": "Answer by synthesizing the sources"},
-          {"text": "Grow a question tree from the findings"},
-          {"text": "Choose the next avenue to explore"}
+          {"text": "Ask a focused question."},
+          {"text": "Find several sources of different kinds."},
+          {"text": "Note what each source adds."},
+          {"text": "Join the facts into one answer."},
+          {"text": "Grow new questions from what you found."},
+          {"text": "Choose which path to follow next."}
+        ],
+        "hints": [
+          "What must you know before you can tell whether a source is useful?",
+          "Can new questions grow before you have found anything?"
         ]
       },
       {
         "type": "choose",
-        "say": "Your first question was about what happened in 1859. Which new question opens a different avenue instead of repeating the first one?",
+        "say": "The project asked what happened in 1859. Which new question opens a different path?",
         "options": [
-          {"text": "What happened during the Carrington Event?"},
-          {"text": "How should a hospital prepare for a blackout caused by a solar storm?"},
-          {"text": "What were the auroras like during the Carrington Event?"}
+          {"text": "What did the 1859 storm do to telegraphs?"},
+          {"text": "How do airlines change their routes during a solar storm?"},
+          {"text": "Where in the world did people see the 1859 auroras?"},
+          {"text": "How strong was the storm of 1859?"}
         ],
         "answer": 1,
         "hints": [
-          "A new avenue looks at the topic from a different side, such as the people it affects today.",
-          "Two choices ask about the same night in 1859 again. Which one turns toward people and planning now?"
-        ],
-        "praise": "Yes. It is still about solar storms, but it opens the people branch of the tree."
+          "Which ones would send you back to the same facts?",
+          "Which one needs a source you haven't opened yet?"
+        ]
       },
       {
         "type": "done",

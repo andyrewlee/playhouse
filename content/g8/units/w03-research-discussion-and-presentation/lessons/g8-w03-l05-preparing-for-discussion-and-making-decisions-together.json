@@ -71,7 +71,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Should We Stop Changing the Clocks? together before this game. Keep it nearby, so your child can look back. Your child picks the prep card note that will help most, sorts probing questions from ones that stop the talk, matches jobs to discussion roles, picks a goal with a real deadline, orders the steps of reaching a group decision and decides what a progress tracker should do when a goal is slipping.",
     "screens": [
       {
@@ -81,94 +81,102 @@
       },
       {
         "type": "choose",
-        "say": "Which prep card note will help most in the discussion?",
+        "say": "Which note on a prep card will help most in the discussion?",
         "options": [
-          {"text": "Clocks are annoying."},
-          {"text": "Paragraph 4: fatal car crashes rose about 6 percent the week after the spring change. Ask: would permanent daylight time or permanent standard time fix that?"},
-          {"text": "I read it."}
+          {"text": "I think we should stop changing the clocks, because it is annoying."},
+          {"text": "Paragraph 4: crashes up 6 percent after the switch. Would either permanent time fix that?"},
+          {"text": "Paragraph 4 is about research on crashes and heart attacks."},
+          {"text": "The article has eight paragraphs, and I read all of them carefully."}
         ],
         "answer": 1,
         "hints": [
-          "A useful prep note gives evidence you can point to and a question to push the talk deeper.",
-          "One note is only a feeling, and one says nothing at all. Which one has a paragraph, a number and a question?"
-        ],
-        "praise": "Yes. It names where the evidence is and plans a question that probes it."
+          "Which one gives you a fact, the place where it is and something to ask?",
+          "Which ones would leave you with nothing to say after one sentence?"
+        ]
       },
       {
-        "type": "sort",
-        "say": "Sort each question: does it probe the ideas, or stop the talk?",
-        "bins": [{"text": "Probes the ideas"}, {"text": "Stops the talk"}],
-        "items": [
-          {"text": "If we stayed on daylight time all year, what would winter mornings be like in a city like Detroit?", "bin": 0},
-          {"text": "Do you like the clocks?", "bin": 1},
-          {"text": "The article says the 1974 experiment ended within a year. What does that tell us about permanent daylight time?", "bin": 0},
-          {"text": "Can we talk about something else?", "bin": 1},
-          {"text": "Is saving about half a percent of electricity worth an hour of lost sleep?", "bin": 0},
-          {"text": "Isn't it obvious?", "bin": 1}
+        "type": "choose",
+        "say": "Someone says, \"Crashes go up 6 percent after the spring change, so we need permanent daylight time.\" Which question probes that idea best?",
+        "options": [
+          {"text": "Do you like it when evenings are light?"},
+          {"text": "Isn't that a really high number for only one week?"},
+          {"text": "Which paragraph says that?"},
+          {"text": "Wouldn't permanent standard time end the switch, too?"}
         ],
+        "answer": 3,
         "hints": [
-          "A probing question digs under an idea: what it means, what supports it, what would happen if it were true.",
-          "Questions about Detroit mornings, the 1974 experiment and the electricity savings all use evidence from the article. The others can be answered in one word or close the talk."
+          "What does the speaker assume that this evidence proves?",
+          "Which question tests whether the evidence points to only one of the choices?"
         ]
       },
       {
         "type": "sort",
         "say": "Which role does each job belong to?",
-        "bins": [{"text": "Facilitator"}, {"text": "Progress tracker"}, {"text": "Evidence checker"}],
+        "bins": [
+          {"text": "Facilitator"},
+          {"text": "Progress tracker"},
+          {"text": "Evidence checker"},
+          {"text": "Recorder"}
+        ],
         "items": [
-          {"text": "Makes sure everyone gets a turn to speak", "bin": 0},
-          {"text": "Says how many minutes are left before each deadline", "bin": 1},
-          {"text": "Asks where in the article a claim comes from", "bin": 2},
-          {"text": "Moves the group to the next question", "bin": 0},
-          {"text": "Checks off each goal as Done, Partly or Not yet", "bin": 1},
-          {"text": "Points out when a number is used wrongly", "bin": 2}
+          {"text": "\"Which paragraph is that from?\"", "bin": 2},
+          {"text": "\"Goal 1 is done. Goal 2 is partly done.\"", "bin": 1},
+          {"text": "\"We haven't heard from Bao yet.\"", "bin": 0},
+          {"text": "\"The article says 6 percent, not 60.\"", "bin": 2},
+          {"text": "\"So we chose standard time, and Elif disagreed because of the light evenings.\"", "bin": 3},
+          {"text": "\"Three minutes until our deadline.\"", "bin": 1},
+          {"text": "\"Let's go on to the next question.\"", "bin": 0}
         ],
         "hints": [
-          "The facilitator runs the conversation. The progress tracker watches the goals and the clock. The evidence checker watches the facts.",
-          "Turns and moving on belong to the facilitator. Minutes and checking off goals belong to the tracker. Sources and numbers belong to the evidence checker."
+          "Is the speaker looking after the people, the clock, the facts or the decision?",
+          "Which role writes down what the group chose, along with the other view?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which goal is specific and has a deadline?",
+        "say": "Which goal could the progress tracker mark Done or Not yet?",
         "options": [
-          {"text": "By minute 8, each person states a position with two pieces of evidence from the article."},
-          {"text": "Have a good talk."},
-          {"text": "Talk about clocks for a while."}
+          {"text": "By the end, everyone understands the topic much better."},
+          {"text": "We take turns and listen to each other the whole time."},
+          {"text": "We talk about safety before we talk about energy."},
+          {"text": "By minute 8, each person gives two pieces of evidence."}
         ],
-        "answer": 0,
+        "answer": 3,
         "hints": [
-          "A specific goal says exactly what to get done, and a deadline says by when.",
-          "Two choices can never be checked off. Which one could the tracker mark Done or Not yet at a certain minute?"
-        ],
-        "praise": "Right. Anyone could check at minute 8 whether it was done."
+          "Which one says how much, and by when?",
+          "For which ones would two people argue about whether it had happened?"
+        ]
       },
       {
         "type": "order",
         "say": "Put the steps for reaching a group decision in order.",
         "items": [
-          {"text": "Agree on how you will decide before you start"},
-          {"text": "Everyone states a position with evidence"},
-          {"text": "Discuss the strongest point against each position"},
-          {"text": "Try for a choice everyone can accept"},
-          {"text": "If there is no agreement by the deadline, vote"},
-          {"text": "Record the decision and the other view"}
+          {"text": "Agree on how the group will decide."},
+          {"text": "Everyone states a position with evidence."},
+          {"text": "Name the strongest point against each position."},
+          {"text": "Look for a choice that everyone can accept."},
+          {"text": "If the deadline comes with no agreement, vote."},
+          {"text": "Record the decision and the other view."}
+        ],
+        "hints": [
+          "What should be settled while nobody knows who will win?",
+          "Would you vote before or after trying to find a choice that all can accept?"
         ]
       },
       {
         "type": "choose",
-        "say": "It's minute 14. The goal was to discuss the strongest point against each view by minute 15, but the group is still repeating its positions. What should the progress tracker do?",
+        "say": "It is minute 14. By minute 15, everyone should have named the best point against their own view, but people are still repeating themselves. What should the tracker say?",
         "options": [
-          {"text": "Say nothing, because it would be rude to interrupt."},
-          {"text": "End the discussion now."},
-          {"text": "Say that one minute is left for that goal, and suggest each person name the strongest point against their own view."}
+          {"text": "\"We failed goal 2, so let's skip it and take a vote right now.\""},
+          {"text": "\"It's minute 14.\" Then wait quietly."},
+          {"text": "\"One minute left for goal 2. I'll start: the best point against me is...\""},
+          {"text": "\"Can everyone please stop repeating themselves?\""}
         ],
         "answer": 2,
         "hints": [
-          "The tracker's job is to help the group reach its goals, not to stay silent or stop the talk.",
-          "Which choice names the deadline and gives the group a way to get back on track?"
-        ],
-        "praise": "Exactly. A good tracker names the time and offers a next step."
+          "Which one gives the time and also a way forward?",
+          "Which ones scold, give up or leave the group just as stuck?"
+        ]
       },
       {
         "type": "done",

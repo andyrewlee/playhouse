@@ -82,95 +82,101 @@
       },
       {
         "type": "choose",
-        "say": "Which opening gives a focused claim and a preview of what is coming?",
+        "say": "Which opening gives a focused claim and tells the audience what is coming?",
         "options": [
-          {"text": "Um, so today I'm going to talk about the Sun and stuff."},
-          {"text": "A storm on the Sun as strong as the one in 1859 could black out cities today. I'll show what happened then, what smaller storms have done since, and what can protect us."},
-          {"text": "The Sun is a star that is about 93 million miles away from Earth."}
+          {"text": "A storm like 1859's could black out our cities. I'll show what happened then and what can protect us."},
+          {"text": "The Sun is a star about 93 million miles away, and it is very hot."},
+          {"text": "Today I will talk about the Sun, solar storms, telegraphs, satellites and power."},
+          {"text": "Have you ever wondered what would happen if all the lights went out at once?"}
         ],
-        "answer": 1,
+        "answer": 0,
         "hints": [
-          "A focused opening says the claim and previews the parts of the talk.",
-          "One opening is vague and one is a true fact with no claim. Which one tells the audience what you will prove and how?"
-        ],
-        "praise": "Yes. The audience knows exactly what you'll prove and how the talk is organized."
-      },
-      {
-        "type": "sort",
-        "say": "Sort each detail for the solar storm talk: well-chosen, or cut it?",
-        "bins": [{"text": "Well-chosen detail"}, {"text": "Cut it"}],
-        "items": [
-          {"text": "In 1989, Quebec's grid collapsed in about 90 seconds.", "bin": 0},
-          {"text": "Richard Carrington's family owned a brewery.", "bin": 1},
-          {"text": "Telegraph operators sent messages for two hours with no batteries.", "bin": 0},
-          {"text": "My favorite color is the green of the northern lights.", "bin": 1},
-          {"text": "SOLAR-1 gives forecasters about 15 to 60 minutes of warning.", "bin": 0},
-          {"text": "There are many kinds of stars in the galaxy.", "bin": 1}
-        ],
-        "hints": [
-          "A well-chosen detail directly supports a point about solar storms and the power grid, and it sticks in the mind.",
-          "A brewery, a favorite color and kinds of stars don't support the claim. The grid collapse, the telegraph messages and the warning time do."
+          "After which opening could you say what the speaker wants to prove?",
+          "Which ones give a list, a fact or a question, but no claim?"
         ]
       },
       {
         "type": "sort",
-        "say": "Sort each media idea: does it strengthen the claim, or only decorate?",
-        "bins": [{"text": "Strengthens the claim"}, {"text": "Only decorates"}],
+        "say": "What should Jordan do with each detail?",
+        "bins": [
+          {"text": "Keep as evidence"},
+          {"text": "Use it to hook the audience"},
+          {"text": "Cut it"}
+        ],
         "items": [
-          {"text": "A timeline of the storms in 1859, 1989, 2012 and 2024", "bin": 0},
-          {"text": "A map showing Quebec's power lines running hundreds of miles from the dams to the cities", "bin": 0},
-          {"text": "Spinning star clip art on every slide", "bin": 1},
-          {"text": "A bar comparing 18 hours with the usual two to four days for a solar cloud to arrive", "bin": 0},
-          {"text": "A sound effect of a whoosh between slides", "bin": 1},
-          {"text": "A slide with the title in six different fonts", "bin": 1}
+          {"text": "Quebec's grid collapsed in about 90 seconds.", "bin": 0},
+          {"text": "SOLAR-1 gives 15 to 60 minutes of warning.", "bin": 0},
+          {"text": "Miners woke at night and started to make breakfast.", "bin": 1},
+          {"text": "There are many kinds of stars.", "bin": 2},
+          {"text": "Carrington's family owned a brewery.", "bin": 2},
+          {"text": "Green is my favorite northern light.", "bin": 2}
         ],
         "hints": [
-          "Media should make information clearer or make evidence stronger. Ask: what does this show that words alone can't?",
-          "The timeline, the map and the bar all show evidence. Clip art, a whoosh and fonts don't show anything about storms."
+          "Does it help prove that a big storm could black out cities, or that we can prepare?",
+          "If not, does it at least pull a listener into the story?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Does each idea for a slide make the talk stronger, or only decorate it?",
+        "bins": [{"text": "Makes it stronger"}, {"text": "Only decorates"}],
+        "items": [
+          {"text": "a whoosh between slides", "bin": 1},
+          {"text": "a photo of Jordan holding a flashlight", "bin": 1},
+          {"text": "a map of the long lines from the dams to the cities", "bin": 0},
+          {"text": "a timeline of four storms", "bin": 0},
+          {"text": "two bars: 18 hours, and 2 to 4 days", "bin": 0},
+          {"text": "a spinning star on every slide", "bin": 1}
+        ],
+        "hints": [
+          "What would the audience miss without it?",
+          "Could the speaker say \"Look at...\" and point to something that matters?"
         ]
       },
       {
         "type": "order",
-        "say": "Put the parts of a coherent presentation in order.",
+        "say": "Put the parts of the talk in an order that an audience can follow.",
         "items": [
-          {"text": "Hook the audience with a striking detail"},
-          {"text": "State the claim and preview the points"},
-          {"text": "First point with evidence and a visual"},
-          {"text": "Second point with evidence and a visual"},
-          {"text": "Answer the strongest objection"},
-          {"text": "Restate the claim and repeat the most important point"}
+          {"text": "A striking detail that makes people listen"},
+          {"text": "The claim and a preview of the points"},
+          {"text": "The first point, with evidence and a visual"},
+          {"text": "The second and most important point, with evidence and a visual"},
+          {"text": "The strongest objection, and an answer to it"},
+          {"text": "The claim again, with the point to remember"}
+        ],
+        "hints": [
+          "Which part tells the audience what to expect? What should come just before it?",
+          "Why would you answer an objection after your evidence, not before?"
         ]
       },
       {
         "type": "choose",
-        "say": "You are presenting to the town council. Which sentence uses formal English?",
+        "say": "Which sentence is right for the town council?",
         "options": [
-          {"text": "The grid's kind of not ready, honestly."},
-          {"text": "Experts do not yet know whether today's power grid could withstand a storm as strong as the Carrington Event."},
-          {"text": "Nobody knows if the grid would survive lol."}
+          {"text": "The grid is kind of not ready, to be honest."},
+          {"text": "The grid would totally collapse, and everyone would panic."},
+          {"text": "Experts do not yet know how today's grid would handle such a storm."},
+          {"text": "One cannot but ponder the precariousness of our electrical apparatus."}
         ],
-        "answer": 1,
+        "answer": 2,
         "hints": [
-          "Formal English uses complete sentences, precise words and no slang.",
-          "Two choices use words like kind of, honestly and lol. Which one would sound right in front of the council?"
-        ],
-        "praise": "Right. Complete, precise and respectful of the audience."
+          "Which ones are too casual, or claim more than the research shows?",
+          "Which one is so fancy that a listener would get lost?"
+        ]
       },
       {
-        "type": "sort",
-        "say": "Formal English, or relaxed talk?",
-        "bins": [{"text": "Formal English"}, {"text": "Relaxed talk"}],
-        "items": [
-          {"text": "Presenting your research to the town council", "bin": 0},
-          {"text": "Texting a friend about weekend plans", "bin": 1},
-          {"text": "Interviewing for a volunteer job at the library", "bin": 0},
-          {"text": "Joking with your cousin at a picnic", "bin": 1},
-          {"text": "Writing an email to a museum scientist asking a question", "bin": 0},
-          {"text": "Cheering at a basketball game", "bin": 1}
+        "type": "choose",
+        "say": "You explain the same idea to a 7-year-old. Which version is simple and still true?",
+        "options": [
+          {"text": "Sometimes the Sun throws out a cloud that can make the power go out."},
+          {"text": "The Sun could blow up and turn off all the lights in the world."},
+          {"text": "Charged particles induce currents in long transmission lines."},
+          {"text": "The Sun gets angry, and then our lights stop working."}
         ],
+        "answer": 0,
         "hints": [
-          "Ask who the audience is and what the task is. Is it someone you know well in a casual moment, or a public or professional setting?",
-          "A council, a job interview and an email to a scientist call for formal English. Friends, cousins and a game are relaxed."
+          "Which ones would give a child a false idea?",
+          "Which one is true, but uses words that the child doesn't know?"
         ]
       },
       {

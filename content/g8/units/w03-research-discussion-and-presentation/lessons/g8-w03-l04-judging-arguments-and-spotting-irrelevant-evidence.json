@@ -69,7 +69,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 10,
     "parentIntro": "Read Oakdale Needs a Tool Library together, and read Keep E-Bikes Off the River Trail aloud, before this game. Keep them nearby, so your child can look back. Your child finds Priya's claim, sorts evidence into relevant and irrelevant, judges the drill statistic, sorts reasoning into sound and flawed, decides what Marcus's collision count is missing and picks a sentence that evaluates rather than lists.",
     "screens": [
       {
@@ -78,97 +78,104 @@
         "show": {"text": "Claim. Support. Sound? Relevant? Sufficient? Irrelevant?"}
       },
       {
+        "type": "sort",
+        "say": "What part of Priya's argument is each card?",
+        "bins": [{"text": "Main claim"}, {"text": "Reason"}, {"text": "Evidence"}],
+        "items": [
+          {"text": "It would save families money.", "bin": 1},
+          {"text": "The library should start a tool library.", "bin": 0},
+          {"text": "The director offered a corner of the basement.", "bin": 2},
+          {"text": "A cordless drill costs about 80 dollars.", "bin": 2},
+          {"text": "The library is ready.", "bin": 1},
+          {"text": "People would use it.", "bin": 1},
+          {"text": "268 of 412 card holders would borrow a tool.", "bin": 2}
+        ],
+        "hints": [
+          "Does the card tell you what Priya wants, why, or how she knows?",
+          "Try \"because\" between two cards. Which one holds the other up?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is each fact relevant to the claim beside it?",
+        "bins": [{"text": "Relevant"}, {"text": "True but beside the point"}],
+        "items": [
+          {"text": "\"People would use it.\" Millbrook lent 3,100 tools in a year.", "bin": 0},
+          {"text": "\"E-bikes make the trail unsafe.\" Lithium mining can harm the land.", "bin": 1},
+          {"text": "\"The trail is too narrow for e-bikes.\" They can go 20 miles an hour.", "bin": 0},
+          {"text": "\"Oakdale needs a tool library.\" Stone tools are 3.3 million years old.", "bin": 1},
+          {"text": "\"Tools will come back.\" Millbrook got 97 percent back on time.", "bin": 0}
+        ],
+        "hints": [
+          "Read it as one sentence, with \"because\" in the middle. Does it prove the claim?",
+          "If the fact were false, would the claim be any weaker?"
+        ]
+      },
+      {
         "type": "choose",
-        "say": "What is Priya's main claim?",
+        "say": "\"The average drill is used for only 13 minutes in its whole life.\" Priya saw this on a poster. What is the fairest judgment?",
         "options": [
-          {"text": "The oldest stone tools are about 3.3 million years old."},
-          {"text": "Millbrook's tool library lent 3,100 tools in its first year."},
-          {"text": "The Oakdale Public Library should start a tool library that lends tools to card holders."}
+          {"text": "It is irrelevant, because the library lends many tools, not only drills."},
+          {"text": "It is false, because nobody uses a drill for so short a time."},
+          {"text": "It is relevant, but too weak until someone finds the source."},
+          {"text": "It is strong, because it gives an exact number."}
         ],
         "answer": 2,
         "hints": [
-          "The main claim is what the whole essay is trying to get the reader to do.",
-          "Two choices are pieces of evidence from inside the essay. What does Priya ask the library to do?"
-        ],
-        "praise": "Yes. Every reason in the essay is supposed to hold up that claim."
+          "Does it have something to do with saving money?",
+          "Who measured it, and how could you check?"
+        ]
       },
       {
-        "type": "sort",
-        "say": "Sort each piece of evidence from the essay and the speech: relevant to its claim, or irrelevant?",
-        "bins": [{"text": "Relevant"}, {"text": "Irrelevant"}],
+        "type": "place",
+        "say": "Name the flaw in each piece of reasoning.",
         "items": [
-          {"text": "268 of 412 card holders said they would borrow a tool at least once a year.", "bin": 0},
-          {"text": "The oldest stone tools ever found are about 3.3 million years old.", "bin": 1},
-          {"text": "Millbrook says 97 percent of its tools came back on time.", "bin": 0},
-          {"text": "E-bikes can reach 20 miles an hour on a trail 8 feet wide.", "bin": 0},
-          {"text": "Lithium for e-bike batteries is mined in ways that can harm the land.", "bin": 1},
-          {"text": "The library director offered a corner of the basement for the tools.", "bin": 0}
+          {"text": "One teenager nearly hit my grandfather, so teenagers on e-bikes are reckless."},
+          {"text": "Without a tool library, Oakdale will become a throwaway town."},
+          {"text": "Everyone knows that riders don't care."},
+          {"text": "There were 9 crashes with e-bikes, so e-bikes are riskier."}
         ],
+        "spots": [
+          {"text": "One case stretched to a whole group"},
+          {"text": "A claim with nothing behind it"},
+          {"text": "A count with nothing to compare it to"},
+          {"text": "A chain of disasters with no evidence"}
+        ],
+        "answer": [0, 3, 1, 2],
         "hints": [
-          "Ask of each one: does it actually prove the specific claim it supports, or is it only about the same general topic?",
-          "Ancient stone tools say nothing about whether Oakdale should lend tools now. Lithium mining says nothing about whether e-bikes are safe on this trail."
+          "How many people did he see? How many does he talk about?",
+          "Which one gives a number, and what is missing beside it?"
         ]
       },
       {
         "type": "choose",
-        "say": "Priya says the average drill is used for only 13 minutes in its whole life. How strong is that evidence?",
+        "say": "Of 14 collisions on the trail, 9 involved e-bikes. Suppose 7 out of every 10 riders were on e-bikes. What does that do to Marcus's evidence?",
         "options": [
-          {"text": "Very strong, because it is a number."},
-          {"text": "Weak: she saw it on a poster, gives no source, and nobody could easily measure it, so a careful reader would need to check it before trusting it."},
-          {"text": "Irrelevant, because drills are not tools."}
+          {"text": "It makes it stronger, because more riders means more danger."},
+          {"text": "It makes it irrelevant, because riders aren't collisions."},
+          {"text": "It makes it weaker, because about 10 would be expected anyway."},
+          {"text": "It changes nothing, because 9 is still more than half."}
         ],
-        "answer": 1,
+        "answer": 2,
         "hints": [
-          "A number is only as good as its source. Who measured it, and how?",
-          "Drills are tools, so it is on topic. But where did the number come from, and how could anyone know it?"
-        ],
-        "praise": "Right. It is relevant, but a number with no source isn't sufficient evidence."
-      },
-      {
-        "type": "sort",
-        "say": "Sort each piece of reasoning: sound, or flawed?",
-        "bins": [{"text": "Sound reasoning"}, {"text": "Flawed reasoning"}],
-        "items": [
-          {"text": "Most card holders surveyed said they would borrow tools, so a tool library would get used.", "bin": 0},
-          {"text": "My grandfather was nearly hit by a teenager on an e-bike, so teenagers on e-bikes are reckless.", "bin": 1},
-          {"text": "Without a tool library, Oakdale will become a throwaway town with overflowing landfills.", "bin": 1},
-          {"text": "Fast bikes on a narrow trail crowded with walkers raise the chance of collisions.", "bin": 0},
-          {"text": "Everyone knows e-bike riders don't care about anyone else.", "bin": 1}
-        ],
-        "hints": [
-          "Check each one: does one example stand for a whole group? Is there a chain of disasters with no evidence? Is everyone knows standing in for proof?",
-          "A survey of many people and the link between speed, a narrow trail and collisions really lead to their conclusions. The other three leap."
+          "If e-bikes were no riskier than other bikes, about how many of the 14 would you expect?",
+          "Is 9 above that number, below it or close to it?"
         ]
       },
       {
         "type": "choose",
-        "say": "Marcus says 9 of the 14 collisions on the trail last summer involved e-bikes. What would you most need to know before calling that evidence sufficient?",
+        "say": "Which sentence evaluates Marcus's argument, and doesn't only describe it?",
         "options": [
-          {"text": "What share of all trail riders were on e-bikes, so you can tell whether they had more collisions than you'd expect."},
-          {"text": "What color the e-bikes were."},
-          {"text": "Nothing. A count always proves the claim."}
-        ],
-        "answer": 0,
-        "hints": [
-          "A count only means something when you compare it with how many chances there were.",
-          "If almost everyone on the trail rode an e-bike, would 9 of 14 be surprising? What if very few did?"
-        ],
-        "praise": "Yes. You need a rate, not just a count, to know whether e-bikes are really riskier."
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence evaluates Marcus's argument instead of just listing it?",
-        "options": [
-          {"text": "Marcus talks about e-bikes, lithium and his grandfather."},
-          {"text": "Marcus's point about lithium mining is irrelevant, because the harm of mining has nothing to do with whether e-bikes are safe on the river trail."},
-          {"text": "Marcus wants to ban e-bikes from the trail."}
+          {"text": "Marcus gives five reasons to ban e-bikes, and one of them is about lithium."},
+          {"text": "His point about speed is his strongest, because the trail is only 8 feet wide."},
+          {"text": "Marcus speaks clearly, and I agree with him about the e-bikes."},
+          {"text": "Marcus says that the trail was never built for speed."}
         ],
         "answer": 1,
         "hints": [
-          "Evaluating means judging a part of the argument and saying because.",
-          "Two choices describe the speech without judging it. Which one names a problem and explains it?"
-        ],
-        "praise": "Exactly. It names irrelevant evidence and explains why it doesn't belong."
+          "Which one judges a part of the argument and gives a reason from the speech?",
+          "Which ones only report, or only give a feeling?"
+        ]
       },
       {
         "type": "done",

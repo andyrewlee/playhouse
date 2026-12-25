@@ -75,7 +75,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 10,
     "parentIntro": "Read the four media pieces and the discussion transcript about the Larkfield data center together before this game. Keep them nearby, so your child can look back. Your child sorts goals by motive, spots what the flyer leaves out, reads the newspaper table, picks a question that connects several speakers, sorts responses to new information and explains what it means to qualify a view.",
     "screens": [
       {
@@ -85,96 +85,96 @@
       },
       {
         "type": "sort",
-        "say": "Sort each goal by its motive.",
+        "say": "What is the motive behind each piece?",
         "bins": [{"text": "Commercial"}, {"text": "Political"}, {"text": "Social"}],
         "items": [
-          {"text": "Northgate Cloud wants the town to approve its building so it can sell data storage.", "bin": 0},
-          {"text": "Dana Ruiz wants people to vote for her in the town council election.", "bin": 1},
-          {"text": "The Maple Hill Neighbors want their streets to stay quiet at night.", "bin": 2},
-          {"text": "The ad shows smiling families to give the company a friendly image.", "bin": 0},
-          {"text": "The flyer says Vote Ruiz in large red letters.", "bin": 1},
-          {"text": "The association asks residents to come to the hearing to protect the neighborhood.", "bin": 2}
+          {"text": "a flyer that says, \"Vote Ruiz for Town Council\"", "bin": 1},
+          {"text": "a sports drink ad with a famous athlete", "bin": 0},
+          {"text": "a video ad from a company that wants to build", "bin": 0},
+          {"text": "a mailer that says, \"Re-elect Mayor Chen\"", "bin": 1},
+          {"text": "a poster from a group that wants to save a wetland", "bin": 2},
+          {"text": "neighbors on the radio asking for quiet nights", "bin": 2}
         ],
         "hints": [
-          "Commercial means money or business. Political means votes or government power. Social means protecting a community or a cause.",
-          "Northgate Cloud is a company. Dana Ruiz is running for office. The Maple Hill Neighbors are residents protecting where they live."
+          "Who made it, and what do they get if you agree: money, votes or help for a cause?",
+          "Is anybody's name on a ballot?"
         ]
       },
       {
         "type": "choose",
-        "say": "The flyer says the data center will use 1 million gallons of water a day. What does the newspaper table show that the flyer leaves out?",
+        "say": "The flyer says the data center will use \"1 MILLION GALLONS of water a day!\" What is the fairest judgment?",
         "options": [
-          {"text": "1 million gallons is the most it would use on the hottest days. On an average day, it would use about 300,000 gallons."},
-          {"text": "Nothing. The flyer gives the full picture."},
-          {"text": "The data center would use no water at all."}
+          {"text": "It is true only of the hottest days, and the flyer hides that."},
+          {"text": "It is accurate and complete, because the table shows the same number."},
+          {"text": "It is a lie, because the real number is 300,000 gallons."},
+          {"text": "It doesn't matter, because water has nothing to do with the vote."}
         ],
         "answer": 0,
         "hints": [
-          "Compare the flyer's number with the table's two water numbers. Is the flyer's number the average or the highest?",
-          "The table gives an average day and a peak day. Which one did the flyer choose, and why might a candidate choose it?"
-        ],
-        "praise": "Right. The flyer picked the peak to make the number sound as big as possible, which fits a political motive."
+          "Which two water numbers does the table give for the data center?",
+          "Which of the two did the flyer choose? Why would a candidate choose it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Larkfield uses about 4 million gallons of water on an average day. About what share would the data center add on an average day, at 300,000 gallons?",
+        "say": "Larkfield uses about 4 million gallons on an average day. The data center would add about 300,000. About what percent is that?",
         "options": [
-          {"text": "About 75 percent"},
-          {"text": "About 7.5 percent"},
-          {"text": "About 0.75 percent"}
+          {"text": "0.75 percent"},
+          {"text": "7.5 percent"},
+          {"text": "13 percent"},
+          {"text": "75 percent"}
         ],
         "answer": 1,
         "hints": [
-          "Find what fraction 300,000 is of 4,000,000. Ten percent of 4,000,000 would be 400,000.",
-          "300,000 is a bit less than 400,000, so the share is a bit less than ten percent."
-        ],
-        "praise": "Yes. 300,000 ÷ 4,000,000 = 0.075, or 7.5 percent. A table lets you check claims like that yourself."
-      },
-      {
-        "type": "choose",
-        "say": "Which question connects the ideas of several speakers in the discussion?",
-        "options": [
-          {"text": "Do you like computers?"},
-          {"text": "Theo, what did you mean?"},
-          {"text": "Aunt Rosa, you said the tax money would help the schools, and Grandpa Lee, you said the water use worries you. Could the town use part of the tax money to protect the water supply?"}
-        ],
-        "answer": 2,
-        "hints": [
-          "A connecting question names more than one speaker's idea and asks how they fit together.",
-          "One choice is off topic, and one asks only one person to repeat. Which question uses two people's points at once?"
-        ],
-        "praise": "Exactly. It brings two different ideas together and moves the discussion toward a solution."
-      },
-      {
-        "type": "sort",
-        "say": "New information: the company will use a cooling system that recycles water. Sort each response.",
-        "bins": [{"text": "Acknowledges and qualifies or justifies"}, {"text": "Ignores or dismisses"}],
-        "items": [
-          {"text": "That's new. If the recycling system cuts water use that much, I'd support it, but only if the town writes it into the permit.", "bin": 0},
-          {"text": "I don't care what they announced.", "bin": 1},
-          {"text": "That helps with water, but I still oppose it because nobody has answered the noise problem from the radio interview.", "bin": 0},
-          {"text": "Whatever. I was right anyway.", "bin": 1},
-          {"text": "That's new, and it lowers my worry about water, so I'm less strongly against it now.", "bin": 0}
-        ],
-        "hints": [
-          "A good response says the new information out loud, then either adds a condition, changes how strongly you feel, or explains with evidence why your view stays.",
-          "Saying I don't care or I was right anyway skips the new information. The other three each deal with it."
+          "What is 10 percent of 4 million? Is 300,000 more or less than that?",
+          "How many 300,000s would it take to make about 4 million? Is the share nearer to a half, a tenth or a hundredth?"
         ]
       },
       {
         "type": "choose",
-        "say": "What does it mean to qualify your view?",
+        "say": "Which question connects what two speakers said and moves the talk forward?",
         "options": [
-          {"text": "To keep your view but add a limit or condition because of new evidence, like only if."},
-          {"text": "To refuse to change anything you said."},
-          {"text": "To agree with whoever spoke last."}
+          {"text": "Aunt Rosa, how much money would the schools get?"},
+          {"text": "Grandpa Lee, do you agree with Aunt Rosa or with Theo?"},
+          {"text": "Could some of the taxes Aunt Rosa wants pay for the water protection Grandpa Lee wants?"},
+          {"text": "Aunt Rosa likes the taxes, and Grandpa Lee is worried about water, right?"}
         ],
-        "answer": 0,
+        "answer": 2,
         "hints": [
-          "Qualifying is in between keeping your view exactly and dropping it.",
-          "Think of the response that said I'd support it, but only if the town writes it into the permit."
+          "Which ones ask for one fact, for a side or only for a repeat?",
+          "Which one puts two ideas together to make a new one?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "New information: the company will recycle its cooling water. How does each speaker treat it?",
+        "bins": [{"text": "Qualifies"}, {"text": "Justifies"}, {"text": "Ignores or stops short"}],
+        "items": [
+          {"text": "\"Well, that changes things.\"", "bin": 2},
+          {"text": "\"Good for the water, but I'm still opposed. Nobody has dealt with the noise.\"", "bin": 1},
+          {"text": "\"That lowers my worry, so I'm less strongly against it.\"", "bin": 0},
+          {"text": "\"Then I'd support it, but only if the permit requires it.\"", "bin": 0},
+          {"text": "\"I was right anyway.\"", "bin": 2}
         ],
-        "praise": "Yes. Qualifying shows you listened and that your view follows the evidence."
+        "hints": [
+          "Does the speaker add a limit or change how strongly they feel?",
+          "If the view stays the same, does the speaker say why, using evidence?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which piece would you trust most for the facts about water, and why?",
+        "options": [
+          {"text": "The ad, because the company knows its own building best"},
+          {"text": "The flyer, because it warns people about a danger"},
+          {"text": "The interview, because the speaker visited a data center"},
+          {"text": "The table, because it shows both the average and the peak"}
+        ],
+        "answer": 3,
+        "hints": [
+          "Which makers gain something if you look at only one side?",
+          "Which one gives you enough to check the others?"
+        ]
       },
       {
         "type": "done",
