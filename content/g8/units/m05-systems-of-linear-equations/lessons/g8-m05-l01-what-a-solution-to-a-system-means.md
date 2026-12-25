@@ -44,6 +44,8 @@ About 10 minutes.
 
 **Your child:** "Round 0: 8 and 2. Round 1: 10 and 6. Round 2: 12 and 10. Round 3: 14 and 14! Round 4: 16 and 18. B passed A." If they keep pouring past the tie without noticing, point at row 3: "Look at these two numbers."
 
+**Tip:** If they say "we did this with the jars", they're right. Skip the pouring, let them fill in the table in their head, and use the time for the graph. That is what's new.
+
 **Say:** "So after 3 rounds both cups hold 14 beans. As an ordered pair, round first and beans second, that's (3, 14)."
 
 ### Step 3. Plot: two lines from one table (8 min)

@@ -67,4 +67,4 @@ Whatever the method, test the equation with *both* points. If both fit, it's the
 
 ## Where this fits
 
-In Grade 7 your child worked with y = kx, which is the same thing as y = mx with a different letter. Next they'll solve linear equations, and later find where two lines cross. If slope isn't clicking, use a staircase: measure how high one step is and how deep, and divide. It's a slope you can stand on.
+In Grade 7 your child worked with y = kx, which is the same thing as y = mx with a different letter. Next they'll solve linear equations, and later find where two lines cross. If slope isn't clicking, measure a real one, such as one stair or a ramp: how high it goes and how far across, and divide.

@@ -155,9 +155,9 @@ Each player secretly picks whole-dollar prices from $1 to $9 for two snacks at a
 
 ### Catch-Up Race (8 min)
 
-**You need:** masking tape or chalk, a hallway or driveway
+**You need:** masking tape or chalk and a hallway or driveway, or grid paper and two coins
 
-Mark a starting line. On each clap, the leader, who starts 6 steps ahead, takes 1 step and the chaser takes 2. Before anyone moves, your child writes the system for steps from the line after t claps (s = t + 6 and s = 2t) and predicts the clap and the spot where the chaser catches up. Then clap it out and see. Change the head start or the step counts and predict again.
+Mark a starting line. On each clap, the leader, who starts 6 steps ahead, takes 1 step and the chaser takes 2. (On grid paper, move the coins one square for each step.) Before anyone moves, your child writes the system for steps from the line after t claps (s = t + 6 and s = 2t) and predicts the clap and the spot where the chaser catches up. Then clap it out and see. Change the head start or the step counts and predict again.
 
 ## Connect to life
 

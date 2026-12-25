@@ -40,9 +40,9 @@ About 15 minutes.
 
 ### Step 2. Walk: two walkers, two records (10 min)
 
-**Do:** Your child walks at a normal pace from the start line to the 5-meter mark while you time it, then walks the full 10 meters. Your child writes a table: seconds and meters. Then you do a slow "museum walk" over the 10 meters while your child times you, and your child plots your walk as a graph, a line from (0, 0) through your one point.
+**Do:** Your child goes at an everyday pace, on foot or on wheels, from the start line to the 5-meter mark while you time it, then does the full 10 meters. Your child writes a table: seconds and meters. Then you do a slow "museum walk" over the 10 meters while your child times you, and your child plots your walk as a graph, a line from (0, 0) through your one point.
 
-**Say:** "Keep a steady pace, as if you're walking to the kitchen, not racing."
+**Say:** "Keep a steady pace, as if you're going to the kitchen, not racing."
 
 **Your child:** A table such as 4 seconds for 5 meters and 8 seconds for 10 meters. For your walk, a point like (10, 10). If the times don't double exactly, say so: real walking wobbles, and the longer walk gives the more trustworthy rate.
 

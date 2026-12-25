@@ -169,7 +169,7 @@ Flip a target card, such as 61. Each player secretly writes a guess for its squa
 
 **You need:** masking tape, a tape measure in centimeters, a calculator for squaring only
 
-Each player picks a secret area: 2, 3 or 5 square meters. Without the square root key, they squeeze the side to the hundredths (2 square meters needs sides of about 1.41 meters, 3 needs 1.73, 5 needs 2.24), then tape that square on the floor. Then swap: each player measures the other's square, squares the side, and names the secret area. If there's room, stand inside each one: the 2-square-meter square holds about the same floor as a single bed.
+Each player picks a secret area: 2, 3 or 5 square meters. Without the square root key, they squeeze the side to the hundredths (2 square meters needs sides of about 1.41 meters, 3 needs 1.73, 5 needs 2.24), then tape that square on the floor. Then swap: each player measures the other's square, squares the side, and names the secret area. See how much of your family fits inside each one: the 2-square-meter square holds about the same floor as a single bed.
 
 ## Connect to life
 

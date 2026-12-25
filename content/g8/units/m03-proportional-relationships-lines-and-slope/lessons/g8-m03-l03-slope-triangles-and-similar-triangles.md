@@ -30,7 +30,7 @@ About 15 minutes.
 
 ### Step 1. Predict: is the ramp steeper at the top? (4 min)
 
-**Do:** Have your child crouch to eye level with the table and look at the ramp from the side.
+**Do:** Your child looks at the ramp from the side, with their eyes level with the table.
 
 **Say:** "Is it steeper near the top or near the bottom? Write your prediction down."
 
@@ -64,7 +64,7 @@ About 15 minutes.
 
 ### Step 4. Tilt: down, flat and straight up (8 min)
 
-**Do:** Your child walks to the other side of the table and reads the ramp left to right again.
+**Do:** Your child goes to the other side of the table and reads the ramp left to right again.
 
 **Say:** "From here the ramp goes down as you read to the right. What is its slope now?"
 
@@ -151,11 +151,11 @@ Together, draw a flowchart that starts with "Get two points (x1, y1) and (x2, y2
 
 Make six families of four cards, each card a small slope triangle labeled with its rise and run. Each family is four sizes of one slope: 2/3 (2 and 3, 4 and 6, 6 and 9, 8 and 12), and the same way for 3/2, −2/3, 1/2 and 1, plus four flat ones with a rise of 0. Deal 5 cards to each player and lay 4 face up in the middle. On your turn, take a middle card that has the same slope as a card in your hand, lay the twins down and say the scale factor ("the big one is the small one times 3"). If you can't, draw from the pile and discard one card face up into the middle. A challenged pair that is wrong goes back, and you skip your next turn. First to lay down 3 pairs wins. Watch the traps: 2/3 and 3/2 are not twins, and neither are 2/3 and −2/3.
 
-### Stair Slope (6 min)
+### Stairs to Ramp (8 min)
 
 **You need:** a tape measure, paper and a pencil
 
-Find a staircase. Your child measures one step's rise (height) and run (depth, front to back) in centimeters and finds rise ÷ run. Then they measure three steps at once, from the bottom of the first to the top of the third, as one big slope triangle. Ask "Is the big triangle's slope the same as one step's? Why? What if one step had a different rise?" Most indoor stairs come out between about 0.6 and 0.8.
+Find a staircase. Your child measures one step's rise (height) and run (depth, front to back) in centimeters and finds rise ÷ run. Then they measure three steps at once, from the bottom of the first to the top of the third, as one big slope triangle. Ask "Is the big triangle's slope the same as one step's? Why?" Most indoor stairs come out between about 0.6 and 0.8. Then your child is the engineer: "Design a ramp for these three steps. In the United States a new public ramp may rise at most 1 for every 12 across. How far across must it go?" (12 times the rise: for 54 centimeters, 648 centimeters, about 6.5 meters.) "Where would you put it?"
 
 ## Connect to life
 

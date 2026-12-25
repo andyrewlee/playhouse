@@ -36,6 +36,19 @@ Teaching more than one child? [How to fit two or three into one day](#/help?at=h
 - **Answers that come from somewhere else.** A chatbot or an answer site can do the page in seconds, and your child learns nothing from it. It can also sound sure and be wrong. Say so early and calmly, and agree that they can ask you for help, or ask for less, but don't hand in what they can't explain.
 - **Planning the week.** Your child can run most of the week now. Agree what will be finished by Friday, check in once a day, and let a small mess teach something before you step in.
 
+## If you learned math in another country
+
+The math is the same. The marks may not be. In these lessons:
+
+- **3.5** has a point where you may write 3,5. A comma only splits up a big number: 1,250,000.
+- **÷** or a fraction bar means divide, where you may write a colon. Here a colon is a ratio, such as 3:4.
+- **2 1/2** means two and a half, not 2 times 1/2. But 3x does mean 3 times x.
+- **A bar over digits** means that they repeat, where you may put them in brackets.
+- **Long division** has the number you divide by on the left and the answer on top.
+- **y = mx + b** is a line. You may know it as y = kx + b, y = ax + b or y = mx + c. The number with x is called the **slope**. You may call it the gradient.
+
+Your way isn't wrong. Show your child both, and let them choose one for the page. When they say "that's not how you do it", compare the two together. Seeing why both work is good math.
+
 ## When a day goes wrong
 
 - **"I can't", or "I'm just bad at this."** Don't argue with the feeling. Ask, "Show me the last line you're sure of," and start from there. Being stuck for five or ten minutes is part of the work at this age, so give it that long before you help. Then give one hint from "If your child is stuck". If you are both stuck, read "Learn it yourself first" together, or leave it until tomorrow. Try not to say that you were bad at it too. It sounds kind, and it tells them they may give up.

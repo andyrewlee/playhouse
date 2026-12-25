@@ -152,7 +152,7 @@ Write target slopes on cards: 1/2, 2/3, 1, 1.5, 2 and 3. Flip a target card. On 
 
 **You need:** a phone stopwatch, grid paper, two colored pencils
 
-Your child finds their pulse at the wrist or neck and counts beats for 10, 20 and 30 seconds while you call time. They plot beats against seconds from (0, 0) and find the slope in beats per second. Then they do 30 jumping jacks, count again, and graph the new line on the same grid in the other color. Ask "Which line is steeper? What does its slope say about your heart right now? Why aren't the points exactly on a line?"
+Your child finds their pulse at the wrist or neck and counts beats for 10, 20 and 30 seconds while you call time. They plot beats against seconds from (0, 0) and find the slope in beats per second. Then they get their heart going for a minute (jumping jacks, fast punches in the air), count again, and graph the new line on the same grid in the other color. Ask "Which line is steeper? What does its slope say about your heart right now? Why aren't the points exactly on a line?"
 
 ## Connect to life
 
