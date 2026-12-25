@@ -146,7 +146,7 @@ Each player draws four cards and arranges them as two factors, _._ × _._, to ge
 
 ### Recipe Stretch (10 min)
 
-**You need:** a family recipe with at least four ingredients, measuring cups, paper, a pencil
+**You need:** a recipe with at least four ingredients, measuring cups, paper, a pencil
 
 Pick a recipe and a scale factor together, such as 1.5 batches for a bigger crowd or 2.5 for a bake sale. Your child multiplies every ingredient (0.75 cup of oats × 1.5 = 1.125 cups, 2.25 cups of flour × 1.5 = 3.375 cups), estimates each one first, and decides how to measure an amount like 1.125 cups with real cups (1 cup and 2 tablespoons). If the day allows, make the stretched recipe for real.
 

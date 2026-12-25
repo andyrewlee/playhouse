@@ -26,7 +26,7 @@ Two players (your child and a grown-up or sibling) take opposite sides of the de
 
 **You need:** 6 sheets of paper folded and stapled into a booklet, a pencil, colored pencils, a nonfiction book if your child needs more facts
 
-Your child picks something they know better than anyone in the house: a sport, a pet, a game's rules, how to make a favorite snack. The booklet has a cover, an introduction page, two or three section pages (each with a heading, facts, a definition, a detail with a number or a description, and a labeled drawing), a concluding page and a small glossary at the back. Inside each section, the facts are linked with also, another, and, more or but. When it's done, your child gives the book to a relative or a younger cousin, who writes one question on a sticky note that the book doesn't answer yet. Your child adds the answer as a new page. Leave out private details such as your address or a school name.
+Your child picks something they know better than anyone in the house: a sport, a pet, a game's rules, how to make a favorite snack. The booklet has a cover, an introduction page, two or three section pages (each with a heading, facts, a definition, a detail with a number or a description, and a labeled drawing), a concluding page and a small glossary at the back. Inside each section, the facts are linked with also, another, and, more or but. When it's done, your child gives the book to a relative, a friend or a younger child, who writes one question on a sticky note that the book doesn't answer yet. Your child adds the answer as a new page. Leave out private details such as your address or a school name.
 
 **Make it easier:** Two sections instead of three, with one definition in the whole book.
 
