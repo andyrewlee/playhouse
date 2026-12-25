@@ -167,11 +167,11 @@
         "type": "choose",
         "say": "A ball is dropped from 100 centimeters and bounces to 55. Where is the rest of its energy?",
         "options": [
-          {"text": "It was used up."},
+          {"text": "It was used up, so there isn't any more of it."},
           {"text": "Still in the ball, waiting for the next bounce"},
           {"text": "It went back into the hand that dropped it."},
-          {"text": "In the floor, the ball and the air, as warmth and sound"},
-          {"text": "Gravity took it away."}
+          {"text": "In the floor and the air, as warmth and sound"},
+          {"text": "Gravity took it away as the ball went up again."}
         ],
         "answer": 3,
         "hints": [
@@ -199,10 +199,10 @@
         "type": "choose",
         "say": "A skater rolls uphill and slows down. Where is most of the energy going?",
         "options": [
-          {"text": "Into making the wheels heavier"},
-          {"text": "Nowhere. It is running out."},
-          {"text": "Into the skater's legs"},
-          {"text": "Into the air as light"},
+          {"text": "Into making the wheels heavier on the hill"},
+          {"text": "Nowhere. It is running out as the skater climbs."},
+          {"text": "Into the skater's legs, to be used later"},
+          {"text": "Into the air, as light too faint to see"},
           {"text": "Into energy stored by getting higher"}
         ],
         "answer": 4,
@@ -215,11 +215,11 @@
         "type": "choose",
         "say": "For every 100 units of energy that pump water up to the lake, 79 come back as electricity. What about the other 21?",
         "options": [
-          {"text": "They were destroyed inside the mountain."},
-          {"text": "They are still in the upper lake."},
-          {"text": "They warmed the water, pipes and machines, and made noise."},
-          {"text": "They came back as extra water."},
-          {"text": "Someone measured it wrong."}
+          {"text": "They were destroyed by the machines in the mountain."},
+          {"text": "They are still in the upper lake, waiting to fall."},
+          {"text": "They warmed the water and machines and made noise."},
+          {"text": "They came back as extra water in the lower lake."},
+          {"text": "Someone measured it wrong, since all 100 must come back."}
         ],
         "answer": 2,
         "hints": [

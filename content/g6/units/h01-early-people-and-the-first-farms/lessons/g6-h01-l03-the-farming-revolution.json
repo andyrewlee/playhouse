@@ -136,11 +136,11 @@
         "type": "choose",
         "say": "Why couldn't a big farming village go back to gathering wild food?",
         "options": [
-          {"text": "Everyone had forgotten what plants were."},
+          {"text": "Everyone had forgotten which plants were safe."},
           {"text": "There were too many people for the wild food."},
-          {"text": "Wild food had become poisonous."},
-          {"text": "A law said that they must farm."},
-          {"text": "They liked grinding grain."}
+          {"text": "The wild food had all become poisonous."},
+          {"text": "A law said that they must go on farming."},
+          {"text": "They liked bread better than wild food."}
         ],
         "answer": 1,
         "hints": [

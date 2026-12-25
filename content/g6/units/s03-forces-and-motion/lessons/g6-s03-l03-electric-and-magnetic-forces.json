@@ -179,9 +179,9 @@
         "say": "Two balloons are rubbed on the same sweater and hung close together. What will they do, and why?",
         "options": [
           {"text": "Pull together, because both are charged"},
-          {"text": "Push apart, because they have the same kind of charge"},
+          {"text": "Push apart, because their charges are alike"},
           {"text": "Push apart, because they are full of air"},
-          {"text": "Nothing, because rubber isn't a metal"},
+          {"text": "Nothing, because rubber isn't a metal at all"},
           {"text": "Pull together, because opposites attract"}
         ],
         "answer": 1,
@@ -238,11 +238,11 @@
         "type": "choose",
         "say": "Which question could you test with the nail, the wire and the clips?",
         "options": [
-          {"text": "Why do magnets like iron?"},
+          {"text": "Why do magnets pull on iron but not on copper?"},
           {"text": "Are electromagnets better than other magnets?"},
-          {"text": "Who found the first magnet?"},
-          {"text": "What happens to the number of clips if I use a thicker nail?"},
-          {"text": "What is a field really made of?"}
+          {"text": "Who found the first magnet, and where was it?"},
+          {"text": "Does a thicker nail pick up more clips?"},
+          {"text": "What is a magnetic field really made of?"}
         ],
         "answer": 3,
         "hints": [
@@ -254,10 +254,10 @@
         "type": "choose",
         "say": "The bees chose the charged flowers about 81 times in 100. Then the scientists switched off only the charge, and the bees went back to guessing. Why was that step so important?",
         "options": [
-          {"text": "It gave the bees a rest."},
-          {"text": "It proved that bees like sugar."},
-          {"text": "It made the flowers safer."},
-          {"text": "It showed that bees learn slowly."},
+          {"text": "It gave the bees a rest between the two tests."},
+          {"text": "It proved that bees like sugar more than bitter drops."},
+          {"text": "It made the flowers safer for the bees to land on."},
+          {"text": "It showed that bees forget what they have learned."},
           {"text": "It ruled out smell and color as the reason."}
         ],
         "answer": 4,
@@ -270,10 +270,10 @@
         "type": "choose",
         "say": "You move a compass around a magnet on a table. Which result is evidence of a field?",
         "options": [
-          {"text": "The needle turns in a pattern, though nothing touches it."},
-          {"text": "The compass is round."},
-          {"text": "The needle is painted red."},
-          {"text": "The magnet feels cold."},
+          {"text": "The needle turns, though nothing touches it."},
+          {"text": "The needle stays still, wherever you put it."},
+          {"text": "The needle moves when you bump the table."},
+          {"text": "The magnet feels colder than the compass."},
           {"text": "The needle always points the same way."}
         ],
         "answer": 0,

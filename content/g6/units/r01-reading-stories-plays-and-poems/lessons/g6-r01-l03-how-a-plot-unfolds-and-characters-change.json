@@ -93,11 +93,11 @@
         "type": "choose",
         "say": "Which event is the climax, and why?",
         "options": [
-          {"text": "Ruth paints his name, because it is the end of the story."},
-          {"text": "Caleb tips over on Thursday, because he falls in the water."},
-          {"text": "Caleb paddles out to the girl, because the tension is highest and he could still freeze."},
-          {"text": "The wind comes up, because that is when the weather changes."},
-          {"text": "Caleb remembers the canoe, because it is the saddest part."}
+          {"text": "Ruth paints his name on the board, because it is the very last thing in the story."},
+          {"text": "Caleb tips over on Thursday, because that is when he falls in the cold water."},
+          {"text": "Caleb paddles out to the girl, because the tension is highest there."},
+          {"text": "The wind comes up, because that is when the weather starts to change."},
+          {"text": "Caleb remembers the canoe, because that was the worst day of his life."}
         ],
         "answer": 2,
         "hints": [
@@ -159,10 +159,10 @@
         "say": "Lena writes, \"By Saturday, Caleb isn't scared of the water anymore.\" Which sentence fits the evidence better?",
         "options": [
           {"text": "Caleb still remembers his fear, but he acts anyway."},
-          {"text": "Caleb was never really scared."},
-          {"text": "Caleb is just as stuck as he was on Monday."},
-          {"text": "Caleb is brave because Ruth tells him to go."},
-          {"text": "Lena is right."}
+          {"text": "Caleb was never scared; he only said that he was."},
+          {"text": "Caleb is just as stuck as he was on Monday morning."},
+          {"text": "Caleb is brave now because Ruth tells him to go."},
+          {"text": "Lena is right. He couldn't have gone if he was scared."}
         ],
         "answer": 0,
         "hints": [
@@ -174,11 +174,11 @@
         "type": "choose",
         "say": "Why does the author make the radio give only static?",
         "options": [
-          {"text": "To show that Ruth is careless."},
-          {"text": "To explain how radios work near water."},
-          {"text": "So the reader forgets about Ruth."},
-          {"text": "So Caleb has to decide by himself, and the tension climbs."},
-          {"text": "To give Caleb time to rest."}
+          {"text": "To show that Ruth is careless about her job."},
+          {"text": "To show that radios don't work well near water."},
+          {"text": "So the reader forgets about Ruth for a while."},
+          {"text": "So Caleb has to decide by himself what to do."},
+          {"text": "To show that Caleb doesn't know how to use it."}
         ],
         "answer": 3,
         "hints": [

@@ -177,10 +177,10 @@
         "type": "choose",
         "say": "The burner is on, but the thermometer stays at 0 °C. Where is the heat going?",
         "options": [
-          {"text": "into making the molecules bigger"},
-          {"text": "into making the molecules faster"},
-          {"text": "into pulling the molecules out of their places"},
-          {"text": "It is turning into cold."},
+          {"text": "into making the molecules swell up bigger"},
+          {"text": "into making the molecules move faster"},
+          {"text": "into pulling the molecules out of place"},
+          {"text": "into the ice, where it is turned into cold"},
           {"text": "nowhere, because the ice blocks it"}
         ],
         "answer": 2,
@@ -236,11 +236,11 @@
         "type": "choose",
         "say": "A drinks stand can cool bottles with 5 pounds of ice at 0 °C or 5 pounds of water at 0 °C. Which is better, and why?",
         "options": [
-          {"text": "the ice, because it is colder"},
+          {"text": "the ice, because ice is always colder than water"},
           {"text": "the water, because it touches more of the bottle"},
-          {"text": "Neither, because both are at 0 °C."},
-          {"text": "the ice, because it takes in a lot of heat as it melts"},
-          {"text": "the water, because it freezes"}
+          {"text": "Neither, because both of them are at 0 °C."},
+          {"text": "the ice, because it takes in heat as it melts"},
+          {"text": "the water, because it gives off cold as it freezes"}
         ],
         "answer": 3,
         "hints": [

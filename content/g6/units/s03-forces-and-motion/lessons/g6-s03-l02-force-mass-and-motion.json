@@ -190,10 +190,10 @@
         "type": "choose",
         "say": "A sled is already sliding. You pull with 40 newtons, and friction pulls back with 40. What does the sled do?",
         "options": [
-          {"text": "It stops at once."},
-          {"text": "It slows down bit by bit."},
-          {"text": "It speeds up."},
-          {"text": "It slides backward."},
+          {"text": "It stops at once, because the forces cancel."},
+          {"text": "It slows down bit by bit until it stops."},
+          {"text": "It speeds up, because you are still pulling."},
+          {"text": "It slides backward, the way friction pulls."},
           {"text": "It keeps going at the same speed."}
         ],
         "answer": 4,
@@ -223,10 +223,10 @@
         "say": "Jada slides a heavy sled down an icy hill and a light sled down a grassy one. The heavy sled wins. What can she say?",
         "options": [
           {"text": "Heavy sleds are faster than light ones on any hill."},
-          {"text": "Light sleds are faster."},
-          {"text": "Nothing about mass yet, because two things were different."},
-          {"text": "Ice doesn't matter."},
-          {"text": "She needs a third hill."}
+          {"text": "Light sleds are faster than heavy ones on ice."},
+          {"text": "Nothing about mass yet, because the hills differed."},
+          {"text": "Ice doesn't matter, because the heavy sled won."},
+          {"text": "Mass and ice both help, by the same amount."}
         ],
         "answer": 2,
         "hints": [

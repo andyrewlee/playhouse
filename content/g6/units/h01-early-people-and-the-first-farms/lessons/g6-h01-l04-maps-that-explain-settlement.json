@@ -103,11 +103,11 @@
         "say": "Each dot is a village. A river runs up the map at 5 across. It rains plenty in the west and hardly at all in the east. One village doesn't fit the pattern. What is the best next step?",
         "look": {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 1, "y": 8}, {"x": 2, "y": 5}, {"x": 3, "y": 7}, {"x": 6, "y": 6}, {"x": 6, "y": 2}, {"x": 9, "y": 4}]}},
         "options": [
-          {"text": "Look for something the map doesn't show, such as a spring."},
-          {"text": "Rub it out, because it spoils the pattern."},
-          {"text": "Move it next to the river."},
+          {"text": "Look for something not on the map, such as a spring."},
+          {"text": "Rub it out, because it spoils a clear pattern."},
+          {"text": "Move it next to the river, where it should be."},
           {"text": "Decide that the whole pattern is wrong."},
-          {"text": "Say that the villagers didn't need water."}
+          {"text": "Say that the villagers there didn't need water."}
         ],
         "answer": 0,
         "hints": [
@@ -153,10 +153,10 @@
         "say": "You want to know if a town grew because of a railroad. Which layer would help most?",
         "options": [
           {"text": "the average summer temperature"},
-          {"text": "the rail lines, with the year each was built"},
-          {"text": "the names of the streets"},
-          {"text": "the height of the hills"},
-          {"text": "where the parks are"}
+          {"text": "the rail lines, with dates for each"},
+          {"text": "the names of the streets downtown"},
+          {"text": "the height of the hills around it"},
+          {"text": "where the parks and schools are"}
         ],
         "answer": 1,
         "hints": [

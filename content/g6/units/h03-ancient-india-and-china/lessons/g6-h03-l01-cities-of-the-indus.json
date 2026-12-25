@@ -102,11 +102,11 @@
         "type": "choose",
         "say": "Which find would help most to crack the Indus script?",
         "options": [
-          {"text": "a seal with a prettier animal"},
+          {"text": "a seal with a clearer animal and no signs"},
           {"text": "twenty more seals with two signs each"},
-          {"text": "one message in Indus signs and in a script we can read"},
-          {"text": "a stone with a single huge sign"},
-          {"text": "a modern painting of the city"}
+          {"text": "one message in Indus and in a known script"},
+          {"text": "a stone with a single huge sign on it"},
+          {"text": "a modern painting of the city's people"}
         ],
         "answer": 2,
         "hints": [
@@ -134,11 +134,11 @@
         "type": "choose",
         "say": "A building was named the \"Great Granary\", but no grain has been found in it. What went wrong with the name?",
         "options": [
-          {"text": "It was too short."},
+          {"text": "The name was too long for people to remember."},
           {"text": "A guess was written down as if it were a fact."},
           {"text": "The people who lived there chose it."},
-          {"text": "The diggers lost the grain."},
-          {"text": "Nothing. Old names are always right."}
+          {"text": "The diggers found grain there and then lost it."},
+          {"text": "Nothing. A name in a book must have been proved."}
         ],
         "answer": 1,
         "hints": [

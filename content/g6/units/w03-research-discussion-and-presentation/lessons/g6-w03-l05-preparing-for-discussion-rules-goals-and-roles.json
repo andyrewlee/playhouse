@@ -148,11 +148,11 @@
         "type": "choose",
         "say": "Your partner says, \"It just seems wrong.\" Which reply probes the idea?",
         "options": [
-          {"text": "Which part seems wrong: the cost, or the habitat problem in paragraph 7?"},
-          {"text": "Okay. Next question."},
+          {"text": "Which part seems wrong: the cost, or the lost habitat?"},
+          {"text": "Okay, that's fine. Let's go on to the next question."},
           {"text": "No, it doesn't. You're wrong, and everybody knows it."},
-          {"text": "You always say that."},
-          {"text": "I read the article twice."}
+          {"text": "You always say that when we talk about animals."},
+          {"text": "I read the whole article twice, and I marked it up."}
         ],
         "answer": 0,
         "hints": [

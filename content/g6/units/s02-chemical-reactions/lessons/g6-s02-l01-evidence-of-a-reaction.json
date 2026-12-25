@@ -220,11 +220,11 @@
         "type": "choose",
         "say": "A white powder goes into a clear liquid. Which clue is the strongest evidence of a new substance?",
         "options": [
-          {"text": "A yellow solid sinks, and it acts like neither starting thing."},
-          {"text": "The cup looks fuller."},
+          {"text": "A yellow solid sinks, and it acts like neither one."},
+          {"text": "The cup looks fuller than it did before."},
           {"text": "The powder disappears, and you can't see any of it."},
-          {"text": "The liquid swirls."},
-          {"text": "There are a few bubbles."}
+          {"text": "The liquid swirls and goes cloudy for a moment."},
+          {"text": "There are a few bubbles around the powder."}
         ],
         "answer": 0,
         "hints": [
@@ -236,11 +236,11 @@
         "type": "choose",
         "say": "Iron is gray, bends and is pulled by a magnet. A mystery solid is orange, crumbles and is hardly pulled. Neither dissolves in water. Which fact does NOT help you decide if it's a new substance?",
         "options": [
-          {"text": "the change in color"},
+          {"text": "the change in color, from gray to orange"},
           {"text": "how it crumbles or bends"},
           {"text": "how a magnet acts on it"},
-          {"text": "that neither dissolves in water"},
-          {"text": "All of them help."}
+          {"text": "that neither one dissolves in water"},
+          {"text": "None. All four of them help."}
         ],
         "answer": 3,
         "hints": [
@@ -252,10 +252,10 @@
         "type": "choose",
         "say": "Ravi says, \"The sugar disappeared in the water, so it was a reaction.\" What is the best reply?",
         "options": [
-          {"text": "You're right. It's gone."},
-          {"text": "The water is still sweet, so the sugar is still there."},
+          {"text": "You're right. Nobody can see it, so it's gone."},
+          {"text": "The water is sweet, so the sugar is still there."},
           {"text": "It didn't fizz, so it can't be a reaction."},
-          {"text": "Sugar is white, so it can't react."},
+          {"text": "Sugar is white, so it can't react with water."},
           {"text": "It would be a reaction if the water were hot."}
         ],
         "answer": 1,

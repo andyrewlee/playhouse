@@ -99,10 +99,10 @@
         "say": "Which fact does Telling A leave out that would make the crowd look less innocent?",
         "options": [
           {"text": "People threw snowballs, ice and sticks."},
-          {"text": "It happened on March 5."},
-          {"text": "Five people died."},
-          {"text": "Soldiers fired."},
-          {"text": "It happened on King Street."}
+          {"text": "It happened on a Monday evening in March."},
+          {"text": "Five people from the town were killed."},
+          {"text": "Soldiers fired upon the people there."},
+          {"text": "It all happened on King Street in Boston."}
         ],
         "answer": 0,
         "hints": [
@@ -147,10 +147,10 @@
         "type": "choose",
         "say": "Telling B says that \"some of the rioters were killed.\" What two things does the writer do there?",
         "options": [
-          {"text": "Gives the exact number and a calm word"},
+          {"text": "Gives the exact number of dead and a calm word for them"},
           {"text": "Uses a fact from the trial and a fact from the jury"},
           {"text": "Blames the soldiers and praises the crowd"},
-          {"text": "Hides the number of dead and uses a loaded word for the crowd"},
+          {"text": "Hides the number of dead and picks a loaded word"},
           {"text": "Tells about Crispus Attucks and Captain Preston"}
         ],
         "answer": 3,
@@ -172,7 +172,7 @@
         "answer": 4,
         "hints": [
           "Which sentence could a Patriot and a Loyalist both check and accept?",
-          "Look for words like cruel, wild and brave. Which sentence has none?"
+          "Which words in each sentence show how somebody felt about it?"
         ]
       },
       {

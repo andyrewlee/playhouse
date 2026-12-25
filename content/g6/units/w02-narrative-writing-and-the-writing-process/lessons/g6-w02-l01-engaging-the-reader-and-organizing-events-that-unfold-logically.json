@@ -93,7 +93,7 @@
         "options": [
           {"text": "This is a story about the worst camping trip ever. You won't believe it."},
           {"text": "On our second night at Lake Ridley, I woke to find my sister's sleeping bag floating."},
-          {"text": "It was a dark night, and something was very, very wrong."},
+          {"text": "It was a dark and windy night, and something at the lake was very, very wrong."},
           {"text": "My name is Ana. I am twelve. I have a sister. We like camping."},
           {"text": "Camping is popular, and millions of families go every summer."}
         ],
@@ -123,10 +123,10 @@
         "say": "Dad says that Leo listens to stories better than rules. Leo drags out cardboard animals. Why did the writer put both on the first page?",
         "options": [
           {"text": "So the shadow show later feels earned, not lucky"},
-          {"text": "To show that Leo is messy"},
-          {"text": "To make the first page longer"},
-          {"text": "To show that Sam likes the animals"},
-          {"text": "To warn the reader about the storm"}
+          {"text": "To show that Leo is messy and won't follow rules"},
+          {"text": "To describe Leo before the exciting part starts"},
+          {"text": "To show that Sam likes the animals as much as Leo"},
+          {"text": "To warn the reader that a storm is on its way"}
         ],
         "answer": 0,
         "hints": [
@@ -187,11 +187,11 @@
         "type": "choose",
         "say": "Your partner says your opening is slow. Which choice is a new approach?",
         "options": [
-          {"text": "Check the spelling in the first paragraph."},
-          {"text": "Add three more sentences about the weather."},
-          {"text": "Pick a font that stands out."},
-          {"text": "Change \"big\" to \"very big.\""},
-          {"text": "Start with a line of dialogue at the moment things go wrong."}
+          {"text": "Check the spelling and commas in the first paragraph."},
+          {"text": "Add three more sentences about the weather that day."},
+          {"text": "Pick a font that stands out more on the page."},
+          {"text": "Change every \"big\" to \"very big\" and \"enormous.\""},
+          {"text": "Start with dialogue, just as things go wrong."}
         ],
         "answer": 4,
         "hints": [

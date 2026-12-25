@@ -177,11 +177,11 @@
         "type": "choose",
         "say": "Compare the two sentences. A: The mayor cleaned up the park. B: The mayor herself cleaned up the park. What does B add?",
         "options": [
-          {"text": "It says the mayor cleaned the park alone."},
-          {"text": "It says the mayor got clean."},
-          {"text": "It stresses that it was the mayor, which may surprise you."},
-          {"text": "It adds nothing, so it is a mistake."},
-          {"text": "It says the park belongs to the mayor."}
+          {"text": "It says that the mayor cleaned it up with no help."},
+          {"text": "It says that the mayor cleaned up two things."},
+          {"text": "It stresses that it was the mayor, of all people."},
+          {"text": "It adds nothing, so the word herself is a mistake."},
+          {"text": "It says that the park belongs to the mayor."}
         ],
         "answer": 2,
         "hints": [

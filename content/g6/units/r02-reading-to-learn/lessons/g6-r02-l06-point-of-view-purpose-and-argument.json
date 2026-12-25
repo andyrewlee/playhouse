@@ -122,11 +122,11 @@
         "type": "choose",
         "say": "What is Dr. Alvarez's purpose, and how do you know?",
         "options": [
-          {"text": "To inform: she explains what melatonin is."},
-          {"text": "To entertain: she writes about zombies."},
+          {"text": "To inform: she explains what melatonin does in the brain."},
+          {"text": "To entertain: she writes about zombies and grumpy kids."},
           {"text": "To persuade: she wants readers to buy better alarm clocks."},
-          {"text": "To persuade: she urges the school board to vote for a later start."},
-          {"text": "To complain about students who are lazy."}
+          {"text": "To persuade: she urges the board to vote for a later start."},
+          {"text": "To complain: she is tired of students who nod off."}
         ],
         "answer": 3,
         "hints": [
@@ -167,11 +167,11 @@
         "type": "choose",
         "say": "The Seattle study looked at high schools. What should a careful school board member ask?",
         "options": [
-          {"text": "Is Seattle a big city?"},
-          {"text": "Would the results be the same for middle schoolers?"},
-          {"text": "Did the students like their teachers?"},
-          {"text": "Why didn't she write about pizza?"},
-          {"text": "Nothing. One study settles it."}
+          {"text": "Is Seattle a bigger city than Maple Grove?"},
+          {"text": "Would the results be the same in middle school?"},
+          {"text": "Did the students in Seattle like the change?"},
+          {"text": "Do any of the board members come from Seattle?"},
+          {"text": "Nothing. One good study settles the question."}
         ],
         "answer": 1,
         "hints": [

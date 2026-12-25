@@ -191,11 +191,11 @@
         "type": "choose",
         "say": "A tied balloon goes from a warm room to a cold porch. It shrinks. Why?",
         "options": [
-          {"text": "Its particles get smaller."},
-          {"text": "Its particles slow down and hit the rubber less hard."},
-          {"text": "Some particles disappear."},
-          {"text": "Cold air pushes in through the knot."},
-          {"text": "Its particles stop moving."}
+          {"text": "Its particles get smaller as they cool down."},
+          {"text": "Its particles slow down and push less hard."},
+          {"text": "Some of its particles disappear in the cold."},
+          {"text": "Cold air pushes in through the knot and squeezes."},
+          {"text": "Its particles stop moving and fall to the bottom."}
         ],
         "answer": 1,
         "hints": [
@@ -237,11 +237,11 @@
         "type": "choose",
         "say": "Pitch shatters when you hit it, but over ten years it drips. What is it, and how do you know?",
         "options": [
-          {"text": "A solid, because it shatters"},
-          {"text": "A liquid, because its particles slowly slide past each other"},
+          {"text": "A solid, because it shatters under a hammer"},
+          {"text": "A liquid, because its particles slowly slip past"},
           {"text": "A gas, because it moves by itself"},
-          {"text": "A solid that melts every ten years"},
-          {"text": "Both, because it changes when you hit it"}
+          {"text": "A solid that melts for a moment every ten years"},
+          {"text": "Both, because it changes when you hit it hard"}
         ],
         "answer": 1,
         "hints": [

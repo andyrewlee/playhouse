@@ -209,10 +209,10 @@
         "say": "A wall stops all the light from a lamp, but a radio still plays behind it. Lea says, \"The wall blocks waves.\" Which correction is best?",
         "options": [
           {"text": "Walls never block waves. They only make them weaker."},
-          {"text": "Radio isn't a wave."},
-          {"text": "The wall blocks light waves, but it lets radio waves through."},
-          {"text": "The wall has small holes in it."},
-          {"text": "The wall blocks only weak waves."}
+          {"text": "Radio isn't a wave, so the wall can't block it."},
+          {"text": "The wall blocks light but lets radio waves through."},
+          {"text": "The wall has holes in it that are too small to see."},
+          {"text": "The wall blocks weak waves, and radio is a strong one."}
         ],
         "answer": 2,
         "hints": [
@@ -240,11 +240,11 @@
         "type": "choose",
         "say": "Foil was the champion at bouncing light. In the shoebox, the towel cut the sound most and foil did little. What does that show?",
         "options": [
-          {"text": "Foil is broken."},
-          {"text": "Sound is stronger than light."},
+          {"text": "Foil is too thin to block any kind of wave."},
+          {"text": "Sound is a stronger wave than light is."},
           {"text": "Towels are good at blocking everything."},
-          {"text": "What a material does depends on the kind of wave."},
-          {"text": "Foil only works in the dark."}
+          {"text": "What a material does depends on the wave."},
+          {"text": "Foil works only when it is in the dark."}
         ],
         "answer": 3,
         "hints": [
@@ -256,11 +256,11 @@
         "type": "choose",
         "say": "A bat finds a moth by listening for the echo of its squeak. How does a coat that absorbs sound help the moth?",
         "options": [
-          {"text": "The moth can hear the bat sooner."},
-          {"text": "The squeak goes right through the moth."},
-          {"text": "The bat goes blind."},
+          {"text": "The moth can hear the bat sooner and fly away."},
+          {"text": "The squeak goes right through the moth's body."},
+          {"text": "The bat hears the coat rustle and is scared off."},
           {"text": "The moth's squeak is louder than the bat's."},
-          {"text": "Less sound bounces back, so the bat hears a weaker echo."}
+          {"text": "Less sound bounces back, so the echo is weaker."}
         ],
         "answer": 4,
         "hints": [

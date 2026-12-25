@@ -88,11 +88,11 @@
         "type": "choose",
         "say": "Why does the author open with Mary on the beach and not with her birth?",
         "options": [
-          {"text": "The author didn't know what year she was born in."},
-          {"text": "The beach is where she was born."},
-          {"text": "A biography must start with an anecdote."},
-          {"text": "It proves she was a genius from birth."},
-          {"text": "The scene shows her patience and makes readers curious."}
+          {"text": "The author couldn't find out what year she was born in."},
+          {"text": "The beach is the place where she was born."},
+          {"text": "A biography always has to start with an anecdote."},
+          {"text": "It proves that she was a genius from birth."},
+          {"text": "The scene shows her patience and makes us curious."}
         ],
         "answer": 4,
         "hints": [
@@ -122,10 +122,10 @@
         "say": "What does the story about Georges Cuvier do in the biography?",
         "options": [
           {"text": "It shows that Mary's plesiosaur was really a fake after all."},
-          {"text": "It shows how strange the find was: even an expert doubted it."},
-          {"text": "It shows that Cuvier taught Mary."},
-          {"text": "It shows that Mary was jealous of him."},
-          {"text": "It explains how plesiosaurs swam."}
+          {"text": "It shows how strange the find was: an expert doubted it."},
+          {"text": "It shows that Cuvier taught Mary what she knew."},
+          {"text": "It shows that Mary was jealous of famous scientists."},
+          {"text": "It explains how a plesiosaur swam with such a long neck."}
         ],
         "answer": 1,
         "hints": [
@@ -170,8 +170,8 @@
         "say": "How would a reader's picture of Mary change if the section Left out came first?",
         "options": [
           {"text": "It wouldn't change, because the facts are the same."},
-          {"text": "Readers would think she was rich."},
-          {"text": "Readers wouldn't know yet what she had done, so it might hit less hard."},
+          {"text": "Readers would think that she was rich and well known."},
+          {"text": "It might hit less hard, before we know what she did."},
           {"text": "Readers would be sure that she never found anything important."},
           {"text": "Readers would like the biography more."}
         ],
@@ -185,16 +185,16 @@
         "type": "choose",
         "say": "Which sentence analyzes how the author shows Mary's courage, instead of just retelling?",
         "options": [
-          {"text": "Mary was born in 1799 and found fossils."},
+          {"text": "Mary was born in 1799, found fossils all her life and died in 1847 at the age of 47."},
           {"text": "In 1833 a landslide killed her dog, Tray, and she barely escaped being buried herself."},
-          {"text": "Mary was a very brave person."},
-          {"text": "The author tells about the landslide, then writes \"Still, she went back,\" to show she kept going in spite of danger."},
+          {"text": "Mary was a very brave person, and I think every reader should try to be like her."},
+          {"text": "After the landslide, the author writes \"Still, she went back,\" to show that she kept going."},
           {"text": "The cliffs were dangerous after storms."}
         ],
         "answer": 3,
         "hints": [
           "Which choices tell only what happened?",
-          "Which one says what the author does and why, with words from the text?"
+          "Which one uses words from the text and gives a reason the author chose them?"
         ]
       },
       {

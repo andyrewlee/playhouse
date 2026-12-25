@@ -133,10 +133,10 @@
         "type": "choose",
         "say": "Marisol writes a thank-you note to her swim coach. Which sentence says what she means and keeps the facts?",
         "options": [
-          {"text": "Your practices were demanding and harsh."},
-          {"text": "Your practices were challenging and made me stronger."},
-          {"text": "Your practices were easy and short."},
-          {"text": "Your practices were bossy but fine."}
+          {"text": "Your practices were demanding and often harsh."},
+          {"text": "Your practices were hard and made me stronger."},
+          {"text": "Your practices were easy, short and relaxing."},
+          {"text": "Your practices were bossy, but I got through them."}
         ],
         "answer": 1,
         "hints": [
@@ -163,11 +163,11 @@
         "type": "choose",
         "say": "One headline says, \"Mob gathers outside city hall.\" Another says, \"Crowd gathers outside city hall.\" What is the difference?",
         "options": [
-          {"text": "The first says there were more people."},
-          {"text": "The second says the people were happy."},
+          {"text": "The first says there were more people there than the second."},
+          {"text": "The second says the people were happy to be there."},
           {"text": "They describe two different days."},
-          {"text": "There is no difference, because the words are synonyms."},
-          {"text": "The first makes the people sound dangerous; the second just says there were many."}
+          {"text": "There is no difference, because the two words are synonyms."},
+          {"text": "The first makes them sound dangerous; the second doesn't."}
         ],
         "answer": 4,
         "hints": [

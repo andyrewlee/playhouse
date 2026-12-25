@@ -87,11 +87,11 @@
         "type": "choose",
         "say": "A site has 400 stone tools and no baskets. What can the diggers safely say?",
         "options": [
-          {"text": "No baskets have been found, and they may have rotted."},
-          {"text": "The people had no baskets."},
-          {"text": "The people didn't know how to weave."},
+          {"text": "None have been found, and they may have rotted."},
+          {"text": "The people at this site had no baskets at all."},
+          {"text": "The people didn't know how to weave reeds."},
           {"text": "Stone tools were used in place of baskets."},
-          {"text": "Somebody stole the baskets."}
+          {"text": "Another group came and carried the baskets off."}
         ],
         "answer": 0,
         "hints": [
@@ -151,11 +151,11 @@
         "type": "choose",
         "say": "If Ötzi had been buried in damp soil, a label might say, \"Man with dagger blade.\" What is wrong with that label?",
         "options": [
-          {"text": "It is false, because he had no dagger."},
-          {"text": "It gives his real name away."},
-          {"text": "It says too much."},
-          {"text": "Every word is true, but it gives a misleading picture."},
-          {"text": "Nothing is wrong with it."}
+          {"text": "It is false, because he had no dagger with him."},
+          {"text": "It is unfair, because he was killed by an arrow."},
+          {"text": "It says too much for a small museum label."},
+          {"text": "Every word is true, but the picture is wrong."},
+          {"text": "Nothing. It tells everything that matters."}
         ],
         "answer": 3,
         "hints": [
@@ -169,8 +169,8 @@
         "options": [
           {"text": "What is it made of?"},
           {"text": "How long is it?"},
-          {"text": "Which layer was it in?"},
-          {"text": "What tools cut the holes?"},
+          {"text": "Which layer of the cave was it in?"},
+          {"text": "What kind of tools cut the holes?"},
           {"text": "What tune did people play on it?"}
         ],
         "answer": 4,

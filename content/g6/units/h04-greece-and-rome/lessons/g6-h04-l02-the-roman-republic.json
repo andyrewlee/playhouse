@@ -86,11 +86,11 @@
         "type": "choose",
         "say": "One consul orders an attack for tomorrow. The other consul says no. What happens?",
         "options": [
-          {"text": "The attack can be stopped, since each can block the other."},
-          {"text": "The older consul decides."},
+          {"text": "It can be stopped, since each can block the other."},
+          {"text": "The older of the two consuls decides for both."},
           {"text": "The attack goes ahead, but with half the army."},
-          {"text": "The Senate becomes king."},
-          {"text": "They toss a coin."}
+          {"text": "The Senate picks one consul to be king for a day."},
+          {"text": "They draw lots, as Athens did for most jobs."}
         ],
         "answer": 0,
         "hints": [
@@ -103,9 +103,9 @@
         "say": "The president vetoes a law. How is this different from a tribune's veto?",
         "options": [
           {"text": "It isn't. Neither one can ever be overturned."},
-          {"text": "Congress can still pass the law with two thirds of each house."},
+          {"text": "Congress can still pass it with a two-thirds vote."},
           {"text": "The president may only veto one law a year."},
-          {"text": "A tribune had to ask the president first."},
+          {"text": "A tribune had to ask one of the consuls first."},
           {"text": "A veto in the United States is only advice."}
         ],
         "answer": 1,
@@ -167,11 +167,11 @@
         "type": "choose",
         "say": "A general marches his own army into Rome and ignores every veto. What does this show about written rules?",
         "options": [
-          {"text": "They never do any good."},
+          {"text": "They never do any good, so Rome should not have had any."},
           {"text": "Rome should have had one more consul to say no to him."},
-          {"text": "The Senate had voted for it."},
-          {"text": "Vetoes should be longer."},
-          {"text": "They work only when people, and armies, are willing to keep them."}
+          {"text": "The Senate must have voted for it before he marched in."},
+          {"text": "A veto works only if it is written down before the battle."},
+          {"text": "They work only when people are willing to keep them."}
         ],
         "answer": 4,
         "hints": [

@@ -173,11 +173,11 @@
         "type": "choose",
         "say": "A toothpaste website says, \"The one dentists love most!\" Which question would test that claim best?",
         "options": [
-          {"text": "Is the website colorful?"},
-          {"text": "Which dentists were asked, how many, and who asked them?"},
-          {"text": "Does the toothpaste taste good?"},
-          {"text": "How many people visit the website?"},
-          {"text": "Is the claim short enough to remember?"}
+          {"text": "Is the website easy to read and up to date?"},
+          {"text": "How many dentists were asked, and who asked them?"},
+          {"text": "Does the toothpaste taste good to most people?"},
+          {"text": "How many people visit the website every month?"},
+          {"text": "Do people in other countries buy the toothpaste?"}
         ],
         "answer": 1,
         "hints": [

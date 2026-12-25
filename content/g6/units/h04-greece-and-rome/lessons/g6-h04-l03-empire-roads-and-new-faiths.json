@@ -160,11 +160,11 @@
         "type": "choose",
         "say": "The Temple was gone, but Jewish life went on. What made that possible?",
         "options": [
-          {"text": "Rome built a new Temple in the next year."},
-          {"text": "Prayer, study and home life could go on wherever Jews lived."},
-          {"text": "All Jews moved to Rome."},
-          {"text": "Jews stopped following the Torah."},
-          {"text": "The emperor became Jewish."}
+          {"text": "Rome built them a new Temple in the next year."},
+          {"text": "They could pray, study and keep home life anywhere."},
+          {"text": "All of the Jews moved to Rome and lived there together."},
+          {"text": "Jews stopped following the Torah and chose new laws."},
+          {"text": "The emperor became Jewish and protected them."}
         ],
         "answer": 1,
         "hints": [

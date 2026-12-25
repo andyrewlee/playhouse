@@ -102,11 +102,11 @@
         "type": "choose",
         "say": "Athens drew lots for most jobs, but it elected its generals. What is the best reason?",
         "options": [
-          {"text": "Nobody wanted to be a general."},
-          {"text": "Generals were less important than jurors."},
-          {"text": "Lots could not be drawn for one person."},
-          {"text": "For most jobs a fair turn mattered most, but in war skill did."},
-          {"text": "Generals had to be foreigners."}
+          {"text": "Nobody wanted to be a general, so they had to vote."},
+          {"text": "Generals were less important than jurors were."},
+          {"text": "Lots could not be drawn for just one person."},
+          {"text": "For most jobs a fair turn mattered, but war took skill."},
+          {"text": "Generals had to be foreigners, who had no lots."}
         ],
         "answer": 3,
         "hints": [
@@ -167,11 +167,11 @@
         "type": "choose",
         "say": "About 15 in every 100 people in Athens could vote. Which conclusion is the fairest?",
         "options": [
-          {"text": "Athens was just like a kingdom."},
+          {"text": "Athens was just like a kingdom, because so few people had a say."},
           {"text": "Everybody in Athens had a say."},
-          {"text": "It was a real step toward rule by the people, but most people were shut out."},
+          {"text": "It was a real step toward rule by the people, but it left most out."},
           {"text": "Voting there meant nothing, because the rich decided everything."},
-          {"text": "It was fairer than any country today."}
+          {"text": "It was fairer than any country today, because citizens met in person."}
         ],
         "answer": 2,
         "hints": [

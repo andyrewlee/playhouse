@@ -96,10 +96,10 @@
         "type": "choose",
         "say": "The House passes a fine of $500 for dumping. The Senate passes a fine of $1,000. What happens next?",
         "options": [
-          {"text": "The President picks one."},
-          {"text": "The higher fine wins."},
-          {"text": "A conference committee agrees on one version, and both chambers vote again."},
-          {"text": "The bill becomes law with two fines."},
+          {"text": "The President picks one of the two and signs that one."},
+          {"text": "The higher fine wins, because the Senate voted last."},
+          {"text": "A conference committee settles it, and both vote again."},
+          {"text": "The bill becomes law with both of the fines in it."},
           {"text": "The House version wins, because the bill started there."}
         ],
         "answer": 2,
@@ -178,10 +178,10 @@
         "type": "choose",
         "say": "How does Congress check the President?",
         "options": [
-          {"text": "By vetoing bills the President likes"},
-          {"text": "By sending bills to a committee"},
-          {"text": "By waiting ten days"},
-          {"text": "By overriding a veto with two-thirds of both chambers"},
+          {"text": "By vetoing bills that the President likes"},
+          {"text": "By sending the President's bills to a committee"},
+          {"text": "By waiting ten days before it answers"},
+          {"text": "By overriding a veto with a two-thirds vote"},
           {"text": "By choosing the President's advisers"}
         ],
         "answer": 3,

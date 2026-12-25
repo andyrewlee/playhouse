@@ -164,9 +164,9 @@
         "type": "choose",
         "say": "Tia says, \"People who say we was are just speaking badly.\" What is the best reply?",
         "options": [
-          {"text": "Tia is right. There is only one way to speak English."},
-          {"text": "Many dialects use we was with rules of their own. Formal readers expect we were."},
-          {"text": "Nobody ever says we was, so it doesn't matter."},
+          {"text": "Tia is right. There is only one correct way to speak and write English."},
+          {"text": "Many dialects use it with rules of their own. Formal readers expect we were."},
+          {"text": "Nobody really says we was any more, so it doesn't matter."},
           {"text": "We was is standard English when you are talking about the past."}
         ],
         "answer": 1,
@@ -179,10 +179,10 @@
         "type": "choose",
         "say": "A phone's grammar checker finds nothing wrong here: The stack of library books were huge. What should you do?",
         "options": [
-          {"text": "Cross out of library books, read what is left, and fix the verb."},
-          {"text": "Trust it. The phone knows the rules."},
-          {"text": "Change books to book so that it matches."},
-          {"text": "Add a comma after books."}
+          {"text": "Cross out of library books, reread it and fix the verb."},
+          {"text": "Trust it. The phone was built by people who know the rules."},
+          {"text": "Change books to book so that it matches the stack."},
+          {"text": "Add a comma after books to separate the two parts."}
         ],
         "answer": 0,
         "hints": [

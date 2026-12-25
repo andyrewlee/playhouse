@@ -135,11 +135,11 @@
         "type": "choose",
         "say": "A name you don't know leaves a comment: \"Click for free game coins!\" What should you do?",
         "options": [
-          {"text": "Click it to see if it's real."},
-          {"text": "Reply and ask who they are."},
+          {"text": "Click it once, just to see if it's real."},
+          {"text": "Reply politely and ask who they are."},
           {"text": "Don't click or reply, and tell a grown-up."},
-          {"text": "Delete it and tell no one."},
-          {"text": "Send the link to your cousin."}
+          {"text": "Delete the comment and tell no one."},
+          {"text": "Send the link to your cousin to check."}
         ],
         "answer": 2,
         "hints": [

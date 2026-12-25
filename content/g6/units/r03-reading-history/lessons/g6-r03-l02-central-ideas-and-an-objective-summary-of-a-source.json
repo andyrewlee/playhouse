@@ -80,11 +80,11 @@
         "type": "choose",
         "say": "Which sentence states the central idea of the whole article?",
         "options": [
-          {"text": "The Silk Road traded silk from China to Rome."},
-          {"text": "Two-humped camels carried goods across the deserts of Central Asia."},
+          {"text": "The Silk Road was one long road on which traders carried silk from China all the way to Rome."},
+          {"text": "Two-humped camels carried goods across the deserts of Central Asia, because they can go days without water."},
           {"text": "The Black Death reached Europe along the Silk Road in the 1340s."},
           {"text": "The name Silk Road was made popular in 1877."},
-          {"text": "For over a thousand years, a web of routes linked distant peoples and carried goods, ideas and disease."}
+          {"text": "For over a thousand years, a web of routes carried goods, ideas and disease between distant peoples."}
         ],
         "answer": 4,
         "hints": [
@@ -113,10 +113,10 @@
         "type": "choose",
         "say": "What is the central idea of the merchant's letter?",
         "options": [
-          {"text": "A merchant reports a hard, costly journey and plans to wait for spring."},
+          {"text": "A merchant reports a hard, costly trip and will wait for spring."},
           {"text": "Camels are bad at crossing deserts."},
           {"text": "The glass seller owes the family money, and his brother must collect it."},
-          {"text": "The merchant's mother worries too much."},
+          {"text": "The merchant's mother worries about him far too much."},
           {"text": "Silk is very costly this year."}
         ],
         "answer": 0,
@@ -130,9 +130,9 @@
         "say": "Which is the best objective summary of the section Danger on the road?",
         "options": [
           {"text": "The Black Death was the scariest thing in all of history, and the greedy traders on the Silk Road were to blame for it."},
-          {"text": "Traders carried many things along the Silk Road."},
-          {"text": "The Black Death spread from Asia to Europe in the 1340s, probably with traders, and killed perhaps a third or more of Europe's people."},
-          {"text": "The Black Death was spread by fleas on rats and killed many people in the 1340s."},
+          {"text": "Traders carried many things along the Silk Road, and one of those things was a disease that made people sick."},
+          {"text": "The Black Death spread from Asia to Europe in the 1340s, probably with traders, and killed perhaps a third of its people."},
+          {"text": "The Black Death was spread by fleas on rats, and it killed a great many people in Europe in the 1340s."},
           {"text": "Travelers should have stayed at home when the plague came."}
         ],
         "answer": 2,
@@ -145,11 +145,11 @@
         "type": "choose",
         "say": "Why was silk so costly in Rome, according to the article?",
         "options": [
-          {"text": "It was rare and costly in China too."},
+          {"text": "It was rare and very costly in China too."},
           {"text": "The Romans had to pay the Chinese army."},
-          {"text": "Camels ate part of every load."},
+          {"text": "Camels ate or spoiled a part of every load."},
           {"text": "Each trader along the way added to the price."},
-          {"text": "Ships were too slow to carry it."}
+          {"text": "Ships were too slow to carry it to Rome in time."}
         ],
         "answer": 3,
         "hints": [
@@ -176,11 +176,11 @@
         "type": "choose",
         "say": "Tomasz's summary says: \"The Silk Road linked China with the Mediterranean. Goods and religions moved along it. It was amazing. Ships later replaced it.\" What is the best way to improve it?",
         "options": [
-          {"text": "Add that Marco Polo traveled on it."},
-          {"text": "Cut the sentence about ships."},
+          {"text": "Add that Marco Polo traveled on it in the 1270s."},
+          {"text": "Cut the sentence about ships, which come last."},
           {"text": "Add how long each camel could go without water."},
-          {"text": "Change \"amazing\" to \"incredible.\""},
-          {"text": "Cut \"It was amazing\" and add that disease spread too."}
+          {"text": "Change \"amazing\" to a stronger word, \"incredible.\""},
+          {"text": "Cut \"It was amazing,\" and add that disease spread."}
         ],
         "answer": 4,
         "hints": [

@@ -122,11 +122,11 @@
         "type": "choose",
         "say": "At the end, Mara doesn't take the bow. She says, \"Play it again,\" and sits on the floor to listen. What has changed?",
         "options": [
-          {"text": "Nothing. She still can't stand the cello."},
+          {"text": "Nothing. She still can't stand the sound of the cello."},
           {"text": "She lets the music in, though she isn't ready to play."},
           {"text": "She has decided to take the cello back and play in the concert."},
-          {"text": "She wants Tomas to quit."},
-          {"text": "She thinks Tomas plays badly."}
+          {"text": "She wants Tomas to quit before the concert on Friday."},
+          {"text": "She thinks that Tomas plays too badly for the concert."}
         ],
         "answer": 1,
         "hints": [
@@ -154,11 +154,11 @@
         "type": "choose",
         "say": "What is the central idea of Learning the Dark?",
         "options": [
-          {"text": "City lights hide the stars."},
+          {"text": "City lights hide the stars from people who live there."},
           {"text": "Eyes need about half an hour to get used to the dark."},
-          {"text": "Some things can be understood only if you stay and give them time."},
-          {"text": "Astronomers use red flashlights."},
-          {"text": "It is better to live in the country."}
+          {"text": "Some things can be understood only if you give them time."},
+          {"text": "Astronomers use red flashlights because red disturbs less."},
+          {"text": "It is better to live in the country than in a city."}
         ],
         "answer": 2,
         "hints": [
@@ -187,11 +187,11 @@
         "type": "choose",
         "say": "Which log line shows that the reader understood what the text never says outright?",
         "options": [
-          {"text": "The Second Chair: a story about a cello."},
-          {"text": "The Second Chair: Mara's brother plays the cello."},
-          {"text": "The Second Chair: I liked it."},
-          {"text": "The Second Chair: Mara misses the music she says she is glad to be rid of."},
-          {"text": "The Second Chair: 12 minutes, rung 1."}
+          {"text": "The Second Chair: a story about a cello and a family."},
+          {"text": "The Second Chair: Mara's brother plays the cello she quit."},
+          {"text": "The Second Chair: I liked it, mostly the last page."},
+          {"text": "The Second Chair: Mara misses what she says she's glad to lose."},
+          {"text": "The Second Chair: 12 minutes, rung 1, no help needed."}
         ],
         "answer": 3,
         "hints": [

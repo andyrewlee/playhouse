@@ -112,11 +112,11 @@
         "type": "choose",
         "say": "Abebe's slide has 80 words in small print. What is the best fix?",
         "options": [
-          {"text": "Make the background brighter."},
+          {"text": "Make the background brighter behind the words."},
           {"text": "Read all 80 words aloud from the slide."},
-          {"text": "Keep a few key words or a picture, and say the rest."},
-          {"text": "Turn it into two slides of 40 words."},
-          {"text": "Show it for a longer time."}
+          {"text": "Keep a few key words on it, and say the rest."},
+          {"text": "Turn it into two slides of 40 words each."},
+          {"text": "Leave it up longer, so that people can finish."}
         ],
         "answer": 2,
         "hints": [
@@ -178,10 +178,10 @@
         "say": "You must tell a 6-year-old about the ice trade. Which version is simple and still true?",
         "options": [
           {"text": "Long ago, people had fridges made of ice in every room."},
-          {"text": "The frozen water trade altered the American diet."},
-          {"text": "Long ago, ice never melted."},
-          {"text": "People ate ice because there was no food."},
-          {"text": "Long ago, people cut ice from ponds in winter and saved it to keep food cold."}
+          {"text": "The frozen water trade altered the diet of the American family."},
+          {"text": "Long ago, ice never melted, so people could keep it for years."},
+          {"text": "Long ago, people ate ice because there was no other food."},
+          {"text": "Long ago, people cut ice in winter and saved it to keep food cold."}
         ],
         "answer": 4,
         "hints": [

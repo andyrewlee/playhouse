@@ -86,11 +86,11 @@
         "type": "choose",
         "say": "In the ice age, people could live on land between Siberia and Alaska. Why was it dry?",
         "options": [
-          {"text": "The ice made a bridge over the water."},
-          {"text": "So much water was frozen on land that the sea was lower."},
-          {"text": "The continents were closer together."},
-          {"text": "Volcanoes pushed the sea floor up."},
-          {"text": "It never rained."}
+          {"text": "The ice made a hard bridge over the water."},
+          {"text": "So much water was ice that the sea was lower."},
+          {"text": "The continents were closer together back then."},
+          {"text": "Volcanoes pushed the sea floor up into the air."},
+          {"text": "It hardly ever rained, so the sea dried up."}
         ],
         "answer": 1,
         "hints": [
@@ -135,11 +135,11 @@
         "type": "choose",
         "say": "Which is an example of diffusion?",
         "options": [
-          {"text": "A river floods, and a village moves uphill."},
+          {"text": "A river floods, and a village moves up the hill."},
           {"text": "A family stays in one valley for 500 years."},
-          {"text": "Traders bring a new way to weave, and their hosts take it up."},
+          {"text": "Traders bring a new weave, and their hosts use it."},
           {"text": "Two groups who never meet each invent a pot."},
-          {"text": "The sea rises and covers a camp."}
+          {"text": "The sea rises and covers a camp on the coast."}
         ],
         "answer": 2,
         "hints": [
@@ -151,8 +151,8 @@
         "type": "choose",
         "say": "Scientists dated the White Sands footprints with water plant seeds, then with tree pollen, and then with grains of sand. All three gave close dates. What is the best conclusion?",
         "options": [
-          {"text": "The date is proved forever."},
-          {"text": "Two of the tests were a waste."},
+          {"text": "The date is proved, and nobody needs to check it again."},
+          {"text": "Two of the tests were a waste, since the first was right."},
           {"text": "All three tests must share the same mistake."},
           {"text": "We can be surer of the date, and should go on checking."},
           {"text": "The footprints are too old to date."}
@@ -167,11 +167,11 @@
         "type": "choose",
         "say": "Kai says, \"Long ago, a group set out from Africa to find Australia.\" What would you tell Kai?",
         "options": [
-          {"text": "That's right, and it took them a year."},
-          {"text": "They set out from Europe."},
-          {"text": "They were lost the whole time."},
+          {"text": "That's right, and the trip took them about a year."},
+          {"text": "They set out from Europe, which is much nearer."},
+          {"text": "They were lost, and Australia was a lucky accident."},
           {"text": "They followed a map of the stars to Australia."},
-          {"text": "Nobody planned it. Each generation moved a little farther."}
+          {"text": "Nobody planned it. Each generation moved a little."}
         ],
         "answer": 4,
         "hints": [

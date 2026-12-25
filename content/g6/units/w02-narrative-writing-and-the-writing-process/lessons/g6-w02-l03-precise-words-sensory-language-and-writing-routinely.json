@@ -165,9 +165,9 @@
         "type": "choose",
         "say": "\"My heart pounded at the free-throw line. The gym had a banner, a red exit sign and bleachers built in 1975. The ball was slippery with sweat.\" What should the writer do?",
         "options": [
-          {"text": "Add the color of the bleachers."},
-          {"text": "Cut the second sentence, because a nervous player wouldn't notice it."},
-          {"text": "Cut the last sentence, because it is unpleasant."},
+          {"text": "Add the color of the bleachers and the size of the banner."},
+          {"text": "Cut the second sentence. A nervous player wouldn't notice."},
+          {"text": "Cut the last sentence, because sweat is unpleasant."},
           {"text": "Move the first sentence to the end."},
           {"text": "Change \"slippery\" to \"nice.\""}
         ],

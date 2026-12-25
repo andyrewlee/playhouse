@@ -249,11 +249,11 @@
         "type": "choose",
         "say": "Mia says, \"A car at 40 needs twice as far to stop as a car at 20.\" What is the best correction?",
         "options": [
-          {"text": "She's right. 40 is twice 20."},
-          {"text": "It needs about 3 times as far."},
-          {"text": "It needs about 4 times as far, because it has 4 times the energy."},
+          {"text": "She's right, because 40 is twice as much as 20."},
+          {"text": "It needs about 3 times as far, a bit over twice."},
+          {"text": "It needs about 4 times as far, like its energy."},
           {"text": "It needs the same distance if the brakes are good."},
-          {"text": "It needs 20 feet more."}
+          {"text": "It needs 20 feet more, because it goes 20 faster."}
         ],
         "answer": 2,
         "hints": [

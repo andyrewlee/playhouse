@@ -210,11 +210,11 @@
         "type": "choose",
         "say": "The totals are in, and your favorite lost. Which next step is fair?",
         "options": [
-          {"text": "Raise the weight on the thing it does best."},
-          {"text": "Give it one extra point."},
-          {"text": "Test only your favorite again."},
-          {"text": "Ask if a criterion is missing, and if so, score every design on it."},
-          {"text": "Leave out the design that won."}
+          {"text": "Raise the weight on the thing that it does best."},
+          {"text": "Give it one extra point for being so well made."},
+          {"text": "Test only your favorite again, more carefully."},
+          {"text": "If a criterion is missing, score every design on it."},
+          {"text": "Leave out the design that won, and compare the rest."}
         ],
         "answer": 3,
         "hints": [
@@ -226,10 +226,10 @@
         "type": "choose",
         "say": "A mirror behind a lamp makes the beam brighter. How?",
         "options": [
-          {"text": "It makes extra light."},
+          {"text": "It makes extra light and adds it to the lamp's."},
           {"text": "It absorbs light and gives it back later."},
-          {"text": "It makes the lamp hotter."},
-          {"text": "It lets more light pass through."},
+          {"text": "It makes the lamp hotter, so it shines more."},
+          {"text": "It lets more light pass through to the back."},
           {"text": "It reflects light that was going the wrong way."}
         ],
         "answer": 4,
@@ -242,11 +242,11 @@
         "type": "choose",
         "say": "Thick, cloudy lenses made some lighthouses dimmer. What did Fresnel change?",
         "options": [
-          {"text": "He used a brighter flame."},
-          {"text": "He kept the curved surfaces and took out the thick glass between them."},
-          {"text": "He painted the glass black."},
+          {"text": "He used a brighter flame behind the same thick lens."},
+          {"text": "He kept the curved surfaces and took out thick glass."},
+          {"text": "He polished the glass more often to keep it clear."},
           {"text": "He made the lens even thicker, to bend the light more."},
-          {"text": "He put the mirror in front of the lamp."}
+          {"text": "He put a mirror in front of the lamp, not behind it."}
         ],
         "answer": 1,
         "hints": [

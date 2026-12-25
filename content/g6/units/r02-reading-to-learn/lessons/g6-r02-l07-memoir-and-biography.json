@@ -123,11 +123,11 @@
         "type": "choose",
         "say": "The memoir says, \"I was a riveter.\" Payroll records list him as a heater until spring 1937. What is the most likely reason?",
         "options": [
-          {"text": "He soon became a riveter and was proud of it, so his memory blended the two."},
-          {"text": "Frank lied to get a better job."},
-          {"text": "Heaters and riveters are the same job."},
+          {"text": "He became a riveter soon after, and his memory blended the two."},
+          {"text": "Frank lied about it so that he could get a better job."},
+          {"text": "Heaters and riveters are two names for the same job."},
           {"text": "The payroll records were made fifty years later."},
-          {"text": "The biography is about a different Frank."}
+          {"text": "The biography is about a different Frank Moreno."}
         ],
         "answer": 0,
         "hints": [
@@ -155,7 +155,7 @@
         "type": "choose",
         "say": "Frank says of one day, \"a day I will not write about.\" The biography gives the date and how many died. What best explains the difference?",
         "options": [
-          {"text": "Frank forgot what happened."},
+          {"text": "Frank forgot what happened, because so many years had passed."},
           {"text": "The biography made the day up."},
           {"text": "The memory hurt Frank, but a biography's job is a full record."},
           {"text": "Frank wasn't working on the bridge that winter, so he didn't know."},

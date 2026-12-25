@@ -91,11 +91,11 @@
         "type": "choose",
         "say": "Which line of dialogue does the most work?",
         "options": [
-          {"text": "\"Hi,\" said Marcus. \"Hi,\" said Nadia."},
+          {"text": "\"Hi there,\" said Marcus. \"Hi, Marcus,\" said Nadia."},
           {"text": "\"I'm fine,\" Amir said, checking the lock for the fifth time."},
-          {"text": "\"It is Friday,\" said Ms. Okafor."},
-          {"text": "\"I feel nervous,\" Amir said nervously."},
-          {"text": "\"What time is it?\" \"It's two.\" \"Okay.\""}
+          {"text": "\"It is Friday, so the contest is today,\" said Ms. Okafor."},
+          {"text": "\"I feel very nervous about this,\" Amir said nervously."},
+          {"text": "\"What time is it?\" \"It's two o'clock.\" \"Okay, thanks.\""}
         ],
         "answer": 1,
         "hints": [

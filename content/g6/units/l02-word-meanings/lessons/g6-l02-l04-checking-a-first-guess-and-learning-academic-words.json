@@ -100,11 +100,11 @@
         "type": "choose",
         "say": "Ty guesses that epidemic means any illness. The passage says: Thousands of Londoners died in the outbreaks of 1832, 1849 and 1854. How should Ty change the guess?",
         "options": [
-          {"text": "Keep it. An epidemic is any illness."},
-          {"text": "a disease that only doctors get"},
-          {"text": "a year when something bad happens"},
+          {"text": "Keep it. An epidemic is any illness that makes people sick."},
+          {"text": "a disease that people catch in a crowded city"},
+          {"text": "a year when a great many people die in one place"},
           {"text": "a medicine that stops a disease"},
-          {"text": "a disease that spreads quickly to many people at once"}
+          {"text": "a disease that spreads quickly to many people"}
         ],
         "answer": 4,
         "hints": [
@@ -116,10 +116,10 @@
         "type": "choose",
         "say": "Nia guesses that contaminated means cleaned. Which words in this sentence show that the guess is wrong? Snow suspected that cholera spread through water contaminated with waste from people who were already sick.",
         "options": [
-          {"text": "with waste from people who were already sick"},
-          {"text": "Snow suspected"},
+          {"text": "with waste from people"},
+          {"text": "Snow suspected that cholera"},
           {"text": "cholera spread through water"},
-          {"text": "that"}
+          {"text": "who were already sick"}
         ],
         "answer": 0,
         "hints": [

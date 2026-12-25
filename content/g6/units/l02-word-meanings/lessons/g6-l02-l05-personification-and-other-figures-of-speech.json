@@ -183,10 +183,10 @@
         "type": "choose",
         "say": "Noor's teacher asks, \"What does 'Opportunity knocked' mean?\" Noor says, \"It's personification, because knocking is a human action.\" What is missing?",
         "options": [
-          {"text": "The name of the figure of speech."},
-          {"text": "Who was at the door."},
-          {"text": "A word such as like or as."},
-          {"text": "What it really means: a good chance came along."}
+          {"text": "The name of the figure of speech Noor found."},
+          {"text": "Who was at the door when it knocked."},
+          {"text": "A comparing word, such as like or as."},
+          {"text": "What it really means: a good chance came."}
         ],
         "answer": 3,
         "hints": [

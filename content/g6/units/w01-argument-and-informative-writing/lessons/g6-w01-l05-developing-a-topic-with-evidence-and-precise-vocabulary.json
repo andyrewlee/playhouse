@@ -107,10 +107,10 @@
         "say": "Kai wrote, \"The message went through the wire really fast.\" Which revision is most precise?",
         "options": [
           {"text": "The message went through the wire super, super fast."},
-          {"text": "The message went through the thing at a high speed."},
+          {"text": "The message went through the thing at a very high speed."},
           {"text": "The message quickly went a long way through the wire."},
-          {"text": "The message was sent a long time ago."},
-          {"text": "The message moved through the wire as pulses of electric current."}
+          {"text": "The message was sent through the wire a long time ago."},
+          {"text": "The message moved as pulses of current in the wire."}
         ],
         "answer": 4,
         "hints": [

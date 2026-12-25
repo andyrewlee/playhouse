@@ -100,9 +100,9 @@
         "type": "choose",
         "say": "Spect means look, and intro- means inward. After losing the championship, the team captain became introspective. What was the captain doing?",
         "options": [
-          {"text": "looking over the other team's players"},
-          {"text": "looking for someone to blame"},
-          {"text": "thinking about their own feelings and choices"},
+          {"text": "looking closely at the other team's players"},
+          {"text": "looking for someone else to blame for it"},
+          {"text": "thinking about their own feelings"},
           {"text": "watching the game again from the stands"}
         ],
         "answer": 2,
@@ -161,10 +161,10 @@
         "type": "choose",
         "say": "The volunteers' help was invaluable; we could never have finished the playground without them. What does invaluable mean, and how do you know?",
         "options": [
-          {"text": "not valuable, because in- always means not"},
-          {"text": "worth more than you could measure, because the sentence shows the help mattered"},
+          {"text": "not valuable at all, because the prefix in- always means not"},
+          {"text": "worth more than you can measure, because the help mattered"},
           {"text": "not finished, because the playground took a long time"},
-          {"text": "valuable inside, because in- means into"}
+          {"text": "valuable on the inside, because in- means into"}
         ],
         "answer": 1,
         "hints": [

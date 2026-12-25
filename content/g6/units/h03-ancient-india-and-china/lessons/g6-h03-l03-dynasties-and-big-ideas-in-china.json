@@ -166,11 +166,11 @@
         "type": "choose",
         "say": "The Qin dynasty lasted only 15 years. Which sentence says best how much it mattered?",
         "options": [
-          {"text": "It was too short to matter."},
-          {"text": "It mattered because its family ruled for centuries."},
-          {"text": "Its rulers fell fast, but later dynasties kept its writing and its offices."},
-          {"text": "It mattered only for its wall."},
-          {"text": "Everything it did was undone by the Han."}
+          {"text": "It was far too short to matter to anyone who came later."},
+          {"text": "It mattered because the same family went on ruling for centuries."},
+          {"text": "Its rulers fell fast, but others kept its writing and offices."},
+          {"text": "It mattered only for its wall, which nobody built on again."},
+          {"text": "It mattered at the time, but the Han undid everything it did."}
         ],
         "answer": 2,
         "hints": [

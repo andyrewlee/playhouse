@@ -248,11 +248,11 @@
         "type": "choose",
         "say": "Why was the magnesium in the soldiers' heater ground to a powder?",
         "options": [
-          {"text": "Powder is lighter than a lump."},
-          {"text": "Powder has more atoms in it."},
-          {"text": "Powder is easier to swallow."},
-          {"text": "Water can reach more of the metal at once."},
-          {"text": "It makes the reaction use no water."}
+          {"text": "Powder is lighter to carry than a lump."},
+          {"text": "Powder has more atoms in it than a lump."},
+          {"text": "Powder can heat up without any water."},
+          {"text": "Water can reach more of it at once."},
+          {"text": "Powder makes the heat come out more slowly."}
         ],
         "answer": 3,
         "hints": [

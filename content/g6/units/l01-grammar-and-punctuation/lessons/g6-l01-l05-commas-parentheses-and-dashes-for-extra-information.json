@@ -120,10 +120,10 @@
         "say": "My cousin, who lives in Texas, is visiting. What do the commas tell the reader?",
         "options": [
           {"text": "The writer has several cousins, and this one lives in Texas."},
-          {"text": "The cousin is visiting Texas."},
-          {"text": "The writer has just one cousin, and living in Texas is an added fact."},
-          {"text": "The writer isn't sure where the cousin lives."},
-          {"text": "Nothing. The commas only show a pause."}
+          {"text": "The cousin is visiting Texas, not coming from there."},
+          {"text": "The writer has just one cousin, and Texas is an added fact."},
+          {"text": "The writer isn't quite sure where the cousin lives."},
+          {"text": "Nothing. The commas only show the reader where to pause."}
         ],
         "answer": 2,
         "hints": [

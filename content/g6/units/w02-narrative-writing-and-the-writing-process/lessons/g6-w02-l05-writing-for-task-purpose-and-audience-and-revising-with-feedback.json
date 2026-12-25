@@ -91,8 +91,8 @@
         "say": "You must tell the pool manager how a lifeguard chair got knocked over. Which opening fits?",
         "options": [
           {"text": "OMG you will NOT believe what happened at the pool."},
-          {"text": "The water glittered like diamonds as the chair began to tip."},
-          {"text": "Dear Ms. Romero, I am writing to explain how the lifeguard chair fell on Tuesday."},
+          {"text": "The water glittered like diamonds as the lifeguard chair began to tip."},
+          {"text": "Dear Ms. Romero, I am writing to explain how the chair fell on Tuesday."},
           {"text": "Dear Ms. Romero, it totally wasn't our fault, so don't be mad."},
           {"text": "To whom it may concern: chairs are heavy objects used by lifeguards."}
         ],
@@ -123,10 +123,10 @@
         "type": "choose",
         "say": "Which feedback would help a writer revise the most?",
         "options": [
-          {"text": "I got lost when Marco opened the door. Didn't he know that the dog was outside?"},
-          {"text": "It's good. I liked it."},
-          {"text": "You should make it longer."},
-          {"text": "You spelled necessary wrong."},
+          {"text": "I got lost when Marco opened the door. Didn't he know the dog was out?"},
+          {"text": "It's good. I liked it a lot, and I think other people will like it too."},
+          {"text": "You should make the whole story longer, because longer is better."},
+          {"text": "You spelled necessary wrong, and there is a comma missing too."},
           {"text": "I would have written about a cat, because cats are funnier than dogs."}
         ],
         "answer": 0,

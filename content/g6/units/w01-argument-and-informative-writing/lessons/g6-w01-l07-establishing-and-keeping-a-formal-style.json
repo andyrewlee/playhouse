@@ -106,10 +106,10 @@
         "type": "choose",
         "say": "Nia wrote, \"There's tons of trash all over the place.\" Which revision is formal and convincing?",
         "options": [
-          {"text": "There is an awful lot of trash absolutely everywhere."},
+          {"text": "There is an awful lot of trash absolutely everywhere you look."},
           {"text": "An exceedingly vast quantity of refuse is present."},
           {"text": "There's so much trash near the fields."},
-          {"text": "Everyone knows that the park is full of trash."},
+          {"text": "Everyone knows that the park has been full of trash all summer."},
           {"text": "On one Saturday, I counted 37 empty bottles near the fields."}
         ],
         "answer": 4,
@@ -138,11 +138,11 @@
         "type": "choose",
         "say": "Which sentence belongs in a formal, objective report?",
         "options": [
-          {"text": "Sharks are extremely frightening animals."},
-          {"text": "Sharks have lived in the oceans for more than 400 million years."},
-          {"text": "You'd be shocked at how old sharks are."},
+          {"text": "Sharks are extremely frightening animals to meet."},
+          {"text": "Sharks have existed for over 400 million years."},
+          {"text": "You'd be shocked at how old sharks really are."},
           {"text": "I believe that sharks are truly magnificent."},
-          {"text": "Sharks have been around forever."}
+          {"text": "Sharks have been around for pretty much forever."}
         ],
         "answer": 1,
         "hints": [
@@ -170,10 +170,10 @@
         "type": "choose",
         "say": "A bee report says: \"The angle of the dance shows the direction of the food, which is honestly pretty cool. Scientists still can't agree on every detail.\" What are the two slips?",
         "options": [
-          {"text": "angle and direction"},
-          {"text": "dance and food"},
-          {"text": "\"honestly pretty cool\" and \"can't\""},
-          {"text": "\"Scientists\" and \"detail\""},
+          {"text": "\"the angle\" and \"the direction\""},
+          {"text": "\"of the dance\" and \"of the food\""},
+          {"text": "\"pretty cool\" and \"can't\""},
+          {"text": "\"Scientists\" and \"every detail\""},
           {"text": "\"shows\" and \"still\""}
         ],
         "answer": 2,

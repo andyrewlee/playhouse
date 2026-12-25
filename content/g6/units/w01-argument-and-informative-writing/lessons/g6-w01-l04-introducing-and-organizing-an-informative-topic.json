@@ -126,11 +126,11 @@
         "type": "choose",
         "say": "Which graphic would teach a reader the most in the section Three Kinds of Volcanoes?",
         "options": [
-          {"text": "a table of each kind's shape, makeup and an example"},
-          {"text": "a cartoon volcano with a smiling face"},
+          {"text": "a table of each kind's shape and an example"},
+          {"text": "a cartoon of a volcano with a smiling face"},
           {"text": "a photo of a sunset over a beach in Hawaii"},
-          {"text": "a map of every city in the world"},
-          {"text": "a timeline of Lucia's school project"}
+          {"text": "a map that shows every big city in the world"},
+          {"text": "a timeline of how Lucia wrote the report"}
         ],
         "answer": 0,
         "hints": [
@@ -158,11 +158,11 @@
         "type": "choose",
         "say": "Which sentence belongs in an informative introduction and not in an argument?",
         "options": [
-          {"text": "Every town near a volcano should be moved."},
-          {"text": "Volcanoes are the most exciting thing in science."},
+          {"text": "Every town that stands near a volcano should be moved."},
+          {"text": "Volcanoes are the most exciting thing in all of science."},
           {"text": "The city must build a volcano museum."},
-          {"text": "This report explains how volcanoes form and why some explode."},
-          {"text": "No one should ever climb a volcano."}
+          {"text": "This report explains how volcanoes form and erupt."},
+          {"text": "No one should ever climb a volcano, even a sleeping one."}
         ],
         "answer": 3,
         "hints": [

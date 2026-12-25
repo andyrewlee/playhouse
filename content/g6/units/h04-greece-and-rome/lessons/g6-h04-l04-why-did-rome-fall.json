@@ -126,7 +126,7 @@
         "type": "choose",
         "say": "Which is the strongest argument?",
         "options": [
-          {"text": "Lost provinces mattered most, because without their taxes Rome couldn't pay its soldiers."},
+          {"text": "Lost provinces mattered most, because their taxes had paid the soldiers."},
           {"text": "Rome fell because all empires fall in the end, and Rome was very old by then."},
           {"text": "Rome fell because of the Huns, and everyone who has studied it knows that."},
           {"text": "Many things happened to Rome, and each of them was as important as the others."},
@@ -142,11 +142,11 @@
         "type": "choose",
         "say": "You say lost taxes mattered most. Someone says, \"Civil wars mattered more, because they used up soldiers.\" Which answer is best?",
         "options": [
-          {"text": "\"No, they didn't. Lost taxes mattered most, as I said.\""},
+          {"text": "\"No, they didn't. Lost taxes mattered the most, as I said before.\""},
           {"text": "\"You're right. I give up my whole argument now.\""},
           {"text": "\"There weren't any civil wars in Rome at that time.\""},
-          {"text": "\"They did use up soldiers. Even so, with taxes Rome could have hired more.\""},
-          {"text": "\"You only say that because you like stories about battles.\""}
+          {"text": "\"They did. Even so, with taxes Rome could have hired more.\""},
+          {"text": "\"You only say that because you like reading stories about battles.\""}
         ],
         "answer": 3,
         "hints": [

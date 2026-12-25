@@ -211,11 +211,11 @@
         "type": "choose",
         "say": "Bea wraps a cold can of juice in a wool sock. What will happen?",
         "options": [
-          {"text": "It stays cold longer, because wool slows the heat getting in."},
+          {"text": "It stays cold longer, because wool slows heat."},
           {"text": "It warms up faster, because wool is warm."},
-          {"text": "It stays cold forever."},
-          {"text": "Nothing. Wool only works on hot things."},
-          {"text": "The wool gives its cold to the can."}
+          {"text": "It stays cold forever, because no heat gets in."},
+          {"text": "Nothing. Wool only works on things that are hot."},
+          {"text": "It gets colder, because wool gives it some cold."}
         ],
         "answer": 0,
         "hints": [
@@ -227,11 +227,11 @@
         "type": "choose",
         "say": "The brief says: lose no more than 5 °C in 15 minutes, and cost less than $1. A sleeve loses 4 °C and costs $1.40. What now?",
         "options": [
-          {"text": "It meets the brief, because heat matters most."},
+          {"text": "It meets the brief, because holding heat matters most."},
           {"text": "It fails completely, so throw it away and start with a new idea."},
-          {"text": "Say it costs 90 cents."},
-          {"text": "It meets one line and misses one, so find a cheaper material and test again."},
-          {"text": "Make it lose 3 °C instead."}
+          {"text": "Call it a success, because $1.40 is nearly $1."},
+          {"text": "It passes one line, so find a cheaper material and test again."},
+          {"text": "Make it lose 3 °C instead, to make up for the price."}
         ],
         "answer": 3,
         "hints": [
@@ -267,7 +267,7 @@
         ],
         "answer": 4,
         "hints": [
-          "What is really doing the insulating: the cotton, or what's caught between the fibers?",
+          "How is puffy cotton different from flat cotton? What is there less of now?",
           "What happens to a puffy jacket when you sit on it?"
         ]
       },

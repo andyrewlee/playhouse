@@ -108,10 +108,10 @@
         "say": "A constellation is a pattern of stars. What does the word mean in this article?",
         "options": [
           {"text": "A pattern of stars used to find your way"},
-          {"text": "One satellite"},
-          {"text": "The six paths in the sky"},
-          {"text": "A map of the night sky"},
-          {"text": "The group of GPS satellites spread out around the Earth"}
+          {"text": "One satellite that is as bright as a star"},
+          {"text": "The six paths that cross in the sky"},
+          {"text": "A map of the night sky inside your phone"},
+          {"text": "The group of satellites spread around Earth"}
         ],
         "answer": 4,
         "hints": [
@@ -123,10 +123,10 @@
         "type": "choose",
         "say": "You know your distance from two cups on the floor. What do you know about where you are?",
         "options": [
-          {"text": "Exactly where you are"},
-          {"text": "That you are at one of the spots where two circles cross"},
+          {"text": "Exactly where you are on the floor"},
+          {"text": "That you are where two circles cross"},
           {"text": "That you are somewhere on one circle"},
-          {"text": "Nothing at all"},
+          {"text": "Nothing at all until there is a third cup"},
           {"text": "That you are halfway between the cups"}
         ],
         "answer": 1,
@@ -139,10 +139,10 @@
         "type": "choose",
         "say": "What does \"Precise time is the heartbeat of GPS\" tell you that \"Precise time is important\" doesn't?",
         "options": [
-          {"text": "That time is steady, and without it the system stops."},
-          {"text": "That GPS is alive."},
-          {"text": "That GPS makes a beating sound."},
-          {"text": "That the clocks are shaped like hearts."},
+          {"text": "That time is steady, and without it GPS stops."},
+          {"text": "That GPS is alive in some way, like an animal."},
+          {"text": "That the clocks make a sound like a heartbeat."},
+          {"text": "That the clocks sit in the middle of each satellite."},
           {"text": "That time is only one small part of how GPS works."}
         ],
         "answer": 0,
@@ -168,10 +168,10 @@
         "type": "choose",
         "say": "Which sentence says the same thing but makes GPS sound more threatening?",
         "options": [
-          {"text": "The satellites send out signals."},
+          {"text": "The satellites send out signals day and night."},
           {"text": "The satellites transmit radio signals to Earth."},
-          {"text": "The satellites hang over us, beaming signals into every home."},
-          {"text": "The satellites help drivers find their way."},
+          {"text": "The satellites hang over us, beaming into every home."},
+          {"text": "The satellites help drivers everywhere find their way."},
           {"text": "The satellites send out about 30 signals."}
         ],
         "answer": 2,
@@ -184,10 +184,10 @@
         "type": "choose",
         "say": "Why does GPS need a fourth satellite?",
         "options": [
-          {"text": "The first three often break."},
-          {"text": "Four is the number of corners on a map."},
-          {"text": "The fourth one tells the phone the weather."},
-          {"text": "Your phone's clock isn't precise, and the fourth signal lets it correct the error."},
+          {"text": "One of the first three is often broken or out of sight."},
+          {"text": "Four is the number of directions there are on a map."},
+          {"text": "The fourth one tells the phone which way is north."},
+          {"text": "The fourth signal lets your phone fix its own clock."},
           {"text": "Three satellites can't be above the horizon together."}
         ],
         "answer": 3,

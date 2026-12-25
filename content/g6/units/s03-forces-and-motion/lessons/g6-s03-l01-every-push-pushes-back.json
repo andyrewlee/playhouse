@@ -246,11 +246,11 @@
         "type": "choose",
         "say": "The DART spacecraft hit an asteroid, and rubble flew back the way the craft had come. What did the rubble do?",
         "options": [
-          {"text": "It slowed the asteroid's change."},
-          {"text": "It gave the asteroid a second push the same way as the crash."},
-          {"text": "It canceled the crash."},
-          {"text": "It pulled the asteroid backward."},
-          {"text": "It did nothing, because it was only dust."}
+          {"text": "It slowed the asteroid down until it hardly moved."},
+          {"text": "It pushed the asteroid again, the same way as the crash."},
+          {"text": "It canceled the crash, because it flew the other way."},
+          {"text": "It pulled the asteroid back toward the spacecraft."},
+          {"text": "It did nothing, because it was only dust and small rocks."}
         ],
         "answer": 1,
         "hints": [

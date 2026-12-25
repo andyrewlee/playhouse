@@ -96,11 +96,11 @@
         "type": "choose",
         "say": "Why does the author have Owen number his reasons as \"evidence\"?",
         "options": [
-          {"text": "To prove that Owen is right about her, since evidence can't be wrong."},
-          {"text": "To make the story easier to read aloud."},
-          {"text": "To show how sure he is, and to let the reader test each reason."},
-          {"text": "To show that Owen is lying."},
-          {"text": "To show that Owen likes math."}
+          {"text": "To prove that he is right, since evidence can't be wrong."},
+          {"text": "To make the story easier to follow when it is read aloud."},
+          {"text": "To show how sure he is, and to let us test each reason."},
+          {"text": "To show that Owen is lying about what he has seen."},
+          {"text": "To show that Owen wants to be a detective when he grows up."}
         ],
         "answer": 2,
         "hints": [
@@ -128,11 +128,11 @@
         "type": "choose",
         "say": "\"Probably somebody named Kevin.\" Why is this line funny, and what does it do?",
         "options": [
-          {"text": "Kevin is a funny name, so it is just a joke."},
-          {"text": "It tells the reader who really fixed the bike."},
-          {"text": "It shows that Owen can't spell."},
-          {"text": "The reader sees the answer that Owen's belief keeps him from seeing."},
-          {"text": "It shows that Owen is hiding what he knows."}
+          {"text": "Kevin sounds like a funny name, so it is only a joke."},
+          {"text": "It tells the reader the name of the person who did it."},
+          {"text": "It shows that Owen can't read the shaky letters."},
+          {"text": "The reader sees the answer that Owen can't see."},
+          {"text": "It shows that Owen knows the answer and is hiding it."}
         ],
         "answer": 3,
         "hints": [
@@ -160,11 +160,11 @@
         "type": "choose",
         "say": "How does the author show that Owen starts to change at the end?",
         "options": [
-          {"text": "Owen says he was wrong about her."},
-          {"text": "Owen thanks her for the chain."},
-          {"text": "Owen stops riding past her house."},
-          {"text": "Dante tells Owen that she is nice, and Owen says that he agrees."},
-          {"text": "Owen stays off the lawn and waves, though he says he doesn't know why."}
+          {"text": "Owen tells us that he was wrong about her."},
+          {"text": "Owen thanks her for the chain when he rides past."},
+          {"text": "Owen stops riding past her house after school."},
+          {"text": "Dante tells Owen that she is nice, and Owen agrees."},
+          {"text": "Owen stays off the lawn and waves, but can't say why."}
         ],
         "answer": 4,
         "hints": [

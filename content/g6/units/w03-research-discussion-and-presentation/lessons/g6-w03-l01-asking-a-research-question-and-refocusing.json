@@ -129,11 +129,11 @@
         "type": "choose",
         "say": "Grandpa Walt says, \"Ice from the pond was for town folks.\" What is the best way to use this surprise?",
         "options": [
-          {"text": "Leave the interview out, because it doesn't fit."},
-          {"text": "Ask how keeping food cold was different in towns and on farms."},
-          {"text": "Change what Walt said so that it fits."},
-          {"text": "Start over with a new topic."},
-          {"text": "Ask how old Walt is."}
+          {"text": "Leave the interview out, because it doesn't fit the question."},
+          {"text": "Ask how towns and farms kept food cold in different ways."},
+          {"text": "Change what Walt said a little, so that it fits."},
+          {"text": "Start over with a new topic that has no surprises."},
+          {"text": "Ask Walt what year he was born and where he lived."}
         ],
         "answer": 1,
         "hints": [

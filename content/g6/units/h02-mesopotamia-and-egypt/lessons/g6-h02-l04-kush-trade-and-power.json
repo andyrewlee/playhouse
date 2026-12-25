@@ -69,11 +69,11 @@
         "type": "choose",
         "say": "Most of the ivory came from lands south of Kush. How did Kush grow rich from it?",
         "options": [
-          {"text": "It made ivory out of cattle bones."},
-          {"text": "Egypt gave ivory to Kush for free."},
-          {"text": "Kush kept all of the elephants."},
-          {"text": "Goods from the south had to pass through Kush."},
-          {"text": "It didn't. Kush had only grain."}
+          {"text": "It made its own ivory out of cattle bones."},
+          {"text": "Egypt gave ivory to Kush for free each year."},
+          {"text": "Kush kept all of the elephants for itself."},
+          {"text": "Goods from the south passed through Kush."},
+          {"text": "It didn't. Kush had only grain to sell."}
         ],
         "answer": 3,
         "hints": [
@@ -116,10 +116,10 @@
         "type": "choose",
         "say": "Island A has fish and salt. Island B has fish and salt. Island C has timber and nothing else. Which trade is most likely?",
         "options": [
-          {"text": "A swaps fish for B's fish."},
-          {"text": "B swaps salt for A's salt."},
+          {"text": "A swaps some of its fish for some of B's fish."},
+          {"text": "B swaps some of its salt for some of A's salt."},
           {"text": "C keeps its timber and trades with nobody."},
-          {"text": "A sends timber to C."},
+          {"text": "A sends timber to C, and C sends fish to A."},
           {"text": "A and B each send fish and salt to C for timber."}
         ],
         "answer": 4,

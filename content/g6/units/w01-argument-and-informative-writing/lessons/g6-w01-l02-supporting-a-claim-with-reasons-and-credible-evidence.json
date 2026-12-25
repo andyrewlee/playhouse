@@ -136,10 +136,10 @@
         "type": "choose",
         "say": "Maya writes, \"Students slept a median of 34 minutes more each school night.\" Which sentence best explains what that proves?",
         "options": [
-          {"text": "Seattle is a city in Washington."},
-          {"text": "This shows that all students love their school."},
-          {"text": "Thirty-four is more than thirty."},
-          {"text": "This shows that a later bell can give students real extra sleep."},
+          {"text": "This shows that Seattle is a good place to go to school."},
+          {"text": "This shows that all of the students liked the later bell."},
+          {"text": "This shows that 34 minutes is longer than half an hour."},
+          {"text": "This shows that a later bell can give students more sleep."},
           {"text": "This shows that every school will have better grades."}
         ],
         "answer": 3,
@@ -152,11 +152,11 @@
         "type": "choose",
         "say": "The Seattle study looked at high schools, but Maya writes about a middle school. What does Maya do about that?",
         "options": [
-          {"text": "Hides it from the reader"},
-          {"text": "Changes the study's numbers"},
-          {"text": "Leaves the study out"},
+          {"text": "Hides it, so the reader won't notice"},
+          {"text": "Changes the study's numbers to fit"},
+          {"text": "Leaves the study out of the essay"},
           {"text": "Says that all schools are the same"},
-          {"text": "Says so, and gives a reason it still matters"}
+          {"text": "Admits it, and says why it still matters"}
         ],
         "answer": 4,
         "hints": [
@@ -182,9 +182,9 @@
         "type": "choose",
         "say": "Which sentence names its source best?",
         "options": [
-          {"text": "Studies show that children need more sleep."},
-          {"text": "Everyone knows that children need more sleep."},
-          {"text": "According to the American Academy of Sleep Medicine, children ages 6 to 12 need 9 to 12 hours."},
+          {"text": "Studies by scientists show that children ages 6 to 12 need more sleep than they get."},
+          {"text": "Everyone knows that children need 9 to 12 hours of sleep every night."},
+          {"text": "The American Academy of Sleep Medicine says that children 6 to 12 need 9 to 12 hours."},
           {"text": "I read somewhere that children need 9 to 12 hours of sleep every night."},
           {"text": "Experts say that children ages 6 to 12 need plenty of sleep each night."}
         ],

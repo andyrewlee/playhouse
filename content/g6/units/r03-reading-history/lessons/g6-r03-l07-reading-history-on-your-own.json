@@ -160,11 +160,11 @@
         "type": "choose",
         "say": "In the section Victory in Tennessee, what does ratified mean, and how can you tell?",
         "options": [
-          {"text": "Written, because lawyers wrote it"},
-          {"text": "Approved, because the article says \"ratified, or approved\""},
+          {"text": "Written, because lawyers wrote the amendment down"},
+          {"text": "Approved, because it says \"ratified, or approved\""},
           {"text": "Rejected, because many states voted no"},
-          {"text": "Counted, because the article counts 36 states"},
-          {"text": "Signed, because the President signed it"}
+          {"text": "Counted, because the article counts to 36 states"},
+          {"text": "Signed, because the President has to sign it"}
         ],
         "answer": 1,
         "hints": [
@@ -241,9 +241,9 @@
         "type": "choose",
         "say": "You read a section and can't say what it was about. You reread it slowly and still can't. What does the routine say to do now?",
         "options": [
-          {"text": "Skip the rest of the article."},
+          {"text": "Skip the rest of the article and start another."},
           {"text": "Ask a grown-up to read it to you."},
-          {"text": "Reread it five more times."},
+          {"text": "Reread it five more times until it is clear."},
           {"text": "Put a ? sticky note there and keep going."},
           {"text": "Pretend it wasn't there."}
         ],

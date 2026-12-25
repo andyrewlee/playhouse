@@ -100,8 +100,8 @@
         "options": [
           {"text": "A new place feels wrong at first, but something familiar can make it home."},
           {"text": "Moving is hard work, and you need plenty of masking tape."},
-          {"text": "The moon can be seen from any roof."},
-          {"text": "People should never leave their homes."},
+          {"text": "The moon looks the same from any roof, no matter where you live."},
+          {"text": "People should never leave the home that they grew up in."},
           {"text": "Amara and her mother move three hundred miles away."}
         ],
         "answer": 0,
@@ -130,9 +130,9 @@
         "type": "choose",
         "say": "Which word in the poem marks the turn, where the feeling changes?",
         "options": [
-          {"text": "\"Our,\" in the first line"},
+          {"text": "\"Our,\" in \"Our new street hums\""},
           {"text": "\"Even,\" in \"Even the tap water\""},
-          {"text": "\"But,\" in \"But tonight I climbed to the roof\""},
+          {"text": "\"But,\" in \"But tonight I climbed\""},
           {"text": "\"round,\" in \"round and plain\""},
           {"text": "\"wrong,\" in \"the wrong place\""}
         ],
@@ -146,11 +146,11 @@
         "type": "choose",
         "say": "Diego says the two texts have exactly the same message. How are they a little different?",
         "options": [
-          {"text": "The story is happy, and the poem is sad."},
+          {"text": "The story has a happy ending, and the poem has a sad one."},
           {"text": "The story is about moving, and the poem is about the moon."},
-          {"text": "The story is true, and the poem is made up."},
-          {"text": "In the story you carry what matters; in the poem, some things are already there."},
-          {"text": "There is no difference at all."}
+          {"text": "The story really happened, and the poem is made up."},
+          {"text": "In one you carry what matters; in the other, it is there already."},
+          {"text": "There is no difference, because the theme is the same."}
         ],
         "answer": 3,
         "hints": [
@@ -162,11 +162,11 @@
         "type": "choose",
         "say": "Which sentence compares how the two texts work, not just what they are about?",
         "options": [
-          {"text": "Both texts are about moving to a new home."},
+          {"text": "Both texts are about someone who has just moved to a new home."},
           {"text": "The poem is much shorter than the story, and it has no title page."},
           {"text": "I liked the story more than the poem."},
           {"text": "Amara moves, and the speaker of the poem moves too."},
-          {"text": "The story uses dialogue and an object; the poem uses images and repetition."}
+          {"text": "One uses dialogue and an object; the other, images and repetition."}
         ],
         "answer": 4,
         "hints": [

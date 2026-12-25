@@ -113,11 +113,11 @@
         "type": "choose",
         "say": "In your two runs, the harvests were the same. Why did the village with a big storehouse go hungry less often?",
         "options": [
-          {"text": "The storehouse made more grain grow."},
-          {"text": "It could carry extra grain from good years into bad ones."},
-          {"text": "The people there ate less."},
-          {"text": "The floods were better."},
-          {"text": "The storehouse kept the river away."}
+          {"text": "The storehouse made more grain grow each year."},
+          {"text": "It could carry extra grain into the bad years."},
+          {"text": "The people there agreed to eat less every year."},
+          {"text": "The floods near the storehouse were better ones."},
+          {"text": "The storehouse kept the river off the fields."}
         ],
         "answer": 1,
         "hints": [
@@ -162,11 +162,11 @@
         "type": "choose",
         "say": "We have many Egyptian tombs but few ordinary houses. Rae says, \"They cared only about death.\" What did Rae forget?",
         "options": [
-          {"text": "Tombs were built after the houses."},
-          {"text": "Egyptians had no houses."},
-          {"text": "Dry desert keeps things, and damp river land doesn't."},
-          {"text": "Houses were made of gold and were stolen."},
-          {"text": "Tombs were cheaper than houses."}
+          {"text": "Tombs were built long after the houses were."},
+          {"text": "Egyptians had no houses and slept in the open."},
+          {"text": "Dry desert keeps things. Damp river land doesn't."},
+          {"text": "Houses were made of gold, and thieves took them."},
+          {"text": "Tombs were cheaper to build than houses were."}
         ],
         "answer": 2,
         "hints": [

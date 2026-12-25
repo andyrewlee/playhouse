@@ -220,11 +220,11 @@
         "say": "A song is copied from tape to tape, 5 times. The graph shows the faults. When it is copied as a file 5 times, there are no faults at all. Why?",
         "look": {"model": {"kind": "graph", "as": "bar", "title": "Faults heard in the tape copies", "bars": [{"label": "copy 1", "value": 1}, {"label": "copy 2", "value": 3}, {"label": "copy 3", "value": 6}, {"label": "copy 4", "value": 10}, {"label": "copy 5", "value": 15}], "step": 2}},
         "options": [
-          {"text": "Tape is older than files."},
-          {"text": "Files are never played."},
-          {"text": "On tape the noise is copied along with the music, but a file is read as exact 1s and 0s."},
-          {"text": "The tape was played too loudly."},
-          {"text": "Files have no music in them, only numbers, so nothing can go wrong ever."}
+          {"text": "Tape is older than files are, and old things have more faults."},
+          {"text": "Files are never played, so they can't wear out as a tape does."},
+          {"text": "Tape copies its noise too, but a file is read as exact 1s and 0s."},
+          {"text": "The tape was played too loudly each time that it was copied."},
+          {"text": "Files have only numbers in them, so nothing can ever go wrong."}
         ],
         "answer": 2,
         "hints": [
@@ -236,11 +236,11 @@
         "type": "choose",
         "say": "A digital photo of a circle looks like a staircase when you zoom in. How could you make it rounder, and what would it cost?",
         "options": [
-          {"text": "Use bigger boxes. It costs nothing."},
-          {"text": "Copy it more times. It takes longer."},
+          {"text": "Use fewer, bigger boxes. There is less to store and send."},
+          {"text": "Copy it more times. It takes longer, but it gets smoother."},
           {"text": "Use a brighter screen. It uses more power."},
           {"text": "Use more, smaller boxes. There is more to store and send."},
-          {"text": "Use fewer colors. It looks dull."}
+          {"text": "Use fewer colors. The picture looks duller but smoother."}
         ],
         "answer": 3,
         "hints": [

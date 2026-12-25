@@ -172,11 +172,11 @@
         "type": "choose",
         "say": "A metal spoon and a wooden spoon have been in the same drawer all day. The metal one feels colder. What is true?",
         "options": [
-          {"text": "The metal one is colder."},
+          {"text": "The metal one is colder, because metal is a cold material."},
           {"text": "The wooden one makes a little heat of its own, as a blanket does."},
-          {"text": "They are the same temperature, but metal takes heat from your hand faster."},
-          {"text": "The metal one has cold stored in it."},
-          {"text": "The wooden one is colder inside."}
+          {"text": "They are at the same temperature, but metal takes heat faster."},
+          {"text": "The metal one has cold stored in it from the night before."},
+          {"text": "The wooden one is colder inside and warmer outside."}
         ],
         "answer": 2,
         "hints": [
@@ -234,10 +234,10 @@
         "type": "choose",
         "say": "Why does a town by the sea have milder winters than a town far inland?",
         "options": [
-          {"text": "The sea makes its own heat."},
-          {"text": "The sea stored energy all summer and gives it back slowly."},
-          {"text": "Salt keeps the air warm."},
-          {"text": "The sea is closer to the sun."},
+          {"text": "The sea makes its own heat all through the winter."},
+          {"text": "The sea stored energy all summer and gives it back."},
+          {"text": "Salt in the sea air keeps the cold from getting in."},
+          {"text": "The sea is lower down, so it is nearer the Earth's heat."},
           {"text": "Waves rub against the air all winter and warm it."}
         ],
         "answer": 1,

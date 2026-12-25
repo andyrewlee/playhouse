@@ -165,11 +165,11 @@
         "type": "choose",
         "say": "Priya says, \"Uruk had writing, so its people were better than people without it.\" What is the best answer?",
         "options": [
-          {"text": "That's right. Writing makes people kinder."},
-          {"text": "Uruk had no writing."},
-          {"text": "\"Civilized\" tells how a society is organized, not how good it is."},
-          {"text": "People without writing had no rules or stories."},
-          {"text": "Only people in cities can be clever."}
+          {"text": "That's right. Writing makes people kinder and wiser."},
+          {"text": "She's wrong, because Uruk had no writing yet."},
+          {"text": "\"Civilized\" is about how people organize, not how good they are."},
+          {"text": "She's wrong, because people without writing were always kinder."},
+          {"text": "That's right. Only people who live in cities can be clever."}
         ],
         "answer": 2,
         "hints": [

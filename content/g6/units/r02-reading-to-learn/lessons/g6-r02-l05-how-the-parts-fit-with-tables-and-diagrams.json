@@ -119,11 +119,11 @@
         "type": "choose",
         "say": "How would a lock lower a boat instead?",
         "options": [
-          {"text": "The low gates open first, and the boat drops."},
+          {"text": "The low gates open first, and the boat drops down."},
           {"text": "Workers tie ropes to the boat and let it down."},
           {"text": "More water is poured in from the upper canal."},
-          {"text": "The boat has to be carried around the lock."},
-          {"text": "Water is let out into the lower canal, and the boat sinks with it."}
+          {"text": "The boat has to be carried around the lock on land."},
+          {"text": "Water is let out below, and the boat sinks with it."}
         ],
         "answer": 4,
         "hints": [
@@ -168,8 +168,8 @@
         "type": "choose",
         "say": "Max says, \"The table proves that the canal made New York City grow.\" What is the best answer?",
         "options": [
-          {"text": "The table shows how much the city grew, not why. The words name another cause."},
-          {"text": "Max is right. The numbers go up after 1825."},
+          {"text": "The table shows how much it grew, not why it grew."},
+          {"text": "Max is right. The numbers go up after 1825, so it did."},
           {"text": "The table is wrong, because cities don't grow that fast."},
           {"text": "The table shows that the city stayed the same size."},
           {"text": "The canal had nothing to do with the city."}
@@ -184,11 +184,11 @@
         "type": "choose",
         "say": "The article ends, \"Clinton's Ditch had become the road west.\" What does this sentence do?",
         "options": [
-          {"text": "It explains how the canal was dug."},
-          {"text": "It adds a new fact about roads."},
-          {"text": "It brings back the critics' insult and turns it into a success."},
+          {"text": "It explains how the ditch was dug and paid for."},
+          {"text": "It adds a new fact about roads in New York."},
+          {"text": "It turns the critics' insult into a success."},
           {"text": "It shows that the canal was only a ditch."},
-          {"text": "It repeats the title."}
+          {"text": "It repeats the title in different words."}
         ],
         "answer": 2,
         "hints": [

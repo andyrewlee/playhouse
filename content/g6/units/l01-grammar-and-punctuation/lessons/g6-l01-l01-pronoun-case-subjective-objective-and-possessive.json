@@ -175,10 +175,10 @@
         "type": "choose",
         "say": "Omar says, \"Between you and I sounds more polite, so it must be right.\" What is the best answer to Omar?",
         "options": [
-          {"text": "Omar is right. I is always more polite than me."},
+          {"text": "Omar is right. I is always more polite than me, so it is safer in writing."},
           {"text": "It should be between I and you, because you put yourself first."},
-          {"text": "It is wrong only because you should never say between in an essay."},
-          {"text": "Polite or not, between is followed by the objective case, and I isn't objective."}
+          {"text": "It is wrong only because you should never use between in an essay."},
+          {"text": "Polite or not, between takes the objective case, and I isn't objective."}
         ],
         "answer": 3,
         "hints": [

@@ -111,11 +111,11 @@
         "type": "choose",
         "say": "Why does the author have Hana find her own drawing, HANA, AGE 6, on the wall?",
         "options": [
-          {"text": "To show that Hana has always been the best artist on the street."},
-          {"text": "To show that Mrs. Ortiz forgot to clean the wall."},
-          {"text": "To show that Hana wanted the drawing back."},
-          {"text": "To show she was once the child who added something that didn't match, and it was kept."},
-          {"text": "To tell the reader how old Hana is now."}
+          {"text": "To show that she has been the best artist on the street since she was six."},
+          {"text": "To show that Mrs. Ortiz never takes anything down, even when it is old."},
+          {"text": "To show that Hana wants to use her old drawing as part of the mural."},
+          {"text": "To show that she once added something that didn't match, and it was kept."},
+          {"text": "To tell the reader how much better at drawing Hana is now."}
         ],
         "answer": 3,
         "hints": [
@@ -160,10 +160,10 @@
         "type": "choose",
         "say": "Adaeze's summary says: \"Hana was really rude to Jonah, but she made up for it later.\" Which rewrite is objective and still tells what happened?",
         "options": [
-          {"text": "Hana was a little rude to Jonah, but she was nice in the end."},
-          {"text": "Hana and Jonah had some problems."},
-          {"text": "Jonah deserved it, but Hana forgave him."},
-          {"text": "Hana learns that being kind is important."},
+          {"text": "Hana was a little rude to Jonah when she was upset, but she was very nice to him in the end."},
+          {"text": "Hana and Jonah had some problems over the mural, and later the two of them worked it out."},
+          {"text": "Jonah deserved to be yelled at, but Hana forgave him and let him paint a fish."},
+          {"text": "Hana learns that being kind to a small child is more important than any plan."},
           {"text": "Hana tells Jonah he ruined the mural, and later she invites him to paint the first fish."}
         ],
         "answer": 4,

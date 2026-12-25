@@ -179,10 +179,10 @@
         "type": "choose",
         "say": "Lee read: \"The museum guard was vigilant all night. She walked every hallway each hour and checked every lock twice.\" Lee says vigilant means tired, because it was night. What went wrong?",
         "options": [
-          {"text": "Lee used one detail and skipped the next sentence, which shows how the guard acted."},
-          {"text": "Lee should have picked a noun."},
+          {"text": "Lee used one detail and skipped the sentence that shows how the guard acted."},
+          {"text": "Lee should have picked a noun, because vigilant names a person."},
           {"text": "Lee read too many sentences, when the first one gives the meaning."},
-          {"text": "Nothing. Anyone who works all night is vigilant."}
+          {"text": "Nothing. Anyone who has to work all night long is vigilant."}
         ],
         "answer": 0,
         "hints": [

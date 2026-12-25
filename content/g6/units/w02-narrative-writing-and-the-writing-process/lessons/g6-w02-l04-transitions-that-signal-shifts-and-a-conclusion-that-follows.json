@@ -107,9 +107,9 @@
         "type": "choose",
         "say": "A story is in the present. Which transition takes the reader into a memory most clearly?",
         "options": [
-          {"text": "Three summers earlier, at Camp Birchwood,"},
-          {"text": "Then,"},
-          {"text": "Suddenly,"},
+          {"text": "Three summers earlier, at camp,"},
+          {"text": "Then, a few minutes after that,"},
+          {"text": "Suddenly, without any warning,"},
           {"text": "Meanwhile, at the other camp,"},
           {"text": "The next morning, after breakfast,"}
         ],
@@ -170,11 +170,11 @@
         "type": "choose",
         "say": "Which ending follows from the story? \"Rafael borrows his brother's guitar without asking and breaks a string before the talent show.\"",
         "options": [
-          {"text": "Rafael wins a million dollars and buys ten guitars."},
-          {"text": "Rafael wakes up. It was a dream."},
-          {"text": "A stranger walks in with a brand-new guitar."},
-          {"text": "Rafael's school cancels the show because of snow."},
-          {"text": "Rafael tells the truth, and his brother helps him fix the string."}
+          {"text": "Rafael wins a prize drawing and buys ten new guitars."},
+          {"text": "Rafael wakes up and finds out that it was all a dream."},
+          {"text": "A stranger walks in and hands Rafael a brand-new guitar."},
+          {"text": "The school cancels the talent show because of heavy snow."},
+          {"text": "Rafael tells the truth, and the two of them fix the string."}
         ],
         "answer": 4,
         "hints": [

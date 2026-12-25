@@ -172,11 +172,11 @@
         "type": "choose",
         "say": "In 2005, scientists moved the bees before letting them go. Why was that step so clever?",
         "options": [
-          {"text": "It gave the bees time to rest."},
+          {"text": "It gave the bees time to rest before they flew."},
           {"text": "It let the bees find a better flower patch, closer to their new home."},
-          {"text": "It made the bees dance again."},
-          {"text": "Bees following only smell would not have flown the way the dance showed."},
-          {"text": "It showed that bees can't smell."}
+          {"text": "It made the bees dance again, so there was more to film."},
+          {"text": "Bees that only followed a smell would have flown a different way."},
+          {"text": "It showed that bees can't smell when they are moved."}
         ],
         "answer": 3,
         "hints": [
@@ -188,11 +188,11 @@
         "type": "choose",
         "say": "Priya writes: \"The text says that a colony with good dancers gathers more food.\" What should Priya change?",
         "options": [
-          {"text": "Nothing. It is a good quote."},
-          {"text": "Take out the word colony."},
-          {"text": "Add that bees are amazing."},
-          {"text": "Copy the whole last paragraph as proof."},
-          {"text": "Write \"The text suggests,\" and give the clues that led there."}
+          {"text": "Nothing. It is a good quote, because the idea is true."},
+          {"text": "Take out the word colony, which few readers will know."},
+          {"text": "Add that bees are amazing, so readers care about it."},
+          {"text": "Copy the whole last paragraph under it as proof."},
+          {"text": "Write \"The text suggests,\" and give the clues for it."}
         ],
         "answer": 4,
         "hints": [

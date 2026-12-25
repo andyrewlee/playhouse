@@ -85,9 +85,9 @@
         "say": "Which sentence best states the central idea of the whole article?",
         "options": [
           {"text": "Black Sunday, on April 14, 1935, was one of the worst dust storms ever to hit the southern plains."},
-          {"text": "Drought and farming that stripped away the grass caused the Dust Bowl, and people learned to protect the soil."},
-          {"text": "The Dust Bowl"},
-          {"text": "A long drought caused the Dust Bowl."},
+          {"text": "Drought and farming that stripped the grass caused the Dust Bowl, and people learned to protect soil."},
+          {"text": "The Dust Bowl of the 1930s"},
+          {"text": "A long drought caused the Dust Bowl, and it ended when the rain finally came back."},
           {"text": "Farmers should have known better than to plow the plains."}
         ],
         "answer": 1,
@@ -180,10 +180,10 @@
         "type": "choose",
         "say": "Fatima has room for one more sentence in her summary. Which one would a reader miss most?",
         "options": [
-          {"text": "Birds flew ahead of the storm."},
+          {"text": "Birds flew ahead of the storm on Black Sunday."},
           {"text": "The storm on April 14 came in the afternoon."},
-          {"text": "Families hung wet sheets over the windows."},
-          {"text": "The plowed fields had no roots left to hold the soil."},
+          {"text": "Families hung wet sheets over windows and doors."},
+          {"text": "The plowed fields had no roots to hold the soil."},
           {"text": "The trees stretched from North Dakota to Texas."}
         ],
         "answer": 3,

@@ -171,10 +171,10 @@
         "type": "choose",
         "say": "Rosa finishes an analogy: Wheel is to bicycle as wing is to feather. What went wrong?",
         "options": [
-          {"text": "Nothing. A wing has feathers."},
-          {"text": "A wheel is part of a bicycle, but a wing isn't part of a feather. It should be airplane or bird."},
-          {"text": "The second pair should name a kind of wing, such as an eagle's wing or a jet's wing."},
-          {"text": "Wheel and bicycle are cause and effect."}
+          {"text": "Nothing. A wing has feathers, just as a bicycle has wheels."},
+          {"text": "A wheel is part of a bicycle, but a wing isn't part of a feather."},
+          {"text": "The second pair should name one kind of wing, such as an eagle's."},
+          {"text": "Wheel and bicycle are cause and effect, not part and whole."}
         ],
         "answer": 1,
         "hints": [

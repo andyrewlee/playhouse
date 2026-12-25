@@ -98,15 +98,15 @@
         "type": "choose",
         "say": "East and West has dates in it: the 1040s and 1377. Why isn't it a time-order section?",
         "options": [
-          {"text": "The dates are wrong."},
-          {"text": "Time-order sections never have dates."},
+          {"text": "The dates are there only for decoration."},
+          {"text": "A time-order section would have more dates."},
           {"text": "It tells what Gutenberg did step by step."},
           {"text": "It explains why scribes lost their work."},
-          {"text": "It mostly shows how printing in Asia and Europe differed."}
+          {"text": "It mostly shows how Asia and Europe differed."}
         ],
         "answer": 4,
         "hints": [
-          "What question does the section mostly answer: what came next, or how were they different?",
+          "What question would you write at the top of this section?",
           "What two places does it set side by side?"
         ]
       },
@@ -177,9 +177,9 @@
         "say": "Read: \"The printers bought more paper. Then a new king was crowned.\" Is this cause and effect?",
         "options": [
           {"text": "Yes, because the word then always shows a cause."},
-          {"text": "Yes, because the king came second."},
-          {"text": "No. It tells only what came next; nothing says the paper led to the king."},
-          {"text": "No, because it has no dates."},
+          {"text": "Yes, because the new king was crowned second."},
+          {"text": "No, because nothing says one led to the other."},
+          {"text": "No, because neither of the sentences has a date."},
           {"text": "Yes, because both sentences are true."}
         ],
         "answer": 2,

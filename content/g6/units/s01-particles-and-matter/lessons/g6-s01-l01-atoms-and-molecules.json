@@ -219,10 +219,10 @@
         "say": "Carbon monoxide is CO and carbon dioxide is CO2. Why is one a poison and the other in every breath you let out?",
         "options": [
           {"text": "A different number of atoms makes a different molecule."},
-          {"text": "They are made of different elements."},
-          {"text": "CO2 is just twice as much CO."},
-          {"text": "One of them is a solid."},
-          {"text": "The atoms in CO are damaged."}
+          {"text": "They are made of two completely different elements."},
+          {"text": "CO2 is the same stuff as CO, with twice as much of it."},
+          {"text": "One of them is a solid, so it sticks in your lungs."},
+          {"text": "The atoms in CO are damaged, and the others are not."}
         ],
         "answer": 0,
         "hints": [

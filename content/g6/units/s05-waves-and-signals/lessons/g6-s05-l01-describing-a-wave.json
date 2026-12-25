@@ -248,11 +248,11 @@
         "type": "choose",
         "say": "A harbor wall is built for waves with an amplitude of 1 meter. Storms may bring waves with an amplitude of 2 meters. The builders plan to make it twice as strong. What would you say?",
         "options": [
-          {"text": "It may be far too weak, because those waves carry 4 times the energy."},
+          {"text": "It may be too weak: they carry 4 times the energy."},
           {"text": "That's right, because the waves are twice as high."},
           {"text": "It's too strong, because tall waves are slower."},
-          {"text": "Strength doesn't matter if the wall is tall."},
-          {"text": "It needs to be 2 meters stronger."}
+          {"text": "Strength doesn't matter if the wall is tall enough."},
+          {"text": "It's right, if it is also made 2 meters taller."}
         ],
         "answer": 0,
         "hints": [

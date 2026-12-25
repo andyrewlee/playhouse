@@ -150,10 +150,10 @@
         "say": "Rosa writes, \"Ezra likes the marsh. The text says, 'Ezra was glad.'\" What is wrong with this evidence?",
         "options": [
           {"text": "Ezra is glad that Dana didn't ask if he'd had fun, not glad about the marsh."},
-          {"text": "It isn't copied exactly."},
+          {"text": "It is not copied exactly, because a word or two has been left out of the quote."},
           {"text": "It is too short to be a quote."},
-          {"text": "It should come from the first paragraph, because that is where a claim is proved."},
-          {"text": "Nothing. Glad means he likes it."}
+          {"text": "It should come from the first paragraph, where a claim is always proved."},
+          {"text": "Nothing is wrong. If Ezra was glad, he must like where he was."}
         ],
         "answer": 0,
         "hints": [
@@ -165,11 +165,11 @@
         "type": "choose",
         "say": "Kwame's answer says: \"The heron amazes Ezra. The text says, 'Ezra realized he had been holding his breath' (paragraph 12).\" What should Kwame add?",
         "options": [
-          {"text": "A second quote about Ezra's wet sneakers."},
-          {"text": "A sentence about whether Kwame likes birds."},
+          {"text": "A second quote, about how cold and hungry Ezra was before."},
+          {"text": "A sentence that tells whether Kwame likes birds himself."},
           {"text": "A sentence that tells how holding his breath shows amazement."},
-          {"text": "The whole paragraph, copied out."},
-          {"text": "Nothing. The quote explains itself."}
+          {"text": "The rest of the paragraph, copied out word for word."},
+          {"text": "Nothing. A good quote explains itself to any reader."}
         ],
         "answer": 2,
         "hints": [
@@ -181,7 +181,7 @@
         "type": "choose",
         "say": "Read the page from A Little Princess. The page never says that Sara and her father are close. Which words suggest it?",
         "options": [
-          {"text": "\"The yellow fog hung so thick and heavy.\""},
+          {"text": "\"The yellow fog hung so thick and heavy in the streets.\""},
           {"text": "\"Sara Crewe was only seven.\""},
           {"text": "\"She leaned against her father, who held her in his arm.\""},
           {"text": "\"She was always dreaming and thinking odd things.\""}
@@ -189,7 +189,7 @@
         "answer": 2,
         "hints": [
           "Which words are about both of them, and not only about Sara or the street?",
-          "What do people do when they feel safe with each other?"
+          "What do people do when they are fond of each other?"
         ]
       },
       {

@@ -115,11 +115,11 @@
         "type": "choose",
         "say": "How does the diagram help answer Mr. Fisher's worry?",
         "options": [
-          {"text": "It shows that a shielded light still puts its light on the sidewalk."},
-          {"text": "It shows that streetlights are ugly."},
+          {"text": "It shows that a shielded light still lights the sidewalk."},
+          {"text": "It shows that most streetlights are the wrong shape."},
           {"text": "It proves that streets are safe at night."},
-          {"text": "It shows how many stars he could see."},
-          {"text": "It shows that dim lights are always better."}
+          {"text": "It shows how many stars he could see from the sidewalk."},
+          {"text": "It shows that a dim light is always better than a bright one."}
         ],
         "answer": 0,
         "hints": [
@@ -131,9 +131,9 @@
         "type": "choose",
         "say": "Which is a fair paraphrase of Mr. Fisher's view?",
         "options": [
-          {"text": "Mr. Fisher is scared of the dark."},
-          {"text": "Mr. Fisher doesn't care about birds or stars."},
-          {"text": "Mr. Fisher worries that dimmer streets would be less safe to walk at night."},
+          {"text": "Mr. Fisher is scared of the dark, so he wants more lights."},
+          {"text": "Mr. Fisher doesn't care what happens to birds or stars."},
+          {"text": "Mr. Fisher worries that dimmer streets would be less safe."},
           {"text": "Mr. Fisher wants every light in town turned off after 11."},
           {"text": "Mr. Fisher agrees with Dr. Haddad about everything."}
         ],
@@ -163,11 +163,11 @@
         "type": "choose",
         "say": "Kwame says, \"Shielded lights send their light down.\" Which comment builds on that?",
         "options": [
-          {"text": "Yeah, they do."},
-          {"text": "I like sea turtles."},
+          {"text": "Yeah, they do. I heard that part of the podcast too."},
+          {"text": "I like the part about the baby sea turtles best."},
           {"text": "Shielded lights send their light down to the ground."},
-          {"text": "That's wrong."},
-          {"text": "So a town could use dimmer bulbs and still light the sidewalk."}
+          {"text": "That's wrong, because light goes in every direction."},
+          {"text": "So a dimmer bulb could still light the sidewalk well."}
         ],
         "answer": 4,
         "hints": [
@@ -180,10 +180,10 @@
         "say": "The farm count was 37 and the city count was 4. Which statement is true?",
         "options": [
           {"text": "The farm count was about 3 times the city count."},
-          {"text": "The farm count was a little more than 9 times the city count."},
+          {"text": "The farm count was a bit more than 9 times the city count."},
           {"text": "The farm count was exactly 33 times the city count."},
           {"text": "The city count was about half the farm count."},
-          {"text": "The two counts were close."}
+          {"text": "The two counts were close, because both are under 40."}
         ],
         "answer": 1,
         "hints": [

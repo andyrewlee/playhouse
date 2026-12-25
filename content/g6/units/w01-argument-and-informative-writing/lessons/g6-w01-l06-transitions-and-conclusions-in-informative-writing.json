@@ -170,15 +170,15 @@
         "type": "choose",
         "say": "Which ending follows from Rosa's report?",
         "options": [
-          {"text": "Everyone should drink eight glasses of clean water every day to stay healthy."},
-          {"text": "Some cities also add fluoride to protect people's teeth from decay."},
-          {"text": "Dirty water once spread disease. Today, plants settle, filter and disinfect water from rivers and aquifers."},
+          {"text": "Everyone should drink eight glasses of clean water every day to stay healthy and strong."},
+          {"text": "Some cities also add fluoride to their water, which protects people's teeth from decay."},
+          {"text": "Dirty water once spread disease. Today, treatment plants clean river and aquifer water."},
           {"text": "That's how water gets cleaned. The end."},
           {"text": "Chlorine is a chemical that kills germs, and Jersey City was the first to use it every day."}
         ],
         "answer": 2,
         "hints": [
-          "Which ending touches why clean water matters, the steps and the two kinds of sources?",
+          "Which ending touches both why clean water matters and what the plants do about it?",
           "Which ones tell the reader what to do, or bring in something Rosa never explained?"
         ]
       },

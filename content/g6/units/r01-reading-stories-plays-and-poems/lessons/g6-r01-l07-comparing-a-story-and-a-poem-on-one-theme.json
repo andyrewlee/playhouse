@@ -99,9 +99,9 @@
         "type": "choose",
         "say": "Which sentence is a theme that both texts share?",
         "options": [
-          {"text": "Hope is something you do, even when times are hard."},
-          {"text": "Both are about seeds."},
-          {"text": "Dust storms were dangerous in 1935."},
+          {"text": "Hope is something you do, even in hard times."},
+          {"text": "Both are about planting seeds in dry ground."},
+          {"text": "Dust storms were a real danger in the 1930s."},
           {"text": "If you plant a seed, it will always grow."},
           {"text": "Gardeners should not plant in dry ground."}
         ],
@@ -131,11 +131,11 @@
         "type": "choose",
         "say": "Why might the poet call seeds \"small hard promises\"?",
         "options": [
-          {"text": "Because seeds can talk."},
-          {"text": "Because the gardener promised to buy them."},
-          {"text": "Because planting one is trusting that something will come later."},
-          {"text": "Because promises are always kept."},
-          {"text": "Because the ground is hard in winter."}
+          {"text": "Because seeds are too hard to eat in winter."},
+          {"text": "Because the gardener promised someone to plant them."},
+          {"text": "Because planting one is trusting in what may come."},
+          {"text": "Because a seed, like a promise, never fails."},
+          {"text": "Because the ground is hard and small in winter."}
         ],
         "answer": 2,
         "hints": [
@@ -147,10 +147,10 @@
         "type": "choose",
         "say": "How does each text get the theme across?",
         "options": [
-          {"text": "The story says it in stanzas; the poem shows it with a storm."},
-          {"text": "Both list rules about hope."},
-          {"text": "The story has a theme; the poem has only images."},
-          {"text": "The story shows it through what the mother does; the poem's speaker nearly says it outright."},
+          {"text": "The story says it in stanzas, and the poem shows it with a storm."},
+          {"text": "Both of them list rules for how to be hopeful in a bad year."},
+          {"text": "The story has a theme, but the poem has only images of a garden."},
+          {"text": "The story shows it by what a mother does; the poem nearly says it."},
           {"text": "The poem uses characters who argue; the story uses one speaker."}
         ],
         "answer": 3,
@@ -179,11 +179,11 @@
         "type": "choose",
         "say": "Nell's father says, \"Don't get your hopes up.\" Why does the author include him?",
         "options": [
-          {"text": "To show he is the villain of the story."},
-          {"text": "To explain how dust storms start."},
-          {"text": "To make the reader laugh."},
-          {"text": "To show that he likes picnics."},
-          {"text": "To make the mother's choice stand out against his doubt."}
+          {"text": "To show that he is the villain of the story."},
+          {"text": "To explain how the dust storms got started."},
+          {"text": "To warn the reader that nothing will grow."},
+          {"text": "To show that he would rather go to a picnic."},
+          {"text": "To make her choice stand out against his doubt."}
         ],
         "answer": 4,
         "hints": [

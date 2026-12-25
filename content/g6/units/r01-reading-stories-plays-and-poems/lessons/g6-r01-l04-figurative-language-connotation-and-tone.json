@@ -135,11 +135,11 @@
         "type": "choose",
         "say": "In October, Lucia's mother says, \"It's loud.\" Lucia says, \"It's alive.\" What does the change of word show?",
         "options": [
-          {"text": "The city has become quieter."},
-          {"text": "Lucia hears the same noise but now likes what it means."},
-          {"text": "Lucia didn't hear what her mother said."},
-          {"text": "Lucia still hates the noise."},
-          {"text": "Loud and alive have the same connotation."}
+          {"text": "The city has become quieter since the summer."},
+          {"text": "Lucia hears the same noise but now likes it."},
+          {"text": "Lucia didn't quite hear what her mother said."},
+          {"text": "Lucia still hates the noise and says so."},
+          {"text": "Loud and alive have the same connotation here."}
         ],
         "answer": 1,
         "hints": [
@@ -168,8 +168,8 @@
         "say": "How does the author change the tone from the first week to the end?",
         "options": [
           {"text": "By moving Lucia to a new room with a better view."},
-          {"text": "By making the city quieter in October."},
-          {"text": "By choosing harsh words for sounds at first and soft words later."},
+          {"text": "By making the city itself quieter in October."},
+          {"text": "By using harsh words for sounds first, then soft ones."},
           {"text": "By telling the reader that Lucia is happy now."},
           {"text": "By using figurative language only at the end."}
         ],
@@ -183,11 +183,11 @@
         "type": "choose",
         "say": "Rewrite \"People walked past her\" so it feels lonely and harsh. Which works best?",
         "options": [
-          {"text": "People strolled past her."},
-          {"text": "People danced past her."},
-          {"text": "People walked past her slowly."},
+          {"text": "People strolled past her in the sun."},
+          {"text": "People hurried past her to get home."},
+          {"text": "People walked past her very slowly."},
           {"text": "People shoved past her without a glance."},
-          {"text": "Many people walked past her."}
+          {"text": "A great many people walked past her."}
         ],
         "answer": 3,
         "hints": [

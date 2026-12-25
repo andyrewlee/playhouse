@@ -108,11 +108,11 @@
         "type": "choose",
         "say": "Why does Scene 1 end in total darkness, and not Scene 2 begin with it?",
         "options": [
-          {"text": "Because the actors need a rest."},
-          {"text": "Because the storm is over."},
-          {"text": "Because the play is a comedy."},
+          {"text": "Because the actors need time to move the candles."},
+          {"text": "Because the storm is over by the time Scene 2 begins."},
+          {"text": "Because dark scenes are what make a play a comedy."},
           {"text": "Because Scene 2 happens on a different day."},
-          {"text": "Because it leaves the audience wondering what will happen next."}
+          {"text": "Because it makes the audience wonder what comes next."}
         ],
         "answer": 4,
         "hints": [
@@ -141,10 +141,10 @@
         "say": "The lights come back on, and Noah switches them off. How does this fit the whole play?",
         "options": [
           {"text": "It shows that Noah is tired and wants to sleep."},
-          {"text": "It repeats the dark of Scene 2, but this time the family chooses it."},
-          {"text": "It warns that the storm is coming back."},
-          {"text": "It shows that Noah wants to save power."},
-          {"text": "It starts a new problem for Scene 4."}
+          {"text": "It brings back the dark, but now the family chooses it."},
+          {"text": "It warns the audience that the storm is coming back."},
+          {"text": "It shows that Noah has learned to save power at home."},
+          {"text": "It starts a new problem that the play never solves."}
         ],
         "answer": 1,
         "hints": [

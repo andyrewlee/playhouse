@@ -229,10 +229,10 @@
         "say": "H2 + O2 → H2O doesn't balance. Hana fixes it by writing H2 + O2 → H2O2. What went wrong?",
         "options": [
           {"text": "She changed what is made. H2O2 isn't water."},
-          {"text": "Nothing. It balances now."},
-          {"text": "She forgot to count the hydrogens."},
-          {"text": "She used too many oxygens."},
-          {"text": "She should have taken away the O2."}
+          {"text": "Nothing. It balances now, so it is right."},
+          {"text": "She forgot to count the hydrogens on the left."},
+          {"text": "She used one oxygen too many on the left."},
+          {"text": "She should have taken the O2 away instead."}
         ],
         "answer": 0,
         "hints": [

@@ -97,11 +97,11 @@
         "type": "choose",
         "say": "Jordan won at four square three years in a row. What is wrong with using this as evidence?",
         "options": [
-          {"text": "It isn't true."},
-          {"text": "It is true, but it doesn't show that middle schoolers need recess."},
+          {"text": "It isn't true, because Jordan has no proof of it."},
+          {"text": "It is true, but it doesn't show that recess is needed."},
           {"text": "It happened too many years ago to count as evidence."},
-          {"text": "It has no number in it."},
-          {"text": "Nothing. It is Jordan's best evidence."}
+          {"text": "It has no number in it, and evidence needs one."},
+          {"text": "Nothing. It is the best evidence in the essay."}
         ],
         "answer": 1,
         "hints": [
@@ -161,11 +161,11 @@
         "type": "choose",
         "say": "Malik surveyed 40 students in his grade, and 26 sleep less than 8 hours. Which statement goes no further than the survey?",
         "options": [
-          {"text": "Most students in the country sleep too little."},
-          {"text": "A later start would fix everyone's sleep."},
-          {"text": "Every student in his grade is tired."},
-          {"text": "26 students are late for school."},
-          {"text": "About two out of three of the students he asked sleep less than 8 hours."}
+          {"text": "Most students in this country sleep less than 8 hours."},
+          {"text": "A later start would fix the sleep of all 26 students."},
+          {"text": "Every student in his grade is tired on school days."},
+          {"text": "26 of the students in his grade are late for school."},
+          {"text": "About two out of three students he asked sleep under 8 hours."}
         ],
         "answer": 4,
         "hints": [
