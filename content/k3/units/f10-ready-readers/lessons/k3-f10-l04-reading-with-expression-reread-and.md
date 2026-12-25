@@ -105,7 +105,7 @@ On day 2, your child picks two favorite earlier mini-books and reads each one tw
 
 - Perform Jake and the Kite as a play: your child reads Jake's words and you read Meg's.
 - Your child reads page 9 three ways: as Meg, as a bored Meg, as a very excited Meg, and you guess which.
-- Record your child reading a whole book to send to a grandparent.
+- Record your child reading a whole book to send to someone who would love to hear it.
 
 ## Computer science twist
 

@@ -100,7 +100,7 @@ Day 2 is the celebration. Your child hands the guest the ticket, sits in the rea
 
 - Let your child read only one book if they are shy, or read the first page together and then let them continue.
 - Rehearse with stuffed animals first, then a real person.
-- If a live audience is too much, record your child reading on a phone and send it to a grandparent instead.
+- If a live audience is too much, record your child reading on a phone and send it to someone they love instead.
 
 ## If your child is ready for more
 
@@ -127,7 +127,7 @@ For each book, write a card with two lines your child can read and fill in: I di
 | If your child... | Try this |
 |---|---|
 | Freezes or gets silly in front of the audience. | Sit next to your child and read the first sentence together, then fade out. Point to the guest's smile: they came just to hear them. |
-| Misses several heart words in the parade and gets upset. | Keep it light: 'These are your summer practice words!' Put the missed words on the fridge and read them once a day. |
+| Misses several heart words in the parade and gets upset. | Keep it light: 'These are your summer practice words!' Put the missed words on the fridge and read them once a day. If you know most of the 34 are still hard, parade only the ones they can read, and let that line be the show. |
 | Rushes through the books to get to the snack. | Remind your child of the two steps: figure out the words, then make it smooth. Ask them to read one page again 'for the guest's favorite part'. |
 
 ## Check for understanding
@@ -161,4 +161,4 @@ Draw a 3 by 3 grid and write a heart word in each square, using the slowest word
 
 ## Connect to life
 
-Make reading a summer habit: your child reads a familiar book to you every night before you read to them. Get them a library card and let them pick their own books. When a grandparent calls, let your child read them one page over the phone.
+Make reading a summer habit: your child reads a familiar book to you every night before you read to them. Get them a library card and let them pick their own books. When someone they love calls, let your child read them one page over the phone.

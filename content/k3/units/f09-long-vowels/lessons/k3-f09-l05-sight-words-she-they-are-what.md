@@ -69,11 +69,11 @@ Five minutes. Put a small toy your child likes in a paper bag, fold the top and 
 
 ### Step 5. Read: act out the sentences (4 min)
 
-**Do:** Hand your child the strips one at a time: She is here. They are at home. What is it? They read each strip, pointing under each word, then act it out: they pop up from behind the couch, they point to the family photo, they hold up a mystery object.
+**Do:** Hand your child the strips one at a time: She is here. They are at home. What is it? They read each strip, pointing under each word, then act it out: a toy pops up from behind the couch, two toys sit in a pillow house, your child holds up a mystery object.
 
 > **Say:** “Read it, then show me what it says.”
 
-**Your child says or does:** "She is here." They pop up. If they read They are at home. as "The are at home", ask "Does that sound right? Look at the end of that word."
+**Your child says or does:** "She is here." Up pops the toy. If they read They are at home. as "The are at home", ask "Does that sound right? Look at the end of that word."
 
 *Tip:* For What is it?, show your child that the question mark means an asking voice.
 
