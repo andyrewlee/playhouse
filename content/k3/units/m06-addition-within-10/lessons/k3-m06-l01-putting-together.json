@@ -134,7 +134,7 @@
       },
       {
         "type": "equation",
-        "say": "Listen to the story. How many in all? There are 3 red apples and 2 green apples in the bowl. How many apples in all?",
+        "say": "Listen to the story. How many in all? There are 3 apples in the bowl and 2 apples on the plate. How many apples in all?",
         "a": 3,
         "b": 2,
         "op": "+",
@@ -176,7 +176,7 @@
       },
       {
         "type": "equation",
-        "say": "There are 5 big fish and 3 little fish in the tank. How many fish in all?",
+        "say": "There are 5 fish in one tank and 3 fish in the other tank. How many fish in all?",
         "a": 5,
         "b": 3,
         "op": "+",

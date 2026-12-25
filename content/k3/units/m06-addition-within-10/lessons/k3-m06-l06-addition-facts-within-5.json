@@ -110,7 +110,7 @@
     "screens": [
       {
         "type": "build",
-        "say": "Show the fact. Red for the first number, yellow for the second. Make 4.",
+        "say": "Make some red and some yellow. Make 4 in all.",
         "target": 4,
         "container": "five-frame",
         "item": "counter",

@@ -287,7 +287,7 @@
       },
       {
         "type": "choose",
-        "say": "Look at the hundred chart in your head. Which number comes right after 59?",
+        "say": "Look at your hundred chart. Which number comes right after 59?",
         "options": [
           {
             "numeral": 50
@@ -307,7 +307,7 @@
       },
       {
         "type": "choose",
-        "say": "Which number is right under 12 on the chart?",
+        "say": "Look at your hundred chart. Which number is right under 12?",
         "options": [
           {
             "numeral": 22
@@ -327,7 +327,7 @@
       },
       {
         "type": "choose",
-        "say": "Which number is at the very end of the chart?",
+        "say": "Which number is at the very end of your hundred chart?",
         "options": [
           {
             "numeral": 90

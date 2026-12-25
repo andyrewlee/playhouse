@@ -144,7 +144,7 @@
       {
         "type": "sort",
         "say": "Sort the pictures into the right group.",
-        "bins": [{"text": "Red"}, {"text": "Yellow"}],
+        "bins": [{"token": "circle-red", "text": "Red"}, {"token": "circle-yellow", "text": "Yellow"}],
         "items": [
           {"picture": "apple", "bin": 0},
           {"picture": "lemon", "bin": 1},
