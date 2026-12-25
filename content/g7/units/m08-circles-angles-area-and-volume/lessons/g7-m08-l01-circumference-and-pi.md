@@ -33,7 +33,7 @@ About 10 minutes.
 
 **Say:** "If I wrap this string once around the glass, will that piece of string be longer or shorter than the glass is tall? Guess before we try."
 
-**Your child:** Most children say shorter, because the glass looks tall and thin. Wrap the string around the rim, pinch it, and stand it up beside the glass. It is usually longer, often by a lot. Let them be surprised: "So distance around is sneaky. Today we find out exactly how sneaky."
+**Your child:** Most children say shorter, because the glass looks tall and thin. Wrap the string around the rim, pinch it, and stand it up beside the glass. It is usually longer, often by a lot. Let them be surprised: "So distance around is sneaky. Today we find out exactly how sneaky." If yours says longer, or knows about π already, ask "How could you show that the number is the same for a plate and a coin?" Measuring becomes their test.
 
 ### Step 2. Measure: wrap and stretch (12 min)
 

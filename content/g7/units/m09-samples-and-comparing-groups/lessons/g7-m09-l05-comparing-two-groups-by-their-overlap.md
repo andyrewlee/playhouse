@@ -54,7 +54,7 @@ About 15 minutes.
 
 ### Step 4. Measure: the gap in MAD strips (10 min)
 
-**Do:** Show the dart and glider cards (one family's 10 flights each). Your child finds the dart's mean and MAD; you do the glider's out loud.
+**Do:** Show the dart and glider cards (10 example flights each). Your child finds the dart's mean and MAD; you do the glider's out loud.
 
 **Your child:** "Dart: total 300, mean 30 feet. Distances from 30: 6, 4, 3, 2, 0, 0, 2, 3, 4, 6, which add to 30, so the MAD is 3 feet."
 

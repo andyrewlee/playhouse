@@ -58,7 +58,7 @@ Two 12-inch pizzas: 2 × 36π = 72π. One 16-inch: 64π. The two small ones are 
 
 A 20-inch pizza is 100π, so each small one needs 50π, and r × r = 50. 7 × 7 = 49, so the radius is just over 7 and the diameter is a little more than 14 inches.
 
-**What good thinking sounds like:** "I don't need π, because it's in both." Nobody guesses the first one right for the right reason. If your child compares 10 + 10 with 14, ask what the numbers measure.
+**What good thinking sounds like:** "I don't need π, because it's in both." Many people go by the widths, and the first one is close enough to fool anyone. If your child compares 10 + 10 with 14, ask what the numbers measure.
 
 ### 3. The best open box
 

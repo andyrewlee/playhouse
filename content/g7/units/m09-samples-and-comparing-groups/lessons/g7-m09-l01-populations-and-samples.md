@@ -33,7 +33,7 @@ About 10 minutes.
 
 **Say:** "Based on your handful, what fraction of this jar is pennies?"
 
-**Your child:** Often "almost none!" Then they spot pennies through the glass. Ask "Then why didn't your handful show them?"
+**Your child:** Often "almost none!" Then they spot pennies through the glass. Ask "Then why didn't your handful show them?" If yours says a handful from the top can't tell you, ask "What would you do first, to make it a fair handful?"
 
 ### Step 2. Shake: mix it and scoop again (6 min)
 

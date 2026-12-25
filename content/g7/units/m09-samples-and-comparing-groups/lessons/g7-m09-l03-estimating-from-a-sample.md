@@ -42,7 +42,7 @@ About 10 minutes.
 
 **Say:** "Why draw slips instead of grabbing four?"
 
-**Your child:** "So I don't grab the big ones." One family's weights: 7, 5, 8 and 8 ounces, a total of 28, so the mean is 28 ÷ 4 = 7 ounces.
+**Your child:** "So I don't grab the big ones." For example, 7, 5, 8 and 8 ounces make a total of 28, so the mean is 28 ÷ 4 = 7 ounces.
 
 **Say:** "Using a sample to say something about the whole population is called making an inference. What's your best guess for a typical potato in this bag?"
 

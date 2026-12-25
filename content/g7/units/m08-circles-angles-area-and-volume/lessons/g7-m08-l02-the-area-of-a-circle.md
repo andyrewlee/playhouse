@@ -33,7 +33,7 @@ About 15 minutes.
 
 **Say:** "Same price. One 16-inch pizza, or two 10-inch pizzas? Which is more to eat? Pick one and say why."
 
-**Your child:** Most pick the two smalls: "20 inches is more than 16." Write their choice and their reason at the top of the paper. Don't settle it yet: "Inches across isn't the same as pizza to eat. By the end you'll know for sure."
+**Your child:** Most pick the two smalls: "20 inches is more than 16." Write their choice and their reason at the top of the paper. Don't settle it yet: "Inches across isn't the same as pizza to eat. By the end you'll know for sure." If yours picks the big one because the radius counts twice, ask "Why twice?" The wedges answer that.
 
 ### Step 2. Count: how many radius squares fit? (7 min)
 

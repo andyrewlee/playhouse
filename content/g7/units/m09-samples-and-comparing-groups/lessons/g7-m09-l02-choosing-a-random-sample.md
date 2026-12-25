@@ -6,13 +6,13 @@ Your child will choose a random sample in a planned way: number every member of 
 
 ## Why it matters
 
-"Random" is easy to say and hard to do: people picking by eye lean toward whatever stands out. That is why courts in the United States draw names at random for jury duty: nobody gets to choose the people they like. Survey takers and scientists do the same. Your child learns the method, step by step, on a grid of 36 words that comes back in lessons 3 and 4.
+"Random" is easy to say and hard to do: people picking by eye lean toward whatever stands out. That is why courts in the United States draw names at random for jury duty: nobody gets to choose the people they like. Survey takers and scientists do the same. Your child learns the method, step by step, on a grid of 36 words that comes back in lesson 4.
 
 ## Prep
 
 About 10 minutes.
 
-- On an index card, copy this grid of 36 words in 6 rows and 6 columns. Number the rows 1 to 6 down the left and the columns 1 to 6 across the top. Keep this card for lessons 3 and 4.
+- On an index card, copy this grid of 36 words in 6 rows and 6 columns. Number the rows 1 to 6 down the left and the columns 1 to 6 across the top. Keep this card for lesson 4.
 
 | | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -64,7 +64,7 @@ About 10 minutes.
 
 **Your child:** "6 times 6 is 36, one for each word, each just as likely." This numbered list of everyone is the sampling frame.
 
-**Do:** Your child rolls, writes each word with its length, skips a square that comes up again, and stops at 6 different words. One family got valley, away, river, roads, valley again (skip), passing, sun: 30 ÷ 6 = 5 letters.
+**Do:** Your child rolls, writes each word with its length, skips a square that comes up again, and stops at 6 different words. For example: valley, away, river, roads, valley again (skip), passing, sun: 30 ÷ 6 = 5 letters.
 
 **Say:** "Now the secret: all 36 words have 162 letters, so the true mean is 162 ÷ 36 = 4.5. Which came closer, your eye or the dice?"
 

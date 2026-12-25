@@ -46,7 +46,7 @@ About 10 minutes.
 
 **Your child:** "No. 20, then 30, then 20, then 40..." A child with a big number early may want to stop there. Ask "Would you bet a dollar on one draw?"
 
-**Tip:** Short on time? Draw 5 samples and borrow the rest from one family's 10: 20, 30, 20, 40, 10, 30, 20, 30, 50 and 20 percent white. The rest of the lesson uses these numbers; use your child's own whenever you have them.
+**Tip:** Short on time? Draw 5 samples and borrow the rest from these 10: 20, 30, 20, 40, 10, 30, 20, 30, 50 and 20 percent white. The rest of the lesson uses these numbers; use your child's own whenever you have them.
 
 ### Step 3. Stack: a sticky-note dot plot (6 min)
 
@@ -64,9 +64,9 @@ About 10 minutes.
 
 **Say:** "Predict: if each sample has 20 beans, will the notes spread out more, less or the same? Write your prediction."
 
-**Your child:** Many children predict more spread, "because there are more beans." Don't correct it; let the beans do it.
+**Your child:** Many children predict more spread, "because there are more beans." Don't correct it; let the beans do it. If yours says less, ask why, and let the beans test the reason.
 
-**Do:** Your child draws 5 samples of 20 and adds notes to the "Samples of 20" strip. To make 10, add one family's other five: 25, 20, 30, 25, 15. (One family's full set was 25, 30, 20, 25, 35, 25, 20, 30, 25 and 15 percent.)
+**Do:** Your child draws 5 samples of 20 and adds notes to the "Samples of 20" strip. To make 10, add these five: 25, 20, 30, 25, 15. (The full example set is 25, 30, 20, 25, 35, 25, 20, 30, 25 and 15 percent.)
 
 **Say:** "Compare the two strips."
 

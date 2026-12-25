@@ -35,7 +35,7 @@ About 15 minutes.
 
 **Say:** "Teddy says, 'Place B's mean is a minute less, so B is faster. Order from B!' Is Teddy right?"
 
-**Your child:** Often "Yes, 30 is less than 31." Don't settle it. Ask "Remember the beans? Could two samples from one place be a minute apart?" and save it for Step 6.
+**Your child:** Often "Yes, 30 is less than 31." Don't settle it. Ask "Remember the beans? Could two samples from one place be a minute apart?" and save it for Step 6. If yours says no at once, ask "How big a gap would change your mind?" and write it down for Step 6.
 
 ### Step 2. Sample: random words from two real books (10 min)
 
