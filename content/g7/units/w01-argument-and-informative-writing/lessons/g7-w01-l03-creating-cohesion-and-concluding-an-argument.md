@@ -107,7 +107,7 @@ Your child writes on the printed page; the four transition piles may stay on the
 3. Although.
 4. Answers vary, such as "The town spends $2,000 a year on new soccer nets, which is more than the cost of storing the old ones properly."
 5. (c). In (a), the walk is not an example of losing focus. In (b), the time lunch starts is not a result of losing focus.
-6. Answers vary, such as "Our town should build a covered bus stop on Birch Avenue because riders wait in the rain, and the bus is often late. Admittedly, some people say a shelter costs too much. However, a simple shelter costs less than a single streetlight."
+6. Answers vary, such as "Our town should build a covered bus stop on Birch Avenue because riders wait in the rain, and the bus is often late. Admittedly, some people say a shelter costs too much. However, a simple shelter costs less than a single streetlight." If your child asks "Is that true?", good. Lucía names no source, and should.
 7. Restate the claim in new words, wrap up the reasons, briefly recall the answer to the other side, and end with a call to action or final thought. (Echoing the hook is a bonus.)
 8. It doesn't wrap up the reasons ("that's why" points back without saying them), and it adds a reason (the environment) the argument never proved. A fix names the body's reasons and ends with a call to action.
 9. Answers vary: every reason touched, the other side recalled, nothing new and a call to action for a real reader.

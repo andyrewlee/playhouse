@@ -52,7 +52,7 @@ A phones-in-lockers rule would help students pay attention, bring conversation b
 
 **Say:** "Starting tonight, this is where phones sleep. Convince me it's a bad idea. You have one minute."
 
-**Your child:** A burst of reasons ("I need my alarm!"). Then say "I'm not convinced, because you never said why I want the basket. What's my best reason?" Most children have to stop and think. "A reader who disagrees stops listening when you act like they don't exist. Today you'll name the other side and still win." Then admit the rule was pretend. If your child has no phone, make it the game controller, the tablet or whatever they would miss most.
+**Your child:** A burst of reasons ("I need my alarm!"). Then say "I'm not convinced, because you never said why I want the basket. What's my best reason?" Most children have to stop and think. "A reader who disagrees stops listening when you act like they don't exist. Today you'll name the other side and still win." Then admit the rule was pretend. If your child hates being tricked, or a phone is how they reach a parent at night, start with "Suppose I made this rule." If your child has no phone, make it the game controller, the tablet or whatever they would miss most.
 
 ### Step 2. Sort: who would say no? (6 min)
 

@@ -124,7 +124,7 @@ Your child writes on the printed page, with the checklist card beside it. Item 9
 1. Any five: no slang or chatty sayings; no contractions; no text-speak or extra punctuation; no exaggeration or loaded words; precise words; respect for the reader and for people who disagree; facts, not opinions, in informative writing; the same style from beginning to end.
 2. Answers vary, such as "A new skate park would give young people in our town a safe place to practice."
 3. Answers vary, such as "Students have trouble focusing because the classroom is too hot."
-4. Destroy is loaded. A replacement: "The town plans to replace part of the park with a parking lot." (Beautiful is an opinion too, which can be cut or backed with facts.)
+4. Destroy is loaded. A replacement: "The town plans to replace our park with a parking lot." (Beautiful is an opinion too, which can be cut or backed with facts.) If your child says a mild word can hide the truth as well, they are right. The answer is a fact, such as how many trees would come down.
 5. Answers vary, such as "Some people prefer the current library hours, and changing a schedule can be difficult. However, evening hours would serve families who cannot visit during the day."
 6. (b).
 7. "Honestly, it's a no-brainer" is a slang saying with a contraction. A fix: "For these reasons, longer hours would serve many more families."
