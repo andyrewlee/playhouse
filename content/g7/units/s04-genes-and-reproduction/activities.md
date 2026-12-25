@@ -10,7 +10,7 @@ The first is quiet and good for a rainy day after lesson 2. The second is loud a
 
 **Standards:** MS-LS3-1
 
-**You need:** 3 strawberries (or half a banana), a zip bag, a cup, 1 teaspoon of dish soap, a quarter teaspoon of salt, half a cup of water, a coffee filter or fine sieve, rubbing alcohol chilled in the freezer (**adult only:** pour it yourself, keep it away from flames and faces, and throw it out afterward), a wooden stick
+**You need:** 3 strawberries (or half a banana), a zip bag, a cup, 2 teaspoons of dish soap, 1 teaspoon of salt, half a cup of water, a coffee filter or fine sieve, rubbing alcohol chilled in the freezer (**adult only:** pour it yourself, keep it away from flames and faces, and throw it out afterward), a wooden stick
 
 Mash the fruit in the bag for two minutes. Mix the water, soap and salt, add 3 tablespoons to the bag and mash gently for one more. Strain it into the cup. The adult tilts the cup and slowly pours in as much cold alcohol as there is juice, so that it floats on top. Wait three minutes. White, cloudy threads gather where the two layers meet. Lift them with the stick. They are clumps of DNA from a great many cells, with some protein mixed in. Talk about what each step did: mashing breaks cell walls, soap breaks membranes, and DNA won't stay dissolved in alcohol. "Could we read the letters by looking?"
 
