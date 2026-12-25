@@ -20,7 +20,7 @@ What you have is something schools can rarely afford: one child, one grown-up, e
 
 **Your job each day:**
 
-1. The evening before, look at tomorrow's list on [Today](#/today). When a new unit starts, read its page called **Learn it yourself first**. It takes five minutes and teaches you the subject.
+1. The evening before, open **Tonight, for you** on [Today](#/today), below the day's list. It names the next day's lessons, what each one needs on the table, and what to look for in time for the days after. When a new unit starts, read its page called **Learn it yourself first**. It takes five minutes and teaches you the subject.
 2. In the morning, open the first thing on the list and follow the steps.
 3. Tick each thing when it's done. That's all. Tomorrow's list takes care of itself.
 

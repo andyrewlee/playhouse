@@ -21,7 +21,9 @@ import {
 	SUBJECT_NAMES,
 	type Block,
 	type LevelId,
+	type Step,
 	habitKind,
+	weekdayOf,
 } from "@playhouse/curriculum"
 import { Schema } from "effect"
 import { UiSchema } from "effect/ui"
@@ -55,7 +57,7 @@ import {
 	extrasSummary,
 	type ExtrasSummary,
 } from "../../parent/extras"
-import { glance, levelSeeds, needsFor, planOrder } from "../../parent/plan"
+import { findAhead, glance, levelSeeds, needsFor, planOrder } from "../../parent/plan"
 import {
 	duration,
 	markedLessons,
@@ -852,28 +854,115 @@ function NowPart(h: H, b: Block, name: string, review: ReviewNow, playedIds: Rea
 	]
 }
 
-/** What to read this evening: the parent's own page for a unit that starts on the next school day. */
+/**
+ * This evening's ten minutes: the parent's own page for a unit that starts next, what each lesson of the
+ * next school day needs on the table, and what to look for in time for the days after it.
+ */
 function Tonight(h: H, day: SchoolDay, name: string) {
 	const units = day.tonight.flatMap((id) => courseUnit(id) ?? [])
-	if (units.length === 0) return null
-	return sx(h.section, undefined, ps.card, ps.cta)
+	const lessonsOf = (steps: readonly Step[]) =>
+		steps.flatMap((step) => {
+			const lesson = courseLesson(step.lessonId ?? "")
+			return lesson ? [{ step, lesson }] : []
+		})
+	const find = lessonsOf(day.soon).flatMap(({ step, lesson }) => {
+		const things = step.session === 1 ? findAhead(lesson, name) : []
+		return things.length > 0 ? [{ step, lesson, things }] : []
+	})
+	if (units.length === 0 && day.next.steps.length === 0) return null
+	return sx(h.section, "tonight", ps.card)
 		.attr("aria-labelledby", "tonight-title")
 		.children(
-			sx(h.div, undefined, ps.ctaText).children(
-				sx(h.h2, undefined, ps.subTitle, styles.alsoTitle)
-					.id("tonight-title")
-					.children("Tonight, for you"),
-				sx(h.p, undefined, ps.m0).children(
-					`${units.length === 1 ? "A new unit starts" : "New units start"} next time. Five minutes with "Learn it yourself first" and you'll know the subject before your child asks.`,
+			sx(h.h2, undefined, ps.subTitle, styles.alsoTitle)
+				.id("tonight-title")
+				.children("Tonight, for you"),
+			units.length > 0
+				? sx(h.p, undefined, ps.m0)
+						.key("new-unit")
+						.children(
+							`${units.length === 1 ? "A new unit starts" : "New units start"} next time. Five minutes with "Learn it yourself first" and you'll know the subject before your child asks.`,
+						)
+				: null,
+			units.length > 0
+				? sx(h.div, undefined, ps.actions, styles.actions)
+						.key("units")
+						.children(
+							...units.map((u) =>
+								pageButton(
+									h,
+									fillText(u.title, name),
+									`unit/${encodeURIComponent(u.id)}?at=learn`,
+								).key(u.id),
+							),
+						)
+				: null,
+			day.next.steps.length > 0
+				? sx(h.p, undefined, ps.m0)
+						.key("next-day")
+						.children(
+							`For ${WEEKDAYS[weekdayOf(day.next.day)]}: read what comes first in each new lesson, and put its things on the table.`,
+						)
+				: null,
+			sx(h.ul, undefined, ps.stack)
+				.key("next")
+				.children(
+					...day.next.steps.map((step) => {
+						const lesson = courseLesson(step.lessonId ?? "")
+						const needs = lesson ? needsFor(lesson, name) : []
+						return h.li
+							.key(step.key)
+							.children(
+								h.a
+									.attr(
+										"href",
+										`#/${lesson && step.session === 1 ? `${lessonPath(lesson.id)}?at=prep` : stepPath(step)}`,
+									)
+									.children(stepTitle(step, name)),
+								sx(h.span, undefined, ps.small, ps.muted).children(
+									!lesson
+										? " Open it to see how it goes and what to have out."
+										: step.session > 1
+											? " Keep out the things from last time."
+											: needs.length > 0
+												? ` Have ready: ${needs.join("; ")}.`
+												: " Nothing special to get ready.",
+								),
+							)
+					}),
 				),
-			),
-			...units.map((u) =>
-				pageButton(h, fillText(u.title, name), `unit/${encodeURIComponent(u.id)}?at=learn`).key(
-					u.id,
-				),
-			),
+			find.length > 0
+				? sx(h.p, undefined, ps.m0)
+						.key("soon-text")
+						.children("In the days after that. Look for these now:")
+				: null,
+			find.length > 0
+				? sx(h.ul, "tonight-soon", ps.stack)
+						.key("soon")
+						.children(
+							...find.map(({ step, lesson, things }) =>
+								h.li
+									.key(step.key)
+									.children(
+										h.a
+											.attr("href", `#/${lessonPath(lesson.id)}?at=prep`)
+											.children(fillText(lesson.title, name)),
+										sx(h.span, undefined, ps.small, ps.muted).children(` ${things.join("; ")}.`),
+									),
+							),
+						)
+				: null,
 		)
 }
+
+const WEEKDAYS = [
+	"Monday",
+	"Tuesday",
+	"Wednesday",
+	"Thursday",
+	"Friday",
+	"Saturday",
+	"Sunday",
+] as const
 
 /** Reviews due today, the 1-tap Review game, and what was moved or can wait. */
 function Reviews(

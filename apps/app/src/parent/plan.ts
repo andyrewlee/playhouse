@@ -136,7 +136,7 @@ export function upcoming(
 // ---------------------------------------------------------------- what the lesson needs
 
 /** The lesson's materials, short, without the file paths of its printables. */
-export function needsFor(lesson: CourseLesson, name = "", max = 12): string[] {
+export function needsFor(lesson: CourseLesson, name = ""): string[] {
 	return lesson.materials
 		.map((m) =>
 			fillText(m, name)
@@ -145,8 +145,15 @@ export function needsFor(lesson: CourseLesson, name = "", max = 12): string[] {
 				.trim(),
 		)
 		.filter(Boolean)
-		.slice(0, max)
 }
+
+/** What a home that has begun already has in its box, or what comes with the lesson. */
+const IN_THE_BOX =
+	/\b(paper|pencils?|pens?|markers?|crayons?|cards?|sticky notes?|tape|scissors|glue|notebook|eraser|highlighters?|ruler|timer|dice|die|slips?|strips?|sheets?|pages?|passage|story|poem|text|read-aloud|printed|chart|tiles|mats?|counters|lessons?|optional)\b/i
+
+/** The things of a lesson worth looking for some days ahead: not paper, pencils and the like. */
+export const findAhead = (lesson: CourseLesson, name = ""): string[] =>
+	needsFor(lesson, name).filter((m) => !IN_THE_BOX.test(m))
 
 /** Markdown to one plain line: no emphasis marks, list bullets or headings. */
 export function plain(md: string): string {

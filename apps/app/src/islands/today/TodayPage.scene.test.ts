@@ -90,6 +90,19 @@ describe("Today page view (HtmlScene)", () => {
 			}),
 		))
 
+	test("this evening: tomorrow's things, and what to look for in the days after", () =>
+		run(
+			Effect.gen(function* () {
+				const s = yield* scene(setUp("g4"))
+				s.expect(HtmlLocator.role("region", { name: "Tonight, for you" }))
+					.toExist()
+					.expect(Locator.text("For Thursday: read what comes first"))
+					.toExist()
+					.expect(Locator.text("In the days after that. Look for these now:"))
+					.toExist()
+			}),
+		))
+
 	test("a subject from another grade counts toward the year", () =>
 		run(
 			Effect.gen(function* () {

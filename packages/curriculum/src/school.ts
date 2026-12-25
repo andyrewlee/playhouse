@@ -240,6 +240,10 @@ export interface SchoolDay {
 	readonly more: readonly Step[]
 	/** Units starting on the next school day: their parent guides are for this evening. */
 	readonly tonight: readonly string[]
+	/** The next school day, to get ready for this evening: on a weekend or a day off, the list that is waiting. */
+	readonly next: { readonly day: string; readonly steps: readonly Step[] }
+	/** The steps of about a week after that, for what has to be bought or found in time. */
+	readonly soon: readonly Step[]
 }
 
 const doing = (plan: DayPlan): LogEntry[] =>
@@ -261,7 +265,8 @@ export function schoolDayOf(level: CourseLevel, child: Child, today: string): Sc
 		starts,
 		today,
 	})
-	// As if today's list were done: what the next day brings.
+	// As if today's list were done: what the next day brings. On a day of rest the list waits instead.
+	const resting = plan.weekend || child.off?.[today] !== undefined
 	const ahead = [...log, ...doing(plan)]
 	let tomorrow = nextSchoolDay(today)
 	while (child.off?.[tomorrow] !== undefined) tomorrow = nextSchoolDay(tomorrow)
@@ -270,18 +275,24 @@ export function schoolDayOf(level: CourseLevel, child: Child, today: string): Sc
 		english: child.apart?.english?.id,
 		math: child.apart?.math?.id,
 		tracks,
-		log: ahead,
+		log: resting ? log : ahead,
 		touched,
 		starts,
 		today: tomorrow,
 	})
 	const done = doneKeys(tracks, ahead, touched)
+	const afterNext = doneKeys(tracks, [...(resting ? log : ahead), ...doing(next)], touched)
 	return {
 		plan,
 		tracks,
 		now: plan.blocks.find((b) => !b.done),
 		more: tracks.flatMap((t) => nextSteps(t, done, 1, starts[t.id])),
 		tonight: next.starting,
+		next: {
+			day: tomorrow,
+			steps: next.blocks.flatMap((b) => (b.kind === "step" ? [b.step] : [])),
+		},
+		soon: tracks.flatMap((t) => nextSteps(t, afterNext, t.perWeek, starts[t.id])),
 	}
 }
 
