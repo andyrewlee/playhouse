@@ -75,7 +75,12 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "The interquartile range is Q3 minus Q1. It is the width of the box, and it tells how spread out the middle half of the data is.", "show": [{"text": "IQR = Q3 - Q1"}, {"text": "Walking times: 16 - 8 = 8 minutes"}]},
+      {
+        "type": "show",
+        "say": "The interquartile range is Q3 minus Q1. It is the width of the box, and it tells how spread out the middle half of the data is.",
+        "look": {"model": {"kind": "box-plot", "from": 4, "to": 24, "step": 2, "low": 4, "q1": 8, "median": 11, "q3": 16, "high": 22}},
+        "show": [{"text": "IQR = Q3 - Q1"}, {"text": "Walking times: 16 - 8 = 8 minutes"}]
+      },
       {
         "type": "choose",
         "say": "Find the IQR of 5, 6, 8, 9, 11, 14, 16, 18.",
@@ -105,7 +110,8 @@
       },
       {
         "type": "choose",
-        "say": "Class A's quiz scores have Q1 11, median 13 and Q3 14. Class B's have Q1 7, median 13 and Q3 16. Which is right?",
+        "say": "Two classes took the same quiz. Which is right?",
+        "look": {"model": {"kind": "table", "head": ["Quiz scores", "Q1", "Median", "Q3"], "rows": [["Class A", "11", "13", "14"], ["Class B", "7", "13", "16"]]}},
         "options": [
           {"text": "The classes are the same, because the medians match."},
           {"text": "Class A varies more, because its Q1 is higher."},

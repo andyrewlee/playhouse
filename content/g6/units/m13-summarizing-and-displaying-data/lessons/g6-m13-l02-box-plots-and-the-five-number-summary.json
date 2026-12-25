@@ -79,7 +79,12 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "The five-number summary is the least value, the first quartile, the median, the third quartile and the greatest value. A box plot draws all five on a number line.", "show": [{"text": "Least 2"}, {"text": "Q1 5"}, {"text": "Median 10"}, {"text": "Q3 14"}, {"text": "Greatest 20"}]},
+      {
+        "type": "show",
+        "say": "The five-number summary is the least value, the first quartile, the median, the third quartile and the greatest value. A box plot draws all five on a number line.",
+        "look": {"model": {"kind": "box-plot", "from": 0, "to": 20, "step": 2, "low": 2, "q1": 5, "median": 10, "q3": 14, "high": 20}},
+        "show": [{"text": "Least 2"}, {"text": "Q1 5"}, {"text": "Median 10"}, {"text": "Q3 14"}, {"text": "Greatest 20"}]
+      },
       {
         "type": "choose",
         "say": "Each X is one of 12 students, above the minutes it takes to walk to school. What is the median?",
@@ -126,7 +131,8 @@
       },
       {
         "type": "choose",
-        "say": "A box plot has least 4, Q1 8, median 11, Q3 16 and greatest 22. The right whisker is the longest part. What does that mean?",
+        "say": "This box plot shows how many minutes students walk to school. The right whisker is the longest part. What does that mean?",
+        "look": {"model": {"kind": "box-plot", "from": 4, "to": 24, "step": 2, "low": 4, "q1": 8, "median": 11, "q3": 16, "high": 22}},
         "options": [
           {"text": "The most students are in that part."},
           {"text": "The box plot was drawn wrong, because the parts should match."},
@@ -141,18 +147,19 @@
       },
       {
         "type": "choose",
-        "say": "Test scores have least 50, Q1 62, median 70, Q3 78 and greatest 95. Which are true? Choose every one.",
+        "say": "This box plot shows the scores on a test. Which are true? Choose every one.",
+        "look": {"model": {"kind": "box-plot", "from": 50, "to": 100, "step": 5, "low": 50, "q1": 60, "median": 70, "q3": 80, "high": 95}},
         "options": [
-          {"text": "About half of the scores are from 62 to 78."},
+          {"text": "About half of the scores are from 60 to 80."},
           {"text": "About a quarter of the scores are above 70."},
-          {"text": "About a quarter of the scores are below 62."},
-          {"text": "About three quarters of the scores are 62 or higher."},
+          {"text": "About a quarter of the scores are below 60."},
+          {"text": "About three quarters of the scores are 60 or higher."},
           {"text": "Exactly one score is 70."}
         ],
         "answer": [0, 2, 3],
         "hints": [
-          "Draw the box plot. How many of its four parts are in each stretch?",
-          "Each part holds about a quarter. How many parts lie above 70? Above 62?"
+          "The plot has four parts. How many of them are in each stretch?",
+          "Each part holds about a quarter. How many parts lie above 70? Above 60?"
         ]
       },
       {

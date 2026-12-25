@@ -81,7 +81,12 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "A histogram groups data into equal intervals. Each bar covers one interval, and its height shows how many values fall there. The bars touch.", "show": [{"text": "0 to 9: 1"}, {"text": "10 to 19: 5"}, {"text": "20 to 29: 7"}, {"text": "30 to 39: 5"}, {"text": "40 to 49: 2"}]},
+      {
+        "type": "show",
+        "say": "A histogram groups data into equal intervals. Each bar covers one interval, and its height shows how many values fall there. The bars touch.",
+        "look": {"model": {"kind": "graph", "as": "histogram", "title": "Minutes of each bike ride", "bars": [{"label": "0-9", "value": 3}, {"label": "10-19", "value": 6}, {"label": "20-29", "value": 4}]}},
+        "show": [{"text": "3 rides took 0 to 9 minutes"}, {"text": "6 took 10 to 19 minutes"}, {"text": "4 took 20 to 29 minutes"}]
+      },
       {
         "type": "sort",
         "say": "Drop each reading time, in minutes, into its interval.",
@@ -101,7 +106,8 @@
       },
       {
         "type": "choose",
-        "say": "A histogram of reading times has bars of 1, 5, 7, 5 and 2 for 0 to 9, 10 to 19, 20 to 29, 30 to 39 and 40 to 49 minutes. Which are true? Choose every one.",
+        "say": "The histogram shows how long each student in a class read. Which are true? Choose every one.",
+        "look": {"model": {"kind": "graph", "as": "histogram", "title": "Minutes of reading", "bars": [{"label": "0-9", "value": 1}, {"label": "10-19", "value": 5}, {"label": "20-29", "value": 7}, {"label": "30-39", "value": 5}, {"label": "40-49", "value": 2}]}},
         "options": [
           {"text": "20 students are in the data."},
           {"text": "5 students are in the data, one for each bar."},
@@ -117,7 +123,8 @@
       },
       {
         "type": "choose",
-        "say": "The bars are 1, 5, 7, 5 and 2 for 0 to 9, 10 to 19, 20 to 29, 30 to 39 and 40 to 49 minutes. Which interval holds the median?",
+        "say": "Here are the same reading times. Which interval holds the median?",
+        "look": {"model": {"kind": "graph", "as": "histogram", "title": "Minutes of reading", "bars": [{"label": "0-9", "value": 1}, {"label": "10-19", "value": 5}, {"label": "20-29", "value": 7}, {"label": "30-39", "value": 5}, {"label": "40-49", "value": 2}]}},
         "options": [
           {"text": "0 to 9"},
           {"text": "10 to 19"},
@@ -127,13 +134,14 @@
         ],
         "answer": 2,
         "hints": [
-          "There are 20 values. Between which two positions is the middle?",
+          "How many values are there in all? Between which two positions is the middle?",
           "Count up the bars from the left. How many values have you passed after two bars?"
         ]
       },
       {
         "type": "choose",
         "say": "What can a histogram NOT tell you? Choose every one.",
+        "look": {"model": {"kind": "graph", "as": "histogram", "title": "Minutes of reading", "bars": [{"label": "0-9", "value": 1}, {"label": "10-19", "value": 5}, {"label": "20-29", "value": 7}, {"label": "30-39", "value": 5}, {"label": "40-49", "value": 2}]}},
         "options": [
           {"text": "The exact longest time"},
           {"text": "How many values are from 20 to 29"},
@@ -149,11 +157,12 @@
       },
       {
         "type": "choose",
-        "say": "Rory measured bean plants and made bars for 0 to 9, 10 to 14 and 15 to 29 centimeters. What is wrong?",
+        "say": "Rory measured bean plants and made this histogram. What is wrong with it?",
+        "look": {"model": {"kind": "graph", "as": "histogram", "title": "Height of bean plants (cm)", "bars": [{"label": "0-9", "value": 4}, {"label": "10-14", "value": 3}, {"label": "15-29", "value": 8}]}},
         "options": [
           {"text": "The first bar should start at 1."},
           {"text": "There should be a gap between the bars, to keep the three groups apart."},
-          {"text": "The intervals have different widths, so a wide bar collects more."},
+          {"text": "The intervals have different widths, so a wide one collects more."},
           {"text": "A histogram needs at least five bars."},
           {"text": "Nothing is wrong."}
         ],

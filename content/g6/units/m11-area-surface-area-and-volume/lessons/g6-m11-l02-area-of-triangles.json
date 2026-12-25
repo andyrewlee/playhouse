@@ -91,7 +91,8 @@
       },
       {
         "type": "choose",
-        "say": "A right triangle has sides of 6, 8 and 10 meters. The 10 is the long slanted side. What is its area?",
+        "say": "What is the area of this right triangle?",
+        "look": {"model": {"kind": "triangle", "right": true, "sides": ["8 m", "6 m", "10 m"]}},
         "options": [
           {"text": "24 square meters"},
           {"text": "30 square meters"},

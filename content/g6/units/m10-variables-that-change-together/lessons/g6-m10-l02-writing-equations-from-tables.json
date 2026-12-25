@@ -76,7 +76,12 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "In this table, every y is 6 times its x. So the equation is y equals 6x, and it works for every row.", "show": [{"text": "x: 1, 2, 3, 4"}, {"text": "y: 6, 12, 18, 24"}, {"text": "y = 6x"}]},
+      {
+        "type": "show",
+        "say": "In this table, every y is 6 times its x. So the equation is y equals 6x, and it works for every row.",
+        "look": {"model": {"kind": "table", "head": ["x", "1", "2", "3", "4"], "rows": [["y", "6", "12", "18", "24"]]}},
+        "show": [{"text": "Every y is 6 times its x"}, {"text": "y = 6x"}]
+      },
       {
         "type": "choose",
         "say": "A rule box turns x into y. In go 1, 2, 3, 4 and out come 5, 10, 15, 20. Which equation is the rule?",
@@ -105,7 +110,8 @@
       },
       {
         "type": "choose",
-        "say": "A table has x: 1, 2, 3, 4 and y: 3, 6, 9, 12. Ravi says the rule is y = x + 2. Which rows prove Ravi wrong? Choose every one.",
+        "say": "Ravi says the rule for this table is y = x + 2. Which rows prove Ravi wrong? Choose every one.",
+        "look": {"model": {"kind": "table", "head": ["x", "1", "2", "3", "4"], "rows": [["y", "3", "6", "9", "12"]]}},
         "options": [{"text": "x = 1, y = 3"}, {"text": "x = 2, y = 6"}, {"text": "x = 3, y = 9"}, {"text": "x = 4, y = 12"}],
         "answer": [1, 2, 3],
         "hints": [
@@ -132,7 +138,8 @@
       },
       {
         "type": "choose",
-        "say": "A table has x: 0, 5, 10, 25 and y: 30, 25, 20, 5. Which equation fits every row?",
+        "say": "Which equation fits every pair in this table?",
+        "look": {"model": {"kind": "table", "head": ["x", "0", "5", "10", "25"], "rows": [["y", "30", "25", "20", "5"]]}},
         "options": [
           {"text": "y = x + 30"},
           {"text": "y = 30 − x"},
@@ -158,7 +165,8 @@
       },
       {
         "type": "choose",
-        "say": "A table has x: 4, 6, 10 and y: 28, 42, 70. Eva says the rule is y = x + 14, because y goes up by 14. What is right?",
+        "say": "Eva says the rule for this table is y = x + 14, because y goes up by 14. What is right?",
+        "look": {"model": {"kind": "table", "head": ["x", "4", "6", "10"], "rows": [["y", "28", "42", "70"]]}},
         "options": [
           {"text": "Eva is right: 28 + 14 = 42."},
           {"text": "The rule is y = x + 24, because 4 + 24 = 28."},
