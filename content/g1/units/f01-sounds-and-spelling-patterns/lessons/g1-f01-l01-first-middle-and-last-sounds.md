@@ -83,7 +83,7 @@ Read each one aloud. Your child says the sound out loud, and you tick Done. No l
 6. Grandpa Tunde blows on his soup because it is hot. What is the middle sound in hot?
 7. Mei's aunt drives to the shop for milk. What is the first sound in shop?
 8. It's bath night. What is the last sound in bath?
-9. Listen: pin, pan, pen. Mei's dad needs the one you cook eggs in. Which word has /a/ in the middle?
+9. Listen: pin, pan, pen. Which word has /a/ in the middle?
 10. Listen: bus, bud, bun. Which word ends with /d/?
 
 **Answer key:** 1. /m/ 2. /p/ 3. /l/ 4. /e/ 5. /k/ 6. /o/ 7. /sh/ 8. /th/ 9. pan 10. bud

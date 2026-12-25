@@ -119,13 +119,13 @@ Work from the printed page, or copy the list in big letters. You read the small 
 9. Read: Beth and Chad get wet. They sit on the grass. How many sentences?
 10. Read: The fish is red. It can swim fast. Point to the first word of each sentence.
 
-**Answer key:** 1. sled 2. chop 3. drum 4. bath 5. stamp 6. The cat had a nap. 7. The dog ran. (capital T and a period) 8. Can you jump? (a question mark) 9. 2 10. The and It
+**Answer key:** 1. sled 2. chop 3. drum 4. bath 5. stamp 6. The cat had a nap. 7. The dog ran. (capital T and a period; an exclamation mark is right too) 8. Can you jump? (a question mark) 9. 2 10. The and It
 
 Then reread the story together, taking turns line by line. In the app game's sentence screens, ask your child to say what they checked before tapping: the capital, the end mark or both.
 
 ## If your child needs more support
 
-- Read the story to your child first while they follow your finger, then they read it.
+- Read the story to your child first while they follow your finger, then they read it. If they may be saying it by heart, point to a word here and there and ask for just that one.
 - Use only telling sentences with a period at first, and add questions a day later.
 - Color the capital letter green and the end mark red, like a start light and a stop light.
 
@@ -161,7 +161,7 @@ Write the three checker steps on a card: 1. Does the first word start with a cap
 1. "Read this word: frog." **Answer:** frog
 2. "Read this word: shed." **Answer:** shed
 3. "Read this word: milk." **Answer:** milk
-4. Write "the pig is big". "What does this sentence need?" **Answer:** a capital T and a period
+4. Write "the pig is big". "What does this sentence need?" **Answer:** a capital T and a period (or an exclamation mark)
 5. Write "Can a duck swim?" "Point to the first word. What mark is at the end?" **Answer:** Can; a question mark
 
 **Mastery:** 4 of 5 correct, with both sentence items right. If not yet, play Sentence Doctor for a few days and reread the story one line at a time.

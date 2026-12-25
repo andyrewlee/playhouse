@@ -61,7 +61,7 @@ About 5 minutes.
 
 ### Step 5. Stump me: your child picks the word (4 min)
 
-**Do:** Your child pulls a word slip from the long bowl and says it. You push buttons for it, and once you push one too few.
+**Do:** Your child pulls a word slip from the long bowl and says it, or thinks up a word if the slip is too hard to read. You push buttons for it, and once you push one too few.
 
 **Say:** "Read me a word and check my buttons. Did I get every sound?"
 

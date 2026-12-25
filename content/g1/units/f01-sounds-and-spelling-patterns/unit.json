@@ -67,7 +67,7 @@
     {
       "id": "g1-f01-check-07",
       "prompt": "Write 'the dog can run' with no capital and no end mark. 'What does this sentence need? Fix it.'",
-      "lookFor": "A capital T and a period.",
+      "lookFor": "A capital T and a period, or an exclamation mark.",
       "ifNotYet": "Revisit g1-f01-l06. Play Sentence Doctor for about a week, then redo this standard's items on a new day.",
       "standards": ["RF.1.1.a"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",

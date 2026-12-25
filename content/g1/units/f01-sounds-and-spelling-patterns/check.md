@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-- Do the check after the last lesson, on a day when your child is rested. It takes about 15 minutes, one-on-one.
+- Do the check after the last lesson, on a day when your child is rested. It takes about 25 minutes, one-on-one, or two short sittings: items 1 to 8, then 9 to 16.
 - Call it a game, not a test: "Let's play all the sound games we learned." Sit side by side.
 - You need: paper and a pencil, four cards with th, sh, wh and ch, and a crayon.
 - Read each item in your normal voice. You can repeat a word or a set of sounds once. Say sounds cleanly (/s/, not "suh").
@@ -19,7 +19,7 @@
 4. Say: "/f/ /l/ /a/ /t/. What word?" **Answer:** flat (RF.1.2.b)
 5. Say: "Say glad one sound at a time. Tap the table for each sound." **Answer:** /g/ /l/ /a/ /d/, four taps (RF.1.2.d)
 6. Write in a column: crab, shop, nest, chin, when. "Read these words to me." **Answer:** 4 or 5 of 5 read correctly (RF.1.3.b)
-7. Write "the dog can run" with no capital and no end mark. "What does this sentence need? Fix it." **Answer:** a capital T and a period (RF.1.1.a)
+7. Write "the dog can run" with no capital and no end mark. "What does this sentence need? Fix it." **Answer:** a capital T and a period, or an exclamation mark (RF.1.1.a)
 8. Say: "Listen: fish. What is the last sound? Listen: bed. What is the middle sound?" **Answer:** /sh/ and /e/ (RF.1.2.c)
 9. Say: "Thumbs up if the vowel is long, thumbs down if it is short: kite, sun, goat, bed." **Answer:** up, down, up, down (RF.1.2.a)
 10. Say: "Write the letter team you hear at the start of each word: chop, ship, thin." **Answer:** ch, sh, th (RF.1.3.a)

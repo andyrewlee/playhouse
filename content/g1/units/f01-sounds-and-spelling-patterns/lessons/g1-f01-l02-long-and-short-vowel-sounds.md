@@ -94,7 +94,7 @@ In the app game, your child sorts pictures onto long and short, just like the pl
 
 - Work with one vowel for a day or two: only a words (cat, cake, man, rake), then only i words (pin, pine, kit, kite).
 - Always use pairs that differ only in the vowel, like tub and tube, so the vowel is the only thing to listen for.
-- Say the letter's name just before each word: "o... goat."
+- "It says its name" is no help to a child who isn't sure of the name. Sing the ABCs and stop on a, e, i, o and u until those five are easy. Then say the name just before each word: "o... goat."
 
 ## If your child is ready for more
 

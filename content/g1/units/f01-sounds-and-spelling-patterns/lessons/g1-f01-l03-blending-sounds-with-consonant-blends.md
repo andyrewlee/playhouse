@@ -40,7 +40,7 @@ About 5 minutes.
 
 **Do:** Put the car at the start of the paper road. Say /f/ /r/ /o/ /g/, moving the car to a new dot on each sound. Then go back and say the sounds faster, sliding the car with no stops: frog. Now your child drives for crab, sled and drum.
 
-**Say:** "Slow drive first, one dot per sound. Then zoom! Did your car stop on every dot?"
+**Say:** "Slow drive first, one dot per sound. Then zoom! How many dots did you need?" (Four here. The fifth is for plant.)
 
 **Your child:** "Crab!" The common slip is "cab". Don't say no. Say, "Let's drive it slow again. /k/... /r/... Did your car stop on the /r/ dot?"
 
@@ -136,7 +136,7 @@ Write the steps for frog on paper, one sound per line: /f/, /r/, /o/, /g/. Then 
 
 **You need:** the two cups of action slips, a bowl of buttons for points
 
-Take turns being the robot. Before each turn, the listener chooses: easy cup or hard cup. The robot pulls a slip from that cup and says the word one sound at a time, "/s/ /t/ /o/ /m/ /p/." The listener blends it and does the action. An easy word done right scores 1 button; a hard word with a blend scores 2. A wrong action scores nothing, and the slip goes back in its cup. The first player to 8 buttons wins. Once the slips run low, make up your own action words: swim, crawl, flop.
+Take turns being the robot. Before each turn, the listener chooses: easy cup or hard cup. The robot pulls a slip from that cup and says the word one sound at a time, "/s/ /t/ /o/ /m/ /p/." The listener blends it and does the action. An easy word done right scores 1 button; a hard word with a blend scores 2. A wrong action scores nothing, and the slip goes back in its cup. The first player to 8 buttons wins. If your child can't read a slip yet, they think up an action word instead: swim, crawl, flop.
 
 ### Fetch it fast (5 min)
 
