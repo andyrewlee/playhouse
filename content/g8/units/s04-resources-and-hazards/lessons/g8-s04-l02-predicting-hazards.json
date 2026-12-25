@@ -119,8 +119,8 @@
         "say": "Hurricane forecasts have improved a great deal since 1990. Earthquake predictions haven't. What is the main reason?",
         "options": [
           {"text": "Nobody has tried to predict earthquakes."},
-          {"text": "A hurricane can be watched as it comes, but stress deep in rock can't."},
-          {"text": "Earthquakes happen too seldom to be studied."},
+          {"text": "We can watch a storm, but not stress deep in rock."},
+          {"text": "Earthquakes happen too seldom to be studied well."},
           {"text": "Hurricanes always follow the same path."}
         ],
         "answer": 1,

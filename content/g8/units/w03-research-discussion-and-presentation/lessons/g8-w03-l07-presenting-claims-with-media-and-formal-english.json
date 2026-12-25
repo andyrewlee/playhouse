@@ -84,9 +84,9 @@
         "type": "choose",
         "say": "Which opening gives a focused claim and tells the audience what is coming?",
         "options": [
-          {"text": "A storm like 1859's could black out our cities. I'll show what happened then and what can protect us."},
+          {"text": "A storm like 1859's could black out our cities. I'll show you why, and what can help."},
           {"text": "The Sun is a star about 93 million miles away, and it is very hot."},
-          {"text": "Today I will talk about the Sun, solar storms, telegraphs, satellites and power."},
+          {"text": "Today I will talk about the Sun, solar storms, telegraphs, satellites and power grids."},
           {"text": "Have you ever wondered what would happen if all the lights went out at once?"}
         ],
         "answer": 0,

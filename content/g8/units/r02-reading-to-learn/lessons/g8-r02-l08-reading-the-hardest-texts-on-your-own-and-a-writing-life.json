@@ -119,9 +119,9 @@
         "say": "What does the narrator mean by \"I had gotten longer\"?",
         "options": [
           {"text": "They had grown taller over the summer."},
-          {"text": "They had learned to read faster."},
+          {"text": "They had learned to read much faster."},
           {"text": "The book's chapters had become longer."},
-          {"text": "They could keep more of the book in mind at once."}
+          {"text": "They could hold more of the book in mind."}
         ],
         "answer": 3,
         "hints": [
@@ -151,8 +151,8 @@
         "items": [
           {"text": "a paragraph on what Oskar thinks the hard part is", "bin": 0},
           {"text": "a personal essay revised after two rounds of feedback", "bin": 1},
-          {"text": "one sitting or a day or two: a timed answer about a history document", "bin": 0},
-          {"text": "weeks, with research and revision: a feature article with interviews and sources", "bin": 1},
+          {"text": "a timed answer about a history document", "bin": 0},
+          {"text": "a feature article with interviews and sources", "bin": 1},
           {"text": "a lab conclusion", "bin": 0}
         ],
         "hints": [

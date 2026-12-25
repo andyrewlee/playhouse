@@ -137,7 +137,7 @@
         "options": [
           {"text": "They get no rain at all."},
           {"text": "They get the same rain, because the sea hasn't changed."},
-          {"text": "They get less rain, because less water is put back into the air."},
+          {"text": "They get less rain, because less water goes back up."},
           {"text": "They get more rain, because no trees are in the way."}
         ],
         "answer": 2,
@@ -165,7 +165,7 @@
         "type": "choose",
         "say": "You have two sealed bowls of warm water with cups inside. You put ice on top of only one. Which one \"rains\" more, and why?",
         "options": [
-          {"text": "the one with ice, because vapor condenses on the cold wrap"},
+          {"text": "the one with ice, because it cools the vapor"},
           {"text": "the one without ice, because it stays warmer"},
           {"text": "both the same, because the water is equally warm"},
           {"text": "neither, because rain needs a cloud"}

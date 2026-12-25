@@ -147,7 +147,7 @@
         "type": "choose",
         "say": "Mark Twain is said to have written, \"The report of my death was an exaggeration.\" Why is this funny?",
         "options": [
-          {"text": "He treats a completely false report as if it were only a little too strong."},
+          {"text": "He treats a false report as if it were only a bit too strong."},
           {"text": "He thought that the newspaper had been too polite."},
           {"text": "He had been very ill, and the newspaper made it sound worse."},
           {"text": "He uses a word that sounds like another word."}
@@ -162,7 +162,7 @@
         "type": "choose",
         "say": "In Romeo and Juliet, Mercutio has been badly wounded. He says, \"Ask for me tomorrow, and you shall find me a grave man.\" What does the pun show about him?",
         "options": [
-          {"text": "He knows that he is dying, and he still jokes about it."},
+          {"text": "He knows that he is dying, and he still jokes."},
           {"text": "He has decided to stop making jokes from now on."},
           {"text": "He is asking his friends to visit him tomorrow."},
           {"text": "He doesn't understand how badly he is hurt."}
@@ -195,7 +195,7 @@
           {"text": "How many words are in the message"},
           {"text": "What happened in the game, and to whom"},
           {"text": "Whether the sender likes to send texts"},
-          {"text": "What kind of phone it was sent from"}
+          {"text": "Who else was sent the same message"}
         ],
         "answer": 1,
         "hints": [

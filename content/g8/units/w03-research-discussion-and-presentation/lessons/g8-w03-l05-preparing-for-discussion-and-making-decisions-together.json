@@ -84,7 +84,7 @@
         "say": "Which note on a prep card will help most in the discussion?",
         "options": [
           {"text": "I think we should stop changing the clocks, because it is annoying."},
-          {"text": "Paragraph 4: crashes up 6 percent after the switch. Would either permanent time fix that?"},
+          {"text": "Crashes rose 6 percent (paragraph 4). Would either permanent time fix it?"},
           {"text": "Paragraph 4 is about research on crashes and heart attacks."},
           {"text": "The article has eight paragraphs, and I read all of them carefully."}
         ],
@@ -170,7 +170,7 @@
           {"text": "\"We failed goal 2, so let's skip it and take a vote right now.\""},
           {"text": "\"It's minute 14.\" Then wait quietly."},
           {"text": "\"One minute left for goal 2. I'll start: the best point against me is...\""},
-          {"text": "\"Can everyone please stop repeating themselves?\""}
+          {"text": "\"Can everyone please stop repeating the same points over and over?\""}
         ],
         "answer": 2,
         "hints": [

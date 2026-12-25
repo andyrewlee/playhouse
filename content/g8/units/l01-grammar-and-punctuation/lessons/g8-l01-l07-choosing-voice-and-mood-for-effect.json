@@ -119,7 +119,7 @@
           {"text": "Wind caused the damage to the roof."},
           {"text": "Wind may have caused the damage to the roof."},
           {"text": "If only the wind had caused the damage!"},
-          {"text": "The damage was caused by wind."}
+          {"text": "The damage to the roof was caused by wind."}
         ],
         "answer": 1,
         "hints": [
@@ -187,7 +187,7 @@
           {"text": "The passive is always weak, so good writers never use it."},
           {"text": "The passive would make the sentence untrue."},
           {"text": "It proves that the designers wanted the bridge to fall."},
-          {"text": "It shows that people made the decision that led to the collapse."}
+          {"text": "It shows that people made the decision that failed."}
         ],
         "answer": 3,
         "hints": [

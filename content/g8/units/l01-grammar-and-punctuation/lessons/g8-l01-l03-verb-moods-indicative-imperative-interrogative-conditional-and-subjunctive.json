@@ -153,7 +153,7 @@
         "type": "choose",
         "say": "\"I insist that he is honest\" and \"I insist that he be honest.\" How do they differ in meaning?",
         "options": [
-          {"text": "The first claims that he is honest, and the second demands that he act honestly."},
+          {"text": "The first says he is honest, and the second demands it."},
           {"text": "The first is about the past, and the second is about the future."},
           {"text": "The first is a demand, and the second is a statement of fact."},
           {"text": "They mean the same thing, but the second one has a mistake in it."}
@@ -169,9 +169,9 @@
         "say": "Which sentence has both the subjunctive and the conditional in it?",
         "options": [
           {"text": "We could go hiking if the rain stops."},
-          {"text": "I wish that it were Saturday."},
+          {"text": "I wish that it were Saturday already."},
           {"text": "If it were snowing, we would build a fort."},
-          {"text": "Would you help me build a fort?"}
+          {"text": "Would you help me build a snow fort today?"}
         ],
         "answer": 2,
         "hints": [

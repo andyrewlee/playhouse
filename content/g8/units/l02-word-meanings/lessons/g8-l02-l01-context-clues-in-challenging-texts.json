@@ -99,9 +99,9 @@
         "say": "\"The path was strewn with impediments, including fallen trees, deep mud and a locked gate.\" What is an impediment?",
         "options": [
           {"text": "something that gets in the way"},
-          {"text": "something made by nature"},
+          {"text": "something made by nature, not people"},
           {"text": "something broken or old"},
-          {"text": "something very heavy"}
+          {"text": "something too heavy to lift"}
         ],
         "answer": 0,
         "hints": [
@@ -177,7 +177,7 @@
         "options": [
           {"text": "You may write about a glacier or a volcano."},
           {"text": "Pay the fine by Friday, or lose your library card."},
-          {"text": "The river had meanders, or wide bends, all the way to the sea."},
+          {"text": "The river had meanders, or wide bends, near the sea."},
           {"text": "Was the river deep or shallow that spring?"}
         ],
         "answer": 2,

@@ -72,7 +72,7 @@
         "say": "A ball on a string swings in a circle over your head. The string snaps. Which way does the ball go at first?",
         "options": [
           {"text": "straight away from your hand, as if thrown outward"},
-          {"text": "straight ahead, the way it was moving when the string broke"},
+          {"text": "straight ahead, the way it was moving just then"},
           {"text": "around the same circle for one more turn"},
           {"text": "inward, toward your hand"}
         ],
@@ -122,7 +122,7 @@
         "say": "An astronaut lets go of a wrench on the space station, and it floats beside them. Why?",
         "options": [
           {"text": "There is no gravity at that height."},
-          {"text": "The wrench, the astronaut and the station are all falling together."},
+          {"text": "The wrench and the station are falling together."},
           {"text": "The station's gravity pulls equally from every side."},
           {"text": "The wrench weighs less than the air around it."}
         ],
@@ -151,7 +151,7 @@
         "type": "choose",
         "say": "Astronomers see a star racing around a spot where nothing can be seen. What is the best conclusion?",
         "options": [
-          {"text": "Something with a great deal of mass is there but gives off little light."},
+          {"text": "Something with a lot of mass is there, hidden from view."},
           {"text": "Gravity must work in a different way in that part of space."},
           {"text": "The star is moving by itself, because there is nothing there."},
           {"text": "The star will soon fly off in a straight line."}

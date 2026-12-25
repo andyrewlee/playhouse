@@ -163,7 +163,7 @@
         "type": "choose",
         "say": "Omar shook tower A gently for 10 seconds and tower B hard for 10 seconds. B fell, so he chose A. What should he do next?",
         "options": [
-          {"text": "Shake both again, just as hard and for just as long."},
+          {"text": "Shake both again in exactly the same way."},
           {"text": "Choose B, because it had the harder test."},
           {"text": "Choose A, because it's still standing."},
           {"text": "Shake A gently once more, to be sure."}
@@ -181,7 +181,7 @@
           {"text": "It leans the same way at once and adds its weight."},
           {"text": "It stays locked in place, so the tower can't move."},
           {"text": "It drops lower, so the tower gets shorter."},
-          {"text": "It lags behind and swings the other way, against the sway."}
+          {"text": "It lags behind and swings against the sway."}
         ],
         "answer": 3,
         "hints": [

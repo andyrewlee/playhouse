@@ -93,8 +93,8 @@
         "options": [
           {"text": "The tape has started to add water."},
           {"text": "The faucet has slowed down by itself."},
-          {"text": "The deeper water pushes out faster, until out equals in."},
-          {"text": "The bottle is full."}
+          {"text": "The deeper water pushes out just as fast."},
+          {"text": "The water has filled the bottle to the top."}
         ],
         "answer": 2,
         "hints": [
@@ -143,7 +143,7 @@
         "say": "\"Carbon dioxide and temperature both went up, so that proves the case.\" What would a careful scientist say?",
         "options": [
           {"text": "\"Yes. Two things that rise together must be linked.\""},
-          {"text": "\"It's a clue. We also need to know how it works and to test the other suspects.\""},
+          {"text": "\"It's a clue. We still need to know how it would work.\""},
           {"text": "\"No. The temperature must have caused the carbon dioxide.\""},
           {"text": "\"It's worthless. A graph can never tell you anything.\""}
         ],

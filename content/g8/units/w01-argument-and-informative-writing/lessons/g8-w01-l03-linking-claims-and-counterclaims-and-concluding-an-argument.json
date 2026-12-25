@@ -161,7 +161,7 @@
         "options": [
           {"text": "A garage might earn money. It could never replace the station."},
           {"text": "Although a garage might earn money, it could never replace the station."},
-          {"text": "A garage might earn money, for instance, from shoppers."},
+          {"text": "A garage might earn money, for instance, from people who come to shop."},
           {"text": "Consequently, a garage might earn money for the town."}
         ],
         "answer": 1,
@@ -174,7 +174,7 @@
         "type": "choose",
         "say": "Which ending grows out of Marisol's argument best?",
         "options": [
-          {"text": "A restored station would serve teenagers, save a landmark and cost less. The council should vote yes."},
+          {"text": "The council should vote yes, for our teenagers, our landmark and our budget."},
           {"text": "That is why I think the council should agree with me. Thank you for reading."},
           {"text": "The station would also be perfect for the summer festival, which draws 5,000 people."},
           {"text": "In conclusion, there are good points on both sides, and only the council can decide."}

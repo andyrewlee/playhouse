@@ -224,7 +224,7 @@
         "type": "choose",
         "say": "A paper reports, \"Crashes on Main Street rose from 6 to 11 in two years.\" You have checked it, and it's true. What should you still ask?",
         "options": [
-          {"text": "whether the reporter has a car"},
+          {"text": "whether the reporter drives on Main Street"},
           {"text": "nothing, because a true number tells the whole story"},
           {"text": "what happened in the years before, and on other streets"},
           {"text": "whether the paper's page looks modern"}
@@ -241,7 +241,7 @@
         "options": [
           {"text": "\"You're right. Nobody can know anything.\""},
           {"text": "\"Just believe the side that you agree with.\""},
-          {"text": "\"Some of it's wrong, but there are quick ways to check.\""},
+          {"text": "\"Some of it's wrong, but you can check.\""},
           {"text": "\"Only believe what's printed on paper.\""}
         ],
         "answer": 2,

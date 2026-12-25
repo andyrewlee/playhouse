@@ -82,7 +82,7 @@
         "say": "Which claim about the Erie Canal is precise enough to build an argument on?",
         "options": [
           {"text": "The Erie Canal was one of the most important things ever built in America."},
-          {"text": "The Erie Canal was worth its cost to New York, because it cut shipping prices by about 90 percent."},
+          {"text": "The Erie Canal was worth it to New York: it cut shipping costs about 90 percent."},
           {"text": "The Erie Canal was 363 miles long and cost New York about $7 million."},
           {"text": "Some people thought that the Erie Canal was worth it, and others did not."}
         ],
@@ -149,7 +149,7 @@
           {"text": "It cost ten times less, which is a very big difference in price."},
           {"text": "The canal was also 363 miles long and had dozens of locks."},
           {"text": "This proves that canals are always better than wagons and roads."},
-          {"text": "Wheat that had been too costly to ship could now be sold in the city at a profit."}
+          {"text": "Wheat that was once too costly to ship could now be sold in the city."}
         ],
         "answer": 3,
         "hints": [

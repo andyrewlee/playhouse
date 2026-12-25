@@ -220,7 +220,7 @@
         "say": "Which sentence is the strongest case FOR a higher minimum wage, using the 2021 report?",
         "options": [
           {"text": "Nobody at all would lose a job."},
-          {"text": "Shop owners are greedy and can afford it."},
+          {"text": "Shop owners are greedy and can easily afford it."},
           {"text": "1.4 million jobs would be lost."},
           {"text": "900,000 people would be lifted out of poverty."}
         ],
@@ -236,7 +236,7 @@
         "options": [
           {"text": "\"They don't care about factory workers.\""},
           {"text": "\"They haven't read the study.\""},
-          {"text": "\"They think buyers pay too much for each job saved.\""},
+          {"text": "\"They think each job saved costs too much.\""},
           {"text": "\"They want other countries to win.\""}
         ],
         "answer": 2,

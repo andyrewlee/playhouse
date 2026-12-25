@@ -117,9 +117,9 @@
         "type": "choose",
         "say": "A fossil fish lies above ash that is 310 million years old. A stripe of once-melted rock, 290 million years old, cuts through the fish's layer. What can you honestly say about the fish?",
         "options": [
-          {"text": "It is 300 million years old."},
+          {"text": "It is exactly 300 million years old."},
           {"text": "It is older than 310 million years."},
-          {"text": "It is younger than 290 million years."},
+          {"text": "It is younger than both, under 290 million years."},
           {"text": "It is between 290 and 310 million years old."}
         ],
         "answer": 3,
@@ -133,9 +133,9 @@
         "say": "Lena wants to use carbon dating on a trilobite. Trilobites died out about 250 million years ago. What should she do?",
         "options": [
           {"text": "Use carbon, but wait longer for the result."},
-          {"text": "Use carbon on the rock around the trilobite."},
+          {"text": "Use carbon on the rock that surrounds the trilobite."},
           {"text": "Give up, because nothing that old can be dated."},
-          {"text": "Date ash near the trilobite with a slower clock, such as uranium."}
+          {"text": "Date ash near it with a slower clock, such as uranium."}
         ],
         "answer": 3,
         "hints": [

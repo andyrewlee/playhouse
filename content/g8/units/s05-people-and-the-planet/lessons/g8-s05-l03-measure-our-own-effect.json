@@ -71,8 +71,8 @@
         "type": "choose",
         "say": "Which one is a design problem that somebody could test?",
         "options": [
-          {"text": "Everybody in the house should waste a lot less food."},
-          {"text": "Cut our food waste from 6 pounds a week to 3 by May 1, for under $10."},
+          {"text": "Everybody in the house should waste a lot less food this year."},
+          {"text": "Cut weekly food waste from 6 pounds to 3 by May 1 for under $10."},
           {"text": "Throw away less than the neighbors do, starting now."},
           {"text": "Buy a special bin that costs $40."}
         ],
@@ -135,7 +135,7 @@
           {"text": "He left out the years that didn't fit."},
           {"text": "He told the newspapers on the same day."},
           {"text": "He waited for a satellite to find it first."},
-          {"text": "He looked for mistakes and worked through more years of readings."}
+          {"text": "He checked for mistakes and added more years."}
         ],
         "answer": 3,
         "hints": [
@@ -162,7 +162,7 @@
         "type": "choose",
         "say": "Which would make the best baseline for how much water your family uses?",
         "options": [
-          {"text": "the average of the daily readings for two ordinary weeks"},
+          {"text": "the daily average for two ordinary weeks"},
           {"text": "the highest reading of the whole year"},
           {"text": "a careful guess from everyone in the house"},
           {"text": "the day before a trip, because it's quiet"}

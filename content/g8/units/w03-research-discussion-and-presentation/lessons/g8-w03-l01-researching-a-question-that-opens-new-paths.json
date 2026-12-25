@@ -83,7 +83,7 @@
         "type": "choose",
         "say": "Which question is ready for a one-week project that uses several sources?",
         "options": [
-          {"text": "How did the 1989 storm shut down Quebec's power grid?"},
+          {"text": "How did a storm black out Quebec in 1989?"},
           {"text": "On what date did Carrington see the flare?"},
           {"text": "How has electricity changed the world?"},
           {"text": "Are solar storms scarier than earthquakes?"}

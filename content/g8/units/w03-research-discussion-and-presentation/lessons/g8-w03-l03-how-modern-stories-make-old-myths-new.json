@@ -84,7 +84,7 @@
           {"text": "The goddess turns the weaver into a spider."},
           {"text": "The weaver challenges the goddess to a contest."},
           {"text": "The goddess tears up a perfect piece of work."},
-          {"text": "A powerful stranger in disguise warns the artist to be humble."}
+          {"text": "A stranger in disguise warns the artist."}
         ],
         "answer": 3,
         "hints": [
@@ -113,7 +113,7 @@
         "type": "choose",
         "say": "Which theme do both texts explore?",
         "options": [
-          {"text": "Showing a hard truth to the powerful can cost you."},
+          {"text": "A hard truth can cost the one who tells it."},
           {"text": "Older people are wiser than young people."},
           {"text": "Good artists always win in the end."},
           {"text": "Magic can't solve ordinary problems."}
@@ -144,7 +144,7 @@
         "type": "choose",
         "say": "In the myth, the spider is a punishment. In Threads, Mira paints it herself. What does the change let the author say?",
         "options": [
-          {"text": "That spiders aren't dangerous after all"},
+          {"text": "That pride is no longer a problem for artists today"},
           {"text": "That Mira was wrong to enter the contest"},
           {"text": "That powerful people always win in the end, even today"},
           {"text": "That telling the truth can connect people, not only cost you"}

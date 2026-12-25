@@ -125,7 +125,7 @@
         "type": "choose",
         "say": "Which sentence is the slip in this report about recycling?",
         "options": [
-          {"text": "You would be surprised how many people sort glass incorrectly."},
+          {"text": "You would be surprised how much glass is sorted wrong."},
           {"text": "Residents place sorted materials at the curb by 7 a.m."},
           {"text": "The town collects recycling every other Tuesday."},
           {"text": "Workers remove items that cannot be recycled."}
@@ -143,7 +143,7 @@
           {"text": "Supporters of the virtual tour just want to save money."},
           {"text": "Some people, for whatever reason, prefer a virtual tour."},
           {"text": "Supporters of the virtual tour have never been on the trip."},
-          {"text": "Supporters point out that a virtual tour costs less and includes everyone."}
+          {"text": "Supporters point out that it costs less and includes everyone."}
         ],
         "answer": 3,
         "hints": [

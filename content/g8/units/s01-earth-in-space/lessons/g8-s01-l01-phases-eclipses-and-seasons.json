@@ -138,7 +138,7 @@
         "type": "choose",
         "say": "A friend says, \"There's a new moon every month, so there should be a solar eclipse every month.\" What is wrong with that?",
         "options": [
-          {"text": "The moon's path is tilted, so its shadow usually passes above or below Earth."},
+          {"text": "The moon's path is tilted, so its shadow usually misses Earth."},
           {"text": "The new moon happens at night, when there is no sun to block."},
           {"text": "The moon is too small to make a shadow most of the time."},
           {"text": "The moon's shadow does fall on Earth each month, but clouds hide it."}

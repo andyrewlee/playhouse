@@ -118,7 +118,7 @@
         "say": "Maya guesses that \"decipher\" means \"copy.\" She tests it: \"Scholars could copy the signs perfectly, but for 1,400 years no one could decipher them.\" What should she do?",
         "options": [
           {"text": "Keep the guess, because scholars did copy the signs."},
-          {"text": "Replace it, because they could copy the signs but not decipher them."},
+          {"text": "Replace it, because the two words can't mean the same."},
           {"text": "Give up, because the sentence has no clue in it."},
           {"text": "Keep the guess, because \"copy\" is in the sentence."}
         ],
@@ -147,9 +147,9 @@
         "type": "choose",
         "say": "Which one is a hypothesis, and not just an assumption?",
         "options": [
-          {"text": "Of course the plant died because of the heat."},
+          {"text": "Of course the plant died because of the heat. What else could it be?"},
           {"text": "Everyone knows that this plant needs shade."},
-          {"text": "Maybe heat killed it. I'll put two more in the sun and two in the shade to see."},
+          {"text": "Maybe it was heat. I'll test two plants in the sun and two in shade."},
           {"text": "It must have been the heat, so there's no need to check."}
         ],
         "answer": 2,
@@ -199,7 +199,7 @@
           {"text": "A significant part of the field was under water."},
           {"text": "The builders left a significant gap under the door."},
           {"text": "A significant crowd had gathered by noon."},
-          {"text": "The tiny scratch was significant: it proved who had made the vase."}
+          {"text": "The tiny scratch was significant proof in the case."}
         ],
         "answer": 3,
         "hints": [

@@ -71,7 +71,7 @@
         "type": "choose",
         "say": "Imagine an Earth that spins but is heated the same everywhere. What would happen to the winds?",
         "options": [
-          {"text": "They would blow just as they do now."},
+          {"text": "They would blow just as they do on Earth now."},
           {"text": "They would blow twice as hard."},
           {"text": "There would be hardly anything to start them."},
           {"text": "They would all blow straight north."}
@@ -149,7 +149,7 @@
         "say": "Suppose the Gulf Stream stopped carrying warm water north. What would you expect?",
         "options": [
           {"text": "Both the tropics and northern Europe would get colder."},
-          {"text": "Northern Europe would get colder, and the tropics a little hotter."},
+          {"text": "Northern Europe would get colder, and the tropics hotter."},
           {"text": "Nothing, because only the air carries heat."},
           {"text": "Northern Europe would get hotter, and the tropics colder."}
         ],

@@ -165,9 +165,9 @@
         "type": "choose",
         "say": "A reader says, \"Grandma is just tired and clumsy today.\" Which detail is the hardest for that reader to explain?",
         "options": [
-          {"text": "She buttons her cardigan wrong."},
-          {"text": "The tape on the counters and the polish dots on the stove"},
-          {"text": "She laughs when the tea spills."},
+          {"text": "She buttons her cardigan one button off."},
+          {"text": "The tape and nail polish dots in the kitchen"},
+          {"text": "She laughs when the tea spills over the rim."},
           {"text": "She closes her eyes to listen to the clues."}
         ],
         "answer": 1,

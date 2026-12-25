@@ -167,7 +167,7 @@
         "say": "The filtrate read row 5, and tap water read row 6. Which conclusion goes no further than the data?",
         "options": [
           {"text": "The filter cleaned the water almost completely, so it is nearly safe to drink."},
-          {"text": "The filter made the water clearer, but not as clear as tap water. Safety was not tested."},
+          {"text": "The filter made the water clearer. Whether it is safe was not tested."},
           {"text": "The filter removed the germs, because the water was clearer."},
           {"text": "The filter failed, because the water did not reach row 6."}
         ],

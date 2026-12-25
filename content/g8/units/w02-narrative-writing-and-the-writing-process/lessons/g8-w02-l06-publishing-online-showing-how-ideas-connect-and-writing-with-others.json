@@ -92,7 +92,7 @@
         "type": "choose",
         "say": "A reader wants to see what happened between 2:15 and 3:50 on Kai's afternoon, at a glance. Which is the most efficient?",
         "options": [
-          {"text": "A line with each time and event marked on it"},
+          {"text": "A line with each time and event marked"},
           {"text": "A paragraph that describes each minute"},
           {"text": "A table that compares Kai with Nana"},
           {"text": "A link to a page about swarms"}
@@ -125,8 +125,8 @@
         "say": "A screen reader reads only the links aloud. Which link still makes sense?",
         "options": [
           {"text": "click here to learn more"},
-          {"text": "this website"},
-          {"text": "how scout bees choose a new home"},
+          {"text": "this really good website"},
+          {"text": "how scout bees find homes"},
           {"text": "www.example.org/page/4471"}
         ],
         "answer": 2,

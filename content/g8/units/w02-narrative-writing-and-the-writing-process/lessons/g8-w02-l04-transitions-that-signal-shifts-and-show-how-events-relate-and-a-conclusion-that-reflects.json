@@ -105,8 +105,8 @@
         "type": "choose",
         "say": "Halima stands on the diving block. Which sentence opens the clearest door into her memory?",
         "options": [
-          {"text": "Halima was at the lake, and the water was cold."},
-          {"text": "Two summers ago, she had refused to put her face in the lake."},
+          {"text": "Halima was at the lake, and the water was very cold."},
+          {"text": "Two summers ago, she had refused to go in the lake."},
           {"text": "Then she put her face in the water at the lake."},
           {"text": "Suddenly, the lake was all around her."}
         ],
@@ -121,8 +121,8 @@
         "say": "Which transition shows how Devon's two years relate? \"___, Devon spent this year's rehearsals helping the new kids learn their lines.\"",
         "options": [
           {"text": "Later that same week"},
-          {"text": "By the end of October"},
-          {"text": "Meanwhile, backstage"},
+          {"text": "By the end of that long October"},
+          {"text": "Meanwhile, behind the big curtain"},
           {"text": "Unlike last year, when he froze"}
         ],
         "answer": 3,
@@ -150,9 +150,9 @@
         "type": "choose",
         "say": "Ty's grandfather says, \"Patience is the only bait that works.\" Ty catches nothing all morning and nearly quits. Which ending follows, reflects and echoes the opening?",
         "options": [
-          {"text": "A giant fish leaped into the boat, and Ty never forgot that day."},
+          {"text": "A giant fish leaped into the boat all by itself, and Ty never forgot that day."},
           {"text": "Ty learned that patience is important, both in fishing and in life."},
-          {"text": "The line twitched. Ty didn't jerk it. He waited, the way his grandfather did."},
+          {"text": "The line twitched. Ty didn't jerk it. He waited, as his grandfather did."},
           {"text": "They packed up the rods, drove home and had soup for dinner."}
         ],
         "answer": 2,

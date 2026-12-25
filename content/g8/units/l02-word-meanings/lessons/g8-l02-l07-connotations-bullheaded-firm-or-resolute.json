@@ -141,8 +141,8 @@
         "type": "choose",
         "say": "Headline A: \"Mayor stands firm on park plan.\" Headline B: \"Mayor refuses to budge on park plan.\" Which statement is true?",
         "options": [
-          {"text": "Both report the same fact, but A admires the mayor and B doesn't."},
-          {"text": "A is a fact, and B is a lie."},
+          {"text": "Both report one fact, but only A admires the mayor."},
+          {"text": "A is a fact, and B is only an opinion."},
           {"text": "B is fairer, because it uses a more exact word."},
           {"text": "They report different facts, so both can be right."}
         ],
@@ -159,7 +159,7 @@
           {"text": "It gives a more exact number than the plain word."},
           {"text": "It warns the workers in a kind and honest way."},
           {"text": "It says something false, because no one was fired."},
-          {"text": "It turns the reader's eye from the people to the company's good sense."}
+          {"text": "It hides the lost jobs behind a good-sounding word."}
         ],
         "answer": 3,
         "hints": [

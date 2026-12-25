@@ -113,7 +113,7 @@
         "options": [
           {"text": "Eli gets up too late for school."},
           {"text": "One is always leaving as the other settles in."},
-          {"text": "Mom's clock is wrong."},
+          {"text": "Mom forgets to write until the day is over."},
           {"text": "They are angry and don't want to talk."}
         ],
         "answer": 1,
@@ -126,9 +126,9 @@
         "type": "choose",
         "say": "Stanzas 1 and 3 of Night Shift use the same words: \"the way the sun does, a little at a time.\" What is different in stanza 3?",
         "options": [
-          {"text": "She is leaving again, for good."},
-          {"text": "The sun has nothing to do with it."},
-          {"text": "She is coming home, but Eli's pillow is already empty."},
+          {"text": "She is leaving again, and this time for good."},
+          {"text": "She comes home in the evening, as the sun sets."},
+          {"text": "She is coming home, but Eli has already left."},
           {"text": "Eli is waiting for her at the door."}
         ],
         "answer": 2,

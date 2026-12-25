@@ -103,7 +103,7 @@
           {"text": "the first search, because schools can never search"},
           {"text": "the first search, because he needed a police officer"},
           {"text": "neither; a school may search anything"},
-          {"text": "the other 29, because he had no reason to suspect those students"}
+          {"text": "the other 29, because he had no reason for them"}
         ],
         "answer": 3,
         "hints": [
@@ -117,7 +117,7 @@
         "options": [
           {"text": "that he hadn't broken into the poolroom"},
           {"text": "that five years was too long"},
-          {"text": "that his trial wasn't fair, because he had no lawyer"},
+          {"text": "that his trial wasn't fair without a lawyer"},
           {"text": "that the witnesses had lied"}
         ],
         "answer": 2,
@@ -161,7 +161,7 @@
         "say": "A student posts a rude message about her team on a Saturday, from home. Which change would make the school's case strongest?",
         "options": [
           {"text": "The post threatened a classmate in class."},
-          {"text": "The post had a spelling mistake."},
+          {"text": "The post was rude about the coach, too."},
           {"text": "The post was seen by all of her cousins."},
           {"text": "The post was deleted after an hour."}
         ],

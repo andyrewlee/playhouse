@@ -170,7 +170,7 @@
         "say": "An ad says, \"This phone is ... excellent.\" The review said, \"This phone is not worth the money, even though the camera is excellent.\" What is wrong with the ad?",
         "options": [
           {"text": "It should have used a dash in place of the ellipsis."},
-          {"text": "The cut words hold the reviewer's real opinion, so the meaning has changed."},
+          {"text": "The cut words held the reviewer's real opinion."},
           {"text": "Nothing is wrong, because every word in it is in the review."},
           {"text": "It left words out, and nobody may leave words out of a quotation."}
         ],

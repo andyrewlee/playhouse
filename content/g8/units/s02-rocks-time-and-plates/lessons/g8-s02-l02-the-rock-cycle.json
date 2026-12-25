@@ -137,7 +137,7 @@
         "type": "choose",
         "say": "A geologist finds a rock with stripes that are bent and smeared. How does she know that it never melted completely?",
         "options": [
-          {"text": "Melted rock is always black."},
+          {"text": "Melted rock is always black, never striped."},
           {"text": "Melting would have wiped the stripes out."},
           {"text": "Stripes form only in rivers."},
           {"text": "A melted rock would be much heavier."}
@@ -152,8 +152,8 @@
         "type": "choose",
         "say": "Theo says, \"Rocks always go igneous, sedimentary, metamorphic, then back to igneous.\" Which example shows that he is wrong?",
         "options": [
-          {"text": "Sandstone is worn back to sand and becomes sandstone again."},
-          {"text": "Marble melts and later cools into new rock."},
+          {"text": "Sandstone is worn to sand, then is sandstone again."},
+          {"text": "Marble melts deep down and later cools into new rock."},
           {"text": "Lava cools and becomes basalt."},
           {"text": "Mudstone is buried and becomes slate."}
         ],

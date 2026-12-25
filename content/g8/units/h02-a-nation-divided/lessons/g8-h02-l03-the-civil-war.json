@@ -67,7 +67,7 @@
         "type": "choose",
         "say": "Mississippi's declaration calls slavery \"the greatest material interest of the world\". What does this tell you about why the state seceded?",
         "options": [
-          {"text": "Its leaders said themselves that slavery was the reason."},
+          {"text": "Its leaders named slavery as the reason."},
           {"text": "It wanted to end slavery in its own way."},
           {"text": "It had many reasons, and slavery was a small one."},
           {"text": "It cared about cotton and not about slavery."}
@@ -128,7 +128,7 @@
         "type": "choose",
         "say": "Randall said that better leaders could have made a deal and avoided the war. What would Schlesinger ask him?",
         "options": [
-          {"text": "\"Weren't the leaders of the time quite old?\""},
+          {"text": "\"Which of the leaders gave the best speeches?\""},
           {"text": "\"What about the enslaved people?\""},
           {"text": "\"Didn't the North have more factories?\""},
           {"text": "\"Why didn't they hold the talks in Kentucky?\""}

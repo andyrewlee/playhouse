@@ -198,7 +198,7 @@
         "type": "choose",
         "say": "Ten people vote: 4 for a movie, 3 for bowling and 3 for a museum. The movie wins with the most votes. The other 6 all put the movie last. What does this show?",
         "options": [
-          {"text": "Somebody must have counted wrong."},
+          {"text": "Somebody must have counted the votes wrong."},
           {"text": "A majority wanted the movie."},
           {"text": "The top choice may not have a majority."},
           {"text": "Ten people is too few for a vote."}

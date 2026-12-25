@@ -167,7 +167,7 @@
           {"text": "\"Blasted\" is the correct word for riding a bike."},
           {"text": "\"Blasted\" adds noise and showing off, so his burnout hits harder."},
           {"text": "\"Blasted\" shows that Marcus is a better rider than she is, all the way up."},
-          {"text": "\"Rode\" would mean that he was walking."}
+          {"text": "\"Rode\" would mean that he never got past her."}
         ],
         "answer": 1,
         "hints": [
@@ -179,9 +179,9 @@
         "type": "choose",
         "say": "Read the page from White Fang. \"Dark spruce forest frowned on either side the frozen waterway.\" What does the word \"frowned\" do?",
         "options": [
-          {"text": "It tells you how tall the trees are."},
-          {"text": "It makes the forest seem like something alive that wants you gone."},
-          {"text": "It shows that the travelers are sad."},
+          {"text": "It tells you how dark and tall the trees are."},
+          {"text": "It makes the forest seem alive and unfriendly."},
+          {"text": "It shows that the travelers are sad and lost."},
           {"text": "It makes the scene funny, since trees have no faces."}
         ],
         "answer": 1,

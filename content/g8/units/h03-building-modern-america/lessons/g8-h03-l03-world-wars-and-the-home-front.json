@@ -227,9 +227,9 @@
         "type": "choose",
         "say": "James Thompson asked, \"Should I sacrifice my life to live half American?\" What made this so hard for the country to answer?",
         "options": [
-          {"text": "Most Americans didn't want to fight."},
+          {"text": "Most Americans didn't want to fight in the war."},
           {"text": "He didn't want to serve in the army."},
-          {"text": "It fought for freedom abroad and denied it at home."},
+          {"text": "It fought for freedom but denied it at home."},
           {"text": "His letter was printed in a newspaper."}
         ],
         "answer": 2,

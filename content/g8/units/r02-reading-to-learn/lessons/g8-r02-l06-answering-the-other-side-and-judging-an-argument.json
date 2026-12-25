@@ -100,7 +100,7 @@
         "options": [
           {"text": "She shows that the research was done badly."},
           {"text": "She changes the subject and never answers it."},
-          {"text": "She admits it, then names what it costs in the morning."},
+          {"text": "She admits it, then names what it costs."},
           {"text": "She admits it and changes her mind about winter."}
         ],
         "answer": 2,
@@ -151,7 +151,7 @@
           {"text": "It \"would be a disaster for every family in this state.\""},
           {"text": "\"Hawaii and most of Arizona have stayed on standard time.\""},
           {"text": "\"Anyone who has ever tried to wake a teenager in the dark knows\" it."},
-          {"text": "\"In 1974 ... support collapsed, and Congress voted to return.\""}
+          {"text": "\"By October Congress had voted to return to standard time.\""}
         ],
         "answer": [0, 2],
         "hints": [

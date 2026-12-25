@@ -89,7 +89,7 @@
         "type": "choose",
         "say": "The president vetoes a bill. In the House, 435 members vote, and in the Senate, 100. The House votes 300 to 135 to override, and the Senate votes 64 to 36. What happens?",
         "options": [
-          {"text": "It doesn't become law, because the Senate fell short."},
+          {"text": "It fails, because the Senate fell short."},
           {"text": "It becomes law, because the House had enough."},
           {"text": "It becomes law, because both houses voted yes."},
           {"text": "The Supreme Court has to decide."}
@@ -104,7 +104,7 @@
         "type": "choose",
         "say": "The president wants to pay for a new bridge, but Congress has refused the money. What can the president do?",
         "options": [
-          {"text": "Order the Treasury to pay for it."},
+          {"text": "Order the Treasury to pay for it anyway."},
           {"text": "Ask a judge to approve the money."},
           {"text": "Make the states pay for it."},
           {"text": "Try to persuade Congress and the voters."}
@@ -167,7 +167,7 @@
         "say": "Truman gave the mills back at once, although he commanded an army and the Court had none. What does that show?",
         "options": [
           {"text": "He had come to agree with the Court."},
-          {"text": "The Court has more soldiers than people think."},
+          {"text": "The Court could have had him arrested."},
           {"text": "The strike was already over."},
           {"text": "Limits work only if leaders accept them."}
         ],

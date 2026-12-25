@@ -89,7 +89,7 @@
         "say": "Mesosaurus lived in South America and southern Africa. A critic says, \"Perhaps it swam the ocean.\" Which fact answers the critic best?",
         "options": [
           {"text": "Mesosaurus was a reptile about a meter long."},
-          {"text": "Rock bands on the two coasts line up as well, and rocks can't swim."},
+          {"text": "Rock bands line up too, and rocks can't swim."},
           {"text": "Many people have seen Mesosaurus fossils."},
           {"text": "The Atlantic Ocean is very deep in the middle."}
         ],
@@ -163,9 +163,9 @@
         "say": "In 1920, many geologists turned Wegener down. What was their best reason?",
         "options": [
           {"text": "The coastlines of Africa and South America don't match."},
-          {"text": "He couldn't say what could push a continent through solid rock."},
+          {"text": "He couldn't say what would push a continent."},
           {"text": "He had no fossils to show them."},
-          {"text": "He was not very polite to them."}
+          {"text": "He was trained in weather, not in rocks."}
         ],
         "answer": 1,
         "hints": [
