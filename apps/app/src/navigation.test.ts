@@ -169,7 +169,8 @@ describe("first run", () => {
 		const saved = JSON.parse(localStorage.getItem(SETTINGS)!)
 		expect(Object.keys(saved.setup.strands).sort()).toEqual(["language", "math", "phonics"])
 		expect(saved.setup.placedLevel).toBe(saved.current.level)
-		expect(mod.COURSE.lessons.get(saved.setup.strands.math)!.level).toBe("k3")
+		// Every math item went easily, through all of Grade 1, so math starts at Grade 2.
+		expect(mod.COURSE.lessons.get(saved.setup.strands.math)!.level).toBe("g2")
 		expect(mod.COURSE.lessons.get(saved.setup.strands.phonics)!.level).toBe("k1")
 	})
 
