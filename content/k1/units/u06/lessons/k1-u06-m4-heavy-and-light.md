@@ -59,7 +59,7 @@ Hand your child the toy truck and the paper boat. **Say: Your turn. Which is hea
 3. On your own turns, now and then put the light one in the truck. **Say: Is the truck happy with that?** *Your child takes it out: "That's light!"*
 4. Whoever loads the last pair drives the full truck to the dump and tips it out. **Say: What a heavy load!** Then refill the basket and play again with your child picking the pairs.
 
-Then the printable: **Say: Which would be heavy to carry, an elephant or a feather?** Your child puts a counter on the heavier one. End by lifting two real things at home: a pillow and a book.
+Then the printable: **Say: Which would be heavy to carry, an elephant or a feather?** Your child puts a counter on the heavier one. End by lifting two real things at home: a sock and a book.
 
 ### 5. Talk about it (1-2 min)
 
@@ -78,7 +78,7 @@ Then the printable: **Say: Which would be heavy to carry, an elephant or a feath
 ## Questions to ask
 
 - **Warm-up:** Hand your child a water bottle and a feather. Ask "Which is heavier?" If they answer easily, try pairs closer in weight; if not, use your arm scale together.
-- **Ask, don't tell:** "Which bag do you think has the beans?" "Why does your arm go down on that side?" "What will happen if we put the shoe in the truck with the feather?" Spot the mistake: Teddy says the big pillow is heavier than the can. "Is Teddy right?"
+- **Ask, don't tell:** "Which bag do you think has the beans?" "Why does your arm go down on that side?" "What will happen if we put the shoe in the truck with the feather?" Spot the mistake: Teddy says the big empty cereal box is heavier than the can of beans. "Is Teddy right?"
 - **If your child is stuck:** "Hold one in each hand. Which hand goes down?" Then: "The one that pulls your arm down is heavier." Show them, then let them do the next one themselves.
 - **When they get it right:** "How do you know the can is heavier? Show me with your arm scale." Then somewhere new: "Which is heavier, your shoe or your sock?"
 - **Come back to it:** Two days later, when unpacking groceries, hand your child two things and ask "Which is lighter?"
@@ -92,7 +92,7 @@ Then the printable: **Say: Which would be heavy to carry, an elephant or a feath
 ## Extend
 
 - Try pairs a bit closer in weight, like a book and a shoe.
-- Try a surprise pair where the bigger thing is lighter: a big pillow and a small can. **Say: Guess first, then feel.**
+- Try a surprise pair where the bigger thing is lighter: a big empty cereal box and a small can of beans. (Not a pillow: many pillows are heavier than a can.) **Say: Guess first, then feel.**
 
 ## Computer science twist
 
@@ -100,17 +100,17 @@ Then the printable: **Say: Which would be heavy to carry, an elephant or a feath
 
 ### The robot that can only look (4 min)
 
-**You need:** a big pillow and a small can of beans, a big empty box and a small toy truck, a shoe and a cotton ball
+**You need:** a big empty cereal box and a small can of beans, a big loose ball of crumpled newspaper and an apple, a shoe and a cotton ball
 
-Be a robot with a camera but no hands. Look at each pair and guess out loud with one rule: "The bigger one is heavier." For the shoe and the cotton ball the robot is right. For the pillow and the can, and the empty box and the truck, it is wrong. Your child holds one in each hand and tells the robot which is heavier. Talk about why: the robot's camera can see big, but it can't feel heavy.
+Be a robot with a camera but no hands. Look at each pair and guess out loud with one rule: "The bigger one is heavier." For the shoe and the cotton ball the robot is right. For the empty box and the can, and the newspaper ball and the apple, it is wrong. Your child holds one in each hand and tells the robot which is heavier. Talk about why: the robot's camera can see big, but it can't feel heavy.
 
-> **Say:** “Beep. My camera sees the pillow is bigger, so it must be heavier. Is the robot right? What does the robot need so it can tell?”
+> **Say:** “Beep. My camera sees the cereal box is bigger, so it must be heavier. Is the robot right? What does the robot need so it can tell?”
 
 **Look for:** Your child lifts both before they agree, says the can is heavier even though it is smaller, and says the robot needs hands or a scale to feel heavy.
 
 ## Common mistakes
 
-- **Your child says the bigger thing is heavier.** Big often is heavy, so it's a fair guess. Hand them the big pillow and small can: "Let's feel with our arm scale."
+- **Your child says the bigger thing is heavier.** Big often is heavy, so it's a fair guess. Hand them the big empty box and the small can: "Let's feel with our arm scale."
 - **Your child judges by looking and won't lift.** Put one thing in each of their hands before you ask anything.
 - **Your child says "big" instead of heavy.** Say it back: "Yes, and it is heavy too. It pulls your arm down."
 - **Your child mixes up "lighter."** "Light" also means a lamp. Say: "Lighter means easy to lift," and float the light one up.

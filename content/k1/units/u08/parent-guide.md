@@ -42,7 +42,7 @@ Many children are sure of the first, wobbly on the second and hit or miss on the
 
 1. Your child names S correctly on Monday, right after you said it. Is it secure?
 2. Which is a repeating pattern: red, blue, red, blue, or red, blue, blue, red?
-3. They pick a pillow as heavier than a can of soup. What do you do?
+3. They pick a big empty cereal box as heavier than a can of soup. What do you do?
 
 **Answers:** 1. Not yet. They may have been echoing you. See whether they name it alone on other days, in other places. 2. The first: red, blue repeats. In the second, you can't point to a small part that repeats. 3. Put one in each hand and ask which pulls down more. Let them change their own mind.
 

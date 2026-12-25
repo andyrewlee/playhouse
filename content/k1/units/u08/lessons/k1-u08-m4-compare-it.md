@@ -112,7 +112,7 @@ Mix the pairs in the basket. This time you ask the question but don't say how to
 ## Common mistakes
 
 - **Your child picks the group that is spread out as "more."** Spread-out looks like more to a 3-year-old. Push both groups into neat lines side by side and look again.
-- **Your child thinks bigger always means heavier.** Hand them a big pillow and the small can of soup to hold. "Which hand goes down?"
+- **Your child thinks bigger always means heavier.** Hand them a big empty cereal box and the small can of soup to hold. "Which hand goes down?"
 - **Your child compares length without a same start.** Line both ends against the wall or a book, then look only at the other end.
 - **Your child says "bigger" for everything.** Echo the right word: "Yes, it's longer. Long like a snake."
 - **You expect your child to match groups on their own.** At Pre-K 3, matching is with your help. Only "more" for clearly different groups is checked.

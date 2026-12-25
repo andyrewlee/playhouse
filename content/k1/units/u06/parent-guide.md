@@ -10,7 +10,7 @@ You don't need plus signs or "two plus one equals three". The idea comes first, 
 
 **More can be proved.** Your child already picks the group that looks like more. Now you show them how to be sure. Give every car a garage. If there are cars left over, there are more cars. If everything has a partner, the groups are the same.
 
-**Weight is felt, not seen.** Something can be big and light, like a pillow, or small and heavy, like a can of soup. This surprises children, because big things so often *are* heavy. Hands are the best teacher here.
+**Weight is felt, not seen.** Something can be big and light, like an empty cereal box, or small and heavy, like a can of soup. This surprises children, because big things so often *are* heavy. Hands are the best teacher here.
 
 **Letters are built from parts.** P is a tall line with one bump at the top. Making a letter with sticks, dough or their whole body lets your child notice those parts before their fingers are ready for a pencil.
 
@@ -38,7 +38,7 @@ They counted the *hops*. The game teaches most when they read the *road*. You mo
 
 ## What children get wrong, and why
 
-- **"The big one is heavier."** It usually is, so this is a rule from real life. Hand them a pillow and a can and let their arms disagree.
+- **"The big one is heavier."** It usually is, so this is a rule from real life. Hand them an empty cereal box and a full can and let their arms disagree.
 - **Saying "five" after counting four cars.** The number song has its own momentum, like a tune you can't stop humming partway. Count slowly, and let your voice stop as you touch the last car.
 - **Calling the letter P "puh" or "pig".** They've remembered something true about it. Add the name: "Yes, /p/, pig. Its name is P." Names are what matter this year.
 
