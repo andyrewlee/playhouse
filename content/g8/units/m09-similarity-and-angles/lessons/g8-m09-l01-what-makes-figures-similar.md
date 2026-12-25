@@ -151,7 +151,7 @@ On the card your child writes: "PROCEDURE dilate(x, y, k): RETURN (k × x, k × 
 4. "Is a 2 by 7 rectangle similar to a 6 by 21 rectangle? How do you know?" **Answer:** Yes: the angles all match and both pairs of sides have a scale factor of 3
 5. Bonus: "A 4 by 6 photo is enlarged to be 10 inches wide on its short side. How long is the long side?" **Answer:** 15 inches (scale factor 2.5)
 
-**Mastery:** 3 of 4 correct, with the scale factor or angle reason given.
+**Mastery:** 3 of 4 correct, with the scale factor or angle reason given. If not yet, divide each side of the new shape by its matching side and write the answers in a row: "All the same?" Adding won't do it. Play Same-Shape Families and ask item 4 again.
 
 ## Hands-on activities
 

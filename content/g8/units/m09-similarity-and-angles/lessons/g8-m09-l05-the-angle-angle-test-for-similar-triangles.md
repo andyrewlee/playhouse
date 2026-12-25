@@ -147,7 +147,7 @@ Your child holds the ruler upright at arm's length (about 60 cm from the eye) an
 4. "Two triangles each have a 70° angle. Are they similar for sure?" **Answer:** No: one pair of equal angles is not enough; the other angles could be different
 5. Bonus: "In triangle ABC, DE is parallel to BC. AD = 3, DB = 6 and AE = 4. Find EC." **Answer:** 8 (the scale factor from ADE to ABC is 9/3 = 3, so AC = 12 and EC = 12 − 4)
 
-**Mastery:** 3 of 4 correct, with the matching angles named.
+**Mastery:** 3 of 4 correct, with the matching angles named. If not yet, find all three angles of each triangle and list them from smallest to largest. For shadows, sketch both triangles and mark equal angles alike. Play Third Angle Slap and ask items 1 and 2 again.
 
 ## Hands-on activities
 

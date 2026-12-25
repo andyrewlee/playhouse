@@ -153,7 +153,7 @@ Your child draws a flowchart that starts "Input angles a, b, c." The first diamo
 4. "A triangle's angles are x°, x° and (x + 30)°. Find all three." **Answer:** 3x + 30 = 180, so x = 50: 50°, 50° and 80°
 5. Bonus: "Explain why every triangle has at least two acute angles." **Answer:** If two angles were 90° or more, they alone would add to at least 180°, leaving nothing for the third angle
 
-**Mastery:** 3 of 4 correct, with the fact named.
+**Mastery:** 3 of 4 correct, with the fact named. If not yet, extend one side and shade the outside angle and the two far corners in one color: together, those corners make the outside angle. Play Don't Break the Triangle and ask item 2 again.
 
 ## Hands-on activities
 

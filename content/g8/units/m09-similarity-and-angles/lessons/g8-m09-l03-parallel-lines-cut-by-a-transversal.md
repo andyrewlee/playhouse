@@ -146,7 +146,7 @@ Use the same numbered picture as Day 2.
 4. "Angle 6 is (6x)° and angle 3 is 114°. Find x." **Answer:** Alternate interior angles are equal, so 6x = 114 and x = 19
 5. Bonus: "Angle 1 is (x + 20)° and angle 7 is (3x)°. Find both angles." **Answer:** Angle 7 equals angle 6 (vertical), which is supplementary to angle 5, which equals angle 1. So x + 20 + 3x = 180, 4x = 160, x = 40: angle 1 is 60° and angle 7 is 120°
 
-**Mastery:** 3 of 4 correct, with each relationship named.
+**Mastery:** 3 of 4 correct, with each relationship named. If not yet, trace one crossing and slide it down to the other. Angles that fit are equal, and two side by side make 180. Play Claim the Crossing and ask item 3 again.
 
 ## Hands-on activities
 

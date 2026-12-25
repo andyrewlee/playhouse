@@ -145,7 +145,7 @@ You wrote three printer programs to turn (1, 2), (3, 2), (1, 5) into (2, 4), (6,
 4. "Start with (2, 0). Is 'translate 1 up, then dilate by 3' the same as 'dilate by 3, then translate 1 up'?" **Answer:** No: the first gives (6, 3) and the second gives (6, 1)
 5. Bonus: "Describe a sequence that turns triangle (0, 0), (2, 0), (0, 2) into (0, 0), (0, −4), (4, 0)." **Answer:** Dilate by 2 to get (0, 0), (4, 0), (0, 4), then rotate 90° clockwise: (4, 0) to (0, −4) and (0, 4) to (4, 0)
 
-**Mastery:** 3 of 4 correct, with the coordinates written after each step.
+**Mastery:** 3 of 4 correct, with the coordinates written after each step. If not yet, make a row for every corner and fill in its place after each step. For the order, try (0, 0) both ways. Play Secret Sequence and ask items 3 and 4 again.
 
 ## Hands-on activities
 
