@@ -27,6 +27,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Run the race in Step 2 when everybody is about. Anybody can be the one with the head start. Then do Steps 1, 3, 4 and 5 in the quiet.
+
 ### Step 1. Hook: notice and wonder about two plans (4 min)
 
 **Do:** Put the Plan A card and the Plan B graph side by side. Write down everything your child says.

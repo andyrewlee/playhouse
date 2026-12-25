@@ -27,6 +27,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Tell the vending machine story in Step 1 at any time of day. Do Steps 2, 3 and 4 in the quiet. Step 5 comes first tomorrow, before problem 8 needs it.
+
 ### Step 1. Hook: the vending machine that changed its mind (4 min)
 
 **Do:** Tell the story with a straight face, as if it happened to you.

@@ -28,7 +28,7 @@ Everything is household or paper. Keep the graph paper and cards in a folder for
 - Two colored pencils
 - Index cards and a marker
 - Sticky notes
-- About 30 paper clips or dry beans
+- About 50 dry beans or paper clips
 - Two strands of uncooked spaghetti or two straws
 - String or yarn and tape
 - Two dice and masking tape or chalk, for some of the games

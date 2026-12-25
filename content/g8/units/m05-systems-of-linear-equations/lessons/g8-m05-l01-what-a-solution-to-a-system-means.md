@@ -28,6 +28,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Guess and pour in Steps 1 and 2 while everybody is about, and keep the table. Steps 3, 4 and 5, the graph and the two tests, are the quiet part.
+
 ### Step 1. Guess: when do the cups tie? (4 min)
 
 **Do:** Set the two cups side by side and let your child count what is in each. Read the warm-up rules aloud.

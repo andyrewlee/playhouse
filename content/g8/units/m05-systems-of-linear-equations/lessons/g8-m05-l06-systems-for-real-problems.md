@@ -26,6 +26,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Do Steps 1, 2, 3 and 5. Step 4, the lines through pairs of points, is 8 minutes, tomorrow, just before problem 6.
+
 ### Step 1. Guess: what's in the sock? (4 min)
 
 **Do:** Ask the warm-up question. Write the guess on the paper.

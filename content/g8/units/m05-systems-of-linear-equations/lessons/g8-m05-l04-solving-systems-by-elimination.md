@@ -27,6 +27,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Do Steps 1 to 4, up to doubling an order. Step 5, choosing a method, is 6 minutes, tomorrow, before the practice page.
+
 ### Step 1. Receipts: what does a taco cost? (4 min)
 
 **Do:** Show the two placemats and read the receipts.

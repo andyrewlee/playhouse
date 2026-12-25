@@ -28,6 +28,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Guess, stack and measure in Steps 1 and 2 with everybody. Steps 3 to 6 are the quiet half hour. If time runs out, do Step 6 tomorrow, before problem 4.
+
 ### Step 1. Hook: guess the height of 50 cups (4 min)
 
 **Do:** Hold up one cup, then nest a second on it so your child sees how little the stack grows.

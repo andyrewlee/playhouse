@@ -26,6 +26,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Do Steps 1 to 4. Step 5, convincing Teddy, needs no paper. It can happen while you cook.
+
 ### Step 1. Odd one out: four systems (4 min)
 
 **Do:** Show the sheet with systems A to D and ask the warm-up question. Accept any reason they can defend.

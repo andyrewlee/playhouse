@@ -28,6 +28,8 @@ About 15 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Lay the yarn in Step 2 with helpers holding the ends. Then do Steps 3, 4 and 5 in the quiet. Show the sketch from Step 1 just before Step 4.
+
 ### Step 1. Notice: a crossing in an awkward spot (3 min)
 
 **Do:** Show the rough sketch and ask the warm-up question. Jot each idea on the sketch itself.

@@ -26,6 +26,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Do Steps 1 to 4. Tomorrow, start with Step 5. It shows the slip that is easiest to make, so do it before the practice page.
+
 ### Step 1. Puzzle: one cup and one envelope (4 min)
 
 **Do:** Set one upside-down cup and the envelope on the table. Keep the other two cups out of sight. Ask the warm-up question.

@@ -27,6 +27,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Build the squares in Steps 1 and 2 with younger helpers laying the tiles, and keep the table. Steps 3, 4 and 5 are the quiet part.
+
 ### Step 1. Hook: catch my brownie price (4 min)
 
 **Do:** Draw a 4-inch square and an 8-inch square on paper, side by side. Say the mistake confidently, as if planning a bake sale.

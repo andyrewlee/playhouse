@@ -27,6 +27,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Do Steps 1 to 4. Step 5, the thrown ball, can wait for tomorrow. It goes with problem 9.
+
 ### Step 1. Hook: which graph doesn't belong? (5 min)
 
 **Do:** Put the sheet with the four graphs on the table. Don't say anything about functions yet.
