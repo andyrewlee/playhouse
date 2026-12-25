@@ -30,7 +30,7 @@ Teaching more than one child? [How to fit two or three into one day](#/help?at=h
 ## What your child does alone, and what you check
 
 - **With you:** Day 1 of each lesson, talking about a text, anything marked "Adult only", any search online, and the quick check. That talk is the teaching. A child who only reads the pages alone misses most of it.
-- **Alone:** the Day 2 page, the game in the app, reading, taking notes and first drafts. At this age your child can also read the Prep and set out the things.
+- **Alone:** the Day 2 page, the game in the app, reading, taking notes and first drafts. At this age your child can also set out the things and copy out the cards of numbers. Read the Prep yourself, though: some of it is "for you only".
 - **You check, the same day, in about ten minutes.** Your child can mark their own page with the answer key when they have finished, and then explain each miss to you. Choose two right answers as well and ask, "How did you get this one?" If they can't say, do one like it together.
 - **In writing,** read the whole piece before you say anything. Say what you understood and what convinced you. Then choose one or two things to fix, and let them make the changes.
 - **Answers that come from somewhere else.** A chatbot or an answer site can do the page in seconds, and your child learns nothing from it. It can also sound sure and be wrong. Say so early and calmly, and agree that they can ask you for help, or ask for less, but don't hand in what they can't explain.
