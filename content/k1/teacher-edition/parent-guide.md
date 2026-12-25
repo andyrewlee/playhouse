@@ -13,11 +13,11 @@ Welcome to Pre-K 3, for ages 3 to 4. At 3, learning looks like play, and most of
 
 The year has 8 units of 4 weeks, then 4 flexible weeks to catch up and play favorites again. Sick week? Holiday? Pick up where you left off. Missing a day costs nothing.
 
-**The first month is for settling in.** Your child has just turned 3. Play every lesson in Unit 1, notice what they do, and score nothing.
+**The first month is for settling in.** Your child may have only just turned 3. Play every lesson in Unit 1, notice what they do, and score nothing.
 
 ## Small things and food
 
-Three-year-olds still put things in their mouths. Stay beside your child for any game with counters, buttons, beans or other small pieces, and put them away after. Use only toys that don't fit inside a toilet paper tube if your child still mouths things. Cut grapes and cherry tomatoes lengthwise into quarters, and skip nuts, popcorn and hard candy. They sit down to eat.
+Three-year-olds still put things in their mouths. Stay beside your child for any game with counters, buttons, beans or other small pieces, and put them away after. If your child still mouths things, use only toys that don't fit inside a toilet paper tube, such as blocks, toy cars and socks. The counting is just the same with those. Keep coins, button batteries, magnets and balloons away from them altogether. Cut grapes and cherry tomatoes lengthwise into quarters, and skip nuts, popcorn and hard candy. They sit down to eat.
 
 ## Your day
 

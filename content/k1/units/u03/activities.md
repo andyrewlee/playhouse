@@ -284,7 +284,7 @@ Seven of these are take-turns games with a clear finish, where you play too and 
 
 **Why:** Three-year-olds often skip or double-count while reciting, so giving each animal one thing builds one-to-one counting.
 
-**Materials:** up to 5 small stuffed animals or toy animals, 10 "food" pieces (blocks, crackers, paper circles), small bowls, and the 1-2 spinner from the number road (or a coin: heads is 1, tails is 2).
+**Materials:** up to 5 small stuffed animals or toy animals, 10 "food" pieces (blocks, crackers, paper circles), small bowls, and the 1-2 spinner from the number road (or a jar lid with a sticker on top: sticker up is 1, sticker down is 2).
 
 **Setup:** Line up the animals in a row with an empty bowl in front of each. Put the food in a pile.
 

@@ -2,7 +2,7 @@
 
 Hands-on games and play ideas for every skill in this unit. Each lesson's Day 3 uses one of these (named in the lesson file), and the week 4 review days mix them. Play any of them again whenever your child asks. Keep each one short, follow your child's ideas, and stop while it's still fun.
 
-Small cut pieces (cards, counters, beans, buttons) are choking hazards for children under 3. Keep them away from younger siblings.
+Small cut pieces (cards, counters, beans, buttons) are choking hazards for children under 3. Keep them away from younger siblings. If your 4-year-old still puts things in their mouth, use blocks, toy cars or socks for every counting game.
 
 ## Rhyme Basket
 

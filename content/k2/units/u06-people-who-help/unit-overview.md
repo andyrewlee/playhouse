@@ -39,6 +39,8 @@ No plus or minus signs and no written sums in this unit. "3 and 2 make 5" is sai
 
 Each lesson runs 3 days: Day 1 teach (the lesson script), Day 2 practice in a new format (in the lesson file), Day 3 a hands-on activity from the unit's Activities. Each learning day has one literacy lesson and one math lesson (about 10 to 12 minutes each) with a movement break between. If your family does a fifth day, use it for the Number Race, the unit's self-control game and a favorite book (see Notes for parents).
 
+**Using Today in the app?** It spreads these same days over the week for you, one or two parts a day, so you can skip this table.
+
 | Week | Day | Literacy | Math |
 |---|---|---|---|
 | 21 | 1 | k2-u06-l01 Last Sounds and Sound Splits: Day 1 teach | k2-u06-l05 Count to 50; Count 20 Things: Day 1 teach |

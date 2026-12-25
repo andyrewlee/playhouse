@@ -31,7 +31,9 @@ Common Core standards these lessons build toward: RF.K.2d, RF.K.1d, RF.K.3a, RF.
 
 ## Weekly plan
 
-Four learning days a week, about 25 minutes a day: one literacy lesson and one math lesson, with a movement break between. Each lesson runs on 3 separate days: Day 1 teach (the lesson script), Day 2 practice in a new format (in the lesson file), Day 3 a hands-on activity (from the unit's Activities). Spreading each lesson across days on purpose is what makes it stick [Vlach & Sandhofer 2012].
+Four learning days a week, about 25 minutes a day, and about 5 more for the screens of each new lesson: one literacy lesson and one math lesson, with a movement break between. Each lesson runs on 3 separate days: Day 1 teach (the lesson script), Day 2 practice in a new format (in the lesson file), Day 3 a hands-on activity (from the unit's Activities). Spreading each lesson across days on purpose is what makes it stick [Vlach & Sandhofer 2012].
+
+**Using Today in the app?** It spreads these same days over the week for you, one or two parts a day, so you can skip this table.
 
 | Week | Day | Literacy (10-15 min) | Math (10-12 min) |
 |---|---|---|---|

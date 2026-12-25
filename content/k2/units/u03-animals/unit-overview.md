@@ -35,6 +35,8 @@ By the end of this unit your child knows 12 letters: **m s a t | p i n c | o d g
 
 Each learning day has one literacy lesson (10 to 15 minutes) and one math lesson (10 to 12 minutes), with a movement break between. Every lesson runs 3 days: **D1** = the lesson script, **D2** = "Day 2: practice in a new format" in the lesson file, **D3** = a hands-on activity from the unit's Activities. Days of the same lesson are spread out on purpose; spacing helps learning stick [Vlach & Sandhofer 2012]. Use any 4 days of the week; the calendar is a guide, and your child's pace decides.
 
+**Using Today in the app?** It spreads these same days over the week for you, one or two parts a day, so you can skip this table.
+
 | Week | Day | Literacy | Math |
 |---|---|---|---|
 | 9 | 1 | l01 First Sounds, D1 | l05 Five Frames, D1 |

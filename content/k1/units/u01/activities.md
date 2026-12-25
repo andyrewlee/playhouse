@@ -178,9 +178,9 @@ How to read each activity: "Lessons" are the lesson ids it supports. "Manipulati
 
 **Why:** Listening for same and different is the first step in hearing the sounds inside words.
 
-**Materials:** 6 small containers with lids that look alike (yogurt cups, spice jars, film pots), strong tape, fillings: rice, dried beans, a few coins, nothing; a marker.
+**Materials:** 6 plastic containers with lids that look alike (yogurt tubs, small food boxes), all too big for your child's mouth, strong tape, fillings: rice, dried beans, 2 metal spoons, nothing; a marker.
 
-**Setup:** You fill pairs of containers with the same filling (2 rice, 2 beans, 2 empty or coins) and tape every lid shut. Put a matching mark on the bottom of each pair (two stars, two hearts, two dots). Your child can watch the taping but not the filling. Line the shakers up on the table.
+**Setup:** You fill pairs of containers with the same filling (2 rice, 2 beans, 2 empty or with a spoon in each) and tape every lid shut. Put a matching mark on the bottom of each pair (two stars, two hearts, two dots). Your child can watch the taping but not the filling. Line the shakers up on the table.
 
 **How to play:**
 1. Take turns. On your turn, pick any two shakers and shake them, one, then the other.
@@ -194,11 +194,11 @@ How to read each activity: "Lessons" are the lesson ids it supports. "Manipulati
 - **Say: "Shh shh and rattle rattle. Those sound different."**
 - **Say: "You found the twins by listening!"**
 
-**Make it easier:** Use only 2 pairs that sound very different (rice and coins), and shake each pair yourself first while your child watches.
+**Make it easier:** Use only 2 pairs that sound very different (rice and a spoon), and shake each pair yourself first while your child watches.
 
 **Make it harder:** Use 3 pairs and mix the line up between turns.
 
-**Safety:** Rice, beans and coins are choking hazards. You fill the shakers, tape the lids tightly, and stay with your child while they play. Put them away high when you're done.
+**Safety:** Rice and beans are choking hazards. You fill the shakers, tape the lids tightly all the way round, and stay with your child while they play. Put them away high when you're done.
 
 ---
 

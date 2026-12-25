@@ -141,16 +141,16 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Why:** Position words are spatial language, which goes along with early math. Hearing the word as a clue, then finding the toy, makes your child use the word to think, not just to name.
 
-**Materials:** a small toy (gnome, bear, figure), 3 hiding places close together (a flower pot, a bush, a chair), 6 pebbles or blocks as finding tokens.
+**Materials:** a small toy (gnome, bear, figure), 3 hiding places close together (a flower pot, a bush, a chair), 6 blocks or big pinecones as finding tokens.
 
-**Setup:** Put the pebbles in a pile. Stand side by side so "in front" means the same for both of you.
+**Setup:** Put the tokens in a pile. Stand side by side so "in front" means the same for both of you.
 
 **How to play:**
 1. The hider hides the gnome next to, behind or in front of one of the 3 places while the seeker covers their own eyes.
 2. The hider gives one clue in words only: "The gnome is behind something!"
-3. The seeker gets a slow count of 10 to find it. Found? Say where it was ("Behind the bush!") and take a pebble.
+3. The seeker gets a slow count of 10 to find it. Found? Say where it was ("Behind the bush!") and take a token.
 4. Swap jobs. When you seek, go to the wrong side once: "In front of the pot? No gnome!" Your child tells you where to look.
-5. The first player with 3 pebbles is the Gnome Keeper and puts the gnome to bed in the pot.
+5. The first player with 3 tokens is the Gnome Keeper and puts the gnome to bed in the pot.
 
 **What to say:**
 - **Say: "Clue: the gnome is in front of something. Go!"**
@@ -285,9 +285,9 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Why:** Counting a line of objects while touching each one builds one-to-one counting. At Pre-K 3 your child says the number words to 10 and touch-counts about 5 on their own; counting 7 to 10 things is something you do together, as exposure.
 
-**Materials:** a cardboard egg carton or a row of 10 paper cups, soil, 10 big seeds (beans or sunflower seeds). Indoors without soil: 10 big pasta pieces or blocks.
+**Materials:** a cardboard egg carton or a row of 10 paper cups, soil, 10 big seeds (beans or sunflower seeds). If your child still puts things in their mouth, or you have no soil: 10 blocks or paper seeds bigger than their mouth.
 
-**Setup:** Cut the egg carton into its two rows of 6, set them end to end and use 10 of the cups. Or line up 10 paper cups. You hold the seed packet.
+**Setup:** Cut the egg carton into its two rows of 6, set them end to end and use 10 of the cups. Or line up 10 paper cups. You keep the seeds in your own hand.
 
 **How to play:**
 1. Fill each cup with soil together.
@@ -319,25 +319,25 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 - **Where:** outdoors (or a hallway on a rainy day); gross motor, energetic
 - **Manipulative:** none
 
-**Why:** Hopping one stone per number makes one-to-one counting a whole-body game and adds energetic play to your child's day. A coin flip adds a little surprise, so they count again and again without it feeling like practice.
+**Why:** Hopping one stone per number makes one-to-one counting a whole-body game and adds energetic play to your child's day. Tossing a lid adds a little surprise, so they count again and again without it feeling like practice.
 
-**Materials:** 10 paper plates or chalk circles in a row (stepping stones), a flower picture or toy at the end, a coin.
+**Materials:** 10 paper plates or chalk circles in a row (stepping stones), a flower picture or toy at the end, a jar lid with a sticker on top.
 
 **Setup:** Lay the 10 stones in a straight line with the flower at the end. Walk the path together once, saying one number on each stone: "1, 2, 3 ... 10."
 
 **How to play:**
 1. Both players start before stone 1. One player is a frog, one is a bunny.
-2. On your turn, flip the coin. Heads: hop 1 stone. Tails: hop 2 stones. Say the number of each stone as you land on it: "3, 4!"
+2. On your turn, toss the lid. Sticker up: hop 1 stone. Sticker down: hop 2 stones. Say the number of each stone as you land on it: "3, 4!"
 3. Two animals can share a stone. If the hopper says the wrong number, the other player calls "Ribbit, check!" and you count from 1 together to find the right stone.
 4. The first to reach the flower on stone 10 smells it and wins. Then the other player keeps hopping to the flower too.
 5. Play again, choosing new animal hops: tiptoes, giant steps, crab walk.
 
 **What to say:**
-- **Say: "Tails! Two hops. Where are you now?"**
+- **Say: "Sticker down! Two hops. Where are you now?"**
 - **Say: "7, 8. You're on 8, nearly at the flower!"**
 - **Say: "You said a number on every stone, all the way to 10!"**
 
-**Make it easier:** Use 5 stones. Hold hands, hop together and count together, no coin.
+**Make it easier:** Use 5 stones. Hold hands, hop together and count together, no lid.
 
 **Make it harder:** Before your child hops, they guess which stone they'll land on. Stop at 10.
 

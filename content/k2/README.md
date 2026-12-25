@@ -4,7 +4,7 @@
 
 1. Read the first lesson once. It takes about 5 minutes.
 2. Print the cards the unit page lists and cut them out. **No printer?** Each lesson can be done with real things: a toy cat and a hat work as well as two pictures.
-3. Put these in a box: crayons, paper, tape, a stuffed animal, about 20 small things to count (buttons, dried beans, blocks), two bowls, and playdough or a tray with a little salt.
+3. Put these in a box: crayons, paper, tape, a stuffed animal, about 20 things to count (blocks, toy cars, big pasta, or buttons if your child no longer puts things in their mouth), two bowls, and playdough or a tray with a little salt.
 4. Borrow one or two of the unit's books from the library. Any book on the same topic will do.
 
 ## About Pre-K 4
@@ -13,13 +13,13 @@ This is the year before Kindergarten. Your child learns most of the letters and 
 
 ## Your day
 
-About 25 minutes of lessons, plus reading and play:
+About 10 to 30 minutes of lessons, plus reading and a lot of play:
 
 1. **A 2 or 3 minute routine**, such as counting up to today's date.
-2. **One or two short lessons.** Most days have one with letters, sounds or stories and one with numbers or shapes. Today, in the app, shows you which. Take a movement break between them.
+2. **One lesson, or two short ones.** Letters, sounds and stories take turns with numbers and shapes. Today, in the app, shows you which. A new lesson takes about 18 minutes with its screens. The game or activity on its second and third day takes about 10. When there are two, take a movement break between them, or do one after breakfast and one after lunch.
 3. **A story**, 10 to 15 minutes, any time of day. The same book several times in a week is better than a new one each day.
 4. **Drawing or writing**, 5 to 10 minutes, most days.
-5. **Lots of play, and time outside**, with other children when you can.
+5. **Lots of play, and an hour or more of running about**, outside and with other children when you can. This is most of the day.
 
 Stop while it's still fun. A lesson you stop halfway is not a failed lesson; pick it up tomorrow.
 
@@ -43,7 +43,7 @@ Hungry, tired or poorly children don't learn letters, so read them a story and s
 
 ## Food and small things
 
-Keep small things away from children under 3. For snacks, cut grapes the long way into quarters, and leave out whole nuts and popcorn until age 5, because they can choke a young child.
+Many games count small things, such as beans, buttons and pennies. If your child still puts things in their mouth, use blocks, toy cars or socks instead: the counting is the same. Stay beside them, and put small things away after, out of reach of children under 3. Dried beans, salt trays and playdough are for hands, not for tasting. Raw kidney beans can make a child sick. For snacks, cut grapes the long way into quarters, and leave out whole nuts and popcorn until age 5, because they can choke a young child.
 
 ## If something worries you
 

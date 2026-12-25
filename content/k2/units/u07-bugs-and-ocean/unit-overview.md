@@ -38,6 +38,8 @@ Weeks 25 to 28. Your child has now played with sounds for six units, met 24 lett
 
 Each lesson runs 3 days: Day 1 teach (the lesson script), Day 2 practice in a new format (in the lesson file), Day 3 a hands-on activity from the unit's Activities. Literacy (10 to 12 minutes), a movement break, then math (10 to 12 minutes).
 
+**Using Today in the app?** It spreads these same days over the week for you, one or two parts a day, so you can skip this table.
+
 | Week | Day | Literacy | Math |
 |---|---|---|---|
 | 25 | 1 | l01 Blend 3 Sounds: Day 1 | l05 Writing Numbers 0 to 5: Day 1 |

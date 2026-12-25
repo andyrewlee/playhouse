@@ -36,7 +36,9 @@
 
 ## Weekly plan
 
-Four learning days a week, about 25 minutes each: one literacy lesson and one math lesson, with a movement break between. Each lesson runs 3 days on purpose: Day 1 teaches, Day 2 practices in a new format (in the lesson file), Day 3 is a hands-on game from the unit's Activities. Coming back to a skill on different days, in different ways, is what makes it stick [Vlach & Sandhofer 2012].
+Four learning days a week, about 25 minutes each, and about 5 more for the screens of each new lesson: one literacy lesson and one math lesson, with a movement break between. Each lesson runs 3 days on purpose: Day 1 teaches, Day 2 practices in a new format (in the lesson file), Day 3 is a hands-on game from the unit's Activities. Coming back to a skill on different days, in different ways, is what makes it stick [Vlach & Sandhofer 2012].
+
+**Using Today in the app?** It spreads these same days over the week for you, one or two parts a day, so you can skip this table.
 
 | Week | Day | Literacy (10 to 12 min) | Math (10 to 12 min) | Also today |
 |---|---|---|---|---|
