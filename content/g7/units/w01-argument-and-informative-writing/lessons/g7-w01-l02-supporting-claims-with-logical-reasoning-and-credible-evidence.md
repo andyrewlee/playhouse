@@ -13,7 +13,7 @@ In grade 6 your child learned to judge whether a source is credible. Grade 7 ask
 About 20 minutes, mostly reading a source.
 
 - A box or bottle from the kitchen or bathroom with a bragging claim ("Dentist recommended," "Clinically proven").
-- Marcus's essay (below) in large type, and highlighters in three colors. It's on the practice page, paragraphs numbered.
+- Marcus's essay (below) in large type, and highlighters in three colors. It is about hearts that stop. If your family has just been through that, say so before you read, or wait a few weeks. It's on the practice page, paragraphs numbered.
 - An index card with the five source questions: Who wrote it? How do they know? Why did they publish it? When was it published? Can I find it in a second credible source?
 - Four reasoning cards: "My neighbor's kid learned to swim in one week, so every kid can learn to swim in one week." "Our class started eating breakfast at school, and then it snowed more that winter. Breakfast must make it snow." "Everybody at the skate park says helmets are uncool, so helmets aren't needed." "Either we cancel the field trip or someone will get lost."
 - One or two credible sources on your child's lesson 1 topic (a library book, a news article, a government, university or museum page). Read them first and pick one fact to look up in a second source together.
@@ -97,7 +97,7 @@ A cardiac arrest can happen to anyone, and it most often happens at home. Hands-
 
 ## Day 2: Practice
 
-Your child writes on the printed page, with the source questions card nearby. Item 9 needs the body paragraph from Day 1.
+Your child writes on the printed page, with the source questions card nearby. Item 9 needs the body paragraph from Day 1. If time or patience is short, they write 6, 7 and 9 and say the rest.
 
 1. Name the five source questions.
 2. What is the difference between a credible source and an accurate fact?

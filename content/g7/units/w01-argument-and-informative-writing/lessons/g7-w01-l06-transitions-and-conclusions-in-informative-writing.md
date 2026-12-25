@@ -104,7 +104,7 @@ From a bin to a sorting line, a furnace, a rolling mill and a can factory, a use
 
 ## Day 2: Practice
 
-Your child writes on the printed page, with the four transition piles nearby. Item 9 needs the Day 1 draft.
+Your child writes on the printed page, with the four transition piles nearby. Item 9 needs the Day 1 draft. If time or patience is short, they write 5, 6 and 9 and say the rest.
 
 1. Name the four kinds of transitions in informative writing and give one example of each.
 2. Fill the blank: "Frogs have smooth, wet skin. ___, toads have dry, bumpy skin." (Choose: Similarly, In contrast, Next.)

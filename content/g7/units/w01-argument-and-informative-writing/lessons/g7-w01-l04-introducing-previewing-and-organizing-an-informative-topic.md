@@ -16,7 +16,7 @@ About 20 minutes, most of it finding a source.
 - Samir's report, Hurricanes: Giant Engines of Wind and Water (below), in large type. It's on the practice page, paragraphs numbered.
 - Four strategy cards, one per index card: "Definition: What is it? What are its parts?" "Classification: What kinds are there?" "Comparison and contrast: How are they alike and different?" "Cause and effect: Why does it happen? What happens next?"
 - Six question cards: "What is a tide?" "What kinds of rock are there?" "How is a moth different from a butterfly?" "Why does a balloon filled with helium rise?" "What happens to an ecosystem when wolves return?" "What is a black hole?"
-- A nonfiction book, encyclopedia article or credible web page on a science, history or technology topic your child wants to explain. Skim it yourself first.
+- A nonfiction book, encyclopedia article or credible web page on a science, history or technology topic your child wants to explain. How video games are made or an artist hardly anyone has heard of is as good as volcanoes. Skim it yourself first.
 - A stack of blank index cards, colored pencils, a ruler, lined paper and a pencil.
 
 ## Questions to ask
@@ -119,7 +119,7 @@ A hurricane is a giant engine: warm ocean water is its fuel, rising air is its m
 
 ## Day 2: Practice
 
-Your child writes on the printed page; the strategy cards can stay out. Item 9 needs the Day 1 plan.
+Your child writes on the printed page; the strategy cards can stay out. Item 9 needs the Day 1 plan. If time or patience is short, they write 5, 6 and 9 and say the rest.
 
 1. Name the four organizing strategies and the question each one answers.
 2. Which strategy fits a section called "Three Kinds of Rock"?

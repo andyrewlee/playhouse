@@ -59,7 +59,7 @@ Grade 7, Brookside Middle School
 
 ### Step 1. Hook: the voicemail (3 min)
 
-**Do:** Pick up your phone and pretend to leave a message for your child's principal, confidently and loudly: "Yo, Principal Lin! So the pickup line is literally a disaster, like a million cars, and whoever planned it obviously never drove a car. Fix it ASAP, OK? Later!"
+**Do:** Pick up your phone and pretend to leave a message for a school principal, confidently and loudly: "Yo, Principal Lin! So the pickup line is literally a disaster, like a million cars, and whoever planned it obviously never drove a car. Fix it ASAP, OK? Later!"
 
 **Say:** "How did I do? Will the principal fix the pickup line?"
 
@@ -107,7 +107,7 @@ Grade 7, Brookside Middle School
 
 ## Day 2: Practice
 
-Your child writes on the printed page, with the checklist card beside it. Item 9 needs both of their pieces and a family member to listen.
+Your child writes on the printed page, with the checklist card beside it. Item 9 needs both of their pieces and a family member to listen. If time or patience is short, they write 2, 5 and 9 and say the rest.
 
 1. Name five things on the formal style checklist.
 2. Rewrite formally: "The new skate park would be, like, totally awesome."

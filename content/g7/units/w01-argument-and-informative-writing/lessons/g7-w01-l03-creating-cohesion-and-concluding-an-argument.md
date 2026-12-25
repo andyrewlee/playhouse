@@ -88,7 +88,7 @@ Shielding our lights and turning off signs after closing would protect migrating
 
 ## Day 2: Practice
 
-Your child writes on the printed page; the four transition piles may stay on the table. Item 9 needs the Day 1 draft.
+Your child writes on the printed page; the four transition piles may stay on the table. Item 9 needs the Day 1 draft. If time or patience is short, they write 4, 6 and 9 and say the rest.
 
 1. Name the job of each linking word or phrase: consequently, for instance, admittedly, in addition.
 2. Kofi writes to the parks department: "Our pool closes at 6 p.m. ___, families who work until 5:30 can barely swim at all." Fill the blank. (Choose: For instance, Consequently, Admittedly.)

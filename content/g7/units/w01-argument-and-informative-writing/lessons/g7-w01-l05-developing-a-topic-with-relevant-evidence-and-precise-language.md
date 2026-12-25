@@ -106,7 +106,7 @@ Gutenberg did not invent printing, but by combining metal movable type, oil-base
 
 ## Day 2: Practice
 
-Your child writes on the printed page, with the five labeled cards nearby. Item 9 needs the source and the plan.
+Your child writes on the printed page, with the five labeled cards nearby. Item 9 needs the source and the plan. If time or patience is short, they write 4, 7 and 9 and say the rest.
 
 1. Name five kinds of information that can develop an informative topic.
 2. Name the kind of information: "The Gutenberg Bible had two columns of 42 lines on each page."
