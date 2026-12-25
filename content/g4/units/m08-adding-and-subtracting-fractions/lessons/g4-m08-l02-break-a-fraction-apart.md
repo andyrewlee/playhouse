@@ -34,7 +34,7 @@ About 10 minutes.
 
 **Say:** "One of these doesn't belong. Which one, and why? There's more than one good answer."
 
-**Your child:** Often "D, because it makes 6/8 and the others make 5/8." Others: "C, because it has three parts" or "A, because it has no 1/8 in it." Accept any answer with a reason. If they say "A, because the numbers are different", ask "Different how? What does each sum make?"
+**Your child:** Often "D, because it makes 6/8 and the others make 5/8." Others: "C, because it has three parts" or "B, because it's the only one with 4/8 in it." Accept any answer with a reason. If they say "A, because the numbers are different", ask "Different how? What does each sum make?"
 
 **Say:** "So A, B and C are all 5/8. How many ways do you think 5/8 can be made?"
 

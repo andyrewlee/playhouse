@@ -74,7 +74,7 @@ In conclusion, beavers are amazing builders whose bodies, homes and food are all
 
 ### Step 4. Show or say: one visual, one sound (7 min)
 
-**Do:** Your child asks of each card "Is this easier to show than to say?" They make one visual (a labeled diagram, chart or map) and plan one 30 second recording, such as an interview with a family member who knows the topic. You hold the device. They write "[Show diagram]" and "[Play recording]" on the right cards.
+**Do:** Your child asks of each card "Is this easier to show than to say?" They sketch one visual (a labeled diagram, chart or map) and plan one 30 second recording, such as an interview with a family member who knows the topic. You hold the device. A rough sketch and a plan are enough today: finish the visual and make the recording in writing time, before Day 2. They write "[Show diagram]" and "[Play recording]" on the right cards.
 
 **Say:** "Which main idea needs a picture to make sense? Would we understand less without it, or is it decoration?"
 
@@ -86,7 +86,7 @@ In conclusion, beavers are amazing builders whose bodies, homes and food are all
 
 **Say:** "Look up after every card. Breathe between cards. Was that a pace I could follow? Which word could be more formal?"
 
-**Your child:** Usually rushes: a 2 minute report done in 1. Draw a slash at the end of each card as a pause mark and run it again. Swap informal words ("stuff" becomes "materials").
+**Your child:** Usually rushes: a 2 minute report done in 1. Draw a slash at the end of each card as a pause mark and run the first two cards again. Swap informal words ("stuff" becomes "materials").
 
 ### Step 6. Switch: the chat afterward (2 min)
 

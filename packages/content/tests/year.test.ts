@@ -168,14 +168,14 @@ describe("the year-end check", () => {
 		).toBe("Ready for Grade 4? The year-end check: English")
 	})
 
-	test("Grade 6 to 8 unit checks take two days, longer ones as many as they say, and others one", () => {
+	test("Grade 6 to 8 unit checks take two days, unless they say otherwise, and others one", () => {
 		for (const [id, days] of [
 			["g6", 2],
 			["g7", 2],
 			["g8", 2],
 		] as const) {
 			const steps = tracksOf(level(id)).flatMap((t) => t.steps)
-			const unit = level(id).units[0]!.id
+			const unit = `${id}-s01`
 			const checks = steps.filter((s) => s.unitId === unit && !s.lessonId && !s.ready)
 			expect(checks.map((s) => s.key)).toEqual([`${unit}:check`, `${unit}:check-2`].slice(0, days))
 		}

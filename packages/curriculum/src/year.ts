@@ -136,6 +136,7 @@ const LONG_CHECKS: ReadonlySet<LevelId> = new Set<LevelId>(["g6", "g7", "g8"])
 /**
  * The minutes of each sitting of the checks that take longer or shorter than their grade's others, as the
  * unit's own check says ("How to run the check"). Each sitting is a day in the plan.
+ * Grade 6 math stays at one day: its Friday mixed math (`content/mix/g6.json`) follows that pace.
  */
 const CHECK_SITTINGS: Readonly<Record<string, readonly number[]>> = {
 	"g1-l01": [15, 15],
@@ -176,6 +177,19 @@ const CHECK_SITTINGS: Readonly<Record<string, readonly number[]>> = {
 	"g5-w03": [30, 30, 30, 70],
 	"g6-l01": [15, 15, 15],
 	"g6-l02": [15, 15],
+	"g6-m01": [40],
+	"g6-m02": [40],
+	"g6-m03": [45],
+	"g6-m04": [45],
+	"g6-m05": [45],
+	"g6-m06": [45],
+	"g6-m07": [40],
+	"g6-m08": [40],
+	"g6-m09": [45],
+	"g6-m10": [45],
+	"g6-m11": [50],
+	"g6-m12": [45],
+	"g6-m13": [50],
 	"g6-r01": [35, 35],
 	"g6-r02": [30, 30, 45],
 	"g6-w01": [35, 35, 35, 35, 35],
