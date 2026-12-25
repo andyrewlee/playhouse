@@ -53,7 +53,7 @@ About 5 minutes.
 
 ### Step 3. Predict: what will the pile become? (5 min)
 
-**Do:** Before they break it up, they cover their drawing. Then they take it apart into a pile.
+**Do:** Before they break it up, they cover their drawing. Then they take it apart into a pile. If they can't bear to, take a photo first and promise that it can be built again tonight.
 
 **Say:** "Next you'll make something bigger, from the same pile. How many pieces will it have?"
 
