@@ -42,7 +42,7 @@ About 10 minutes, plus one step two days ahead.
 
 **Say:** "Same pad, same kitchen. What's different? Is this orange stuff still steel?"
 
-**Your child:** Often says "It's the same, it just got dirty." Ask, "Could we wash it off and have shiny steel again?" Let them rub it over a plate. It crumbles into orange dust. "Does shiny steel crumble?"
+**Your child:** Often says "It's the same, it just got dirty." Ask, "Could we wash it off and have shiny steel again?" Let them rub it with the back of a spoon over a plate (the wires can prick bare fingers). It crumbles into orange dust. "Does shiny steel crumble?"
 
 ### Step 2. Before: make a list of properties (7 min)
 

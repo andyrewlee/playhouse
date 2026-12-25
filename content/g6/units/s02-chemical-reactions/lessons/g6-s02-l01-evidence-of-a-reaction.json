@@ -186,140 +186,114 @@
       {
         "type": "sort",
         "say": "Is something new made, or is it the same stuff?",
-        "bins": [
-          {
-            "text": "New substance"
-          },
-          {
-            "text": "Same substance"
-          }
-        ],
+        "bins": [{"text": "New substance"}, {"text": "Same substance"}],
         "items": [
-          {
-            "text": "iron rusting",
-            "bin": 0
-          },
-          {
-            "text": "ice melting",
-            "bin": 1
-          },
-          {
-            "text": "toast burning",
-            "bin": 0
-          },
-          {
-            "text": "sugar dissolving in tea",
-            "bin": 1
-          },
-          {
-            "text": "paper being torn",
-            "bin": 1
-          },
-          {
-            "text": "a log burning",
-            "bin": 0
-          }
+          {"text": "a banana going brown", "bin": 0},
+          {"text": "wax melting", "bin": 1},
+          {"text": "steel wool rusting", "bin": 0},
+          {"text": "salt stirred into soup", "bin": 1},
+          {"text": "milk going sour", "bin": 0},
+          {"text": "blue water poured into yellow", "bin": 1}
         ],
         "hints": [
-          "Would it still have the same properties at the end?",
-          "Melting, dissolving and tearing keep the same molecules."
+          "Would it still look, smell and act the same at the end?",
+          "Could each starting thing still be in there, just spread out?"
         ]
       },
       {
         "type": "choose",
-        "say": "You open a soda and it fizzes. Why isn't that proof of a reaction?",
+        "say": "Cup B (baking soda and vinegar) and cup D (salt in soda water) both fizzed. Which facts show that only B made something new? Choose every one.",
         "options": [
-          {
-            "text": "Reactions never fizz"
-          },
-          {
-            "text": "Soda is only sugar"
-          },
-          {
-            "text": "The gas was already in the drink"
-          }
+          {"text": "B got colder with no ice."},
+          {"text": "B had bigger bubbles."},
+          {"text": "More vinegar in B made no more fizz."},
+          {"text": "B was noisier."},
+          {"text": "D's gas was in the drink before the salt went in."}
         ],
-        "answer": 2,
+        "answer": [0, 2, 4],
         "hints": [
-          "Where was the gas a minute ago?",
-          "Opening the bottle lets out gas that was dissolved."
+          "Which facts are about size or noise, and which are real evidence?",
+          "For each cup, ask where the gas was a minute ago."
         ]
       },
       {
         "type": "choose",
-        "say": "Which is the strongest evidence that something new was made?",
+        "say": "A white powder goes into a clear liquid. Which clue is the strongest evidence of a new substance?",
         "options": [
-          {
-            "text": "The cup is fuller"
-          },
-          {
-            "text": "A solid appears with properties that nothing in the cup had before"
-          },
-          {
-            "text": "It looks prettier"
-          }
-        ],
-        "answer": 1,
-        "hints": [
-          "What does it mean to be a new substance?",
-          "A new substance has its own set of properties."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Blue water and yellow water make green water. What happened?",
-        "options": [
-          {
-            "text": "The two colors are only mixed together"
-          },
-          {
-            "text": "A new green substance was made"
-          }
+          {"text": "A yellow solid sinks, and it acts like neither starting thing."},
+          {"text": "The cup looks fuller."},
+          {"text": "The powder disappears, and you can't see any of it."},
+          {"text": "The liquid swirls."},
+          {"text": "There are a few bubbles."}
         ],
         "answer": 0,
         "hints": [
-          "If you could pick out the molecules, would any of them be green?",
-          "The blue bits and the yellow bits are both still there."
+          "Which clues could also happen when sugar goes into water?",
+          "Which one could you collect and test?"
         ]
       },
       {
         "type": "choose",
-        "say": "You add vinegar to baking soda until the fizzing stops. More vinegar does nothing. What does that tell you?",
+        "say": "Iron is gray, bends and is pulled by a magnet. A mystery solid is orange, crumbles and is hardly pulled. Neither dissolves in water. Which fact does NOT help you decide if it's a new substance?",
         "options": [
-          {
-            "text": "The vinegar has gone bad"
-          },
-          {
-            "text": "The baking soda has been used up"
-          },
-          {
-            "text": "The baking soda is resting"
-          }
+          {"text": "the change in color"},
+          {"text": "how it crumbles or bends"},
+          {"text": "how a magnet acts on it"},
+          {"text": "that neither dissolves in water"},
+          {"text": "All of them help."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Which property is different, and which is the same for both?",
+          "If a fact is true of both, can it tell them apart?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ravi says, \"The sugar disappeared in the water, so it was a reaction.\" What is the best reply?",
+        "options": [
+          {"text": "You're right. It's gone."},
+          {"text": "The water is still sweet, so the sugar is still there."},
+          {"text": "It didn't fizz, so it can't be a reaction."},
+          {"text": "Sugar is white, so it can't react."},
+          {"text": "It would be a reaction if the water were hot."}
         ],
         "answer": 1,
         "hints": [
-          "What does baking soda always do in vinegar?",
-          "If it were still there, it would still fizz."
+          "What property does sugar have that you could test for?",
+          "Can there be a reaction with no fizz? Then which reply gives real evidence?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each layer to what it does.",
+        "items": [
+          {"text": "rust on iron"},
+          {"text": "green patina on copper"},
+          {"text": "paint on a fence"}
+        ],
+        "spots": [{"text": "Something people put on, not a reaction with the metal"}, {"text": "It flakes off, so air reaches fresh metal"}, {"text": "It sticks tightly and slows the reaction"}],
+        "answer": [1, 2, 0],
+        "layout": "column",
+        "hints": [
+          "Rub the steel wool in your mind. What comes off?",
+          "Which one is the statue's raincoat?"
         ]
       },
       {
         "type": "choose",
-        "say": "Why does the green layer on old copper protect the metal?",
+        "say": "The Statue of Liberty was the color of a penny in 1886. Is the green skin still copper metal?",
         "options": [
-          {
-            "text": "It sticks tightly and keeps out air and water"
-          },
-          {
-            "text": "It is painted on"
-          },
-          {
-            "text": "It is magnetic"
-          }
+          {"text": "Yes, it is copper that got dirty."},
+          {"text": "Yes, because it has copper atoms in it, and that is what copper is."},
+          {"text": "No, all of the copper atoms have gone."},
+          {"text": "No, it is green paint."},
+          {"text": "No. Its copper atoms are joined to others, and it has new properties."}
         ],
-        "answer": 0,
+        "answer": 4,
         "hints": [
-          "Rust flakes off iron. What is different about the green layer?",
-          "What do air and water need to reach before they can react?"
+          "Does the green layer bend and conduct electricity as a metal does?",
+          "What would a chemist find in a scraping of it?"
         ]
       },
       {

@@ -180,124 +180,113 @@
       },
       {
         "type": "choose",
-        "say": "Version 2 has more yeast and a towel. It works better than version 1. Which change helped?",
+        "say": "Version 2 has more yeast AND a towel. It does better than version 1. What do you know?",
         "options": [
-          {
-            "text": "The yeast"
-          },
-          {
-            "text": "The towel"
-          },
-          {
-            "text": "You can't tell"
-          }
-        ],
-        "answer": 2,
-        "hints": [
-          "How many things changed at once?",
-          "With two changes, either one could be the reason."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Lunch bag 1 stays cold for 2 hours. With thicker walls: 4 hours. With a tighter lid: 3 hours. What should bag 4 have?",
-        "options": [
-          {
-            "text": "Thin walls and the old lid"
-          },
-          {
-            "text": "Thick walls and a tight lid"
-          },
-          {
-            "text": "Only a new color"
-          }
-        ],
-        "answer": 1,
-        "hints": [
-          "Which changes made it stay cold longer?",
-          "Take the best part from each test."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "You combined the two best parts. What now?",
-        "options": [
-          {
-            "text": "Test the new version"
-          },
-          {
-            "text": "Stop, it must be the best"
-          },
-          {
-            "text": "Throw away the data"
-          }
+          {"text": "At least one change helped, but not which."},
+          {"text": "The yeast helped, because more is better."},
+          {"text": "The towel helped, because it traps heat."},
+          {"text": "Both helped."},
+          {"text": "Neither matters."}
         ],
         "answer": 0,
         "hints": [
-          "Do good parts always work well together?",
-          "You don't know until you've measured it."
+          "How many things changed at once?",
+          "Could one have helped while the other did nothing, or even hurt?"
         ]
       },
       {
         "type": "choose",
-        "say": "The same cooler falls 6 degrees, then 7 degrees. Another falls 7 degrees. Is the other one better?",
+        "say": "Warmer A: 12 °C, lasts 5 minutes. B is A with a towel: 12 °C, 15 minutes. C is A with twice the yeast: 18 °C, 6 minutes. What did the towel do?",
         "options": [
-          {
-            "text": "Yes, 7 is more than 6"
-          },
-          {
-            "text": "No, 6 is better"
-          },
-          {
-            "text": "You can't be sure; the difference is no bigger than the wobble"
-          }
+          {"text": "It made the warmer hotter."},
+          {"text": "It did both."},
+          {"text": "It did nothing."},
+          {"text": "It slowed the yeast down."},
+          {"text": "It made the heat last longer."}
+        ],
+        "answer": 4,
+        "hints": [
+          "Which two warmers differ only by the towel?",
+          "Compare the temperatures. Now compare the times."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You build D with a towel and twice the yeast. It warms by only 13 °C. What should you do next?",
+        "options": [
+          {"text": "Say it warmed by 18 °C, because that is what you predicted."},
+          {"text": "Throw D away and send out A."},
+          {"text": "Pick one possible reason, such as old yeast, and test just that."},
+          {"text": "Change the yeast, the mug and the towel all at once."},
+          {"text": "Stop testing, because parts never add up."}
         ],
         "answer": 2,
         "hints": [
-          "How much did the first cooler change all by itself?",
-          "Run each one a few more times before you decide."
+          "The number is a surprise. What do you want to find out?",
+          "If you change several things now, what will you know afterward?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Nadia's cooler falls by 6 °C, then by 7 °C on a second run. Her friend's falls by 7 °C. Is her friend's better?",
+        "options": [
+          {"text": "Yes, because 7 is more than 6"},
+          {"text": "You can't tell yet. Run both several more times."},
+          {"text": "No, because Nadia tested twice"},
+          {"text": "Yes, by exactly 1 °C"},
+          {"text": "No, because Nadia's first run was a mistake"}
+        ],
+        "answer": 1,
+        "hints": [
+          "How much did Nadia's cooler change all by itself?",
+          "Is the gap between the two coolers bigger than that wobble?"
         ]
       },
       {
         "type": "order",
         "say": "Put the steps in order.",
         "items": [
-          {
-            "text": "say what success means"
-          },
-          {
-            "text": "build and test a first version"
-          },
-          {
-            "text": "test versions with one change each"
-          },
-          {
-            "text": "combine the best parts and test again"
-          }
+          {"text": "Say what success means, in numbers."},
+          {"text": "Build and test a first version."},
+          {"text": "Test versions with one change each."},
+          {"text": "Combine the best parts."},
+          {"text": "Test the combination."}
         ],
         "hints": [
-          "What do you need before you can judge a test?",
-          "You can't combine parts until you know what each one does."
+          "What do you need before you can judge any test?",
+          "Can you combine the best parts before you know what each one does?"
         ]
       },
       {
         "type": "choose",
-        "say": "Why did the Wright brothers test small metal wings in a box?",
+        "say": "Wing A is short with a slight curve: lift 4, drag 3. Wing C is short with a deep curve: lift 6, drag 5. What did the deep curve do?",
         "options": [
-          {
-            "text": "Small wings can carry people"
-          },
-          {
-            "text": "They could test many shapes quickly and change one thing at a time"
-          },
-          {
-            "text": "They were afraid of flying"
-          }
+          {"text": "It added lift and cost nothing."},
+          {"text": "It lowered both."},
+          {"text": "You can't tell, because two things changed."},
+          {"text": "It added lift, but it added drag too."},
+          {"text": "It added drag only."}
         ],
-        "answer": 1,
+        "answer": 3,
         "hints": [
-          "How long does it take to build a whole glider?",
-          "A cheap, quick test lets you learn more."
+          "What is the one difference between A and C?",
+          "More lift is good. Is more drag good?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "A lunch bag brief says: keeps food under 10 °C for 4 hours, costs under $15, weighs under 1 pound. Does each bag pass?",
+        "bins": [{"text": "Meets the brief"}, {"text": "Fails the brief"}],
+        "items": [
+          {"text": "8 °C, $12, half a pound", "bin": 0},
+          {"text": "3 °C, $40, 6 pounds", "bin": 1},
+          {"text": "9 °C, $14, 1/4 pound", "bin": 0},
+          {"text": "12 °C, $5, half a pound", "bin": 1},
+          {"text": "6 °C, $13, 2 pounds", "bin": 1}
+        ],
+        "hints": [
+          "Check each bag against all three rules, one at a time.",
+          "Does it matter that one bag is the coldest of all?"
         ]
       },
       {

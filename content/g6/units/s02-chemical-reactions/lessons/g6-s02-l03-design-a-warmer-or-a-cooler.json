@@ -149,133 +149,115 @@
       },
       {
         "type": "choose",
-        "say": "A mixture drops from 21 to 14 degrees with no ice in it. What kind of process is it?",
+        "say": "Vinegar at 21 °C drops to 15 °C when baking soda goes in. What happened?",
         "options": [
-          {
-            "text": "exothermic"
-          },
-          {
-            "text": "endothermic"
-          }
+          {"text": "It gave off cold, so it's endothermic."},
+          {"text": "It took in heat, so it's endothermic."},
+          {"text": "It took in heat, so it's exothermic."},
+          {"text": "It gave off heat, so it's exothermic."},
+          {"text": "Nothing, because 6 degrees is too small."}
         ],
         "answer": 1,
         "hints": [
-          "Is it giving off heat or taking it in?",
-          "It got colder because it took heat from the liquid around it."
+          "Is there really such a thing as cold that moves?",
+          "Endo means in and exo means out. What moved, and which way?"
         ]
       },
       {
         "type": "choose",
-        "say": "You hold a chemical ice pack. Which way does the heat move?",
+        "say": "You squeeze an instant ice pack and hold it. Why does your hand feel cold?",
         "options": [
-          {
-            "text": "From your hand into the pack"
-          },
-          {
-            "text": "From the pack into your hand"
-          },
-          {
-            "text": "It doesn't move"
-          }
+          {"text": "Cold flows into your hand."},
+          {"text": "Heat flows from the pack into your hand."},
+          {"text": "The pack is full of ice."},
+          {"text": "Your hand makes less heat."},
+          {"text": "Heat flows from your hand into the pack."}
+        ],
+        "answer": 4,
+        "hints": [
+          "Which is warmer, your hand or the pack?",
+          "Heat always goes one way. Which way is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Three mixtures start at 20 °C. After 5 minutes, X is at 34, Y is at 12 and Z is at 22. Which would you choose to cool a sting?",
+        "options": [
+          {"text": "Y, because it took in heat"},
+          {"text": "X, because it changed the most"},
+          {"text": "Z, because it is safest"},
+          {"text": "X, because it is the strongest"},
+          {"text": "None, because you need ice"}
         ],
         "answer": 0,
         "hints": [
-          "Heat always goes from warmer to cooler. Which is warmer?",
-          "Your hand feels cold because it is losing heat."
+          "What should happen to the heat in the skin around the sting?",
+          "Which ones went up, and which one went down?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which goal could you test?",
+        "say": "Which goals could two people test and agree on? Choose every one.",
         "options": [
-          {
-            "text": "It must be really warm"
-          },
-          {
-            "text": "It must be a good warmer"
-          },
-          {
-            "text": "It must warm the water by 5 degrees in 5 minutes"
-          }
+          {"text": "It must be really warm."},
+          {"text": "It must warm the water by 5 °C in 5 minutes."},
+          {"text": "It must look cool."},
+          {"text": "It must stay above 30 °C for 20 minutes."},
+          {"text": "It must be a good warmer."}
         ],
-        "answer": 2,
+        "answer": [1, 3],
         "hints": [
-          "Which one could two people check and agree on?",
-          "A number and a time make it something you can measure."
+          "What would you have to measure?",
+          "Which ones might two people argue about for an hour?"
         ]
       },
       {
         "type": "sort",
-        "say": "Criteria or limits?",
-        "bins": [
-          {
-            "text": "What it must do"
-          },
-          {
-            "text": "What holds it back"
-          }
-        ],
+        "say": "Is it something the warmer must do, or a limit?",
+        "bins": [{"text": "What it must do"}, {"text": "Limit"}],
         "items": [
-          {
-            "text": "cool the drink by 5 degrees",
-            "bin": 0
-          },
-          {
-            "text": "cost less than one dollar",
-            "bin": 1
-          },
-          {
-            "text": "stay cold for 20 minutes",
-            "bin": 0
-          },
-          {
-            "text": "use only things from the kitchen",
-            "bin": 1
-          }
+          {"text": "warm the water by 5 °C", "bin": 0},
+          {"text": "cost less than one dollar", "bin": 1},
+          {"text": "stay warm for 20 minutes", "bin": 0},
+          {"text": "use only things from the kitchen", "bin": 1},
+          {"text": "work in under 5 minutes", "bin": 0},
+          {"text": "never be sealed", "bin": 1}
         ],
         "hints": [
-          "Does it say what success looks like?",
-          "Money, materials and time to build are limits."
+          "Does it say what success looks like, or what you aren't allowed to do?",
+          "Think about the user first, and then about money, materials and safety."
         ]
       },
       {
         "type": "choose",
-        "say": "Yeast in hydrogen peroxide warms up. Where does the heat come from?",
+        "say": "The mixture warmed by 12 °C, but the water in the metal cup warmed by only 6 °C. Where did the rest of the heat go?",
         "options": [
-          {
-            "text": "The reaction gives off more energy than it takes in"
-          },
-          {
-            "text": "The air in the kitchen"
-          },
-          {
-            "text": "The yeast is hot to begin with"
-          }
-        ],
-        "answer": 0,
-        "hints": [
-          "Nothing was plugged in. What was changing in the cup?",
-          "Breaking up costs energy and joining gives it back. Which was bigger?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A mixture fizzes hard. Why must it never be sealed in a jar?",
-        "options": [
-          {
-            "text": "It would stop working"
-          },
-          {
-            "text": "The jar would melt"
-          },
-          {
-            "text": "The gas could build up and burst the jar"
-          }
+          {"text": "It was destroyed."},
+          {"text": "It turned into cold."},
+          {"text": "Into the mug, the foam and the air"},
+          {"text": "Back into the yeast that was still dry"},
+          {"text": "Metal stops heat."}
         ],
         "answer": 2,
         "hints": [
-          "What are the bubbles full of?",
-          "If the gas can't get out, it pushes harder and harder."
+          "What else was touching the mixture?",
+          "Feel the outside of the mug. What does that tell you?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why was the magnesium in the soldiers' heater ground to a powder?",
+        "options": [
+          {"text": "Powder is lighter than a lump."},
+          {"text": "Powder has more atoms in it."},
+          {"text": "Powder is easier to swallow."},
+          {"text": "Water can reach more of the metal at once."},
+          {"text": "It makes the reaction use no water."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Where does the water touch a solid lump? Where does it touch a powder?",
+          "Is it the same amount of metal? Then what changed?"
         ]
       },
       {

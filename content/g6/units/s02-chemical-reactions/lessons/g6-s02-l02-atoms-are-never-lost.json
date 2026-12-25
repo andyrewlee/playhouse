@@ -150,136 +150,110 @@
       },
       {
         "type": "choose",
-        "say": "In a sealed jar, 20 grams of one thing reacts with 15 grams of another. What is the mass at the end?",
+        "say": "In a sealed jar, 12 grams of one thing reacts with 30 grams of another and makes a gas. What is the total mass in the jar at the end?",
         "options": [
-          {
-            "text": "5 grams"
-          },
-          {
-            "text": "more than 35 grams"
-          },
-          {
-            "text": "35 grams"
-          }
+          {"text": "18 grams"},
+          {"text": "30 grams"},
+          {"text": "less than 42 grams, because gas is light"},
+          {"text": "42 grams"},
+          {"text": "more than 42 grams"}
         ],
-        "answer": 2,
+        "answer": 3,
         "hints": [
           "Did anything get in or out of the jar?",
-          "The atoms are all still inside. Add the two masses."
+          "Is the gas still in there? Does it count?"
         ]
       },
       {
         "type": "choose",
-        "say": "Baking soda and vinegar react in an open cup, and the mass goes down. Why?",
+        "say": "The same 42 grams react in an open bowl. Now the scale reads 35 grams. What happened to the other 7 grams?",
         "options": [
-          {
-            "text": "Some atoms were destroyed"
-          },
-          {
-            "text": "A gas left the cup"
-          },
-          {
-            "text": "The scale is broken"
-          }
+          {"text": "Seven grams of atoms were destroyed."},
+          {"text": "Seven grams of gas left the bowl."},
+          {"text": "The bowl got lighter."},
+          {"text": "Seven grams turned into heat."},
+          {"text": "The reaction isn't finished."}
         ],
         "answer": 1,
         "hints": [
-          "What did you see and hear?",
-          "The bubbles are full of gas, and gas has mass."
+          "Draw a line around the bowl. What crossed it?",
+          "What did you see and hear while it was reacting?"
         ]
       },
       {
-        "type": "choose",
-        "say": "A nail rusts outside and gets heavier. Where did the extra mass come from?",
-        "options": [
-          {
-            "text": "Oxygen from the air joined the iron"
-          },
-          {
-            "text": "The iron atoms grew"
-          },
-          {
-            "text": "Rust is wetter"
-          }
+        "type": "sort",
+        "say": "Will the mass on the scale go up, go down or stay the same?",
+        "bins": [{"text": "Up"}, {"text": "Down"}, {"text": "Same"}],
+        "items": [
+          {"text": "a candle burning on the scale", "bin": 1},
+          {"text": "steel wool rusting in a sealed jar", "bin": 2},
+          {"text": "a nail rusting in the open air", "bin": 0},
+          {"text": "vinegar and baking soda in an open bowl", "bin": 1},
+          {"text": "ice melting in a closed box", "bin": 2},
+          {"text": "tin turning to powder in open air", "bin": 0}
         ],
-        "answer": 0,
         "hints": [
-          "What does iron react with when it rusts?",
-          "Atoms don't grow. Something must have been added."
+          "Is a gas joining, is a gas leaving, or can nothing get in or out?",
+          "Which ones take oxygen from the room?"
         ]
       },
       {
         "type": "choose",
         "say": "How many molecules of water do you get from 2 H2 and 1 O2?",
-        "options": [
-          {
-            "text": "1"
-          },
-          {
-            "text": "4"
-          },
-          {
-            "text": "2"
-          }
-        ],
+        "options": [{"text": "1"}, {"text": "4"}, {"text": "2"}, {"text": "3"}, {"text": "6"}],
         "answer": 2,
         "hints": [
-          "How many hydrogen atoms do you have in all?",
-          "Each water needs 2 hydrogens and 1 oxygen. You have 4 and 2."
+          "How many hydrogen atoms do you have in all? How many oxygen atoms?",
+          "What does one water molecule use up? How many times can you do that?"
         ]
       },
       {
         "type": "sort",
-        "say": "Is the count of atoms the same on both sides?",
-        "bins": [
-          {
-            "text": "Balanced"
-          },
-          {
-            "text": "Not balanced"
-          }
-        ],
+        "say": "Is the count of every atom the same on both sides?",
+        "bins": [{"text": "Balanced"}, {"text": "Not balanced"}],
         "items": [
-          {
-            "text": "C + O2 → CO2",
-            "bin": 0
-          },
-          {
-            "text": "H2 + O2 → H2O",
-            "bin": 1
-          },
-          {
-            "text": "2 H2 + O2 → 2 H2O",
-            "bin": 0
-          },
-          {
-            "text": "N2 + H2 → NH3",
-            "bin": 1
-          }
+          {"text": "C + O2 → CO2", "bin": 0},
+          {"text": "H2 + O2 → H2O", "bin": 1},
+          {"text": "N2 + 3 H2 → 2 NH3", "bin": 0},
+          {"text": "CO + O2 → CO2", "bin": 1},
+          {"text": "2 H2O2 → 2 H2O + O2", "bin": 0},
+          {"text": "CH4 + O2 → CO2 + 2 H2O", "bin": 1}
         ],
         "hints": [
-          "Count one kind of atom at a time.",
-          "Try the oxygens or the nitrogens first."
+          "Count one kind of atom at a time. Which one looks easiest?",
+          "A big number in front counts the whole molecule. Did you count the oxygens on both sides?"
         ]
       },
       {
         "type": "choose",
-        "say": "A log burns down to a little ash. Where are most of its atoms now?",
+        "say": "H2 + O2 → H2O doesn't balance. Hana fixes it by writing H2 + O2 → H2O2. What went wrong?",
         "options": [
-          {
-            "text": "Nowhere; they burned up"
-          },
-          {
-            "text": "In the air, in gases such as carbon dioxide"
-          },
-          {
-            "text": "Squeezed inside the ash"
-          }
+          {"text": "She changed what is made. H2O2 isn't water."},
+          {"text": "Nothing. It balances now."},
+          {"text": "She forgot to count the hydrogens."},
+          {"text": "She used too many oxygens."},
+          {"text": "She should have taken away the O2."}
         ],
-        "answer": 1,
+        "answer": 0,
         "hints": [
-          "What went up the chimney?",
-          "Smoke and gases carry atoms away."
+          "Read her new formula. What stuff is it?",
+          "Which numbers may you change: how many molecules, or what is in each one?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A log burns to a little ash. If you caught all of the smoke and gas and weighed it with the ash, what would you find?",
+        "options": [
+          {"text": "It would weigh less than the log."},
+          {"text": "It would weigh the same as the log, because nothing was added."},
+          {"text": "It would weigh more than the log, because oxygen joined in."},
+          {"text": "It would weigh nothing."},
+          {"text": "Only the ash would weigh anything."}
+        ],
+        "answer": 2,
+        "hints": [
+          "What does a fire need from the air?",
+          "Is that extra stuff in the smoke? Does it have mass?"
         ]
       },
       {
