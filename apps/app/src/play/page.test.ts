@@ -144,6 +144,7 @@ describe("the moving games", () => {
 			window.requestAnimationFrame = globalThis.requestAnimationFrame = real
 			expect([id, named("Play again") !== undefined]).toEqual([id, true])
 			expect(said.at(-1)).toContain(`You played ${name}`)
+			expect(document.activeElement?.textContent).toBe("Play again")
 		}
 	}, 60_000)
 

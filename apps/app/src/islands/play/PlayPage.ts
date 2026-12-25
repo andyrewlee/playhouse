@@ -22,7 +22,7 @@ import { practiceAttempt, type Attempt } from "../../engine/mastery"
 import type { Visual } from "../../engine/types"
 import { REVIEW_NOTE } from "../../parent/plan"
 import type { Fit } from "../../play/bodies"
-import type { Asking, Missed, PlayEvent } from "../../play/engine"
+import type { Missed, PlayEvent } from "../../play/engine"
 import { questionsFor, wordSize, wordsOf, type Question } from "../../play/questions"
 import { Snap, Stage, type StageReport } from "../../play/stage"
 import { addAttemptsAtom } from "../../state/atoms"
@@ -118,6 +118,8 @@ type PlayMessage = typeof PlayMessage.Type
 type H = Html.H<PlayMessage>
 
 export const GoOnRef = Html.ref("PlayPage.goOn", "button")
+export const AgainRef = Html.ref("PlayPage.again", "button")
+const focusAgain = HtmlCommand.focus(AgainRef, () => Component.noop)
 const focusGoOn = HtmlCommand.focus(GoOnRef, () => Component.noop)
 
 export const PlayEvents = UiSchema.TaggedEnum({ RequestedPage: { path: Schema.String } })
@@ -349,7 +351,15 @@ export const PlayPageNoDeps = Html.component({
 				case "Saw":
 					return $.evolve({ seen: report.anybody })
 				case "Fitted":
-					return $.evolve({ fit: report.fit }).run(say(fitWords(props, model.partner, report.fit)))
+					return $.evolve({ fit: report.fit }).run(
+						say(
+							fitWords(props, model.partner, report.fit) +
+								// told before, and it hasn't helped: the room may be too small
+								(report.fit === model.fit && report.fit !== "good"
+									? " If there's no room for that, press Start now."
+									: ""),
+						),
+					)
 				case "Began":
 					return $.evolve({ began: true })
 				case "AskedPause":
@@ -380,7 +390,9 @@ export const PlayPageNoDeps = Html.component({
 							bursts: [],
 							firsts: event.firsts,
 							total: event.total,
-						}).run(say(all))
+						})
+							.run(say(all))
+							.run(focusAgain)
 						return props.done === null ? over : over.run(MarkDone.set(props.done))
 					}
 					if (event.t === "passed") return $.evolve({ caption: "" })
@@ -618,7 +630,7 @@ const Over = (h: H, props: PlayProps, model: PlayModel) =>
 				.class("parent-note")
 				.children(`For grown-ups: ${model.firsts} of ${model.total} right with no misses.`),
 			sx(h.div, "celebrate-actions", s.actions).children(
-				big(h, "Play again", PlayMessage.ClickedPlayAgain()),
+				big(h, "Play again", PlayMessage.ClickedPlayAgain()).ref(AgainRef),
 				big(h, "All done", PlayMessage.ClickedLeave(), true),
 			),
 		)

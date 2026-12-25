@@ -186,6 +186,20 @@ describe("words to read while moving", () => {
 		}
 	})
 
+	test("are all said before the question is said again", () => {
+		const say = `Which word means this? ${"A long meaning. ".repeat(8)}`
+		const made = new Play({
+			spec: { you: "body", do: "march" },
+			questions: [fromRound({ aim: "pick", say, choices: long, answer: 1 })],
+			seed: 3,
+		})
+		const nudged: number[] = []
+		for (let i = 0; i < 600; i++)
+			for (const event of made.step(0.1)) if (event.t === "nudge") nudged.push(made.time)
+		expect(nudged[0]).toBeGreaterThan(20)
+		expect(nudged[0]).toBeLessThan(35)
+	})
+
 	test("come more slowly than single words", () => {
 		const fell = (choices: { text: string }[]) => {
 			const made = words("slide", "fall", choices)
@@ -232,7 +246,7 @@ describe("marching", () => {
 	test("nothing goes by, and nothing is got, while nobody marches", () => {
 		const made = game("every")
 		const { key } = here(made)
-		expect(go(made, 8, { on: false })).toEqual([
+		expect(go(made, 18, { on: false })).toEqual([
 			{ t: "nudge", say: "March along! Get every even number." },
 		])
 		expect(here(made).key).toBe(key)
