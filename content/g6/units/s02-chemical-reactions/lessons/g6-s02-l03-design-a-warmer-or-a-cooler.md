@@ -22,7 +22,8 @@ About 10 minutes. You'll need these things again next week, so buy enough for bo
 
 - 2 bottles (16 ounces each) of ordinary **3 percent** hydrogen peroxide from the pharmacy. Nothing stronger.
 - 3 packets of dry yeast, baking soda, white vinegar and Epsom salt.
-- A tall mug or jar, a tray or pan to catch the foam, and a kitchen thermometer.
+- A mug or jar that holds at least 12 ounces and is wide enough for the metal cup below, a tray or pan to catch the foam, and a kitchen thermometer.
+- A jug of water. Let it, the vinegar and the peroxide stand in the room for a few hours first, so that everything starts at the same temperature.
 - A small metal measuring cup (a quarter cup) that fits inside the mug.
 - Measuring spoons, a timer, paper and safety glasses.
 - **Adult only:** you pour the peroxide. It can sting eyes and bleach clothes. **Never seal any of these mixtures in a bag, jar or bottle.** They make gas. **Never mix the peroxide with the vinegar.** Together they can make an acid that irritates eyes, skin and lungs, so rinse the mug, cup and spoon well between mixtures.
@@ -39,7 +40,7 @@ About 10 minutes. You'll need these things again next week, so buy enough for bo
 
 ### Step 1. Hook: a cup that heats itself (6 min)
 
-**Do:** Stand the tall mug on the tray. **Adult only:** pour in half a cup of peroxide. Your child feels the outside, takes the temperature and tips in a teaspoon of yeast. Stir once.
+**Do:** Glasses on. Stand the tall mug on the tray. **Adult only:** pour in half a cup of peroxide. Your child feels the outside, takes the temperature and tips in a teaspoon of yeast. Stir once.
 
 **Say:** "Nothing's plugged in and nothing's lit. Keep your hand on the mug and tell me what you notice."
 
@@ -63,11 +64,11 @@ About 10 minutes. You'll need these things again next week, so buy enough for bo
 
 ### Step 4. Build: version 1 (10 min)
 
-**Do:** The device is a cup in a cup. The reaction goes in the tall mug, and the metal measuring cup, holding 2 tablespoons of water, sits in it with its bottom in the mixture. Your child decides the amounts, builds it and measures the *water* at 1, 3 and 5 minutes.
+**Do:** The device is a cup in a cup. The reaction goes in the tall mug, and the metal measuring cup, holding 2 tablespoons of water, sits in it with its bottom in the mixture. Your child decides the amounts, builds it and measures the *water* at the start and at 1, 3 and 5 minutes. Good first amounts: for a warmer, half a cup of peroxide and a teaspoon of yeast; for a cooler, half a cup of vinegar and 2 teaspoons of baking soda, a bit at a time. The water is only for measuring: nobody drinks it, and it all goes down the sink at the end.
 
 **Say:** "The mixture gets warm. But whose temperature did we promise to change?"
 
-**Your child:** Often measures the foam. Point to their own brief. The water changes less than the mixture does. "So where did the rest of the heat go?" (Into the mug, the air and the foam.) That's what next week is about.
+**Your child:** Often measures the foam. Point to their own brief. The water changes less than the mixture does. "So where did the rest of the heat go?" (Into the mug, the air and the foam.) That's what next week is about. If the water hardly changes, the metal cup isn't deep enough in the mixture: hold it lower, and stir the mixture around it. If foam gets into the cup, start again with half the yeast.
 
 ### Step 5. Record: a page for version 1 (4 min)
 

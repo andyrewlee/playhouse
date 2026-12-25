@@ -21,8 +21,8 @@ Chemists write a reaction as a kind of balance sheet. Burning natural gas looks 
 About 10 minutes.
 
 - A wide mixing bowl and a small paper cup, for the weighing.
-- A clean, empty 16-ounce plastic water bottle **with no cap**, a balloon and a funnel, for catching the gas. Stretch the balloon by blowing it up once. If anyone has a latex allergy, use one that isn't latex.
-- White vinegar: 1 cup for the bowl and half a cup for the bottle.
+- A clean, empty 16-ounce plastic water bottle **with no cap**, a balloon and a funnel, for catching the gas. Use an ordinary party balloon, 11 or 12 inches. Stretch it with your hands: blowing it up makes the inside damp, and the powder sticks. If anyone has a latex allergy, use one that isn't latex.
+- Ordinary white vinegar for cooking (5 percent, not the stronger cleaning kind): 1 cup for the bowl and half a cup for the bottle.
 - Baking soda: 2 level teaspoons for the bowl. For the bottle, weigh out 8 grams, which is a little less than 2 level teaspoons.
 - A digital kitchen scale that reads to 1 gram.
 - Safety glasses for everyone, and a towel.
@@ -61,11 +61,11 @@ About 10 minutes.
 
 **Say:** "Read it to me. What was it before?"
 
-**Your child:** Sees it drop by a few grams. "But nothing was poured out. A few grams of *what*?" Wait. If the number hardly moves, stir and wait a minute, because some of the gas stays in the liquid.
+**Your child:** Sees it drop by a few grams, usually 3 to 5. "But nothing was poured out. A few grams of *what*?" Wait. If the number hardly moves, stir and wait a minute, because some of the gas stays in the liquid.
 
 ### Step 4. Catch it: a balloon on the bottle (9 min)
 
-**Do:** Glasses on. With a dry funnel, tip the 8 grams of baking soda into the balloon. Pour half a cup of vinegar into the bottle. Your child stretches the balloon over the neck, with its heavy end hanging down the side so that no powder falls in yet. **Adult only:** hold the balloon tight on the neck, and lift its end so that the powder drops in. Swirl gently and watch.
+**Do:** Glasses on. With a dry funnel, tip the 8 grams of baking soda into the balloon. Pour half a cup of vinegar into the bottle. Your child stretches the balloon over the neck, with its heavy end hanging down the side so that no powder falls in yet. **Adult only:** hold the balloon tight on the neck, and lift its end so that the powder drops in. Swirl gently and watch, with your faces back from the balloon. It fills in under a minute, to about the size of a grapefruit. Afterward, take it off slowly, pointing away from everyone, and pour the bottle down the sink.
 
 **Say:** "What's filling the balloon? Where was it a minute ago?"
 

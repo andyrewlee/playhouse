@@ -20,10 +20,10 @@ So when an ecosystem is damaged, there is a design problem to solve, much like f
 
 About 15 minutes. It's a messy lesson, so go outside or use a bathtub.
 
-- Three empty 2-liter bottles or tall milk cartons, laid on their sides. **Adult only:** cut a long window out of the top side of each, and take off the caps. These are the "trays". The water will run out of the neck into a glass, so set them on a step or a box with the necks sticking out over the edge, and prop up the other end with a book.
-- About 8 cups of garden soil: 2 for each hill, and 2 more for the design. Keep the soil just below the neck.
+- Three empty 2-liter bottles, laid on their sides. **Adult only:** cut a window out of the top side of each, about as long and as wide as your hand, put tape over the sharp edges, and take off the caps. These are the "trays". The water will run out of the neck into a glass, so set them on a step or a box with the necks sticking out over the edge, and prop up the other end with a book.
+- About 12 cups of garden soil: 3 for each hill, and 3 more for the design. Bank it up at the neck end until it reaches the lower edge of the opening. If it is lower than that, the water makes a pond behind the neck and never comes out. Use less soil under the turf, so that its top is at the same height.
 - A piece of turf or moss to cover one tray, and dead leaves or straw for another.
-- Three clear glasses, a 1-cup measure, and a paper cup with 10 small holes in the bottom (**adult only:** make them with a skewer). This is the rain.
+- Three clear glasses that hold 2 cups each, a 1-cup measure, and a paper cup with 10 small holes in the bottom (**adult only:** make them with a skewer). This is the rain.
 - Coins for the budget: 10 for each design.
 - Wash hands after handling soil.
 
@@ -47,7 +47,7 @@ About 15 minutes. It's a messy lesson, so go outside or use a bathtub.
 
 ### Step 2. Test: make it rain (12 min)
 
-**Do:** Hold the holey cup over the top end of each tray and pour in one cup of water, at the same height and speed. Wait two minutes. If hardly any water comes out, the soil was dry and drank it all: pour one more cup on each. Measure how much water ran off, and compare how cloudy it is: slide a page of print behind each glass and see if you can read it.
+**Do:** Hold the holey cup over the top end of each tray and pour in one cup of water, at the same height and speed. Wait two minutes. If hardly any water comes out, the soil was dry and drank it all: pour one more cup on each. If a pond forms behind the neck, press the soil there into a ramp and pour again. Measure how much water ran off, and compare how cloudy it is: slide a page of print behind each glass and see if you can read it.
 
 **Say:** "What did the bare hill lose that it can't get back tomorrow?"
 
