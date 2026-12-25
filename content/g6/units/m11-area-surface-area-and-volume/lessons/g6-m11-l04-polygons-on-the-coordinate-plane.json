@@ -73,74 +73,101 @@
       {"type": "show", "say": "When two corners share an x-coordinate or a y-coordinate, the side between them is straight across or straight up and down. Find its length from the other coordinate.", "show": [{"text": "(−3, 2) to (5, 2): 3 + 5 = 8 units"}]},
       {
         "type": "choose",
-        "say": "How long is the side from (2, 7) to (2, 1)?",
-        "options": [{"text": "8 units"}, {"text": "6 units"}, {"text": "4 units"}],
-        "answer": 1,
-        "hints": [
-          "Both points have x-coordinate 2, so the side goes straight up and down. Which coordinates change?",
-          "Count from y = 1 up to y = 7, or subtract the smaller y from the larger y."
-        ]
-      },
-      {
-        "type": "choose",
         "say": "How long is the side from (−3, 2) to (5, 2)?",
-        "options": [{"text": "8 units"}, {"text": "2 units"}, {"text": "5 units"}],
+        "options": [{"text": "2 units"}, {"text": "3 units"}, {"text": "5 units"}, {"text": "7 units"}, {"text": "8 units"}],
+        "answer": 4,
+        "hints": [
+          "The side crosses the y-axis. How far is it to the axis, and how far after it?",
+          "Walk it on the floor grid. How many steps get you to zero? How many more?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "To find each side's length, would you add the two distances from 0, or subtract them?",
+        "bins": [{"text": "Add"}, {"text": "Subtract"}],
+        "items": [
+          {"text": "(−4, 1) to (3, 1)", "bin": 0},
+          {"text": "(2, −6) to (2, −1)", "bin": 1},
+          {"text": "(5, 4) to (5, −2)", "bin": 0},
+          {"text": "(1, 3) to (8, 3)", "bin": 1},
+          {"text": "(−7, −2) to (−2, −2)", "bin": 1},
+          {"text": "(−3, −5) to (−3, 6)", "bin": 0}
+        ],
+        "hints": [
+          "First find the coordinate that changes. Which numbers are they?",
+          "Are those two numbers on the same side of zero, or on opposite sides?"
+        ]
+      },
+      {
+        "type": "model",
+        "say": "Three corners of a rectangle are (−3, 2), (4, 2) and (4, −3). Plot all four corners.",
+        "model": {"kind": "coordinate-plane", "min": -5, "max": 5, "points": [{"x": -3, "y": 2}, {"x": 4, "y": 2}, {"x": 4, "y": -3}, {"x": -3, "y": -3}]},
+        "hints": [
+          "Plot the three you know. Which corner of the rectangle is empty?",
+          "The missing corner is straight below one corner and straight across from another. Which number does it share with each?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A square has corners at (−2, 3) and (4, 3). The other two corners are below them. Which are they?",
+        "options": [
+          {"text": "(−2, −3) and (4, −3)"},
+          {"text": "(−2, 0) and (4, 0)"},
+          {"text": "(−2, 9) and (4, 9)"},
+          {"text": "(−2, −6) and (4, −6)"},
+          {"text": "(3, −2) and (3, 4)"}
+        ],
         "answer": 0,
         "hints": [
-          "This side crosses the y-axis. How far is −3 from 0? How far is 0 from 5?",
-          "Add the distance on the left of the axis to the distance on the right."
-        ]
-      },
-      {
-        "type": "number-line",
-        "say": "A fence starts at the point (−3, 0) and runs 5 units to the right along the x-axis. At which x-coordinate does it end?",
-        "from": -5,
-        "to": 5,
-        "missing": [2],
-        "options": [-2, 2, 8],
-        "hints": [
-          "Count 3 units to the right from −3. Where are you now?",
-          "You are at 0. How many units of the fence are still left to count?"
+          "How long is the side you have? How long must every other side be?",
+          "Go that many units down from y = 3. Where do you land?"
         ]
       },
       {
         "type": "choose",
-        "say": "A rectangle has corners at (−4, 3), (2, 3), (2, −1) and (−4, −1). What is its area?",
-        "options": [{"text": "20 square units"}, {"text": "12 square units"}, {"text": "24 square units"}],
+        "say": "A triangle has corners at (−2, −1), (4, −1) and (4, 3). What is its area?",
+        "options": [
+          {"text": "6 square units"},
+          {"text": "8 square units"},
+          {"text": "12 square units"},
+          {"text": "24 square units"},
+          {"text": "10 square units"}
+        ],
         "answer": 2,
         "hints": [
-          "How long is the top side, from (−4, 3) to (2, 3)? How tall is the right side, from (2, 3) to (2, −1)?",
-          "Each side crosses an axis, so add the two distances from 0. Then multiply the length by the height."
+          "Two of the sides follow the grid lines. How long is each one?",
+          "Those two sides meet at a square corner. What rectangle is the triangle half of?"
         ]
       },
       {
         "type": "choose",
-        "say": "Three corners of a rectangle are (1, 1), (1, 5) and (7, 5). Where is the fourth corner?",
-        "options": [{"text": "(5, 7)"}, {"text": "(1, 7)"}, {"text": "(7, 1)"}],
-        "answer": 2,
+        "say": "On a park map each unit is 10 meters. The park is 8 units by 6 units. What is its real area?",
+        "options": [
+          {"text": "48 square meters"},
+          {"text": "280 square meters"},
+          {"text": "480 square meters"},
+          {"text": "2,800 square meters"},
+          {"text": "4,800 square meters"}
+        ],
+        "answer": 4,
         "hints": [
-          "Sketch the three points. Which corner of the rectangle has no point yet?",
-          "The missing corner is straight below (7, 5) and straight across from (1, 1). Which coordinate does it share with each?"
+          "Draw one square of the map. How long is each of its sides in real meters?",
+          "How many real square meters are in one map square? How many map squares are there?"
         ]
       },
       {
         "type": "choose",
-        "say": "A right triangle has corners at (0, 0), (6, 0) and (0, 5). What is its area?",
-        "options": [{"text": "15 square units"}, {"text": "30 square units"}, {"text": "11 square units"}],
-        "answer": 0,
-        "hints": [
-          "Find the base along the x-axis and the height along the y-axis from the coordinates.",
-          "The legs meet at a square corner at the origin. Multiply them, then take half."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A rectangular park has corners at (−5, 2), (3, 2), (3, −4) and (−5, −4), and each unit is 10 meters. How far is it around the park?",
-        "options": [{"text": "28 meters"}, {"text": "280 meters"}, {"text": "480 meters"}],
+        "say": "Cal says the side from (2, 7) to (2, −1) is 2 units long, because both points have a 2. What is right?",
+        "options": [
+          {"text": "Cal is right."},
+          {"text": "The 2 only says the side is straight up and down. It is 8 units long."},
+          {"text": "It is 6 units long, because 7 − 1 = 6."},
+          {"text": "It is 9 units long, because 2 + 7 = 9."}
+        ],
         "answer": 1,
         "hints": [
-          "Find the length and width in units first. Then add all four sides to get the perimeter in units.",
-          "Each unit stands for 10 meters. Multiply the perimeter in units by 10."
+          "Which coordinate changes as you go from one end to the other?",
+          "How far is it from 7 down to 0? How far from 0 down to −1?"
         ]
       },
       {

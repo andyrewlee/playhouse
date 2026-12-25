@@ -72,79 +72,102 @@
     "screens": [
       {"type": "show", "say": "Pack a box with small cubes, count them, and you have its volume. Multiplying the edges gives the same answer, even when the edges are fractions.", "show": [{"text": "V = l × w × h = B × h"}]},
       {
-        "type": "equation",
-        "say": "An inch cube packed with half-inch cubes has 2 layers, with 4 small cubes in each layer. How many small cubes fill it?",
-        "a": 2,
-        "b": 4,
-        "op": "×",
-        "options": [6, 8, 16],
-        "answer": 8,
+        "type": "choose",
+        "say": "A cube is 1/2 inch on every edge. What is its volume?",
+        "options": [
+          {"text": "1/2 cubic inch"},
+          {"text": "1/4 cubic inch"},
+          {"text": "1/6 cubic inch"},
+          {"text": "1/8 cubic inch"},
+          {"text": "1 1/2 cubic inches"}
+        ],
+        "answer": 3,
         "hints": [
-          "How many small cubes are in one layer? How many layers are there?",
-          "Multiply the cubes in a layer by the number of layers."
+          "How many of these small cubes fill a cube 1 inch on every edge?",
+          "There are 2 along, 2 across and 2 up. What part of the inch cube is one of them?"
         ]
       },
       {
         "type": "choose",
-        "say": "So what is the volume of one half-inch cube?",
-        "options": [{"text": "1/2 cubic inch"}, {"text": "1/8 cubic inch"}, {"text": "1/4 cubic inch"}],
-        "answer": 1,
+        "say": "A box is 1 1/2 inches by 1 inch by 2 1/2 inches. How many half-inch cubes fill it?",
+        "options": [{"text": "2 cubes"}, {"text": "5 cubes"}, {"text": "10 cubes"}, {"text": "30 cubes"}, {"text": "4 cubes"}],
+        "answer": 3,
         "hints": [
-          "How many half-inch cubes fill one cubic inch?",
-          "One small cube is one of those equal parts of a cubic inch. What fraction is that?"
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "A box packed with half-inch cubes has 5 layers, with 6 small cubes in each layer. How many small cubes fill it?",
-        "a": 5,
-        "b": 6,
-        "op": "×",
-        "options": [11, 30, 36],
-        "answer": 30,
-        "hints": [
-          "Each layer has the same number of cubes. How many layers are there?",
-          "Multiply the cubes in one layer by the number of layers."
+          "How many half-inch cubes line up along 1 1/2 inches? Along 1 inch? Along 2 1/2 inches?",
+          "How many cubes are in one layer? How many layers are there?"
         ]
       },
       {
         "type": "choose",
-        "say": "Those 30 half-inch cubes each have a volume of 1/8 cubic inch. What is the volume of the box?",
-        "options": [{"text": "30 cubic inches"}, {"text": "15 cubic inches"}, {"text": "3 3/4 cubic inches"}],
+        "say": "Maya packs a box with 30 half-inch cubes and says its volume is 30 cubic inches. What should Maya do?",
+        "options": [
+          {"text": "Nothing. 30 is right."},
+          {"text": "Divide by 2, because the cubes are half an inch: 15 cubic inches."},
+          {"text": "Divide by 8, because 8 cubes make one cubic inch: 3 3/4 cubic inches."},
+          {"text": "Multiply by 8, because each cube is an eighth: 240 cubic inches."},
+          {"text": "Divide by 4, because a layer has 4 cubes: 7 1/2 cubic inches."}
+        ],
         "answer": 2,
         "hints": [
-          "How many eighths make one whole cubic inch?",
-          "Write 30/8 as a mixed number. How many groups of 8 fit in 30, and how many eighths are left?"
+          "Is one small cube a whole cubic inch?",
+          "How many small cubes make one cubic inch? How many groups of that many are in 30?"
         ]
       },
       {
         "type": "choose",
         "say": "What is the volume of a box 2 1/2 feet long, 1 1/2 feet wide and 2 feet tall?",
-        "options": [{"text": "7 1/2 cubic feet"}, {"text": "4 cubic feet"}, {"text": "3 3/4 cubic feet"}],
-        "answer": 0,
+        "options": [
+          {"text": "4 cubic feet"},
+          {"text": "5 cubic feet"},
+          {"text": "6 cubic feet"},
+          {"text": "7 1/2 cubic feet"},
+          {"text": "3 3/4 cubic feet"}
+        ],
+        "answer": 3,
         "hints": [
-          "Find the base area first: 2 1/2 × 1 1/2. Write both as fractions.",
-          "The base is 15/4 square feet. How much is 2 layers of that?"
+          "Write the two mixed numbers as halves. What is the area of the bottom?",
+          "How many layers, each 1 foot tall, stack up on that bottom?"
         ]
       },
       {
         "type": "choose",
-        "say": "A fish tank has a base area of 3/4 square foot and a height of 2/3 foot. What is its volume?",
-        "options": [{"text": "5/7 cubic foot"}, {"text": "1 5/12 cubic feet"}, {"text": "1/2 cubic foot"}],
-        "answer": 2,
-        "hints": [
-          "Volume is base area times height. Do you add or multiply the two fractions?",
-          "Multiply the tops and multiply the bottoms, then simplify."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A box holds 10 cubic feet. Its base is 4 feet by 2 1/2 feet. How tall is it?",
-        "options": [{"text": "4 feet"}, {"text": "1 foot"}, {"text": "2 1/2 feet"}],
+        "say": "In V = B × h, what does B stand for in a tank 4 feet long, 2 1/2 feet wide and 3 feet tall?",
+        "options": [
+          {"text": "The length of the bottom edge, 4 feet"},
+          {"text": "The area of the bottom, 10 square feet"},
+          {"text": "The distance around the bottom, 13 feet"},
+          {"text": "The whole volume, 30 cubic feet"}
+        ],
         "answer": 1,
         "hints": [
-          "Find the base area first. What is 4 × 2 1/2?",
-          "Volume is base area times height. What height times the base area makes 10?"
+          "What would you need to cover the whole bottom of the tank?",
+          "B times the height must give cubic feet. So what kind of unit is B in?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A raised bed is 4 feet by 2 1/2 feet. The family pours in 15 cubic feet of soil. How deep is it?",
+        "options": [{"text": "1 foot"}, {"text": "1 1/2 feet"}, {"text": "2 feet"}, {"text": "5 feet"}, {"text": "8 1/2 feet"}],
+        "answer": 1,
+        "hints": [
+          "How many square feet is the bottom of the bed?",
+          "If the soil were 1 foot deep, how many cubic feet would that be? How much more is there?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which boxes hold exactly 6 cubic inches? Choose every one.",
+        "options": [
+          {"text": "1 1/2 by 2 by 2 inches"},
+          {"text": "1/2 by 3 by 4 inches"},
+          {"text": "2 by 2 by 2 inches"},
+          {"text": "2 1/2 by 1 by 3 inches"},
+          {"text": "3/4 by 4 by 2 inches"}
+        ],
+        "answer": [0, 1, 4],
+        "hints": [
+          "Find the easy pair of edges to multiply first in each box.",
+          "What is half of 12? What is 3/4 of 8? What is 1 1/2 fours?"
         ]
       },
       {

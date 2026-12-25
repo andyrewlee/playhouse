@@ -74,74 +74,108 @@
     "screens": [
       {"type": "show", "say": "Two copies of any triangle fit together into a parallelogram with the same base and height. So one triangle is half of it.", "show": [{"text": "Area = 1/2 × base × height"}]},
       {
-        "type": "equation",
-        "say": "A rectangle with an area of 48 square units is cut along a diagonal into 2 equal right triangles. What is the area of each triangle?",
-        "a": 48,
-        "b": 2,
-        "op": "÷",
-        "options": [12, 24, 46],
-        "answer": 24,
-        "hints": [
-          "Do the two triangles together cover the whole rectangle?",
-          "Share the rectangle's area equally between the 2 triangles."
-        ]
-      },
-      {
         "type": "choose",
         "say": "A triangle has a base of 10 centimeters and a height of 7 centimeters. What is its area?",
-        "options": [{"text": "35 square centimeters"}, {"text": "70 square centimeters"}, {"text": "17 square centimeters"}],
-        "answer": 0,
-        "hints": [
-          "What is the area of the parallelogram you get from two copies of this triangle?",
-          "Multiply the base by the height, then take half."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Maya says a right triangle with legs of 9 meters and 4 meters has an area of 36 square meters. Is Maya right?",
-        "options": [{"text": "Yes. 9 × 4 = 36, so the area is 36 square meters."}, {"text": "No. The triangle is half of a 9 by 4 rectangle, so it is 18 square meters."}, {"text": "No. The area is 9 + 4 = 13 square meters."}],
+        "options": [
+          {"text": "17 square centimeters"},
+          {"text": "35 square centimeters"},
+          {"text": "70 square centimeters"},
+          {"text": "140 square centimeters"},
+          {"text": "8.5 square centimeters"}
+        ],
         "answer": 1,
         "hints": [
-          "Draw the 9 by 4 rectangle around the triangle. How much of the rectangle does the triangle cover?",
-          "The diagonal cuts the rectangle into two equal triangles. What is half of 36?"
+          "What shape do two copies of this triangle make? What is its area?",
+          "How much of that shape is one triangle?"
         ]
       },
       {
         "type": "choose",
-        "say": "An obtuse triangle has a base of 6 inches. Its height, measured from the top corner straight down to the base line extended outside the triangle, is 5 inches. What is its area?",
-        "options": [{"text": "30 square inches"}, {"text": "11 square inches"}, {"text": "15 square inches"}],
-        "answer": 2,
+        "say": "A right triangle has sides of 6, 8 and 10 meters. The 10 is the long slanted side. What is its area?",
+        "options": [
+          {"text": "24 square meters"},
+          {"text": "30 square meters"},
+          {"text": "40 square meters"},
+          {"text": "48 square meters"},
+          {"text": "80 square meters"}
+        ],
+        "answer": 0,
         "hints": [
-          "Does the formula still use base times height when the height is outside the triangle?",
-          "Find 6 × 5, then take half of it."
+          "Which two sides meet at the square corner?",
+          "Sketch the rectangle around the triangle. How long and wide is it, and how much of it is the triangle?"
         ]
       },
       {
-        "type": "equation",
-        "say": "A triangle and a copy of it make a parallelogram with an area of 40 square feet. The height is 5 feet. What is the base in feet?",
-        "a": 5,
-        "b": 8,
-        "op": "×",
-        "unknown": "b",
-        "options": [4, 8, 35],
-        "answer": 8,
+        "type": "choose",
+        "say": "An obtuse triangle has a base of 6 inches. Its top corner hangs out past the base, 5 inches above the line the base sits on. What is its area?",
+        "options": [
+          {"text": "It has no height, so it has no area."},
+          {"text": "11 square inches"},
+          {"text": "30 square inches"},
+          {"text": "15 square inches"},
+          {"text": "More than 30 square inches, because it leans"}
+        ],
+        "answer": 3,
         "hints": [
-          "The parallelogram's area is base times height. What times 5 makes 40?",
-          "Count by 5s until you reach 40. How many 5s did you count?"
+          "Can the height be measured outside the triangle, down to the base line?",
+          "Two copies still fit into a leaning parallelogram. What are its base and height?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A triangle has an area of 20 square feet and a height of 5 feet. How long is its base?",
+        "options": [{"text": "2 feet"}, {"text": "4 feet"}, {"text": "8 feet"}, {"text": "10 feet"}, {"text": "15 feet"}],
+        "answer": 2,
+        "hints": [
+          "How big is the parallelogram made of two of these triangles?",
+          "Check your answer: take your base times 5, then half. Do you get back to 20?"
         ]
       },
       {
         "type": "order",
         "say": "Put the triangles in order from the smallest area to the largest.",
         "items": [
-          {"text": "base 4, height 3"},
-          {"text": "base 5, height 4"},
-          {"text": "base 8, height 3"},
-          {"text": "base 6, height 6"}
+          {"text": "base 9, height 2"},
+          {"text": "base 3, height 8"},
+          {"text": "base 5, height 6"},
+          {"text": "base 12, height 3"},
+          {"text": "base 6, height 7"}
         ],
         "hints": [
-          "Find base times height for each triangle first.",
-          "Take half of each product, then compare the areas."
+          "A long base doesn't always mean a big area. What do you need to find for each one?",
+          "Find base times height for each. Does taking half of them all change the order?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which triangles have an area of 18 square units? Choose every one.",
+        "options": [
+          {"text": "base 9, height 4"},
+          {"text": "base 6, height 3"},
+          {"text": "base 12, height 3"},
+          {"text": "base 18, height 1"},
+          {"text": "base 6, height 6"}
+        ],
+        "answer": [0, 2, 4],
+        "hints": [
+          "If the triangle is 18, how big is the parallelogram made of two copies?",
+          "Which pairs of numbers multiply to that bigger area?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A triangle flag has a base of 3/4 foot and a height of 2/3 foot. What is its area?",
+        "options": [
+          {"text": "1/2 square foot"},
+          {"text": "1/4 square foot"},
+          {"text": "5/14 square foot"},
+          {"text": "1 square foot"},
+          {"text": "1 5/12 square feet"}
+        ],
+        "answer": 1,
+        "hints": [
+          "First find the parallelogram. What is 3/4 of 2/3?",
+          "Now what must you do to get from two flags to one flag?"
         ]
       },
       {

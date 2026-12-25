@@ -73,74 +73,110 @@
     "screens": [
       {"type": "show", "say": "To find the area of a new shape, break it into rectangles and triangles and add, or draw a rectangle around it and take away the extra pieces.", "show": [{"text": "Break it apart, or fill it in and subtract"}]},
       {
-        "type": "equation",
-        "say": "An L-shaped garden splits into a rectangle of 50 square meters and a rectangle of 18 square meters. What is the total area in square meters?",
-        "a": 50,
-        "b": 18,
-        "op": "+",
-        "options": [32, 68, 900],
-        "answer": 68,
-        "hints": [
-          "The two rectangles cover the whole garden with no overlap. What do you do with their areas?",
-          "Add the two areas."
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "A rectangular patio of 80 square feet has a corner of 15 square feet cut out for a flower bed. How many square feet of patio are left?",
-        "a": 80,
-        "b": 15,
-        "op": "-",
-        "options": [65, 75, 95],
-        "answer": 65,
-        "hints": [
-          "Is the patio the whole rectangle, or the rectangle without the corner?",
-          "Start with the whole rectangle and take away the corner's area."
-        ]
-      },
-      {
         "type": "choose",
         "say": "A trapezoid has parallel sides of 6 centimeters and 10 centimeters and a height of 4 centimeters. What is its area?",
-        "options": [{"text": "64 square centimeters"}, {"text": "40 square centimeters"}, {"text": "32 square centimeters"}],
-        "answer": 2,
-        "hints": [
-          "Two copies of the trapezoid, one turned upside down, make a parallelogram. How long is its base?",
-          "The parallelogram's base is 6 + 10 and its height is 4. Find its area, then take half."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A sign is a square 6 feet on each side with a triangle on top. The triangle has a base of 6 feet and a height of 4 feet. What is the sign's total area?",
-        "options": [{"text": "60 square feet"}, {"text": "48 square feet"}, {"text": "40 square feet"}],
+        "options": [
+          {"text": "20 square centimeters"},
+          {"text": "32 square centimeters"},
+          {"text": "64 square centimeters"},
+          {"text": "120 square centimeters"},
+          {"text": "240 square centimeters"}
+        ],
         "answer": 1,
         "hints": [
-          "Find the square's area and the triangle's area separately.",
-          "Don't forget the one half for the triangle. Then add the two areas."
-        ]
-      },
-      {
-        "type": "order",
-        "say": "Put the steps in order to find the area of a shape made of a rectangle and a triangle.",
-        "items": [
-          {"text": "Draw a line to split the shape into a rectangle and a triangle"},
-          {"text": "Label the length, width, base and height of the pieces"},
-          {"text": "Find the area of each piece"},
-          {"text": "Add the areas of the pieces"},
-          {"text": "Check that the total is less than a rectangle drawn around the whole shape"}
-        ],
-        "hints": [
-          "What do you need before you can find any area?",
-          "You can only add the areas after you have found them. Checking comes at the end."
+          "Turn a second copy upside down and slide it alongside. What shape do you get, and how long is its base?",
+          "You have the area of two trapezoids. What about one?"
         ]
       },
       {
         "type": "choose",
-        "say": "Sam finds the area of a trapezoid with parallel sides of 4 meters and 8 meters and a height of 5 meters by multiplying 4 × 8 × 5. What should Sam do instead?",
-        "options": [{"text": "Add the parallel sides, multiply by the height and take half: 30 square meters"}, {"text": "Multiply only the parallel sides: 32 square meters"}, {"text": "Add all three numbers: 17 square meters"}],
+        "say": "An L-shaped room is a 12 by 10 foot rectangle with a 5 by 4 foot corner missing. The missing corner is 5 feet along the 12-foot side. How long is the short part of that side that is left?",
+        "options": [{"text": "5 feet"}, {"text": "6 feet"}, {"text": "7 feet"}, {"text": "8 feet"}, {"text": "17 feet"}],
+        "answer": 2,
+        "hints": [
+          "Sketch the L. The whole side would be 12 feet. How much of it is missing?",
+          "Put a finger on the full side and one on the notch. What is the rest?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A 12 by 10 foot room has a 5 by 4 foot corner missing. How many square feet of carpet does it need?",
+        "options": [
+          {"text": "100 square feet"},
+          {"text": "111 square feet"},
+          {"text": "120 square feet"},
+          {"text": "140 square feet"},
+          {"text": "42 square feet"}
+        ],
         "answer": 0,
         "hints": [
-          "Picture two copies of the trapezoid making a parallelogram. Which lengths make up its base?",
-          "The parallelogram's base is 4 + 8. Multiply by the height, then take half for one trapezoid."
+          "Would you add pieces, or start with the whole rectangle and take away the bite?",
+          "How big is the bite? What is left of the whole rectangle?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A sign is a 6 by 6 foot square with a triangle on top, base 6 feet and height 4 feet. The painter charges $2 a square foot and sends a bill for $120. What is right?",
+        "options": [
+          {"text": "The bill is right."},
+          {"text": "It should be $96. The painter forgot to take half for the triangle."},
+          {"text": "It should be $72. The triangle doesn't count."},
+          {"text": "It should be $80. The painter used the wrong square."},
+          {"text": "It should be $48. The area is the bill."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Find the area of each piece. What do they add up to?",
+          "How many square feet did the painter charge for? Which piece did they get wrong?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which way fits each shape best: add pieces, or subtract a bite?",
+        "bins": [{"text": "Add pieces"}, {"text": "Subtract from a rectangle"}],
+        "items": [
+          {"text": "A house shape: a square with a triangle on top", "bin": 0},
+          {"text": "A lawn with a square flower bed in the middle", "bin": 1},
+          {"text": "A kite made of two triangles on one line", "bin": 0},
+          {"text": "A wall with a window in it", "bin": 1},
+          {"text": "An arrow: a long rectangle with a triangle at the end", "bin": 0},
+          {"text": "A big picture frame with an empty middle", "bin": 1}
+        ],
+        "hints": [
+          "Is something stuck on to a simple shape, or is something missing from it?",
+          "Which shapes have a hole? Which ones split into a few simple pieces?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which plans give the area of a trapezoid with a bottom of 8, a top of 4 and a height of 5? Choose every one.",
+        "options": [
+          {"text": "1/2 × (8 + 4) × 5"},
+          {"text": "8 × 4 × 5"},
+          {"text": "Two triangles: 1/2 × 8 × 5 and 1/2 × 4 × 5"},
+          {"text": "8 × 5"},
+          {"text": "1/2 × 8 × 4"}
+        ],
+        "answer": [0, 2],
+        "hints": [
+          "Cut the trapezoid from corner to corner. What two pieces do you get?",
+          "Make two copies into a parallelogram. How long is its base? Which plan uses that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A T shape has a bar 10 units by 2 units, with a stem 2 units wide hanging 6 units down from the middle. What is its area?",
+        "options": [
+          {"text": "20 square units"},
+          {"text": "24 square units"},
+          {"text": "32 square units"},
+          {"text": "80 square units"},
+          {"text": "120 square units"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Color the bar and the stem. How big is each piece?",
+          "Check another way: the T fits in a 10 by 8 rectangle. How much of the rectangle is empty?"
         ]
       },
       {

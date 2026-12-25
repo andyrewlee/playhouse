@@ -97,7 +97,7 @@ Hand over the printed page. Your child sketches each shape, labels every piece a
 
 **Answer key:** 1. 18 square cm (1/2 × 12 × 3). 2. 50 square in (1/2 × 20 × 5). 3. 72 square m (54 + 18). 4. 42 square ft (a 5 by 6 rectangle, 30, plus a triangle with base 4 and height 6, 12). 5. 116 square ft (140 − 24; or a 14 by 6 strip, 84, plus an 8 by 4 strip, 32). 6. 231 square m (240 − 9). 7. 60 square in (20 + 40). 8. 7 square yd (1/2 × 7 × 2). 9. 32 square units (20 + 12; or a 10 by 8 rectangle, 80, minus two 4 by 6 corners, 48). 10. Answers vary; check that the pieces cover the pentagon with no gaps or overlaps and the areas are added correctly.
 
-The app game (about 8 minutes) shows shapes already split for your child. Ask them to say, before tapping, whether they would add pieces or subtract a bite, as they did with the L-shaped room.
+The app game (about 8 minutes) describes each shape in words. Ask your child to sketch it, and to say, before tapping, whether they would add pieces or subtract a bite, as they did with the L-shaped room.
 
 ## If your child needs more support
 

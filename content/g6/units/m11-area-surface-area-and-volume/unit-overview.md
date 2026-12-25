@@ -27,9 +27,12 @@ Everything is household or paper. Keep the paper shapes and the grids in an enve
 - Plain paper, scissors, tape and colored pencils
 - A ruler marked in centimeters, half inches and quarter inches
 - An index card to use as a square corner, plus more index cards and a marker
-- A coin or small counter, and 4 drinking straws
+- A coin, 10 coins or counters for each player, and 4 drinking straws
+- A deck of playing cards and a phone timer
+- Painter's tape, sticky notes and 4 plastic cups for the floor grid
+- Newspaper or used wrapping paper, and string for a pennant banner
 - An empty cereal box and a small box such as a tea box
-- A die or a small box that is a cube
+- Two dice, and a small box that is a cube if you have one
 - About 30 dice, sugar cubes or building blocks of the same size
 - A tape measure
 - Paper and a pencil

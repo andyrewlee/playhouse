@@ -76,73 +76,111 @@
     "screens": [
       {"type": "show", "say": "Unfold a solid along its edges and you get a flat net. The surface area is the total area of all the faces in the net.", "show": [{"text": "Surface area = add the areas of all the faces"}]},
       {
-        "type": "choose",
-        "say": "A net has 2 triangles and 3 rectangles. Which solid does it fold into?",
-        "options": [{"text": "a triangular prism"}, {"text": "a square pyramid"}, {"text": "a rectangular prism"}],
-        "answer": 0,
+        "type": "place",
+        "say": "Match each solid to the faces in its net.",
+        "items": [
+          {"text": "Cube"},
+          {"text": "Cereal box"},
+          {"text": "Triangular prism"},
+          {"text": "Square pyramid"}
+        ],
+        "spots": [{"text": "2 triangles and 3 rectangles"}, {"text": "6 equal squares"}, {"text": "1 square and 4 triangles"}, {"text": "3 pairs of matching rectangles"}],
+        "answer": [1, 3, 0, 2],
+        "layout": "column",
         "hints": [
-          "Which solid has matching triangles at both ends?",
-          "A prism has two matching bases joined by rectangles. What shape are the bases here?"
+          "How many faces does each solid have? Count the ends and the sides.",
+          "Which solid comes to a point? Which has two matching triangle ends?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which list of faces makes the net of a square pyramid?",
-        "options": [{"text": "2 squares and 4 rectangles"}, {"text": "1 square and 4 triangles"}, {"text": "4 squares and 1 triangle"}],
-        "answer": 1,
+        "say": "A box is 5 cm long, 3 cm wide and 2 cm tall. What is its surface area?",
+        "options": [
+          {"text": "10 square cm"},
+          {"text": "30 square cm"},
+          {"text": "31 square cm"},
+          {"text": "62 square cm"},
+          {"text": "60 square cm"}
+        ],
+        "answer": 3,
         "hints": [
-          "A pyramid has one base. What shape is the base of a square pyramid?",
-          "The faces around the sides of a pyramid meet at a point at the top. What shape comes to a point?"
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "A cube's net has 6 squares, each with an area of 16 square inches. What is the cube's surface area in square inches?",
-        "a": 6,
-        "b": 16,
-        "op": "×",
-        "options": [22, 64, 96],
-        "answer": 96,
-        "hints": [
-          "Are all the faces of a cube the same size?",
-          "There are 6 equal faces. Multiply the number of faces by the area of each face."
+          "What are the three different rectangles in its net?",
+          "How many times does each of those rectangles appear?"
         ]
       },
       {
         "type": "choose",
-        "say": "A box is 5 centimeters long, 3 centimeters wide and 2 centimeters tall. What is its surface area?",
-        "options": [{"text": "31 square centimeters"}, {"text": "30 square centimeters"}, {"text": "62 square centimeters"}],
+        "say": "A square pyramid has a base 6 units on each side. Each triangle face has a height of 4 units. What is its surface area?",
+        "options": [
+          {"text": "36 square units"},
+          {"text": "48 square units"},
+          {"text": "84 square units"},
+          {"text": "132 square units"},
+          {"text": "60 square units"}
+        ],
         "answer": 2,
         "hints": [
-          "The net has three pairs of matching rectangles. What are the three different rectangles?",
-          "Find 5 × 3, 5 × 2 and 3 × 2. Each face has a twin, so count each area twice."
+          "How many faces are there? How many are triangles?",
+          "What is the area of one triangle? What would two of them make?"
         ]
       },
       {
         "type": "choose",
-        "say": "A triangular prism has right triangle ends with sides of 3, 4 and 5 inches, and it is 10 inches long. What is its surface area?",
-        "options": [{"text": "126 square inches"}, {"text": "132 square inches"}, {"text": "60 square inches"}],
+        "say": "Kenji's family paints the four walls of a shed 10 feet long, 8 feet wide and 7 feet tall. They don't paint the roof or the floor. How many square feet do they paint?",
+        "options": [{"text": "126"}, {"text": "252"}, {"text": "332"}, {"text": "412"}, {"text": "560"}],
         "answer": 1,
         "hints": [
-          "Each triangle end is half of a 3 by 4 rectangle. How many triangle ends are there?",
-          "The three rectangles are 3 by 10, 4 by 10 and 5 by 10. Add them to both triangles."
+          "Which faces of the box get paint? How big is each one?",
+          "There are two long walls and two short walls. How tall are they all?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Dana finds a triangular prism's surface area. Its ends are right triangles with sides 3, 4 and 5, and it is 10 long. Dana writes 6 + 30 + 40 + 50 = 126. What went wrong?",
+        "options": [
+          {"text": "Dana should have used 12 for the triangle."},
+          {"text": "Dana counted only one of the two triangle ends."},
+          {"text": "Dana should not count the rectangles."},
+          {"text": "Dana should have multiplied 3 × 4 × 5."},
+          {"text": "Nothing went wrong."}
+        ],
+        "answer": 1,
+        "hints": [
+          "How many faces does the prism have? How many did Dana add?",
+          "Sketch the net. Which face is missing from the sum?"
         ]
       },
       {
         "type": "sort",
         "say": "Does each job need the surface area or the volume?",
-        "bins": [{"text": "surface area: covering the outside"}, {"text": "volume: filling the inside"}],
+        "bins": [{"text": "Surface area: covering"}, {"text": "Volume: filling"}],
         "items": [
-          {"text": "wrapping paper for a gift box", "bin": 0},
-          {"text": "paint for the outside walls of a shed", "bin": 0},
-          {"text": "cardboard to make a cereal box", "bin": 0},
-          {"text": "sand to fill a sandbox", "bin": 1},
-          {"text": "water to fill a fish tank", "bin": 1},
+          {"text": "how much cardboard is in a shoe box", "bin": 0},
+          {"text": "how much soil goes in a planter", "bin": 1},
+          {"text": "how much fabric covers a cube-shaped stool", "bin": 0},
+          {"text": "how much water a fish tank holds", "bin": 1},
+          {"text": "how much glass makes a tank with no lid", "bin": 0},
           {"text": "how many sugar cubes pack into a crate", "bin": 1}
         ],
         "hints": [
-          "Is the job about the skin of the shape or the space inside it?",
-          "Wrapping, painting and making a box all cover faces. Filling and packing use the inside."
+          "Is the job about the skin of the shape, or the space inside it?",
+          "Would you count flat squares or little cubes?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A box with no lid is 10 inches long, 6 inches wide and 4 inches tall. How much cardboard does it need?",
+        "options": [
+          {"text": "248 square inches"},
+          {"text": "240 square inches"},
+          {"text": "188 square inches"},
+          {"text": "128 square inches"},
+          {"text": "124 square inches"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which face is missing? How big is it?",
+          "Find all six faces first. Then what do you take away?"
         ]
       },
       {
