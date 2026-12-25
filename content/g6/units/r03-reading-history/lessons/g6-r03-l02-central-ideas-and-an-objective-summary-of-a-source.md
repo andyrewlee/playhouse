@@ -108,7 +108,7 @@ Your loving son
 
 ### Step 5. Start: the History reading log (6 min)
 
-**Do:** On a sheet of paper or in a notebook, your child draws the log: columns for Date, What I read (title and pages), Minutes, Primary or secondary?, Central idea in one sentence, A word I worked out, and How it felt (easy, just right or tough). Fill in today's line from the article together. Then agree on the routine: your child reads history on their own for about 20 minutes, three days a week, and fills in a line each time.
+**Do:** On a sheet of paper or in a notebook, your child draws the log: columns for Date, What I read (title and pages), Minutes, Primary or secondary?, Central idea in one sentence, A word I worked out, and How it felt (easy, just right or tough). (Does your child already keep the reading log from Reading to learn? One log is enough: add the missing columns to it.) Fill in today's line from the article together. Then agree on the routine: your child reads history on their own for about 20 minutes, three days a week, and fills in a line each time.
 
 **Say:** "This log is yours for the whole unit and beyond. When you read on your own, stop and say after each section, just like today. If a page has more than about five words you can't work out, mark it tough and we'll read that part together."
 

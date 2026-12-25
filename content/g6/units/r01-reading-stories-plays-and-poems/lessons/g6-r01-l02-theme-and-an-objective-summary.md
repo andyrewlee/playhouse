@@ -103,7 +103,7 @@ At the unveiling, the arts council photographer asked Hana to stand in front of 
 
 **Say:** "Don't tell me what Hana learned. Tell me what the author wants all of us to understand, even people who never paint."
 
-**Your child:** Often "Hana learned to share." Ask "Is that about Hana, or about everybody? Say it so it's true for me too." A good theme: "Something people make together can mean more than something perfect." "Including others matters more than getting your way" also works if the details back it up.
+**Your child:** Often "Hana learned to share." Ask "Is that about Hana, or about everybody? Say it so it's true for me too." A good theme: "Something people make together can mean more than something perfect." "Including others matters more than getting your way" also works. If your child is on Hana's side ("He ruined her work!"), don't argue. They may think so. Then ask, "And what does the ending say?" A theme is the story's idea, and they can disagree with it.
 
 ### Step 5. Connect: string from detail to theme (10 min)
 

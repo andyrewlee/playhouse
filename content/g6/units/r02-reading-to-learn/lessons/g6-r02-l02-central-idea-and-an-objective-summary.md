@@ -96,7 +96,7 @@ When steady rains finally returned around 1940, the plains turned green again. T
 
 **Say:** "Someone who never read this should understand it from your summary, and nobody should be able to tell what you think."
 
-**Your child:** Often retells everything, birds and all. Ask "Would a reader miss that?" A finished summary covers the drought, the plowed grass, the storms and the new methods, with no red marks.
+**Your child:** Often retells everything, birds and all. Ask "Would a reader miss that?" If they copy the article's sentences instead, turn it face down: "Tell me that part." Then they write what they just said. A finished summary covers the drought, the plowed grass, the storms and the new methods, with no red marks.
 
 ## Day 2: Practice
 

@@ -117,7 +117,7 @@ She was such a little girl that one did not expect to see such a look on her sma
 
 **Say:** "Climb your ladder for me. Why is that card on top? What would knock it down a step?"
 
-**Your child:** "He died. 'First time here alone' goes on top, because before that he's on almost every page." A common wrong ranking puts "Dana kept her binoculars on the reeds" high because it sounds sad. Ask "Could that sentence fit if her father were alive and well?" Strong evidence points to only one answer.
+**Your child:** "He died. 'First time here alone' goes on top, because before that he's on almost every page." A common wrong ranking puts "Dana kept her binoculars on the reeds" high because it sounds sad. Ask "Could that sentence fit if her father were alive and well?" Strong evidence points to only one answer. A sharp child may say "Maybe he got too ill to come." Good: the page never settles it. Ask which answer explains the most cards.
 
 ### Step 5. Write: one answer, fully cited (7 min)
 
@@ -196,7 +196,7 @@ Your child draws a flowchart from "An answer about the story" to "Said outright,
 ## Quick check
 
 1. "Quote what Dana says when Ezra asks if the notebook is hers." **Answer:** "It was. I was about your age." (Also accept the following sentences, quoted exactly.)
-2. "What happened to Dana's father? Give your inference and your strongest evidence." **Answer:** He died, so she kept coming without him. Strongest evidence: "First time here alone," in handwriting that "was shakier," after he appears on almost every earlier page.
+2. "What happened to Dana's father? Give your inference and your strongest evidence." **Answer:** He died, so she kept coming without him. Strongest evidence: "First time here alone," in handwriting that "was shakier," after he appears on almost every earlier page. (Also right: he is gone some other way, such as too ill to come, if your child uses the same evidence and says that the story doesn't tell us for sure.)
 3. "Does the story say outright that Ezra wants to go again? What is your evidence?" **Answer:** No, it is suggested. He writes "*Next Saturday?*" and leaves the notebook "right where Dana would find it."
 4. "Which is stronger evidence that the heron amazes Ezra: 'Ezra realized he had been holding his breath' or 'He lifted the binoculars and saw mostly mist'? Why?" **Answer:** Holding his breath, because it shows he was so caught up he forgot to breathe; the mist sentence comes before he even sees the heron.
 

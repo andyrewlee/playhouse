@@ -14,7 +14,7 @@ About 12 minutes.
 
 - Read both texts yourself, then print them in large type. They're on the practice page. (6 min)
 - Copy the scaffold ladder onto an index card (it is in Step 3). (2 min)
-- Make a reading log with columns for Date, Title, Kind, Minutes, Rung and What it never says outright. (2 min)
+- Make a reading log with columns for Date, Title, Kind, Minutes, Rung and What it never says outright. If your child already keeps a History reading log, add the new columns to that one. (2 min)
 - A writer's notebook (any notebook), a three-week calendar page, a timer and highlighters in two colors. (2 min)
 
 ## Questions to ask
@@ -152,6 +152,7 @@ Your child rereads both texts on their own, starting on rung 1, then answers the
 ## If your child needs more support
 
 - Start the story on rung 2 and the essay on rung 3, and count any rung lower next time as progress.
+- Stop Day 1 after Step 4. Do Steps 5 and 6 on a day of their own, before the practice page.
 - Read the story's last six lines aloud together before asking about the ending.
 - Cut the quick write to 3 minutes and let your child dictate the first sentence.
 
@@ -178,6 +179,7 @@ Read the story's dialogue aloud in a flat robot voice, pronouncing Tomas as "Toe
 
 - **Judging difficulty by the words alone.** Bring back the prediction and rerating: the story's words were easy and it still ran high.
 - **Grabbing the top rung.** A child who always asks for a read-aloud never builds stamina. Ask "What did you try on rung 1?" before helping.
+- **Writing "rung 1" every time.** A proud reader may hide that they got lost. Ask what the text never says outright. If they can't tell you, say, "Good readers go up a rung here," and do it together.
 - **Retelling instead of inferring.** A log line that says "Mara's brother plays cello" proves little. Ask "What does it never say outright?"
 - **Never finishing the extended piece.** Break it into dated sessions with one small job each, and protect the revision session.
 

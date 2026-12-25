@@ -108,7 +108,7 @@ and opens.
 
 ### Step 4. Sort: the two-string Venn on the floor (12 min)
 
-**Do:** Your child writes features on blank cards and places each one inside the string circles: a real date and place, named characters, dialogue, a dangerous storm, a father who doubts, a speaker who says "I," stanzas and line breaks, seeds as "small hard promises," the theme said almost outright, seeds planted anyway, green at the end. Then they copy the finished floor Venn onto paper.
+**Do:** Share out the writing: each of you puts half of these features on blank cards. Your child then places every card inside the string circles: a real date and place, named characters, dialogue, a dangerous storm, a father who doubts, a speaker who says "I," stanzas and line breaks, seeds as "small hard promises," the theme said almost outright, seeds planted anyway, green at the end. Then they copy the finished floor Venn onto paper.
 
 **Say:** "How does the story make you feel the hard times? How does the poem? Which one tells you the theme, and which one makes you work it out?"
 

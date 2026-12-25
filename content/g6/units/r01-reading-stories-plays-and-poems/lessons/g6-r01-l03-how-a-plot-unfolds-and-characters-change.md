@@ -95,7 +95,7 @@ That evening, Ruth climbed a stepladder with a small can of paint. On the staff 
 
 ### Step 3. Build: a book mountain for the plot (10 min)
 
-**Do:** Your child writes eight events on sticky notes: the canoe memory and the job; Caleb staying on the dock; the lesson in the shallows and tipping over; the wind and the drifting girl; the radio static; Caleb paddling out; towing her back; his name on the board. Then they stack books into a mountain on the floor, higher where the tension is higher, and stick each note on its spot. Name the parts as they build: the setup (who, where and the problem), the rising action (the tension climbs), the climax (the moment of greatest tension, when the story turns), the falling action (the tension drops) and the resolution (how the problem is settled).
+**Do:** Your child writes eight events on sticky notes: the canoe memory and the job; Caleb staying on the dock; the lesson in the shallows and tipping over; the wind and the drifting girl; the radio static; Caleb paddling out; towing her back; his name on the board. Then they stack books into a mountain on the floor (or draw it as a line, if they'd rather), higher where the tension is higher, and stick each note on its spot. Name the parts as they build: the setup (who, where and the problem), the rising action (the tension climbs), the climax (the moment of greatest tension, when the story turns), the falling action (the tension drops) and the resolution (how the problem is settled).
 
 **Say:** "Make the mountain as high as the tension. Where does it peak? Where does it drop?"
 
