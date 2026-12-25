@@ -24,6 +24,15 @@
 9. Mixed: Write: "My friend was careful, but he could not unlock the door." "Read this sentence to me." **Answer:** every word read correctly, with the tricky words and the prefix and suffix words (RF.2.3.f, RF.2.3.d)
 10. Mixed: Write: "The city bus stopped, and the happy baby cried." "Read this sentence. What is the base word in stopped and in cried?" **Answer:** sentence read correctly; stop and cry (RF.2.3.e, RF.2.3.d)
 
+## The winter look
+
+Do this on another day. It takes about 6 minutes. Open "Three quick looks a year" in the Grade 2 guide and do the winter reading lists together. It shows whether your child is keeping up with the year, not only with this unit.
+
+- **On the way:** at least 20 made-up words and 80 words of the story, each in a minute.
+- **Below that:** the table on that page tells you which it is. *Practice more* means 5 minutes a day for 4 weeks. *Extra help now* means you start "When reading is slow to come" this week.
+
+It isn't part of this check's total.
+
 ## Record sheet
 
 Child: ______________________   Date: ____________

@@ -7,6 +7,8 @@ Child's name: ____________________   Date: __________
 
 **How:** math one day (about 12 min), letters the next (about 18 min). The letters are long for a 5-year-old. Do the big letters one day, the small letters the next, and l5 to l14 on another. Play it as a getting-to-know-you game. Never say wrong; keep it quick; stop if they're tired. Write down every missed letter, sound and number.
 
+**Have a phone nearby.** The fall look in "Three quick looks a year", in this guide, puts a one-minute timer on two parts of this check. Do them at the same time.
+
 **Words in this check:**
 
 - **Blend**: slide sounds together to make a word. **Segment**: pull a word apart into its sounds, like a robot talking.

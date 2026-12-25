@@ -4,6 +4,8 @@ A child who finds reading hard isn't lazy, and it isn't because you taught it ba
 
 ### What slow looks like, and what to watch
 
+Not sure which one you're seeing? "Three quick looks a year", in this guide, takes a few minutes in fall, winter and spring and shows what most children can do by then.
+
 **Ordinary slow.** Your child sounds out most words, takes a long time, and forgets on Friday what they knew on Tuesday. Next month is better than this month.
 
 **Watch closely** if, after 2 or 3 months of steady lessons on short words, you see several of these:
@@ -49,6 +51,7 @@ Every program teaches sounds in its own order. Before you hand a page over, look
 Ask for an evaluation if:
 
 - you've done the list above for about 8 to 10 weeks and can't see a clear change, or
+- the same line of the "Three quick looks" page is in "Extra help now" two looks in a row, or
 - it's the end of Kindergarten or later and they can't sound out short words, or
 - it's Grade 2 or later and reading is still slow, effortful and full of guesses, or
 - you're worried. That's enough of a reason.
@@ -61,7 +64,7 @@ You can copy this:
 
 > I am writing to request an initial evaluation of my child under the Individuals with Disabilities Education Act. My child is homeschooled and lives in this district. I am concerned about reading. After [number] months of daily teaching in letter sounds and sounding out words, my child still [what you see]. Please send me the consent form and tell me the next steps. Please reply in writing.
 
-Keep a copy with the date. Take the unit checks with you: they show what was taught, when, and what stuck. If the district says no, ask for the reason in writing, and ask what you can do if you disagree. Your child's doctor can also point you to a private evaluation, which you would pay for.
+Keep a copy with the date. Take the unit checks and your quick look counts with you: they show what was taught, when, and what stuck. If the district says no, ask for the reason in writing, and ask what you can do if you disagree. Your child's doctor can also point you to a private evaluation, which you would pay for.
 
 ### What to tell your child
 

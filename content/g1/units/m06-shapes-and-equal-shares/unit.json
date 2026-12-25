@@ -81,6 +81,15 @@
       "ifNotYet": "Revisit g1-m06-l03 and g1-m06-l06. Build circles from halves and from quarters for a week and stack the pieces to compare. Then try the item again.",
       "standards": ["1.G.A.2", "1.G.A.3"],
       "lessons": ["g1-m06-l03", "g1-m06-l06"]
+    },
+    {
+      "id": "g1-m06-check-look",
+      "prompt": "Spring look, on a day of its own, about 6 minutes. Open \"Three quick looks a year\" in the Grade 1 guide and do the spring number lists together.",
+      "lookFor": "At least 22 right answers to \"Which is more?\", 10 missing numbers and 12 facts within 10, each in a minute. The table on that page shows when to practice more and when to start extra help.",
+      "ifNotYet": "Start the list in \"When math is slow to come\" this week, in the guide for this level. Look again at the low line every 2 weeks and write down the count. If it hasn't clearly grown after 8 to 10 weeks, ask for an evaluation. The same page says how.",
+      "standards": ["1.NBT.A.1", "1.NBT.B.3", "1.OA.C.6"],
+      "milestone": "Secure: every line is \"On the way\". Developing: a line is in \"Practice more\". Not yet: a line is in \"Extra help now\".",
+      "lessons": ["g1-m03-l01", "g1-m03-l06", "g1-m01-l04"]
     }
   ]
 }

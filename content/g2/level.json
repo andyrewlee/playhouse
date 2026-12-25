@@ -15,7 +15,9 @@
       "file": "readiness-check.md",
       "nest": true
     },
+    { "heading": "Three quick looks a year", "file": "quick-looks.md", "nest": true },
     { "heading": "When reading is slow to come", "file": "when-reading-is-slow.md", "nest": true },
+    { "heading": "When math is slow to come", "file": "when-math-is-slow.md", "nest": true },
     { "heading": "Handwriting and typing", "file": "handwriting-and-typing.md", "nest": true }
   ],
   "readiness": [
@@ -432,8 +434,8 @@
     },
     {
       "id": "g2-ready-46",
-      "prompt": "'Now read the story out loud to me, the way a storyteller would.' Keep count of the words your child misses.",
-      "lookFor": "No more than 12 words missed out of about 240 (about 95 in 100 right), in phrases at a smooth, talking pace (around 100 words a minute is typical at the end of 2nd grade), with a voice that changes for the talking and the exclamation marks.",
+      "prompt": "'Now read the story out loud to me, the way a storyteller would.' Keep count of the words your child misses, and of the words read in the first minute.",
+      "lookFor": "No more than 9 words missed out of about 240 (about 96 in 100 right), in phrases at a smooth, talking pace (95 or more right in the first minute; about 100 is typical at the end of 2nd grade), with a voice that changes for the talking and the exclamation marks.",
       "ifNotYet": "Go back to unit F03, lessons 2, 3 and 5 (Reading in phrases; Reading with expression; Read it again). Reread one short text 3 times over a week, timing a minute, and chart how it gets smoother.",
       "standards": [
         "RF.2.4.b"

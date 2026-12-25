@@ -25,6 +25,15 @@
 9. Mixed: Write: "Can we sail the boat?" asked Bess. Read it aloud wrong, in a flat voice: "Can we sell the bat, asked Bess." "Did I read it right? Fix it, then read it the way Bess would." **Answer:** catches sell and bat, fixes them, then reads the line with the voice going up at the question (RF.1.4.c, RF.1.4.b)
 10. Mixed: Write: Pip the pup ran up the path with a red sock in his teeth. "Is it my sock?" said Max. "Yes, it is!" "Read to find out whose sock it is." Then ask, "Whose sock is it? How do you know?" **Answer:** read with expression and any misread word fixed; Max's sock, because Max asked and the answer was yes (RF.1.4.a, RF.1.4.b, RF.1.4.c)
 
+## The spring look
+
+Do this on another day. It takes about 5 minutes. Open "Three quick looks a year" in the Grade 1 guide and do the spring reading lists together. It shows whether your child is keeping up with the year, not only with this unit.
+
+- **On the way:** at least 15 made-up words and 50 words of the story, each in a minute.
+- **Below that:** the table on that page tells you which it is. *Practice more* means 5 minutes a day for 4 weeks. *Extra help now* means you start "When reading is slow to come" this week.
+
+It isn't part of this check's total.
+
 ## Record sheet
 
 Child: ______________________   Date: ____________

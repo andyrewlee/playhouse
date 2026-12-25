@@ -97,6 +97,15 @@
       "ifNotYet": "Revisit g1-f03-l01, g1-f03-l03 and g1-f03-l06. Read one short page a day: set a purpose question first, read it twice, then go back to find the answer. Play for about a week, then try the mixed item again on a new day.",
       "standards": ["RF.1.4.a", "RF.1.4.b", "RF.1.4.c"],
       "lessons": ["g1-f03-l01", "g1-f03-l03", "g1-f03-l06"]
+    },
+    {
+      "id": "g1-f03-check-look",
+      "prompt": "Spring look, on a day of its own, about 5 minutes. Open \"Three quick looks a year\" in the Grade 1 guide and do the spring reading lists together.",
+      "lookFor": "At least 15 made-up words and 50 words of the story, each in a minute. The table on that page shows when to practice more and when to start extra help.",
+      "ifNotYet": "Start the list in \"When reading is slow to come\" this week, in the guide for this level. Look again at the low line every 2 weeks and write down the count. If it hasn't clearly grown after 8 to 10 weeks, ask for an evaluation. The same page says how.",
+      "standards": ["RF.1.3.c", "RF.1.4.b"],
+      "milestone": "Secure: every line is \"On the way\". Developing: a line is in \"Practice more\". Not yet: a line is in \"Extra help now\".",
+      "lessons": ["g1-f02-l01", "g1-f02-l02", "g1-f03-l05"]
     }
   ]
 }

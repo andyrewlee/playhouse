@@ -115,6 +115,15 @@
       "ifNotYet": "Revisit g1-f02-l04 and g1-f02-l06. Read the story The Red Kite a little each day, and stop at each two-syllable word to split it and count its vowel sounds. Play for about a week, then try the mixed item again on a new day.",
       "standards": ["RF.1.3.g", "RF.1.3.e", "RF.1.3.d"],
       "lessons": ["g1-f02-l06", "g1-f02-l04", "g1-f02-l03"]
+    },
+    {
+      "id": "g1-f02-check-look",
+      "prompt": "Winter look, on a day of its own, about 6 minutes. Open \"Three quick looks a year\" in the Grade 1 guide and do the winter reading lists together.",
+      "lookFor": "At least 15 words pulled apart into sounds, 14 made-up words and 25 words of the story, each in a minute. The table on that page shows when to practice more and when to start extra help.",
+      "ifNotYet": "Start the list in \"When reading is slow to come\" this week, in the guide for this level. Look again at the low line every 2 weeks and write down the count. If it hasn't clearly grown after 8 to 10 weeks, ask for an evaluation. The same page says how.",
+      "standards": ["RF.1.3.b", "RF.1.3.c"],
+      "milestone": "Secure: every line is \"On the way\". Developing: a line is in \"Practice more\". Not yet: a line is in \"Extra help now\".",
+      "lessons": ["g1-f01-l05", "g1-f02-l01", "g1-f02-l02"]
     }
   ]
 }

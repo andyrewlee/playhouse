@@ -25,6 +25,15 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 9. **Mixed: 10 more, then a new ten (1.NBT.C.5, 1.NBT.C.4).** "Start at 25. Add 10. Then add 7. What number do you have now? Tell me how." **Answer:** 35, then 42
 10. **Mixed: subtract tens, then 10 more (1.NBT.C.6, 1.NBT.C.5).** Write 90 - 30 = ___. "Solve it. Then, in your head, what is 10 more than your answer? How do you know?" **Answer:** 60, then 70
 
+## The winter look
+
+Do this on another day. It takes about 6 minutes. Open "Three quick looks a year" in the Grade 1 guide and do the winter number lists together. It shows whether your child is keeping up with the year, not only with this unit.
+
+- **On the way:** at least 19 right answers to "Which is more?", 8 missing numbers and 10 facts within 10, each in a minute.
+- **Below that:** the table on that page tells you which it is. *Practice more* means 5 minutes a day for 4 weeks. *Extra help now* means you start "When math is slow to come" this week.
+
+It isn't part of this check's total.
+
 ## Record sheet
 
 Date: ____________

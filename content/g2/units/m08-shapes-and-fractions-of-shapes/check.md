@@ -26,6 +26,15 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 10. **Mixed: draw and share (2.G.A.1, 2.G.A.3).** "Draw a quadrilateral with 4 square corners. Split it into fourths. What is your shape called, and what is one share called?" **Answer:** A rectangle or square (a quadrilateral); a fourth
 11. **Mixed: draw and split into squares (2.G.A.1, 2.G.A.2).** "Draw a square with 3-inch sides. Split it into 1-inch squares. How many small squares? What shape are the big one and the small ones?" **Answer:** 9; both are squares (quadrilaterals)
 
+## The spring look
+
+Do this on another day. It takes about 8 minutes. Open "Three quick looks a year" in the Grade 2 guide and do the spring number lists together. It shows whether your child is keeping up with the year, not only with this unit.
+
+- **On the way:** at least 15 facts within 20 in a minute, and all three sums on paper right.
+- **Below that:** the table on that page tells you which it is. *Practice more* means 5 minutes a day for 4 weeks. *Extra help now* means you start "When math is slow to come" this week.
+
+It isn't part of this check's total.
+
 ## Record sheet
 
 Date: ____________

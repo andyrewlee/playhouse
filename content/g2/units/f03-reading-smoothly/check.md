@@ -25,6 +25,15 @@
 9. Mixed: Write: "Is the wind too strong to fly my kite?" asked Ruby. Read it aloud wrong, in a flat voice: "Is the window too strong to fly my kite, asked Ruby." "Did I read it right? Fix it, then read it the way Ruby would." **Answer:** catches window, fixes it to wind (like win), then reads the line with the voice going up at the question (RF.2.4.c, RF.2.4.b)
 10. Mixed: Write: Sam found a tiny bird on the grass under a tree. "Is it hurt?" Sam asked. Mom looked closely. "It is fine," she said. "It is just learning to fly." The bird flapped its wings and fluttered up to a low branch. "It did it!" cheered Sam. "Read to find out what was wrong with the bird." Then ask, "What was wrong with the bird? What does fluttered mean?" **Answer:** read with expression and any misread word fixed; nothing was wrong, it was learning to fly; fluttered means flew with quick little flaps (RF.2.4.a, RF.2.4.b, RF.2.4.c)
 
+## The spring look
+
+Do this on another day. It takes about 6 minutes. Open "Three quick looks a year" in the Grade 2 guide and do the spring reading lists together. It shows whether your child is keeping up with the year, not only with this unit.
+
+- **On the way:** at least 22 made-up words and 95 words of the story, each in a minute.
+- **Below that:** the table on that page tells you which it is. *Practice more* means 5 minutes a day for 4 weeks. *Extra help now* means you start "When reading is slow to come" this week.
+
+It isn't part of this check's total.
+
 ## Record sheet
 
 Child: ______________________   Date: ____________

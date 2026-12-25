@@ -25,6 +25,15 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 9. **Mixed: change one digit and explain (2.NBT.B.8, 2.NBT.B.9).** Write 583. "What is 100 more? 10 less? Why does only one digit change each time?" **Answer:** 683; 573; one hundred or one ten is added or taken, so only that place changes
 10. **Mixed: sticker story (2.NBT.B.7, 2.NBT.B.8, 2.NBT.B.9).** "Pia has 456 stickers. She gets 100 more, then 10 more, then 127 more. How many now? Which parts could you do in your head, and why?" **Answer:** 693; the 100 and the 10, because only one digit changes
 
+## The winter look
+
+Do this on another day. It takes about 8 minutes. Open "Three quick looks a year" in the Grade 2 guide and do the winter number lists together. It shows whether your child is keeping up with the year, not only with this unit.
+
+- **On the way:** at least 10 missing numbers and 10 facts within 20, each in a minute, and both sums on paper right.
+- **Below that:** the table on that page tells you which it is. *Practice more* means 5 minutes a day for 4 weeks. *Extra help now* means you start "When math is slow to come" this week.
+
+It isn't part of this check's total.
+
 ## Record sheet
 
 Date: ____________

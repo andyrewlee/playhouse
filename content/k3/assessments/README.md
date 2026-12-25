@@ -4,10 +4,11 @@ Everything here is meant to feel like a game, never a test. Each check is one-on
 
 ## The year at a glance
 
-1. **Week 1:** the [beginning of Kindergarten diagnostic](diagnostic/k3-beginning-diagnostic.md) (about 30 minutes, in two to four short sittings) tells you whether to shorten, keep or stretch the warm-up units M01 and F01.
+1. **Week 1:** the [beginning of Kindergarten diagnostic](diagnostic/k3-beginning-diagnostic.md) (about 30 minutes, in two to four short sittings) tells you whether to shorten, keep or stretch the warm-up units M01 and F01. Add the timer lines from the fall look in "Three quick looks a year", in this guide.
 2. **After each unit:** one session on that unit's check (10 to 15 minutes). Each skill taught in the unit (a **standard** is one line of the Common Core list) has at least two items, a mastery rule (about 80%, no item at 0), and an 'if not yet' plan naming the lessons to revisit and games to play.
-3. **End of the year:** the [readiness check](readiness/k3-readiness-check.md) covers all 88 standards over 4 short days, and science and history over 2 more, with 'Ready for 1st grade' rules per domain and a summer plan. Keep the [quick-reference checklist](readiness/k3-readiness-quick-checklist.md).
-4. **All year:** copy results into the [progress tracker](progress-tracker.md).
+3. **Winter and spring:** the other two looks, a few minutes each. They come up with the unit checks for F05 and M05, then F10 and M10, and show early whether your child needs more help.
+4. **End of the year:** the [readiness check](readiness/k3-readiness-check.md) covers all 88 standards over 4 short days, and science and history over 2 more, with 'Ready for 1st grade' rules per domain and a summer plan. Keep the [quick-reference checklist](readiness/k3-readiness-quick-checklist.md).
+5. **All year:** copy results into the [progress tracker](progress-tracker.md).
 
 ## How scoring works
 

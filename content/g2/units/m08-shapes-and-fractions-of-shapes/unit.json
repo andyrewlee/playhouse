@@ -97,6 +97,15 @@
       "ifNotYet": "Revisit g2-m08-l02 and g2-m08-l04. Draw squares from a clue with the ruler, then mark every inch and join the marks. Try the item again in a week.",
       "standards": ["2.G.A.1", "2.G.A.2"],
       "lessons": ["g2-m08-l02", "g2-m08-l04"]
+    },
+    {
+      "id": "g2-m08-check-look",
+      "prompt": "Spring look, on a day of its own, about 8 minutes. Open \"Three quick looks a year\" in the Grade 2 guide and do the spring number lists together.",
+      "lookFor": "At least 15 facts within 20 in a minute, and all three sums on paper right. The table on that page shows when to practice more and when to start extra help.",
+      "ifNotYet": "Start the list in \"When math is slow to come\" this week, in the guide for this level. Look again at the low line every 2 weeks and write down the count. If it hasn't clearly grown after 8 to 10 weeks, ask for an evaluation. The same page says how.",
+      "standards": ["2.OA.B.2", "2.NBT.B.5", "2.NBT.B.7"],
+      "milestone": "Secure: every line is \"On the way\". Developing: a line is in \"Practice more\". Not yet: a line is in \"Extra help now\".",
+      "lessons": ["g2-m01-l03", "g2-m04-l02", "g2-m05-l03", "g2-m05-l04"]
     }
   ]
 }

@@ -14,6 +14,8 @@ Grade 1 is for ages 6 to 7. It covers all 95 Common Core Grade 1 standards (23 m
 4. Each lesson lists its printed pages near the end. **No printer?** Write the problems and the reading passage out in big letters, or read them from the screen.
 5. In each lesson, you can leave out "Computer science twist" and "If your child is ready for more". Go to "If your child needs more support" only when you need it.
 
+In the first two weeks, do the fall look in "Three quick looks a year", further down this guide. It takes about 15 minutes over two days and shows whether your child needs more practice before you go on. The winter and spring looks come up with the unit checks.
+
 In week 1, do one math lesson, one reading lesson and a story. Add the other parts of the day one at a time.
 
 ## A typical day

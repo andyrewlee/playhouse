@@ -151,6 +151,15 @@
       "ifNotYet": "Revisit k3-f10-l01, k3-f10-l02, k3-f10-l03, k3-f10-l07. Play: Point and read: write a short question with this unit's sight words and your child reads it with their finger. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
       "standards": ["RF.K.1.b", "RF.K.3.c"],
       "lessons": ["k3-f10-l01", "k3-f10-l02", "k3-f10-l03", "k3-f10-l07"]
+    },
+    {
+      "id": "k3-f10-check-look",
+      "prompt": "Spring look, about 15 minutes over two days. Open \"Three quick looks a year\" in the Kindergarten guide and do the spring lists together: reading one day, numbers another.",
+      "lookFor": "Reading: at least 45 letter names, 15 words pulled apart into sounds, 7 made-up words and 10 real words. Numbers: at least 25 number names, 14 next numbers and 13 right answers to \"Which is more?\". Each is in a minute. The table on that page shows when to practice more and when to start extra help.",
+      "ifNotYet": "Which line was low? For reading, start the list in \"When reading is slow to come\" this week. For numbers, use \"When math is slow to come\". Both are in the Kindergarten guide. Look again at the low line every 2 weeks and write down the count. If it hasn't clearly grown after 8 to 10 weeks, ask for an evaluation. The same pages say how.",
+      "standards": ["RF.K.3.c"],
+      "milestone": "Secure: every line is \"On the way\". Developing: a line is in \"Practice more\". Not yet: a line is in \"Extra help now\".",
+      "lessons": ["k3-f10-l03"]
     }
   ],
   "manipulativePdfs": [

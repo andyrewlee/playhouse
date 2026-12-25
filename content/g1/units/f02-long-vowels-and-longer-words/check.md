@@ -26,6 +26,15 @@
 11. Mixed: Write: "The goat is eating, and the cat jumped." "Read this sentence to me." **Answer:** every word read correctly, with the vowel teams and endings (RF.1.3.c, RF.1.3.f)
 12. Mixed: Write: "One rabbit was in the basket." "Read this sentence. How many syllables are in basket?" **Answer:** sentence read correctly; two syllables (RF.1.3.g, RF.1.3.e, RF.1.3.d)
 
+## The winter look
+
+Do this on another day. It takes about 6 minutes. Open "Three quick looks a year" in the Grade 1 guide and do the winter reading lists together. It shows whether your child is keeping up with the year, not only with this unit.
+
+- **On the way:** at least 15 words pulled apart into sounds, 14 made-up words and 25 words of the story, each in a minute.
+- **Below that:** the table on that page tells you which it is. *Practice more* means 5 minutes a day for 4 weeks. *Extra help now* means you start "When reading is slow to come" this week.
+
+It isn't part of this check's total.
+
 ## Record sheet
 
 Child: ______________________   Date: ____________

@@ -150,6 +150,15 @@ Tick the score as you go.
   - ☐ **1**: Gets one of the two parts on their own, or both with one hint.
   - ☐ **0**: Not yet, even with a hint.
 
+## Unit check: The winter look
+
+Do this on another day. It takes about 5 minutes. Open "Three quick looks a year" in the Kindergarten guide and do the winter number lists together. It shows whether your child is keeping up with the year, not only with this unit.
+
+- **On the way:** at least 15 number names, 11 next numbers and 8 right answers to "Which is more?", each in a minute.
+- **Below that:** the table on that page tells you which it is. *Practice more* means 5 minutes a day for 4 weeks. *Extra help now* means you start "When math is slow to come" this week.
+
+It isn't part of this check's total. In the app, mark it together with the reading lists, on the F05 check.
+
 ## Unit check: Record sheet
 
 | Item | Standard | Score | Notes |

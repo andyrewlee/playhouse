@@ -24,6 +24,15 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 8. **Mixed: halves that are triangles (1.G.A.1, 1.G.A.3).** Give a paper square. "Split this square into halves so that each half is a triangle. How do you know each half is a triangle? How do you know they are halves?" **Answer:** A line corner to corner; each half is closed with 3 straight sides, and the 2 halves are the same size
 9. **Mixed: build a circle from quarters (1.G.A.2, 1.G.A.3).** Give 4 matching quarter-circles. "Build a whole circle. What is each piece called as a share of the circle? Which is bigger, one of these pieces or half of the circle?" **Answer:** A circle; each piece is a fourth or a quarter; half of the circle is bigger
 
+## The spring look
+
+Do this on another day. It takes about 6 minutes. Open "Three quick looks a year" in the Grade 1 guide and do the spring number lists together. It shows whether your child is keeping up with the year, not only with this unit.
+
+- **On the way:** at least 22 right answers to "Which is more?", 10 missing numbers and 12 facts within 10, each in a minute.
+- **Below that:** the table on that page tells you which it is. *Practice more* means 5 minutes a day for 4 weeks. *Extra help now* means you start "When math is slow to come" this week.
+
+It isn't part of this check's total.
+
 ## Record sheet
 
 Date: ____________

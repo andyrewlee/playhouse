@@ -89,6 +89,15 @@
       "ifNotYet": "Revisit g2-m05-l03 and g2-m05-l05. Do one story like this each day for a week, jumping the hundreds and tens on a number line before adding the rest. Then try the item again.",
       "standards": ["2.NBT.B.7", "2.NBT.B.8", "2.NBT.B.9"],
       "lessons": ["g2-m05-l03", "g2-m05-l05", "g2-m05-l06"]
+    },
+    {
+      "id": "g2-m05-check-look",
+      "prompt": "Winter look, on a day of its own, about 8 minutes. Open \"Three quick looks a year\" in the Grade 2 guide and do the winter number lists together.",
+      "lookFor": "At least 10 missing numbers and 10 facts within 20, each in a minute, and both sums on paper right. The table on that page shows when to practice more and when to start extra help.",
+      "ifNotYet": "Start the list in \"When math is slow to come\" this week, in the guide for this level. Look again at the low line every 2 weeks and write down the count. If it hasn't clearly grown after 8 to 10 weeks, ask for an evaluation. The same page says how.",
+      "standards": ["2.NBT.A.2", "2.OA.B.2", "2.NBT.B.5"],
+      "milestone": "Secure: every line is \"On the way\". Developing: a line is in \"Practice more\". Not yet: a line is in \"Extra help now\".",
+      "lessons": ["g2-m03-l03", "g2-m01-l03", "g2-m04-l02", "g2-m04-l04"]
     }
   ]
 }

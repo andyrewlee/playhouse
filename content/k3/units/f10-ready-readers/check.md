@@ -207,6 +207,15 @@ Tick the score as you go.
   - ☐ **1**: Gets one of the two parts on their own, or both with one hint.
   - ☐ **0**: Not yet, even with a hint.
 
+## Unit check: The spring look
+
+Do this on another day. It takes about 8 minutes. Open "Three quick looks a year" in the Kindergarten guide and do the spring reading lists together. It shows whether your child is keeping up with the year, not only with this unit.
+
+- **On the way:** at least 45 letter names, 15 words pulled apart into sounds, 7 made-up words and 10 real words, each in a minute.
+- **Below that:** the table on that page tells you which it is. *Practice more* means 5 minutes a day for 4 weeks. *Extra help now* means you start "When reading is slow to come" this week.
+
+It isn't part of this check's total.
+
 ## Unit check: Record sheet
 
 | Item | Standard | Score | Notes |
