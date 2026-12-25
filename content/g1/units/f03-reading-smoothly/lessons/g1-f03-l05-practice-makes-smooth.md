@@ -66,7 +66,7 @@ And the bee? It was asleep on its stick. Zzzz.
 
 **Say:** "Just read your best. The clink is only counting, not scolding."
 
-**Your child:** Stops on words like zipped and sunset. Some children freeze at each clink. If that happens, drop the pennies in your lap instead and count them after.
+**Your child:** Stops on words like zipped and sunset. Some children freeze at each clink. If that happens, drop the pennies in your lap instead and count them after. More than ten bumps by the middle? Stop there, and let that half be the whole story for all three reads. No bumps at all? This one is too easy to show anything, so do the three reads with a page from a harder book.
 
 **Tip:** Don't correct during the first read unless your child asks. If your child stutters, a stuck or repeated sound is never a bump. Read each time in one voice together, and count only words read wrong.
 
