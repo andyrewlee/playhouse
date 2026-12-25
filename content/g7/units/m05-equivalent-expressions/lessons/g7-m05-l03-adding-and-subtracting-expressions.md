@@ -144,7 +144,7 @@ Your child turns the tile flipping into a flowchart with at least one question d
 4. "Wiremu simplified (9m + 1) − (2m − 4) to 7m − 3. Is Wiremu right? Convince me." **Answer:** No: subtracting −4 is adding 4, so it is 9m + 1 − 2m + 4 = 7m + 5. When m = 0, (1) − (−4) = 5, not −3
 5. Bonus: "Simplify (1/2)(4x − 6) − (2/3)(3x + 9)." **Answer:** −9
 
-**Mastery:** 3 of 4 correct, with the line without parentheses shown for each.
+**Mastery:** 3 of 4 correct, with the line without parentheses shown for each. If not yet, box the second expression and change every sign inside the box, nothing outside it. Then combine. Check with n = 0. Play Difference Duel and ask item 4 again.
 
 ## Hands-on activities
 

@@ -142,7 +142,7 @@ First, your child run-length encodes a few rows of colored squares that you draw
 4. "Three hikers each carry w kilograms of water and 2 kilograms of food. The total is 3w + 6. Factor it and tell me what the parts mean." **Answer:** 3(w + 2): 3 hikers, each carrying w + 2 kilograms
 5. Bonus: "Factor 0.25x + 1.5, pulling out 0.25." **Answer:** 0.25(x + 6)
 
-**Mastery:** 3 of 4 correct, with each factoring checked by expanding.
+**Mastery:** 3 of 4 correct, with each factoring checked by expanding. If not yet, write the factor in front of empty parentheses and ask, "−7 times what is −7y? What is 21?" Expand to check. Play Factor Match this week and try again.
 
 ## Hands-on activities
 

@@ -137,7 +137,7 @@ Think of k as how many packets and ax + b as what is clipped in one packet. Toge
 4. "Mirela wrote −2(x − 6) = −2x − 12. Find the mistake and fix it." **Answer:** −2 times −6 is positive 12, so it is −2x + 12
 5. Bonus: "Write −(3/4)(8n − 12) + 2n as simply as you can." **Answer:** −4n + 9 (−6n + 9 + 2n)
 
-**Mastery:** 3 of 4 correct, with the sign of every term explained.
+**Mastery:** 3 of 4 correct, with the sign of every term explained. If not yet, draw an arrow from the outside number to each term inside and say both signs aloud: "negative 4 times negative 3". Do one a day, play Constant Grab and ask again.
 
 ## Hands-on activities
 

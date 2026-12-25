@@ -141,7 +141,7 @@ Write three spreadsheet formulas that are supposed to add 5% to the price in cel
 4. "An equilateral triangle has a perimeter of 3s + 6. Rewrite it to show the length of one side." **Answer:** 3(s + 2), so each side is s + 2
 5. Bonus: "Is 20% off and then 10% off the same as 30% off?" **Answer:** No: 0.9(0.8p) = 0.72p, which is 28% off
 
-**Mastery:** 3 of 4 correct, with what each form means said in words.
+**Mastery:** 3 of 4 correct, with what each form means said in words. If not yet, put $100 in place of the letter: "What do you pay? What do you multiply 100 by to get that?" Then put the letter back. Play Sale Sign Shuffle and ask again.
 
 ## Hands-on activities
 

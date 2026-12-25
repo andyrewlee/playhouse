@@ -146,7 +146,7 @@ Your child draws three boxes labeled `quarters`, `dimes` and `pennies`, each sta
 4. "Is 6 − 2x equivalent to 4x? Convince me." **Answer:** No: 6 and −2x are not like terms. When x = 0, 6 − 2x is 6 but 4x is 0
 5. Bonus: "Simplify −(1/3)k + 2.5 + (5/6)k − 4." **Answer:** (1/2)k − 1.5
 
-**Mastery:** 3 of 4 correct, with at least one answer checked by a test value.
+**Mastery:** 3 of 4 correct, with at least one answer checked by a test value. If not yet, circle each term together with the sign in front of it, then gather the circles that match. Put in x = 2 to test the answer. Play Like Term Rummy this week.
 
 ## Hands-on activities
 
