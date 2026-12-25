@@ -12,9 +12,9 @@ Shadows tell you where it is. A shadow always falls on the side *away* from the 
 
 So through a day, shadows go long, short, long. In the morning they point toward the west, and by evening they have swung around to point toward the east.
 
-The sun isn't really the one that's traveling. The Earth is turning, all the way around once a day, and we are riding on it. It's like sitting on a merry-go-round and watching a tree sweep by. Grade 1 only asks children to notice the pattern. If yours asks why, the merry-go-round is an honest answer.
+The sun isn't really the one that's traveling. The Earth is turning, all the way around once a day, and we are riding on it. It's like watching a tree sweep by from a merry-go-round. Grade 1 only asks children to notice the pattern. If yours asks why, the merry-go-round is an honest answer.
 
-**What many adults get wrong:** that the sun is straight overhead at noon. In nearly all of the United States it never is, not even in summer. Even at midday you have a short shadow. With daylight saving time, the sun is highest closer to one o'clock, or even later, than to twelve. And the sun doesn't rise *exactly* in the east on most days. "On the east side" is true all year.
+**What many adults get wrong:** that the sun is straight overhead at noon. In nearly all of the United States it never is, not even in summer. With daylight saving time, the sun is highest closer to one o'clock, or even later, than to twelve. And the sun doesn't rise *exactly* in the east on most days. "On the east side" is true all year.
 
 ## Prep
 
@@ -145,7 +145,7 @@ Do this indoors, away from the window. Read each question aloud.
 
 ## If your child needs more support
 
-- Trace a toy's shadow on a sheet of paper by a sunny window or door instead. It's smaller and quicker.
+- Trace a toy's shadow on a sheet of paper by a sunny window or door instead.
 - Compare just two times, morning and midday.
 - Use the flashlight and cup, and let your child be the one who moves the sun.
 
@@ -157,7 +157,7 @@ Do this indoors, away from the window. Read each question aloud.
 
 ## Common mistakes and fixes
 
-- **"My shadow is always the same."** They mostly notice it at one time of day. Lay a piece of string along the morning shadow and another along the midday one, and hold them side by side.
+- **"My shadow is always the same."** Lay a piece of string along the morning shadow and another along the midday one, and hold them side by side.
 - **"The shadow is on the sunny side."** People often draw it like that. Hold a cup in the flashlight beam: "Which side gets the light? Which side doesn't?"
 - **"The sun goes out at night."** It's gone from sight, so it's gone. Remind them of the light in the box: did the toy stop being there when they couldn't see it? Call someone who lives far away in the evening, and ask if it's light there.
 
@@ -185,7 +185,7 @@ One player calls out, "Tall!", "Tiny!" or "No head!" The other has five seconds 
 
 ## Connect to life
 
-The sun's path is behind lots of small choices: which side of the bus is hot, where you put a tomato plant, when the living room gets bright. Ask your child, "Where will the shade be when we come back?" before you park the car or lay out a blanket.
+The sun's path is behind lots of small choices: where you put a tomato plant, when the living room gets bright. Ask your child, "Where will the shade be when we come back?" before you park the car or lay out a blanket.
 
 ## Sources
 

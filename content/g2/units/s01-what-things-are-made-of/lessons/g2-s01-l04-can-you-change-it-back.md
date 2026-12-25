@@ -8,7 +8,7 @@ Your child will heat and cool ice, butter and bread, and try to undo each change
 
 Heat changes things, and so does cold. The question this week is whether you can get back what you started with.
 
-Ice left on the counter turns to water. Put the water in the freezer and it is ice again. It may be a new shape, but it is the same stuff. Butter does this too: soft and runny when it's warm, firm when it's cold. A change like that is **reversible**, which just means you can undo it. Nothing new was made. The stuff only went from **solid** (it keeps its own shape) to **liquid** (it pours).
+Ice left on the counter turns to water. Put the water in the freezer and it is ice again. It may be a new shape, but it is the same stuff. Butter does this too. A change like that is **reversible**, which just means you can undo it. Nothing new was made. The stuff only went from **solid** (it keeps its own shape) to **liquid** (it pours).
 
 Now toast a slice of bread. Cool it or freeze it: it won't turn back into soft white bread. The heat made new stuff on the surface, brown and crunchy, with its own smell. A change like that is **irreversible**. An egg is the same. Heat ties the runny parts of the egg together into a firm mesh, and cooling doesn't untie them.
 
@@ -160,7 +160,7 @@ Put the chart and the reading away. For each "can it go back?" answer, ask your 
 
 ## Common mistakes and fixes
 
-- **"It's a different shape, so it hasn't gone back."** Shape is the easiest thing to see. Melt and freeze one cube in a cup: "Different shape. Would it still cool your drink? Would it still melt?"
+- **"It's a different shape, so it hasn't gone back."** Melt and freeze one cube in a cup: "Different shape. Would it still cool your drink? Would it still melt?"
 - **"Cold undoes hot."** It works for ice and butter, so it seems like a rule. Leave the toast in the freezer overnight and let your child knock on it in the morning.
 - **"When ice melts, it turns into something else."** Water and ice have different names, so they seem like different stuff. Mark the water line in a bag, freeze it and melt it, and ask, "Where did the ice go? Where did the water come from?"
 
