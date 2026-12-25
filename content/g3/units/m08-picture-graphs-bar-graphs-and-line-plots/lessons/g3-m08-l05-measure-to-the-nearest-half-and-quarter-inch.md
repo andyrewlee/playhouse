@@ -52,7 +52,7 @@ About 10 minutes.
 
 **Say:** "Say the marks from 2 to 3 out loud. How do we write 2 and three quarters?"
 
-**Your child:** "2, 2 1/4, 2 1/2, 2 3/4, 3." They write 2 3/4. Some write 3/4 2 or 2.3; show "whole number first, then the fraction, like a mixed number."
+**Your child:** "2, 2 1/4, 2 1/2, 2 3/4, 3." They write 2 3/4. Some write 3/4 2 or 2.3; show "whole number first, then the fraction."
 
 ### Step 4. Measure: the lettered lines (9 min)
 

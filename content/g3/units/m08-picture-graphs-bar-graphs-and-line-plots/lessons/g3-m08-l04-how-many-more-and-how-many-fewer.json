@@ -24,7 +24,7 @@
     {"word": "difference", "meaning": "How far apart two numbers are. You find it by subtracting or counting up."},
     {"word": "two-step problem", "meaning": "A problem where you have to find one answer first and then use it to find the final answer."}
   ],
-  "prerequisites": ["g3-m08-l03", "g3-m04-l01"],
+  "prerequisites": ["g3-m08-l03", "g3-m04-l01", "g2-m07-l07"],
   "checks": [
     {
       "id": "g3-m08-l04-c1",

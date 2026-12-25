@@ -6,7 +6,7 @@ Your child will round the numbers in a sum or difference to the nearest hundred 
 
 ## Why it matters
 
-This lesson puts the whole unit together: the rounding from lessons 1 and 2 becomes a tool for checking the adding and subtracting from lessons 3 to 5. An estimate catches the big mistakes, such as writing 13 in one place or forgetting a hundred, before they matter. Grown-ups estimate all the time: is there enough money for both things, will we get there before lunch? Later this year, your child uses estimates to judge answers to two-step word problems, and in Grade 4 they estimate with bigger numbers.
+This lesson puts the whole unit together: the rounding from lessons 1 and 2 becomes a tool for checking the adding and subtracting from lessons 3 to 5. An estimate catches the big mistakes, such as writing 13 in one place or forgetting a hundred, before they matter. Grown-ups estimate all the time: is there enough money for both things, will we get there before lunch? Your child already used quick estimates to judge two-step word problems in unit 4, and in Grade 4 they estimate with bigger numbers.
 
 ## Prep
 

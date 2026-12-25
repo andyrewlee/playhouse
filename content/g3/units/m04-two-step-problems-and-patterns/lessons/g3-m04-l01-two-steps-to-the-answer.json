@@ -26,7 +26,7 @@
     {"word": "hidden question", "meaning": "The question the story doesn't ask out loud, but you have to answer first."},
     {"word": "bar model", "meaning": "A drawing of long boxes that shows the parts and the whole in a story."}
   ],
-  "prerequisites": ["g3-m02-l06", "g3-m01-l03"],
+  "prerequisites": ["g3-m02-l06", "g3-m01-l03", "g2-m01-l06"],
   "checks": [
     {
       "id": "g3-m04-l01-c1",
