@@ -106,6 +106,7 @@ import { GrownUpWeek } from "../shared/GrownUpWeek"
 import { QuickLooks } from "../shared/QuickLooks"
 import { SlowNotes } from "../shared/SlowNotes"
 import { StepBackList } from "../shared/StepBack"
+import { signInHref } from "../../shell/Sidebar"
 import { sx } from "../sx"
 import { onTheirOwn } from "../../parent/everyone"
 import { EveryoneToday } from "./EveryoneToday"
@@ -403,24 +404,23 @@ export const TodayPageNoDeps = Html.component({
 		const look = looks.find((l) => lookStatus(h.reads.progress, l) === undefined)
 		// One note above the list, the most important first.
 		const untouched = log.length + attempts.length + Object.keys(played).length === 0
-		const note =
-			setup.age && untouched
-				? JustStarted(h, level, setup.age, setup.placedOn !== undefined)
-				: slow.length > 0
-					? slow
-					: look
-						? LookUp(h, look)
-						: // Halfway through Grade 8 there is still time to choose what comes next.
-							level === "g8" && g.total > 0 && g.done * 5 >= g.total * 2
-							? sx(h.div, undefined, ps.header).children(
-									Callout(h, { tone: "info", title: "What comes after Grade 8?" }, [
-										"High school choices are made this winter and spring. ",
-										h.a
-											.attr("href", "#/level/g8?at=after-grade-8")
-											.children("Your choices, and what to do now"),
-									]).attr("role", "note"),
-								)
-							: null
+		const note = untouched
+			? JustStarted(h, level, setup.age, setup.placedOn !== undefined)
+			: slow.length > 0
+				? slow
+				: look
+					? LookUp(h, look)
+					: // Halfway through Grade 8 there is still time to choose what comes next.
+						level === "g8" && g.total > 0 && g.done * 5 >= g.total * 2
+						? sx(h.div, undefined, ps.header).children(
+								Callout(h, { tone: "info", title: "What comes after Grade 8?" }, [
+									"High school choices are made this winter and spring. ",
+									h.a
+										.attr("href", "#/level/g8?at=after-grade-8")
+										.children("Your choices, and what to do now"),
+								]).attr("role", "note"),
+							)
+						: null
 		const back = stepBacks(plan, attempts, today)
 		const again = askAgainToday(played, attempts, today, { name })
 		// Lessons practised inside a harder lesson can wait (hidden review, engine/review.ts).
@@ -593,6 +593,13 @@ export const TodayPageNoDeps = Html.component({
 					),
 				ExtrasCard(h, extrasSummary(level, attempts, played), name),
 			]),
+			h.reads.account._tag === "SignedOut" &&
+				h.reads.account.reachable &&
+				sx(h.p, "only-here", ps.small, ps.muted).children(
+					"What you do is kept only on this device. ",
+					h.a.attr("href", signInHref("kids")).children("Sign in, free,"),
+					" to keep it safe and use it on others.",
+				),
 		)
 	},
 })
@@ -724,15 +731,17 @@ function Welcome(h: H) {
 }
 
 /** Until the first thing is done: which level was picked, how to change it, and what to read first. */
-function JustStarted(h: H, level: LevelId, age: number, checked: boolean) {
+function JustStarted(h: H, level: LevelId, age: number | undefined, checked: boolean) {
+	// The level may have been picked elsewhere: by the check, on Kids or in Settings.
+	const usual = !checked && age !== undefined && levelForAge(age) === level
 	return sx(h.div, undefined, ps.header).children(
 		Callout(
 			h,
 			{
 				tone: "info",
-				title: checked
-					? `You're starting in ${LEVEL_NAMES[level]}`
-					: `We picked ${LEVEL_NAMES[level]}, the usual level for age ${age}`,
+				title: usual
+					? `We picked ${LEVEL_NAMES[level]}, the usual level for age ${age}`
+					: `You're starting in ${LEVEL_NAMES[level]}`,
 			},
 			[
 				"New to teaching? ",

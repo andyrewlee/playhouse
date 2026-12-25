@@ -182,12 +182,14 @@ export const UnitPage = Html.component({
 								sx(h.span, undefined, ps.small).children(
 									isExtra(l) && !isExtraUnit(unit) && ExtraChip(h),
 									played[l.id] ? sx(h.span, undefined, ps.muted).children("Played · ") : null,
-									onlyMet ? sx(h.span, undefined, ps.muted).children("Met in review · ") : null,
-									MasteryChip(
-										h,
-										onlyMet ? "not-started" : st.mastery,
-										!onlyMet && attempts.some((a) => a.skill_id === l.id && !missedInGame(a)),
-									),
+									onlyMet ? sx(h.span, undefined, ps.muted).children("Met in review") : null,
+									onlyMet
+										? null
+										: MasteryChip(
+												h,
+												st.mastery,
+												attempts.some((a) => a.skill_id === l.id && !missedInGame(a)),
+											),
 								),
 							)
 					}),

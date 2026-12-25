@@ -105,6 +105,24 @@ describe("Today page view (HtmlScene)", () => {
 			}),
 		))
 
+	test("the first note names an age only when the level is the usual one for it, and is never missing", () =>
+		run(
+			Effect.gen(function* () {
+				const usual = yield* scene(withSetup(DEFAULT_SETTINGS, { level: "g2", age: 7 }))
+				expect(Locator.textOf(usual.root)).toContain("We picked Grade 2, the usual level for age 7")
+				expect(Locator.textOf(usual.root)).toContain("What you do is kept only on this device.")
+				// Another level picked on Kids, and a child added there with no age picked at all.
+				for (const setup of [{ level: "g4", age: 7 }, { level: "g4" }] as const) {
+					const s = yield* scene(withSetup(DEFAULT_SETTINGS, setup))
+					const words = Locator.textOf(s.root)
+					expect(words).toContain("You're starting in Grade 4")
+					expect(words).toContain("Read this first")
+					expect(words).toContain("take the short check")
+					expect(words).not.toContain("age 7")
+				}
+			}),
+		))
+
 	test("a first week asks for two lessons and a story, with the rest of the day behind one line", () =>
 		run(
 			Effect.gen(function* () {

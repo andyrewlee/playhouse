@@ -18,6 +18,7 @@ const STYLE = `
 	.field { display: block; margin: 0 0 12px; }
 	.field input { box-sizing: border-box; display: block; width: 100%; margin-top: 6px; font: inherit; font-size: 16px; padding: 8px 10px; border-radius: 6px; border: 1px solid light-dark(#d4d4d8, #3f3f46); background: transparent; color: light-dark(#18181b, #fafafa); }
 	.row { display: flex; gap: 8px; justify-content: flex-end; margin-top: 20px; }
+	form + p { margin: 16px 0 0; }
 	button { font: inherit; font-size: 14px; border-radius: 6px; min-height: 36px; padding: 0 14px; border: 1px solid light-dark(#d4d4d8, #3f3f46); background: transparent; color: inherit; cursor: pointer; }
 	button.main { background: light-dark(#7a2248, #dd90ae); border-color: transparent; color: light-dark(#fff, #18181b); }
 	:focus-visible { outline: 2px solid light-dark(#7a2248, #dd90ae); outline-offset: 2px; }
