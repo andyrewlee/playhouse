@@ -134,7 +134,7 @@
       {
         "type": "choose",
         "say": "Which detail is the most concrete?",
-        "options": [{"text": "Lava is really, really hot."}, {"text": "Lava is hot like fire."}, {"text": "Some lava is hotter than 1,000 degrees Celsius."}],
+        "options": [{"text": "Lava is really, really hot when it comes out."}, {"text": "Lava is hot like the hottest fire ever."}, {"text": "Some lava is hotter than 1,000 degrees Celsius."}],
         "answer": 2,
         "hints": [
           "A concrete detail can be measured or pictured exactly. Which one could you measure?",

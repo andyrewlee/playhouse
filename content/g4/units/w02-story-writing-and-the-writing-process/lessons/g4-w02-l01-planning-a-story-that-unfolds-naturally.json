@@ -91,9 +91,9 @@
         "type": "choose",
         "say": "Which opening sets up a situation for the reader?",
         "options": [
-          {"text": "This is a story about a sleepover. I hope you like it."},
+          {"text": "This is a story about a sleepover. It is a good story, and I hope you like it when you read it."},
           {"text": "Nadia had waited all year for her first sleepover at Grandma's, but when she unzipped her bag, her stuffed owl was missing."},
-          {"text": "Sleepovers are fun, and lots of kids have them."}
+          {"text": "Sleepovers are fun, and lots of kids have them on weekends with their friends."}
         ],
         "answer": 1,
         "hints": [
@@ -164,10 +164,10 @@
       },
       {
         "type": "choose",
-        "say": "You tell your story plan to a grown-up. Which question from them will help you make the plan stronger?",
+        "say": "You tell a grown-up your plan for a story about a child who loses a map. Which question from them will help you make the plan stronger?",
         "options": [
-          {"text": "How many pages will it be?"},
-          {"text": "Is it finished yet?"},
+          {"text": "How many pages will it be, and will it have pictures?"},
+          {"text": "Is it finished yet, or do you need more time?"},
           {"text": "Why does your character care so much about getting the map back?"}
         ],
         "answer": 2,

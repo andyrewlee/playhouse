@@ -80,7 +80,7 @@
       {
         "type": "choose",
         "say": "Which is the best opening for a report to the family about beavers?",
-        "options": [{"text": "So, um, this is my report, and it's about beavers, I guess."}, {"text": "Have you ever seen a tree stump chewed into a point? Today I will tell you how beavers live, from their bodies to their homes."}, {"text": "Beavers eat bark, leaves, twigs and water plants."}],
+        "options": [{"text": "So, um, this is my report, and it's about beavers, I guess."}, {"text": "Have you ever seen a tree stump chewed into a point? Today I will tell you how beavers live, from their bodies to their homes."}, {"text": "Beavers eat the bark of trees, and they also eat leaves, twigs and water plants."}],
         "answer": 1,
         "hints": [
           "A good opening catches the listener's interest and names the topic. Which one does both?",
@@ -106,7 +106,7 @@
       {
         "type": "choose",
         "say": "Your main idea is that a lodge keeps beavers safe because its doors are underwater. Which visual helps most?",
-        "options": [{"text": "A sticker of a smiling cartoon beaver"}, {"text": "A photo of the whole pond, taken from far away"}, {"text": "A labeled drawing of a lodge, cut in half to show the dry room and the underwater doors"}],
+        "options": [{"text": "A sticker of a smiling cartoon beaver holding a stick"}, {"text": "A photo of the whole pond, taken from far away"}, {"text": "A labeled drawing of a lodge, cut in half to show the dry room and the underwater doors"}],
         "answer": 2,
         "hints": [
           "A helpful visual shows something about the main idea that is hard to picture from words alone.",

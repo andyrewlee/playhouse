@@ -141,7 +141,7 @@
       {
         "type": "choose",
         "say": "Which sentence best explains how Maya uses evidence?",
-        "options": [{"text": "Maya wrote about the library and gave three reasons."}, {"text": "Maya supports her second reason with a visitor count and a quotation from the librarian, which a reader could check."}, {"text": "Maya's article is good, because I agree with her about Sundays."}],
+        "options": [{"text": "Maya wrote about the library, gave three reasons and used clear words."}, {"text": "Maya supports her second reason with a visitor count and a quotation from the librarian, which a reader could check."}, {"text": "Maya's article is good, because I agree with her about Sundays."}],
         "answer": 1,
         "hints": [
           "A good explanation names the reason, the evidence and why it works.",

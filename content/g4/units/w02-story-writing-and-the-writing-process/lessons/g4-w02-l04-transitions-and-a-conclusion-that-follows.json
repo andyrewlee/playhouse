@@ -149,11 +149,11 @@
       },
       {
         "type": "choose",
-        "say": "Which is the best conclusion for The Day Pepper Got Out?",
+        "say": "In The Day Pepper Got Out, Maya forgets to check the gate latch. The dog Pepper gets out, and Maya finds her at the bakery. Which is the best conclusion for this story?",
         "options": [
           {"text": "Then Maya woke up, and Pepper had never been lost at all."},
           {"text": "Now Maya checks the latch twice every time, and Pepper still pulls toward the bakery hoping for a roll."},
-          {"text": "Then Maya got a new bike for her birthday."}
+          {"text": "Then Maya got a new bike for her birthday, and she rode it up and down the street all summer."}
         ],
         "answer": 1,
         "hints": [

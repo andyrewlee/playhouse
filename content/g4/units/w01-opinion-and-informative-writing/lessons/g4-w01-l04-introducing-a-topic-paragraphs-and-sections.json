@@ -88,7 +88,7 @@
       {
         "type": "choose",
         "say": "Which introduction introduces the topic clearly and tells what the reader will learn?",
-        "options": [{"text": "Bees."}, {"text": "I got stung by a bee once, and it hurt."}, {"text": "Honeybees are insects that live together in large groups and make honey. You will learn how a colony works, what bees do all day and why they matter."}],
+        "options": [{"text": "Bees. This is my report, and bees are what I am going to write about in it."}, {"text": "I got stung by a bee once, and it hurt a lot. I cried, and my brother got me some ice."}, {"text": "Honeybees are insects that live together in large groups and make honey. You will learn how a colony works, what bees do all day and why they matter."}],
         "answer": 2,
         "hints": [
           "Which one tells a new reader what a honeybee is?",

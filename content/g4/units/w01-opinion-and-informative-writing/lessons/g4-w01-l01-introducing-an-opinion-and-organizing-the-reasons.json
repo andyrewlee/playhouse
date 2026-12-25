@@ -83,7 +83,7 @@
       {
         "type": "choose",
         "say": "Which introduction gives a new reader enough to understand the topic?",
-        "options": [{"text": "Trees are good. I think we need them."}, {"text": "Our block on Maple Street has only two small trees, and in July the sidewalk is too hot to walk on. The town should plant more trees here."}, {"text": "I like trees and I like my dog."}],
+        "options": [{"text": "Trees are good. I think we need them because they are so good, and everyone should like them as much as I do."}, {"text": "Our block on Maple Street has only two small trees, and in July the sidewalk is too hot to walk on. The town should plant more trees here."}, {"text": "I like trees and I like my dog. My dog likes trees too, and we go for a walk every day."}],
         "answer": 1,
         "hints": [
           "Pretend you have never been to Maple Street. Which one tells you where and what the problem is?",
@@ -146,7 +146,7 @@
       {
         "type": "choose",
         "say": "Which introduction introduces a story clearly for someone who has never read it?",
-        "options": [{"text": "This book is good and you should read it."}, {"text": "I read this book last week, and I finished it in two days. It was so good."}, {"text": "In the story Rosa and the River Robot, a girl builds a robot to clean up her town's river. I think it is the best book on my shelf because it is funny, it is exciting and it made me want to build things."}],
+        "options": [{"text": "This book is good and you should read it. My friend read it, my cousin read it, and they both told me that it was good too."}, {"text": "I read this book last week, and I finished it in two days. It was so good."}, {"text": "In the story Rosa and the River Robot, a girl builds a robot to clean up her town's river. I think it is the best book on my shelf because it is funny, it is exciting and it made me want to build things."}],
         "answer": 2,
         "hints": [
           "Which one tells you the title and what the story is about?",

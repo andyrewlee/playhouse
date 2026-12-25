@@ -91,6 +91,7 @@
       {
         "type": "choose",
         "say": "Sam's chart says: food scraps 8 pounds, paper and cardboard 6, plastic 4, glass and metal 2. Which sentence paraphrases what the chart shows?",
+        "look": {"model": {"kind": "graph", "as": "bar", "title": "Pounds of trash in one week", "bars": [{"label": "food scraps", "value": 8}, {"label": "paper", "value": 6}, {"label": "plastic", "value": 4}, {"label": "glass, metal", "value": 2}], "step": 1}},
         "options": [{"text": "Food scraps were the heaviest part of the family's trash."}, {"text": "Plastic was the heaviest part of the family's trash."}, {"text": "Every kind of trash weighed the same."}],
         "answer": 0,
         "hints": [
@@ -130,7 +131,7 @@
       {
         "type": "choose",
         "say": "Which comment adds to the discussion and links to what someone else said?",
-        "options": [{"text": "I agree with that."}, {"text": "We should all use fewer plastic bags."}, {"text": "You said food was the biggest part, so maybe we should buy only what we will eat this week."}],
+        "options": [{"text": "I agree with that, and I agree with everyone else too."}, {"text": "We should all use fewer plastic bags when we go to the store."}, {"text": "You said food was the biggest part, so maybe we should buy only what we will eat this week."}],
         "answer": 2,
         "hints": [
           "A linking comment starts from what another person said. Which one names someone's idea?",

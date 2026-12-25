@@ -145,7 +145,7 @@
       {
         "type": "choose",
         "say": "Which sentence is a fact you could check with a doctor or a trusted health book?",
-        "options": [{"text": "Soccer is better than basketball."}, {"text": "Rainy days are the worst days."}, {"text": "Doctors say kids should be active for at least an hour every day."}],
+        "options": [{"text": "Soccer is a better sport for kids than basketball."}, {"text": "Rainy days are the worst days to be a kid."}, {"text": "Doctors say kids should be active for at least an hour every day."}],
         "answer": 2,
         "hints": [
           "Two of these are opinions. Could someone disagree with them?",

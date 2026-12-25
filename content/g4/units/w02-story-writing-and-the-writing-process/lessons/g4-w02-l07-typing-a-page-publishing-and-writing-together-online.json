@@ -120,9 +120,9 @@
         "type": "choose",
         "say": "Your cousin wrote the next part of your shared story. Which comment is kind and helpful?",
         "options": [
-          {"text": "This part is boring."},
+          {"text": "This part is boring. My part was better, so let's use more of mine."},
           {"text": "I love the talking parrot! Could the parrot say something that gives the kids a clue?"},
-          {"text": "You spelled three words wrong."}
+          {"text": "You spelled three words wrong, and your letters are messy."}
         ],
         "answer": 1,
         "hints": [

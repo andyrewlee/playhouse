@@ -106,9 +106,9 @@
         "type": "choose",
         "say": "Which feedback from a writing partner is most helpful?",
         "options": [
-          {"text": "It's good."},
+          {"text": "It's good. I liked it, and I think you're done."},
           {"text": "The part at the top goes by fast. What did you see and feel up there?"},
-          {"text": "I don't like Ferris wheels."}
+          {"text": "I don't like Ferris wheels, so I'd pick another ride."}
         ],
         "answer": 1,
         "hints": [
@@ -121,8 +121,8 @@
         "type": "choose",
         "say": "The partner asked, 'How did you know you were scared?' Which revision answers the question?",
         "options": [
-          {"text": "I was very, very scared."},
-          {"text": "Then it moved again."},
+          {"text": "I was very, very scared, more than ever before."},
+          {"text": "Then it moved again, and we went around."},
           {"text": "I grabbed the bar so hard my knuckles turned white."}
         ],
         "answer": 2,

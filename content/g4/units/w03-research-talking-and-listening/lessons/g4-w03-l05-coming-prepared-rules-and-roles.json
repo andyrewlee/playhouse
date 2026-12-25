@@ -78,7 +78,7 @@
       {
         "type": "choose",
         "say": "Tomorrow your group will discuss Partners. Which is the best way to get ready?",
-        "options": [{"text": "Read it, mark parts with sticky notes, and write a question and an idea with evidence."}, {"text": "Read it once quickly in the morning."}, {"text": "Don't read it, just listen to what others say."}],
+        "options": [{"text": "Read it, mark parts with sticky notes, and write a question and an idea with evidence."}, {"text": "Read it once quickly in the morning, so it is fresh in your mind."}, {"text": "Don't read it. Just listen to the others, and agree with the best idea."}],
         "answer": 0,
         "hints": [
           "Being prepared means you have read and thought about it. Which option has thinking written down?",
@@ -89,7 +89,7 @@
       {
         "type": "choose",
         "say": "The question is: Was Ben a good partner? Which comment uses preparation from the text?",
-        "options": [{"text": "Yes, because Ben seems nice."}, {"text": "Not at first. The story says he tested one towel, ate four cookies and went home early."}, {"text": "No, because partners should always share the work."}],
+        "options": [{"text": "Yes, because Ben seems nice, and I would like to be his friend."}, {"text": "Not at first. The story says he tested one towel, ate four cookies and went home early."}, {"text": "No, because partners should always share the work."}],
         "answer": 1,
         "hints": [
           "Which comment points to something that happened in the story?",
@@ -128,7 +128,7 @@
       {
         "type": "choose",
         "say": "You are the discussion leader. The talk drifts to everyone's favorite soccer team. What do you say?",
-        "options": [{"text": "Fun! Who is the best team?"}, {"text": "Stop talking, everyone."}, {"text": "Let's get back to our question: Was Ben a good partner?"}],
+        "options": [{"text": "Fun! I like that team too. Who is their best player?"}, {"text": "Stop talking, everyone! You are all doing this wrong."}, {"text": "Let's get back to our question: Was Ben a good partner?"}],
         "answer": 2,
         "hints": [
           "A leader's job is to keep the talk on the question. Which choice does that kindly?",
