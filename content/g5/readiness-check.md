@@ -8,7 +8,7 @@ At the end of Grade 5, this check answers one question: is your child ready for 
 
 ## How to split it
 
-Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Math days 1 and 2 take about 30 minutes each, and the science and history days about 40. You can split those in two as well. The English days take longer, often an hour or more with the reading and talking, so play each one in two sittings, such as morning and afternoon.
+Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Math days 1 and 2 take 45 minutes to an hour each, because most items hold two or three sums, so split them: stop after item 14 on day 1, and after item 35 on day 2. The science and history days take about 45 minutes, and you can split those in two as well. The English days take longer, often an hour or more with the reading and talking, so play each one in two sittings, such as morning and afternoon.
 
 - **Math day 1:** items 2 to 23 (expressions, place value, whole numbers and decimals, and adding and sharing fractions).
 - **Math day 2:** items 25 to 54 (multiplying and dividing fractions, measurement, volume, the coordinate plane and mixed items).
@@ -45,7 +45,7 @@ Some items are mixed (48 to 54, 81, 101, 149, 158 and 159). They put skills from
 
 ## How to run it
 
-- Call each day a game day, never a test. Sit side by side, with a snack and water nearby.
+- Sit side by side, with a snack and water nearby. If your child asks, "Is this a test?", say, "It shows us what you know and what to look at again. Nobody passes or fails."
 - Read each prompt in your own warm voice. You can repeat it once. Wait about 5 seconds before helping.
 - Give at most one small hint, then mark the item and move on with a smile. Never say "wrong"; say "Thanks! Let's try another."
 - Praise what your child did ("You checked your quotient by multiplying!"), not "smart".

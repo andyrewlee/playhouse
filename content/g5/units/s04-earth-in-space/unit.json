@@ -25,7 +25,7 @@
     {
       "id": "g5-s04-check-03",
       "prompt": "Say: 'A fence post has these shadows: 9:00, 40 inches; 11:00, 22; 1:00, 20; 3:00, 34. Graph them. About when was the shadow shortest? How do you know?'",
-      "lookFor": "A correct graph, with the lowest point between 11:00 and 1:00, a little nearer to 1:00 (about 12:15 is fine).",
+      "lookFor": "A correct graph, with the lowest point between 11:00 and 1:00, a little nearer to 1:00 (about 12:15 is fine). If your child says 1:00, the lowest dot, ask, 'Could it have been shorter between two of your dots?' A yes with a reason counts as right.",
       "ifNotYet": "Revisit g5-s04-l03. Mark a shadow at the same three times on three days, and graph each day.",
       "standards": ["5-ESS1-2"],
       "lessons": ["g5-s04-l03"]

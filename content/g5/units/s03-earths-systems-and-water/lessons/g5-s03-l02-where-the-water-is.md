@@ -125,7 +125,7 @@ They have to decide as a group, because everybody's well goes down into the same
 
 ### Step 4. Write: a letter from the Plains (12 min)
 
-**Do:** Your child writes a paragraph to a cousin who says, "Earth is covered with water, so we can never run out." They use at least two numbers from the graphs and one fact about the aquifer.
+**Do:** Your child writes a paragraph to a pretend cousin who says, "Earth is covered with water, so we can never run out." They use at least two numbers from the graphs and one fact about the aquifer.
 
 **Say:** "Your cousin has a point. Say what's right about it first."
 

@@ -125,7 +125,7 @@ The date changes a little from year to year, because it depends on the Moon as w
 
 ### Step 4. Write: a letter to July (10 min)
 
-**Do:** Your child writes a paragraph to a cousin who went camping in July to see Orion and was disappointed. They explain where Orion was, why, and when to look.
+**Do:** Your child writes a paragraph to a pretend cousin who went camping in July to see Orion and was disappointed. They explain where Orion was, why, and when to look.
 
 **Say:** "Tell your cousin what the Earth is doing. Draw them a small picture, too."
 
