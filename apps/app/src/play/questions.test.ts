@@ -12,6 +12,7 @@ import {
 	PlaySpecSchema,
 	problemsWith,
 	reaches,
+	readNumber,
 	SKILL_GAMES,
 	type Ask,
 	type PlayRound,
@@ -375,6 +376,10 @@ describe("made questions", () => {
 			for (let i = 0; i < 6000 && played.phase !== "done"; i++) {
 				played.step(0.1)
 				if (played.phase !== "play") continue
+				if (played.placing) {
+					played.act(played.nextNudge)
+					continue
+				}
 				const all = played.you === "body" ? played.options : played.things
 				const next = all.find(({ key }) => played.isRight(key))
 				if (next) played.act(next.key)
@@ -396,6 +401,26 @@ describe("made questions", () => {
 			if (skill === undefined) continue
 			const pool = freshSet(skill, 1, 5, 12)
 			for (const q of asked({ from: "lesson", lesson: lesson.id })) {
+				if (q.aim === "weigh" || q.aim === "place") {
+					// a number to build or to go to is the answer of the problem it was made from
+					const made = pool.filter((p) => p.ask === q.say)
+					if (made.length === 0) continue
+					some++
+					const [low, by] = q.aim === "place" ? [q.x.min, q.x.parts ?? 1] : [0, 1]
+					const values =
+						q.aim === "weigh" ? [q.target / (q.parts ?? 1)] : q.at.map(([at]) => at! / by)
+					const answers = made.map(({ answer }) => {
+						const [bare] = answer.replace(/^[a-z] = |\$/g, "").split(/ \(or | (?=[a-z])|[°%¢]/)
+						const read = readNumber(bare!)
+						return read ? read.n / read.d : Number.NaN
+					})
+					expect(low).toBeLessThanOrEqual(values[0]! * by)
+					expect([q.say, answers.some((a) => values.some((v) => Math.abs(a - v) < 1e-9))]).toEqual([
+						q.say,
+						true,
+					])
+					continue
+				}
 				if (q.aim !== "pick") continue
 				const answer = q.choices[q.answer]!.label
 				// clocks all ask the same, so the answer says which problem this is

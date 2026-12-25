@@ -4,6 +4,7 @@
  */
 import { GlobalRegistrator } from "@happy-dom/global-registrator"
 import { afterAll, beforeAll, describe, expect, mock, test } from "bun:test"
+import type { Lesson } from "@playhouse/curriculum"
 import type { Pose } from "./bodies"
 
 GlobalRegistrator.register({ url: "http://localhost/" })
@@ -71,8 +72,18 @@ beforeAll(async () => {
 	T = await import("../shell/testing")
 	styles = (await import("@playhouse/curriculum")).PLAY_STYLES
 	const { COURSE } = await import("../course/data")
-	const { canMove } = await import("../course/movinggames")
-	lesson = [...COURSE.lessons.values()].find((each) => each.level === "k3" && canMove(each))!.id
+	const { askFrom, canMove, movingGame } = await import("../course/movinggames")
+	const { questionsFor } = await import("./questions")
+	/** Every question of these games is one to choose from: numbers are weighed and walked to further down. */
+	const picks = (each: Lesson) =>
+		["pop", "march"].every((id) => {
+			const game = movingGame(id, each)
+			const all = game ? questionsFor(game, askFrom(SEED, "steady")) : []
+			return all.length > 0 && all.every(({ aim }) => aim === "pick")
+		})
+	lesson = [...COURSE.lessons.values()].find(
+		(each) => each.level === "k3" && canMove(each) && picks(each),
+	)!.id
 	// the whole app and course: far more than the usual five seconds when the computer is busy
 }, 60_000)
 afterAll(async () => {
@@ -127,6 +138,21 @@ async function until(ready: () => unknown) {
 			await new Promise((resolve) => setTimeout(resolve, 20))
 		})
 	expect(Boolean(ready())).toBe(true)
+}
+
+/** On a number line: says "here" where the marker is, then goes the way each hint says, as a child would. */
+async function goAsTold(): Promise<boolean> {
+	const step = (key: string) =>
+		T.act(async () => host().querySelector<HTMLElement>(`[data-step=${key}]`)?.click())
+	if (!host().querySelector("[data-step=here]")) return false
+	for (let i = 0; i < 40 && host().querySelector("[data-step=here]"); i++) {
+		const hint = host().querySelector(".play-caption")?.textContent ?? ""
+		if (hint.includes("more than")) await step("more")
+		if (hint.includes("less than")) await step("less")
+		await step("here")
+		await turn(0.2)
+	}
+	return true
 }
 
 describe("the moving games", () => {
@@ -568,6 +594,91 @@ describe("the moving games", () => {
 		expect(run()).toEqual(["You have 8 right in a row. Your longest run is 8. Can you get to 10?"])
 		await T.act(async () => named("With a grown-up")!.click())
 		expect(run()).toEqual([])
+	}, 60_000)
+
+	test("a number is walked to on a line, by the hints, and built on a scale", async () => {
+		const { askFrom, movingGame } = await import("../course/movinggames")
+		const { courseLesson } = await import("../course/data")
+		const { questionsFor } = await import("./questions")
+		const real = window.requestAnimationFrame
+		const start = async (id: string, at: string) => {
+			await open(`game/${id}/${at}`)
+			frames = []
+			clock = performance.now()
+			const hold = (frame: FrameRequestCallback) => frames.push(frame)
+			window.requestAnimationFrame = globalThis.requestAnimationFrame = hold
+			await T.act(async () => named("Play")!.click())
+			await turn(2)
+		}
+		await start("line-run", "k3-m01-l01")
+		expect(host().querySelector(".play-board svg")).not.toBeNull()
+		for (let i = 0; i < 40 && !named("Play again"); i++) {
+			await goAsTold()
+			await turn(1)
+		}
+		expect(named("Play again")).toBeDefined()
+
+		await start("weigh", "k3-m01-l01")
+		const questions = questionsFor(
+			movingGame("weigh", courseLesson("k3-m01-l01")!)!,
+			askFrom(SEED, "steady"),
+		)
+		expect(questions.every(({ aim }) => aim === "weigh")).toBe(true)
+		let asked = ""
+		let left = 0
+		for (let i = 0; i < 200 && !named("Play again"); i++) {
+			const say = host().querySelector(".prompt-text")?.textContent ?? ""
+			const q = questions.find((each) => each.say === say)
+			if (q?.aim === "weigh" && say !== asked) {
+				;[asked, left] = [say, q.target]
+				// a question that has only just come doesn't take an answer yet
+				await turn(2)
+			}
+			const next = all(".play-thing")
+				.map((el) => ({ el, value: Number(el.getAttribute("aria-label")) }))
+				.filter(({ value }) => (left === 0 ? Number.isNaN(value) : value <= left))
+				.toSorted((a, b) => b.value - a.value)[0]
+			if (next && left > 0) left -= next.value
+			await T.act(async () => next?.el.click())
+			await turn(1)
+		}
+		expect(named("Play again")).toBeDefined()
+		window.requestAnimationFrame = globalThis.requestAnimationFrame = real
+	}, 60_000)
+
+	test("every kind of place is drawn, with buttons to get there", async () => {
+		const { SKILL_GAMES } = await import("@playhouse/curriculum")
+		const { COURSE } = await import("../course/data")
+		const { movingGame } = await import("../course/movinggames")
+		const real = window.requestAnimationFrame
+		/** One for each way a place is drawn. */
+		const one = (from: string, rule: string) =>
+			SKILL_GAMES.find(
+				({ spec: { ask } }) => ask.from === from && "rules" in ask && String(ask.rules[0]) === rule,
+			)!.id
+		const drawn = [
+			one("turns", "minutes"),
+			one("turns", "angle"),
+			one("builds", "area"),
+			one("points", "plot"),
+		]
+		for (const id of drawn) {
+			const at = [...COURSE.lessons.values()].find((each) => movingGame(id, each))
+			if (!at) throw new Error(`${id} is in no lesson`)
+			await open(`game/${id}/${at.id}`)
+			frames = []
+			clock = performance.now()
+			const hold = (frame: FrameRequestCallback) => frames.push(frame)
+			window.requestAnimationFrame = globalThis.requestAnimationFrame = hold
+			await T.act(async () => named("Play")!.click())
+			await turn(2)
+			expect([id, all(".play-board svg").length]).toEqual([id, 1])
+			expect(all(".play-step").length).toBeGreaterThan(1)
+			await T.act(async () => all(".play-step")[0]!.click())
+			await turn(0.2)
+			expect(host().querySelector(".play-spot")?.textContent).not.toBe("")
+			window.requestAnimationFrame = globalThis.requestAnimationFrame = real
+		}
 	}, 60_000)
 
 	test("a camera that stops in the middle leaves the game going, by touch", async () => {

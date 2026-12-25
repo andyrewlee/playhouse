@@ -8,7 +8,7 @@ import type { CourseLesson } from "@playhouse/curriculum"
 
 /** The picture, the chart or the word was on another screen. A question that brings its picture may say so. */
 const ANOTHER_SCREEN =
-	/^think back\b|you heard\.$|^tap the pictures?\.$|(goes with|for) (the|this) picture\?$|^us(e|ing) the (table|graph|chart|map|diagram)\b|\bin the picture\b|same order as the story|^(tap|find) its\b|\bpicture \d|\btable numbers\b|\bin the other \w+\?$/i
+	/^think back\b|you heard\.$|^tap the pictures?\.$|(goes with|for) (the|this) picture\?$|^us(e|ing) the (table|graph|chart|map|diagram)\b|\bin the picture\b|same order as the story|^(tap|find) its\b|\bpicture \d|\btable numbers\b|\bin the other \w+\?$|^so why\b|^besides \w+, what else\b|^which form shows\b/i
 
 /** What was read is asked about: nothing told in the question itself makes up for that. */
 const ABOUT_THE_TEXT =

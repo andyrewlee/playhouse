@@ -7,13 +7,16 @@ import {
 	AIMS,
 	DOES_FOR,
 	PATHS_FOR,
+	placesFor,
 	YOU,
 	type Aim,
 	type Do,
 	type Path,
+	type PlayOn,
 	type PlayRound,
 	type You,
 } from "@playhouse/curriculum"
+import { placeOf } from "./board"
 import { HEIGHT, Play, STILL, type Input, type March, type PlayEvent } from "./engine"
 import { fromRound, wordSize } from "./questions"
 
@@ -44,6 +47,15 @@ const ROUNDS: Readonly<Record<Aim, PlayRound>> = {
 	make: { aim: "make", say: "Make 11.", target: 11, values: [3, 5, 2] },
 	do: { aim: "do", say: "Count by fives.", times: 8, from: 5, by: 5 },
 	race: { aim: "race", say: "Race to 11.", start: 0, target: 11, values: [1, 2, 3] },
+	place: { aim: "place", say: "What is 5 + 2?", on: "line", x: { min: 0, max: 10 }, at: [[7]] },
+	weigh: { aim: "weigh", say: "What is 6 times 4?", target: 24, values: [1, 5, 10] },
+	solve: { aim: "solve", say: "Solve 3x + 4 = x + 10.", a: 3, b: 4, c: 1, d: 10 },
+	pattern: {
+		aim: "pattern",
+		say: "Clap, squat, squat.",
+		unit: ["clap", "squat", "squat"],
+		times: 6,
+	},
 }
 
 interface Mix {
@@ -62,9 +74,33 @@ const play = ({ you, does, path, aim, width }: Mix, seed = 3) =>
 		width,
 	})
 
+/** Goes to the place and says "here", by staying or, for a finger, with the button. */
+function goThere(game: Play, by: "pointer" | "body"): Input {
+	const { question, goal } = game
+	if (question?.aim !== "place" || goal === null) return STILL
+	const there = game.nextNudge === "here"
+	if (game.you === "hop") return { ...STILL, heroes: [{ player: 0, jump: there }] }
+	if (by === "pointer" && there) {
+		game.act("here")
+		return STILL
+	}
+	const { x, y } = placeOf(question, goal, game.width)
+	return game.you === "hands"
+		? { ...STILL, hands: [{ id: "h", x, y, by, speed: 0, tap: false }] }
+		: { ...STILL, heroes: [{ player: 0, x: slideTo(game, x), y: y / HEIGHT }] }
+}
+/** A slider under a dial goes as far across as the marker goes around. */
+function slideTo(game: Play, x: number): number {
+	const q = game.question
+	if (q?.aim !== "place" || game.you !== "slide" || q.on === "line") return x / game.width
+	const round = q.on === "clock" ? 1 : 0
+	return game.goal![0] / ((q.x.max - q.x.min) / (q.x.step ?? 1) - round)
+}
+
 /** What a careful player does now. */
 function choose(game: Play, tick: number, by: "pointer" | "body"): Input {
 	if (game.phase !== "play") return STILL
+	if (game.placing && game.you !== "body") return goThere(game, by)
 	if (game.you === "body") {
 		const right = game.options.find((option) => option.right)
 		return right && tick % 30 === 0 ? { ...STILL, moves: [right.move] } : STILL
@@ -107,7 +143,7 @@ function choose(game: Play, tick: number, by: "pointer" | "body"): Input {
 	return { ...STILL, heroes: [{ player: 0, x: goal.x / game.width, y: goal.y / HEIGHT }] }
 }
 
-function run(game: Play, by: "pointer" | "body" = "body", most = 240) {
+function run(game: Play, by: "pointer" | "body" = "body", most = 420) {
 	const events: PlayEvent[] = []
 	const dt = 1 / 30
 	let tick = 0
@@ -154,6 +190,149 @@ describe("every mix of the blocks", () => {
 			}
 		}
 		expect([...new Set(bad)]).toEqual([])
+	})
+})
+
+describe("going to a place", () => {
+	const PLACES: Readonly<Record<PlayOn, PlayRound>> = {
+		line: ROUNDS.place,
+		clock: {
+			aim: "place",
+			say: "Make it 8:45.",
+			on: "clock",
+			x: { min: 0, max: 60, step: 5 },
+			at: [[45]],
+			hour: 8,
+			tells: false,
+		},
+		angle: {
+			aim: "place",
+			say: "Make an angle of 130°.",
+			on: "angle",
+			x: { min: 0, max: 180, step: 10 },
+			at: [[130]],
+		},
+		grid: {
+			aim: "place",
+			say: "Go to (3, −4).",
+			on: "grid",
+			x: { min: -5, max: 5 },
+			y: { min: -5, max: 5 },
+			at: [[3, -4]],
+		},
+		area: {
+			aim: "place",
+			say: "Build an area of 12.",
+			on: "area",
+			x: { min: 0, max: 8 },
+			y: { min: 0, max: 8 },
+			at: [
+				[3, 4],
+				[4, 3],
+				[2, 6],
+				[6, 2],
+			],
+		},
+	}
+	const game = (on: PlayOn, you: You, does: Do = DOES_FOR[you][0]!, width = 1600) =>
+		new Play({
+			spec: { you, do: does },
+			questions: [fromRound(PLACES[on]), fromRound(PLACES[on])],
+			seed: 5,
+			width,
+		})
+
+	test("can be done everywhere, by everybody who can go there", () => {
+		const stuck: string[] = []
+		for (const you of YOU)
+			for (const does of DOES_FOR[you])
+				for (const on of placesFor({ you, do: does }))
+					for (const width of [1600, 520])
+						for (const by of ["pointer", "body"] as const) {
+							const { done, events } = run(game(on, you, does, width), by)
+							if (!done || events.some(({ t }) => t === "wrong"))
+								stuck.push(`${on} ${you} ${does} ${width} ${by}`)
+						}
+		expect(stuck).toEqual([])
+	}, 60_000)
+
+	test("standing still is never an answer, wherever somebody stands", () => {
+		for (const at of [0.1, 0.35, 0.5, 0.9]) {
+			const made = game("line", "slide")
+			const events = Array.from({ length: 900 }, () =>
+				made.step(1 / 30, { ...STILL, heroes: [{ player: 0, x: at }] }),
+			).flat()
+			expect(events.filter(({ t }) => t === "wrong")).toEqual([])
+		}
+	})
+
+	test("a finger may rest anywhere: only the button says here", () => {
+		const made = game("line", "hands")
+		for (let i = 0; i < 300; i++)
+			made.step(1 / 30, {
+				...STILL,
+				hands: [{ id: "p", x: 300, y: 500, by: "pointer", speed: 0, tap: i === 0 }],
+			})
+		expect(made.stars).toBe(0)
+		made.act("here")
+		expect(made.step(0).map(({ t }) => t)).toEqual(["wrong"])
+	})
+
+	test("a place that is wrong says where it is, then which way to go, then the place lights up", () => {
+		const made = game("line", "hands")
+		for (let i = 0; i < 40; i++) made.step(1 / 30)
+		const says: string[] = []
+		for (let i = 0; i < 3; i++) {
+			made.act("more")
+			made.act("here")
+			says.push(...made.step(0).flatMap((e) => (e.t === "wrong" ? [`${e.label}: ${e.say}`] : [])))
+		}
+		expect(says).toEqual(["1: ", "2: It's more than 2.", "3: It's more than 3."])
+		expect(made.lit).toBe(true)
+	})
+
+	test("a march goes along the line, and stopping says here", () => {
+		const made = game("line", "body", "march")
+		for (let i = 0; i < 40; i++) made.step(1 / 30)
+		const march = (steps: number, froze = false) =>
+			made.step(1 / 30, { ...STILL, march: { steps, on: !froze, froze } })
+		expect(march(0, true)).toEqual([])
+		while (made.nextNudge !== "here") march(1)
+		expect(march(0, true).map(({ t }) => t)).toEqual(["right", "round"])
+	})
+})
+
+describe("weighing", () => {
+	const ready = () => {
+		const made = play({ you: "hands", does: "touch", path: "still", aim: "weigh", width: 1600 })
+		for (let i = 0; i < 40; i++) made.step(1 / 30)
+		return made
+	}
+	const take = (made: Play, label: string) => {
+		made.act(made.things.find((thing) => thing.item.label === label)!.key)
+		return made.step(0)
+	}
+
+	test("says nothing about the answer until it is weighed", () => {
+		const made = ready()
+		expect(take(made, "Weigh it!").map(({ t }) => t)).toEqual(["nudge"])
+		for (const label of ["10", "10", "10"]) expect(take(made, label)[0]?.t).toBe("right")
+		expect(made.weighed).toBe(null)
+		expect(take(made, "Weigh it!")[0]).toMatchObject({ t: "wrong", say: "Too heavy. Start again." })
+		for (const label of ["10", "10"]) take(made, label)
+		expect(take(made, "Weigh it!")[0]).toMatchObject({ say: "Too light. Add some more." })
+		for (let i = 0; i < 4; i++) take(made, "1")
+		expect(take(made, "Weigh it!").map(({ t }) => t)).toEqual(["right", "round"])
+	})
+})
+
+describe("solving", () => {
+	test("does the same to both sides, never misses, and says how few steps would do", () => {
+		const made = play({ you: "hands", does: "touch", path: "still", aim: "solve", width: 1600 })
+		const { events } = run(made, "pointer")
+		const said = events.flatMap((event) => (event.t === "right" ? [event.say] : []))
+		expect(said.slice(0, 3).at(-1)).toBe("x = 3. You used 3. Nobody can do it with fewer!")
+		expect(events.some(({ t }) => t === "wrong")).toBe(false)
 	})
 })
 

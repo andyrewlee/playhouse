@@ -41,8 +41,60 @@ export const SEATED_WORDS: Readonly<Record<Move, string>> = {
 	march: "March your arms",
 }
 
+/** Whether all a game asks is to go to a place. */
+const goesPlaces = ({ ask }: PlaySpec): boolean =>
+	ask.from === "points" ||
+	ask.from === "turns" ||
+	ask.from === "builds" ||
+	(ask.from === "lesson" && ask.as === "line") ||
+	(ask.from === "mine" && ask.rounds.every(({ aim }) => aim === "place"))
+
+/** How to get to a place, and how to say "here". */
+function toPlace(spec: PlaySpec, seated: boolean): How {
+	const drag =
+		"Slide your finger, or use the arrow keys, to get to the right spot. Then press Here."
+	switch (spec.you) {
+		case "hands":
+			return {
+				touch: "Touch the right spot, or use the arrow keys. Then press Here.",
+				camera: "Hold your hand over the right spot until the ring is full.",
+			}
+		case "slide":
+			return {
+				touch: drag,
+				camera: `${seated ? "Lean" : "Step"} side to side to get to the right spot. Stay there until the ring is full.`,
+			}
+		case "steer":
+			return {
+				touch: drag,
+				camera: `${seated ? "Lean" : "Step"} to the side to go across, and raise your arms to go up. Stay on the right spot until the ring is full.`,
+			}
+		case "hop":
+			return {
+				touch: "It goes along by itself. Tap to jump when it's on the right spot.",
+				camera: `It goes along by itself. ${seated ? "Put both hands up" : "Jump"} when it's on the right spot.`,
+			}
+		case "body": {
+			if (spec.do === "march") {
+				const march = seated ? "March your arms" : "March"
+				return {
+					touch: `${march} and tap March to go along. Tap Freeze on the right spot.`,
+					camera: `${march} to go along. Freeze on the right spot.`,
+				}
+			}
+			const flat = spec.ask.from === "points" || spec.ask.from === "builds"
+			const steps = seated ? "Lean left or right" : "Step left or right"
+			const camera = flat
+				? `${steps} to go across. ${seated ? "Hands up to go up, duck" : "Jump to go up, squat"} to go down. Clap when you're there.`
+				: `${steps} to go along. Hands up when you're there.`
+			return { touch: `${camera} Tap each move as you do it.`, camera }
+		}
+	}
+}
+
 /** What to do, by touch and in front of the camera, from the blocks. */
 export function howTo(spec: PlaySpec, seated = false): How {
+	if (goesPlaces(spec)) return toPlace(spec, seated)
 	const how = standing(spec)
 	if (!seated) return how
 	switch (spec.you) {
@@ -113,8 +165,19 @@ export function howToAnswer(
 	asking: Asking,
 	{ seated, camera }: { readonly seated: boolean; readonly camera: boolean },
 ): string {
-	const how = howTo(spec, seated)[camera ? "camera" : "touch"]
+	const by = camera ? "camera" : "touch"
+	const how = howTo(spec, seated)[by]
 	switch (asking) {
+		case "place":
+			return toPlace(spec, seated)[by]
+		case "weigh":
+			return `${how.replaceAll("the right one", "the weight you want")} Put weights on until you think they make the answer. Then get "Weigh it!"`
+		case "solve":
+			return `${how.replaceAll("the right one", "the step you want")} Each step is done to both sides. Go on until x is alone.`
+		case "pattern":
+			return spec.you === "body" && spec.do !== "march"
+				? "Do the next move of the pattern, again and again."
+				: `${how.replaceAll("the right one", "the next move")} Keep the pattern going.`
 		case "pick":
 			return how
 		case "every":
@@ -138,7 +201,7 @@ export function howToAnswer(
 			return camera
 				? "Put a hand on one, then carry it to its place."
 				: "Tap one, then tap its place. Or drag it there."
-		case "place":
+		case "bring":
 			switch (spec.you) {
 				case "slide":
 					return "Look at the one at the top. Get under the place it goes."

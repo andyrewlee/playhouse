@@ -49,6 +49,8 @@ import { Art } from "../shared/Art"
 import { HoldButton } from "../shared/HoldButton"
 import { PictureArt } from "../shared/Pic"
 import { sx } from "../sx"
+import { powersAloud } from "../../play/adding"
+import { BoardView, ScaleView } from "./BoardView"
 import { howTo, howToAnswer, MOVE_SIGNS, MOVE_WORDS, SEATED_WORDS } from "./how"
 import { findPartner, GROWN_UP, keepFor, pairOf, type Pair, type Partner } from "./partner"
 
@@ -321,13 +323,19 @@ const fresh = (seed: number, partner: Partner | null = null): PlayModel => ({
 
 /** Whoever plays alone from Grade 2 on has a run of right answers of their own to beat. */
 const RUNS_FROM = 2
+/** Nothing can go wrong in these, so they say nothing about a run. */
+const NO_MISSES: ReadonlySet<PlaySpec["ask"]["from"]> = new Set([
+	"race",
+	"count",
+	"equations",
+	"moves",
+])
 const hasRun = (props: PlayProps, partner: Partner | null): boolean => {
 	const id = skillOf(props)
 	const lesson = id === null ? undefined : courseLesson(id)
 	return (
 		partner === null &&
-		props.spec.ask.from !== "race" &&
-		props.spec.ask.from !== "count" &&
+		!NO_MISSES.has(props.spec.ask.from) &&
 		lesson !== undefined &&
 		(gradeOfLevel(lesson.level) ?? 0) >= RUNS_FROM
 	)
@@ -389,7 +397,9 @@ export const PlayPageNoDeps = Html.component({
 		Reported: ($, { report }) => {
 			const { props, model } = $
 			const say = (text: string) =>
-				model.quiet ? StopSpeaking.make() : SayLine.make({ text, rate: props.rate })
+				model.quiet
+					? StopSpeaking.make()
+					: SayLine.make({ text: powersAloud(text), rate: props.rate })
 			const sound = props.sound && !model.quiet
 			switch (report._tag) {
 				case "Drew":
@@ -516,7 +526,9 @@ export const PlayPageNoDeps = Html.component({
 		ClickedSayAgain: ($) => {
 			const { snap, fit, partner } = $.model
 			const text = snap?.aloud ?? (fit === null ? "" : fitWords($.props, partner, fit as Fit))
-			return text === "" ? $.model : $.run(SayLine.make({ text, rate: $.props.rate }))
+			return text === ""
+				? $.model
+				: $.run(SayLine.make({ text: powersAloud(text), rate: $.props.rate }))
 		},
 		ClickedPlayAgain: ($) =>
 			$.set({
@@ -534,7 +546,7 @@ export const PlayPageNoDeps = Html.component({
 			const on = $.evolve({ paused: false })
 			return quiet || snap === null
 				? on
-				: on.run(SayLine.make({ text: snap.aloud, rate: $.props.rate }))
+				: on.run(SayLine.make({ text: powersAloud(snap.aloud), rate: $.props.rate }))
 		},
 		ToggledQuiet: ($) => $.evolve({ quiet: !$.model.quiet }),
 		PickedPartner: ($, { who }) => {
@@ -847,6 +859,7 @@ function Game(
 			sx(h.div, "play-show", s.show, tall(snap.show) && s.showTall)
 				.key(`show-${snap.index}-${snap.again}-${snap.got}`)
 				.children(Face(h, snap.show, "4.6rem")),
+		snap?.scale && ScaleView(h, snap.scale),
 		sx(h.div, "play-stage", s.stage, places[place], kidFocus.ring)
 			.key(`stage-${model.seed}-${model.camera}`)
 			.attrs({
@@ -898,7 +911,9 @@ function Game(
 									.style({ left: `${bin.left * 100}%`, width: `${bin.width * 100}%` })
 									.children(Face(h, bin.visual, "4.4vh")),
 							),
+							snap?.board && BoardView(h, snap.board, snap.say),
 							snap &&
+								!snap.board &&
 								snap.options.length > 0 &&
 								Options(h, snap, seated ? SEATED_WORDS : MOVE_WORDS),
 							snap?.things.map((thing) =>

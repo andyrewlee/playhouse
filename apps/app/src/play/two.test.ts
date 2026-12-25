@@ -37,6 +37,10 @@ function press(play: Play, miss: readonly string[] = []) {
 			}
 		}
 		if (play.phase !== "play" || i % 5 > 0) continue
+		if (play.placing) {
+			play.act(play.nextNudge)
+			continue
+		}
 		const all = play.you === "body" ? play.options : play.things
 		if (play.bins.length > 0) {
 			const thing = play.things[0]!
@@ -106,6 +110,10 @@ describe("taking turns", () => {
 			make: { aim: "make", say: "?", target: 5, values: [2, 3] },
 			do: { aim: "do", say: "?", times: 3 },
 			race: { aim: "race", say: "?", target: 7, values: [1, 2] },
+			place: { aim: "place", say: "?", on: "line", x: { min: 0, max: 5 }, at: [[3]] },
+			weigh: { aim: "weigh", say: "?", target: 7, values: [1, 5] },
+			solve: { aim: "solve", say: "?", a: 2, b: 1, d: 7 },
+			pattern: { aim: "pattern", say: "?", unit: ["clap", "squat"], times: 4 },
 		}
 		for (const you of YOU)
 			for (const aim of AIMS) {

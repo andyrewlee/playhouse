@@ -18,6 +18,7 @@ import { GRADE7 } from "./fresh/grade7"
 import { GRADE8 } from "./fresh/grade8"
 
 export type { FreshProblem, FreshSkill, Step as FreshStep } from "./fresh/kit"
+export { readNumber } from "./fresh/answer"
 
 export const FRESH_SKILLS: readonly FreshSkill[] = [
 	...GRADE1,

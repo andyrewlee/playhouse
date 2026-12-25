@@ -21,7 +21,24 @@ import {
 } from "@playhouse/curriculum"
 import { makeRng, shuffle, type Rng } from "../engine/rng"
 import type { Visual } from "../engine/types"
-import { amount, either, goodMove } from "./adding"
+import { amount, either, fewest, goodMove } from "./adding"
+import {
+	FOOT,
+	hintFor,
+	indexOf,
+	isAt,
+	isFlat,
+	isRound,
+	marched,
+	nameOf,
+	placeOf,
+	spotNear,
+	startOf,
+	stepped,
+	stepsIn,
+	type Spot,
+} from "./board"
+import { equationText, isSolved, stepsFrom, stepsLeft, type Equation } from "./solving"
 import { spokenQuestion, wordSize, wordsOf, type Item, type Question } from "./questions"
 
 export const HEIGHT = 1000
@@ -52,6 +69,8 @@ export interface Input {
 		readonly x?: number | undefined
 		readonly y?: number | undefined
 		readonly jump?: boolean | undefined
+		/** Sent by a finger or keys, which say when they are there; a body says it by staying. */
+		readonly by?: "pointer" | undefined
 	}[]
 	/** Whole-body moves made just now. */
 	readonly moves: readonly Move[]
@@ -110,6 +129,8 @@ export interface Hero {
 	y: number
 	/** Up speed while in the air, else null. */
 	air: number | null
+	/** It has got something in this jump: whatever comes in its way after that wasn't jumped for. */
+	spent?: boolean
 	/** When it last went somewhere, and from where: a hero that hasn't moved didn't choose anything. */
 	moved: number
 	from: { readonly x: number; readonly y: number }
@@ -126,7 +147,7 @@ export interface Option {
 }
 
 /** How a question is answered: its aim, and in a "sort" or an "every" what this way of playing makes of it. */
-export type Asking = Exclude<Aim, "sort"> | "yes-no" | "carry" | "place"
+export type Asking = Exclude<Aim, "sort"> | "yes-no" | "carry" | "bring"
 
 export type PlayEvent =
 	/** `player` is whose turn it is, 0 or 1. */
@@ -220,6 +241,10 @@ function askedAgain(q: Question, slipped: ReadonlySet<Item>): Question {
 		case "make":
 		case "do":
 		case "race":
+		case "place":
+		case "weigh":
+		case "solve":
+		case "pattern":
 			return q
 	}
 }
@@ -238,6 +263,8 @@ const READABLE = 25
 const EASY_LETTERS = 40
 const SLOWEST = 0.5
 const HERO_R = 78
+/** How far above its line a hero stands. */
+const ABOVE = HERO_R + 20
 const GROUND = 850
 const JUMP_UP = 1450
 const GRAVITY = 3300
@@ -258,6 +285,12 @@ const SPOKEN_LETTERS = 12
 const HOW_SECONDS = 8
 /** How long a thing must be held for each thing done to it. */
 const HOLD_SECONDS = 0.8
+/** How long a body stays on a mark to say "here": long enough to pass one, or to stop and think. */
+const HERE_SECONDS = 1.8
+/** The same on the mark it happened to be on when the question came, when that is right. */
+const LUCKY_SECONDS = 5
+/** How long a hero that runs along a line by itself takes from one mark to the next. */
+const RUN_SECONDS = 1.1
 /** For a body's hand: long enough that one on its way elsewhere gets nothing. */
 const BODY_TOUCH_SECONDS = 0.3
 const LOST_HAND_SECONDS = 0.5
@@ -286,6 +319,35 @@ const number = (value: number, parts?: number): Item => ({
 const YES: Item = { visual: { t: "text", text: "yes" }, label: "yes" }
 const NO: Item = { visual: { t: "text", text: "no" }, label: "no" }
 const PAST = "past"
+/** What moves the marker of a place, and what says it is there. */
+export const NUDGES = ["less", "more", "down", "up", "here"] as const
+export type Nudge = (typeof NUDGES)[number]
+const named = (label: string): Item => ({ visual: { t: "text", text: label }, label })
+const NUDGE_WORDS: Readonly<Record<Nudge, readonly [line: string, flat: string]>> = {
+	less: ["Back", "Left"],
+	more: ["On", "Right"],
+	down: ["Down", "Down"],
+	up: ["Up", "Up"],
+	here: ["Here!", "Here!"],
+}
+const isNudge = (key: string): key is Nudge => (NUDGES as readonly string[]).includes(key)
+/** The thing that puts what was built on the scale. */
+const WEIGH = "w"
+const WEIGH_IT = named("Weigh it!")
+/** The moves of a pattern, as things to get. */
+const move = (sign: string, label: string): Item => ({ visual: { t: "text", text: sign }, label })
+const MOVE_ITEMS: Readonly<Record<Move, Item>> = {
+	left: move("⬅️", "left"),
+	right: move("➡️", "right"),
+	jump: move("⬆️", "jump"),
+	squat: move("⬇️", "squat"),
+	"hands-up": move("🙌", "hands up"),
+	clap: move("👏", "clap"),
+	march: move("👣", "march"),
+	freeze: move("🧊", "freeze"),
+}
+/** How much of a pattern stays in sight. */
+const PATTERN_SHOWN = 8
 const NOT_THIS: Item = { visual: { t: "text", text: "👣" }, label: "Not this one" }
 
 /** The moves that give the 2, 3 or 4 answers of a whole-body question, on foot and in a chair. */
@@ -353,6 +415,7 @@ export class Play {
 	private readonly most: number | undefined
 	private events: PlayEvent[] = []
 	private since = 0
+	private askedAt = 0
 	private quiet = 0
 	/** What each player is still to be asked. */
 	private readonly turns: Turn[][]
@@ -386,6 +449,20 @@ export class Play {
 	/** When each last came by, so that all of them do. */
 	private cameBy = new Map<string, number>()
 	private readonly seated: boolean
+	/** Where the marker of a place is, and how long a body has stayed there. */
+	spot: Spot = [0, 0]
+	private stayed = 0
+	/** Where a body was when the question came (null for nowhere), and whether it has left there. */
+	private entry: Spot | null | undefined
+	private moved = false
+	/** The last place that was wrong. */
+	private refused = ""
+	/** A hero that runs along the line by itself: which way, and since when it is on this mark. */
+	private runs: { readonly way: 1 | -1; readonly at: number } | null = null
+	/** What the scale said last: nothing until something is weighed. */
+	weighed: "light" | "heavy" | "level" | null = null
+	/** An equation as it is now. */
+	private equation: Equation = { a: 1, b: 0, c: 0, d: 0 }
 
 	constructor({
 		spec,
@@ -454,9 +531,15 @@ export class Play {
 		return this.you === "slide" || this.you === "hop" || this.you === "body"
 	}
 
+	/** The question is a place to go to, and nothing comes or goes. */
+	get placing(): boolean {
+		return this.question?.aim === "place"
+	}
+
 	/** Marching while things come by one at a time, freezing to get one. */
 	private get parade(): boolean {
-		return this.you === "body" && this.does === "march" && this.question?.aim !== "do"
+		const aim = this.question?.aim
+		return this.you === "body" && this.does === "march" && aim !== "do" && aim !== "place"
 	}
 
 	/** Asked of one thing at a time whether it fits, yes or no. */
@@ -466,7 +549,7 @@ export class Play {
 
 	private get asking(): Asking {
 		const aim = this.question?.aim ?? "pick"
-		if (aim === "sort") return this.serial ? "place" : "carry"
+		if (aim === "sort") return this.serial ? "bring" : "carry"
 		return this.judging ? "yes-no" : aim
 	}
 
@@ -497,6 +580,15 @@ export class Play {
 				return { got: this.count, need: q.times }
 			case "race":
 				return { got: this.sum - q.start, need: q.target - q.start }
+			case "place":
+				return { got: this.phase === "cheer" ? 1 : 0, need: 1 }
+			case "weigh":
+				// how much it should be is for the child to know
+				return { got: this.weighed === "level" ? 1 : 0, need: 1 }
+			case "solve":
+				return { got: isSolved(this.equation) ? 1 : 0, need: 1 }
+			case "pattern":
+				return { got: this.count, need: q.times }
 		}
 	}
 
@@ -506,8 +598,11 @@ export class Play {
 		if (q === undefined || q.aim === "race") return ""
 		if (q.aim === "make") {
 			const used = q.fewest !== undefined && this.used > 0 ? `, with ${this.used}` : ""
-			return `${amount(this.sum, q.parts)} so far${used}`
+			return `${amount(this.sum, q.parts, q.base)} so far${used}`
 		}
+		if (q.aim === "weigh") return `${amount(this.sum, q.parts)} on the scale`
+		if (q.aim === "solve")
+			return this.used > 0 ? `${this.used} ${this.used === 1 ? "step" : "steps"} so far` : ""
 		const { got, need } = this.progress
 		return need > 1 ? `${got} of ${need}` : ""
 	}
@@ -532,8 +627,20 @@ export class Play {
 		if (q?.aim === "race")
 			return {
 				t: "text",
-				text: `${amount(this.sum, q.parts)} → ${amount(q.target, q.parts)}`,
+				text: `${amount(this.sum, q.parts, q.base)} → ${amount(q.target, q.parts, q.base)}`,
 			}
+		if (q?.aim === "place" || q?.aim === "weigh") return q.show
+		if (q?.aim === "solve") return { t: "text", text: equationText(this.equation) }
+		if (q?.aim === "pattern") {
+			// one whole turn of it is always given, and then what has been done
+			const { unit } = q
+			const all = Array.from(
+				{ length: unit.length + this.count },
+				(_, i) => wordsOf(MOVE_ITEMS[unit[i % unit.length]!].visual) ?? "",
+			)
+			const next = this.phase === "cheer" ? [] : ["❓"]
+			return { t: "text", text: [...all.slice(-PATTERN_SHOWN), ...next].join(" ") }
+		}
 		return undefined
 	}
 
@@ -553,8 +660,16 @@ export class Play {
 	}
 	private order: number[] = []
 
-	/** Everything that could be got now, and whether it is right. */
+	/** Everything that could be got now, and whether it is right: looked up every frame, so kept until it changes. */
 	private offers(): Offer[] {
+		const q = this.question
+		if (q?.aim !== "weigh" && q?.aim !== "solve") return this.offersNow()
+		const at = `${this.begun} ${this.again} ${this.sum} ${this.used} ${equationText(this.equation)}`
+		if (this.known?.at !== at) this.known = { at, offers: this.offersNow() }
+		return this.known.offers
+	}
+	private known: { readonly at: string; readonly offers: Offer[] } | null = null
+	private offersNow(): Offer[] {
 		const q = this.question
 		if (q === undefined) return []
 		const kept = (offers: Offer[]) =>
@@ -595,15 +710,46 @@ export class Play {
 				const rest = q.target - this.sum
 				return q.values.map((value, i) => ({
 					key: `v${i}`,
+					item: this.added(value, q),
+					right: this.signed
+						? fewest(rest - value, q.values) < fewest(rest, q.values)
+						: Math.abs(rest - value) < 1e-6 || (value < rest && reaches(rest - value, q.values)),
+				}))
+			}
+			case "weigh": {
+				const rest = Number((q.target - this.sum).toFixed(3))
+				const adds = q.values.map((value, i) => ({
+					key: `v${i}`,
 					item: number(value, q.parts),
 					right: Math.abs(rest - value) < 1e-6 || (value < rest && reaches(rest - value, q.values)),
 				}))
+				return [...adds, { key: WEIGH, item: WEIGH_IT, right: !adds.some(({ right }) => right) }]
 			}
+			case "solve": {
+				const now = stepsLeft(this.equation)
+				return stepsFrom(this.equation).map(({ name, to }) => ({
+					key: name,
+					item: named(name),
+					right: stepsLeft(to) < now,
+				}))
+			}
+			case "pattern":
+				return [...new Set(q.unit)].map((each) => ({
+					key: each,
+					item: MOVE_ITEMS[each],
+					right: each === q.unit[this.count % q.unit.length],
+				}))
+			case "place":
+				return []
 			case "race":
 				return this.theirTurn
 					? []
 					: q.values
-							.map((value, i) => ({ key: `v${i}`, item: number(value, q.parts), right: true }))
+							.map((value, i) => ({
+								key: `v${i}`,
+								item: named(amount(value, q.parts, q.base)),
+								right: true,
+							}))
 							.filter((_, i) => q.values[i]! <= q.target - this.sum + 1e-6)
 			case "do":
 				return [
@@ -619,15 +765,26 @@ export class Play {
 		}
 	}
 
-	/** True for "make" and "do", whose things come again and again. */
+	/** True for those whose things come again and again. */
 	private get endless(): boolean {
 		const aim = this.question?.aim
-		return aim === "make" || aim === "do"
+		return aim === "make" || aim === "do" || aim === "weigh" || aim === "solve" || aim === "pattern"
+	}
+
+	/** Some of what is added takes away. */
+	private get signed(): boolean {
+		const q = this.question
+		return q?.aim === "make" && q.values.some((value) => value < 0)
+	}
+	private added(value: number, q: Extract<Question, { aim: "make" }>): Item {
+		const label = amount(value, q.parts, q.base)
+		return named(this.signed && value > 0 ? `+${label}` : label)
 	}
 
 	private begin(): void {
 		const q = this.question!
 		this.phase = "ask"
+		this.askedAt = this.time
 		this.since = 0
 		this.quiet = 0
 		this.misses = 0
@@ -639,6 +796,18 @@ export class Play {
 		this.used = 0
 		this.count = 0
 		this.cheers = CHEER_SECONDS
+		this.weighed = null
+		if (q.aim === "solve") this.equation = q
+		if (q.aim === "place") {
+			this.spot = startOf(q, this.rng(), this.you === "body")
+			this.stayed = 0
+			this.entry = undefined
+			this.moved = false
+			this.refused = ""
+			this.runs = this.you === "hop" ? { way: 1, at: this.time } : null
+			// the hero begins where the marker does
+			this.heroes = []
+		}
 		if (q.aim === "race") {
 			// two who race each other begin in turn; the game itself never begins
 			this.racer =
@@ -692,13 +861,17 @@ export class Play {
 		if (q.aim === "pick") return this.you === "slide" ? Math.min(4, all) : all
 		if (q.aim === "order") return all
 		if (this.waves) return Math.min(4, all)
-		const usual = { every: 5, sort: 4, make: Math.max(3, Math.min(5, all)), do: 3 }[q.aim]
+		if (q.aim === "place") return 0
+		// everything these need is always there
+		if (q.aim === "weigh" || q.aim === "pattern") return all
+		const usual = { every: 5, sort: 4, make: Math.max(3, Math.min(5, all)), do: 3, solve: 4 }[q.aim]
 		const most = this.most ?? usual
 		return this.endless ? most : Math.min(most, all)
 	}
 
 	/** Fewer side by side, two at least, when the words on them would be too small to read. */
 	private lanesFor(slots: number): number {
+		if (this.question?.aim === "weigh") return slots
 		const lanes = this.waves || (this.you !== "hop" && ["fall", "rise", "arc"].includes(this.path))
 		if (!lanes || this.you === "body") return slots
 		const smallest = Math.min(
@@ -735,7 +908,22 @@ export class Play {
 			this.options = []
 			return
 		}
+		if (this.placing) {
+			this.things = []
+			this.options = this.nudges()
+			return
+		}
 		if (this.parade) return this.march(offers)
+		if (this.you === "body" && this.question?.aim === "pattern") {
+			// each is done by doing it
+			this.options = offers.map((offer) => ({
+				...offer,
+				move: this.countedBy(offer.key as Move),
+				wrong: false,
+				glow: this.misses >= 3 && offer.right,
+			}))
+			return
+		}
 		if (this.you === "body") {
 			const q = this.question
 			const moves =
@@ -795,6 +983,176 @@ export class Play {
 		}
 	}
 
+	/** The moves that take the marker along, and the one that says it is there. */
+	private nudges(): Option[] {
+		const q = this.question
+		if (q?.aim !== "place" || this.you !== "body") return []
+		const flat = isFlat(q)
+		const moves: Partial<Record<Nudge, Move>> =
+			this.does === "march"
+				? { more: "march", here: "freeze" }
+				: flat
+					? {
+							less: "left",
+							more: "right",
+							down: "squat",
+							up: this.seated ? "hands-up" : "jump",
+							here: "clap",
+						}
+					: { less: "left", more: "right", here: "hands-up" }
+		return NUDGES.flatMap((key) => {
+			const by = moves[key]
+			if (by === undefined) return []
+			const item = named(NUDGE_WORDS[key][flat ? 1 : 0])
+			return [{ key, item, move: by, right: key === this.nextNudge, wrong: false, glow: false }]
+		})
+	}
+
+	/** The nearest place that is right. */
+	get goal(): Spot | null {
+		const q = this.question
+		if (q?.aim !== "place") return null
+		const [i, j] = this.spot
+		const away = ([a, b]: Spot) => Math.abs(a - i) + Math.abs(b - j)
+		return (
+			q.at
+				.map(([x, y]): Spot => [indexOf(q.x, x!), q.y ? indexOf(q.y, y!) : 0])
+				.toSorted((a, b) => away(a) - away(b))[0] ?? null
+		)
+	}
+	/** The step that goes towards it. */
+	get nextNudge(): Nudge {
+		const q = this.question
+		const goal = this.goal
+		if (q?.aim !== "place" || goal === null || isAt(q, this.spot)) return "here"
+		if (this.does === "march") return "more"
+		const [i, j] = this.spot
+		if (goal[0] === i) return goal[1] > j ? "up" : "down"
+		if (!isRound(q)) return goal[0] > i ? "more" : "less"
+		const round = stepsIn(q.x)
+		return (goal[0] - i + round) % round <= round / 2 ? "more" : "less"
+	}
+
+	/** Where the marker is on the stage. */
+	get marker(): { readonly x: number; readonly y: number } | null {
+		const q = this.question
+		return q?.aim === "place" ? placeOf(q, this.spot, this.width) : null
+	}
+	/** The marker is where somebody just said it was, and it wasn't. */
+	get isRefused(): boolean {
+		return this.refused === this.spot.join()
+	}
+	/** The last hint: the place itself is lit up. */
+	get lit(): boolean {
+		return this.misses >= 3
+	}
+	/** How far along a body is with saying "here", 0 to 1. */
+	get sure(): number {
+		return this.moved ? Math.min(1, this.stayed / HERE_SECONDS) : 0
+	}
+
+	/** Moves the marker by a step, or says it is there. */
+	nudge(key: Nudge): void {
+		const q = this.question
+		if (q?.aim !== "place" || this.phase !== "play") return
+		if (key === "here") {
+			this.isHere(q)
+			return
+		}
+		// one that runs by itself waits for whoever would rather take it step by step
+		this.runs = null
+		const across = key === "less" ? -1 : key === "more" ? 1 : 0
+		const up = key === "down" ? -1 : key === "up" ? 1 : 0
+		this.goTo(this.does === "march" ? marched(q, this.spot) : stepped(q, this.spot, across, up))
+		// the hero goes along
+		const { x, y } = placeOf(q, this.spot, this.width)
+		for (const hero of this.heroes) {
+			if (this.you !== "slide" || q.on === "line") hero.x = x
+			if (this.you === "steer" && q.on !== "line") hero.y = y
+		}
+	}
+
+	private goTo(spot: Spot): void {
+		if (spot[0] === this.spot[0] && spot[1] === this.spot[1]) return
+		this.spot = spot
+		this.stayed = 0
+		this.refused = ""
+		this.quiet = 0
+		if (this.you === "body") this.options = this.nudges()
+		this.version++
+	}
+
+	/** Whoever plays says: this is the place. */
+	private isHere(q: Extract<Question, { aim: "place" }>): void {
+		const label = nameOf(q, this.spot)
+		this.stayed = 0
+		if (isAt(q, this.spot)) {
+			this.right("here", label, label)
+			return
+		}
+		this.refused = this.spot.join()
+		this.wrongs.push(label)
+		this.miss("here", label, this.misses > 0 ? hintFor(q, this.spot) : "")
+	}
+
+	/** A finger, a body or a hero at a place: the marker goes along, and a body that stays says "here". */
+	private follow(q: Extract<Question, { aim: "place" }>, dt: number, input: Input): void {
+		if (this.you === "hop") {
+			this.runOn(q)
+			if (input.heroes.some((hero) => hero.jump)) this.isHere(q)
+			return
+		}
+		const at = (x: number, y: number) => spotNear(q, this.spot, x, y, this.width)
+		const wants: { spot: Spot; body: boolean }[] = []
+		if (this.you === "hands")
+			for (const hand of input.hands) {
+				const spot = at(hand.x, hand.y)
+				if (spot !== null) wants.push({ spot, body: hand.by === "body" })
+			}
+		else
+			for (const { x, y, by } of input.heroes) {
+				if (x === undefined) continue
+				const line = q.on === "line"
+				const most = stepsIn(q.x) - (isRound(q) ? 1 : 0)
+				const spot =
+					this.you === "slide" && !line
+						? ([Math.round(clamp(x, 0, 1) * most), 0] as const)
+						: at(clamp(x, 0, 1) * this.width, line ? placeOf(q, [0, 0], 1).y : (y ?? 0.5) * HEIGHT)
+				if (spot !== null) wants.push({ spot, body: by !== "pointer" })
+			}
+		// a finger says more than a body in front of the camera
+		const want = wants.find(({ body }) => !body) ?? wants[0]
+		// a hand that comes from somewhere else has chosen; somebody who just stands there hasn't yet
+		if (this.entry === undefined && (want !== undefined || this.you === "hands"))
+			this.entry = want?.spot ?? null
+		if (want === undefined) {
+			this.stayed = Math.max(0, this.stayed - dt * 2)
+			return
+		}
+		this.goTo(want.spot)
+		if (!want.body || this.isRefused) return
+		if (this.entry === null || this.entry?.join() !== want.spot.join()) this.moved = true
+		this.stayed += dt
+		if (
+			this.stayed >= HERE_SECONDS &&
+			(this.moved || (this.stayed >= LUCKY_SECONDS && isAt(q, this.spot)))
+		)
+			this.isHere(q)
+	}
+
+	/** A hero that runs along the line by itself, there and back, for somebody who jumps to say "here". */
+	private runOn(q: Extract<Question, { aim: "place" }>): void {
+		if (this.runs === null || this.time - this.runs.at < RUN_SECONDS / this.usual) return
+		const on = stepped(q, this.spot, this.runs.way, 0)
+		const turns = on[0] === this.spot[0]
+		const way = turns ? (this.runs.way === 1 ? -1 : 1) : this.runs.way
+		const { quiet } = this
+		this.goTo(turns ? stepped(q, this.spot, way, 0) : on)
+		// it goes by itself: nobody has done anything
+		this.quiet = quiet
+		this.runs = { way, at: this.time }
+	}
+
 	/** The move that counts one, in a "do". */
 	private countedBy(move: Move): Move {
 		if (this.does === "march") return "march"
@@ -851,6 +1209,14 @@ export class Play {
 
 	/** Somebody marching or stopping, in front of the camera. */
 	private marching(dt: number, { steps, on, froze }: March): void {
+		if (this.placing) {
+			// whoever stops where they began hasn't gone anywhere yet
+			if (steps > 0) {
+				this.moved = true
+				this.nudge("more")
+			} else if (froze && this.moved && !this.isRefused) this.nudge("here")
+			return
+		}
 		const has = (move: Move) => this.options.find((option) => option.move === move)
 		if (!this.parade) {
 			const step = has("march")
@@ -920,7 +1286,9 @@ export class Play {
 			const r = Math.min(most, 105)
 			const gap = Math.max(speed * 1.7, r * 3)
 			const loop = Math.max(gap * n, w + 4 * r)
-			return { x: wrap(w + r + gap * slot - speed * age + 2 * r, loop) - 2 * r, y: GROUND - 345, r }
+			// all by one clock, so one that comes in later keeps its distance from the others
+			const gone = speed * (this.time - this.askedAt)
+			return { x: wrap(w + r + gap * slot - gone + 2 * r, loop) - 2 * r, y: GROUND - 345, r }
 		}
 		if (this.waves) {
 			const r = this.laneR(n)
@@ -1013,7 +1381,9 @@ export class Play {
 		} else if (this.phase === "play" && this.theirTurn) {
 			if (this.since >= THEIR_SECONDS) this.addTheirs()
 		} else if (this.phase === "play") {
-			if (this.you === "body") {
+			const q = this.question
+			if (q?.aim === "place" && this.you !== "body") this.follow(q, seconds, input)
+			else if (this.you === "body") {
 				for (const move of input.moves) this.move(move)
 				// a move may have been the last one needed
 				if (input.march && this.phase === "play") this.marching(seconds, input.march)
@@ -1035,9 +1405,11 @@ export class Play {
 	/** What is said to somebody who hasn't done anything for a while. */
 	private get reminder(): string {
 		const q = this.question
+		if (q?.aim === "solve") return `Now it's ${equationText(this.equation)}. Get x alone.`
 		if (q?.aim !== "race") return this.aloud
 		const adds = either(this.offers().map(({ item }) => item.label))
-		return `It's at ${amount(this.sum, q.parts)}. Add ${adds}.`
+		const does = q.base === undefined ? "Add" : "Multiply by"
+		return `It's at ${amount(this.sum, q.parts, q.base)}. ${does} ${adds}.`
 	}
 
 	private flush(): PlayEvent[] {
@@ -1078,6 +1450,21 @@ export class Play {
 			this.you === "hop"
 				? this.width * (0.24 + 0.12 * player)
 				: clamp(want?.x ?? 0.5, 0, 1) * this.width
+		const q = this.question
+		if (q?.aim === "place") {
+			const at = placeOf(q, this.spot, this.width)
+			// on a line it stands on it; a slider under a dial goes along the foot
+			const y =
+				q.on === "line" || this.you === "hop"
+					? at.y - ABOVE
+					: this.you === "slide"
+						? FOOT - HERO_R
+						: at.y
+			const made: Hero = { player, x: at.x, y, air: null, moved: -Infinity, from: { x: at.x, y } }
+			this.heroes.push(made)
+			this.version++
+			return made
+		}
 		const usual =
 			this.you === "hop"
 				? GROUND
@@ -1097,14 +1484,27 @@ export class Play {
 
 	private moveHeroes(dt: number, input: Input): void {
 		if (this.you === "hands" || this.you === "body") return
+		if (this.placing && this.you === "hop") {
+			// it runs along by itself
+			const { x, y } = this.marker!
+			const hero = this.hero(0)
+			hero.x += (x - hero.x) * Math.min(1, 9 * dt)
+			hero.y += (y - ABOVE - hero.y) * Math.min(1, 9 * dt)
+			return
+		}
+		const along =
+			this.you === "slide" || (this.question?.aim === "place" && this.question.on === "line")
 		for (const want of input.heroes) {
 			const hero = this.hero(want.player, want)
 			if (this.you === "hop") {
-				if (want.jump && hero.air === null) hero.air = JUMP_UP
+				if (want.jump && hero.air === null) {
+					hero.air = JUMP_UP
+					hero.spent = false
+				}
 			} else {
 				const to = {
 					x: want.x === undefined ? hero.x : clamp(want.x, 0, 1) * this.width,
-					y: want.y === undefined || this.you === "slide" ? hero.y : clamp(want.y, 0, 1) * HEIGHT,
+					y: want.y === undefined || along ? hero.y : clamp(want.y, 0, 1) * HEIGHT,
 				}
 				const away = Math.hypot(to.x - hero.x, to.y - hero.y)
 				const go = Math.min(away, (this.you === "slide" ? 1900 : 1100) * dt)
@@ -1242,7 +1642,10 @@ export class Play {
 				if (this.bins.length > 0) this.pickUp(thing, id)
 				else this.get(thing.key)
 			} else if (this.you === "hop") {
-				if (hero.air !== null) this.get(thing.key)
+				if (hero.air !== null && !hero.spent) {
+					hero.spent = true
+					this.get(thing.key)
+				}
 			} else {
 				if (this.waves && this.waveSpent) continue
 				this.waveSpent = true
@@ -1314,6 +1717,10 @@ export class Play {
 	/** What the keyboard, a switch or a screen reader does: gets a thing, or picks it and then its place. */
 	act(key: string): void {
 		if (this.phase !== "play" || this.theirTurn) return
+		if (this.placing) {
+			if (isNudge(key)) this.nudge(key)
+			return
+		}
 		if (key.startsWith("bin:")) {
 			const chosen = this.things.find((thing) => thing.key === this.selected)
 			if (chosen) this.place(chosen, Number(key.slice(4)))
@@ -1343,6 +1750,10 @@ export class Play {
 
 	private get(key: string): void {
 		const q = this.question
+		if (this.placing) {
+			if (isNudge(key)) this.nudge(key)
+			return
+		}
 		const base = key.split("#")[0]!
 		if (base === PAST && this.parade) {
 			this.goBy()
@@ -1354,21 +1765,35 @@ export class Play {
 			this.add(q, Number(base.slice(1)), key)
 			return
 		}
-		const told = (value: number) => amount(value, q.aim === "make" ? q.parts : undefined)
+		if (q.aim === "weigh") {
+			this.weigh(q, base, key)
+			return
+		}
+		if (q.aim === "solve") {
+			this.solve(q, base, key)
+			return
+		}
+		if (q.aim === "pattern" && offer.right) {
+			this.count++
+			this.right(key, offer.item.label, offer.item.label)
+			return
+		}
+		const told = (value: number) =>
+			q.aim === "make" ? amount(value, q.parts, q.base) : amount(value)
 		if (q.aim === "make") {
 			const value = q.values[Number(base.slice(1))]!
 			const total = this.sum + value
-			if (total > q.target + 1e-6) {
+			if (!this.signed && total > q.target + 1e-6) {
 				this.wrongs.push(told(total))
 				this.miss(
 					key,
 					offer.item.label,
-					`${told(this.sum)} and ${told(value)} is more than ${told(q.target)}.`,
+					`${told(this.sum)} ${q.base === undefined ? "and" : "times"} ${told(value)} is more than ${told(q.target)}.`,
 				)
 				return
 			}
-			this.sum = total
-			if (total < q.target - 1e-6 && !reaches(q.target - total, q.values)) {
+			this.sum = Number(total.toFixed(3))
+			if (!this.signed && total < q.target - 1e-6 && !reaches(q.target - total, q.values)) {
 				this.sum = 0
 				this.used = 0
 				this.misses++
@@ -1411,6 +1836,48 @@ export class Play {
 		this.right(key, offer.item.label, offer.item.label)
 	}
 
+	/** Puts a weight on, or weighs what is there. Only the scale says that it is too much or too little. */
+	private weigh(q: Extract<Question, { aim: "weigh" }>, base: string, key: string): void {
+		if (base !== WEIGH) {
+			this.sum = Number((this.sum + q.values[Number(base.slice(1))]!).toFixed(3))
+			this.used++
+			this.weighed = null
+			const label = amount(this.sum, q.parts)
+			this.right(key, label, label)
+			return
+		}
+		if (this.used === 0) {
+			this.quiet = 0
+			this.events.push({ t: "nudge", say: "Put something on it first." })
+			return
+		}
+		const label = amount(this.sum, q.parts)
+		const off = this.sum - q.target
+		if (Math.abs(off) < 1e-6) {
+			this.weighed = "level"
+			this.right(key, label, `${label}. It balances!`)
+			return
+		}
+		this.wrongs.push(label)
+		this.weighed = off > 0 ? "heavy" : "light"
+		if (off > 0) {
+			this.sum = 0
+			this.used = 0
+		}
+		this.miss(key, label, off > 0 ? "Too heavy. Start again." : "Too light. Add some more.")
+		if (this.you === "body") this.fill()
+	}
+
+	/** Does the same to both sides. Whatever was true stays true, so nothing here is a miss. */
+	private solve(q: Extract<Question, { aim: "solve" }>, name: string, key: string): void {
+		const step = stepsFrom(this.equation).find((each) => each.name === name)
+		if (step === undefined) return
+		this.equation = step.to
+		this.used++
+		const now = equationText(step.to)
+		this.right(key, name, isSolved(step.to) ? `${now}. ${this.fewestWords(q.fewest)}` : now)
+	}
+
 	/** How many it took, beside how few it can: something to go for, and never a miss. */
 	private fewestWords(least: number): string {
 		return this.used <= least
@@ -1422,14 +1889,15 @@ export class Play {
 	private add(q: Extract<Question, { aim: "race" }>, i: number, key: string): void {
 		const by = this.adder
 		const value = q.values[i]!
-		const label = amount(value, q.parts)
+		const label = amount(value, q.parts, q.base)
+		const [sign, does] = q.base === undefined ? ["+", "add"] : ["×", "multiply by"]
 		this.sum = Number((this.sum + value).toFixed(3))
-		const at = amount(this.sum, q.parts)
+		const at = amount(this.sum, q.parts, q.base)
 		const over = this.sum >= q.target - 1e-6
 		if (by !== null) {
 			const thing = this.things.find((each) => each.key === key)
 			const place = { x: thing?.x ?? this.width / 2, y: thing?.y ?? HEIGHT / 2 }
-			this.events.push({ t: "right", label: `+${label}`, say: "", ...place })
+			this.events.push({ t: "right", label: `${sign}${label}`, say: "", ...place })
 		}
 		this.things = []
 		this.options = []
@@ -1461,7 +1929,11 @@ export class Play {
 		this.fill()
 		this.moveThings()
 		if (by === null)
-			this.events.push({ t: "theirs", say: `I add ${label}. That's ${at}.`, player: this.player })
+			this.events.push({
+				t: "theirs",
+				say: `I ${does} ${label}. That's ${at}.`,
+				player: this.player,
+			})
 		else this.ask(`That's ${at}.`, "")
 	}
 
@@ -1511,8 +1983,8 @@ export class Play {
 			t: "right",
 			label,
 			say,
-			x: thing?.x ?? this.width / 2,
-			y: thing?.y ?? HEIGHT / 2,
+			x: thing?.x ?? this.marker?.x ?? this.width / 2,
+			y: thing?.y ?? this.marker?.y ?? HEIGHT / 2,
 		})
 		const q = this.question!
 		// the next right thing may come where the hero is, and staying for it is choosing it
@@ -1522,7 +1994,10 @@ export class Play {
 		else if (q.aim === "sort" && this.serial) this.gone.add(`s${this.gone.size}`)
 		else if (!this.endless) this.gone.add(key)
 		const { got, need } = this.progress
-		const complete = q.aim === "pick" || got >= need - 1e-6
+		const complete =
+			q.aim === "pick" ||
+			q.aim === "place" ||
+			(this.signed ? Math.abs(got - need) < 1e-6 : got >= need - 1e-6)
 		if (complete) this.phase = "cheer"
 		this.after(key)
 		if (!complete) {
@@ -1550,7 +2025,8 @@ export class Play {
 				again: true,
 				chose: missed.chose,
 			})
-		const counts = !again && q.aim !== "do"
+		// counting along and solving can't go wrong, so they say nothing about a run
+		const counts = !again && q.aim !== "do" && q.aim !== "solve"
 		this.events.push({ t: "round", first, missed, player: this.player, counts })
 	}
 

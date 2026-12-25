@@ -14,12 +14,33 @@ import { Mount } from "effect/ui"
 import type { Visual } from "../engine/types"
 import { Bodies, type Fit } from "./bodies"
 import type { CameraTrouble } from "./camera"
-import { HEIGHT, Play, type Hand, type Input, type PlayEvent } from "./engine"
+import type { Board, Spot } from "./board"
+import { HEIGHT, NUDGES, Play, type Hand, type Input, type PlayEvent } from "./engine"
 import type { Question } from "./questions"
 
 /** A picture for the page to draw; the engine passes it through. */
 const Drawn = Schema.Unknown as unknown as Schema.Codec<Visual>
 const Named = { key: Schema.String, label: Schema.String, visual: Drawn }
+
+/** A place to go to, and where the marker is on it. */
+export interface BoardNow {
+	readonly board: Board
+	readonly spot: Spot
+	readonly width: number
+	/** The marker was just said to be there, and it wasn't. */
+	readonly wrong: boolean
+	/** The last hint: the place itself. */
+	readonly lit: Spot | null
+	/** The question has been answered. */
+	readonly done: boolean
+	/** What moves the marker by a step, and what says it is there: for a body, with the move for each. */
+	readonly steps: readonly { readonly key: string; readonly move: Move | null }[]
+}
+/** What has been put on a scale, and what it said when it was weighed. */
+export interface ScaleNow {
+	readonly said: "light" | "heavy" | "level" | null
+	readonly has: string
+}
 
 /** What is on the stage, apart from where. */
 export const Snap = Schema.Struct({
@@ -57,6 +78,8 @@ export const Snap = Schema.Struct({
 		}),
 	),
 	heroes: Schema.Array(Schema.Finite),
+	board: Schema.NullOr(Schema.Unknown as unknown as Schema.Codec<BoardNow>),
+	scale: Schema.NullOr(Schema.Unknown as unknown as Schema.Codec<ScaleNow>),
 })
 export type Snap = typeof Snap.Type
 
@@ -74,6 +97,25 @@ export type StageReport =
 	| { readonly _tag: "Trouble"; readonly trouble: CameraTrouble; readonly playing: boolean }
 	/** Escape or P was pressed, or the page was left for another. */
 	| { readonly _tag: "AskedPause"; readonly by: "key" | "leaving" }
+
+function boardOf(play: Play): BoardNow | null {
+	const { question } = play
+	if (question?.aim !== "place") return null
+	const flat = question.y !== undefined
+	const usual = flat ? NUDGES : NUDGES.filter((key) => key !== "up" && key !== "down")
+	return {
+		board: question,
+		spot: play.spot,
+		width: play.width,
+		wrong: play.isRefused,
+		lit: play.lit ? play.goal : null,
+		done: play.phase === "cheer",
+		steps:
+			play.you === "body"
+				? play.options.map(({ key, move }) => ({ key, move }))
+				: usual.map((key) => ({ key, move: null })),
+	}
+}
 
 export const snapOf = (play: Play): Snap => {
 	const { got, need } = play.progress
@@ -114,6 +156,11 @@ export const snapOf = (play: Play): Snap => {
 			glow: option.glow,
 		})),
 		heroes: play.heroes.map((hero) => hero.player),
+		board: boardOf(play),
+		scale:
+			play.question?.aim === "weigh"
+				? { said: play.weighed, has: play.tally.split(" on ")[0]! }
+				: null,
 	}
 }
 
@@ -129,6 +176,15 @@ const KEY_MOVES: Readonly<Record<string, readonly Move[]>> = {
 	ArrowRight: ["right"],
 	ArrowUp: ["jump", "hands-up", "march"],
 	ArrowDown: ["squat", "clap", "freeze"],
+}
+/** At a place: the arrows move the marker, and Enter or the space bar says it is there. */
+const STEP_KEYS: Readonly<Record<string, string>> = {
+	ArrowLeft: "less",
+	ArrowRight: "more",
+	ArrowUp: "up",
+	ArrowDown: "down",
+	Enter: "here",
+	" ": "here",
 }
 /** A look this old says nothing about where anybody is now. */
 const STALE_SECONDS = 0.6
@@ -197,6 +253,13 @@ export const Stage = Mount.makeStream(
 				const named = (e: Event, name: string) =>
 					(e.target as Element | null)?.closest?.(`[${name}]`)?.getAttribute(name) ?? null
 				const press = (e: Event): boolean => {
+					const step = named(e, "data-step")
+					if (step !== null) {
+						// the marker goes from where it is, not from where a finger was
+						aimed = null
+						play.act(step)
+						return true
+					}
 					const move = named(e, "data-move")
 					if (move === null) return false
 					if (play.you === "hop") jump = true
@@ -207,6 +270,8 @@ export const Stage = Mount.makeStream(
 				const down = (e: PointerEvent) => {
 					if (e.button > 0) return
 					touched = performance.now() / 1000
+					// a finger from the question before is no place in this one
+					aimed = null
 					// the button that skips the check, and those of the pause, are the page's to press
 					if (!began || paused() || press(e)) return
 					const at = point(e)
@@ -229,7 +294,9 @@ export const Stage = Mount.makeStream(
 				}
 				const move = (e: PointerEvent) => {
 					const at = point(e)
-					if (e.pointerType === "mouse" || fingers.has(e.pointerId)) aimed = at
+					// at a place, the way to the button is no way to go
+					const hovers = e.pointerType === "mouse" && !play.placing
+					if (hovers || fingers.has(e.pointerId)) aimed = at
 					const had = fingers.get(e.pointerId)
 					if (!had) return
 					const ms = Math.max(4, e.timeStamp - had.at)
@@ -273,6 +340,17 @@ export const Stage = Mount.makeStream(
 					}
 					if (paused()) return
 					const onButton = (e.target as Element | null)?.closest?.("button") != null
+					if (play.placing && play.you !== "body") {
+						const step = STEP_KEYS[e.key]
+						if (step === undefined || (onButton && (e.key === " " || e.key === "Enter"))) return
+						// held down, it goes on, but nobody says "here" twice at once
+						if (!(e.repeat && step === "here"))
+							play.act(play.you === "hop" && e.key === "ArrowUp" ? "here" : step)
+						aimed = null
+						touched = performance.now() / 1000
+						e.preventDefault()
+						return
+					}
 					const jumps = e.key === "ArrowUp" || (e.key === " " && !onButton)
 					if (play.you === "hop" && jumps) jump = true
 					else if (play.you === "body" && e.key in KEY_MOVES && !e.repeat)
@@ -396,7 +474,12 @@ export const Stage = Mount.makeStream(
 						heroes.push({ player: 0, x: x / play.width, y: y / HEIGHT })
 						aimed = null
 					} else if (aimed && (play.you === "slide" || play.you === "steer"))
-						heroes.push({ player: 0, x: aimed.x / play.width, y: aimed.y / HEIGHT })
+						heroes.push({
+							player: 0,
+							x: aimed.x / play.width,
+							y: aimed.y / HEIGHT,
+							by: "pointer",
+						})
 					const input: Input = {
 						hands: [...(seen?.hands ?? []), ...fingers.values()],
 						heroes,
@@ -432,6 +515,8 @@ export const Stage = Mount.makeStream(
 						el.style.setProperty("--r", `${(thing.r * scale).toFixed(1)}px`)
 						el.style.setProperty("--held", thing.held.toFixed(2))
 					}
+					for (const el of node.querySelectorAll<HTMLElement>("[data-sure]"))
+						el.style.setProperty("--sure", play.sure.toFixed(2))
 					for (const el of node.querySelectorAll<HTMLElement>("[data-hero]")) {
 						const hero = play.heroes.find((each) => String(each.player) === el.dataset["hero"])
 						if (hero) put(el, hero.x, hero.y)

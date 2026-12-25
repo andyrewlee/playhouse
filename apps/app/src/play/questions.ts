@@ -10,8 +10,11 @@ import {
 	freshSet,
 	isRight,
 	LINE_UP,
+	placesFor,
 	nearlyRight,
 	type CourseLesson,
+	type Form,
+	type LevelId,
 	type Move,
 	type PlayRound,
 	type FreshProblem,
@@ -24,6 +27,10 @@ import type { GameSpec } from "../engine/gradegames"
 import { cycle, makeRng, nearNumbers, randInt, shuffle, type Rng } from "../engine/rng"
 import { generateRounds } from "../engine/rounds"
 import { amount, either, fewest, goodMove } from "./adding"
+import type { Board } from "./board"
+import { inForm, onLine, weighed } from "./forms"
+import { stepsLeft, type Equation } from "./solving"
+import { builds, equations, moves, patterns, points, turns } from "./places"
 import type { Pace, Visual } from "../engine/types"
 import { choicesToRead, namesToSay, spokenLine } from "../islands/player/rules"
 import { captionOf, visualLabel } from "../islands/shared/Pic"
@@ -68,6 +75,34 @@ export type Question =
 			readonly fewest?: number | undefined
 			/** The numbers are counts of these parts: with 8, 4 is 1/2. */
 			readonly parts?: number | undefined
+			/** They are powers of this, which are multiplied: with 10, 4 is 10⁴. */
+			readonly base?: number | undefined
+	  }
+	| (Board & {
+			readonly aim: "place"
+			readonly say: string
+			readonly aloud?: string | undefined
+			readonly show?: Visual | undefined
+	  })
+	| {
+			readonly aim: "weigh"
+			readonly say: string
+			readonly aloud?: string | undefined
+			readonly show?: Visual | undefined
+			readonly target: number
+			readonly values: readonly number[]
+			readonly parts?: number | undefined
+	  }
+	| (Equation & {
+			readonly aim: "solve"
+			readonly say: string
+			readonly fewest: number
+	  })
+	| {
+			readonly aim: "pattern"
+			readonly say: string
+			readonly unit: readonly Move[]
+			readonly times: number
 	  }
 	| {
 			readonly aim: "race"
@@ -76,6 +111,7 @@ export type Question =
 			readonly target: number
 			readonly values: readonly number[]
 			readonly parts?: number | undefined
+			readonly base?: number | undefined
 	  }
 	| {
 			readonly aim: "do"
@@ -87,6 +123,8 @@ export type Question =
 			/** What the things to touch look like, when they aren't the numbers themselves. */
 			readonly thing?: Visual | undefined
 	  }
+
+export type Pick = Extract<Question, { aim: "pick" }>
 
 export interface AskContext {
 	readonly seed: number
@@ -175,6 +213,18 @@ export function fromRound(round: PlayRound): Question {
 		}
 		case "race":
 			return { ...round, start: round.start ?? 0 }
+		case "place": {
+			const { show, tells = true, ...rest } = round
+			return { ...rest, tells, show: show && { t: "course", v: show } }
+		}
+		case "weigh":
+			return { ...round, show: round.show && { t: "course", v: round.show } }
+		case "solve": {
+			const equation = { a: round.a, b: round.b, c: round.c ?? 0, d: round.d }
+			return { ...round, ...equation, fewest: stepsLeft(equation) }
+		}
+		case "pattern":
+			return round
 		case "do":
 			return {
 				aim: "do",
@@ -189,6 +239,7 @@ export function fromRound(round: PlayRound): Question {
 
 /** What the voice says for a question. */
 export const spokenQuestion = (q: Question): string => {
+	if (q.aim === "place" || q.aim === "weigh") return q.aloud ?? q.say
 	if (q.aim !== "pick") return q.say
 	if (!q.byEar) return q.aloud ?? q.say
 	const names = q.choices.map(({ label }) => `${label[0]!.toUpperCase()}${label.slice(1)}.`)
@@ -476,7 +527,8 @@ const tidy = (value: number) => Number(value.toFixed(3))
 
 /** Totals that can be made, each from a few of the values, all different while there are enough. */
 function sums(ask: From<"sums">, rng: Rng, n: number): Question[] {
-	const { values, upTo, unit, parts } = ask
+	const { values, upTo, unit, parts, base } = ask
+	const signed = values.some((v) => v < 0)
 	// tens and ones build a number with tens in it, or there is nothing to learn from its places
 	const places = values.length > 1 && values.every((v, i) => i === 0 || v === values[i - 1]! * 10)
 	const totals = new Set<number>()
@@ -484,21 +536,22 @@ function sums(ask: From<"sums">, rng: Rng, n: number): Question[] {
 	for (let tries = 0; out.length < n && tries < n * 30; tries++) {
 		let total = places ? values.at(-1)! : 0
 		for (let i = randInt(rng, places ? 1 : 2, places ? 5 : 6); i > 0; i--) {
-			const room = values.filter((v) => tidy(total + v) <= upTo)
+			const room = values.filter((v) => Math.abs(tidy(total + v)) <= upTo)
 			if (room.length > 0) total = tidy(total + room[randInt(rng, 0, room.length - 1)]!)
 		}
 		// a total that is one of the numbers is no sum; the same again only when there are no others
-		if (values.includes(total) || (totals.has(total) && tries < n * 20)) continue
+		if (total === 0 || values.includes(total) || (totals.has(total) && tries < n * 20)) continue
 		totals.add(total)
 		out.push(total)
 	}
 	return out.map((target) => ({
 		aim: "make",
-		say: `Make ${amount(target, parts)}${unit === undefined ? "" : ` ${unit}`}.${ask.fewest ? " Use as few as you can." : ""}`,
+		say: `Make ${amount(target, parts, base)}${base === undefined ? "" : " by multiplying"}${unit === undefined ? "" : ` ${unit}`}.${ask.fewest ? " Use as few as you can." : ""}`,
 		target,
 		values,
-		...(ask.fewest && { fewest: fewest(target, values) }),
+		...((ask.fewest || signed) && { fewest: fewest(target, values) }),
 		parts,
+		base,
 	}))
 }
 
@@ -507,15 +560,17 @@ const HEAD_START = 0.35
 
 /** Races from different places, in each of which whoever goes first can get there first. */
 function races(ask: From<"race">, rng: Rng, n: number): Question[] {
-	const { values, to, start = 0, parts } = ask
+	const { values, to, start = 0, parts, base } = ask
 	const step = Math.min(...values)
 	const most = Math.floor(((to - start) * HEAD_START) / step)
 	const starts = Array.from({ length: most + 1 }, (_, i) => tidy(start + i * step))
 	const fair = starts.filter((from) => goodMove(tidy(to - from), values) !== null)
-	const say = `Race to ${amount(to, parts)}! Add ${either(values.map((v) => amount(v, parts)))} each turn. Land on ${amount(to, parts)} to get there first.`
+	const goal = amount(to, parts, base)
+	const adds = either(values.map((v) => amount(v, parts, base)))
+	const say = `Race to ${goal}! ${base === undefined ? "Add" : "Multiply by"} ${adds} each turn. Land on ${goal} to get there first.`
 	return cycle(rng, fair.length > 0 ? fair : starts, n)
 		.toSorted((a, b) => b - a)
-		.map((from) => ({ aim: "race", say, start: from, target: to, values, parts }))
+		.map((from) => ({ aim: "race", say, start: from, target: to, values, parts, base }))
 }
 
 function counts(ask: From<"count">, rng: Rng, n: number): Question[] {
@@ -625,13 +680,13 @@ const readAloud = (ask: string) =>
 		.replaceAll("___", "what")
 
 /** New problems of a lesson's own skill, the easier ones, with the answers to others like them to choose from. */
-function fresh(lesson: CourseLesson, rng: Rng, seed: number, n: number): Question[] {
+function fresh(lesson: CourseLesson, rng: Rng, seed: number, n: number): Pick[] {
 	const skill = freshFor(lesson)
 	if (skill === undefined) return []
 	const pool = freshSet(skill, 1, seed, FRESH_POOL)
 	const answers = [...new Set(pool.map(plainAnswer))]
 	return pool
-		.flatMap((p): Question[] => {
+		.flatMap((p): Pick[] => {
 			const right = plainAnswer(p)
 			if (p.ask.length > 120 || (p.ask.match(/\d/g)?.length ?? 0) > MOST_DIGITS) return []
 			const wrong = (a: string) =>
@@ -669,8 +724,10 @@ const answersOf = (q: Question): string =>
 		? JSON.stringify([q.choices[q.answer]!.label, q.choices.map(({ label }) => label).toSorted()])
 		: q.say
 /** What is asked: "How many ducks?" of two ducks and of three are two questions. */
-const wholeOf = (q: Question): string => {
+export const wholeOf = (q: Question): string => {
 	switch (q.aim) {
+		case "place":
+			return JSON.stringify([q.say, q.show, q.at])
 		case "pick":
 			return JSON.stringify([q.say, q.show, q.choices[q.answer]!.label])
 		case "sort":
@@ -738,6 +795,58 @@ function fromLesson(
 	return [...out, ...worded]
 }
 
+/** How many of a math game's questions may still be "find the right one", when they can be built instead. */
+const MOST_PICKED = 2
+
+/** Some of the numbers to find are made instead, by weighing or on a number line: there is nothing to choose from. */
+function fewerPicks(
+	all: readonly Question[],
+	level: LevelId,
+	spec: PlaySpec,
+	rng: Rng,
+): Question[] {
+	// one thing at a time passes a jumper or somebody marching: too slow to load a scale
+	const passes = spec.you === "hop" || spec.do === "march"
+	const made = (q: Question) => (passes ? onLine(q, level, true, rng) : weighed(q, level))
+	let picks = all.filter(({ aim }) => aim === "pick").length
+	return all.map((q) => {
+		const built = q.aim === "pick" && picks > MOST_PICKED ? made(q) : null
+		if (built === null) return q
+		picks--
+		return built
+	})
+}
+
+/** Every question a lesson has for a form, its own first, then new ones of its skill, then what came before. */
+function formed(
+	lesson: CourseLesson,
+	form: Form,
+	spec: PlaySpec,
+	rng: Rng,
+	want: number,
+	context: AskContext,
+): Question[] {
+	const picksOf = (each: CourseLesson, seed: number): Question[] => [
+		...shuffle(rng, fromScreens(each)),
+		...fresh(each, rng, seed, FRESH_POOL),
+	]
+	const closest = () => [
+		...picksOf(lesson, context.seed),
+		...fresh(lesson, rng, context.seed + 101, FRESH_POOL),
+		...context.games(lesson).flatMap((game) => fromGame(game, context.pace, context.seed)),
+	]
+	const own = inForm(form, closest(), lesson.level, spec, rng, want)
+	if (own.length >= want) return own
+	// a form needs the lesson's own skill in it: what came before only fills it up
+	if (own.length === 0) return []
+	const before = context
+		.before(lesson)
+		.slice(0, LOOKS_AT)
+		.flatMap((each) => picksOf(each, context.seed))
+	return inForm(form, [...closest(), ...before], lesson.level, spec, rng, want)
+}
+const LOOKS_AT = 4
+
 /** The questions of one game, or none when there is nothing here a moving game can ask. */
 export function questionsFor(spec: PlaySpec, context: AskContext): Question[] {
 	const { ask } = spec
@@ -758,14 +867,27 @@ export function questionsFor(spec: PlaySpec, context: AskContext): Question[] {
 				return [0, 1, 2].flatMap((more) => fromGame(ask.skill, context.pace, context.seed + more))
 			case "lesson": {
 				const lesson = ask.lesson === undefined ? undefined : context.lesson(ask.lesson)
-				return lesson === undefined
-					? []
-					: fromLesson(lesson, rng, want, context, (q) => countsHere(spec, q))
+				if (lesson === undefined) return []
+				if (ask.as !== undefined) return formed(lesson, ask.as, spec, rng, want, context)
+				const usual = fromLesson(lesson, rng, want, context, (q) => countsHere(spec, q))
+				return lesson.strand === "math" ? fewerPicks(usual, lesson.level, spec, rng) : usual
 			}
 			case "sums":
 				return sums(ask, rng, want)
 			case "race":
 				return races(ask, rng, want)
+			case "points":
+				return points(ask, rng, want)
+			case "turns":
+				return turns(ask, rng, want)
+			case "builds":
+				return builds(ask, rng, want)
+			case "equations":
+				return equations(ask, rng, want)
+			case "patterns":
+				return patterns(ask, rng, want)
+			case "moves":
+				return moves(ask, rng, want)
 			case "count":
 				return counts(ask, rng, want)
 			case "line-up":
@@ -776,7 +898,11 @@ export function questionsFor(spec: PlaySpec, context: AskContext): Question[] {
 			}
 		}
 	})()
-	const counted = all.filter((question) => countsHere(spec, question))
+	const counted = all.filter(
+		(question) =>
+			countsHere(spec, question) &&
+			(question.aim !== "place" || placesFor(spec).includes(question.on)),
+	)
 	return (ask.from === "mine" || counted.length === 0 ? all : counted)
 		.slice(0, want)
 		.map((question) =>

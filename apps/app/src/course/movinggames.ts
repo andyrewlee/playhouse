@@ -6,6 +6,7 @@
 import {
 	gradeOfLevel,
 	isPrekLevel,
+	MATH_GAMES,
 	PLAY_STYLES,
 	SKILL_GAMES,
 	WORD_GAMES,
@@ -13,6 +14,7 @@ import {
 	type CourseUnit,
 	type LevelId,
 	type PlaySpec,
+	type SkillGame,
 	type UnitWord,
 } from "@playhouse/curriculum"
 import { isMoving } from "../engine/gradegames"
@@ -59,7 +61,7 @@ function allGames(lesson: CourseLesson): MovingGame[] {
 		}))
 	return [
 		...own,
-		...made([...skillGames(lesson), ...wordGames(lesson)]),
+		...made([...skillGames(lesson), ...mathGames(lesson), ...wordGames(lesson)]),
 		...(hasQuestions(lesson) ? made(isOlder(lesson) ? OLDER_STYLES : STYLES) : []),
 		...made(raceBeside(lesson)),
 	]
@@ -111,10 +113,25 @@ function countFor(lesson: CourseLesson, ask: PlaySpec["ask"]): PlaySpec["ask"] {
 	return upTo < 100 && !/\bhundred\b/.test(says) ? { ...ask, by: [1], upTo } : ask
 }
 
-const skillGames = (lesson: CourseLesson): readonly Ready[] =>
-	SKILL_GAMES.filter(({ codes }) =>
-		lesson.standards.some((s) => codes.some((code) => s === code || s.startsWith(`${code}.`))),
-	).map((game) =>
+const suits = (lesson: CourseLesson, { codes, levels, says }: SkillGame): boolean =>
+	lesson.standards.some((s) => codes.some((code) => s === code || s.startsWith(`${code}.`))) &&
+	(levels === undefined || levels.includes(lesson.level)) &&
+	(says === undefined || says.test(`${lesson.title}. ${lesson.objective}`))
+
+/** From here on what to go for comes first: a race, or the fewest. */
+const GOES_FOR = 6
+const hasGoal = ({ spec: { ask } }: Ready): boolean =>
+	ask.from === "race" || ask.from === "equations" || (ask.from === "sums" && (ask.fewest ?? false))
+
+const skillGames = (lesson: CourseLesson): readonly Ready[] => {
+	const all = readyFor(lesson)
+	return (gradeOfLevel(lesson.level) ?? 0) < GOES_FOR
+		? all
+		: [...all.filter(hasGoal), ...all.filter((game) => !hasGoal(game))]
+}
+
+const readyFor = (lesson: CourseLesson): readonly Ready[] =>
+	SKILL_GAMES.filter((game) => suits(lesson, game)).map((game) =>
 		game.id === "add-up" && isPrekLevel(lesson.level)
 			? { ...game, spec: { ...game.spec, ask: WITHIN_FIVE } }
 			: game.id === "count-march"
@@ -134,14 +151,31 @@ const RACES = [
 	"race-100",
 	"race-fractions",
 	"race-decimals",
+	"race-past-zero",
 ] as const
-const LAST_RACE = "race-zero"
+const LAST_RACE = "race-powers"
 
 function raceBeside(lesson: CourseLesson): readonly Ready[] {
 	const grade = gradeOfLevel(lesson.level) ?? 0
 	if (grade < 1 || lesson.strand !== "math" || skillGames(lesson).some(isRace)) return []
 	const id = RACES[grade - 1] ?? LAST_RACE
 	return SKILL_GAMES.filter((game) => game.id === id)
+}
+
+const formed = new WeakMap<CourseLesson, readonly Ready[]>()
+/** The games in which a math lesson's answers are made and not picked, where it has enough to ask. */
+function mathGames(lesson: CourseLesson): readonly Ready[] {
+	if (lesson.strand !== "math") return []
+	const known = formed.get(lesson)
+	if (known !== undefined) return known
+	const context = askFrom(1, "steady")
+	const games = MATH_GAMES.filter(({ spec }) => {
+		const asked = questionsFor(ofLesson(spec, lesson) as PlaySpec, context)
+		return asked.length >= (spec.rounds ?? ROUNDS_PER_GAME)
+	})
+	// its screens come with its level's part of the course; before that nothing is known
+	if (lesson.interactive?.screens) formed.set(lesson, games)
+	return games
 }
 
 const WORD_IDS: ReadonlySet<string> = new Set(WORD_GAMES.map(({ id }) => id))
@@ -167,17 +201,20 @@ function turnsOf(unit: CourseUnit): ReadonlyMap<string, readonly string[]> {
 		.forEach((lesson, i) => {
 			const ids = [
 				...skillGames(lesson),
+				...turned(mathGames(lesson), i),
 				...turned(wordGames(lesson), i + Math.floor(i / 4)).slice(0, 1),
 				...turned(STYLES, i + 3 * unit.number),
 			].map(({ id }) => id)
 			const beside = raceBeside(lesson).map(({ id }) => id)
+			const early = (gradeOfLevel(lesson.level) ?? 0) >= GOES_FOR
 			const words = ids.find((id) => WORD_IDS.has(id))
 			const others = ids.filter((id) => !WORD_IDS.has(id))
 			const wordy = words !== undefined && lesson.strand !== "math" && i % 4 === 3
 			const least = Math.min(...others.map((id) => led.get(id) ?? 0))
 			const lead = wordy ? words : others.find((id) => (led.get(id) ?? 0) === least)!
 			led.set(lead, least + 1)
-			all.set(lesson.id, [lead, ...ids.filter((id) => id !== lead), ...beside])
+			const rest = ids.filter((id) => id !== lead)
+			all.set(lesson.id, early ? [lead, ...beside, ...rest] : [lead, ...rest, ...beside])
 		})
 	return all
 }

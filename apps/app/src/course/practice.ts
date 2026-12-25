@@ -347,7 +347,7 @@ export const ofLesson = (spec: GameSpec, lesson: CourseLesson): GameSpec =>
 	isMoving(spec) &&
 	(spec.ask.from === "lesson" || spec.ask.from === "words") &&
 	spec.ask.lesson === undefined
-		? { ...spec, ask: { from: spec.ask.from, lesson: lesson.id } }
+		? { ...spec, ask: { ...spec.ask, lesson: lesson.id } }
 		: spec
 
 /** The practice games one lesson's skills call for, each with the codes that called for it. */

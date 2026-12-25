@@ -9,8 +9,24 @@ const whole = (value: number) => Math.round(value * SCALE)
 
 const divisor = (a: number, b: number): number => (b === 0 ? a : divisor(b, a % b))
 
-/** An amount as a child reads it. With `parts` 8 it is a count of eighths: 4 is 1/2, and 12 is 1 1/2. */
-export function amount(value: number, parts?: number): string {
+const RAISED = "⁰¹²³⁴⁵⁶⁷⁸⁹"
+/** 10 and −3 as 10⁻³ */
+const power = (base: number, value: number) =>
+	`${base}${value < 0 ? "⁻" : ""}${[...String(Math.abs(value))].map((c) => RAISED[Number(c)]).join("")}`
+/** Small raised numbers in words a voice can say: "10⁻³" is "10 to the power minus 3". */
+export const powersAloud = (text: string): string =>
+	text.replace(
+		/(?<=\d)(⁻?)([⁰¹²³⁴⁵⁶⁷⁸⁹]+)/g,
+		(_, minus: string, digits: string) =>
+			` to the power ${minus && "minus "}${[...digits].map((c) => RAISED.indexOf(c)).join("")}`,
+	)
+
+/**
+ * An amount as a child reads it. With `parts` 8 it is a count of eighths: 4 is 1/2, and 12 is 1 1/2. With
+ * `base` 10 it is a power of ten: 4 is 10⁴.
+ */
+export function amount(value: number, parts?: number, base?: number): string {
+	if (base !== undefined) return power(base, value)
 	const minus = value < 0 ? "−" : ""
 	const size = Math.abs(value)
 	if (parts === undefined) return minus + String(Number(size.toFixed(3)))
@@ -28,7 +44,12 @@ export const either = (names: readonly string[]): string =>
 /** How few of the values make a total, each as often as needed; Infinity when they can't. */
 export function fewest(target: number, values: readonly number[]): number {
 	const goal = whole(target)
-	const steps = [...new Set(values.map(whole))].filter((step) => step > 0)
+	if (goal === 0) return 0
+	const steps = [...new Set(values.map(whole))].filter((step) => step !== 0)
+	// adding up never has to go past the total; with numbers below zero it may, by a little
+	const signed = steps.some((step) => step < 0)
+	const far = Math.abs(goal) + 2 * Math.max(...steps.map(Math.abs))
+	const inside = (at: number) => (signed ? Math.abs(at) <= far : at < goal)
 	let reached = new Set([0])
 	const seen = new Set(reached)
 	for (let used = 1; reached.size > 0; used++) {
@@ -36,7 +57,7 @@ export function fewest(target: number, values: readonly number[]): number {
 		for (const at of reached)
 			for (const step of steps) {
 				if (at + step === goal) return used
-				if (at + step < goal && !seen.has(at + step)) next.add(at + step)
+				if (inside(at + step) && !seen.has(at + step)) next.add(at + step)
 			}
 		for (const at of next) seen.add(at)
 		reached = next
