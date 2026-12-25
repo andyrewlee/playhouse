@@ -196,7 +196,7 @@ export const CheckPage = Html.component({
 				h.h1.children(title),
 				sx(h.p, undefined, ps.muted).children(
 					days.length > 0
-						? "One day at a time, side by side. Ask as it is written and don't help, so you find out what stuck. Tap what you saw. You can change it any time. Only your family and the agents you connect can see it."
+						? `One day at a time, side by side. Ask as it is written and give one small hint at most, so you find out what stuck. ${days.some((d) => /\balone\b/.test(d.about)) ? "On the days your child works alone, print the pages from the guide, don't help, and mark the paper afterward. " : ""}Tap what you saw. You can change it any time. Only your family and the agents you connect can see it.`
 						: "Do these in play, a few at a time, never as a test. Tap what you saw today. You can change it any time. Only your family and the agents you connect can see it.",
 				),
 			),
