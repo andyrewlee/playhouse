@@ -12,7 +12,7 @@ In grade 5 your child plotted points in the first quadrant, and earlier this yea
 
 About 15 minutes.
 
-- Clear a patch of floor about 8 feet square. Lay two strips of painter's tape across it as the x-axis and y-axis. Along each strip, mark every one of your child's shoe lengths with a small sticky note, numbered −5 to 5, with 0 where the strips cross. One shoe length is one unit.
+- Clear a patch of floor about 8 feet square. Lay two strips of painter's tape across it as the x-axis and y-axis. Along each strip, mark every one of your child's shoe lengths with a small sticky note, numbered −5 to 5, with 0 where the strips cross. One shoe length is one unit. No room? Draw the grid on a big sheet of paper, one unit every 2 inches, with coins for stakes, and walk a small toy along it.
 - Four plastic cups to stand in as fence stakes.
 - Grid paper with axes drawn from −8 to 8 (several copies), a ruler, colored pencils, a coin, a pencil.
 - On an index card write the park map: (−5, 2), (3, 2), (3, −4), (−5, −4), "1 unit = 10 meters."

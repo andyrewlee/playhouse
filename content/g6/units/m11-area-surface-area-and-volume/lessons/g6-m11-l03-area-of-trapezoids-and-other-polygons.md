@@ -147,7 +147,7 @@ Your child writes a "main program" card for the sign: "1. Ask Helper A for the s
 
 **You need:** grid paper for each player, two dice, colored pencils
 
-Each player is building a garden on their own grid paper, and the goal is exactly 60 square units. Players take turns. On your turn, roll both dice, call the numbers a and b, and choose one shape to add, attached edge to edge to your garden: a rectangle a by b, a right triangle with legs a and b (half the area), or a trapezoid with parallel sides a and b and a height of 2. Draw it, say its area, and add it to your running total while the other player checks. If every choice would take you past 60, you plant nothing that turn. The first player to land on exactly 60 wins. Near the end, the shape is the real choice: a roll of 5 and 4 gives 20, 10 or 9.
+Each player is building a garden on their own grid paper, and the goal is exactly 60 square units. Players take turns. On your turn, roll both dice, call the numbers a and b, and choose one shape to add, attached edge to edge to your garden: a rectangle a by b, a right triangle with legs a and b (half the area), or a trapezoid with parallel sides a and b and a height of 2. Draw it, say its area, and add it to your running total while the other player checks. If every choice would take you past 60, you plant nothing that turn. The first player to land on exactly 60 wins; if nobody has after ten turns each, the closest to 60 wins. Near the end, the shape is the real choice: a roll of 5 and 4 gives 20, 10 or 9.
 
 ### Real Room Floor Plan (15 min)
 
