@@ -50,10 +50,26 @@ export interface SchoolKid {
 	readonly name: string
 	readonly level: LevelId
 	readonly state: Readonly<Record<string, unknown>>
+	/** The time zone the family is in, once their app has said. */
+	readonly zone?: string | undefined
 }
 
-const askedDay = (day: string | undefined, now: Date): string => {
-	const given = day ?? now.toISOString().slice(0, 10)
+/** The day it is where the family is: in the evening in America it is already tomorrow in UTC. */
+const dayIn = (now: Date, zone: string | undefined): string => {
+	try {
+		return new Intl.DateTimeFormat("en-CA", {
+			timeZone: zone ?? "UTC",
+			year: "numeric",
+			month: "2-digit",
+			day: "2-digit",
+		}).format(now)
+	} catch {
+		return now.toISOString().slice(0, 10)
+	}
+}
+
+const askedDay = (day: string | undefined, now: Date, zone: string | undefined): string => {
+	const given = day ?? dayIn(now, zone)
 	if (!isDay(given)) throw new NotSaved(`"${String(given)}" isn't a date. Write it as 2026-09-08.`)
 	return given
 }
@@ -108,7 +124,7 @@ export function planFor(
 	day?: string,
 	together?: Together,
 ): object {
-	const today = askedDay(day, now)
+	const today = askedDay(day, now, kid.zone)
 	const { level, units, child, nameOf } = read(course, kid)
 	const school = schoolDayOf(level, child, today)
 	const step = (s: Step) => ({
@@ -214,9 +230,9 @@ export function recordsFor(
 	now: Date,
 	range: { readonly from?: string | undefined; readonly to?: string | undefined },
 ): object {
-	const year = schoolYearOf(askedDay(range.to, now))
-	const from = askedDay(range.from ?? year.from, now)
-	const to = askedDay(range.to ?? year.to, now)
+	const year = schoolYearOf(askedDay(range.to, now, kid.zone))
+	const from = askedDay(range.from ?? year.from, now, kid.zone)
+	const to = askedDay(range.to ?? year.to, now, kid.zone)
 	const { log, lessons, units, strandOf } = read(course, kid)
 	const kept = ticked(log).filter((e) => e.day >= from && e.day <= to)
 	const hours = hoursOf(kept, from, to, strandOf)
@@ -264,7 +280,10 @@ export function markFor(
 	now: Date,
 	given: Marked,
 ): { readonly log: LogEntry[]; readonly said: string } {
-	const day = askedDay(given.day, now)
+	const day = askedDay(given.day, now, kid.zone)
+	// today somewhere on Earth: a school record has nothing in it that hasn't happened
+	if (!given.remove && day > dayIn(new Date(now.getTime() + 14 * 3_600_000), undefined))
+		throw new NotSaved(`${day} hasn't come yet. Mark it once it is done.`)
 	const { level, child, log, lessons, units } = read(course, kid)
 	const save = (entry: LogEntry): { log: LogEntry[]; said: string } => {
 		const at = now.toISOString()

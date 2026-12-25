@@ -15,6 +15,8 @@ export const PERSON_HEADER = `${CLAIM_PREFIX}person`
 export const AGENT_HEADER = `${CLAIM_PREFIX}agent`
 /** Where the app is, for links in an agent's answers. */
 export const APP_URL_HEADER = `${CLAIM_PREFIX}app-url`
+/** The time zone the parent's app is in, so an agent far away knows what day it is for the family. */
+export const ZONE_HEADER = `${CLAIM_PREFIX}zone`
 /** On a 401 from the server: the agent's sign-in has ended, so the door ends its grant. */
 export const SIGNED_OUT_HEADER = `${CLAIM_PREFIX}signed-out`
 

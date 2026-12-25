@@ -1,6 +1,12 @@
 import { describe, expect, test } from "bun:test"
 import { contentSecurityPolicy, scriptHash } from "@playhouse/infra/SecurityHeaders"
-import { AGENT_HEADER, CODE_PATH, PERSON_HEADER, PROVE_PATH } from "@playhouse/family/api"
+import {
+	AGENT_HEADER,
+	CODE_PATH,
+	PERSON_HEADER,
+	PROVE_PATH,
+	ZONE_HEADER,
+} from "@playhouse/family/api"
 import { THEME_SCRIPT } from "@playhouse/ui/theme-script"
 import { COOKIE, personIn, sessionCookie } from "../gate/Session.ts"
 import { handleSignIn, newCode } from "../gate/SignIn.ts"
@@ -96,7 +102,11 @@ describe("the library, open to anyone", () => {
 describe("/api", () => {
 	test("names the parent from the signed session alone", async () => {
 		const { env, seen } = around()
-		const forged = { [PERSON_HEADER]: "eve@example.com", [AGENT_HEADER]: "agent_x" }
+		const forged = {
+			[PERSON_HEADER]: "eve@example.com",
+			[AGENT_HEADER]: "agent_x",
+			[ZONE_HEADER]: "Mars",
+		}
 		expect((await handle(page("/api/family", { headers: forged }), env)).status).toBe(401)
 		expect(seen.server).toHaveLength(0)
 		await handle(page("/api/family", { headers: { ...forged, cookie: await signedIn() } }), env)
@@ -104,6 +114,12 @@ describe("/api", () => {
 		expect(asked.headers.get(PERSON_HEADER)).toBe("ada@example.com")
 		expect(asked.headers.has(AGENT_HEADER)).toBe(false)
 		expect(asked.headers.has("cookie")).toBe(false)
+		expect(asked.headers.has(ZONE_HEADER)).toBe(false)
+		const placed = Object.assign(page("/api/family", { headers: { cookie: await signedIn() } }), {
+			cf: { timezone: "America/Denver" },
+		})
+		await handle(placed, env)
+		expect(seen.server[1]!.headers.get(ZONE_HEADER)).toBe("America/Denver")
 	})
 
 	test("refuses other sites", async () => {

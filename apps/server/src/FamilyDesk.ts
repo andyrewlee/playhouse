@@ -56,6 +56,28 @@ const checkedWords = (interests: ReadonlyArray<string> | undefined, notes: strin
 		throw new NotSaved("Keep the notes to 2,000 letters or fewer.")
 }
 
+const BIRTH = /\b(?:born|birth ?(?:day|date)|date of birth|d\.?o\.?b)\b/iu
+const MONTH = "(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*"
+const DATE = new RegExp(
+	String.raw`\d{1,4}[-/.]\d{1,2}|\b(?:19|20)\d{2}\b|\b${MONTH}\.? \d|\b\d{1,2}(?:st|nd|rd|th)? (?:of )?${MONTH}`,
+	"iu",
+)
+const LAST_NAME = /\b(?:last|family|full) name(?: is|'s|:| =)|\bsurname\b/iu
+
+/** What an agent may not keep about a child, however it was asked to. */
+const checkedPrivate = (words: ReadonlyArray<string>) => {
+	for (const each of words) {
+		if (BIRTH.test(each) && DATE.test(each))
+			throw new NotSaved(
+				"Not saved: that has a birthdate in it, and Playhouse keeps none. Their level is enough. Leave the date out.",
+			)
+		if (LAST_NAME.test(each))
+			throw new NotSaved(
+				"Not saved: that has a last name in it, and Playhouse keeps none. A first name or nickname is enough.",
+			)
+	}
+}
+
 /** One family as a caller may use it. */
 export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 	const { store } = parts
@@ -68,7 +90,7 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 	const pictureNames = () => new Set(store.pictures().map((picture) => picture.name))
 	const schoolKid = (asked: string | undefined): SchoolKid & { readonly id: string } => {
 		const { id, name, level } = store.kidOf(asked)
-		return { id, name, level, state: store.state(id) }
+		return { id, name, level, state: store.state(id), zone: store.zone() }
 	}
 	return {
 		plan: async (asked, day) => {
@@ -121,24 +143,28 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 		updateKid: (asked, change) => {
 			mustWrite()
 			checkedWords(change.interests, change.notes)
+			checkedPrivate([...(change.interests ?? []), change.notes ?? ""])
 			const kid = store.kidOf(asked)
+			const level = change.level === undefined ? kid.level : levelOf(change.level)
+			// everything is checked before anything is saved
+			const given = Object.fromEntries(
+				Object.entries(change.subjects ?? {}).flatMap(([subject, asked]) =>
+					asked === undefined ? [] : [[subject, levelOf(asked)]],
+				),
+			)
+			if (change.subjects) {
+				if (!SUBJECT_LEVELS.includes(level))
+					throw new NotSaved("Subjects have grades of their own from Kindergarten up.")
+				for (const asked of Object.values(given))
+					if (!SUBJECT_LEVELS.includes(asked))
+						throw new NotSaved("A subject's grade is Kindergarten or higher.")
+			}
 			store.updateKid(kid.id, {
-				...(change.level === undefined ? {} : { level: levelOf(change.level) }),
+				level,
 				...(change.interests === undefined ? {} : { interests: change.interests }),
 				...(change.notes === undefined ? {} : { notes: change.notes }),
 			})
 			if (change.subjects) {
-				const level = change.level === undefined ? kid.level : levelOf(change.level)
-				if (!SUBJECT_LEVELS.includes(level))
-					throw new NotSaved("Subjects have grades of their own from Kindergarten up.")
-				const given = Object.fromEntries(
-					Object.entries(change.subjects).flatMap(([subject, asked]) =>
-						asked === undefined ? [] : [[subject, levelOf(asked)]],
-					),
-				)
-				for (const asked of Object.values(given))
-					if (!SUBJECT_LEVELS.includes(asked))
-						throw new NotSaved("A subject's grade is Kindergarten or higher.")
 				// Kept where the app's own Settings page keeps it, with the rest of the kid's settings.
 				const settings = (store.state(kid.id)["settings"] ?? {}) as {
 					setup?: { starts?: unknown; subjects?: object }
@@ -149,6 +175,16 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 					setup: { done: true, starts: {}, ...settings.setup, subjects },
 				})
 			}
+			// undo doesn't reach these, so what was there is said, to be put back if the parent wants it
+			const was = [
+				change.level !== undefined && level !== kid.level && `level: ${LEVEL_NAMES[kid.level]}`,
+				change.interests !== undefined &&
+					kid.interests.length > 0 &&
+					`interests: ${kid.interests.join(", ")}`,
+				change.notes !== undefined && kid.notes !== "" && `notes: ${kid.notes}`,
+			].filter((each) => each !== false)
+			if (was.length > 0)
+				return `Saved for ${kid.name}. Before, to put back if the parent wants it:\n- ${was.join("\n- ")}`
 			return `Saved for ${kid.name}.`
 		},
 		progress: (asked) => {

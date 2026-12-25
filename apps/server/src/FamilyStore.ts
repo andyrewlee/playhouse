@@ -267,6 +267,7 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 					"agents",
 					"pictures",
 					"code",
+					"zone",
 				])
 					sql.run(`DELETE FROM ${table}`)
 			}),
@@ -358,6 +359,14 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 			)
 		},
 		removePicture: (name: string) => sql.run("DELETE FROM pictures WHERE name = ?", name),
+
+		// ---- where the family is
+
+		zone: (): string | undefined => rows<{ name: string }>("SELECT name FROM zone")[0]?.name,
+		keepZone: (name: string) => {
+			if (rows<{ name: string }>("SELECT name FROM zone")[0]?.name !== name)
+				sql.run("INSERT OR REPLACE INTO zone (only, name) VALUES (1, ?)", name.slice(0, 80))
+		},
 
 		// ---- what the app keeps of a kid between devices
 

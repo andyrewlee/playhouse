@@ -53,6 +53,9 @@ describe("FamilySession", () => {
 			lessons: { id: string }[]
 		}
 		expect(found.lessons.map((l) => l.id)).toContain(LESSON.id)
+		// a level or unit there is none of is said, not answered with an empty list
+		expect(() => s.listLessons({ level: "Grade 20" })).toThrow("There is no level")
+		expect(() => s.listLessons({ unit: "k2-u99" })).toThrow("There is no unit")
 	})
 
 	test("edits a lesson into the family file only, and the course is unchanged", () => {

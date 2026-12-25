@@ -39,6 +39,8 @@ What can change for a kid:
 - Pictures: add_picture keeps the family's own (a drawing of their dog, a favorite dinosaur). Use one as "my:<name>" in screens, moving games and "questions" worksheets.
 - Games: every lesson already plays as ten moving games (by touch, keys or camera). set_games adds the family's own, put together from blocks: how the child moves, what the things do, what is asked, and who and what it looks like.
 
+Never keep a child's last name, birthdate or photo anywhere: not in notes, a lesson, a worksheet or a picture. A first name or nickname and a level are enough. If the parent gives you one, leave it out and say so.
+
 How to work:
 - Find things with list_lessons (words, or a code such as K.CC.4 or 3.OA.A.1), then read one with get_lesson, get_unit or get_level first.
 - Change the wrapping, not the skill: ids and standards stay. Re-theme around what the kid likes, change words, materials, screens, worksheets, games and guides.
@@ -436,7 +438,7 @@ const ListKids = Tool.make("list_kids", {
 
 const UpdateKid = Tool.make("update_kid", {
 	description:
-		"Keep what the parent tells you about a kid, so every later session knows it: what they like, notes on how they learn, the level they are on, or a grade for one subject when they are ahead or behind in it (subjects: math, english, or world for science and history; from Kindergarten up). A subject given the kid's own level goes back to it. Give only what changed; interests replace the list.",
+		"Keep what the parent tells you about a kid, so every later session knows it: what they like, notes on how they learn, the level they are on, or a grade for one subject when they are ahead or behind in it (subjects: math, english, or world for science and history; from Kindergarten up). A subject given the kid's own level goes back to it. Give only what changed. Interests and notes replace what is there, so read them in list_kids first and keep the parent's own words. undo doesn't reach these: the answer says what was there before. No last names, no birthdates.",
 	parameters: Schema.Struct({
 		kid,
 		level: opt(levelId),
@@ -513,7 +515,7 @@ const GetTeachingGuide = Tool.make("get_teaching_guide", {
 
 const AddPicture = Tool.make("add_picture", {
 	description:
-		'Keep one of the family\'s own pictures, to use as "my:<name>" wherever a picture key goes in screens, moving games and "questions" worksheets (which print SVG, PNG and JPEG, not WebP). Give an SVG as text, or a PNG, JPEG or WebP as base64. At most 256 KB. The same name again replaces it.',
+		'Keep one of the family\'s own pictures, to use as "my:<name>" wherever a picture key goes in screens, moving games and "questions" worksheets (which print SVG, PNG and JPEG, not WebP). Give an SVG as text, or a PNG, JPEG or WebP as base64. At most 256 KB. A drawing, a pet or a thing: never a photo of a child. The same name again replaces it, and the old one is gone for good.',
 	parameters: Schema.Struct({
 		name: Schema.String.annotate({
 			description: 'Lowercase letters, numbers and dashes, such as "rex" or "our-cat".',
@@ -532,7 +534,8 @@ const AddPicture = Tool.make("add_picture", {
 	.annotate(Tool.Idempotent, true)
 
 const RemovePicture = Tool.make("remove_picture", {
-	description: "Take away one of the family's own pictures. Refused while a lesson still shows it.",
+	description:
+		"Take away one of the family's own pictures, for good: undo doesn't bring it back. Refused while a lesson still shows it.",
 	parameters: Schema.Struct({ name: Schema.String }),
 	success: text,
 	failure: Problem,

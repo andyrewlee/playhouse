@@ -11,6 +11,7 @@ import {
 	PROVE_PATH,
 	Refused,
 	SIGNED_OUT_HEADER,
+	ZONE_HEADER,
 } from "@playhouse/family/api"
 import { NotSaved } from "@playhouse/family/session"
 import {
@@ -229,6 +230,9 @@ export const familyFetch = (sql: Sql, files: FamilyFiles, source: Source) =>
 				const proved = store.proveCode(yield* field("digest"))
 				return text(proved ? 200 : 403, proved ? "Proved" : "Refused")
 			}
+			// only the parent's own app says where the family is: an agent may be anywhere
+			const zone = yield* header(ZONE_HEADER)
+			if (zone !== undefined) store.keepZone(zone)
 			const pictureName = PICTURE_PATH.exec(path)?.[1]
 			if (pictureName !== undefined) {
 				const picture = store.picture(pictureName)

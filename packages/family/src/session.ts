@@ -323,12 +323,14 @@ export class FamilySession {
 	}): object {
 		const edits = this.edits()
 		const course = applyFamily(this.course, edits)
+		const inLevel = options.level?.trim() ? this.level(options.level).id : undefined
+		const inUnit = options.unit?.trim() ? this.unit(options.unit).id : undefined
 		const words = (options.search ?? "").toLowerCase().split(/\s+/).filter(Boolean)
 		const out: object[] = []
 		for (const level of course.levels) {
-			if (options.level && level.id !== options.level.trim()) continue
+			if (inLevel !== undefined && level.id !== inLevel) continue
 			for (const u of [...level.units].sort((a, b) => a.number - b.number)) {
-				if (options.unit && u.id !== options.unit.trim()) continue
+				if (inUnit !== undefined && u.id !== inUnit) continue
 				for (const l of [...u.lessons].sort(
 					(a, b) => (a.week ?? 0) - (b.week ?? 0) || a.order - b.order,
 				)) {

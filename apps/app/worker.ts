@@ -13,7 +13,7 @@ import {
 	contentSecurityPolicy,
 	scriptHash,
 } from "@playhouse/infra/SecurityHeaders"
-import { dropClaims, MCP_PATH, PERSON_HEADER } from "@playhouse/family/api"
+import { dropClaims, MCP_PATH, PERSON_HEADER, ZONE_HEADER } from "@playhouse/family/api"
 import type { Me } from "@playhouse/family/api"
 import { CONSENT_PATH } from "@playhouse/family/waiting"
 import type { WaitingStore } from "@playhouse/family/waiting"
@@ -90,6 +90,17 @@ const personOf = async (request: Request, env: Env): Promise<string | undefined>
 		? env.LOCAL_PERSON
 		: personIn(request, env.SESSION_SECRET, Date.now())
 
+/** The time zone Cloudflare places this request in. */
+const zoneOf = (request: Request): string | undefined => {
+	const place: unknown = "cf" in request ? request.cf : undefined
+	return typeof place === "object" &&
+		place !== null &&
+		"timezone" in place &&
+		typeof place.timezone === "string"
+		? place.timezone
+		: undefined
+}
+
 const api = async (request: Request, env: Env, url: URL): Promise<Response> => {
 	const reads = request.method === "GET" || request.method === "HEAD"
 	const site = request.headers.get("sec-fetch-site")
@@ -111,6 +122,8 @@ const api = async (request: Request, env: Env, url: URL): Promise<Response> => {
 	dropClaims(forwarded.headers)
 	forwarded.headers.delete("cookie")
 	forwarded.headers.set(PERSON_HEADER, person)
+	const zone = zoneOf(request)
+	if (zone !== undefined) forwarded.headers.set(ZONE_HEADER, zone)
 	const answer = await env.SERVER.fetch(forwarded)
 	if (answer.headers.has("cache-control")) return answer
 	const fresh = new Response(answer.body, answer)

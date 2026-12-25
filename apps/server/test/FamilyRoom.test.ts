@@ -6,6 +6,7 @@ import {
 	CONNECT_PATH,
 	PROVE_PATH,
 	SIGNED_OUT_HEADER,
+	ZONE_HEADER,
 } from "@playhouse/family/api"
 import { courses, family } from "./helpers.ts"
 
@@ -408,5 +409,41 @@ describe("an agent", () => {
 		})
 		expect((await tool("update_kid", { notes: "x".repeat(2001) })).failed).toBe(true)
 		expect((await tool("update_kid", { level: "college" })).text).toContain("There is no level")
+		// a call that is refused saves none of it
+		const half = await tool("update_kid", { interests: ["boats"], subjects: { math: "k1" } })
+		expect(half.failed).toBe(true)
+		expect((await json("/api/family")).kids[0].interests).toEqual(["trains"])
+		// what was there is said, because undo doesn't reach it
+		await tool("update_kid", { notes: "Loves birthday cake. Reads best before lunch." })
+		expect((await tool("update_kid", { notes: "Reads in 3/4 time." })).text).toContain(
+			"notes: Loves birthday cake.",
+		)
+	})
+
+	test("can't keep a birthdate or a last name", async () => {
+		const { json, tool } = await withAgent()
+		await json("/api/kids", "POST", mia)
+		for (const notes of [
+			"Born 3/14/2020.",
+			"Her birthday is March 14.",
+			"DOB: 2020-03-14",
+			"Last name: Lopez",
+			"Birthday on the 14th of March",
+		])
+			expect({ notes, failed: (await tool("update_kid", { notes })).failed }).toEqual({
+				notes,
+				failed: true,
+			})
+		expect((await json("/api/family")).kids[0].notes).toBe("")
+	})
+
+	test("knows what day it is for the family, from the parent's own app", async () => {
+		const { json, ask, tool, wait } = await withAgent()
+		await json("/api/kids", "POST", mia)
+		wait(16 * 3_600_000) // 2 in the morning on the 15th in UTC
+		const day = async () => JSON.parse((await tool("get_plan")).text).day
+		expect(await day()).toBe("2026-12-15")
+		await ask("/api/family", "GET", undefined, { [ZONE_HEADER]: "America/Los_Angeles" })
+		expect(await day()).toBe("2026-12-14")
 	})
 })
