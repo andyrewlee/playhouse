@@ -55,9 +55,9 @@
           { "type": "problem", "text": "A dwarf planet is about 410 million kilometers from the sun. On our scale, a million kilometers is a tenth of a meter. How far from the model sun does it go?", "answer": "box" },
           { "type": "problem", "text": "Jupiter is about 143,000 kilometers across and Earth is about 12,800. About how many Earths would fit side by side across Jupiter?", "answer": "box" },
           { "type": "problem", "text": "Put these in order from smallest to largest: the distance from Earth to the moon, the width of the sun, the width of Earth, the distance from Earth to the sun.", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "A poster shows Earth 2 centimeters wide and the sun 30 centimeters away. Is that distance to scale? Real numbers: Earth is about 12,800 kilometers wide and 150 million kilometers from the sun. Show how you know.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A poster shows Earth 2 centimeters wide and the sun 30 centimeters away. Is that distance to scale? Real numbers: Earth is about 12,800 kilometers wide and 150 million kilometers from the sun. Show how you know.", "answer": "lines", "lines": 3, "work": 0.8 },
           { "type": "problem", "text": "Draw a line across the page for the distance from the sun to Neptune (4,500 million kilometers). Mark where Earth (150 million) and Jupiter (780 million) go.", "answer": "space", "space": 1.1 },
-          { "type": "problem", "text": "Nico wants to make a model for the hallway, 10 meters long, that shows both the sizes and the distances to scale out to Neptune. What problem will he have? What would you advise?", "answer": "lines", "lines": 3 }
+          { "type": "problem", "text": "Nico wants to make a model for the hallway, 10 meters long, that shows both the sizes and the distances to scale out to Neptune. What problem will he have? What would you advise?", "answer": "lines", "lines": 3, "work": 0.8 }
         ]
       }
     ]

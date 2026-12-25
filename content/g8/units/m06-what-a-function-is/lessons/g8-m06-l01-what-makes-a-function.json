@@ -61,6 +61,7 @@
         "title": "What makes a function",
         "instructions_parent": "For problems 1 to 7, your child answers \"function\" or \"not a function\" and gives a reason; a quick mapping diagram counts. For 8 and 9 they fill in the outputs in the table.",
         "items": [
+          {"type": "info", "text": "Problems 1 to 7: is it a function? Say why."},
           {"type": "problem", "text": "x 1, 2, 3, 4 and y 3, 6, 9, 12", "answer": "lines", "lines": 1, "visual": {"kind": "table", "rows": [["x", "1", "2", "3", "4"], ["y", "3", "6", "9", "12"]], "min_cell": 0.6}},
           {"type": "problem", "text": "x 0, 1, 1, 2 and y 5, 6, 7, 8", "answer": "lines", "lines": 1, "visual": {"kind": "table", "rows": [["x", "0", "1", "1", "2"], ["y", "5", "6", "7", "8"]], "min_cell": 0.6}},
           {"type": "problem", "text": "x −2, −1, 1, 2 and y 4, 1, 1, 4", "answer": "lines", "lines": 1, "visual": {"kind": "table", "rows": [["x", "−2", "−1", "1", "2"], ["y", "4", "1", "1", "4"]], "min_cell": 0.6}},

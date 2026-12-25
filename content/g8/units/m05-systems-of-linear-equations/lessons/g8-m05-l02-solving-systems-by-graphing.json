@@ -61,6 +61,7 @@
         "title": "Solving systems by graphing",
         "instructions_parent": "Your child graphs both lines on each grid with a ruler, reads or estimates the crossing, and writes the crossing point and its check in both equations in the space beside the grid.",
         "items": [
+          {"type": "info", "text": "Graph both lines. Beside the grid, write the point where they cross and check it in both equations."},
           {"type": "problem", "text": "y = x + 2 and y = −x + 4", "answer": "none", "visual": {"kind": "coordinate", "size": 6, "min": -2}},
           {"type": "problem", "text": "Amara has $0 and saves $2 a week: y = 2x. Hiroshi already has $2 and saves $1 a week: y = x + 2. Graph both. When do they have the same amount?", "answer": "none", "visual": {"kind": "coordinate", "size": 6, "min": -2}},
           {"type": "problem", "text": "Wanjiru bought 8 pieces of fruit, x apples and y pears, with 2 more apples than pears: x + y = 8 and x − y = 2. Graph both to find how many of each.", "answer": "none", "visual": {"kind": "coordinate", "size": 6, "min": -2}},

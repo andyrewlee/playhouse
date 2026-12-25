@@ -62,16 +62,16 @@
         "title": "What a solution to a system means",
         "instructions_parent": "For problems 1 to 4 your child tests the point in both equations and writes a check mark or an X for each one. For 6 and 7 they graph both lines on the grid with a ruler.",
         "items": [
-          {"type": "problem", "text": "Haruto's block tower has 1 block and grows by 3 blocks a minute: y = 3x + 1. Aiyana's has 3 blocks and grows by 1 a minute: y = x + 3. Is (1, 4) a solution? What would it mean?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Zainab bought 7 pieces of fruit, x apples and y peaches, with twice as many peaches as apples: x + y = 7 and y = 2x. Could she have bought 2 apples and 5 peaches? Test (2, 5).", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Is (−1, 3) a solution of y = −2x + 1 and x + y = 2?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Is (0, −4) a solution of y = 5x − 4 and 3x − y = 4?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Haruto's block tower has 1 block and grows by 3 blocks a minute: y = 3x + 1. Aiyana's has 3 blocks and grows by 1 a minute: y = x + 3. Is (1, 4) a solution? What would it mean?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Zainab bought 7 pieces of fruit, x apples and y peaches, with twice as many peaches as apples: x + y = 7 and y = 2x. Could she have bought 2 apples and 5 peaches? Test (2, 5).", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Is (−1, 3) a solution of y = −2x + 1 and x + y = 2?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Is (0, −4) a solution of y = 5x − 4 and 3x − y = 4?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Make tables for y = 2x + 3 and y = 4x − 1 for x = 0 to 4. Which ordered pair solves the system?", "answer": "box", "box_width": 1.3, "visual": {"kind": "table", "rows": [["x", "0", "1", "2", "3", "4"], ["y = 2x + 3", "", "", "", "", ""], ["y = 4x − 1", "", "", "", "", ""]], "min_cell": 0.6}},
           {"type": "problem", "text": "Graph y = x and y = −x + 4. Where do they cross? Check it.", "answer": "box", "box_width": 1.3, "visual": {"kind": "coordinate", "size": 5, "min": -5}},
           {"type": "problem", "text": "Graph y = 2x − 3 and y = −x + 3. Where do they cross? Check it.", "answer": "box", "box_width": 1.3, "visual": {"kind": "coordinate", "size": 5, "min": -5}},
-          {"type": "problem", "text": "Keanu and his brother share 10 marbles, x for Keanu and y for his brother, so x + y = 10. They also want equal shares, y = x. Name a split that fits only the first rule, then the split that fits both.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Folake says (3, 2) solves y = x − 1 and y = 2x − 3, because 3 − 1 = 2. Is Folake right? Explain.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Make up your own bean-cup race: a start and an amount added each round for two cups, so that they tie at round 4 with 20 beans. Write both equations and check (4, 20) in each.", "answer": "lines", "lines": 2}
+          {"type": "problem", "text": "Keanu and his brother share 10 marbles, x for Keanu and y for his brother, so x + y = 10. They also want equal shares, y = x. Name a split that fits only the first rule, then the split that fits both.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Folake says (3, 2) solves y = x − 1 and y = 2x − 3, because 3 − 1 = 2. Is Folake right? Explain.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Make up your own bean-cup race: a start and an amount added each round for two cups, so that they tie at round 4 with 20 beans. Write both equations and check (4, 20) in each.", "answer": "lines", "lines": 3, "work": 1.0}
         ]
       }
     ]

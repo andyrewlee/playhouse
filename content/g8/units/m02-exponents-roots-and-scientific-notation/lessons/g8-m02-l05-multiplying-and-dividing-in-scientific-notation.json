@@ -59,6 +59,7 @@
         "title": "Multiplying and dividing in scientific notation",
         "instructions_parent": "Your child gives every answer in scientific notation unless the problem asks for standard form, and shows the steps in the work spaces.",
         "items": [
+          {"type": "info", "text": "Give each answer in scientific notation unless the problem asks for something else."},
           {"type": "problem", "text": "A stadium holds 52,000 fans. Write 52,000 in scientific notation.", "answer": "box", "box_width": 1.8},
           {"type": "problem", "text": "A cat flea is about 0.00308 meters long. Write 0.00308 in scientific notation.", "answer": "box", "box_width": 1.8},
           {"type": "problem", "text": "Write 7.1 × 10⁵ in standard form.", "answer": "box", "box_width": 1.8},

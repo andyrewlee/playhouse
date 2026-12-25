@@ -58,6 +58,7 @@
         "title": "Square roots and cube roots",
         "instructions_parent": "Your child solves or finds each one and checks at least three by multiplying in the work spaces. Remember that x² = a number has two solutions.",
         "items": [
+          {"type": "info", "text": "Solve or find each one."},
           {"type": "problem", "text": "Solve x² = 81.", "answer": "box", "box_width": 2.0},
           {"type": "problem", "text": "Solve x³ = 125.", "answer": "box", "box_width": 1.5},
           {"type": "problem", "text": "Joon-ho's square patio is made of 144 square tiles. How many tiles are along each side? (Find √144.)", "answer": "box", "box_width": 1.5},

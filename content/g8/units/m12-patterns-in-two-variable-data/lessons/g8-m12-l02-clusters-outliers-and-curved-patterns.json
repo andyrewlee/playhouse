@@ -72,7 +72,7 @@
           {"type": "problem", "text": "Find the outlier: (1, 12), (2, 15), (3, 17), (4, 21), (5, 4), (6, 27).", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Aisha's phone showed 100% battery at 0 hours of use, then 88% after 1 hour, 75% after 2, 64% after 3, 51% after 4 and 39% after 5. Describe the association fully.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Dev says: \"The 40-minute commute doesn't fit, so we should erase it before we study the data.\" What would you tell Dev?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Sketch a scatter plot with two clusters and a negative association overall. Then make up a situation it could show.", "answer": "lines", "lines": 1, "work": 1.0}
+          {"type": "problem", "text": "Sketch a scatter plot with two clusters and a negative association overall. Then make up a situation it could show.", "answer": "lines", "lines": 2, "work": 2.2}
         ]
       }
     ]

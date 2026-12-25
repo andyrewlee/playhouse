@@ -50,6 +50,7 @@
         "title": "Adding, subtracting and reading scientific notation",
         "instructions_parent": "Your child gives answers in scientific notation unless the problem asks for something else, shows the steps in the work spaces, and checks two answers with the calculator.",
         "items": [
+          {"type": "info", "text": "Give each answer in scientific notation unless the problem asks for something else."},
           {"type": "problem", "text": "(2.4 × 10⁶) + (5.1 × 10⁶)", "answer": "box", "box_width": 1.8, "work": 0.5},
           {"type": "problem", "text": "(8.3 × 10⁻⁴) − (2.1 × 10⁻⁴)", "answer": "box", "box_width": 1.8, "work": 0.5},
           {"type": "problem", "text": "(5 × 10⁵) + (3 × 10⁴)", "answer": "box", "box_width": 1.8, "work": 0.7},

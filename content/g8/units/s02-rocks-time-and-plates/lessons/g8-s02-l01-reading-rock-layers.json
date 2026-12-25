@@ -56,7 +56,7 @@
           { "type": "problem", "text": "What makes a good index fossil? Name two things.", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Cliff X shows, from the top down: clam, snail, coral. Cliff Y shows, from the top down: coral, sponge, trilobite. List all five living things from oldest to youngest.", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Draw a cliff with three layers. Add a stripe of once-melted rock that is younger than the lower two layers but older than the top one. Label the order in which things happened.", "answer": "space", "space": 1.8 },
-          { "type": "problem", "text": "A footprint is in a layer between two ash beds. The lower ash is 70 million years old and the upper is 66 million. What can you say about the age of the footprint?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "A footprint is in a layer between two ash beds. The lower ash is 70 million years old and the upper is 66 million. What can you say about the age of the footprint?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Lena says, \"We can use carbon dating to find the age of a trilobite.\" Trilobites died out about 250 million years ago. What would you tell her?", "answer": "lines", "lines": 3 },
           { "type": "problem", "text": "Earth is about 4.54 billion years old, but no rock that old has ever been found on Earth. How can both be true, and what did scientists date instead?", "answer": "lines", "lines": 3 }
         ]

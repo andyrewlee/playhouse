@@ -69,12 +69,12 @@
         "items": [
           {"type": "problem", "text": "An angle of 125° is reflected across a line. What does its image measure?", "answer": "box"},
           {"type": "problem", "text": "A corner shelf is a triangle with angles of 25°, 65° and 90°. Tariq turns it upside down, a 180° rotation, to fit a different corner. What are the angles of the shelf now?", "answer": "box", "box_width": 2.2},
-          {"type": "problem", "text": "Angle ABC is 35°, with ray BC turned 35° counterclockwise from ray BA. Rotate the angle 35° counterclockwise around B. Where does the image of ray BA land? What does the image angle measure?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Ingrid slides a straight piece of toy train track 4 cm sideways across the floor. Are its two rails still parallel to each other? Is each rail parallel to where it was?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "A line is rotated 180° around a point that is not on the line. How does the image compare with the original?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "A line is rotated 90° around a point. How does the image compare with the original?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Parallelogram ABCD has angle A = 75° and angle B = 105°. It is reflected across a line. What are angles A' and B'? Is the image a parallelogram? Why?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "On a map app, Oak Street and Elm Street are parallel. You turn the phone and the map rotates 30°. Are the streets on the screen still parallel? Did the angle where Main Street crosses Oak Street change?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Angle ABC is 35°, with ray BC turned 35° counterclockwise from ray BA. Rotate the angle 35° counterclockwise around B. Where does the image of ray BA land? What does the image angle measure?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Ingrid slides a straight piece of toy train track 4 cm sideways across the floor. Are its two rails still parallel to each other? Is each rail parallel to where it was?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A line is rotated 180° around a point that is not on the line. How does the image compare with the original?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A line is rotated 90° around a point. How does the image compare with the original?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Parallelogram ABCD has angle A = 75° and angle B = 105°. It is reflected across a line. What are angles A' and B'? Is the image a parallelogram? Why?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "On a map app, Oak Street and Elm Street are parallel. You turn the phone and the map rotates 30°. Are the streets on the screen still parallel? Did the angle where Main Street crosses Oak Street change?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Wanjiru draws a square, rotates it 45° and says, \"Now it's a diamond, so its angles aren't right angles anymore.\" What would you say?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Convince me: explain why the images of two parallel lines after a reflection can't meet.", "answer": "lines", "lines": 3}
         ]

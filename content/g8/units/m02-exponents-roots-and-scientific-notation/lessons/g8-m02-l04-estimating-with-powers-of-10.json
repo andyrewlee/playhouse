@@ -53,6 +53,7 @@
         "title": "Estimating with powers of 10",
         "instructions_parent": "For 1 to 4, your child writes each number as a single digit times a power of 10. For 5 to 10, they estimate and compare, using the work spaces.",
         "items": [
+          {"type": "info", "text": "Problems 1 to 4: write each number as a single digit times a power of 10."},
           {"type": "problem", "text": "Rafael's favorite music video has 4,200,000 views.", "answer": "box", "box_width": 1.6},
           {"type": "problem", "text": "A grain of sand is about 0.00063 meters across.", "answer": "box", "box_width": 1.6},
           {"type": "problem", "text": "875,000,000", "answer": "box", "box_width": 1.6},

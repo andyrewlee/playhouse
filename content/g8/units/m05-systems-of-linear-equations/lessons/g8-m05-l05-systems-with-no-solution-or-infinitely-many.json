@@ -60,14 +60,15 @@
         "title": "Systems with no solution or infinitely many",
         "instructions_parent": "For 1 to 5, your child decides by inspection or by comparing slopes and y-intercepts, and explains on the line. For 6 to 8, they solve in the work space and explain the result.",
         "items": [
-          {"type": "problem", "text": "On the same day at the same cafe, Freya's receipt says 2 juices and 1 bagel cost $7, and Arjun's says 2 juices and 1 bagel cost $9: 2x + y = 7 and 2x + y = 9. How many solutions? What does that tell you?", "answer": "lines", "lines": 1, "work": 0.5},
-          {"type": "problem", "text": "Bo-ra has $25 and saves $10 a week, and her brother has $40 and also saves $10 a week: y = 10x + 25 and y = 10x + 40. Will they ever have the same amount?", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "info", "text": "Problems 1 to 5: is there one solution, none or infinitely many? Say why."},
+          {"type": "problem", "text": "On the same day at the same cafe, Freya's receipt says 2 juices and 1 bagel cost $7, and Arjun's says 2 juices and 1 bagel cost $9: 2x + y = 7 and 2x + y = 9. How many solutions? What does that tell you?", "answer": "lines", "lines": 2, "work": 0.5},
+          {"type": "problem", "text": "Bo-ra has $25 and saves $10 a week, and her brother has $40 and also saves $10 a week: y = 10x + 25 and y = 10x + 40. Will they ever have the same amount?", "answer": "lines", "lines": 2, "work": 0.5},
           {"type": "problem", "text": "y = 3x − 1 and 6x − 2y = 2", "answer": "lines", "lines": 1, "work": 0.5},
-          {"type": "problem", "text": "Chidi's note says 1 sandwich and 4 apples cost $6. His sister's note for the same shop says 2 sandwiches and 8 apples cost $12: x + 4y = 6 and 2x + 8y = 12. Can you find the prices? Why or why not?", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "text": "Chidi's note says 1 sandwich and 4 apples cost $6. His sister's note for the same shop says 2 sandwiches and 8 apples cost $12: x + 4y = 6 and 2x + 8y = 12. Can you find the prices? Why or why not?", "answer": "lines", "lines": 2, "work": 0.5},
           {"type": "problem", "text": "y = x + 1 and y = −x + 1", "answer": "lines", "lines": 1, "work": 0.5},
           {"type": "problem", "text": "Solve by substitution: y = 2x + 4 and 6x − 3y = 9", "answer": "lines", "lines": 1, "work": 0.9},
           {"type": "problem", "text": "Solve by substitution: y = −2x + 3 and 4x + 2y = 6", "answer": "lines", "lines": 1, "work": 0.9},
-          {"type": "problem", "text": "Climbing gym A charges $6 for shoes plus $3 an hour, and gym B includes shoes but charges $5 an hour: y = 3x + 6 and y = 5x. How many solutions? Find it and say what it means.", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "Climbing gym A charges $6 for shoes plus $3 an hour, and gym B includes shoes but charges $5 an hour: y = 3x + 6 and y = 5x. How many solutions? Find it and say what it means.", "answer": "lines", "lines": 2, "work": 0.9},
           {"type": "problem", "text": "Write a second equation to go with y = 5x − 2 so that the system has (a) no solution, (b) infinitely many solutions, (c) exactly one solution.", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "Teddy says 2x + 3y = 6 and 4x + 6y = 15 has infinitely many solutions because the second equation is the first one doubled. Is Teddy right? Explain.", "answer": "lines", "lines": 2}
         ]

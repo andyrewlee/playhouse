@@ -55,6 +55,7 @@
         "title": "Solving problems with cylinders, cones and spheres",
         "instructions_parent": "Your child sketches the object in the work space, labels each part, finds each part's volume, and answers with a sentence. Use 3.14 for π.",
         "items": [
+          {"type": "info", "text": "Use 3.14 for π."},
           {"type": "problem", "text": "A medicine capsule is a cylinder with a radius of 2 mm and a length of 6 mm, with a hemisphere on each end. Find its volume.", "answer": "lines", "lines": 1, "work": 0.6},
           {"type": "problem", "text": "Hana's ice cream cone has a radius of 2 in and a height of 6 in, with a hemisphere scoop of radius 2 in on top. Find the total volume.", "answer": "lines", "lines": 1, "work": 0.6},
           {"type": "problem", "text": "A grain silo is a cylinder with a radius of 3 m and a height of 10 m, with a cone roof 2 m tall. Find its volume.", "answer": "lines", "lines": 1, "work": 0.6},

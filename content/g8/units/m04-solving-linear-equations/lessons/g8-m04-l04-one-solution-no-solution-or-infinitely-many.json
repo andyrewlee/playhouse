@@ -56,6 +56,7 @@
         "title": "One solution, no solution or infinitely many",
         "instructions_parent": "Your child writes an equation for each story, writes one solution, no solution or infinitely many in each box, proves it by simplifying in the work space, and gives the solution when there is exactly one.",
         "items": [
+          {"type": "info", "text": "Is there one solution, no solution or infinitely many? If there is one, give it. For a story, write an equation first."},
           {"type": "problem", "text": "3x + 4 = 3x + 4", "answer": "box", "box_width": 2.2, "work": 0.7},
           {"type": "problem", "text": "Greta's bike club charges $6 a ride and takes $1 off the total for members. Nikhil's club charges $6 a ride plus a $5 yearly fee. For how many rides do the clubs cost the same?", "answer": "box", "box_width": 2.2, "work": 0.7},
           {"type": "problem", "text": "Nadia's sunflower is 2 cm tall and grows 5 cm a week. A bean plant beside it is 14 cm tall and grows 2 cm a week. After how many weeks are they the same height?", "answer": "box", "box_width": 2.2, "work": 0.7},

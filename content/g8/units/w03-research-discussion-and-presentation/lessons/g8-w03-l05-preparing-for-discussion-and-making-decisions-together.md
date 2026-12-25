@@ -100,7 +100,7 @@ Your child answers on the printed page, with the article beside them. Items 7 an
 5. Kwame's book club planned a 20 minute discussion: 6 minutes for positions, 7 minutes for the strongest point against each view and 5 minutes to decide. How many minutes are left for wrapping up? If positions take 9 minutes instead, what should the tracker suggest?
 6. Match each job to a role: (a) "We haven't heard from Bao yet." (b) "Which paragraph is that from?" (c) "Three minutes until our decision deadline." (d) "So the decision is permanent standard time, and Elif disagreed because of evening light."
 7. Read the day 2 article and fill a prep card: a starting position, two pieces of evidence for each side with paragraph numbers, and two probing questions.
-8. Hold a discussion of the day 2 article that ends in a decision. Your child sets up the rules, goals, deadlines and roles, and acts as progress tracker without reminders.
+8. Hold a discussion of the day 2 article that ends in a decision. Set up the rules, goals, deadlines and roles, and act as progress tracker without reminders.
 
 **Answer key:**
 

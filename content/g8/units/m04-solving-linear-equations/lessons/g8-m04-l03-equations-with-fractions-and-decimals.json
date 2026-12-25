@@ -61,6 +61,7 @@
         "title": "Equations with fractions and decimals",
         "instructions_parent": "Your child writes an equation for each story, writes what they will multiply by (or that they'll keep the fractions or decimals), solves in the work space, writes the solution in the box and checks it exactly.",
         "items": [
+          {"type": "info", "text": "Solve each equation. For a story, write an equation first."},
           {"type": "problem", "text": "Aiyana spends a third of a gift card plus $2 in coins on a $6 book. How much was on the gift card?", "answer": "box", "box_width": 1.3, "work": 0.75},
           {"type": "problem", "text": "Oluwaseun's water jug is 3/4 full. Sofía's jug is the same size and 1/2 full, until Sofía pours in 2 more cups. Now the jugs hold the same amount. How many cups does a full jug hold?", "answer": "box", "box_width": 1.3, "work": 0.75},
           {"type": "problem", "text": "Farm stand A sells apples for $0.50 each plus $2.40 for a canvas bag. Farm stand B sells them for $0.30 each plus $3.20 for a basket. For how many apples do the two cost the same?", "answer": "box", "box_width": 1.3, "work": 0.75},

@@ -58,6 +58,7 @@
         "title": "Writing repeating decimals as fractions",
         "instructions_parent": "For each decimal your child writes x = the decimal, writes the right multiples one under the other, subtracts and gives the fraction in lowest terms in the box. They check each answer by dividing at the end.",
         "items": [
+          {"type": "info", "text": "Write each repeating decimal as a fraction in lowest terms."},
           {"type": "problem", "text": "0.888...", "answer": "box", "box_width": 1.4, "work": 0.75},
           {"type": "problem", "text": "Ngozi's spreadsheet shows 0.6363636364. If the block 63 repeats forever, what fraction is it?", "answer": "box", "box_width": 1.4, "work": 0.75},
           {"type": "problem", "text": "−0.555...", "answer": "box", "box_width": 1.4, "work": 0.75},

@@ -55,7 +55,7 @@
           { "type": "problem", "text": "A sea cliff has worn back 30 meters in 100 years. How many centimeters is that each year, on average?", "answer": "box" },
           { "type": "problem", "text": "A limestone step wears down 0.05 millimeters a year. How long will it take to wear down 1 centimeter?", "answer": "box" },
           { "type": "problem", "text": "Draw two valleys from above, one made by a small river over a long time and one made by a sudden giant flood. Label two differences.", "answer": "space", "space": 1.8 },
-          { "type": "problem", "text": "Mount St. Helens lost about 400 meters in a morning. The Colorado River cuts about 0.3 millimeters a year. How long would the river take to cut 400 meters? Which has changed Earth's surface more over all?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Mount St. Helens lost about 400 meters in a morning. The Colorado River cuts about 0.3 millimeters a year. How long would the river take to cut 400 meters? Which has changed Earth's surface more over all?", "answer": "lines", "lines": 3, "work": 0.8 },
           { "type": "problem", "text": "Why did other geologists doubt Bretz, and what kind of evidence helped to change their minds?", "answer": "lines", "lines": 3 },
           { "type": "problem", "text": "A fault moves 3 meters in one earthquake, and then nothing happens for 300 years. Aisha says, \"It moves 1 centimeter a year.\" Sam says, \"It moves 3 meters in a minute.\" Who is right? Explain.", "answer": "lines", "lines": 3 }
         ]

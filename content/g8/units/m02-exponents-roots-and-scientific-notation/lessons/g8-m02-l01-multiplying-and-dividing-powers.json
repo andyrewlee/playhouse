@@ -59,6 +59,7 @@
         "title": "Multiplying and dividing powers",
         "instructions_parent": "Your child writes each answer as one power in the box, and finds the value where the problem asks. For any they doubt, they write the factors out in the work space.",
         "items": [
+          {"type": "info", "text": "Write each answer as one power."},
           {"type": "problem", "text": "7² × 7⁵", "answer": "box", "box_width": 1.5, "work": 0.5},
           {"type": "problem", "text": "A paper company ships 10⁴ boxes, and each box holds 10³ sheets. How many sheets is that, as one power of 10?", "answer": "box", "box_width": 1.5, "work": 0.5},
           {"type": "problem", "text": "Hana folds a giant sheet of wrapping paper so it has 2⁹ layers, then unfolds 6 of the folds. How many layers are left? (Write it as one power and find its value.)", "answer": "box", "box_width": 1.8, "work": 0.6},

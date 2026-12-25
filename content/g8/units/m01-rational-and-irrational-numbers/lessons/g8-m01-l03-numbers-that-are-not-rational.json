@@ -61,6 +61,7 @@
         "title": "Numbers that are not rational",
         "instructions_parent": "Your child writes \"rational\" or \"irrational\" for each number and gives a one-line reason.",
         "items": [
+          {"type": "info", "text": "Is each number rational or irrational? Give a reason."},
           {"type": "problem", "text": "A square garden with an area of 81 square meters has sides √81 meters long.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "A square patio with an area of 80 square feet has sides √80 feet long.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Farah's puppy weighs 5.2 kilograms.", "answer": "lines", "lines": 1},

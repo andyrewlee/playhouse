@@ -57,6 +57,7 @@
         "title": "Zero and negative exponents",
         "instructions_parent": "Your child finds each value and writes it in the box, as a fraction or a decimal as it fits. For any they doubt, they build a short ladder in the work space.",
         "items": [
+          {"type": "info", "text": "Find each value."},
           {"type": "problem", "text": "4⁰", "answer": "box", "box_width": 1.3},
           {"type": "problem", "text": "3⁻²", "answer": "box", "box_width": 1.3},
           {"type": "problem", "text": "A sheet of paper is about 10⁻⁴ meters thick. Write 10⁻⁴ as a decimal.", "answer": "box", "box_width": 1.5},

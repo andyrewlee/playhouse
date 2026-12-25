@@ -77,7 +77,7 @@
     "worksheets": [
       {
         "title": "Boom, crash and the New Deal",
-        "instructions_parent": "The big graph stays away. For 2, offer graph paper if the space is small. In 4, ask your child to check each answer by working backward.",
+        "instructions_parent": "The big graph stays away. For 2, the grid is ready to plot on. In 4, ask your child to check each answer by working backward.",
         "items": [
           {
             "type": "problem",
@@ -88,9 +88,9 @@
           {
             "type": "problem",
             "text": "Draw a line graph of these unemployment figures. 1929, 3 percent. 1931, 16 percent. 1933, 25 percent. 1935, 20 percent. 1937, 14 percent. 1938, 19 percent. Label the high point.",
-            "answer": "space",
-            "space": 2.0,
-            "visual": {
+            "answer": "none",
+            "visual": [
+             {
               "kind": "table",
               "rows": [
                 [
@@ -112,7 +112,9 @@
                   "19"
                 ]
               ]
-            }
+            },
+              {"kind": "coordinate", "size": 10, "cell": 0.3, "x_start": 1929, "y_step": 3, "label_every": 2, "x_label": "Year", "y_label": "Unemployed (%)"}
+            ]
           },
           {
             "type": "problem",

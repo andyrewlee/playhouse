@@ -2169,6 +2169,17 @@ def paginate(blocks, first_avail, avail, item_gap=GAP):
     return pages or [[]]
 
 
+def too_long(blocks, pages, first_avail, avail, item_gap):
+    """The pages (from 1) whose items run past the foot: an item taller than a page has nowhere else to go."""
+    out = []
+    for p, idx in enumerate(pages):
+        used = sum(blocks[i].h for i in idx)
+        used += sum(item_gap for a, b in zip(idx, idx[1:]) if blocks[a].sep or blocks[b].number is not None)
+        if used > (avail if p else first_avail) + 0.5:
+            out.append(p + 1)
+    return out
+
+
 # A little smaller and closer together, tried in turn when that saves a nearly empty last page. Past 91% only
 # where the words stay at least SMALLEST points, which is Grades 1 to 3.
 TIGHTER = ((1, 0.75), (0.97, 0.75), (0.94, 0.7), (0.91, 0.65), (0.91, 0.5), (0.89, 0.5), (0.87, 0.5))
@@ -2234,7 +2245,9 @@ def spread_room(items, blocks_of, pages, first_avail, avail, item_gap):
 
     def fit(its):
         blocks = blocks_of(its)
-        return blocks, paginate(blocks, first_avail, avail, item_gap)
+        p = paginate(blocks, first_avail, avail, item_gap)
+        return blocks, p if len(too_long(blocks, p, first_avail, avail, item_gap)) <= long else [[]] * 99
+    long = len(too_long(blocks_of(items), pages, first_avail, avail, item_gap))
     for level in levels:
         more = [raised(it, level) for it in items]
         blocks, p = fit(more)
@@ -2300,6 +2313,8 @@ def draw_worksheet(c, L, ws):
     foot_top = FOOT_TOP + (len(notes) * NOTE_PT * 1.3 + 6 if notes else 0)
     body_top = TOP - 54 - 8
     blocks, pages, scale, item_gap = lay_out(L, ws, w, foot_top, body_top)
+    for p in too_long(blocks, pages, (body_top - foot_top) / scale, (body_top - FOOT_TOP) / scale, item_gap):
+        warn(f"{L['id']}: page {p} runs over its foot; give an item fewer lines or a smaller table")
     x1, w = x0 + w / scale, w / scale        # from here on, sizes are before scaling
     for p, idx in enumerate(pages):
         if p:

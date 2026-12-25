@@ -110,6 +110,7 @@
             "type": "problem",
             "text": "Seven friends choose an activity. Three want soccer first, then art, then chess. Two want chess, then art, then soccer. Two want art, then chess, then soccer. Which wins if you count first choices? Which wins with 2, 1 and 0 points? Which is nobody's last choice?",
             "answer": "lines",
+            "work": 1.0,
             "lines": 3
           },
           {

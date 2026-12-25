@@ -58,6 +58,7 @@
         "title": "Using the distributive property and like terms",
         "instructions_parent": "Your child writes an equation for each story, simplifies each side first, solves in the work space, writes the solution in the box and checks it in the original equation.",
         "items": [
+          {"type": "info", "text": "Solve each equation. For a story, write an equation first."},
           {"type": "problem", "text": "Kofi buys 2 matinee tickets and a $5 popcorn to go with each one. Ingrid buys 4 matinee tickets with a $6-off coupon. They pay the same. What does one ticket cost?", "answer": "box", "box_width": 1.3, "work": 0.75},
           {"type": "problem", "text": "On sale day, Tavita buys 4 team shirts at $3 off the regular price of each. Emeka pays the regular price for 1 shirt and $27 for cleats. They spend the same. What is the regular price of a shirt?", "answer": "box", "box_width": 1.3, "work": 0.75},
           {"type": "problem", "text": "Ravi's dog run is a rectangle 3 m wide and (y + 2) m long. Mei's dog run is a square with sides y m long. The two runs use the same length of fence. How long is a side of the square?", "answer": "box", "box_width": 1.3, "work": 0.75},

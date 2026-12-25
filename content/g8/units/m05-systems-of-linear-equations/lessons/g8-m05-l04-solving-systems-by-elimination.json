@@ -62,6 +62,7 @@
         "title": "Solving systems by elimination",
         "instructions_parent": "Your child solves each system by elimination in the work space unless the problem says otherwise, writes the answer in the box and checks it in both equations.",
         "items": [
+          {"type": "info", "text": "Solve each system by elimination."},
           {"type": "problem", "text": "Kwame and Mei read 11 books between them this month, and Kwame read 5 more than Mei: x + y = 11 and x − y = 5. How many did each read?", "answer": "box", "box_width": 1.4, "work": 1.0},
           {"type": "problem", "text": "2x + y = 10 and 3x − y = 15", "answer": "box", "box_width": 1.4, "work": 1.0},
           {"type": "problem", "text": "At a bakery, 3 muffins and 4 cookies cost $18, and 3 muffins and 1 cookie cost $9: 3x + 4y = 18 and 3x + y = 9. What does each cost?", "answer": "box", "box_width": 1.4, "work": 1.0},
@@ -71,7 +72,7 @@
           {"type": "problem", "text": "4x − y = 7 and 2x + 3y = 21", "answer": "box", "box_width": 1.4, "work": 1.0},
           {"type": "problem", "text": "3x + 2y = −4 and 3x − 2y = 16", "answer": "box", "box_width": 1.4, "work": 1.0},
           {"type": "problem", "text": "Lucía and her grandmother picked 31 tomatoes, and Lucía picked 9 more than her grandmother. Write a system and find how many each picked.", "answer": "box", "box_width": 1.4, "work": 1.0},
-          {"type": "problem", "text": "Dawit solved x + y = 8 and x − y = 2 by adding and wrote 2x = 6, so x = 3. Find the mistake and solve it.", "answer": "lines", "lines": 1, "work": 1.0}
+          {"type": "problem", "text": "Dawit solved x + y = 8 and x − y = 2 by adding and wrote 2x = 6, so x = 3. Find the mistake and solve it.", "answer": "lines", "lines": 2, "work": 1.0}
         ]
       }
     ]

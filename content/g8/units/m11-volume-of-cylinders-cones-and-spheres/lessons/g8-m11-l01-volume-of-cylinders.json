@@ -55,6 +55,7 @@
         "title": "Volume of cylinders",
         "instructions_parent": "Your child writes the radius first, finds the base area, then the volume. Give exact answers with π and approximate answers with 3.14.",
         "items": [
+          {"type": "info", "text": "When an answer has π in it, give it exactly with π, then estimate it with 3.14 for π."},
           {"type": "problem", "text": "A cylinder has a radius of 5 cm and a height of 4 cm. Find its volume.", "answer": "lines", "lines": 1, "work": 0.5},
           {"type": "problem", "text": "A cylinder has a radius of 2 in and a height of 7 in. Find its volume.", "answer": "lines", "lines": 1, "work": 0.5},
           {"type": "problem", "text": "A cylinder has a diameter of 10 cm and a height of 6 cm. Find its volume.", "answer": "lines", "lines": 1, "work": 0.5},

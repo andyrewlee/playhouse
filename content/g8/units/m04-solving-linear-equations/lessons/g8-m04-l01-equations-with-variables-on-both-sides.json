@@ -59,6 +59,7 @@
         "title": "Equations with variables on both sides",
         "instructions_parent": "Your child writes an equation for each story, solves every problem in its work space, writes the solution in the box and checks it in both sides. Read the stories aloud if that helps.",
         "items": [
+          {"type": "info", "text": "Solve each equation. For a story, write an equation first."},
           {"type": "problem", "text": "Wanjiru has 5 packs of stickers and 2 loose stickers. Tomás has 3 packs and 14 loose stickers. All the packs hold the same number, and the two friends have the same total. How many stickers are in a pack?", "answer": "box", "box_width": 1.3, "work": 0.75},
           {"type": "problem", "text": "Hiroshi buys 8 bags of apples and throws out 3 bruised ones. Fatima buys 5 bags of the same apples plus 9 loose ones. They end up with the same number of good apples. How many apples come in a bag?", "answer": "box", "box_width": 1.3, "work": 0.75},
           {"type": "problem", "text": "9y + 4 = 4y − 21", "answer": "box", "box_width": 1.3, "work": 0.75},

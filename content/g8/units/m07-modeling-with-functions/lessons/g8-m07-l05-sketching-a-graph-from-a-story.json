@@ -69,7 +69,7 @@
           {"type": "problem", "text": "Ravi rides his bike to a friend's house, stays an hour, then rides home faster. Sketch his distance from home.", "answer": "space", "space": 1.2},
           {"type": "problem", "text": "A phone at 20 percent charges quickly at first, then more slowly, and stays at 100 percent once full. Sketch the battery percent.", "answer": "space", "space": 1.2},
           {"type": "problem", "text": "A ball is dropped from a high window. Sketch its height over time.", "answer": "space", "space": 1.2},
-          {"type": "problem", "text": "Look at this sketch: up steeply, then flat, then down slowly to where it started. Write a story for it.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Look at this sketch: up steeply, then flat, then down slowly to where it started. Write a story for it.", "answer": "lines", "lines": 3, "visual": {"kind": "coordinate", "size": 10, "cell": 0.22, "hide_numbers": true, "x_label": "Time", "segments": [{"x1": 0, "y1": 0, "x2": 2, "y2": 7}, {"x1": 2, "y1": 7, "x2": 5, "y2": 7}, {"x1": 5, "y1": 7, "x2": 10, "y2": 0}]}},
           {"type": "problem", "text": "Sketch a graph with these features: increasing and linear from x = 0 to x = 4, then decreasing and nonlinear, getting less steep, until x = 10.", "answer": "space", "space": 1.2},
           {"type": "problem", "text": "Ellie says the dropped ball's graph is a straight line, because the ball just goes down. Convince Ellie she is wrong.", "answer": "lines", "lines": 3}
         ]

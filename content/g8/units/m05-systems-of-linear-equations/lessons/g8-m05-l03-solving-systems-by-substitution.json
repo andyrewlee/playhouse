@@ -60,6 +60,7 @@
         "title": "Solving systems by substitution",
         "instructions_parent": "Your child solves each system by substitution in the work space, writes the answer as an ordered pair in the box and checks it in both equations.",
         "items": [
+          {"type": "info", "text": "Solve each system by substitution."},
           {"type": "problem", "text": "Olu is 4 years older than his cousin Ingrid and 3 times her age. Let x be Ingrid's age and y be Olu's: y = x + 4 and y = 3x. How old is each?", "answer": "box", "box_width": 1.4, "work": 1.0},
           {"type": "problem", "text": "y = 4x − 1 and y = 2x + 7", "answer": "box", "box_width": 1.4, "work": 1.0},
           {"type": "problem", "text": "Rafael's class counted 15 pet cats and dogs, with twice as many dogs as cats. With x cats and y dogs, x + y = 15 and y = 2x. How many of each?", "answer": "box", "box_width": 1.4, "work": 1.0},
@@ -69,7 +70,7 @@
           {"type": "problem", "text": "y = (1/3)x + 2 and y = x − 4", "answer": "box", "box_width": 1.4, "work": 1.0},
           {"type": "problem", "text": "y = 0.5x + 1 and y = 2x − 2", "answer": "box", "box_width": 1.4, "work": 1.0},
           {"type": "problem", "text": "Tavita paid $11 for 2 notebooks and a pen, and a notebook costs $1 more than a pen: 2x + y = 11 and x − y = 1. First solve one equation for a variable, then find both prices.", "answer": "box", "box_width": 1.4, "work": 1.0},
-          {"type": "problem", "text": "Nkechi solved y = 2x + 1 and y = x + 5 by writing 2x + 1 = 5, so x = 2. Find Nkechi's mistake and solve the system.", "answer": "lines", "lines": 1, "work": 1.0}
+          {"type": "problem", "text": "Nkechi solved y = 2x + 1 and y = x + 5 by writing 2x + 1 = 5, so x = 2. Find Nkechi's mistake and solve the system.", "answer": "lines", "lines": 2, "work": 1.0}
         ]
       }
     ]

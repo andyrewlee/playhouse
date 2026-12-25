@@ -56,7 +56,7 @@
           { "type": "problem", "text": "In the dish, where did the water rise, and where did it sink? What part of Earth does each place stand for?", "answer": "lines", "lines": 2 },
           { "type": "choice", "text": "In the northern half of the world, which way does the spin of Earth bend a moving current?", "choices": ["to its left", "to its right"] },
           { "type": "problem", "text": "Draw the North Pacific gyre. Show its direction, and mark where the water is warm and where it is cold.", "answer": "space", "space": 1.9 },
-          { "type": "problem", "text": "Name two ways in which heat is carried from the equator toward the poles.", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Name two ways in which heat is carried from the equator toward the poles.", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Jonah says, \"My sink drains clockwise because we live north of the equator.\" Explain what's wrong with this.", "answer": "lines", "lines": 3 },
           { "type": "problem", "text": "Imagine that Earth stopped spinning but the sun still heated the equator most. How would the winds be different? What would stay the same? Draw or explain.", "answer": "space", "space": 1.7 }
         ]
