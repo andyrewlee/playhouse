@@ -12,8 +12,9 @@ import { Locator } from "effect/ui/testing"
 import { courseLevel } from "../../course/data"
 import { findLevel } from "../../data"
 import { emptyProgress, recordCheck, type Progress } from "../../engine/progress"
+import { DEFAULT_SETTINGS } from "../../engine/settings"
 import { checkDays } from "../../parent/checkDays"
-import { ProgressNotes, RecordCheck } from "../atoms"
+import { ProgressNotes, RecordCheck, Settings } from "../atoms"
 import { CheckPage, CheckPageEvents } from "./CheckPage"
 
 const run = <A>(effect: Effect.Effect<A, never, Scope.Scope>) =>
@@ -30,6 +31,7 @@ const scene = Effect.fnUntraced(function* (
 	progress: Progress = emptyProgress("k1"),
 ) {
 	const s = yield* HtmlScene.make(CheckPage, { level: "k1", ...props })
+	s.shared(Settings, { ...DEFAULT_SETTINGS, name: "Maya" })
 	return s.shared(ProgressNotes, progress)
 })
 
@@ -38,6 +40,7 @@ describe("Check page view (HtmlScene)", () => {
 		run(
 			Effect.gen(function* () {
 				const s = yield* HtmlScene.make(CheckPage, { level: "g3", unit: null, week: null })
+				s.shared(Settings, DEFAULT_SETTINGS)
 				s.shared(ProgressNotes, emptyProgress("g3"))
 				const text = Locator.textOf(s.root)
 				expect(text).toContain("Math day 1: ")
@@ -58,6 +61,7 @@ describe("Check page view (HtmlScene)", () => {
 					.slice(0, -1)
 					.reduce((kept, item) => recordCheck(kept, at, item, "got-it"), emptyProgress("g3"))
 				const s = yield* HtmlScene.make(CheckPage, { level: "g3", unit: null, week: null })
+				s.shared(Settings, DEFAULT_SETTINGS)
 				const last = day!.items.at(-1)!
 				const first = () => Locator.all(s.root, Locator.tag("details"))[0]?.attrs?.open
 				s.shared(ProgressNotes, before)
@@ -68,6 +72,25 @@ describe("Check page view (HtmlScene)", () => {
 				s.shared(ProgressNotes, recordCheck(before, at, last, "not-yet"))
 				expect(first()).toBe("")
 				s.expect(Locator.text("Next: ")).toHaveCount(1)
+			}),
+		))
+
+	test("a question is named as it is read, with the child's name and lessons by title", () =>
+		run(
+			Effect.gen(function* () {
+				const name = yield* scene({ unit: null, week: null })
+				name.expect(HtmlLocator.role("group", { name: /Maya! How many train cars/ })).toExist()
+				expect(Locator.textOf(name.root)).not.toContain("{{")
+				const of = findLevel("g2")!.units.find((u) =>
+					u.assessment.some((c) => /g2-l02-l05/.test(c.prompt)),
+				)!
+				const s = yield* HtmlScene.make(CheckPage, { level: "g2", unit: of.number, week: null })
+				s.shared(Settings, DEFAULT_SETTINGS).shared(ProgressNotes, emptyProgress("g2"))
+				const labels = Locator.all(s.root, HtmlLocator.role("group")).map((g) =>
+					String(g.attrs?.["aria-label"]),
+				)
+				expect(labels.length).toBeGreaterThan(5)
+				expect(labels.filter((l) => /g2-[a-z]\d\d|\]\(/.test(l))).toEqual([])
 			}),
 		))
 

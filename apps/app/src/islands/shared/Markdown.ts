@@ -140,6 +140,15 @@ export const Inline = <M>(
 	md = false,
 ): Array<View.Content<M> | string> => pieces(h, inlineTokens(named(text)), md)
 
+/** The same line as words alone, for a name a screen reader says: no marks, and names in place of ids. */
+export const inWords = (text: string): string => {
+	const words = (tokens: ReadonlyArray<InlinePiece>): string =>
+		tokens
+			.map((t) => (typeof t === "string" ? t : "children" in t ? words(t.children) : t.text))
+			.join("")
+	return words(inlineTokens(named(text)))
+}
+
 /** A block of Markdown. Headings start at `baseLevel` whatever level the source used, so a page's outline never skips one. */
 export const Markdown = <M>(h: Html.H<M>, text: string, baseLevel = 3) => {
 	const blocks = parseBlocks(text)

@@ -16,6 +16,7 @@ import { UiSchema } from "effect/ui"
 import { Html } from "effect/ui/html"
 import { ps } from "../../components/parentStyles"
 import { courseLevel } from "../../course/data"
+import { personalize } from "../../course/personalize"
 import { findLevel, findUnit } from "../../data"
 import {
 	checkKey,
@@ -25,10 +26,10 @@ import {
 	type Status,
 } from "../../engine/progress"
 import { checkDays, itemNumber } from "../../parent/checkDays"
-import { ProgressNotes, RecordCheck } from "../atoms"
+import { ProgressNotes, RecordCheck, Settings } from "../atoms"
 import { NotFoundView } from "../course/NotFoundPage"
 import { Crumbs } from "../shared/Crumbs"
-import { Inline } from "../shared/Markdown"
+import { Inline, inWords } from "../shared/Markdown"
 import { SlowNotes } from "../shared/SlowNotes"
 import { CheckGuide, Codes } from "../shared/TeachersEdition"
 import { sx } from "../sx"
@@ -118,7 +119,7 @@ export const CheckPage = Html.component({
 	model: Schema.Struct({ marked: Schema.Array(Schema.String) }),
 	message: CheckPageMessage,
 	events: CheckPageEvents,
-	reads: { progress: ProgressNotes },
+	reads: { progress: ProgressNotes, settings: Settings },
 }).make({
 	init: () => ({ marked: [] }),
 	update: {
@@ -163,15 +164,16 @@ export const CheckPage = Html.component({
 					: null
 		const row = (item: CheckItem) => {
 			const number = itemNumber(item.id)
+			const shown = personalize(item, h.reads.settings.name.trim(), "parent")
 			const status = progress.checks[checkKey(place, item.id)]
 			return sx(h.article, undefined, ps.card, styles.item, status !== undefined && styles[status])
 				.key(item.id)
 				.children(
 					number ? sx(h.p, undefined, ps.muted, ps.m0).children(`Item ${number}`) : null,
-					CheckGuide(h, item),
+					CheckGuide(h, shown),
 					ToggleGroup<CheckPageMessage>(h, {
 						key: item.id,
-						label: `Result for: ${item.prompt}`,
+						label: `Result for: ${inWords(shown.prompt)}`,
 						items: STATUS_ORDER.map((s) => ({ value: s, label: STATUS_LABEL[s] })),
 						value: status ? [status] : [],
 						// Pressing the answer that is already on keeps it.
@@ -185,13 +187,13 @@ export const CheckPage = Html.component({
 					status === "not-yet" &&
 						sx(h.p, undefined, styles.nextStep).children(
 							h.strong.children("Next: "),
-							...Inline(h, item.ifNotYet),
+							...Inline(h, shown.ifNotYet),
 						),
 					status === "got-it" &&
-						item.ifEasy &&
+						shown.ifEasy &&
 						sx(h.p, undefined, styles.nextStep).children(
 							h.strong.children("Stretch: "),
-							...Inline(h, item.ifEasy),
+							...Inline(h, shown.ifEasy),
 						),
 					Codes(h, item.standards),
 				)
