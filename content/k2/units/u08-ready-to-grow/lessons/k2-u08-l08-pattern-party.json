@@ -152,14 +152,14 @@
       {
         "type": "show",
         "say": "Red, red, blue is the part that repeats. Red, red, blue. Red, red, blue. The pattern code is A, A, B!",
-        "show": {"shape": "circle"}
+        "show": [{"token": "circle-red"}, {"token": "circle-red"}, {"token": "circle-blue"}]
       },
       {
         "type": "listen",
         "say": "Let's make that pattern with our bodies. Clap, clap, stomp! Clap, clap, stomp! Your turn!",
         "word": "clap clap stomp"
       },
-      {"type": "say-aloud", "say": "Clap, clap, stomp is like yellow, yellow, green!"},
+      {"type": "show", "say": "Clap, clap, stomp is like yellow, yellow, green!", "show": [{"token": "heart-yellow"}, {"token": "heart-yellow"}, {"token": "heart-green"}]},
       {
         "type": "pattern",
         "say": "Yellow, yellow, green, yellow, yellow... what comes next?",

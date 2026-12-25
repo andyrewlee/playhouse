@@ -100,7 +100,7 @@
       {
         "type": "show",
         "say": "Five apples are on a tree. Two apples fall down. Fewer apples are on the tree now.",
-        "show": {"picture": "apple"}
+        "show": [{"picture": "apple"}, {"picture": "apple"}, {"picture": "apple"}, {"picture": "apple"}, {"picture": "apple"}]
       },
       {
         "type": "count",
@@ -111,7 +111,7 @@
         "options": [2, 3, 5],
         "answer": 3
       },
-      {"type": "say-aloud", "say": "Two bugs sit on a leaf. Two more bugs crawl up."},
+      {"type": "show", "say": "Two bugs sit on a leaf. Two more bugs crawl up.", "show": [{"picture": "bug"}, {"picture": "bug"}, {"picture": "bug"}, {"picture": "bug"}]},
       {
         "type": "build",
         "say": "Show the story on the frame. How many bugs?",

@@ -78,7 +78,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "Cut a shape into 4 equal shares. Each share is a fourth. Another name for a fourth is a quarter.", "show": {"text": "4 equal shares = 4 fourths = 4 quarters"}},
+      {"type": "show", "say": "Cut a shape into 4 equal shares. Each share is a fourth. Another name for a fourth is a quarter.", "show": [{"model": {"kind": "fraction", "parts": 4, "shaded": 1, "as": "circle"}}, {"text": "4 equal shares = 4 fourths = 4 quarters"}]},
       {
         "type": "choose",
         "say": "A pizza is cut into 4 equal shares. What is each share called?",
@@ -111,8 +111,8 @@
       },
       {
         "type": "choose",
-        "say": "Two pizzas are the same size. One is cut into halves. One is cut into fourths. Which share is bigger?",
-        "options": [{"text": "a half"}, {"text": "a fourth"}],
+        "say": "Two pizzas are the same size. One is cut into halves. One is cut into fourths. Which pizza has the bigger blue share?",
+        "options": [{"model": {"kind": "fraction", "parts": 2, "shaded": 1, "as": "circle"}}, {"model": {"kind": "fraction", "parts": 4, "shaded": 1, "as": "circle"}}],
         "answer": 0,
         "hints": [
           "The pizzas are the same. One is shared by 2 people, one by 4 people. Who gets more?",
@@ -121,8 +121,8 @@
       },
       {
         "type": "order",
-        "say": "The pizzas are all the same size. Put the pieces in order from biggest to smallest.",
-        "items": [{"text": "a whole pizza"}, {"text": "half of a pizza"}, {"text": "a fourth of a pizza"}],
+        "say": "The pizzas are all the same size. Put the blue parts in order from biggest to smallest.",
+        "items": [{"model": {"kind": "fraction", "parts": 1, "shaded": 1, "as": "circle"}}, {"model": {"kind": "fraction", "parts": 2, "shaded": 1, "as": "circle"}}, {"model": {"kind": "fraction", "parts": 4, "shaded": 1, "as": "circle"}}],
         "hints": [
           "The whole pizza is not cut at all. Is it the biggest or the smallest?",
           "A half is one of 2 shares. A fourth is one of 4 shares. Which share is smaller?"

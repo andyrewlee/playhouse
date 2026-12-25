@@ -94,7 +94,7 @@
       {
         "type": "show",
         "say": "4 kids sit on the rug. And then 1 goes home.",
-        "show": {"picture": "kid"}
+        "show": [{"picture": "kid"}, {"picture": "kid"}, {"picture": "kid"}, {"picture": "kid"}]
       },
       {
         "type": "choose",

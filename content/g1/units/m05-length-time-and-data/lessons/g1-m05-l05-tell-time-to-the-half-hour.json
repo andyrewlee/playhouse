@@ -65,7 +65,7 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "The long hand points to 6. The short hand is halfway between 7 and 8. It is half past 7.", "show": {"text": "7:30"}},
+      {"type": "show", "say": "The long hand points to 6. The short hand is halfway between 7 and 8. It is half past 7.", "show": [{"model": {"kind": "clock", "hour": 7, "minute": 30}}, {"text": "7:30"}]},
       {
         "type": "choose",
         "say": "At half past 2, where does the long hand point?",
@@ -78,24 +78,28 @@
       },
       {
         "type": "choose",
-        "say": "The long hand points to 6. The short hand is halfway between 4 and 5. What time is it?",
-        "options": [{"text": "5:30"}, {"text": "4:30"}, {"text": "6:00"}],
+        "say": "Which clock says half past 4?",
+        "options": [
+          {"model": {"kind": "clock", "hour": 5, "minute": 30}},
+          {"model": {"kind": "clock", "hour": 4, "minute": 30}},
+          {"model": {"kind": "clock", "hour": 4, "minute": 0}}
+        ],
         "answer": 1,
         "hints": [
-          "Which number has the short hand already passed?",
-          "The short hand has passed 4 but not reached 5, so it is still the 4 hour. The long hand on 6 means half past."
+          "At half past, the long hand has gone halfway around. On which clocks does it point straight down to 6?",
+          "Half past 4 comes after 4 o'clock and before 5 o'clock. On which clock is the short hand between 4 and 5?"
         ],
         "praise": "The short hand passed 4, so it's half past 4."
       },
       {
-        "type": "choose",
-        "say": "The long hand points to 6. The short hand is halfway between 10 and 11. What time is it?",
-        "options": [{"text": "10:30"}, {"text": "11:30"}, {"text": "10:06"}],
-        "answer": 0,
+        "type": "model",
+        "say": "Set the clock to half past 10.",
+        "model": {"kind": "clock", "hour": 10, "minute": 30},
         "hints": [
-          "Has the short hand reached 11 yet, or only passed 10?",
-          "The hour is the number the short hand has passed. Half past is :30 on a digital clock."
-        ]
+          "First make it 10 o'clock. Then where does the long hand go for half past?",
+          "Half past is 30 minutes after the hour. Count by fives as you move the long hand down to 6."
+        ],
+        "praise": "The long hand is on 6, and the short hand is halfway from 10 to 11. That's half past 10."
       },
       {
         "type": "choose",

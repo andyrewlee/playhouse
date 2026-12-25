@@ -117,7 +117,7 @@
         "options": [{"letter": "s"}, {"letter": "p"}, {"letter": "t"}],
         "answer": 1
       },
-      {"type": "say-aloud", "say": "Next, Pip wants to swim like a fish!"},
+      {"type": "show", "say": "Next, Pip wants to swim like a fish!", "show": [{"picture": "fish"}]},
       {
         "type": "choose",
         "say": "Fish starts with fff. Tap the letter that says fff.",

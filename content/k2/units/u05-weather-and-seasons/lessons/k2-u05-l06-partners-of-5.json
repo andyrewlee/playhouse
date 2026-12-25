@@ -111,8 +111,9 @@
         "answer": 0
       },
       {
-        "type": "say-aloud",
-        "say": "There are 5 snowballs. 1 is in this hat. The rest are in the other hat."
+        "type": "show",
+        "say": "There are 5 snowballs. 1 goes in one hat. The rest go in the other hat.",
+        "show": [{"picture": "snowball"}, {"picture": "snowball"}, {"picture": "snowball"}, {"picture": "snowball"}, {"picture": "snowball"}]
       },
       {
         "type": "choose",

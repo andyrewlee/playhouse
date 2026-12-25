@@ -78,7 +78,7 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "Cut a shape into 2 equal shares. Each share is a half. 2 halves make the whole.", "show": {"text": "2 equal shares = 2 halves"}},
+      {"type": "show", "say": "Cut a shape into 2 equal shares. Each share is a half. 2 halves make the whole.", "show": [{"model": {"kind": "fraction", "parts": 2, "shaded": 1, "as": "circle"}}, {"text": "2 equal shares = 2 halves"}]},
       {
         "type": "choose",
         "say": "A pizza is cut into 2 equal shares. What is each share called?",
@@ -124,10 +124,10 @@
         "say": "Is the shape cut into halves or not?",
         "bins": [{"text": "Halves"}, {"text": "Not halves"}],
         "items": [
-          {"text": "2 shares, same size", "bin": 0},
+          {"model": {"kind": "fraction", "parts": 2, "shaded": 1, "as": "circle"}, "bin": 0},
           {"text": "2 shares, one big and one small", "bin": 1},
-          {"text": "3 shares, same size", "bin": 1},
-          {"text": "a circle cut straight through the middle", "bin": 0}
+          {"model": {"kind": "fraction", "parts": 3, "shaded": 1, "as": "circle"}, "bin": 1},
+          {"model": {"kind": "fraction", "parts": 2, "shaded": 1, "as": "bar"}, "bin": 0}
         ],
         "hints": [
           "Halves means 2 shares, and they must be the same size. Check both things.",

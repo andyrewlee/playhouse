@@ -122,7 +122,7 @@
         ],
         "praise": "You clapped the beats in your name.",
         "parentCard": "Clap your child's name together. Cheer when they clap.",
-        "show": {"picture": "girl"}
+        "show": {"text": "{{child_name}}"}
       },
       {
         "type": "choose",

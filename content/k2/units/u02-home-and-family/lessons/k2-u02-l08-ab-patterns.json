@@ -111,7 +111,7 @@
       {
         "type": "show",
         "say": "A pattern takes turns. Red, blue, red, blue.",
-        "show": {"shape": "circle"}
+        "show": [{"token": "circle-red"}, {"token": "circle-blue"}, {"token": "circle-red"}, {"token": "circle-blue"}]
       },
       {
         "type": "pattern",

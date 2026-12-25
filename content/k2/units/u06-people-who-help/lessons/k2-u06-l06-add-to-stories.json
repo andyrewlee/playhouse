@@ -100,7 +100,7 @@
         "options": [2, 3],
         "answer": 3
       },
-      {"type": "show", "say": "2 ducks swim. And then 2 more come!", "show": {"picture": "duck"}},
+      {"type": "show", "say": "2 ducks swim. And then 2 more come!", "show": [{"picture": "duck"}, {"picture": "duck"}, {"picture": "duck"}, {"picture": "duck"}]},
       {
         "type": "choose",
         "say": "2 ducks and then 2 more. How many now?",

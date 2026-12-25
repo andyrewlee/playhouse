@@ -66,7 +66,7 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "The long hand points to 12. The short hand points to 4. It is 4 o'clock.", "show": [{"picture": "clock"}, {"text": "4:00"}]},
+      {"type": "show", "say": "The long hand points to 12. The short hand points to 4. It is 4 o'clock.", "show": [{"model": {"kind": "clock", "hour": 4, "minute": 0}}, {"text": "4:00"}]},
       {
         "type": "choose",
         "say": "Which hand tells the hour?",
@@ -79,24 +79,28 @@
       },
       {
         "type": "choose",
-        "say": "The long hand points to 12. The short hand points to 7. What time is it?",
-        "options": [{"text": "7:00"}, {"text": "12:00"}, {"text": "12:07"}],
+        "say": "Which clock says 7 o'clock?",
+        "options": [
+          {"model": {"kind": "clock", "hour": 7, "minute": 0}},
+          {"model": {"kind": "clock", "hour": 12, "minute": 35}},
+          {"model": {"kind": "clock", "hour": 6, "minute": 0}}
+        ],
         "answer": 0,
         "hints": [
           "Which hand tells the hour, the long one or the short one?",
-          "The short hand points to the hour. When the long hand is on 12, the minutes part is :00."
+          "The short hand points to the hour. On which clock is the short hand right on 7?"
         ],
         "praise": "The short hand tells the hour. It's 7 o'clock."
       },
       {
-        "type": "choose",
-        "say": "The short hand points to 2. The long hand points to 12. What time is it?",
-        "options": [{"text": "12:00"}, {"text": "2:00"}, {"text": "2:12"}],
-        "answer": 1,
+        "type": "model",
+        "say": "Set the clock to 2 o'clock.",
+        "model": {"kind": "clock", "hour": 2, "minute": 0},
         "hints": [
-          "Look at the short hand first. What number does it point to?",
-          "The long hand on 12 means exactly the hour, so the time ends in :00."
-        ]
+          "Which hand has to move to 2, the short one or the long one?",
+          "At an o'clock time the long hand stays straight up. How many hours on from 12 is 2 o'clock?"
+        ],
+        "praise": "Short hand on 2, long hand straight up. That's 2 o'clock."
       },
       {
         "type": "choose",

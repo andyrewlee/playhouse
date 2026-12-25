@@ -114,7 +114,7 @@
       {
         "type": "show",
         "say": "Patterns repeat. Listen: sun, cloud, cloud, sun, cloud, cloud. The part that repeats is sun, cloud, cloud.",
-        "show": {"picture": "sun"}
+        "show": [{"picture": "sun"}, {"picture": "cloud"}, {"picture": "cloud"}, {"picture": "sun"}, {"picture": "cloud"}, {"picture": "cloud"}]
       },
       {
         "type": "pattern",
@@ -155,7 +155,7 @@
       {
         "type": "show",
         "say": "This pattern has three different things: star, circle, triangle. Then it starts again.",
-        "show": {"shape": "star"}
+        "show": [{"shape": "star"}, {"shape": "circle"}, {"shape": "triangle"}]
       },
       {
         "type": "pattern",
@@ -171,7 +171,7 @@
         "options": ["snowman", "mitten", "snowflake"],
         "answer": 2
       },
-      {"type": "say-aloud", "say": "The pattern is sun, sun, cloud, sun, sun, cloud."},
+      {"type": "show", "say": "The pattern is sun, sun, cloud, sun, sun, cloud.", "show": [{"picture": "sun"}, {"picture": "sun"}, {"picture": "cloud"}, {"picture": "sun"}, {"picture": "sun"}, {"picture": "cloud"}]},
       {
         "type": "order",
         "say": "Build the part that repeats, in order.",

@@ -92,12 +92,12 @@
       {
         "type": "show",
         "say": "To compare, line up the ends at the start. Then look at the other end.",
-        "show": {"picture": "carrot"}
+        "show": [{"picture": "carrot", "size": 0.6}, {"picture": "carrot"}]
       },
       {
         "type": "show",
         "say": "The one that goes farther is longer. The other one is shorter.",
-        "show": {"picture": "pencil"}
+        "show": [{"picture": "pencil", "size": 0.6}, {"picture": "pencil"}]
       },
       {
         "type": "choose",

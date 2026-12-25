@@ -113,21 +113,21 @@
         "say": "Which one has /i/ in the middle?",
         "options": [{"picture": "mop"}, {"picture": "lid"}, {"picture": "rug"}],
         "answer": 1,
-        "hints": ["Say each name slowly and stop in the middle. Which vowel do you hear?", "The /i/ sound is the start of itch. Which name has itch in the middle?"]
+        "hints": ["Say each name slowly and stop in the middle. Which vowel do you hear?", "The /i/ sound is the start of itch. Which name has that sound in the middle?"]
       },
       {
         "type": "choose",
         "say": "Which one has /e/ in the middle?",
         "options": [{"picture": "cup"}, {"picture": "cat"}, {"picture": "bed"}],
         "answer": 2,
-        "hints": ["Stretch each name like a rubber band. What sound is in the middle?", "The /e/ sound is the start of egg. Which name has it?"]
+        "hints": ["Stretch each name like a rubber band. What sound is in the middle?", "The /e/ sound is the start of egg. Which name has that sound in the middle?"]
       },
       {
         "type": "choose",
         "say": "Which one has /u/ in the middle?",
         "options": [{"picture": "hut"}, {"picture": "net"}, {"picture": "map"}],
         "answer": 0,
-        "hints": ["Say each name slowly. What vowel sound is in the middle?", "The /u/ sound is the start of up. Which name has up in the middle?"]
+        "hints": ["Say each name slowly. What vowel sound is in the middle?", "The /u/ sound is the start of up. Which name has that sound in the middle?"]
       },
       {
         "type": "choose",
