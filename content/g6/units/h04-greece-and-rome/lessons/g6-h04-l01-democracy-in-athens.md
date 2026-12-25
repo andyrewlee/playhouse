@@ -113,7 +113,7 @@ It's strange to hold one of those pieces and think about what it is. It's a scra
 
 ### Step 3. Try: sign the shard (10 min)
 
-**Do:** Each person at home writes the name of a made-up villain, or a food to be banned from the table for ten days, on a scrap. Mix, count and announce. Don't use the names of real people you know.
+**Do:** Each person at home writes the name of a made-up villain, or a food to be banned from the table for ten days, on a scrap. If there are only two or three of you, write five scraps each: many votes from few hands, as in the well. Mix, count and announce. Don't use the names of real people you know.
 
 **Say:** "How did it feel to be on the losing side? Was a reason needed? Would you like one to be?"
 

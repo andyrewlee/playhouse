@@ -164,7 +164,7 @@ Your child works alone, with maps, voices and passage put away. Read them proble
 ## If your child needs more support
 
 - Use three places, Egypt, Kush and the lands to the south, and three goods: grain, gold and ivory.
-- Try perspective on a family event first. "Tell me about the move as I'd tell it. Now as the cat would."
+- Try perspective on a family event first. "Tell me about this morning as I'd tell it. Now as a cat would."
 - Make a strip with four pictures for problem 4 and shuffle it once a day.
 
 ## If your child is ready for more

@@ -23,7 +23,7 @@ About 10 minutes.
 
 - **Warm-up:** "Aunt Teodora's ad says 'tiny, old, dented car'. Will anyone call? What words would you use instead, without telling a single lie?"
 - **Ask, don't tell:** "What do these words have in common? What's the plain meaning?" "Which feels positive, which negative, which plain?" "Who would use this word, and why?" "What does the writer want you to think by choosing it?" "Which word would you put in a thank-you note? In a complaint?"
-- **If your child is stuck:** Put the word in a sentence about your child: "You are so nosy." "You are so curious." Ask "Which would you rather hear?" Then ask about the denotation on its own: "Forget the feeling. What do both words say you do?" Then have your child use the word in a sentence of their own.
+- **If your child is stuck:** Put the word in a sentence about yourself, not your child: "I'm so nosy." "I'm so curious." Ask "Which one am I proud of?" Then ask about the denotation on its own: "Forget the feeling. What do both words say you do?" Then have your child use the word in a sentence of their own.
 - **When they get it right:** "Convince me that stubborn is more negative than determined." Then play the skeptic: "Someone says these are synonyms, so it doesn't matter which one you use. What would you say?" (They share a denotation, but the connotation changes how readers feel, and that can change the whole message.)
 - **Come back to it:** Tomorrow, read one label together and find a word chosen for its feeling. Next week, when your child describes a friend, a character or a game, ask "Is there a word that says that more exactly, or more kindly?"
 
@@ -116,7 +116,7 @@ Pretend a school is testing a program that scores teachers' comments. Write a wo
 
 ## Common mistakes and fixes
 
-- **Treating synonyms as swappable (calling a polite guest nosy).** Say the word to your child about themself and watch their face: "You're so nosy." The face shows the connotation.
+- **Treating synonyms as swappable (calling a polite guest nosy).** Have your child say it to you, "You're so nosy," and watch your face. Your face shows the connotation. Don't turn it round: words like *lazy* and *stubborn* may be ones they have heard about themself.
 - **Mixing up denotation and connotation.** Two lines on paper for every set: "What it means:" and "How it feels:".
 - **Thinking the middle of the word line has one right answer.** Keep the ends firm and accept any middle order with a reason.
 - **Missing connotation while reading.** Ask "Why this word and not a plainer one?" and have your child swap in the plain word aloud to hear what changes.

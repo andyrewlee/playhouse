@@ -153,4 +153,4 @@ Spread the strategy cards face up. Shuffle the sentence cards. On your turn, fli
 
 ## Connect to life
 
-Point out how people switch: a coach in a pep talk and in a TV interview, a relative at home and on a work call. Before your child sends an email to a coach or a contest entry, have them check it against the watch list card. And enjoy your family's own speech: a grandparent's words from where they grew up are part of what makes English rich.
+Point out how people switch: a coach in a pep talk and in a TV interview, a relative at home and on a work call. Before your child sends an email to a coach or a contest entry, have them check it against the watch list card. One house rule helps: check your own writing, and leave other people's talk alone unless they ask. And enjoy your family's own speech: a grandparent's words from where they grew up are part of what makes English rich.

@@ -53,7 +53,7 @@ About 10 minutes.
 
 ### Step 3. Predict and test: provinces and pay (14 min)
 
-**Do:** Lay out 9 provinces. Each pays 2 coins a year. An army costs 3 coins. Each year count the coins, buy as many whole armies as you can, then roll the die for attackers. If the roll is *higher* than your number of armies, you lose a province. First your child predicts what will happen in five years with 9 provinces. Then say, "A civil war! You lose one province," and play on from 8 for up to 12 years.
+**Do:** Lay out 9 provinces. Each pays 2 coins a year. An army costs 3 coins a year, and leftover coins can't be saved. Each year count the coins, buy as many whole armies as you can, then roll the die for attackers. If the roll is *higher* than your number of armies, you lose a province. First your child predicts what will happen in five years with 9 provinces. Then say, "A civil war! You lose one province," and play on from 8 for up to 12 years.
 
 **Say:** "What happened at 9? What happened after 8? What's going on?"
 

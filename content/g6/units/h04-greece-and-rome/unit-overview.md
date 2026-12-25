@@ -10,6 +10,8 @@ Judaism and Christianity are explained by what their followers believe and do. S
 
 Expect about four weeks: a lesson a week, three days each, about 45 minutes a day. This is the final unit of the year's ancient history, so the writing goes a step further, to a full argument with a rival view.
 
+On Day 3 your child can answer aloud while you write, four problems at a sitting. A child who finds them easy can do only problems 5 to 8. If a reading passage is marked as harder than most, you can do the first reading aloud yourself.
+
 ## Lessons at a glance
 
 | Lesson | What your child learns | Codes |

@@ -10,6 +10,8 @@ By the end, your child should be slow to say that one thing "caused" a civilizat
 
 Allow about four weeks at a lesson a week, with three days of about 45 minutes for each. The unit starts where the last one ended, with the map of villages and rivers.
 
+On Day 3 your child can answer aloud while you write, four problems at a sitting. A child who finds them easy can do only problems 5 to 8. If a reading passage is marked as harder than most, you can do the first reading aloud yourself.
+
 ## Lessons at a glance
 
 | Lesson | What your child learns | Codes |

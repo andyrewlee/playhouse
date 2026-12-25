@@ -163,7 +163,7 @@ Put away the plate, slips and passage. Leave ten beans on the table for problem 
 
 ## Common mistakes and fixes
 
-- **"The pyramids were built by slaves."** Films have shown it for a century. Lay out the clues: bakeries, meat bones, tombs near the king, team names. Ask, "Does that fit? What does it leave open?"
+- **"The pyramids were built by slaves."** Films have shown it for a century. Lay out the clues: bakeries, meat bones, tombs near the king, team names. Ask, "Does that fit? What does it leave open?" If your child is thinking of Moses, the Bible speaks of bricks and store cities, not pyramids, and that story is usually set more than 1,000 years after the Great Pyramid.
 - **"The flood was a disaster."** On the news, floods are. Go back to a low-flood card and ask which the farmers feared more. Then look at a high one. The answer is "the wrong size of flood".
 - **"Egyptians were obsessed with death."** Tombs were in the dry desert, so they lasted. Homes were by the river, in mud brick, and washed away. Ask, "Which evidence did the land keep?"
 

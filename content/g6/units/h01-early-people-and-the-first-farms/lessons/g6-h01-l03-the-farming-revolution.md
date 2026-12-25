@@ -117,7 +117,7 @@ No one at Abu Hureyra left a written account of any of this, because writing had
 
 ### Step 2. Read: What the Toes Knew (14 min)
 
-**Do:** This text is harder than most, so read it twice. Take turns. Stop after "What could do that to a person?" and let your child guess. Then both of you kneel and try the grinding move for one minute. After the end, your child rereads the paragraph that begins "If farming was so hard" alone and draws it as a loop of arrows.
+**Do:** This text is harder than most, so read it twice. Take turns. Stop after "What could do that to a person?" and let your child guess. Then anyone whose knees allow it kneels and tries the grinding move for one minute. After the end, your child rereads the paragraph that begins "If farming was so hard" alone and draws it as a loop of arrows.
 
 **Say:** "Now read on. Which clue told them it was a daily job and not a bad accident?" Later: "What does the last line mean? Who got the good of farming, and who paid for it?"
 

@@ -12,7 +12,7 @@ Two short activities can be done in any spare half hour. The project closes the 
 
 **You need:** a fairy tale that everyone knows, slips with names, paper, a timer
 
-Put a character on trial: did Goldilocks do wrong? Draw lots for who speaks for her and who against. If there are only two of you, let toys sit on the jury and speak for them. Each side has two minutes, and must use evidence from the story. The jury votes in secret. Then change the rule: this time everyone must agree. What happens to the talk? Which way of deciding was fairer?
+Put a character on trial: did Goldilocks do wrong? Someone from a film you've all seen works too. Draw lots for who speaks for her and who against. If there are only two of you, let toys sit on the jury and speak for them. Each side has two minutes, and must use evidence from the story. The jury votes in secret. Then change the rule: this time everyone must agree. What happens to the talk? Which way of deciding was fairer?
 
 **Make it easier:** Give each speaker three facts on cards.
 

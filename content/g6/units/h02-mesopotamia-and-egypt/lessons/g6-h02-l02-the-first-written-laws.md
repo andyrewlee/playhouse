@@ -196,7 +196,7 @@ One player is the lawmaker and has two minutes to write a one-sentence law about
 
 **You need:** thick paper or cardboard, a marker
 
-Carve your household's five most important rules on a "stone". Each member votes on every rule before it goes on, and at least one rule must bind the grown-ups. Hang it up for a week. Then ask which rules were used, and which were only for show.
+Carve your household's five most important rules on a "stone". Each member votes on every rule before it goes on, and at least one rule must bind the grown-ups. If a rule has to stay whatever the vote says, such as one about safety, carve beside it who decided that. Hang it up for a week. Then ask which rules were used, and which were only for show.
 
 ## Connect to life
 

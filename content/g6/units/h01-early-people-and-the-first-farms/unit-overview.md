@@ -8,6 +8,8 @@ Next they follow people out of Africa and across the world, and drain a small se
 
 Plan on about four weeks: one lesson a week, with three days of about 45 minutes in each. It builds on reading primary and secondary sources (g6-r03) and uses plotting points from math.
 
+Day 3 isn't a school test. A child who dreads a page of questions can answer aloud while you write, four problems at a sitting. A child who finds them easy can do only problems 5 to 8. If a reading passage is marked as harder than most, you can do the first reading aloud yourself.
+
 ## Lessons at a glance
 
 | Lesson | What your child learns | Codes |
