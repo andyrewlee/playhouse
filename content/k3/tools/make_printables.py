@@ -426,8 +426,8 @@ class Doc:
         os.makedirs(os.path.dirname(self.path), exist_ok=True)
         self.c = rl_canvas.Canvas(self.tmp, pagesize=letter, invariant=1, pageCompression=1)
         self.c.setTitle(title)
-        self.c.setAuthor("K3 home learning program")
-        self.c.setSubject("K3 printable: " + title)
+        self.c.setAuthor("Kindergarten home learning program")
+        self.c.setSubject("Kindergarten printable: " + title)
         self.n = 0
         self.open = False
         self.W, self.H = letter
@@ -462,7 +462,7 @@ class Doc:
         c.setLineWidth(0.6)
         # footer text sits 0.47 in up from the bottom edge, so no text is within 0.4 in of it
         c.line(M, FOOT_Y + 11, self.W - M, FOOT_Y + 11)
-        ltext(c, f"{self.footer_title}  ·  K3", M, FOOT_Y, "Txt", 8, SOFT)
+        ltext(c, f"{self.footer_title}  ·  Kindergarten", M, FOOT_Y, "Txt", 8, SOFT)
         c.setFont("Txt", 8)
         c.drawRightString(self.W - M, FOOT_Y, f"page {self.n}")
 
@@ -3214,7 +3214,7 @@ def render_book(doc, book):
             _book_half(doc, hb, kind, book, page, num)
         c.setFont("Txt", 8)
         c.setFillColor(SOFT)
-        c.drawString(0.75 * IN, FOOT_Y, f"{book['title']}  \u00b7  {book['id']}  \u00b7  K3  \u00b7  sheet {i // 2 + 1} of {(len(halves) + 1) // 2}")
+        c.drawString(0.75 * IN, FOOT_Y, f"{book['title']}  \u00b7  Kindergarten  \u00b7  sheet {i // 2 + 1} of {(len(halves) + 1) // 2}")
 
 
 def build_single_book(bid):
