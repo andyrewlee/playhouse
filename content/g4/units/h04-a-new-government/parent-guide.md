@@ -1,6 +1,6 @@
 # Learn it yourself first
 
-If government at school was a diagram of three columns that you memorized on a Thursday, start over with something more interesting: what would *you* do if you had to share power with people you don't fully trust?
+If government at school was a diagram of three columns that you memorized on a Thursday, or a different country's government altogether, start over with something more interesting: what would *you* do if you had to share power with people you don't fully trust?
 
 ## The big idea in plain words
 

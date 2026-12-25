@@ -202,7 +202,7 @@ Watch part of a town council or school board meeting. Your child keeps a tally o
 
 ## Connect to life
 
-Take your child along when you vote, if your state allows it, or show them the ballot information that comes in the mail. Talk about how you find out about the choices, not only which one you picked. They're learning what it looks like when somebody does their part.
+If you vote, take your child along if your state allows it, or show them the ballot information that comes in the mail. Talk about how you find out about the choices, not only which one you picked. If you don't or can't vote, look at the choices together anyway, or go to a town meeting, where anyone can listen. They're learning what it looks like when somebody does their part.
 
 ## Sources
 
