@@ -441,7 +441,7 @@ describe("the Socratic player", () => {
 	test("a wrong answer with no hints written gets a narrower question first, not the answer", async () => {
 		await mount("k2", [COUNT])
 		await tap("4")
-		expect(spoken.at(-1)).toBe("That's 4. Let's touch each one as we count. Ready?")
+		expect(spoken.at(-1)).toBe("That's 4. Let's touch each one as we count.")
 	})
 
 	test(`a "How do you know?" card for the grown-up, after a right answer, that doesn't block the child`, async () => {

@@ -115,61 +115,28 @@ export const NEXT_WORD_ROBOT =
 
 /**
  * The hint ladder's first two steps when the lesson gives none (docs/socratic-teaching.md section 3):
- * each one a smaller question that points at the step that went wrong, never the answer. The third
+ * each one short sentence that points at the step that went wrong, never the answer. The third
  * step shows the answer and she taps it herself. No step voices a letter sound (speech can't).
  */
 export const NARROW_HINTS: Partial<Record<Screen["type"], [string, string]>> = {
-	choose: ["Look at each one again. Which one fits?", "Let's make it easier. Which of these two?"],
-	count: [
-		"Let's touch each one as we count. Ready?",
-		"Count again, one touch for each. The last number you say is how many.",
-	],
-	flash: [
-		"Tap Show me again. Look for a group you know.",
-		"Let's make it easier. Which of these two?",
-	],
-	sort: ["Look at this one. What is it like?", "Look at the boxes. Which one is the same kind?"],
+	choose: ["Which one fits when you look again?", "Which of these two fits?"],
+	count: ["Let's touch each one as we count.", "What number do you say on the last one?"],
+	flash: ["Tap Show me again and look for a group you know.", "Which of these two is it?"],
+	sort: ["What is this one like?", "Which box has the same kind?"],
 	build: ["Count what you put in, one at a time.", "Fill each square with the yellow dashes."],
-	order: ["Which one comes first?", "Let's make it easier. Look at just these."],
-	pattern: ["Say the pattern out loud. What repeats?", "Let's make it easier. Which of these two?"],
-	blend: [
-		"Listen to the grown-up say the sounds, then say them fast.",
-		"Let's make it easier. Which of these two?",
-	],
-	"build-word": [
-		"Say the word slowly. What do you hear first?",
-		"Let's make it easier. Look at just these letters.",
-	],
-	"read-word": [
-		"Point under each letter and say it slowly.",
-		"Let's make it easier. Which of these two?",
-	],
-	equation: ["Count the pictures together.", "Let's make it easier. Which of these two?"],
-	"number-line": [
-		"Count along the line from the start.",
-		"Let's make it easier. Which of these two?",
-	],
-	model: [
-		"Say what the question asks for, then look at what you made.",
-		"Count the parts out loud.",
-	],
-	place: ["Listen again. Where does it go?", "Look for the spot with the yellow dashes."],
-	program: [
-		"Put your finger on the start. Which way is the goal?",
-		"Look at the squares with yellow dashes. Follow them.",
-	],
-	debug: [
-		"Say each step out loud, one at a time. Which one is wrong?",
-		"Let's make it easier. Is it one of these two?",
-	],
-	"teach-robot": [
-		"Look again. Is it the same kind of thing?",
-		"Look at the box with yellow dashes.",
-	],
-	"next-word": [
-		"Say the line with me. What word comes at the end?",
-		"Let's make it easier. Which of these two?",
-	],
+	order: ["Which one comes first?", "Which of these comes next?"],
+	pattern: ["What repeats when you say it out loud?", "Which of these two fits?"],
+	blend: ["Say the sounds fast with your grown-up.", "Which of these two is it?"],
+	"build-word": ["What do you hear first when you say it slowly?", "Which of these letters is next?"],
+	"read-word": ["Point under each letter and say it slowly.", "Which of these two is it?"],
+	equation: ["Count the pictures together.", "Which of these two fits?"],
+	"number-line": ["Count along the line from the start.", "Which of these two is it?"],
+	model: ["Does what you made match the question?", "Count the parts out loud."],
+	place: ["Listen again for where it goes.", "Look for the spot with the yellow dashes."],
+	program: ["Which way is the goal?", "Follow the squares with yellow dashes."],
+	debug: ["Say each step out loud to find the wrong one.", "Is it one of these two?"],
+	"teach-robot": ["Is it the same kind of thing?", "Look at the box with yellow dashes."],
+	"next-word": ["Say the line with me and add the last word.", "Which of these two fits?"],
 	"say-aloud": [SPOKEN_HINTS[0], SPOKEN_HINTS[1]],
 }
 

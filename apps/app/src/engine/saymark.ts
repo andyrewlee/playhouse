@@ -32,8 +32,8 @@ export function isSpoken(s: Screen): boolean {
  * smaller; none of them voices a letter sound on its own (speech can't make pure sounds).
  */
 export const SPOKEN_HINTS: [string, string, string] = [
-	"Let's try again. Take your time.",
-	"Listen to your grown-up say it first. Then you say it.",
+	"Take your time and try again.",
+	"Listen to your grown-up, then you say it.",
 	"Let's say it together.",
 ]
 
