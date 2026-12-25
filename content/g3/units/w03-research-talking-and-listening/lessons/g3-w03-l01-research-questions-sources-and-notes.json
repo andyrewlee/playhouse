@@ -130,7 +130,7 @@
       {
         "type": "choose",
         "say": "Your research question is: What jobs do worker bees do? Which note answers it?",
-        "options": [{"text": "bees have six legs"}, {"text": "workers collect nectar and pollen"}, {"text": "honey tastes sweet"}],
+        "options": [{"text": "bees have six legs and four wings"}, {"text": "workers collect nectar and pollen"}, {"text": "honey tastes sweet and is sticky"}],
         "answer": 1,
         "hints": [
           "Read the question again. It asks about jobs. Which note tells something a worker bee does?",

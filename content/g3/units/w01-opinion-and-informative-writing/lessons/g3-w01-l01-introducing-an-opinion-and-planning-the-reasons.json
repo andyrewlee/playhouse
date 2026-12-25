@@ -98,7 +98,7 @@
       {
         "type": "choose",
         "say": "Which introduction lists the reasons the writer will give?",
-        "options": [{"text": "I think summer is the best season."}, {"text": "I think summer is the best season because of swimming, long days and family trips."}, {"text": "Summer comes after spring."}],
+        "options": [{"text": "I think summer is the best season, and everyone should agree with me about it."}, {"text": "I think summer is the best season because of swimming, long days and family trips."}, {"text": "Summer comes after spring, and in many places it is the hottest season."}],
         "answer": 1,
         "hints": [
           "Two of these don't tell why. Which one has the word because?",
@@ -148,7 +148,7 @@
       {
         "type": "choose",
         "say": "Which sentence introduces a book and states an opinion about it?",
-        "options": [{"text": "I read a book last week."}, {"text": "This book is about a cat and a storm."}, {"text": "In Pip and the Storm, a shy cat helps save a boat, and I think it's the best story about courage I have read."}],
+        "options": [{"text": "I read a book last week, and I finished it in one day at my grandma's house."}, {"text": "This book is about a cat who lives in a lighthouse and gets caught in a big storm."}, {"text": "In Pip and the Storm, a shy cat helps save a boat, and I think it's the best story about courage I have read."}],
         "answer": 2,
         "hints": [
           "An introduction about a text names the book. Which sentence gives a title?",

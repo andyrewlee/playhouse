@@ -118,7 +118,7 @@
       {
         "type": "choose",
         "say": "The opinion is: soccer is the best sport. Which one is a real reason, not just the opinion said again?",
-        "options": [{"text": "Soccer is the greatest."}, {"text": "Anyone can play soccer with just a ball and an open field."}, {"text": "Soccer is the best sport ever."}],
+        "options": [{"text": "Soccer is the greatest game there has ever been."}, {"text": "Anyone can play soccer with just a ball and an open field."}, {"text": "Soccer is the best sport ever, and no sport is better."}],
         "answer": 1,
         "hints": [
           "Two of these just say the opinion again in new words. Which one tells why?",
@@ -142,7 +142,7 @@
       {
         "type": "choose",
         "say": "The opinion is: every kid should learn to ride a bike. Which example best backs up the reason that biking is good exercise?",
-        "options": [{"text": "A ride around the block gets your heart pumping and your legs working."}, {"text": "A bike is faster than walking."}, {"text": "My cousin has a bike."}],
+        "options": [{"text": "A ride around the block gets your heart pumping and your legs working."}, {"text": "A bike gets you to a friend's house faster than walking does."}, {"text": "My cousin has a bike with a bell and a basket on the front."}],
         "answer": 0,
         "hints": [
           "The reason is about exercise. Which example is about your body?",

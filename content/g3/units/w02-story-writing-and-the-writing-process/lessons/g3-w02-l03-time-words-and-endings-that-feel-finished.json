@@ -143,9 +143,9 @@
         "type": "choose",
         "say": "Which ending gives the sandcastle story a sense of closure?",
         "options": [
-          {"text": "The end."},
+          {"text": "The end. I hope you liked my story about the sandcastle contest at the beach."},
           {"text": "Nia still keeps the ribbon on her wall, next to a photo of the castle that almost made it."},
-          {"text": "Then they went home."}
+          {"text": "Then they went home, and the next day they went back to the beach."}
         ],
         "answer": 1,
         "hints": [

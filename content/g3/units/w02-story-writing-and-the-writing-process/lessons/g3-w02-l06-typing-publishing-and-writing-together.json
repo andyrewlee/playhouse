@@ -99,8 +99,8 @@
         "type": "choose",
         "say": "How do you type a capital letter?",
         "options": [
-          {"text": "Press the letter two times."},
-          {"text": "Press Enter, then the letter."},
+          {"text": "Press the letter two times, one right after the other."},
+          {"text": "Press Enter with one hand, and then press the letter."},
           {"text": "Hold Shift with one pinky and press the letter with the other hand."}
         ],
         "answer": 2,
@@ -144,8 +144,8 @@
         "type": "choose",
         "say": "Your writing partner wants to post your story online for anyone to see. What should you do first?",
         "options": [
-          {"text": "Post it right away."},
-          {"text": "Add your phone number so readers can call you."},
+          {"text": "Post it right away, so that people can start to read it."},
+          {"text": "Add your phone number, so readers can call and tell you what they think."},
           {"text": "Ask a grown-up, and check that there are no last names, addresses or school names in it."}
         ],
         "answer": 2,

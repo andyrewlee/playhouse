@@ -78,7 +78,7 @@
       {
         "type": "choose",
         "say": "Which is the best introduction for an informative piece about penguins?",
-        "options": [{"text": "Penguins are so cute."}, {"text": "I went to the zoo on Saturday."}, {"text": "Penguins are birds that cannot fly, but they are amazing swimmers. In this piece, you will learn where penguins live and what they eat."}],
+        "options": [{"text": "Penguins are so cute. I love the way they walk, and I think they are the best birds in the whole world."}, {"text": "I went to the zoo on Saturday. My brother and I had popcorn, and we saw the penguins before we went home."}, {"text": "Penguins are birds that cannot fly, but they are amazing swimmers. In this piece, you will learn where penguins live and what they eat."}],
         "answer": 2,
         "hints": [
           "Informative writing teaches. Which one names the topic and tells what you will learn?",

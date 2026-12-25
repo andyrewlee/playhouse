@@ -86,8 +86,8 @@
         "say": "Which opening sets up a situation for the reader?",
         "options": [
           {"text": "On the first night of camp, Jonah found out his tent was right next to a pond full of very loud frogs."},
-          {"text": "This story is about some stuff that happened."},
-          {"text": "Then it fell in, and everybody screamed."}
+          {"text": "This story is about some stuff that happened one time, and I think you will like it a lot."},
+          {"text": "Then it fell in, and everybody screamed, and we all ran over to look at it."}
         ],
         "answer": 0,
         "hints": [
@@ -129,9 +129,9 @@
         "type": "choose",
         "say": "Ana's kite is stuck in a tree. Which event unfolds naturally from that problem?",
         "options": [
-          {"text": "Ana eats a sandwich."},
+          {"text": "Ana eats the sandwich that she packed for lunch."},
           {"text": "Ana tugs the string gently to try to pull the kite loose."},
-          {"text": "Ana's friend gets a new bike."}
+          {"text": "Ana's friend gets a new bike with a silver bell."}
         ],
         "answer": 1,
         "hints": [
@@ -142,10 +142,10 @@
       },
       {
         "type": "choose",
-        "say": "You tell your story plan to a grown-up. Which question from them will help you make the plan stronger?",
+        "say": "You tell a grown-up your plan for a story about a child who hunts for a lost key. Which question from them will help you make the plan stronger?",
         "options": [
-          {"text": "Is it done yet?"},
-          {"text": "How many pages will it be?"},
+          {"text": "Is it done yet, or do you need more time?"},
+          {"text": "How many pages long will the story be?"},
           {"text": "Why does your character want the key so badly?"}
         ],
         "answer": 2,

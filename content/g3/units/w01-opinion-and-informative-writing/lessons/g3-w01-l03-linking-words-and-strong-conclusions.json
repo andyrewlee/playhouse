@@ -145,7 +145,7 @@
       {
         "type": "choose",
         "say": "The opinion is: every class should have a class pet. Which is the strongest concluding statement?",
-        "options": [{"text": "Hamsters are small and furry."}, {"text": "Also, a class pet could be a turtle."}, {"text": "A class pet teaches kids to be responsible and makes school more fun, so every class should have one."}],
+        "options": [{"text": "Hamsters are small and furry, and they like to run on a wheel at night."}, {"text": "Also, a class pet could be a turtle, and a turtle can live for a very long time."}, {"text": "A class pet teaches kids to be responsible and makes school more fun, so every class should have one."}],
         "answer": 2,
         "hints": [
           "A conclusion sums up. Which sentence says the opinion again?",

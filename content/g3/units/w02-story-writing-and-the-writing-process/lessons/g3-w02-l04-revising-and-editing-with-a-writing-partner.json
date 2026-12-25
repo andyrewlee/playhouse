@@ -119,9 +119,9 @@
         "type": "choose",
         "say": "Jada's partner wished: I want to know how you felt at the bottom. Which revision answers the wish?",
         "options": [
-          {"text": "The pool was blue."},
+          {"text": "The pool was blue, and the deep end was on the far side."},
           {"text": "My ears squeezed and my heart pounded, but my fingers closed around the strap."},
-          {"text": "Marcus was floating on his back."}
+          {"text": "Marcus was floating on his back and humming a song."}
         ],
         "answer": 1,
         "hints": [
@@ -149,7 +149,7 @@
         "type": "choose",
         "say": "Which is a helpful wish from a writing partner?",
         "options": [
-          {"text": "It's boring."},
+          {"text": "It's boring. I would write about something else."},
           {"text": "It's good. Don't change a thing."},
           {"text": "I wanted to know what Marcus did while you practiced. Could you add that?"}
         ],

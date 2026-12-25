@@ -99,9 +99,9 @@
         "type": "choose",
         "say": "Which sentence shows a feeling instead of just naming it?",
         "options": [
-          {"text": "Maya was worried."},
+          {"text": "Maya was very, very worried."},
           {"text": "Maya's stomach twisted into a knot."},
-          {"text": "Maya saw a bird."}
+          {"text": "Maya saw a bird on the mat."}
         ],
         "answer": 1,
         "hints": [
@@ -129,9 +129,9 @@
         "type": "choose",
         "say": "Maya and Eli respond to the bird in different ways. Which sentence shows how Eli responds?",
         "options": [
-          {"text": "Maya held her breath."},
+          {"text": "Maya held her breath and watched the bird through the window."},
           {"text": "\"Can we keep it? I'll name it Pickles!\" Eli said, reaching out both hands."},
-          {"text": "The bird blinked its shiny black eyes."}
+          {"text": "The bird blinked its shiny black eyes and let out a thin peep."}
         ],
         "answer": 1,
         "hints": [
@@ -159,8 +159,8 @@
         "type": "choose",
         "say": "Telling: Theo was scared of the dark hallway. Which revision shows it best?",
         "options": [
-          {"text": "Theo was very, very scared."},
-          {"text": "The hallway was dark."},
+          {"text": "Theo was very, very scared. He was more scared than he had ever been before."},
+          {"text": "The hallway was dark. It was long, and there was a door at the end of it."},
           {"text": "Theo pressed his back against the wall. \"Is anybody there?\" he whispered, and his knees shook."}
         ],
         "answer": 2,

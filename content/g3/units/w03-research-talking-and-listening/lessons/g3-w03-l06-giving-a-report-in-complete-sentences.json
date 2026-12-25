@@ -79,7 +79,7 @@
       {
         "type": "choose",
         "say": "Which would you say in a report about honeybees?",
-        "options": [{"text": "Bees. Nectar. Flowers."}, {"text": "Honeybees make honey from nectar they sip from flowers."}, {"text": "Um, honey, I think, you know."}],
+        "options": [{"text": "Bees. Nectar. Flowers. Honey in a jar."}, {"text": "Honeybees make honey from nectar they sip from flowers."}, {"text": "Um, honey, I think, you know, from the bees."}],
         "answer": 1,
         "hints": [
           "A report uses complete sentences. Which one tells a whole thought?",
@@ -90,7 +90,7 @@
       {
         "type": "choose",
         "say": "After your report, someone asks: What do you mean by nectar? Which answer gives the detail they asked for?",
-        "options": [{"text": "Sweet stuff."}, {"text": "From flowers."}, {"text": "Nectar is a sweet liquid that flowers make."}],
+        "options": [{"text": "Sweet stuff. You know."}, {"text": "From flowers. Bees get it."}, {"text": "Nectar is a sweet liquid that flowers make."}],
         "answer": 2,
         "hints": [
           "They asked what nectar means. Which answer explains it?",

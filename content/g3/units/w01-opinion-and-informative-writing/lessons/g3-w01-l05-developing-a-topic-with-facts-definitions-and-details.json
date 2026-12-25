@@ -79,7 +79,7 @@
       {
         "type": "choose",
         "say": "Which sentence is a definition?",
-        "options": [{"text": "Frogs are fun to watch."}, {"text": "A tadpole is a young frog that lives in water."}, {"text": "I saw a frog last summer."}],
+        "options": [{"text": "Frogs are fun to watch when they jump."}, {"text": "A tadpole is a young frog that lives in water."}, {"text": "I saw a frog last summer at a pond."}],
         "answer": 1,
         "hints": [
           "A definition tells what a word means. Which sentence explains a word?",
@@ -140,7 +140,7 @@
       {
         "type": "choose",
         "say": "Which sentence gives the reader the most exact detail?",
-        "options": [{"text": "Many frogs lay hundreds of eggs at a time."}, {"text": "Frogs lay eggs."}, {"text": "Eggs are interesting."}],
+        "options": [{"text": "Many frogs lay hundreds of eggs at a time."}, {"text": "Frogs lay a lot of eggs in the water."}, {"text": "Frog eggs are interesting to look at."}],
         "answer": 0,
         "hints": [
           "An exact detail tells how many, how big or what kind. Which one tells how many?",
