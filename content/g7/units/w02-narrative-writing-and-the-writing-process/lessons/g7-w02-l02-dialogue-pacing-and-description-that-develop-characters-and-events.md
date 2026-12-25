@@ -203,7 +203,7 @@ Your child writes four variables on the card with starting values: luciaNerves =
 3. "Fast or slow, and why? 'For two summers, we never once went back to the lake.'" **Answer:** Fast: two summers in one sentence.
 4. "Write the moment two friends find out only one of them made the team. Show both responses with dialogue and beats, use a one-line paragraph, and let one character say something they don't fully mean." **Answer:** Answers vary. Look for a stretched moment, two different responses, a one-line paragraph and a line with clear subtext.
 
-**Mastery:** 3 of 4 correct, including item 4 with two different responses and a line with subtext.
+**Mastery:** 3 of 4 correct, including item 4 with two different responses and a line with subtext. If not yet, act the scene together, then write what each of you said and what your hands did. "What did you not say?" Play Say it, mean it and try item 4 again.
 
 ## Hands-on activities
 

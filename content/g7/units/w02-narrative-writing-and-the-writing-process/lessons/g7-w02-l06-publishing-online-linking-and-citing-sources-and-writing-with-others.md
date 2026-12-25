@@ -134,7 +134,7 @@ Read three links aloud the way a screen reader might, with nothing around them: 
 4. "What can a writer do in a piece written over weeks that they can't do in a quick write?" **Answer:** Plan, get feedback, rewrite, check facts and revise over several days.
 5. "Write a two-sentence author's note for a story about a thunderstorm, saying which part is real, and a citation for one source." **Answer:** Answers vary. Look for a note that separates story from fact and a five-part citation.
 
-**Mastery:** 4 of 5 correct, including item 5 with a complete citation.
+**Mastery:** 4 of 5 correct, including item 5 with a complete citation. If not yet, take one web page and find the five parts together: who, page title, website, date, link. Do one a day, play Fact detective and try item 5 again.
 
 ## Hands-on activities
 

@@ -205,7 +205,7 @@ Your child writes two rules for Low Tide's world, such as "IF it is after 9:52 A
 3. "A girl wants to make the swim team but keeps losing time on her turns. Which event unfolds naturally: she asks the coach to film her turns, or her grandmother wins a radio contest?" **Answer:** She asks the coach to film her turns.
 4. "Plan a story about a power outage during a sleepover: point of view and why, context, a want and a fear, three events joined by so, but or because, and one plant. Then write the first sentence two ways." **Answer:** Answers vary. Look for each part, events from choices or plants, and two first sentences that hook differently.
 
-**Mastery:** 3 of 4 correct, including item 4 with a point of view and reason, a want, linked events and two openings.
+**Mastery:** 3 of 4 correct, including item 4 with a point of view and reason, a want, linked events and two openings. If not yet, clip two events together only if "so", "but" or "because" fits between them. No clip, new event. Play Because chain this week and try item 4 again.
 
 ## Hands-on activities
 

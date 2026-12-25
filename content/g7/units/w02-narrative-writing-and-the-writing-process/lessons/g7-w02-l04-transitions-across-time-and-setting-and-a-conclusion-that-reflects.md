@@ -137,7 +137,7 @@ Your child writes three tests: "Can the reader say when it is?", "Can the reader
 3. "What is the difference between a conclusion that reflects and one that preaches?" **Answer:** A reflection shows what this character understands in the story's own details; a sermon states a moral that could fit any story.
 4. "Write as a short narrative, with a flashback signaled in and out and a reflective conclusion: Lily is at the starting line of her first race since breaking her ankle. She remembers the fall a year ago. She runs. She finishes." **Answer:** Answers vary. Look for a signal in ("A year ago, on this same track,"), a signal out ("Now"), varied transitions and an ending in the story's own details.
 
-**Mastery:** 3 of 4 correct, including item 4 with a flashback signaled in and out and a reflective conclusion.
+**Mastery:** 3 of 4 correct, including item 4 with a flashback signaled in and out and a reflective conclusion. If not yet, draw the memory as a loop in the timeline and put a signal at each end, such as "that summer" and "now". Play Transition relay, then try item 4 again.
 
 ## Hands-on activities
 

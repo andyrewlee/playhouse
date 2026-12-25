@@ -139,7 +139,7 @@ Read this log from a beach weather station at 10:55 a.m.: air 14°C, water 11°C
 3. "Write a sentence about a thunderstorm with details from two senses other than sight." **Answer:** Answers vary. For example: "Thunder rattled the window, and the air smelled like wet pavement."
 4. "Name two quick write tasks from two different subjects, with an audience and a purpose for each." **Answer:** Answers vary. For example: a lab observation of a melting ice cube for my science notebook, to record what happened; a 1907 Ellis Island diary entry for a classmate, to show what arriving felt like.
 
-**Mastery:** 3 of 4 correct, with two senses other than sight in item 3.
+**Mastery:** 3 of 4 correct, with two senses other than sight in item 3. If not yet, stand outside or at the window for two minutes with eyes closed and name sounds and smells. Write those down. Play Five senses walk and try item 3 again.
 
 ## Hands-on activities
 

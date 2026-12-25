@@ -151,7 +151,7 @@ A reader who fits the audience (or you, playing that reader) marks the margin wh
 3. "Fix the misplaced modifier: 'Covered in sprinkles, Dad handed me the cupcake.'" **Answer:** "Dad handed me the cupcake covered in sprinkles."
 4. "Your story is for a six-year-old, but it has long words and a scary ending. Name two revisions you would make and why." **Answer:** Answers vary. For example: substitute shorter words so the child understands, and change the ending to something comforting for bedtime.
 
-**Mastery:** 3 of 4 correct, including item 4 with two revisions tied to the reader.
+**Mastery:** 3 of 4 correct, including item 4 with two revisions tied to the reader. If not yet, put a real person's name on the page and ask of each part, "Would they laugh? Would they get lost?" Play Writing job jar this week and try item 4 again.
 
 ## Hands-on activities
 
