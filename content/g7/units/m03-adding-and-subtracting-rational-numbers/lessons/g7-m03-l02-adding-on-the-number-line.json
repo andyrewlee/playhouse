@@ -76,7 +76,12 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "To add p plus q, start at p. Move the distance |q|: to the right if q is positive, to the left if q is negative. Start at negative 3 and move 5 to the right. You land on 2.", "show": [{"text": "−3 + 5 = 2"}]},
+      {
+        "type": "show",
+        "say": "To add p plus q, start at p. Move the distance |q|: to the right if q is positive, to the left if q is negative. Start at the dot, negative 3, and move 5 to the right. You land on 2.",
+        "look": {"model": {"kind": "number-line", "from": -6, "to": 6, "point": -3}},
+        "show": [{"text": "−3 + 5 = 2"}]
+      },
       {
         "type": "choose",
         "say": "What is −14 + 9?",
@@ -90,6 +95,7 @@
       {
         "type": "choose",
         "say": "What number goes in the blank? 9 + ___ = −2",
+        "look": {"model": {"kind": "number-line", "from": -6, "to": 12, "point": 9}},
         "options": [{"text": "7"}, {"text": "−11"}, {"text": "−7"}, {"text": "11"}],
         "answer": 1,
         "hints": [

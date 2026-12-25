@@ -130,6 +130,7 @@
       {
         "type": "choose",
         "say": "A 30° angle has a 10 cm side along one arm. The side opposite the 30° angle must reach the other arm. Which length is too short to make a triangle? Sketch it.",
+        "look": {"model": {"kind": "angle", "degrees": 30}},
         "options": [{"text": "6 cm"}, {"text": "8 cm"}, {"text": "4 cm"}, {"text": "12 cm"}],
         "answer": 2,
         "hints": [

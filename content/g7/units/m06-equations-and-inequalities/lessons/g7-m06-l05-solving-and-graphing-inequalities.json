@@ -104,8 +104,13 @@
       },
       {
         "type": "choose",
-        "say": "Which graph shows the solutions of −0.5x + 1 ≤ 3?",
-        "options": [{"text": "Closed circle at −4, arrow to the left"}, {"text": "Open circle at −4, arrow to the right"}, {"text": "Closed circle at −4, arrow to the right"}, {"text": "Closed circle at 4, arrow to the left"}],
+        "say": "How would you graph the solutions of −0.5x + 1 ≤ 3?",
+        "options": [
+          {"text": "Closed circle at −4, arrow to the left"},
+          {"text": "Open circle at −4, arrow to the right"},
+          {"text": "Closed circle at −4, arrow to the right"},
+          {"text": "Closed circle at 4, arrow to the left"}
+        ],
         "answer": 2,
         "hints": [
           "Solve the matching equation. Where is the edge, and does the edge itself work?",

@@ -89,7 +89,8 @@
       },
       {
         "type": "choose",
-        "say": "A proportional graph goes through (0, 0) and (6, 4). What is y when x is 1?",
+        "say": "A proportional graph is a straight line through these two dots, (0, 0) and (6, 4). What is y when x is 1?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 0}, {"x": 6, "y": 4}]}},
         "options": [{"text": "3/2"}, {"text": "2/3"}, {"text": "1"}, {"text": "4"}],
         "answer": 1,
         "hints": [

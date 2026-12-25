@@ -80,7 +80,12 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "A probability is a number from 0 to 1. 0 means impossible, 1 means certain, and 1/2 means as likely as not. The closer to 1, the more likely the event.", "show": [{"text": "0 impossible"}, {"text": "1/2 as likely as not"}, {"text": "1 certain"}]},
+      {
+        "type": "show",
+        "say": "A probability is a number from 0 to 1. 0 means impossible, 1 means certain, and 1/2 means as likely as not. The closer to 1, the more likely the event.",
+        "look": {"model": {"kind": "number-line", "from": 0, "to": 1, "parts": 4, "point": 0.5}},
+        "show": [{"text": "0 impossible"}, {"text": "1/2 as likely as not"}, {"text": "1 certain"}]
+      },
       {
         "type": "choose",
         "say": "The forecast gives a 35% chance of rain. What is the probability that it stays dry?",

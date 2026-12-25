@@ -129,7 +129,13 @@
       {
         "type": "choose",
         "say": "Why must the angles across from each other at a crossing be equal?",
-        "options": [{"text": "Because all four angles at a crossing are equal"}, {"text": "Because they add up to 180°"}, {"text": "Because each one makes a straight line with the same angle between them"}, {"text": "Because they point up and down"}],
+        "look": {"model": {"kind": "lines", "show": "intersecting"}},
+        "options": [
+          {"text": "Because all four angles at a crossing are equal"},
+          {"text": "Because they add up to 180°"},
+          {"text": "Because each one makes a straight line with the same angle between them"},
+          {"text": "Because they point up and down"}
+        ],
         "answer": 2,
         "hints": [
           "Pick one of the angles in between. What does it make with the angle on its left? On its right?",

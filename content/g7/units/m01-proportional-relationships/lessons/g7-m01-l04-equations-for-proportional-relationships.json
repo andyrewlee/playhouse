@@ -96,7 +96,8 @@
       },
       {
         "type": "choose",
-        "say": "A proportional graph goes through (0, 0) and (8, 6). Which equation is it?",
+        "say": "A proportional graph is a straight line through these two dots, (0, 0) and (8, 6). Which equation is it?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 0}, {"x": 8, "y": 6}]}},
         "options": [{"text": "y = (4/3)x"}, {"text": "y = 6x"}, {"text": "y = x − 2"}, {"text": "y = 0.75x"}],
         "answer": 3,
         "hints": [

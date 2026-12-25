@@ -80,8 +80,14 @@
       {"type": "show", "say": "Each point on a proportional graph is a pair of amounts that go together. The point (0, 0) means none of one goes with none of the other, and the point (1, r) shows the unit rate r.", "show": [{"text": "(0, 0)"}, {"text": "(1, r)"}, {"text": "(x, y)"}]},
       {
         "type": "choose",
-        "say": "A graph has pounds of strawberries on the x-axis and cost in dollars on the y-axis. It is a line through (0, 0) and (3, 12). What does the point (3, 12) mean?",
-        "options": [{"text": "3 pounds cost $12."}, {"text": "12 pounds cost $3."}, {"text": "Strawberries cost $12 a pound."}, {"text": "After $3, the price goes up to $12."}],
+        "say": "This graph has pounds of strawberries going across and cost in dollars going up. Its line goes through (0, 0) and (3, 12). What does the point (3, 12) mean?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 12, "points": [{"x": 0, "y": 0}, {"x": 3, "y": 12}]}},
+        "options": [
+          {"text": "3 pounds cost $12."},
+          {"text": "12 pounds cost $3."},
+          {"text": "Strawberries cost $12 a pound."},
+          {"text": "After $3, the price goes up to $12."}
+        ],
         "answer": 0,
         "hints": [
           "Which quantity is on the x-axis? That is the first number.",
@@ -90,8 +96,14 @@
       },
       {
         "type": "choose",
-        "say": "On that graph, someone says (0, 0) means the strawberries are free. What would you tell them?",
-        "options": [{"text": "They are right: the price is $0."}, {"text": "It means the store has run out."}, {"text": "It means buying 0 pounds costs $0."}, {"text": "It is only a corner, so it means nothing."}],
+        "say": "Pounds of strawberries go across and cost in dollars goes up. Someone says the dot at (0, 0) means the strawberries are free. What would you tell them?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 12, "points": [{"x": 0, "y": 0}, {"x": 3, "y": 12}]}},
+        "options": [
+          {"text": "They are right: the price is $0."},
+          {"text": "It means the store has run out."},
+          {"text": "It means buying 0 pounds costs $0."},
+          {"text": "It is only a corner, so it means nothing."}
+        ],
         "answer": 2,
         "hints": [
           "What does each 0 count?",
@@ -100,7 +112,8 @@
       },
       {
         "type": "choose",
-        "say": "A graph has hours on the x-axis and miles walked on the y-axis. It goes through (0, 0) and (4, 10). Which point shows the unit rate?",
+        "say": "This graph has hours going across and miles walked going up. Its line goes through (0, 0) and (4, 10). Which point shows the unit rate?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 0, "y": 0}, {"x": 4, "y": 10}]}},
         "options": [{"text": "(4, 10)"}, {"text": "(1, 2.5)"}, {"text": "(1, 4)"}, {"text": "(2.5, 1)"}],
         "answer": 1,
         "hints": [
@@ -146,8 +159,14 @@
       },
       {
         "type": "choose",
-        "say": "Two stores sell grapes. Store A's line goes through (1, 4) and Store B's through (1, 5), with pounds across and dollars up. What does the gap between the lines at x = 3 tell you?",
-        "options": [{"text": "Store B's grapes are $1 more for 3 pounds."}, {"text": "Store B sells 3 more pounds."}, {"text": "3 pounds cost $3 more at Store B."}, {"text": "The two stores charge the same for 3 pounds."}],
+        "say": "Two stores sell grapes. Pounds go across and dollars go up. Store A's line goes through (1, 4) and (2, 8), and Store B's goes through (1, 5) and (2, 10). What does the gap between the lines at x = 3 tell you?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 12, "points": [{"x": 0, "y": 0}, {"x": 1, "y": 4}, {"x": 2, "y": 8}, {"x": 1, "y": 5}, {"x": 2, "y": 10}]}},
+        "options": [
+          {"text": "Store B's grapes are $1 more for 3 pounds."},
+          {"text": "Store B sells 3 more pounds."},
+          {"text": "3 pounds cost $3 more at Store B."},
+          {"text": "The two stores charge the same for 3 pounds."}
+        ],
         "answer": 2,
         "hints": [
           "What do 3 pounds cost at each store?",

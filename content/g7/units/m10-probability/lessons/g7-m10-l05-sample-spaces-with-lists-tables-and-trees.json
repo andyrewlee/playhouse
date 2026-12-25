@@ -89,7 +89,7 @@
       },
       {
         "type": "choose",
-        "say": "You roll a red cube and a blue cube. How many of the 36 boxes in the table have at least one 5?",
+        "say": "Sketch a 6 by 6 table for two number cubes: a row for each red number and a column for each blue number. How many of its 36 boxes have at least one 5?",
         "options": [{"text": "11"}, {"text": "12"}, {"text": "10"}, {"text": "6"}],
         "answer": 0,
         "hints": [
@@ -126,7 +126,7 @@
       },
       {
         "type": "choose",
-        "say": "You roll a red cube and a blue cube. In how many boxes of the table is one number exactly one more than the other?",
+        "say": "Use a 6 by 6 table of all the rolls of a red cube and a blue cube. In how many of its boxes is one number exactly one more than the other?",
         "options": [{"text": "5"}, {"text": "10"}, {"text": "6"}, {"text": "12"}],
         "answer": 1,
         "hints": [

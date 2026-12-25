@@ -101,11 +101,16 @@
       },
       {
         "type": "choose",
-        "say": "A circle is 18.84 meters around. What is its exact area?",
-        "options": [{"text": "9π square meters"}, {"text": "36π square meters"}, {"text": "6π square meters"}, {"text": "18.84π square meters"}],
+        "say": "A circle is exactly 6π meters around, about 18.84 meters. What is its exact area?",
+        "options": [
+          {"text": "9π square meters"},
+          {"text": "36π square meters"},
+          {"text": "6π square meters"},
+          {"text": "18.84π square meters"}
+        ],
         "answer": 0,
         "hints": [
-          "How wide is a circle that is 18.84 meters around?",
+          "Around is π times across. So how wide is this circle?",
           "What is the radius? How many times do you use it for the area?"
         ]
       },
