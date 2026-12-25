@@ -1292,9 +1292,9 @@ def b_number_line(sec, num, seed):
     blanks = sec.get("blanks", [])
     for v in blanks:
         as_int(v, "blanks", a, b)
-    per = 10
-    cell = 50
     nums = list(range(a, b + 1))
+    per = 11 if len(nums) == 11 else 10     # 0 to 10 on one row, not 10 alone on a second
+    cell = min(50, CW / per)
     nrows = math.ceil(len(nums) / per)
     ph = prompt_height(sec["prompt"]) + 10
     h = ph + nrows * (cell + 14) - 14 + 4

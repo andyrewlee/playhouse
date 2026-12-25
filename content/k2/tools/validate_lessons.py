@@ -2,8 +2,8 @@
 """Validate K2 lessons against FORMAT.md: the K2 rules the shared format leaves to each level.
 Each lesson is two files, lessons/<id>-<slug>.json and the .md beside it (see docs/content-format.md).
 The build checks every field and screen against the schema; this checks K2's own rules: skill and item ids,
-the teacher's edition headings in order, the printable section types, and that every picture key is in
-assets/picture-library.json.
+the teacher's edition headings in order, the printable section types, and that every picture a printed page
+names is in assets/picture-library.json. GitHub runs it on each push.
 Usage: python3 -I validate_lessons.py <lesson .json or .md, or folder> [...]
 Exit code 1 if any error."""
 import sys, os, re, json
@@ -60,13 +60,6 @@ def pics_in(obj, out):
     elif isinstance(obj, list):
         for x in obj: pics_in(x, out)
 
-SCENE_RE = re.compile(r"^([a-z]+(?:-[a-z]+)*?)-(?:on|under|in|next-to|beside|behind|in-front-of|and)-([a-z]+(?:-[a-z]+)*)$")
-
-def is_scene(key):
-    """A scene key the app's scene drawer handles, made of two library pictures."""
-    m = SCENE_RE.match(key)
-    return bool(m) and m.group(1) in PICS and m.group(2) in PICS
-
 def check(path):
     errs = []
     json_path = re.sub(r"\.md$", ".json", path)
@@ -109,11 +102,7 @@ def check(path):
         if sc[-1].get("type") != "done": errs.append("last screen should be done (the calm celebrate line)")
     used = []
     if printable: pics_in(printable, used)
-    if interactive:
-        # The app also draws two-picture scenes ("cat-on-bed", "hen-and-egg"); the printables don't.
-        app_used = []
-        pics_in(interactive, app_used)
-        used.extend(p for p in app_used if not is_scene(p))
+    # The app has its own drawings, scenes among them ("eggs-2-plus-1"): packages/content/tests/k2.test.ts checks those.
     bad = sorted({p for p in used if p not in PICS and not re.match(r"^(circle|square|triangle|star|heart)-", p)})
     # answers in printables may be numbers/letters; only flag strings that look like picture words
     bad = [b for b in bad if len(b) > 1 and not b.isdigit()]

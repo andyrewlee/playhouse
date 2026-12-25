@@ -2,7 +2,13 @@ import { describe, expect, test } from "bun:test"
 import { existsSync, readFileSync } from "node:fs"
 import { join } from "node:path"
 import { PICTURES, sceneLabel } from "@playhouse/art"
-import { normalizeStandard, prekFor, type CourseLevel, type Screen } from "@playhouse/curriculum"
+import {
+	normalizeStandard,
+	pictureExists,
+	prekFor,
+	type CourseLevel,
+	type Screen,
+} from "@playhouse/curriculum"
 import { roundTrip } from "../src/canonical/roundtrip"
 import { importCanonical } from "../src/import/canonical"
 import { screenProblems } from "../src/lib/screens"
@@ -148,6 +154,18 @@ describe("content/k2 in the canonical format", () => {
 		const m = SCENE.exec(key)
 		return !!m && !!sceneLabel(key) && m[1]! in PICTURES && m[2]! in PICTURES
 	}
+
+	test("every picture on every screen is drawn", () => {
+		const missing = importK2().units.flatMap((u) =>
+			u.lessons.flatMap((l) =>
+				(l.interactive?.screens ?? [])
+					.flatMap(picturesOf)
+					.filter((key) => !pictureExists(key))
+					.map((key) => `${l.id}: ${key}`),
+			),
+		)
+		expect(missing).toEqual([])
+	})
 
 	test("the picture-and-word and me-too lessons have interactive screens and cover PK.ELAL.11 and PK.ELAL.12", () => {
 		const real = importK2()
