@@ -96,7 +96,7 @@
       {
         "type": "count",
         "say": "This rectangle is split into rows and columns of same-size squares. How many squares in all?",
-        "picture": "block",
+        "picture": "square",
         "count": 6,
         "arrangement": "array",
         "columns": 3,

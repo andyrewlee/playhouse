@@ -74,7 +74,7 @@
       {
         "type": "count",
         "say": "Square tiles cover a rectangle. How many tiles? Count by rows.",
-        "picture": "block",
+        "picture": "square",
         "count": 8,
         "arrangement": "array",
         "columns": 4,
@@ -132,7 +132,7 @@
       {
         "type": "count",
         "say": "This rectangle is split into rows and columns of square tiles. How many tiles?",
-        "picture": "block",
+        "picture": "square",
         "count": 15,
         "arrangement": "array",
         "columns": 5,
