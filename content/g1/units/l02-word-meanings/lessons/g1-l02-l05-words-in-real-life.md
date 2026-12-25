@@ -158,7 +158,7 @@ Each player gets 6 sticky notes: two say cozy, two say noisy and two say sticky 
 
 **You need:** a few small bites of foods your child already eats and likes, two small plates
 
-Each player secretly makes a plate of three bites for the other, chosen to be crunchy, soft, chewy or sticky (a pretzel, a banana slice, a raisin, a dab of honey on a cracker). The taster closes their eyes and tries each bite. For each one, they name the word that fits and score 1 point, plus 1 more for a sentence with because: "It's chewy because I had to chew it a lot." Then swap. Highest score after two rounds wins. The cook's choice: pick bites that are tricky to tell apart.
+Each player secretly makes a plate of three bites for the other, chosen to be crunchy, soft, chewy or sticky (a pretzel, a banana slice, a raisin, a dab of honey on a cracker). The taster sits down, closes their eyes and tries one bite at a time. For each one, they name the word that fits and score 1 point, plus 1 more for a sentence with because: "It's chewy because I had to chew it a lot." Then swap. Highest score after two rounds wins. The cook's choice: pick bites that are tricky to tell apart.
 
 ## Connect to life
 

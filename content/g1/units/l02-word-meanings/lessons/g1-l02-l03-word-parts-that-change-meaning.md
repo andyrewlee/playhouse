@@ -134,7 +134,7 @@ Make a code key on paper: a circle arrow means re (again), a sad face means un (
 
 **You need:** the word part cards (make two of each), the root word cards plus lock, pack, read, use, play and safe
 
-Deal each player three word part cards to hold. Put the root cards face down in a pile. On your turn, flip a root card. You may play one part from your hand to make a real word, say what it means, and keep the root and the part as a pair: "Un plus lock is unlock. It means open the lock." Or you may pass, swapping one part card for one from the spare pile. If the other player says your word isn't real (unplay? resafe?), you lose the root card to them. When the root pile is gone, the player with the most pairs wins. The choice: use your un now, or save it for a better root?
+Deal each player three word part cards to hold. Put the root cards face down in a pile. On your turn, flip a root card. You may play one part from your hand to make a real word, say what it means, keep the root and the part as a pair, and take a new part card if any are left: "Un plus lock is unlock. It means open the lock." Or you may pass, swapping one part card for one from the spare pile. If the other player says your word isn't real (unplay? resafe?), you lose the root card to them. When the root pile is gone, the player with the most pairs wins. The choice: use your un now, or save it for a better root?
 
 ### Opposite actions (5 min)
 
