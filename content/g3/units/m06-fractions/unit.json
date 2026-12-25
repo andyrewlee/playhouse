@@ -37,8 +37,8 @@
     },
     {
       "id": "g3-m06-check-04",
-      "prompt": "Say: 'Fill in the missing number: 1/2 = ?/8. Show me with your strips why it's true.'",
-      "lookFor": "4, shown by laying 4 eighths under 1 half and seeing that they end at the same place.",
+      "prompt": "Say: 'Fill in the missing number: 4/8 = ?/6. Show me with your strips why it's true.'",
+      "lookFor": "3, shown by laying 3 sixths under 4 eighths and seeing that they end at the same place.",
       "ifNotYet": "Revisit g3-m06-l04. Play Equivalent Fraction Hunt from that lesson for a week and cook Quarter-Cup Pancakes once, then ask again.",
       "standards": ["3.NF.A.3.b"],
       "lessons": ["g3-m06-l04"]
@@ -69,9 +69,9 @@
     },
     {
       "id": "g3-m06-check-08",
-      "prompt": "Put the thirds and sixths number lines one above the other, lined up at 0 and 1. Say: 'Which sixth is at the same point as 2/3? What does that tell you about the two fractions?'",
-      "lookFor": "4/6, and 'they are equivalent, because they are at the same point on the number line.'",
-      "ifNotYet": "Revisit g3-m06-l04. Lay a ruler straight down from each thirds mark to the sixths line, and find one matching point a day for a week, then ask again.",
+      "prompt": "Put the fourths and sixths number lines one above the other, lined up at 0 and 1. Say: 'Which sixth is at the same point as 2/4? What does that tell you about the two fractions?'",
+      "lookFor": "3/6, and 'they are equivalent, because they are at the same point on the number line.'",
+      "ifNotYet": "Revisit g3-m06-l04. Lay a ruler straight down from each fourths mark to the sixths line, looking for one that meets a mark. Then try thirds and sixths, and find one matching point a day for a week, then ask again.",
       "standards": ["3.NF.A.3.a"],
       "lessons": ["g3-m06-l04"]
     },
@@ -93,8 +93,8 @@
     },
     {
       "id": "g3-m06-check-11",
-      "prompt": "Shade 1/4 of one paper strip and 2/8 of another strip the same length. Say: 'Are these two fractions equivalent? How can you tell?'",
-      "lookFor": "Yes, because the shaded parts are the same size (they end at the same place).",
+      "prompt": "Shade 2/6 of one paper strip and 2/4 of another strip the same length. Say: 'Are these two fractions equivalent? How can you tell?'",
+      "lookFor": "No. Both have 2 parts shaded, but fourths are bigger than sixths, so the shaded parts end at different places.",
       "ifNotYet": "Revisit g3-m06-l04. Line up the strips at the left and compare the ends of the shaded parts. Do one same-size check a day for a week, then ask again.",
       "standards": ["3.NF.A.3.a"],
       "lessons": ["g3-m06-l04"]
@@ -117,8 +117,8 @@
     },
     {
       "id": "g3-m06-check-14",
-      "prompt": "Say: 'Ava says 3/4 = 6/8. Is Ava right? Draw a picture to explain.'",
-      "lookFor": "Yes, with two same-sized rectangles or strips: one in fourths with 3 shaded, one in eighths with 6 shaded, and the shaded parts the same size.",
+      "prompt": "Say: 'Ava says 3/4 = 4/6. Is Ava right? Draw a picture to explain.'",
+      "lookFor": "No, with two same-sized rectangles or strips: one in fourths with 3 shaded, one in sixths with 4 shaded, and 3/4 covering more. Adding 1 to the top and the bottom doesn't keep a fraction the same size.",
       "ifNotYet": "Revisit g3-m06-l04. Draw a rectangle in fourths, shade 3, then split each fourth in half with a pencil line and count again. Draw one pair a day for a week, then ask again.",
       "standards": ["3.NF.A.3.b"],
       "lessons": ["g3-m06-l04"]
@@ -133,8 +133,8 @@
     },
     {
       "id": "g3-m06-check-m2",
-      "prompt": "Give your child two copies of the sixths strip. Say: 'Shade 1/6 on one strip and 4/6 on the other. What does each number in 4/6 mean? Which fraction is greater? Write it with a sign.'",
-      "lookFor": "1 part and 4 parts shaded; 4/6 means 4 parts of size 1/6; and 1/6 < 4/6 (or 4/6 > 1/6) because the parts are the same size and 4 is more parts. Does your child explain with the parts, not just the numbers?",
+      "prompt": "Give your child two copies of the eighths strip. Say: 'Shade 3/8 on one strip and 6/8 on the other. What does each number in 6/8 mean? Which fraction is greater? Write it with a sign.'",
+      "lookFor": "3 parts and 6 parts shaded; 6/8 means 6 parts of size 1/8; and 3/8 < 6/8 (or 6/8 > 3/8) because the parts are the same size and 6 is more parts. Does your child explain with the parts, not just the numbers?",
       "ifNotYet": "Revisit g3-m06-l02 and g3-m06-l06. For a week, build two fractions with the same denominator each day, say what each number means, and compare them with a sign. Then try the item again.",
       "standards": ["3.NF.A.1", "3.NF.A.3.d"],
       "lessons": ["g3-m06-l02", "g3-m06-l06"]
