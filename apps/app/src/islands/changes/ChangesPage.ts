@@ -17,8 +17,13 @@ import { Html } from "effect/ui/html"
 import { Account, accountLayer, accountNow, showVersion } from "../../account/Account"
 import { FamilyClient, wordsFor } from "../../account/Client"
 import { ps } from "../../components/parentStyles"
+import { beforeLesson } from "../../course/before"
+import { fillText } from "../../course/personalize"
 import { signInHref } from "../../shell/Sidebar"
+import { Markdown } from "../shared/Markdown"
 import { sx } from "../sx"
+
+const BeforeSchema = Schema.Struct({ what: Schema.String, text: Schema.String })
 
 export const ChangesMessage = UiSchema.TaggedEnum({
 	Loaded: { changes: Schema.Array(Change) },
@@ -26,6 +31,8 @@ export const ChangesMessage = UiSchema.TaggedEnum({
 	ClickedUndo: {},
 	ClickedRevert: { id: Schema.String },
 	ClickedRetry: {},
+	ClickedBefore: { id: Schema.String },
+	LoadedBefore: { id: Schema.String, before: Schema.NullOr(Schema.Array(BeforeSchema)) },
 })
 type ChangesMessage = typeof ChangesMessage.Type
 
@@ -82,7 +89,31 @@ export class Revert extends Command.Service<Revert>()("changes/Revert", {
 	)
 }
 
+/** Reads what the course itself says where this lesson was changed. */
+export class ReadBefore extends Command.Service<ReadBefore>()("changes/ReadBefore", {
+	args: { id: Schema.String },
+	success: ChangesMessage,
+}) {
+	static readonly layer = this.toLayer(
+		Effect.succeed(({ id }) =>
+			Effect.tryPromise(() => beforeLesson(id)).pipe(
+				Effect.catch(() => Effect.succeed(null)),
+				Effect.map((before) => ChangesMessage.LoadedBefore({ id, before })),
+			),
+		),
+	)
+}
+
 const styles = stylex.create({
+	before: {
+		flexBasis: "100%",
+		borderTopWidth: 1,
+		borderTopStyle: "solid",
+		borderTopColor: color.line,
+		paddingBlockStart: space.md,
+		overflowWrap: "anywhere",
+	},
+	part: { fontSize: font.base, fontWeight: weight.semibold, marginBlock: space.md },
 	list: {
 		display: "grid",
 		gap: space.md,
@@ -114,15 +145,27 @@ export const ChangesPageNoDeps = Html.component({
 		changes: Schema.NullOr(Schema.Array(Change)),
 		busy: Schema.Boolean,
 		failed: Schema.NullOr(Schema.String),
+		/** The lesson whose own words are open, and those words once read; null when they can't be. */
+		open: Schema.NullOr(Schema.String),
+		before: Schema.NullOr(Schema.Array(BeforeSchema)),
 	}),
 	message: ChangesMessage,
 	events: ChangesEvents,
 	reads: { account: Account },
 }).make({
-	init: ($) => $.set({ changes: null, busy: false, failed: null }).run(LoadChanges.make({})),
+	init: ($) =>
+		$.set({ changes: null, busy: false, failed: null, open: null, before: [] }).run(
+			LoadChanges.make({}),
+		),
 	update: {
-		Loaded: (_, { changes }) => ({ changes, busy: false, failed: null }),
+		Loaded: (_, { changes }) => ({ changes, busy: false, failed: null, open: null, before: [] }),
 		Failed: ($, { words }) => ({ ...$.model, busy: false, failed: words }),
+		ClickedBefore: ($, { id }) =>
+			$.model.open === id
+				? $.set({ ...$.model, open: null })
+				: $.set({ ...$.model, open: id, before: [] }).run(ReadBefore.make({ id })),
+		LoadedBefore: ($, { id, before }) =>
+			$.model.open === id ? $.set({ ...$.model, before }) : $.model,
 		ClickedRetry: ($) => $.set({ ...$.model, failed: null }).run(LoadChanges.make({})),
 		ClickedUndo: ($) => {
 			const { account } = $.reads
@@ -214,11 +257,40 @@ export const ChangesPageNoDeps = Html.component({
 										change.kind !== "lesson" &&
 											Badge(h, {}).children(change.kind === "unit" ? "Unit" : "Level"),
 										change.stands &&
+											change.kind === "lesson" &&
+											Button(h, { size: "sm", emphasis: "ghost" })
+												.attrs({
+													"aria-expanded": model.open === change.id ? "true" : "false",
+													"aria-label": `What the course says in ${change.title}`,
+												})
+												.on("click", ChangesMessage.ClickedBefore({ id: change.id }))
+												.children(
+													model.open === change.id
+														? "Hide what it said"
+														: "See what it said before",
+												),
+										change.stands &&
 											Button(h, { size: "sm" })
 												.attr("aria-label", `Put all of ${change.title} back as the course has it`)
 												.disabled(model.busy)
 												.on("click", ChangesMessage.ClickedRevert({ id: change.id }))
 												.children(`Put the whole ${change.kind} back`),
+										change.stands &&
+											model.open === change.id &&
+											sx(h.div, undefined, styles.before).children(
+												model.before === null
+													? "The course's own words can't be read now. Try again when you're online."
+													: model.before.length === 0
+														? "Reading..."
+														: model.before.flatMap((each, n) => [
+																sx(h.h3, undefined, styles.part)
+																	.key(`what-${n}`)
+																	.children(each.what),
+																h.div
+																	.key(`text-${n}`)
+																	.children(Markdown(h, fillText(each.text, kid.name), 4)),
+															]),
+											),
 									),
 							),
 						),
@@ -227,5 +299,5 @@ export const ChangesPageNoDeps = Html.component({
 })
 
 export const ChangesPage = ChangesPageNoDeps.pipe(
-	Component.provide(Layer.mergeAll(LoadChanges.layer, Undo.layer, Revert.layer)),
+	Component.provide(Layer.mergeAll(ReadBefore.layer, LoadChanges.layer, Undo.layer, Revert.layer)),
 )

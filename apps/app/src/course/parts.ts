@@ -52,6 +52,11 @@ export class LevelParts {
 		this.loader = loader
 	}
 
+	/** A level's part as the course has it, without the family's changes. */
+	asWritten(level: LevelId): Promise<LevelPart> {
+		return this.loader?.(level) ?? Promise.reject(new Error("No level loader is set."))
+	}
+
 	/** Put a level's part into the course, in place. */
 	add(part: LevelPart): void {
 		const level = this.index.levels.get(part.level)
