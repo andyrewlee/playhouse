@@ -66,54 +66,114 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 10,
     "screens": [
       { "type": "show", "say": "Two huge bodies of air are about to meet. What happens at the line?", "show": [{ "text": "cold, dry air" }, { "text": "warm, damp air" }] },
       {
         "type": "choose",
-        "say": "Cold air meets warm air. Which one goes underneath?",
-        "options": [{ "text": "the warm air" }, { "text": "they mix evenly" }, { "text": "the cold air" }],
-        "answer": 2,
-        "hints": ["Which one is denser?", "Think of the blue water creeping along the bottom of the dish."]
+        "say": "Your dish has blue ice water at one end and warm red water at the other. Which picture will you see from the side after a minute?",
+        "options": [
+          {"text": "blue on top and red along the bottom"},
+          {"text": "an even purple everywhere"},
+          {"text": "blue on the left, red on the right, and a straight wall between them"},
+          {"text": "blue along the bottom and red on top"}
+        ],
+        "answer": 3,
+        "hints": [
+          "Which color has more matter packed into the same space?",
+          "So which one will slide under the other?"
+        ]
       },
       {
         "type": "sort",
-        "say": "A cold front is passing. What comes before it, and what comes after?",
-        "bins": [{ "text": "Before" }, { "text": "After" }],
+        "say": "A cold front goes through a town. Which readings come from before, and which from after?",
+        "bins": [{"text": "Before"}, {"text": "After"}],
         "items": [
-          { "text": "wind from the south", "bin": 0 },
-          { "text": "wind from the northwest", "bin": 1 },
-          { "text": "pressure falling", "bin": 0 },
-          { "text": "clear and cold", "bin": 1 }
+          {"text": "dry air and a clear sky", "bin": 1},
+          {"text": "74 degrees, wind from the south", "bin": 0},
+          {"text": "51 degrees, wind from the northwest", "bin": 1},
+          {"text": "pressure rising from 1006 to 1016", "bin": 1},
+          {"text": "warm, sticky air", "bin": 0},
+          {"text": "pressure falling from 1012 to 1005", "bin": 0}
         ],
-        "hints": ["Which wind brings warm air?", "The pressure drops as the front comes near and rises once it has gone."]
+        "hints": [
+          "Which direction does warm Gulf air come from?",
+          "What does pressure do as a front comes near? And once it has gone?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why does it rain along a front?",
-        "options": [{ "text": "Warm, damp air is pushed up and cools" }, { "text": "Cold air is full of water" }, { "text": "The two airs squeeze the clouds" }],
-        "answer": 0,
-        "hints": ["Which air mass came from over warm water?", "Rising air cools. What does its vapor do then?"]
+        "say": "Why does it rain hardest right along a cold front?",
+        "options": [
+          {"text": "The cold air is full of water and drops it there."},
+          {"text": "The two kinds of air rub together and make water."},
+          {"text": "Warm, damp air is shoved up there, so it cools and condenses."},
+          {"text": "The pressure is highest there, and it squeezes the clouds."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which kind of air came from over a warm sea?",
+          "What happens to that air when a wedge of cold air slides under it?"
+        ]
       },
       {
         "type": "order",
-        "say": "A warm front is coming. Put the signs in order.",
-        "items": [{ "text": "thin, high clouds" }, { "text": "low gray clouds" }, { "text": "long, steady rain" }, { "text": "warmer, damp air" }],
-        "hints": ["The highest part of the slope reaches you first.", "The warm air at the ground arrives last."]
+        "say": "A warm front is coming. In what order will you notice these signs?",
+        "items": [
+          {"text": "thin, high clouds"},
+          {"text": "lower, thicker gray clouds"},
+          {"text": "long, steady rain"},
+          {"text": "warmer, damp air at the ground"}
+        ],
+        "hints": [
+          "The warm air climbs a long slope. Which part of the slope reaches you first?",
+          "When does the warm air at the bottom of the slope arrive?"
+        ]
       },
       {
         "type": "choose",
-        "say": "It was 70 at 2 p.m. and 48 at 4 p.m., and the wind turned from south to northwest. What happened?",
-        "options": [{ "text": "The sun went down" }, { "text": "A cold front passed" }, { "text": "A warm front passed" }],
+        "say": "Monday, 3 p.m.: 72 degrees. Tuesday, 3 a.m.: 54 degrees. Tuesday, 3 p.m.: 73 degrees. Wind light from the south, pressure steady. What happened?",
+        "options": [
+          {"text": "a cold front passed on Monday evening"},
+          {"text": "no front passed; it was only night and day"},
+          {"text": "a warm front passed on Tuesday morning"},
+          {"text": "two fronts passed, one after the other"}
+        ],
         "answer": 1,
-        "hints": ["Is the sun usually down at 4 p.m.?", "Two things changed at once: the temperature and the wind."]
+        "hints": [
+          "How many things changed besides the temperature?",
+          "What does an ordinary night do to the temperature?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which air mass would form over the Gulf of Mexico in summer?",
-        "options": [{ "text": "cold and dry" }, { "text": "warm and dry" }, { "text": "warm and damp" }],
-        "answer": 2,
-        "hints": ["Air becomes like the place it sits on.", "What is the Gulf full of, and how warm is it?"]
+        "say": "Pressure is falling here and the wind is from the south. A town 150 miles northwest was 68 this morning. It is now 44 with a northwest wind. What is the best forecast for tonight?",
+        "options": [
+          {"text": "storms or heavy rain, then a sharp drop in temperature"},
+          {"text": "no change, because the other town is too far away"},
+          {"text": "steady rain for two days, then warmer"},
+          {"text": "warm and dry, because the wind is from the south"}
+        ],
+        "answer": 0,
+        "hints": [
+          "What has just passed through the other town?",
+          "Which way is it moving? What is the falling pressure telling you?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "An air mass sits over northern Canada for two weeks in January. Then it moves south to Texas. What does it bring?",
+        "options": [
+          {"text": "warm, damp air, because Texas is warm"},
+          {"text": "ordinary Texas air, with only a chill added to it"},
+          {"text": "cold, damp air"},
+          {"text": "cold, dry air"}
+        ],
+        "answer": 3,
+        "hints": [
+          "What does air become like when it sits in one place?",
+          "Is that air the same air that was over Texas, or different air?"
+        ]
       },
       { "type": "done", "say": "You can read a front in the numbers.", "offscreen": "Check the wind direction now and again tonight. Did the air change?" }
     ]

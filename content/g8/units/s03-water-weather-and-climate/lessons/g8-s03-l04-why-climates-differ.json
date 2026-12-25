@@ -62,54 +62,115 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "Same sun, same distance from the equator, different climate. Why?", "show": [{ "text": "San Francisco" }, { "text": "Wichita" }] },
       {
         "type": "sort",
-        "say": "Weather or climate?",
-        "bins": [{ "text": "Weather" }, { "text": "Climate" }],
+        "say": "Which statements are about weather, and which are about climate?",
+        "bins": [{"text": "Weather"}, {"text": "Climate"}],
         "items": [
-          { "text": "It is raining in Miami today", "bin": 0 },
-          { "text": "Miami usually has wet summers", "bin": 1 },
-          { "text": "A cold week in May", "bin": 0 },
-          { "text": "Deserts get little rain, year after year", "bin": 1 }
+          {"text": "July in Phoenix averages over 100 degrees in the afternoon.", "bin": 1},
+          {"text": "This valley gets about 9 inches of rain a year.", "bin": 1},
+          {"text": "The storm will arrive at noon.", "bin": 0},
+          {"text": "Seattle's winters are usually wet and mild.", "bin": 1},
+          {"text": "Denver had a foot of snow on Tuesday.", "bin": 0},
+          {"text": "This has been a very hot week in Boston.", "bin": 0}
         ],
-        "hints": ["Is it about now, or about what usually happens?", "Climate is an average over about 30 years."]
+        "hints": [
+          "Is it about one time, or about what usually happens?",
+          "How many years of records would you need to say it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Sand and water sit under the same lamp. Which one heats up faster?",
-        "options": [{ "text": "the sand" }, { "text": "the water" }, { "text": "both the same" }],
+        "say": "Two cups sat under a lamp for 10 minutes, and then in the shade for 10. Cup 1 went 70, 88, 74. Cup 2 went 70, 75, 73. Which one held the water?",
+        "options": [
+          {"text": "cup 1, because it got hotter"},
+          {"text": "cup 1, because it cooled down faster"},
+          {"text": "cup 2, because it ended up the coldest"},
+          {"text": "cup 2, because its temperature changed less"}
+        ],
+        "answer": 3,
+        "hints": [
+          "Which changes its temperature quickly, a beach or the sea?",
+          "Which cup has the flatter line?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "City A averages 26 degrees in January and 80 in July. City B averages 50 in January and 59 in July. They are the same distance from the equator. What is most likely?",
+        "options": [
+          {"text": "City A is far inland, and City B is by the sea."},
+          {"text": "City A is by the sea, and City B is far inland."},
+          {"text": "City A is higher than City B."},
+          {"text": "City A gets more sunlight in a year than City B."}
+        ],
         "answer": 0,
-        "hints": ["Think of bare feet on a hot beach, and then in the sea.", "Water takes a lot of heat to warm up."]
-      },
-      {
-        "type": "choose",
-        "say": "Which city has the biggest difference between summer and winter?",
-        "options": [{ "text": "one on the equator" }, { "text": "one on a coast with sea winds" }, { "text": "one in the middle of Canada" }],
-        "answer": 2,
-        "hints": ["Which one has no sea to even things out?", "Land heats and cools fast, and far from the equator the seasons are strong."]
+        "hints": [
+          "How big is the swing from winter to summer in each city?",
+          "What evens out a swing? What makes it bigger?"
+        ]
       },
       {
         "type": "order",
-        "say": "Damp wind meets a mountain. Put the steps in order.",
-        "items": [{ "text": "air is pushed up the slope" }, { "text": "the air cools" }, { "text": "rain falls on that side" }, { "text": "dry air sinks down the far side" }],
-        "hints": ["What does the mountain make the air do first?", "The rain falls before the air gets over the top."]
+        "say": "Damp wind from the sea meets a mountain range. Put the steps in order.",
+        "items": [
+          {"text": "The air is pushed up the slope."},
+          {"text": "The air spreads out and cools."},
+          {"text": "Its vapor condenses, and rain falls."},
+          {"text": "The air sinks down the far side."},
+          {"text": "It warms up and dries the land."}
+        ],
+        "hints": [
+          "What does the mountain make the air do first?",
+          "Does the rain fall before the top or after it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Quito is on the equator but feels like spring all year. Why?",
-        "options": [{ "text": "It is beside a cold sea" }, { "text": "It is very high up" }, { "text": "It gets no sunlight" }],
-        "answer": 1,
-        "hints": ["Which of the four causes hasn't been used?", "The city is over 9,000 feet above the sea."]
+        "say": "Air cools by about 3.5 degrees for each 1,000 feet that you climb. A town at sea level is 80 degrees. About how warm is a village 8,000 feet above it?",
+        "options": [
+          {"text": "52 degrees"},
+          {"text": "45 degrees"},
+          {"text": "28 degrees"},
+          {"text": "76 degrees"}
+        ],
+        "answer": 0,
+        "hints": [
+          "How many thousands of feet is the climb?",
+          "How many degrees does it lose altogether? Take that from 80."
+        ]
       },
       {
         "type": "choose",
-        "say": "The wind blows from the west over a mountain range. Where would you find a desert?",
-        "options": [{ "text": "on the west side" }, { "text": "at the top" }, { "text": "on the east side" }],
+        "say": "The wind comes mostly from the west, off an ocean. A mountain range runs north to south. You want to grow a crop that needs very little rain. Where should you look?",
+        "options": [
+          {"text": "on the western slopes"},
+          {"text": "on the western shore"},
+          {"text": "on the plain to the east"},
+          {"text": "at the top of the range"}
+        ],
         "answer": 2,
-        "hints": ["Which side does the damp air reach first?", "The rain shadow is on the far side from the wind."]
+        "hints": [
+          "Which side makes the damp air rise?",
+          "What is left in the air by the time it comes down?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Hudson Bay and the coast of Norway are both far north and beside salt water. The bay freezes, but Norway's harbors stay open. Which cause explains it best?",
+        "options": [
+          {"text": "Norway is much closer to the sun."},
+          {"text": "Hudson Bay is higher above sea level."},
+          {"text": "Norway has more hours of daylight in winter."},
+          {"text": "A warm current and sea winds reach Norway."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Which of the four causes is the same for both places? Cross it out.",
+          "Both have water beside them. What is different about where the water comes from?"
+        ]
       },
       { "type": "done", "say": "You can guess a climate from a map.", "offscreen": "Find your town on a map. Which of the four causes matter most there?" }
     ]

@@ -64,54 +64,115 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "The sun heats Earth unevenly, and Earth spins. What does that do to the wind?", "show": [{ "text": "heat" }, { "text": "spin" }] },
       {
         "type": "choose",
-        "say": "What gets the wind moving in the first place?",
-        "options": [{ "text": "Trees waving" }, { "text": "Some places heating up more than others" }, { "text": "Ocean waves" }],
-        "answer": 1,
-        "hints": ["In the dish, why did the water in the middle rise?", "Warm air rises, and cooler air slides in below it."]
+        "say": "Imagine an Earth that spins but is heated the same everywhere. What would happen to the winds?",
+        "options": [
+          {"text": "They would blow just as they do now."},
+          {"text": "They would blow twice as hard."},
+          {"text": "There would be hardly anything to start them."},
+          {"text": "They would all blow straight north."}
+        ],
+        "answer": 2,
+        "hints": [
+          "In our models, which one got things moving, the dish or the plate?",
+          "What does the spin do to air that is already moving? What if it isn't?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A wind heads south from Canada for a thousand miles. Which way does Earth's spin bend it?",
-        "options": [{ "text": "to its right, toward the west" }, { "text": "to its left, toward the east" }, { "text": "it goes straight south" }],
+        "say": "In the southern half of the world, air slides north toward the equator. Which way does Earth's spin bend it?",
+        "options": [
+          {"text": "to its left, toward the west"},
+          {"text": "to its right, toward the east"},
+          {"text": "it doesn't bend, because only the north has this effect"},
+          {"text": "straight back to the south"}
+        ],
         "answer": 0,
-        "hints": ["In the northern half, things bend to the right of the way they are heading.", "Face south and hold out your right hand. Where does it point?"]
+        "hints": [
+          "Which way did the line bend when you turned the plate the other way?",
+          "Face north and hold out that hand. Where does it point?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Does Earth's spin steer it in a way you'd notice?",
-        "bins": [{ "text": "Yes" }, { "text": "No, it's too small" }],
+        "say": "Would Earth's spin make a difference that you could notice?",
+        "bins": [{"text": "Yes"}, {"text": "No, it's far too small"}],
         "items": [
-          { "text": "the trade winds", "bin": 0 },
-          { "text": "water in a sink", "bin": 1 },
-          { "text": "an ocean gyre", "bin": 0 },
-          { "text": "a stirred cup of tea", "bin": 1 }
+          {"text": "a ball rolling across a gym", "bin": 1},
+          {"text": "a current crossing the Pacific", "bin": 0},
+          {"text": "a hurricane 300 miles wide", "bin": 0},
+          {"text": "a toilet flushing", "bin": 1},
+          {"text": "milk swirling in a cup", "bin": 1},
+          {"text": "air flowing for days toward the equator", "bin": 0}
         ],
-        "hints": ["How far does each one travel?", "The effect needs hundreds of miles to show."]
+        "hints": [
+          "How far does it go, and for how long?",
+          "Does it cross hundreds of miles?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put the chain in order, from the sun to the duck on the beach.",
-        "items": [{ "text": "the sun heats the equator most" }, { "text": "air rises and winds blow" }, { "text": "winds drag the sea's surface" }, { "text": "a current carries a toy to shore" }],
-        "hints": ["What starts everything?", "The wind has to blow before it can push the water."]
+        "say": "How did sunshine put a plastic duck on a beach in Alaska? Put the chain in order.",
+        "items": [
+          {"text": "The sun heats the equator more than the poles."},
+          {"text": "Warm air rises and cooler air slides in."},
+          {"text": "Earth's spin bends the winds."},
+          {"text": "The winds drag the top of the ocean."},
+          {"text": "A current carries the duck to shore."}
+        ],
+        "hints": [
+          "What starts it all? What does unequal heat do to air?",
+          "Can the wind push the sea before there is any wind?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which way does the great ring of current in the North Pacific turn?",
-        "options": [{ "text": "counterclockwise" }, { "text": "it changes every day" }, { "text": "clockwise" }],
-        "answer": 2,
-        "hints": ["In the north, moving water bends to the right.", "Keep turning right, and which way do you go around?"]
+        "say": "In the North Pacific, which way does the great ring of current turn, and which coast gets the cool water?",
+        "options": [
+          {"text": "clockwise, and Japan gets the cool water"},
+          {"text": "counterclockwise, and California gets the cool water"},
+          {"text": "counterclockwise, and Japan gets the cool water"},
+          {"text": "clockwise, and California gets the cool water"}
+        ],
+        "answer": 3,
+        "hints": [
+          "Near the equator, the trade winds push the water west. In the north, which way does moving water bend?",
+          "Which coast has water coming back from the north?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why is the sea off California cold, even in summer?",
-        "options": [{ "text": "A current brings cool water from the north" }, { "text": "The sun never shines there" }, { "text": "It is deeper than other seas" }],
-        "answer": 0,
-        "hints": ["Think of the ring in the North Pacific. Which way is the water going on that side?", "It is heading back toward the equator from the cold north."]
+        "say": "Suppose the Gulf Stream stopped carrying warm water north. What would you expect?",
+        "options": [
+          {"text": "Both the tropics and northern Europe would get colder."},
+          {"text": "Northern Europe would get colder, and the tropics a little hotter."},
+          {"text": "Nothing, because only the air carries heat."},
+          {"text": "Northern Europe would get hotter, and the tropics colder."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Where does the heat in that water come from, and where does it go?",
+          "If it isn't delivered, who is missing heat, and who has too much?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why were the lost bath toys more useful to scientists than most of the trash found on beaches?",
+        "options": [
+          {"text": "They were brightly colored, so they moved faster."},
+          {"text": "Scientists knew exactly where and when they started."},
+          {"text": "They sank, so they showed the deep currents."},
+          {"text": "They all came ashore on the same day."}
+        ],
+        "answer": 1,
+        "hints": [
+          "To work out a path, what do you need besides the place where it ended?",
+          "What do you know about an old bottle with no note in it?"
+        ]
       },
       { "type": "done", "say": "You followed a duck around an ocean.", "offscreen": "Hold a thread in a doorway between a warm room and a cool one. Which way does it lean?" }
     ]
