@@ -12,6 +12,7 @@ import { FamilyClient } from "../../account/Client"
 import { courseLesson } from "../../course/data"
 import { FAMILY } from "../../course/family"
 import { askFrom } from "../../course/movinggames"
+import { personalize } from "../../course/personalize"
 import { PARTS } from "../../course/parts"
 import { dayOf, type Attempt } from "../../engine/mastery"
 import { DEFAULT_SETTINGS, type Settings } from "../../engine/settings"
@@ -51,10 +52,10 @@ const asks = (lesson: CourseLesson): PlaySpec => ({
 	you: "hands",
 	ask: { from: "lesson", lesson: lesson.id },
 })
-const questionsOf = (spec: PlaySpec, lesson: CourseLesson, seed: number, pace: Pace) =>
+const questionsOf = (spec: PlaySpec, lesson: CourseLesson, seed: number, pace: Pace, name = "") =>
 	questionsFor(
 		{ ...spec, ask: { from: "lesson", lesson: lesson.id } },
-		{ ...askFrom(seed, pace), lesson: () => lesson },
+		{ ...askFrom(seed, pace, name), lesson: () => personalize(lesson, name) },
 	)
 
 /**
@@ -133,18 +134,19 @@ export interface Pair {
  */
 export function pairOf(
 	spec: PlaySpec,
-	{ lesson, pace }: Partner,
+	{ lesson, pace, name }: Partner,
 	seed: number,
 	firstPace: Pace,
+	firstName = "",
 ): Pair {
 	const usual = spec.ask.from === "mine" ? spec.ask.rounds.length : ROUNDS_PER_GAME
 	const each = Math.ceil((spec.rounds ?? Math.min(12, usual)) / 2)
 	if (lesson !== null) {
-		const second = questionsOf({ ...spec, rounds: each }, lesson, seed + 1, pace)
-		const first = questionsFor({ ...spec, rounds: each }, askFrom(seed, firstPace))
+		const second = questionsOf({ ...spec, rounds: each }, lesson, seed + 1, pace, name)
+		const first = questionsFor({ ...spec, rounds: each }, askFrom(seed, firstPace, firstName))
 		return { first, second }
 	}
-	const all = questionsFor({ ...spec, rounds: each * 2 }, askFrom(seed, firstPace))
+	const all = questionsFor({ ...spec, rounds: each * 2 }, askFrom(seed, firstPace, firstName))
 	const first = all.filter((_, i) => i % 2 === 0)
 	const second = all.filter((_, i) => i % 2 === 1)
 	return { first, second: second.length > 0 ? second : first }

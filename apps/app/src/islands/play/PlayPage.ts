@@ -126,12 +126,12 @@ const asked = new Map<string, readonly Question[]>()
 
 /** The game's questions: the same game and seed always ask the same. */
 export function playQuestions(props: PlayProps, seed: number): readonly Question[] {
-	const key = JSON.stringify([props.spec, props.lesson, props.pace, seed])
+	const key = JSON.stringify([props.spec, props.lesson, props.pace, props.name, seed])
 	const hit = asked.get(key)
 	if (hit) return hit
 	const lesson = props.lesson === null ? undefined : courseLesson(props.lesson)
 	const spec = lesson ? (ofLesson(props.spec, lesson) as PlaySpec) : props.spec
-	const questions = questionsFor(spec, askFrom(seed, props.pace))
+	const questions = questionsFor(spec, askFrom(seed, props.pace, props.name))
 	if (asked.size > 8) asked.clear()
 	asked.set(key, questions)
 	return questions
@@ -141,12 +141,12 @@ const pairs = new Map<string, Pair>()
 
 /** Both players' questions, the same for the same game, players and seed. */
 export function playPair(props: PlayProps, partner: Partner, seed: number): Pair {
-	const key = JSON.stringify([props.spec, props.lesson, props.pace, seed, partner])
+	const key = JSON.stringify([props.spec, props.lesson, props.pace, props.name, seed, partner])
 	const hit = pairs.get(key)
 	if (hit) return hit
 	const lesson = props.lesson === null ? undefined : courseLesson(props.lesson)
 	const spec = lesson ? (ofLesson(props.spec, lesson) as PlaySpec) : props.spec
-	const pair = pairOf(spec, partner, seed, props.pace)
+	const pair = pairOf(spec, partner, seed, props.pace, props.name)
 	if (pairs.size > 8) pairs.clear()
 	pairs.set(key, pair)
 	return pair
@@ -154,7 +154,7 @@ export function playPair(props: PlayProps, partner: Partner, seed: number): Pair
 
 /** The lesson a game's questions are practice for. */
 const skillOf = ({ spec, lesson }: PlayProps): string | null =>
-	(spec.ask.from === "lesson" ? spec.ask.lesson : undefined) ?? lesson
+	(spec.ask.from === "lesson" || spec.ask.from === "words" ? spec.ask.lesson : undefined) ?? lesson
 
 /**
  * Whether a missed question is kept. By touch or keys, an answer is the child's own. The camera can

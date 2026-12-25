@@ -332,10 +332,12 @@ const has = (lesson: CourseLesson, ...prefixes: string[]) =>
 
 const clamp = (n: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, n))
 
-/** A moving game that asks "the lesson's own questions", with the lesson named, so it plays anywhere. */
+/** A moving game that asks "the lesson's own" questions or words, with the lesson named, so it plays anywhere. */
 export const ofLesson = (spec: GameSpec, lesson: CourseLesson): GameSpec =>
-	isMoving(spec) && spec.ask.from === "lesson" && spec.ask.lesson === undefined
-		? { ...spec, ask: { from: "lesson", lesson: lesson.id } }
+	isMoving(spec) &&
+	(spec.ask.from === "lesson" || spec.ask.from === "words") &&
+	spec.ask.lesson === undefined
+		? { ...spec, ask: { from: spec.ask.from, lesson: lesson.id } }
 		: spec
 
 /** The practice games one lesson's skills call for, each with the codes that called for it. */

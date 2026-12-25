@@ -70,7 +70,7 @@ export function givesAway(word: string, clue: string): boolean {
 }
 
 /** Whether a meaning makes a fair clue: it may say half of a phrase ("ratio table"), never a word by itself. */
-const fair = (word: string, clue: string): boolean => {
+export const fairClue = (word: string, clue: string): boolean => {
 	const s = said(word, clue)
 	return s.of > 0 && s.said * 2 <= s.of
 }
@@ -303,7 +303,7 @@ export function unitClues(unit: CrosswordUnit): CrosswordWord[] {
 				!/ and /i.test(w.word) &&
 				(crosswordLetters(w.word)?.length ?? 99) <= most &&
 				w.meaning.length <= LONGEST_CLUE &&
-				fair(w.word, w.meaning),
+				fairClue(w.word, w.meaning),
 		)
 		.map((w) => ({ word: w.word, clue: w.meaning }))
 }

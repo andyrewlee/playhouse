@@ -2,6 +2,7 @@
  * Games: pick a lesson, pick a way to play it. The same tiles for a grown-up (with the lesson to
  * choose, in the shell) and for a child handed the device (`child`, big tiles and nothing else).
  */
+import type { PlaySpec } from "@playhouse/curriculum"
 import { LEVEL_NAMES } from "@playhouse/family/api"
 import { ButtonLink } from "@playhouse/uicontext/Button"
 import { Select } from "@playhouse/uicontext/FormControls"
@@ -48,7 +49,17 @@ const ICONS: Readonly<Record<string, string>> = {
 }
 const COLORS: readonly TileColor[] = ["blue", "red", "green", "purple", "orange", "yellow"]
 
-const iconOf = (game: MovingGame) => ICONS[game.id] ?? "⭐"
+/** And of what a game for one skill asks. */
+const ASKS: Partial<Record<PlaySpec["ask"]["from"], string>> = {
+	numbers: "🔢",
+	sums: "➕",
+	count: "👣",
+	"line-up": "📶",
+	facts: "✏️",
+	words: "🔤",
+}
+
+const iconOf = (game: MovingGame) => ICONS[game.id] ?? ASKS[game.spec.ask.from] ?? "⭐"
 
 export const GamesPage = Html.component({
 	name: "GamesPage",

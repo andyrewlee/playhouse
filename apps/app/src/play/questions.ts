@@ -4,11 +4,19 @@
  * played again the same.
  */
 import {
+	fairClue,
 	followsRule,
+	freshFor,
+	freshSet,
+	isRight,
+	LINE_UP,
+	nearlyRight,
 	type CourseLesson,
 	type Move,
 	type PlayRound,
+	type FreshProblem,
 	type PlaySpec,
+	type UnitWord,
 	type Visual as CourseVisual,
 } from "@playhouse/curriculum"
 import type { GameSpec } from "../engine/gradegames"
@@ -73,6 +81,10 @@ export interface AskContext {
 	readonly lesson: (id: string) => CourseLesson | undefined
 	/** The practice games made for a lesson (course/practice.ts): what is asked when its screens don't suit. */
 	readonly games: (lesson: CourseLesson) => readonly GameSpec[]
+	/** The words with meanings taught by the end of a lesson, its own first. */
+	readonly words: (lesson: CourseLesson) => readonly UnitWord[]
+	/** The lessons before one in its unit, the nearest first. */
+	readonly before: (lesson: CourseLesson) => readonly CourseLesson[]
 }
 
 /** The words of a thing that is only words, or null when it has a picture. */
@@ -315,21 +327,30 @@ function facts(ask: From<"facts">, rng: Rng, n: number): Question[] {
 	})
 }
 
-const RULE_WORDS: Readonly<Record<From<"numbers">["rule"], (of: number) => string>> = {
-	"multiples-of": (of) => `Get every multiple of ${of}.`,
-	"factors-of": (of) => `Get every factor of ${of}.`,
-	even: () => "Get every even number.",
-	odd: () => "Get every odd number.",
-	prime: () => "Get every prime number.",
-	"more-than": (of) => `Get every number greater than ${of}.`,
-	"less-than": (of) => `Get every number less than ${of}.`,
-	makes: (of) => `Make ${of}.`,
+type Numbers = From<"numbers">
+const RULE_WORDS: Readonly<Record<Exclude<Numbers["rule"], "makes">, (of: number) => string>> = {
+	"multiples-of": (of) => `multiple of ${of}`,
+	"factors-of": (of) => `factor of ${of}`,
+	even: () => "even number",
+	odd: () => "odd number",
+	prime: () => "prime number",
+	square: () => "perfect square",
+	"more-than": (of) => `number greater than ${of}`,
+	"less-than": (of) => `number less than ${of}`,
 }
+/** Where the numbers that don't follow a rule go. */
+const OTHER_WORDS: Partial<Record<Numbers["rule"], (of: number) => string>> = {
+	even: () => "odd number",
+	odd: () => "even number",
+	"more-than": (of) => `${of} or less`,
+	"less-than": (of) => `${of} or more`,
+}
+const SORTED = 3
 
-function numbers(ask: From<"numbers">, rng: Rng, n: number): Question[] {
+function numbers(ask: Numbers, rng: Rng, n: number): Question[] {
 	const of = ask.of ?? 1
-	const say = RULE_WORDS[ask.rule](of)
-	if (ask.rule === "makes")
+	const { rule } = ask
+	if (rule === "makes")
 		return Array.from({ length: n }, () => {
 			const have = randInt(rng, 1, of - 1)
 			const answer = of - have
@@ -343,15 +364,211 @@ function numbers(ask: From<"numbers">, rng: Rng, n: number): Question[] {
 				answer: choices.indexOf(answer),
 			}
 		})
+	const name = RULE_WORDS[rule](of)
 	const all = Array.from({ length: ask.max - ask.min + 1 }, (_, i) => ask.min + i)
-	const fits = all.filter((v) => followsRule(ask.rule, v, of))
-	const others = all.filter((v) => !followsRule(ask.rule, v, of))
+	const fits = all.filter((v) => followsRule(rule, v, of))
+	const others = all.filter((v) => !followsRule(rule, v, of))
+	if (ask.sort) {
+		const other = OTHER_WORDS[rule]?.(of) ?? `not a ${name}`
+		return Array.from({ length: n }, () => ({
+			aim: "sort",
+			say: `Where does each number go: ${name}, or ${other}?`,
+			bins: [text(name), text(other)],
+			items: shuffle(rng, [
+				...shuffle(rng, fits)
+					.slice(0, SORTED)
+					.map((v) => ({ ...text(v), bin: 0 })),
+				...shuffle(rng, others)
+					.slice(0, SORTED)
+					.map((v) => ({ ...text(v), bin: 1 })),
+			]),
+		}))
+	}
 	return Array.from({ length: n }, () => ({
 		aim: "every",
-		say,
+		say: `Get every ${name}.`,
 		fits: shuffle(rng, fits).slice(0, 5).map(text),
 		others: shuffle(rng, others).slice(0, 6).map(text),
 	}))
+}
+
+const tidy = (value: number) => Number(value.toFixed(3))
+
+/** Totals that can be made, each from a few of the values, all different while there are enough. */
+function sums(ask: From<"sums">, rng: Rng, n: number): Question[] {
+	const { values, upTo, unit } = ask
+	const totals = new Set<number>()
+	const out: number[] = []
+	for (let tries = 0; out.length < n && tries < n * 30; tries++) {
+		let total = 0
+		for (let i = randInt(rng, 2, 6); i > 0; i--) {
+			const room = values.filter((v) => tidy(total + v) <= upTo)
+			if (room.length > 0) total = tidy(total + room[randInt(rng, 0, room.length - 1)]!)
+		}
+		// a total that is one of the numbers is no sum; the same again only when there are no others
+		if (values.includes(total) || (totals.has(total) && tries < n * 20)) continue
+		totals.add(total)
+		out.push(total)
+	}
+	return out.map((target) => ({
+		aim: "make",
+		say: `Make ${target}${unit === undefined ? "" : ` ${unit}`}.`,
+		target,
+		values,
+	}))
+}
+
+function counts(ask: From<"count">, rng: Rng, n: number): Question[] {
+	const steps = shuffle(rng, ask.by)
+	return Array.from({ length: n }, (_, i) => {
+		const by = steps[i % steps.length]!
+		const times = Math.min(ask.times ?? 10, Math.floor(ask.upTo / by))
+		// each step begins at its beginning, and further on when it comes again
+		const start = i < steps.length ? 1 : randInt(rng, 1, Math.floor(ask.upTo / by) - times + 1)
+		return {
+			aim: "do",
+			say: `Count${by === 1 ? "" : ` by ${by}s`} from ${start * by} to ${(start + times - 1) * by}.`,
+			times,
+			from: start * by,
+			by,
+			move: "jump",
+		}
+	})
+}
+
+function lineUps(ask: From<"line-up">, rng: Rng, n: number): Question[] {
+	const { min, max, step = 1, many = LINE_UP, down = false } = ask
+	const all = Array.from({ length: Math.floor((max - min) / step + 1e-6) + 1 }, (_, i) =>
+		tidy(min + i * step),
+	)
+	return Array.from({ length: n }, () => {
+		const some = shuffle(rng, all)
+			.slice(0, many)
+			.toSorted((a, b) => (down ? b - a : a - b))
+		return {
+			aim: "order",
+			say: down ? "Biggest first. Go down in order." : "Smallest first. Go up in order.",
+			items: some.map((v) => text(String(v).replace("-", "−"))),
+		}
+	})
+}
+
+/** The words a unit has taught, each found by its meaning. */
+function meanings(words: readonly UnitWord[], rng: Rng, n: number): Question[] {
+	const clue = ({ meaning }: UnitWord) => {
+		const whole = `Which word means this? ${meaning}`
+		return whole.length <= 160
+			? whole
+			: `Which word means this? ${/^.*?[.!?](?=\s|$)/.exec(meaning)?.[0] ?? meaning}`
+	}
+	const usable = words.filter((each) => each.word.length <= LONGEST)
+	const asked = usable.filter(
+		(each) => fairClue(each.word, each.meaning) && clue(each).length <= 160,
+	)
+	if (usable.length < 3) return []
+	// the lesson's own words come first in the list, and more often in the game
+	const first = shuffle(rng, asked.slice(0, n))
+	return [...first, ...shuffle(rng, asked.slice(n))].slice(0, n).map((each) => {
+		const others = shuffle(
+			rng,
+			usable.filter((other) => other.word !== each.word),
+		).slice(0, 3)
+		const choices = shuffle(rng, [each, ...others])
+		return {
+			aim: "pick",
+			say: clue(each),
+			choices: choices.map(({ word }) => text(word)),
+			answer: choices.indexOf(each),
+		}
+	})
+}
+
+/** Numbers this long, all told, are for paper. */
+const MOST_DIGITS = 9
+const FRESH_POOL = 12
+/** What an answer looks like, its numbers aside: "8 cm" and "12 cm" are alike, "8" is not. */
+const shapeOf = (answer: string) => answer.replace(/\d[\d,.]*/g, "#")
+/** An answer the way a child writes it, without the other ways the key gives. */
+const plainAnswer = ({ answer }: FreshProblem) => answer.replace(/ \(or [^)]*\)/, "")
+const readAloud = (ask: string) =>
+	ask
+		.replaceAll(" − ", " minus ")
+		.replaceAll(" + ", " plus ")
+		.replaceAll(" × ", " times ")
+		.replaceAll(" ÷ ", " divided by ")
+		.replaceAll(" = ", " equals ")
+		.replaceAll("___", "what")
+
+/** New problems of a lesson's own skill, the easier ones, with the answers to others like them to choose from. */
+function fresh(lesson: CourseLesson, rng: Rng, seed: number, n: number): Question[] {
+	const skill = freshFor(lesson)
+	if (skill === undefined) return []
+	const pool = freshSet(skill, 1, seed, FRESH_POOL)
+	const answers = [...new Set(pool.map(plainAnswer))]
+	return pool
+		.flatMap((p): Question[] => {
+			const right = plainAnswer(p)
+			if (p.ask.length > 120 || (p.ask.match(/\d/g)?.length ?? 0) > MOST_DIGITS) return []
+			const wrong = (a: string) =>
+				a !== right &&
+				!isRight(p, a) &&
+				nearlyRight(p, a) === undefined &&
+				shapeOf(a) === shapeOf(right)
+			const others =
+				p.choices?.filter((a) => a !== right) ?? shuffle(rng, answers.filter(wrong)).slice(0, 3)
+			if (others.length < (p.choices ? 1 : 2)) return []
+			const all = p.choices ?? shuffle(rng, [right, ...others])
+			if (all.some((a) => a.length > LONGEST)) return []
+			return [
+				{
+					aim: "pick",
+					say: p.ask,
+					aloud: readAloud(p.ask),
+					show: p.show && { t: "course", v: { model: p.show } },
+					choices: all.map(text),
+					answer: all.indexOf(right),
+				},
+			]
+		})
+		.slice(0, n)
+}
+
+/** How many of a game's questions are new ones, when the lesson has a skill or words to make them from. */
+const FRESH = { usual: 0.4, most: 0.6 }
+
+/**
+ * A lesson's questions: its screens' own, and new ones beside them, so the next game isn't the same
+ * again. A short lesson is made up with what came before it in its unit.
+ */
+function fromLesson(lesson: CourseLesson, rng: Rng, want: number, context: AskContext): Question[] {
+	const own = shuffle(rng, fromScreens(lesson))
+	const problems = fresh(lesson, rng, context.seed, want)
+	const made = problems.length > 0 ? problems : meanings(context.words(lesson), rng, want)
+	const share = Math.max(
+		Math.floor(want * FRESH.usual),
+		Math.min(want - own.length, Math.ceil(want * FRESH.most)),
+	)
+	const beside = made.slice(0, share)
+	const out = shuffle(rng, [...own.slice(0, want - beside.length), ...beside])
+	const asked = new Set(out.map((each) => each.say))
+	const add = (more: readonly Question[]) => {
+		for (const each of more)
+			if (out.length < want && !asked.has(each.say)) {
+				asked.add(each.say)
+				out.push(each)
+			}
+	}
+	if (out.length < want)
+		add(
+			shuffle(
+				rng,
+				context.games(lesson).flatMap((game) => fromGame(game, context.pace, context.seed)),
+			),
+		)
+	if (out.length > 0 && out.length < want)
+		for (const each of context.before(lesson)) add(shuffle(rng, fromScreens(each)))
+	add(made)
+	return out
 }
 
 /** The questions of one game, or none when there is nothing here a moving game can ask. */
@@ -373,15 +590,17 @@ export function questionsFor(spec: PlaySpec, context: AskContext): Question[] {
 				return fromGame(ask.skill, context.pace, context.seed)
 			case "lesson": {
 				const lesson = ask.lesson === undefined ? undefined : context.lesson(ask.lesson)
-				if (lesson === undefined) return []
-				const own = shuffle(rng, fromScreens(lesson))
-				if (own.length >= want) return own
-				const more = context
-					.games(lesson)
-
-					.flatMap((game) => fromGame(game, context.pace, context.seed))
-				const asked = new Set(own.map((each) => each.say))
-				return [...own, ...shuffle(rng, more).filter((each) => !asked.has(each.say))]
+				return lesson === undefined ? [] : fromLesson(lesson, rng, want, context)
+			}
+			case "sums":
+				return sums(ask, rng, want)
+			case "count":
+				return counts(ask, rng, want)
+			case "line-up":
+				return lineUps(ask, rng, want)
+			case "words": {
+				const lesson = ask.lesson === undefined ? undefined : context.lesson(ask.lesson)
+				return lesson === undefined ? [] : meanings(context.words(lesson), rng, want)
 			}
 		}
 	})()

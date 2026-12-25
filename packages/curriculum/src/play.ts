@@ -40,6 +40,7 @@ export const NUMBER_RULES = [
 	"even",
 	"odd",
 	"prime",
+	"square",
 	"more-than",
 	"less-than",
 	"makes",
@@ -76,8 +77,16 @@ export type Ask =
 	| { from: "skill"; skill: LessonSpec }
 	/** Fresh number facts: one table (`table` 6: 6 × 1 up to 6 × `upTo`), or answers up to `upTo`. */
 	| { from: "facts"; op: "+" | "-" | "×" | "÷"; upTo: number; table?: number }
-	/** Get every number that follows a rule, among `min` to `max`. */
-	| { from: "numbers"; rule: NumberRule; of?: number; min: number; max: number }
+	/** Numbers from `min` to `max` and a rule: get every one that follows it, or `sort` those that do from the rest. */
+	| { from: "numbers"; rule: NumberRule; of?: number; min: number; max: number; sort?: boolean }
+	/** Get numbers of these values that add up to a total, a new one each time and never more than `upTo`. */
+	| { from: "sums"; values: number[]; upTo: number; unit?: string }
+	/** Count on by one of these steps, `times` times, never past `upTo`: a jump, a step or a pop each. */
+	| { from: "count"; by: number[]; upTo: number; times?: number }
+	/** Numbers from `min` to `max`, `step` apart, to get from the smallest up (or `down` from the biggest). */
+	| { from: "line-up"; min: number; max: number; step?: number; many?: number; down?: boolean }
+	/** The words taught so far in the lesson's unit, each found by its meaning. */
+	| { from: "words"; lesson?: string }
 	/** The family's own questions, word for word. */
 	| { from: "mine"; rounds: PlayRound[] }
 
@@ -185,7 +194,29 @@ export const AskSchema = Schema.Union([
 		of: opt(within(1, 200)),
 		min: within(0, 200),
 		max: within(1, 200),
+		sort: opt(Schema.Boolean),
 	}),
+	Schema.Struct({
+		from: Schema.Literal("sums"),
+		values: some(within(0.001, 1000, false), 1, 6),
+		upTo: within(1, 1000, false),
+		unit: opt(words(12)),
+	}),
+	Schema.Struct({
+		from: Schema.Literal("count"),
+		by: some(within(1, 100), 1, 6),
+		upTo: within(5, 1000),
+		times: opt(within(2, 12)),
+	}),
+	Schema.Struct({
+		from: Schema.Literal("line-up"),
+		min: within(-1000, 1000, false),
+		max: within(-1000, 1000, false),
+		step: opt(within(0.001, 100, false)),
+		many: opt(within(2, 7)),
+		down: opt(Schema.Boolean),
+	}),
+	Schema.Struct({ from: Schema.Literal("words"), lesson: opt(Schema.String) }),
 	Schema.Struct({ from: Schema.Literal("mine"), rounds: some(PlayRoundSchema, 1, 20) }),
 ])
 
@@ -277,6 +308,8 @@ export function followsRule(rule: NumberRule, n: number, of = 1): boolean {
 			return n % 2 === 1
 		case "prime":
 			return isPrime(n)
+		case "square":
+			return n > 0 && Number.isInteger(Math.sqrt(n))
 		case "more-than":
 			return n > of
 		case "less-than":
@@ -285,6 +318,9 @@ export function followsRule(rule: NumberRule, n: number, of = 1): boolean {
 			return false
 	}
 }
+
+/** How many numbers are lined up when a game doesn't say. */
+export const LINE_UP = 5
 
 const range = (min: number, max: number) =>
 	Array.from({ length: Math.max(0, max - min + 1) }, (_, i) => min + i)
@@ -306,6 +342,7 @@ export function problemsWith(spec: PlaySpec): string[] {
 			out.push(`ask: the rule "${ask.rule}" needs "of", such as 6`)
 		else if (ask.rule === "makes") {
 			if ((ask.of ?? 0) < 2) out.push('ask: "makes" needs an "of" of 2 or more')
+			if (ask.sort) out.push('ask: "makes" can\'t be sorted')
 		} else {
 			const all = range(ask.min, ask.max)
 			const fits = all.filter((n) => followsRule(ask.rule, n, ask.of))
@@ -320,6 +357,15 @@ export function problemsWith(spec: PlaySpec): string[] {
 		ask.upTo < 4
 	)
 		out.push("ask: give a table, or an upTo of 4 or more")
+	if (ask.from === "sums" && Math.min(...ask.values) * 2 > ask.upTo)
+		out.push("ask: upTo must leave room for two of the smallest value")
+	if (ask.from === "count" && Math.max(...ask.by) * 2 > ask.upTo)
+		out.push("ask: upTo must leave room for two of the biggest step")
+	if (ask.from === "line-up") {
+		const many = ask.many ?? LINE_UP
+		if ((ask.max - ask.min) / (ask.step ?? 1) < many - 1)
+			out.push(`ask: there aren't ${many} different numbers from min to max`)
+	}
 	if (ask.from === "mine")
 		ask.rounds.forEach((round, i) => {
 			const no = (what: string) => out.push(`round ${i + 1}: ${what}`)
@@ -470,6 +516,282 @@ export const PLAY_STYLES: readonly PlayStyle[] = [
 	},
 ]
 
+export interface SkillGame extends Omit<PlayStyle, "spec"> {
+	/** The Common Core codes it practices: a lesson with one of them, or a part of one, offers it. */
+	codes: readonly string[]
+	spec: PlaySpec
+}
+
+const skillGame = (
+	id: string,
+	name: string,
+	about: string,
+	codes: readonly string[],
+	spec: Omit<PlaySpec, "kind" | "title">,
+): SkillGame => ({ id, name, about, codes, spec: { kind: "play", title: name, ...spec } })
+
+/**
+ * Games for one skill, whose questions are new each time. Like the styles they are only mixes of the
+ * blocks: a new one is a new line here.
+ */
+export const SKILL_GAMES: readonly SkillGame[] = [
+	skillGame(
+		"count-march",
+		"Counting march",
+		"March and count, one step for each number.",
+		["K.CC.A.1", "K.CC.A.2", "1.NBT.A.1"],
+		{
+			you: "body",
+			do: "march",
+			ask: { from: "count", by: [1, 10], upTo: 100, times: 10 },
+			rounds: 3,
+			look: { place: "meadow" },
+		},
+	),
+	skillGame(
+		"skip-hop",
+		"Skip-count hop",
+		"Jump for each number as you skip-count.",
+		["2.NBT.A.2"],
+		{
+			you: "hop",
+			ask: { from: "count", by: [5, 10, 100], upTo: 1000, times: 8 },
+			rounds: 3,
+			look: { hero: "frog", on: "cloud", place: "meadow" },
+		},
+	),
+	skillGame(
+		"table-hop",
+		"Table hop",
+		"Jump along a times table, one after another.",
+		["3.OA.A.1", "3.OA.C.7", "3.OA.D.9"],
+		{
+			you: "hop",
+			ask: { from: "count", by: [3, 4, 6, 7, 8, 9], upTo: 90, times: 8 },
+			rounds: 3,
+			look: { hero: "rabbit", on: "star", place: "night" },
+		},
+	),
+	skillGame(
+		"ten-pairs",
+		"Partners of ten",
+		"Fly to the number that makes ten.",
+		["K.OA.A.4", "1.OA.C.6"],
+		{
+			you: "steer",
+			ask: { from: "numbers", rule: "makes", of: 10, min: 0, max: 10 },
+			look: { hero: "butterfly", on: "cloud", place: "sky" },
+		},
+	),
+	skillGame(
+		"add-up",
+		"Add it up",
+		"Pop numbers until they add up to the total.",
+		["K.OA.A.2", "K.OA.A.3", "1.OA.A.2"],
+		{
+			you: "hands",
+			things: { path: "rise", speed: "slow" },
+			ask: { from: "sums", values: [1, 2, 3, 4, 5], upTo: 10 },
+			look: { on: "balloon", place: "sky" },
+		},
+	),
+	skillGame(
+		"tens-ones",
+		"Tens and ones",
+		"Catch tens and ones to build the number.",
+		["1.NBT.B.2"],
+		{
+			you: "slide",
+			ask: { from: "sums", values: [1, 10], upTo: 60 },
+			look: { hero: "bear", on: "ball", place: "meadow" },
+		},
+	),
+	skillGame(
+		"hundreds",
+		"Hundreds, tens and ones",
+		"Fly to hundreds, tens and ones to build the number.",
+		["2.NBT.A.1"],
+		{
+			you: "steer",
+			ask: { from: "sums", values: [1, 10, 100], upTo: 500 },
+			look: { hero: "rocket", on: "star", place: "space" },
+		},
+	),
+	skillGame("coins", "Coin grab", "Grab coins that add up to the price.", ["2.MD.C.8"], {
+		you: "hands",
+		ask: { from: "sums", values: [1, 5, 10, 25], upTo: 99, unit: "cents" },
+		look: { on: "ball", place: "paper" },
+	}),
+	skillGame(
+		"decimal-sums",
+		"Decimal build",
+		"Catch decimals that add up to the total.",
+		["5.NBT.B.7", "6.NS.B.3"],
+		{
+			you: "slide",
+			ask: { from: "sums", values: [0.1, 0.25, 0.5, 0.05], upTo: 2 },
+			look: { hero: "robot", on: "ball", place: "night" },
+		},
+	),
+	skillGame(
+		"fact-slice",
+		"Fact slice",
+		"Slice the answer to an adding fact.",
+		["1.OA.C.6", "2.OA.B.2"],
+		{
+			you: "hands",
+			do: "slice",
+			things: { path: "arc" },
+			ask: { from: "facts", op: "+", upTo: 20 },
+			rounds: 8,
+			look: { on: "ball", place: "sky" },
+		},
+	),
+	skillGame(
+		"take-pop",
+		"Take-away pop",
+		"Pop the answer to a taking-away fact.",
+		["1.OA.B.4", "1.OA.C.6", "2.OA.B.2"],
+		{
+			you: "hands",
+			ask: { from: "facts", op: "-", upTo: 20 },
+			rounds: 8,
+			look: { on: "bubble", place: "sea" },
+		},
+	),
+	skillGame(
+		"times-catch",
+		"Times catch",
+		"Catch the answer to a times fact.",
+		["3.OA.A.4", "3.OA.C.7"],
+		{
+			you: "slide",
+			ask: { from: "facts", op: "×", upTo: 100 },
+			rounds: 8,
+			look: { hero: "fox", on: "balloon", place: "meadow" },
+		},
+	),
+	skillGame(
+		"share-flight",
+		"Division flight",
+		"Fly to the answer to a dividing fact.",
+		["3.OA.A.2", "3.OA.B.6", "3.OA.C.7"],
+		{
+			you: "steer",
+			ask: { from: "facts", op: "÷", upTo: 100 },
+			rounds: 8,
+			look: { hero: "plane", on: "cloud", place: "sky" },
+		},
+	),
+	skillGame("odd-even", "Odd or even", "Carry each number to odd or even.", ["2.OA.C.3"], {
+		you: "hands",
+		ask: { from: "numbers", rule: "even", min: 1, max: 20, sort: true },
+		rounds: 3,
+		look: { on: "card", place: "meadow" },
+	}),
+	skillGame(
+		"line-up-99",
+		"Number line-up",
+		"Pop the numbers from smallest to biggest.",
+		["1.NBT.B.3"],
+		{
+			you: "hands",
+			ask: { from: "line-up", min: 1, max: 99, many: 4 },
+			look: { on: "bubble", place: "sea" },
+		},
+	),
+	skillGame(
+		"line-up-999",
+		"Big number line-up",
+		"Fly to the numbers from smallest to biggest.",
+		["2.NBT.A.4"],
+		{
+			you: "steer",
+			ask: { from: "line-up", min: 100, max: 999, many: 4 },
+			look: { hero: "rocket", on: "star", place: "space" },
+		},
+	),
+	skillGame(
+		"line-up-decimals",
+		"Decimal line-up",
+		"Put the decimals in order, smallest first.",
+		["4.NF.C.7", "5.NBT.A.3"],
+		{
+			you: "hands",
+			things: { path: "orbit" },
+			ask: { from: "line-up", min: 0, max: 1, step: 0.05, many: 4 },
+			look: { on: "ball", place: "night" },
+		},
+	),
+	skillGame(
+		"line-up-integers",
+		"Below zero line-up",
+		"Put numbers on both sides of zero in order.",
+		["6.NS.C.5", "6.NS.C.6", "6.NS.C.7"],
+		{
+			you: "steer",
+			ask: { from: "line-up", min: -12, max: 12, many: 5 },
+			look: { hero: "penguin", on: "cloud", place: "snow" },
+		},
+	),
+	skillGame("primes", "Prime or not", "Do the move that says if it is prime.", ["4.OA.B.4"], {
+		you: "body",
+		ask: { from: "numbers", rule: "prime", min: 2, max: 30, sort: true },
+		rounds: 3,
+		look: { place: "paper" },
+	}),
+	skillGame("factors", "Factor hunt", "Slice every factor of 24.", ["4.OA.B.4", "6.NS.B.4"], {
+		you: "hands",
+		do: "slice",
+		things: { path: "arc" },
+		ask: { from: "numbers", rule: "factors-of", of: 24, min: 1, max: 24 },
+		rounds: 3,
+		look: { on: "ball", place: "sky" },
+	}),
+	skillGame(
+		"squares",
+		"Perfect squares",
+		"Fly to every perfect square.",
+		["8.EE.A.2", "8.NS.A.2"],
+		{
+			you: "steer",
+			ask: { from: "numbers", rule: "square", min: 1, max: 150 },
+			rounds: 3,
+			look: { hero: "rocket", on: "star", place: "space" },
+		},
+	),
+]
+
+/** For any lesson whose unit teaches words with meanings, for children who read them themselves. */
+export const WORD_GAMES: readonly Omit<SkillGame, "codes">[] = [
+	{
+		id: "word-flight",
+		name: "Word flight",
+		about: "Hear a meaning, and fly to its word.",
+		spec: {
+			kind: "play",
+			title: "Word flight",
+			you: "steer",
+			ask: { from: "words" },
+			rounds: 6,
+			look: { hero: "owl", on: "cloud", place: "night" },
+		},
+	},
+	{
+		id: "word-freeze",
+		name: "Word freeze",
+		about: "March past the words, and freeze on the one that fits the meaning.",
+		spec: {
+			kind: "play",
+			title: "Word freeze",
+			you: "body",
+			do: "march",
+			ask: { from: "words" },
+			look: { on: "card", place: "snow" },
+		},
+	},
+]
+
 /** What an agent needs to know to put a game together: every block, and what each choice does. */
 export const PLAY_BLOCKS = {
 	about:
@@ -499,7 +821,12 @@ export const PLAY_BLOCKS = {
 		skill:
 			'fresh questions of a practice game kind: {"from":"skill","skill":{"kind":"add","within":10}}',
 		facts: 'number facts: {"from":"facts","op":"×","table":6,"upTo":10}',
-		numbers: `every number that follows a rule: {"from":"numbers","rule":"multiples-of","of":6,"min":1,"max":60}. Rules: ${NUMBER_RULES.join(", ")}. "makes" asks for pairs that add up to "of"`,
+		numbers: `every number that follows a rule: {"from":"numbers","rule":"multiples-of","of":6,"min":1,"max":60}. Rules: ${NUMBER_RULES.join(", ")}. "makes" asks for pairs that add up to "of". Add "sort":true to carry each number to its place instead`,
+		sums: 'numbers that add up to a new total each time: {"from":"sums","values":[1,5,10,25],"upTo":99,"unit":"cents"}',
+		count: 'counting on by one of these steps: {"from":"count","by":[2,5],"upTo":100,"times":10}',
+		"line-up":
+			'numbers to get in order: {"from":"line-up","min":-10,"max":10,"many":5}. "step" can be 0.5, and "down":true starts from the biggest',
+		words: 'the words the unit has taught so far, by their meanings: {"from":"words"}',
 		mine: "your own questions: rounds, each with an aim",
 	},
 	aims: {

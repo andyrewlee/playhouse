@@ -2,19 +2,25 @@
 import { describe, expect, test } from "bun:test"
 import {
 	followsRule,
+	freshFor,
+	freshSet,
 	GAME_KINDS,
+	isRight,
 	LEVEL_IDS,
 	PLAY_BLOCKS,
 	PLAY_STYLES,
 	PlaySpecSchema,
 	problemsWith,
+	reaches,
+	SKILL_GAMES,
 	type Ask,
 	type PlayRound,
 	type PlaySpec,
 } from "@playhouse/curriculum"
 import { Schema } from "effect"
 import { COURSE } from "../course/data"
-import { askFrom, movingGames } from "../course/movinggames"
+import { askFrom, movingGames, wordsBy } from "../course/movinggames"
+import { Play } from "./engine"
 import { fromScreens, LONGEST, questionsFor, spokenQuestion, type Question } from "./questions"
 
 const spec = (ask: Ask, more: Partial<PlaySpec> = {}): PlaySpec => ({
@@ -135,6 +141,129 @@ describe("made questions", () => {
 		])
 	})
 
+	test("totals, counts and line-ups are right, and new each time", () => {
+		const sums = asked({ from: "sums", values: [1, 5, 10, 25], upTo: 99, unit: "cents" })
+		expect(sums).toHaveLength(5)
+		expect(new Set(sums.map((q) => q.say)).size).toBe(5)
+		for (const q of sums) {
+			if (q.aim !== "make") throw new Error(q.aim)
+			expect(q.target).toBeLessThanOrEqual(99)
+			expect(reaches(q.target, q.values)).toBe(true)
+		}
+		const decimals = asked({ from: "sums", values: [0.1, 0.25, 0.5], upTo: 2 })
+		for (const q of decimals) expect(q.aim === "make" && reaches(q.target, q.values)).toBe(true)
+
+		for (const q of asked({ from: "count", by: [1, 10], upTo: 100, times: 10 })) {
+			if (q.aim !== "do") throw new Error(q.aim)
+			expect(q.from % q.by).toBe(0)
+			const last = q.from + (q.times - 1) * q.by
+			expect(last).toBeLessThanOrEqual(100)
+			expect(q.say).toEndWith(` ${last}.`)
+		}
+		const read = (label: string) => Number(label.replace("−", "-"))
+		for (const down of [false, true])
+			for (const q of asked({ from: "line-up", min: -5, max: 5, step: 0.5, down })) {
+				const values = labels(q).map(read)
+				expect(values).toHaveLength(5)
+				expect(values).toEqual(values.toSorted((a, b) => (down ? b - a : a - b)))
+				expect(new Set(values).size).toBe(5)
+			}
+		for (const q of asked({ from: "numbers", rule: "prime", min: 1, max: 20, sort: true })) {
+			if (q.aim !== "sort") throw new Error(q.aim)
+			for (const { label, bin } of q.items)
+				expect(bin).toBe(followsRule("prime", Number(label)) ? 0 : 1)
+		}
+	})
+
+	test("the ready games for a skill are sound, and there is one for each code they name", () => {
+		const codes = new Set([...COURSE.lessons.values()].flatMap((lesson) => lesson.standards))
+		for (const { id, codes: named, spec: game } of SKILL_GAMES) {
+			expect([id, problemsWith(game)]).toEqual([id, []])
+			expect([id, questionsFor(game, askFrom(2, "steady")).length]).toEqual([id, game.rounds ?? 5])
+			// and it can be played to its end
+			const played = new Play({
+				spec: game,
+				questions: questionsFor(game, askFrom(2, "steady")),
+				seed: 2,
+			})
+			for (let i = 0; i < 6000 && played.phase !== "done"; i++) {
+				played.step(0.1)
+				if (played.phase !== "play") continue
+				const all = played.you === "body" ? played.options : played.things
+				const next = all.find(({ key }) => played.isRight(key))
+				if (next) played.act(next.key)
+				if (next && played.bins.length > 0) played.act(`bin:${played.binOf(next.key)}`)
+			}
+			expect([id, played.phase, played.firsts]).toEqual([id, "done", played.total])
+			for (const code of named)
+				expect([code, [...codes].some((c) => c === code || c.startsWith(`${code}.`))]).toEqual([
+					code,
+					true,
+				])
+		}
+	})
+
+	test("new problems of a lesson's skill have one right answer, and differ from game to game", () => {
+		let some = 0
+		for (const lesson of COURSE.lessons.values()) {
+			const skill = freshFor(lesson)
+			if (skill === undefined) continue
+			const pool = freshSet(skill, 1, 5, 12)
+			for (const q of asked({ from: "lesson", lesson: lesson.id })) {
+				if (q.aim !== "pick") continue
+				const answer = q.choices[q.answer]!.label
+				// clocks all ask the same, so the answer says which problem this is
+				const problem = pool.find(
+					(p) => p.ask === q.say && p.answer.replace(/ \(or [^)]*\)/, "") === answer,
+				)
+				if (problem === undefined) continue
+				some++
+				const alsoRight = q.choices.filter(
+					({ label }) => label !== answer && isRight(problem, label),
+				)
+				expect([q.say, alsoRight]).toEqual([q.say, []])
+			}
+		}
+		expect(some).toBeGreaterThan(300)
+	})
+
+	test("words are asked by meanings that don't say them, once their unit has taught them", () => {
+		const lesson = [...COURSE.lessons.values()].find(
+			(each) => each.level === "g5" && each.id.includes("-r") && wordsBy(each).length > 5,
+		)!
+		const taught = wordsBy(lesson)
+		const questions = asked({ from: "words", lesson: lesson.id })
+		expect(questions.length).toBe(5)
+		for (const q of questions) {
+			if (q.aim !== "pick") throw new Error(q.aim)
+			const word = q.choices[q.answer]!.label
+			expect(taught.find((each) => each.word === word)!.meaning).toContain(
+				q.say.replace("Which word means this? ", ""),
+			)
+			expect(q.say.toLowerCase()).not.toContain(` ${word.toLowerCase()} `)
+		}
+		// Kindergarten doesn't read them yet
+		expect(wordsBy([...COURSE.lessons.values()].find((each) => each.level === "k3")!)).toEqual([])
+	})
+
+	test("a lesson about the child's name asks for their own", () => {
+		const lesson = [...COURSE.lessons.values()].find((each) =>
+			fromScreens(each).some((q) => q.say.includes("child_name")),
+		)!
+		const ask = { from: "lesson", lesson: lesson.id } as const
+		const questions = questionsFor(spec(ask, { rounds: 12 }), askFrom(5, "steady", "Mo"))
+		expect(JSON.stringify(questions)).not.toContain("child_name")
+		expect(questions.flatMap(labels)).toContain("Mo")
+	})
+
+	test("nearly every lesson fills a whole game", () => {
+		const lessons = [...COURSE.lessons.values()].filter(
+			(each) => asked({ from: "lesson", lesson: each.id }).length > 0,
+		)
+		const short = lessons.filter((each) => asked({ from: "lesson", lesson: each.id }).length < 5)
+		expect(short.length / lessons.length).toBeLessThan(0.03)
+	})
+
 	test("every practice game kind can be played moving", () => {
 		for (const { example } of Object.values(GAME_KINDS)) {
 			if (example.kind === "letter-intro") continue
@@ -187,10 +316,18 @@ describe("what an agent is told", () => {
 		}
 		const games = movingGames(lesson)
 		expect(games[0]).toMatchObject({ id: "own-0", own: true, spec: { title: "Mine" } })
-		expect(games).toHaveLength(PLAY_STYLES.length + 1)
+		expect(games.length).toBeGreaterThanOrEqual(PLAY_STYLES.length + 1)
 		// with nothing of the lesson's to ask, only the family's own are offered
 		const { interactive: _screens, ...rest } = lesson
-		const bare = { ...rest, id: "none", standards: [], title: "", objective: "", vocabulary: [] }
+		const bare = {
+			...rest,
+			id: "none",
+			unitId: "none",
+			standards: [],
+			title: "",
+			objective: "",
+			vocabulary: [],
+		}
 		expect(movingGames(bare).map((game) => game.id)).toEqual(["own-0"])
 	})
 })
