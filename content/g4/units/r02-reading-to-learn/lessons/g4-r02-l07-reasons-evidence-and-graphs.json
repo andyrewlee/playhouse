@@ -155,6 +155,7 @@
         "a": 120,
         "b": 90,
         "op": "-",
+        "look": {"model": {"kind": "graph", "as": "bar", "title": "Front Street, hot June day", "bars": [{"label": "sunny sidewalk", "value": 120}, {"label": "shady sidewalk", "value": 90}, {"label": "sunny grass", "value": 100}, {"label": "shady grass", "value": 85}], "step": 20}},
         "options": [20, 30, 40],
         "answer": 30,
         "hints": [
@@ -165,7 +166,7 @@
       },
       {
         "type": "choose",
-        "say": "In the tree diagram, the roots soak up rain and hold the soil. Which reason do the roots help explain?",
+        "say": "A tree's roots soak up rain and hold the soil. Which reason do the roots help explain?",
         "options": [
           {"text": "Trees help when it rains hard."},
           {"text": "Trees are homes for animals."},
@@ -176,7 +177,7 @@
           "Look at what the roots do with water.",
           "Which reason in the letter is about storms and flooding?"
         ],
-        "praise": "Right. The diagram shows where on the tree that reason happens."
+        "praise": "Right. The roots are the part of the tree where that reason happens."
       },
       {
         "type": "done",

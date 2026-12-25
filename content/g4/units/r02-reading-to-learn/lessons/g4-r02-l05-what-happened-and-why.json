@@ -126,22 +126,22 @@
       },
       {
         "type": "choose",
-        "say": "Look at the lock diagram. What makes the boat rise?",
+        "say": "A boat waits in a lock on the canal. What makes the boat rise?",
         "options": [
-          {"text": "Mules pull it up a ramp."},
+          {"text": "Mules on the towpath pull it up a ramp."},
           {"text": "Water flows in from the higher canal and lifts it."},
-          {"text": "The gates push it up."}
+          {"text": "The gates close under it and push it up."}
         ],
         "answer": 1,
         "hints": [
-          "Find the valve in the diagram. Which way does the arrow point?",
-          "In the second picture, what happens to the water in the lock?"
+          "Read the part called Climbing a Hill of Water again. What do the workers open?",
+          "What happens to the water in the lock? What does a boat do on rising water?"
         ],
-        "praise": "Right. The diagram shows the water rising and the boat rising with it."
+        "praise": "Right. The water rises, and the boat rises with it."
       },
       {
         "type": "choose",
-        "say": "Use the timeline. Digging began in 1817, and the canal opened in 1825. How many years did building it take?",
+        "say": "Digging began in 1817, and the canal opened in 1825. How many years did building it take?",
         "options": [
           {"text": "6 years"},
           {"text": "8 years"},

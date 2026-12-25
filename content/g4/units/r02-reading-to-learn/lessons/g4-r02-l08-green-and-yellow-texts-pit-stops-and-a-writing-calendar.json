@@ -89,9 +89,9 @@
         "type": "choose",
         "say": "Theo can read every word of a book about volcanoes, but he has never heard of magma or a crater. What light is the book for Theo?",
         "options": [
-          {"text": "Green: he can read every word."},
+          {"text": "Green: he can read every word, so nothing in it will be hard."},
           {"text": "Yellow: he can read it, but he doesn't know enough about the topic yet."},
-          {"text": "Red: he should never read it."}
+          {"text": "Red: he doesn't know two words, so he should never read it."}
         ],
         "answer": 1,
         "hints": [
@@ -106,7 +106,7 @@
         "options": [
           {"text": "Back up, reread it slowly, and say it plain: two chemicals and oxygen mix to make light."},
           {"text": "Ask a grown-up to read the whole article to you."},
-          {"text": "Skip the whole section and start the next one."}
+          {"text": "Skip the whole section and start the next one, because it's too hard."}
         ],
         "answer": 0,
         "hints": [

@@ -90,9 +90,9 @@
         "type": "choose",
         "say": "Which sentence states a theme of The Corner Garden?",
         "options": [
-          {"text": "Beans can climb strings up a fence."},
+          {"text": "Beans can climb strings up a fence and make a green wall."},
           {"text": "One person can start a change, and people working together make it grow."},
-          {"text": "Empty lots are full of broken glass."}
+          {"text": "Empty lots are full of broken glass, cans and tall weeds."}
         ],
         "answer": 1,
         "hints": [

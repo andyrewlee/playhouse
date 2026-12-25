@@ -87,8 +87,8 @@
       },
       {
         "type": "sort",
-        "say": "Is each detail something Theo thinks, says or does?",
-        "bins": [{"text": "Thinks"}, {"text": "Says"}, {"text": "Does"}],
+        "say": "Is each detail something Theo thinks or feels, something he says, or something he does?",
+        "bins": [{"text": "Thinks or feels"}, {"text": "Says"}, {"text": "Does"}],
         "items": [
           {"text": "Inside, my heart was pounding.", "bin": 0},
           {"text": "Now we know where the weak spot was.", "bin": 1},
