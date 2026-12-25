@@ -80,7 +80,7 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "When a problem mixes units, change them to the same unit first. Then draw it and solve.", "show": [{"text": "3 km = 3,000 m"}, {"text": "3,000 m − 1,800 m = 1,200 m"}]},
+      {"type": "show", "say": "When a problem mixes units, change them to the same unit first. Then draw it and solve.", "show": [{"text": "5 m = 500 cm"}, {"text": "500 cm − 120 cm = 380 cm"}]},
       {
         "type": "choose",
         "say": "A trail is 3 km long. Sam has walked 1,800 m. How many meters are left?",
@@ -88,7 +88,7 @@
         "answer": 1,
         "hints": [
           "Change 3 km into meters first. How many meters is 3 km?",
-          "Now take the 1,800 m Sam walked away from 3,000 m."
+          "Now both lengths are in meters. Which one is the whole trail, and which part is done?"
         ]
       },
       {
@@ -101,7 +101,7 @@
         "answer": 16,
         "hints": [
           "How many 250 milliliter bowls make 1,000 milliliters?",
-          "Each 1,000 milliliters fills 4 bowls. How many 1,000s are in the pot?"
+          "How many 1,000s are in the pot? Use your bowls for each 1,000."
         ]
       },
       {
@@ -112,7 +112,7 @@
         "answer": 2,
         "hints": [
           "Jump 1 hour on the time line first. Where do you land?",
-          "From 4:45, jump 30 more minutes. The first 15 minutes take you to 5:00."
+          "Now jump the 30 minutes. You can stop at the next hour on the way."
         ]
       },
       {
@@ -125,7 +125,7 @@
         "answer": 48,
         "hints": [
           "Each ticket costs the same. Is this adding equal groups or something else?",
-          "4 × 10 is 40 and 4 × 2 is 8. Put them together."
+          "Break the 12 into 10 and 2. Find 4 groups of each part, then put them together."
         ]
       },
       {
@@ -134,8 +134,8 @@
         "options": [{"text": "600 g"}, {"text": "1,400 g"}, {"text": "1,650 g"}],
         "answer": 0,
         "hints": [
-          "How many grams do 4 loaves use? Multiply first.",
-          "4 loaves use 1,400 g. The bag has 2,000 g. What is left?"
+          "The hidden question is how much flour 4 loaves use. How can you find it?",
+          "Write the 2 kg in grams, so both amounts use the same unit. Then take away."
         ]
       },
       {
@@ -145,7 +145,7 @@
         "answer": 1,
         "hints": [
           "How many meters did Ana run in all?",
-          "1 km is 1,000 m. Compare that with 1,500 m."
+          "How many meters are in 1 km? Compare your total with that."
         ]
       },
       {

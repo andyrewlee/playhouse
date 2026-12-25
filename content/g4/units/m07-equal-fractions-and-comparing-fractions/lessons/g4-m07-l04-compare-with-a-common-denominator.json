@@ -83,7 +83,7 @@
         "answer": 1,
         "hints": [
           "What do you multiply 2 by to get 8?",
-          "The bottom is multiplied by 4. Multiply the top by 4 too."
+          "What you do to the bottom, you do to the top. 1/2 in sixths is 3/6, because both are multiplied by 3."
         ]
       },
       {
@@ -103,7 +103,7 @@
         "answer": 0,
         "hints": [
           "Which number is in the 3 times table and also in the 4 times table?",
-          "Count by 4s. Stop at the first number that 3 also goes into evenly."
+          "For 1/2 and 2/5, you could use 10, because 2 and 5 both go into 10. Test each choice like that."
         ]
       },
       {
@@ -113,7 +113,7 @@
         "answer": 2,
         "hints": [
           "Both are twelfths now. Which has more twelfths?",
-          "8 twelfths and 9 twelfths. Is 2/3 the bigger one or the smaller one?"
+          "The pieces are the same size, so count them. Which fraction has fewer?"
         ]
       },
       {
@@ -122,8 +122,8 @@
         "options": [{"text": "="}, {"text": ">"}, {"text": "<"}],
         "answer": 1,
         "hints": [
-          "Rename both in twelfths. How many twelfths is 5/6?",
-          "5/6 = 10/12. How many twelfths is 3/4? Compare the numerators."
+          "Rename both in twelfths. What do you multiply 6 by to get 12? What about 4?",
+          "2/3 was 8/12, because both numbers were multiplied by 4. Rename these two, then compare the numerators."
         ]
       },
       {
@@ -133,7 +133,7 @@
         "answer": 0,
         "hints": [
           "Rename 3/10 in hundredths. What do you multiply by?",
-          "Multiply the top and the bottom of 3/10 by 10. Compare it with 30/100."
+          "7/10 is 70/100. Rename 3/10 the same way, then compare it with 30/100."
         ]
       },
       {
@@ -142,7 +142,7 @@
         "items": [{"text": "1/2"}, {"text": "7/12"}, {"text": "2/3"}, {"text": "3/4"}],
         "hints": [
           "Rename each one in twelfths. What is 1/2 in twelfths?",
-          "1/2 = 6/12, 2/3 = 8/12 and 3/4 = 9/12. Order the numerators."
+          "Rename 2/3 and 3/4 in twelfths too. Then put the numerators in order."
         ]
       },
       {

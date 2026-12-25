@@ -81,7 +81,7 @@
         "answer": 0,
         "hints": [
           "Write the first few terms: 2, 6, 10. Are they odd or even?",
-          "An even number plus an even number makes what kind of number?"
+          "Now think about the next one, and the one after. Can adding 4 ever turn an even number odd?"
         ]
       },
       {
@@ -101,7 +101,7 @@
         "answer": 0,
         "hints": [
           "Write the first few terms. Is 9 even? Is 9 prime?",
-          "3, 6, 9, 12 are the numbers you say when you count by which number?"
+          "Test each choice on the first four numbers. Cross it out as soon as one number doesn't fit."
         ]
       },
       {
@@ -110,8 +110,8 @@
         "options": [{"text": "Odd"}, {"text": "Even"}],
         "answer": 1,
         "hints": [
-          "Which places hold odd numbers: the 1st, 3rd, 5th and so on? Which hold even numbers?",
-          "Is 20 one of the odd places or one of the even places?"
+          "Write the first six numbers and mark each one odd or even. What do you notice about their places?",
+          "The 10th number is even and the 11th is odd. Which of those is the 20th place like?"
         ]
       },
       {
@@ -120,8 +120,8 @@
         "options": [{"shape": "circle"}, {"shape": "square"}, {"shape": "triangle"}],
         "answer": 2,
         "hints": [
-          "Which places do the triangles land on: 3rd, 6th, 9th and so on?",
-          "Is 30 a multiple of 3?"
+          "Write the place number under each shape: 1, 2, 3, 4, 5, 6. Which places does each shape land on?",
+          "The 9th shape is a triangle, and the 10th is a circle. Count on in threes from there."
         ]
       },
       {

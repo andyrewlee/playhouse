@@ -75,7 +75,7 @@
         "answer": 0,
         "hints": [
           "We measure an angle with a circle centered at a special point. Which point?",
-          "The point where the two rays meet is called what?"
+          "Where do the two rays of the angle meet? That is the point the angle turns around."
         ]
       },
       {
@@ -97,7 +97,7 @@
         "answer": 0,
         "hints": [
           "Find the 0 on the ray that lies flat on the right. Which scale is it on?",
-          "Follow the inner numbers up from 0. Which two tens is the other ray between?"
+          "Stay on that scale and count up from 0 by tens. A short mark is 5 more than the ten before it."
         ]
       },
       {"type": "show", "say": "Before you read a number, look at the angle. This one is wider than a square corner, so it must be more than 90°. That tells you which scale to read.", "show": [{"model": {"kind": "protractor", "rays": [0, 140]}}, {"text": "wider than a square corner: more than 90°"}]},
@@ -109,7 +109,7 @@
         "answer": 2,
         "hints": [
           "Is it narrower or wider than a square corner? So is it less or more than 90°?",
-          "The flat ray is on the right. Start at the 0 there and follow the inner numbers to the other ray."
+          "Find the ray that lies flat. Which scale starts at 0 there? Follow that scale to the other ray."
         ]
       },
       {
@@ -120,7 +120,7 @@
         "answer": 1,
         "hints": [
           "Which scale has its 0 on the flat ray, the outer one or the inner one?",
-          "Is the angle a little narrower or a little wider than a square corner? Which number fits?"
+          "Is the angle narrower or wider than a square corner? Does 100° fit that?"
         ]
       },
       {
@@ -133,8 +133,8 @@
         "options": [98, 108, 118],
         "answer": 108,
         "hints": [
-          "72 plus what makes 180? Count up from 72 to 80 first.",
-          "From 72 to 80 is 8. From 80 to 180 is 100. Add those."
+          "The two readings make 180 together. How far is it from 72 to 180?",
+          "If the outer scale read 60, the inner scale would read 120, because 60 + 120 = 180."
         ]
       },
       {
@@ -145,7 +145,7 @@
         "answer": 2,
         "hints": [
           "Read both rays on the outer scale. Where does each one cross?",
-          "The angle is how far it is from one reading to the other. How can you find that?"
+          "If the rays crossed at 30 and 70, the angle would be 40°. Do the same with these two readings."
         ]
       },
       {
@@ -156,7 +156,7 @@
         "answer": 0,
         "hints": [
           "Read both rays on the same scale. Which two numbers do they cross?",
-          "Take the smaller reading away from the bigger one."
+          "The size of the angle is how far it is from one reading to the other."
         ]
       },
       {

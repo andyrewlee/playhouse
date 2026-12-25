@@ -81,7 +81,7 @@
         "answer": 2,
         "hints": [
           "Can 300 be shared into 8 equal groups with nothing left over?",
-          "Look for two parts that are both multiples of 8. Think 8 × 40 and 8 × 8."
+          "To divide 126 by 6, you could use 120 + 6, because both parts share by 6. Test each card with 8."
         ]
       },
       {
@@ -93,8 +93,8 @@
         "options": [48, 84, 408],
         "answer": 48,
         "hints": [
-          "Break 384 into 320 + 64. What is 320 ÷ 8?",
-          "What is 64 ÷ 8? Add the two parts."
+          "You found two parts of 384 that share by 8. Divide the first part. What do you get?",
+          "Divide the other part by 8 too, then add. 156 ÷ 6 was 20 + 6."
         ]
       },
       {
@@ -136,8 +136,8 @@
         "options": [104, 124, 142],
         "answer": 124,
         "hints": [
-          "Break 744 into 600 + 144. What is 600 ÷ 6?",
-          "What is 144 ÷ 6? Think 120 + 24. Add all the parts."
+          "What is the biggest easy part of 744 that shares by 6? Try 600.",
+          "What is left after 600? Break that apart too if you need to. Add all the parts."
         ]
       },
       {

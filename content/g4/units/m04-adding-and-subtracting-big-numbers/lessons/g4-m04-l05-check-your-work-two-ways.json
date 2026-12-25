@@ -67,7 +67,7 @@
       {
         "type": "show",
         "say": "Adding and subtracting undo each other. To check a subtraction, add the answer to the number you took away. You should get back the number you started with.",
-        "show": [{"text": "82,014 - 35,678 = 46,336"}, {"text": "46,336 + 35,678 = 82,014"}]
+        "show": [{"text": "71,203 - 24,856 = 46,347"}, {"text": "46,347 + 24,856 = 71,203"}]
       },
       {
         "type": "equation",
@@ -79,7 +79,7 @@
         "answer": 82014,
         "hints": [
           "Add in columns from the ones: 6 and 8. What do you write and what do you carry?",
-          "Keep carrying. The thousands make 6, 5 and a carried 1. How many ten thousands do you carry?"
+          "Keep going left, and add the carried 1 each time before you write the digit."
         ]
       },
       {
@@ -89,7 +89,7 @@
         "answer": 1,
         "hints": [
           "To undo adding, you subtract. Which number is the whole, the biggest one?",
-          "Start with the sum and take away one addend. Which choice starts with the sum?"
+          "9 - 4 = 5 checks 5 + 4 = 9. Which card does the same with these numbers?"
         ]
       },
       {
@@ -101,8 +101,8 @@
         "options": [47385, 48615, 47395],
         "answer": 47385,
         "hints": [
-          "You can't take 6 ones from 1 one. Regroup. Which other places need to regroup?",
-          "If the check works, the answer is the addend that isn't in the problem. Which addend was that?"
+          "Can you take 6 ones from 1 one? Which other places need to regroup?",
+          "Think back to the addition you are checking. What should be left when you take 28,946 away?"
         ]
       },
       {
@@ -112,7 +112,7 @@
         "answer": 0,
         "hints": [
           "Round 58,213 to the nearest thousand. Then round 26,894.",
-          "58,000 + 27,000 is about what? How far is that from 75,107?"
+          "Add your two rounded numbers. How far is that from 75,107?"
         ]
       },
       {
@@ -142,7 +142,7 @@
         "answer": 1,
         "hints": [
           "How far apart are 45,667 and 35,000? Is that close?",
-          "An answer about 10,000 away from the estimate is a warning sign. What should you do when you see one?"
+          "Say an estimate is 200 and the answer comes out as 350. What would you do next?"
         ]
       },
       {

@@ -76,7 +76,7 @@
       {
         "type": "show",
         "say": "Estimate first with friendly numbers. Then you will know whether your exact answer makes sense.",
-        "show": [{"text": "38 × 24"}, {"text": "about 40 × 25 = 1,000"}, {"text": "exactly 912"}]
+        "show": [{"text": "52 × 19"}, {"text": "about 50 × 20 = 1,000"}, {"text": "exactly 988"}]
       },
       {
         "type": "choose",
@@ -89,7 +89,7 @@
         "answer": 2,
         "hints": [
           "Is 1,982 closer to 1,000 or to 2,000?",
-          "Round 1,982 to the nearest thousand, then multiply by 6."
+          "4 × 2,985 is about 4 × 3,000. Do the same with 1,982."
         ]
       },
       {
@@ -101,8 +101,8 @@
         "options": [1892, 11892, 11982],
         "answer": 11892,
         "hints": [
-          "Use partial products: 6,000 and 5,400 and 480 and 12.",
-          "Your answer should be a little less than 12,000. Is it?"
+          "Split 1,982 by place and multiply each part by 6. Or start from 6 × 2,000.",
+          "Compare with your estimate of 12,000. Should the exact answer be a little more or a little less?"
         ]
       },
       {
@@ -114,7 +114,7 @@
         ],
         "answer": 0,
         "hints": [
-          "Round 38 to 40 and 24 to 25. What is 40 × 25?",
+          "Round 38 and 24 to friendly numbers. About what is the product?",
           "Is 612 close to your estimate?"
         ]
       },
@@ -140,8 +140,8 @@
         "options": [21750, 22750, 23750],
         "answer": 22750,
         "hints": [
-          "Estimate: 7 × 3,000 is 21,000, so the answer is a bit more.",
-          "Partial products: 21,000 and 1,400 and 350. Add them."
+          "Estimate: what is 7 × 3,000? Will the answer be more or less than that?",
+          "Split 3,250 by place, multiply each part by 7, and add the parts."
         ]
       },
       {
@@ -155,7 +155,7 @@
         "answer": 1,
         "hints": [
           "Split 112 by place: 100 + 10 + 2.",
-          "Every part gets multiplied by 8. Which one does that?"
+          "4 × 35 is 4 × 30 + 4 × 5. Both parts get the 4. Which card treats every part that way?"
         ]
       },
       {
@@ -167,8 +167,8 @@
         "options": [1061, 1161, 1171],
         "answer": 1161,
         "hints": [
-          "Estimate: 30 × 40 is 1,200.",
-          "Partial products: 20 × 43 is 860 and 7 × 43 is 301. Add them."
+          "Estimate: round 27 and 43 to the nearest ten. About what is the product?",
+          "Now split 27 into 20 and 7. Find 20 × 43 and 7 × 43, then add. Is it near your estimate?"
         ],
         "praise": "You estimated, worked it out, and your answer was close to your guess."
       },

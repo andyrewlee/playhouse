@@ -75,7 +75,7 @@
         "answer": [0, 2],
         "hints": [
           "Look at two sides across from each other. Do they stay the same distance apart?",
-          "Any two sides of a triangle meet at a corner. Can they be parallel?"
+          "Try it with every pair of sides. Do they get closer, or stay the same distance apart?"
         ]
       },
       {
@@ -112,7 +112,7 @@
         "answer": 1,
         "hints": [
           "Which shapes have exactly 4 sides?",
-          "Two shapes have 4 sides. Which of those has square corners?"
+          "Test the corners with an index card. Do all 4 of them fit?"
         ]
       },
       {
@@ -121,8 +121,8 @@
         "options": [{"shape": "square", "rotate": 45}, {"shape": "hexagon"}, {"shape": "triangle", "rotate": 180}],
         "answer": 2,
         "hints": [
-          "A square's corners are right angles, even when it is turned. Are right angles acute?",
-          "A hexagon's corners open wider than a square corner. Which shape has only narrow corners?"
+          "Check every corner of each shape. Is it narrower than a square corner?",
+          "Turning a shape doesn't change its corners. Hold an index card up to each one."
         ]
       },
       {
@@ -138,7 +138,7 @@
         ],
         "hints": [
           "Perpendicular sides meet at a right angle. Does the shape have any square corner?",
-          "A regular hexagon's corners are all the same and wider than a square corner. Are any of them right angles?"
+          "In a regular hexagon, all the corners are the same. Picture one. Is it wider than a square corner?"
         ]
       },
       {

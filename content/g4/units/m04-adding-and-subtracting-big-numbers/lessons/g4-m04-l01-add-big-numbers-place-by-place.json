@@ -70,7 +70,7 @@
       {
         "type": "show",
         "say": "To add big numbers, line up the places, then add one place at a time, starting with the ones. When a place makes 10 or more, regroup.",
-        "show": {"text": "4,527 + 3,168 = 7,695"}
+        "show": {"text": "5,248 + 1,636 = 6,884"}
       },
       {
         "type": "equation",
@@ -81,8 +81,8 @@
         "options": [5975, 5875, 6975],
         "answer": 5975,
         "hints": [
-          "Add the ones first: 3 and 2. Then the tens: 6 and 1. What do you get in each place?",
-          "Now the hundreds, 4 and 5, and the thousands, 2 and 3. Read your digits from left to right."
+          "Add the ones first, then the tens. Does any place make 10 or more?",
+          "Keep going to the hundreds and the thousands. Then read your digits from left to right."
         ]
       },
       {
@@ -94,8 +94,8 @@
         "options": [7695, 7685, 7595],
         "answer": 7695,
         "hints": [
-          "7 ones and 8 ones make 15 ones. That is 1 ten and how many ones?",
-          "Write 5 in the ones and carry the 1 ten. Now add the tens: 2, 6 and the 1 you carried."
+          "Start with the ones: 7 and 8. What do you write, and what do you carry?",
+          "Now add the tens. Did you put in the ten you carried?"
         ]
       },
       {
@@ -105,7 +105,7 @@
         "answer": 0,
         "hints": [
           "Line up the numbers on the right, ones under ones. What place is the 8 in?",
-          "The 8 is in the thousands place. Which digit of 5,206 is in the thousands place?"
+          "In 406 + 2,195, the 4 goes under the 1, because both are hundreds. What place is each digit of 5,206 in?"
         ]
       },
       {
@@ -118,7 +118,7 @@
         "answer": 43677,
         "hints": [
           "One number has four digits and one has five. Which place does the shorter number start in?",
-          "Add place by place from the ones. In the thousands, add 5 and 8, and remember the ten thousands."
+          "Add place by place from the ones. One place makes more than 10. Where does the extra 1 go?"
         ]
       },
       {
@@ -130,8 +130,8 @@
         "options": [68137, 67037, 68037],
         "answer": 68137,
         "hints": [
-          "The tens make 5 and 8. How many hundreds and tens is that?",
-          "The hundreds make 3, 7 and the 1 you carried. That is 1 thousand and how many hundreds?"
+          "Go from the ones to the left. Which is the first place that makes 10 or more?",
+          "Each time a place makes 10 or more, write the ones digit and carry 1. Two places do that here."
         ]
       },
       {
@@ -141,7 +141,7 @@
         "answer": 1,
         "hints": [
           "Add the ones: 6 and 8. Is that more than 9?",
-          "Max wrote 4 in the ones. Where did the 1 ten go? Add the tens again with it."
+          "When a place makes 14, you write the 4 and carry 1 to the next place. Check Max's tens."
         ]
       },
       {

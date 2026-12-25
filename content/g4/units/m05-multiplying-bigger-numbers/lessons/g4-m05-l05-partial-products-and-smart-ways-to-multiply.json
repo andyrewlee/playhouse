@@ -87,8 +87,8 @@
         "options": [1018, 1118, 1128],
         "answer": 1118,
         "hints": [
-          "Split 43 into 40 and 3. What is 40 × 26?",
-          "40 × 26 is 1,040 and 3 × 26 is 78. Add them."
+          "Split 43 into tens and ones. What two products do you need?",
+          "For 32 × 15: 30 × 15 is 450 and 2 × 15 is 30. Together they make 480."
         ]
       },
       {
@@ -102,7 +102,7 @@
         "answer": 0,
         "hints": [
           "16 is 4 times 4. Can you write 16 that way?",
-          "Multiplying by 4 and then by 4 again is the same as multiplying by 16. Which one does that?"
+          "5 × 12 is the same as 5 × 2 × 6, because 2 × 6 makes 12. Break up the 16 the same way."
         ]
       },
       {
@@ -115,7 +115,7 @@
         "answer": 400,
         "hints": [
           "25 × 4 is 100. How many 4s are in 16?",
-          "So you need 100 × 4. How much is 4 hundreds?"
+          "25 × 12 is 25 × 4 × 3, so 100 × 3, or 300. Do the same with 16."
         ],
         "praise": "You found a friendly pair inside a hard product."
       },
@@ -129,7 +129,7 @@
         "answer": 114,
         "hints": [
           "19 is 1 less than 20. What is 20 times 6?",
-          "20 sixes is 120. 19 sixes is one 6 less. Take away 6."
+          "19 times 4 is 20 fours take away one 4: 80 - 4 is 76. Do the same with 6s."
         ]
       },
       {
@@ -142,7 +142,7 @@
         "answer": 630,
         "hints": [
           "18 is 9 × 2. What is 2 × 35?",
-          "Now find 9 × 70."
+          "Now multiply that by the 9. 9 times a number of tens is quick."
         ]
       },
       {
@@ -167,8 +167,8 @@
         "options": [1824, 1924, 1934],
         "answer": 1924,
         "hints": [
-          "Split 52 into 50 and 2. What is 50 × 37?",
-          "50 × 37 is 1,850 and 2 × 37 is 74. Add them."
+          "Split 52 into tens and ones. What two products do you need?",
+          "50 times a number is half of 100 times it. Find that, then add 2 more 37s."
         ]
       },
       {

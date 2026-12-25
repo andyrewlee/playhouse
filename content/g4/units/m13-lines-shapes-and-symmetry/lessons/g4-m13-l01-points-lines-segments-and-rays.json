@@ -84,7 +84,7 @@
         "answer": 1,
         "hints": [
           "A ray starts at one point. Which drawings have a dot where they start?",
-          "Check both ends of each drawing. Which one has a dot at one end and an arrow at the other?"
+          "Check both ends of each drawing. A ray stops at one end only."
         ]
       },
       {
@@ -98,7 +98,7 @@
         "answer": 0,
         "hints": [
           "A segment is a piece of a line. Does a piece go on forever?",
-          "An arrow means it keeps going. Which drawing has no arrows?"
+          "Check both ends of each drawing. An arrow means it keeps going."
         ]
       },
       {
@@ -113,7 +113,7 @@
         "answer": [0, 2, 3],
         "hints": [
           "What does an arrow at an end tell you?",
-          "Check both ends of every drawing. Which one stops at both ends? Tap all the others."
+          "Check both ends of every drawing. Is there an arrow at one of them?"
         ]
       },
       {
@@ -138,7 +138,7 @@
         "answer": 1,
         "hints": [
           "Touch both ends of the drawing. What do you see at each end?",
-          "It has one dot and one arrow. Which one starts at a point and goes on forever one way?"
+          "A dot means it stops there. An arrow means it goes on forever. Which name fits this drawing?"
         ]
       },
       {
@@ -164,7 +164,7 @@
         "answer": 2,
         "hints": [
           "How many endpoints does a ray have?",
-          "When we name a ray, the first letter is where it starts. Which letter comes first?"
+          "Ray CD starts at C. Which letter do you say first here?"
         ]
       },
       {

@@ -76,7 +76,7 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "You can compare 0.5 and 0.4 only when they are parts of the same whole. 0.5 of a small pizza can be less pizza than 0.4 of a big one.", "show": [{"text": "0.5 of a small pizza"}, {"text": "0.4 of a big pizza"}]},
+      {"type": "show", "say": "You can compare 0.9 and 0.3 only when they are parts of the same whole. 0.9 of a short rope can be less rope than 0.3 of a long one.", "show": [{"text": "0.9 of a short rope"}, {"text": "0.3 of a long rope"}]},
       {
         "type": "choose",
         "say": "Ty drank 0.5 of a small bottle of water. Eva drank 0.4 of a big bottle. Can you tell who drank more just from 0.5 > 0.4?",
@@ -84,7 +84,7 @@
         "answer": 1,
         "hints": [
           "Are the two bottles the same size?",
-          "Half of a small bottle and 4 tenths of a big bottle: can the big bottle's part be more water?"
+          "Think of a tiny bottle and a huge jug. Could a part of the jug be more water than half of the tiny bottle?"
         ]
       },
       {
@@ -94,7 +94,7 @@
         "answer": 0,
         "hints": [
           "Both lengths are parts of the same whole, 1 meter. How many tenths is each?",
-          "Write 0.7 as hundredths and compare it with 65 hundredths."
+          "Or write both as hundredths. 0.4 is 40 hundredths, so what is 0.7?"
         ]
       },
       {
@@ -104,7 +104,7 @@
         "answer": 0,
         "hints": [
           "A meter is 100 centimeters. What fraction of a meter is 40 centimeters?",
-          "40 hundredths is how many tenths?"
+          "30 centimeters is 30/100 of a meter, or 3 tenths. Do the same with 40."
         ]
       },
       {
@@ -123,7 +123,7 @@
         "items": [{"text": "0.4 m"}, {"text": "0.45 m"}, {"text": "0.5 m"}, {"text": "0.54 m"}],
         "hints": [
           "Look at the tenths first. Which jumps have 4 tenths and which have 5?",
-          "Write each jump in hundredths of a meter, then put them in order."
+          "Write each jump as hundredths of a meter. 0.3 would be 30 hundredths."
         ]
       },
       {
@@ -139,7 +139,7 @@
         ],
         "hints": [
           "Half a meter is 0.5 meter. How many tenths does each length have?",
-          "For 0.51, write 0.5 as 0.50 and compare the hundredths."
+          "When the tenths are the same, compare the hundredths. What is 0.5 in hundredths?"
         ]
       },
       {

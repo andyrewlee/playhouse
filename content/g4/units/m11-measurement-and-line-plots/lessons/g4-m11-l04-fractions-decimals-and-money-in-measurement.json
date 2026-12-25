@@ -80,7 +80,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "A fraction of a unit can be changed into a smaller unit. Half an hour is 30 minutes.", "show": [{"text": "1/2 hour = 30 min"}, {"text": "1/4 hour = 15 min"}, {"text": "1/2 L = 500 mL"}]},
+      {"type": "show", "say": "A fraction of a unit can be changed into a smaller unit. Half an hour is 30 minutes.", "show": [{"text": "1/2 hour = 30 min"}, {"text": "1/4 hour = 15 min"}, {"text": "1/2 m = 50 cm"}]},
       {
         "type": "choose",
         "say": "How many minutes is 3/4 of an hour?",
@@ -88,7 +88,7 @@
         "answer": 0,
         "hints": [
           "A quarter of an hour is 15 minutes. How many quarters are in 3/4?",
-          "What is 3 groups of 15 minutes?"
+          "2/4 of an hour is 15 + 15, or 30 minutes. How much is one more quarter?"
         ]
       },
       {
@@ -98,7 +98,7 @@
         "answer": 1,
         "hints": [
           "A whole liter is 1,000 mL. What is half of that?",
-          "Split 1,000 into 2 equal parts."
+          "Half of 100 centimeters was 50. Half of 1,000 works the same way."
         ]
       },
       {
@@ -110,8 +110,8 @@
         "options": [128, 375, 3125],
         "answer": 375,
         "hints": [
-          "3 groups of 125. What is 3 × 100? What is 3 × 25?",
-          "Put 300 and 75 together."
+          "125 is 100 and 25. How much do 3 of each make?",
+          "2 notebooks would be 200 and 50, or 250 cents. Do the same with 3."
         ]
       },
       {
@@ -120,8 +120,8 @@
         "options": [{"text": "$3.25"}, {"text": "$7.25"}, {"text": "$2.75"}],
         "answer": 2,
         "hints": [
-          "Find the total cost first. What is $2.40 + $4.85?",
-          "The total is $7.25. Count up from $7.25 to $10.00."
+          "How much do the juice and the sandwich cost together?",
+          "Then count up from that total to $10.00. Go to the next whole dollar first."
         ]
       },
       {
@@ -131,7 +131,7 @@
         "answer": 0,
         "hints": [
           "How far does Ben walk in one day, there and back?",
-          "Two halves make 1 whole km each day. How many days?"
+          "How many whole kilometers does that make each day? Then count for 5 days."
         ]
       },
       {
@@ -140,8 +140,8 @@
         "options": [{"text": "25 g"}, {"text": "400 g"}, {"text": "250 g"}],
         "answer": 2,
         "hints": [
-          "A kilogram is 1,000 g. Split it into 4 equal parts.",
-          "Half of 1,000 is 500. What is half of 500?"
+          "How many grams are in a whole kilogram? How do you find 1/4 of that?",
+          "You can halve it, then halve it again. 1/4 of 100 is 25, because half of 100 is 50 and half of 50 is 25."
         ]
       },
       {

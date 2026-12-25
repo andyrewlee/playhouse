@@ -76,7 +76,7 @@
         "answer": 1,
         "hints": [
           "Does 21 have a factor pair besides 1 × 21?",
-          "Try 3. Count by 3s: 3, 6, 9, 12, 15, 18. What comes next?"
+          "Count by 2s, then by 3s, then by 5s. Do you ever land on 21?"
         ]
       },
       {
@@ -86,7 +86,7 @@
         "answer": 1,
         "hints": [
           "A prime has no factor pair except 1 and itself. Try 3 as a factor of each number.",
-          "3 × 9 = 27 and 3 × 11 = 33. Does 3, or any other number, go into the last one?"
+          "25 is not prime, because 5 × 5 = 25. Can you find a fact like that for each number here?"
         ]
       },
       {
@@ -103,7 +103,7 @@
         ],
         "hints": [
           "A prime has only 1 and itself as factors. Can you find another factor pair?",
-          "9 is 3 × 3 and 49 is 7 × 7. What about 15?"
+          "21 is composite, because 3 × 7 = 21. Try 2, 3, 5 and 7 on each number."
         ]
       },
       {
@@ -113,7 +113,7 @@
         "answer": 2,
         "hints": [
           "A prime has exactly two different factors. How many factors does 1 have?",
-          "1 × 1 is the only way to make 1. Is that two different factors, or more?"
+          "Look at 2: its factors are 1 and 2. Write every factor of 1. How many do you have?"
         ]
       },
       {
@@ -123,7 +123,7 @@
         "answer": 2,
         "hints": [
           "Look for a factor pair besides 1 and the number. Try 3 for each one.",
-          "Count by 3s from 30: 33, 36, 39, 42, 45, 48. What comes next?"
+          "3 × 10 is 30. Count on by 3s from there. Which of these numbers do you say?"
         ]
       },
       {

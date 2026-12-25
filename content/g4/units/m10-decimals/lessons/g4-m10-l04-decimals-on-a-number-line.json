@@ -83,7 +83,7 @@
         "answer": 0,
         "hints": [
           "Each jump is one of 10 equal parts of 1. What is each jump worth?",
-          "Count the jumps from 0 in tenths: one tenth, two tenths, and on."
+          "On the first screen, the dot was 3 jumps from 0, at 0.3. How many jumps is this dot from 0?"
         ]
       },
       {
@@ -92,8 +92,8 @@
         "options": [{"text": "0.7"}, {"text": "0.304"}, {"text": "0.34"}],
         "answer": 2,
         "hints": [
-          "0.3 is 30 hundredths and 0.4 is 40 hundredths. What is each small jump worth?",
-          "Count on from 30 hundredths in hundredths, one for each jump."
+          "What is each small jump worth, a tenth or a hundredth?",
+          "The second mark after 0.3 is 0.32. Count on from there."
         ]
       },
       {
@@ -103,7 +103,7 @@
         "answer": 1,
         "hints": [
           "Rename 0.2 and 0.3 as hundredths. Which hundredths are they?",
-          "What number of hundredths is halfway between 20 and 30?"
+          "Halfway between 0.6 and 0.7 is 0.65. Do the same with 0.2 and 0.3."
         ]
       },
       {
@@ -113,7 +113,7 @@
         "answer": 2,
         "hints": [
           "1 centimeter is one hundredth of a meter. What fraction of a meter is 0.62?",
-          "Write 0.62 as a fraction with 100 on the bottom. The top number tells the centimeters."
+          "0.35 meter is 35/100 of a meter, and that is 35 centimeters. Do the same with 0.62."
         ]
       },
       {
@@ -123,7 +123,7 @@
         "answer": 0,
         "hints": [
           "Is a hundredth a big jump or a small jump? Will the point still be before 0.6?",
-          "0.5 is 50 hundredths. Count on 3 more hundredths."
+          "4 hundredths past 0.2 is 0.24. Do the same from 0.5."
         ]
       },
       {
@@ -132,7 +132,7 @@
         "items": [{"text": "0.07"}, {"text": "0.2"}, {"text": "0.35"}, {"text": "0.5"}, {"text": "0.81"}],
         "hints": [
           "Look at the tenths place first. Which decimal has the fewest tenths?",
-          "Write each one as hundredths, such as 0.2 as 20 hundredths, then put them in order."
+          "0.4 is 40 hundredths, and 0.06 is 6 hundredths. Write each card as hundredths, then put them in order."
         ]
       },
       {

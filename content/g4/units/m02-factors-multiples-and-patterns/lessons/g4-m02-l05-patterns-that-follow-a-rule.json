@@ -81,7 +81,7 @@
         "options": [11, 12, 23, 24],
         "hints": [
           "Start at 3 and add 4 each time: 3, 7. What do you get when you add 4 to 7?",
-          "What is 19 plus 4?"
+          "Say the number just before each gap. Then add 4."
         ]
       },
       {
@@ -101,7 +101,7 @@
         "answer": 2,
         "hints": [
           "The first number is 2. Multiply by 3 to get the second number.",
-          "The third number is 18. What do you do to get the next one?"
+          "Write each number as you go: 2, then 6. Do the same thing two more times."
         ]
       },
       {

@@ -77,7 +77,7 @@
         "answer": 0,
         "hints": [
           "Try 1, 2, 3, 4 and 5 in turn. Which of them go into 20 with nothing left over?",
-          "1 × 20 and 2 × 10 are pairs. Is there a pair with 4 in it?"
+          "Write each pair you find, like 1 × 20. Stop when the next number is already in one of your pairs."
         ]
       },
       {
@@ -87,7 +87,7 @@
         "answer": 2,
         "hints": [
           "Go in order. After trying 3, which number do you try next?",
-          "Check each choice: what does each one multiply to make?"
+          "Multiply the two numbers on each card. Which one makes 48?"
         ]
       },
       {
@@ -111,7 +111,7 @@
         "answer": [0, 2, 3],
         "hints": [
           "Which numbers can you count by and land exactly on 18?",
-          "Try 4: 4, 8, 12, 16, 20. Does it land on 18?"
+          "5 is not a factor of 18, because you say 15 and then 20. Test each number like that."
         ]
       },
       {
@@ -121,7 +121,7 @@
         "answer": 1,
         "hints": [
           "Think of a number times itself: 5 × 5, 6 × 6, 7 × 7. What does each make?",
-          "Is there a number that times itself makes 24? What about 40?"
+          "25 has one, because 5 × 5 = 25. Which of these numbers can you make that way?"
         ]
       },
       {

@@ -82,7 +82,7 @@
         "answer": 2,
         "hints": [
           "Which number do you multiply by 5, the numerator or the denominator?",
-          "The pieces stay sixths. How many sixths are in 5 groups of 2 sixths?"
+          "4 × 2/3 was (4 × 2)/3. Write this one the same way."
         ]
       },
       {
@@ -92,7 +92,7 @@
         "answer": 1,
         "hints": [
           "Multiply only the numerator by 3. What happens to the eighths?",
-          "3 groups of 3 eighths. Count the eighths by 3s."
+          "2 × 3/5 is (2 × 3)/5, or 6/5. Do the same with eighths."
         ]
       },
       {
@@ -124,8 +124,8 @@
         "options": [{"text": "4 and 5"}, {"text": "3 and 4"}, {"text": "15 and 16"}],
         "answer": 1,
         "hints": [
-          "Which fourths are whole numbers? 4/4 is 1, 8/4 is 2...",
-          "12/4 is the whole number 3 and 16/4 is the whole number 4. Where does 15/4 fit?"
+          "Which numbers of fourths are whole numbers? 4/4 is 1. Keep going.",
+          "For 7/3: 6/3 is 2 and 9/3 is 3, so it is between 2 and 3. Do the same with fourths."
         ]
       },
       {
@@ -135,7 +135,7 @@
         "answer": 2,
         "hints": [
           "3 groups of 2 fifths. Are the pieces still fifths?",
-          "Multiplying the top and the bottom by 3 makes an equivalent fraction, the same amount. Should 3 groups be the same amount as 1 group?"
+          "What did Teddy do to the 5? Look at 4 × 2/3 = 8/3. What happened to the 3 there?"
         ]
       },
       {
@@ -144,8 +144,8 @@
         "options": [{"text": "6 × 2/3"}, {"text": "5 × 2/3"}, {"text": "4 × 2/3"}],
         "answer": 0,
         "hints": [
-          "Find each product in thirds. Which numerators can be split into groups of 3?",
-          "3 thirds make 1 whole. Which product has a number of thirds you reach when counting by 3s?"
+          "Find each product in thirds. How many thirds make a whole?",
+          "9/3 is 3 wholes with nothing left, and 7/3 has a third left over. Which kind is each card?"
         ]
       },
       {

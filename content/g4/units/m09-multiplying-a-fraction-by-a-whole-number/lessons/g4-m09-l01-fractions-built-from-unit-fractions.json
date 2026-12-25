@@ -83,7 +83,7 @@
         "answer": 2,
         "hints": [
           "A unit fraction has 1 on top. What size are the pieces in 3/8?",
-          "The denominator names the size of each piece. Eighths means each piece is one eighth."
+          "5/4 is built from fourths, so its unit fraction is 1/4. Do the same with 3/8."
         ]
       },
       {
@@ -93,7 +93,7 @@
         "answer": 1,
         "hints": [
           "What size are the pieces in 7/10? How many pieces are there?",
-          "7/10 is some number of tenths. Find the equation that counts tenths."
+          "5/4 was 5 × 1/4: how many pieces, times the size of one piece. Say 7/10 that way."
         ]
       },
       {
@@ -103,7 +103,7 @@
         "answer": 0,
         "hints": [
           "4 × 1/6 means 4 pieces that are each one sixth. Does the size of the pieces change?",
-          "Count the sixths: 1 sixth, 2 sixths, 3 sixths... How many sixths after 4 pieces?"
+          "3 × 1/5 is 1/5 + 1/5 + 1/5, or 3/5. Do the same with sixths."
         ]
       },
       {
@@ -113,7 +113,7 @@
         "answer": 0,
         "hints": [
           "How many times is 1/3 added?",
-          "Adding the same piece again and again is multiplying. Which one takes 1/3 that many times?"
+          "1/4 + 1/4 + 1/4 is 3 × 1/4. Say this one the same way."
         ]
       },
       {
@@ -123,7 +123,7 @@
         "answer": 2,
         "hints": [
           "Each piece is one fourth. How many fourths are in 9/4?",
-          "The numerator counts the pieces. Read the top number of 9/4."
+          "7/2 = 7 × 1/2, because it is 7 pieces and each is a half."
         ]
       },
       {
@@ -133,7 +133,7 @@
         "answer": 1,
         "hints": [
           "How many fourths make 1 whole?",
-          "4 fourths make 1 whole. Does 5/4 have more fourths than that, or fewer?"
+          "Shade fourths one at a time. Do you run out of the first whole before you get to 5?"
         ]
       },
       {
@@ -142,7 +142,7 @@
         "items": [{"text": "2 × 1/5"}, {"text": "4/5"}, {"text": "6 × 1/5"}, {"text": "8/5"}],
         "hints": [
           "Write each one as a number of fifths.",
-          "2 × 1/5 is 2 fifths and 6 × 1/5 is 6 fifths. Order them by how many fifths."
+          "3 × 1/4 is 3 fourths. Say each card as a number of fifths, then put those numbers in order."
         ]
       },
       {

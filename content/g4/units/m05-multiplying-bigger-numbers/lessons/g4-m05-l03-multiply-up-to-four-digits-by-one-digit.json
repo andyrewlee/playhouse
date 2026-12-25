@@ -75,8 +75,8 @@
     "screens": [
       {
         "type": "show",
-        "say": "Multiply each place by 4. Then add the partial products.",
-        "show": [{"text": "4 × 1,326"}, {"text": "4,000 + 1,200 + 80 + 24"}, {"text": "= 5,304"}]
+        "say": "Multiply each place by 3. Then add the partial products.",
+        "show": [{"text": "3 × 1,432"}, {"text": "3,000 + 1,200 + 90 + 6"}, {"text": "= 4,296"}]
       },
       {
         "type": "choose",
@@ -102,7 +102,7 @@
         "answer": 3052,
         "hints": [
           "Split 436 into 400, 30 and 6. What is 7 times 400?",
-          "The parts are 2,800 and 210 and 42. Add them carefully."
+          "Multiply the tens and the ones by 7 too. Then add your three parts."
         ]
       },
       {
@@ -114,8 +114,8 @@
         "options": [4304, 5304, 5324],
         "answer": 5304,
         "hints": [
-          "Multiply each place: 4 times 1,000, 4 times 300, 4 times 20 and 4 times 6.",
-          "The parts are 4,000 and 1,200 and 80 and 24. What do they add up to?"
+          "Split 1,326 by place. What are the four parts you need to multiply by 4?",
+          "For 3 × 1,432, the parts were 3,000, 1,200, 90 and 6. Find the four parts here, then add."
         ]
       },
       {
@@ -128,7 +128,7 @@
         "answer": 12282,
         "hints": [
           "2,047 has 0 hundreds. What is 6 times 0 hundreds?",
-          "The other parts are 12,000 and 240 and 42. Add them."
+          "Now multiply the thousands, the tens and the ones by 6. Add the parts, and keep each one in its place."
         ],
         "praise": "You kept the 0 hundreds in its place."
       },
@@ -143,7 +143,7 @@
         "answer": 0,
         "hints": [
           "Split 3,108 by place: 3,000 + 100 + 0 tens + 8.",
-          "What is 5 times 0 tens? Does that part add anything?"
+          "4 × 203 is 800 + 12, or 812. Is a part missing there?"
         ]
       },
       {
@@ -155,8 +155,8 @@
         "options": [18000, 19000, 19400],
         "answer": 19000,
         "hints": [
-          "8 times 2,000 is 16,000 and 8 times 300 is 2,400. What are the other two parts?",
-          "8 times 70 is 560 and 8 times 5 is 40. Add all four parts."
+          "Split 2,375 by place. How many parts will you have?",
+          "Multiply each part by 8, then line up the parts by place and add."
         ],
         "praise": "Four parts, all lined up, and the tens and ones made a whole thousand."
       },

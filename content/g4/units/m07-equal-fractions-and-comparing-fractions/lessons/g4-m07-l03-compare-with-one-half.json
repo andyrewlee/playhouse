@@ -74,7 +74,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "A fraction is more than 1/2 when more than half of its parts are counted. 3/8 is less than half, and 4/6 is more than half, so 3/8 < 4/6.", "show": [{"text": "3/8"}, {"text": "<"}, {"text": "1/2"}, {"text": "<"}, {"text": "4/6"}]},
+      {"type": "show", "say": "A fraction is more than 1/2 when more than half of its parts are counted. 2/6 is less than half, and 3/5 is more than half, so 2/6 < 3/5.", "show": [{"text": "2/6"}, {"text": "<"}, {"text": "1/2"}, {"text": "<"}, {"text": "3/5"}]},
       {
         "type": "choose",
         "say": "Is 5/8 more or less than 1/2?",
@@ -82,7 +82,7 @@
         "answer": 0,
         "hints": [
           "What is half of 8 parts?",
-          "Half of 8 parts is 4 parts. Is 5 parts more or less than 4 parts?"
+          "3/4 is more than 1/2, because half of 4 parts is 2 parts and 3 is more. Try that with eighths."
         ]
       },
       {
@@ -99,7 +99,7 @@
         ],
         "hints": [
           "For each fraction, find half of the denominator. Is the numerator above or below that?",
-          "Half of 5 is two and a half, so 2 is below it. Half of 12 is 6. Keep going this way."
+          "For 7/12: half of 12 is 6, and 7 is more, so it is more than 1/2. Half of 5 is two and a half."
         ]
       },
       {
@@ -109,7 +109,7 @@
         "answer": 1,
         "hints": [
           "Is 3/8 more or less than 1/2? What about 4/6?",
-          "Half of 8 is 4, and half of 6 is 3. Compare each numerator with its half."
+          "If one fraction is below half and the other is above it, which is greater?"
         ]
       },
       {
@@ -119,7 +119,7 @@
         "answer": 2,
         "hints": [
           "Is 2/5 more or less than 1/2?",
-          "2/5 is less than half. Half of 12 is 6, so is 7/12 more or less than half?"
+          "Do the same with 7/12. What is half of 12?"
         ]
       },
       {
@@ -129,7 +129,7 @@
         "answer": 1,
         "hints": [
           "Is 5/10 more than, less than or exactly 1/2?",
-          "Half of 10 is 5, and half of 12 is 6. What does that tell you about both fractions?"
+          "Check the other one the same way. What do you notice?"
         ]
       },
       {
@@ -139,7 +139,7 @@
         "answer": 0,
         "hints": [
           "Does a bigger denominator make bigger pieces or smaller pieces?",
-          "Compare each fraction with 1/2. Half of 10 is 5, and half of 4 is 2."
+          "Compare each fraction with 1/2. What is half of 10? What is half of 4?"
         ]
       },
       {

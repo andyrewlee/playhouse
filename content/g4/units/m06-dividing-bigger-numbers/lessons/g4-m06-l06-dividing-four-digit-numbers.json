@@ -80,8 +80,8 @@
         "options": [{"text": "about 60"}, {"text": "about 6,000"}, {"text": "about 600"}],
         "answer": 2,
         "hints": [
-          "2,345 is close to 2,400. How many hundreds is 2,400?",
-          "24 hundreds shared into 4 groups is how many hundreds?"
+          "Which number of hundreds near 2,345 shares easily by 4?",
+          "1,736 ÷ 8 was close to 16 hundreds ÷ 8, so about 2 hundreds. Do the same here."
         ]
       },
       {
@@ -90,7 +90,7 @@
         "options": [{"text": "585 R5"}, {"text": "586 R1"}, {"text": "586 R3"}],
         "answer": 1,
         "hints": [
-          "Which choice has a remainder that is too big for a divisor of 4?",
+          "Look at the remainders. Can a remainder be bigger than the number you divide by?",
           "Check the others: multiply by 4 and add the remainder. Which one gives 2,345?"
         ]
       },
@@ -104,7 +104,7 @@
         "answer": 802,
         "hints": [
           "4,812 starts with 48 hundreds. What is 48 ÷ 6?",
-          "Can 1 ten be shared into 6 groups? What digit shows that each group got no tens?"
+          "1 ten can't be shared into 6 groups. How do you show that each group got no tens?"
         ]
       },
       {
@@ -117,7 +117,7 @@
         "answer": 1216,
         "hints": [
           "Share the 3 thousands into 3 groups first, then the 6 hundreds. How many of each does a group get?",
-          "Share the 4 tens: 1 each with 1 left. Trade the leftover ten for ones. How many ones do you share now?"
+          "Share the tens next. If one is left over, what do you trade it for?"
         ]
       },
       {

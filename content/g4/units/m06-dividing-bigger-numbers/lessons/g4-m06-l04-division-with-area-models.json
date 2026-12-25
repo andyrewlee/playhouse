@@ -98,8 +98,8 @@
         "options": [24, 42, 46],
         "answer": 42,
         "hints": [
-          "Count by sixties: how many tens of sixes fit in 252? Make that the first part of the rectangle.",
-          "6 × 40 = 240. How much area is left? What times 6 makes that?"
+          "How many tens of 6 fit in 252? Try 6 × 30, then 6 × 40.",
+          "How much area is left after that part? What times 6 makes it?"
         ]
       },
       {
@@ -122,7 +122,7 @@
         "answer": 87,
         "hints": [
           "Start with the part 5 × 80 = 400. How much of 435 is left?",
-          "What times 5 makes 35? Add that to 80."
+          "What times 5 makes the part that is left? Add that to the 80."
         ]
       },
       {

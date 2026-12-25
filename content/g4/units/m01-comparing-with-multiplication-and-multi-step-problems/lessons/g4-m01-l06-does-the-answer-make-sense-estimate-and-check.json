@@ -73,7 +73,7 @@
         "answer": 1,
         "hints": [
           "Is 298 closer to 200 or 300?",
-          "Is 403 closer to 400 or 500? Add your two rounded numbers."
+          "Round 403 the same way. Then add your two rounded numbers."
         ]
       },
       {
@@ -82,8 +82,8 @@
         "options": [{"numeral": 217}, {"numeral": 417}, {"numeral": 999}],
         "answer": 0,
         "hints": [
-          "Round to estimate: about 600 eggs, take away about 200, then about 200 more.",
-          "Which answer is close to your estimate?"
+          "Round each number to the nearest hundred. Were eggs added or taken away?",
+          "Do the story with your rounded numbers. Which choice is closest to what you get?"
         ]
       },
       {
@@ -92,8 +92,8 @@
         "options": [{"text": "No, it is 89"}, {"text": "No, it is 69"}, {"text": "Yes, 79 is right"}],
         "answer": 2,
         "hints": [
-          "What is 6 × 9?",
-          "Now add 25 to that. Does it match Ty's answer?"
+          "Which part do you do first, the times or the plus?",
+          "For 4 × 5 + 13: 4 × 5 is 20, and 20 + 13 is 33. Work out Ty's problem the same way."
         ]
       },
       {
@@ -106,7 +106,7 @@
         "answer": 83,
         "hints": [
           "Add the tens first: 30 + 40. Then add the ones.",
-          "6 + 7 makes 13. Add that to your tens."
+          "Now the ones. When they make 10 or more, that is one more ten for your tens."
         ]
       },
       {
@@ -115,8 +115,8 @@
         "options": [{"numeral": 44}, {"numeral": 54}, {"numeral": 100}],
         "answer": 0,
         "hints": [
-          "How many books fit on the shelf? Find 8 × 9.",
-          "Take away the 28 books that are checked out."
+          "How many books fit on the shelf? Which times fact tells you?",
+          "4 rows of 6 books is 24. If 10 are checked out, 14 are still there."
         ]
       },
       {
@@ -126,7 +126,7 @@
         "answer": 2,
         "hints": [
           "98 is close to which hundred?",
-          "Take that hundred away from 389."
+          "Use that hundred in place of 98. Is it easier to take away now?"
         ]
       },
       {

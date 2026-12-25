@@ -77,8 +77,8 @@
         "options": [{"text": "How many more visitors came this year?"}, {"text": "How many visitors came in both years?"}],
         "answer": 0,
         "hints": [
-          "Which question puts the two years together into one total?",
-          "The other question compares the two years. What operation finds how many more?"
+          "Which question puts the two years together? Which one looks at the difference between them?",
+          "'How many more?' asks how far apart two numbers are. How do you find that?"
         ]
       },
       {
@@ -91,7 +91,7 @@
         "answer": 399541,
         "hints": [
           "Add in columns from the ones: 2 and 9. What do you carry?",
-          "The tens make 5, 8 and a carried 1. That regroups too. Then the other places need no carry."
+          "Go left one place at a time, and add any carried 1. Is your sum near 400,000?"
         ]
       },
       {
@@ -104,7 +104,7 @@
         "answer": 26637,
         "hints": [
           "Compare means subtract the smaller number from the bigger one. Which places need to regroup?",
-          "Estimate: about 213,000 take away about 186,000. Is the answer near 27,000 or near 400,000?"
+          "Estimate: round both numbers to the nearest thousand. How far apart are they?"
         ]
       },
       {
@@ -114,7 +114,7 @@
         "answer": 2,
         "hints": [
           "People moving away make the number smaller. People moving in make it bigger. Which step comes first?",
-          "62,480 - 5,925 is 56,555. Now what do you do with the people who move in?"
+          "With 100 people, 20 leaving and 30 coming, you would do 100 - 20 + 30 = 110."
         ]
       },
       {
@@ -124,7 +124,7 @@
         "answer": 1,
         "hints": [
           "The goal is the whole. The pages read are one part. Do you add or subtract to find the missing part?",
-          "Try the shortcut: 999,999 take away 538,264, then add 1."
+          "You can use the shortcut: take it away from 999,999, then add 1."
         ]
       },
       {
@@ -134,7 +134,7 @@
         "answer": 0,
         "hints": [
           "Draw a bar for all the seats. The sold seats are one part. Where are the empty seats?",
-          "The empty seats are the missing part. Do you start with all the seats or the sold seats?"
+          "With 10 seats and 7 sold, you would write 10 - 7 = s. Do the same with these numbers."
         ]
       },
       {
@@ -147,7 +147,7 @@
         "answer": 16274,
         "hints": [
           "The top number has zeros in the ones, tens and hundreds. Which place can lend first?",
-          "Rename the top number as 64 thousands, 9 hundreds, 9 tens and 10 ones. Then subtract each place."
+          "43,000 becomes 42 thousands, 9 hundreds, 9 tens and 10 ones. Write 65,000 that way first."
         ]
       },
       {

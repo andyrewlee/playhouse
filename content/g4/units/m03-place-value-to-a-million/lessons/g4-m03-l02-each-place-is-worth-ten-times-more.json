@@ -87,7 +87,7 @@
         "answer": 6000,
         "hints": [
           "600 is 6 hundreds. Ten groups of 6 hundreds is how many hundreds?",
-          "Each digit moves one place to the left. The 6 moves from the hundreds place to which place?"
+          "40 × 10 is 400. The 4 moved from the tens to the hundreds. Where does the 6 move?"
         ],
         "praise": "You moved each digit one place to the left."
       },
@@ -101,7 +101,7 @@
         "answer": 700,
         "hints": [
           "7,000 is 7 thousands. Each thousand is made of ten of which smaller unit?",
-          "Dividing by 10 moves the 7 one place to the right, from the thousands place to the next place. What is that place?"
+          "300 ÷ 10 is 30. The 3 moved one place to the right. Where does the 7 move?"
         ]
       },
       {
@@ -111,7 +111,7 @@
         "answer": 1,
         "hints": [
           "Name the place of each digit, starting with the ones on the right.",
-          "The 4 is in the middle of the three digits before the comma. What is that place called?"
+          "The 8 is in the thousands place, so it is worth 8,000. Now go one place to the left."
         ]
       },
       {
@@ -121,7 +121,7 @@
         "answer": 2,
         "hints": [
           "What place is the first 5 in? What place is the second 5 in?",
-          "The first 5 is worth 50,000 and the second 5 is worth 5,000. How many 5,000s make 50,000?"
+          "In 660, the first 6 is worth 600 and the second 6 is worth 60. How many 60s make 600?"
         ],
         "praise": "One place to the left means ten times as much."
       },
@@ -135,7 +135,7 @@
         "answer": 10,
         "hints": [
           "70 is 7 tens and 700 is 7 hundreds. Is the hundreds place worth more or less than the tens place?",
-          "Think of 7 tens and 7 hundreds. How many tens are in each hundred?"
+          "How many 7s are in 70? 700 and 70 are one place apart in the same way."
         ]
       },
       {
@@ -155,7 +155,7 @@
         "answer": 0,
         "hints": [
           "Count by hundred thousands: 100,000, 200,000, 300,000. Keep going. When do you reach 1,000,000?",
-          "The millions place is the next place to the left of the hundred thousands. How many of one place make one of the next place?"
+          "How many ten thousands make one hundred thousand? Moving one place to the left always works the same way."
         ]
       },
       {

@@ -71,7 +71,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "To round 4,670 to the nearest thousand, find the two thousands it sits between. Halfway between 4,000 and 5,000 is 4,500.", "show": [{"text": "4,000"}, {"text": "4,500"}, {"text": "5,000"}]},
+      {"type": "show", "say": "To round 7,380 to the nearest thousand, find the two thousands it sits between. Halfway between 7,000 and 8,000 is 7,500.", "show": [{"text": "7,000"}, {"text": "7,500"}, {"text": "8,000"}]},
       {
         "type": "number-line",
         "say": "Which number is halfway between 4,000 and 5,000?",
@@ -82,7 +82,7 @@
         "options": [4400, 4500, 4600],
         "hints": [
           "Count the jumps of 100 from 4,000 to 5,000. How many jumps are there?",
-          "Halfway is the same number of jumps from each end. Take 5 jumps of 100 from 4,000."
+          "Halfway means the same number of jumps from each end. Halfway from 7,000 to 8,000 is 7,500."
         ]
       },
       {
@@ -92,7 +92,7 @@
         "answer": 1,
         "hints": [
           "4,670 is between 4,000 and the next thousand. Is it past the halfway point?",
-          "The halfway point is 4,500. Which thousand is 4,670 closer to?"
+          "You just found the halfway point. Which side of it is 4,670 on?"
         ],
         "praise": "4,670 is past 4,500, so it rounds up."
       },
@@ -103,7 +103,7 @@
         "answer": 2,
         "hints": [
           "Which two thousands is 23,481 between?",
-          "Halfway between them is 23,500. Is 23,481 before it or past it?"
+          "What is halfway between those two thousands? Is 23,481 before it or past it?"
         ]
       },
       {
@@ -113,7 +113,7 @@
         "answer": 0,
         "hints": [
           "Ten thousands go 10,000, 20,000, 30,000 and on. Which two is 67,512 between?",
-          "Halfway between 60,000 and 70,000 is 65,000. Is 67,512 before it or past it?"
+          "Halfway between 20,000 and 30,000 is 25,000. What is halfway between your two ten thousands?"
         ]
       },
       {
@@ -130,7 +130,7 @@
         ],
         "hints": [
           "For each number, find the two ten thousands it sits between.",
-          "The halfway point between 30,000 and 40,000 is 35,000. Numbers from 35,000 up to 44,999 round to 40,000."
+          "The halfway point is 35,000. Is each number before it, on it or past it?"
         ]
       },
       {
@@ -140,7 +140,7 @@
         "answer": 1,
         "hints": [
           "9,602 is between 9,000 and the next thousand. What comes after 9 thousands?",
-          "Halfway is 9,500. Is 9,602 before it or past it?"
+          "What is halfway between those two thousands? Is 9,602 before it or past it?"
         ]
       },
       {
@@ -150,7 +150,7 @@
         "answer": 0,
         "hints": [
           "Which two ten thousands is 145,300 between?",
-          "Halfway between 140,000 and 150,000 is 145,000. Is 145,300 before it or past it?"
+          "What is halfway between those two ten thousands? Is 145,300 before it or past it?"
         ],
         "praise": "You checked the app and caught its mistake."
       },

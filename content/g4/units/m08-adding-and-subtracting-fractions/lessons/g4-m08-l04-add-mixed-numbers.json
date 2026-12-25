@@ -77,7 +77,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "To add mixed numbers, add the wholes and add the fractions. 2 3/4 + 1 2/4 is 3 and 5/4. 5/4 is one more whole and 1/4, so the sum is 4 1/4.", "show": [{"text": "2 3/4 + 1 2/4 = 3 5/4 = 4 1/4"}]},
+      {"type": "show", "say": "To add mixed numbers, add the wholes and add the fractions. 1 4/5 + 2 3/5 is 3 and 7/5. 7/5 is one more whole and 2/5, so the sum is 4 2/5.", "show": [{"text": "1 4/5 + 2 3/5 = 3 7/5 = 4 2/5"}]},
       {
         "type": "choose",
         "say": "What is 1 2/5 + 2 1/5?",
@@ -85,7 +85,7 @@
         "answer": 1,
         "hints": [
           "Add the wholes first. Then add the fifths.",
-          "1 + 2 wholes, and 2 fifths + 1 fifth. The pieces stay fifths."
+          "When you add fifths to fifths, do the pieces change size?"
         ]
       },
       {
@@ -95,7 +95,7 @@
         "answer": 0,
         "hints": [
           "How many fourths make one whole?",
-          "5/4 is one whole and 1/4 more. Add that whole to the 3."
+          "2 4/3 is 2 wholes and one more whole and 1/3, so 3 1/3. Do the same with fourths."
         ]
       },
       {
@@ -105,7 +105,7 @@
         "answer": 2,
         "hints": [
           "Add the wholes and the fourths. What do 3/4 and 2/4 make?",
-          "5/4 is more than a whole. Move one whole over to the wholes."
+          "Do the fourths make more than one whole? Then move a whole over, as you did in the last question."
         ]
       },
       {
@@ -115,7 +115,7 @@
         "answer": 1,
         "hints": [
           "Add the eighths first. How many eighths do you get?",
-          "8 eighths fill a whole strip. What does that do to the 1?"
+          "Do the eighths fill a whole strip? What does that do to the 1?"
         ]
       },
       {
@@ -125,7 +125,7 @@
         "answer": 1,
         "hints": [
           "Add the wholes: 3 + 2. Then add the tenths.",
-          "13 tenths is one whole and 3 tenths. Add the whole to the wholes."
+          "How many tenths do you get? If it is 10 or more, trade 10 of them for a whole."
         ]
       },
       {
@@ -145,7 +145,7 @@
         "answer": 2,
         "hints": [
           "Each sum has 4 wholes. Look at the fractions. Which ones add up to more than 1?",
-          "3/8 + 4/8 is 7/8 and 1/6 + 4/6 is 5/6. What is 5/6 + 2/6?"
+          "Add the two fractions on each card. When does the top number reach the bottom number?"
         ]
       },
       {

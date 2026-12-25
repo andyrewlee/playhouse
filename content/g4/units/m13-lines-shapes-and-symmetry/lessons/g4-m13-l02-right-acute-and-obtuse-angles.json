@@ -82,7 +82,7 @@
         "answer": 2,
         "hints": [
           "Acute means smaller than a square corner. Which one would fit inside the card's corner?",
-          "Find the right angle first, the one with the small square. Which angle opens less than that?"
+          "Find the square corner first. Then look for a ray that has not opened that far."
         ]
       },
       {
@@ -111,7 +111,7 @@
         "answer": [0, 2],
         "hints": [
           "Does turning an angle change how wide it opens?",
-          "A small square marks a right angle. Look for it at the vertex of each one."
+          "Test each one with the corner of an index card, or look for the small mark that shows a square corner."
         ]
       },
       {

@@ -77,7 +77,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "You can break a fraction into smaller parts with the same denominator. 3/8 is 1/8 + 1/8 + 1/8. It is also 1/8 + 2/8.", "show": [{"text": "3/8 = 1/8 + 1/8 + 1/8"}, {"text": "3/8 = 1/8 + 2/8"}]},
+      {"type": "show", "say": "You can break a fraction into smaller parts with the same denominator. 3/4 is 1/4 + 1/4 + 1/4. It is also 1/4 + 2/4.", "show": [{"text": "3/4 = 1/4 + 1/4 + 1/4"}, {"text": "3/4 = 1/4 + 2/4"}]},
       {
         "type": "choose",
         "say": "Which sum equals 4/5?",
@@ -85,7 +85,7 @@
         "answer": 1,
         "hints": [
           "Add the numerators of each sum. Which one makes 4 fifths?",
-          "All the parts must be fifths. Which sum has only fifths and makes 4 of them?"
+          "3/4 was 1/4 + 2/4, because 1 and 2 make 3 and the pieces are all fourths. Test each card like that."
         ]
       },
       {
@@ -94,8 +94,8 @@
         "options": [{"text": "3/8"}, {"text": "2/0"}, {"text": "2/8"}],
         "answer": 2,
         "hints": [
-          "3 eighths take away 1 eighth leaves how many eighths?",
-          "The missing part is in eighths too. How many pieces does it need?"
+          "How many eighths do you have? How many do you need?",
+          "5/6 = 2/6 + 3/6, because 2 pieces and 3 pieces make 5. Try that with these eighths."
         ]
       },
       {
@@ -120,7 +120,7 @@
         "answer": 2,
         "hints": [
           "Check the denominators first. Are all the parts sixths?",
-          "2/3 + 3/3 is more than a whole. Can that be 5/6?"
+          "Is each sum more than a whole, or less? Is 5/6 more than a whole?"
         ]
       },
       {
@@ -131,7 +131,7 @@
         "answer": 0,
         "hints": [
           "How many tenths make the whole strip?",
-          "10 tenths take away 6 tenths leaves how many tenths?"
+          "How many tenths are not colored?"
         ]
       },
       {
@@ -140,8 +140,8 @@
         "options": [{"text": "4/6 = 2/6 + 2/6"}, {"text": "4/6 = 1/6 + 1/6 + 1/6 + 1/6"}, {"text": "4/6 = 1/6 + 3/6"}],
         "answer": 1,
         "hints": [
-          "A unit fraction has 1 on top. Which equation uses only parts with 1 on top?",
-          "Unit fractions of 4/6 are single sixths. How many do you need?"
+          "A unit fraction has 1 on top. Check the top number of every part.",
+          "3/5 in unit fractions is 1/5 + 1/5 + 1/5. Break up 4/6 the same way."
         ]
       },
       {
@@ -157,7 +157,7 @@
         ],
         "hints": [
           "Add the numerators of each sum. Do they make 5?",
-          "All of these are eighths, so only the number of pieces matters. Find the ones with 5 pieces."
+          "These are all eighths, so only the number of pieces matters. How many pieces does each sum have?"
         ]
       },
       {

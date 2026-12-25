@@ -69,7 +69,7 @@
       {
         "type": "show",
         "say": "Before you subtract a place, ask: is the top digit big enough? If not, regroup 1 from the next place to the left.",
-        "show": {"text": "6,384 - 2,519 = 3,865"}
+        "show": {"text": "8,562 - 3,725 = 4,837"}
       },
       {
         "type": "equation",
@@ -80,8 +80,8 @@
         "options": [3865, 4275, 3875],
         "answer": 3865,
         "hints": [
-          "You can't take 9 ones from 4 ones. Regroup 1 ten. How many ones do you have now?",
-          "14 ones take away 9 ones. Then the tens: 7 tens take away 1 ten. Keep going left."
+          "Can you take 9 ones from 4 ones? What do you do when you can't?",
+          "After you regroup a ten, how many ones and tens do you have? Take away, then keep going left."
         ]
       },
       {
@@ -90,8 +90,8 @@
         "options": [{"text": "Only the ones"}, {"text": "The ones, tens and hundreds"}, {"text": "Only the ones and tens"}],
         "answer": 1,
         "hints": [
-          "Ones: 3 take away 8. Is the top digit big enough?",
-          "After you regroup for the ones, the tens have 4. Is 4 enough to take away 7? Then check the hundreds the same way."
+          "Start with the ones: 3 take away 8. Is the top digit big enough?",
+          "Each time you regroup, the next top digit goes down by 1. Check it again after that."
         ]
       },
       {
@@ -103,8 +103,8 @@
         "options": [2575, 3425, 2685],
         "answer": 2575,
         "hints": [
-          "Ones: regroup 1 ten, so you have 13 ones. What is 13 take away 8?",
-          "Tens: after regrouping you have 4 tens. Regroup 1 hundred to make 14 tens. What is 14 take away 7?"
+          "You can't take 8 ones from 3 ones. What do you regroup, and how many ones do you have then?",
+          "Now the tens. One of the 5 is gone. Is what's left enough to take away 7?"
         ]
       },
       {
@@ -116,8 +116,8 @@
         "options": [34163, 34243, 44263],
         "answer": 34163,
         "hints": [
-          "Ones and tens: 6 take away 3 is fine. Is 1 ten enough to take away 5 tens?",
-          "In the thousands, you have 2 thousands and need to take away 8. What do you regroup?"
+          "Check each place from the right. Where is the top digit too small?",
+          "32 - 15 works the same way: regroup 1 ten, so 2 becomes 12 and 3 becomes 2."
         ]
       },
       {
@@ -129,8 +129,8 @@
         "options": [367316, 432724, 368316],
         "answer": 367316,
         "hints": [
-          "The ones need to regroup. So do the hundreds. What about the thousands and the ten thousands?",
-          "Estimate: about 640,000 take away about 280,000 is about 360,000. Which choices are close to that?"
+          "Go from the right, one place at a time. Which places need to regroup?",
+          "Estimate too: round both numbers to the nearest ten thousand. Which choices are close to that?"
         ]
       },
       {
@@ -140,7 +140,7 @@
         "answer": 0,
         "hints": [
           "Look at the ones. The top digit is 5 and the bottom digit is 8. What did Ana write?",
-          "8 take away 5 is 3, but the problem is 5 take away 8. What should Ana have done first?"
+          "Now look at the tens: 1 on top and 6 below. What did Ana write there?"
         ]
       },
       {

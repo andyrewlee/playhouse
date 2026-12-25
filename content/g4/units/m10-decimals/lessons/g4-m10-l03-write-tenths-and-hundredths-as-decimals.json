@@ -85,7 +85,7 @@
         "answer": 2,
         "hints": [
           "Tenths go in the first place after the decimal point. How many tenths are there?",
-          "There are no hundredths, so you need only one digit after the point."
+          "4/10 is 0.4. Do the same with 7/10."
         ]
       },
       {
@@ -95,7 +95,7 @@
         "answer": 1,
         "hints": [
           "Is 7/100 more or less than 1 tenth? So how many tenths does it have?",
-          "Put a zero in the tenths place. Where does the 7 go?"
+          "3/100 is 0.03. The zero shows there are no tenths. Do the same with 7/100."
         ]
       },
       {
@@ -105,7 +105,7 @@
         "answer": 0,
         "hints": [
           "Which place is the 8 in, the first or the second place after the point?",
-          "The second place after the point is the hundredths place. How many are there?"
+          "0.62 was 6 tenths and 2 hundredths. What does 0.08 have in each place?"
         ]
       },
       {
@@ -120,8 +120,8 @@
           {"text": "0.03", "bin": 1}
         ],
         "hints": [
-          "0.3 is 3 tenths. Which ones are 3 tenths, or 30 hundredths?",
-          "Look at the tenths place in each decimal. Is it a 3?"
+          "0.3 is 3 tenths. How many hundredths is that?",
+          "0.5, 5/10, 50/100 and 0.50 all name the same amount, and 0.05 does not. Test each card like that."
         ]
       },
       {
@@ -131,7 +131,7 @@
         "answer": 1,
         "hints": [
           "What fraction of a meter is 15 centimeters?",
-          "Write 15/100 as a decimal. How many places come after the point for hundredths?"
+          "23 centimeters is 23/100 of a meter, or 0.23 meter. Do the same with 15."
         ]
       },
       {
@@ -142,7 +142,7 @@
         "answer": 0,
         "hints": [
           "Dimes are tenths of a dollar and pennies are hundredths. How many of each?",
-          "Put the tenths in the first place after the point and the hundredths in the second."
+          "2 dimes and 3 pennies is 0.23. Do the same with these coins."
         ]
       },
       {

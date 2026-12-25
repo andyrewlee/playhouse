@@ -79,7 +79,7 @@
         "answer": 0,
         "hints": [
           "The hundreds and tens are zero, so they can't lend yet. Which place do you break first?",
-          "Break 1 thousand into 10 hundreds. Then break 1 of those hundreds into 10 tens, and 1 of those tens into 10 ones. What is left in each place?"
+          "300 is 2 hundreds, 9 tens and 10 ones. Break up 5,000 the same way."
         ]
       },
       {
@@ -91,8 +91,8 @@
         "options": [2735, 3265, 2845],
         "answer": 2735,
         "hints": [
-          "Rename the top number as 3 thousands, 9 hundreds, 9 tens and 10 ones. What is 10 ones take away 5 ones?",
-          "Now the tens: 9 take away 6. The hundreds: 9 take away 2. The thousands: 3 take away 1."
+          "Which place can you break first? What does 4,000 become?",
+          "2,000 becomes 1 thousand, 9 hundreds, 9 tens and 10 ones. Write 4,000 that way, then subtract each place."
         ]
       },
       {
@@ -105,7 +105,7 @@
         "answer": 4547,
         "hints": [
           "You need more ones. The tens and hundreds are zero. Which place can lend?",
-          "Rename the top number as 6 thousands, 9 hundreds, 9 tens and 13 ones. Now subtract each place."
+          "5,002 becomes 4 thousands, 9 hundreds, 9 tens and 12 ones. Write 7,003 that way, then subtract each place."
         ]
       },
       {
@@ -117,8 +117,8 @@
         "options": [15428, 24572, 16428],
         "answer": 15428,
         "hints": [
-          "Rename the top number: 2 ten thousands, then 9 thousands, 9 hundreds, 9 tens and 10 ones.",
-          "Ones: 10 take away 2. Tens: 9 take away 7. Keep going left. In the ten thousands, how many are left after lending?"
+          "Only one place isn't zero. What does 30,000 become after you regroup all the way across?",
+          "20,000 becomes 1 ten thousand, 9 thousands, 9 hundreds, 9 tens and 10 ones."
         ]
       },
       {
@@ -130,8 +130,8 @@
         "options": [461738, 538262, 462738],
         "answer": 461738,
         "hints": [
-          "Ones: 5 take away 7. The tens are zero, so regroup from the hundreds. What are the hundreds, tens and ones now?",
-          "Later, the hundreds need to regroup too. The thousands and ten thousands are zero, so regroup from the hundred thousands. How many hundred thousands are left?"
+          "Start with the ones: 5 take away 7. The tens are zero, so where can you regroup from?",
+          "When you get to the hundreds, you will be short again. Go left to the first place that isn't zero."
         ]
       },
       {
@@ -140,8 +140,8 @@
         "options": [{"text": "6,143"}, {"text": "6,142"}, {"text": "7,142"}],
         "answer": 1,
         "hints": [
-          "Every top digit is 9, so no place needs to regroup. What is 9 take away 7 in the ones?",
-          "Subtract each place: 9 take away 7, 9 take away 5, 9 take away 8, 9 take away 3."
+          "Every top digit is 9. Does any place need to regroup?",
+          "999 - 246 is 753. Each digit is just 9 take away the digit below. Do the same here."
         ],
         "praise": "No regrouping needed. Now add 1 and you have 10,000 - 3,857."
       },
@@ -151,8 +151,8 @@
         "options": [{"text": "743,782"}, {"text": "653,882"}, {"text": "643,782"}],
         "answer": 2,
         "hints": [
-          "Rename 1,000,000 as 9 hundred thousands, 9 ten thousands, 9 thousands, 9 hundreds, 9 tens and 10 ones.",
-          "Or use the shortcut: find 999,999 - 356,218 with no regrouping, then add 1."
+          "What does 1,000,000 become when you regroup across all the zeros?",
+          "Or use the shortcut: 10,000 - 3,857 was 1 more than 9,999 - 3,857. What would you subtract from here?"
         ]
       },
       {

@@ -82,7 +82,7 @@
         "answer": 0,
         "hints": [
           "1 hundred won't share into 3 groups, so think of 15 tens. How many tens does each group get?",
-          "Now share the 8 ones into 3 groups. How many does each get, and how many are left?"
+          "Now the ones. If you can't share them all, the ones left over are the remainder."
         ]
       },
       {
@@ -98,7 +98,7 @@
         ],
         "hints": [
           "A number shares into 5 groups with nothing left when it ends in 0 or 5. Which ones end that way?",
-          "Is 96 a multiple of 4? Then what about 97?"
+          "A number ending in 0 or 5 shares by 5. For the 4s, start from 4 × 24 = 96. For the 7s, think of 21 tens."
         ]
       },
       {
@@ -108,7 +108,7 @@
         "answer": 2,
         "hints": [
           "5 groups of 69 is the part that was shared. Where do the 2 left over go?",
-          "To get back to 347, do you put the leftovers back or take them away?"
+          "For 75 ÷ 4 = 18 R3, the check was 4 × 18 + 3. Which card does the same with 347?"
         ]
       },
       {
@@ -118,7 +118,7 @@
         "answer": 1,
         "hints": [
           "Compare the remainder with the divisor. Which is bigger?",
-          "If 9 are left over, can each of the 6 groups get one more?"
+          "If 5 kids share stickers and 7 are left over, can each kid get another one?"
         ]
       },
       {

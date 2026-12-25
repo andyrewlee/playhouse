@@ -91,7 +91,7 @@
         "answer": 1,
         "hints": [
           "65 is 6 tens and 5 ones. How much are 6 tens worth?",
-          "Both parts of 65 get multiplied by 8. Which one does that?"
+          "7 × 34 is 7 × 30 + 7 × 4. Both parts get the 7. Split 65 the same way."
         ]
       },
       {
@@ -103,8 +103,8 @@
         "options": [485, 520, 4840],
         "answer": 520,
         "hints": [
-          "8 times 60 is 480. What is 8 times 5?",
-          "Now add the two parts, 480 and 40. Do you cross a hundred?"
+          "Split 65 into tens and ones. What are the two parts you need to multiply by 8?",
+          "For 7 × 34: 7 × 30 is 210 and 7 × 4 is 28. Together they make 238."
         ]
       },
       {
@@ -117,7 +117,7 @@
         "answer": 174,
         "hints": [
           "Split 58 into 50 and 8. What is 3 times 50?",
-          "3 times 8 is 24. Add 150 and 24."
+          "Then find 3 times 8. Put your two parts together."
         ],
         "praise": "Two parts, then one sum. That's the area model in your head."
       },
@@ -127,8 +127,8 @@
         "options": [{"text": "613"}, {"text": "5,663"}, {"text": "623"}],
         "answer": 2,
         "hints": [
-          "Add the parts: 560 and 60 first.",
-          "Now add the last 3."
+          "What do you do with the two parts of an area model to get the product?",
+          "Parts of 350 and 42 would make 392. Add the tens first, then the ones."
         ]
       },
       {
@@ -140,8 +140,8 @@
         "options": [274, 324, 2754],
         "answer": 324,
         "hints": [
-          "9 times 30 is 270. What is 9 times 6?",
-          "Add 270 and 54. Do you cross a hundred?"
+          "Split 36 into tens and ones. What are the two parts you need to multiply by 9?",
+          "For 9 × 24: 9 × 20 is 180 and 9 × 4 is 36. Together they make 216."
         ]
       },
       {

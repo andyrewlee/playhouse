@@ -76,7 +76,7 @@
         "answer": 2,
         "hints": [
           "Fold each shape down the middle, then across the middle. For which shapes do both folds match?",
-          "Two shapes match both ways. One of them also folds corner to corner, so it has more than 2. Which one is left?"
+          "Now try folding corner to corner too. Count every fold that works for each shape."
         ]
       },
       {
@@ -87,7 +87,7 @@
         "answer": 1,
         "hints": [
           "A square folds down the middle and across the middle, like a rectangle. Does it also fold corner to corner?",
-          "Count the folds through the middles of the sides, then add the folds from corner to corner."
+          "Count each fold that works once: down, across, and from each corner to the corner across from it."
         ]
       },
       {
@@ -124,7 +124,7 @@
         "answer": 1,
         "hints": [
           "Make a fold that goes through one corner and the middle of the side across from it. Do the halves match?",
-          "Can you make that same fold from each corner?"
+          "How many corners does the triangle have? Try the fold from each one."
         ]
       },
       {
@@ -145,7 +145,7 @@
         "answer": 0,
         "hints": [
           "Fold it down the middle in your mind. Do the slanted sides land on each other?",
-          "A fold across the middle and a corner-to-corner fold both leave pieces sticking out. What does that tell you?"
+          "Now try across the middle and from corner to corner. Do the halves ever match?"
         ]
       },
       {

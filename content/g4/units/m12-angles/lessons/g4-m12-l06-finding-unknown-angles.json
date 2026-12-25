@@ -88,7 +88,7 @@
         "answer": 65,
         "hints": [
           "The whole angle is a right angle. Do you add or subtract the part you know?",
-          "Count up from 25 to 30, then from 30 to 90. Add the two jumps."
+          "If a part were 30°, the other part would be 60°, because 30 + 60 = 90. Do the same with 25°."
         ]
       },
       {
@@ -102,8 +102,8 @@
         "options": [122, 132, 142],
         "answer": 132,
         "hints": [
-          "48 plus what makes 180? Count up from 48 to 50 first.",
-          "From 48 to 50 is 2. From 50 to 180 is 130. Add the jumps."
+          "The two parts make 180 together. How far is it from 48 to 180?",
+          "If a part were 70°, the other part would be 110°, because 70 + 110 = 180."
         ]
       },
       {
@@ -117,7 +117,7 @@
         "answer": 110,
         "hints": [
           "The whole is a full turn. Subtract the part you know from it.",
-          "From 250 to 300 is 50. From 300 to 360 is 60. Add the jumps."
+          "Count up from 250 to 300, then to 360. Put the two jumps together."
         ]
       },
       {
@@ -128,7 +128,7 @@
         "answer": 0,
         "hints": [
           "The 70° is the whole and the 25° is a part. Is the turn you want the whole or the other part?",
-          "What is 70 - 25? Subtract the tens, then the ones."
+          "Count up from 25° to 70°. Go to 30 first."
         ]
       },
       {
@@ -143,7 +143,7 @@
         "answer": 270,
         "hints": [
           "Is 360° the whole turn or a part of it?",
-          "How many 90° quarter turns make 360°? The skater already did the first quarter turn."
+          "How far is it from 90 to 360? You can count it in quarter turns of 90."
         ]
       },
       {
@@ -154,7 +154,7 @@
         "answer": 0,
         "hints": [
           "How many degrees is a right angle?",
-          "The two parts add up to the whole. Which equation has the parts on one side and the right angle on the other?"
+          "If angle b and a 20° angle made a straight angle, you would write b + 20 = 180."
         ]
       },
       {

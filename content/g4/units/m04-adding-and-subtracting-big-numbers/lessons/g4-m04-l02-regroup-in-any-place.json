@@ -93,7 +93,7 @@
         "answer": 0,
         "hints": [
           "Go place by place from the ones. Does each place make 10 or more? Count any carried 1 too.",
-          "Check the thousands: 7, 6 and a carried 1. Then check the ten thousands and the hundred thousands."
+          "9 and 0 make only 9, but with a carried 1 they make 10. Did you add the carried 1 each time?"
         ]
       },
       {
@@ -105,8 +105,8 @@
         "options": [700014, 699914, 600014],
         "answer": 700014,
         "hints": [
-          "The tens make 7, 3 and a carried 1. That is 11 tens. What do you write in the tens?",
-          "The hundreds, thousands and ten thousands each make 10 with a carry. What digit is written in each of them?"
+          "Start with the ones: 6 and 8. What do you carry, and what happens in the tens?",
+          "Keep adding the carried 1. 9 and 0 and a carried 1 make 10, so you write 0 and carry again."
         ]
       },
       {
@@ -116,7 +116,7 @@
         "answer": 2,
         "hints": [
           "Line up all three numbers on the right. Add the ones column: 6, 7 and 0.",
-          "The thousands make 8, 5, 9 and a carried 1. How many ten thousands do you carry?"
+          "Now the tens, the hundreds and the thousands. With three numbers, a place can carry 1 or 2."
         ]
       },
       {
@@ -128,8 +128,8 @@
         "options": [1000000, 999990, 900000],
         "answer": 1000000,
         "hints": [
-          "Each place makes exactly 10 once you add the carry. What digit is written in each place?",
-          "The hundred thousands make 10 hundred thousands. What is that number called?"
+          "Start with the ones: 7 and 3. What do you write, and what do you carry? What happens next?",
+          "999 + 1 works like that too. Every place turns to 0, and a new place starts on the left."
         ]
       },
       {
@@ -139,7 +139,7 @@
         "answer": 1,
         "hints": [
           "Is 96,368 a sensible answer? 52,718 plus about 4,000 should be close to what?",
-          "Look at the 4 of 4,365. What place is it in, and what place did Nia add it to?"
+          "Try lining up 512 + 34 on the left, then on the right. Which way puts ones under ones?"
         ]
       },
       {

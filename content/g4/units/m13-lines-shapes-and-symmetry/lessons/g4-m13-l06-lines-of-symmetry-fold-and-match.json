@@ -76,7 +76,7 @@
         "answer": 2,
         "hints": [
           "Which of these words means the two sides match?",
-          "A ray has one endpoint and parallel lines never meet. Which word is about matching halves?"
+          "What did we call the fold down the middle of the heart?"
         ]
       },
       {
@@ -86,7 +86,7 @@
         "answer": [0, 2],
         "hints": [
           "Picture a line straight down the middle of each letter. Do the two sides match?",
-          "Picture folding F down the middle. Is there a matching arm on the left?"
+          "Picture folding each letter down the middle. Does every bar land on a matching bar?"
         ]
       },
       {
@@ -134,8 +134,8 @@
         "options": [{"text": "straight across the middle"}, {"text": "straight down the middle"}, {"text": "from corner to corner"}],
         "answer": 1,
         "hints": [
-          "If you fold T top onto bottom, does the bar land on the stem?",
-          "Fold it left onto right instead. Do the two arms match?"
+          "Try each fold in your mind. When does one half land exactly on the other?",
+          "Cut out a T and fold it left onto right, then top onto bottom. Which fold matches?"
         ]
       },
       {

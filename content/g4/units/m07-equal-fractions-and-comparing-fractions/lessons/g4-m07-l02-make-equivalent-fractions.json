@@ -76,7 +76,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "To make an equivalent fraction, multiply the numerator and the denominator by the same number. 3/4 = (3 × 2)/(4 × 2) = 6/8.", "show": [{"model": {"kind": "fraction", "parts": 4, "shaded": 3}}, {"model": {"kind": "fraction", "parts": 8, "shaded": 6}}, {"text": "3/4 = 6/8"}]},
+      {"type": "show", "say": "To make an equivalent fraction, multiply the numerator and the denominator by the same number. 2/5 = (2 × 2)/(5 × 2) = 4/10.", "show": [{"model": {"kind": "fraction", "parts": 5, "shaded": 2}}, {"model": {"kind": "fraction", "parts": 10, "shaded": 4}}, {"text": "2/5 = 4/10"}]},
       {
         "type": "choose",
         "say": "Fill in the missing number: 3/4 = ?/12",
@@ -84,7 +84,7 @@
         "answer": 1,
         "hints": [
           "What do you multiply 4 by to get 12?",
-          "The bottom was multiplied by 3. Multiply the top by 3 too."
+          "What you do to the bottom, you do to the top. For 2/5 = ?/10, both were multiplied by 2."
         ]
       },
       {
@@ -107,7 +107,7 @@
         "answer": 0,
         "hints": [
           "How many hundredths fit in one tenth?",
-          "Each tenth splits into 10 hundredths. Multiply the top and the bottom by 10."
+          "3/10 is 3 columns of a hundredths grid, so 30/100. What is 7/10?"
         ]
       },
       {
@@ -118,7 +118,7 @@
         "answer": 2,
         "hints": [
           "Can you divide both 6 and 8 by the same number?",
-          "Put the eighths together in pairs. How many pairs in all, and how many are shaded?"
+          "4/10 grouped in pairs is 2 pairs out of 5, so 2/5. Group these eighths the same way."
         ]
       },
       {
@@ -134,7 +134,7 @@
         ],
         "hints": [
           "For each one, ask: is there one number that multiplies 2 to the top and 3 to the bottom?",
-          "2/3 times 2 is 4/6 and 2/3 times 4 is 8/12. Do any others work?"
+          "6/9 is equivalent to 2/3, because 2 × 3 is 6 and 3 × 3 is 9. Test each card like that."
         ]
       },
       {
@@ -147,7 +147,7 @@
         "options": [6, 9, 10],
         "hints": [
           "Count by 2s from 2. What comes after 4?",
-          "Counting by 2s, every number is even. Which option is odd?"
+          "Say the number just before each gap. Then add 2."
         ]
       },
       {
@@ -157,7 +157,7 @@
         "answer": 1,
         "hints": [
           "What was 5 multiplied by to make 10?",
-          "The top was multiplied by 2. Multiply 6 by 2 too."
+          "What you do to the top, you do to the bottom. For 3/4 = 9/?, both would be multiplied by 3."
         ]
       },
       {

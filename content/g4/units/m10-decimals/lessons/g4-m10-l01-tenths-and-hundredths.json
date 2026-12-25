@@ -87,7 +87,7 @@
         "answer": 1,
         "hints": [
           "How many small squares are in one column?",
-          "There are 3 shaded columns with 10 small squares in each. Count the shaded squares by 10s."
+          "2 shaded columns would be 20 small squares, or 20/100. How many are there here?"
         ]
       },
       {
@@ -110,7 +110,7 @@
         "answer": 2,
         "hints": [
           "Group the 60 hundredths into groups of 10 hundredths. How many groups are there?",
-          "Each group of 10 hundredths is 1 tenth. Is the answer counting tenths or hundredths?"
+          "40/100 is 4 groups of 10 hundredths, so 4/10. Do the same with 60/100."
         ]
       },
       {
@@ -120,7 +120,7 @@
         "answer": 0,
         "hints": [
           "On a hundredths grid, 5/100 is 5 small squares. How much of the grid is 5/10?",
-          "5 tenths is 5 columns. How many small squares are in 5 columns?"
+          "Is 5/100 bigger or smaller than one whole column?"
         ]
       },
       {
@@ -135,7 +135,7 @@
         ],
         "hints": [
           "Rename 4/10 as hundredths first. How many hundredths is it?",
-          "For 2/5, multiply the top and bottom by 2. Does it make 4/10?"
+          "Rename 2/5 in tenths too. 1/5 is 2/10."
         ]
       },
       {

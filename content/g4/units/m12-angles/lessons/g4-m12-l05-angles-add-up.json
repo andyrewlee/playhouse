@@ -81,7 +81,7 @@
         "answer": 75,
         "hints": [
           "Do the parts overlap? So is the whole angle the sum of the parts?",
-          "Add the tens: 30 + 40. Then add the last 5."
+          "The 30° and 60° parts made 90°. Put these two parts together the same way."
         ]
       },
       {
@@ -95,7 +95,7 @@
         "answer": 65,
         "hints": [
           "Side by side with no gap means the parts add up. What do you add?",
-          "40 + 20 is 60. Now add the last 5."
+          "Add the tens first, then the ones."
         ]
       },
       {
@@ -104,8 +104,8 @@
         "options": [{"text": "35° and 55°"}, {"text": "40° and 60°"}, {"text": "45° and 55°"}],
         "answer": 0,
         "hints": [
-          "A right angle is 90°. Add each pair.",
-          "35 + 55: add the tens, then the ones. Is the sum 90?"
+          "How many degrees is a right angle? Add each pair and see.",
+          "30° and 60° make a right angle, and 30° and 70° do not. Test each card like that."
         ]
       },
       {
@@ -118,8 +118,8 @@
         "options": [33, 60, 90],
         "answer": 90,
         "hints": [
-          "Add the wedges: 30 + 30 is 60. Add the third wedge.",
-          "3 × 3 is 9. So what is 3 × 30?"
+          "What do two wedges make? What happens when you add the third?",
+          "2 wedges is 2 × 3 tens. How many tens is 3 wedges?"
         ]
       },
       {
@@ -129,7 +129,7 @@
         "answer": 1,
         "hints": [
           "When the wedges overlap, is some of the angle counted twice?",
-          "Parts add up to the whole only when they don't overlap. Do these overlap?"
+          "Lay one hand over part of the other. Do they cover as much of the table as two hands side by side?"
         ]
       },
       {
@@ -143,7 +143,7 @@
         "answer": 85,
         "hints": [
           "The second turn starts where the first one stopped. Do you add or subtract?",
-          "35 + 50: add the tens first, 30 + 50. Then add the 5."
+          "A door that opens 20° and then 40° more is open 60°. Do the same with the gate."
         ]
       },
       {

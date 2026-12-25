@@ -78,7 +78,7 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "A line plot in eighths has 8 spaces in each inch. Halves and fourths sit on eighth marks too.", "show": [{"text": "2 1/4 = 2 2/8"}, {"text": "2 1/2 = 2 4/8"}, {"text": "2 3/4 = 2 6/8"}]},
+      {"type": "show", "say": "A line plot in eighths has 8 spaces in each inch. Halves and fourths sit on eighth marks too.", "show": [{"text": "1/2 = 4/8"}, {"text": "2 1/2 = 2 4/8"}]},
       {
         "type": "choose",
         "say": "This line is marked in eighths. The dot is at 2 1/4. Which mark is that, in eighths?",
@@ -87,7 +87,7 @@
         "answer": 1,
         "hints": [
           "Rename 1/4 in eighths. How many eighths make a fourth?",
-          "Multiply the top and bottom of 1/4 by 2."
+          "1/2 is 4/8. What is half of that? Or count the small spaces from 2 to the dot."
         ]
       },
       {
@@ -97,7 +97,7 @@
         "answer": 2,
         "hints": [
           "Each crayon gets one X. Find every crayon that is exactly 2 1/2 inches.",
-          "Touch each length in the list and count only the ones that say 2 1/2."
+          "2 1/4 is in the list twice, so it gets 2 Xs. Count 2 1/2 the same way."
         ]
       },
       {
@@ -107,8 +107,8 @@
         "options": [{"text": "1/8 inch"}, {"text": "7/8 inch"}, {"text": "1 1/8 inches"}],
         "answer": 1,
         "hints": [
-          "How far is it from 2 1/8 up to 3? Count the eighth jumps.",
-          "From 2 1/8 to 2 8/8, which is 3, how many eighths do you jump?"
+          "Which mark has the X farthest to the left? Which has the X farthest to the right?",
+          "Count the small spaces between those two marks. Each space is 1/8 inch."
         ]
       },
       {
@@ -117,8 +117,8 @@
         "options": [{"text": "4 6/8 inches"}, {"text": "5 inches"}, {"text": "5 1/2 inches"}],
         "answer": 2,
         "hints": [
-          "Add the whole inches first, then add the fourths. 2 + 2 is 4. What is 3/4 + 3/4?",
-          "6/4 is more than a whole. 4/4 makes 1 whole, and how much is left?"
+          "Add the whole inches first, then add the fourths. Do the fourths make more than a whole?",
+          "1 3/5 + 1 3/5 is 2 6/5, and that is 3 1/5. Do the same with these."
         ]
       },
       {
@@ -128,7 +128,7 @@
         "answer": 0,
         "hints": [
           "Rename 2 1/4 in eighths first. How many eighths is 1/4?",
-          "Now subtract: 2 5/8 minus 2 2/8. The wholes are the same, so look at the eighths."
+          "Now both are in eighths. How many eighths apart are they?"
         ]
       },
       {
@@ -137,7 +137,7 @@
         "items": [{"text": "2 1/4"}, {"text": "2 3/8"}, {"text": "2 1/2"}, {"text": "2 5/8"}],
         "hints": [
           "Rename each one in eighths so they are easy to compare.",
-          "2 1/4 is 2 2/8 and 2 1/2 is 2 4/8. Where do 2 3/8 and 2 5/8 fit?"
+          "1/2 is 4/8. What is 1/4 in eighths? Then compare the eighths on all four cards."
         ]
       },
       {

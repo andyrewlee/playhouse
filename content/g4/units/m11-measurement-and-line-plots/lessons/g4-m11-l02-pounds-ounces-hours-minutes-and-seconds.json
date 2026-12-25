@@ -82,7 +82,7 @@
         "answer": 48,
         "hints": [
           "Each pound is 16 ounces. How many 16s do you need?",
-          "Add 16 three times. Start with 16 + 16."
+          "2 pounds is 16 + 16. What do you get when you add one more 16?"
         ]
       },
       {
@@ -95,7 +95,7 @@
         "answer": 300,
         "hints": [
           "Each hour is 60 minutes. How many groups of 60?",
-          "60 is 6 tens. What is 5 times 6 tens?"
+          "2 hours is 2 × 60. That is 2 times 6 tens, or 120 minutes. Do the same with 5."
         ]
       },
       {
@@ -105,7 +105,7 @@
         "answer": 1,
         "hints": [
           "A minute is 60 seconds, not 100. How many groups of 60?",
-          "What is 4 × 6 tens?"
+          "3 minutes is 3 times 6 tens, or 180 seconds. What is 4 minutes?"
         ]
       },
       {
@@ -115,7 +115,7 @@
         "answer": 0,
         "hints": [
           "Change 2 hours into minutes so both use the same unit.",
-          "2 groups of 60 minutes. Is that more or less than 100?"
+          "3 hours would be 60 + 60 + 60 minutes. What is 2 hours? Compare it with 100."
         ]
       },
       {
@@ -135,7 +135,7 @@
         "answer": 1,
         "hints": [
           "First change the 2 hours into minutes. How many?",
-          "Now add the 15 extra minutes to the minutes in 2 hours."
+          "1 hour 20 minutes is 60 + 20, or 80 minutes. Do the same here."
         ]
       },
       {

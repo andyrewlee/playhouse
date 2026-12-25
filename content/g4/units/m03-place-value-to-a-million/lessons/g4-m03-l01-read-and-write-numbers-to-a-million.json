@@ -67,7 +67,7 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "Big numbers are read in groups of three digits. The comma splits the thousands from the ones.", "show": [{"text": "345,208"}, {"text": "345 thousand, 208"}]},
+      {"type": "show", "say": "Big numbers are read in groups of three digits. The comma splits the thousands from the ones.", "show": [{"text": "512,306"}, {"text": "512 thousand, 306"}]},
       {
         "type": "choose",
         "say": "How do you read 345,208?",
@@ -86,7 +86,7 @@
         "answer": 2,
         "hints": [
           "Sixty thousand goes before the comma. How do you write sixty?",
-          "After the comma you need three digits: hundreds, tens and ones. How many tens are in four hundred five?"
+          "Two thousand, sixty is 2,060. The zeros hold the empty places. Which places are empty here?"
         ]
       },
       {
@@ -96,7 +96,7 @@
         "answer": 0,
         "hints": [
           "Name the places from the right: ones, tens, hundreds, thousands. What comes next?",
-          "In a six-digit number, the ten thousands digit is the middle one of the three before the comma. Which number has a 7 there?"
+          "In 385,000 the 3 is hundred thousands, the 8 is ten thousands and the 5 is thousands."
         ]
       },
       {
@@ -105,7 +105,7 @@
         "items": [{"text": "ones"}, {"text": "tens"}, {"text": "hundreds"}, {"text": "thousands"}, {"text": "ten thousands"}, {"text": "hundred thousands"}],
         "hints": [
           "The first three places are the ones period. What are they?",
-          "The thousands period repeats the same pattern: thousands, then tens of thousands, then hundreds of thousands."
+          "385,000 has 5 thousands, 8 ten thousands and 3 hundred thousands. Which of those is farthest left?"
         ]
       },
       {
@@ -115,7 +115,7 @@
         "answer": 1,
         "hints": [
           "Nine hundred thousand is 900 thousands. What goes before the comma?",
-          "After the comma there are three places, and only the ones place gets a 9. Which places get zeros?"
+          "Two hundred thousand, four is 200,004. How many zeros hold places after the comma?"
         ],
         "praise": "You kept the zeros as placeholders."
       },
@@ -126,7 +126,7 @@
         "answer": 1,
         "hints": [
           "What number is before the comma: 5 or 50?",
-          "After the comma, the digits are 0, 6 and 0. Which place is the 6 in?"
+          "20,030 is twenty thousand, thirty. Read 50,060 in two parts the same way."
         ],
         "praise": "You checked the computer and caught its mistake."
       },

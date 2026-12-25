@@ -76,7 +76,7 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "To compare decimals, look at the tenths first. 0.5 has 5 tenths and 0.45 has only 4 tenths, so 0.5 is greater, even though 0.45 has more digits.", "show": [{"text": "0.5"}, {"text": ">"}, {"text": "0.45"}]},
+      {"type": "show", "say": "To compare decimals, look at the tenths first. 0.4 has 4 tenths and 0.36 has only 3 tenths, so 0.4 is greater, even though 0.36 has more digits.", "show": [{"text": "0.4"}, {"text": ">"}, {"text": "0.36"}]},
       {
         "type": "choose",
         "say": "Which is greater, 0.6 or 0.58?",
@@ -84,7 +84,7 @@
         "answer": 0,
         "hints": [
           "How many tenths does each decimal have?",
-          "Write 0.6 as hundredths. Then compare the hundredths."
+          "0.4 is 40 hundredths, and that is more than 36 hundredths. Compare these two the same way."
         ]
       },
       {
@@ -114,7 +114,7 @@
         "answer": 1,
         "hints": [
           "Is the 5 in 0.5 five ones, five tenths or five hundredths?",
-          "Write 0.5 with two digits after the point. Now compare the hundredths."
+          "0.4 and 0.36 looked tricky too. What did we look at first?"
         ]
       },
       {
@@ -123,7 +123,7 @@
         "items": [{"text": "0.09"}, {"text": "0.2"}, {"text": "0.25"}, {"text": "0.6"}],
         "hints": [
           "Which decimal has no tenths at all?",
-          "Rename each one as hundredths, then order those numbers."
+          "0.4 is 40 hundredths, and 0.06 is 6 hundredths. Write each card as hundredths, then put them in order."
         ]
       },
       {
@@ -133,7 +133,7 @@
         "answer": 0,
         "hints": [
           "Compare the tenths first. How many tenths did each plant grow?",
-          "Write 0.9 as hundredths and compare it with 85 hundredths."
+          "Or write both as hundredths. 0.4 is 40 hundredths, so what is 0.9?"
         ]
       },
       {

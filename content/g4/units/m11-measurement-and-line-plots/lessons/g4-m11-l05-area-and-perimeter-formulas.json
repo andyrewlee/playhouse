@@ -89,7 +89,7 @@
         "answer": 54,
         "hints": [
           "Area is length times width. Which two numbers do you multiply?",
-          "What is 9 × 5? Then add one more 9."
+          "Count the squares by rows. If you know 5 rows, add one more."
         ]
       },
       {
@@ -99,8 +99,8 @@
         "options": [{"text": "15 m"}, {"text": "30 m"}, {"text": "54 m"}],
         "answer": 1,
         "hints": [
-          "Perimeter is the distance around. Add all four sides: 9 + 6 + 9 + 6.",
-          "One length and one width make 15 m. The other two sides are the same. Double it."
+          "Is perimeter the inside or the distance around? How many sides do you add?",
+          "A 4 by 3 rectangle has a perimeter of 4 + 3 + 4 + 3, or 14. Do the same with this garden."
         ]
       },
       {
@@ -123,8 +123,8 @@
         "options": [{"text": "6 cm"}, {"text": "12 cm"}, {"text": "21 cm"}],
         "answer": 0,
         "hints": [
-          "Half the perimeter is one length plus one width. What is half of 30?",
-          "One length and one width make 15 cm. The length is 9 cm. What is left for the width?"
+          "One length and one width go halfway around. How far is halfway?",
+          "With a perimeter of 20 and a length of 7: halfway is 10, and 10 - 7 is 3."
         ]
       },
       {
@@ -134,7 +134,7 @@
         "answer": 1,
         "hints": [
           "Does a fence cover the inside or go around the edge? So is it area or perimeter?",
-          "Add one length and one width, 12 + 10, then double it."
+          "A 5 by 4 yard would take 2 × 9, or 18 meters. How did we get the 9?"
         ]
       },
       {
@@ -144,7 +144,7 @@
         "answer": 0,
         "hints": [
           "All three have an area of 36. Find the perimeter of each one.",
-          "Add the two sides and double: 4 + 9, 6 + 6 and 3 + 12. Which doubles to 26?"
+          "The perimeter is double the length plus the width. What is half of 26?"
         ]
       },
       {

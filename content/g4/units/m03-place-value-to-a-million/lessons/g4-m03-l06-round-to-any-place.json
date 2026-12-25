@@ -73,7 +73,7 @@
         "answer": 2,
         "hints": [
           "Which two hundred thousands is 238,605 between?",
-          "Halfway between them is 250,000. Is 238,605 before it or past it?"
+          "What is halfway between those two hundred thousands? Is 238,605 before it or past it?"
         ]
       },
       {
@@ -83,7 +83,7 @@
         "answer": 1,
         "hints": [
           "Which two hundreds is 5,748 between?",
-          "Halfway between them is 5,750. Is 5,748 before it or past it?"
+          "What is halfway between those two hundreds? Is 5,748 before it or past it?"
         ]
       },
       {
@@ -93,7 +93,7 @@
         "answer": 0,
         "hints": [
           "Which two tens is 72,465 between?",
-          "72,465 is exactly halfway between them. What do we do with a number that is exactly halfway?"
+          "Is it before the halfway point, past it or right on it? 45 to the nearest ten is 50."
         ]
       },
       {
@@ -102,8 +102,8 @@
         "options": [{"text": "652,000"}, {"text": "700,000"}, {"text": "650,000"}],
         "answer": 2,
         "hints": [
-          "A number rounded to the nearest ten thousand has zeros in the thousands place and every place to its right.",
-          "652,318 is between 650,000 and 660,000. Is it before or past 655,000?"
+          "Rounding to the nearest ten thousand leaves zeros in every place to the right of the ten thousands. Which cards could it be?",
+          "384,210 to the nearest ten thousand is 380,000. Which card looks like that?"
         ]
       },
       {
@@ -113,7 +113,7 @@
         "answer": 0,
         "hints": [
           "What ten thousand comes after 990,000?",
-          "Halfway between 990,000 and the next ten thousand is 995,000. Is 996,500 before it or past it?"
+          "What is halfway between those two ten thousands? Is 996,500 before it or past it?"
         ],
         "praise": "You rolled all the way up to one million."
       },
@@ -131,7 +131,7 @@
         ],
         "hints": [
           "For each number, find the two hundreds it sits between.",
-          "Look at the tens and ones together. 50 or more rounds up to the next hundred."
+          "The halfway point is 8,450. Is each number before it, on it or past it?"
         ]
       },
       {
@@ -141,7 +141,7 @@
         "answer": 1,
         "hints": [
           "Which two thousands is 48,362 between?",
-          "Halfway between them is 48,500. Is 48,362 before it or past it?"
+          "What is halfway between those two thousands? Is 48,362 before it or past it?"
         ]
       },
       {

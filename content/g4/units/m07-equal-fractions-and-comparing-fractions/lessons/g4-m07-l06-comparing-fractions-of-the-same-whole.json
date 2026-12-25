@@ -76,7 +76,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "Fractions can be compared only when they are parts of the same whole. 1/2 of a small pizza can be less pizza than 1/4 of a giant pizza.", "show": [{"text": "1/2 of a small pizza"}, {"text": "1/4 of a giant pizza"}]},
+      {"type": "show", "say": "Fractions can be compared only when they are parts of the same whole. 1/2 of a short ribbon can be less ribbon than 1/3 of a long one.", "show": [{"text": "1/2 of a short ribbon"}, {"text": "1/3 of a long ribbon"}]},
       {
         "type": "choose",
         "say": "Maya ran 3/4 of a mile. Leo ran 5/8 of a mile. Who ran farther?",
@@ -84,7 +84,7 @@
         "answer": 0,
         "hints": [
           "Both ran part of a mile, so the whole is the same. Can you rename 3/4 in eighths?",
-          "3/4 = 6/8. Compare 6/8 with 5/8."
+          "1/4 is 2/8. So what is 3/4 in eighths? Compare that with 5/8."
         ]
       },
       {
@@ -94,7 +94,7 @@
         "answer": 2,
         "hints": [
           "Rename 2/6 in twelfths. What do you multiply by?",
-          "2/6 = 4/12. Compare 4/12 with 3/12."
+          "1/6 is 2/12. So what is 2/6 in twelfths? Compare that with 3/12."
         ]
       },
       {
@@ -114,7 +114,7 @@
         "answer": 0,
         "hints": [
           "Rename 3/5 in tenths. What do you multiply by?",
-          "Multiply the top and the bottom of 3/5 by 2. Compare it with 6/10."
+          "1/5 is 2/10. So what is 3/5 in tenths? Compare that with 6/10."
         ]
       },
       {
@@ -134,7 +134,7 @@
         "answer": 2,
         "hints": [
           "Rename 2/3 in twelfths. What do you multiply by?",
-          "2/3 = 8/12. Is 7/12 more or less than 8/12?"
+          "1/3 is 4/12. So what is 2/3 in twelfths? Compare that with 7/12."
         ]
       },
       {
@@ -143,7 +143,7 @@
         "items": [{"text": "1/3"}, {"text": "5/12"}, {"text": "1/2"}],
         "hints": [
           "Rename each amount in twelfths. What is 1/3 in twelfths?",
-          "1/3 = 4/12 and 1/2 = 6/12. Order the numerators."
+          "Now rename 1/2 in twelfths. Then put the three numerators in order."
         ]
       },
       {
