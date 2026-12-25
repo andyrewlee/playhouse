@@ -145,7 +145,7 @@ Omar looked at the snow cone. He looked at the goat. He looked at the hole in hi
 
 ## Day 3: Show what you know
 
-Put the slips away. Read the questions aloud. In most of these, more than one choice is fine, as long as your child can say what is given up.
+Put the slips away. Read the questions aloud, and let your child draw or tell where they'd rather not write. In most of these, more than one choice is fine, as long as your child can say what is given up.
 
 1. What does it mean that a choice has a *cost*, even when it's free?
 2. Omar had two tickets left and picked the goats. What did he give up?

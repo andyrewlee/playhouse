@@ -51,7 +51,7 @@ About 8 minutes.
 
 **Say:** "Don't tell me the letters. Tell me the sounds."
 
-**Your child:** With a name like *Chloe* may look for a *c*. "What sound does it start with?" If there's no sign for a sound, choose the closest. That's what the Egyptians did with foreign names.
+**Your child:** With a name like *Chloe* may look for a *c*. "What sound does it start with?" Short names can keep their vowels. If there's no sign for a sound, choose the closest. That's what the Egyptians did with foreign names.
 
 ### Step 3. Predict: what can a thing tell us? (3 min)
 
@@ -133,7 +133,7 @@ Not bad, for a rock.
 
 ## Day 3: Show what you know
 
-Put the chart, the photo and the coin away. Read the questions aloud. For 5, you may read out the label as often as they like.
+Put the chart, the photo and the coin away. Read the questions aloud. Reread the label in 5 as often as they like. Telling counts as writing.
 
 1. What did many of the Egyptian picture signs stand for?
 2. What is a source?
@@ -169,7 +169,7 @@ Put the chart, the photo and the coin away. Read the questions aloud. For 5, you
 2. "Here's a coin. Who made it, where and when?" **Answer:** The country and the year that are on it
 3. "How did people learn to read Egyptian writing again?" **Answer:** They found a stone with the same message in Greek, which they could read
 
-**Mastery:** 2 of 3 correct, with question 2 right. If not yet, ask who, when and where about one thing a day. Mail, books and jars are all good.
+**Mastery:** 2 of 3 correct, with question 2 right. If not yet, ask who, when and where about one thing a day.
 
 ## Hands-on activities
 

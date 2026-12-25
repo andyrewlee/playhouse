@@ -23,7 +23,7 @@ About 5 minutes.
 - A clear jar, and 20 coins, buttons or beans.
 - A "shop" of small treats at 1 coin each: 5 stickers, 5 crackers, 5 turns of being tickled.
 - A goal that costs 6 coins and that you can really give today: an extra story in a blanket fort, choosing supper, a dance party. Write it on a card with a "6".
-- A paper strip with 6 boxes in a row.
+- A paper strip with 6 boxes in a row, and a button to move along it.
 - Paper and crayons.
 
 ## Questions to ask
@@ -54,7 +54,7 @@ About 5 minutes.
 
 ### Step 3. Live it: ten days in ten minutes (9 min)
 
-**Do:** Call out each morning: "Good morning! It's day one." Clap once for sunrise and give a coin. Your child spends it in the shop, or puts it in the jar and colors a box. On day 4, a surprise: "Oh no, your shoelace broke! A new one costs 1 coin." At six coins, they may buy the goal.
+**Do:** Call out each morning: "Good morning! It's day one." Clap once for sunrise and give a coin. Your child spends it in the shop, or puts it in the jar and moves the button one box along. On day 4, a surprise: "Oh no, your shoelace broke! A new one costs 1 coin." If it comes out of the jar, the button goes back one. At six coins, they may buy the goal.
 
 **Say:** "Spend or save? What does that cost you?"
 
@@ -132,7 +132,7 @@ What would *you* put in the pig?
 
 ## Day 3: Show what you know
 
-Put the jar away. Read the questions aloud. Your child may use coins for number 4.
+Put the jar away. Read the questions aloud, and let your child draw or tell where they'd rather not write. Your child may use coins for number 4.
 
 1. What does it mean to save money?
 2. Give two different reasons why people save.
@@ -159,7 +159,7 @@ Put the jar away. Read the questions aloud. Your child may use coins for number 
 ## Common mistakes and fixes
 
 - **"Saving means never spending."** It can sound that way from grown-ups. Say what the jar is *for*, and put a picture of it on the front.
-- **"I spent one, so I've ruined it."** Color in where they are on the strip. "You're not at the start. You're at three. How many more?"
+- **"I spent one, so I've ruined it."** Point to the button on the strip. "You're not at the start. You're at three. How many more?"
 - **"You save only for toys."** That's the only saving they've done. Tell them about something you saved for that wasn't fun at all, and how glad you were to have it.
 
 ## Quick check

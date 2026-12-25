@@ -6,7 +6,7 @@ Do the check a few days after lesson 4. It takes about 30 minutes, so split it i
 
 - Tell your child, "Some diggers need your help."
 - Have ready: one thing with print on it that your child hasn't looked at closely, such as a coin, a book or a jar.
-- Read each item in your own voice, one question at a time. Read the letter in item 7 as often as your child likes, and say that you made it up.
+- Read each item in your own voice, one question at a time. Read the letter in item 7 as often as your child likes, and say that you made it up. In item 2 there's no story to remember: your child thinks up what the child in Egypt might say. In item 4, read out any small print that they point to.
 - Your child may talk, draw or act. Nothing has to be written.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right after one question from you) or **Not yet**.
 - When you ask for possible reasons, any that would fit ancient Egypt are right. "A car crash" isn't.

@@ -25,7 +25,7 @@ About 6 minutes.
 - 10 coins or buttons for pretend pay.
 - Paper, crayons, scissors for children and tape, for making things.
 - A real job around the house that takes three minutes: matching socks, wiping the table, watering plants.
-- 6 glasses or jars, a jug of water and a spoon, for Day 2.
+- 6 glasses or jars, the same kind if you can, a jug of water and a spoon, for Day 2.
 - Ask a person who works (a neighbor, a relative, someone at a shop) if your child may ask them four questions this week, in person or by phone with you there.
 
 ## Questions to ask
@@ -136,7 +136,7 @@ She did not sell them a piano. She did not leave a thing behind. So what did the
 
 ## Day 3: Show what you know
 
-Put the coins and the bookmark away. Read the questions aloud.
+Put the coins and the bookmark away. Read the questions aloud, and let your child draw or tell where they'd rather not write.
 
 1. What is the difference between a good and a service?
 2. Is a haircut a good or a service? How do you know?
@@ -180,7 +180,7 @@ Put the coins and the bookmark away. Read the questions aloud.
 
 **You need:** 16 slips of paper, 10 coins
 
-Write 8 job slips (vet, pilot, baker, firefighter, builder, teacher, gardener, singer) and 8 skill slips (*can stay calm*, *can measure*, *has careful hands*, *can explain things*, *can read a map*, *knows about animals*, *has a strong voice*, *knows about plants*). Deal four skills to each player. Turn over a job. Both of you secretly choose one of your skills and lay it down together, and each says in one sentence why that skill gets the job. Then you decide, honestly, whose fits better. The better one earns a coin. A tie means a coin each. A used skill is gone, so do you play your best card now or save it? After four jobs, the most coins wins. Deal again for the other four.
+Write 8 job slips (vet, pilot, baker, firefighter, builder, teacher, gardener, singer) and 8 skill slips (*can stay calm*, *can measure*, *has careful hands*, *can explain things*, *can read a map*, *knows about animals*, *has a strong voice*, *knows about plants*). Deal four skills to each player. (If your child isn't reading yet, lay them all face up and read them out.) Turn over a job. Both of you secretly choose one of your skills and lay it down together, and each says in one sentence why that skill gets the job. Then you decide, honestly, whose fits better. The better one earns a coin. A tie means a coin each. A used skill is gone, so do you play your best card now or save it? After four jobs, the most coins wins. Deal again for the other four.
 
 ### Glass Orchestra (10 min)
 

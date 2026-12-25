@@ -21,7 +21,7 @@ One village of builders left us thousands of notes. Its men cut and painted the 
 About 6 minutes.
 
 - Copy this list onto a crumpled piece of paper, in brown crayon if you like: *Sick. Sick. Bad eyes. Stung by a scorpion. Making beer. Sick. With the boss.*
-- 5 slips marked *farmer*, *scribe*, *builder*, *baker* and *king*.
+- 5 slips marked *farmer*, *scribe*, *builder*, *baker* and *king*, each with a tiny drawing, such as a crown.
 - 20 pieces of dry pasta or beans, for sacks of grain, and 5 small plates or napkins.
 - Paper and crayons.
 
@@ -131,7 +131,7 @@ But I bet there are no scorpions on it.
 
 ## Day 3: Show what you know
 
-Put the slips and the list away. Read the questions aloud. When a question says *possible reasons*, any that fit the time and place are right.
+Put the slips and the list away. Read the questions aloud, and let your child draw or tell where they'd rather not write. When a question says *possible reasons*, any that fit the time and place are right.
 
 1. What was the king of Egypt called?
 2. What work did most people in Egypt do?

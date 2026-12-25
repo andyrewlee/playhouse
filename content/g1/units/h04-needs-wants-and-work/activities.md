@@ -12,7 +12,7 @@ The first game works any time after lesson 3. The unit project comes after lesso
 
 **You need:** 12 slips of paper, 20 beans, a die
 
-Write *food* on four slips, *wood* on four and *cloth* on four. Shuffle, and deal three to each player. The rest go face down in a pile. To win, you need all three kinds in your hand at once *and* 4 beans. You each start with 1 bean.
+Write or draw *food* on four slips, *wood* on four and *cloth* on four. Shuffle, and deal three to each player. The rest go face down in a pile. To win, you need all three kinds in your hand at once *and* 4 beans. You each start with 1 bean.
 
 On your turn choose just one thing to do: **work** (roll the die, and earn 1 bean on a 1 to 3, or 2 beans on a 4 to 6), **buy** (pay 1 bean and take the top slip), or **trade** (offer the other player a slip or a bean for something they have; they may say no). Before you do it, say what you're giving up: "I'll work, so I can't trade." Never hold more than four slips. Put one back at the bottom if you have to.
 

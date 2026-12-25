@@ -24,7 +24,7 @@ About 8 minutes. This is a wet one, so use a table you can wipe.
 
 - A baking pan with sides, and 2 old, light-colored dish towels or thick stacks of paper towels.
 - 2 cups of water in a jug, with 3 spoonfuls of garden soil stirred in. (No soil? Use cocoa or used coffee grounds.)
-- Fold the towels and lay them flat in the pan, side by side, with a gap as wide as two fingers between them. The towels are the land, and the gap is the Nile.
+- Wet the towels and wring them out, or they'll drink up the whole river. Fold them and lay them flat in the pan, side by side, with a gap as wide as two fingers between them. The towels are the land, and the gap is the Nile.
 - A photo of Egypt at night from space. Search for "NASA city lights illuminate the Nile". Or draw it: a black page with a wavy line of yellow dots.
 - Paper, crayons, and a globe or a map if you have one.
 

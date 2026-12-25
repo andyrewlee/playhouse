@@ -142,7 +142,7 @@ What would you ask him?
 
 ## Day 3: Show what you know
 
-Put the bag, the slips and the photo away. Read the questions aloud. "We can't tell" is a right answer when it's true.
+Put the bag, the slips and the photo away. Read the questions aloud, and let your child draw or tell where they'd rather not write. "We can't tell" is a right answer when it's true.
 
 1. What was the Great Pyramid built for?
 2. Diggers found bread pots and a great many animal bones near the pyramid. What does that tell us about the builders?

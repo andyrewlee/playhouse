@@ -107,7 +107,7 @@
       },
       {
         "type": "order",
-        "say": "Put Sam's story in order.",
+        "say": "Put Sam's story in order. It starts with a goal.",
         "items": [{ "text": "Sam picks a goal." }, { "text": "Sam earns some coins." }, { "text": "Sam fills up the jar." }, { "text": "Sam buys the kite." }],
         "hints": ["First Sam needs to know what the coins are for.", "Can the jar fill up before there are any coins?"]
       },
