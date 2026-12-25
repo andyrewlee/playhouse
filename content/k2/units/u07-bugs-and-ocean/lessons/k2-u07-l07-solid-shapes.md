@@ -32,7 +32,7 @@ The Kindergarten standards ask children to name shapes whatever their size or tu
 
 1. Line up the ball, the orange, the can and the circle shape card on the table.
 2. Put the block and the cone in the mystery bag.
-3. Prop the book on a cushion to make a ramp.
+3. Prop the book on a cushion on the floor to make a low ramp. Keep feet away from the end when the can rolls: it's heavy.
 
 ## Lesson script
 

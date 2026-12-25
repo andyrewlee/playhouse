@@ -60,7 +60,7 @@
       },
       {
         "type": "number_line",
-        "prompt": "Write the missing numbers. Then point to 3 and 8. Which one comes later? Circle the number that is more.",
+        "prompt": "Write the missing numbers. (6 and 8 are new to write: a grown-up can write them for you to trace.) Then point to 3 and 8. Which one comes later? Circle the number that is more.",
         "from": 1,
         "to": 10,
         "blanks": [3, 6, 8]

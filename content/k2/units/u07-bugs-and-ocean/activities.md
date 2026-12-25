@@ -98,7 +98,7 @@ Hands-on games for Day 3 of each lesson, the week 4 review days, and any time yo
 **Skill:** k2-u07-l04 (counting words in a sentence); review of blending
 **Standards:** RF.K.1.c
 **Time:** 10 minutes
-**You need:** 5 pillows, cushions or sheets of paper on the floor (the "stepping stones"), a "sea" (any floor), a toy fish at the far side, 8 shells, buttons or coins
+**You need:** 5 sheets of paper taped down, or 5 flat cushions on a rug, so nothing slips (the "stepping stones"), a "sea" (any floor), a toy fish at the far side, 8 shells, buttons or coins
 **How to play:**
 1. Lay the stones in a row across the room. **Say:** "To cross the sea, take one step for each word. Listen: I. See. A. Fish." Your child steps on one stone per word: 4 stones. "How many words? How many stones?"
 2. Take turns crossing. You say a sentence for your child: "Crabs walk." (2) "The shark is big." (4) "I like bugs." (3) A crossing with the right number of steps earns a shell from the fish.

@@ -15,7 +15,7 @@ The Kindergarten standard asks children to put simple shapes together to make la
 
 ## Materials
 
-- 6 to 8 square sticky notes (or paper squares about 3 inches across). Squares are the main building pieces.
+- About 10 square sticky notes (or paper squares about 3 inches across). Squares are the main building pieces.
 - Scissors: safety scissors for your child to snip, adult scissors for the rest
 - **pattern-tiles**: a handful of square tiles (they are already squares when cut on the grid). Optional: cut out a few triangle shapes along their outlines, for extra picture pieces.
 - **shape-cards** (a few squares, triangles and rectangles), to compare against
@@ -26,7 +26,7 @@ The Kindergarten standard asks children to put simple shapes together to make la
 
 ## Before you start (2 minutes)
 
-1. Make 4 triangles: fold 2 sticky notes corner to corner and cut on the fold. Keep 2 sticky notes whole for the shape magic.
+1. Make 4 triangles: fold 2 sticky notes corner to corner and cut on the fold. Keep the rest whole: 2 for the shape magic, and the others for the rectangle, the fish and your child's own picture.
 2. Make 2 rectangles: fold a sticky note edge to edge and cut on the fold.
 3. Put the blue "ocean" paper in front of your child, the pieces in a pile beside it, and 2 of the triangles by the toy crab.
 
