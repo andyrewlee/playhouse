@@ -78,3 +78,5 @@ When two methods disagree, draw both fractions on number lines of the same lengt
 ## Where this fits
 
 Grade 3 taught fractions as real amounts, and compared the ones that already matched. The next unit adds and subtracts fractions, and unit 10 uses 3/10 = 30/100 to open the door to decimals. If your child isn't sure why 1/8 is smaller than 1/4, cut some paper strips together before starting. Everything here depends on it.
+
+**Gaps from before?** Ask the quick check in Fractions made of unit fractions (g3-m06-l02), Equivalent fractions (g3-m06-l04) and Comparing fractions (g3-m06-l06). If one goes badly, teach that lesson first.

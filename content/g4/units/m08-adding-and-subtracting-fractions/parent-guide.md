@@ -77,3 +77,5 @@ To test any answer, add it to the part that was taken away.
 ## Where this fits
 
 This grows straight out of Grade 3, where 5/8 was built as 5 pieces of 1/8. Next your child multiplies fractions, and in Grade 5 they'll add fractions whose pieces *don't* match. If 8/8 = 1 isn't obvious yet, cut up a few paper plates and put them back together. It's worth one unhurried afternoon.
+
+**Gaps from before?** Ask the quick check in Fractions made of unit fractions (g3-m06-l02) and Whole numbers as fractions (g3-m06-l05). If one goes badly, teach that lesson first.

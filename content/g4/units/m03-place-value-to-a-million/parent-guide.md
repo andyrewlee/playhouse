@@ -83,3 +83,5 @@ When a method seems odd, ask, "What is that digit worth?"
 ## Where this fits
 
 Last year's numbers stopped at 1,000. The next three units add, subtract, multiply and divide these bigger ones, and later decimals use the very same pattern going the other way. If your child isn't sure that 340 is 34 tens, spend an evening trading pennies for dimes and dimes for dollars before you begin.
+
+**Gaps from before?** Ask the quick check in Hundreds, tens and ones (g2-m03-l01), from Grade 2, and Round to the nearest hundred (g3-m05-l02). If one goes badly, teach that lesson first.

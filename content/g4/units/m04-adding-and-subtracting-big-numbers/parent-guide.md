@@ -77,3 +77,5 @@ Whatever the method, add back. 2,665 + 1,265 is only 3,930.
 ## Where this fits
 
 This is Grade 3's adding and subtracting stretched to a million, resting on the place value of unit 3. Your child is expected to be fluent with it by the end of this year, and Grade 5 does the same with decimals. If the trades look like magic tricks, go back to three-digit numbers and do them with dollars, dimes and pennies.
+
+**Gaps from before?** Ask the quick check in Add fluently within 1,000 (g3-m05-l03) and Subtract fluently within 1,000 (g3-m05-l04). If one goes badly, teach that lesson first.

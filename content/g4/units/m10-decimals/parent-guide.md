@@ -81,3 +81,5 @@ If your family writes 0,58 with a comma, that's how many countries do it. It mea
 ## Where this fits
 
 Everything here comes from equal fractions in unit 7 and place value in unit 3. In Grade 5 your child will add, multiply and divide decimals, and add a thousandths place. If your child stumbles, play store for a few days with only dimes and pennies. Money makes the best decimal lesson there is.
+
+**Gaps from before?** Ask the quick check in two lessons from this year: Each place is worth ten times more (g4-m03-l02) and Make equivalent fractions (g4-m07-l02). If one goes badly, teach that lesson first.

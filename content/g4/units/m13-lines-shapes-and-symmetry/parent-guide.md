@@ -73,3 +73,5 @@ When you disagree, cut the shape out of paper and fold it. The paper decides.
 ## Where this fits
 
 In Grade 3 your child sorted four-sided shapes by their sides and square corners, and unit 12 taught what an angle's size means. In Grade 5 they'll arrange shapes in family trees and plot points on a grid. If the words won't stay put, don't drill them. Go for a walk and take turns spotting parallel, perpendicular and symmetric things.
+
+**Gaps from before?** Ask the quick check in Quadrilaterals and what they share (g3-m10-l04) and, from this year, An angle is a turn (g4-m12-l01). If one goes badly, teach that lesson first.

@@ -89,4 +89,6 @@ To test any answer, put it back in the story and tell the story again with that 
 
 ## Where this fits
 
-Grade 3 taught multiplying as equal groups and dealt with two-step stories. "Times as many" is a stepping stone to ratios and percents in middle school. If times facts up to 10 × 10 are slow, keep a chart on the table for now and practice the facts at another time of day.
+Grade 3 taught multiplying as equal groups and dealt with two-step stories. "Times as many" is a stepping stone to ratios and percents in middle school. If times facts are slow, keep a chart on the table and practice them at another time of day.
+
+**Gaps from before?** Ask the quick check in Telling multiplication stories (g3-m01-l03), Division is a missing factor (g3-m02-l04) and A letter for the unknown (g3-m04-l03). If one goes badly, teach that lesson first.
