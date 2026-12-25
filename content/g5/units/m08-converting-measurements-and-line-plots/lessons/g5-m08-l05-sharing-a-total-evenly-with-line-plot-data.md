@@ -94,7 +94,7 @@ The app's game builds the total stack by stack, just like the sticky notes. Have
 
 ## If your child is ready for more
 
-- Share a total that is a mixed number: 1, 1 1/2, 2, 2 1/2 and 3 liters in 5 jugs (10 liters, so 2 each).
+- Share amounts that are mixed numbers: 1, 1 1/2, 2, 2 1/2 and 3 liters in 5 jugs (10 liters, so 2 each).
 - Make up 6 amounts in eighths whose fair share is exactly 1/2 liter.
 - Ask "If one more beaker with 3/8 liter is added, does the fair share change? Why not?" (Adding an amount equal to the fair share keeps it the same: 27/8 ÷ 9 = 3/8.)
 

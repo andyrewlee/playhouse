@@ -97,6 +97,15 @@
         ]
       },
       {
+        "type": "model",
+        "say": "Each X is one day of rain, in inches. Put the point at the total rain on all the 1/8 inch days.",
+        "model": {"kind": "number-line", "from": 0, "to": 1, "parts": 8, "point": 0.625, "xs": [0, 5, 1, 0, 0, 0, 1, 0, 0]},
+        "hints": [
+          "How many Xs are above 1/8? Each one is a day.",
+          "5 days had 1/8 inch each. How many eighths is that?"
+        ]
+      },
+      {
         "type": "choose",
         "say": "The month's total rain was 2 7/8 inches. How much more would make 3 inches?",
         "options": [{"text": "7/8 inch"}, {"text": "1 1/8 inches"}, {"text": "1/8 inch"}],

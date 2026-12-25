@@ -88,7 +88,7 @@ Use this data: the lengths of the 10 pencils in Ingrid's art box, in inches: 4 1
 
 **Answer key:** 1. 4 4/8, 5, 4 3/8, 5 2/8, 4 4/8, 4 7/8, 5, 4 4/8, 5 2/8, 4 6/8. 2. 1 X at 4 3/8, 3 at 4 4/8, 1 at 4 6/8, 1 at 4 7/8, 2 at 5, 2 at 5 2/8. 3. 4 1/2 inches, 3 pencils. 4. 5 1/4 - 4 3/8 = 5 2/8 - 4 3/8 = 7/8 inch. 5. 5 pencils. 6. 3 × 4 1/2 = 13 1/2 inches. 7. 3/8 inch. 8. 10 1/2 inches. 9. 5 + 5 + 5 1/4 + 5 1/4 = 20 1/2 inches. 10. At 4 5/8; no, it is still 7/8 inch, because the new pencil is neither the longest nor the shortest.
 
-The app's game shows measurements on a ruler and a line plot. Keep a real ruler beside the screen so your child can match each tick before tapping.
+The app's game asks about leaves measured to the nearest eighth of an inch and shows one line plot. Keep a real ruler beside the screen so your child can find each length on it before tapping.
 
 ## If your child needs more support
 
