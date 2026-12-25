@@ -22,7 +22,7 @@
     {
       "id": "g1-l01-check-02",
       "prompt": "Write these with no end marks: 'Do you see the moon' 'My socks are blue' 'Yay, we won the game'. Say: 'Add the end marks.'",
-      "lookFor": "A question mark, a period and an exclamation mark.",
+      "lookFor": "A question mark, a period and an exclamation mark. (An exclamation mark on the socks is right too, if they read it that way.)",
       "ifNotYet": "Revisit g1-l01-l02. Play Mark Hop for about a week, 5 minutes on most days, then redo this standard's items on a new day.",
       "standards": ["L.1.2.b"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
