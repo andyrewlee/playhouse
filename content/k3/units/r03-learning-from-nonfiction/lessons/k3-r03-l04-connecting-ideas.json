@@ -113,7 +113,7 @@
           {"picture": "umbrella-rain", "text": "Rain falls"}
         ],
         "hints": [
-          "What starts it all? What does the sun do?",
+          "What does the sun do to the water to start it all?",
           "What happens after the clouds get heavy?"
         ]
       },
@@ -127,7 +127,7 @@
           {"picture": "umbrella-rain", "text": "Rain falls"}
         ],
         "hints": [
-          "What starts it all? What does the sun do?",
+          "What does the sun do to the water to start it all?",
           "What happens after the clouds get heavy?"
         ]
       },
@@ -140,7 +140,7 @@
           {"picture": "snowflake", "text": "It is very cold, so snow falls"}
         ],
         "hints": [
-          "What starts it all? What does the sun do?",
+          "What does the sun do to the water to start it all?",
           "What happens after the clouds get heavy?"
         ]
       },
@@ -149,7 +149,7 @@
         "say": "Listen to the question. Tap the picture that answers it. What made the puddle dry up?",
         "options": [{"picture": "sun"}, {"picture": "moon"}, {"picture": "snowman"}],
         "answer": 0,
-        "hints": ["What makes water warm?", "Think about a sunny day. What happens to a puddle?"]
+        "hints": ["What makes water warm?", "What happens to a puddle on a sunny day?"]
       },
       {
         "type": "choose",
@@ -158,7 +158,7 @@
         "answer": 1,
         "hints": [
           "What falls out of a cloud when it rains?",
-          "A cloud is lots and lots of tiny drops. What are the drops made of?"
+          "If a cloud is lots of tiny drops, what are the drops made of?"
         ]
       },
       {

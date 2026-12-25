@@ -112,8 +112,8 @@
         "options": [{"picture": "egg", "text": "Book 1"}, {"picture": "jump", "text": "Book 2"}],
         "answer": 0,
         "hints": [
-          "Book 1 told how a frog grows. Book 2 told what frogs can do. Which one is this about?",
-          "Is it about growing up, or about jumping and eating?"
+          "Is this about how a frog grows, or about what frogs can do?",
+          "Would you find it with the tadpoles, or with the big frogs?"
         ]
       },
       {
@@ -122,8 +122,8 @@
         "options": [{"picture": "egg", "text": "Book 1"}, {"picture": "jump", "text": "Book 2"}],
         "answer": 1,
         "hints": [
-          "Book 1 told how a frog grows. Book 2 told what frogs can do. Which one is this about?",
-          "Is it about growing up, or about jumping and eating?"
+          "Is this about how a frog grows, or about what frogs can do?",
+          "Would you find it with the tadpoles, or with the big frogs?"
         ]
       },
       {
@@ -132,8 +132,8 @@
         "options": [{"picture": "egg", "text": "Book 1"}, {"picture": "jump", "text": "Book 2"}],
         "answer": 0,
         "hints": [
-          "Book 1 told how a frog grows. Book 2 told what frogs can do. Which one is this about?",
-          "Is it about growing up, or about jumping and eating?"
+          "Is this about how a frog grows, or about what frogs can do?",
+          "Would you find it with the tadpoles, or with the big frogs?"
         ]
       },
       {
@@ -142,8 +142,8 @@
         "options": [{"picture": "egg", "text": "Book 1"}, {"picture": "jump", "text": "Book 2"}],
         "answer": 1,
         "hints": [
-          "Book 1 told how a frog grows. Book 2 told what frogs can do. Which one is this about?",
-          "Is it about growing up, or about jumping and eating?"
+          "Is this about how a frog grows, or about what frogs can do?",
+          "Would you find it with the tadpoles, or with the big frogs?"
         ]
       },
       {
@@ -207,7 +207,7 @@
         "say": "One book tells how puppies grow. Another book tells how to take care of a pet that barks. What topic are both books about?",
         "options": [{"picture": "dog"}, {"picture": "cat"}, {"picture": "horse"}],
         "answer": 0,
-        "hints": ["What does each book tell about?", "Puppies grow up. Which pet barks?"]
+        "hints": ["What does each book tell about?", "Which pet barks?"]
       },
       {
         "type": "choose",
