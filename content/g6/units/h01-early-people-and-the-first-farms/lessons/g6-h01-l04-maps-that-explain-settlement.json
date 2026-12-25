@@ -63,6 +63,7 @@
   },
   "interactive": {
     "screenMin": 8,
+    "parentIntro": "Keep the map your child made on Day 1 beside the screen. Some questions ask about it.",
     "screens": [
       { "type": "show", "say": "A list tells you names. A map can tell you why. Let's read some.", "show": [{ "text": "dots" }, { "text": "rain" }, { "text": "rivers" }] },
       {

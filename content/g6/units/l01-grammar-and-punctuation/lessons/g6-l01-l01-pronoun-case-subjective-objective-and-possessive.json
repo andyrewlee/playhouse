@@ -77,6 +77,7 @@
   },
   "interactive": {
     "screenMin": 8,
+    "parentIntro": "Keep your child's pronoun chart beside the screen.",
     "screens": [
       {"type": "show", "say": "A pronoun changes its form to fit its job. Subjects, objects and owners each get their own case.", "show": {"text": "Subject: I, we, they, who. Object: me, us, them, whom. Owner: my, our, its, their, whose."}},
       {

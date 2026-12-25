@@ -63,6 +63,7 @@
   },
   "interactive": {
     "screenMin": 8,
+    "parentIntro": "Keep the map of the Roman Empire beside the screen.",
     "screens": [
       { "type": "show", "say": "Rome's army built roads to move soldiers. Letters, goods and beliefs moved along them too.", "show": [{ "text": "soldiers" }, { "text": "letters" }, { "text": "beliefs" }] },
       {

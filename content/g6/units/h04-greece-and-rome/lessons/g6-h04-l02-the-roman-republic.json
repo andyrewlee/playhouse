@@ -63,6 +63,7 @@
   },
   "interactive": {
     "screenMin": 8,
+    "parentIntro": "Keep your child's map of power and the table that compares Rome with the United States beside the screen.",
     "screens": [
       { "type": "show", "say": "The Romans didn't want a king. So they split power up and gave people ways to say no.", "show": [{ "text": "2 consuls" }, { "text": "Senate" }, { "text": "assemblies" }, { "text": "10 tribunes" }] },
       {
