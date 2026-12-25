@@ -112,8 +112,8 @@
         "say": "A dry county has oil, big ranches and very few people. What best explains the few people?",
         "options": [
           { "text": "Drinking water is hard to get" },
-          { "text": "Nobody has heard of it" },
-          { "text": "Small counties are always empty" }
+          { "text": "There is no money to be made there" },
+          { "text": "People aren't allowed to live near oil wells" }
         ],
         "answer": 0,
         "hints": ["What does every family need every single day?", "Oil wells can run without many people. Can people live without water?"]
@@ -123,7 +123,7 @@
         "say": "One map has four regions and another has seven. What does that tell you?",
         "options": [
           { "text": "One of them must be wrong" },
-          { "text": "The land has changed shape" },
+          { "text": "The map with seven regions shows more land" },
           { "text": "People draw regions for different reasons" }
         ],
         "answer": 2,

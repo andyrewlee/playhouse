@@ -117,7 +117,7 @@
         "options": [
           { "text": "Nothing changes, because trains only pass by" },
           { "text": "Farmers sell to cities farther away" },
-          { "text": "The town runs out of soil" }
+          { "text": "The town doesn't need its farms anymore" }
         ],
         "answer": 1,
         "hints": ["What can people in the town do now that they couldn't before?", "Think about where their goods can go."]
@@ -127,7 +127,8 @@
         "say": "Someone has plenty of money but no oven, no flour and no baker. Can they make bread today?",
         "options": [
           { "text": "Yes, money is all you need" },
-          { "text": "No, money has to be turned into resources first" }
+          { "text": "No, money has to be turned into resources first" },
+          { "text": "Yes, if it is a really large amount of money" }
         ],
         "answer": 1,
         "hints": ["What would the money have to buy?", "You can't knead a dollar bill."]

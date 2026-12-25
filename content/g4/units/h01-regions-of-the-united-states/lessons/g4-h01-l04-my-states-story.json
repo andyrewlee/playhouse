@@ -116,7 +116,7 @@
         "say": "The lake came back over farm fields. Why did people feel differently about it?",
         "options": [
           { "text": "Some lost homes, and some regained a special place" },
-          { "text": "Some people don't know what a lake is" },
+          { "text": "Farmers were all glad, because crops need water" },
           { "text": "Only one side was telling the truth" }
         ],
         "answer": 0,
@@ -126,9 +126,9 @@
         "type": "choose",
         "say": "Someone says, 'The town changed.' What is the best next question?",
         "options": [
-          { "text": "Is it a big town?" },
+          { "text": "What year did it change?" },
           { "text": "Who changed it, and why?" },
-          { "text": "Do you like towns?" }
+          { "text": "How many people live there?" }
         ],
         "answer": 1,
         "hints": ["Towns don't change by themselves.", "Which question would lead you to people and reasons?"]

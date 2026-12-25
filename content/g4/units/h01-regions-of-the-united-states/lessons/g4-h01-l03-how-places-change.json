@@ -96,7 +96,7 @@
         "options": [
           { "text": "The hills blocked the sun" },
           { "text": "Coal smoke blocked the daylight" },
-          { "text": "Workers wanted to save power" }
+          { "text": "The days were shorter back then" }
         ],
         "answer": 1,
         "hints": ["What did homes, trains and mills all burn?", "The hills are still there, and noon is bright now. So what went away?"]
@@ -117,8 +117,8 @@
         "say": "Many mills closed. The air got cleaner, and thousands lost their jobs. What is the fairest thing to say?",
         "options": [
           { "text": "It helped in one way and hurt in another" },
-          { "text": "It was good for everybody" },
-          { "text": "It was bad for everybody" }
+          { "text": "It was good, because clean air is all that matters" },
+          { "text": "It was bad, because jobs are all that matter" }
         ],
         "answer": 0,
         "hints": ["Who could breathe better? Who couldn't pay the rent?", "One change can have two kinds of results."]

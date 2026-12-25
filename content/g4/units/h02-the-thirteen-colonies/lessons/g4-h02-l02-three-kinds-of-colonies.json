@@ -102,8 +102,8 @@
         "type": "choose",
         "say": "Puritans believed everyone should read the Bible. What did that lead to in Massachusetts towns?",
         "options": [
-          { "text": "Bigger fishing boats" },
-          { "text": "Rice fields" },
+          { "text": "Only ministers learned to read" },
+          { "text": "Children had to teach themselves" },
           { "text": "Someone paid to teach reading" }
         ],
         "answer": 2,
