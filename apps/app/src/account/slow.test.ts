@@ -26,6 +26,7 @@ const family = { person: "ada@example.com", kids: [juno], agents: [], pictures: 
 let writes: string[] = []
 let slow = 0
 let down = false
+let there: Record<string, unknown> = {}
 let reloads = 0
 Object.defineProperty(location, "reload", { configurable: true, value: () => void reloads++ })
 
@@ -43,7 +44,7 @@ globalThis.fetch = (async (input: RequestInfo | URL, init?: RequestInit) => {
 	}
 	if (pathname === "/api/me") return Response.json({ person: family.person, mcp: "/mcp" })
 	if (pathname === "/api/family") return Response.json(family)
-	if (pathname.endsWith("/state")) return Response.json({})
+	if (pathname.endsWith("/state")) return Response.json(there)
 	if (pathname.endsWith("/version"))
 		return Response.json({ mark: "", edits: { version: 1, lessons: {}, units: {} }, pictures: [] })
 	return new Response("no", { status: 404 })
@@ -70,6 +71,7 @@ beforeEach(() => {
 	writes = []
 	slow = 0
 	down = false
+	there = {}
 	reloads = 0
 })
 
@@ -126,6 +128,29 @@ test("a child in use whose settings are gone from the device gets their own leve
 		expect(loadSettings()).toMatchObject({ name: "Juno", current: { level: "g4" } })
 		expect(setupOf(loadSettings()).done).toBe(true)
 	}
+})
+
+test("settings gone while the server is away are taken from it later, never written over it", async () => {
+	account.waitFor(2000)
+	await account.openAccount()
+	const own = {
+		...DEFAULT_SETTINGS,
+		name: "Juno",
+		rate: 0.5,
+		current: { level: "g4", unit: 3, week: 2 },
+		setup: { done: true, starts: { g4: "g4-m03" } },
+	}
+	there = { settings: own }
+	localStorage.removeItem(STORED.settings)
+	account.pretendAccount({ _tag: "SignedOut", reachable: false, was: null })
+	down = true
+	await account.openAccount()
+	down = false
+	writes = []
+	await run(account.sendWork)
+	expect(writes).toEqual([])
+	await run(account.catchUp)
+	expect(loadSettings()).toMatchObject({ rate: 0.5, current: own.current, setup: own.setup })
 })
 
 test("Reset settings leaves a signed-in child's name and level alone", async () => {

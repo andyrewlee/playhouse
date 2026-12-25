@@ -18,6 +18,8 @@ import {
 	newDevice,
 	readDevice,
 	DEVICE_KEY,
+	fingerprint,
+	STORED,
 	unsent,
 	type Device,
 } from "./Device"
@@ -282,12 +284,17 @@ export const openAccount = async (): Promise<void> => {
 	if (!served()) return
 	const kept = readDevice()
 	if (kept !== null && kept.kid !== null) {
+		let device: Device = kept
 		// Settings that are missing here come from the server, or at least with the kid's name and level.
 		if (!setupOf(loadSettings()).done)
-			await live(activate(kept, kept.kid, false).pipe(Effect.timeout(patience))).catch(() =>
-				nameKid(kept),
-			)
-		if (state._tag === "SignedOut") become({ _tag: "SignedIn", device: kept })
+			await live(activate(kept, kept.kid, false).pipe(Effect.timeout(patience))).catch(() => {
+				nameKid(kept)
+				// Only a stand-in until the server answers: sent, it would be written over the kid's own.
+				const settings = fingerprint(localStorage.getItem(STORED.settings) ?? "")
+				device = { ...kept, sent: { ...kept.sent, settings } }
+				keepDevice(device)
+			})
+		if (state._tag === "SignedOut") become({ _tag: "SignedIn", device })
 		return
 	}
 	const slow = await live(
