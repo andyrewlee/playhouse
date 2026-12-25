@@ -41,7 +41,7 @@ About 10 minutes.
 
 **Do:** Your child sticks the tape up the door frame and marks 0 at shoulder height. With the ruler, they mark every 5 cm, counting 1 to 10 going up. Stick the "water freezes" label next to 0.
 
-**Say:** "Water freezes at 0 °C, and it can get colder than that. How should we write the marks under the 0?"
+**Say:** "Water freezes at 0 °C, and it can get colder than that. How should we write the marks under the 0?" If they say "Water freezes at 32", they're right too: that is Fahrenheit, a different scale with its 0 in another place.
 
 **Your child:** Many children write 1, 2, 3 going down too. Ask "If both sides say 3, how does the weather reporter tell 3 above from 3 below?" They usually suggest the little line. Write −1, −2, down to −10 together.
 

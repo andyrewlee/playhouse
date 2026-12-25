@@ -162,4 +162,4 @@ Your child picks one statistical question about the family, such as "How many mi
 
 ## Connect to life
 
-On the drive to school, ask "Is 'How long does this drive take?' a statistical question?" (Yes, if you mean every school day: traffic changes it.) When the weather app shows a week of highs, or the coach reads out everyone's lap times, ask your child "What statistical question does that answer, and what units is it in?"
+On a trip you make often, ask "Is 'How long does this trip take?' a statistical question?" (Yes, if you mean every time you go: traffic changes it.) When the weather app shows a week of highs, or the coach reads out everyone's lap times, ask your child "What statistical question does that answer, and what units is it in?"

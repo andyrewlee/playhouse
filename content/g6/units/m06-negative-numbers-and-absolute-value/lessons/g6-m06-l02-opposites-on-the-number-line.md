@@ -71,7 +71,7 @@ About 10 minutes.
 
 **Do:** Teddy is a kid who is always sure. Write Teddy's two claims on paper: "The opposite of a number is always negative." and "−(−5) is −5, because two minus signs make it extra negative."
 
-**Say:** "Teddy sounds very sure. Is Teddy right? Find a number that proves each claim wrong, and show Teddy with the coin."
+**Say:** "Teddy sounds very sure. Is Teddy right? Find a number that proves each claim wrong, and show it with the coin."
 
 **Your child:** For the first: "The opposite of −4 is 4, that's positive. And the opposite of 0 is 0." For the second: "Two jumps bring the coin back, so −(−5) is 5." If your child agrees with Teddy on the first claim, ask "Put the coin on −4 and jump it. Which side of 0 is it on now?"
 
@@ -153,7 +153,7 @@ Shuffle each pile. Each player holds 2 flip cards. On your turn, flip the top nu
 
 **You need:** masking tape on the floor in a hallway, with 0 in the middle and marks a big step apart from −6 to 6
 
-One player is the caller. The caller stands on any mark and calls "Twin!", and the other player has 3 seconds to stand on the opposite mark. Then the caller calls "Twin of the twin!" or "Twin of the twin of the twin!", and the runner moves to where that lands, or stays put if it lands where they already are. A correct landing in time scores a point. After 6 calls, switch roles. Most points wins. Standing still at the right moment is the trickiest move to get right.
+One player is the caller. The caller stands on any mark and calls "Twin!", and the other player has 3 seconds to stand on the opposite mark. Then the caller calls "Twin of the twin!" or "Twin of the twin of the twin!", and the runner moves to where that lands, or stays put if it lands where they already are. A correct landing in time scores a point. After 6 calls, switch roles. Most points wins. Standing still at the right moment is the trickiest move to get right. It works just as well with a finger or a coin on the paper line.
 
 ## Connect to life
 

@@ -40,7 +40,7 @@ Build a data set of 8 values together on the number line and find the range, the
 
 **You need:** a tape measure or a stopwatch, paper and a pencil
 
-Your child picks a question about home that takes a week to answer, such as "How long do our showers take?" or "How many minutes late is the school bus?", decides exactly how and in what units to measure, and collects at least 10 values over the week, writing down anything unusual on the day it happens. At the end of the week they write a report with all four parts of a summary and a display (a histogram, box plot or dot plot) and present it at dinner. Ask "Did anything surprise you? Can your notes from that day explain it?"
+Your child picks a question about home that takes a week to answer, such as "How long do our showers take?" or "How many minutes late is our bus?", decides exactly how and in what units to measure, and collects at least 10 values over the week, writing down anything unusual on the day it happens. At the end of the week they write a report with all four parts of a summary and a display (a histogram, box plot or dot plot) and present it at dinner. Ask "Did anything surprise you? Can your notes from that day explain it?"
 
 **Make it easier:** Collect 8 values and report the count, what was measured and the median.
 
