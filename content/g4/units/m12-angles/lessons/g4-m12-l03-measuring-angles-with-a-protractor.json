@@ -67,7 +67,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "To measure an angle, put the protractor's center mark on the vertex and the zero line on a ray. Read the scale that starts at 0 on that ray.", "show": [{"text": "center mark on the vertex"}, {"text": "zero line on a ray"}, {"text": "start at 0"}]},
+      {"type": "show", "say": "To measure an angle, put the protractor's center mark on the vertex and its zero line on a ray. A protractor has two scales. The outer one starts at 0 on the left, and the inner one starts at 0 on the right.", "show": [{"model": {"kind": "protractor", "rays": [0, 60]}}, {"text": "start at the 0 on your ray"}]},
       {
         "type": "choose",
         "say": "Where does the protractor's center mark go?",
@@ -80,33 +80,47 @@
       },
       {
         "type": "choose",
-        "say": "A ray lies on 0 of the outer scale. The other ray crosses 50 on the outer scale and 130 on the inner scale. How big is the angle?",
-        "options": [{"text": "130°"}, {"text": "50°"}, {"text": "180°"}],
+        "say": "Read the protractor. How big is this angle?",
+        "look": {"model": {"kind": "protractor", "rays": [0, 50]}},
+        "options": [{"text": "130°"}, {"text": "50°"}, {"text": "60°"}],
         "answer": 1,
         "hints": [
-          "Which scale has its 0 on the first ray?",
-          "Follow that same scale from 0 to the second ray. Which number does it reach?"
+          "One ray lies on a 0. Is that 0 on the outer scale or the inner scale?",
+          "Follow that same scale from 0 to the other ray. Which number does it reach?"
         ]
       },
-      {"type": "show", "say": "Before you measure, look. This angle is wider than a square corner, so it must be more than 90°. That tells you which scale to read.", "show": [{"model": {"kind": "angle", "degrees": 140}}, {"text": "wider than a square corner: more than 90°"}]},
       {
         "type": "choose",
-        "say": "Before measuring, you see the angle is wider than a right angle. The two scales read 65 and 115. What does the angle measure?",
-        "options": [{"text": "65°"}, {"text": "90°"}, {"text": "115°"}],
+        "say": "This angle opens to the right. The short marks are for the fives. How big is it?",
+        "look": {"model": {"kind": "protractor", "rays": [180, 145]}},
+        "options": [{"text": "35°"}, {"text": "145°"}, {"text": "45°"}],
+        "answer": 0,
+        "hints": [
+          "Find the 0 on the ray that lies flat on the right. Which scale is it on?",
+          "Follow the inner numbers up from 0. Which two tens is the other ray between?"
+        ]
+      },
+      {"type": "show", "say": "Before you read a number, look at the angle. This one is wider than a square corner, so it must be more than 90°. That tells you which scale to read.", "show": [{"model": {"kind": "protractor", "rays": [0, 140]}}, {"text": "wider than a square corner: more than 90°"}]},
+      {
+        "type": "choose",
+        "say": "Look first, then read. How big is this angle?",
+        "look": {"model": {"kind": "protractor", "rays": [180, 65]}},
+        "options": [{"text": "65°"}, {"text": "75°"}, {"text": "115°"}],
         "answer": 2,
         "hints": [
-          "A right angle is 90°. Is a wider angle more or less than 90°?",
-          "Which of the two numbers is more than 90?"
+          "Is it narrower or wider than a square corner? So is it less or more than 90°?",
+          "The flat ray is on the right. Start at the 0 there and follow the inner numbers to the other ray."
         ]
       },
       {
         "type": "choose",
-        "say": "The angle is narrower than a right angle. The two scales read 40 and 140. What does the angle measure?",
-        "options": [{"text": "140°"}, {"text": "40°"}, {"text": "100°"}],
+        "say": "Teddy says this angle is 100°. What happened?",
+        "look": {"model": {"kind": "protractor", "rays": [0, 80]}},
+        "options": [{"text": "Nothing went wrong. It is 100°."}, {"text": "Teddy read the wrong scale. It is 80°."}, {"text": "Teddy read the wrong scale. It is 90°."}],
         "answer": 1,
         "hints": [
-          "Is a narrower angle more or less than 90°?",
-          "Which of the two numbers is less than 90?"
+          "Which scale has its 0 on the flat ray, the outer one or the inner one?",
+          "Is the angle a little narrower or a little wider than a square corner? Which number fits?"
         ]
       },
       {
@@ -125,12 +139,24 @@
       },
       {
         "type": "choose",
-        "say": "Sam lined up a ray with 20 on the scale, not with 0. The other ray crosses 85 on the same scale. How big is the angle?",
-        "options": [{"text": "65°"}, {"text": "85°"}, {"text": "105°"}],
+        "say": "Sam didn't put a ray on 0. How big is Sam's angle?",
+        "look": {"model": {"kind": "protractor", "rays": [20, 85]}},
+        "options": [{"text": "85°"}, {"text": "105°"}, {"text": "65°"}],
+        "answer": 2,
+        "hints": [
+          "Read both rays on the outer scale. Where does each one cross?",
+          "The angle is how far it is from one reading to the other. How can you find that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Neither ray is on 0 here. How big is this angle?",
+        "look": {"model": {"kind": "protractor", "rays": [50, 170]}},
+        "options": [{"text": "120°"}, {"text": "170°"}, {"text": "130°"}],
         "answer": 0,
         "hints": [
-          "Sam started counting at 20 instead of 0. How many degrees are there from 20 to 85?",
-          "What is 85 - 20?"
+          "Read both rays on the same scale. Which two numbers do they cross?",
+          "Take the smaller reading away from the bigger one."
         ]
       },
       {

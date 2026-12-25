@@ -109,6 +109,7 @@
       {
         "type": "equation",
         "say": "A full turn of 360° is cut into slices. The slices you know make 250°. What angle is the rest?",
+        "look": {"model": {"kind": "split-angle", "degrees": [250, 110], "angles": ["250°", "?"]}},
         "a": 360,
         "b": 250,
         "op": "-",
@@ -133,6 +134,7 @@
       {
         "type": "equation",
         "say": "A skater turns 90°, then keeps turning until the whole turn is 360°. How many more degrees did the skater turn?",
+        "look": {"model": {"kind": "split-angle", "degrees": [90, 270], "angles": ["90°", "?"]}},
         "a": 90,
         "b": 270,
         "op": "+",
