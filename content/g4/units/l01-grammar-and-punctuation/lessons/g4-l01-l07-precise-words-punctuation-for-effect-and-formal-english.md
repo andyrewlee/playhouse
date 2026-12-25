@@ -12,7 +12,7 @@ This lesson moves from "Is it correct?" to "Is it the best choice?" "The dog wen
 
 About 8 minutes.
 
-- Put three similar cups on a far counter, such as a blue cup, a green cup and a measuring cup.
+- Clear a path to a door in the room.
 - On a paper strip, write: "The nice dog went across the yard and got the thing."
 - On a second strip, write: "I opened the closet door and saw a huge spider" with no end mark.
 - Cut 6 small squares of paper and draw a mark on each: two exclamation points, two ellipses (...), a period and a question mark.
@@ -21,7 +21,7 @@ About 8 minutes.
 
 ## Questions to ask
 
-- **Warm-up:** "Could you get me the thing over there?" (Point vaguely.) "Why didn't that work?"
+- **Warm-up:** "How many ways can a person go to a door?"
 - **Ask, don't tell:** "What picture do you see for 'The dog went across the yard'? What about 'The dog limped across the yard'?" "Why do you think an author would put three dots right before a surprise?" "Would you talk to the principal the same way you talk to your best friend? What would change?"
 - **If your child is stuck:** Point at one vague word and ask "What exactly did it look like, sound like or do?" Offer two choices if needed: "Did the dog trot or dash?" For formal or informal, ask "Who is listening, and do you know them well?"
 - **When they get it right:** "How do you know your word is better than went?" Then "What if every sentence ended with an exclamation point?"
@@ -29,13 +29,13 @@ About 8 minutes.
 
 ## Day 1: Teach
 
-### Step 1. Fetch: bring me the thing (3 min)
+### Step 1. Act: I went to the door (3 min)
 
-**Do:** From across the room, point vaguely at the counter and ask your child to bring you "the thing." When they bring the wrong cup, shake your head and send them back once more.
+**Do:** Tiptoe to the door, then stomp back, saying "I went to the door" in the same flat voice each time. Your child gives you one word for each trip. Then they cross three ways and you find the word.
 
-**Say:** "What words would have gotten me the right one on the first try?"
+**Say:** "'I went to the door' was true both times. Which word would let someone see it who wasn't here?"
 
-**Your child:** "You should have said the green cup!" Say: "Exactly. Today we hunt for exact words."
+**Your child:** "You tiptoed! You stomped!" If they say "You walked funny," ask: "Funny how? One word." Then: "Exactly. Today we hunt for exact words."
 
 ### Step 2. Upgrade: cover the vague words (8 min)
 
@@ -73,7 +73,7 @@ About 8 minutes.
 
 **Say:** "Same news, two listeners. What words, punctuation and greeting changed?"
 
-**Your child:** "To my friend: Guess what?! We got a PUPPY! For the class: Good morning. I would like to share some news. My family adopted a puppy last weekend." If the class version still says "super awesome," ask: "Would the principal say that in a speech?"
+**Your child:** "To my friend: Guess what?! We got a PUPPY! For the class: Good morning. I would like to share some news. We brought home a puppy last weekend." If the class version still says "super awesome," ask: "Would the principal say that in a speech?"
 
 ## Day 2: Practice
 
@@ -112,7 +112,7 @@ On the app's word screens, your child says what picture each choice makes before
 
 ### Refine the robot's instructions (7 min)
 
-**You need:** the cups from Step 1, a book, paper and a pencil
+**You need:** three similar cups on a far counter (one of them green), a book, paper and a pencil
 
 Your child writes instructions for a robot (you) to move the green cup onto the book. Version 1 uses only vague words: "Go over there. Get the thing. Put it on the other thing." Follow them exactly and get it wrong in a funny way. Version 2 uses precise words: "Walk three steps to the counter. Pick up the green cup with your right hand. Set it on top of the red book." Run it again, then compare the two versions word by word.
 

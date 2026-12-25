@@ -40,7 +40,7 @@ About 10 minutes.
 
 **Say:** "Every piece you keep has to pass three questions. Who or what? Did what? Is the thought finished?"
 
-**Your child:** A common first try is "Walk the dog. After school. Don't let him eat the cake. Is for Grandma." Point at "After school." and "Is for Grandma.": "Who did what here?" The only split that works is "Don't let him eat. The cake is for Grandma." Ask: "Poor dog. What words would let him have dinner?" (Don't let him eat the cake. It is for Grandma.)
+**Your child:** A common first try is "Walk the dog. After school. Don't let him eat the cake. Is for Grandma." Point at "After school." and "Is for Grandma.": "Who did what here?" The only split that works is "Don't let him eat. The cake is for Grandma." Ask: "Poor dog. What words would let him have dinner?" (Don't let him eat the cake. It is for Grandma.) A sharp child may move an earlier cut: "Walk the dog. After school, don't let him eat." That works too, and it's one more thing the note leaves you guessing.
 
 **Tip:** "Walk the dog" and "Call me" are complete. In a command the subject is you, even though it isn't written.
 

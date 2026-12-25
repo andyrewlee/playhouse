@@ -12,14 +12,14 @@ Relative words turn choppy writing smooth: "I have a cousin. She lives on a farm
 
 About 8 minutes.
 
-- On a sheet of paper, write four phrases in a square: "the girl who skates", "the town where Grandma grew up", "the dog that ate my sock", "the day when it snowed".
+- On a sheet of paper, write four riddles: "a thing that has teeth but never bites", "a place where people whisper", "a person who carries letters all day", "the day when you turn a year older".
 - On paper strips, write two pairs: "I have a friend. She speaks three languages." and "This is the lake. We swim there in July."
 - On 8 index cards, write one word each: who, whose, whom, which, that, where, when, why.
-- Find a family photo with a few people and a place in it. Have scissors, tape, a pencil and lined paper ready.
+- Find a photo with a few people and a place in it: your own, or one from a book or magazine. Have scissors, tape, a pencil and lined paper ready.
 
 ## Questions to ask
 
-- **Warm-up:** "Which of these four phrases doesn't belong? Why?" Any answer with a reason counts.
+- **Warm-up:** "I'm thinking of a place where shoes come off. Where am I?" Any place that fits counts.
 - **Ask, don't tell:** "What is the difference between 'the girl who dog barked' and 'the girl whose dog barked'?" "Grandpa says, 'This is the park when we play.' Is Grandpa right? Which word would you use?" "Why do you think we say 'the boy who won' but 'the bike that won'?"
 - **If your child is stuck:** Put a finger on the noun right before the blank and ask, "Is it a person, a thing, a place, a time, a reason, or does something belong to it?" For who and whom, ask, "Would he fit there, or him?"
 - **When they get it right:** "How do you know it's whose and not who?" Then "What if the noun were a place instead of a person? Show me what changes."
@@ -27,13 +27,13 @@ About 8 minutes.
 
 ## Day 1: Teach
 
-### Step 1. Odd one out: four phrases (4 min)
+### Step 1. Riddles: a thing that, a place where (4 min)
 
-**Do:** Show the four phrases. Ask which one doesn't belong.
+**Do:** Read the four riddles aloud, one at a time. Then your child makes one up for you.
 
-**Say:** "Every one of these could be the odd one out. Pick one and tell me why."
+**Say:** "I'm thinking of a thing that has teeth but never bites. What is it?" After all four: "Look at the little word after thing, place, person and day. Why do you think it changes?"
 
-**Your child:** "The girl who skates, because it's the only person." Or "The day when it snowed, because it's about time." Take any reason, then ask: "Look at the little word after the noun in each one. Why do you think it changes?"
+**Your child:** "A comb!" (or a zipper, or a saw), a library, a mail carrier, a birthday. Any answer that fits is right. For the little words: "It's who because it's a person." If they shrug, swap two: "a person where carries letters". They'll hear it.
 
 ### Step 2. Snip: two sentences become one (7 min)
 
@@ -66,7 +66,7 @@ About 8 minutes.
 
 ### Step 5. Describe: the photo in one rich sentence (8 min)
 
-**Do:** Your child secretly picks one person in the family photo and writes one sentence about them that uses two different relative words. You guess who it is. Then you write one for them to guess.
+**Do:** Your child secretly picks one person in the photo and writes one sentence about them that uses two different relative words. You guess who it is. Then you write one for them to guess.
 
 **Say:** "Use the words to make your clue exact. Which word fits a place? Which fits something that belongs to them?"
 

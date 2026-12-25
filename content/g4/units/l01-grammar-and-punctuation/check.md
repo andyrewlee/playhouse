@@ -3,6 +3,7 @@
 ## How to run the check
 
 - Do the check after the last lesson, on days when your child is rested. There are 30 items, so run it over three sittings of about 15 minutes each: items 1 to 10 on one day, items 11 to 20 on the next and items 21 to 30 on a third.
+- If your child writes slowly, do five items a day, about 15 minutes each time. Your child writes only the dictation and the items about capitals, commas and quotation marks. For the rest they say the answer and you write it down.
 - Call it a game, not a test: "Let's show off all the sentence tools we learned." Sit side by side.
 - You need: lined paper and a pencil, a children's dictionary, and the story The Bridge Contest from lesson 5.
 - Read each item in your normal voice. Items that say "Say this twice" are dictation: read the words aloud and your child writes them, with no punctuation spoken.

@@ -30,9 +30,9 @@ About 8 minutes.
 
 ### Step 1. Mystery: the case of the vanished cookies (4 min)
 
-**Do:** Lead your child to the crumbs. Tell the story in a detective voice.
+**Do:** Lead your child to the crumbs and line up the stuffed animals. Tell the story in a detective voice.
 
-**Say:** "Yesterday at 3:00, the last four cookies vanished. Everyone in this house is a suspect. Nobody can say what they did all day, but they can say what they were doing at exactly 3:00. What would you ask them?"
+**Say:** "Yesterday at 3:00, the last four cookies vanished. You're the detective, and these are the suspects. Nobody can say what they did all day, but they can say what they were doing at exactly 3:00. What would you ask them?"
 
 **Your child:** "What did you do?" Push for the moment: "Not all day. Right at 3:00, what were you in the middle of?"
 
