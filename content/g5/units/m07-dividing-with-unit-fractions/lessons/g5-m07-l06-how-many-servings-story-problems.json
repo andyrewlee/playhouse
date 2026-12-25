@@ -79,7 +79,7 @@
         "answer": 2,
         "hints": [
           "Is the ribbon shared among people, or are we counting how many pieces fit?",
-          "Counting pieces of 1/2 meter in 5 meters means dividing 5 by the piece size."
+          "Finding how many 1/3 cup servings are in 2 cups was 2 ÷ (1/3). Say this one the same way."
         ]
       },
       {
@@ -89,7 +89,7 @@
         "answer": 0,
         "hints": [
           "How many 1/2 meter pieces fit in one meter?",
-          "There are 5 meters. Multiply 5 by the pieces in each meter."
+          "A 3 meter ribbon would make 6 pieces, because each meter makes 2. How many do 5 meters make?"
         ]
       },
       {
@@ -98,7 +98,7 @@
         "model": {"kind": "number-line", "from": 0, "to": 3, "parts": 4, "point": 2.5},
         "hints": [
           "How many pieces come from the first meter?",
-          "8 pieces use up 2 meters. How far do 2 more pieces reach?"
+          "Two meters use twice as many pieces. How many more pieces do you need to reach 10?"
         ]
       },
       {
@@ -108,7 +108,7 @@
         "answer": 1,
         "hints": [
           "How many days does one can last?",
-          "Each can lasts the same number of days. There are 3 cans."
+          "2 cans would last 4 + 4 days. How long do 3 cans last?"
         ]
       },
       {
@@ -123,7 +123,7 @@
         ],
         "hints": [
           "Is an amount being split among people or parts, or are we counting pieces of one size?",
-          "In a how-many-fit story, the question asks how many pieces of a given size there are."
+          "4 friends share 1/3 of a pie is sharing. How many 1/3 cup scoops fill 4 cups is how many fit. Which is each card like?"
         ]
       },
       {
@@ -133,7 +133,7 @@
         "answer": 2,
         "hints": [
           "Is the question asking for bags or for cups?",
-          "How many 1/4 cup bags fill one cup? Then think about 4 cups."
+          "How many bags does one cup fill? What about 4 cups?"
         ]
       },
       {

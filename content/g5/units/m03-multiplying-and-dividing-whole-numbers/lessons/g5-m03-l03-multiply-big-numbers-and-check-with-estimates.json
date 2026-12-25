@@ -75,7 +75,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "Estimate first with friendly numbers. 1,436 × 27 is about 1,400 × 30, which is 42,000. The exact product, 38,772, is close to the estimate, so it makes sense.", "show": [{"text": "Estimate: 1,400 × 30 = 42,000"}, {"text": "Exact: 1,436 × 27 = 38,772"}, {"text": "Close to the estimate, so it makes sense"}]},
+      {"type": "show", "say": "Estimate first with friendly numbers. 1,982 × 31 is about 2,000 × 30, which is 60,000. The exact product, 61,442, is close to the estimate, so it makes sense.", "show": [{"text": "Estimate: 2,000 × 30 = 60,000"}, {"text": "Exact: 1,982 × 31 = 61,442"}, {"text": "Close to the estimate, so it makes sense"}]},
       {
         "type": "choose",
         "say": "Which is the best estimate for 3,912 × 48?",
@@ -83,7 +83,7 @@
         "answer": 0,
         "hints": [
           "Round 3,912 to the nearest thousand and 48 to the nearest ten.",
-          "Is 3,912 closer to 3,000 or to 4,000? Is 48 closer to 40 or to 50?"
+          "2,890 × 61 is about 3,000 × 60, or 180,000. Do the same with these numbers."
         ]
       },
       {
@@ -95,8 +95,8 @@
         "options": [38772, 12924, 37772],
         "answer": 38772,
         "hints": [
-          "First row: 1,436 × 7. Second row: 1,436 × 2 tens, with a 0 in the ones place.",
-          "1,436 × 7 = 10,052 and 1,436 × 20 = 28,720. Add the rows."
+          "You need two rows. What do you multiply 1,436 by in each one?",
+          "Check with an estimate: about 1,400 × 30. Is the sum of your rows close to that?"
         ]
       },
       {
@@ -108,8 +108,8 @@
         "options": [44616, 2496, 45616],
         "answer": 44616,
         "hints": [
-          "Three rows: 312 × 3, then 312 × 4 tens, then 312 × 1 hundred.",
-          "The rows are 936, 12,480 and 31,200. Add all three, lined up on the right."
+          "143 has three digits, so you need three rows. How many zeros does each row start with?",
+          "For 21 × 112, the rows are 42, 210 and 2,100. Line up your three rows on the right, then add."
         ],
         "praise": "Three rows, with one placeholder zero and then two."
       },
@@ -133,8 +133,8 @@
         "options": [30960, 3096, 29960],
         "answer": 30960,
         "hints": [
-          "Estimate first: about 200 boxes of about 150 crayons.",
-          "Multiply 215 × 4, then 215 × 4 tens, then 215 × 1 hundred, and add the rows."
+          "Estimate first: about how many boxes, times about how many crayons?",
+          "144 has three digits, so there are three rows. Start them with no zero, one zero and two zeros."
         ]
       },
       {
@@ -147,7 +147,7 @@
         "answer": 90252,
         "hints": [
           "First row: 2,507 × 6. Watch the 0 in the tens place.",
-          "Second row: 2,507 × 3 tens, with a 0 in the ones place. Add 15,042 and the second row."
+          "Now the second row, 2,507 × 3 tens. Write the 0 first, then add your two rows."
         ]
       },
       {

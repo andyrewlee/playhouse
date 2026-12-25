@@ -69,7 +69,7 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "The standard algorithm multiplies one place at a time, from right to left. Write the ones digit of each product in its place and carry the tens to the next place. Add the carried digit after you multiply.", "show": [{"text": "347 × 6"}, {"text": "6 × 7 ones = 42 ones: write 2, carry 4"}, {"text": "6 × 4 tens = 24 tens, + 4 = 28 tens: write 8, carry 2"}, {"text": "6 × 3 hundreds = 18 hundreds, + 2 = 20 hundreds"}, {"text": "347 × 6 = 2,082"}]},
+      {"type": "show", "say": "The standard algorithm multiplies one place at a time, from right to left. Write the ones digit of each product in its place and carry the tens to the next place. Add the carried digit after you multiply.", "show": [{"text": "258 × 3"}, {"text": "3 × 8 ones = 24 ones: write 4, carry 2"}, {"text": "3 × 5 tens = 15 tens, + 2 = 17 tens: write 7, carry 1"}, {"text": "3 × 2 hundreds = 6 hundreds, + 1 = 7 hundreds"}, {"text": "258 × 3 = 774"}]},
       {
         "type": "choose",
         "say": "In 6 × 347, the first step is 6 × 7 = 42. What do you write in the ones place, and what do you carry?",
@@ -77,7 +77,7 @@
         "answer": 1,
         "hints": [
           "42 is made of tens and ones. How many tens and how many ones?",
-          "Only ones can stay in the ones place. Where do the tens go?"
+          "In 258 × 3, the first step made 24. We wrote 4 and carried 2. Do the same with 42."
         ],
         "praise": "You kept the ones in the ones place and carried the tens."
       },
@@ -91,7 +91,7 @@
         "answer": 2190,
         "hints": [
           "Start with 5 × 8 ones. What do you write, and what do you carry?",
-          "5 × 3 tens is 15 tens. Did you add the tens you carried before you wrote the tens digit?"
+          "Now the tens, then the hundreds. Add what you carried after each multiplication."
         ],
         "praise": "You added every carried digit after multiplying."
       },
@@ -104,8 +104,8 @@
         "options": [4256, 4206, 42056],
         "answer": 4256,
         "hints": [
-          "7 × 8 = 56. Which digit do you write, and which do you carry to the tens?",
-          "7 × 0 tens is 0 tens. Now add the tens you carried. What goes in the tens place?"
+          "Start with 7 × 8 ones. Which digit do you write, and which do you carry?",
+          "Now the tens place. What is 7 × 0? Did you add what you carried?"
         ],
         "praise": "Times zero is zero, plus what you carried. You kept the zero from tricking you."
       },
@@ -116,7 +116,7 @@
         "answer": 2,
         "hints": [
           "What is the 3 in 2,356 worth? What is 4 times that?",
-          "4 × 3 hundreds is 12 hundreds. Which choice has 12 hundreds written as a number?"
+          "3 × 1,245 is 3,000 + 600 + 120 + 15. Each part keeps its own zeros. Do the same here."
         ]
       },
       {
@@ -128,8 +128,8 @@
         "options": [27666, 27606, 2766],
         "answer": 27666,
         "hints": [
-          "9 × 4 = 36: write 6 and carry 3. Then 9 × 7 tens is 63 tens, plus the 3 you carried. What do you write?",
-          "There is a 0 in the hundreds place. 9 × 0 is 0, but you still add the hundreds you carried."
+          "Start with 9 × 4 ones, then 9 × 7 tens. Did you add what you carried?",
+          "4 × 206 is 824. The 0 tens became 2 tens, because 2 was carried. Watch for that here."
         ]
       },
       {
@@ -138,8 +138,8 @@
         "options": [{"text": "She forgot to add the carried digits"}, {"text": "She multiplied by 4 instead of 3"}, {"text": "Nothing, 1,285 is right"}],
         "answer": 0,
         "hints": [
-          "Solve it yourself, one place at a time. 3 × 5 = 15: what do you write and carry?",
-          "3 × 6 tens is 18 tens. Add the 1 ten you carried. Did Ava write 8 or 9 in the tens place?"
+          "Solve it yourself, one place at a time. Write what you carry each time.",
+          "Compare your tens digit with Ava's. What is different, and why?"
         ],
         "praise": "You checked each place and found the missing carried digits."
       },

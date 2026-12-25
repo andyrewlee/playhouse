@@ -69,7 +69,7 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "Brackets and braces are bigger parentheses. When groups sit inside groups, start with the innermost one and work out.", "show": {"text": "2 × [5 + (3 × 4)]"}},
+      {"type": "show", "say": "Brackets and braces are bigger parentheses. When groups sit inside groups, start with the innermost one and work out.", "show": {"text": "4 × [1 + (6 ÷ 2)]"}},
       {
         "type": "choose",
         "say": "In 2 × [5 + (3 × 4)], which part do you work out first?",
@@ -77,7 +77,7 @@
         "answer": 2,
         "hints": [
           "Which grouping symbols are inside the brackets?",
-          "The parentheses are innermost. What is inside the parentheses?"
+          "In 4 × [1 + (6 ÷ 2)], you would start with 6 ÷ 2, because it is the innermost group."
         ]
       },
       {
@@ -86,8 +86,8 @@
         "options": [{"numeral": 34}, {"numeral": 52}, {"numeral": 22}],
         "answer": 0,
         "hints": [
-          "Start inside the parentheses. What is 3 × 4?",
-          "Now add 5 to that inside the brackets. Then multiply by 2."
+          "Which group is innermost? What is it worth?",
+          "4 × [1 + (6 ÷ 2)] is 4 × [1 + 3], then 4 × 4. Take the same steps here."
         ]
       },
       {
@@ -97,7 +97,7 @@
         "answer": 2,
         "hints": [
           "What is inside the parentheses?",
-          "Find 3 times that inside the brackets. Then take the result away from 20."
+          "30 - [2 × (4 + 1)] is 30 - [2 × 5], then 30 - 10. Take the same steps here."
         ]
       },
       {
@@ -107,7 +107,7 @@
         "answer": 1,
         "hints": [
           "Which grouping symbols are innermost?",
-          "Find 1 + 3, then 2 times that. Divide 40 by the result."
+          "{36 ÷ [3 × (1 + 2)]} is {36 ÷ [3 × 3]}, then 36 ÷ 9. Take the same steps here."
         ]
       },
       {
@@ -116,8 +116,8 @@
         "options": [{"text": "[3 × 2 + 4] × 2"}, {"text": "3 × [2 + (4 × 2)]"}, {"text": "3 × [(2 + 4) × 2]"}],
         "answer": 1,
         "hints": [
-          "Work out each one from the inside out. What does [3 × 2 + 4] × 2 equal?",
-          "In 3 × [2 + (4 × 2)], what is 4 × 2? What is 2 plus that?"
+          "Work out each one from the inside out. Write each step as you go.",
+          "Inside a group with no smaller group, multiply before you add. [2 × 5 + 1] is 11."
         ]
       },
       {
@@ -125,8 +125,8 @@
         "say": "Put the steps for 2 × [9 - (1 + 3)] in order, from the start to the value.",
         "items": [{"text": "2 × [9 - (1 + 3)]"}, {"text": "2 × [9 - 4]"}, {"text": "2 × 5"}, {"text": "10"}],
         "hints": [
-          "Which step works out the parentheses?",
-          "Each step is shorter than the one before. Which step has only one sign left?"
+          "Which card still has every number? That is where you start.",
+          "Each step has one sign fewer than the step before. Count the signs on each card."
         ]
       },
       {

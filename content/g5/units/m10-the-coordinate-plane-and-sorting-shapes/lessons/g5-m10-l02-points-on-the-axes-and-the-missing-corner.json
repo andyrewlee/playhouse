@@ -95,7 +95,7 @@
         "answer": 1,
         "hints": [
           "A point on the x-axis hasn't moved up at all. What is its y-coordinate?",
-          "The y-coordinate is the second number. Which pair has a 0 in second place?"
+          "(4, 0) is on the x-axis: 4 across and no way up. Which card is like that?"
         ]
       },
       {
@@ -105,7 +105,7 @@
         "answer": 2,
         "hints": [
           "A point on the y-axis hasn't moved along the x-axis at all. What is its x-coordinate?",
-          "The x-coordinate is the first number. Which pair has a 0 in first place?"
+          "(0, 6) is on the y-axis: no way across and 6 up. Which card is like that?"
         ]
       },
       {
@@ -116,7 +116,7 @@
         "answer": 0,
         "hints": [
           "Which coordinate is the same for both points, and which one changes?",
-          "How far is it along the x-axis from 2 to 9?"
+          "(1, 4) and (6, 4) are 5 units apart, because it is 5 from 1 to 6. Do the same here."
         ]
       },
       {
@@ -126,7 +126,7 @@
         "answer": 2,
         "hints": [
           "Which coordinate stays the same, and which one changes?",
-          "Count up the y-axis from 1 to 8. How many units is that?"
+          "(2, 3) and (2, 9) are 6 units apart, because it is 6 from 3 to 9. Do the same here."
         ]
       },
       {
@@ -136,8 +136,8 @@
         "options": [{"text": "(1, 5)"}, {"text": "(5, 1)"}, {"text": "(6, 6)"}],
         "answer": 0,
         "hints": [
-          "The missing vertex is straight above the point on the left. Which coordinate will it share with that point?",
-          "The point on the left is (1, 2) and the top point is (6, 5). What does the missing vertex share with each one?"
+          "The missing vertex is straight above the point on the left. What stays the same when you go straight up?",
+          "It is also level with the top point. What do two points on the same level share?"
         ]
       },
       {
@@ -146,7 +146,7 @@
         "model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 2, "y": 9}]},
         "hints": [
           "The missing corner is straight above (2, 3). Which number does it share with that point?",
-          "It is level with (8, 9). How high up is it?"
+          "It is also level with (8, 9). Which number do those two points share?"
         ]
       },
       {
@@ -161,7 +161,7 @@
         ],
         "hints": [
           "Look for the 0 in each pair. Is it the first number or the second?",
-          "A 0 in first place means no travel along the x-axis, so the point stays on the y-axis."
+          "(3, 0) is 3 across and no way up, so it is on the x-axis. Which is each card like?"
         ]
       },
       {

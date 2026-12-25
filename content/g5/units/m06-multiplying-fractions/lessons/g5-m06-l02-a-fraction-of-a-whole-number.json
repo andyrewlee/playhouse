@@ -109,7 +109,7 @@
         "answer": 1,
         "hints": [
           "Split 12 into 3 equal parts. How big is each part?",
-          "You take 2 of those parts. How much is that?"
+          "Think back to the beans. (2/3) × 6 was 2 parts of 2. How big are the parts of 12?"
         ]
       },
       {
@@ -118,7 +118,7 @@
         "model": {"kind": "number-line", "from": 0, "to": 16, "parts": 1, "point": 12},
         "hints": [
           "Split the line from 0 to 16 into 4 equal parts. How long is each part?",
-          "Each part is 4. Start at 0 and take 3 of those parts. Where do you land?"
+          "1/4 of 16 is one part. How many parts do you need for 3/4?"
         ]
       },
       {
@@ -128,7 +128,7 @@
         "answer": 0,
         "hints": [
           "Draw 4 bars and split each bar into thirds. How many thirds do you take from each bar?",
-          "Count all the thirds you took from the 4 bars. Each piece is a third."
+          "(3/4) × 2 is 3 fourths from each of 2 bars, so 6/4. Do the same with thirds."
         ]
       },
       {
@@ -138,7 +138,7 @@
         "answer": 2,
         "hints": [
           "The bottom number says how many equal parts. Which number do you divide by?",
-          "The top number says how many parts you take. Which number do you multiply 5 by?"
+          "(2/3) × 6 was 6 split into 3 parts, times 2. You can also do 2 × 6 ÷ 3. Which card is like that?"
         ]
       },
       {
@@ -148,7 +148,7 @@
         "answer": 0,
         "hints": [
           "4 fourths make 1 whole. How many wholes can you make from 15 fourths?",
-          "12 fourths make 3 wholes. How many fourths are left over?"
+          "11/4 is 2 wholes, which use 8 fourths, and 3 fourths are left. Do the same with 15/4."
         ]
       },
       {

@@ -67,7 +67,7 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "To multiply 46 × 37, multiply 46 by the 7 ones. Then multiply 46 by the 3 tens, so write a 0 in the ones place first. Add the two rows.", "show": [{"text": "46 × 7 = 322"}, {"text": "46 × 30 = 1,380"}, {"text": "322 + 1,380 = 1,702"}]},
+      {"type": "show", "say": "To multiply 52 × 28, multiply 52 by the 8 ones. Then multiply 52 by the 2 tens, so write a 0 in the ones place first. Add the two rows.", "show": [{"text": "52 × 8 = 416"}, {"text": "52 × 20 = 1,040"}, {"text": "416 + 1,040 = 1,456"}]},
       {
         "type": "choose",
         "say": "In 46 × 37, the second row is 46 × 3 tens. Why is there a 0 in the ones place of that row?",
@@ -75,7 +75,7 @@
         "answer": 1,
         "hints": [
           "Is the 3 in 37 worth 3 or 30?",
-          "46 × 3 tens is a number of tens. Can a number of tens have any ones?"
+          "Count some tens: 10, 20, 30. What digit do they all end in?"
         ],
         "praise": "You know the second row is a number of tens."
       },
@@ -88,8 +88,8 @@
         "options": [312, 96, 322],
         "answer": 312,
         "hints": [
-          "First row: 24 × 3. Second row: 24 × 1 ten. What is each row?",
-          "24 × 3 = 72 and 24 × 10 = 240. Now add the two rows."
+          "You need two rows. What do you multiply 24 by in the first row? What about the second?",
+          "For 31 × 12, the rows are 62 and 310, and the sum is 372. Find your two rows, then add."
         ]
       },
       {
@@ -101,8 +101,8 @@
         "options": [2494, 406, 2394],
         "answer": 2494,
         "hints": [
-          "First row: 58 × 3. Second row: 58 × 4 tens, with a 0 in the ones place.",
-          "58 × 3 = 174 and 58 × 40 = 2,320. Add the rows carefully."
+          "You need two rows. Which row needs a 0 in the ones place?",
+          "For 52 × 28, the rows were 52 × 8 and 52 × 20. Say your two rows that way, then find them and add."
         ],
         "praise": "Two rows, one placeholder zero, one careful sum."
       },
@@ -113,7 +113,7 @@
         "answer": 2,
         "hints": [
           "The first row is 264 × 5. The second row is 264 × 3 tens.",
-          "264 × 3 tens should end in a 0, and it should be about 30 times 264. Which second row is big enough?"
+          "About how big is 264 × 30? Which second row is close to that?"
         ]
       },
       {
@@ -126,7 +126,7 @@
         "answer": 7982,
         "hints": [
           "First row: 307 × 6. Watch the 0 in the tens place of 307.",
-          "Second row: 307 × 2 tens, with a 0 in the ones place. Add 1,842 and the second row."
+          "Now the second row, 307 × 2 tens. Write the 0 first, then add your two rows."
         ]
       },
       {
@@ -148,8 +148,8 @@
         "options": [{"text": "Lee forgot the 0 in the second row"}, {"text": "Lee multiplied 6 × 4 wrong"}, {"text": "Nothing, 378 is right"}],
         "answer": 0,
         "hints": [
-          "Estimate: 60 × 20 is 1,200. Could the product be 378?",
-          "The 2 in 24 means 2 tens. What should the second row, 63 × 2 tens, be?"
+          "Estimate: what is 60 × 20? Could the product be 378?",
+          "The 2 in 24 means 2 tens. What should the second row start with on the right?"
         ],
         "praise": "Your estimate showed something was off, and you found the missing zero."
       },

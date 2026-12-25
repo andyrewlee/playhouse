@@ -79,7 +79,7 @@
         "answer": 1,
         "hints": [
           "How many places do the digits move when you multiply by 100?",
-          "The 4 starts in the ones place. Move it two places left. Which place is it in now?"
+          "1.36 × 100 is 136. The 1 moved from the ones to the hundreds. Where does the 4 move?"
         ]
       },
       {
@@ -89,7 +89,7 @@
         "answer": 0,
         "hints": [
           "Dividing by 10 makes every digit worth 1/10 as much. Do the digits move left or right?",
-          "The 5 starts in the tens place. Where is it after one step to the right?"
+          "81 ÷ 10 is 8.1. The 8 moved from the tens to the ones. Where does the 5 move?"
         ]
       },
       {
@@ -99,7 +99,7 @@
         "answer": 2,
         "hints": [
           "Is 0.7000 any bigger than 0.7? What should multiplying by 1,000 do?",
-          "Move the 7 three places left, starting from the tenths place. Which place does it land in?"
+          "0.4 × 100 is 40. The 4 moved two places left. How far does the 7 move for 1,000?"
         ]
       },
       {
@@ -109,7 +109,7 @@
         "answer": 0,
         "hints": [
           "Dividing by 100 moves every digit how many places, and which way?",
-          "The 3 starts in the ones place. Two places right is which place?"
+          "5.2 ÷ 100 is 0.052. The 5 moved from the ones to the hundredths. Where does the 3 move?"
         ]
       },
       {
@@ -119,7 +119,7 @@
         "answer": 1,
         "hints": [
           "The exponent is 2. How many places do the digits move?",
-          "The 2 starts in the ones place. Two places left is which place?"
+          "1.7 × 10³ is 1,700. The digits moved 3 places. How far do they move here?"
         ]
       },
       {
@@ -129,7 +129,7 @@
         "answer": [0, 1, 2],
         "hints": [
           "Work out each one. Do the digits move left or right?",
-          "Look for the problems where the 6 ends up in the tenths place."
+          "9 ÷ 10, 90 ÷ 100 and 0.09 × 10 are all 0.9. In each one, where does the 9 end up?"
         ]
       },
       {
@@ -139,7 +139,7 @@
         "answer": 1,
         "hints": [
           "Is 4.80 worth more than 4.8, or the same?",
-          "Times 10 makes every digit worth 10 times as much. Where does the 4 go?"
+          "3.6 × 10 was 36. What happened to the 3? Do the same with the 4."
         ]
       },
       {

@@ -89,7 +89,7 @@
         "answer": 12,
         "hints": [
           "How many 25s are in 100?",
-          "There are 4 bows in every 100 centimeters. How many hundreds are in 300?"
+          "How many bows does 100 centimeters make? How many hundreds are in 300?"
         ]
       },
       {
@@ -99,7 +99,7 @@
         "answer": 2,
         "hints": [
           "First find the total in milliliters: 6 groups of 750.",
-          "1,000 milliliters make 1 liter. Divide the total milliliters by 1,000."
+          "3 bottles of 500 mL is 1,500 mL, or 1.5 liters. Do the same with these bottles."
         ]
       },
       {
@@ -108,8 +108,8 @@
         "options": [{"text": "5 ft 5 in"}, {"text": "6 ft 5 in"}, {"text": "6 ft 7 in"}],
         "answer": 1,
         "hints": [
-          "Add the feet, then add the inches. How many inches is 8 + 9?",
-          "17 inches is more than a foot. Trade 12 inches for 1 foot. How many inches are left?"
+          "Add the feet, then add the inches. Do you have more than a foot of inches?",
+          "1 ft 7 in and 2 ft 8 in is 3 ft 15 in. Trade 12 inches for a foot, and that is 4 ft 3 in."
         ]
       },
       {
@@ -118,8 +118,8 @@
         "options": [{"text": "7.5 laps"}, {"text": "75 laps"}, {"text": "0.75 laps"}],
         "answer": 0,
         "hints": [
-          "Change 3 kilometers to meters first. A kilometer is 1,000 meters.",
-          "How many 400s are in 3,000? 7 laps is 2,800 meters. What part of a lap is the last 200 meters?"
+          "How many meters does Mo run?",
+          "On a 400 meter track, 1,000 meters is 2 1/2 laps: two laps are 800, and 200 is half a lap."
         ]
       },
       {
@@ -128,8 +128,8 @@
         "options": [{"text": "11 days"}, {"text": "24 days"}, {"text": "10 days"}],
         "answer": 2,
         "hints": [
-          "Change 4 pounds to ounces first. A pound is 16 ounces.",
-          "Divide 64 ounces by 6. The leftover ounces are not enough for a full day."
+          "How many ounces are in 4 pounds? One pound is 16 ounces.",
+          "Now share them out, 6 ounces a day. If the last bit is less than 6, is it a full day?"
         ]
       },
       {
@@ -138,7 +138,7 @@
         "items": [{"text": "500 g"}, {"text": "0.8 kg"}, {"text": "1,200 g"}, {"text": "1.5 kg"}],
         "hints": [
           "Change them all to grams. A kilogram is 1,000 grams.",
-          "0.8 kg is 800 grams and 1.5 kg is 1,500 grams. Now compare the grams."
+          "0.3 kg is 300 grams, and 1.1 kg is 1,100 grams. Write all four cards in grams."
         ]
       },
       {
@@ -147,8 +147,8 @@
         "options": [{"text": "42 ft"}, {"text": "14 ft"}, {"text": "36 ft"}],
         "answer": 0,
         "hints": [
-          "First find the distance all the way around in yards: 4 + 3 + 4 + 3.",
-          "Each yard is 3 feet. Multiply the yards by 3."
+          "How far is it all the way around in yards? Add all four sides.",
+          "5 yards is 5 × 3, or 15 feet. Change your yards to feet the same way."
         ]
       },
       {

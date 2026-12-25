@@ -69,8 +69,8 @@
     "screens": [
       {
         "type": "show",
-        "say": "10³ means 10 × 10 × 10, which is 1,000. The small 3 is the exponent. It tells how many 10s are multiplied.",
-        "show": [{"text": "10³"}, {"text": "10 × 10 × 10"}, {"text": "1,000"}]
+        "say": "10² means 10 × 10, which is 100. The small 2 is the exponent. It tells how many 10s are multiplied.",
+        "show": [{"text": "10²"}, {"text": "10 × 10"}, {"text": "100"}]
       },
       {
         "type": "choose",
@@ -79,7 +79,7 @@
         "answer": 0,
         "hints": [
           "The exponent tells how many 10s you multiply. How many 10s is that?",
-          "Multiply 10 × 10 first, then keep going until you have used four 10s."
+          "10² is 10 × 10. Write 10⁴ that way, then multiply one 10 at a time."
         ]
       },
       {
@@ -89,7 +89,7 @@
         "answer": 1,
         "hints": [
           "Count the zeros in 100,000.",
-          "Each zero stands for one more 10 multiplied in."
+          "100 has two zeros, and it is 10². Do the same with 100,000."
         ]
       },
       {
@@ -102,7 +102,7 @@
         "answer": 3600,
         "hints": [
           "How many zeros does 100 have? That is how many places each digit moves left.",
-          "Slide the 3 and the 6 two places to the left. What fills the empty places?"
+          "52 × 10 is 520, because each digit moves one place. How far do the digits move for 100?"
         ]
       },
       {
@@ -115,7 +115,7 @@
         "answer": 45000,
         "hints": [
           "1,000 is 10³. How many places does each digit move?",
-          "45 thousands. How do you write that?"
+          "23 × 1,000 is 23 thousands, or 23,000. Do the same with 45."
         ]
       },
       {
@@ -128,7 +128,7 @@
         "answer": 60000,
         "hints": [
           "Count all the zeros in both numbers. How many is that in all?",
-          "6 × 1 is 6. Now write the zeros you counted after the 6."
+          "40 × 100 is 4 with three zeros, because 40 has one zero and 100 has two: 4,000."
         ]
       },
       {
@@ -138,7 +138,7 @@
         "answer": 2,
         "hints": [
           "First write 10⁴ as a number. How many zeros does it have?",
-          "7 groups of ten thousand. How many ten thousands is that?"
+          "3 × 10² is 3 hundreds, or 300. Do the same with 7 × 10⁴."
         ]
       },
       {
@@ -157,7 +157,7 @@
         "answer": 1,
         "hints": [
           "Does the small 3 mean 10 times 3, or three 10s multiplied together?",
-          "What is 10 × 10? Now multiply that by 10 again."
+          "10² is 10 × 10, not 10 × 2. Write out 10³ the same way."
         ]
       },
       {

@@ -77,7 +77,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "An area model for 1,512 ÷ 36. One side is 36 and the area is 1,512. 36 × 40 = 1,440 and 36 × 2 = 72 fill the area, so the missing side is 40 + 2 = 42.", "show": [{"text": "Side: 36. Area: 1,512"}, {"text": "36 × 40 = 1,440"}, {"text": "36 × 2 = 72"}, {"text": "Missing side: 40 + 2 = 42"}]},
+      {"type": "show", "say": "An area model for 1,026 ÷ 27. One side is 27 and the area is 1,026. 27 × 30 = 810 and 27 × 8 = 216 fill the area, so the missing side is 30 + 8 = 38.", "show": [{"text": "Side: 27. Area: 1,026"}, {"text": "27 × 30 = 810"}, {"text": "27 × 8 = 216"}, {"text": "Missing side: 30 + 8 = 38"}]},
       {
         "type": "equation",
         "say": "A rectangle has an area of 1,512 square units and a width of 36 units. How long is it?",
@@ -87,8 +87,8 @@
         "options": [42, 40, 402],
         "answer": 42,
         "hints": [
-          "36 × 40 = 1,440. How much of the area is still empty?",
-          "72 square units are left. How many 36s make 72? Add that to 40."
+          "Start with tens of 36. Which is the biggest part that fits: 36 × 30, 36 × 40 or 36 × 50?",
+          "How much of the area is still empty? How many 36s fill it? Add your two parts."
         ]
       },
       {
@@ -100,8 +100,8 @@
         "options": [52, 50, 502],
         "answer": 52,
         "hints": [
-          "24 × 50 = 1,200. How many chairs are left?",
-          "48 chairs are left. How many rows of 24 is that?"
+          "Start with tens of 24. What is 24 × 50? Does it fit in 1,248?",
+          "How many chairs are left? How many more rows of 24 do they make?"
         ],
         "praise": "You found the rows of the array in big parts."
       },
@@ -111,8 +111,8 @@
         "options": [{"text": "41 R30"}, {"text": "41 R7"}, {"text": "40 R7"}],
         "answer": 1,
         "hints": [
-          "23 × 40 = 920. How much of 950 is left?",
-          "30 is left. Can you take away one more 23? What is left after that?"
+          "Start with tens of 23. What is 23 × 40? How much of 950 is left?",
+          "Is what's left bigger than 23? Then one more group fits. The remainder must be less than 23."
         ]
       },
       {
@@ -122,7 +122,7 @@
         "answer": 0,
         "hints": [
           "Multiply the divisor by the quotient. Is that the whole dividend?",
-          "23 × 41 = 943. What do you have to add to get back to 950?"
+          "17 ÷ 5 = 3 R2 is checked by 5 × 3 + 2 = 17. Do the same with these numbers."
         ],
         "praise": "Multiply, then add the remainder. That is how to check."
       },
@@ -133,7 +133,7 @@
         "answer": 2,
         "hints": [
           "Add the remainder to 1,972. Do you get 2,000?",
-          "Is 28 less than 34? If it is, another 34 can't be taken away."
+          "Now look at the remainder. Is it small enough that another 34 can't be taken away?"
         ]
       },
       {
@@ -143,7 +143,7 @@
         "answer": 1,
         "hints": [
           "After 20 buses are full, is anyone still waiting?",
-          "The remainder is people who still need a ride. Do they need a bus too?"
+          "With 25 people and vans that hold 10, 2 vans are full and 5 people are left. How many vans would you send?"
         ],
         "praise": "You decided what the remainder means in the story."
       },

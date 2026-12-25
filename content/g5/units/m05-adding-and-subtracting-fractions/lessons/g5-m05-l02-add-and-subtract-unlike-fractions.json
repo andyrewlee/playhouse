@@ -80,8 +80,8 @@
     "screens": [
       {
         "type": "show",
-        "say": "To add 1/2 and 1/3, give them the same size pieces first. Both can be sixths: 3/6 + 2/6 = 5/6.",
-        "show": [{"text": "1/2 + 1/3"}, {"text": "3/6 + 2/6"}, {"text": "5/6"}]
+        "say": "To add 1/2 and 1/5, give them the same size pieces first. Both can be tenths: 5/10 + 2/10 = 7/10.",
+        "show": [{"text": "1/2 + 1/5"}, {"text": "5/10 + 2/10"}, {"text": "7/10"}]
       },
       {
         "type": "model",
@@ -89,7 +89,7 @@
         "model": {"kind": "fraction", "parts": 6, "shaded": 5},
         "hints": [
           "How many sixths make 1/2? How many sixths make 1/3?",
-          "1/2 is 3 sixths and 1/3 is 2 sixths. How many sixths is that in all?"
+          "Shade the half first. Then shade the third in the pieces that are left."
         ]
       },
       {
@@ -99,7 +99,7 @@
         "answer": 0,
         "hints": [
           "Rewrite 1/4 in eighths. How many eighths is it?",
-          "1/4 is 2/8. What is 2/8 + 1/8?"
+          "1/3 + 1/6 is 2/6 + 1/6, or 3/6. Do the same with these pieces."
         ]
       },
       {
@@ -109,7 +109,7 @@
         "answer": 2,
         "hints": [
           "Sixths fit into thirds. How many sixths is 2/3?",
-          "2/3 is 4/6. Add 1/6 more."
+          "1/4 + 3/8 is 2/8 + 3/8, or 5/8. Do the same with these pieces."
         ]
       },
       {
@@ -131,8 +131,8 @@
         "options": [{"text": "2/10"}, {"text": "7/12"}, {"text": "1/2"}],
         "answer": 1,
         "hints": [
-          "Twelfths fit both. What are 3/4 and 1/6 in twelfths?",
-          "3/4 is 9/12 and 1/6 is 2/12. Subtract the numerators."
+          "What size pieces fit both fourths and sixths?",
+          "2/3 - 1/4 is 8/12 - 3/12, or 5/12. Do the same with these."
         ]
       },
       {
@@ -141,8 +141,8 @@
         "options": [{"text": "7/7"}, {"text": "1 11/12"}, {"text": "1 1/12"}],
         "answer": 1,
         "hints": [
-          "In twelfths, 2/3 is 8/12 and 5/4 is 15/12. What is the sum?",
-          "23/12 is 12/12 and 11/12 more. How many wholes is that?"
+          "What size pieces fit both thirds and fourths? Rename both fractions.",
+          "14/12 is 12/12 and 2/12, or 1 2/12. Turn your sum into a mixed number the same way."
         ],
         "praise": "8/12 + 15/12 = 23/12, which is 1 11/12. You renamed both and made a whole."
       },
@@ -152,8 +152,8 @@
         "options": [{"text": "11/18"}, {"text": "3/15"}, {"text": "1/2"}],
         "answer": 0,
         "hints": [
-          "18 is a multiple of 6 and of 9. What is 5/6 in eighteenths?",
-          "5/6 is 15/18 and 2/9 is 4/18. What is 15 take away 4?"
+          "Which number do you say when you count by 6s and by 9s?",
+          "1/6 + 1/9 is 3/18 + 2/18. Rename these two in the same size pieces, then subtract."
         ]
       },
       {
@@ -163,7 +163,7 @@
         "answer": 2,
         "hints": [
           "Is 2/5 more or less than 1/2? Should the sum be more than 1/2?",
-          "1 + 1 is 2 and 2 + 3 is 5. Do halves and thirds make fifths?"
+          "1/2 + 1/5 was 7/10, not 2/7. How would someone get 2/7?"
         ]
       },
       {

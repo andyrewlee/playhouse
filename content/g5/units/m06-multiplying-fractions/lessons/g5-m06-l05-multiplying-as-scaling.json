@@ -76,7 +76,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "Multiplying by a fraction less than 1 shrinks a number. Multiplying by 1 keeps it the same. Multiplying by a fraction greater than 1 stretches it.", "show": [{"text": "3/4 × 20 < 20"}, {"text": "1 × 20 = 20"}, {"text": "5/4 × 20 > 20"}]},
+      {"type": "show", "say": "Multiplying by a fraction less than 1 shrinks a number. Multiplying by 1 keeps it the same. Multiplying by a fraction greater than 1 stretches it.", "show": [{"text": "2/3 × 30 < 30"}, {"text": "1 × 30 = 30"}, {"text": "4/3 × 30 > 30"}]},
       {
         "type": "sort",
         "say": "Without multiplying, sort each product: less than 48, equal to 48 or more than 48.",
@@ -90,7 +90,7 @@
         ],
         "hints": [
           "Look only at the fraction in each card. Is it less than 1, equal to 1, or more than 1?",
-          "A fraction is more than 1 when its top number is bigger than its bottom number. A fraction with the same top and bottom equals 1."
+          "2/3 × 30 was less than 30, and 4/3 × 30 was more. Which kind is each fraction?"
         ]
       },
       {
@@ -100,7 +100,7 @@
         "answer": 1,
         "hints": [
           "Is 3/8 less than 1 whole or more than 1 whole?",
-          "3/8 of something is only part of it. Is part of 50 less or more than 50?"
+          "1/2 of 50 is only part of 50. Is 3/8 like that, or is it more than a whole?"
         ]
       },
       {
@@ -110,7 +110,7 @@
         "answer": 0,
         "hints": [
           "Which fraction is closer to 1, 9/10 or 1/10?",
-          "Multiplying by a number close to 1 keeps 30 nearly the same. Which fraction is that?"
+          "99/100 of 30 would be almost 30. Which of these is more like that?"
         ]
       },
       {
@@ -120,7 +120,7 @@
         "answer": 2,
         "hints": [
           "Is 5/4 more or less than 1 whole? How much more?",
-          "5/4 is 4/4 and 1/4 more. What is 4/4 of 20?"
+          "3/2 × 10 is all of 10 and half of 10 more. Say 5/4 × 20 that way."
         ]
       },
       {
@@ -130,7 +130,7 @@
         "answer": 0,
         "hints": [
           "Is 2/3 less than 1 or more than 1?",
-          "When you multiply 15 by a fraction less than 1, does it get bigger or smaller than 15?"
+          "1/2 × 15 is less than 15, because you take only part of it. Is 2/3 like that?"
         ]
       },
       {
@@ -139,7 +139,7 @@
         "model": {"kind": "number-line", "from": 0, "to": 20, "parts": 1, "point": 15},
         "hints": [
           "Is 5/4 of 12 more or less than 12? Which side of 12 will the point be on?",
-          "1/4 of 12 is 3. Start at 12 and go one more fourth. Where do you land?"
+          "What is 1/4 of 12? 4/4 of 12 is all of it. How much more is 5/4?"
         ]
       },
       {
@@ -149,7 +149,7 @@
         "answer": 1,
         "hints": [
           "What times 3 is 12? What times 5 is 20?",
-          "We multiplied the top and the bottom by the same number. What fraction has that number on top and bottom, and what is it equal to?"
+          "2/3 = 6/9 is 2/3 × 3/3, and 3/3 is 1. What number is on the top and bottom here?"
         ]
       },
       {

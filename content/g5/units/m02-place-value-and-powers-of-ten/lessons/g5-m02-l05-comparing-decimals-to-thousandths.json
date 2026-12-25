@@ -78,7 +78,7 @@
         "answer": 1,
         "hints": [
           "Line up the places. Which is the first place where the digits are different?",
-          "Compare the hundredths. Which number has more hundredths?"
+          "For 5.482 and 5.428, the hundredths are the first to differ, and 8 is more than 2. Do the same here."
         ]
       },
       {
@@ -98,7 +98,7 @@
         "answer": 2,
         "hints": [
           "Compare the tenths first. How many tenths does each number have?",
-          "Write each one with three digits after the decimal point, then compare."
+          "0.7 is 0.700 with three digits. Write each number that way, then compare."
         ]
       },
       {
@@ -108,7 +108,7 @@
         "answer": 1,
         "hints": [
           "Both have 5 ones. How many tenths does each have?",
-          "Write 5.1 as 5.10. Now compare the two numbers place by place."
+          "3.06 is less than 3.2, because 0 tenths is less than 2 tenths. Do the same here."
         ]
       },
       {
@@ -117,7 +117,7 @@
         "items": [{"numeral": "0.07"}, {"numeral": "0.071"}, {"numeral": "0.7"}, {"numeral": "0.701"}],
         "hints": [
           "Which numbers have no tenths at all?",
-          "Write every number with three digits after the decimal point, then compare."
+          "0.05 is 0.050 with three digits. Write each number that way, then compare."
         ]
       },
       {
@@ -127,7 +127,7 @@
         "answer": 2,
         "hints": [
           "Is the 9 in 2.09 nine tenths or nine hundredths?",
-          "Compare the tenths first. Which number has more tenths?"
+          "1.08 is less than 1.3, even though 8 is more than 3. Which place decides?"
         ]
       },
       {
@@ -137,7 +137,7 @@
         "answer": 0,
         "hints": [
           "A faster runner takes less time. Which time is less?",
-          "Both times have 14 seconds and 5 tenths. Compare the hundredths."
+          "Go from left to right. Which is the first place where the two times are different?"
         ]
       },
       {

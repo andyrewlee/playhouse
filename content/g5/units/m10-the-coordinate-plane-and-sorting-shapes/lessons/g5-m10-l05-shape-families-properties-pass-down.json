@@ -114,7 +114,7 @@
         "answer": 1,
         "hints": [
           "A square belongs to the rectangle family. Does it get the properties of that family?",
-          "Every rectangle has 4 right angles. Is a square left out of every rectangle?"
+          "All dogs have fur, and a poodle is a dog. So what must be true about every poodle?"
         ]
       },
       {
@@ -128,7 +128,7 @@
         "answer": 2,
         "hints": [
           "Which of these families sits inside the parallelogram family?",
-          "Properties pass from a family down to the smaller families inside it. Which choice names a smaller family inside the parallelograms?"
+          "Properties pass down to smaller families inside a family. Is each of these inside the parallelograms?"
         ]
       },
       {
@@ -141,7 +141,7 @@
         "answer": 0,
         "hints": [
           "Can you picture a parallelogram with two long sides and two short sides?",
-          "Properties pass from a big family down to a smaller family inside it. Is the parallelogram family bigger or smaller than the rhombus family?"
+          "All poodles are dogs. Does that mean every dog is a poodle?"
         ]
       },
       {
@@ -170,7 +170,7 @@
         ],
         "hints": [
           "For each sentence, ask: which family is the shape in, and does that whole family have this property?",
-          "If the property belongs to a bigger family the shape is in, it is always true. If you can draw one shape in the family without it, it is not always true."
+          "'A rectangle has 4 sides' is always true. 'A rectangle has a side of 5 cm' is not. Can you draw one that breaks the sentence?"
         ]
       },
       {

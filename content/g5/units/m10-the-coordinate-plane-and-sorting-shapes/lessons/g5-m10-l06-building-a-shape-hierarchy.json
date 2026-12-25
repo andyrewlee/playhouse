@@ -93,13 +93,11 @@
     "screens": [
       {
         "type": "show",
-        "say": "A shape hierarchy is a family tree. Quadrilaterals are at the top. Inside are trapezoids, then parallelograms, then rectangles and rhombuses. Squares sit under both, because a square is a rectangle and a rhombus.",
+        "say": "A shape hierarchy is a family tree. The biggest family is at the top, and each family below it fits inside one above. Squares sit under both rectangles and rhombuses, because a square is both.",
         "show": [
-          {"text": "Quadrilaterals"},
-          {"text": "Trapezoids"},
-          {"text": "Parallelograms"},
-          {"text": "Rectangles and rhombuses"},
-          {"text": "Squares"}
+          {"text": "top: the biggest family"},
+          {"text": "below: families that fit inside"},
+          {"text": "bottom: squares"}
         ]
       },
       {
@@ -129,7 +127,7 @@
         "answer": 1,
         "hints": [
           "Which families need 4 equal sides? Which need 4 right angles?",
-          "Which family is the lowest one in the tree that has both properties?"
+          "Go down the tree as far as you can. Stop at the lowest family where everything is still true."
         ]
       },
       {
@@ -139,7 +137,7 @@
         "answer": 0,
         "hints": [
           "Its sides are not all equal. Which families does that rule out?",
-          "Which family is a parallelogram with 4 right angles?"
+          "Go down the tree from the parallelograms. Which family asks for 4 right angles and nothing about equal sides?"
         ]
       },
       {
@@ -168,7 +166,7 @@
         "answer": 2,
         "hints": [
           "How many pairs of parallel sides does a parallelogram need?",
-          "Which family needs only one pair of parallel sides?"
+          "Go down the tree from the top. Which is the last family this shape can be in?"
         ]
       },
       {
@@ -183,7 +181,7 @@
         ],
         "hints": [
           "For each triangle, look for two side lengths that match.",
-          "If all 3 sides match, are at least 2 of them the same length?"
+          "Sides 7, 7 and 2 are isosceles, and sides 2, 3 and 4 are not. Which is each card like?"
         ]
       },
       {

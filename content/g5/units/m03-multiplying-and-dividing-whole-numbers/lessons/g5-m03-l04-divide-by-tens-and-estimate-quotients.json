@@ -74,8 +74,8 @@
         "options": [8, 80, 800],
         "answer": 8,
         "hints": [
-          "How many 70s make 560? Think of a basic fact with 56 and 7.",
-          "Is the answer more than 10? 70 × 10 is 700. Is 560 more or less than 700?"
+          "How many 70s make 560? Which basic fact uses 56 and 7?",
+          "270 ÷ 30 is 27 tens ÷ 3 tens, so 9. Do the same with 560 and 70."
         ]
       },
       {
@@ -87,8 +87,8 @@
         "options": [9, 90, 900],
         "answer": 90,
         "hints": [
-          "Think of the basic fact 36 ÷ 4 first.",
-          "40 × 9 is only 360. How many 40s make 3,600?"
+          "Which basic fact uses 36 and 4?",
+          "1,800 ÷ 60 is 180 tens ÷ 6 tens, or 30. Check it: 60 × 30 = 1,800. Do the same here."
         ],
         "praise": "You used a basic fact and kept track of the place."
       },
@@ -103,7 +103,7 @@
         "answer": 70,
         "hints": [
           "Which basic fact uses 3 and 21?",
-          "30 × 7 is only 210. What times 30 makes ten times as much?"
+          "20 × 4 is 80, and 20 × 40 is 800. How big does your number need to be to reach 2,100?"
         ]
       },
       {
@@ -113,7 +113,7 @@
         "answer": 0,
         "hints": [
           "Round the divisor, 42, to the nearest ten first.",
-          "Is 378 closer to 300 or to 400? Which choice keeps both numbers close?"
+          "For 614 ÷ 29, 600 ÷ 30 works well. Both numbers stay close to where they started."
         ]
       },
       {
@@ -122,8 +122,8 @@
         "options": [{"text": "about 4"}, {"text": "about 40"}, {"text": "about 400"}],
         "answer": 1,
         "hints": [
-          "Round 68 to 70. Which number near 2,795 divides easily by 70?",
-          "2,800 is 280 tens and 70 is 7 tens. How many 7s make 280?"
+          "Round 68 to the nearest ten. Which number near 2,795 divides easily by that?",
+          "1,790 ÷ 58 is about 1,800 ÷ 60, or 30. Do the same with these numbers."
         ],
         "praise": "You chose compatible numbers and kept track of the place."
       },
@@ -136,8 +136,8 @@
         "options": [9, 90, 900],
         "answer": 90,
         "hints": [
-          "How many 50s make 4,500? Think of 45 ÷ 5.",
-          "50 × 9 is only 450. You need ten times as many pieces."
+          "How many 50s make 4,500? Which basic fact can help?",
+          "60 ÷ 20 is 3, 600 ÷ 20 is 30. Check your answer by multiplying it by 50."
         ]
       },
       {

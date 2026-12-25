@@ -77,7 +77,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "12 inches make 1 foot. 30 inches is 2 feet with 6 inches left over. 6 inches is half a foot, so 30 inches is 2 and a half feet.", "show": [{"text": "30 in = 2 ft 6 in"}, {"text": "30 in = 2 1/2 ft"}]},
+      {"type": "show", "say": "12 inches make 1 foot. 45 inches is 3 feet with 9 inches left over. 9 inches is three fourths of a foot, so 45 inches is 3 and three fourths feet.", "show": [{"text": "45 in = 3 ft 9 in"}, {"text": "45 in = 3 3/4 ft"}]},
       {
         "type": "equation",
         "say": "Each foot is 12 inches. How many inches are in 4 feet?",
@@ -88,7 +88,7 @@
         "answer": 48,
         "hints": [
           "Is an inch bigger or smaller than a foot? Will there be more inches or fewer?",
-          "You need 12 inches for each of the 4 feet. Multiply."
+          "2 feet is 2 × 12, or 24 inches. How many inches is 4 feet?"
         ]
       },
       {
@@ -97,8 +97,8 @@
         "options": [{"text": "2.6 ft"}, {"text": "2 1/2 ft"}, {"text": "3 1/2 ft"}],
         "answer": 1,
         "hints": [
-          "How many whole feet fit in 30 inches? Count by 12: 12, 24. What is left over?",
-          "The leftover inches are part of a foot. What fraction of 12 inches is 6 inches?"
+          "How many whole feet fit in 30 inches? What is left over?",
+          "45 inches had 9 inches left over, and 9 of 12 inches was 3/4 foot. What part of a foot is left over here?"
         ]
       },
       {
@@ -108,7 +108,7 @@
         "answer": 2,
         "hints": [
           "A pound is 16 ounces. How many ounces are in 2 pounds?",
-          "Now find 1/4 of 16 ounces and add it on."
+          "1 1/2 pounds is 16 ounces and half of 16 more, so 24 ounces. Do the same with 2 1/4."
         ]
       },
       {
@@ -131,7 +131,7 @@
         "answer": 0,
         "hints": [
           "4 quarts make 1 gallon. Is a gallon bigger or smaller than a quart?",
-          "How many whole gallons fit in 10 quarts? How many quarts are left over?"
+          "7 quarts is 1 gallon with 3 quarts left over. Do the same with 10 quarts."
         ]
       },
       {
@@ -141,7 +141,7 @@
         "answer": 1,
         "hints": [
           "An hour is 60 minutes. How many whole hours fit in 135 minutes?",
-          "After 2 hours, 15 minutes are left. What fraction of 60 minutes is 15 minutes?"
+          "90 minutes is 1 hour and 30 minutes, and 30 of 60 minutes is 1/2 hour. Do the same with 135."
         ]
       },
       {
@@ -150,7 +150,7 @@
         "items": [{"text": "20 in"}, {"text": "2 ft"}, {"text": "1 yd"}, {"text": "40 in"}],
         "hints": [
           "Change them all to inches first. A foot is 12 inches and a yard is 36 inches.",
-          "2 feet is 24 inches. Where does 24 go between 20 and 40?"
+          "3 feet is 36 inches. How many inches is 2 feet? Which card has the same length as 3 feet?"
         ]
       },
       {

@@ -71,7 +71,7 @@
       {
         "type": "show",
         "say": "Line up the decimal points. If the top number has an empty place, write a 0 there before you subtract.",
-        "show": {"text": "5.20 - 1.75 = 3.45"}
+        "show": {"text": "8.40 - 3.15 = 5.25"}
       },
       {
         "type": "choose",
@@ -79,8 +79,8 @@
         "options": [{"text": "0.45"}, {"text": "0.55"}, {"text": "0.36"}],
         "answer": 0,
         "hints": [
-          "Write 0.9 as 0.90. How many hundredths is that?",
-          "90 hundredths take away 45 hundredths. How many hundredths are left?"
+          "How can you write 0.9 so it has hundredths too?",
+          "0.7 - 0.35 is 70 hundredths take away 35 hundredths, or 0.35. Do the same with these numbers."
         ]
       },
       {
@@ -90,7 +90,7 @@
         "answer": 1,
         "hints": [
           "Write 1.8 as 1.80 under 4.53. Are the 8 tenths under the 5 tenths?",
-          "5 tenths can't lose 8 tenths. Regroup 1 one as 10 tenths. How many ones are left?"
+          "Can you take 8 tenths from 5 tenths? What do you regroup, and what happens to the ones?"
         ]
       },
       {
@@ -100,7 +100,7 @@
         "answer": 2,
         "hints": [
           "Write 6 as 6.00 first. Can you take 8 hundredths from 0 hundredths?",
-          "Rename 6.00 as 5 ones, 9 tenths and 10 hundredths. Now subtract each place."
+          "4.00 is 3 ones, 9 tenths and 10 hundredths. Write 6.00 that way, then subtract each place."
         ]
       },
       {
@@ -110,7 +110,7 @@
         "answer": 1,
         "hints": [
           "Write 5.2 as 5.20. In the hundredths, the top digit is 0 and the bottom digit is 5. What did Leo write?",
-          "Leo wrote 5, as if it were 5 take away 0. What should Leo have done first?"
+          "Is 5 take away 0 the same as 0 take away 5? What do you do when the top digit is too small?"
         ]
       },
       {
@@ -120,7 +120,7 @@
         "answer": 0,
         "hints": [
           "Write 1.5 as 1.50 and line up the decimal points.",
-          "Regroup for the hundredths, then for the tenths. Is the answer less than 1 liter?"
+          "Start with the hundredths. Can you take 5 from 0? Regroup, then look at the tenths the same way."
         ]
       },
       {
@@ -130,7 +130,7 @@
         "answer": 2,
         "hints": [
           "To check a subtraction, add the difference to the number you took away.",
-          "If 4.36 is right, adding back the 2.68 you took away should give 7.04 again."
+          "9 - 4 = 5 is checked by 5 + 4. Which numbers go in those places here?"
         ]
       },
       {

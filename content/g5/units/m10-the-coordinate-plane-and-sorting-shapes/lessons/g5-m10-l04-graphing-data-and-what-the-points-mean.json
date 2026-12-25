@@ -96,7 +96,7 @@
         "answer": 1,
         "hints": [
           "What does the x-axis measure on this graph? Which number goes with it?",
-          "Read the first number with the x-axis label and the second number with the y-axis label."
+          "(3, 11) meant 11 centimeters tall after 3 weeks. Read this point the same way."
         ]
       },
       {
@@ -111,7 +111,7 @@
         "answer": 0,
         "hints": [
           "How far along the weeks axis is the point? How many weeks have passed there?",
-          "The y-coordinate is the height. How tall was the plant when no weeks had passed?"
+          "What does 0 on the weeks axis mean? What does the other number tell you?"
         ]
       },
       {
@@ -121,7 +121,7 @@
         "answer": 1,
         "hints": [
           "If each line counted by 2, how high would 10 lines reach? Is that enough?",
-          "What number times 10 makes 40?"
+          "To reach 50 with 10 lines, each line would count by 5. Do the same for 40."
         ]
       },
       {
@@ -131,8 +131,8 @@
         "options": [{"text": "2 miles"}, {"text": "3 miles"}, {"text": "14 miles"}],
         "answer": 0,
         "hints": [
-          "Which coordinate tells the miles walked?",
-          "How many miles had they walked after hour 2, and how many after hour 3? Find the difference."
+          "How many miles had they walked after hour 2? How many after hour 3?",
+          "From (4, 9) to (5, 12), they would have walked 3 miles in the fifth hour. Do the same here."
         ]
       },
       {
@@ -147,7 +147,7 @@
         "answer": 1,
         "hints": [
           "What is the y-coordinate at hour 3? What is it at hour 4?",
-          "If the miles walked did not change, were the hikers moving?"
+          "If you walk for an hour, does your number of miles go up? Did it go up here?"
         ]
       },
       {
@@ -157,7 +157,7 @@
         "answer": 2,
         "hints": [
           "Which number goes first: the number of tickets or the cost?",
-          "How much do five tickets cost at $6 each?"
+          "2 tickets cost $12, so (2, 12) is on the graph. Test each card like that."
         ]
       },
       {
@@ -166,7 +166,7 @@
         "model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 1, "y": 2}, {"x": 2, "y": 4}, {"x": 3, "y": 6}, {"x": 4, "y": 8}]},
         "hints": [
           "How much does 1 ride cost? The number of rides goes first in the pair.",
-          "Each new ride adds 2 dollars. How much do 2 rides cost? How about 3 and 4?"
+          "5 rides cost 10 dollars, so that point would be (5, 10). Do the same for 1, 2, 3 and 4 rides."
         ]
       },
       {
@@ -180,7 +180,7 @@
         ],
         "hints": [
           "You need to know how big the numbers get before you can number the axes. What comes first?",
-          "You can't plot a point until there are axes to plot it on. What comes right before plotting?"
+          "Can you plot a point before there are axes? Can you number the axes before you see the data?"
         ]
       },
       {

@@ -89,7 +89,7 @@
         "answer": 48,
         "hints": [
           "Count by 8 for each whole: 8, 16, 24... How far do you go?",
-          "There are 6 wholes with 8 eighths in each. Multiply 6 by 8."
+          "2 wholes hold 2 × 8, or 16 eighths. How many do 6 wholes hold?"
         ]
       },
       {
@@ -99,7 +99,7 @@
         "answer": 0,
         "hints": [
           "The division asks: how many thirds make 7?",
-          "Multiply the quotient by the divisor. Do you get back to 7?"
+          "4 ÷ (1/5) = 20 was checked by 20 × (1/5) = 4. Do the same with these numbers."
         ]
       },
       {
@@ -109,7 +109,7 @@
         "answer": 1,
         "hints": [
           "How many fourths fit in one whole?",
-          "There are 9 wholes. Multiply 9 by the fourths in each whole."
+          "5 ÷ (1/4) is 20, because each of the 5 wholes has 4 fourths. Do the same with 9."
         ]
       },
       {
@@ -119,7 +119,7 @@
         "answer": 0,
         "hints": [
           "5 ÷ (1/2) asks how many halves fit in 5. Could that be fewer than 5?",
-          "Check: is 2 1/2 halves the same as 5?"
+          "1 ÷ (1/2) is 2, because 2 halves fit in 1. How many fit in 5?"
         ]
       },
       {
@@ -129,7 +129,7 @@
         "answer": 1,
         "hints": [
           "Is the question asking how many quarters fit in $3, or how to share $3?",
-          "The amount being shared goes first. What do you divide it by?"
+          "$6 shared by 3 people is 6 ÷ 3. Put these numbers in the same places."
         ]
       },
       {
@@ -139,7 +139,7 @@
         "answer": 1,
         "hints": [
           "3 × (1/6) is 3 sixths. Is that more or less than 1?",
-          "3 ÷ (1/6) asks how many sixths fit in 3. Is that more or less than 1?"
+          "2 × (1/4) is only 2/4, but 2 ÷ (1/4) is 8. Work out each of these the same way."
         ]
       },
       {
@@ -152,7 +152,7 @@
         "answer": 100,
         "hints": [
           "Count by 10 for each whole: 10, 20, 30... How far do you go?",
-          "There are 10 wholes with 10 tenths in each. Multiply, don't add."
+          "3 wholes hold 3 × 10, or 30 tenths. How many do 10 wholes hold?"
         ]
       },
       {

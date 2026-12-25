@@ -84,7 +84,7 @@
         "answer": 2,
         "hints": [
           "The fraction bar means divided by. Which number is on top of the bar?",
-          "Read the fraction as the top number divided by the bottom number."
+          "3/4 is 3 ÷ 4. Read 5/6 the same way."
         ]
       },
       {
@@ -94,7 +94,7 @@
         "answer": 0,
         "hints": [
           "Cut each pizza into 3 equal pieces. How many pieces does each person get from one pizza?",
-          "Each person gets one third from each of the 2 pizzas. How many thirds is that in all?"
+          "2 pizzas shared by 5 people is 1/5 from each pizza, so 2/5. Do the same with 3 people."
         ]
       },
       {
@@ -103,7 +103,7 @@
         "model": {"kind": "number-line", "from": 0, "to": 3, "parts": 4, "point": 1.25},
         "hints": [
           "Give each person 1 whole pizza first. How many pizzas are left to share?",
-          "The last pizza is cut into 4 pieces, one for each person. Where are 1 whole and 1 fourth on the line?"
+          "What do you do with the pizza that is left? How much of it does each person get?"
         ]
       },
       {
@@ -113,7 +113,7 @@
         "answer": 1,
         "hints": [
           "Could 4 sandwiches be shared by 9 people? Would each person get a whole sandwich or part of one?",
-          "Cut each sandwich into 9 equal pieces. How many pieces does each person get?"
+          "3 pizzas for 4 people was 3 ÷ 4 = 3/4. That worked, and 3 is smaller than 4."
         ]
       },
       {
@@ -122,8 +122,8 @@
         "options": [{"text": "6 2/7 bars"}, {"text": "2 bars"}, {"text": "2 6/7 bars"}],
         "answer": 2,
         "hints": [
-          "7 × 2 = 14 and 7 × 3 = 21. How many whole bars can every friend get?",
-          "After 2 whole bars each, 6 bars are left. Share those 6 bars by 7 friends. How much more does each friend get?"
+          "How many whole bars can every friend get? How many bars are left after that?",
+          "11 bars for 4 friends is 2 each with 3 left, so 2 3/4. Do the same with 20 and 7."
         ]
       },
       {
@@ -132,8 +132,8 @@
         "options": [{"text": "Between 6 and 7 pounds"}, {"text": "Between 5 and 6 pounds"}, {"text": "Between 7 and 8 pounds"}],
         "answer": 0,
         "hints": [
-          "What times 8 is close to 50 without going over?",
-          "8 × 6 = 48 and 8 × 7 = 56. Where does 50 fit?"
+          "Count by 8s. Which two numbers is 50 between?",
+          "17 pounds in 4 bags is between 4 and 5 pounds each, because 4 × 4 is 16 and 4 × 5 is 20."
         ]
       },
       {
@@ -143,7 +143,7 @@
         "answer": 1,
         "hints": [
           "17/5 means 17 ÷ 5. What is being shared, and into how many parts?",
-          "The top number is the amount shared. The bottom number is how many equal shares."
+          "3/4 could be 3 liters of juice poured into 4 cups. Which number was being shared?"
         ]
       },
       {

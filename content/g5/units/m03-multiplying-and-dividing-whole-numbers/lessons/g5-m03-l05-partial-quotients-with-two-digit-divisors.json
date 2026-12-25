@@ -71,7 +71,7 @@
         "options": [{"text": "21 × 30 = 630"}, {"text": "21 × 40 = 840"}, {"text": "21 × 3 = 63"}],
         "answer": 0,
         "hints": [
-          "A group can't be bigger than 672. Which choice is too big?",
+          "Which of these groups are too big to take from 672?",
           "Of the groups that fit, which one takes away the most?"
         ]
       },
@@ -84,8 +84,8 @@
         "options": [32, 30, 302],
         "answer": 32,
         "hints": [
-          "21 × 30 = 630. How much of 672 is left?",
-          "42 is left. How many 21s make 42? Add those groups to the 30 groups."
+          "Start with the first step you found, 21 × 30. How much of 672 is left?",
+          "How many more 21s fit in what is left? 756 ÷ 18 was 40 groups and 2 more groups."
         ]
       },
       {
@@ -97,8 +97,8 @@
         "options": [28, 27, 38],
         "answer": 28,
         "hints": [
-          "Make a helper list: 32 × 10 = 320 and 32 × 20 = 640. Take away 640 first.",
-          "256 is left. 32 × 5 = 160 is not enough. Try a few more groups of 32."
+          "Make a helper list: 32 × 10, 32 × 20, 32 × 30. Which is the biggest you can take from 896?",
+          "How much is left? Try 32 × 5, then add one 32 at a time. Add up all your groups."
         ],
         "praise": "You took away big groups first and added the partial quotients."
       },
@@ -111,8 +111,8 @@
         "options": [18, 108, 1008],
         "answer": 108,
         "hints": [
-          "24 × 100 = 2,400. How much is left after you take that away?",
-          "192 is left. How many 24s make 192? Add that to the 100 groups."
+          "Is 24 × 100 too big, or can you take it away?",
+          "How much is left? 24 × 5 is 120. How many more 24s do you need after that?"
         ]
       },
       {
@@ -121,7 +121,7 @@
         "items": [{"text": "45 × 60 = 2,700"}, {"text": "3,105 - 2,700 = 405"}, {"text": "45 × 9 = 405"}, {"text": "60 + 9 = 69"}],
         "hints": [
           "Which step takes away the first big group?",
-          "After you take a group away, you find what is left. What comes last?"
+          "756 ÷ 18 went: multiply, subtract, multiply, add the groups. Which card is each of those here?"
         ]
       },
       {
@@ -130,8 +130,8 @@
         "options": [{"text": "84"}, {"text": "4"}, {"text": "88"}],
         "answer": 0,
         "hints": [
-          "Maya took away 80 groups of 22, then 4 more groups. Does the answer count only the last step?",
-          "The quotient is how many groups of 22 she took away in all."
+          "How many groups of 22 did Maya take away the first time? How many the second time?",
+          "756 ÷ 18 used 40 groups and then 2 groups, so the answer was 42, not 2."
         ],
         "praise": "You added all the partial quotients."
       },

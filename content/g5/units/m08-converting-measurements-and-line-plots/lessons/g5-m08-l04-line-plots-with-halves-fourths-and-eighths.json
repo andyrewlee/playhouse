@@ -76,7 +76,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "On a line plot, each X is one measurement. On a plot marked in eighths, write halves and fourths as eighths: one half is 4 eighths and three fourths is 6 eighths.", "show": [{"text": "1/2 = 4/8"}, {"text": "3/4 = 6/8"}]},
+      {"type": "show", "say": "On a line plot, each X is one measurement. On a plot marked in eighths, write halves and fourths as eighths: one half is 4 eighths and one fourth is 2 eighths.", "show": [{"text": "1/2 = 4/8"}, {"text": "1/4 = 2/8"}]},
       {
         "type": "choose",
         "say": "A leaf is 2 3/4 inches long. Where does its X go on a line plot marked in eighths?",
@@ -84,7 +84,7 @@
         "answer": 1,
         "hints": [
           "How many eighths are in one fourth?",
-          "Each fourth is 2 eighths. How many eighths are in 3 fourths?"
+          "1/4 is 2/8, and 2/4 is 4/8. What comes next?"
         ]
       },
       {
@@ -95,7 +95,7 @@
         "answer": 0,
         "hints": [
           "Find the X farthest to the right and the X farthest to the left. How long is each leaf?",
-          "The leaves are 3 1/2 and 2 3/8 inches. Write 1/2 in eighths, then subtract."
+          "Write both lengths in eighths. How many small spaces are between those two Xs?"
         ]
       },
       {
@@ -118,7 +118,7 @@
         "model": {"kind": "number-line", "from": 2, "to": 3, "parts": 8, "point": 2.5},
         "hints": [
           "Find the first X on the left. How many eighths past 2 is it?",
-          "The shortest leaf is 2 1/8 inches. Count 3 more eighths from there."
+          "From that X, count 3 more small steps to the right."
         ]
       },
       {
@@ -127,8 +127,8 @@
         "options": [{"text": "6 3/4 inches"}, {"text": "8 1/4 inches"}, {"text": "8 3/4 inches"}],
         "answer": 1,
         "hints": [
-          "Multiply the wholes: 3 × 2. Then multiply the fractions: 3 × 3/4.",
-          "3 × 3/4 is 9/4. How many wholes and fourths is 9/4? Add that to 6."
+          "Multiply the whole inches by 3. Then multiply the fourths by 3.",
+          "Two leaves of 1 3/4 inches is 2 and 6/4 inches, and that is 3 2/4. Do the same with three leaves."
         ]
       },
       {
@@ -138,7 +138,7 @@
         "answer": 2,
         "hints": [
           "Eighths come from cutting an inch in half, then in half again, then in half again.",
-          "Halves, fourths and eighths can all be written as eighths. Which fraction part is not a half, a fourth or an eighth?"
+          "1/2 is 4/8 and 1/4 is 2/8, so they fit. Can you write each of these fraction parts in eighths?"
         ]
       },
       {
@@ -154,7 +154,7 @@
         ],
         "hints": [
           "Write 2 1/2 as eighths. How many eighths is one half?",
-          "2 1/2 is 2 4/8. Write each length in eighths and compare it with 2 4/8."
+          "2 1/4 is 2 2/8. Write each length in eighths, then compare it with 2 1/2."
         ]
       },
       {
@@ -164,7 +164,7 @@
         "answer": 0,
         "hints": [
           "Count up from 2 5/8 to 3 in eighths.",
-          "3 is the same as 2 8/8. Subtract 2 5/8."
+          "3 inches is 2 inches and how many eighths? Now take away 2 5/8."
         ]
       },
       {

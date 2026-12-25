@@ -86,7 +86,7 @@
         "answer": 1,
         "hints": [
           "Rename 1/2 in eighths. How many eighths is it?",
-          "4/8 + 3/8 is 7/8. Add it to the 4 wholes."
+          "3 1/2 + 1/6 is 3 3/6 + 1/6, or 3 4/6. Do the same with eighths."
         ]
       },
       {
@@ -95,8 +95,8 @@
         "options": [{"text": "1 3/12 + 2 2/12"}, {"text": "1 1/12 + 2 1/12"}, {"text": "1 2/12 + 2 3/12"}],
         "answer": 0,
         "hints": [
-          "4 × 3 is 12, so 1/4 is how many twelfths?",
-          "1/4 is 3/12 and 1/6 is 2/12. The wholes stay the same."
+          "What do you multiply 4 by to get 12? What about 6?",
+          "2 1/2 + 1 1/3 was 2 3/6 + 1 2/6. The wholes stayed the same. Rename these two the same way."
         ]
       },
       {
@@ -105,8 +105,8 @@
         "options": [{"text": "3 2/10"}, {"text": "3 5/12"}, {"text": "3 1/12"}],
         "answer": 1,
         "hints": [
-          "The wholes make 3. What is 3/12 + 2/12?",
-          "3/12 + 2/12 is 5/12. Put it with the 3 wholes."
+          "Use the renamed numbers from the last question. What do the wholes make? What do the twelfths make?",
+          "When you add twelfths to twelfths, does the 12 change?"
         ]
       },
       {
@@ -129,7 +129,7 @@
         "answer": 0,
         "hints": [
           "How many twelfths make 1 whole?",
-          "17/12 is 12/12 and 5/12 more. Add that whole to the 5."
+          "2 7/6 is 2 wholes and 6/6 and 1/6, so 3 1/6. Do the same with twelfths."
         ]
       },
       {
@@ -138,8 +138,8 @@
         "options": [{"text": "5 5/7"}, {"text": "5 5/12"}, {"text": "6 5/12"}],
         "answer": 2,
         "hints": [
-          "In twelfths, 3/4 is 9/12 and 2/3 is 8/12. What do the fraction parts make?",
-          "9/12 + 8/12 is 17/12, which is 1 5/12. Add that to the 5 wholes."
+          "Rename 3/4 and 2/3 in the same size pieces. Do they make more than a whole?",
+          "1 1/2 + 1 4/6 is 1 3/6 + 1 4/6, so 2 7/6, or 3 1/6. Do the same here."
         ],
         "praise": "5 17/12 is 6 5/12. You made a new whole from the twelfths."
       },
@@ -149,8 +149,8 @@
         "options": [{"text": "5 2/6"}, {"text": "5 3/4"}, {"text": "6 1/4"}],
         "answer": 1,
         "hints": [
-          "Rename 1/2 in fourths. What is 2/4 + 1/4?",
-          "The fractions make 3/4 and the wholes make 5."
+          "Mo added the tops and the bottoms. What should Mo do with 1/2 first?",
+          "1 1/2 + 1 1/8 is 1 4/8 + 1 1/8, or 2 5/8. Do the same with fourths."
         ]
       },
       {

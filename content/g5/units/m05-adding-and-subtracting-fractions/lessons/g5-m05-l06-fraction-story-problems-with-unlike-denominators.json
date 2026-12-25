@@ -91,7 +91,7 @@
         "answer": 1,
         "hints": [
           "Join the two distances. What size pieces fit halves and thirds?",
-          "1/2 is 3/6 and 1/3 is 2/6. Add them."
+          "1/4 mile and 1/3 mile is 3/12 + 4/12, or 7/12 mile. Do the same with these."
         ]
       },
       {
@@ -101,7 +101,7 @@
         "answer": 0,
         "hints": [
           "Comparing how much longer means finding the gap between the two lengths.",
-          "Start with the longer ribbon and take away the shorter one."
+          "If the ribbons were 5 feet and 3 feet, you would write 5 - 3 = ?. Do the same here."
         ]
       },
       {
@@ -110,8 +110,8 @@
         "options": [{"text": "1 1/3 feet"}, {"text": "2/3 foot"}, {"text": "6 1/3 feet"}],
         "answer": 1,
         "hints": [
-          "In sixths it is 3 3/6 - 2 5/6. Do you need to trade a whole?",
-          "Trade: 2 9/6 - 2 5/6. What is left?"
+          "Rename 1/2 in sixths. Do you have enough sixths, or do you need to trade a whole?",
+          "4 1/3 - 3 1/2 is 4 2/6 - 3 3/6, then 3 8/6 - 3 3/6, or 5/6. Do the same here."
         ],
         "praise": "2/3 foot. You traded a whole and took the right part away."
       },
@@ -122,7 +122,7 @@
         "answer": 0,
         "hints": [
           "First find how much they ate together, in twelfths.",
-          "They ate 3/12 + 4/12 = 7/12. How much of 12/12 is left?"
+          "What fraction is the whole pizza, in twelfths? Take away what they ate."
         ]
       },
       {
@@ -132,7 +132,7 @@
         "answer": 0,
         "hints": [
           "Is juice being joined or taken away? Rename 1/2 in fourths.",
-          "2 3/4 - 1 2/4. Subtract the fourths, then the wholes."
+          "3 5/6 - 1 1/3 is 3 5/6 - 1 2/6, or 2 3/6. Do the same with fourths."
         ]
       },
       {
@@ -141,8 +141,8 @@
         "options": [{"text": "No, 1/2 + 3/4 is more than 1"}, {"text": "Yes, 4/6 is close to 1/2"}],
         "answer": 0,
         "hints": [
-          "Is 3/4 more or less than 1/2?",
-          "1/2 and something more than 1/2 must make more than 1. Is 4/6 more than 1?"
+          "Compare each amount with 1/2. About how much should they make together?",
+          "Is 4/6 more than 1 or less than 1? Does that fit your estimate?"
         ]
       },
       {
@@ -152,7 +152,7 @@
         "answer": 1,
         "hints": [
           "Is half of a small pizza the same amount as half of a large pizza?",
-          "You can only add fractions of the same whole."
+          "Would half of a grape and half of a melon make 1 whole piece of fruit?"
         ]
       },
       {

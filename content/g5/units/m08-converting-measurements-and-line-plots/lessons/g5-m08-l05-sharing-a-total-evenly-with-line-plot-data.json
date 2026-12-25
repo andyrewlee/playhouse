@@ -87,7 +87,7 @@
         "answer": 0,
         "hints": [
           "That is 3 groups of 1/4. Count by fourths: one fourth, two fourths...",
-          "3 × 1/4 means 3 pieces that are each a fourth. Does the size of the pieces change?"
+          "Three pieces of 1/8 make 3/8. The size of the pieces stays. Do the same with fourths."
         ]
       },
       {
@@ -97,7 +97,7 @@
         "answer": 1,
         "hints": [
           "Will each beaker get more than 1 liter or less? There are more beakers than liters.",
-          "3 liters shared by 8 is 3 ÷ 8. A division can be written as a fraction: the number shared goes on top."
+          "2 liters shared by 5 beakers is 2 ÷ 5, or 2/5 liter each. Do the same with these numbers."
         ]
       },
       {
@@ -106,8 +106,8 @@
         "options": [{"text": "1/2 liter"}, {"text": "3/64 liter"}, {"text": "1/4 liter"}],
         "answer": 2,
         "hints": [
-          "Count up in eighths from 1/8 to 3/8.",
-          "You add 2 eighths. What is 2/8 in simplest form?"
+          "How many eighths is it from 1/8 up to 3/8?",
+          "Can you write your eighths with a smaller denominator? 6/8 is the same as 3/4."
         ]
       },
       {
@@ -117,7 +117,7 @@
         "answer": 0,
         "hints": [
           "Start with the two halves. What do 1/2 and 1/2 make?",
-          "Add 3/4 to that whole."
+          "Two 1/2 liters and 1/4 liter is 1 liter and 1/4 more. Do the same here."
         ]
       },
       {
@@ -139,8 +139,8 @@
         "look": {"model": {"kind": "number-line", "from": 0, "to": 1, "parts": 8, "point": 0, "xs": [0, 2, 0, 0, 1, 0, 1, 0, 0]}},
         "model": {"kind": "number-line", "from": 0, "to": 1, "parts": 8, "point": 0.375},
         "hints": [
-          "Write each X in eighths: 1, 1, 4 and 6. How many eighths is that in all?",
-          "There are 12 eighths and 4 beakers. How many eighths does each beaker get?"
+          "Write each X in eighths and add them all. How many beakers are there?",
+          "8 eighths shared by 4 beakers would be 2/8 each. Do the same with your total."
         ]
       },
       {
@@ -150,7 +150,7 @@
         "answer": 2,
         "hints": [
           "Each cup gets less than the 1/2 liter you started with. Which answers are less than 1/2?",
-          "Split each half of a liter into 4 equal parts. How many of those parts make a whole liter?"
+          "1/2 liter in 3 cups is 1/6 liter each, because the whole liter would fill 6. Do the same with 4 cups."
         ]
       },
       {
@@ -159,8 +159,8 @@
         "options": [{"text": "3/4 liter, Teddy is right"}, {"text": "1/2 liter"}, {"text": "1 1/2 liters"}],
         "answer": 1,
         "hints": [
-          "Find the total first: 1/4 + 1/2 + 3/4.",
-          "The total is 1 1/2 liters, or 6 fourths. Share 6 fourths among 3 beakers."
+          "Find the total first. How many beakers share it?",
+          "Beakers of 1/4, 1/4 and 1 liter hold 6/4 in all, and 6/4 shared by 3 is 2/4 each."
         ]
       },
       {

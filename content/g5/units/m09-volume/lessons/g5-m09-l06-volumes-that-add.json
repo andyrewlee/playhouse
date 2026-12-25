@@ -94,8 +94,8 @@
         "options": [{"text": "36 cubic units"}, {"text": "24 cubic units"}, {"text": "288 cubic units"}],
         "answer": 0,
         "hints": [
-          "Find the volume of the first box.",
-          "Find the volume of the second box. Then put the two volumes together."
+          "What is the volume of the first box? What is the volume of the second?",
+          "Boxes of 2 by 2 by 2 and 1 by 2 by 2 are 8 and 4, so together they are 12. Do the same here."
         ]
       },
       {
@@ -105,7 +105,7 @@
         "answer": 0,
         "hints": [
           "Picture a box drawn around the whole L. Is all of that box filled?",
-          "What is in the empty corner of the L?"
+          "A 2 by 2 by 2 block with one cube missing has 7 cubes. Does 2 × 2 × 2 tell you that?"
         ]
       },
       {
@@ -115,7 +115,7 @@
         "answer": 1,
         "hints": [
           "Run a finger from the table to the top of the tall part. How many boxes do you pass?",
-          "The bottom box is 2 high and the top box is 2 high. How high are they together?"
+          "How high is each of those boxes? Put the two heights together."
         ]
       },
       {

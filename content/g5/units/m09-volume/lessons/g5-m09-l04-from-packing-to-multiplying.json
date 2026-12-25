@@ -110,7 +110,7 @@
         "answer": 0,
         "hints": [
           "Which part finds the cubes in the base layer?",
-          "Then you need to count the layers too. Which expression does both?"
+          "For the box on the first screen, it was 4 × 3 × 2. What did each number count?"
         ]
       },
       {
@@ -119,7 +119,7 @@
         "model": {"kind": "array", "rows": 3, "columns": 4},
         "hints": [
           "24 cubes are in 2 equal layers. How many cubes are in one layer?",
-          "One layer has 12 cubes in 3 rows. How many cubes are in each row?"
+          "Those cubes go in 3 equal rows. How many cubes are in each row?"
         ]
       },
       {
@@ -130,7 +130,7 @@
         "answer": 2,
         "hints": [
           "Find 3 × 4 first. That is one layer.",
-          "Now multiply that layer by the 5 layers."
+          "How many layers are there? Multiply the cubes in one layer by the layers."
         ]
       },
       {
@@ -141,7 +141,7 @@
         "answer": 1,
         "hints": [
           "What is the area of the base? How many cubes fit in one layer on it?",
-          "How many layers are there? Multiply, and use a cubic unit."
+          "A base of 5 square units and 3 layers would be 15 cubic units. Do the same with this base."
         ]
       },
       {
@@ -152,7 +152,7 @@
         "answer": 1,
         "hints": [
           "How many cubes are in the bottom layer of that box?",
-          "Does adding the edges count the cubes in every layer?"
+          "A 2 by 2 by 2 box has 4 cubes in each layer, so 8 cubes. What does 2 + 2 + 2 make?"
         ]
       },
       {

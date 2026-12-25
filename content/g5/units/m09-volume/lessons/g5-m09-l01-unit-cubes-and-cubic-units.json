@@ -86,7 +86,7 @@
         "answer": 0,
         "hints": [
           "Does a cube have edges of different lengths?",
-          "A unit cube is solid, not flat, and every edge is 1 unit long."
+          "A unit cube looks like a dice. Check each card: is it solid, and are all its edges 1 cm?"
         ]
       },
       {
@@ -96,7 +96,7 @@
         "answer": 1,
         "hints": [
           "Volume fills space. Does a square fill space, or does a cube?",
-          "Square units cover a flat surface. Which unit is a cube?"
+          "A line has length, and a square covers a flat space. What could you use to fill a box?"
         ]
       },
       {
@@ -118,7 +118,7 @@
         "answer": 1,
         "hints": [
           "Is volume counted with squares or with cubes?",
-          "Each unit cube is 1 cubic unit. Which answer names cubes?"
+          "Length is in units, and area is in square units. What do we use for volume?"
         ]
       },
       {
@@ -129,7 +129,7 @@
         "answer": 0,
         "hints": [
           "How long is each edge of a centimeter unit cube?",
-          "Teddy's cube has 2 cm edges. Is that 1 cm?"
+          "Compare that with the edges of Teddy's cube."
         ]
       },
       {

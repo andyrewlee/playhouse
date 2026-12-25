@@ -77,7 +77,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "To change to a smaller unit, you need more of them, so multiply. To change to a bigger unit, you need fewer of them, so divide.", "show": [{"text": "1 m = 100 cm"}, {"text": "5 cm = 0.05 m"}]},
+      {"type": "show", "say": "To change to a smaller unit, you need more of them, so multiply. To change to a bigger unit, you need fewer of them, so divide.", "show": [{"text": "1 m = 100 cm"}, {"text": "30 cm = 0.3 m"}]},
       {
         "type": "choose",
         "say": "How many grams are in 1 kilogram?",
@@ -85,7 +85,7 @@
         "answer": 1,
         "hints": [
           "Kilo means a thousand. A kilometer is a thousand meters.",
-          "A kilogram is the same kind of unit for mass. How many grams make it?"
+          "A kilometer is 1,000 meters. What do you think a kilogram is?"
         ]
       },
       {
@@ -95,7 +95,7 @@
         "answer": 0,
         "hints": [
           "Is a meter bigger or smaller than a kilometer? Will you need more meters or fewer?",
-          "Each kilometer is 1,000 meters. Multiply 3.4 by 1,000: the decimal point moves 3 places to the right."
+          "1.2 kilometers is 1.2 × 1,000, or 1,200 meters. Do the same with 3.4."
         ]
       },
       {
@@ -105,7 +105,7 @@
         "answer": 2,
         "hints": [
           "Is 5 centimeters more or less than 1 meter? So will the answer be more or less than 1?",
-          "100 centimeters make 1 meter. Divide 5 by 100: the decimal point moves 2 places to the left."
+          "30 centimeters was 30 ÷ 100, or 0.3 meter. Do the same with 5."
         ]
       },
       {
@@ -118,7 +118,7 @@
         "answer": 600,
         "hints": [
           "Is a centimeter bigger or smaller than a meter? Will you get more or fewer of them?",
-          "You need 100 centimeters for each of the 6 meters. Multiply."
+          "2 meters is 2 × 100, or 200 centimeters. Do the same with 6."
         ]
       },
       {
@@ -127,8 +127,8 @@
         "options": [{"text": "7.5 L"}, {"text": "75 L"}, {"text": "0.75 L"}],
         "answer": 2,
         "hints": [
-          "Is 750 milliliters more or less than 1 liter? 1 liter is 1,000 milliliters.",
-          "Divide 750 by 1,000. Move the decimal point 3 places to the left."
+          "How many milliliters are in 1 liter? Is 750 more or less than that?",
+          "400 milliliters is 400 ÷ 1,000, or 0.4 liter. Do the same with 750."
         ]
       },
       {
@@ -141,7 +141,7 @@
         "answer": 18,
         "hints": [
           "Is a centimeter bigger or smaller than a millimeter? Will you get more or fewer of them?",
-          "Find how many groups of 10 millimeters are in 180 millimeters. Divide."
+          "50 millimeters is 5 groups of 10, so 5 centimeters. Do the same with 180."
         ]
       },
       {
@@ -156,7 +156,7 @@
         ],
         "hints": [
           "For each one, ask: is the new unit bigger or smaller than the old one?",
-          "Going to a smaller unit means more of them, so you multiply. Going to a bigger unit means fewer, so you divide."
+          "3 km to m is × 1,000, because meters are smaller. 700 mL to L is ÷ 1,000, because liters are bigger."
         ]
       },
       {

@@ -105,7 +105,7 @@
         "answer": 1,
         "hints": [
           "Which coordinate goes with the x-axis, and which way does the x-axis point on this map?",
-          "The first number tells the blocks east. The second number tells the blocks north."
+          "(6, 3) meant 6 units east and 3 units north. Read this point the same way."
         ]
       },
       {
@@ -116,7 +116,7 @@
         "answer": 0,
         "hints": [
           "Which coordinate is the same for both places? So which way do you walk between them?",
-          "How many blocks east is it from 2 to 5?"
+          "Places at (1, 4) and (7, 4) are 6 blocks apart. Find the distance here the same way."
         ]
       },
       {
@@ -126,8 +126,8 @@
         "options": [{"text": "5 blocks north"}, {"text": "1 block west"}, {"text": "5 blocks south"}],
         "answer": 2,
         "hints": [
-          "Which coordinate changes from the library to the pool? Does it get bigger or smaller?",
-          "A smaller y-coordinate means you move away from north. How far is it from 6 down to 1?"
+          "Which coordinate changes from the library to the pool? Which way is that on the map?",
+          "From (3, 8) to (3, 6) is 2 blocks south. Do the same with these two places."
         ]
       },
       {
@@ -136,8 +136,8 @@
         "options": [{"text": "7 blocks"}, {"text": "8 blocks"}, {"text": "15 blocks"}],
         "answer": 1,
         "hints": [
-          "The walk has two parts. How many blocks east is the first part, from 2 to 5?",
-          "How many blocks south is the second part, from 6 to 1? Put the two parts together."
+          "The walk has two parts. How many blocks is the part going east?",
+          "How many blocks is the part going south? Put the two parts together."
         ]
       },
       {
@@ -147,8 +147,8 @@
         "options": [{"text": "(11, 4)"}, {"text": "(5, 4)"}, {"text": "(8, 1)"}],
         "answer": 1,
         "hints": [
-          "Walking west moves you along which axis: toward the origin or away from it?",
-          "Walking west changes the x-coordinate. Does it get bigger or smaller, and by how much?"
+          "Which axis do you move along when you walk west? Which way?",
+          "A place 2 blocks west of (7, 1) is at (5, 1). What changed? Do the same with the bakery."
         ]
       },
       {
@@ -157,7 +157,7 @@
         "model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 3, "y": 5}, {"x": 3, "y": 7}]},
         "hints": [
           "East is along the x-axis and north is up. What are the bank's two numbers?",
-          "Going north changes only the second number. What is 2 more than 5?"
+          "Which number changes when you go north from the bank? By how much?"
         ]
       },
       {
@@ -167,7 +167,7 @@
         "answer": 0,
         "hints": [
           "Which coordinate is the same at both ends? Which one changes?",
-          "How far is it from 2 up to 9?"
+          "A row from (3, 1) to (3, 6) is 5 meters long. Do the same with this row."
         ]
       },
       {

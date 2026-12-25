@@ -81,7 +81,7 @@
         "answer": 0,
         "hints": [
           "What is the 4 in the hundreds place worth? What is the 4 in the tens place worth?",
-          "How many forties do you need to make four hundred?"
+          "How many tens make a hundred? Is it the same with 4 tens and 4 hundreds?"
         ]
       },
       {
@@ -91,7 +91,7 @@
         "answer": 1,
         "hints": [
           "Is the tenths place to the left or to the right of the ones place?",
-          "Moving one place to the right makes a digit worth less. How much less?"
+          "How many tenths make a whole? So a tenth is what part of a one?"
         ]
       },
       {
@@ -101,7 +101,7 @@
         "answer": 0,
         "hints": [
           "The 3 in 0.03 is 3 hundredths. Which place is one step to its left?",
-          "Find the number with a 3 in the tenths place."
+          "The 7 in 0.07 is worth 1/10 of the 7 in 0.7. Do the same with 3."
         ]
       },
       {
@@ -111,7 +111,7 @@
         "answer": 1,
         "hints": [
           "The 9 in 4.09 is in the hundredths place. Which place is worth 10 times a hundredth?",
-          "Look for the number with a 9 in the tenths place."
+          "The 8 in 2.08 is in the hundredths. The 8 in 5.81 is in the tenths, so it is worth 10 times as much. Where is each 9?"
         ]
       },
       {
@@ -124,7 +124,7 @@
         "answer": 2000,
         "hints": [
           "What is 2 × 10? Now think of it as 2 hundreds × 10.",
-          "Which place is just to the left of the hundreds place?"
+          "30 × 10 is 300. The 3 moved from the tens to the hundreds. Where does the 2 move?"
         ]
       },
       {
@@ -137,7 +137,7 @@
         "answer": 600,
         "hints": [
           "Taking 1/10 of a number is the same as dividing it by 10.",
-          "Which place is just to the right of the thousands place?"
+          "400 ÷ 10 is 40. The 4 moved from the hundreds to the tens. Where does the 6 move?"
         ]
       },
       {
@@ -147,7 +147,7 @@
         "answer": [0, 2],
         "hints": [
           "1/10 of 5 ones is 5 tenths. Where is the tenths place?",
-          "Look at the first digit after the decimal point in each number."
+          "1/10 of 2 ones is 0.2. The 2 is just after the point. Where is the 5 in each number?"
         ]
       },
       {

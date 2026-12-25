@@ -85,7 +85,7 @@
         "answer": 18,
         "hints": [
           "How many cubes are in one layer?",
-          "There are 2 equal layers. Count by 9s, once for each layer."
+          "Now count the layers. Add the cubes in one layer once for each layer."
         ]
       },
       {
@@ -95,7 +95,7 @@
         "answer": 1,
         "hints": [
           "Is the empty space between the cubes part of the box?",
-          "Did the cubes fill every bit of the box?"
+          "Think of a lunch box with one apple in it. Is the size of the box the size of the apple?"
         ]
       },
       {
@@ -120,7 +120,7 @@
         "answer": 0,
         "hints": [
           "How many cubes are in each step?",
-          "Put the cubes of all the steps together."
+          "A staircase of 1, 2 and 3 cubes has 6 cubes. How many does this one have?"
         ]
       },
       {
@@ -144,7 +144,7 @@
         "answer": 1,
         "hints": [
           "Can two cubes really fill the same space?",
-          "If space is counted twice, is the count too big or too small?"
+          "Say 2 cubes sit in the same spot. How much space do they fill? How many did Teddy count?"
         ]
       },
       {

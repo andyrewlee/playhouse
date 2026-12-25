@@ -62,7 +62,7 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "Two rules make two patterns. Rule A, add 3: 0, 3, 6, 9, 12. Rule B, add 6: 0, 6, 12, 18, 24. Each B term is twice its A term.", "show": [{"text": "A: 0, 3, 6, 9, 12"}, {"text": "B: 0, 6, 12, 18, 24"}]},
+      {"type": "show", "say": "Two rules make two patterns. Rule A, add 2: 0, 2, 4, 6, 8. Rule B, add 10: 0, 10, 20, 30, 40. Each B term is 5 times its A term.", "show": [{"text": "A: 0, 2, 4, 6, 8"}, {"text": "B: 0, 10, 20, 30, 40"}]},
       {
         "type": "number-line",
         "say": "Rule A: start at 0 and add 3. Which numbers are missing?",
@@ -73,7 +73,7 @@
         "options": [9, 10, 12],
         "hints": [
           "Each number is 3 more than the one before. What comes after 6?",
-          "Count by 3s from 0: 0, 3, 6. Keep going."
+          "Say the number just before each gap. Then add 3."
         ]
       },
       {
@@ -86,7 +86,7 @@
         "options": [12, 16, 24],
         "hints": [
           "Count by 6s from 0. What comes after 6?",
-          "Each number is 6 more than the one before. What is 18 + 6?"
+          "Say the number just before each gap. Then add 6."
         ]
       },
       {
@@ -95,8 +95,8 @@
         "options": [{"text": "Each B term is 3 more than its A term"}, {"text": "Each B term is twice its A term"}, {"text": "Each B term is half its A term"}],
         "answer": 1,
         "hints": [
-          "Look at 3 and 6, then 6 and 12. What do you multiply each A term by to get its B term?",
-          "Is 3 more always right? Try 9 and 18."
+          "Look at each A term and the B term that goes with it. What do you multiply by?",
+          "Test each choice on every pair, not just the first one. Does it work for 9 and 18?"
         ]
       },
       {
@@ -106,7 +106,7 @@
         "answer": 2,
         "hints": [
           "Both patterns start at 0. What is different about the rules?",
-          "Adding 6 is how many times as much as adding 3, at every step?"
+          "In the first two patterns, adding 10 was 5 times as much as adding 2, so each B term was 5 times its A term."
         ]
       },
       {
@@ -115,8 +115,8 @@
         "options": [{"text": "Each A term is half its B term"}, {"text": "Each A term is twice its B term"}, {"text": "Each A term is 2 more than its B term"}],
         "answer": 1,
         "hints": [
-          "Write the first few terms: A is 0, 4, 8. B is 0, 2, 4. Compare 4 with 2, and 8 with 4.",
-          "This time A adds more. Adding 4 is how many times as much as adding 2?"
+          "Write the first four terms of each pattern. Then compare each A term with its B term.",
+          "Check each choice on the second and the third terms. Which one works both times?"
         ]
       },
       {
@@ -126,7 +126,7 @@
         "answer": 2,
         "hints": [
           "Adding 8 is how many times as much as adding 2?",
-          "Each B term is 4 times its A term. What is 4 times 8?"
+          "When B adds 5 times as much, each B term is 5 times its A term. How many times is it here?"
         ]
       },
       {
@@ -136,7 +136,7 @@
         "answer": 0,
         "hints": [
           "Adding 10 is how many times as much as adding 5?",
-          "Each B term is twice its A term. Double 35."
+          "For the A term 15, the B term would be 30. Do the same with 35."
         ]
       },
       {

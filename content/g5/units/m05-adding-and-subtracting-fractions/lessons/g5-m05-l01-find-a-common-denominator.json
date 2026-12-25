@@ -88,7 +88,7 @@
         "answer": 1,
         "hints": [
           "Multiply the top and the bottom by the same number. What is 2/3 with both doubled?",
-          "2 × 2 is 4 and 3 × 2 is 6. Which fraction is that?"
+          "1/2 with both numbers doubled is 2/4. Do the same with 2/3."
         ]
       },
       {
@@ -97,7 +97,7 @@
         "model": {"kind": "fraction", "parts": 12, "shaded": 8},
         "hints": [
           "Split the 12 pieces into 3 equal groups. How many pieces are in each third?",
-          "One third is 4 twelfths. How many twelfths are in two thirds?"
+          "1/2 of the bar would be 6 pieces. How many pieces are in 1/3? How many in 2/3?"
         ]
       },
       {
@@ -106,8 +106,8 @@
         "options": [{"text": "10"}, {"text": "6"}, {"text": "12"}],
         "answer": 2,
         "hints": [
-          "A common denominator is a multiple of 4 and a multiple of 6. Count by 6: 6, 12, 18.",
-          "Does 4 go into 6? Does 4 go into 12?"
+          "A common denominator is a multiple of 4 and a multiple of 6. Test each number.",
+          "10 works for 1/2 and 1/5, because you say 10 when you count by 2s and by 5s."
         ]
       },
       {
@@ -116,8 +116,8 @@
         "options": [{"text": "9/12 and 2/12"}, {"text": "3/12 and 1/12"}, {"text": "9/12 and 6/12"}],
         "answer": 0,
         "hints": [
-          "4 × 3 is 12, so multiply the top of 3/4 by 3 too. What do you get?",
-          "6 × 2 is 12, so 1/6 becomes 2/12. Which choice has 9/12 and 2/12?"
+          "What do you multiply 4 by to get 12? What do you multiply 6 by?",
+          "2/3 in twelfths is 8/12, because both numbers are multiplied by 4. Rename these two the same way."
         ]
       },
       {
@@ -141,7 +141,7 @@
         "answer": 1,
         "hints": [
           "10 is a multiple of 5 and of 2. What do you multiply 5 by to get 10?",
-          "Multiply the top by the same number: 2/5 is 4/10 and 1/2 is 5/10."
+          "Whatever you do to the bottom, do to the top. 3/5 is 6/10, because both numbers are doubled."
         ]
       },
       {
@@ -156,7 +156,7 @@
         ],
         "hints": [
           "Check each pair: was the top multiplied by the same number as the bottom?",
-          "2/3 times 2 over 2 is 4/6, not 4/9. 1/2 is 3/6, not 4/6."
+          "2/5 and 4/10 are equal, because both numbers were doubled. Test each pair like that."
         ]
       },
       {
@@ -165,8 +165,8 @@
         "options": [{"text": "No, 4 does not go into 6"}, {"text": "Yes, 6 works for both"}],
         "answer": 0,
         "hints": [
-          "A common denominator must be a multiple of both 2 and 4. Count by 4: 4, 8, 12.",
-          "Is 6 on that list?"
+          "What must be true of a common denominator? Test 6 with each fraction.",
+          "6 works for 1/2 and 2/3, because both 2 and 3 go into 6. Does it work here?"
         ]
       },
       {

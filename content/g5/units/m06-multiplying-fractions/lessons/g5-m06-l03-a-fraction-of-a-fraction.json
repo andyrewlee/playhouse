@@ -108,7 +108,7 @@
         "answer": 2,
         "hints": [
           "How many equal pieces make the whole paper? That is the bottom number.",
-          "How many pieces are shaded twice? That is the top number."
+          "(1/2) × (3/4) was 3 double-shaded pieces out of 8. Do the same with this paper."
         ]
       },
       {
@@ -118,7 +118,7 @@
         "answer": 0,
         "hints": [
           "Fold a paper into 3 rows and 4 columns. How many equal pieces are there?",
-          "One row and one column cross in just one piece. What fraction of the paper is that piece?"
+          "(1/2) × (1/5) is 1 piece out of 10. Do the same with thirds and fourths."
         ]
       },
       {
@@ -126,8 +126,8 @@
         "say": "This pan is cut into 12 equal pieces. 3/4 of the pan is left, and you eat 1/3 of what is left. Shade the part you eat.",
         "model": {"kind": "fraction", "parts": 12, "shaded": 3},
         "hints": [
-          "3/4 of 12 pieces are left. How many pieces is that?",
-          "9 pieces are left. Split them into 3 equal groups. How many pieces are in one group?"
+          "How many pieces are in 3/4 of the pan?",
+          "Split those pieces into 3 equal groups. You eat one group."
         ]
       },
       {
@@ -137,7 +137,7 @@
         "answer": 1,
         "hints": [
           "Multiply the numerators. How many pieces are shaded twice?",
-          "Multiply the denominators. How many pieces make the whole?"
+          "(2/3) × (4/5) was 8/15: 2 × 4 pieces out of 3 × 5. Do the same here."
         ]
       },
       {
@@ -147,7 +147,7 @@
         "answer": 2,
         "hints": [
           "Can half of 1/3 be bigger than 1/3? Is 2/5 bigger than 1/3?",
-          "Cut each third into 2 equal halves. How many pieces make the whole now?"
+          "(1/2) × (1/4) is 1/8, because each fourth is cut in 2. Do the same with thirds."
         ]
       },
       {
@@ -157,7 +157,7 @@
         "answer": 0,
         "hints": [
           "(2/3) × (3/4) means 2/3 of 3/4. Which story takes a part of a part?",
-          "Two of the stories put amounts together. Which story takes 2/3 of an amount that is already 3/4?"
+          "(1/2) × (3/4) could be: 3/4 of a pizza is left, and you eat half of it. Which card is like that?"
         ]
       },
       {

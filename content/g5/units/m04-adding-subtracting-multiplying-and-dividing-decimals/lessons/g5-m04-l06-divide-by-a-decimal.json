@@ -74,8 +74,8 @@
     "screens": [
       {
         "type": "show",
-        "say": "1.2 ÷ 0.3 asks: how many groups of 3 tenths fit in 12 tenths? Four groups fit.",
-        "show": {"text": "1.2 ÷ 0.3 = 4"}
+        "say": "1.5 ÷ 0.5 asks: how many groups of 5 tenths fit in 15 tenths? Three groups fit.",
+        "show": {"text": "1.5 ÷ 0.5 = 3"}
       },
       {
         "type": "equation",
@@ -87,7 +87,7 @@
         "answer": 8,
         "hints": [
           "25 hundredths is a quarter of a dollar. How many quarters make a whole dollar?",
-          "200 hundredths is 2 dollars. How many quarters are in 2 dollars?"
+          "How many dollars is 200 hundredths? Count the quarters in each dollar."
         ]
       },
       {
@@ -97,7 +97,7 @@
         "answer": 0,
         "hints": [
           "Each 0.25 is a quarter of a dollar. Count quarters up to 2 dollars.",
-          "4 quarters make each dollar. How many quarters are in 2 dollars?"
+          "1 ÷ 0.25 is 4, because 4 quarters make 1 dollar. What about 2 dollars?"
         ]
       },
       {
@@ -106,7 +106,7 @@
         "model": {"kind": "number-line", "from": 0, "to": 2, "parts": 10, "point": 1.2},
         "hints": [
           "Each small step is one tenth. How many small steps are in one hop of 0.3?",
-          "Say each landing spot: 0.3, 0.6, 0.9. Where does the fourth hop land?"
+          "Two hops land on 0.6. Make two more hops from there."
         ]
       },
       {
@@ -116,7 +116,7 @@
         "answer": 1,
         "hints": [
           "0.5 is one half. How many halves are in 1 whole?",
-          "There are 2 halves in each whole. How many halves are in 3 wholes?"
+          "5 ÷ 0.5 is 10, because each whole has 2 halves. Do the same with 3."
         ]
       },
       {
@@ -125,8 +125,8 @@
         "options": [{"text": "0.9"}, {"text": "90"}, {"text": "9"}],
         "answer": 2,
         "hints": [
-          "Think in tenths: 3.6 is 36 tenths and 0.4 is 4 tenths.",
-          "How many groups of 4 tenths fit in 36 tenths?"
+          "Think in tenths. How many tenths is 3.6? How many is 0.4?",
+          "1.5 ÷ 0.5 was 15 tenths ÷ 5 tenths, or 3. Do the same with these tenths."
         ]
       },
       {
@@ -135,7 +135,7 @@
         "options": [{"text": "5 pieces"}, {"text": "4 pieces"}, {"text": "0.5 pieces"}],
         "answer": 0,
         "hints": [
-          "4.5 is 45 tenths and 0.9 is 9 tenths. How many groups of 9 tenths fit in 45 tenths?",
+          "Think in tenths. How many tenths long is the ribbon? How many is each piece?",
           "Check a choice by multiplying: the number of pieces times 0.9 should give 4.5."
         ]
       },
@@ -146,7 +146,7 @@
         "answer": 1,
         "hints": [
           "0.08 is hundredths. How many hundredths is 2.4?",
-          "Check Ella's answer: is 3 × 0.08 equal to 2.4?"
+          "1.2 ÷ 0.04 is 120 hundredths ÷ 4 hundredths, or 30. Check Ella's answer the same way."
         ]
       },
       {

@@ -100,7 +100,7 @@
       {
         "type": "show",
         "say": "Two number lines that meet at 0 at a right angle make a coordinate plane. They meet at the origin. In an ordered pair, the first number tells how far to go along the x-axis and the second how far to go in the direction of the y-axis.",
-        "show": [{"text": "x-axis: across"}, {"text": "y-axis: up"}, {"text": "origin (0, 0)"}]
+        "show": [{"text": "x-axis: across"}, {"text": "y-axis: up"}, {"text": "origin: where they meet"}]
       },
       {
         "type": "choose",
@@ -109,7 +109,7 @@
         "answer": 0,
         "hints": [
           "Both numbers in an ordered pair tell a distance from the origin. If you start at the origin, how far have you moved?",
-          "You haven't moved along the x-axis or in the direction of the y-axis. What number means no distance?"
+          "The point (3, 0) is 3 across and no way up. What would you write for no way across and no way up?"
         ]
       },
       {
@@ -120,7 +120,7 @@
         "answer": 1,
         "hints": [
           "Start at the origin. How far do you go along the x-axis to get under the point?",
-          "Write the distance along the x-axis first, then the distance in the direction of the y-axis."
+          "A point 3 along and 6 up is (3, 6). Write this point the same way."
         ]
       },
       {
@@ -134,7 +134,7 @@
         "answer": 2,
         "hints": [
           "Which number in (4, 9) is the x-coordinate?",
-          "The x-coordinate tells how far to travel along the x-axis. Which number comes first in the pair?"
+          "For (2, 5), you go 2 along the x-axis, then 5 up. Say (4, 9) the same way."
         ]
       },
       {
@@ -157,7 +157,7 @@
         "answer": 0,
         "hints": [
           "Do the axes ever cross? What kind of corner do they make where they meet?",
-          "The origin is where the axes meet. What are its coordinates?"
+          "Look at the corner of a sheet of paper. Its two edges meet like the axes do. What are lines like that called?"
         ]
       },
       {
@@ -168,7 +168,7 @@
         "answer": 1,
         "hints": [
           "How far right of the origin is the point? Which coordinate tells that?",
-          "The x-coordinate tells how far right and comes first. The y-coordinate tells how far up and comes second."
+          "A point 4 right and 1 up is (4, 1). Write this point the same way."
         ]
       },
       {
@@ -182,7 +182,7 @@
         ],
         "hints": [
           "Where does every trip on a coordinate plane begin?",
-          "Which axis does the first number go with? Do that before the second number."
+          "Which number in (6, 1) comes first, and which axis does it go with?"
         ]
       },
       {

@@ -75,7 +75,7 @@
         "answer": 1,
         "hints": [
           "What is the third term of A? What is the third term of B?",
-          "The first number comes from A and the second from B. Which pair is in that order?"
+          "The second terms are 2 and 4, so they make the pair (2, 4). Do the same with the third terms."
         ]
       },
       {
@@ -85,7 +85,7 @@
         "answer": 1,
         "hints": [
           "In an ordered pair, which number tells you how far to go across?",
-          "The first number is across. Which number comes first in the pair?"
+          "To plot (3, 6), you go across 3, then up 6. Read (5, 15) the same way."
         ]
       },
       {
@@ -93,8 +93,8 @@
         "say": "Rule A adds 1 and Rule B adds 2, both starting at 0. Plot the first four ordered pairs.",
         "model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 0}, {"x": 1, "y": 2}, {"x": 2, "y": 4}, {"x": 3, "y": 6}]},
         "hints": [
-          "Write four terms of each pattern first. What are the first terms of A and B?",
-          "A is 0, 1, 2, 3 and B is 0, 2, 4, 6. For each pair, go across for the A term, then up for the B term."
+          "Write four terms of each pattern first. Which term comes first in each pair?",
+          "The second terms are 1 and 2, so go across 1 and up 2. Plot the other pairs the same way."
         ]
       },
       {
@@ -104,7 +104,7 @@
         "answer": 2,
         "hints": [
           "Each B term is how many times its A term?",
-          "The second number must be 4 times the first. Which pair breaks that?"
+          "(1, 4) is on the graph, because Rule A gives 1 when Rule B gives 4. Test each card like that."
         ]
       },
       {
@@ -115,7 +115,7 @@
         "answer": 1,
         "hints": [
           "How far across does each point move from the one before? How far up?",
-          "Each point goes 1 across and 3 up. The last one is (3, 9). Which pair is in the right order?"
+          "Start at the last point and make that same move. Write how far across first."
         ]
       },
       {
@@ -126,7 +126,7 @@
         "answer": 2,
         "hints": [
           "Start with the lowest point. How far across is it, and how far up?",
-          "The points are (2, 4), (3, 6) and (5, 10). What works for all three?"
+          "Write all three points as pairs. Test each choice on every pair."
         ]
       },
       {
@@ -136,7 +136,7 @@
         "answer": 2,
         "hints": [
           "Each B term is how many times its A term?",
-          "The second number must be 3 times the first, and the A term comes first. Check each pair."
+          "The first pairs are (0, 0), (2, 6) and (4, 12). Keep going, or test what each card does."
         ]
       },
       {

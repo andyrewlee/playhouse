@@ -75,7 +75,7 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "Plan first: which Xs do you need, and what will you do with them? Then work one step at a time. Four days of 1/8 inch rain is 4 × 1/8 inch.", "show": [{"text": "4 × 1/8 = 4/8 = 1/2"}]},
+      {"type": "show", "say": "Plan first: which Xs do you need, and what will you do with them? Then work one step at a time. Three days of 1/4 inch rain is 3 × 1/4 inch.", "show": [{"text": "3 × 1/4 = 3/4"}]},
       {
         "type": "choose",
         "say": "Rain fell on 4 days with 1/8 inch each. What was the total on those days?",
@@ -83,7 +83,7 @@
         "answer": 1,
         "hints": [
           "That is 4 groups of 1/8. How many eighths in all?",
-          "4/8 is the same as which simpler fraction?"
+          "6 days of 1/8 inch is 6/8, or 3/4 inch. Do the same with 4 days."
         ]
       },
       {
@@ -94,7 +94,7 @@
         "answer": 0,
         "hints": [
           "How many days had each amount? Find each group's total first.",
-          "3 × 1/4 is 6/8 and 4 × 1/8 is 4/8. Add the eighths and write the answer as a mixed number."
+          "2 days of 1/8 and 3 days of 1/4 is 2/8 + 6/8, or 1 inch. Do the same with these days."
         ]
       },
       {
@@ -104,7 +104,7 @@
         "model": {"kind": "number-line", "from": 0, "to": 1, "parts": 8, "point": 0.625},
         "hints": [
           "How many Xs are above 1/8? Each one is a day.",
-          "5 days had 1/8 inch each. How many eighths is that?"
+          "3 days of 1/8 inch is 3/8. How many days are there here?"
         ]
       },
       {
@@ -114,7 +114,7 @@
         "answer": 2,
         "hints": [
           "Count up from 2 7/8 in eighths. How many eighths until you reach 3?",
-          "3 is the same as 2 8/8. Subtract 2 7/8."
+          "1 whole inch is 8/8. How many eighths do you have after the 2?"
         ]
       },
       {
@@ -125,7 +125,7 @@
         "answer": 2,
         "hints": [
           "Find the X farthest to the right, then the next one in. How much rain does each show?",
-          "Write 3/4 in eighths, then subtract 3/8."
+          "Write both amounts in eighths. Or count the small spaces between those two Xs."
         ]
       },
       {
@@ -134,8 +134,8 @@
         "options": [{"text": "4/12 inch, Teddy is right"}, {"text": "5/8 inch"}, {"text": "4/8 inch"}],
         "answer": 1,
         "hints": [
-          "Can you add fourths and eighths without renaming? Write 1/4 in eighths.",
-          "1/4 is 2/8. Add 2 eighths and 3 eighths."
+          "Are fourths and eighths the same size pieces? What should Teddy do first?",
+          "3/4 + 1/8 is 6/8 + 1/8, or 7/8. Do the same with these two days."
         ]
       },
       {
@@ -157,7 +157,7 @@
         "items": [{"text": "1/8 inch"}, {"text": "1/4 inch"}, {"text": "3/8 inch"}, {"text": "1/2 inch"}, {"text": "3/4 inch"}],
         "hints": [
           "Write every amount in eighths.",
-          "1/4 is 2/8, 1/2 is 4/8 and 3/4 is 6/8. Now order by the number of eighths."
+          "1/4 is 2/8. Write the others in eighths too, then order them by how many eighths."
         ]
       },
       {

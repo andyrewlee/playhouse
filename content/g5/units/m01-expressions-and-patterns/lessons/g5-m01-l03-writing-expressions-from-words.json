@@ -68,7 +68,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "An expression can record a calculation in words. Add 8 and 7, then multiply by 2, is written 2 × (8 + 7).", "show": {"text": "2 × (8 + 7)"}},
+      {"type": "show", "say": "An expression can record a calculation in words. Add 5 and 3, then multiply by 6, is written 6 × (5 + 3).", "show": {"text": "6 × (5 + 3)"}},
       {
         "type": "choose",
         "say": "Which expression means: add 8 and 7, then multiply by 2?",
@@ -76,7 +76,7 @@
         "answer": 1,
         "hints": [
           "Which step comes first in the words?",
-          "Parentheses make a step come first. Which expression keeps 8 + 7 together?"
+          "Add 5 and 3, then multiply by 6 was 6 × (5 + 3). What did the parentheses do there?"
         ]
       },
       {
@@ -86,7 +86,7 @@
         "answer": 1,
         "hints": [
           "Which number do you start with before you take some away?",
-          "You start with 10 and take 3 away from it. Which expression starts with the 10?"
+          "Subtract 2 from 9 is 9 - 2. Which number came first?"
         ]
       },
       {
@@ -96,7 +96,7 @@
         "answer": 2,
         "hints": [
           "The sum of 4 and 5 is one number. How do you show it must be found first?",
-          "Which expression keeps 4 + 5 together in parentheses?"
+          "Multiply 2 by the sum of 7 and 1 is 2 × (7 + 1). Write this one the same way."
         ]
       },
       {
@@ -106,7 +106,7 @@
         "answer": 0,
         "hints": [
           "With no parentheses, which comes first, the divide or the add?",
-          "Dividing comes first. Which words start with the 24 and divide it by 6?"
+          "10 ÷ 2 + 3 says: divide 10 by 2, then add 3. Read this one the same way."
         ]
       },
       {
@@ -116,7 +116,7 @@
         "answer": 2,
         "hints": [
           "Write the expression first. Where do the parentheses go?",
-          "Find 9 + 3 first. Then multiply by 4."
+          "Add 2 and 5, then multiply by 3 is 3 × (2 + 5). That is 3 × 7, or 21. Do the same here."
         ]
       },
       {
@@ -126,7 +126,7 @@
         "answer": 1,
         "hints": [
           "An equation has an equal sign. Which one has an equal sign?",
-          "An expression is the calculation by itself. Which one has no equal sign?"
+          "4 + 1 is an expression, and 4 + 1 = 5 is an equation. What is the difference?"
         ]
       },
       {

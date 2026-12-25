@@ -76,7 +76,7 @@
       {
         "type": "show",
         "say": "To add decimals, line up the decimal points so tenths sit on tenths and hundredths sit on hundredths.",
-        "show": {"text": "1.25 + 0.6 = 1.85"}
+        "show": {"text": "3.42 + 0.5 = 3.92"}
       },
       {
         "type": "choose",
@@ -95,7 +95,7 @@
         "answer": 2,
         "hints": [
           "In 0.6, is the 6 a tenth or a hundredth? Where did Mia put it?",
-          "The 6 is 6 tenths, so it belongs under the 2 tenths, not under the 5 hundredths."
+          "In 3.42 + 0.5, the 5 went under the 4, because both are tenths. Where should the 6 go here?"
         ]
       },
       {
@@ -104,8 +104,8 @@
         "options": [{"text": "6.32"}, {"text": "5.22"}, {"text": "6.22"}],
         "answer": 0,
         "hints": [
-          "Hundredths: 7 and 5 make 12. Write 2 and trade 10 hundredths for 1 tenth.",
-          "Tenths: 4 and 8 and the traded tenth make 13 tenths. What do you write, and what do you trade?"
+          "Start with the hundredths: 7 and 5. What do you write, and what do you trade?",
+          "Now the tenths. Did you add the one you traded? Do you need to trade again?"
         ]
       },
       {
@@ -115,7 +115,7 @@
         "answer": 2,
         "hints": [
           "Line up the dollars, dimes and cents. 75 cents and 40 cents: is that more than a dollar?",
-          "75 cents and 40 cents make 115 cents, which is 1 dollar and 15 cents. Now add the dollars."
+          "$0.80 and $1.50 is $2.30, because 80 cents and 50 cents make a dollar and 30 cents."
         ]
       },
       {
@@ -125,7 +125,7 @@
         "answer": 1,
         "hints": [
           "4.6 is about 5 and 2.75 is about 3. About how much is the sum?",
-          "The sum should be close to 8. Which choice is close to 8?"
+          "3.8 + 1.15 is about 4 + 1, or 5. Which choice is close to your estimate?"
         ]
       },
       {
@@ -134,8 +134,8 @@
         "options": [{"text": "22.03"}, {"text": "21.03"}, {"text": "22.13"}],
         "answer": 0,
         "hints": [
-          "Hundredths: 8 and 5 make 13. Tenths: 0 and 9 and the traded tenth make 10 tenths. What do you write?",
-          "10 tenths is 1 one, so the tenths place shows 0. Then the ones: 2 and 9 and the traded one."
+          "Start with the hundredths: 8 and 5. What do you write, and what do you trade?",
+          "Now the tenths: 0 and 9 and the one you traded. If they make 10, what do you write there?"
         ]
       },
       {

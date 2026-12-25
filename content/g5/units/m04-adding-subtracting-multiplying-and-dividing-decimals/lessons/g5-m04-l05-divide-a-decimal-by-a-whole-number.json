@@ -96,7 +96,7 @@
         "answer": 0,
         "hints": [
           "Is 4 tenths more or less than 1 whole?",
-          "The first place after the decimal point is the tenths place. Which choice has 4 there?"
+          "7 tenths is 0.7. Do the same with 4 tenths."
         ]
       },
       {
@@ -105,8 +105,8 @@
         "options": [{"text": "$2.01"}, {"text": "$20.10"}, {"text": "$2.10"}],
         "answer": 2,
         "hints": [
-          "Share the dollars first: 6 dollars among 3 friends. How many dollars each?",
-          "Now share the 3 dimes among 3 friends. How many dimes each? Are there any pennies?"
+          "Share the dollars first, then the dimes. How much of each does one friend get?",
+          "$8.60 shared by 2 is 4 dollars and 3 dimes each, or $4.30. Do the same with these dollars and dimes."
         ]
       },
       {
@@ -116,7 +116,7 @@
         "answer": 1,
         "hints": [
           "Share the 9 ones among 4 groups. How many each, and how many are left over?",
-          "Trade the leftover one for 10 tenths and add the 6 tenths. Now share those tenths among 4."
+          "What can you trade a leftover one for? Put those with the 6 tenths, then share them."
         ]
       },
       {
@@ -125,8 +125,8 @@
         "options": [{"text": "1.4"}, {"text": "11.4"}, {"text": "1.14"}],
         "answer": 2,
         "hints": [
-          "4 ones among 4 groups is 1 each. Now 5 tenths among 4 groups. How many each, and what is left?",
-          "Trade the leftover tenth for 10 hundredths and add the 6 hundredths. Share those among 4."
+          "Share the ones, then the tenths. How many are left over each time?",
+          "What can you trade a leftover tenth for? Put those with the 6 hundredths, then share them."
         ]
       },
       {
@@ -136,7 +136,7 @@
         "answer": 0,
         "hints": [
           "If each of 3 groups gets 1.7, what do all the groups make together?",
-          "Multiply the number of groups by the amount in each group. Does it give back 5.1?"
+          "8.4 ÷ 2 = 4.2 is checked by 2 × 4.2. Do the same with Ben's numbers."
         ]
       },
       {
@@ -146,7 +146,7 @@
         "answer": 1,
         "hints": [
           "9.36 is about 9. What is 9 ÷ 3?",
-          "The quotient should be close to 3. Which choice is close to 3?"
+          "8.24 ÷ 4 is about 8 ÷ 4, so it is 2.06, not 20.6. Use your estimate the same way."
         ]
       },
       {

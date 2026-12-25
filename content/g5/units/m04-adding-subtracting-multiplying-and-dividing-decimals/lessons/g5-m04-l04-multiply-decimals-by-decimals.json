@@ -71,8 +71,8 @@
     "screens": [
       {
         "type": "show",
-        "say": "On a hundredths grid, 0.3 × 0.4 is where 3 tenths and 4 tenths overlap: 12 small boxes, or 12 hundredths.",
-        "show": {"text": "0.3 × 0.4 = 0.12"}
+        "say": "On a hundredths grid, 0.2 × 0.8 is where 2 tenths and 8 tenths overlap: 16 small boxes, or 16 hundredths.",
+        "show": {"text": "0.2 × 0.8 = 0.16"}
       },
       {
         "type": "equation",
@@ -93,7 +93,7 @@
         "model": {"kind": "array", "rows": 6, "columns": 7},
         "hints": [
           "Each row is a tenth and each column is a tenth. How many rows do you need for 0.6?",
-          "Go 6 rows down and 7 columns across. How many small boxes is that, and how many hundredths?"
+          "For 0.2 × 0.8, you would go 2 rows down and 8 columns across. Do the same for these numbers."
         ]
       },
       {
@@ -104,7 +104,7 @@
         "answer": 1,
         "hints": [
           "How many small boxes are in the overlap? What is each box worth?",
-          "12 boxes, and each box is a hundredth. How do you write 12 hundredths?"
+          "For 0.2 × 0.8 there were 16 boxes, and that was 0.16. Do the same with these boxes."
         ]
       },
       {
@@ -114,7 +114,7 @@
         "answer": 0,
         "hints": [
           "Think 5 × 6 first. Then: a tenth times a tenth makes what size piece?",
-          "Tenths times tenths makes hundredths. How many hundredths, and can you write that with fewer digits?"
+          "0.4 × 0.5 is 20 hundredths, or 0.20. That is the same as 0.2. Do the same here."
         ]
       },
       {
@@ -129,7 +129,7 @@
         "answer": 2,
         "hints": [
           "How many small boxes are in the overlap? What is each box worth?",
-          "Each small box is a hundredth. Are 6 hundredths the same as 6 tenths?"
+          "0.2 × 0.8 was 16 hundredths. How many hundredths are here? Where does that digit go?"
         ]
       },
       {
@@ -138,8 +138,8 @@
         "options": [{"text": "0.48"}, {"text": "4.8"}, {"text": "0.408"}],
         "answer": 0,
         "hints": [
-          "1 × 0.4 is 4 tenths. What is 2 tenths times 4 tenths?",
-          "2 tenths times 4 tenths is 8 hundredths. Add 4 tenths and 8 hundredths."
+          "Find each part on its own. Which part is tenths, and which part is hundredths?",
+          "For 1.3 × 0.2: 1 × 0.2 is 0.2, and 0.3 × 0.2 is 0.06. Together they make 0.26."
         ]
       },
       {
@@ -148,8 +148,8 @@
         "options": [{"text": "32.5"}, {"text": "3.25"}, {"text": "0.325"}],
         "answer": 1,
         "hints": [
-          "2.5 is about 3 and 1.3 is about 1. About how big is the product?",
-          "25 × 13 is 325. Which choice is close to your estimate?"
+          "Round 2.5 and 1.3 to whole numbers. About how big is the product?",
+          "1.5 × 2.1 is about 2 × 2, so the digits 315 become 3.15. Use your estimate the same way."
         ]
       },
       {
@@ -159,7 +159,7 @@
         "answer": 2,
         "hints": [
           "Area is length times width. Split 1.5 into 1 and 0.5. What is 1 × 0.8?",
-          "Now 0.5 × 0.8, which is half of 0.8. Add the two parts."
+          "Now find 0.5 × 0.8. Half of a number is the same as 0.5 times it. Then add the two parts."
         ]
       },
       {

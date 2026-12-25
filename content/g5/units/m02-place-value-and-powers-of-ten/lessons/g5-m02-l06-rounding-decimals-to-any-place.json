@@ -79,7 +79,7 @@
         "answer": 2,
         "hints": [
           "Which two tenths does 6.48 sit between?",
-          "Look at the hundredths digit. Is it 5 or more?"
+          "What is halfway between those two tenths? Is 6.48 before it or past it?"
         ]
       },
       {
@@ -89,7 +89,7 @@
         "answer": 1,
         "hints": [
           "Rounding to a whole number leaves no digits after the decimal point. Which two whole numbers is it between?",
-          "Look at the tenths digit. Is it 5 or more?"
+          "What is halfway between those two whole numbers? Is 3.762 before it or past it?"
         ]
       },
       {
@@ -98,7 +98,7 @@
         "model": {"kind": "number-line", "from": 3, "to": 4, "parts": 10, "point": 3.8},
         "hints": [
           "Which two tenths is 3.76 between? Each small step on the line is one tenth.",
-          "Halfway between 3.7 and 3.8 is 3.75. Is 3.76 before halfway or past it?"
+          "What is halfway between those two tenths? Is 3.76 before it or past it?"
         ]
       },
       {
@@ -108,7 +108,7 @@
         "answer": 0,
         "hints": [
           "Which two hundredths does 0.836 sit between?",
-          "Look at the thousandths digit. Is it 5 or more?"
+          "What is halfway between those two hundredths? Is 0.836 before it or past it?"
         ]
       },
       {
@@ -132,8 +132,8 @@
         "options": [{"text": "9.9"}, {"text": "9.10"}, {"text": "10.0"}],
         "answer": 2,
         "hints": [
-          "9.97 sits between 9.9 and the next tenth. What is 9.9 plus one more tenth?",
-          "Ten tenths make one whole. What does 9 wholes and 10 tenths make?"
+          "Which tenth is just below 9.97? What is one more tenth than that?",
+          "4.98 to the nearest tenth is 5.0, because 49 tenths and one more is 50 tenths."
         ]
       },
       {
@@ -143,7 +143,7 @@
         "answer": 1,
         "hints": [
           "Which two tens does 47.385 sit between?",
-          "Look at the ones digit. Is it 5 or more?"
+          "What is halfway between those two tens? Is 47.385 before it or past it?"
         ]
       },
       {
@@ -153,7 +153,7 @@
         "answer": 0,
         "hints": [
           "To round to the tenths, which one digit should you look at?",
-          "The halfway point between 5.3 and 5.4 is 5.35. Is 5.349 before it or after it?"
+          "Round just once. Find the halfway point between 5.3 and 5.4. Is 5.349 before it or past it?"
         ]
       },
       {

@@ -78,7 +78,7 @@
         "answer": 0,
         "hints": [
           "Cut a strip in half. How many pieces do you have?",
-          "Halves are the pieces you get when you cut a whole into how many equal parts?"
+          "4 fourths fit in 1 whole. What do you think happens with halves?"
         ]
       },
       {
@@ -100,7 +100,7 @@
         "model": {"kind": "number-line", "from": 0, "to": 3, "parts": 4, "point": 1.75},
         "hints": [
           "How many small steps take you from 0 to 1?",
-          "4 steps reach 1. How many more steps do you take after that?"
+          "5 steps take you to 1 and 1 more step. Where do 7 steps take you?"
         ]
       },
       {
@@ -110,7 +110,7 @@
         "answer": 1,
         "hints": [
           "The divisor is 1/5. Is it the number of parts, or the size of each piece?",
-          "Dividing by a piece size asks how many of those pieces fit."
+          "3 ÷ (1/4) asked how many fourths fit in 3. Say 4 ÷ (1/5) the same way."
         ]
       },
       {
@@ -120,7 +120,7 @@
         "answer": 2,
         "hints": [
           "How many halves fit in one whole?",
-          "Each of the 5 wholes holds that many halves. Count them all."
+          "3 ÷ (1/2) is 6, because each of the 3 wholes has 2 halves. Do the same with 5."
         ]
       },
       {
@@ -133,7 +133,7 @@
         "answer": 18,
         "hints": [
           "How many sixths are in one whole?",
-          "There are 3 wholes, each with that many sixths. Multiply."
+          "2 wholes hold 6 + 6 sixths. How many do 3 wholes hold?"
         ]
       },
       {
@@ -143,7 +143,7 @@
         "answer": 1,
         "hints": [
           "How many fourths fit in just one whole?",
-          "Small pieces fit many times. Do more or fewer than 2 fourths fit in 2 wholes?"
+          "3 ÷ (1/4) was 12. Was that more or less than 3? Why?"
         ]
       },
       {
