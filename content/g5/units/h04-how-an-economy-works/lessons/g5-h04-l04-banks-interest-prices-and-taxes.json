@@ -250,15 +250,9 @@
         "type": "choose",
         "say": "Who is unemployed?",
         "options": [
-          {
-            "text": "A grandpa who has retired"
-          },
-          {
-            "text": "A dad who stays home by choice"
-          },
-          {
-            "text": "A cook with no job who is applying for one"
-          }
+          {"text": "A grandpa who has retired"},
+          {"text": "A dad who stays home by choice"},
+          {"text": "A cook who is looking for a job"}
         ],
         "answer": 2,
         "hints": [
@@ -290,15 +284,9 @@
         "type": "choose",
         "say": "Why do towns pay for streetlights with taxes?",
         "options": [
-          {
-            "text": "They shine for everyone, so few people would buy one alone"
-          },
-          {
-            "text": "Taxes make the lights free"
-          },
-          {
-            "text": "Only drivers need them"
-          }
+          {"text": "Few people would buy one for everyone"},
+          {"text": "Taxes make the lights free for all"},
+          {"text": "Only people who drive need them"}
         ],
         "answer": 0,
         "hints": [

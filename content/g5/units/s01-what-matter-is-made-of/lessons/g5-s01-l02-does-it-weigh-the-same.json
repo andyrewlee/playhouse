@@ -150,7 +150,10 @@
           { "text": "The scale was wrong every time" }
         ],
         "answer": 1,
-        "hints": ["What was all around the tin?", "Oxygen from the air joined with the metal and added its weight."]
+        "hints": [
+          "What was all around the tin?",
+          "The powder weighs more than the tin did. Where could extra matter have come from?"
+        ]
       },
       {
         "type": "choose",
@@ -161,7 +164,10 @@
           { "text": "It is squeezed into the ash" }
         ],
         "answer": 1,
-        "hints": ["What did you see going up the chimney?", "Matter isn't destroyed. Most of it left as gas."]
+        "hints": [
+          "What did you see going up the chimney?",
+          "Matter isn't destroyed. If it isn't in the ash, how did it get away?"
+        ]
       },
       {
         "type": "choose",

@@ -123,7 +123,10 @@
           { "text": "Fungi and bacteria eat it" }
         ],
         "answer": 2,
-        "hints": ["Is something alive doing it?", "Mold is one of them. It feeds on what is dead."]
+        "hints": [
+          "Is something alive doing it?",
+          "Think of the fuzzy spots on old bread. What are they living on?"
+        ]
       },
       {
         "type": "sort",
@@ -150,20 +153,23 @@
         "type": "choose",
         "say": "Why does food last longer in the refrigerator?",
         "options": [
-          { "text": "The cold slows down the living things that eat it" },
-          { "text": "The dark keeps it fresh" },
-          { "text": "The cold kills everything that could eat it" }
+          {"text": "The cold slows the living things that eat it"},
+          {"text": "The dark inside keeps the food fresh"},
+          {"text": "The cold kills everything that could eat it"}
         ],
         "answer": 0,
-        "hints": ["What is rotting, really?", "Molds and bacteria grow much more slowly when it's cold."]
+        "hints": [
+          "What is rotting, really?",
+          "Take the food out and leave it in the warm. Does it start to rot? So were they killed?"
+        ]
       },
       {
         "type": "choose",
         "say": "What if every decomposer stopped working?",
         "options": [
-          { "text": "Plants would grow faster" },
-          { "text": "Dead things would pile up and plants would run short of minerals" },
-          { "text": "Nothing would change" }
+          {"text": "Plants would grow faster than before"},
+          {"text": "Dead things would pile up everywhere"},
+          {"text": "Nothing in nature would change"}
         ],
         "answer": 1,
         "hints": ["Where would all the dead leaves go?", "What plants need would stay locked up in the pile."]

@@ -118,7 +118,7 @@
         "items": [
           { "text": "The water must be clear", "bin": 0 },
           { "text": "We have only 10 dollars", "bin": 1 },
-          { "text": "It must fill a cup in 5 minutes", "bin": 0 },
+          { "text": "It must clean a whole cup of water", "bin": 0 },
           { "text": "Use no more than 3 materials", "bin": 1 }
         ],
         "hints": ["Does it say what a good answer does?", "Money and materials that can run out are limits."]
@@ -139,7 +139,10 @@
           { "text": "No, germs can be too small to see" }
         ],
         "answer": 2,
-        "hints": ["Could something be in there that you can't see?", "A sand filter doesn't stop germs or salt."]
+        "hints": [
+          "Could something be in there that you can't see?",
+          "Could a germ fit through the gaps between grains of sand?"
+        ]
       },
       {
         "type": "choose",
@@ -170,7 +173,7 @@
         "answer": 1,
         "hints": [
           "What does a baby oyster need before it can grow?",
-          "New oysters grow on old shells, and then they filter water."
+          "What did the restaurants save, and what was done with it?"
         ]
       },
       {

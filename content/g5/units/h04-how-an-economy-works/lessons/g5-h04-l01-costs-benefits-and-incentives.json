@@ -287,15 +287,9 @@
         "type": "choose",
         "say": "Entry is free, but the line takes 2 hours. What does it cost you?",
         "options": [
-          {
-            "text": "Nothing"
-          },
-          {
-            "text": "Two hours you could have used for something else"
-          },
-          {
-            "text": "Only the bus home"
-          }
+          {"text": "Nothing at all"},
+          {"text": "Two hours of your time"},
+          {"text": "Only the bus ride home"}
         ],
         "answer": 1,
         "hints": [

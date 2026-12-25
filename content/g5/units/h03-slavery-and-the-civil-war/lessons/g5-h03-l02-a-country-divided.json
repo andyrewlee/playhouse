@@ -274,15 +274,9 @@
         "type": "choose",
         "say": "Read this: 'Cotton tied North and South together. Southern fields grew it. Northern mills spun it. Northern banks lent the money.' What is the claim?",
         "options": [
-          {
-            "text": "Cotton tied North and South together"
-          },
-          {
-            "text": "Mills spin cotton"
-          },
-          {
-            "text": "Banks lend money"
-          }
+          {"text": "Cotton tied North and South together"},
+          {"text": "Southern fields grew the cotton"},
+          {"text": "Northern banks lent the money"}
         ],
         "answer": 0,
         "hints": [

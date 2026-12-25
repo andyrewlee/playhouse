@@ -130,7 +130,7 @@
         "answer": 1,
         "hints": [
           "Was the picture still on the wall when you stood across the lamp?",
-          "It's up in the daytime, and the bright sky hides it."
+          "Where is Orion at midday in July? What hides it there?"
         ]
       },
       {
@@ -177,7 +177,10 @@
         "say": "It's midnight. Which way are you facing if you look straight up?",
         "options": [{"text": "toward the sun"}, {"text": "away from the sun"}, {"text": "toward the North Pole"}],
         "answer": 1,
-        "hints": ["In the model, where was your back at midnight?", "Our side of the Earth has turned away from the sun."]
+        "hints": [
+          "In the model, where was your back at midnight?",
+          "At noon, looking up means facing the sun. How far has the Earth turned by midnight?"
+        ]
       },
       {
         "type": "done",

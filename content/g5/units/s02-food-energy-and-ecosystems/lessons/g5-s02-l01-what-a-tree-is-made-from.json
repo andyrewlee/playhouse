@@ -128,12 +128,15 @@
         "type": "choose",
         "say": "A willow gained 164 pounds. Its soil lost 2 ounces. What does that show?",
         "options": [
-          { "text": "Soil is light" },
-          { "text": "The tree wasn't built from soil" },
-          { "text": "The tree wasn't really growing" }
+          {"text": "Soil weighs almost nothing"},
+          {"text": "The tree wasn't built from soil"},
+          {"text": "The tree wasn't really growing"}
         ],
         "answer": 1,
-        "hints": ["Did the soil lose anything like 164 pounds?", "The stuff had to come from somewhere else."]
+        "hints": [
+          "Did the soil lose anything like 164 pounds?",
+          "If the tree had been built from soil, what would the tub look like now?"
+        ]
       },
       {
         "type": "sort",

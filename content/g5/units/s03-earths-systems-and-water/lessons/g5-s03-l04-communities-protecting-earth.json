@@ -138,7 +138,10 @@
           { "text": "They blocked the way to where salmon lay eggs" }
         ],
         "answer": 2,
-        "hints": ["Where do salmon go to lay their eggs?", "The fish swim up the river, and a wall was in the way."]
+        "hints": [
+          "Where do salmon go to lay their eggs?",
+          "What did the fish meet when they swam up the river?"
+        ]
       },
       {
         "type": "sort",
@@ -156,9 +159,9 @@
         "type": "choose",
         "say": "Two sources disagree. What is the best next step?",
         "options": [
-          { "text": "Pick the one you like" },
-          { "text": "Use the number halfway between them" },
-          { "text": "Look for a third source and see who measured" }
+          {"text": "Use the number halfway between the two"},
+          {"text": "Pick the one that you like best"},
+          {"text": "Find a third source, and see who measured"}
         ],
         "answer": 2,
         "hints": ["Would your favorite always be right?", "More evidence helps you decide between them."]

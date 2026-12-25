@@ -153,15 +153,9 @@
         "type": "choose",
         "say": "What did the Emancipation Proclamation do in 1863?",
         "options": [
-          {
-            "text": "It ended the war"
-          },
-          {
-            "text": "It declared people free in the areas still in rebellion"
-          },
-          {
-            "text": "It freed every person in every state"
-          }
+          {"text": "It ended the war and brought the South back"},
+          {"text": "It declared people free in the rebelling areas"},
+          {"text": "It freed every enslaved person in every state"}
         ],
         "answer": 1,
         "hints": [
@@ -269,15 +263,9 @@
         "type": "choose",
         "say": "Why did Juneteenth come so long after the Proclamation?",
         "options": [
-          {
-            "text": "Lincoln didn't sign it until 1865"
-          },
-          {
-            "text": "The Proclamation left Texas out"
-          },
-          {
-            "text": "It could be carried out only where the Union army reached"
-          }
+          {"text": "Lincoln didn't sign it until the summer of 1865"},
+          {"text": "The Proclamation had left Texas off its list"},
+          {"text": "It took the Union army to carry it out there"}
         ],
         "answer": 2,
         "hints": [

@@ -253,15 +253,9 @@
         "type": "choose",
         "say": "Which question connects two sources: an 1835 treaty and a protest against it?",
         "options": [
-          {
-            "text": "How long was the road west?"
-          },
-          {
-            "text": "Who was president in 1835?"
-          },
-          {
-            "text": "Did the men who signed have the right to speak for the nation?"
-          }
+          {"text": "How long was the road going west?"},
+          {"text": "Who was the president in 1835?"},
+          {"text": "Could those men sign for everyone?"}
         ],
         "answer": 2,
         "hints": [
@@ -273,15 +267,9 @@
         "type": "choose",
         "say": "Which is true today?",
         "options": [
-          {
-            "text": "The Cherokee Nation has its own government in Oklahoma"
-          },
-          {
-            "text": "There are no Cherokee people left"
-          },
-          {
-            "text": "Everyone went back to Georgia in 1840"
-          }
+          {"text": "The Cherokee Nation governs itself"},
+          {"text": "There are no Cherokee people left"},
+          {"text": "Everyone went back to Georgia in 1840"}
         ],
         "answer": 0,
         "hints": [

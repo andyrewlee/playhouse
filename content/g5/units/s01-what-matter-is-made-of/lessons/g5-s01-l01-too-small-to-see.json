@@ -119,9 +119,9 @@
         "type": "choose",
         "say": "A spoonful of pale blue water goes into a big cup of clean water. Now the cup looks clear. Where is the blue?",
         "options": [
-          { "text": "It was destroyed" },
-          { "text": "It is there, spread out too thin to see" },
-          { "text": "It turned into water" }
+          {"text": "It was destroyed in the water"},
+          {"text": "It spread out too thin to see"},
+          {"text": "It turned into clear water"}
         ],
         "answer": 1,
         "hints": [
@@ -131,7 +131,7 @@
       },
       {
         "type": "choose",
-        "say": "Which one is made of particles?",
+        "say": "You have some salt, some water and some air. Which are made of particles?",
         "options": [
           { "text": "only the salt" },
           { "text": "only the salt and the water" },
@@ -150,7 +150,7 @@
         "answer": 0,
         "hints": [
           "If the dots are the water, can there be water between the dots?",
-          "The particles are all the water there is. The gaps are empty."
+          "Every bit of the water is in the dots. So what is left for the gaps?"
         ]
       },
       {
@@ -188,7 +188,10 @@
           { "text": "Only the heat of the popcorn traveled, not any popcorn" }
         ],
         "answer": 0,
-        "hints": ["What has to touch the inside of your nose?", "Tiny bits leave the popcorn and mix with the air."]
+        "hints": [
+          "What has to touch the inside of your nose?",
+          "What could leave the popcorn, mix with the air and get that far?"
+        ]
       },
       {
         "type": "done",

@@ -143,14 +143,14 @@
         "type": "choose",
         "say": "Why can a field feed more mice than owls?",
         "options": [
-          { "text": "Mice are good at hiding from owls" },
-          { "text": "Mice use up most of the energy before owls get any" },
-          { "text": "Owls need less energy" }
+          {"text": "Mice are good at hiding from owls"},
+          {"text": "Mice use up most of the energy first"},
+          {"text": "Owls need less energy than mice do"}
         ],
         "answer": 1,
         "hints": [
           "What were the mice doing with the energy in the seeds?",
-          "Mice run, grow and keep warm. Only a little is left to pass on."
+          "Mice run, grow and keep warm. Is the energy they spent still there for an owl?"
         ]
       },
       {
@@ -158,14 +158,20 @@
         "say": "Where does the energy go after a rabbit uses it to hop?",
         "options": [{"text": "back to the sun"}, {"text": "off into the air as heat"}, {"text": "back into the grass"}],
         "answer": 1,
-        "hints": ["How do you feel after you run?", "Bodies warm up, and the warmth drifts away."]
+        "hints": [
+          "How do you feel after you run?",
+          "When your body warms up, where does the warmth go in the end?"
+        ]
       },
       {
         "type": "choose",
         "say": "The sky is dark for a year. What runs out of energy first?",
         "options": [{"text": "plants"}, {"text": "lions"}, {"text": "zebras"}],
         "answer": 0,
-        "hints": ["Who gets energy straight from the light?", "Plants lose their supply at once. The others follow later."]
+        "hints": [
+          "Who gets energy straight from the light?",
+          "Who would still find something to eat for a while?"
+        ]
       },
       {
         "type": "done",

@@ -116,21 +116,30 @@
           { "text": "The rabbit lives in the grass" }
         ],
         "answer": 1,
-        "hints": ["Who gets something from whom?", "The rabbit eats the grass, so the stuff moves that way."]
+        "hints": [
+          "Who gets something from whom?",
+          "Which one eats the other? So which way does the stuff move?"
+        ]
       },
       {
         "type": "choose",
         "say": "Hunters take nearly all the sea otters. What happens to the urchins they eat?",
         "options": [{"text": "There are more urchins"}, {"text": "There are fewer urchins"}, {"text": "Nothing changes"}],
         "answer": 0,
-        "hints": ["What were the otters doing to the urchins?", "With fewer enemies, more urchins live."]
+        "hints": [
+          "What were the otters doing to the urchins?",
+          "What happens to a group of animals when its enemies are gone?"
+        ]
       },
       {
         "type": "choose",
-        "say": "And then what happens to the kelp that urchins eat?",
+        "say": "Now there are many more urchins. What happens to the kelp that they eat?",
         "options": [{"text": "It grows better"}, {"text": "Nothing changes"}, {"text": "There is less of it"}],
         "answer": 2,
-        "hints": ["Are there more or fewer mouths eating it?", "More urchins means more chewing."]
+        "hints": [
+          "Are there more or fewer mouths eating it?",
+          "What does each extra urchin do all day?"
+        ]
       },
       {
         "type": "sort",

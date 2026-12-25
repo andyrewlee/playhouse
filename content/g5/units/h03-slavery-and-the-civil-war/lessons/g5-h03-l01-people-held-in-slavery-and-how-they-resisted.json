@@ -149,15 +149,9 @@
         "type": "choose",
         "say": "Why do we say \"enslaved person\"?",
         "options": [
-          {
-            "text": "It means someone who escaped"
-          },
-          {
-            "text": "It shows that slavery was done to a person"
-          },
-          {
-            "text": "It was the word used in 1835"
-          }
+          {"text": "It means someone who escaped from slavery"},
+          {"text": "It shows that slavery was done to a person"},
+          {"text": "It was the polite word used in 1835"}
         ],
         "answer": 1,
         "hints": [
@@ -243,15 +237,9 @@
         "type": "choose",
         "say": "Harriet Jacobs had her letters mailed from New York. What was that meant to do?",
         "options": [
-          {
-            "text": "Get her a job there"
-          },
-          {
-            "text": "Make the doctor search in the wrong place"
-          },
-          {
-            "text": "Tell him that she was sorry"
-          }
+          {"text": "Help her find a job in that city"},
+          {"text": "Send the doctor to the wrong place"},
+          {"text": "Tell him that she was sorry"}
         ],
         "answer": 1,
         "hints": [

@@ -194,15 +194,9 @@
         "type": "choose",
         "say": "What did the United States really buy in 1803?",
         "options": [
-          {
-            "text": "Empty land that nobody had seen"
-          },
-          {
-            "text": "France's claim to land where many nations lived"
-          },
-          {
-            "text": "Only the city of New Orleans"
-          }
+          {"text": "Empty land that nobody had seen"},
+          {"text": "France's claim to other nations' land"},
+          {"text": "Only the city of New Orleans"}
         ],
         "answer": 1,
         "hints": [
@@ -248,15 +242,9 @@
         "type": "choose",
         "say": "Why did farmers in Ohio care who owned New Orleans?",
         "options": [
-          {
-            "text": "Their farms were in that city"
-          },
-          {
-            "text": "Their goods went down the river and through its port"
-          },
-          {
-            "text": "It was the nation's capital"
-          }
+          {"text": "Their farms were inside that city"},
+          {"text": "They shipped flour and pork through it"},
+          {"text": "It was the nation's capital then"}
         ],
         "answer": 1,
         "hints": [
@@ -268,15 +256,9 @@
         "type": "choose",
         "say": "The Mandan and Hidatsa villages were bigger than St. Louis. Why had traders from many nations been coming there for years?",
         "options": [
-          {
-            "text": "The villagers grew extra corn and lived on a river route"
-          },
-          {
-            "text": "No other nations lived near there"
-          },
-          {
-            "text": "Lewis and Clark had told them to"
-          }
+          {"text": "The villagers grew extra corn to trade"},
+          {"text": "No other nations lived anywhere near"},
+          {"text": "Lewis and Clark had told them to come"}
         ],
         "answer": 0,
         "hints": [

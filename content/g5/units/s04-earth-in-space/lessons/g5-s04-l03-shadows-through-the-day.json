@@ -100,9 +100,12 @@
       {
         "type": "choose",
         "say": "When is your shadow shortest?",
-        "options": [{"text": "early morning"}, {"text": "around the middle of the day"}, {"text": "sunset"}],
+        "options": [{"text": "early morning"}, {"text": "around noon"}, {"text": "sunset"}],
         "answer": 1,
-        "hints": ["When is the sun highest?", "A high light makes a short shadow."]
+        "hints": [
+          "When is the sun highest?",
+          "Hold a flashlight high over a pencil, then low. Which shadow is shorter?"
+        ]
       },
       {
         "type": "order",
@@ -130,17 +133,26 @@
         "say": "It's morning, and the sun is in the east. Which way does your shadow point?",
         "options": [{"text": "west"}, {"text": "east"}, {"text": "south"}],
         "answer": 0,
-        "hints": ["Does a shadow point toward the light or away from it?", "It falls on the side opposite the sun."]
+        "hints": [
+          "Does a shadow point toward the light or away from it?",
+          "Stand beside a lamp. On which side of you is it dark?"
+        ]
       },
       {
         "type": "choose",
-        "say": "The shadow was shortest at 12:00. About how long will it be at 2:00?",
+        "say": "The graph shows one stick's shadow in the morning, in centimeters. It is shortest at 12:00. About how long will it be at 2:00?",
         "look": {"model": {"kind": "graph", "as": "bar", "title": "A shadow in centimeters", "bars": [{"label": "10:00", "value": 30}, {"label": "11:00", "value": 22}, {"label": "12:00", "value": 18}], "step": 5}},
-        "options": [{"text": "12 centimeters"}, {"text": "18 centimeters"}, {"text": "30 centimeters"}],
+        "options": [
+          {"text": "10 centimeters"},
+          {"text": "20 centimeters"},
+          {"text": "30 centimeters"},
+          {"text": "45 centimeters"}
+        ],
         "answer": 2,
+        "look": {"model": {"kind": "graph", "as": "bar", "title": "The stick's shadow", "bars": [{"label": "9:00", "value": 45}, {"label": "10:00", "value": 30}, {"label": "11:00", "value": 20}, {"label": "12:00", "value": 15}], "step": 5}},
         "hints": [
           "Does the afternoon look like the morning, backward?",
-          "2:00 is as long after noon as 10:00 is before it."
+          "How long after noon is 2:00? Which morning time is that long before noon?"
         ]
       },
       {
@@ -148,7 +160,10 @@
         "say": "How far does the Earth turn in one hour?",
         "options": [{"text": "15 degrees"}, {"text": "90 degrees"}, {"text": "360 degrees"}],
         "answer": 0,
-        "hints": ["A full turn is 360 degrees and takes 24 hours. What is one part of 24?", "360 divided by 24 is 15."]
+        "hints": [
+          "How many degrees is a full turn? How many hours does it take?",
+          "Share the full turn equally among the hours."
+        ]
       },
       {
         "type": "done",

@@ -250,15 +250,9 @@
         "type": "choose",
         "say": "Which fact best supports the claim that Reconstruction was broken on purpose?",
         "options": [
-          {
-            "text": "Revels was a minister"
-          },
-          {
-            "text": "Armed men threatened voters in 1875"
-          },
-          {
-            "text": "New public schools opened"
-          }
+          {"text": "Hiram Revels had been a minister"},
+          {"text": "Armed men threatened voters in 1875"},
+          {"text": "New public schools were opened"}
         ],
         "answer": 1,
         "hints": [
@@ -270,15 +264,9 @@
         "type": "choose",
         "say": "What do a boycott in the 1860s and a march today have in common?",
         "options": [
-          {
-            "text": "One person alone can do them"
-          },
-          {
-            "text": "They both change the law right away"
-          },
-          {
-            "text": "Many people act together to get something changed"
-          }
+          {"text": "One person alone can do each of them"},
+          {"text": "They both change the law right away"},
+          {"text": "Many people act together for a change"}
         ],
         "answer": 2,
         "hints": [

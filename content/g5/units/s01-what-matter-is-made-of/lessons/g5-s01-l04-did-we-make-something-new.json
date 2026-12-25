@@ -120,12 +120,15 @@
         "type": "choose",
         "say": "Salt water dries up and white crystals are left. What does that show?",
         "options": [
-          { "text": "The salt was still there, only mixed" },
-          { "text": "The water turned into salt" },
-          { "text": "A new substance was made" }
+          {"text": "The salt was still there, only mixed"},
+          {"text": "The water turned into salt crystals"},
+          {"text": "A new substance was made in the cup"}
         ],
         "answer": 0,
-        "hints": ["What did you put in at the start?", "You got back what you started with, so nothing new was made."]
+        "hints": [
+          "What did you put in at the start?",
+          "Is what you got back any different from what you put in?"
+        ]
       },
       {
         "type": "sort",
@@ -143,9 +146,9 @@
         "type": "choose",
         "say": "Which is the strongest sign that a new substance was made?",
         "options": [
-          { "text": "It made some bubbles" },
-          { "text": "It acts differently in a test than it did before" },
-          { "text": "It was stirred for a long time" }
+          {"text": "It made some bubbles when it was heated"},
+          {"text": "It acts differently in the same test"},
+          {"text": "It was stirred for a very long time"}
         ],
         "answer": 1,
         "hints": [
@@ -157,12 +160,15 @@
         "type": "choose",
         "say": "Water boils and bubbles. Was a new substance made?",
         "options": [
-          { "text": "Yes, bubbles prove it" },
-          { "text": "No, the bubbles are water that turned to gas" },
-          { "text": "Yes, because it got hot" }
+          {"text": "Yes, bubbles always prove it"},
+          {"text": "No, the bubbles are water as a gas"},
+          {"text": "Yes, because the water got hot"}
         ],
         "answer": 1,
-        "hints": ["What do you get when the steam cools?", "Steam cools back to water, so it was water all along."]
+        "hints": [
+          "What was in the pot before the bubbles came?",
+          "Hold a cold spoon in the steam. What do you find on it?"
+        ]
       },
       {
         "type": "choose",

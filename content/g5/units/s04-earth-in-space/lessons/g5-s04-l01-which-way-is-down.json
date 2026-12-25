@@ -142,23 +142,23 @@
         "type": "choose",
         "say": "Why is the Earth shaped like a ball?",
         "options": [
-          { "text": "Gravity pulled it in toward the center from every side" },
-          { "text": "Wind wore off the corners" },
-          { "text": "It rolled around" }
+          {"text": "Gravity pulled every part inward"},
+          {"text": "Wind wore all the corners off"},
+          {"text": "It rolled around until it was round"}
         ],
         "answer": 0,
         "hints": [
           "What pulls on every part of a planet?",
-          "When everything is as close to the middle as it can get, you have a ball."
+          "What shape do you get when every part is as close to the middle as it can be?"
         ]
       },
       {
         "type": "choose",
         "say": "Why can a small asteroid look like a potato?",
         "options": [
-          { "text": "It is very old" },
-          { "text": "Its gravity is too weak to pull it round" },
-          { "text": "It is made of softer rock" }
+          {"text": "It is very old"},
+          {"text": "Its gravity is weak"},
+          {"text": "It is made of softer rock"}
         ],
         "answer": 1,
         "hints": ["Does a small rock pull hard or gently?", "Only a big thing has enough pull to flatten its own corners."]

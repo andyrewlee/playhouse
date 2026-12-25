@@ -151,15 +151,9 @@
         "type": "choose",
         "say": "In the gold rush, many storekeepers did better than miners. Why?",
         "options": [
-          {
-            "text": "Miners had to give their gold to the government"
-          },
-          {
-            "text": "Every miner had to buy food and tools, but few found much gold"
-          },
-          {
-            "text": "Storekeepers found more gold than miners did"
-          }
+          {"text": "Storekeepers found more gold than miners did"},
+          {"text": "Every miner had to buy food and tools from them"},
+          {"text": "Miners had to give their gold to the government"}
         ],
         "answer": 1,
         "hints": [
@@ -171,15 +165,9 @@
         "type": "choose",
         "say": "After the railroad came, why could a farm grow only wheat?",
         "options": [
-          {
-            "text": "It could sell wheat far away and buy the rest"
-          },
-          {
-            "text": "Nothing else would grow"
-          },
-          {
-            "text": "The trains would carry only wheat"
-          }
+          {"text": "It could trade its wheat for the rest"},
+          {"text": "Nothing else would grow there"},
+          {"text": "The trains would carry only wheat"}
         ],
         "answer": 0,
         "hints": [
@@ -245,15 +233,9 @@
         "type": "choose",
         "say": "Read this: 'The railroad was a disaster for the Plains nations. It split their hunting lands, and it brought the hunters who killed the buffalo.' What is the claim?",
         "options": [
-          {
-            "text": "The railroad split hunting lands"
-          },
-          {
-            "text": "Hunters killed buffalo"
-          },
-          {
-            "text": "The railroad was a disaster for the Plains nations"
-          }
+          {"text": "The railroad split the nations' hunting lands"},
+          {"text": "The railroad brought the hunters who killed the buffalo"},
+          {"text": "The railroad was a disaster for the Plains nations"}
         ],
         "answer": 2,
         "hints": [

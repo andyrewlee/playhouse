@@ -121,7 +121,10 @@
         "items": [{"text": "a glacier"}, {"text": "a worm"}, {"text": "a cliff"}, {"text": "the wind"}],
         "spots": [{"text": "land"}, {"text": "water"}, {"text": "air"}, {"text": "life"}],
         "answer": [1, 3, 0, 2],
-        "hints": ["Which one is made of frozen water?", "The worm is alive, the cliff is rock, and the wind is moving air."]
+        "hints": [
+          "Which one is made of frozen water?",
+          "For each of the others, ask: is it alive, is it rock, or is it something you can only feel moving?"
+        ]
       },
       {
         "type": "choose",
@@ -132,7 +135,10 @@
           { "text": "The air is changing the living things" }
         ],
         "answer": 1,
-        "hints": ["Which one is losing pieces?", "The waves do the work, and the rock wears away."]
+        "hints": [
+          "Which one is losing pieces?",
+          "Which one is doing the work, and which one is wearing away?"
+        ]
       },
       {
         "type": "choose",
@@ -143,7 +149,10 @@
           { "text": "The air is helping life" }
         ],
         "answer": 0,
-        "hints": ["Is a tree land, water, air or life?", "The roots are alive, and they keep the soil in place."]
+        "hints": [
+          "Is a tree land, water, air or life?",
+          "What would happen to the soil on the bank without the roots?"
+        ]
       },
       {
         "type": "order",
@@ -154,21 +163,30 @@
           { "text": "drops in a cloud" },
           { "text": "rain on a hill" }
         ],
-        "hints": ["What has to happen before there's a cloud?", "Water goes up as a gas, cools into drops, and falls."]
+        "hints": [
+          "What has to happen before there's a cloud?",
+          "When does water go up as a gas? What happens to the gas high up, where it's cold?"
+        ]
       },
       {
         "type": "choose",
         "say": "How does desert dust get to a forest across the ocean?",
         "options": [{"text": "Rivers carry it"}, {"text": "Animals carry it"}, {"text": "Wind lifts it and carries it"}],
         "answer": 2,
-        "hints": ["What can cross an ocean without a boat?", "The air picks it up, and rain brings it down."]
+        "hints": [
+          "What can cross an ocean without a boat?",
+          "Which of the four systems is over the desert, the ocean and the forest at the same time?"
+        ]
       },
       {
         "type": "choose",
         "say": "All the trees on a hill are cut down. What is likely to happen in a big rain?",
         "options": [{"text": "Soil washes into the stream"}, {"text": "The soil dries out and stays where it is"}, {"text": "The rain soaks in faster than before"}],
         "answer": 0,
-        "hints": ["What were the roots doing?", "With nothing to hold it, the soil goes where the water goes."]
+        "hints": [
+          "What were the roots doing?",
+          "If nothing holds the soil, where can running water take it?"
+        ]
       },
       {
         "type": "done",

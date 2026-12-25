@@ -172,15 +172,9 @@
         "type": "choose",
         "say": "Why did the trail bend to follow rivers?",
         "options": [
-          {
-            "text": "The river was the shortest way"
-          },
-          {
-            "text": "The wagons floated most of the way"
-          },
-          {
-            "text": "Oxen and people needed water and grass every day"
-          }
+          {"text": "The river was the shortest way"},
+          {"text": "The wagons floated most of the way"},
+          {"text": "Oxen needed water and grass"}
         ],
         "answer": 2,
         "hints": [
@@ -226,17 +220,12 @@
         "type": "choose",
         "say": "What was the most common cause of death on the trail?",
         "options": [
-          {
-            "text": "Attacks"
-          },
-          {
-            "text": "Disease"
-          },
-          {
-            "text": "Rattlesnakes"
-          }
+          {"text": "Attacks"},
+          {"text": "Rattlesnakes"},
+          {"text": "Drowning"},
+          {"text": "Disease"}
         ],
-        "answer": 1,
+        "answer": 3,
         "hints": [
           "What did people drink, and where did it come from?",
           "Cholera spreads in dirty water."
@@ -246,15 +235,9 @@
         "type": "choose",
         "say": "Which is true about Native people and the travelers?",
         "options": [
-          {
-            "text": "They often traded, and guided people across rivers"
-          },
-          {
-            "text": "They almost always fought"
-          },
-          {
-            "text": "They never met"
-          }
+          {"text": "They often traded with each other"},
+          {"text": "They almost always fought each other"},
+          {"text": "They almost never met each other"}
         ],
         "answer": 0,
         "hints": [

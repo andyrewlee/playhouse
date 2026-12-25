@@ -111,7 +111,7 @@
         "answer": 1,
         "hints": [
           "What happened to the flashlight at the end of the hall?",
-          "The sun is about as bright as many stars. It's just much nearer."
+          "If two stars are just alike, which one looks brighter from here?"
         ]
       },
       {
@@ -121,7 +121,7 @@
         "answer": 0,
         "hints": [
           "They match. So what else could be different?",
-          "Light spreads out on its way to you, so less of it gets to your eye."
+          "What happens to light on its way to you?"
         ]
       },
       {
@@ -133,7 +133,10 @@
           { "text": "It spreads over a bigger area" }
         ],
         "answer": 2,
-        "hints": ["What did you count on the graph paper?", "The same light had to cover more and more squares."]
+        "hints": [
+          "What did you count on the graph paper?",
+          "Farther from the lamp, did the same light cover more squares or fewer?"
+        ]
       },
       {
         "type": "order",
@@ -141,7 +144,7 @@
         "items": [{"text": "the Moon"}, {"text": "the sun"}, {"text": "Proxima Centauri"}, {"text": "Betelgeuse"}],
         "hints": [
           "Which one did astronauts walk on?",
-          "Light takes 1 second, then 8 minutes, then 4 years, then hundreds of years."
+          "How long does light take to get here from each one? The story tells you."
         ]
       },
       {
@@ -149,14 +152,20 @@
         "say": "Proxima is the nearest star after the sun, but you can't see it without a telescope. Why?",
         "options": [{"text": "It gives out very little light"}, {"text": "It is farther away than the stars we can see"}, {"text": "It is only up in the daytime"}],
         "answer": 0,
-        "hints": ["If it isn't the distance, what's the other reason?", "A small, dim star can be near and still look faint."]
+        "hints": [
+          "If it isn't the distance, what's the other reason?",
+          "Are all stars equally bright up close?"
+        ]
       },
       {
         "type": "choose",
         "say": "What does a light-year measure?",
         "options": [{"text": "time"}, {"text": "brightness"}, {"text": "distance"}],
         "answer": 2,
-        "hints": ["Is a mile a time?", "It's how far light goes in a year."]
+        "hints": [
+          "Is a mile a time?",
+          "If a shop is \"5 minutes away\", what are you really telling somebody about it?"
+        ]
       },
       {
         "type": "done",

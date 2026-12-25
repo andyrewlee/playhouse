@@ -166,15 +166,9 @@
         "type": "choose",
         "say": "A fisher has fish and wants shoes. The shoemaker wants eggs. What is the trouble?",
         "options": [
-          {
-            "text": "Fish are too cheap"
-          },
-          {
-            "text": "The shoemaker doesn't want what the fisher has"
-          },
-          {
-            "text": "The shoemaker has no shoes left"
-          }
+          {"text": "Fish are much too cheap"},
+          {"text": "The shoemaker doesn't want fish"},
+          {"text": "The shoemaker has no shoes left"}
         ],
         "answer": 1,
         "hints": [

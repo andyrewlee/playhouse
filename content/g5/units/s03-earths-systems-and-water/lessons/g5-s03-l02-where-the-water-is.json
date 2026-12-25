@@ -112,9 +112,17 @@
       {
         "type": "choose",
         "say": "Where is most of Earth's fresh water?",
-        "options": [{"text": "in rivers"}, {"text": "in ice"}, {"text": "in clouds"}],
-        "answer": 1,
-        "hints": ["Think of Antarctica.", "It is frozen in glaciers and ice sheets."]
+        "options": [
+          {"text": "in rivers"},
+          {"text": "in clouds"},
+          {"text": "in ice"},
+          {"text": "underground"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which of these can pile up for thousands of years?",
+          "What covers nearly all of Antarctica?"
+        ]
       },
       {
         "type": "order",
@@ -122,16 +130,16 @@
         "items": [{"text": "oceans"}, {"text": "ice"}, {"text": "groundwater"}, {"text": "rivers"}],
         "hints": [
           "Which one is salty and covers most of the Earth?",
-          "After the oceans comes ice, then water under the ground."
+          "Which frozen place holds most of the fresh water? Where does rain go when it soaks in?"
         ]
       },
       {
         "type": "choose",
         "say": "What does groundwater look like?",
         "options": [
-          { "text": "a lake in a cave" },
-          { "text": "a river in a tunnel" },
-          { "text": "water in the gaps between sand and rock" }
+          {"text": "a lake inside a cave"},
+          {"text": "a river in a stone tunnel"},
+          {"text": "water between grains of sand"}
         ],
         "answer": 2,
         "hints": [
@@ -141,17 +149,28 @@
       },
       {
         "type": "choose",
-        "say": "Pumps take out 5 feet of water a year, and rain puts back 1. What happens to the well?",
+        "say": "Pumps take 5 feet of water a year out of the ground, and rain puts back 1. What happens to the water level?",
         "options": [{"text": "It drops 4 feet a year"}, {"text": "It rises 4 feet a year"}, {"text": "It stays the same"}],
         "answer": 0,
-        "hints": ["Is more going out or coming in?", "5 out and 1 in leaves it 4 lower."]
+        "hints": [
+          "Is more going out or coming in?",
+          "Take what comes in away from what goes out."
+        ]
       },
       {
         "type": "choose",
-        "say": "A graph says ice is 69 percent. What is it 69 percent of?",
-        "options": [{"text": "all of Earth's water"}, {"text": "Earth's fresh water"}, {"text": "the ocean"}],
+        "say": "This graph splits some water into 100 parts and shows where it is. What are the 100 parts?",
+        "options": [
+          {"text": "all of Earth's water"},
+          {"text": "Earth's fresh water"},
+          {"text": "the salty ocean"}
+        ],
         "answer": 1,
-        "hints": ["Could ice be more than half of all the water on Earth?", "It's the biggest part of the small fresh part."]
+        "look": {"model": {"kind": "graph", "as": "bar", "bars": [{"label": "ice", "value": 69}, {"label": "underground", "value": 30}, {"label": "all the rest", "value": 1}], "step": 10}},
+        "hints": [
+          "Could ice be more than half of all the water on Earth?",
+          "If the ocean were in this graph, how tall would its bar be?"
+        ]
       },
       {
         "type": "done",

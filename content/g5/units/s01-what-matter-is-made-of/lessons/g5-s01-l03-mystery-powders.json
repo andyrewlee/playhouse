@@ -112,14 +112,20 @@
         "say": "A white powder fizzes in vinegar. Which could it be?",
         "options": [{"text": "salt"}, {"text": "sugar"}, {"text": "baking soda"}],
         "answer": 2,
-        "hints": ["Which one puffs up a cake?", "Salt and sugar just sit in vinegar or dissolve. One powder makes gas."]
+        "hints": [
+          "Which one puffs up a cake?",
+          "Think of your tests. Which powder made a gas in vinegar?"
+        ]
       },
       {
         "type": "choose",
         "say": "A white powder makes water milky and then sinks. Which is it?",
         "options": [{"text": "cornstarch"}, {"text": "sugar"}, {"text": "salt"}],
         "answer": 0,
-        "hints": ["Which ones make clear water?", "Salt and sugar dissolve. This one doesn't."]
+        "hints": [
+          "Which ones make clear water?",
+          "Which powder doesn't dissolve?"
+        ]
       },
       {
         "type": "sort",
@@ -148,7 +154,10 @@
         "say": "You want to know which dissolves more, salt or sugar. What must be the same?",
         "options": [{"text": "the amount of water"}, {"text": "the color of the cups"}, {"text": "the amount that dissolves"}],
         "answer": 0,
-        "hints": ["What if one cup had a gallon of water?", "More water takes in more powder, so the water has to match."]
+        "hints": [
+          "What if one cup had a gallon of water?",
+          "More water takes in more powder. How could that make the test unfair?"
+        ]
       },
       {
         "type": "choose",
