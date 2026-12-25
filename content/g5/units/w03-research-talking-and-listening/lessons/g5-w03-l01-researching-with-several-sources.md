@@ -93,7 +93,7 @@ Rosa wears a veil over her face when she opens a hive. She uses a smoker, a can 
 
 ## Day 2: Practice
 
-Your child works the printed page. Items 7 to 9 start their own project for lessons 2 and 7; sit beside them for any search.
+Your child works the printed page. Items 7 to 9 start their own project for lessons 2 and 7; sit beside them for any search. A child who only ever wants one topic can keep it by asking how something in it works: "soccer" becomes "Why does a kicked ball curve?"
 
 1. Kofi wants to research the ocean. Which set splits his topic into aspects? (a) animals of the ocean, why the ocean is salty, how waves form (b) the ocean, the big ocean, the blue ocean
 2. Hana is researching beaches. Is each source experience or a person, print or digital? (a) a printed atlas (b) a talk with a lifeguard (c) a library's online encyclopedia

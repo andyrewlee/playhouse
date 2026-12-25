@@ -65,7 +65,7 @@ About 6 minutes.
 
 **Say:** "One sitting, pencil moving the whole time. No erasing. If you get stuck, switch to another sense."
 
-**Your child:** Often stops after a minute to fix a word. Say "Cross it out and keep going; quick writes are for getting it down." Tell them most days will now start with a 5 to 15 minute quick write, and mark today on the calendar.
+**Your child:** Often stops after a minute to fix a word. Say "Cross it out and keep going; quick writes are for getting it down." If they say "Done" after two lines, put a finger on the last one and ask "What else would I notice right there?" They write the answer as the next line. Tell them most days will now start with a 5 to 15 minute quick write, and mark today on the calendar.
 
 ## Day 2: Practice
 

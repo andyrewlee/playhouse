@@ -87,7 +87,7 @@ The lot on Maple Street doesn't have to be an eyesore. With a little work, it co
 
 ### Step 5. Write: fix mine, then introduce yours (7 min)
 
-**Do:** Write a weak introduction for the hamster plan in front of your child: "We should get it. It would be better." Then your child picks a real opinion for this week (a change at home, something for your street, or a book), boxes a plan and writes the introduction. Keep it in the writing folder; lessons 2 and 3 finish it.
+**Do:** Write a weak introduction for the hamster plan in front of your child: "We should get it. It would be better." Then your child picks a real opinion for this week (a change at home, on their team or on your street, or a book), boxes a plan and writes the introduction. Keep it in the writing folder; lessons 2 and 3 finish it.
 
 **Say:** "Read mine as if you'd never heard of our pet idea. What's missing? Now yours: what does a stranger need first, what do you think, and what's coming?"
 

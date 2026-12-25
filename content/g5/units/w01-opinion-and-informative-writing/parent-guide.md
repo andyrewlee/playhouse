@@ -52,6 +52,7 @@ Think out loud: "My reader is Mom. She'll ask, 'Better how?' *Better* and *so go
 
 - **Starting in the middle.** "We should fix it." They know what *it* is and forget that the reader doesn't. Have them read the first line to someone in another room and see what questions come back.
 - **Giving feelings as support.** "Because it's awesome" feels powerful to the person who feels it. Ask what a doubtful aunt would want to know.
+- **Stopping after one line.** "We need a dog. It would be fun." To them the rest is obvious. Asking for "more" gets you *very* fun. Read the line back and ask the one question a stranger would ask, such as "Fun how? What would you do first?" They answer aloud, then write that answer down. Three questions make a paragraph.
 - **Adding something new at the end.** A fresh idea often arrives just as they finish. It's a good idea in the wrong place, so help them move it into a paragraph of its own.
 
 ## What a good answer sounds like

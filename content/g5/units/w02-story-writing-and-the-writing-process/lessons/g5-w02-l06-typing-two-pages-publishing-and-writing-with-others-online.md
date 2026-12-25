@@ -12,7 +12,7 @@ Two double-spaced pages is about 500 words, often half an hour of steady typing 
 
 About 15 minutes, some of it ahead of time.
 
-- Set up a simple writing program with a normal-size font and double spacing. Tape a strip of paper with the home row (A S D F, J K L ;) above the keyboard.
+- Set up a simple writing program with a normal-size font and double spacing. No keyboard at home? A public library computer works; book an hour. Tape a strip of paper with the home row (A S D F, J K L ;) above the keyboard.
 - Ahead of time, set up a shared online document, share it only with one family member you've chosen, and tell them the plan.
 - Draw a keyboard on a sheet of paper for each player for the Paper keyboard practice game, and write 10 word cards: 5 home row words (sad, lad, ask, flask, salad) and 5 reach words (jar, rock, quiz, wipe, cozy).
 - Set out the edited unit story, the writing folder, the Quick Writes notebook, a timer, paper and colored pencils.
