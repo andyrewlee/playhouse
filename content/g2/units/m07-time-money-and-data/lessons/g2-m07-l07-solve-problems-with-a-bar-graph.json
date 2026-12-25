@@ -62,14 +62,34 @@
         "instructions_parent": "Read each problem aloud. In each box your child writes an equation with a ? and the answer, like 9 + 6 = ?, 15.",
         "items": [
           {"type": "info", "visual": {"kind": "bar-graph", "labels": ["Aiko", "Femi", "Rosa", "Dmitri"], "values": [8, 12, 5, 10], "max": 12, "step": 1, "title": "Books We Read"}},
-          {"type": "problem", "text": "How many books did Femi read?", "answer": "box", "box_width": 3.0},
-          {"type": "problem", "text": "How many books did Aiko and Rosa read together?", "answer": "box", "box_width": 3.0},
-          {"type": "problem", "text": "How many more books did Femi read than Aiko?", "answer": "box", "box_width": 3.0},
-          {"type": "problem", "text": "How many fewer books did Rosa read than Dmitri?", "answer": "box", "box_width": 3.0},
-          {"type": "problem", "text": "Who read 3 more books than Rosa?", "answer": "box", "box_width": 3.0},
-          {"type": "problem", "text": "How many books did all four read in all?", "answer": "box", "box_width": 3.0},
-          {"type": "problem", "text": "Next month, Rosa wants to read as many as Femi did this month. How many more books is that than Rosa read this month?", "answer": "box", "box_width": 3.0},
-          {"type": "problem", "text": "A second graph shows 20 books read by two children. Wren read 11. How many did the other child read?", "answer": "box", "box_width": 3.0}
+          {"type": "problem", "text": "How many books did Femi read?", "answer": "box", "box_width": 2},
+          {
+            "type": "problem",
+            "text": "How many books did Aiko and Rosa read together?",
+            "answer": "box",
+            "box_width": 2
+          },
+          {"type": "problem", "text": "How many more books did Femi read than Aiko?", "answer": "box", "box_width": 2},
+          {
+            "type": "problem",
+            "text": "How many fewer books did Rosa read than Dmitri?",
+            "answer": "box",
+            "box_width": 2
+          },
+          {"type": "problem", "text": "Who read 3 more books than Rosa?", "answer": "box", "box_width": 2},
+          {"type": "problem", "text": "How many books did all four read in all?", "answer": "box", "box_width": 2},
+          {
+            "type": "problem",
+            "text": "Next month, Rosa wants to read as many as Femi did this month. How many more books is that than Rosa read this month?",
+            "answer": "box",
+            "box_width": 2
+          },
+          {
+            "type": "problem",
+            "text": "A second graph shows 20 books read by two children. Wren read 11. How many did the other child read?",
+            "answer": "box",
+            "box_width": 2
+          }
         ]
       }
     ]

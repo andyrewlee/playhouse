@@ -43,7 +43,13 @@
         "items": [
           { "type": "oral", "text": "Name someone who is in charge in a place you go. What do they have to take care of?" },
           { "type": "choice", "text": "Who is in charge of keeping swimmers safe?", "choices": ["lifeguard", "mayor", "bus driver"] },
-          { "type": "match", "text": "Draw a line from each person to what they take care of.", "left": ["bus driver", "librarian", "doctor"], "right": ["books", "sick people", "the bus"] },
+          {
+            "type": "match",
+            "text": "Draw a line from each person to what they take care of.",
+            "left": ["bus driver", "librarian", "doctor"],
+            "right": ["books", "sick people", "the bus"],
+            "right_pictures": ["book", "hot-face", "bus"]
+          },
           { "type": "problem", "text": "Draw a person in charge, doing their job.", "answer": "space", "space": 1.45 },
           { "type": "choice", "text": "Zoe is the line leader. She runs ahead and leaves everybody behind. Is she doing her job? What should she do?", "choices": ["yes", "no"] }
         ]

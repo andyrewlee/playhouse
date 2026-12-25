@@ -23,6 +23,7 @@ from reportlab.lib import colors
 from reportlab.lib.pagesizes import letter
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.lib.utils import ImageReader
 from reportlab.pdfgen import canvas as rl_canvas
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -38,6 +39,9 @@ pdfmetrics.registerFont(TTFont("Sans", os.path.join(FONT_DIR, "DejaVuSans.ttf"))
 pdfmetrics.registerFont(TTFont("Sans-Bold", os.path.join(FONT_DIR, "DejaVuSans-Bold.ttf")))
 pdfmetrics.registerFont(TTFont("Serif", os.path.join(FONT_DIR, "DejaVuSerif.ttf")))
 pdfmetrics.registerFont(TTFont("Serif-Bold", os.path.join(FONT_DIR, "DejaVuSerif-Bold.ttf")))
+pdfmetrics.registerFont(TTFont("Reader", os.path.join(FONT_DIR, "Andika-Regular.ttf")))      # letters shaped for new readers
+pdfmetrics.registerFont(TTFont("Reader-Bold", os.path.join(FONT_DIR, "Andika-Bold.ttf")))
+PICTURES = os.path.join(CONTENT, "k3", "assets", "pictures")
 
 # The unit code's letter names its strand, which picks the worksheet's color.
 STRAND = {"m": "Math", "f": "Foundations", "r": "Reading", "w": "Writing", "l": "Language",
@@ -52,15 +56,17 @@ INK = colors.HexColor("#222222")
 SOFT = colors.HexColor("#666666")
 RULE = colors.HexColor("#9a9a9a")
 FAINT = colors.HexColor("#cfcfcf")
+GUIDE = colors.HexColor("#b4b4b4")   # the middle and top of a primary writing line
 SHADE = colors.HexColor("#bcbcbc")
 TITLE_BAR_W = 5     # the strand-colored bar beside each worksheet's title
 
 # Sizes by grade: text the child reads, equations, passages, the writing line's height, and whether
-# writing lines have a dashed midline (grades 1 and 2 write on primary-style lines).
+# writing lines have a dashed midline (grades 1 and 2 write on primary-style lines). `tail` is the room under
+# each primary line for the tails of g, p and y, and `fill` what a line with a blank to write in adds to its height.
 SIZES = {
-    0: dict(text=18, eq=22, passage=16, line=40, primary=True),
-    1: dict(text=16, eq=20, passage=15, line=36, primary=True),
-    2: dict(text=15, eq=18, passage=14, line=31, primary=True),
+    0: dict(text=18, eq=22, passage=19, line=40, tail=12, fill=12, primary=True),
+    1: dict(text=16, eq=20, passage=18.5, line=36, tail=11, fill=12, primary=True),
+    2: dict(text=15, eq=18, passage=16.5, line=31, tail=9, fill=11, primary=True),
     3: dict(text=14, eq=17, passage=13, line=27, primary=False),
     4: dict(text=13, eq=16, passage=12.5, line=25, primary=False),
     5: dict(text=13, eq=16, passage=12.5, line=25, primary=False),
@@ -68,6 +74,7 @@ SIZES = {
     7: dict(text=12, eq=15, passage=11.5, line=23, primary=False),
     8: dict(text=12, eq=15, passage=11.5, line=23, primary=False),
 }
+YOUNG = 2                     # up to this grade a page is never shrunk to save paper, and its pages are filled alike
 MARGIN_X = 0.6 * INCH
 TOP = PAGE_H - 0.5 * INCH
 FOOT_Y = 0.45 * INCH          # baseline of the lowest footer line
@@ -254,7 +261,7 @@ def draw_line(c, line, x, y, size, color=INK, font_family="Sans"):
             font = f"{font_family}-Bold" if bold & 1 else font_family
             c.setFont(font, size)
             c.setFillColor(color)
-            if bold & 2 and font_family == "Serif":      # stage directions, titles of books and words from other languages
+            if bold & 2 and font_family != "Sans":      # stage directions, titles of books and words from other languages
                 t_ = c.beginText()
                 t_.setFont(font, size)
                 t_.setTextTransform(1, 0, SLANT, 1, x, y)
@@ -270,15 +277,22 @@ def draw_line(c, line, x, y, size, color=INK, font_family="Sans"):
     return x
 
 
-def text_height(text, size, width, lead=1.32):
-    return len(wrap(text, size, width)) * size * lead
+def fill_room(lines, fill):
+    """The room above each line: `fill` where there is a blank to write in, but not on the first, which has the gap over it."""
+    return [fill if k and any(t[0] == "blank" for t in ln) else 0 for k, ln in enumerate(lines)]
 
 
-def draw_text(c, text, x, top, size, width, lead=1.32, color=INK):
+def text_height(text, size, width, lead=1.32, fill=0):
+    lines = wrap(text, size, width)
+    return len(lines) * size * lead + sum(fill_room(lines, fill))
+
+
+def draw_text(c, text, x, top, size, width, lead=1.32, color=INK, fill=0):
     """Draw wrapped rich text with its first line's top at `top`; return the y under the last line."""
     y = top
-    for ln in wrap(text, size, width):
-        y -= size * lead
+    lines = wrap(text, size, width)
+    for ln, room in zip(lines, fill_room(lines, fill)):
+        y -= size * lead + room
         draw_line(c, ln, x, y + size * (lead - 1) + size * 0.22, size, color)
     return y
 
@@ -292,24 +306,25 @@ def fit_size(text, font, size, width, min_size=7):
 # ----------------------------------------------------------------------------------------------- writing lines
 def writing_lines(c, x, top, w, n, g):
     """n writing lines under `top`. Grades 1 and 2 get a dashed midline."""
-    h = SIZES[g]["line"]
+    h, tail = SIZES[g]["line"], SIZES[g].get("tail", 0)
     for i in range(n):
-        base = top - (i + 1) * h + 4
+        base = top - (i + 1) * h - i * tail + 4
         c.setStrokeColor(RULE)
         c.setLineWidth(0.8)
         c.setDash()
         c.line(x, base, x + w, base)
         if SIZES[g]["primary"]:
-            c.setStrokeColor(FAINT)
+            c.setStrokeColor(GUIDE)
             c.setLineWidth(0.6)
             c.setDash(3, 3)
             c.line(x, base + h * 0.42, x + w, base + h * 0.42)
             c.setDash()
-            c.setStrokeColor(FAINT)
-            c.setLineWidth(0.6)
             c.line(x, base + h * 0.84, x + w, base + h * 0.84)
     c.setDash()
-    return n * h
+
+
+def lines_height(n, g):
+    return n * SIZES[g]["line"] + max(0, n - 1) * SIZES[g].get("tail", 0)
 
 
 def answer_box(c, x, y_top, w, h):
@@ -530,7 +545,7 @@ def vis_size(v, w, g):
         d = num(v.get("size"), 1.5) * INCH
         return d, d
     if k == "base-ten":
-        u = 7
+        u = block_unit(v, w, g)
         hu, te, on = int(num(v.get("hundreds"))), int(num(v.get("tens"))), int(num(v.get("ones")))
         width = hu * (10 * u + 8) + te * (u + 6) + (math.ceil(on / 5) * (u + 3) if on else 0)
         h = 10 * u if (hu or te) else 2 * (u + 3)
@@ -550,7 +565,7 @@ def vis_size(v, w, g):
     if k == "shapes":
         n = len(v.get("shapes") or [])
         sz = num(v.get("size"), 1.0) * INCH
-        return min(w, n * (sz + 20)), sz + 18
+        return min(w, n * (sz + 20)), sz + 18 if g > YOUNG or any(isinstance(z, dict) and z.get("label") for z in v.get("shapes")) else shape_height(v, sz)
     if k == "angle":
         a = math.radians(num(v.get("degrees"), 45))
         ln = num(v.get("length"), 1.25) * INCH
@@ -790,8 +805,14 @@ def v_clock(c, v, x, top, w, h, g, color):
     c.circle(cx, cy, 2.5, stroke=0, fill=1)
 
 
+def block_unit(v, w, g):
+    """How big one cube of the base-ten blocks is: bigger for the youngest, who count them, where they fit."""
+    across = int(num(v.get("hundreds"))) * 10 + int(num(v.get("tens"))) * 1.6 + math.ceil(int(num(v.get("ones"))) / 5) * 1.5
+    return v.setdefault("_unit", 10 if g <= YOUNG and across * 10 + int(num(v.get("hundreds"))) * 8 <= w - 20 else 7)
+
+
 def v_base_ten(c, v, x, top, w, h, g, color):
-    u = 7
+    u = block_unit(v, w, g)
     c.setStrokeColor(colors.HexColor("#555555"))
     c.setLineWidth(0.5)
     c.setFillColor(LIGHT.get("m"))
@@ -1099,6 +1120,13 @@ def draw_shape(c, name, cx, cy, sz, color):
         c.setDash()
 
 
+FLAT = {"half-circle": 0.5, "rectangle": 0.55, "trapezoid": 0.5}     # shapes less tall than wide
+
+
+def shape_height(v, sz):
+    return max([sz * 0.9 * FLAT.get(z.get("name") if isinstance(z, dict) else z, 1) for z in v.get("shapes") or []] + [0]) + 10
+
+
 def v_shapes(c, v, x, top, w, h, g, color):
     shapes = v.get("shapes") or []
     sz = num(v.get("size"), 1.0) * INCH
@@ -1106,7 +1134,9 @@ def v_shapes(c, v, x, top, w, h, g, color):
     for i, sh in enumerate(shapes):
         name, label = (sh.get("name"), sh.get("label")) if isinstance(sh, dict) else (sh, None)
         cx = x + (i + 0.5) * step
-        draw_shape(c, name, cx, top - sz / 2, sz * 0.9, color)
+        low = h < sz + 18                    # no names under the shapes, so they stand in the middle of their own height
+        lift = -sz * 0.9 * 0.45 if low and name == "half-circle" else 0
+        draw_shape(c, name, cx, top - (h / 2 if low else sz / 2) + lift, sz * 0.9, color)
         if label:
             c.setFillColor(INK)
             c.setFont("Sans-Bold", 12)
@@ -1539,11 +1569,11 @@ ITEM_FIELDS = {
     "problem": "text answer big lines box_width space work visual",
     "write": "text lines visual",
     "oral": "text big visual",
-    "choice": "text choices visual",
+    "choice": "text choices pictures visual",
     "info": "title text visual",
     "equation": "text expression expressions work visual",
     "vertical": "text numbers op rows top bottom",
-    "match": "text left right visual",
+    "match": "text left right left_pictures right_pictures visual",
     "passage": "section part numbered title figures",
 }
 ITEM_FIELDS = {k: {"type"} | set(v.split()) for k, v in ITEM_FIELDS.items()}
@@ -1666,10 +1696,31 @@ def work_space(c, x, top, w, h):
     c.drawString(x + 6, top - 11, "Work space")
 
 
+PICTURE = 46                  # how big the picture beside or over a choice is
+_pictures = {}
+
+
+def picture(key):
+    """The Kindergarten picture with this name, for children who can't read the word yet."""
+    if key not in _pictures:
+        path = os.path.join(PICTURES, f"{key}.png")
+        if not os.path.exists(path):
+            warn(f"no picture called {key}")
+            return None
+        _pictures[key] = ImageReader(path)       # not the path, which reportlab would name the image after
+    return _pictures[key]
+
+
+def draw_picture(c, image, cx, cy, size):
+    if image:
+        c.drawImage(image, cx - size / 2, cy - size / 2, size, size, mask="auto", preserveAspectRatio=True, anchor="c")
+
+
 def item_parts(it, w, g, code):
     """Measure an item: return (height, draw function)."""
     t = it.get("type")
     size = SIZES[g]["text"]
+    fill = SIZES[g].get("fill", 0)
     color = COLOR[code]
     vis = visuals_of(it)
     for z in vis:
@@ -1678,7 +1729,7 @@ def item_parts(it, w, g, code):
     if t == "equation":
         exprs = it.get("expressions") or [it.get("expression")]
         eq = num(it.get("size"), SIZES[g]["eq"])
-        th = text_height(it.get("text"), size, w) + 6 if it.get("text") else 0
+        th = text_height(it.get("text"), size, w, fill=fill) + 6 if it.get("text") else 0
         tall = any(has_fraction(e) for e in exprs)
         sizes = [eq_size(e, eq, tall) for e in exprs]
         vh = sum(vis_size(z, w, g)[1] + 8 for z in vis)
@@ -1688,7 +1739,7 @@ def item_parts(it, w, g, code):
         def d(c, x, top, w_):
             y = top
             if it.get("text"):
-                y = draw_text(c, it.get("text"), x, y, size, w_) - 6
+                y = draw_text(c, it.get("text"), x, y, size, w_, fill=fill) - 6
             for z in vis:
                 y -= draw_vis(c, z, x, y, w_, g, color) + 8
             for e in exprs:
@@ -1732,28 +1783,37 @@ def item_parts(it, w, g, code):
 
     if t == "choice":
         choices = [s(z) for z in it.get("choices") or []]
-        th = text_height(it.get("text"), size, w) if it.get("text") else 0
+        th = text_height(it.get("text"), size, w, fill=fill) if it.get("text") else 0
         vh = sum(vis_size(z, w, g)[1] + 8 for z in vis)
         pad = 26
         cws = [pdfmetrics.stringWidth(z, "Sans", size) + 24 for z in choices]
         inline = sum(cws) + pad * (len(cws) - 1) <= w - 10 and all(len(z) <= 40 for z in choices)
-        ch = size * 2.0 if inline else sum(text_height(z, size, w - 30) + 6 for z in choices)
+        pics = [picture(z) for z in it.get("pictures") or []]
+        if pics:                             # a picture over each choice, in even columns
+            inline = True
+            cws = [max(z, PICTURE + 8) for z in cws]
+            pad = min(pad, (w - sum(cws)) / max(1, len(cws) - 1))
+        ch = size * 2.0 + (PICTURE + 4 if pics else 0) if inline else sum(text_height(z, size, w - 30) + 6 for z in choices)
         h = th + vh + 6 + ch
 
         def d(c, x, top, w_):
             y = top
             if it.get("text"):
-                y = draw_text(c, it.get("text"), x, y, size, w_)
+                y = draw_text(c, it.get("text"), x, y, size, w_, fill=fill)
             for z in vis:
                 y -= 6
                 y -= draw_vis(c, z, x, y, w_, g, color) + 2
             y -= 6
             if inline:
-                xx = x + 10
-                for z, cw_ in zip(choices, cws):
+                xx = x + (0 if pics else 10)
+                for k, (z, cw_) in enumerate(zip(choices, cws)):
                     c.setFillColor(INK)
                     c.setFont("Sans", size)
-                    c.drawString(xx + 12, y - size * 1.3, z)
+                    if pics:
+                        draw_picture(c, pics[k], xx + cw_ / 2, y - PICTURE / 2, PICTURE)
+                        c.drawCentredString(xx + cw_ / 2, y - PICTURE - 4 - size * 1.1, z)
+                    else:
+                        c.drawString(xx + 12, y - size * 1.3, z)
                     xx += cw_ + pad
             else:
                 for z in choices:
@@ -1765,39 +1825,45 @@ def item_parts(it, w, g, code):
 
     if t == "match":
         left, right = [s(z) for z in it.get("left") or []], [s(z) for z in it.get("right") or []]
-        th = text_height(it.get("text"), size, w) + 4 if it.get("text") else 0
+        th = text_height(it.get("text"), size, w, fill=fill) + 4 if it.get("text") else 0
         rows = max(len(left), len(right))
-        rh = size * 2.1
+        lpics, rpics = ([picture(z) for z in it.get(k) or []] for k in ("left_pictures", "right_pictures"))
+        rh = size * 2.1 if not lpics + rpics else PICTURE + 6
         colw = (w - 100) / 2
         h = th + rows * rh
 
         def d(c, x, top, w_):
             y = top
             if it.get("text"):
-                y = draw_text(c, it.get("text"), x, y, size, w_) - 4
+                y = draw_text(c, it.get("text"), x, y, size, w_, fill=fill) - 4
             for i in range(rows):
                 yy = y - (i + 0.7) * rh
                 c.setFillColor(INK)
                 if i < len(left):
-                    c.setFont("Sans", fit_size(left[i], "Sans", size, colw))
-                    c.drawString(x, yy, left[i])
+                    c.setFont("Sans", fit_size(left[i], "Sans", size, colw - (PICTURE + 6 if lpics else 0)))
+                    c.drawString(x + (PICTURE + 6 if lpics else 0), yy, left[i])
+                    if lpics:
+                        draw_picture(c, lpics[i], x + PICTURE / 2, yy + size * 0.36, PICTURE)
+                        c.setFillColor(INK)
                     c.circle(x + colw + 12, yy + size * 0.3, 3.5, stroke=0, fill=1)
                 if i < len(right):
                     c.circle(x + colw + 88, yy + size * 0.3, 3.5, stroke=0, fill=1)
-                    c.setFont("Sans", fit_size(right[i], "Sans", size, colw))
-                    c.drawString(x + colw + 100, yy, right[i])
+                    c.setFont("Sans", fit_size(right[i], "Sans", size, colw - (PICTURE + 6 if rpics else 0)))
+                    c.drawString(x + colw + 100 + (PICTURE + 6 if rpics else 0), yy, right[i])
+                    if rpics:
+                        draw_picture(c, rpics[i], x + colw + 100 + PICTURE / 2, yy + size * 0.36, PICTURE)
         return h, d
 
     if t == "oral":
         label = "Done"
         bw = pdfmetrics.stringWidth(label, "Sans", 11) + 26
         osize = size * 1.6 if it.get("big") else size
-        th = text_height(it.get("text"), osize, w - bw - 10)
+        th = text_height(it.get("text"), osize, w - bw - 10, fill=fill)
         vh = sum(vis_size(z, w, g)[1] + 8 for z in vis)
         h = max(th, 20) + vh
 
         def d(c, x, top, w_):
-            y = draw_text(c, it.get("text"), x, top, osize, w_ - bw - 10)
+            y = draw_text(c, it.get("text"), x, top, osize, w_ - bw - 10, fill=fill)
             c.setStrokeColor(INK)
             c.setLineWidth(1)
             c.rect(x + w_ - 16, top - 18, 14, 14)
@@ -1819,13 +1885,13 @@ def item_parts(it, w, g, code):
         tsize = size * 1.6 if big else size
         box_w = num(it.get("box_width"), 1.3) * INCH
         text_w = w - (box_w + 14 if ans == "box" else 0)
-        th = text_height(it.get("text"), tsize, text_w) if it.get("text") else 0
+        th = text_height(it.get("text"), tsize, text_w, fill=fill) if it.get("text") else 0
         vh = sum(vis_size(z, w, g)[1] + 8 for z in vis)
         nlines = int(num(it.get("lines"), 1 if ans == "lines" else 0))
         work = num(it.get("work"), 0) * INCH
         space = num(it.get("space"), 1.5) * INCH if ans == "space" else 0
         box_h = size * 2.1
-        ah = {"box": 0, "lines": nlines * SIZES[g]["line"] + 2, "space": space + 8, "none": 0, "work": 0}[ans]
+        ah = {"box": 0, "lines": lines_height(nlines, g) + 2, "space": space + 8, "none": 0, "work": 0}[ans]
         h = max(th, box_h if ans == "box" else 0) + vh + (work + 8 if work else 0) + ah
         if ans == "lines" and vis and not work:
             h += 6                           # so the first line doesn't run into the picture
@@ -1833,7 +1899,7 @@ def item_parts(it, w, g, code):
         def d(c, x, top, w_):
             y = top
             if it.get("text"):
-                y = draw_text(c, it.get("text"), x, y, tsize, text_w)
+                y = draw_text(c, it.get("text"), x, y, tsize, text_w, fill=fill)
             if ans == "box":
                 c.setFont("Sans", 10)
                 c.setFillColor(SOFT)
@@ -1856,7 +1922,7 @@ def item_parts(it, w, g, code):
         return h, d
 
     if t == "info":
-        th = text_height(it.get("text"), size, w) if it.get("text") else 0
+        th = text_height(it.get("text"), size, w, fill=fill) if it.get("text") else 0
         tl = wrap("**" + s(it.get("title")) + "**", size, w) if it.get("title") else []
         tt = len(tl) * size * 1.32 + size * 0.2 if tl else 0
         vh = sum(vis_size(z, w, g)[1] + 8 for z in vis)
@@ -1871,7 +1937,7 @@ def item_parts(it, w, g, code):
                     draw_line(c, ln, x, yy + size * 0.32, size, color)
                 y -= tt
             if it.get("text"):
-                y = draw_text(c, it.get("text"), x, y, size, w_)
+                y = draw_text(c, it.get("text"), x, y, size, w_, fill=fill)
             for z in vis:
                 y -= 8
                 y -= draw_vis(c, z, x, y, w_, g, color)
@@ -1966,6 +2032,7 @@ def passage_blocks(it, md, w, g, code):
         warn(f"passage section {it.get('section', 'Reading passage')!r} not found")
         return []
     size = SIZES[g]["passage"]
+    font, lead = ("Reader", 1.5) if g <= YOUNG else ("Serif", 1.42)
     numbered = bool(it.get("numbered"))
     gut = size * 2.0 if numbered else 0     # room at the left for paragraph numbers
     pno = 0
@@ -1979,13 +2046,13 @@ def passage_blocks(it, md, w, g, code):
             kind = "head"
         if kind == "head":
             hs = size + 2
-            hl = wrap("**" + re.sub(r"[*_]", "", text) + "**", hs, w, "Serif")
+            hl = wrap("**" + re.sub(r"[*_]", "", text) + "**", hs, w, font)
 
             def dh(c, x, top, w_, hl=hl, hs=hs):
                 y = top - hs * 0.25
                 for ln in hl:
                     y -= hs * 1.25
-                    draw_line(c, ln, x, y + hs * 0.25, hs, INK, "Serif")
+                    draw_line(c, ln, x, y + hs * 0.25, hs, INK, font)
             out.append(Block(len(hl) * hs * 1.25 + hs * 0.45, dh, keep_next=True, sep=False))
             continue
         if kind == "figure":
@@ -2006,9 +2073,9 @@ def passage_blocks(it, md, w, g, code):
                 pno += 1
                 if pno % every == 0:
                     labels[len(lines)] = str(pno)
-                lines += wrap(ln, size, w - gut, "Serif")
+                lines += wrap(ln, size, w - gut, font)
         else:
-            lines = wrap(text, size, w - gut, "Serif")
+            lines = wrap(text, size, w - gut, font)
             if counts:
                 pno += 1
                 labels[0] = str(pno)
@@ -2020,23 +2087,23 @@ def passage_blocks(it, md, w, g, code):
         if not poem and re.match(r"(\u2022|\d+[.)])\s", text):     # and a list breaks between its items, not inside one
             starts = [0]
             for ln in text.split("\n")[:-1]:
-                starts.append(starts[-1] + len(wrap(ln, size, w - gut, "Serif")))
+                starts.append(starts[-1] + len(wrap(ln, size, w - gut, font)))
         for i, end in zip(starts, starts[1:] + [len(lines)]):
             chunk = lines[i:end]
             last = end == len(lines)
-            h = len(chunk) * size * 1.42 + (size * 0.5 if last else 0)
+            h = len(chunk) * size * lead + (size * 0.5 if last else 0)
             marks = [labels.get(i + j) if numbered else None for j in range(len(chunk))]
 
             def d(c, x, top, w_, chunk=chunk, marks=marks):
                 y = top
                 for ln in chunk:
-                    y -= size * 1.42
-                    draw_line(c, ln, x + gut, y + size * 0.42, size, INK, "Serif")
+                    y -= size * lead
+                    draw_line(c, ln, x + gut, y + size * 0.42, size, INK, font)
                 for j, mark in enumerate(marks):
                     if mark:
                         c.setFont("Sans-Bold", size - 2)
                         c.setFillColor(SOFT)
-                        c.drawRightString(x + gut - size * 0.6, top - size * 1.42 * (j + 1) + size * 0.42, mark)
+                        c.drawRightString(x + gut - size * 0.6, top - size * lead * (j + 1) + size * 0.42, mark)
             out.append(Block(h, d, keep_next=leads, sep=False))
         if len(lines) == 1 and k == len(paras) - 1 and len(out) > 1:
             out[-2].keep_next = True        # a last paragraph of one line doesn't go to the next page alone
@@ -2227,14 +2294,14 @@ SMALLEST = 12
 LAST_PAGE = 0.33
 
 
-def fill_last(blocks, pages, avail, item_gap):
-    """Move whole items from the page before the last one onto it, while it is nearly empty and the page before
+def fill_last(blocks, pages, avail, item_gap, full=LAST_PAGE):
+    """Move whole items from the page before the last one onto it, while it is less than `full` and the page before
     stays the fuller of the two."""
     before, last = list(pages[-2]), list(pages[-1])
     height = lambda idx: sum(blocks[i].h + item_gap for i in idx)
-    while height(last) < LAST_PAGE * avail:
+    while height(last) < full * avail:
         k = len(before) - 1                 # back to the start of the last numbered item that nothing leads into
-        while k > 0 and (blocks[before[k]].number is None or blocks[before[k - 1]].keep_next):
+        while k > 0 and (blocks[before[k]].number is None or blocks[before[k - 1]].keep_next or full == 1 and is_info(blocks[before[k - 1]])):
             k -= 1
         moved = before[k:]
         if k == 0 or height(moved + last) > height(before[:k]):
@@ -2305,6 +2372,57 @@ def spread_room(items, blocks_of, pages, first_avail, avail, item_gap):
     return blocks, pages
 
 
+def is_info(block):
+    return block.item is not None and block.item.get("type") == "info"
+
+
+def page_height(blocks, idx, item_gap):
+    return sum(blocks[i].h for i in idx) + sum(item_gap for a, b in zip(idx, idx[1:]) if blocks[a].sep or blocks[b].number is not None)
+
+
+def grow(items, blocks_of, pages, first_avail, avail, item_gap):
+    """The blocks, with the places to work and draw in on each page as tall as its room allows; no item changes its page."""
+    for n, idx in enumerate(pages):
+        room = avail if n else first_avail
+        here = {id(blocks_of(items)[i].item) for i in idx}
+        for level in [k / 20 for k in range(52, 5, -1)]:
+            more = [raised(it, level) if id(it) in here else it for it in items]
+            if page_height(blocks_of(more), idx, item_gap) <= room:
+                items = more
+                break
+    return blocks_of(items)
+
+
+def young_layout(blocks_of, items, sizes, first_avail, avail):
+    """Grades up to YOUNG: nothing shrinks but a story whose last lines would run onto one more page, and that a little."""
+    own = sizes["passage"]
+
+    def at(its, less, gap):
+        sizes["passage"] = own - less
+        try:
+            blocks = blocks_of(its)
+        finally:
+            sizes["passage"] = own
+        return blocks, paginate(blocks, first_avail, avail, gap)
+
+    def reach(blocks, pages):
+        return sum(any(blocks[i].item is None and blocks[i].number is None for i in idx) for idx in pages)
+    smaller, gap = 0, GAP
+    blocks, pages = at(items, 0, gap)
+    for less in (0.5, 1, 1.5) if reach(blocks, pages) > 1 else ():
+        b, p = at(items, less, gap)
+        if reach(b, p) < reach(blocks, pages):
+            smaller, blocks, pages = less, b, p
+            break
+    if len(pages) > 1:
+        b, p = at(items, smaller, GAP * 0.75)
+        if len(p) < len(pages):
+            blocks, pages, gap = b, p, GAP * 0.75
+    if len(pages) > 1:
+        pages = fill_last(blocks, pages, avail, gap, 1)
+    return grow(items, lambda its: at(its, smaller, gap)[0], pages, first_avail, avail, gap), pages, 1, gap
+
+
 def true_size(ws):
     """Whether something on the page is measured with a real ruler, so it must print at its own size."""
     def kinds(x):
@@ -2328,6 +2446,8 @@ def lay_out(L, ws, w, foot_top, body_top):
         blocks_of = lambda its: group_compact(L, its, w / scale, g, code)
         return spread_room(items, blocks_of, pages, (body_top - foot_top) / scale, (body_top - FOOT_TOP) / scale, item_gap)
     blocks, pages = at(1, GAP)
+    if g <= YOUNG:
+        return young_layout(lambda its: group_compact(L, its, w, g, code), items, SIZES[g], body_top - foot_top, body_top - FOOT_TOP)
     last = sum(blocks[i].h + GAP for i in pages[-1])
     if len(pages) > 1 and last < 0.3 * (body_top - FOOT_TOP):
         for scale, k in () if true_size(ws) else TIGHTER:
@@ -2342,8 +2462,23 @@ def lay_out(L, ws, w, foot_top, body_top):
     return blocks, pages, 1, GAP
 
 
+SUM = re.compile(r"(?<![\w.])\d{1,3}(?: [-+] \d{1,3})+(?: = (?:\d{1,3}(?!\d)|_{3,6}(?!_)))?")
+
+
+def keep_sums(z):
+    """The same item with each short sum, such as 5 + 5 + 5 or 7 + 8 = ___, held on one line for a new reader."""
+    if isinstance(z, list):
+        return [keep_sums(q) for q in z]
+    if not isinstance(z, dict):
+        return z
+    held = lambda m: m.group(0).replace(" ", GLUE).replace("-", "\u2212") if len(m.group(0)) <= 24 else m.group(0)
+    return {**z, "text": SUM.sub(held, z["text"])} if isinstance(z.get("text"), str) else z
+
+
 def draw_worksheet(c, L, ws):
     g = L["grade"]
+    if g <= YOUNG:
+        ws = {**ws, "items": keep_sums(ws.get("items") or [])}
     code = L["unit_code"][0].lower()
     color = COLOR[code]
     x0, x1 = MARGIN_X, PAGE_W - MARGIN_X
@@ -2355,7 +2490,11 @@ def draw_worksheet(c, L, ws):
     for p in too_long(blocks, pages, (body_top - foot_top) / scale, (body_top - FOOT_TOP) / scale, item_gap):
         warn(f"{L['id']}: page {p} runs over its foot; give an item fewer lines or a smaller table")
     x1, w = x0 + w / scale, w / scale        # from here on, sizes are before scaling
+    tight = item_gap
     for p, idx in enumerate(pages):
+        if g <= YOUNG:                       # a page with room to spare sets its items a little further apart
+            spare = body_top - (FOOT_TOP if p else foot_top) - page_height(blocks, idx, tight)
+            item_gap = tight + max(0, min(10, spare / max(1, len(idx) - 1)))
         if p:
             c.showPage()
         header(c, L, ws, color, x0, PAGE_W - MARGIN_X, p)

@@ -54,7 +54,12 @@
         "instructions_parent": "Read each one aloud. Write down your child's question in number 4 just the way they say it. If number 2 isn't right, stop and practice that rule together.",
         "items": [
           { "type": "oral", "text": "What is a forecast? Tell me in your own words." },
-          { "type": "choice", "text": "You hear thunder at the playground. Circle where to go.", "choices": ["under a tree", "in a tent", "inside a building"] },
+          {
+            "type": "choice",
+            "text": "You hear thunder at the playground. Circle where to go.",
+            "choices": ["under a tree", "in a tent", "inside a building"],
+            "pictures": ["tree", "tent", "house"]
+          },
           { "type": "problem", "text": "Draw two things for a storm bag. Tell me why you need them.", "answer": "space", "space": 1.9 },
           { "type": "problem", "text": "The forecast says a big snowstorm is coming tomorrow. Think of a question to ask the forecaster.", "answer": "lines", "lines": 1 },
           { "type": "oral", "text": "The forecast says it will be very windy tonight. There are toys and an umbrella on the porch. What should the family do, and when?" }

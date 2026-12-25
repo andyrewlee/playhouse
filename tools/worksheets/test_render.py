@@ -133,6 +133,18 @@ class Faults(unittest.TestCase):
             self.assertEqual(self.warned({"type": "problem", "text": "How many?", "visual": visual}), [said])
         self.assertEqual(self.warned({"type": "problem", "text": "How many?", "picture": "cat"}), ["problem has a field nothing draws: picture"])
 
+    def test_a_picture_nobody_drew_is_a_warning(self):
+        render.WARNINGS.clear()
+        self.assertIsNotNone(render.picture("cat"))
+        self.assertEqual(render.WARNINGS, [])
+        self.assertIsNone(render.picture("unicycle"))
+        self.assertEqual(render.WARNINGS, ["no picture called unicycle"])
+        render.WARNINGS.clear()
+
+    def test_a_short_sum_stays_on_one_line_for_new_readers(self):
+        text = render.keep_sums({"text": "Dmitri says the columns are 5 + 5 + 5. Now 13 - 6 = ___"})["text"]
+        self.assertEqual([z[1] for z in render.tokens(text) if z[0] == "word"][5:], ["5 + 5 + 5.", "Now", "13 \u2212 6 = "])
+
     def test_words_that_point_at_a_drawing_need_one(self):
         ask = {"type": "problem", "text": "What is this shape called?"}
         self.assertEqual(len(self.warned(ask)), 1)

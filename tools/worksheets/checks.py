@@ -413,7 +413,7 @@ def build(page, md, path):
             footer(c, page, x0, x1, n + 1, len(drawn), note if n == 0 else [])
             y = body_top
             if blocks is None:
-                R.writing_lines(c, x0, y + 8, w, int((y + 8 - R.FOOT_TOP) // R.SIZES[g]["line"]), g)
+                R.writing_lines(c, x0, y + 8, w, int((y + 8 - R.FOOT_TOP) // (R.lines_height(2, g) - R.lines_height(1, g))), g)
             prev = None
             for b in blocks or []:
                 gap = gap_before(prev, b)

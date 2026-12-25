@@ -65,10 +65,20 @@
         "title": "Explain why a strategy works",
         "instructions_parent": "Your child solves each problem using the way named in brackets, then writes a reason or tells it to you. If writing is slow, let them say the reasons aloud and you write a few words.",
         "items": [
-          {"type": "problem", "text": "Femi has 199 stamps and gets 245 more. How many? 199 + 245 = ___ (make a friendly number first)", "answer": "none", "work": 0.6},
+          {
+            "type": "problem",
+            "text": "Femi has 199 stamps and gets 245 more. How many?\n199 + 245 = ___ (make a friendly number first)",
+            "answer": "none",
+            "work": 0.6
+          },
           {"type": "problem", "text": "398 + 127 = ___ (make a friendly number first)", "answer": "none", "work": 0.6},
           {"type": "problem", "text": "503 - 298 = ___ (move both numbers)", "answer": "none", "work": 0.6},
-          {"type": "problem", "text": "Noor's school has 612 children. 199 are on a zoo trip. How many are at school? 612 - 199 = ___ (move both numbers)", "answer": "none", "work": 0.6},
+          {
+            "type": "problem",
+            "text": "Noor's school has 612 children. 199 are on a zoo trip. How many are at school?\n612 - 199 = ___ (move both numbers)",
+            "answer": "none",
+            "work": 0.6
+          },
           {"type": "problem", "text": "Is 150 + 430 the same as 430 + 150? Why?", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "245 + 130 + 255 = ___. Which two did you add first, and why is that allowed?", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Carmen had 732 cents, spent 158 and says 574 are left. Check by adding: is she right?", "answer": "lines", "lines": 1},

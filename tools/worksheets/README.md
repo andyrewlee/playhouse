@@ -53,10 +53,10 @@ In any text, `___` (three or more underscores) is a line to write on, and `**bol
 | `equation` | `expression`, or `expressions` (a list), optional `text`, `visual`, `work` | the expression large; `___`, `__` or `?` is a box to write in, `3/4` is a stacked fraction, and `___ / 4` one with a box to fill in. Runs of plain equations sit two or three to a row. `work` adds a work space that many inches tall. |
 | `vertical` | `numbers` (or `top` and `bottom`), `op`, optional `rows` | column arithmetic with room above for carried figures, a line and `rows` dashed answer rows (default 1; more for multi-digit multiplication). Runs sit three or four to a row. |
 | `problem` | `text`, `answer`, optional `lines`, `space`, `work`, `big`, `box_width`, `visual` | the text, then the answer place: `"box"` (an answer box at the right), `"lines"` (`lines` writing lines, default 1), `"space"` (a drawing box `space` inches tall, default 1.5) or `"none"` (the text has its own `___` blanks). `work` adds a dashed work space that many inches tall. `big` prints the text large (a word to read). |
-| `choice` | `text`, `choices`, optional `visual` | the question, then the choices to circle: in a row when they are short, otherwise a list with a bubble each. |
+| `choice` | `text`, `choices`, optional `pictures`, `visual` | the question, then the choices to circle: in a row when they are short, otherwise a list with a bubble each. `pictures` (one name each from `content/k3/assets/pictures`) draws a picture over each choice, for a child who can't read the words yet. |
 | `oral` | `text`, optional `visual` | a task your child says or does aloud, with a Done box to tick. |
 | `write` | `text`, optional `lines` (default 4) | a writing task with lines. |
-| `match` | `text`, `left`, `right` | two columns with dots to join. |
+| `match` | `text`, `left`, `right`, optional `left_pictures`, `right_pictures` | two columns with dots to join, with a picture beside each word where there are names of pictures. |
 
 ### Unnumbered items
 
@@ -94,9 +94,11 @@ Any numbered item and `info` can carry `"visual": {...}` (or a list of them), dr
 
 ## Print rules
 
-US Letter, 0.6 in side margins, nothing within 0.45 in of an edge. Each page has a Name and Date line, the title in the strand's color (M math, F foundations, R reading, W writing, L language), and a footer with the grade, unit, lesson, page count, the lesson's standards and its id. Type sizes grow down the grades: problems are 16 pt in grade 1, 15 in grade 2, 14 in grade 3 and 13 in grades 4 and 5; writing lines are 0.5 in tall with a dashed midline in grades 1 and 2, and wide-ruled after that. Items never split across pages; a long passage breaks between lines. When the last page would be nearly empty, the page is drawn a little smaller (never under 91%, or 87% in grades 1 to 3, whose words are bigger) and closer together if that saves the page, except where something is true size. When it doesn't, items move onto the last page from the one before.
+US Letter, 0.6 in side margins, nothing within 0.45 in of an edge. Each page has a Name and Date line, the title in the strand's color (M math, F foundations, R reading, W writing, L language), and a footer with the grade, unit, lesson, page count, the lesson's standards and its id. Type sizes grow down the grades: problems are 16 pt in grade 1, 15 in grade 2, 14 in grade 3 and 13 in grades 4 and 5; writing lines are 0.5 in tall with a dashed midline in grades 1 and 2, and wide-ruled after that. Items never split across pages; a long passage breaks between lines. When the last page would be nearly empty, the page is drawn a little smaller (never under 91%, or 87% in grade 3, whose words are bigger) and closer together if that saves the page (grade 3 and up), except where something is true size. When it doesn't, items move onto the last page from the one before.
 
-Keep a page short: grades 1 and 2 aim for one page (two at most), grades 3 to 5 for two, plus the passage. Give each problem the room its answer needs and no more: `work`, `space` and rows to fill in (outside math) grow by themselves into room left on their page, and never add a page.
+In Kindergarten and grades 1 and 2 nothing is drawn smaller to save paper. The last two pages share the problems evenly, a page with room to spare sets them further apart and gives the bigger drawing and work spaces more room, a short sum such as `5 + 5 + 5` stays on one line, and passages are set in Andika, a typeface made for new readers.
+
+Keep a page short: grades 1 and 2 aim for one or two pages, grades 3 to 5 for two, plus the passage. Give each problem the room its answer needs and no more: `work`, `space` and rows to fill in (outside math) grow by themselves into room left on their page, and never add a page.
 
 ## Pages for the checks
 

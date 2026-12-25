@@ -12,7 +12,7 @@ Your child will explain how a labeled diagram adds to and clarifies a text about
 
 About 10 minutes.
 
-- Draw the flagpole diagram on a sheet of paper, as described after the texts, with big dark arrows. Keep it face down.
+- Print the lesson's page. Its second sheet has the flagpole diagram: keep that sheet face down. No printer? Draw the diagram on a sheet of paper, as described after the texts, with big dark arrows.
 - For the hook: a mug that won't break, with a few coins in it, a piece of string about 6 feet long, and a kitchen chair.
 - For the spool pulley: an empty thread spool, a pencil that fits through its hole, a second piece of string about 3 feet long, a small paper cup with a hole poked near the rim, and a few coins.
 - A red crayon.
@@ -48,9 +48,9 @@ You need: an empty thread spool, a pencil, a piece of string about 3 feet long, 
 5. Put a few coins in the cup.
 6. Pull down on the free end of the string. Watch the cup go up!
 
-### The flagpole diagram (draw this)
+### The flagpole diagram (it is on the printed page)
 
-Draw a tall, thin flagpole. At the very top, draw a small circle for the wheel, with the label "pulley" and a line pointing to it. Draw a rope going up the left side of the pole, over the top of the wheel, and down the right side. Clip a small flag to the right side of the rope, partway up, and label it "flag (the load)". At the bottom of the left side, draw a hand holding the rope and label it "pull here". Draw a big arrow pointing down beside the hand, and a big arrow pointing up beside the flag. Label the edge of the wheel "groove". Under the diagram, write the caption: "Pull down on one side of the rope, and the flag on the other side goes up."
+To draw it yourself: a tall, thin flagpole. At the very top, draw a small circle for the wheel, with the label "pulley" and a line pointing to it. Draw a rope going up the left side of the pole, over the top of the wheel, and down the right side. Clip a small flag to the right side of the rope, partway up, and label it "flag (the load)". At the bottom of the left side, draw a hand holding the rope and label it "pull here". Draw a big arrow pointing down beside the hand, and a big arrow pointing up beside the flag. Label the edge of the wheel "groove". Under the diagram, write the caption: "Pull down on one side of the rope, and the flag on the other side goes up."
 
 ## Day 1: Teach
 

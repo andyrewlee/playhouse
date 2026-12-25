@@ -43,7 +43,12 @@
         "instructions_parent": "Read each one aloud. Your child tells you the words for number 4, and you write them or help. Order is what to look for in the maps, not size.",
         "items": [
           { "type": "oral", "text": "Tell me three things we would pass on our street, in order." },
-          { "type": "choice", "text": "Which would help someone find a house?", "choices": ["a big tree", "a parked car", "a bird"] },
+          {
+            "type": "choice",
+            "text": "Which would help someone find a house?",
+            "choices": ["a big tree", "a parked car", "a bird"],
+            "pictures": ["tree", "car", "bird"]
+          },
           { "type": "problem", "text": "Sam walks from his house to the school. Draw his path. What does he pass?", "answer": "none", "visual": { "kind": "figure", "width": 6, "height": 1.7, "shapes": [
             { "rect": [0.1, 0.3, 5.8, 0.4], "fill": "gray" },
             { "rect": [0.3, 0.75, 0.7, 0.5], "fill": "yellow" }, { "poly": [0.2, 1.25, 1.1, 1.25, 0.65, 1.62], "fill": "wood" }, { "text": "house", "at": [0.4, 0.06], "size": 13 },

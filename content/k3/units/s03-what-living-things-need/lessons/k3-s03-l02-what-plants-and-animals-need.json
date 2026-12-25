@@ -53,7 +53,12 @@
         "instructions_parent": "Read each one aloud. In number 4, ask your child to name each thing they draw, and write the word beside it.",
         "items": [
           { "type": "oral", "text": "Tell me something that you, a bird and a tree all need." },
-          { "type": "choice", "text": "Which one makes its own food?", "choices": ["a cow", "a girl", "an apple tree"] },
+          {
+            "type": "choice",
+            "text": "Which one makes its own food?",
+            "choices": ["a cow", "a girl", "an apple tree"],
+            "pictures": ["cow", "girl", "tree"]
+          },
           { "type": "problem", "text": "Two plants got the same water. Circle the one that will grow green and strong: A or B.", "answer": "none", "visual": { "kind": "figure", "width": 6, "height": 1.8, "shapes": [
             { "rect": [0.3, 0.3, 2.3, 1.45], "fill": "sky" }, { "line": [1.45, 0.3, 1.45, 1.75] }, { "line": [0.3, 1.05, 2.6, 1.05] }, { "circle": [0.7, 1.42, 0.2], "fill": "yellow" },
             { "poly": [1.75, 0.3, 1.7, 0.68, 2.2, 0.68, 2.15, 0.3], "fill": "wood" }, { "line": [1.95, 0.68, 1.95, 1.05], "width": 2.5 }, { "circle": [1.8, 1.1, 0.13], "fill": "grass" }, { "circle": [2.1, 1.1, 0.13], "fill": "grass" },

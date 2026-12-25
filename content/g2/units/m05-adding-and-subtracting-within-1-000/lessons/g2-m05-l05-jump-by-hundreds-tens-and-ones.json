@@ -67,14 +67,34 @@
         "instructions_parent": "In each work space your child draws an open number line, makes jumps of hundreds, tens and ones, and writes the answer in the blank. For 8 and 9 they count up from the smaller number.",
         "items": [
           {"type": "problem", "text": "245 + 300 = ___", "answer": "none", "work": 0.75},
-          {"type": "problem", "text": "A jar has 418 buttons. Aiko pours in 50 more. How many buttons? 418 + 50 = ___", "answer": "none", "work": 0.75},
+          {
+            "type": "problem",
+            "text": "A jar has 418 buttons. Aiko pours in 50 more. How many buttons?\n418 + 50 = ___",
+            "answer": "none",
+            "work": 0.75
+          },
           {"type": "problem", "text": "356 + 230 = ___", "answer": "none", "work": 0.75},
-          {"type": "problem", "text": "Malik read 467 pages last month and 125 this month. How many pages? 467 + 125 = ___", "answer": "none", "work": 0.75},
+          {
+            "type": "problem",
+            "text": "Malik read 467 pages last month and 125 this month. How many pages?\n467 + 125 = ___",
+            "answer": "none",
+            "work": 0.75
+          },
           {"type": "problem", "text": "680 - 200 = ___", "answer": "none", "work": 0.75},
           {"type": "problem", "text": "523 - 140 = ___", "answer": "none", "work": 0.75},
-          {"type": "problem", "text": "A flight is 815 miles. 260 are done. How far is left? 815 - 260 = ___", "answer": "none", "work": 0.75},
+          {
+            "type": "problem",
+            "text": "A flight is 815 miles. 260 are done. How far is left?\n815 - 260 = ___",
+            "answer": "none",
+            "work": 0.75
+          },
           {"type": "problem", "text": "703 - 298 = ___ (count up)", "answer": "none", "work": 0.75},
-          {"type": "problem", "text": "Sofía needs 602 points to win. She has 395. How many more? 602 - 395 = ___ (count up)", "answer": "none", "work": 0.75},
+          {
+            "type": "problem",
+            "text": "Sofía needs 602 points to win. She has 395. How many more?\n602 - 395 = ___ (count up)",
+            "answer": "none",
+            "work": 0.75
+          },
           {"type": "problem", "text": "801 - 799 = ___. Would you jump back or count up? Why?", "answer": "lines", "lines": 1}
         ]
       }

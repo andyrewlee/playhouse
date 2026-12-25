@@ -55,7 +55,11 @@
         "title": "Add and make a new ten or hundred",
         "instructions_parent": "Read the stories in the box aloud. Your child adds in columns, writing a small 1 above the next place for each new ten or new hundred. They may use the parts way in the margin instead, and check with pieces.",
         "items": [
-          {"type": "info", "title": "Stories", "text": "**2.** Hana's class collected 416 cans one week and 327 the next. How many cans?\n**5.** Tomasz scored 287 points in one game and 145 in the next. How many points?\n**6.** A library got 569 new books in May and 274 in June. How many new books?\n**9.** A sticker book has 199 stickers. Zainab buys 2 sticker books. How many stickers?"},
+          {
+            "type": "info",
+            "title": "Stories",
+            "text": "**2.** Hana's class collected 416 cans one week and 327 the next. How many cans?\n**5.** Tomasz scored 287 points in one game and 145 in the next. How many points?\n**6.** A library got 569 new books in May and 274 in June. How many new books?"
+          },
           {"type": "vertical", "numbers": ["238", "145"], "op": "+"},
           {"type": "vertical", "numbers": ["416", "327"], "op": "+"},
           {"type": "vertical", "numbers": ["352", "281"], "op": "+"},
@@ -64,6 +68,11 @@
           {"type": "vertical", "numbers": ["569", "274"], "op": "+"},
           {"type": "vertical", "numbers": ["398", "6"], "op": "+"},
           {"type": "vertical", "numbers": ["455", "445"], "op": "+"},
+          {
+            "type": "info",
+            "title": "Story",
+            "text": "**9.** A sticker book has 199 stickers. Zainab buys 2 sticker books. How many stickers?"
+          },
           {"type": "vertical", "numbers": ["199", "199"], "op": "+"},
           {"type": "problem", "text": "Rohan says 365 + 172 = 4137. Is Rohan right? Fix it and say what Rohan forgot.", "answer": "lines", "lines": 2}
         ]

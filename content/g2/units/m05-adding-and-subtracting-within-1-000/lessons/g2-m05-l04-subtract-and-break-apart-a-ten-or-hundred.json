@@ -58,7 +58,11 @@
         "title": "Subtract and break apart a ten or hundred",
         "instructions_parent": "Read the stories in the box aloud. Your child subtracts in columns, asking \"Is there enough?\" at each place before breaking a ten or a hundred. Have them check at least three by adding.",
         "items": [
-          {"type": "info", "title": "Stories", "text": "**2.** Ingrid had 470 cents and spent 150 on a snack. How many cents are left?\n**5.** A road trip is 619 miles. Kwame's family has driven 274. How many miles to go?\n**7.** A puzzle has 500 pieces. Lola has placed 120. How many are left to place?\n**9.** A box holds 700 craft sticks. The art class used 365. How many are left?"},
+          {
+            "type": "info",
+            "title": "Stories",
+            "text": "**2.** Ingrid had 470 cents and spent 150 on a snack. How many cents are left?\n**5.** A road trip is 619 miles. Kwame's family has driven 274. How many miles to go?\n**7.** A puzzle has 500 pieces. Lola has placed 120. How many are left to place?"
+          },
           {"type": "vertical", "numbers": ["586", "243"], "op": "−"},
           {"type": "vertical", "numbers": ["470", "150"], "op": "−"},
           {"type": "vertical", "numbers": ["364", "128"], "op": "−"},
@@ -67,6 +71,11 @@
           {"type": "vertical", "numbers": ["835", "457"], "op": "−"},
           {"type": "vertical", "numbers": ["500", "120"], "op": "−"},
           {"type": "vertical", "numbers": ["403", "157"], "op": "−"},
+          {
+            "type": "info",
+            "title": "Story",
+            "text": "**9.** A box holds 700 craft sticks. The art class used 365. How many are left?"
+          },
           {"type": "vertical", "numbers": ["700", "365"], "op": "−"},
           {"type": "problem", "text": "Teddy says 452 - 128 = 336. Is Teddy right? Show how you know.", "answer": "lines", "lines": 2}
         ]

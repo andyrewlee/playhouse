@@ -52,7 +52,13 @@
           { "type": "problem", "text": "What is a habitat?", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "Name three things an animal needs from its habitat.", "answer": "lines", "lines": 1 },
           { "type": "choice", "text": "Which would you find under a damp log in the shade?", "choices": ["a pill bug", "a saguaro", "a shark"] },
-          { "type": "problem", "text": "Nora counted the animals in two places. Which place had more kinds of animals? How many?", "answer": "lines", "lines": 1, "visual": { "kind": "table", "rows": [["In the grass", "Under the bush"], ["50 ants", "2 ants"], ["1 beetle", "3 snails"], [" ", "1 spider"], [" ", "1 worm"]] } },
+          {
+            "type": "problem",
+            "text": "Nora counted the animals in two places. Which place had more kinds of animals? How many?",
+            "answer": "lines",
+            "lines": 1,
+            "visual": {"kind": "table", "rows": [["", "ants", "beetles", "snails", "spiders", "worms"], ["in the grass", "50", "1", "0", "0", "0"], ["under the bush", "2", "0", "3", "1", "1"]]}
+          },
           { "type": "problem", "text": "How do a saguaro's folds help it live in the desert?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Paul looked at the desert at noon and said, \"Nothing lives here.\" Why might he be wrong?", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "Draw two habitats side by side. Put one plant and one animal in each that fit there.", "answer": "space", "space": 1.8 },

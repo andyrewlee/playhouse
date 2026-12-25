@@ -42,8 +42,19 @@
         "instructions_parent": "Read each one aloud, and read both sides of the matching in number 3. Your child tells, circles, draws lines and draws. You can write down what they say.",
         "items": [
           { "type": "oral", "text": "How can we find out about long ago? Name two kinds of clues." },
-          { "type": "choice", "text": "Which of these is a writing clue?", "choices": ["an old letter", "an old shoe", "an old chair"] },
-          { "type": "match", "text": "Draw a line from each question to the clue that could answer it.", "left": ["How did she look?", "How big were his feet?", "What did she say?"], "right": ["a shoe", "a letter", "a photo"] },
+          {
+            "type": "choice",
+            "text": "Which of these is a writing clue?",
+            "choices": ["an old letter", "an old shoe", "an old chair"],
+            "pictures": ["letter", "shoe", "chair"]
+          },
+          {
+            "type": "match",
+            "text": "Draw a line from each question to the clue that could answer it.",
+            "left": ["How did she look?", "How big were his feet?", "What did she say?"],
+            "right": ["a shoe", "a letter", "a photo"],
+            "right_pictures": ["shoe", "letter", "girl"]
+          },
           { "type": "problem", "text": "Draw something from your room that could tell people about you in a hundred years.", "answer": "space", "space": 1.2 },
           { "type": "oral", "text": "You find an old ball with teeth marks all over it. Tell me something that you see, and something that you think. What else could you look for?" }
         ]

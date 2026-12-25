@@ -51,7 +51,12 @@
             { "rect": [5.5, 1.0, 0.2, 0.9], "fill": "sky" }, { "text": "window", "at": [4.65, 1.4], "size": 13 },
             { "rect": [2.4, 0.15, 0.9, 0.35], "fill": "wood" }, { "text": "desk", "at": [2.62, 0.26], "size": 13 } ] } },
           { "type": "problem", "text": "Draw a map of a table with a plate, a cup and a spoon on it. Be the bird!", "answer": "space", "space": 3.2 },
-          { "type": "choice", "text": "Mia's map has her bed, her door and a cookie that was on the floor. Which one should she leave out? Why?", "choices": ["bed", "door", "cookie"] }
+          {
+            "type": "choice",
+            "text": "Mia's map has her bed, her door and a cookie that was on the floor. Which one should she leave out? Why?",
+            "choices": ["bed", "door", "cookie"],
+            "pictures": ["bed", "door", "cookie"]
+          }
         ]
       }
     ]

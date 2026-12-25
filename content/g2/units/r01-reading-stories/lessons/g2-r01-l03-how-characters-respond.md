@@ -13,7 +13,7 @@ Stories are about characters facing something hard. When your child notices how 
 About 12 minutes.
 
 - Read Moving Day yourself once.
-- Draw the two story pictures described after the story, one on each sheet of paper. Stick figures are fine; the details matter, not the art.
+- Print the lesson's page. Its first sheet has the two story pictures: cut between them. No printer? Draw them as described after the story, one on each sheet of paper; stick figures are fine.
 - Find a cap or hat, and run a strip of masking tape about six steps long across the floor. Put a frowning face sticky note at one end and a smiling face at the other: the feelings path.
 - Have sticky notes, a pencil and crayons ready, and a picture book your child hasn't read for the game.
 
@@ -49,11 +49,11 @@ Theo nodded. They drew stars all the way down the sidewalk. Rosa told him about 
 
 That afternoon, Theo unpacked his first box. Right on top was his baseball glove. He set it by the front door, ready for Saturday.
 
-### Picture 1 (draw this to go with the rainy night)
+### Picture 1 (goes with the rainy night; it is on the printed page)
 
 Theo sits on a cardboard box beside a window. Raindrops run down the glass, and outside a streetlight is on in the dark. Theo is frowning, with the Comets cap in his lap. The room is full of boxes, all still taped shut. One box says THEO: BOOKS.
 
-### Picture 2 (draw this to go with the next morning)
+### Picture 2 (goes with the next morning; it is on the printed page)
 
 A sunny sidewalk. Theo and Rosa kneel side by side, drawing with chalk: a big rocket, a blue moon and a trail of stars. Theo is smiling. On Rosa's porch, a small dog wags its tail. On Theo's porch, Mom holds a cup and smiles as she watches.
 
