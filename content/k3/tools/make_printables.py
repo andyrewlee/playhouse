@@ -2987,10 +2987,13 @@ def build_word_meaning(doc):
 
 # ---------------------------------------------------------------------------- the course's units and lessons
 STRAND_OF = {"m": "math", "f": "foundations", "r": "reading-writing", "s": "science", "h": "history", "c": "computing"}
+# The math, reading and computing units name their subject as the theme; a science or history unit's theme is a
+# sentence about that unit.
+SUBJECT = {"science": "Science", "history": "History"}
 
 
 def load_scope():
-    """Strands (named by their units' theme), units in course order and lesson titles, read from
+    """Strands (named by SUBJECT or their units' theme), units in course order and lesson titles, read from
     units/<unit>/unit.json and units/<unit>/lessons/*.json (docs/content-format.md)."""
     units, lessons, strands = [], {}, {}
     for f in glob.glob(os.path.join(ROOT, "units", "*", "unit.json")):
@@ -3000,7 +3003,7 @@ def load_scope():
         strand = STRAND_OF[code[0].lower()]
         units.append({"id": u["id"], "code": code, "strand": strand, "title": u["title"],
                       "number": u["number"], "lessons": u["lessons"]})
-        strands.setdefault(strand, {"name": u["theme"]})
+        strands.setdefault(strand, {"name": SUBJECT.get(strand, u["theme"])})
         for lf in glob.glob(os.path.join(os.path.dirname(f), "lessons", "*.json")):
             with open(lf, encoding="utf-8") as fh:
                 l = json.load(fh)
@@ -3044,7 +3047,7 @@ def build_sticker_chart(doc):
                     need = head_h + len(titles) * row_h
                     if y - need < b.y0:
                         break
-                    ut = f"{u['code']}  {u['title']}"
+                    ut = u["title"]
                     ltext(c, ut, x, y - 15, "TxtB", fit(ut, "TxtB", 12.5, colw), ucol)
                     c.setStrokeColor(LINE)
                     c.setLineWidth(0.8)

@@ -14,7 +14,7 @@ import json
 import os
 import tempfile
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, features
 from reportlab.lib.colors import Color, HexColor, white, black
 from reportlab.lib.pagesizes import letter, landscape
 from reportlab.lib.units import inch
@@ -74,9 +74,13 @@ def pic_path(key):
         return out
     if _emoji_font is None:
         _emoji_font = ImageFont.truetype(EMOJI_FONT, 109)
-    im = Image.new("RGBA", (360, 220), (0, 0, 0, 0))
-    d = ImageDraw.Draw(im)
-    d.text((20, 20), PICTURES[key], font=_emoji_font, embedded_color=True)
+    if len(PICTURES[key].replace("\ufe0f", "")) > 1 and not features.check("raqm"):
+        from render_printables import joined  # the nine is a 9 and a box, which Pillow draws side by side
+
+        im = joined(PICTURES[key])
+    else:
+        im = Image.new("RGBA", (360, 220), (0, 0, 0, 0))
+        ImageDraw.Draw(im).text((20, 20), PICTURES[key], font=_emoji_font, embedded_color=True)
     bbox = im.getbbox()
     if bbox is None:
         raise RuntimeError("picture rendered empty: %r" % key)

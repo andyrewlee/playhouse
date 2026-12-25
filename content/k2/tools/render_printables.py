@@ -139,7 +139,7 @@ def pic(key):
         raise SpecError(f"picture '{key}' is not in assets/picture-library.json")
     if _emoji_font is None:
         _emoji_font = ImageFont.truetype(EMOJI_FONT, 109)
-    if "\u200d" in PICS[key] and not features.check("raqm"):
+    if len(PICS[key].replace("\ufe0f", "")) > 1 and not features.check("raqm"):
         im = joined(PICS[key])
     else:
         im = Image.new("RGBA", (260, 260), (0, 0, 0, 0))
