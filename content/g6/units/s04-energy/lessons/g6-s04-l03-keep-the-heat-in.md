@@ -83,27 +83,23 @@ About 10 minutes.
 
 ### The Flask Without a Patent
 
-In 1892, in London, a Scottish scientist named James Dewar had a problem that sounds impossible. He had made something so cold that everything around it was like an oven.
+*Words to know: a flask is a bottle for liquids; to evaporate is to turn from a liquid into a gas; a vacuum is a space with almost nothing in it, not even air; to transfer is to move from one place to another; a patent is a legal paper that says an invention belongs to you; commercial means made to be sold.*
 
-He studied what happens to materials at extremely low temperatures. He worked with gases that had been made so cold that they turned into liquids. Pour one of those into an ordinary glass jar and it boils away at once, because the room is so much warmer. Every expensive drop would be gone before he could use it.
+In 1892, in London, a Scottish scientist named James Dewar had an unusual problem. He was studying how materials behave at extremely low temperatures, and for this he used gases that had been cooled until they became liquids. Compared with such a liquid, an ordinary room is like an oven. If he poured some into a glass jar, heat flowed in from the room, and the liquid boiled away before he could finish his work.
 
-He needed a bottle that heat couldn't get into. So he thought about how heat travels. It goes through solid things by touch. It's carried along by moving air. In both cases it needs *stuff*. What if there were no stuff?
+Dewar needed a container that heat could hardly enter, so he considered how heat is transferred. In conduction, it passes through a material as faster particles bump into slower ones. In convection, it is carried along by a moving liquid or gas, such as warm air. These two methods have something in common, which is that both of them require matter. What if there were no stuff?
 
-He put one flask inside another, bigger flask, joined only at the neck. Then he pumped out almost all of the air from the gap in between. A space with nearly nothing in it is called a vacuum. Heat can't be passed along by particles that aren't there.
+He placed one flask inside a larger one, so that they were joined only at the neck, and pumped out almost all of the air from the gap between them. The result was a vacuum. With hardly any particles in the gap, there was almost nothing to pass heat along and almost nothing to carry it.
 
-That left one road open. Heat can also cross empty space as radiation, the way that the sun's warmth reaches us. So flasks like his are given a coat of silver, like a mirror, to send it back. It worked beautifully. The liquid stayed cold for far longer, and Dewar had what he needed for his research.
+One route was still open. Heat can also travel as radiation, which needs no matter at all. That is how energy from the sun crosses empty space to reach us. A vacuum cannot stop it, but a shiny surface can reflect it, and so flasks like Dewar's are coated with a thin layer of silver, like a mirror. Together the vacuum and the silver slowed the transfer of heat so well that the cold liquid lasted far longer. The flask was not perfect, because some heat could still pass through the glass at the neck and through the stopper. That is why even the best flask only slows heat down.
 
-And there he stopped. He'd solved his problem. He went back to his experiments and never took out a patent, the legal paper that says an invention is yours.
+Dewar had solved his problem, and he returned to his research. He never took out a patent on the flask.
 
-But think about what a bottle like that does. If heat can hardly get *in*, it can hardly get *out* either. It would keep coffee hot. Two German glassblowers saw the chance that Dewar had missed. They made a tougher version, with a metal case to protect the glass, and in 1904 they began to sell it. They wanted a good name for it, and they chose *Thermos*, from the Greek word for heat.
+He had not considered that insulation works in both directions. A container that prevents heat from getting in will also prevent it from getting out, so a flask designed for some of the coldest liquids on Earth could equally well keep coffee hot. Two German glassblowers recognized this opportunity. They developed a stronger version, with a metal case to protect the glass, and in 1904 they began to manufacture it. They called it *Thermos*, from the Greek word for heat. It was soon a commercial success, carried on picnics, up mountains and to work. Dewar went to court, and he lost. Although he had invented the flask, he had never made a legal claim to it.
 
-Soon people were taking them everywhere: on picnics, up mountains, to work. Dewar went to court about it, and lost. He'd shown that he was the inventor. But he had never claimed the invention, so the name and the business belonged to someone else, and his bottle went into millions of lunch boxes without him.
+It is worth comparing what the two sides were trying to do. If Dewar had written down his criteria, they might have said: keep liquid gas cold, in a laboratory, for a scientist who will handle it with care. The glassblowers' criteria were different: keep a drink hot, on a journey, for somebody who might drop it. The science was identical in both cases, but the second design needed a tough case, a secure stopper and a price that ordinary people could pay. A design is never simply good or bad. It is good or bad for a particular purpose and a particular user.
 
-There are two lessons in the story. The first is about heat. There are three roads out of a cup, and he closed them one by one: the touching road and the moving air road with a vacuum, and the shining road with silver. (The neck and the stopper are where heat still sneaks through. That's why even a thermos goes cold in the end.)
-
-The other lesson is about design. Dewar's brief said: *keep liquid gas cold in my laboratory*. The glassblowers wrote a different one: *keep a drink hot for a person who's traveling*. The science inside was exactly the same. What changed was the question that they asked. Who else has this problem?
-
-In laboratories, by the way, scientists still use flasks like his to hold very cold liquids. They don't call them thermoses. They call them dewars.
+This suggests a useful habit for anyone who solves a problem. Before you put your solution away, ask who else might have the same problem, perhaps in reverse. Dewar's name has not been forgotten, however. Laboratories still store extremely cold liquids in vacuum flasks, and scientists do not call them thermoses. They call them dewars.
 
 ## Day 2: Read and explain
 
@@ -117,11 +113,11 @@ In laboratories, by the way, scientists still use flasks like his to hold very c
 
 ### Step 2. Read: The Flask Without a Patent (15 min)
 
-**Do:** Take turns reading. Stop at "What if there were no stuff?"
+**Do:** This text is harder than most, so read it twice. First take turns, looking back at the words to know. Stop at "What if there were no stuff?" After the end, your child rereads the paragraph that begins "It is worth comparing" alone and says how the two sets of criteria differ.
 
-**Say:** "How could you put *nothing* around a bottle?"
+**Say:** "How could you put *nothing* around a bottle?" Later: "Why did he need silver as well as a vacuum?" "How can the same bottle keep one thing cold and another thing hot?"
 
-**Your child:** May suggest a bag or a box. "What's inside the box?" (Air.) That's the leap that Dewar made.
+**Your child:** May suggest a bag or a box. "What's inside the box?" (Air.) That's the leap that Dewar made. The vacuum stops conduction and convection, but radiation can cross it, so the silver sends that back. The bottle only slows heat down, whichever way the heat is going: in toward something cold, or out of something hot.
 
 ### Step 3. Connect: one science, three briefs (9 min)
 
@@ -203,3 +199,4 @@ A house is a big mug with people in it. Double windows trap a layer of gas, atti
 
 - Vacuum flask, Wikipedia, https://en.wikipedia.org/wiki/Vacuum_flask
 - Heat Flow, Building Science Education, U.S. Department of Energy, https://bsesc.energy.gov/energy-basics/heat-flow
+- James Dewar's Vacuum Flask, The Royal Institution, https://www.rigb.org/node/3131

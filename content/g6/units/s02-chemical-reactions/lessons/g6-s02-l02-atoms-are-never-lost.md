@@ -91,27 +91,25 @@ About 10 minutes.
 
 ### The Man Who Weighed Everything
 
-In Paris, in the 1770s, a rich young man was doing something that looked like accounting. He put things on a scale. He heated them, or burned them, or let them rust. Then he put them back on the scale and wrote down the numbers.
+*Words to know: a substance is any one kind of matter; to release is to let go or give off; a vessel is a container; to conclude is to decide from evidence; to predict is to say what will happen before it does; precise means exact.*
 
-His name was Antoine Lavoisier, and he had a puzzle. When you heat a metal such as tin in air, its surface turns to a dull powder. Everyone knew that. They also knew that the powder weighed *more* than the metal had. This was awkward. The best idea of the time said that burning things give off an invisible substance called phlogiston. But if the tin had lost something, why was it heavier?
+In Paris, in the 1770s, a wealthy young man named Antoine Lavoisier was doing something that looked more like accounting than science. He weighed substances. He heated them, burned them or let them rust, and then he weighed them again and recorded the difference.
 
-Most people shrugged. Lavoisier reached for the scale.
+Lavoisier was investigating a puzzle. When a metal such as tin is heated in air, its surface changes into a dull powder, and that powder weighs more than the metal did. The best explanation of the time could not account for this. According to that explanation, a burning substance releases an invisible material called phlogiston. But if the tin had lost something, why had it become heavier?
 
-He put some tin in a glass vessel and sealed it shut, air and all. He weighed it. Then he heated it until some of the tin had turned to powder, let it cool and weighed it again. The weight hadn't changed at all. So nothing had come in from the fire, and nothing had gone out through the glass.
+To find the answer, Lavoisier needed to control everything that could enter or leave. He placed some tin in a glass vessel, sealed it with the air still inside, and weighed the whole thing. Then he heated it until part of the tin had changed to powder, let it cool, and weighed it again. The weight was exactly the same. This was an important result. It meant that nothing had come in from the fire, and nothing had escaped through the glass.
 
-Then he opened it. Air rushed in with a hiss. He weighed it once more, and now it was heavier.
+Next he opened the vessel. Air rushed in with a hiss, and when he weighed it once more, now it was heavier.
 
-Can you see what that means? The sealed vessel had started out full of air. While it was being heated, some of that air had gone somewhere. It had joined the tin. That left a gap, and when he broke the seal, new air rushed in to fill it. The extra weight of the powder came from the air. The tin hadn't lost anything. It had gained something. Later tests showed him that only about a fifth of the air would join a metal. The rest wouldn't, however long he heated it.
+Consider what this means. If air rushed in, there must have been room for it, so some of the air that was sealed inside at the start was no longer there as a gas. It could not have escaped. Lavoisier concluded that it had combined with the tin. The powder was heavier than the metal because it contained the metal and part of the air as well. In later experiments he found that only about one fifth of ordinary air would combine with a metal, however long he heated it. That fifth was a separate gas, and he named it oxygen.
 
-That fifth turned out to be a gas that needed a name. Lavoisier called it oxygen.
+Modern chemists can put numbers to the change. If 100 grams of tin are completely converted into powder, they combine with about 27 grams of oxygen, and the powder has a mass of 127 grams. An observer who weighed only the metal and the powder would think that 27 grams had appeared from nowhere. An observer who also weighed the air would find that exactly 27 grams were missing from it.
 
-He didn't work alone. His wife, Marie-Anne Paulze Lavoisier, trained in chemistry and in drawing. She worked beside him in the laboratory. She translated English science books into French, and in her notes she argued with them. She also made the detailed pictures for his great textbook, so exact that other people could copy the equipment. You can still look at them today and see just how it was done.
+Lavoisier did not work alone. His wife, Marie-Anne Paulze Lavoisier, had studied chemistry and drawing, and she worked beside him in the laboratory. She translated English science books into French, and in her notes she pointed out what she believed was wrong in them. Her illustrations for his great textbook were so precise that other scientists could build the same equipment and repeat the experiments for themselves.
 
-From years of weighing came one rule. In every experiment, there is as much matter at the end as there was at the beginning. It is only changed into other forms. If the numbers don't match, the rule isn't broken. You have forgotten to weigh something.
+From years of measurement came a general rule: in every chemical reaction, there is as much matter at the end as there was at the beginning. We call it the conservation of mass, and today we can explain it. A reaction separates atoms and joins them in new combinations, but it does not create or destroy them. The rule is useful because it makes a prediction. If the numbers before and after do not match, something has been left out, and it is very often a gas.
 
-Lavoisier's other job was collecting taxes for the king, and that made him many enemies. During the French Revolution he was arrested along with the other tax collectors, and in 1794 he was put to death. He was 50 years old.
-
-The rule outlived him. Every chemist who balances an equation, and every engineer who works out what comes from a smokestack, is doing what he did: weighing before, weighing after and looking for what's missing.
+Lavoisier also collected taxes for the king, which made him many enemies. During the French Revolution he was arrested with the other tax collectors, and in 1794, at the age of 50, he was put to death. His method survived him. When an engineer calculates what will come out of a smokestack, or a chemist balances an equation, they are following his example: measure what goes in, measure what comes out, and look for whatever is missing.
 
 ## Day 2: Read and explain
 
@@ -125,11 +123,11 @@ The rule outlived him. Every chemist who balances an equation, and every enginee
 
 ### Step 2. Read: The Man Who Weighed Everything (15 min)
 
-**Do:** Take turns reading. Stop after "now it was heavier" and close the page.
+**Do:** This text is harder than most, so read it twice. First take turns, looking back at the words to know. Stop after "now it was heavier" and close the page. After the end, your child rereads the paragraph that begins "Consider what this means" alone and tells it with a drawing of the vessel.
 
-**Say:** "Our bowl got *lighter*. His vessel got *heavier* when he opened it. How can both be right?"
+**Say:** "Our bowl got *lighter*. His vessel got *heavier* when he opened it. How can both be right?" Later: "Suppose 200 grams of tin all turned to powder. How much would the powder weigh, and where did the extra come from?"
 
-**Your child:** Needs time for this one. Draw a bowl and a sealed vessel. In ours the reaction *made* gas, so gas went out. In his the reaction *used up* gas, so air came in. Read on and check.
+**Your child:** Needs time for the first one. Draw a bowl and a sealed vessel. In ours the reaction *made* gas, so gas went out. In his the reaction *used up* gas, so air came in. Read on and check. For the tin: about 254 grams, because about 54 grams of oxygen came out of the air and joined it.
 
 ### Step 3. Model: is it balanced? (10 min)
 

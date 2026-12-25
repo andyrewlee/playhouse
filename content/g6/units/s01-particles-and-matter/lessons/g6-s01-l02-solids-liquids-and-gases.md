@@ -81,25 +81,23 @@ About 12 minutes.
 
 ### Waiting for the Tenth Drop
 
-In a hall at the University of Queensland, in Australia, there is a glass funnel under a dome. In the funnel is a lump of something black. It is called pitch, and it comes from tar. People once used it to seal the bottoms of boats.
+*Words to know: to shatter is to break into many pieces at once; a molecule is a group of atoms joined together; viscous means thick and slow to flow; to install something is to put it in place, ready to use; to estimate is to work out a number that is close but not exact.*
 
-Pitch looks like a solid, and it acts like one too. If you hit a piece with a hammer, it shatters like glass. So what is it doing in a funnel?
+In a hall at the University of Queensland, in Australia, a glass funnel stands under a dome. It holds a lump of a black substance called pitch, which is made from tar. People once used it to seal the bottoms of wooden boats. Pitch looks like a solid, and in some ways it behaves like one. If you hit a piece with a hammer, it shatters like glass. Why, then, would anyone put it in a funnel?
 
-In 1927 a physics professor named Thomas Parnell wanted to show his students that things are not always what they seem. He heated some pitch until it was runny, poured it into the closed funnel and let it settle for three years. In October 1930 he cut open the bottom. Then he waited for it to drip.
+In 1927 a physics professor named Thomas Parnell wanted to demonstrate to his students that materials are not always what they appear to be. He heated some pitch until it was runny, poured it into a funnel with a closed stem, and allowed it to settle for three years. In October 1930 he cut the stem open and waited for the pitch to drip. The first drop took eight years to fall.
 
-He waited eight years.
+The next few drops needed between seven and nine years each. Parnell died in 1948, when only two drops had been completed. The experiment was stored in a cupboard, where it continued to drip although nobody was watching it. In 1961 another professor, John Mainstone, began to look after it, and he did so for the rest of his life.
 
-One drop fell. The next few took from seven to nine years each. Parnell died in 1948, having seen the marks of only two finished drops. The funnel went into a cupboard, where it carried on dripping with nobody watching. In 1961 another professor, John Mainstone, began to look after it, and he did so for the rest of his life.
+The experiment shows that pitch is a liquid, although it is an extraordinarily viscous one. Scientists at the university estimate that it is about 100 billion times as viscous as water. To understand how a liquid can behave in this way, you have to consider its particles. In a solid, each particle jiggles in place and keeps the same neighbors. In a liquid, the particles are also close together, but they can slip past one another and change places. The molecules of pitch do slip, but they are large and tangled, and they attract each other, so the movement is almost unbelievably slow.
 
-The pitch is a liquid. It is just an absurdly thick one. In a solid, each particle keeps the same neighbors. In a liquid, particles slip past each other and trade places. The big molecules in pitch do slip, but they are tangled and they cling to each other, so they do it with almost unbelievable slowness. Hit pitch suddenly and the molecules have no time to move out of the way, so it cracks. Give it ten years and it flows.
+This explains why two tests of the same material give opposite results. A hammer strikes so suddenly that the molecules have no time to move aside, and the pitch cracks as a solid would. Gravity pulls on it gently for ten years, which gives the molecules enough time to slip, and the pitch flows. What you conclude about pitch depends on how long you are willing to observe it.
 
-Here is the maddening part. Nobody saw any of the first eight drops fall. It takes nearly a decade for a drop to get ready and only a moment for it to let go. When the eighth drop was due, in the year 2000, a camera was pointed at it day and night. The power failed. By the time the camera came back on, the drop was gone.
+Temperature matters as well. The eighth drop fell in 2000, after more than 12 years, which was longer than any drop before it. One explanation is that air conditioning had been installed in the building after the seventh drop fell. In a cooler room, molecules move more slowly on average. They slip past each other less often, and the pitch becomes even more viscous. You may have noticed a similar change in honey that has been kept in a cold cupboard.
 
-That drop had taken more than 12 years, longer than any before it. One idea is that air conditioning had been put into the building after the seventh drop fell. A cooler room means slower molecules, and slower molecules make thicker pitch. You have probably seen the same thing happen to honey in a cold cupboard.
+Oddly, nobody saw any of the first eight drops fall. A drop takes about a decade to form but only a moment to separate, so an observer who leaves the room can easily miss it. When the eighth drop was due, a camera recorded it day and night. Then the power failed, and by the time the camera was working again, the drop had fallen. In 2014 the ninth drop had stretched so far that it was touching the eighth, which still lay in the beaker below. When a professor lifted the dome to replace the beaker, the whole experiment rose with it and then fell back, and the ninth drop snapped off. It had not fallen naturally either.
 
-In 2014 the ninth drop had come so far down that it was touching the eighth, which was still sitting in the beaker below. A professor decided to swap the beaker. But when he lifted the glass dome, the rest of the experiment came up with it, then dropped back down, and the ninth drop snapped off. So that one didn't fall by itself either.
-
-And so the wait for the tenth began. More than 30,000 people, in 158 countries, had signed up to watch the ninth through a camera. It may be the most boring video on Earth, right up to the moment when it isn't.
+More than 30,000 people in 158 countries had signed up to watch the ninth drop through a camera. Now the wait is for the tenth. The video may be the most boring on Earth, but it is evidence of something that no one could discover in an afternoon.
 
 ## Day 2: Read and explain
 
@@ -113,11 +111,11 @@ And so the wait for the tenth began. More than 30,000 people, in 158 countries, 
 
 ### Step 2. Read: Waiting for the Tenth Drop (15 min)
 
-**Do:** Before reading, write two columns: *Reasons to call it a solid* and *Reasons to call it a liquid*. Take turns reading, and fill the columns as you go.
+**Do:** This text is harder than most, so read it twice. Before you start, write two columns: *Reasons to call it a solid* and *Reasons to call it a liquid*. Take turns, look back at the words to know, and fill the columns as you go. After the end, your child rereads the paragraph that begins "This explains why two tests" alone.
 
-**Say:** "If you had only a hammer, what would you decide? If you had only a calendar?"
+**Say:** "If you had only a hammer, what would you decide? If you had only a calendar?" Later: "Why would a cooler room make a drop take longer? Use the word *molecules*."
 
-**Your child:** May say it is "in between". Ask, "Do its particles ever swap neighbors? Then which side is it on?"
+**Your child:** May say it is "in between". Ask, "Do its particles ever swap neighbors? Then which side is it on?" It's a liquid: they do swap, very slowly. In a cooler room the molecules move more slowly and slip past each other less often, so the pitch is thicker and the drop takes longer.
 
 ### Step 3. Connect: one model, three puzzles (9 min)
 
@@ -200,3 +198,4 @@ A soft tire on a cold morning, a door that sticks in summer and a jar lid that c
 - Explainer: the pitch drop experiment, University of Queensland, https://news.uq.edu.au/2014-11-10-explainer-pitch-drop-experiment
 - The world's longest laboratory experiment, World Economic Forum with the University of Queensland, https://www.weforum.org/stories/2014/11/worlds-longest-laboratory-experiment/
 - Middle School Chemistry, Chapter 1: Solids, Liquids and Gases, American Chemical Society, https://www.acs.org/middleschoolchemistry/lessonplans/chapter1.html
+- Pitch Drop Experiment, School of Mathematics and Physics, University of Queensland, https://smp.uq.edu.au/node/32

@@ -85,27 +85,25 @@ About 10 minutes.
 
 ### A Broken Chip, 15 Billion Miles Away
 
-In November 2023, a spacecraft called Voyager 1 began to talk nonsense.
+*Words to know: to transmit is to send out a signal; faint means very weak; a command is an instruction sent to a machine; memory is the part of a computer that stores information; a fragment is a small piece; interference is anything that gets mixed into a signal and makes it harder to read.*
 
-It had been launched in 1977, before most people had a computer at home. It had flown past Jupiter and Saturn and gone on, year after year, until it was farther away than anything that people had ever made. All that time it had been sending its news back by radio, as a long stream of 1s and 0s.
+In November 2023 a spacecraft called Voyager 1 began to transmit nonsense.
 
-It's hard to imagine how faint that signal is when it gets here. Space is big and the radio is small. Giant dishes on Earth, the biggest of them 70 meters across, have to strain to pick it up. If the message were smooth, the kind where every wiggle matters, it would be hopeless. But the dish has to answer only one question, over and over. Is this a 1 or a 0?
+Voyager 1 was launched in 1977, before most families owned a computer. It flew past Jupiter and Saturn and then continued outward, until it was farther from Earth than any other object that people have made. Throughout the journey it has reported its discoveries by radio, as a long stream of 1s and 0s.
 
-Now the 1s and 0s were still arriving, but they made no sense. It was the same pattern, again and again, like a phone that only says "beep". The engineers could tell that Voyager was alive. They couldn't tell what was wrong.
+The signal is extraordinarily faint by the time it arrives. The transmitter on the spacecraft uses only about as much power as the light bulb in a refrigerator, and its signal spreads out as it travels. To receive it, engineers need enormous dishes, the largest of which is 70 meters across. Even then, the signal is mixed with interference from many other sources. If it were an analog signal, in which every small variation carries meaning, it would be very difficult to separate the message from the noise. A digital signal is different. The receiver has to answer only one question, again and again: is this a 1 or a 0? A faint 1 is still a 1. For extra protection, a digital message can also carry additional digits that are calculated from the rest of it. If a few digits are misread, a computer can use the extra ones to find and correct the mistakes.
 
-They sent up a command, and then they had to wait. Even at the speed of light, it took about 22 and a half hours for a message to get there, and the same again for the answer to come back. Ask a question on Monday morning, and you get your answer on Wednesday.
+Now the 1s and 0s were still arriving, but they no longer made sense. The same pattern repeated over and over. The engineers could tell that the spacecraft was working, but not what had gone wrong. Every test required patience. Even at the speed of light, a command needed about 22 and a half hours to reach Voyager, and the reply needed just as long to return. A question sent on Monday morning would be answered on Wednesday.
 
-By spring they had found the trouble. One chip had failed in the computer that packs up the data. It was a single chip, out of all the parts on board, and it held a small piece of the spacecraft's instructions. Nobody could go and change it.
+By the spring they had identified the cause. In the computer that prepares data for transmission, a single chip had failed, and it had contained a small but essential part of the spacecraft's instructions. Nobody could go and change it.
 
-But instructions are digital, too. They're only a string of 1s and 0s, and it doesn't matter where they're kept. So the team made a plan. They would send the lost instructions again and store them somewhere else in the memory. There wasn't one empty space that was big enough. They had to cut the instructions into pieces, tuck each one into a different corner and fix all the directions so that the pieces could still find one another.
+The instructions themselves, however, were also digital. They were simply a sequence of 1s and 0s, and such a sequence means the same thing wherever it is stored. The team therefore decided to transmit the missing instructions again and to place them in a different part of the memory. This was complicated, because no single empty space was large enough. The engineers had to divide the instructions into fragments, store each fragment in a different location, and then adjust every reference from one part to another so that the fragments would still work together.
 
-On April 18, 2024, they sent the first part. Then they waited for nearly two days.
+They transmitted the first section on April 18, 2024. Almost two days later, on April 20, the reply arrived. For the first time in five months, Voyager 1 was sending readable information about its own condition.
 
-On April 20 the answer came. For the first time in five months, Voyager 1 was telling them, clearly, how it was.
+Consider what this repair required. A set of instructions had crossed 15 billion miles of space. An old photograph or a cassette tape can lose a little of its quality and still be useful, because a slightly blurred face is still a face. Computer instructions are not like that. If even a few of the 1s had been received as 0s, the repair might have failed or made the situation worse. The message had to arrive exactly as it had been sent, and that was possible only because it was digital.
 
-Think about what had to go right. A set of instructions crossed 15 billion miles of space, through noise from the sun and the stars. If just a few of the 1s had arrived as 0s, it might have made things worse. An old photograph or a cassette tape can lose a little and still be fine. A computer's instructions can't. They had to arrive *exactly*. And they could, because each one was only ever a 1 or a 0.
-
-Voyager is very old now, and its power is slowly running down. More things have gone wrong since then, and one day it will fall silent for good. But it won't be because its messages wore out along the way.
+Digital signals are not perfect. When interference becomes too strong, the 1s and 0s can no longer be distinguished, and the whole message is lost. Voyager 1 is also very old, and its supply of power is slowly decreasing, so one day it will stop transmitting. Until then, its messages can still reach us exactly as they were sent.
 
 ## Day 2: Read and explain
 
@@ -119,11 +117,11 @@ Voyager is very old now, and its power is slowly running down. More things have 
 
 ### Step 2. Read: A Broken Chip, 15 Billion Miles Away (15 min)
 
-**Do:** Take turns reading. Stop after "Nobody could go and change it."
+**Do:** This text is harder than most, so read it twice. First take turns, looking back at the words to know. Stop after "Nobody could go and change it." After the end, your child rereads the paragraph that begins "The signal is extraordinarily faint" alone and tells you what makes a digital signal easier to read.
 
-**Say:** "What would *you* do? All you've got is a radio."
+**Say:** "What would *you* do? All you've got is a radio." Later: "Why can a photograph lose a little and still be fine, when computer instructions can't?" "What are the extra digits for?"
 
-**Your child:** May think of turning it off and on again. Go with it. "And if the chip is really dead, where else could the instructions live?"
+**Your child:** May think of turning it off and on again. Go with it. "And if the chip is really dead, where else could the instructions live?" A blurred face is still a face, but one wrong 1 or 0 can change what an instruction does. The extra digits let a computer find a few mistakes and fix them.
 
 ### Step 3. Connect: put two sources together (9 min)
 
@@ -206,3 +204,4 @@ Text messages, streaming music, barcodes and TV are all digital. Your voice, a v
 - NASA's Voyager 1 Resumes Sending Engineering Updates to Earth, NASA, https://science.nasa.gov/blogs/voyager/2024/04/22/nasas-voyager-1-resumes-sending-engineering-updates-to-earth/
 - Introduction to Computing Principles: Digitization, Stanford University CS101, https://web.stanford.edu/class/cs101/analog-digital-2.html
 - Signal (electrical engineering), EBSCO Research Starters, https://www.ebsco.com/research-starters/engineering/signal-electrical-engineering
+- The Two Voyagers Taught Us How to Listen to Space, NASA Jet Propulsion Laboratory, https://www.jpl.nasa.gov/news/two-voyagers-taught-us-how-to-listen-to-space/

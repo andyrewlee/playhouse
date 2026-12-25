@@ -79,23 +79,23 @@ About 12 minutes.
 
 ### The Flower With a Force Field
 
-A bumblebee is flying across a garden. It can see the flowers. It can smell them. And it's getting one more message that nobody guessed until a few years ago.
+*Words to know: an electron is a tiny part of an atom that has a negative charge; positive and negative are the names of the two kinds of electric charge; artificial means made by people; to detect is to notice or find; a pattern is the way something is arranged; nectar is the sweet liquid that flowers make.*
 
-As a bee flies, it bumps into dust and tiny particles in the air. Every bump can knock some electrons off the bee's body. Electrons carry negative charge. So a bee that has lost some of them is left with a small positive charge, a little like a balloon that has been rubbed on a sweater. (The balloon goes the other way. It gains electrons.)
+A bumblebee flying across a garden can see the flowers and smell them. It is also receiving a third kind of information, which nobody suspected until a few years ago.
 
-A flower is rooted in damp soil, and on a clear day it usually ends up slightly negative compared with the air around it. So here comes a positive bee, heading for a negative flower. Opposite charges pull on each other. Scientists have filmed what happens next. Before the bee has even landed, grains of pollen leap off the flower, cross the gap and stick to its fur.
+As a bee flies, it bumps into dust and other tiny particles in the air, and these collisions can knock electrons off its body. Electrons carry a negative charge, so a bee that has lost some of them is left with a small positive charge. A flower, in contrast, is rooted in damp soil, and on a clear day it usually has a slight negative charge compared with the air around it. Opposite charges attract. Scientists have filmed the result: before a bee has even landed, grains of pollen leap from the flower, cross the gap and stick to its fur.
 
-People had known about that for decades. But in 2013, a team at the University of Bristol, in England, asked a new question. The bee has a charge, the flower has a charge and there's an electric field in the space between them. *Does the bee know?*
+That much had been known for decades. In 2013, however, a team at the University of Bristol, in England, asked a new question. Between a charged bee and a charged flower there is an electric field, a region in which each can push or pull on the other without touching it. The field certainly affects the pollen. *Does the bee know?*
 
-To find out, they had to build a flower whose field they could control. They made artificial ones with purple tops, all exactly alike. Half of them were given an electric charge and a drop of sugar water. The other half had no charge and a drop of something bitter. Then they let the bumblebees choose.
+The question was difficult to test, because real flowers differ in color, shape and smell as well as in charge. If a bee preferred one flower, nobody could be sure of the reason. The scientists therefore built artificial flowers with purple tops, all exactly alike. Half of them were given an electric charge and a drop of sugar water. The other half had no charge and held a drop of something bitter. Then the bumblebees were allowed to choose.
 
-At first the bees guessed. After some practice, they went to the charged flowers about 81 times in every 100. Were they using the field, or had they noticed something else, such as a smell? The scientists switched the charge off and left everything else as it was. The bees went back to guessing. That one extra step is what makes the experiment so convincing. It ruled out the other explanations.
+At first the bees chose at random. With practice they improved, until they were visiting the charged flowers about 81 times in every 100. This was strong evidence, but it was not yet enough. Perhaps the bees were using the field, or perhaps they had noticed something that the scientists had overlooked, such as a faint smell. To decide between these explanations, the team switched off the charge and left everything else exactly as it was. The bees immediately went back to guessing. If they had been relying on a smell, switching off the electricity would have made no difference. Because only one thing had changed, the scientists could be confident about the cause.
 
-It turned out that they could do more than feel whether a field was there. They could learn to tell fields with different *patterns* apart. And when a bee lands on a real flower, it changes the flower's charge for nearly two minutes. So the field might work like a sign on a shop door. It could tell the next bee, "Someone was just here. Come back when I've made more nectar."
+Further tests showed that bees can detect more than whether a field is present. They can learn to distinguish fields that have different patterns. The team also found that when a bee lands on a real flower, the flower's charge changes for nearly two minutes. This suggests an interesting possibility. A bee that has just visited a flower has probably taken much of its nectar, so the altered field might work like a sign on a shop door, informing the next bee that the flower needs time to refill. The scientists have not proved that bees use the field in this way, but it is an idea that can be tested.
 
-How does a bee feel a field? In 2016, other scientists at Bristol found a likely answer. A bumblebee is covered in tiny hairs, and an electric field makes the hairs move by a very small amount. You can feel something like it yourself. Rub a balloon and hold it near the hairs on your arm.
+One question remained: how does a bee sense a field at all? In 2016 other scientists at Bristol found a likely answer. A bumblebee is covered in tiny hairs, and an electric field makes them move by a very small amount. You can observe something similar yourself. Rub a balloon on a sweater and hold it near your arm, without touching. The hairs on your arm will rise, because the balloon's field reaches across the space between.
 
-We walk through gardens admiring the colors, and all the time there's a layer of signs hanging in the air that we can't read. The bees could read them all along. It just took somebody to ask.
+People have admired the colors of flowers for thousands of years without realizing that there was other information in the air around them. It was invisible to us because our bodies are not built to notice it. We discovered it only when somebody thought to ask, and then designed an experiment that could give a clear answer.
 
 ## Day 2: Read and explain
 
@@ -109,11 +109,11 @@ We walk through gardens admiring the colors, and all the time there's a layer of
 
 ### Step 2. Read: The Flower With a Force Field (15 min)
 
-**Do:** Take turns reading. Stop at "*Does the bee know?*"
+**Do:** This text is harder than most, so read it twice. First take turns, looking back at the words to know. Stop at "*Does the bee know?*" After the end, your child rereads the paragraph that begins "At first the bees chose at random" alone and tells you why the last step was needed.
 
-**Say:** "How would you find out? You can't ask the bee."
+**Say:** "How would you find out? You can't ask the bee." Later: "What would the bees have done if they'd been using a smell?" "Which idea in this text is *not* proved yet?"
 
-**Your child:** May suggest watching bees on real flowers. "They'd smell and see them as well. How would you know it was the *field*?" Then read on to see how it was done.
+**Your child:** May suggest watching bees on real flowers. "They'd smell and see them as well. How would you know it was the *field*?" With a smell, they would have gone on choosing the right flowers after the charge was off. Not proved yet: that a changed field tells the next bee to come back later. Look for "suggests" and "might".
 
 ### Step 3. Connect: grade the bee test (9 min)
 
