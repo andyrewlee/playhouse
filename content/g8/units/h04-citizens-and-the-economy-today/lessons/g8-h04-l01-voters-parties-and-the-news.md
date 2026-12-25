@@ -6,7 +6,7 @@ Your child will sort out who does what in a democracy: citizens, political parti
 
 ## Understand it first
 
-Your child will be able to vote in about four years. Voting is only one job on a long list, though. Citizens also serve on **juries**, pay taxes, speak at meetings, sign petitions, join the armed forces and run for office.
+In about four years your child will be old enough to vote, if they're a citizen. Voting is only one job on a long list, though. Citizens also serve on **juries**, pay taxes, speak at meetings, sign petitions, join the armed forces and run for office.
 
 Three kinds of organization stand between citizens and the government. A **political party** wants to win elections so that it can run things. An **interest group** wants something particular, such as safer roads or lower farm costs, and tries to persuade whoever wins. The **news media** find out what's going on and tell people. Think of a ball game. Parties are the teams. Interest groups are people in the stands who shout advice, some of them with a lot of money. Reporters are in the press box. Voters decide who wins, but only if they turn up.
 

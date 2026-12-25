@@ -11,7 +11,7 @@ Most political arguments aren't between good people and bad people. They're betw
 Four ideas help you think about it.
 
 - **Costs and benefits land on different people.** Always ask, "For whom?"
-- Some costs fall on people who weren't part of the deal. Your neighbor's loud party costs you a night's sleep. That's an **external cost**. There are **external benefits** too: your neighbor plants a tree, and you get the shade.
+- Some costs fall on people who weren't part of the deal. A neighbor's loud party costs you a night's sleep. That's an **external cost**. There are **external benefits** too: somebody next door plants a tree, and you get the shade.
 - A **tariff** is a tax on goods from other countries. It protects some makers at home, and it raises prices for buyers.
 - *How* something is decided matters as much as *what*. A family can talk until everyone agrees. A town may vote. Congress passes laws, and a president must sign them or be overruled. A court asks only whether a rule is allowed.
 
@@ -179,7 +179,7 @@ Cards away. For problem 7, either answer can earn full marks.
 
 ## Quick check
 
-1. "Your neighbor's bonfire smokes up your laundry. What's that called?" **Answer:** An external cost
+1. "A neighbor's bonfire smokes up your laundry. What's that called?" **Answer:** An external cost
 2. "Give me the best case for a tariff, and the best case against." **Answer:** Such as jobs and skills kept at home; higher prices for buyers and tariffs in return
 3. "Name a group that might gain from a higher minimum wage, and one that might lose." **Answer:** Such as workers who keep their jobs; workers whose jobs or hours are cut
 4. "How is a town's way of deciding different from a family's?" **Answer:** Such as votes and representatives, with written rules, instead of everyone talking until they agree
