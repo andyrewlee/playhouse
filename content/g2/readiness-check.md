@@ -8,11 +8,11 @@ At the end of Grade 2, this check answers one question: is your child ready for 
 
 ## How to split it
 
-Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. The math days, English day 2 and the science and history days take about 40 minutes or less each. The other English days are longer, so split each one into two sittings, as shown.
+Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Math day 1, English day 2 and the science and history days take about 40 minutes or less each. The other days are longer, up to an hour for a child who writes slowly, so split each one into two sittings, as shown.
 
 - **Math day 1:** items 1 to 11 (facts, story problems and place value to 1,000).
-- **Math day 2:** items 12 to 24 (adding, subtracting and measuring).
-- **Math day 3:** items 25 to 36 (time, money, data, shapes and mixed items).
+- **Math day 2:** items 12 to 24 (adding, subtracting and measuring). Stop after item 18, and measure at another sitting.
+- **Math day 3:** items 25 to 36 (time, money, data, shapes and mixed items). Stop after item 28, the graph.
 - **English day 1:** items 37 to 55 (words, a story, a poem and two fables). Stop after item 47. At the next sitting, reread The Wobbly Bike together and do 48 to 55.
 - **English day 2:** items 56 to 69 (two fact texts and mixed items).
 - **English day 3:** items 70 to 76 (writing). With the three pieces already written, do 71 and 74 at one sitting, and 75 and 76 at another.
