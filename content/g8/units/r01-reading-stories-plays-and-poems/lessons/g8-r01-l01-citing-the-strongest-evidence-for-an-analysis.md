@@ -145,7 +145,7 @@ On the bus home, Noor looked up the route to the Eastside Eye Clinic. Two buses,
 - "Which claim has the strongest evidence, and which the weakest?" **Look for:** the dog is strongest: the marks are there to see and measure. "Unambitious" is weak: a person can leave London for many reasons.
 - "Holmes says 'we know' once and 'we believe' once. Why does he change the word?" **Look for:** the gift is a fact written on the stick; the move to the country is an inference.
 
-Reread the story together; your child reads from "Later, drying the cups" to "That's honest, at least" alone. Then read each task aloud and let your child answer in writing, citing words and a paragraph number each time.
+Reread the story together; your child reads from "Later, drying the cups" to "That's honest, at least" alone. Then your child does the tasks alone in writing, citing words and a paragraph number each time. Running long? They write task 8 and any three others, and tell you the rest.
 
 1. Quote the sentence that tells why Grandma and Noor use pen.
 2. What two safety changes has someone made to the stove and counters? Cite the text.

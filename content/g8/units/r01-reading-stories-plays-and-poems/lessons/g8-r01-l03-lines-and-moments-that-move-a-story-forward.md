@@ -161,7 +161,7 @@ Ere I had finished this reply, my soul began to expand, to exult, with the stran
 
 ## Day 2: Practice
 
-Reread the story together, this time with your child reading Javi's and Mrs. Petrova's lines and you reading Ana's. Then read each task aloud and let your child answer in writing, citing words and a paragraph number each time.
+Reread the story together, this time with your child reading Javi's and Mrs. Petrova's lines and you reading Ana's. Then your child does the tasks alone in writing, citing words and a paragraph number each time. Running long? They write task 8 and any three others, and tell you the rest.
 
 1. What does the first thing Javi says about the money (paragraph 3) reveal about him?
 2. Why does the author tell us about Ana's cracked phone (paragraph 4)? What does it add to her decision?

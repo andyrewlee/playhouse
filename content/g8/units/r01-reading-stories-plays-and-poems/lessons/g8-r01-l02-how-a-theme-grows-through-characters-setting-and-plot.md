@@ -140,7 +140,7 @@ When the road began to climb the first long swells of the Divide, Alexandra humm
 
 ## Day 2: Practice
 
-Reread the story together; your child reads Part 2 alone. Then read each task aloud and let your child answer in writing, citing words and a paragraph number where they can.
+Reread the story together; your child reads Part 2 alone. Then your child does the tasks alone in writing, citing words and a paragraph number where they can. Running long? They write task 8 and any three others, and tell you the rest.
 
 1. Is "drought" a topic or a theme? Explain.
 2. Find one detail of the setting in Part 1 that creates the problem of the story. Cite it.

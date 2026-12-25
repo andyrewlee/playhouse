@@ -16,14 +16,14 @@ About 12 minutes.
 - Print the practice page under Printables. It has both, with the story's paragraphs numbered 1 to 12 and the poem's lines numbered 1 to 16.
 - Copy the two house ads from Step 1 onto two cards.
 - Write these words on index cards, one word per card: classic, fossil, thrifty, cheap, curious, nosy, confident, arrogant, ancient, vintage.
-- Pick a staircase, or lay a strip of masking tape on the floor if you have no stairs. Put a sticky note reading Insult on the bottom step and Compliment on the top.
+- Lay a strip of masking tape on a table with six marks for steps, or use a staircase if everyone can get up and down it easily. Put a sticky note reading Insult at the bottom and Compliment at the top.
 - Two highlighters in two colors.
 
 ## Questions to ask
 
 - **Warm-up:** "Read these two house ads. What do you notice? Could they be the same house?"
 - **Ask, don't tell:** "What does this word make you feel, beyond what it means?" "Why would the author choose *reared up* instead of *got steep*?" "What story is the author pointing to here, and what does that story bring with it?" "Which words change the tone? Show me."
-- **If your child is stuck:** "Grandpa calls the bike a classic and Andre calls it a fossil (paragraph 3). Put both cards on the stairs. Are they the same bike?"
+- **If your child is stuck:** "Grandpa calls the bike a classic and Andre calls it a fossil (paragraph 3). Put both cards on the steps. Are they the same bike?"
 - **When they get it right:** "Convince me the poem would be weaker without Sisyphus. What would the speaker have to say instead?" Then: "What would you say to someone who thinks allusions are just showing off?"
 - **Come back to it:** Two days later, ask your child to retell the Sisyphus myth and say why the poem needs it.
 
@@ -98,7 +98,7 @@ But there *was* life, abroad in the land and defiant. Down the frozen waterway t
 
 **Say:** "A word's dictionary meaning is its denotation. The feeling it carries is its connotation. All those feelings together make the tone, the writer's attitude."
 
-### Step 2. Line up: words on the stairs, insult to compliment (8 min)
+### Step 2. Line up: words on the steps, insult to compliment (8 min)
 
 **Do:** Your child places each word card on a step, from Insult at the bottom to Compliment at the top, saying a sentence for each.
 
@@ -140,7 +140,7 @@ But there *was* life, abroad in the land and defiant. Down the frozen waterway t
 - "The laughter is 'mirthless as the smile of the sphinx.' What is a sphinx, and what does it bring along?" **Look for:** in Greek stories, a monster that asked a riddle and killed those who couldn't answer. In Egypt, a huge stone lion with a human head and a still face. Either one gives a smile with no kindness in it.
 - "Where does the tone change, and which word changes it?" **Look for:** "But there *was* life": *defiant*. The dogs push back against the cold.
 
-Your child reads the poem aloud alone, then reads the story silently. Then read each task aloud and let your child answer in writing, citing words and a paragraph or line number each time.
+Your child reads the poem aloud alone, then reads the story silently. Then your child does the tasks alone in writing, citing words and a paragraph or line number each time. Running long? They write task 8 and any three others, and tell you the rest.
 
 1. What is the connotation of *blasted* in paragraph 4? Why is it a better choice than *rode*?
 2. Grandpa calls the bike *a classic* and Andre calls it *a fossil* (paragraph 3). What does each word show about how the speaker feels?
@@ -167,8 +167,8 @@ Your child reads the poem aloud alone, then reads the story silently. Then read 
 ## If your child needs more support
 
 - Tell the four older stories before reading and keep a card with one sentence about each on the table.
-- Do only the stairs and the classic and fossil pair on day 1. Save allusions for day 2.
-- Read the poem to your child first, then echo read it line by line before they read it alone.
+- Do only the steps and the classic and fossil pair on day 1. Save allusions for day 2.
+- Read the poem to your child first, then read it a line at a time, with your child repeating each line, before they read it alone.
 
 ## If your child is ready for more
 

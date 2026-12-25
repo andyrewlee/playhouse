@@ -136,7 +136,7 @@ The different accidents of life are not so changeable as the feelings of human n
 
 ## Day 2: Practice
 
-Your child reads the myth aloud alone, then reads Ninety-Two silently. Then read each task aloud and let your child answer in writing, citing words and a paragraph number from each text.
+Your child reads the myth aloud alone, then reads Ninety-Two silently. Then your child does the tasks alone in writing, citing words and a paragraph number from each text. Running long? They write task 8 and any three others, and tell you the rest.
 
 1. What warning does Daedalus give Icarus? Quote it.
 2. Which rule in the modern story most closely matches Daedalus's warning? Explain the match.

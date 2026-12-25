@@ -142,7 +142,7 @@ On 16 July mate reported in the morning that one of crew, Petrofsky, was missing
 
 ## Day 2: Practice
 
-Reread both texts together, switching parts in Text 1. Then read each task aloud and let your child answer in writing, citing a note number or line number each time.
+Reread both texts together, switching parts in Text 1. Then your child does the tasks alone in writing, citing a note number or line number each time. Running long? They write task 8 and any three others, and tell you the rest.
 
 1. Name two features of Text 1's structure that a regular story with a narrator would not have.
 2. The lasagna's fate is never stated. How does the reader know what happened? Cite the note.

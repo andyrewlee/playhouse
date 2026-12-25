@@ -162,7 +162,7 @@ There was a rustle in the gallery, which nobody noticed; a moment later the chur
 - "How does that change the crying?" **Look for:** without the secret it would be sad; with it, the sobs and the praise are funny.
 - "What has happened to the bad things the boys did?" **Look for:** the same tricks are now called noble and beautiful. Twain is laughing at how people talk about someone once they think that person is dead.
 
-Reread the play together, switching parts. Then read each task aloud and let your child answer in writing, quoting the play or the film notes each time.
+Reread the play together, switching parts. Then your child does the tasks alone in writing, quoting the play or the film notes each time. Running long? They write task 8 and any three others, and tell you the rest.
 
 1. What does the audience learn in the very first stage direction that the family never notices?
 2. Why does Mr. Haddad believe Mr. Briggs is the inspector? Quote the evidence.
