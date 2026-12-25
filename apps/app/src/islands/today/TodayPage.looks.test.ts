@@ -12,6 +12,9 @@ import { logAtom, progressAtom, settingsAtom } from "../../state/atoms"
 import { withSetup } from "../../state/setup"
 import { TodayPage } from "./TodayPage"
 
+/** The check notes are dated by the real clock, so the page opens now too. */
+const NOW = new Date().toISOString()
+
 const role = (kind: "button" | "link" | "group" | "region", name: string) =>
 	HtmlLocator.role(kind, { name })
 const card = role("region", "For you: is your child keeping up?")
@@ -35,8 +38,7 @@ describe("the quick looks on Today", () => {
 		const saved = () => registry.get(progressAtom).checks["g1/0/0/g1-look-fall-math"]
 		await Effect.runPromise(
 			Effect.gen(function* () {
-				const now = new Date().toISOString()
-				const play = yield* HtmlPlay.make(TodayPage, { now, screenMs: 0 })
+				const play = yield* HtmlPlay.make(TodayPage, { now: NOW, screenMs: 0 })
 				yield* play
 					.expect(role("link", "Open the fall number lists"))
 					.toHaveAttribute("href", "#/level/g1?at=quick-looks")
@@ -49,7 +51,7 @@ describe("the quick looks on Today", () => {
 					),
 				)
 				expect(saved()).toBe("not-yet")
-				expect(registry.get(progressAtom).entries.at(-1)?.date).toBe(dayOf(now))
+				expect(registry.get(progressAtom).entries.at(-1)?.date).toBe(dayOf(NOW))
 				yield* play.expect(guide).toHaveAttribute("href", "#/level/g1?at=slow-math")
 				yield* play.expect(role("link", '"When reading is slow to come"')).toBeAbsent()
 				yield* play.click(role("button", "That line has moved up"))
@@ -63,10 +65,7 @@ describe("the quick looks on Today", () => {
 		const registry = family()
 		await Effect.runPromise(
 			Effect.gen(function* () {
-				const play = yield* HtmlPlay.make(TodayPage, {
-					now: new Date().toISOString(),
-					screenMs: 0,
-				})
+				const play = yield* HtmlPlay.make(TodayPage, { now: NOW, screenMs: 0 })
 				yield* play.expect(card).toExist()
 				yield* play.click(role("button", "Skip it this time"))
 				yield* play.expect(card).toBeAbsent()
