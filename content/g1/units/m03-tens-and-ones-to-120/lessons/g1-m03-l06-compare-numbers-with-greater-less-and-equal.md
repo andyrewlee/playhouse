@@ -15,7 +15,7 @@ About 10 minutes.
 - Write 45, 54, 49 and 50 on four index cards, big.
 - Make three sign cards: one each for >, = and <.
 - Make about 20 number cards with two-digit numbers. Include pairs that share tens (36 and 39, 42 and 47), pairs with swapped digits (28 and 82), and two cards that match (61 and 61).
-- The bundles of ten and loose sticks, and the tens and ones mat.
+- The bundles of ten and loose sticks, and the tens and ones mat. Take the band off one or two bundles so there are at least 14 loose sticks.
 - Paper and a pencil.
 
 ## Questions to ask

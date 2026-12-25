@@ -15,7 +15,7 @@ About 5 minutes.
 - Pour somewhere between 40 and 70 pieces of dried pasta into a bowl. You don't need to know how many.
 - Set out 10 small cups (paper cups, egg cups or a muffin tin). In the game you share them, one pile at a time.
 - The tens and ones mat: a sheet of paper with two columns labeled Tens and Ones.
-- The bundles of ten and loose sticks.
+- The bundles of ten and loose sticks. For Step 5 you need 11 bundles and 11 loose sticks, so band one more ten from your extra sticks.
 - Write 76, 80, 38 and 83 on index cards, one per card. Have sticky notes, paper and a pencil.
 
 ## Questions to ask
@@ -62,7 +62,7 @@ About 5 minutes.
 
 ### Step 5. Switch it: same digits, different number (4 min)
 
-**Do:** Hand your child the 38 and 83 cards. They build both with bundles and loose sticks, side by side. Then they build 76 and 80 from the other two cards.
+**Do:** Hand your child the 38 and 83 cards. They build both with bundles and loose sticks, side by side. Then they put those away and build 76, and then 80, from the other two cards.
 
 **Say:** "38 and 83 have the same digits. Are they the same number? Show me with sticks."
 

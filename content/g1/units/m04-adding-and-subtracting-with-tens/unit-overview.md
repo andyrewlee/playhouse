@@ -27,7 +27,7 @@ Everything is household or paper. Most of it comes from the last unit:
 - A 120 chart drawn on paper: 12 rows of 10 boxes, numbered 1 to 120
 - A tens and ones mat: a sheet of paper with two columns labeled Tens and Ones
 - A small toy to hop along the chart
-- A die and a coin
+- Two dice and a coin
 - Index cards for problem cards
 - Dimes and pennies, if you have them
 - Paper and a pencil

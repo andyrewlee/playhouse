@@ -12,7 +12,7 @@ This is the big idea of place value: ten ones can be thought of as one thing, a 
 
 About 10 minutes, once. The bundles you make today are used for the rest of the unit.
 
-- Count out 100 craft sticks, straws or toothpicks. Put exactly 40 of them in a messy heap in the middle of the table and the other 60 in a bag.
+- Count out 100 craft sticks, straws or toothpicks. Put exactly 40 of them in a messy heap in the middle of the table and the other 60 in a bag. Keep about 30 more sticks somewhere safe: lessons 4 and 5 need them.
 - Have 10 rubber bands or hair ties ready, and a cup for loose sticks.
 - Draw a ten frame on paper: two rows of 5 boxes, each box big enough for one stick.
 - Write 20, 30, 50, 60, 80 and 90 on index cards, one per card.

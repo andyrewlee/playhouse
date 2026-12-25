@@ -28,7 +28,7 @@ Everything is household or paper. Make these once and keep them in a box for the
 - 20 counters such as dried beans or buttons, and a bowl of 30 to 99 small things such as dried pasta
 - 10 small cups for groups of ten
 - Index cards for number cards and the sign cards >, = and <
-- A die, a small toy, sticky notes, paper and a pencil
+- Two dice, a small toy, sticky notes, paper and a pencil
 
 ## How you'll know it's working
 
