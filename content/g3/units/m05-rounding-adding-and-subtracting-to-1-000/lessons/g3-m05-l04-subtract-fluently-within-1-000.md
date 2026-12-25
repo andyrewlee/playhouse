@@ -70,7 +70,7 @@ About 15 minutes, most of it cutting.
 
 **Your child:** "235." A common slip is writing the 0 as 10 and forgetting a ten went to the ones. Count the strips on the table: there are 9, not 10.
 
-**Tip:** Do 800 - 347 the same way on paper: 7 hundreds, 9 tens and 10 ones, so 453.
+**Tip:** Do 800 - 347 the same way on paper: 7 hundreds, 9 tens and 10 ones, so 453. If you learned to subtract another way, use yours to check. The parent guide shows why both work.
 
 ### Step 5. Prove it: add back, then fix Teddy (5 min)
 

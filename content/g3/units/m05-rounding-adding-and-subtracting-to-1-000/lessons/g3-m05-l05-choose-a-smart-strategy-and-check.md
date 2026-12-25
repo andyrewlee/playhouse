@@ -150,7 +150,7 @@ Write the program: "1. Put a number in the box called total. 2. Add 275 to total
 
 **You need:** the 12 game cards, a timer, paper and a pencil
 
-Shuffle the cards face down. On your turn, flip one and announce your plan before you solve: name a shortcut (slide, hop up, shift both, or friends first) or say "columns". Solve it while the other player times 30 seconds; grown-ups get only 10. A right answer with a named shortcut scores 2 points, and a right answer in columns scores 1. Then the other player checks it with the opposite operation; if they catch a mistake, they take the points instead. First to 10 points wins. The choice is the gamble: a shortcut is worth more, but only if it really fits the numbers.
+Shuffle the cards face down. On your turn, flip one and announce your plan before you solve: name a shortcut (slide, hop up, shift both, or friends first) or say "columns". Solve it while the other player times 30 seconds; grown-ups get only 10. A right answer with a named shortcut scores 2 points, and a right answer in columns scores 1. Then the other player checks it with the opposite operation; if they catch a mistake, they take the points instead. First to 10 points wins. The choice is the gamble: a shortcut is worth more, but only if it really fits the numbers. If a clock makes your child freeze, play without it.
 
 ### Fact Family Houses (8 min)
 

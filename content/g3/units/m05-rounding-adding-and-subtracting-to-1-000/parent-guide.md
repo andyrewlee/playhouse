@@ -64,7 +64,7 @@ Adults learned to subtract in many ways, and children invent more. For 503 - 268
 - **Right: counting up.** From 268, 2 more is 270, 30 more is 300, and 203 more is 503. 2 + 30 + 203 = 235.
 - **Right: taking away in parts.** 503 - 200 is 303, less 60 is 243, less 8 is 235.
 - **Right: moving both numbers.** Add 2 to each: 505 - 270 = 235.
-- **Right: "borrow and pay back".** Many countries teach it. You add ten to the top number in one column and a 1 to the bottom number in the next. Both numbers grow by the same amount, so the gap stays the same.
+- **Right: "borrow and pay back".** Many countries teach it. You add ten to the top number in one column and a 1 to the bottom number in the next: 13 - 8 = 5, then 10 - 7 = 3, then 5 - 3 = 2. Both numbers grow by the same amount, so the gap stays the same. If this is your way, keep it. Let your child learn cutting first, then work the same problem side by side and see both land on 235.
 - **Right for adding: starting on the left.** 347 + 285 is 500, then 120, then 12: 632.
 - **Not right: moving the numbers opposite ways to subtract.** For 602 - 198, "take 2 from 602 and give it to 198: 600 - 200 = 400". That works for adding. For subtracting, both must move the same way: 604 - 200 = 404.
 

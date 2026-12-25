@@ -67,7 +67,7 @@ About 10 minutes.
 
 **Your child:** "Rounding 454 to 500 added a lot. Rounding to tens only moved each number a little."
 
-**Tip:** Hundreds are fast and catch big mistakes. Tens take a few seconds more but land closer.
+**Tip:** Hundreds are fast and catch big mistakes. Tens take a few seconds more but land closer. If your child asks "How close is close enough?", add up how far each number moved when it was rounded. The real answer can't be farther off than that: here 46 + 5 is 51.
 
 ### Step 5. Catch: back to the receipt (7 min)
 
@@ -140,7 +140,7 @@ Tell your child: "Kenji typed 486 + 327 into a calculator and it showed 3763." Y
 
 1. "Estimate 391 + 208 by rounding to the nearest hundred." **Answer:** 400 + 200 = 600
 2. "Estimate 734 - 289 by rounding to the nearest hundred." **Answer:** 700 - 300 = 400
-3. "A pool had 518 swimmers on Saturday and 296 on Sunday. Someone says that's 714 swimmers. Is that reasonable? How do you know?" **Answer:** No; about 500 + 300 = 800, so 714 is too far. The exact total is 814.
+3. "A pool had 518 swimmers on Saturday and 296 on Sunday. Someone says that's 714 swimmers. Is that reasonable? How do you know?" **Answer:** No; about 500 + 300 = 800. Rounding moved the numbers by only 18 and 4, so 714 is too far. The exact total is 814.
 4. "Estimate 156 + 233 by rounding to the nearest ten." **Answer:** 160 + 230 = 390
 
 **Mastery:** 3 of 4 correct, with the rounded numbers shown for each. If not yet, play Estimate Store for a week, rounding to the nearest hundred first.
