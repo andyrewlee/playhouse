@@ -18,7 +18,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Print the ten frame mat and the ten-frame dot cards for 6 to 10. Fill a bowl with about 25 small snacks (cereal loops, crackers or grapes) and dump 8 of them in a messy pile on a plate. Have 10 counters in two colors, paper and a pencil.
+Print the ten frame mat and the ten-frame dot cards for 6 to 10. Fill a bowl with about 25 small snacks (cereal loops or small crackers) and dump 8 of them in a messy pile on a plate. Have 10 counters in two colors, paper and a pencil.
 
 ## Questions to ask
 

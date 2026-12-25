@@ -25,7 +25,7 @@ Before your child sits down, put 3 buttons (or coins) in your left pocket and 2 
 - **Ask, don't tell:** "Will there be more buttons on the tray than in this one pocket, or fewer? Why?" Then a mistake to catch: "Teddy says 3 cars and 2 blocks make 6 toys. Is Teddy right?"
 - **If your child is stuck:** Spill only one pocket and count it together, then the other. Then sweep both piles into one with the side of your hand: "Now it's one pile. Touch each one and count." Show them, then let them do the next one themselves.
 - **When they get it right:** "How did you know it was 7?" "Could you show me the same thing on your fingers?" Then move it to the kitchen: "3 spoons in the drawer and 2 on the table. How many spoons in all?"
-- **Come back to it:** Two days later at bath time: "3 ducks and 1 boat. How many toys in all?" Next week, put two little piles of grapes on your child's plate and ask how many before they eat.
+- **Come back to it:** Two days later at bath time: "3 ducks and 1 boat. How many toys in all?" Next week, put two little piles of crackers on your child's plate and ask how many before they eat.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 

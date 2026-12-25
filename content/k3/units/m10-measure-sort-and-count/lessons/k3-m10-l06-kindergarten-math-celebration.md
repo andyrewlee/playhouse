@@ -138,7 +138,7 @@ You play an answer machine that answers every fact right away. Your child tosses
 5. 'What is 3 + 2?' **Answer:** 5 (quickly)
 6. Put a toy 2 squares to the right and 1 square down. Ask: 'Which arrows get you there? How many of each?' **Answer:** Your child plans 2 right arrows and 1 down arrow, in an order that works, and walks it.
 
-**Mastery:** 6 of 6 correct, or 5 of 6, with fact answers in about 3 seconds. Then give the end-of-kindergarten readiness check in the assessments folder.
+**Mastery:** 6 of 6 correct, or 5 of 6, with fact answers in about 3 seconds. Then give the end-of-kindergarten readiness check, which is on the Kindergarten page.
 
 ## Hands-on activities
 

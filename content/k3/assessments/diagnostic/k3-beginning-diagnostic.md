@@ -1,9 +1,11 @@
 # Beginning of Kindergarten diagnostic (one page)
-*About 20 minutes in two sittings, one-on-one, in the first days of Kindergarten. It checks the skills Pre-K 4 ends with ([entry-skills.md](../../entry-skills.md)) and tells you which warm-up lessons to compress, cut to quick review or stretch.*
+*About 30 minutes in two to four short sittings, one-on-one, in the first days of Kindergarten. It checks the skills Pre-K 4 ends with ([entry-skills.md](../../entry-skills.md)) and tells you which warm-up lessons to compress, cut to quick review or stretch.*
 
 Child's name: ____________________   Date: __________
 
-**How:** math one day (about 10 min), letters the next (about 10 min). Play it as a getting-to-know-you game. Never say wrong; keep it quick; stop if they're tired. Write down every missed letter, sound and number.
+**Did you just do the end-of-Pre-K 4 readiness check?** Then you know most of this. Copy what you saw and play only the rest.
+
+**How:** math one day (about 12 min), letters the next (about 18 min). The letters are long for a 5-year-old. Do the big letters one day, the small letters the next, and l5 to l14 on another. Play it as a getting-to-know-you game. Never say wrong; keep it quick; stop if they're tired. Write down every missed letter, sound and number.
 
 **Shared tasks save time:** m1 and m2 come from one count; m7 and m8 go back to back; m13 and m14 use the same blocks; l1 to l4 come from one pass through the letter cards (uppercase names, then lowercase names and sounds); l12 to l14 go on one sheet of paper.
 

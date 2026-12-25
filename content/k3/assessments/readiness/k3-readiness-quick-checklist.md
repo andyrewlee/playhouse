@@ -3,6 +3,18 @@
 
 Child's name: ____________________   Date finished: __________
 
+**Words in this list:**
+
+- **Cardinality**: the last number you count tells how many.
+- **Represent**: show it with objects, a drawing or numbers.
+- **Decompose, compose**: break apart, put together.
+- **Numeral**: a written number. **Array**: things in even rows.
+- **Orally**: out loud. **Phonetically**: spelled the way it sounds.
+- **Inflections and affixes**: small parts added to a word, as in jump**ed** and **un**tie.
+- **Prepositions**: words such as in, on and to. **Antonyms**: opposites.
+- **Onset and rime**: a word's first sound and the rest. **Phoneme**: one sound in a word. **Grapheme**: the letter or letters for a sound.
+- **Informational text**: a book of facts. **Prompting and support**: your help.
+
 ## Counting and Cardinality
 *Ready when:* Ready when the four must-haves are secure and the rest are secure or developing, with no 'not yet'. Counting objects accurately and knowing how many is what 1st grade adding is built on.
 

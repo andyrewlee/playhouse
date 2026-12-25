@@ -7,10 +7,10 @@ These are the skills Pre-K 4 ends with. They come in two lists for each strand:
 
 A child coming from somewhere else may have some of these and not others. Nothing here is a requirement to start Kindergarten.
 
-**How this changes the first weeks.** The warm-up units (M01 to M03 in math, F01 and F02 in phonics) and a few early lessons repeat these skills. For a child who already has them they become **quick review**, not new teaching. For a child who doesn't, they are taught in full, and a warm-up can be stretched. Give the [beginning diagnostic](assessments/diagnostic/k3-beginning-diagnostic.md) (about 20 minutes over two sittings) in the first days. Its "Where to start" box tells you, unit by unit, which lessons to compress, which to cut to a single quick-review session, and which to stretch.
+**How this changes the first weeks.** The warm-up units (M01 to M03 in math, F01 and F02 in phonics) and a few early lessons repeat these skills. For a child who already has them they become **quick review**, not new teaching. For a child who doesn't, they are taught in full, and a warm-up can be stretched. Give the [beginning diagnostic](assessments/diagnostic/k3-beginning-diagnostic.md) (about 30 minutes, over two to four short sittings) in the first days. Its "Where to start" box tells you, unit by unit, which lessons to compress, which to cut to a single quick-review session, and which to stretch.
 
 - **Quick review** means one short session instead of the usual teach day plus practice day: play the lesson's check-for-understanding as a game. If your child does it on their own, add the skill to the review box (see [daily-routines.md](daily-routines.md)) and move on. If they don't, teach the lesson as written.
-- **Expect the full warm-ups for many children, especially in phonics.** Pre-K 4 secures only part of the alphabet: at least 18 uppercase and 15 lowercase letter names and 10 to 15 letter sounds, mostly from its first letter groups (m s a t, p i n c, o d g h). The rest of the letters and sounds, the short vowels and segmenting are Kindergarten's job, so F01 and F02 are usually taught in full, and stretched if your child is below Pre-K 4's exit. Math is different: M01 repeats skills Pre-K 4 secures, so it often compresses to about a week.
+- **Expect the full warm-ups for many children, especially in phonics.** Pre-K 4 secures only part of the alphabet: at least 18 uppercase and 15 lowercase letter names and 10 to 15 letter sounds, mostly from its first letter groups (m s a t, p i n c, o d g h). The rest of the letters and sounds, the short vowels and pulling words apart into sounds are Kindergarten's job, so F01 and F02 are usually taught in full, and stretched if your child is below Pre-K 4's exit. Math is different: M01 repeats skills Pre-K 4 secures, so it often compresses to about a week.
 - Mastery decides; the calendar is a guide. Weeks you save go to an earlier start on the next unit or to extra game days, never to cramming more into one day.
 - If your child is shaky on a skill, stay in that warm-up unit longer and play its games every day. The warm-ups exist to fill gaps.
 
@@ -23,7 +23,7 @@ Not on either list, so Kindergarten teaches them as written from the start: clap
 - Gives the sounds of 10 to 15 letters, mostly from Pre-K 4's first letter groups (m s a t, p i n c, o d g h).
 - Produces rhymes (cat, hat, bat).
 - Isolates the first sound of a spoken word (sun starts with /s/).
-- Blends onset and rime (/k/ + /at/ is cat).
+- Slides a first sound and the rest of a word together (/k/ + /at/ is cat). Teachers call the two parts onset and rime.
 - Blends 2 or 3 spoken sounds into a word (/u/ /p/ is up; /s/ /a/ /t/ is sat), out loud only; your child does not read print yet.
 - Writes their first name.
 - Writes the letter for a word's first sound when your child knows that sound (s for sun).
@@ -33,8 +33,8 @@ Not on either list, so Kindergarten teaches them as written from the start: clap
 - Names all 26 uppercase and lowercase letters.
 - Gives the most common sound for each consonant and the short sound for each vowel.
 - Hears the short vowel in the middle of a spoken word (the /a/ in cat).
-- Segments a 3-sound spoken word into its sounds (sat is /s/ /a/ /t/).
-- Builds a CVC word your child hears with letter tiles (sat, map).
+- Pulls a 3-sound spoken word apart into its sounds (sat is /s/ /a/ /t/).
+- Builds a three-letter word your child hears with letter tiles (sat, map).
 
 ### Math
 

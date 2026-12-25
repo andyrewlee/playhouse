@@ -152,4 +152,4 @@ Take turns being the caller. The caller says a start number ("Start at 46!"), an
 
 ## Connect to life
 
-At bedtime: "That's 5 books this week. One more tonight makes...?" At snack time, drop 6 grapes in a cup, say "six in the cup", and your child counts on as you add more. In the car, start at 40 and count on for every bus you pass. When they climb the stairs, start counting at the step they are already on, not at the bottom.
+At bedtime: "That's 5 books this week. One more tonight makes...?" At snack time, drop 6 crackers in a cup, say "six in the cup", and your child counts on as you add more. In the car, start at 40 and count on for every bus you pass. When they climb the stairs, start counting at the step they are already on, not at the bottom.

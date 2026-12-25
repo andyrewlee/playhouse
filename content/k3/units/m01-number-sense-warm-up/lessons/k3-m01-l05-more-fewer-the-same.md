@@ -25,7 +25,7 @@ Three minutes. On one plate, spread 5 big crackers wide apart. On a second plate
 - **Ask, don't tell:** "What if every cracker got one cereal buddy? What would we see?" "How do you know which plate has fewer?" Then a mistake to catch: "Teddy says the long line has more. Is Teddy right?"
 - **If your child is stuck:** Put the crackers in a straight row and the cereal in a row right under them, one under each: "Does every cracker have a buddy? Which ones are left over?" Show them, then let them do the next one themselves.
 - **When they get it right:** "How could you check by counting instead?" Then try something new: "Are there more forks or spoons in the drawer?"
-- **Come back to it:** Two days later, give two bowls with 4 and 6 grapes and ask "Who has more?" without calling it math. Later in the week, ask about shoes and socks at the door.
+- **Come back to it:** Two days later, give two bowls with 4 and 6 crackers and ask "Who has more?" without calling it math. Later in the week, ask about shoes and socks at the door.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 

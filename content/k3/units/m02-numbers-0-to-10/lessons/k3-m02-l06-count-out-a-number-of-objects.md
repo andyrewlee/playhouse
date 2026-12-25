@@ -25,7 +25,7 @@ Three minutes. Pour a big pile of dry pasta or beans in the middle of the table,
 - **Ask, don't tell:** "How will you know when to stop?" "What would happen if you kept going after 7?" "How could you check that Bunny has exactly 7 without me counting?" Then a mistake to catch: "I asked Teddy for 4 apples. Teddy counted 1, 2, 3, 4, 5. Is Teddy right?"
 - **If your child is stuck:** Say the number together first: "Your number is 6. Say it." Then count out with them slowly and pause at 5: "What comes next? Is that your number? Then stop!" Show them, then let them do the next one themselves.
 - **When they get it right:** "How do you know there are exactly 9?" "Show me how you'd check." Then something real: "Please get 4 spoons for the table."
-- **Come back to it:** Tomorrow at snack, your child puts exactly 10 grapes in their bowl. Later in the week, play Toy Shop and order 14 of something.
+- **Come back to it:** Tomorrow at snack, your child puts exactly 10 crackers in their bowl. Later in the week, play Toy Shop and order 14 of something.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
@@ -157,4 +157,4 @@ Flip a card and everyone reads it. All players jump that many times together, co
 
 ## Connect to life
 
-At dinner, your child puts exactly 4 spoons on the table or exactly 10 grapes in their bowl. On laundry day, ask them to bring you 5 socks from the basket, and they do the stop hand on 5.
+At dinner, your child puts exactly 4 spoons on the table or exactly 10 crackers in their bowl. On laundry day, ask them to bring you 5 socks from the basket, and they do the stop hand on 5.

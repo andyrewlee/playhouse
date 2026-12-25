@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Cut the lid off an egg carton and trim it to 2 rows of 5 cups: that is your ten frame (or use the printed ten frame mat). Pour 10 grapes or pieces of dry pasta into a bowl. Cut out number cards 0 to 10, set up the salt tray, and have the paper ten frame mat and a crayon ready.
+Five minutes. Cut the lid off an egg carton and trim it to 2 rows of 5 cups: that is your ten frame (or use the printed ten frame mat). Pour 10 grapes or pieces of dry pasta into a bowl. (Cut each grape lengthwise into quarters before anyone eats it.) Cut out number cards 0 to 10, set up the salt tray, and have the paper ten frame mat and a crayon ready.
 
 Learn the chants: 6 "Curve down the slide and make a loop at the bottom." 7 "Straight across the sky, then a slanted line down." 8 "Make an S, then go back up to the top." 9 "Make a loop at the top, then a straight line down." 10 "Write a 1, then a 0 right beside it."
 

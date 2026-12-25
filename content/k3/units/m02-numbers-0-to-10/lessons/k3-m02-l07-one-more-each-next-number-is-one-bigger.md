@@ -25,7 +25,7 @@ Five minutes. Find an empty can or jar and 10 coins. Have blocks or stacking cub
 - **Ask, don't tell:** "This tower has 6. What will the next tower have? How do you know before you build it?" "Why is every step the same size?" Then a mistake to catch: take the 3 tower away and slide the rest together. "Teddy says each step is still one more. Is Teddy right?"
 - **If your child is stuck:** Put two towers side by side: "Which is taller? By how many blocks?" Then fingers: "Show me 4. Put up one more. How many now?" Show them, then let them do the next one themselves.
 - **When they get it right:** "How did you know without counting?" "Show me one more on the number line." Then: "You're 5. On your birthday you'll be one more. How old?"
-- **Come back to it:** In two days at snack time, give your child 3 grapes, add one and ask how many now. Next week, on the stairs, they say "one more step" and the number at each one.
+- **Come back to it:** In two days at snack time, give your child 3 crackers, add one and ask how many now. Next week, on the stairs, they say "one more step" and the number at each one.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 

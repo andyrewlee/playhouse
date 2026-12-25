@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Cut out the + and = cards and number cards 0 to 10. On three index cards or paper squares write 3 + 2 = 5, 5 = 3 + 2 and 3 + 2 = 6. Put 3 crackers and 2 grapes on a small plate. Set out 16 counters, a few small toys, two more plates, paper and a pencil.
+Cut out the + and = cards and number cards 0 to 10. On three index cards or paper squares write 3 + 2 = 5, 5 = 3 + 2 and 3 + 2 = 6. Put 3 crackers and 2 grapes on a small plate (cut the grapes into quarters before they are eaten). Set out 16 counters, a few small toys, two more plates, paper and a pencil.
 
 ## Questions to ask
 

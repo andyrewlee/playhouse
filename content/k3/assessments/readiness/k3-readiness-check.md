@@ -2281,4 +2281,4 @@ Science and history items check these codes. They are not part of the 88.
 | D2.His.4.K-2 | 5.11 |
 | D2.Civ.3.K-2 | 5.12 |
 
-Keep the one-page checklist in `k3-readiness-quick-checklist.md`.
+Keep the one-page checklist, "Ready for 1st grade: quick-reference checklist". It is next in this guide.

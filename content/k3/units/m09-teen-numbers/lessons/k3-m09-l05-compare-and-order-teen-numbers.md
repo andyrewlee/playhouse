@@ -152,4 +152,4 @@ Each player grabs a small handful (up to 10) onto their own napkin without count
 
 ## Connect to life
 
-Compare the ages of older cousins or neighbors in the teens: "She's 14 and he's 17. Who is older?" At lunch, line up your grapes beside your child's to see who has more. On the bus or in the car, compare two house numbers or bus numbers in the teens and ask which is greater.
+Compare the ages of older cousins or neighbors in the teens: "She's 14 and he's 17. Who is older?" At lunch, line up your crackers beside your child's to see who has more. On the bus or in the car, compare two house numbers or bus numbers in the teens and ask which is greater.
