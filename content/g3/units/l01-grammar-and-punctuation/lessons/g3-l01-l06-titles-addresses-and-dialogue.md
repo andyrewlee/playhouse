@@ -144,7 +144,7 @@ On your turn, secretly pick a book from the shelf and write its title in all low
 
 ### Comic strip to dialogue (8 min)
 
-**You need:** a comic strip with several speech bubbles, scissors, paper and a pencil
+**You need:** a comic strip with several speech bubbles (or one your child draws), scissors, paper and a pencil
 
 Cut the strip into panels and stack them face down. On your turn, flip a panel and write its bubble as dialogue with quotation marks and a speaker tag, putting the tag wherever you choose. Your partner checks every mark: a line with every mark right scores 1 point, and you score a bonus point the first time you use each pattern (tag first, tag last, a question or an exclamation). When the panels run out, read the whole conversation aloud in different voices. Most points wins.
 

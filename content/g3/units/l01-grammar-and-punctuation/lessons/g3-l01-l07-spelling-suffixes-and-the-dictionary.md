@@ -33,7 +33,7 @@ About 8 minutes.
 
 **Say:** "I wrote this note for you. I think it's my best spelling ever. Is it?"
 
-**Your child:** They usually find freind and sayed fast. Most miss hopeing and bigest. Say, "There are five. Keep hunting." Circle each one they find, but don't fix any yet.
+**Your child:** They usually find freind and sayed fast. Most miss hopeing and bigest. Say, "There are five. Keep hunting." Circle each one they find, but don't fix any yet. If the whole note looks fine to them, don't let them hunt alone: point to a line and say, "One word here is wrong. I'll read it just as I wrote it." Then read it that way: "hope-ing."
 
 ### Step 2. Build: drop, double or swap with letter tiles (9 min)
 
@@ -148,7 +148,7 @@ Deal three base word cards to each player and put the suffixes face down. On you
 
 **You need:** the dictionary, a timer, paper and a pencil
 
-Each player writes three words for the other to find, chosen from words someone in the family has really misspelled (tricky starts like knee, phone or circle are allowed). On your turn, your partner says one of your words and starts the timer. Find it using the guide words, write it correctly and say the two guide words on its page. Write down your time. After three words each, the lowest total time wins.
+Each player writes three words for the other to find, chosen from words someone in the family has really misspelled (tricky starts like knee, phone or circle are allowed). On your turn, your partner says one of your words and starts the timer. Find it using the guide words, write it correctly and say the two guide words on its page. Write down your time. After three words each, the lowest total time wins. If one of you is much faster, play for your own best time instead: three words today, three tomorrow, and beat your own total.
 
 ## Connect to life
 

@@ -62,7 +62,7 @@ So the next time it rains, think about the long trip each drop has taken, up int
 
 ### Step 2. Read: the rain passage and the sweating glass (8 min)
 
-**Do:** Read Where Does Rain Come From? together, taking turns by paragraph, with a sticky note by each word in dark print. Then look at the glass.
+**Do:** Read Where Does Rain Come From? aloud, or take turns by paragraph if your child likes to, with a sticky note by each word in dark print. Then look at the glass.
 
 **Say:** "Where did those drops on the outside come from? Find the exact word in the glossary."
 

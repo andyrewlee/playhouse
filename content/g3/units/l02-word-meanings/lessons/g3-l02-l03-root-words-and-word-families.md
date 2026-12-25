@@ -66,7 +66,7 @@ About 10 minutes.
 
 **Do:** Say, "We had company for dinner: our friends came over. On the long hike, the dog was my only companion." Lay the company and companion cards side by side.
 
-**Say:** "You've never heard companion. But you know company. Who is with you when you have company? So what's a companion?"
+**Say:** "Companion may be new to you, but you know company. Who is with you when you have company? So what's a companion?"
 
 **Your child:** "Someone who's with you. The dog kept me company." If they say "a friend", ask, "Could a dog or a little brother be a companion? Do they have to be friends?" Then have your child sign the card: "When you sign it, what do you write? So your signature is...?" ("My name, the way I sign it.")
 

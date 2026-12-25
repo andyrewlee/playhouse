@@ -117,7 +117,7 @@ Write two program lines: "WHEN the doorbell rings: say Who is it?" and "IF it is
 
 ## Common mistakes and fixes
 
-- **Writing a leaning part as a whole sentence (Because I was hungry.).** Read it aloud with a hanging voice: "Because you were hungry... what?" Clip it onto a complete sentence.
+- **Writing a leaning part as a whole sentence (Because I was hungry.).** Read it aloud with a hanging voice: "Because you were hungry... what?" Clip it onto a complete sentence. If your child finds one in a real book, they're right: authors sometimes do it on purpose. Ask them to show you they can finish it, then choose.
 - **Putting the comma after the joining word (I like apples but, she likes pears).** Clip the strips again: the comma goes on the first strip, before the clothespin.
 - **Forgetting the comma when the because or when part comes first.** Cut and swap the strip, and listen for the pause where the pieces meet.
 - **Calling every sentence with and compound.** "Teddy and I ran" has one thing happening. Cover and: is "Teddy" a sentence? No, so it's simple.

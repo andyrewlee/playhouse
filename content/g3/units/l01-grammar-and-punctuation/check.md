@@ -6,6 +6,7 @@
 - Call it a game, not a test: "Let's play with all the word and sentence tools we learned." Sit side by side.
 - You need: lined paper and a pencil, and a beginning dictionary.
 - Read each item in your normal voice. You can repeat a prompt once. When your child writes a sentence you say, say it twice, slowly, in a natural voice.
+- Spelling counts only in items 3, 5, 11, 16, 17, 19, 26, 27 and 30. In the others, score the idea or the marks. Items that don't test spelling or marks can be answered aloud.
 - Wait about five seconds before helping. If your child is stuck, give one light hint, note it, and move on cheerfully.
 - Don't say "wrong". After each answer, say "Thank you" or "Nice thinking" and go on.
 - Play the items in the order below, which mixes the skills. If your child gets tired, stop and finish another day; the results still count.

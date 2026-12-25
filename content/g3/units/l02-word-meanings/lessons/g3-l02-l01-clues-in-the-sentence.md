@@ -50,7 +50,7 @@ Third grade books are full of new words, and usually no one is nearby to explain
 
 **Your child:** For vacant, highlights "not a single car": "empty". For timid, many say "friendly", because Marco is. Point to unlike: "Is the brother the same as Marco, or different? So what is he like?" They usually land on "shy".
 
-**Tip:** Unlike, but and instead of signal an opposite. Circle them in a second color.
+**Tip:** If your child already knows the word, ask, "Which words would tell it to someone who doesn't?" Unlike, but and instead of signal an opposite. Circle them in a second color.
 
 ### Step 3. Sort: drop each card in a clue cup (7 min)
 

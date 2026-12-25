@@ -98,6 +98,7 @@
       {
         "type": "choose",
         "say": "Look at Nia's chart. How many carrots did the family pick?",
+        "look": {"model": {"kind": "table", "head": ["Plant", "What we picked"], "rows": [["Tomatoes", "46"], ["Beans", "9 bowls"], ["Carrots", "30"]]}},
         "options": [{"text": "46 carrots"}, {"text": "30 carrots"}, {"text": "9 carrots"}],
         "answer": 1,
         "hints": [
