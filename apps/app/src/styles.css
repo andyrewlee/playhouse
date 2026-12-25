@@ -2145,6 +2145,112 @@
 	}
 }
 
+/*
+ * A phone held sideways has width to spare and no height. The speaker and Help or Next go beside the screen at their
+ * full size (--tap, @playhouse/ui/sizes), the grown-up's Got it / Not yet and "I'm done" stay in sight, and what is
+ * looked at gets smaller, never what is tapped. Outside the layers and last, so it
+ * wins over the sizes it changes.
+ */
+@media (max-height: 500px) and (min-width: 600px) {
+	.sp {
+		--side: max(calc(var(--tap) * 1.6), 124px);
+		padding-bottom: 8px;
+		padding-right: calc(var(--side) + 32px);
+	}
+	.sp-top {
+		margin-right: calc(-1 * (var(--side) + 16px));
+	}
+	.sp-replay {
+		position: fixed;
+		z-index: 3;
+		top: 64px;
+		right: calc(16px + (var(--side) - var(--tap)) / 2);
+	}
+	.sp-actions,
+	.sp-actions:has(.sp-next) {
+		position: fixed;
+		z-index: 3;
+		right: 16px;
+		bottom: 12px;
+		width: var(--side);
+		gap: 8px;
+		padding: 0;
+		background: none;
+	}
+	.sp-body,
+	.sp-body > div {
+		flex-flow: row wrap;
+		align-content: center;
+		gap: 10px var(--child-gap);
+	}
+	.sp-body > div {
+		justify-content: center;
+		width: auto;
+		max-width: 100%;
+	}
+	.sp-show .pic {
+		width: clamp(100px, 26vh, 200px);
+	}
+	.sp-bins {
+		width: auto;
+		flex: 1 1 0;
+		flex-wrap: nowrap;
+	}
+	.sp-bin {
+		flex-basis: 0;
+		min-width: calc(var(--tap) * 1.5);
+		min-height: calc(var(--tap) * 1.5);
+	}
+	.sp-spot {
+		min-height: var(--tap);
+	}
+	.sp-spot > .pic:not(:has(> .pic-model)),
+	.sp-spot-group,
+	.sp-spot-guide {
+		width: calc(var(--tap) * 0.8);
+	}
+	.sp-place:has(> .sp-spots-column) {
+		flex-flow: row nowrap;
+		.sp-spots-column {
+			width: auto;
+			gap: 10px;
+		}
+	}
+	.sp-flash .pic-svg,
+	.sp-hidden-card {
+		width: clamp(110px, 34vh, 200px);
+	}
+	.sp-choices .sp-choice:has(> .pic-glyph) {
+		width: calc(var(--tap) * 1.1);
+		height: var(--tap);
+	}
+	.sp-feedback {
+		min-height: 0;
+		margin-top: 0;
+	}
+	.sp-build-plate {
+		padding: 8px 16px;
+		border-radius: 40px;
+	}
+	.sp-check {
+		position: sticky;
+		bottom: 0;
+		z-index: 2;
+	}
+	/* one line of words and two buttons, so the picture shows above it */
+	.sp-mark-say {
+		position: sticky;
+		bottom: 0;
+		z-index: 2;
+		flex-wrap: nowrap;
+		font-size: 0.875rem;
+		text-align: left;
+		.btn {
+			flex: none;
+		}
+	}
+}
+
 /* On paper a page is only its own words: no gray, card or edge from the app around it. */
 @media print {
 	/* dark pages would print as pale gray words on white */

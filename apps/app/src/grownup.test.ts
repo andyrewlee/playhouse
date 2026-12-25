@@ -245,6 +245,25 @@ describe("Next after an answer", () => {
 	})
 })
 
+describe("a phone held sideways", () => {
+	test("keeps Help, Next, I'm done and the grown-up's marks in sight, and no target gets smaller", async () => {
+		const css = await Bun.file(new URL("./styles.css", import.meta.url)).text()
+		const from = css.indexOf("@media (max-height: 500px) and (min-width: 600px)")
+		expect(from).toBeGreaterThan(0)
+		const rules = css.slice(from, css.indexOf("/* On paper", from))
+		expect(rules).toMatch(/\.sp-actions:has\(\.sp-next\) \{[^}]*position: fixed;/)
+		for (const kept of ["mark-say", "check"])
+			expect(rules).toMatch(new RegExp(`\\.sp-${kept} \\{[^}]*position: sticky;`))
+		expect(rules).not.toContain("--tap:")
+		// what is tapped is a whole --tap or more; only pictures are less
+		for (const [, name, body] of rules.matchAll(
+			/\.(sp-(?:spot|bin|choice|replay|check)[^{]*)\{([^}]*)\}/g,
+		))
+			if (!name!.includes(".pic:") && !name!.includes("-group"))
+				expect({ name, small: /var\(--tap\) \* 0/.test(body!) }).toEqual({ name, small: false })
+	})
+})
+
 describe("choices taken away after a second miss", () => {
 	test("pause as they move, so a second quick tap on a wrong one doesn't land on the right one", async () => {
 		await mount("lesson/g3-m01-l01/play")
