@@ -137,7 +137,7 @@ Ask your child to take someone on a tour of the timeline. Then turn away from it
 
 **You need:** 16 small cards, crayons, a string or a line of tape
 
-Together, draw 16 things from an ordinary day, from "wake up" to "fast asleep", with plenty in between, such as "brush teeth" and "eat a snack". Shuffle, and deal 4 cards each. Turn one over to begin the line. On your turn, put one of your cards on the line in the right place. If it goes at either end, score 1 point. If you squeeze it in *between* two cards, score 2. Then take a new card. If the other player thinks that it's in the wrong place, talk it over. In your family, do you brush before breakfast or after? When all the cards are down, the higher score wins. Look ahead: is it better to use a card now, or wait until there's a gap for it?
+Your child names 16 things from an ordinary day and you sketch each one on a card, from "wake up" to "fast asleep", with plenty in between, such as "brush teeth" and "eat a snack". Shuffle, and deal 4 cards each. Turn one over to begin the line. On your turn, put one of your cards on the line in the right place. If it goes at either end, score 1 point. If you squeeze it in *between* two cards, score 2. Then take a new card. If the other player thinks that it's in the wrong place, talk it over. In your family, do you brush before breakfast or after? When all the cards are down, the higher score wins. Look ahead: is it better to use a card now, or wait until there's a gap for it?
 
 ## Connect to life
 
