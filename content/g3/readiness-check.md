@@ -8,7 +8,7 @@ At the end of Grade 3, this check answers one question: is your child ready for 
 
 ## How to split it
 
-Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Math days 1 and 2 take about 30 minutes each, English day 2 about 50, and most other days about 40. Two sittings of 20 minutes, one in the morning and one after lunch or the next day, are as good as one. English day 3 takes about an hour, so do items 84 to 98 in one sitting and the rest in another, later that day or the next day.
+Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Math days 1 and 2 take about 30 minutes each, English day 2 about 50, and most other days about 40. Two sittings of 20 minutes, one in the morning and one after lunch or the next day, are as good as one, and so are three of 15 minutes if your child tires sooner. English day 3 takes about an hour, so do items 84 to 98 in one sitting and the rest in another, later that day or the next day.
 
 - **Math day 1:** items 1 to 20 (multiplying and dividing, two-step problems, subtracting within 1,000, and fractions on a number line).
 - **Math day 2:** items 22 to 45 (fractions, time, mass and liquid volume, graphs, area and shapes).
@@ -43,7 +43,7 @@ Some items are mixed (41 to 45, 145, 146, 155 and 156). They put skills from dif
 
 ## How to run it
 
-- Call each day a game day, never a test. Sit side by side, with a snack and water nearby.
+- Say what it is: "This shows us what stuck and what to do next. Nobody passes or fails." Sit side by side, with a snack and water nearby.
 - Read each prompt in your own warm voice. You can repeat it once. Wait about 5 seconds before helping.
 - Give at most one small hint, then mark the item and move on with a smile. Never say "wrong"; say "Thanks! Let's try another."
 - Praise what your child did ("You broke the 7 into 5 and 2!"), not "smart".
@@ -69,7 +69,7 @@ On the other math days you sit side by side, most questions are about one skill,
 ### Running the day
 
 - **Before you start.** [Print Problems to Work Alone](/printables/g3/printables/checks/g3-year-end-math-alone.pdf). The same problems are at the end of this page. Don't talk about them first. Say: "Today you're the only one working. Some of these are hard, and I can't help. Show me how you think on the paper."
-- **Two sittings, about 30 minutes each.** Problems 157 to 161 in the first, and 162 to 166 after a long break or the next morning. The last problem is the longest.
+- **Two sittings, about 30 minutes each.** Problems 157 to 161 in the first, and 162 to 166 after a long break or the next morning. The last problem is the longest. If your child tires sooner, make it four sittings: 157 to 159, 160 and 161, 162 to 164, 165 and 166.
 - **What your child does.** They write the steps, the answer with its unit, and a sentence or a drawing wherever a problem asks why. If one is too hard, they circle it, go on and come back at the end.
 - **What you may do.** Read a problem aloud, as often as they ask, and say "Keep going" or "Take a break." If writing is what stops them, write down their exact words for them. This day is about math.
 - **What you may not do.** Explain a problem, say what to do first, or show by your face that an answer is wrong.
