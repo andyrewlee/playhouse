@@ -151,7 +151,7 @@ Explain that in binary, 0.1 means 1/2, 0.01 means 1/4 and 0.001 means 1/8, so 0.
 4. "Explain why the decimal for 5/11 can't go on forever without repeating." **Answer:** The remainders when dividing by 11 can only be 0 to 10, so either a 0 ends it or a remainder comes back and the digits repeat (here 0.4545...)
 5. Bonus: "Write 1/37 as a decimal." **Answer:** 0.027027..., with a bar over 027
 
-**Mastery:** 3 of 4 correct, with the remainders shown for at least one.
+**Mastery:** 3 of 4 correct, with the remainders shown for at least one. If not yet, ask, "5 dollars on 8 plates: more or less than a dollar each?" Then divide on grid paper and circle every remainder. Play Longest Loop and try again in two days.
 
 ## Hands-on activities
 

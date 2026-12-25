@@ -153,7 +153,7 @@ Write a long product on a card, such as (−2.5)(−3)(−4)(1/3)(−10)(−2). 
 4. "What is (−8)(7.5) + (−8)(2.5)?" **Answer:** (−8)(10) = −80
 5. Bonus: "What is (−1/2)(−2/3)(−3/4)(−4/5)?" **Answer:** 1/5
 
-**Mastery:** 3 of 4 correct, with the strategy named for at least two.
+**Mastery:** 3 of 4 correct, with the strategy named for at least two. If not yet, write each factor with its sign on a card and look for two that make 10 or 100. For item 2, draw a rectangle split into 100 and −2. Play Round Number Rummy.
 
 ## Hands-on activities
 

@@ -157,7 +157,7 @@ On a card, your child writes: "finalAmount(start, change, times): give back star
 4. "Carmen owes 63.75 dollars and pays 4.25 dollars a week. How many weeks until the debt is paid?" **Answer:** −63.75 ÷ (−4.25) = 15 weeks
 5. Bonus: "Estimate (−49.8)(0.26), then find it exactly." **Answer:** About −12.5, since (−50)(1/4) = −12.5; exactly −12.948
 
-**Mastery:** 3 of 4 correct, with an estimate or a check given for at least two.
+**Mastery:** 3 of 4 correct, with an estimate or a check given for at least two. If not yet, have your child say two things before starting: "about how much" and "above or below zero". Find the repeated change first, then add it to the start. Play Estimate Showdown and check again.
 
 ## Hands-on activities
 

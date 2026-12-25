@@ -161,7 +161,7 @@ Your child writes a rule for a machine that gets two numbers, a and b, and says 
 4. "Explain why (−1)(−1) = 1, using a pattern or the distributive property." **Answer:** For example: (−1)(1) = −1 and (−1)(0) = 0, and the products go up by 1, so (−1)(−1) = 1; or 0 = (−1)(1 + (−1)) = −1 + (−1)(−1), so (−1)(−1) = 1
 5. Bonus: "What is (−2/3)(−3/4)(−6)?" **Answer:** −3
 
-**Mastery:** 3 of 4 correct, with item 4 explained in your child's own words.
+**Mastery:** 3 of 4 correct, with item 4 explained in your child's own words. If not yet, circle the negative factors and count them, then say the sign, then the size. For item 4, write (−1)(2), (−1)(1), (−1)(0) in a column and go on. Play Pick Three Product.
 
 ## Hands-on activities
 

@@ -159,7 +159,7 @@ On three cards your child writes three variable names: dailyChange, days and tot
 4. "A machine costs a store 15 dollars a day for 6 days. Write a multiplication for the change in the store's money and find it." **Answer:** 6 × (−15) = −90 dollars
 5. Bonus: "Find the missing factor: ___ × (−0.2) = −3." **Answer:** 15
 
-**Mastery:** 3 of 4 correct, with at least one answer explained with piles, jumps or the ladder.
+**Mastery:** 3 of 4 correct, with at least one answer explained with piles, jumps or the ladder. If not yet, build it with IOUs: 9 piles of 4 owed. "Do you have 36 or owe 36?" If the negative is first, switch the order. Play Dive to Minus Fifty and ask again.
 
 ## Hands-on activities
 

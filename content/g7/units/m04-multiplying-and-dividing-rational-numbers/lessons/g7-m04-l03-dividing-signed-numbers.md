@@ -152,7 +152,7 @@ Write this rule on a card, made by a pretend friend: "To divide a by b: divide t
 4. "The temperature changed by −22.5 °C over 9 hours at a steady rate. What was the change each hour?" **Answer:** −22.5 ÷ 9 = −2.5 °C per hour
 5. Bonus: "Why is 4 ÷ 0 undefined, but 0 ÷ 4 = 0?" **Answer:** 4 × 0 = 0, so 0 ÷ 4 = 0; but no number times 0 makes 4
 
-**Mastery:** 3 of 4 correct, with at least one quotient checked by multiplying.
+**Mastery:** 3 of 4 correct, with at least one quotient checked by multiplying. If not yet, turn the division into a question: "What times −9 is −81?" Then multiply back to check the sign. Play Closest to Minus Five this week and ask again.
 
 ## Hands-on activities
 
