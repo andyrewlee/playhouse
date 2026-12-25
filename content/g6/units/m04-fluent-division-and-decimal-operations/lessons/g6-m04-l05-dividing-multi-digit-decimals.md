@@ -128,7 +128,7 @@ Your child writes each subproblem on its own card: "1. Make the divisor whole: m
 3. "Pencils cost $0.12 each. How many can you buy with $2.88?" **Answer:** 24
 4. "What is 0.63 ÷ 0.009?" **Answer:** 70
 
-**Mastery:** 3 of 4 correct, including item 3 or item 4, each checked by multiplying.
+**Mastery:** 3 of 4 correct, including item 3 or item 4, each checked by multiplying. If not yet, say prices in cents: $2.88 ÷ $0.12 is 288 ÷ 12. Both numbers are multiplied by the same amount, never just one. Then play Scoop and Divide and check again.
 
 ## Hands-on activities
 

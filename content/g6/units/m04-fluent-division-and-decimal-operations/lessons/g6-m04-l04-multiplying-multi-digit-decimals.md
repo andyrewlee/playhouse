@@ -134,7 +134,7 @@ Your child writes the procedure on the card with two parameters, a and b: "multi
 3. "What is 0.08 × 0.05?" **Answer:** 0.004
 4. "A bag of rice weighs 1.36 kg. What do 2.5 bags weigh?" **Answer:** 3.4 kg
 
-**Mastery:** 3 of 4 correct, including item 3, with an estimate for each.
+**Mastery:** 3 of 4 correct, including item 3, with an estimate for each. If not yet, box an estimate before multiplying, then count the decimal places in both factors aloud. For 0.08 × 0.05 that is four places: 0.0040. Play Product Bullseye this week and ask again.
 
 ## Hands-on activities
 

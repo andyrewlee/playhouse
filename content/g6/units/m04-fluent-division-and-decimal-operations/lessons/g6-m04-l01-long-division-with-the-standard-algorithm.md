@@ -128,7 +128,7 @@ Your child draws a start oval, then boxes for "Divide", "Multiply" and "Subtract
 3. "A library shelves 4,218 books, the same number on each of 7 carts. How many books go on each cart, and how many are left?" **Answer:** 602 books each, 4 left over
 4. "Tariq says 1,206 ÷ 3 = 42. Is Tariq right?" **Answer:** No, it is 402 (Tariq skipped the 0 in the tens place)
 
-**Mastery:** 3 of 4 correct, including item 3, with a multiplication check for each.
+**Mastery:** 3 of 4 correct, including item 3, with a multiplication check for each. If not yet, put play bills on plates for the missed problem: when no plate gets a ten, write a 0 there and go on. Estimate first, so 42 looks too small. Play Keep the Crumbs this week, then ask again.
 
 ## Hands-on activities
 

@@ -131,7 +131,7 @@ Your child already did this once: adding 352 millimeters and 235 millimeters is 
 3. "A 62-liter fish tank is full. You scoop out 9.405 liters to clean it. How much water is left?" **Answer:** 52.595 liters
 4. "What is 3.09 + 0.6 + 11.875?" **Answer:** 15.565
 
-**Mastery:** 3 of 4 correct, including item 3, with an estimate for each.
+**Mastery:** 3 of 4 correct, including item 3, with an estimate for each. If not yet, write the numbers on grid paper with the points in one column and fill in the zeros: 62.000 − 9.405. "Is what's left less than what we started with?" Play Target 10 and try again in two days.
 
 ## Hands-on activities
 

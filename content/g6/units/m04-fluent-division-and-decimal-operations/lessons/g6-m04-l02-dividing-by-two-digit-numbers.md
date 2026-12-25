@@ -126,7 +126,7 @@ You play a program with one rule: "Round the divisor to the nearest ten and divi
 3. "What is 4,000 ÷ 35? Give the remainder too." **Answer:** 114 remainder 10
 4. "250 people come to a dinner. Each table seats 12. How many tables are needed so everyone sits down?" **Answer:** 21 tables (250 ÷ 12 = 20 remainder 10)
 
-**Mastery:** 3 of 4 correct, including item 4, with a multiplication check for items 1 to 3.
+**Mastery:** 3 of 4 correct, including item 4, with a multiplication check for items 1 to 3. If not yet, write the multiples of the divisor down the side (71, 142, 213 and so on) and read each digit from that list. If item 4 was missed, act it out with beans. Then play Ten-Second Quotient.
 
 ## Hands-on activities
 
