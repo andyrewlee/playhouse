@@ -133,21 +133,21 @@
         "say": "Which one tells a whole idea? Listen and tap. Which one is a whole sentence? The big dog. Or: The big dog ran fast.",
         "options": [{"text": "The big dog."}, {"text": "The big dog ran fast."}],
         "answer": 1,
-        "hints": ["Does it tell who and what they did?", "Say both. Which one tells a whole idea?"]
+        "hints": ["Does it tell who and what they did?", "When you say both, which one tells a whole idea?"]
       },
       {
         "type": "choose",
         "say": "Which one is a whole sentence? I can hop. Or: Hop on the.",
         "options": [{"text": "I can hop."}, {"text": "Hop on the."}],
         "answer": 0,
-        "hints": ["Does it tell who and what they did?", "Say both. Which one tells a whole idea?"]
+        "hints": ["Does it tell who and what they did?", "When you say both, which one tells a whole idea?"]
       },
       {
         "type": "choose",
         "say": "Which one is a whole sentence? We go to the park. Or: At the park.",
         "options": [{"text": "We go to the park."}, {"text": "At the park."}],
         "answer": 0,
-        "hints": ["Does it tell who and what they did?", "Say both. Which one tells a whole idea?"]
+        "hints": ["Does it tell who and what they did?", "When you say both, which one tells a whole idea?"]
       },
       {
         "type": "choose",
