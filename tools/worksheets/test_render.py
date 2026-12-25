@@ -71,6 +71,9 @@ def label_pdfs(lid, L):
     return [p for p in L["pdfs"] if TO_LABEL.sub("", p[:-4]) + ".pdf" == render.pdf_rel(lid) != p][:1]
 
 
+CARDS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "cards")
+
+
 class Specs(unittest.TestCase):
     def test_every_lesson_has_a_worksheet_and_lists_its_pdf(self):
         self.assertGreater(len(LESSONS), 500)
@@ -182,6 +185,9 @@ class Pages(unittest.TestCase):
             for p in glob.glob(os.path.join(render.CONTENT, lv, "printables", "lessons", "*.pdf")):
                 lid = os.path.basename(p)[:-4]
                 if lv == "k3" and lid[3] not in "sh":   # content/k3/tools draws Kindergarten's other pages
+                    continue
+                card = lid.removesuffix("-cards-to-cut")   # drawn by cards.py from cards/<lesson>.txt, see test_cards.py
+                if card != lid and card in LESSONS and os.path.exists(os.path.join(CARDS, card + ".txt")):
                     continue
                 own = TO_LABEL.sub("", lid)
                 if own not in LESSONS or (own != lid and not label_pdfs(own, LESSONS[own])):
