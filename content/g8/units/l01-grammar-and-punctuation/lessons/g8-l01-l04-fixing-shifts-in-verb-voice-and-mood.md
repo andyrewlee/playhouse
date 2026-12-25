@@ -139,7 +139,7 @@ Your child is the "checker." Show four labeled training examples: the Dad card a
 4. "Is this a problem shift? Sit down. The show is starting." **Answer:** No. It is a command and then a fact that explains it.
 5. "Name the shift: The crew painted the walls, and the floors were sanded." **Answer:** A shift in voice, from active (painted) to passive (were sanded). Fix: The crew painted the walls and sanded the floors.
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, draw an arrow from the doer to each verb. If one has no arrow, give the doer back its job. Play Recipe repair this week and ask items 1 and 3 again.
 
 ## Hands-on activities
 

@@ -142,7 +142,7 @@ Your child writes the three checks from Step 3 as a procedure: "PROCEDURE ADD_EN
 4. "Fix: We should of left earlier." **Answer:** We should have left earlier.
 5. "Spell necessary and give a trick." **Answer:** necessary; one collar (c) and two sleeves (s).
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, walk the word and stomp on the loud part. Double the last letter only when the stomp comes at the end: preFER, but VISit. Play Stress test and ask items 1 to 3 again.
 
 ## Hands-on activities
 

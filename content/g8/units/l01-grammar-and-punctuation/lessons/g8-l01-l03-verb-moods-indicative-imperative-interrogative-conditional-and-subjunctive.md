@@ -132,7 +132,7 @@ Your child turns the cup sort into plain-English code: "IF it ends with a questi
 4. "Fix: The rules demand that each player wears a helmet." **Answer:** The rules demand that each player wear a helmet.
 5. "Write a question about tomorrow's weather." **Answer:** Answers vary, such as "Will it snow tomorrow?" (interrogative).
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, ask of each "if" or wish, "Is it true right now?" If it isn't, the word is "were". After a demand, the verb stays plain. Play Mood roll and ask items 3 and 4 again.
 
 ## Hands-on activities
 

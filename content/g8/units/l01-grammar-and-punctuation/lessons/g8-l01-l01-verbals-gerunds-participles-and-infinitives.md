@@ -138,7 +138,7 @@ The three bowls were really three types. On each card, your child stores the ver
 4. "Is there a verbal in 'The baby was crying'?" **Answer:** No. Was crying is the real verb.
 5. "Write a sentence that starts with an infinitive as the subject." **Answer:** Answers vary, such as "To win the science fair is my goal."
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, box the real verb first. Then ask of any -ing word outside the box, "Is it naming something or describing something?" Play Verbal detective this week and ask items 1, 2 and 4 again.
 
 ## Hands-on activities
 

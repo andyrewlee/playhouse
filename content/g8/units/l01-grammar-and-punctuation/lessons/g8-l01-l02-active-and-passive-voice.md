@@ -136,7 +136,7 @@ Your child draws what their hands did with the cards as a flowchart: Start, "Fin
 4. "Is 'The singer was nervous' passive? Why or why not?" **Answer:** No. Nervous is an adjective describing the singer, and by someone doesn't fit.
 5. "Make it passive, keeping the tense: The team has chosen a captain." **Answer:** A captain has been chosen by the team.
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, circle the doer and the one it is done to, swap them, and change only the "be" word, so the time stays the same. Play Voice flip and ask items 3 and 5 again.
 
 ## Hands-on activities
 

@@ -150,7 +150,7 @@ Write these on cards: "An error has been encountered." "Your request could not b
 4. "Write a contrary-to-fact sentence about something that happened today." **Answer:** Answers vary, such as "If I had left earlier, I would have caught the bus."
 5. "In the article, why does the writer say The designers chose this thin, graceful shape in the active voice?" **Answer:** To show that real people made the decision that led to the collapse, putting the focus on who was responsible.
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, say the sentence with the doer and without, and ask, "Who is this sentence about? What does leaving them out do?" Play Spin doctor this week and ask items 1 and 2 again.
 
 ## Hands-on activities
 

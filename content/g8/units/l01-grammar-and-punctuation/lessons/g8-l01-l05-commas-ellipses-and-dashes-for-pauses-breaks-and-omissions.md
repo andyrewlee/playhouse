@@ -134,7 +134,7 @@ Your child decodes "87 97 105 116 45 45 110 111 46" ("Wait--no."), then encodes 
 4. "Shorten with an ellipsis, cutting which is the tallest in the state: The tower, which is the tallest in the state, opened in 1931." **Answer:** The tower ... opened in 1931.
 5. "A review says: The hotel is not clean, though the pool is lovely. An ad says: The hotel is ... lovely. Honest?" **Answer:** No. The cut changes the meaning; the reviewer said the hotel is not clean.
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, read each line aloud: a sudden stop is a dash, a slow fade is an ellipsis. Put every trimmed quote beside the full one. Play Quote doctor and ask items 1, 2 and 5 again.
 
 ## Hands-on activities
 
