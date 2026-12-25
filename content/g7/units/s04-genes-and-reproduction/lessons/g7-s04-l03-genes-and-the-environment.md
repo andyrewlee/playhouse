@@ -24,7 +24,7 @@ Most traits that matter to us, such as height, have hundreds of genes behind the
 
 - Four clear cups with damp cotton or paper towel. Put 12 radish seeds in two of them and 12 lentils in the other two. (Any two kinds of quick seed will do.)
 - Put one cup of each kind on a bright windowsill. Put one of each in a dark closet in the same room, with a box over them, so that the warmth is about the same.
-- Add the same amount of water to every cup each day. Look at the dark ones quickly, in dim light.
+- Add the same amount of water to every cup each day, just enough to keep the cotton damp. If fewer than five seeds have come up in any cup after a week, wait two or three more days. Look at the dark ones quickly, in dim light.
 - Have a ruler and graph paper ready.
 
 ## Questions to ask
@@ -81,25 +81,27 @@ Most traits that matter to us, such as height, have hundreds of genes behind the
 
 ### The Cat That Wears a Thermometer
 
-A Siamese cat has a cream-colored body and a dark brown face, as if it had pushed its nose into cocoa. Its ears are dark, too, and its paws, and its tail. It looks like something a painter did on purpose. But the pattern isn't painted by the genes alone. It's painted by the cold.
+*Words to know: a pigment is a substance that gives color; delicate means easily damaged or stopped; genetic means passed on through genes; the environment is everything around a living thing; an identical copy is exactly the same; a version is one form of something that has several forms.*
 
-Here's how it works. Dark fur gets its color from a pigment, and to make that pigment, a cat's cells need a certain protein. In most cats it works all over the body. In a Siamese cat, the gene for it has a small change. The protein is still made, but it's a delicate thing. Where the skin is warm, it doesn't work. Where the skin is a little cooler, it does.
+A Siamese cat has a cream-colored body and a dark brown face, as if it had pushed its nose into cocoa. Its ears, paws and tail are dark, too. It looks like something a painter did on purpose. But the pattern isn't painted by the genes alone. It's painted by the cold.
 
-Now think about a cat. Its middle is warm. The parts that stick out, the ears, the paws, the tail and the end of the face, lose heat to the air, so they're cooler. And those are exactly the parts that turn dark. If you had a camera that could see heat, you could guess the pattern on a Siamese cat before you turned on the lights.
+Dark fur gets its color from a pigment, and to make that pigment, a cat's cells need a certain protein. In most cats the protein works all over the body. In a Siamese cat, the gene for it has a small change, so that the protein is still made, but it is delicate. Where the skin is warm, the protein doesn't function. Where the skin is a little cooler, it does.
 
-This explains some odd things that cat owners notice. Siamese kittens are born almost white all over. Before birth they were in one of the warmest places there is, and every bit of their skin was warm. In the days and weeks after they're born, the tips begin to darken.
+A cat's middle is warm. The parts that stick out, which are the ears, the paws, the tail and the end of the face, lose heat to the air, so they are cooler. Those are exactly the parts that turn dark. If you had a camera that could see heat, you could guess the pattern on a Siamese cat before you turned on the lights.
 
-It explains an odder story, too. A cat with this pattern had a patch of fur shaved off its shoulder and wore a warm little jacket while the fur grew back. When it did, it was not the color that it had been. It was white, like the cat's belly. Had something gone wrong with its genes? No. The jacket had kept the skin warm, and the protein had stopped working there. Later, when new hair grew without the jacket, the old color came back.
+A good explanation should account for more than the fact it was invented to explain, and this one does. Siamese kittens are born almost white all over. Before birth they were in one of the warmest places there is, and every bit of their skin was warm. In the days and weeks after they're born, as the ears, paws and tail are exposed to cooler air, the tips begin to darken.
 
-So ask the question that everyone asks: is the color of a Siamese cat genetic? Of course it is. It has a version of a gene that most other cats don't have, and it passes that version on to its kittens. An ordinary black cat can sit in a hot room all its life and stay black.
+It accounts for an odder story, too. A cat with this pattern had a patch of fur shaved off its shoulder and wore a warm little jacket while the fur grew back. The new fur was not the color that it had been. It was white, like the cat's belly. The cat's genes had not changed. The jacket had kept the skin warm, and the protein had stopped functioning there. Later, when new hair grew without the jacket, the original color returned. The genes were identical before, during and after the experiment, so a difference in temperature is the reasonable explanation.
 
-Is it the environment? Of course it is. The very same cat, with the very same genes in every cell, has white fur on its side and dark fur on its ears, and the only difference between those two places is a few degrees.
+Is the color of a Siamese cat genetic, then? Of course it is. The cat has a version of a gene that most other cats don't have, and it passes that version on to its kittens. An ordinary black cat can sit in a hot room all its life and stay black.
 
-The two answers don't fight. The genes say, "Make dark fur, if it's cool enough." The skin says how cool it is. You need both halves of that sentence to get a cat.
+Is it the environment? Of course it is. The very same cat, with the very same genes in every cell, has pale fur on its side and dark fur on its ears, and the important difference between those two places is a few degrees.
 
-There are other living things that carry an *if* in their genes. Hydrangea bushes of one kind may have blue flowers in one garden and pink in another, depending on what the roots find in the soil. A water flea may grow a pointed helmet when there's the smell of a hunter in the water, though its sister, a perfect copy, has none. And a seed in a dark place grows long and pale, and stops the moment it finds the sun.
+These answers seem to compete, but they don't, because the question "Which one is it?" contains a mistake. It assumes that a trait must have a single cause. The genes say, "Make dark fur, if it's cool enough." The skin says how cool it is. Without that version of the gene, a difference in temperature would produce no pattern, and without a difference in temperature, the gene would have no pattern to produce. You need both halves of that sentence to get a cat.
 
-You carry a great many of these as well. How tall you'll be, how strong your bones are, how dark your skin turns in summer: none of these is a fixed number, waiting inside you like a date on a calendar. It's more like a long list of ifs, and part of the answer depends on what you eat, how you sleep, and what you do all day.
+Many other living things carry an *if* in their genes. Hydrangea bushes of one kind may have blue flowers in one garden and pink in another, depending on what the roots find in the soil. A water flea may grow a pointed helmet when there's the smell of a hunter in the water, though its sister, an identical copy, has none.
+
+You carry a great many of these as well. How tall you'll be, how strong your bones are, how dark your skin turns in summer: none of these is a fixed number, waiting inside you like a date on a calendar. Your genes influence what is possible, but part of the result depends on what you eat, how you sleep, and what you do all day. When someone tells you that a trait is "in your genes", they may be right, but they have told you only half of the sentence.
 
 ## Day 2: Read and explain
 
@@ -113,11 +115,11 @@ You carry a great many of these as well. How tall you'll be, how strong your bon
 
 ### Step 2. Read: The Cat That Wears a Thermometer (15 min)
 
-**Do:** Read and stop after "It was white, like the cat's belly."
+**Do:** This text has a story and an argument in it, so read it twice. Read and stop after "It was white, like the cat's belly." Then your child rereads the paragraph that begins "These answers seem to compete" alone and says what is wrong with the question "Which one is it?"
 
-**Say:** "Why white? Its genes hadn't changed."
+**Say:** "Why white? Its genes hadn't changed." Later: "Which fact did the explanation cover that nobody had asked it to?"
 
-**Your child:** Has all they need: warm skin, no pigment. Let them get there with "What does a jacket do?"
+**Your child:** Has all they need: warm skin, no pigment. Let them get there with "What does a jacket do?" It assumes one cause, and there are two. It also explains why kittens are born white and why the fur under the jacket grew back white.
 
 ### Step 3. Connect: read the farm data (12 min)
 

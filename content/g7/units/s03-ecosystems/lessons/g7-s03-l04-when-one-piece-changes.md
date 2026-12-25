@@ -20,7 +20,8 @@ So when an ecosystem is damaged, there is a design problem to solve, much like f
 
 About 15 minutes. It's a messy lesson, so go outside or use a bathtub.
 
-- Three trays or cut-open milk cartons, a book to tilt them on, and about 6 cups of garden soil.
+- Three empty 2-liter bottles or tall milk cartons, laid on their sides. **Adult only:** cut a long window out of the top side of each, and take off the caps. These are the "trays". The water will run out of the neck into a glass, so set them on a step or a box with the necks sticking out over the edge, and prop up the other end with a book.
+- About 8 cups of garden soil: 2 for each hill, and 2 more for the design. Keep the soil just below the neck.
 - A piece of turf or moss to cover one tray, and dead leaves or straw for another.
 - Three clear glasses, a 1-cup measure, and a paper cup with 10 small holes in the bottom (**adult only:** make them with a skewer). This is the rain.
 - Coins for the budget: 10 for each design.
@@ -46,7 +47,7 @@ About 15 minutes. It's a messy lesson, so go outside or use a bathtub.
 
 ### Step 2. Test: make it rain (12 min)
 
-**Do:** Hold the holey cup over the top end of each tray and pour in one cup of water, at the same height and speed. Wait two minutes. Measure how much water ran off, and compare how cloudy it is: slide a page of print behind each glass and see if you can read it.
+**Do:** Hold the holey cup over the top end of each tray and pour in one cup of water, at the same height and speed. Wait two minutes. If hardly any water comes out, the soil was dry and drank it all: pour one more cup on each. Measure how much water ran off, and compare how cloudy it is: slide a page of print behind each glass and see if you can read it.
 
 **Say:** "What did the bare hill lose that it can't get back tomorrow?"
 
@@ -80,23 +81,25 @@ About 15 minutes. It's a messy lesson, so go outside or use a bathtub.
 
 ### The Forest That Was Eaten
 
-Along the cold, rocky coasts of the North Pacific there are forests under the water. They are made of kelp, a brown seaweed that can grow taller than a house. Fish hide in it. Crabs climb it. Waves slow down as they push through it, so that the shore behind is calmer. If you swim down between the stems on a sunny day, it's like standing in a wood with green light coming through the leaves.
+*Words to know: kelp is a large brown seaweed; a sea urchin is a small, round sea animal covered with spines; a lagoon is a quiet body of water partly cut off from the sea; scarce means hard to find; predation is one animal hunting and eating another; to multiply here is to grow quickly in number.*
 
-Something in that forest is always hungry. Sea urchins, round and covered with spines, creep over the rocks and eat kelp. A few do no harm. A great many will eat a whole forest down to bare rock, chewing through the stems at the bottom so that the rest floats away.
+Along the cold, rocky coasts of the North Pacific there are forests under the water. They are made of kelp, a brown seaweed that can grow taller than a house. Fish hide in it, and crabs climb it. Waves slow down as they push through it, so that the shore behind is calmer.
 
-What keeps the urchins few? Often, it's an animal with whiskers that floats on its back. A sea otter has no thick fat to keep it warm, so it has to eat a huge amount, and it loves urchins. In the 1970s a scientist named James Estes compared islands off Alaska. Around islands with otters there were few urchins and thick kelp. Around islands with no otters the rocks were carpeted with urchins, and there was almost no kelp at all. He could see the difference by putting his head under the water.
+Something in that forest is always hungry. Sea urchins creep over the rocks and eat kelp. A few do no harm, but a great many will eat a whole forest down to bare rock, chewing through the stems at the bottom so that the rest floats away.
 
-The otters were missing from some islands because people had hunted them for their fur, for more than a hundred years, until very few were left. When the hunting was stopped, otters came back in many places, and the forests came back after them.
+What keeps the urchins few is often a sea otter. An otter has no thick fat to keep it warm, so it has to eat a huge amount, and it loves urchins. In the 1970s a scientist named James Estes compared islands off Alaska. Around islands with otters there were few urchins and thick kelp. Around islands with no otters the rocks were carpeted with urchins, and there was almost no kelp at all. The otters were missing because people had hunted them for their fur, for more than a hundred years, until very few were left. When the hunting was stopped, otters came back in many places, and the forests came back after them.
 
-Then, in the 1990s, something went wrong again. Around the Aleutian Islands, otters began to vanish. In one bay that scientists watched, three out of every four were gone in just four years. The scientists looked for signs of disease and hunger and found none. What they did see was killer whales attacking otters, which had hardly ever been noticed before. In a nearby lagoon that killer whales couldn't get into, the number of otters stayed the same.
+Then, in the 1990s, otters began to vanish around the Aleutian Islands. In one bay that scientists watched, three out of every four were gone in just four years. The scientists looked for signs of disease and hunger and found none. What they did see was killer whales attacking otters, which had hardly ever been noticed before.
 
-And the forest did just what you'd now expect. With fewer otters, the urchins multiplied. In a few years the kelp was 12 times thinner than before. The fish and other animals that lived in it lost their home. A change in what a few whales ate, far out at sea, had reached all the way down to the seaweed.
+A few attacks could not prove that whales were the cause. Stronger evidence came from a nearby lagoon that killer whales couldn't get into. The otters there lived in the same region, but their number stayed the same. If disease or bad weather had been killing the otters, the lagoon should have lost them too.
 
-Why did the whales begin to eat otters? Here scientists don't all agree. Some think that the bigger animals the whales used to hunt had become scarce. The evidence for that is still being argued about.
+The forest then did what the earlier study would lead you to expect. With fewer otters, the urchins multiplied, and in a few years the kelp was 12 times thinner than before. The fish and other animals that lived in it lost their home. Killer whales don't eat kelp, and they may never notice it. Yet a change in what a few of them ate had reached all the way down to the seaweed.
 
-Can a forest like that be helped? People have tried several ways. Where otters are protected, they can do the work for free, but they come back slowly, they also eat crabs and shellfish that people fish for, and they often ignore the thin, starving urchins on bare rock because there is hardly any food in them. Divers can go down and clear away urchins by hand. In California that has brought kelp back within months in some places. But it costs money, it takes many dives, and the urchins can return if nothing keeps them down. Some people collect the starving urchins, fatten them up and sell them to restaurants.
+Why did the whales begin to eat otters? Here scientists don't all agree. Some think that the bigger animals the whales used to hunt had become scarce, but the evidence for that is still being argued about. It is possible to be confident about one link in a chain and uncertain about the link before it.
 
-None of these is perfect. The best answer may be more than one of them at once, and it may be different on different coasts. But everybody who works on it starts from the same place, which is a drawing with arrows: who eats whom, who shelters whom, and what happens to all the others when one of them is gone.
+Can a forest like that be helped? People have tried several ways, and each has a cost. Where otters are protected, they can do the work for free. But they come back slowly, they also eat crabs and shellfish that people fish for, and they often ignore the thin, starving urchins on bare rock because there is hardly any food in them. Divers can clear away urchins by hand, and in California that has brought kelp back within months in some places. But it costs money, it takes many dives, and the urchins can return if nothing keeps them down. Some people collect the starving urchins, fatten them up and sell them to restaurants.
+
+Notice that these plans fail in different ways. Divers are quick, but their work may not last. Otters are slow, but once they are established they don't have to be paid. For that reason the best answer may be more than one plan at once, and it may be different on different coasts. Everybody who works on it, however, starts from the same place, which is a drawing with arrows: who eats whom, who shelters whom, and what happens to all the others when one of them is gone.
 
 ## Day 2: Read and explain
 
@@ -110,11 +113,11 @@ None of these is perfect. The best answer may be more than one of them at once, 
 
 ### Step 2. Read: The Forest That Was Eaten (16 min)
 
-**Do:** Read in turns. Stop after "found none."
+**Do:** This text has a story and an argument in it, so read it twice. Read in turns. Stop after "found none." Then your child rereads the paragraph that begins "A few attacks could not prove" alone and says what the lagoon shows.
 
-**Say:** "The otters are vanishing, with no disease and no hunger. What would you check next? And what do you think will happen to the kelp?"
+**Say:** "The otters are vanishing, with no disease and no hunger. What would you check next? And what do you think will happen to the kelp?" Later: "Which part are scientists sure of, and which part are they still arguing about?"
 
-**Your child:** Often gets the kelp right straight away. Ask them to say every link: otters down, so urchins up, so kelp down.
+**Your child:** Often gets the kelp right straight away. Ask them to say every link: otters down, so urchins up, so kelp down. The whales couldn't get in, and the otters there didn't vanish, so disease or weather is an unlikely cause. Scientists are confident that whales ate the otters, but not about why they began.
 
 ### Step 3. Compare: three ways to bring back a forest (11 min)
 
