@@ -155,136 +155,109 @@
       },
       {
         "type": "choose",
-        "say": "Waves are 4 meters long and 2 pass each second. How fast are they going?",
+        "say": "Waves on a lake are 4 meters long, and one passes every 2 seconds. How fast are they moving?",
         "options": [
-          {
-            "text": "2 meters a second"
-          },
-          {
-            "text": "6 meters a second"
-          },
-          {
-            "text": "8 meters a second"
-          }
+          {"text": "1 meter a second"},
+          {"text": "2 meters a second"},
+          {"text": "4 meters a second"},
+          {"text": "6 meters a second"},
+          {"text": "8 meters a second"}
         ],
-        "answer": 2,
+        "answer": 1,
         "hints": [
-          "How much wave goes by in one second?",
-          "Multiply the wavelength by the frequency."
+          "Frequency is how many waves pass in ONE second. How much of a wave is that here?",
+          "Once you have that number, what do you multiply it by?"
         ]
       },
       {
         "type": "choose",
-        "say": "A song gets louder. What has changed in the sound wave?",
+        "say": "Waves on a rope always travel at 6 meters a second. You shake it 3 times a second. How long is each wave?",
         "options": [
-          {
-            "text": "The amplitude"
-          },
-          {
-            "text": "The frequency"
-          },
-          {
-            "text": "The speed"
-          }
+          {"text": "half a meter"},
+          {"text": "3 meters"},
+          {"text": "2 meters"},
+          {"text": "9 meters"},
+          {"text": "18 meters"}
         ],
-        "answer": 0,
+        "answer": 2,
         "hints": [
-          "Did the notes get higher, or just stronger?",
-          "Louder means that the wave is taller."
+          "In one second the pattern moves 6 meters. How many waves share those 6 meters?",
+          "Try your answer: does the length times 3 come to 6?"
         ]
       },
       {
         "type": "sort",
-        "say": "What does it change?",
-        "bins": [
-          {
-            "text": "Amplitude"
-          },
-          {
-            "text": "Frequency"
-          }
-        ],
+        "say": "What changes in the wave?",
+        "bins": [{"text": "Amplitude"}, {"text": "Frequency"}],
         "items": [
-          {
-            "text": "turning up the volume",
-            "bin": 0
-          },
-          {
-            "text": "singing a higher note",
-            "bin": 1
-          },
-          {
-            "text": "making a light brighter",
-            "bin": 0
-          },
-          {
-            "text": "shaking a rope more often",
-            "bin": 1
-          }
+          {"text": "turning up the volume", "bin": 0},
+          {"text": "singing a higher note", "bin": 1},
+          {"text": "making a light brighter", "bin": 0},
+          {"text": "shaking the rope more times each second", "bin": 1},
+          {"text": "flicking the rope farther to each side", "bin": 0},
+          {"text": "light changing from red to blue", "bin": 1}
         ],
         "hints": [
-          "Is the wave taller, or are there more waves each second?",
-          "Loud and bright go with tall. High notes go with often."
+          "Is each wave taller, or are there more waves each second?",
+          "For sound, is it louder or is it higher? For light, is it brighter or a new color?"
         ]
       },
       {
         "type": "choose",
-        "say": "One wave has 3 times the amplitude of another. How much more energy does it carry?",
-        "options": [
-          {
-            "text": "3 times"
-          },
-          {
-            "text": "6 times"
-          },
-          {
-            "text": "9 times"
-          }
-        ],
-        "answer": 2,
+        "say": "Wave A has an amplitude of 2 centimeters. Wave B is just the same, but its amplitude is 6 centimeters. How many times as much energy does B carry?",
+        "options": [{"text": "3 times"}, {"text": "4 times"}, {"text": "6 times"}, {"text": "9 times"}, {"text": "12 times"}],
+        "answer": 3,
         "hints": [
-          "Amplitude counts twice, like speed did.",
-          "Work out 3 × 3."
+          "How many times as tall is B?",
+          "Amplitude counts twice, as speed did. What do you do with that number?"
         ]
       },
       {
         "type": "choose",
-        "say": "A wave passes under a floating gull. What does the gull do?",
+        "say": "A wave is 20 centimeters from its lowest point to its highest. What is its amplitude?",
         "options": [
-          {
-            "text": "Rides the wave to shore"
-          },
-          {
-            "text": "Bobs up and down and stays near the same place"
-          },
-          {
-            "text": "Sinks"
-          }
+          {"text": "5 centimeters"},
+          {"text": "20 centimeters"},
+          {"text": "40 centimeters"},
+          {"text": "You need the wavelength to know."},
+          {"text": "10 centimeters"}
+        ],
+        "answer": 4,
+        "hints": [
+          "Where is the resting line, when nobody is shaking?",
+          "How far is it from that line up to a crest?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A gull sits on the sea far from shore. A long line of waves passes under it. An hour later, where is the gull?",
+        "options": [
+          {"text": "on the beach, carried by the waves"},
+          {"text": "about where it was"},
+          {"text": "an hour closer to the shore"},
+          {"text": "far out to sea"},
+          {"text": "under the water"}
         ],
         "answer": 1,
         "hints": [
-          "What did the ribbon on the rope do?",
-          "The wave carries energy, not the water."
+          "What did the ribbon on the rope do as the bump went by?",
+          "What does a wave carry, and what stays behind?"
         ]
       },
       {
         "type": "choose",
-        "say": "A wave measures 10 centimeters from lowest to highest. What is its amplitude?",
+        "say": "A harbor wall is built for waves with an amplitude of 1 meter. Storms may bring 2 meter waves. The builders plan to make it twice as strong. What would you say?",
         "options": [
-          {
-            "text": "5 centimeters"
-          },
-          {
-            "text": "10 centimeters"
-          },
-          {
-            "text": "20 centimeters"
-          }
+          {"text": "It may be far too weak, because those waves carry 4 times the energy."},
+          {"text": "That's right, because the waves are twice as high."},
+          {"text": "It's too strong, because tall waves are slower."},
+          {"text": "Strength doesn't matter if the wall is tall."},
+          {"text": "It needs to be 2 meters stronger."}
         ],
         "answer": 0,
         "hints": [
-          "Where is the resting line?",
-          "Amplitude goes from the middle to the top, so take half."
+          "What happens to the energy when the amplitude doubles?",
+          "Is twice as strong enough for that much energy?"
         ]
       },
       {

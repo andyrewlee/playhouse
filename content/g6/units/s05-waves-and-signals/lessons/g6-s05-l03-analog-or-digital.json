@@ -185,139 +185,113 @@
       {
         "type": "sort",
         "say": "Analog or digital?",
-        "bins": [
-          {
-            "text": "Analog"
-          },
-          {
-            "text": "Digital"
-          }
-        ],
+        "bins": [{"text": "Analog"}, {"text": "Digital"}],
         "items": [
-          {
-            "text": "a clock with hands",
-            "bin": 0
-          },
-          {
-            "text": "a text message",
-            "bin": 1
-          },
-          {
-            "text": "a vinyl record",
-            "bin": 0
-          },
-          {
-            "text": "a barcode",
-            "bin": 1
-          },
-          {
-            "text": "a dimmer knob",
-            "bin": 0
-          }
+          {"text": "a clock with hands that sweep around", "bin": 0},
+          {"text": "a text message", "bin": 1},
+          {"text": "a vinyl record", "bin": 0},
+          {"text": "a barcode", "bin": 1},
+          {"text": "a light with a dimmer knob", "bin": 0},
+          {"text": "an on and off switch", "bin": 1}
         ],
         "hints": [
           "Can it have any value in between?",
-          "If it has fixed steps or symbols, it is digital."
+          "Is it smooth, or does it have a few fixed choices?"
         ]
       },
       {
         "type": "choose",
-        "say": "Why did your sixth tracing look so different from the first?",
+        "say": "A row of boxes arrives: filled, empty, light gray smudge, filled, dark gray smudge. Each box can only be filled or empty. What do you write in the clean copy?",
         "options": [
-          {
-            "text": "Every wobble was copied, and new ones were added"
-          },
-          {
-            "text": "The paper shrank"
-          },
-          {
-            "text": "The marker ran out"
-          }
+          {"text": "filled, empty, empty, filled, filled"},
+          {"text": "filled, empty, gray, filled, gray"},
+          {"text": "filled, empty, filled, filled, empty"},
+          {"text": "filled, empty, filled, filled, filled"},
+          {"text": "Nothing. The message is lost."}
         ],
         "answer": 0,
         "hints": [
-          "Could you tell a wobble from the real line?",
-          "The noise in a smooth signal gets copied too."
+          "How many choices are there for each box?",
+          "For each smudge, which of the two choices is it closer to?"
         ]
       },
       {
         "type": "choose",
-        "say": "A box in your grid is smudged light gray. Boxes are filled or empty. What do you do?",
+        "say": "A song is copied 5 times from tape to tape. Faults heard: 1, 3, 6, 10, 15. In the copied files: 0, 0, 0, 0, 0. Why?",
         "options": [
-          {
-            "text": "Copy it gray"
-          },
-          {
-            "text": "Decide if it's nearer to empty or to filled"
-          },
-          {
-            "text": "Throw the picture away"
-          }
+          {"text": "Tape is older than files."},
+          {"text": "Files are never played."},
+          {"text": "On tape the noise is copied along with the music, but a file is read as exact 1s and 0s."},
+          {"text": "The tape was played too loudly."},
+          {"text": "Files have no music in them, only numbers, so nothing can go wrong ever."}
+        ],
+        "answer": 2,
+        "hints": [
+          "In your tracing test, what happened to each wobble in the next copy?",
+          "In the boxes test, what happened to each smudge?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A digital photo of a circle looks like a staircase when you zoom in. How could you make it rounder, and what would it cost?",
+        "options": [
+          {"text": "Use bigger boxes. It costs nothing."},
+          {"text": "Copy it more times. It takes longer."},
+          {"text": "Use a brighter screen. It uses more power."},
+          {"text": "Use more, smaller boxes. There is more to store and send."},
+          {"text": "Use fewer colors. It looks dull."}
+        ],
+        "answer": 3,
+        "hints": [
+          "What made the stairs in your mountain line?",
+          "What happened when the lines on your grid were closer together? What took longer?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tariq says, \"Digital signals never go wrong.\" Which example shows that they can?",
+        "options": [
+          {"text": "An old record crackles."},
+          {"text": "A text arrives on two phones."},
+          {"text": "A copied file matches the first one."},
+          {"text": "A dimmer knob is hard to set."},
+          {"text": "A video call freezes into blocks."}
+        ],
+        "answer": 4,
+        "hints": [
+          "Which examples are digital? In which one is something wrong?",
+          "What happens when too many 1s and 0s get lost?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Voyager 1's signal is very faint when it reaches Earth. Why can it still be read exactly?",
+        "options": [
+          {"text": "Space has no noise."},
+          {"text": "The dish only has to tell a 1 from a 0."},
+          {"text": "The dish makes the message up."},
+          {"text": "The signal gets stronger as it travels."},
+          {"text": "It is sent as a smooth line."}
         ],
         "answer": 1,
         "hints": [
-          "How many choices are there for each box?",
-          "Pick the closest one, and the smudge is gone."
+          "What question does the big dish answer, over and over?",
+          "Which is easier to tell when it's faint: which of two choices, or the exact shape of a wiggle?"
         ]
       },
       {
-        "type": "choose",
-        "say": "How can you make a digital picture look smoother?",
-        "options": [
-          {
-            "text": "Use fewer, bigger boxes"
-          },
-          {
-            "text": "Copy it more times"
-          },
-          {
-            "text": "Use more, smaller boxes"
-          }
+        "type": "order",
+        "say": "How does music become a digital file, and then music again?",
+        "items": [
+          {"text": "A sound wave reaches the microphone."},
+          {"text": "Its height is measured thousands of times a second."},
+          {"text": "Each measurement is written as a number."},
+          {"text": "The numbers are stored or sent as 1s and 0s."},
+          {"text": "A speaker turns the numbers back into sound."}
         ],
-        "answer": 2,
         "hints": [
-          "What made the staircase?",
-          "Smaller steps are closer to the real curve."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A video call freezes into blocks. What has happened?",
-        "options": [
-          {
-            "text": "Too much noise, so some 1s and 0s were lost"
-          },
-          {
-            "text": "The camera is analog"
-          },
-          {
-            "text": "The sound is too loud"
-          }
-        ],
-        "answer": 0,
-        "hints": [
-          "Does digital fade slowly or fail suddenly?",
-          "When too many 1s and 0s are lost, the picture breaks."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Why could Voyager 1's instructions be sent again across 15 billion miles?",
-        "options": [
-          {
-            "text": "Space has no noise at all"
-          },
-          {
-            "text": "Someone carried them there"
-          },
-          {
-            "text": "Each part was only a 1 or a 0, so it could be read exactly"
-          }
-        ],
-        "answer": 2,
-        "hints": [
-          "What is easy to tell apart, even when it's faint?",
-          "Two clear choices are easier to read than a smooth line."
+          "What do you have to do to a smooth wave before you can write it down?",
+          "Can you send numbers before you have measured anything?"
         ]
       },
       {

@@ -178,124 +178,114 @@
       },
       {
         "type": "order",
-        "say": "Put the steps in order.",
+        "say": "Put the steps of a fair choice in order.",
         "items": [
-          {
-            "text": "choose the criteria"
-          },
-          {
-            "text": "give each one a weight"
-          },
-          {
-            "text": "test and score every design"
-          },
-          {
-            "text": "multiply, add up and compare"
-          }
+          {"text": "Choose the criteria."},
+          {"text": "Give each one a weight."},
+          {"text": "Test every design in the same way."},
+          {"text": "Score each design."},
+          {"text": "Multiply, add up and compare."}
         ],
         "hints": [
-          "What do you need before you can score anything?",
-          "The weights come before the tests."
+          "What has to be settled before you see how your favorite does?",
+          "What do you need before you can give a score?"
         ]
       },
       {
         "type": "choose",
-        "say": "Safety has weight 3 and price has weight 1. Design X scores 2 for safety and 4 for price. What is its total?",
+        "say": "Brightness has weight 2 and battery life has weight 3. Light A scores 4 and 1. Light B scores 2 and 4. Which wins?",
         "options": [
-          {
-            "text": "6"
-          },
-          {
-            "text": "10"
-          },
-          {
-            "text": "14"
-          }
-        ],
-        "answer": 1,
-        "hints": [
-          "Multiply each score by its weight first.",
-          "2 × 3 and 4 × 1. Then add."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Why shouldn't you change the weights after the test?",
-        "options": [
-          {
-            "text": "You might do it to make your favorite win"
-          },
-          {
-            "text": "It takes too long"
-          },
-          {
-            "text": "Numbers can't be changed"
-          }
+          {"text": "B, 16 to 11"},
+          {"text": "A, 11 to 10"},
+          {"text": "A, 5 to 4"},
+          {"text": "B, 6 to 5"},
+          {"text": "They tie."}
         ],
         "answer": 0,
         "hints": [
-          "Would it still be a fair choice?",
-          "Setting the weights first keeps you honest."
+          "What is 4 × 2? What is 1 × 3? Add them for A.",
+          "Now do the same for B. Did you multiply before you added?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The same two lights: A scores 4 for brightness and 1 for battery. B scores 2 and 4. A rider on dark country roads sets the weights at brightness 3, battery 1. Now what?",
+        "options": [
+          {"text": "B still wins, 10 to 5."},
+          {"text": "B wins, 16 to 11."},
+          {"text": "A wins, 13 to 10."},
+          {"text": "They tie at 13."},
+          {"text": "The rider is cheating."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which numbers changed, the scores or the weights?",
+          "Work out A with the new weights. Then work out B."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The totals are in, and your favorite lost. Which next step is fair?",
+        "options": [
+          {"text": "Raise the weight on the thing it does best."},
+          {"text": "Give it one extra point."},
+          {"text": "Test only your favorite again."},
+          {"text": "Ask if a criterion is missing, and if so, score every design on it."},
+          {"text": "Leave out the design that won."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Would the person who built the winner agree to it?",
+          "Which step treats every design the same way?"
         ]
       },
       {
         "type": "choose",
         "say": "A mirror behind a lamp makes the beam brighter. How?",
         "options": [
-          {
-            "text": "It makes extra light"
-          },
-          {
-            "text": "It absorbs the light"
-          },
-          {
-            "text": "It reflects light that was going the wrong way"
-          }
+          {"text": "It makes extra light."},
+          {"text": "It absorbs light and gives it back later."},
+          {"text": "It makes the lamp hotter."},
+          {"text": "It lets more light pass through."},
+          {"text": "It reflects light that was going the wrong way."}
         ],
-        "answer": 2,
+        "answer": 4,
         "hints": [
           "Where was that light going before?",
-          "The light is moved, not made."
+          "Is there more light in the room, or is it going to a different place?"
         ]
       },
       {
         "type": "choose",
-        "say": "Why did very thick lenses make old lighthouses dimmer?",
+        "say": "Thick, cloudy lenses made some lighthouses dimmer. What did Fresnel change?",
         "options": [
-          {
-            "text": "The poor, thick glass absorbed a lot of the light"
-          },
-          {
-            "text": "They were too shiny"
-          },
-          {
-            "text": "They made the lamp smaller"
-          }
-        ],
-        "answer": 0,
-        "hints": [
-          "What can happen to light inside thick, cloudy glass?",
-          "Light that is absorbed never gets to the ship."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Two people score the same designs and choose different winners. How can both be fair?",
-        "options": [
-          {
-            "text": "One of them must be cheating"
-          },
-          {
-            "text": "They gave the criteria different weights"
-          },
-          {
-            "text": "Scores never matter"
-          }
+          {"text": "He used a brighter flame."},
+          {"text": "He kept the curved surfaces and took out the thick glass between them."},
+          {"text": "He painted the glass black."},
+          {"text": "He made the lens even thicker, to bend the light more."},
+          {"text": "He put the mirror in front of the lamp."}
         ],
         "answer": 1,
         "hints": [
-          "Do a captain and a shopkeeper care about the same things?",
-          "Different jobs can need different weights."
+          "Where does light bend: at the surfaces, or in the middle of the glass?",
+          "What was the thick glass doing to the light that went through it?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "What happens to the light?",
+        "bins": [{"text": "Reflected"}, {"text": "Absorbed"}, {"text": "Passed through"}],
+        "items": [
+          {"text": "It hits the shiny cup around a flashlight bulb.", "bin": 0},
+          {"text": "It goes into thick black cloth.", "bin": 1},
+          {"text": "It goes through a clean, thin lens.", "bin": 2},
+          {"text": "It meets a foil bowl behind a lamp.", "bin": 0},
+          {"text": "It gets lost inside thick, greenish glass.", "bin": 1},
+          {"text": "It crosses the clear front of a lighthouse.", "bin": 2}
+        ],
+        "hints": [
+          "Does it come back, come out the far side, or neither?",
+          "Which ones turn the light into a little warmth?"
         ]
       },
       {

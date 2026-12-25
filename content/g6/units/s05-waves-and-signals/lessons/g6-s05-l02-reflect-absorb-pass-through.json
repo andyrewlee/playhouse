@@ -179,143 +179,109 @@
       },
       {
         "type": "sort",
-        "say": "What happens to most of the light?",
-        "bins": [
-          {
-            "text": "Bounces"
-          },
-          {
-            "text": "Stays in"
-          },
-          {
-            "text": "Goes through"
-          }
-        ],
+        "say": "What happens to MOST of the light?",
+        "bins": [{"text": "Bounces"}, {"text": "Stays in"}, {"text": "Goes through"}],
         "items": [
-          {
-            "text": "a mirror",
-            "bin": 0
-          },
-          {
-            "text": "black velvet",
-            "bin": 1
-          },
-          {
-            "text": "a clean window",
-            "bin": 2
-          },
-          {
-            "text": "shiny foil",
-            "bin": 0
-          },
-          {
-            "text": "a black road",
-            "bin": 1
-          }
+          {"text": "a mirror", "bin": 0},
+          {"text": "black velvet", "bin": 1},
+          {"text": "a clean window", "bin": 2},
+          {"text": "shiny foil", "bin": 0},
+          {"text": "a black road", "bin": 1},
+          {"text": "a thin, clear plastic bag", "bin": 2}
         ],
         "hints": [
           "Where would you look to find the light again?",
-          "Black things keep it. Clear things let it by."
+          "If no light comes back and none gets through, where is it?"
         ]
       },
       {
         "type": "choose",
-        "say": "A window gets 100 units of light. 10 bounce and 82 go through. How many are absorbed?",
-        "options": [
-          {
-            "text": "18"
-          },
-          {
-            "text": "8"
-          },
-          {
-            "text": "92"
-          }
-        ],
-        "answer": 1,
-        "hints": [
-          "All three have to add up to 100.",
-          "Take 10 and 82 away from 100."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Why is a black shirt hotter in the sun?",
-        "options": [
-          {
-            "text": "It absorbs more light, and that becomes warmth"
-          },
-          {
-            "text": "It reflects more light"
-          },
-          {
-            "text": "Black is a warm color"
-          }
-        ],
+        "say": "A window gets 100 units of light. 12 bounce off and 80 go through. How many are absorbed?",
+        "options": [{"text": "8"}, {"text": "12"}, {"text": "20"}, {"text": "68"}, {"text": "92"}],
         "answer": 0,
         "hints": [
-          "Where does the light's energy go?",
-          "White sends most of the light back. Black keeps it."
+          "What should all three shares add up to?",
+          "How many have you already found? What is left?"
         ]
       },
       {
         "type": "choose",
-        "say": "You want to stop an echo. What do you add?",
+        "say": "A wall stops all the light from a lamp, but a radio still plays behind it. Lea says, \"The wall blocks waves.\" Which correction is best?",
         "options": [
-          {
-            "text": "Mirrors"
-          },
-          {
-            "text": "Metal sheets"
-          },
-          {
-            "text": "Thick curtains"
-          }
+          {"text": "Walls never block waves. They only make them weaker."},
+          {"text": "Radio isn't a wave."},
+          {"text": "The wall blocks light waves, but it lets radio waves through."},
+          {"text": "The wall has small holes in it."},
+          {"text": "The wall blocks only weak waves."}
         ],
         "answer": 2,
         "hints": [
-          "Which one is soft?",
-          "Soft, thick things absorb sound."
+          "Did the wall do the same thing to both waves?",
+          "What word is missing in front of \"waves\" in Lea's sentence?"
         ]
       },
       {
         "type": "choose",
-        "say": "A wall stops light, but the radio still plays behind it. What does that show?",
+        "say": "A gym echoes so much that nobody can hear the coach. Which changes would help? Choose every one.",
         "options": [
-          {
-            "text": "The wall has holes in it"
-          },
-          {
-            "text": "Radio waves can pass through the wall"
-          },
-          {
-            "text": "Radio isn't a wave"
-          }
+          {"text": "Hang thick curtains."},
+          {"text": "Put mirrors on the walls."},
+          {"text": "Cover a wall with soft panels."},
+          {"text": "Lay shiny tiles on the floor."},
+          {"text": "Paint the walls white."}
+        ],
+        "answer": [0, 2],
+        "hints": [
+          "What makes an echo: sound that bounces, or sound that stays in?",
+          "Which materials are soft and thick? Which are hard and smooth?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Foil was the champion at bouncing light. In the shoebox, the towel cut the sound most and foil did little. What does that show?",
+        "options": [
+          {"text": "Foil is broken."},
+          {"text": "Sound is stronger than light."},
+          {"text": "Towels are good at blocking everything."},
+          {"text": "What a material does depends on the kind of wave."},
+          {"text": "Foil only works in the dark."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Same foil, two different waves. What happened to each?",
+          "Would you choose the same material for a dark room and for a quiet room?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A bat finds a moth by listening for the echo of its squeak. How does a coat that absorbs sound help the moth?",
+        "options": [
+          {"text": "The moth can hear the bat sooner."},
+          {"text": "The squeak goes right through the moth."},
+          {"text": "The bat goes blind."},
+          {"text": "The moth's squeak is louder than the bat's."},
+          {"text": "Less sound bounces back, so the bat hears a weaker echo."}
+        ],
+        "answer": 4,
+        "hints": [
+          "What does the bat need to hear?",
+          "If the sound stays in the scales, what is left to go back?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "One jar is wrapped in black paper and one in white. Both stand in the sun. The water in the black one gets warmer. Why?",
+        "options": [
+          {"text": "Black paper makes heat."},
+          {"text": "Black absorbs more of the light, and that energy becomes warmth."},
+          {"text": "White paper is thinner, so the warmth leaks out of the jar."},
+          {"text": "Black reflects more light onto the jar."},
+          {"text": "The sun shines more on black things."}
         ],
         "answer": 1,
         "hints": [
-          "Are light and radio the same kind of wave?",
-          "What a material does depends on the kind of wave."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "How do some moths hide from a bat's squeaks?",
-        "options": [
-          {
-            "text": "They glow in the dark"
-          },
-          {
-            "text": "They squeak back like a bird"
-          },
-          {
-            "text": "Their fur and scales absorb some of the sound"
-          }
-        ],
-        "answer": 2,
-        "hints": [
-          "What does the bat need to hear?",
-          "If the sound is absorbed, there is less of an echo."
+          "Which paper sends most of the light back to your eyes?",
+          "If light is energy and it doesn't come back out, what does it turn into?"
         ]
       },
       {
