@@ -89,7 +89,7 @@ Your child reads each word on the printed page aloud and draws a box around its 
 
 **Answer key:** 1. ex | port, root port 2. e | rupt, root rupt 3. in | struct, root struct 4. dic | tion | ar | y, root dict 5. in | vis | i | ble, root vis 6. tel | e | scope, root tele 7. mi | cro | phone, root phon 8. dis | trac | tion, root tract 9. au | di | to | ri | um, root aud 10. un | in | ter | rupt | ed, root rupt
 
-Count an item right if the word is read correctly and the root is boxed. In the app's game, your child names the root out loud before tapping, the same way they found it on the cards.
+Count an item right if the word is read correctly and the root is boxed. Some words have two roots, so scope in 6 and micro in 7 are right too. In the app's game, your child names the root out loud before tapping, the same way they found it on the cards.
 
 ## If your child needs more support
 

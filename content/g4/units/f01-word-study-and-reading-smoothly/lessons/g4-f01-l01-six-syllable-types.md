@@ -34,7 +34,7 @@ About 10 minutes.
 
 **Say:** "Which one doesn't belong? There's more than one right answer, so give me a reason."
 
-**Your child:** Often "Marble, because it has an r." Agree and push for more: "Good. Can robot be the odd one?" (Its first o is long and nothing comes after it.) "Cupcake?" (Silent e.) "Napkin?" (Every vowel is short.) If your child says "Cupcake, because it's food," laugh and say, "True! Now find a reason about the vowels."
+**Your child:** Often "Marble, because it has an r." Robot has one too, so ask where each r sits. (Right after the vowel in marble.) Push for more: "Can robot be the odd one?" (Its first o is long and nothing comes after it.) "Cupcake?" (Silent e.) "Napkin?" (Every vowel is short.) If your child says "Cupcake, because it's food," laugh and say, "True! Now find a reason about the vowels."
 
 **Say:** "So what decides whether a vowel is long or short? Today we find out."
 
@@ -78,7 +78,7 @@ About 10 minutes.
 
 **Say:** "Same moves, pencil instead of scissors. Split it, name the parts, read the parts, then say the whole word."
 
-**Your child:** "Hi, open. Ber, r-controlled. Nate, vowel-e. Hibernate. Bears!" For obstacle they may draw obs | ta | cle. Ask, "Read it that way. Does it sound right?" Either split counts if the word comes out right.
+**Your child:** "Hi, open. Ber, r-controlled. Nate, vowel-e. Hibernate. Bears!" For obstacle they may draw obs | ta | cle. Ask, "Read it that way. Does it sound right?" Either split counts if the word comes out right. A child who reads all five at sight doesn't need the pencil: write *photosynthesis* and *constellation* and see if they can show you how they do it.
 
 ## Day 2: Practice
 

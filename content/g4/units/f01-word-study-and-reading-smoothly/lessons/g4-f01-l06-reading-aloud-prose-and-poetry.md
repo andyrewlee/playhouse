@@ -92,7 +92,7 @@ they mumble off and go.
 
 **Say:** "Just read it your best. I'm counting the words you read right in one minute, so we can see how much smoother you get."
 
-**Your child:** "She's tired and almost quits, but her brother cheers and she wins." Some children race to beat their guess and stumble. Say, "Speed doesn't win today. Words read right do."
+**Your child:** "She's tired and almost quits, but her brother cheers and she wins." Some children race to beat their guess and stumble. Say, "Speed doesn't win today. Words read right do." If they won't be timed, put the clock and the chart away and read the story in turns. Try the chart another week.
 
 **Tip:** Never call the number low or compare it with anyone else's. For your eyes only: on a page they haven't seen before, a typical fourth grader reads about 95 words right in a minute in fall and about 130 by spring. If your child is far below that, a few minutes of rereading aloud every day is the best help.
 
@@ -110,7 +110,7 @@ they mumble off and go.
 
 **Say:** "Before you read again, predict: will the tower be taller or shorter? Why?"
 
-**Your child:** "Taller, because I know the words now." If a bar comes out lower, ask, "What happened that time?" Often they rushed. That's a real finding, not a failure.
+**Your child:** "Taller, because I know the words now." If the first reading already sounded like talking, one more is enough: use the last for a page from a harder book. If a bar comes out lower, ask, "What happened that time?" Often they rushed. That's a real finding, not a failure.
 
 ### Step 5. Perform: the poem's beat and mood (8 min)
 

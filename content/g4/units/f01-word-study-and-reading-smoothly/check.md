@@ -2,10 +2,11 @@
 
 ## How to run the check
 
-- Do the check after the last lesson, on a day when your child is rested. It takes about 25 minutes, one-on-one. You can split it over two days: items 1 to 6 one day, items 7 to 11 the next.
+- Do the check after the last lesson, on a day when your child is rested. It takes about 30 minutes, one-on-one, and up to 45 if your child reads slowly. Then split it over two days: items 1 to 6 one day, items 7 to 11 the next.
 - Call it a game, not a test: "Let's show off everything we learned about reading." Sit side by side.
 - You need: paper, a pencil and index cards. Before you start, write each item's words or sentences in big, clear print, one item per card or strip. [Print Hummingbirds and Snow Day](/printables/g4/printables/checks/g4-f01-check-texts.pdf), or copy them (below) in large print.
 - Ask each item in your normal voice. You can repeat a question once.
+- Some children read in a level voice even when they understand. If the words and the phrasing are right, ask, "How does this person feel?" or "Which part matters most? What tells you?" A right answer counts as **Almost** for the items that ask for expression.
 - Wait about five seconds before helping. If your child is stuck, give one light hint, note it, and move on cheerfully.
 - Don't say "wrong". After each answer, say "Thank you" or "Nice reading" and go on.
 - Play the items in the order below, which mixes the skills. Items 2, 4, 6 and 11 use Hummingbirds; items 8 and 9 use Snow Day.
