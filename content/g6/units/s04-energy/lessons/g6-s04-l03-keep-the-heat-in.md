@@ -26,7 +26,7 @@ About 10 minutes.
 
 - 3 identical mugs or glass jars, a thermometer, a measuring cup and a timer.
 - Insulating materials: a wool sock, newspaper, foil, bubble wrap or a padded envelope, cotton balls, cardboard, tape and rubber bands.
-- Warm water from the tap at about 45 to 50 °C, which is hotter than a bath and can scald if it stays on skin. **Adult only:** you pour it. You don't need boiling water.
+- Warm water from the tap at about 45 to 50 °C (113 to 122 °F), which is hotter than a bath and can scald if it stays on skin. **Adult only:** you pour it. You don't need boiling water.
 - A tray, and a notebook for the table.
 
 ## Questions to ask
@@ -49,7 +49,7 @@ About 10 minutes.
 
 ### Step 2. Brief: what exactly is the job? (9 min)
 
-**Do:** Together, write the brief. *Who* is it for? *What must it do?* (Two criteria with numbers, such as "The water loses no more than 6 °C in 15 minutes.") *What are the limits?* (Only what's on the table, 10 minutes to build, light enough for one hand.) *What about other people and nature?* (Can it be used again? What happens to it in the end?)
+**Do:** Together, write the brief. *Who* is it for? *What must it do?* (Two criteria with numbers, such as "The water loses no more than 6 °C in 15 minutes." That is a drop of 11 °F.) *What are the limits?* (Only what's on the table, 10 minutes to build, light enough for one hand.) *What about other people and nature?* (Can it be used again? What happens to it in the end?)
 
 **Say:** "If I came back in an hour, how would I know if you'd done it?"
 

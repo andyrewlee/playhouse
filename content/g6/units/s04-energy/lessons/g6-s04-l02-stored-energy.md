@@ -186,7 +186,7 @@ You're each running a roller coaster on 10 beans, which all begin in Stored. On 
 
 ### Can That Comes Back (15 min)
 
-**You need:** a coffee can or a round tub with a lid, a thick rubber band, a few heavy metal nuts, tape, a nail for holes
+**You need:** a coffee can or a round tub with a lid, a thick rubber band, a few heavy metal nuts, tape, two toothpicks, a nail for holes
 
 **Adult only:** make a small hole in the middle of the base and of the lid. Thread the rubber band through from end to end and fasten it outside with toothpicks. Tape the weight to the middle of the band, inside. Close it and roll it gently. It slows, stops and rolls back! Ask your child to tell the story of the energy before you open it up.
 

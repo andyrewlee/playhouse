@@ -166,7 +166,7 @@ Put the graphs away. Multiplying on scrap paper is welcome.
 ## If your child is ready for more
 
 - Plot your own slide distances against starting height. What shape is it? Why is it nearly a straight line? (Height sets the energy.)
-- Write the full rule: kinetic energy = ½ × mass × speed × speed, in units called joules. Find your own when you run. Time yourself over 20 meters.
+- Write the full rule: kinetic energy = ½ × mass × speed × speed, in units called joules. Find a ball's: weigh it in kilograms, roll it and time it over 5 meters.
 - "By how much does the energy go up between 30 and 40 miles an hour?" (1,600 ÷ 900, or about 1.8 times.)
 
 ## Common mistakes and fixes
