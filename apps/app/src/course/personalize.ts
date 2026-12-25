@@ -22,7 +22,7 @@ const PLAIN: Readonly<Record<string, string>> = {
  */
 function letters(name: string): string[] {
 	const own = name.toUpperCase().match(/\p{L}\p{M}*/gu) ?? []
-	const plain = own.flatMap((l) => [...(PLAIN[l] ?? l.normalize("NFD")).replace(/[^A-Z]/g, "")])
+	const plain = own.flatMap((l) => (PLAIN[l] ?? l.normalize("NFD")).match(/[A-Z]/g) ?? [])
 	return [...new Set(plain.length > 0 ? plain : own)]
 }
 
