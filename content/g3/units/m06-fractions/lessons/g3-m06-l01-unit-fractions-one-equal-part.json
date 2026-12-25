@@ -127,7 +127,7 @@
       },
       {
         "type": "choose",
-        "say": "The strips are all the same length. Which unit fraction is the biggest part?",
+        "say": "Three strips are the same length. One is cut into eighths, one into thirds and one into sixths. Which part is the biggest?",
         "options": [{"text": "1/8"}, {"text": "1/3"}, {"text": "1/6"}],
         "answer": 1,
         "hints": [
