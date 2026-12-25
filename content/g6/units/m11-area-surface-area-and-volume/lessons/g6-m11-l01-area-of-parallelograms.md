@@ -139,7 +139,7 @@ Your child writes the procedure on one card: "procedure parallelogramArea(base, 
 4. "A parallelogram has an area of 42 square m and a base of 7 m. How tall is it?" **Answer:** 6 m
 5. Bonus: "Why does a parallelogram have the same area as a rectangle with the same base and height?" **Answer:** Cutting off the triangle at one end and sliding it to the other end turns it into that rectangle without adding or losing any area
 
-**Mastery:** 3 of 4 correct, with the base and height marked on a sketch.
+**Mastery:** 3 of 4 correct, with the base and height marked on a sketch. If not yet, slide an index card along the base until its upright edge meets the top side, and draw the height there. The slanted side is not it. Play Lean-To Land Grab and ask item 2 again.
 
 ## Hands-on activities
 

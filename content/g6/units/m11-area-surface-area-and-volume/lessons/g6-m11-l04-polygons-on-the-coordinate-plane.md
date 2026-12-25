@@ -149,7 +149,7 @@ Your child draws a flowchart that starts with "Get two corners (x1, y1) and (x2,
 4. "Three corners of a rectangle are (−1, 2), (5, 2) and (5, −3). Where is the fourth?" **Answer:** (−1, −3)
 5. Bonus: "Each unit on a hiking map is 5 miles. How far is it from (−4, −1) to (4, −1)?" **Answer:** 40 miles
 
-**Mastery:** 3 of 4 correct, with the lengths found from the coordinates.
+**Mastery:** 3 of 4 correct, with the lengths found from the coordinates. If not yet, circle the number that changes and count from it to 0, then from 0 to the other: 5 and 3 make 8. Play Four Corners Claim and ask items 1 and 3 again.
 
 ## Hands-on activities
 

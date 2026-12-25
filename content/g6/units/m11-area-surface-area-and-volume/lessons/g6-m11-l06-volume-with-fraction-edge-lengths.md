@@ -147,7 +147,7 @@ Label the cards cubesLong, cubesWide, cubesTall, cubeVolume and boxVolume. Your 
 4. "How many half-inch cubes fill a box 2 in by 1 1/2 in by 1 1/2 in? What is its volume?" **Answer:** 36 cubes, 4 1/2 cubic in
 5. Bonus: "Explain why a half-inch cube has a volume of 1/8 cubic inch." **Answer:** 8 of them, 2 by 2 by 2, fill a cube 1 inch on each edge
 
-**Mastery:** 3 of 4 correct, with the cube count or the multiplication shown.
+**Mastery:** 3 of 4 correct, with the cube count or the multiplication shown. If not yet, build a one-inch cube from 8 half-inch blocks: "So how much is one block?" Write each mixed number as a fraction before multiplying. Play Snug Fit and ask items 2 and 4 again.
 
 ## Hands-on activities
 

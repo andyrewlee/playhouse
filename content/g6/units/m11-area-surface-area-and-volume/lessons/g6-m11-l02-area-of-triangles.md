@@ -141,7 +141,7 @@ You play a program that secretly multiplies the base by the shorter of the other
 4. "A triangle has an area of 15 square ft and a base of 6 ft. How tall is it?" **Answer:** 5 ft
 5. "Why is a triangle's area half of base times height?" **Answer:** Two copies of the triangle make a parallelogram (or rectangle) with that base and height, so one triangle is half of it
 
-**Mastery:** 4 of 5 correct, including item 5 explained in your child's own words.
+**Mastery:** 4 of 5 correct, including item 5 explained in your child's own words. If not yet, cut out two copies of a paper triangle, fit them into a parallelogram, find that area and take half. Play Half-Deck Targets this week and ask items 1 and 4 again.
 
 ## Hands-on activities
 

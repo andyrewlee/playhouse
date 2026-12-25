@@ -139,7 +139,7 @@ Your child writes a "main program" card for the sign: "1. Ask Helper A for the s
 4. "Explain why the area of a trapezoid is half of (top + bottom) × height." **Answer:** Two copies make a parallelogram whose base is top + bottom and whose height is the same, and one trapezoid is half of it
 5. Bonus: "A 12 m by 8 m yard has a 2 m by 2 m shed in one corner. How much yard is left?" **Answer:** 92 square m
 
-**Mastery:** 3 of 4 correct, with every piece labeled.
+**Mastery:** 3 of 4 correct, with every piece labeled. If not yet, draw the shape on grid paper, color each piece differently and write its own length and width on it before multiplying. Play Garden Plot Sixty and ask items 1 and 2 again.
 
 ## Hands-on activities
 

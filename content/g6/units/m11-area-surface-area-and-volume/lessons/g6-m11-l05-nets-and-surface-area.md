@@ -145,7 +145,7 @@ Your child writes a "shape file" for the 5 by 3 by 2 box, one entry per face: "R
 4. "Name the faces in the net of a triangular prism." **Answer:** 2 triangles and 3 rectangles
 5. Bonus: "To find how much paint covers a toy chest, do you need its surface area or its volume?" **Answer:** Surface area
 
-**Mastery:** 3 of 4 correct, with a net sketched for items 1 to 3.
+**Mastery:** 3 of 4 correct, with a net sketched for items 1 to 3. If not yet, cut a real box flat, number every face and write its two lengths on it before adding. Six faces, none twice. Play Net Bets this week and ask item 2 again.
 
 ## Hands-on activities
 
