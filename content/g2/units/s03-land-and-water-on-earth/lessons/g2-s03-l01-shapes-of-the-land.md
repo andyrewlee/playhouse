@@ -113,7 +113,7 @@ Land is like that. A place that looks flat and plain may have a giant just over 
 
 ### Step 2. Read: From the Bottom to the Top (9 min)
 
-**Do:** Take turns reading. Stop after "It's salt!"
+**Do:** Say, "Pretend we're there," and take turns reading. Stop after "It's salt!"
 
 **Say:** "How could salt get all over the ground so far from the sea?"
 

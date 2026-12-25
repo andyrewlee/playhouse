@@ -105,7 +105,7 @@ The slug couldn't live on the cactus. The cactus would rot in the rain forest. E
 
 ### Step 2. Read: Too Wet, Too Dry, Just Right (8 min)
 
-**Do:** Take turns reading. Stop at "Now fly south".
+**Do:** Say, "Pretend we're there," and take turns reading. Stop at "Now fly south".
 
 **Say:** "It's hot, and it hardly ever rains. What do you think could live there?"
 
