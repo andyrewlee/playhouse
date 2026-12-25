@@ -24,7 +24,7 @@
   "vocabulary": [
     {"word": "difference", "meaning": "The answer when you subtract."},
     {"word": "placeholder zero", "meaning": "A 0 written in an empty place, such as 5.2 written as 5.20. It does not change the number's value."},
-    {"word": "regroup", "meaning": "In subtraction, break 1 of a bigger place into 10 of the next smaller place, such as 1 tenth into 10 hundredths."}
+    {"word": "regroup", "meaning": "In subtraction, break 1 of a place into 10 of the next smaller place, such as 1 tenth into 10 hundredths."}
   ],
   "prerequisites": ["g5-m04-l01", "g4-m04-l04"],
   "checks": [

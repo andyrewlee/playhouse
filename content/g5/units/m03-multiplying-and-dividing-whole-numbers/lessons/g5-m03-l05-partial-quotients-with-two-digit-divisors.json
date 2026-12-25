@@ -19,7 +19,7 @@
   "vocabulary": [
     {"word": "partial quotient", "meaning": "Part of the answer to a division: how many groups you took away in one step."},
     {"word": "helper list", "meaning": "A short list of easy multiples of the divisor, like 24 × 1, × 2, × 5, × 10, × 20 and × 100."},
-    {"word": "multiple", "meaning": "What you get when you multiply a number by a whole number. 48, 72 and 240 are multiples of 24."}
+    {"word": "multiple", "meaning": "A number you say when you count by another, such as 48, 72 or 240 when you count by 24."}
   ],
   "prerequisites": ["g5-m03-l04", "g4-m06-l05"],
   "checks": [

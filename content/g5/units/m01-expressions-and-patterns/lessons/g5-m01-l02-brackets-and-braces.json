@@ -23,9 +23,9 @@
   ],
   "vocabulary": [
     {"word": "brackets", "meaning": "The square marks [ ] that group a part of an expression that already has parentheses inside it."},
-    {"word": "braces", "meaning": "The curly marks { } that group a part that already has brackets inside it."},
+    {"word": "braces", "meaning": "The curly marks { } that group a part with square marks [ ] already inside it."},
     {"word": "grouping symbols", "meaning": "Parentheses, brackets and braces: marks that show which part to work out first."},
-    {"word": "innermost", "meaning": "Farthest inside. The innermost group is the one with no other group inside it."}
+    {"word": "innermost", "meaning": "Farthest inside, like the group that has no other group in it."}
   ],
   "prerequisites": ["g5-m01-l01"],
   "checks": [

@@ -25,9 +25,9 @@
   ],
   "vocabulary": [
     {"word": "serving", "meaning": "The amount one person eats at one time, such as 1/3 cup of raisins."},
-    {"word": "how many fit", "meaning": "A story question that asks how many pieces of one size make up a bigger amount. It is solved by dividing by the piece size."},
-    {"word": "sharing story", "meaning": "A story where an amount is split equally among people or parts. It is solved by dividing by the number of people or parts."},
-    {"word": "reasonable", "meaning": "Makes sense for the story. 6 servings from 2 cups is reasonable; 2/3 of a serving is not what the question asked."}
+    {"word": "how many fit", "meaning": "A story question that asks for the number of pieces of one size in a bigger amount."},
+    {"word": "sharing story", "meaning": "A story where an amount is split equally. You divide by the number of people or parts."},
+    {"word": "reasonable", "meaning": "Making sense for the story, as 6 servings from 2 cups of raisins does."}
   ],
   "prerequisites": ["g5-m07-l05", "g5-m07-l04"],
   "checks": [

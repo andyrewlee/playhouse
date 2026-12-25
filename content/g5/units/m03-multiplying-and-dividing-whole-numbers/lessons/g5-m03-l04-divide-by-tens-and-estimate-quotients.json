@@ -16,9 +16,9 @@
     "12 index cards"
   ],
   "vocabulary": [
-    {"word": "dividend", "meaning": "The number being divided. In 2,400 ÷ 30, the dividend is 2,400."},
-    {"word": "divisor", "meaning": "The number you divide by. In 2,400 ÷ 30, the divisor is 30."},
-    {"word": "quotient", "meaning": "The answer to a division. In 2,400 ÷ 30 = 80, the quotient is 80."},
+    {"word": "dividend", "meaning": "The number that gets shared or split up, such as the 2,400 in 2,400 ÷ 30."},
+    {"word": "divisor", "meaning": "The number after the ÷ sign, such as the 30 in 2,400 ÷ 30."},
+    {"word": "quotient", "meaning": "The answer to a division, such as the 80 in 2,400 ÷ 30 = 80."},
     {"word": "compatible numbers", "meaning": "Friendly numbers close to the real ones that divide easily, like 2,800 and 70 for 2,795 ÷ 68."}
   ],
   "prerequisites": ["g5-m03-l03", "g4-m06-l01"],

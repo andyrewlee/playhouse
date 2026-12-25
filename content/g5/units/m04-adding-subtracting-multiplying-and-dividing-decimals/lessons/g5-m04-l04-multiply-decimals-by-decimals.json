@@ -23,7 +23,7 @@
   "vocabulary": [
     {"word": "hundredths grid", "meaning": "A square split into 10 rows and 10 columns. The whole square is 1, each row or column is a tenth and each small box is a hundredth."},
     {"word": "overlap", "meaning": "The part of the grid shaded both ways. Its boxes show the product."},
-    {"word": "area model", "meaning": "A rectangle split into parts, one for each place of each factor, so you can multiply the parts and add them up."},
+    {"word": "area model", "meaning": "A rectangle split into parts, one for each place, so you can multiply the parts and add them up."},
     {"word": "factor", "meaning": "One of the numbers you multiply."}
   ],
   "prerequisites": ["g5-m04-l03", "g4-m05-l04"],

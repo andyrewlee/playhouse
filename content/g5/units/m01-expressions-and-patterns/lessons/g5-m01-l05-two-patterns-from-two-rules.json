@@ -18,7 +18,7 @@
   "vocabulary": [
     {"word": "pattern", "meaning": "A list of numbers made by following a rule over and over."},
     {"word": "rule", "meaning": "The step that makes each number from the one before, like add 3."},
-    {"word": "term", "meaning": "One number in a pattern. In 0, 3, 6, 9, the third term is 6."},
+    {"word": "term", "meaning": "One number in a pattern, such as the 6 in 0, 3, 6, 9."},
     {"word": "matching terms", "meaning": "Terms in the same place in two patterns, like the third term of each."}
   ],
   "prerequisites": ["g5-m01-l04", "g4-m02-l05"],

@@ -23,7 +23,7 @@
   "vocabulary": [
     {"word": "standard algorithm", "meaning": "The usual written steps for multiplying, done the same way every time: one place at a time, from right to left."},
     {"word": "partial product", "meaning": "The answer to one small part of a bigger multiplication, like 4 × 300 in 4 × 356."},
-    {"word": "regroup", "meaning": "Trade 10 of one unit for 1 of the next bigger unit. 24 ones is regrouped as 2 tens and 4 ones."},
+    {"word": "regroup", "meaning": "Trade 10 of one unit for 1 of the next bigger unit, such as 24 ones for 2 tens and 4 ones."},
     {"word": "carry", "meaning": "Write a regrouped digit above the next place so you remember to add it there."}
   ],
   "prerequisites": ["g4-m05-l03"],

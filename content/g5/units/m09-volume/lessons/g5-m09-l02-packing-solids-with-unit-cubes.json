@@ -19,9 +19,9 @@
   ],
   "vocabulary": [
     {"word": "pack", "meaning": "Fill a space with cubes, pushed together so they touch."},
-    {"word": "gap", "meaning": "Empty space left between cubes. A gap is space the count misses."},
-    {"word": "overlap", "meaning": "When two pieces take up the same space. An overlap counts the same space twice."},
-    {"word": "layer", "meaning": "One flat level of cubes. A solid can be stacked in layers, like floors of a building."}
+    {"word": "gap", "meaning": "Empty space left between cubes, which the count misses."},
+    {"word": "overlap", "meaning": "When two pieces take up the same space, so that space is counted twice."},
+    {"word": "layer", "meaning": "One flat level of cubes in a solid, like one floor of a building."}
   ],
   "prerequisites": ["g5-m09-l01"],
   "checks": [

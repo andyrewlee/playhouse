@@ -20,12 +20,12 @@
     "A children's dictionary or student dictionary"
   ],
   "vocabulary": [
-    {"word": "root", "meaning": "The main part of a word that carries its meaning, often from Greek or Latin, such as graph (write) or port (carry)."},
+    {"word": "root", "meaning": "The main part of a word that carries its meaning, such as graph (write) or port (carry)."},
     {"word": "prefix", "meaning": "A word part added to the start of a word that changes its meaning, such as inter- (between) or pre- (before)."},
     {"word": "suffix", "meaning": "A word part added to the end of a word, such as -ist (a person who) or -ible (can be)."},
     {"word": "affix", "meaning": "A prefix or a suffix: a part added to a word."},
     {"word": "photosynthesis", "meaning": "The way plants use light to put together their own food. Photo means light and synthesis means putting together."},
-    {"word": "look-alike", "meaning": "A word that looks as if it has a word part but doesn't, because the part's meaning doesn't fit, such as pretty."}
+    {"word": "look-alike", "meaning": "A word that only seems to have a word part, because the part's meaning doesn't fit, such as pretty."}
   ],
   "prerequisites": ["g5-l02-l01", "g5-f01-l02"],
   "checks": [

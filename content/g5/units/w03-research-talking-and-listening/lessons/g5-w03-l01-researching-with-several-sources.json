@@ -24,11 +24,11 @@
   "vocabulary": [
     {"word": "research project", "meaning": "A piece of work where you gather information from sources to build knowledge about a topic, then share what you learned."},
     {"word": "aspect", "meaning": "One part or side of a topic, such as a honeybee's body, its jobs in the hive or how it makes honey."},
-    {"word": "source", "meaning": "Where information comes from: a book, a website, a video, a person you talk with or something you saw yourself."},
+    {"word": "source", "meaning": "Where information comes from: a book, a website, a video, a person or something you saw yourself."},
     {"word": "several sources", "meaning": "Three or more places to learn from, so you can check facts and see the topic from more than one side."},
     {"word": "source code", "meaning": "A short label, such as IH or BB, written on a note card to show which source the note came from."},
     {"word": "corroborate", "meaning": "To back up a fact by finding it in another source you can trust."},
-    {"word": "source list", "meaning": "A list of every source you used, with the title, who made it, the kind of source and where or when you found it."}
+    {"word": "source list", "meaning": "A page that names every book, website and person you used, with the title and who made it."}
   ],
   "prerequisites": ["g5-w01-l05", "g4-w03-l02"],
   "checks": [

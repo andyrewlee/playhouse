@@ -22,7 +22,7 @@
     {"word": "numeral", "meaning": "A number written with digits, such as 4.056."},
     {"word": "number name", "meaning": "A number written or said in words, such as four and fifty-six thousandths."},
     {"word": "expanded form", "meaning": "A number written as the sum of what each digit is worth, such as 4 × 1 + 5 × (1/100) + 6 × (1/1000)."},
-    {"word": "thousandths", "meaning": "The third place to the right of the decimal point. 0.001 is one thousandth."}
+    {"word": "thousandths", "meaning": "The third place to the right of the decimal point, such as the place of the 6 in 4.056."}
   ],
   "prerequisites": ["g5-m02-l01", "g5-m02-l03"],
   "checks": [

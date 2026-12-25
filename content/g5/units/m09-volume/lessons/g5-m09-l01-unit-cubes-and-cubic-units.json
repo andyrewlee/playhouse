@@ -25,9 +25,9 @@
   "vocabulary": [
     {"word": "volume", "meaning": "How much space a solid takes up, or how much space is inside a container."},
     {"word": "solid", "meaning": "A shape that has length, width and height, so you can hold it or fill it, like a box or a ball."},
-    {"word": "unit cube", "meaning": "A cube whose edges are all 1 unit long. It is the tool we use to measure volume."},
-    {"word": "cubic unit", "meaning": "The volume of one unit cube. Volume is counted in cubic units."},
-    {"word": "edge", "meaning": "A line where two faces of a solid meet. A cube has 12 edges, all the same length."}
+    {"word": "unit cube", "meaning": "A block with six square faces and every edge 1 unit long. We use it to measure volume."},
+    {"word": "cubic unit", "meaning": "What volume is counted in, such as the space inside one 1-by-1-by-1 block."},
+    {"word": "edge", "meaning": "A line where two faces of a solid meet. A cube has 12 of them, all the same length."}
   ],
   "prerequisites": ["g4-m11-l05", "g5-m03-l01"],
   "checks": [

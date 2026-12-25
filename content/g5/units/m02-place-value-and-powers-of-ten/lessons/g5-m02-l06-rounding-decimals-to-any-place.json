@@ -21,7 +21,7 @@
   "vocabulary": [
     {"word": "round", "meaning": "To replace a number with a nearby, simpler number, such as the nearest tenth or the nearest whole number."},
     {"word": "nearest tenth", "meaning": "The number with one digit after the decimal point that is closest, such as 4.3 for 4.27."},
-    {"word": "halfway", "meaning": "Exactly in the middle of two numbers. 4.25 is halfway between 4.2 and 4.3. We round a halfway number up."},
+    {"word": "halfway", "meaning": "Exactly in the middle of two numbers, as 4.25 is between 4.2 and 4.3. We round up from there."},
     {"word": "estimate", "meaning": "A close answer that is good enough for the job, often found with rounded numbers."}
   ],
   "prerequisites": ["g5-m02-l05"],

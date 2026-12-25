@@ -18,10 +18,10 @@
     "A large sheet of paper and markers"
   ],
   "vocabulary": [
-    {"word": "root", "meaning": "The main part of a word, which carries its meaning. Therm, meaning heat, is the root of thermometer."},
-    {"word": "Greek root", "meaning": "A root that came into English from ancient Greek, like bio (life) and geo (earth). Many science words are built from them."},
-    {"word": "Latin root", "meaning": "A root that came into English from Latin, the language of ancient Rome, like ject (throw) and script (write)."},
-    {"word": "combining form", "meaning": "A Greek part that joins with another part to build a word, often with an o between them, as in thermometer and biology."}
+    {"word": "root", "meaning": "The main part of a word, which carries its meaning, like therm (heat) in thermometer."},
+    {"word": "Greek root", "meaning": "A word part from the language of ancient Greece, like bio (life) or geo (earth), used in science words."},
+    {"word": "Latin root", "meaning": "A word part from the language of ancient Rome, like ject (throw) or script (write)."},
+    {"word": "combining form", "meaning": "A Greek part that joins another part to build a word, often with an o between, as in thermometer."}
   ],
   "prerequisites": ["g5-f01-l01", "g4-f01-l02"],
   "checks": [

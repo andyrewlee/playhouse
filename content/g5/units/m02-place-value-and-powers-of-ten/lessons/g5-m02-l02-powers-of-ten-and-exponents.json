@@ -20,8 +20,8 @@
   ],
   "vocabulary": [
     {"word": "power of 10", "meaning": "A number you get by multiplying 10 by itself some number of times, such as 10, 100 or 1,000."},
-    {"word": "exponent", "meaning": "The small raised number that tells how many times to use a number as a factor. In 10³, the exponent is 3."},
-    {"word": "base", "meaning": "The number being multiplied by itself. In 10³, the base is 10."},
+    {"word": "exponent", "meaning": "The small raised number that tells how many times to use a number as a factor, such as the 3 in 10³."},
+    {"word": "base", "meaning": "The number being multiplied by itself, such as the 10 in 10³."},
     {"word": "placeholder", "meaning": "A 0 that holds an empty place so the other digits stay in their places, like the 0s in 4,000."}
   ],
   "prerequisites": ["g5-m02-l01"],

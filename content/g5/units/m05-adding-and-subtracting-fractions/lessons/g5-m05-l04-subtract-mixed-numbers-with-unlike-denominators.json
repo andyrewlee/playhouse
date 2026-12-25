@@ -20,7 +20,7 @@
   "vocabulary": [
     {"word": "difference", "meaning": "The answer to a subtraction. It tells how much is left or how far apart two amounts are."},
     {"word": "trade", "meaning": "Swap one whole for the same amount in pieces, like 1 for 12/12, so you have enough pieces to take away."},
-    {"word": "inverse", "meaning": "The opposite operation. Adding is the inverse of subtracting, so you can add to check a subtraction."}
+    {"word": "inverse", "meaning": "The opposite operation. Adding undoes subtracting, so you can add to check a subtraction."}
   ],
   "prerequisites": ["g5-m05-l03", "g4-m08-l05"],
   "checks": [

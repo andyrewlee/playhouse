@@ -20,11 +20,11 @@
     "A pencil"
   ],
   "vocabulary": [
-    {"word": "transition", "meaning": "A word, phrase or clause that moves the reader from one event to the next and shows how they connect in time or place."},
+    {"word": "transition", "meaning": "A word, phrase or clause that takes the reader to the next event and shows how the two connect."},
     {"word": "phrase", "meaning": "A small group of words without its own subject and verb, such as 'two hours later' or 'by noon'."},
-    {"word": "clause", "meaning": "A group of words with its own subject and verb. A transition clause, such as 'while the pie baked', tells when one event happens compared with another."},
+    {"word": "clause", "meaning": "A group of words with its own subject and verb, such as 'while the pie baked'."},
     {"word": "conclusion", "meaning": "The ending of a story, which shows how things turned out and what changed."},
-    {"word": "follows from", "meaning": "Grows out of what came before. A conclusion that follows from the events could only end this story, not any story."}
+    {"word": "follows from", "meaning": "Grows out of what came before, as a good ending grows out of its own story's events."}
   ],
   "prerequisites": ["g5-w02-l03"],
   "checks": [

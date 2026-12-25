@@ -27,9 +27,9 @@
   "vocabulary": [
     {"word": "verb tense", "meaning": "The form of a verb that shows when an action happens: walked, walk, will walk, had walked and so on."},
     {"word": "sequence", "meaning": "The order in which events happen."},
-    {"word": "state", "meaning": "A verb that tells how something is, rather than an action: be, seem, know, believe, own, belong."},
+    {"word": "state", "meaning": "How something is, rather than an action. Verbs such as be, seem, know and belong show it."},
     {"word": "condition", "meaning": "An if part that has to be true for something else to happen: If it rains, we will stay inside."},
-    {"word": "tense shift", "meaning": "A change from one tense to another. A shift is wrong when the time hasn't really changed."}
+    {"word": "tense shift", "meaning": "A change in when the verbs happen, such as from walks to walked. Sometimes it is a mistake."}
   ],
   "prerequisites": ["g5-l01-l03"],
   "checks": [

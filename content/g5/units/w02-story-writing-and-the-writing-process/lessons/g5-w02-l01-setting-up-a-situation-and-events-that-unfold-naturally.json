@@ -21,10 +21,10 @@
   ],
   "vocabulary": [
     {"word": "situation", "meaning": "What is going on when a story starts: who is there, where and when it is, and what the main character wants."},
-    {"word": "narrator", "meaning": "The voice telling the story. A first-person narrator is a character who says I. A third-person narrator stays outside the story and uses names, he, she or they."},
+    {"word": "narrator", "meaning": "The voice telling the story. It can be a character who says I, or a voice outside the story."},
     {"word": "unfold naturally", "meaning": "When each event happens because of the one before it, or gets in the way of what a character wants, so the story makes sense without the writer explaining."},
-    {"word": "plant", "meaning": "A small detail a writer puts in early that turns out to matter later, so a later event feels fair instead of out of nowhere."},
-    {"word": "new approach", "meaning": "A different way to try a piece of writing, such as starting in the middle of the action, when the first way isn't working."}
+    {"word": "plant", "meaning": "A small detail a writer puts in early that turns out to matter later, so a later event feels fair."},
+    {"word": "new approach", "meaning": "A different way to try a piece of writing when the first way isn't working."}
   ],
   "prerequisites": ["g5-r01-l06", "g5-w01-l01"],
   "checks": [

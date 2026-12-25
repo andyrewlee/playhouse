@@ -20,8 +20,8 @@
   ],
   "vocabulary": [
     {"word": "rectangular prism", "meaning": "A solid shaped like a box: six rectangle faces, with every corner square."},
-    {"word": "base", "meaning": "The face a prism stands on. The base layer of cubes covers it."},
-    {"word": "base area", "meaning": "The area of the base: how many unit cubes fit in one layer on it."},
+    {"word": "base", "meaning": "The face a prism stands on. The bottom cubes cover it."},
+    {"word": "base area", "meaning": "How many unit squares cover the face a prism stands on."},
     {"word": "height", "meaning": "How tall the prism is, which is how many layers of cubes it has."}
   ],
   "prerequisites": ["g5-m09-l03", "g5-m09-l02"],

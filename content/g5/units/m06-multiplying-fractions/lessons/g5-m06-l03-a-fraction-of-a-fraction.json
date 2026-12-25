@@ -19,7 +19,7 @@
   "vocabulary": [
     {"word": "numerator", "meaning": "The top number of a fraction. It counts how many parts you have."},
     {"word": "denominator", "meaning": "The bottom number of a fraction. It tells how many equal parts make one whole."},
-    {"word": "double-shaded", "meaning": "Colored both times. In a folded-paper model, the double-shaded part is the product."},
+    {"word": "double-shaded", "meaning": "Colored both times. In a folded-paper model, this part shows the product."},
     {"word": "product", "meaning": "The answer to a multiplication."}
   ],
   "prerequisites": ["g5-m06-l02"],

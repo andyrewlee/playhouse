@@ -20,15 +20,15 @@
     "16 index cards or paper slips"
   ],
   "vocabulary": [
-    {"word": "horizontal", "meaning": "Going straight across, like the x-axis or the horizon."},
+    {"word": "horizontal", "meaning": "Going straight across, like the x-axis or a floor."},
     {"word": "vertical", "meaning": "Going straight up and down, like the y-axis or a flagpole."},
     {
       "word": "vertex",
-      "meaning": "A corner of a shape, where two sides meet. More than one vertex are called vertices."
+      "meaning": "A corner of a shape, where two sides meet."
     },
     {
       "word": "unit",
-      "meaning": "The length of one jump between numbers on an axis. Distances on the plane are counted in units."
+      "meaning": "The length of one jump between numbers on an axis. Distances on the plane are counted in these."
     }
   ],
   "prerequisites": ["g5-m10-l01"],

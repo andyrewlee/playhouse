@@ -19,11 +19,11 @@
     "Paper and a pencil"
   ],
   "vocabulary": [
-    {"word": "sum", "meaning": "The answer when you add. The sum of 4 and 5 is 4 + 5."},
-    {"word": "difference", "meaning": "The answer when you subtract. The difference of 15 and 6 is 15 - 6."},
-    {"word": "product", "meaning": "The answer when you multiply. The product of 3 and 7 is 3 × 7."},
-    {"word": "quotient", "meaning": "The answer when you divide. The quotient of 24 and 6 is 24 ÷ 6."},
-    {"word": "equation", "meaning": "A number sentence with an equal sign that says two things have the same value, like 3 + 4 = 7."}
+    {"word": "sum", "meaning": "The answer when you add, such as 9 in 4 + 5 = 9."},
+    {"word": "difference", "meaning": "The answer when you subtract, such as 9 in 15 - 6 = 9."},
+    {"word": "product", "meaning": "The answer when you multiply, such as 21 in 3 × 7 = 21."},
+    {"word": "quotient", "meaning": "The answer when you divide, such as 4 in 24 ÷ 6 = 4."},
+    {"word": "equation", "meaning": "A number sentence with = that says two things have the same value, like 3 + 4 = 7."}
   ],
   "prerequisites": ["g5-m01-l02"],
   "checks": [

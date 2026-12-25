@@ -23,10 +23,10 @@
   "vocabulary": [
     {"word": "paraphrase", "meaning": "To retell one idea in your own words, keeping all of its meaning and details."},
     {"word": "summarize", "meaning": "To cut a longer part down to its main ideas, in your own words and much shorter."},
-    {"word": "quotation", "meaning": "A source's exact words, put inside quotation marks, with who said or wrote them."},
+    {"word": "quotation", "meaning": "A writer's or speaker's exact words, with marks around them and the name of who said or wrote them."},
     {"word": "plagiarism", "meaning": "Passing off someone else's words or ideas as your own, without credit."},
     {"word": "recall", "meaning": "To bring back to mind something you saw, did or learned yourself."},
-    {"word": "source list", "meaning": "The list at the end of a piece of research that names every source, each written the same way."}
+    {"word": "source list", "meaning": "The page at the end of a piece of research that names every book, website and person you used."}
   ],
   "prerequisites": ["g5-w03-l01"],
   "checks": [

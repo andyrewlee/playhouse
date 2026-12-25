@@ -24,8 +24,8 @@
   ],
   "vocabulary": [
     {"word": "quotient", "meaning": "The answer when you divide."},
-    {"word": "dividend", "meaning": "The number being divided or shared."},
-    {"word": "divisor", "meaning": "The number you divide by, such as how many groups you share into."},
+    {"word": "dividend", "meaning": "The number being shared or split up."},
+    {"word": "divisor", "meaning": "The number after the ÷ sign, such as how many groups you share into."},
     {"word": "share equally", "meaning": "Give every group the same amount, with nothing left over."}
   ],
   "prerequisites": ["g5-m04-l04", "g4-m06-l02"],

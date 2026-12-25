@@ -26,7 +26,7 @@
   "vocabulary": [
     {"word": "bar model", "meaning": "A drawing of a story with bars for the amounts, so you can see what is known and what is missing."},
     {"word": "unknown", "meaning": "The number the story asks you to find. In an equation it can be written as a box or a question mark."},
-    {"word": "same whole", "meaning": "Fractions of one thing, like parts of one pizza. You can only add the fractions if they come from the same whole or same-size wholes."}
+    {"word": "same whole", "meaning": "What two fractions must both be parts of before you can add them, such as one pizza."}
   ],
   "prerequisites": ["g5-m05-l05", "g5-m05-l04"],
   "checks": [

@@ -28,7 +28,7 @@
   "vocabulary": [
     {"word": "decimal point", "meaning": "The dot that sits between the ones place and the tenths place."},
     {"word": "tenth", "meaning": "One of 10 equal parts of a whole, written 0.1."},
-    {"word": "hundredth", "meaning": "One of 100 equal parts of a whole, written 0.01. Ten hundredths make one tenth."},
+    {"word": "hundredth", "meaning": "One of 100 equal parts of a whole, written 0.01. Ten of them make one tenth."},
     {"word": "regroup", "meaning": "Trade 10 of a place for 1 of the next bigger place, such as 10 hundredths for 1 tenth."}
   ],
   "prerequisites": ["g4-m10-l03", "g4-m04-l01"],

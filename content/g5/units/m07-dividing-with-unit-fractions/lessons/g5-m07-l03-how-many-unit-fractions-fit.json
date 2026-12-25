@@ -22,9 +22,9 @@
     "Paper and a pencil"
   ],
   "vocabulary": [
-    {"word": "dividend", "meaning": "The number being divided. In 3 ÷ (1/4), the dividend is 3, the amount you start with."},
-    {"word": "divisor", "meaning": "The number you divide by. In 3 ÷ (1/4), the divisor is 1/4, the size of each piece."},
-    {"word": "how many fit", "meaning": "One way to read a division: 3 ÷ (1/4) asks how many 1/4 pieces fit in 3."},
+    {"word": "dividend", "meaning": "The amount you start with and split up, such as the 3 in 3 ÷ (1/4)."},
+    {"word": "divisor", "meaning": "The number after the ÷ sign, such as the 1/4 in 3 ÷ (1/4). Here it is the size of each piece."},
+    {"word": "how many fit", "meaning": "One way to read a division: 3 ÷ (1/4) asks for the number of 1/4 pieces in 3."},
     {"word": "whole number", "meaning": "A counting number or zero, such as 0, 1, 2, 3, with no fraction part."}
   ],
   "prerequisites": ["g5-m07-l02", "g4-m09-l02"],
