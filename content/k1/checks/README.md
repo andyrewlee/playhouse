@@ -147,7 +147,7 @@ Others see your child in the bath, the car and the playground. Ask anyone who sp
 ## How to record
 
 - **When:** during normal sessions. Friday's games carry most of the tries. There is no check window: a unit's log stays open until each skill is secure or Pre-K 3 ends.
-- **Where:** the record table at the end of each unit check, or `k1-record-sheets.pdf` (one page per unit, two for unit 1, three for the end-of-level review). The app logs its own tries.
+- **Where:** the record table at the end of each unit check, or `k1-record-sheets.pdf` (one page per unit, two for unit 1, three for the end-of-level review). The sheets have no rows for the mixed games (X1, X2 and so on): note those in the tables here, or on the back of the sheet. The app logs its own tries.
 - **In each try box** write the date, the format (A, H or E) and the result (✓, ~ or ○). For example "3/12 H ✓".
 - **More than 5 tries?** Keep going on the back of the sheet. Secure always looks at the last 5.
 - **Status:** write emerging, developing or secure, with the date it became secure.

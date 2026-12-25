@@ -92,7 +92,7 @@
     {
       "id": "k1-u08-check-k1-u08-m4",
       "prompt": "You need: 4 pairs: two groups of blocks, 2 and 6 (or the picture cards with 2 and 6); a big and a little spoon or shoe; two strips or ribbons, one much longer; a full can and a sock. One try: 1 question for each pair, in mixed order. Game: Compare challenge. 1. Show the groups. Say: \"Which has more?\" (The 6.) 2. Show the spoons. Say: \"Which is bigger?\" 3. Show the strips. Say: \"Which is longer?\" Let your child line them up. 4. Hand over the can and the sock. Say: \"Which is heavier?\" (The can.) 5. After each one, say: \"How do you know?\" 6. Say: \"You lined them up and held them. You compared them all!\"",
-      "lookFor": "On their own: 4 of 4 right, and your child uses at least two compare words themselves (\"This one's longer\"). A little help: 4 of 4 after a reminder to line them up or hold them.",
+      "lookFor": "On their own: 4 of 4 right, and your child uses at least two compare words themselves (\"This one's longer\"). A little help: 3 or 4 right after a reminder to line them up or hold them.",
       "ifNotYet": "Not yet looks like: 2 or fewer right, even with the reminder. Secure: compare things all day. Not yet twice: one kind of compare a day, with huge differences.",
       "milestone": "Compares groups and objects using more, fewer, bigger, longer and heavier.",
       "skills": ["cc-compare-groups", "md-compare-direct"],
@@ -122,7 +122,7 @@
       "id": "k1-u08-check-x2",
       "prompt": "You need: 3 letter cards your child knows (from their name or M, S, A, T, P, I); number cards 1 to 5. One try: 3 letter names, 1 count and 1 number to find. Game: Parade count. 1. March each letter card across the table. Say: \"Who's in the parade?\" (Your child names each letter.) 2. Lay out the number cards. Say: \"How many letters marched? Find that number.\" (Your child says three and picks 3.) 3. Say: \"You named the letters and found the number 3!\"",
       "lookFor": "On their own: names all 3 letters, says three and picks the 3 card. A little help: after the keyword for a letter, or after you count the cards with your child.",
-      "ifNotYet": "Not yet looks like: names fewer than 2, or picks a numeral at random. Secure alone but not mixed: count the letters you name together on cereal boxes for a week. Not yet: letter parade one day, numerals another.",
+      "ifNotYet": "Not yet looks like: names 2 or fewer, even with the keyword, or picks a numeral at random. Secure alone but not mixed: count the letters you name together on cereal boxes for a week. Not yet: letter parade one day, numerals another.",
       "milestone": "Names 3 letters from your child's name or the letter parade, then counts them and finds the numeral 3.",
       "skills": ["abc-letter-names-upper", "cc-numeral-recognize", "cc-how-many"],
       "standards": ["RF.K.1.d", "K.CC.A.3", "K.CC.B.4.b"]

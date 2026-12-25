@@ -303,7 +303,7 @@ The rows above check one benchmark at a time. The mixed review checks that your 
 
 ## X4. Name Count (sitting 2)
 
-- **Benchmark:** Finds your child's name, names its first letter, touch-counts its letters and counts aloud past them to 10.
+- **Benchmark:** Finds your child's name, names its first letter, touch-counts its letters and counts aloud to 10.
 - **Builds toward:** RF.K.1.b, RF.K.1.d, K.CC.B.4.a, K.CC.A.1 · **Skill ids:** print-own-name, abc-letter-names-upper, cc-one-to-one, cc-rote-count
 - **Draws on:** `k1-u01-l3` My Name Is Special, `k1-u03-l2` My Name Letters, `k1-u07-m4` Count to 10, Touch to 5
 
@@ -311,7 +311,7 @@ The rows above check one benchmark at a time. The mixed review checks that your 
 
 1. **Say: "Which one says {{child_name}}?"** *They point.* **"What's the first letter?"**
 2. **Say: "How many letters are in your name? Touch each one."** For a name longer than 5 letters, count it together and note only that your child touched each once.
-3. **Say: "Keep counting all the way to 10, and we'll jump!"**
+3. **Say: "Now count all the way to 10, and we'll jump!"**
 
 - **On their own:** finds their name, names the first letter, touches each letter once, and reaches 10.
 - **A little help:** after you say the first letter's keyword, slow your child's hand, or count the first number with them.
@@ -320,7 +320,7 @@ The rows above check one benchmark at a time. The mixed review checks that your 
 
 ## X5. Shape Sort: Which Has More? (sitting 2)
 
-- **Benchmark:** Names shapes, sorts them into two groups, tells which group has more, and tells a flat card from a ball.
+- **Benchmark:** Names shapes, sorts them into two groups, and tells which group has more.
 - **Builds toward:** K.G.A.2, K.G.B.4, K.MD.B.3, K.CC.C.6 · **Skill ids:** geo-shapes-2d-name, md-sort-classify, cc-compare-groups
 - **Draws on:** `k1-u04-m1` Shape Sort, `k1-u02-m2` Square Hunt, `k1-u04-m2` More or Fewer?
 
@@ -329,9 +329,9 @@ The rows above check one benchmark at a time. The mixed review checks that your 
 1. **Say: "Circles live in this house, squares in that one. Can you put them home?"**
 2. Point to one of each. **Say: "What shape is this one?"**
 3. **Say: "Which house has more?"** *The circle house!*
-4. Hold up the ball and a circle card. **Say: "Which one is flat, and which one rolls?"**
+4. Just for talk, hold up the ball and a circle card. **Say: "Which one is flat, and which one rolls?"** Any answer is fine: Pre-K 4 teaches flat and solid.
 
-- **On their own:** all 7 sorted, both shapes named, picks the circle house, and knows the card is flat and the ball rolls.
+- **On their own:** all 7 sorted, both shapes named, and picks the circle house. The ball question isn't scored.
 - **A little help:** after you start each house with one card, touch the corners, or spread the groups out.
 - **Not yet:** one mixed pile, shapes mixed up, or picks a house at random.
 - **Formats:** hands-on, app (shape sort), everyday (sorts round and square crackers).
@@ -440,7 +440,7 @@ These are not tried, scored or made secure. Read the "Observed" tables of the un
 
 # Summary record
 
-Fill "Logs say" in week 33 from the unit records: secure, developing, emerging or not started. For any row that isn't secure, note the new tries (date, format A/H/E, result ✓/~/○) and mark it secure when the rule is met. The printable version is the last three pages of `k1-record-sheets.pdf`.
+Fill "Logs say" in week 33 from the unit records: secure, developing, emerging or not started. For any row that isn't secure, note the new tries (date, format A/H/E, result ✓/~/○) and mark it secure when the rule is met. The printable version is the last three pages of `k1-record-sheets.pdf`; it leaves out the mixed review, so note those games in the table below.
 
 | # | Benchmark part | On their own means | Draws on | Logs say | New tries | Secure? |
 |---|---|---|---|---|---|---|
@@ -490,7 +490,7 @@ Totals: literacy ____ of 14 secure. Math ____ of 21 secure. All ____ of 35.
 | X2 | Word Wonder | new words, real life, position words | 1 | | | |
 | X3 | Clap It, Find the Number, Rhyme It | syllables, numerals, rhyme | 1 | | | |
 | X4 | Name Count | your child's name, first letter, touch-counting, counting to 10 | 2 | | | |
-| X5 | Shape Sort: Which Has More? | shapes, flat or solid, sorting, comparing | 2 | | | |
+| X5 | Shape Sort: Which Has More? | shapes, sorting, comparing | 2 | | | |
 | X6 | Snack Pattern, Then One More | patterns, one more | 2 | | | |
 | X7 | Tell It With Toys, Then Compare | retelling, characters, comparing size | 2 | | | |
 | X8 | Draw, Tell, Read It Back, Count | drawing and telling, pretend reading, counting | 3 | | | |

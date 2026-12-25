@@ -4,7 +4,7 @@ Weeks 9 to 12. Each skill comes back in review on the schedule (same day, 1, 3, 
 
 **Movement game:** Red Light, Green Light with big red and green cards. **Feeling focus:** mad. **Calm practice:** the Turtle Technique starts this unit (stop, tuck in your shell, take 3 breaths, come out), practiced once a day while calm.
 
-**Gather for the whole unit:** `syllable-cards`, `shape-cards`, `name-cards`, `letter-tiles`, `big-little-cards`, `dot-cards`, `counters`, `counting-mats`, a picture book your child knows well, 3 blocks in different colors, a 4 to 6 piece puzzle, 5 small toy animals, big paper and a fat crayon.
+**Gather for the whole unit:** `syllable-cards`, `shape-cards`, `name-cards`, `letter-tiles`, `big-little-cards`, `dot-cards`, `counters`, `counting-mats`, a picture book your child knows well, 6 blocks (two sets of 3 colors), a 4 to 6 piece puzzle, 5 small toy animals, big paper and a fat crayon.
 
 The cards named like `this` are on the unit page, under the cards to print.
 
@@ -15,9 +15,9 @@ The cards named like `this` are on the unit page, under the cards to print.
 - **Skill:** Claps the syllables in 1- and 2-syllable animal names.
 - **Builds toward:** RF.K.2.b · **Skill ids:** pa-syllable-count
 - **Materials:** `syllable-cards`: dog, monkey, duck, turtle, rabbit.
-- **One try:** your child's name, then 4 animal names, 5 words in all (research "clap it" check).
+- **One try:** your child's name, then any 4 of the animals, 5 words in all. Dog and duck get 1 clap; monkey, turtle and rabbit get 2.
 
-**Game: Animal parade.** Clap your child's name together first.
+**Game: Animal parade.** Your child claps their own name first.
 
 1. Show one card at a time. **Say: "Here comes the... turtle! Your turn to clap it."** *Your child claps 2 times.*
 2. Watch the claps, not the words.
@@ -216,7 +216,7 @@ These two games put two of this unit's skills together in one task. Play each on
 - **Builds toward:** RL.K.3, RF.K.2.b · **Skill ids:** rc-story-elements, pa-syllable-count
 - **Draws on:** `k1-u03-l3` Who and Where?, `k1-u03-l1` Clap the Animal Names
 - **Materials:** the book of the week (your child has heard it twice).
-- **One try:** 2 characters: name one, clap one.
+- **One try:** 2 characters. For each one, your child says who it is, then claps the name.
 
 **Game: Story clap.** Read as usual. On a page with an animal:
 

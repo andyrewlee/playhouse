@@ -34,7 +34,7 @@ This is not a test. It's a few short games you play in week 16 while you quietly
 
 ### k2-u04-c03: Names F f and L l and says their sounds
 **Lessons:** k2-u04-l02 · **Builds toward:** RF.K.1d, RF.K.3a
-**The game:** Feed the Garden Rabbit or Flour Tray Letters. Mix letter cards F, f, L, l with t, i and o.
+**The game:** Feed the Garden Rabbit or Flour Tray Letters. Mix letter cards F, f, L, l with t, i and o. On the little letter cards, fold the picture under so it can't be seen.
 **Prompt:** Point to each card. "What's this letter? What does it say?"
 - **Got it:** Names all 4 and says /f/ and /l/ (a small "uh" is fine for now). **Next:** Keep f and l in the daily "letter of the day" and the Letter Garden mix. Add them to Unit 5 warm-ups.
 - **Almost:** Names the letters but needs the key picture (fish, lion) for the sound, or calls l "one" or "I." **Next:** Always pair the card with its key picture for a week, then cover the picture and check again. Hunt for f and l on food boxes.
@@ -42,7 +42,7 @@ This is not a test. It's a few short games you play in week 16 while you quietly
 
 ### k2-u04-c04: Names E e and R r and says their sounds
 **Lessons:** k2-u04-l03 · **Builds toward:** RF.K.1d, RF.K.3a, RF.K.3b
-**The game:** Letter Garden. Plant e, E, r, R with i, a and n.
+**The game:** Letter Garden. Plant e, E, r, R with i, a and n. On the little letter cards, fold the picture under so it can't be seen.
 **Prompt:** "Pull the flower that says /e/, like *egg*." Then "/r/, like *rabbit*." Then point to E, e, R, r: "What's this letter? What does it say?"
 - **Got it:** Names all 4, says /e/ (not "ee") and /r/, and pulls the right flower, including e versus i. **Next:** Keep e and r in the mix. In Unit 5, u joins the short vowels (a, i, o, e, u).
 - **Almost:** Names them but gives "ee" (the name) for e's sound, or mixes /e/ and /i/. **Next:** Use *egg* every time: "Egg, /e/." Compare *egg* and *it* in the mirror (the jaw drops more for "eh"). Play Letter Garden with just e, i and r.
@@ -50,7 +50,7 @@ This is not a test. It's a few short games you play in week 16 while you quietly
 
 ### k2-u04-c05: Hears /f/, /l/, /e/ and /r/ at the start of words
 **Lessons:** k2-u04-l02, k2-u04-l03 · **Builds toward:** RF.K.2d (first sounds), RF.K.3a
-**The game:** Feed the Garden Rabbit with 8 picture cards: fish, fork, lion, leaf, egg, elephant, rabbit, rocket. Lay out the f, l, e and r letter cards.
+**The game:** Feed the Garden Rabbit with 8 picture cards: fish, fork, lion, leaf, egg, elephant, rabbit, rocket. Lay out the f, l, e and r letter cards. On the little letter cards, fold the picture under so it can't be seen.
 **Prompt:** Name each picture first. "Fish. What's the first sound in *fish*? Which letter makes that sound?"
 - **Got it:** Says the first sound and points to the right letter for 7 or 8 of the 8. **Next:** Ask for words without pictures ("What's the first sound in *lunch*?") and add older letters to the mix.
 - **Almost:** Says the first sound but picks the wrong letter sometimes, or gets 5 or 6 of 8. **Next:** Sort with only 2 letters at a time (f and l, then e and r), then mix all 4.

@@ -4,7 +4,7 @@ Weeks 29 to 32. Each skill comes back in review on the schedule (same day, 1, 3,
 
 **Movement game:** Red Light, Green Light where your child holds the cards. **Feeling focus:** all four feelings. **Calm practice:** the turtle, once a day while calm.
 
-**Gather for the whole unit:** `letter-cards`, `counters`, `counting-mats`, `numeral-cards`, `dot-cards`, `rhyme-cards`, `syllable-cards`, `shape-pieces`, your child's My Book About Me, `pattern-strips`, `name-cards`, `more-fewer-cards`, `big-little-cards`, `long-short-strips`, paper and a fat crayon.
+**Gather for the whole unit:** `letter-cards`, `counters`, `counting-mats`, `numeral-cards`, `dot-cards`, `rhyme-cards`, `syllable-cards`, `shape-pieces`, your child's My Book About Me, `pattern-strips`, `name-cards`, `more-fewer-cards`, `big-little-cards`, `long-short-strips`, a full can and a sock, a shoe, a jacket, a toothbrush, a cup and a spoon, 3 red and 2 blue blocks, a toy robot, paper and a fat crayon.
 
 The cards named like `this` are on the unit page, under the cards to print.
 
@@ -159,7 +159,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 2. **Say: "You lined them up and held them. You compared them all!"**
 
 - **On their own:** 4 of 4 right, and they use at least two compare words themselves (*"This one's longer"*).
-- **A little help:** 4 of 4 after a reminder to line them up or hold them.
+- **A little help:** 3 or 4 right after a reminder to line them up or hold them.
 - **Not yet:** 2 or fewer right, even with the reminder.
 - **Formats:** App: tap more, bigger, longer, heavier. Hands-on: Compare challenge. Everyday: "My shoe is bigger than yours!"
 - **What next:** Secure: compare things all day. Not yet twice: one kind of compare a day, with huge differences.
@@ -226,7 +226,7 @@ These two games put two of this unit's skills together in one task. Play each on
 
 - **On their own:** names all 3 letters, says three and picks the 3 card.
 - **A little help:** after the keyword for a letter, or after you count the cards with your child.
-- **Not yet:** names fewer than 2, or picks a numeral at random.
+- **Not yet:** names 2 or fewer, even with the keyword, or picks a numeral at random.
 - **Formats:** Hands-on: parade count. Everyday: names letters on a sign and says how many.
 - **What next:** Secure alone but not mixed: count the letters you name together on cereal boxes for a week. Not yet: letter parade one day, numerals another.
 

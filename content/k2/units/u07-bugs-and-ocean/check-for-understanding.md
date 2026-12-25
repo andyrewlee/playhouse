@@ -20,14 +20,14 @@ Use this in week 28 (and any time before, as you notice things). It is **not a t
 - **Not yet:** says only the first sound, or points by chance. **Next:** go back to onset and rime ("/m/... ap"), with 2 pictures, for a week, then split the rime ("/m/... /a/ /p/").
 
 ## c02. Names Q and X and gives their sounds (k2-u07-l02, RF.K.1d, RF.K.3a)
-**Play:** Fox in a Box. Pull out letter cards Q, q, X, x (put the u card next to q).
+**Play:** Fox in a Box. Pull out letter cards Q, q, X, x (put the u card next to q). On the little letter cards, fold the picture under so it can't be seen.
 **Say:** "What's this letter? What does it say?" Then hold up fox, cup and bed: "Which one ends with ksss?"
 - **Got it:** names all 4 cards, says /kw/ for qu and /ks/ for x, picks fox. **Next:** add q and x to the letter-of-the-day routine.
 - **Almost:** names the letters but needs the queen or fox picture to remember the sounds. **Next:** keep the q and x letter cards (with pictures) in the warm-up flash pile for 2 weeks.
 - **Not yet:** mixes up the names. **Next:** one letter at a time: play Queen Says Quick for q one week and Fox in a Box for x the next.
 
 ## c03. Tells b, d, p and q apart (k2-u07-l03, RF.K.1d)
-**Play:** Tricky Twins Treasure Sort, or the ocean letter hunt. Mix lowercase b, d, p and q, two of each (8 cards).
+**Play:** Tricky Twins Treasure Sort, or the ocean letter hunt. Write lowercase b, d, p and q on slips of paper, two of each (8 slips), with a line under each letter to show which way is up. Mix them.
 **Say:** "What's this one?" (Let your child use bed hands or air-writing to check.)
 - **Got it:** names 7 or 8 of 8, often checking with a cue. **Next:** a 30-second bed-hands check in a warm-up every week or two.
 - **Almost:** b and d right but p and q mixed (or the reverse), or 5 to 6 of 8. **Next:** practice the pair that's mixed, with its cue, in a few warm-ups.
@@ -49,7 +49,7 @@ Use this in week 28 (and any time before, as you notice things). It is **not a t
 
 ## c11. Finds out with a book and by looking, then answers the question (k2-u07-l09, W.K.7, W.K.8)
 **Play:** Bug Research Team, with your team page or a new question ("Where do ants live?").
-**Say:** point to the team page: "What did our team want to find out? What did we find in the book? What did we find when we looked outside? So, what do bugs eat?"
+**Say:** point to the team page: "What did our team want to find out? What did we find in the book? What did we find when we looked outside? So, what do bugs eat?" Then: "Show me the part you drew."
 - **Got it:** says the question, recalls at least 2 facts (one from the book, one from looking), uses them to answer, and tells or points to the part of the page they drew. **Next:** let your child pick the question for the next team project.
 - **Almost:** recalls one fact, or needs the page or a picture to remember. **Next:** look back at the page together each day this week and ask "What did we find out?"
 - **Not yet:** talks about bugs but does not connect it to the question. **Next:** do a very short project with one question and one source ("Does the cat drink water? Let's watch."), then ask the question again right away.
@@ -106,8 +106,8 @@ These two games put two skills from this unit into one task. Play them last, wit
 
 ### k2-u07-m2: Sorts b and d cards and tells which pile has more
 **Lessons:** k2-u07-l03, k2-u07-l06 **Builds toward:** RF.K.1d, K.CC.6
-**Game:** "Tricky Twins Count." Write b on 4 slips of paper and d on 3, then mix them: b, d, b, b, d, b, d.
-**Say:** "Sort the twins: b here, d there. Which pile has more? How do you know?"
+**Game:** "Tricky Twins Count." Write b on 4 slips of paper and d on 3, with a line under each letter to show which way is up. Mix them: b, d, b, b, d, b, d.
+**Say:** "Sort the twins: b here, d there. What letter is each pile? Which pile has more? How do you know?"
 - **Got it:** Sorts all 7, names b and d, and says the b pile has more because 4 is more than 3 (or by matching).
 - **Almost:** Sorts after you show the bat-and-ball hand trick, or compares after you line the piles up.
 - **Not yet:** Mixes b and d, or picks a pile without counting or matching.

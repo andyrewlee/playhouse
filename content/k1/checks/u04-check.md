@@ -4,7 +4,7 @@ Weeks 13 to 16. Each skill comes back in review on the schedule (same day, 1, 3,
 
 **Movement game:** Red Light, Green Light plus slow and fast walking. **Feeling focus:** scared. **Calm practice:** the turtle, once a day while calm.
 
-**Gather for the whole unit:** `rhyme-cards`, `shape-cards`, `letter-cards`, `more-fewer-cards`, `sequence-cards`, `pattern-strips`, `stroke-cards`, `counters`, `counting-mats`, a teddy, big paper and a fat crayon.
+**Gather for the whole unit:** `rhyme-cards`, `shape-cards`, `letter-cards`, `more-fewer-cards`, `sequence-cards`, `pattern-strips`, `stroke-cards`, `counters`, `counting-mats`, a teddy, 5 plates or sheets of paper, a clean sock, 8 crackers, big paper and a fat crayon.
 
 The cards named like `this` are on the unit page, under the cards to print.
 
@@ -15,7 +15,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 - **Skill:** Says whether two spoken words rhyme with a thumbs up or down.
 - **Builds toward:** RF.K.2.a · **Skill ids:** pa-rhyme-recognize
 - **Materials:** `rhyme-cards` (to show after each pair); a teddy.
-- **One try:** 5 word pairs, mixed, for example cat-hat, frog-sun, cake-snake, mouse-fish, goat-boat. Change the pairs each try.
+- **One try:** 5 word pairs, mixed, for example bee-tree, frog-sun, cake-snake, mouse-fish, goat-boat. Change the pairs each try.
 
 **Game: Teddy's rhyme game.** Teddy says two words; thumbs up if they rhyme, thumbs down if they don't.
 
@@ -34,14 +34,14 @@ The cards named like `this` are on the unit page, under the cards to print.
 
 - **Skill:** Sorts circles, squares and triangles into groups and meets the rectangle.
 - **Builds toward:** K.G.A.2, K.MD.B.3 · **Skill ids:** geo-shapes-2d-name, md-sort-classify
-- **Materials:** `shape-cards`: 2 circles, 2 squares, 2 triangles (usual positions, mixed sizes and colors), 2 rectangles, plus one turned triangle and one not-triangle for play.
+- **Materials:** `shape-cards`: 2 circles, 2 squares, 2 triangles (usual positions, mixed sizes and colors), 2 rectangles, plus one turned triangle and one not-triangle for play; 3 plates or sheets of paper with a circle, a square and a triangle drawn on them.
 - **One try:** 6 cards into 3 shape houses, then "Show me the rectangle" with 2 cards.
 
-**Game: Shape houses.** Put one of each shape down as the "house".
+**Game: Shape houses.** The 3 plates are the houses.
 
 1. **Say: "Every shape wants to go home. Where does this one live?"** Let your child sort without correcting.
 2. **Say: "Let's check each house."** Strays your child moves themselves count.
-3. Show a rectangle and a square. **Say: "This long one is a rectangle. Show me the rectangle."**
+3. Show a rectangle and a square. **Say: "One of these is a rectangle. Show me the rectangle."**
 4. **Say: "You put every triangle in the triangle house!"**
 
 - **On their own:** at least 5 of 6 in the right house, and they point to the rectangle. Saying "rectangle" is not needed yet: knowing the word is the Pre-K 3 goal.
@@ -60,7 +60,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 **Game: Letter friends.** Say each letter as name, sound and keyword: "M, /mmm/, moon." "S, /sss/, sun."
 
 1. Lay out M and S. **Say: "Show me M."** Then **"Show me S."** Shuffle between.
-2. Hold one up. **Say: "What's this letter called?"** *M!*
+2. Hold up M, then S. For each, **say: "What's this letter called?"**
 3. **Say: "You know M! M, /mmm/, moon."**
 
 - **On their own:** 2 of 2 finds and names both letters.
@@ -78,9 +78,9 @@ The cards named like `this` are on the unit page, under the cards to print.
 
 **Game: Which plate has more?**
 
-1. **Say: "Which plate has more strawberries?"** *Your child points.*
+1. The cards are the plates. Lay down 1 apple and 5 apples. **Say: "Which plate has more apples?"** *Your child points.*
 2. Do a second pair.
-3. With your help, put a bear next to each one on both plates. **Say: "Look, this one has extras. It has more!"**
+3. Together, put a counter on every picture on the card with fewer, then move those counters onto the other card. **Say: "Look, this one has extras. It has more!"**
 
 - **On their own:** 2 of 2 "more" picks right.
 - **A little help:** right after you spread the groups out so your child can see them clearly.

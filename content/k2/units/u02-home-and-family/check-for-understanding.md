@@ -1,6 +1,6 @@
 # Unit 2 check for understanding: Home & Family
 
-This is not a test, and your child should never feel tested. It is a way for you to notice what your child can do now, so you know what to play next. Do it in week 8 over two short game days. The games are grouped below under **Picnic Day** (literacy, c01 to c05, c12 and c13) and **Family Game Night** (math, c06 to c11), but play them mixed, following the mixed order below. Each game takes about 15 minutes. If your child is tired, hungry or upset, stop and try another day; a bad day tells you nothing about what your child knows.
+This is not a test, and your child should never feel tested. It is a way for you to notice what your child can do now, so you know what to play next. Do it in week 8 over two short game days. The games are grouped below under **Picnic Day** (literacy, c01 to c05, c12 and c13) and **Family Game Night** (math, c06 to c11), but play them mixed, following the mixed order below. Each day's games take about 15 minutes. If your child is tired, hungry or upset, stop and try another day; a bad day tells you nothing about what your child knows.
 
 **How to run it**
 - Play each task as a game, in the order that feels natural. You can also mark an item any time you saw it during the unit, as long as your child did it without help.
@@ -29,7 +29,7 @@ Spread a blanket on the floor with Rhyme Bear, a basket of picture and letter ca
 ### k2-u02-c02: Names P and I and says their sounds
 **Lessons:** k2-u02-l02 · **Standards:** RF.K.1d, RF.K.3a, RF.K.3b, RF.K.2d
 **Task:** Pack the letter cards: name each and say its sound.
-**Materials:** letter cards P, p, I, i mixed with m and s.
+**Materials:** letter cards P, p, I, i mixed with m and s. On the little letter cards, fold the picture under so it can't be seen.
 **Say:** (pointing to one card at a time, in mixed order) "What letter is this? What sound does it make?" Then show the pig and iguana picture cards: "Which letter does pig start with? Iguana?"
 - **Got it:** right name and sound for at least 5 of the 6 cards, and matches pig to p. **Next:** spot p and i in signs and books; keep both in the letter bag warm-ups.
 - **Almost:** names them but needs the tissue (puff) or itch cue for a sound, or says "eye" for i and fixes it with the cue. **Next:** Letter Bakery with p and i; cue first, then wait before cueing.
@@ -38,7 +38,7 @@ Spread a blanket on the floor with Rhyme Bear, a basket of picture and letter ca
 ### k2-u02-c03: Names N and C and says their sounds
 **Lessons:** k2-u02-l03 · **Standards:** RF.K.1d, RF.K.3a
 **Task:** Pack more letter cards.
-**Materials:** letter cards N, n, C, c mixed with p and i; picture cards nest and cat.
+**Materials:** letter cards N, n, C, c mixed with p and i; picture cards nest and cat. On the little letter cards, fold the picture under so it can't be seen.
 **Say:** "What letter is this? What sound does it make?" Then: "Which letter does nest start with? Cat?"
 - **Got it:** right name and sound for at least 5 of the 6 cards, without saying /s/ for C. **Next:** Pantry Letter Hunt for all eight unit letters.
 - **Almost:** names them but needs the nose or cookie cue, or says /s/ for C and fixes it with the cue. **Next:** use the cookie-bite cue every time C comes up; play the Sound Jump game from l03 Day 2.
@@ -65,7 +65,7 @@ Spread a blanket on the floor with Rhyme Bear, a basket of picture and letter ca
 ### k2-u02-c12: Still knows the Unit 1 letters (later look)
 **Lessons:** k2-u01-l02, k2-u01-l03 · **Standards:** RF.K.1d, RF.K.3a, RF.K.3b
 **Task:** Pack the last letter cards.
-**Materials:** letter cards M, m, S, s, A, a, T, t in mixed order.
+**Materials:** letter cards M, m, S, s, A, a, T, t in mixed order. On the little letter cards, fold the picture under so it can't be seen.
 **Say:** "These letters came with us from Unit 1. What letter? What sound?"
 - **Got it:** names 7 of 8 cards and gives /m/, /s/, /a/, /t/. **Next:** these are now review-only; keep them in the letter bag.
 - **Almost:** names them but misses one sound, often /a/. **Next:** add the missed letter to every warm-up this week, with its picture (apple).

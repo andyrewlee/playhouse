@@ -20,7 +20,7 @@
   "checks": [
     {
       "id": "k1-u02-check-k1-u02-l1",
-      "prompt": "You need: two nursery rhymes your child knows well, for example \"Twinkle, Twinkle, Little Star\" and \"Humpty Dumpty\". One try: 4 pauses at a rhyming word across 2 rhymes. Game: The rhyme that forgot its words. Sing it once together, then again with pauses and a big \"what comes next?\" face. 1. Say: \"Twinkle, twinkle, little star, how I wonder what you...\" (are!) 2. Say: \"Up above the world so high, like a diamond in the...\" (sky!) 3. Say: \"Humpty Dumpty sat on a wall, Humpty Dumpty had a great...\" (fall!) 4. Say: \"You filled in the missing word. Sky and high sound alike at the end!\"",
+      "prompt": "You need: two nursery rhymes your child knows well, for example \"Twinkle, Twinkle, Little Star\" and \"Humpty Dumpty\". One try: 4 pauses at a rhyming word across 2 rhymes. Game: The rhyme that forgot its words. Sing it once together, then again with pauses and a big \"what comes next?\" face. 1. Say: \"Twinkle, twinkle, little star, how I wonder what you...\" (are!) 2. Say: \"Up above the world so high, like a diamond in the...\" (sky!) 3. Say: \"Humpty Dumpty sat on a wall, Humpty Dumpty had a great...\" (fall!) 4. Say: \"All the king's horses and all the king's men couldn't put Humpty together...\" (again!) 5. Say: \"You filled in the missing word. Sky and high sound alike at the end!\"",
       "lookFor": "On their own: fills in 3 of 4 words. A close word that fits the rhyme counts. A little help: 3 of 4 after you start the word (\"sk...\") or do the hand motions.",
       "ifNotYet": "Not yet looks like: stays quiet or sings a word that doesn't fit. Quiet is common: some children join in only after many repeats. Secure: keep pausing in songs every day. Not yet twice: repeat the same 2 rhymes daily for a week, with motions. Rhyme finish comes back in Unit 5.",
       "milestone": "Joins in familiar nursery rhymes and fills in a missing rhyming word.",
@@ -110,8 +110,8 @@
     {
       "id": "k1-u02-check-x2",
       "prompt": "You need: 3 bear counters to put down, one per clap (optional). One try: 2 sentences: \"Dogs bark.\" and \"I like cake.\" Game: Clap and count. 1. Say: \"Let's clap my words: Dogs. Bark.\" Clap slowly together, one clap per word. 2. Say: \"How many claps?\" (Two!) Your child can put a bear down for each clap if they want. 3. Do it again with \"I like cake.\" (Three!) 4. Say: \"You clapped each word and counted the claps!\"",
-      "lookFor": "On their own: the right number of claps for both sentences, and says 2 and 3 without counting again. A little help: right after a bear for each clap, or after you clap with your child a second time.",
-      "ifNotYet": "Not yet looks like: claps many times or says a number at random, even with bears. Secure alone but not mixed: clap-and-count one short sentence a day at meals. Not yet: clap only for a week, then add the bears.",
+      "lookFor": "On their own: claps along with you for both sentences, and says 2 and 3 without counting again. Only the \"how many?\" is scored; clapping words is still just for fun in Pre-K 3. A little help: right after you put down a bear for each clap, or after you clap with your child a second time.",
+      "ifNotYet": "Not yet looks like: says a number at random, even with bears. Secure alone but not mixed: clap-and-count one short sentence a day at meals. Not yet: clap only for a week, then add the bears.",
       "milestone": "Claps the words in a short sentence, then says how many claps there were.",
       "skills": ["pa-word-awareness", "cc-cardinality", "cc-how-many"],
       "standards": ["RF.K.2.b", "K.CC.B.4.b", "K.CC.B.5"]

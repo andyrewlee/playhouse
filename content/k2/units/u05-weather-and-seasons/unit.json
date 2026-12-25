@@ -43,7 +43,7 @@
     },
     {
       "id": "k2-u05-c02",
-      "prompt": "Lay out 8 letter cards: B, b, U, u, m, s, a, t. Point (or shine a flashlight) on B, b, U and u, one at a time, mixed in with the others. Say: 'What's this letter? What sound does it make?' Then show 4 pictures one at a time and name each: ball, umbrella, bear, up (an arrow pointing up). Say: 'Find the letter it starts with.'",
+      "prompt": "Lay out 8 letter cards: B, b, U, u, m, s, a, t. On the little letter cards, fold the picture under so it can't be seen. Point (or shine a flashlight) on B, b, U and u, one at a time, mixed in with the others. Say: 'What's this letter? What sound does it make?' Then show 4 pictures one at a time and name each: ball, umbrella, bear, up (an arrow pointing up). Say: 'Find the letter it starts with.'",
       "lookFor": "B and b say /b/, as in ball. U and u say the first sound in umbrella (not 'you'). Ball and bear go with b, umbrella and up with u. Got it: names B, b, U and u, gives both sounds, and matches at least 3 of the 4 pictures.",
       "ifNotYet": "Go back to Meet B and U (k2-u05-l02). Do one letter at a time with a real thing, a ball for b and an umbrella for u, for 2 minutes a day.",
       "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.3.b"],
@@ -68,7 +68,7 @@
     },
     {
       "id": "k2-u05-c03",
-      "prompt": "Put the cards K and k on a paper kite and the cards J and j on a jar. Point to each letter. Say: 'What's this letter?' Then hand over 5 pictures one at a time and name each: key, jet, king, juice, cat. Say: 'Kite or jar? Tell me the first sound.' Last, put out the cards c, m and s and point to k. Say: 'Which other letter says /k/ too?'",
+      "prompt": "Put the cards K and k on a paper kite and the cards J and j on a jar. Point to each letter. Say: 'What's this letter?' Then hand over 5 pictures one at a time and name each: key, jet, king, juice, cat. Say: 'Kite or jar? Tell me the first sound.' Last, put out the cards c, m and s with their pictures folded under, and point to k. Say: 'Which other letter says /k/ too?'",
       "lookFor": "Kite: key, king and cat (all start with /k/; cat is spelled with c but has the same sound). Jar: jet and juice (/j/). The other /k/ letter is c. Got it: names K, k, J and j, puts at least 4 of the 5 pictures in the right place, and says c.",
       "ifNotYet": "Go back to Meet K and J (k2-u05-l03). Teach K alone for a week with a real key, then J with a jar.",
       "standards": ["RF.K.1.d", "RF.K.3.a"],
@@ -128,7 +128,7 @@
     },
     {
       "id": "k2-u05-c13",
-      "prompt": "Mix these 16 little letter cards: m, s, a, t, p, i, n, c, o, d, g, h, f, l, e, r. Flip them one at a time, about 2 seconds each. Say: 'Name and sound, as fast as you can!'",
+      "prompt": "Mix these 16 little letter cards: m, s, a, t, p, i, n, c, o, d, g, h, f, l, e, r. On the little letter cards, fold the picture under so it can't be seen. Flip them one at a time, about 2 seconds each. Say: 'Name and sound, as fast as you can!'",
       "lookFor": "Vowel sounds: a as in apple, i as in iguana, o as in octopus, e as in egg. c says /k/ and g says /g/ as in goat. Got it: at least 12 names and at least 10 sounds right out of 16.",
       "ifNotYet": "Go back to the lesson for each missed letter: m, s Meet M and S (k2-u01-l02); a, t Meet A and T (k2-u01-l03); p, i Meet P and I (k2-u02-l02); n, c Meet N and C (k2-u02-l03); o, d Meet O and D (k2-u03-l02); g, h Meet G and H (k2-u03-l03); f, l Meet F and L (k2-u04-l02); e, r Meet E and R (k2-u04-l03). Do 2 letters a week, one short game a day.",
       "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.3.b"],

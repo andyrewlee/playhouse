@@ -21,7 +21,7 @@
   "checks": [
     {
       "id": "k1-u03-check-k1-u03-l1",
-      "prompt": "You need: syllable cards: dog, monkey, duck, turtle, rabbit. One try: your child's name, then 4 animal names, 5 words in all (research \"clap it\" check). Game: Animal parade. Clap your child's name together first. 1. Show one card at a time. Say: \"Here comes the... turtle! Your turn to clap it.\" (Your child claps 2 times.) 2. Watch the claps, not the words. 3. Say: \"You clapped rab-bit. Two claps!\"",
+      "prompt": "You need: syllable cards: dog, monkey, duck, turtle, rabbit. One try: your child's name, then any 4 of the animals, 5 words in all. Dog and duck get 1 clap; monkey, turtle and rabbit get 2. Game: Animal parade. Your child claps their own name first. 1. Show one card at a time. Say: \"Here comes the... turtle! Your turn to clap it.\" (Your child claps 2 times.) 2. Watch the claps, not the words. 3. Say: \"You clapped rab-bit. Two claps!\"",
       "lookFor": "On their own: 4 of 5 words with the right number of claps. A little help: 4 of 5 after you say the parts slowly (\"mon... key\") without clapping.",
       "ifNotYet": "Not yet looks like: one clap for every word, or many fast claps, even with slow parts. Secure: clap names at meals. Not yet twice: clap with your child, stomp or jump the parts, and use only names they know best. Syllables come back in Units 6 and 8.",
       "milestone": "Claps the syllables in 1- and 2-syllable animal names.",
@@ -120,7 +120,7 @@
     },
     {
       "id": "k1-u03-check-x2",
-      "prompt": "You need: the book of the week (your child has heard it twice). One try: 2 characters: name one, clap one. Game: Story clap. Read as usual. On a page with an animal: 1. Say: \"Who is this?\" (The monkey!) 2. Say: \"Let's clap it. How many claps?\" (Mon-key: two!) 3. Do it once more on another page. 4. Say: \"You knew who it was, and you clapped the name!\"",
+      "prompt": "You need: the book of the week (your child has heard it twice). One try: 2 characters. For each one, your child says who it is, then claps the name. Game: Story clap. Read as usual. On a page with an animal: 1. Say: \"Who is this?\" (The monkey!) 2. Say: \"Let's clap it. How many claps?\" (Mon-key: two!) 3. Do it once more on another page. 4. Say: \"You knew who it was, and you clapped the name!\"",
       "lookFor": "On their own: names both characters and claps both names right. A little help: names them with a choice of two, or claps after you say the parts slowly.",
       "ifNotYet": "Not yet looks like: no name even with a choice, or one clap for every word. Secure alone but not mixed: clap one character's name at every story this week. Not yet: answer who, then clap animal cards, on different days.",
       "milestone": "Answers \"Who is this?\" about a story picture, then claps the character's name.",

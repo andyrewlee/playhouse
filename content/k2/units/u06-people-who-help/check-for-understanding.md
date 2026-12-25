@@ -34,7 +34,7 @@ This is not a test. It is a few short games in week 24 (and moments you notice d
 ### c03. Names and sounds of W and V
 **Lessons:** k2-u06-l02 · **CCSS:** RF.K.1d, RF.K.3a
 **Play:** Mail Carrier Letter Delivery with a pile of letter cards.
-**You need:** letter cards W, w, V, v mixed with 4 known letters; picture cards web and van
+**You need:** letter cards W, w, V, v mixed with 4 known letters; picture cards web and van. On the little letter cards, fold the picture under so it can't be seen.
 **Say:** (point to each card) "Who's this letter? What does it say?" Then hold up the web and van pictures: "Which letter does web start with? Van?"
 - **Got it:** names all 4 cards and says /w/ and /v/, and matches web to w and van to v. **Next:** keep W and V in "letter of the day."
 - **Almost:** knows V but not W (W's name doesn't hold its sound), or needs the key picture. **Next:** use the "round lips, /w/, web" cue daily for a week and replay the mail sort.
@@ -43,7 +43,7 @@ This is not a test. It is a few short games in week 24 (and moments you notice d
 ### c04. Names and sounds of Y and Z
 **Lessons:** k2-u06-l03 · **CCSS:** RF.K.1d, RF.K.3a
 **Play:** Yes or Buzz, then letter cards.
-**You need:** letter cards Y, y, Z, z mixed with 4 known letters; picture cards yarn and zebra
+**You need:** letter cards Y, y, Z, z mixed with 4 known letters; picture cards yarn and zebra. On the little letter cards, fold the picture under so it can't be seen.
 **Say:** (point to each card) "Who's this letter? What does it say?" Then: "Which letter does yarn start with? Zebra?"
 - **Got it:** names all 4 cards, says /y/ and /z/, and matches yarn to y and zebra to z. **Next:** keep Y and Z in "letter of the day"; find them in signs and books.
 - **Almost:** knows Z but says /w/ for Y, or calls little y "v." **Next:** use the hooks "smile, /y/, yes!" and "little y has a tail." Replay "Yes or Buzz."
@@ -71,7 +71,7 @@ This is not a test. It is a few short games in week 24 (and moments you notice d
 **Lessons:** k2-u06-l09 · **CCSS:** SL.K.3, L.K.1d
 **Play:** Reporter, with a toy microphone or a spoon.
 **You need:** a toy helper (a doll or stuffed animal) and a picture of a helper at work, or a picture book page; a second stuffed animal
-**Say:** "Here is a firefighter. You are the reporter. Ask the firefighter something you want to find out." Then: "Your shoe is untied and you can't tie it. What can you ask me?" Last, say one line in your own voice ("I like muffins!") and make the stuffed animal say one in a squeaky voice ("I'm sleepy!"). After each: "Who is talking?"
+**Say:** "Here is a firefighter. You are the reporter. Ask the firefighter something you want to find out." Answer, then: "Ask one more question." Then: "Your shoe is untied and you can't tie it. What can you ask me?" Last, say one line in your own voice ("I like muffins!") and make the stuffed animal say one in a squeaky voice ("I'm sleepy!"). After each: "Who is talking?"
 - **Got it:** asks 2 real questions with a question word (who, what, where, when, why or how) that fit the helper, listens to your answer, asks for help in words ("Can you help me tie my shoe?"), and names or points to who said each line. **Next:** at story time, let your child ask the first question about the pictures, and stop at a line in a character's voice: "Who said that?"
 - **Almost:** asks one question, tells instead of asks ("The truck is red"), or gets one of the two speakers. **Next:** start the question for them ("What ..." or "Where ...") and let them finish it; play Reporter at dinner with one family member; read story lines in two very different voices and ask "Whose voice was that?"
 - **Not yet:** points or says one word instead of asking, or can't yet say who is talking. **Next:** model it with puppets: one puppet asks "Where is my hat?" and your child helps the other puppet answer, then asks "Which puppet talked?"; praise every try at a question this week.
@@ -135,7 +135,7 @@ This is not a test. It is a few short games in week 24 (and moments you notice d
 ### c12. Holds more
 **Lessons:** k2-u06-l08 · **CCSS:** K.MD.1, K.MD.2
 **Play:** Kitchen Pour Station.
-**You need:** a tray, dry rice or water, a small cup and a bowl, a tall thin glass and a wide bowl
+**You need:** a tray, dry rice or water, a small cup and a bowl, a tall thin glass and a wide bowl that holds more than the glass (check this first)
 **Say:** "Which one holds more? Show me how you can find out." (Do the cup and bowl, then the tall glass and wide bowl.)
 - **Got it:** pours (or counts scoops) to compare and says which holds more, including when the taller one holds less. **Next:** count scoops to fill 3 containers and order them.
 - **Almost:** gets the cup and bowl right but picks the tall glass without testing, then fixes it after pouring. **Next:** more pouring play at bath time with containers of different shapes.

@@ -4,7 +4,7 @@ Weeks 25 to 28. Each skill comes back in review on the schedule (same day, 1, 3,
 
 **Movement game:** freeze dance with a picture pose card. **Feeling focus:** all four feelings. **Calm practice:** the turtle, once a day while calm.
 
-**Gather for the whole unit:** `rhyme-cards`, `shape-cards`, real print (a cereal box, a book cover, junk mail), a teddy and a box, `position-cards`, `story-props` or `sequence-cards`, `counters` in 2 colors, `color-sort-mats`, `counting-mats` (10-circle mat), 6 crackers and 2 plates, paper, crayons and a pen.
+**Gather for the whole unit:** `rhyme-cards`, `shape-cards`, real print (a cereal box, a book cover, junk mail), a teddy and a box, `position-cards`, `story-props` or `sequence-cards`, `counters` in 2 colors, `color-sort-mats`, `counting-mats` (10-circle mat), 6 crackers and 2 plates, 2 bowls or baskets, 4 pieces of fruit, 2 toys, a red ball, a toy robot or a box with eyes, paper, crayons and a pen.
 
 The cards named like `this` are on the unit page, under the cards to print.
 

@@ -43,7 +43,7 @@
     },
     {
       "id": "k2-u07-c02",
-      "prompt": "Put 4 letter cards in a box: Q, q, X, x. Keep a u card to lay next to q. Pull one out at a time. Say: 'What's this letter? What does it say?' Then show pictures of a fox, a cup and a bed, and name each. Say: 'Which one ends with ksss?'",
+      "prompt": "Put 4 letter cards in a box: Q, q, X, x. Keep a u card to lay next to q. On the little letter cards, fold the picture under so it can't be seen. Pull one out at a time. Say: 'What's this letter? What does it say?' Then show pictures of a fox, a cup and a bed, and name each. Say: 'Which one ends with ksss?'",
       "lookFor": "Q and q, next to u, say /kw/ as in queen. X and x say ksss, the end of fox. The picture is the fox. Got it: names all 4 cards, gives both sounds, and picks the fox.",
       "ifNotYet": "Go back to Meet Q and X (k2-u07-l02). Do q alone one week with a queen picture, then x the next week with a fox in a box.",
       "standards": ["RF.K.1.d", "RF.K.3.a"],

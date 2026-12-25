@@ -4,7 +4,7 @@ Weeks 5 to 8. This is the first unit with scored tries. Each skill comes back in
 
 **Movement game:** freeze dance in a named pose. **Feeling focus:** sad. **Calm practice:** flower-and-candle breathing, once a day while calm.
 
-**Gather for the whole unit:** two or three nursery rhymes your child loves, a picture book with a short line of print per page, `shape-cards`, `position-cards`, `stroke-cards`, `counters`, `counting-mats`, a teddy and a box, big paper and a fat crayon.
+**Gather for the whole unit:** two or three nursery rhymes your child loves, a picture book with a short line of print per page, `shape-cards`, `position-cards`, `stroke-cards`, `counters`, `counting-mats`, a teddy and a box, a cup, a toy car, big paper and a fat crayon.
 
 The cards named like `this` are on the unit page, under the cards to print.
 
@@ -22,7 +22,8 @@ The cards named like `this` are on the unit page, under the cards to print.
 1. **Say: "Twinkle, twinkle, little star, how I wonder what you..."** *are!*
 2. **Say: "Up above the world so high, like a diamond in the..."** *sky!*
 3. **Say: "Humpty Dumpty sat on a wall, Humpty Dumpty had a great..."** *fall!*
-4. **Say: "You filled in the missing word. Sky and high sound alike at the end!"**
+4. **Say: "All the king's horses and all the king's men couldn't put Humpty together..."** *again!*
+5. **Say: "You filled in the missing word. Sky and high sound alike at the end!"**
 
 - **On their own:** fills in 3 of 4 words. A close word that fits the rhyme counts.
 - **A little help:** 3 of 4 after you start the word ("sk...") or do the hand motions.
@@ -201,9 +202,9 @@ These two games put two of this unit's skills together in one task. Play each on
 3. Do it again with "I like cake." *Three!*
 4. **Say: "You clapped each word and counted the claps!"**
 
-- **On their own:** the right number of claps for both sentences, and says 2 and 3 without counting again.
-- **A little help:** right after a bear for each clap, or after you clap with your child a second time.
-- **Not yet:** claps many times or says a number at random, even with bears.
+- **On their own:** claps along with you for both sentences, and says 2 and 3 without counting again. Only the "how many?" is scored; clapping words is still just for fun in Pre-K 3.
+- **A little help:** right after you put down a bear for each clap, or after you clap with your child a second time.
+- **Not yet:** says a number at random, even with bears.
 - **Formats:** Hands-on: clap and count. Everyday: claps "Time for bed" and says "three!"
 - **What next:** Secure alone but not mixed: clap-and-count one short sentence a day at meals. Not yet: clap only for a week, then add the bears.
 

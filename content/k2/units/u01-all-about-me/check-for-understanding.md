@@ -27,16 +27,16 @@ This is a check for you, not a test for your child. You watch your child play th
 ### k2-u01-c02: Names uppercase and lowercase M, S, A, T
 **Lessons:** k2-u01-l02, k2-u01-l03 · **Builds toward:** RF.K.1d
 **Day A game (Letter Grab):** spread out M, m, S, s, A, a, T, t. Point to each card in a mixed order. **Say:** "What's this letter's name?"
-**Day B game (Letter Hop):** cards on the floor. **Say:** "Hop to little t." "Hop to big S." "Hop to little a." "Hop to big M." Then point to two you haven't asked: "What's this one?"
+**Day B game (Letter Hop):** cards on the floor. **Say:** "Hop to little t." "Hop to big S." "Hop to little a." "Hop to big M." Then point to each of the other 4 (T, s, A, m): "What's this one?"
 - **Got it:** names all 8 cards (7 of 8 is fine) on both days. **Next:** keep them in the daily "letter of the day"; Unit 2 adds p, i, n and c.
 - **Almost:** names the uppercase letters but mixes up one or two lowercase letters. **Next:** match big to little: lay each little letter on its big partner, saying the name. Playdough letters.
 - **Not yet:** names fewer than 4 of the 8. **Next:** one letter a day as the "letter of the day"; Letter Hop with 2 letters at a time.
 
 ### k2-u01-c03: Says the sounds /m/, /s/, /a/, /t/ and hears them at the start of words
 **Lessons:** k2-u01-l02, k2-u01-l03 · **Builds toward:** RF.K.3a, RF.K.3b, RF.K.2d
-**Day A game (sound cards):** hold up m, s, a, t in a mixed order. **Say:** "What does this letter say?" Then hold up 2 pictures at a time: "Which one starts with /m/: moon or sun?" "Which starts with /a/: apple or tiger?" "Which starts with /t/: tent or seal?" "Which starts with /s/: sock or map?"
-**Day B game (Letter Mailbox or I Spy):** your child mails 6 picture cards into the m, s, a and t slots, saying the first sound of each. Or play I Spy: "I spy something that starts with /s/."
-- **Got it:** gives all 4 sounds as pure sounds (/a/ as in apple, not "ay"; /t/ with no "uh") and picks the right picture for 4 of 4, on both days. **Next:** Unit 3's "First Sounds" builds on this; ask "What sound does ___ start with?" in daily life.
+**Day A game (sound cards):** on the little letter cards, fold the picture under so it can't be seen. Hold up m, s, a, t in a mixed order. **Say:** "What does this letter say?" Then hold up 2 pictures at a time: "Which one starts with /m/: moon or sun?" "Which starts with /a/: apple or tiger?" "Which starts with /t/: tent or seal?" "Which starts with /s/: sock or map?"
+**Day B game (Letter Mailbox or I Spy):** your child mails 6 picture cards into the m, s, a and t slots, saying the first sound of each. Or play I Spy: "I spy something that starts with /s/." Then point to each letter: "What does it say?"
+- **Got it:** gives all 4 sounds as pure sounds (/a/ as in apple, not "ay"; /t/ with no "uh") on both days, and picks the right picture for 4 of 4 on Day A. **Next:** Unit 3's "First Sounds" builds on this; ask "What sound does ___ start with?" in daily life.
 - **Almost:** gives 2 or 3 sounds, or says "ay" for A, or needs you to stretch the word to choose the picture. **Next:** keep the mouth cues (lips together for /m/, open wide for /a/, tongue tap for /t/, snake for /s/). Play Hum or Hiss House Hunt.
 - **Not yet:** gives letter names instead of sounds. **Next:** always pair them: "M says mmm." Ask "What does it say?" (not "What is it?") and praise any sound.
 

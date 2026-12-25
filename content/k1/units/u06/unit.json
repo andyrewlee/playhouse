@@ -82,7 +82,7 @@
     {
       "id": "k1-u06-check-k1-u06-m5",
       "prompt": "Play 3 rounds with toy cars, counting them together first: 2 cars and one more comes, 3 cars and one drives away, 1 car and one more comes. After each, say: \"More or fewer now?\"",
-      "lookFor": "On their own: \"more\" or \"fewer\" right in at least 2 of the 3 rounds, with no help. Pointing, fingers or matching your line count. Your child doesn't need to say the new number. A little help: 2 of 3 after you do a round again slowly while they watch.",
+      "lookFor": "On their own: \"more\" or \"fewer\" right in at least 2 of the 3 rounds, with no help. One of the right rounds must be the car that drives away: saying \"more\" every time doesn't count. Pointing, fingers or matching your line count. Your child doesn't need to say the new number. A little help: 2 of 3 after you do a round again slowly while they watch.",
       "ifNotYet": "Not yet looks like: guesses, or gives the same answer every time. Secure: ask \"one more?\" at snack time. Not yet twice: play with 1 and 2 cars in full view for a few days. Adding and taking with tiny sets is the first step toward addition.",
       "milestone": "Adds or takes away one toy from a set of 1 to 3 and says whether there are more or fewer now.",
       "skills": ["oa-add-subtract-meaning", "cc-one-more"],
@@ -111,7 +111,7 @@
     },
     {
       "id": "k1-u06-check-x1",
-      "prompt": "Put letter cards P and I on two toy cars, and lay out number cards 4 and 5. Say: \"Which letter is driving this car?\" (P). \"Park the P car on 4.\" Then the I car: \"Who's driving? Park it on 5.\"",
+      "prompt": "Put letter cards P and I on two toy cars, and lay out number cards 1 to 5. Say: \"Which letter is driving this car?\" (P). \"Park the P car on 4.\" Then the I car: \"Who's driving? Park it on 5.\"",
       "lookFor": "On their own: both letters named and both cars on the right numeral. A little help: after the keyword, or after you count the dots on the numeral card.",
       "ifNotYet": "Not yet looks like: no names, or parks anywhere, even with help. Secure alone but not mixed: play letter parking with a new letter and numeral each day for a week. Not yet: letters only one day, numerals only the next.",
       "milestone": "Names the letter on a car, then parks it on the numeral you say (4 or 5).",

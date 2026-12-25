@@ -63,7 +63,7 @@
     },
     {
       "id": "k2-u03-c03",
-      "prompt": "Show the little letters o, d, g and h one at a time, with no pictures. Say: 'What sound does this letter make?' Then put out a goat and a hen. Say: 'Which picture starts with /h/?' Then put out a dog and an octopus. Say: 'Which picture starts with /d/?'",
+      "prompt": "On the little letter cards, fold the picture under so it can't be seen. Show o, d, g and h one at a time. Say: 'What sound does this letter make?' Then put out pictures of a goat and a hen. Say: 'Which picture starts with /h/?' Then put out pictures of a dog and an octopus. Say: 'Which picture starts with /d/?'",
       "lookFor": "Sounds: o as at the start of octopus (not 'oh'), /d/ as in dog, /g/ as in goat, /h/ like a breath. Pictures: hen, then dog. Got it: all 4 sounds without a picture to help, and both pictures right.",
       "ifNotYet": "Go back to Meet O and D (k2-u03-l02) for o and d, or Meet G and H (k2-u03-l03) for g and h. Do one sound a day with a body cue: hand on the throat for /g/, breath on a mirror for /h/.",
       "standards": ["RF.K.3.a", "RF.K.3.b"],
@@ -123,7 +123,7 @@
     },
     {
       "id": "k2-u03-c10",
-      "prompt": "Mix 8 little letter cards: m, s, a, t, p, i, n, c. Show one at a time. Say: 'What's this letter's name? What does it say?'",
+      "prompt": "Mix 8 little letter cards: m, s, a, t, p, i, n, c. On the little letter cards, fold the picture under so it can't be seen. Show one at a time. Say: 'What's this letter's name? What does it say?'",
       "lookFor": "Sounds: m mmm, s sss, a as in apple, t as in tent, p as in pig, i as in iguana, n nnn, c /k/ as in cat. Got it: at least 7 of the 8 names and at least 7 of the 8 sounds.",
       "ifNotYet": "Go back to the missed letters' own lessons: m and s Meet M and S (k2-u01-l02), a and t Meet A and T (k2-u01-l03), p and i Meet P and I (k2-u02-l02), n and c Meet N and C (k2-u02-l03). Do 2 letters a week with a short game every day.",
       "standards": ["RF.K.1.d", "RF.K.3.a"],

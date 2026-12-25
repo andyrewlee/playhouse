@@ -43,7 +43,7 @@
     },
     {
       "id": "k2-u02-c02",
-      "prompt": "Mix 6 letter cards: P, p, I, i, m, s. Point to one at a time. Say: 'What letter is this? What sound does it make?' Then put out pictures of a pig and an iguana with the cards p and i. Say: 'Which letter does pig start with? Iguana?'",
+      "prompt": "Mix 6 letter cards: P, p, I, i, m, s. On the little letter cards, fold the picture under so it can't be seen. Point to one at a time. Say: 'What letter is this? What sound does it make?' Then put out pictures of a pig and an iguana with the cards p and i. Say: 'Which letter does pig start with? Iguana?'",
       "lookFor": "P and p say /p/, a small puff with no 'uh'. I and i say the first sound in iguana, not 'eye'. m says mmm and s says sss. Pig goes with p, iguana with i. Got it: name and sound right for at least 5 of the 6 cards, and pig matched to p.",
       "ifNotYet": "Go back to Meet P and I (k2-u02-l02). Put out 2 letters each day for a week and ask, 'Which one says /p/?' Do P first, then I.",
       "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.3.b", "RF.K.2.d"],
@@ -68,7 +68,7 @@
     },
     {
       "id": "k2-u02-c03",
-      "prompt": "Mix 6 letter cards: N, n, C, c, p, i. Point to one at a time. Say: 'What letter is this? What sound does it make?' Then put out pictures of a nest and a cat with the cards n and c. Say: 'Which letter does nest start with? Cat?'",
+      "prompt": "Mix 6 letter cards: N, n, C, c, p, i. On the little letter cards, fold the picture under so it can't be seen. Point to one at a time. Say: 'What letter is this? What sound does it make?' Then put out pictures of a nest and a cat with the cards n and c. Say: 'Which letter does nest start with? Cat?'",
       "lookFor": "N and n say nnn. C and c say /k/, as in cat. p says /p/ and i says the first sound in iguana. Nest goes with n, cat with c. Got it: name and sound right for at least 5 of the 6 cards, with no /s/ sound for C.",
       "ifNotYet": "Go back to Meet N and C (k2-u02-l03). Do one letter at a time, N first. Hold your nose for nnn and take a pretend cookie bite for /k/.",
       "standards": ["RF.K.1.d", "RF.K.3.a"],
@@ -128,7 +128,7 @@
     },
     {
       "id": "k2-u02-c12",
-      "prompt": "Mix 8 letter cards: M, m, S, s, A, a, T, t. Hold up one at a time. Say: 'These letters came with us from Unit 1. What letter? What sound?'",
+      "prompt": "Mix 8 letter cards: M, m, S, s, A, a, T, t. On the little letter cards, fold the picture under so it can't be seen. Hold up one at a time. Say: 'These letters came with us from Unit 1. What letter? What sound?'",
       "lookFor": "M says mmm, S says sss, A says the first sound in apple, T is a quick t. Got it: names at least 7 of the 8 cards and gives all 4 sounds.",
       "ifNotYet": "Go back to Meet M and S (k2-u01-l02) for m and s, or Meet A and T (k2-u01-l03) for a and t. Pick the missed letter and use it in a short game every day for a week.",
       "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.3.b"],

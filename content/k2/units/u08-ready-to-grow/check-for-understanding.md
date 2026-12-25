@@ -37,7 +37,7 @@ This page has two parts, and a third page goes with them:
 - **Next:** Write every missed letter on the "still growing" note. Use one each day as letter of the day, and play its own lesson's Day 2 game (see the letter table in the readiness check below).
 
 ### k2-u08-c03 Gives consonant sounds and short vowel sounds (l02)
-- **Play:** In the same Letter Pond game, after the name: "And what sound does it make?" For vowels: "What sound does it make in apple / egg / iguana / octopus / umbrella?"
+- **Play:** In the same Letter Pond game. On the little letter cards, fold the picture under so it can't be seen. After the name, say: "And what sound does it make?" For vowels: "What sound does it make in apple / egg / iguana / octopus / umbrella?"
 - **Got it:** the common sound for every consonant (c /k/, g /g/, x /ks/, q /kw/) and the short sound for all 5 vowels.
 - **Almost:** 1 to 5 sounds need the card's picture or a hint. Vowels and h, w, y are the usual ones.
 - **Not yet:** 6 or more sounds missed, or gives letter names instead of sounds.
@@ -61,7 +61,7 @@ This page has two parts, and a third page goes with them:
 
 ### k2-u08-c10 Makes a response and adds to it after a question (l09)
 - **Play:** Tell Me More, right after a book read aloud or an outing (or with a page of the "Look How I Grow" book).
-- **Say:** "Make something about it. You can draw it, act it out or make up a rhyme." Then: "Tell me about it." Ask one friendly question about it ("Who is with you here?" or "What is the weather?") and: "Can you add that?"
+- **Say:** "Make something about it. You can draw it, act it out or make up a rhyme." Then: "Tell me about it." Ask one friendly question about it ("Who is with you here?" or "What is the weather?") and: "Can you add that?" Last: "What did you add?"
 - **Got it:** makes a drawing, act-out or rhyme that fits the book or the outing, adds a detail that answers the question (to the picture, the play, the rhyme or the words you write) and says what was added.
 - **Almost:** makes something that fits but needs a choice of two to start, or answers the question out loud but needs a nudge ("Where could that go in the picture?") to add it.
 - **Not yet:** makes something that doesn't connect to the book or the outing, starts over, or adds something that does not match the question.
@@ -77,7 +77,7 @@ This page has two parts, and a third page goes with them:
 
 ### k2-u08-c07 Solves mixed story problems within 5 (l06)
 - **Play:** Teddy Bear Picnic Stories (in the unit's Activities). Tell 5 mixed stories: 3 bears + 1 more; 5 crackers, eat 2; 1 bear + 4 more; 5 balloons, 1 floats away; 3 birds, all fly away.
-- **Say:** after each story, "More or fewer? Show me with the toys. How many now?"
+- **Say:** after each story, "More or fewer? Show me with the toys. How many now?" At the end: "Now you tell me a story."
 - **Got it:** 4 of 5 right, says "more" or "fewer" correctly first, and can tell a story of their own.
 - **Almost:** right with toys but mixes up adding and taking when stories are mixed, or needs each story told twice.
 - **Not yet:** adds every time, or answers with a number from the story.
@@ -162,7 +162,7 @@ Only the 21 Secure skills count. Part 2 skills never hold back Kindergarten.
 - **If not yet:** repeat each missed letter's own lesson (table below). For b, d, p, q mix-ups, repeat k2-u07-l03. For matching big and little letters, repeat k2-u05-l04, then the Day 2 game of k2-u08-l02 (Big and Little Partners).
 
 **k2-exit-03 Gives the sound for 10 to 15 letters** (RF.K.3a)
-- **Game: Letter Pond, sound round.** Use the lowercase letters your child just named. Stop after about 15 letters, or sooner once you have heard 10 sounds.
+- **Game: Letter Pond, sound round.** Use the lowercase letters your child just named. On the little letter cards, fold the picture under so it can't be seen. Stop after about 15 letters, or sooner once you have heard 10 sounds.
 - **Say:** "You caught s! What sound does it make?"
 - **Got it:** gives the common sound for 10 or more letters (c as /k/ and g as /g/ are right; vowel sounds count but are not needed).
 - **Almost:** 6 to 9 sounds, or more only with the card's picture as a hint.
@@ -197,7 +197,7 @@ Only the 21 Secure skills count. Part 2 skills never hold back Kindergarten.
 
 **k2-exit-05 Counts 10 objects in a line and 10 scattered, and says how many** (K.CC.4a, K.CC.4b, K.CC.5)
 - **Game: Treasure Count.** Lay 10 buttons, coins or cereal pieces in a line as "treasure". Then scatter 10 more in a messy pile.
-- **Say:** "How much treasure is in this line? Count it." When they finish: "So how many?" Then the pile: "And how many in this pile?"
+- **Say:** "How much treasure is in this line? Count it." When they finish: "So how many?" Then the pile: "And how many in this pile?" Again, when they finish: "So how many?"
 - **Got it:** touches or moves each object once, says one number for each, and answers "how many" with the last number without counting again, for both the line and the pile.
 - **Almost:** gets the line right but skips or double-counts in the scattered pile, or counts again to answer "how many".
 - **Not yet:** numbers and touches don't match, even in the line.

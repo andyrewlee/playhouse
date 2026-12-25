@@ -41,9 +41,9 @@
 
 ### k2-u03-c03: Says the sounds /o/, /d/, /g/, /h/
 **Lessons:** k2-u03-l02, k2-u03-l03 **Builds toward:** RF.K.3a, RF.K.3b
-**Game:** "What Does It Say?" Use the same fish or cards, lowercase only: o, d, g, h. Then show 2 pictures at a time (goat and hen; dog and octopus).
+**Game:** "What Does It Say?" Use the same fish or cards, lowercase only: o, d, g, h. On the little letter cards, fold the picture under so it can't be seen. Then show 2 pictures at a time (goat and hen; dog and octopus).
 **Say:** "What sound does this letter make?" Then, with the goat and hen: "Which picture starts with /h/?" With the dog and octopus: "Which picture starts with /d/?"
-- **Got it:** Gives all 4 sounds without the picture side of the card (/o/ as in *octopus*, not "oh"; /h/ as a breath), and picks the right pictures.
+- **Got it:** Gives all 4 sounds without seeing the picture on the card (/o/ as in *octopus*, not "oh"; /h/ as a breath), and picks the right pictures.
 - **Next step:** Use the sounds in play: "I'm thinking of an animal that starts with /g/..." Write *dog* and *hog* and say the sounds as you point (preview only).
 - **Almost:** Needs the key picture for 1 or 2 sounds, or says the name first ("aitch," "jee") and then corrects.
 - **Next step:** Keep the key-picture cue: "Goat, /g/. Hen, /h/." Play Hop for H, Gallop for G (lesson 3, Day 2) again. H often takes longer [Treiman et al. 1998].
@@ -64,7 +64,7 @@
 ### k2-u03-c05: Draw and tell
 **Lessons:** k2-u03-l04 **Builds toward:** W.K.3
 **Game:** "Be an Author." Give paper and crayons.
-**Say:** "Draw a character and where it is. When you're done, tell me about it and I'll write your words."
+**Say:** "Draw a character and where it is. When you're done, tell me about it and I'll write your words." Then: "Authors sign their work. Write your name."
 - **Got it:** Draws a character (any drawing your child can name) and tells at least one sentence about who, where or what happened. Signs with their name or first letter.
 - **Next step:** Ask "And then what happened?" to get a second sentence. Staple 3 drawings into a little book (a preview of Unit 8).
 - **Almost:** Draws, but tells only one word ("doggy") or needs several questions.
@@ -74,7 +74,7 @@
 
 ### k2-u03-c10: Spaced review: letters from Units 1 and 2
 **Lessons:** k2-u01-l02, k2-u01-l03, k2-u02-l02, k2-u02-l03 **Builds toward:** RF.K.1d, RF.K.3a
-**Game:** Add letter cards m, s, a, t, p, i, n, c to the fishing pond.
+**Game:** Add letter cards m, s, a, t, p, i, n, c to the fishing pond. On the little letter cards, fold the picture under so it can't be seen.
 **Say:** "What's this letter's name? What does it say?"
 - **Got it:** Names 7 or 8 of the letters and gives 7 or 8 of the sounds.
 - **Next step:** Keep them in the daily routine; they will keep coming back in warm-ups.

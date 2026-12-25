@@ -63,7 +63,7 @@
     },
     {
       "id": "k2-u04-c03",
-      "prompt": "Mix 7 letter cards: F, f, L, l, t, i, o. Point to one at a time. Say: 'What's this letter? What does it say?'",
+      "prompt": "Mix 7 letter cards: F, f, L, l, t, i, o. On the little letter cards, fold the picture under so it can't be seen. Point to one at a time. Say: 'What's this letter? What does it say?'",
       "lookFor": "F and f say fff, as in fish. L and l say lll, as in lion. (t, i and o are only there to mix things up.) Got it: names F, f, L and l and gives both sounds. A small 'uh' after the sound is fine.",
       "ifNotYet": "Go back to Meet F and L (k2-u04-l02). Do one letter a day, f then l, with its picture (fish, lion), and look at your mouths in a mirror.",
       "standards": ["RF.K.1.d", "RF.K.3.a"],
@@ -83,7 +83,7 @@
     },
     {
       "id": "k2-u04-c04",
-      "prompt": "Put out 7 letter cards, or stand them in a pot of rice as flowers: E, e, R, r, i, a, n. Say: 'Pull the flower that says /e/, like egg.' Put it back. Say: 'Pull the flower that says /r/, like rabbit.' Then point to E, e, R and r one at a time. Say: 'What's this letter? What does it say?'",
+      "prompt": "Put out 7 letter cards, or stand them in a pot of rice as flowers: E, e, R, r, i, a, n. On the little letter cards, fold the picture under so it can't be seen. Say: 'Pull the flower that says /e/, like egg.' Put it back. Say: 'Pull the flower that says /r/, like rabbit.' Then point to E, e, R and r one at a time. Say: 'What's this letter? What does it say?'",
       "lookFor": "First pull: E or e, not i. Second pull: R or r. E and e say the first sound in egg (not 'ee'). R and r say rrr. Got it: both pulls right, all 4 cards named, and both sounds right.",
       "ifNotYet": "Go back to Meet E and R (k2-u04-l03). Teach r alone first, then e while holding a real egg: 'Egg, /e/.'",
       "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.3.b"],
@@ -108,7 +108,7 @@
     },
     {
       "id": "k2-u04-c05",
-      "prompt": "Lay out 4 letter cards: f, l, e, r. Show 8 pictures one at a time and name each: fish, fork, lion, leaf, egg, elephant, rabbit, rocket. For each, say it like this: 'Fish. What's the first sound in fish? Which letter makes that sound?'",
+      "prompt": "Lay out 4 letter cards: f, l, e, r. On the little letter cards, fold the picture under so it can't be seen. Show 8 pictures one at a time and name each: fish, fork, lion, leaf, egg, elephant, rabbit, rocket. For each, say it like this: 'Fish. What's the first sound in fish? Which letter makes that sound?'",
       "lookFor": "Answers: fish and fork /f/, f. Lion and leaf /l/, l. Egg and elephant /e/, e. Rabbit and rocket /r/, r. Got it: the sound and the letter right for at least 7 of the 8.",
       "ifNotYet": "Go back to Meet F and L (k2-u04-l02) for f and l, or Meet E and R (k2-u04-l03) for e and r. Give 2 pictures and stretch the sound: 'Which starts with fff: fish or sun?'",
       "standards": ["RF.K.2.d", "RF.K.3.a"],

@@ -43,8 +43,8 @@ This is not a test. It is six short games, played at the end of the unit or a fe
 ### c04. Teach the robot and check its guesses
 **Lessons:** k2-u09-l04 · **CCSS:** PK.CS, K.MD.3, PK.SCI
 **Play:** Robot Sorter. You are the robot.
-**You need:** two bowls, 4 fruits and 4 toys (one round and red), counters
-**Say:** "Teach me with 2 examples in each bowl. Now watch my guesses. Is each one right? Why did I guess that? How many are in each bowl? Is a robot alive?"
+**You need:** two bowls, 4 fruits (one an apple) and 4 toys (one a red ball, kept for the last guess), counters
+**Say:** "Teach me with 2 examples in each bowl, and use the apple. Now watch my guesses. Is each one right? Why did I guess that? How many are in each bowl? Is a robot alive?"
 - **Got it:** sorts the examples, judges every guess, fixes the wrong one with a reason ("It's red like the apple, but it's a toy"), counts each group and says a robot is a machine, not alive. **Next:** let your child pick a tricky item and predict the robot's mistake.
 - **Almost:** judges and fixes guesses but can't say why yet, or needs help counting. **Next:** offer a choice of reasons: "Did the color trick the robot, or the shape?"
 - **Not yet:** agrees with every guess or can't sort the examples. **Next:** sort by one rule together (k2-u01-l08) before playing robot.

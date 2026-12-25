@@ -27,7 +27,7 @@ This is the last look at Pre-K 4, and it comes with the readiness check in Unit 
 **Skills together:** Answers questions about a story, tells what happened first and last, explains a new word and says how a picture goes with the words.
 **Lessons:** k2-u04-l04, k2-u07-l04, k2-u02-l09, k2-u03-l09 **Builds toward:** RL.K.1, RL.K.2, RL.K.4, RL.K.7
 **Set up:** Read the book from the Book Walk together, with lots of talk. Pick one new word in it before you start.
-**Say:** "Who is in the story? What happened first? What happened last? What does this word mean? How do you know? Show me the picture that goes with these words."
+**Say:** "Who is in the story? What happened first? What happened last? What does this word mean? How do you know?" Then read one sentence again and show 2 pages: "Show me the picture that goes with these words."
 - **Got it:** Answers who, tells a first and a last event in order, gives a meaning that fits (from the picture or the sentence), and points to the matching picture.
 - **Almost:** Answers after a choice of two, or tells the events after you show a picture from that part.
 - **Not yet:** Tells only one thing or a different story, and no meaning even with the picture.
@@ -46,7 +46,7 @@ This is the last look at Pre-K 4, and it comes with the readiness check in Unit 
 ### k2-mix-04: Letter Pond Piles
 **Skills together:** Names letters and gives their sounds, then compares the two piles.
 **Lessons:** k2-u08-l02, k2-u07-l06 **Builds toward:** RF.K.1d, RF.K.3a, K.CC.4b, K.CC.6
-**Set up:** Mix 10 lowercase letter cards on a towel pond: m, s, t, p, n, c, d, g, f, b.
+**Set up:** On the little letter cards, fold the picture under so it can't be seen. Mix 10 of them on a towel pond: m, s, t, p, n, c, d, g, f, b.
 **Say:** "Catch a letter. What's its name? What sound does it make? (Letters your child knows go in one pile, the rest in a "still growing" pile, without comment.) Which pile has more? How do you know?"
 - **Got it:** Names and sounds 7 or more of the 10, and says which pile has more by counting or matching.
 - **Almost:** Names and sounds 4 to 6, or compares after you line the piles up.

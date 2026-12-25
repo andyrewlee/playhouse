@@ -57,7 +57,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 **Game: Letter friends, new friends.** Say each letter as name, sound and keyword: "A, /a/, apple." "T, /t/, tiger." Then mix in M and S as old friends.
 
 1. **Say: "Show me A."** Then **"Show me T."** Shuffle between.
-2. Hold one up. **Say: "What's this letter called?"** *T!*
+2. Hold up A, then T. For each, **say: "What's this letter called?"**
 3. **Say: "You know T! T, /t/, tiger."**
 
 - **On their own:** 2 of 2 finds and names both letters.

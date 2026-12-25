@@ -64,7 +64,7 @@
     },
     {
       "id": "k2-u06-c03",
-      "prompt": "Mix 8 letter cards: W, w, V, v, m, s, a, t. Point to one at a time. Say: 'Who's this letter? What does it say?' Then show pictures of a web and a van. Say: 'Which letter does web start with? Van?'",
+      "prompt": "Mix 8 letter cards: W, w, V, v, m, s, a, t. On the little letter cards, fold the picture under so it can't be seen. Point to one at a time. Say: 'Who's this letter? What does it say?' Then show pictures of a web and a van. Say: 'Which letter does web start with? Van?'",
       "lookFor": "W and w say /w/, with round lips, as in web. V and v say vvv, with teeth on the lip, as in van. Web goes with w, van with v. Got it: names W, w, V and v, gives both sounds, and matches both pictures.",
       "ifNotYet": "Go back to Meet W and V (k2-u06-l02). Teach V alone for 2 days, then add W: 'Round lips, /w/, web.'",
       "standards": ["RF.K.1.d", "RF.K.3.a"],
@@ -84,7 +84,7 @@
     },
     {
       "id": "k2-u06-c04",
-      "prompt": "Mix 8 letter cards: Y, y, Z, z, m, s, a, t. Point to one at a time. Say: 'Who's this letter? What does it say?' Then show pictures of yarn and a zebra. Say: 'Which letter does yarn start with? Zebra?'",
+      "prompt": "Mix 8 letter cards: Y, y, Z, z, m, s, a, t. On the little letter cards, fold the picture under so it can't be seen. Point to one at a time. Say: 'Who's this letter? What does it say?' Then show pictures of yarn and a zebra. Say: 'Which letter does yarn start with? Zebra?'",
       "lookFor": "Y and y say /y/, as in yarn. Z and z say zzz, as in zebra. Yarn goes with y, zebra with z. Got it: names Y, y, Z and z, gives both sounds, and matches both pictures.",
       "ifNotYet": "Go back to Meet Y and Z (k2-u06-l03). Teach Z alone for 2 days, then Y with the yarn picture: 'Smile, /y/, yes!'",
       "standards": ["RF.K.1.d", "RF.K.3.a"],

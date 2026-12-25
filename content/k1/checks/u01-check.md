@@ -6,7 +6,7 @@ From week 5, these eight skills join the review list. Their tries go in the seco
 
 **Movement game:** freeze dance: stop when the music stops. **Feeling focus:** happy. **Calm practice:** flower-and-candle breathing ("smell the flower, blow out the candle"), once a day while calm.
 
-**Gather for the whole unit:** a favorite board book, `name-cards`, `sound-cards`, `stroke-cards`, `same-different-cards`, `color-sort-mats`, `dot-cards`, `counters`, `counting-mats`, big paper and a fat crayon, a few household things that make a sound (keys, a pot and spoon, a bell).
+**Gather for the whole unit:** a favorite board book, a teddy, `name-cards`, `sound-cards`, `stroke-cards`, `same-different-cards`, `color-sort-mats`, `dot-cards`, `counters`, `counting-mats`, big paper and a fat crayon, a few household things that make a sound (keys, a pot and spoon, a bell).
 
 The cards named like `this` are on the unit page, under the cards to print.
 
@@ -67,7 +67,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 2. Hide your hands. **Say: "Detective ears on! Sound one... sound two. Same or different?"**
    *Your child says "same" or "different", or gives a thumbs up for same.*
 3. Pairs: keys and keys, clap and pot, bell and bell, keys and clap.
-4. Show your child what made each sound and its `sound-cards` picture. **Say: "You heard keys and keys. Same!"**
+4. Bring out what made each sound (the bell has a card in `sound-cards` too). **Say: "You heard keys and keys. Same!"**
 
 - **In weeks 1 to 4, notice:** does your child listen and guess? Can they wait to peek?
 - **On their own:** 4 of 4 pairs.

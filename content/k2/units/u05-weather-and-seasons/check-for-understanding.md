@@ -23,7 +23,7 @@ Use this in week 20 (and any time during the unit). It is **not a test**. Each i
 
 ### k2-u05-c02: B and U, names and sounds
 **Lessons:** k2-u05-l02. **Builds toward:** RF.K.1d, RF.K.3a, RF.K.3b.
-**Game:** Letter flashlight. Lay out letter cards B, b, U, u among 4 known letters (m, s, a, t). Shine a flashlight (or point) on one at a time.
+**Game:** Letter flashlight. Lay out letter cards B, b, U, u among 4 known letters (m, s, a, t). On the little letter cards, fold the picture under so it can't be seen. Shine a flashlight (or point) on one at a time.
 **Say:** "What's this letter? What sound does it make?" Then hold up a picture (ball, umbrella, bear, up): "Find the letter it starts with."
 - **Got it:** names all 4 cards and says /b/ and /u/; matches 3 of 4 pictures to b or u. **Next:** keep b and u in the daily letter of the day; nothing more needed.
 - **Almost:** knows the names but not the sounds (or the reverse), or knows uppercase only. **Next:** play "Bounce and Pop B, Umbrella U" twice more; say the name and sound together every time.
@@ -32,7 +32,7 @@ Use this in week 20 (and any time during the unit). It is **not a test**. Each i
 ### k2-u05-c03: K and J, names and sounds; c and k share /k/
 **Lessons:** k2-u05-l03. **Builds toward:** RF.K.1d, RF.K.3a.
 **Game:** Kite or jar? Put the K k card on a paper kite and the J j card on a jar. Hand your child pictures one at a time: key, jet, king, juice, cat.
-**Say:** "Kite or jar? Tell me the first sound." Then point to k and ask: "Which other letter says /k/ too?"
+**Say:** (point to K, k, J and j) "What's this letter?" Then, for each picture: "Kite or jar? Tell me the first sound." Last, put out the cards c, m and s with their pictures folded under, point to k and ask: "Which other letter says /k/ too?"
 - **Got it:** names K, k, J, j; puts 4 of 5 pictures in the right place (cat on the kite counts as right); says "c" for the other /k/ letter. **Next:** keep both in the letter of the day.
 - **Almost:** sorts by sound but forgets a letter name, or puts cat in neither place. **Next:** play "Kite Flying K and Jumping J" again; say "c and k both say /k/" while holding both cards.
 - **Not yet:** guesses. **Next:** teach K alone with a real key for a week, then J with a jar.
@@ -119,7 +119,7 @@ Use this in week 20 (and any time during the unit). It is **not a test**. Each i
 
 ### k2-u05-c13: Spaced review, letters from Units 1 to 4
 **Lessons:** k2-u01-l02, k2-u01-l03, k2-u02-l02, k2-u02-l03, k2-u03-l02, k2-u03-l03, k2-u04-l02, k2-u04-l03. **Builds toward:** RF.K.1d, RF.K.3a, RF.K.3b.
-**Game:** Letter flash. Mix lowercase letter cards m s a t p i n c o d g h f l e r. Flip them one at a time, about 2 seconds each.
+**Game:** Letter flash. Mix lowercase letter cards m s a t p i n c o d g h f l e r. On the little letter cards, fold the picture under so it can't be seen. Flip them one at a time, about 2 seconds each.
 **Say:** "Name and sound, as fast as you can!"
 - **Got it:** names 12 or more and gives sounds for 10 or more. **Next:** keep the letter of the day; mix in b u k j.
 - **Almost:** names 8 to 11, or knows names better than sounds. **Next:** pick the 3 missed letters as letters of the day this week; play the Unit 1 to 4 letter games again.
@@ -134,7 +134,7 @@ These two games put two skills from this unit into one task. Play them last, wit
 ### k2-u05-m1: Sorts big and little letters and says the two parts of 5
 **Lessons:** k2-u05-l04, k2-u05-l06 **Builds toward:** RF.K.1d, K.OA.3
 **Game:** "Letter Weather." 5 letter cards: B, b, U, K, j.
-**Say:** "Sort them: big letters here, little letters there. How many big? How many little? So 5 is how many and how many?"
+**Say:** "Sort them: big letters here, little letters there. What letter is each one? How many big? How many little? So 5 is how many and how many?"
 - **Got it:** Sorts B, U, K and b, j, names them, and says "3 and 2 make 5".
 - **Almost:** Sorts after you show where B goes, or says the parts after you count each pile with them.
 - **Not yet:** Mixes big and little, or can't give the two parts even after counting.

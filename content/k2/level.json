@@ -27,7 +27,7 @@
     },
     {
       "id": "k2-exit-03",
-      "prompt": "Take about 15 of the little letter cards your child just named in the pond game, with m, s, a, t, p, i, n and c among them if they know those. Show one at a time. Say: 'You caught s! What sound does it make?' Use the letter on the card each time. Stop once you have heard 10 right sounds.",
+      "prompt": "Take about 15 of the little letter cards your child just named in the pond game, with m, s, a, t, p, i, n and c among them if they know those. On the little letter cards, fold the picture under so it can't be seen. Show one at a time. Say: 'You caught s! What sound does it make?' Use the letter on the card each time. Stop once you have heard 10 right sounds.",
       "lookFor": "c says /k/ as in cat and g says /g/ as in goat. Vowels say the first sounds in apple, egg, iguana, octopus and umbrella. Letter names don't count as sounds. Got it: at least 10 right sounds. 6 to 9 is almost.",
       "ifNotYet": "Start with m and s (Meet M and S (k2-u01-l02)), a and t (Meet A and T (k2-u01-l03)), p and i (Meet P and I (k2-u02-l02)), n and c (Meet N and C (k2-u02-l03)). Say the sound of one letter together every day.",
       "standards": ["RF.K.3.a"],
@@ -226,7 +226,7 @@
     },
     {
       "id": "k2-mix-04",
-      "prompt": "Mix these 10 little letter cards face down on a towel: m, s, t, p, n, c, d, g, f, b. Say: 'Catch a letter. What's its name? What sound does it make?' Put the ones they know in one pile and the rest in another, without saying anything about it. At the end, say: 'Which pile has more? How do you know?'",
+      "prompt": "On the little letter cards, fold the picture under so it can't be seen. Mix these 10 cards face down on a towel: m, s, t, p, n, c, d, g, f, b. Say: 'Catch a letter. What's its name? What sound does it make?' Put the ones they know in one pile and the rest in another, without saying anything about it. At the end, say: 'Which pile has more? How do you know?'",
       "lookFor": "m mmm, s sss, t as in tent, p as in pig, n nnn, c /k/ as in cat, d as in dog, g as in goat, f fff, b as in ball. Count the piles to check. (If one pile is empty, the other has more.) Got it: at least 7 of the 10 names and sounds right, and the bigger pile picked by counting or matching.",
       "ifNotYet": "Go back to All the Letters (k2-u08-l02) and play the pond game each day with the letters they missed. If comparing is hard, go back to Which Is More? Compare Numbers to 10 (k2-u07-l06).",
       "standards": ["RF.K.1.d", "RF.K.3.a", "K.CC.B.4.b", "K.CC.C.6"],

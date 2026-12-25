@@ -4,7 +4,7 @@ Weeks 21 to 24. Each skill comes back in review on the schedule (same day, 1, 3,
 
 **Movement game:** 2-step directions ("touch your nose, then jump"). **Feeling focus:** all four feelings. **Calm practice:** the turtle, once a day while calm.
 
-**Gather for the whole unit:** `syllable-cards`, `numeral-cards`, `dot-cards`, `letter-cards`, `number-road`, `story-props`, `counters`, `more-fewer-cards`, `playdough-mats`, playdough, 4 craft sticks, `heavy-light-cards`, real things of very different weight (a can and a sock).
+**Gather for the whole unit:** `syllable-cards`, `numeral-cards`, `dot-cards`, `letter-cards`, `number-road`, `story-props`, `counters`, `more-fewer-cards`, `playdough-mats`, playdough, 4 craft sticks, `heavy-light-cards`, 4 small toy cars and a toy driver, a shoebox or towel, a cereal box or book cover, real things of very different weight (a can and a sock).
 
 The cards named like `this` are on the unit page, under the cards to print.
 
@@ -19,7 +19,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 
 **Game: Clap train.** Each clap is a train car.
 
-1. **Say: "Rock-et. How many cars on this train? Clap it!"** *Your child claps 2.*
+1. **Say: "Rocket. How many cars on this train? Clap it!"** *Your child claps 2.*
 2. Do all 5 scored words without clapping with your child.
 3. Then together: **"But-ter-fly! A long train!"**
 4. **Say: "You clapped rock-et. Two cars!"**
@@ -59,7 +59,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 **Game: Letter parking lot.** Say each letter as name, sound and keyword: "P, /p/, pig." "I, /i/, itch" (scratch your arm!).
 
 1. **Say: "Show me P."** Then **"Show me I."** Shuffle between.
-2. Hold one up. **Say: "What's this letter called?"** *I!*
+2. Hold up P, then I. For each, **say: "What's this letter called?"**
 3. **Say: "You know I! I, /i/, itch."**
 
 - **On their own:** 2 of 2 finds and names both letters. If O is in their name, it is checked with their name letters, not here.
@@ -140,7 +140,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 3. For fun, play What Changed?: your child closes their eyes, you add or hide one, they look. Not scored.
 4. **Say: "You saw one more car come out. Now there are more!"**
 
-- **On their own:** "more" or "fewer" right in at least 2 of the 3 rounds, with no help. Pointing, fingers or matching your line count. They don't need to say the new number.
+- **On their own:** "more" or "fewer" right in at least 2 of the 3 rounds, with no help. One of the right rounds must be the car that drives away: saying "more" every time doesn't count. Pointing, fingers or matching your line count. They don't need to say the new number.
 - **A little help:** 2 of 3 after you do a round again slowly while your child watches.
 - **Not yet:** guesses, or gives the same answer every time.
 - **Formats:** App: watch one come or go, then tap more or fewer. Hands-on: Tunnel. Everyday: "One more cracker! Now I have more."
@@ -258,9 +258,9 @@ In each try box write the date, the format (A app, H hands-on, E everyday) and t
 | Numerals 4 and 5 (`k1-u06-m1`): 3 of 3 matches | | | | | | | |
 | Meet P and I (`k1-u06-l2`): 2 finds + names both | | | | | | | |
 | Number Road Game (`k1-u06-m2`): right number on 4 of 5 moves | | | | | | | |
-| Tell It With Toys (`k1-u06-l3`): acts out 2 parts in order | | | | | | | |
+| Tell It With Toys (`k1-u06-l3`): acts out 1 or 2 parts + some story words | | | | | | | |
 | Same Number? (`k1-u06-m3`): 2 of 2 more picks | | | | | | | |
-| One More, One Less (`k1-u06-m5`): more or fewer, 2 of 3 rounds | | | | | | | |
+| One More, One Less (`k1-u06-m5`): 2 of 3 rounds, one of them "fewer" | | | | | | | |
 | My First Letter (`k1-u06-l4`): builds it + finds it in print | | | | | | | |
 | Heavy and Light (`k1-u06-m4`): 2 of 2 | | | | | | | |
 | Mixed X1, Letter Cars Park on a Number: both parts on their own | | | | | | | |

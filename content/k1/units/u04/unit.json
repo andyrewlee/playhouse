@@ -21,7 +21,7 @@
   "checks": [
     {
       "id": "k1-u04-check-k1-u04-l1",
-      "prompt": "You need: rhyme cards (to show after each pair); a teddy. One try: 5 word pairs, mixed, for example cat-hat, frog-sun, cake-snake, mouse-fish, goat-boat. Change the pairs each try. Game: Teddy's rhyme game. Teddy says two words; thumbs up if they rhyme, thumbs down if they don't. 1. Warm up together: \"Cat, hat. They sound the same at the end! Thumbs up.\" 2. Say: \"Teddy says... frog, sun. Do they rhyme?\" (Thumbs down.) 3. After each pair, show the cards and say both words again. 4. Say: \"You listened to the ends. Cake and snake rhyme!\"",
+      "prompt": "You need: rhyme cards (to show after each pair); a teddy. One try: 5 word pairs, mixed, for example bee-tree, frog-sun, cake-snake, mouse-fish, goat-boat. Change the pairs each try. Game: Teddy's rhyme game. Teddy says two words; thumbs up if they rhyme, thumbs down if they don't. 1. Warm up together: \"Cat, hat. They sound the same at the end! Thumbs up.\" 2. Say: \"Teddy says... frog, sun. Do they rhyme?\" (Thumbs down.) 3. After each pair, show the cards and say both words again. 4. Say: \"You listened to the ends. Cake and snake rhyme!\"",
       "lookFor": "On their own: 4 of 5 pairs. A little help: 4 of 5 after you say a pair again slowly, stretching the ends.",
       "ifNotYet": "Not yet looks like: thumbs up for everything, or random thumbs, even with slow repeats. Secure: play it in the car. Not yet twice: use only pairs that are very different for \"not\" (cat, banana) and say the rhyming pairs in a sing-song. If still not yet, step back to clapping syllables for a week.",
       "milestone": "Says whether two spoken words rhyme with a thumbs up or down.",
@@ -31,7 +31,7 @@
     },
     {
       "id": "k1-u04-check-k1-u04-m1",
-      "prompt": "You need: shape cards: 2 circles, 2 squares, 2 triangles (usual positions, mixed sizes and colors), 2 rectangles, plus one turned triangle and one not-triangle for play. One try: 6 cards into 3 shape houses, then \"Show me the rectangle\" with 2 cards. Game: Shape houses. Put one of each shape down as the \"house\". 1. Say: \"Every shape wants to go home. Where does this one live?\" Let your child sort without correcting. 2. Say: \"Let's check each house.\" Strays your child moves themselves count. 3. Show a rectangle and a square. Say: \"This long one is a rectangle. Show me the rectangle.\" 4. Say: \"You put every triangle in the triangle house!\"",
+      "prompt": "You need: shape cards: 2 circles, 2 squares, 2 triangles (usual positions, mixed sizes and colors), 2 rectangles, plus one turned triangle and one not-triangle for play; 3 plates or sheets of paper with a circle, a square and a triangle drawn on them. One try: 6 cards into 3 shape houses, then \"Show me the rectangle\" with 2 cards. Game: Shape houses. The 3 plates are the houses. 1. Say: \"Every shape wants to go home. Where does this one live?\" Let your child sort without correcting. 2. Say: \"Let's check each house.\" Strays your child moves themselves count. 3. Show a rectangle and a square. Say: \"One of these is a rectangle. Show me the rectangle.\" 4. Say: \"You put every triangle in the triangle house!\"",
       "lookFor": "On their own: at least 5 of 6 in the right house, and your child points to the rectangle. Saying \"rectangle\" is not needed yet: knowing the word is the Pre-K 3 goal. A little help: 5 of 6 after you ask \"How many corners?\" about one card.",
       "ifNotYet": "Not yet looks like: sorts by color or size, or into one pile. A color sort is still a real sort: note it. Secure: sort snacks by shape. Not yet twice: sort 2 shapes only (circles and squares), same color.",
       "milestone": "Sorts circles, squares and triangles into groups and meets the rectangle.",
@@ -41,7 +41,7 @@
     },
     {
       "id": "k1-u04-check-k1-u04-l2",
-      "prompt": "You need: letter cards: M, S, and your child's first letter. One try: 2 finds (\"Show me M\", \"Show me S\", 2 cards each time) and 2 names. Sounds are played, never noted. Game: Letter friends. Say each letter as name, sound and keyword: \"M, /mmm/, moon.\" \"S, /sss/, sun.\" 1. Lay out M and S. Say: \"Show me M.\" Then \"Show me S.\" Shuffle between. 2. Hold one up. Say: \"What's this letter called?\" (M!) 3. Say: \"You know M! M, /mmm/, moon.\"",
+      "prompt": "You need: letter cards: M, S, and your child's first letter. One try: 2 finds (\"Show me M\", \"Show me S\", 2 cards each time) and 2 names. Sounds are played, never noted. Game: Letter friends. Say each letter as name, sound and keyword: \"M, /mmm/, moon.\" \"S, /sss/, sun.\" 1. Lay out M and S. Say: \"Show me M.\" Then \"Show me S.\" Shuffle between. 2. Hold up M, then S. For each, say: \"What's this letter called?\" 3. Say: \"You know M! M, /mmm/, moon.\"",
       "lookFor": "On their own: 2 of 2 finds and names both letters. A little help: names one after you give the keyword (\"It's the moon letter...\").",
       "ifNotYet": "Not yet looks like: mixes them up or doesn't name either, even with the keyword. Secure: hunt M and S in print. Not yet twice: one letter a day, made with your child's body and playdough.",
       "milestone": "Names the uppercase letters M and S and plays with their sounds.",
@@ -51,7 +51,7 @@
     },
     {
       "id": "k1-u04-check-k1-u04-m2",
-      "prompt": "You need: more fewer cards (pairs that clearly differ: 1 and 5, 2 and 6); counters. One try: 2 \"which has more?\" pairs. Matching to check is done with your help and is not scored. Game: Which plate has more? 1. Say: \"Which plate has more strawberries?\" (Your child points.) 2. Do a second pair. 3. With your help, put a bear next to each one on both plates. Say: \"Look, this one has extras. It has more!\"",
+      "prompt": "You need: more fewer cards (pairs that clearly differ: 1 and 5, 2 and 6); counters. One try: 2 \"which has more?\" pairs. Matching to check is done with your help and is not scored. Game: Which plate has more? The cards are the plates. 1. Lay down 1 apple and 5 apples. Say: \"Which plate has more apples?\" (Your child points.) 2. Do a second pair. 3. Together, put a counter on every picture on the card with fewer, then move those counters onto the other card. Say: \"Look, this one has extras. It has more!\"",
       "lookFor": "On their own: 2 of 2 \"more\" picks right. A little help: right after you spread the groups out so your child can see them clearly.",
       "ifNotYet": "Not yet looks like: picks the same side every time, or the plate with the bigger things. Secure: ask \"who has more?\" at meals. Not yet twice: use 1 and 6 only, with the same-size objects. Matching one to one on their own is a Pre-K 4 skill.",
       "milestone": "Tells which of two groups has more when the groups are clearly different, then checks by matching.",
