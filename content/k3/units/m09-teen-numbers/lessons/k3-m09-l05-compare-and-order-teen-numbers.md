@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This lesson uses the "ten and some more" idea to compare. Since every teen number has one ten, your child only needs to look at the extra ones to know which number is greater. They also practice putting teen numbers in order and reviews comparing groups by matching and counting.
+This lesson uses the "ten and some more" idea to compare. Since every teen number has one ten, your child only needs to look at the extra ones to know which number is greater. They also practice putting teen numbers in order and review comparing groups by matching and counting.
 
 ## Why it matters
 

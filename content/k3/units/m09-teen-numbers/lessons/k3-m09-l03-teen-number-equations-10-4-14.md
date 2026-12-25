@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Cut out the hide-zero cards: the long 10 card and the short cards 1 to 9. Practice the trick once yourself: lay the short 4 card exactly over the 0 of the 10 card so it reads 14. Set out the double ten frame mat, 20 counters, the +, = and number cards, a pencil and paper. For Day 2, draw a 3 by 3 grid on paper and write 11 to 19 in the boxes in mixed-up order.
+Five minutes. Cut out the hide-zero cards: the long 10 card and the short cards 1 to 9. Practice the trick once yourself: lay the short 4 card exactly over the 0 of the 10 card so it reads 14. Set out the double ten frame mat, 20 counters, the +, = and number cards, a pencil and paper. The number cards stop at 10, so write 14 on one of the spare cards. For Day 2, draw a 3 by 3 grid on paper and write 11 to 19 in the boxes in mixed-up order.
 
 ## Questions to ask
 
