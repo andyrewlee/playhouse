@@ -25,6 +25,7 @@ About 10 minutes.
 - If you use a ball, mark a North Pole with tape. Then mark New York (or your own town) and Mecca. New York is a bit less than halfway from the equator to the pole; Mecca is about a quarter of the way up. Mecca is a little less than a third of the way around the ball, to the east.
 - 16 slips of paper for the game.
 - If your family is Muslim, your child knows some of this from home. Let them teach that part.
+- If your child asks which faith is true, answer from what your own family believes. The lesson asks only that they can say, fairly and correctly, what Muslims believe.
 
 ## Questions to ask
 
@@ -178,7 +179,7 @@ Put the globe, chain and passage away. Your child works alone first, then you ta
 
 **You need:** 16 slips of paper, 20 coins or beans, two players
 
-The parent writes one word on the front of each slip and its origin on the back. English got eight of them from Arabic, some by way of other languages: algebra, algorithm, zero, cotton, sugar, coffee, lemon, giraffe. Eight come from elsewhere: tea (Chinese), pajamas (Persian and Urdu), shampoo (Hindi), tomato (Nahuatl, Mexico), potato (Taíno, the Caribbean), kindergarten (German), piano (Italian), robot (Czech). Stack them word side up. Your child starts with 10 coins and the parent, who has seen the backs, with 5. On your turn, bet 1 to 4 coins on "Arabic" or "elsewhere", then flip. Right, and you win your bet from the bank; wrong, and you lose it. If the bank runs out, keep the score on paper. Before betting you may pay 1 coin to slip the word to the bottom of the stack and take the next one. After all 16, most coins wins. What do the Arabic ones have in common? Think about markets and mathematics.
+The parent writes one word on the front of each slip and its origin on the back. English got eight of them from Arabic, some by way of other languages: algebra, algorithm, zero, cotton, sugar, coffee, lemon, giraffe. Eight come from elsewhere: tea (Chinese), pajamas (Persian and Urdu), shampoo (Hindi), tomato (Nahuatl, Mexico), potato (Taíno, the Caribbean), kindergarten (German), piano (Italian), robot (Czech). Stack them word side up. Your child starts with 10 coins and the parent, who has seen the backs, with 5. On your turn, bet 1 to 4 coins on "Arabic" or "elsewhere", then flip. Right, and you win your bet from the bank; wrong, and you lose it. If the bank runs out, keep the score on paper. Before betting you may pay 1 coin to slip the word to the bottom of the stack and take the next one. After all 16, most coins wins. If your family doesn't play betting games, leave the coins out and score 1 point for each right answer. What do the Arabic ones have in common? Think about markets and mathematics.
 
 ## Connect to life
 
