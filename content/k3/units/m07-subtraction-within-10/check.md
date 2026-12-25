@@ -125,7 +125,7 @@ Tick the score as you go.
 - *Answer:* 3, 3, 0, 1.
 - *Score (tick one):*
   - ☐ **2**: All 4 right, each within about 3 seconds.
-  - ☐ **1**: All right but some counted on fingers.
+  - ☐ **1**: 3 right, or all 4 right but some counted on fingers.
   - ☐ **0**: 2 or more wrong.
 
 **10.** Mixed: '2 + 3? 4 - 2? 1 + 3? 5 - 1?'
@@ -133,7 +133,7 @@ Tick the score as you go.
 - *Answer:* 5, 2, 4, 4.
 - *Score (tick one):*
   - ☐ **2**: All 4 right, quickly.
-  - ☐ **1**: All right but some counted on fingers.
+  - ☐ **1**: 3 right, or all 4 right but some counted on fingers.
   - ☐ **0**: 2 or more wrong.
 
 ### Mixed items: two skills at once

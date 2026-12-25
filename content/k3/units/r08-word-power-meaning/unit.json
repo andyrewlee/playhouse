@@ -13,7 +13,7 @@
   "checks": [
     {
       "id": "k3-r08-check-01",
-      "prompt": "Mix picture cards: apple, banana, dog, cow, shirt, dress. 'Sort them into groups. What is each group called?'",
+      "prompt": "Mix picture cards: pizza, carrot, cow, lion, shirt, dress. 'Sort them into groups. What is each group called?'",
       "lookFor": "Food, animals, clothes.",
       "ifNotYet": "Revisit k3-r08-l01. Play: Category sort (k3-pr-sorting-mats, k3-pr-word-meaning-cards): foods, animals, clothes; name each group. Odd one out: 'apple, pear, shoe, banana: which doesn't belong?' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
       "standards": ["L.K.5.a"],

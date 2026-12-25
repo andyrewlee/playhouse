@@ -26,7 +26,7 @@ This check covers: **L.K.1b** (Use frequently occurring nouns and verbs.), **L.K
 - ☐ Word meaning cards (noun and verb cards) (printable `k3-pr-word-meaning-cards`)
 - ☐ Question word cards (printable `k3-pr-question-word-cards`)
 - ☐ Position word cards (printable `k3-pr-position-cards`)
-- ☐ A teddy, a box, a cup and a spoon
+- ☐ A teddy, a cup, 3 spoons and 3 boxes (or 1 box and 3 toy buses)
 - ☐ Picture cards (printable `k3-pr-picture-cards`)
 - ☐ Primary writing paper and a pencil (printable `k3-pr-writing-paper`)
 
@@ -41,10 +41,10 @@ Tick the score as you go.
 ### Part 1: L.K.1b
 *Use frequently occurring nouns and verbs.*
 
-**01.** Mix 6 cards: dog, ball, apple, jump, run, swim. 'Sort them: naming words (things) and action words (things you do).'
+**01.** Mix 6 cards: dog, ball, apple, jump, clap, swim. 'Sort them: naming words (things) and action words (things you do).'
 - *You need:* noun and verb cards
 - *Your child:* Sorts nouns and verbs.
-- *Answer:* Things: dog, ball, apple. Actions: jump, run, swim.
+- *Answer:* Things: dog, ball, apple. Actions: jump, clap, swim.
 - *Score (tick one):*
   - ☐ **2**: All 6.
   - ☐ **1**: 4 or 5.
@@ -88,12 +88,12 @@ Tick the score as you go.
   - ☐ **1**: Says more than one, no reason.
   - ☐ **0**: Not yet.
 
-**06.** 'Listen: two foxes. How many foxes? What sound at the end tells you?'
+**06.** 'Listen: The foxes ran. Is that one fox or more than one? What sound at the end of foxes tells you?'
 - *Your child:* Uses -es as a meaning clue.
-- *Answer:* More than one (two); the /ez/ ending.
+- *Answer:* More than one; the /ez/ ending.
 - *Score (tick one):*
   - ☐ **2**: Both parts.
-  - ☐ **1**: Says two, no reason.
+  - ☐ **1**: Says more than one, no reason.
   - ☐ **0**: Not yet.
 
 ### Part 4: L.K.1d

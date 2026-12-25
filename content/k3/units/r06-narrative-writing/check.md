@@ -182,7 +182,7 @@ Tick the score as you go.
 - *Answer:* bed, sun.
 - *Score (tick one):*
   - ☐ **2**: Both correct.
-  - ☐ **1**: Both phonetically close (bd, sn).
+  - ☐ **1**: One correct, or both close (bd, sn).
   - ☐ **0**: Not yet.
 
 **16.** Look at a word in your child's story that they spelled themselves. *(observe)*

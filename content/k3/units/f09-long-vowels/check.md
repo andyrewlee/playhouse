@@ -84,7 +84,7 @@ Tick the score as you go.
 - *Answer:* cap, cape; kit, kite; hop, hope; the e makes the vowel say its name.
 - *Score (tick one):*
   - ☐ **2**: Reads all 6 and names the e.
-  - ☐ **1**: Reads 4 or 5.
+  - ☐ **1**: Reads 4 or 5, or reads all 6 but doesn't name the e.
   - ☐ **0**: 3 or fewer.
 
 **05.** Show tub, tube, pin, pine. 'Read each one and sort them: long vowel or short vowel?'
@@ -108,7 +108,7 @@ Tick the score as you go.
 - *Watch for:* Note any word your child misses or sounds out slowly; practice those.
 - *Score (tick one):*
   - ☐ **2**: Reads all 8 quickly.
-  - ☐ **1**: Reads all but 1 or 2, or reads some slowly.
+  - ☐ **1**: Reads at least half, or reads some slowly.
   - ☐ **0**: Reads fewer than half.
 
 **07.** Lay out the cards they, what, are. 'Point to the word ... they.'

@@ -51,7 +51,7 @@ Tick the score as you go.
   - ☐ **0**: Not yet.
 
 **02.** 'Let's put it on paper. Draw it and write I like... because...' (Your child writes; they can dictate the 'because' part if writing it is too much.)
-- *You need:* writing frame, crayons
+- *You need:* primary writing paper, crayons
 - *Your child:* Composes an opinion piece by drawing, dictating and writing.
 - *Answer:* A drawing plus 'I like ___' (sound spelling is fine) that names the topic and opinion.
 - *Score (tick one):*
@@ -126,12 +126,12 @@ Tick the score as you go.
   - ☐ **1**: Some words have first sounds only.
   - ☐ **0**: Random letters.
 
-**10.** 'Spell the word fun for me.'
+**10.** 'Spell the word hop for me.'
 - *You need:* paper
 - *Your child:* Spells a simple word phonetically.
-- *Answer:* fun (fn earns 1).
+- *Answer:* hop (hp earns 1).
 - *Score (tick one):*
-  - ☐ **2**: fun.
+  - ☐ **2**: hop.
   - ☐ **1**: 2 of 3 sounds.
   - ☐ **0**: 1 or none.
 

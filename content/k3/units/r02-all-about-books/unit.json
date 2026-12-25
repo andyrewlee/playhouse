@@ -76,7 +76,7 @@
     },
     {
       "id": "k3-r02-check-09",
-      "prompt": "Read Max and the Enormous Hill. Stop at 'enormous'. 'Enormous... what do you think enormous means? What clues help?'",
+      "prompt": "Read Max and the Enormous Hill. Stop after 'the biggest hill Max had ever seen.' 'What do you think enormous means? What clues help?'",
       "lookFor": "Very, very big ('the biggest hill Max had ever seen').",
       "ifNotYet": "Revisit k3-r02-l04. Play: Word catcher: pick one interesting word per book; talk about what it might mean using the pictures and the sentence. Model it: 'Hmm, I don't know that word. Let's look at the picture for a clue.' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
       "standards": ["RL.K.4"],

@@ -29,7 +29,7 @@ Anything your child reads themselves (shown in bold after *They read*) uses only
 
 - ☐ Word cards (or write the words on index cards) (printable `k3-pr-word-cards`)
 - ☐ Letter tiles including sh, ch, th tiles (printable `k3-pr-letter-tiles`)
-- ☐ Sight word cards (printable `k3-pr-sight-word-cards`)
+- ☐ Sight word cards and bingo board 1 (printable `k3-pr-sight-word-cards`)
 - ☐ The Ship mini-book (printable `k3-pr-decodable-books`)
 - ☐ 1 cup and 3 cups, 1 box and 2 boxes (real or toys)
 
@@ -102,13 +102,13 @@ Tick the score as you go.
 - *Watch for:* Note any word your child misses or sounds out slowly; practice those.
 - *Score (tick one):*
   - ☐ **2**: Reads all 10 quickly.
-  - ☐ **1**: Reads all but 1 or 2, or reads some slowly.
+  - ☐ **1**: Reads at least half, or reads some slowly.
   - ☐ **0**: Reads fewer than half.
 
-**07.** Sight word bingo: call 'do', 'with', 'where', 'two'. Your child covers each one on their bingo board.
-- *You need:* sight word bingo board
+**07.** Sight word bingo, board 1: call 'do', 'three', 'where', 'two'. Your child covers each one on their bingo board.
+- *You need:* sight word bingo board 1, 4 beans or counters
 - *Your child:* Finds sight words you call.
-- *Answer:* Covers do, with, where, two.
+- *Answer:* Covers do, three, where, two.
 - *Score (tick one):*
   - ☐ **2**: All 4.
   - ☐ **1**: 3.
@@ -148,7 +148,7 @@ Tick the score as you go.
   - ☐ **1**: The -s words right, but 'boxs' or 'buss'.
   - ☐ **0**: 2 or fewer.
 
-**11.** Show 1 cup, then 3 cups. 'Tell me about these.' Then the boxes.
+**11.** Show 1 cup, then 3 cups. 'Tell me what you see and how many.' Then 1 box and 2 boxes.
 - *You need:* cups and boxes
 - *Your child:* Uses plurals in their own words.
 - *Answer:* 'One cup, three cups'; 'one box, two boxes'.

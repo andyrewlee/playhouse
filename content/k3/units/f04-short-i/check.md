@@ -120,7 +120,7 @@ Tick the score as you go.
 - *Watch for:* Note any word your child misses or sounds out slowly; practice those.
 - *Score (tick one):*
   - ☐ **2**: Reads all 8 quickly.
-  - ☐ **1**: Reads all but 1 or 2, or reads some slowly.
+  - ☐ **1**: Reads at least half, or reads some slowly.
   - ☐ **0**: Reads fewer than half.
 
 **08.** Lay out the cards and, like, is. 'Point to the word ... and.'
@@ -196,11 +196,11 @@ Tick the score as you go.
 ### Part 8: RF.K.4
 *Read emergent-reader texts with purpose and understanding.*
 
-**15.** Write 'I like the big pig.' 'Read it to me.' Then: 'What is the pig like?'
+**15.** Write 'I like the big pig.' 'Read it to me.' Then: 'What kind of pig do I like?'
 - *You need:* paper
 - *Your child reads (show them these words):* **I like the big pig.**
 - *Your child:* Reads a decodable sentence with understanding.
-- *Answer:* Reads it; 'big'.
+- *Answer:* Reads it; 'big' or 'a big pig'.
 - *Score (tick one):*
   - ☐ **2**: Reads it and answers.
   - ☐ **1**: Needs one or two hints, or misses the question.

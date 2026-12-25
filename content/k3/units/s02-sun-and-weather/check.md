@@ -10,14 +10,14 @@ Do the check a few days after lesson 4, when the chart has at least two weeks of
 - Wait a slow count of five before you help.
 - Mark each item on the record sheet: **Got it** (without help), **Almost** (with one hint, or right with no reason) or **Not yet**.
 - Don't say "wrong". Say "Thank you! What about this one?" and write down their words.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use the "if not yet" idea in that item for about a week, then ask just that item again on a new day.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use the "if not yet" idea for that item in the app for about a week, then ask just that item again on a new day.
 - Item 8 is a safety rule. If it isn't quick and sure, practice it whatever the score.
 
 ## The check
 
 1. **Weather reporter (K-ESS2-1).** Go to the door or a window. "Be the weather reporter. Tell me three things about the weather right now, and how you know." **Answer:** Three things about the sky, warmth, wind or wet, with something they saw or felt
 2. **Two shoes (K-PS3-1).** "I left one shoe in the sun and one under the porch. After lunch I pick them both up. What will I notice? Why?" **Answer:** The one in the sun is warmer, because the sun shone on it
-3. **Build a shade (K-PS3-2).** Put a toy in the sun or in front of a lamp. "Keep this toy in the shade. Your shade has to stand up without you." **Answer:** Builds something that stands between the light and the toy, and fixes it if it isn't right
+3. **Build a shade (K-PS3-2).** Put a toy in the sun or in front of a lamp. Give your child a cloth, some paper, sticks and clay. "Keep this toy in the shade. Your shade has to stand up without you." **Answer:** Builds something that stands between the light and the toy, and fixes it if it isn't right
 4. **Storm tonight (K-ESS3-2).** "The radio says a big storm is coming tonight. What would you ask? What should we do before it gets here?" **Answer:** A real question, and one or two ways to get ready
 5. **Read the chart (K-ESS2-1).** Get your weather chart. "Which kind of weather came most? Which came least? What else do you notice?" **Answer:** Whatever your chart shows, found by counting or comparing
 6. **Sand and sea (K-PS3-1).** "At the beach the sand burned my feet, but the water was still cool. The sun was shining on both. What does that tell you?" **Answer:** The sun warms some things more, or faster, than others

@@ -12,7 +12,7 @@ This check covers: **K.G.A.1** (Describe objects in the environment using names 
 ## Unit check: How to run it
 
 - Make it a shape hunt with a 'shape bag' (a pillowcase holding the solid shapes). Your child pulls things out and you play each part.
-- This one has a lot of hands-on parts. It's fine to do parts 1 to 3 one day and 4 to 6 the next.
+- This one has a lot of hands-on parts. It's fine to do the first 8 items of the play order one day and the rest the next.
 - Pick a time when your child is rested and fed, such as mid-morning. Sit side by side, not across a table, so it feels like playing together.
 - Call it a game, never a test. Say: 'I want to see all the things you've learned. Let's play!'
 - Read your lines in the 'Say' parts in your own natural voice. You can repeat any question once.

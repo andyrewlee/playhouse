@@ -40,14 +40,14 @@ Everything here is meant to feel like a game, never a test. Each check is one-on
 | [k3-f07-check](../units/f07-short-e/check.md) | Hen House | Phonics and Word Reading | 23 | 15 | 9 | 18 |
 | [k3-f08-check](../units/f08-changing-sounds/check.md) | Word Changer Magic | Phonics and Word Reading | 26 | 12 | 5 | 11 |
 | [k3-f09-check](../units/f09-long-vowels/check.md) | Magic e Kite Festival | Phonics and Word Reading | 29 | 12 | 4 | 9 |
-| [k3-f10-check](../units/f10-ready-readers/check.md) | Ready Reader Show | Phonics and Word Reading | 33 | 14 | 6 | 13 |
+| [k3-f10-check](../units/f10-ready-readers/check.md) | Ready Reader Show | Phonics and Word Reading | 33 | 14 | 5 | 13 |
 | [k3-r01-check](../units/r01-story-time/check.md) | Story Time Chat | Reading, Writing, Speaking and Language | 5 | 15 | 9 | 18 |
 | [k3-r02-check](../units/r02-all-about-books/check.md) | Book Detective | Reading, Writing, Speaking and Language | 8 | 15 | 8 | 16 |
 | [k3-r03-check](../units/r03-learning-from-nonfiction/check.md) | Fact Finders | Reading, Writing, Speaking and Language | 13 | 15 | 8 | 16 |
 | [k3-r04-check](../units/r04-opinion-writing/check.md) | My Opinion Show | Reading, Writing, Speaking and Language | 16 | 15 | 9 | 18 |
 | [k3-r05-check](../units/r05-informative-writing-and-research/check.md) | Expert Day | Reading, Writing, Speaking and Language | 20 | 15 | 8 | 16 |
-| [k3-r06-check](../units/r06-narrative-writing/check.md) | Story Maker | Reading, Writing, Speaking and Language | 24 | 15 | 10 | 20 |
-| [k3-r07-check](../units/r07-word-power-grammar/check.md) | Word Builders | Reading, Writing, Speaking and Language | 27 | 13 | 8 | 16 |
+| [k3-r06-check](../units/r06-narrative-writing/check.md) | Story Maker | Reading, Writing, Speaking and Language | 24 | 30 | 10 | 20 |
+| [k3-r07-check](../units/r07-word-power-grammar/check.md) | Word Builders | Reading, Writing, Speaking and Language | 27 | 15 | 9 | 18 |
 | [k3-r08-check](../units/r08-word-power-meaning/check.md) | Word Wizard | Reading, Writing, Speaking and Language | 31 | 12 | 7 | 14 |
 | [k3-c01-check](../units/c01-thinking-like-a-computer/check.md) | Robot Test Day (optional, for the optional C01 unit) | Extra: Computer Science and AI | 25 | 15 | 7 | 18 |
 

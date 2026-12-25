@@ -27,7 +27,7 @@ This check covers: **RI.K.5** (Identify the front cover, back cover and title pa
 
 - ☐ One storybook and one nonfiction book with author and illustrator names
 - ☐ Parts of a book labels (optional) (printable `k3-pr-book-parts`)
-- ☐ Word meaning cards (duck, bat) (printable `k3-pr-word-meaning-cards`)
+- ☐ Word meaning cards (bat) (printable `k3-pr-word-meaning-cards`)
 
 ## Unit check: Read-aloud: Puddle Jumping
 
@@ -158,7 +158,7 @@ Tick the score as you go.
 ### Part 5: RL.K.4
 *Ask and answer questions about unknown words in a text.*
 
-**09.** Read Max and the Enormous Hill. Stop at 'enormous'. 'Enormous... what do you think enormous means? What clues help?'
+**09.** Read Max and the Enormous Hill. Stop after 'the biggest hill Max had ever seen.' 'What do you think enormous means? What clues help?'
 - *Your child:* Uses clues to figure out an unknown word, or asks about it.
 - *Answer:* Very, very big ('the biggest hill Max had ever seen').
 - *Score (tick one):*
@@ -196,7 +196,6 @@ Tick the score as you go.
 *Identify new meanings for familiar words and apply them accurately (e.g., duck is a bird and to duck).*
 
 **13.** 'A duck is a bird. What else can duck mean? Show me!'
-- *You need:* duck word card
 - *Your child:* Gives a second meaning for a familiar word.
 - *Answer:* To bend down quickly (your child ducks).
 - *Score (tick one):*

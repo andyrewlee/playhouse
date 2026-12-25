@@ -205,8 +205,8 @@ Tick the score as you go.
   - ☐ **1**: Reads it with one hint, or reads it but can't answer.
   - ☐ **0**: Can't read it yet.
 
-**16.** Open The Fat Cat to a page, or write 'The cat ran. Sam ran.' 'Read this page.' Then: 'Who ran?'
-- *You need:* The Fat Cat mini-book or paper
+**16.** Write 'The cat ran. Sam ran.' 'Read this to me.' Then: 'Who ran?'
+- *You need:* paper
 - *Your child reads (show them these words):* **The cat ran. Sam ran.**
 - *Your child:* Reads decodable text with understanding.
 - *Answer:* Reads it; 'the cat and Sam'.
@@ -241,7 +241,7 @@ Tick the score as you go.
 ### Part 10: RF.K.2c
 *Blend and segment onsets and rimes of single-syllable spoken words.*
 
-**19.** 'Let's make -at words. /h/ ... at? /m/ ... at? /r/ ... an?'
+**19.** 'Let's put words together. /h/ ... at? /m/ ... at? /r/ ... an?'
 - *Your child:* Blends onsets with rimes.
 - *Answer:* Hat, mat, ran.
 - *Score (tick one):*

@@ -23,8 +23,8 @@ This check covers: **L.K.5a** (Sort common objects into categories (e.g., shapes
 
 ## Unit check: What you need
 
-- ☐ Sorting mats and category cards (printable `k3-pr-sorting-mats`)
-- ☐ Word meaning cards (opposites, shades of meaning, multiple meanings) (printable `k3-pr-word-meaning-cards`)
+- ☐ Sorting mats (printable `k3-pr-sorting-mats`)
+- ☐ Word meaning cards (category pictures, opposites, shades of meaning, multiple meanings) (printable `k3-pr-word-meaning-cards`)
 - ☐ Buttons or pom-poms as 'gems'
 
 ## Unit check: The script
@@ -38,8 +38,8 @@ Tick the score as you go.
 ### Part 1: L.K.5a
 *Sort common objects into categories (e.g., shapes, foods) to gain a sense of the concepts the categories represent.*
 
-**01.** Mix picture cards: apple, banana, dog, cow, shirt, dress. 'Sort them into groups. What is each group called?'
-- *You need:* category cards
+**01.** Mix picture cards: pizza, carrot, cow, lion, shirt, dress. 'Sort them into groups. What is each group called?'
+- *You need:* category cards (in the word meaning cards)
 - *Your child:* Sorts into categories and names them.
 - *Answer:* Food, animals, clothes.
 - *Score (tick one):*

@@ -197,7 +197,7 @@ Tick the score as you go.
 ### Part 7: SL.K.3
 *Ask and answer questions in order to seek help, get information, or clarify something that is not understood.*
 
-**17.** In a robot voice: 'Beep. Fish can climb trees.' 'Is that true? How could we find out?'
+**17.** In a robot voice: 'Beep. Cows lay eggs.' 'Is that true? How could we find out?'
 - *Your child:* Questions a claim and names a way to check.
 - *Answer:* No; ask a grown-up, look in a book, or look it up together.
 - *Score (tick one):*
@@ -221,7 +221,7 @@ Tick the score as you go.
 - *Your child:* Plans a route with arrows, then follows an if-then rule using position words.
 - *Answer:* A program that reaches the teddy; red blocks on the box, the others beside it.
 - *Watch for:* Does your child test and fix the program if it misses?
-- *Puts together:* PK.CS and K.G.A.1 and K.MD.B.3 (from k3-c01-l01, k3-c01-l02, k3-c01-l03, k3-c01-l04, k3-c01-l05, k3-c01-l06, k3-c01-l07, k3-c01-l08)
+- *Puts together:* PK.CS and K.G.A.1 and K.MD.B.3 (from k3-c01-l02, k3-c01-l03, k3-c01-l05)
 - *Score (tick one):*
   - ☐ **2**: Writes a program that works and follows the if-then rule with every block.
   - ☐ **1**: Gets some of the parts on their own, or all of them with one hint.
@@ -232,7 +232,7 @@ Tick the score as you go.
 - *Your child:* Follows an if-then rule about rhymes, then counts the result.
 - *Answer:* Hat, bat and mat in the rhyme cup; 3.
 - *Watch for:* Does your child apply the rule the same way every time, like a machine?
-- *Puts together:* PK.CS and RF.K.2a and K.CC.B.5 (from k3-c01-l01, k3-c01-l02, k3-c01-l03, k3-c01-l04, k3-c01-l05, k3-c01-l06, k3-c01-l07, k3-c01-l08)
+- *Puts together:* PK.CS and RF.K.2a and K.CC.B.5 (from k3-c01-l05, k3-c01-l06, k3-c01-l08)
 - *Score (tick one):*
   - ☐ **2**: Sorts all five words correctly and counts 3.
   - ☐ **1**: Gets some of the parts on their own, or all of them with one hint.
@@ -280,7 +280,7 @@ Tick the score as you go.
 ## Unit check: If not yet
 
 **PK.CS** (Secure (mastered): 9 or more of 11 points, with no item at 0 (about 80%).)
-- Revisit: k3-c01-l01, k3-c01-l02, k3-c01-l03, k3-c01-l04, k3-c01-l05, k3-c01-l07, k3-c01-l08
+- Revisit the lesson for each item that was missed: 01, k3-c01-l02; 02, k3-c01-l03; 03, k3-c01-l04; 04, k3-c01-l05; 05, k3-c01-l07; 06, k3-c01-l08
 - Robot grown-up: your child lays homemade arrow cards on the floor and you walk them exactly, including any bug.
 - Repeat and fix: clap or hop patterns where your child says the short program ('jump 3 times'), and the red ball robot game for teaching with examples.
 - Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.
@@ -322,8 +322,8 @@ Tick the score as you go.
 - Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.
 
 **Mixed items** (if your child is secure on each skill alone but not yet on a mixed item)
-- M1: revisit k3-c01-l01, k3-c01-l02, k3-c01-l03, k3-c01-l04, k3-c01-l05, k3-c01-l06, k3-c01-l07, k3-c01-l08. Robot errands: your child programs you with arrows to fetch a toy, then gives you an if-then rule for putting it away.
-- M2: revisit k3-c01-l01, k3-c01-l02, k3-c01-l03, k3-c01-l04, k3-c01-l05, k3-c01-l06, k3-c01-l07, k3-c01-l08. Sorting machine: take turns making if-then rules (rhymes, colors, sizes) and count what lands in each pile.
+- M1: revisit k3-c01-l02, k3-c01-l03, k3-c01-l05. Robot errands: your child programs you with arrows to fetch a toy, then gives you an if-then rule for putting it away.
+- M2: revisit k3-c01-l05, k3-c01-l06, k3-c01-l08. Sorting machine: take turns making if-then rules (rhymes, colors, sizes) and count what lands in each pile.
 - Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.
 
 ## Unit check: When you're done

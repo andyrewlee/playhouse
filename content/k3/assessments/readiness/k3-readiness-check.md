@@ -255,7 +255,7 @@ Quick addition: '2 + 1? 3 + 2? 4 + 1? 1 + 1? 0 + 4? 2 + 2?'
 - *Answer:* 3, 5, 5, 2, 4, 4.
 - *Score (tick one):*
   - ☐ **2**: All 6, each within about 3 seconds.
-  - ☐ **1**: 5 or 6 right but some counted on fingers.
+  - ☐ **1**: 5 right, or all 6 right but some counted on fingers.
   - ☐ **0**: 4 or fewer.
 
 **1.22** `K.OA.A.5`  
@@ -264,7 +264,7 @@ Quick subtraction: '5 - 1? 4 - 2? 3 - 1? 5 - 3? 2 - 2? 4 - 3?'
 - *Answer:* 4, 2, 2, 2, 0, 1.
 - *Score (tick one):*
   - ☐ **2**: All 6, quickly.
-  - ☐ **1**: 5 or 6 right, some counted.
+  - ☐ **1**: 5 right, or all 6 right but some counted on fingers.
   - ☐ **0**: 4 or fewer.
 
 **1.23** `K.NBT.A.1`  
@@ -459,8 +459,8 @@ Mix picture cards of foods, animals and clothes. 'Sort them into groups and tell
 - *Answer:* Cats, boxes, dishes, dogs.
 - *Score (tick one):*
   - ☐ **2**: All 4.
-  - ☐ **1**: The -s ones right, the -es ones not.
-  - ☐ **0**: 2 or fewer.
+  - ☐ **1**: 2 or 3 right.
+  - ☐ **0**: 1 or none.
 
 **2.15** `L.K.4b`  
 'What does unhappy mean? What does redo mean? If I say bugs, is it one bug or more?'
@@ -901,7 +901,7 @@ Before reading Benny and the Red Scarf: 'Let's find out what happened to Benny's
 - *Answer:* Listens and reacts; 'A bird used it for her nest.'
 - *Score (tick one):*
   - ☐ **2**: Engaged and answers the purpose question.
-  - ☐ **1**: Engaged with reminders, or answers after a page is shown.
+  - ☐ **1**: Engaged with reminders, or answers after you reread that part.
   - ☐ **0**: Can't stay with it today.
 
 **4.02** `RL.K.1`  
@@ -951,7 +951,7 @@ Read the poem Snowflakes. 'Was that a story or a poem? How do you know? What abo
   - ☐ **0**: Not yet.
 
 **4.07** `RL.K.9`  
-'Remember Pip from Pip and the Rainy Day (the R01 check), or another story they know well? How was Benny's adventure like Pip's? How was it different?'
+'Remember Pip from Pip and the Rainy Day? How was Benny's adventure like Pip's? How was it different?' (Pip's story is in the Story Time check. Another story your child knows well is fine too.)
 - *Your child:* Compares characters' adventures.
 - *Answer:* Same: both had a problem, a grandma, and a happy ending. Different: Benny lost something and was kind to a bird; Pip was stuck inside on a rainy day.
 - *Score (tick one):*
@@ -1045,7 +1045,7 @@ Before reading Sea Turtles: 'Let's find out where baby sea turtles hatch.' After
 - *Answer:* Sea turtles; any two true details.
 - *Score (tick one):*
   - ☐ **2**: Topic and two details.
-  - ☐ **1**: Topic and one detail.
+  - ☐ **1**: Topic and one detail, or two details without the topic.
   - ☐ **0**: Topic only, or nothing.
 
 **4.16** `RI.K.1`  
@@ -1234,7 +1234,7 @@ Shared research: 'Our question: where do tortoises live? Let's find out in the s
   - ☐ **0**: Neither.
 
 **4.36** `W.K.6` *(portfolio)*  
-Portfolio: did they publish writing with a digital tool this year (in R04 or later)? If not, do it now: they type 'Sea Turtles' or record a voice note reading their fact page, and send it to a relative with you.
+Portfolio: did they publish writing with a digital tool this year (in Opinion Writing or later)? If not, do it now: they type 'Sea Turtles' or record a voice note reading their fact page, and send it to a relative with you.
 - *Your child:* Explores digital tools to produce and publish writing, with support.
 - *Answer:* Typed or recorded and shared, with your guidance.
 - *Score (tick one):*

@@ -10,13 +10,13 @@ Do the check a few days after lesson 4, so that you see what has stayed. It take
 - Wait a slow count of five before you help.
 - Mark each item on the record sheet: **Got it** (without help), **Almost** (with one hint, or right with no reason) or **Not yet**.
 - Don't say "wrong". Say "Thanks! Here's the next one," and write down their words.
-- **Ready to move on:** 6 or more of 8 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use the "if not yet" idea in that item for about a week, then try just that item again on a new day.
+- **Ready to move on:** 6 or more of 8 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use the "if not yet" idea for that item in the app for about a week, then try just that item again on a new day.
 
 ## The check
 
 1. **Bring it closer (K-PS2-1).** Put a toy on a scarf, out of reach. "Bring the toy to you without getting up. Was that a push or a pull? How do you know?" **Answer:** A pull; it came closer
 2. **Turn the ball (K-PS2-2).** Put a cup on the floor, off to one side. "I'm going to roll this ball straight. Use this book to make it go to the cup." Roll three times. **Answer:** Slants the book so that the ball turns toward the cup, and moves it after a miss
-3. **What must it do? (K-2-ETS1-1)** "The cat keeps knocking over their water bowl. Before we build something, what would you ask? What must the new bowl do?" **Answer:** A question about the problem, and a must such as "It must not tip"
+3. **What must it do? (K-2-ETS1-1)** "The cat keeps knocking over her water bowl. Before we build something, what would you ask? What must the new bowl do?" **Answer:** A question about the problem, and a must such as "It must not tip"
 4. **Close and far (K-PS2-1).** Put a toy car on a line. "Make it stop close to the line. Now make it go far. What was different?" **Answer:** A little push, then a big one; a bigger push makes it go farther
 5. **Read the marks (K-PS2-2).** Draw a row of 5 smiles, then a row of 2 smiles and 3 lines. "Two ramps were built to send a ball to a cup. A smile is a hit. Which ramp does its job better? How can you tell?" **Answer:** The first; it hit more times
 6. **Must or nice? (K-2-ETS1-1)** "I want to make something to carry five eggs to Grandma's house. Which of these is a must: it is pink, it has a bow, or the eggs don't break? Tell me one more must." **Answer:** The eggs don't break; any other real must, such as "it holds five"

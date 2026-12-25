@@ -151,7 +151,7 @@ Tick the score as you go.
 - *Watch for:* Does your child say fun slowly to hear the start?
 - *Puts together:* RF.K.2a and RF.K.3a (from k3-f01-l02, k3-f01-l04)
 - *Score (tick one):*
-  - ☐ **2**: Says they rhyme and point to f.
+  - ☐ **2**: Says they rhyme and points to f.
   - ☐ **1**: Gets one of the two parts on their own, or both with one hint.
   - ☐ **0**: Not yet, even with a hint.
 

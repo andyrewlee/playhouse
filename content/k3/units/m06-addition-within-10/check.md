@@ -104,7 +104,7 @@ Tick the score as you go.
 - *Answer:* 4, 4, 5, 5.
 - *Score (tick one):*
   - ☐ **2**: All 4 right, each within about 3 seconds.
-  - ☐ **1**: All right but your child counts on fingers for some.
+  - ☐ **1**: 3 right, or all 4 right but your child counts on fingers for some.
   - ☐ **0**: 2 or more wrong.
 
 **08.** '4 + 1? 0 + 5? 3 + 2? 1 + 1?'
@@ -112,7 +112,7 @@ Tick the score as you go.
 - *Answer:* 5, 5, 5, 2.
 - *Score (tick one):*
   - ☐ **2**: All 4 right, each within about 3 seconds.
-  - ☐ **1**: All right but some counted on fingers.
+  - ☐ **1**: 3 right, or all 4 right but some counted on fingers.
   - ☐ **0**: 2 or more wrong.
 
 ### Part 4: K.CC.A.2

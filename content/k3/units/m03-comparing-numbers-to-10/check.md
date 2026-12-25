@@ -43,7 +43,7 @@ Tick the score as you go.
 **01.** Line up 6 cars. Put 4 people across from them, one per car, leaving 2 cars empty. 'Does everyone get a car? Are there more cars or more people?'
 - *You need:* 6 cars, 4 people
 - *Your child:* Compares by matching.
-- *Answer:* More cars.
+- *Answer:* Yes, everyone gets a car. There are more cars.
 - *Score (tick one):*
   - ☐ **1**: Says more cars and points to the extra cars.
   - ☐ **0**: Not yet, or only with your help.

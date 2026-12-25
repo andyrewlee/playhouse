@@ -125,7 +125,7 @@ Tick the score as you go.
 - *Watch for:* Note any word your child misses or sounds out slowly; practice those.
 - *Score (tick one):*
   - ☐ **2**: Reads all 8 quickly.
-  - ☐ **1**: Reads all but 1 or 2, or reads some slowly.
+  - ☐ **1**: Reads at least half, or reads some slowly.
   - ☐ **0**: Reads fewer than half.
 
 **09.** Lay out the cards was, play, down. 'Point to the word ... was.'

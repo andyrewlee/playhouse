@@ -84,7 +84,7 @@ On day 2, play Catch the Guessing Machine (below), then go on the Alive or Not A
 - **Ask, don't tell:** When the machine says the cow jumped over the car, don't correct it. Ask "It sounded so sure. Is the machine right? How could we find out?"
 - **If your child is stuck:** Sing the whole line slowly together and stop before the last word. Hold up only two cards, the right one and a silly one: "Which one sounds like our song?"
 - **When they get it right:** Ask "How did you know moon comes next?" Then: "If a voice helper told you the moon is made of cheese, what question would you ask, and who would you ask?"
-- **Come back to it:** A day or two later at breakfast, in a robot voice: "Fish can climb trees." See if your child says "Let's check!" and asks a question. Next week, play the rhyme pairs with new cards: hat and cat, bug and rug.
+- **Come back to it:** A day or two later at breakfast, in a robot voice: "Cows lay eggs." See if your child says "Let's check!" and asks a question. Next week, play the rhyme pairs with new cards: hat and cat, bug and rug.
 
 ## If your child needs more support
 

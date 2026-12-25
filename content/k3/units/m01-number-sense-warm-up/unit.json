@@ -122,7 +122,7 @@
     {
       "id": "k3-m01-check-m1",
       "prompt": "Team booth again: put 6 of your child's toys in a line and 4 of Teddy's toys in a messy pile. 'Count your team. How many? Now count Teddy's team. How many? Who has more?'",
-      "lookFor": "6 and 4; your child's team has more. do they use the two numbers they just said to decide, or go back to matching?",
+      "lookFor": "6 and 4; your child's team has more. Do they use the two numbers they just said to decide, or go back to matching?",
       "ifNotYet": "Revisit k3-m01-l03, k3-m01-l04, k3-m01-l05. Play: Two-plate snack: count two small piles of crackers, say each total, then say which plate has more. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
       "standards": ["K.CC.B.4.b", "K.CC.C.6"],
       "lessons": ["k3-m01-l03", "k3-m01-l04", "k3-m01-l05"]

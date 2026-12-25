@@ -27,7 +27,7 @@ This check covers: **W.K.2** (Use drawing, dictating and writing to compose info
 
 - ☐ Your child's all-about book (from k3-r05-l04) or the informative writing frame (printable `k3-pr-writing-frames`)
 - ☐ Shared research organizer (printable `k3-pr-research-organizer`)
-- ☐ A nonfiction book about an animal your child likes
+- ☐ A nonfiction book about your child's topic (birds, if they made the bird book)
 - ☐ Paper, pencil and crayons
 
 ## Unit check: Read-aloud: Snails
@@ -53,7 +53,7 @@ Tick the score as you go.
 
 **01.** 'What is your all-about book about?'
 - *Your child:* Names their topic.
-- *Answer:* Names the topic (e.g. 'my dog', 'trains').
+- *Answer:* Names the topic (e.g. 'birds', 'my dog').
 - *Score (tick one):*
   - ☐ **1**: Names the topic clearly.
   - ☐ **0**: Not yet, or only with your help.

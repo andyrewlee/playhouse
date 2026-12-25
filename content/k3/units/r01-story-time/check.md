@@ -69,7 +69,7 @@ Tick the score as you go.
 - *Answer:* Old socks (and buttons, yarn).
 - *Score (tick one):*
   - ☐ **2**: Says socks.
-  - ☐ **1**: Says buttons or yarn but not socks, or needs the page shown.
+  - ☐ **1**: Says buttons or yarn but not socks, or needs you to reread that part.
   - ☐ **0**: Not yet.
 
 ### Part 2: RL.K.10
@@ -88,7 +88,7 @@ Tick the score as you go.
 - *Answer:* Yes: they made sock puppets and put on a show.
 - *Score (tick one):*
   - ☐ **2**: Answers the purpose question with the puppet show.
-  - ☐ **1**: Answers after a page is shown.
+  - ☐ **1**: Answers after you reread that part.
   - ☐ **0**: Not yet.
 
 ### Part 3: SL.K.1a

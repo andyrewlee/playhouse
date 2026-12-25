@@ -14,7 +14,7 @@
     {
       "id": "k3-r05-check-01",
       "prompt": "'What is your all-about book about?'",
-      "lookFor": "Names the topic (e.g. 'my dog', 'trains').",
+      "lookFor": "Names the topic (e.g. 'birds', 'my dog').",
       "ifNotYet": "Revisit k3-r05-l01, k3-r05-l04. Play: All-about page (k3-pr-writing-frames): your child picks a topic they know (their cat, the park) and draws and labels one fact. Teach-me game: they tell you three things about a topic and you write them down. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
       "standards": ["W.K.2"],
       "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",

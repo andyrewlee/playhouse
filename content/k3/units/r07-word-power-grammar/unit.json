@@ -13,8 +13,8 @@
   "checks": [
     {
       "id": "k3-r07-check-01",
-      "prompt": "Mix 6 cards: dog, ball, apple, jump, run, swim. 'Sort them: naming words (things) and action words (things you do).'",
-      "lookFor": "Things: dog, ball, apple. Actions: jump, run, swim.",
+      "prompt": "Mix 6 cards: dog, ball, apple, jump, clap, swim. 'Sort them: naming words (things) and action words (things you do).'",
+      "lookFor": "Things: dog, ball, apple. Actions: jump, clap, swim.",
       "ifNotYet": "Revisit k3-r07-l01. Play: Naming and action words: you name a thing (ball), your child says what it can do (bounce). Noun/verb cards (k3-pr-word-meaning-cards): sort into 'things' and 'actions'. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
       "standards": ["L.K.1.b"],
       "milestone": "Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
@@ -112,8 +112,8 @@
     },
     {
       "id": "k3-r07-check-06",
-      "prompt": "'Listen: two foxes. How many foxes? What sound at the end tells you?'",
-      "lookFor": "More than one (two); the /ez/ ending.",
+      "prompt": "'Listen: The foxes ran. Is that one fox or more than one? What sound at the end of foxes tells you?'",
+      "lookFor": "More than one; the /ez/ ending.",
       "ifNotYet": "Revisit k3-r07-l02, k3-f10-l05. Play: Word part play: happy/unhappy, tie/untie, do/redo, help/helpful, fear/fearless; 'What does the part change?' -s and -ed listening: 'Is it one or more? Now or yesterday?' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
       "standards": ["L.K.4.b"],
       "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
