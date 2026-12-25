@@ -418,7 +418,7 @@ def vis_size(v, w, g):
         items = v.get("coins") or []
         return min(w, sum(coin_size(x)[0] + 10 for x in items)), max([coin_size(x)[0] for x in items if x not in ("dollar", "five", "ten")] + [0.7 * INCH]) + 4
     if k == "ruler":
-        return min(w, (num(v.get("length"), 3) + 1.2) * (INCH if v.get("unit", "in") == "in" else INCH / 2.54)), 64
+        return min(w, (math.ceil(num(v.get("length"), 3)) + 1) * (INCH if v.get("unit", "in") == "in" else INCH / 2.54) + 24), 64
     if k == "card":
         fs = SIZES[g]["text"] - 1
         cw = min(w, num(v.get("width"), 6.4) * INCH)
@@ -794,7 +794,7 @@ def v_ruler(c, v, x, top, w, h, g, color):
     unit = INCH if v.get("unit", "in") == "in" else INCH / 2.54
     ln = num(v.get("length"), 3)
     marks = int(num(v.get("marks"), 4 if v.get("unit", "in") == "in" else 1))
-    full = math.ceil(ln) + 1
+    full = min(math.ceil(ln) + 1, int((w - 18) / unit))      # one unit to spare, when the page has room for it
     x0 = x + 4
     if v.get("object", True):
         c.setFillColor(color)
@@ -975,20 +975,26 @@ def v_coordinate(c, v, x, top, w, h, g, color):
         c.drawCentredString(zx, oy + n * cell + 7, "y")
     c.setFont("Sans", 9)
     c.setFillColor(INK)
+    taken = []                               # where the axis numbers are, so a point's letter keeps off them
+
+    def number_at(cx, y, text, right=False):
+        (c.drawRightString if right else c.drawCentredString)(cx, y, text)
+        tw = pdfmetrics.stringWidth(text, "Sans", 9)
+        taken.append((cx - (tw if right else tw / 2), y, cx + (0 if right else tw / 2), y + 6.6))
     if not v.get("hide_numbers"):
         for i in range(n + 1):
             val = lo + i
             if val % every:
                 continue
             if lo == 0:
-                c.drawCentredString(ox + i * cell, oy - 12, tick(i, xs, x0v))
+                number_at(ox + i * cell, oy - 12, tick(i, xs, x0v))
                 if i or y0v:
-                    c.drawRightString(ox - 4, oy + i * cell - 3 + (6 if not i else 0), tick(i, ys, y0v))
+                    number_at(ox - 4, oy + i * cell - 3 + (6 if not i else 0), tick(i, ys, y0v), right=True)
             elif val:
-                c.drawCentredString(ox + i * cell, zy - 11, tick(val, xs))
-                c.drawRightString(zx - 3, oy + i * cell - 3, tick(val, ys))
+                number_at(ox + i * cell, zy - 11, tick(val, xs))
+                number_at(zx - 3, oy + i * cell - 3, tick(val, ys), right=True)
         if lo != 0:
-            c.drawRightString(zx - 3, zy - 11, "0")
+            number_at(zx - 3, zy - 11, "0", right=True)
     if v.get("x_label"):
         c.setFont("Sans-Bold", 10)
         c.drawCentredString(ox + n * cell / 2, oy - 26, s(v.get("x_label")))
@@ -999,11 +1005,23 @@ def v_coordinate(c, v, x, top, w, h, g, color):
         c.rotate(90)
         c.drawCentredString(0, 0, s(v.get("y_label")))
         c.restoreState()
+    lines = []
     for sg in v.get("segments") or []:
         c.setStrokeColor(color)
         c.setLineWidth(1.6)
-        c.line(zx + (num(sg.get("x1")) - x0v) / xs * cell, zy + (num(sg.get("y1")) - y0v) / ys * cell,
-               zx + (num(sg.get("x2")) - x0v) / xs * cell, zy + (num(sg.get("y2")) - y0v) / ys * cell)
+        lines.append((zx + (num(sg.get("x1")) - x0v) / xs * cell, zy + (num(sg.get("y1")) - y0v) / ys * cell,
+                      zx + (num(sg.get("x2")) - x0v) / xs * cell, zy + (num(sg.get("y2")) - y0v) / ys * cell))
+        c.line(*lines[-1])
+
+    def hits(box, others):
+        return sum(1 for o in others if box[0] < o[2] and o[0] < box[2] and box[1] < o[3] and o[1] < box[3])
+
+    def crossed(box):                        # how many of the lines run through the box
+        n_in = 0
+        for (ax, ay, bx, by) in lines:
+            pts = [(ax + (bx - ax) * k / 60, ay + (by - ay) * k / 60) for k in range(61)]
+            n_in += any(box[0] < qx < box[2] and box[1] < qy < box[3] for qx, qy in pts)
+        return n_in
     for p in v.get("points") or []:
         px, py = zx + (num(p.get("x")) - x0v) / xs * cell, zy + (num(p.get("y")) - y0v) / ys * cell
         c.setFillColor(color)
@@ -1011,7 +1029,14 @@ def v_coordinate(c, v, x, top, w, h, g, color):
         if p.get("label"):
             c.setFillColor(INK)
             c.setFont("Sans-Bold", 11)
-            c.drawString(px + 5, py + 4, s(p.get("label")))
+            lw_ = pdfmetrics.stringWidth(s(p.get("label")), "Sans-Bold", 11)
+            spots = [(px + 5, py + 4), (px + 5, py - 13), (px - 5 - lw_, py + 4), (px - 5 - lw_, py - 13)]
+            boxes = [(a, b, a + lw_, b + 8) for a, b in spots]
+            best = 0                         # above and to the right, unless a number or another letter is there
+            if hits(boxes[0], taken):
+                best = min(range(4), key=lambda k: (hits(boxes[k], taken), crossed(boxes[k]), k))
+            taken.append(boxes[best])
+            c.drawString(*spots[best], s(p.get("label")))
 
 
 def v_box_plot(c, v, x, top, w, h, g, color):
@@ -1757,11 +1782,17 @@ def header(c, L, ws, color, x0, x1, page):
     tx = x0 + TITLE_BAR_W + 9
     fs = fit_size(title, "Sans-Bold", 21 if not page else 15, x1 - tx, 11)
     base = TOP - 40
+    rows = [title]
+    if pdfmetrics.stringWidth(title, "Sans-Bold", fs) > x1 - tx:      # too long for one line at any size worth reading
+        from reportlab.lib.utils import simpleSplit
+        fs, base = 12.5, TOP - 43
+        rows = simpleSplit(title, "Sans-Bold", fs, x1 - tx)
     c.setFillColor(color)
-    c.roundRect(x0, base - 2, TITLE_BAR_W, fs * 0.729 + 4, TITLE_BAR_W / 2, stroke=0, fill=1)
+    c.roundRect(x0, base - 2, TITLE_BAR_W, fs * 0.729 + 4 + (len(rows) - 1) * 15, TITLE_BAR_W / 2, stroke=0, fill=1)
     c.setFont("Sans-Bold", fs)
     c.setFillColor(INK)
-    c.drawString(tx, base, title)
+    for k, row in enumerate(reversed(rows)):
+        c.drawString(tx, base + k * 15, row)
     c.setFillColor(SOFT)
     return TOP - 54
 
@@ -1803,7 +1834,7 @@ def note_lines_of(ws, w):
     return simpleSplit("For the grown-up: " + note, "Sans", NOTE_PT, w) if note else []
 
 
-def paginate(blocks, first_avail, avail):
+def paginate(blocks, first_avail, avail, item_gap=GAP):
     """Blocks -> pages (lists of block indexes). A block that keeps with the next one moves with it."""
     pages, cur, used = [], [], 0.0
     cap = first_avail
@@ -1813,9 +1844,9 @@ def paginate(blocks, first_avail, avail):
         j = i
         while blocks[j].keep_next and j + 1 < len(blocks):
             j += 1
-            need += GAP * 0.3 + blocks[j].h
+            need += item_gap * 0.3 + blocks[j].h
         prev = blocks[cur[-1]] if cur else None
-        gap = GAP if prev is not None and (prev.sep or blocks[i].number is not None) else 0
+        gap = item_gap if prev is not None and (prev.sep or blocks[i].number is not None) else 0
         if cur and used + gap + need > cap:
             pages.append(cur)
             cur, used, cap = [], 0.0, avail
@@ -1828,23 +1859,58 @@ def paginate(blocks, first_avail, avail):
     return pages or [[]]
 
 
+# A little smaller and closer together, tried in turn when that saves a nearly empty last page.
+TIGHTER = ((1, 0.75), (0.97, 0.75), (0.94, 0.7), (0.91, 0.65))
+
+
+def true_size(ws):
+    """Whether something on the page is measured with a real ruler, so it must print at its own size."""
+    def kinds(x):
+        if isinstance(x, dict):
+            return ([x["kind"]] if "kind" in x else []) + [k for y in x.values() for k in kinds(y)]
+        return [k for y in x for k in kinds(y)] if isinstance(x, list) else []
+    note = s(ws.get("instructions_parent")).lower()
+    return "ruler" in kinds(ws.get("items") or []) or "100%" in note or "true size" in note
+
+
+def lay_out(L, ws, w, foot_top, body_top):
+    """The worksheet's blocks on their pages, and the scale and space between items they are drawn at."""
+    g, code = L["grade"], L["unit_code"][0].lower()
+    items = [z for z in ws.get("items") or [] if isinstance(z, dict)]
+
+    def at(scale, item_gap):
+        blocks = group_compact(L, items, w / scale, g, code)
+        return blocks, paginate(blocks, (body_top - foot_top) / scale, (body_top - FOOT_TOP) / scale, item_gap)
+    blocks, pages = at(1, GAP)
+    last = sum(blocks[i].h + GAP for i in pages[-1])
+    if len(pages) > 1 and last < 0.3 * (body_top - FOOT_TOP) and not true_size(ws):
+        for scale, k in TIGHTER:
+            b, p = at(scale, GAP * k)
+            if len(p) < len(pages):
+                return b, p, scale, GAP * k
+    return blocks, pages, 1, GAP
+
+
 def draw_worksheet(c, L, ws):
     g = L["grade"]
     code = L["unit_code"][0].lower()
     color = COLOR[code]
     x0, x1 = MARGIN_X, PAGE_W - MARGIN_X
     w = x1 - x0
-    items = [z for z in ws.get("items") or [] if isinstance(z, dict)]
-    blocks = group_compact(L, items, w, g, code)
     notes = note_lines_of(ws, w)
     foot_top = FOOT_TOP + (len(notes) * NOTE_PT * 1.3 + 6 if notes else 0)
     body_top = TOP - 54 - 8
-    pages = paginate(blocks, body_top - foot_top, TOP - 54 - 8 - FOOT_TOP)
+    blocks, pages, scale, item_gap = lay_out(L, ws, w, foot_top, body_top)
+    x1, w = x0 + w / scale, w / scale        # from here on, sizes are before scaling
     for p, idx in enumerate(pages):
         if p:
             c.showPage()
-        header(c, L, ws, color, x0, x1, p)
-        footer(c, L, ws, x0, x1, p, len(pages), notes if p == 0 else [])
+        header(c, L, ws, color, x0, PAGE_W - MARGIN_X, p)
+        footer(c, L, ws, x0, PAGE_W - MARGIN_X, p, len(pages), notes if p == 0 else [])
+        if scale != 1:                       # shrink toward the top left corner of the page's body
+            c.saveState()
+            c.translate(x0 * (1 - scale), body_top * (1 - scale))
+            c.scale(scale, scale)
         y = body_top
         for k, bi in enumerate(idx):
             b = blocks[bi]
@@ -1853,8 +1919,8 @@ def draw_worksheet(c, L, ws):
                 if prev.sep and b.number is not None:
                     c.setStrokeColor(colors.HexColor("#e3e3e3"))
                     c.setLineWidth(0.6)
-                    c.line(x0, y - GAP / 2 + 1, x1, y - GAP / 2 + 1)
-                y -= GAP if (prev.sep or b.number is not None) else 0
+                    c.line(x0, y - item_gap / 2 + 1, x1, y - item_gap / 2 + 1)
+                y -= item_gap if (prev.sep or b.number is not None) else 0
             c.saveState()
             try:
                 if b.number and b.number > 0:
@@ -1866,6 +1932,8 @@ def draw_worksheet(c, L, ws):
                 warn(f"{L['id']}: a worksheet block could not be drawn: {e}")
             c.restoreState()
             y -= b.h
+        if scale != 1:
+            c.restoreState()
     return len(pages)
 
 
