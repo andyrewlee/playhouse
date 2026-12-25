@@ -152,7 +152,7 @@ A bug-sorting app has measured six bugs as points (body length, wing length), wh
 3. "Find the distance between (−2, 0) and (1, 5), exactly and to the nearest tenth." **Answer:** Across 3, up 5, so √34, about 5.8
 4. "For item 3, where is the square corner of your right triangle, and why is it square?" **Answer:** At (1, 0) or at (−2, 5), where a horizontal leg meets a vertical leg; grid lines meet at right angles
 
-**Mastery:** 3 of 4 correct, with a right triangle drawn or described each time.
+**Mastery:** 3 of 4 correct, with a right triangle drawn or described each time. If not yet, plot both points, draw the leg across and the leg up, and count each one through 0 before squaring. Play Drone Battery Run this week and ask item 2 again.
 
 ## Hands-on activities
 

@@ -169,7 +169,7 @@ A good flowchart starts "Call the longest length c", then asks "Is a + b more th
 3. "A triangle has sides 6, 10 and 12. Right, acute or obtuse?" **Answer:** Obtuse. 36 + 100 = 136 and 12² = 144, which is more
 4. "How can you be sure that sides of 5, 12 and 13 make a right angle without a protractor?" **Answer:** 25 + 144 = 169 = 13². A right triangle with legs 5 and 12 has hypotenuse 13, so it has the same three sides, and three sides make only one triangle, so this one has a right angle too.
 
-**Mastery:** 3 of 4 correct, including item 4 with the second-triangle reason.
+**Mastery:** 3 of 4 correct, including item 4 with the second-triangle reason. If not yet, circle the longest side, then write "short squares added" and "long side squared" side by side and compare. Play Disguised Triples this week and ask items 1 and 2 again.
 
 ## Hands-on activities
 

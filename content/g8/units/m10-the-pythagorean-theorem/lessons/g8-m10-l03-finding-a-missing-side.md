@@ -145,7 +145,7 @@ Your child writes "hypotenuse(a, b): return √(a × a + b × b)" and "otherLeg(
 3. "A right triangle has legs of 3 and 6. How long is the hypotenuse, exactly and to the nearest tenth?" **Answer:** √45, about 6.7
 4. "A 26 foot wire runs from the top of a pole to a stake in the ground 10 feet from the bottom of the pole. How tall is the pole?" **Answer:** 676 − 100 = 576, so 24 feet
 
-**Mastery:** 3 of 4 correct, with a sketch and the hypotenuse labeled each time.
+**Mastery:** 3 of 4 correct, with a sketch and the hypotenuse labeled each time. If not yet, sketch it, mark the square corner, label c across from it and ask, "Do I know c?" If so, subtract. Play Long Way or Short Way and ask items 2 and 4 again.
 
 ## Hands-on activities
 

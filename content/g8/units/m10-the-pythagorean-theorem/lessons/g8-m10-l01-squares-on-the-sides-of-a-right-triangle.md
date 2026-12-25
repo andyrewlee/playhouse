@@ -151,7 +151,7 @@ On the card, your child writes: "checkRight(a, b, c): if a × a + b × b = c × 
 3. "The square on the hypotenuse has an area of 100 and the square on one leg has an area of 36. How long is the other leg?" **Answer:** 100 − 36 = 64, so 8
 4. "In the four-triangle proof, what is left uncovered in each arrangement, and why must those areas be equal?" **Answer:** One tilted square c² the first way, and two squares a² and b² the second way. They are equal because the big square and the four triangles are the same both times.
 
-**Mastery:** 3 of 4 correct, including item 4 explained in your child's own words.
+**Mastery:** 3 of 4 correct, including item 4 explained in your child's own words. If not yet, draw a 3 by 4 triangle on grid paper with a square on each side and write the areas inside: 9, 16 and 25. The rule is about those squares. Play Closest to Fifty and ask items 1 and 3 again.
 
 ## Hands-on activities
 

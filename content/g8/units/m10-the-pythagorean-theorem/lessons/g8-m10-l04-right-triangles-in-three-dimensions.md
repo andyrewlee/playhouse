@@ -155,7 +155,7 @@ The big problem: "Which of these fit in the box lying straight: a pencil, a rule
 3. "A square pyramid has a base 12 m on each side and a slant height of 10 m. How tall is it?" **Answer:** Half the base is 6: 100 − 36 = 64, so 8 m
 4. "For item 1, name the two right triangles you used and where their square corners are." **Answer:** One on the bottom face, with legs 9 and 12 and its square corner at a bottom corner of the box; one standing up, with legs 15 (the bottom diagonal) and 8 (an upright edge), with its square corner where that edge meets the floor
 
-**Mastery:** 3 of 4 correct, with a sketch showing each right triangle.
+**Mastery:** 3 of 4 correct, with a sketch showing each right triangle. If not yet, tape one string across the bottom of a real box and another up to the far top corner, and draw each triangle flat. Play Snug Box this week and ask item 1 again.
 
 ## Hands-on activities
 
