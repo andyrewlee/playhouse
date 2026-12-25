@@ -21,7 +21,7 @@
     {
       "id": "g8-r02-check-01",
       "prompt": "Read The Fire That Remade Chicago together. Ask: 'The article suggests that mistakes by the city helped the fire grow. Which sentence most strongly supports this? Quote it.'",
-      "lookFor": "Your child quotes word for word: \"A watchman who spotted the new blaze misjudged its location, and the first fire companies were sent to the wrong place.\" The waterworks sentence counts only as With help, since it shows bad luck more than a mistake.",
+      "lookFor": "Your child quotes word for word: \"A watchman who spotted the new blaze misjudged its location, and the first fire companies were sent to the wrong place.\" The waterworks sentence counts only as With help, since it shows bad luck more than a mistake. So does \"Mistakes made a bad situation worse,\" because it only states the point and gives no proof.",
       "ifNotYet": "Revisit g8-r02-l01. With any article, write four true quotes on cards for one point, rank them on the evidence ladder and defend the top rung. Then redo this standard's items on a new day.",
       "standards": [
         "RI.8.1"
@@ -152,8 +152,8 @@
     },
     {
       "id": "g8-r02-check-11",
-      "prompt": "Ask: 'The article never says in one sentence that the cow story was false. Infer it, and quote the evidence that most strongly supports your inference.'",
-      "lookFor": "The cow story was false. Strongest, word for word: \"Years later a reporter named Michael Ahern admitted that he and other reporters had made up the story of the cow.\" Mrs. O'Leary's testimony and the inquiry's failure to find a cause support it less strongly.",
+      "prompt": "Ask: 'Is the story of Mrs. O'Leary's cow true? Say what you infer from the article, quote the evidence that most strongly supports it, and explain why it is stronger than Mrs. O'Leary saying she was asleep.'",
+      "lookFor": "The cow story was false. Strongest, word for word: \"Years later a reporter named Michael Ahern admitted that he and other reporters had made up the story of the cow.\" It is stronger because the person who helped invent the story admits it, while Mrs. O'Leary had a reason to deny blame. The inquiry's failure to find a cause is weaker too, since it does not rule the cow out.",
       "ifNotYet": "Revisit g8-r02-l01. Ask 'Which sentence says someone admitted the story was made up? Is that stronger than one person saying she was asleep? Why?' Then redo this standard's items on a new day.",
       "standards": [
         "RI.8.1"
@@ -205,7 +205,7 @@
     },
     {
       "id": "g8-r02-check-15",
-      "prompt": "Ask: 'In Thirty hours of fire, what is the job of the sentence about the waterworks?'",
+      "prompt": "Ask: 'In Thirty hours of fire, what is the job of the sentence that begins \"With the pumps destroyed\"?'",
       "lookFor": "It marks a turning point: the burned pumps left the water mains dry, so firefighters lost their last chance. It develops the paragraph's key idea, that mistakes made a bad situation worse, by adding one more blow, and it leads to people fleeing to the lake.",
       "ifNotYet": "Revisit g8-r02-l05. Read the paragraph without that sentence and ask 'What do we no longer understand? So what job was it doing?' Then redo this standard's items on a new day.",
       "standards": [
@@ -285,7 +285,7 @@
     {
       "id": "g8-r02-check-21",
       "prompt": "Ask your child to choose a novel, play or poetry collection from the top of the grades 6 to 8 range that they haven't read. They read a chapter, scene or several poems with the solo routine and no help, then give you a gist and one claim about what lies under the surface, with a quote.",
-      "lookFor": "No help asked for during the reading; an accurate gist; a claim about subtext, irony, symbol or theme rather than a retelling; and an exact quote that supports it.",
+      "lookFor": "No help asked for during the reading; an accurate gist (skim the pages yourself to check); a claim about subtext, irony, symbol or theme rather than a retelling, such as 'She keeps cleaning because she is afraid to sit still and think'; and an exact quote that supports it.",
       "ifNotYet": "Revisit g8-r02-l08. For a week, your child writes the before-reading questions and the gists while you check only the claim, then tries a new text with no checks until the end. Then redo this standard's items on a new day.",
       "standards": ["RL.8.10"],
       "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
@@ -303,7 +303,7 @@
     {
       "id": "g8-r02-check-23",
       "prompt": "Set a timer for 30 minutes. Ask your child to write, in one sitting, a response for the Larkin Falls Ledger saying whether the town should require sprinklers in new homes, using the letter and the article as evidence.",
-      "lookFor": "A finished response in one sitting with a clear position, at least two pieces of relevant evidence from the texts, and a tone that fits a newspaper's readers.",
+      "lookFor": "A finished response in one sitting with a clear position (for or against), at least two pieces of relevant evidence, one from each text, and a tone that fits a newspaper's readers. From the letter: the death rate about 90 percent lower, the $2,700 cost or the ten-minute wait for volunteers. From the article: the first fire companies went to the wrong place, and the fire was out of control by the time firefighters reached the barn, so the first minutes matter. Saying only that Chicago burned because it was wood is not relevant evidence.",
       "ifNotYet": "Revisit g8-r02-l08. Do one timed on-demand piece a week in a different subject, and read each aloud afterward to check it says what you meant. Then redo this standard's items on a new day.",
       "standards": ["W.8.10"],
       "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",

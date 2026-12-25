@@ -105,7 +105,7 @@ M2. (WHST.6-8.2.d and WHST.6-8.9) Using the Rachel Carson text from item 17, say
 | M1 | WHST.6-8.1.b + WHST.6-8.8 | ☐ | ☐ | ☐ | |
 | M2 | WHST.6-8.2.d + WHST.6-8.9 | ☐ | ☐ | ☐ | |
 
-**Reading the results.** For each standard, look at its two items. Both Got it: secure; keep it alive with a piece of history or science writing now and then. One Got it, or both with help: developing; use the activity or game below for a few minutes on most days this week, then redo those two items. Neither: not yet; revisit the lesson named below for about a week, then redo the two items on a new day. If your child is secure on each skill alone but not yet on a mixed item, practice using them together as shown below.
+**Reading the results.** For each standard, look at its two items. Both Got it: secure; keep it alive with a piece of history or science writing now and then. One Got it, or both with help: developing; use the activity or game below for a few minutes on most days this week, then redo those two items. Anything less: not yet; revisit the lesson named below for about a week, then redo the two items on a new day. If your child is secure on each skill alone but not yet on a mixed item, practice using them together as shown below.
 
 ### If not yet
 
