@@ -47,7 +47,7 @@ Some items are mixed (43, 46, 97, 130, 134, 145, 146, 155 and 156). They put ski
 - Praise what your child did ("You checked your quotient by multiplying!"), not "smart".
 - Mark each item **Got it** (right with no help), **Getting there** (right after one hint, or partly right) or **Not yet**. The level page of the lessons app has a Readiness check button that keeps your marks on this device, and the teacher's guide PDF for Grade 4 prints a record sheet with every item.
 - Item 101 (following the rules for talking together) is partly something you watch for during the whole check. Mark it at the end.
-- If your child stutters, is new to English or freezes at a clock, items 26 and 56 can mark the voice and not the skill. Before those, see "When talking, or the clock, is the hard part" at the start of this guide.
+- If your child stutters, is new to English or freezes at a clock, items 52 and 105 can mark the voice and not the skill. Before those, see "When talking, or the clock, is the hard part" at the start of this guide.
 - **Stop rule:** stop the moment your child is tired, silly or upset, even in the middle. A tired child shows you less than they know.
 
 ## What the results mean
