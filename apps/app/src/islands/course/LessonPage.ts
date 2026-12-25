@@ -11,7 +11,14 @@
  */
 import type { CourseLesson, LevelId, LogEntry } from "@playhouse/curriculum"
 import { canMove } from "../../course/movinggames"
-import { freshFor, lessonWords, LEVEL_IDS } from "@playhouse/curriculum"
+import {
+	againKey,
+	counting,
+	freshFor,
+	lessonWords,
+	LEVEL_IDS,
+	standing,
+} from "@playhouse/curriculum"
 import { Button } from "@playhouse/uicontext/Button"
 import * as stylex from "@stylexjs/stylex"
 import { Effect, Schema } from "effect"
@@ -27,8 +34,8 @@ import { isExtra } from "../../parent/extras"
 import { levelSeeds } from "../../parent/plan"
 import { isQuestionsSection, questionsToAsk } from "../../parent/questions"
 import { leadsTo, skillMapPath } from "../../parent/skillmap"
-import { dayName } from "../../parent/stepback"
-import { lessonDays, touchedBefore } from "../../parent/year"
+import { dayAgo, wentBadly } from "../../parent/stepback"
+import { lessonDays, levelTracks, touchedBefore } from "../../parent/year"
 import { addAttemptsAtom } from "../../state/atoms"
 import { Attempts, Log, Played, Settings, ToggleLog } from "../atoms"
 import { Crumbs, type Crumb } from "../shared/Crumbs"
@@ -65,6 +72,8 @@ export const LessonPageMessage = UiSchema.TaggedEnum({
 	ClickedMark: { mark: Mark, label: Schema.String },
 	/** A day of the lesson was taught, or it was ticked by mistake. */
 	ToggledTaught: { key: Schema.String, minutes: Schema.Finite },
+	/** Put the lesson back on the list, on the day of the note, or take that note off. */
+	ToggledAgain: { day: Schema.String },
 })
 
 type LessonPageMessage = typeof LessonPageMessage.Type
@@ -230,34 +239,67 @@ function Taught(
 	h: Html.H<LessonPageMessage>,
 	days: ReturnType<typeof lessonDays>,
 	log: ReadonlyArray<LogEntry>,
-	{ today, played }: { today: string; played: boolean },
+	{
+		today,
+		played,
+		stands,
+		badly,
+	}: {
+		today: string
+		played: boolean
+		stands: ReturnType<typeof standing>
+		badly: string | null
+	},
 ) {
+	const counts = counting(log)
+	const note = stands?.is === "again" ? stands.note : undefined
 	const none = !days.some((d) => log.some((e) => e.key === d.key))
 	return sx(h.section, undefined, ps.card, styles.log)
 		.attr("aria-labelledby", "taught-title")
 		.children(
 			sx(h.h2, undefined, ps.subTitle).id("taught-title").children("We did this"),
 			sx(h.p, undefined, ps.small, ps.muted).children(
-				none && played
-					? "Today already counts this lesson as done, because the screen part or a mark was saved. Tick the days you taught to put them in your school records."
-					: days.length > 1
-						? "Tick each day once you've taught it. It's the same tick as on Today, so it counts in your school records and Today goes on from there."
-						: "Tick it once you've taught it. It's the same tick as on Today, so it counts in your school records and Today goes on from there.",
+				note
+					? "It's on the list to do again, before the next lesson. The days you did it before stay in your school records."
+					: none && played
+						? "Today already counts this lesson as done, because the screen part or a mark was saved. Tick the days you taught to put them in your school records."
+						: days.length > 1
+							? "Tick each day once you've taught it. It's the same tick as on Today, so it counts in your school records and Today goes on from there."
+							: "Tick it once you've taught it. It's the same tick as on Today, so it counts in your school records and Today goes on from there.",
 			),
 			sx(h.div, undefined, styles.taught).children(
 				days.map(({ key, minutes }, i) => {
-					const done = log.findLast((e) => e.key === key)
+					const done = counts.findLast((e) => e.key === key)
+					const before = done ? undefined : log.findLast((e) => e.key === key)
+					const when = done
+						? `, done ${dayAgo(done.day, today)}`
+						: before
+							? `, done before, ${dayAgo(before.day, today)}`
+							: ""
 					return sx(h.label, undefined, ps.check)
 						.key(key)
 						.children(
 							h.input
 								.attr("type", "checkbox")
 								.checked(done !== undefined)
+								// one tick a day: done and put back on one day, it is ticked again from the next
+								.disabled(before?.day === today)
 								.on("change", () => LessonPageMessage.ToggledTaught({ key, minutes })),
-							` ${days.length > 1 ? `Day ${i + 1}` : "We did this lesson"}${done ? `, done ${done.day === today ? "today" : dayName(done.day, today)}` : ""}`,
+							` ${days.length > 1 ? `Day ${i + 1}` : "We did this lesson"}${when}`,
 						)
 				}),
 			),
+			badly !== null &&
+				sx(h.p, "went-badly", ps.m0)
+					.key("badly")
+					.children(
+						`It was hard going ${dayAgo(badly, today)}, and that's normal. If you like, do it once more before you go on.`,
+					),
+			(note || stands?.is === "done") &&
+				Button(h, { tone: "neutral", emphasis: "soft" })
+					.key("again")
+					.on("click", LessonPageMessage.ToggledAgain({ day: note?.day ?? today }))
+					.children(note ? "Take it off the list" : "Do this again"),
 		)
 }
 
@@ -320,10 +362,12 @@ export const LessonPageNoDeps = Html.component({
 		ToggledEveryday: ($, { checked }) => $.evolve({ everyday: checked }),
 		ToggledTaught: ($, { key, minutes }) => {
 			// A tick is taken off the day it was made on, which may not be today.
-			const made = $.reads.log.filter((e) => e.key === key)
+			const made = counting($.reads.log).filter((e) => e.key === key)
 			if (made.length === 0) return $.run(ToggleLog.set({ day: $.props.today, key, minutes }))
 			return $.run(...made.map((entry) => ToggleLog.set(entry)))
 		},
+		ToggledAgain: ($, { day }) =>
+			$.run(ToggleLog.set({ day, key: againKey($.props.id), minutes: 0 })),
 		ClickedMark: ($, { mark, label }) => {
 			const lesson = courseLesson($.props.id)
 			if (!lesson) return $
@@ -354,6 +398,8 @@ export const LessonPageNoDeps = Html.component({
 		const unitGames = (unit?.activities ?? [])
 			.map((each) => each.heading)
 			.filter((game) => lesson.checks.some((check) => check.ifNotYet.includes(game)))
+		const tracks = levelTracks(settings.current.level, settings)
+		const touched = touchedBefore(attempts, played, h.props.today)
 		const crumbs: Crumb[] = [
 			["All lessons", "#/library"],
 			[level.name, `#/level/${level.id}`],
@@ -465,7 +511,9 @@ export const LessonPageNoDeps = Html.component({
 					),
 			Taught(h, lessonDays(found, settings), log, {
 				today: h.props.today,
-				played: touchedBefore(attempts, played, h.props.today).has(found.id),
+				played: touched.has(found.id),
+				stands: standing(tracks, found.id, log, touched),
+				badly: wentBadly(found.id, { tracks, attempts, log, touched }, h.props.today),
 			}),
 			ParentLog(h, lesson, attempts, model),
 			lesson.interactive?.unsupported?.length

@@ -2,7 +2,7 @@
 import { describe, expect, test } from "bun:test"
 import built from "@playhouse/content/course.json"
 import type { Course } from "@playhouse/curriculum"
-import { daysOffFor, markFor, planFor, recordsFor, type SchoolKid } from "../src/school"
+import { againFor, daysOffFor, markFor, planFor, recordsFor, type SchoolKid } from "../src/school"
 
 const course = built as unknown as Course
 const now = new Date("2026-09-08T14:00:00Z")
@@ -123,5 +123,71 @@ describe("a kid's school day for an agent", () => {
 		expect(mark({ day: "tomorrow", key: "practice" })).toThrow("isn't a date")
 		expect(mark({ day: "2026-09-10", key: "practice" })).toThrow("hasn't come yet")
 		expect(mark({ key: "practice", remove: true })).toThrow("Nothing with that key")
+	})
+
+	test("a lesson done before goes back on the list, keeps its record, and comes off again", () => {
+		const at = (day: string) => new Date(`${day}T14:00:00Z`)
+		const keyOf = (log: unknown, day: string) =>
+			plan(kid({ log }), day).today.find((b) => b.key.startsWith("g3-m"))!.key
+		const first = keyOf([], "2026-09-08")
+		const lesson = first.split(":")[0]!
+		expect(() => againFor(course, kid(), now, { lesson })).toThrow("hasn't done")
+		expect(() => againFor(course, kid(), now, { lesson: "nope" })).toThrow("There is no lesson")
+		const { log } = markFor(course, kid(), now, { key: first })
+		const usual = keyOf(log, "2026-09-09")
+		expect(usual).not.toBe(first)
+
+		const next = at("2026-09-09")
+		const again = againFor(course, kid({ log }), next, { lesson })
+		expect(again.said).toContain("from today")
+		expect(keyOf(again.log, "2026-09-09")).toBe(first)
+		expect(() => againFor(course, kid({ log: again.log }), next, { lesson })).toThrow("already")
+		// the record has the day it was done, and nothing of the note
+		const record = recordsFor(course, kid({ log: again.log }), app, next, {}) as {
+			done: ReadonlyArray<{ key: string }>
+		}
+		expect(record.done.map((d) => d.key)).toEqual([first])
+
+		const redone = markFor(course, kid({ log: again.log }), new Date("2026-09-09T15:00:00Z"), {
+			key: first,
+		}).log
+		expect(keyOf(redone, "2026-09-10")).not.toBe(first)
+		expect(recordsFor(course, kid({ log: redone }), app, next, {})).toMatchObject({ days: 2 })
+
+		const off = againFor(course, kid({ log: again.log }), at("2026-09-09"), {
+			lesson,
+			remove: true,
+		})
+		expect(keyOf(off.log, "2026-09-09")).toBe(usual)
+	})
+
+	test("done and put back on one day, a lesson comes on the next school day", () => {
+		const math = plan(kid()).today.find((b) => b.key.startsWith("g3-m"))!
+		const { log } = markFor(course, kid(), now, { key: math.key })
+		const again = againFor(course, kid({ log }), new Date("2026-09-08T15:00:00Z"), {
+			lesson: math.key.split(":")[0]!,
+		})
+		expect(again.said).toContain("from 2026-09-09")
+		expect(plan(kid({ log: again.log })).today.find((b) => b.key === math.key)?.done).toBe(true)
+		expect(plan(kid({ log: again.log }), "2026-09-09").today.some((b) => b.key === math.key)).toBe(
+			true,
+		)
+	})
+
+	test("a lesson only played on screen goes back too, and playing it again does it", () => {
+		const math = plan(kid()).today.find((b) => b.key.startsWith("g3-m"))!
+		const lesson = math.key.split(":")[0]!
+		const played = (...times: string[]) =>
+			times.map((timestamp) => ({ skill_id: lesson, timestamp, note: "" }))
+		const once = played("2026-09-07T14:00:00Z")
+		const has = (state: Record<string, unknown>, day: string) =>
+			plan(kid(state), day).today.some((b) => b.key.startsWith(lesson))
+		expect(has({ attempts: once }, "2026-09-08")).toBe(false)
+		const { log } = againFor(course, kid({ attempts: once }), now, { lesson })
+		expect(has({ attempts: once, log }, "2026-09-08")).toBe(true)
+		const twice = played("2026-09-07T14:00:00Z", "2026-09-08T16:00:00Z")
+		const next = new Date("2026-09-09T14:00:00Z")
+		const after = planFor(course, kid({ attempts: twice, log }), app, next) as Plan
+		expect(after.today.some((b) => b.key.startsWith(lesson))).toBe(false)
 	})
 })

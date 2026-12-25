@@ -12,7 +12,13 @@
  * lists none, the lesson before it in its unit. The suggestion goes away as soon as a later
  * sitting goes well, and is dropped two weeks after its come-back day if nothing happened.
  */
-import type { CourseLesson } from "@playhouse/curriculum"
+import {
+	standing,
+	type CourseLesson,
+	type LogEntry,
+	type Touched,
+	type Track,
+} from "@playhouse/curriculum"
 import { COURSE, type CourseIndex } from "../course/data"
 import { fillText } from "../course/personalize"
 import {
@@ -53,11 +59,44 @@ export function lessonSittings(attempts: Attempt[], id: string): Sitting[] {
 	)
 }
 
+const hard = (s: Sitting | undefined): s is Sitting => s !== undefined && !(s.correct && s.firstTry)
+
+/** Days after a hard sitting that doing the lesson again is offered. */
+export const OFFER_AGAIN_DAYS = 7
+
+/**
+ * The day a lesson went badly, when the plan is about to go on from it all the same: its last sitting was
+ * hard, once, within a week. Hard twice is a step back instead.
+ */
+export function wentBadly(
+	lessonId: string,
+	{
+		tracks,
+		attempts,
+		log,
+		touched,
+	}: {
+		readonly tracks: readonly Track[]
+		readonly attempts: Attempt[]
+		readonly log: readonly LogEntry[]
+		readonly touched: Touched
+	},
+	today: string,
+): string | null {
+	const last = lessonSittings(attempts, lessonId).at(-1)
+	if (!hard(last) || last.day < addDays(today, -OFFER_AGAIN_DAYS)) return null
+	if (hardTwice(attempts, lessonId)) return null
+	return standing(tracks, lessonId, log, touched)?.is === "done" ? last.day : null
+}
+
+/** "today", "yesterday" or the date. */
+export const dayAgo = (day: string, today: string): string =>
+	day === today ? "today" : day === addDays(today, -1) ? "yesterday" : `on ${dayName(day, today)}`
+
 /** The last two sittings when both were below the mastery bar, else null. */
 export function hardTwice(attempts: Attempt[], id: string): [Sitting, Sitting] | null {
 	const list = lessonSittings(attempts, id)
 	const [a, b] = list.slice(-2)
-	const hard = (s: Sitting | undefined) => s !== undefined && !(s.correct && s.firstTry)
 	if (!a || !b || !hard(a) || !hard(b)) return null
 	return [a, b]
 }

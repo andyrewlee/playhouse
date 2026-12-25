@@ -9,7 +9,9 @@ import { AtomRegistry } from "effect/reactivity"
 import { HtmlLocator, HtmlPlay } from "effect/ui/html/testing"
 import { Locator, TestHost } from "effect/ui/testing"
 import { DEFAULT_SETTINGS } from "../../engine/settings"
-import { settingsAtom } from "../../state/atoms"
+import { parentAttempt } from "../../engine/mastery"
+import { levelTracks } from "../../parent/year"
+import { addAttemptsAtom, logAtom, settingsAtom } from "../../state/atoms"
 import { withSetup } from "../../state/setup"
 import { TodayPage, TodayPageEvents } from "./TodayPage"
 
@@ -41,5 +43,57 @@ describe("Today on TestHost (HtmlPlay)", () => {
 				Effect.scoped,
 			),
 		)
+	})
+
+	test("a lesson that went badly yesterday is offered once more, in one line", async () => {
+		// the log is read back from this browser's storage, which this host doesn't have
+		const kept = new Map<string, string>()
+		const had = Object.getOwnPropertyDescriptor(globalThis, "localStorage")
+		Object.defineProperty(globalThis, "localStorage", {
+			configurable: true,
+			value: {
+				getItem: (key: string) => kept.get(key) ?? null,
+				setItem: (key: string, value: string) => void kept.set(key, value),
+			},
+		})
+		const registry = AtomRegistry.make()
+		registry.set(settingsAtom, withSetup(DEFAULT_SETTINGS, { level: "g2" }))
+		const id = levelTracks("g2").find((t) => t.id === "math")!.steps[0]!.lessonId!
+		const hard = parentAttempt({
+			skill: id,
+			standard: null,
+			mark: "not-yet",
+			everyday: false,
+			boxBefore: 0,
+		})
+		registry.set(addAttemptsAtom, {
+			rows: [{ ...hard, timestamp: "2026-12-15T15:00:00.000Z" }],
+			skill: id,
+			level: "g2",
+		})
+		const button = (name: string) => HtmlLocator.role("button", { name })
+		await Effect.runPromise(
+			Effect.gen(function* () {
+				const play = yield* HtmlPlay.make(TodayPage, {
+					now: "2026-12-16T15:00:00.000Z",
+					screenMs: 0,
+				})
+				yield* play.expect(Locator.text("was hard going yesterday")).toExist()
+				yield* play.click(button("Do it again"))
+				expect(registry.get(logAtom)).toMatchObject([{ day: "2026-12-16", key: `again:${id}` }])
+				yield* play.expect(Locator.text(", once more")).toExist()
+				yield* play.click(button("Take it off"))
+				yield* play.expect(button("Do it again")).toExist()
+			}).pipe(
+				Effect.provide(
+					Layer.succeed(AtomRegistry.AtomRegistry, registry).pipe(
+						Layer.provideMerge(TestHost.layer()),
+					),
+				),
+				Effect.scoped,
+			),
+		)
+		if (had) Object.defineProperty(globalThis, "localStorage", had)
+		else Reflect.deleteProperty(globalThis, "localStorage")
 	})
 })

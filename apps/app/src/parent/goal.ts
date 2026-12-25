@@ -7,7 +7,7 @@
  * marked. A week can be marked as a holiday, and then it doesn't count at all. There is no streak,
  * no points and nothing for the child: it is a calm count on the parent's Today page.
  */
-import type { LogEntry } from "@playhouse/curriculum"
+import { recorded, type LogEntry } from "@playhouse/curriculum"
 import { addDays, dayOf, type Attempt } from "../engine/mastery"
 import type { Played } from "../engine/played"
 import type { Settings } from "../engine/settings"
@@ -38,7 +38,7 @@ export function practiceDays(
 	}
 	for (const a of attempts) add(dayOf(a.timestamp))
 	for (const p of Object.values(played)) add(p.last)
-	for (const e of log) add(e.day)
+	for (const e of recorded(log)) add(e.day)
 	return [...days].sort()
 }
 

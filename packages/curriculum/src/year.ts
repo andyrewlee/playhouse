@@ -12,7 +12,7 @@
  */
 import type { CourseLesson, CourseLevel, CourseUnit } from "./course"
 import { gradeOfLevel, isElementary, LEVEL_IDS, LEVEL_NAMES } from "./levels"
-import type { LogEntry } from "./log"
+import { againKey, againNotes, counting, momentOf, type LogEntry } from "./log"
 import type { LevelId } from "./types"
 
 export const YEAR_WEEKS = 36
@@ -34,6 +34,8 @@ export interface Step {
 	readonly session: number
 	readonly sessions: number
 	readonly minutes: number
+	/** It was done before, and the family put it back on the list. */
+	readonly again?: true
 }
 
 export interface Track {
@@ -380,17 +382,29 @@ export function tracksOf(level: CourseLevel, options: TracksOptions = {}): Track
 
 // ---------------------------------------------------------------- what is done
 
-/** Every step a family has done. A lesson played with nothing logged for it counts as done on all its days. */
+/** Lessons with something played or answered, and when last (log.ts `momentOf`) where that is known. */
+export type Touched = ReadonlySet<string> | ReadonlyMap<string, string>
+
+/**
+ * Every step a family has done. A lesson played with nothing logged for it counts as done on all its days.
+ * One put back on the list counts only from then on, and has its note's key here too.
+ */
 export function doneKeys(
 	tracks: readonly Track[],
 	log: readonly LogEntry[],
-	touched: ReadonlySet<string> = new Set(),
+	touched: Touched = new Set(),
 ): Set<string> {
-	const out = new Set(log.map((e) => e.key))
+	const notes = againNotes(log)
+	const played = (id: string) => {
+		const note = notes.get(id)
+		if (!note) return touched.has(id)
+		return touched instanceof Map && (touched.get(id) ?? "") > momentOf(note)
+	}
+	const out = new Set(counting(log).map((e) => e.key))
 	const logged = new Set([...out].map((k) => k.split(":")[0]!))
 	for (const t of tracks)
 		for (const s of t.steps)
-			if (s.lessonId && touched.has(s.lessonId) && !logged.has(s.lessonId)) out.add(s.key)
+			if (s.lessonId && !logged.has(s.lessonId) && played(s.lessonId)) out.add(s.key)
 	return out
 }
 
@@ -404,9 +418,32 @@ export function doneLessons(tracks: readonly Track[], done: ReadonlySet<string>)
 	return out
 }
 
+/** Whether a step was done, now or before the family put its lesson back on the list. */
+export const wasDone = (done: ReadonlySet<string>, s: Step): boolean =>
+	done.has(s.key) || (s.lessonId !== undefined && done.has(againKey(s.lessonId)))
+
 /**
- * The next `n` steps of a track: the first ones not done after the furthest one done, then any gaps left
- * behind. `from` is the lesson a placement or the family chose to start at; what is before it comes last.
+ * Where a lesson of the plan stands: not done yet, done, or waiting to be done again since `note`.
+ * Undefined for a lesson the plan doesn't have.
+ */
+export function standing(
+	tracks: readonly Track[],
+	lessonId: string,
+	log: readonly LogEntry[],
+	touched: Touched,
+): { readonly is: "new" | "begun" | "done" | "again"; readonly note?: LogEntry } | undefined {
+	const steps = tracks.flatMap((t) => t.steps).filter((s) => s.lessonId === lessonId)
+	if (steps.length === 0) return undefined
+	const done = doneKeys(tracks, log, touched)
+	if (steps.every((s) => done.has(s.key))) return { is: "done" }
+	const note = againNotes(log).get(lessonId)
+	if (note) return { is: "again", note }
+	return { is: steps.some((s) => done.has(s.key)) ? "begun" : "new" }
+}
+
+/**
+ * The next `n` steps of a track: a lesson to do again, then the first ones not done after the furthest one
+ * done, then any gaps left behind. `from` is the lesson a placement or the family chose to start at; what is before it comes last.
  */
 export function nextSteps(
 	track: Track,
@@ -428,6 +465,9 @@ export function nextSteps(
 			done.has(`${s.lessonId}:${s.session - 1}`),
 	)
 	const order = [
+		...steps.flatMap((s) =>
+			!done.has(s.key) && wasDone(done, s) ? [{ ...s, again: true as const }] : [],
+		),
 		...(begun >= 0 ? steps.slice(begun, begun + 1) : []),
 		...steps.slice(furthest + 1),
 		...steps.slice(start, furthest + 1),
@@ -457,7 +497,7 @@ export function pastLesson(
 	const steps = track?.steps ?? []
 	const last = steps.findLastIndex((s) => s.lessonId === lessonId)
 	const start = from ? steps.findIndex((s) => s.lessonId === from) : -1
-	return last < start || last <= steps.findLastIndex((s) => done.has(s.key))
+	return last < start || last <= steps.findLastIndex((s) => wasDone(done, s))
 }
 
 // ---------------------------------------------------------------- the day
@@ -805,7 +845,7 @@ export interface PlanInput {
 	readonly tracks: readonly Track[]
 	readonly log: readonly LogEntry[]
 	/** Lessons with something played or answered before today, for families who never tap Done. */
-	readonly touched?: ReadonlySet<string> | undefined
+	readonly touched?: Touched | undefined
 	/** Where each track starts: a lesson id. */
 	readonly starts?: Partial<Record<TrackId, string>> | undefined
 	/** YYYY-MM-DD. */
@@ -824,9 +864,19 @@ export function planDay(input: PlanInput): DayPlan {
 	const actual = weekdayOf(today)
 	const weekend = actual > 4
 	const weekday = weekend ? 0 : actual
+	// A lesson put back today is on today's list, unless its subject's work was done by then.
+	const fresh = new Set<LogEntry>()
+	for (const [id, note] of againNotes(log)) {
+		if (note.day !== today) continue
+		const mine = new Set(
+			tracks.find((t) => t.steps.some((s) => s.lessonId === id))?.steps.map((s) => s.key),
+		)
+		if (!log.some((e) => e.day === today && mine.has(e.key) && momentOf(e) <= momentOf(note)))
+			fresh.add(note)
+	}
 	const before = doneKeys(
 		tracks,
-		log.filter((e) => e.day < today),
+		log.filter((e) => e.day < today || fresh.has(e)),
 		input.touched,
 	)
 	const now = new Set(log.filter((e) => e.day === today).map((e) => e.key))

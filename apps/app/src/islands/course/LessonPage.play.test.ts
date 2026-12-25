@@ -62,6 +62,56 @@ describe("Lesson page on TestHost (HtmlPlay)", () => {
 		else Reflect.deleteProperty(globalThis, "localStorage")
 	})
 
+	test("done before, it goes back on the list and off again, and the old tick stays", async () => {
+		const kept = new Map<string, string>()
+		const had = Object.getOwnPropertyDescriptor(globalThis, "localStorage")
+		Object.defineProperty(globalThis, "localStorage", {
+			configurable: true,
+			value: {
+				getItem: (key: string) => kept.get(key) ?? null,
+				setItem: (key: string, value: string) => void kept.set(key, value),
+			},
+		})
+		const registry = AtomRegistry.make()
+		const settings = registry.get(settingsAtom)
+		registry.set(settingsAtom, { ...settings, current: { ...settings.current, level: "g2" } })
+		const id = "g2-s02-l02"
+		const old = levelTracks("g2")
+			.flatMap((t) => t.steps)
+			.filter((s) => s.lessonId === id)
+			.map(({ key, minutes }) => ({ day: "2026-12-15", key, minutes }))
+		for (const each of old) registry.set(toggleLogAtom, each)
+		const button = (name: string) => HtmlLocator.role("button", { name })
+		await Effect.runPromise(
+			Effect.gen(function* () {
+				const play = yield* HtmlPlay.make(LessonPage, { id, today: TODAY })
+				yield* play.click(button("Do this again"))
+				expect(registry.get(logAtom)).toMatchObject([...old, { day: TODAY, key: `again:${id}` }])
+				yield* play.expect(Locator.text("done before, yesterday")).toExist()
+				yield* play.click(button("Take it off the list"))
+				expect(registry.get(logAtom)).toMatchObject(old)
+				yield* play.click(button("Do this again"))
+				// done again, then that tick taken off: the old one stays
+				const box = HtmlLocator.role("checkbox", { name: /^Day 1/ })
+				yield* Effect.sleep(5)
+				yield* play.change(box, { checked: true })
+				expect(registry.get(logAtom).filter((e) => e.key === old[0]!.key)).toHaveLength(2)
+				yield* play.expect(button("Take it off the list")).toExist()
+				yield* play.change(box, { checked: false })
+				expect(registry.get(logAtom)).toMatchObject([...old, { key: `again:${id}` }])
+			}).pipe(
+				Effect.provide(
+					Layer.succeed(AtomRegistry.AtomRegistry, registry).pipe(
+						Layer.provideMerge(TestHost.layer()),
+					),
+				),
+				Effect.scoped,
+			),
+		)
+		if (had) Object.defineProperty(globalThis, "localStorage", had)
+		else Reflect.deleteProperty(globalThis, "localStorage")
+	})
+
 	test("a mark writes a parent attempt to the shared log", async () => {
 		const registry = AtomRegistry.make()
 		const before = registry.get(attemptsAtom).length

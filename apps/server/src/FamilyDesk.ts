@@ -9,6 +9,7 @@ import { LEVEL_NAMES, LEVELS } from "@playhouse/family/api"
 import type { Family, Level } from "@playhouse/family/api"
 import { FamilySession, NotSaved, PICTURE_PREFIX } from "@playhouse/family/session"
 import {
+	againFor,
 	daysOffFor,
 	markFor,
 	planFor,
@@ -129,6 +130,14 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 			// read after the course, so nothing comes between reading the log and saving it
 			const kid = schoolKid(asked)
 			const { log, said } = markFor(course, kid, parts.now(), given)
+			store.putState(kid.id, "log", log)
+			return said
+		},
+		doAgain: async (asked, given) => {
+			mustWrite()
+			const course = await outlineFor(store.kidOf(asked).id)
+			const kid = schoolKid(asked)
+			const { log, said } = againFor(course, kid, parts.now(), given)
 			store.putState(kid.id, "log", log)
 			return said
 		},

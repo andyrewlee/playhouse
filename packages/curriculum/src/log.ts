@@ -55,6 +55,42 @@ export const mergeLogs = (...logs: readonly unknown[]): LogEntry[] =>
 /** What is ticked now: the log without what was taken off. */
 export const ticked = (log: readonly LogEntry[]): LogEntry[] => log.filter((e) => !e.off)
 
+// ---------------------------------------------------------------- a lesson once more
+
+const AGAIN = "again:"
+/** The key of a note that a lesson is to be done once more. What was done before stays in the record. */
+export const againKey = (lessonId: string): string => `${AGAIN}${lessonId}`
+const isAgain = (e: LogEntry): boolean => e.key.startsWith(AGAIN)
+
+/** What was done, for the school record: the log without the notes to do a lesson again. */
+export const recorded = (log: readonly LogEntry[]): LogEntry[] => log.filter((e) => !isAgain(e))
+
+/** When a thing was done or noted, to be compared: its day, then its moment. */
+export const momentOf = (e: { readonly day: string; readonly at?: string | undefined }): string =>
+	`${e.day} ${e.at ?? ""}`
+
+/** The latest note to do each lesson again, by the lesson's id. */
+export function againNotes(log: readonly LogEntry[]): Map<string, LogEntry> {
+	const out = new Map<string, LogEntry>()
+	for (const e of log) {
+		if (!isAgain(e)) continue
+		const id = e.key.slice(AGAIN.length)
+		const before = out.get(id)
+		if (!before || momentOf(before) < momentOf(e)) out.set(id, e)
+	}
+	return out
+}
+
+/** What still counts as done: a lesson to do again counts only from when that was noted. */
+export function counting(log: readonly LogEntry[]): LogEntry[] {
+	const notes = againNotes(log)
+	if (notes.size === 0) return [...log]
+	return log.filter((e) => {
+		const note = notes.get(e.key.split(":")[0]!)
+		return !note || momentOf(e) > momentOf(note)
+	})
+}
+
 /** The whole log with this thing done on its day at the moment `at`, or taken off when it was ticked. */
 export function toggled(log: readonly LogEntry[], entry: LogEntry, at: string): LogEntry[] {
 	const was = log.find((e) => e.day === entry.day && e.key === entry.key)

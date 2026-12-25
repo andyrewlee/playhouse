@@ -4,6 +4,7 @@
  * over the course's outline and what is kept of a kid.
  */
 import {
+	againKey,
 	changeDaysOff,
 	childBy,
 	childOf,
@@ -33,6 +34,8 @@ import {
 	bookKey,
 	mixKey,
 	readingWeeks,
+	recorded,
+	standing,
 	weekAfter,
 	YEAR_WEEKS,
 	type Block,
@@ -155,6 +158,7 @@ export function planFor(
 		key: s.key,
 		what: nameOf(s),
 		subject: s.track,
+		...(s.again ? { again: true } : {}),
 		...(s.lessonId ? { lesson: s.lessonId } : { unit: s.unitId }),
 	})
 	const line = (b: Block) => ({
@@ -318,7 +322,7 @@ export function recordsFor(
 	const from = askedDay(range.from ?? year.from, now, kid.zone)
 	const to = askedDay(range.to ?? year.to, now, kid.zone)
 	const { log, lessons, units, strandOf } = read(course, kid)
-	const kept = ticked(log).filter((e) => e.day >= from && e.day <= to)
+	const kept = recorded(ticked(log)).filter((e) => e.day >= from && e.day <= to)
 	const hours = hoursOf(kept, from, to, strandOf)
 	const recent = 200
 	return {
@@ -345,6 +349,46 @@ export function recordsFor(
 				}
 			: {}),
 		link: `${appUrl}/#/records`,
+	}
+}
+
+/** A kid's log with a lesson put back on the list, or taken off it again, and what to tell the parent. */
+export function againFor(
+	course: Course,
+	kid: SchoolKid,
+	now: Date,
+	{ lesson: asked, remove }: { readonly lesson: string; readonly remove?: boolean | undefined },
+): { readonly log: LogEntry[]; readonly said: string } {
+	const today = dayIn(now, kid.zone)
+	const { level, child, log, lessons } = read(course, kid)
+	const id = asked.trim().toLowerCase()
+	const title = lessons.get(id)?.title
+	if (title === undefined)
+		throw new NotSaved(`There is no lesson "${asked}". Give its id, from get_plan or list_lessons.`)
+	const { tracks } = schoolDayOf(level, child, today)
+	const days = tracks.flatMap((t) => t.steps).filter((s) => s.lessonId === id).length
+	const stands = standing(tracks, id, ticked(log), child.touchedBefore(dayAfter(today, 1)))
+	const at = now.toISOString()
+	if (remove) {
+		if (!stands?.note) throw new NotSaved(`"${title}" isn't waiting to be done again.`)
+		return {
+			log: mergeLogs(log, [{ ...stands.note, at, off: true }]),
+			said: `Took "${title}" off ${kid.name}'s list again. It counts as done, as before.`,
+		}
+	}
+	if (!stands)
+		throw new NotSaved(
+			`"${title}" isn't in ${kid.name}'s plan, so it can't go back on the list. The parent can open it at any time.`,
+		)
+	if (stands.is === "again") throw new NotSaved(`"${title}" is on the list to do again already.`)
+	if (stands.is === "new")
+		throw new NotSaved(`${kid.name} hasn't done "${title}" yet: it comes in its turn.`)
+	const next = mergeLogs(log, [{ day: today, key: againKey(id), minutes: 0, at }])
+	const { plan, next: ahead } = schoolDayOf(level, { ...child, log: next }, today)
+	const isToday = plan.blocks.some((b) => b.kind === "step" && !b.done && b.step.lessonId === id)
+	return {
+		log: next,
+		said: `"${title}" is back on ${kid.name}'s list, from ${isToday ? "today" : ahead.day}${days > 1 ? `, for its ${days} days` : ""}. What comes after it waits. The days it was done before stay in the school record. The parent can take it off on the lesson's page, and you can with remove: true (undo doesn't reach it).${isToday ? " A tick on today's list now counts as doing it again, so leave it unticked until then." : ""}`,
 	}
 }
 

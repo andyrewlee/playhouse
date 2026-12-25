@@ -4,7 +4,8 @@
  * open, with its buttons and what it needs; the rest are one line each. Then what to read tonight for
  * tomorrow. Everything that can wait is behind two closed lines, each saying what is in it: what is worth
  * ten minutes (a look, a step back, reviews, questions to ask again), and the week. At most one note stands
- * above the list: how to start, a low look, then a quick look that is up. A new thing for the grown-up goes
+ * above the list: how to start, a low look, then a quick look that is up. One line under it offers a lesson
+ * that went badly once more, before the plan goes on from it. A new thing for the grown-up goes
  * behind one of the two lines, unless it is about safety or has to be known before school starts today.
  * On a first visit it opens with a welcome that picks a level by the child's age. The list comes from
  * the school-year planner (parent/year.ts), and ticking it keeps the school record (engine/log.ts).
@@ -17,14 +18,18 @@
  */
 import * as stylex from "@stylexjs/stylex"
 import {
+	againKey,
+	againNotes,
 	changeDaysOff,
 	daysOffOf,
 	isElementary,
 	LEVEL_NAMES,
 	minutesOf,
+	standing,
 	SUBJECT_NAMES,
 	type Block,
 	type LevelId,
+	type LogEntry,
 	type Step,
 	habitKind,
 	weekdayOf,
@@ -39,8 +44,10 @@ import { Checkbox } from "@playhouse/uicontext/Checkbox"
 import { Icon } from "../../components/Icon"
 import { ps } from "../../components/parentStyles"
 import { COURSE, courseLesson, courseLevel, courseUnit } from "../../course/data"
+import { Account, type AccountState } from "../../account/Account"
 import { fillText } from "../../course/personalize"
-import { dayOf, REVIEW_BUDGET } from "../../engine/mastery"
+import { dayOf, REVIEW_BUDGET, type Attempt } from "../../engine/mastery"
+import type { Played as PlayedLog } from "../../engine/played"
 import { STATUS_ORDER } from "../../engine/progress"
 import { dueWithCredit } from "../../engine/review"
 import { DAILY_CAP_MIN, LESSON_CAP_MIN } from "../../engine/screentime"
@@ -65,6 +72,7 @@ import {
 	schoolWeek,
 	stepPath,
 	stepTitle,
+	touchedBefore,
 	type SchoolDay,
 } from "../../parent/year"
 import { levelForAge, setupAges } from "../../parent/placement"
@@ -78,7 +86,7 @@ import {
 } from "../../parent/quickLooks"
 import { askAgainToday, type AskAgain } from "../../parent/questions"
 import { reviewGame, reviewedOn } from "../../parent/review"
-import { stepBacks } from "../../parent/stepback"
+import { dayAgo, stepBacks, wentBadly } from "../../parent/stepback"
 import { placedFrom } from "../../parent/strands"
 import { setupOf, skipSetup, withSetup } from "../../state/setup"
 import {
@@ -106,6 +114,8 @@ export const TodayPageMessage = UiSchema.TaggedEnum({
 	ClickedSchoolOn: { days: Schema.Array(Schema.String) },
 	ClickedPage: { path: Schema.String },
 	ToggledDone: { key: Schema.String, minutes: Schema.Finite },
+	/** Put a lesson back on the list, or take it off again the same day. */
+	ToggledAgain: { lesson: Schema.String },
 	MarkedLook: { look: Schema.String, status: Schema.Literals(STATUS_ORDER) },
 	ClickedSkipLooks: { looks: Schema.Array(Schema.String) },
 	ToggledFold: { fold: Schema.String },
@@ -194,6 +204,8 @@ const styles = stylex.create({
 	},
 	blockTitle: { fontSize: 15, fontWeight: 600, margin: 0, lineHeight: 1.45 },
 	blockDone: { color: "var(--muted-foreground)", fontWeight: 400 },
+	hardDay: { marginTop: 0, marginInline: 0, marginBottom: 16 },
+	tonight: { marginBottom: 20 },
 	fold: { marginBottom: 12, paddingBlock: 4 },
 	foldTitle: {
 		cursor: "pointer",
@@ -300,13 +312,18 @@ export const TodayPageNoDeps = Html.component({
 		selfChecks: SelfChecks,
 		log: Log,
 		progress: ProgressNotes,
+		account: Account,
 	},
 }).make({
 	init: () => ({ open: [] }),
 	update: {
+		// A child in use has a level already: the welcome never writes over it.
 		ClickedAge: ($, { age }) =>
-			$.run(Settings.set(withSetup($.reads.settings, { level: levelForAge(age), age }))),
-		ClickedSkipSetup: ($) => $.run(Settings.set(skipSetup($.reads.settings))),
+			notYetKnown($.reads.account)
+				? $
+				: $.run(Settings.set(withSetup($.reads.settings, { level: levelForAge(age), age }))),
+		ClickedSkipSetup: ($) =>
+			notYetKnown($.reads.account) ? $ : $.run(Settings.set(skipSetup($.reads.settings))),
 		ClickedHoliday: ($, { monday }) => {
 			const settings = $.reads.settings
 			return $.run(
@@ -325,6 +342,8 @@ export const TodayPageNoDeps = Html.component({
 				}),
 			)
 		},
+		ToggledAgain: ($, { lesson }) =>
+			$.run(ToggleLog.set({ day: dayOf($.props.now), key: againKey(lesson), minutes: 0 })),
 		ToggledFold: ($, { fold }) => ({
 			open: $.model.open.includes(fold)
 				? $.model.open.filter((f) => f !== fold)
@@ -342,7 +361,10 @@ export const TodayPageNoDeps = Html.component({
 	view: (h, model) => {
 		const { settings, attempts, played, selfChecks, log } = h.reads
 		// Before there is a child to plan for, the welcome is the whole page.
-		if (!setupOf(settings).done) return sx(h.div, "today-page", ps.page).children(Welcome(h))
+		if (!setupOf(settings).done)
+			return sx(h.div, "today-page", ps.page).children(
+				notYetKnown(h.reads.account) ? Waiting(h) : Welcome(h),
+			)
 		const now = new Date(h.props.now)
 		const level = settings.current.level
 		const setup = setupOf(settings)
@@ -449,10 +471,11 @@ export const TodayPageNoDeps = Html.component({
 				off,
 			),
 			trips.filter(({ days }) => days.includes(today)).map(trip),
-			sx(h.p, undefined, ps.small, ps.muted).children(
+			sx(h.p, undefined, ps.small, ps.muted, styles.hardDay).children(
 				'Tears, a sick day or "I\'m not doing it"? ',
 				h.a.attr("href", "#/help?at=help-stuck").children("What to do on a hard day"),
 			),
+			AgainNote(h, day, { attempts, played, log }, name, today),
 			Tonight(h, day, name),
 
 			waiting.length > 0
@@ -598,6 +621,16 @@ const Fold = (
 			sx(h.div, undefined, styles.foldBody).children(...children),
 		)
 
+/** Whose day this is isn't here yet: the first answer is slow, or a child's own settings are on their way. */
+const notYetKnown = (account: AccountState): boolean =>
+	account._tag === "SignedIn" ? account.device.kid !== null : account.asking === true
+
+const Waiting = (h: H) =>
+	h.div.children(
+		h.h1("Today"),
+		sx(h.p, undefined, styles.lead).attr("role", "status").children("Getting your day ready..."),
+	)
+
 /** The first page a new family sees: what this is, and the child's age, which picks a level to start with. */
 function Welcome(h: H) {
 	const ages = setupAges()
@@ -664,6 +697,49 @@ function JustStarted(h: H, level: LevelId, age: number, checked: boolean) {
 	)
 }
 
+/** A lesson that went badly and that the plan would go on from, or the one just put back on the list. */
+function AgainNote(
+	h: H,
+	{ tracks }: SchoolDay,
+	{ attempts, played, log }: { attempts: Attempt[]; played: PlayedLog; log: readonly LogEntry[] },
+	name: string,
+	today: string,
+) {
+	const touched = touchedBefore(attempts, played, today)
+	const line = (id: string, text: string, label: string) => {
+		const lesson = courseLesson(id)
+		return lesson === undefined
+			? null
+			: sx(h.p, "do-again", ps.small)
+					.key("do-again")
+					.children(
+						h.a
+							.attr("href", `#/lesson/${encodeURIComponent(id)}`)
+							.children(fillText(lesson.title, name)),
+						` ${text} `,
+						Button(h, { size: "sm", emphasis: "ghost" })
+							.on("click", TodayPageMessage.ToggledAgain({ lesson: id }))
+							.children(label),
+					)
+	}
+	for (const [id, note] of againNotes(log))
+		if (note.day === today && standing(tracks, id, log, touched)?.is === "again")
+			return line(id, "is on the list to do again.", "Take it off")
+	const badly = [...new Set(attempts.map((a) => a.skill_id))]
+		.flatMap((id) => {
+			const day = wentBadly(id, { tracks, attempts, log, touched }, today)
+			return day === null ? [] : [{ id, day }]
+		})
+		.sort((a, b) => b.day.localeCompare(a.day))[0]
+	return badly
+		? line(
+				badly.id,
+				`was hard going ${dayAgo(badly.day, today)}. If you like, do it once more before you go on.`,
+				"Do it again",
+			)
+		: null
+}
+
 /** The page a habit opens: its game, or this week's ideas and books. */
 const HABIT_PAGES: Readonly<Record<string, string>> = {
 	practice: "review",
@@ -688,7 +764,11 @@ const PAGE_BUTTONS: Readonly<Record<string, string>> = {
 /** What a line of the day is called, what it says under its name, and the page it opens. */
 function line(b: Block, name: string): { title: string; about: string; path?: string | undefined } {
 	if (b.kind === "step")
-		return { title: stepTitle(b.step, name), about: b.track.name, path: stepPath(b.step) }
+		return {
+			title: stepTitle(b.step, name),
+			about: b.step.again ? `${b.track.name}, once more` : b.track.name,
+			path: stepPath(b.step),
+		}
 	if (b.kind === "practice")
 		return {
 			title: b.practice.title,
@@ -727,10 +807,11 @@ function DayList(
 								? "It's the weekend"
 								: "Today's school day",
 					),
-				sx(h.p, undefined, styles.meta).children(
-					Icon(h, "clock", { size: 18 }),
-					`About ${duration(day.plan.minutes)}. ${done} of ${blocks.length} done.`,
-				),
+				off === undefined &&
+					sx(h.p, undefined, styles.meta).children(
+						Icon(h, "clock", { size: 18 }),
+						`About ${duration(day.plan.minutes)}. ${done} of ${blocks.length} done.`,
+					),
 			),
 			off !== undefined &&
 				sx(h.p, undefined, ps.muted).children(
@@ -927,7 +1008,7 @@ function Tonight(h: H, day: SchoolDay, name: string) {
 		return things.length > 0 || start ? [{ step, lesson, things, start }] : []
 	})
 	if (units.length === 0 && day.next.steps.length === 0) return null
-	return sx(h.section, "tonight", ps.card)
+	return sx(h.section, "tonight", ps.card, styles.tonight)
 		.attr("aria-labelledby", "tonight-title")
 		.children(
 			sx(h.h2, undefined, ps.subTitle, styles.alsoTitle)

@@ -30,7 +30,7 @@ Each kid has their own version. Your changes go only into that kid's version, ne
 Start with list_kids: it says who the kids are, their level and what they like. With more than one kid, pass kid on every call that takes it.
 get_progress says what a kid has tried and found hard, with the questions they missed and what they chose. Use it before making something easier or harder.
 
-get_plan is the day's list, the week and the year; mark_done ticks things off; get_records is the school record. For "what do we do today", "are we on track" or "what do I need for my state", start there.
+get_plan is the day's list, the week and the year; mark_done ticks things off; do_again puts a lesson back; get_records is the school record. For "what do we do today", "are we on track" or "what do I need for my state", start there.
 "This week's math" is what get_plan's week says is planned for math: change each of those lessons, for each has its own id. The weekly math mix is mixed review beside them: leave it unless the parent means it too (set_week changes it). When none is left this week, say so and look at next week: get_plan with its Monday.
 For a trip, visitors or a rest, set_days_off, then read get_plan with the Monday of that week: the lessons move to the days that are left. Offer to theme those lessons around where they go. When they are back, mark_done can keep what they saw and learned.
 When a parent asks how to teach something, read the lesson (its grown-up's guide), the unit's "Learn it yourself first" guide and get_teaching_guide, and answer from them.
@@ -440,7 +440,7 @@ const Revert = tool("revert", {
 
 const Undo = tool("undo", {
 	description:
-		"Undo the kid's last saved change, whoever made it. It takes back one change at a time: when one request was saved as several, call it once for each. The answer says which change came before. It reaches lessons, units, levels, update_kid and the family's pictures (a picture comes back, or goes, for every kid; what update_kid or a picture replaced can be put back for 30 days). It doesn't reach set_days_off or mark_done: take those back with their own remove: true.",
+		"Undo the kid's last saved change, whoever made it. It takes back one change at a time: when one request was saved as several, call it once for each. The answer says which change came before. It reaches lessons, units, levels, update_kid and the family's pictures (a picture comes back, or goes, for every kid; what update_kid or a picture replaced can be put back for 30 days). It doesn't reach set_days_off, mark_done or do_again: take those back with their own remove: true.",
 	parameters: Schema.Struct({ kid }),
 	success: text,
 	failure: Problem,
@@ -478,7 +478,7 @@ const UpdateKid = tool("update_kid", {
 
 const GetProgress = tool("get_progress", {
 	description:
-		"What a kid has tried lately and struggled with, lesson by lesson: how many answers were right on the first try, when, and the latest questions they missed with what they chose first (gotThere says whether they had it right in the end). Read it before making something easier or harder.",
+		"What a kid has tried lately and struggled with, lesson by lesson: how many answers were right on the first try, when, and the latest questions they missed with what they chose first (gotThere says whether they had it right in the end). Read it before making something easier or harder. When most of a lesson needed help, offer the parent do_again.",
 	parameters: Schema.Struct({ kid }),
 	success: text,
 	failure: Problem,
@@ -489,7 +489,7 @@ const dayParam = (what: string) =>
 
 const GetPlan = tool("get_plan", {
 	description:
-		"What a kid does today, in order, with what is done; the week, day by day, with the lessons planned and the days off; how far each subject's year has got; what the parent should read tonight; and this week's art, music and moving ideas. Books to read come only when no day is given. The plan works itself out from what was marked done, so nothing is ever late: after days missed it goes on from there. A lesson tried on screen on an earlier day counts as done too, even if it went badly (get_progress says how it went); to do it again, open it, for nothing puts it back on the list. The year is 36 school weeks for each subject, so a subject in week 2 has about 34 to go.",
+		"What a kid does today, in order, with what is done; the week, day by day, with the lessons planned and the days off; how far each subject's year has got; what the parent should read tonight; and this week's art, music and moving ideas. Books to read come only when no day is given. The plan works itself out from what was marked done, so nothing is ever late: after days missed it goes on from there. A lesson tried on screen on an earlier day counts as done too, even if it went badly (get_progress says how it went); do_again puts it back on the list. The year is 36 school weeks for each subject, so a subject in week 2 has about 34 to go.",
 	parameters: Schema.Struct({
 		kid,
 		day: dayParam("The day to plan, today unless given. For next week, give its Monday"),
@@ -536,6 +536,14 @@ const MarkDone = tool("mark_done", {
 })
 	.annotate(Tool.Destructive, false)
 	.annotate(Tool.Idempotent, false)
+
+const DoAgain = tool("do_again", {
+	description:
+		"Put a lesson the kid has done back on the list, to do once more: one that went badly, or one the parent wants to repeat. It comes before the subject's next lesson, for all of its days, and what it was done before stays in the school record. remove: true takes it off again. Ask the parent first unless they said so. If it was too hard, also make it one step easier.",
+	parameters: Schema.Struct({ kid, lesson: lessonId, remove: opt(Schema.Boolean) }),
+	success: text,
+	failure: Problem,
+}).annotate(Tool.Destructive, false)
 
 const GetRecords = tool("get_records", {
 	description:
@@ -598,6 +606,7 @@ export const FamilyToolkit = Toolkit.make(
 	GetPlan,
 	SetDaysOff,
 	MarkDone,
+	DoAgain,
 	GetRecords,
 	GetTeachingGuide,
 	GetProgress,
@@ -680,6 +689,10 @@ export interface FamilyDesk {
 	) => Promise<object>
 	readonly setDaysOff: (kid: string | undefined, asked: DaysAsked) => string
 	readonly markDone: (kid: string | undefined, given: Marked) => Promise<string>
+	readonly doAgain: (
+		kid: string | undefined,
+		asked: { readonly lesson: string; readonly remove?: boolean | undefined },
+	) => Promise<string>
 	readonly addPicture: (picture: {
 		readonly name: string
 		readonly label: string
@@ -731,6 +744,7 @@ export function familyHandlers(open: OpenDesk) {
 		get_plan: ({ kid, day }) => at((desk) => desk.plan(kid, day)),
 		set_days_off: ({ kid, ...asked }) => at((desk) => desk.setDaysOff(kid, asked)),
 		mark_done: ({ kid, ...given }) => at((desk) => desk.markDone(kid, given)),
+		do_again: ({ kid, ...asked }) => at((desk) => desk.doAgain(kid, asked)),
 		get_records: ({ kid, ...range }) => at((desk) => desk.records(kid, range)),
 		get_teaching_guide: ({ chapter }) =>
 			runAsync(async () =>

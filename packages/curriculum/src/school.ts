@@ -5,7 +5,7 @@
  */
 import type { CourseLesson, CourseLevel } from "./course"
 import { LEVEL_IDS, LEVEL_NAMES } from "./levels"
-import { isDay, ticked, type LogEntry } from "./log"
+import { isDay, momentOf, ticked, type LogEntry } from "./log"
 import type { LevelId } from "./types"
 import {
 	doneKeys,
@@ -185,8 +185,8 @@ export interface Child {
 	readonly log: readonly LogEntry[]
 	/** Days with no school (a trip, a visit), and what each is for. */
 	readonly off?: DaysOff | undefined
-	/** Lessons with something played or answered before a day, outside the Review game. */
-	readonly touchedBefore: (day: string) => ReadonlySet<string>
+	/** Lessons with something played or answered before a day, outside the Review game, and when last. */
+	readonly touchedBefore: (day: string) => ReadonlyMap<string, string>
 }
 
 const TRACK_OF: Record<PlacementStrand, TrackId> = {
@@ -261,7 +261,10 @@ export interface SchoolDay {
 }
 
 const doing = (plan: DayPlan): LogEntry[] =>
-	plan.blocks.map((b) => ({ day: plan.day, key: b.key, minutes: 0 }))
+	// what is left of it, as if done after anything noted so far
+	plan.blocks.flatMap((b) =>
+		b.done ? [] : [{ day: plan.day, key: b.key, minutes: 0, at: "9999" }],
+	)
 
 /** Today's list, what to do now, what could come next and what to read tonight. */
 export function schoolDayOf(level: CourseLevel, child: Child, today: string): SchoolDay {
@@ -396,9 +399,12 @@ export function childOf(
 		log: state.log ?? [],
 		off: daysOffOf(state.settings),
 		touchedBefore: (day) => {
-			const out = new Set<string>()
+			const out = new Map<string, string>()
+			const add = (id: string, when: string) => {
+				if ((out.get(id) ?? "") < when) out.set(id, when)
+			}
 			for (const [id, p] of Object.entries(object(state.played)))
-				if (typeof p?.last === "string" && p.last < day) out.add(id)
+				if (typeof p?.last === "string" && p.last < day) add(id, momentOf({ day: p.last }))
 			for (const a of Array.isArray(state.attempts) ? state.attempts : [])
 				if (
 					typeof a?.skill_id === "string" &&
@@ -406,7 +412,7 @@ export function childOf(
 					!String(a.note ?? "").startsWith("review") &&
 					dayOf(a.timestamp) < day
 				)
-					out.add(a.skill_id)
+					add(a.skill_id, momentOf({ day: dayOf(a.timestamp), at: a.timestamp }))
 			return out
 		},
 	}

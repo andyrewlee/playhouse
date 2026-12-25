@@ -10,6 +10,7 @@ import {
 	LEVEL_IDS,
 	LEVEL_NAMES,
 	MOST_MINUTES,
+	recorded,
 	schoolYearOf,
 	SUBJECT_IDS,
 	SUBJECT_NAMES,
@@ -165,7 +166,8 @@ export const RecordsPageNoDeps = Html.component({
 		ClickedPrint: ($) => $.run(PrintPage.make()),
 	},
 	view: (h, model) => {
-		const { settings, attempts, log, progress } = h.reads
+		const { settings, attempts, progress } = h.reads
+		const log = recorded(h.reads.log)
 		const name = settings.name.trim()
 		const year = schoolYearOf(model.yearOf ?? h.props.today)
 		// Every school year with something in it, and this one: the record of the whole journey.

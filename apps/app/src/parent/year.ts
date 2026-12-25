@@ -14,6 +14,7 @@ import {
 	stepName,
 	SUBJECTS_APART,
 	ticked,
+	wasDone,
 	type Child,
 	type CourseLesson,
 	type CourseLevel,
@@ -168,7 +169,7 @@ export const touchedBefore = (
 	attempts: readonly Attempt[],
 	played: Played,
 	day: string,
-): ReadonlySet<string> => childOf("k1", { attempts, played }, dayOf).touchedBefore(day)
+): ReadonlyMap<string, string> => childOf("k1", { attempts, played }, dayOf).touchedBefore(day)
 
 /** Today's list, what to do now, what could come next and what to read tonight. */
 export const schoolDay = (family: Family, today: string): SchoolDay =>
@@ -198,7 +199,7 @@ export function reachedBefore(
 	)
 	return tracks.map((track) => {
 		const start = track.steps.findIndex((s) => s.lessonId === starts[track.id])
-		const furthest = track.steps.findLastIndex((s) => done.has(s.key))
+		const furthest = track.steps.findLastIndex((s) => wasDone(done, s))
 		return {
 			track,
 			position: Math.max(0, starts[track.id] ? start : 0, furthest + 1),

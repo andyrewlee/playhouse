@@ -75,7 +75,7 @@ export const thingsIn = (aside: Aside): string[] => {
 	if (Array.isArray(log))
 		for (const each of log)
 			if (isRecord(each) && each.off !== true && typeof each.key === "string")
-				out.add(each.key.split(":")[0]!)
+				out.add(each.key.replace(/^again:/u, "").split(":")[0]!)
 	if (Array.isArray(attempts))
 		for (const each of attempts)
 			if (isRecord(each) && typeof each.skill_id === "string") out.add(each.skill_id)
