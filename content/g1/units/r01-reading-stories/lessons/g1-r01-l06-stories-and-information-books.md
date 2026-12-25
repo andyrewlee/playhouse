@@ -21,7 +21,7 @@ About 10 minutes.
 ## Questions to ask
 
 - **Warm-up:** Point at the pile. "How many of these do you think are stories? Make a guess." Write the guess down.
-- **Ask, don't tell:** "Could a real frog pack a bag? How do you know?" "Why does Frogs have headings when the story doesn't?" "If you wanted to know what tadpoles eat, which one would you open? Why?"
+- **Ask, don't tell:** "Could a real frog pack a bag? How do you know?" "Why does Frogs have headings when the story doesn't?" "If you wanted to know what frogs eat, which one would you open? Why?"
 - **If your child is stuck:** Ask one yes-or-no question at a time: "Is there a character with a name? Is there a problem? Could this really happen?"
 - **When they get it right:** "Show me the clue inside the book." Then hand over a new one: "What kind is this? How can you tell?"
 - **Come back to it:** At the library or a friend's bookshelf, pull out any book and ask "Story or information?" Ask the same about a menu, a street sign or a birthday card.

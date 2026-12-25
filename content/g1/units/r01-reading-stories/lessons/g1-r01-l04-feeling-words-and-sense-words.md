@@ -155,7 +155,7 @@ Reread the poem together, then let your child read it to you, with help as neede
 
 ### Teach the word robot (6 min)
 
-**You need:** 8 small paper cards, a pencil, two bowls labeled Feeling and Senses
+**You need:** 10 small paper cards with these words on them (happy, grumpy, loud, sweet, salty, fluffy, proud, scared, crispy, brave), two bowls labeled Feeling and Senses
 
 You play the robot; your child is the teacher. Your child puts "happy" and "grumpy" in the Feeling bowl and "loud" and "sweet" in the Senses bowl. The robot guesses a rule ("words that end in y are feelings") and puts "salty" and "fluffy" in the Feeling bowl. Your child spots the mistakes and adds more examples: "salty" and "fluffy" to Senses, "proud" and "scared" to Feeling. Then the robot tries "crispy" and "brave" and gets them right.
 
