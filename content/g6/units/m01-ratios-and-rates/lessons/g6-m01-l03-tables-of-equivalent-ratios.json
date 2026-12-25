@@ -81,7 +81,7 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "Lemonade is 2 cups of lemon juice for every 3 cups of water. Double it, triple it, or more: 4:6, 6:9 and 8:12 are equivalent ratios, so every pitcher tastes the same.", "show": [{"text": "2:3"}, {"text": "4:6"}, {"text": "6:9"}, {"text": "8:12"}]},
+      {"type": "show", "say": "Lemonade is 2 cups of lemon juice for every 3 cups of water. Make 3 times as much and it is 6:9. Make 10 times as much and it is 20:30. Even 200:300 is an equivalent ratio, so every pitcher tastes the same.", "show": [{"text": "2:3"}, {"text": "6:9"}, {"text": "20:30"}, {"text": "200:300"}]},
       {
         "type": "number-line",
         "say": "On a double number line for this lemonade, the water line counts up by 3 cups for each batch. Which numbers are missing on the water line?",

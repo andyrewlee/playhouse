@@ -73,7 +73,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "Sam earns 8 dollars for each dog walk. The money depends on the number of walks, so walks is the independent variable and money is the dependent variable.", "show": [{"text": "walks w: 0, 1, 2, 3"}, {"text": "money m: $0, $8, $16, $24"}, {"text": "m = 8w"}]},
+      {"type": "show", "say": "Sam earns 8 dollars for each dog walk. The money depends on the number of walks, so walks is the independent variable and money is the dependent variable.", "show": [{"text": "walks w: 0, 1, 2"}, {"text": "money m: $0, $8, $16"}, {"text": "m = 8w"}]},
       {
         "type": "sort",
         "say": "A drive, an oven and some tickets each have two quantities that change together. Put each quantity in its place: independent or dependent.",

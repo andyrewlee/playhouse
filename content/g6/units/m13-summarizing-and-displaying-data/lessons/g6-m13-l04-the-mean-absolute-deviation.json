@@ -78,7 +78,7 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "The mean absolute deviation is the mean of the distances from the mean. Step 1: find the mean. Step 2: find each value's distance from it. Step 3: find the mean of the distances.", "show": [{"text": "Bus A: 3, 7, 5, 5, 4, 6 minutes late"}, {"text": "Mean: 5"}, {"text": "Distances: 2, 2, 0, 0, 1, 1"}, {"text": "MAD: 6 ÷ 6 = 1 minute"}]},
+      {"type": "show", "say": "The mean absolute deviation is the mean of the distances from the mean. Step 1: find the mean. Step 2: find each value's distance from it. Step 3: find the mean of the distances.", "show": [{"text": "Bus C: 1, 4, 6, 9 minutes late"}, {"text": "Mean: 5"}, {"text": "Distances: 4, 1, 1, 4"}, {"text": "MAD: 10 ÷ 4 = 2.5 minutes"}]},
       {
         "type": "choose",
         "say": "The values are 4, 6, 10 and 12. The mean is 8. What are the distances from the mean?",
