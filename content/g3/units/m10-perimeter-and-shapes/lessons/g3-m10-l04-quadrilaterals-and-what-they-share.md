@@ -6,7 +6,7 @@ Your child will sort shapes by their attributes: how many sides they have, wheth
 
 ## Why it matters
 
-In grade 2 your child named shapes by how they look. Now a shape's name comes from rules you can check, and the groups fit inside each other like boxes in a bigger box, the way a robin is a bird and an animal. It prepares your child for grade 4, where shapes are sorted by parallel sides and angles.
+In grade 2 your child named shapes by counting their sides and angles. Now a shape's name comes from rules you can check, and the groups fit inside each other like boxes in a bigger box, the way a robin is a bird and an animal. It prepares your child for grade 4, where shapes are sorted by parallel sides and angles.
 
 ## Prep
 
