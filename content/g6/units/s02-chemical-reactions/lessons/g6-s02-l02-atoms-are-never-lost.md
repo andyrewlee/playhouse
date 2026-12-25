@@ -31,7 +31,7 @@ About 10 minutes.
 
 ## Questions to ask
 
-- **Warm-up:** "If you eat a one-pound sandwich, how much more do you weigh one minute later?"
+- **Warm-up:** "If a dog eats a one-pound dinner, how much more does it weigh one minute later?" (One pound.)
 - **Ask, don't tell:** "Where could it have gone?" "Is there anything in that balloon that we can't see? Does it weigh something?" "Count the reds before. Count them after. What do you notice?"
 - **If your child is stuck:** Take the dough molecules apart on a tray with sides. "Has anything left the tray?"
 - **When they get it right:** "So why does a rusty nail weigh more than a clean one?" "What would you say to someone who tells you a candle disappears?"

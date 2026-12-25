@@ -22,7 +22,7 @@ About 10 minutes. You'll need these things again next week, so buy enough for bo
 
 - 2 bottles (16 ounces each) of ordinary **3 percent** hydrogen peroxide from the pharmacy. Nothing stronger.
 - 3 packets of dry yeast, baking soda, white vinegar and Epsom salt.
-- A mug or jar that holds at least 12 ounces and is wide enough for the metal cup below, a tray or pan to catch the foam, and a kitchen thermometer.
+- A mug or jar that holds at least 12 ounces and is wide enough for the metal cup below, a tray or pan to catch the foam, and a kitchen thermometer. If yours reads only Fahrenheit, a *change* of 5 °C is a change of 9 °F, and 2 °C is about 4 °F. (Don't add 32. That is for turning one reading into the other.)
 - A jug of water. Let it, the vinegar and the peroxide stand in the room for a few hours first, so that everything starts at the same temperature.
 - A small metal measuring cup (a quarter cup) that fits inside the mug.
 - Measuring spoons, a timer, paper and safety glasses.

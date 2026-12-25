@@ -32,7 +32,7 @@ Write these on cards with some numbers left out, and have an answer list ready: 
 
 Turn over a card. Both players build the "before" side with beans and then regroup them, racing to find the missing number. The first to say it *and* show the matching count gets 2 points. If you call out a number and the beans don't match, the other player gets 1. You may skip one card in the game without losing anything. The first to 8 wins, or whoever is ahead when the cards run out.
 
-**Make it easier:** Build with all the numbers showing, and just check that the count is right.
+**Make it easier:** Build with all the numbers showing, and just check that the count is right. Or don't race: take turns, and score 2 for each card you can prove with beans.
 
 **Make it harder:** Make up a reaction card with one mistake in it for the other player to catch.
 
