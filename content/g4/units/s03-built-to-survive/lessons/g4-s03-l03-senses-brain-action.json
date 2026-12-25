@@ -52,7 +52,7 @@
         "instructions_parent": "Your child works from memory. In 2, they can number the steps 1 to 5. In 5, follow the arrows and check that no stop is missing.",
         "items": [
           { "type": "problem", "text": "What is a sense receptor? Give an example of one place in your body that has them.", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Number these 1 to 5 in order for catching a ball: ___ brain decides   ___ muscles move   ___ eyes catch light   ___ nerves carry a signal in   ___ nerves carry a signal out", "answer": "none" },
+          { "type": "problem", "text": "Number these 1 to 5 in order for catching a ball.\n___ brain decides\n___ muscles move\n___ eyes catch light\n___ nerves carry a signal in\n___ nerves carry a signal out", "answer": "none" },
           { "type": "problem", "text": "What do nerves do?", "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "Why can't anybody catch the ruler at exactly 0, however hard they try?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Draw a rabbit that hears a twig snap and runs. Use arrows and labels to show the message's whole trip.", "answer": "space", "space": 2.2 },

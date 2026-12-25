@@ -13,7 +13,7 @@ Ads, letters, reviews and articles all try to convince us. Grade 4 asks your chi
 About 12 minutes.
 
 - Read the letter and the graph and diagram descriptions once, then print the letter in large type.
-- Draw the bar graph and the tree diagram on paper, as described after the letter.
+- Print the practice page under Printables: it has the bar graph and the tree diagram. Or draw them larger on paper, as described after the letter.
 - On a big sheet of paper, draw a bare tree: a trunk and four branches.
 - Index cards in two colors, or plain cards and two markers: one color for reasons, one for evidence. One more card for the point.
 - A pencil and a sticky note.

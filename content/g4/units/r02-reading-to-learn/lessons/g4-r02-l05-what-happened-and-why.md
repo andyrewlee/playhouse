@@ -13,7 +13,7 @@ Grade 4 asks your child to explain, with information from the text, what happene
 About 12 minutes.
 
 - Read the text and the timeline and diagram descriptions once, then print the text in large type.
-- Draw the timeline and the three-panel lock diagram on paper, as described after the text. Simple boxes and arrows are fine.
+- Print the practice page under Printables: it has the timeline and the three-panel lock diagram. Or draw them larger on paper, as described after the text. Simple boxes and arrows are fine.
 - A loaf pan or a clear plastic box on a towel, a bottle cap or small plastic lid for the boat, and a pitcher of water.
 - Four index cards and three paper clips.
 - For the game: a sheet of paper, a die, two bottle caps and five more index cards.

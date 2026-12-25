@@ -351,6 +351,9 @@ def draw_eq(c, expr, x, top, size, tall=False):
 SHORT_ANSWERS = {"number", "minutes", "coins", "date", "day", "when?", "light", "mark", "1 to 5"}
 
 
+GRID_EDGE = (40, 16)   # room left of and above an area model, to label its sides
+
+
 def table_layout(v, w, g):
     """(text size, column widths, row heights) of a table. A cell to write in is bigger than a printed one:
     room for a number in math, for a few words everywhere else, with the width that is left shared among
@@ -363,7 +366,7 @@ def table_layout(v, w, g):
     scale = min(1.0, w / max(sum(cw), 1))
     cw = [z * scale for z in cw]
     # the top left corner of a table is empty without being a cell to fill in
-    blank = [[i for i, z in enumerate(r) if not s(z).strip() and not (k == 0 and i == 0)] for k, r in enumerate(rows)]
+    blank = [[i for i, z in enumerate(r) if (not s(z).strip() and not (k == 0 and i == 0)) or s(z).strip().endswith(":")] for k, r in enumerate(rows)]
     math_ = v.get("_code", "m") == "m"
     tall = (34 if g <= 2 else 26) if math_ else (38 if g <= 2 else 42)
     wide = sorted({i for r in blank for i in r if i < cols and s(rows[0][i] if i < len(rows[0]) else "").strip().lower() not in SHORT_ANSWERS})
@@ -393,8 +396,10 @@ def vis_size(v, w, g):
         return cc * sp, r * sp
     if k == "grid":
         r, cc = int(num(v.get("rows"), 1)), int(num(v.get("cols"), 1))
+        ex, ey = GRID_EDGE if v.get("edges") else (0, 0)
         cell = min(num(v.get("cell"), 0.3) * INCH, (w - 4) / max(cc, 1))
-        return cc * cell + 2, r * cell + 2 + (14 if v.get("label") else 0)
+        wide = num(v.get("cell_width")) * INCH or cell
+        return ex + cc * wide + 2, ey + r * cell + 2 + (14 if v.get("label") else 0)
     if k == "clock":
         d = num(v.get("size"), 1.5) * INCH
         return d, d
@@ -409,7 +414,8 @@ def vis_size(v, w, g):
         return sum(cw), sum(rh)
     if k == "bar-graph":
         labels = v.get("labels") or []
-        return min(w, 0.7 * INCH + len(labels) * 0.85 * INCH), 2.3 * INCH + (18 if v.get("title") else 0)
+        bar = max([0.85 * INCH] + [pdfmetrics.stringWidth(s(z), "Sans", 11) + 8 for z in labels])
+        return min(w, 0.7 * INCH + len(labels) * bar), 2.3 * INCH + (18 if v.get("title") else 0)
     if k == "picture-graph":
         labels = v.get("labels") or []
         return min(w, 6 * INCH), len(labels) * 24 + 20 + (18 if v.get("title") else 0)
@@ -596,7 +602,10 @@ def v_array(c, v, x, top, w, h, g, color):
 
 def v_grid(c, v, x, top, w, h, g, color):
     r, cc = int(num(v.get("rows"), 1)), int(num(v.get("cols"), 1))
-    cell = (w - 2) / max(cc, 1)
+    ex, ey = GRID_EDGE if v.get("edges") else (0, 0)
+    x, top, w = x + ex, top - ey, w - ex
+    wide = (w - 2) / max(cc, 1)
+    cell = num(v.get("cell"), 0.3) * INCH if v.get("cell_width") else wide
     shaded = int(num(v.get("shaded"), 0))
     cells = [tuple(p) for p in v.get("cells") or []]
     c.setStrokeColor(colors.HexColor("#777777"))
@@ -605,7 +614,7 @@ def v_grid(c, v, x, top, w, h, g, color):
         for j in range(cc):
             on = (i * cc + j) < shaded or (i, j) in cells
             c.setFillColor(SHADE if on else colors.white)
-            c.rect(x + 1 + j * cell, top - 1 - (i + 1) * cell, cell, cell, stroke=1, fill=1)
+            c.rect(x + 1 + j * wide, top - 1 - (i + 1) * cell, wide, cell, stroke=1, fill=1)
     if v.get("label"):
         c.setFont("Sans", 10)
         c.setFillColor(SOFT)
@@ -679,7 +688,10 @@ def v_table(c, v, x, top, w, h, g, color):
             font = "Sans-Bold" if header and ri == 0 else "Sans"
             size = fit_size(s(cell), font, fs, cw[ci] - 6)
             c.setFont(font, size)
-            c.drawCentredString(xx + cw[ci] / 2, yb + rh / 2 - size * 0.35, s(cell))
+            if s(cell).strip().endswith(":"):   # "Heading:", with the rest of the cell to write in
+                c.drawString(xx + 5, yb + rh / 2 - size * 0.35, s(cell).strip())
+            else:
+                c.drawCentredString(xx + cw[ci] / 2, yb + rh / 2 - size * 0.35, s(cell))
             xx += cw[ci]
 
 
@@ -698,7 +710,8 @@ def v_bar_graph(c, v, x, top, w, h, g, color):
     if v.get("title"):
         c.setFont("Sans-Bold", 12)
         c.setFillColor(INK)
-        c.drawCentredString(x + w / 2, top - 12, s(v.get("title")))
+        tw = pdfmetrics.stringWidth(s(v.get("title")), "Sans-Bold", 12)
+        c.drawCentredString(max(x + w / 2, x + tw / 2), top - 12, s(v.get("title")))
         top -= 18
     mx, step = _axis_max(values, v)
     left = x + 0.6 * INCH
@@ -720,6 +733,7 @@ def v_bar_graph(c, v, x, top, w, h, g, color):
     c.line(left, base, left + gw, base)
     c.line(left, base, left, base + gh)
     bw = gw / max(len(labels), 1)
+    ls = min([fit_size(s(z), "Sans", 11, bw - 4) for z in labels] + [11])   # one size for every label
     touching = bool(v.get("touching"))   # a histogram: bars side by side with no gaps
     for i, lab in enumerate(labels):
         bx = left + i * bw + (0 if touching else bw * 0.2)
@@ -731,7 +745,7 @@ def v_bar_graph(c, v, x, top, w, h, g, color):
                 c.setLineWidth(1)
             c.rect(bx, base, bw if touching else bw * 0.6, gh * val / mx, stroke=1 if touching else 0, fill=1)
         c.setFillColor(INK)
-        c.setFont("Sans", fit_size(s(lab), "Sans", 11, bw - 4))
+        c.setFont("Sans", ls)
         c.drawCentredString(left + (i + 0.5) * bw, base - 15, s(lab))
 
 
