@@ -38,6 +38,9 @@ function visualOk(v: unknown): v is Visual {
 	)
 }
 
+/** The most things to draw on one screen. The course's own have at most 23. */
+const MOST_DRAWN = 100
+
 const isInt = (n: unknown): n is number => typeof n === "number" && Number.isInteger(n)
 
 const stepOk = (st: DebugStep): boolean =>
@@ -45,12 +48,16 @@ const stepOk = (st: DebugStep): boolean =>
 
 const SHAPES: ReadonlySet<string> = new Set(SHAPE_NAMES)
 
-/** Math tools and shapes anywhere on a screen (a picture, a choice, a bin) that can't be drawn. */
+/** Math tools, dots and shapes anywhere on a screen (a picture, a choice, a bin) that can't be drawn. */
 function toolProblems(value: unknown): string[] {
 	if (value === null || typeof value !== "object") return []
 	return Object.entries(value).flatMap(([key, inner]) => {
 		if (key === "shape" && typeof inner === "string")
 			return SHAPES.has(inner) ? [] : [`there is no drawing of the shape "${inner}"`]
+		if (key === "dots" && inner !== undefined)
+			return isInt(inner) && inner >= 0 && inner <= MOST_DRAWN
+				? []
+				: [`dots must be a whole number from 0 to ${MOST_DRAWN}`]
 		if (key !== "model") return toolProblems(inner)
 		const problem = modelProblem(inner as Model)
 		return problem ? [`model ${(inner as Model).kind}: ${problem}`] : []
@@ -84,6 +91,7 @@ export function screenProblems(s: Screen): string[] {
 		case "count":
 			if (!s.picture) p.push("count needs a picture")
 			if (!isInt(s.count) || s.count < 0) p.push("count is not a whole number")
+			else if (s.count > MOST_DRAWN) p.push(`count goes up to ${MOST_DRAWN}`)
 			if (!s.options.length || !s.options.includes(s.answer))
 				p.push("count answer not among options")
 			break
@@ -99,6 +107,7 @@ export function screenProblems(s: Screen): string[] {
 			break
 		case "build":
 			if (!isInt(s.target) || s.target < 0) p.push("build target is not a whole number")
+			else if (s.target > MOST_DRAWN) p.push(`build target goes up to ${MOST_DRAWN}`)
 			if (!["ten-frame", "five-frame", "double-ten-frame", "plate"].includes(s.container))
 				p.push("build container unknown")
 			if (s.container === "five-frame" && s.target > 5) p.push("five-frame target over 5")
@@ -142,6 +151,8 @@ export function screenProblems(s: Screen): string[] {
 				hi = Math.max(s.from, s.to)
 			if (!isInt(step) || step < 1 || (hi - lo) % step !== 0)
 				p.push("number-line step must divide the line")
+			else if ((hi - lo) / step > MOST_DRAWN)
+				p.push(`number-line has at most ${MOST_DRAWN} steps: use a larger step or a shorter line`)
 			if (
 				!s.missing.length ||
 				!s.missing.every((m) => m >= lo && m <= hi && (m - s.from) % step === 0)
