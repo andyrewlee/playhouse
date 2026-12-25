@@ -24,7 +24,7 @@ About 15 minutes, plus cooling time.
 
 - Three colors of chocolate if you can, about a handful in all: white, milk and dark. Check for allergies. Crayons with the paper off work in the same way, but they need much hotter water, handled by an adult.
 - A grater, foil, a plate and a heavy book.
-- A bowl of hot tap water and a smaller metal or glass bowl that fits inside it.
+- A bowl of hot tap water (**adult only:** you pour it and change it) and a smaller metal or glass bowl that fits inside it.
 - A freezer or a fridge.
 - Two or three rocks from outside, and a magnifying glass if you have one.
 - Notice any stone around your home: a counter, a floor, a step.

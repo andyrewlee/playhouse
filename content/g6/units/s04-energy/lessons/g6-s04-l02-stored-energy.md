@@ -24,7 +24,7 @@ About 8 minutes.
 
 - A tennis ball and a bigger, heavier ball such as a basketball or soccer ball. Go outdoors, or somewhere with nothing breakable.
 - Two magnets that push apart when you turn the same poles together. Ring magnets on a pencil are perfect. Use ones too big to swallow, never tiny, very strong magnets, and keep them away from small children.
-- A rubber band and a small paper or foil ball to launch.
+- A rubber band and a small paper or foil ball to launch, and glasses for whoever is near.
 - A tape measure taped up a wall, starting at the floor.
 - **Watch out:** the tennis ball will fly up hard in step 1. Stand back and keep faces away.
 
@@ -64,7 +64,7 @@ About 8 minutes.
 
 ### Step 4. Track: who gave, who got? (10 min)
 
-**Do:** Do three quick events: launch the foil ball with the rubber band, roll one coin into another, and slide a book to a stop. After each one your child fills in a line: *Before, the energy was in ___. After, it was in ___.*
+**Do:** Do three quick events: launch the foil ball with the rubber band (glasses on, at a bare wall, never toward anyone), roll one coin into another, and slide a book to a stop. After each one your child fills in a line: *Before, the energy was in ___. After, it was in ___.*
 
 **Say:** "Nothing gets to appear from nowhere, and nothing gets to vanish."
 
@@ -186,7 +186,7 @@ You're each running a roller coaster on 10 beans, which all begin in Stored. On 
 
 ### Can That Comes Back (15 min)
 
-**You need:** a coffee can or a round tub with a lid, a thick rubber band, a few heavy nuts or batteries, tape, a nail for holes
+**You need:** a coffee can or a round tub with a lid, a thick rubber band, a few heavy metal nuts, tape, a nail for holes
 
 **Adult only:** make a small hole in the middle of the base and of the lid. Thread the rubber band through from end to end and fasten it outside with toothpicks. Tape the weight to the middle of the band, inside. Close it and roll it gently. It slows, stops and rolls back! Ask your child to tell the story of the energy before you open it up.
 

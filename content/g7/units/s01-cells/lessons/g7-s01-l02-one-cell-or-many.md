@@ -24,7 +24,7 @@ About 10 minutes.
 - Two identical small bottles, two balloons, sugar, a teaspoon and a measuring cup.
 - Water that feels like a warm bath, about 38 °C (100 °F). Hotter water can kill yeast.
 - String and a ruler to measure around the balloons. A bowl of warm water to stand both bottles in.
-- Stretch both balloons by blowing them up once. If anyone has a latex allergy, use sandwich bags held on with rubber bands.
+- Stretch both balloons by blowing them up once. Keep balloons and broken pieces away from children under 8, who can choke on them. If anyone has a latex allergy, use sandwich bags held on with rubber bands.
 
 ## Questions to ask
 

@@ -23,7 +23,7 @@ For a tornado warning, go to the lowest floor, to a small inside room away from 
 - A real forecast for where you live, for today and tomorrow, on a phone, on TV or from weather.gov. Look at it alone first.
 - Decide which kind of severe weather matters most where you live, and which spot in your home is your safe place.
 - A backpack or bag.
-- A flashlight, a bottle of water, a snack that keeps, a blanket, a small game or book, and a few silly things that don't belong, such as a spatula and a balloon.
+- A flashlight, a bottle of water, a snack that keeps, a blanket, a small game or book, and a few silly things that don't belong, such as a spatula and a paintbrush.
 - Paper and crayons.
 
 ## Questions to ask

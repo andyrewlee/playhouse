@@ -21,8 +21,8 @@ That explains the everyday facts. You can't squash water, because its particles 
 About 12 minutes.
 
 - Two empty plastic drink bottles with caps, the same kind. Fill one to the very brim with water and cap it. Cap the other with only air inside.
-- Two clear glasses, food coloring, ice water and hot tap water (as hot as is safe to touch).
-- A balloon that you've blown up once and let go flat, and one more empty bottle.
+- Two clear glasses, food coloring, ice water and hot tap water, no hotter than you can hold your hand in. **Adult only:** test it and pour it.
+- A balloon that you've blown up once and let go flat, and one more empty bottle. Keep balloons and broken pieces away from children under 8, who can choke on them.
 - Two bowls big enough for the bottle to stand in.
 - A baking tray with sides and about 60 dried beans or beads.
 - For Day 2, print the "picture to label" page. No printer? Your child can draw and label their own.

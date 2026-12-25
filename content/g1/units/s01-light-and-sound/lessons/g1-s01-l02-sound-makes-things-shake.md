@@ -139,7 +139,7 @@ Do this without the bowl on the table. When you've finished, bring it out and le
 
 ## If your child needs more support
 
-- Let their hand be the detector. Hold a blown-up balloon between their palms while you hum into the other side, and ask what they feel. Put the balloon away afterward.
+- Let their hand be the detector. Hold a blown-up balloon between their palms while you hum into the other side, and ask what they feel. You blow it up and tie it, and put it away afterward. If it pops, pick up every piece at once: young children can choke on a flat or broken balloon.
 - Use only "loud" and "soft" today, and leave near and far for later.
 - Say it as a chain with hands: "The pan shakes, the air shakes, the bowl shakes."
 

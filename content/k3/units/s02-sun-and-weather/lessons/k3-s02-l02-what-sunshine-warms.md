@@ -25,6 +25,7 @@ You need a day with real sun. If it's freezing outside, use a sunny windowsill a
 - Two cups with the same amount of water, both from the same jug.
 - Two pieces of dark paper, with something small to hold them down.
 - Paper and crayons.
+- Sunscreen (SPF 15 or higher), put on 15 minutes before you go out, and a hat. Wait for the test indoors or in the shade.
 - **Adult only:** touch everything first. On a hot day, pavement, metal and car seats can burn. Keep those out of the test.
 
 ## Questions to ask
@@ -147,6 +148,7 @@ Cats know this lesson by heart. So does anyone who has ever sat on a hot slide. 
 
 ## Sources
 
+- Sun Safety, American Academy of Pediatrics, https://www.healthychildren.org/English/safety-prevention/at-play/pages/Sun-Safety.aspx
 - How Sunshine Warms the Earth, UCAR Center for Science Education, https://scied.ucar.edu/kids/sunshine-heat/sunshine-warms-earth
 - Sunlight on Earth's surface lesson plan, Science Buddies, https://www.sciencebuddies.org/teacher-resources/lesson-plans/sunlight-on-earth-surface
 - Animals at the extremes: the desert environment, The Open University, https://www.open.edu/openlearn/nature-environment/natural-history/animals-the-extremes-the-desert-environment/content-section-2.3

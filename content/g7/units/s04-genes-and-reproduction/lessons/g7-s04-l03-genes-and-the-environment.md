@@ -24,7 +24,7 @@ Most traits that matter to us, such as height, have hundreds of genes behind the
 
 - Four clear cups with damp cotton or paper towel. Put 12 radish seeds in two of them and 12 lentils in the other two. (Any two kinds of quick seed will do.)
 - Put one cup of each kind on a bright windowsill. Put one of each in a dark closet in the same room, with a box over them, so that the warmth is about the same.
-- Add the same amount of water to every cup each day, just enough to keep the cotton damp. If fewer than five seeds have come up in any cup after a week, wait two or three more days. Look at the dark ones quickly, in dim light.
+- Add the same amount of water to every cup each day, just enough to keep the cotton damp. If fewer than five seeds have come up in any cup after a week, wait two or three more days. Look at the dark ones quickly, in dim light. Nobody eats the seeds or the sprouts, and everybody washes hands after touching them. If a cup grows fuzz, throw it out and start that kind again, in the light and in the dark, with less water.
 - Have a ruler and graph paper ready.
 
 ## Questions to ask

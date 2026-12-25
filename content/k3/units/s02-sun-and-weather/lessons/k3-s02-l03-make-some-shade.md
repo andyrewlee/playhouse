@@ -24,6 +24,7 @@ Pick a sunny day, or use a bright, sunny windowsill. 5 minutes.
 - Two saucers that match.
 - Building things: craft sticks or straws, paper, foil, a scrap of cloth, a paper cup, tape, and some modeling clay to stand things in.
 - A small stuffed animal or doll.
+- Outdoors: sunscreen (SPF 15 or higher), put on 15 minutes before you go out, and a hat. Nobody looks at the sun.
 - Paper and crayons.
 
 ## Questions to ask

@@ -27,7 +27,7 @@ About 5 minutes, on a day that promises sun.
 - A ruler, a pencil and a clock. A compass, if you have one.
 - A lamp without its shade, and a ball or an orange with a pin or toothpick stuck in it.
 - **No sun today?** Do Step 3 indoors: move a flashlight in a high arc over the stick, from one side to the other, and measure at seven stops.
-- **Nobody looks at the sun.** The shadow tells you everything you need.
+- **Nobody looks at the sun,** not even through sunglasses. The shadow tells you everything you need. Put on sunscreen (SPF 15 or higher) 15 minutes before you go out, wear a hat, and go in between readings.
 
 ## Questions to ask
 
@@ -191,6 +191,7 @@ Gardeners, photographers and people looking for a parking place all think about 
 
 ## Sources
 
+- Sun Safety, American Academy of Pediatrics, https://www.healthychildren.org/English/safety-prevention/at-play/pages/Sun-Safety.aspx
 - One of World's Oldest Sun Dials Dug Up in Valley of the Kings, University of Basel, by way of ScienceDaily, https://sciencedaily.com/releases/2013/03/130314085052.htm
 - The Sundial, From Stargazers to Starships, NASA Goddard Space Flight Center, https://pwg.gsfc.nasa.gov/stargaze/Sundial.htm
 - Timekeeping in the Ancient World: Sundials, University of St Andrews, https://mathshistory.st-andrews.ac.uk/HistTopics/Sundials/

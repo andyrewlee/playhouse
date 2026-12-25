@@ -20,7 +20,7 @@ Think of a detective. Bubbles, a color change, heat or cold with no stove, a new
 
 About 10 minutes, plus one step two days ahead.
 
-- **Two days ahead:** **Adult only:** with gloves on, pull apart a plain steel wool pad (no soap), because it can leave splinters. Dip half in vinegar, shake it off and leave it on a plate. Keep the other half dry.
+- **Two days ahead:** **Adult only:** with gloves on, pull apart a plain steel wool pad (no soap), because it can leave splinters. Keep it away from batteries, sparks and flames: steel wool can catch fire, even when it's wet. Dip half in vinegar, shake it off and leave it on a plate. Keep the other half dry.
 - Baking soda, white vinegar, sugar, salt, water and food coloring (blue and yellow).
 - A small bottle of plain soda water, freshly opened.
 - 5 clear cups, teaspoons, a kitchen thermometer and a magnet if you have one.

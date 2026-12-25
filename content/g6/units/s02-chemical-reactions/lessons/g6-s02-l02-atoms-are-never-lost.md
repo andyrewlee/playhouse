@@ -199,7 +199,7 @@ Write one molecule on each card: H2, H2, O2, O2, CO2, H2O, H2O, CH4. Shuffle, an
 
 **You need:** plain steel wool, vinegar, the scale, a plate
 
-With gloves on, pull a whole pad of steel wool apart, dip it in vinegar, shake it off and let it dry in the air for a few hours. Weigh it. Leave it somewhere damp for a week, let it dry again and weigh it. Predict first: heavier or lighter? If the change is too small for your scale to see, talk about how to make it bigger. (More steel, or more time.)
+**Adult only:** with gloves on, pull a whole pad of steel wool apart. Keep it away from batteries, sparks and flames, because it can catch fire. Your child, also in gloves, can do the rest: dip it in vinegar, shake it off and let it dry in the air for a few hours. Weigh it. Leave it somewhere damp for a week, let it dry again and weigh it. Predict first: heavier or lighter? If the change is too small for your scale to see, talk about how to make it bigger. (More steel, or more time.)
 
 ## Connect to life
 

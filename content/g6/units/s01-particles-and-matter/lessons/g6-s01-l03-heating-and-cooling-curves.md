@@ -24,7 +24,7 @@ About 10 minutes.
 
 - 2 cups of crushed or small ice and a quarter cup of cold water.
 - A small saucepan, a wooden spoon and a stove.
-- A kitchen thermometer that reads down to freezing. Celsius is easier for this graph, but either works.
+- A kitchen thermometer that reads from freezing up to boiling (0 °C to 100 °C, or 32 °F to 212 °F). A fever thermometer won't do. Celsius is easier for this graph, but either works.
 - A timer, graph paper, a pencil and a ruler.
 - Pan holders. **Adult only:** you run the burner and move the pan.
 - On the graph paper, write *Time (minutes)* along the bottom, 0 to 20, and *Temperature* up the side, 0 to 50 °C (or 30 to 120 °F).

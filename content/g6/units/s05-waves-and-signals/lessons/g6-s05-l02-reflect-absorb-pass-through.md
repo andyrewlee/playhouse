@@ -26,7 +26,7 @@ About 10 minutes.
 - White paper, black paper, foil, wax paper, a clear plastic bag, a thick book and a dish towel.
 - A shoebox with a lid, and a phone or small alarm clock that can play a steady sound.
 - Lining for the box: a towel, foil, bubble wrap, cardboard.
-- Two matching jars or cans, and a sunny window or a lamp, for step 4.
+- Two matching jars or cans, and a sunny window or a lamp, for step 4. The sunny window is safer. **Adult only:** if you use a lamp, you place it and switch it on, you stay in the room, and you switch it off when you leave.
 - **Safety:** don't shine a bright light into anybody's eyes, and never use a laser.
 
 ## Questions to ask
@@ -65,7 +65,7 @@ About 10 minutes.
 
 ### Step 4. Feel: where did it go? (10 min)
 
-**Do:** Wrap one jar in black paper and the other in white. Put the same amount of water at the same temperature in each, and stand them in the sun or 20 centimeters from a lamp. Read both now and again after 30 minutes or more. Draw the models in step 5 while you wait.
+**Do:** Wrap one jar in black paper and the other in white. Put the same amount of water at the same temperature in each, and stand them in the sun, or an adult sets a lamp 20 centimeters away. Read both now and again after 30 minutes or more. Draw the models in step 5 while you wait.
 
 **Say:** "Black paper kept the light. If light is energy, what should we find?"
 

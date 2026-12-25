@@ -185,7 +185,7 @@ Shuffle, and deal 4 cards each. Put the rest face down and turn one up beside it
 
 **You need:** 3 soaked beans, a wet paper towel, a clear bag
 
-Tuck the beans in the towel, seal the bag and tape it to a window. Your child guesses what will come out first, the root or the leaves, and which way it will point. Check it every morning. On day three, turn the bag upside down and see what the root does about it.
+Squeeze the towel until it only feels damp, and tuck the beans in it. Leave a finger's width of the bag open for air, and tape it to a window. Your child guesses what will come out first, the root or the leaves, and which way it will point. Check it every morning. When the first root is as long as a fingernail, usually after 3 to 7 days, turn the bag upside down and see what the root does about it. Nobody eats these beans. If they turn slimy or grow fuzz, a grown-up zips the bag shut and throws it away.
 
 ## Connect to life
 
@@ -193,6 +193,7 @@ Life cycles are going on all around you. An apple seed at snack time is a birth 
 
 ## Sources
 
+- Natural Toxins in Food (raw kidney beans), U.S. Food and Drug Administration, https://www.fda.gov/food/chemical-contaminants-metals-pesticides-food/natural-toxins-food
 - General Periodical Cicada Information, University of Connecticut, https://cicadas.uconn.edu
 - Brood X cicada emergence, National Centers for Environmental Information, https://www.ncei.noaa.gov/news/brood-x-cicada-emergence
 - Monarch Butterfly Life Cycle, Ask A Biologist, Arizona State University, https://askabiologist.asu.edu/monarch-life-cycle

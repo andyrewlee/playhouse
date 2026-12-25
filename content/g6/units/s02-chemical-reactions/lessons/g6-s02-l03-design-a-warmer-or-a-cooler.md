@@ -182,7 +182,7 @@ Notes away, but leave the thermometer out as a prop. Numbers 6 to 8 are about de
 
 **You need:** the thermometer, a mug, vinegar, baking soda, water, Epsom salt, beans to bet with
 
-One player, the chemist, chooses a recipe in secret from the safe list (baking soda and vinegar, or Epsom salt and water), picks amounts of up to half a cup of liquid and 2 tablespoons of solid, and mixes it where the others can see. Everyone writes down how many degrees they think it will fall in 2 minutes. You may bet 1, 2 or 3 beans on being within 2 degrees. If you are, you win your bet from the pile, and if you aren't, you lose it. After one minute the chemist reads out the temperature, and you may double your bet or fold and lose just one bean. Change chemists each round.
+Glasses on, and play beside the sink. One player, the chemist, chooses a recipe in secret from the safe list and picks the amounts: up to half a cup of vinegar with up to 2 teaspoons of baking soda, added a bit at a time so that it doesn't foam over, or up to half a cup of water with up to 2 tablespoons of Epsom salt. Nothing else goes in, and nothing gets a lid. The chemist mixes it where the others can see. Everyone writes down how many degrees they think it will fall in 2 minutes. You may bet 1, 2 or 3 beans on being within 2 degrees. If you are, you win your bet from the pile, and if you aren't, you lose it. After one minute the chemist reads out the temperature, and you may double your bet or fold and lose just one bean. Change chemists each round.
 
 ### Heat Detectives (8 min)
 

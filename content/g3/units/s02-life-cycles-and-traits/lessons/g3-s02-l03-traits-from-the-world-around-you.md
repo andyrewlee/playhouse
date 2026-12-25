@@ -24,9 +24,9 @@ Flamingos are another case. The young are gray. The pink comes from their food. 
 - Put the same amount of damp soil in each cup, press 8 lentils just under the top of each, and water them the same.
 - Put cup 1 on a bright windowsill. Put cup 2 in a dark cupboard in the same room, and don't tell your child. Keep both damp.
 - On the day: a ruler, paper and crayons, and a small sticker.
-- Wash hands after handling soil.
+- Wash hands after handling soil. Nobody eats the lentils or the sprouts.
 
-If the cups dried out or got moldy, start again with fresh lentils and do the reading first while you wait.
+If the cups dried out or got moldy, you throw them out (don't sniff them) and start again with fresh lentils and do the reading first while you wait.
 
 ## Questions to ask
 

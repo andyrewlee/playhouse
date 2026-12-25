@@ -23,6 +23,7 @@ About 10 minutes.
 - Two pieces of string, each tied into a loop about as wide as your child's arms can spread.
 - Choose two places close to each other that aren't alike: a sunny patch of grass and a shady corner under a bush or beside a log. A park or a sidewalk with one tree works too.
 - A clipboard or stiff card, a pencil, and a plain spoon for turning over leaves.
+- Sunscreen (SPF 15 or higher), put on 15 minutes before you go out, and a hat.
 - **Safety:** you turn over logs and stones first, rolling them toward you. Don't touch anything you don't know, don't put hands where you can't see, and keep away from stinging insects and poison ivy. Put everything back. Check for ticks and wash hands.
 - Winter or no garden? It still works. Compare the bark of a tree with the ground beside it, or a windowsill pot with a damp basement corner. You'll find fewer kinds, and that is a result.
 

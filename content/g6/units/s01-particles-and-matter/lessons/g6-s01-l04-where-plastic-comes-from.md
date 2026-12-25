@@ -22,7 +22,8 @@ About 10 minutes. The milk shapes need about two days to dry, so make them on a 
 - A mug, a spoon, a strainer or an old thin cloth, paper towels, waxed paper and cookie cutters.
 - About 10 things from around the house: something of wood, cotton, metal, glass and wool, and several plastics. Include one piece of clothing with a polyester or nylon label.
 - 20 paper clips.
-- **Adult only:** heat the milk until it steams but doesn't boil.
+- **Adult only:** heat the milk until it steams but doesn't boil, pour it, and strain it later. It can scald.
+- If anyone is allergic to milk, skip the milk shapes and do the rest of the lesson. The shapes are still milk, even when they're dry.
 
 ## Questions to ask
 
@@ -52,7 +53,7 @@ About 10 minutes. The milk shapes need about two days to dry, so make them on a 
 
 ### Step 3. Predict: milk and vinegar (4 min)
 
-**Do:** Pour the hot milk into the mug. Your child smells it, looks at it and has the vinegar ready.
+**Do:** **Adult only:** pour the hot milk into the mug. Your child smells it, looks at it and has the vinegar ready.
 
 **Say:** "In a minute I'll ask you to add this. What do you expect to see? What will it be good for?"
 
@@ -60,7 +61,7 @@ About 10 minutes. The milk shapes need about two days to dry, so make them on a 
 
 ### Step 4. Make: plastic from the fridge (16 min)
 
-**Do:** Your child adds the vinegar and stirs slowly for a minute. Lumps form and the liquid goes thin. Strain it, let it cool, and press the lumps between paper towels until they stop dripping. Knead for a minute, then press into cookie cutters on waxed paper. If one will be a button, poke the holes now with a sharp pencil, while it's soft. Leave the shapes somewhere dry for two days and turn them once.
+**Do:** Your child adds the vinegar and stirs slowly for a minute. Lumps form and the liquid goes thin. **Adult only:** strain it over the sink. When the lumps are cool enough to hold, your child can press them between paper towels until they stop dripping. Knead for a minute, then press into cookie cutters on waxed paper. If one will be a button, poke the holes now with a sharp pencil, while it's soft. Leave the shapes somewhere dry for two days and turn them once.
 
 **Say:** "What could this do that milk can't?"
 

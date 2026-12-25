@@ -26,6 +26,7 @@ About 10 minutes.
 - 4 raw eggs, 4 zip bags that seal and a tape measure.
 - Building materials: 6 sheets of used paper, 4 cotton balls, 2 paper cups, tape and scissors.
 - Newspaper for the floor. Wash hands after touching raw egg.
+- A balloon for Day 2. Keep balloons and broken pieces away from children under 8, who can choke on them.
 
 ## Questions to ask
 

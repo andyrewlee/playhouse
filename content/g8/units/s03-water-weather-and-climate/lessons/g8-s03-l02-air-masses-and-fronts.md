@@ -199,7 +199,7 @@ Each player writes a secret forecast for tomorrow: the high temperature, the win
 
 **You need:** a balloon, string, a freezer, a warm room
 
-Blow up a balloon, tie it and measure around it with string. Put it in the freezer for five minutes and measure again. The same air takes up less space, so it is denser. Watch it as it warms. Your child explains what this has to do with a cold front.
+Keep the balloon away from children under 8, who can choke on one that is flat or broken. Blow it up, tie it and measure around it with string. Put it in the freezer for five minutes and measure again. The same air takes up less space, so it is denser. Watch it as it warms. Your child explains what this has to do with a cold front.
 
 ## Connect to life
 

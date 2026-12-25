@@ -2,7 +2,7 @@
 
 ## About these activities
 
-The first activity needs a street after dark, and the second needs a sunny afternoon. The project ends with a family night outdoors, so look at the forecast before you set the date. The rule never changes: nobody looks straight at the sun.
+The first activity needs a street after dark, and the second needs a sunny afternoon. The project ends with a family night outdoors, so look at the forecast before you set the date. The rule never changes: nobody looks straight at the sun. By day, put on sunscreen 15 minutes before you go out, and wear a hat.
 
 ## Streetlight Astronomers
 

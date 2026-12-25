@@ -24,8 +24,8 @@ About 10 minutes, plus a few minutes to check on Days 2 and 3.
 
 - **Mix A:** 1 teaspoon of salt, 2 tablespoons of warm water, a dark plate.
 - **Mix B:** 1 teaspoon of baking soda, 2 tablespoons of vinegar, a **gallon** zip bag, and a little more of both for the last test. Use no more than this and no smaller bag, never a jar or bottle. Work over the sink, with safety glasses on, in case the bag pops open.
-- **Mix C:** a small pad of plain steel wool (no soap in it, from the hardware store or paint aisle), vinegar, and a clear jar. **Adult only:** pull the steel wool apart, with gloves on, because it can leave splinters.
-- A slice of bread and a toaster.
+- **Mix C:** a small pad of plain steel wool (no soap in it, from the hardware store or paint aisle), vinegar, and a clear jar. **Adult only:** pull the steel wool apart, with gloves on, because it can leave splinters. Keep it away from batteries, sparks and flames: steel wool can catch fire, even when it's wet.
+- A slice of bread and a toaster. Stay beside it while it's hot.
 - Use only these things. Never let vinegar near bleach or any other cleaner.
 
 ## Questions to ask

@@ -212,7 +212,7 @@ Scatter the coins over the grid. On your turn, roll the die: that is how many co
 
 **You need:** a stick or a chair leg in a sunny spot, chalk or a ruler
 
-Once a week, as near to midday as you can and at the same clock time, measure the stick's shadow and write down the date. After four weeks, make a graph. Your child predicts next week's length before you go out.
+Once a week, as near to midday as you can and at the same clock time, measure the stick's shadow and write down the date. Nobody looks at the sun. After four weeks, make a graph. Your child predicts next week's length before you go out.
 
 ## Connect to life
 

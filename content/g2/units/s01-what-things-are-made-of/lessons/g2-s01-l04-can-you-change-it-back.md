@@ -184,7 +184,7 @@ Together, write a change on each slip: *ice melts, egg fries, juice freezes, pap
 
 **You need:** broken crayons with the paper peeled off, a foil cup or silicone mold, an oven, an adult
 
-Your child sorts the bits by color, fills the cup and predicts what the cooled crayon will look like. **Adult only:** melt them on a tray in the oven at 250 degrees Fahrenheit for about 10 to 15 minutes, watching the whole time, and take them out. Leave them until they're cold. Does the new crayon still draw?
+Your child sorts the bits by color, fills the cup and predicts what the cooled crayon will look like. **Adult only:** open a window, because warm wax smells, and melt them on a tray in the oven at 250 degrees Fahrenheit for about 10 to 15 minutes, watching the whole time, and take them out. Melted wax burns skin. Leave them until they're cold. Does the new crayon still draw?
 
 ## Connect to life
 

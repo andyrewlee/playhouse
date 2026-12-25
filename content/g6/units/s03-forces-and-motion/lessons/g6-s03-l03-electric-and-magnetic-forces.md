@@ -23,7 +23,7 @@ About 12 minutes.
 - A bar magnet or a strong fridge magnet (too big to swallow), and a small compass. If you have no compass, stroke a sewing needle 30 times in one direction with the magnet and float it on a slice of cork in a bowl of water.
 - A long iron nail or bolt, about 2 meters of thin insulated copper wire with the last 2 centimeters of plastic stripped off each end (an adult's job), and one new 1.5 volt D or AA battery.
 - Tape, about 30 small steel paper clips, a balloon or a plastic comb, and paper.
-- **Safety:** use one small battery only, and never anything plugged into the wall. Connect it for no more than 10 seconds at a time, because the wire and the battery get warm. Keep magnets away from phones and from small children.
+- **Safety:** use one small battery only, and never anything plugged into the wall. Connect it for no more than 10 seconds at a time, because the wire and the battery get warm. Keep magnets away from phones and from small children, and balloons away from children under 8, who can choke on them.
 
 ## Questions to ask
 

@@ -28,7 +28,7 @@ Some things were alive and aren't now, such as a wooden spoon, a dried leaf or a
 10 minutes.
 
 - A wind-up toy, a toy car or anything that moves by itself, and a living plant.
-- About 10 dried beans from a bag, such as pinto or lima beans, and about 5 pebbles of about the same size. Raw dried beans aren't for eating.
+- About 10 dried beans from a bag, such as pinto or lima beans, and about 5 pebbles of about the same size. Raw dried beans aren't for eating: they can make people sick, and small ones are a choking danger. Wash hands after touching them wet.
 - Two clear plastic bags that zip shut, two paper towels, and tape.
 - A pencil and a small paper, for marking the days.
 - A place to walk for five minutes, inside or out.
@@ -73,7 +73,7 @@ Some things were alive and aren't now, such as a wooden spoon, a dried leaf or a
 
 **Say:** "Same water, same towel, same spot. What's the only thing that's different?"
 
-**Your child:** Wants something to happen now. "Living things take their time. What do you think we'll see tomorrow?" Roots usually show in 3 to 7 days. If the towels dry out, add a spoonful of water to both. If the beans turn slimy or grow fuzz, they were too wet: throw that bag away, and start again with new beans and a towel that is only damp. No roots after 7 days? The beans may be old. Try another bag from the store.
+**Your child:** Wants something to happen now. "Living things take their time. What do you think we'll see tomorrow?" Roots usually show in 3 to 7 days. If the towels dry out, add a spoonful of water to both. If the beans turn slimy or grow fuzz, they were too wet: zip the bag shut, throw it away yourself, and start again with new beans and a towel that is only damp. No roots after 7 days? The beans may be old. Try another bag from the store.
 
 ### Step 5. Record: Day 0 (2 min)
 

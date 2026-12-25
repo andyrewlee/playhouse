@@ -25,7 +25,7 @@ About 5 minutes, on a day that should be sunny.
 - A flashlight and a cup, for a cloudy spell.
 - Paper and a pencil.
 - Plan three visits: about two hours after sunrise, around 1 o'clock, and late afternoon. If your child's shadow is longer than the driveway, trace the shadow of a bottle on a chalk cross instead, all three times.
-- **Safety:** never look at the sun, not even for a moment or with sunglasses. The shadow tells you all you need. Use shade and sunscreen.
+- **Safety:** never look at the sun, not even for a moment or with sunglasses. The shadow tells you all you need. Put on sunscreen (SPF 15 or higher) 15 minutes before you go out, wear a hat, and wait in the shade between visits.
 
 ## Questions to ask
 
@@ -189,6 +189,7 @@ The sun's path is behind lots of small choices: which side of the bus is hot, wh
 
 ## Sources
 
+- Sun Safety, American Academy of Pediatrics, https://www.healthychildren.org/English/safety-prevention/at-play/pages/Sun-Safety.aspx
 - Sunshine and Shadows, UCAR Center for Science Education, https://scied.ucar.edu/activity/sunshine-shadows
 - The Science of Sunlight and Shadows, Science Friday, https://www.sciencefriday.com/educational-resources/sunlight-and-shadows/
 - Sunflowers Move by the Clock, University of California, Davis, https://www.ucdavis.edu/news/sunflowers-move-clock
