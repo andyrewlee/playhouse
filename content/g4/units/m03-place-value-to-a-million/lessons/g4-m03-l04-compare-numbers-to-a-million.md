@@ -12,7 +12,7 @@ Comparing is how we use big numbers in real life: which car costs less, which ci
 
 About 10 minutes, once.
 
-- Have the place-value chart and two sets of digit cards, so you can build two numbers one above the other.
+- Have the place-value chart and two sets of digit cards, so you can build two numbers one above the other. For Steps 2 and 3, sketch the six columns on scrap paper and write the digits in, because two sets of cards don't have enough 9s.
 - Write >, = and < on three index cards.
 - Write four "town signs" on index cards: Pine Hollow 152,000; Red Mill 98,765; Lake Bend 512,000; Stony Ford 125,000.
 - Have a highlighter, paper and a pencil.
@@ -37,7 +37,7 @@ About 10 minutes, once.
 
 ### Step 2. Stack: one number over the other (7 min)
 
-**Do:** Build 89,999 on the chart and 98,000 right under it, both lined up on the right. Your child slides a finger from the left, one place at a time, and highlights the first pair of digits that differ. Then do 352,140 and 352,410.
+**Do:** Write 89,999 in the sketched columns and 98,000 right under it, both lined up on the right. Your child slides a finger from the left, one place at a time, and highlights the first pair of digits that differ. Then do 352,140 and 352,410.
 
 **Say:** "Ten thousands: 8 and 9. Different already! Which is worth more, 8 ten thousands or 9 ten thousands? Do the 9s after it matter now?"
 
@@ -47,7 +47,7 @@ About 10 minutes, once.
 
 ### Step 3. Count: when one number is longer (5 min)
 
-**Do:** Write 105,000 and 99,999. Your child builds both on the chart, lined up on the right.
+**Do:** Say "one hundred five thousand" and "ninety-nine thousand, nine hundred ninety-nine". Your child writes both in the sketched columns, lined up on the right.
 
 **Say:** "How many digits does each one have? Does 99,999 have any hundred thousands? So can it win?"
 

@@ -65,7 +65,7 @@ About 10 minutes, once.
 
 ### Step 5. Roll over: one more than 999,999 (5 min)
 
-**Do:** Build 999,999 on the chart. Your child adds 1 to the ones and trades every 10 for 1 in the next place, one place at a time. Add a seventh column on the left labeled Millions.
+**Do:** On scrap paper, sketch the six columns again with a seventh on the left labeled Millions, and write a 9 in each of the six places. (The cards don't have enough 9s.) Your child adds 1 to the ones and trades every 10 for 1 in the next place, one place at a time, crossing out each 9 as it changes.
 
 **Say:** "Add one. The ones fill up, so trade. Now the tens are full. Keep going. Where does it stop?"
 

@@ -71,7 +71,7 @@ About 5 minutes.
 
 **Say:** "The check works. So is Rafael right? Look at the remainder and the divisor."
 
-**Your child:** Often "Yes, it checks!" Put 9 pieces of pasta beside 6 bowls: "Can every bowl get one more?" They'll see it: "9 is more than 6. It's 14 R3. 6 × 14 = 84, plus 3 is 87."
+**Your child:** Often "Yes, it checks!" Draw 6 circles for bowls and put 9 pieces of pasta beside them: "Can every bowl get one more?" They'll see it: "9 is more than 6. It's 14 R3. 6 × 14 = 84, plus 3 is 87."
 
 **Say:** "So a full check has two parts. What are they?"
 

@@ -64,7 +64,7 @@ About 20 minutes, once.
 
 ### Step 5. Regroup: 12 hundreds become a number (6 min)
 
-**Do:** Put 12 hundreds disks on the table. Your child trades 10 of them for a thousands disk and writes the number. Then "34 thousands and 6 hundreds" and "25 tens".
+**Do:** Put 12 hundreds disks on the table. Your child trades 10 of them for a thousands disk and writes the number. Then ask for "34 thousands and 6 hundreds" and "25 tens" on paper, without disks.
 
 **Say:** "How many hundreds make a thousand? So what number is 12 hundreds? Where does the whole 34 go?"
 

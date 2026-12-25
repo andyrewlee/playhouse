@@ -13,7 +13,7 @@ This is what division really is: sharing a number fairly, one place at a time. T
 About 5 minutes.
 
 - Count out place-value disks: about 40 each of 1 and 10, and 10 of 100. Put the spare disks in a bowl: that's the bank.
-- Line up 4 cups or small plates.
+- Get 6 cups or small plates. Day 1 uses 4 at most.
 - Write these on a sheet of paper, spaced out: 72 ÷ 3, 456 ÷ 3, 312 ÷ 4, 525 ÷ 5.
 - For the games: a die, about 150 craft sticks or straws, rubber bands, and 3 small bowls.
 
@@ -104,7 +104,7 @@ In the app game, the disks on screen share the same way. Keep the real disks out
 
 ## If your child is ready for more
 
-- Try a share with two trades and a 0 in the answer: 618 ÷ 3 = 206. "Why is there a 0 in the middle?"
+- Try a share with a 0 in the middle of the answer: 618 ÷ 3 = 206. "Why is there a 0 in the middle?"
 - Share with no disks at all, writing only what happens at each place.
 - "Find a three-digit number that shares into 7 cups with no trades at all." (777 and 707 work: every place shares evenly.)
 

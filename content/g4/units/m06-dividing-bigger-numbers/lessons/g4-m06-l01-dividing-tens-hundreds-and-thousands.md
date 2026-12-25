@@ -143,7 +143,7 @@ Write the shortcut on a card: "Step 1: cover all the zeros at the end of the div
 
 **You need:** the problem cards, paper for keeping score
 
-Two players. Shuffle the problem cards face down. On your turn, flip two cards. Keep one and give the other to the other player. Both of you solve your card out loud with its unit ("24 hundreds ÷ 6 is 4 hundreds, 400"), and the other player checks it by multiplying. A right answer earns that many dollars on your score sheet; a wrong one earns nothing. Take turns flipping. The first player to $2,000 wins. The choice is the fun part: to keep the bigger quotient, you have to know which card pays more before you solve it. "Would you keep 640 ÷ 8 or 4,000 ÷ 8? How do you know without finishing?"
+Two players. Shuffle the problem cards face down. On your turn, flip two cards. Keep one and give the other to the other player. Both of you solve your card out loud with its unit ("24 hundreds ÷ 6 is 4 hundreds, 400"), and the other player checks it by multiplying. A right answer earns that many dollars on your score sheet; a wrong one earns nothing. Take turns flipping. The first player to $2,000 wins, or whoever has more when the cards run out. The choice is the fun part: to keep the bigger quotient, you have to know which card pays more before you solve it. "Would you keep 640 ÷ 8 or 4,000 ÷ 8? How do you know without finishing?"
 
 ### Fact Family Ladder (5 min)
 

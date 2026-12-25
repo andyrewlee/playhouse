@@ -21,7 +21,7 @@ About 15 minutes, once.
 
 - **Warm-up:** "I'll swap you my dollar bill for your 10 dimes. Is that fair? What about my ten-dollar bill for 10 one-dollar bills?"
 - **Ask, don't tell:** "You traded 10 hundreds for 1 thousand. What do you think 10 thousands trade for? What will happen after that?" "The 7 in 70 and the 7 in 700 look the same. Are they worth the same? How many times as much?" "Why does 600 × 10 make every digit move left?"
-- **If your child is stuck:** Go back to the disks. "Make 300 with hundreds disks. Now make 10 piles of 300. How many hundreds disks is that? Trade 10 of them for a thousand. How many thousands?"
+- **If your child is stuck:** Go back to the disks. "Here is one hundreds disk. Ten of them trade for what?" (1 thousand.) "Now put out 3 hundreds disks. If ten of each one trades for a thousand, how many thousands is 300 × 10?"
 - **When they get it right:** "How do you know it's ten times and not one more? Show me with the disks." Then try a new place: "A ruler has 10 millimeters in a centimeter. Is that the same pattern?"
 - **Come back to it:** In two days, ask "In 88,000, how many times as much is the first 8 worth as the second?" Next week, while paying: "How many ten-dollar bills make a hundred dollars?"
 
@@ -97,7 +97,7 @@ The app game asks the same questions as the slide and the trade. If your child h
 ## If your child needs more support
 
 - Stay with ones, tens, hundreds and thousands for a few days, using dimes, dollar bills and ten-dollar bills alongside the disks.
-- Build every × 10 problem as 10 piles of disks, then trade. Slide digit cards only after that makes sense.
+- Start every × 10 problem with one disk: "Ten 100s trade for 1 thousand, so ten 600s trade for 6 thousands." Slide digit cards only after that makes sense.
 - Keep the ×10 ladder chart in sight and have your child trace the arrow with a finger before answering.
 
 ## If your child is ready for more
@@ -140,7 +140,7 @@ A lock with one dial of digits 0 to 9 has 10 codes. A two-digit lock goes from 0
 
 ### Bank of Ten (10 min)
 
-**You need:** ones, tens and hundreds disks, two dice
+**You need:** ones, tens and hundreds disks (about 20 each of the ones and tens if two of you play, so cut a few more), two dice
 
 The goal is exactly 500. On your turn, roll both dice. Take one die's number in tens disks and the other die's number in ones disks, and you choose which die is which (a 5 and a 2 can be 5 tens and 2 ones, or 2 tens and 5 ones). You may also use only one die, or pass. The moment you have 10 of any disk, you must trade them for one of the next disk and say it aloud: "Ten tens make a hundred." You can never go past 500. The first player to have exactly 5 hundreds disks and nothing else wins. Near the end, the choice of which die goes where decides the game.
 

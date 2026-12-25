@@ -42,7 +42,7 @@ About 5 minutes.
 
 **Say:** "The first pile gives each cup how much? The second pile? So what's in each cup altogether?"
 
-**Your child:** "20 from the first pile, 6 from the second. 26." Then they try 100 + 56: 100 gives 16 each with 4 left over, and 56 gives 9 each with 2 left over. Often they say "25!" Ask "What about the 6 leftovers? Can every cup get one more?" (Yes, so 26.)
+**Your child:** "20 from the first pile, 6 from the second. 26." Then they try 100 + 56: 100 gives 16 each with 4 left over, and 56 gives 9 each with 2 left over. Often they say "25!" Ask "What about the 6 leftovers? Can every cup get one more?" (Yes, so 26.) If the one disks run out, finish this split on paper.
 
 **Say:** "Both splits work. Which one was less messy? Why?"
 

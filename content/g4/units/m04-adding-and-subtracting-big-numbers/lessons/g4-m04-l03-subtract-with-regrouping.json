@@ -87,7 +87,7 @@
       {
         "type": "choose",
         "say": "In 7,253 - 4,678, which places need to regroup?",
-        "options": [{"text": "Only the ones"}, {"text": "The ones, tens and hundreds"}, {"text": "No places"}],
+        "options": [{"text": "Only the ones"}, {"text": "The ones, tens and hundreds"}, {"text": "Only the ones and tens"}],
         "answer": 1,
         "hints": [
           "Ones: 3 take away 8. Is the top digit big enough?",
@@ -136,7 +136,7 @@
       {
         "type": "choose",
         "say": "Ana subtracted 9,315 - 4,768 and got 5,453. What did Ana do?",
-        "options": [{"text": "Took the smaller digit from the bigger one in each place"}, {"text": "Added instead of subtracting"}, {"text": "Nothing, Ana is right"}],
+        "options": [{"text": "Took the smaller digit from the bigger one in each place"}, {"text": "Forgot to make the next digit 1 less after regrouping"}, {"text": "Nothing, Ana is right"}],
         "answer": 0,
         "hints": [
           "Look at the ones. The top digit is 5 and the bottom digit is 8. What did Ana write?",

@@ -11,7 +11,7 @@
   "sessions": 2,
   "materials": [
     "Paper place-value disks: about 40 each of 1 and 10, and 10 of 100",
-    "4 cups or small plates",
+    "6 cups or small plates",
     "A bowl for the bank",
     "A die",
     "About 150 craft sticks or straws",
@@ -106,7 +106,7 @@
       {
         "type": "choose",
         "say": "You share 456 into 3 groups. Each group gets 1 hundred, and 1 hundred is left. What do you do with it?",
-        "options": [{"text": "Throw it away"}, {"text": "Trade it for 10 tens"}, {"text": "Give it to one group"}],
+        "options": [{"text": "Stop and call it the remainder"}, {"text": "Trade it for 10 tens"}, {"text": "Give it to one group"}],
         "answer": 1,
         "hints": [
           "Would it be fair to give the extra hundred to one group?",
