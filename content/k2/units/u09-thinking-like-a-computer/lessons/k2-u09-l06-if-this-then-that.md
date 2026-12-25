@@ -64,7 +64,7 @@ Conditionals, "if this happens, then do that," are one of the basic ideas in the
 ## Questions to ask
 
 - **Warm-up:** Ask "If it rains, then what do we take?" Answers right away? Go straight to the clap and stomp game. Not sure? Act it out with the umbrella and a sprinkle of water from your fingers first.
-- **Ask, don't tell:** Ask "What will you do if I stomp?" and "How do you know the apple goes in the basket?" Then let Teddy whisper "If it's sunny, then wear mittens." "Is Teddy right?"
+- **Ask, don't tell:** Ask "What will you do if I stomp?" and "How do you know the apple goes in the basket?" Then let Teddy say "If it's sunny, then wear mittens." "Is Teddy right?"
 - **If your child is stuck:** "The if part is rain. What do we use in the rain?" Then "Is it the umbrella or the mitten?" Hand them the umbrella, then let them answer the next rule themselves.
 - **When they get it right:** Ask "Why is 'if it's a toy, then it goes in the box' a good rule for cleanup?" Then make one for their room: "If it's a block, then it goes in the bin."
 - **Come back to it:** In a day or two, say "If I say banana, then you hop!" on a walk, with no warm-up. Later in the week, ask them to tell you one if-then rule from your home.

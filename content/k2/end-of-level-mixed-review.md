@@ -5,7 +5,7 @@ This is the last look at Pre-K 4, and it comes with the readiness check in Unit 
 ## How to play it
 
 - **When:** the last two weeks of Pre-K 4, after the readiness check, in **three short sittings** of about 15 minutes on three different days. Sitting 1 is games 1 to 5 (books, letters and numbers), sitting 2 is games 6 to 10 (shapes, patterns and counting), sitting 3 is games 11 to 15 (finding out, telling and the robot).
-- **How:** play each game once, as part of normal play. Don't say it is a check, and don't practice the games the day before. Give each prompt once or twice, wait (count to 5 in your head), then help and end on a win.
+- **How:** play each game once, as part of normal play. Don't say it is a check, and don't practice the games the day before. Give each prompt once or twice, wait (count to 5 in your head), then help and end on a win. As in the readiness check, only the letters and their sounds have to be in English.
 - **Marks:** **Got it** (all parts on their own), **Almost** (all parts with a small hint, or one part on its own), **Not yet** (needs a lot of help). Write them in the record table at the end. Your child never sees it.
 - **Reading the results:** this review does not change the Kindergarten decision in the readiness check. A skill that is secure on its own but slips in a mixed game just needs a week or two of mixed play: put two skills side by side in one game, as these do. If one game is "not yet", play its next step for a week, then try it again on a new day.
 

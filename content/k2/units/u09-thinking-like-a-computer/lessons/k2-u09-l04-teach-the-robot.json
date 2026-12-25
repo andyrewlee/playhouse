@@ -110,7 +110,7 @@
       },
       {
         "type": "count",
-        "say": "Count the toys in the toy box. How many?",
+        "say": "Count the balls. How many?",
         "hints": ["Touch each ball once. What number did you stop on?"],
         "picture": "ball",
         "count": 4,

@@ -57,7 +57,7 @@ Hands-on games for Day 3 of each lesson, for the Unit 9 check and for any time. 
 **How to play:**
 1. Shuffle the numeral cards face down in a pile.
 2. On your turn, flip two cards and choose one. Pick a dance move and call the loop: "Spin, repeat 3 times!"
-3. Start the music. Everyone dances the loop together while the caller counts out loud, then the caller stops the music. If the dancers stopped on the right count, the caller keeps the card in the bowl.
+3. Start the music. Everyone dances the loop together while the caller counts out loud and on their fingers, then the caller stops the music. If the dancers stopped on the right count, the caller keeps the card in the bowl.
 4. Take turns calling. Sometimes, on your turn, dance the wrong number of times on purpose. **Say:** "Did I do the loop right? How many times did I repeat?" If they catch it, they take your card.
 5. Make two-step loops too: "Clap, stomp, repeat 2 times." Lay a tile for each step so the loop shows. When the pile is gone, the player with more cards picks the last song.
 **Make it easier:** Use only the cards 2 and 3.
@@ -86,7 +86,7 @@ Hands-on games for Day 3 of each lesson, for the Unit 9 check and for any time. 
 **Time:** 10 minutes
 **You need:** a rhyming picture book or nursery rhymes, a paper bag "computer" mask, picture-cards or rhyme-cards, counters
 **How to play:**
-1. Put on the computer mask. **Say:** "I'm a guessing computer. I guess the next word. Sometimes I'm wrong."
+1. Put on the computer mask, like a hat, so your child can see your mouth. **Say:** "I'm a guessing computer. I guess the next word. Sometimes I'm wrong."
 2. Start a rhyme and stop. Your child guesses first, then the computer guesses. Make some of your guesses silly ("Humpty Dumpty sat on a... cake").
 3. Check each guess in the book together. **Say:** "Who was right? How do we know?" A right guess earns a counter. Catching a wrong computer guess earns them a bonus counter.
 4. Swap: they wear the mask and you guess first. Count the counters after 6 rhymes, then say the rule out loud together: "Computers can be wrong, so we check with a grown-up."

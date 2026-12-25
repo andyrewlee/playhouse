@@ -112,7 +112,7 @@
       },
       {
         "type": "count",
-        "say": "Count the fruit in the basket. How many?",
+        "say": "Count the pears. How many?",
         "hints": ["Touch each one once. Which number did you say last?"],
         "picture": "pear",
         "count": 3,

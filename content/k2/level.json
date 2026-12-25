@@ -60,7 +60,7 @@
     {
       "id": "k2-exit-07",
       "prompt": "Put out pictures of a cat, a log, a bee, a pan and a king, or just say the words. Say: 'Cat. Tell me a word that rhymes with cat. Silly words count!' Then ask the same for log, bee, pan and king.",
-      "lookFor": "Any rhyme counts, real or silly: cat, hat (or zat); log, dog; bee, tree; pan, fan; king, ring. Got it: a rhyme for at least 4 of the 5 words with no example from you.",
+      "lookFor": "Any rhyme counts, real or silly, in any language: cat, hat (or zat); log, dog; bee, tree; pan, fan; king, ring. Got it: a rhyme for at least 4 of the 5 words with no example from you.",
       "ifNotYet": "Go back to Make a Rhyme (k2-u02-l01). If your child can't yet hear that moon and spoon rhyme but sock and fish don't, start with Rhyme Time (k2-u01-l01) and read a nursery rhyme every day.",
       "standards": ["RF.K.2.a"],
       "milestone": "makes a rhyme for a word"
@@ -68,7 +68,7 @@
     {
       "id": "k2-exit-08",
       "prompt": "Nothing to put out. Play one round first: 'I spy something that starts with /b/ ... ball!' Then say, one word at a time: 'What's the first sound in sun? In fish? In moon? In dog? In pig?'",
-      "lookFor": "Answers: sun sss, fish fff, moon mmm, dog /d/, pig /p/. Saying the letter name also shows they heard it. Got it: at least 4 of the 5 right.",
+      "lookFor": "Answers: sun sss, fish fff, moon mmm, dog /d/, pig /p/. Saying the letter name also shows they heard it. So does the right first sound of their own word for it in another language. Got it: at least 4 of the 5 right.",
       "ifNotYet": "Go back to First Sounds (k2-u03-l01), then play its Day 2 game every day for a week.",
       "standards": ["RF.K.2.d"],
       "milestone": "says the first sound of a spoken word"

@@ -19,11 +19,11 @@ Children now meet computers that talk, and the AI4K12 guidelines suggest that ev
 - **rhyme-cards**: star, boat (and some silly ones: cake, car, sock)
 - 2 scraps of paper with quick drawings of a sheep and a hill (there are no cards for these)
 - A paper bag to hold the picture cards
-- Optional: a box or a second paper bag as a "computer" mask for you
+- Optional: a box or a second paper bag as a "computer" mask for you, worn like a hat so your child can see your mouth
 
 ## Before you start (2 minutes)
 
-1. Pick 4 rhymes they know: "Twinkle, Twinkle," "Baa, Baa, Black Sheep," "Jack and Jill," "Row, Row, Row Your Boat."
+1. Pick 4 rhymes they know: "Twinkle, Twinkle," "Baa, Baa, Black Sheep," "Jack and Jill," "Row, Row, Row Your Boat." A song you sing at home in another language works just as well: draw its last word.
 2. Put the four right-ending cards (star, sheep, hill, boat) in the paper bag. Keep the silly cards (cake, car, sock) in your pocket.
 3. Practice a flat computer voice: "Beep. I guess the next word."
 
@@ -45,7 +45,7 @@ Children now meet computers that talk, and the AI4K12 guidelines suggest that ev
 
 ### We do: together (4 min)
 **Say:** "Guessing game. You guess, the computer guesses. Then we check."
-**Do:** Say "Baa, baa, black..." They find the sheep card. Then the computer guesses "ship." **Say:** "Ship and sheep sound almost the same. Is the computer right? How do we check?"
+**Do:** Say "Baa, baa, black..." They find the sheep card. Then the computer guesses "ship" and holds up the boat card. **Say:** "Ship and sheep sound almost the same. Is the computer right? How do we check?"
 **Listen for:** "It's sheep! Look in the book" or "Ask you."
 **Do:** Open the rhyme book to the page and check together. **Say:** "When a computer tells you something, we check with a grown-up, because computers can be wrong."
 
@@ -98,6 +98,7 @@ Children now meet computers that talk, and the AI4K12 guidelines suggest that ev
 | Says the computer "knows" or "wants" things | Talking things seem alive | "It's a machine that guesses words. It doesn't think or feel like you." |
 | Agrees with the computer's silly guess | Trusts a computer voice | Open the book together every time: "Let's check. Was it right?" |
 | Takes any rhyme as right ("little car") | Knows rhymes but not the exact line | Praise the rhyme, then check: "Car rhymes. Is it the word in the song?" |
+| Says "ship" is right for "sheep" | The two words sound the same to many children, above all if they are new to English | Show the two pictures. Then try a guess that sounds quite different: "Baa, baa, black... cow!" |
 | Doesn't know the rhyme | Hasn't heard it enough | Sing it at bath time and in the car this week, then play again. |
 
 ## Check for understanding

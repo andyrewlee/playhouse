@@ -53,8 +53,8 @@ This is not a test. It is six short games, played at the end of the unit or a fe
 **Lessons:** k2-u09-l05 · **CCSS:** PK.CS, RF.K.2a
 **Play:** Guess and Check. You wear the computer mask.
 **You need:** a rhyme book, a paper bag mask (optional)
-**Say:** "Finish it: Twinkle, twinkle, little... Row, row, row your... Baa, baa, black... Now the computer guesses 'ship.' Is it right? If a computer tells you something, what do we do?"
-- **Got it:** finishes 3 familiar rhymes, says the silly guess is wrong with a reason, and says "check with a grown-up." **Next:** everyday sentences where more than one word fits.
+**Say:** "Finish it: Twinkle, twinkle, little... Row, row, row your... Baa, baa, black... Now the computer guesses 'ship.' Is it right? If a computer tells you something, what do we do?" (If sheep and ship sound the same to your child, guess "cow" instead.)
+- **Got it:** finishes 3 familiar rhymes or songs, in any language, says the silly guess is wrong with a reason, and says "check with a grown-up." **Next:** everyday sentences where more than one word fits.
 - **Almost:** finishes the rhymes but agrees with a silly guess until asked "Are you sure?", or doesn't name checking. **Next:** play the silly computer every day for a week; end each round with "Let's check."
 - **Not yet:** can't finish familiar rhymes. **Next:** sing nursery rhymes daily and go back to Rhyme Time (k2-u01-l01).
 
