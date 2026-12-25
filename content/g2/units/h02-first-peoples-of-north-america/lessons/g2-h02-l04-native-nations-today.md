@@ -6,9 +6,9 @@ Your child will learn that Native nations are here now, with their own governmen
 
 ## Understand it first
 
-It's easy to finish a unit like this one with the idea that Native life ended somewhere in the 1800s. It didn't. The United States recognizes 575 nations, each with its own government. Many run schools, clinics, police and parks. Native people are pilots, nurses, farmers, coders and members of Congress, and they live in every state.
+It's easy to finish this unit thinking that Native life ended somewhere in the 1800s. It didn't. The United States recognizes 575 nations, each with its own government. Many run schools, clinics, police and parks. Native people are pilots, nurses, farmers, coders and members of Congress, and they live in every state.
 
-They are here in spite of a great deal. The United States took land by war and by treaties it often broke. It forced whole nations to move. For years it took children from their families and put them in boarding schools that punished them for speaking their own languages. Tell your child this plainly. Then tell them what came next: people are bringing languages, land and foods back.
+They are here in spite of a great deal. The United States took land by war and by treaties it often broke. It forced whole nations to move. For years it took children from their families and put them in boarding schools that punished them for speaking their own languages. Tell your child this plainly. Then tell them that people are bringing languages, land and foods back.
 
 The **Lower Elwha Klallam Tribe** lives where the Elwha River meets the sea in Washington State. For thousands of years, salmon came up that river in huge numbers. In 1913 a dam was finished. It made electricity for the town of Port Angeles and its mills, and it had no way through for fish. Many newcomers saw progress. The Klallam saw their salmon vanish and important places go under water.
 
@@ -60,7 +60,7 @@ About 10 minutes.
 
 **Say:** "What might someone in the town have said about the dam in 1913? What did it mean for the Klallam?"
 
-**Your child:** May want to choose a side straight away. "First tell me the best reason each had. Then tell me what you think was fair." If they ask why nobody made a way around for the fish: the builders were supposed to, and they left it out.
+**Your child:** May choose a side straight away. "First tell me the best reason each had. Then tell me what you think was fair." If they ask why the fish got no way around: the builders left it out.
 
 Talk about the people. Nobody needs to act them out.
 
@@ -165,7 +165,7 @@ Clear off the tray, the cards and the passage. Then begin with a minute of quiet
 
 - **"There aren't any Native Americans anymore."** Children meet them only in stories of long ago. Look up a recent photo, a news story or a sports team from a nation you've studied, and say the year out loud.
 - **"Everyone back then agreed with the dam."** The loudest voices are the easiest to find. Ask, "Whose voice might be missing from the town's newspaper? How did Klallam grandchildren know what their grandparents thought?"
-- **"They got the river back, so now it's fixed."** Good endings are tempting. The salmon are still far fewer than they once were. Ask, "What would still need time?"
+- **"They got the river back, so now it's fixed."** The salmon are still far fewer than they once were. Ask, "What would still need time?"
 
 ## Quick check
 

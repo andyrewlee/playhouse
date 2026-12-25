@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-- Do the check after the last lesson, on a day when your child is rested. It takes about 15 minutes, one-on-one.
+- Do the check after the last lesson, on a day when your child is rested. It takes about 15 minutes, one-on-one. A child who still sounds out each word may need 25: stop after item 5 and do the rest the next day.
 - Call it a game, not a test: "Let's read all the kinds of long words and tricky words we learned." Sit side by side.
 - You need: paper and a pencil. Write each item's words before you start, in big, clear print, one item per line or card.
 - Show the written words and read the instructions in your normal voice. You can repeat an instruction once. Don't read the test words aloud: the point is for your child to read them.

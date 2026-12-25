@@ -129,7 +129,7 @@ Your child writes the robot's rule: "If c or g comes before e, i or y, say the s
 2. "Read this word: giant." **Answer:** giant, with /j/
 3. Write: "We need bread for the picnic." "Read this sentence." **Answer:** read correctly, with short e in bread
 4. "Read these two words: fly, funny." **Answer:** fly (long i), funny (long e)
-5. "Read this word: girl. Why doesn't the g say /j/?" **Answer:** girl; your child tried /j/, it wasn't a word, so g says /g/.
+5. "Read this word: girl. Why doesn't the g say /j/?" **Answer:** girl; your child tried /j/, it wasn't a word, so g says /g/. "I just know girl" is fine too: then ask what they'd do with a word they don't know.
 
 **Mastery:** 4 of 5 correct, including item 5. If not yet, play Soft or hard a few times with only c, then add g, and check again in a few days.
 

@@ -79,7 +79,7 @@ Once the rain stopped, the sun came out. The friends did not mind that they were
 
 **Say:** "The start and the end follow the rules. The heart part, o-u-l, says the sound in book, and the l is silent. If this is could, what's this one?" (Point to should.)
 
-**Your child:** "Should. They all end the same." Some say "cold" or "clued". Cover the o-u-l with your thumb: "C, then this heart part, then d. Could."
+**Your child:** "Should. They all end the same." Some say "cold" or "clued". Cover the o-u-l with your thumb: "C, then this heart part, then d. Could." If they ask why there's an l: long ago people said the l in would and should, and somebody gave could one to match.
 
 ### Step 3. Heart: find the tricky part (5 min)
 
@@ -127,6 +127,7 @@ The app game says these words and asks your child to pick the right one. Ask the
 ## If your child needs more support
 
 - Learn four words on day 1 (could, would, should, friend) and the rest over the next few days, a few at a time.
+- Read the story in turns, a sentence each, and stop halfway if they're tired. Read the rest on day 2.
 - Make heart cards: the word in pencil and the heart part in red. Your child traces the red part while saying the word.
 
 ## If your child is ready for more

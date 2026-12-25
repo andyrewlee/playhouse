@@ -22,7 +22,7 @@ About 5 minutes.
 ## Questions to ask
 
 - **Warm-up:** Show the square of four words: "Which one doesn't belong? Tell me why." Every reason counts.
-- **Ask, don't tell:** "Disagree and unhappy both mean not. What if we swapped them, unagree and dishappy? Why do you think we don't say that?" "Misspell has two s letters. Show me which s belongs to the prefix." "How do you know dish has no prefix?"
+- **Ask, don't tell:** "Disagree and unhappy both mean not. What if we swapped them, unagree and dishappy? Why do you think we don't say that?" (No rule decides it. People got used to one and kept it, so your child learns which by reading.) "Misspell has two s letters. Show me which s belongs to the prefix." "How do you know dish has no prefix?"
 - **If your child is stuck:** Cover the prefix with the sticky note. "Read the base word." Then uncover it and ask just one thing: "Which prefix is in front? Add it."
 - **When they get it right:** "What does the prefix tell you about this word before you even finish reading it?" Then try it somewhere new: "What would you call a quiz you take before the real test?"
 - **Come back to it:** In two days, while folding laundry, hand your child two odd socks: "What kind of pair is this?" Next week, read the word preheat on the oven or a box of muffin mix together.

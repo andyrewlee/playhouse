@@ -55,7 +55,7 @@ About 10 minutes.
 
 **Say:** "Minty was made to leave her mother and work when she was about six. Her sisters were sold, and she never saw them again. It was wrong, and people knew that it was wrong. What are you thinking?"
 
-**Your child:** May ask, "Why did people do that?" A true answer is, "They got rich from other people's work, and they made laws to protect themselves." May also say nothing. That's fine too. Some children make a joke when a thing is too big. Keep your voice even, don't scold, and say the true sentence again.
+**Your child:** May ask, "Why did people do that?" A true answer is, "They got rich from other people's work, and they made laws to protect themselves." Saying nothing is fine too. Some children make a joke when a thing is too big. Keep your voice even, don't scold, and say the true sentence again.
 
 ### Step 3. Look: how far? (4 min)
 

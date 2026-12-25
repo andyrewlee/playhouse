@@ -61,7 +61,7 @@ About 10 minutes.
 
 **Say:** "Y changes to i before -ed and -es. Now look at crying. What happened to the y here?"
 
-**Your child:** "It stayed." Write baby and babies on paper, and happy and happily. "If you see an i right before the ending, try putting a y back."
+**Your child:** "It stayed." If they ask why, write criing: "Two i's in a row look odd, so the y stays." Write baby and babies on paper, and happy and happily. "If you see an i right before the ending, try putting a y back."
 
 ### Step 5. Undo: find the base word (4 min)
 
