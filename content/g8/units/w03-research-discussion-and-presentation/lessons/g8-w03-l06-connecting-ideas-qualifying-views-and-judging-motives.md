@@ -12,7 +12,7 @@ In grade 7 your child found main ideas in words, numbers and pictures. Grade 8 a
 
 About 12 minutes.
 
-- Print the four media pieces and the family discussion below in large type.
+- Print the four media pieces and the family discussion below in large type. They're on the practice page, paragraphs numbered.
 - Pull one piece of junk mail or a store flyer out of the recycling.
 - On an index card, write this new information card and keep it hidden: "New information: Northgate Cloud announced today that it will use a closed-loop cooling system, which recycles the same water over and over. The company says this will cut its average water use to about 50,000 gallons a day. The system uses more electricity, and the company has not said how loud it will be."
 - Set out a large bowl, a 1-cup measure, a tablespoon, a pitcher of water, sticky notes, a pencil and a calculator.

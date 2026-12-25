@@ -13,7 +13,7 @@ In grade 6 your child traced a plot episode by episode and watched a character c
 About 15 minutes.
 
 - Read Low Tide at Crane Point once.
-- Print the story in large type and number the paragraphs 1 to 20.
+- Print the story from the practice page. Its paragraphs are numbered 1 to 20.
 - For the tabletop mudflats: a baking sheet or a gray towel, a strip of blue paper or a ribbon for the channel, a handful of dried black beans or dark pebbles for the mussel ridge, two salt and pepper shakers for Eli and Junie, a mug for the island, a cup for the bell buoy with a spoon to tap it, and a tissue for the fog.
 - A large sheet of paper and a marker for the story web.
 - Index cards and a pencil.

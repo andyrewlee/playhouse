@@ -12,7 +12,7 @@ The first three lessons gave your child three ways to make a strong guess. A str
 
 About 12 minutes, plus a few minutes outside for dirt.
 
-- Print or copy the reading passage below, and set out two highlighters.
+- Print or copy the reading passage below, and set out two highlighters. It's on the practice page, paragraphs numbered.
 - Two plates with a thin layer of dry dirt from outside (or flour) on each. On the second plate, cover the dirt with a layer of grass clippings or torn lettuce leaves. A drinking straw for each of you.
 - Ten pennies, dried beans or buttons for betting.
 - Draw a guess-and-test chart with six columns: Word, My first guess, How sure (1 to 5), Clues I used, Test in the text, Final meaning. Leave room for six rows.

@@ -13,7 +13,7 @@ In grade 6 your child learned to make a claim and prove it. Grade 7 adds the gro
 About 12 minutes.
 
 - An empty basket or bowl on the kitchen counter.
-- Two copies of Phones Belong in Lockers During the School Day (below) in large type: one to mark up, one to cut into its six paragraphs.
+- Two copies of Phones Belong in Lockers During the School Day (below) in large type: one to mark up, one to cut into its six paragraphs. It's on the practice page, paragraphs numbered.
 - Four claim cards on index cards: "Our town should build a skate park behind the library." "Students should be allowed to wear hats in school." "Our family should get a dog." "Our town should ban leaf blowers on Sunday mornings."
 - Sticky notes in two colors, highlighters in four colors, scissors, lined paper, a pencil and a writing folder.
 - Jot down two or three real disagreements your child cares about (a family rule, a school policy, a town decision) for Step 6.

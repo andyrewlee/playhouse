@@ -13,7 +13,7 @@ History writers don't just list facts; they arrange them to answer a question. A
 About 10 minutes.
 
 - Read the article yourself once. (4 min)
-- Copy or print it in large type. (2 min)
+- Copy or print it in large type. It's on the practice page, paragraphs numbered. (2 min)
 - Highlighters or colored pencils in three colors (yellow, blue and pink are ideal), a timer, a pad of sticky notes and a large sheet of paper. (2 min)
 - Copy the four starter cards for the game Shape Shout (see Hands-on activities) and set out eight blank ones. You and your child write the rest when you play. (2 min)
 

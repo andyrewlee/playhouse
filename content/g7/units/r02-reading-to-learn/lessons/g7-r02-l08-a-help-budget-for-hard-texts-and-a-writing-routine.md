@@ -12,7 +12,7 @@ The grade 7 reading standards end the year with a goal: read stories, plays, poe
 
 About 12 minutes.
 
-- Read the poem and the biography ahead of time and print them in large type, the poem on its own page. (6 min)
+- Read the poem and the biography ahead of time and print them in large type, the poem on its own page. They're on the practice page. (6 min)
 - Copy the help menu (it is in Step 2) onto an index card, and set out five coins for each reader. (2 min)
 - Make a reading log with columns for Date, Title, Kind, Minutes, Coins and what they bought, and A claim with a quote. (2 min)
 - A three-week calendar page, a notebook for quick writes, a timer and a pencil. (2 min)

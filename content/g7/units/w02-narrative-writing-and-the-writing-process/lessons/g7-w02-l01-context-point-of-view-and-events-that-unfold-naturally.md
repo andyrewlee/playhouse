@@ -12,7 +12,7 @@ Grade 6 asked who tells the story. Grade 7 asks what that choice lets the reader
 
 About 10 minutes.
 
-- Print Low Tide (below) in large type.
+- Print Low Tide (below) in large type. It's on the practice page, paragraphs numbered.
 - Put 8 slips of paper marked $10 in an envelope labeled "Bake sale: $100". It is $20 short on purpose.
 - Draw a story arc on a sheet: a line that climbs, peaks and comes down, labeled Context, Problem, Events, Turning point and Ending. Add Window and why, Wants, Fears, Planted detail and One fact to check around it.
 - Sticky notes, a handful of paper clips, 3 colored pencils, lined paper, a pencil and a folder labeled Writing.

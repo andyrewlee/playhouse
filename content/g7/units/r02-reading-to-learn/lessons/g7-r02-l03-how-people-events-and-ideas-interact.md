@@ -12,7 +12,7 @@ Grade 6 followed one person through a text. Grade 7 widens the lens to the whole
 
 About 10 minutes.
 
-- Read From Milkmaids to a World Without Smallpox once yourself and print it in large type.
+- Read From Milkmaids to a World Without Smallpox once yourself and print it in large type. It's on the practice page, paragraphs numbered.
 - Index cards in three colors (or white cards and three markers), a pencil and a sheet of paper.
 - Write four hook cards: "Edward Jenner," "Lady Mary Wortley Montagu," "the milkmaid saying" and "a smallpox epidemic in Boston, 1721."
 - Clear a long stretch of table or floor for a line of standing cards.

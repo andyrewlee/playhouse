@@ -12,7 +12,7 @@ Science and technical texts speak a second language made of symbols, abbreviatio
 
 About 10 minutes.
 
-- Read What the Numbers on a Battery Mean yourself. (5 min)
+- Read What the Numbers on a Battery Mean yourself. It's on the practice page, paragraphs numbered. (5 min)
 - Gather three or four labeled objects: an AA or AAA battery, a phone charger or wall plug, a power bank if you have one, and a light bulb box. Never use button batteries: they are dangerous if swallowed. (3 min)
 - Draw a decoder chart on paper with four columns: Symbol or term, What it stands for, What it means here, My clue. (2 min)
 

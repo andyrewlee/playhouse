@@ -12,7 +12,7 @@ In grade 7 your child checked sources against each other and cited in MLA format
 
 About 12 minutes.
 
-- Print or copy the four sources below, each on its own page if you can.
+- Print or copy the four sources below, each on its own page if you can. They're on the practice page, paragraphs numbered.
 - Set out a handful of coins (pennies or buttons work), four sticky notes, two highlighters, index cards, lined paper and a pencil.
 - On an index card, write the MLA pattern: Last name, First name. "Title of Page or Article." Website or Publication, Date. Under it: in the text, put the author's last name in parentheses after the borrowed fact or idea, like (Singh).
 - Have a phone, tablet or computer you can search on together, and your child's source chart and door tree from lesson 1.

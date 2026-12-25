@@ -12,7 +12,7 @@ In high school history and science, almost every piece of writing starts from a 
 
 About 12 minutes.
 
-- Copy or print the reading passage.
+- Copy or print the reading passage. It's on the practice page, paragraphs numbered.
 - Draw a simple map for the hook on a sheet of paper (this is a map drawn for this lesson, not Snow's real map): a grid of six streets, a small X labeled Pump A near the middle, a second X labeled Pump B near one corner, and a square labeled Brewery one block from Pump A. Draw about 30 dots (one dot for each death) bunched around Pump A, two dots near Pump B and none inside the brewery square.
 - Highlighters in two colors, lined paper, a pencil, a timer.
 - A wall calendar or a sheet of paper ruled into a two-week calendar.

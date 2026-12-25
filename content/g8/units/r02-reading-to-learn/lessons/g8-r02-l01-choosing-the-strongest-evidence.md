@@ -11,7 +11,7 @@ In Grade 7 your child backed a point with several pieces of evidence. Grade 8 as
 
 About 10 minutes.
 
-- Read The Blast in the Forest yourself and print a copy your child can mark up. (5 min)
+- Read The Blast in the Forest yourself and print a copy your child can mark up. It's on the practice page, paragraphs numbered. (5 min)
 - Just before the lesson, eat a cookie or cracker in the kitchen and leave three true clues behind: crumbs on your own sleeve, the open package on the counter, and your mug beside it. (2 min)
 - Write these four quotes on index cards, one per card: "a ball of fire streak across the sky"; "There was no crater"; "at the very center, many trees were still standing. Their branches had been torn away"; "Kulik believed a giant iron meteorite had crashed there." (2 min)
 - Label the bottom four stairs with sticky notes, Weakest on the lowest and Strongest on the fourth, or draw four steps on paper. This is the evidence ladder. (1 min)

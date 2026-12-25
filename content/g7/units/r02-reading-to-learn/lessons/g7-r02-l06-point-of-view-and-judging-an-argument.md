@@ -12,7 +12,7 @@ Grade 7 asks about the quality of support: a fact can be true and still not prov
 
 About 10 minutes.
 
-- Read Let the Night Be Dark Again once yourself and print it in large type.
+- Read Let the Night Be Dark Again once yourself and print it in large type. It's on the practice page, paragraphs numbered.
 - A flashlight, a paper cup with its bottom cut out (or a cone of aluminum foil) to hood it, and a room you can darken.
 - A strip of masking tape about 2 meters long on the floor, or a piece of string; label one end "brightest lights" and the other "lights off."
 - Sticky notes, index cards, a red pencil and a pencil.

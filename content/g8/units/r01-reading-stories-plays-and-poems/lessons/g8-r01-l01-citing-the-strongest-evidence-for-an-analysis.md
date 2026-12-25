@@ -13,7 +13,7 @@ In grade 7 your child gathered several pieces of evidence. Grade 8 asks which pi
 About 15 minutes.
 
 - Read Sunday Crossword yourself and decide which single sentence best shows what is happening to Grandma Bea.
-- Print the story in large type and number the paragraphs 1 to 21 in the margin.
+- Print the story from the practice page. Its paragraphs are numbered 1 to 21.
 - Before your child comes in, set three clues to where you went this morning on the table: a damp umbrella, a grocery receipt showing the store and time, and shoes with dirt on them. Swap in what you have, but make one clue clearly the best.
 - Cut six index cards in half to make twelve evidence slips.
 - Lay a strip of masking tape about an arm's length long on the table. Write Weaker at the left end and Stronger at the right.

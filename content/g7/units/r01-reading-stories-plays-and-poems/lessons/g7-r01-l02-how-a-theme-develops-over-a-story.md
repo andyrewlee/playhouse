@@ -13,7 +13,7 @@ In grade 6 your child learned to state a theme and point to details that show it
 About 12 minutes.
 
 - Read The Starter once and say to yourself, in one sentence, what it says about life.
-- Print the story in large type and number the paragraphs 1 to 21. Every new line counts as one, even a single line of talk; the list on the recipe card is 14.
+- Print the story from the practice page. Its paragraphs are numbered 1 to 21. If you copy the story out instead, every new line counts as one, even a single line of talk; the list on the recipe card is 14.
 - Write four sentences on four index cards for the hook: "Grief." "Always share your things." "Lena keeps a jar on the refrigerator." "Something you love survives by being shared."
 - Make the tug line: stretch a piece of string or yarn about three feet long across the table. Tape a card at the left end that says GUARD IT and one at the right end that says SHARE IT. Put a coin in the middle.
 - A sheet of paper, a pencil and a drinking glass with a spoon (the opinion bell).

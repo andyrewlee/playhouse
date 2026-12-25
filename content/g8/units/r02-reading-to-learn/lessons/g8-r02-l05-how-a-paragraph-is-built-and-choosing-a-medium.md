@@ -12,7 +12,7 @@ In Grade 7 your child looked at how whole sections build a text. Grade 8 zooms i
 About 10 minutes.
 
 - Read both texts yourself, and practice the video script aloud once with its pauses. (5 min)
-- Print the article. Copy the paragraph What went wrong onto its own sheet, one sentence per line, numbered 1 to 6. (3 min)
+- Print the article. Copy the paragraph What went wrong onto its own sheet, one sentence per line, numbered 1 to 6. The practice page under Printables has the article and the video script, with the paragraphs numbered. (3 min)
 - Put a shiny metal soup spoon on the table for the hook. (1 min)
 - On a sheet of paper, draw a chart with three columns, Print article, Video and Digital page, and two rows, Advantages and Disadvantages. (1 min)
 - An index card to cover sentences, highlighters, a pencil, scissors and an envelope for the game.

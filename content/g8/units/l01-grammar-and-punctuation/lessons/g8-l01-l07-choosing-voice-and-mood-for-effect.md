@@ -13,7 +13,7 @@ Your child can now form the voices and moods and avoid careless shifts. This les
 About 10 minutes.
 
 - For Step 1: a paper strip about 1 inch by 18 inches, two equal stacks of books 15 inches apart, tape, and a hair dryer on cool or a fan.
-- Copy or print the article The Bridge That Danced in the Wind from the Reading passage section below.
+- Copy or print the article The Bridge That Danced in the Wind from the Reading passage section below. It's on the practice page, paragraphs numbered.
 - On paper, write two headlines for Step 3: "Engineers Chose Thin Design for Failed Bridge" and "Thin Design Was Chosen for Failed Bridge."
 - Highlighters in three colors: active verbs, passive verbs, and conditional or subjunctive verbs.
 - For Step 5, write "The ice cream melted because the freezer door was left open" on paper, and five purpose cards: "Name who did it." "Hide who did it." "Sound less sure." "Make it a firm rule." "Imagine it went differently."

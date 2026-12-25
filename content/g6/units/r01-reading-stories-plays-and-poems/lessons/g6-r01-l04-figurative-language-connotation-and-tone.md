@@ -13,7 +13,7 @@ In grade 5 your child explained similes and metaphors. Grade 6 asks why the auth
 About 12 minutes.
 
 - Read Twelve Floors Up yourself once. Circle three words you think were chosen with care. (5 min)
-- Print the story in large type. (2 min)
+- Print the story in large type. It's on the practice page, paragraphs numbered. (2 min)
 - Write two apartment ads on one index card each. Ad A: "Cozy studio with a charming city view. Lively neighborhood!" Ad B: "Cramped studio. Window faces a brick wall. Noisy street." (2 min)
 - Stick a strip of masking tape about six feet long on the floor. Put a card that says Negative at one end, Neutral in the middle and Positive at the other. Write these words on index cards, one per card: cramped, cozy, closet, wailed, snarled, drifted, hum, loud, alive, glittering. (3 min)
 

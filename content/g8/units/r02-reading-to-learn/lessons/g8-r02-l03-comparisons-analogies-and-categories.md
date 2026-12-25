@@ -12,7 +12,7 @@ In Grade 7 your child traced how people, events and ideas shape one another. Gra
 
 About 10 minutes.
 
-- Read Two Kinds of Current yourself and print a copy your child can mark up. (5 min)
+- Read Two Kinds of Current yourself and print a copy your child can mark up. It's on the practice page, paragraphs numbered. (5 min)
 - Set out four things from the junk drawer: a battery, a phone charger, a lamp (or its plug) and a flashlight. (1 min)
 - At the kitchen sink, put a mixing bowl half full of water next to the tap. Keep the lamp and the charger unplugged and away from the sink. (1 min)
 - On a sheet of paper, draw two columns, Direct current and Alternating current, with four rows: How it flows, Strength, Weakness, Used today for. Write Edison, Tesla and Westinghouse on three index cards. (3 min)

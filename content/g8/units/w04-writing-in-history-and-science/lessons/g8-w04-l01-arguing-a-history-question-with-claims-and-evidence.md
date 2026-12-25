@@ -12,7 +12,7 @@ Your child already writes arguments (unit W01). History asks for an argument bui
 
 About 12 minutes.
 
-- Copy or print the four sources below in large type.
+- Copy or print the four sources below in large type. They're on the practice page, paragraphs numbered.
 - Cut 10 index cards in half and copy one piece of evidence onto each half: $7 million; 363 miles; dug mostly by hand; freight from about $100 a ton to about $10 a ton; Rochester and Syracuse grew quickly; trade through New York City's port boomed; workers fell ill with fevers in marshy stretches; some other states' canals lost money; "connected New York City to the Mississippi"; "made everyone rich". Leave the rest blank.
 - On a sheet of paper, draw three columns: Worth it, Not worth it, Can't use.
 - Set out lined paper, a pencil and two highlighters.

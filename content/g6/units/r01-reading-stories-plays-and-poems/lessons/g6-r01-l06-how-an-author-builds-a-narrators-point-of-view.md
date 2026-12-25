@@ -13,7 +13,7 @@ In grade 5 your child described how a narrator's point of view shapes a story. G
 About 10 minutes.
 
 - Read Off the Lawn and The Window yourself once. Notice what you figure out before Owen does. (5 min)
-- Print both in large type. (2 min)
+- Print both in large type. They're on the practice page, paragraphs numbered. (2 min)
 - Fold a sheet of paper into three columns and label them What Owen says, What it shows about Owen, What the reader figures out. Find two colors of highlighter. (2 min)
 - Pick a window in your home that your child can stand outside of, on a porch or balcony, or one between two rooms. (1 min)
 

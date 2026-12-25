@@ -12,7 +12,7 @@ Grade 6 asked what a word means. Grade 7 adds: why did the author choose it, and
 
 About 10 minutes.
 
-- Read Life Without Sunlight once yourself and print it in large type with wide margins.
+- Read Life Without Sunlight once yourself and print it in large type with wide margins. It's on the practice page, paragraphs numbered.
 - Write on index cards: hydrothermal, chemosynthesis, symbiosis. Have scissors ready.
 - Cut five paper strips that fit over a printed word, and write a plain word on each: empty, strong, live, flowing, spot. Tape on hand.
 - Write six tone cards: amazed, frightened, bored, worried, proud, curious.

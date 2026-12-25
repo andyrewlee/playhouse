@@ -13,7 +13,7 @@ Grade 7 asks why a writer chose a form at all. A playwright can't step on stage 
 About 12 minutes.
 
 - Read The Understudy and Waiting in the Wings once. Practice Kenji's soliloquy aloud.
-- Print both texts in large type and number the sonnet's lines 1 to 14.
+- Print the practice page under Printables. It has both texts. Number the sonnet's lines 1 to 14 yourself.
 - Print or copy the sonnet a second time and cut it into its fourteen lines. Keep the strips in an envelope.
 - A desk lamp or a flashlight for the ghost light, and a room you can dim.
 - For the hook: a sticky note with "It's itchy and orange" written on it, and any sweater.

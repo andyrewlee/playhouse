@@ -13,7 +13,7 @@ Grade 7 asks your child to hold two views at once and see how an author sets the
 About 12 minutes.
 
 - Read The Ball in the Greenhouse and the film shot list once.
-- Print both in large type and number the story's paragraphs 1 to 20, skipping the part headings.
+- Print the practice page under Printables. It has both, with the story's paragraphs numbered 1 to 20.
 - Pick a doorway at home with a step or two if you have one, such as the front door or a stairway. Have a ball ready.
 - A phone or tablet with a camera (or paper for sketches).
 - Two colors of highlighter, a sheet of paper for a four-column chart and a pencil.

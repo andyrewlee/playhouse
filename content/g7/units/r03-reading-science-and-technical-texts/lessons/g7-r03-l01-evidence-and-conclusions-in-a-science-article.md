@@ -13,7 +13,7 @@ A reader who can say "the article says this, in these words" and "the article co
 About 10 minutes.
 
 - Read Where Autumn Colors Come From yourself once. (5 min)
-- Copy or print it in large type and number the paragraphs. (3 min)
+- Print the practice page under Printables. It has the article with the paragraphs numbered. (3 min)
 - Find one green leaf from a tree or a houseplant, and gather highlighters in two colors, six index cards and a pencil. (2 min)
 
 ## Questions to ask

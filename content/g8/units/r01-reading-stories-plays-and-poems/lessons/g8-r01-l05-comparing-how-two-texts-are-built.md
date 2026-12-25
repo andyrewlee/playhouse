@@ -13,7 +13,7 @@ Grade 8 puts two texts side by side and asks how each is built. A story told in 
 About 15 minutes.
 
 - Read both texts yourself and notice how the poem's last line connects to its first.
-- Print both texts in large type. Number the notes 1 to 10 and the poem's lines 1 to 18.
+- Print the practice page under Printables. It has both texts, with the notes numbered 1 to 10. Number the poem's lines 1 to 18 yourself; the small numbers beside it count the stanzas.
 - Print a second copy of Notes on the Refrigerator and cut the ten notes apart. Have tape or magnets ready at the refrigerator.
 - Print a second copy of Night Shift and cut it into its three stanzas. Have a piece of string or yarn about 3 feet long.
 - Sticky notes in a second color and a large sheet of paper.

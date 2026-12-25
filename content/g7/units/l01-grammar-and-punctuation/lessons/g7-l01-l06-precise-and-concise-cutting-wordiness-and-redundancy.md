@@ -13,7 +13,7 @@ This lesson brings the unit together: once your child can build, punctuate and s
 About 10 minutes.
 
 - Sugar, a teaspoon, a tablespoon and a 1-cup measure on the kitchen counter.
-- Copy or print the article The Mission Lost to a Mix-Up of Units from the reading passage below.
+- Copy or print the article The Mission Lost to a Mix-Up of Units from the reading passage below. It's on the practice page, paragraphs numbered.
 - On lined paper, write the wordy twin of the article's first two sentences: "At this point in time, it is important to note that on the date of December 11 in the year 1998, a rocket basically lifted off and went up from Cape Canaveral, Florida, and it was carrying a spacecraft that was robotic and was called by the name of the Mars Climate Orbiter. The purpose of the spacecraft was for the purpose of circling around Mars for a whole entire Martian year in order to make a study of the dust storms and clouds and atmosphere, which was thin, of the planet."
 - Index cards and a marker. Write one padding example per card: "each and every," "return back," "red in color," "free gift," "due to the fact that," "in order to," "at this point in time," "has the ability to," "basically," "really," "kind of," "There are many students who walk," "It was the storm that closed the road," "made a decision," "gave an explanation," "conducted an investigation."
 - Label five sheets of paper: Redundancy, Filler phrase, Empty word, Weak opener, Buried verb.

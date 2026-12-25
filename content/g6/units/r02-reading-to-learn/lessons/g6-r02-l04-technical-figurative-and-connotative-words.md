@@ -12,7 +12,7 @@ Middle school science and history texts are full of new words and familiar words
 
 About 10 minutes.
 
-- Read How GPS Knows Where You Are once, and print it in large type.
+- Read How GPS Knows Where You Are once, and print it in large type. It's on the practice page, paragraphs numbered.
 - Write four words on an index card: heartbeat, orbit, broadcast, spy on.
 - Three cups (the "satellites"), a ball of string or a tape measure, and a hallway or room with some open floor.
 - A sheet of paper with three columns headed Technical, Figurative and Feeling.

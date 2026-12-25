@@ -12,7 +12,7 @@ Grade 6 asked for one central idea. Real nonfiction often carries two at once, a
 
 About 10 minutes.
 
-- Read The Great Stink once yourself and print it in large type.
+- Read The Great Stink once yourself and print it in large type. It's on the practice page, paragraphs numbered.
 - Two pieces of yarn or string about a meter long, in two colors, laid side by side on a table, plus tape or clothespins.
 - Sticky notes, index cards, a red pencil and a pencil.
 - A scrap of paper for your child's guess in Step 1.

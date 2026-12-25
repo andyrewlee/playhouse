@@ -13,7 +13,7 @@ In grade 5 your child learned to quote a text accurately. Grade 6 asks for analy
 About 12 minutes.
 
 - Read Field Notes yourself once and decide what you think happened to Dana's father. (5 min)
-- Print the story in large type and number the paragraphs in the margin, 1 to 19. (4 min)
+- Print the story from the practice page. Its paragraphs are numbered 1 to 19. (4 min)
 - Set out on the counter: a grocery receipt, shoes with a little sand or dirt on them, and a wet umbrella. (2 min)
 - Write on an index card: I think _____ because the text says, "_____" (paragraph __). This shows _____. Have a pad of sticky notes, five blank index cards and a pencil ready. (1 min)
 

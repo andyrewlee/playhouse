@@ -12,7 +12,7 @@ In grade 5 your child explained how an author uses reasons and evidence. Grade 6
 
 About 12 minutes.
 
-- Print or copy Middle Schoolers Need Recess Too (below) in large type.
+- Print or copy Middle Schoolers Need Recess Too (below) in large type. It's on the practice page, paragraphs numbered.
 - Read Start School Later to yourself once so you can read it aloud smoothly. Don't show it to your child.
 - A cutting board or a big hardback book for the tower's top, and about 15 building blocks, LEGO bricks or plastic cups.
 - Highlighters in three colors, 10 index cards, lined paper and a pencil.

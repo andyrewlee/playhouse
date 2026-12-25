@@ -11,7 +11,7 @@ In Grade 7 your child judged whether evidence was relevant and sufficient. Grade
 
 About 10 minutes.
 
-- Read Set Our Clocks by the Sun yourself and print a copy your child can mark up. (5 min)
+- Read Set Our Clocks by the Sun yourself and print a copy your child can mark up. It's on the practice page, paragraphs numbered. (5 min)
 - Find tomorrow's sunrise time for your town on a phone weather app or in the newspaper, and write it on a sticky note. (1 min)
 - On a large sheet of paper, draw an argument map: a box at the top for the claim, three boxes under it for reasons, space under each for evidence, and a box at the side labeled The other side. (2 min)
 - On two index cards, write "Helps standard time" and "Helps both permanent options." (1 min)

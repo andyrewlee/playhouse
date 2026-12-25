@@ -12,7 +12,7 @@ A plan with good headings is a skeleton; this lesson puts muscle on it. Grade 6 
 
 About 10 minutes.
 
-- Print both of Kai's drafts (below) in large type.
+- Print both of Kai's drafts (below) in large type. They're on the practice page, paragraphs numbered.
 - Set a metal spoon by the table for tapping.
 - Write five labels on index cards: Fact, Definition, Concrete detail, Example, Quotation.
 - Write these vague words on cards: thing, stuff, a guy, a long time ago, really fast, a big deal, went.

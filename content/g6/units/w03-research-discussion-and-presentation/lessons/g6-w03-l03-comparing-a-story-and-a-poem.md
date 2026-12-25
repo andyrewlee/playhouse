@@ -12,7 +12,7 @@ In grade 5 your child compared characters or events within one story. Grade 6 co
 
 About 12 minutes.
 
-- Print or copy The Measuring Door and Same Moon (below) in large type, each on its own page.
+- Print or copy The Measuring Door and Same Moon (below) in large type, each on its own page. They're on the practice page, paragraphs numbered.
 - Find a door frame or a bare wall, a strip of masking tape, a pencil and a hardback book.
 - Lay two place mats side by side on the table, overlapping a little. Put a sticky note "Story" on the left mat, "Poem" on the right and "Both" on the overlap.
 - Cut 12 small cards (or use sticky notes) and have two highlighters in different colors, lined paper and a blank sheet folded into three boxes.

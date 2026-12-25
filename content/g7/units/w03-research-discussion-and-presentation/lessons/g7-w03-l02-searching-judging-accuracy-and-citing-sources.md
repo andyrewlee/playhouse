@@ -12,7 +12,7 @@ Grade 6 asked whether a source is trustworthy. Grade 7 adds three harder jobs: s
 
 About 12 minutes.
 
-- Print or copy the four sources below and cut them apart, one source per piece of paper.
+- Print or copy the four sources below and cut them apart, one source per piece of paper. They're on the practice page, paragraphs numbered.
 - Write a stack of sticky notes: "Confirmed", "Contradicted", "Can't find".
 - Write on an index card the chatty search "why was london so smelly a long time ago".
 - Cut one index card into five pieces and write on them: "Adeyemi, Thomas." / "The River and the City: London's Water, 1800 to 1900." / "Northgate University Press," / "2018." / "(Adeyemi 112)".

@@ -13,7 +13,7 @@ Science and technical texts rarely say everything in sentences. The key numbers 
 About 10 minutes.
 
 - Read Keeping Cocoa Hot yourself and look at the table, graph and diagram. (4 min)
-- Print the text in large type. Draw the graph and the diagram from their descriptions, or print the worksheet, which has them. (4 min)
+- Print the practice page under Printables. It has the text, the table, the graph and the diagram. (4 min)
 - Gather two matching mugs, a small plate to cover one, warm tap water, a kitchen thermometer if you have one, a timer and colored pencils. (2 min)
 
 ## Questions to ask

@@ -12,7 +12,7 @@ A science text tells you what others found; an experiment lets you see it for yo
 
 About 10 minutes.
 
-- Read Do Heavy Things Fall Faster? yourself. (4 min)
+- Read Do Heavy Things Fall Faster? yourself. It's on the practice page, paragraphs numbered. (4 min)
 - Gather a hardcover book bigger than a sheet of paper, several sheets of paper, two balls of the same size but different weights (such as a tennis ball and a baseball, or a rubber ball and an orange), coffee filters if you have them, paper and a pencil. (4 min)
 - Clear a drop zone away from anything breakable. Your child can stand on the floor and drop from shoulder height. (2 min)
 

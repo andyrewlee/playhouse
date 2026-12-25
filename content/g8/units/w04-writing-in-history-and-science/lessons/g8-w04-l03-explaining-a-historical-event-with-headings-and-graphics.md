@@ -12,7 +12,7 @@ History reports, museum labels and textbook chapters all do one hard thing: they
 
 About 12 minutes.
 
-- Copy or print the research notes below. Cut a second copy into strips, one note per strip (22 strips).
+- Copy or print the research notes below. Cut a second copy into strips, one note per strip (22 strips). The practice page under Printables has the notes.
 - Four index cards, blank, for headings.
 - A sheet of paper for a timeline table, lined paper, a pencil and highlighters in three colors.
 - If you have one, a map of the United States in an atlas or on the wall, to find Sacramento, Omaha and Utah.

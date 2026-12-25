@@ -13,7 +13,7 @@ History is full of maps, charts, timelines and photographs, and they are not dec
 About 12 minutes.
 
 - Read the article and study the map and the table yourself once. (5 min)
-- Copy or print the article and the table in large type. Draw the map on its own sheet as described below the article, as large as you can, or use the map printed on the worksheet. (5 min)
+- Print the practice page under Printables. It has the article, the table and the map. For a bigger map, draw it on its own sheet as described below the article. (5 min)
 - Small sticky notes, a piece of string or yarn about as long as the map is wide, and two colors of pencil. (2 min)
 
 ## Questions to ask

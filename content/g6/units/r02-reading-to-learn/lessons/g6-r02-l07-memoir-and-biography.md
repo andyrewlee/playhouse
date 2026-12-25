@@ -13,7 +13,7 @@ The same events read very differently depending on who tells them and why. Grade
 About 10 minutes.
 
 - Think of a small story from your own childhood that has a number in it, one you might have stretched over the years (a fish you caught, a snowstorm, a long walk).
-- Read both texts once, and print them in large type, side by side if you can.
+- Read both texts once, and print them in large type, side by side if you can. They're on the practice page, paragraphs numbered.
 - Two long pieces of string or yarn (or two hula hoops) to make overlapping circles on the floor.
 - Three index cards labeled Memoir, Biography and Both, plus about 15 blank index cards.
 - Highlighters in two colors and a pencil.

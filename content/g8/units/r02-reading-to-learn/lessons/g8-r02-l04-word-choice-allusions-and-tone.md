@@ -12,7 +12,7 @@ In Grade 7 your child worked out technical, figurative and connotative words and
 
 About 10 minutes.
 
-- Read Opening Pandora's Box yourself and print a copy your child can mark up. (5 min)
+- Read Opening Pandora's Box yourself and print a copy your child can mark up. It's on the practice page, paragraphs numbered. (5 min)
 - Grab one old, well-loved thing from a closet: a sweater, a stuffed animal or a pair of sneakers. (1 min)
 - Cut two small sticky notes in half for word swaps. (1 min)
 - On a sheet of paper, write three headings: Pandora's box, Trojan horse, The Sorcerer's Apprentice. Under each, leave room for The story and What it adds. (2 min)

@@ -13,7 +13,7 @@ Your child will read more and more writing that wants something from them: ads, 
 About 10 minutes.
 
 - Practice your pitch for Step 1 (below) so you can say it with a straight face.
-- Read Let Them Sleep once, and print it in large type.
+- Read Let Them Sleep once, and print it in large type. It's on the practice page, paragraphs numbered.
 - A large sheet of paper with a tree drawn on it: a trunk labeled Claim, three branches, and a strip of ground along the bottom labeled No support.
 - About 15 index cards, highlighters in two colors, a red pencil and a pencil.
 - For the games: a letter to the editor, an ad or a product box.

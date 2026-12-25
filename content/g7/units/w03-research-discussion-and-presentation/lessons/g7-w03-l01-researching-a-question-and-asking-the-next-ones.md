@@ -12,7 +12,7 @@ Grade 6 taught your child to size a research question. Grade 7 adds the step rea
 
 About 12 minutes.
 
-- Print or copy the three sources below (The Great Stink of 1858, Bazalgette's Sewers and The Doctor and the Water Pump), one copy you can cut up.
+- Print or copy the three sources below (The Great Stink of 1858, Bazalgette's Sewers and The Doctor and the Water Pump), one copy you can cut up. They're on the practice page, paragraphs numbered.
 - Set out scissors, a pencil, a pad of sticky notes and a glue stick or tape.
 - On a sheet of paper, draw a big plus sign to make four boxes. Label the top "Related", the bottom "Not related", the left "Focused" and the right "Too big or too small". This is the question grid.
 - On a second sheet, write "Question log" with lines for: research question, answer, open questions, next question.

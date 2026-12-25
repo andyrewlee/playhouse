@@ -13,7 +13,7 @@ The first three lessons gave your child three ways to make a smart guess: contex
 About 12 minutes.
 
 - Sketch a street map: four or five crossing streets, a dot labeled "pump" on Broad Street, about 20 small X's crowded around it, three or four X's farther away, and a box labeled "brewery" near the pump with no X's.
-- Print or copy the reading passage, and set out two highlighters.
+- Print or copy the reading passage, and set out two highlighters. It's on the practice page, paragraphs numbered.
 - Draw a guess-and-check chart with five columns: Word, My first guess, Clues I used, Check in the text, Final meaning. Leave six rows.
 - Write the five checking steps on index cards, one per card: 1. Make a first guess from clues. 2. Put the guess in the sentence and reread. 3. Try the guess where the word is used again. 4. Look the word up and compare. 5. Keep your meaning, or change it.
 - Rule a small notebook into a word log with four columns: Word and where I found it, My first guess, How I checked, My own sentence.

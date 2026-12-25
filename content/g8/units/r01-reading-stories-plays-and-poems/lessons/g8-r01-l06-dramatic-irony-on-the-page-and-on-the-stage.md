@@ -13,7 +13,7 @@ Grade 8 adds the audience as a point of view of its own. When we know something 
 About 12 minutes.
 
 - Read The Inspector and the film notes yourself, and mark the moment you find funniest.
-- Print both in large type.
+- Print both in large type. They're on the practice page, paragraphs numbered.
 - Make a badge: a small card that says CITY HEALTH DEPARTMENT, clipped inside a folder. Find a jacket for Mr. Briggs.
 - Draw a two-column chart on paper: What the audience knows, and What the family thinks.
 - Have a sticky note and a marker ready for Step 1.

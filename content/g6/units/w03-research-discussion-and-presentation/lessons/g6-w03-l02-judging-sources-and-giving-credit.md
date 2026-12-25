@@ -12,7 +12,7 @@ Grade 6 adds two hard jobs to research. The first is judging credibility: a page
 
 About 12 minutes.
 
-- Print or copy the four sources below and cut them apart, one source per piece of paper.
+- Print or copy the four sources below and cut them apart, one source per piece of paper. They're on the practice page, paragraphs numbered.
 - Stick a long strip of masking tape across the kitchen table (or lay a piece of string). Put a sticky note at the left end, "Wouldn't trust", and one at the right end, "Would trust".
 - On an index card, write the five source questions: Who wrote it? Why was it written? When? Can I check it? Does it help answer my question?
 - On a second card, copy the last sentence of Source A, with four versions under it (they are in Step 3).

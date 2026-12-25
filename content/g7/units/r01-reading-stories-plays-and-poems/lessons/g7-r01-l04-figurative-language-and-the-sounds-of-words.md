@@ -13,7 +13,7 @@ In grade 6 your child explained how word choice creates tone. Grade 7 adds the e
 About 12 minutes.
 
 - Read Night Freight aloud to yourself twice and Hail once. Practice slowing down on the broken refrain at the end of the poem.
-- Print both texts in large type and number the poem's stanzas 1 to 4.
+- Print the practice page under Printables. It has both texts, with the poem's stanzas numbered 1 to 4.
 - Kitchen sound kit: a pot, a wooden spoon, a bowl, a cup of dry rice or beans, and a drinking glass with a metal spoon. Set them out of your child's sight for the hook.
 - Colored pencils in three colors (rhyme, repeated sounds, comparisons).
 - Write the sound frame on an index card: The writer repeats the ___ sound in "___." It sounds like ___, which makes the reader feel ___.

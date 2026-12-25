@@ -13,7 +13,7 @@ Science articles mix three kinds of statements, often in the same paragraph, and
 About 10 minutes.
 
 - Read Why Do Zebras Have Stripes? yourself. (5 min)
-- Print it in large type with wide margins. (3 min)
+- Print it in large type with wide margins. It's on the practice page, paragraphs numbered. (3 min)
 - Gather highlighters in three colors (or three colored pencils), index cards and a pencil. On four cards write: "Biscuit weighs 30 pounds." "The vet judges Biscuit is about 5 years old, from the wear on the teeth." "Maybe Biscuit dreams about squirrels." "Biscuit is the best dog on our street." (2 min)
 
 ## Questions to ask

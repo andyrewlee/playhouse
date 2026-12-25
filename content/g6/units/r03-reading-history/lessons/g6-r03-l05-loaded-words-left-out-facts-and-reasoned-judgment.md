@@ -13,7 +13,7 @@ People who lived through an event almost never told it neutrally, and people tod
 About 10 minutes.
 
 - Read the three tellings yourself once. (5 min)
-- Copy or print them in large type, each on its own sheet. (2 min)
+- Copy or print them in large type, each on its own sheet. They're on the practice page, paragraphs numbered. (2 min)
 - Write these sentences on paper strips, one per strip, for Step 4: "Five colonists died." "John Adams defended the soldiers in court." "They brought it upon themselves." "Revere's engraving is the most powerful picture in American history." "Because witnesses disagreed, we will probably never know for certain whether Preston ordered his men to fire." "The verdicts suggest the jury believed the soldiers had acted partly in self-defense." (3 min)
 - Pencils in two colors, index cards for the game, and two pieces of junk mail or store flyers saved from this week's mailbox.
 

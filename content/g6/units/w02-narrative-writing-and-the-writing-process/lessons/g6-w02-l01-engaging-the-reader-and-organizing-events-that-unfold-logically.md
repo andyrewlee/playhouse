@@ -13,7 +13,7 @@ Grade 5 planned stories on an arc with so or but and planted details. Grade 6 as
 About 10 minutes.
 
 - Pull four books off a shelf: two chapter books, a cookbook or manual, and one more.
-- Print Blackout (below) in large type.
+- Print Blackout (below) in large type. It's on the practice page, paragraphs numbered.
 - With painter's tape, fix a 2-meter piece of string or yarn along the edge of the kitchen table.
 - Write "so" on four index cards and "but" on four more.
 - Set out sticky notes, 3 colored pencils, lined paper, a pencil and a folder labeled Writing.

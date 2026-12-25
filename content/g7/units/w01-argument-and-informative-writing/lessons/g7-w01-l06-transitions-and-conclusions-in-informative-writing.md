@@ -13,7 +13,7 @@ A reader learning something new has to hold many facts at once, and transitions 
 About 15 minutes.
 
 - An empty aluminum soda can, an empty steel soup can (rinsed) and a fridge magnet.
-- Jonah's report, Around Again: How an Aluminum Can Is Recycled (below), in large type, and highlighters in four colors.
+- Jonah's report, Around Again: How an Aluminum Can Is Recycled (below), in large type, and highlighters in four colors. It's on the practice page, paragraphs numbered.
 - Transition cards, one per index card, in four labeled piles: Sequence (first, next, then, after that, once, finally); Cause and effect (because, so, as a result, therefore); Comparison and contrast (unlike, in contrast, similarly, like); Example and restatement (for example, for instance, in other words, that is).
 - Six sentence strips, one sentence each: "Glass bottles arrive at the plant." "They are sorted by color." "Clear glass is kept apart from green and brown glass." "Colored glass cannot be made into clear glass." "The glass is crushed into small pieces called cullet." "The cullet is melted and formed into new bottles."
 - Lined paper, a pencil and your child's informative piece from lessons 4 and 5.

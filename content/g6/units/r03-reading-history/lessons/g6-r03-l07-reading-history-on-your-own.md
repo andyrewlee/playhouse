@@ -13,7 +13,7 @@ The last standard for history reading in grades 6 to 8 is the one the others ser
 About 10 minutes.
 
 - Read the article and the two primary sources yourself once. (5 min)
-- Copy or print them in large type. (2 min)
+- Copy or print them in large type. They're on the practice page, paragraphs numbered. (2 min)
 - Sticky notes, a pencil, your child's History reading log and their history book. (1 min)
 - A book of your own to read during Step 3. (2 min)
 

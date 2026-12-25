@@ -12,7 +12,7 @@ In grade 5 your child prepared for discussions and followed agreed rules and rol
 
 About 15 minutes.
 
-- Print or copy Should We Bring Back Extinct Animals? (below) in large type and number its paragraphs 1 to 9 in the margin.
+- Print the practice page under Printables. It has Should We Bring Back Extinct Animals? with the paragraphs numbered 1 to 9.
 - Make a prep sheet with five lines: My position. Evidence for it (paragraph number). Evidence against it (paragraph number). A question I want to ask. Something I know from outside the article.
 - Gather four props, one per role: a wooden spoon (Facilitator), a bookmark (Evidence checker), a clipboard or notebook (Recorder), a kitchen timer (Timekeeper). Write each role's job on a sticky note and stick it to its prop (jobs are in Step 4).
 - A sheet of poster paper, a strip of paper about a foot long for a timeline, sticky notes and a pencil.

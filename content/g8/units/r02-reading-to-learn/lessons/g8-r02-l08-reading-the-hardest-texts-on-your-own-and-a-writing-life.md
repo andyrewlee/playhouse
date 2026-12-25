@@ -12,7 +12,7 @@ Grade 8 is the end of the grades 6 to 8 range, and the standard asks for its har
 
 About 12 minutes.
 
-- Read both texts yourself, then print them in large type. (6 min)
+- Read both texts yourself, then print them in large type. They're on the practice page. (6 min)
 - Copy the solo routine (in Step 3) onto an index card. (2 min)
 - Make a reading log with columns for Date, Title, Kind, Minutes, Gist and Claim with evidence. (2 min)
 - A notebook for writing, a four-week calendar page, a timer and a pencil. (2 min)

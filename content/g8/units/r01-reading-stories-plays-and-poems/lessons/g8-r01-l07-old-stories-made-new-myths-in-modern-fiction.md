@@ -13,7 +13,7 @@ Grade 8 reaches back to the myths, fables and ancient stories writers have borro
 About 12 minutes.
 
 - Read both texts yourself and list two things the modern story kept from the myth and two it changed.
-- Print both in large type. Number the paragraphs of Text 1 from 1 to 4 and of Text 2 from 1 to 19.
+- Print the practice page under Printables. It has both, with the paragraphs numbered 1 to 4 in Text 1 and 1 to 19 in Text 2.
 - Find a feather (from a pillow or a craft drawer) or draw one on a card, and a baseball or any ball.
 - Write seven myth cards, one per index card: Daedalus the maker; Icarus the son; the wings; the warning (fly the middle path); the sun; the fall; Daedalus blames his skill. Have about ten blank cards ready.
 - On a large sheet of paper, draw three columns: Kept from the myth, Changed and Why the change matters.

@@ -14,7 +14,7 @@ About 15 minutes, plus 40 minutes of waiting built into the lesson.
 
 - Read both lab cards yourself and gather everything on card 1's materials list. (8 min)
 - Check that your tap water gets warm enough: it should feel warm, like a bath, on the inside of your wrist. If you have a kitchen thermometer, check that it reaches about 105 to 110°F. (3 min)
-- Print the cards in large type, and clear a space on the kitchen table. (4 min)
+- Print the cards in large type, and clear a space on the kitchen table. They're on the practice page, paragraphs numbered. (4 min)
 
 ## Questions to ask
 

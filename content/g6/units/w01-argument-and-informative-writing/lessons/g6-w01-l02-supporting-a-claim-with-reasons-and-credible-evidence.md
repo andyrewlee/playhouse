@@ -12,7 +12,7 @@ In grade 5 your child backed up reasons with facts. Grade 6 asks for evidence fr
 
 About 30 minutes.
 
-- Print Ridgeview Middle School Should Start at 8:30 (below) in large type.
+- Print Ridgeview Middle School Should Start at 8:30 (below) in large type. It's on the practice page, paragraphs numbered.
 - Grab a food package with a claim on the front: a cereal box, juice bottle or granola bar wrapper.
 - Write the four source questions on an index card: Who wrote it? How do they know? Why did they publish it? When was it published?
 - Write six evidence cards: "Sleep doctors recommend 9 to 12 hours of sleep a night for children ages 6 to 12." "An energy drink ad says its drink gives tired students all the energy they need." "A comment under an online video says nobody needs more than 6 hours of sleep." "A government study found that fewer than 1 in 5 U.S. public middle and high schools started at 8:30 a.m. or later." "The school cafeteria serves pancakes on Fridays." "University researchers measured students' sleep with wrist monitors before and after a later start time."

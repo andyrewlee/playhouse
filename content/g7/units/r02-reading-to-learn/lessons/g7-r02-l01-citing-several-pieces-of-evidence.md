@@ -12,7 +12,7 @@ In Grade 6 one strong quote was often enough. Grade 7 expects several, from diff
 
 About 10 minutes.
 
-- Read The Year Without a Summer yourself once, and print it in large type with wide margins.
+- Read The Year Without a Summer yourself once, and print it in large type with wide margins. It's on the practice page, paragraphs numbered.
 - Before your child comes in, leave three clues on the kitchen counter: a cereal bowl with a little milk in it, a wet spoon and the cereal box with its top open.
 - A paper plate, four plastic cups, sticky notes and a marker.
 - Highlighters in two colors, index cards and a pencil.

@@ -13,7 +13,7 @@ In grade 7 your child looked at how setting, characters and plot shape each othe
 About 12 minutes.
 
 - Read Found Money yourself and mark the line you think changes the story most.
-- Print the story in large type and number the paragraphs 1 to 29. Every new line counts as one, even a single line of talk.
+- Print the story from the practice page. Its paragraphs are numbered 1 to 28. If you copy the story out instead, every new line counts as one, even a single line of talk.
 - Find something to stand up as dominoes: a box of dominoes, eight paperback books, or a row of empty cereal and cracker boxes. Clear a stretch of table or floor.
 - Have sticky notes in two colors: one color for line labels, the other for job labels (Moves the action, Reveals character, Forces a decision).
 

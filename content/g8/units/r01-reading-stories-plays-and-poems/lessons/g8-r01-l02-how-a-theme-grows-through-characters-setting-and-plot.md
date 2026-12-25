@@ -13,7 +13,7 @@ In grade 7 your child traced a theme from the beginning of a story to the end. G
 About 15 minutes.
 
 - Read Dry Year yourself and write the theme you see in one full sentence.
-- Print the story in large type and number the paragraphs 1 to 21, skipping the part headings.
+- Print the story from the practice page. Its paragraphs are numbered 1 to 21.
 - Write four cards for Step 1: "Courage." / "Being brave sometimes means admitting you're scared." / "The girl climbed the tree to get the cat down." / "Brave people never feel afraid."
 - Set two kitchen chairs about four feet apart, backs facing each other. Have a long strip of paper (or two sheets taped end to end), masking tape and nine index cards ready.
 - Write five opinion words on sticky notes: stubborn, foolish, sadly, kind, finally.

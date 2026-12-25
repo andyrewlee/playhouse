@@ -12,7 +12,7 @@ Grade 5 grouped information under headings. Grade 6 asks your child to choose ho
 
 About 25 minutes.
 
-- Print Volcanoes: How Earth Builds Mountains of Fire (below) in large type.
+- Print Volcanoes: How Earth Builds Mountains of Fire (below) in large type. It's on the practice page, paragraphs numbered.
 - Pick a kitchen drawer with a jumble in it (the utensil drawer or the junk drawer) and set a tray or towel beside it.
 - Make four structure cards, each with its question and signal words. Definition: What is it? (is, means, is called). Classification: What kinds are there? (kinds, types, groups). Comparison and contrast: How are they alike and different? (both, like, unlike, in contrast). Cause and effect: Why does it happen, and what happens next? (because, as a result, causes).
 - Help your child choose a narrow topic from science, history or technology (an animal, a natural event, an invention) and find one credible source on it, such as a nonfiction book or a museum or science agency page (about 15 minutes).

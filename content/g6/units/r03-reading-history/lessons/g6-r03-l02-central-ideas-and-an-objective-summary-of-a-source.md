@@ -13,7 +13,7 @@ A summary is how a historian holds a source in their head. If your child can say
 About 12 minutes.
 
 - Read the article and the letter yourself once. (5 min)
-- Copy or print them in large type. (2 min)
+- Copy or print them in large type. They're on the practice page, paragraphs numbered. (2 min)
 - A globe, a world map or an atlas page with Asia and Europe. (1 min)
 - Sticky notes, a red pencil, a pencil. (1 min)
 - With your child, before day 1 if you can, pick a history book to read on their own: a library book about a period or a person, a book of short histories, or a kids' history magazine. Ask a librarian for books "for grades 6 to 8." (3 min)

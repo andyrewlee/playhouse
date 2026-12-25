@@ -12,7 +12,7 @@ A reader should never have to guess whether a sentence is a new reason, a result
 
 About 15 minutes.
 
-- Print Our School Should Plant a Pollinator Garden (below) in large type.
+- Print Our School Should Plant a Pollinator Garden (below) in large type. It's on the practice page, paragraphs numbered.
 - Make the linking chart: each transition on its own index card, plus a job label card for each pile. Another reason: in addition, furthermore, also. Result: as a result, consequently, therefore. Example: for example, for instance. Reason: because, since. Doubt or contrast: although, however, even though. Importance: most importantly, above all. Explaining: this shows that, in other words. Concluding: for all these reasons. Shuffle the small cards.
 - Write the pool paragraph from step 4 on paper, one sentence per line, and cut the lines apart into strips.
 - Have your child's argument from lessons 1 and 2, three highlighters, lined paper, a pencil and scissors.

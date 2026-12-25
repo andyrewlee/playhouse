@@ -12,7 +12,7 @@ In grade 5 your child gathered from several sources on a topic. Grade 6 research
 
 About 15 minutes.
 
-- Print or copy the three sources below (Harvesting Ice, The Icebox: A Cold Cupboard and Talking with Grandpa Walt) in large type.
+- Print or copy the three sources below (Harvesting Ice, The Icebox: A Cold Cupboard and Talking with Grandpa Walt) in large type. They're on the practice page, paragraphs numbered.
 - Pour a small glass of milk and set it on the counter, away from the fridge.
 - Set out three bowls. Label sticky notes "Too big", "Too small" and "Just right" and stick one on each bowl.
 - Write five questions on index cards, one per card: "Tell me about food." "How did people keep food cold before refrigerators?" "What metal lined an icebox?" "How did icehouses keep winter ice from melting until summer?" "How many pounds of ice did a family order?"

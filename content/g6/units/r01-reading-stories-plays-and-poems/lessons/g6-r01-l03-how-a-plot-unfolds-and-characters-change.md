@@ -13,7 +13,7 @@ In grade 5 your child compared characters and events. Grade 6 asks them to see t
 About 12 minutes.
 
 - Read Three Mornings at Cutter's Landing yourself once. (5 min)
-- Print the story in large type. (2 min)
+- Print the story in large type. It's on the practice page, paragraphs numbered. (2 min)
 - Pull eight to ten books off a shelf for building a book mountain on the floor, and have eight sticky notes and a pencil ready. (3 min)
 - Fold a sheet of paper into three rows and label them Monday, Thursday, Saturday for the chart in Step 5. (2 min)
 

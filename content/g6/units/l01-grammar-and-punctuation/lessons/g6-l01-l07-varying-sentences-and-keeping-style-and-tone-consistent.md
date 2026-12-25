@@ -12,7 +12,7 @@ This lesson pulls the unit together: with clear pronouns, standard English, punc
 
 About 10 minutes.
 
-- Copy or print the article The Lens That Lit the Coast from the reading passage below.
+- Copy or print the article The Lens That Lit the Coast from the reading passage below. It's on the practice page, paragraphs numbered.
 - Write this museum sign draft on lined paper for Step 1: "Fresnel was a scientist. He was French. He studied light. The old lighthouse lamps were kind of lame. They used mirrors. A lot of light got wasted. Fresnel had an idea. It was super cool, honestly. He used rings of glass. The light got way brighter."
 - On paper strips, one per strip, write two short sentences for Step 4: "The fog rolled in." "The keeper lit the lamp."
 - Write these joiners on small strips: and, but, so, when, because, although, as. Write these four pattern names on longer strips: Opener, Combine with and/but/so, Combine with when/because/although, Short punch.

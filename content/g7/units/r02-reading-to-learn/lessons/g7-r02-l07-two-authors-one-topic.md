@@ -12,7 +12,7 @@ When two authors use the same facts, how do they still tell different stories? O
 
 About 10 minutes.
 
-- Read both texts once yourself and print them in large type, side by side if you can.
+- Read both texts once yourself and print them in large type, side by side if you can. They're on the practice page, paragraphs numbered.
 - Count out 100 dried beans (or pennies) into a bowl.
 - Three strips of paper labeled Only Reyes, Both and Only Marsh, laid across the table as three lanes.
 - Index cards, sticky notes in two colors and a pencil.

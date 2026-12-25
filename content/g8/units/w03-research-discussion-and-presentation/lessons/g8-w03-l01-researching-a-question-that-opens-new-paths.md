@@ -12,7 +12,7 @@ In grade 7 your child finished a project by asking what comes next. Grade 8 asks
 
 About 15 minutes.
 
-- Print or copy the three sources below in large type.
+- Print or copy the three sources below in large type. They're on the practice page, paragraphs numbered.
 - On a sheet of paper, draw three columns headed Source 1, Source 2 and Source 3. This is the source chart.
 - On a door, tape a painter's tape trunk with four branches. Label them with sticky notes: Science, Technology, History, People. At the foot of the trunk, stick the research question: "What happened during the Carrington Event of 1859, and could a solar storm like it cause serious damage today?"
 - Set out sticky notes, two highlighters, a pencil, lined paper and any battery from a drawer.

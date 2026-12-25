@@ -13,7 +13,7 @@ The second half of this unit turns from arguing to explaining. In grade 6 your c
 About 20 minutes, most of it finding a source.
 
 - An instruction booklet from the house: the manual for the microwave, a toy, a bike or a board game.
-- Samir's report, Hurricanes: Giant Engines of Wind and Water (below), in large type.
+- Samir's report, Hurricanes: Giant Engines of Wind and Water (below), in large type. It's on the practice page, paragraphs numbered.
 - Four strategy cards, one per index card: "Definition: What is it? What are its parts?" "Classification: What kinds are there?" "Comparison and contrast: How are they alike and different?" "Cause and effect: Why does it happen? What happens next?"
 - Six question cards: "What is a tide?" "What kinds of rock are there?" "How is a moth different from a butterfly?" "Why does a balloon filled with helium rise?" "What happens to an ecosystem when wolves return?" "What is a black hole?"
 - A nonfiction book, encyclopedia article or credible web page on a science, history or technology topic your child wants to explain. Skim it yourself first.

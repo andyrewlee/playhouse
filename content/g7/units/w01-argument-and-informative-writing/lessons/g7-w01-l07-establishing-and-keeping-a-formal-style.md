@@ -12,7 +12,7 @@ Grade 7 adds a harder test to formal style: staying formal and respectful while 
 
 About 12 minutes.
 
-- Owen's two drafts (below) in large type, and a red pencil.
+- Owen's two drafts (below) in large type, and a red pencil. They're on the practice page, paragraphs numbered.
 - The formal style checklist on an index card: No slang or chatty sayings. No contractions. No text-speak or extra punctuation. No exaggeration or loaded words. Precise words. Respect for the reader and for people who disagree. In informative writing, facts, not opinions. The same style from the first sentence to the last.
 - Two envelopes labeled Formal and Too casual, and eight phrase cards: "a no-brainer"; "the evidence shows"; "literally a death trap"; "drivers stopped for waiting students only 11 of 30 times"; "can't"; "cannot"; "Obviously, anyone who disagrees..."; "Some members may be concerned about the cost..."
 - The casual molasses paragraph on paper: "So get this: back in 1919 a giant tank of molasses literally exploded in Boston and a huge sticky wave went everywhere. It sounds kind of funny but it was actually super deadly."

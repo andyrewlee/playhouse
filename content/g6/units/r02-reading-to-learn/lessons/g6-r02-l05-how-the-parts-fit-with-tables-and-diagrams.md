@@ -14,7 +14,7 @@ About 12 minutes, at the kitchen sink or on a towel.
 
 - Three containers: a baking dish with water (the lower canal), a bowl of water on a stack of books (the upper canal), and an empty clear container between them (the lock).
 - A bottle cap or small toy boat floating in the baking dish, a cup for moving water, a drinking straw and a towel.
-- Read The Erie Canal: A River Built by Hand, the diagram and the table once, and print them in large type.
+- Read The Erie Canal: A River Built by Hand, the diagram and the table once, and print them in large type. They're on the practice page, paragraphs numbered.
 - Six sticky notes, a pencil and a calculator.
 
 ## Questions to ask

@@ -12,7 +12,7 @@ Grade 7 adds two things to grade 6's preparation and goal setting: bringing in s
 
 About 15 minutes.
 
-- Print or copy Should We Mine the Deep Sea? (below) and number its paragraphs 1 to 9 in the margin.
+- Print the practice page under Printables. It has Should We Mine the Deep Sea? with the paragraphs numbered 1 to 9.
 - Take a AA battery out of a remote or a toy, and have a potato handy.
 - Make a prep sheet with six lines: My position. Evidence for it (paragraph number). Evidence against it (paragraph number). One outside fact (with its source). A probing question. What would change my mind?
 - Set out three cups labeled "Done", "Partly" and "Not yet", blank index cards for goal cards, and five role cards with their jobs from step 4.

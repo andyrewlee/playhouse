@@ -13,7 +13,7 @@ Grade 6 asked how one part fits into a text. Grade 7 asks how the major sections
 About 15 minutes.
 
 - Read both texts yourself, and practice the radio script aloud once with its voices, pauses and sounds. Keep the script out of sight until Step 4.
-- Print the article in large type.
+- Print the article in large type. The practice page under Printables has it and the radio script, with the paragraphs numbered.
 - For the sounds: a spoon, a pot lid and a metal tray, a glass of water and an empty cup.
 - Write five job cards: sets up, problem, solution, complication, result. Have a sheet of paper ready to cover one section.
 - On a sheet of paper, draw two columns headed Article and Radio documentary, with rows labeled Starts with, Organized by, Includes, Leaves out and Makes me feel.

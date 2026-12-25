@@ -13,7 +13,7 @@ In Grade 5 your child learned to quote accurately. Grade 6 asks them to choose t
 About 10 minutes.
 
 - Before your child comes in, set up a "kitchen mystery": a plate with crumbs, a butter knife smeared with jam, the jar with its lid loose, one chair pulled out.
-- Read The Dance of the Honeybee once, and print it in large type.
+- Read The Dance of the Honeybee once, and print it in large type. It's on the practice page, paragraphs numbered.
 - Highlighters in two colors (yellow for says, pink for suggests), 10 index cards and a pencil.
 - A sheet of paper with two columns headed The text says and The text suggests.
 - A protractor if you have one (a book's corner works as "straight up").

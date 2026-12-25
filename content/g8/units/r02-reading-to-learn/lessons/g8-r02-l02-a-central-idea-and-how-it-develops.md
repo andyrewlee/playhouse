@@ -12,7 +12,7 @@ In Grade 7 your child found two central ideas and traced how each one grew. Grad
 
 About 10 minutes.
 
-- Read Mending the Sky's Shield yourself and print a copy your child can mark up. (5 min)
+- Read Mending the Sky's Shield yourself and print a copy your child can mark up. It's on the practice page, paragraphs numbered. (5 min)
 - Put two pennies in your pocket for the hook. (1 min)
 - Run a strip of masking tape about a meter long across the table. Write 1928 at the left end and 2066 at the right. (2 min)
 - On four index cards, write Cause, Evidence, Complication and Result. (1 min)

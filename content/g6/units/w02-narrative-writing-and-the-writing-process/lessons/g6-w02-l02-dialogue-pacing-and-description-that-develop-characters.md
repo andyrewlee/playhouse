@@ -12,7 +12,7 @@ In grade 5 your child showed a character's response and sped up and slowed down.
 
 About 8 minutes.
 
-- Print The Bridge Test (below) in large type.
+- Print The Bridge Test (below) in large type. It's on the practice page, paragraphs numbered.
 - Stand two hardcover books upright about 15 centimeters apart. Fold a sheet of printer paper in half the long way to lay across the gap. Fill a cup with about 40 coins.
 - Cut a strip of paper about 30 centimeters long for a pacing line.
 - Set out two highlighters, lined paper, a pencil, the string plan and arc sketch from lesson 1, and the writing folder.

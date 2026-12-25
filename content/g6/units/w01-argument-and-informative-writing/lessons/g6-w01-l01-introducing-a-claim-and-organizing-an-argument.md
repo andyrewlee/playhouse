@@ -12,7 +12,7 @@ In grade 5 your child wrote opinions. In grade 6, opinions grow into arguments: 
 
 About 15 minutes.
 
-- Print Our Library Should Lend More Than Books (below) twice in large type: one copy to mark up, one to cut into its six paragraphs.
+- Print Our Library Should Lend More Than Books (below) twice in large type: one copy to mark up, one to cut into its six paragraphs. It's on the practice page, paragraphs numbered.
 - Write six statement cards, one per index card: "Our town has two public pools." "Summer is fun." "Our town should keep its pools open until 8 p.m. in July and August." "I like swimming better than biking." "The library should stay open until 9 p.m. on weeknights." "Water boils at 100 degrees Celsius at sea level." Leave three more cards blank for step 2.
 - Set out three highlighters in different colors, scissors, lined paper, a pencil, a marker and a folder for your child's writing.
 - Jot down two or three real decisions your child cares about, where someone could actually say yes: a house rule, a club or team change, something for your street.

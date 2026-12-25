@@ -14,7 +14,7 @@ About 10 minutes, outdoors or at the sink.
 
 - Two pie pans or plates. In one, a flat layer of dry, loose dirt or sand. In the other, a clump of grass pulled up with its roots and dirt still on it (or a small potted plant tipped out of its pot).
 - A drinking straw for each of you.
-- Read The Dust Bowl: When the Soil Blew Away once, and print it in large type.
+- Read The Dust Bowl: When the Soil Blew Away once, and print it in large type. It's on the practice page, paragraphs numbered.
 - Five sticky notes, a red pencil and a pencil.
 - On an index card, write this slanted summary for Step 5: "Greedy farmers foolishly tore up the grass, and the sad result was terrible storms. Luckily, the brilliant government fixed everything."
 

@@ -12,7 +12,7 @@ In grade 6 your child linked ideas with because, for example and therefore. A gr
 
 About 15 minutes.
 
-- Elena's essay, Let Kestrel Falls See the Stars Again (below), in large type, and highlighters in three colors.
+- Elena's essay, Let Kestrel Falls See the Stars Again (below), in large type, and highlighters in three colors. It's on the practice page, paragraphs numbered.
 - Transition cards, one per index card, in four piles with a label card on each: Adds a reason (first, in addition, furthermore, most important); Shows a result (consequently, as a result, for this reason, which means that); Gives an example (for instance, for example, in fact); Grants or answers the other side (admittedly, it is true that, however, even so, although).
 - Four opener cards, face down: however, as a result, for instance, admittedly.
 - Five sentence strips cut from paper, one sentence each: "Our school should keep the art room open at lunch." "Many students want a quiet place to draw." "The cafeteria is loud." "Some teachers say they need lunch to rest." "Art club members could take turns supervising."

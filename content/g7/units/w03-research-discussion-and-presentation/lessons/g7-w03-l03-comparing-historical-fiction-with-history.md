@@ -12,7 +12,7 @@ Novels, films and games set in the past shape what many people believe about his
 
 About 12 minutes.
 
-- Print or copy Black Sunday and The Dust Bowl and Black Sunday (below), each on its own page.
+- Print or copy Black Sunday and The Dust Bowl and Black Sunday (below), each on its own page. They're on the practice page, paragraphs numbered.
 - Write four hook cards: A "The day began clear and calm." B "Della helped carry the bedding to the line." C "A cold front pushed the dust south." D "The name Dust Bowl was heard on the radio that very night."
 - Write ten detail cards from the story, one per card: the date April 14, 1935; the clear, calm morning; birds flying ahead of the storm; the air turning cold; the sun going out "like a lamp"; the blue spark from the truck door; wet sheets over the windows; the Hendersons' calf; the radio saying "the Dust Bowl" that night; Papa's talk of work in California.
 - Lay four sheets of paper on the table as a sorting mat: "Matches history", "Invented", "Changed", "History doesn't say".

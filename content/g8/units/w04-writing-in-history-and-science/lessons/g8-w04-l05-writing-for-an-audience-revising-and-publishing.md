@@ -12,7 +12,7 @@ The same facts make a different piece of writing for a museum visitor standing i
 
 About 10 minutes.
 
-- Copy or print the background and the three drafts below.
+- Copy or print the background and the three drafts below. The practice page under Printables has the background.
 - A globe or a ball and a flashlight, to show the Sun lighting one side of the Earth.
 - A computer, laptop or tablet with a writing program that can make a table. It doesn't need to be online. Learn where Insert table, headings and Save as PDF are. (5 min, once)
 - Write a feedback card with three questions: Who is this for, and how can I tell? What does the reader need that isn't here yet? What could be cut or moved?

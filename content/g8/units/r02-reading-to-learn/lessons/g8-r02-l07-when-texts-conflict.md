@@ -12,7 +12,7 @@ In Grade 7 your child compared two authors who used the same facts to reach diff
 
 About 10 minutes.
 
-- Read both passages yourself and print them side by side if you can. (5 min)
+- Read both passages yourself and print them side by side if you can. They're on the practice page, paragraphs numbered. (5 min)
 - Before the lesson, check two clocks in the house that disagree, such as the oven clock and a phone, or set the microwave clock a few minutes off. (1 min)
 - On a large sheet of paper, draw three columns: Only A says, Both agree, Only B says. Under them, draw a long line for a timeline, marked 48 BCE at the left, then 1 CE, 500 CE, 1000 CE and 1300 CE. (3 min)
 - Highlighters in three colors, sticky notes, index cards and a pencil. (1 min)

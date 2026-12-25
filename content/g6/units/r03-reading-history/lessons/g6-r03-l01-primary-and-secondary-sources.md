@@ -13,7 +13,7 @@ Every history book is built from letters, records, photographs and objects. A mi
 About 10 minutes.
 
 - Read both texts yourself once. (5 min)
-- Copy or print them in large type. (2 min)
+- Copy or print them in large type. They're on the practice page, paragraphs numbered. (2 min)
 - Dig out one family object from a few years back, the older the better: a birthday card with writing inside, a ticket stub, a postcard or a printed photo. (2 min)
 - Write these on index cards, one per card: the golden spike, Russell's photograph, the reporter's letter, the article Joining a Continent, a Central Pacific pay record from 1867, a museum sign written in 2019, a rice bowl dug up at a workers' camp, a 1950s schoolbook chapter about the railroad. (1 min)
 - For the game, write 16 more source cards (ideas under Hands-on activities) and set out a phone timer.

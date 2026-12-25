@@ -13,7 +13,7 @@ A plan with good headings is only a skeleton. Grade 7 raises the bar on what goe
 About 15 minutes.
 
 - A pillowcase or bag with one kitchen tool inside that your child can't see: a garlic press, a whisk, a can opener or a cheese grater.
-- Both drafts of Letters That Changed the World (below) in large type, and highlighters in five colors.
+- Both drafts of Letters That Changed the World (below) in large type, and highlighters in five colors. They're on the practice page, paragraphs numbered.
 - Five labeled index cards: Fact, Definition, Concrete detail, Quotation, Example.
 - Three vague sentences on paper: "The thing in a car that makes it go uses stuff to burn." "Plants take in a gas and give off a different gas." "A lot of people died from a bad sickness a long time ago."
 - Lined paper, a pencil, your child's lesson 4 plan and their source. Find two or three expert words in the source yourself.

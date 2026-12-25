@@ -12,7 +12,7 @@ The grade 6 reading standards end with a promise: by June, your child reads lite
 
 About 12 minutes.
 
-- Read both texts yourself, then print them in large type. (6 min)
+- Read both texts yourself, then print them in large type. They're on the practice page. (6 min)
 - Copy the scaffold ladder onto an index card (it is in Step 3). (2 min)
 - Make a reading log with columns for Date, Title, Kind, Minutes, Rung and What it never says outright. (2 min)
 - A writer's notebook (any notebook), a three-week calendar page, a timer and highlighters in two colors. (2 min)

@@ -13,7 +13,7 @@ In grade 5 your child found a theme from how a character meets a challenge. Grad
 About 12 minutes.
 
 - Read The Wall on Gaines Street yourself once and jot down the theme you see. (5 min)
-- Print the story in large type. (2 min)
+- Print the story in large type. It's on the practice page, paragraphs numbered. (2 min)
 - Write four cards for Step 1, one sentence each: "Friendship." "Real friends tell you hard truths." "A girl paints a mural on a laundromat." "The girl was selfish." (2 min)
 - Cut six paper strips and write one event on each, exactly as in Step 3. Get a ball of string or yarn, scissors and tape for Step 5. (3 min)
 

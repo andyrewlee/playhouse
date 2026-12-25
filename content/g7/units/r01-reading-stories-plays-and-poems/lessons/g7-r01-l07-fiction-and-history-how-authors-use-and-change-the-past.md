@@ -13,7 +13,7 @@ Grade 7 sets fiction beside fact. Many people first meet the past through a nove
 About 15 minutes.
 
 - Read Snow on Grand Street and The Blizzard of 1888 once.
-- Print both in large type, with the story's paragraphs numbered 1 to 15, starting after the date line.
+- Print the practice page under Printables. It has both, with the story's paragraphs numbered 1 to 15.
 - A tape measure and a sticky note for the hook.
 - Three bowls or boxes labeled Kept, Changed and Invented.
 - Twelve numbered slips, one story detail each: (1) The storm hits Monday, March 12, 1888. (2) An elevated train stops with passengers inside. (3) A man with a ladder charges people to climb down. (4) Telegraph wires snap under ice. (5) Snow piles up to the first-floor windows. (6) People on foot can't get home. (7) The snow begins Monday morning as Nell buttons her boots. (8) Nell and Tom Brennan. (9) Strangers pull Nell out of the snow. (10) The ladder man lets Tom down free. (11) Nine people sleep on the Brennans' floor. (12) Tom is a telegraph messenger boy.
