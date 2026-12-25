@@ -106,7 +106,7 @@ Every day, without noticing, we count on people we'll never meet to grow things,
 
 ### Step 2. Read: The Ship That Got Stuck (10 min)
 
-**Do:** This text has a story and an argument in it, so read it twice. Take turns. Stop after "Nothing could get past." Then your child rereads the paragraph that begins "Why could one ship" alone and gives one good thing and one risk of trading far away.
+**Do:** This text has a story and an argument in it, so read it twice. Take turns. Stop after "Nothing could get past." Then your child rereads the paragraph that begins "Why could one ship" alone, or hears it again, and gives one good thing and one risk of trading far away.
 
 **Say:** "Who in the world is going to be upset about this? Go farther. Who else?" Later: "What would you have done as a captain? What didn't you know?"
 
@@ -174,9 +174,9 @@ Put the cards, map and notes away.
 
 ### Swap or Shop (15 min)
 
-**You need:** 24 slips with six each of *bread, fish, shoes, eggs*; 10 coins for each player; a timer
+**You need:** 24 slips with six each of *bread, fish, shoes, eggs*; 20 coins; a timer
 
-Deal out all the slips. You each want a full set of three of every good. In the first three-minute round you may only swap, slip for slip, and each of you must say yes to every trade. Score a point for each good you have three or more of. Deal again. In the second round, each slip has a price of one coin and you may buy, sell or swap. Most points wins. Which round got you closer? Play it with three or four people if you can, because then the matching gets really hard.
+Deal four hands of six slips. If there are two of you, play two hands each. One hand wants only bread, one fish, one shoes and one eggs. In the first three-minute round you may only swap, slip for slip, and a hand takes nothing but the good it wants. Count the slips that reached a hand that wants them. Deal again, and give each hand 5 coins. In the second round every slip costs one coin, and any hand may buy from any other. Count again. Which round did better? Which slips got stuck in the first one, and why?
 
 ### Letter to a Label (10 min)
 

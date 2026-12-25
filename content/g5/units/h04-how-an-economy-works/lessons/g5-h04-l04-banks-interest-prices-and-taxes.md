@@ -104,7 +104,7 @@ Maggie Lena Walker was the first Black woman to found a bank in the United State
 
 ### Step 2. Read: A Bank That Takes Nickels (10 min)
 
-**Do:** This text is harder than most, so read it twice. Take turns. Stop after "So how do nickels turn into dollars?" Then your child rereads the paragraph that begins "Her reason was practical" alone and says why it was a poor bargain.
+**Do:** This text is harder than most, so read it twice. Take turns. Stop after "So how do nickels turn into dollars?" Then your child rereads the paragraph that begins "Her reason was practical" alone, or hears it again, and says why it was a poor bargain.
 
 **Say:** "Before we read on, you tell me. How could they?" Later: "How was joining three banks together like saving nickels together?"
 

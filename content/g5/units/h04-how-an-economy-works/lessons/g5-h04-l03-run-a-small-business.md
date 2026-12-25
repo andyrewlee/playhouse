@@ -21,10 +21,10 @@ In 1913 the Ford Motor Company began to build cars on a moving line, with better
 About 15 minutes.
 
 - 60 or more pieces of scrap paper, about a quarter of a sheet each.
-- Two pairs of scissors, two rulers, two pencils, and a card template of a bookmark, 5 cm by 15 cm. Keep these hidden until Step 2.
+- Two pairs of scissors, two rulers, two pencils, and a card template of a bookmark, 5 cm by 12 cm. Keep these hidden until Step 2.
 - A timer, and some coins if your child would like to count out the accounts.
 - Paper for the accounts, and a calculator.
-- Make one bookmark yourself: 5 cm by 15 cm, with a neat stripe along one long side. This is the model.
+- Make one bookmark yourself: 5 cm by 12 cm, with a neat stripe along one long side. This is the model.
 
 ## Questions to ask
 
@@ -106,7 +106,7 @@ She liked to tell women not to sit and wait for a chance to come along. They sho
 
 ### Step 2. Read: A Dollar and a Quarter (11 min)
 
-**Do:** This text has a story and an argument in it, so read it twice. Take turns. Stop after "But her cleverest idea wasn't a machine." Then your child rereads the paragraph that begins "She liked to tell women" alone and says what hard work needed to go with it.
+**Do:** This text has a story and an argument in it, so read it twice. Take turns. Stop after "But her cleverest idea wasn't a machine." Then your child rereads the paragraph that begins "She liked to tell women" alone, or hears it again, and says what hard work needed to go with it.
 
 **Say:** "What do you think it was? If you had a factory, what would you need next?" Later: "How is a skill different from a machine?"
 
