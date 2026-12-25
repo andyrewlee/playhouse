@@ -10,8 +10,9 @@ In grade 6 your child picked the single strongest quote. Grade 7 asks for a patt
 
 ## Prep
 
-About 15 minutes.
+About 12 minutes if you print the cards, 15 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-r01-l01-cards-to-cut.pdf), or write them by hand.
 - Read Closing Inventory once and decide what you think the blue ink in the ledgers means.
 - Print the story: it is on the Day 2 worksheet, with the paragraphs numbered 1 to 23. If you copy it out instead, count every new line as one, even a single line of talk or the note in the clipboard.
 - Before your child comes in, leave a grocery receipt, a coffee mug and your keys together on the kitchen table.
@@ -122,7 +123,7 @@ And to such as these, so long as they came about his chambers, he never marked a
 
 **Say:** "At least three cards, from different parts of the story. For each one, tell me what it adds."
 
-**Your child:** "Walt forgave the debts. The ink 'looked new' and every *Paid* was 'exactly alike, as if they had all been written on the same night' (paragraph 12), so he didn't write them as people paid. 'Pay when you can' (paragraph 13) shows he already let people wait. And 'You don't owe me anything... Check the book' (paragraph 15) shows the book says she paid when she never did." A common slip is three cards all from paragraph 12. Say "Those are all one moment. Is there anything later that points the same way?" If they say "So he lied in his own books," agree that the notes aren't true, and ask "Who did it cost, and who did it help? Which line tells you?"
+**Your child:** "Walt forgave the debts. The ink 'looked new' and every *Paid* was 'exactly alike, as if they had all been written on the same night' (paragraph 12), so he didn't write them as people paid. 'Pay when you can' (paragraph 13) shows he already let people wait. And 'You don't owe me anything... Check the book' (paragraph 15) shows the book says she paid when she never did." A common slip is three cards all from paragraph 12. Say "Those are all one moment. Is there anything later that points the same way?" If they say "So he wrote lies in the book," agree that the notes aren't true, and ask "Who did it cost, and who did it help? Which line tells you?"
 
 ### Step 5. Solo: read the ending and make a second case (6 min)
 
