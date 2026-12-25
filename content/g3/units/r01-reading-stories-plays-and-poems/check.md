@@ -5,9 +5,9 @@
 Do the check after lesson 7, over two sittings of about 20 minutes, then two longer ones on other days: about 50 minutes for M3 and 40 for M4. Sit side by side and call it a reading game, not a test.
 
 - **Print:** [the texts your child reads](/printables/g3/printables/checks/g3-r01-check-texts.pdf).
-- **Before you start:** read The Lemonade Plan, the poem Summer Storm and the fable The Crow and the Pitcher (below) yourself, and reread the two Badger and Wren stories from lesson 7. Draw the check picture on a sheet of paper, as described after the story. Stick figures are fine.
-- **Sitting 1 (items 1 to 9):** your child reads The Lemonade Plan with you, taking turns by paragraph, with the check picture beside Chapter 2. Before item 7, read The Crow and the Pitcher aloud. Before item 8, remind your child of the two Badger and Wren titles; you may reread them, but don't retell them. Your child reads alone in item 9.
-- **Sitting 2 (items 10 to 18 and the mixed items):** reread The Lemonade Plan and Summer Storm together first. Your child reads alone in item 18.
+- **Before you start:** read The Lemonade Plan, the poem Summer Storm, the fable The Crow and the Pitcher and the new Badger and Wren story, The Windy Nest, (below) yourself, and reread The Long Nap from lesson 7. Draw the check picture on a sheet of paper, as described after the story. Stick figures are fine.
+- **Sitting 1 (items 1 to 9):** your child reads The Lemonade Plan with you, taking turns by paragraph, with the check picture beside Chapter 2. Before item 7, read The Crow and the Pitcher aloud. For item 8, read The Windy Nest together, taking turns by paragraph. You may reread The Long Nap from lesson 7 too, but don't retell either story. Your child reads alone in item 9.
+- **Sitting 2 (items 10 to 18 and the mixed items):** reread The Lemonade Plan, Summer Storm and The Windy Nest together first. Your child reads alone in item 18.
 - **Sittings 3 and 4 (M3 and M4):** your child reads one new story, as long as the ones on a state test for this grade, and answers and writes without help. Read the directions aloud if they ask, but don't explain the text or a word in it. If it is too long, stop and finish the next day. To score the writing, use Scoring M4, below.
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
 - **Don't say "wrong".** Say "Thanks!" or "Nice thinking!" after each answer.
@@ -72,6 +72,34 @@ A thirsty crow found a tall pitcher with a little water at the bottom. She pushe
 
 The crow looked around and saw a pile of small pebbles. She picked up one pebble and dropped it into the pitcher. Then another, and another. With each pebble, the water rose a little higher. At last it was high enough, and the crow drank until she was no longer thirsty.
 
+### The check series story: Badger and Wren: The Windy Nest
+
+All night long, the fall wind shook the old oak tree. In the morning, Wren's nest lay on the ground in pieces.
+
+"Don't worry," said Badger. "I am a very good builder."
+
+He dug a hole between the roots of the tree. He piled up leaves and mud to make a roof. He worked all morning and forgot about lunch.
+
+"There!" he said. "It is just like my burrow."
+
+Wren looked at the dark little hole. "Thank you," she said in a small voice. She went in. It was warm, but she couldn't see the sky. She came back out.
+
+Badger's ears drooped. "What is wrong with it?"
+
+"Nothing," said Wren. "It is a very good house for a badger."
+
+Badger sat down and thought. He looked at his house. Then he looked at Wren's wings.
+
+"What does a wren's house need?" he asked.
+
+"It has to be high," said Wren. "It has to be small and round, so the wind can't get in. And I have to see the sky."
+
+Badger could not fly, and he could not climb. But he could carry. All afternoon he brought grass, moss and thin twigs to the bottom of the tree, and Wren flew them up, one at a time. When the sun went down, a round new nest sat in the branches.
+
+"Can you see the sky?" Badger called.
+
+"All of it," said Wren. "And I can see your front door, too."
+
 ### The items
 
 1. (RL.3.1) "Why did almost nobody buy lemonade at first? Show me the words." **Answer:** The street was quiet: one car drove by and didn't stop, and Omar says "Nobody comes down our street"; your child points to those sentences.
@@ -81,7 +109,7 @@ The crow looked around and saw a pile of small pebbles. She picked up one pebble
 5. (RL.3.6) "Who is the narrator? How does he see Talia? What do you think of her, and why?" **Answer:** Omar; he thinks she is the bossiest person in the world; then the child's own view with a reason, kept separate from Omar's.
 6. (RL.3.7) Show the check picture. "What does the picture add that the words don't say? How does it show how hot the day is?" **Answer:** One of: the long line, the dog staring at the jug, players fanning red faces, Talia pointing; the huge sun and heat lines make it feel blazing hot.
 7. (RL.3.2) Read The Crow and the Pitcher. "Recount the fable. What is its lesson, and which details show it?" **Answer:** The crow can't reach the water or tip the pitcher, so she drops in pebbles one by one until she can drink. Little by little you can solve a problem, or think of a new way when one doesn't work; she tried two ways first, then dropped pebble after pebble.
-8. (RL.3.9) "Think about The Long Nap and The Deep Water. How are their settings different? How are their plots alike?" **Answer:** Winter at the burrow versus summer at the river; in both, the friends want different things, Wren puts Badger first, and it ends well.
+8. (RL.3.9) Read The Windy Nest together. "Think about this story and The Long Nap. How are their settings different? How are their plots alike?" **Answer:** Fall at the old oak tree versus winter at the burrow; in both, a friend first does what they themselves would like (Badger builds a house like his own, Wren wants to go sledding), then thinks about what the other needs and helps in that way, and it ends well.
 9. (RL.3.10) "Read the poem Summer Storm to me." **Answer:** Reads all three stanzas with help on no more than two words, with expression.
 10. (RL.3.1) "How did Talia and Omar fix their problem? Point to the sentences." **Answer:** They moved the stand three blocks to the park beside the soccer field; your child points to that paragraph.
 11. (RL.3.3) "Talia moved the stand to the park. How did that action change what happened next?" **Answer:** The soccer crowd came, they sold out, raised twelve dollars, gave it to the shelter, met Pickle, and Omar wanted to help next time.
@@ -90,7 +118,7 @@ The crow looked around and saw a pile of small pebbles. She picked up one pebble
 14. (RL.3.6) "How does Omar feel about Talia at the very end? Is that the same as what you think about her?" **Answer:** He still calls her bossy but asks to help with the next plan, so he is warming up; then the child's own view with a reason.
 15. (RL.3.7) Point to Omar in the picture. "What does the picture show about Omar that the words in Chapter 2 don't say?" **Answer:** He is grinning while he pours, so he is having fun, even though he complained in Chapter 1.
 16. (RL.3.2) "What is the central message of The Lemonade Plan? Which key details show it?" **Answer:** When a plan doesn't work, change it and try again (or working hard to help others pays off); nobody came, Talia went where the people were, they sold out and gave the money.
-17. (RL.3.9) "What do both Badger and Wren stories teach about friendship? How are the two themes different?" **Answer:** Both: a good friend thinks about what the other needs. The Long Nap: giving up sledding so Badger can sleep. The Deep Water: being patient while Badger learns to swim.
+17. (RL.3.9) "What do The Windy Nest and The Long Nap both teach about friendship? How are the two themes different?" **Answer:** Both: a good friend thinks about what the other needs. The Long Nap: giving up sledding so Badger can sleep. The Windy Nest: asking what Wren needs and helping with that, not with what Badger would want for himself.
 18. (RL.3.10) "Read the story to me from 'Talia stared at her clipboard' to the end." **Answer:** Reads the part with help on no more than a few words, and it sounds like talking and makes sense.
 
 ### Mixed items

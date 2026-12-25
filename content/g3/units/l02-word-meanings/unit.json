@@ -66,8 +66,8 @@
     },
     {
       "id": "g3-l02-check-07",
-      "prompt": "Mix up word cards for knew, wondered and suspected. Say: 'Put these in order from least sure to most sure, and tell me what each one means.'",
-      "lookFor": "wondered, suspected, knew: no answer yet, a clue makes you think so, completely sure.",
+      "prompt": "Mix up word cards for certainly, possibly and likely. Say: 'Put these in order from least sure to most sure, and tell me what each one means.'",
+      "lookFor": "possibly, likely, certainly: it might be so, there is a good chance, there is no doubt.",
       "ifNotYet": "Revisit g3-l02-l07. Play Know, suspect, wonder on a short walk most days for about a week, then redo this standard's items on a new day.",
       "standards": ["L.3.5.c"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
@@ -102,8 +102,8 @@
     },
     {
       "id": "g3-l02-check-11",
-      "prompt": "Say: 'Grandpa came down with a cold. Look up come in the dictionary, or on the sample page from lesson g3-l02-l04. What does came down with mean? Where did you find it?'",
-      "lookFor": "Started to have an illness; your child finds the phrase in dark print under the main word come.",
+      "prompt": "Say: 'Leaves collect by our back door every fall. Look up collect in the dictionary, or on the sample page from lesson g3-l02-l04. Which meaning fits? How did you find the word?'",
+      "lookFor": "To gather together, not to save things as a hobby; your child tells how the alphabet or the guide words led to collect.",
       "ifNotYet": "Revisit g3-l02-l04. Look up one phrase a day together for about a week (come up with, give up, look after), then redo this standard's items on a new day.",
       "standards": ["L.3.4.d"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
@@ -111,8 +111,8 @@
     },
     {
       "id": "g3-l02-check-12",
-      "prompt": "Say: 'Build a word that means count wrongly. Now build a word that means not able to be washed.'",
-      "lookFor": "miscount; unwashable. Your child says what mis, un and able each add.",
+      "prompt": "Say: 'Build a word that means count wrongly. Now build a word that means not able to be read.'",
+      "lookFor": "miscount; unreadable. Your child says what mis, un and able each add.",
       "ifNotYet": "Revisit g3-l02-l02. Play Word part riddles and build one word a day from a meaning you say for about a week, then redo this standard's items on a new day.",
       "standards": ["L.3.4.b"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
@@ -129,8 +129,8 @@
     },
     {
       "id": "g3-l02-check-14",
-      "prompt": "Say: 'Name a crowded place and a peaceful place you have been. What made each one feel that way?'",
-      "lookFor": "Fitting real places with reasons, such as a crowded train with people standing everywhere, and a peaceful lake where it was quiet.",
+      "prompt": "Say: 'Name a busy place and a cozy place you have been. What made each one feel that way?'",
+      "lookFor": "Fitting real places with reasons, such as a busy market with people buying and calling out, and a cozy corner with a blanket and a lamp.",
       "ifNotYet": "Revisit g3-l02-l06. On outings for about a week, name one describing word that fits the place and say why, then redo this standard's items on a new day.",
       "standards": ["L.3.5.b"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
@@ -147,9 +147,9 @@
     },
     {
       "id": "g3-l02-check-16",
-      "prompt": "Read Where Does Rain Come From? from lesson g3-l02-l04 aloud again. Say: 'Explain how a cloud forms, using the words water vapor and condense.'",
-      "lookFor": "Water vapor rises and cools high in the sky, then condenses into tiny drops of water that crowd together to make a cloud.",
-      "ifNotYet": "Revisit g3-l02-l04. Each day for about a week, notice the water cycle at home (a drying towel, a foggy mirror, a cold glass) and explain it with one passage word, then redo this standard's items on a new day.",
+      "prompt": "Read Where Does Rain Come From? from lesson g3-l02-l04 aloud again. Say: 'After a hot shower, the bathroom mirror is wet, but nobody splashed it. Explain why, using the words water vapor and condense.'",
+      "lookFor": "The hot shower puts water vapor into the air. When the water vapor touches the cool mirror, it condenses into tiny drops of water.",
+      "ifNotYet": "Revisit g3-l02-l04. Each day for about a week, notice the water cycle at home (a drying towel, a puddle, a cold glass) and explain it with one passage word, then redo this standard's items on a new day.",
       "standards": ["L.3.6"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
       "lessons": ["g3-l02-l04"]
