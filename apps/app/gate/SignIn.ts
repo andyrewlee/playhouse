@@ -27,6 +27,16 @@ export interface SignInParts {
 	readonly newCode: () => string
 }
 
+/** Cloudflare's codes for a site whose own email set-up is at fault, whoever is written to. */
+const SITE_FAULTS =
+	/^E_(?:SENDER_|EMAIL_SENDING_NOT_READY|RECIPIENT_NOT_ALLOWED|RECIPIENT_PLAN_RESTRICTED|ACCOUNT_SUSPENDED|DAILY_LIMIT_EXCEEDED)/u
+const isSiteFault = (error: unknown): boolean =>
+	typeof error === "object" &&
+	error !== null &&
+	"code" in error &&
+	typeof error.code === "string" &&
+	SITE_FAULTS.test(error.code)
+
 /** Where to go once signed in: a path on this site, or the app. */
 const pathAfter = (asked: string | null): string => {
 	if (asked === null || !/^\/(?![/\\])/u.test(asked)) return "/"
@@ -166,7 +176,13 @@ export const handleSignIn = async (request: Request, parts: SignInParts): Promis
 		})
 	} catch (error) {
 		console.error("a sign-in code could not be emailed", error)
-		return askEmail(then, 502, "The code couldn't be emailed. Check the address and try again.")
+		return askEmail(
+			then,
+			502,
+			isSiteFault(error)
+				? "This site's email isn't ready to send to you yet, so no code was sent. If the site is yours, its README says what to check."
+				: "The code couldn't be emailed. Check the address and try again.",
+		)
 	}
 	const answer = askCode(then, email)
 	answer.headers.append("set-cookie", cookie)

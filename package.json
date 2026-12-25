@@ -29,8 +29,8 @@
 	"type": "module",
 	"scripts": {
 		"dev": "turbo run build --filter=@playhouse/content --filter=@playhouse/server && env -u npm_execpath node node_modules/alchemy/bin/cli.js dev",
-		"deploy": "turbo run build --filter=@playhouse/content --filter=@playhouse/server && env -u npm_execpath node node_modules/alchemy/bin/cli.js deploy",
-		"destroy": "env -u npm_execpath node node_modules/alchemy/bin/cli.js destroy",
+		"deploy": "bun tools/check-deploy.ts && turbo run build --filter=@playhouse/content --filter=@playhouse/server && env -u npm_execpath node node_modules/alchemy/bin/cli.js deploy --stage production",
+		"destroy": "env -u npm_execpath node node_modules/alchemy/bin/cli.js destroy --stage production",
 		"build": "turbo run build",
 		"test": "turbo run test",
 		"typecheck": "turbo run typecheck && bun run typecheck:stack",

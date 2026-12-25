@@ -1,5 +1,6 @@
 import * as Cloudflare from "@alchemy.run/cloudflare"
 import { customDomain } from "@playhouse/infra/CustomDomain"
+import { mailFrom } from "@playhouse/infra/Mail"
 import { protectInProduction } from "@playhouse/infra/Protection"
 import { headersFile } from "@playhouse/infra/SecurityHeaders"
 import { emailOf } from "@playhouse/family/api"
@@ -41,11 +42,14 @@ export default Alchemy.Stack(
 			Config.withDefault("parent@example.com"),
 			Config.map((email) => emailOf(email) ?? "parent@example.com"),
 		)
-		// the address sign-in codes come from, on a domain set up for Cloudflare's email sending
 		const port = yield* Config.Port("PLAYHOUSE_PORT").pipe(Config.withDefault(1360))
-		const mailFrom = yield* Config.String("PLAYHOUSE_MAIL_FROM").pipe(Config.withDefault(""))
+		const from = yield* mailFrom
 
-		const server = yield* PlayhouseServer.pipe(Effect.provide(PlayhouseServerLive))
+		// the families themselves: their objects go with this worker, so it is never removed by accident
+		const server = yield* PlayhouseServer.pipe(
+			Effect.provide(PlayhouseServerLive),
+			protectInProduction,
+		)
 		// agents waiting for their parent, and the door's clients, grants and tokens (hashed)
 		const oauth = yield* Cloudflare.KV.Namespace("OAuth").pipe(protectInProduction)
 		const secret = yield* Alchemy.Random("SessionSecret").pipe(protectInProduction)
@@ -76,11 +80,11 @@ export default Alchemy.Stack(
 				SESSION_SECRET: secret.text,
 				...limits,
 				...(dev ? { LOCAL_PERSON: owner } : {}),
-				...(mailFrom === ""
+				...(from === undefined
 					? {}
 					: {
-							MAIL_FROM: mailFrom,
-							MAIL: Cloudflare.Email.SendEmail("MAIL", { allowedSenderAddresses: [mailFrom] }),
+							MAIL_FROM: from,
+							MAIL: Cloudflare.Email.SendEmail("MAIL", { allowedSenderAddresses: [from] }),
 						}),
 			},
 			assets: {

@@ -313,7 +313,7 @@ describe("a session", () => {
 })
 
 describe("signing in", () => {
-	const start = (mailed = true) => {
+	const start = (mailed = true, refused?: string) => {
 		const sent: Array<{ readonly to: string; readonly text: string }> = []
 		const kept: Array<AskCode> = []
 		const cookies = new Map<string, string>()
@@ -347,7 +347,16 @@ describe("signing in", () => {
 					},
 					secret: SECRET,
 					mail: mailed
-						? { from: "hi@playhouse.example", mailer: { send: async (mail) => sent.push(mail) } }
+						? {
+								from: "hi@playhouse.example",
+								mailer: {
+									send: async (mail) => {
+										if (refused !== undefined)
+											throw Object.assign(new Error("refused"), { code: refused })
+										sent.push(mail)
+									},
+								},
+							}
 						: undefined,
 					now: Date.now,
 					newCode: () => "012345",
@@ -392,6 +401,17 @@ describe("signing in", () => {
 				Date.now(),
 			),
 		).toMatchObject({ person: "ada@example.com" })
+	})
+
+	test("a code that can't go says whether the address or the site is at fault", async () => {
+		const wordsFor = async (code: string) => {
+			const answer = await start(true, code).post({ email: "ada@example.com" })
+			expect(answer.status).toBe(502)
+			return answer.text()
+		}
+		for (const code of ["E_SENDER_DOMAIN_NOT_AVAILABLE", "E_RECIPIENT_PLAN_RESTRICTED"])
+			expect(await wordsFor(code)).toContain("README")
+		expect(await wordsFor("E_DELIVERY_FAILED")).toContain("Check the address")
 	})
 
 	test("never leads off this site", async () => {

@@ -35,14 +35,21 @@ bun run check                 # format, lint, types, every test
 bun tools/check-agent.ts      # with `dev` running: signs an agent in, changes a lesson, undoes it
 ```
 
-## Deploy it
+## Put it online
 
-```sh
-cp .env.example .env          # the domain, and the address sign-in codes come from
-bun run deploy
-```
+You need Bun and Node as above, a Cloudflare account, and a domain whose DNS is on Cloudflare, because people sign in with a code sent by email from that domain.
 
-People sign in with a code sent by email, so a deployment needs `PLAYHOUSE_MAIL_FROM` on a domain set up for Cloudflare's email sending. Without it the library works and nobody can sign in.
+1. In the Cloudflare dashboard, open **Workers & Pages** once, so the account has its `workers.dev` address. To let any family sign in, choose the Workers Paid plan. On the free plan, Cloudflare sends email only to addresses you have verified in your account, which is enough for one family.
+2. Under **Compute > Email Service > Email Sending**, choose **Onboard Domain** and pick the domain. Cloudflare adds the DNS records. If the domain had no DMARC record, the new one tells the world to refuse mail that doesn't prove it is yours: if you send email from this domain some other way, set it to `p=none` first. On the free plan, also add and verify your own address as a destination address.
+3. Copy `.env.example` to `.env` and fill in two lines: `PLAYHOUSE_MAIL_FROM`, an address on that domain, and `PLAYHOUSE_DOMAIN`, the site's own name, such as `playhouse.example.com`.
+4. Run `bun run deploy`. It checks the settings, builds the course, and asks you to sign in to Cloudflare the first time (**Basic Scopes** are meant to be enough; if Cloudflare refuses something, sign in again with **All Scopes**). Alchemy, the deploy tool, first puts a small Worker of its own in the account to keep its record. Then it shows what it will make for Playhouse and waits for your yes. At the end it prints the address.
+5. Open the address and sign in yourself. If no code comes, the page says whether the address or the site is at fault, and the App worker's logs in the dashboard have Cloudflare's reason. A new domain can take some minutes before it sends.
+
+**What it costs.** Nothing on the free plan, within its daily limits; Playhouse has not been tried within the free plan's 10 milliseconds of work for each request, so if pages answer "exceeded resource limits", you need the paid one. The Workers Paid plan is $5 a month for the account, with 10 million requests and 3,000 emails a month; more emails are $0.35 for each 1,000. The domain is extra. Prices as Cloudflare gave them in December 2026.
+
+**To update it**, get the new version and run `bun run deploy` again. **To go back**, check out the version you had and deploy that. Families' data stays where it is both times.
+
+**To take it down.** `bun run destroy` refuses, because it would delete every family's data. If that is what you want, run `PLAYHOUSE_PROTECT=off bun run deploy` and then `bun run destroy`. There is no backup to put back. Alchemy's own Worker stays in the account. To take only the site's name off, set `PLAYHOUSE_DOMAIN=none` and deploy.
 
 ## Where things are
 

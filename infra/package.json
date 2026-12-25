@@ -6,8 +6,10 @@
 	"exports": {
 		"./Compatibility": "./src/Compatibility.ts",
 		"./CustomDomain": "./src/CustomDomain.ts",
+		"./Mail": "./src/Mail.ts",
 		"./Protection": "./src/Protection.ts",
-		"./SecurityHeaders": "./src/SecurityHeaders.ts"
+		"./SecurityHeaders": "./src/SecurityHeaders.ts",
+		"./Settings": "./src/Settings.ts"
 	},
 	"scripts": {
 		"typecheck": "effect-tsgo tsc --noEmit",
