@@ -156,9 +156,9 @@ Write a two-sentence story your child can read: Meg is a red hen. She can dig. A
 
 ### Flashlight Words (8 min)
 
-**You need:** sight word cards: she, they, are, what, plus see, the, was, he, said, here; tape; a flashlight; a dim room
+**You need:** sight word cards: she, they, are, what, plus see, the, was, he, said, here; tape; a flashlight; a dim room with a clear floor (a night light can stay on)
 
-Tape the ten cards around the room. Two players share one flashlight. On your turn, choose a card, shine the beam on it and read it. Read it right and you take it down and keep it: the four new words are worth 2 points, the old ones 1. Misread it and it stays on the wall for the next player. When the walls are bare, most points wins. Do you grab an easy 1-point word or go for a 2-pointer?
+Tape the ten cards around the room, where your child can reach them. Two players share one flashlight. On your turn, choose a card, shine the beam on it and read it. Read it right and you take it down and keep it: the four new words are worth 2 points, the old ones 1. Misread it and it stays on the wall for the next player. When the walls are bare, most points wins. Do you grab an easy 1-point word or go for a 2-pointer?
 
 ### Heart Word Hopscotch (8 min)
 

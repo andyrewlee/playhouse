@@ -32,7 +32,7 @@ Your child puts on a shadow play in the dark, with sound effects they made thems
 
 - **Day 1: Plan.** They pick a very short story: someone goes somewhere, something happens, they get home. A thunderstorm, a train and a lost dog all work well. They draw three pictures of it, and choose a sound for each one.
 - **Day 2: Make and test.** They cut out the shapes and test each in the beam. What makes a dark shadow? What makes a glow? They find a thing to shake for each sound. If something doesn't work, they change one thing and try again.
-- **Day 3: Show.** Turn off the lamps and start. Afterward the audience asks two questions, "What was shaking when I heard ____?" and "Why was that part dark?", and your child explains.
+- **Day 3: Show.** Turn off the lamps and start. (One small light can stay on behind the audience.) Afterward the audience asks two questions, "What was shaking when I heard ____?" and "Why was that part dark?", and your child explains.
 
 If holding everything at once is too much, you be the hands and let your child be the director.
 

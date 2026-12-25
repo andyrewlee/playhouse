@@ -256,7 +256,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 **How to play**
 
-1. Tape the 8 snap word cards on the wall near your child's bed and turn off the lights.
+1. Tape the 8 snap word cards on the wall near your child's bed and turn off the big light. A night light can stay on.
 2. One player is the lighthouse keeper and holds the flashlight. The other is the reader.
 3. The keeper shines the light on any card and counts to 3. Read it before 3 and you win a point.
 4. After 8 shines, swap jobs.

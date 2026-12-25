@@ -14,7 +14,7 @@ About 9 minutes if you print the cards, 10 if you write them.
 
 - **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-f01-l06-cards-to-cut.pdf), or write them by hand.
 - The Blackout and The Kite (below) in large print, or read from this page, and a pencil.
-- A flashlight, and a room you can darken.
+- A flashlight, and a room you can make dim. Leave a small lamp on if your child sees poorly in the dark or doesn't like it.
 - A reading chart: bars for Readings 1, 2 and 3, a side scale for words correct in one minute from 0 to 200 by 10s, and a box under each bar for an expression score.
 - The expression scale on an index card: 1 = flat, like a list; 2 = some feeling; 3 = voices and pauses fit most of the time; 4 = a storyteller all the way through.
 - Light pencil marks every 10 words in The Blackout, for counting a minute quickly.

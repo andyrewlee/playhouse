@@ -14,7 +14,7 @@ About 10 minutes.
 
 - Read both texts once, then print them in large type, side by side if you can.
 - Sticky notes in two colors: one for Maya's journal, one for the article.
-- A flashlight, a large ball and a small ball, and a room you can darken.
+- A flashlight, a large ball and a small ball, and a room you can make dim. A small lamp can stay on, away from the balls.
 - For the game: 14 index cards. For the pinhole viewer: two sheets of stiff paper, foil, tape and a pin.
 
 ## Questions to ask
@@ -75,7 +75,7 @@ Looking straight at the Sun can badly hurt your eyes, even when most of it is co
 
 ### Step 3. Model: make the Moon's shadow (5 min)
 
-**Do:** Darken the room. You hold the flashlight as the Sun. Your child holds the small ball, the Moon, between the flashlight and the large ball, Earth, until a small shadow falls on the big ball.
+**Do:** Dim the room. You hold the flashlight as the Sun. Your child holds the small ball, the Moon, between the flashlight and the large ball, Earth, until a small shadow falls on the big ball.
 
 **Say:** "How big is the shadow on Earth? Use the article: who sees a total eclipse, and who doesn't?"
 

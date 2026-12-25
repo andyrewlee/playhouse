@@ -134,7 +134,7 @@
       "id": "g4-s02-check-m2",
       "prompt": "Say: 'You want to send a smiley face from your window to your friend's window at night. Explain your code, how the light gets to your friend's eye, and how you'd test and improve it.'",
       "lookFor": "Cuts the picture into squares with a signal for each. Light goes from the flashlight straight to the friend's eye. Tests it with the same picture, counts mistakes and changes one thing.",
-      "ifNotYet": "Revisit g4-s02-l03 and g4-s02-l04. Do it for real across a dark room with a 4 by 4 picture.",
+      "ifNotYet": "Revisit g4-s02-l03 and g4-s02-l04. Do it for real across a dim room with a 4 by 4 picture.",
       "standards": [
         "4-PS4-2",
         "4-PS4-3",

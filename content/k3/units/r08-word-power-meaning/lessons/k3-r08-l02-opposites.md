@@ -93,7 +93,7 @@ On day 2, read the poem once more and let your child shout every second word. Pl
 
 **You need:** the full and empty cups, a cold spoon, a mug of warm water, a cotton ball, a flashlight
 
-Your child closes their eyes and is a touch sensor, like in Step 1. Put one thing in their hand at a time, and they report with both words: "Cold, not hot." "Heavy, not light." "Soft, not hard." Then they are a night-light. Switch the room light off and on: when their sensor says "Dark!", they turn the flashlight on, and when it says "Light!", they turn it off. For a harder round, they line up hot, warm, cool and cold, and find that only the two ends are opposites.
+Your child closes their eyes and is a touch sensor, like in Step 1. Put one thing in their hand at a time, and they report with both words: "Cold, not hot." "Heavy, not light." "Soft, not hard." Then they are a night-light. Switch the room light off and on (if they'd rather not have it dark, cover your lamp with your hand, or call "Night!" and "Day!"): when their sensor says "Dark!", they turn the flashlight on, and when it says "Light!", they turn it off. For a harder round, they line up hot, warm, cool and cold, and find that only the two ends are opposites.
 
 > **Say:** “Beep. You are a sensor. What does your sensor feel: hot or cold? When it gets dark, what do you do? And when it gets light?”
 

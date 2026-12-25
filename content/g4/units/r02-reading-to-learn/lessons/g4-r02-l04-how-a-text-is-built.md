@@ -16,7 +16,7 @@ About 10 minutes.
 - Read Our Moon once, then print it in large type with the four parts clearly separated.
 - Four index cards, one structure on each: Time order, Comparison, Cause and effect, Problem and solution.
 - Highlighters or crayons in four colors, one for each card.
-- A flashlight, an orange or a ball, and a room you can darken.
+- A flashlight, an orange or a ball, and a room you can make dim. A small lamp can stay on, away from the ball.
 - For the game: six to eight short pieces from home, such as a recipe, a cereal box, a news story and a page about two animals.
 
 ## Questions to ask
@@ -83,7 +83,7 @@ In 1969, astronauts became the first people to walk on the Moon. To get there sa
 
 ### Step 5. Act out: why the Moon changes shape (6 min)
 
-**Do:** Darken the room. You hold the flashlight still as the Sun. Your child holds the orange at arm's length, a little above their head, as the Moon and turns slowly in place, so it travels around their head, Earth. They watch how much of the lit side they can see.
+**Do:** Dim the room. You hold the flashlight still as the Sun. Your child holds the orange at arm's length, a little above their head, as the Moon and turns slowly in place, so it travels around their head, Earth. They watch how much of the lit side they can see.
 
 **Say:** "What causes the Moon to look like a crescent sometimes and full other times? Say it as a cause and an effect."
 

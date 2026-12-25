@@ -194,9 +194,9 @@ Clear the ruler, sticky notes and drawings away. Your child works alone first. I
 
 ### Midnight Owl (12 min)
 
-**You need:** a blindfold, crumpled paper, a room with space to sit
+**You need:** a blindfold (or eyes kept shut), crumpled paper, a room with space to sit
 
-The owl sits in the middle, blindfolded, with 5 pounces. The mouse starts at the wall with a sheet of crumpled paper and must reach the owl's side and touch the floor beside it. The mouse must rustle the paper once every time it moves. After any rustle, the owl may point and say "Pounce!" If the finger points straight at the mouse, the owl wins the round. If not, that pounce is gone. Take turns as owl. The first player to win 3 rounds wins. Then cover one of the owl's ears with a hand. What changes?
+The owl sits in the middle, unable to see, with 5 pounces. The mouse starts at the wall with a sheet of crumpled paper and must reach the owl's side and touch the floor beside it. The mouse must rustle the paper once every time it moves. After any rustle, the owl may point and say "Pounce!" If the finger points straight at the mouse, the owl wins the round. If not, that pounce is gone. Take turns as owl. The first player to win 3 rounds wins. Then cover one of the owl's ears with a hand. What changes?
 
 ### Two-Point Touch (8 min)
 

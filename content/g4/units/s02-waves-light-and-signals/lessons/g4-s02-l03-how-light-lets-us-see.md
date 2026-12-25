@@ -183,7 +183,7 @@ Put the box, yarn and drawings out of sight. Problems 3 and 7 are drawings, and 
 
 ### Laser Maze, No Laser (15 min)
 
-**You need:** a flashlight, 2 or 3 small mirrors, a paper target, a few books, a dim room
+**You need:** a flashlight, 2 or 3 small mirrors, a paper target, a few books, a dim room (a small lamp can stay on)
 
 One player sets a target on the wall or a chair and puts a book in the way, so that the flashlight can't reach it directly. The other must light the target with mirrors, without moving the flashlight or the book. Score 3 points for doing it with one mirror and 5 for using two. If you can't in two minutes, the setter scores 3, but only if they can show it's possible. Swap jobs after each round, and play to 10. Keep the beam at table height, away from faces.
 

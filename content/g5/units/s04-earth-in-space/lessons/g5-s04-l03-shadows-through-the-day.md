@@ -107,7 +107,7 @@ What we do know is that one day, more than three thousand years ago, someone sat
 
 ### Step 2. Model: spin the Earth (9 min)
 
-**Do:** Turn on the bare lamp in a dark room. This is the sun. (It's hot, so nobody touches it.) Your child holds the ball with the toothpick standing on it and turns it slowly to the left, counterclockwise as seen from above.
+**Do:** Turn on the bare lamp and turn off the others. This is the sun. (It's hot, so nobody touches it.) Your child holds the ball with the toothpick standing on it and turns it slowly to the left, counterclockwise as seen from above.
 
 **Say:** "Stop when the toothpick has the shortest shadow. What time is it for that toothpick? Now make it sunset. Make it midnight."
 
@@ -175,7 +175,7 @@ If it's sunny, leave the stick outside and go and look at it together after numb
 
 ### What Time Is It, Shadow? (12 min)
 
-**You need:** the stick, a flashlight, a dark room, 5 coins, a bean
+**You need:** the stick, a flashlight, a dim room, 5 coins, a bean
 
 Lay out a row of five coins, from one side of the stick to the other, for 8 in the morning, 10, noon, 2 and 4. Noon sits next to the stick. One player, the sun, holds the flashlight over one of the coins, low at the ends and high in the middle, while the other has their back turned. The sun puts the bean where the tip of the shadow falls, and switches off the light. Now the guesser turns around. With only the stick and the bean to go by, they name the time. An exact answer scores 3, and one coin off scores 1. Or the guesser may say "morning" or "afternoon" and nothing more, for a safe 1 point. First to 10 wins.
 

@@ -184,9 +184,9 @@ Deal five cards each and spread the rest face down. On your turn, ask for a word
 
 ### Flashlight word hunt (8 min)
 
-**You need:** the twelve tricky word cards, a flashlight, a dim room, a timer
+**You need:** the twelve tricky word cards, a flashlight, a dim room with a clear floor, a timer
 
-One player hides the cards around the room while the other waits outside. The hunter gets two minutes with the flashlight. For each card found, the hunter reads it and says a sentence that uses it; if both are right, the hunter keeps it, and if not, the hider keeps it. Then swap jobs. The hider's choice is where to put the hardest words. After both turns, the player holding the most cards wins.
+One player hides the cards around the room while the other waits outside. The hunter gets two minutes with the flashlight. (Leave a small lamp on for anyone who sees poorly in the dark, and hide the cards within the hunter's reach.) For each card found, the hunter reads it and says a sentence that uses it; if both are right, the hunter keeps it, and if not, the hider keeps it. Then swap jobs. The hider's choice is where to put the hardest words. After both turns, the player holding the most cards wins.
 
 ## Connect to life
 

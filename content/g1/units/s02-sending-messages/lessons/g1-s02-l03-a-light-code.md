@@ -21,7 +21,7 @@ Lighthouses are a fine example. Many of them used to look alike from the sea at 
 About 5 minutes.
 
 - A flashlight. If its button is stiff, leave it on and use a hand or a piece of cardboard as a shutter.
-- A room you can make dim.
+- A room you can make dim. It needn't be black: leave a small lamp on if your child sees poorly in the dark or doesn't like it.
 - 4 index cards or slips of paper, and crayons.
 - 2 pillows, and some tape for a "harbor" on the floor.
 - **Safety:** point the light at a wall or at someone's shirt, not at eyes. Flash slowly, about one a second. If anyone in the house has seizures that lights can set off, use a colored card held up and put down instead.
@@ -172,7 +172,7 @@ Keep yesterday's code out of sight. Read each question aloud, and let your child
 
 **You need:** the flashlight, tape, pillows and shoes for rocks, a dim room
 
-Tape a harbor on the floor at one end and scatter soft "rocks" on the way to it. The captain stands at the other end, and may move only when told. The keeper stands behind the harbor and flashes at the captain's shirt or the wall: 1 = one step forward, 2 = turn left, 3 = turn right. Bump a rock and the captain goes back to the start. The keeper gets 15 signals. You can take a long, safe way or a quick way between the rocks, so plan before you flash. Reach the harbor to win, then swap and try to beat the number of signals. Keep the floor clear of anything hard.
+Tape a harbor on the floor at one end and scatter soft "rocks" on the way to it. The captain stands at the other end, and may move only when told. The keeper stands behind the harbor and flashes at the captain's shirt or the wall: 1 = one step forward, 2 = turn left, 3 = turn right. Bump a rock and the captain goes back to the start. The keeper gets 15 signals. You can take a long, safe way or a quick way between the rocks, so plan before you flash. Reach the harbor to win, then swap and try to beat the number of signals. Keep the floor clear of anything hard, and leave a small lamp on so the captain can see the rocks.
 
 ### Window Flash (5 min)
 

@@ -22,7 +22,7 @@ About 6 minutes.
 
 - A flashlight, a cup or a cardboard tube that it fits into, kitchen foil and a rubber band.
 - A pencil with a sharp point. Stay beside your child while they poke the holes, and use a pin only yourself.
-- A room that you can make really dark, and a lamp.
+- A room that you can make dark, and a lamp. If your child is uneasy in the dark or sees poorly in it, leave a door ajar or a night light on: the stars still show.
 - Paper, and a white crayon with dark paper if you have it.
 - Look at the weather. Choose a clear evening this week for ten minutes outdoors with a warm coat. If it's light until after bedtime where you live, try the early morning, or wait for a night when staying up is a treat.
 

@@ -20,7 +20,7 @@ There's a second part to it. Stars aren't all alike. Some give out thousands of 
 
 ## Prep
 
-About 5 minutes, and a room you can make dark.
+About 5 minutes, and a room you can make dim. It needn't be black: leave a small lamp on, well away from the wall you're watching, if your child sees poorly in the dark. Clear the floor.
 
 - 2 flashlights as alike as you can get them, or 2 phones of the same kind. For Step 3, a phone light works best.
 - A piece of card with a square hole cut in it, 2 centimeters on each side.
@@ -47,7 +47,7 @@ About 5 minutes, and a room you can make dark.
 
 ### Step 2. Predict and test: two of the same (8 min)
 
-**Do:** Switch on both flashlights side by side so your child can see that they match. Then one person takes one to the far end of a dark hallway while the other stays close. Point both at the wall or the ceiling near your child, not at anybody's eyes.
+**Do:** Switch on both flashlights side by side so your child can see that they match. Then one person takes one to the far end of a dim hallway while the other stays close. Point both at the wall or the ceiling near your child, not at anybody's eyes.
 
 **Say:** "Before I turn it on: which will look brighter? Now, did I change the flashlight?"
 
@@ -177,9 +177,9 @@ Flashlights and passage go away. A curtain can stay open, but remind your child 
 
 ### Star Liar (12 min)
 
-**You need:** a dark room, 2 flashlights of different strength (or one with a tissue taped over it), a hallway, 5 coins for each player
+**You need:** a dim room, 2 flashlights of different strength (or one with a tissue taped over it), a hallway, 5 coins for each player
 
-One player is the sky. In the dark, they set the two lights at any two distances they like, pointed at the ceiling, and turn them on. The other player, the astronomer, sees only the spots of light or the glow, and bets 1 to 3 coins on which light is closer. Then the sky shows how it was done. If the astronomer is right, they win the bet; if they're fooled, they lose it. The sky wants to make a weak light look strong, so where should it go? Switch places after each round. The game ends when someone has 10 coins or none.
+One player is the sky. While the other looks away, they set the two lights at any two distances they like, pointed at the ceiling, and turn them on. The other player, the astronomer, sees only the spots of light or the glow, and bets 1 to 3 coins on which light is closer. Then the sky shows how it was done. If the astronomer is right, they win the bet; if they're fooled, they lose it. The sky wants to make a weak light look strong, so where should it go? Switch places after each round. The game ends when someone has 10 coins or none.
 
 ### Sun and Speck (8 min)
 

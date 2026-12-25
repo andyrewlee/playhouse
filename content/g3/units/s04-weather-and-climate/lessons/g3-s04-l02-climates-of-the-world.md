@@ -63,7 +63,7 @@ About 8 minutes.
 
 ### Step 3. Test: straight and slanted (10 min)
 
-**Do:** Darken the room. Shine the light straight down. Your child traces the brightest spot and counts the squares it covers. Then tip the flashlight to a slant, keep it the same distance from the paper, and trace and count again.
+**Do:** Dim the room. (A small lamp can stay on.) Shine the light straight down. Your child traces the brightest spot and counts the squares it covers. Then tip the flashlight to a slant, keep it the same distance from the paper, and trace and count again.
 
 **Say:** "What did we change? What did we keep the same? Where is the light brighter?"
 

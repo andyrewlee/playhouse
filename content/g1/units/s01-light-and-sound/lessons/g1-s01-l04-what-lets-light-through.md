@@ -23,7 +23,7 @@ Most things do more than one. Foil blocks light *and* reflects it. A window lets
 
 ## Prep
 
-About 5 minutes, in a room you can make dim.
+About 5 minutes, in a room you can make dim. A small lamp can stay on.
 
 - A flashlight, and a plain wall or a sheet of white paper taped up.
 - To test: a clear plastic cup or a clear food bag, wax or baking paper, a sheet of tissue paper, a piece of cardboard, a wooden spoon, kitchen foil, and a small mirror.

@@ -13,13 +13,13 @@ Information texts are full of words your child has never met: orbit, crater, nec
 About 8 minutes.
 
 - Copy or print The Moon (below) in large type, and lightly underline reflects, orbit, sliver, phase and craters.
-- Find a flashlight, a small mirror and a ball, and check that one room can get fairly dark.
+- Find a flashlight, a small mirror and a ball, and check that one room can get fairly dim. A small lamp can stay on.
 - Set out paper, crayons, sticky notes and a pencil.
 - On a sticky note, write the three clue questions: What words are near it? What is it compared to? Does my meaning make sense?
 
 ## Questions to ask
 
-- **Warm-up:** In the dark room, shine the flashlight on the ball. "Is the ball glowing all by itself? What is really happening?"
+- **Warm-up:** In the dim room, shine the flashlight on the ball. "Is the ball glowing all by itself? What is really happening?"
 - **Ask, don't tell:** At each underlined word, don't explain it. Point to the clue-question sticky note: "Which question helps here? What do you think it means?" Then: "Put your meaning in the sentence. Does it make sense?"
 - **If your child is stuck:** Read the sentence before and the sentence after, slowly. Ask a smaller question: "What does sunlight do when it hits the Moon?" or "What is the sliver like?"
 - **When they get it right:** "Show me the clue that gave it away." Then ask them to use the word about something at home: "What in our house reflects light?"
@@ -43,7 +43,7 @@ There is no air to breathe on the Moon. The people who went to the Moon had to w
 
 ### Step 1. Hook: is the ball glowing? (3 min)
 
-**Do:** Darken the room. Shine the flashlight at the mirror so a spot of light lands on the wall. Then shine it on the ball.
+**Do:** Dim the room. Shine the flashlight at the mirror so a spot of light lands on the wall. Then shine it on the ball.
 
 **Say:** "Look, the ball is bright. Is it making its own light, like the flashlight?"
 
