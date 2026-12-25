@@ -87,79 +87,125 @@
         "type": "order",
         "say": "Put the steps for testing a first guess in order.",
         "items": [
-          {"text": "Make a first guess from clues and rate how sure you are."},
-          {"text": "Put the guess in the sentence and reread."},
-          {"text": "Try the guess everywhere the word appears."},
-          {"text": "Check a dictionary or glossary."},
-          {"text": "Keep, adjust or replace your meaning."}
+          {"text": "Make a guess from the clues, and rate how sure you are."},
+          {"text": "Reread the sentence with your guess in it."},
+          {"text": "Try the guess wherever else the word appears."},
+          {"text": "Compare it with a dictionary entry."},
+          {"text": "Keep it, adjust it or replace it."}
         ],
-        "hints": ["You need a guess before you can test it. What comes first?", "Test in the text before you open the dictionary, and decide only at the end."],
-        "praise": "Yes. Guess, test in the text, check a reference, then decide."
+        "hints": [
+          "What do you need before there is anything to test?",
+          "Do you test in the text first, or go straight to the book? When can you decide?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Rafi knows script as the lines an actor reads. Then he reads: The stone's message was carved in three scripts: hieroglyphs, Demotic and Greek. Which meaning fits here?",
-        "options": [{"text": "the lines that actors learn for a play"}, {"text": "a system of written signs, a way of writing"}, {"text": "a set of instructions for a computer"}],
-        "answer": 1,
-        "hints": ["Put the actor meaning in the sentence. Were actors carving lines into a stone?", "Hieroglyphs, Demotic and Greek are three ways of writing. Which choice says that?"],
-        "praise": "Right. You tested the meaning you knew and found a better one."
-      },
-      {
-        "type": "choose",
-        "say": "Maya guessed that decipher means to destroy. Test it: For more than 1,400 years, no one could decipher hieroglyphs, though scholars studied the signs closely. What went wrong?",
-        "options": [{"text": "Destroy doesn't fit. Scholars were studying the signs, so decipher means to work out the meaning of a code or hard writing."}, {"text": "Destroy fits, because the stone was broken at the corners."}, {"text": "The guess was right, because scholars wanted to get rid of the signs."}],
+        "say": "Rafi knows \"novel\" as a long storybook. Now he reads, \"Champollion's approach was novel: nobody had compared the two names before.\" Which meaning passes the test?",
+        "options": [
+          {"text": "new and unlike anything before"},
+          {"text": "long and full of characters"},
+          {"text": "made up and not true"},
+          {"text": "slow and very careful"}
+        ],
         "answer": 0,
-        "hints": ["Put destroy in the sentence. Were scholars trying to destroy the signs?", "Scholars studied the signs closely but couldn't read them. What were they trying to do?"],
-        "praise": "Yes. The guess failed the test, so you replaced it."
+        "hints": [
+          "Put \"a long storybook\" into the sentence. Does it fit?",
+          "What does the part after the colon tell you about the approach?"
+        ]
       },
       {
         "type": "choose",
-        "say": "If Champollion was right, the names Ptolemy and Cleopatra should share the signs for p, o and l. They did, and the match corroborated his idea. What does corroborated mean?",
-        "options": [{"text": "proved wrong"}, {"text": "kept secret"}, {"text": "supported or confirmed"}],
+        "say": "Maya guesses that \"decipher\" means \"copy.\" She tests it: \"Scholars could copy the signs perfectly, but for 1,400 years no one could decipher them.\" What should she do?",
+        "options": [
+          {"text": "Keep the guess, because scholars did copy the signs."},
+          {"text": "Replace it, because they could copy the signs but not decipher them."},
+          {"text": "Give up, because the sentence has no clue in it."},
+          {"text": "Keep the guess, because \"copy\" is in the sentence."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What could the scholars do? What could they not do?",
+          "Can one word mean both of those things?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "\"Two neighbors corroborated her story: they had seen the same red truck at the same time.\" What does \"corroborated\" mean?",
+        "options": [
+          {"text": "repeated a rumor about"},
+          {"text": "backed up with evidence"},
+          {"text": "found a mistake in"},
+          {"text": "listened politely to"}
+        ],
+        "answer": 1,
+        "hints": [
+          "What did the neighbors see? How does that change how much you believe her?",
+          "Would it be the same word if they had seen a blue truck?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is a hypothesis, and not just an assumption?",
+        "options": [
+          {"text": "Of course the plant died because of the heat."},
+          {"text": "Everyone knows that this plant needs shade."},
+          {"text": "Maybe heat killed it. I'll put two more in the sun and two in the shade to see."},
+          {"text": "It must have been the heat, so there's no need to check."}
+        ],
         "answer": 2,
-        "hints": ["Was the match good news or bad news for Champollion's idea?", "The signs matched, just as he predicted. What does evidence that matches a prediction do?"],
-        "praise": "Right. The matching signs supported his hypothesis."
+        "hints": [
+          "Which speakers have already made up their minds?",
+          "Which one has a plan that could prove the idea wrong?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Some academic words are useful in many subjects. Others belong mostly to one. Sort them.",
-        "bins": [{"text": "Useful in many subjects"}, {"text": "Mostly one subject"}],
+        "say": "Would you meet the word in many school subjects, or mostly in one?",
+        "bins": [{"text": "Many subjects"}, {"text": "Mostly one"}],
         "items": [
-          {"text": "hypothesis", "bin": 0},
-          {"text": "assumption", "bin": 0},
-          {"text": "significant", "bin": 0},
-          {"text": "corroborate", "bin": 0},
-          {"text": "hieroglyph", "bin": 1},
           {"text": "cartouche", "bin": 1},
+          {"text": "evidence", "bin": 0},
+          {"text": "significant", "bin": 0},
+          {"text": "isotope", "bin": 1},
           {"text": "pharaoh", "bin": 1},
-          {"text": "papyrus", "bin": 1}
+          {"text": "conclusion", "bin": 0},
+          {"text": "assumption", "bin": 0},
+          {"text": "stanza", "bin": 1}
         ],
-        "hints": ["Could you use the word in science, history and English class? Then it is useful in many subjects.", "Hieroglyph, cartouche, pharaoh and papyrus are mostly about ancient Egypt."],
-        "praise": "Great sorting. General words travel; subject words stay mostly at home."
+        "hints": [
+          "Could a science teacher, a history teacher and an English teacher all use it in the same week?",
+          "Can you name the one subject that it belongs to?"
+        ]
       },
       {
         "type": "choose",
-        "say": "For centuries, scholars made a mistaken assumption: that every hieroglyph was a picture of an idea and never stood for a sound. What is an assumption?",
-        "options": [{"text": "something believed to be true without proof"}, {"text": "a fact that has been carefully proved"}, {"text": "a kind of ancient alphabet"}],
-        "answer": 0,
-        "hints": ["Was the scholars' belief right or wrong? Had they checked it?", "They believed it for centuries without proving it. Which choice describes that?"],
-        "praise": "Yes. An assumption is believed without being checked, and this one was wrong."
-      },
-      {
-        "type": "choose",
-        "say": "Champollion showed that many hieroglyphs are phonetic. In Ptolemy's name, the sign of a lion stood for the sound l. What does phonetic mean?",
-        "options": [{"text": "showing an animal"}, {"text": "standing for a sound of speech"}, {"text": "very old and hard to read"}],
+        "say": "\"The Portuguese alphabet is largely phonetic, so a learner can read a new word aloud.\" What does \"phonetic\" mean?",
+        "options": [
+          {"text": "easy to write by hand"},
+          {"text": "matching signs with sounds"},
+          {"text": "used on telephones"},
+          {"text": "shared by several countries"}
+        ],
         "answer": 1,
-        "hints": ["What did the lion sign stand for in the name?", "The lion stood for the sound l. Phon means sound, as in telephone."],
-        "praise": "Right. Phonetic signs stand for sounds."
+        "hints": [
+          "The learner has never seen the word before. How can they say it?",
+          "What do \"telephone,\" \"phonics\" and \"phonetic\" have to do with one another?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Your first guess for significant is large in size. Test it: The decipherment was significant, because scholars could at last read thousands of Egyptian texts. Which meaning passes the test?",
-        "options": [{"text": "large in size"}, {"text": "made of stone"}, {"text": "important, with a big effect"}],
-        "answer": 2,
-        "hints": ["Was the decipherment big like a building, or big in what it led to?", "It let scholars read thousands of texts. What does that make it?"],
-        "praise": "Yes. You adjusted your guess: significant means important."
+        "say": "Your first guess for \"significant\" is \"large in size.\" Which sentence shows that the guess needs to be adjusted?",
+        "options": [
+          {"text": "A significant part of the field was under water."},
+          {"text": "The builders left a significant gap under the door."},
+          {"text": "A significant crowd had gathered by noon."},
+          {"text": "The tiny scratch was significant: it proved who had made the vase."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Put \"large in size\" into each sentence. Where does it survive?",
+          "Which thing is small, but still matters a great deal?"
+        ]
       },
       {"type": "done", "say": "You tested your guesses like a scientist and used academic words like a historian!", "offscreen": "Add two words to the word log this week that your child chose on their own, each marked G or S, with a word family and a new sentence."}
     ]

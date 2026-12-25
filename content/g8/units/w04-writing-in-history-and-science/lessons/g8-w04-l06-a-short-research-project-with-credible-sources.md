@@ -6,7 +6,7 @@ Your child will carry out a short research project to answer a question about hi
 
 ## Why it matters
 
-Research in history and science isn't copying a page from the first website a search turns up. It means asking a question small enough to answer, finding sources that deserve trust, checking them against each other, and keeping track of whose idea is whose. It also means noticing that a good answer raises better questions. Your child met these skills in unit W03. Here they use them on a history and science question, where a museum curator, a historian and a company selling coolers may all tell the story differently.
+Research in history and science isn't copying a page from the first website a search turns up. It means asking a question small enough to answer, finding sources that deserve trust, checking them against each other, and keeping track of whose idea is whose. It also means noticing that a good answer raises better questions. Your child met these skills in the unit on research, discussion and presentation. Here they use them on a history and science question, where a museum curator, a historian and a company selling coolers may all tell the story differently.
 
 ## Prep
 

@@ -78,74 +78,130 @@
       {"type": "show", "say": "Verbal irony says one thing and means another. A pun uses one word to mean two things at once. Look at the situation, and listen for the double meaning.", "show": {"text": "Irony: do the words match the situation? Pun: which word has two meanings, or sounds like another word?"}},
       {
         "type": "choose",
-        "say": "Rain poured onto the picnic tables, and the hot dogs floated in their buns. What lovely weather for a picnic, Dev said. What does Dev really mean?",
-        "options": [{"text": "He loves picnics in the rain."}, {"text": "The weather is terrible for a picnic."}, {"text": "He wants more hot dogs."}],
+        "say": "The elevator had been stuck for two hours. \"Take your time,\" Rosa called to the repair crew. \"I was hoping to miss the wedding.\" What does Rosa really mean?",
+        "options": [
+          {"text": "She is glad to have a reason to stay away."},
+          {"text": "She badly wants to get out in time."},
+          {"text": "She thinks that the crew is working too fast."},
+          {"text": "She has forgotten what day the wedding is."}
+        ],
         "answer": 1,
-        "hints": ["What is the weather really like?", "Floating hot dogs and pouring rain. Do Dev's words match the situation?"],
-        "praise": "Yes. His words say the opposite of the situation. That's verbal irony."
+        "hints": [
+          "Would most people hope to miss a wedding?",
+          "What is happening to Rosa? Do her words match it?"
+        ]
       },
       {
         "type": "choose",
         "say": "Which sentence is a pun?",
-        "options": [{"text": "The baker quit because he couldn't make enough dough."}, {"text": "The baker woke at four every morning to make bread."}, {"text": "The bread was as hard as a brick."}],
-        "answer": 0,
-        "hints": ["Look for one word that could mean two things at once.", "Dough is what bread is made from. What else do people call dough?"],
-        "praise": "Right. Dough means bread mix and, as slang, money."
+        "options": [
+          {"text": "The bread was so hard that you could have built a house with it."},
+          {"text": "The baker quit because he couldn't make enough dough."},
+          {"text": "\"What a lovely loaf,\" she said, holding up a black brick."},
+          {"text": "The baker's shop burned down on the day of the bread festival."}
+        ],
+        "answer": 1,
+        "hints": [
+          "One of these exaggerates, one is a person being ironic and one is an event. Which is left?",
+          "Which sentence has a word that means two things at the same moment?"
+        ]
       },
       {
         "type": "choose",
-        "say": "I used to be a banker, but I lost interest. What two meanings of interest make this a pun?",
-        "options": [{"text": "a bank's building and a bank's workers"}, {"text": "a hobby and a sport"}, {"text": "money a bank pays on savings, and the feeling of wanting to know more"}],
-        "answer": 2,
-        "hints": ["What does a bank pay you for keeping your money there?", "Lost interest also means stopped caring. Which choice gives both meanings?"],
-        "praise": "Yes. The pun works because both meanings fit a banker."
+        "say": "\"I used to be a banker, but I lost interest.\" What must a listener know to get the joke?",
+        "options": [
+          {"text": "That bankers are often bored, and that boredom is funny"},
+          {"text": "That \"banker\" can also mean a person who builds river banks"},
+          {"text": "That the speaker was fired for losing the bank's money"},
+          {"text": "That \"interest\" is both a feeling and money that a bank pays"}
+        ],
+        "answer": 3,
+        "hints": [
+          "Which word fits both halves of the sentence?",
+          "What does a bank pay you when you leave money there? What do you lose when you get bored?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Sort each line: verbal irony, a pun, or a literal statement that means exactly what it says.",
-        "bins": [{"text": "Verbal irony"}, {"text": "Pun"}, {"text": "Literal statement"}],
-        "items": [
-          {"text": "Great, another flat tire, Mom sighed.", "bin": 0},
-          {"text": "After the 7 to 0 loss, the coach said, Well, that went smoothly.", "bin": 0},
-          {"text": "The scarecrow won an award because he was outstanding in his field.", "bin": 1},
-          {"text": "A bicycle can't stand on its own because it is two-tired.", "bin": 1},
-          {"text": "The tire was flat, so Mom called a tow truck.", "bin": 2},
-          {"text": "The scarecrow stood in the middle of the cornfield.", "bin": 2}
+        "say": "What kind of irony is it, or is it none?",
+        "bins": [
+          {"text": "Sarcasm, sharp and mocking"},
+          {"text": "Understatement, making it sound small"},
+          {"text": "Situational, an event and not a remark"},
+          {"text": "No irony"}
         ],
-        "hints": ["Is the speaker unhappy but saying something nice? That is irony. Is a word doing double duty? That is a pun.", "Two-tired sounds like too tired. Outstanding in his field is both excellent and standing out in a field."],
-        "praise": "Great sorting. You heard the irony and the double meanings."
+        "items": [
+          {"text": "\"Nice parking,\" Mom said, looking at the car on the lawn.", "bin": 0},
+          {"text": "The unbreakable phone cracked on its first day.", "bin": 2},
+          {"text": "\"It's raining,\" said Dev, opening his umbrella.", "bin": 3},
+          {"text": "The fire station burned down.", "bin": 2},
+          {"text": "\"Bit of a breeze,\" said Grandpa, beside the barn with no roof.", "bin": 1},
+          {"text": "\"I'm not exactly a natural,\" she said, after failing a third time.", "bin": 1}
+        ],
+        "hints": [
+          "Did somebody say it, or did it happen?",
+          "If somebody said it, do the words say the opposite, make it sound smaller or simply tell the truth?"
+        ]
       },
       {
         "type": "choose",
-        "say": "The tornado tore the roof off the barn and flipped the tractor. Grandpa looked around and said, Bit of a breeze last night. Why does Grandpa say it this way?",
-        "options": [{"text": "He uses understatement, making a disaster sound tiny, which shows how big it was and how calm he is."}, {"text": "He thinks the storm was small."}, {"text": "He did not see the damage."}],
+        "say": "Mark Twain is said to have written, \"The report of my death was an exaggeration.\" Why is this funny?",
+        "options": [
+          {"text": "He treats a completely false report as if it were only a little too strong."},
+          {"text": "He thought that the newspaper had been too polite."},
+          {"text": "He had been very ill, and the newspaper made it sound worse."},
+          {"text": "He uses a word that sounds like another word."}
+        ],
         "answer": 0,
-        "hints": ["Is a breeze bigger or smaller than a tornado?", "Grandpa can see the roof and the tractor. So is he serious, or making it sound smaller on purpose?"],
-        "praise": "Right. Understatement is a kind of verbal irony."
+        "hints": [
+          "Can a person be a little bit dead?",
+          "What would a plain, serious answer to the report have been?"
+        ]
       },
       {
         "type": "choose",
-        "say": "In Romeo and Juliet, Mercutio has just been badly wounded. He says: Ask for me tomorrow, and you shall find me a grave man. What is the pun?",
-        "options": [{"text": "There is no pun; he means he will be serious tomorrow."}, {"text": "Grave means serious, and a grave is where a dead person is buried."}, {"text": "Grave means very tall."}],
-        "answer": 1,
-        "hints": ["Mercutio is badly hurt. What might happen to him by tomorrow?", "A grave man is a serious man. Where else might Mercutio be tomorrow?"],
-        "praise": "Yes. Even while dying, Mercutio makes a joke with two meanings."
+        "say": "In Romeo and Juliet, Mercutio has been badly wounded. He says, \"Ask for me tomorrow, and you shall find me a grave man.\" What does the pun show about him?",
+        "options": [
+          {"text": "He knows that he is dying, and he still jokes about it."},
+          {"text": "He has decided to stop making jokes from now on."},
+          {"text": "He is asking his friends to visit him tomorrow."},
+          {"text": "He doesn't understand how badly he is hurt."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What are the two meanings of \"grave\"? Which one does he expect to be true tomorrow?",
+          "What kind of person plays with words at a time like this?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which one is verbal irony, not situational irony?",
-        "options": [{"text": "The fire station burned down."}, {"text": "The spelling bee trophy had a spelling mistake on it."}, {"text": "Looking at the messy room, Dad said, I see you've been cleaning all day."}],
+        "say": "In which one is a person using verbal irony?",
+        "options": [
+          {"text": "A spelling trophy arrived with a spelling mistake on it."},
+          {"text": "A lifeguard had to be pulled out of the pool."},
+          {"text": "\"I see you've been busy,\" said Dad, stepping over Sam on the couch."},
+          {"text": "\"I've been cleaning since noon,\" said Sam, holding up the mop."}
+        ],
         "answer": 2,
-        "hints": ["Verbal irony is something a person says. Situational irony is something that happens.", "Which choice has a person speaking words that don't match what they see?"],
-        "praise": "Right. Dad's words are verbal irony; the other two are events."
+        "hints": [
+          "Which ones are things that happened, and not things that somebody said?",
+          "Of the two speakers, whose words don't match what we see?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Mia texts: Oh sure, I LOVE waiting an hour for the bus in the snow. How can you tell Mia is being ironic?",
-        "options": [{"text": "She always likes the snow."}, {"text": "Waiting an hour in the snow is miserable, and the capital letters exaggerate, so love means the opposite."}, {"text": "She asked a question."}],
+        "say": "A text reads, \"Great game last night.\" What would you need to know before you decide whether it is ironic?",
+        "options": [
+          {"text": "How many words are in the message"},
+          {"text": "What happened in the game, and to whom"},
+          {"text": "Whether the sender likes to send texts"},
+          {"text": "What kind of phone it was sent from"}
+        ],
         "answer": 1,
-        "hints": ["Would most people enjoy waiting an hour in the snow?", "Look at the capital letters and the words oh sure. Do they make love sound sincere or exaggerated?"],
-        "praise": "Yes. The situation and the exaggeration give the irony away."
+        "hints": [
+          "In which situation would the sender mean it? In which would they mean the opposite?",
+          "You can't hear a voice in a text. What else could tell you?"
+        ]
       },
       {"type": "done", "say": "You caught the irony and explained the double meanings!", "offscreen": "Listen for one ironic comment or pun at home or on TV today, and explain what it really means."}
     ]

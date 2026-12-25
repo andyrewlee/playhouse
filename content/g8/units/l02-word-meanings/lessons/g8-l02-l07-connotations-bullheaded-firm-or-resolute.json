@@ -81,73 +81,121 @@
       {"type": "show", "say": "Words can share a denotation, a dictionary meaning, and still carry very different connotations, or feelings. Context can change the feeling too.", "show": {"text": "bullheaded, willful, firm, persistent, resolute: same idea, from insult to praise."}},
       {
         "type": "choose",
-        "say": "All of these mean sticking to what you have decided. Which word is a compliment in a speech honoring a firefighter who kept searching a burning building until everyone was out?",
-        "options": [{"text": "bullheaded"}, {"text": "resolute"}, {"text": "pigheaded"}],
+        "say": "You are writing a speech to honor a firefighter who kept searching until everyone was out. Which word belongs in it?",
+        "options": [
+          {"text": "obstinate"},
+          {"text": "resolute"},
+          {"text": "willful"},
+          {"text": "bullheaded"}
+        ],
         "answer": 1,
-        "hints": ["Two choices compare the firefighter to an animal that won't listen. Would that honor someone?", "Which word means admirably determined?"],
-        "praise": "Yes. Resolute praises determination."
+        "hints": [
+          "All four say that the firefighter wouldn't stop. Which ones also say that they wouldn't listen?",
+          "How would the firefighter's family feel when they heard each one?"
+        ]
       },
       {
         "type": "order",
-        "say": "These words all mean not changing your mind. Put them in order from most negative to most positive.",
+        "say": "Put these in order from the most negative to the most positive. All of them mean \"not changing your mind.\"",
         "items": [{"text": "bullheaded"}, {"text": "firm"}, {"text": "resolute"}],
-        "hints": ["Which word is an insult? Which is a compliment?", "Firm sits in the middle: it just means not changing, with little feeling either way."],
-        "praise": "Great. You lined them up by feeling."
+        "hints": [
+          "Which one compares a person to an animal that won't listen?",
+          "Which one mostly states a fact, with little feeling either way?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Each pair has a similar meaning. Sort each word by its usual feeling when it describes a person.",
-        "bins": [{"text": "Positive"}, {"text": "Negative"}],
+        "say": "Each pair shares a fact. What feeling does each word usually carry?",
+        "bins": [{"text": "Praises"}, {"text": "Criticizes"}],
         "items": [
           {"text": "renowned", "bin": 0},
-          {"text": "steadfast", "bin": 0},
-          {"text": "spirited", "bin": 0},
-          {"text": "notorious", "bin": 1},
+          {"text": "thrifty", "bin": 0},
           {"text": "obstinate", "bin": 1},
+          {"text": "cheap", "bin": 1},
+          {"text": "notorious", "bin": 1},
+          {"text": "spirited", "bin": 0},
+          {"text": "steadfast", "bin": 0},
           {"text": "unruly", "bin": 1}
         ],
-        "hints": ["The pairs are renowned and notorious (famous), steadfast and obstinate (not giving up), spirited and unruly (full of energy).", "Notorious means famous for something bad. Unruly means full of energy and out of control."],
-        "praise": "Great sorting. Same idea, different feelings."
+        "hints": [
+          "Famous, sticking to it, spending little, full of energy. Which two words go with each idea?",
+          "Which word of each pair would you want in a letter about you?"
+        ]
       },
       {
         "type": "choose",
-        "say": "The persistent salesman called six times during dinner, even after we said no. Is persistent positive or negative here?",
-        "options": [{"text": "Positive: here it means admirably determined."}, {"text": "Negative: here it means annoyingly refusing to stop."}, {"text": "Neither: here it means quiet."}],
-        "answer": 1,
-        "hints": ["How would the family feel about six calls during dinner?", "The context makes the word annoying, even though persistent is often a compliment."],
-        "praise": "Right. The context changed the word's feeling."
-      },
-      {
-        "type": "choose",
-        "say": "Headline A: Mayor stands firm on park plan. Headline B: Mayor refuses to budge on park plan. Which headline is friendlier to the mayor?",
-        "options": [{"text": "Headline A, because stands firm sounds steady and principled."}, {"text": "Headline B, because refuses to budge sounds strong and wise."}, {"text": "Both are equally friendly, because the facts are the same."}],
-        "answer": 0,
-        "hints": ["The facts are the same. Which words carry the feeling?", "Refuses to budge sounds like a stuck mule. Stands firm sounds like a person with strong values."],
-        "praise": "Yes. Same facts, different feeling."
-      },
-      {
-        "type": "choose",
-        "say": "A company announces that it is rightsizing and 200 workers will lose their jobs. Why would it choose rightsizing instead of firing?",
-        "options": [{"text": "It means hiring more workers."}, {"text": "It is the only legal word for losing a job."}, {"text": "It makes cutting jobs sound sensible and less painful."}],
+        "say": "In which sentence is \"persistent\" a criticism?",
+        "options": [
+          {"text": "Her persistent practice won her a place in the orchestra."},
+          {"text": "The persistent scientist ran the test two hundred times."},
+          {"text": "The persistent caller rang six times during dinner."},
+          {"text": "A persistent friend finally got him to see a doctor."}
+        ],
         "answer": 2,
-        "hints": ["What actually happens to the 200 workers?", "Right sounds correct and reasonable. Is that how the workers would describe losing their jobs?"],
-        "praise": "Right. That's a euphemism, and you saw what it was hiding."
+        "hints": [
+          "What did the persistence lead to in each one?",
+          "Who is glad about it, and who wishes it would stop?"
+        ]
       },
       {
         "type": "choose",
-        "say": "You are writing a reference for Omar, who practiced the violin every day for two years until he made the youth orchestra. Which word fits best?",
-        "options": [{"text": "persistent"}, {"text": "bullheaded"}, {"text": "willful"}],
+        "say": "Headline A: \"Mayor stands firm on park plan.\" Headline B: \"Mayor refuses to budge on park plan.\" Which statement is true?",
+        "options": [
+          {"text": "Both report the same fact, but A admires the mayor and B doesn't."},
+          {"text": "A is a fact, and B is a lie."},
+          {"text": "B is fairer, because it uses a more exact word."},
+          {"text": "They report different facts, so both can be right."}
+        ],
         "answer": 0,
-        "hints": ["A reference is meant to praise. Which word sounds admiring?", "Bullheaded and willful suggest foolish or selfish stubbornness."],
-        "praise": "Yes. Persistent praises Omar's steady effort."
+        "hints": [
+          "What did the mayor do in A? What did the mayor do in B?",
+          "Picture someone standing firm, and then something that won't budge. What do you see?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which word describes someone who insists on doing what they want, even when told not to, and sounds disapproving?",
-        "options": [{"text": "resolute"}, {"text": "persistent"}, {"text": "willful"}],
-        "answer": 2,
-        "hints": ["Which word suggests ignoring other people to get your own way?", "Resolute and persistent usually praise. The disapproving one is about getting your own will."],
-        "praise": "Right. Willful carries a disapproving connotation."
+        "say": "A company says, \"We are rightsizing our team.\" Two hundred people lose their jobs. What does the euphemism do?",
+        "options": [
+          {"text": "It gives a more exact number than the plain word."},
+          {"text": "It warns the workers in a kind and honest way."},
+          {"text": "It says something false, because no one was fired."},
+          {"text": "It turns the reader's eye from the people to the company's good sense."}
+        ],
+        "answer": 3,
+        "hints": [
+          "What plain word is hiding under \"rightsizing\"?",
+          "What does the word \"right\" suggest about the decision?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is the most neutral?",
+        "options": [
+          {"text": "Greedy developers bulldozed the beloved old park."},
+          {"text": "Developers rescued a worn-out lot from neglect."},
+          {"text": "Developers finally tidied up the old park."},
+          {"text": "Developers cleared the park to build 40 apartments."}
+        ],
+        "answer": 3,
+        "hints": [
+          "In which ones can you tell what the writer thinks?",
+          "Which one would both the developers and the neighbors accept as true?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A friend wrote about Riley, \"Riley was bossy and told everyone what to do.\" You saw the same thing, and you were glad that somebody took charge. Which sentence gives your view and stays true to the facts?",
+        "options": [
+          {"text": "Riley was decisive and gave everyone a job."},
+          {"text": "Riley was the smartest person in the whole group."},
+          {"text": "Riley was pushy, but the work got done."},
+          {"text": "Riley was quiet and let the others decide."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which ones change what happened, or add something that nobody saw?",
+          "Which one keeps the fact but trades the insult for praise?"
+        ]
       },
       {"type": "done", "say": "You heard the feelings inside words and chose the exact word you meant!", "offscreen": "Find one headline or ad today and point out the word chosen for its feeling. What would the plain word be?"}
     ]

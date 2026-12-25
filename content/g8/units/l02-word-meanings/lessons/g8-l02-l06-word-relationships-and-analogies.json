@@ -82,73 +82,121 @@
       {"type": "show", "say": "Words are related in many ways. Name the relationship with a bridge sentence, then test it on the second pair.", "show": {"text": "Same, opposite, stronger or weaker, part of, causes, measures. Say the bridge sentence before you choose."}},
       {
         "type": "choose",
-        "say": "Frugal is to wasteful as candid is to what?",
-        "options": [{"text": "honest"}, {"text": "deceptive"}, {"text": "careful"}],
-        "answer": 1,
-        "hints": ["Make a bridge sentence. Frugal means careful with money. How is it related to wasteful?", "Frugal is the opposite of wasteful. Candid means honest and open. What is the opposite of honest?"],
-        "praise": "Yes. Your bridge sentence was: is the opposite of."
+        "say": "Frugal is to wasteful as candid is to ___.",
+        "options": [{"text": "frank"}, {"text": "talkative"}, {"text": "careless"}, {"text": "dishonest"}],
+        "answer": 3,
+        "hints": [
+          "How are \"frugal\" and \"wasteful\" related? Say it in one short sentence.",
+          "What does \"candid\" mean? Now use the same sentence. Which answers are related to it in some other way?"
+        ]
       },
       {
         "type": "choose",
-        "say": "How are erosion and canyon related?",
-        "options": [{"text": "They are synonyms."}, {"text": "Cause and effect: erosion can carve a canyon."}, {"text": "Part and whole: erosion is part of a canyon."}],
+        "say": "Stanza is to poem as chapter is to ___.",
+        "options": [{"text": "page"}, {"text": "novel"}, {"text": "author"}, {"text": "paragraph"}],
         "answer": 1,
-        "hints": ["Erosion is the wearing away of rock and soil by water or wind. What can that make, over a very long time?", "A river wearing away rock for millions of years can make a canyon. Which relationship is that?"],
-        "praise": "Right. Erosion is the cause, and a canyon can be the effect."
+        "hints": [
+          "Finish this sentence: \"A stanza is ___ a poem.\"",
+          "Say that sentence again with \"chapter.\" Which answers make it go the wrong way round?"
+        ]
       },
       {
         "type": "order",
-        "say": "These words differ by degree. Put them in order from quietest to loudest.",
-        "items": [{"text": "silent"}, {"text": "hushed"}, {"text": "loud"}, {"text": "deafening"}],
-        "hints": ["Which word means no sound at all?", "Hushed is very quiet but not silent. Deafening is so loud it could hurt your ears."],
-        "praise": "Great. You placed each word by how strong it is."
+        "say": "Put these in order from least serious to most serious.",
+        "items": [
+          {"text": "inconvenience"},
+          {"text": "setback"},
+          {"text": "crisis"},
+          {"text": "catastrophe"}
+        ],
+        "hints": [
+          "Which one would only annoy you? Which one could destroy a town?",
+          "Which of the middle two is just a delay? Which one needs an answer right now?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Sort each pair: synonyms, antonyms, or words that differ by degree.",
-        "bins": [{"text": "Synonyms (about the same)"}, {"text": "Antonyms (opposites)"}, {"text": "Degree (one is stronger)"}],
-        "items": [
-          {"text": "benevolent and kind", "bin": 0},
-          {"text": "candid and frank", "bin": 0},
-          {"text": "lethargic and energetic", "bin": 1},
-          {"text": "transparent and opaque", "bin": 1},
-          {"text": "content and ecstatic", "bin": 2},
-          {"text": "nervous and terrified", "bin": 2}
+        "say": "How are the two words related?",
+        "bins": [
+          {"text": "About the same"},
+          {"text": "Opposites"},
+          {"text": "The second is stronger"},
+          {"text": "The first can cause the second"}
         ],
-        "hints": ["Do the two words mean about the same, the opposite, or the same kind of thing with one much stronger?", "Content is quietly happy and ecstatic is wildly happy. Nervous is a little afraid and terrified is very afraid."],
-        "praise": "Great sorting. You named each relationship."
+        "items": [
+          {"text": "content and ecstatic", "bin": 2},
+          {"text": "drought and famine", "bin": 3},
+          {"text": "dislike and detest", "bin": 2},
+          {"text": "frugal and thrifty", "bin": 0},
+          {"text": "candid and frank", "bin": 0},
+          {"text": "transparent and opaque", "bin": 1},
+          {"text": "erosion and canyon", "bin": 3},
+          {"text": "benevolent and malevolent", "bin": 1}
+        ],
+        "hints": [
+          "Could you swap them in a sentence and keep the meaning? Would it flip, or grow stronger?",
+          "Does one of them happen first and bring about the other?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Thermometer is to temperature as seismograph is to what?",
-        "options": [{"text": "rainfall"}, {"text": "wind speed"}, {"text": "earthquakes"}],
-        "answer": 2,
-        "hints": ["Bridge sentence: a thermometer is an instrument that measures temperature.", "Seismo comes from a Greek word for shaking. What shaking does a seismograph measure?"],
-        "praise": "Yes. Instrument and what it measures."
+        "say": "Thermometer is to temperature as seismograph is to ___.",
+        "options": [
+          {"text": "volcanoes"},
+          {"text": "buildings"},
+          {"text": "scientists"},
+          {"text": "earthquakes"}
+        ],
+        "answer": 3,
+        "hints": [
+          "What does a thermometer do with temperature? Put it into a short sentence.",
+          "\"Seismo-\" comes from a Greek word for shaking. Which answer is a kind of shaking?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Prologue is to epilogue as introduction is to conclusion. A prologue comes at the start of a story. What is an epilogue?",
-        "options": [{"text": "a section at the end that tells what happened afterward"}, {"text": "the title of a story"}, {"text": "a list of the characters"}],
+        "say": "Which pair is related in the same way as \"architect\" and \"blueprint\"?",
+        "options": [
+          {"text": "composer and score"},
+          {"text": "painter and brush"},
+          {"text": "teacher and school"},
+          {"text": "patient and doctor"}
+        ],
         "answer": 0,
-        "hints": ["Introduction is to conclusion: the beginning and the end. So prologue and epilogue are related the same way.", "If a prologue is the beginning, where does an epilogue come?"],
-        "praise": "Right. You used the relationship to learn a new word."
+        "hints": [
+          "What does an architect do with a blueprint: use it as a tool, work in it or make it?",
+          "Test the same sentence on each pair. Where does it hold exactly?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Stanza is to poem as chapter is to what?",
-        "options": [{"text": "author"}, {"text": "novel"}, {"text": "page"}],
-        "answer": 1,
-        "hints": ["Bridge sentence: a stanza is a part of a poem.", "A chapter is a part of what? A page is part of a chapter, so which choice is the whole?"],
-        "praise": "Yes. Part and whole."
+        "say": "\"It was not a mere quarrel but a feud: the two families hadn't spoken in forty years.\" How does the word \"quarrel\" help you with \"feud\"?",
+        "options": [
+          {"text": "They are opposites, so a feud is a friendship."},
+          {"text": "A quarrel is one part of a feud, like a page in a book."},
+          {"text": "They mean the same, so either word would do here."},
+          {"text": "They differ by degree, so a feud is a longer, more bitter quarrel."}
+        ],
+        "answer": 3,
+        "hints": [
+          "What does \"not a mere ... but\" tell you about the size of the second word?",
+          "What does \"forty years\" add?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Herbivores eat only plants; carnivores eat only meat; omnivores eat both. A deer eats grass and leaves. Which word fits a deer?",
-        "options": [{"text": "herbivore"}, {"text": "carnivore"}, {"text": "omnivore"}],
-        "answer": 0,
-        "hints": ["The three words are a set. What does each one eat?", "Grass and leaves are plants. Which word means eats only plants?"],
-        "praise": "Right. Knowing the set helped you place each word."
+        "say": "A student writes the bridge \"Pen and writer go together\" for \"Writer is to pen as carpenter is to ___.\" Why is the bridge too weak?",
+        "options": [
+          {"text": "It is too short to be a real sentence."},
+          {"text": "It uses the words in the wrong order."},
+          {"text": "It is wrong, because pens and writers aren't related."},
+          {"text": "It lets in wrong answers, such as \"wood\" and \"house.\""}
+        ],
+        "answer": 3,
+        "hints": [
+          "What goes together with a carpenter? How many answers can you think of?",
+          "What does a writer do with a pen? Does that sentence let in fewer answers?"
+        ]
       },
       {"type": "done", "say": "You named relationships and used them to understand new words!", "offscreen": "At dinner, make up an analogy about something on the table, and let your child give the bridge sentence."}
     ]

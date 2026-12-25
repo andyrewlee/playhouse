@@ -81,76 +81,125 @@
       {"type": "show", "say": "Writers leave different kinds of clues. Name the clue, then check the word's job in the sentence.", "show": {"text": "Restatement, contrast, examples, cause and effect, or the whole paragraph. Then ask: is the word naming, doing or describing?"}},
       {
         "type": "choose",
-        "say": "Most people at the meeting spoke briefly. Mr. Okafor, by contrast, was verbose: he talked for twenty minutes, repeated each point three times and read aloud from four reports. What does verbose mean?",
-        "options": [{"text": "using far more words than needed"}, {"text": "speaking too quietly to hear"}, {"text": "angry and rude"}],
-        "answer": 0,
-        "hints": ["By contrast is a signal. How did most people speak?", "Twenty minutes, every point three times, four reports. Is that brief or long-winded?"],
-        "praise": "Yes. You used the contrast signal and the examples after the colon."
-      },
-      {
-        "type": "choose",
-        "say": "The museum shows ephemeral art, such as sand drawings the tide washes away, ice sculptures, and chalk murals that vanish in the first rain. What does ephemeral mean?",
-        "options": [{"text": "made by famous artists"}, {"text": "lasting only a short time"}, {"text": "very large and heavy"}],
+        "say": "\"My first draft was full of digressions. By contrast, my final essay was concise: one page, five points and not a wasted word.\" What does \"concise\" mean?",
+        "options": [
+          {"text": "careful and neatly written"},
+          {"text": "saying a lot in few words"},
+          {"text": "full of interesting facts"},
+          {"text": "finished ahead of time"}
+        ],
         "answer": 1,
-        "hints": ["Such as starts a list of examples. What happens to each one?", "The tide, melting, the rain. What do all three examples have in common?"],
-        "praise": "Right. The examples all disappear, so ephemeral means short-lived."
+        "hints": [
+          "What was wrong with the first draft? Which signal tells you that the final essay is different?",
+          "What do the details after the colon have in common?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Because factories dumped waste into the river for decades, the fish population dwindled until only a few remained. What does dwindled mean?",
-        "options": [{"text": "grew larger each year"}, {"text": "moved to a new place"}, {"text": "became smaller little by little"}],
-        "answer": 2,
-        "hints": ["Because shows a cause. What was the effect on the fish?", "Until only a few remained. Did the number go up or down, and fast or slowly?"],
-        "praise": "Yes. You followed the cause to its effect."
+        "say": "\"The path was strewn with impediments, including fallen trees, deep mud and a locked gate.\" What is an impediment?",
+        "options": [
+          {"text": "something that gets in the way"},
+          {"text": "something made by nature"},
+          {"text": "something broken or old"},
+          {"text": "something very heavy"}
+        ],
+        "answer": 0,
+        "hints": [
+          "What did the trees, the mud and the gate each do to the walkers?",
+          "Test your meaning on every item in the list. Does it fit the locked gate?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "\"Because the witness had been so candid, even admitting her own mistakes, the jury believed her.\" What does \"candid\" mean?",
+        "options": [
+          {"text": "nervous"},
+          {"text": "clever with words"},
+          {"text": "well prepared"},
+          {"text": "honest and open"}
+        ],
+        "answer": 3,
+        "hints": [
+          "What did the witness admit? What sort of person does that?",
+          "Why would that make a jury believe her?"
+        ]
       },
       {
         "type": "sort",
-        "say": "The same word can do two jobs. Sort each use by its job in the sentence.",
-        "bins": [{"text": "Noun (names a thing or idea)"}, {"text": "Verb (shows an action)"}],
+        "say": "What job is the word in quotation marks doing?",
+        "bins": [{"text": "Naming something"}, {"text": "Showing an action"}],
         "items": [
-          {"text": "harbor: Fishing boats rocked in the harbor.", "bin": 0},
-          {"text": "exploit: The knight's greatest exploit was told in songs.", "bin": 0},
-          {"text": "resolve: Her resolve never weakened during the long race.", "bin": 0},
-          {"text": "champion: Last year's champion lost in the first round.", "bin": 0},
-          {"text": "harbor: Try not to harbor a grudge against your sister.", "bin": 1},
-          {"text": "exploit: Some companies exploit workers by paying them too little.", "bin": 1},
-          {"text": "resolve: We resolve to finish the project by Friday.", "bin": 1},
-          {"text": "champion: The senator will champion the new library.", "bin": 1}
+          {"text": "Nothing could \"temper\" his excitement.", "bin": 1},
+          {"text": "Last year's \"champion\" lost early.", "bin": 0},
+          {"text": "Try not to \"harbor\" a grudge.", "bin": 1},
+          {"text": "The senator will \"champion\" the new library.", "bin": 1},
+          {"text": "The knight's greatest \"exploit\" became a song.", "bin": 0},
+          {"text": "Her \"resolve\" never weakened.", "bin": 0}
         ],
-        "hints": ["Look at the word just before it. After the, a or a word like greatest, a word usually names something.", "After to, will, try not to or a subject such as we, the word is usually an action."],
-        "praise": "Great sorting. You read each word's job from its position."
+        "hints": [
+          "What kind of word comes right before it: \"the\" or \"her,\" or a word such as \"will\" or \"could\"?",
+          "Could you put \"a\" in front of it? Could you do it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Nothing could temper Jalen's excitement, not even the long wait in the rain. What does temper mean in this sentence?",
-        "options": [{"text": "a habit of getting angry quickly"}, {"text": "to make something less strong"}, {"text": "how hot or cold the air is"}],
-        "answer": 1,
-        "hints": ["Temper comes after could. Is it naming a thing or showing an action here?", "Two choices name things. Which action could the rain fail to do to Jalen's excitement?"],
-        "praise": "Yes. As a verb, temper means to soften or weaken."
-      },
-      {
-        "type": "choose",
-        "say": "The council's decision drew widespread disapprobation. Angry letters filled the newspaper, a crowd booed at the next meeting, and two members apologized. What does disapprobation mean?",
-        "options": [{"text": "strong disapproval"}, {"text": "great excitement"}, {"text": "complete silence"}],
+        "say": "\"The judge will weigh the sentence carefully, but the storekeeper's testimony may temper it.\" What does \"temper\" mean here?",
+        "options": [
+          {"text": "to make less severe"},
+          {"text": "to lose patience with"},
+          {"text": "a habit of getting angry"},
+          {"text": "a mood or state of mind"}
+        ],
         "answer": 0,
-        "hints": ["There is no one clue word. What did people do after the decision?", "Angry letters, booing, apologies. How did people feel about the decision?"],
-        "praise": "Right. You inferred the meaning from the whole paragraph."
+        "hints": [
+          "Is \"temper\" naming something or showing an action here? Which choices does that rule out?",
+          "If you put each action in the sentence, which one could good testimony do to a punishment?"
+        ]
       },
       {
         "type": "choose",
-        "say": "After the flood, the family's savings were found wanting. They covered only a small part of the repairs. What does found wanting mean here?",
-        "options": [{"text": "wished for by everyone"}, {"text": "lost and then found again"}, {"text": "not good enough for what was needed"}],
+        "say": "\"The mayor's proposal met with apathy. Eleven of the 300 chairs were filled. Nobody asked a question, and two people were asleep.\" What is apathy?",
+        "options": [
+          {"text": "strong anger"},
+          {"text": "deep confusion"},
+          {"text": "a lack of interest"},
+          {"text": "polite agreement"}
+        ],
         "answer": 2,
-        "hints": ["Read the next sentence. Were the savings enough?", "They covered only a small part. So the savings fell short. Which choice says that?"],
-        "praise": "Yes. Here wanting describes the savings: lacking, not enough."
+        "hints": [
+          "There is no signal word. What do the three details add up to?",
+          "What would angry people have done at the meeting? What would confused people have done?"
+        ]
       },
       {
         "type": "choose",
-        "say": "The new rule was ambiguous, or open to more than one meaning, so the players argued about what it allowed. What kind of clue explained ambiguous?",
-        "options": [{"text": "a restatement after the word or"}, {"text": "a list of examples"}, {"text": "a contrast with an opposite idea"}],
-        "answer": 0,
-        "hints": ["Look right after the word. What small word comes next?", "Or open to more than one meaning says the same idea again in plainer words. What is that kind of clue called?"],
-        "praise": "Right. The writer restated the meaning right after the word."
+        "say": "Which \"or\" gives you a restatement clue?",
+        "options": [
+          {"text": "You may write about a glacier or a volcano."},
+          {"text": "Pay the fine by Friday, or lose your library card."},
+          {"text": "The river had meanders, or wide bends, all the way to the sea."},
+          {"text": "Was the river deep or shallow that spring?"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Try \"in other words\" in place of \"or.\" Where does it make sense?",
+          "In which sentences do the two sides of \"or\" mean different things?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "\"The two brothers were hardly alike. Omar was gregarious. Sami ate lunch alone, skipped parties and liked it that way.\" Which kind of clue helps you most with \"gregarious,\" and what does it mean?",
+        "options": [
+          {"text": "a restatement; it means quiet"},
+          {"text": "a contrast; it means sociable"},
+          {"text": "a list of examples; it means hungry"},
+          {"text": "a cause and its effect; it means lonely"}
+        ],
+        "answer": 1,
+        "hints": [
+          "What does the first sentence tell you about the two brothers?",
+          "If Sami is one way, what must Omar be?"
+        ]
       },
       {"type": "done", "say": "You named the clues and read each word's job like an expert reader!", "offscreen": "In tonight's reading, your child marks one hard word with a sticky note and writes the kind of clue: R, C, E, CE or W for the whole paragraph."}
     ]

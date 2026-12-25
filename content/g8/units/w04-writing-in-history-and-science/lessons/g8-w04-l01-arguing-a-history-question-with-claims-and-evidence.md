@@ -6,7 +6,7 @@ Your child will write an argument about a real history question: was the Erie Ca
 
 ## Why it matters
 
-Your child already writes arguments (unit W01). History asks for an argument built from what the sources can prove: weighing a cost against a result, telling a museum's data from a stranger's post, and explaining why a number matters ("freight got cheaper, so farmers could sell in New York"). Every later history and science class asks for this.
+Your child already writes arguments (in the unit on argument and informative writing). History asks for an argument built from what the sources can prove: weighing a cost against a result, telling a museum's data from a stranger's post, and explaining why a number matters ("freight got cheaper, so farmers could sell in New York"). Every later history and science class asks for this.
 
 ## Prep
 

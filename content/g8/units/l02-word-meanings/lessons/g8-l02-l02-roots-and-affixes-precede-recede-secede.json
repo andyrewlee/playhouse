@@ -83,77 +83,132 @@
       {"type": "show", "say": "One root, many prefixes. Cede means go or yield. Change the prefix and the meaning changes.", "show": {"text": "pre + cede = go before. re + cede = go back. se + cede = go apart. Build the meaning from the parts, then check it in the sentence."}},
       {
         "type": "choose",
-        "say": "Se- means apart and cede means go. In 1860 and 1861, eleven Southern states voted to secede from the United States. What does secede mean?",
-        "options": [{"text": "to formally withdraw from a group or country"}, {"text": "to join a group for the first time"}, {"text": "to come before something else"}],
+        "say": "\"Snow receded from the lower slopes, and the shepherds moved uphill.\" What does the word tell you about the snow?",
+        "options": [
+          {"text": "It drew back up the slopes."},
+          {"text": "It arrived before the shepherds."},
+          {"text": "It grew deeper every day."},
+          {"text": "It slid down the slopes."}
+        ],
         "answer": 0,
-        "hints": ["Put the parts together: apart plus go.", "The states voted to go apart from the United States. Which choice says that?"],
-        "praise": "Yes. Apart plus go: the states tried to leave the country."
+        "hints": [
+          "What does re- mean? What does cede mean?",
+          "Why could the shepherds move uphill?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Re- means back. Which sentence uses recede correctly?",
-        "options": [{"text": "A short speech will recede the concert."}, {"text": "After the storm, the floodwaters began to recede from the streets."}, {"text": "Our team will recede the other team in the standings."}],
-        "answer": 1,
-        "hints": ["Recede means go back. In which sentence does something move back or away?", "Can water go back from the streets? Can a speech go back the concert?"],
-        "praise": "Right. Floodwaters recede when they move back."
+        "say": "Which sentence uses its \"cede\" word correctly?",
+        "options": [
+          {"text": "The flute solo precedes the drums."},
+          {"text": "After the vote, the loser preceded the election."},
+          {"text": "The band will secede the main speaker."},
+          {"text": "The two teams receded from the league to form their own."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Move a coin for each prefix: ahead, back or apart. Which sentence matches its move?",
+          "Which of the other sentences have had their words mixed up with each other?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Sort each word by the meaning of its root.",
-        "bins": [{"text": "go or yield (ced, cess)"}, {"text": "believe (cred)"}, {"text": "lead (duc, duct)"}],
-        "items": [
-          {"text": "precede", "bin": 0},
-          {"text": "concession", "bin": 0},
-          {"text": "intercede", "bin": 0},
-          {"text": "credible", "bin": 1},
-          {"text": "incredulous", "bin": 1},
-          {"text": "discredit", "bin": 1},
-          {"text": "deduce", "bin": 2},
-          {"text": "aqueduct", "bin": 2},
-          {"text": "abduct", "bin": 2}
+        "say": "Which root is hiding in each word?",
+        "bins": [
+          {"text": "Go or yield (ced, cess)"},
+          {"text": "Believe (cred)"},
+          {"text": "Lead (duc, duct)"}
         ],
-        "hints": ["Look for ced, cess, cred, duc or duct hidden inside each word.", "Concession hides cess. Aqueduct hides duct. Discredit hides cred."],
-        "praise": "Great sorting. You found the root inside every word."
+        "items": [
+          {"text": "aqueduct", "bin": 2},
+          {"text": "intercede", "bin": 0},
+          {"text": "credentials", "bin": 1},
+          {"text": "discredit", "bin": 1},
+          {"text": "recession", "bin": 0},
+          {"text": "conductor", "bin": 2},
+          {"text": "incredulous", "bin": 1},
+          {"text": "deduce", "bin": 2},
+          {"text": "concession", "bin": 0}
+        ],
+        "hints": [
+          "Cover the front and the end of the word. What is left in the middle?",
+          "Which other word do you know with the same middle? What do the two share?"
+        ]
       },
       {
         "type": "choose",
-        "say": "In- means not, cred means believe, and -ulous means tending to. When I told my brother I had cleaned my room without being asked, he gave me an incredulous look. What kind of look?",
-        "options": [{"text": "a proud, happy look"}, {"text": "a sleepy, bored look"}, {"text": "a look that shows he did not believe it"}],
+        "say": "\"Only the most credulous readers believed that the mayor was a lizard.\" Who are credulous readers?",
+        "options": [
+          {"text": "readers who refuse to believe anything"},
+          {"text": "readers who know a lot about lizards"},
+          {"text": "readers whom other people can trust"},
+          {"text": "readers who believe things too easily"}
+        ],
+        "answer": 3,
+        "hints": [
+          "What does cred mean? What does -ulous tell you a person tends to do?",
+          "Would a careful reader believe this story?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Anthrop means human, phil means love and mis- means hate. \"The old misanthrope left his whole fortune to his cat.\" Why does the word fit?",
+        "options": [
+          {"text": "He gave his money away to help people."},
+          {"text": "He loved cats and studied them."},
+          {"text": "He had no liking for people."},
+          {"text": "He had been a very lonely ruler."}
+        ],
         "answer": 2,
-        "hints": ["Put the parts together: not plus believe.", "Would a brother be surprised by a room cleaned without being asked? Which look fits not believing?"],
-        "praise": "Yes. Incredulous means showing disbelief."
+        "hints": [
+          "Put the two parts of \"misanthrope\" together. What do you get?",
+          "Whom did he leave out when he wrote his will?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Phil means love, anthrop means human, and -y makes a noun. Her philanthropy paid for three new libraries. What is philanthropy?",
-        "options": [{"text": "giving money or help to make other people's lives better"}, {"text": "the study of ancient humans"}, {"text": "a fear of large crowds"}],
+        "say": "Which row is spelled correctly all the way through?",
+        "options": [
+          {"text": "precede, proceed, succeed"},
+          {"text": "preceed, proceed, succeed"},
+          {"text": "precede, proceed, succede"},
+          {"text": "precede, procede, succeed"}
+        ],
         "answer": 0,
-        "hints": ["Put the parts together: love of humans.", "Paying for libraries for other people. Which choice shows love of people?"],
-        "praise": "Right. Love of people, shown by giving."
+        "hints": [
+          "Which three words from this root have a double e? Which ones in the row are on that short list?",
+          "What does every other word in the family end in?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Only three common words end in -ceed. Which word is spelled correctly?",
-        "options": [{"text": "exceed"}, {"text": "excede"}, {"text": "exseed"}],
-        "answer": 0,
-        "hints": ["The three -ceed words are exceed, proceed and succeed.", "Every other word from this root ends in -cede, like precede. Exceed is one of the three."],
-        "praise": "Yes. Exceed, proceed and succeed are the only common -ceed words."
-      },
-      {
-        "type": "choose",
-        "say": "Un- means not, pre- means before, cede means go, and -ent makes a describing word. The town got 30 inches of snow in one day, an unprecedented amount. What does unprecedented mean?",
-        "options": [{"text": "expected every winter"}, {"text": "never having happened before"}, {"text": "measured very carefully"}],
+        "say": "A precedent is something that went before and can be a guide. \"The judge's decision set a precedent.\" What will probably happen next?",
+        "options": [
+          {"text": "The judge will have to leave the court."},
+          {"text": "Later judges will look back at this case."},
+          {"text": "Nobody will ever mention the case again."},
+          {"text": "The case will be tried a second time."}
+        ],
         "answer": 1,
-        "hints": ["Start in the middle: precede means go before. A precedent is something that went before.", "Un- means not. So nothing like it went before. Which choice says that?"],
-        "praise": "Right. Nothing like it had ever come before."
+        "hints": [
+          "What does this decision come before?",
+          "If something goes first, what can those who come after do with it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A- means without and morph means shape. The jellyfish drifted past, an amorphous blob of pale jelly. Which meaning fits the word and the sentence?",
-        "options": [{"text": "brightly colored"}, {"text": "moving very fast"}, {"text": "having no clear shape"}],
+        "say": "\"The crowd gave the goalie an incredible cheer.\" The parts of \"incredible\" say \"not able to be believed.\" What should a careful reader do?",
+        "options": [
+          {"text": "Trust the parts: the crowd was only pretending to cheer."},
+          {"text": "Decide that the writer has made a spelling mistake."},
+          {"text": "Trust the sentence: here the word means \"amazing.\""},
+          {"text": "Skip the word, because its parts and its sentence disagree."}
+        ],
         "answer": 2,
-        "hints": ["Put the parts together: without plus shape.", "A blob drifting past. Does a blob have a clear shape?"],
-        "praise": "Yes. The parts and the sentence agree: without a shape."
+        "hints": [
+          "Put \"not able to be believed\" into the sentence. Does it make sense?",
+          "When the parts and the sentence disagree, which one shows how the word is really used?"
+        ]
       },
       {"type": "done", "say": "You built meanings from Greek and Latin parts and checked each one!", "offscreen": "Hunt for cede, cess, cred or duc words on signs, labels and in the news this week, and explain each one from its parts."}
     ]

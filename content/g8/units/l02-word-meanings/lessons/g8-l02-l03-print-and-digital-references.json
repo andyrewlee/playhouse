@@ -77,79 +77,130 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "First decide the word's job in the sentence. Then read the matching part of the entry: how to say it, any subject label, and the exact meaning.", "show": {"text": "attribute (noun) AT-ruh-byoot: a quality. attribute (verb) uh-TRIB-yoot: to say something is caused by something."}},
       {
         "type": "choose",
-        "say": "The scientists could attribute the crop failure to a fungus. The dictionary respells attribute as AT-ruh-byoot for the noun and uh-TRIB-yoot for the verb. How do you say it here?",
-        "options": [{"text": "uh-TRIB-yoot, because it is a verb after could"}, {"text": "AT-ruh-byoot, because it is a noun"}, {"text": "Either one, because the meaning is the same"}],
-        "answer": 0,
-        "hints": ["What comes right before attribute? Is it naming a thing or showing an action?", "After could, it is an action. Which respelling goes with the verb?"],
-        "praise": "Yes. You found the job first, then chose the respelling."
-      },
-      {
-        "type": "choose",
-        "say": "The magician's tricks will entrance the audience. Which entry for entrance fits this sentence?",
-        "options": [{"text": "EN-truhns, noun: a door or other way in"}, {"text": "en-TRANS, verb: to fill with wonder and delight"}, {"text": "EN-truhns, noun: the act of coming into a room"}],
-        "answer": 1,
-        "hints": ["Entrance comes after will. Is it a thing or an action here?", "Two choices are nouns. Which choice is something tricks can do to an audience?"],
-        "praise": "Right. As a verb, entrance means to fill with wonder, and the stress moves to the end."
-      },
-      {
-        "type": "choose",
-        "say": "The entry for culture says: 1. the customs and beliefs of a group of people. 2. Biology: bacteria or cells grown in a lab for study. 3. interest in art and music. The nurse sent a throat culture to the lab to test for strep. Which meaning fits?",
-        "options": [{"text": "Meaning 1: customs and beliefs"}, {"text": "Meaning 3: interest in art and music"}, {"text": "Meaning 2, labeled Biology: cells grown in a lab"}],
+        "say": "\"Historians attribute the poem to a monk.\" The entry says: (noun) AT-ruh-byoot, a quality; (verb) uh-TRIB-yoot, to say that someone made or caused something. Which is right here?",
+        "options": [
+          {"text": "AT-ruh-byoot: the monk had a good quality."},
+          {"text": "AT-ruh-byoot: the monk caused the poem."},
+          {"text": "uh-TRIB-yoot: they say that the monk wrote it."},
+          {"text": "uh-TRIB-yoot: the poem describes the monk's qualities."}
+        ],
         "answer": 2,
-        "hints": ["Where is the culture going, and what will they test for?", "A lab and strep belong to biology. Which meaning has that label?"],
-        "praise": "Yes. The subject label matched the sentence."
+        "hints": [
+          "Who is doing something in this sentence? What are they doing?",
+          "Which half of the entry does that send you to? Which meaning there fits a poem?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In which sentence is the second syllable of the word in quotation marks the loud one?",
+        "options": [
+          {"text": "The farm sells fresh \"produce\" on Fridays."},
+          {"text": "The museum's \"entrance\" is on Oak Street."},
+          {"text": "The town held a speech \"contest\" in May."},
+          {"text": "The tricks will \"entrance\" the little ones."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Say each one aloud and clap the loud part. Is the word naming something or doing something?",
+          "In pairs like these, which form usually has its stress at the end?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "culture: 1. the customs and beliefs of a group. 2. (Biology) cells grown in a lab for study. 3. interest in art and music. \"The culture was ruined when somebody left the dish open overnight.\" Which meaning fits?",
+        "options": [
+          {"text": "Meaning 1, because it is the most common one"},
+          {"text": "Meaning 2, because a dish left open could spoil a lab sample"},
+          {"text": "Meaning 3, because art can be ruined overnight"},
+          {"text": "None of them, because the entry says nothing about dishes"}
+        ],
+        "answer": 1,
+        "hints": [
+          "What sort of dish could hold each meaning of \"culture\"?",
+          "Which meaning has a subject label? Does the sentence belong to that subject?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Which reference would you open first? Sort each job.",
+        "say": "Which reference should you open first?",
         "bins": [{"text": "General dictionary"}, {"text": "Textbook glossary"}, {"text": "Thesaurus"}],
         "items": [
-          {"text": "How to say epitome", "bin": 0},
-          {"text": "Whether resent is a verb or a noun", "bin": 0},
-          {"text": "What photosynthesis means in your science chapter", "bin": 1},
-          {"text": "What a tariff is in your history unit on trade", "bin": 1},
-          {"text": "A stronger word than tired for your story", "bin": 2},
-          {"text": "Another word for said that shows anger", "bin": 2}
+          {"text": "how to say \"epitome\"", "bin": 0},
+          {"text": "what \"work\" means in your physics chapter", "bin": 1},
+          {"text": "what language \"sabotage\" came from", "bin": 0},
+          {"text": "another word for \"said\" that shows anger", "bin": 2},
+          {"text": "a stronger word than \"tired\"", "bin": 2},
+          {"text": "what a \"tariff\" is in your trade unit", "bin": 1}
         ],
-        "hints": ["Which book shows pronunciation and part of speech? Which one belongs to one subject book? Which one lists similar words?", "Jobs about a chapter or unit go to the glossary. Jobs asking for a different word go to the thesaurus."],
-        "praise": "Great choices. You matched each job to the best reference."
+        "hints": [
+          "Do you have a word and want to know about it, or have a meaning and want a better word?",
+          "Does one school subject use the word in its own special way?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Before the launch, the flight director will brief the crew. The dictionary lists brief as an adjective, a noun with the label Law, and a verb. Which meaning fits?",
-        "options": [{"text": "verb: to give someone the important information they need"}, {"text": "adjective: lasting only a short time"}, {"text": "noun, Law: a lawyer's written argument for a court"}],
-        "answer": 0,
-        "hints": ["Brief comes after will and before the crew. What job is it doing?", "The flight director will do something to the crew before the launch. Which choice is an action?"],
-        "praise": "Right. Its job, a verb, told you which meaning to read."
-      },
-      {
-        "type": "choose",
-        "say": "Use the thesaurus. Glance: look quickly. Peer: look closely at something hard to see. Glare: look angrily. Lena ___ through the foggy window, trying to make out who was at the door. Which word is most exact?",
-        "options": [{"text": "glanced"}, {"text": "glared"}, {"text": "peered"}],
+        "say": "\"The lawyer's brief was anything but brief.\" The entry says: (adjective) lasting a short time or using few words; (noun, Law) a written argument for a court. What does the sentence mean?",
+        "options": [
+          {"text": "The lawyer's short speech was not a real argument."},
+          {"text": "The lawyer gave no information to the court."},
+          {"text": "The lawyer's written argument was very long."},
+          {"text": "The lawyer's time in court was very short."}
+        ],
         "answer": 2,
-        "hints": ["Is the window easy or hard to see through?", "Lena is trying hard to see through fog. Which word means looking closely at something hard to see?"],
-        "praise": "Yes. Peered is the precise word, and you checked its meaning first."
+        "hints": [
+          "Which \"brief\" comes after \"the lawyer's\"? What job does it do?",
+          "What job does the second one do? What does \"anything but\" do to it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "You search online for the meaning of rescind. Which result should you trust most?",
-        "options": [{"text": "A site where anyone can post a meaning, with a joke meaning at the top"}, {"text": "A dictionary from a known publisher, with a respelling, the part of speech and example sentences"}, {"text": "A comment under a video that says it means to remind again"}],
-        "answer": 1,
-        "hints": ["Who wrote each result? Which one was checked by experts?", "A dictionary from a known publisher gives the pronunciation, the part of speech and examples. Which choice is that?"],
-        "praise": "Right. Rescind means to cancel officially, and a trusted dictionary will tell you so."
-      },
-      {
-        "type": "choose",
-        "say": "Every Sunday the newspaper prints a digest of the week's news. How do you say digest here, and what does it mean?",
-        "options": [{"text": "DY-jest, a noun: a short summary"}, {"text": "dy-JEST, a verb: to break down food in the body"}, {"text": "dy-JEST, a verb: to think something over"}],
+        "say": "A thesaurus lists these under \"look\": glance, gaze, peer, glare, scrutinize. \"Before she signed, Ms. Chen ___ every line of the contract.\" Which fits best?",
+        "options": [
+          {"text": "scrutinized"},
+          {"text": "gazed at"},
+          {"text": "glared at"},
+          {"text": "glanced at"}
+        ],
         "answer": 0,
-        "hints": ["A digest of the news. Is digest naming a thing or an action here?", "After a, it names a thing. Nouns in these pairs usually stress the first syllable."],
-        "praise": "Yes. A digest is a summary, and the noun stresses the first syllable."
+        "hints": [
+          "Was she quick or slow? Was she angry, dreamy or careful?",
+          "What would you want to do to every line before you put your name to it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You search for \"rescind meaning.\" Which result is the best one to open?",
+        "options": [
+          {"text": "The top result, marked \"Sponsored,\" from a law firm"},
+          {"text": "A page where anyone can add a meaning, with 4,000 likes"},
+          {"text": "The fourth result, from a dictionary publisher"},
+          {"text": "A video called \"10 Words That Make You Sound Smart\""}
+        ],
+        "answer": 2,
+        "hints": [
+          "Who wrote each one, and who checked it?",
+          "Does the place on the page, or the number of likes, tell you that it's right?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You find \"enormous\" in a thesaurus as another word for \"big.\" You want to write, \"My sister is a big help.\" What should you check before you swap the words?",
+        "options": [
+          {"text": "Whether \"enormous\" is spelled with one \"n\" or two"},
+          {"text": "Whether \"enormous\" fits this meaning of \"big\""},
+          {"text": "Whether \"enormous\" is longer than \"big\""},
+          {"text": "Whether \"enormous\" is the first word on the list"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Does \"big\" mean \"large in size\" in your sentence?",
+          "Does a thesaurus promise that every word on its list can replace yours?"
+        ]
       },
       {"type": "done", "say": "You chose the right reference and found how to say each word, its job and its exact meaning!", "offscreen": "Look up one word together this week in both a print dictionary and an online one. Compare what each one gives you."}
     ]
