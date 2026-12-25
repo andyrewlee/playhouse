@@ -65,7 +65,7 @@ About 10 minutes. The milk shapes need about two days to dry, so make them on a 
 
 **Say:** "What could this do that milk can't?"
 
-**Your child:** Is usually amazed at the lumps and a bit disgusted by them. If it only goes grainy, the milk wasn't hot enough: warm it again and add another teaspoon of vinegar. This isn't food any more, so nobody eats it.
+**Your child:** Is usually amazed at the lumps and a bit disgusted by them. If it only goes grainy, the milk wasn't hot enough: warm it again and add another teaspoon of vinegar. This isn't food any more, so nobody eats it. If they say "But the casein was in the milk all along", that's a sharp point, and true. Its long chains came from the cow, and we only made them clump and hold together in a new way. Nylon goes further: people build the chains too.
 
 ### Step 5. Record: the life of one thing (9 min)
 

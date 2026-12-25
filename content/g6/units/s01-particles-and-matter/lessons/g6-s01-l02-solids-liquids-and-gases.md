@@ -32,7 +32,7 @@ About 12 minutes.
 - **Warm-up:** "Name a solid, a liquid and a gas that are in this room. How do you know which is which?"
 - **Ask, don't tell:** "If you could see the particles, what would they be doing?" "Nobody stirred this glass. So what moved the color?" "Where did the extra air in the balloon come from?"
 - **If your child is stuck:** Be the particles. Stand close and jiggle (solid), shuffle around each other (liquid), then walk off across the room (gas).
-- **When they get it right:** "What would the particles be doing in a freezer?" "So what do you think is *between* the particles of air?" (Nothing. It is a hard idea, so let it sit.)
+- **When they get it right:** "What would the particles be doing in a freezer?" "So what do you think is *between* the particles of air?" (Nothing. It is a hard idea, so let it sit.) If they say "But ice floats, so its particles must be farther apart than water's", they've caught something real. Water is the odd one out: in ice its molecules lock into an open pattern with small gaps. In most other things the solid is the tighter one.
 - **Come back to it:** When a bicycle tire looks soft on a cold morning, ask, "Did air leak out? What else could have happened?"
 
 ## Day 1: Explore
