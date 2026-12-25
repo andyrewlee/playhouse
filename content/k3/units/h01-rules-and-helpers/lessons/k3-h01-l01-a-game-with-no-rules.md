@@ -41,7 +41,7 @@ So when your child asks "Why?" about a rule, they're asking the best question in
 
 **Say:** "Let's play Blip! I got a two, so I take four coins. Oh, a five! Fives go again. I win! Good game. Wasn't that fun?"
 
-**Your child:** "That's not fair!" is what you're hoping for. Some children laugh, or go quiet. Put down the die, smile, and ask, "What was wrong with Blip? What did it need?" Tell them that you were being silly on purpose.
+**Your child:** "That's not fair!" is what you're hoping for. Some children laugh, or go quiet. Put down the die, smile, and ask, "What was wrong with Blip? What did it need?" Tell them that you were being silly on purpose. If unfair games end in tears at your house, say it first: "I'm going to play a silly, unfair game. See if you can catch me!"
 
 ### Step 2. Make: fix the game (5 min)
 

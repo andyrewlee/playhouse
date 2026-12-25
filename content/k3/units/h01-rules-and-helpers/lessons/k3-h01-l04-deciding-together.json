@@ -70,14 +70,20 @@
         "say": "Four people vote. Three vote for the apple, and one votes for the banana. Which one wins?",
         "options": [{ "picture": "banana" }, { "picture": "apple" }],
         "answer": 1,
-        "hints": ["Which one got more votes?", "Three is more than one. What did three people pick?"]
+        "hints": [
+          "Which one got more votes?",
+          "Which is more, three votes or one vote?"
+        ]
       },
       {
         "type": "choose",
         "say": "Two people vote. One picks soccer and one picks swimming. What happened?",
         "options": [{ "text": "It's a tie" }, { "text": "Soccer won" }, { "text": "Swimming won" }],
         "answer": 0,
-        "hints": ["How many votes did each one get?", "One and one are the same. What is that called?"]
+        "hints": [
+          "How many votes did each one get?",
+          "What do we call it when both sides get the same number?"
+        ]
       },
       {
         "type": "sort",
@@ -95,7 +101,10 @@
         "type": "order",
         "say": "A family is choosing a park. What comes first, next and last?",
         "items": [{ "text": "Everyone says what they think" }, { "text": "Everyone votes" }, { "text": "They count the votes" }],
-        "hints": ["Would you want to vote before you heard the ideas?", "Talk and listen first. You can't count votes until people have voted."]
+        "hints": [
+          "Would you want to vote before you heard the ideas?",
+          "What has to be in the cups before anyone can count?"
+        ]
       },
       { "type": "done", "say": "You know how to decide together!", "offscreen": "Ask everyone at home which song to sing tonight. Count the votes!" }
     ]

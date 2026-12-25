@@ -80,7 +80,10 @@
           { "text": "Hold hands to cross", "bin": 0 },
           { "text": "Same number of cards", "bin": 1 }
         ],
-        "hints": ["Would somebody get hurt, or would somebody feel cheated?", "Safe rules stop you from getting hurt. Fair rules give everyone the same chance."]
+        "hints": [
+          "Would somebody get hurt, or would somebody feel cheated?",
+          "Does the rule stop a bump or a fall, or does it give everyone the same?"
+        ]
       },
       {
         "type": "choose",

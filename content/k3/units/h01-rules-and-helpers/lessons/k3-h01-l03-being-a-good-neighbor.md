@@ -25,6 +25,7 @@ If your child learns at home, story time, the park and a class you go to are whe
 - A few blocks.
 - Paper and crayons.
 - Think of someone nearby who'd enjoy a small kindness, in case your child can't think of anyone.
+- Read the passage yourself first. It says, gently, that a man's mother had died.
 
 ## Questions to ask
 

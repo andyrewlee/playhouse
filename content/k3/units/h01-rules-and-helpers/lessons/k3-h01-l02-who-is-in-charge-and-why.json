@@ -72,7 +72,10 @@
         "say": "What does a bus driver have to take care of?",
         "options": [{ "text": "What riders eat for supper" }, { "text": "What riders wear" }, { "text": "Getting riders there safely" }],
         "answer": 2,
-        "hints": ["What is the driver's job while the bus is moving?", "Which one happens on the bus?"]
+        "hints": [
+          "What is the driver's job while the bus is moving?",
+          "Which one can the driver do by driving with care?"
+        ]
       },
       {
         "type": "sort",
@@ -98,7 +101,10 @@
         "say": "Which one is a real mayor's job?",
         "options": [{ "text": "Sleep in the big chair" }, { "text": "Listen and help the town decide" }, { "text": "Own all the houses" }],
         "answer": 1,
-        "hints": ["Which one helps the people in the town?", "Goofy the dog could do one of these. A real mayor has to do more."]
+        "hints": [
+          "Which one helps the people in the town?",
+          "Which one is a job that Goofy the dog could never do?"
+        ]
       },
       { "type": "done", "say": "You know that being in charge is a job!", "offscreen": "Be the captain of one small job today. Tell someone what you have to take care of." }
     ]

@@ -79,7 +79,10 @@
         "type": "order",
         "say": "Oops, you spilled a friend's milk! Put it in order.",
         "items": [{ "text": "The milk spills" }, { "text": "You tell your friend" }, { "text": "You clean it up together" }],
-        "hints": ["What happened before anything else?", "First the spill. Before you can fix it together, your friend needs to know."]
+        "hints": [
+          "What happened before anything else?",
+          "Who needs to know about the spill before you can fix it together?"
+        ]
       },
       {
         "type": "sort",
@@ -91,7 +94,10 @@
           { "text": "Waits for a turn", "bin": 0 },
           { "text": "Grabs a book from someone", "bin": 1 }
         ],
-        "hints": ["Would the next person be glad?", "Think about the others at the library. Does this help them or make it harder?"]
+        "hints": [
+          "Would the next person be glad?",
+          "Does it help the others at the library, or make it harder for them?"
+        ]
       },
       { "type": "done", "say": "You know how to be a good neighbor!", "offscreen": "Do one small kind thing before supper. See if anyone notices." }
     ]

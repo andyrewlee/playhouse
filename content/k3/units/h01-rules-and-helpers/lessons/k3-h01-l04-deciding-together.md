@@ -54,7 +54,7 @@ Not everything is up for a vote. Bedtime, seat belts and medicine are for you to
 
 ### Step 3. Test: let's vote (3 min)
 
-**Do:** Ask your child to guess what will happen if you vote. Then vote for the two choices with beans in two cups, one bean each. Count.
+**Do:** Ask your child to guess what will happen if you vote. Then vote for the two choices with beans in two cups, one bean each. Count. If there are three of you at the table, only two vote this time, so that you get a tie.
 
 **Say:** "A vote means that each person picks one, and the most picks wins. What do you think will happen when the two of us vote?"
 
