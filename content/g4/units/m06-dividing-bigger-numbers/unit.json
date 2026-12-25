@@ -125,8 +125,8 @@
     },
     {
       "id": "g4-m06-check-m3",
-      "prompt": "For your child to work alone, in writing, with no hints: A number is divided by 7. The quotient is 58, and there is a remainder. A. What is the greatest the number can be? What is the least? B. Sol says the remainder could be 7. Is Sol right? C. Sol puts 412 cards into 7 equal piles as big as they can be. How many more cards would Sol need to put 59 in each pile?",
-      "lookFor": "A: 7 × 58 = 406. The remainder is 1 to 6, so the greatest is 412 and the least is 407. B: No. With 7 left over, each group could get one more, and the quotient would be 59. C: 7 × 59 = 413, so 1 more card.",
+      "prompt": "For your child to work alone, in writing, with no hints: A number is divided by 7. The quotient is 58, and there is a remainder. A. What is the greatest the number can be? What is the least? B. Sol says the remainder could be 7. Is Sol right? C. Sol puts 410 cards into 7 equal piles as big as they can be. How many more cards would Sol need to put 59 in each pile?",
+      "lookFor": "A: 7 × 58 = 406. The remainder is 1 to 6, so the greatest is 412 and the least is 407. B: No. With 7 left over, each group could get one more, and the quotient would be 59. C: 7 × 59 = 413, so 3 more cards.",
       "ifNotYet": "Revisit g4-m06-l03 and g4-m06-l06. Share a pile of counters into 7 groups and list every remainder you can get. What happens when 7 are left?",
       "standards": ["4.NBT.B.6"],
       "lessons": ["g4-m06-l03", "g4-m06-l06"]

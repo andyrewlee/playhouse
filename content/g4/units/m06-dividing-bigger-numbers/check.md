@@ -29,7 +29,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 12. **First place won't share (4.NBT.B.6).** "How would you start 316 ÷ 4? Finish it." **Answer:** Trade 3 hundreds for 30 tens, 31 tens; 79
 13. **Mixed: area model and check (4.NBT.B.6, MP4, MP6).** "Draw an area model for 290 ÷ 4, then check with multiplication. Where is the remainder in each?" **Answer:** 72 R2; 2 outside the rectangle, and + 2 in 4 × 72 + 2 = 290
 14. **Mixed: estimate and divide (4.NBT.B.6, MP7, MP1).** "Use a basic fact to estimate 4,215 ÷ 7. Then find it exactly and check." **Answer:** About 600; 602 R1; 7 × 602 + 1 = 4,215
-15. **On your own: what could it be? (4.NBT.B.6).** For your child to work alone, in writing. "A number is divided by 7. The quotient is 58, and there is a remainder. A. What is the greatest the number can be? What is the least? B. Sol says the remainder could be 7. Is Sol right? C. Sol puts 412 cards into 7 equal piles as big as they can be. How many more cards would Sol need to put 59 in each pile?" **Answer:** A: 7 × 58 = 406. The remainder is 1 to 6, so the greatest is 412 and the least is 407. B: No. With 7 left over, each group could get one more, and the quotient would be 59. C: 7 × 59 = 413, so 1 more card.
+15. **On your own: what could it be? (4.NBT.B.6).** For your child to work alone, in writing. "A number is divided by 7. The quotient is 58, and there is a remainder. A. What is the greatest the number can be? What is the least? B. Sol says the remainder could be 7. Is Sol right? C. Sol puts 410 cards into 7 equal piles as big as they can be. How many more cards would Sol need to put 59 in each pile?" **Answer:** A: 7 × 58 = 406. The remainder is 1 to 6, so the greatest is 412 and the least is 407. B: No. With 7 left over, each group could get one more, and the quotient would be 59. C: 7 × 59 = 413, so 3 more cards.
 
 ## Record sheet
 
@@ -51,6 +51,6 @@ Date: ____________
 | 12 | g4-m06-l02 | 79 | | |
 | 13 | g4-m06-l04, g4-m06-l03 | 72 R2 | | |
 | 14 | g4-m06-l01, g4-m06-l06 | About 600; 602 R1 | | |
-| 15 | g4-m06-l03, g4-m06-l06 | 412 and 407; no; 1 card | | |
+| 15 | g4-m06-l03, g4-m06-l06 | 412 and 407; no; 3 cards | | |
 
 **Total Got it:** ______ of 14 (items 1 to 14)

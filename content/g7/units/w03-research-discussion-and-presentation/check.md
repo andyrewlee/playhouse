@@ -12,7 +12,7 @@ Do the check after lesson 7, over about ten short sittings of 30 to 40 minutes e
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
 - **Don't say "wrong".** Say "Thanks!" or "I noticed how you..." after each item.
 - **Scoring:** each item is Got it, With help, or Not yet. A standard is secure when both of its items are Got it. Items 14, 16 and 17 each count for two standards, and items 18 and 19 each count for three. The three mixed items at the end (M1, M2 and M3) put skills from two lessons together; they don't count toward any one standard.
-- **M3 needs a day of its own.** Your child reads two new texts and writes a whole piece from them alone, in one sitting of about an hour. It is practice for English day 5 of the readiness check at the end of the year. That check has a scoring guide with three samples, and you can use it here too. The year-end task is a different kind of writing, so score this piece on its order, its facts and its sentences, and leave the side or the opinion out where it doesn't fit. If an hour is too long, stop, and finish the next day. The scores still count, and the time tells you what to practice.
+- **M3 needs a day of its own.** Your child reads two new texts and writes a whole piece from them alone, in one sitting of about an hour and 20 minutes. It is practice for English day 4 of the readiness check at the end of the year. That check has a scoring guide with three samples, and you can use it here too. The year-end task is a different kind of writing, so score this piece on its order, its facts and its sentences, and leave the side or the opinion out where it doesn't fit. If that is too long, stop, and finish the next day. The scores still count, and the time tells you what to practice.
 - **Stop rule:** stop as soon as your child is tired or upset, and finish another day. The scores still count.
 
 ## The check
@@ -61,7 +61,7 @@ Not everybody was pleased. Some people complained that the railroads were orderi
 
 *The facts are real.*
 
-China is almost as wide as the mainland United States, which uses four time zones. China uses one. Since 1949, clocks everywhere in the country have officially shown the same time as clocks in Beijing, the capital, near the eastern side.
+China is about as wide as the mainland United States, which uses four time zones. China uses one. Since 1949, clocks everywhere in the country have officially shown the same time as clocks in Beijing, the capital, near the eastern side.
 
 A single time has real advantages. Nobody has to ask "Your time or mine?" before a telephone call. A train timetable means the same thing in every station, and a national news program begins at the same hour for everyone. The government that chose it also wanted the whole country to feel like one place.
 

@@ -120,7 +120,7 @@
     },
     {
       "id": "g6-m01-check-m3",
-      "prompt": "For your child to work alone, in writing, with no hints: Ari walks 3 miles in 45 minutes. Bo walks 5 miles in 80 minutes. Both walk at a steady speed. A. Lu says Bo is faster, because 5 miles is more than 3. What did Lu forget? B. Find each speed in miles per hour. C. They start together. How far apart are they after 2 hours?",
+      "prompt": "For your child to work alone, in writing, with no hints: Ari walks 3 miles in 45 minutes. Bo walks 5 miles in 80 minutes. Both walk at a steady speed. A. Lu says Bo is faster, because 5 miles is more than 3. What did Lu forget? B. Find each speed in miles per hour. C. They start together and walk the same way. How far apart are they after 2 hours?",
       "lookFor": "A: The time. A distance alone doesn't tell you a speed. B: Ari walks 1 mile in 15 minutes, which is 4 miles per hour. Bo walks 1 mile in 16 minutes, which is 3.75 miles per hour. C: 8 miles and 7.5 miles, so half a mile.",
       "ifNotYet": "Revisit g6-m01-l02 and g6-m01-l05. Time two walks or rides of different lengths, and find both speeds in miles per hour.",
       "standards": ["6.RP.A.2", "6.RP.A.3.b"],
