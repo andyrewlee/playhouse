@@ -84,66 +84,92 @@
         "say": "Sort each function: linear or not linear?",
         "bins": [{"text": "Linear"}, {"text": "Not linear"}],
         "items": [
-          {"text": "y = 5x − 2", "bin": 0},
-          {"text": "y = x²", "bin": 1},
+          {"text": "y = x³", "bin": 1},
           {"text": "y = 12/x", "bin": 1},
           {"text": "y = (x + 4)/2", "bin": 0},
           {"text": "y = −7", "bin": 0},
-          {"text": "y = x³", "bin": 1}
+          {"text": "y = 3(x − 1) + x", "bin": 0},
+          {"text": "y = x(x + 1)", "bin": 1}
         ],
         "hints": [
-          "Can you write it as y = mx + b, with x on its own and not squared, cubed or dividing?",
+          "Can you rewrite it as y = mx + b, with x on its own and not squared, cubed or dividing?",
           "If you are not sure, try x = 1, 2 and 3. Does y change by the same amount each time?"
         ]
       },
       {
         "type": "choose",
-        "say": "Why are (1, 1), (2, 4) and (3, 9) not on one straight line?",
-        "options": [{"text": "The points do not include (0, 0)."}, {"text": "y goes up 3 and then 5 for equal steps in x, so the rate is not constant."}, {"text": "y gets bigger as x gets bigger."}],
+        "say": "Which reason proves that (1, 1), (2, 4) and (3, 9) are not on one straight line?",
+        "options": [
+          {"text": "The points do not include (0, 0)."},
+          {"text": "y goes up by 3, then by 5."},
+          {"text": "y gets bigger as x gets bigger."},
+          {"text": "There are only three points."}
+        ],
         "answer": 1,
         "hints": [
           "Does a line have to go through (0, 0)? Think of y = x + 5.",
-          "Find how much y changes from the first point to the second, and from the second to the third."
+          "What would have to be the same between each pair of points on a line?"
         ]
       },
       {
         "type": "choose",
         "say": "Which table shows a function that is not linear?",
-        "options": [{"text": "x: 0, 2, 4, 6 and y: 1, 4, 7, 10"}, {"text": "x: 0, 1, 2, 3 and y: 10, 8, 6, 4"}, {"text": "x: 1, 2, 3, 4 and y: 12, 6, 4, 3"}],
+        "options": [
+          {"text": "x: 0, 2, 4, 6 and y: 1, 4, 7, 10"},
+          {"text": "x: 0, 1, 2, 3 and y: 10, 8, 6, 4"},
+          {"text": "x: 1, 2, 3, 4 and y: 12, 6, 4, 3"},
+          {"text": "x: 1, 2, 4, 5 and y: 5, 8, 14, 17"}
+        ],
         "answer": 2,
         "hints": [
-          "In each table, x moves in equal steps. Find the change in y each time.",
-          "Which table's changes in y are not all the same?"
+          "Is x moving in equal steps in every table? Find the change in y for each 1 that x moves.",
+          "Which table's rate is not the same all the way through?"
         ]
       },
       {
         "type": "choose",
-        "say": "The volume of a cube is V = s³. What is V when s is 4?",
-        "options": [{"text": "64"}, {"text": "12"}, {"text": "16"}],
-        "answer": 0,
+        "say": "A cube's edges are 4 cm long. If you make every edge twice as long, what happens to its volume, V = s³?",
+        "options": [
+          {"text": "It doubles."},
+          {"text": "It becomes 6 times as big."},
+          {"text": "It becomes 4 times as big."},
+          {"text": "It becomes 8 times as big."}
+        ],
+        "answer": 3,
         "hints": [
-          "s³ means s × s × s, not s × 3.",
-          "Work out 4 × 4 first, then multiply by 4 again."
+          "What does s³ mean? What is the volume when s is 4?",
+          "What is the volume when s is 8? How many of the first cube would fit inside it?"
         ]
       },
       {
         "type": "choose",
-        "say": "Leo says y = 3(x + 2) is not linear because it has parentheses. Is Leo right?",
-        "options": [{"text": "No. It is the same as y = 3x + 6, so it is linear."}, {"text": "Yes. Parentheses make the graph curve."}, {"text": "Yes. It has no number added at the end."}],
+        "say": "Leo says y = 3(x + 2) is not linear, because it has parentheses. Is Leo right?",
+        "options": [
+          {"text": "No. It is the same rule as y = 3x + 6."},
+          {"text": "Yes. Parentheses make a graph curve."},
+          {"text": "Yes. It has no number added at the end."},
+          {"text": "No. It is the same rule as y = 3x + 2."}
+        ],
         "answer": 0,
         "hints": [
-          "Use the distributive property: multiply 3 by each term inside the parentheses.",
+          "What does the 3 in front of the parentheses multiply?",
           "Once it is rewritten, does it fit the form y = mx + b?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which situation is not a linear function?",
-        "options": [{"text": "A square tile's perimeter and its side length"}, {"text": "Pay at $15 an hour and the hours worked"}, {"text": "A square tile's area and its side length"}],
-        "answer": 2,
+        "say": "Which of these are NOT linear functions? Tap every one.",
+        "options": [
+          {"text": "A square tile's perimeter, for its side length"},
+          {"text": "Pay at $15 an hour, for the hours worked"},
+          {"text": "A square tile's area, for its side length"},
+          {"text": "Each person's share of 12 cookies, for the number of people"},
+          {"text": "A candle's height, if it burns 2 cm an hour"}
+        ],
+        "answer": [2, 3],
         "hints": [
-          "Write a rule for each one. Which rule multiplies the input by itself?",
-          "Try sides of 1, 2 and 3 for both square rules. Which one changes by the same amount each step?"
+          "Try the inputs 1, 2 and 3 for each one. What outputs do you get?",
+          "Which outputs change by the same amount each time? Going down can be steady too."
         ]
       },
       {

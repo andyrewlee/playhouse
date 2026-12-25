@@ -83,22 +83,33 @@
       {"type": "show", "say": "The graph of a function is all of its ordered pairs. Each input is read across on the x-axis and its output is read up on the y-axis.", "show": [{"text": "y = 2x + 1"}, {"text": "(0, 1), (1, 3), (2, 5), (3, 7)"}, {"text": "Plot every pair: that is the graph."}]},
       {
         "type": "choose",
-        "say": "Which point is on the graph of y = 2x + 1?",
-        "options": [{"text": "(9, 4)"}, {"text": "(4, 9)"}, {"text": "(4, 10)"}],
-        "answer": 1,
+        "say": "Which points are on the graph of y = 2x + 1? Tap every one.",
+        "options": [
+          {"text": "(9, 4)"},
+          {"text": "(4, 9)"},
+          {"text": "(−3, −5)"},
+          {"text": "(−3, 5)"},
+          {"text": "(0.5, 2)"},
+          {"text": "(5, 10)"}
+        ],
+        "answer": [1, 2, 4],
         "hints": [
-          "The first number in each pair is the input. Put it into the rule.",
-          "Does 2 times the input, plus 1, give the second number?"
+          "The first number in each pair is the input. What does the rule give for it?",
+          "What is 2 × (−3) + 1? Watch the sign."
         ]
       },
       {
         "type": "choose",
-        "say": "Which graph shows y as a function of x?",
-        "options": [{"text": "A U shape that opens upward, like y = x²"}, {"text": "A circle with its center at (0, 0)"}, {"text": "A straight up-and-down line through (2, 0)"}],
-        "answer": 0,
+        "say": "Which of these graphs shows y as a function of x?",
+        "options": [
+          {"model": {"kind": "coordinate-plane", "max": 6, "points": [{"x": 1, "y": 3}, {"x": 3, "y": 1}, {"x": 3, "y": 5}, {"x": 5, "y": 3}]}},
+          {"model": {"kind": "coordinate-plane", "max": 6, "points": [{"x": 1, "y": 5}, {"x": 2, "y": 2}, {"x": 4, "y": 2}, {"x": 5, "y": 5}]}},
+          {"model": {"kind": "coordinate-plane", "max": 6, "points": [{"x": 1, "y": 3}, {"x": 2, "y": 2}, {"x": 2, "y": 4}, {"x": 5, "y": 5}]}}
+        ],
+        "answer": 1,
         "hints": [
-          "Picture sliding an up-and-down line across each graph.",
-          "Which graph does that line never touch in two places at once?"
+          "Picture the key on its string sliding across each graph. Does it ever touch two points at once?",
+          "Two points at the same height: is that one input with two outputs, or two inputs with one output?"
         ]
       },
       {
@@ -117,36 +128,42 @@
         ]
       },
       {
+        "type": "model",
+        "say": "The rule is y = 5 − 2x. Plot its points for the inputs −1, 0, 1 and 3.",
+        "model": {"kind": "coordinate-plane", "min": -4, "max": 8, "points": [{"x": -1, "y": 7}, {"x": 0, "y": 5}, {"x": 1, "y": 3}, {"x": 3, "y": -1}]},
+        "hints": [
+          "For each input, first find 2 times it. What do you get when you take that away from 5?",
+          "What is 5 − (−2)? And which way do you go from 0 for a negative input?"
+        ]
+      },
+      {
         "type": "choose",
-        "say": "The graph of a function goes through the point (6, 2). What is the output when the input is 6?",
-        "options": [{"text": "6"}, {"text": "8"}, {"text": "2"}],
+        "say": "A line graph of a tank shows the points (0, 40), (5, 25) and (10, 10), with minutes across and liters up. What does (5, 25) mean?",
+        "options": [
+          {"text": "After 25 minutes there are 5 liters."},
+          {"text": "The tank loses 25 liters in 5 minutes."},
+          {"text": "After 5 minutes there are 25 liters."},
+          {"text": "The tank loses 5 liters every minute."}
+        ],
         "answer": 2,
         "hints": [
-          "In an ordered pair, which number is the input?",
-          "The output is the other number in the pair."
-        ]
-      },
-      {
-        "type": "number-line",
-        "say": "The rule is y = 3x. The outputs for the inputs 0 to 5 are marked on this line. Which outputs are missing?",
-        "from": 0,
-        "to": 15,
-        "step": 3,
-        "missing": [6, 12],
-        "options": [6, 10, 12],
-        "hints": [
-          "Find the output for the input 2. Multiply it by 3.",
-          "Now find the output for the input 4 the same way."
+          "In an ordered pair, which number is the input? What are the inputs here?",
+          "Does the second number tell how much is in the tank, or how much has gone?"
         ]
       },
       {
         "type": "choose",
-        "say": "A graph shows a ball's height against time. The ball is 5 feet up at 0 seconds and again at 2 seconds. Is the graph a function?",
-        "options": [{"text": "No. Two times share the same height."}, {"text": "Yes. Each time has exactly one height."}, {"text": "No. The graph is curved."}],
+        "say": "A graph shows a ball's height against time. The ball is 5 feet up at 0 seconds and again at 2 seconds. Is height a function of time? Is time a function of height?",
+        "options": [
+          {"text": "Yes to both"},
+          {"text": "Only height is a function of time."},
+          {"text": "Only time is a function of height."},
+          {"text": "No to both"}
+        ],
         "answer": 1,
         "hints": [
-          "Here time is the input. Could the ball be at two heights at one moment?",
-          "Is it allowed for two inputs to share one output?"
+          "At one moment, could the ball be at two heights?",
+          "Now start from the height 5 feet. How many times go with it?"
         ]
       },
       {

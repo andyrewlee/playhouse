@@ -79,73 +79,90 @@
     "screens": [
       {"type": "show", "say": "To compare two functions, find each one's rate of change and initial value, however it is shown.", "show": [{"text": "A: y = 3x + 10"}, {"text": "B: x 0, 1, 2 and y 4, 9, 14"}, {"text": "A: rate 3, starts at 10. B: rate 5, starts at 4."}]},
       {
-        "type": "equation",
-        "say": "In a linear table, y rises 18 while x rises 3. What is the rate of change, the rise in y per unit of x?",
-        "a": 18,
-        "b": 3,
-        "op": "÷",
-        "options": [6, 15, 54],
-        "answer": 6,
-        "hints": [
-          "The rate of change is the change in y divided by the change in x.",
-          "Share the rise of 18 equally over 3 steps."
-        ]
-      },
-      {
         "type": "choose",
-        "say": "Function A is y = 2x + 9. Function B is a line through (0, 1) and (2, 9). Which has the greater rate of change?",
-        "options": [{"text": "Function A"}, {"text": "They have the same rate of change"}, {"text": "Function B"}],
+        "say": "Function A is y = 4x + 6. Function B is the table x: 1, 3, 5 and y: 12, 22, 32. Which has the greater initial value?",
+        "options": [
+          {"text": "A, because 6 is less than 12"},
+          {"text": "B, because its table starts at 12"},
+          {"text": "B, because it is 7 when x is 0"},
+          {"text": "They are the same."}
+        ],
         "answer": 2,
         "hints": [
-          "A's rate of change is the number multiplied by x.",
-          "For B, how much does y go up while x goes from 0 to 2? Divide by the change in x."
+          "What does \"initial value\" mean? Which x does it go with?",
+          "B's table starts at 1, not 0. How much does y change for each 1, and what was y one step earlier?"
         ]
       },
       {
         "type": "choose",
-        "say": "Plant A is 12 cm tall and grows 2 cm a week. Plant B's height after x weeks is y = 3x + 8. Which plant has the greater initial value?",
-        "options": [{"text": "Plant B, which starts at 8 cm"}, {"text": "Plant A, which starts at 12 cm"}, {"text": "Plant B, because it grows faster"}],
+        "say": "Function A is y = 2x + 9. Function B is a line through (0, 1) and (2, 9). At which input are they equal?",
+        "options": [{"text": "2"}, {"text": "They are never equal."}, {"text": "4"}, {"text": "8"}],
+        "answer": 2,
+        "hints": [
+          "What are each function's start and rate?",
+          "How far behind does B start? How much does it catch up at each step?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Plant A is 12 cm tall and grows 2 cm a week. Plant B's height after x weeks is y = 3x + 8. Which is true?",
+        "options": [
+          {"text": "Plant B is always taller, because it grows faster."},
+          {"text": "Plant A is taller at first, and Plant B is taller after week 4."},
+          {"text": "Plant A is always taller, because it starts taller."},
+          {"text": "Plant B is taller at first, and Plant A is taller after week 4."}
+        ],
         "answer": 1,
         "hints": [
-          "The initial value is the height at week 0.",
-          "Which number in y = 3x + 8 is the height at week 0? Compare it with Plant A's start."
+          "How tall is each plant at week 0?",
+          "Which plant gains on the other, and by how much each week?"
         ]
       },
       {
         "type": "sort",
         "say": "Sort each function by its rate of change.",
-        "bins": [{"text": "Rate of change 3"}, {"text": "Rate of change 5"}],
+        "bins": [{"text": "Rate 3"}, {"text": "Rate −3"}, {"text": "Rate 5"}],
         "items": [
-          {"text": "y = 3x − 4", "bin": 0},
-          {"text": "x: 0, 2, 4 and y: 1, 11, 21", "bin": 1},
           {"text": "A line through (1, 2) and (3, 8)", "bin": 0},
-          {"text": "Starts at $20 and adds $5 a week", "bin": 1},
-          {"text": "y = 5x + 7", "bin": 1},
-          {"text": "x: 1, 2, 3 and y: 10, 13, 16", "bin": 0}
+          {"text": "y = 5 − 3x", "bin": 1},
+          {"text": "x: 2, 5, 8 and y: 10, 19, 28", "bin": 0},
+          {"text": "x: 0, 2, 4 and y: 1, 11, 21", "bin": 2},
+          {"text": "Starts at $20 and adds $5 a week", "bin": 2},
+          {"text": "x: 0, 2, 4 and y: 13, 7, 1", "bin": 1}
         ],
         "hints": [
-          "For a table or two points, divide the change in y by the change in x.",
-          "Watch the tables where x goes up by 2, not by 1."
+          "For a table or two points, how much does y change? How much does x change?",
+          "Is the output going up or down as x goes up? What does that say about the sign?"
         ]
       },
       {
         "type": "choose",
-        "say": "Plan A costs $25 plus $5 per gigabyte. Plan B costs y = 3x + 40 dollars for x gigabytes. Which plan costs less for 10 gigabytes?",
-        "options": [{"text": "Plan B"}, {"text": "Plan A"}, {"text": "They cost the same"}],
+        "say": "Plan A costs $25 plus $5 per gigabyte. Plan B costs y = 3x + 40 dollars for x gigabytes. When is Plan B the cheaper one?",
+        "options": [
+          {"text": "When you use more than 7.5 gigabytes"},
+          {"text": "When you use fewer than 7.5 gigabytes"},
+          {"text": "Always, because $3 is less than $5"},
+          {"text": "Never, because $40 is more than $25"}
+        ],
         "answer": 0,
         "hints": [
-          "Work out Plan A for 10 gigabytes: the start plus 10 times the rate.",
-          "Now put 10 into Plan B's equation and compare."
+          "Which plan has the head start, and by how much? How much does the other catch up per gigabyte?",
+          "Try 5 gigabytes and 10 gigabytes in both plans. Which one wins each time?"
         ]
       },
       {
         "type": "choose",
-        "say": "Tank A starts with 300 liters and loses 12 liters a minute. Tank B's water after x minutes is y = 260 − 8x. Which tank drains faster?",
-        "options": [{"text": "Tank B"}, {"text": "They drain at the same rate"}, {"text": "Tank A"}],
-        "answer": 2,
+        "say": "Tank A starts with 300 liters and loses 12 liters a minute. Tank B's water after x minutes is y = 260 − 8x. Which statement is true?",
+        "options": [
+          {"text": "Tank B has the greater rate, so it drains faster."},
+          {"text": "Tank A has the greater rate, and it drains faster."},
+          {"text": "Tank A has the greater rate, but Tank B drains faster."},
+          {"text": "Tank B has the greater rate, but Tank A drains faster."}
+        ],
+        "answer": 3,
         "hints": [
-          "How many liters does each tank lose in one minute?",
-          "The tank that loses more each minute drains faster, whichever starts fuller."
+          "Write each rate with its sign. Which is greater on a number line?",
+          "Which tank loses more water each minute? Is that the same question?"
         ]
       },
       {

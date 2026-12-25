@@ -80,65 +80,88 @@
       {"type": "show", "say": "In y = mx + b, m is the rate of change and b is the output at x = 0. Each step of 1 in x adds m to y, so the graph is a straight line.", "show": [{"text": "y = 3x + 1"}, {"text": "x: 0, 1, 2, 3"}, {"text": "y: 1, 4, 7, 10 (up 3 each time)"}]},
       {
         "type": "choose",
-        "say": "In y = −3x + 8, what are m and b?",
-        "options": [{"text": "m = 8 and b = −3"}, {"text": "m = −3 and b = 8"}, {"text": "m = 3 and b = 8"}],
+        "say": "In y = 8 − 3x, what are m and b?",
+        "options": [
+          {"text": "m = 8 and b = −3"},
+          {"text": "m = −3 and b = 8"},
+          {"text": "m = 3 and b = 8"},
+          {"text": "m = 8 and b = 3"}
+        ],
         "answer": 1,
         "hints": [
-          "m is the number multiplied by x. Keep its sign.",
-          "b is the number added on by itself."
+          "Which number is multiplied by x? What sign goes with it?",
+          "What is y when x is 0?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which table shows a linear function?",
-        "options": [{"text": "x: 0, 1, 2, 3 and y: 4, 7, 10, 13"}, {"text": "x: 0, 1, 2, 3 and y: 1, 2, 4, 8"}, {"text": "x: 0, 1, 2, 3 and y: 0, 1, 4, 9"}],
-        "answer": 0,
-        "hints": [
-          "In each table x goes up by 1 every time. Find how much y changes each time.",
-          "In which table is the change in y the same every time?"
-        ]
-      },
-      {
-        "type": "number-line",
-        "say": "The rule is y = 4x − 3. Its outputs for the inputs 1, 2, 3, 4 and 5 are on this line. Which outputs are missing?",
-        "from": 1,
-        "to": 17,
-        "step": 4,
-        "missing": [9, 13],
-        "options": [9, 11, 13],
-        "hints": [
-          "Put x = 3 into the rule: 4 times 3, then subtract 3.",
-          "Each time x goes up 1, the output goes up 4."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Which equation is 2x + y = 7 written in the form y = mx + b?",
-        "options": [{"text": "y = 2x + 7"}, {"text": "y = 7x − 2"}, {"text": "y = −2x + 7"}],
+        "say": "Which table shows a linear function? Look at the x-values too.",
+        "options": [
+          {"text": "x: 0, 1, 2, 3 and y: 1, 2, 4, 8"},
+          {"text": "x: 0, 1, 3, 4 and y: 2, 4, 6, 8"},
+          {"text": "x: 0, 1, 3, 6 and y: 4, 7, 13, 22"},
+          {"text": "x: 1, 2, 3, 4 and y: 1, 4, 9, 16"}
+        ],
         "answer": 2,
         "hints": [
-          "To get y alone, what do you take away from both sides?",
-          "Taking 2x away from the left side means taking 2x away from 7 too."
+          "In which tables does x go up by the same amount each time? In which does it jump?",
+          "How much does y change for each 1 that x goes up? Is that the same all the way through the table?"
         ]
       },
       {
         "type": "choose",
-        "say": "A linear function has the table x: 0, 1, 2 and y: 5, 9, 13. What is y when x is 6?",
-        "options": [{"text": "25"}, {"text": "30"}, {"text": "29"}],
+        "say": "A table has x: 3, 5, 7 and y: 10, 16, 22. What is its equation?",
+        "options": [
+          {"text": "y = 6x − 8"},
+          {"text": "y = 3x + 10"},
+          {"text": "y = 6x + 10"},
+          {"text": "y = 3x + 1"}
+        ],
+        "answer": 3,
+        "hints": [
+          "How much does y go up for each 1 that x goes up? Careful: x goes up by 2 here.",
+          "The table starts at x = 3. Go back to x = 0. What would y be there?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which equation is 6x + 2y = 14 written in the form y = mx + b?",
+        "options": [
+          {"text": "y = −6x + 14"},
+          {"text": "y = 3x + 7"},
+          {"text": "y = −3x + 7"},
+          {"text": "y = −3x + 14"}
+        ],
         "answer": 2,
         "hints": [
-          "How much does y go up each time x goes up 1? What is y when x is 0?",
-          "Write the equation y = mx + b, then put in 6 for x."
+          "To get 2y alone, what do you take away from both sides?",
+          "Then y, not 2y, has to stand alone. What do you do to every term?"
         ]
       },
       {
         "type": "choose",
-        "say": "Is y = 6 a linear function?",
-        "options": [{"text": "Yes. It is y = 0x + 6, a flat straight line."}, {"text": "No. It has no x, so it is not a function."}, {"text": "No. Its graph is an up-and-down line."}],
-        "answer": 0,
+        "say": "A stack of 4 nested bowls is 13 cm tall, and a stack of 9 is 23 cm tall. How tall is a stack of 20?",
+        "options": [{"text": "40 cm"}, {"text": "45 cm"}, {"text": "51 cm"}, {"text": "65 cm"}],
+        "answer": 1,
         "hints": [
-          "Make a table: what is y when x is 1? When x is 2?",
-          "Does every input have one output? Do the points lie on a straight line?"
+          "How many bowls were added between the two stacks, and how much taller did the stack get?",
+          "How much does each extra bowl add? How many more bowls is 20 than 9?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which equations are linear functions? Tap every one.",
+        "options": [
+          {"text": "y = 6"},
+          {"text": "y = x × x"},
+          {"text": "y = −x"},
+          {"text": "x = 6"},
+          {"text": "2x + y = 7"}
+        ],
+        "answer": [0, 2, 4],
+        "hints": [
+          "Can you write each one as y = mx + b? Remember that m or b can be 0.",
+          "Picture each graph. Which one is an up-and-down line? Does each input there have one output?"
         ]
       },
       {

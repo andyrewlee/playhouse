@@ -81,12 +81,17 @@
       {"type": "show", "say": "A function is a rule that gives exactly one output for each input. Outputs may repeat, but an input never gets two different outputs.", "show": [{"text": "input 1 → output 4"}, {"text": "input 2 → output 7"}, {"text": "input 3 → output 4"}]},
       {
         "type": "choose",
-        "say": "Which table shows y as a function of x?",
-        "options": [{"text": "x: 1, 2, 3, 4 and y: 6, 6, 8, 8"}, {"text": "x: 1, 2, 2, 4 and y: 3, 5, 7, 9"}, {"text": "x: 5, 5, 5, 5 and y: 1, 2, 3, 4"}],
-        "answer": 0,
+        "say": "Which tables show y as a function of x? Tap every one.",
+        "options": [
+          {"text": "x: 1, 2, 3, 4 and y: 6, 6, 8, 8"},
+          {"text": "x: 1, 2, 2, 4 and y: 3, 5, 7, 9"},
+          {"text": "x: −2, 0, 2, 4 and y: 5, 5, 5, 5"},
+          {"text": "x: 5, 5, 5, 5 and y: 1, 2, 3, 4"}
+        ],
+        "answer": [0, 2],
         "hints": [
           "Look for an input, an x, that appears more than once.",
-          "When an x appears twice, does it get the same y both times?"
+          "When an x appears twice, does it get the same y both times? Does it matter if a y repeats?"
         ]
       },
       {
@@ -109,40 +114,47 @@
       {
         "type": "choose",
         "say": "Which set of ordered pairs is not a function?",
-        "options": [{"text": "(1, 2), (2, 4), (3, 6), (4, 8)"}, {"text": "(0, 3), (1, 3), (2, 3), (3, 3)"}, {"text": "(4, 1), (4, −1), (9, 3), (9, −3)"}],
+        "options": [
+          {"text": "(1, 2), (2, 1), (3, 2), (4, 1)"},
+          {"text": "(0, 3), (1, 3), (2, 3), (3, 3)"},
+          {"text": "(4, 1), (9, 3), (1, 4), (9, −3)"},
+          {"text": "(−3, 9), (3, 9), (−2, 4), (2, 4)"}
+        ],
         "answer": 2,
         "hints": [
-          "In an ordered pair, the first number is the input. Look at the first numbers.",
-          "Does any first number appear with two different second numbers?"
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "The rule multiplies each input by 6. What is the output for an input of 7?",
-        "a": 7,
-        "b": 6,
-        "op": "×",
-        "options": [13, 42, 48],
-        "answer": 42,
-        "hints": [
-          "The rule multiplies. It does not add.",
-          "Work out 7 groups of 6."
+          "In an ordered pair, which number is the input?",
+          "Does any input appear with two different second numbers?"
         ]
       },
       {
         "type": "choose",
-        "say": "The rule is y = 3x − 2. What is the output when the input is −4?",
-        "options": [{"text": "−10"}, {"text": "−14"}, {"text": "10"}],
+        "say": "The pairs (2, 5), (4, 9) and (□, 7) make a function. Which numbers could NOT go in the box? Tap every one.",
+        "options": [{"text": "2"}, {"text": "5"}, {"text": "4"}, {"text": "7"}, {"text": "0"}],
+        "answer": [0, 2],
+        "hints": [
+          "The box is an input. Which inputs already have an output?",
+          "If one of those got the output 7 as well, how many outputs would it have?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The rule is y = 3x − 2. Which input gives the output −14?",
+        "options": [{"text": "−16/3"}, {"text": "−4"}, {"text": "−44"}, {"text": "4"}],
         "answer": 1,
         "hints": [
-          "First multiply the input by 3. A negative times a positive is negative.",
-          "Now subtract 2 from that product. Subtracting makes it more negative."
+          "This time you know the output. What has to be undone first: the times 3, or the minus 2?",
+          "Put your choice back into the rule. Do you get −14?"
         ]
       },
       {
         "type": "choose",
         "say": "Mia says the pairs (−3, 9), (3, 9) and (0, 0) are not a function, because two inputs share the output 9. Is Mia right?",
-        "options": [{"text": "Yes. Each output can be used only once."}, {"text": "No. Each input has one output, and outputs may repeat."}, {"text": "Yes. Negative inputs are not allowed."}],
+        "options": [
+          {"text": "Yes. Each output can be used only once."},
+          {"text": "No. Each input has one output, and outputs may repeat."},
+          {"text": "Yes. An input can't be a negative number in a function."},
+          {"text": "No. A list with only three pairs is always a function."}
+        ],
         "answer": 1,
         "hints": [
           "What does a function forbid: an input with two outputs, or an output with two inputs?",
