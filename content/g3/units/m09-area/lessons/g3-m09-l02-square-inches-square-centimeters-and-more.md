@@ -16,7 +16,7 @@ About 15 minutes.
 - Draw or print a sheet of centimeter grid paper and a sheet of inch grid paper (rule lines 1 centimeter or 1 inch apart if you have none).
 - Cut 6 squares of newspaper, each 1 foot (12 inches) on every side.
 - With masking tape, mark a square on the floor with sides of 1 meter. A yardstick is a little short of a meter, so use a meter stick or tape measure for this one.
-- Put out a 3 by 5 inch index card, the paper squares from lesson 1, a pad of sticky notes, a few more index cards, a placemat, the ruler and a pencil.
+- Put out a 3 by 5 inch index card, the paper squares from lesson 1, a pad of sticky notes, about 15 more index cards the same size, a placemat, the ruler and a pencil.
 
 ## Questions to ask
 
@@ -58,11 +58,11 @@ About 15 minutes.
 
 ### Step 4. Step inside: the taped square meter (5 min)
 
-**Do:** Stand together inside the taped square meter. Your child lays newspaper square feet inside it until it's full.
+**Do:** Stand together inside the taped square meter. Your child lays the 6 newspaper square feet in one corner in 2 rows of 3, then picks up the first row and lays it down again as a third row.
 
 **Say:** "This is a square meter. Would you measure a stamp in square meters? A park?"
 
-**Your child:** "Not a stamp, it's way too small. A park, yes." They'll see about 10 newspaper squares fill it, with a strip left over. They only need to know a square meter is the bigger unit.
+**Your child:** "Not a stamp, it's way too small. A park, yes." They'll see that 9 newspaper squares fit, with a strip left bare along two sides. They only need to know a square meter is the bigger unit.
 
 ### Step 5. Swap: sticky notes, then index cards (7 min)
 
@@ -70,7 +70,7 @@ About 15 minutes.
 
 **Say:** "Which count is smaller? Why?"
 
-**Your child:** "The cards. Each one covers more space, so I need fewer." A common slip is "more cards, because they're bigger." Let the covering prove it, then write both answers as "about 12 sticky notes" and "about 6 index cards".
+**Your child:** "The cards. Each one covers more space, so I need fewer." A common slip is "more cards, because they're bigger." Let the covering prove it, then write both answers as "about 24 sticky notes" and "about 14 index cards" (your numbers depend on the placemat).
 
 **Say:** "A made-up unit works fine, as long as you say what it is."
 
