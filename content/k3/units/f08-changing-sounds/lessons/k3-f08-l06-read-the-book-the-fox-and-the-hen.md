@@ -49,11 +49,11 @@ Print The Fox and the Hen mini-book, fold and staple it, and read it yourself on
 
 ### Step 3. Blend: look-alike pairs (1 min)
 
-**Do:** Write these pairs on paper: sad and bad, got and not, hid and had. Your child reads each pair and names the letter that is different.
+**Do:** Write these pairs on paper: sad and bad, got and get, sun and fun. Your child reads each pair and names the letter that is different.
 
 > **Say:** "These pairs are in the book, and they look alike. Read them carefully. Which letter is different?"
 
-**Your child says or does:** "Sad, bad: s and b. Got, not: g and n. Hid, had: i and a."
+**Your child says or does:** "Sad, bad: s and b. Got, get: o and e. Sun, fun: s and f."
 
 ### Step 4. Build or spell: sat, sad, bad (2 min)
 
@@ -134,7 +134,7 @@ Pretend the fox sends a message on the tablet. Write: I sat on a log. I am sad. 
 
 - **How:** On day 2, listen to your child read pages 4 to 7 without help. Then ask: 'Why did the hen hide?', 'How did the fox feel, and why?' and 'Tell me what happened in the story.'
 - **Look for:** Your child reads about 9 of every 10 words correctly, points under each word, and fixes some of their own mistakes. They explain that the hen was scared, the fox was sad because it wanted a pal, and retell beginning, middle and end.
-- **Mastery:** About 90 percent of words read correctly on the second or third read, both 'why' questions answered with a reason from the story, and a retell with 3 events in order.
+- **Mastery:** About 9 of 10 words read correctly (no more than 5 uncorrected errors on those four pages), both 'why' questions answered with a reason from the story, and a retell with 3 events in order.
 - **If not yet:** Reread the book once a day for three more days, echo reading first if needed, and feed the fox any missed words. Before the unit check, reread Meg the Red Hen too for extra fluency practice.
 
 ## Quick check

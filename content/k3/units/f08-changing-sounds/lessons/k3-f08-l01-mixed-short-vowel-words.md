@@ -73,7 +73,7 @@ Five minutes. Put a cup, a pan, a pen, a lid and a pot in a pillowcase (one for 
 
 ### Step 6. Quick check: three cold cards (1 min)
 
-**Do:** Hand your child three cards they have not seen today: hug, ten, rod. They read each one with no help from you.
+**Do:** Hand your child three cards they have not seen today: hug, hen, rod. They read each one with no help from you.
 
 > **Say:** "Three brand-new words. Show me your trick on each one."
 
@@ -98,7 +98,7 @@ On day 2, play Collect All Five (below) while your child is fresh, then do the w
 
 ## If your child needs more support
 
-- Start the grab bag and the real-or-silly pile with only three vowels (a, i, o). Add e and u on another day, since those two sound the most alike.
+- Start the grab bag and the real-or-silly pile with only three vowels (a, i, o). Add e and u on another day: /e/ is easy to mix up with /i/, and /u/ with /o/.
 - Keep the five kitchen things under the vowel tiles all lesson. When your child forgets a sound, they name its object: "pot, /o/."
 
 ## If your child is ready for more
@@ -132,7 +132,7 @@ You are the robot, touching each step picture as you use it. Read cap and web co
 
 ## Check for understanding
 
-- **How:** At the end of day 2, show 10 new cards in random order: 8 real words (lip, hug, pet, mad, rod, tin, bun, keg) and 2 silly words (vot, jep). Your child reads each one.
+- **How:** At the end of day 2, write 10 cards and show them in random order: 8 real words (lip, hug, pet, mad, rod, tin, bun, keg) and 2 silly words (vot, jep). Your child reads each one.
 - **Look for:** Your child reads by finding the vowel and blending, not by guessing; silly words read as written.
 - **Mastery:** 8 of 10 read correctly by blending (this is the 'Read the made-up word' benchmark).
 - **If not yet:** Practice the grab bag with only two or three vowels a day for a few days, and keep the vowel check warm-up going. Try again before the unit check.

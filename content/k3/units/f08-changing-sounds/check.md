@@ -83,7 +83,7 @@ Tick the score as you go.
   - ☐ **1**: One.
   - ☐ **0**: Neither.
 
-**05.** 'Say an. Add /k/ to the start.' Then 'Say it. Add /s/ to the start.'
+**05.** 'Say an. Add /k/ to the start.' Then 'Say the word "it". Add /s/ to the start.'
 - *Your child:* Adds a sound to make a new word.
 - *Answer:* Can; sit.
 - *Score (tick one):*

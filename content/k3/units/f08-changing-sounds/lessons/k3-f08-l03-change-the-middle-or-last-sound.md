@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Put a baseball cap and a cup on the table, and a pan and a pen. Snap three building bricks of one color into a short row, with a fourth brick of another color nearby: one brick per sound, like the sound boxes. Pull tiles c, a, t, h, o, p, u, i, e, n, b, d, and word cards cat, hat, hot, hop, top, cap and cup. Write the chain cat, hat, hot, hop, top down a strip of paper like a ladder.
+Five minutes. Put a baseball cap and a cup on the table, and a pan and a pen. Snap three building bricks of one color into a short row, with a fourth brick of another color nearby: one brick per sound, like the sound boxes. Pull tiles c, a, t, h, o, p, u, i, e, n, b, d, and word cards cat, hat, hot, hop, top, cap and cup. Write the chain on a strip of paper like a ladder: cat on the bottom rung, then hat, hot and hop, with top at the top.
 
 ## Questions to ask
 

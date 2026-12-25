@@ -19,7 +19,7 @@ What research says, in plain words, and where it comes from:
 
 Write play, little, down and was on index cards in big letters, plus one card that says saw. Read the heart notes so you know which part of each word is tricky:  
 - play: p and l are regular (your child can say /p/ /l/). The ay says /ā/, a pattern they will learn in 1st grade, so ay gets a heart.  
-- little: l, i, t and l are all regular: /l/ /i/ /t/ /l/. The double t and the silent e at the end are the tricky part, so 'tle' gets a heart.  
+- little: l, i, t and l are all regular: /l/ /i/ /t/ /l/. The double t and the silent e at the end are the tricky part, so the second t and the e get hearts.  
 - down: d and n are regular. The ow says /ou/ (like ouch), so ow gets a heart.  
 - was: w is regular. The a says /u/ and the s says /z/, so a and s get hearts.  
 Hide six known sight word cards (me, here, for, come, said, look) under three upside-down cups, two under each. Write three sentences on paper strips: We can play. Sit down here. It was a little cat. Tape the four new cards low on a wall and have a flashlight ready.

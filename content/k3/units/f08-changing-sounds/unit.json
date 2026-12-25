@@ -103,7 +103,7 @@
     },
     {
       "id": "k3-f08-check-05",
-      "prompt": "'Say an. Add /k/ to the start.' Then 'Say it. Add /s/ to the start.'",
+      "prompt": "'Say an. Add /k/ to the start.' Then 'Say the word \"it\". Add /s/ to the start.'",
       "lookFor": "Can; sit.",
       "ifNotYet": "Revisit k3-f08-l02, k3-f08-l03, k3-f08-l04. Play: Word chains out loud: cat, hat, hit, hip, ship. Change one sound each time. Magic sound: 'Say it. Now add /s/ to the front: it, sit.' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
       "standards": ["RF.K.2.e"],
