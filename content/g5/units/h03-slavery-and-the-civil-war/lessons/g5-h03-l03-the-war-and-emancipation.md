@@ -109,7 +109,7 @@ The date of his escape is important. It came more than seven months before the E
 
 ### Step 2. Read: The Planter (10 min)
 
-**Do:** This text is harder than most, so read it twice. Take turns. Stop after "The fort let them pass." Then your child rereads the paragraph that begins "The date of his escape is important" alone and says what is incomplete about calling freedom a gift.
+**Do:** This text is harder than most, so read it twice. Take turns. Stop after "The fort let them pass." Then your child rereads the paragraph that begins "The date of his escape is important" alone, or hears it again, and says what is incomplete about calling freedom a gift.
 
 **Say:** "What did he have to know to make this work? Where did he learn it?" Later: "What did the officers see when they looked at Smalls? What didn't they see?"
 

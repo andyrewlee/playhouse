@@ -66,7 +66,7 @@ About 10 minutes.
 
 **Say:** "Which ones need a lot of people? Which could one person start?"
 
-**Your child:** Finds that nearly all go in *both*. In 1864, after Robert Smalls was arrested for riding a streetcar in Philadelphia, he organized a boycott. Others, such as a young teacher named Caroline Le Count, kept up the protest, and in 1867 a new law opened the cars to all.
+**Your child:** Finds that nearly all go in *both*. In 1864 Robert Smalls was ordered to give up his seat on a Philadelphia streetcar. He got off, and is said to have led a boycott. Others, such as a young teacher named Caroline Le Count, kept up the protest, and in 1867 a new law opened the cars to all.
 
 ### Step 5. Hang: gains and losses (5 min)
 
