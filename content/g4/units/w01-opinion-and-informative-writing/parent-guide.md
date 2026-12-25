@@ -52,6 +52,24 @@ Think out loud: "It has an opinion. But every sentence after it says the same th
 - **Choosing linking words by their sound.** *As a result* sounds grown-up, so it's sprinkled everywhere. Cover it and ask, "Did the first thing cause the second?"
 - **Saving a new reason for the ending.** They want to finish strong. But a new idea there has no room for proof. Give it its own paragraph, or let it go.
 
+## What a good answer sounds like
+
+Here is one paragraph, written three ways.
+
+- **Good:** *Our library should open on Sundays. One reason is that many familys are busy on Saturday. For instance, my sister and I both have games then, so we haven't been since June.* A stranger can follow it, and there's a real case under the reason.
+- **Nearly:** *Our library should open on Sundays because people are busy. People are really, really busy.* Ask, "Who is? Give me one example."
+- **Not yet:** *They should open it more. It's not fair.* Ask, "Who are *they*? What is *it*? Why should I agree?"
+
+**To mark a piece**, ask:
+
+1. Would a stranger know what it's about by the second sentence?
+2. Under each reason or heading, is there something I could check?
+3. Does each paragraph stick to one idea?
+4. Do the linking phrases fit?
+5. Does it end without starting something new?
+
+Write one thing that worked and one question in the margin. A question gets a better second draft than "add more".
+
 ## Try it yourself
 
 1. Which is evidence? "Chess is awesome." "Our chess club grew from 6 players to 19 this year."

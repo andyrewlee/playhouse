@@ -54,6 +54,22 @@ Think out loud: "Read it aloud. *We got to the lake. It was frozen.* That's two 
 - **"The dog wagged it's tail."** We write *the dog's tail*, so *it's* looks right. But *it's* is always short for *it is* or *it has*. Read it that way and listen.
 - **Reaching for the fanciest word.** *The baby galloped to the couch.* They're trying to be vivid, which is good. Ask them to act it out.
 
+## What a good answer sounds like
+
+You give them *We got to the lake it was frozen* to fix.
+
+- **Good:** *We got to the lake, but it was frozen.* Two whole thoughts, joined by a comma and a word that fits.
+- **Nearly:** *We got to the lake, it was frozen.* They heard the pause. Ask, "Can each half stand alone? Then what does it need besides a comma?"
+- **Not yet:** *We got to the lake and. It was frozen.* Read each piece aloud as if it were the only one on the page.
+
+You ask, "Why is it *whose* and not *who's*?"
+
+- **Good:** "*Who's* means *who is*, and that doesn't fit."
+- **Nearly:** "It just looks right." Ask them to say the long form.
+- **Not yet:** A guess. Put *who is* in the sentence and listen together.
+
+**To mark a piece**, have them read it to you. Put a dot where their voice stops and there's no period, and one where there's a period and the thought isn't finished. Those dots are the lesson. Leave the other mistakes for another day.
+
 ## Try it yourself
 
 1. Sentence, fragment or run-on? "After the game ended." "Lin scored we cheered."

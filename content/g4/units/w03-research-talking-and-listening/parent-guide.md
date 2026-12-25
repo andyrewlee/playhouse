@@ -46,6 +46,22 @@ Think out loud: "First try: *A beaver's front teeth never stop growing, so chewi
 - **Giving proof with no explanation.** The link is obvious to them. Get them to write "This shows... because..." after every detail until it's a habit.
 - **Coming with good notes and never looking at them.** Conversation moves quickly, and notes are easily forgotten. Ask, "Is there anything on your card that helps here?"
 
+## What a good answer sounds like
+
+They paraphrase, "A beaver's front teeth never stop growing, so gnawing on wood keeps them from becoming too long."
+
+- **Good:** *Beavers have to chew wood because it wears down teeth that grow all their lives.* The same meaning, in a new sentence.
+- **Nearly:** *Beavers chew wood for their teeth.* It's their own, but the reason has gone. Ask, "What would happen if they stopped?"
+- **Not yet:** *A beaver's front teeth never stop growing, so chewing wood keeps them short.* Two words changed. Turn the page over.
+
+They write about Lila, who gave away the blanket.
+
+- **Good:** *Lila is generous. She gave the dog "the last dry blanket". This shows she cared more about him than about being warm.* A point, proof, and why it's proof.
+- **Nearly:** the first two sentences only. Ask, "So what does that show?"
+- **Not yet:** *Lila is nice and has a dog.* Ask, "Which sentence in the story made you think so?"
+
+**To mark a report**, pick any fact and ask, "Where did this come from?" They should be able to find it in their notes.
+
 ## Try it yourself
 
 1. Break the topic "sleep" into three aspects you could research.

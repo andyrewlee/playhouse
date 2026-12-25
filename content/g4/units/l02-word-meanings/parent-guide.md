@@ -52,6 +52,22 @@ Think out loud: "I don't know *nocturnal*. The words *such as* tell me examples 
 - **Calling every sentence with *like* a simile.** "I like soup" contains the word, after all. Ask for the two things being compared. If there's only one, it isn't a simile.
 - **Treating synonyms as twins.** *Stroll* and *sprint* are both in the thesaurus under *move*. Have your child do both across the room and tell you if they're the same.
 
+## What a good answer sounds like
+
+You ask, "What does *Grandpa's hands were sandpaper* mean?"
+
+- **Good:** "They're really rough. Maybe he works with them a lot." It names what's shared, and what that tells us.
+- **Nearly:** "They're like sandpaper." It repeats the comparison. Ask, "Like it in what way?"
+- **Not yet:** "He's holding sandpaper." Ask, "Could hands really *be* sandpaper?"
+
+You ask, "What does *nocturnal* mean?"
+
+- **Good:** "Awake at night. Owls, bats and raccoons all are."
+- **Nearly:** "Like an owl." It's one example. Ask, "What do all three have in common?"
+- **Not yet:** "It flies." Raccoons don't. Test the guess on every example.
+
+They swap *walked* for another word. *He trudged home through the mud* is good, because the mud and the word agree. *He strolled home through the mud* is nearly there. Ask them to stroll across the room, then trudge, and choose again.
+
 ## Try it yourself
 
 1. If *tele* means far and *scope* means look at, what does a telescope do?

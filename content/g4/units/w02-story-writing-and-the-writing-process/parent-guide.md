@@ -54,6 +54,23 @@ Think out loud: "What did they want? To get home. What got in the way? The dark,
 - **Rushing the best part.** They know what happens and want to get there. Ask, "If this were a movie, which bit would be in slow motion?"
 - **"And it was all a dream."** The story got tangled, and this untangles it at once. Look back at the problem and ask, "What could your character *do* about it?"
 
+## What a good answer sounds like
+
+Here is one moment, written three ways.
+
+- **Good:** *"This way," said Jude, but he said it like a question. Wet leaves slid under my shoes.* It shows a worry nobody names, and there's something to feel.
+- **Nearly:** *Jude was very, very worried. It was a dark, spooky, scary, cold forest.* It tries hard, and it tells. Ask, "What did Jude do that made you think he was worried?"
+- **Not yet:** *We got lost. Then we got home.* Ask, "What happened between those two sentences?" Write down the answer.
+
+**To mark a story**, ask:
+
+1. What does the main character want?
+2. Do the events join with *so* or *but*?
+3. Is the biggest moment also the longest?
+4. Does the character do something that brings about the ending?
+
+Underline your favorite line, and say what it did to you. Then ask about the first "no". Talk about commas and spelling only after the story has stopped changing.
+
 ## Try it yourself
 
 1. Make this exact: "She had some stuff in her bag."

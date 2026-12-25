@@ -49,6 +49,22 @@ Think out loud: "I see *struct* in the middle, one chunk. The end is *ion*. With
 - **Making every vowel short.** Short vowels came first, so *tiger* becomes "tigger". Cover the end of the word: "Is anything closing that i in?"
 - **Going on when it makes no sense.** Many children believe good readers never stop. Let them hear *you* stop, say "Wait, that's not right," and go back.
 
+## What a good answer sounds like
+
+They meet *interrupt* in a sentence.
+
+- **Good:** "In-ter-rupt. *Rupt* is break, so it's breaking into what someone's saying." They used the parts to read it and to understand it.
+- **Nearly:** They read it correctly, but can't say what it means. Ask, "Which part do you know?"
+- **Not yet:** "Internet?" Their eyes stopped at *inter*. Have them touch the last few letters first.
+
+They read a paragraph aloud.
+
+- **Good:** They group the words, the voice follows the meaning, and they stop to mend a slip: "had to wind, no, *wind* the rope."
+- **Nearly:** The words are right, but every sentence sounds the same. Ask, "Which word matters most here?" Then have them try again.
+- **Not yet:** They read past a mistake that makes no sense. Wait for the period, then ask, "What did that sentence say?"
+
+A good reader isn't one who never slips. It's one who notices.
+
 ## Try it yourself
 
 1. Cut *puzzle* and *music* into syllables. What kind is the first part of each?

@@ -52,6 +52,22 @@ Think out loud: "The point comes first: plant more street trees. The first reaso
 - **Deciding the structure from one word.** They spot *because* and say cause and effect. One word is a clue, not proof. Look at what the whole section is doing.
 - **Agreeing with a weak argument because they like the topic.** We all do this. Try the same evidence on something they'd hate, such as an earlier bedtime, and see if it's still convincing.
 
+## What a good answer sounds like
+
+You ask, "How well does the writer support the point about trees?"
+
+- **Good:** "The part about cool sidewalks is strong, because they measured it. *Everyone loves a tree* isn't proof." They judged each reason by itself.
+- **Nearly:** "It's good. They measured." Ask, "Did they measure everything they said?"
+- **Not yet:** "It's good, because I like trees." Ask, "What if you didn't? What would convince you?"
+
+You ask for a summary.
+
+- **Good:** "The writer wants more street trees because they cool the sidewalks and make people happy." Short, with no opinion of their own.
+- **Nearly:** "It's about trees, and one sidewalk was 91 degrees and one was 112." The point is missing. Ask, "What does the writer want?"
+- **Not yet:** Every sentence, retold. Give them one breath to say it in.
+
+In writing, check that a reader could find the proof. "The text says so" isn't enough. "The text says students measured the sidewalks" is.
+
 ## Try it yourself
 
 1. What structure is this? "Rabbits are born blind and without fur. Hares, however, are born with fur and open eyes."

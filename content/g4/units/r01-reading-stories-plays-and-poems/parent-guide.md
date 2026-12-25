@@ -52,6 +52,22 @@ Think out loud: "It *says* he doesn't care. But look at what he does. He goes ou
 - **Saying it's first person because someone says *I*.** They were told to look for *I*, and there it is, inside the quotation marks. Cover the spoken words and look again.
 - **Trusting the narrator completely.** The person telling the story sounds sure. But if a boy says his sister ruined the day, that's how *he* saw it. Ask what she would say.
 
+## What a good answer sounds like
+
+You ask, "How does Dario feel about the team? How do you know?"
+
+- **Good:** "He misses it. He says he doesn't care, but he stood at the fence until the last player left." An inference, and the exact clue.
+- **Nearly:** "He's sad." Ask, "About what? Which words made you think so?"
+- **Not yet:** "He doesn't care. It says so." It does say so! Ask, "What does he *do* on Wednesday?"
+
+You ask for the theme.
+
+- **Good:** "Sometimes people hide what they really want."
+- **Nearly:** "Being honest." Ask, "What does the story show about being honest?"
+- **Not yet:** "Dario quit the team." That belongs in a summary.
+
+**To mark a written answer**, look for three things: an idea, a detail from the text, and a word like *because* that joins them. *He misses the team because he stayed at the fence until everyone left* has all three. Your child's theme needn't match yours. It has to match the story.
+
 ## Try it yourself
 
 1. "Mr. Lund read the letter, folded it small and put it in the pocket over his heart." What can you infer, and what is your clue?
