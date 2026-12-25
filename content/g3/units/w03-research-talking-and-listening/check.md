@@ -10,7 +10,8 @@ Do the check after lesson 7, over two or three weeks, in short sittings of about
 - **Watch, don't coach.** For discussion items, give no reminders about rules or talk moves. Watching quietly is how you see what your child does on their own.
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
 - **Don't say "wrong".** Say "Thanks!" or "I liked how you..." after each item.
-- **Scoring:** each item is Got it, With help, or Not yet. A standard is secure when both of its items are Got it. Item 7 and items 12 to 16 each count for two standards. The two mixed items at the end (M1 and M2) put skills from two lessons together; they don't count toward any one standard.
+- **Scoring:** each item is Got it, With help, or Not yet. A standard is secure when both of its items are Got it. Item 7 and items 12 to 16 each count for two standards. The three mixed items at the end (M1, M2 and M3) put skills from two lessons together; they don't count toward any one standard.
+- **M3 needs a day of its own.** Your child reads two new texts and writes a whole piece from them alone, in one sitting of about an hour. It is practice for English day 5 of the readiness check at the end of the year. That check has a scoring guide with three samples, and you can use it here too. The year-end task is a different kind of writing, so score this piece on its order, its facts and its sentences, and leave the side or the opinion out where it doesn't fit. If an hour is too long, stop, and finish the next day. The scores still count, and the time tells you what to practice.
 - **Stop rule:** stop as soon as your child is tired or upset, and finish another day. The scores still count.
 
 ## The check
@@ -38,6 +39,28 @@ M1. (W.3.8 and SL.3.4) Hand over the sorted octopus notes from item 1. "Use only
 
 M2. (SL.3.2 and SL.3.1.d) Read aloud once: "Some trees lose their leaves in fall, and some stay green all year. Maples and birches drop their leaves. Pines and spruces keep their needles all winter. Losing leaves helps some trees save water in the cold months." "What is the main idea, and one detail?" Then discuss: "Which kind of tree would you rather have in our yard, and why?" At the end: "What do you think now, and why?" **Answer:** A main idea such as "Some trees lose their leaves in fall and some stay green," a supporting detail, and an idea explained in light of the talk, using a detail from the piece. Watch for: does your child use what they heard as evidence in the discussion?
 
+M3. (W.3.8 and W.3.7) **Two new texts, one sitting.** Copy or print the two texts below. Your child works alone, with no help. Read for about 15 minutes, then plan and write for about 35. "Read How Seeds Fly and Float and Seeds That Hitch a Ride. Then write to teach a younger child how seeds travel. Use facts from both texts, in your own words." **Answer:** An opening that names the topic; at least two ways that seeds travel, each in its own part, with facts from both texts in your child's own words; linking words such as also, another and because; and an ending. About 80 words or more, by hand or typed, in one sitting. Watch for: does your child put facts together by idea, or only retell one text and then the other?
+
+#### How Seeds Fly and Float
+
+A plant can't walk. It stays in one place for its whole life. So how do its seeds get to a new place? Many of them ride on the wind or the water.
+
+A dandelion seed has a tuft of soft white hairs on top. The hairs work like a tiny parachute. When the wind blows, the seed lifts off and drifts away. A maple seed has a thin, flat wing. As it falls, the wing makes it spin like the top of a helicopter. The spinning slows its fall, so the wind has more time to carry it.
+
+Other seeds float. A coconut is a very big seed inside a thick, light husk. If it drops from a tree near the beach, the waves may carry it out to sea. It can float for weeks and still grow when it washes up on another shore.
+
+Why do seeds need to travel? If every seed fell under its parent, all the young plants would be crowded together. They would have to share the same light, water and soil. A seed that travels may find more room to grow.
+
+#### Seeds That Hitch a Ride
+
+Have you ever come home from a walk with small, scratchy balls stuck to your socks? You were helping a plant. Those balls are burs, and they have seeds inside. Tiny hooks on a bur catch on fur, feathers and clothes. When an animal scratches the bur off, the seeds land in a new place.
+
+More than 70 years ago, a man in Switzerland took his dog for a walk and found burs all over its fur. He looked at one under a microscope and saw the hooks. They gave him an idea for a new kind of fastener. You may have it on your shoes!
+
+Some seeds ride inside an animal. A bird eats a berry, but it can't break down the hard seeds. Later, the seeds come out in the bird's droppings, far from the bush where the berry grew.
+
+Squirrels help by mistake. They bury acorns in the fall to eat in winter. They don't find every one. A forgotten acorn may grow into an oak tree.
+
 ## Record sheet
 
 | Item | Standard | Got it | With help | Not yet | Notes |
@@ -60,6 +83,7 @@ M2. (SL.3.2 and SL.3.1.d) Read aloud once: "Some trees lose their leaves in fall
 | 16 | SL.3.5 + SL.3.4 | ☐ | ☐ | ☐ | |
 | M1 | W.3.8 + SL.3.4 | ☐ | ☐ | ☐ | |
 | M2 | SL.3.2 + SL.3.1.d | ☐ | ☐ | ☐ | |
+| M3 | W.3.8 + W.3.7 | ☐ | ☐ | ☐ | |
 
 **Reading the results.** For each standard, look at its two items. Both Got it: secure; keep it alive with a discussion, a talk or a small research question now and then. One Got it, or both with help: developing; play the game below for a few minutes on most days this week, then redo those two items. Neither: not yet; revisit the lesson named below, play the game for about a week, then redo the two items on a new day. If your child is secure on each skill alone but not yet on a mixed item, practice using them together as shown below.
 
@@ -78,3 +102,4 @@ M2. (SL.3.2 and SL.3.1.d) Read aloud once: "Some trees lose their leaves in fall
 - **SL.3.6:** revisit g3-w03-l06. Play Fragment fix.
 - **M1:** revisit g3-w03-l02 and g3-w03-l06. Give a talk one category mat at a time, then put the parts together.
 - **M2:** revisit g3-w03-l05 and g3-w03-l04. Find the main idea of a piece read aloud, then discuss a question about it with the talk move cards.
+- **M3:** revisit g3-w03-l02 for sorting notes, and g3-w03-l01 for taking them. Read two short pages about one animal, write each fact on its own card, and sort the cards into groups before writing a word.

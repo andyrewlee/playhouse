@@ -11,7 +11,8 @@ Do the check after lesson 7, over about ten short sittings of 30 to 40 minutes e
 - **Watch, don't coach.** For discussion and presentation items, give no reminders about rules, roles, goals or talk moves. Watching quietly is how you see what your child does on their own.
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
 - **Don't say "wrong".** Say "Thanks!" or "I noticed how you..." after each item.
-- **Scoring:** each item is Got it, With help, or Not yet. A standard is secure when both of its items are Got it. Items 14, 16 and 17 each count for two standards, and items 18 and 19 each count for three. The two mixed items at the end (M1 and M2) put skills from two lessons together; they don't count toward any one standard.
+- **Scoring:** each item is Got it, With help, or Not yet. A standard is secure when both of its items are Got it. Items 14, 16 and 17 each count for two standards, and items 18 and 19 each count for three. The three mixed items at the end (M1, M2 and M3) put skills from two lessons together; they don't count toward any one standard.
+- **M3 needs a day of its own.** Your child reads two new texts and writes a whole piece from them alone, in one sitting of about an hour. It is practice for English day 5 of the readiness check at the end of the year. That check has a scoring guide with three samples, and you can use it here too. The year-end task is a different kind of writing, so score this piece on its order, its facts and its sentences, and leave the side or the opinion out where it doesn't fit. If an hour is too long, stop, and finish the next day. The scores still count, and the time tells you what to practice.
 - **Stop rule:** stop as soon as your child is tired or upset, and finish another day. The scores still count.
 
 ## The check
@@ -42,6 +43,32 @@ M1. (W.7.8 and SL.7.4) Hand back the monarch sources and your child's paraphrase
 
 M2. (SL.7.3 and SL.7.1.d) Give this speech aloud: "Our town pool should stay open until 9 p.m. in the summer. Last July, the lifeguard's log shows the pool turned away about 60 people a night at closing time. Also, every other pool in the state stays open late. And if it closes at 7, kids will have nothing to do and will get into trouble." Your child evaluates the reasoning and evidence. Then discuss "Should the pool stay open later?" for 5 minutes, and partway through, share this new information: "The town says two extra hours of lifeguards would cost about 150 dollars a night." At the end ask: "What do you think now, and why?" **Answer:** The log sound (about 60 people a night), "every other pool" unsupported, the trouble claim a slippery slope; then the cost acknowledged and a view adjusted or kept by weighing the strongest evidence against it. Watch for: does your child use what they found about the reasoning when deciding whether to change their view?
 
+M3. (W.7.8 and W.7.9.b) **Two new texts, one sitting.** Copy or print the two texts below. Your child works alone, with no help. Read for about 20 minutes, then plan and write for about 60. "Read The Day of Two Noons and One Country, One Clock. Then write to explain why people replaced sun time with shared clock time, and what is gained and lost when a very large area shares one time. Use evidence from both texts." **Answer:** An opening that says what will be explained; sun time and shared time explained; the gains (trains, travel, business, one country together) and the losses (the clock no longer fits the sun) with evidence from both texts, named and in your child's own words; clear links such as as a result and on the other hand; and an ending that follows from it. About 300 words or more in one sitting. Watch for: does your child connect the two texts, or write about one and then the other?
+
+#### The Day of Two Noons
+
+*The facts are real.*
+
+For most of history, noon was whatever the sun said it was. When the sun reached its highest point over a town, the town's clocks were set to twelve. Because the sun reaches that point later the farther west you go, every town had a slightly different noon. When it was twelve o'clock in Chicago, it was 12:07 in Indianapolis and only 11:27 in Omaha. Nobody minded, because nobody could travel fast enough to notice.
+
+Then came the railroads. A train could cross dozens of local times in a single day, and each railroad company ran by a time of its own, usually that of its main city. Some large stations displayed several clocks, one for each company. A passenger who read the wrong one could miss a train. Worse, two trains using different times could end up on the same track.
+
+The railroad companies finally agreed on a plan. They divided the country into zones, and within each zone every railroad clock would show the same time. They made the change on Sunday, November 18, 1883. In the eastern part of each zone, noon struck by the sun, the clocks were turned back, and a little later noon struck again. People called it the Day of Two Noons.
+
+Not everybody was pleased. Some people complained that the railroads were ordering the sun about, and a number of cities refused for years to change. The United States government didn't make the zones law until 1918. By then, most people had stopped asking the sun.
+
+#### One Country, One Clock
+
+*The facts are real.*
+
+China is almost as wide as the mainland United States, which uses four time zones. China uses one. Since 1949, clocks everywhere in the country have officially shown the same time as clocks in Beijing, the capital, near the eastern side.
+
+A single time has real advantages. Nobody has to ask "Your time or mine?" before a telephone call. A train timetable means the same thing in every station, and a national news program begins at the same hour for everyone. The government that chose it also wanted the whole country to feel like one place.
+
+The sun, however, hasn't joined in. In the far western region of Xinjiang, about 1,500 miles from Beijing, the winter sun may not rise until nearly ten in the morning by the official clock. In summer it may still be light at ten at night. Offices and schools there often simply start later. Many people in the region, especially Uyghurs, also keep an unofficial local time that is two hours behind Beijing's. Two friends who agree to meet at six may have to ask which six they mean.
+
+So people in Xinjiang live with a problem that would have been familiar to an American railroad passenger in 1882: more than one clock, and the need to know which one to trust.
+
 ## Record sheet
 
 | Item | Standard | Got it | With help | Not yet | Notes |
@@ -67,6 +94,7 @@ M2. (SL.7.3 and SL.7.1.d) Give this speech aloud: "Our town pool should stay ope
 | 19 | SL.7.4 + SL.7.5 + SL.7.6 | ☐ | ☐ | ☐ | |
 | M1 | W.7.8 + SL.7.4 | ☐ | ☐ | ☐ | |
 | M2 | SL.7.3 + SL.7.1.d | ☐ | ☐ | ☐ | |
+| M3 | W.7.8 + W.7.9.b | ☐ | ☐ | ☐ | |
 
 **Reading the results.** For each standard, look at its two items. Both Got it: secure; keep it alive with a discussion, a speech or a small research question now and then. One Got it, or both with help: developing; play the game below for a few minutes on most days this week, then redo those two items. Anything less: not yet; revisit the lesson named below, play the game for about a week, then redo the two items on a new day. If your child is secure on each skill alone but not yet on a mixed item, practice using them together as shown below.
 
@@ -87,3 +115,4 @@ M2. (SL.7.3 and SL.7.1.d) Give this speech aloud: "Our town pool should stay ope
 - **SL.7.6:** revisit g7-w03-l07. Play Who's listening?
 - **M1:** revisit g7-w03-l02 and g7-w03-l07. Check each fact against a second source before planning a talk, and practice saying "According to..." before each borrowed fact.
 - **M2:** revisit g7-w03-l04 and g7-w03-l06. Judge a speaker's reasoning first, then add one new fact and ask "Does this change what you think?"
+- **M3:** revisit g7-w03-l02 for citing and paraphrasing, and g7-w03-l04 for judging evidence. Make a table with a row for each big idea and a column for each text, and write one paragraph from each row.

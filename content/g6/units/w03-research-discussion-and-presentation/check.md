@@ -11,7 +11,8 @@ Do the check after lesson 7, over five or six short sittings of about 30 to 40 m
 - **Watch, don't coach.** For discussion and presentation items, give no reminders about rules, roles, goals or talk moves. Watching quietly is how you see what your child does on their own.
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
 - **Don't say "wrong".** Say "Thanks!" or "I noticed how you..." after each item.
-- **Scoring:** each item is Got it, With help, or Not yet. A standard is secure when both of its items are Got it. Items 14, 16 and 17 each count for two standards, and items 18 and 19 each count for three. If your child gets one of an item's standards but not another, score each standard separately and write it in the Notes column. The two mixed items at the end (M1 and M2) put skills from two lessons together; they don't count toward any one standard.
+- **Scoring:** each item is Got it, With help, or Not yet. A standard is secure when both of its items are Got it. Items 14, 16 and 17 each count for two standards, and items 18 and 19 each count for three. If your child gets one of an item's standards but not another, score each standard separately and write it in the Notes column. The three mixed items at the end (M1, M2 and M3) put skills from two lessons together; they don't count toward any one standard.
+- **M3 needs a day of its own.** Your child reads two new texts and writes a whole piece from them alone, in one sitting of about an hour. It is practice for English day 5 of the readiness check at the end of the year. That check has a scoring guide with three samples, and you can use it here too. The year-end task is a different kind of writing, so score this piece on its order, its facts and its sentences, and leave the side or the opinion out where it doesn't fit. If an hour is too long, stop, and finish the next day. The scores still count, and the time tells you what to practice.
 - **Stop rule:** stop as soon as your child is tired or upset, and finish another day. The scores still count.
 
 ## The check
@@ -42,6 +43,34 @@ M1. (W.6.8 and SL.6.4) Hand back the bat sources and the paraphrase from item 1.
 
 M2. (SL.6.3 and SL.6.1.d) Give this speech aloud: "Our family should start a vegetable garden this spring. First, it would save money. Last summer we spent about 40 dollars a month on vegetables, and the garden center says one packet of tomato seeds costs about 3 dollars. Second, gardening is good exercise. Third, homegrown food just tastes better than anything from a store." Your child lays out the claims and support. Then discuss "Should we try it?" for 6 minutes. At the end: "Review our key ideas and put each point of view in your own words. What do you think now?" **Answer:** Money supported by the family's spending and the seed price (though it leaves out soil, water and other costs), exercise a reason with no evidence, taste unsupported; then a review of key ideas, fair paraphrases of at least two views and a position that weighs the best and weakest support. Watch for: does your child use what they found about the claims' support when weighing the points of view?
 
+M3. (W.6.8 and W.6.9.b) **Two new texts, one sitting.** Copy or print the two texts below. Your child works alone, with no help. Read for about 20 minutes, then plan and write for about 60. "Read The Camera and the Memory and Pictures Welcome. Then write an argument for the director of the Millbrook Museum: should the museum have one day a week with no photos? Use evidence from both texts." **Answer:** A clear claim; at least two reasons in a sensible order, with evidence from both texts, both texts named and the evidence explained; the other side named and answered; an opening, an ending and a mostly formal style. About 250 words or more in one sitting. Either side can be strong. Watch for: does your child notice that the study's second part (zooming in) helps the other side?
+
+#### The Camera and the Memory
+
+*The study is real.*
+
+It seems obvious that taking a picture helps you remember. A psychologist named Linda Henkel wasn't so sure. She had noticed how often people lift a phone, click and walk on, as if the camera would do the looking for them.
+
+To find out, she led college students on a tour of an art museum. They were told to photograph some of the objects and only to look at others. The next day, she tested their memories. The students remembered fewer of the objects they had photographed, and fewer details about them, than of the objects they had simply looked at. One explanation is that people who count on a camera to remember for them stop paying close attention themselves.
+
+Then came a surprise. In a second test, some students were told to zoom in on one part of an object, such as a statue's hands, before they took the picture. This time, the photographs did no harm. The students remembered those objects about as well as the ones they had only looked at. They even remembered the parts that weren't in the picture. Zooming in had made them choose, and choosing had made them look.
+
+The study had limits. The students were told what to photograph, which isn't how most people visit a museum. And a test one day later can't show what a photograph might bring back ten years later.
+
+#### Pictures Welcome
+
+*The Millbrook Museum and the writer are made up.*
+
+I have been a guard at the Millbrook Museum for nine years, and I hear that the director is thinking about a day with no photos. I hope the answer is no.
+
+I understand the complaint. On a busy Saturday, there can be a wall of raised phones in front of our famous blue horse, and a short visitor may see nothing but elbows. But last year we counted 48,000 visitors, and when we asked a few hundred of them how they had heard of us, 4 out of every 10 said they had seen a friend's picture. A small museum can't buy that kind of advertising.
+
+Then there are the visitors I think about most. One man comes every month and photographs a single painting to show his wife, who can no longer leave home. A girl of about eleven takes pictures of hands, only hands, because she is learning to draw them. Tell me that she isn't paying attention.
+
+If crowds are the problem, put a line on the floor and ask people with phones to stand behind it. If flash is the problem, ban flash, as we already do. But don't take away the pictures. For some people, a picture isn't a way to stop looking. It's the reason they begin.
+
+*Walter Quigley, gallery guard*
+
 ## Record sheet
 
 | Item | Standard | Got it | With help | Not yet | Notes |
@@ -67,6 +96,7 @@ M2. (SL.6.3 and SL.6.1.d) Give this speech aloud: "Our family should start a veg
 | 19 | SL.6.4 + SL.6.5 + SL.6.6 | ☐ | ☐ | ☐ | |
 | M1 | W.6.8 + SL.6.4 | ☐ | ☐ | ☐ | |
 | M2 | SL.6.3 + SL.6.1.d | ☐ | ☐ | ☐ | |
+| M3 | W.6.8 + W.6.9.b | ☐ | ☐ | ☐ | |
 
 **Reading the results.** For each standard, look at its two items. Both Got it: secure; keep it alive with a discussion, a speech or a small research question now and then. One Got it, or both with help: developing; play the game below for a few minutes on most days this week, then redo those two items. Anything less: not yet; revisit the lesson named below, play the game for about a week, then redo the two items on a new day. If your child is secure on each skill alone but not yet on a mixed item, practice using them together as shown below.
 
@@ -87,3 +117,4 @@ M2. (SL.6.3 and SL.6.1.d) Give this speech aloud: "Our family should start a veg
 - **SL.6.6:** revisit g6-w03-l07. Play Who's listening?
 - **M1:** revisit g6-w03-l02 and g6-w03-l07. Sort facts into Use and Leave out, and practice saying "According to..." before each borrowed fact.
 - **M2:** revisit g6-w03-l04 and g6-w03-l06. Lay out a speaker's claims and support first, then discuss and close by paraphrasing each view and asking which evidence mattered most.
+- **M3:** revisit g6-w03-l04 for tracing an argument, and g6-w03-l02 for giving credit. Take one study from the news and finish two sentences: 'This shows that' and 'This doesn't show that'.

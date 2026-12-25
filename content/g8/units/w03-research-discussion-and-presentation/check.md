@@ -11,7 +11,8 @@ Do the check after lesson 7, over five or six short sittings of about 30 to 40 m
 - **Watch, don't coach.** For discussion and presentation items, give no reminders about rules, roles, goals or talk moves. Watching quietly is how you see what your child does on their own.
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
 - **Don't say "wrong".** Say "Thanks!" or "I noticed how you..." after each item.
-- **Scoring:** each item is Got it, With help, or Not yet. A standard is secure when both of its items are Got it. Items 14, 16 and 17 each count for two standards, and items 18 and 19 each count for three. The two mixed items at the end (M1 and M2) put skills from two lessons together; they don't count toward any one standard.
+- **Scoring:** each item is Got it, With help, or Not yet. A standard is secure when both of its items are Got it. Items 14, 16 and 17 each count for two standards, and items 18 and 19 each count for three. The three mixed items at the end (M1, M2 and M3) put skills from two lessons together; they don't count toward any one standard.
+- **M3 needs a day of its own.** Your child reads two new texts and writes a whole piece from them alone, in one sitting of about an hour. It is practice for English day 5 of the readiness check at the end of the year. That check has a scoring guide with three samples, and you can use it here too. The year-end task is a different kind of writing, so score this piece on its order, its facts and its sentences, and leave the side or the opinion out where it doesn't fit. If an hour is too long, stop, and finish the next day. The scores still count, and the time tells you what to practice.
 - **Stop rule:** stop as soon as your child is tired or upset, and finish another day. The scores still count.
 
 ## The check
@@ -60,6 +61,34 @@ M1. (W.8.8 and SL.8.4) Hand back the Krakatoa sources and your child's sentences
 
 M2. (SL.8.3 and SL.8.2) Read this campaign speech aloud: "I'm Sam Patel, and I'm running for the school board. If you elect me, I'll bring back art classes in every middle school. Last year, students in our district who took art had a 95 percent attendance rate, compared with 91 percent for students who didn't. My grandfather was a painter, and he taught me to love color. My opponent voted to cut art, and that shows my opponent doesn't care about children. And every employer in America wants creative workers. Vote Patel on Tuesday. Paid for by the Committee to Elect Sam Patel." Say: "What is the motive behind this speech? Then lay out the argument and judge the reasoning and evidence." **Answer:** Motive: political, to win votes. Attendance a correlation, not proof of cause. Grandfather irrelevant. "Doesn't care about children" an unsupported leap from one vote. "Every employer" a sweeping claim with no source. Watch for: does your child use the motive to decide what to check, without assuming everything is false?
 
+M3. (W.8.8 and W.8.9.b) **Two new texts, one sitting.** Copy or print the two texts below. Your child works alone, with no help. Read for about 20 minutes, then plan and write for about 70. "Read The Most Useful Gray Stuff on Earth and What the Romans Left in the Mix. Then write to explain why engineers today are studying a building material that is about 2,000 years old, what they have found, and what they still have to work out. Use evidence from both texts." **Answer:** An opening that says what will be explained and why it matters; the problem with modern concrete (steel rusts, repairs, carbon dioxide), the discovery (lime lumps that seal cracks) and the open questions, each supported with evidence from both texts, named and in your child's own words; precise terms; clear links; and an ending that follows from the explanation. About 350 words or more in one sitting. Watch for: does your child see that the second text answers a problem in the first, and say so?
+
+#### The Most Useful Gray Stuff on Earth
+
+*The facts are real.*
+
+Concrete is so ordinary that we walk on it without a glance, yet people use more of it than of any other material except water. The recipe is simple. Sand and gravel are held together by a paste of cement and water, and as the paste hardens, it locks everything into something very like stone. Unlike stone, it can be poured into almost any shape.
+
+Concrete has one great weakness. It can bear enormous weight pressing down, but it cracks easily when it is pulled or bent. Modern builders solve this by placing steel bars inside it. The steel carries the pull, the concrete carries the push, and together they make bridges and towers possible.
+
+The marriage isn't a perfect one. Tiny cracks form in nearly all concrete, and through them come water and, near the sea or on salted winter roads, salt. The steel begins to rust. Rust takes up more room than steel, so it pushes outward and splits the concrete around it. Many modern concrete structures need major repairs within 50 to 100 years.
+
+There is another cost, and it is harder to see. Cement is made by heating limestone to about 2,600 degrees Fahrenheit. Both the burning fuel and the limestone itself give off carbon dioxide, the main gas that is warming the planet. By most estimates, making cement accounts for about 8 percent of all the carbon dioxide that people release. Concrete that lasted twice as long would have to be made half as often.
+
+#### What the Romans Left in the Mix
+
+*The facts are real.*
+
+The Pantheon in Rome was finished in about the year 128. Its concrete dome, 142 feet across, has no steel in it at all. It has stood through earthquakes, floods and the fall of the empire that built it, and it is still the world's largest concrete dome without steel.
+
+For a long time, scholars gave the credit to volcanic ash, which Roman builders mixed into their concrete. The ash does help. But Roman concrete is also full of small white lumps of lime, a material made from heated limestone. Most experts had dismissed the lumps as a sign of careless mixing.
+
+A team led by Admir Masic, a professor at the Massachusetts Institute of Technology, doubted that explanation. Why would builders who took such trouble over everything else have been careless about this? In 2023, the team reported a different answer. The Romans, they argued, had mixed in a very reactive form of lime while it was dry, so that the concrete grew hot as it was made and the lumps stayed behind. When a crack forms, it tends to run through the lumps. Water gets in, dissolves some of the lime and carries it into the crack, where it hardens and seals the gap.
+
+To test the idea, the team made concrete with and without the reactive lime, cracked both and ran water through them. Within two weeks, the cracks in the first kind had healed. In the second, the water never stopped flowing.
+
+A laboratory block isn't a bridge, however. Nobody yet knows how well the method will work in huge structures with steel inside, or over many decades. It is also worth remembering that we see only the Roman buildings that survived. The ones that fell down have no visitors.
+
 ## Record sheet
 
 | Item | Standard | Got it | With help | Not yet | Notes |
@@ -85,6 +114,7 @@ M2. (SL.8.3 and SL.8.2) Read this campaign speech aloud: "I'm Sam Patel, and I'm
 | 19 | SL.8.4 + SL.8.5 + SL.8.6 | ☐ | ☐ | ☐ | |
 | M1 | W.8.8 + SL.8.4 | ☐ | ☐ | ☐ | |
 | M2 | SL.8.3 + SL.8.2 | ☐ | ☐ | ☐ | |
+| M3 | W.8.8 + W.8.9.b | ☐ | ☐ | ☐ | |
 
 **Reading the results.** For each standard, look at its two items. Both Got it: secure; keep it alive with a discussion, a speech or a small research question now and then. One Got it, or both with help: developing; play the game below for a few minutes on most days this week, then redo those two items. Anything less: not yet; revisit the lesson named below, play the game for about a week, then redo the two items on a new day. If your child is secure on each skill alone but not yet on a mixed item, practice using them together as shown below.
 
@@ -105,3 +135,4 @@ M2. (SL.8.3 and SL.8.2) Read this campaign speech aloud: "I'm Sam Patel, and I'm
 - **SL.8.6:** revisit g8-w03-l07. Play Same idea, three audiences.
 - **M1:** revisit g8-w03-l02 and g8-w03-l07. Check each fact against a second source before planning a talk, and practice saying "According to..." before each borrowed number or idea.
 - **M2:** revisit g8-w03-l04 and g8-w03-l06. With each ad or campaign message, name the motive first, then judge each claim on its own evidence.
+- **M3:** revisit g8-w03-l02 for citing data and paraphrasing, and g8-w03-l04 for judging evidence. Take two articles on one subject and write one sentence that needs both of them to be true.

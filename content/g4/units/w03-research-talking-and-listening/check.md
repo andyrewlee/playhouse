@@ -11,7 +11,8 @@ Do the check after lesson 7, over five or six short sittings of about 20 to 30 m
 - **Watch, don't coach.** For discussion and presentation items, give no reminders about rules, roles or talk moves. Watching quietly is how you see what your child does on their own.
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
 - **Don't say "wrong".** Say "Thanks!" or "I liked how you..." after each item.
-- **Scoring:** each item is Got it, With help, or Not yet. A standard is secure when both of its items are Got it. Items 14, 16 and 17 each count for two standards, and items 18 and 19 each count for three. The two mixed items at the end (M1 and M2) put skills from two lessons together; they don't count toward any one standard.
+- **Scoring:** each item is Got it, With help, or Not yet. A standard is secure when both of its items are Got it. Items 14, 16 and 17 each count for two standards, and items 18 and 19 each count for three. The three mixed items at the end (M1, M2 and M3) put skills from two lessons together; they don't count toward any one standard.
+- **M3 needs a day of its own.** Your child reads two new texts and writes a whole piece from them alone, in one sitting of about an hour. It is practice for English day 5 of the readiness check at the end of the year. That check has a scoring guide with three samples, and you can use it here too. The year-end task is a different kind of writing, so score this piece on its order, its facts and its sentences, and leave the side or the opinion out where it doesn't fit. If an hour is too long, stop, and finish the next day. The scores still count, and the time tells you what to practice.
 - **Stop rule:** stop as soon as your child is tired or upset, and finish another day. The scores still count.
 
 ## The check
@@ -42,6 +43,35 @@ M1. (W.4.8 and SL.4.4) Hand over the sorted sea turtle notes from item 1. "Use o
 
 M2. (SL.4.3 and SL.4.1.d) Give this speech aloud: "I think our family should have a no-screens hour every evening. First, we would talk more. Last week we tried it on two nights and talked at dinner for about 30 minutes, but on the other nights we talked for about 10. Second, we would sleep better. Our doctor told us that screens right before bed can make it harder to fall asleep. Third, it would be fun." Your child names the reasons and evidence. Then discuss "Should we try it?" for 5 minutes. At the end: "What were our key ideas, and what do you think now?" **Answer:** The reasons and evidence named (30 minutes versus 10; the doctor's advice; "fun" with no evidence), and a closing explanation that uses the speaker's evidence, such as "The doctor's point about sleep makes me think we should try it on school nights." Watch for: does your child weigh the speaker's evidence when explaining their own thinking?
 
+M3. (W.4.8 and W.4.9.b) **Two new texts, one sitting.** Copy or print the two texts below. Your child works alone, with no help. Read for about 15 minutes, then plan and write for about 45. "Read The Trouble with a Perfect Lawn and A Note from the Groundskeeper. Then write your opinion for the principal of Pine Hollow School: should the school let part of its lawn grow into a meadow? Use facts from both texts." **Answer:** A clear opinion at the start; at least two reasons, each in its own paragraph, with facts from both texts and at least one text named; linking words such as for example and also; and an ending. About 150 words or more in one sitting. Either side can be strong. Watch for: does your child use a fact from the text that doesn't help their side, and answer it?
+
+#### The Trouble with a Perfect Lawn
+
+*The facts are real.*
+
+A smooth green lawn looks neat, but to a bee it looks like an empty table. Grass that is cut every week never gets the chance to bloom, and most lawns hold only one or two kinds of plants. A hungry bee or butterfly can fly across a whole lawn and find nothing to eat.
+
+A meadow is different. In a meadow, grasses and wildflowers grow tall together, and something is in bloom from spring to fall. Bees and butterflies come for the flowers. Birds come for the insects and the seeds. The roots of many meadow plants grow deep, so they hold the soil in place and help rain soak into the ground.
+
+A meadow also needs less work once it has settled in. Most are cut only once or twice a year. That saves gasoline and time. But "settled in" are important words. A new meadow can take two or three years to fill with flowers. At first it may look as if somebody simply forgot to mow.
+
+#### A Note from the Groundskeeper
+
+*Pine Hollow School and its groundskeeper are made up.*
+
+To the students of Room 12,
+
+Thank you for your letter about the meadow. I have cut the grass at Pine Hollow for eleven years, so I have a few things to say.
+
+It takes me six hours to mow the whole lawn, and I do it about 25 times a year. If the hill behind the library became a meadow, I would save two of those six hours each time. I could use them to fix the fence and the leaky fountain.
+
+Now for my worries. Ticks like tall grass, and ticks can make people sick. We would need to keep a wide, short path around the meadow and teach everyone to stay on it. Some children are also allergic to bee stings. And that hill is where the little ones roll down on sunny days. They would have to roll somewhere else.
+
+I'm not saying yes, and I'm not saying no. I'm saying think hard, because I'm the one who will be out there with the mower.
+
+Your friend,
+Mr. Abbott
+
 ## Record sheet
 
 | Item | Standard | Got it | With help | Not yet | Notes |
@@ -67,6 +97,7 @@ M2. (SL.4.3 and SL.4.1.d) Give this speech aloud: "I think our family should hav
 | 19 | SL.4.4 + SL.4.5 + SL.4.6 | ☐ | ☐ | ☐ | |
 | M1 | W.4.8 + SL.4.4 | ☐ | ☐ | ☐ | |
 | M2 | SL.4.3 + SL.4.1.d | ☐ | ☐ | ☐ | |
+| M3 | W.4.8 + W.4.9.b | ☐ | ☐ | ☐ | |
 
 **Reading the results.** For each standard, look at its two items. Both Got it: secure; keep it alive with a discussion, a speech or a small research question now and then. One Got it, or both with help: developing; play the game below for a few minutes on most days this week, then redo those two items. Neither: not yet; revisit the lesson named below, play the game for about a week, then redo the two items on a new day. If your child is secure on each skill alone but not yet on a mixed item, practice using them together as shown below.
 
@@ -87,3 +118,4 @@ M2. (SL.4.3 and SL.4.1.d) Give this speech aloud: "I think our family should hav
 - **SL.4.6:** revisit g4-w03-l07. Play Family news report with an informal commercial break.
 - **M1:** revisit g4-w03-l02 and g4-w03-l07. Give a report one category mat at a time, then put the parts together.
 - **M2:** revisit g4-w03-l04 and g4-w03-l06. List a speaker's reasons and evidence first, then discuss and close with which evidence mattered most.
+- **M3:** revisit g4-w03-l04 for finding the reasons a writer gives, and g4-w03-l02 for sorting notes from two sources. Fold a paper in half, write facts for yes on one side and for no on the other, and only then choose a side.
