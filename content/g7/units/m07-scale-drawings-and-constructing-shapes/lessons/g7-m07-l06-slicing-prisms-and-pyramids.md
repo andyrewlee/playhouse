@@ -87,7 +87,7 @@ About 15 minutes.
 
 **Say:** "Put each card in every column where it could go."
 
-**Your child:** "A box: triangle, square if a face is square, rectangle, trapezoid, parallelogram, pentagon, hexagon. A square pyramid: triangle, square, trapezoid, and even a pentagon. Neither: circle and octagon."
+**Your child:** "A box: triangle, square, rectangle, trapezoid, parallelogram, pentagon, hexagon. A square pyramid: triangle, square, trapezoid, and even a pentagon. Neither: circle and octagon." If they ask how a box with no square face can give a square, tilt a cut that keeps the 5 cm edge until the slanted side is 5 cm too.
 
 **Say:** "Why can't a careful cut make a circle?"
 

@@ -77,84 +77,77 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "Some conditions give exactly one triangle, some give many, and some give none. A triangle's three angles always add to 180°.", "show": [{"text": "exactly one"}, {"text": "more than one"}, {"text": "none"}]},
       {
         "type": "sort",
-        "say": "How many triangles fit these conditions?",
+        "say": "How many different triangles fit these facts?",
         "bins": [{"text": "Exactly one"}, {"text": "More than one"}, {"text": "None"}],
         "items": [
-          {"text": "Sides 3 cm, 4 cm and 5 cm", "bin": 0},
-          {"text": "Sides 6 cm and 8 cm with a 50° angle between them", "bin": 0},
-          {"text": "Angles 30° and 70° with a 5 cm side between them", "bin": 0},
-          {"text": "Angles 40°, 60° and 80°", "bin": 1},
-          {"text": "Angles 90°, 60° and 50°", "bin": 2},
-          {"text": "Sides 2 cm, 3 cm and 9 cm", "bin": 2}
+          {"text": "Sides of 5 cm, 9 cm and 11 cm", "bin": 0},
+          {"text": "Sides of 4 cm and 7 cm with a 100° angle between them", "bin": 0},
+          {"text": "An 8 cm side between angles of 35° and 80°", "bin": 0},
+          {"text": "Angles of 25°, 65° and 90°", "bin": 1},
+          {"text": "A 9 cm side between angles of 95° and 85°", "bin": 2},
+          {"text": "Sides of 4 cm, 6 cm and 11 cm", "bin": 2}
         ],
         "hints": [
-          "For three angles, do they add to 180°? If they do, is the size fixed?",
-          "Two sides with the angle between them, or two angles with the side between them, can only close up one way."
+          "Is there room for a third angle? Can the sides reach each other?",
+          "If a triangle fits, does anything fix its size?"
         ]
       },
       {
         "type": "choose",
-        "say": "Can a triangle have angles of 100°, 50° and 40°?",
-        "options": [{"text": "Yes, exactly one triangle."}, {"text": "Yes, many triangles."}, {"text": "No. They add to 190°, but a triangle's angles add to 180°."}],
-        "answer": 2,
+        "say": "Two angles of a triangle are 37.5° and 84°. What is the third angle?",
+        "options": [{"text": "121.5°"}, {"text": "68.5°"}, {"text": "238.5°"}, {"text": "58.5°"}],
+        "answer": 3,
         "hints": [
-          "What must the three angles of a triangle add up to?",
-          "Add 100, 50 and 40 and compare."
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "In triangle ABC, angle A and angle B add up to 110 degrees. How many degrees is angle C?",
-        "a": 180,
-        "b": 110,
-        "op": "-",
-        "options": [70, 110, 290],
-        "answer": 70,
-        "hints": [
-          "What do all three angles of a triangle add up to?",
-          "Take the two angles you know away from 180."
+          "What do the two angles you know add up to?",
+          "How much is left to make a straight line?"
         ]
       },
       {
         "type": "choose",
-        "say": "Mia and Ben each draw a triangle with angles of 30°, 60° and 90°. Mia's longest side is 10 cm and Ben's is 4 cm. Who drew it correctly?",
-        "options": [{"text": "Only Mia, because a triangle with those angles has just one size."}, {"text": "Both. Three angles fix the shape but not the size, so the triangles are scaled copies."}, {"text": "Neither, because those angles can't make a triangle."}],
+        "say": "One angle of a triangle is 40°. The other two angles are equal. How big is each of them?",
+        "options": [{"text": "40°"}, {"text": "70°"}, {"text": "140°"}, {"text": "160°"}],
         "answer": 1,
         "hints": [
-          "Do 30°, 60° and 90° add to 180°?",
-          "In a scaled copy, do the angles change? Does the size?"
+          "How many degrees are left for the other two together?",
+          "How is that shared between two equal angles?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which conditions always give exactly one triangle?",
-        "options": [{"text": "Two sides and the angle between them"}, {"text": "Three angles that add to 180°"}, {"text": "Two sides that add to 20 cm"}],
+        "say": "A triangle has angles of 50°, 60° and 70°. Which extra fact leaves only one possible triangle?",
+        "options": [{"text": "The side between the 50° and 60° angles is 8 cm."}, {"text": "Its angles add up to 180°."}, {"text": "It has no right angle."}, {"text": "Its three sides are all different lengths."}],
         "answer": 0,
         "hints": [
-          "Which conditions leave the size free to change?",
-          "If you draw the angle and mark both sides along it, how many ways can you join the ends?"
+          "What do these three angles leave free to change?",
+          "Which fact would stop you from drawing a bigger copy?"
         ]
       },
       {
         "type": "choose",
-        "say": "A side is 8 cm long, with an angle of 120° at one end and 70° at the other. How many triangles fit?",
-        "options": [{"text": "None. 120° + 70° is already more than 180°, so the sides spread apart and never meet."}, {"text": "Exactly one triangle."}, {"text": "Many triangles of different sizes."}],
-        "answer": 0,
+        "say": "A 30° angle has a 10 cm side along one arm. The side opposite the 30° angle must reach the other arm. Which length is too short to make a triangle? Sketch it.",
+        "options": [{"text": "6 cm"}, {"text": "8 cm"}, {"text": "4 cm"}, {"text": "12 cm"}],
+        "answer": 2,
         "hints": [
-          "Add the two angles. How much is left for the third angle?",
-          "Can a triangle's angles add to more than 180°?"
+          "Draw it at full size. From the end of the 10 cm side, what is the shortest way to the other arm?",
+          "Measure that shortest way. Which length can't reach?"
         ]
       },
       {
-        "type": "done",
-        "say": "You sorted conditions into one triangle, many triangles or none, and drew triangles from angles and sides.",
-        "offscreen": "Cut out any paper triangle, tear off its three corners and line them up point to point. What do the three angles make together?"
-      }
+        "type": "choose",
+        "say": "Rashid draws a 6 cm side with an angle of 100° at each end. What happens?",
+        "options": [{"text": "The sides meet if he draws them long enough."}, {"text": "The sides lean away from each other and never meet."}, {"text": "He gets exactly one triangle, with a third angle of 20°."}, {"text": "He gets many triangles of different sizes."}],
+        "answer": 1,
+        "hints": [
+          "What do the two angles add up to? What is left for the third one?",
+          "Sketch it. Do the sides lean toward each other or away?"
+        ]
+      },
+      {"type": "done", "say": "You sorted conditions into one triangle, many triangles or none, and found missing angles.", "offscreen": "Cut out any paper triangle, tear off its three corners and line them up point to point. What do the three angles make together?"}
     ]
   }
 }

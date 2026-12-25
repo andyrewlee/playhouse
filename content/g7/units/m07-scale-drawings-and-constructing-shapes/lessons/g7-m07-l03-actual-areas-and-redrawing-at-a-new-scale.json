@@ -74,84 +74,87 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "When every length is multiplied by a scale factor, the area is multiplied by the scale factor times itself. A 1 cm square on a plan at 1 cm represents 2 m stands for a 2 m by 2 m square: 4 square meters.", "show": [{"text": "lengths × 2"}, {"text": "area × 2 × 2 = area × 4"}]},
       {
-        "type": "equation",
-        "say": "On a plan, each centimeter stands for 5 real meters. A square centimeter on the plan stands for a real square. How many square meters is that real square?",
-        "a": 5,
-        "b": 5,
-        "op": "×",
-        "options": [5, 10, 25],
-        "answer": 25,
+        "type": "choose",
+        "say": "On a plan, 1 cm represents 4 m. How much real floor does one square centimeter of the plan stand for?",
+        "options": [{"text": "4 square meters"}, {"text": "8 square meters"}, {"text": "400 square meters"}, {"text": "16 square meters"}],
+        "answer": 3,
         "hints": [
-          "How long is each side of the real square?",
-          "The real square is 5 m on every side. Multiply its length by its width."
+          "Draw one square centimeter. How long is its top edge in real life? Its side edge?",
+          "How do you find the area of that real square?"
         ]
       },
       {
         "type": "choose",
-        "say": "A floor plan uses the scale 1 cm represents 2 m. A room is 5 cm by 4 cm on the plan. What is the area of the real room?",
-        "options": [{"text": "80 square meters"}, {"text": "40 square meters"}, {"text": "20 square meters"}],
-        "answer": 0,
-        "hints": [
-          "What are the real length and the real width of the room?",
-          "The real room is 10 m by 8 m. Multiply them."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A photo 4 inches by 6 inches is enlarged with a scale factor of 2, to 8 inches by 12 inches. How many times as much area does the enlargement have?",
-        "options": [{"text": "2 times as much"}, {"text": "8 times as much"}, {"text": "4 times as much"}],
+        "say": "A room is 3.5 cm by 6 cm on a plan where 1 cm represents 2 m. What is the real area?",
+        "options": [{"text": "42 square meters"}, {"text": "21 square meters"}, {"text": "84 square meters"}, {"text": "38 square meters"}],
         "answer": 2,
         "hints": [
-          "Find the area of each photo.",
-          "Divide the big area by the small area. Is it the scale factor, or the scale factor times itself?"
+          "How long and how wide is the real room?",
+          "Did you use the scale for both the length and the width?"
         ]
       },
       {
         "type": "choose",
-        "say": "A shape has an area of 7 square cm. A scaled copy has a scale factor of 3. What is the area of the copy?",
-        "options": [{"text": "21 square cm"}, {"text": "63 square cm"}, {"text": "10 square cm"}],
-        "answer": 1,
-        "hints": [
-          "If every length is 3 times as long, how many copies of the small shape fit inside the big one?",
-          "Multiply the area by 3 × 3."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A garden 12 m by 8 m is drawn at the scale 1 cm represents 2 m, so the drawing is 6 cm by 4 cm. Redraw it at the scale 1 cm represents 4 m. What are the new lengths?",
-        "options": [{"text": "3 cm by 2 cm"}, {"text": "6 cm by 4 cm"}, {"text": "12 cm by 8 cm"}],
+        "say": "A picture has an area of 20 square inches. A scaled copy has a scale factor of 1.5. What is the area of the copy?",
+        "options": [{"text": "45 square inches"}, {"text": "30 square inches"}, {"text": "60 square inches"}, {"text": "21.5 square inches"}],
         "answer": 0,
         "hints": [
-          "Start from the real garden. How many 4 m pieces fit in 12 m?",
-          "Divide both real lengths by 4."
+          "Say the picture is 4 inches by 5 inches. What size is the copy?",
+          "The copy is longer. Is it also wider? How many times do you use the 1.5?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A yard is 8 cm by 5 cm on a plan where 1 cm represents 3 m. You redraw it so that 1 cm represents 4 m. What are the new lengths?",
+        "options": [{"text": "2 cm by 1.25 cm"}, {"text": "9 cm by 6 cm"}, {"text": "10 2/3 cm by 6 2/3 cm"}, {"text": "6 cm by 3.75 cm"}],
+        "answer": 3,
+        "hints": [
+          "How long and how wide is the real yard?",
+          "On the new plan, how many 4 m pieces fit along each real side?"
         ]
       },
       {
         "type": "sort",
-        "say": "A plan drawn at 1 cm represents 10 m is redrawn at a new scale. Will the new drawing be bigger or smaller on paper?",
-        "bins": [{"text": "New drawing is bigger"}, {"text": "New drawing is smaller"}],
+        "say": "A plan uses the scale 1 cm represents 4 m. Compare each new plan with it. How big is the new drawing on paper?",
+        "bins": [{"text": "Bigger"}, {"text": "Same size"}, {"text": "Smaller"}],
         "items": [
-          {"text": "1 cm represents 5 m", "bin": 0},
-          {"text": "1 cm represents 2 m", "bin": 0},
-          {"text": "2 cm represents 10 m", "bin": 0},
-          {"text": "1 cm represents 20 m", "bin": 1},
-          {"text": "1 cm represents 50 m", "bin": 1},
-          {"text": "1 cm represents 100 m", "bin": 1}
+          {"text": "1 cm represents 3 m", "bin": 0},
+          {"text": "Scale 1:50", "bin": 0},
+          {"text": "5 cm represents 20 m", "bin": 1},
+          {"text": "Scale 1:400", "bin": 1},
+          {"text": "2 cm represents 10 m", "bin": 2},
+          {"text": "1 cm represents 9 m", "bin": 2}
         ],
         "hints": [
-          "Think of a real wall 100 m long. How many centimeters is it on the old plan?",
-          "How many centimeters is that 100 m wall at each new scale? More centimeters means a bigger drawing."
+          "How many real meters does just 1 cm stand for on each new plan?",
+          "If each centimeter covers more real ground, do you need more centimeters or fewer?"
         ]
       },
       {
-        "type": "done",
-        "say": "You found real areas from scale drawings and redrew a plan at a new scale.",
-        "offscreen": "Draw a 1 cm square, then squares 2 cm and 3 cm on a side. Count how many 1 cm squares fit in each. What pattern do you see?"
-      }
+        "type": "choose",
+        "say": "A small mural takes 1.5 cans of paint. A bigger mural is a scaled copy with a scale factor of 4. How many cans does it need?",
+        "options": [{"text": "6 cans"}, {"text": "24 cans"}, {"text": "5.5 cans"}, {"text": "12 cans"}],
+        "answer": 1,
+        "hints": [
+          "Does paint cover a length or an area?",
+          "How many small murals would fit inside the big one?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A shape has an area of 6 square cm. A scaled copy has an area of 96 square cm. What is the scale factor?",
+        "options": [{"text": "4"}, {"text": "16"}, {"text": "8"}, {"text": "90"}],
+        "answer": 0,
+        "hints": [
+          "How many times as big is the area of the copy?",
+          "What number times itself gives that? Why is it used twice?"
+        ]
+      },
+      {"type": "done", "say": "You found real areas from scale drawings and redrew a plan at a new scale.", "offscreen": "Draw a 1 cm square, then squares 2 cm and 3 cm on a side. Count how many 1 cm squares fit in each. What pattern do you see?"}
     ]
   }
 }

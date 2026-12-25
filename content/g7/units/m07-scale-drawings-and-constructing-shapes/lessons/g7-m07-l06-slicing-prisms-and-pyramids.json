@@ -79,84 +79,86 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "Slicing a solid with a flat cut makes a flat shape called a cross section. Each side of the cross section lies on one face of the solid.", "show": [{"text": "box sliced parallel to the bottom: a rectangle like the bottom"}, {"text": "pyramid sliced parallel to the base: a smaller copy of the base"}]},
       {
         "type": "choose",
-        "say": "A box is sliced parallel to its bottom face. What shape is the slice?",
-        "options": [{"text": "A rectangle the same size as the bottom"}, {"text": "A triangle"}, {"text": "A circle"}],
-        "answer": 0,
+        "say": "A box is 12 cm long, 7 cm wide and 4 cm tall. You slice it parallel to one of its ends, the 7 cm by 4 cm faces. What is the slice?",
+        "options": [{"text": "A 12 cm by 7 cm rectangle"}, {"text": "A 12 cm by 4 cm rectangle"}, {"text": "A rectangle smaller than 7 cm by 4 cm"}, {"text": "A 7 cm by 4 cm rectangle"}],
+        "answer": 3,
         "hints": [
-          "Imagine slicing a stick of butter straight across, flat like the bottom. What does the cut face look like?",
-          "The slice is parallel to the bottom face. What shape and size is that face?"
+          "Think of a loaf of bread. Which face does each slice of toast match?",
+          "Does a box get narrower as you move along it?"
         ]
       },
       {
         "type": "choose",
-        "say": "A pyramid with a square base is sliced parallel to the base, halfway up. What shape is the slice?",
-        "options": [{"text": "A triangle"}, {"text": "A square the same size as the base"}, {"text": "A smaller square"}],
+        "say": "A pyramid has a square base 12 cm on each side. It is sliced parallel to the base, one third of the way down from the top point. What is the slice?",
+        "options": [{"text": "A square 8 cm on each side"}, {"text": "A square 6 cm on each side"}, {"text": "A square 4 cm on each side"}, {"text": "A triangle with a 12 cm base"}],
         "answer": 2,
         "hints": [
-          "The cut is flat like the base. What shape is the base?",
-          "The pyramid gets narrower as it goes up. Is the slice bigger or smaller than the base?"
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "A pyramid has a square base 10 cm on each side. It is sliced parallel to the base, halfway up, so the slice is a square with sides half as long as the base. How many centimeters long is each side of the slice?",
-        "a": 10,
-        "b": 2,
-        "op": "÷",
-        "options": [5, 8, 20],
-        "answer": 5,
-        "hints": [
-          "A scale factor of 1/2 makes every length how long compared with the base?",
-          "Take half of the base's side."
+          "How wide is the pyramid at the very top? At the bottom?",
+          "One third of the way from the top, what part of the full width has it reached?"
         ]
       },
       {
         "type": "choose",
-        "say": "A pyramid with a square base is sliced straight down, parallel to one edge of the base, but not through the top point. What shape is the slice?",
-        "options": [{"text": "A triangle"}, {"text": "A trapezoid"}, {"text": "A rectangle"}],
-        "answer": 1,
+        "say": "A pyramid has a rectangle base 10 cm by 6 cm. It is sliced parallel to the base, halfway up. What is the slice?",
+        "options": [{"text": "A 5 cm by 3 cm rectangle"}, {"text": "A 5 cm by 6 cm rectangle"}, {"text": "A 10 cm by 6 cm rectangle"}, {"text": "A 7 cm by 3 cm rectangle"}],
+        "answer": 0,
         "hints": [
-          "The cut runs all the way across the base. Does it reach the top point?",
-          "The slice is wide at the bottom and narrower at the top, with a flat top edge. Which shape is that?"
+          "Is the slice a scaled copy of the base? What is the scale factor?",
+          "Does the scale factor change just one side, or both?"
         ]
       },
       {
         "type": "sort",
-        "say": "Can a flat slice of a box make this shape?",
-        "bins": [{"text": "Can be a slice of a box"}, {"text": "Can't be a slice of a box"}],
+        "say": "What shape does each cut make?",
+        "bins": [{"text": "Triangle"}, {"text": "Rectangle"}, {"text": "Trapezoid"}],
         "items": [
-          {"text": "Rectangle", "bin": 0},
-          {"text": "Triangle", "bin": 0},
-          {"text": "Pentagon", "bin": 0},
-          {"text": "Hexagon", "bin": 0},
-          {"text": "Circle", "bin": 1},
-          {"text": "Octagon", "bin": 1}
+          {"text": "A corner cut off a box", "bin": 0},
+          {"text": "A square pyramid, straight down through its top point", "bin": 0},
+          {"text": "A box, straight down, parallel to a side", "bin": 1},
+          {"text": "A box, from a top edge to the opposite bottom edge", "bin": 1},
+          {"text": "A square pyramid, straight down, parallel to a base edge but missing the top point", "bin": 2}
         ],
         "hints": [
-          "Each side of a slice lies on a different face of the box. How many faces does a box have?",
-          "A box's faces are flat. Can a flat cut through flat faces make a curved edge?"
+          "How many faces does the knife go through?",
+          "For the pyramids, does the cut face end in a point or in a flat edge?"
         ]
       },
       {
         "type": "choose",
-        "say": "A pyramid with a square base is sliced straight down through its top point. What shape is the slice?",
-        "options": [{"text": "A triangle"}, {"text": "A square"}, {"text": "A circle"}],
-        "answer": 0,
+        "say": "A tent-shaped block has 5 flat faces: 2 triangles and 3 rectangles. What is the greatest number of sides a flat slice of it could have?",
+        "options": [{"text": "3"}, {"text": "6"}, {"text": "8"}, {"text": "5"}],
+        "answer": 3,
         "hints": [
-          "The cut goes through the top point and across the base. What does the cut face look like at the top?",
-          "The slice has one edge along the base and comes to a point at the top."
+          "What does the knife make each time it goes through a face?",
+          "Can one straight cut go through the same flat face twice?"
         ]
       },
       {
-        "type": "done",
-        "say": "You predicted and named the slices of boxes and pyramids.",
-        "offscreen": "Slice a block of cheese, a stick of butter or a block of clay three different ways. Before each cut, say what shape you will see."
-      }
+        "type": "choose",
+        "say": "Which shape can never be a flat slice of a square pyramid?",
+        "options": [{"text": "Pentagon"}, {"text": "Hexagon"}, {"text": "Trapezoid"}, {"text": "Triangle"}],
+        "answer": 1,
+        "hints": [
+          "How many faces does a square pyramid have? Did you count the base?",
+          "Which of these shapes needs more faces than that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The base of a pyramid has an area of 64 square cm. It is sliced parallel to the base, halfway up. What is the area of the slice?",
+        "options": [{"text": "16 square cm"}, {"text": "32 square cm"}, {"text": "64 square cm"}, {"text": "8 square cm"}],
+        "answer": 0,
+        "hints": [
+          "If the base is a square, how long are its sides? How long are the slice's sides?",
+          "What happens to an area when both lengths are cut in half?"
+        ]
+      },
+      {"type": "done", "say": "You predicted, named and measured the slices of boxes and pyramids.", "offscreen": "Slice a block of cheese, a stick of butter or a block of clay three different ways. Before each cut, say what shape you will see."}
     ]
   }
 }

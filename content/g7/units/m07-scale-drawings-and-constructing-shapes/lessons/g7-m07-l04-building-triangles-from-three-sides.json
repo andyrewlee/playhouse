@@ -82,68 +82,64 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "Three lengths make a triangle only when the two shorter lengths add up to more than the longest. When they do, there is exactly one triangle.", "show": [{"text": "shorter + shorter > longest"}, {"text": "then exactly one triangle"}]},
       {
         "type": "sort",
-        "say": "Do these three side lengths make a triangle?",
+        "say": "Do these three side lengths, in centimeters, make a triangle?",
         "bins": [{"text": "Makes a triangle"}, {"text": "No triangle"}],
         "items": [
-          {"text": "3 cm, 4 cm, 5 cm", "bin": 0},
-          {"text": "5 cm, 5 cm, 9 cm", "bin": 0},
-          {"text": "6 cm, 7 cm, 12 cm", "bin": 0},
-          {"text": "1 cm, 10 cm, 10 cm", "bin": 0},
-          {"text": "2 cm, 3 cm, 6 cm", "bin": 1},
-          {"text": "4 cm, 4 cm, 8 cm", "bin": 1},
-          {"text": "5 cm, 6 cm, 12 cm", "bin": 1}
+          {"text": "2.5, 3.5 and 5", "bin": 0},
+          {"text": "7, 7 and 13", "bin": 0},
+          {"text": "1, 9 and 9", "bin": 0},
+          {"text": "6, 8 and 14", "bin": 1},
+          {"text": "4.2, 3.1 and 7.5", "bin": 1},
+          {"text": "2, 12 and 9", "bin": 1}
         ],
         "hints": [
-          "For each set, add the two shorter lengths.",
-          "Is that sum more than the longest length? If it is equal or less, the sides can't meet."
+          "Which length is the longest in each set?",
+          "Add the other two. Is the total more than the longest, the same, or less?"
         ]
       },
       {
         "type": "choose",
-        "say": "Can you build a triangle with sides of 3 cm, 4 cm and 8 cm?",
-        "options": [{"text": "No. 3 + 4 = 7, which is shorter than 8, so the two short sides can't meet."}, {"text": "Yes, exactly one triangle."}, {"text": "Yes, many different triangles."}],
-        "answer": 0,
-        "hints": [
-          "Lay the 8 cm side down. Could the other two sides reach each other above it?",
-          "Add the two shorter sides and compare with the longest side."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "You build a triangle with sides of 5 cm, 6 cm and 7 cm. Your friend builds one with the same three sides. What is true?",
-        "options": [{"text": "The triangles can have different angles."}, {"text": "The triangles are exactly the same size and shape, though one may need to be turned or flipped to match."}, {"text": "One triangle could be much bigger than the other."}],
-        "answer": 1,
-        "hints": [
-          "When you construct it, where can the two arcs cross?",
-          "Three side lengths that make a triangle fix its shape and its size."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Two sides of a triangle are 4 cm and 10 cm. Which length could the third side be?",
-        "options": [{"text": "5 cm"}, {"text": "14 cm"}, {"text": "8 cm"}, {"text": "6 cm"}],
+        "say": "Two sides of a triangle are 5 cm and 12 cm. In which list could every length be the third side?",
+        "options": [{"text": "7 cm, 10 cm, 16 cm"}, {"text": "8 cm, 13 cm, 17 cm"}, {"text": "8 cm, 12 cm, 16 cm"}, {"text": "5 cm, 8 cm, 12 cm"}],
         "answer": 2,
         "hints": [
-          "The third side must be longer than 10 − 4 and shorter than 10 + 4.",
-          "Test each choice: do the two shorter sides add to more than the longest?"
+          "If the third side is very short, can it and the 5 cm side reach across 12 cm?",
+          "If the third side is very long, can the 5 cm and 12 cm sides reach across it?"
         ]
       },
       {
-        "type": "equation",
-        "say": "A triangle has sides of 7 cm and 9 cm. Its third side must be shorter than those sides added together. Less than how many centimeters?",
-        "a": 7,
-        "b": 9,
-        "op": "+",
-        "options": [2, 16, 63],
-        "answer": 16,
+        "type": "choose",
+        "say": "Which frame could still be pushed into a different shape?",
+        "options": [{"text": "Strips of 5, 6 and 7 cm joined at the ends"}, {"text": "Four 6 cm strips joined at the ends"}, {"text": "Three 8 cm strips joined at the ends"}, {"text": "Four 6 cm strips with a fifth strip joined from corner to corner"}],
+        "answer": 1,
         "hints": [
-          "If the third side were very long, could the 7 cm and 9 cm sides still reach across it?",
-          "Add the two sides you know."
+          "Which frames are made of triangles?",
+          "Which one could lean over like a squashed box?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two sides of a triangle are 4 cm and 9 cm. Two of its three sides are the same length. What is its perimeter?",
+        "options": [{"text": "17 cm"}, {"text": "17 cm or 22 cm"}, {"text": "13 cm"}, {"text": "22 cm"}],
+        "answer": 3,
+        "hints": [
+          "What are the two choices for the third side?",
+          "Do both choices really make a triangle? Test each one."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You draw an 8 cm base. You swing a 3 cm arc from one end and a 4 cm arc from the other. What happens?",
+        "options": [{"text": "The arcs cross once above the base, so there is one triangle."}, {"text": "The arcs meet exactly on the base."}, {"text": "The arcs never cross, so there is no triangle."}, {"text": "The arcs cross at two places above the base, so there are two triangles."}],
+        "answer": 2,
+        "hints": [
+          "How far along the base does each arc reach?",
+          "Is there a gap between them, or do they pass each other?"
         ]
       },
       {
@@ -162,10 +158,16 @@
         ]
       },
       {
-        "type": "done",
-        "say": "You found which lengths make a triangle and how to construct the one triangle they make.",
-        "offscreen": "Cut straws or paper strips into lengths of 3, 4, 5, 7 and 9 cm. How many different sets of three make a triangle?"
-      }
+        "type": "choose",
+        "say": "The library is 7 km from the school and 3 km from the pool, in straight lines. Which distance between the school and the pool is impossible?",
+        "options": [{"text": "12 km"}, {"text": "4 km"}, {"text": "8 km"}, {"text": "10 km"}],
+        "answer": 0,
+        "hints": [
+          "What if all three places are on one straight road? What two distances could you get?",
+          "If they are not on one road, what shape do they make? What is the rule for it?"
+        ]
+      },
+      {"type": "done", "say": "You found which lengths make a triangle and how to construct the one triangle they make.", "offscreen": "Cut straws or paper strips into lengths of 3, 4, 5, 7 and 9 cm. How many different sets of three make a triangle?"}
     ]
   }
 }
