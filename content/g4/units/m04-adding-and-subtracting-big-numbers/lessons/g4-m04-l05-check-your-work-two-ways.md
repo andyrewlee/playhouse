@@ -17,7 +17,7 @@ About 7 minutes if you print the cards, 10 if you write them.
 - Grid paper, a pencil, a red pencil and a green pencil.
 - On a sheet of paper, write these two lines side by side: 82,014 - 35,678 = 46,336 and 46,336 + 35,678 = 82,014.
 - Write four "student answers" on index cards: Olu: 58,213 + 26,894 = 75,107. Hana: 6,452 - 2,318 = 4,144. Sione: 71,046 - 28,379 = 52,667. One more card: 47,385 + 28,946 = 76,331.
-- About 20 more index cards for the games.
+- About 20 more index cards for the games. The ten answer cards for Fast Check, Sure Check take about 10 minutes more, so save that game for another day.
 
 ## Questions to ask
 
