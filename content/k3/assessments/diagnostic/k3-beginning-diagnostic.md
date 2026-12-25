@@ -79,6 +79,8 @@ For each unit below, look at the scores of the items named beside it, then tick 
 
 **Phonics, 'How Print Works and Hearing Sounds' and 'Short a':** Teach k3-f02-l01, k3-f02-l02 and k3-f02-l03 (print concepts) as written. ☐ l8 = 2: k3-f02-l04 is quick review. ☐ l5 and l7 = 2: k3-f02-l05 in one session. ☐ l9 and l10 = 2: k3-f02-l06 in one session (if l10 is 0 or 1, teach it as written). 'Letters and Sounds Warm-Up' and 'How Print Works and Hearing Sounds' normally take 6 weeks; with everything at 2 they shrink to about 4, and the 'Short a' unit can start around week 5. l11 never changes where you start: k3-f03-l02 is where tiles become secure.
 
+**Already reading?** If your child can read short words such as *sat* and *map* in a book they don't know by heart, read "If your child already reads" in the parent guide of the 'Short a' unit before you plan the phonics. It shows how to skip what they know.
+
 **Reading and writing:** the 'Story Time' unit starts in week 1 for everyone and is taught as written. l12 and l13 need only the handwriting routine; ☐ l14 = 0: stay on the pre-writing shapes longer.
 
 Missed numbers go straight into the review box ([daily-routines.md](../../daily-routines.md)). Missed letters and sounds join it a few a day, Pre-K 4's earlier groups first, as the 'Letters and Sounds Warm-Up' unit teaches them, so the warm-up stays about 8 cards. Look again at the end of week 3. Mastery decides; the calendar is a guide.
