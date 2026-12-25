@@ -129,6 +129,15 @@
         ]
       },
       {
+        "type": "model",
+        "say": "Tess has 2 1/2 pounds of clay and uses 3/5 of it. Put the point at the number of pounds Tess uses.",
+        "model": {"kind": "number-line", "from": 0, "to": 3, "parts": 2, "point": 1.5},
+        "hints": [
+          "2 1/2 is 5 halves. What is 1/5 of 5 halves?",
+          "1/5 of 5 halves is 1 half. How much is 3 halves?"
+        ]
+      },
+      {
         "type": "choose",
         "say": "A rug is 2 1/2 yards long and 1 1/3 yards wide. What is its area?",
         "options": [{"text": "2 1/6 square yards"}, {"text": "3 1/3 square yards"}, {"text": "3 5/6 square yards"}],

@@ -98,6 +98,15 @@
         ]
       },
       {
+        "type": "model",
+        "say": "5 pizzas are shared equally by 4 people. Put the point at the number of pizzas each person gets.",
+        "model": {"kind": "number-line", "from": 0, "to": 3, "parts": 4, "point": 1.25},
+        "hints": [
+          "Give each person 1 whole pizza first. How many pizzas are left to share?",
+          "The last pizza is cut into 4 pieces, one for each person. Where are 1 whole and 1 fourth on the line?"
+        ]
+      },
+      {
         "type": "choose",
         "say": "Mia says 4 ÷ 9 can't be done because 4 is smaller than 9. Is Mia right?",
         "options": [{"text": "Yes. You can't divide a small number by a bigger one."}, {"text": "No. 4 ÷ 9 = 4/9."}, {"text": "No. 4 ÷ 9 = 9/4."}],

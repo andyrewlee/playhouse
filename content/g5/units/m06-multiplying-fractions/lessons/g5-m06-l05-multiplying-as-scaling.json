@@ -126,11 +126,20 @@
       {
         "type": "choose",
         "say": "Kai says 2/3 × 15 = 20. Without working it out, how do you know Kai is wrong?",
-        "options": [{"text": "2/3 is less than 1, so the product must be less than 15."}, {"text": "20 is an even number."}, {"text": "2/3 × 15 must be more than 15."}],
+        "options": [{"text": "2/3 is less than 1, so the product must be less than 15."}, {"text": "You should add 2/3 to 15, not multiply."}, {"text": "2/3 × 15 must be more than 15."}],
         "answer": 0,
         "hints": [
           "Is 2/3 less than 1 or more than 1?",
           "When you multiply 15 by a fraction less than 1, does it get bigger or smaller than 15?"
+        ]
+      },
+      {
+        "type": "model",
+        "say": "A string is 12 inches long. Put the point at 5/4 of 12.",
+        "model": {"kind": "number-line", "from": 0, "to": 20, "parts": 1, "point": 15},
+        "hints": [
+          "Is 5/4 of 12 more or less than 12? Which side of 12 will the point be on?",
+          "1/4 of 12 is 3. Start at 12 and go one more fourth. Where do you land?"
         ]
       },
       {

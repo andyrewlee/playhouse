@@ -26,7 +26,7 @@ Two or more players; keep score on paper. On your turn, choose: **Share** or **T
 
 **You need:** plain paper, grid paper, colored pencils in two colors, 10 index cards with products: (1/2) × (3/4), (2/3) × (4/5), (1/3) × (1/4), 4/3 × 2/3, 5/2 × 3/2, (1/2) × (1/2), (3/4) × (2/3), (2/3) × (2/3), 3/2 × 1/2 and (1/4) × (3/4)
 
-Two players, one deck. Flip a card. One player folds and shades plain paper to show the product as a fraction of a fraction; the other tiles a rectangle on grid paper to show it as an area. When both pictures are done, compare: if they give the same answer, both players score a point. If they don't, find whose picture is off; the player who finds the mistake scores 2. Swap jobs every card. After all 10 cards, the higher score wins. (Answers: 3/8, 8/15, 1/12, 8/9, 15/4, 1/4, 1/2, 4/9, 3/4, 3/16.)
+Two players, one deck. Flip a card. One player folds and shades plain paper to show the product as a fraction of a fraction; the other tiles a rectangle on grid paper to show it as an area. If a card has a fraction greater than 1, folding won't work, so both players tile it and compare. When both pictures are done, compare: if they give the same answer, both players score a point. If they don't, find whose picture is off; the player who finds the mistake scores 2. Swap jobs every card. After all 10 cards, the higher score wins. (Answers: 3/8, 8/15, 1/12, 8/9, 15/4, 1/4, 1/2, 4/9, 3/4, 3/16.)
 
 **Make it easier:** Use only halves and fourths, which fold cleanly.
 

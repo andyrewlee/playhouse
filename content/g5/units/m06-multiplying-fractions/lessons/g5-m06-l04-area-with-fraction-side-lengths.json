@@ -117,6 +117,15 @@
         ]
       },
       {
+        "type": "model",
+        "say": "Each small square is 1/3 unit on a side. Make a rectangle that is 2/3 unit down and 5/3 units across.",
+        "model": {"kind": "array", "rows": 2, "columns": 5},
+        "hints": [
+          "Each small square is one third long. How many squares down make 2/3?",
+          "How many squares across make 5 thirds?"
+        ]
+      },
+      {
         "type": "choose",
         "say": "A rug is 2 1/2 meters by 1 1/2 meters. Tiled with half-meter squares, it is 5 squares by 3 squares. What is its area?",
         "options": [{"text": "3 3/4 square meters"}, {"text": "7 1/2 square meters"}, {"text": "4 square meters"}],
