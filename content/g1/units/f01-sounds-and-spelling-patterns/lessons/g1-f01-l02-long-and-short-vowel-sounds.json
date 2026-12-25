@@ -105,14 +105,14 @@
       },
       {
         "type": "choose",
-        "say": "Which one has a long o, like goat?",
+        "say": "Listen: mop, robe, sock. Which one has a long o, like goat?",
         "options": [{"picture": "mop"}, {"picture": "robe"}, {"picture": "sock"}],
         "answer": 1,
         "hints": ["Say goat slowly. Hear the name of the letter o? Now say each picture name.", "Two of these have the short o from octopus. Which one says the name of o?"]
       },
       {
         "type": "choose",
-        "say": "Which one has a short e, like bed?",
+        "say": "Listen: bee, kite, net. Which one has a short e, like bed?",
         "options": [{"picture": "bee"}, {"picture": "kite"}, {"picture": "net"}],
         "answer": 2,
         "hints": ["A short e sounds like the start of egg. Say each name slowly.", "One name says the letter name e. Which one has the egg sound instead?"]
@@ -133,7 +133,7 @@
       },
       {
         "type": "choose",
-        "say": "Which one has a short u, like sun?",
+        "say": "Listen: cube, mule, bug. Which one has a short u, like sun?",
         "options": [{"picture": "cube"}, {"picture": "mule"}, {"picture": "bug"}],
         "answer": 2,
         "hints": ["A short u sounds like the start of up. Say each name slowly.", "Two of these say the name of the letter u. Which one does not?"]

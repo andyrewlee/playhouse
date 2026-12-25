@@ -94,7 +94,7 @@
         "options": [{"text": "The picture shows it."}, {"text": "The words say it."}],
         "answer": 0,
         "hints": [
-          "Do the words say any colors at all?",
+          "Do the words you heard say any colors at all?",
           "Look at its head. Did you see the color, or did a sentence tell you?"
         ],
         "praise": "Yes. The words never say the colors. The picture showed the red head."
@@ -122,7 +122,7 @@
           {"text": "It climbs out of a hard case.", "bin": 1}
         ],
         "hints": [
-          "Is the card about a color? The words never tell colors.",
+          "Is the card about a color? The words you heard never tell colors.",
           "Is the card about something you can't see in a still picture, like a feeling or a change? That came from the words."
         ]
       },

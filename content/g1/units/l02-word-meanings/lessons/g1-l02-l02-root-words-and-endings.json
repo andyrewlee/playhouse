@@ -68,7 +68,7 @@
       {
         "type": "choose",
         "say": "What is the root word in jumping?",
-        "options": [{"text": "jump"}, {"text": "ing"}, {"text": "ping"}],
+        "options": [{"text": "jump"}, {"text": "ing"}, {"text": "jum"}],
         "answer": 0,
         "hints": ["Cover the ending ing. What is left?", "Which choice is a word you can say on its own?"]
       },

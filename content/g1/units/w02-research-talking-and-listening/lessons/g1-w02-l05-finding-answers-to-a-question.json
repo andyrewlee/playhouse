@@ -105,7 +105,7 @@
         "type": "story",
         "say": "Listen to a source about frogs.",
         "pages": [
-          {"say": "A frog starts life as a tiny egg in a pond.", "picture": "egg"},
+          {"say": "A frog starts life as a tiny egg in a pond.", "picture": "lake"},
           {"say": "The egg hatches into a tadpole. A tadpole lives in the water and swims with its tail.", "picture": "water"},
           {"say": "The tadpole grows legs, and its tail goes away. Now it is a frog that can live on land and in water.", "picture": "frog"}
         ]
