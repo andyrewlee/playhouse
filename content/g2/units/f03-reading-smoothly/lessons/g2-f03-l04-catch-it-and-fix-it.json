@@ -81,7 +81,7 @@
       },
       {
         "type": "choose",
-        "say": "Read: An octopus can blank through a very small gap. Which word fits the blank?",
+        "say": "Read: An octopus can ___ through a very small gap. Which word fits the blank?",
         "options": [{"text": "sneeze"}, {"text": "squeeze"}, {"text": "squeak"}],
         "answer": 1,
         "hints": ["Try each word in the sentence. Which one tells how an octopus gets through a gap?", "An octopus has no bones, so it can press its soft body small. Which word means that?"]

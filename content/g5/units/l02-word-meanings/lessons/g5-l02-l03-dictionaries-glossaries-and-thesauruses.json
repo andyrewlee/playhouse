@@ -117,7 +117,7 @@
       },
       {
         "type": "choose",
-        "say": "Thesaurus entry for look: glance, stare, examine. Which word fits best? The scientist will blank the leaf under a microscope to learn about every part of it.",
+        "say": "Thesaurus entry for look: glance, stare, examine. Which word fits best? The scientist will ___ the leaf under a microscope to learn about every part of it.",
         "options": [{"text": "glance at"}, {"text": "examine"}, {"text": "stare at"}],
         "answer": 1,
         "hints": ["Is the scientist looking quickly, or carefully to learn?", "Glance means look quickly. Which word means look closely and carefully to learn about something?"],

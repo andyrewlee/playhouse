@@ -99,7 +99,7 @@
       },
       {
         "type": "choose",
-        "say": "Choose the signal word that fits. Owls hunt at night. Blank, hawks hunt during the day.",
+        "say": "Choose the signal word that fits. Owls hunt at night. ___, hawks hunt during the day.",
         "options": [{"text": "Moreover"}, {"text": "In contrast"}, {"text": "As a result"}],
         "answer": 1,
         "hints": ["Are the two ideas the same, different, or is one caused by the other?", "Night and day are opposites. Which signal word shows a difference?"],
@@ -107,7 +107,7 @@
       },
       {
         "type": "choose",
-        "say": "Choose the signal word that fits. Our class collected cans for the food drive. Blank, we raised money for new library books.",
+        "say": "Choose the signal word that fits. Our class collected cans for the food drive. ___, we raised money for new library books.",
         "options": [{"text": "In addition"}, {"text": "However"}, {"text": "Therefore"}],
         "answer": 0,
         "hints": ["Is raising money different from collecting cans, or one more good thing the class did?", "The class did two good things. Which signal word adds one more?"],
@@ -123,7 +123,7 @@
       },
       {
         "type": "choose",
-        "say": "Choose the signal word that fits. The sun heats the lake. Blank, some of the water evaporates and rises into the air.",
+        "say": "Choose the signal word that fits. The sun heats the lake. ___, some of the water evaporates and rises into the air.",
         "options": [{"text": "However"}, {"text": "For example"}, {"text": "As a result"}],
         "answer": 2,
         "hints": ["Does the heat cause the water to evaporate?", "Heat is the cause and evaporating is the effect. Which signal word shows a result?"],

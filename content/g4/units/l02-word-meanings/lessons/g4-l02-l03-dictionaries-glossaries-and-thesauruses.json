@@ -107,7 +107,7 @@
       },
       {
         "type": "choose",
-        "say": "A thesaurus lists these words for big: bulky, vast, heavy. Which one fits best in this sentence? The blank desert stretched for hundreds of miles.",
+        "say": "A thesaurus lists these words for big: bulky, vast, heavy. Which one fits best in this sentence? The ___ desert stretched for hundreds of miles.",
         "options": [{"text": "bulky"}, {"text": "vast"}, {"text": "heavy"}],
         "answer": 1,
         "hints": ["Is the desert big because it weighs a lot, or because it spreads out over a huge space?", "Bulky and heavy are for things you could try to lift. Which word is for a space that goes on and on?"],

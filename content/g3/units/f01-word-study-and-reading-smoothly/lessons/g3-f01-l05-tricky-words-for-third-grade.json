@@ -76,7 +76,7 @@
       },
       {
         "type": "choose",
-        "say": "We walked blank the dark tunnel. Which word fits in the blank?",
+        "say": "We walked ___ the dark tunnel. Which word fits in the blank?",
         "options": [{"text": "though"}, {"text": "through"}, {"text": "thought"}],
         "answer": 1,
         "hints": ["Read the sentence with each word in the blank. Which one makes sense?", "You go in one end of a tunnel and come out the other. Which word means in one side and out the other?"]
@@ -118,7 +118,7 @@
       },
       {
         "type": "choose",
-        "say": "Ben blank the ball with both hands yesterday. Which word fits in the blank?",
+        "say": "Ben ___ the ball with both hands yesterday. Which word fits in the blank?",
         "options": [{"text": "cough"}, {"text": "catch"}, {"text": "caught"}],
         "answer": 2,
         "hints": ["Read the sentence with each word. Which one makes sense?", "The sentence says yesterday, so it already happened. Catch is for now. Which word is for the past?"]

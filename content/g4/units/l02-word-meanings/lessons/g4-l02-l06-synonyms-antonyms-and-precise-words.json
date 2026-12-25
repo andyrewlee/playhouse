@@ -113,7 +113,7 @@
       },
       {
         "type": "choose",
-        "say": "Theo was so nervous on stage that he blank, 'I, I, I forgot my lines.' Which word fits best?",
+        "say": "Theo was so nervous on stage that he ___, 'I, I, I forgot my lines.' Which word fits best?",
         "options": [{"text": "shouted"}, {"text": "stammered"}, {"text": "giggled"}],
         "answer": 1,
         "hints": ["How was Theo feeling? Listen to how he says I, I, I.", "Which word means speaking with pauses and repeated sounds?"],
@@ -129,7 +129,7 @@
       },
       {
         "type": "choose",
-        "say": "After the long hike, Jamal was so blank that he fell asleep on the couch with his boots still on. Which word fits best?",
+        "say": "After the long hike, Jamal was so ___ that he fell asleep on the couch with his boots still on. Which word fits best?",
         "options": [{"text": "curious"}, {"text": "relieved"}, {"text": "exhausted"}],
         "answer": 2,
         "hints": ["What did Jamal do right after the hike?", "Which word means so tired you can barely move?"],
@@ -137,7 +137,7 @@
       },
       {
         "type": "choose",
-        "say": "The toddler blank, 'But I don't WANT to go to bed,' in a long, high, unhappy voice. Which word fits best?",
+        "say": "The toddler ___, 'But I don't WANT to go to bed,' in a long, high, unhappy voice. Which word fits best?",
         "options": [{"text": "whined"}, {"text": "cheered"}, {"text": "explained"}],
         "answer": 0,
         "hints": ["How did the toddler's voice sound?", "Which word means complaining in a high, unhappy voice?"],
