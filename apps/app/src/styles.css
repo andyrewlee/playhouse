@@ -639,6 +639,12 @@
 			width: 84vw;
 		}
 	}
+	/* On a tablet, two to a row. */
+	@media (min-width: 700px) {
+		.sp-choices .sp-choice:has(> .pic > .pic-wide) {
+			width: min(40vw, 440px);
+		}
+	}
 	@media (max-width: 480px) {
 		/* The bar gets a line of its own, so a child can see how far there is to go. */
 		.sp-top {
@@ -950,6 +956,8 @@
 			gap: 8px;
 			.sp-bin {
 				flex-basis: 96px;
+				/* never narrower than its longest word: "Complementary" takes a third box to the next row */
+				min-width: min-content;
 				padding-inline: 4px;
 			}
 		}
@@ -1205,6 +1213,13 @@
 		.sp-choices .sp-choice {
 			width: clamp(var(--tap), 16vw, 170px);
 			height: clamp(var(--tap), 16vw, 170px);
+		}
+		/* Under a graph to read, the tool or the boxes leave Help in sight. */
+		.sp:has(.sp-look) .sp-model {
+			max-width: 480px;
+		}
+		.sp:has(.sp-look) .sp-bin {
+			min-height: calc(var(--tap) * 1.4);
 		}
 	}
 	.pic-emoji {
