@@ -804,6 +804,20 @@
 		.sp:has(.sp-spot > .pic > .pic-model) .sp-tray {
 			gap: 10px 12px;
 		}
+		/* Two drawings and the words under them fit above Next here too. */
+		.sp .sp-show:has(> :nth-child(2) .pic-model) .pic > .pic-model {
+			max-height: 25vh;
+		}
+		/* A drawing to sort, one at a time, has the room there is. */
+		.sp .sp-tray-one .sp-choice:has(> .pic > .pic-model) {
+			width: min(62vw, 260px);
+			height: auto;
+		}
+		.sp .sp-tray-one .sp-choice > .pic:has(> .pic-model),
+		.sp .sp-tray-one .sp-choice > .pic > .pic-model {
+			width: 100%;
+			height: auto;
+		}
 	}
 	/* The one short line a screen teaches is the biggest thing on it. */
 	.sp .sp-show-one :is(.pic-text, .pic-word) {
