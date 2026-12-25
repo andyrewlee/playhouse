@@ -51,6 +51,7 @@ And start with the frog, not the capitals. Say what you liked in the writing bef
 - **Saying "goed" and "runned".** They worked out the -ed rule by themselves and are using it everywhere, which is clever. Don't scold. Just say it back the usual way: "You went to the park? What did you see?"
 - **Putting 's on anything with more than one, as in "two cat's".** Both kinds of s sound the same. Ask, "Does the cat own something, or are there just two cats?"
 - **Turning b and d around.** Everything else in a child's world keeps its name when it's flipped. A cup is a cup. Letters are the odd ones out, so it takes time and practice.
+- **Leaving out *a* and *the*, or the s in *one dog runs*.** Little children do it, and so do children who speak another language at home, since many languages have no such words. "Which sounds right?" won't help them yet. Say the right one, have them say it after you, and let them hear it again tomorrow. This comes slowly, over years, so don't hold the unit up for it.
 
 ## What a good answer sounds like
 

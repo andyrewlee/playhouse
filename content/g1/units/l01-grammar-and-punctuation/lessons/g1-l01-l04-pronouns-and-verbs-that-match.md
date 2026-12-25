@@ -22,7 +22,7 @@ About 5 minutes.
 
 - **Warm-up:** In Teddy's voice, say, "Me want pancakes." Then ask your child, "Is Teddy right? How would you say it?"
 - **Ask, don't tell:** "Why does zooms have an s with one car but not with two?" "What will happen to the s if I take one car away?" "What word could we use instead of saying Nia and Hiro again?"
-- **If your child is stuck:** Ask, "Is it one or more than one?" Then say both choices out loud: "The cars zoom, the cars zooms. Which sounds right?" For I and me, take the other person out: "Kai and me went... me went? Or I went?"
+- **If your child is stuck:** Ask, "Is it one or more than one?" Then say both choices out loud: "The cars zoom, the cars zooms. Which sounds right?" If English is new to your child, both may sound fine. Go by the sticky s instead: one car, s on the verb. For I and me, take the other person out: "Kai and me went... me went? Or I went?"
 - **When they get it right:** Ask, "How do you know it's they and not them?" Then try a new spot: "Tell me what the birds outside are doing" or "Tell me something that belongs to the neighbors."
 - **Come back to it:** In two days, while watching birds or pets, ask what one is doing and what all of them are doing. Next week, read a page of a book and swap every pronoun for the name it stands for: "Does it sound better or worse?"
 

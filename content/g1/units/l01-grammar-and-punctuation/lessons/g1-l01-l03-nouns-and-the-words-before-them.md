@@ -92,6 +92,7 @@ In the app game, the this and that screens show things near and far. Before tapp
 ## If your child needs more support
 
 - Work only with people for a day: common words (baby, cousin) and the names of family members, before adding places and pets.
+- If your child leaves out a and the, just say the sentence back with the little word in it, and let them repeat it. Practice asking for things: "a spoon", "the salt".
 - Write 's on its own sticky note your child can move onto the end of each owner's name card.
 - For this and that, stand by one thing and far from another, and let your child walk between them saying the word that fits.
 
