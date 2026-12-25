@@ -16,6 +16,7 @@ import { DEFAULT_SETTINGS } from "../../engine/settings"
 import { Attempts, Log, Played, Settings, Warmups } from "../atoms"
 import { LessonPageNoDeps, LogOffScreen } from "./LessonPage"
 import { CoursePageEvents, LevelPage } from "./LevelPage"
+import { sectionId } from "./parts"
 import { UnitPage } from "./UnitPage"
 
 const run = <A>(effect: Effect.Effect<A, never, Scope.Scope>) =>
@@ -200,6 +201,22 @@ describe("Lesson page view (HtmlScene)", () => {
 				expect(Locator.textOf(s.root)).toMatch(/next review on (January|December) \d+/)
 			}),
 		))
+
+	test("Get ready first leads to the Prep part of every Kindergarten lesson", () => {
+		const lessons = courseLevel("k3")!.units.flatMap((u) => u.lessons)
+		expect(lessons.length).toBeGreaterThan(100)
+		const preps = (l: (typeof lessons)[number]) =>
+			l.teacherEdition.filter((s) => sectionId(s.heading) === "prep").length
+		expect(lessons.filter((l) => preps(l) !== 1).map((l) => l.id)).toEqual([])
+		return run(
+			Effect.gen(function* () {
+				const s = yield* scene("k3-f01-l01")
+				const prep = s.all(Locator.attr("id", "prep"))
+				expect(prep).toHaveLength(1)
+				expect(Locator.textOf(prep[0]!)).toContain("envelope")
+			}),
+		)
+	})
 
 	test("the header, the questions, the screen part and the teacher's edition", () =>
 		run(

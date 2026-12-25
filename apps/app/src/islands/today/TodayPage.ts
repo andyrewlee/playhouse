@@ -22,7 +22,7 @@ import {
 	againNotes,
 	changeDaysOff,
 	daysOffOf,
-	isElementary,
+	isPrekLevel,
 	LEVEL_NAMES,
 	minutesOf,
 	standing,
@@ -1073,7 +1073,7 @@ function NowPart(h: H, b: Block, name: string, review: ReviewNow, playedIds: Rea
 				Button(h, { tone: "primary" })
 					.on("click", page(stepPath(step)))
 					.children(step.sessions > 1 ? `Teach day ${step.session}` : "Open today's lesson"),
-				step.session === 1 && isElementary(lesson.level)
+				step.session === 1 && !isPrekLevel(lesson.level)
 					? pageButton(h, "Get ready first", `${lessonPath(lesson.id)}?at=prep`)
 					: null,
 				screens

@@ -310,6 +310,17 @@ describe("Today page view (HtmlScene)", () => {
 			}),
 		))
 
+	test("Get ready first is on the first lesson from Kindergarten on, where lessons have a Prep part", () =>
+		run(
+			Effect.gen(function* () {
+				for (const level of ["k1", "k2", "k3", "g1"] as const) {
+					const s = yield* scene(setUp(level))
+					const ready = s.all(button("Get ready first")).length
+					expect([level, ready > 0]).toEqual([level, level === "k3" || level === "g1"])
+				}
+			}),
+		))
+
 	test("lessons only ticked come back for review, a day's worth, with no word of how many wait", () =>
 		run(
 			Effect.gen(function* () {
