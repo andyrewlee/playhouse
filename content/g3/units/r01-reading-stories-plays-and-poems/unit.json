@@ -195,6 +195,22 @@
       "ifNotYet": "Revisit g3-r01-l04 and g3-r01-l05. When a character's feelings change in a chapter book, find the phrase that shows it and ask what happened in the chapter before to cause it. Play this for about a week, then try the mixed item again on a new day.",
       "standards": ["RL.3.4", "RL.3.5"],
       "lessons": ["g3-r01-l04", "g3-r01-l05"]
+    },
+    {
+      "id": "g3-r01-check-m3",
+      "prompt": "First go through How to Answer a Test Question together (in this unit's check guide), about 10 minutes. Then give your child the pages for M3. They work alone, in writing, for about 40 minutes. \"Read Waffles Falls Asleep. Then answer the six questions. You may look back at the page as often as you like.\"",
+      "lookFor": "1: B, then A and D. 2: He reads slowly and it is hard for him; each word comes by itself. 3: D; \"as if she were running in a dream.\" 4: C. 5: B. 6: He is proud and wants to do it, or he feels safe with her. Two details, such as that he is first in line, that he brings three long books, or that he read the bear book twice; and what they show. Five or six right is Got it, and three or four is With help, and fewer is Not yet. Count a two-part question as right only when both parts are.",
+      "ifNotYet": "Revisit g3-r01-l01 and g3-r01-l04. Read one page of a story together and make up a two-part question for each other: one asks what, and the other asks which words prove it. Do this for about a week, then try the questions that went wrong again on a new day.",
+      "standards": ["RL.3.1", "RL.3.4"],
+      "lessons": ["g3-r01-l01", "g3-r01-l04"]
+    },
+    {
+      "id": "g3-r01-check-m4",
+      "prompt": "On another day, give your child the same pages. They work alone for about 40 minutes. \"Read Waffles Falls Asleep again. Then write to explain how Ezra's feelings change from the beginning of the story to the end, and what makes them change. Use details from the beginning, the middle and the end.\"",
+      "lookFor": "An opening that names the story and says how he changes. The beginning (nervous: he lets others go first, he almost whispers), the middle (hurt: his face gets hot, he says he is boring) and the end (proud: he is first in line with three books), in that order, each with a detail. What makes the change: Ms. Ortiz tells him that Waffles sleeps only when she feels safe. Linking words such as at first, then and because; and an ending. About 100 words or more. Watch for: does your child say why each feeling comes, or only retell what happens?",
+      "ifNotYet": "Revisit g3-r01-l02 and g3-r01-l05. Fold a paper in three for beginning, middle and end. Write one feeling word and one detail in each part, and then write from the paper. Then try the task again on a new day, with a story your child has just read.",
+      "standards": ["RL.3.3", "RL.3.5"],
+      "lessons": ["g3-r01-l02", "g3-r01-l05"]
     }
   ]
 }

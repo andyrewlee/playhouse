@@ -285,6 +285,34 @@
         "g7-r01-l03",
         "g7-r01-l06"
       ]
+    },
+    {
+      "id": "g7-r01-check-m3",
+      "prompt": "First go through How to Answer a Test Question together (in this unit's check guide), about 10 minutes. Then give your child the pages for M3. They work alone, in writing, for about 70 minutes. \"Read Station Nine and The Valley Under the Sea. Then answer the six questions. You may look back at the page as often as you like.\"",
+      "lookFor": "1: B, then A and D. 2: Grass smoothed the way a comb smooths hair. A lot of water ran along the ditch, all one way, strong enough to lay the grass down. 3: She gives up the angry answer and goes to find evidence. Two details, such as the line of leaves on the fence, the question she asks the neighbors, the map, or the six-sentence message. 4: He judged her by her age and not by her work. He drives the road himself, says that he should have looked at the number, asks her to show him, and holds the other end of the tape. 5: C. 6: A. Five or six right is Got it, and three or four is With help, and fewer is Not yet. Count a two-part question as right only when both parts are.",
+      "ifNotYet": "Revisit g7-r01-l01 and g7-r01-l04. Read one page of a story together and write a two-part question for each other: one part asks what, and the other asks which words prove it. Do this for about a week, then try the questions that went wrong again on a new day.",
+      "standards": [
+        "RL.7.1",
+        "RL.7.4"
+      ],
+      "lessons": [
+        "g7-r01-l01",
+        "g7-r01-l04"
+      ]
+    },
+    {
+      "id": "g7-r01-check-m4",
+      "prompt": "On another day, give your child the same pages. They work alone for about 70 minutes. \"Read both texts again. The writers of Station Nine and The Valley Under the Sea share a belief about how to answer people who don't believe you. What is that belief? Write to explain how each writer develops it. Use evidence from both texts.\"",
+      "lookFor": "An opening that names both texts and states the shared belief, such as \"The best answer to doubt is better evidence.\" How the story builds it: through Ines's choices (the deleted message, the ride along Carver Road) and Mr. Pruitt's change. How the article builds it: through events in order and facts (\"girl talk,\" the V in slice after slice, the earthquake map that matched). A difference in how it is done, such as that a story can show thoughts and dialogue. Exact evidence from both, each piece explained; clear links; a formal style; and an ending that says more than the opening did. About 350 words or more. Watch for: does your child write about how the writers show the belief, or only about what happens?",
+      "ifNotYet": "Revisit g7-r01-l02 and g7-r01-l03. Write the shared idea in the middle of a page. Put two pieces of evidence from each text around it, and beside each one write how the writer shows it: a choice, a line of talk, a fact or a contrast. Then try the task again on a new day, with a story your child has just read.",
+      "standards": [
+        "RL.7.2",
+        "RL.7.3"
+      ],
+      "lessons": [
+        "g7-r01-l02",
+        "g7-r01-l03"
+      ]
     }
   ]
 }

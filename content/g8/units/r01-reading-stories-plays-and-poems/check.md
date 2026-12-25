@@ -2,11 +2,12 @@
 
 ## How to run the check
 
-Do the check after lesson 7, over two sittings of about 40 minutes. Sit side by side and call it a reading conversation, not a test.
+Do the check after lesson 7, over two sittings of about 40 minutes, then two longer ones on other days: about 75 minutes for M3 and 75 for M4. Sit side by side and call it a reading conversation, not a test.
 
 - **Before you start:** read the story The Blue Moon, the myth Baucis and Philemon, the play scene The Man in the Gray Coat, the production notes and the poem Recipe for Storm Chili (all below) yourself. Number the story's paragraphs 1 to 22, skipping the part headings.
 - **Sitting 1 (items 1 to 9):** read The Blue Moon together, taking turns by paragraph. Your child reads Part 1 alone in item 7. For item 5, your child reads the myth aloud first. For item 6, read the poem together once first.
 - **Sitting 2 (items 10 to 18 and the mixed items):** reread The Blue Moon together first. For items 12, 15 and 17, read The Man in the Gray Coat together, with your child reading Hal and you reading Vance and June. For items 13 and 16, read the production notes together. Your child reads the poem alone in item 18.
+- **Sittings 3 and 4 (M3 and M4):** your child reads one new story, as long as the ones on a state test for this grade, and answers and writes without help. Read the directions aloud if they ask, but don't explain the text or a word in it. If it is too long, stop and finish the next day. To score the writing, use Scoring the writing in the year-end check: its scores for order and for sentences fit any piece, and the score for facts is for details from the story here.
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help" and move on cheerfully.
 - **Don't say "wrong."** Say "Thanks!" or "Interesting thinking!" after each answer.
 - **Evidence must be real.** In items 1, 8, 9 and 14, score Got it only when the evidence is in the text, quoted or closely paraphrased. In items 1 and 8, your child must also say why the piece they chose is the strongest. Your child may look at the page.
@@ -166,6 +167,116 @@ M1. (RL.8.4 and RL.8.5) "How do the word choices in Recipe for Storm Chili work 
 
 M2. (RL.8.3 and RL.8.6) "In the play scene, what does Vance's line 'Maybe he had his reasons' reveal about him, and how does dramatic irony change what the line means?" **Answer:** To Hal, it is a stranger being fair to someone he doesn't know. The audience knows Vance is defending himself, so the line reveals that he feels uncomfortable or guilty about his choice. It also provokes Hal's answer, "Reasons are what people have instead of manners," which pushes Vance toward his decision to wash the dishes and, in the story, to make up for what he did.
 
+M3. (RL.8.1 and RL.8.4) **A long text, alone.** [Print the texts, the questions, the task and lines to write on](/printables/g8/printables/checks/g8-r01-check-alone.pdf). They are below too. First go through How to Answer a Test Question together, about 10 minutes. Then your child works alone and writes the answers, about 65 minutes. "Read In Other Words. Then answer the six questions. You may look back at the page as often as you like." **Answer:** 1: B, then A and C. 2: A false picture of the meeting, made of true words. Her father's question doesn't fit good news, so she suspects that he has seen through it. 3: Each word is true, but she leaves out the missing reports and the worry, so she misleads him on purpose. A strong answer uses "I have thought about those two sentences a great deal" or her later "not quite exact either." 4: C. 5: Dry, gently teasing, forgiving. He knew all along, and he was giving her the chance to tell him herself. 6: A; the line can vary, such as "So he had known," with a reason why it is stronger than others. Five or six right is Got it, and three or four is With help, and fewer is Not yet. Count a two-part question as right only when both parts are.
+
+M4. (RL.8.3 and RL.8.2) **Writing about what you read.** On another day, with the same pages. Your child plans for about 15 minutes, writes for about 50 and uses what is left to read it over. "Read In Other Words again. Write to explain how the author shows the relationship between Selam and her father through what the two of them say and what they leave unsaid. Use evidence from the meeting, the drive home and the last scene." **Answer:** An opening that names the story and makes one claim about the two of them, such as that they protect each other by leaving things out, until he asks for "all of it." Evidence from all three places: the two true sentences that mislead; his eyes on the wall and "I follow some"; the eleven silent blocks and "It is rude to interrupt"; the last line. For each, what the author does (a detail held back, a contrast, a line that means more than it says) and what it shows. An order that builds, varied links, a formal style, and an ending that says what changes between them. About 400 words or more. For example: "The author never says that the father understands the meeting. She lets us watch his eyes 'move along the rows, and down, and along,' so that, like Selam, we find out only in the van what he had been reading." Watch for: does your child write about the author's choices, or retell the plot?
+
+#### How to Answer a Test Question
+
+*For the two of you, before M3. These are the kinds of question that school reading tests ask.*
+
+- **Two parts.** Part B asks for the proof of Part A. Answer Part A, then hold each choice in Part B against it and ask, "Does this prove it?" If none of them does, change Part A.
+- **"Choose two" means two.** Not one, and not three.
+- **A word with several meanings.** Put each meaning into the sentence in place of the word. Keep the one that fits there, even if another is more common.
+- **"What does this paragraph add?"** Cover it with your hand. What would the reader no longer know, feel or expect? Try it with the paragraph in The Blue Moon where June finds the man at the kitchen sink.
+- **A summary.** It keeps the main events and leaves out small details and opinions, even true ones.
+- **"Use two details."** Say your answer. Give two pieces of evidence. Then say what they show. Three or four sentences are enough.
+- **"How does the author...?"** This asks about the writing, not only about the events. Name what the author does (a detail held back, a contrast, a line of dialogue, an image that returns), quote it, and say what it makes the reader see or feel.
+
+#### In Other Words
+
+My father speaks four languages, and English is the one that he apologizes for. He apologizes to bank tellers and bus drivers. In his own country he taught geometry, and people stood up when he came into a room. Here he repairs refrigerators, and when a customer explains something to him slowly and loudly, as if he were standing on the far side of a river, he smiles and nods and looks at me.
+
+I have been his interpreter since I was eight. I have interpreted leases, a root canal and an argument about a parking space. People imagine that it's like being a telephone wire, with words going in at one end and coming out at the other, but it is not like that at all. Somebody says something, and for a second or two you are the only person in the room who knows what it was. That second belongs to you. I had never done anything with it. I want to be clear about that.
+
+In November of eighth grade, my science teacher, Ms. Abernathy, asked to see one of my parents. My mother was working nights, so on Thursday at half past four my father came, wearing his gray suit, the one from the photographs, and sat down in a chair made for somebody half his size. He put his hat on his knee. He had shined his shoes.
+
+"Thank you for coming, Mr. Tesfaye," said Ms. Abernathy. "I'm worried about Selam."
+
+"She says thank you for coming," I told him in Amharic.
+
+"She hasn't turned in a lab report since September," Ms. Abernathy went on. "She could be the best in the class, and she has stopped trying. When I ask her about it, she makes a joke. They're good jokes." She looked at me, not unkindly. "I'd like to know what's going on, and I'd like us to make a plan."
+
+There it was, the second that belonged to me. The radiator clanked. My father had turned his face toward mine and was waiting, politely, the way he waits for everybody.
+
+"She says that I could be the best in the class," I said in Amharic. "She says that I make good jokes."
+
+I have thought about those two sentences a great deal. There wasn't a word in them that was false.
+
+My father nodded slowly. He didn't look at Ms. Abernathy. He looked for some time at the wall behind her, where the lab reports were pinned up in rows, each with a name in the corner. I watched his eyes move along the rows, and down, and along, as they do when he is reading a wiring diagram.
+
+"Ask her," he said at last, "what I can do to help."
+
+It was such an ordinary thing to say, and it was the wrong answer. Nobody asks how to help a person who is doing well. I felt the floor of the thing I had built move a little under my feet.
+
+"He asks whether there's anything he can do," I said in English.
+
+"That's a wonderful question," said Ms. Abernathy. "It would help if Selam had a quiet place to work, and if somebody looked over her lab notebook once a week and signed it. It doesn't matter if he can't follow all the science. It's just so she knows that somebody is looking."
+
+She meant it generously. I looked at my father's hands, which were folded on top of his hat. There was a burn across one knuckle, from a compressor. When I was six, he had shown me why the angles of a triangle always add up to the same thing, by tearing the corners off a paper napkin and fitting them together along the edge of a table into one straight line. He had been so delighted, as if he had found it out just that minute.
+
+I could have left that part out. It would have been a kindness. Instead I heard myself translate it exactly, every word, including *can't follow*, because I had already used up my second, and I suppose that I wanted to give something back, and honesty was the only thing I had with me.
+
+My father listened to the end. Then he did something that he had never done in all the years I had been speaking for him. He turned away from me, to Ms. Abernathy, and answered her himself.
+
+"I will look," he said in English. "Every week. I will sign." He considered for a moment, choosing. "I follow some."
+
+We drove home in the van, with the toolboxes sliding around in the back. It had begun to rain. He drove for eleven blocks without saying anything, and I counted them.
+
+"How many reports?" he asked.
+
+So he had known. I went back through it: the wall, the rows, the names, the small blank space between *Sutter* and *Thao*. And then I went back further. I said that I had never done anything with that second, and that was not quite exact either. I wondered how many of the others he had known about, in how many offices, over how many years, every time I had made a rude man sound polite, or left out a sigh.
+
+"Five," I said. "Why didn't you say something?"
+
+He put on the turn signal, although there was nobody behind us. "You were translating," he said. "It is rude to interrupt."
+
+I laughed, and then, for no reason, I was close to crying, and I looked out at the rain until I wasn't.
+
+That night he cleared the invoices off the kitchen table, wiped it down and set out two chairs. I opened my lab notebook to September. He put on his glasses, moved the lamp so that the light fell on my side, and uncapped a pen.
+
+"Now," he said. "Tell me what it says. Use whatever language you want." He waited until I looked up. "But all of it."
+
+#### Questions About the Story
+
+*Hand this page to your child with the story.*
+
+**1.** Part A: What does Selam mean when she says, "That second belongs to you"?
+
+- A. Interpreters are never given enough time to think.
+- B. An interpreter has power over what other people will know.
+- C. Interpreters should be paid for every second they work.
+- D. An interpreter forgets most of what is said.
+
+Part B: Which **two** quotations best show Selam using that second?
+
+- A. "'She says that I make good jokes.'"
+- B. "He had shined his shoes."
+- C. "every time I had made a rude man sound polite, or left out a sigh"
+- D. "He drove for eleven blocks without saying anything, and I counted them."
+
+**2.** Selam says, "I felt the floor of the thing I had built move a little under my feet." What has she built? Why does it move?
+
+**3.** Selam says of her two sentences, "There wasn't a word in them that was false." Is she being honest here? Explain, with evidence from the story.
+
+**4.** What does the memory of the paper napkin add to the story?
+
+- A. It explains why Selam has stopped doing her lab reports.
+- B. It gives a clue that Selam's father has been hiding a secret from her.
+- C. It shows what her father knows, so that the teacher's remark hurts more.
+- D. It shows that her father was a stricter teacher than Ms. Abernathy.
+
+**5.** Selam's father says, "It is rude to interrupt." What is the tone of this line? What is he really telling her?
+
+**6.** Part A: Which sentence best states a theme of the story?
+
+- A. People who love you may see more than you tell them.
+- B. Teachers should not talk to parents about bad news.
+- C. A person who works hard can learn any language.
+- D. Jokes are the best way to get out of trouble.
+
+Part B: Copy the line from the story that you think supports that theme most strongly, and say why you chose it.
+
 ## Record sheet
 
 | Item | Standard | Got it | With help | Not yet | Notes |
@@ -190,6 +301,8 @@ M2. (RL.8.3 and RL.8.6) "In the play scene, what does Vance's line 'Maybe he had
 | 18 | RL.8.10 | ☐ | ☐ | ☐ | |
 | M1 | RL.8.4 + RL.8.5 | ☐ | ☐ | ☐ | |
 | M2 | RL.8.3 + RL.8.6 | ☐ | ☐ | ☐ | |
+| M3 | RL.8.1 + RL.8.4 | ☐ | ☐ | ☐ | |
+| M4 | RL.8.3 + RL.8.2 | ☐ | ☐ | ☐ | |
 
 **Reading the results.** For each standard, look at its two items. Both Got it: secure; keep it alive with an occasional question at story time. One Got it, or both with help: developing; play the matching game or activity for a few minutes on most days this week, then redo those two items. Anything less: not yet; revisit the lesson named below, practice for about a week, then redo the two items on a new day. If your child is secure on both skills alone but not yet on a mixed item, practice using them together as shown below.
 
@@ -206,3 +319,5 @@ M2. (RL.8.3 and RL.8.6) "In the play scene, what does Vance's line 'Maybe he had
 - **RL.8.10:** revisit g8-r01-l01 and g8-r01-l04. Take turns reading paragraphs or stanzas each day, then let your child read a full page or a whole poem alone.
 - **M1:** revisit g8-r01-l04 and g8-r01-l05. With any poem built in an unusual shape (a list, a recipe, a letter), ask "Which words fit the shape, and which words break it on purpose?"
 - **M2:** revisit g8-r01-l03 and g8-r01-l06. In a show with dramatic irony, pause after a line and ask "What does this line mean to the character, and what does it mean to us?"
+- **M3:** revisit g8-r01-l01 and g8-r01-l04. Read one page of a story together and write a two-part question for each other: one part asks what, and the other asks which words prove it.
+- **M4:** revisit g8-r01-l03 and g8-r01-l02. Make three columns: what the author does, the exact words, and what it makes us see. Fill one row for the start, the middle and the end of a story before you write a sentence.

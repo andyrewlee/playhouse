@@ -121,7 +121,7 @@ You don't need training to score this. Read the three samples below first. Then 
 
 **Facts that support the reasons (item 177)**
 
-- **4:** Exact facts from all three texts, in your child's own words, each fitted to the right reason. The piece names the texts and explains what the facts show.
+- **4:** Exact facts from all three texts, in your child's own words, each fitted to the right reason. The piece names the texts and explains what the facts show. The words are exact and right for the council.
 - **3:** True facts that fit, from at least two texts. The piece names one or two of the texts and explains some of the facts.
 - **2:** The facts are true but listed with little explaining, or the reader can't tell which text they came from, or they all come from one text.
 - **1:** Only one or two facts, or facts that are wrong, or sentences mostly copied from the texts.

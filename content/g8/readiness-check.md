@@ -122,7 +122,7 @@ You don't need training to score this. Read the three samples below first. Then 
 
 **Evidence and reasoning (item 184)**
 
-- **4:** Well-chosen facts from at least three sources, each named. The writing explains how each fact supports the point, and is honest about what a fact can't prove.
+- **4:** Well-chosen facts from at least three sources, each named. The writing explains how each fact supports the point, and is honest about what a fact can't prove. The words are exact and right for the reader.
 - **3:** Facts that fit from at least two sources, with most sources named. The writing explains most of them.
 - **2:** Facts are dropped in with little explaining, or come from one source, or the reader can't tell whose they are.
 - **1:** Almost no facts, or facts that are wrong, or sentences mostly copied.

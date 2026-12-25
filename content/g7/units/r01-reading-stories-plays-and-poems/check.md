@@ -2,12 +2,13 @@
 
 ## How to run the check
 
-Do the check after lesson 7, over two sittings of about 40 minutes. Sit side by side and call it a reading conversation, not a test.
+Do the check after lesson 7, over two sittings of about 40 minutes, then two longer ones on other days: about 80 minutes for M3 and 70 for M4. Sit side by side and call it a reading conversation, not a test.
 
 - **Before you start:** read the story The Warm Wednesday, the historical account The Great Molasses Flood, the short scene Rosa Alone, the film shot list and the sonnet January Thaw, 1919 (all below) yourself. Practice the radio reading described here so you can do it smoothly. Number the story's paragraphs 1 to 21, skipping the part headings.
 - **Sitting 1 (items 1 to 9):** read The Warm Wednesday together, taking turns by paragraph. Your child reads Part 1 alone in item 7. For item 6, your child reads the sonnet aloud once first.
 - **Sitting 2 (items 10 to 18 and the mixed items):** this one is longer, about an hour. Stop after item 14 if you need to, and do the rest another day. Reread The Warm Wednesday together first. For item 12, your child reads Part 2 silently, then you perform the radio reading. For item 13, read Rosa Alone together, with your child reading Rosa. For items 15 and 17, your child reads the historical account aloud first. For item 16, read the film shot list together. Your child reads the sonnet alone in item 18.
 - **The radio reading (item 12):** read Part 2 aloud with sound effects. Before paragraph 12, tap a spoon very fast on a pot for the rivets, then hum one long, low note, then crumple a paper bag hard for the tank splitting. Read paragraph 14 fast and loud, getting faster. Read paragraph 16 slowly, with a pause after each step: "one step, two steps, three." Then stop and wait five seconds in silence before the last paragraph.
+- **Sittings 3 and 4 (M3 and M4):** your child reads a new story and a short article, as long as the ones on a state test for this grade, and answers and writes without help. Read the directions aloud if they ask, but don't explain the text or a word in it. If it is too long, stop and finish the next day. To score the writing, use Scoring the writing in the year-end check: its scores for order and for sentences fit any piece, and the score for facts is for details from the texts here.
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help" and move on cheerfully.
 - **Don't say "wrong."** Say "Thanks!" or "Interesting thinking!" after each answer.
 - **Evidence must be real.** In items 1, 5, 8, 9 and 14, score Got it only when the evidence is in the text, quoted or closely paraphrased, and there is enough of it: at least three pieces in item 1, and evidence for both halves in item 8. Your child may look at the page.
@@ -139,6 +140,112 @@ M1. (RL.7.4 and RL.7.5) "How do the sounds of January Thaw, 1919 work together w
 
 M2. (RL.7.3 and RL.7.6) "How does the setting of The Warm Wednesday shape the different points of view of Aldo, Rosa and Papa?" **Answer:** The tank looms over the neighborhood every day, so each character has a view of it: to Aldo, a kid in a poor neighborhood, its leaks are free candy; Rosa hears its groaning from her bedroom window and sees the brown paint as a cover-up; Papa, a dock worker, believes it's not the place of "people like them" to question the company that owns it. The warm day makes the tank "sweat" more, which delights Aldo and alarms Rosa. After the setting itself is destroyed, the views change: Papa joins Rosa, and Aldo learns to look for himself.
 
+M3. (RL.7.1 and RL.7.4) **A long text, alone.** [Print the texts, the questions, the task and lines to write on](/printables/g7/printables/checks/g7-r01-check-alone.pdf). They are below too. First go through How to Answer a Test Question together, about 10 minutes. Then your child works alone and writes the answers, about 70 minutes. "Read Station Nine and The Valley Under the Sea. Then answer the six questions. You may look back at the page as often as you like." **Answer:** 1: B, then A and D. 2: Grass smoothed the way a comb smooths hair. A lot of water ran along the ditch, all one way, strong enough to lay the grass down. 3: She gives up the angry answer and goes to find evidence. Two details, such as the line of leaves on the fence, the question she asks the neighbors, the map, or the six-sentence message. 4: He judged her by her age and not by her work. He drives the road himself, says that he should have looked at the number, asks her to show him, and holds the other end of the tape. 5: C. 6: A. Five or six right is Got it, and three or four is With help, and fewer is Not yet. Count a two-part question as right only when both parts are.
+
+M4. (RL.7.2 and RL.7.3) **Writing about what you read.** On another day, with the same pages. Your child plans for about 15 minutes, writes for about 45 and uses what is left to read it over. "Read both texts again. The writers of Station Nine and The Valley Under the Sea share a belief about how to answer people who don't believe you. What is that belief? Write to explain how each writer develops it. Use evidence from both texts." **Answer:** An opening that names both texts and states the shared belief, such as "The best answer to doubt is better evidence." How the story builds it: through Ines's choices (the deleted message, the ride along Carver Road) and Mr. Pruitt's change. How the article builds it: through events in order and facts ("girl talk," the V in slice after slice, the earthquake map that matched). A difference in how it is done, such as that a story can show thoughts and dialogue. Exact evidence from both, each piece explained; clear links; a formal style; and an ending that says more than the opening did. About 350 words or more. For example: "The story lets us watch Ines choose. Her angry message is 'all true,' as her father says, but she deletes it, because being right isn't the same as being believed." Watch for: does your child write about how the writers show the belief, or only about what happens?
+
+#### How to Answer a Test Question
+
+*For the two of you, before M3. These are the kinds of question that school reading tests ask.*
+
+- **Two parts.** Part B asks for the proof of Part A. Answer Part A, then hold each choice in Part B against it and ask, "Does this prove it?" If none of them does, change Part A.
+- **"Choose two" means two.** Not one, and not three.
+- **A word with several meanings.** Put each meaning into the sentence in place of the word. Keep the one that fits there, even if another is more common.
+- **"What does this paragraph add?"** Cover it with your hand. What would the reader no longer know, feel or expect? Try it with the paragraph in The Warm Wednesday where Papa pulls out a chair.
+- **A summary.** It keeps the main events and leaves out small details and opinions, even true ones.
+- **"Use two details."** Say your answer. Give two pieces of evidence. Then say what they show. Three or four sentences are enough.
+- **A question about two texts.** Find the idea that both writers share, and say it as a sentence with no names in it. Then show how each writer builds it. The ways will differ, and that is part of the answer.
+
+#### Station Nine
+
+At seven o'clock every morning, before she had eaten or spoken to anybody, Ines Valdivia put on her father's rubber boots, walked to the fence post at the end of the garden and read the rain.
+
+There was usually very little to read. Dry Fork County got about fourteen inches in a good year. On most mornings the plastic tube on the post was empty, and she wrote *0.00* in her notebook and typed *0.00* into the website, where it joined the zeros from twenty-three other volunteers, most of them retired. She had been Station Nine since the previous June. Her brother called it the world's most boring hobby. Ines, who had thought about this, said that a zero was not nothing. A zero meant that someone had gone and looked.
+
+On the ninth of August, the tube held 3.42 inches.
+
+She read it again, crouching so that her eye was level with the water. She emptied it into the measuring cup and measured it a second time. Thunder had woken her during the night, and she had lain listening to the roof roar, but 3.42 inches was nearly a quarter of a year's rain. She typed the number, checked each digit and pressed Send.
+
+By the time she came home from swimming practice, Station Nine had a small orange flag beside it on the map, and there was a message from the county coordinator, a man named Mr. Pruitt, whom she had never met.
+
+*Thanks for your report! Your neighbors at Stations 8 and 10 had 0.15 and 0.22, so we think there may have been a slip of the decimal point. This happens a lot with our younger observers. I've changed yours to 0.34. Keep up the good work!*
+
+Ines read it standing up, with her wet hair dripping onto the keyboard. What stung was not that he thought she was wrong. Anybody could be wrong; that was why she had measured twice. What stung was that he hadn't asked.
+
+Her first answer was four paragraphs long and contained the word *insulting*. She read it aloud to her father, who was fixing a lamp.
+
+"All true," he said. "Which part of it will change his mind?"
+
+She thought about that, and then she deleted it.
+
+On Saturday she got on her bicycle with a camera, a tape measure and her notebook, and rode along Carver Road toward Station Ten, stopping every quarter of a mile. Near her own house, the grass in the ditch was combed flat, all in one direction, and a line of dried leaves and twigs ran along the fence eleven inches above the ground. Half a mile on, the line had dropped to four inches. At a mile there was no line at all, and the dust in the ditch looked as if it hadn't been touched since spring. She turned around and did the same thing on the other side, toward Station Eight. Then she knocked at the houses in between and asked each person the same question. It was not "Did it rain a lot here?" but "What did you see on the morning of the ninth?", because she didn't want to put the answer into their mouths. Mrs. Oyelaran had seen her wheelbarrow, which she had left out empty, full to the brim. The Dunns, who lived a mile away, had watered their tomatoes.
+
+She drew it all on a map. It made a stripe, hardly more than a mile wide, with Station Nine in the middle of it.
+
+This time her message was six sentences long. She attached the map, the photographs and the page from her notebook. *I can't prove what fell in the tube,* she wrote, *because I poured it out. But this is what it did to the ground.*
+
+For three days nothing happened. The orange flag stayed where it was. On the fourth day a white county truck pulled up at the gate, and a stooped man in a sun hat climbed out, holding her map.
+
+"I drove your road," said Mr. Pruitt. He seemed to be having some trouble with the next part. "I've been doing this for nineteen years, and I looked at a number and I saw a kid. I should have looked at the number." He took off the hat. "There's a culvert under Carver Road, right in the middle of your stripe. It's a pipe about so wide, and it was built for the sort of rain we think we get. I'd like to know how often we don't get that sort. Would you show me where you measured?"
+
+She showed him. They walked the ditch together, and he held the other end of the tape.
+
+That evening, the orange flag was gone, and next to Station Nine it said 3.42. It was only a number, and no one who looked at the map would ever know that there had been any trouble over it. Ines found that she didn't mind. In the morning she put on her father's boots and went out to the post. The sky was a hard, clean blue from one edge to the other.
+
+She crouched until her eye was level, just in case, and wrote down *0.00*.
+
+#### The Valley Under the Sea
+
+*The facts are real.*
+
+In 1948 a young scientist named Marie Tharp moved to New York and found work at what is now the Lamont-Doherty Earth Observatory. Ships from the observatory crossed the Atlantic with depth recorders, which sent sound down to the sea floor and timed the echo. The longer the echo took, the deeper the water. Each of these measurements is called a sounding. Tharp could not collect any herself, because women were barred from working on the ships. A geologist named Bruce Heezen went to sea, and she stayed in New York and turned thousands of numbers into drawings of the ocean floor.
+
+In 1952 she lined up about six of these drawings, each a slice across the North Atlantic from west to east. Scientists already knew that a mountain range ran down the middle of the ocean. But Tharp noticed something else. In slice after slice there was a notch at the top of the range, shaped like a V. She concluded that it was a long valley, where the sea floor was pulling apart.
+
+That was a daring thing to say. If the floor was pulling apart, then the continents might be moving, and in those days many scientists thought that impossible. Heezen was one of them. He dismissed her idea as "girl talk."
+
+Tharp kept to her measurements. Around the same time, Heezen had hired another scientist, Howard Foster, to mark on a map where earthquakes had happened under the ocean. When the map of earthquakes was laid over hers, the two matched. The earthquakes ran right along her valley. It had taken about a year, but Heezen was convinced.
+
+Tharp finally sailed on a research expedition in 1968. In 1977 she and Heezen published a map of the whole ocean floor, painted by the artist Heinrich Berann. By then most scientists accepted that the continents move, and the valley that had been called girl talk was there for anyone to see.
+
+#### Questions About the Texts
+
+*Hand this page to your child with the texts.*
+
+**1.** Part A: What does the second paragraph of Station Nine show about Ines?
+
+- A. She is proud to be younger than the other volunteers.
+- B. She believes that careful records matter even when nothing happens.
+- C. She keeps the station only because her father wants her to.
+- D. She has begun to agree with her brother about her hobby.
+
+Part B: Which **two** later details show the same thing about her?
+
+- A. "She emptied it into the measuring cup and measured it a second time."
+- B. "Her first answer was four paragraphs long and contained the word *insulting*."
+- C. "Ines read it standing up, with her wet hair dripping onto the keyboard."
+- D. "She crouched until her eye was level, just in case, and wrote down *0.00*."
+
+**2.** The grass in the ditch was "combed flat, all in one direction." What picture do these words give you? What do they tell Ines about what happened there?
+
+**3.** Ines's father asks, "Which part of it will change his mind?" How does this question change what happens next? Use **two** details from the story.
+
+**4.** Mr. Pruitt says, "I looked at a number and I saw a kid." Explain what he is admitting. How does he show that he has changed?
+
+**5.** What does the last part of the story, beginning with "That evening," add?
+
+- A. It shows that Ines is disappointed that Mr. Pruitt didn't thank her.
+- B. It warns the reader that a bigger storm is on the way.
+- C. It shows that Ines cares more about good records than about being praised.
+- D. It proves that the other volunteers were wrong about the rain.
+
+**6.** What does **dismissed** mean in The Valley Under the Sea? "He dismissed her idea as 'girl talk.'"
+
+- A. refused to take seriously
+- B. sent home for the day
+- C. took away somebody's job
+- D. forgot by accident
+
 ## Record sheet
 
 | Item | Standard | Got it | With help | Not yet | Notes |
@@ -163,6 +270,8 @@ M2. (RL.7.3 and RL.7.6) "How does the setting of The Warm Wednesday shape the di
 | 18 | RL.7.10 | ☐ | ☐ | ☐ | |
 | M1 | RL.7.4 + RL.7.5 | ☐ | ☐ | ☐ | |
 | M2 | RL.7.3 + RL.7.6 | ☐ | ☐ | ☐ | |
+| M3 | RL.7.1 + RL.7.4 | ☐ | ☐ | ☐ | |
+| M4 | RL.7.2 + RL.7.3 | ☐ | ☐ | ☐ | |
 
 **Reading the results.** For each standard, look at its two items. Both Got it: secure; keep it alive with an occasional question at story time. One Got it, or both with help: developing; play the matching game or activity for a few minutes on most days this week, then redo those two items. Anything less: not yet; revisit the lesson named below, practice for about a week, then redo the two items on a new day. If your child is secure on both skills alone but not yet on a mixed item, practice using them together as shown below.
 
@@ -179,3 +288,5 @@ M2. (RL.7.3 and RL.7.6) "How does the setting of The Warm Wednesday shape the di
 - **RL.7.10:** revisit g7-r01-l01 and g7-r01-l04. Take turns reading paragraphs or stanzas each day, then let your child read a full page or a whole poem alone.
 - **M1:** revisit g7-r01-l04 and g7-r01-l05. With any sonnet or song, find where it turns and ask how the sounds change there.
 - **M2:** revisit g7-r01-l03 and g7-r01-l06. When characters in a book disagree, ask "How does where each one lives or works shape what they see?"
+- **M3:** revisit g7-r01-l01 and g7-r01-l04. Read one page of a story together and write a two-part question for each other: one part asks what, and the other asks which words prove it.
+- **M4:** revisit g7-r01-l02 and g7-r01-l03. Write the shared idea in the middle of a page. Put two pieces of evidence from each text around it, and beside each one write how the writer shows it: a choice, a line of talk, a fact or a contrast.

@@ -285,6 +285,34 @@
         "g8-r01-l03",
         "g8-r01-l06"
       ]
+    },
+    {
+      "id": "g8-r01-check-m3",
+      "prompt": "First go through How to Answer a Test Question together (in this unit's check guide), about 10 minutes. Then give your child the pages for M3. They work alone, in writing, for about 65 minutes. \"Read In Other Words. Then answer the six questions. You may look back at the page as often as you like.\"",
+      "lookFor": "1: B, then A and C. 2: A false picture of the meeting, made of true words. Her father's question doesn't fit good news, so she suspects that he has seen through it. 3: Each word is true, but she leaves out the missing reports and the worry, so she misleads him on purpose. A strong answer uses \"I have thought about those two sentences a great deal\" or her later \"not quite exact either.\" 4: C. 5: Dry, gently teasing, forgiving. He knew all along, and he was giving her the chance to tell him herself. 6: A; the line can vary, such as \"So he had known,\" with a reason why it is stronger than others. Five or six right is Got it, and three or four is With help, and fewer is Not yet. Count a two-part question as right only when both parts are.",
+      "ifNotYet": "Revisit g8-r01-l01 and g8-r01-l04. Read one page of a story together and write a two-part question for each other: one part asks what, and the other asks which words prove it. Do this for about a week, then try the questions that went wrong again on a new day.",
+      "standards": [
+        "RL.8.1",
+        "RL.8.4"
+      ],
+      "lessons": [
+        "g8-r01-l01",
+        "g8-r01-l04"
+      ]
+    },
+    {
+      "id": "g8-r01-check-m4",
+      "prompt": "On another day, give your child the same pages. They work alone for about 75 minutes. \"Read In Other Words again. Write to explain how the author shows the relationship between Selam and her father through what the two of them say and what they leave unsaid. Use evidence from the meeting, the drive home and the last scene.\"",
+      "lookFor": "An opening that names the story and makes one claim about the two of them, such as that they protect each other by leaving things out, until he asks for \"all of it.\" Evidence from all three places: the two true sentences that mislead; his eyes on the wall and \"I follow some\"; the eleven silent blocks and \"It is rude to interrupt\"; the last line. For each, what the author does (a detail held back, a contrast, a line that means more than it says) and what it shows. An order that builds, varied links, a formal style, and an ending that says what changes between them. About 400 words or more. Watch for: does your child write about the author's choices, or retell the plot?",
+      "ifNotYet": "Revisit g8-r01-l03 and g8-r01-l02. Make three columns: what the author does, the exact words, and what it makes us see. Fill one row for the start, the middle and the end of a story before you write a sentence. Then try the task again on a new day, with a story your child has just read.",
+      "standards": [
+        "RL.8.3",
+        "RL.8.2"
+      ],
+      "lessons": [
+        "g8-r01-l03",
+        "g8-r01-l02"
+      ]
     }
   ]
 }

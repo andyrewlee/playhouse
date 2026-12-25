@@ -1,0 +1,31 @@
+[
+	{
+		"id": "g8-r01-check-alone",
+		"from": "units/r01-reading-stories-plays-and-poems/check.md",
+		"strand": "r",
+		"label": "Reading stories, plays and poems · unit check",
+		"note": "Do How to Answer a Test Question together first (in the unit check). Then your child reads, answers and writes alone, over two days.",
+		"sheets": [
+			{
+				"title": "In Other Words",
+				"texts": ["In Other Words"]
+			},
+			{
+				"title": "Questions About the Story",
+				"questions": "Questions About the Story",
+				"room": {
+					"2": "l4",
+					"3": "l5",
+					"5": "l4",
+					"6B": "l4"
+				}
+			},
+			{
+				"title": "Your writing task",
+				"item": "M4",
+				"plan": 3,
+				"pages": 3
+			}
+		]
+	}
+]

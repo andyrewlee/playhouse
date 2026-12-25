@@ -85,7 +85,7 @@ You don't need training to score this. Read the three samples below first. Then 
 
 **Facts from the texts (item 164)**
 
-- **4:** Exact facts from all three texts, in your child's own words. The piece says where facts came from, and explains what they show.
+- **4:** Exact facts from all three texts, in your child's own words. The piece says where facts came from, and explains what they show. The words are exact: the real name for a thing, not *stuff*.
 - **3:** True facts that fit, from at least two texts. The piece says where one or two of them came from, and explains some of them.
 - **2:** The facts are true but listed with little explaining, or the reader can't tell which text they came from, or they all come from one text.
 - **1:** Only one or two facts, or facts that are wrong, or sentences mostly copied from the texts.

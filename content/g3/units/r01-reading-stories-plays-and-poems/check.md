@@ -2,12 +2,13 @@
 
 ## How to run the check
 
-Do the check after lesson 7, over two sittings of about 20 minutes. Sit side by side and call it a reading game, not a test.
+Do the check after lesson 7, over two sittings of about 20 minutes, then two longer ones on other days: about 50 minutes for M3 and 40 for M4. Sit side by side and call it a reading game, not a test.
 
 - **Print:** [the texts your child reads](/printables/g3/printables/checks/g3-r01-check-texts.pdf).
 - **Before you start:** read The Lemonade Plan, the poem Summer Storm and the fable The Crow and the Pitcher (below) yourself, and reread the two Badger and Wren stories from lesson 7. Draw the check picture on a sheet of paper, as described after the story. Stick figures are fine.
 - **Sitting 1 (items 1 to 9):** your child reads The Lemonade Plan with you, taking turns by paragraph, with the check picture beside Chapter 2. Before item 7, read The Crow and the Pitcher aloud. Before item 8, remind your child of the two Badger and Wren titles; you may reread them, but don't retell them. Your child reads alone in item 9.
 - **Sitting 2 (items 10 to 18 and the mixed items):** reread The Lemonade Plan and Summer Storm together first. Your child reads alone in item 18.
+- **Sittings 3 and 4 (M3 and M4):** your child reads one new story, as long as the ones on a state test for this grade, and answers and writes without help. Read the directions aloud if they ask, but don't explain the text or a word in it. If it is too long, stop and finish the next day. To score the writing, use Scoring the writing in the year-end check: its scores for order and for sentences fit any piece, and the score for facts is for details from the story here.
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
 - **Don't say "wrong".** Say "Thanks!" or "Nice thinking!" after each answer.
 - **Scoring:** each item is Got it (right without help), With help, or Not yet. A standard is secure when both its items are Got it. The two mixed items at the end (M1 and M2) put two skills together; they show whether your child can use the skills at once, and they don't count toward any one standard.
@@ -98,6 +99,123 @@ M1. (RL.3.2 and RL.3.6) "Retell The Lemonade Plan the way Talia would tell it. S
 
 M2. (RL.3.4 and RL.3.5) "In Chapter 2, Omar says My heart sank. What does that mean? How does that moment build on the plan from Chapter 1?" **Answer:** He suddenly felt disappointed; all the work in Chapter 1, the list, the twenty lemons and the sign, seemed wasted when only one person bought a cup.
 
+M3. (RL.3.1 and RL.3.4) **A long text, alone.** [Print the texts, the questions, the task and lines to write on](/printables/g3/printables/checks/g3-r01-check-alone.pdf). They are below too. First go through How to Answer a Test Question together, about 10 minutes. Then your child works alone and writes the answers, about 40 minutes. "Read Waffles Falls Asleep. Then answer the six questions. You may look back at the page as often as you like." **Answer:** 1: B, then A and D. 2: He reads slowly and it is hard for him; each word comes by itself. 3: D; "as if she were running in a dream." 4: C. 5: B. 6: He is proud and wants to do it, or he feels safe with her. Two details, such as that he is first in line, that he brings three long books, or that he read the bear book twice; and what they show. Five or six right is Got it, and three or four is With help, and fewer is Not yet. Count a two-part question as right only when both parts are.
+
+M4. (RL.3.3 and RL.3.5) **Writing about what you read.** On another day, with the same pages. Your child plans for about 5 minutes, writes for about 25 and uses what is left to read it over. "Read Waffles Falls Asleep again. Then write to explain how Ezra's feelings change from the beginning of the story to the end, and what makes them change. Use details from the beginning, the middle and the end." **Answer:** An opening that names the story and says how he changes. The beginning (nervous: he lets others go first, he almost whispers), the middle (hurt: his face gets hot, he says he is boring) and the end (proud: he is first in line with three books), in that order, each with a detail. What makes the change: Ms. Ortiz tells him that Waffles sleeps only when she feels safe. Linking words such as at first, then and because; and an ending. About 100 words or more. For example: "At first Ezra is nervous. He lets three children go ahead of him, and that shows he doesn't want his turn to come." Watch for: does your child say why each feeling comes, or only retell what happens?
+
+#### How to Answer a Test Question
+
+*For the two of you, before M3. These are the kinds of question that school reading tests ask.*
+
+- **Two parts.** Part B asks for the proof of Part A. Try one: "Part A: How does Omar feel at noon in The Lemonade Plan? Part B: Which words show it?" Omar says, "My heart sank." So Part A is *disappointed*. If no choice in Part B proves your Part A, change Part A.
+- **"Choose two" means two.** Not one, and not three.
+- **A word you don't know.** Put each choice into the sentence in place of the word. Keep the one that makes sense there.
+- **"Why is this part important?"** Cover the part with your hand. What would the reader not understand? Try it with the squirrel and the one car that didn't stop: without them, we wouldn't know how slow the day was.
+- **"Use two details."** Say your answer. Give two things from the story. Then say what they show. Three or four sentences are enough.
+
+#### Waffles Falls Asleep
+
+On Saturday mornings, the library on Pine Street had a very unusual helper. Her name was Waffles. She was a big, old, brown dog with gray around her nose, and her job was to listen.
+
+"You pick a book, and you read it to her," Ms. Ortiz, the librarian, told Ezra. "That's all. She never laughs, and she never tells you that you got a word wrong."
+
+Ezra looked at his shoes. He did not like to read out loud. At school, his words came out slowly, one at a time, like ants crossing a sidewalk. When he got stuck, he could hear the other kids wiggling in their chairs.
+
+"She won't even know what I'm saying," he told his dad.
+
+"Then you have nothing to worry about," said Dad.
+
+There was a line of children waiting for Waffles. Ezra let a girl with red boots go ahead of him. Then he let two brothers go ahead of him. At last there was nobody left to let go.
+
+He sat down on the rug. Waffles sniffed his hand, his sleeve and his book. It was a book about a bear who wanted to fly. Ezra opened it and began in a voice so small that it was almost a whisper.
+
+"Bear stood at the top of the hill," he read. "He had on his paper w... wings."
+
+Waffles looked right at him. Her ears were up. Ezra read another page, and then another. When the bear jumped off the hill and landed in a berry bush, Ezra made his voice go *crash*. Waffles thumped her tail on the rug.
+
+This is not so bad, Ezra thought. He sat up a little straighter.
+
+Then, in the middle of the best part, he heard a noise. It was long and low, like a truck far away. He looked over the top of his book.
+
+Waffles was asleep. Her chin was on her paws. She was snoring.
+
+Ezra felt his face get hot. He closed the book, even though the bear was still stuck in the bush. He walked to the door, where Dad was reading a magazine.
+
+"I'm done," Ezra said. "I'm so boring that I put a dog to sleep."
+
+Ms. Ortiz heard him. She put down her stack of books. "Waffles went to sleep?" she asked. "While you were reading?"
+
+Ezra nodded. He waited for her to laugh.
+
+But Ms. Ortiz did not laugh. "Come and sit with me for a minute," she said. "I want to tell you something about Waffles. Before she lived with me, nobody took care of her. She had to look out for herself. When I first brought her home, she would not sleep if anyone was near her. She lay in the corner with her eyes open and watched the door. It took her four months to fall asleep in the same room with me."
+
+Ezra looked at the old dog on the rug. One of her back feet was twitching, as if she were running in a dream.
+
+"She has listened to children here for two years," said Ms. Ortiz. "She listens very politely. But she always keeps one eye open. I have never seen her do *that*."
+
+Ezra thought about it. "So she wasn't bored?"
+
+"What do you think?"
+
+Ezra didn't answer. He took off his coat. He walked back across the library on his toes and sat down on the rug, very carefully, so that the floor would not creak. Waffles opened one eye. She looked at him for a moment. Then she gave a big, warm sigh, and the eye closed again.
+
+Ezra found his page. The bear was still in the berry bush.
+
+"Bear was not hurt," he read softly. "He was only sur... surprised."
+
+He did not hurry. When he came to a hard word, he stopped and worked on it, and nobody wiggled. He read about how the bear climbed out of the bush. He read about how the bear fixed his paper wings with tape and honey. He read all the way to the last page. Then, because Waffles was still asleep, he turned back to the beginning and read it again.
+
+The next Saturday, Ezra was the first one in line. He had three books under his arm.
+
+"Those look long," said Dad.
+
+"They are," said Ezra. "She needs her rest."
+
+#### Questions About the Story
+
+*Hand this page to your child with the story.*
+
+**1.** Part A: At the start, why does Ezra let other children go ahead of him?
+
+- A. He hasn't picked a book yet.
+- B. He is nervous about reading out loud.
+- C. He is afraid of big dogs.
+- D. He wants to be kind to younger children.
+
+Part B: Which **two** sentences from the story best show that your answer is right?
+
+- A. "He did not like to read out loud."
+- B. "She was a big, old, brown dog with gray around her nose, and her job was to listen."
+- C. "Waffles sniffed his hand, his sleeve and his book."
+- D. "Ezra opened it and began in a voice so small that it was almost a whisper."
+
+**2.** The story says, "At school, his words came out slowly, one at a time, like ants crossing a sidewalk." What does the writer want you to know about how Ezra reads?
+
+**3.** Part A: What does **twitching** mean in this sentence? "One of her back feet was twitching, as if she were running in a dream."
+
+- A. feeling cold
+- B. staying very still
+- C. hurting badly
+- D. making small, quick moves
+
+Part B: Which words in the sentence helped you?
+
+**4.** Ms. Ortiz tells Ezra about Waffles's life before the library. Why is this part important to the story?
+
+- A. It explains how the library found its helper.
+- B. It shows that Ms. Ortiz has worked there for a long time.
+- C. It helps Ezra understand why Waffles fell asleep.
+- D. It teaches the reader how to train a dog.
+
+**5.** Which sentence belongs in a short summary of the story?
+
+- A. Ezra lets a girl and two brothers go ahead of him in the line.
+- B. Ezra learns that Waffles sleeps only when she feels safe.
+- C. The bear fixes his paper wings with tape and honey.
+- D. Dad reads a magazine by the door while he waits.
+
+**6.** At the end, Ezra says, "She needs her rest." How does he feel about reading to Waffles now? Use **two** details from the story.
+
 ## Record sheet
 
 | Item | Standard | Got it | With help | Not yet | Notes |
@@ -122,6 +240,8 @@ M2. (RL.3.4 and RL.3.5) "In Chapter 2, Omar says My heart sank. What does that m
 | 18 | RL.3.10 | ☐ | ☐ | ☐ | |
 | M1 | RL.3.2 + RL.3.6 | ☐ | ☐ | ☐ | |
 | M2 | RL.3.4 + RL.3.5 | ☐ | ☐ | ☐ | |
+| M3 | RL.3.1 + RL.3.4 | ☐ | ☐ | ☐ | |
+| M4 | RL.3.3 + RL.3.5 | ☐ | ☐ | ☐ | |
 
 **Reading the results.** For each standard, look at its two items. Both Got it: secure; keep it alive with an occasional question at story time. One Got it, or both with help: developing; play the matching game or activity for a few minutes on most days this week, then redo those two items. Neither: not yet; revisit the lesson named below, practice for about a week, then redo the two items on a new day. If your child is secure on both skills alone but not yet on a mixed item, practice using them together as shown below.
 
@@ -138,3 +258,5 @@ M2. (RL.3.4 and RL.3.5) "In Chapter 2, Omar says My heart sank. What does that m
 - **RL.3.10:** revisit g3-r01-l01 and g3-r01-l05. Echo read a poem stanza or a story paragraph each day, then let your child read it alone.
 - **M1:** revisit g3-r01-l07 and g3-r01-l06. Retell a story as a different character, starting with I, and finish with "I think...".
 - **M2:** revisit g3-r01-l04 and g3-r01-l05. When a character's feelings change in a chapter, find the phrase that shows it and what happened in the chapter before to cause it.
+- **M3:** revisit g3-r01-l01 and g3-r01-l04. Read one page of a story together and make up a two-part question for each other: one asks what, and the other asks which words prove it.
+- **M4:** revisit g3-r01-l02 and g3-r01-l05. Fold a paper in three for beginning, middle and end. Write one feeling word and one detail in each part, and then write from the paper.

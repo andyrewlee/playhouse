@@ -663,6 +663,38 @@
 		]
 	},
 	{
+		"id": "g5-r01-check-alone",
+		"from": "units/r01-reading-stories-plays-and-poems/check.md",
+		"strand": "r",
+		"label": "Reading stories, plays and poems · unit check",
+		"note": "Do How to Answer a Test Question together first (in the unit check). Then your child reads, answers and writes alone, over two days.",
+		"sheets": [
+			{
+				"title": "The Middle of the Dragon",
+				"texts": ["The Middle of the Dragon"]
+			},
+			{
+				"title": "The Keel",
+				"texts": ["The Keel"]
+			},
+			{
+				"title": "Questions About the Texts",
+				"questions": "Questions About the Texts",
+				"room": {
+					"3": "l5",
+					"5": "l5",
+					"6": "l4"
+				}
+			},
+			{
+				"title": "Your writing task",
+				"item": "M4",
+				"plan": 3,
+				"pages": 3
+			}
+		]
+	},
+	{
 		"id": "g5-r02-check-texts",
 		"from": "units/r02-reading-to-learn/check.md",
 		"strand": "r",

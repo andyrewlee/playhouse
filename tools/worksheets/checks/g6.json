@@ -1,0 +1,33 @@
+[
+	{
+		"id": "g6-r01-check-alone",
+		"from": "units/r01-reading-stories-plays-and-poems/check.md",
+		"strand": "r",
+		"label": "Reading stories, plays and poems · unit check",
+		"note": "Do How to Answer a Test Question together first (in the unit check). Then your child reads, answers and writes alone, over two days.",
+		"sheets": [
+			{
+				"title": "The Pound Tree",
+				"texts": ["The Pound Tree"]
+			},
+			{
+				"title": "Somebody Else's Soup",
+				"texts": ["Somebody Else's Soup"]
+			},
+			{
+				"title": "Questions About the Texts",
+				"questions": "Questions About the Texts",
+				"room": {
+					"2": "l4",
+					"6": "l5"
+				}
+			},
+			{
+				"title": "Your writing task",
+				"item": "M4",
+				"plan": 3,
+				"pages": 3
+			}
+		]
+	}
+]

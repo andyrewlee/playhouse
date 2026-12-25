@@ -120,7 +120,7 @@ You don't need training to score this. Read the three samples below first. Then 
 
 **Facts that support the reasons (item 174)**
 
-- **4:** Several true facts from both texts, in your child's own words. Each one fits its reason, and the piece says why it matters.
+- **4:** Several true facts from both texts, in your child's own words. Each one fits its reason, and the piece says why it matters. The words are exact: the real name for a thing, not *stuff*.
 - **3:** At least two true facts from the texts that fit the reasons. The piece explains one of them.
 - **2:** One fact from the texts, or facts in a list that don't help a reason.
 - **1:** No facts from the texts, or facts that are wrong, or sentences mostly copied.
