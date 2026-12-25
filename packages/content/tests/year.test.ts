@@ -509,7 +509,7 @@ describe("a lesson's days before Kindergarten", () => {
 				{},
 				{ apart: { math: level("g1") } },
 				...starts("math").map((math) => ({ strands: { math: math ?? "g1-m01-l01" } })),
-				...starts("literacy").map((phonics) => ({ strands: { phonics } })),
+				...starts("literacy").map((phonics) => (phonics ? { strands: { phonics } } : {})),
 			]
 			for (const family of families) {
 				const [track] = childTracks(level(id), family)

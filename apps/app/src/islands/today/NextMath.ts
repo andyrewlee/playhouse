@@ -3,7 +3,7 @@
  * grade's, beside the letters they are still learning. Nothing for anybody else, and nothing until the parent
  * says yes. Settings takes it back.
  */
-import { LEVEL_NAMES } from "@playhouse/curriculum"
+import { LEVEL_IDS, LEVEL_NAMES } from "@playhouse/curriculum"
 import * as stylex from "@stylexjs/stylex"
 import { Button } from "@playhouse/uicontext/Button"
 import { Schema } from "effect"
@@ -47,10 +47,11 @@ export const NextMath = Html.component({
 					".",
 				)
 		if (!next) return h.div.children()
-		const own = LEVEL_NAMES[h.reads.settings.current.level]
+		// the starting check may have found more than this year known, so the grade just before is named
+		const known = LEVEL_NAMES[LEVEL_IDS[LEVEL_IDS.indexOf(next) - 1]!]
 		return sx(h.div, undefined, ps.small, styles.line).children(
 			h.p.children(
-				`Your child knows ${own}'s math. Go on with ${LEVEL_NAMES[next]} math? A short lesson most days, beside the letters.`,
+				`Your child knows ${known}'s math. Go on with ${LEVEL_NAMES[next]} math? A short lesson most days, beside the letters.`,
 			),
 			Button(h, { size: "sm", style: styles.press })
 				.on("click", Message.ClickedGoOn({ level: next }))

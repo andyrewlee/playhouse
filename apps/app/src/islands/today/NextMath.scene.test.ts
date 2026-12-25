@@ -31,6 +31,8 @@ test("one press adds the next math, and nobody else is asked", () =>
 				})
 				const s = yield* scene(placedBefore)
 				const added = withSubject(placedBefore, "math", "g1")
+				// placed past Kindergarten: the line says so, so the grade it offers makes sense
+				expect(Locator.textOf(s.root)).toContain("Your child knows Kindergarten's math.")
 				s.click(add)
 				expect(s.pending[0]?.command.args).toMatchObject({
 					value: { setup: { subjects: { math: "g1" } } },
