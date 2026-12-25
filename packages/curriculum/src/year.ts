@@ -104,6 +104,8 @@ function byTurns<A>(a: readonly A[], b: readonly A[]): A[] {
 }
 
 const CHECK_MINUTES = 30
+/** Younger children's checks are shorter, as each one's page says. */
+const SHORT_CHECKS: Partial<Record<LevelId, number>> = { k3: 15, g1: 15, g2: 20 }
 /** The year-end check is long, so it takes days: this many for math, for English, and for science and history, each after its last unit. */
 const READY_DAYS = {
 	k3: { math: 2, english: 2, world: 2 },
@@ -139,10 +141,38 @@ const LONG_CHECKS: ReadonlySet<LevelId> = new Set<LevelId>(["g6", "g7", "g8"])
  * Grade 6 math stays at one day: its Friday mixed math (`content/mix/g6.json`) follows that pace.
  */
 const CHECK_SITTINGS: Readonly<Record<string, readonly number[]>> = {
+	"k3-h01": [20],
+	"k3-h02": [20],
+	"k3-h03": [20],
+	"k3-r06": [15, 15],
+	"k3-s01": [20],
+	"k3-s02": [25],
+	"k3-s03": [25],
+	"g1-h01": [25],
+	"g1-h02": [25],
+	"g1-h03": [30],
+	"g1-h04": [25],
 	"g1-l01": [15, 15],
+	"g1-l02": [10, 10],
+	"g1-m05": [20],
+	"g1-s01": [20],
+	"g1-s02": [25],
+	"g1-s03": [25],
+	"g1-s04": [20],
 	"g1-w01": [20, 20],
 	"g1-w02": [20, 20],
+	"g2-h02": [25],
+	"g2-h04": [30],
 	"g2-l01": [15, 15],
+	"g2-l02": [10, 10],
+	"g2-m05": [25],
+	"g2-m06": [25],
+	"g2-m07": [25],
+	"g2-r01": [15, 15],
+	"g2-s01": [25],
+	"g2-s02": [25],
+	"g2-s03": [30],
+	"g2-s04": [30],
 	"g2-w01": [20, 20, 20],
 	"g2-w02": [20, 20, 20],
 	"g3-l01": [25, 25, 25],
@@ -292,7 +322,7 @@ export function tracksOf(level: CourseLevel, options: TracksOptions = {}): Track
 			id,
 			lessons,
 			checked,
-			play ? PLAY_CHECK_MINUTES : CHECK_MINUTES,
+			play ? PLAY_CHECK_MINUTES : (SHORT_CHECKS[level.id] ?? CHECK_MINUTES),
 			LONG_CHECKS.has(level.id) ? 2 : 1,
 		)
 		const math = new Set(lessons.filter((l) => l.strand === "math").map((l) => l.id))
@@ -492,12 +522,22 @@ const WRITING_OLDER: readonly string[] = [
 	"The long piece that goes with this season's book. Open it for this week's step.",
 	"Read this week's pages out loud. Cut a sentence, fix a paragraph, and show it to someone.",
 ]
+/** Handwriting is short and often: three days a week in Grades 1 and 2, as their guide asks. */
+const lettersDay = (weekday: number): boolean => weekday % 2 === 0
 const writing = (grade: number, weekday: number): Habit => ({
 	id: "write",
-	title: "Write something",
-	minutes: grade <= 1 ? 10 : grade <= 2 ? 15 : grade <= 5 ? 20 : 25,
+	title: grade <= 2 && lettersDay(weekday) ? "Letters, then write something" : "Write something",
+	minutes:
+		(grade <= 1 ? 10 : grade <= 2 ? 15 : grade <= 5 ? 20 : 25) +
+		(grade <= 2 && lettersDay(weekday) ? 5 : 0),
 	subject: "english",
-	text: (grade <= 5 ? WRITING : WRITING_OLDER)[weekday % 5]!,
+	text: `${
+		!lettersDay(weekday) || grade > 5
+			? ""
+			: grade <= 2
+				? "Five minutes of letters first. Do one group from “Handwriting and typing” in the guide. Then: "
+				: "Now and then, let your child type it. “Handwriting and typing” in the guide says how to begin. "
+	}${(grade <= 5 ? WRITING : WRITING_OLDER)[weekday % 5]!}`,
 })
 
 /** The lesson that begins math facts, adding within 5: Kindergarten's quick practice starts once it is done. */
@@ -518,6 +558,7 @@ export function habitsOf(
 	if (!isElementary(level)) {
 		const k = level === "k3"
 		const practice = k && facts ? KINDER_PRACTICE_MINUTES : 0
+		const letters = k && weekday < 4
 		return [
 			...(practice
 				? [
@@ -527,6 +568,28 @@ export function habitsOf(
 							minutes: practice,
 							subject: "math" as const,
 							text: "A round of math facts or the Review game, side by side. Three minutes is plenty: stop in the middle if you like, and what was answered is kept.",
+						},
+					]
+				: []),
+			...(letters
+				? [
+						{
+							id: "letters",
+							title: "Handwriting",
+							minutes: 10,
+							subject: "english" as const,
+							text: "One letter: big in the air, then in salt or sand, then a few on paper, from the top down. One day a week, do a number. “Handwriting” in the guide's Daily routines has the order and what to say. Stop while your child still wants more.",
+						},
+					]
+				: []),
+			...(k
+				? [
+						{
+							id: "own-reading",
+							title: "Your child reads to you",
+							minutes: 5,
+							subject: "english" as const,
+							text: "Their newest little book from the phonics lessons, twice, then an old favorite. No little book yet? Say the sounds of a word, /s/ /a/ /t/, and let your child say the word.",
 						},
 					]
 				: []),
@@ -543,15 +606,17 @@ export function habitsOf(
 				minutes: 5,
 				subject: "arts",
 				text: k
-					? "Sing a song or say a rhyme together. Clap the beats."
+					? "Sing a song or say a rhyme together and clap the beats. Then count out loud together, a little further each week."
 					: "Sing a counting song or say a nursery rhyme together.",
 			},
 			{
 				id: "make",
 				title: "Draw, build or pretend",
-				minutes: k ? 20 - practice : 25,
+				minutes: k ? (letters ? 10 : 20) - practice : 25,
 				subject: "arts",
-				text: "Crayons, blocks, dough or dressing up. Let your child lead, and talk about what they are making.",
+				text: k
+					? "Crayons, blocks, dough or dressing up, for as long as they like. Let your child lead, and talk about what they are making."
+					: "Crayons, blocks, dough or dressing up. Let your child lead, and talk about what they are making.",
 			},
 			{
 				id: "move",
@@ -933,6 +998,7 @@ const HABIT_NAMES: Readonly<Record<string, string>> = {
 	book: "Talked about the book",
 	mix: "Weekly math mix",
 	write: "Writing",
+	letters: "Handwriting",
 	"own-reading": "Reading on their own",
 	"read-aloud": "Read aloud together",
 	song: "A song or a rhyme",

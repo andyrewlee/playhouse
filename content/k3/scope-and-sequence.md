@@ -42,15 +42,20 @@ You don't have to start with the whole day below. In week 1, one math lesson, on
 
 Many lessons count snacks, buttons or beans. Your child sits down to eat. Cut grapes and cherry tomatoes lengthwise into quarters before they are eaten: count them whole first, then cut. Skip whole nuts, popcorn and hard candy. Keep buttons, beans, coins and balloons away from children under 3, and never use small loose magnets or button batteries. Check for allergies when friends join in.
 
-## A typical day (about 60 to 75 minutes in short blocks)
+## A typical day (about 75 to 90 minutes in short blocks, and then play)
 
-- **Read-aloud (10 to 15 min, every day):** any good picture book or nonfiction book, talked about together.
+Today, in the app, makes this list for you. It also counts the play and the hour outside, so the total it shows is longer.
+
+- **Read-aloud (about 20 min, every day):** any good picture book or nonfiction book, talked about together.
 - **Phonics and word reading (15 min, 4 days a week):** one lesson takes two days, a teach day and a practice day.
 - **Math (15 min, 4 days a week):** one lesson takes two days, a teach day and a practice day.
 - **Reading, writing, speaking and language (15 min, 3 days a week):** one lesson takes two days.
 - **Science or history (about 20 min, 2 days a week):** one lesson takes two days. Do one unit at a time, S01 to S03 and H01 to H03, in any weeks that suit you.
+- **Handwriting (10 min, 4 days a week):** one letter at a time. Daily routines, in this guide, has the order.
+- **Your child reads to you (5 min, every day):** their newest little book from the phonics lessons, and an old one.
+- **A song or a rhyme (5 min, every day),** and counting out loud together.
 - **Play (as much as your child likes):** the hands-on activities and games in each unit's Activities.
 - **Extra, optional: Thinking like a computer (15 min, about once a week, any time after the fall):** the C01 unit. Games with no screen about steps, bugs, repeats, if-then rules, sorting and how computers learn. Skip it on busy weeks; nothing later depends on it.
-- **Daily routines:** a 3-minute review box, counting, handwriting and rereading your child's book. See Daily routines in this guide.
+- **One more, if you want it:** a 3-minute review box. It isn't on Today's list. See Daily routines in this guide.
 
 After each unit, spend one session on the unit check, on the unit's page. The year ends with the readiness check.

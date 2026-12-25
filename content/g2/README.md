@@ -26,7 +26,7 @@ Today, in the app, makes this list for you:
 - One reading, writing or language lesson session (about 20 minutes).
 - On three days a week, one science or history session (about 25 minutes).
 - Word work, 10 minutes: one spelling pattern a week.
-- Writing something of their own, 15 minutes. On Thursday it's the next step of a long piece.
+- Writing something of their own, 15 minutes. On three days a week, five minutes of letters come first. On Thursday it's the next step of a long piece.
 - Reading out loud to you, 15 minutes, from a book they can mostly read.
 - Reading aloud together, 20 minutes.
 - An hour of moving, or half an hour of art or music, by turns.

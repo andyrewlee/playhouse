@@ -1,6 +1,6 @@
 # Kindergarten daily and weekly routines
 
-The lessons teach new skills. These short routines wrap around them and do the other half of the work: they bring old skills back on a schedule, give your child handwriting and reading practice every day, and build attention, feelings and play skills. Each one has exact steps and minutes. Together with the lessons they keep the day at about 60 to 75 minutes, in short blocks with movement breaks in between (see the [sample week](#11-sample-week) at the end).
+The lessons teach new skills. These short routines wrap around them and do the other half of the work: they bring old skills back on a schedule, give your child handwriting and reading practice every day, and build attention, feelings and play skills. Each one has exact steps and minutes. Together with the lessons they keep the day at about 75 to 90 minutes, in short blocks with movement breaks in between (see the [sample week](#11-sample-week) at the end).
 
 Two rules hold for every routine:
 
