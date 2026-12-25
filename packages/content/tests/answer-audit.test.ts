@@ -24,6 +24,8 @@ const issues = auditCourse(course)
 
 /** Review findings a person has read and kept, keyed by lesson#screen and rule. */
 const REVIEWED: Record<string, string> = {
+	"g4-m01-l03#7 choose-target":
+		"How many more pounds is 42 - 7 = 35, which is marked right; the audit added the two weights, the mistake 49 is there to catch.",
 	"g6-s02-l02#4 choose-target":
 		"2 H2 and 1 O2 make 2 H2O, and 2 is marked right; the audit read the 1 of 1 O2 as a target.",
 	"k2-u07-l04#7 build-target":
