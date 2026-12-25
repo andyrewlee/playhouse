@@ -59,7 +59,7 @@ About 5 minutes.
 
 ### Step 2. Practice: turn a fall into a time (8 min)
 
-**Do:** Your child rests a forearm on the table with the hand over the edge. Hang the ruler so that the 0 mark is between finger and thumb. Let go. Read the number above the thumb and find the time on the table.
+**Do:** Your child rests a forearm on the table with the hand over the edge. Hang the ruler so that the 0 mark is between finger and thumb. Let go. Read the number above the thumb and find the time on the table. If it falls right through, write "missed" and drop it again.
 
 **Say:** "It fell 20 centimeters. How long did your whole body take to do that?"
 
@@ -125,7 +125,7 @@ You have a hippocampus on each side of your brain, deep in from your ears. While
 
 **Say:** "She'll have him try again tomorrow. What do you think will happen?"
 
-**Your child:** Usually says he'll be just as bad, because he won't remember. Go on, and let the surprise land.
+**Your child:** Usually says he'll be just as bad, because he won't remember. If yours says better, ask "How, if he can't remember it?" Go on, and let the surprise land.
 
 ### Step 3. Connect: act now or keep it? (10 min)
 
@@ -150,13 +150,13 @@ Papers away. Remind your child of nothing first, and let them ask for the time t
 1. What does a receptor do? Name one in your eye or skin and what it detects.
 2. Put these in order: a muscle pulls; the brain works out what it means; light reaches the eye; a signal travels along nerves to the brain; a signal travels to the hand.
 3. Why did we do five drops for each sense, and not one?
-4. Zoe catches the ruler at 21, 18, 34, 19 and 20 cm. Leave out the best and the worst, and find the mean of the rest. About what reaction time is that?
+4. Zoe catches the ruler at 21, 18, 29, 19 and 20 cm. Leave out the best and the worst, and find the mean of the rest. About what reaction time is that?
 5. You touch a hot pan, and your hand jerks away before you feel pain. Explain how that can happen.
 6. Draw the path of a signal from a phone buzzing in your pocket to you taking it out.
 7. Eli says, "My eyes see, and my brain just stores the pictures." How would you correct him?
 8. A driver going 25 meters per second looks down at a phone for 1 second, and the brake lights ahead come on just as they look down. After looking up, they need 0.7 seconds more to see the lights and press the pedal. How far does the car go from the moment the lights come on until the brakes start? Which parts of the path couldn't work while the driver was looking down?
 
-**Answer key:** 1. It detects something and turns it into a signal. For example, cells at the back of the eye detect light; skin receptors detect pressure, heat or damage. 2. Light reaches the eye; signal to the brain; the brain works out what it means; signal to the hand; a muscle pulls. 3. Single tries vary because of luck, guessing and attention. Several tries show what is usual. 4. Leave out 18 and 34; (21 + 19 + 20) ÷ 3 = 20 cm, about 0.20 seconds. 5. It's a reflex: the spinal cord sends the order to the muscle without waiting for the brain. The pain signal reaches the brain a little later. 6. Buzz, touch receptors in the skin of the leg, nerves, spinal cord, brain, spinal cord, nerves, arm and hand muscles. 7. Eyes only detect light and send signals. The seeing happens in the brain, which also decides, acts and remembers. 8. 25 × 1.7 = 42.5 meters. The light from the brake lights didn't fall on the right part of the driver's eyes, so there was no signal, and nothing for the brain to act on.
+**Answer key:** 1. It detects something and turns it into a signal. For example, cells at the back of the eye detect light; skin receptors detect pressure, heat or damage. 2. Light reaches the eye; signal to the brain; the brain works out what it means; signal to the hand; a muscle pulls. 3. Single tries vary because of luck, guessing and attention. Several tries show what is usual. 4. Leave out 18 and 29; (21 + 19 + 20) ÷ 3 = 20 cm, about 0.20 seconds. 5. It's a reflex: the spinal cord sends the order to the muscle without waiting for the brain. The pain signal reaches the brain a little later. 6. Buzz, touch receptors in the skin of the leg, nerves, spinal cord, brain, spinal cord, nerves, arm and hand muscles. 7. Eyes only detect light and send signals. The seeing happens in the brain, which also decides, acts and remembers. 8. 25 × 1.7 = 42.5 meters. The light from the brake lights didn't fall on the right part of the driver's eyes, so there was no signal, and nothing for the brain to act on.
 
 ## If your child needs more support
 
