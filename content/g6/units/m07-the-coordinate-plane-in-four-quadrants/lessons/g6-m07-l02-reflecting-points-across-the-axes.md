@@ -143,7 +143,7 @@ Your child writes the procedure in plain words: "REFLECT(point, mirror): IF mirr
 4. "A point in quadrant IV is reflected across the y-axis. Which quadrant is its image in?" **Answer:** Quadrant III
 5. Bonus: "Reflect (−6, 2) across the y-axis, then reflect that image across the x-axis. Where does it end up, and what single reflection does the same thing?" **Answer:** (6, −2), the same as reflecting across both axes
 
-**Mastery:** 3 of 4 correct, with a fold or a reason about the signs.
+**Mastery:** 3 of 4 correct, with a fold or a reason about the signs. If not yet, fold on the mirror line and poke a hole: "Did it move up and down, or left and right? Which number changed?" Play Opposite Pairs, then ask items 1 and 2 again.
 
 ## Hands-on activities
 

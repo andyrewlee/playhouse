@@ -154,7 +154,7 @@ A pretend program uses this rule for two points on the same horizontal line: "di
 4. "Name a point that is 4 units from (−1, −2) on the same vertical line." **Answer:** (−1, 2) or (−1, −6)
 5. Bonus: "(a, 3) is 10 units from (−4, 3). What could a be?" **Answer:** 6 or −14
 
-**Mastery:** 3 of 4 correct, with a reason about which side of the axis each point is on.
+**Mastery:** 3 of 4 correct, with a reason about which side of the axis each point is on. If not yet, color each point's path to the axis. Points on different sides: put the two paths together. Same side: take the short one from the long one. Play Distance Duel and check again.
 
 ## Hands-on activities
 

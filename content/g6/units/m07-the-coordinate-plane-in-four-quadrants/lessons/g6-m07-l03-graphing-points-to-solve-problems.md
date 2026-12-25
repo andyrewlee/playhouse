@@ -142,7 +142,7 @@ Your child secretly draws a shape with corners on grid points that crosses at le
 4. "A bird is at (6, 20) and a fish is at (6, −8), where y is height above sea level in meters. Which one is below sea level, and how do you know?" **Answer:** The fish, because its y-coordinate is negative
 5. Bonus: "Start at (−4, −2). Go 7 east, then 9 north, then 3 west. Where are you?" **Answer:** (0, 7), on the y-axis
 
-**Mastery:** 3 of 4 correct, with a plotted point or a drawing for each.
+**Mastery:** 3 of 4 correct, with a plotted point or a drawing for each. If not yet, drive the toy one square at a time and say each number aloud, 0 included. For the missing corner, slide a ruler straight across and straight down. Then play Taxi Town.
 
 ## Hands-on activities
 

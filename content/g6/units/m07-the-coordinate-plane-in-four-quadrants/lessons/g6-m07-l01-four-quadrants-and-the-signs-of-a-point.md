@@ -142,7 +142,7 @@ Start your child off with one line: "IF x > 0 AND y > 0 THEN say 'quadrant I'." 
 4. "Name a point in quadrant II and tell me how you know it's there." **Answer:** Any point with a negative x and a positive y, such as (−2, 9)
 5. Bonus: "A point (a, b) is in quadrant III. Which quadrant is (b, a) in?" **Answer:** Quadrant III, because both numbers are still negative
 
-**Mastery:** 3 of 4 correct, with a reason from the signs.
+**Mastery:** 3 of 4 correct, with a reason from the signs. If not yet, have your child write "left or right" over the first number and "up or down" over the second, then walk it on the tape. Play Floor Grid Walk this week and ask again.
 
 ## Hands-on activities
 

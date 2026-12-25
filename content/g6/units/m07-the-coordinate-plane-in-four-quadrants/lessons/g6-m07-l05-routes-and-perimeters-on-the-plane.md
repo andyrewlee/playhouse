@@ -142,7 +142,7 @@ The robot's dock is at the origin. On the robot's map, shade a couch covering th
 4. "Tavita walks along the street from (−6, 4) to (3, 4). How many blocks?" **Answer:** 9 blocks
 5. Bonus: "One side of a square goes from (−3, −1) to (2, −1). Name the other two corners." **Answer:** (−3, 4) and (2, 4), or (−3, −6) and (2, −6)
 
-**Mastery:** 3 of 4 correct, with a graph and the steps shown.
+**Mastery:** 3 of 4 correct, with a graph and the steps shown. If not yet, trace the whole fence with a finger and write a length on all four sides before adding. If one length is wrong, go back to the last lesson's colored paths. Then play Fence It.
 
 ## Hands-on activities
 
