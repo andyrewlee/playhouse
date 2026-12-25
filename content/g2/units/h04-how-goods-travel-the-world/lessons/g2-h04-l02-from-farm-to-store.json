@@ -79,7 +79,7 @@
       { "type": "choose", "say": "Which one is know-how?", "options": [{ "text": "a big pan" }, { "text": "firewood" }, { "text": "knowing when the sap will run" }], "answer": 2, "hints": ["Which one can't you touch?", "Which one is learned?"] },
       { "type": "order", "say": "Put the syrup's trip in order.", "items": [{ "text": "Sap drips into a bucket" }, { "text": "Sap boils in a pan" }, { "text": "Syrup goes into bottles" }, { "text": "A truck takes it to the store" }], "hints": ["What comes out of the tree first?", "It has to be boiled before it's syrup."] },
       { "type": "choose", "say": "Eggs cost $4 at one store and $3 at another. Which is the lower price?", "options": [{ "text": "$4" }, { "text": "$3" }], "answer": 1, "hints": ["Which would leave you more money?", "3 is less than 4."] },
-      { "type": "choose", "say": "Very few apples grew this year, and people still want them. What will probably happen to the price?", "options": [{ "text": "Apples will be free" }, { "text": "It will go up" }, { "text": "Stores will sell rocks" }], "answer": 1, "hints": ["Are there enough apples for everybody?", "When there isn't much of something people want, it often costs more."] },
+      { "type": "choose", "say": "Very few apples grew this year, and people still want them. What will probably happen to the price?", "options": [{ "text": "It will go down" }, { "text": "It will go up" }, { "text": "It will stay the same" }], "answer": 1, "hints": ["Are there enough apples for everybody?", "When there isn't much of something people want, it often costs more."] },
       { "type": "done", "say": "You know what's behind a price tag!", "offscreen": "Pick one food at home. Name three things somebody paid for to make it." }
     ]
   }

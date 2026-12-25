@@ -176,7 +176,7 @@ Put away the snack things and the passage. Pennies are fine for question 4.
 
 **You need:** 20 pennies or beans for each player, a die, paper, a pencil
 
-Each player runs a stand with 20 cents. For 6 rounds, first secretly decide how many cups to make, up to 4. Each cup costs you 2 cents to make. Then secretly write your price, from 3 to 6 cents. Show both. Roll the die: that's how many cups people will buy this round in all. The lower price sells first, and the higher price sells whatever is still wanted. If the prices are the same, take turns selling a cup, youngest first. Cups left over are thrown away. The one with the most money after 6 rounds wins. Will you go cheap and sell out, or hold out for a higher price?
+Each player runs a stand with 20 cents. Keep your totals on paper, so you don't run out of pennies. For 6 rounds, first secretly decide how many cups to make, up to 4. Each cup costs you 2 cents to make. Then secretly write your price, from 3 to 6 cents. Show both. Roll the die: that's how many cups people will buy this round in all. The lower price sells first, and the higher price sells whatever is still wanted. If the prices are the same, take turns selling a cup, youngest first. Cups left over are thrown away. The one with the most money after 6 rounds wins. Will you go cheap and sell out, or hold out for a higher price?
 
 ### The Cost Detective (8 min)
 
