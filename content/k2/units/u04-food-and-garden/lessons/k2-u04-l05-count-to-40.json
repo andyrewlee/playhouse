@@ -117,7 +117,10 @@
       {
         "type": "show",
         "say": "Next comes a messy pile of seeds! Touch each one just once, so you don't count it twice.",
-        "show": {"picture": "seed"}
+        "show": [
+          {"picture": "seed"}, {"picture": "seed"}, {"picture": "seed"}, {"picture": "seed"},
+          {"picture": "seed"}, {"picture": "seed"}, {"picture": "seed"}, {"picture": "seed"}
+        ]
       },
       {
         "type": "count",
