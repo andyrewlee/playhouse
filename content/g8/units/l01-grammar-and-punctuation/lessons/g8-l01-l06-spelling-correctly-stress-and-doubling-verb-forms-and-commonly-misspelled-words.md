@@ -21,8 +21,8 @@ About 10 minutes.
 ## Questions to ask
 
 - **Warm-up:** "I'm going to type two mistakes into the phone. Which one will the spell checker catch? Guess first."
-- **Ask, don't tell:** "Where did you stomp? Is the loud syllable the last one?" "Does the ending start with a vowel or a consonant?" "Why does referred get two r's when reference gets one?" "What if the stress moves when you add the ending?" "Is the writer right to put would of? What does it really stand for?"
-- **If your child is stuck:** "Say it like a robot, one syllable per step, and stomp on the loudest one." Then: "Did you stomp on the last step?"
+- **Ask, don't tell:** "Where did you thump? Is the loud syllable the last one?" "Does the ending start with a vowel or a consonant?" "Why does referred get two r's when reference gets one?" "What if the stress moves when you add the ending?" "Is the writer right to put would of? What does it really stand for?"
+- **If your child is stuck:** "Say it like a robot, one tap per syllable, and thump on the loudest one." Then: "Did you thump on the last one?"
 - **When they get it right:** "Prove it: tell me the stress and the ending." Then: "Spell forgettable and explain why."
 - **Come back to it:** When your child writes for school this week, have them circle three words with endings and check the stress. In lesson 7, the Tacoma Narrows article has several of this lesson's verb forms to hunt for.
 
@@ -36,31 +36,31 @@ About 10 minutes.
 
 **Your child:** "Because would and of are both real words. It only checks if each word exists." Say "Right. Today you'll learn a rule that fixes the first kind and the habits that catch the second kind, the ones no machine will catch for you."
 
-### Step 2. Stomp: find the loud syllable (8 min)
+### Step 2. Thump: find the loud syllable (8 min)
 
-**Do:** Stand up. Your child walks the words occur and offer, one step per syllable, stomping on the loud one: oc-CUR (stomp on the second step), OF-fer (stomp on the first). Then walk begin, visit, regret, limit, commit and open.
+**Do:** Your child taps out the words occur and offer on the table, one tap per syllable, with a thump of the fist on the loud one: oc-CUR (thump on the second tap), OF-fer (thump on the first). A child who would rather move can walk them, with a stomp for the thump. Then do begin, visit, regret, limit, commit and open.
 
-**Say:** "Stomp where your voice gets loud. Is the stomp on the last step or an earlier one?"
+**Say:** "Thump where your voice gets loud. Is the thump on the last tap or an earlier one?"
 
-**Your child:** Most kids stomp the first syllable of everything at first ("BE-gin"). Say begin both ways, "BE-gin" and "be-GIN," and ask "Which one sounds like a real word?" Make two piles of the base-word notes as you go: "stomp at the end" (occur, prefer, begin, regret, commit) and "stomp early" (offer, visit, limit, budget, open).
+**Your child:** Most kids thump the first syllable of everything at first ("BE-gin"). Say begin both ways, "BE-gin" and "be-GIN," and ask "Which one sounds like a real word?" Make two piles of the base-word notes as you go: "thump at the end" (occur, prefer, begin, regret, commit) and "thump early" (offer, visit, limit, budget, open).
 
 ### Step 3. Build: double it or not (10 min)
 
-**Do:** Your child sticks a base word and an ending side by side on the table. Here's the rule: if the word ends in one vowel plus one consonant, the stomp is on the last syllable and the ending starts with a vowel, slip the spare "double" note in between. Then write the word and check it in the dictionary.
+**Do:** Your child sticks a base word and an ending side by side on the table. Here's the rule: if the word ends in one vowel plus one consonant, the thump is on the last syllable and the ending starts with a vowel, slip the spare "double" note in between. Then write the word and check it in the dictionary.
 
-**Say:** "Three checks before you double: one vowel and one consonant at the end, the stomp at the end, an ending that starts with a vowel."
+**Say:** "Three checks before you double: one vowel and one consonant at the end, the thump at the end, an ending that starts with a vowel."
 
-**Your child:** "Occur plus ed: stomp at the end, so double r. Occurred. Visit plus ing: stomp early, no double. Visiting." The common trap is commit plus ment: "Commitment with two t's?" Ask "Does -ment start with a vowel?" No, so no double: commitment. Another: regret plus ful. Same answer: regretful, one t.
+**Your child:** "Occur plus ed: thump at the end, so double r. Occurred. Visit plus ing: thump early, no double. Visiting." The common trap is commit plus ment: "Commitment with two t's?" Ask "Does -ment start with a vowel?" No, so no double: commitment. Another: regret plus ful. Same answer: regretful, one t.
 
 **Tip:** American spelling keeps one l in traveled and canceled because the stress is on the first syllable. British books double them (travelled), so your child may see both. For American schoolwork, use one l.
 
 ### Step 4. Listen: when the stress moves (6 min)
 
-**Do:** Show the two word families. Your child stomps each word, not the base word.
+**Do:** Show the two word families. Your child thumps each word, not the base word.
 
-**Say:** "Re-FER, re-FERRED, REF-er-ence. What happened to your stomp? What happened to the r?"
+**Say:** "Re-FER, re-FERRED, REF-er-ence. What happened to your thump? What happened to the r?"
 
-**Your child:** "In reference the stomp jumped to the front, so one r. Preferred stays pre-FERRED, so two r's." The slip to expect: "Referrence, because refer doubles." Say "Stomp the new word, not the old one." Then try occurrence: oc-CUR-rence keeps the stomp, so it doubles.
+**Your child:** "In reference the thump jumped to the front, so one r. Preferred stays pre-FERRED, so two r's." The slip to expect: "Referrence, because refer doubles." Say "Thump the new word, not the old one." Then try occurrence: oc-CUR-rence keeps the thump, so it doubles.
 
 ### Step 5. Proofread: the note the phone missed (6 min)
 
@@ -82,7 +82,7 @@ About 10 minutes.
 
 ## Day 2: Practice
 
-Your child works the printed page. For 1 to 6, they stomp or clap the stress first, then write the whole word in the box.
+Your child works the printed page. For 1 to 6, they thump or clap the stress first, then write the whole word in the box.
 
 1. occur + ence
 2. refer + al
@@ -127,8 +127,8 @@ Your child writes the three checks from Step 3 as a procedure: "PROCEDURE ADD_EN
 
 ## Common mistakes and fixes
 
-- **Doubling when the stress is at the start (offerred, limitted).** Walk and stomp the word. Double only when the stomp lands on the last syllable.
-- **Doubling in reference, preference and conference.** Stomp the new word, not the base: the stress jumps to the front, so the r stays single.
+- **Doubling when the stress is at the start (offerred, limitted).** Tap and thump the word. Double only when the thump lands on the last syllable.
+- **Doubling in reference, preference and conference.** Thump the new word, not the base: the stress jumps to the front, so the r stays single.
 - **Doubling before a consonant ending (committment).** Check the ending's first letter: -ment, -ful and -ly never trigger a double.
 - **would of, could of, should of.** These are mishearings of would've, could've and should've. Write have.
 - **has chose, has wrote, was broke.** After has, have, had, was or were, use the past participle: has chosen, has written, was broken.
@@ -142,7 +142,7 @@ Your child writes the three checks from Step 3 as a procedure: "PROCEDURE ADD_EN
 4. "Fix: We should of left earlier." **Answer:** We should have left earlier.
 5. "Spell necessary and give a trick." **Answer:** necessary; one collar (c) and two sleeves (s).
 
-**Mastery:** 4 of 5 correct. If not yet, walk the word and stomp on the loud part. Double the last letter only when the stomp comes at the end: preFER, but VISit. Play Stress test and ask items 1 to 3 again.
+**Mastery:** 4 of 5 correct. If not yet, tap the word and thump on the loud part. Double the last letter only when the thump comes at the end: preFER, but VISit. Play Stress test and ask items 1 to 3 again.
 
 ## Hands-on activities
 
@@ -150,7 +150,7 @@ Your child writes the three checks from Step 3 as a procedure: "PROCEDURE ADD_EN
 
 **You need:** the Step 3 sticky notes, plus base words admit, happen, control, edit, permit and enter, a dictionary and paper for the score
 
-Put the base words in one pile and the endings in another, face down. On your turn, flip one ending, then pick any base word from the pile to pair with it. That's your choice: an easy pair scores less. Say the new word, stomp the stress and spell it aloud. The other player checks it in the dictionary. A correct spelling of a word that doubles scores 2; a correct spelling with no double scores 1; a pair that doesn't make a real word (happen + ence) or a wrong spelling scores 0, and the other player can steal 1 point by spelling it right. First to 12 wins.
+Put the base words in one pile and the endings in another, face down. On your turn, flip one ending, then pick any base word from the pile to pair with it. That's your choice: an easy pair scores less. Say the new word, thump the stress and spell it aloud. The other player checks it in the dictionary. A correct spelling of a word that doubles scores 2; a correct spelling with no double scores 1; a pair that doesn't make a real word (happen + ence) or a wrong spelling scores 0, and the other player can steal 1 point by spelling it right. First to 12 wins.
 
 ### Proofreader for hire (10 min)
 

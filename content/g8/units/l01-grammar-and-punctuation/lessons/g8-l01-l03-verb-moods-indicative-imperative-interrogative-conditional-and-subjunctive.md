@@ -14,7 +14,7 @@ About 10 minutes.
 
 - Five slips of paper for Step 1, each a message in a pretend family group chat: "Pizza's here." "Grab plates, everyone." "Who wants the last slice?" "We could order two next time." "I wish every night were pizza night."
 - Five paper cups, each with a sticky note: Indicative, Imperative, Interrogative, Conditional, Subjunctive.
-- Four index cards for Step 3, each with a choice in brackets: "If it [is / were] raining tomorrow, we [will / would] drive to practice." "If there [was / were] a pizza in the fridge right now, I [will / would] eat it." "If I [was / were] taller than you, I [will / would] reach the top shelf myself." "If the dog [was / were] able to talk, it [will / would] ask for bacon."
+- Four index cards for Step 3, each with a choice in brackets: "If it [is / were] raining tomorrow, we [will / would] drive to practice." "If there [was / were] a pizza in the fridge right now, I [will / would] eat it." "If I [was / were] older than you, I [will / would] make the rules." "If the dog [was / were] able to talk, it [will / would] ask for bacon."
 - A rule card for Step 4: "After insist, demand, require, suggest or it is important that, use the plain verb: that he be, that she go, that they take."
 - Lined paper, a pencil and a phone for Step 5.
 
@@ -48,11 +48,11 @@ About 10 minutes.
 
 ### Step 3. Check: real if or untrue if? (12 min)
 
-**Do:** Read each Step 3 card. Before choosing, your child checks the facts for real: look out the window, open the fridge, stand back to back with you against a wall, look at the dog (or imagine one). Then they choose the verbs.
+**Do:** Read each Step 3 card. Before choosing, your child checks the facts for real: look out the window, open the fridge, ask which of you is older, look at the dog (or imagine one). Then they choose the verbs.
 
 **Say:** "Go check. Is this if about something that might really be true, or something we know isn't?"
 
-**Your child:** "Nobody knows about tomorrow's rain, so it's a real possibility: If it is raining tomorrow, we will drive." After opening the fridge: "No pizza, so it's untrue: If there were a pizza, I would eat it." The height card is the fun one. If your child is shorter: "If I were taller than you, I would reach it." If your child is already taller, they get to say "It's true, so no if needed: I am taller, so I can reach it." The common slip is "If the dog was able to talk, it will ask for bacon." Ask "Can the dog talk? Then were and would."
+**Your child:** "Nobody knows about tomorrow's rain, so it's a real possibility: If it is raining tomorrow, we will drive." After opening the fridge: "No pizza, so it's untrue: If there were a pizza, I would eat it." The age card is the fun one: "If I were older than you, I would make the rules." Ask, "Are you older than me? So is it *was* or *were*?" The common slip is "If the dog was able to talk, it will ask for bacon." Ask "Can the dog talk? Then were and would."
 
 **Tip:** In casual speech, "If I was" is everywhere. In careful writing, use were for anything untrue right now. "If I was rude yesterday, I'm sorry" is fine, because it might really have happened.
 
@@ -121,7 +121,7 @@ Your child turns the cup sort into plain-English code: "IF it ends with a questi
 
 - **If I was (for something untrue).** Do the reality check: "Is it true right now?" If not, use were: if I were, if she were, if it were.
 - **Adding -s after a demand (insists that he goes).** Ask "Does he already do it, or is someone demanding it?" A demand takes the plain verb: that he go.
-- **Pairing an untrue if with will (If I were taller, I will reach it).** An untrue if goes with would, could or might. A real possibility uses ordinary verbs on both sides: If it rains tomorrow, we will drive.
+- **Pairing an untrue if with will (If I were older, I will make the rules).** An untrue if goes with would, could or might. A real possibility uses ordinary verbs on both sides: If it rains tomorrow, we will drive.
 - **Calling could a wish.** Could, would and might signal the conditional, something possible under a condition. Save subjunctive for wishes, untrue ifs and demands.
 
 ## Quick check
