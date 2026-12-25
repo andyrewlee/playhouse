@@ -145,4 +145,4 @@ Write statements on cards, such as "A rhombus is a square", "A square has 4 side
 
 ## Connect to life
 
-Look for quadrilaterals that aren't rectangles: a kite, a lampshade seen from the side, a dustpan, a slice of a diagonally cut sandwich pan. Ask "Is it a quadrilateral? A rhombus? A rectangle? How could we check?" Noticing the shapes that don't fit the usual names is a real geometer's habit.
+Look for quadrilaterals that aren't rectangles: a kite, a lampshade seen from the side, a dustpan, a slice of toast cut in two with a slanted cut. Ask "Is it a quadrilateral? A rhombus? A rectangle? How could we check?" Noticing the shapes that don't fit the usual names is a real geometer's habit.
