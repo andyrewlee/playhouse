@@ -16,6 +16,7 @@ import { DEFAULT_SETTINGS, type Settings as SettingsValue } from "../../engine/s
 import { corePlan } from "../../parent/extras"
 import { levelForAge } from "../../parent/placement"
 import { startsEarly } from "../../parent/plan"
+import { levelTracks } from "../../parent/year"
 import { lookCheck, lookOf } from "../../parent/quickLooks"
 import { withSetup, withSubject } from "../../state/setup"
 import { Attempts, Log, Played, ProgressNotes, SelfChecks, Settings } from "../atoms"
@@ -125,6 +126,38 @@ describe("Today page view (HtmlScene)", () => {
 					.toBeAbsent()
 					.expect(science)
 					.toExist()
+			}),
+		))
+
+	test("a lesson put back on a day its subject has none says which day it comes", () =>
+		run(
+			Effect.gen(function* () {
+				// Friday, with the week's four math days done.
+				const s = yield* HtmlScene.make(TodayPageNoDeps, {
+					now: "2026-12-18T15:00:00.000Z",
+					screenMs: 0,
+				})
+				const math = levelTracks("g2").find((t) => t.id === "math")!.steps
+				const log = ["14", "15", "16", "17"].map((d, i) => ({
+					day: `2026-12-${d}`,
+					key: math[i]!.key,
+					minutes: 20,
+				}))
+				const old = { day: "2026-12-01", key: "read-aloud", minutes: 20 }
+				s.shared(Settings, setUp("g2"))
+					.shared(Account, SIGNED_OUT)
+					.shared(Attempts, [])
+					.shared(Played, {})
+					.shared(SelfChecks, [])
+					.shared(ProgressNotes, emptyProgress())
+					.shared(Log, [
+						old,
+						...log,
+						{ day: "2026-12-18", key: `again:${math[0]!.lessonId}`, minutes: 0 },
+					])
+				expect(Locator.textOf(s.root)).toContain("is on the list to do again, on Monday.")
+				// Four taught days with no answers: it isn't that there are no old lessons.
+				expect(Locator.textOf(s.root)).not.toContain("There are no old lessons")
 			}),
 		))
 

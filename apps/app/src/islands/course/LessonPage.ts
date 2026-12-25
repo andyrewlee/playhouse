@@ -34,7 +34,7 @@ import { isExtra } from "../../parent/extras"
 import { levelSeeds } from "../../parent/plan"
 import { isQuestionsSection, questionsToAsk } from "../../parent/questions"
 import { leadsTo, skillMapPath } from "../../parent/skillmap"
-import { dayAgo, wentBadly } from "../../parent/stepback"
+import { dayAgo, dayName, wentBadly } from "../../parent/stepback"
 import { lessonDays, levelTracks, touchedBefore } from "../../parent/year"
 import { addAttemptsAtom } from "../../state/atoms"
 import { Attempts, Log, Played, Settings, ToggleLog } from "../atoms"
@@ -152,6 +152,7 @@ const styles = stylex.create({
 	log: { marginBlock: 14, marginInline: 0 },
 	logButtons: { display: "flex", flexWrap: "wrap", gap: 10, marginBlock: 10, marginInline: 0 },
 	taught: { display: "grid", justifyItems: "start", marginBlock: 6 },
+	again: { marginTop: 8 },
 	/** The questions on the lesson page. */
 	questions: { marginTop: 8, marginInline: 0, marginBottom: 0 },
 })
@@ -296,12 +297,16 @@ function Taught(
 						`It was hard going ${dayAgo(badly, today)}, and that's normal. If you like, do it once more before you go on.`,
 					),
 			(note || stands?.is === "done") &&
-				Button(h, { tone: "neutral", emphasis: "soft" })
+				Button(h, { tone: "neutral", emphasis: "soft", style: styles.again })
 					.key("again")
 					.on("click", LessonPageMessage.ToggledAgain({ day: note?.day ?? today }))
 					.children(note ? "Take it off the list" : "Do this again"),
 		)
 }
+
+/** "today", "on Monday", "on January 8" */
+const reviewOn = (due: string, today: string): string =>
+	due <= today ? "today" : `on ${dayName(due, today)}`
 
 /** The grown-up's one tap after the off-screen part; it feeds the review schedule. */
 function ParentLog(
@@ -309,6 +314,7 @@ function ParentLog(
 	lesson: CourseLesson,
 	attempts: Attempt[],
 	model: { everyday: boolean; saved: string },
+	today: string,
 ) {
 	const seed = seedOf(lesson, attempts)
 	const st = reviewState(attempts, lesson.id, lesson.level, seed)
@@ -341,7 +347,7 @@ function ParentLog(
 					model.saved && h.span.children(`Saved "${model.saved}". `),
 					"Now: ",
 					MasteryChip(h, st.mastery),
-					st.due && note(` · next review ${st.due}`),
+					st.due && note(` · next review ${reviewOn(st.due, today)}`),
 					st.reteach && note(" · try the re-teach in the guide"),
 					seed && !attempts.some((a) => a.skill_id === lesson.id) && note(` · ${seed.why}`),
 				),
@@ -515,7 +521,7 @@ export const LessonPageNoDeps = Html.component({
 				stands: standing(tracks, found.id, log, touched),
 				badly: wentBadly(found.id, { tracks, attempts, log, touched }, h.props.today),
 			}),
-			ParentLog(h, lesson, attempts, model),
+			ParentLog(h, lesson, attempts, model, h.props.today),
 			lesson.interactive?.unsupported?.length
 				? muted(
 						`${lesson.interactive.unsupported.length} screens from the source can't be played in the app yet.`,

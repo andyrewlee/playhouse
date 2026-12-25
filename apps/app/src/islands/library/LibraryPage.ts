@@ -17,7 +17,6 @@ import { Button, ButtonLink } from "@playhouse/uicontext/Button"
 import { EmptyState } from "@playhouse/uicontext/EmptyState"
 import { Select } from "@playhouse/uicontext/FormControls"
 import { PageHeader } from "@playhouse/uicontext/PageHeader"
-import { SegmentedControl } from "@playhouse/uicontext/SegmentedControl"
 import { SkeletonList } from "@playhouse/uicontext/Skeleton"
 import { color, corner, font, space, weight } from "@playhouse/uicontext/tokens.stylex"
 import * as stylex from "@stylexjs/stylex"
@@ -48,6 +47,7 @@ import { touchedSet } from "../../parent/plan"
 import { daysOf } from "../../parent/year"
 import { isCodeQuery } from "../../parent/search"
 import { Attempts, Log, Played, Settings } from "../atoms"
+import { ChoiceRow } from "../shared/ChoiceRow"
 import { sx } from "../sx"
 
 const Grade = Schema.Literals(LEVEL_IDS)
@@ -107,9 +107,6 @@ const styles = stylex.create({
 		marginBlockEnd: space.lg,
 	},
 	grade: { inlineSize: "auto", minInlineSize: 176 },
-	kinds: { overflowX: "auto", maxInlineSize: "100%", scrollbarWidth: "none" },
-	/** Wide enough for every word; on a phone the row scrolls sideways. */
-	kindsRow: { minInlineSize: 510 },
 	said: { margin: 0, marginBlockEnd: space.lg, fontSize: font.sm, color: color.muted },
 	grades: {
 		display: "grid",
@@ -320,17 +317,13 @@ function Filters(h: H, ask: Ask) {
 						h.option.key(id).attr("value", id).children(SUBJECT_LABEL[id]),
 					),
 				),
-			sx(h.div, undefined, styles.kinds).children(
-				sx(h.div, undefined, styles.kindsRow).children(
-					SegmentedControl(h, {
-						label: "Kind",
-						value: ask.kind,
-						options: KINDS.map((kind) => ({ value: kind, label: KIND_LABEL[kind] })),
-						onChange: (value) =>
-							LibraryMessage.PickedKind({ kind: oneOf<Kind>(KINDS, value) ?? "lessons" }),
-					}),
-				),
-			),
+			ChoiceRow(h, {
+				label: "Kind",
+				value: ask.kind,
+				options: KINDS.map((kind) => ({ value: kind, label: KIND_LABEL[kind] })),
+				onChange: (value) =>
+					LibraryMessage.PickedKind({ kind: oneOf<Kind>(KINDS, value) ?? "lessons" }),
+			}),
 		)
 }
 

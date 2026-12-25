@@ -469,7 +469,9 @@ export const TodayPageNoDeps = Html.component({
 				game
 					? "ready"
 					: attempts.length === 0
-						? "none yet"
+						? log.some((e) => courseLesson(e.key.split(":")[0]!) !== undefined)
+							? "not marked"
+							: "none yet"
 						: reviewedOn(attempts, played, today)
 							? "done"
 							: "not due",
@@ -739,10 +741,18 @@ function JustStarted(h: H, level: LevelId, age: number, checked: boolean) {
 	)
 }
 
+/** A subject with no lesson today has it on a later day: "" when it is on today's list. */
+const whenAgain = (id: string, blocks: readonly Block[], next: SchoolDay["next"]): string =>
+	blocks.some((b) => b.kind === "step" && b.step.lessonId === id)
+		? ""
+		: next.steps.some((step) => step.lessonId === id)
+			? `, on ${WEEKDAYS[weekdayOf(next.day)]}`
+			: ", on that subject's next lesson day"
+
 /** A lesson that went badly and that the plan would go on from, or the one just put back on the list. */
 function AgainNote(
 	h: H,
-	{ tracks }: SchoolDay,
+	{ tracks, plan, next }: SchoolDay,
 	{ attempts, played, log }: { attempts: Attempt[]; played: PlayedLog; log: readonly LogEntry[] },
 	name: string,
 	today: string,
@@ -766,7 +776,11 @@ function AgainNote(
 	}
 	for (const [id, note] of againNotes(log))
 		if (note.day === today && standing(tracks, id, log, touched)?.is === "again")
-			return line(id, "is on the list to do again.", "Take it off")
+			return line(
+				id,
+				`is on the list to do again${whenAgain(id, plan.blocks, next)}.`,
+				"Take it off",
+			)
 	const badly = [...new Set(attempts.map((a) => a.skill_id))]
 		.flatMap((id) => {
 			const day = wentBadly(id, { tracks, attempts, log, touched }, today)
@@ -960,11 +974,13 @@ const READY_ASKS: Readonly<Record<string, string>> = {
 }
 
 /** Whether there is a Review game now, and if not, why. */
-type ReviewNow = "ready" | "done" | "not due" | "none yet"
+type ReviewNow = "ready" | "done" | "not due" | "not marked" | "none yet"
 const NO_REVIEW: Readonly<Record<Exclude<ReviewNow, "ready">, string>> = {
 	done: "Review is done for today. A round of math facts finishes this one; then tick the box.",
 	"not due":
 		"Nothing needs review today, so this is a round of math facts. Old lessons come back here when it's time.",
+	"not marked":
+		'A round of math facts. To have old lessons come back here, tap how each one went, under "How did the off-screen part go?" on its page.',
 	"none yet":
 		"A round of math facts. There are no old lessons to review yet: they join in here once you've taught a few.",
 }
