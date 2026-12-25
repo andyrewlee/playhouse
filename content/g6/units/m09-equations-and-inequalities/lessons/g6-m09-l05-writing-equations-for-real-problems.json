@@ -77,72 +77,114 @@
     "screens": [
       {"type": "show", "say": "To solve a story problem, say what the letter stands for, write an equation, solve it, and check the answer in the story.", "show": [{"text": "1. Let t be..."}, {"text": "2. Write an equation"}, {"text": "3. Solve"}, {"text": "4. Check in the story"}]},
       {
-        "type": "order",
-        "say": "Put the steps for solving a story problem in order.",
-        "items": [
-          {"text": "Say what the letter stands for"},
-          {"text": "Write an equation"},
-          {"text": "Solve the equation"},
-          {"text": "Check the answer in the story"}
-        ],
-        "hints": [
-          "Can you write an equation before you know what the letter means?",
-          "You can only check an answer once you have one. Which step comes last?"
-        ]
-      },
-      {
         "type": "choose",
-        "say": "Tom and his sister have 47 shells together. Tom has 19. Which equation finds s, the number of shells the sister has?",
-        "options": [{"text": "19s = 47"}, {"text": "s + 19 = 47"}, {"text": "s = 47 + 19"}],
+        "say": "The snacks and a $3.25 water cost $9.60 together. What should the first line of your plan be?",
+        "options": [
+          {"text": "Let s be the snacks."},
+          {"text": "Let s be the cost of the snacks in dollars."},
+          {"text": "Let s be $9.60."},
+          {"text": "Let s be the water and the snacks."}
+        ],
         "answer": 1,
         "hints": [
-          "Is this a story about a part and a total, or about equal groups?",
-          "The sister's shells plus Tom's shells make the total. Which equation says that?"
+          "What is the number we don't know?",
+          "A letter stands for a number, with units. Which line says both?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is each story about parts that make a total, or about equal groups?",
+        "bins": [{"text": "Parts that make a total"}, {"text": "Equal groups or a fraction of a total"}],
+        "items": [
+          {"text": "Some money plus $12 makes $40.", "bin": 0},
+          {"text": "4 equal pieces make 10 meters.", "bin": 1},
+          {"text": "2/3 of a gift card is $30.", "bin": 1},
+          {"text": "A plant grew 3.8 cm to reach 21.5 cm.", "bin": 0},
+          {"text": "Rides at $2.75 each cost $22 in all.", "bin": 1},
+          {"text": "8 1/4 feet of board, and a piece is cut off to leave 5 1/2 feet.", "bin": 0}
+        ],
+        "hints": [
+          "Draw a bar for each story. Are its pieces all the same size?",
+          "Is something being added on or cut off once, or is the same amount used again and again?"
         ]
       },
       {
         "type": "choose",
-        "say": "6 equal bags hold 4.5 kilograms of flour in all. How much flour is in each bag?",
-        "options": [{"text": "1.5 kilograms"}, {"text": "27 kilograms"}, {"text": "0.75 kilogram"}],
-        "answer": 2,
+        "say": "6 equal bags hold 4.5 kilograms of flour in all. How much is in each bag?",
+        "options": [
+          {"text": "0.75 kilogram"},
+          {"text": "1.33 kilograms"},
+          {"text": "1.5 kilograms"},
+          {"text": "7.5 kilograms"},
+          {"text": "27 kilograms"}
+        ],
+        "answer": 0,
         "hints": [
-          "Write 6b = 4.5. Should each bag hold more or less than 4.5 kilograms?",
-          "Divide both sides by 6. Think of 4.5 as 45 tenths shared by 6."
+          "Should each bag hold more or less than 1 kilogram? How do you know?",
+          "Write the equation with 6 equal bags. What do you do to both sides?"
         ]
       },
       {
         "type": "choose",
         "say": "3/5 of a class walks to school. That is 18 students. How many students are in the class?",
-        "options": [{"text": "30 students"}, {"text": "10.8 students"}, {"text": "21 students"}],
-        "answer": 0,
-        "hints": [
-          "Can a class have part of a student? Which choice can't be right?",
-          "Draw a bar in fifths. 3 fifths are 18 students. How many students is one fifth?"
-        ]
-      },
-      {
-        "type": "sort",
-        "say": "Which kind of equation fits each story?",
-        "bins": [{"text": "x + p = q"}, {"text": "px = q"}],
-        "items": [
-          {"text": "Some money plus $12 makes $40", "bin": 0},
-          {"text": "4 equal pieces make 10 meters", "bin": 1},
-          {"text": "Rides at $2.75 each cost $22 in all", "bin": 1},
-          {"text": "A plant grew 3.8 cm to reach 21.5 cm", "bin": 0}
+        "options": [
+          {"text": "10.8 students"},
+          {"text": "21 students"},
+          {"text": "30 students"},
+          {"text": "45 students"},
+          {"text": "90 students"}
         ],
+        "answer": 2,
         "hints": [
-          "Is the story putting two amounts together, or counting equal groups?",
-          "Words like each and equal pieces mean groups of the same size. Which kind of equation multiplies?"
+          "Is the whole class more or fewer than 18 students? Can it have part of a student?",
+          "Draw a bar in fifths. If 3 of the parts are 18 students, how many are in one part?"
         ]
       },
       {
         "type": "choose",
-        "say": "4 friends split a bill equally, and each pays $13.25. Which equation finds the bill, b?",
-        "options": [{"text": "b + 4 = 13.25"}, {"text": "(1/4)b = 13.25"}, {"text": "13.25b = 4"}],
-        "answer": 1,
+        "say": "4 friends split a bill equally, and each pays $13.25. Which equations find b, the whole bill? Choose every one that works.",
+        "options": [
+          {"text": "b + 4 = 13.25"},
+          {"text": "(1/4)b = 13.25"},
+          {"text": "13.25b = 4"},
+          {"text": "b = 4 × 13.25"},
+          {"text": "b = 13.25 ÷ 4"}
+        ],
+        "answer": [1, 3],
         "hints": [
-          "Each friend pays one part of the bill. What fraction of the bill is that?",
-          "One fourth of the bill is $13.25. Which equation says that?"
+          "What fraction of the bill does one friend pay?",
+          "Is the whole bill more or less than $13.25? Which equations give a bill that size?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A bus ride costs the same for each of 4 riders, $11 in all. Jo writes f + 4 = 11, so f = $7. How can you show Jo it is wrong?",
+        "options": [
+          {"text": "$7 for each of 4 riders is $28, not $11."},
+          {"text": "7 + 4 is not 11."},
+          {"text": "A bus ride can't cost whole dollars."},
+          {"text": "Jo should have added 4 to 11."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What does f stand for in the story? How many people pay it?",
+          "Put $7 back into the story. How much would the 4 riders pay in all?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A recipe uses 3/4 cup of sugar for each batch. You have 4 1/2 cups. How many batches can you make?",
+        "options": [
+          {"text": "3 3/8 batches"},
+          {"text": "3 3/4 batches"},
+          {"text": "5 1/4 batches"},
+          {"text": "6 batches"},
+          {"text": "8 batches"}
+        ],
+        "answer": 3,
+        "hints": [
+          "Each batch uses less than 1 cup. Will you get more or fewer than 4 1/2 batches?",
+          "How many fourths are in 4 1/2? How many fourths does one batch use?"
         ]
       },
       {

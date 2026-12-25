@@ -81,61 +81,70 @@
       {"type": "show", "say": "An equation is like a balanced scale. To solve x + 3 = 10, take 3 off both sides. Then x = 7, and 7 + 3 = 10 checks.", "show": [{"text": "x + 3 = 10"}, {"text": "x + 3 - 3 = 10 - 3"}, {"text": "x = 7"}]},
       {
         "type": "equation",
-        "say": "Solve x + 9 = 23. What number is x?",
-        "a": 14,
-        "b": 9,
-        "op": "+",
-        "unknown": "a",
-        "options": [12, 14, 32],
-        "answer": 14,
+        "say": "Solve x + 27 = 63. What number is x?",
+        "a": 63,
+        "b": 27,
+        "op": "-",
+        "options": [34, 36, 44, 46, 90],
+        "answer": 36,
         "hints": [
-          "What can you take off both sides to leave x alone?",
-          "Take 9 off both sides. What is 23 minus 9?"
+          "What was added to x? What undoes adding?",
+          "Take the same amount off both sides. Then check: does your answer plus 27 make 63?"
         ]
       },
       {
         "type": "choose",
         "say": "Solve n + 4.6 = 10.",
-        "options": [{"text": "n = 14.6"}, {"text": "n = 5.4"}, {"text": "n = 6.4"}],
-        "answer": 1,
+        "options": [{"text": "n = 5.4"}, {"text": "n = 5.6"}, {"text": "n = 6.4"}, {"text": "n = 14.6"}, {"text": "n = 4.6"}],
+        "answer": 0,
         "hints": [
-          "Subtract 4.6 from both sides. What is 10 minus 4.6?",
-          "Write 10 as 10.0 and line up the decimal points. Then check: which choice plus 4.6 makes 10?"
+          "What comes off both sides to leave n alone?",
+          "Write 10 as 10.0 before you subtract. Then put your answer back in for n."
         ]
       },
       {
         "type": "choose",
         "say": "Solve y + 3/8 = 5/4.",
-        "options": [{"text": "y = 2/4"}, {"text": "y = 13/8"}, {"text": "y = 7/8"}],
-        "answer": 2,
-        "hints": [
-          "Rename 5/4 in eighths. How many eighths is it?",
-          "5/4 is 10/8. Take 3/8 away from both sides. How many eighths are left?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Which step solves m + 0.75 = 3.2?",
-        "options": [{"text": "Add 0.75 to both sides"}, {"text": "Subtract 0.75 from both sides"}, {"text": "Subtract 3.2 from both sides"}],
+        "options": [{"text": "y = 2/4"}, {"text": "y = 7/8"}, {"text": "y = 13/8"}, {"text": "y = 2/8"}, {"text": "y = 8/12"}],
         "answer": 1,
         "hints": [
-          "What is being done to m? What undoes it?",
-          "Adding 0.75 is undone by taking 0.75 away. Do it to both sides to keep the balance."
+          "Can you take eighths from fourths? What do you need to rename first?",
+          "How many eighths are in 5/4? Take 3 of them away."
         ]
       },
       {
         "type": "choose",
-        "say": "A plant grew 3.8 centimeters this week. Now it is 21.5 centimeters tall. Which equation finds h, its height last week?",
-        "options": [{"text": "3.8h = 21.5"}, {"text": "h = 21.5 + 3.8"}, {"text": "h + 3.8 = 21.5"}],
-        "answer": 2,
+        "say": "Ari solves c + 2.75 = 6.1 and gets c = 8.85. Which question would help Ari most?",
+        "options": [
+          {"text": "Did you line up the decimal points?"},
+          {"text": "Can one part weigh more than the whole?"},
+          {"text": "Is 2.75 a decimal?"},
+          {"text": "Did you write c on the left?"}
+        ],
+        "answer": 1,
         "hints": [
-          "Last week's height plus the growth makes this week's height. Which equation says that?",
-          "Read each one aloud. Which says 'h plus 3.8 is 21.5'?"
+          "Draw a bar for the total, split into two parts. Which part is c?",
+          "Put 8.85 back in for c. Is the left side anywhere near 6.1?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A plant grew 3.8 centimeters this week. Now it is 21.5 centimeters tall. Which equation and answer find h, its height last week?",
+        "options": [
+          {"text": "h = 21.5 + 3.8, so h = 25.3"},
+          {"text": "h + 3.8 = 21.5, so h = 17.7"},
+          {"text": "3.8h = 21.5, so h is about 5.7"},
+          {"text": "h + 21.5 = 3.8, so h = 17.7"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Was the plant taller or shorter last week?",
+          "Tell the story in order: the height last week, then the growth, then the height now. Which equation says that?"
         ]
       },
       {
         "type": "order",
-        "say": "Put the steps in order to solve k + 1 1/3 = 4.",
+        "say": "Put the lines in order to solve k + 1 1/3 = 4.",
         "items": [
           {"text": "k + 1 1/3 = 4"},
           {"text": "k + 1 1/3 - 1 1/3 = 4 - 1 1/3"},
@@ -144,7 +153,23 @@
         ],
         "hints": [
           "Which line is the equation before anything is done to it?",
-          "You subtract from both sides, then write what k is, and you check last."
+          "Which line shows the same thing being done to both sides? What can you do only after you know k?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve 4 1/2 = x + 1 3/4.",
+        "options": [
+          {"text": "x = 2 1/4"},
+          {"text": "x = 2 3/4"},
+          {"text": "x = 3 1/4"},
+          {"text": "x = 3 2/4"},
+          {"text": "x = 6 1/4"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Does it matter which side x is on? What comes off both sides?",
+          "Rename 4 1/2 in fourths. Are there enough fourths to take 3 of them away, or do you need to break up a whole?"
         ]
       },
       {

@@ -77,57 +77,62 @@
       {"type": "show", "say": "An equation with a letter is a question. Put a value in for the letter and see if both sides match. For x + 4 = 10, try 6: 6 + 4 = 10, so it is true.", "show": [{"text": "x + 4 = 10"}, {"text": "6 + 4 = 10 is true"}]},
       {
         "type": "choose",
-        "say": "Which value from the set 2, 4, 6 and 8 makes 3x + 1 = 19 true?",
-        "options": [{"text": "x = 2"}, {"text": "x = 4"}, {"text": "x = 6"}, {"text": "x = 8"}],
+        "say": "Which value from the set makes 3x + 1 = 19 true?",
+        "options": [{"text": "x = 2"}, {"text": "x = 4"}, {"text": "x = 6"}, {"text": "x = 8"}, {"text": "None of them"}],
         "answer": 2,
         "hints": [
-          "Put each value in for x. What is 3 times 2, plus 1? Is that 19?",
-          "Keep going: work out 3 times 4 plus 1, then 3 times 6 plus 1. Which one makes 19?"
-        ]
-      },
-      {
-        "type": "sort",
-        "say": "Put each value in for y. Does it make 2y > 9 true or false?",
-        "bins": [{"text": "True"}, {"text": "False"}],
-        "items": [
-          {"text": "y = 1", "bin": 1},
-          {"text": "y = 3", "bin": 1},
-          {"text": "y = 5", "bin": 0},
-          {"text": "y = 7", "bin": 0}
-        ],
-        "hints": [
-          "Double each value. Is the result more than 9?",
-          "2 times 3 is 6 and 2 times 5 is 10. Which of those is more than 9?"
+          "What does the 3 right next to the x tell you to do?",
+          "Put each value in. Multiply first, then add 1. Does the left side match the right side?"
         ]
       },
       {
         "type": "choose",
-        "say": "Is 5 a solution of 4n = 24?",
-        "options": [{"text": "Yes, because 4 × 5 = 24"}, {"text": "No, because 4 × 5 = 20"}],
-        "answer": 1,
+        "say": "Choose every value that makes 2y > 9 true.",
+        "options": [{"text": "y = 3"}, {"text": "y = 4"}, {"text": "y = 4.5"}, {"text": "y = 5"}, {"text": "y = 7"}],
+        "answer": [3, 4],
         "hints": [
-          "Put 5 in for n. What is 4 times 5?",
-          "Does 4 times 5 match the 24 on the other side?"
+          "Double each value. Is the result greater than 9?",
+          "What do you get for 4.5? Is that greater than 9, or tied with it?"
         ]
       },
       {
         "type": "choose",
         "say": "Which value from the set 1/4, 1/2 and 2 makes 4x = 2 true?",
-        "options": [{"text": "x = 1/4"}, {"text": "x = 1/2"}, {"text": "x = 2"}],
+        "options": [
+          {"text": "x = 1/4"},
+          {"text": "x = 1/2"},
+          {"text": "x = 2"},
+          {"text": "None of them, because 4 times anything is more than 2"}
+        ],
         "answer": 1,
         "hints": [
-          "4 times 1/4 is 4 fourths. Is that 2?",
-          "Try 4 times 1/2. How many halves is that, and how many wholes?"
+          "Test each key before you decide. What is 4 × 1/4?",
+          "How many halves are there in 4 × 1/2? How many wholes do they make?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam tests x = 6 in 3x + 1 and gets 37. What did Sam do?",
+        "options": [
+          {"text": "Sam put the 3 and the 6 side by side, as 36, and added 1."},
+          {"text": "Sam multiplied 3 × 6 and added 1."},
+          {"text": "Sam added 6 + 1 first and multiplied by 3."},
+          {"text": "Sam added 3 + 6 + 1."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What does 3x mean when x is 6?",
+          "Work out each choice. Which one comes to 37?"
         ]
       },
       {
         "type": "choose",
         "say": "Which values from the set 1, 2 and 3 make n + 4 = 4 true?",
-        "options": [{"text": "n = 1"}, {"text": "n = 3"}, {"text": "None of them"}],
-        "answer": 2,
+        "options": [{"text": "Only 1"}, {"text": "Only 3"}, {"text": "All of them"}, {"text": "None of them"}],
+        "answer": 3,
         "hints": [
-          "Work out 1 + 4, 2 + 4 and 3 + 4. Do any of them make 4?",
-          "What number plus 4 makes 4? Is that number in the set?"
+          "Put each value in for n. Does any of them make 4?",
+          "What number would you have to add 4 to so that you still have 4? Is it in the set?"
         ]
       },
       {
@@ -136,13 +141,25 @@
         "bins": [{"text": "True"}, {"text": "False"}],
         "items": [
           {"text": "k = 0", "bin": 1},
-          {"text": "k = 1", "bin": 1},
           {"text": "k = 2", "bin": 1},
-          {"text": "k = 3", "bin": 0}
+          {"text": "k = 3", "bin": 0},
+          {"text": "k = 1.5", "bin": 1},
+          {"text": "k = 2.5", "bin": 0},
+          {"text": "k = 9", "bin": 0}
         ],
         "hints": [
-          "Work out 10 - k for each value. Which results are less than 8?",
-          "10 - 2 is 8. Is 8 less than 8, or equal to it?"
+          "Work out 10 - k each time. Is the result less than 8?",
+          "Which value makes the left side exactly 8? Is 8 less than 8?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Snack boxes cost $5 each. Which sets hold only numbers of boxes that cost more than $25? Choose every one.",
+        "options": [{"text": "4, 5, 6"}, {"text": "6, 7, 8"}, {"text": "5, 6, 7"}, {"text": "6, 10"}],
+        "answer": [1, 3],
+        "hints": [
+          "Write it as 5m > 25. What do 5 boxes cost? Is that more than $25?",
+          "If a set has even one value that doesn't work, can you choose it?"
         ]
       },
       {

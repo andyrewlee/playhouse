@@ -29,7 +29,12 @@ Everything is household or paper. Keep the envelopes and story cards in a folder
 - Paper fraction strips (strips of paper marked in halves, thirds, fourths, fifths and eighths)
 - Long paper strips for tape diagrams
 - Masking tape or a long paper strip for a number line from -5 to 10
-- A coin or bottle cap to use as a marker
+- A coin and a bottle cap to use as markers, and about 10 pennies and 10 dimes
+- A kitchen scale that shows grams (or a bathroom scale), a mug and a bowl
+- A 1/4-cup and a 1/2-cup measure, a 2-cup measuring cup and about 3 cups of dry rice or lentils
+- A tape measure
+- A paper plate
+- A deck of playing cards, a die and a one-minute timer
 - A real store receipt
 - A ruler, paper and a pencil
 

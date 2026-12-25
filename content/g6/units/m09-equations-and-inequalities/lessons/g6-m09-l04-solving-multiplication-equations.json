@@ -81,72 +81,97 @@
     "screens": [
       {"type": "show", "say": "To solve 3x = 18, split both sides into 3 equal parts: divide both sides by 3. Then x = 6, and 3 × 6 = 18 checks.", "show": [{"text": "3x = 18"}, {"text": "3x ÷ 3 = 18 ÷ 3"}, {"text": "x = 6"}]},
       {
-        "type": "equation",
-        "say": "Solve 8x = 72. What number is x?",
-        "a": 8,
-        "b": 9,
-        "op": "×",
-        "unknown": "b",
-        "options": [8, 9, 64],
-        "answer": 9,
+        "type": "sort",
+        "say": "Don't solve yet. Will the letter be more than 12 or less than 12?",
+        "bins": [{"text": "More than 12"}, {"text": "Less than 12"}],
+        "items": [
+          {"text": "4n = 12", "bin": 1},
+          {"text": "0.5k = 12", "bin": 0},
+          {"text": "(3/4)x = 12", "bin": 0},
+          {"text": "2.5p = 12", "bin": 1},
+          {"text": "(5/3)y = 12", "bin": 1},
+          {"text": "0.4w = 12", "bin": 0}
+        ],
         "hints": [
-          "What can you divide both sides by to leave x alone?",
-          "Divide both sides by 8. What is 72 divided by 8?"
+          "What if the letter had just a 1 in front? What would it be then?",
+          "If each group is smaller than 1, do you need more groups or fewer to reach 12?"
         ]
       },
       {
         "type": "choose",
         "say": "Solve 4n = 30.",
-        "options": [{"text": "n = 26"}, {"text": "n = 7.5"}, {"text": "n = 120"}],
+        "options": [{"text": "n = 7.2"}, {"text": "n = 7.5"}, {"text": "n = 26"}, {"text": "n = 34"}, {"text": "n = 120"}],
         "answer": 1,
         "hints": [
-          "Divide both sides by 4. Is 30 divided by 4 more or less than 8?",
-          "4 times 7 is 28, with 2 left over. What is 2 divided by 4 as a decimal?"
+          "What is being done to n? What undoes it?",
+          "4 groups of 7 make how much? What do you do with the part that is left?"
         ]
       },
       {
         "type": "choose",
         "say": "Solve 0.4y = 2.",
-        "options": [{"text": "y = 0.8"}, {"text": "y = 50"}, {"text": "y = 5"}],
-        "answer": 2,
+        "options": [{"text": "y = 0.5"}, {"text": "y = 0.8"}, {"text": "y = 1.6"}, {"text": "y = 5"}, {"text": "y = 50"}],
+        "answer": 3,
         "hints": [
-          "How many groups of 0.4 make 2? Count up by 0.4.",
-          "2 divided by 0.4 is the same as 20 divided by 4. What is that?"
+          "Each lap is 0.4 kilometer. Will it take more or fewer than 2 laps to go 2 kilometers?",
+          "Multiply both numbers by 10. What division is that?"
         ]
       },
       {
         "type": "choose",
-        "say": "Solve (3/4)x = 9.",
-        "options": [{"text": "x = 6 3/4"}, {"text": "x = 12"}, {"text": "x = 3"}],
+        "say": "The rice jar is 3/4 full, and that is 9 cups: (3/4)x = 9. How much does the full jar hold?",
+        "options": [{"text": "3 cups"}, {"text": "6 3/4 cups"}, {"text": "9 3/4 cups"}, {"text": "12 cups"}, {"text": "27 cups"}],
+        "answer": 3,
+        "hints": [
+          "Draw a bar in 4 equal parts. How many of the parts make 9 cups?",
+          "How much is in one part? How many parts does the whole jar have?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Grapes cost $2.40 a pound. Lee paid $6. If p is the number of pounds, which equation and answer fit?",
+        "options": [
+          {"text": "p + 2.4 = 6, so p = 3.6"},
+          {"text": "2.4p = 6, so p = 2.5"},
+          {"text": "6p = 2.4, so p = 0.4"},
+          {"text": "p = 2.4 × 6, so p = 14.4"}
+        ],
         "answer": 1,
         "hints": [
-          "Draw a bar in 4 equal parts. 3 of the parts make 9. How much is 1 part?",
-          "Each part is 3. How much are all 4 parts?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Grapes cost $2.40 a pound. Lee paid $6. Which equation and answer fit, if p is the number of pounds?",
-        "options": [{"text": "2.4p = 6, so p = 2.5 pounds"}, {"text": "p + 2.4 = 6, so p = 3.6 pounds"}, {"text": "6p = 2.4, so p = 0.4 pound"}],
-        "answer": 0,
-        "hints": [
-          "The price of one pound times the number of pounds gives the total. Which equation says that?",
-          "Check each answer: does 2.4 times the number of pounds make 6?"
+          "If grapes were $2 a pound, how would you find how many pounds $6 buys?",
+          "Put each answer back in the story. What would that many pounds cost at $2.40 each?"
         ]
       },
       {
         "type": "sort",
-        "say": "What step solves each equation: subtract from both sides, or divide both sides?",
-        "bins": [{"text": "Subtract from both sides"}, {"text": "Divide both sides"}],
+        "say": "What would you do to both sides to solve each one?",
+        "bins": [{"text": "Subtract"}, {"text": "Divide"}],
         "items": [
           {"text": "x + 2.5 = 7", "bin": 0},
           {"text": "2.5x = 7", "bin": 1},
           {"text": "n + 3/4 = 6", "bin": 0},
-          {"text": "(3/4)n = 6", "bin": 1}
+          {"text": "(3/4)n = 6", "bin": 1},
+          {"text": "8 = 0.5 + w", "bin": 0},
+          {"text": "8 = 0.5w", "bin": 1}
         ],
         "hints": [
-          "Is a number added to the variable, or multiplied by it?",
-          "A number right next to a letter, like 2.5x, means multiply. What undoes multiplying?"
+          "What is happening to the letter: is a number added to it, or multiplied by it?",
+          "What undoes adding? What undoes multiplying?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Zara says 4x = 2 has no answer, because 2 is smaller than 4. What is right?",
+        "options": [
+          {"text": "Zara is right."},
+          {"text": "x = 2, because 4 - 2 = 2"},
+          {"text": "x = 1/2, because 4 × 1/2 = 2"},
+          {"text": "x = -2, because 4 - 2 = 2"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Could 4 equal parts add up to only 2? How big would each part be?",
+          "Test each value by putting it in for x and multiplying by 4."
         ]
       },
       {

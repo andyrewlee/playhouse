@@ -81,67 +81,103 @@
       {"type": "show", "say": "x > 3 means x can be any number greater than 3. On a number line, draw an open circle at 3, because 3 itself does not work, and an arrow to the right.", "show": [{"text": "x > 3"}, {"text": "open circle at 3, arrow to the right"}]},
       {
         "type": "choose",
-        "say": "Riders must be taller than 48 inches. Which inequality fits, if h is a rider's height in inches?",
-        "options": [{"text": "h > 48"}, {"text": "h < 48"}, {"text": "h = 48"}],
-        "answer": 0,
-        "hints": [
-          "Should an allowed rider be taller or shorter than 48 inches?",
-          "Read each sign aloud: is greater than, is less than, equals. Which one means taller than?"
-        ]
-      },
-      {
-        "type": "sort",
-        "say": "Is each number a solution of x > 5?",
-        "bins": [{"text": "Solution"}, {"text": "Not a solution"}],
-        "items": [
-          {"text": "5.5", "bin": 0},
-          {"text": "8", "bin": 0},
-          {"text": "5", "bin": 1},
-          {"text": "4.9", "bin": 1}
+        "say": "Riders must be taller than 48 inches. Choose every height that can ride.",
+        "options": [
+          {"text": "47 inches"},
+          {"text": "48 inches"},
+          {"text": "48.5 inches"},
+          {"text": "49 inches"},
+          {"text": "60 inches"}
         ],
+        "answer": [2, 3, 4],
         "hints": [
-          "Ask 'Is this number greater than 5?' for each one.",
-          "Is 5 greater than 5, or equal to it?"
+          "Write the rule with h for the rider's height. Which sign means taller than?",
+          "Is 48 greater than 48? Is there any height between 48 and 49?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which number line shows x < 4?",
-        "options": [{"text": "Open circle at 4, arrow to the right"}, {"text": "Open circle at 4, arrow to the left"}, {"text": "Closed circle at 4, arrow to the left"}],
+        "say": "Which picture shows x < 4?",
+        "options": [
+          {"text": "Open circle at 4, arrow to the right"},
+          {"text": "Open circle at 4, arrow to the left"},
+          {"text": "Filled circle at 4, arrow to the left"},
+          {"text": "Open circle at 4, no arrow"},
+          {"text": "Filled circle at 4, arrow to the right"}
+        ],
         "answer": 1,
         "hints": [
-          "Is 4 itself a solution of x < 4? Should the circle be open or filled in?",
-          "Numbers less than 4 are on which side of 4 on a number line?"
+          "Is the edge a solution? Is 4 less than 4? What does that say about the circle?",
+          "Test a number on each side of 4. Which side works, and does it ever end?"
         ]
       },
       {
         "type": "choose",
         "say": "The temperature stayed below -2 degrees all night. Which inequality fits the temperature t?",
-        "options": [{"text": "t > -2"}, {"text": "t < -2"}, {"text": "t < 2"}],
-        "answer": 1,
-        "hints": [
-          "Below means colder. Is a colder temperature greater or less than -2?",
-          "The edge value is -2, not 2. Which choice uses -2 and less than?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Which number is a solution of n < -1?",
-        "options": [{"text": "-4"}, {"text": "-1"}, {"text": "0"}],
-        "answer": 0,
-        "hints": [
-          "On a number line, numbers less than -1 are to its left. Which choices are to the left of -1?",
-          "Is -1 less than itself? Is 0 to the left or the right of -1?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "How many solutions does y > 2.5 have?",
-        "options": [{"text": "Just one"}, {"text": "Seven"}, {"text": "Infinitely many"}],
+        "options": [{"text": "t > -2"}, {"text": "t < 2"}, {"text": "t < -2"}, {"text": "t > 2"}, {"text": "t ≤ -2"}],
         "answer": 2,
         "hints": [
-          "Name a solution. Now name a different one. Can you keep going?",
-          "Is 3 a solution? 2.6? 2.51? 100? Will you ever run out?"
+          "Is a colder temperature greater or less than -2?",
+          "Is the edge a solution? Did the temperature ever get to exactly -2?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is each number a solution of n < -1?",
+        "bins": [{"text": "Solution"}, {"text": "Not a solution"}],
+        "items": [
+          {"text": "-4", "bin": 0},
+          {"text": "-1", "bin": 1},
+          {"text": "-1.5", "bin": 0},
+          {"text": "0", "bin": 1},
+          {"text": "-1/2", "bin": 1},
+          {"text": "-1.01", "bin": 0}
+        ],
+        "hints": [
+          "Stand on -1 on the floor line. Which way do you walk to find numbers that are less?",
+          "Is the edge itself a solution? For the numbers near it, are they to the left or to the right?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Does the edge count? Choose the circle for each rule.",
+        "bins": [{"text": "Edge counts: filled circle"}, {"text": "Edge doesn't count: open circle"}],
+        "items": [
+          {"text": "At least 12 points wins a prize.", "bin": 0},
+          {"text": "Taller than 48 inches to ride", "bin": 1},
+          {"text": "At most 12 people in the elevator", "bin": 0},
+          {"text": "Bags must weigh less than 22 pounds.", "bin": 1},
+          {"text": "Ages 8 and up", "bin": 0},
+          {"text": "More than 7 people must sign up.", "bin": 1}
+        ],
+        "hints": [
+          "Take the edge number in each rule. Would it be allowed?",
+          "Is exactly 12 points enough for a prize? Can a bag weigh exactly 22 pounds?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You must be at least 13 years old to join a club. Which inequality fits the age a?",
+        "options": [{"text": "a > 13"}, {"text": "a < 13"}, {"text": "a ≥ 13"}, {"text": "a ≤ 13"}, {"text": "a = 13"}],
+        "answer": 2,
+        "hints": [
+          "Can someone who is exactly 13 join?",
+          "Can someone who is 15 join? Which sign lets in 13 and every age above it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy says x > 9 has only one solution, 10. What would you tell Teddy?",
+        "options": [
+          {"text": "Teddy is right."},
+          {"text": "It has two solutions, 9 and 10."},
+          {"text": "It has as many solutions as there are whole numbers up to 100."},
+          {"text": "It has infinitely many, such as 9.5, 9.01 and 1,000."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Is 9.5 greater than 9? Is 9.1? Is 9.01?",
+          "Whatever number Teddy names, can you always name another one that works?"
         ]
       },
       {
