@@ -9,7 +9,12 @@ import * as stylex from "@stylexjs/stylex"
 import type { View } from "effect/ui"
 import type { Html } from "effect/ui/html"
 import { named } from "../../course/names"
-import { inlineTokens, parseBlocks, type Inline as InlinePiece } from "../../parent/markdown"
+import {
+	inlineTokens,
+	parseBlocks,
+	type Block,
+	type Inline as InlinePiece,
+} from "../../parent/markdown"
 import { sx } from "../sx"
 
 /** On a phone each table row becomes a small card with its column names, so nothing scrolls sideways. */
@@ -32,6 +37,8 @@ const styles = stylex.create({
 	bullets: { listStyleType: "disc" },
 	numbers: { listStyleType: "decimal" },
 	nextItem: { marginTop: "0.35em" },
+	/** A list under a point starts close to it. */
+	under: { marginTop: "0.2em" },
 	quote: {
 		borderLeftWidth: 4,
 		borderLeftStyle: "solid",
@@ -149,6 +156,30 @@ export const inWords = (text: string): string => {
 	return words(inlineTokens(named(text)))
 }
 
+type ListBlock = Extract<Block, { kind: "ul" | "ol" }>
+const isList = (b: Block): b is ListBlock => b.kind === "ul" || b.kind === "ol"
+
+/** A list, with the lists set in under its items. */
+const List = <M>(h: Html.H<M>, b: ListBlock, gap: stylex.StyleXStyles | false) =>
+	sx(
+		h[b.kind],
+		undefined,
+		styles.list,
+		b.kind === "ul" ? styles.bullets : styles.numbers,
+		gap,
+	).children(
+		b.items.map((t, j): View.Content<M> =>
+			sx(h.li, undefined, styles.lines, j > 0 && styles.nextItem)
+				.key(String(j))
+				.children(
+					Inline(h, t, true),
+					(b.under?.[j] ?? [])
+						.filter(isList)
+						.map((lower, k): View.Content<M> => List(h, lower, styles.under).key(`u${k}`)),
+				),
+		),
+	)
+
 /** A block of Markdown. Headings start at `baseLevel` whatever level the source used, so a page's outline never skips one. */
 export const Markdown = <M>(h: Html.H<M>, text: string, baseLevel = 3) => {
 	const blocks = parseBlocks(text)
@@ -178,21 +209,7 @@ export const Markdown = <M>(h: Html.H<M>, text: string, baseLevel = 3) => {
 						.children(Inline(h, b.text, true))
 				case "ul":
 				case "ol":
-					return sx(
-						h[b.kind],
-						undefined,
-						styles.list,
-						b.kind === "ul" ? styles.bullets : styles.numbers,
-						gap,
-					)
-						.key(key)
-						.children(
-							b.items.map((t, j) =>
-								sx(h.li, undefined, styles.lines, j > 0 && styles.nextItem)
-									.key(String(j))
-									.children(Inline(h, t, true)),
-							),
-						)
+					return List(h, b, gap).key(key)
 				case "quote":
 					return sx(h.blockquote, undefined, styles.quote, styles.lines)
 						.key(key)

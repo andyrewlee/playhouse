@@ -71,7 +71,8 @@ export function inlineTokens(text: string): Inline[] {
 export type Block =
 	| { kind: "h"; level: number; text: string }
 	| { kind: "p"; text: string }
-	| { kind: "ul" | "ol"; items: string[] }
+	/** `under` holds the lists set in beneath an item, by the item's place. */
+	| { kind: "ul" | "ol"; items: string[]; under?: Record<number, Block[]> }
 	| { kind: "quote"; text: string }
 	| { kind: "table"; head: string[]; rows: string[][] }
 	| { kind: "hr" }
@@ -126,17 +127,33 @@ export function parseBlocks(md: string): Block[] {
 		if (bullet.test(line) || num.test(line)) {
 			const re = bullet.test(line) ? bullet : num
 			const items: string[] = []
+			const setIn = (l: string) => l.length - l.trimStart().length
+			const edge = setIn(line)
+			const inner: Record<number, string[]> = {}
 			while (i < lines.length && lines[i]!.trim()) {
 				const l = lines[i]!
-				if (re.test(l)) items.push(l.replace(re, ""))
-				else if (bullet.test(l) || num.test(l)) items.push(l.replace(bullet, "").replace(num, ""))
+				const marked = bullet.test(l) || num.test(l)
+				const lower = inner[items.length - 1]
+				// two spaces in from this list's own marks is a list under the item above, with the lines that follow it
+				if (marked ? setIn(l) >= edge + 2 : lower) {
+					if (lower) lower.push(l)
+					else inner[items.length - 1] = [l]
+				} else if (re.test(l)) items.push(l.replace(re, ""))
+				else if (marked) items.push(l.replace(bullet, "").replace(num, ""))
 				else if (items.length) {
 					const end = / {2}$/.test(lines[i - 1]!) ? "\n" : " "
 					items.push(items.pop()!.trimEnd() + end + l.trim())
 				}
 				i++
 			}
-			blocks.push({ kind: re === bullet ? "ul" : "ol", items })
+			const under = Object.fromEntries(
+				Object.entries(inner).map(([at, of]) => [at, parseBlocks(of.join("\n"))]),
+			)
+			blocks.push({
+				kind: re === bullet ? "ul" : "ol",
+				items,
+				...(Object.keys(under).length > 0 && { under }),
+			})
 			continue
 		}
 		const buf: string[] = []

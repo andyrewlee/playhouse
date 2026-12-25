@@ -81,3 +81,46 @@ test("a link never leads to a script, however its scheme is written", () => {
 	for (const href of ["https://a.example/b", "mailto:a@b.example", "#/today", "a/b"])
 		expect(safeHref(href)).toBe(href)
 })
+
+describe("a list set in under a point", () => {
+	const md =
+		"- 5 cards, one each:\n  1. *Trader:* I sell\n     olive oil.\n  2. *Farmer:* I grow it.\n- a pencil"
+	test("stays under it, with its own numbers and the lines that go on", () => {
+		expect(parseBlocks(md)).toEqual([
+			{
+				kind: "ul",
+				items: ["5 cards, one each:", "a pencil"],
+				under: {
+					0: [{ kind: "ol", items: ["*Trader:* I sell olive oil.", "*Farmer:* I grow it."] }],
+				},
+			},
+		])
+	})
+	test("no point of the course is lost under another", async () => {
+		const count = (blocks: ReturnType<typeof parseBlocks>): number =>
+			blocks.reduce(
+				(n, b) =>
+					b.kind === "ul" || b.kind === "ol"
+						? n + b.items.length + Object.values(b.under ?? {}).reduce((m, u) => m + count(u), 0)
+						: n,
+				0,
+			)
+		const root = new URL("../../../../content/", import.meta.url).pathname
+		for await (const file of new Bun.Glob("**/lessons/*.md").scan(root)) {
+			const text = (await Bun.file(root + file).text()).replace(/^---\n[\s\S]*?\n---\n/, "")
+			const lists = text
+				.split(/\n\s*\n/)
+				.filter(
+					(part) =>
+						/^\s*([-*+]|\d+[.)])\s/.test(part) &&
+						!/\n(#|\||\s*>|```)/.test(part) &&
+						!/^\s*([-*_]\s*){3,}$/m.test(part),
+				)
+			for (const part of lists)
+				expect({ file, points: count(parseBlocks(part)) }).toEqual({
+					file,
+					points: part.split("\n").filter((l) => /^\s*([-*+]|\d+[.)])\s+/.test(l)).length,
+				})
+		}
+	})
+})
