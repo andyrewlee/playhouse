@@ -2100,3 +2100,10 @@
 		box-shadow: none !important;
 	}
 }
+
+/* The three answers to a check are tapped with a child on the other arm: tall enough for a thumb. */
+@media (pointer: coarse), (max-width: 640px) {
+	[aria-label^="Result for:"] button {
+		min-height: 44px;
+	}
+}
