@@ -87,7 +87,7 @@ Have your child read each sentence aloud and ask "special name or any old thing?
 9. Change this to formal for a note to your teacher: "Hey, I gotta leave early today."
 10. Write a short letter to a friend about a holiday, with a greeting, a closing and both commas.
 
-**Answer key:** 1. We celebrate New Year's Day in January. 2. Dina's family drove across the Mississippi River. 3. Dad bought Sparkle Bright toothpaste. 4. Lake Michigan (the first lake stays lowercase). 5. Dear Uncle Tomas, 6. Your nephew, 7. informal 8. formal 9. Answers vary, such as Good morning. I need to leave early today. 10. Answers vary, with capitals on the holiday and a comma after the greeting and the closing.
+**Answer key:** 1. We celebrate New Year's Day in January. 2. Dina's family drove across the Mississippi River. 3. Dad bought Sparkle Bright toothpaste. 4. Lake Michigan (the first lake stays lowercase). 5. Dear Uncle Tomas, 6. Your nephew, 7. informal 8. formal 9. Answers vary, such as Good morning. I need to leave early today. (If they say "You're my teacher!", make it a swim or music teacher.) 10. Answers vary, with capitals on the holiday and a comma after the greeting and the closing.
 
 In the app game (about 8 minutes), the formal or informal screen works like Step 4: your child says each line in a friend voice and a principal voice before sorting.
 

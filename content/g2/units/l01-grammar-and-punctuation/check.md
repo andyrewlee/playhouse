@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-- Do the check after the last lesson, on a day when your child is rested. There are 26 items, so run it over two sittings of about 15 minutes each: items 1 to 13 on one day and items 14 to 26 on the next.
+- Do the check after the last lesson, on a day when your child is rested. There are 26 items, and about half need writing, so run it over two sittings of about 25 minutes each: items 1 to 13 on one day and items 14 to 26 on the next. Four short sittings are fine too.
 - Call it a game, not a test: "Let's play with all the word and sentence games we learned." Sit side by side.
 - You need: lined paper and a pencil, a small toy animal, and a beginning dictionary.
 - Read each item in your normal voice. You can repeat a prompt once. When your child writes a sentence you say, say it twice, slowly, in a natural voice.
@@ -26,7 +26,7 @@
 11. Say: 'Tell me how you would ask your best friend to borrow a pencil. Now tell me how you would ask the librarian for help finding a book. What changed?' **Answer:** A relaxed request to the friend and a polite, complete request to the librarian, and one difference named, such as please, whole sentences or no slang. (L.2.3.a)
 12. Write 'nois' on paper. Say: 'Someone spelled noise like this. Use the dictionary to check it and fix it.' Watch how your child looks it up. **Answer:** Your child turns to the n words, uses the guide words to find the page, finds noise and writes it correctly. (L.2.2.e)
 13. Say: 'Tell me a group noun for all the people who live in our house, and one for all the students in a classroom. Then use one in a sentence.' **Answer:** family; class; and a sentence that uses one, such as Our family eats dinner at six. (L.2.1.a)
-14. Say: 'Write two words to show the bowl belongs to the cat. Now write two words to show the hat belongs to Lily.' **Answer:** the cat's bowl; Lily's hat, with the apostrophe and s on the owner. (L.2.2.c)
+14. Say: 'Write two words to show the bowl belongs to the cat. Now write two words to show the hat belongs to Lily.' **Answer:** cat's bowl (or the cat's bowl); Lily's hat, with the apostrophe and s on the owner. (L.2.2.c)
 15. Say: 'Finish this with the past of go and see: Yesterday I ___ to the store and ___ my friend.' **Answer:** went; saw. (L.2.1.d)
 16. Say this sentence twice and your child writes it: 'The children brushed their teeth.' **Answer:** children and teeth spelled right, not childs or tooths. (L.2.1.b)
 17. Hand your child a toy animal. Say: 'Tell me one sentence with an adjective about the animal, and one sentence with an adverb about how it moves.' **Answer:** A fitting adjective for the animal and a fitting adverb for its action, such as The fluffy bunny is small. The bunny hops quickly. (L.2.1.e)
@@ -59,7 +59,7 @@ Child: ______________________   Dates: ____________
 | 11 | L.2.3.a | relaxed and polite requests | |
 | 12 | L.2.2.e | finds noise with guide words | |
 | 13 | L.2.1.a | family, class, a sentence | |
-| 14 | L.2.2.c | the cat's bowl, Lily's hat | |
+| 14 | L.2.2.c | cat's bowl, Lily's hat | |
 | 15 | L.2.1.d | went, saw | |
 | 16 | L.2.1.b | children, teeth | |
 | 17 | L.2.1.e | adjective and adverb sentences | |

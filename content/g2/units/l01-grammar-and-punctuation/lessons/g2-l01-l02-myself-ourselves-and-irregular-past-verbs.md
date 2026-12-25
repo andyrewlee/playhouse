@@ -34,7 +34,7 @@ About 6 minutes.
 
 **Say:** "Open your eyes. Something happened here. Who did it, and what did they do? Tell me the whole story."
 
-**Your child:** "The bear eated the cracker and hided the rest!" Write down eated and hided without a word. You'll come back to them in Step 3.
+**Your child:** "The bear eated the cracker and hided the rest!" Write down eated and hided without a word. You'll come back to them in Step 3. If they say "You did it!", own up: "I set it up like a play. In the play, what did the bear do?"
 
 ### Step 2. Act it out: be the suspect right now (4 min)
 

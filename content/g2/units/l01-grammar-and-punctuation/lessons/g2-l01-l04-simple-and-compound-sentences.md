@@ -38,7 +38,7 @@ About 8 minutes.
 
 ### Step 2. Hitch up: who and what they did (4 min)
 
-**Do:** Lay out the cars The red ball. / Bounced down the stairs. / The red ball bounced. A train needs an engine (who or what) and a car that moves (what they did). Your child sorts them: trains that run, and trains that are stuck. Then they fix each stuck one by writing a new car.
+**Do:** Lay out the cars The red ball. / Bounced down the stairs. / The red ball bounced. On this railroad nothing leaves the station without an engine (who or what) and a car behind it (what they did). Your child sorts them: trains that run, and trains that are stuck. Then they fix each stuck one by writing a new car.
 
 **Say:** "Does this train have a who and a what-they-did? If one is missing, it's stuck. What car could fix it?"
 

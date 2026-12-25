@@ -116,7 +116,7 @@
         "type": "read-word",
         "say": "Read the word. Then find its picture.",
         "word": "yawn",
-        "options": [{"picture": "sleepy"}, {"picture": "yawn"}],
+        "options": [{"picture": "yarn"}, {"picture": "yawn"}],
         "answer": 1,
         "hints": ["Which letters work together as a team?", "The team aw makes the sound in saw."]
       },

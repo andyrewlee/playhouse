@@ -130,7 +130,7 @@
     {
       "id": "g2-l01-check-14",
       "prompt": "Say: 'Write two words to show the bowl belongs to the cat. Now write two words to show the hat belongs to Lily.'",
-      "lookFor": "the cat's bowl; Lily's hat, with the apostrophe and s on the owner.",
+      "lookFor": "cat's bowl (or the cat's bowl); Lily's hat, with the apostrophe and s on the owner.",
       "ifNotYet": "Revisit g2-l01-l05. Play Whose is it? labels around the house for about a week, then redo this standard's items on a new day.",
       "standards": ["L.2.2.c"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",

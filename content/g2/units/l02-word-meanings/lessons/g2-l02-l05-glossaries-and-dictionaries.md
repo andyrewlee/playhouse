@@ -83,7 +83,7 @@ So the next time you see a bee on a flower, let it work in peace. It is busy fee
 
 ### Step 3. Glossary: read Busy Bees and look up pollinate (4 min)
 
-**Do:** Read Busy Bees aloud while your child follows along. At pollinate, stop and turn to the glossary. Your child finds it, reads the meaning and says it in their own words.
+**Do:** Read Busy Bees aloud while your child follows along. (It shares its title with the one in "Reading smoothly", but it's a new text. If they say "We read that!", ask them to catch one thing the old one didn't tell.) At pollinate, stop and turn to the glossary. Your child finds it, reads the meaning and says it in their own words.
 
 **Say:** "A glossary only has the hard words from this one book, in ABC order. Will pollinate be near the top of the list or the bottom?"
 

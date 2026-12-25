@@ -85,7 +85,7 @@ Before each answer, your child asks the Step 5 question: does it stretch into tw
 9. Fix the sentence: We wont be late for Dads birthday party.
 10. Write a sentence with one contraction and one possessive.
 
-**Answer key:** 1. isn't 2. you're 3. it's 4. did not 5. the dog's leash 6. Aiyana's book 7. owner 8. I'm sure Ravi's cat is sleeping. 9. We won't be late for Dad's birthday party. 10. Answers vary, such as Max's sister can't come.
+**Answer key:** 1. isn't 2. you're 3. it's 4. did not 5. dog's leash (or the dog's leash) 6. Aiyana's book 7. owner 8. I'm sure Ravi's cat is sleeping. 9. We won't be late for Dad's birthday party. 10. Answers vary, such as Max's sister can't come.
 
 In the app game (about 7 minutes), the sort screen asks the same question. Your child tries to stretch each word into two before dragging it.
 

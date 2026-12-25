@@ -110,6 +110,7 @@ After the page, play the app's game. Before each tap, your child names one real 
 ## If your child needs more support
 
 - Stay with food words for the first day, with real food to taste each time.
+- If new tastes or a hidden bag are hard for your child, build the plate from foods they already eat, let them look in the bag first, and count smelling a food or listening to you bite it. The word is what matters. In Mystery taste, let them cross out foods before you start.
 - Offer two cards for each bite: "Is this juicy or dry?"
 - Do the bag with just two very different things, such as a cotton ball and a stone.
 
