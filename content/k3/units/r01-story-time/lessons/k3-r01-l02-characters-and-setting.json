@@ -118,7 +118,7 @@
         ],
         "hints": [
           "Is it someone, or a place?",
-          "Could it talk or move by itself? Then it is a character."
+          "Could it talk or move by itself, like Poppy?"
         ]
       },
       {
@@ -133,7 +133,7 @@
         ],
         "hints": [
           "Is it someone, or a place?",
-          "Could it talk or move by itself? Then it is a character."
+          "Could it talk or move by itself, like Poppy?"
         ]
       },
       {
@@ -148,7 +148,7 @@
         ],
         "hints": [
           "Is it someone, or a place?",
-          "Could it talk or move by itself? Then it is a character."
+          "Could it talk or move by itself, like Poppy?"
         ]
       },
       {
@@ -157,7 +157,7 @@
         "options": [{"picture": "beach"}, {"picture": "hill"}, {"picture": "school"}],
         "answer": 0,
         "hints": [
-          "Listen again. What things did you hear in that part?",
+          "What things did you hear in that part?",
           "Would you find those things at a beach, on a hill or at a school?"
         ]
       },
@@ -167,7 +167,7 @@
         "options": [{"picture": "tree"}, {"picture": "bus"}, {"picture": "house"}],
         "answer": 0,
         "hints": [
-          "Listen again. What was Ollie sitting on?",
+          "What was Ollie sitting on?",
           "What has high branches where a bird can make a nest?"
         ]
       },
@@ -177,7 +177,7 @@
         "options": [{"picture": "farm"}, {"picture": "school"}, {"picture": "beach"}],
         "answer": 1,
         "hints": [
-          "Listen again. What things did you hear in that part?",
+          "What things did you hear in that part?",
           "Would you find those things at a beach, on a hill or at a school?"
         ]
       },
@@ -187,7 +187,7 @@
         "options": [{"picture": "farm"}, {"picture": "lake"}, {"picture": "school"}],
         "answer": 0,
         "hints": [
-          "Listen again. Which animals did you hear?",
+          "Which animals did you hear?",
           "Where would you see cows, pigs and a tractor by a barn?"
         ]
       },
@@ -215,7 +215,7 @@
         ],
         "answer": 1,
         "hints": [
-          "Think about the last part of the story. Were they outside, or in from the cold?",
+          "In the last part, were they outside, or in from the cold?",
           "Where did the friends sit by the fire?"
         ]
       },

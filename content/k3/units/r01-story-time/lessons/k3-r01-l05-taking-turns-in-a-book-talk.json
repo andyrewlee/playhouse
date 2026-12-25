@@ -127,7 +127,7 @@
         ],
         "answer": 1,
         "hints": [
-          "You want to know what they meant. How can you find out?",
+          "How can you find out what they meant?",
           "Which one asks the other person to tell you more?"
         ]
       },
@@ -150,7 +150,7 @@
         "say": "Listen to part of The Last Strawberry. Tap the answer. Poppy stamped her foot and crossed her arms. Ollie puffed up his feathers. How did they feel?",
         "options": [{"picture": "happy"}, {"picture": "angry"}, {"picture": "sleepy"}],
         "answer": 1,
-        "hints": ["Show me that face. How does it feel?", "Is that a happy face or a cross face?"]
+        "hints": ["If you make that face, how does it feel?", "Is that a happy face or a cross face?"]
       },
       {
         "type": "choose",
@@ -166,7 +166,7 @@
         "answer": 2,
         "hints": [
           "What did both friends want?",
-          "The story is called The Last Strawberry. What did they share?"
+          "What was the last one of, in The Last Strawberry?"
         ]
       },
       {
@@ -174,7 +174,7 @@
         "say": "Each half tasted even sweeter. Poppy laughed. How did Poppy feel at the end?",
         "options": [{"picture": "sad"}, {"picture": "happy"}, {"picture": "angry"}],
         "answer": 1,
-        "hints": ["Show me that face. How does it feel?", "Is that a happy face or a cross face?"]
+        "hints": ["If you make that face, how does it feel?", "Is that a happy face or a cross face?"]
       },
       {
         "type": "say-aloud",
