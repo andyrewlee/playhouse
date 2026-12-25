@@ -32,6 +32,10 @@ Think out loud: "*Thousand* is where the comma goes. Before it, sixty: 60. After
 
 "Both have five digits. On the left: 8 ten thousands and 9 ten thousands. I can stop there. 98,000 is greater. All those 9s can't catch up."
 
+**Write 305,670 in expanded form.**
+
+"I say what each digit is worth. The 3 is 300,000. The next digit is 0, so I skip it. The 5 is 5,000, the 6 is 600 and the 7 is 70. So it's 300,000 + 5,000 + 600 + 70."
+
 ## Words you'll hear
 
 - **digit**: one of the ten symbols 0 to 9

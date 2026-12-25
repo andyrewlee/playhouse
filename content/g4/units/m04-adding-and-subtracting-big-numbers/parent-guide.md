@@ -18,6 +18,12 @@ And there are two checks. An **estimate** catches answers that are far off. Goin
 
 ## See it worked
 
+**27,385 + 14,948**
+
+Think out loud: "Estimate first: 27,000 and 15,000 is 42,000. Now the ones: 5 + 8 is 13. I write 3 and carry 1 ten."
+
+"Tens: 8 + 4 + 1 is 13. Write 3, carry 1. Hundreds: 3 + 9 + 1 is 13. Write 3, carry 1. Thousands: 7 + 4 + 1 is 12. Write 2, carry 1. Ten thousands: 2 + 1 + 1 is 4. That's 42,333, close to my estimate."
+
 **4,000 - 1,265**
 
 Think out loud: "Estimate first: 4,000 minus about 1,300 is near 2,700."

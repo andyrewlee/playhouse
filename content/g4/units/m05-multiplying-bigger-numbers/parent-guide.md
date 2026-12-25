@@ -29,6 +29,10 @@ Finally, estimate *first*. If you expect about 1,000, an answer of 815 or 10,350
 
 Think out loud: "47 is almost 50, so this should be a bit under 300. I'll split 47 into 40 and 7. Six 40s: 6 × 4 tens is 24 tens, which is 240. Six 7s is 42. 240 + 42 = 282. That's a bit under 300, as I expected."
 
+**4 × 1,326**
+
+"It's the same idea with more places. Four 1,000s are 4,000. Four 300s are 1,200. Four 20s are 80. Four 6s are 24. 4,000 + 1,200 is 5,200, plus 80 is 5,280, plus 24 is 5,304."
+
 **34 × 26**
 
 "About 30 × 30, so around 900. I'll draw a rectangle and split the sides into 30 and 4, and 20 and 6."

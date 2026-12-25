@@ -26,6 +26,10 @@ Think out loud: "First, a guess. It's wider than 90 but nowhere near a straight 
 
 "I put the center mark of the protractor right on the vertex, and lay the zero line along one ray. Now I follow the other ray to the numbers. It crosses at 60 on one row and 120 on the other. Which? I said wider than a square corner, so it's 120°."
 
+**Draw an angle of 140°.**
+
+"It should come out wide. I draw one ray, put the center mark on its end and the zero line along it. I follow the row that starts at 0 on my ray, up to 140, and make a dot. I join the end of the ray to the dot. It's wider than a square corner, so I used the right row."
+
 **Three angles make a straight line. One is 50° and one is 70°. What is the third?**
 
 "A straight line is half a turn, so the whole is 180. I know two of the parts: 50 + 70 = 120. What's left is 180 - 120 = 60. The third is 60°."

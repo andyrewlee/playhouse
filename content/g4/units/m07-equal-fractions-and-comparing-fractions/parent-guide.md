@@ -12,7 +12,7 @@ That's the reason behind the rule *multiply the top and bottom by the same numbe
 
 With that in hand, you can compare any two fractions. Choose the easiest way:
 
-**Compare with one half.** 3/8 is less than half, because half would be 4/8. 2/3 is more than half. So 2/3 is greater, with no calculating.
+**Compare with one half.** Half of 8 pieces is 4 pieces, so 4/8 is one half, and 3/8 is less. For 2/3, half of 3 pieces is one and a half, and 2 is more than that. So 2/3 is greater, with no calculating.
 
 **Make the pieces the same size.** If neither is easy, rename them so the bottoms match. Then count the pieces.
 

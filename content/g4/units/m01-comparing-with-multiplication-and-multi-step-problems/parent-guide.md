@@ -38,6 +38,14 @@ Think out loud: "It says *times*, so I might want to multiply. Wait. Who is bigg
 
 "In one line: 20 - (3 × 4 + 5) = c. I need those parentheses, because all the spending comes off the 20."
 
+**"A tree is 24 feet tall. A bush is 6 feet tall. How many times as tall as the bush is the tree?"**
+
+"I know both, so I ask how many bushes fit in the tree. 24 ÷ 6 = 4. It's 4 times as tall. If the question were how many feet *taller*, I'd subtract: 18 feet."
+
+**Is 306 a sensible answer for 6 × 48 + 18?**
+
+"48 is about 50, and 6 × 50 is 300. 18 is about 20. So I expect about 320, and 306 is close. It could be right."
+
 ## Words you'll hear
 
 - **times as many**: a comparison made of full copies, so it uses multiplying

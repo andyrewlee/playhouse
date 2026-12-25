@@ -41,6 +41,10 @@ Think out loud: "Liters and milliliters, so they don't match. The smaller unit i
 
 "A quarter of what? Of 60 minutes. 60 ÷ 4 = 15. Three of those make 45 minutes."
 
+**On a line plot of crayons, the X farthest right is at 3 5/8 inches and the X farthest left is at 3 1/4. How much longer is the longest crayon?**
+
+"Each inch is cut into 8 parts, so I want eighths. 1/4 is the same as 2/8, so the short one is 3 2/8. Both have 3 whole inches. 5/8 - 2/8 = 3/8 of an inch longer."
+
 ## Words you'll hear
 
 - **convert**: change from one unit to another

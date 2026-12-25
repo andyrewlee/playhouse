@@ -12,7 +12,7 @@ In this unit the pieces always match, so nobody has to find a common bottom numb
 
 Because a fraction is a pile of pieces, you can also split the pile up. 5/8 could be 1/8 and 4/8, or 2/8 and 3/8. And one whole pan of brownies cut into eighths is 8/8.
 
-That last fact unlocks **mixed numbers**. 2 1/4 means 2 whole things and 1 fourth more. Each whole is 4 fourths, so that's 4 + 4 + 1 = 9 fourths: 9/4. It's the same amount said two ways, like 2 dollars and a quarter, or 9 quarters.
+That last fact unlocks **mixed numbers**. 2 1/4 means 2 whole things and 1 fourth more. Each whole is 4 fourths, so that's 4 + 4 + 1 = 9 fourths: 9/4. It's the same amount said two ways, like 2 dollars and a quarter, or 9 quarters. To go back, count out full sets. In 11/4, 4 fourths make 1 and 8 fourths make 2. Then 3 fourths are left, so it's 2 3/4.
 
 To add mixed numbers, add the wholes, add the pieces, then tidy up. 2 3/4 + 1 2/4 is 3 wholes and 5 fourths. Four of those fourths fill a whole, so it's 4 1/4.
 
