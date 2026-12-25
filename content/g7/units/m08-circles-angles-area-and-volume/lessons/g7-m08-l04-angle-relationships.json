@@ -68,7 +68,12 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "Complementary angles add to 90 degrees. Supplementary angles add to 180 degrees. Where two lines cross, the angles across from each other are equal.", "show": [{"text": "complementary: a + b = 90°"}, {"text": "supplementary: a + b = 180°"}, {"text": "vertical angles are equal"}]},
+      {
+        "type": "show",
+        "say": "Complementary angles add to 90 degrees. Supplementary angles add to 180 degrees. Where two lines cross, the angles across from each other are equal.",
+        "look": {"model": {"kind": "crossing", "angles": ["130°", "50°", "130°", "50°"]}},
+        "show": [{"text": "complementary: a + b = 90°"}, {"text": "supplementary: a + b = 180°"}, {"text": "vertical angles are equal"}]
+      },
       {
         "type": "choose",
         "say": "What is the supplement of the complement of 35°?",
@@ -81,8 +86,13 @@
       },
       {
         "type": "choose",
-        "say": "Two straight lines cross. One of the angles is 38° bigger than a right angle. What are the four angles, in order around the crossing?",
-        "options": [{"text": "128°, 128°, 52°, 52°"}, {"text": "128°, 62°, 128°, 62°"}, {"text": "128°, 52°, 128°, 52°"}, {"text": "128°, 38°, 128°, 38°"}],
+        "say": "Two straight lines cross. One of the angles is 38° bigger than a right angle. Which sketch has the right four angles?",
+        "options": [
+          {"model": {"kind": "crossing", "angles": ["128°", "128°", "52°", "52°"]}},
+          {"model": {"kind": "crossing", "angles": ["128°", "62°", "128°", "62°"]}},
+          {"model": {"kind": "crossing", "angles": ["128°", "52°", "128°", "52°"]}},
+          {"model": {"kind": "crossing", "angles": ["128°", "38°", "128°", "38°"]}}
+        ],
         "answer": 2,
         "hints": [
           "How big is that angle?",
@@ -108,11 +118,12 @@
       },
       {
         "type": "choose",
-        "say": "Three straight lines cross at one point. Two angles that are side by side measure 42° and 71°. How big is the angle next to the 71° angle, on its other side?",
+        "say": "Three straight lines cross at one point. The sketch shows the angles on one side of one of the lines. How big is the angle marked with a question mark?",
+        "look": {"model": {"kind": "split-angle", "degrees": [42, 71, 67], "angles": ["42°", "71°", "?"]}},
         "options": [{"text": "113°"}, {"text": "67°"}, {"text": "109°"}, {"text": "42°"}],
         "answer": 1,
         "hints": [
-          "Sketch it. Which three angles sit on one side of the same line?",
+          "Which straight line do the three angles share?",
           "What do those three angles add up to?"
         ]
       },
@@ -128,17 +139,17 @@
       },
       {
         "type": "choose",
-        "say": "Why must the angles across from each other at a crossing be equal?",
-        "look": {"model": {"kind": "lines", "show": "intersecting"}},
+        "say": "Why must angle a and angle c be equal?",
+        "look": {"model": {"kind": "crossing", "angles": ["a", "b", "c", ""]}},
         "options": [
           {"text": "Because all four angles at a crossing are equal"},
           {"text": "Because they add up to 180°"},
-          {"text": "Because each one makes a straight line with the same angle between them"},
-          {"text": "Because they point up and down"}
+          {"text": "Because each one makes a straight line with angle b"},
+          {"text": "Because one points up and the other points down"}
         ],
         "answer": 2,
         "hints": [
-          "Pick one of the angles in between. What does it make with the angle on its left? On its right?",
+          "What does angle b make with angle a? What does it make with angle c?",
           "If two angles need the same partner to reach 180°, what do you know about them?"
         ]
       },

@@ -110,8 +110,8 @@
       },
       {
         "type": "choose",
-        "say": "Two classes took the same quiz. Which is right?",
-        "look": {"model": {"kind": "table", "head": ["Quiz scores", "Q1", "Median", "Q3"], "rows": [["Class A", "11", "13", "14"], ["Class B", "7", "13", "16"]]}},
+        "say": "These box plots show two classes' scores on the same quiz. Which is right?",
+        "look": {"model": {"kind": "box-plot", "from": 0, "to": 20, "step": 2, "low": 9, "q1": 11, "median": 13, "q3": 14, "high": 17, "second": {"low": 4, "q1": 7, "median": 13, "q3": 16, "high": 20}, "names": ["Class A", "Class B"]}},
         "options": [
           {"text": "The classes are the same, because the medians match."},
           {"text": "Class A varies more, because its Q1 is higher."},

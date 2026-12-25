@@ -76,11 +76,22 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "Name the relationship, write the equation, solve it, then find the angle. Angles of (2x + 20) degrees and 70 degrees make a straight line.", "show": [{"text": "(2x + 20) + 70 = 180"}, {"text": "2x + 90 = 180, so 2x = 90 and x = 45"}, {"text": "the angle is 2(45) + 20 = 110°"}]},
+      {
+        "type": "show",
+        "say": "Name the relationship, write the equation, solve it, then find the angle. These two angles make a straight line.",
+        "look": {"model": {"kind": "split-angle", "degrees": [110, 70], "angles": ["(2x + 20)°", "70°"]}},
+        "show": [{"text": "(2x + 20) + 70 = 180"}, {"text": "2x + 90 = 180, so 2x = 90 and x = 45"}, {"text": "the angle is 2(45) + 20 = 110°"}]
+      },
       {
         "type": "choose",
-        "say": "Two lines cross. One angle is (3x + 15)° and the angle right next to it is 105°. Which equation fits?",
-        "options": [{"text": "3x + 15 = 105"}, {"text": "3x + 15 + 105 = 90"}, {"text": "3x + 15 + 105 = 360"}, {"text": "3x + 15 + 105 = 180"}],
+        "say": "This sketch isn't exact. Which equation fits the two angles?",
+        "look": {"model": {"kind": "crossing", "angles": ["105°", "(3x + 15)°", "", ""]}},
+        "options": [
+          {"text": "3x + 15 = 105"},
+          {"text": "3x + 15 + 105 = 90"},
+          {"text": "3x + 15 + 105 = 360"},
+          {"text": "3x + 15 + 105 = 180"}
+        ],
         "answer": 3,
         "hints": [
           "Are the two angles across from each other or side by side?",
@@ -89,17 +100,19 @@
       },
       {
         "type": "choose",
-        "say": "Two vertical angles measure (4x − 14)° and 86°. How big is x?",
+        "say": "This sketch isn't exact. How big is x?",
+        "look": {"model": {"kind": "crossing", "angles": ["", "(4x − 14)°", "", "86°"]}},
         "options": [{"text": "18"}, {"text": "25"}, {"text": "27"}, {"text": "86"}],
         "answer": 1,
         "hints": [
-          "Do vertical angles add to something, or match each other?",
+          "Are these angles side by side, or across from each other? Do they add to something, or match?",
           "What do you do first to undo \"minus 14\"?"
         ]
       },
       {
         "type": "choose",
-        "say": "A right angle is split into (2x + 7)° and (3x − 2)°. How big is the larger part?",
+        "say": "A right angle is split into two parts. How big is the larger part?",
+        "look": {"model": {"kind": "split-angle", "degrees": [41, 49], "angles": ["(2x+7)°", "(3x−2)°"]}},
         "options": [{"text": "49°"}, {"text": "17°"}, {"text": "41°"}, {"text": "51°"}],
         "answer": 0,
         "hints": [
@@ -146,8 +159,14 @@
       },
       {
         "type": "choose",
-        "say": "Priya solves for two angles on a straight line, (6x + 8)° and (2x + 12)°. She gets x = 20 and says the angles are 20° and 160°. What went wrong?",
-        "options": [{"text": "x should be 25."}, {"text": "The angles should add to 90°."}, {"text": "Nothing. 20 + 160 = 180."}, {"text": "She used x as an angle. She should put 20 into both labels."}],
+        "say": "Priya solves for these two angles. She gets x = 20 and says the angles are 20° and 160°. What went wrong?",
+        "look": {"model": {"kind": "split-angle", "degrees": [128, 52], "angles": ["(6x+8)°", "(2x+12)°"]}},
+        "options": [
+          {"text": "x should be 25."},
+          {"text": "The angles should add to 90°."},
+          {"text": "Nothing. 20 + 160 = 180."},
+          {"text": "She used x as an angle. She should put 20 into both labels."}
+        ],
         "answer": 3,
         "hints": [
           "Solve it yourself. Is her x right?",

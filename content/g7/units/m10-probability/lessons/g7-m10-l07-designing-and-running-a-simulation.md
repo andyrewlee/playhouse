@@ -74,6 +74,18 @@ About 10 minutes.
 
 **Do:** Your child writes the four steps on the sheet in their own words: pick a tool with the same chance; say what one trial and a success are; run many trials and record them; divide successes by trials.
 
+### Step 6. Run it: both shots (7 min)
+
+**Say:** "Before you draw: do you think Marisol makes both shots more than 70% of the time, about 70% or less?"
+
+**Your child:** Many say 70%, because each shot is 70%. Write the guess down and let the slips answer.
+
+**Do:** On the back of the record sheet, run 10 trials of 2 draws, and put the slip back after every draw. Your child writes down the digits, marks each trial yes or no and writes the estimate.
+
+**Say:** "What did you get? Which trials have one make and one miss? Why is making both harder than making one?"
+
+**Your child:** For example, "5 out of 10, so 0.5. The first shot can go in and the second can still miss." Ten trials can easily give 0.3 or 0.7. If the estimate is far off, run 10 more and pool them. The exact answer is 0.49: Marisol makes the first shot 70% of the time and makes the second in 70% of those, and 0.7 × 0.7 = 0.49.
+
 ## Day 2: Practice
 
 Your child works the printed page and names the tool, one trial and a success for every design. For problems 4 to 7, they mark each trial that is a success before writing the estimate.

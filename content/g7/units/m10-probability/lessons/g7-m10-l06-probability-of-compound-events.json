@@ -74,10 +74,16 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "The probability of a compound event is the number of outcomes where it happens divided by the number of outcomes in the sample space. The outcomes must be equally likely.", "show": [{"text": "Two flips: HH, HT, TH, TT"}, {"text": "One of each: HT and TH"}, {"text": "Probability: 2/4 = 1/2"}]},
+      {
+        "type": "show",
+        "say": "The probability of a compound event is the number of outcomes where it happens divided by the number of outcomes in the sample space. The outcomes must be equally likely.",
+        "look": {"model": {"kind": "table", "head": ["", "H", "T"], "rows": [["H", "HH", "HT"], ["T", "TH", "TT"]]}},
+        "show": [{"text": "Two flips: HH, HT, TH, TT"}, {"text": "One of each: HT and TH"}, {"text": "Probability: 2/4 = 1/2"}]
+      },
       {
         "type": "choose",
-        "say": "You roll two number cubes. What is the probability of a sum of 9?",
+        "say": "The table shows every roll of two number cubes. What is the probability of a sum of 9?",
+        "look": {"model": {"kind": "table", "head": ["", "1", "2", "3", "4", "5", "6"], "rows": [["1", "1, 1", "1, 2", "1, 3", "1, 4", "1, 5", "1, 6"], ["2", "2, 1", "2, 2", "2, 3", "2, 4", "2, 5", "2, 6"], ["3", "3, 1", "3, 2", "3, 3", "3, 4", "3, 5", "3, 6"], ["4", "4, 1", "4, 2", "4, 3", "4, 4", "4, 5", "4, 6"], ["5", "5, 1", "5, 2", "5, 3", "5, 4", "5, 5", "5, 6"], ["6", "6, 1", "6, 2", "6, 3", "6, 4", "6, 5", "6, 6"]]}},
         "options": [{"text": "1/11"}, {"text": "1/18"}, {"text": "1/9"}, {"text": "5/36"}],
         "answer": 2,
         "hints": [
@@ -117,7 +123,8 @@
       },
       {
         "type": "order",
-        "say": "You roll two number cubes. Put these events in order from least likely to most likely.",
+        "say": "The table shows the sum for every roll of two number cubes. Put these events in order from least likely to most likely.",
+        "look": {"model": {"kind": "table", "head": ["+", "1", "2", "3", "4", "5", "6"], "rows": [["1", "2", "3", "4", "5", "6", "7"], ["2", "3", "4", "5", "6", "7", "8"], ["3", "4", "5", "6", "7", "8", "9"], ["4", "5", "6", "7", "8", "9", "10"], ["5", "6", "7", "8", "9", "10", "11"], ["6", "7", "8", "9", "10", "11", "12"]]}},
         "items": [
           {"text": "A sum of 12"},
           {"text": "A sum of 4"},
@@ -126,13 +133,14 @@
           {"text": "A sum greater than 3"}
         ],
         "hints": [
-          "How many boxes in the two-cube table fit each event?",
+          "How many boxes in the table fit each event?",
           "For the last one, which few boxes don't fit?"
         ]
       },
       {
         "type": "choose",
-        "say": "A spinner with 1, 2, 3 and 4 in equal sections is spun twice. What is the probability that the two numbers multiply to an even number?",
+        "say": "This spinner is spun twice. What is the probability that the two numbers multiply to an even number?",
+        "look": {"model": {"kind": "spinner", "sections": ["1", "2", "3", "4"]}},
         "options": [{"text": "3/4"}, {"text": "1/2"}, {"text": "1/4"}, {"text": "9/16"}],
         "answer": 0,
         "hints": [
@@ -143,7 +151,13 @@
       {
         "type": "choose",
         "say": "You and a friend roll two number cubes. Which game is fair?",
-        "options": [{"text": "You win on a sum of 7, and your friend wins on a sum of 12."}, {"text": "You win on a sum of 2, and your friend wins on a sum of 6."}, {"text": "You win on any even sum, and your friend wins on a sum of 7."}, {"text": "You win on a sum of 7, and your friend wins on doubles."}],
+        "look": {"model": {"kind": "table", "head": ["", "1", "2", "3", "4", "5", "6"], "rows": [["1", "1, 1", "1, 2", "1, 3", "1, 4", "1, 5", "1, 6"], ["2", "2, 1", "2, 2", "2, 3", "2, 4", "2, 5", "2, 6"], ["3", "3, 1", "3, 2", "3, 3", "3, 4", "3, 5", "3, 6"], ["4", "4, 1", "4, 2", "4, 3", "4, 4", "4, 5", "4, 6"], ["5", "5, 1", "5, 2", "5, 3", "5, 4", "5, 5", "5, 6"], ["6", "6, 1", "6, 2", "6, 3", "6, 4", "6, 5", "6, 6"]]}},
+        "options": [
+          {"text": "You win on a sum of 7, and your friend wins on a sum of 12."},
+          {"text": "You win on a sum of 2, and your friend wins on a sum of 6."},
+          {"text": "You win on any even sum, and your friend wins on a sum of 7."},
+          {"text": "You win on a sum of 7, and your friend wins on doubles."}
+        ],
         "answer": 3,
         "hints": [
           "What makes a game fair?",

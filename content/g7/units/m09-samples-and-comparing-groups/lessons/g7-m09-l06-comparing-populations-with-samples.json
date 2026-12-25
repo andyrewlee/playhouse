@@ -104,12 +104,12 @@
       },
       {
         "type": "choose",
-        "say": "This table sums up random samples of battery life for two phones. What can you say?",
-        "look": {"model": {"kind": "table", "head": ["Hours", "Q1", "Median", "Q3"], "rows": [["Phone A", "9", "11", "13"], ["Phone B", "10", "12", "14"]]}},
+        "say": "These box plots show random samples of battery life, in hours, for two phones. What can you say?",
+        "look": {"model": {"kind": "box-plot", "from": 6, "to": 18, "step": 1, "low": 7, "q1": 9, "median": 11, "q3": 13, "high": 16, "second": {"low": 8, "q1": 10, "median": 12, "q3": 14, "high": 17}, "names": ["Phone A", "Phone B"]}},
         "options": [
           {"text": "There isn't much evidence of a difference. The gap is a quarter of an IQR."},
           {"text": "B lasts longer every time."},
-          {"text": "B's battery is clearly better, because all three numbers are higher."},
+          {"text": "B's battery is clearly better, because its whole box plot is farther right."},
           {"text": "You can't compare medians, only means."}
         ],
         "answer": 0,

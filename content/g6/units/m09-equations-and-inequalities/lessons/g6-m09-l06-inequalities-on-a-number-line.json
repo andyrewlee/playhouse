@@ -78,7 +78,12 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "x > 3 means x can be any number greater than 3. On a number line, draw an open circle at 3, because 3 itself does not work, and an arrow to the right.", "show": [{"text": "x > 3"}, {"text": "open circle at 3, arrow to the right"}]},
+      {
+        "type": "show",
+        "say": "x > 3 means x can be any number greater than 3. On a number line, draw an open circle at 3, because 3 itself does not work, and an arrow to the right.",
+        "look": {"model": {"kind": "inequality", "from": 0, "to": 10, "step": 1, "at": 3, "side": "right", "open": true}},
+        "show": [{"text": "x > 3"}, {"text": "open circle at 3, arrow to the right"}]
+      },
       {
         "type": "choose",
         "say": "Riders must be taller than 48 inches. Choose every height that can ride.",
@@ -97,24 +102,28 @@
       },
       {
         "type": "choose",
-        "say": "Which picture shows x < 4?",
+        "say": "Which number line shows x < 4?",
         "options": [
-          {"text": "Open circle at 4, arrow to the right"},
-          {"text": "Open circle at 4, arrow to the left"},
-          {"text": "Filled circle at 4, arrow to the left"},
-          {"text": "Open circle at 4, no arrow"},
-          {"text": "Filled circle at 4, arrow to the right"}
+          {"model": {"kind": "inequality", "from": 0, "to": 8, "step": 1, "at": 4, "side": "right", "open": true}},
+          {"model": {"kind": "inequality", "from": 0, "to": 8, "step": 1, "at": 4, "side": "left", "open": true}},
+          {"model": {"kind": "inequality", "from": 0, "to": 8, "step": 1, "at": 4, "side": "left"}},
+          {"model": {"kind": "inequality", "from": 0, "to": 8, "step": 1, "at": 4, "side": "right"}}
         ],
         "answer": 1,
         "hints": [
           "Is the edge a solution? Is 4 less than 4? What does that say about the circle?",
-          "Test a number on each side of 4. Which side works, and does it ever end?"
+          "Test a number on each side of 4. Which side works?"
         ]
       },
       {
         "type": "choose",
-        "say": "The temperature stayed below -2 degrees all night. Which inequality fits the temperature t?",
-        "options": [{"text": "t > -2"}, {"text": "t < 2"}, {"text": "t < -2"}, {"text": "t > 2"}, {"text": "t ≤ -2"}],
+        "say": "The temperature stayed below -2 degrees all night. Which number line shows it?",
+        "options": [
+          {"model": {"kind": "inequality", "from": -6, "to": 6, "step": 1, "at": -2, "side": "right", "open": true}},
+          {"model": {"kind": "inequality", "from": -6, "to": 6, "step": 1, "at": 2, "side": "left", "open": true}},
+          {"model": {"kind": "inequality", "from": -6, "to": 6, "step": 1, "at": -2, "side": "left", "open": true}},
+          {"model": {"kind": "inequality", "from": -6, "to": 6, "step": 1, "at": -2, "side": "left"}}
+        ],
         "answer": 2,
         "hints": [
           "Is a colder temperature greater or less than -2?",
