@@ -76,7 +76,7 @@
       {
         "type": "choose",
         "say": "Nia's talk was about her family's first garden. Which is the main idea of the whole talk?",
-        "options": [{"text": "Our small garden grew lots of food and taught us what plants need."}, {"text": "We picked tomatoes."}, {"text": "Carrots grow under the ground."}],
+        "options": [{"text": "Our small garden grew lots of food and taught us what plants need."}, {"text": "We picked tomatoes."}, {"text": "Weeds take water from the vegetables."}],
         "answer": 0,
         "hints": [
           "The main idea is what the whole talk is mostly about, not one small fact. Which one covers everything?",
@@ -87,7 +87,7 @@
       {
         "type": "choose",
         "say": "Which detail supports the idea that plants need sunlight?",
-        "options": [{"text": "My little brother likes carrots."}, {"text": "We started the garden in May."}, {"text": "The beans in the shady corner grew slower than the beans in the sun."}],
+        "options": [{"text": "My little brother checked the leaves for bugs."}, {"text": "We started the garden in May."}, {"text": "The beans in the shady corner grew slower than the beans in the sun."}],
         "answer": 2,
         "hints": [
           "Which detail is about sun or shade?",
@@ -109,10 +109,10 @@
       {
         "type": "choose",
         "say": "Nia finished her talk. Which question asks her for more information about the garden?",
-        "options": [{"text": "What is your favorite cartoon?"}, {"text": "Why do you think the shady beans grew slower?"}, {"text": "Can I go now?"}],
+        "options": [{"text": "What is your dog's name?"}, {"text": "Why do you think the shady beans grew slower?"}, {"text": "Did you pick any tomatoes?"}],
         "answer": 1,
         "hints": [
-          "A good question to a speaker is about what they said. Which one is about the garden?",
+          "A good question is about the talk, and asks for something the speaker hasn't told you yet.",
           "Which question starts with why and asks Nia to explain something from her talk?"
         ],
         "praise": "Right. A why question about the talk helps you learn more."
@@ -120,7 +120,7 @@
       {
         "type": "choose",
         "say": "Someone asks you: Did you like working in the garden? Which answer gives detail?",
-        "options": [{"text": "Yes."}, {"text": "I don't know."}, {"text": "Yes. My favorite part was picking the tomatoes, because they were warm from the sun and sweet."}],
+        "options": [{"text": "Yes."}, {"text": "It was good."}, {"text": "Yes. My favorite part was picking the tomatoes, because they were warm from the sun and sweet."}],
         "answer": 2,
         "hints": [
           "An answer with detail says more than one word. Which one tells what and why?",

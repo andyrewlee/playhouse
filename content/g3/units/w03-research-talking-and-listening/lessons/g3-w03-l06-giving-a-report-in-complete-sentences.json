@@ -90,7 +90,7 @@
       {
         "type": "choose",
         "say": "After your report, someone asks: What do you mean by nectar? Which answer gives the detail they asked for?",
-        "options": [{"text": "Sweet stuff."}, {"text": "Yes."}, {"text": "Nectar is a sweet liquid that flowers make."}],
+        "options": [{"text": "Sweet stuff."}, {"text": "From flowers."}, {"text": "Nectar is a sweet liquid that flowers make."}],
         "answer": 2,
         "hints": [
           "They asked what nectar means. Which answer explains it?",
@@ -128,7 +128,7 @@
       {
         "type": "choose",
         "say": "Your report is about how bees make honey. Which detail belongs in it?",
-        "options": [{"text": "Bees fan their wings to dry the nectar into thick honey."}, {"text": "My cousin has a red bike."}, {"text": "I had a sandwich for lunch."}],
+        "options": [{"text": "Bees fan their wings to dry the nectar into thick honey."}, {"text": "Some spiders catch bees in their webs."}, {"text": "Bees have five eyes."}],
         "answer": 0,
         "hints": [
           "A relevant detail fits the topic. Which one is about making honey?",

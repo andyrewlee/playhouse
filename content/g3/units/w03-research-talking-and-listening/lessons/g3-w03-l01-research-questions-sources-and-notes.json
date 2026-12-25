@@ -108,7 +108,7 @@
       {
         "type": "choose",
         "say": "The source says: Honeybees make honey from nectar, a sweet liquid they sip from flowers. Which is the best brief note?",
-        "options": [{"text": "honey made from nectar = sweet liquid from flowers"}, {"text": "Honeybees make honey from nectar, a sweet liquid they sip from flowers."}, {"text": "bees are cool"}],
+        "options": [{"text": "honey made from nectar = sweet liquid from flowers"}, {"text": "Honeybees make honey from nectar, a sweet liquid they sip from flowers."}, {"text": "bees, flowers"}],
         "answer": 0,
         "hints": [
           "Brief notes are short and keep only the key words. Which one is shorter than the sentence but keeps the fact?",

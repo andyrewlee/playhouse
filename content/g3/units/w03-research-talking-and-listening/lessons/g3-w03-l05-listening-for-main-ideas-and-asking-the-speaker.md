@@ -14,7 +14,7 @@ About 12 minutes.
 
 - Read Our Backyard Garden to yourself once, so you can give it like a speaker. Your child hears it; they don't read it.
 - Copy the chart onto paper in large print, and draw the garden plan from the drawing idea.
-- An umbrella (a big mixing bowl turned upside down works too), 8 index cards, a sticky note and a pencil.
+- An umbrella (a big mixing bowl turned upside down works too), 8 index cards, a few sticky notes and a pencil.
 - Five question starter cards: "Why did...?", "How did...?", "What happened when...?", "What was the hardest part of...?", "What would you do differently?"
 - For day 2: a short kids' science video, or a family member ready to give a 2 minute talk about something they know well.
 

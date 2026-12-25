@@ -24,7 +24,7 @@ Everyone who wants to plays along and picks a small research question, such as "
 
 **Standards:** SL.3.1.a, SL.3.1.b, SL.3.1.c, SL.3.1.d
 
-**You need:** a short story or chapter everyone reads, sticky notes, the rules poster and talking token, the talk move cards from lesson 4 (two Check, two Link and one Explain for each player), a snack
+**You need:** a short story or chapter everyone reads, sticky notes, the rules poster and talking token, talk move cards like the ones from lesson 4 (write enough for each player to have two Check, two Link and one Explain), a snack
 
 Everyone reads the story ahead and comes with at least two sticky notes; anyone without them sits out the first round and listens. Deal each player their five talk move cards face up. Your child opens by reading the rules poster and asking the first question. Only the token holder speaks. On your turn with the token, you may play one of your cards by using its move, and it counts only if it connects to what the last speaker said (the group gives a thumbs-up or thumbs-down). Interrupting or drifting off the story costs you a card back into your hand. The first player to play all five cards wins, and the Explain card can only be played last, saying how your idea changed or grew. The winner picks the next story.
 

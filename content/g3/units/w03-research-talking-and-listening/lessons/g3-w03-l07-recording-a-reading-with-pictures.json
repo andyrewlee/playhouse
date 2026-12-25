@@ -100,7 +100,7 @@
       {
         "type": "choose",
         "say": "Your recorded report says how many tomatoes, bowls of beans and carrots a garden grew. Which visual display would help listeners most?",
-        "options": [{"text": "A chart or bar graph of what the family picked"}, {"text": "A picture of a race car"}, {"text": "A blank page"}],
+        "options": [{"text": "A chart or bar graph of what the family picked"}, {"text": "A drawing of the family waving"}, {"text": "A page with every word of the report on it"}],
         "answer": 0,
         "hints": [
           "A visual display should show something from the report. What is the report about?",
@@ -111,7 +111,7 @@
       {
         "type": "choose",
         "say": "Your recording will be shared with family. What should you say at the start?",
-        "options": [{"text": "Your full name, your school and your street address"}, {"text": "Your first name and the title of your poem"}, {"text": "Your password"}],
+        "options": [{"text": "Your full name, your school and your street address"}, {"text": "Your first name and the title of your poem"}, {"text": "Your full name and the title of your poem"}],
         "answer": 1,
         "hints": [
           "Recordings can be passed on to other people. Which choice keeps private information private?",

@@ -78,18 +78,18 @@
       {
         "type": "choose",
         "say": "Grandpa says: Groundhogs live off their fat all winter. You're not sure what he means. Which question checks your understanding?",
-        "options": [{"text": "Do you mean the groundhog's body uses the fat it stored, instead of eating food?"}, {"text": "Can we talk about something else?"}, {"text": "Why are you wrong?"}],
+        "options": [{"text": "Do you mean the groundhog's body uses the fat it stored, instead of eating food?"}, {"text": "Did you know that squirrels bury nuts?"}, {"text": "Can we get a pet groundhog?"}],
         "answer": 0,
         "hints": [
           "A question that checks understanding says back what you think the person meant. Which one does that?",
-          "One changes the topic and one is rude. Which one asks Grandpa about his idea?"
+          "Two of them start something new. Which one asks Grandpa about his idea?"
         ],
         "praise": "Yes! Saying it back as a question lets Grandpa tell you if you understood."
       },
       {
         "type": "choose",
         "say": "Mom says: I think storing food is smart, because a chipmunk has a snack whenever it wakes up. Which comment links to what Mom said?",
-        "options": [{"text": "I like snow."}, {"text": "Birds can fly."}, {"text": "I agree with Mom, because the chipmunk doesn't have to go out in the snow to find food."}],
+        "options": [{"text": "I like squirrels, because they are fast."}, {"text": "Geese are smart, because they fly south."}, {"text": "I agree with Mom, because the chipmunk doesn't have to go out in the snow to find food."}],
         "answer": 2,
         "hints": [
           "A linked comment starts from what the other person said. Which one talks about Mom's idea?",
@@ -117,7 +117,7 @@
       {
         "type": "choose",
         "say": "The topic is how animals get through winter. Which question stays on topic?",
-        "options": [{"text": "What is for dessert?"}, {"text": "How do geese know which way to fly?"}, {"text": "Can I play outside later?"}],
+        "options": [{"text": "Can we get a pet chipmunk?"}, {"text": "How do geese know which way to fly?"}, {"text": "Will it snow on my birthday?"}],
         "answer": 1,
         "hints": [
           "Which question is about animals in winter?",
@@ -128,7 +128,7 @@
       {
         "type": "choose",
         "say": "You used to think hibernating animals just sleep. Which shows how your idea changed because of the discussion?",
-        "options": [{"text": "Hibernating is sleeping."}, {"text": "I used to think they just sleep, but now I think it is more than sleep, because their hearts slow down and their bodies get cold."}, {"text": "I don't know."}],
+        "options": [{"text": "Hibernating is sleeping."}, {"text": "I used to think they just sleep, but now I think it is more than sleep, because their hearts slow down and their bodies get cold."}, {"text": "I changed my mind about hibernating."}],
         "answer": 1,
         "hints": [
           "Explaining a changed idea tells what you thought before, what you think now and why. Which one has all three?",
