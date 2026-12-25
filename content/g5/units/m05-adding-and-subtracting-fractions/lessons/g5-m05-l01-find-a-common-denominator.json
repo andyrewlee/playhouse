@@ -92,6 +92,15 @@
         ]
       },
       {
+        "type": "model",
+        "say": "This bar is cut into twelfths. Shade 2/3 of it.",
+        "model": {"kind": "fraction", "parts": 12, "shaded": 8},
+        "hints": [
+          "Split the 12 pieces into 3 equal groups. How many pieces are in each third?",
+          "One third is 4 twelfths. How many twelfths are in two thirds?"
+        ]
+      },
+      {
         "type": "choose",
         "say": "Which number is a common denominator for 1/4 and 1/6?",
         "options": [{"text": "10"}, {"text": "6"}, {"text": "12"}],

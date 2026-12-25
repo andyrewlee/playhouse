@@ -79,6 +79,15 @@
         "show": [{"text": "0"}, {"text": "1/2"}, {"text": "1"}, {"text": "2/5 + 1/2 is about 1"}]
       },
       {
+        "type": "model",
+        "say": "Each small step on this line is one eighth. Put the point at 3/8.",
+        "model": {"kind": "number-line", "from": 0, "to": 1, "parts": 8, "point": 0.375},
+        "hints": [
+          "Count the small steps from 0. How many eighths do you need?",
+          "1/2 is 4 eighths. Is 3/8 just before 1/2 or just after it?"
+        ]
+      },
+      {
         "type": "choose",
         "say": "Is 5/8 closest to 0, 1/2 or 1?",
         "options": [{"text": "0"}, {"text": "1/2"}, {"text": "1"}],
@@ -101,7 +110,7 @@
       {
         "type": "choose",
         "say": "Sam says 2/5 + 1/2 = 3/7. How can you tell fast that Sam is wrong?",
-        "options": [{"text": "3/7 is less than 1/2, but the sum must be more than 1/2"}, {"text": "3/7 has a 7 in it"}, {"text": "3/7 is more than 1"}],
+        "options": [{"text": "3/7 is less than 1/2, but the sum must be more than 1/2"}, {"text": "3/7 is more than 1/2, but the sum must be less than 1/2"}, {"text": "You can only be sure by finding the exact sum"}],
         "answer": 0,
         "hints": [
           "Half of 7 is 3 1/2. Is 3/7 more or less than 1/2?",
