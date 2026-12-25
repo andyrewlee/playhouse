@@ -2,12 +2,14 @@ import { describe, expect, test } from "bun:test"
 import type { Screen } from "@playhouse/curriculum"
 import { COURSE } from "../../course/data"
 import {
+	choicesToRead,
 	ladderLine,
 	lineRowMax,
 	namesToSay,
 	soundCardFor,
 	spokenLine,
 	tilesAreSounds,
+	withChoices,
 } from "./rules"
 
 const choose = (say: string, ...pictures: string[]): Screen => ({
@@ -47,6 +49,41 @@ describe("what the app says aloud", () => {
 			if (s.type === "choose")
 				expect(namesToSay(s).length === 0 || line.length > s.say.length).toBe(true)
 		}
+	})
+
+	test("choices in words are read to a child who can't read yet, and never answer the question", () => {
+		const ask = (say: string, options: object[]) =>
+			({ type: "choose", say, options, answer: 0 }) as unknown as Screen
+		const helper = ask("The bag rips. What do you do?", [
+			{ text: "Help pick them up" },
+			{ text: "Walk away" },
+		])
+		expect(withChoices(helper.say, choicesToRead(helper, "k3"))).toBe(
+			"The bag rips. What do you do? Help pick them up. Walk away.",
+		)
+		expect(choicesToRead(helper, "g2")).toEqual([])
+		const book = ask("Which book was it?", [
+			{ picture: "egg", text: "Book 1" },
+			{ picture: "jump", text: "Book 2" },
+		])
+		expect(choicesToRead(book, "k3")).toEqual(["Book 1", "Book 2"])
+		// numbers of things to count, words to read and sentences to read stay the child's work
+		const groups = [{ picture: "cat", dots: 4 }, { picture: "cat", dots: 6 }, { text: "the same" }]
+		expect(choicesToRead(ask("Which has more?", groups), "k3")).toEqual([])
+		expect(choicesToRead(ask("Find hat.", [{ text: "hat" }, { text: "hot" }]), "k3")).toEqual([])
+		const written = [{ text: "The hen is red." }, { text: "the hen is red" }]
+		expect(choicesToRead(ask("Tap the sentence that is right.", written), "k3")).toEqual([])
+		// an order screen is read as it is shown, not in the right order
+		const order = {
+			type: "order",
+			say: "What comes first?",
+			items: [
+				{ picture: "bread", text: "Get bread" },
+				{ picture: "jam", text: "Put on jam" },
+			],
+		} as unknown as Screen
+		expect(choicesToRead(order, "k2", [1, 0])).toEqual(["Put on jam", "Get bread"])
+		expect(choicesToRead(order, "k2")).toEqual([])
 	})
 
 	test("letters are only called sounds when they are: not in bike, pie or explain", () => {

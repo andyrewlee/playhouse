@@ -57,10 +57,13 @@ import {
 	NEXT_WORD_ROBOT,
 	soundCardFor,
 	spokenLine,
+	withChoices,
+	capChoices,
+	choicesToRead,
 	withAnswer,
 	type Of,
 } from "./rules"
-import { BuildWordTask, OrderTask } from "./SequenceTask"
+import { BuildWordTask, OrderTask, orderOf } from "./SequenceTask"
 import {
 	CheckTime,
 	FinishPlay,
@@ -220,11 +223,32 @@ const say = (props: P, model: M, text: string) =>
 const captionOf = (props: P, model: M, text: string) =>
 	isSoundScreen(screenOf(props, model.index)) ? withoutSoundTokens(text) : text
 
+const seedOf = (props: P, model: M) => seedFrom(`${props.lessonId}/${model.index}`)
+
+/** What a screen says, with its choices read out to a child who can't read them yet. */
+const lineOf = (props: P, model: M) => {
+	const screen = screenOf(props, model.index)
+	const shown =
+		screen.type === "order"
+			? orderOf({ screen, seed: seedOf(props, model) })
+			: screen.type === "choose" || screen.type === "next-word"
+				? capChoices(
+						screen.options.length,
+						[screen.answer].flat(),
+						MAX_CHOICES[props.level as LevelId],
+					)
+				: undefined
+	return withChoices(
+		spokenLine(screen, model.page),
+		choicesToRead(screen as Screen, props.level, shown),
+	)
+}
+
 /** A screen's opening words, the first with a hello. */
 const opening = (props: P, model: M) => {
 	const name = props.name.trim()
 	const hello = model.index === 0 && model.page === 0 && name ? `Hi ${name}! ` : ""
-	return hello + spokenLine(screenOf(props, model.index), model.page)
+	return hello + lineOf(props, model)
 }
 
 /** What a screen says as it opens, and ends the play on the done screen. */
@@ -758,8 +782,7 @@ export const ScreenPlayerNoDeps = Html.component({
 			)
 		},
 		ClickedWhyDone: ($) => $.evolve({ why: null }),
-		ClickedReplay: ($) =>
-			$.run(say($.props, $.model, spokenLine(screenOf($.props, $.model.index), $.model.page))),
+		ClickedReplay: ($) => $.run(say($.props, $.model, lineOf($.props, $.model))),
 		ClickedSound: ($, { id }) => $.run(PlayClip.make({ id })),
 		ClickedNext: ($) => {
 			const { props, model } = $
@@ -919,7 +942,7 @@ export const ScreenPlayerNoDeps = Html.component({
 		const base: TaskBaseProps = {
 			level,
 			max: MAX_CHOICES[level],
-			seed: seedFrom(`${props.lessonId}/${model.index}`),
+			seed: seedOf(props, model),
 			hint: model.hint,
 			solved: model.solved,
 			sound: props.sound,

@@ -19,12 +19,13 @@ import {
 	type UnitWord,
 	type Visual as CourseVisual,
 } from "@playhouse/curriculum"
+import { standsAlone } from "../course/alone"
 import type { GameSpec } from "../engine/gradegames"
 import { makeRng, nearNumbers, randInt, shuffle, type Rng } from "../engine/rng"
 import { generateRounds } from "../engine/rounds"
 import type { Pace, Visual } from "../engine/types"
-import { namesToSay, spokenLine } from "../islands/player/rules"
-import { visualLabel } from "../islands/shared/Pic"
+import { choicesToRead, namesToSay, spokenLine } from "../islands/player/rules"
+import { captionOf, visualLabel } from "../islands/shared/Pic"
 
 /** One thing to get: what is drawn, and what it is called. */
 export interface Item {
@@ -92,6 +93,9 @@ export function wordsOf(visual: Visual): string | null {
 	if (visual.t === "text") return visual.text
 	if (visual.t !== "course") return null
 	const { v } = visual
+	// words that say more than their picture are what the child has to choose by
+	const words = captionOf(v)
+	if (words !== undefined) return words
 	if (v.picture || v.dots !== undefined || v.shape || v.token || v.model) return null
 	return String(v.letter ?? v.numeral ?? v.text ?? "") || null
 }
@@ -164,13 +168,6 @@ export function fromRound(round: PlayRound): Question {
 	}
 }
 
-/**
- * Questions about a picture, a table or a word on the screen before. A game asks a lesson's questions
- * mixed up and on their own, so these can't be answered there.
- */
-const ABOUT_ANOTHER_SCREEN =
-	/you heard\.$|^tap the pictures?\.$|(goes with|for) (the|this) picture\?$|^us(e|ing) the (table|graph|chart|map|diagram)\b|\bin the picture\b|same order as the story/i
-
 /** What the voice says for a question. */
 export const spokenQuestion = (q: Question): string => {
 	if (q.aim !== "pick") return q.say
@@ -186,7 +183,9 @@ export function fromScreens(lesson: CourseLesson): Question[] {
 		if (reads(items) && once(items)) out.push(question)
 	}
 	for (const s of lesson.interactive?.screens ?? []) {
-		if (s.say.length > 160 || (!s.look && ABOUT_ANOTHER_SCREEN.test(s.say))) continue
+		// an equation shows its own fact, whatever story or graph it is about
+		if (s.say.length > 160) continue
+		if (s.type !== "equation" && !standsAlone(lesson, s.say, s.look !== undefined)) continue
 		// A picture the question is about comes along where a game can show one; without it nobody could answer.
 		const look = s.look && ({ t: "course", v: s.look } as const)
 		if (look && s.type !== "equation" && (s.type !== "choose" || Array.isArray(s.answer))) continue
@@ -206,7 +205,7 @@ export function fromScreens(lesson: CourseLesson): Question[] {
 						{
 							aim: "pick",
 							say: s.say,
-							byEar: namesToSay(s).length > 0,
+							byEar: namesToSay(s).length > 0 || choicesToRead(s, lesson.level).length > 0,
 							...(look && { show: look }),
 							choices: options,
 							answer: s.answer,

@@ -526,6 +526,45 @@
 		max-width: none;
 		max-height: 26vh;
 	}
+	/* A picture with the words that go with it, which a child chooses by. */
+	.pic-captioned {
+		display: grid;
+		justify-items: center;
+		align-content: center;
+		gap: 6px;
+		width: 100%;
+	}
+	.pic-captioned > .pic-svg {
+		width: min(100%, 104px);
+	}
+	.pic-captioned > .pic-emoji {
+		font-size: 60px;
+	}
+	.pic-caption {
+		font-size: calc(var(--child-font, 24px) * 0.85);
+		font-weight: 700;
+		line-height: 1.2;
+		text-align: center;
+		text-wrap: balance;
+	}
+	.sp :is(.sp-choices, .sp-tray) .sp-choice:has(.pic-caption) {
+		width: clamp(130px, 42vw, 230px);
+		height: auto;
+		min-height: var(--tap);
+		padding: 8px 10px;
+	}
+	.sp :is(.sp-bin, .sp-spot, .sp-step, .sp-robot-item) > .pic:has(> .pic-captioned) {
+		width: 100%;
+		height: auto;
+	}
+	.sp :is(.sp-spot, .sp-step, .sp-robot-item):has(> .pic > .pic-captioned) {
+		width: clamp(120px, 36vw, 200px);
+		height: auto;
+	}
+	/* Once put away, and where the box has its name already, the picture is enough. */
+	.sp :is(.sp-bin-items, .sp-spot-placed, .sp-slots, .sp-bin:has(.sp-bin-name)) .pic-caption {
+		display: none;
+	}
 	/* A group to count: rows of five, and two groups side by side so they can be matched up. */
 	.pic-group {
 		display: grid;

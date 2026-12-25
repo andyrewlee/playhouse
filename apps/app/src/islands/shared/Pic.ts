@@ -110,6 +110,20 @@ export function barred(text: string): { lead: string; block: string } | undefine
 export const groupOf = (v: Visual): number | undefined =>
 	v.picture && v.dots !== undefined && v.dots > 1 ? v.dots : undefined
 
+/**
+ * The words under a picture: only when they say something the picture doesn't ("Book 1" on an egg).
+ * None for a cat called "cat", so a picture never turns into a reading task by itself.
+ */
+export function captionOf(v: Visual): string | undefined {
+	const drawn = v.picture ?? v.shape
+	const words = v.text?.trim()
+	if (!drawn || !words || groupOf(v)) return undefined
+	const plain = (s: string) => s.toLowerCase().replace(/[-_]+/g, " ")
+	return [drawn, v.picture ? wordFor(v.picture) : drawn].some((s) => plain(s) === plain(words))
+		? undefined
+		: words
+}
+
 /** Words for a visual, for speech and for the button's accessible name. */
 export function visualLabel(v: Visual): string {
 	if (v.text) return v.text
@@ -383,6 +397,15 @@ const PictureGroup = <M>(h: Html.H<M>, name: string, n: number) =>
 
 /** What a course Visual shows, without its frame. */
 const PicInner = <M>(h: Html.H<M>, v: Visual) => {
+	const words = captionOf(v)
+	return words === undefined
+		? PicArt(h, v)
+		: h.span
+				.class("pic-captioned")
+				.children(PicArt(h, v), h.span.class("pic-caption").children(words))
+}
+
+const PicArt = <M>(h: Html.H<M>, v: Visual) => {
 	const scale = v.size !== undefined ? Math.max(0.4, Math.min(1, v.size)) : undefined
 	const many = groupOf(v)
 	if (v.picture && many) return PictureGroup(h, v.picture, many)

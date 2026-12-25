@@ -10,9 +10,10 @@ import {
 	type CourseLesson,
 	type LevelId,
 	type Screen,
+	type Visual,
 } from "@playhouse/curriculum"
 import { isSpoken, SPOKEN_HINTS } from "../../engine/saymark"
-import { visualLabel } from "../shared/Pic"
+import { captionOf, visualLabel } from "../shared/Pic"
 import { spellWithTiles } from "../../engine/phonics"
 import { soundsParentCard, soundTokens } from "../../engine/sounds"
 
@@ -298,9 +299,49 @@ export function namesToSay(screen: Screen): string[] {
 	return names.every((n) => said.includes(n.toLowerCase())) ? [] : names
 }
 
-/** Names as one-word sentences, so speech leaves a gap between them. */
+/** Names as sentences of their own, so speech leaves a gap between them. */
 const sentences = (names: ReadonlyArray<string>) =>
-	names.map((n) => `${n[0]!.toUpperCase()}${n.slice(1)}.`).join(" ")
+	names
+		.map((n) => `${n[0]!.toUpperCase()}${n.slice(1)}${/[.!?]["”']?$/.test(n) ? "" : "."}`)
+		.join(" ")
+
+/** Levels whose children can't be expected to read a choice yet. */
+const READ_TO: ReadonlySet<string> = new Set(["k1", "k2", "k3", "g1"])
+/** Questions that are themselves about reading or writing the choices: hearing them would answer them. */
+const READING_TASK =
+	/\b(reads?|reading|sentences?|capital|period|question mark|spell(s|ed|ing)?|written)\b/i
+
+/**
+ * Choices in words, read to a child who can't read them yet: "Help pick them up. Eat one. Walk away."
+ * None when a choice is only a picture, a number or a single word to read, or when the question says
+ * them itself. An order screen gives its items in the order they are shown, never the right one.
+ */
+export function choicesToRead(
+	screen: Screen,
+	level: string,
+	shown?: ReadonlyArray<number>,
+): string[] {
+	if (!READ_TO.has(level) || READING_TASK.test(screen.say)) return []
+	const all: ReadonlyArray<Visual> =
+		screen.type === "choose" || screen.type === "next-word"
+			? screen.options
+			: screen.type === "order" && shown
+				? screen.items
+				: []
+	const visuals = shown ? shown.flatMap((i) => all[i] ?? []) : all
+	const words = visuals.map((v) => v.text?.trim() ?? "")
+	if (!words.length || !words.every((w) => /[a-z]{2}/i.test(w) && !w.includes("|"))) return []
+	// "Dads hat" and "Dad's hat" sound the same
+	const heard = new Set(words.map((w) => w.toLowerCase().replace(/[^a-z0-9]/g, "")))
+	if (heard.size < words.length) return []
+	const needed = visuals.some((v, i) => captionOf(v) !== undefined || /\s/.test(words[i]!))
+	const said = screen.say.toLowerCase()
+	return needed && !words.every((w) => said.includes(w.toLowerCase())) ? words : []
+}
+
+/** A line with the choices read out after it. */
+export const withChoices = (line: string, choices: ReadonlyArray<string>) =>
+	choices.length ? `${line} ${sentences(choices)}` : line
 
 /** An equation in words: "6 equals 4 plus what", and with the number in it once it is found. */
 export function equationWords(screen: Of<"equation">, solved: boolean): string {

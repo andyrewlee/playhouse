@@ -135,7 +135,7 @@ const sequenceTask = <const Name extends string>(name: Name, seq: Sequence) =>
 // ---------------------------------------------------------------- order
 
 /** The order the tiles are shown in: shuffled by the screen's seed, never already in order. */
-const orderOf = (props: TaskProps) => {
+export const orderOf = (props: Pick<TaskProps, "screen" | "seed">) => {
 	const screen = props.screen as Of<"order">
 	const idx = screen.items.map((_, i) => i)
 	const s = shuffle(makeRng(props.seed), idx)
