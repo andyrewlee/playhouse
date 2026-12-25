@@ -11,6 +11,7 @@ After changing a spec, run `python3 -I tools/worksheets/render.py <id>`.
 import glob
 import multiprocessing
 import os
+import re
 import sys
 import tempfile
 import unittest
@@ -60,11 +61,22 @@ def draw_one(lid):
     return lid, state, too_long, [f"{lid}: {w}" for w in render.WARNINGS]
 
 
+# A picture or map to label is a lesson's second page: packages/printables/src/lesson-labels.ts draws and tests it.
+TO_LABEL = re.compile(r"-(picture|map)-to-label$")
+
+
+def label_pdfs(lid, L):
+    if not L["spec"].get("pages"):
+        return []
+    return [p for p in L["pdfs"] if TO_LABEL.sub("", p[:-4]) + ".pdf" == render.pdf_rel(lid) != p][:1]
+
+
 class Specs(unittest.TestCase):
     def test_every_lesson_has_a_worksheet_and_lists_its_pdf(self):
         self.assertGreater(len(LESSONS), 500)
         bad = [lid for lid, L in LESSONS.items()
-               if len(L["spec"].get("worksheets") or []) != 1 or L["pdfs"] != [render.pdf_rel(lid)]]
+               if len(L["spec"].get("worksheets") or []) != 1
+               or L["pdfs"] != [render.pdf_rel(lid)] + label_pdfs(lid, L)]
         self.assertEqual(bad, [])
 
     def test_one_numbered_item_for_each_practice_problem(self):
@@ -127,7 +139,8 @@ class Pages(unittest.TestCase):
                 lid = os.path.basename(p)[:-4]
                 if lv == "k3" and lid[3] not in "sh":   # content/k3/tools draws Kindergarten's other pages
                     continue
-                if lid not in LESSONS:
+                own = TO_LABEL.sub("", lid)
+                if own not in LESSONS or (own != lid and not label_pdfs(own, LESSONS[own])):
                     stray.append(os.path.relpath(p, render.CONTENT))
         self.assertEqual(stray, [])
 
