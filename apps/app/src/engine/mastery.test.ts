@@ -103,6 +103,20 @@ describe("review boxes", () => {
 		expect(reviewState(b, "skill", "k2")).toMatchObject({ box: 3, due: "2026-11-07" })
 	})
 
+	test("a long-known skill that is missed comes back the next day, then goes on from its lower box", () => {
+		const known = ["09-01", "09-02", "09-03", "09-06", "09-13", "09-27"].map((d) =>
+			row(`2026-${d}`),
+		)
+		const before = reviewState(known, "skill", "g3")
+		expect(before.box).toBe(6)
+		const missed = [...known, row("2026-10-27", { correct: false })]
+		expect(reviewState(missed, "skill", "g3")).toMatchObject({ box: 4, due: "2026-10-28" })
+		expect(reviewState([...missed, row("2026-10-28")], "skill", "g3")).toMatchObject({
+			box: 5,
+			due: "2026-11-11",
+		})
+	})
+
 	test("two misses in a row on separate days drop to box 1 and flag a re-teach", () => {
 		const a = [
 			row("2026-11-01"),

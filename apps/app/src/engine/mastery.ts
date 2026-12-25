@@ -270,6 +270,8 @@ export function reviewState(
 		if (level === "k1" && track[i] !== "secure") gap = Math.min(gap, 14)
 		// Sleep hook: the first review of a new skill is the next day.
 		if (i === 0 && !seed) gap = Math.max(gap, 1)
+		// What was forgotten is learned again the next day. The box only says how long to wait after that.
+		if (!s.correct) gap = 1
 		due = addDays(s.day, gap)
 		lastDay = s.day
 	}
