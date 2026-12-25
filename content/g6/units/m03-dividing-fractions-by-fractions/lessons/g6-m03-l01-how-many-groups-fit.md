@@ -23,7 +23,7 @@ About 10 minutes.
 - **Warm-up:** "How many quarter-cup scoops of rice fill the 1 cup measure? How many would fill all 3 cups in the bowl?" (4, then 12.) This is grade 5 work and should take a minute.
 - **Ask, don't tell:** "Say 3 ÷ (3/4) as a question with the word 'fit'." "Will more than 3 or fewer than 3 scoops fit? Why?" "How do you know you landed exactly on 3?" "What will happen to the number of scoops if we use the 1/4 cup instead of the 3/4 measure?" "Convince me that (3/4) ÷ (1/8) is not 3/32."
 - **If your child is stuck:** Go back to the quarter cups. "How many quarter cups are in 3 cups? How many quarter cups make one 3/4 scoop?" (12 and 3.) Now the question is 12 ÷ 3. If that still doesn't land, color the strips together, one 3/4 group per color, and have your child count the colors and write 3 ÷ (3/4) = 4 and 4 × (3/4) = 3 themselves. Then hand over 2 ÷ (2/5) on a fresh strip.
-- **When they get it right:** "Show me why the quotient counts groups and isn't a length." "What would you say to a friend who thinks dividing always makes a number smaller?" "Make up a division by a fraction whose answer is 5."
+- **When they get it right:** "Show me why the quotient counts groups and isn't a length." "What would you say to a friend who thinks dividing always makes a number smaller?" "Make up a division by a fraction whose answer is 5." If they already know "flip and multiply", say "That works. Show me why with the strips." Lesson 4 comes back to it.
 - **Come back to it:** Two days later, ask "What does 6 ÷ (3/4) ask, and what is the answer?" (How many 3/4s fit in 6? 8.) Next week, ask "How many 3/8-cup scoops fill 2 1/4 cups?" (6.)
 
 ## Day 1: Teach

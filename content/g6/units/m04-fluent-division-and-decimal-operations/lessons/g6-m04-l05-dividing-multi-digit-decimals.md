@@ -71,7 +71,7 @@ About 5 minutes.
 
 ## Day 2: Practice
 
-Copy these onto grid paper. Your child estimates first, makes the divisor whole if it is a decimal, divides, and checks each answer by multiplying. Problems get harder as they go.
+Your child works the printed page, which has grids to divide on (or copies these onto grid paper). They estimate first, make the divisor whole if it is a decimal, divide, and check each answer by multiplying. After 40 minutes, stop and keep the rest for another day. A child who gets 6, 7 and 8 right the first time can go straight to 10.
 
 1. 8.4 ÷ 4
 2. Seven friends split a $36.75 restaurant bill evenly. How much does each one pay?

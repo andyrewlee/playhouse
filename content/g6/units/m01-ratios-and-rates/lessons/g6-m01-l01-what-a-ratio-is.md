@@ -39,9 +39,9 @@ About 10 minutes, mostly counting beans.
 
 ### Step 2. Group: split each plate into twins (9 min)
 
-**Do:** Your child splits Plate A into small groups that look exactly alike, every bean used. Then Plate D, then Plate C.
+**Do:** Your child splits Plate A into the smallest groups they can that look exactly alike, every bean used. Then Plate D, then Plate C.
 
-**Say:** "Every group has to match every other group. No leftovers."
+**Say:** "Every group has to match every other group. No leftovers, and no group you could still split."
 
 **Your child:** A common first try on Plate A is two groups of 2 red and 2 white, with 2 red left over. Ask "Is every bean in a group? Do the groups match?" They land on 2 groups of 3 red and 2 white. Plate D makes 4 of those groups. Plate C makes 2 groups of 2 red and 3 white.
 

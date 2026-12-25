@@ -121,7 +121,7 @@ You play a program that follows only these steps: "1. Read two fractions written
 ## Common mistakes and fixes
 
 - **Flipping the dividend instead of the divisor (Rafael's mistake).** Circle the divisor, the number after the ÷ sign, before doing anything. Estimate first so a wrong answer stands out.
-- **Flipping both fractions.** Ask "Which number are we dividing by?" Only that one becomes its reciprocal. Then check: (2/3) ÷ (3/4) by flipping both gives 9/8, but 9/8 × (3/4) isn't 2/3.
+- **Flipping both fractions.** Ask "Which number are we dividing by?" Only that one becomes its reciprocal. Then check: (2/3) ÷ (3/4) by flipping both gives 2, but 2 × (3/4) is 1 1/2, not 2/3.
 - **Flipping a mixed number as it is: the reciprocal of 1 1/4 written as 1 4/1.** Rewrite it as an improper fraction (5/4) first; its reciprocal is 4/5. Test: 1 1/4 × 4/5 = 1.
 - **Using the rule with no idea why.** Once a day, ask your child to explain one problem with torn strips. If they can't, go back to Step 2.
 

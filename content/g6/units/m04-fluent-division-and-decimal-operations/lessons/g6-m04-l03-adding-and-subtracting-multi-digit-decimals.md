@@ -74,7 +74,7 @@ About 10 minutes.
 
 ## Day 2: Practice
 
-Copy these onto grid paper. Your child estimates first, lines up the decimal points, solves, and checks each answer with the opposite operation. Problems get harder as they go.
+Your child works the printed page, which has grids to write in (or copies these onto grid paper). They estimate first, line up the decimal points, solve, and check each answer with the opposite operation. Problems get harder as they go.
 
 1. A tomato seedling is 6.45 cm tall. It grows 3.8 cm in a week. How tall is it now?
 2. 17.09 + 4.926

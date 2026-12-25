@@ -69,7 +69,7 @@ About 10 minutes.
 
 ## Day 2: Practice
 
-Copy these onto grid paper. Your child estimates first, divides, and checks each answer by multiplying. For the stories, they also say what the remainder means. Problems get harder as they go.
+Your child works the printed page, which has grids to divide on (or copies these onto grid paper). They estimate first, divide, and check each answer by multiplying. For the stories, they also say what the remainder means. After 40 minutes, stop and keep the rest for another day. A child who gets 5, 6 and 7 right the first time can go straight to 9 and 10.
 
 1. 936 ÷ 12
 2. 1,488 ÷ 31

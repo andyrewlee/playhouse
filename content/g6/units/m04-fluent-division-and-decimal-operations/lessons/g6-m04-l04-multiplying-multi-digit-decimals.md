@@ -77,7 +77,7 @@ About 10 minutes.
 
 ## Day 2: Practice
 
-Copy these onto grid paper. Your child estimates first, multiplies, places the decimal point by counting places, and checks it against the estimate. Problems get harder as they go.
+Your child works the printed page, which has grids to write in (or copies these onto grid paper). They estimate first, multiply, place the decimal point by counting places, and check it against the estimate. Problems get harder as they go.
 
 1. 0.7 × 0.8
 2. Each of 4 suitcases weighs 5.3 kg. How much do they weigh together?

@@ -77,7 +77,7 @@ About 10 minutes.
 
 **Say:** "Now: how long to mow 10 lawns? Which of your two rates gets you there in one step?"
 
-**Your child:** "Hours per lawn: 10 × 1 3/4 = 17 1/2 hours." If they use 4/7 and get stuck, say "The question asks for hours. Which rate has hours on top?" Then come back to the granola: "Was your first pick right? What would you tell someone at the store tomorrow?"
+**Your child:** "Hours per lawn: 10 × 1 3/4 = 17 1/2 hours." If they use 4/7 and get stuck, say "The question asks for hours. Which rate has hours on top?" A table works too: 14 hours is 8 lawns, and 3 1/2 more hours is 2 more. Then come back to the granola: "Was your first pick right? What would you tell someone at the store tomorrow?"
 
 ## Day 2: Practice
 

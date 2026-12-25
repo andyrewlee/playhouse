@@ -74,7 +74,7 @@ About 10 minutes.
 
 **Do:** Put out the receipt or the jacket card.
 
-**Say:** "The $60 jacket is 35% off. How much do you save, and what do you pay? Then find a 15% tip on our receipt."
+**Say:** "The $60 jacket is 35% off. How much do you save, and what do you pay? Then find a 15% tip on our receipt. Round the bill to the nearest dollar first."
 
 **Your child:** "10% is $6, so 30% is $18, and 5% is $3. I save $21 and pay $39." A common slip is answering $21 when the question asks what you pay. Ask "Is $21 what leaves your wallet, or what stays in it?" For the tip: "10% of the bill, plus half of that."
 

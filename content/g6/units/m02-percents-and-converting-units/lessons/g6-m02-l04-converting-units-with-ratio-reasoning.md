@@ -49,7 +49,7 @@ About 10 minutes.
 
 **Say:** "Your height is 57 inches. How many feet is that, as one decimal number?"
 
-**Your child:** Many write "4.9 feet", reading 4 feet 9 inches like a decimal. Ask "How many inches make 1 foot? Is 9 inches nine tenths of a foot?" Using the table: 48 inches is 4 feet, and 9 inches is 9/12 = 3/4 foot, so 57 inches is 4.75 feet. Or 57 ÷ 12 = 4.75.
+**Your child:** Many write "4.9 feet", reading 4 feet 9 inches like a decimal. Ask "How many inches make 1 foot? Is 9 inches nine tenths of a foot?" Using the table: 48 inches is 4 feet, and 9 inches is 9/12 = 3/4 foot, so 57 inches is 4.75 feet. Or 57 ÷ 12 = 4.75. With a height such as 58 inches the decimal never ends (4.8333...). That's no mistake: write 4.83, or "4 and 10/12 feet".
 
 **Do:** Write it with units: 57 in ÷ 12 in per ft = 4.75 ft. Then go the other way: "Our door is about 7 feet tall. How many inches?" (7 × 12 = 84.) Measure the door to check.
 

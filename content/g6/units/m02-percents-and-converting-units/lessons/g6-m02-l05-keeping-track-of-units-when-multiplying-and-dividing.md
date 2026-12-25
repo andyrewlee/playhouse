@@ -37,7 +37,7 @@ About 10 minutes.
 
 ### Step 2. Time it: walk the 10-meter path (8 min)
 
-**Do:** Your child walks the taped path at a normal pace while you time it. Do it three times and write the seconds in a table.
+**Do:** Your child walks the taped path at a normal pace while you time it. Do it three times and write the seconds in a table. If you did this walk in the last unit, let them hop, creep or walk backward this time.
 
 **Say:** "How far did you go, and how long did it take? Say both with their units."
 

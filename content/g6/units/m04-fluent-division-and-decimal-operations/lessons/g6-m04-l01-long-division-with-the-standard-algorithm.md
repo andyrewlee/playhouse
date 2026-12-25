@@ -71,7 +71,7 @@ About 10 minutes.
 
 ## Day 2: Practice
 
-Copy these onto grid paper. Your child estimates first, divides with long division, and checks each answer by multiplying. Problems get harder as they go.
+Your child works the printed page, which has grids to divide on (or copies these onto grid paper). They estimate first, divide with long division, and check each answer by multiplying. A times table beside the page is fine. Ten is a lot of long division: after 40 minutes, stop and keep the rest for another day. A child who gets 5, 6 and 7 right the first time can go straight to 10.
 
 1. 852 ÷ 3
 2. 4,375 ÷ 5

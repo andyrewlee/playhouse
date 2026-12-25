@@ -37,7 +37,7 @@ About 10 minutes.
 
 ### Step 2. Pack: try different numbers of bags (10 min)
 
-**Do:** Your child tries real bag counts with the cups. Start with 2 cups, then 3, 4, 5 and 6. For each try, they deal the beans out one at a time, then the pasta, and say whether anything is left over.
+**Do:** Your child tries real bag counts with the cups. Start with 2 cups, then 3, 4, 5 and 6. For each try, they deal the beans out one at a time, then the pasta, and say whether anything is left over. A child who can divide it in their head may skip the dealing and tell you what goes in each bag.
 
 **Say:** "Does 4 bags work? Deal them out and see."
 

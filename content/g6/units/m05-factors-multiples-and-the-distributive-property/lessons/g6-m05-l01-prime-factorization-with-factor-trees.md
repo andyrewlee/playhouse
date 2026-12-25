@@ -10,7 +10,7 @@ In grade 4 your child found factor pairs and sorted numbers into prime and compo
 
 ## Prep
 
-About 10 minutes.
+About 10 minutes, and 10 more for the game pieces, which can wait.
 
 - Count 60 pieces of dry pasta into a bowl.
 - Write 51, 53, 57 and 91 on four index cards for the opening bet.
@@ -106,6 +106,7 @@ The app game has your child sort primes and finish trees the way the pasta piles
 
 ## If your child needs more support
 
+- Put a times table beside the page. This lesson is about splitting numbers, not about remembering facts.
 - Keep the pasta out for numbers up to 40, writing each split in words before drawing the tree.
 - Use the ladder version: always split off the smallest prime that works (2, then 3, 5, 7), so the tree grows down one side.
 - Start with numbers that have only two or three primes (15, 21, 28, 45) before 48 or 72.

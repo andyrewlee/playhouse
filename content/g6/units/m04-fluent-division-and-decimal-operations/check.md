@@ -4,7 +4,7 @@
 
 Do the check after lesson 5, on a day when your child is rested. It takes about 45 minutes, one-on-one, and works well split over two days (items 1 to 6, then items 7 to 12).
 
-- Call it a game: "Let's see how fast and how accurate you've gotten."
+- Call it a challenge: "Let's see how much division and decimal work you can do on paper now." It isn't a race.
 - Have on the table: grid paper, a pencil and scrap paper. No calculator. Your child may estimate, list multiples or draw place-value columns for any item.
 - Read each item in your own voice and write the numbers down for your child. You can repeat it once. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the estimate, check or reason the item asks for) or **Not yet**.

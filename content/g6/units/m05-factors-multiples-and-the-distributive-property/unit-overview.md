@@ -36,10 +36,6 @@ Everything is household or paper. Keep the cards in an envelope for the whole un
 - A wall calendar or a printed month page
 - Tape
 - A die
-- About 15 dimes and 25 pennies (or paper slips marked 10¢ and 1¢)
-- A wall calendar or a printed month page
-- Tape
-- A die
 
 ## How you'll know it's working
 
