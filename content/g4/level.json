@@ -1471,6 +1471,114 @@
         "D2.Civ.8.3-5",
         "D2.His.4.3-5"
       ]
+    },
+    {
+      "id": "g4-ready-157",
+      "prompt": "Give your child The Ice Harvest, The Card in the Window, The Machine That Makes Cold and Questions to Answer on Your Own (in the readiness check guide). They read all three and answer in writing, with no help. Question 1: 'What is The Ice Harvest mostly about? Which sentence is the best proof?'",
+      "lookFor": "Part A: B, how people turned winter ice into something they could keep and sell. Part B: C, the sentence about ice cut in January that was still frozen in August. Both right is Got it; Part A alone is Getting there. Tudor and the danger are only parts of the text.",
+      "ifNotYet": "Go back to Grade 4 unit R02, lesson 2 (Main idea, key details and summary). Read one page of any fact book, each write what it is mostly about in one line, and then hunt for the sentence that proves it.",
+      "standards": [
+        "RI.4.2",
+        "RI.4.1",
+        "RI.4.10"
+      ]
+    },
+    {
+      "id": "g4-ready-158",
+      "prompt": "On their own, in writing. Question 2: 'What does insulated mean in The Ice Harvest? What does Rose mean when she says July ate it up?'",
+      "lookFor": "Part A: A, kept the heat away from. The clue is the rest of the sentence: the summer heat could hardly reach the ice. Part B: D, the heat of July melted the ice fast. The clue is that they needed 50 pounds in July but only 25 in cool weather. One of the two right is Getting there.",
+      "ifNotYet": "Go back to unit L02, lesson 1 (Context clues: definitions, examples and restatements). When you meet a new word this week, cover it, read the sentence before and after, and guess before you look it up.",
+      "standards": [
+        "RI.4.4",
+        "L.4.4.a",
+        "L.4.5.a"
+      ]
+    },
+    {
+      "id": "g4-ready-159",
+      "prompt": "On their own, in writing. Question 3: 'How does Rose feel about the end of the icebox days? Copy one sentence that shows it, and explain how it shows it.'",
+      "lookFor": "Rose has two feelings: happy for her mother, and sad, or missing something, for herself. A sentence that fits is 'But the next morning I stood at the front window anyway, and I watched Mr. Bell's wagon go by without stopping.' It shows that Rose misses the iceman, though the text never says so. An answer with only 'happy' or only 'sad' is Getting there.",
+      "ifNotYet": "Go back to unit R02, lesson 1 (Details, examples and inferences in information texts). Read a short true story and ask 'How do you know?' after each feeling your child names, until they point to a sentence.",
+      "standards": [
+        "RI.4.1",
+        "RI.4.3"
+      ]
+    },
+    {
+      "id": "g4-ready-160",
+      "prompt": "On their own, in writing. Question 4: 'About how many more homes out of every 100 had an electric refrigerator in 1940 than in 1930? Give two reasons why so few families had one before 1930.'",
+      "lookFor": "About 36 more (44 minus 8). Two of these reasons: they cost a lot (some cost more than a new Ford car), they were noisy, many homes had no electricity. The number and one reason is Getting there.",
+      "ifNotYet": "Go back to unit R02, lesson 7 (Reasons, evidence and graphs). Find a table or a graph in a book or on a food box, and ask one question the picture answers and one that only the words answer.",
+      "standards": [
+        "RI.4.7",
+        "RI.4.1"
+      ]
+    },
+    {
+      "id": "g4-ready-161",
+      "prompt": "On their own, in writing. Question 5: 'Write one thing that both The Card in the Window and The Machine That Makes Cold tell you. Then write one thing that only Rose could tell you, and say why.'",
+      "lookFor": "Both: for example, families no longer had to shop so often, or the people who sold ice lost customers (Mr. Bell's wagon goes by without stopping). Only Rose: something she lived through, such as the taste of a sliver of ice, forgetting the pan, or her mother singing. The reason: she was there, and the other writer tells about the whole country from the outside.",
+      "ifNotYet": "Go back to unit R02, lesson 6 (Firsthand and secondhand accounts). Each of you writes three sentences about the same family day, one as somebody who was there and one as a reporter, and compare what each one can tell.",
+      "standards": [
+        "RI.4.6",
+        "RI.4.9"
+      ]
+    },
+    {
+      "id": "g4-ready-162",
+      "prompt": "On their own, in writing. Question 6: 'Tudor's ice melted in Martinique in 1806, but his ice reached India in 1833. Why did it work the second time? Use two details from the text.'",
+      "lookFor": "Two or three sentences with two details, such as: he tested better ways to pack ice, and he built icehouses in hot cities, which Martinique didn't have. A strong answer adds that the ice was packed so the heat could hardly reach it. One detail, or two details with no sentence that answers why, is Getting there.",
+      "ifNotYet": "Go back to unit R02, lesson 5 (What happened and why). Take one thing that went wrong this week and then went right, and write two sentences that begin 'The first time' and 'The second time'.",
+      "standards": [
+        "RI.4.3",
+        "RI.4.1",
+        "W.4.9.b"
+      ]
+    },
+    {
+      "id": "g4-ready-163",
+      "prompt": "Give your child Your Writing Task (in the readiness check guide). They plan, type and check the piece in one sitting, with no help. Score the ideas and order from 4 to 1, with the scoring guide and the samples beside you.",
+      "lookFor": "4 or 3 is Got it: an opening that says what the piece is about, one job for each paragraph, an order that makes sense, linking words and an ending. 2 is Getting there: the topic is clear, but the piece wanders, or the opening or ending is missing. 1 is Not yet.",
+      "ifNotYet": "Go back to unit W01, lesson 4 (Introducing a topic, paragraphs and sections) and lesson 6 (Linking ideas and concluding an informative piece). Cut a printed article into paragraphs, mix them up, and put them back in order, saying each one's job.",
+      "standards": [
+        "W.4.2.a",
+        "W.4.2.c",
+        "W.4.2.e",
+        "W.4.4"
+      ]
+    },
+    {
+      "id": "g4-ready-164",
+      "prompt": "Read the same piece again. Score the facts from the texts from 4 to 1, with the scoring guide and the samples beside you.",
+      "lookFor": "4 or 3 is Got it: true facts from at least two of the texts, in your child's own words, some of them explained, and at least one with the name of the text it came from. 2 is Getting there: true facts in a list, or no sign of where they came from, or all from one text. 1 is Not yet: one or two facts, wrong facts or copied sentences.",
+      "ifNotYet": "Go back to unit W01, lesson 5 (Developing a topic with details, quotations and precise words) and unit W03, lesson 2 (Sorting notes and listing sources). Take three facts and write one sentence after each that begins 'This shows' or 'That is why'.",
+      "standards": [
+        "W.4.2.b",
+        "W.4.8",
+        "W.4.9.b"
+      ]
+    },
+    {
+      "id": "g4-ready-165",
+      "prompt": "Read the piece a third time, only for sentences, capitals, punctuation and spelling. Score it 2, 1 or 0 with the scoring guide.",
+      "lookFor": "2 is Got it: most sentences are complete, with capitals and end marks, and Grade 4 words are mostly right. A few slips are fine in a first draft written alone. 1 is Getting there: several run-ons, fragments or misspelled words. 0 is Not yet.",
+      "ifNotYet": "Go back to unit L01, lesson 1 (Complete sentences: fixing fragments and run-ons) and lesson 6 (Confused words and checking spelling). Read the piece aloud together and stop at every place where your voice stops. Is there an end mark?",
+      "standards": [
+        "L.4.1.f",
+        "L.4.2.a",
+        "L.4.2.d"
+      ]
+    },
+    {
+      "id": "g4-ready-166",
+      "prompt": "Look at how the piece was made: the plan, the typing and the time. Did your child plan first, type the whole piece in one sitting, and go back to fix something?",
+      "lookFor": "A plan on paper, even a few words. At least one full page typed, about 250 words with double spacing, in one sitting of about 75 minutes. At least one thing changed while reading it over. A typed piece of half a page, or a full page that needed a second day, is Getting there.",
+      "ifNotYet": "Go back to unit W02, lesson 7 (Typing a page, publishing and writing together online). Type for 10 minutes, three days a week. Once a week, plan for 5 minutes and write for 20 about something your child has just read.",
+      "standards": [
+        "W.4.6",
+        "W.4.10",
+        "W.4.5"
+      ]
     }
   ]
 }

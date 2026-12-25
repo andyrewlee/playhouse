@@ -1,6 +1,7 @@
 /** The school-year planner (packages/curriculum year.ts) over the real course. */
 import { describe, expect, test } from "bun:test"
 import {
+	ALONE_DAY,
 	childTracks,
 	doneKeys,
 	entryName,
@@ -141,7 +142,11 @@ describe("the year-end check", () => {
 					? [`${l.id}-ready:check`]
 					: l.id === "k3"
 						? [...days("math", 2), ...days("english", 2), ...days("world", 2)]
-						: [...days("math", 3), ...days("english", 4), ...days("world", 2)],
+						: [
+								...days("math", 3),
+								...days("english", ALONE_DAY.has(l.id) ? 5 : 4),
+								...days("world", 2),
+							],
 			)
 			expect(l.readiness.length).toBeGreaterThan(0)
 			// Each part comes after the last lesson and check of its own subject.
