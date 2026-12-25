@@ -88,13 +88,13 @@
       },
       {
         "type": "build",
-        "say": "Put two apples in the bowl.",
+        "say": "Put two apples on the plate.",
         "hints": [
           "Hmm, let's try again.",
-          "One apple is in. One more!",
-          "Watch: one, two. Now you put two in."
+          "One apple is on. One more!",
+          "Watch: one, two. Now you put two on."
         ],
-        "praise": "One, two. You put two apples in the bowl!",
+        "praise": "One, two. You put two apples on the plate!",
         "parentCard": "After your child drags, ask: How many apples?",
         "target": 2,
         "container": "plate",

@@ -56,6 +56,7 @@
       {
         "type": "choose",
         "say": "Tap its twin.",
+        "look": {"picture": "apple"},
         "hints": [
           "Hmm, let's look again.",
           "Look at the apple. Which one looks just like it?",
@@ -70,6 +71,7 @@
       {
         "type": "choose",
         "say": "Tap its twin.",
+        "look": {"picture": "dog"},
         "hints": [
           "Hmm, let's look again.",
           "Look at the dog. Find another dog.",
@@ -98,6 +100,7 @@
       {
         "type": "choose",
         "say": "Tap its twin.",
+        "look": {"shape": "star"},
         "hints": [
           "Hmm, let's look again.",
           "Which one has the same pointy shape?",

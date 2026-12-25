@@ -85,11 +85,11 @@
       },
       {
         "type": "choose",
-        "say": "Who is on the log?",
+        "say": "Who was on the log?",
         "hints": [
           "Hmm, let's look again.",
-          "Look at the log. Who is sitting there?",
-          "It's the frog! Watch. Now you tap the frog."
+          "Think of the log. Who was sitting there? Did it hop or purr?",
+          "It was the frog! Now you tap the frog."
         ],
         "praise": "You found the frog sitting on the log.",
         "parentCard": "Expand: Yes, a green frog on a log.",
@@ -107,10 +107,10 @@
         "say": "Where was the owl? Tap the place.",
         "hints": [
           "Hmm, let's look again.",
-          "Look up high. Where is the owl?",
-          "The owl is in the tree. Now you tap it."
+          "The owl was up high. Which one is tall?",
+          "The owl was in the tree. Now you tap it."
         ],
-        "praise": "Yes! The owl is up in the tree.",
+        "praise": "Yes! The owl was up in the tree.",
         "parentCard": "Ask: Is the owl high or low?",
         "options": [{"picture": "tree"}, {"picture": "log"}],
         "answer": 0
@@ -131,7 +131,7 @@
         "type": "choose",
         "say": "Where does Duck swim? Tap the place.",
         "hints": [
-          "Look at the picture. Is Duck in the water?",
+          "Think of Duck swimming. Was Duck wet or dry?",
           "Ducks swim in water. Which one has water?",
           "Duck swims in the pond. Tap the water."
         ],

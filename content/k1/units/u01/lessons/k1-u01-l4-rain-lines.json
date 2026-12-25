@@ -100,7 +100,7 @@
         ],
         "praise": "You pulled the raindrop from the top all the way down!",
         "parentCard": "Ask: Did the rain go up or down?",
-        "items": [{"picture": "water", "name": "the water"}],
+        "items": [{"picture": "raindrop", "name": "the raindrop"}],
         "spots": [{"picture": "flower", "name": "the flower"}],
         "answer": [0]
       },
@@ -109,12 +109,12 @@
         "say": "Another raindrop! Pull it down.",
         "hints": [
           "Hmm, let's try again.",
-          "Start at the cloud. The plant is at the bottom.",
+          "Start at the raindrop. The plant is at the bottom.",
           "Watch it slide down. Now you do it!"
         ],
         "praise": "Top to bottom. The little plant got a drink!",
         "parentCard": "Say with your child: Start at the top. Pull down.",
-        "items": [{"picture": "water", "name": "the water"}],
+        "items": [{"picture": "raindrop", "name": "the raindrop"}],
         "spots": [{"picture": "sprout", "name": "the sprout"}],
         "answer": [0]
       },
@@ -122,7 +122,7 @@
         "type": "say-aloud",
         "say": "Tell your grown-up about your rain.",
         "hints": [
-          "Look at your rain again.",
+          "Think about your rain.",
           "What did your rain fall on?",
           "My rain fell on a flower. Now you tell."
         ],

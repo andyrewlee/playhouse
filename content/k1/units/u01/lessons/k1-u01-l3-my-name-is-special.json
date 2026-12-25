@@ -99,6 +99,7 @@
       {
         "type": "say-aloud",
         "say": "Point to your first letter. Say it together.",
+        "look": {"text": "{{child_name}}"},
         "hints": [
           "Let's look at your name again.",
           "Find the very first letter.",
