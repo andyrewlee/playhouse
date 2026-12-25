@@ -69,7 +69,7 @@ Five minutes. Before your child comes to the table, stick a note on the fridge t
 
 ### Step 5. Read: fix the fridge note (2 min)
 
-**Do:** Your child writes the fridge note again on a fresh sticky note, the right way: I like the pig. They read it back and stick it over the squashed one.
+**Do:** Your child writes the fridge note again on a fresh sticky note, the right way: I like the pig. They read it back and stick it over the squashed one. If their hand is tired from Step 4, they tell you every fix and you write.
 
 > **Say:** “You're the fixer. What does a sentence start with? What about the word I? Where do the spaces go?”
 

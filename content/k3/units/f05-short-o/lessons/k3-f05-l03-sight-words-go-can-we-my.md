@@ -75,7 +75,7 @@ Five minutes. On a sheet of paper, write dog in big letters with go right under 
 
 ### Step 6. Quick check: twelve cards to reach me (2 min)
 
-**Do:** Your child stands across the room from you. Hold up each of the 12 snap word cards. If they read it in a snap, they take one step toward you while you hold up the green circle. If they pause or miss, hold up the red circle: they stay put.
+**Do:** Your child stands across the room from you, no more steps away than the words you think they know, so they can get there. Hold up each of the 12 snap word cards. If they read it in a snap, they take one step toward you while you hold up the green circle. If they pause or miss, hold up the red circle: they stay put.
 
 > **Say:** "Read it to move! Can you reach me before the cards run out?"
 

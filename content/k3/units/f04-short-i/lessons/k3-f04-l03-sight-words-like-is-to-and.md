@@ -31,13 +31,13 @@ Five minutes. Write like, is, to and and on index cards in big letters, with roo
 
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them.*
 
-### Step 1. Review sounds: guess how many times "the" is on a page (3 min)
+### Step 1. Review sounds: which word wins, the or a? (3 min)
 
-**Do:** Flash I, a, the and see. Then open the picture book to a busy page. Your child guesses how many times the word the is on it, and you write their guess down. They slide their finger along each line and tap every the while you make a tally.
+**Do:** Flash I, a, the and see. Then open the picture book to a busy page. Two words are racing on it: the and a. Your child picks the one they think will win. Then they slide a finger along each line and tap every the and every a while you tally both.
 
-> **Say:** “How many times do you think the hides on this page? Guess first. ... Now find them all.”
+> **Say:** “Which word is on this page more, the or a? Pick your winner. ... Now find them all.”
 
-**Your child says or does:** A wild guess like 2 or 100. They may tap then or they: "Look past the e. Is there more? Then it's a different word." When you count up: "Books are full of snap words like the. Today you get four more."
+**Your child says or does:** "The! ... No, a is catching up!" They may tap then or they: "Look past the e. Is there more? Then it's a different word." When you count up: "Books are full of snap words like the. Today you get four more."
 
 ### Step 2. New today: map is and to with dots and hearts (3 min)
 
