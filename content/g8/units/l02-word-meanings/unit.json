@@ -44,7 +44,7 @@
     },
     {
       "id": "g8-l02-check-05",
-      "prompt": "Show the entrance and brief entries from lesson g8-l02-l03. Say: 'The dancers will entrance the crowd. How do you say entrance, and what part of speech is it? Then: The lawyer handed the judge a brief. Which meaning of brief fits, and what in the entry helped you choose?'",
+      "prompt": "Show the entrance and brief entries from lesson g8-l02-l03. Say: 'The puppet show will entrance even the teenagers. How do you say entrance, and what part of speech is it? Then: She spent all weekend writing a brief for the judge. Which meaning of brief fits, and what in the entry helped you choose?'",
       "lookFor": "en-TRANS, a verb, meaning to fill with wonder. The noun meaning with the label Law: a written document that gives a lawyer's argument to a court. Your child decides the job first and uses the subject label.",
       "ifNotYet": "Revisit g8-l02-l03. Play Stress switch from that lesson for about a week, always naming the job before saying the word, then redo this standard's items on a new day.",
       "standards": ["L.8.4.c"],
@@ -71,8 +71,8 @@
     },
     {
       "id": "g8-l02-check-08",
-      "prompt": "Say: 'Explain why the Rosetta Stone was the key to reading hieroglyphs. Use the words inscription, decipher and significant.'",
-      "lookFor": "The stone's inscription said the same thing in three scripts, including Greek, which scholars could read. Comparing names helped Champollion decipher the hieroglyphs. The discovery was significant because scholars could then read thousands of Egyptian texts. All three words are used correctly.",
+      "prompt": "Say: 'Suppose a farmer digs up a stone that has the same message carved twice, once in a script nobody can read and once in Latin, which scholars can read. Explain how scholars could use the stone and why the find would matter. Use the words inscription, decipher and significant.'",
+      "lookFor": "The inscription gives the same message in two scripts. Scholars could read the Latin first, then match names and words to decipher the unknown script, as they did with the Rosetta Stone. The find would be significant because they could then read other texts in that script. All three words are used correctly.",
       "ifNotYet": "Revisit g8-l02-l04. Play Academic word talk show from that lesson for about a week, then redo this standard's items on a new day.",
       "standards": ["L.8.6"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
