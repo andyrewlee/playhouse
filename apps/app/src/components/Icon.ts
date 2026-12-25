@@ -39,19 +39,25 @@ export const Icon = <M>(
 	options: { readonly size?: number; readonly label?: string } = {},
 ) => {
 	const size = String(options.size ?? 20)
-	return h.svg
-		.attrs({
-			viewBox: "0 0 24 24",
-			width: size,
-			height: size,
-			fill: name === "play" ? "currentColor" : "none",
-			stroke: "currentColor",
-			"stroke-width": "1.8",
-			"stroke-linecap": "round",
-			"stroke-linejoin": "round",
-			...(options.label ? { role: "img", "aria-label": options.label } : { "aria-hidden": "true" }),
-		})
-		.children(h.path.attrs({ d: ICONS[name] }))
+	return (
+		h.svg
+			.attrs({
+				viewBox: "0 0 24 24",
+				width: size,
+				height: size,
+				fill: name === "play" ? "currentColor" : "none",
+				stroke: "currentColor",
+				"stroke-width": "1.8",
+				"stroke-linecap": "round",
+				"stroke-linejoin": "round",
+				...(options.label
+					? { role: "img", "aria-label": options.label }
+					: { "aria-hidden": "true" }),
+			})
+			// beside a long line it keeps its size
+			.style({ flex: "none" })
+			.children(h.path.attrs({ d: ICONS[name] }))
+	)
 }
 
 /** The app's mark: a playhouse in a rounded square. Drawn, so it is the same on every device. */

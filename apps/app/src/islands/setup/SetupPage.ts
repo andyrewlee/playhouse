@@ -411,7 +411,7 @@ function StartStep(h: Html.H<SetupPageMessage>, model: SetupPageModel, known: bo
 					.children("Try the quick check"),
 				Button(h, { tone: "primary", emphasis: "soft", size: "lg" })
 					.on("click", SetupPageMessage.ClickedStartAtBeginning())
-					.children(`Start at the beginning of ${levelName(model.level)}`),
+					.children(`Start ${levelName(model.level)} at week 1`),
 			),
 		)
 }

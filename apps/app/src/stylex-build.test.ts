@@ -75,6 +75,6 @@ describe.skipIf(QUICK)("StyleX in the builds", () => {
 		// Kept as written: the minifier's stand-in for older browsers ignores the theme on <html>.
 		expect(vars.get("--primary")?.[0]).toMatch(/^light-dark\(#[0-9a-f]+,\s*#[0-9a-f]+\)$/)
 		expect(css).not.toContain("--lightningcss-light")
-		expect(vars.get("--type-meta")).toEqual(["12px"])
+		expect(vars.get("--type-meta")).toEqual(["0.75rem"])
 	})
 })

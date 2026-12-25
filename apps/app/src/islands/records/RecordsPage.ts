@@ -87,7 +87,7 @@ const styles = stylex.create({
 	newPage: { breakBefore: { default: null, [PRINT]: "page" } },
 	year: { maxWidth: 220, marginBlock: 12 },
 	numbers: { display: "flex", flexWrap: "wrap", columnGap: 40, rowGap: 12, marginBlock: 16 },
-	number: { fontSize: 26, fontWeight: 600, display: "block", lineHeight: 1.2 },
+	number: { fontSize: "1.625rem", fontWeight: 600, display: "block", lineHeight: 1.2 },
 	form: {
 		display: "grid",
 		gridTemplateColumns: { default: "2fr 1fr 1fr 1fr", "@media (max-width: 720px)": "1fr" },
@@ -304,7 +304,7 @@ export const RecordsPageNoDeps = Html.component({
 					},
 					{
 						key: "lessons",
-						heading: "Lessons done",
+						heading: "Lessons",
 						numeric: true,
 						cell: (r) => `${r.lessons} of ${r.unit.lessons.length}`,
 					},

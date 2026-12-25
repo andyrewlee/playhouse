@@ -96,7 +96,7 @@ const styles = stylex.create({
 	},
 	stat: { display: "flex", flexDirection: "column", gap: 2 },
 	num: {
-		fontSize: 24,
+		fontSize: "1.5rem",
 		fontWeight: 600,
 		lineHeight: 1.1,
 	},

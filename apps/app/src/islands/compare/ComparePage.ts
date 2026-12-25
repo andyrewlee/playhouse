@@ -149,7 +149,7 @@ const styles = stylex.create({
 	letter: { color: color.muted, fontWeight: weight.semibold },
 	row: { display: "flex", flexWrap: "wrap", gap: space.md, alignItems: "center" },
 	scores: { display: "flex", flexWrap: "wrap", columnGap: 48, rowGap: 12, marginBlock: space.xl },
-	number: { fontSize: 32, fontWeight: 600, display: "block", lineHeight: 1.2 },
+	number: { fontSize: "2rem", fontWeight: 600, display: "block", lineHeight: 1.2 },
 	missed: {
 		borderTopWidth: 1,
 		borderTopStyle: "solid",

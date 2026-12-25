@@ -84,6 +84,6 @@ export const type = stylex.defineVars({
 	 */
 	"--type-child": '"Andika", "Inter Variable", system-ui, sans-serif',
 	"--type-mono": 'ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace',
-	"--type-meta": "12px",
-	"--type-control": "13px",
+	"--type-meta": "0.75rem",
+	"--type-control": "0.8125rem",
 })

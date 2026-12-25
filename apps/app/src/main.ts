@@ -2,9 +2,11 @@ import "@playhouse/ui/tokens"
 import "./styles.css"
 import "./parent/parent.css"
 import { keepUp, openAccount } from "./account/Account"
+import { growWithText } from "./components/textSize"
 import { registerServiceWorker } from "./pwa/register"
 import { startAgainWhenStale } from "./pwa/stale"
 
+growWithText()
 const root = document.getElementById("root")
 if (root) {
 	startAgainWhenStale()

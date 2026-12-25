@@ -103,15 +103,15 @@ const TWO = "@media (min-width: 720px)"
 const styles = stylex.create({
 	card: { marginBottom: 20, padding: { default: 16, [TWO]: 24 } },
 	head: { display: "flex", flexWrap: "wrap", justifyContent: "space-between", columnGap: 16 },
-	title: { fontSize: 18, marginTop: 0, marginInline: 0, marginBottom: 8 },
+	title: { fontSize: "1.125rem", marginTop: 0, marginInline: 0, marginBottom: 8 },
 	order: { marginTop: 0, marginInline: 0, marginBottom: 14, maxWidth: "68ch" },
 	kids: {
 		display: "grid",
 		gridTemplateColumns: { default: "1fr", [TWO]: "repeat(auto-fit, minmax(260px, 1fr))" },
 		gap: 20,
 	},
-	name: { fontSize: 15, margin: 0 },
-	part: { fontSize: 13, fontWeight: 600, marginTop: 12, marginInline: 0, marginBottom: 4 },
+	name: { fontSize: "0.9375rem", margin: 0 },
+	part: { fontSize: "0.8125rem", fontWeight: 600, marginTop: 12, marginInline: 0, marginBottom: 4 },
 	list: { listStyle: "none", padding: 0, margin: 0, display: "grid", gap: 6 },
 	line: { display: "flex", gap: 10, alignItems: "flex-start" },
 	tick: { width: 22, height: 22 },

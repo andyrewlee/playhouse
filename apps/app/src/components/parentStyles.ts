@@ -38,9 +38,9 @@ export const ps = stylex.create({
 		paddingInline: 16,
 	},
 	/** Tailwind's text-sm. */
-	small: { fontSize: 12, lineHeight: 1.45 },
+	small: { fontSize: "0.75rem", lineHeight: 1.45 },
 	/** The old .small: a little smaller, same line height. */
-	smaller: { fontSize: 13 },
+	smaller: { fontSize: "0.8125rem" },
 	/** Tailwind's text-muted-foreground (and the old .muted). */
 	muted: { color: "var(--muted-foreground)" },
 	block: { display: "block" },
@@ -69,12 +69,12 @@ export const ps = stylex.create({
 	/** Under a page's header, and between two paragraphs: the reset leaves no gap of its own. */
 	header: { marginBottom: 16 },
 	next: { marginTop: "0.75em" },
-	sectionTitle: { marginTop: 32, marginBottom: 10, fontSize: 15 },
+	sectionTitle: { marginTop: 32, marginBottom: 10, fontSize: "0.9375rem" },
 	/** A smaller heading inside a part (was .sub-title). */
-	subTitle: { fontSize: 14, marginTop: 20, marginInline: 0, marginBottom: 8 },
+	subTitle: { fontSize: "0.875rem", marginTop: 20, marginInline: 0, marginBottom: 8 },
 	/** The short line over a title: where you are, in the primary colour (was .eyebrow). */
 	eyebrow: {
-		fontSize: 12,
+		fontSize: "0.75rem",
 		fontWeight: 500,
 		color: "var(--muted-foreground)",
 		marginTop: 0,
@@ -84,7 +84,7 @@ export const ps = stylex.create({
 	/** The privacy line at the foot of a page: mt-7 text-center text-sm text-muted-foreground. */
 	footnote: {
 		marginTop: "1.75rem",
-		fontSize: 12,
+		fontSize: "0.75rem",
 		lineHeight: 1.45,
 		color: "var(--muted-foreground)",
 	},
@@ -217,7 +217,7 @@ export const ps = stylex.create({
 		},
 	},
 	levelBadge: {
-		fontSize: 17,
+		fontSize: "1.0625rem",
 		fontWeight: 600,
 		lineHeight: 1.1,
 	},
@@ -262,7 +262,7 @@ export const ps = stylex.create({
 		display: "grid",
 		placeItems: "center",
 		fontWeight: 600,
-		fontSize: 14,
+		fontSize: "0.875rem",
 		color: "var(--accent-foreground)",
 	},
 	/** Mastery badges with their counts, in a wrapping row (was .glance-counts). */
@@ -288,7 +288,7 @@ export const ps = stylex.create({
 
 /** Breadcrumbs (was .crumbs): links get a 44 px tall target without changing how the line looks. */
 export const crumbs = stylex.create({
-	nav: { marginBottom: 8, fontSize: 13, color: "var(--muted-foreground)" },
+	nav: { marginBottom: 8, fontSize: "0.8125rem", color: "var(--muted-foreground)" },
 	link: {
 		textDecorationLine: "none",
 		display: "inline-block",

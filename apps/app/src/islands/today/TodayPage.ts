@@ -158,7 +158,7 @@ const styles = stylex.create({
 		marginBottom: 20,
 		padding: { default: 16, "@media (min-width: 720px)": 24 },
 	},
-	title: { fontSize: 18, marginTop: 0, marginInline: 0, marginBottom: 8 },
+	title: { fontSize: "1.125rem", marginTop: 0, marginInline: 0, marginBottom: 8 },
 	objective: { maxWidth: "62ch", marginTop: 6, marginBottom: 8 },
 	meta: {
 		display: "inline-flex",
@@ -208,7 +208,7 @@ const styles = stylex.create({
 		alignItems: "baseline",
 		columnGap: 12,
 	},
-	blockTitle: { fontSize: 15, fontWeight: 600, margin: 0, lineHeight: 1.45 },
+	blockTitle: { fontSize: "0.9375rem", fontWeight: 600, margin: 0, lineHeight: 1.45 },
 	blockDone: { color: "var(--muted-foreground)", fontWeight: 400 },
 	hardDay: { marginTop: 0, marginInline: 0, marginBottom: 16 },
 	tonight: { marginBottom: 20 },

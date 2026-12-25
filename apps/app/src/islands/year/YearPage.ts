@@ -55,11 +55,11 @@ const styles = stylex.create({
 		borderTopStyle: "solid",
 		borderTopColor: "var(--border)",
 	},
-	weeks: { fontSize: 13, color: "var(--muted-foreground)", paddingTop: 2 },
+	weeks: { fontSize: "0.8125rem", color: "var(--muted-foreground)", paddingTop: 2 },
 	head: { display: "flex", flexWrap: "wrap", alignItems: "center", columnGap: 10, rowGap: 4 },
-	title: { fontSize: 15, fontWeight: 600, margin: 0 },
+	title: { fontSize: "0.9375rem", fontWeight: 600, margin: 0 },
 	theme: { marginTop: 4, marginInline: 0, marginBottom: 6, maxWidth: "62ch" },
-	learn: { fontSize: 13 },
+	learn: { fontSize: "0.8125rem" },
 	bar: { maxWidth: 260, marginTop: 6 },
 })
 

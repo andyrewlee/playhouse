@@ -33,10 +33,10 @@ export const styles = stylex.create({
 		flexWrap: "wrap",
 		columnGap: space.xxl,
 		rowGap: space.md,
-		fontSize: 24,
+		fontSize: "1.5rem",
 		lineHeight: 1.4,
 	},
-	story: { fontSize: 20, lineHeight: 1.7, marginBlock: space.lg },
+	story: { fontSize: "1.25rem", lineHeight: 1.7, marginBlock: space.lg },
 	problems: { paddingInlineStart: 32, marginBlock: space.lg, maxWidth: "68ch" },
 	/** Room to work under each one when it is printed. */
 	problem: { listStyleType: "decimal", paddingBlock: space.md, fontSize: font.lg, lineHeight: 1.5 },
