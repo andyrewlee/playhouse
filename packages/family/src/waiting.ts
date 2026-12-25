@@ -22,6 +22,8 @@ export const Waiting = Schema.Struct({
 		loopback: Schema.Boolean,
 	}),
 	scope: Schema.Array(Schema.String),
+	/** The browser that started it: the cookie the door gave it, by name, and a digest of what is in it. */
+	browser: Schema.Struct({ cookie: Schema.String, digest: Schema.String }),
 	/** Set by the consent page. */
 	answer: Schema.optionalKey(
 		Schema.Struct({
@@ -33,6 +35,34 @@ export const Waiting = Schema.Struct({
 	),
 })
 export type Waiting = typeof Waiting.Type
+
+const digestOf = async (text: string): Promise<string> =>
+	Array.from(
+		new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text))),
+		(byte) => byte.toString(16).padStart(2, "0"),
+	).join("")
+
+/** The browser a `Set-Cookie` line is for, as a waiting sign-in names it. */
+export const browserGiven = async (setCookie: string): Promise<Waiting["browser"]> => {
+	const pair = setCookie.split(";")[0] ?? ""
+	const at = pair.indexOf("=")
+	return { cookie: pair.slice(0, at).trim(), digest: await digestOf(pair.slice(at + 1).trim()) }
+}
+
+/**
+ * Whether this request comes from the browser that started the sign-in. Without it, a stranger could
+ * start one for their own agent, send the parent the link, and have the parent's yes connect it.
+ */
+export const startedHere = async (request: Request, { browser }: Waiting): Promise<boolean> => {
+	const cookie = (request.headers.get("cookie") ?? "")
+		.split(";")
+		.map((each) => each.trim())
+		.find((each) => each.startsWith(`${browser.cookie}=`))
+	return (
+		cookie !== undefined &&
+		(await digestOf(cookie.slice(browser.cookie.length + 1))) === browser.digest
+	)
+}
 
 const decodeWaiting = Schema.decodeOption(Schema.fromJsonString(Waiting))
 

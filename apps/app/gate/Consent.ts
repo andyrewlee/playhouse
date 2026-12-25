@@ -1,5 +1,11 @@
 import * as Effect from "effect/Effect"
-import { CONSENT_PATH, readWaitingWhen, RETURN_PATH, writeWaiting } from "@playhouse/family/waiting"
+import {
+	CONSENT_PATH,
+	readWaitingWhen,
+	RETURN_PATH,
+	startedHere,
+	writeWaiting,
+} from "@playhouse/family/waiting"
 import type { Waiting, WaitingStore } from "@playhouse/family/waiting"
 import { escape, fromThisSite, page, textIn } from "./Page.ts"
 import { SIGN_IN_PATH } from "./SignIn.ts"
@@ -14,6 +20,13 @@ const expired = () =>
 		400,
 		"Sign-in expired",
 		"<h1>This sign-in has expired</h1><p>Start again from your agent.</p>",
+	)
+
+const startedElsewhere = () =>
+	page(
+		403,
+		"Started somewhere else",
+		"<h1>This wasn't started in this browser</h1><p>Nothing was connected. If someone sent you this link, close it: saying yes could let their agent see your family. To connect your own agent, start from it and use the browser it opens.</p>",
 	)
 
 const consent = (id: string, { client }: Waiting, person: string) =>
@@ -67,9 +80,8 @@ export const handleConsent = async (
 	if (request.method === "GET") {
 		const id = url.searchParams.get("sign-in") ?? ""
 		const waiting = await read(id)
-		return waiting === null || waiting.answer !== undefined
-			? expired()
-			: consent(id, waiting, person)
+		if (waiting === null || waiting.answer !== undefined) return expired()
+		return (await startedHere(request, waiting)) ? consent(id, waiting, person) : startedElsewhere()
 	}
 	if (!fromThisSite(request))
 		return page(403, "Refused", "<h1>Refused</h1><p>That answer did not come from this page.</p>")
@@ -77,6 +89,7 @@ export const handleConsent = async (
 	const id = textIn(form, "sign-in")
 	const waiting = await read(id)
 	if (waiting === null || waiting.answer !== undefined) return expired()
+	if (!(await startedHere(request, waiting))) return startedElsewhere()
 	await writeWaiting(store, id, {
 		...waiting,
 		answer: {

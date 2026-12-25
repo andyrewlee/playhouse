@@ -15,6 +15,7 @@ import {
 	SIGNED_OUT_HEADER,
 } from "@playhouse/family/api"
 import {
+	browserGiven,
 	CONSENT_PATH,
 	newWaitingId,
 	readWaitingWhen,
@@ -158,6 +159,7 @@ const authorize = async (request: Request, env: Env, auth: OAuthAuthorizationSer
 			loopback: details.redirectIsLoopback,
 		},
 		scope: details.scope,
+		browser: await browserGiven(consent.headers.get("Set-Cookie") ?? ""),
 	})
 	const to = new URL(CONSENT_PATH, request.url)
 	to.searchParams.set("sign-in", id)
