@@ -89,9 +89,9 @@
         "type": "choose",
         "say": "Which sentence is the main idea of the whole text?",
         "options": [
-          {"text": "Maple leaves can turn bright red."},
+          {"text": "Many maple trees make new red colors when fall days are sunny."},
           {"text": "Leaves change color and fall because the tree is getting ready for winter."},
-          {"text": "Leaves are green in summer."}
+          {"text": "Leaves are green in summer because they are full of chlorophyll."}
         ],
         "answer": 1,
         "hints": [
@@ -119,8 +119,8 @@
         "type": "choose",
         "say": "What is the main idea of the paragraph that says a leaf works like a tiny food factory?",
         "options": [
-          {"text": "Trees need water from their roots."},
-          {"text": "Leaves fall when the wind blows."},
+          {"text": "Trees take in water from the ground with their roots all summer long."},
+          {"text": "Leaves let go of the branch when a gust of wind blows in the fall."},
           {"text": "In summer, green chlorophyll makes food for the tree and hides the other colors."}
         ],
         "answer": 2,
@@ -150,8 +150,8 @@
         "type": "choose",
         "say": "Which key detail explains WHY a tree drops its leaves?",
         "options": [
-          {"text": "Birch leaves turn yellow."},
-          {"text": "New leaves open in spring."},
+          {"text": "The yellow in a birch leaf was there all summer, under the green."},
+          {"text": "New green leaves open when the days grow long and warm again."},
           {"text": "Leaves lose water into the air, and frozen ground gives roots little water."}
         ],
         "answer": 2,

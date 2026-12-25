@@ -86,9 +86,9 @@
         "type": "choose",
         "say": "Which sentence proves that a bat is a mammal?",
         "options": [
-          {"text": "Bats come out at night."},
+          {"text": "Most bats rest during the day and come out at night."},
           {"text": "They have fur, and mother bats feed their babies milk."},
-          {"text": "A bat makes high squeaks."}
+          {"text": "A bat makes high squeaks to find moths and mosquitoes."}
         ],
         "answer": 1,
         "hints": [

@@ -148,7 +148,7 @@ Reread the page together; your child reads The Great Journey alone. Read each qu
 9. Milkweed is the only plant a monarch caterpillar eats (From Egg to Butterfly), and monarchs need milkweed to lay their eggs (How You Can Help).
 10. They make the whole long trip south, up to 3,000 miles, and then wait through the winter in Mexico before flying north again.
 
-**In the app:** The game is Step 4 on a screen: your child picks search words, chooses the sidebar for a quick fact, predicts where a link goes, and reads the map and photo beside the words.
+**In the app:** The game is Step 4 on a screen: your child picks search words, chooses the sidebar for a quick fact, predicts where a link goes, and decides whether the map or the photo answers a question. Keep the map you drew beside the screen.
 
 ## If your child needs more support
 

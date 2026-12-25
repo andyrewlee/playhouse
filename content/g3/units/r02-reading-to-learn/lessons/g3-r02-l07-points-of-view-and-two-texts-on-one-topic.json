@@ -112,9 +112,9 @@
         "type": "choose",
         "say": "Which sentence keeps the reader's own point of view separate from the author's?",
         "options": [
-          {"text": "Sharks need friends."},
+          {"text": "Sharks need friends, because people catch millions of them every year."},
           {"text": "The author thinks people should not fear sharks, but I still think I would be scared to swim with one."},
-          {"text": "Sharks have rows of teeth."}
+          {"text": "Sharks have rows of teeth, and a new tooth moves up when an old one falls out."}
         ],
         "answer": 1,
         "hints": [
@@ -158,9 +158,9 @@
         "type": "choose",
         "say": "What is the most important point of Sharks Need Friends?",
         "options": [
-          {"text": "Sharks have very good noses."},
+          {"text": "Sharks have sharp senses and can smell a tiny amount of blood."},
           {"text": "Sharks are rarely dangerous to people, and many need our protection."},
-          {"text": "Whale sharks eat tiny plankton."}
+          {"text": "Whale sharks are the biggest fish, but they eat tiny plankton."}
         ],
         "answer": 1,
         "hints": [

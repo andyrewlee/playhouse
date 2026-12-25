@@ -144,9 +144,9 @@
         "type": "choose",
         "say": "Which sentence compares, telling how frogs and toads are ALIKE?",
         "options": [
-          {"text": "Toads have dry, bumpy skin."},
+          {"text": "Toads have dry, bumpy skin that holds in water better."},
           {"text": "Both frogs and toads catch insects with long, sticky tongues."},
-          {"text": "Frogs make big leaps."}
+          {"text": "Frogs have long, strong back legs and make big leaps."}
         ],
         "answer": 1,
         "hints": [

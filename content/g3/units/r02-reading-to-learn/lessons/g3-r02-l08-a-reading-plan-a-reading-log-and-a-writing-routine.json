@@ -113,23 +113,23 @@
         ],
         "answer": 2,
         "hints": [
-          "Look at the first line of the Stuck card.",
+          "Start with the easiest fix. What could you do with just that one sentence?",
           "Which choice gives the same sentence a second chance?"
         ],
         "praise": "Right. A slow reread fixes a lot of hard sentences."
       },
       {
         "type": "choose",
-        "say": "Eli opens a new book to a middle page. He misses 3 words, but he can tell what happened on the page. What kind of book is it for him?",
+        "say": "In the one-page test, 0 or 1 missed words is easy, 2 to 4 is a stretch, and 5 or more is too hard. Eli misses 3 words on a page, but he can tell what happened. What kind of book is it for him?",
         "options": [
-          {"text": "Too hard. He should put it away."},
+          {"text": "A book that is too hard, so he should put it away."},
           {"text": "A stretch book he can read alone with the Stuck card."},
-          {"text": "Too easy for him."}
+          {"text": "A book that is too easy, so he should find a longer one."}
         ],
         "answer": 1,
         "hints": [
-          "The one-page test says 2 to 4 fingers is a stretch, if you can still tell what happened.",
-          "Eli held up 3 fingers and could tell the page. Which choice matches that?"
+          "Find Eli's number of missed words in the test. Is it 0 or 1, 2 to 4, or 5 or more?",
+          "He missed 3 words and could still tell what happened. Which choice matches that?"
         ],
         "praise": "Yes. That book is at the high end for Eli, and he can handle it."
       },
@@ -138,8 +138,8 @@
         "say": "Why must a rain gauge have straight sides?",
         "options": [
           {"text": "So an inch of water in the jar means an inch of rain really fell."},
-          {"text": "So the wind can't tip it over."},
-          {"text": "So it holds more water than a vase."}
+          {"text": "So the wind can't tip it over and spill the rain."},
+          {"text": "So it holds more water than a vase or a bowl can hold."}
         ],
         "answer": 0,
         "hints": [
@@ -152,8 +152,8 @@
         "type": "choose",
         "say": "Which reading log line proves the reader understood?",
         "options": [
-          {"text": "The Puddle Question. 10 minutes. It was good."},
-          {"text": "I read a play today."},
+          {"text": "The Puddle Question. 10 minutes. It was good, and I would read it again."},
+          {"text": "I read a play today on the couch. It was short, and I liked it a lot."},
           {"text": "The Puddle Question. Grandpa says a puddle can't measure rain, so the kids decide to make a rain gauge."}
         ],
         "answer": 2,

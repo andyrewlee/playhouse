@@ -131,7 +131,7 @@
       },
       {
         "type": "choose",
-        "say": "Use the map. Where do monarchs from east of the Rocky Mountains spend the winter?",
+        "say": "Where do monarchs from east of the Rocky Mountains spend the winter?",
         "options": [
           {"text": "Along the coast of California"},
           {"text": "In mountain forests in central Mexico"},
@@ -139,10 +139,10 @@
         ],
         "answer": 1,
         "hints": [
-          "Find the long arrow on the map. Where does it end?",
-          "The other arrow on the map goes to California. Which monarchs take that one?"
+          "Read the part called The Great Journey again. Where do the monarchs from the east fly?",
+          "Some monarchs fly to California. Do those ones live east or west of the mountains?"
         ],
-        "praise": "Right. The map and the words agree: central Mexico."
+        "praise": "Right. They rest on tall fir trees in the mountains of central Mexico."
       },
       {
         "type": "sort",
@@ -165,8 +165,8 @@
         "say": "Why do the fall monarchs need to live so much longer than summer monarchs? Use the sidebar and the words.",
         "options": [
           {"text": "They have a long trip south and must last through the winter."},
-          {"text": "They eat more milkweed."},
-          {"text": "They live in Canada."}
+          {"text": "They eat more milkweed, so they grow bigger and stronger."},
+          {"text": "They stay in Canada and have to live through the snow."}
         ],
         "answer": 0,
         "hints": [
