@@ -22,7 +22,7 @@ Five minutes. On four sticky notes, draw: 4 dots in a square like a die, 4 dots 
 ## Questions to ask
 
 - **Warm-up:** Flash dot cards for 3, 4 and 5 for 2 seconds each. If your child names them fast without counting, go on to 6 to 10 on frames. If their lips move as they count, stay with 1 to 4.
-- **Ask, don't tell:** "How did your eyes see 4 so fast?" "This one has 5 in a five frame. Do we need to count a full frame? Why not?" Then a mistake to catch: "Teddy says this square of dots is 5. Is Teddy right?"
+- **Ask, don't tell:** "How did your eyes see 4 so fast?" "This one has 5 in a five frame. Do we need to count a full frame? Why not?" Then a mistake to catch: show the 4 side of a die. "Teddy says this square of dots is 5. Is Teddy right?"
 - **If your child is stuck:** Leave the card up and ask "Do you see a line or a square?" Then cover half with your hand: "How many here? And here?" Show them, then let them do the next one themselves.
 - **When they get it right:** "Show me another way 4 could look." Then roll the die during a board game and ask your child to name it before anyone counts.
 - **Come back to it:** A day later, flash fingers while you wait in line and ask "How many?" Next week, when there are 2 to 5 apples in the bowl, ask "How many? Just look!"

@@ -146,7 +146,7 @@ Your child picks where to start and counts all 12, telling you their path out lo
 
 **You need:** 5 to 10 small toys, a dish towel, 12 buttons or coins as points
 
-Two players: a mixer and a guesser. The mixer puts out 5 to 10 toys and the guesser counts them once. The mixer covers them with the towel and shuffles them around underneath (the guesser hears them move). Now the guesser chooses: answer "How many?" straight away for 2 buttons, or lift the towel and recount for 1 button. A wrong answer earns nothing. Swap jobs each round; the first to 8 buttons wins. Trusting the last number is the winning move.
+Two players: a mixer and a guesser. The mixer puts out 5 to 10 toys and the guesser counts them once. The mixer covers them with the towel and shuffles them around underneath (the guesser hears them move). Now the guesser chooses: answer "How many?" straight away for 2 buttons, or lift the towel and recount for 1 button. A wrong answer earns nothing. Swap jobs each round; the first to 6 buttons wins. Trusting the last number is the winning move.
 
 ### Stairs Both Ways (3 min)
 

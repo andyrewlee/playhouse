@@ -22,7 +22,7 @@ Three minutes. Find a cookie jar or any jar with a lid, and put 3 crackers or co
 ## Questions to ask
 
 - **Warm-up:** Shake the jar with 3 crackers: "How many are in here?" Then empty it and shake again: "And now?" If your child says "zero" right away, move briskly. If they say "nothing" or "it's empty", that's your starting point.
-- **Ask, don't tell:** "When you eat the very last cracker, how many will be left? What number do we write for that?" "Where do you think zero lives on the number line?" Then a mistake to catch: "Teddy says there is 1 in the bowl. Is Teddy right?"
+- **Ask, don't tell:** "When you eat the very last cracker, how many will be left? What number do we write for that?" "Where do you think zero lives on the number line?" Then a mistake to catch: show an empty bowl. "Teddy says there is 1 in the bowl. Is Teddy right?"
 - **If your child is stuck:** Go back to the jar. Take out one cracker at a time and ask after each, "How many now?" With one left: "If I take this one, will there be any?" Show them, then let them do the next one themselves.
 - **When they get it right:** "How do you know it's zero?" "Can you show me zero on your fingers?" Then ask something silly: "How many elephants are in the kitchen?"
 - **Come back to it:** Tomorrow, when your child's cup of milk is empty, ask "How many sips are left?" Later in the week, count down from 5 to 0 before lights out.
@@ -144,7 +144,7 @@ Put 0 or 1 toy in each bowl. Your child writes 0 or 1 below each, so the row rea
 
 **You need:** 4 cups turned upside down, 6 small toys, number cards 0 to 3, paper and a pencil for tally marks
 
-While your child closes their eyes, hide 0, 1, 2 and 3 toys under the four cups, mixed up. Players take turns lifting one cup. Say how many are under it and lay the matching card on top; you score one tally mark for each toy you found. Whoever lifts the empty cup must say "zero, none!" and hides the toys next round. First to 8 tally marks wins. The choice: which cup do you think hides the most?
+While your child closes their eyes, hide 0, 1, 2 and 3 toys under the four cups. Then slide the cups around together until nobody knows which is which. Players take turns lifting one cup. Say how many are under it and lay the matching card on top; you score one tally mark for each toy you found. Whoever lifts the empty cup must say "zero, none!" and hides the toys next round. First to 8 tally marks wins. The choice: which cup do you think hides the most?
 
 ### Rocket Countdown (4 min)
 

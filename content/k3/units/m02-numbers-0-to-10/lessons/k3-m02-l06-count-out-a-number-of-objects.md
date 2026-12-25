@@ -145,9 +145,9 @@ Say the loop together: "Repeat: take one, say the next number. Stop when you say
 
 ### Toy Shop (6 min)
 
-**You need:** dry pasta or beans as "food", a bowl, number cards 1 to 20, 12 buttons as shop coins
+**You need:** dry pasta or beans as "food", a bowl, number cards 1 to 20, the double ten frame mat, 12 buttons as shop coins
 
-One player is the customer and one is the shopkeeper. The customer holds out two number cards, and the shopkeeper chooses which order to fill: a card from 1 to 10 is worth 1 coin, a card from 11 to 20 is worth 2. The shopkeeper counts the order into the bowl and says "Stop!" The customer checks on the ten frame. Exact means the shopkeeper earns the coins; too many or too few means the customer gets a coin instead. Swap jobs each turn. The first to 6 coins wins.
+One player is the customer and one is the shopkeeper. The customer holds out two number cards, and the shopkeeper chooses which order to fill: a card from 1 to 10 is worth 1 coin, a card from 11 to 20 is worth 2. The shopkeeper counts the order into the bowl and says "Stop!" The customer checks on the ten frames. Exact means the shopkeeper earns the coins; too many or too few means the customer gets a coin instead. Swap jobs each turn. The first to 6 coins wins.
 
 ### Freeze on the Number (3 min)
 

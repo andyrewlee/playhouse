@@ -24,7 +24,7 @@ Learn the stroke chants so you can say them without looking: 1 "Start at the top
 ## Questions to ask
 
 - **Warm-up:** Hand your child the remote: "Can you find the 4? Which button is zero?" If they find 0 to 5 quickly, spend more of today on writing. If 2 and 5 trip them up, give the sorting step extra time.
-- **Ask, don't tell:** "Where should your finger start on the 4, at the top or the bottom? Why do you think so?" "The 2 and the 5 both have curves. How can you tell them apart?" Then a mistake to catch: "Teddy says this is a 3. Is Teddy right?"
+- **Ask, don't tell:** "Where should your finger start on the 4, at the top or the bottom? Why do you think so?" "The 2 and the 5 both have curves. How can you tell them apart?" Then a mistake to catch: hold up the 2 card. "Teddy says this is a 3. Is Teddy right?"
 - **If your child is stuck:** Write the numeral on their back with your finger as you say the chant, then they write it in the salt. For matching, count with them, one cracker per number. Show them, then let them do the next one themselves.
 - **When they get it right:** "How did you know that plate needs 3?" "Can you show me 3 another way, on your fingers?" Then try somewhere new: "Find a 5 on the oven clock."
 - **Come back to it:** Tomorrow at lunch, your child writes on a sticky note how many crackers are on their plate. Next week in the car, ask them to read any 0 to 5 they spot on a bus or a sign.

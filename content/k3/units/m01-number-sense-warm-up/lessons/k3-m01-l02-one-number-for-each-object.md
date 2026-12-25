@@ -22,7 +22,7 @@ Three minutes. Sit Teddy (any stuffed animal) at the table with 5 small toys in 
 ## Questions to ask
 
 - **Warm-up:** Before Teddy arrives, your child counts 8 scattered toys. Watch their hand: does each touch get one number? If yes, use bigger piles today; if not, work with 5.
-- **Ask, don't tell:** "Teddy touched this one twice. What happened to his number?" "Why do we put each toy on the plate after we say its number?" Then a mistake to catch: "Teddy says there are 6. Is Teddy right?"
+- **Ask, don't tell:** "Teddy touched this one twice. What happened to his number?" "Why do we put each toy on the plate after we say its number?" Then a mistake to catch: put out 5 toys. "Teddy says there are 6. Is Teddy right?"
 - **If your child is stuck:** Line the toys up instead of scattering them. Put your hand over theirs and touch, say, move together for the first three, then let go. Show them, then let them do the next one themselves.
 - **When they get it right:** "How do you know you didn't skip one?" Then count something that won't move, like the windows in a room, and ask how your child kept track.
 - **Come back to it:** Two days later, ask your child to put one spoon at each place for dinner without calling it counting practice. Next week, have them count the grapes as they go into their bowl, one plunk each.

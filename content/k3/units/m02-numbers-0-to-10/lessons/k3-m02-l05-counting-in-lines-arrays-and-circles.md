@@ -22,7 +22,7 @@ Five minutes. Put one cracker (or piece of cereal) in each cup of a 12-cup muffi
 ## Questions to ask
 
 - **Warm-up:** Before you lift the towel off the muffin tin, ask "How many do you think are under here?" Write your child's guess down. A guess of 12 tells you they remember muffin tins; a wild guess is fine too.
-- **Ask, don't tell:** "Where will you start, and how will you know when to stop?" "Why is the circle the tricky one?" "How do you know you didn't count any twice?" Then a mistake to catch: "Teddy says there are 11. Is Teddy right?"
+- **Ask, don't tell:** "Where will you start, and how will you know when to stop?" "Why is the circle the tricky one?" "How do you know you didn't count any twice?" Then a mistake to catch, with the full muffin tin: "Teddy says there are 11. Is Teddy right?"
 - **If your child is stuck:** For rows, cover all but the top row with paper: "Count just this row." For the circle, put the raisin on the first cracker: "Start here. Stop when you get back to it." Show them, then let them do the next one themselves.
 - **When they get it right:** "How did you keep track?" "Can you show me a different plan that also works?" Then try the egg carton or the people around the dinner table.
 - **Come back to it:** In two days, your child counts the muffins on a baking tray. Later in the week, scatter 10 toys at clean-up time and ask how many before they go in the box.

@@ -24,7 +24,7 @@ Learn the chants: 6 "Curve down the slide and make a loop at the bottom." 7 "Str
 ## Questions to ask
 
 - **Warm-up:** Flash the cards 0 to 5, then hold up 6 to 10 and ask which your child knows. If they read them all, spend the day on writing and the ten frame. If not, take the egg carton step slowly.
-- **Ask, don't tell:** "Before you fill it, what do you think 7 looks like in the egg carton?" "How do you know this card is a 9 and not a 6?" Then a mistake to catch: "Teddy says this card says one-zero. Is Teddy right?"
+- **Ask, don't tell:** "Before you fill it, what do you think 7 looks like in the egg carton?" "How do you know this card is a 9 and not a 6?" Then a mistake to catch: hold up the 10 card. "Teddy says this card says one-zero. Is Teddy right?"
 - **If your child is stuck:** Fill the top row of the carton with them and stop: "That's 5. Now 6, 7." They count on from 5 as they add the rest. Then say the chant while they trace your numeral in the salt. Show them, then let them do the next one themselves.
 - **When they get it right:** "How do you know it's 8 without counting every grape?" "Show me 8 another way, on your fingers." Then: "Find a 9 on the microwave."
 - **Come back to it:** In two days, your child writes how many plates the family needs for dinner. Next week in the car, say a number from 6 to 10 and they draw it in the air.
