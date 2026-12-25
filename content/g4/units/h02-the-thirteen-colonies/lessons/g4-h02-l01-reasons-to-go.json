@@ -56,7 +56,7 @@
           { "type": "choice", "text": "Which of these people did not choose to cross the ocean?", "choices": ["a Pilgrim family", "a captured African", "a Virginia Company man"] },
           { "type": "problem", "text": "Give two reasons the colonists chose the Jamestown site.", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Draw a riverside spot that would have been better for people to live in than Jamestown. Label three things it has.", "answer": "space", "space": 1.8 },
-          { "type": "problem", "text": "Finish the chain: Tobacco sold well in England, so ____________________________, so ____________________________.", "answer": "none" },
+          { "type": "problem", "text": "Finish the chain: Tobacco sold well in England, so ..., so ...", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Omar says, \"People came to the colonies for religious freedom.\" What is right about that, and what is missing?", "answer": "lines", "lines": 3 },
           { "type": "problem", "text": "A new settlement has clean water and rich soil, but the nearest deep river is four days' walk away. What problem will it have? What might people do about it?", "answer": "lines", "lines": 3 }
         ]

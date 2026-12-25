@@ -56,16 +56,16 @@
         "title": "Estimate, explain and check products",
         "instructions_parent": "For each problem, your child writes an estimate first, then works out the exact answer in the work space. For 9 and 10 they decide if the answer given is reasonable and fix it.",
         "items": [
-          {"type": "problem", "answer": "none", "text": "A school buys 4 microscopes at 298 dollars each. 4 × 298      Estimate: ___      Exact: ___", "work": 0.6},
-          {"type": "problem", "answer": "none", "text": "5 × 1,203      Estimate: ___      Exact: ___", "work": 0.6},
-          {"type": "problem", "answer": "none", "text": "Ines reads 19 pages a day for all 31 days of July. 31 × 19      Estimate: ___      Exact: ___", "work": 0.6},
-          {"type": "problem", "answer": "none", "text": "A stadium sells 2,475 hot dogs at each game. How many in 8 home games? 8 × 2,475      Estimate: ___      Exact: ___", "work": 0.6},
-          {"type": "problem", "answer": "none", "text": "42 × 58      Estimate: ___      Exact: ___", "work": 0.6},
-          {"type": "problem", "answer": "none", "text": "69 × 71      Estimate: ___      Exact: ___", "work": 0.6},
-          {"type": "problem", "text": "A train has 8 cars with 112 seats in each car. How many seats are on the train?", "answer": "lines", "lines": 1, "work": 0.6},
-          {"type": "problem", "text": "A hall has 27 rows of 43 chairs. How many chairs are in the hall?", "answer": "lines", "lines": 1, "work": 0.6},
-          {"type": "problem", "text": "Malik says 38 × 24 = 612. Is that reasonable? Find the right product.", "answer": "lines", "lines": 1, "work": 0.6},
-          {"type": "problem", "text": "Freya says 7 × 3,250 = 2,275. Is that reasonable? Explain, then fix it.", "answer": "lines", "lines": 2, "work": 0.6}
+          {"type": "problem", "answer": "none", "text": "A school buys 4 microscopes at 298 dollars each. 4 × 298      Estimate: ___      Exact: ___", "work": 0.9},
+          {"type": "problem", "answer": "none", "text": "5 × 1,203      Estimate: ___      Exact: ___", "work": 0.9},
+          {"type": "problem", "answer": "none", "text": "Ines reads 19 pages a day for all 31 days of July. 31 × 19      Estimate: ___      Exact: ___", "work": 0.9},
+          {"type": "problem", "answer": "none", "text": "A stadium sells 2,475 hot dogs at each game. How many in 8 home games? 8 × 2,475      Estimate: ___      Exact: ___", "work": 0.9},
+          {"type": "problem", "answer": "none", "text": "42 × 58      Estimate: ___      Exact: ___", "work": 0.9},
+          {"type": "problem", "answer": "none", "text": "69 × 71      Estimate: ___      Exact: ___", "work": 0.9},
+          {"type": "problem", "text": "A train has 8 cars with 112 seats in each car. How many seats are on the train?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "A hall has 27 rows of 43 chairs. How many chairs are in the hall?", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "Malik says 38 × 24 = 612. Is that reasonable? Find the right product.", "answer": "lines", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "Freya says 7 × 3,250 = 2,275. Is that reasonable? Explain, then fix it.", "answer": "lines", "lines": 2, "work": 0.9}
         ]
       }
     ]

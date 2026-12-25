@@ -61,11 +61,11 @@
           {"type": "problem", "answer": "lines", "text": "47 ÷ 3 = ___", "lines": 1},
           {"type": "problem", "answer": "lines", "text": "91 ÷ 4 = ___", "lines": 1},
           {"type": "problem", "answer": "lines", "text": "Yusuf puts 98 trading cards into binder pages that hold 8 each. 98 ÷ 8 = ___", "lines": 1},
-          {"type": "problem", "answer": "lines", "text": "170 ÷ 3 = ___", "lines": 1, "work": 0.55},
-          {"type": "problem", "answer": "lines", "text": "347 ÷ 5 = ___", "lines": 1, "work": 0.55},
-          {"type": "problem", "answer": "lines", "text": "A bakery packs 500 dinner rolls into bags of 6. 500 ÷ 6 = ___", "lines": 1, "work": 0.55},
-          {"type": "problem", "answer": "lines", "text": "735 ÷ 4 = ___", "lines": 1, "work": 0.55},
-          {"type": "problem", "text": "Ingrid says 263 days is 37 weeks and 4 days, so 263 ÷ 7 = 37 R4. Is Ingrid right? Check it.", "answer": "lines", "lines": 1, "work": 0.5},
+          {"type": "problem", "answer": "lines", "text": "170 ÷ 3 = ___", "lines": 1, "work": 0.9},
+          {"type": "problem", "answer": "lines", "text": "347 ÷ 5 = ___", "lines": 1, "work": 0.9},
+          {"type": "problem", "answer": "lines", "text": "A bakery packs 500 dinner rolls into bags of 6. 500 ÷ 6 = ___", "lines": 1, "work": 0.9},
+          {"type": "problem", "answer": "lines", "text": "735 ÷ 4 = ___", "lines": 1, "work": 0.9},
+          {"type": "problem", "text": "Ingrid says 263 days is 37 weeks and 4 days, so 263 ÷ 7 = 37 R4. Is Ingrid right? Check it.", "answer": "lines", "lines": 1, "work": 0.8},
           {"type": "problem", "text": "Chidi says 190 ÷ 8 = 22 R14, and the check works: 8 × 22 + 14 = 190. Is Chidi's answer right? Explain.", "answer": "lines", "lines": 2}
         ]
       }

@@ -56,15 +56,15 @@
         "title": "Breaking apart the dividend",
         "instructions_parent": "For each problem, your child breaks the dividend into friendly parts, writes the equations in the work space, and checks with multiplication.",
         "items": [
-          {"type": "problem", "answer": "none", "text": "84 ÷ 7 = ___", "work": 0.65},
-          {"type": "problem", "answer": "none", "text": "174 ÷ 6 = ___", "work": 0.65},
-          {"type": "problem", "answer": "none", "text": "344 ÷ 8 = ___", "work": 0.65},
-          {"type": "problem", "answer": "none", "text": "594 ÷ 9 = ___", "work": 0.65},
-          {"type": "problem", "answer": "none", "text": "A theater has 744 seats in 6 equal sections. Each section has ___ seats.", "work": 0.65},
-          {"type": "problem", "answer": "none", "text": "512 ÷ 4 = ___", "work": 0.65},
-          {"type": "problem", "answer": "none", "text": "857 ÷ 7 = ___", "work": 0.65},
-          {"type": "problem", "answer": "none", "text": "Mei has 650 beads and makes bracelets with 8 beads each. 650 ÷ 8 = ___", "work": 0.65},
-          {"type": "problem", "text": "A baker has 378 muffins and packs them 6 to a box. How many boxes does the baker fill?", "answer": "box", "work": 0.6},
+          {"type": "problem", "answer": "none", "text": "84 ÷ 7 = ___", "work": 0.9},
+          {"type": "problem", "answer": "none", "text": "174 ÷ 6 = ___", "work": 0.9},
+          {"type": "problem", "answer": "none", "text": "344 ÷ 8 = ___", "work": 0.9},
+          {"type": "problem", "answer": "none", "text": "594 ÷ 9 = ___", "work": 0.9},
+          {"type": "problem", "answer": "none", "text": "A theater has 744 seats in 6 equal sections. Each section has ___ seats.", "work": 0.9},
+          {"type": "problem", "answer": "none", "text": "512 ÷ 4 = ___", "work": 0.9},
+          {"type": "problem", "answer": "none", "text": "857 ÷ 7 = ___", "work": 0.9},
+          {"type": "problem", "answer": "none", "text": "Mei has 650 beads and makes bracelets with 8 beads each. 650 ÷ 8 = ___", "work": 0.9},
+          {"type": "problem", "text": "A baker has 378 muffins and packs them 6 to a box. How many boxes does the baker fill?", "answer": "box", "work": 0.9},
           {"type": "problem", "text": "Farid broke 162 into 100 + 62 to divide by 6. Why is that hard? Find a better way to break it apart.", "answer": "lines", "lines": 3}
         ]
       }

@@ -152,7 +152,7 @@ Put the map and the passage away, and let your child work from memory before you
 3. Which of these people did not choose to cross the ocean: a Pilgrim family, a captured African, or a Virginia Company man?
 4. Give two reasons the colonists chose the Jamestown site.
 5. Draw a riverside spot that would have been better for people to live in than Jamestown. Label three things it has.
-6. Finish the chain: Tobacco sold well in England, so ______, so ______.
+6. Finish the chain: Tobacco sold well in England, so ..., so ...
 7. Omar says, "People came to the colonies for religious freedom." What is right about that, and what is missing?
 8. A new settlement has clean water and rich soil, but the nearest deep river is four days' walk away. What problem will it have? What might people do about it?
 

@@ -49,12 +49,12 @@
     "worksheets": [
       {
         "title": "Lines of symmetry: fold and match",
-        "instructions_parent": "Your child draws in the spaces and writes the other answers on the lines. Folding paper, tracing, or a small mirror all help check symmetry.",
+        "instructions_parent": "Your child draws in the spaces, draws the lines for 2 and 4 right on the letters, and writes the other answers on the lines. Folding paper, tracing, or a small mirror all help check symmetry.",
         "items": [
           {"type": "problem", "text": "Yusuf cuts a paper heart for a card. Draw a heart and its line of symmetry.", "answer": "space", "space": 1.0},
-          {"type": "problem", "text": "Is the capital letter A line-symmetric? Draw its line of symmetry.", "answer": "lines", "lines": 1, "work": 0.8},
-          {"type": "problem", "text": "Is the capital letter F line-symmetric?", "answer": "box", "box_width": 1.6},
-          {"type": "problem", "text": "Draw the line of symmetry on the capital letter B.", "answer": "space", "space": 0.8},
+          {"type": "problem", "text": "Is the capital letter A line-symmetric? Draw its line of symmetry.", "answer": "lines", "lines": 1, "visual": {"kind": "figure", "width": 1.3, "height": 1.2, "shapes": [{"line": [0.2, 0.1, 0.65, 1.1, 1.1, 0.1], "width": 7}, {"line": [0.38, 0.5, 0.92, 0.5], "width": 7}]}},
+          {"type": "problem", "text": "Is the capital letter F line-symmetric?", "answer": "box", "box_width": 1.6, "visual": {"kind": "figure", "width": 1.3, "height": 1.2, "shapes": [{"line": [0.3, 0.1, 0.3, 1.1, 0.95, 1.1], "width": 7}, {"line": [0.3, 0.62, 0.8, 0.62], "width": 7}]}},
+          {"type": "problem", "text": "Draw the line of symmetry on the capital letter B.", "answer": "none", "visual": {"kind": "figure", "width": 1.3, "height": 1.2, "shapes": [{"line": [0.3, 0.6, 0.3, 1.1, 0.65, 1.1, 0.706, 1.094, 0.758, 1.075, 0.806, 1.045, 0.845, 1.006, 0.875, 0.958, 0.894, 0.906, 0.9, 0.85, 0.894, 0.794, 0.875, 0.742, 0.845, 0.694, 0.806, 0.655, 0.758, 0.625, 0.706, 0.606, 0.65, 0.6, 0.3, 0.6], "width": 7}, {"line": [0.3, 0.6, 0.3, 0.1, 0.65, 0.1, 0.706, 0.106, 0.758, 0.125, 0.806, 0.155, 0.845, 0.194, 0.875, 0.242, 0.894, 0.294, 0.9, 0.35, 0.894, 0.406, 0.875, 0.458, 0.845, 0.506, 0.806, 0.545, 0.758, 0.575, 0.706, 0.594, 0.65, 0.6, 0.3, 0.6], "width": 7}]}},
           {"type": "problem", "text": "Name three capital letters that have a line of symmetry straight down the middle.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Name two capital letters that have no line of symmetry.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Lucía folds a rectangular placemat from one corner to the opposite corner. Is the fold a line of symmetry? Why or why not?", "answer": "lines", "lines": 2},

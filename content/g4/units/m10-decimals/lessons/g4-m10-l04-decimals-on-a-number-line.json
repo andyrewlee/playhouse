@@ -55,9 +55,9 @@
     "worksheets": [
       {
         "title": "Decimals on a number line",
-        "instructions_parent": "Your child marks dots and tick marks right on the number lines and writes the other answers in the boxes. A meter stick or tape measure helps with problem 6.",
+        "instructions_parent": "Your child puts dots right on the number lines and writes the other answers in the boxes. A meter stick or tape measure helps with problem 6.",
         "items": [
-          {"type": "problem", "text": "Draw a line from 0 to 1 and mark the tenths. Put a dot at 0.3.", "answer": "none", "visual": {"kind": "number-line", "from": 0, "to": 1, "step": 0.1, "labels": "ends"}},
+          {"type": "problem", "text": "This line from 0 to 1 is marked in tenths. Put a dot at 0.3.", "answer": "none", "visual": {"kind": "number-line", "from": 0, "to": 1, "step": 0.1, "labels": "ends"}},
           {"type": "problem", "text": "On the same line, put a dot at 0.8.", "answer": "none"},
           {"type": "problem", "text": "Which tenth is halfway between 0 and 1?", "answer": "box"},
           {"type": "problem", "text": "A bean plant is 0.65 meter tall. On a line from 0.6 to 0.7 split into 10 equal parts, mark 0.65.", "answer": "none", "visual": {"kind": "number-line", "from": 0.6, "to": 0.7, "step": 0.01, "labels": "ends"}},

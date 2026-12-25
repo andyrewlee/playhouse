@@ -71,7 +71,7 @@
           {"type": "problem", "text": "Underline the prepositional phrase: Lucia's keys are under the couch.", "answer": "none"},
           {"type": "problem", "text": "Underline both phrases: Before breakfast, Zara walked along the river.", "answer": "none"},
           {"type": "choice", "text": "Which phrase tells when?", "choices": ["during the play", "inside the tent"]},
-          {"type": "problem", "text": "Add a phrase that tells where: The squirrel buried an acorn ___.", "answer": "none"},
+          {"type": "problem", "text": "Add a phrase that tells where: The squirrel buried an acorn ____________________________.", "answer": "none"},
           {"type": "problem", "text": "Write one sentence about an animal with two adjectives in order and one prepositional phrase.", "answer": "lines", "lines": 2}
         ]
       }

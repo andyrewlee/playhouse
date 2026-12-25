@@ -60,13 +60,13 @@
         "title": "Fraction story problems with drawings",
         "instructions_parent": "Read each story aloud. In the work space your child draws a model and writes an equation, then answers with the unit on the line. For 1 to 6 they also write which two whole numbers the answer lies between.",
         "items": [
-          {"type": "problem", "text": "Kofi's cat eats 1/4 of a can of food at each meal. How much food does it eat in 7 meals?", "answer": "lines", "lines": 1, "work": 0.75},
-          {"type": "problem", "text": "Each ribbon is 3/5 of a meter long. How long are 4 ribbons laid end to end?", "answer": "lines", "lines": 1, "work": 0.75},
-          {"type": "problem", "text": "A snail crawls 3/10 of a meter each minute. How far does it crawl in 5 minutes?", "answer": "lines", "lines": 1, "work": 0.75},
-          {"type": "problem", "text": "Mei practices piano for 3/4 of an hour each day. How long does Mei practice in 6 days?", "answer": "lines", "lines": 1, "work": 0.75},
-          {"type": "problem", "text": "Each muffin needs 2/8 of a cup of berries. How many cups for 9 muffins?", "answer": "lines", "lines": 1, "work": 0.75},
-          {"type": "problem", "text": "A bottle holds 5/6 of a liter. How much do 4 bottles hold?", "answer": "lines", "lines": 1, "work": 0.75},
-          {"type": "problem", "text": "Each of 8 friends eats 3/12 of a pizza. How much pizza do they eat? Is it a whole number of pizzas?", "answer": "lines", "lines": 1, "work": 0.75},
+          {"type": "problem", "text": "Kofi's cat eats 1/4 of a can of food at each meal. How much food does it eat in 7 meals?", "answer": "lines", "lines": 1, "work": 1.0},
+          {"type": "problem", "text": "Each ribbon is 3/5 of a meter long. How long are 4 ribbons laid end to end?", "answer": "lines", "lines": 1, "work": 1.0},
+          {"type": "problem", "text": "A snail crawls 3/10 of a meter each minute. How far does it crawl in 5 minutes?", "answer": "lines", "lines": 1, "work": 1.0},
+          {"type": "problem", "text": "Mei practices piano for 3/4 of an hour each day. How long does Mei practice in 6 days?", "answer": "lines", "lines": 1, "work": 1.0},
+          {"type": "problem", "text": "Each muffin needs 2/8 of a cup of berries. How many cups for 9 muffins?", "answer": "lines", "lines": 1, "work": 1.0},
+          {"type": "problem", "text": "A bottle holds 5/6 of a liter. How much do 4 bottles hold?", "answer": "lines", "lines": 1, "work": 1.0},
+          {"type": "problem", "text": "Each of 8 friends eats 3/12 of a pizza. How much pizza do they eat? Is it a whole number of pizzas?", "answer": "lines", "lines": 1, "work": 1.0},
           {"type": "problem", "text": "Write a story for 2 × 5/8 and solve it.", "answer": "lines", "lines": 3}
         ]
       }

@@ -70,7 +70,7 @@ About 10 minutes.
 
 Have a ruler on hand so every line your child adds has equal jumps. The floor tape stays up for checking.
 
-1. Draw a line from 0 to 1 and mark the tenths. Put a dot at 0.3.
+1. On a line from 0 to 1 marked in tenths, put a dot at 0.3.
 2. On the same line, put a dot at 0.8.
 3. Which tenth is halfway between 0 and 1?
 4. A bean plant is 0.65 meter tall. On a line from 0.6 to 0.7 split into 10 equal parts, mark 0.65.

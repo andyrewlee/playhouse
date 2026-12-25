@@ -66,9 +66,9 @@
           {"type": "equation", "expression": "9/10 = ___ / 100"},
           {"type": "equation", "expression": "20/100 = ___ / 10"},
           {"type": "equation", "expression": "60/100 = ___ / 10"},
-          {"type": "problem", "text": "A garden has 100 square plots in 10 columns. Beans fill 7 columns. Shade them on the grid, then write the bean part in tenths and in hundredths.", "answer": "lines", "lines": 1, "visual": {"kind": "grid", "rows": 10, "cols": 10, "cell": 0.14}},
+          {"type": "problem", "text": "A garden has 100 square plots in 10 columns. Beans fill 7 columns. Shade them on the grid, then write the bean part in tenths and in hundredths.", "answer": "lines", "lines": 1, "visual": {"kind": "grid", "rows": 10, "cols": 10, "cell": 0.2}},
           {"type": "problem", "text": "Kwame trades 8 dimes at the bank for pennies. How many pennies does Kwame get? Write the amount as a fraction of a dollar both ways.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Rosa says 3/10 of a dollar and 3/100 of a dollar are the same, because both have a 3 on top. Is Rosa right? Explain with a drawing.", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "Rosa says 3/10 of a dollar and 3/100 of a dollar are the same, because both have a 3 on top. Is Rosa right? Explain with a drawing.", "answer": "lines", "lines": 1, "work": 1.0},
           {"type": "problem", "text": "Hana's paper chain is 50 centimeters long. A meter is 100 centimeters. What fraction of a meter is the chain, in hundredths and in tenths?", "answer": "lines", "lines": 1},
           {"type": "choice", "text": "Which of these name the same amount as 2/10? Circle every one.", "choices": ["20/100", "2/100", "1/5", "12/100"]}
         ]

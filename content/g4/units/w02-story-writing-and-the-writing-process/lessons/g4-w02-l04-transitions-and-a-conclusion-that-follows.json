@@ -66,7 +66,7 @@
           {"type": "choice", "text": "Name the group: \"Just as Keiko reached the front door, the lights went out.\"", "choices": ["time", "sudden", "somewhere else"]},
           {"type": "choice", "text": "Name the group: \"Meanwhile, back at the school, Coach Abara was still waiting.\"", "choices": ["time", "sudden", "somewhere else"]},
           {"type": "choice", "text": "Pick the transition that skips ahead.", "choices": ["right then", "two weeks later", "at that moment"]},
-          {"type": "problem", "text": "Fill the blank with a transition: \"Mira was waiting at the bus stop in the rain. ___, her bus was stuck behind a broken-down truck three blocks away.\"", "answer": "none"},
+          {"type": "problem", "text": "Fill the blank with a transition: \"Mira was waiting at the bus stop in the rain. ______, her bus was stuck behind a broken-down truck three blocks away.\"", "answer": "none"},
           {"type": "problem", "text": "Rewrite with three different transitions and no then: \"We woke up at the cabin. Then we ate pancakes. Then the power went out. Then we played cards by candlelight.\"", "answer": "lines", "lines": 4},
           {"type": "problem", "text": "What is wrong with this ending? \"Zoe's team lost the soccer game because no one passed the ball. Then aliens landed on the field. The end.\"", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "Write a conclusion that follows for this story: \"Luis forgot his lines in the school play. His friend whispered the first word from behind the curtain. Luis remembered the rest.\"", "answer": "lines", "lines": 4},

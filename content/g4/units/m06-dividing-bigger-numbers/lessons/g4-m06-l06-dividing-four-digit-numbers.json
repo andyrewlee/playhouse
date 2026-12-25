@@ -56,15 +56,15 @@
         "title": "Dividing four-digit numbers",
         "instructions_parent": "For each problem, your child writes an estimate first, divides in the work space with any strategy, and checks with multiplication.",
         "items": [
-          {"type": "problem", "answer": "none", "text": "Estimate: ___      1,200 ÷ 4 = ___", "work": 0.75},
-          {"type": "problem", "answer": "none", "text": "Estimate: ___      1,848 ÷ 8 = ___", "work": 0.75},
-          {"type": "problem", "answer": "none", "text": "Estimate: ___      3,951 ÷ 3 = ___", "work": 0.75},
-          {"type": "problem", "answer": "none", "text": "Estimate: ___      2,345 ÷ 4 = ___", "work": 0.75},
-          {"type": "problem", "answer": "none", "text": "Estimate: ___      6,324 ÷ 6 = ___", "work": 0.75},
-          {"type": "problem", "answer": "none", "text": "A farm sets out 5,000 strawberry plants in 7 equal rows and keeps any extras in pots. Estimate: ___      5,000 ÷ 7 = ___", "work": 0.75},
-          {"type": "problem", "answer": "none", "text": "Estimate: ___      9,999 ÷ 9 = ___", "work": 0.75},
-          {"type": "problem", "answer": "none", "text": "A fun run raises $6,035, split evenly among 5 animal shelters. Estimate: ___      6,035 ÷ 5 = ___", "work": 0.75},
-          {"type": "problem", "text": "A school collected 2,016 cans for a food drive and packed them equally into 9 boxes. How many cans are in each box?", "answer": "box", "work": 0.7},
+          {"type": "problem", "answer": "none", "text": "Estimate: ___      1,200 ÷ 4 = ___", "work": 1.0},
+          {"type": "problem", "answer": "none", "text": "Estimate: ___      1,848 ÷ 8 = ___", "work": 1.0},
+          {"type": "problem", "answer": "none", "text": "Estimate: ___      3,951 ÷ 3 = ___", "work": 1.0},
+          {"type": "problem", "answer": "none", "text": "Estimate: ___      2,345 ÷ 4 = ___", "work": 1.0},
+          {"type": "problem", "answer": "none", "text": "Estimate: ___      6,324 ÷ 6 = ___", "work": 1.0},
+          {"type": "problem", "answer": "none", "text": "A farm sets out 5,000 strawberry plants in 7 equal rows and keeps any extras in pots. Estimate: ___      5,000 ÷ 7 = ___", "work": 1.0},
+          {"type": "problem", "answer": "none", "text": "Estimate: ___      9,999 ÷ 9 = ___", "work": 1.0},
+          {"type": "problem", "answer": "none", "text": "A fun run raises $6,035, split evenly among 5 animal shelters. Estimate: ___      6,035 ÷ 5 = ___", "work": 1.0},
+          {"type": "problem", "text": "A school collected 2,016 cans for a food drive and packed them equally into 9 boxes. How many cans are in each box?", "answer": "box", "work": 1.0},
           {"type": "problem", "text": "Ngozi says 4,235 ÷ 7 = 65. Use an estimate to explain why Ngozi can't be right.", "answer": "lines", "lines": 3}
         ]
       }

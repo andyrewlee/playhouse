@@ -62,7 +62,7 @@
         "instructions_parent": "Your child rereads both texts on their own with the pit-stop card beside them, then writes the answers on the lines. Ask them to use the texts' own words where they can.",
         "items": [
           {"type": "passage"},
-          {"type": "problem", "text": "Ask the three questions about Talking in Light. Write yes or not sure for each, then give the text a light and say why.", "answer": "none", "visual": {"kind": "table", "rows": [["Words", "Following", "Knowing", "Light", "Why"], ["", "", "", "", ""]]}},
+          {"type": "problem", "text": "Ask the three questions about Talking in Light. Write yes or not sure for each, then give the text a light and say why.", "answer": "lines", "lines": 2, "visual": {"kind": "table", "rows": [["Words", "Following", "Knowing", "Light"], ["", "", "", ""]]}},
           {"type": "problem", "text": "Why does Grandpa sit outside every night? What does the story never say outright? Use two details.", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "What does Grandma's name for the field, \"the town that only comes out at night,\" mean?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Grandpa says, \"She answered him.\" Use the article to explain who answered and how.", "answer": "lines", "lines": 3},

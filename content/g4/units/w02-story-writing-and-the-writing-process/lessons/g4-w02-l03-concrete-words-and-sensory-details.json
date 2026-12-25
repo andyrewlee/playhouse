@@ -69,7 +69,7 @@
           {"type": "problem", "text": "Which sense? \"The hot cocoa burned the tip of my tongue.\"", "answer": "box", "box_width": 1.6},
           {"type": "problem", "text": "Rewrite with concrete words: \"I got a thing for my birthday, and it was cool.\"", "answer": "lines", "lines": 2},
           {"type": "choice", "text": "Pick the two best details for a scene where a kid is hiding during hide-and-seek. Circle two.", "choices": ["(a) the closet smelled like old shoes", "(b) the house had three bedrooms", "(c) footsteps creaked closer on the stairs", "(d) it was a Tuesday"]},
-          {"type": "problem", "text": "Fill a five senses chart for a thunderstorm at night, then write three sentences that use your best details.", "answer": "lines", "lines": 3, "visual": {"kind": "table", "min_cell": 0.9, "size": 17, "rows": [["Sense", "Exact details for a thunderstorm at night"], ["See", ""], ["Hear", ""], ["Smell", ""], ["Touch", ""], ["Taste", ""]]}},
+          {"type": "problem", "text": "Fill a five senses chart for a thunderstorm at night, then write three sentences that use your best details.", "answer": "lines", "lines": 3, "visual": {"kind": "table", "min_cell": 0.9, "rows": [["Sense", "Exact details for a thunderstorm at night"], ["See", ""], ["Hear", ""], ["Smell", ""], ["Touch", ""], ["Taste", ""]]}},
           {"type": "oral", "text": "Revise another moment of your unit story: one precise verb, one concrete noun and one detail from a sense you haven't used yet."}
         ]
       }

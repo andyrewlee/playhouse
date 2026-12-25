@@ -58,15 +58,15 @@
         "title": "Subtract mixed numbers",
         "instructions_parent": "Your child solves each problem in the work space, trading a whole for fraction parts when needed, and checks by adding the answer back.",
         "items": [
-          {"type": "problem", "answer": "none", "text": "3 4/5 - 1 1/5 = ___", "work": 0.55},
-          {"type": "problem", "answer": "none", "text": "Kwame had 5 7/8 yards of rope and used 2 3/8 yards for a tire swing. How much rope is left? 5 7/8 - 2 3/8 = ___", "work": 0.55},
-          {"type": "problem", "answer": "none", "text": "4 9/10 - 4 2/10 = ___", "work": 0.55},
-          {"type": "problem", "answer": "none", "text": "There were 2 1/3 pans of lasagna at the potluck, and 1 2/3 pans got eaten. How much is left? 2 1/3 - 1 2/3 = ___", "work": 0.55},
-          {"type": "problem", "answer": "none", "text": "4 1/6 - 2 5/6 = ___", "work": 0.55},
-          {"type": "problem", "answer": "none", "text": "6 3/8 - 3 7/8 = ___", "work": 0.55},
-          {"type": "problem", "answer": "none", "text": "Nadia made 3 liters of lemonade and has poured 1 1/4 liters. How much is left? 3 - 1 1/4 = ___", "work": 0.55},
-          {"type": "problem", "answer": "none", "text": "A fun run is 6 kilometers long. Farid has run 2 7/10 kilometers. How far is left? 6 - 2 7/10 = ___", "work": 0.55},
-          {"type": "problem", "answer": "none", "text": "5 2/12 - 2 9/12 = ___", "work": 0.55},
+          {"type": "problem", "answer": "none", "text": "3 4/5 - 1 1/5 = ___", "work": 0.85},
+          {"type": "problem", "answer": "none", "text": "Kwame had 5 7/8 yards of rope and used 2 3/8 yards for a tire swing. How much rope is left? 5 7/8 - 2 3/8 = ___", "work": 0.85},
+          {"type": "problem", "answer": "none", "text": "4 9/10 - 4 2/10 = ___", "work": 0.85},
+          {"type": "problem", "answer": "none", "text": "There were 2 1/3 pans of lasagna at the potluck, and 1 2/3 pans got eaten. How much is left? 2 1/3 - 1 2/3 = ___", "work": 0.85},
+          {"type": "problem", "answer": "none", "text": "4 1/6 - 2 5/6 = ___", "work": 0.85},
+          {"type": "problem", "answer": "none", "text": "6 3/8 - 3 7/8 = ___", "work": 0.85},
+          {"type": "problem", "answer": "none", "text": "Nadia made 3 liters of lemonade and has poured 1 1/4 liters. How much is left? 3 - 1 1/4 = ___", "work": 0.85},
+          {"type": "problem", "answer": "none", "text": "A fun run is 6 kilometers long. Farid has run 2 7/10 kilometers. How far is left? 6 - 2 7/10 = ___", "work": 0.85},
+          {"type": "problem", "answer": "none", "text": "5 2/12 - 2 9/12 = ___", "work": 0.85},
           {"type": "problem", "text": "Teddy says 4 1/5 - 2 3/5 = 2 2/5. Is Teddy right? Explain.", "answer": "lines", "lines": 3}
         ]
       }

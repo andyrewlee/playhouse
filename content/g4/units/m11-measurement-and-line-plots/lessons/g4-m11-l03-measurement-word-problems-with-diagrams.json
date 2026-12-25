@@ -63,16 +63,16 @@
         "title": "Measurement word problems with diagrams",
         "instructions_parent": "Read each problem aloud. Your child draws a diagram in the work space, such as a bar model or a number line, and writes the answer with its unit in the box.",
         "items": [
-          {"type": "problem", "text": "A ribbon is 5 m long. How many centimeters is that?", "answer": "box", "work": 0.7, "box_width": 1.6},
-          {"type": "problem", "text": "Amara rode a bike 2 km in the morning and 3 km in the afternoon. How many meters did Amara ride in all?", "answer": "box", "work": 0.7, "box_width": 1.6},
-          {"type": "problem", "text": "A movie starts at 2:30 and lasts 1 hour 40 minutes. When does it end?", "answer": "box", "work": 0.7, "box_width": 1.6},
-          {"type": "problem", "text": "A bottle holds 2 L of water. Diego drinks 600 mL. How many milliliters are left?", "answer": "box", "work": 0.7, "box_width": 1.6},
-          {"type": "problem", "text": "A box of 6 books has a mass of 3 kg. Each book has the same mass. What is the mass of one book in grams?", "answer": "box", "work": 0.7, "box_width": 1.6},
-          {"type": "problem", "text": "A bike costs $95. Yuki has saved $58. How much more does Yuki need?", "answer": "box", "work": 0.7, "box_width": 1.6},
-          {"type": "problem", "text": "A runner runs 400 m around a track 6 times. Is that more or less than 2 km? How much more or less?", "answer": "lines", "lines": 1, "work": 0.7},
-          {"type": "problem", "text": "A family drives 3 hours and 20 minutes. How many minutes is that?", "answer": "box", "work": 0.7, "box_width": 1.6},
-          {"type": "problem", "text": "Juice comes in 250 mL boxes. How many boxes make 3 L?", "answer": "box", "work": 0.7, "box_width": 1.6},
-          {"type": "problem", "text": "Three friends share the cost of a $27 pizza equally. Each friend also buys a $2 drink. How much does each friend spend in all?", "answer": "box", "work": 0.7, "box_width": 1.6}
+          {"type": "problem", "text": "A ribbon is 5 m long. How many centimeters is that?", "answer": "box", "work": 0.85, "box_width": 1.6},
+          {"type": "problem", "text": "Amara rode a bike 2 km in the morning and 3 km in the afternoon. How many meters did Amara ride in all?", "answer": "box", "work": 0.85, "box_width": 1.6},
+          {"type": "problem", "text": "A movie starts at 2:30 and lasts 1 hour 40 minutes. When does it end?", "answer": "box", "work": 0.85, "box_width": 1.6},
+          {"type": "problem", "text": "A bottle holds 2 L of water. Diego drinks 600 mL. How many milliliters are left?", "answer": "box", "work": 0.85, "box_width": 1.6},
+          {"type": "problem", "text": "A box of 6 books has a mass of 3 kg. Each book has the same mass. What is the mass of one book in grams?", "answer": "box", "work": 0.85, "box_width": 1.6},
+          {"type": "problem", "text": "A bike costs $95. Yuki has saved $58. How much more does Yuki need?", "answer": "box", "work": 0.85, "box_width": 1.6},
+          {"type": "problem", "text": "A runner runs 400 m around a track 6 times. Is that more or less than 2 km? How much more or less?", "answer": "lines", "lines": 1, "work": 0.85},
+          {"type": "problem", "text": "A family drives 3 hours and 20 minutes. How many minutes is that?", "answer": "box", "work": 0.85, "box_width": 1.6},
+          {"type": "problem", "text": "Juice comes in 250 mL boxes. How many boxes make 3 L?", "answer": "box", "work": 0.85, "box_width": 1.6},
+          {"type": "problem", "text": "Three friends share the cost of a $27 pizza equally. Each friend also buys a $2 drink. How much does each friend spend in all?", "answer": "box", "work": 0.85, "box_width": 1.6}
         ]
       }
     ]

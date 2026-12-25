@@ -59,10 +59,10 @@
             { "rect": [0.1, 1.05, 4.4, 0.45], "fill": "light" },
             { "rect": [0.1, 0.6, 4.4, 0.45], "fill": "gray" },
             { "rect": [0.1, 0.15, 4.4, 0.45], "fill": "ground" },
-            { "text": "A: pinecones", "at": [2.3, 1.66] },
-            { "text": "B: seashells", "at": [2.3, 1.21] },
-            { "text": "C: fish bones and mud", "at": [2.3, 0.76] },
-            { "text": "D: fern leaves", "at": [2.3, 0.31] }
+            { "text": "A: pinecones", "at": [2.3, 1.66], "align": "center", "size": 11.5 },
+            { "text": "B: seashells", "at": [2.3, 1.21], "align": "center", "size": 11.5 },
+            { "text": "C: fish bones and mud", "at": [2.3, 0.76], "align": "center", "size": 11.5 },
+            { "text": "D: fern leaves", "at": [2.3, 0.31], "align": "center", "size": 11.5 }
           ] } },
           { "type": "problem", "text": "Use the same cliff. Tell the story of how this place changed, in order.", "answer": "lines", "lines": 4 },
           { "type": "problem", "text": "Layers of rock are cut through by a river. Which is older, the layers or the river's valley? How do you know?", "answer": "lines", "lines": 2 },

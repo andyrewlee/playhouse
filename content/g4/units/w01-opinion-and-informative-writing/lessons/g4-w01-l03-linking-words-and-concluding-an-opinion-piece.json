@@ -64,10 +64,10 @@
         "items": [
           {"type": "choice", "text": "Which phrase gives an example?", "choices": ["in addition", "for instance"]},
           {"type": "choice", "text": "Which phrase tells what happened because of something?", "choices": ["as a result", "in order to"]},
-          {"type": "problem", "text": "Fill the blank: \"___ catch the 7:40 bus, Nia lays out tomorrow's clothes every night.\"", "answer": "none"},
-          {"type": "problem", "text": "Fill the blank: \"Reading every night builds your vocabulary. ___, it helps you fall asleep.\"", "answer": "none"},
-          {"type": "problem", "text": "Fill the blank: \"The Riverside Otters practiced passing all week. ___, they won Saturday's game 3 to 1.\"", "answer": "none"},
-          {"type": "problem", "text": "Fill the blank: \"Kids can help at home in many ways. ___, Arjun folds the laundry and sets the table every night.\"", "answer": "none"},
+          {"type": "problem", "text": "Fill the blank: \"______ catch the 7:40 bus, Nia lays out tomorrow's clothes every night.\"", "answer": "none"},
+          {"type": "problem", "text": "Fill the blank: \"Reading every night builds your vocabulary. ______, it helps you fall asleep.\"", "answer": "none"},
+          {"type": "problem", "text": "Fill the blank: \"The Riverside Otters practiced passing all week. ______, they won Saturday's game 3 to 1.\"", "answer": "none"},
+          {"type": "problem", "text": "Fill the blank: \"Kids can help at home in many ways. ______, Arjun folds the laundry and sets the table every night.\"", "answer": "none"},
           {"type": "choice", "text": "Which is the stronger concluding statement for a piece arguing that families should have a game night?", "choices": ["(a) \"Game night is on Fridays.\"", "(b) \"Because game night brings families together, gets everyone laughing and gives kids a break from screens, every family should try one.\""]},
           {"type": "problem", "text": "This conclusion has a problem: \"That's why kids should learn chess. Also, chess was invented a very long time ago.\" What's wrong, and how would you fix it?", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "Finish the other body paragraphs of your opinion piece, using at least one linking phrase in each.", "answer": "lines", "lines": 8}

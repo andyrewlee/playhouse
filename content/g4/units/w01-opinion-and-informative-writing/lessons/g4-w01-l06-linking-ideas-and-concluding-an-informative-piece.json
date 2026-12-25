@@ -66,11 +66,11 @@
         "instructions_parent": "Read each item aloud if it helps. Your child circles an answer or writes on the lines, as the item says. For problem 9, your child continues their own informative piece from Day 1; extra lined paper may help.",
         "items": [
           {"type": "choice", "text": "Which word tells why?", "choices": ["also", "because"]},
-          {"type": "problem", "text": "Fill the blank: \"Owls hunt at night. They ___ have soft feathers that make their flight almost silent.\"", "answer": "none"},
-          {"type": "problem", "text": "Fill the blank: \"Many birds fly south in the fall. ___, geese fly south in big V shapes.\"", "answer": "none"},
+          {"type": "problem", "text": "Fill the blank: \"Owls hunt at night. They ______ have soft feathers that make their flight almost silent.\"", "answer": "none"},
+          {"type": "problem", "text": "Fill the blank: \"Many birds fly south in the fall. ______, geese fly south in big V shapes.\"", "answer": "none"},
           {"type": "problem", "text": "Wren is making a pond guide for a little brother. Fill the blank: \"One way frogs stay safe is by hiding. ___ way is by jumping away fast.\"", "answer": "none"},
           {"type": "problem", "text": "Fill the blank: \"Penguins can't fly, ___ their wings are shaped like flippers for swimming.\" (Choose because or another.)", "answer": "none"},
-          {"type": "problem", "text": "Fill the blank: \"Cactus plants store water, ___ in their thick stems.\"", "answer": "none"},
+          {"type": "problem", "text": "Fill the blank: \"Cactus plants store water, ______ in their thick stems.\"", "answer": "none"},
           {"type": "choice", "text": "Bodhi's owl piece has the sections Where Owls Live, What Owls Eat and How Owls Hunt. Which is the stronger conclusion?", "choices": ["(a) \"Owls are my favorite bird.\"", "(b) \"Whether they live in a forest or a barn, owls are skilled night hunters that catch mice and insects with sharp eyes and silent wings.\""]},
           {"type": "problem", "text": "Ingrid jotted these facts for a report on bears. Link them into one smooth section with at least three linking words: \"Bears eat many foods. Bears eat berries. Bears eat fish. Bears eat a lot in the fall. They need fat to rest through the winter.\"", "answer": "lines", "lines": 4},
           {"type": "problem", "text": "Finish the other sections of your informative piece, with at least one linking word in each.", "answer": "lines", "lines": 8}

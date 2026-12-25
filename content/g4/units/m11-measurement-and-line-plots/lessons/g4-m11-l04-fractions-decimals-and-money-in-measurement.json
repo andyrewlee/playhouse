@@ -67,11 +67,11 @@
           {"type": "problem", "text": "How many minutes is 1/4 of an hour?", "answer": "box", "box_width": 1.6},
           {"type": "problem", "text": "How many grams is 1/2 kg?", "answer": "box", "box_width": 1.6},
           {"type": "problem", "text": "How many milliliters is 3 1/2 L?", "answer": "box", "box_width": 1.6},
-          {"type": "problem", "text": "A swim lesson starts at 3:15 and lasts 3/4 of an hour. When does it end?", "answer": "box", "work": 0.6, "box_width": 1.6},
-          {"type": "problem", "text": "Apples cost $1.25 each. How much do 4 apples cost?", "answer": "box", "work": 0.6, "box_width": 1.6},
-          {"type": "problem", "text": "Zainab buys a kite for $3.60 and a ball for $2.75. How much does Zainab spend?", "answer": "box", "work": 0.6, "box_width": 1.6},
-          {"type": "problem", "text": "Zainab pays for the kite and ball with a $10 bill. How much change does Zainab get?", "answer": "box", "work": 0.6, "box_width": 1.6},
-          {"type": "problem", "text": "Ines runs 1/4 km, rests, then runs 3/4 km. How many meters does Ines run in all?", "answer": "box", "work": 0.6, "box_width": 1.6},
+          {"type": "problem", "text": "A swim lesson starts at 3:15 and lasts 3/4 of an hour. When does it end?", "answer": "box", "work": 1.0, "box_width": 1.6},
+          {"type": "problem", "text": "Apples cost $1.25 each. How much do 4 apples cost?", "answer": "box", "work": 1.0, "box_width": 1.6},
+          {"type": "problem", "text": "Zainab buys a kite for $3.60 and a ball for $2.75. How much does Zainab spend?", "answer": "box", "work": 1.0, "box_width": 1.6},
+          {"type": "problem", "text": "Zainab pays for the kite and ball with a $10 bill. How much change does Zainab get?", "answer": "box", "work": 1.0, "box_width": 1.6},
+          {"type": "problem", "text": "Ines runs 1/4 km, rests, then runs 3/4 km. How many meters does Ines run in all?", "answer": "box", "work": 1.0, "box_width": 1.6},
           {"type": "problem", "text": "Teddy says 2 1/2 hours is 250 minutes. Fix Teddy's work.", "answer": "lines", "lines": 2}
         ]
       }

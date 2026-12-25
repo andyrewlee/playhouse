@@ -58,12 +58,12 @@
         "title": "Times as many or more than?",
         "instructions_parent": "Read each problem aloud. For 1 to 6, your child writes \"times\" or \"adding\", an equation with a letter, and the answer in a sentence. For 7 and 8, they follow the direction.",
         "items": [
-          {"type": "problem", "text": "Yusuf has 9 baseball cards. Zainab has 6 times as many. How many cards does Zainab have?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Yusuf has 9 baseball cards. Oskar has 6 more than Yusuf. How many cards does Oskar have?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "A whale is 50 feet long. A shark is 10 feet long. How many times as long is the whale?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "A whale is 50 feet long. A shark is 10 feet long. How much longer is the whale?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "A pumpkin weighs 8 pounds. A watermelon weighs 3 pounds less. How much does the watermelon weigh?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "A pumpkin weighs 8 pounds. A giant pumpkin weighs 9 times as much. How much does the giant pumpkin weigh?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Yusuf has 9 baseball cards. Zainab has 6 times as many. How many cards does Zainab have?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Yusuf has 9 baseball cards. Oskar has 6 more than Yusuf. How many cards does Oskar have?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A whale is 50 feet long. A shark is 10 feet long. How many times as long is the whale?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A whale is 50 feet long. A shark is 10 feet long. How much longer is the whale?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A pumpkin weighs 8 pounds. A watermelon weighs 3 pounds less. How much does the watermelon weigh?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A pumpkin weighs 8 pounds. A giant pumpkin weighs 9 times as much. How much does the giant pumpkin weigh?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Write a times sentence and an adding sentence that compare 36 and 4.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Is this true or false? \"21 is 3 times as many as 7, so 21 is also 3 more than 7.\" Explain.", "answer": "lines", "lines": 2}
         ]
