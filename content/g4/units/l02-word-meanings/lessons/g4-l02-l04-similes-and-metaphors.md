@@ -76,7 +76,7 @@ About 8 minutes.
 Your child works the printed page. For items 1 to 7, they write simile or metaphor, the two things compared and what it means.
 
 1. The kitten's fur was as soft as a cloud.
-2. When Dad found out about the broken window, he was a volcano.
+2. When my sister found the empty cookie jar, she was a volcano.
 3. Olu's new puppy eats like a horse.
 4. The highway was a parking lot during the snowstorm; no one moved for an hour.
 5. After practicing for weeks, Zainab played the piano like a professional.
@@ -86,7 +86,7 @@ Your child works the printed page. For items 1 to 7, they write simile or metaph
 9. Finish this simile in your own words: "The empty house was as quiet as ..."
 10. Write a metaphor about a place you know, then explain it.
 
-**Answer key:** 1. simile; fur and a cloud; the fur was very soft 2. metaphor; Dad and a volcano; Dad got very angry and burst out like an eruption 3. simile; the puppy and a horse; the puppy eats a lot 4. metaphor; the highway and a parking lot; the cars were stopped and not moving 5. simile; Zainab and a professional; she played very well 6. metaphor; the blanket and a hug; it felt warm and comforting 7. simile; the questions and pie; they were very easy 8. "I like summer best," because like means enjoy there and nothing is compared 9. any fitting ending, such as a library at night or a mouse 10. any metaphor with a sensible explanation, such as "My bedroom is a jungle" meaning messy and crowded with stuff.
+**Answer key:** 1. simile; fur and a cloud; the fur was very soft 2. metaphor; the sister and a volcano; she got very angry and burst out like an eruption 3. simile; the puppy and a horse; the puppy eats a lot 4. metaphor; the highway and a parking lot; the cars were stopped and not moving 5. simile; Zainab and a professional; she played very well 6. metaphor; the blanket and a hug; it felt warm and comforting 7. simile; the questions and pie; they were very easy 8. "I like summer best," because like means enjoy there and nothing is compared 9. any fitting ending, such as a library at night or a mouse 10. any metaphor with a sensible explanation, such as "My bedroom is a jungle" meaning messy and crowded with stuff.
 
 In the app game, before tapping, your child names the two things being compared out loud, the way they did with the bag.
 

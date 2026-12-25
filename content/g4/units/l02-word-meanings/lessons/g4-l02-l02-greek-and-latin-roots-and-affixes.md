@@ -15,12 +15,12 @@ About 12 minutes.
 - About 25 building bricks, such as LEGO, in two colors. Put a strip of masking tape on each.
 - Roots go on one color, with the meaning in small letters under the part: graph (write), tele (far), photo (light), auto (self), phon (sound), scope (see), peri (around), micro (small), bio (life), geo (earth), therm (heat), meter (measure), port (carry), spect (look), aud (hear), struct (build), rupt (break), dict (say).
 - Affixes go on the other color: trans- (across), inter- (between), pre- (before), -logy (the study of), -or (a person who), -able (can be), -ion (the act of). No bricks? Use index cards and slide them side by side.
-- On paper, write four words in a column: telephone, telescope, television, telling.
+- On paper, write three words in a column: telephone, telescope, television. Lower down, write telling.
 - A sheet of paper, a marker, a pencil and a small bag.
 
 ## Questions to ask
 
-- **Warm-up:** "Four words, and one doesn't belong. Which one, and why?"
+- **Warm-up:** "If I sent you a teletickle, what do you think would happen?"
 - **Ask, don't tell:** "Which brick is the root? What does each brick mean? Snap the meanings together: what could the whole word mean?" "Does that meaning fit the sentence? How do you know?" "What other words can you build with this brick?"
 - **If your child is stuck:** Cover all but one brick with your hand and ask about that brick alone. Then use a word they already own: "Photo, like the photos on the fridge. What does a camera need to take one?"
 - **When they get it right:** "What if we put micro in front of phone instead of tele? What would a microphone do?" Then hand them a science book: "Find a word with spect or port in it."
@@ -28,15 +28,15 @@ About 12 minutes.
 
 ## Day 1: Teach
 
-### Step 1. Odd one out: four tele words (4 min)
+### Step 1. Invent: the teletickle (4 min)
 
-**Do:** Show the column: telephone, telescope, television, telling.
+**Do:** Show telephone, telescope and television, with telling covered.
 
-**Say:** "One of these doesn't belong. Which one? There's more than one good answer."
+**Say:** "I've invented the teletickle. Nobody has ever seen one. Look at these three words. What does my teletickle do?"
 
-**Your child:** Often "Telescope, because you look through it" or "Telling, because it's not a machine." Take any reason, then ask, "What part do three of them share?" Hand over the tele brick and let them read the meaning: far.
+**Your child:** Often "It's a tickling machine with a screen." Ask, "Who can hear you on a telephone? Where is the thing you see in a telescope?" until they get to "It tickles somebody who's far away!" Then hand over the tele brick and let them read the meaning: far. They invent one tele thing of their own.
 
-**Say:** "Tele is Greek for far. A telephone carries a voice far. Telling starts with t-e-l-e too. Does far fit telling? No. Those letters are just a look-alike. Keep that in mind."
+**Say:** (uncover telling) "Tele is Greek for far. Telling starts with t-e-l too. Does far fit telling? No. Those letters are just a look-alike. Keep that in mind."
 
 ### Step 2. Build: snap words onto graph (7 min)
 
