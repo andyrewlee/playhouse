@@ -67,7 +67,7 @@ Over the next 150 years, many countries made vaccination common or even required
 
 **Say:** "Every card on the table is in here. Find where each one shows up, and what it has to do with the others."
 
-**Your child:** Often surprised by Onesimus and the bomb. Let them react. A reader who says "Wait, someone bombed him?" is reading for how events connect. If they ask what became of Onesimus, little is known. Mather chose that name for him, from the Bible; his own name isn't in the records.
+**Your child:** Often surprised by Onesimus and the bomb. Let them react. A reader who says "Wait, someone bombed him?" is reading for how events connect. If they ask what became of Onesimus, little is known. Mather chose that name for him, from the Bible. The name he was born with isn't in the records.
 
 ### Step 3. Sort: person, event or idea? (6 min)
 
