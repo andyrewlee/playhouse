@@ -4,6 +4,7 @@
 
 Do the check after lesson 7, over two sittings of about 40 minutes, then two longer ones on other days: about 75 minutes for M3 and 65 for M4. Sit side by side and call it a reading conversation, not a test.
 
+- **Print:** [the texts your child reads](/printables/g6/printables/checks/g6-r01-check-texts.pdf).
 - **Before you start:** read the story Middle C and the poem The High Dive (below) yourself, and practice the two performances described here, so you can do them smoothly. Reread Three Mornings at Cutter's Landing from lesson 3.
 - **Sitting 1 (items 1 to 9):** read Middle C together, taking turns by paragraph. Your child reads Part 1 alone in item 7.
 - **Sitting 2 (items 10 to 18 and the mixed items):** reread Middle C together first. For item 12, your child reads The High Dive silently and tells you what they picture; then you perform it. For item 16, your child reads the part of Part 2 silently first; then you read it aloud. Before item 17, remind your child of Three Mornings at Cutter's Landing; you may reread it together, but don't retell it. Your child reads the poem alone in item 18.

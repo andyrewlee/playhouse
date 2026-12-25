@@ -37,11 +37,11 @@ Some items are mixed (51 to 57, 103, 132, 162 to 164 and 173). They put skills f
 ## What you need
 
 - **Math days 1 and 2:** paper and a pencil, grid paper (with some sheets showing all four quadrants, axes from −10 to 10), a hundredths grid (a 10 by 10 square drawn on grid paper), and a ruler.
-- **Math day 3:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper.
-- **English day 4:** The Road in the Way, Built for Hooves and Paws, The Camera Checker's Notebook, Two Roads, Before and After, and the two pages after them, copied out or printed; paper and a pencil; a computer or tablet with a keyboard and a simple writing program, with the spelling and grammar checkers off; a clock.
-- **English, reading:** the texts at the end of this page, copied out or printed (with the table and the bar graph drawn as described); paper and a pencil. You'll read two parts in the play.
+- **Math day 3:** [Problems to Work Alone, printed with room to work](/printables/g6/printables/checks/g6-year-end-math-alone.pdf); extra paper and a pencil; grid paper.
+- **English day 4:** [the sources and questions, printed with room to answer](/printables/g6/printables/checks/g6-year-end-reading-alone.pdf); [the writing task, with a plan box and lines](/printables/g6/printables/checks/g6-year-end-writing-alone.pdf); a pencil; a computer or tablet with a keyboard and a simple writing program, with the spelling and grammar checkers off; a clock.
+- **English, reading:** [the texts for days 1 to 3, printed](/printables/g6/printables/checks/g6-year-end-texts.pdf), with the bar graph and the timeline; paper and a pencil. You'll read two parts in the play.
 - **English, any day (writing, speaking and language):** paper and a pencil; a computer or tablet with a keyboard and a simple writing program; a voice recorder on a phone or tablet that works without the internet; a dictionary and a thesaurus, in print or as an app that works without the internet; the texts from English days 1 and 2; for the research project, a library book about honeybees and a website you choose together; and the honey harvest graph for item 109, drawn as that item describes.
-- **English day 2:** Walking to Freedom, its timeline, the walker's diary and the newspaper column, from the end of this page, copied out or printed; your child's History reading log from the unit "Reading history"; paper and a pencil.
+- **English day 2:** Walking to Freedom, its timeline, the walker's diary and the newspaper column, from the same printed texts; your child's History reading log from the unit "Reading history"; paper and a pencil.
 - **Science day and history day:** paper and a pencil. Copy the tables and lists in items 153, 155, 158, 164, 165, 170 and 172 onto paper first, without the answers, so your child can look at them. Write the formula in item 152 as you ask it. There is nothing to build or mix.
 
 ## How to run it
@@ -69,7 +69,7 @@ On the other math days you sit side by side, most questions are about one skill,
 
 ### Running the day
 
-- **Before you start.** Print or copy Problems to Work Alone, from the end of this page. Don't talk about them first. Say: "Today you're the only one working. Some of these are hard, and I can't help. Show me how you think on the paper."
+- **Before you start.** [Print Problems to Work Alone](/printables/g6/printables/checks/g6-year-end-math-alone.pdf). The same problems are at the end of this page. Don't talk about them first. Say: "Today you're the only one working. Some of these are hard, and I can't help. Show me how you think on the paper."
 - **Two sittings, about 40 minutes each.** Problems 174 to 178 in the first, and 179 to 183 after a long break or the next morning. The last problem is the longest.
 - **What your child does.** They write the steps, the answer with its unit, and a sentence or a drawing wherever a problem asks why. If one is too hard, they circle it, go on and come back at the end.
 - **What you may do.** Read a problem aloud, as often as they ask, and say "Keep going" or "Take a break."
@@ -100,7 +100,7 @@ On the other days you sit side by side, and you can give a hint. Today your chil
 
 ### Running the day
 
-- **Before you start.** Print or copy the four sources, Questions to Answer on Your Own and Your Writing Task, from the end of this page. Don't read or talk about them first. Say: "You're on your own today. I can't help with the reading or the writing. Do what you can, and tell me when you're done."
+- **Before you start.** Print [the four sources and the questions](/printables/g6/printables/checks/g6-year-end-reading-alone.pdf) and [the writing task](/printables/g6/printables/checks/g6-year-end-writing-alone.pdf). The same words are at the end of this page. Don't read or talk about them first. Say: "You're on your own today. I can't help with the reading or the writing. Do what you can, and tell me when you're done."
 - **First sitting, about 60 minutes.** Your child reads the four sources and answers the six questions in writing. They may look back, underline and write in the margins.
 - **Second sitting, about 80 minutes.** Do it after a long break or the next morning. Your child reads the writing task, plans for about 10 minutes, types the piece, then reads it over and revises for about 15 minutes. The sources and their answers stay on the table.
 - **What you may do.** Read the directions aloud, help with the computer, and say "Keep going" or "Take a break."
@@ -431,7 +431,7 @@ The Millrace Garden Club
 
 ### Walking to Freedom
 
-*Your child reads this history article and its two short sources on English day 2 (items 140 to 149). Copy them in large type, and draw the timeline as a line with the five dates marked in order. The article is a secondary source. Its facts are real. The diary entry and the newspaper column were written for this check, in the style of 1956; they are not real documents.*
+*Your child reads this history article and its two short sources on English day 2 (items 140 to 149). Copy them in large type, and draw the timeline as a line with the five dates marked in order. The facts in the article are real. The article is a secondary source. The diary entry and the newspaper column were written for this check, in the style of 1956; they are not real documents.*
 
 In 1955, the city buses of Montgomery, Alabama, were segregated, which means Black and white riders were kept apart by law. White riders sat in the front. Black riders paid at the front door, then often had to get off and walk around to board through the back door. If the white section filled up, the driver could order Black riders to give up their seats. Yet most of the people who rode the buses were Black.
 
@@ -567,7 +567,7 @@ E. Each fish needs 2.5 gallons of water. There are 4 red fish for every 5 blue f
 
 ### The Road in the Way
 
-*English day 4, source 1. Your child reads this and the next three sources alone (items 184 to 193). The facts are real.*
+*Source 1. Your child reads this and the next three sources alone on English day 4 (items 184 to 193). The facts are real.*
 
 A highway connects people. It lets a family visit relatives three hundred miles away and brings oranges to towns where no orange tree could grow. For the animals that lived there before the pavement did, the same highway may be the most dangerous thing in the landscape.
 
@@ -630,7 +630,7 @@ Researchers noticed one more thing. When people used a crossing, animals used it
 
 *Hand this page to your child with the four sources. The answers are in items 184 to 189.*
 
-You may look back at the sources as often as you like. Write your answers on paper or type them.
+You may look back at the sources as often as you like. Write your answers or type them.
 
 **1.** Part A: What is the central idea of The Road in the Way?
 

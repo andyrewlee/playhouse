@@ -4,7 +4,7 @@
 
 Do the check after lesson 8, over two sittings of about 35 minutes and a third sitting for items 21 to 24. Sit side by side and call it a reading challenge, not a test.
 
-- **Before you start:** read the check text, the dish diagram and timeline, the two tellings and the letter (below) yourself. Copy them in large type, with the diagram, timeline, tellings and letter on their own sheets.
+- **Before you start:** read the check text, the dish diagram and timeline, the two tellings and the letter (below) yourself. [Print them for your child](/printables/g6/printables/checks/g6-r02-check-texts.pdf), with the check poem.
 - **Sitting 1 (items 1 to 10):** your child reads Penicillin: From a Moldy Dish to a Medicine on their own first, then you read it aloud together. Look at the diagram and timeline before item 7, read the letter before item 6 and the two tellings before item 9. Your child reads alone in item 10.
 - **Sitting 2 (items 11 to 20 and the mixed items):** reread all the texts together first. Your child reads alone in item 20.
 - **Items 21 to 24 (after lesson 8):** these use a hard book from home your child hasn't read, the check poem, a 25-minute writing sitting and your child's writer's notebook, so give them a third sitting of their own. For item 21, have the scaffold ladder card from lesson 8 on the table: rung 1, read alone; rung 2, preview the first and last paragraphs; rung 3, ask about two or three words or facts first; rung 4, read one part at a time and say the gist; rung 5, listen and follow along; rung 6, read together.

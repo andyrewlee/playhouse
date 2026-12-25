@@ -10,10 +10,12 @@ A unit's `check.md` and a level's `readiness-check.md` hold every word, and stay
 A page: {"id", "from" (the .md under content/<level>/), "strand" (m, r, w ...), "label" (for the footer),
 "note" (small print for the grown-up on page 1), "sheets": [...]}. Each sheet starts on a new page:
 
-  {"title", "texts": ["heading", ...], "figures": {"start of a paragraph": {"title", "visual"}}, "drop": ["start", ...]}
+  {"title", "texts": ["heading", ...], "figures": {"start of a paragraph": {"title", "visual"}}, "drop": ["start", ...],
+   "numbered": true}
       texts to read. Notes to the grown-up are left out. A figure is drawn in place of the paragraph that starts
       that way; a paragraph in "drop" is left out.
-      A paragraph that starts "**Timeline" is drawn as one, from the list under it.
+      "numbered" prints a number beside each paragraph, or each line of a poem.
+      A paragraph that starts "**Timeline", or a heading "Timeline", is drawn as one, from the list under it.
   {"title", "problems": "heading", "half": 1 or 2, "room": {"157": "w1.5 l2", "159A": "s2"}, "visual": {"157": {...}}}
       numbered problems with lettered parts; "half" is before or after the long break.
   {"title", "questions": "heading", "room": {"2A": "l3"}}
@@ -43,7 +45,8 @@ from reportlab.pdfgen import canvas as rl_canvas
 
 INCH = R.INCH
 GUT = 34
-FOR_PARENT = re.compile(r"\b(your child|items? \d|draw|copy|sketch|day \d|words long|headings)", re.I)
+# a note to the grown-up, or one that answers a question ("Is this a primary or a secondary source?")
+FOR_PARENT = re.compile(r"\b(your child|items? \d|draw|copy|sketch|day \d|words long|headings|(primary|secondary) source)", re.I)
 BREAK = re.compile(r"^\*Take a long break here")
 
 
@@ -188,21 +191,22 @@ def texts_of(md, sheet):
     out = []
     for heading in sheet["texts"]:
         md_, first = "", True
-        name = re.sub(r"^The (check|second) \w+: ", "", heading)
+        name = re.sub(r"^The (check |second |magazine )?\w+: ", "", heading)
 
         def flush():
             nonlocal md_, first
             if md_.strip():
                 out.append(Piece({"type": "passage", "section": "Text", "md": "## Text\n\n" + md_,
-                                  "title": name if first and name != sheet.get("title") else None}))
+                                  "title": name if first and name != sheet.get("title") else None,
+                                  **({"numbered": True} if sheet.get("numbered") else {})}))
                 first = False
             md_ = ""
         line = False
         for par in paragraphs(section(md, heading)):
-            if re.match(r"\*\*Timeline|Draw a long line", par):
+            if re.match(r"\*\*Timeline|#+ Timeline$|Draw a long line", par):
                 line = True
-                md_ += "#### " + ("Timeline" if par[0] == "*" else heading) + "\n\n"
-                first = first and par[0] == "*"
+                md_ += "#### " + (heading if par[0] == "D" else "Timeline") + "\n\n"
+                first = first and par[0] != "D"
                 continue
             if line and par.startswith("- "):
                 flush()
