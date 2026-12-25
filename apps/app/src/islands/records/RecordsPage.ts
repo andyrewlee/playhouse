@@ -6,8 +6,10 @@
 import {
 	entryName as nameOfEntry,
 	hoursOf,
+	isDay,
 	LEVEL_IDS,
 	LEVEL_NAMES,
+	MOST_MINUTES,
 	schoolYearOf,
 	SUBJECT_IDS,
 	SUBJECT_NAMES,
@@ -17,6 +19,7 @@ import {
 	type SubjectId,
 } from "@playhouse/curriculum"
 import { Button } from "@playhouse/uicontext/Button"
+import { Callout } from "@playhouse/uicontext/Callout"
 import { FormField, Input, Select } from "@playhouse/uicontext/FormControls"
 import { PageHeader } from "@playhouse/uicontext/PageHeader"
 import { Table } from "@playhouse/uicontext/Table"
@@ -40,6 +43,18 @@ const Draft = Schema.Struct({
 	subject: Schema.Literals(SUBJECT_IDS),
 	minutes: Schema.String,
 	day: Schema.String,
+	/** Why the thing typed in wasn't added. */
+	problem: Schema.NullOr(Schema.String),
+	/** What was just taken off, so it can be put back. */
+	removed: Schema.NullOr(
+		Schema.Struct({
+			day: Schema.String,
+			key: Schema.String,
+			minutes: Schema.Finite,
+			title: Schema.optional(Schema.String),
+			subject: Schema.optional(Schema.Literals(SUBJECT_IDS)),
+		}),
+	),
 })
 
 export const RecordsPageMessage = UiSchema.TaggedEnum({
@@ -50,6 +65,7 @@ export const RecordsPageMessage = UiSchema.TaggedEnum({
 	ChangedDay: { value: Schema.String },
 	SubmittedAdd: {},
 	ClickedRemove: { day: Schema.String, key: Schema.String },
+	ClickedPutBack: {},
 	ClickedPrint: {},
 })
 
@@ -98,25 +114,48 @@ export const RecordsPageNoDeps = Html.component({
 		subject: "other" as const,
 		minutes: "60",
 		day: $.props.today,
+		problem: null,
+		removed: null,
 	}),
 	update: {
 		PickedYear: ($, { from }) => $.evolve({ yearOf: from }),
-		ChangedTitle: ($, { value }) => $.evolve({ title: value }),
+		ChangedTitle: ($, { value }) => $.evolve({ title: value, problem: null }),
 		PickedSubject: ($, { value }) => $.evolve({ subject: value }),
-		ChangedMinutes: ($, { value }) => $.evolve({ minutes: value }),
-		ChangedDay: ($, { value }) => $.evolve({ day: value }),
+		ChangedMinutes: ($, { value }) => $.evolve({ minutes: value, problem: null }),
+		ChangedDay: ($, { value }) => $.evolve({ day: value, problem: null }),
 		SubmittedAdd: ($) => {
 			const { title, subject, day } = $.model
 			const minutes = Math.round(Number($.model.minutes))
-			if (!title.trim() || !(minutes > 0) || !/^\d{4}-\d{2}-\d{2}$/.test(day)) return $
+			const not = (problem: string) => $.evolve({ problem })
+			if (!title.trim()) return not("Say what you did first.")
+			if (!(minutes > 0 && minutes <= MOST_MINUTES))
+				return not(`Say how many minutes it took, from 1 to ${MOST_MINUTES}.`)
+			if (!isDay(day) || day > $.props.today) return not("Pick the day it happened, up to today.")
 			const key = `other:${title.trim().toLowerCase()}`
 			// The same thing twice on one day is one thing.
-			if ($.reads.log.some((e) => e.day === day && e.key === key)) return $
-			return $.evolve({ title: "" }).run(
-				ToggleLog.set({ day, key, minutes: Math.min(minutes, 960), title: title.trim(), subject }),
+			if ($.reads.log.some((e) => e.day === day && e.key === key))
+				return not("That's in the record for that day already.")
+			return $.evolve({ title: "", problem: null }).run(
+				ToggleLog.set({ day, key, minutes, title: title.trim(), subject }),
 			)
 		},
-		ClickedRemove: ($, { day, key }) => $.run(ToggleLog.set({ day, key, minutes: 0 })),
+		ClickedRemove: ($, { day, key }) => {
+			const entry = $.reads.log.find((e) => e.day === day && e.key === key)
+			if (!entry) return $
+			const { minutes, title, subject } = entry
+			return $.evolve({ removed: { day, key, minutes, title, subject } }).run(
+				ToggleLog.set({ day, key, minutes: 0 }),
+			)
+		},
+		ClickedPutBack: ($) => {
+			const { removed } = $.model
+			if (removed === null) return $
+			const back = $.evolve({ removed: null })
+			// ticked again meanwhile, here or on another device
+			return $.reads.log.some((e) => e.day === removed.day && e.key === removed.key)
+				? back
+				: back.run(ToggleLog.set(removed))
+		},
 		ClickedPrint: ($) => $.run(PrintPage.make()),
 	},
 	view: (h, model) => {
@@ -292,8 +331,20 @@ export const RecordsPageNoDeps = Html.component({
 						),
 						Button(h, { tone: "primary", type: "submit" }).children("Add"),
 					),
+				model.problem !== null && Callout(h, { tone: "warning" }, model.problem),
 			),
 			sx(h.h2, undefined, ps.sectionTitle).children("Day by day"),
+			model.removed !== null &&
+				sx(h.div, undefined, styles.noPrint)
+					.key("removed")
+					.children(
+						Callout(h, { tone: "info" }, [
+							`Took ${entryName(model.removed, name)} off ${when(model.removed.day)}. `,
+							Button(h, { size: "sm" })
+								.on("click", RecordsPageMessage.ClickedPutBack())
+								.children("Put it back"),
+						]),
+					),
 			Table(h, {
 				label: "Day by day",
 				empty: "Nothing yet.",
