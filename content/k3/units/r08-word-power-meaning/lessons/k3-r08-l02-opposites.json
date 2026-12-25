@@ -194,21 +194,30 @@
         "say": "Listen to the sentence and tap the picture that shows the opposite. The snowman is cold. Tap something that is the opposite of cold.",
         "options": [{"picture": "snowflake"}, {"picture": "fire"}, {"picture": "ice"}],
         "answer": 1,
-        "hints": ["What is the word in the sentence?", "Which picture is the other way from that?"]
+        "hints": [
+          "If you act out cold, what does the other way feel like?",
+          "Which one would melt the snowman?"
+        ]
       },
       {
         "type": "choose",
         "say": "The mouse is little. Tap something that is the opposite of little.",
         "options": [{"picture": "big-elephant"}, {"picture": "ant"}, {"picture": "bee"}],
         "answer": 0,
-        "hints": ["What is the word in the sentence?", "Which picture is the other way from that?"]
+        "hints": [
+          "If you make yourself little, what is the other way?",
+          "Which one could never hide in a shoe?"
+        ]
       },
       {
         "type": "choose",
         "say": "Mia felt sad. Then her friend came to play. Tap the picture that shows the opposite of sad.",
         "options": [{"picture": "cry"}, {"picture": "happy"}, {"picture": "sleepy"}],
         "answer": 1,
-        "hints": ["What is the word in the sentence?", "Which picture is the other way from that?"]
+        "hints": [
+          "If you make a sad face, what is the other way?",
+          "Which face did Mia make when her friend came?"
+        ]
       },
       {
         "type": "say-aloud",

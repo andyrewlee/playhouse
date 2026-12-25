@@ -169,7 +169,10 @@
         "say": "You are in the library and want to tell a secret. Do you shout, whisper or sing?",
         "options": [{"text": "shout"}, {"text": "whisper"}, {"text": "sing"}],
         "answer": 1,
-        "hints": ["Should it be loud or quiet?", "Should it be fast or slow?"]
+        "hints": [
+          "Should it be loud or quiet?",
+          "Which way could only your friend hear you?"
+        ]
       },
       {
         "type": "order",

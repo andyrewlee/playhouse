@@ -22,13 +22,13 @@ Five minutes. Find a jar or small box to be the word jar and let your child deco
 ## Day 1: Teach, step by step (about 15 minutes)
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. For Step 2, 'The Noticing Walk' is printed further down, under Read-aloud.*
 
-### Step 1. Guess: how many sounds in one minute? (3 min)
+### Step 1. Listen: what can we hear in one minute? (3 min)
 
-**Do:** Sit in the kitchen together. Ask for a guess first, then start the timer. Both of you close your eyes, and your child holds up one finger for each different sound they hear.
+**Do:** Sit in the kitchen together and start the timer. Both of you close your eyes, and your child holds up one finger for each different sound they hear.
 
-> **Say:** “How many different sounds do you think we'll hear in one minute? Guess. Now eyes closed, one finger for each sound.”
+> **Say:** “Let's catch every sound in our kitchen for one minute. Eyes closed, one finger for each new sound. Then we'll tell each other what we caught.”
 
-**Your child says or does:** A guess like "a hundred!" or "none". Then two or three fingers: the fridge humming, a car outside, a clock. Ask "So right now, is our kitchen noisy or quiet? Why?" If they say "noisy" for a quiet room, ask "Would you have to cover your ears?"
+**Your child says or does:** Two or three fingers: the fridge humming, a car outside, a clock. Ask "So right now, is our kitchen noisy or quiet? Why?" If they say "noisy" for a quiet room, ask "Would you have to cover your ears?"
 
 ### Step 2. Story: read 'The Noticing Walk' and catch the words (4 min)
 

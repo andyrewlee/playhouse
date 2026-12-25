@@ -150,28 +150,40 @@
         "say": "Listen to the word. Tap the picture that matches it. Which one is colorful?",
         "options": [{"picture": "rainbow"}, {"picture": "rock"}, {"picture": "milk"}],
         "answer": 0,
-        "hints": ["Say the word. What does it mean?", "Which picture shows that?"]
+        "hints": [
+          "How many colors can you see on each one?",
+          "Which one has lots and lots of bright colors?"
+        ]
       },
       {
         "type": "choose",
         "say": "Which one is cozy?",
         "options": [{"picture": "cactus"}, {"picture": "bed"}, {"picture": "ice"}],
         "answer": 1,
-        "hints": ["Say the word. What does it mean?", "Which picture shows that?"]
+        "hints": [
+          "Where would you like to snuggle up?",
+          "Which one is warm and soft?"
+        ]
       },
       {
         "type": "choose",
         "say": "Who is being helpful?",
         "options": [{"picture": "doctor"}, {"picture": "sleep"}, {"picture": "angry"}],
         "answer": 0,
-        "hints": ["Say the word. What does it mean?", "Which picture shows that?"]
+        "hints": [
+          "Who is doing something for someone else?",
+          "Who takes care of people when they are sick?"
+        ]
       },
       {
         "type": "choose",
         "say": "Which one needs gentle hands?",
         "options": [{"picture": "rock"}, {"picture": "egg"}, {"picture": "block"}],
         "answer": 1,
-        "hints": ["Say the word. What does it mean?", "Which picture shows that?"]
+        "hints": [
+          "What would happen if you squeezed each one hard?",
+          "Which one has a thin shell that can crack?"
+        ]
       },
       {
         "type": "say-aloud",

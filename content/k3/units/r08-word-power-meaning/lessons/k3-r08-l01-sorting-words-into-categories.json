@@ -123,7 +123,10 @@
           {"picture": "dress", "text": "dress", "bin": 2},
           {"picture": "lion", "text": "lion", "bin": 1}
         ],
-        "hints": ["Can you eat it, wear it, or is it an animal?", "Which group does it look like?"]
+        "hints": [
+          "Can you eat it, wear it, or is it an animal?",
+          "What would you do with it, bite it, pet it or pull it on?"
+        ]
       },
       {
         "type": "sort",
@@ -137,7 +140,10 @@
           {"picture": "boat", "text": "boat", "bin": 0},
           {"picture": "cheese", "text": "cheese", "bin": 1}
         ],
-        "hints": ["Can you eat it, wear it, or is it an animal?", "Which group does it look like?"]
+        "hints": [
+          "Can you ride in it, or can you eat it?",
+          "Would it go in a garage or in a kitchen?"
+        ]
       },
       {
         "type": "sort",
@@ -151,7 +157,10 @@
           {"picture": "doll", "text": "doll", "bin": 0},
           {"picture": "scissors", "text": "scissors", "bin": 1}
         ],
-        "hints": ["Can you eat it, wear it, or is it an animal?", "Which group does it look like?"]
+        "hints": [
+          "Is it for playing, or for getting a job done?",
+          "Would you use it to fix, dig or cut something?"
+        ]
       },
       {
         "type": "choose",
