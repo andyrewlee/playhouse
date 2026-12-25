@@ -10,7 +10,7 @@ It's a talking unit more than a reading one. You'll need at least one other pers
 
 The unit is about how things work, not about parties or who should win. You'll have views, and your child will hear them in time. For these four weeks, try "Some people think..., and others think..." and ask for the best reason on each side.
 
-It takes about four weeks, with three days of around 35 minutes for each lesson. Look up when your town or county board meets *before* you start. A visit fits best beside lesson 4.
+It takes about four weeks, with three days of around 35 minutes for each lesson. Look up when your town or county board meets *before* you start. A visit fits best beside lesson 4. If evenings are hard, many boards post a video, and ten minutes of one is enough. As in the other history units, you can do the reading aloud and write down what your child says.
 
 ## Lessons at a glance
 

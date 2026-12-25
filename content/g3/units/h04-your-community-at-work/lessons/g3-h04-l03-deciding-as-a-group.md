@@ -35,7 +35,7 @@ About 10 minutes.
 ## Questions to ask
 
 - **Warm-up:** "When did somebody decide something about you without asking? How did it feel? What did they miss?"
-- **Ask, don't tell:** "What would you say to someone who disagrees?" "Can you say Dad's reason so that he'd agree you've got it?" "Who does this affect who isn't here?"
+- **Ask, don't tell:** "What would you say to someone who disagrees?" "Can you say my reason so that I'd agree you've got it?" "Who does this affect who isn't here?"
 - **If your child is stuck:** "Before you tell me what you want, tell me what you *need*. What's the reason under the reason?"
 - **When they get it right:** "Did you change your mind at all? What did it?"
 - **Come back to it:** In a squabble: "Which step did we skip?"

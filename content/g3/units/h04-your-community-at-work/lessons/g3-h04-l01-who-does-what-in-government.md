@@ -109,7 +109,7 @@ These leaders were chosen in very different ways: by a name in a box, by a vote,
 
 ### Step 2. Read: The Mayor Who Was Three (12 min)
 
-**Do:** Take turns reading. Then look at what your child said on Day 1 about what mayors do. Your child rereads the last paragraph alone and answers its three questions for a Haudenosaunee chief.
+**Do:** Take turns reading. Then look at what your child said on Day 1 about what mayors do. Your child rereads the last paragraph, or hears it again, and answers its three questions for a Haudenosaunee chief.
 
 **Say:** "What could a real mayor do that Bobby couldn't? What can't even a real mayor do?" Later: "What is the same about a mayor and a chief?"
 

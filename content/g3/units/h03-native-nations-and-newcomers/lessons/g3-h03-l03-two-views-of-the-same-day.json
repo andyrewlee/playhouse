@@ -111,7 +111,7 @@
         "say": "A Lakota winter count has one picture for each year, to keep the memories of the whole band. Who decided what to draw for Battiste Good's band?",
         "options": [{ "text": "The people talked and agreed on it" }, { "text": "One man chose it all by himself" }, { "text": "It was picked by chance each year" }],
         "answer": 0,
-        "hints": ["Whose memories was it meant to keep?", "Your family tried this. Did one person choose?"]
+        "hints": ["Whose memories was it meant to keep?", "Could one person remember what mattered to everybody?"]
       },
       { "type": "done", "say": "You can ask good questions about who made a record, and why.", "offscreen": "Find a family photo. Who took it? What might they have been thinking?" }
     ]

@@ -55,7 +55,7 @@ About 8 minutes.
 
 ### Step 3. Try it: one dinner, two records (9 min)
 
-**Do:** You and your child each take a sheet of paper. Without talking or looking, both record the same thing, such as last night's dinner or a trip you took. Four minutes. Then swap.
+**Do:** You and your child each take a sheet of paper. Without talking or looking, both record the same thing in words, pictures or both, such as last night's dinner or a trip you took. Four minutes. Then swap.
 
 **Say:** "Before we compare: what do you predict I put in that you didn't?"
 

@@ -8,7 +8,7 @@ They begin with a crumpled paper bag that turns into Greece, and with a trading 
 
 You'll meet slavery and conquest in this unit. We say plainly what they were, without gory detail, and we never make them into a game. If your child has questions you can't answer, "I don't know, let's find out" is the best history lesson there is.
 
-Plan on about four weeks, one lesson a week, with three days of 35 to 40 minutes each. The unit uses the map skills from Reading the World, and the last lesson, on point of view, gets your child ready for the next unit, on Native nations and newcomers.
+Plan on about four weeks, one lesson a week, with three days of 35 to 40 minutes each. Reading aloud and writing can be yours to do whenever they get in the way of the thinking. A child who reads far ahead can read the passage alone first, then come and tell you what they'd argue with. The unit uses the map skills from Reading the World, and the last lesson, on point of view, gets your child ready for the next unit, on Native nations and newcomers.
 
 ## Lessons at a glance
 

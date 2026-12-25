@@ -123,7 +123,7 @@ People there will tell you that the bridge has a spirit, and that it belonged to
 
 **Do:** Fill in a table with four rows: a *family*, a *workplace* (such as a restaurant), *volunteers* (such as people cleaning a park) and a *government* (such as a town council). The columns are *What can they do together?* and *What makes it hard?*
 
-**Say:** "In a restaurant, somebody can be fired. Can a volunteer be fired? Can your brother? So how does each group get people to do their part?"
+**Say:** "In a restaurant, somebody can be fired. Can a volunteer be fired? Can someone in your family? So how does each group get people to do their part?"
 
 **Your child:** Finds that each has its own way: pay, a promise, love, a law. Help with the government row: a council can build a park for everyone, but members who disagree must argue and vote, and that takes months.
 

@@ -121,7 +121,7 @@ You could do that, too. You don't need snow.
 
 ### Step 2. Read: The Snowball Speech (11 min)
 
-**Do:** Read it together, with your child reading Dane's part, standing up.
+**Do:** Read it together. Your child stands up and says Dane's words, reading them or repeating them after you.
 
 **Say:** "Lay the six cards out. Where is each one in this story?"
 

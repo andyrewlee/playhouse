@@ -6,7 +6,7 @@ What can a map tell you that words can't? This unit turns your child into someon
 
 First your child gives every place on Earth an address, and builds a world map on a grid. Next they find out that every map leaves things out on purpose, and learn to choose the right one for a question. Then they look down from space at Egypt, and at green circles in a desert, and use what they see as evidence. Last, they put the pieces together: why is one place steamy, another frozen and another dry?
 
-The unit takes about four weeks at one lesson a week, with three days of about 35 minutes for each lesson. It is worth doing first, because the rest of the year leans on it. In the next unit your child will need a map of mountains and sea to understand why the Greeks lived in hundreds of small cities. If your child has done the Grade 3 science lesson on climates, lesson 4 will feel like a friend with new stories.
+The unit takes about four weeks at one lesson a week, with three days of about 35 minutes for each lesson. Where a page says to take turns reading, you can read it all aloud yourself, and your child can tell you their paragraph while you write it down. The learning here is in the maps and the reasons. It is worth doing first, because the rest of the year leans on it. In the next unit your child will need a map of mountains and sea to understand why the Greeks lived in hundreds of small cities. If your child has done the Grade 3 science lesson on climates, lesson 4 will feel like a friend with new stories.
 
 ## Lessons at a glance
 

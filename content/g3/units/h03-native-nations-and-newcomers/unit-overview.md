@@ -10,7 +10,7 @@ Some of this is hard. We say truthfully that sicknesses killed a great many peop
 
 There are three other rules we've kept, and you can keep them too. Say the name of the nation when you know it. Use the present tense for people who are present. And don't dress up as anyone.
 
-Allow about four weeks, with three days of about 35 minutes for each lesson. The last unit, on Greece and Rome, taught your child to ask whose point of view they're hearing. They'll need it here.
+Allow about four weeks, with three days of about 35 minutes for each lesson. Read the passages aloud yourself if taking turns makes reading the hard part, and write down what your child tells you. The last unit, on Greece and Rome, taught your child to ask whose point of view they're hearing. They'll need it here.
 
 ## Lessons at a glance
 
