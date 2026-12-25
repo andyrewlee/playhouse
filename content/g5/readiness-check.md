@@ -8,7 +8,7 @@ At the end of Grade 5, this check answers one question: is your child ready for 
 
 ## How to split it
 
-Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Each math, science and history day takes about 40 minutes or less. The English days take longer, often an hour or more with the reading and talking, so play each one in two sittings, such as morning and afternoon.
+Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Each math, science and history day takes about 40 minutes or less, and you can split those in two as well. The English days take longer, often an hour or more with the reading and talking, so play each one in two sittings, such as morning and afternoon.
 
 - **Math day 1:** items 1 to 19 (expressions, patterns, place value, and multiplying and dividing whole numbers and decimals).
 - **Math day 2:** items 20 to 35 (fractions, converting measurements and line plots).

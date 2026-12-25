@@ -135,7 +135,7 @@ Write Teddy's steps: "1. Look at the denominator. 2. Divide it by the whole numb
 3. "Show (1/2) ÷ 5 on a number line from 0 to 1." **Answer:** The first jump lands at 1/10
 4. "Is (1/8) ÷ 2 = 1/4? Prove it." **Answer:** No; 2 × (1/4) = 2/4, and the quotient is 1/16
 
-**Mastery:** 3 of 4 correct, each with its check, including item 4.
+**Mastery:** 3 of 4 correct, each with its check, including item 4. If not yet, play Tape Line Landing for a few days, then ask again.
 
 ## Hands-on activities
 

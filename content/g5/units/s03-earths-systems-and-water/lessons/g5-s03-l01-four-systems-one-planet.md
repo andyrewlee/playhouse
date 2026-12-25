@@ -31,6 +31,7 @@ About 10 minutes.
 - Plastic wrap, a small zip bag of ice, and a flashlight.
 - A few sprigs of moss or grass, paper and four colored pencils.
 - A globe or a world map for Day 2.
+- For Day 2, print the "picture to label" page. No printer? Your child can draw and label their own.
 
 ## Questions to ask
 

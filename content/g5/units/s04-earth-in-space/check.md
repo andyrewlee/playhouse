@@ -10,7 +10,7 @@ Do the check a few days after lesson 4. It takes about 40 minutes with one child
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or right with no reason) or **Not yet**.
 - Let your child stand up, spin and walk around. Showing it with their body counts as explaining.
 - Never look at the sun while you do any of this.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use the "if not yet" idea for that item for about a week, then ask just that item again.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then ask just that item again.
 
 ## The check
 

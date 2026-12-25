@@ -93,9 +93,9 @@ It had lasted only about eighteen months, and as a business, it failed. Yet peop
 
 ### Step 4. Plan: the reading year and the log (5 min)
 
-**Do:** Your child lists the six kinds of text (stories, plays, poems, history, science, technical) and writes one title or topic they want to read for each by June. Then they write a log line for each of today's texts: a rating and a one-sentence summary holding a short quote.
+**Do:** Your child lists the six kinds of text (stories, plays, poems, history, science, technical) and writes one title or topic they want to read for each in the next few months. Then they write a log line for each of today's texts: a rating and a one-sentence summary holding a short quote.
 
-**Say:** "By June, most ratings should be 7 to 9, read alone. Where will you start?"
+**Say:** "A few months from now, most ratings should be 7 to 9, read alone. Where will you start?"
 
 **Your child:** Often leaves technical empty. Ask "What do you want to build, fix or learn to do?" A bike manual or a recipe book counts.
 
@@ -176,7 +176,7 @@ Your child finds their average pages per day from a week of the log, divides the
 3. "Why did the Pony Express end? Quote the article." **Answer:** The telegraph: "messages that had taken ten days now took minutes."
 4. "Show me one short piece and one extended piece on your schedule. What did you do in the revision session?" **Answer:** One of each and a real change made after reading aloud.
 
-**Mastery:** 3 of 4 correct, including item 3.
+**Mastery:** 3 of 4 correct, including item 3. If not yet, read the first page of a hard text together, let your child read the next one alone, and do that every day this week.
 
 ## Hands-on activities
 

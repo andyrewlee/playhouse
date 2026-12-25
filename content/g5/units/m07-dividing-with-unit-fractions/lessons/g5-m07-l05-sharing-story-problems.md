@@ -134,7 +134,7 @@ You play a pretend homework helper, a computer program. Write three of its answe
 3. "1/4 of a garden is split into 2 equal beds. What fraction of the garden is each bed?" **Answer:** (1/4) ÷ 2 = 1/8 of the garden
 4. "Check your answer to item 2 with multiplication." **Answer:** 4 × (1/8) = 4/8 = 1/2
 
-**Mastery:** 3 of 4 correct, each answer in a sentence with its unit.
+**Mastery:** 3 of 4 correct, each answer in a sentence with its unit. If not yet, act out one sharing story a day with a paper strip for a week, then ask again.
 
 ## Hands-on activities
 

@@ -135,7 +135,7 @@ Tell this problem: "Half a tortilla goes onto 2 plates equally, and each plate i
 3. "(1/4) ÷ 5 = ? Draw it." **Answer:** 1/20, with every fourth split into 5 parts
 4. "1/5 of a pan of brownies is left, and 2 people share it. Does each get more or less than 1/5 of the pan? How much?" **Answer:** Less; 1/10 of the pan, half of a fifth
 
-**Mastery:** 3 of 4 correct, each with a drawing that shows the whole, including item 3.
+**Mastery:** 3 of 4 correct, each with a drawing that shows the whole, including item 3. If not yet, play Fold and Share for a few days, then ask again.
 
 ## Hands-on activities
 

@@ -128,7 +128,7 @@ Write a program together: "IF an amount is split equally among people or parts, 
 3. "2 friends share 1/3 of a pan of brownies. Sharing or how many fit? Solve it." **Answer:** Sharing; (1/3) ÷ 2 = 1/6 of the pan each
 4. "Make up a story for 3 ÷ (1/2) and solve it." **Answer:** Any how-many-fit story, such as 1/2 hour lessons in 3 hours; 6 lessons
 
-**Mastery:** 3 of 4 correct, each with a sentence and a unit, including item 3.
+**Mastery:** 3 of 4 correct, each with a sentence and a unit, including item 3. If not yet, act out one story a day with string or a measuring cup for a week, then ask again.
 
 ## Hands-on activities
 

@@ -10,7 +10,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, with a sensible explanation, without help), **Almost** (right with one hint, or a small slip your child finds and fixes alone) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Keep your child's written work: where the decimal point and the zeros went shows exactly where any trouble is.
 - Play the items in the order below. It mixes the four operations on purpose.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no two Not yet items from the same lesson. For any lesson that is not there yet, use the "if not yet" game in that item for about a week, then check just those items again on a new day.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no two Not yet items from the same lesson. For any lesson that is not there yet, use that item's "If not yet" game (it is with the unit check in the app) for about a week, then check just those items again on a new day.
 
 ## The check
 

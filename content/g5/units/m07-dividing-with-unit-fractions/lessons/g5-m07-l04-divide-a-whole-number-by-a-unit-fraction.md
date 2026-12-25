@@ -135,7 +135,7 @@ Label one card W (the whole number) and the other D (the denominator). Write the
 3. "6 ÷ (1/3), 6 ÷ 3: find both." **Answer:** 18 and 2
 4. "Is 10 ÷ (1/2) = 5? Prove it." **Answer:** No; 5 × (1/2) = 2 1/2, and the quotient is 20
 
-**Mastery:** 3 of 4 correct, each with its check, including item 3.
+**Mastery:** 3 of 4 correct, each with its check, including item 3. If not yet, play Sticky Note Ruler for a few days, then ask again.
 
 ## Hands-on activities
 

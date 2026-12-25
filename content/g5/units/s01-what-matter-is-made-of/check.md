@@ -10,7 +10,7 @@ Do this a few days after lesson 4, so that you see what has stayed. It takes abo
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or right with no reason) or **Not yet**.
 - Don't say "wrong". Say "Thank you, next one", and write down what they said. Their reason tells you more than the answer does.
 - For drawings, ask, "Tell me about this part." A messy drawing with a clear explanation is a Got it.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use the "if not yet" idea for that item for about a week, then ask just that item again.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then ask just that item again.
 
 ## The check
 

@@ -136,7 +136,7 @@ Write two algorithms for "how many fourths fit in a whole number?" Algorithm A: 
 3. "5 ÷ (1/2) = ?" **Answer:** 10
 4. "A puppy gets 1/2 cup of food at each meal. Is the number of meals in a 2 cup bag more or less than 2? How many?" **Answer:** More; 4 meals, because 2 halves fit in each cup
 
-**Mastery:** 3 of 4 correct, each with a model or a reason.
+**Mastery:** 3 of 4 correct, each with a model or a reason. If not yet, play Tick Mark Hunt for a few days, then ask again.
 
 ## Hands-on activities
 

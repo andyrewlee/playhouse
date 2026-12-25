@@ -10,7 +10,7 @@ Leave a few days between lesson 4 and the check. It takes about 40 minutes with 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or right with no reason) or **Not yet**.
 - The long names (geosphere and the rest) are nice to have. "Land", "water", "air" and "life" count as Got it.
 - When an item asks for a choice, any choice is fine. Mark the reasons.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use the "if not yet" idea for that item for about a week, then ask just that item again.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then ask just that item again.
 
 ## The check
 
