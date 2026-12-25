@@ -137,7 +137,7 @@ Your child acts as a word-counting program on one page of the draft. They make a
 3. "A boy waits outside the principal's office. Which detail does two jobs: the hallway has blue lockers, or the clock ticks so loudly that he starts counting the seconds?" **Answer:** The clock: it describes the place and shows his nerves.
 4. "Set a timer for 12 minutes. Pull a job from the jar, write the task, audience and purpose, and write the piece in one sitting with three precise verbs and one detail that does two jobs." **Answer:** Answers vary. Look for steady writing for the full time and a short, complete piece that fits its subject and reader.
 
-**Mastery:** 3 of 4 correct, including item 4 written in one sitting with precise verbs and a two-job detail.
+**Mastery:** 3 of 4 correct, including item 4 written in one sitting with precise verbs and a two-job detail. If not yet, act the moment out in slow motion and find one exact verb for each move, then cut the rest. Play Verb ladder this week and try item 4 again with a new job.
 
 ## Hands-on activities
 

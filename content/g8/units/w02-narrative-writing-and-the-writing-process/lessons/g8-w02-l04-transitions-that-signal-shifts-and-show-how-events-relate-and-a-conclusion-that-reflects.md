@@ -143,7 +143,7 @@ Your child draws three columns: paragraph, time and place. They trace Swarm para
 3. "Which transition shows how two events relate: 'Later that afternoon' or 'Because of that one mistake'?" **Answer:** "Because of that one mistake."
 4. "Opening: 'Every summer, my cousin Leah beat me in the race to the end of the dock.' This summer the narrator trains hard, then sees Leah limping on race day and walks beside her instead. Write the conclusion, with one relate transition." **Answer:** Answers vary. Look for an ending that follows from the choice, reflects through a detail (their feet in the water), echoes the race with something changed and uses a transition like "Unlike every other summer."
 
-**Mastery:** 3 of 4 correct, including item 4 with a conclusion that follows, reflects and echoes.
+**Mastery:** 3 of 4 correct, including item 4 with a conclusion that follows, reflects and echoes. If not yet, take one detail from the opening, here the dock or the race, and ask, "What does it mean to them now?" End on that. Play Echo endings this week and try item 4 again.
 
 ## Hands-on activities
 

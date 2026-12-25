@@ -145,7 +145,7 @@ Your child writes one log line for each change from Step 5, such as "Version 2, 
 3. "Fix the shift in voice: 'Nkechi opened the gate, and the dog was let out by her.'" **Answer:** "Nkechi opened the gate and let the dog out."
 4. "The town library wants a short true story about a time you helped a neighbor, for a display that families with young children will read. Fill in the TAPS card, write the first paragraph, then tell me one thing you would revise if a reader said it was too long." **Answer:** Answers vary. Look for a card that names the families and young children, a paragraph with short sentences and a clear order, and a specific revision, such as cutting a detail a young reader doesn't need.
 
-**Mastery:** 3 of 4 correct, including item 4 with a TAPS card and a paragraph that fit the readers.
+**Mastery:** 3 of 4 correct, including item 4 with a TAPS card and a paragraph that fit the readers. If not yet, name one real reader and have your child say the first sentence aloud to that person before writing it. Play Three readers, one story this week and try item 4 again.
 
 ## Hands-on activities
 

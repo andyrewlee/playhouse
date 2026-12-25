@@ -192,7 +192,7 @@ Your child draws Kai's afternoon: the box "Swarm hangs on the branch", the diamo
 3. "A boy must finish his science fair board by Friday, but the printer breaks on Wednesday. Which event raises the stakes: he walks to the library to print, but it closes at six, or his aunt calls from another state?" **Answer:** The library closes at six.
 4. "Plan a story about a power outage during a family reunion: point of view and distance with a reason, want and fear, the clock, three linked events and one setup with its payoff. Then write the first sentence two ways." **Answer:** Answers vary. Look for each part, events that come from causes or choices, and two first sentences that hook differently.
 
-**Mastery:** 3 of 4 correct, including item 4 with a reasoned distance, a clock and two different openings.
+**Mastery:** 3 of 4 correct, including item 4 with a reasoned distance, a clock and two different openings. If not yet, plan it aloud first: "What do they want? What goes wrong? What happens if they wait?" Join events with "so" or "but". Play Therefore, but and try item 4 again.
 
 ## Hands-on activities
 

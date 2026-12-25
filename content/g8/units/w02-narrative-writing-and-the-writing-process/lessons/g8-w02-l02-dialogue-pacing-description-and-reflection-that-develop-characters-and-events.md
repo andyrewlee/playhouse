@@ -205,7 +205,7 @@ You play Literal Lou, a chat program that only understands the exact words. Read
 3. "Which line shrinks time: 'For the rest of June, the bikes stayed in the shed,' or 'Her hand stopped on the doorknob'?" **Answer:** "For the rest of June, the bikes stayed in the shed."
 4. "Write a short scene where a grandparent hands a grandchild an old wristwatch that no longer works. Use three lines of dialogue with one line of subtext, show both responses, stretch the moment and add one or two sentences of reflection." **Answer:** Answers vary. Look for punctuated dialogue, a beat that shows subtext, responses shown through actions, a stretched moment and reflection from the scene's own details.
 
-**Mastery:** 3 of 4 correct, including item 4 with subtext, a stretched moment and reflection from the scene's details.
+**Mastery:** 3 of 4 correct, including item 4 with subtext, a stretched moment and reflection from the scene's details. If not yet, act the scene out together, watch each other's hands, and ask, "What did you mean but not say?" Write that down. Play Say it, mean it, then think it and try item 4 again.
 
 ## Hands-on activities
 

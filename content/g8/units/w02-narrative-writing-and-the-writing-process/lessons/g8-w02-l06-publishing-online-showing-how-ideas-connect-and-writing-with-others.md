@@ -138,7 +138,7 @@ You play a screen reader. First read only the link words in the story and the au
 3. "In a shared document, you think your cousin's fact is wrong. What do you do?" **Answer:** Leave a kind comment that names the fact and points to a reliable source, or suggest a change, instead of deleting their words.
 4. "Type one quick write with a title, first name only, a small table or timeline, a descriptive link and a five-part citation, then do a privacy scan with me." **Answer:** Answers vary. Look for each part and a graphic that shows one relationship clearly.
 
-**Mastery:** 3 of 4 correct, including item 4 with a graphic that shows a relationship, a descriptive link and a complete citation.
+**Mastery:** 3 of 4 correct, including item 4 with a graphic that shows a relationship, a descriptive link and a complete citation. If not yet, spread it over a few days: the fact and its citation, then the table on paper, then the link. Play Pick the picture to choose table or timeline, and try item 4 again.
 
 ## Hands-on activities
 
