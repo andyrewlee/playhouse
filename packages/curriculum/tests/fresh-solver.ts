@@ -82,6 +82,10 @@ export class R {
 		}
 		return `${this.n < 0n ? "-" : ""}${top / this.d}${out ? `.${out}` : ""}`
 	}
+	/** A whole number and a part, for a positive number that is not whole: 5/2 is 2 1/2. */
+	mixed(): string {
+		return `${this.n / this.d} ${this.n % this.d}/${this.d}`
+	}
 }
 
 const UP = "⁰¹²³⁴⁵⁶⁷⁸⁹"

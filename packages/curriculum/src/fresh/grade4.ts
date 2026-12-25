@@ -744,7 +744,10 @@ export const GRADE4 = [
 			const [n, d] = proper(r, by(step, [2, 3, 4, 5], PARTS, [5, 6, 8, 10, 12]))
 			const w = r.int(1, by(step, 2, 4, 7))
 			if (turn % 2 === 0) return num(`${w} ${n}/${d} = ___/${d}`, w * d + n)
-			return num(`Write ${w * d + n}/${d} as a mixed number.`, q(w * d + n, d), M)
+			return num(`Write ${w * d + n}/${d} as a mixed number.`, q(w * d + n, d), {
+				over: d,
+				form: "mixed",
+			})
 		},
 	),
 	skill("g4-add-mixed", "Add mixed numbers", "4.NF.B.3.c", "g4-m08-l04", (r, step) => {

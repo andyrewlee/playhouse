@@ -31,7 +31,9 @@ const typed = (p: FreshProblem, s: Solved): string => {
 		? s.number.decimal()
 		: form === "pi"
 			? `${String(s.number)}π`
-			: String(s.number)
+			: form === "mixed"
+				? s.number.mixed()
+				: String(s.number)
 }
 
 /** What is wrong with a problem, or undefined. */
@@ -143,6 +145,16 @@ describe("fresh practice", () => {
 			expect([text, big(text)]).toEqual([text, true])
 		const lowest = answers({ as: "number", value: { n: 3, d: 4 }, form: "lowest" })
 		expect([lowest("3/4"), lowest("6/8"), lowest("0.75")]).toEqual([true, false, false])
+		const wholeAndPart = answers({ as: "number", value: { n: 5, d: 2 }, form: "mixed" })
+		for (const [text, right] of [
+			["2 2/4", true],
+			["2 1/2", true],
+			["2 and 1/2", true],
+			["2½", true],
+			["10/4", false],
+			["2.5", false],
+		] as const)
+			expect([text, wholeAndPart(text)]).toEqual([text, right])
 		const pi = answers({ as: "number", value: { n: 4, d: 3 }, form: "pi" })
 		for (const text of ["(4/3)\u03c0", "4\u03c0/3", "4/3 pi", "4/3 \u00d7 \u03c0 cubic cm"])
 			expect([text, pi(text)]).toEqual([text, true])
@@ -267,7 +279,7 @@ describe("fresh practice", () => {
 	})
 
 	test("a right value not written as asked says what is left to do", () => {
-		const ask = (form: "lowest" | "decimal"): FreshProblem => ({
+		const ask = (form: "lowest" | "decimal" | "mixed"): FreshProblem => ({
 			ask: "",
 			answer: "",
 			takes: { as: "number", value: { n: 31, d: 50 }, form },
@@ -276,6 +288,7 @@ describe("fresh practice", () => {
 		expect(nearlyRight(ask("lowest"), "0.62")).toBe("Right value. Now write it as a fraction.")
 		expect(nearlyRight(ask("decimal"), "31/50")).toBe("Right value. Now write it as a decimal.")
 		expect(nearlyRight(ask("lowest"), "31/50")).toBeUndefined()
+		expect(nearlyRight(ask("mixed"), "31/50")).toBe("Right value. Now write it as a mixed number.")
 		expect(nearlyRight(ask("lowest"), "61/100")).toBeUndefined()
 	})
 })

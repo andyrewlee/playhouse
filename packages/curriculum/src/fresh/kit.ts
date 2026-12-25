@@ -106,7 +106,7 @@ interface NumberOptions {
 	/** Behind the number in the answer key: "cm", "%". */
 	readonly unit?: string
 	readonly write?: "fraction" | "mixed" | "decimal" | "money"
-	readonly form?: "lowest" | "fraction" | "decimal" | "pi"
+	readonly form?: "lowest" | "fraction" | "mixed" | "decimal" | "pi"
 	readonly show?: Model
 	/** Show the answer in parts of this size first, as a child who has not put it in lowest terms has it. */
 	readonly over?: number
@@ -146,7 +146,8 @@ export function num(ask: string, answer: Q | number, options: NumberOptions = {}
 	const unit = options.unit
 	const behind =
 		unit === undefined ? "" : /^[%°¢]/.test(unit) ? unit : ` ${unitFor(v, unit, options.write)}`
-	const said = options.over ? inParts(v, options.over, /\d \d+\/\d/.test(ask)) : write(v)
+	const asMixed = options.form === "mixed" || /\d \d+\/\d/.test(ask)
+	const said = options.over ? inParts(v, options.over, asMixed) : write(v)
 	const times = v.n === 1 && v.d === 1 ? "" : isWhole(v) ? write(v) : `(${write(v)})`
 	return {
 		ask,

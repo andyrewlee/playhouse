@@ -6,7 +6,7 @@ export type Takes =
 			readonly as: "number"
 			readonly value: Q
 			/** What the question asked for, when another way to write the number would not answer it. */
-			readonly form?: "lowest" | "fraction" | "decimal" | "pi"
+			readonly form?: "lowest" | "fraction" | "mixed" | "decimal" | "pi"
 	  }
 	/** Several numbers: in this order, or in any. */
 	| { readonly as: "list"; readonly values: readonly Q[]; readonly ordered: boolean }
@@ -172,6 +172,8 @@ export function takes(want: Takes, typed: string): boolean {
 			if (!got || !same(got, want.value)) return false
 			if (want.form === "decimal") return !written.includes("/")
 			if (want.form === "fraction") return written.includes("/")
+			// 2 2/4, not 10/4 or 2.5
+			if (want.form === "mixed") return /^-?\d+ (?:and )?\d+\/\d+$/.test(written)
 			if (want.form === "lowest") return !written.includes(".") && lowest(written)
 			return true
 		}
