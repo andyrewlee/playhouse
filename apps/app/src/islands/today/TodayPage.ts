@@ -707,7 +707,7 @@ function JustStarted(h: H, level: LevelId, age: number, checked: boolean) {
 			[
 				"New to teaching? ",
 				h.a.attr("href", "#/help").children("Read this first"),
-				". It takes about 10 minutes. ",
+				". The first two parts take five minutes. ",
 				checked ? "If the level feels wrong, " : "If your child might be ahead or behind, ",
 				h.a.attr("href", "#/setup").children(checked ? "change it" : "take the short check"),
 				".",
