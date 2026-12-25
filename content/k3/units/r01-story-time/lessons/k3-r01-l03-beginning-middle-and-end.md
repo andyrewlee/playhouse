@@ -136,7 +136,7 @@ Start a new story for your child: it's Grandma's birthday again, Poppy wants to 
 
 **You need:** 9 index cards you draw: 3 wants (a cake with a question mark, a kite, a sandcastle), 3 problems (broken eggs, a kite in a tree, a wave knocking a castle down), 3 fixes (new eggs from a neighbor, an owl pulling the kite free, a castle built higher up the beach)
 
-Each player makes a row of three spots: Beginning, Middle, End. Shuffle the cards into a face-down pile. On your turn, draw the top card or take the top face-up card from the discard pile. Keep it if it fits an empty spot in your row, or throw it face up on the discard pile. Here is the catch: your end has to fix your middle. A kite in a tree can't be fixed by new eggs, so you may need to swap a card. The first player with a full row who tells the story in order ("First... then... at the end...") wins.
+Each player makes a row of three spots: Beginning, Middle, End. Shuffle the cards into a face-down pile. On your turn, draw the top card or take the top face-up card from the discard pile. Keep it if it fits an empty spot in your row, or throw it face up on the discard pile. If the face-down pile runs out, shuffle the discards and turn them over. Here is the catch: your end has to fix your middle. A kite in a tree can't be fixed by new eggs, so you may need to swap a card. The first player with a full row who tells the story in order ("First... then... at the end...") wins.
 
 ### Bake a Mini Story (10 min)
 
