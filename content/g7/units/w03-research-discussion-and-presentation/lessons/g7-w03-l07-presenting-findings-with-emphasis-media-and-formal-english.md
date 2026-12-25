@@ -177,7 +177,7 @@ Your child "runs" three calls out loud while you time them: explain("the sewers 
 4. "You're asking the town council for a new crosswalk. Say this in formal English: 'Cars go, like, super fast there and it's kind of scary.'" **Answer:** For example: "Cars travel very fast on that street, and crossing it is dangerous."
 5. "Explain to a 6-year-old why London built sewers, without saying anything false." **Answer:** For example: "London's river was full of dirty waste that smelled awful and made people sick, so workers built giant pipes to carry it away."
 
-**Mastery:** 4 of 5 correct, including item 2.
+**Mastery:** 4 of 5 correct, including item 2. If not yet, choose the two cards that matter most and write on each what your child will do there: pause, slow down, point. Play Who's listening? and give the talk once more.
 
 ## Hands-on activities
 

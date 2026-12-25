@@ -166,7 +166,7 @@ Your child writes "How did London end the Great Stink?" at the top and draws thr
 3. "Is 'What is the history of all diseases?' a good further question after reading about cholera? Fix it." **Answer:** No: related but far too broad. For example: "How did John Snow's map change what doctors believed about cholera?"
 4. "You just read that honeybees do a 'waggle dance' to tell other bees where flowers are. Write one related, focused question for further research." **Answer:** For example: "How do other bees use the waggle dance to find the right distance to the flowers?"
 
-**Mastery:** 3 of 4 correct, including item 4.
+**Mastery:** 3 of 4 correct, including item 4. If not yet, ask, "Which fact made you wonder that?" Then make it smaller one step at a time: which place, which years, which part. Play Next question relay and try item 4 again.
 
 ## Hands-on activities
 

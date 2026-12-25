@@ -172,7 +172,7 @@ Only the person holding the token speaks. Before answering, you "acknowledge" by
 4. "Your class has 20 minutes to plan a bake sale, and at minute 12 nobody has picked a date. Name two things the group could do." **Answer:** For example: take a quick vote, give it 2 more minutes, narrow the choice to two dates, or move on and come back at the end.
 5. "What does it mean to define roles as needed?" **Answer:** To choose the roles the discussion actually needs for its size and task, and share them so everyone has a real job.
 
-**Mastery:** 4 of 5 correct, including item 2.
+**Mastery:** 4 of 5 correct, including item 2. If not yet, star two lines of the notes, and tick each one when it is said aloud with its paragraph number. Hold a Dinner table seminar this week and ask item 2 again.
 
 ## Hands-on activities
 

@@ -189,7 +189,7 @@ Write the first model: "IF August rainfall is less than 1 inch, THEN the creek w
 4. "Your aunt says, 'Video games are a waste of time.' Ask a question that draws out elaboration." **Answer:** For example: "Which games, and what makes them a waste?" or "What would a game need to be worth the time?"
 5. "What does it mean to change your view when the evidence warrants?" **Answer:** To acknowledge new information, judge how strong it is and change your view as much as the evidence calls for, with a reason, rather than ignoring it or giving in to whoever argues hardest.
 
-**Mastery:** 4 of 5 correct, including item 5.
+**Mastery:** 4 of 5 correct, including item 5. If not yet, after something new comes up in a talk, have your child say how much it matters, from 1 to 5, and why. Do that at meals with Paraphrase relay, then ask item 5.
 
 ## Hands-on activities
 

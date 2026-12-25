@@ -179,7 +179,7 @@ Cover the class size column. Your child plays the program: they write the rule i
 4. "An ad says: 'Kids who eat Crunch-O cereal score higher in school, so buy Crunch-O.' Name the flaw." **Answer:** Together isn't cause: families who buy it might differ in other ways, such as breakfast every day or more sleep.
 5. "Is Leah's money evidence relevant? Is it sufficient?" **Answer:** Relevant, because it is about savings, but not sufficient for a big claim: 1.5 percent is small and it comes from one district.
 
-**Mastery:** 4 of 5 correct, including item 3.
+**Mastery:** 4 of 5 correct, including item 3. If not yet, ask, "Could something else explain both?" and find two other reasons. Test one ad a day that way. Play Claim court and ask item 3 again.
 
 ## Hands-on activities
 

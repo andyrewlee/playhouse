@@ -192,7 +192,7 @@ Your child runs each card through the rule out loud into two piles, Show and Hid
 4. "Is a patchwritten sentence still plagiarism if it has a citation? Why?" **Answer:** Yes: it keeps the author's wording without quotation marks, so the words are presented as your own even though the idea is credited.
 5. "Write the MLA in-text citation for a fact from page 112 of Thomas Adeyemi's book, and his Works Cited entry." **Answer:** (Adeyemi 112). Adeyemi, Thomas. The River and the City: London's Water, 1800 to 1900. Northgate University Press, 2018.
 
-**Mastery:** 4 of 5 correct, including item 2.
+**Mastery:** 4 of 5 correct, including item 2. If not yet, ask two separate things: "Do I trust who wrote it? Does the fact hold up somewhere else?" Check one claim a day with Two-source check and ask item 2 again.
 
 ## Hands-on activities
 

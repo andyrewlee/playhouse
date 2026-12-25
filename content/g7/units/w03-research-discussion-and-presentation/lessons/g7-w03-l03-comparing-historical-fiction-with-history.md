@@ -170,7 +170,7 @@ Read this aloud, saying an AI tool wrote it when asked "What was Black Sunday?":
 4. "A movie about the first moon landing shows the astronauts' families watching on TV together in one living room, but the real families watched in their own homes. Is that a change or an invention, and why might the filmmaker do it?" **Answer:** A change; for example, to show all the families' feelings in one scene.
 5. "What does the history account give that the story does not?" **Answer:** For example: the causes (plowing grassland and drought), the area hit, the government's response or the fact that most families stayed.
 
-**Mastery:** 4 of 5 correct, including item 3.
+**Mastery:** 4 of 5 correct, including item 3. If not yet, lay the story's sentence beside the history's. Different words mean changed; no words at all mean invented. Play Fact or fiction? and ask item 3 again.
 
 ## Hands-on activities
 
