@@ -43,7 +43,7 @@ Feelings check-in, 10 seconds, with 4 faces (happy, sad, mad, scared). **Say: Ho
 
 **Session A.** Show once. Pick up a red block. **Say: Is this red, like this bowl, or yellow, like that bowl?** Wait. *Red!* **Say: Red. Where should it go?** Wait for a point. **Say: With the red things.** Drop it in. Hand your child a yellow cup to place.
 
-Then do the screens together. Your child drags each picture to the red or yellow bowl, then names something red. Ask each parent card question.
+Then do the screens together. Your child drags each picture to the red or yellow bowl, then tells you something yellow. Ask each parent card question.
 
 ### 4. Play it (5-8 min, off screen)
 

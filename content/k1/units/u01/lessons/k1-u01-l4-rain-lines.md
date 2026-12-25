@@ -11,7 +11,7 @@
 
 A line from top to bottom is the first pre-writing stroke. Children usually make vertical lines before side-to-side lines, circles and crosses, and these strokes come before letters. Many uppercase letters, maybe some of {{name_letters}}, are built from straight-down lines. This supports the Common Core Kindergarten standard L.K.1.a, printing letters, which comes years later.
 
-The evidence: the notes' order for each new stroke is big body movement, finger in salt, playdough, crayon on big blank paper (shapes 5 to 8 cm or more), then copying a model. Copying simple shapes is linked to copying letters well later. Most children hold a crayon with fingers and thumb by 4, not 3, so don't fix your child's grip now.
+The evidence: the usual order for each new stroke is big body movement, finger in salt, playdough, crayon on big blank paper (shapes 5 to 8 cm or more), then copying a model. Copying simple shapes is linked to copying letters well later. Most children hold a crayon with fingers and thumb by 4, not 3, so don't fix your child's grip now.
 
 ## Materials
 
@@ -22,6 +22,7 @@ The evidence: the notes' order for each new stroke is big body movement, finger 
 
 ## Before you start
 
+- Stay beside your child at the salt tray, and rinse hands after. If your child still tastes everything, use sugar instead: a lot of salt is not safe to swallow.
 - Tape the big paper to a wall at your child's shoulder height (upright is easier for small hands). Draw a cloud at the top with a green dot under it, and a droopy, thirsty flower at the bottom.
 
 ## Teach it

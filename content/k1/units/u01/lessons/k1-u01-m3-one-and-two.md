@@ -16,7 +16,7 @@ The evidence: parents who often count and name small groups the child can see ha
 ## Materials
 
 - Dot cards (to print), only the 1 and 2 cards in dice and line arrangements.
-- Counters (to print), about 6. Buttons, crackers or blocks work too.
+- Counters (to print), about 6. Crackers or blocks work too.
 - A small mirror, a paper plate.
 - One or Two page (to print), crayons, music for freeze dance.
 

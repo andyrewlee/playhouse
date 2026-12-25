@@ -57,6 +57,8 @@ Start with very different sounds (pot lid and rice). Make about half the pairs t
 
 **Swap turns.** Your child makes two sounds behind their back; you answer. Once, answer "Same!" for a clink and a shh-shh, and wait. They get to tell you you're wrong, which most 3-year-olds love.
 
+**Sound cards.** Turn over a sound card and both make its sound with your voices: "Moo!" Turn over another one. **Say: Same or different?** Three or four cards are plenty.
+
 **Movement break (1 min).** Freeze dance with a twist: your child dances while you shake the rice and freezes when you bang the pot lid.
 
 **Sound Pairs page.** Point to each pair and make each sound with your voice ("moo... moo"). Your child says same or different and puts a crayon mark between the pairs that sound the same.
