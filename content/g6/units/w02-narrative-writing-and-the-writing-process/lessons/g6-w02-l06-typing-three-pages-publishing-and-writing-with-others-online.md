@@ -103,6 +103,7 @@ Day 2 is the three-page sitting and publishing. Your child answers items 1 to 5 
 ## If your child needs more support
 
 - Split the three pages over two sittings, then build to one sitting over a week, adding 5 minutes a day.
+- A short story is still a finished story. If it ends before page three, don't pad it: start a new page and type favorite quick writes.
 - Do 5 minutes of home row words before each session (lad, sad, flask, glass, salad).
 - Keep the privacy list on an index card beside the computer.
 

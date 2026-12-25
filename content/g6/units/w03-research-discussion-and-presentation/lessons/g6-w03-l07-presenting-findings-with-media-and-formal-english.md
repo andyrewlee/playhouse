@@ -139,7 +139,7 @@ Rehearse once more, then present to your audience. Afterward your child answers 
 
 - Plan and rehearse one section card at a time, with its sticky-note visual, before adding the next.
 - Give a frame on a card: "Have you ever...? Today I will explain ___. First, ___. Second, ___. Third, ___. So, ___. Thank you."
-- Present to one person, then two, before the full audience.
+- Present to one person, then two, before the full audience. If one person is too many, start with a recording your child makes alone and shows only if they like it.
 
 ## If your child is ready for more
 

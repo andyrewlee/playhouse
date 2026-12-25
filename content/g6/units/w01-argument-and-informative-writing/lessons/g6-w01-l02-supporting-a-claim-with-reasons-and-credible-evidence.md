@@ -69,7 +69,7 @@ Our school's first bell should match what doctors and researchers have learned a
 
 **Say:** "Find a number, an expert's advice and an example. How does Maya tell you where each came from?"
 
-**Your child:** Finds the three reasons, evidence such as 9 to 12 hours, 34 minutes and 4.5 percent, and the named sources. Often highlights "Thirty-four minutes of extra sleep may sound small" as evidence. Ask "Is that a new fact, or Maya telling you what the fact means?" It's an explanation.
+**Your child:** Finds the three reasons, evidence such as 9 to 12 hours, 34 minutes and 4.5 percent, and the named sources. Often highlights "Thirty-four minutes of extra sleep may sound small" as evidence. Ask "Is that a new fact, or Maya telling you what the fact means?" It's an explanation. If your child has already read Let Them Sleep in the reading unit and says "we did this," agree, and ask "Whose evidence would move a school board more, Maya's or Dr. Alvarez's? Why?"
 
 ### Step 4. Rank: line up the evidence cards (7 min)
 

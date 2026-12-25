@@ -115,6 +115,7 @@ Jordan's piece is printed with the page. Items 1 and 2 are circled; the rest tak
 
 ## If your child needs more support
 
+- If a blank page stops your child, or they keep tearing it up, start with the claim and leave the opening for last. They can also say it aloud while you write down their exact words.
 - Sort with two piles first, Claim and Not a claim, and split Not a claim into Facts and Tastes once that feels easy.
 - Write an introduction frame on a card: "[A story or fact from real life]. [Why it matters]. [Claim: ___ should ___.] [This would ___, ___ and ___.]"
 - Cut your child's own introduction into sentences to rebuild like Jordan's, naming each sentence's job.

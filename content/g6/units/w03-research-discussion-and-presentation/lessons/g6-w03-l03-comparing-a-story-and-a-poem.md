@@ -83,7 +83,7 @@ Some things you don't have to pack.
 
 ### Step 1. Hook: mark your height (4 min)
 
-**Do:** Stand your child against the door frame, heels to the wall. Lay the book flat on their head, mark the spot with the pencil and write today's date beside it.
+**Do:** Stand your child against the door frame, heels to the wall. Lay the book flat on their head, mark the spot with the pencil and write today's date beside it. (Tracing a hand on the wall or on paper works too.)
 
 **Say:** "There. Now pretend we move tomorrow and the new family paints this door. Is the mark gone? Does it matter?"
 

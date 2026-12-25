@@ -51,13 +51,13 @@ About 10 minutes.
 
 **Say:** "Writers say thank you, then decide later. What did your reader notice that you didn't?"
 
-**Your child:** Often defends the story ("But that's what really happened!"). Say "Just note it. You'll decide later." Model specific feedback: not "It's good" but "I loved your aunt's line about the laces, because I knew right then they'd break." A young partner can use starters: "I liked when...", "I wondered why...", "You could try...".
+**Your child:** Often defends the story ("But that's what really happened!"). Say "Just note it. You'll decide later." If they don't want to read it aloud, offer to read it to them. Model specific feedback: not "It's good" but "I loved your aunt's line about the laces, because I knew right then they'd break." A young partner can use starters: "I liked when...", "I wondered why...", "You could try...".
 
 ### Step 4. Revise: answer the notes, rewrite a scene (12 min)
 
 **Do:** In the first colored pencil, your child makes at least two revisions that answer the Question and the Polish, using the four moves: add, remove, move or substitute. Then they pick one scene and rewrite it on a fresh page with a new approach: starting later, telling it in dialogue, slowing it down or switching the narrator. They read both versions aloud and choose.
 
-**Say:** "Which move answers this note? Now try a whole scene a new way. Which version will you keep, and what does it do for Thandi?"
+**Say:** "Which move answers this note? Now try a whole scene a new way. Which version will you keep, and what does it do for your reader?"
 
 **Your child:** A common first move is fixing a spelling and calling it revised. Ask "Did the reader's experience change?" They choose with a reason: "The new one, because starting with the lace snapping gets to the action, and Thandi would get bored with me getting dressed." Sometimes the old version wins.
 
