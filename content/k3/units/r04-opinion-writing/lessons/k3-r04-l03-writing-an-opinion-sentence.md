@@ -25,9 +25,9 @@ Five minutes. Print the three-box sound mat and a page of writing paper with a p
 
 ### Step 1. Guess: how many sounds in sock? (3 min)
 
-**Do:** Hold up the sock. Your child guesses how many sounds are in the word 'sock' and shows that many fingers. Then say it slowly together while they push one coin into a box for each sound.
+**Do:** Hold up the sock. Your child guesses how many sounds are in the word 'sock' and shows that many fingers. Then say it slowly together while they push one coin into a box for each sound. (The middle sound is the o at the start of octopus, not "oh".)
 
-> **Say:** “How many sounds do you think are in sock? Show me on your fingers. Now let's check: sssss... ooo... k.”
+> **Say:** “How many sounds do you think are in sock? Show me on your fingers. Now let's check: sssss... o... k.”
 
 **Your child says or does:** Many children hold up 1 finger (it's one beat) or 4 (they're thinking of letters). After the coins: '3! /s/ /o/ /k/.' Say: 'Three sounds, three coins. Each sound gets a letter when we write.'
 

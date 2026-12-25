@@ -27,7 +27,7 @@ This check covers: **W.K.1** (Use drawing, dictating and writing to compose opin
 ## Unit check: What you need
 
 - ☐ Opinion writing frame (I like... because...), only to look at if they are stuck (its gray I like would give away items 05 and 06) (printable `k3-pr-writing-frames`)
-- ☐ Primary writing paper and crayons (printable `k3-pr-writing-paper`)
+- ☐ Primary writing paper, a pencil and crayons (printable `k3-pr-writing-paper`)
 - ☐ A phone, tablet or computer
 - ☐ A stuffed animal audience
 
