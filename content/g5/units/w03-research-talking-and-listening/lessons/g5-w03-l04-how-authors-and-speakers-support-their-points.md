@@ -66,7 +66,7 @@ For working families and for students, please keep the library open later. Thank
 
 ### Step 2. Find: Priya's three points, one cup each (5 min)
 
-**Do:** Read the article aloud while your child follows. Your child writes Priya's three points on slips (save money, less waste, neighbors together) and tapes one to each cup.
+**Do:** Read the article aloud while your child follows. Your child highlights Priya's three points, each in its own color, then writes them on slips (save money, less waste, neighbors together) and tapes one to each cup.
 
 **Say:** "What does Priya want the town to do? How many separate points does she make? Where does she tell us all three at once?"
 

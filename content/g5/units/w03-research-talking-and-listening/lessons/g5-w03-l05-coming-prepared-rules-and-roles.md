@@ -75,7 +75,7 @@ On Friday morning, he picked up the phone.
 
 ### Step 4. Deal: role cards face down (4 min)
 
-**Do:** Read the four role cards together, then deal one to each of you face down and flip them.
+**Do:** Read the four role cards together, then deal one to each of you face down and flip them. If there are only two of you, clip Leader to Summarizer and Evidence finder to Connector first, so each of you gets a pair.
 
 **Say:** "What will you be listening for? What will you say first? What do you do while your role isn't needed?"
 
@@ -127,7 +127,7 @@ In the app game, your child picks the most prepared student and sorts jobs into 
 
 ## If your child is ready for more
 
-- Your child plays two roles at once, leader and summarizer.
+- Your child leads without the role card and keeps a quiet tally of who has spoken, so nobody is left out.
 - Your child prepares with two texts on one topic and brings the second one into the talk.
 
 ## Computer science twist

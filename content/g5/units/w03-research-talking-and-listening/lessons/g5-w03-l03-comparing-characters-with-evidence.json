@@ -130,11 +130,11 @@
       {
         "type": "choose",
         "say": "A writer quotes: Tess was already reaching for her graph paper. Which explanation shows what the detail means?",
-        "options": [{"text": "This shows Tess has graph paper."}, {"text": "This is the last sentence of the story."}, {"text": "This shows that Tess is still a planner, but now she plans to test and break bridges, which is what Omar taught her."}],
+        "options": [{"text": "This shows Tess has graph paper."}, {"text": "This shows that Tess is a kind person."}, {"text": "This shows that Tess is still a planner, but now she plans to test and break bridges, which is what Omar taught her."}],
         "answer": 2,
         "hints": [
           "A good explanation says what the detail shows about the character, not just what it says.",
-          "Two choices just repeat the detail or say where it is. Which one connects it to how Tess changed?"
+          "One choice just repeats the detail, and one names a trait the detail doesn't prove. Which one connects it to how Tess changed?"
         ],
         "praise": "Right. The explanation does the thinking: it shows how the detail proves the claim."
       },

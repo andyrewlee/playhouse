@@ -88,11 +88,11 @@
       {
         "type": "choose",
         "say": "Your topic is honeybees. Which set of aspects would build the fullest knowledge of the topic?",
-        "options": [{"text": "Bodies, jobs in the hive, making honey, helping plants"}, {"text": "Honeybees, bees, more bees, bees again"}, {"text": "Honeybees, rainbows, trains, pizza"}],
+        "options": [{"text": "Bodies, jobs in the hive, making honey, helping plants"}, {"text": "Honeybees, bees, more bees, bees again"}, {"text": "Honeybees, butterflies, ants, spiders"}],
         "answer": 0,
         "hints": [
           "An aspect is one part of the same topic. Which set stays on honeybees and gives different parts?",
-          "One set says the same thing over and over, and one jumps to other topics. Which set has four different sides of a honeybee's life?"
+          "One set says the same thing over and over, and one jumps to other animals. Which set has four different sides of a honeybee's life?"
         ],
         "praise": "Yes! Four different aspects of one topic give you four investigations that build a full picture."
       },
@@ -149,11 +149,11 @@
       {
         "type": "choose",
         "say": "You are searching for bee facts with a grown-up. A pop-up says: Type your name and home address to win a free jar of honey. What do you do?",
-        "options": [{"text": "Type it in, because honey is a good prize."}, {"text": "Type a friend's address instead."}, {"text": "Type nothing, close the pop-up with your grown-up and keep using a trusted site."}],
+        "options": [{"text": "Type it in, because honey is a good prize."}, {"text": "Type only your first name and your street."}, {"text": "Type nothing, close the pop-up with your grown-up and keep using a trusted site."}],
         "answer": 2,
         "hints": [
           "Your name and address are private information. Does a prize make it safe to share them?",
-          "A friend's address is private too. What is the safe move when a page asks for private information?"
+          "A first name and a street are private too. What is the safe move when a page asks for private information?"
         ],
         "praise": "Right. Private information stays private, and trusted research sites never need it."
       },

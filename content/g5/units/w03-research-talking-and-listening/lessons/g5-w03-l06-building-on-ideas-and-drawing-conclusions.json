@@ -80,11 +80,11 @@
       {
         "type": "choose",
         "say": "Which summary uses the talk, the table and the map?",
-        "options": [{"text": "The garden had plants in it."}, {"text": "Lettuce likes cool weather and fell from 12 pounds in June to none in August, while heat-loving tomatoes in the sunny bed grew to 25 pounds in August."}, {"text": "Tomatoes are red."}],
+        "options": [{"text": "The club picked 15 pounds of lettuce, 21 pounds of green beans and 47 pounds of tomatoes."}, {"text": "Lettuce likes cool weather and fell from 12 pounds in June to none in August, while heat-loving tomatoes in the sunny bed grew to 25 pounds in August."}, {"text": "Lucia said the lettuce turned bitter in July, but the beans gave a good harvest all summer."}],
         "answer": 1,
         "hints": [
           "A good summary pulls ideas from every format. Which choice has an idea from the talk, a number from the table and a place from the map?",
-          "Two choices are too general. Which one tells what happened and why, with numbers and a place?"
+          "One choice uses only the table, and one uses only the talk. Which one tells what happened and why, with numbers and a place?"
         ],
         "praise": "Yes! It puts the why from the talk together with the numbers and the map."
       },

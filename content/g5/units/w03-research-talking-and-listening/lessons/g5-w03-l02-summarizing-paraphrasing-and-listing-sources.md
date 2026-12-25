@@ -15,7 +15,7 @@ About 10 minutes.
 - Copy or print Busy From the Start (below) in large type.
 - The bee sources, the plates of note cards from lesson 1, and your child's project folder.
 - Three cups or jars labeled Paraphrase, Summary and Quotation.
-- A few small sticky notes, the kind that hold about 15 words.
+- A few small sticky notes, the kind that hold about 25 words.
 - Strips of scrap paper, lined paper, a pencil and two highlighters.
 - Before the lesson, copy this "report" in your own handwriting: "Young workers stay inside. They clean cells, feed the young bees and build comb." Sign it with your name.
 
@@ -102,7 +102,7 @@ Your child works the printed page. Items 7 to 9 use their own project from lesso
 2. Paraphrase this sentence: "Pollen sticks to a bee's fuzzy body, and when the bee visits the next flower, some of it rubs off."
 3. Summarize Talking with a Beekeeper in one or two sentences.
 4. Tomasz put this sentence in his bee report. What is wrong with it, and how would he fix it? "Worker bees make wax from special parts of their own bodies."
-5. Write a source list line for the talk with Rosa, in the same form as the model report.
+5. Write a source list line, in the same form as the model report, for this new source: a video called The Waggle Dance on the Sunny Hill Nature Center website, watched with Dad on June 8.
 6. Write a sentence about bees from your own experience: something you have seen, heard or done.
 7. Sort the note cards from your own project into three or four sections and give each a heading.
 8. Write your short report: an opening, one section for each heading with paraphrases or summaries from at least two sources, at least one short quotation with who said it, and a closing sentence.
@@ -114,7 +114,7 @@ Your child works the printed page. Items 7 to 9 use their own project from lesso
 2. For example: "A bee's fuzzy body picks up pollen, and some of that pollen comes off on the next flower it visits."
 3. For example: "Rosa keeps bees calm with slow moves and smoke, and in winter her bees huddle and live on the honey they stored."
 4. It copies Inside the Hive word for word with no quotation marks or credit. Paraphrase it ("Workers' bodies make the wax they build with") or put it in quotation marks and name the source.
-5. For example: "Rosa, beekeeper. Talk in her garden, June 3."
+5. For example: "Sunny Hill Nature Center. The Waggle Dance. Website video, watched with Dad, June 8." Look for who, title, kind, and where or when, in that order.
 6. Answers vary. Look for something your child really saw or did, such as "I once saw a bee push its head deep into a pumpkin flower."
 7. Answers vary: headings that each name one aspect, with cards that fit under them.
 8. Answers vary: your child's own words, facts from two or more sources, a credited quotation, an opening and a closing.

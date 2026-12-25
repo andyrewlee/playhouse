@@ -108,29 +108,29 @@
       {
         "type": "choose",
         "say": "Which comment shows a student drawing on their preparation?",
-        "options": [{"text": "I don't know, I guess he should play soccer."}, {"text": "Can we talk about something else?"}, {"text": "I marked the part where Nana says the bakery can manage. I think that shows she wants Jun to feel free to choose."}],
+        "options": [{"text": "I don't know, I guess he should play soccer."}, {"text": "My friend read it and said the ending is confusing."}, {"text": "I marked the part where Nana says the bakery can manage. I think that shows she wants Jun to feel free to choose."}],
         "answer": 2,
         "hints": [
           "Which comment points back to something the student marked in the text?",
-          "One comment is a guess with no reason, and one changes the subject. Which one uses the text?"
+          "One comment is a guess with no reason, and one borrows a friend's opinion. Which one uses the text?"
         ],
         "praise": "Right. Pointing to a marked part turns a guess into an idea with evidence."
       },
       {
         "type": "choose",
         "say": "In your discussion, your brother keeps talking over people. You are the leader. What do you do?",
-        "options": [{"text": "Talk louder than him."}, {"text": "Point to the rule about one speaker at a time, then invite the next person to finish their thought."}, {"text": "Stop the discussion and leave."}],
+        "options": [{"text": "Talk louder than him."}, {"text": "Point to the rule about one speaker at a time, then invite the next person to finish their thought."}, {"text": "Say nothing and hope he notices."}],
         "answer": 1,
         "hints": [
           "The rules were agreed by everyone. How can the leader use them kindly?",
-          "Shouting breaks the rule too, and leaving ends the talk. Which choice keeps the group going?"
+          "Shouting breaks the rule too, and staying quiet lets it go on. Which choice keeps the group going?"
         ],
         "praise": "Yes. Pointing to the agreed rule is fair, and it keeps the discussion moving."
       },
       {
         "type": "choose",
         "say": "Which comment uses outside information to explore the question: Should Jun keep his promise?",
-        "options": [{"text": "Last year I had to pick between art club and helping at my aunt's store, and talking honestly with my aunt helped me find a way to do both. Maybe Jun could talk to Nana that way."}, {"text": "Jun is in fifth grade."}, {"text": "The story is about a bakery."}],
+        "options": [{"text": "Last year I had to pick between art club and helping at my aunt's store, and talking honestly with my aunt helped me find a way to do both. Maybe Jun could talk to Nana that way."}, {"text": "Jun is in fifth grade."}, {"text": "In the story, Nana says the bakery can manage."}],
         "answer": 0,
         "hints": [
           "Outside information comes from beyond the story, such as your own life. Which comment brings that in?",

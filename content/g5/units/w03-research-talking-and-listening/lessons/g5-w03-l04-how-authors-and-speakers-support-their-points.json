@@ -125,11 +125,11 @@
       {
         "type": "choose",
         "say": "Which is the best summary of Eli's speech?",
-        "options": [{"text": "Eli likes the library."}, {"text": "Eli says the library should stay open until 8 on weekdays because many families can't come before 5 and students need a quiet place for homework, and he thinks it wouldn't cost much."}, {"text": "Eli's swim team has 25 kids."}],
+        "options": [{"text": "Eli says many families can't get to the library before 5."}, {"text": "Eli says the library should stay open until 8 on weekdays because many families can't come before 5 and students need a quiet place for homework, and he thinks it wouldn't cost much."}, {"text": "Eli's swim team has 25 kids."}],
         "answer": 1,
         "hints": [
           "A summary of a speech names the main point and each claim. Which choice covers all of them?",
-          "One choice is too vague and one is a single detail. Which one tells what Eli wants and why?"
+          "One choice has only one of his claims, and one is a single detail. Which one tells what Eli wants and why?"
         ],
         "praise": "Yes. It names the main point and every claim, in a few words."
       },
@@ -147,11 +147,11 @@
       {
         "type": "choose",
         "say": "Which sentence best explains how Priya uses evidence?",
-        "options": [{"text": "Priya uses evidence."}, {"text": "Priya's article is about tools."}, {"text": "Priya supports her money point with a survey of 40 families and real prices, which a reader could check, but her last claim has only a feeling."}],
+        "options": [{"text": "Priya has a survey, a price, a librarian and a recycling center in her article."}, {"text": "Priya's article is strong because I agree with her that tools are awesome."}, {"text": "Priya supports her money point with a survey of 40 families and real prices, which a reader could check, but her last claim has only a feeling."}],
         "answer": 2,
         "hints": [
           "A good explanation names which evidence goes with which point and says how strong it is.",
-          "Two choices are too short to explain anything. Which one names the evidence and judges it?"
+          "One choice only lists the evidence, and one only says the reader agrees. Which one names the evidence and judges it?"
         ],
         "praise": "Yes. It names the point, the evidence and how strong it is, and notices the weak spot too."
       },

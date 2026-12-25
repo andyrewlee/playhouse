@@ -80,7 +80,7 @@
       {
         "type": "choose",
         "say": "Which is the strongest opening for a report about honeybees?",
-        "options": [{"text": "Um, okay, so, bees I guess."}, {"text": "Imagine a city of 60,000 workers where everyone has a job and no one gives orders. That city is a beehive, and today I will explain how it works."}, {"text": "Bees have five eyes."}],
+        "options": [{"text": "My report is about bees, and, um, I hope you like it."}, {"text": "Imagine a city of 60,000 workers where everyone has a job and no one gives orders. That city is a beehive, and today I will explain how it works."}, {"text": "Bees have five eyes."}],
         "answer": 1,
         "hints": [
           "A strong opening hooks the listener and tells what the whole talk is about. Which one does both?",
@@ -106,7 +106,7 @@
       {
         "type": "choose",
         "say": "Your main idea is that bees build their comb from six-sided wax cells. Which visual display helps most?",
-        "options": [{"text": "A sticker of a smiling cartoon bee"}, {"text": "A photo of your bedroom"}, {"text": "A close-up diagram of a piece of comb with one six-sided cell labeled"}],
+        "options": [{"text": "A sticker of a smiling cartoon bee"}, {"text": "A photo of a jar of honey on a table"}, {"text": "A close-up diagram of a piece of comb with one six-sided cell labeled"}],
         "answer": 2,
         "hints": [
           "A helpful visual shows something about the main idea that is hard to picture from words alone.",

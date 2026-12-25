@@ -65,7 +65,7 @@
           {"type": "problem", "text": "Paraphrase this sentence: \"Pollen sticks to a bee's fuzzy body, and when the bee visits the next flower, some of it rubs off.\"", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Summarize Talking with a Beekeeper in one or two sentences.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Tomasz put this sentence in his bee report. What is wrong with it, and how would he fix it? \"Worker bees make wax from special parts of their own bodies.\"", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Write a source list line for the talk with Rosa, in the same form as the model report.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Write a source list line, in the same form as the model report, for this new source: a video called The Waggle Dance on the Sunny Hill Nature Center website, watched with Dad on June 8.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Write a sentence about bees from your own experience: something you have seen, heard or done.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Sort the note cards from your own project into three or four sections and give each a heading.", "answer": "lines", "lines": 4},
           {"type": "oral", "text": "Write your short report: an opening, one section for each heading with paraphrases or summaries from at least two sources, at least one short quotation with who said it, and a closing sentence."},
@@ -86,18 +86,18 @@
       {
         "type": "choose",
         "say": "The source says: Young workers stay inside, where they clean cells, feed the young bees and build comb. Which sentence is a paraphrase?",
-        "options": [{"text": "Young workers stay inside, where they clean cells, feed the young bees and build comb."}, {"text": "Bees are busy."}, {"text": "The newest worker bees do indoor jobs: cleaning cells, caring for young bees and making comb."}],
+        "options": [{"text": "Young workers stay indoors, where they clean cells, feed the baby bees and build comb."}, {"text": "Young worker bees have jobs to do inside the hive."}, {"text": "The newest worker bees do indoor jobs: cleaning cells, caring for young bees and making comb."}],
         "answer": 2,
         "hints": [
           "A paraphrase keeps every detail but uses different words. Which one keeps all three jobs?",
-          "One copies the source, and one drops the details. Which sentence says the same thing in new words?"
+          "One keeps the source's sentence and swaps two words, and one drops the details. Which sentence says the same thing in new words?"
         ],
         "praise": "Yes! New words, same meaning, and all three jobs are still there."
       },
       {
         "type": "choose",
         "say": "Which sentence is the best summary of the whole Bee Basics page?",
-        "options": [{"text": "Bees fan their wings."}, {"text": "A hive can hold thousands of bees that make honey from nectar, dance to share where flowers are and carry pollen that helps plants make food."}, {"text": "A strong hive can grow to about 60,000 bees by midsummer, says Bee Basics."}],
+        "options": [{"text": "Bees fan their wings to dry the nectar until it turns into honey."}, {"text": "A hive can hold thousands of bees that make honey from nectar, dance to share where flowers are and carry pollen that helps plants make food."}, {"text": "A strong hive can grow to about 60,000 bees by midsummer, says Bee Basics."}],
         "answer": 1,
         "hints": [
           "A summary covers the main ideas of the whole page, not just one detail. Which sentence covers the most parts?",
@@ -125,7 +125,7 @@
       {
         "type": "choose",
         "say": "Jamal's report says: The bees fan their wings over the cells to dry the nectar until it thickens into honey. That is the source's exact sentence, with no quotation marks. What is the problem?",
-        "options": [{"text": "He copied the source's words without quotation marks or credit, so it looks like his own writing."}, {"text": "There is no problem, because the fact is true."}, {"text": "The sentence is too short."}],
+        "options": [{"text": "He copied the source's words without quotation marks or credit, so it looks like his own writing."}, {"text": "There is no problem, because the fact is true."}, {"text": "He should have changed one or two of the words."}],
         "answer": 0,
         "hints": [
           "Whose words are these? Does the report show that?",
@@ -136,11 +136,11 @@
       {
         "type": "choose",
         "say": "Which source list line has everything a reader needs to find the source again?",
-        "options": [{"text": "A bee book."}, {"text": "Marcus. Inside the Hive. Library book, page 8. Town library, May."}, {"text": "Inside the Hive."}],
+        "options": [{"text": "Marcus. A library book about bees."}, {"text": "Marcus. Inside the Hive. Library book, page 8. Town library, May."}, {"text": "Inside the Hive."}],
         "answer": 1,
         "hints": [
           "A full line tells who made it, the title, the kind of source and where or when you found it. Which line has all four?",
-          "Two of the lines are missing who made it and where it was found. Which line is complete?"
+          "One line leaves out the title, and one gives nothing but the title. Which line is complete?"
         ],
         "praise": "Right. Who, title, kind, and where or when: someone else could find that exact page."
       },
