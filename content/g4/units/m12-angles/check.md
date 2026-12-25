@@ -5,7 +5,7 @@
 Do the check after lesson 6, on a day when your child is rested. It takes about 25 minutes, one-on-one, and can be split over two days.
 
 - Call it a game: "Let's see everything you know about angles now."
-- Before you start, draw the angles the items need with a ruler and protractor, rays at least 3 inches long: 35° (item 2), 145° split into 65° and 80° (item 4), two 1/8 turns with short and long rays (item 5), 80° (item 9) and a right angle split into 33° and an unlabeled part (item 10). Measure them yourself first.
+- Before you start, draw the angles the items need with a ruler and protractor, rays at least 3 inches long: 35° (item 2), 145° split into 65° and 80° (item 4), two 45° angles, which are 1/8 turns, one with rays 1 inch long and one with rays 4 inches long (item 5), 80° (item 9) and a right angle split into 33° and an unlabeled part (item 10). Measure them yourself first.
 - Have the protractor, a ruler, two pencils, a paper plate clock, paper and a pencil on the table.
 - Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or right answer but no reason when a reason is asked) or **Not yet**.

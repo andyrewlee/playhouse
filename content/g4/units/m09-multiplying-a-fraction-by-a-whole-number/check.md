@@ -8,6 +8,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Have on the table: paper, a pencil, colored pencils, a ruler and 15 paper pieces of 1/5 (cut 3 strips of the same length into fifths). Before you start, draw a number line from 0 to 2 with every sixth marked.
 - Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping. Your child may draw groups, strips or a number line for any item.
 - Mark each item on the record sheet: **Got it** (right, without help, with the unit or a reason where the item asks for one), **Almost** (right with one hint, or right with the unit or reason missing) or **Not yet**.
+- Any fraction or mixed number equal to the answer is right too: 2 2/5 is as good as 12/5.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child worked each one out; whether they drew, counted unit fractions or used the rule tells you as much as the answer.
 - Play the items in the order below. It mixes the skills on purpose.
 - **Ready to move on:** 11 or more of 14 marked Got it, and no standard with two of its items marked Not yet. For any standard that is not there yet, use the "if not yet" game in that item for about a week, then check just that standard again on a new day.

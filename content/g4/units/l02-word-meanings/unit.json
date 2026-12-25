@@ -39,7 +39,7 @@
     },
     {
       "id": "g4-l02-check-04",
-      "prompt": "Mix up word cards for freezing, cool and cold. Say: 'Put these in order from least to most. Then tell me an antonym for freezing.'",
+      "prompt": "Mix up word cards for freezing, cool and cold. Say: 'Put these in order from a little cold to very cold. Then tell me an antonym for freezing.'",
       "lookFor": "cool, cold, freezing, and an antonym such as boiling, hot or burning.",
       "ifNotYet": "Revisit g4-l02-l06. Play Word line stories for about a week, then redo this standard's items on a new day.",
       "standards": ["L.4.5.c"],
@@ -102,8 +102,8 @@
     },
     {
       "id": "g4-l02-check-11",
-      "prompt": "Show the thesaurus entry for big from lesson g4-l02-l03. Say: 'Which word fits best: The blank winter coat would not fit in my backpack? Now find that word in the dictionary using guide words, and read me how to say it.'",
-      "lookFor": "Bulky, because it means big and hard to pack or carry. Your child finds it with guide words and reads the respelling, saying the strong syllable first (BUHL-kee).",
+      "prompt": "Show the thesaurus entry for big from lesson g4-l02-l03. Say: 'Which word for big fits best here: My ___ winter coat would not fit in my backpack? Now find that word in the dictionary using guide words, and read me how to say it.'",
+      "lookFor": "Bulky, because it means big and hard to pack or carry. Your child finds it with guide words and reads the respelling, saying the strong syllable first (something like BUHL-kee; dictionaries spell sounds in different ways).",
       "ifNotYet": "Revisit g4-l02-l03. Each day for about a week, look up one word from your reading together, read the respelling aloud and choose the meaning that fits, then redo this standard's items on a new day.",
       "standards": ["L.4.4.c"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",

@@ -5,7 +5,7 @@
 Do the check after lesson 6, on a day when your child is rested. It takes about 30 minutes, one-on-one, and can be split over two days.
 
 - Call it a game: "Let's see how well you can multiply big numbers now."
-- Have grid paper, a pencil and colored pencils on the table. Your child may draw an area model or write equations for any item, unless the item says to do it in your head.
+- Have grid paper, a pencil and colored pencils on the table. Your child may draw an area model or write equations for any item.
 - Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or the right answer with no explanation when one is asked) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says about how they solved it; the explanation tells you more than the score.

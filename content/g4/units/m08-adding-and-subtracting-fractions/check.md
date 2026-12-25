@@ -8,6 +8,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Have on the table: paper, a pencil, colored pencils, a ruler and a few blank paper strips. Before you start, draw a strip split into sixths.
 - Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping. Your child may draw a strip or a number line for any item.
 - Mark each item on the record sheet: **Got it** (right, without help, with a drawing or a reason), **Almost** (right with one hint, or right with no reason) or **Not yet**.
+- Any fraction equal to the answer is right too: 2 1/2 is as good as 2 3/6, and 3/4 is as good as 9/12.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child worked each one out: whether they traded a whole, renamed as fractions or counted up tells you as much as the answer.
 - Play the items in the order below. It mixes the skills on purpose.
 - **Ready to move on:** 10 or more of 12 marked Got it, and no standard with two of its items marked Not yet. For any standard that is not there yet, use the "if not yet" game in that item for about a week, then check just that standard again on a new day.

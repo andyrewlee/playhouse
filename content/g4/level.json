@@ -1006,7 +1006,7 @@
     {
       "id": "g4-ready-108",
       "prompt": "Write these and have your child fill each blank with who, whose, whom, which, that, where, when or why: 'Grandpa Sal is the one ___ built railroad bridges. Mr. Okafor, ___ truck was full of boards, came first. Ms. Lin is the neighbor to ___ we gave a thank-you card. The creek, ___ is usually quiet, roared all night. This is the spot ___ the old bridge stood. April is the month ___ the flood came. Nobody knew the reason ___ the board was short. The poster ___ Teo made had giant letters.'",
-      "lookFor": "who, whose, whom, which, where, when, why, that.",
+      "lookFor": "who, whose, whom, which, where, when, why, that. In the first blank, that is fine too, and in the last one, which is.",
       "ifNotYet": "Go back to Grade 4 unit L01, lesson 2 (Who, which, where and when: relative pronouns and adverbs). Join two short sentences with one of these words together: 'I have a friend. My friend lives near the creek.' becomes 'I have a friend who lives near the creek.'",
       "standards": [
         "L.4.1.a"
