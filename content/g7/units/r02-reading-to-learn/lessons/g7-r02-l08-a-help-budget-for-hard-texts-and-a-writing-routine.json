@@ -142,7 +142,12 @@
       {
         "type": "choose",
         "say": "\"Hers, for a long time, was small print.\" Which detail in the biography supports this line best?",
-        "options": [{"text": "She worked with thousands of glass plates and was paid by the hour for it."}, {"text": "A mathematician wanted to nominate her and didn't know that she had died."}, {"text": "One telescope was in Peru."}, {"text": "She published her finding in 1912."}],
+        "options": [
+          {"text": "She studied thousands of glass plates and wrote down how bright each star looked."},
+          {"text": "A mathematician wanted to nominate her and didn't know that she had died."},
+          {"text": "One telescope was in Peru."},
+          {"text": "She published her finding in 1912."}
+        ],
         "answer": 1,
         "hints": [
           "What does small print say about how well known a person is?",

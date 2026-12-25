@@ -143,18 +143,28 @@
       },
       {
         "type": "choose",
-        "say": "Which sentence has no support at all in the piece?",
-        "options": [{"text": "Brighter lights do nothing to stop crime."}, {"text": "Shielded lights would save about $180,000 a year."}, {"text": "Many birds use the stars to find their way."}, {"text": "Flagstaff is still a busy, growing city."}],
+        "say": "Which sentence makes a big claim with only her own story behind it?",
+        "options": [
+          {"text": "Brighter lights do nothing to stop crime."},
+          {"text": "Shielded lights would save about $180,000 a year."},
+          {"text": "Many birds use the stars to find their way."},
+          {"text": "Flagstaff is still a busy, growing city."}
+        ],
         "answer": 0,
         "hints": [
-          "Which sentences come with a source, or are facts that you could look up?",
-          "Which one makes a huge claim after only a story about one person?"
+          "Which of these could you look up and check in a minute?",
+          "What does she tell us just before each one? Would it convince a neighbor who worries?"
         ]
       },
       {
         "type": "choose",
-        "say": "\"Anyone who has seen the Milky Way will agree with me.\" Why is this weak reasoning?",
-        "options": [{"text": "It gives too many facts."}, {"text": "It is about stars and not about money."}, {"text": "It comes at the end of the piece."}, {"text": "It speaks for everyone without asking anyone."}],
+        "say": "\"Anyone who has seen the Milky Way with their own eyes will agree with me.\" Why is this weak reasoning?",
+        "options": [
+          {"text": "It gives too many facts."},
+          {"text": "It is about stars and not about money."},
+          {"text": "It comes at the end of the piece."},
+          {"text": "It speaks for everyone without asking anyone."}
+        ],
         "answer": 3,
         "hints": [
           "Does she know what everyone thinks?",

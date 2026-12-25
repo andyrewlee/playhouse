@@ -91,8 +91,13 @@
       },
       {
         "type": "choose",
-        "say": "Kenji says, \"There's this small, mean voice, and it's saying: Good.\" What would change if Sam heard this?",
-        "options": [{"text": "Sam might not trust Kenji's help."}, {"text": "Kenji would forget the lines."}, {"text": "Nothing. Sam already knows."}, {"text": "Ms. Farrell would give Kenji the part."}],
+        "say": "Kenji says there is a voice in him, \"this small, mean voice, and it's saying: Good.\" What would change if Sam heard this?",
+        "options": [
+          {"text": "Sam might not trust Kenji's help."},
+          {"text": "Kenji would forget the lines."},
+          {"text": "Nothing. Sam already knows."},
+          {"text": "Ms. Farrell would give Kenji the part."}
+        ],
         "answer": 0,
         "hints": [
           "What does the voice want to happen to Sam?",

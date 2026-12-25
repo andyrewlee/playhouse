@@ -135,8 +135,13 @@
       },
       {
         "type": "choose",
-        "say": "Marsh ends, \"Apollo was a magnificent achievement. It was also a choice.\" What does the first sentence do for her argument?",
-        "options": [{"text": "It shows that she has changed her mind by the end of the piece."}, {"text": "It proves that Apollo was worth the money."}, {"text": "It repeats Reyes's main point by mistake."}, {"text": "It shows that she is fair, so readers may trust her doubts more."}],
+        "say": "Marsh ends, \"Apollo was a magnificent achievement. It was also a choice, and every choice has a price.\" What does the first sentence do for her argument?",
+        "options": [
+          {"text": "It shows that she has changed her mind by the end of the piece."},
+          {"text": "It proves that Apollo was worth the money."},
+          {"text": "It repeats Reyes's main point by mistake."},
+          {"text": "It shows that she is fair, so readers may trust her doubts more."}
+        ],
         "answer": 3,
         "hints": [
           "Would you trust someone who saw nothing good in it?",

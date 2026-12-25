@@ -131,7 +131,12 @@
       {
         "type": "choose",
         "say": "Fix this: Barking at the mail carrier, I found our dog by the window.",
-        "options": [{"text": "Barking at the mail carrier, our window had a dog by it."}, {"text": "I found our dog by the window, barking at the mail carrier."}, {"text": "I found our dog by the mail carrier, barking at the window."}, {"text": "Barking, I found our dog by the window at the mail carrier."}],
+        "options": [
+          {"text": "Barking at the mail carrier, our window had a dog by it."},
+          {"text": "By the window, I found our dog barking at the mail carrier."},
+          {"text": "I found our dog by the mail carrier, barking at the window."},
+          {"text": "Barking, I found our dog by the window at the mail carrier."}
+        ],
         "answer": 1,
         "hints": [
           "Who is really barking, and at whom?",

@@ -95,8 +95,13 @@
       },
       {
         "type": "choose",
-        "say": "Point: Tambora changed weather far from Indonesia. You already have \"the haze spread around the planet.\" Which quote adds the most?",
-        "options": [{"text": "\"Ash buried farms and villages\""}, {"text": "\"The mountain itself lost about a third of its height.\""}, {"text": "\"In Europe the summer was not as frozen, but it was cold and soaked with rain.\""}, {"text": "\"There the gas formed a thin haze of tiny droplets that spread around the planet.\""}],
+        "say": "Point: Tambora changed weather far from Indonesia. You already have \"a thin haze of tiny droplets that spread around the planet.\" Which quote adds the most?",
+        "options": [
+          {"text": "\"Ash buried farms and villages\""},
+          {"text": "\"The mountain itself lost about a third of its height.\""},
+          {"text": "\"In Europe the summer was not as frozen, but it was cold and soaked with rain.\""},
+          {"text": "\"There the gas formed a thin haze of tiny droplets that spread around the planet.\""}
+        ],
         "answer": 2,
         "hints": [
           "Which quotes are about the island or the mountain itself?",

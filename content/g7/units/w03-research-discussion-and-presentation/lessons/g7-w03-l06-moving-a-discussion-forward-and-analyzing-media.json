@@ -104,8 +104,13 @@
       },
       {
         "type": "choose",
-        "say": "What can the table NOT prove, even with all three years?",
-        "options": [{"text": "That beavers would do the same for other creeks"}, {"text": "That more birds were counted in 2023 than in 2021"}, {"text": "That there were no dams in 2021"}, {"text": "That August 2022 was the wettest of the three"}],
+        "say": "The Mill Creek table for August. 2021: 0 dams, 0.8 inches of rain, 18 dry days, 11 kinds of birds. 2022: 1 dam, 1.9 inches, 6 dry days, 17 kinds. 2023: 3 dams, 0.9 inches, 0 dry days, 24 kinds. What can the table NOT prove?",
+        "options": [
+          {"text": "That beavers would do the same for other creeks"},
+          {"text": "That more kinds of birds were counted in 2023 than in 2021"},
+          {"text": "That there were no dams in 2021"},
+          {"text": "That August 2022 was the wettest of the three"}
+        ],
         "answer": 0,
         "hints": [
           "Which ones can you read straight from the numbers?",

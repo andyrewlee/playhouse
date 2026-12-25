@@ -94,8 +94,13 @@
       },
       {
         "type": "choose",
-        "say": "On a graph of total cost, the hand-copying line starts at zero, and the printing line starts high. What is that height in real life?",
-        "options": [{"text": "The price a buyer pays"}, {"text": "The money spent before the first copy can be sold"}, {"text": "The number of copies sold"}, {"text": "The time a reader needs to get through one copy"}],
+        "say": "Sketch a graph with copies going across and total cost going up. The hand-copying line starts at zero, and the printing line starts high. What is that height in real life?",
+        "options": [
+          {"text": "The price a buyer pays"},
+          {"text": "The money spent before the first copy can be sold"},
+          {"text": "The number of copies sold"},
+          {"text": "The time a reader needs to get through one copy"}
+        ],
         "answer": 1,
         "hints": [
           "What does a printer own after one hour of work, and no copies?",
