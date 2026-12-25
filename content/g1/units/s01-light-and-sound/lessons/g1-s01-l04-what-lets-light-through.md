@@ -108,7 +108,7 @@ A hill can stop light. A mirror can send it a new way.
 
 ### Step 3. Connect: build Rjukan (6 min)
 
-**Do:** Stand a big book on the table as the hill, with a toy town behind it. Shine the flashlight from the other side, a little higher than the town but lower than the top of the book. Your child holds the mirror up above the book and tips it until light lands on the town.
+**Do:** Stand a big book on the table as the hill, with a toy town behind it. Shine the flashlight from the other side, held lower than the top of the book and tipped up a little, so that the light passes just over the top and the town stays in shadow. Your child holds the mirror up above the book and tips it until light lands on the town.
 
 **Say:** "Here comes winter. The town is in the shadow. Can you fix it?"
 
@@ -170,7 +170,7 @@ Read the questions aloud. Let your child talk through their reasons, and write d
 
 **You need:** a flashlight, a small mirror, 3 sticky notes, a doorway
 
-Stick three notes on a wall that you can't see from where the flashlight stands: one low (1 point), one high (2 points) and one near the far end (3 points). One player holds the flashlight still. The other holds the mirror in the doorway, calls out which note they will go for, and has a slow count of 10 to land the light on it. Hit it and score. Miss and score nothing. Then swap. You may stop at any total, but the first player to exactly 7 wins, so choose your notes with care.
+Stick three notes on a wall that you can't see from where the flashlight stands: one low (1 point), one high (2 points) and one near the far end (3 points). One player holds the flashlight still. The other holds the mirror in the doorway, calls out which note they will go for, and has a slow count of 10 to land the light on it. Hit it and score. Miss and score nothing. Then swap. The first player to land on exactly 7 wins, so choose your notes with care. If a hit would take you past 7, it scores nothing.
 
 ### Shadow Theater (15 min)
 
