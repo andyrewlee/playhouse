@@ -487,10 +487,18 @@ export function loadAttempts(): Attempt[] {
 	}
 }
 
-export function saveAttempts(list: Attempt[]): void {
-	try {
-		localStorage.setItem(KEY, JSON.stringify(list))
-	} catch {
-		// Storage full or blocked: progress stays in memory for this visit.
+/**
+ * Keeps the answers on this device. After some years they no longer fit: then the oldest go from here,
+ * never the newest, and a signed-in family's account still has them all.
+ */
+export function saveAttempts(list: readonly unknown[]): void {
+	for (let from = 0; ; from += Math.ceil((list.length - from) / 4)) {
+		try {
+			localStorage.setItem(KEY, JSON.stringify(list.slice(from)))
+			return
+		} catch {
+			// Storage blocked: progress stays in memory for this visit.
+			if (from >= list.length) return
+		}
 	}
 }

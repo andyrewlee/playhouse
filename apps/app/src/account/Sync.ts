@@ -6,10 +6,11 @@
  * offline is sent whenever the server is next in reach, however long that takes. Both ends join two
  * copies the same way (@playhouse/family work.ts), so devices never write over each other's.
  */
-import type { StateKey } from "@playhouse/family/api"
+import type { StateKey, Version } from "@playhouse/family/api"
 import { mergeWork } from "@playhouse/family/work"
 import { Effect, Schema } from "effect"
 import { cleared, clearedIsSent } from "../engine/cleared"
+import { saveAttempts } from "../engine/mastery"
 import { loadSettings, saveSettings } from "../engine/settings"
 import { skipSetup } from "../state/setup"
 import { FamilyClient } from "./Client"
@@ -64,7 +65,8 @@ export const nameKid = (device: Device): void => {
 /**
  * Brings the kid's work to this device. A part that hasn't changed here since it was sent is the
  * server's; one that has is both together, and is sent next. Gives back the parts that are now
- * different here. `still` is asked once the server has answered: false leaves this device alone.
+ * different here. `still` is asked once the server has answered: false leaves this device alone, and
+ * from there to the end nothing waits, so nobody sees one kid's work half laid over another's.
  */
 export const takeUp = (device: Device, still: () => boolean = () => true) =>
 	Effect.gen(function* () {
@@ -89,11 +91,12 @@ export const takeUp = (device: Device, still: () => boolean = () => true) =>
 						? theirs
 						: JSON.stringify(mergeWork(key, value, here))
 			if (now !== raw) {
-				localStorage.setItem(store, now)
+				if (key === "attempts") saveAttempts(mergeAttempts(here, value))
+				else localStorage.setItem(store, now)
 				changed.push(key)
 			}
 			if (now === (key === "attempts" ? JSON.stringify(mergeAttempts([], value)) : theirs))
-				sent[key] = fingerprint(now)
+				sent[key] = fingerprint(localStorage.getItem(store) ?? now)
 		}
 		nameKid(device)
 		return { device: { ...device, sent }, changed }
@@ -125,13 +128,21 @@ export const send = (device: Device, keep: (device: Device) => void) =>
 		return now
 	})
 
-/** Brings the kid's version of the course; `moved` when it isn't the one this page is showing. */
-export const version = (device: Device) =>
+/** A kid's version of the course as the server has it now. Nothing here changes until it is laid out. */
+export const askVersion = (kid: string) =>
+	Effect.flatMap(FamilyClient, (client) => client.version({ params: { kid } }))
+
+/** Lays a version over the course on this device; `moved` when it isn't the one this page is showing. */
+export const layVersion = (device: Device, latest: typeof Version.Type) => {
+	if (latest.mark === device.mark) return { device, moved: false }
+	localStorage.setItem(FAMILY_STORE_KEY, JSON.stringify(latest.edits))
+	return { device: { ...device, mark: latest.mark, pictures: latest.pictures }, moved: true }
+}
+
+/** Brings the kid's version of the course. `still` is asked as in `takeUp`. */
+export const version = (device: Device, still: () => boolean = () => true) =>
 	Effect.gen(function* () {
-		const client = yield* FamilyClient
 		if (device.kid === null) return { device, moved: false }
-		const latest = yield* client.version({ params: { kid: device.kid } })
-		if (latest.mark === device.mark) return { device, moved: false }
-		localStorage.setItem(FAMILY_STORE_KEY, JSON.stringify(latest.edits))
-		return { device: { ...device, mark: latest.mark, pictures: latest.pictures }, moved: true }
+		const latest = yield* askVersion(device.kid)
+		return still() ? layVersion(device, latest) : { device, moved: false }
 	})

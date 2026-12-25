@@ -23,7 +23,7 @@ import {
 } from "./Device"
 import { cleared, clearedIsSent } from "../engine/cleared"
 import { loadSettings } from "../engine/settings"
-import { nameKid, send, takeUp, version } from "./Sync"
+import { askVersion, layVersion, nameKid, send, takeUp, version } from "./Sync"
 
 export type AccountState =
 	/** `reachable` is false in a copy with no server behind it, where there is nothing to sign in to. */
@@ -52,6 +52,8 @@ const settle = (device: Device): void => {
 /** Sets the account by hand, for tests. */
 export const pretendAccount = (next: AccountState): void => {
 	coverWith(null)
+	moving = false
+	if (next._tag === "SignedIn") keepDevice(next.device)
 	become(next)
 }
 
@@ -95,16 +97,58 @@ const live = <A, E>(effect: Effect.Effect<A, E, FamilyClient>) =>
 
 const deviceNow = (): Device | null => (state._tag === "SignedIn" ? state.device : null)
 
-/** Makes a kid the one in use, with their work and their version of the course on this device. */
-const activate = (device: Device, kid: string | null) =>
+/**
+ * Another tab or window of this browser has taken up another kid, or signed out. Storage is one for
+ * all of them, so what is in it is no longer the work of the kid this page knows: it must send none of
+ * it, write nothing down, and start again.
+ */
+const elsewhere = (): boolean => {
+	const device = deviceNow()
+	if (device === null) return false
+	const kept = readDevice()
+	return kept === null || kept.person !== device.person || kept.kid !== device.kid
+}
+
+/**
+ * One kid's work is being changed for another's: until that is done, nothing is sent and nothing is
+ * brought.
+ */
+let moving = false
+
+/** This device still holds the work of the kid it did when `device` was read. */
+const isHere = (device: Device): boolean => {
+	const now = deviceNow()
+	return !moving && !elsewhere() && now?.person === device.person && now.kid === device.kid
+}
+/** Keeps what a slow answer brought, unless this device has moved on to another kid since. */
+const settleHere = (device: Device): void => {
+	if (isHere(device)) settle(device)
+}
+const sendHere = (device: Device) =>
+	Effect.suspend(() => (isHere(device) ? send(device, settleHere) : Effect.succeed(device)))
+
+/**
+ * Makes a kid the one in use, with their work and their version of the course on this device. `clean`
+ * takes the last kid's off first. Everything is asked for before anything here is touched, so when the
+ * connection drops halfway the last kid's work is still whole and still theirs.
+ */
+const activate = (device: Device, kid: string | null, clean: boolean) =>
 	Effect.gen(function* () {
 		moving = true
-		// what was cleared here before this kid was in use says nothing about their work
-		for (const key of cleared()) clearedIsSent(key)
 		const chosen: Device = { ...device, kid, mark: "", pictures: [], sent: {} }
-		const { device: taken } = yield* takeUp(chosen)
-		const { device: ready } = yield* version(taken)
-		settle(ready)
+		const latest = kid === null ? null : yield* askVersion(kid)
+		const makeRoom = (): boolean => {
+			if (clean) forgetKid()
+			// named first: if the rest fails, what is here is already under the right kid
+			keepDevice(chosen)
+			// what was cleared here before this kid was in use says nothing about their work
+			for (const key of cleared()) clearedIsSent(key)
+			return true
+		}
+		if (kid === null) makeRoom()
+		const { device: taken } = yield* takeUp(chosen, makeRoom)
+		settle(latest === null ? taken : layVersion(taken, latest).device)
+		mayBeOld = true
 	}).pipe(
 		Effect.ensuring(
 			Effect.sync(() => {
@@ -112,17 +156,6 @@ const activate = (device: Device, kid: string | null) =>
 			}),
 		),
 	)
-
-/**
- * One kid's work is being put away and another's taken up: until that is done, what is on this device
- * isn't the work of the kid the device's record names, so nothing is sent and nothing is brought.
- */
-let moving = false
-const putAway = (): void => {
-	moving = true
-	mayBeOld = true
-	forgetKid()
-}
 
 const workListeners = new Set<(changed: readonly StateKey[]) => void>()
 /** Calls `listener` with the parts of the kid's work another device changed, once they are here. */
@@ -144,21 +177,26 @@ const pickKid = (family: Family, before: string | null): string | null =>
 const refresh = Effect.gen(function* () {
 	const client = yield* FamilyClient
 	const me = yield* client.me
-	const kept = readDevice()
 	if (me.person === null) {
-		become({ _tag: "SignedOut", reachable: true, was: kept?.person ?? null })
+		if (!moving) become({ _tag: "SignedOut", reachable: true, was: readDevice()?.person ?? null })
 		return
 	}
-	// Someone else signed in here: the last family's work is not theirs to see.
-	const mine = kept !== null && kept.person === me.person
-	if (kept !== null && !mine) {
-		forgetKid()
-		dropAside()
-	}
 	const family = yield* client.family()
+	// The answers took a while: another kid may be on the way here, or here already.
+	if (moving || elsewhere()) return
+	const kept = readDevice()
+	const mine = kept !== null && kept.person === me.person
 	const device: Device = mine
 		? { ...kept, mcp: me.mcp, family }
 		: newDevice(me.person, me.mcp, family)
+	if (kept !== null && !mine) {
+		// Someone else signed in here: the last family's work is not theirs to see.
+		forgetKid()
+		dropAside()
+		keepDevice(device)
+		// An open page still has that work in mind, and must not write it down as this family's.
+		if (opened) return yield* reload
+	}
 	const kid = pickKid(family, device.kid)
 	if (device.kid === null && kid !== null && hasWorkHere()) {
 		// A child may be in the middle of it: ask again when they are done.
@@ -168,8 +206,9 @@ const refresh = Effect.gen(function* () {
 		if (opened) return yield* reload
 	}
 	if (kid !== device.kid) {
-		if (device.kid !== null) putAway()
-		yield* activate(device, kid)
+		// The kid in use was removed on another device. What a child is playing now is still theirs.
+		if (device.kid !== null && busy()) return
+		yield* activate(device, kid, device.kid !== null)
 		return
 	}
 	const [was, is] = [kept, device].map((d) => d?.family.kids.find((k) => k.id === kid))
@@ -217,15 +256,16 @@ const sendLevel = Effect.gen(function* () {
 	if (!device || !kid || kid.level === level) return
 	const client = yield* FamilyClient
 	const family = yield* client.updateKid({ params: { kid: kid.id }, payload: { level } })
-	settle({ ...device, family })
+	settleHere({ ...device, family })
 })
 
-const sendWork = Effect.gen(function* () {
+/** Sends what the kid in use did here that the server doesn't have. */
+export const sendWork = Effect.gen(function* () {
 	const device = deviceNow()
-	if (moving || !device || device.kid === null) return
+	if (!device || device.kid === null || !isHere(device)) return
 	if (unsent(device).length === 0 && cleared().length === 0) return
 	yield* sendLevel
-	yield* send(deviceNow() ?? device, settle)
+	yield* sendHere(deviceNow() ?? device)
 })
 
 /** Another device may have added to the kid's work since this page last looked. */
@@ -234,8 +274,8 @@ let mayBeOld = true
 /** Brings what other devices did, unless a child is in the middle of something. */
 const bringWork = Effect.gen(function* () {
 	const device = deviceNow()
-	if (!mayBeOld || moving || busy() || !device || device.kid === null) return
-	const still = () => !moving && !busy() && deviceNow()?.kid === device.kid
+	if (!mayBeOld || busy() || !device || device.kid === null || !isHere(device)) return
+	const still = () => !busy() && isHere(device)
 	const taken = yield* takeUp(device, still)
 	const now = deviceNow()
 	if (!still() || !now) return
@@ -253,19 +293,23 @@ const catchUp = Effect.gen(function* () {
 		behind = true
 		return
 	}
-	const latest = yield* version(device)
+	const latest = yield* version(device, () => isHere(device))
 	if (latest.moved) {
-		settle(latest.device)
+		const { mark, pictures } = latest.device
+		settleHere({ ...(deviceNow() ?? device), mark, pictures })
 		behind = true
 	}
 	yield* bringWork
 })
 
-const showLatest = Effect.suspend(() => (behind && !busy() ? reload : Effect.void))
+const showLatest = Effect.suspend(() =>
+	!moving && (elsewhere() || (behind && !busy())) ? reload : Effect.void,
+)
 
 const whenSeen = <E>(step: Effect.Effect<void, E, FamilyClient>) =>
 	Effect.suspend(() => (document.visibilityState === "visible" ? step : Effect.void)).pipe(
-		Effect.ignore,
+		// whatever goes wrong once, such as a full storage, the next round tries again
+		Effect.ignoreCause,
 	)
 
 /** Follows the server while the page is open: work goes up, the agent's changes come down. */
@@ -283,7 +327,13 @@ export const keepUp = (): void => {
 	void live(everySoOften)
 	document.addEventListener("visibilitychange", () => {
 		if (document.visibilityState === "visible") mayBeOld = true
-		void live((document.visibilityState === "visible" ? catchUp : sendWork).pipe(Effect.ignore))
+		void live(
+			(document.visibilityState === "visible" ? catchUp : sendWork).pipe(Effect.ignoreCause),
+		)
+	})
+	// Told at once when another tab takes up another kid, before this one writes anything down.
+	window.addEventListener("storage", ({ key }) => {
+		if (key === null || key === DEVICE_KEY) void live(showLatest)
 	})
 }
 
@@ -311,7 +361,7 @@ export const addKid = (kid: typeof NewKid.Type) =>
 		const family = yield* client.addKid({ payload: kid })
 		const added = family.kids.find((k) => !known.has(k.id))?.id ?? null
 		if (device.kid !== null) return settle({ ...device, family })
-		yield* activate({ ...device, family }, added)
+		yield* activate({ ...device, family }, added, false)
 		yield* reload
 	})
 
@@ -324,8 +374,8 @@ export const updateKid = (id: string, change: typeof KidChange.Type) =>
 		if (id === device.kid) nameKid({ ...device, family })
 		if (id !== device.kid || (change.name === undefined && change.level === undefined)) return
 		// The page read the old name and level when it opened.
-		yield* send(yield* signedIn, settle)
-		yield* activate(yield* signedIn, id)
+		yield* sendHere(yield* signedIn)
+		yield* activate(yield* signedIn, id, false)
 		yield* reload
 	})
 
@@ -335,8 +385,7 @@ export const removeKid = (id: string) =>
 		const family = yield* client.removeKid({ params: { kid: id } })
 		const device = yield* signedIn
 		if (id !== device.kid) return settle({ ...device, family })
-		putAway()
-		yield* activate({ ...device, family }, pickKid(family, null))
+		yield* activate({ ...device, family }, pickKid(family, null), true)
 		yield* reload
 	})
 
@@ -372,12 +421,8 @@ export const switchKid = (id: string) =>
 	Effect.gen(function* () {
 		const name = (yield* signedIn).family.kids.find((k) => k.id === id)?.name
 		coverWith(name ? `Getting ${name}'s day ready...` : "Getting ready...")
-		yield* send(yield* signedIn, settle)
-		const client = yield* FamilyClient
-		yield* client.family()
-		const device = yield* signedIn
-		putAway()
-		yield* activate(device, id)
+		yield* sendHere(yield* signedIn)
+		yield* activate(yield* signedIn, id, true)
 		yield* Effect.sync(() => {
 			location.hash = "#/today"
 		})
@@ -404,7 +449,7 @@ export const disconnectAgent = (agent: string) =>
 /** Signs out here: sends what's unsent, then takes the family's work off this device. */
 export const signOut = Effect.gen(function* () {
 	const client = yield* FamilyClient
-	yield* send(yield* signedIn, settle)
+	yield* sendHere(yield* signedIn)
 	yield* client.signOut
 	yield* Effect.sync(() => {
 		forgetKid()
