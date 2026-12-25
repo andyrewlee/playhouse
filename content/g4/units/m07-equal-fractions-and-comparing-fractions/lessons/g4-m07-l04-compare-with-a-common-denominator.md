@@ -33,7 +33,7 @@ About 4 minutes if you print the cards, 7 if you write them.
 
 **Do:** Hold up the measuring cup and tell the story.
 
-**Say:** "Grandpa's pancake recipe needs 2/3 cup of milk. The carton has exactly 3/4 cup left. Do we have enough, or do we go to the store?"
+**Say:** "A pancake recipe needs 2/3 cup of milk. The carton has exactly 3/4 cup left. Do we have enough, or do we go to the store?"
 
 **Your child:** Guesses vary. "2/3, because 3 is less than 4" is common, and so is "they're the same". Don't settle it. "Both are more than half, so 1/2 can't help. Let's find a way to see them side by side."
 

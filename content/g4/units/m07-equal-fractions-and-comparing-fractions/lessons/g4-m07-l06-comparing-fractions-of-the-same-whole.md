@@ -16,6 +16,7 @@ About 6 minutes if you print the cards, 10 if you write them.
 - A full sheet of paper, an index card and scissors.
 - Four paper strips of the same length for drawing stories.
 - The tool chart from lesson 5.
+- Paper Pizza Shop has ten circles to cut into slices, about 15 minutes more. Leave it for another day and let your child cut.
 - Copy the five stories from Steps 3 and 4 onto index cards, one per card.
 - A pencil and paper.
 
