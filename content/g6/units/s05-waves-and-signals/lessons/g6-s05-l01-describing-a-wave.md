@@ -155,7 +155,7 @@ Strips and rope away, ruler out. Give each number its unit.
 7. Waves on a rope always travel at 6 meters a second. If you shake it at 2 waves a second, how long is each wave? What if you shake it at 3?
 8. A harbor wall was built for waves with an amplitude of 1 meter. The builders say, "Storms may bring waves twice as high, so let's make it twice as strong." What would you tell them?
 
-**Answer key:** 1. It carries energy, not the material that it travels through. 2. A drawing with two full waves; amplitude marked from the middle line to a crest (or to a trough), wavelength from crest to crest. 3. 10 centimeters. 4. Half a wave a second (0.5 hertz); 4 × 0.5 = 2 meters a second. 5. 9 times as much. 6. The amplitude; a different frequency would change how high or low the notes sound. 7. 3 meters; 2 meters. 8. Twice the amplitude carries 4 times the energy, so twice as strong may not be nearly enough.
+**Answer key:** 1. It carries energy, not the material that it travels through. 2. A drawing with two full waves; amplitude marked from the middle line to a crest (or to a trough), wavelength from crest to crest. 3. 10 centimeters. 4. Half a wave a second (0.5 hertz); 4 × 0.5 = 2 meters a second. (If they say 2 a second and get 8, ask, "One wave takes 2 seconds. How much of it goes by in 1?") 5. 9 times as much. 6. The amplitude; a different frequency would change how high or low the notes sound. 7. 3 meters; 2 meters. 8. Twice the amplitude carries 4 times the energy, so twice as strong may not be nearly enough.
 
 ## If your child needs more support
 
