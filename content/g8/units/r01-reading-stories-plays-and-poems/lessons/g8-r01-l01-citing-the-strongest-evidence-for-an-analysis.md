@@ -73,6 +73,22 @@ At the door, Grandma walked Noor out with one hand trailing along the wall. "Nex
 
 On the bus home, Noor looked up the route to the Eastside Eye Clinic. Two buses, forty minutes. She could make it if she left right after third period. She put the phone away and watched the city slide past the window, and tried to see it the way her grandmother would have to now: bright and blurred, a place you learned by heart.
 
+### The real thing: from *The Hound of the Baskervilles*, by Arthur Conan Doyle (1902)
+
+*A visitor has left his walking stick behind. Sherlock Holmes has never seen him, but he looks at the stick and tells Dr. Watson about its owner. It is marked as a gift from his friends of "the C.C.H.", which Holmes takes to be a London hospital. Three dots mark a place where the original has a dash, or where a few words are left out.*
+
+"I think that we might venture a little farther than this. Look at it in this light. On what occasion would it be most probable that such a presentation would be made? When would his friends unite to give him a pledge of their good will? Obviously at the moment when Dr. Mortimer withdrew from the service of the hospital in order to start a practice for himself. We know there has been a presentation. We believe there has been a change from a town hospital to a country practice. Is it, then, stretching our inference too far to say that the presentation was on the occasion of the change?"
+
+"It certainly seems probable."
+
+...
+
+"As to the adjectives, I said, if I remember right, amiable, unambitious, and absent-minded. It is my experience that it is only an amiable man in this world who receives testimonials, only an unambitious one who abandons a London career for the country, and only an absent-minded one who leaves his stick and not his visiting-card after waiting an hour in your room."
+
+"And the dog?"
+
+"Has been in the habit of carrying this stick behind his master. Being a heavy stick the dog has held it tightly by the middle, and the marks of his teeth are very plainly visible. The dog's jaw, as shown in the space between these marks, is too broad in my opinion for a terrier and not broad enough for a mastiff."
+
 ## Day 1: Teach
 
 ### Step 1. Clue table: where did I go this morning? (4 min)
@@ -121,6 +137,12 @@ On the bus home, Noor looked up the route to the Eastside Eye Clinic. Two buses,
 
 ## Day 2: Practice
 
+**Before the page, read the real thing (10 min).** This is a page from a real novel, more than a hundred years old, and it is meant to be hard. Your child reads it alone once, marks each word that stops them, and reads it again aloud. A *presentation* and a *testimonial* here are a gift that shows respect; *amiable* means friendly. Then ask:
+
+- "What does Holmes claim about the owner, and what is his evidence for each claim?" **Look for:** friendly, from the gift; not ambitious, because he left London for the country; absent-minded, because he left the stick and no card; has a middle-sized dog, from the tooth marks.
+- "Which claim has the strongest evidence, and which the weakest?" **Look for:** the dog is strongest: the marks are there to see and measure. "Unambitious" is weak: a person can leave London for many reasons.
+- "Holmes says 'we know' once and 'we believe' once. Why does he change the word?" **Look for:** the gift is a fact written on the stick; the move to the country is an inference.
+
 Reread the story together; your child reads from "Later, drying the cups" to "That's honest, at least" alone. Then read each task aloud and let your child answer in writing, citing words and a paragraph number each time.
 
 1. Quote the sentence that tells why Grandma and Noor use pen.
@@ -155,6 +177,7 @@ Reread the story together; your child reads from "Later, drying the cups" to "Th
 
 - Your child builds the strongest case they can for a weaker inference, "Grandma is just tired today," then names the one slip that destroys it.
 - Your child finds one sentence that is strong evidence for two different inferences at once and explains both.
+- Your child reads chapter 1 of *The Hound of the Baskervilles*, free at [Project Gutenberg](https://www.gutenberg.org/ebooks/2852), and finds what Watson guessed first, and which of his guesses Holmes knocks down.
 
 ## Computer science twist
 

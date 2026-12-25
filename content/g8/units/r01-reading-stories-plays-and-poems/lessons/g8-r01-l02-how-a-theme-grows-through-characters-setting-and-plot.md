@@ -160,6 +160,7 @@ Reread the story together; your child reads Part 2 alone. Then read each task al
 
 - Your child finds a second theme in Dry Year, about Dad or about the ranchers at the sale barn, and builds its three End cards.
 - Your child writes an objective summary of a book they are reading in exactly 50 words, then trades with you to hunt for any opinion that slipped in.
+- Your child reads a whole famous short story in one sitting: *The Gift of the Magi*, by O. Henry (1905), free at [Project Gutenberg](https://www.gutenberg.org/ebooks/7256). The last paragraph nearly says the theme out loud. They put it in their own words and find two places earlier in the story where it was already growing.
 
 ## Computer science twist
 

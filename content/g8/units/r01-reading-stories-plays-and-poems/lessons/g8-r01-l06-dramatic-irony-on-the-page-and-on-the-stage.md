@@ -100,6 +100,14 @@ The Riverside Players, a community theater, performed The Inspector on stage and
 - **Ms. Lindqvist.** The actor adds a small smile each time Mr. Haddad calls Mr. Briggs "sir." The script does not mention a smile.
 - **The ending.** Every line is kept. After Lena's last line, the director adds one shot: Uncle Farid, still on the floor, quietly holding up the Grade A certificate.
 
+### The real thing: from *The Adventures of Tom Sawyer*, by Mark Twain (1876)
+
+*Tom, Joe and Huck ran away to an island for a few days. The whole town believes they have drowned, and has come to church for their funeral. The three boys have crept back and are hiding upstairs, in the gallery.*
+
+As the service proceeded, the clergyman drew such pictures of the graces, the winning ways, and the rare promise of the lost lads that every soul there, thinking he recognized these pictures, felt a pang in remembering that he had persistently blinded himself to them always before, and had as persistently seen only faults and flaws in the poor boys. The minister related many a touching incident in the lives of the departed, too, which illustrated their sweet, generous natures, and the people could easily see, now, how noble and beautiful those episodes were, and remembered with grief that at the time they occurred they had seemed rank rascalities, well deserving of the cowhide. The congregation became more and more moved, as the pathetic tale went on, till at last the whole company broke down and joined the weeping mourners in a chorus of anguished sobs, the preacher himself giving way to his feelings, and crying in the pulpit.
+
+There was a rustle in the gallery, which nobody noticed; a moment later the church door creaked; the minister raised his streaming eyes above his handkerchief, and stood transfixed! First one and then another pair of eyes followed the minister's, and then almost with one impulse the congregation rose and stared while the three dead boys came marching up the aisle, Tom in the lead, Joe next, and Huck, a ruin of drooping rags, sneaking sheepishly in the rear! They had been hid in the unused gallery listening to their own funeral sermon!
+
 ## Day 1: Teach
 
 ### Step 1. Behind my back: the sticky-note secret (4 min)
@@ -146,6 +154,12 @@ The Riverside Players, a community theater, performed The Inspector on stage and
 
 ## Day 2: Practice
 
+**Before the page, read the real thing (10 min).** This is a page from a real novel, about a hundred and fifty years old, and it is meant to be hard. The first sentence is nearly 60 words long. Your child reads it alone once, marks each word that stops them, and reads it again aloud, stopping at each comma. *Rank rascalities, well deserving of the cowhide* means very bad tricks that ought to earn a whipping, as people thought then. *Transfixed* means too surprised to move. Then ask:
+
+- "What do you know all through the first paragraph that the people in church don't?" **Look for:** the boys are alive, and upstairs listening.
+- "How does that change the crying?" **Look for:** without the secret it would be sad; with it, the sobs and the praise are funny.
+- "What has happened to the bad things the boys did?" **Look for:** the same tricks are now called noble and beautiful. Twain is laughing at how people talk about someone once they think that person is dead.
+
 Reread the play together, switching parts. Then read each task aloud and let your child answer in writing, quoting the play or the film notes each time.
 
 1. What does the audience learn in the very first stage direction that the family never notices?
@@ -180,6 +194,7 @@ Reread the play together, switching parts. Then read each task aloud and let you
 
 - Your child rewrites the opening so the audience sees one smaller clue instead of the badge, and explains how the balance of humor and suspense shifts.
 - Your child watches a movie made from a book you've read and writes a short review judging two choices for faithfulness and quality.
+- Your child reads chapters 17 and 18 of *The Adventures of Tom Sawyer*, free at [Project Gutenberg](https://www.gutenberg.org/ebooks/74), and finds what the boys planned and who was hurt by it. The book uses some ugly words for Black and Native people that were common then, so look at it first and talk about them.
 
 ## Computer science twist
 

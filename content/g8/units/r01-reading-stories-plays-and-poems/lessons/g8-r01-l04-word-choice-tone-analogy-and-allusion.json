@@ -67,7 +67,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 8,
     "parentIntro": "Read Goliath and Sisyphus at the Laundromat together before this game. Keep them nearby, so your child can look back.",
     "screens": [
       {
@@ -173,6 +173,21 @@
         "hints": [
           "Do both words tell the same fact? What does one add?",
           "What happens to Marcus on the third block?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Read the page from White Fang. \"Dark spruce forest frowned on either side the frozen waterway.\" What does the word \"frowned\" do?",
+        "options": [
+          {"text": "It tells you how tall the trees are."},
+          {"text": "It makes the forest seem like something alive that wants you gone."},
+          {"text": "It shows that the travelers are sad."},
+          {"text": "It makes the scene funny, since trees have no faces."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Who or what frowns, usually? What does a frown tell you?",
+          "Look at the words near it: ominous, lifeless, cold. Which answer fits with them?"
         ]
       },
       {

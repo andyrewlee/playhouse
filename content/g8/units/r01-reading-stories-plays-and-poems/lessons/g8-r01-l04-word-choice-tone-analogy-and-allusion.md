@@ -76,6 +76,14 @@ with her palm the way you'd calm a dog,
 and hum, and reach for the next one,
 and the next one, and the next.
 
+### The real thing: from *White Fang*, by Jack London (1906)
+
+*This is how the novel begins. Three dots mark a place where the original has a dash, or where a few words are left out.*
+
+Dark spruce forest frowned on either side the frozen waterway. The trees had been stripped by a recent wind of their white covering of frost, and they seemed to lean towards each other, black and ominous, in the fading light. A vast silence reigned over the land. The land itself was a desolation, lifeless, without movement, so lone and cold that the spirit of it was not even that of sadness. There was a hint in it of laughter, but of a laughter more terrible than any sadness ... a laughter that was mirthless as the smile of the sphinx, a laughter cold as the frost and partaking of the grimness of infallibility. It was the masterful and incommunicable wisdom of eternity laughing at the futility of life and the effort of life. It was the Wild, the savage, frozen-hearted Northland Wild.
+
+But there *was* life, abroad in the land and defiant. Down the frozen waterway toiled a string of wolfish dogs. Their bristly fur was rimed with frost. Their breath froze in the air as it left their mouths, spouting forth in spumes of vapour that settled upon the hair of their bodies and formed into crystals of frost.
+
 ## Day 1: Teach
 
 ### Step 1. Notice: two ads for the same house (4 min)
@@ -124,6 +132,12 @@ and the next one, and the next.
 
 ## Day 2: Practice
 
+**Before the page, read the real thing (10 min).** This is the first page of a real novel, more than a hundred years old, and it is meant to be hard. Your child reads it alone once, marks each word that stops them, and reads it again aloud, slowly. *Mirthless* means without any joy, *infallibility* means never being wrong, and *futility* means being of no use. Then ask:
+
+- "Which verbs and describing words make the forest seem alive and unfriendly?" **Look for:** *frowned*, *lean towards each other*, *ominous*, *savage*, *frozen-hearted*.
+- "The laughter is 'mirthless as the smile of the sphinx.' What is a sphinx, and what does it bring along?" **Look for:** in Greek stories, a monster that asked a riddle and killed those who couldn't answer. In Egypt, a huge stone lion with a human head and a still face. Either one gives a smile with no kindness in it.
+- "Where does the tone change, and which word changes it?" **Look for:** "But there *was* life": *defiant*. The dogs push back against the cold.
+
 Your child reads the poem aloud alone, then reads the story silently. Then read each task aloud and let your child answer in writing, citing words and a paragraph or line number each time.
 
 1. What is the connotation of *blasted* in paragraph 4? Why is it a better choice than *rode*?
@@ -158,6 +172,7 @@ Your child reads the poem aloud alone, then reads the story silently. Then read 
 
 - Your child rewrites paragraph 4 with words that make Marcus admirable instead of showy, then explains how the tone changed.
 - Your child writes a short poem about a household chore that alludes to a myth or famous story, and explains what the allusion adds.
+- Your child reads chapter 1 of *White Fang*, free at [Project Gutenberg](https://www.gutenberg.org/ebooks/910), and lists the words that keep the tone grim. A man has died before the story starts, and wolves follow the sled, so read it first if your child is easily frightened.
 
 ## Computer science twist
 

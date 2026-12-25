@@ -68,7 +68,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 8,
     "parentIntro": "Read The Inspector and the film notes together before this game. Keep them nearby, so your child can look back.",
     "screens": [
       {
@@ -167,6 +167,21 @@
         "hints": [
           "For each one, who knows the truth? Who doesn't?",
           "Is the speaker joking, or do they really not know?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Read the page from The Adventures of Tom Sawyer. Why is the crying in church funny to the reader?",
+        "options": [
+          {"text": "The minister is a bad speaker."},
+          {"text": "The boys were never liked by anyone in town."},
+          {"text": "The boys are alive, and listening to it all."},
+          {"text": "The people are only pretending to cry."}
+        ],
+        "answer": 2,
+        "hints": [
+          "What does the reader know that the people in church don't?",
+          "Who is up in the gallery?"
         ]
       },
       {
