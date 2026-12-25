@@ -10,8 +10,9 @@ Grade 4 asks your child to steer the reader: skip a boring stretch ("for the nex
 
 ## Prep
 
-About 10 minutes.
+About 5 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-w02-l04-cards-to-cut.pdf), or write them by hand.
 - Copy or print The Bridge and its three weak endings (below) in large type.
 - 12 index cards with transitions, the group name in the corner. Time: That evening, The next morning, For the next three days, By the time, An hour later. Sudden: Without warning, All of a sudden, Just as, At that moment. Somewhere else: Meanwhile, Back at home, At the same time.
 - Three bowls or cups labeled Time, Sudden and Somewhere else.

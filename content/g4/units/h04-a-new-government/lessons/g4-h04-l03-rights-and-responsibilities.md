@@ -20,8 +20,9 @@ Then there's the other half. Juries need jurors. Elections need voters. Meetings
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-h04-l03-cards-to-cut.pdf), or write them by hand.
 - Write the First Amendment from Day 1, Step 3 in large letters on one sheet, with space around it.
 - Copy the six situations from Step 4 onto cards.
 - A strip of black paper or cloth for Step 2 on Day 2.

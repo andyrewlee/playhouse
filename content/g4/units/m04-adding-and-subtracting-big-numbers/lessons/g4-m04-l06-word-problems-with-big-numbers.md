@@ -10,8 +10,9 @@ Adding and subtracting big numbers is for answering real questions: how many peo
 
 ## Prep
 
-About 10 minutes.
+About 5 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m04-l06-cards-to-cut.pdf), or write them by hand.
 - Several strips of paper, about two fingers wide, cut from the long side of a sheet. Scissors and a few sticky notes for labels.
 - Grid paper, a pencil and colored pencils.
 - Write the four sticker stories on a sheet of paper, labeled A to D: A. I had 50 stickers and got 20 more. B. I had 50 stickers and gave 20 away. C. I have 50 stickers and you have 20. How many more do I have? D. I have 50 stickers and 20 are shiny. How many are not shiny?

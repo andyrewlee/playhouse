@@ -10,8 +10,9 @@ Relative words turn choppy writing smooth: "I have a cousin. She lives on a farm
 
 ## Prep
 
-About 8 minutes.
+About 5 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-l01-l02-cards-to-cut.pdf), or write them by hand.
 - On a sheet of paper, write four riddles: "a thing that has teeth but never bites", "a place where people whisper", "a person who carries letters all day", "the day when you turn a year older".
 - On paper strips, write two pairs: "I have a friend. She speaks three languages." and "This is the lake. We swim there in July."
 - On 8 index cards, write one word each: who, whose, whom, which, that, where, when, why.

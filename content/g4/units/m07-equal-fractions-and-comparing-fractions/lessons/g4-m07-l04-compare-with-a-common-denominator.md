@@ -10,8 +10,9 @@ Comparing to 1/2 is quick, but it can't decide between 2/3 and 3/4, which are bo
 
 ## Prep
 
-About 5 minutes.
+About 4 minutes if you print the cards, 7 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m07-l04-cards-to-cut.pdf), or write them by hand.
 - A 12-inch ruler and a paper strip exactly 12 inches long (tape two pieces together if you need to).
 - Six sticky notes, torn into small flags.
 - A measuring cup, just to hold up during the story.

@@ -24,6 +24,7 @@ That is the pattern to look for: a new connection changes work in *both* places,
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-h01-l02-cards-to-cut.pdf), or write them by hand.
 - A slice of toast, or bread and a toaster.
 - 60 dried beans, a teaspoon, a small tray or baking dish, two bowls and a timer. Put the bowls at opposite ends of a room.
 - Paper and a pencil. Draw a line across the page with three dots: Buffalo at the left, Rochester a little way along, New York City at the right.

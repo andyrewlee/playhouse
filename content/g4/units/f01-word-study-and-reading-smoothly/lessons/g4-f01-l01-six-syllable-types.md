@@ -10,8 +10,9 @@ Fourth grade books are full of words a child has never heard out loud, like porc
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-f01-l01-cards-to-cut.pdf), or write them by hand.
 - Label six paper plates: Closed, Open, Vowel-e, Vowel team, R-controlled, Consonant-le. Under each label write one key word: nap, ro (as in robot), cake, rain, car, ble (as in table).
 - Write syllable cards, one per index card: sub, mag, hu, ti, plete, tile, boat, play, ber, tor, zle, dle.
 - Write word cards in big letters for cutting: robot, napkin, puzzle, tiger, market, lemon, cabin.

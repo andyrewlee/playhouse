@@ -1,0 +1,15 @@
+# Slips: 10 in front, 100 behind | fold cols=3 numbers
+@ Fold each slip on the dotted line, so one side says 10 and the other 100.
+10 | 100 *30
+# Five slips of 1,000 | numbers cols=5
+1,000 *5
+# Digit cards 1 to 9, two sets | numbers cols=6
+1 *2
+2 *2
+3 *2
+4 *2
+5 *2
+6 *2
+7 *2
+8 *2
+9 *2

@@ -10,8 +10,9 @@ Building rectangles works for small numbers, but 72 squares is a lot of squares.
 
 ## Prep
 
-About 5 minutes.
+About 4 minutes if you print the cards, 5 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m02-l02-cards-to-cut.pdf), or write them by hand.
 - A bowl of 48 dried beans, pasta shapes or buttons (they stand for chairs).
 - A multiplication chart up to 10 × 10.
 - A sheet of paper with a big T drawn on it, and 10 small sticky notes or paper scraps.

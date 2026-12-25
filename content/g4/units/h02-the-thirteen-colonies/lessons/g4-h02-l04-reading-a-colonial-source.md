@@ -22,6 +22,7 @@ To compare, there is a booklet from 1609 written to win support for the Virginia
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-h02-l04-cards-to-cut.pdf), or write them by hand.
 - Copy the two short sources from Day 1, Step 1 onto two slips. Label them only A and B.
 - Copy the letter from Day 1, Step 3 onto a page with wide margins. Its writer is hungry, far from his parents, and asks not to be forgotten. Tell a child who lives away from a parent before you read it.
 - Two colored pencils and paper.

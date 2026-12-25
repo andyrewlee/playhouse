@@ -10,8 +10,9 @@ Writers borrow from old myths. A reader who doesn't know Achilles might think "m
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-r01-l04-cards-to-cut.pdf), or write them by hand.
 - Print the myth notes and Moving Day in large type and read them once yourself.
 - Write four index cards: Herculean, Achilles' heel, Pandora's box, the Midas touch.
 - Two highlighters, colored pencils and a sheet of paper folded in half.

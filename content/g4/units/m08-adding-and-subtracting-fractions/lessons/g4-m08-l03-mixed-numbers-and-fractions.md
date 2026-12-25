@@ -12,6 +12,7 @@ Mixed numbers are everywhere: 2 1/2 cups of flour, 1 3/4 miles, 3 1/4 hours. To 
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m08-l03-cards-to-cut.pdf), or write them by hand.
 - 12 quarters. If you don't have that many, cut 12 small paper squares and write 25¢ on each.
 - 3 paper "dollars": rectangles of paper about the size of a bill, each marked $1, big enough to hold 4 quarters.
 - Two paper strips of the same length, each folded into eighths (in half three times).

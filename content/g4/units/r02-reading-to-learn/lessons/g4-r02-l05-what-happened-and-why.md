@@ -10,8 +10,9 @@ Grade 4 asks your child to explain, with information from the text, what happene
 
 ## Prep
 
-About 12 minutes.
+About 11 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-r02-l05-cards-to-cut.pdf), or write them by hand.
 - Read the text and the timeline and diagram descriptions once, then print the text in large type.
 - Print the practice page under Printables: it has the timeline and the three-panel lock diagram. Or draw them larger on paper, as described after the text. Simple boxes and arrows are fine.
 - A map of New York State (your phone will do). Find Lake Erie, Buffalo, Albany, the Hudson River and New York City.

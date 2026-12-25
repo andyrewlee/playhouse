@@ -20,6 +20,7 @@ Look at the chain: land brought work, work brought people, people changed the ai
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-h01-l03-cards-to-cut.pdf), or write them by hand.
 - 5 sheets of thin paper you can see through a little, or tracing paper. On one, draw a big Y on its side: two rivers coming from the right and joining into one that runs left. Add a few hills. This is the base map.
 - Tape or a paper clip, crayons or colored pencils, and a sunny window.
 - An old photo of your own town, from the library, a local history group or the internet.

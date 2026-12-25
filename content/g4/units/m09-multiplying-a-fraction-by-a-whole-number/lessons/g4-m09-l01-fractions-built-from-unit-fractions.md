@@ -12,6 +12,7 @@ A fraction is already a multiplication: 3/8 is 3 × 1/8, the way 30 is 3 × 10. 
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m09-l01-cards-to-cut.pdf), or write them by hand.
 - 7 quarters (or 7 matching coins or buttons that you call quarters), hidden in your closed hand.
 - 5 paper strips the same length (24 centimeters works well). Leave one whole. With a ruler, cut two into fourths (6 centimeters each), one into sixths (4 centimeters) and one into eighths (3 centimeters). Write the unit fraction on every piece.
 - Write on index cards, one per card: 3/4, 5/8, 4/6, 7/4.

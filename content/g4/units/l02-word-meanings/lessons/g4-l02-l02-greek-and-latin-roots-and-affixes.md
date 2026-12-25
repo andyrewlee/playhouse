@@ -10,8 +10,9 @@ Thousands of science and social studies words are built from the same few dozen 
 
 ## Prep
 
-About 12 minutes.
+About 10 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-l02-l02-cards-to-cut.pdf), or write them by hand.
 - About 25 building bricks, such as LEGO, in two colors. Put a strip of masking tape on each.
 - Roots go on one color, with the meaning in small letters under the part: graph (write), tele (far), photo (light), auto (self), phon (sound), scope (see), peri (around), micro (small), bio (life), geo (earth), therm (heat), meter (measure), port (carry), spect (look), aud (hear), struct (build), rupt (break), dict (say).
 - Affixes go on the other color: trans- (across), inter- (between), pre- (before), -logy (the study of), -or (a person who), -able (can be), -ion (the act of). No bricks? Use index cards and slide them side by side.

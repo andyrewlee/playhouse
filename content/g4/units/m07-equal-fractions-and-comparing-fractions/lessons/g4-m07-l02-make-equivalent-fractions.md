@@ -10,8 +10,9 @@ Lesson 1 showed why splitting every part keeps a fraction the same size. Now tha
 
 ## Prep
 
-About 5 minutes.
+About 4 minutes if you print the cards, 5 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m07-l02-cards-to-cut.pdf), or write them by hand.
 - An empty 12-egg carton and 12 small things to fill it: dried pasta, beans or pom-poms.
 - 7 dimes and 10 pennies (or paper slips marked 10¢ and 1¢).
 - On a sheet of paper, write this list in big numbers and turn it face down: 3/4, 6/8, 9/12, 30/40, 75/100.

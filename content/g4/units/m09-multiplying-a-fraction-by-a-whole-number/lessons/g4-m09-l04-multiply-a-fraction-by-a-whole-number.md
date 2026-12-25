@@ -12,6 +12,7 @@ Drawing groups works, but it is slow for 6 × 5/12. This lesson turns the groups
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m09-l04-cards-to-cut.pdf), or write them by hand.
 - Teddy, or any stuffed animal, sitting at the table with a card in front of him that says 3 × 2/5 = 6/15.
 - The paper fraction pieces from lesson 3 (fifths, fourths and thirds) and a whole strip.
 - A three-column table on paper with the headings "Product", "Fifths on the plates" and "Answer", and 2 × 2/5, 3 × 2/5, 4 × 2/5 and 5 × 2/5 written down the first column.

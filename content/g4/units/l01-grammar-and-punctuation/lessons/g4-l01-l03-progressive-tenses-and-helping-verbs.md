@@ -10,8 +10,9 @@ Your child will form and use the three progressive tenses, which show an action 
 
 ## Prep
 
-About 8 minutes.
+About 7 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-l01-l03-cards-to-cut.pdf), or write them by hand.
 - Hide a plate with crumbs on it somewhere in the kitchen: the scene of the crime. (If you have no cookies, use any snack wrapper.)
 - Gather three or four stuffed animals or toy figures as suspects, and set a real or paper clock to 3:00.
 - Label three sheets of paper Yesterday, Right now and Tomorrow, and lay them in a row on the floor.

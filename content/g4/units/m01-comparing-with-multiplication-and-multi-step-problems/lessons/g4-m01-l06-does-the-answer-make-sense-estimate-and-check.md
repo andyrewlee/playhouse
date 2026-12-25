@@ -10,8 +10,9 @@ The Grade 4 standard asks your child to judge whether answers are reasonable usi
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m01-l06-cards-to-cut.pdf), or write them by hand.
 - Eleven sticky notes labeled 0, 100, 200 and so on up to 1,000. Stick them on the floor in a line down a hallway, one big step apart.
 - Four more sticky notes: 300, 251, 349, 352.
 - Three index cards for Step 5, each with a made-up answer under the problem:

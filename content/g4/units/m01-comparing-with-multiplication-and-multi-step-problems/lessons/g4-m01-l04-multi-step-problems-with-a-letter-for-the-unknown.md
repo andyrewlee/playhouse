@@ -10,8 +10,9 @@ The Grade 4 standard asks your child to solve multistep word problems with all f
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m01-l04-cards-to-cut.pdf), or write them by hand.
 - A snack-stand menu on a sheet of paper, big and clear: Popcorn 4 dollars, Juice 3 dollars, Pretzel 5 dollars, Apple 1 dollar.
 - Play money, or slips of paper marked 1, 5, 10 and 20 dollars (at least two 20s and a pile of 1s and 5s).
 - Sticky notes, paper and a pencil.

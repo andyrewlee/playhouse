@@ -12,6 +12,7 @@ Most children think a bigger angle is one with longer lines. This lesson fixes t
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m12-l01-cards-to-cut.pdf), or write them by hand.
 - Trace one circle around a dinner plate and one around a mug, and cut both out. Fold each in half three times so it opens into 8 wedges. Cut one wedge from each.
 - Trace a second plate circle and mark its center with a dot (fold it in half twice; the center is where the folds cross).
 - Two pencils, crayons in three colors, a ruler, paper and scissors.

@@ -10,8 +10,9 @@ In lesson 5 a drawing came first. Now your child goes straight from words to an 
 
 ## Prep
 
-About 10 minutes.
+About 4 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m09-l06-cards-to-cut.pdf), or write them by hand.
 - A piece of yarn or string exactly 2 feet long (24 inches), a 12 inch ruler, scissors and a marker.
 - Four index cards with one thing on each: 3 × 3/4, 9/4, 3/4 + 3/4 + 3/4, 9/12.
 - Write these stories on index cards, one per card:

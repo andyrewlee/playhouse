@@ -20,8 +20,9 @@ A scientific **argument** isn't a quarrel. It's a claim with evidence. "The tube
 
 ## Prep
 
-10 minutes the evening before, 5 on the day.
+10 minutes the evening before. On the day, 5 if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-s03-l01-cards-to-cut.pdf), or write them by hand.
 - The evening before: **Adult only:** cut 2 centimeters off the bottom of two leafy celery stalks. Stand one in a glass with a little water and lots of blue or red food coloring. Leave the other lying on the counter with no water.
 - The evening before: soak 4 large dried beans (lima or kidney) in water. Throw these beans away when you finish. Uncooked kidney beans can make you ill, so nobody eats them.
 - On the day: a cutting board, a knife that only you use, a magnifying glass if you have one, a toothpick, paper, colored pencils.

@@ -22,6 +22,7 @@ A few actions are so urgent that they don't wait for the brain. If you touch a h
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-s03-l03-cards-to-cut.pdf), or write them by hand.
 - A ruler of 30 centimeters. If your child's catches are longer than that, use a meter stick or tape two rulers end to end.
 - A blindfold or scarf.
 - Paper and a pencil.

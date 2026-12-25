@@ -10,8 +10,9 @@ The standard asks your child to round "to any place", and that is the real skill
 
 ## Prep
 
-About 10 minutes, once.
+About 9 minutes if you print the cards, 10 if you write them, once.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m03-l06-cards-to-cut.pdf), or write them by hand.
 - Write four numbers on four index cards: 700,000; 650,000; 652,000; 652,300.
 - Cut three long strips of paper for number lines.
 - Make a table on paper with the columns: Nearest hundred thousand, Nearest ten thousand, Nearest thousand, Nearest hundred, Nearest ten.

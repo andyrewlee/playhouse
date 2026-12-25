@@ -12,6 +12,7 @@ Measuring and drawing are two directions of the same skill. Last lesson your chi
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m12-l04-cards-to-cut.pdf), or write them by hand.
 - On one sheet, draw four angles with a ruler and protractor for the hook, spread out: a 90° angle with rays about 2 inches long, a 45° angle with rays 4 inches long, a 45° angle with rays 1 inch long turned so one ray points up, and a 135° angle.
 - The protractor, a ruler, a sharp pencil, plain paper and two extra sheets for folding.
 - Eight index cards with one measure each: 20°, 45°, 60°, 90°, 110°, 135°, 150°, 175°.

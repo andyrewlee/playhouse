@@ -10,8 +10,9 @@ In grade 3 your child compared fractions that already shared a numerator, like 3
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m07-l05-cards-to-cut.pdf), or write them by hand.
 - Two same-size paper plates (or paper circles traced from a dinner plate) and scissors. Fold one plate in half and in half again and cut it into 4 slices; fold the other three times and cut it into 8 slices. Keep the slices in two piles.
 - On a sheet of paper, draw two same-length bars: one in 5 equal parts, one in 6.
 - Write on index cards, one per card: 2/3 and 4/5, 3/4 and 6/10, 1/2 and 3/8, 5/8 and 3/8, 2/5 and 2/3, 7/10 and 2/6.

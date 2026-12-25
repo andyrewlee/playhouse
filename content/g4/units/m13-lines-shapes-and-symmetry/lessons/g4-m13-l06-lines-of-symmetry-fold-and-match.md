@@ -10,8 +10,9 @@ Symmetry is one of the first big ideas in geometry that your child can test with
 
 ## Prep
 
-About 5 minutes.
+About 4 minutes if you print the cards, 5 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m13-l06-cards-to-cut.pdf), or write them by hand.
 - Fold a sheet of paper in half. Along the folded edge, cut out half a simple house shape (a square with a pointed roof), keeping the fold uncut. Keep the folded cut-out hidden, and throw away the scraps.
 - Cut out a paper rectangle and a lopsided four-sided shape with no two sides the same length.
 - Write the capital letters A, B, F, H, J, M, P, T and U large in block letters with a ruler. Keep the sheet face down until Step 4.

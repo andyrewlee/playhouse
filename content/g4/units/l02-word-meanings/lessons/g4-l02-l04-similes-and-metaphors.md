@@ -10,8 +10,9 @@ Your child will explain simple similes and metaphors in the sentences where they
 
 ## Prep
 
-About 8 minutes.
+About 6 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-l02-l04-cards-to-cut.pdf), or write them by hand.
 - A pillowcase or bag with five things inside: a cotton ball, a piece of sandpaper or a nail file, an ice cube in a small cup, a smooth rock, and a feather or a tissue.
 - Index cards with one sentence each: "After the rain, the garden was as pretty as a picture." "Grandpa's hands were as rough as sandpaper after a day in the garden." "The baby slept like a log." "The classroom was a zoo before the bell rang." "The snow was a white blanket on the field." "My big brother is a night owl. He stays up reading long after everyone else is asleep." "I like soup."
 - Two label cards: Simile (like or as) and Metaphor (is, was, are).

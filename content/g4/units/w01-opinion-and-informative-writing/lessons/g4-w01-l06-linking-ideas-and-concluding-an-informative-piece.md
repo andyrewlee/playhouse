@@ -10,8 +10,9 @@ A section that is only a list of sentences reads like a grocery list. Linking wo
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-w01-l06-cards-to-cut.pdf), or write them by hand.
 - Print or copy both camel pieces (below) in large type.
 - 6 index cards and a marker. Write Another, For example, Also, Because, In addition and Especially, one per card, with its job in small letters: one more way, an example, one more fact, tells why, one more fact, the most important case.
 - 5 strips of paper with one sentence of Nora's first draft on each, and a few paper clips.

@@ -12,6 +12,7 @@ Grade 4 asks how a whole text, or a part of it, is put together. Knowing the str
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-r02-l04-cards-to-cut.pdf), or write them by hand.
 - Read Our Moon once, then print it in large type with the four parts clearly separated.
 - Four index cards, one structure on each: Time order, Comparison, Cause and effect, Problem and solution.
 - Highlighters or crayons in four colors, one for each card.

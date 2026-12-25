@@ -10,8 +10,9 @@ Every bigger product in this unit is built from pieces like these: 6 × 437 need
 
 ## Prep
 
-About 10 minutes, most of it cutting slips.
+About 6 minutes if you print the cards, 10 if you write them, most of it cutting slips.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m05-l01-cards-to-cut.pdf), or write them by hand.
 - A pack of printer or notebook paper with the sheet count on the wrapper (500 is common). If you have none, put a sticky note that says "500 sheets" on a stack of paper.
 - Cut 30 paper slips about the size of a stick of gum. Write 10 on one side of each and 100 on the other side. Cut 5 more slips and write 1,000 on them.
 - Set out 6 cups or small bowls, a sheet of grid paper and a pencil.

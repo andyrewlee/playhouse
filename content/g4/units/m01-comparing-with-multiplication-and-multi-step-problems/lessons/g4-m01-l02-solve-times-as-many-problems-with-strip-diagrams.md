@@ -10,8 +10,9 @@ The Grade 4 standard asks your child to multiply or divide to solve comparison p
 
 ## Prep
 
-About 10 minutes.
+About 5 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m01-l02-cards-to-cut.pdf), or write them by hand.
 - A tape measure or a ruler, a pencil, scissors and a few sheets of scrap paper or newspaper.
 - Masking tape. Stick a piece 56 inches long on the floor somewhere out of the way. This is the giant's toothbrush.
 - A toothbrush to measure.

@@ -12,6 +12,7 @@ A rule that makes a pattern is the start of algebra. "Start at 5 and add 4" desc
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m02-l05-cards-to-cut.pdf), or write them by hand.
 - 40 toothpicks (or cotton swabs, or paper strips all the same length).
 - A small jar and a few coins or play money, for the savings story.
 - A hundred chart drawn on paper, and two counters or coins as playing pieces.

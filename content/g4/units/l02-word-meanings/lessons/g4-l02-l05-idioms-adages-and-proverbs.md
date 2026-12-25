@@ -10,8 +10,9 @@ Children hear idioms and proverbs from family, coaches and shows, usually with n
 
 ## Prep
 
-About 10 minutes.
+About 4 minutes if you print the cards, 11 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-l02-l05-cards-to-cut.pdf), or write them by hand.
 - Idiom cards, one per index card. The meanings here are for you; leave them off the cards. Break the ice (help shy people start talking), let the cat out of the bag (tell a secret), cost an arm and a leg (cost a lot), a piece of cake (easy), hold your horses (wait), under the weather (sick), spill the beans (tell a secret), on the fence (can't decide), once in a blue moon (almost never), in hot water (in trouble), break a leg (good luck).
 - Proverb cards, each marked with a star: Practice makes perfect. Look before you leap. Don't count your chickens before they hatch. Many hands make light work. Don't judge a book by its cover. The early bird catches the worm. Actions speak louder than words. Two heads are better than one.
 - Three sentences on paper: "On the first day of camp, the counselor played a silly game to break the ice." "Jamal let the cat out of the bag and told his sister about her surprise party." "Our trip to the water park cost an arm and a leg. Mom said we'd have to save up before we go again."

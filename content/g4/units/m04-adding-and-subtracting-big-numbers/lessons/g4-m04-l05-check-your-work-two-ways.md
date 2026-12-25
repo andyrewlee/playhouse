@@ -10,8 +10,9 @@ Fluent means accurate, and accurate people check. With six-digit numbers one los
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m04-l05-cards-to-cut.pdf), or write them by hand.
 - A long strip of paper, about as long as your forearm, cut from the long side of a sheet.
 - Grid paper, a pencil, a red pencil and a green pencil.
 - On a sheet of paper, write these two lines side by side: 82,014 - 35,678 = 46,336 and 46,336 + 35,678 = 82,014.

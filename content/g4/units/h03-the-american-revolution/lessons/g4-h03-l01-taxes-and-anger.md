@@ -18,8 +18,9 @@ Colonists wrote **petitions** (written requests), held meetings and started a **
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-h03-l01-cards-to-cut.pdf), or write them by hand.
 - Gather a pack of playing cards, a die, a newspaper or magazine, a calendar and any official-looking paper, such as a contract.
 - A few sticky notes.
 - 20 dried beans or coins.

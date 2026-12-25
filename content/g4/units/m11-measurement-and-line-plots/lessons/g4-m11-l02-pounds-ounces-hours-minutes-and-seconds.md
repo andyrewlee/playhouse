@@ -10,8 +10,9 @@ In the last lesson every unit was 100 or 1,000 times another. These units are di
 
 ## Prep
 
-About 5 minutes.
+About 3 minutes if you print the cards, 5 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m11-l02-cards-to-cut.pdf), or write them by hand.
 - Pull two or three food packages from the pantry that show a weight in pounds and ounces. Many say something like "NET WT 16 OZ (1 LB)". A bag of sugar, rice or potatoes in pounds is good to add.
 - Put a clock or watch with a second hand where your child can see it, or a phone stopwatch.
 - On a scrap of paper, write four numbers in a square: 16, 60, 100 and 1,000.

@@ -12,6 +12,7 @@ This is the same idea as last lesson, stretched to more places. Expanded form, f
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m05-l03-cards-to-cut.pdf), or write them by hand.
 - Make stacking number cards from strips of paper, written without commas. For 1,440: a long strip that says 1000, a shorter one that says 400 and a short one that says 40. For 2,047: 2000, 40 and 7. The cards stack on the right so the digits line up and read 1440 or 2047.
 - Grid paper, or lined paper turned sideways so each digit gets its own column.
 - Colored pencils.

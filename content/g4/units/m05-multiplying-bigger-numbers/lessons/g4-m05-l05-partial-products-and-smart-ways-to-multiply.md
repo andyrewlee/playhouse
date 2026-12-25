@@ -10,8 +10,9 @@ The standard asks your child to multiply "using place value and properties of op
 
 ## Prep
 
-About 5 minutes.
+About 4 minutes if you print the cards, 5 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m05-l05-cards-to-cut.pdf), or write them by hand.
 - 16 quarters, or 16 paper circles marked 25¢.
 - Write four products on one sheet, spread out: 25 × 16, 19 × 6, 50 × 14, 34 × 26.
 - Write 18 × 35, 52 × 37, 99 × 4 and 47 × 23 on four index cards.

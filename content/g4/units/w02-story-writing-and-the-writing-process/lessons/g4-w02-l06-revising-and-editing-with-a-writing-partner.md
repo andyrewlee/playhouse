@@ -10,8 +10,9 @@ Grade 4 feedback is more specific than "two stars and a wish": a question names 
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-w02-l06-cards-to-cut.pdf), or write them by hand.
 - Copy or print The Ferris Wheel draft, the partner's notes and the revised version (below) in large type. Cover the notes with a sheet of paper for now.
 - 3 sticky notes labeled Praise, Question and Polish, plus a pad of plain sticky notes.
 - Two sheets of paper labeled Revise and Edit.

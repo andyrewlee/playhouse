@@ -10,8 +10,9 @@ Zeros are the number one stumbling block in subtraction. A zero has nothing to l
 
 ## Prep
 
-About 5 minutes, if you kept the play bills from lesson 3.
+About 5 minutes if you kept the play bills from lesson 3. If not, about 5 if you print them, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m04-l04-cards-to-cut.pdf), or write them by hand.
 - The play bills (1,000, 100, 10 and 1) from lesson 3. If you didn't make them, cut about 40 scrap-paper rectangles and write 1,000 on 6, 100 on 12, 10 on 12 and 1 on 12.
 - Grid paper, a pencil and a colored pencil.
 - Write on a scrap of paper: "Auntie's bakery wants to sell 10,000 cookies this year. So far it has sold 6,457."

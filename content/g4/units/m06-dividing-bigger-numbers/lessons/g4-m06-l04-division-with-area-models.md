@@ -10,8 +10,9 @@ An area model is a picture of how multiplication and division relate: the same r
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m06-l04-cards-to-cut.pdf), or write them by hand.
 - Centimeter grid paper (or draw 1-centimeter squares on plain paper with a ruler), scissors and colored pencils.
 - From the grid paper, cut 3 "ten-strips" that are 4 squares tall and 10 squares long, and 6 "columns" that are 4 squares tall and 1 square wide.
 - On a sheet of paper, draw a rectangle. Write "96 square feet" inside it, "4 feet" on its left side and "?" along the top.

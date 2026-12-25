@@ -10,8 +10,9 @@ This lesson brings the unit together and reaches the full Grade 4 standard: divi
 
 ## Prep
 
-About 5 minutes.
+About 4 minutes if you print the cards, 5 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m06-l06-cards-to-cut.pdf), or write them by hand.
 - Place-value disks for 1, 10, 100 and 1,000, and 8 cups.
 - On a sheet of paper, write: 1,736 ÷ 8, 3,648 ÷ 3, 4,812 ÷ 6 and "1,250 stickers shared equally among 6 classes".
 - Ten index cards numbered 0 to 9, for Four-Digit Draw.

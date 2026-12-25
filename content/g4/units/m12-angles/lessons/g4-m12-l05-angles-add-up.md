@@ -12,6 +12,7 @@ Angle measures behave like lengths: two pieces of string laid end to end make a 
 
 About 15 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m12-l05-cards-to-cut.pdf), or write them by hand.
 - Make a wedge set. On one paper plate, mark the 12 hour spots as on the lesson 2 plate clock and cut from the center to make wedges of 90°, 90°, 60°, 60°, 30° and 30°. Then cut the folded plate from lesson 2 along its creases into eight 45° wedges (or fold a new plate into eighths). Write each wedge's measure on it.
 - With a ruler and protractor, draw three angles, each with a ray inside: 90° split into 30° and 60°; 110° split into 40° and 70°; 150° split into 45° and 105°.
 - The protractor, a ruler, colored pencils, paper and a pencil.

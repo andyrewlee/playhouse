@@ -10,8 +10,9 @@ This one idea is the engine of our whole number system. It is why we need only t
 
 ## Prep
 
-About 15 minutes, once.
+About 7 minutes if you print the cards, 15 if you write them, once.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m03-l02-cards-to-cut.pdf), or write them by hand.
 - Make paper place-value disks: about 15 each of 1, 10, 100, 1,000, 10,000 and 100,000. They needn't be round. For each value, fold a sheet of paper into 16 boxes, let your child write the number in each, and cut along the folds. Keep them for units 4 and 6.
 - Have a one-dollar bill and 10 dimes in your pocket for the hook.
 - Have the place-value chart and digit cards from lesson 1, two dice, paper and a pencil.

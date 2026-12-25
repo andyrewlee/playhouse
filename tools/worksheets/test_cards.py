@@ -34,7 +34,7 @@ def words(text):
 
 def worked_out(text):
     """The value of a sum such as 6 × 7, or None."""
-    if not SUM.fullmatch(text) or not re.search(r"\d", text):
+    if not SUM.fullmatch(text) or not re.search(r"\d", text) or re.search(r"\d\s*\(|\)\s*[\d(]", text):
         return None
     try:
         return eval(re.sub(r"\b0+(?=\d)", "", text.replace(",", "")).replace("×", "*").replace("÷", "/").replace("−", "-"), {"__builtins__": {}})

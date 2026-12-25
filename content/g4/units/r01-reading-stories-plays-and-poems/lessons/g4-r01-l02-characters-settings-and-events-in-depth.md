@@ -10,8 +10,9 @@ In grade 3 your child named a character's traits and feelings. Grade 4 readers b
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-r01-l02-cards-to-cut.pdf), or write them by hand.
 - Print Snow Fort Day in large type and read it once yourself.
 - Draw a big outline of a person on a large sheet of paper (a flattened grocery bag works).
 - Sticky notes, a marker, and 6 to 8 paper cups or blocks for a quick wall.

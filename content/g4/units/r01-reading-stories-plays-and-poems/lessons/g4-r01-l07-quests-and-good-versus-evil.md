@@ -10,8 +10,9 @@ In grade 3 your child compared two stories about the same characters. Now they c
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-r01-l07-cards-to-cut.pdf), or write them by hand.
 - Print both tales in large type and read them once yourself.
 - A globe or world map and a ball of yarn or string.
 - Three stuffed animals and a few crackers for the "dumplings".

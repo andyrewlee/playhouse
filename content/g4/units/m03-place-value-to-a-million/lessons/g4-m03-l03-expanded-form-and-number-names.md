@@ -10,8 +10,9 @@ Expanded form makes place value visible: it shows exactly what every digit is wo
 
 ## Prep
 
-About 15 minutes, once.
+About 12 minutes if you print the cards, 15 if you write them, once.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m03-l03-cards-to-cut.pdf), or write them by hand.
 - Make arrow cards from index cards cut into strips, longer for a bigger place. Day 1 needs only these: 300,000; 70,000; 40,000; 8,000; 5,000; 600; 300; 90; 70; 8; 2. Space the digits evenly and close to the right end. Stacked with right ends even, the cards show one number; pulled apart, they show expanded form. For any other number, your child makes the cards it needs.
 - Have the place-value chart, digit cards and the hundreds and thousands disks from lesson 2.
 - Find a stuffed animal to play Teddy.

@@ -25,6 +25,7 @@ It is the difference between asking a friend "What time did you get home?" and "
 
 About 20 minutes, the evening before.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-h01-l04-cards-to-cut.pdf), or write them by hand.
 - Something with your state's symbols: a license plate, the state flag or seal, or a state quarter. A picture is fine.
 - Choose your source and bookmark it. Find these five things so you can steer: a Native nation whose homeland is where you live, when newcomers came, the date of statehood, one big change in work or land, and one thing changing now.
 - 15 index cards or half sheets, tape, a pencil.

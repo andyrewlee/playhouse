@@ -10,8 +10,9 @@ Stacked adjectives ("a tiny gray mouse") and prepositional phrases ("behind the 
 
 ## Prep
 
-About 8 minutes.
+About 5 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-l01-l04-cards-to-cut.pdf), or write them by hand.
 - Gather five things of one kind that look alike but not the same: five mugs, five socks or five spoons.
 - Put a bowl, a book and a napkin on the table.
 - Write the order on a strip of paper: how many, opinion, size, age, shape, color, origin, material, purpose, then the noun.

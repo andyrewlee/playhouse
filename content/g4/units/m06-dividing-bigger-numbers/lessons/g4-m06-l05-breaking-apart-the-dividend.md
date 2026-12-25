@@ -10,8 +10,9 @@ Dividing each part and adding the answers gives the same result as dividing the 
 
 ## Prep
 
-About 5 minutes.
+About 3 minutes if you print the cards, 6 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m06-l05-cards-to-cut.pdf), or write them by hand.
 - Place-value disks (1, 10 and 100) and 6 cups.
 - On a sheet of paper, write four ways to split 156, in a 2-by-2 grid: 120 + 36, 60 + 96, 100 + 56, 150 + 6.
 - On another sheet, write 384 ÷ 8 and 913 ÷ 7.

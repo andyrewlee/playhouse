@@ -10,8 +10,9 @@ Knowing a word well means knowing its neighbors: what it's close to, what it's t
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-l02-l06-cards-to-cut.pdf), or write them by hand.
 - Three clear cups of water: one from the tap, one from the fridge, one with lots of ice.
 - Index cards, one word per card: annoyed, angry, furious; glad, happy, thrilled; cool, cold, freezing; stroll, march, trudge, sprint.
 - Antonym pair cards, both words on one card: brave and timid, generous and selfish, ancient and modern, expand and shrink, accept and refuse.

@@ -12,6 +12,7 @@ Your child already knows 3 × 4 as 3 groups of 4. This lesson keeps that exact m
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m09-l03-cards-to-cut.pdf), or write them by hand.
 - Three small plates or bowls.
 - Two paper strips the same length, each labeled "1 granola bar". Cut one into 5 equal pieces (4.8 centimeters each on a 24 centimeter strip) and label each piece 1/5. Leave the other whole. Cut one more strip into fifths, so you have 10 fifth pieces in all.
 - For the game, use the fourth pieces from lesson 1, and cut and label three more strips in thirds.

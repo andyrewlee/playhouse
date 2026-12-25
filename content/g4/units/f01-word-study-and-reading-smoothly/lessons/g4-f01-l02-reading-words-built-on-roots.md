@@ -10,8 +10,9 @@ A small set of roots builds thousands of long English words, and science and his
 
 ## Prep
 
-About 10 minutes.
+About 6 minutes if you print the cards, 11 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-f01-l02-cards-to-cut.pdf), or write them by hand.
 - Write each root on its own index card, with its meaning on the back: port (carry), rupt (break), struct (build), dict (say), spect (look), tract (pull), aud (hear), vis (see), tele (far), phon (sound), graph (write), auto (self).
 - Write prefix cards (in, ex, inter, con, de, re, at) and suffix cards (ion, or, able, er) on cards of a different color, or mark them with a star.
 - Write word cards for sorting: transport, erupt, disrupt, structure, predict, inspect, respect, tractor, attract, audience, vision, telephone, microphone, paragraph, autograph, automatic, district.

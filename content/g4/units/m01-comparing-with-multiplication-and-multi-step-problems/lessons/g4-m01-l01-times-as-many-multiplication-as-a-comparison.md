@@ -12,6 +12,7 @@ In Grade 3, 5 × 7 meant 5 groups of 7. Grade 4 adds a second meaning: one amoun
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m01-l01-cards-to-cut.pdf), or write them by hand.
 - A cup of dried beans: 7 for your child's row and 35 for your pile, counted out before you start. The game needs more.
 - Paper, a pencil and crayons.
 - Five index cards. Write one fact on each: 24 = 6 × 4, 18 = 3 × 6, 40 = 8 × 5, 36 = 4 × 9, 28 = 4 × 7.

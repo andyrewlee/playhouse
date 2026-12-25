@@ -12,6 +12,7 @@ Your child already describes characters in depth when they talk about a story; e
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-w03-l03-cards-to-cut.pdf), or write them by hand.
 - Three small things that say something about a person, hidden in a coat pocket: for example a pet treat, a library receipt and a seed packet.
 - Copy or print The Lantern (below) in large type.
 - Two highlighters in different colors, sticky notes, lined paper and a pencil.

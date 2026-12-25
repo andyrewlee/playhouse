@@ -12,6 +12,7 @@ Grade 4 readers expect a character who wants something and a middle that doesn't
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-w02-l01-cards-to-cut.pdf), or write them by hand.
 - Copy or print The Day Pepper Got Out (below) in large type.
 - A house key on a string, and a stuffed dog or any stuffed animal.
 - A story arc on a long sheet of paper: a line that climbs, peaks and falls, labeled Situation, Problem, Events, Most exciting part, What happens next and Ending, with Narrator and What my character wants at the top.

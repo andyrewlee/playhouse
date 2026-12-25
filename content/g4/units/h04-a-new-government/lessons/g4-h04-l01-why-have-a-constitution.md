@@ -20,6 +20,7 @@ In 1787, delegates from twelve states met in Philadelphia to repair the plan. (R
 
 About 15 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-h04-l01-cards-to-cut.pdf), or write them by hand.
 - Copy the four club problems from Day 1, Step 2 onto cards.
 - Write the Preamble from Step 4 in large letters, one phrase to a line.
 - 20 beans or coins, and two sheets of paper for charts.

@@ -10,8 +10,9 @@ Context clues and word parts give a guess; a reference tool makes it sure, wheth
 
 ## Prep
 
-About 12 minutes.
+About 8 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-l02-l03-cards-to-cut.pdf), or write them by hand.
 - A children's dictionary, a thesaurus if you have one, and a timer.
 - Copy this sample dictionary entry onto paper: **record** noun (REK-erd) 1. a written account of what happened. 2. the best that has ever been done: *She set a record for the fastest mile.* 3. a flat disc that plays music. verb (ri-KORD) 1. to write something down so it is kept. 2. to store sounds or pictures so they can be played later.
 - Copy this sample thesaurus entry: **big** adjective: large, huge, enormous, giant, vast, bulky, massive. Antonyms: small, little, tiny.

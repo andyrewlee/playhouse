@@ -12,6 +12,7 @@ Last unit your child learned that fractions can only be added when the pieces ar
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m10-l02-cards-to-cut.pdf), or write them by hand.
 - A plastic cup for a cash box, 10 dimes and 40 pennies.
 - Five index cards, each a "sale" written as coins and as a sum: 3 dimes and 4 pennies (3/10 + 4/100), 2 dimes and 5 pennies (2/10 + 5/100), 1 dime and 9 pennies (1/10 + 9/100), 4 dimes and 3 pennies (4/10 + 3/100), and one with no coins: 6/10 + 25/100.
 - Two hundredths grids (10 by 10 squares), colored pencils in two colors, paper and a pencil.

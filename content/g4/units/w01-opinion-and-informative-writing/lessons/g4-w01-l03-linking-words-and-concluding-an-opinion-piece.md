@@ -10,8 +10,9 @@ Grade 3 used because, since and for example. Grade 4 adds phrases with more exac
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-w01-l03-cards-to-cut.pdf), or write them by hand.
 - Print or copy Every Kid Should Learn to Play Chess (below) in large type.
 - 4 index cards and a marker. Write In addition, For instance, In order to and As a result, one per card, with its job in small letters underneath: one more, an example, the goal, what happened.
 - 4 strips of paper. Copy one sentence onto each, leaving a blank where the linking phrase was: "___ win, you have to think about what your opponent will do next." "___, before I move my knight, I check whether one of Grandma's pieces could capture it." "___, I have learned to stop and ask myself what happens next." "___, chess teaches patience."

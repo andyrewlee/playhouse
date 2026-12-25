@@ -10,8 +10,9 @@ In grade 3 your child compared fractions with the same numerator or the same den
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m07-l03-cards-to-cut.pdf), or write them by hand.
 - Cut 4 paper strips 24 centimeters long. With a ruler, mark and shade: 3/8 (parts of 3 cm), 4/6 (4 cm), 5/12 (2 cm) and 3/4 (6 cm). Don't mark the middle.
 - Write four fractions in a 2 by 2 square on a sheet of paper: 2/4, 3/8, 5/10, 4/6.
 - Write on index cards, one per card: 2/5, 7/10, 3/10, 5/12, 6/12, 5/8, 4/6, 3/8.

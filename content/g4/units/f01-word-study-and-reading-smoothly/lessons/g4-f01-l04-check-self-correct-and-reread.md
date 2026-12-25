@@ -12,6 +12,7 @@ Every reader misreads words, adults included; strong readers notice. A child who
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-f01-l04-cards-to-cut.pdf), or write them by hand.
 - Copy Storm at Gull Point (below) in large print, or read it from this page.
 - Write a pretend note from Grandma on scrap paper: "Please wind the hall clock before bed. The wind is strong tonight, so close the windows."
 - Make two-way word flip cards: the word on both sides of an index card, with a tiny clue drawing on each side: wind (blowing air / a clock key), wound (a bandage / wrapped string), tear (a teardrop / a rip), lead (a pencil / an arrow), minute (a clock / a tiny dot), bow (a ship / a ribbon), live (a house / a stage microphone).

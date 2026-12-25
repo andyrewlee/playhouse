@@ -10,8 +10,9 @@ If your child can say it in their own words, they understood it. Grade 4 adds nu
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-w03-l06-cards-to-cut.pdf), or write them by hand.
 - Today's kitchen trash bag (tied) and the bathroom scale.
 - Read What's in Our Trash? (below) to yourself once so you can read it aloud like a real talk.
 - Copy the trash chart onto a sheet of paper in large print, as a bar chart if you like.

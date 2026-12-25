@@ -12,6 +12,7 @@ A number line shows how big a decimal is, not just how it's written. Seeing 0.07
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m10-l04-cards-to-cut.pdf), or write them by hand.
 - Measure 1 meter with the meter stick and put a strip of masking tape exactly that long on the floor. Write 0 at one end and 1 at the other, and nothing in between. Put the meter stick out of sight for Step 1.
 - Sticky notes, a ruler, a pencil and colored pencils.
 - On paper, draw a line 20 cm long and label its ends 0.3 and 0.4.

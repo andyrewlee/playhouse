@@ -12,6 +12,7 @@ When words come easily, attention is free for meaning, and expression shows the 
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-f01-l06-cards-to-cut.pdf), or write them by hand.
 - Copy The Last Lap and The Thunderstorm (below) in large print, or read them from this page.
 - Make a reading chart on paper: room for six bars labeled Reading 1 to Reading 6 (three for today, three for Day 2), with a side scale counting up by 10 from 0 to 200.
 - Lightly number the words of The Last Lap in pencil every 10 words, so you can find the one-minute total fast.

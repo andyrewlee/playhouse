@@ -12,6 +12,7 @@ A decimal, like a fraction, is always part of something. "0.5 > 0.4" is true on 
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m10-l06-cards-to-cut.pdf), or write them by hand.
 - A small juice glass filled about halfway with water, and a big pitcher or mixing bowl filled about 4 tenths of the way.
 - Cut a strip of paper or string 85 cm long and another 90 cm long. Don't label them.
 - The meter stick, sticky notes, paper and a pencil.

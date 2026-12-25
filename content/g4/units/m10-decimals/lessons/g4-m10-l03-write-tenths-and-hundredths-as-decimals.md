@@ -12,6 +12,7 @@ Your child has seen decimals for years on price tags, scales and gas pumps; this
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m10-l03-cards-to-cut.pdf), or write them by hand.
 - A grocery or pharmacy receipt with prices on it (any receipt from the week).
 - A place value chart on a sheet of paper: three wide columns labeled ones, tenths and hundredths, with a big dot (the decimal point) on the line between ones and tenths. Draw a dollar bill above ones, a dime above tenths and a penny above hundredths.
 - 2 dollar bills or paper dollars, 10 dimes and 20 pennies.

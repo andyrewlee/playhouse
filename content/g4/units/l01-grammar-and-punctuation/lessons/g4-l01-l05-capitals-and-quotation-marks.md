@@ -12,6 +12,7 @@ Capitals tell a reader "this is a name," and quotation marks say "these are some
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-l01-l05-cards-to-cut.pdf), or write them by hand.
 - On a sheet of paper, write this sentence in all lowercase letters: "on the fourth of july, grandpa joe and i drove past the miller river to see aunt bea's new puppy."
 - On index cards, write two spoken lines, "The bus is here" and "Where is my hat", and two tags, "said Grandpa" and "asked Thandi".
 - Cut 10 small squares of paper and draw one mark on each: four quotation marks, three commas, a period, a question mark and an exclamation point.

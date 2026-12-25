@@ -12,6 +12,7 @@ Until now one factor stayed whole. Here both factors are split, so the model get
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m05-l04-cards-to-cut.pdf), or write them by hand.
 - On grid paper, outline a rectangle 12 squares tall and 14 squares wide and cut it out. This is Teddy's "sticker sheet". Draw a little star in a few squares if you like.
 - Scissors and four colored pencils.
 - Teddy, or any stuffed animal, and a sticky note.

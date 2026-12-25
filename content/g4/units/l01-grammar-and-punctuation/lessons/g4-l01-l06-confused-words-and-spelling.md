@@ -10,8 +10,9 @@ Sound-alike mistakes are the ones readers notice most, and a spell checker can't
 
 ## Prep
 
-About 10 minutes.
+About 4 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-l01-l06-cards-to-cut.pdf), or write them by hand.
 - Write this party invitation on a sheet of paper, mistakes and all: "Your invited to our backyard pizza party on Saturday at six! Its going to be fun. The Garcias are bringing there new puppy, and Grandpa is coming to. We will eat first, than play tag."
 - Make 12 fold-over cards. Fold each index card in half. On the fronts write they're, you're, it's, their, your, its, there, to, too, two, then, than. Inside each, write its test: "they are," "you are," "it is," "belongs to them," "belongs to you," "belongs to it," "has here inside: a place," "toward or to do," "also or very," "the number 2," "what comes next," "compares."
 - Put out a children's dictionary. Have a highlighter, lined paper and a pencil ready.

@@ -10,8 +10,9 @@ In grade 3 your child pointed to the sentence that proved an answer. Grade 4 ask
 
 ## Prep
 
-About 10 minutes.
+About 6 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-r02-l01-cards-to-cut.pdf), or write them by hand.
 - Read Inside a Honeybee Hive yourself once, then print it in large type with wide margins. (If your child read an article with the same title in the word study unit, this is a different, harder one, with things that one didn't tell.)
 - A jar of honey and a spoon. Maple syrup works if you have no honey.
 - Four index cards, each with one of the sentences in Step 3.

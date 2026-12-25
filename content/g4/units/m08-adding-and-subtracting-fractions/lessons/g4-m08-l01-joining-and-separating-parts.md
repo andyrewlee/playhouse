@@ -10,8 +10,9 @@ Your child already knows that 3/8 means 3 pieces, each 1/8 of the whole. This le
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m08-l01-cards-to-cut.pdf), or write them by hand.
 - Fold a sheet of printer paper in half three times, open it and cut on the folds: 8 equal rectangles. These are 8 pieces of "corn bread". A second sheet stays whole: it is the pan. Lay the 8 pieces on it.
 - Two small plates, one for you and one for your child.
 - Two paper strips the same length, about 24 centimeters. Cut one into 4 equal pieces (fourths). Fold the other in half three times and crease it, so it shows eighths.

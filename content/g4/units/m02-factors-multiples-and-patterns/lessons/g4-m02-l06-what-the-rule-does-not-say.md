@@ -12,6 +12,7 @@ Noticing a feature and asking "why does that happen?" is what mathematicians do.
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m02-l06-cards-to-cut.pdf), or write them by hand.
 - 40 counters, such as dried beans or buttons.
 - From the kitchen: 4 forks, 4 spoons and 4 cups (or any three kinds of objects, 4 of each).
 - A hundred chart drawn on paper, and colored pencils.

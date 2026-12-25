@@ -10,8 +10,9 @@ Your child will subtract mixed numbers with like denominators. When there are en
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m08-l05-cards-to-cut.pdf), or write them by hand.
 - 4 paper pizzas: trace around a plate on paper 4 times, cut out the circles and draw lines to split each into 4 equal slices. Cut one pizza into its 4 slices and keep only 1 slice on the table. Leave the other 3 whole.
 - Scissors within reach: your child cuts a whole pizza into slices during the lesson.
 - Two paper strips of the same length folded into eighths.

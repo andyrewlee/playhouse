@@ -12,6 +12,7 @@ Grade 4 asks for dialogue that does a job (it moves the story forward or shows w
 
 About 8 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-w02-l02-cards-to-cut.pdf), or write them by hand.
 - Copy or print both versions of The Solo (below) in large type.
 - An empty yogurt cup (or any empty snack wrapper) and a spoon.
 - Two wooden spoons or pencils for drumsticks.

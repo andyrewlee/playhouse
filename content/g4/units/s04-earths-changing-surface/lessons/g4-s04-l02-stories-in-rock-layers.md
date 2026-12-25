@@ -22,6 +22,7 @@ The numbers are hard to feel. The rock at the rim of the Grand Canyon is about 2
 
 About 15 minutes, done where your child can't see.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-s04-l02-cards-to-cut.pdf), or write them by hand.
 - A tall, clear glass or jar.
 - Four different layer fillings from the kitchen or yard, such as damp sand, soil, flour or cornmeal, and oatmeal or crushed crackers.
 - Small "fossils": 3 pasta shells or real seashells, 2 small leaves, a toy lizard's footprint or a bean pressed to look like a track, a twig.

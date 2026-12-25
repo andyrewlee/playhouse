@@ -20,8 +20,9 @@ And someone will usually be against you, often for a real reason. When people wi
 
 ## Prep
 
-About 15 minutes.
+About 12 minutes if you print the cards, 15 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-h04-l04-cards-to-cut.pdf), or write them by hand.
 - Copy the seven steps from Day 1, Step 3 onto slips.
 - Copy the four people from Step 4 onto cards.
 - 50 dried beans, buttons or squares of paper, for the states.

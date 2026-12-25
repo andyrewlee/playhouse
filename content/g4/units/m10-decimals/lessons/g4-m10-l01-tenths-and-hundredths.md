@@ -12,6 +12,7 @@ Everything in this unit rests on one fact: 1 tenth is 10 hundredths. Next lesson
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m10-l01-cards-to-cut.pdf), or write them by hand.
 - Draw one big grid for coins: a square 20 cm on each side, with a line every 2 cm both ways, so it has 100 small squares and a penny fits in each one. Write "1 dollar" above it.
 - Draw a small hundredths grid, a 10 cm square with a line every centimeter, or outline it on centimeter grid paper. Make three copies now and keep the first one to copy again: most lessons in the unit use it.
 - Set out 10 dimes, 30 pennies and a dollar bill or a paper dollar (paper coins are fine), plus colored pencils and a pencil.

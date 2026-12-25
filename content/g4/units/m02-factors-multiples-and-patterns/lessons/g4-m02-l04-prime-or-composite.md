@@ -10,8 +10,9 @@ Prime numbers are the building blocks of every whole number: each composite numb
 
 ## Prep
 
-About 10 minutes if your child numbers the cards.
+About 5 minutes if you print the cards, 10 if your child numbers them by hand.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m02-l04-cards-to-cut.pdf), or write them by hand.
 - Cut 30 small paper squares, all the same size.
 - A fresh hundred chart (10 rows of 10, 1 to 100). There is one to print on the unit's page.
 - Colored pencils in 4 colors.

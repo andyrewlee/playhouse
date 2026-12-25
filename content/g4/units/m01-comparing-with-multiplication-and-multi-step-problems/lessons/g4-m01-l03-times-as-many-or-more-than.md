@@ -12,6 +12,7 @@ The Grade 4 standard asks your child to solve times-as-many problems and to tell
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m01-l03-cards-to-cut.pdf), or write them by hand.
 - About 30 small crackers, cereal pieces or raisins on a plate.
 - Paper, a pencil and two crayons of different colors.
 - Eight index cards with one phrase each: 3 times as many, 3 more than, twice as long, 2 fewer than, 4 times as heavy, 6 inches taller, 5 times as old, 10 more than.

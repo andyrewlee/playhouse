@@ -10,8 +10,9 @@ Grade 4 widens the toolbox your child used in grade 3 with quotations (someone's
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-w01-l05-cards-to-cut.pdf), or write them by hand.
 - Print or copy both volcano pieces (below) in large type.
 - Three highlighters in different colors: definitions, details and examples, the quotation.
 - A kitchen tool your child can't see yet, such as a whisk, a colander, a garlic press or a ladle, hidden in a bag or behind your back.

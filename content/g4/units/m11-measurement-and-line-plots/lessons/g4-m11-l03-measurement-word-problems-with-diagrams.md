@@ -12,6 +12,7 @@ Measurement problems are where the arithmetic of the last few units meets real l
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m11-l03-cards-to-cut.pdf), or write them by hand.
 - Find your biggest pot and a soup bowl or mug. Set the measuring cup with milliliter marks and a 1-liter bottle of water by the sink.
 - On a long paper strip, draw a time line from 4:00 to 7:00 with the hours marked and a tick every 15 minutes.
 - Put the unit reference cards from lessons 1 and 2 on the table with paper and a pencil.

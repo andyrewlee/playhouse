@@ -10,8 +10,9 @@ Grade 4 writing gets longer, and sentence edges get blurry: some sentences stop 
 
 ## Prep
 
-About 10 minutes.
+About 6 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-l01-l01-cards-to-cut.pdf), or write them by hand.
 - On a sheet of paper, write this note in marker with no capitals and no end marks, as if someone dashed it off: "walk the dog after school don't let him eat the cake is for grandma call me when you get home".
 - On paper strips, write one each: "The bus was late." "Under the big oak tree." "After we ate lunch." "Close the door." "My brother and his best friend." "Running down the hall." "Kwame painted a boat and Hana drew a map." "Kwame painted a boat and drew a map."
 - Have scissors, tape, a pencil and lined paper ready.

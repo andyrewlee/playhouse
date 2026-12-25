@@ -12,6 +12,7 @@ Your child will use concrete words and phrases (exact nouns, precise verbs, numb
 
 About 8 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-w02-l03-cards-to-cut.pdf), or write them by hand.
 - Copy or print both versions of Market Morning (below) in large type.
 - In a paper bag, put 4 or 5 kitchen things with a strong smell, sound or feel: an orange, a spoon, a cinnamon stick, a small bag of rice, a pine cone.
 - A five senses chart on paper: five boxes labeled See, Hear, Smell, Taste and Feel.

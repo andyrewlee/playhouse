@@ -12,6 +12,7 @@ Comparing is how we use big numbers in real life: which car costs less, which ci
 
 About 10 minutes, once.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m03-l04-cards-to-cut.pdf), or write them by hand.
 - Have the place-value chart and two sets of digit cards, so you can build two numbers one above the other. For Steps 2 and 3, sketch the six columns on scrap paper and write the digits in, because two sets of cards don't have enough 9s.
 - Write >, = and < on three index cards.
 - Write four "town signs" on index cards: Pine Hollow 152,000; Red Mill 98,765; Lake Bend 512,000; Stony Ford 125,000.

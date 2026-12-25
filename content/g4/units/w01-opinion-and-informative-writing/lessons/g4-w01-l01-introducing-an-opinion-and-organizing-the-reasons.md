@@ -12,6 +12,7 @@ In grade 3 your child planned an opinion with a reason for each paragraph. Grade
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-w01-l01-cards-to-cut.pdf), or write them by hand.
 - Print or copy Maple Street Needs More Trees (below) in large type.
 - Three highlighters or colored pencils in different colors.
 - About 20 sticky notes and a marker. Clear a door at your child's eye level for the outline.
