@@ -65,18 +65,17 @@ test("an agent is connected for the parent who said yes, in the browser it was s
 	const challenge = base64url(
 		new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(verifier))),
 	)
-	const started = await ask(
-		`/authorize?${new URLSearchParams({
-			response_type: "code",
-			client_id: client.client_id,
-			redirect_uri: BACK,
-			scope: "playhouse offline_access",
-			state: "s",
-			code_challenge: challenge,
-			code_challenge_method: "S256",
-			resource: `${HOME}/mcp`,
-		})}`,
-	)
+	const query = new URLSearchParams({
+		response_type: "code",
+		client_id: client.client_id,
+		redirect_uri: BACK,
+		scope: "playhouse offline_access",
+		state: "s",
+		code_challenge: challenge,
+		code_challenge_method: "S256",
+		resource: `${HOME}/mcp`,
+	})
+	const started = await ask(`/authorize?${query.toString()}`)
 	const id = new URL(started.headers.get("location")!).searchParams.get("sign-in")!
 	const cookie = started.headers.get("set-cookie")!.split(";")[0]!
 	const waiting = (await readWaiting(kv, id))!
