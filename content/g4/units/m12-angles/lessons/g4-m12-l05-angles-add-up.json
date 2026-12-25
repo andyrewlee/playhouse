@@ -108,7 +108,8 @@
       },
       {
         "type": "equation",
-        "say": "Three 30° wedges are put together point to point with no gaps. What angle do they make?",
+        "say": "Every slice of this circle is a 30° wedge. Three wedges are colored, with no gaps between them. What angle do they make together?",
+        "look": {"model": {"kind": "fraction", "parts": 12, "shaded": 3, "as": "circle"}},
         "a": 3,
         "b": 30,
         "op": "×",

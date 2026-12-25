@@ -101,7 +101,8 @@
       },
       {
         "type": "choose",
-        "say": "You have 3 dimes and 7 pennies. What fraction of a dollar is that?",
+        "say": "Here are 3 dimes and 7 pennies. What fraction of a dollar is that?",
+        "look": {"model": {"kind": "coins", "coins": ["dime", "dime", "dime", "penny", "penny", "penny", "penny", "penny", "penny", "penny"]}},
         "options": [{"text": "10/100"}, {"text": "37/10"}, {"text": "37/100"}],
         "answer": 2,
         "hints": [

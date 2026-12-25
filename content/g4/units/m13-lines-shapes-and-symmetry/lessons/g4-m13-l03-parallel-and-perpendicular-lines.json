@@ -100,16 +100,13 @@
       },
       {
         "type": "choose",
-        "say": "Which lines cross but are not perpendicular?",
-        "options": [
-          {"model": {"kind": "lines", "show": "perpendicular", "turn": 45}},
-          {"model": {"kind": "lines", "show": "parallel", "turn": 45}},
-          {"model": {"kind": "lines", "show": "intersecting", "turn": 45}}
-        ],
+        "say": "What are these two lines?",
+        "look": {"model": {"kind": "lines", "show": "intersecting", "turn": 45}},
+        "options": [{"text": "parallel"}, {"text": "perpendicular"}, {"text": "neither"}],
         "answer": 2,
         "hints": [
-          "First cross out the lines that never meet.",
-          "Two drawings are left. Test each crossing with the corner of an index card. Which one doesn't fit?"
+          "Do the lines cross? Then can they be parallel?",
+          "Test the crossing with the corner of an index card. Does it fit exactly?"
         ]
       },
       {

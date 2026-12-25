@@ -100,7 +100,8 @@
       },
       {
         "type": "choose",
-        "say": "Cut a rectangle from one corner to the opposite corner. What do you get?",
+        "say": "Cut this rectangle from one corner to the opposite corner. What do you get?",
+        "look": {"shape": "rectangle"},
         "options": [{"text": "2 right triangles"}, {"text": "2 acute triangles"}, {"text": "2 squares"}],
         "answer": 0,
         "hints": [

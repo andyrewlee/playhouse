@@ -69,7 +69,7 @@
       {
         "type": "show",
         "say": "Twelve tiles can make a rectangle 3 rows by 4. 3 × 4 = 12, so 3 and 4 are a factor pair of 12.",
-        "show": {"text": "3 × 4 = 12"}
+        "show": [{"model": {"kind": "array", "rows": 3, "columns": 4}}, {"text": "3 × 4 = 12"}]
       },
       {
         "type": "equation",
@@ -87,11 +87,12 @@
       },
       {
         "type": "choose",
-        "say": "Which is a factor pair of 18?",
+        "say": "This rectangle is made of 18 tiles. Which factor pair of 18 does it show?",
+        "look": {"model": {"kind": "array", "rows": 3, "columns": 6}},
         "options": [{"text": "4 × 5"}, {"text": "2 × 8"}, {"text": "3 × 6"}],
         "answer": 2,
         "hints": [
-          "Multiply each pair. Which product is 18?",
+          "How many rows are there? How many tiles are in each row?",
           "4 × 5 is 20 and 2 × 8 is 16. What is 3 × 6?"
         ]
       },

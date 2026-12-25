@@ -83,7 +83,8 @@
       },
       {
         "type": "equation",
-        "say": "A clock face has 12 hour marks spread evenly around 360°. How many degrees are between neighboring marks?",
+        "say": "A clock face has 12 hour marks spread evenly around 360°. How many degrees are between neighboring marks, like the 12 and the 1?",
+        "look": {"model": {"kind": "clock", "hour": 1, "minute": 0}},
         "a": 360,
         "b": 12,
         "op": "÷",
@@ -96,7 +97,8 @@
       },
       {
         "type": "equation",
-        "say": "The hour hand moves across 4 hour marks, 30° for each mark. How many degrees does it turn?",
+        "say": "The hour hand moved from the 12 to the 4. That is 4 hour marks, 30° for each mark. How many degrees did it turn?",
+        "look": {"model": {"kind": "clock", "hour": 4, "minute": 0}},
         "a": 4,
         "b": 30,
         "op": "×",
@@ -109,7 +111,8 @@
       },
       {
         "type": "choose",
-        "say": "An angle turns through 1/8 of a full turn. How many degrees does it measure?",
+        "say": "The colored slice turns through 1/8 of a full turn. How many degrees does its angle measure?",
+        "look": {"model": {"kind": "fraction", "parts": 8, "shaded": 1, "as": "circle"}},
         "options": [{"text": "60°"}, {"text": "80°"}, {"text": "45°"}],
         "answer": 2,
         "hints": [
@@ -132,7 +135,8 @@
       },
       {
         "type": "choose",
-        "say": "Leo says a three-quarter turn is 75°. How many degrees is a three-quarter turn really?",
+        "say": "The colored part is a three-quarter turn. Leo says it is 75°. How many degrees is it really?",
+        "look": {"model": {"kind": "fraction", "parts": 4, "shaded": 3, "as": "circle"}},
         "options": [{"text": "75°"}, {"text": "270°"}, {"text": "300°"}],
         "answer": 1,
         "hints": [

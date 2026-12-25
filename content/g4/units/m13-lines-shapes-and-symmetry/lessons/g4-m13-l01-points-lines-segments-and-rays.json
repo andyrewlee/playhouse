@@ -132,16 +132,13 @@
       },
       {
         "type": "choose",
-        "say": "Two of these are rays. Which one is not a ray?",
-        "options": [
-          {"model": {"kind": "lines", "show": "ray", "turn": 100}},
-          {"model": {"kind": "lines", "show": "segment", "turn": 10}},
-          {"model": {"kind": "lines", "show": "ray", "turn": 190}}
-        ],
+        "say": "What is this drawing called?",
+        "look": {"model": {"kind": "lines", "show": "ray", "turn": 200}},
+        "options": [{"text": "line segment"}, {"text": "ray"}, {"text": "line"}],
         "answer": 1,
         "hints": [
-          "A ray can point any way. Look at the ends, not the tilt.",
-          "How many arrows does a ray have? Which drawing has none?"
+          "Touch both ends of the drawing. What do you see at each end?",
+          "It has one dot and one arrow. Which one starts at a point and goes on forever one way?"
         ]
       },
       {

@@ -78,10 +78,11 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "Cut a whole into 10 equal parts and you get tenths. Cut every tenth into 10 and you get 100 hundredths. So 1 tenth is the same as 10 hundredths.", "show": [{"text": "1/10"}, {"text": "="}, {"text": "10/100"}]},
+      {"type": "show", "say": "Cut a whole into 10 equal parts and you get tenths. Cut every tenth into 10 and you get 100 hundredths. So 1 tenth is the same as 10 hundredths.", "show": [{"model": {"kind": "fraction", "parts": 10, "shaded": 1}}, {"text": "1/10 = 10/100"}]},
       {
         "type": "choose",
-        "say": "3 columns of a hundredths grid are shaded. Each column is 1 tenth. What fraction of the grid is shaded, in hundredths?",
+        "say": "This whole is cut into 10 columns, and 3 are shaded. Now cut every column into 10 small squares. What fraction is shaded, in hundredths?",
+        "look": {"model": {"kind": "fraction", "parts": 10, "shaded": 3}},
         "options": [{"text": "3/100"}, {"text": "30/100"}, {"text": "13/100"}],
         "answer": 1,
         "hints": [

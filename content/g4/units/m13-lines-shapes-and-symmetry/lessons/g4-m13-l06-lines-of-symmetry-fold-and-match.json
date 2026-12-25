@@ -91,7 +91,8 @@
       },
       {
         "type": "choose",
-        "say": "Tia folds a rectangle from one corner to the opposite corner. The halves do not line up. Is that fold a line of symmetry?",
+        "say": "Tia folds this rectangle from one corner to the opposite corner. The halves do not line up. Is that fold a line of symmetry?",
+        "look": {"shape": "rectangle"},
         "options": [{"text": "Yes"}, {"text": "No"}],
         "answer": 1,
         "hints": [
@@ -128,7 +129,8 @@
       },
       {
         "type": "choose",
-        "say": "Where is the line of symmetry on the capital letter T?",
+        "say": "Where is the line of symmetry on this capital letter T?",
+        "look": {"letter": "T"},
         "options": [{"text": "straight across the middle"}, {"text": "straight down the middle"}, {"text": "from corner to corner"}],
         "answer": 1,
         "hints": [

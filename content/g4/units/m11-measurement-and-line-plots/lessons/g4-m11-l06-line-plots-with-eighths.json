@@ -81,7 +81,8 @@
       {"type": "show", "say": "A line plot in eighths has 8 spaces in each inch. Halves and fourths sit on eighth marks too.", "show": [{"text": "2 1/4 = 2 2/8"}, {"text": "2 1/2 = 2 4/8"}, {"text": "2 3/4 = 2 6/8"}]},
       {
         "type": "choose",
-        "say": "On a line plot marked in eighths, where does 2 1/4 go?",
+        "say": "This line is marked in eighths. The dot is at 2 1/4. Which mark is that, in eighths?",
+        "look": {"model": {"kind": "number-line", "from": 2, "to": 3, "parts": 8, "point": 2.25}},
         "options": [{"text": "2 1/8"}, {"text": "2 2/8"}, {"text": "2 4/8"}],
         "answer": 1,
         "hints": [
@@ -101,7 +102,8 @@
       },
       {
         "type": "choose",
-        "say": "The longest crayon is 3 inches and the shortest is 2 1/8 inches. What is the difference?",
+        "say": "Here is the line plot of those crayons. Each X is a crayon. How much longer is the longest crayon than the shortest?",
+        "look": {"model": {"kind": "number-line", "from": 2, "to": 3, "parts": 8, "point": 2, "xs": [0, 1, 2, 0, 3, 1, 2, 0, 1]}},
         "options": [{"text": "1/8 inch"}, {"text": "7/8 inch"}, {"text": "1 1/8 inches"}],
         "answer": 1,
         "hints": [

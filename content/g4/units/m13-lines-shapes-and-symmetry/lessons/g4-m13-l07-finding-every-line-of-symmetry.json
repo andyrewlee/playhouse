@@ -81,7 +81,8 @@
       },
       {
         "type": "choose",
-        "say": "How many lines of symmetry does a square have?",
+        "say": "How many lines of symmetry does this square have?",
+        "look": {"shape": "square"},
         "options": [{"numeral": "2"}, {"numeral": "4"}, {"numeral": "8"}],
         "answer": 1,
         "hints": [
@@ -128,7 +129,8 @@
       },
       {
         "type": "choose",
-        "say": "A circle can be folded in half through its center in any direction. How many lines of symmetry does it have?",
+        "say": "This circle can be folded in half through its center in any direction. How many lines of symmetry does it have?",
+        "look": {"shape": "circle"},
         "options": [{"text": "just 1"}, {"text": "4"}, {"text": "more than anyone can count"}],
         "answer": 2,
         "hints": [

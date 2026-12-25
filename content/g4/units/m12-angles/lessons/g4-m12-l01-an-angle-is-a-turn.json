@@ -73,7 +73,8 @@
       {"type": "show", "say": "An angle is two rays that meet at a point called the vertex. We measure an angle by how much of a circle it turns through, with the circle centered at the vertex.", "show": [{"model": {"kind": "angle", "degrees": 70}}, {"text": "vertex: the dot where the two rays meet"}]},
       {
         "type": "choose",
-        "say": "The minute hand turns from 12 to 3 on a clock face. What fraction of a full turn is that?",
+        "say": "Turn from the 12 to the 3, the way clock hands move. What fraction of a full turn is that?",
+        "look": {"model": {"kind": "clock", "hour": 3, "minute": 0}},
         "options": [{"text": "1/4"}, {"text": "1/2"}, {"text": "3/4"}],
         "answer": 0,
         "hints": [

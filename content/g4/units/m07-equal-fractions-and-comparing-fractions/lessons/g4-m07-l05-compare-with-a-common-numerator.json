@@ -73,7 +73,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "When the numerators are the same, look at the size of the pieces. Fifths are bigger than eighths, so 3/5 > 3/8.", "show": [{"text": "3/5"}, {"text": ">"}, {"text": "3/8"}]},
+      {"type": "show", "say": "When the numerators are the same, look at the size of the pieces. Fifths are bigger than eighths, so 3/5 > 3/8.", "show": [{"model": {"kind": "fraction", "parts": 5, "shaded": 3}}, {"model": {"kind": "fraction", "parts": 8, "shaded": 3}}, {"text": "3/5 > 3/8"}]},
       {
         "type": "choose",
         "say": "Which is greater: 4/5 or 4/6?",

@@ -76,7 +76,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "To make an equivalent fraction, multiply the numerator and the denominator by the same number. 3/4 = (3 × 2)/(4 × 2) = 6/8.", "show": [{"text": "3/4"}, {"text": "="}, {"text": "6/8"}]},
+      {"type": "show", "say": "To make an equivalent fraction, multiply the numerator and the denominator by the same number. 3/4 = (3 × 2)/(4 × 2) = 6/8.", "show": [{"model": {"kind": "fraction", "parts": 4, "shaded": 3}}, {"model": {"kind": "fraction", "parts": 8, "shaded": 6}}, {"text": "3/4 = 6/8"}]},
       {
         "type": "choose",
         "say": "Fill in the missing number: 3/4 = ?/12",
@@ -112,12 +112,13 @@
       },
       {
         "type": "choose",
-        "say": "Group the parts. 6/8 is equivalent to which fraction?",
+        "say": "This bar shows 6/8. Group the parts in pairs. 6/8 is equivalent to which fraction?",
+        "look": {"model": {"kind": "fraction", "parts": 8, "shaded": 6}},
         "options": [{"text": "2/3"}, {"text": "1/2"}, {"text": "3/4"}],
         "answer": 2,
         "hints": [
           "Can you divide both 6 and 8 by the same number?",
-          "Both are in the 2 times table. Put the eighths together in pairs. How many pairs in all, and how many are shaded?"
+          "Put the eighths together in pairs. How many pairs in all, and how many are shaded?"
         ]
       },
       {

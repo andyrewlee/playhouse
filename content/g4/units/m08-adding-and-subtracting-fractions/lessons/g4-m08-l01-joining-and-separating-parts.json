@@ -76,7 +76,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "Adding fractions joins pieces of the same whole. 2 eighths and 3 more eighths make 5 eighths. The pieces are still eighths.", "show": [{"text": "2/8 + 3/8 = 5/8"}]},
+      {"type": "show", "say": "Adding fractions joins pieces of the same whole. 2 eighths and 3 more eighths make 5 eighths. The pieces are still eighths.", "show": [{"model": {"kind": "fraction", "parts": 8, "shaded": 5}}, {"text": "2/8 + 3/8 = 5/8"}]},
       {
         "type": "choose",
         "say": "Join the pieces. What is 3/8 + 4/8?",
@@ -132,7 +132,8 @@
       },
       {
         "type": "choose",
-        "say": "A whole strip is 5/5. Take away 2/5. How much of the strip is left?",
+        "say": "This whole strip is 5/5. Take away 2/5. How much of the strip is left?",
+        "look": {"model": {"kind": "fraction", "parts": 5, "shaded": 5}},
         "options": [{"text": "3/5"}, {"text": "3/0"}, {"text": "2/5"}],
         "answer": 0,
         "hints": [

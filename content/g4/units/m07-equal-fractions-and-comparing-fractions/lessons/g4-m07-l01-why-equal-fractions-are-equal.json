@@ -14,8 +14,8 @@
     "5 index cards",
     "A ruler",
     "A pencil",
-    "A dark colored pencil",
-    "A light colored pencil",
+    "A dark shaded pencil",
+    "A light shaded pencil",
     "A teddy bear or other stuffed animal"
   ],
   "vocabulary": [
@@ -75,10 +75,11 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "Split every part of 2/3 into 4 equal pieces. Now there are 4 times as many parts and 4 times as many shaded parts: 8/12. The shaded amount did not change.", "show": [{"text": "2/3"}, {"text": "="}, {"text": "8/12"}]},
+      {"type": "show", "say": "Split every part of 2/3 into 4 equal pieces. Now there are 4 times as many parts and 4 times as many shaded parts: 8/12. The shaded amount did not change.", "show": [{"model": {"kind": "fraction", "parts": 3, "shaded": 2}}, {"model": {"kind": "fraction", "parts": 12, "shaded": 8}}, {"text": "2/3 = 8/12"}]},
       {
         "type": "choose",
-        "say": "A bar shows 3/4. You split every fourth into 2 equal pieces. What fraction is shaded now?",
+        "say": "This bar shows 3/4. You split every fourth into 2 equal pieces. What fraction is shaded now?",
+        "look": {"model": {"kind": "fraction", "parts": 4, "shaded": 3}},
         "options": [{"text": "3/8"}, {"text": "6/8"}, {"text": "6/4"}],
         "answer": 1,
         "hints": [
@@ -88,7 +89,8 @@
       },
       {
         "type": "equation",
-        "say": "A rectangle has 3 equal parts. You split each part into 4 pieces. How many pieces does the rectangle have now?",
+        "say": "This rectangle has 3 equal parts. You split each part into 4 pieces. How many pieces does the rectangle have now?",
+        "look": {"model": {"kind": "fraction", "parts": 3, "shaded": 2}},
         "a": 3,
         "b": 4,
         "op": "×",
@@ -102,6 +104,7 @@
       {
         "type": "equation",
         "say": "2 parts of the rectangle are shaded. Each shaded part is split into 4 pieces. How many shaded pieces are there now?",
+        "look": {"model": {"kind": "fraction", "parts": 3, "shaded": 2}},
         "a": 2,
         "b": 4,
         "op": "×",

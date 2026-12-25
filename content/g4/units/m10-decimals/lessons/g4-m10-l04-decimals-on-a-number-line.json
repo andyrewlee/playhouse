@@ -77,7 +77,8 @@
       {"type": "show", "say": "Split the line from 0 to 1 into 10 equal parts and the tick marks count by tenths. Zoom in on one tenth, split it into 10 again, and the marks count by hundredths.", "show": [{"model": {"kind": "number-line", "from": 0, "to": 1, "parts": 10, "point": 0.3}}, {"text": "3 tenths = 0.3"}]},
       {
         "type": "choose",
-        "say": "A number line from 0 to 1 is split into 10 equal parts. A dot sits on the sixth tick mark after 0. What decimal is it?",
+        "say": "This number line from 0 to 1 is split into 10 equal parts. What decimal is the dot on?",
+        "look": {"model": {"kind": "number-line", "from": 0, "to": 1, "parts": 10, "point": 0.6}},
         "options": [{"text": "0.6"}, {"text": "0.06"}, {"text": "6.0"}],
         "answer": 0,
         "hints": [

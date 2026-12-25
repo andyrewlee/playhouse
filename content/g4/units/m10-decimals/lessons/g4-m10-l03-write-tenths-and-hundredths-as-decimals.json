@@ -136,7 +136,8 @@
       },
       {
         "type": "choose",
-        "say": "You have 4 dimes and 5 pennies. Write that part of a dollar as a decimal.",
+        "say": "Here are 4 dimes and 5 pennies. Write that part of a dollar as a decimal.",
+        "look": {"model": {"kind": "coins", "coins": ["dime", "dime", "dime", "dime", "penny", "penny", "penny", "penny", "penny"]}},
         "options": [{"text": "0.45"}, {"text": "4.5"}, {"text": "0.405"}],
         "answer": 0,
         "hints": [

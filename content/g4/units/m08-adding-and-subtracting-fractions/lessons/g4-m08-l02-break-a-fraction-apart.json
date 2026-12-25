@@ -125,7 +125,8 @@
       },
       {
         "type": "choose",
-        "say": "A whole strip is cut into tenths. 1 = 6/10 + ? What fraction is missing?",
+        "say": "This strip is cut into tenths, and 6/10 is colored. 1 = 6/10 + ? What fraction is missing?",
+        "look": {"model": {"kind": "fraction", "parts": 10, "shaded": 6}},
         "options": [{"text": "4/10"}, {"text": "6/10"}, {"text": "5/10"}],
         "answer": 0,
         "hints": [

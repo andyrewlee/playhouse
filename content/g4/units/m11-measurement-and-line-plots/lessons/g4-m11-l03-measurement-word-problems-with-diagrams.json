@@ -106,7 +106,8 @@
       },
       {
         "type": "choose",
-        "say": "Soccer practice starts at 3:45 and lasts 1 hour 30 minutes. When does it end?",
+        "say": "Soccer practice starts at 3:45, the time on this clock. It lasts 1 hour 30 minutes. When does it end?",
+        "look": {"model": {"kind": "clock", "hour": 3, "minute": 45}},
         "options": [{"text": "4:15"}, {"text": "5:30"}, {"text": "5:15"}],
         "answer": 2,
         "hints": [
