@@ -495,3 +495,34 @@ describe("a subject from another grade", () => {
 		expect(subjectLevelsOf("g4", "nonsense")).toEqual({})
 	})
 })
+
+describe("a lesson's days before Kindergarten", () => {
+	const level = (id: string) => course.levels.find((l) => l.id === id)!
+	test("come in order, wherever letters and math start and with math from another grade", () => {
+		for (const id of ["k1", "k2"]) {
+			const lessons = level(id).units.flatMap((u) => u.lessons)
+			const starts = (strand: string) => [
+				undefined,
+				...lessons.filter((l) => l.strand === strand && l.order < 3).map((l) => l.id),
+			]
+			const families: Parameters<typeof childTracks>[1][] = [
+				{},
+				{ apart: { math: level("g1") } },
+				...starts("math").map((math) => ({ strands: { math: math ?? "g1-m01-l01" } })),
+				...starts("literacy").map((phonics) => ({ strands: { phonics } })),
+			]
+			for (const family of families) {
+				const [track] = childTracks(level(id), family)
+				const last = new Map<string, number>()
+				for (const s of track!.steps) {
+					if (!s.lessonId) continue
+					expect({ key: s.key, after: last.get(s.lessonId) ?? 0 }).toEqual({
+						key: s.key,
+						after: s.session - 1,
+					})
+					last.set(s.lessonId, s.session)
+				}
+			}
+		}
+	})
+})

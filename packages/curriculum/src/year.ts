@@ -385,10 +385,14 @@ function takingTurns(lessons: readonly Step[], isMath: (lessonId: string) => boo
 		[lessons.filter((s) => !isMath(s.lessonId!)), lessons.filter((s) => isMath(s.lessonId!))],
 		() => true,
 	)
-	// One list is longer, so now and then a lesson meets its own next day: the step after goes between.
-	for (let i = 0; i + 2 < turns.length; i++)
-		if (turns[i]!.lessonId === turns[i + 1]!.lessonId)
-			turns.splice(i + 1, 2, turns[i + 2]!, turns[i + 1]!)
+	// One list is longer, so now and then a lesson meets its own next day: the next step of another lesson goes
+	// between. Only another lesson's, or its third day would come before its second.
+	for (let i = 0; i + 1 < turns.length; i++) {
+		if (turns[i]!.lessonId !== turns[i + 1]!.lessonId) continue
+		const other = turns.findIndex((s, j) => j > i && s.lessonId !== turns[i]!.lessonId)
+		if (other < 0) break
+		turns.splice(i + 1, 0, ...turns.splice(other, 1))
+	}
 	return turns
 }
 
