@@ -17,7 +17,7 @@
     "A paper cup with 8 small holes in the bottom",
     "Two books of the same thickness, two containers and a measuring cup",
     "A spoon and a ruler",
-    "Pebbles, craft sticks and 20 coins for the game",
+    "Pebbles, craft sticks and 22 coins for the game",
     "Paper and a pencil"
   ],
   "vocabulary": [
@@ -85,7 +85,7 @@
       {
         "type": "choose",
         "say": "Why does ice widen a crack in a rock?",
-        "options": [{ "text": "Ice is sharp" }, { "text": "Ice is heavier than rock" }, { "text": "Water takes up more room when it freezes" }],
+        "options": [{ "text": "Ice is harder than rock" }, { "text": "Water gets heavier when it freezes" }, { "text": "Water takes up more room when it freezes" }],
         "answer": 2,
         "hints": ["What happened to the full bottle in the freezer?", "The bottle's sides were pushed out. What did the pushing?"]
       },
@@ -112,7 +112,7 @@
       {
         "type": "choose",
         "say": "A river slows down where it meets a lake. What happens to the sand it was carrying?",
-        "options": [{ "text": "It drops and piles up" }, { "text": "It speeds up" }, { "text": "It turns into rock right away" }],
+        "options": [{ "text": "It drops and piles up" }, { "text": "It floats across to the far side" }, { "text": "It dissolves in the lake water" }],
         "answer": 0,
         "hints": ["Can slow water hold up as much as fast water?", "Think of the pile at the low end of your tray."]
       },

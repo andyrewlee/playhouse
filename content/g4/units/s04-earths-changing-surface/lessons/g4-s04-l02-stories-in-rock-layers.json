@@ -113,14 +113,14 @@
       {
         "type": "choose",
         "say": "Seashells are found in rock near the top of a mountain. What is the best explanation?",
-        "options": [{ "text": "Someone carried them up" }, { "text": "The rock formed under a sea and was lifted later" }, { "text": "Shells can grow in rock" }],
+        "options": [{ "text": "Birds or people carried the shells up there" }, { "text": "The rock formed under a sea and was lifted later" }, { "text": "The sea was once as deep as the mountain is high" }],
         "answer": 1,
         "hints": ["Are the shells lying on the rock, or are they part of it?", "Land can be pushed up very slowly, over millions of years."]
       },
       {
         "type": "choose",
         "say": "Which find would best prove that a sandy layer was once a desert, not a beach?",
-        "options": [{ "text": "Clam shells" }, { "text": "The sand is yellow" }, { "text": "Dune stripes and scorpion tracks" }],
+        "options": [{ "text": "Clam shells and fish bones" }, { "text": "Yellow sand in a thick layer" }, { "text": "Dune stripes and scorpion tracks" }],
         "answer": 2,
         "hints": ["Both places have sand. What would only one of them have?", "Look for an animal and a pattern that belong on dry land."]
       },

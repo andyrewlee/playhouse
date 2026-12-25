@@ -70,14 +70,14 @@
       {
         "type": "choose",
         "say": "Your hand was in ice water. Now you put it in cool water. How will it feel?",
-        "options": [{ "text": "Even colder" }, { "text": "Warm" }, { "text": "You will feel nothing" }],
+        "options": [{ "text": "Even colder" }, { "text": "Warm" }, { "text": "Just as cool as it really is" }],
         "answer": 1,
         "hints": ["What is your skin comparing it with?", "The cool water is warmer than the ice was. Skin notices the change."]
       },
       {
         "type": "choose",
         "say": "Why is there a blind spot in your eye?",
-        "options": [{ "text": "There are no light receptors where the nerve leaves" }, { "text": "Your eye gets tired" }, { "text": "Something is stuck in it" }],
+        "options": [{ "text": "There are no light receptors where the nerve leaves" }, { "text": "Your eye gets tired" }, { "text": "The eyelid covers that part of the eye" }],
         "answer": 0,
         "hints": ["What catches light at the back of the eye?", "One small place has no room for them. What goes out through it?"]
       },
@@ -104,14 +104,14 @@
       {
         "type": "choose",
         "say": "A moth clicks as a bat swoops in, and the bat misses. Why?",
-        "options": [{ "text": "The clicks mix with the echoes and spoil the bat's timing" }, { "text": "The bat goes deaf" }, { "text": "The moth turns invisible" }],
+        "options": [{ "text": "The clicks mix with the echoes and spoil the bat's timing" }, { "text": "The bat goes deaf" }, { "text": "The clicks scare the bat, so it flies away" }],
         "answer": 0,
         "hints": ["What is the bat listening for as it gets close?", "The bat's ears work fine. What can't its brain sort out?"]
       },
       {
         "type": "choose",
         "say": "You know how an illusion works. What happens when you look again?",
-        "options": [{ "text": "It never works again" }, { "text": "It hurts your eyes" }, { "text": "It usually still works" }],
+        "options": [{ "text": "It never works again" }, { "text": "It works only if you forget the trick" }, { "text": "It usually still works" }],
         "answer": 2,
         "hints": ["Did the dot still vanish the second time?", "The guess happens on its own, before you think about it."]
       },

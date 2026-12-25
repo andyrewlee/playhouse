@@ -98,7 +98,7 @@ One of the people who began caring for it then was an engineer named Niels Niels
 
 They were fighting water with glue, and winter always came back.
 
-The night of May 2, 2003, was wet and windy. Campers in the park heard loud noises in the dark. At about 10:30 the next morning, people looked up. There was no nose, no chin and no forehead. In the night, the whole face had fallen off the cliff. At the bottom lay a fan of broken granite.
+The night of May 2, 2003, was wet and windy. Campers in the park heard loud noises in the dark. The next morning, people looked up. There was no nose, no chin and no forehead. In the night, the whole face had fallen off the cliff. At the bottom lay a fan of broken granite.
 
 "The oldest member of my family just died," said David Nielsen.
 
@@ -185,9 +185,9 @@ Put away the trays, the table and the story. Your child answers alone first. The
 
 ### Hold That Hill (15 min)
 
-**You need:** the two trays, soil, the rain cup, grass, pebbles, craft sticks or strips of card, a spoon, 10 coins each
+**You need:** the two trays, soil, the rain cup, grass, pebbles, craft sticks or strips of card, a spoon, 11 coins each
 
-Each player has a hill with a coin buried flat on top as a house. You have 10 coins to spend: grass costs 3 for a handful, pebbles 2 for a handful, a wall 4, and a drain channel (dug with a finger) 1. Build your defenses. Then you rain on *each other's* hills with one full cup from 20 centimeters up. A house that hasn't moved scores 5 points, and every spoonful of soil in your catcher takes away 1. Add 1 point for each coin you didn't spend. Rebuild and play again. What was worth the money?
+Each player has a hill with a coin buried flat on top as a house. You have the other 10 coins to spend: grass costs 3 for a handful, pebbles 2 for a handful, a wall 4, and a drain channel (dug with a finger) 1. Build your defenses. Then you rain on *each other's* hills with one full cup from 20 centimeters up. A house that hasn't moved scores 5 points, and every spoonful of soil in your catcher takes away 1. Add 1 point for each coin you didn't spend. Rebuild and play again. What was worth the money?
 
 ### Rock Detective Walk (15 min)
 

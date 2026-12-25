@@ -91,7 +91,7 @@
       {
         "type": "choose",
         "say": "You test a glove with fat in ice water. Why also test a glove without fat?",
-        "options": [{ "text": "To see if the fat made the difference" }, { "text": "To use up the bags" }, { "text": "To make the water colder" }],
+        "options": [{ "text": "To see if the fat made the difference" }, { "text": "To give both hands a turn" }, { "text": "To keep both hands dry" }],
         "answer": 0,
         "hints": ["What if the plastic bag kept your hand warm all by itself?", "The two gloves are the same except for one thing."]
       },
@@ -113,7 +113,7 @@
       {
         "type": "choose",
         "say": "Why do giraffes have long necks today?",
-        "options": [{ "text": "They stretched to reach leaves, and it stuck" }, { "text": "They decided to be tall" }, { "text": "Long-necked ones did better and had more young" }],
+        "options": [{ "text": "They stretched to reach leaves, and it stuck" }, { "text": "They needed the high leaves, so their necks grew" }, { "text": "Long-necked ones did better and had more young" }],
         "answer": 2,
         "hints": ["If you hang from a bar every day, will your children have long arms?", "Animals are born a little different. Which ones had more babies?"]
       },

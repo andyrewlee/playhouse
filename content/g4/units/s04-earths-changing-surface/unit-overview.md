@@ -28,6 +28,7 @@ Allow four weeks at one lesson a week, plus a few days for the project and the c
 - A world map to mark, an atlas or globe, and red, orange and blue pencils
 - Dry spaghetti, mini marshmallows and about 15 marbles
 - Eggs, sticky notes, squared paper, index cards, a ruler and a timer
+- For the games: toothpicks, pebbles, craft sticks, coins, clay, and a shoebox with a lid and a wooden skewer
 
 Marbles are a choking hazard, so keep them away from small children. Some children worry about earthquakes after lessons 3 and 4. It helps to finish with the thing they can do: the drill, and one shelf made safe.
 

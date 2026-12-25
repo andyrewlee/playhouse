@@ -66,7 +66,7 @@ About 5 minutes.
 
 ### Step 3. Test: see, hear, feel (14 min)
 
-**Do:** Your child holds finger and thumb open at the 0 mark. **See:** drop it without a word, five times. **Hear:** blindfold on, say "now" just as you let go, five times. **Feel:** blindfold on, tap their shoulder with your free hand just as you let go, five times. Write down where they catch it.
+**Do:** Your child holds finger and thumb open at the 0 mark. **See:** drop it without a word, five times. **Hear:** blindfold on, say "now" just as you let go, five times. **Feel:** blindfold on, tap their shoulder with your free hand just as you let go, five times. Write down where they catch it. Then put each row of five in order from smallest to biggest. The third number is the middle one.
 
 **Say:** "What are we keeping the same? What's the middle number in this row?"
 

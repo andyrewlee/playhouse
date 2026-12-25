@@ -108,14 +108,14 @@
       {
         "type": "choose",
         "say": "A bean sprouts in the dark, under the soil. Where does it get its energy?",
-        "options": [{ "text": "From the sun" }, { "text": "From the worms" }, { "text": "From food stored in the seed" }],
+        "options": [{ "text": "From the sun" }, { "text": "From the soil around it" }, { "text": "From food stored in the seed" }],
         "answer": 2,
         "hints": ["Has it got leaves in the light yet?", "Think of the two big halves of the bean."]
       },
       {
         "type": "choose",
         "say": "Which sentence is an argument with evidence?",
-        "options": [{ "text": "Stems are green and long" }, { "text": "The tubes carry water, because the dye moved up them" }, { "text": "I like flowers best" }],
+        "options": [{ "text": "Stems are green and long" }, { "text": "The tubes carry water, because the dye moved up them" }, { "text": "Flowers are the most important part of a plant" }],
         "answer": 1,
         "hints": ["Look for a claim and a reason.", "Which one tells you how we know?"]
       },

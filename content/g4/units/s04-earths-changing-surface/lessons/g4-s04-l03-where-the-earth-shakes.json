@@ -410,13 +410,13 @@
         "say": "Why do most earthquakes happen along those lines?",
         "options": [
           {
-            "text": "The weather is hotter there"
+            "text": "The ground is hotter in those countries"
           },
           {
             "text": "The edges of Earth's plates meet there"
           },
           {
-            "text": "The sea is louder there"
+            "text": "The sea pushes on the land there"
           }
         ],
         "answer": 1,
@@ -452,10 +452,10 @@
         "say": "Iceland has volcanoes, but it isn't on the Pacific. Why does it still fit a pattern?",
         "options": [
           {
-            "text": "It is a very cold island"
+            "text": "Every island has volcanoes"
           },
           {
-            "text": "It is close to Alaska"
+            "text": "It is close to Alaska, which has volcanoes"
           },
           {
             "text": "It is on a long chain of undersea mountains"

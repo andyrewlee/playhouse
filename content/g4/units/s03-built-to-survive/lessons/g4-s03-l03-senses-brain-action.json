@@ -103,7 +103,7 @@
       {
         "type": "choose",
         "say": "In a pitch-black room, an owl strikes a wad of paper pulled through leaves. What does that show?",
-        "options": [{ "text": "Owls eat paper" }, { "text": "It hunted by sound, not smell" }, { "text": "Owls can see in total darkness" }],
+        "options": [{ "text": "The paper smelled like a mouse" }, { "text": "It hunted by sound, not smell" }, { "text": "Owls can see in total darkness" }],
         "answer": 1,
         "hints": ["Does paper smell like a mouse? Was there any light?", "Cross off sight, smell and warmth. What is left?"]
       },
