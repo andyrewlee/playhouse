@@ -21,7 +21,7 @@
   "checks": [
     {
       "id": "g4-s01-check-01",
-      "prompt": "Draw this table: starts at 10, box slides 5 cm; starts at 20, box slides 11 cm; starts at 30, box slides 16 cm. Say: 'The same ball rolled down a ramp into the same box. What do these numbers show about speed and energy?'",
+      "prompt": "Draw this table: 10 cm up the ramp, box slides 5 cm; 20 cm up, box slides 11 cm; 30 cm up, box slides 16 cm. Say: 'The same ball rolled down a ramp into the same box, from three starting places. What do these numbers show about speed and energy?'",
       "lookFor": "The ball that started higher was going faster and pushed the box farther, so the faster ball had more energy.",
       "ifNotYet": "Revisit g4-s01-l01. Do three rolls from low and three from high, put the numbers side by side, and ask what the cup is telling you.",
       "standards": [

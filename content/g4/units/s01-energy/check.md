@@ -13,7 +13,7 @@ Leave a few days between lesson 4 and this check, so that you find out what last
 
 ## The check
 
-1. **Read the numbers (4-PS3-1).** Show the table: starts at 10, slides 5 cm; starts at 20, slides 11 cm; starts at 30, slides 16 cm. "The same ball rolled down a ramp into the same box. What do these numbers show about speed and energy?" **Answer:** The faster ball pushed the box farther, so it had more energy
+1. **Read the numbers (4-PS3-1).** Show the table: 10 cm up the ramp, box slides 5 cm; 20 cm up, box slides 11 cm; 30 cm up, box slides 16 cm. "The same ball rolled down a ramp into the same box, from three starting places. What do these numbers show about speed and energy?" **Answer:** The faster ball pushed the box farther, so it had more energy
 2. **How did it get there? (4-PS3-2)** "A truck goes past and the cup on the shelf rattles. You touch a car hood on a sunny day and it's hot. For each one, tell me where the energy came from and how it got there." **Answer:** Truck to cup by sound; sun to hood by light, then hood to hand by heat
 3. **Predict and ask (4-PS3-3).** Put 5 touching coins in a row. "I'm going to slide 2 coins into this end. Predict what will happen. Then ask me a question about this crash that we could test." **Answer:** Two leave; any question with one change and one thing to watch
 4. **Improve it (4-PS3-4).** "I've made a windmill with 4 small blades, and it lifts 2 paper clips. I want it to lift 5. What would you do, step by step?" **Answer:** Change one thing, test with the same wind, compare, then choose the next change

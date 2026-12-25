@@ -5,7 +5,7 @@
 Do the check after lesson 6, on a day when your child is rested. It takes about 25 minutes, one-on-one, and can be split over two days.
 
 - Call it a game: "Let's see everything you know about measuring now."
-- Have the unit reference cards, a ruler with eighth-inch marks, grid paper, a paper strip for a line plot, paper and a pencil on the table. Your child may draw a diagram for any item.
+- Have the unit reference cards, a ruler with eighth-inch marks, grid paper, a paper strip for a line plot, paper and a pencil on the table. Your child may draw a diagram for any item. Before you start, draw the line plot for item 10 on a number line from 0 to 1 marked in fourths.
 - Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right number with the wrong unit or no unit) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child solved each item; a drawing or a conversion they wrote first tells you more than the score.

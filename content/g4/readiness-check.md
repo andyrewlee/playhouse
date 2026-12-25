@@ -8,7 +8,7 @@ At the end of Grade 4, this check answers one question: is your child ready for 
 
 ## How to split it
 
-Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Each day below takes about 40 minutes or less.
+Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Most days take about 40 minutes. English day 4 takes about twice that, so do items 100 to 117 in one sitting and 118 to 135 in another, later that day or the next day.
 
 - **Math day 1:** items 1 to 18 (comparing, factors, patterns, place value and the four operations).
 - **Math day 2:** items 19 to 30 (fractions and decimals).

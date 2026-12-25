@@ -94,9 +94,9 @@
       "id": "g4-m10-check-m2",
       "prompt": "Say: 'Mia has 2/10 of a dollar and 7/100 of a dollar more. Ben has 0.3 of a dollar. Who has more money? Write it with >, = or < and explain.'",
       "lookFor": "Ben: Mia has 2/10 + 7/100 = 27/100 = 0.27 of a dollar, and 0.27 < 0.3 because 0.3 = 0.30. Both amounts are parts of a dollar, so they can be compared.",
-      "ifNotYet": "Revisit g4-m10-l02 and g4-m10-l05. Build both amounts with dimes and pennies, write each as a decimal and compare. Practice one 'who has more' money story a day for a week. Try the item again in a week.",
+      "ifNotYet": "Revisit g4-m10-l02, g4-m10-l03 and g4-m10-l05. Build both amounts with dimes and pennies, write each as a decimal and compare. Practice one 'who has more' money story a day for a week. Try the item again in a week.",
       "standards": ["4.NF.C.5", "4.NF.C.6", "4.NF.C.7"],
-      "lessons": ["g4-m10-l02", "g4-m10-l05"]
+      "lessons": ["g4-m10-l02", "g4-m10-l03", "g4-m10-l05"]
     }
   ]
 }

@@ -108,7 +108,7 @@
     },
     {
       "id": "g4-m09-check-m1",
-      "prompt": "Give your child paper pieces of 1/5. Say: 'Show 4 × 3/5 with the pieces. Write it as a multiple of 1/5. How many wholes does it fill, and how much is left over?'",
+      "prompt": "Give your child 15 paper pieces of 1/5, cut from 3 strips of the same length. Say: 'Show 4 × 3/5 with the pieces. Write it as a multiple of 1/5. How many wholes does it fill, and how much is left over?'",
       "lookFor": "4 groups of 3 fifths: 4 × 3/5 = 12 × 1/5 = 12/5, which fills 2 wholes with 2/5 left over.",
       "ifNotYet": "Revisit g4-m09-l01 and g4-m09-l03. Build one fraction a day from unit pieces, then one group product, for a week. Try the item again in a week.",
       "standards": ["4.NF.B.4.a", "4.NF.B.4.b"],
