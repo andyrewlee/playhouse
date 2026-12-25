@@ -131,8 +131,75 @@ const readyMinutes = (level: LevelId, track: ReadyTrack, day: number): number =>
 	const long = LONG_READY[level]?.[track] ?? READY_MINUTES
 	return typeof long === "number" ? long : (long[day - 1] ?? READY_MINUTES)
 }
-/** Grade 7 and 8 unit checks are 40 to 50 minutes of work, so they take two days. */
-const LONG_CHECKS: ReadonlySet<LevelId> = new Set<LevelId>(["g7", "g8"])
+/** Grade 6 to 8 unit checks are 40 to 50 minutes of work, so they take two days. */
+const LONG_CHECKS: ReadonlySet<LevelId> = new Set<LevelId>(["g6", "g7", "g8"])
+/**
+ * The minutes of each sitting of the checks that take longer or shorter than their grade's others, as the
+ * unit's own check says ("How to run the check"). Each sitting is a day in the plan.
+ */
+const CHECK_SITTINGS: Readonly<Record<string, readonly number[]>> = {
+	"g1-l01": [15, 15],
+	"g1-w01": [20, 20],
+	"g1-w02": [20, 20],
+	"g2-l01": [15, 15],
+	"g2-w01": [20, 20, 20],
+	"g2-w02": [20, 20, 20],
+	"g3-l01": [25, 25, 25],
+	"g3-r01": [20, 20],
+	"g3-r02": [30, 30, 45],
+	"g3-s03": [35],
+	"g3-s04": [35],
+	"g3-w01": [30, 30, 30, 30],
+	"g3-w02": [30, 30, 30, 30],
+	"g3-w03": [30, 30, 60],
+	"g4-l01": [15, 15, 15],
+	"g4-m06": [35],
+	"g4-r01": [25, 25],
+	"g4-r02": [25, 25, 45],
+	"g4-s01": [40],
+	"g4-s04": [35],
+	"g4-w01": [30, 30, 30, 30],
+	"g4-w02": [30, 30, 30, 30],
+	"g4-w03": [30, 30, 30, 60],
+	"g5-l01": [20, 20, 20],
+	"g5-m06": [40],
+	"g5-m08": [40],
+	"g5-m10": [35],
+	"g5-r01": [25, 25],
+	"g5-r02": [25, 25, 45],
+	"g5-s01": [35],
+	"g5-s02": [35],
+	"g5-s03": [40],
+	"g5-s04": [40],
+	"g5-w01": [30, 30, 30, 30],
+	"g5-w02": [30, 30, 30, 30],
+	"g5-w03": [30, 30, 30, 70],
+	"g6-l01": [15, 15, 15],
+	"g6-l02": [15, 15],
+	"g6-r01": [35, 35],
+	"g6-r02": [30, 30, 45],
+	"g6-w01": [35, 35, 35, 35, 35],
+	"g6-w02": [40, 40, 40, 40],
+	"g6-w03": [40, 40, 40, 80],
+	"g7-l02": [15, 15, 15],
+	"g7-r01": [40, 40],
+	"g7-r02": [40, 60, 40, 40],
+	"g7-r03": [45, 45],
+	"g7-w01": [35, 35, 35, 35, 35],
+	"g7-w02": [40, 40, 40, 40],
+	"g7-w03": [40, 40, 40, 80],
+	"g8-l01": [15, 15, 15],
+	"g8-l02": [15, 15],
+	"g8-r01": [40, 40],
+	"g8-r02": [40, 40, 45],
+	"g8-w01": [35, 35, 35, 35, 35],
+	"g8-w02": [40, 40, 40, 40],
+	"g8-w03": [40, 40, 40, 90],
+	"g8-w04": [40, 40, 40, 40],
+}
+/** Every sitting of a unit's check, in minutes. */
+const checkSittings = (unitId: string, minutes: number, days: number): readonly number[] =>
+	CHECK_SITTINGS[unitId] ?? Array.from({ length: days }, () => minutes)
 /** Before Kindergarten a check is a few games, and a sitting is short. */
 const PLAY_CHECK_MINUTES = 15
 
@@ -159,14 +226,14 @@ function stepsOf(
 		const rest = left.get(l.unitId)! - 1
 		left.set(l.unitId, rest)
 		if (rest === 0 && checked.has(l.unitId))
-			for (let day = 1; day <= checkDays; day++)
+			for (const [i, minutes] of checkSittings(l.unitId, checkMinutes, checkDays).entries())
 				steps.push({
-					key: `${l.unitId}:check${day > 1 ? `-${day}` : ""}`,
+					key: `${l.unitId}:check${i > 0 ? `-${i + 1}` : ""}`,
 					track,
 					unitId: l.unitId,
-					session: day,
-					sessions: checkDays,
-					minutes: checkMinutes,
+					session: i + 1,
+					sessions: checkSittings(l.unitId, checkMinutes, checkDays).length,
+					minutes,
 				})
 		return steps
 	})

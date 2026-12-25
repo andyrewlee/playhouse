@@ -168,9 +168,9 @@ describe("the year-end check", () => {
 		).toBe("Ready for Grade 4? The year-end check: English")
 	})
 
-	test("Grade 7 and 8 unit checks take two days, and others one", () => {
+	test("Grade 6 to 8 unit checks take two days, longer ones as many as they say, and others one", () => {
 		for (const [id, days] of [
-			["g6", 1],
+			["g6", 2],
 			["g7", 2],
 			["g8", 2],
 		] as const) {
@@ -179,6 +179,10 @@ describe("the year-end check", () => {
 			const checks = steps.filter((s) => s.unitId === unit && !s.lessonId && !s.ready)
 			expect(checks.map((s) => s.key)).toEqual([`${unit}:check`, `${unit}:check-2`].slice(0, days))
 		}
+		const talking = tracksOf(level("g4"))
+			.flatMap((t) => t.steps)
+			.filter((s) => s.unitId === "g4-w03" && !s.lessonId && !s.ready)
+		expect(talking.map((s) => s.minutes)).toEqual([30, 30, 30, 60])
 	})
 })
 

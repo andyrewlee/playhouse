@@ -2,8 +2,9 @@
 
 ## How to run the check
 
-Do the check after lesson 7, over five or six short sittings of about 30 to 40 minutes each. Writing whole pieces is tiring, so spread it out: for example, items 1 to 4 on one day, items 5 to 8 on the next, items 9 to 11 on a third, item 12 on a fourth, item 13 on a fifth, and items 14 to 16 with M1 and M2 on a sixth.
+Do the check after lesson 7, over five sittings of about 35 minutes each: items 1 to 4, then items 5 to 8, then items 9 to 11, and the last two for one new piece of writing. Writing whole pieces is tiring, so never ask for two on one day.
 
+- **Count what your child has already written.** Items 12 and 14 ask for a whole argument, and items 13, 15 and 16 for a whole informative piece. Look in the writing folder first. If your child wrote one of these in the unit mostly on their own, with a hint or two at most, score those items from it and don't ask for it again. Use the last two sittings for the kind you can't judge from the folder. If you need both, do the second a step a day in the daily writing time. M1 and M2 are extra: leave them out if your child has had enough.
 - **Before you start:** have lined paper, a pencil, index cards, colored pencils, a ruler, and the model pieces from lessons 2 and 4 (Ridgeview Middle School Should Start at 8:30 and Volcanoes: How Earth Builds Mountains of Fire) ready. For item 4, have a nonfiction book or credible website about earthquakes. Before items 12 and 13, help your child find one or two credible sources on topics they choose. Read the items below yourself.
 - **Your child writes on their own.** Spelling the best they can is fine; you are checking the parts of each piece and how they fit together. If you can't read a word, ask your child to read it to you.
 - **Some items build on others.** Item 14 finishes the argument from item 12, and items 15 and 16 revise the informative piece from item 13. Keep those pieces in the writing folder.

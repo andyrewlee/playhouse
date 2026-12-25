@@ -2,8 +2,9 @@
 
 ## How to run the check
 
-Do the check after lesson 7, over about eight sittings of 30 to 45 minutes each. Writing whole pieces is tiring, so spread it out: for example, items 1 and 2 on one day, items 3 and 4 on the next, then items 5 to 8, items 9 to 11, item 12, item 13, items 14 and 15, and last item 16 with M1 and M2.
+Do the check after lesson 7, over five sittings of about 35 minutes each: items 1 to 4, then items 5 to 8, then items 9 to 11, and the last two for one new piece of writing. Writing whole pieces is tiring, so never ask for two on one day.
 
+- **Count what your child has already written.** Items 12 and 14 ask for a whole argument, and items 13, 15 and 16 for a whole informative piece. Look in the writing folder first. If your child wrote one of these in the unit mostly on their own, with a hint or two at most, score those items from it and don't ask for it again. Use the last two sittings for the kind you can't judge from the folder. If you need both, do the second a step a day in the daily writing time. M1 and M2 are extra: leave them out if your child has had enough.
 - **Before you start:** have lined paper, a pencil, index cards, colored pencils, a ruler, and the model pieces from lessons 2 and 5 (Every Seventh Grader Should Learn CPR and Letters That Changed the World) ready. For item 4, have a nonfiction book or credible website about lightning. Before items 12 and 13, help your child find one or two credible sources on topics they choose. Read the items below yourself.
 - **Your child writes on their own.** Spelling the best they can is fine; you are checking the parts of each piece and how they fit together. If you can't read a word, ask your child to read it to you.
 - **Some items build on others.** Item 14 finishes the argument from item 12, and items 15 and 16 revise the informative piece from item 13. Keep those pieces in the writing folder.

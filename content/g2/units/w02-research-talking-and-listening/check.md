@@ -2,8 +2,9 @@
 
 ## How to run the check
 
-Do the check after lesson 6, over four short sittings of about 15 to 20 minutes each. Most items are spoken, so they fit easily into the day: items 1 and 14 work best at a meal with family, item 13 needs half an hour of waiting in between looks, and the rest work at the table. For example, do items 1 to 5 on one day, items 6, 7, 9 and 10 on the next, item 8 on a third with M2 just before the writing, and items 11, 12 and M1 on a fourth. Fit in items 13 and 14 on any of those days.
+Do the check after lesson 6, over three short sittings of 15 to 20 minutes each: items 3 to 6, then items 8 and 9, then items 7, 10, 11 and 12. The rest happen in real talks and outside.
 
+- **Count what you have already seen.** Items 1 and 14 are family talks: watch for them at a meal, and score them from a talk you have already had if your child kept the rules without help. Item 2 is telling a story about something that happened. Item 13 is the ice cube test, which fits any sunny day. M1 and M2 are extra: leave them out if your child has had enough.
 - **Before you start:** have a talking object, paper, crayons, a pencil, two plates and two ice cubes, and a phone or tablet for recording ready, and read the items below yourself. Items 3, 4, 8, 9 and 10 have short texts for you to read aloud. If there are only two of you, a stuffed animal you voice can be the third talker in items 1, 14 and M2.
 - **Your child answers out loud.** Only items 7, 8, 11, 13 and M1 involve drawing, recording or writing, and sound spelling is fine.
 - **Ask each item once.** You may repeat it once, or read a text again if your child asks; asking to hear it again is a good listening move. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.

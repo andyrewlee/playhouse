@@ -2,8 +2,9 @@
 
 ## How to run the check
 
-Do the check after lesson 6, over about seven short sittings of 15 to 20 minutes each. Writing a whole piece is tiring, so ask for only one a day: items 1 and 10, then 2 and 9, then 3 and 4, then 5, then 6 and 7, then 8 and M1, and M2 last.
+Do the check after lesson 6, over three short sittings of 15 to 20 minutes each: items 7 to 10, then items 3 and 4, then one piece you haven't seen your child write on their own.
 
+- **Count what your child has already written.** Items 1 and 6 ask for a whole opinion piece, items 2 and 5 for an informative piece, written and then typed, and items 3 and 4 for a true story, written and then changed after a question. Look in the writing folder first. If your child wrote one of these in the unit mostly on their own, score the item from it and don't ask for it again. If more than one is missing, ask for one a day in the daily writing time. M1 and M2 are extra: leave them out if your child has had enough.
 - **Before you start:** have lined paper, a pencil, a colored pencil, the editing checklist card, a book your child has read, and the computer or tablet with a simple writing program ready. Read the items below yourself.
 - **Your child writes on their own.** Spelling the best they can is fine on items 1, 2, 3, 6, 7 and 8; you are checking the parts of each piece. Spelling counts on item 9, which is an editing item. If you can't read a word, ask your child to read it to you.
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.

@@ -802,7 +802,9 @@ function NowPart(h: H, b: Block, name: string, review: ReviewNow, playedIds: Rea
 				.children(
 					step.ready && step.sessions > 1
 						? `See what stuck from the whole year. Ask only the ${READY_ASKS[step.track] ?? "reading, writing and language"} questions, split over ${step.sessions} days, and don't help. The page shows them a day at a time. Your answers are kept as you go.`
-						: "See what stuck. Ask the questions as they are written, and don't help. What your child misses tells you what to go back to.",
+						: step.sessions > 1
+							? `See what stuck: sitting ${step.session} of ${step.sessions}. "How to run it" says which questions to ask in each sitting, and what you can count from work already done. Don't help. What your child misses tells you what to go back to.`
+							: "See what stuck. Ask the questions as they are written, and don't help. What your child misses tells you what to go back to.",
 				),
 			sx(h.div, undefined, ps.actions, styles.actions)
 				.key("actions")
@@ -815,6 +817,9 @@ function NowPart(h: H, b: Block, name: string, review: ReviewNow, playedIds: Rea
 							emphasis: "solid",
 						},
 					),
+					step.ready
+						? null
+						: pageButton(h, "How to run it", `unit/${encodeURIComponent(step.unitId)}?at=check`),
 				),
 		]
 	const needs = needsFor(lesson, name)

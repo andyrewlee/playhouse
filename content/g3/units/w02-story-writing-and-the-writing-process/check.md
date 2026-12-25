@@ -2,8 +2,9 @@
 
 ## How to run the check
 
-Do the check after lesson 6, over about two weeks, in eight sittings of about 30 minutes each. Writing and revising a whole story is tiring, so spread it out: for example, items 1 and 2 on one day, items 3 and 4 on the next, then items 5, 6 and 8, then item 7, then items 9 and 10, then items 11 and 12, then items 13 and M1, and M2 last. Item 14 takes two or three days more by design.
+Do the check after lesson 6, over four sittings of about 30 minutes each: items 1 and 2, then items 3 and 4, then items 6, 8 and 11, then items 5, 12 and 13. The other items follow one whole story from draft to finished copy, and most families can score them from a story that is already written.
 
+- **Count what your child has already written.** Items 7, 9, 10 and 14 ask for a whole story: drafted, finished, revised and made ready to share. Look in the writing folder first. If your child took a story that far in the unit mostly on their own, with a hint or two at most, score these items from it and don't ask for another. If not, let them write the story they plan in item 1, a step a day in the daily writing time over about two weeks: items 7, 9 and 10, then 14. M1 and M2 are extra: leave them out if your child has had enough.
 - **Before you start:** have lined paper, a pencil, two colored pencils, the ARMS and CUPS cards, the time phrase cards, the TAP cards, the story starter jar, a timer, a copy of The Night the Lights Went Out from lesson 1, and the computer or tablet with a simple writing program ready. Read the items below yourself.
 - **Your child writes on their own.** Spelling the best they can is fine on items 1 to 4, 6 to 9, 12 and M1; you are checking the parts of each story and how they fit together. Spelling, capitals and punctuation count on items 10 and 11, which are editing items. If you can't read a word, ask your child to read it to you.
 - **Some items build on others.** Items 1, 7, 9, 10 and 14 take one story from plan to draft to ending to revision to published book. Keep every piece in the writing folder.

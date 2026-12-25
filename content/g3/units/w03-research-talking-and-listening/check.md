@@ -2,8 +2,9 @@
 
 ## How to run the check
 
-Do the check after lesson 7, over two or three weeks, in short sittings of about 20 to 30 minutes each. Many items happen in real discussions and talks, so fold them into your days: a discussion at dinner, a talk after lunch, a recording on the weekend. For example, items 1 to 4 on one day, items 5, 7, 8 and 9 on the next, item 6 over two or three days, items 10 and 11 on another day, item 12 over two or three days, items 13, 14 and 15 on days when a third person is there, and items 16, M1 and M2 on the last.
+Do the check after lesson 7, over two sittings of about 30 minutes and a third of about an hour: items 1, 3 and 9, then item 7 with M2, then M3. The other items happen in real talks, and you can score most of them from what your child has already done.
 
+- **Count what you have already seen.** Score these from the unit if your child did them without help from you, and don't ask for them twice. Items 6 and 12: the research project from lessons 1 and 2. Item 4: the report from lesson 6. Items 10 and 16: the recording from lesson 7. Items 2, 5, 8, 11, 13, 14 and 15: family discussions. Watch for these at dinner, during the unit and in the weeks after it, a talk at a time. One good talk can settle two or three. Only if the unit left you unsure, ask for the item as it is written. M1 is extra: leave it out if your child has had enough.
 - **Before you start:** read the items below yourself. Have index cards, a pencil, three sheets of paper for category mats, a short story or article for item 8 and another for item 13, a recording device, drawing paper and your child's research report and note cards from lessons 2 and 6.
 - **Some items need other people.** Items 13 and 15 go best with a third person, such as a sibling, a grandparent on a video call or a family friend.
 - **Some items build on others.** Item M1 uses the octopus notes from item 1, and item 16 uses the research report. Keep them in the folder.
@@ -11,7 +12,7 @@ Do the check after lesson 7, over two or three weeks, in short sittings of about
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
 - **Don't say "wrong".** Say "Thanks!" or "I liked how you..." after each item.
 - **Scoring:** each item is Got it, With help, or Not yet. A standard is secure when both of its items are Got it. Item 7 and items 12 to 16 each count for two standards. The three mixed items at the end (M1, M2 and M3) put skills from two lessons together; they don't count toward any one standard.
-- **M3 needs a day of its own.** Your child reads two new texts and writes a whole piece from them alone, in one sitting of about an hour. It is practice for English day 5 of the readiness check at the end of the year. That check has a scoring guide with three samples, and you can use it here too. The year-end task is a different kind of writing, so score this piece on its order, its facts and its sentences, and leave the side or the opinion out where it doesn't fit. If an hour is too long, stop, and finish the next day. The scores still count, and the time tells you what to practice.
+- **M3 needs a day of its own.** Your child reads two new texts and writes a whole piece from them alone, in one sitting of about an hour. It is practice for English day 4 of the readiness check at the end of the year. That check has a scoring guide with three samples, and you can use it here too. The year-end task is a different kind of writing, so score this piece on its order, its facts and its sentences, and leave the side or the opinion out where it doesn't fit. If an hour is too long, stop, and finish the next day. The scores still count, and the time tells you what to practice.
 - **Stop rule:** stop as soon as your child is tired or upset, and finish another day. The scores still count.
 
 ## The check
