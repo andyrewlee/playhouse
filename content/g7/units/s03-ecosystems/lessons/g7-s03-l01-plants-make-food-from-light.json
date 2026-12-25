@@ -64,77 +64,87 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "A leaf builds food out of things you can't see. Let's see what you remember.", "show": [{ "text": "air" }, { "text": "water" }, { "text": "light" }] },
       {
         "type": "sort",
-        "say": "In photosynthesis, what goes in and what comes out?",
-        "bins": [{ "text": "Goes in" }, { "text": "Comes out" }],
+        "say": "Where does each thing come from, or go, in photosynthesis?",
+        "bins": [{"text": "Comes in from the air"}, {"text": "Comes up from the roots"}, {"text": "Goes out to the air"}, {"text": "Stays and builds the plant"}],
         "items": [
-          { "text": "carbon dioxide", "bin": 0 },
-          { "text": "oxygen", "bin": 1 },
-          { "text": "water", "bin": 0 },
-          { "text": "sugar", "bin": 1 }
+          {"text": "carbon dioxide", "bin": 0},
+          {"text": "water", "bin": 1},
+          {"text": "minerals", "bin": 1},
+          {"text": "oxygen", "bin": 2},
+          {"text": "sugar", "bin": 3},
+          {"text": "the carbon in wood", "bin": 3}
         ],
-        "hints": ["What does the plant build, and what does it build from?", "It's cellular respiration run backward."]
+        "hints": [
+          "Which gas does a leaf take in, and which is left over?",
+          "What does a plant do with the sugar it doesn't use for energy?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Where does most of the weight of a big tree come from?",
-        "options": [
-          { "text": "Soil that the roots ate" },
-          { "text": "Carbon dioxide and water" },
-          { "text": "Sunlight that turned into wood" }
-        ],
-        "answer": 1,
-        "hints": ["Is there a deep hole under a big tree?", "Light gives energy, not stuff. Which answer gives the atoms?"]
-      },
-      {
-        "type": "choose",
-        "say": "Sunken leaf circles rise in bright light. Why?",
-        "options": [
-          { "text": "Light pushes them up" },
-          { "text": "Warm water makes everything float" },
-          { "text": "Oxygen they make builds up inside" }
-        ],
+        "say": "A 5-pound willow grows for years in a pot. The tree gains more than 160 pounds, and the soil loses 2 ounces. What does this rule out?",
+        "options": [{"text": "That the tree needed water"}, {"text": "That the tree needed light"}, {"text": "That the tree is built mostly from soil"}, {"text": "That the tree took in minerals"}],
         "answer": 2,
-        "hints": ["What did you see on their edges just before they rose?", "A gas takes up space inside the leaf, like a tiny life jacket."]
+        "hints": [
+          "How much did the soil lose, compared with what the tree gained?",
+          "Where else could that much stuff have come from?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What does a plant use for energy at midnight?",
-        "options": [
-          { "text": "Sugar that it made earlier" },
-          { "text": "Moonlight" },
-          { "text": "Nothing, it switches off" }
-        ],
-        "answer": 0,
-        "hints": ["Do plant cells have mitochondria?", "It uses its savings from the day."]
-      },
-      {
-        "type": "choose",
-        "say": "Priestley's mint mended the air on some days and not on others. What was he not controlling?",
-        "options": [
-          { "text": "The color of the jar" },
-          { "text": "The light" },
-          { "text": "The kind of mouse" }
-        ],
+        "say": "Leaf circles under a lamp float, and those in a cupboard don't. A friend says, \"The lamp's heat did it.\" Which extra glass tests that?",
+        "options": [{"text": "One under the lamp with twice as many circles"}, {"text": "One wrapped in foil, right next to the lamp"}, {"text": "One in the cupboard with cold water"}, {"text": "One under the lamp with no circles"}],
         "answer": 1,
-        "hints": ["What does a leaf need besides air and water?", "Think of a sunny window and a dim corner."]
+        "hints": [
+          "Which glass would get the heat but not the light?",
+          "If those circles rose too, what would you have to believe?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Where is the sun's energy after photosynthesis?",
-        "options": [
-          { "text": "Stored in the sugar" },
-          { "text": "In the oxygen bubble as light" },
-          { "text": "In the soil" }
-        ],
-        "answer": 0,
-        "hints": ["What did you eat today that a plant had made?", "It's stored in how the sugar's atoms are arranged, ready for when it reacts with oxygen."]
+        "say": "Floating circles are moved into the dark. After an hour most have sunk again. Why?",
+        "options": [{"text": "The dark made them heavy."}, {"text": "Oxygen turned into light."}, {"text": "Their chloroplasts made more water."}, {"text": "Their cells used up the oxygen to get energy from sugar."}],
+        "answer": 3,
+        "hints": [
+          "What do leaf cells need, day and night?",
+          "Which gas does cellular respiration use?"
+        ]
       },
-      { "type": "done", "say": "You know how a leaf turns air into food!", "offscreen": "Pick one food from today and trace it back to a green leaf." }
+      {
+        "type": "choose",
+        "say": "6 carbon dioxide and 6 water make 1 sugar, which has 6 oxygen atoms. How many oxygen molecules, of 2 atoms each, are left over?",
+        "options": [{"text": "3"}, {"text": "12"}, {"text": "6"}, {"text": "18"}],
+        "answer": 2,
+        "hints": [
+          "How many oxygen atoms are in 6 carbon dioxide and 6 water?",
+          "After the sugar takes its share, how many pairs can you make?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Priestley's mint mended the air on some days and not on others. What should a scientist think first?",
+        "options": [{"text": "Something was different on those days, and nobody has noticed it yet."}, {"text": "The good days prove it, so forget the bad ones."}, {"text": "Mint can't really mend air."}, {"text": "The candle was broken."}],
+        "answer": 0,
+        "hints": [
+          "Did he do anything different on purpose?",
+          "What could change from day to day beside a window?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Fertilizer has minerals but no sugar. Why does a plant with plenty of it still die in a dark room?",
+        "options": [{"text": "It gets too much energy from the minerals."}, {"text": "Its roots can't work without light."}, {"text": "Fertilizer works only in the sun."}, {"text": "Minerals can't give it energy, and it can't make sugar."}],
+        "answer": 3,
+        "hints": [
+          "Where does a plant's energy come from to begin with?",
+          "What are minerals to a plant: fuel, or small parts it needs?"
+        ]
+      },
+      {"type": "done", "say": "You know how a leaf turns air into food.", "offscreen": "Pick one food from today and trace it back to a green leaf."}
     ]
   }
 }

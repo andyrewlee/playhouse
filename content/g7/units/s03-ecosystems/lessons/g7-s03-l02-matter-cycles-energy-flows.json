@@ -61,74 +61,91 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "Matter and energy both move through an ecosystem, but not in the same way.", "show": [{ "text": "matter goes around" }, { "text": "energy goes through" }] },
       {
+        "type": "choose",
+        "say": "Plants in a field store 30,000 units of energy. Crickets eat the plants, and shrews eat the crickets. About how much energy is stored in the shrews?",
+        "options": [{"text": "27,000 units"}, {"text": "300 units"}, {"text": "3,000 units"}, {"text": "30 units"}],
+        "answer": 1,
+        "hints": [
+          "How many times is the energy passed on before it reaches the shrews?",
+          "What fraction is passed on each time?"
+        ]
+      },
+      {
         "type": "sort",
-        "say": "Is it used again and again, or does it need to come in fresh?",
-        "bins": [{ "text": "Used again" }, { "text": "Must come in fresh" }],
+        "say": "Is it a story about matter or about energy?",
+        "bins": [{"text": "Matter"}, {"text": "Energy"}],
         "items": [
-          { "text": "carbon atoms", "bin": 0 },
-          { "text": "energy from light", "bin": 1 },
-          { "text": "water", "bin": 0 },
-          { "text": "minerals", "bin": 0 }
+          {"text": "Goes from air to grass to deer and back to air", "bin": 0},
+          {"text": "Is freed from a dead log for plants to use", "bin": 0},
+          {"text": "Leaves every living thing as heat", "bin": 1},
+          {"text": "Has to come in fresh from the sun", "bin": 1},
+          {"text": "Shrinks at each step up a food chain", "bin": 1}
         ],
-        "hints": ["Which of these is made of atoms?", "Only one of them leaves as heat and can't be used by plants again."]
+        "hints": [
+          "Is something made of atoms moving around?",
+          "Can plants use it again after it leaves?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Plants store 2,000 units of energy. About how much ends up stored in the deer that eat them?",
-        "options": [{ "text": "2,000" }, { "text": "1,000" }, { "text": "200" }],
-        "answer": 2,
-        "hints": ["What fraction went up at each pour?", "Find one tenth of 2,000."]
-      },
-      {
-        "type": "choose",
-        "say": "Why are there far fewer wolves than deer in a forest?",
-        "options": [
-          { "text": "Only a small part of the deer's energy is left for wolves" },
-          { "text": "Wolves don't like company" },
-          { "text": "Deer have more energy because they run faster" }
-        ],
+        "say": "\"The fox dies, and its energy goes back to the plants through the soil.\" What is the best correction?",
+        "options": [{"text": "Its atoms can go back, but decomposers use the energy and it leaves as heat."}, {"text": "Nothing goes back to the plants."}, {"text": "Its energy goes back, but its atoms are lost."}, {"text": "The energy waits in the soil until spring."}],
         "answer": 0,
-        "hints": ["How much was in the glass by the third pour?", "Each deer uses most of its energy just to live."]
+        "hints": [
+          "What do decomposers live on?",
+          "Can a leaf use warm soil to make sugar?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A sealed jar of moss and tiny insects lives for years on a windowsill. What crosses the glass?",
+        "options": [{"text": "Nothing at all"}, {"text": "Oxygen in, and carbon dioxide out"}, {"text": "Light in, and heat out"}, {"text": "Water in, and heat out"}],
+        "answer": 2,
+        "hints": [
+          "What can pass through closed glass?",
+          "Which does the moss need fresh every day: atoms or energy?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put one carbon atom's trip in order.",
+        "say": "Trace one carbon atom.",
         "items": [
-          { "text": "In the air" },
-          { "text": "Built into a leaf" },
-          { "text": "Eaten by a caterpillar" },
-          { "text": "In a fungus on the dead caterpillar" },
-          { "text": "Breathed out into the air" }
+          {"text": "It is in carbon dioxide in the air."},
+          {"text": "It is in the sugar of an oak leaf."},
+          {"text": "It is in a caterpillar."},
+          {"text": "It is in a fungus on the dead caterpillar."},
+          {"text": "It is in carbon dioxide again."}
         ],
-        "hints": ["How does carbon get into living things to begin with?", "Decomposers get their turn after something dies."]
+        "hints": [
+          "What puts carbon from the air into a living thing?",
+          "Which comes first: being eaten alive, or rotting?"
+        ]
       },
       {
         "type": "choose",
-        "say": "All the decomposers in a forest stop working. What happens first?",
-        "options": [
-          { "text": "Plants get more light" },
-          { "text": "Dead leaves and wood pile up, with their atoms locked inside" },
-          { "text": "The atoms in dead things vanish" }
-        ],
+        "say": "On the dark sea floor, worms live on a dead whale's bones. A friend says, \"This food web doesn't need the sun.\" What is the best answer?",
+        "options": [{"text": "True. There is no light down there."}, {"text": "The whale's fat was built from food that began with sunlight near the surface."}, {"text": "True. The worms make their own food from cold water."}, {"text": "The sun shines through the water to the bones."}],
         "answer": 1,
-        "hints": ["Who usually breaks down dead leaves?", "Think of the round when no beans could leave."]
+        "hints": [
+          "What did the whale eat? What did that eat?",
+          "Go back step by step. Where does the chain begin?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A whale's body feeds life on the dark sea floor. Where did that energy come from to begin with?",
-        "options": [
-          { "text": "The cold water" },
-          { "text": "The whale made it" },
-          { "text": "Sunlight, stored by tiny drifting plants" }
-        ],
-        "answer": 2,
-        "hints": ["What did the whale eat, and what did that eat?", "Go back step by step until you reach something that makes its own food."]
+        "say": "Decomposers stop working, but the sun shines as before. What will plants run short of in the end?",
+        "options": [{"text": "Energy"}, {"text": "Heat"}, {"text": "Space in the sky"}, {"text": "Atoms, such as the carbon and minerals locked in dead things"}],
+        "answer": 3,
+        "hints": [
+          "What do decomposers put back?",
+          "Which kind of supply still arrives every morning?"
+        ]
       },
-      { "type": "done", "say": "You can tell matter and energy apart in any ecosystem!", "offscreen": "Find something rotting outdoors. Say where its atoms are going and where its energy is going." }
+      {"type": "done", "say": "You can tell matter and energy apart in any ecosystem.", "offscreen": "Find something rotting outdoors. Say where its atoms are going and where its energy is going."}
     ]
   }
 }

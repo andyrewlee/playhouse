@@ -62,74 +62,87 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "What decides how many animals can live in a place? Let's think it through.", "show": [{ "text": "food" }, { "text": "water" }, { "text": "space" }] },
       {
         "type": "choose",
-        "say": "Mice in a barn increase for a year, then stay at about 30. There are no cats. What is the best explanation?",
-        "options": [
-          { "text": "They decided that 30 was enough" },
-          { "text": "Food or space can't support more than about 30" },
-          { "text": "Mice only live for one year" }
-        ],
-        "answer": 1,
-        "hints": ["What happened on the plate when there were 10 mice?", "Is there anything that all the mice need and that can run out?"]
+        "say": "A meadow gives 60 beans a season. Each mouse needs 3. Voles eat 24 of the beans first. How many mice can live there for a long time?",
+        "options": [{"text": "8"}, {"text": "20"}, {"text": "12"}, {"text": "36"}],
+        "answer": 2,
+        "hints": [
+          "How many beans are left after the voles have eaten?",
+          "How many mice can share what is left?"
+        ]
       },
       {
         "type": "sort",
         "say": "Which pattern is it?",
-        "bins": [{ "text": "Competition" }, { "text": "Predation" }, { "text": "Mutualism" }],
+        "bins": [{"text": "Competition"}, {"text": "One eats the other"}, {"text": "Both gain"}],
         "items": [
-          { "text": "two trees shading each other", "bin": 0 },
-          { "text": "an owl and a mouse", "bin": 1 },
-          { "text": "a bee and a flower", "bin": 2 },
-          { "text": "hyenas and lions after one zebra", "bin": 0 },
-          { "text": "a cleaner fish and a big fish", "bin": 2 }
+          {"text": "Two seedlings in one patch of light", "bin": 0},
+          {"text": "Hawks and owls hunting the same mice", "bin": 0},
+          {"text": "A tick on a moose", "bin": 1},
+          {"text": "A snail on a lettuce leaf", "bin": 1},
+          {"text": "A bee on a clover flower", "bin": 2},
+          {"text": "Ants that guard the tree that feeds them", "bin": 2}
         ],
-        "hints": ["Ask of each one: who does better, and who does worse?", "Both worse is competition. One better and one worse is predation. Both better is mutualism."]
+        "hints": [
+          "Ask of each partner: better off, or worse off?",
+          "Do they both want the same thing, or does one feed on the other?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A meadow makes 45 units of food. Each vole needs 3. What is the carrying capacity for voles?",
-        "options": [{ "text": "15" }, { "text": "42" }, { "text": "135" }],
+        "say": "Moose fell from 2,400 to 500 in two years. There were about 24 wolves. Why do scientists doubt that wolves were the main cause?",
+        "options": [{"text": "Each wolf would have had to kill about 80 moose."}, {"text": "Wolves don't eat moose."}, {"text": "The counts were taken in winter."}, {"text": "The number of wolves fell too."}],
         "answer": 0,
-        "hints": ["How many threes are in 45?", "Each vole takes 3, so share 45 into threes."]
+        "hints": [
+          "How many moose were lost?",
+          "What would each wolf's share of that be?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A new kind of squirrel moves in and eats the same nuts. It never touches the old kind. What will happen to the old kind?",
-        "options": [
-          { "text": "Nothing, because nobody is hurt" },
-          { "text": "Their number will go up, because they have company" },
-          { "text": "Their number may fall, because there are fewer nuts for them" }
-        ],
-        "answer": 2,
-        "hints": ["Think of the voles in the meadow.", "What did the voles take away from the mice?"]
+        "say": "Moose numbers rise for ten years, and the young fir trees nearly vanish. What is most likely next?",
+        "options": [{"text": "The moose keep rising, because they are used to winning."}, {"text": "The moose level off at once and stay there."}, {"text": "The wolves turn to eating fir trees."}, {"text": "The moose fall, because too many share too little food."}],
+        "answer": 3,
+        "hints": [
+          "What do the moose need in winter?",
+          "Can a place support any number it has once held?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Moose fell from 2,400 to 500 in two years. There were only about 24 wolves. What does that tell you?",
-        "options": [
-          { "text": "The wolves ate all of them" },
-          { "text": "Something else, such as hunger and a hard winter, must have mattered" },
-          { "text": "The counts must be made up" }
-        ],
+        "say": "A pond's fish have leveled off at 200. Someone doubles the food, but the number of fish soon stops at 260. What is the best explanation?",
+        "options": [{"text": "Fish can count to 260."}, {"text": "Something else, such as oxygen or space, is now running short."}, {"text": "Food never mattered."}, {"text": "The extra food was poison."}],
         "answer": 1,
-        "hints": ["How many moose would each wolf have had to eat?", "It would be about 80 moose for each wolf in two years. What else can kill moose?"]
+        "hints": [
+          "Did the food make any difference?",
+          "What else does every fish in the pond need?"
+        ]
       },
       {
         "type": "choose",
-        "say": "In a coral reef and in a forest, which is the same?",
-        "options": [
-          { "text": "The kinds of animals" },
-          { "text": "The amount of water" },
-          { "text": "The patterns, such as competing, hunting and helping" }
-        ],
-        "answer": 2,
-        "hints": ["Cover up the names. What's left?", "Pluses and minuses look the same wherever you go."]
+        "say": "Wolves went up and moose went down in the same two years. What would help most to show whether the wolves were the cause?",
+        "options": [{"text": "A count of how many dead moose had been killed by wolves"}, {"text": "One more photo of a wolf"}, {"text": "A count of the visitors to the island"}, {"text": "A longer name for the pattern"}],
+        "answer": 0,
+        "hints": [
+          "What else could have killed moose in those years?",
+          "Which evidence would tell the causes apart?"
+        ]
       },
-      { "type": "done", "say": "You can read a population like a scientist!", "offscreen": "Watch one patch of grass or one tree for five minutes. Find one pair that competes and one that helps each other." }
+      {
+        "type": "choose",
+        "say": "A coral reef and an oak wood share no species at all. What could a scientist who knows one well predict about the other?",
+        "options": [{"text": "Which animals live there"}, {"text": "How cold it gets"}, {"text": "That some living things compete, some eat others and some help each other"}, {"text": "Nothing, because the places are too different"}],
+        "answer": 2,
+        "hints": [
+          "Cover the names of the animals. What is left?",
+          "Do all living things need resources that can run short?"
+        ]
+      },
+      {"type": "done", "say": "You can read a population like a scientist.", "offscreen": "Watch one patch of grass or one tree for five minutes. Find one pair that competes and one that helps each other."}
     ]
   }
 }

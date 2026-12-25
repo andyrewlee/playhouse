@@ -63,77 +63,91 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "Take away one piece of an ecosystem, and the change can travel a long way.", "show": [{ "text": "otter" }, { "text": "urchin" }, { "text": "kelp" }, { "text": "fish" }] },
       {
         "type": "order",
-        "say": "Sea otters vanish from a bay. What happens, in order?",
+        "say": "Killer whales begin to eat sea otters. Trace what follows.",
         "items": [
-          { "text": "Fewer urchins get eaten" },
-          { "text": "Urchins multiply" },
-          { "text": "Kelp is eaten away" },
-          { "text": "Fish lose their shelter" }
+          {"text": "There are fewer otters."},
+          {"text": "Fewer urchins are eaten, so they multiply."},
+          {"text": "Urchins chew through the kelp."},
+          {"text": "Fish lose their shelter."}
         ],
-        "hints": ["What do otters eat?", "Go one link at a time: otter, urchin, kelp, fish."]
+        "hints": [
+          "What do otters eat?",
+          "Who eats kelp, and who hides in it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Rain falls on a bare hill and on a grassy hill. What reaches the stream from the bare one?",
-        "options": [
-          { "text": "Muddy water, and usually more of it" },
-          { "text": "Clear water, and less of it" },
-          { "text": "The same as from the grassy hill" }
-        ],
-        "answer": 0,
-        "hints": ["What holds the soil in place on the grassy hill?", "With no roots or leaves, water runs off fast and carries soil along."]
+        "say": "Otters vanished from an open bay but stayed the same in a lagoon that killer whales couldn't enter. Why is the lagoon so useful to scientists?",
+        "options": [{"text": "It is a safer place to swim."}, {"text": "It is like the bay except for the whales, so it works as a comparison."}, {"text": "It has more urchins."}, {"text": "It proves that disease killed the otters."}],
+        "answer": 1,
+        "hints": [
+          "What was the same in both places?",
+          "What was the one big difference?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In five years otters fell from 100 to 24, and urchins rose from 20 to 160 per square meter. How many times as many urchins were there?",
+        "options": [{"text": "4 times"}, {"text": "76 times"}, {"text": "140 times"}, {"text": "8 times"}],
+        "answer": 3,
+        "hints": [
+          "Which two numbers are about urchins?",
+          "What do you multiply the first one by to get the second?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Choosing a plan to save a wetland: is it a criterion or a constraint?",
-        "bins": [{ "text": "Criterion: it must do this" }, { "text": "Constraint: a limit" }],
+        "say": "A town wants to stop mud from reaching its lake. Sort its list.",
+        "bins": [{"text": "Criterion"}, {"text": "Constraint"}, {"text": "Neither, just an idea to try"}],
         "items": [
-          { "text": "Keeps the water clean", "bin": 0 },
-          { "text": "No more than 5,000 dollars", "bin": 1 },
-          { "text": "Gives frogs a home", "bin": 0 },
-          { "text": "Finished before winter", "bin": 1 }
+          {"text": "The water must be clear enough to see 2 meters down.", "bin": 0},
+          {"text": "Birds must be able to nest there.", "bin": 0},
+          {"text": "No more than 50,000 dollars", "bin": 1},
+          {"text": "Finished before the spring rains", "bin": 1},
+          {"text": "Plant a strip of shrubs.", "bin": 2},
+          {"text": "Build a wall.", "bin": 2}
         ],
-        "hints": ["Is it a job to do, or a line you can't cross?", "Money and time are limits. Clean water and frogs are goals."]
+        "hints": [
+          "Is it something a good answer must do, or a line you can't cross?",
+          "Could you check it, or is it a way of getting there?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Farm A has one kind of bee. Farm B has ten kinds. A disease kills one kind of bee on each. Which farm is safer?",
-        "options": [
-          { "text": "Farm A, because it's simpler" },
-          { "text": "Both the same" },
-          { "text": "Farm B, because other bees can still do the job" }
-        ],
+        "say": "One rain tray lost 1 spoon of soil, and one lost 6. The second tray was also steeper. What can you say about the leaves that covered the first?",
+        "options": [{"text": "Leaves save 5 spoons of soil."}, {"text": "Leaves make no difference."}, {"text": "You can't tell, because the slope was different too."}, {"text": "Leaves work only on gentle slopes."}],
         "answer": 2,
-        "hints": ["How many kinds are left on each farm?", "Variety works like insurance."]
+        "hints": [
+          "How many things were different between the trays?",
+          "What would you have to keep the same?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Otters stayed in a lagoon that killer whales couldn't enter, but vanished from the bay next to it. Why is that good evidence?",
-        "options": [
-          { "text": "Lagoons are always better for otters" },
-          { "text": "The two places are alike except for the killer whales" },
-          { "text": "It proves that whales like bays" }
-        ],
-        "answer": 1,
-        "hints": ["What would a fair test keep the same?", "Same area, same weather, same years. What was different?"]
+        "say": "A crop has five kinds of pollinator. One dies out. When would this do the most harm?",
+        "options": [{"text": "When only that kind could reach into this flower"}, {"text": "When the other four visit the same flowers"}, {"text": "When the crop is grown in rows"}, {"text": "When the kind that died was the smallest"}],
+        "answer": 0,
+        "hints": [
+          "Who else can do the job?",
+          "What is variety good for in a bad year?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Two plans both clean the water. One is cheap and slow, the other is fast and costly. How should you choose?",
-        "options": [
-          { "text": "Always take the cheapest" },
-          { "text": "Always take the fastest" },
-          { "text": "Decide which criteria and limits matter most here, then compare" }
-        ],
-        "answer": 2,
-        "hints": ["Would every town choose the same way?", "What if the lake is dying this year? What if there's no money?"]
+        "say": "Divers clear urchins by hand, and kelp grows back in months. A year later the urchins are back. What does this suggest about the plan?",
+        "options": [{"text": "It doesn't work at all."}, {"text": "It works for good after one try."}, {"text": "Kelp attracts divers."}, {"text": "It works fast, but something has to keep the urchins down afterward."}],
+        "answer": 3,
+        "hints": [
+          "What did the plan do well?",
+          "What used to keep the urchins few?"
+        ]
       },
-      { "type": "done", "say": "You can follow a change through a whole ecosystem, and plan how to help!", "offscreen": "Find one thing outdoors that nature does for your neighborhood for free. What would it cost to replace?" }
+      {"type": "done", "say": "You can follow a change through a whole ecosystem, and plan how to help.", "offscreen": "Find one thing outdoors that nature does for your neighborhood for free. What would it cost to replace?"}
     ]
   }
 }
