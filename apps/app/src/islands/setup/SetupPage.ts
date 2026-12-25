@@ -129,7 +129,17 @@ const s = stylex.create({
 	unit: { marginBlock: 12 },
 	change: { cursor: "pointer", fontWeight: 600, lineHeight: 1.5, paddingBlock: 10 },
 	ages: { marginBlock: 12 },
-	answer: { flexGrow: 1, flexShrink: 1, flexBasis: 90, minWidth: "max-content", paddingInline: 10 },
+	answer: {
+		flexGrow: 1,
+		flexShrink: 1,
+		flexBasis: 90,
+		minWidth: "max-content",
+		minHeight: 44,
+		paddingInline: 10,
+	},
+	/** The quiet buttons under the check: a parent may be holding a child. */
+	small: { minHeight: 44 },
+	actions: { marginTop: 14 },
 })
 
 const levelName = (l: LevelId) => LEVEL_NAMES[l]
@@ -394,7 +404,7 @@ function StartStep(h: Html.H<SetupPageMessage>, model: SetupPageModel, known: bo
 			h.p(
 				`A short check you do together, one thing at a time: math, phonics and reading, and language. Each part gets a little harder and stops when your child reaches their edge, so it takes ${checkMinutes(model.level) === 10 ? "5 to 10" : "10 to 25"} minutes. You get a starting point for each part. Children grow unevenly, so that's normal.`,
 			),
-			sx(h.div, undefined, ps.actions).children(
+			sx(h.div, undefined, ps.actions, s.actions).children(
 				Button(h, { tone: "primary", size: "lg" })
 					.on("click", SetupPageMessage.ClickedTryCheck())
 					.children("Try the quick check"),
@@ -445,19 +455,19 @@ function CheckStep(h: Html.H<SetupPageMessage>, model: SetupPageModel) {
 					'Only some of it? Sometimes. A slip they put right when you say "Check that one" is still Easily.',
 				),
 			),
-			sx(h.div, undefined, ps.actions).children(
-				Button(h, { tone: "primary", emphasis: "ghost", size: "sm" })
+			sx(h.div, undefined, ps.actions, s.actions).children(
+				Button(h, { tone: "primary", emphasis: "ghost", size: "sm", style: s.small })
 					.on("click", SetupPageMessage.ClickedAnswer({ answer: "skip" }))
 					.children("Can't try this one now"),
-				Button(h, { tone: "primary", emphasis: "ghost", size: "sm" })
+				Button(h, { tone: "primary", emphasis: "ghost", size: "sm", style: s.small })
 					.on("click", SetupPageMessage.ClickedStop())
 					.children("Stop here, my child has had enough"),
 				tried > 0
-					? Button(h, { tone: "primary", emphasis: "ghost", size: "sm" })
+					? Button(h, { tone: "primary", emphasis: "ghost", size: "sm", style: s.small })
 							.key("undo")
 							.on("click", SetupPageMessage.ClickedUndo())
 							.children("Undo the last answer")
-					: Button(h, { tone: "primary", emphasis: "ghost", size: "sm" })
+					: Button(h, { tone: "primary", emphasis: "ghost", size: "sm", style: s.small })
 							.key("back")
 							.on("click", SetupPageMessage.ClickedBack())
 							.children("Back"),
@@ -591,7 +601,7 @@ function ResultStep(
 					.key("missing")
 					.attr("role", "alert")
 					.children(h.b("First choose one of the two ways for math, above.")),
-			sx(h.div, undefined, ps.actions).children(
+			sx(h.div, undefined, ps.actions, s.actions).children(
 				Button(h, { tone: "primary", size: "lg" })
 					.on("click", SetupPageMessage.ClickedSave())
 					.children("Use this and go to Today"),

@@ -43,7 +43,7 @@ type H = Html.H<typeof YearPageMessage.Type>
 
 const styles = stylex.create({
 	switch: { marginBlock: 16 },
-	dates: { marginBottom: 16 },
+	dates: { marginBlock: 16 },
 	list: { listStyle: "none", padding: 0, margin: 0, display: "grid" },
 	row: {
 		display: "grid",

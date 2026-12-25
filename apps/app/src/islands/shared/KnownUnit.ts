@@ -28,7 +28,7 @@ const Message = UiSchema.TaggedEnum({
 	ClickedUndo: { unit: Schema.String },
 })
 
-const styles = stylex.create({ line: { marginBottom: 16 } })
+const styles = stylex.create({ line: { marginBottom: 16 }, press: { minHeight: 44 } })
 
 interface Props {
 	readonly today: string
@@ -97,7 +97,7 @@ export const KnownUnit = Html.component({
 						`You went past "${title(unit)}" today. If you gave its check, add the time in `,
 						h.a.attr("href", "#/records").children("School records"),
 						". ",
-						Button(h, { size: "sm" })
+						Button(h, { size: "sm", style: styles.press })
 							.attr("aria-label", `Undo going past "${title(unit)}"`)
 							.on("click", Message.ClickedUndo({ unit }))
 							.children("Undo"),
@@ -112,7 +112,7 @@ export const KnownUnit = Html.component({
 							.attr("href", `#/unit/${encodeURIComponent(unit)}?at=checks`)
 							.children("Give its check first"),
 						". If they pass, leave out its lessons: ",
-						Button(h, { size: "sm" })
+						Button(h, { size: "sm", style: styles.press })
 							.on("click", Message.ClickedKnown({ unit }))
 							.children("Go past this unit"),
 					),
