@@ -30,7 +30,7 @@
     {
       "id": "g3-m10-check-03",
       "prompt": "Hand your child grid paper. Say: 'Draw a rectangle 3 squares by 8 squares. Split it into 6 parts with equal areas. How many squares are in each part? What fraction of the area is each part?'",
-      "lookFor": "4 squares in each part, and each part is 1/6 of the area, with the squares counted as proof.",
+      "lookFor": "4 squares in each part, and each part is 1/6 of the area, with the squares counted as proof. 4/24 is true too: ask how many equal parts there are.",
       "ifNotYet": "Revisit g3-m10-l06. Share the squares with counters first, then color the parts. Play Fair or Not Fair Cuts for a week, then ask again on a new day.",
       "standards": ["3.G.A.2"],
       "lessons": ["g3-m10-l06"]

@@ -48,7 +48,7 @@ About 5 minutes.
 
 ### Step 3. Fill: crackers inside each pen (6 min)
 
-**Do:** Your child fills each pen with crackers, edge to edge, and counts. They write each pen in the table.
+**Do:** Your child fills each pen with crackers, one for each toothpick along a side, and counts. (Crackers smaller than a toothpick leave little gaps. That's fine: each cracker stands for one square.) They write each pen in the table.
 
 **Say:** "Same fence every time. Is the room inside the same?"
 

@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, on a day when your child is rested. It takes about 30 minutes, one-on-one, and works well split over two days (items 1 to 6, then items 7 to 11).
+Do the check after lesson 6, on a day when your child is rested. It takes about 35 minutes, one-on-one, and works well split over two days (items 1 to 6, then items 7 to 11), or four short sittings for a child who tires (stop after items 3, 6 and 9).
 
 - Call it a game: "Let's see everything you can do with perimeters and shapes now."
 - Have on the table: a ruler, grid paper, dot paper, 28 paper tiles, the paper shapes from lesson 4 (a square, a rectangle that is not a square, a rhombus with no square corners and a quadrilateral with 4 different side lengths), an index card for testing corners, paper and a pencil. Before you start, draw the shape for item 1 and the split rectangle for item 7.
@@ -17,7 +17,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 1. **Perimeter from side lengths (3.MD.D.8).** Show a four-sided shape with sides 7 cm, 4 cm, 5 cm and 8 cm. "What is the perimeter of this shape? How did you find it?" **Answer:** 24 cm
 2. **A square's other names (3.G.A.1).** Hold up a paper square. "Is this a rhombus? Is it a rectangle? Explain how you know." **Answer:** Yes and yes: 4 equal sides (rhombus) and 4 square corners (rectangle)
-3. **Equal areas as unit fractions (3.G.A.2).** "Draw a rectangle 3 squares by 8 squares. Split it into 6 parts with equal areas. How many squares are in each part? What fraction of the area is each part?" **Answer:** 4 squares each; each part is 1/6
+3. **Equal areas as unit fractions (3.G.A.2).** "Draw a rectangle 3 squares by 8 squares. Split it into 6 parts with equal areas. How many squares are in each part? What fraction of the area is each part?" **Answer:** 4 squares each; each part is 1/6 (if they say 4/24, that's true too: ask how many equal parts there are)
 4. **Unknown side (3.MD.D.8).** "A rectangle has a perimeter of 26 inches. It is 9 inches long. How wide is it?" **Answer:** 4 inches (26 - 18 = 8, 8 ÷ 2 = 4)
 5. **Draw another quadrilateral (3.G.A.1).** "Draw a quadrilateral that is not a rhombus, not a rectangle and not a square. Tell me why it isn't any of them." **Answer:** Any closed 4-sided shape with sides not all equal and corners not all square, with that reason
 6. **Same perimeter, different area (3.MD.D.8).** "Draw two different rectangles that both have a perimeter of 22 units. Find the area of each one. Are the areas the same?" **Answer:** Two of 1 by 10 (area 10), 2 by 9 (area 18), 3 by 8 (area 24), 4 by 7 (area 28), 5 by 6 (area 30); no, the areas are different
