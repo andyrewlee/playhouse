@@ -166,7 +166,7 @@ Put the slips, the map and the sources away. Number 3 needs space, so give it a 
 ## Common mistakes and fixes
 
 - **"It was a fair trade."** The word *exchange* does it. Ask, "Who chose each thing that crossed? Who chose the smallpox? Who chose to be made to work?"
-- **"The land was mostly empty."** Movies show wilderness. Many scholars think that tens of millions of people lived in the Americas in 1492, about as many as in Europe. Tenochtitlan was larger than most European cities. Ask, "Why might it have *looked* empty to someone who came a hundred years later?"
+- **"The land was mostly empty."** Movies show wilderness. Many scholars think that tens of millions of people lived in the Americas in 1492, perhaps nearly as many as in Europe. Tenochtitlan was larger than most European cities. Ask, "Why might it have *looked* empty to someone who came a hundred years later?"
 - **"A source is either true or biased."** Pick something that happened at dinner last night and have each of you write two sentences about it. Neither is a lie. "What did yours leave out?"
 
 ## Quick check

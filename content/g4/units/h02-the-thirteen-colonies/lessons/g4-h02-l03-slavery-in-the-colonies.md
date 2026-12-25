@@ -87,7 +87,7 @@ About 10 minutes.
 
 ### More Than a Line on a List
 
-In 1625, clerks in Virginia made a list of the people living there. Among the names is a family: Antoney, Isabella and their child, William. William is the first child of African parents in English North America whose name we know. The list doesn't say what songs his mother sang to him, or in what language. Lists don't.
+In 1625, clerks in Virginia made a list of the people living there. Among the names is a family: Antoney, Isabella and their child, William. William is one of the first children born to African parents in English North America whose names we know. The list doesn't say what songs his mother sang to him, or in what language. Lists don't.
 
 Antoney and Isabella had been taken by force from Africa, most likely from Ndongo. The people brought from there were farmers, herders and blacksmiths, and what they knew helped the colony survive. They were not paid for it.
 
