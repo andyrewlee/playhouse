@@ -102,9 +102,9 @@
         "type": "choose",
         "say": "As more magma accumulates, or builds up, the pressure grows. What does accumulates mean?",
         "options": [
-          {"text": "Rises up"},
-          {"text": "Bursts out"},
-          {"text": "Builds up"}
+          {"text": "Rises all the way to the top"},
+          {"text": "Bursts out all at once"},
+          {"text": "Collects, little by little"}
         ],
         "answer": 2,
         "hints": [
@@ -118,7 +118,7 @@
         "say": "A dormant volcano is quiet now but could erupt again; like a sleeping bear, it is resting, not gone. What does dormant mean?",
         "options": [
           {"text": "Never able to erupt again"},
-          {"text": "Resting for now, but able to wake up"},
+          {"text": "Resting, but able to wake up"},
           {"text": "Erupting right now"}
         ],
         "answer": 1,
@@ -148,9 +148,9 @@
         "type": "choose",
         "say": "Scientists who study volcanoes are called volcanologists. Which word part helps you?",
         "options": [
-          {"text": "-ologist, as in biologist, someone who studies something"},
-          {"text": "vol-, as in volume, how loud something is"},
-          {"text": "-ist, as in artist, someone who paints"}
+          {"text": "-ologist, as in biologist"},
+          {"text": "vol-, as in volume"},
+          {"text": "-can-, as in a tin can"}
         ],
         "answer": 0,
         "hints": [

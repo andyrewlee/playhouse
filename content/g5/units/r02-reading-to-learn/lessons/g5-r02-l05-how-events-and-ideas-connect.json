@@ -92,8 +92,8 @@
         "type": "choose",
         "say": "Why did the two railroad companies race each other?",
         "options": [
-          {"text": "They got land and loans for every mile of track they laid."},
-          {"text": "The winner got a golden spike to keep."},
+          {"text": "They were paid land and loans by the mile."},
+          {"text": "The winner would get a golden spike to keep."},
           {"text": "The workers wanted to go home sooner."}
         ],
         "answer": 0,
@@ -107,9 +107,9 @@
         "type": "choose",
         "say": "How did the end of the Civil War affect the Union Pacific?",
         "options": [
-          {"text": "It had to stop building."},
-          {"text": "Former soldiers and Irish immigrants joined, and it built much faster."},
-          {"text": "It moved its start to California."}
+          {"text": "It had to stop building for a while."},
+          {"text": "More workers joined, and it built faster."},
+          {"text": "It moved its starting point to California."}
         ],
         "answer": 1,
         "hints": [
@@ -154,9 +154,9 @@
         "type": "choose",
         "say": "How were the telegraph and the railroad connected?",
         "options": [
-          {"text": "Telegraph messages had to wait for the next train."},
-          {"text": "The telegraph was invented after the railroad was finished."},
-          {"text": "Telegraph wires ran beside the tracks, so news of the golden spike crossed the country almost instantly."}
+          {"text": "Messages had to wait for the next train."},
+          {"text": "The telegraph was invented after the railroad."},
+          {"text": "Wires along the tracks carried the news at once."}
         ],
         "answer": 2,
         "hints": [
@@ -169,9 +169,9 @@
         "type": "choose",
         "say": "Which chain of events connects the railroad to Plains nations losing their land?",
         "options": [
-          {"text": "Settlers and hunters came by train, the buffalo were nearly wiped out, and Native peoples were pushed off their land."},
-          {"text": "Snowstorms buried the camps, so the buffalo moved away."},
-          {"text": "The golden spike was tapped in, so cities rang bells."}
+          {"text": "Trains brought settlers and hunters, who took the land and the buffalo."},
+          {"text": "Snowstorms buried the camps, so the buffalo moved somewhere else."},
+          {"text": "The golden spike was tapped in, so cities rang bells and celebrated."}
         ],
         "answer": 0,
         "hints": [

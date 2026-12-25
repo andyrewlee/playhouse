@@ -121,7 +121,7 @@
         "type": "choose",
         "say": "Which detail best supports this main idea: reefs are built slowly over a very long time?",
         "options": [
-          {"text": "New polyps build on top of old limestone cups, layer upon layer, over thousands of years."},
+          {"text": "New polyps build on old cups for thousands of years."},
           {"text": "Fish dart in and out of cracks to hide from bigger fish."},
           {"text": "The algae give coral most of its bright colors."}
         ],
@@ -166,14 +166,14 @@
         "type": "choose",
         "say": "Which quote proves that a bleached coral can still be saved?",
         "options": [
-          {"text": "\"Corals are sensitive to heat.\""},
+          {"text": "\"When ocean water stays too warm for too long, the stressed coral pushes the algae out of its body.\""},
           {"text": "\"If the water cools soon, the algae can return, and the coral can recover.\""},
           {"text": "\"Without its algae, the coral turns ghostly white.\""}
         ],
         "answer": 1,
         "hints": [
           "Which quote tells what can happen after a coral bleaches?",
-          "Look for a quote with the word recover."
+          "Which one tells about things getting better?"
         ],
         "praise": "Yes. That quote says it outright."
       },

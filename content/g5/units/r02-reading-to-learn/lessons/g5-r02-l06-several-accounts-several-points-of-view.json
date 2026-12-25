@@ -121,9 +121,9 @@
         "type": "choose",
         "say": "Why might Dale and Ana see the wolves so differently?",
         "options": [
-          {"text": "Dale's job is raising cattle, and Ana's job is studying the park."},
-          {"text": "Dale does not like any wild animals."},
-          {"text": "Dale has never seen a wolf."}
+          {"text": "Dale raises cattle, and Ana studies the park."},
+          {"text": "Dale doesn't like any kind of wild animal."},
+          {"text": "Dale thinks wolves are fine, and Ana doesn't."}
         ],
         "answer": 0,
         "hints": [
@@ -138,7 +138,7 @@
         "options": [
           {"text": "The wolves have caused only good changes."},
           {"text": "The wolves should be taken away again."},
-          {"text": "The wolves are back, and they are changing things in and around the park."}
+          {"text": "The wolves are back, and things are changing."}
         ],
         "answer": 2,
         "hints": [
@@ -151,9 +151,9 @@
         "type": "choose",
         "say": "Which sentence combines information from the article and Ana's notebook?",
         "options": [
-          {"text": "Wolves came from Canada in 1995 and 1996, and now Ana sees beavers building dams with taller willows."},
-          {"text": "Dale bought two big guard dogs."},
-          {"text": "Yellowstone is the first national park in the world."}
+          {"text": "Wolves came back in 1995, and now Ana sees new dams."},
+          {"text": "Dale bought two big guard dogs to stay with his cattle."},
+          {"text": "Yellowstone, the first national park, once had no wolves."}
         ],
         "answer": 0,
         "hints": [
@@ -166,9 +166,9 @@
         "type": "choose",
         "say": "A friend asks: did the wolves make the willows grow back? Which answer uses the texts best?",
         "options": [
-          {"text": "Yes, definitely. The wolves did it all."},
-          {"text": "Probably partly. Elk move more now and willows are taller, but scientists aren't sure how much was wet years or other causes."},
-          {"text": "No. Willows have nothing to do with wolves."}
+          {"text": "Yes, definitely. The wolves brought every one of them back."},
+          {"text": "Partly, perhaps. Wet years may have helped the willows too."},
+          {"text": "No. Wolves eat meat, so willows have nothing to do with them."}
         ],
         "answer": 1,
         "hints": [

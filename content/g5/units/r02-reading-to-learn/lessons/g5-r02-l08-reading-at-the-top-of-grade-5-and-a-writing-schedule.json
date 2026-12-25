@@ -88,9 +88,9 @@
         "type": "choose",
         "say": "This sentence is short: The Pony Express failed as a business but succeeded as a legend. What makes it hard?",
         "options": [
-          {"text": "It is very long."},
+          {"text": "It is so long that you forget the start."},
           {"text": "It has no hard parts at all."},
-          {"text": "Its meaning: it packs two big ideas into a few words."}
+          {"text": "It packs two big ideas into a few words."}
         ],
         "answer": 2,
         "hints": [
@@ -103,9 +103,9 @@
         "type": "choose",
         "say": "You lose track in this sentence: At each one, a rider jumped onto a fresh horse, so no horse had to run until it was worn out. Which fix-up fits best?",
         "options": [
-          {"text": "Guess what it means and keep going."},
-          {"text": "Say it in your own words: riders switched to rested horses at every station."},
-          {"text": "Look up every word in a dictionary."}
+          {"text": "Guess what the sentence means and keep going."},
+          {"text": "Say it your own way: riders kept changing horses."},
+          {"text": "Look up every single word in a dictionary."}
         ],
         "answer": 1,
         "hints": [
@@ -118,9 +118,9 @@
         "type": "choose",
         "say": "In The Relay, the rider says, I only ride my part. What does that mean?",
         "options": [
-          {"text": "He carries the mail one stretch, then hands it to the next rider."},
-          {"text": "He rides slowly."},
-          {"text": "He carries only part of the mail."}
+          {"text": "He hands the mail on to the next rider."},
+          {"text": "He carries only some of the letters."},
+          {"text": "He rides more slowly than the others."}
         ],
         "answer": 0,
         "hints": [

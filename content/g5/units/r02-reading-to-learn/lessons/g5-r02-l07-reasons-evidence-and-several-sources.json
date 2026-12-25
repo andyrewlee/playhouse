@@ -121,9 +121,9 @@
         "type": "choose",
         "say": "Which evidence supports the reason that milkweed has disappeared?",
         "options": [
-          {"text": "Fields and roadsides have been plowed, paved over or mowed."},
-          {"text": "A garden fits with science lessons."},
-          {"text": "Milkweed comes back every year."}
+          {"text": "Fields and roadsides were plowed or paved over."},
+          {"text": "A garden fits right in with science lessons."},
+          {"text": "Milkweed comes back every year on its own."}
         ],
         "answer": 0,
         "hints": [
@@ -134,16 +134,16 @@
       },
       {
         "type": "choose",
-        "say": "Which sentence from the letter has no evidence behind it?",
+        "say": "Which claim from the letter has no evidence behind it?",
         "options": [
           {"text": "Oak Hill students counted 38 monarch caterpillars."},
           {"text": "Monarch caterpillars can eat only milkweed."},
-          {"text": "Everybody knows butterflies are the most loved insects in the world."}
+          {"text": "Everybody knows butterflies are the most loved insects."}
         ],
         "answer": 2,
         "hints": [
-          "For each sentence, ask: how do they know? Could someone check it?",
-          "Watch out for words like everybody knows."
+          "For each one, ask: how do they know?",
+          "Which one couldn't you count, measure or look up?"
         ],
         "praise": "Good catch. A claim with no evidence doesn't help the argument."
       },

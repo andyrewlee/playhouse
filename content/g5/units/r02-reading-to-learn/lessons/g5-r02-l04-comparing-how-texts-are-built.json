@@ -113,7 +113,7 @@
         "answer": 2,
         "hints": [
           "Is someone trying to fix something in this text?",
-          "Find the words problem and solution. What do engineers do?"
+          "What goes wrong in an earthquake? What do engineers do about it?"
         ],
         "praise": "Right. It names a problem and explains how engineers solve it."
       },
@@ -153,9 +153,9 @@
         "type": "choose",
         "say": "How are the structures of Buildings That Bend and When the Shaking Starts different?",
         "options": [
-          {"text": "Both list steps in time order."},
-          {"text": "One explains solutions engineers found; the other gives steps to do before, during and after."},
-          {"text": "Both explain why plates move."}
+          {"text": "Both of them list steps in the order you do them."},
+          {"text": "One gives solutions; the other gives steps in order."},
+          {"text": "Both of them explain why the plates move."}
         ],
         "answer": 1,
         "hints": [
