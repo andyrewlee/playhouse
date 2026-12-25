@@ -31,13 +31,13 @@ Hide a cap, a jar lid, a small pot and a cup under a dish towel. Cut out the let
 
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them.*
 
-### Step 1. Review sounds: which one doesn't belong? (3 min)
+### Step 1. Review sounds: what is under the towel? (3 min)
 
-**Do:** Whip the towel off the cap, the lid, the pot and the cup, and line them up. Let your child pick the odd one out. Then build c-a-p, l-i-d and p-o-t with tiles under the first three things. They read each one. Leave a gap under the cup.
+**Do:** Keep the towel on. Build c-a-p in front of it. Your child reads the word, then you pull that thing out from under the towel. Do l-i-d and p-o-t the same way. Then pull out the cup, with no word to go with it, and leave a gap under it.
 
-> **Say:** "Which one doesn't belong? Any answer is right if you can tell me why. ... Now read these names. Listen to the middle sounds."
+> **Say:** "Four things are hiding. Read the word and out it comes! ... One more thing, and I have no word for it. What is it? What's the sound in the middle?"
 
-**Your child says or does:** Often "the cap, you wear it" or "the pot, it's the biggest". Say "Good reason!" Then they read cap, lid and pot, and stall at the cup: "c... uh... p?" Say "That middle sound is a new one. It's today's sound."
+**Your child says or does:** They read cap, lid and pot, and cheer when each one comes out. Then they stall at the cup: "c... uh... p?" Say "That middle sound is a new one. It's today's sound."
 
 ### Step 2. New today: u says /u/, the umbrella sound (3 min)
 
