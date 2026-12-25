@@ -23,7 +23,7 @@ About 10 minutes.
 - **Warm-up:** "If someone asked when families stopped using paper maps, who would give a different answer from ours?"
 - **Ask, don't tell:** "Who could this source see, and who couldn't it see?" "Is that sentence about one city or the whole country?" "Could both of these be true? What would have to be different?" "Whose number is that? Whose idea is that? How will you give them credit?"
 - **If your child is stuck:** Take only Sources A and D. "Where did Ms. Calloway get her facts? Where did Mrs. Hart live?" Put a finger on each place name.
-- **When they get it right:** "Which one word would you change in Source A to make it true?" "Suppose you found a fifth source. What would it have to be about to change your answer?"
+- **When they get it right:** "What could you add to the last sentence of Source A to make it true?" "Suppose you found a fifth source. What would it have to be about to change your answer?"
 - **Come back to it:** In two days, ask "Why did two honest sources give us different dates?" Next week, when two people at home remember the same day differently, ask "Could both be right?"
 
 ## Reading passage
@@ -67,7 +67,7 @@ Blocks of winter ice were packed in sawdust and stored until summer. Sawdust wor
 
 ### Step 2. Clash: who is right? (5 min)
 
-**Do:** Read aloud only the last sentence of Source A, then only the last four sentences of Source D, from "The power line reached us".
+**Do:** Read aloud only the last sentence of Source A, then only the last three sentences of Source D, from "The power line reached us".
 
 **Say:** "Our question is: When did American families stop using the icebox? Here are two people who should know. What do you make of that?"
 
