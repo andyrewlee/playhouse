@@ -47,7 +47,7 @@ About 10 minutes.
 
 ### Step 3. Hop smaller: quarter steps (6 min)
 
-**Do:** Add a sticky note between each pair, so there is one every 15 centimeters. Before hopping, ask for a new prediction. Then your child takes tiny heel-to-toe hops from 0 to 3 and you keep a tally, one row of marks for each whole.
+**Do:** Add a sticky note between each pair, so there is one every 15 centimeters. Before hopping, ask for a new prediction. Then your child goes from 0 to 3 in tiny hops, toes on each note, and you keep a tally, one row of marks for each whole.
 
 **Say:** "More hops than halves, or fewer? Why? How many in each whole? In all 3?"
 
@@ -144,7 +144,7 @@ Write two algorithms for "how many fourths fit in a whole number?" Algorithm A: 
 
 **You need:** the 12 game cards from Prep (each player gets 1, 2, 3 and 1/2, 1/3, 1/4), paper, a pencil
 
-Each player secretly picks one whole-number card and one piece card and lays them face down. Flip together. Each player reads theirs as a question and answers it: 3 and 1/4 is "How many fourths fit in 3? 12." The bigger answer wins the round, and a wrong answer loses it. Used cards are out, so after three rounds every card has been played. Win 2 of 3 rounds to win the game. The choice is where to spend your 3 and your 1/4: put them together for one sure win, or split them to win two rounds?
+Each player secretly picks one whole-number card and one piece card and lays them face down. Flip together. Each player reads theirs as a question and answers it: 3 and 1/4 is "How many fourths fit in 3? 12." The bigger answer wins the round, and a wrong answer loses it. Used cards are out, so after three rounds every card has been played. The most rounds wins the game. On a tie, such as 3 and 1/3 against 3 and 1/3, nobody takes the round. The choice is where to spend your 3 and your 1/4: put them together for one sure win, or split them to win two rounds?
 
 ### Tick Mark Hunt (6 min)
 
