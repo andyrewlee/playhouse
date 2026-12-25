@@ -146,7 +146,7 @@ export const send = (device: Device, keep: (device: Device) => void) =>
 		// what was cleared here and not taken there yet must not be joined with what is there
 		const waiting = cleared() as readonly string[]
 		for (const [key, raw] of unsent(now)) if (!waiting.includes(key)) yield* put(key, raw, false)
-		if (refused[0] !== undefined) return yield* Effect.fail(refused[0])
+		if (refused[0] !== undefined) return yield* refused[0]
 		return now
 	})
 
