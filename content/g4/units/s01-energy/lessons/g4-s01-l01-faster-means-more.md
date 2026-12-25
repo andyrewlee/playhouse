@@ -41,7 +41,7 @@ About 10 minutes.
 
 ### Step 1. Hook: the sock that got stronger (4 min)
 
-**Do:** Stand three steps apart. Toss the rolled socks gently into your child's open hands. Then throw them faster, still soft enough to catch.
+**Do:** Stand three steps apart. Toss the rolled socks gently into your child's open hands. Then throw them faster, still soft enough to catch. If your child doesn't like things thrown at them, roll the socks along the table instead, slow and then fast.
 
 **Say:** "Same socks both times. What did your hands feel that was different? Where did that extra push come from?"
 

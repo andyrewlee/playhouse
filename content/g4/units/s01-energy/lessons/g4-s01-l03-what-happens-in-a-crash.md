@@ -124,7 +124,7 @@ Next time you see a bike helmet, look inside. That thick foam isn't there to be 
 
 ### Step 2. Read: Smashing Cars on Purpose (12 min)
 
-**Do:** Read by turns. Stop after "were cars tougher in the old days?"
+**Do:** Read by turns. It tells about a car crash with only dummies inside. If your child has been in a crash, say so first and let them choose to skip it. Stop after "were cars tougher in the old days?"
 
 **Say:** "Place your bet. Which car will protect its driver better, and what makes you think so?"
 

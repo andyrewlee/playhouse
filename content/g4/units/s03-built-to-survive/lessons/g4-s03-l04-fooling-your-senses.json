@@ -29,7 +29,7 @@
   "checks": [
     {
       "id": "g4-s03-l04-c1",
-      "prompt": "Say: 'You come in from playing in the snow and wash your hands in cool water, and it feels hot. Your sister says it's cold. Use the message's trip to explain who is right.'",
+      "prompt": "Say: 'Suppose you come in from playing in the snow and wash your hands in cool water, and it feels hot. A friend who stayed indoors says it's cold. Use the message's trip to explain who is right.'",
       "lookFor": "Skin reports that the water is warmer than the cold hands were. The brain takes that as hot. Neither person's skin is broken, and a thermometer would settle it.",
       "ifNotYet": "Do the three bowls again and have your child say 'My hand noticed ___, so my brain guessed ___' for each hand.",
       "standards": ["4-LS1-2"],

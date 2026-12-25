@@ -201,7 +201,7 @@ Each player draws two 8 by 8 grids, lettered across and numbered down. On one, s
 
 ## Connect to life
 
-Find where you live on the map, and find where your relatives or friends live. Who's closest to a line? If there's an earthquake in the news, look it up together and see whether your child can say why it happened there.
+Find where you live on the map, and find places that people you know live, or that your child would love to visit. Which is closest to a line? If there's an earthquake in the news, look it up together and see whether your child can say why it happened there.
 
 ## Sources
 

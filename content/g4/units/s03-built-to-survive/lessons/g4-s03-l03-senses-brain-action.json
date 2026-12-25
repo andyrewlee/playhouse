@@ -29,7 +29,7 @@
   "checks": [
     {
       "id": "g4-s03-l03-c1",
-      "prompt": "Clap your hands behind your child. When they turn around, say: 'Draw or act out the message's whole trip, from my clap to your turning around.'",
+      "prompt": "Tell your child that you'll stand behind them and clap, and that they should turn around when they hear it. Clap. Then say: 'Draw or act out the message's whole trip, from my clap to your turning around.'",
       "lookFor": "Sound reaches the ear, a nerve carries a signal to the brain, the brain works out what it is and decides, nerves carry a signal to the muscles, and the head turns.",
       "ifNotYet": "Walk the sticky-note path again with this example, stopping at the brain to ask 'What was decided here?' Try a new example each day.",
       "standards": ["4-LS1-2"],

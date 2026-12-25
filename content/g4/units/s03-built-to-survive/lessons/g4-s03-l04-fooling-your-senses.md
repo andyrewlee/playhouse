@@ -180,7 +180,7 @@ Put away the bowls, cards, table and passage. Your child has met many surprises 
 
 ### Bat and Moth (10 min)
 
-**You need:** 2 or more people, a blindfold, a clear space outdoors or in a big room, two spoons
+**You need:** 2 or more people, a blindfold (or eyes kept shut), a clear space outdoors or in a big room, two spoons
 
 The bat wears the blindfold. The moth stays within ten steps. The bat calls "Beep!" and the moth must answer "Beep!" at once, as an echo. The bat has 10 calls to tag the moth, walking, never running. Three times in a round, the moth may jam: it clatters the spoons for two seconds in place of an echo. When do you use your jams, far away or close up? Then swap turns. The player who needs the fewest calls wins. An extra person can keep the bat away from walls.
 

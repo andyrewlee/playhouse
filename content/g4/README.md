@@ -65,7 +65,7 @@ If a stutter has lasted more than a few months or bothers your child, ask their 
 
 ## Ahead or behind in one subject
 
-In Settings, under "Each subject's grade", you can take math, English, or science and history from another grade. Nothing already done is lost. [Is my child behind, or ahead?](#/help?at=help-ahead) says when to move, and what to try first. If reading is slow, look at "When reading is slow to come" in this guide before you move anything.
+In Settings, under "Each subject's grade", you can take math, English, or science and history from another grade. Nothing already done is lost. [Is my child behind, or ahead?](#/help?at=help-ahead) says when to move, and what to try first. A child who has changed schools may have gaps in odd places, and not be behind at all. Stay in this grade, and before each math unit do "Gaps from before?", near the end of "Learn it yourself first". It names the lesson to go back to. If reading is slow, look at "When reading is slow to come" in this guide before you move anything.
 
 ## Other children
 

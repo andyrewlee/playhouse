@@ -24,7 +24,7 @@ About 5 minutes.
 
 - **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-s03-l03-cards-to-cut.pdf), or write them by hand.
 - A ruler of 30 centimeters. If your child's catches are longer than that, use a meter stick or tape two rulers end to end.
-- A blindfold or scarf.
+- A blindfold or scarf. If your child doesn't like one, or doesn't like being touched without seeing it coming, shut eyes do as well, and you can tap a hand they hold out.
 - Paper and a pencil.
 - This table, copied out, for turning distance into time:
 
@@ -36,6 +36,7 @@ About 5 minutes.
 | 20 cm | 0.20 second |
 | 25 cm | 0.23 second |
 | 30 cm | 0.25 second |
+| 40 cm | 0.29 second |
 
 - Four sticky notes labeled *sense*, *nerve*, *brain*, *muscle*, plus one more *nerve*.
 

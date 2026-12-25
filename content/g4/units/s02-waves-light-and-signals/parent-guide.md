@@ -54,4 +54,4 @@ The same question, *what's the path and where is it broken?*, works for light, f
 
 ## Where this fits
 
-In Grade 1 your child made sounds by shaking things and sent messages with light. The Energy unit just before this one showed sound and light carrying energy, and this unit explains how. Next comes a unit on bodies, where eyes and ears catch these waves. If energy still feels foggy, make rice dance on a drum again before lesson 1.
+In Grade 1 your child made sounds by shaking things and sent messages with light. The Energy unit just before this one showed sound and light carrying energy, and this unit explains how. Next comes a unit on bodies, where eyes and ears catch these waves. If energy still feels foggy, make rice dance on a drum again (g4-s01-l02) before lesson 1.

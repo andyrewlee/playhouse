@@ -21,7 +21,7 @@ To *compare* solutions, a scientist asks the same questions of each. What does i
 
 ## Prep
 
-10 minutes.
+A minute the evening before, for the marshmallows, and 10 minutes on the day.
 
 - Shake table: a baking tray with a rim, about 15 marbles of one size, and a smaller tray or stiff piece of cardboard that lies on the marbles with room to slide.
 - About 50 pieces of dry spaghetti, broken into 10 centimeter lengths, and 35 mini marshmallows or small balls of clay. Keep 10 whole strands too. A slanted brace has to be longer than the sides, about 14 centimeters, so break those off as you need them. Leave the marshmallows out of their bag overnight. Fresh ones are so soft that a tower can sag before you shake it.
@@ -36,7 +36,7 @@ To *compare* solutions, a scientist asks the same questions of each. What does i
 - **Ask, don't tell:** "Where did it bend first?" "What did you change, and what stayed the same?" "Which of these ideas would protect the most people?"
 - **If your child is stuck:** Push gently on the top corner of the frame. "Watch the square. What shape is it turning into? How could you stop that?"
 - **When they get it right:** "What if you had only half as much spaghetti?" "Which idea would help a town that can't afford new buildings?"
-- **Come back to it:** Next month, call "Drop!" at an odd moment and see what everyone does.
+- **Come back to it:** Next month, say that a drill is coming some time this week. Then call "Drop!" and see what everyone does.
 
 ## Day 1: Explore
 

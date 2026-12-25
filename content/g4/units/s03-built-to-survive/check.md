@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Wait three or four days after lesson 4. The whole check takes about 30 minutes, and it works well as a conversation on a walk or over a snack, since most of it needs no paper.
+Wait three or four days after lesson 4. The whole check takes about 30 minutes, and it works well as a conversation on a walk or over a snack, since most of it needs no paper. If your child tires, stop after item 5 and finish the next day.
 
 - Open with, "I'm going to play a person who doesn't believe anything without a reason."
 - Have ready: a vegetable or houseplant for item 1, plus paper and a pencil in case your child would like to draw.
