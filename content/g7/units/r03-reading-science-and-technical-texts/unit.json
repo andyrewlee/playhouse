@@ -151,8 +151,8 @@
     },
     {
       "id": "g7-r03-check-11",
-      "prompt": "\"Would a bean sprout in a jar filled to the top with water and sealed with no air at all? Give two pieces of evidence from the text.\"",
-      "lookFor": "Probably not. Any two: the embryo breaks down its stored food for energy, \"which also needs oxygen\"; \"Most seeds need three things to germinate: water, oxygen and a suitable temperature\"; the test says to \"leave each bag open a little for air.\"",
+      "prompt": "\"Would a bean sprout in a jar filled to the top with water and sealed with no air at all? Quote two pieces of evidence from the text.\"",
+      "lookFor": "Probably not. Any two: the embryo breaks down its stored food for energy, \"which also needs oxygen\"; \"Most seeds need three things to germinate: water, oxygen and a suitable temperature\"; \"Seeds that are planted too deep may not get the oxygen they need\"; the test says to \"leave each bag open a little for air.\" Saying the bean might swell first is fine, as long as it doesn't sprout.",
       "ifNotYet": "Revisit g7-r03-l01. Play Said it or brought it? with a science article, and for every answer ask 'Finger on the words?' before writing a quote. Then redo this standard's items on a new day.",
       "standards": [
         "RST.6-8.1"
@@ -165,7 +165,7 @@
     {
       "id": "g7-r03-check-12",
       "prompt": "Read this summary aloud: \"Seeds are amazing. They need water, light and warmth to sprout. My grandma grows beans every summer. In the cold they sprout slowly.\" Ask: \"Is it an accurate summary of the text? Fix it.\"",
-      "lookFor": "No. \"Seeds are amazing\" is an opinion; the grandma sentence is the writer's own knowledge; \"light\" is wrong, because the text says most seeds do not need light, and oxygen is missing. It also leaves out the parts of a seed, imbibition and the radicle, and long-lived seeds. The fix keeps only the text's ideas.",
+      "lookFor": "No. \"Seeds are amazing\" is an opinion; the grandma sentence is the writer's own knowledge; \"light\" is wrong, because the text says most seeds do not need light, and oxygen is missing. It also leaves out the parts of a seed, imbibition and the radicle, and long-lived seeds. The fix keeps only the text's ideas, such as: \"A bean seed holds a tiny plant and stored food. It wakes up when it takes in water, and the root comes out first. Most seeds need water, oxygen and a suitable temperature, but not light. Cold slows them down. Some seeds can wait a very long time if they are dry and cold.\"",
       "ifNotYet": "Revisit g7-r03-l01. Write one sentence per heading, find the sentence that says what the evidence adds up to, then read the summary back asking 'Is this the text, or is this me?' Then redo this standard's items on a new day.",
       "standards": [
         "RST.6-8.2"

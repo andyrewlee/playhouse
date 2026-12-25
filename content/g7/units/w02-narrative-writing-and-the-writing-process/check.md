@@ -61,7 +61,7 @@ M2. (W.7.4 and W.7.6) At the computer or tablet: "Type a short story about an an
 | M1 | W.7.3.b + W.7.10 | ☐ | ☐ | ☐ | |
 | M2 | W.7.4 + W.7.6 | ☐ | ☐ | ☐ | |
 
-**Reading the results.** For each standard, look at its two items. Both Got it: secure; keep it alive with quick writes and a new story now and then. One Got it, or both with help: developing; play the game below for a few minutes on most days this week, then redo those two items. Neither: not yet; revisit the lesson named below, play the game for about a week, then redo the two items on a new day. If your child is secure on both skills alone but not yet on a mixed item, practice using them together as shown below.
+**Reading the results.** For each standard, look at its two items. Both Got it: secure; keep it alive with quick writes and a new story now and then. One Got it, or both with help: developing; play the game below for a few minutes on most days this week, then redo those two items. Anything less: not yet; revisit the lesson named below, play the game for about a week, then redo the two items on a new day. If your child is secure on both skills alone but not yet on a mixed item, practice using them together as shown below.
 
 ### If not yet
 

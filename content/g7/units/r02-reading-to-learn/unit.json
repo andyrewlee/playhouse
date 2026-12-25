@@ -102,7 +102,7 @@
     {
       "id": "g7-r02-check-07",
       "prompt": "Perform the audio guide. Ask: 'How does the audio guide present H4 differently from the article? Name one thing it adds and one thing it leaves out.'",
-      "lookFor": "Adds: the ticking sound, a voice asking listeners to imagine being a navigator, a pause of ticking alone and violin music, which create suspense and sympathy for Harrison. Leaves out: the Board's reasons, the lunar method, the dates and the money; it gives only Harrison's side.",
+      "lookFor": "Adds: the ticking sound, a voice asking listeners to imagine being a navigator, a pause of ticking alone and violin music, which create suspense and sympathy for Harrison. Leaves out: the Board's reasons, the lunar method, the trial results and the money; it gives only Harrison's side.",
       "ifNotYet": "Revisit g7-r02-l05. Listen to a short podcast or video about something you have also read about, and fill in a two-column chart of what each version adds and leaves out. Then redo this standard's items on a new day.",
       "standards": [
         "RI.7.7"
@@ -115,7 +115,7 @@
     {
       "id": "g7-r02-check-08",
       "prompt": "Ask: 'Trace the letter's argument. What is the claim, what are the reasons, and is the evidence for the first reason relevant and sufficient?'",
-      "lookFor": "Claim: add a two-week map and compass unit in seventh grade. Reasons: phones fail where people get lost; it costs little; it builds math and science skills. Evidence for reason 1: batteries drain in the cold, the forest has no signal, and 21 of 38 lost-hiker calls involved a failed phone: relevant, local and fairly strong, though only one year of data.",
+      "lookFor": "Claim: add a two-week map and compass unit in seventh grade. Reasons: phones fail where people get lost; it costs little; it builds math and science skills. Evidence for reason 1: batteries drain in the cold, the forest has no signal, and 21 of 38 lost-hiker calls involved a failed phone: relevant, local and fairly strong, though only one year of data. \"Not sufficient\" also counts if your child says why: it is one county in one year, or it doesn't show that a compass would have helped those hikers.",
       "ifNotYet": "Revisit g7-r02-l06. Draw an argument map for the letter and ask of each piece of evidence 'Is it about this exact reason? Is it enough?' Then redo this standard's items on a new day.",
       "standards": [
         "RI.7.8"
@@ -154,9 +154,9 @@
     },
     {
       "id": "g7-r02-check-11",
-      "prompt": "Ask: 'The article never says in one sentence that clocks won out over the lunar method. What can you infer, and what three pieces of evidence support it?'",
-      "lookFor": "Clocks eventually became the main way to find longitude. Three quotes, word for word, such as \"lost only about 5 seconds in 81 days,\" \"to within about 10 miles,\" \"Cook praised it,\" \"chronometers became standard equipment on ships\" or \"the lunar method slowly fell out of use.\"",
-      "ifNotYet": "Revisit g7-r02-l01. Ask 'What happened to H4 on its trials? What happened to chronometers? What happened to the lunar method?' and build the inference from one quote for each. Then redo this standard's items on a new day.",
+      "prompt": "Ask: 'The article never says outright why sea clocks beat the lunar method in the end. What can you infer, and what three pieces of evidence support it? Quote the text.'",
+      "lookFor": "Sea clocks won because they were quicker and easier to use, once they were accurate enough and cheap enough. Three quotes, word for word, such as: the lunar method \"needed clear skies, careful measuring and hours of calculation\"; H4 \"lost only about 5 seconds in 81 days\"; it gave the ship's longitude \"to within about 10 miles\"; clockmakers \"learned to build reliable sea clocks, called chronometers, more cheaply.\" Saying only that ships stopped using the lunar method is With help: the article says that outright.",
+      "ifNotYet": "Revisit g7-r02-l01. Ask 'What did the lunar method need? How well did H4 do on its trials? What changed about the price of sea clocks?' and build the inference from one quote for each. Then redo this standard's items on a new day.",
       "standards": [
         "RI.7.1"
       ],

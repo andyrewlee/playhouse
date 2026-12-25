@@ -58,7 +58,7 @@ M2. (W.7.1.a, W.7.2.a) "Our topic is the four-day school week, where students go
 | M1 | W.7.1.b + W.7.2.b | ☐ | ☐ | ☐ | |
 | M2 | W.7.1.a + W.7.2.a | ☐ | ☐ | ☐ | |
 
-**Reading the results.** For each standard, look at its two items. Both Got it: secure; keep it alive with a short piece of writing now and then. One Got it, or both with help: developing; play the game below for a few minutes on most days this week, then redo those two items. Neither: not yet; revisit the lesson named below, play the game for about a week, then redo the two items on a new day. If your child is secure on each skill alone but not yet on a mixed item, practice using them together as shown below.
+**Reading the results.** For each standard, look at its two items. Both Got it: secure; keep it alive with a short piece of writing now and then. One Got it, or both with help: developing; play the game below for a few minutes on most days this week, then redo those two items. Anything less: not yet; revisit the lesson named below, play the game for about a week, then redo the two items on a new day. If your child is secure on each skill alone but not yet on a mixed item, practice using them together as shown below.
 
 ### If not yet
 
