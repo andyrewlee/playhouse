@@ -84,7 +84,7 @@ Read the problems aloud and keep the paper plate clock nearby. Your child writes
 
 **Answer key:** 1. 4 o'clock, 4:00. 2. 9 o'clock, 9:00. 3. 6:00. 4. 10:00. 5. 1 o'clock: short hand on 1, long hand on 12. 6. 8 o'clock: short hand on 8, long hand on 12. 7. To 12. 8. No, it is 6 o'clock, because the short hand tells the hour. 9. A short hand pointing to 11 and a long hand pointing to 12.
 
-The app game asks "Which hand tells the hour?" again and again. Keep the plate clock beside the screen so your child can set each time before tapping.
+In the app game, your child picks the clock that shows a time and sets a clock to an o'clock time. Keep the plate clock beside the screen so they can set each time there first. If the clocks look small on your phone, hold it close and look at the short hand together.
 
 ## If your child needs more support
 

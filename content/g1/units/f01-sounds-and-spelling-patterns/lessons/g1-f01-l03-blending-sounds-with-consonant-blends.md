@@ -85,7 +85,7 @@ Say each set of sounds with short pauses. Your child blends them and says the wo
 
 **Answer key:** 1. sun 2. mop 3. frog 4. snap 5. trip 6. hand 7. milk 8. grass 9. spin 10. stamp
 
-In the app game, the app says the sounds and your child taps the picture. If they tap before blending, ask them to say the word out loud first, like zooming the car to the end.
+In the app game, you say the sounds shown on the screen, one at a time, and your child taps the picture. (The app's voice can't say single sounds well. You can record them once from Settings, and the app plays yours.) If they tap before blending, ask them to say the word out loud first, like zooming the car to the end.
 
 ## If your child needs more support
 

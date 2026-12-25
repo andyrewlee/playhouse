@@ -47,7 +47,7 @@ If your child says "That's Daddy's" or just stares, point to the first letter an
 
 ### 3. Screen time (3-5 min, never over 7): session A
 
-Sit beside your child. Run your finger under their name as it lights up. The app plays their letter's sound. You add its name and keyword, like "M, /mmm/, moon." Say it with them in a mouse voice, then a lion voice.
+Sit beside your child. Run your finger under their name on the screen. The app shows their letter. You say its name, sound and keyword, like "M, /mmm/, moon." Say it with them in a mouse voice, then a lion voice.
 
 Your child taps their first letter, then drags it under their name. Name it as it lands.
 

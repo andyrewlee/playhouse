@@ -45,7 +45,7 @@ Feelings check-in, 10 seconds. Lay out the 4 faces. **Say: "How do you feel righ
 
 ### 3. Screen time (3-5 min, never over 7)
 
-**Session A.** Sit beside your child for a few short screens. You and the app say each letter three ways: **Say: "M, /mmm/, moon."** Never ask for the sound. If they pause, the hint ladder asks again, narrows the choice, then shows them and lets them tap it.
+**Session A.** Sit beside your child for a few short screens. When the app names a letter, you say it three ways: **Say: "M, /mmm/, moon."** Never ask for the sound. If they pause, the hint ladder asks again, narrows the choice, then shows them and lets them tap it.
 
 No screen? Do the same with 2 cards on the table: **Say: "Which one is S?"**
 

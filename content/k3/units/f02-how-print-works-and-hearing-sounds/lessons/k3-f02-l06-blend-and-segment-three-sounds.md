@@ -81,7 +81,7 @@ Five minutes. Set out the 3-box sound box mat with 3 counters above it. Pull pic
 
 ## Day 2: Practice
 
-On day 2, play robot riddles at breakfast, then sound boxes with 5 new pictures and a round of Sound Steps Race. Do the Robot Sounds page together. In the app your child hears robot sounds and taps the word, the same job they did with the lost-words robot. This is the end of F02: look over all six F02 checks before starting F03.
+On day 2, play robot riddles at breakfast, then sound boxes with 5 new pictures and a round of Sound Steps Race. Do the Robot Sounds page together. In the app you are the robot: say the sounds on the screen one at a time, and your child taps the word, the same job they did with the lost-words robot. This is the end of F02: look over all six F02 checks before starting F03.
 
 ### Worksheet: Robot Sounds
 

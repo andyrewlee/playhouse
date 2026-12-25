@@ -83,7 +83,7 @@ Five minutes. Write ig on the side of a paper cup. Write -it, -ig and -in on thr
 
 ## Day 2: Practice
 
-On day 2, play Three Houses Full (below) first, then do the printable page. The app's blend screens say a first sound and an ending for your child to push together, just like the fist bump.
+On day 2, play Three Houses Full (below) first, then do the printable page. The app's blend screens show a first sound and an ending. You say the two parts and your child pushes them together, just like the fist bump.
 
 ### Worksheet: Word Family Houses
 

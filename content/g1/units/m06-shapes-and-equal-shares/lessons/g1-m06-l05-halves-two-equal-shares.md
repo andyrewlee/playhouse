@@ -86,7 +86,7 @@ Have paper circles, rectangles and scissors nearby. Read each problem aloud; you
 
 **Answer key:** 1. A half. 2. 2. 3. The fold makes 2 matching parts; one is colored. 4. A line through the middle, such as side to side or top to bottom. 5. A line through the middle the other way, or corner to corner. 6. No, they are not equal. 7. No, halves means 2 equal shares, not 3. 8. Yes. 9. 1. 10. The whole pizza.
 
-The app game has a sorting screen that tells how a shape is cut, in words. Read it aloud, and keep a paper circle handy so your child can fold it to match any cut they're unsure about.
+The app game has a sorting screen with pictures of cut shapes, and one cut told in words. Read that one aloud. Before each one goes in a bin, ask "Are there 2 shares? Are they the same size?" Keep a paper circle handy so your child can fold it to check.
 
 ## If your child needs more support
 
