@@ -765,11 +765,21 @@
 	}
 	/* On a phone, five answers under a drawing leave Help in sight. */
 	@media (max-width: 480px) {
-		.sp:has(.sp-look) :is(.sp-n5, .sp-n6) {
+		.sp:has(.sp-look) :is(.sp-n4, .sp-n5, .sp-n6) {
 			gap: 10px 12px;
 		}
-		.sp:has(.sp-n5, .sp-n6) .sp-look .pic > .pic-model {
+		.sp:has(.sp-n5, .sp-n6, .sp-n4 .pic-line) .sp-look .pic > .pic-model {
 			max-height: 20vh;
+		}
+		/* Plots to choose from are all one size, whichever of them is a little wider. */
+		.sp .sp-choices:has(.pic-wide) .sp-choice:has(> .pic > .pic-model) {
+			width: 84vw;
+		}
+		.sp .sp-choices:is(.sp-n4, .sp-n5, .sp-n6):has(.pic-wide) .sp-choice:has(> .pic > .pic-model) {
+			width: 68vw;
+		}
+		.sp:has(.sp-spot > .pic > .pic-model) .sp-tray {
+			gap: 10px 12px;
 		}
 	}
 	/* The one short line a screen teaches is the biggest thing on it. */
@@ -820,6 +830,13 @@
 	}
 	.sp-array .sp-cell .pic-emoji {
 		font-size: clamp(22px, 4vw, 44px);
+	}
+	/* Five rows and more leave the sum, its answers and Help in sight on a tablet. */
+	@media (min-width: 700px) and (max-height: 800px) {
+		.sp-array:has(> :nth-child(5)) .sp-cell {
+			width: 5.2vh;
+			height: 5.2vh;
+		}
 	}
 	.sp-array .sp-blank {
 		border-width: 3px;
@@ -1479,8 +1496,10 @@
 	.sp-spots:has(.sp-spot > .pic > .pic-model) {
 		flex-flow: row wrap;
 	}
-	.sp-spot:has(> .pic > .pic-model) {
+	.sp .sp-spots:has(.sp-spot > .pic > .pic-model) .sp-spot {
 		width: clamp(150px, 22vw, 240px);
+	}
+	.sp-spot:has(> .pic > .pic-model) {
 		min-height: 0;
 	}
 	.sp-spot > .pic:has(> .pic-model) {
