@@ -9,7 +9,7 @@ import { sx } from "../sx"
 
 const styles = stylex.create({
 	row: { overflowX: "auto", maxInlineSize: "100%", scrollbarWidth: "none" },
-	whole: { maxInlineSize: "none" },
+	whole: { inlineSize: "max-content", maxInlineSize: "none" },
 })
 
 export const ChoiceRow = <M>(h: Html.H<M>, options: Omit<SegmentedControlOptions<M>, "style">) =>

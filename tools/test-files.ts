@@ -4,7 +4,7 @@
  * The app's tests set up a browser's globals, which leak from file to file when they share a
  * process, and `bun test --isolate` spends several times longer on them than separate processes do.
  *
- *   bun ../../tools/test-files.ts [--jobs 3] [words in the file's path...]
+ *   bun ../../tools/test-files.ts [--jobs 3] [--shard 1/4] [words in the file's path...]
  */
 import { availableParallelism } from "node:os"
 
@@ -12,10 +12,14 @@ const args = Bun.argv.slice(2)
 const at = args.indexOf("--jobs")
 const jobs =
 	at >= 0 ? Number(args.splice(at, 2)[1]) : Math.max(2, Math.floor(availableParallelism() * 0.4))
+const cut = args.indexOf("--shard")
+/** Which part of how many, for several computers sharing the files between them. */
+const [part, parts] = cut >= 0 ? args.splice(cut, 2)[1]!.split("/").map(Number) : [1, 1]
 const files = [...new Bun.Glob("**/*.test.ts").scanSync(".")]
 	.filter((file) => !/(?:^|\/)(?:node_modules|dist)\//u.test(file))
 	.filter((file) => args.length === 0 || args.some((word) => file.includes(word)))
 	.sort((a, b) => a.localeCompare(b))
+	.filter((_, i) => i % parts! === part! - 1)
 if (files.length === 0) {
 	console.error("No test files match.")
 	process.exit(1)
