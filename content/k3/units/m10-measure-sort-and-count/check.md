@@ -181,7 +181,7 @@ Do this on another day. It takes about 5 minutes. Open "Three quick looks a year
 - **On the way:** at least 25 number names, 14 next numbers and 13 right answers to "Which is more?", each in a minute.
 - **Below that:** the table on that page tells you which it is. *Practice more* means 5 minutes a day for 4 weeks. *Extra help now* means you start "When math is slow to come" this week.
 
-It isn't part of this check's total. In the app, mark it together with the reading lists, on the F10 check.
+It isn't part of this check's total. In the app, the card on Today has a place to mark the numbers.
 
 ## Unit check: Record sheet
 
