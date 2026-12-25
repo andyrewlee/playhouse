@@ -71,7 +71,7 @@
       { "type": "show", "say": "A push makes things go away from you. A pull brings things closer.", "show": [{ "picture": "kick" }, { "picture": "sled" }] },
       {
         "type": "choose",
-        "say": "You want a sled to follow you up the hill. What do you do with the rope?",
+        "say": "You want a sled to follow you up the hill. Do you push the rope or pull it?",
         "options": [{ "text": "push" }, { "text": "pull" }],
         "answer": 1,
         "hints": ["Is the sled coming with you, or going away?", "The sled comes closer to you. Which one brings things closer?"]
@@ -111,7 +111,7 @@
       },
       {
         "type": "choose",
-        "say": "You stand by the tree and push a toy car away from you, to the house. Where does the car go?",
+        "say": "You sit by the tree. The house is across the yard. You push a toy car away from you. Which one does it roll toward?",
         "options": [{ "picture": "house" }, { "picture": "tree" }],
         "answer": 0,
         "hints": ["Does a push send things closer to you or away?", "You are at the tree. Away from the tree is..."]

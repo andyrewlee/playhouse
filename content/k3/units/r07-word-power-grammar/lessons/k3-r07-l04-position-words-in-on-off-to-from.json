@@ -94,35 +94,35 @@
     "screens": [
       {
         "type": "choose",
-        "say": "Listen to the sentence. Which little word fits? The fish swims ___ the water.",
+        "say": "Listen to the sentence. Which little word fits? The fish swims ___ the water. In, off or from?",
         "options": [{"text": "in"}, {"text": "off"}, {"text": "from"}],
         "answer": 0,
         "hints": ["Act it out with a toy. Where does it go?", "Inside, on top, or away?"]
       },
       {
         "type": "choose",
-        "say": "The hat is ___ my head.",
+        "say": "The hat is ___ my head. To, on or from?",
         "options": [{"text": "to"}, {"text": "on"}, {"text": "from"}],
         "answer": 1,
         "hints": ["Act it out with a toy. Where does it go?", "Inside, on top, or away?"]
       },
       {
         "type": "choose",
-        "say": "The cup fell ___ the table.",
+        "say": "The cup fell ___ the table. Off, in or to?",
         "options": [{"text": "off"}, {"text": "in"}, {"text": "to"}],
         "answer": 0,
         "hints": ["Act it out with a toy. Where does it go?", "Inside, on top, or away?"]
       },
       {
         "type": "choose",
-        "say": "I ride the bus ___ school.",
+        "say": "I ride the bus ___ school. Off, on or to?",
         "options": [{"text": "off"}, {"text": "on"}, {"text": "to"}],
         "answer": 2,
         "hints": ["Act it out with a toy. Where does it go?", "Inside, on top, or away?"]
       },
       {
         "type": "choose",
-        "say": "I got a letter ___ Grandma.",
+        "say": "I got a letter ___ Grandma. From, in or off?",
         "options": [{"text": "from"}, {"text": "in"}, {"text": "off"}],
         "answer": 0,
         "hints": ["Act it out with a toy. Where does it go?", "Inside, on top, or away?"]

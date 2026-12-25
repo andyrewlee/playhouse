@@ -86,7 +86,7 @@
       },
       {
         "type": "choose",
-        "say": "Here is a weather chart: sun, sun, rain, sun. Which weather came the most?",
+        "say": "Listen to four days of weather: sun, sun, rain, sun. Which weather came the most?",
         "options": [{ "picture": "rain" }, { "picture": "sun" }],
         "answer": 1,
         "hints": ["How many rainy days were there? How many sunny days?", "One rain and three suns. Which is more?"]

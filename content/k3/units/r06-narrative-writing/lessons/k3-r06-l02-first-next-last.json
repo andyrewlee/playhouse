@@ -124,28 +124,28 @@
       },
       {
         "type": "choose",
-        "say": "Which one tells a whole idea? Listen and tap. Which one is a whole sentence?",
+        "say": "Which one tells a whole idea? Listen and tap. Which one is a whole sentence? The big dog. Or: The big dog ran fast.",
         "options": [{"text": "The big dog."}, {"text": "The big dog ran fast."}],
         "answer": 1,
-        "hints": ["Does it tell who and what they did?", "Read both. Which one tells a whole idea?"]
+        "hints": ["Does it tell who and what they did?", "Say both. Which one tells a whole idea?"]
       },
       {
         "type": "choose",
-        "say": "Which one is a whole sentence?",
+        "say": "Which one is a whole sentence? I can hop. Or: Hop on the.",
         "options": [{"text": "I can hop."}, {"text": "Hop on the."}],
         "answer": 0,
-        "hints": ["Does it tell who and what they did?", "Read both. Which one tells a whole idea?"]
+        "hints": ["Does it tell who and what they did?", "Say both. Which one tells a whole idea?"]
       },
       {
         "type": "choose",
-        "say": "Which one is a whole sentence?",
+        "say": "Which one is a whole sentence? We go to the park. Or: At the park.",
         "options": [{"text": "We go to the park."}, {"text": "At the park."}],
         "answer": 0,
-        "hints": ["Does it tell who and what they did?", "Read both. Which one tells a whole idea?"]
+        "hints": ["Does it tell who and what they did?", "Say both. Which one tells a whole idea?"]
       },
       {
         "type": "choose",
-        "say": "Which sentence helps you picture it more?",
+        "say": "Which one helps you picture it more?",
         "options": [{"text": "I ate."}, {"text": "I ate a red apple at lunch."}],
         "answer": 1,
         "hints": ["Which one tells you more?", "Which one tells what was eaten and when?"]

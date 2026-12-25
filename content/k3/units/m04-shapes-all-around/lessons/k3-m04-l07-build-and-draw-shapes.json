@@ -202,7 +202,7 @@
       {
         "type": "choose",
         "say": "My shape has a gap, so the sides don't all join. Is it a closed shape?",
-        "options": [{"text": "yes"}, {"text": "no"}],
+        "options": [{"picture": "thumbs-up", "text": "yes"}, {"picture": "thumbs-down", "text": "no"}],
         "answer": 1,
         "hints": [
           "Run your finger around the shape. Can your finger fall out at the gap?",

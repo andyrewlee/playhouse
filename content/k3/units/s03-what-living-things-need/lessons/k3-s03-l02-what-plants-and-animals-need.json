@@ -79,6 +79,7 @@
       },
       {
         "type": "choose",
+        "look": {"picture": "plant"},
         "say": "This plant has water and air. What else does it need?",
         "options": [{ "picture": "sun" }, { "picture": "bread" }, { "picture": "sock" }],
         "answer": 0,

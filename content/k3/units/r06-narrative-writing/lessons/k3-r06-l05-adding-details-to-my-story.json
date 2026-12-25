@@ -110,7 +110,7 @@
     "screens": [
       {
         "type": "choose",
-        "say": "Which sentence has more details? Listen and tap. Which helps you picture it?",
+        "say": "Listen. Which one has more details to help you picture it?",
         "options": [{"text": "I ate."}, {"text": "I ate warm soup with Grandma."}],
         "answer": 1,
         "hints": ["Which one tells who, what or where?", "Which one can you picture in your head?"]

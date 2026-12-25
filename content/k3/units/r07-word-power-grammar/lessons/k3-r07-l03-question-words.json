@@ -152,7 +152,7 @@
           {"picture": "baby", "text": "baby", "bin": 0},
           {"picture": "farm", "text": "farm", "bin": 1},
           {"picture": "calendar", "text": "calendar", "bin": 2},
-          {"picture": "police", "text": "police officer", "bin": 0}
+          {"picture": "girl", "text": "girl", "bin": 0}
         ],
         "hints": [
           "Is it a person, a place or a time?",
@@ -175,9 +175,9 @@
       },
       {
         "type": "choose",
-        "say": "Who puts out fires?",
+        "say": "Who helps you when you are sick?",
         "options": [
-          {"picture": "firetruck", "text": "a firefighter"},
+          {"picture": "doctor", "text": "a doctor"},
           {"picture": "house", "text": "in a house"},
           {"picture": "clock", "text": "at noon"}
         ],

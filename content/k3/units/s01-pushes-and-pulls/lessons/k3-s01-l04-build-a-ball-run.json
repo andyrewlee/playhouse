@@ -92,7 +92,7 @@
       {
         "type": "choose",
         "say": "Nobody pushes the ball, but it rolls down the slide. What is pulling it down?",
-        "options": [{ "picture": "moon" }, { "picture": "globe", "text": "the Earth" }, { "picture": "wind" }],
+        "options": [{ "picture": "moon", "text": "the moon" }, { "picture": "globe", "text": "the Earth" }, { "picture": "wind", "text": "the wind" }],
         "answer": 1,
         "hints": ["When you drop something, which way does it go?", "The Earth pulls things down. We call that pull gravity."]
       },

@@ -263,7 +263,7 @@
       },
       {
         "type": "choose",
-        "say": "Which shape has a point at the top and a circle at the bottom?",
+        "say": "Which shape has a point at the top and a circle at the bottom? Is it the cube, the cone or the sphere?",
         "options": [{"text": "cube"}, {"text": "cone"}, {"text": "sphere"}],
         "answer": 1,
         "hints": [

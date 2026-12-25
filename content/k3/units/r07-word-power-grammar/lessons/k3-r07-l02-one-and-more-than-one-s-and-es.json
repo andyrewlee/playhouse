@@ -198,8 +198,8 @@
       },
       {
         "type": "choose",
-        "say": "Listen to both words. Tap the one that sounds right. I see two... which word?",
-        "options": [{"text": "boxs"}, {"text": "boxes"}],
+        "say": "Listen to both words. Tap the one that sounds right. I see two... box or boxes?",
+        "options": [{"text": "box"}, {"text": "boxes"}],
         "answer": 1,
         "hints": [
           "Say both words out loud. Which one sounds right?",
@@ -208,18 +208,18 @@
       },
       {
         "type": "choose",
-        "say": "I have three... which word?",
-        "options": [{"text": "cups"}, {"text": "cupes"}],
+        "say": "I have three... cups or cup?",
+        "options": [{"text": "cups"}, {"text": "cup"}],
         "answer": 0,
         "hints": [
           "Say both words out loud. Which one sounds right?",
-          "Does the word end with a hiss? Then it gets an extra beat."
+          "Is there just one, or more than one? What do you hear at the end when there are more?"
         ]
       },
       {
         "type": "choose",
-        "say": "We washed the... which word?",
-        "options": [{"text": "dishs"}, {"text": "dishes"}],
+        "say": "We washed two... dish or dishes?",
+        "options": [{"text": "dish"}, {"text": "dishes"}],
         "answer": 1,
         "hints": [
           "Say both words out loud. Which one sounds right?",
@@ -228,12 +228,12 @@
       },
       {
         "type": "choose",
-        "say": "This is a zib. Now there are two. There are two... which word?",
+        "say": "This is a zib. Now there are two. There are two... zib or zibs?",
         "options": [{"text": "zib"}, {"text": "zibs"}],
         "answer": 1,
         "hints": [
           "Say both words out loud. Which one sounds right?",
-          "Does the word end with a hiss? Then it gets an extra beat."
+          "Is there just one, or more than one? What do you hear at the end when there are more?"
         ]
       },
       {"type": "say-aloud", "say": "Finish the sentence out loud. One brush. Two..."},

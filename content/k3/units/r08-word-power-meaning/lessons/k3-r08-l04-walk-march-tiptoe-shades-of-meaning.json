@@ -142,21 +142,21 @@
       },
       {
         "type": "choose",
-        "say": "Listen to the story. Tap the best word. The baby is sleeping. You walk past very quietly. You...",
+        "say": "Listen to the story. Tap the best word. The baby is sleeping. You walk past very quietly. Do you stomp, tiptoe or march?",
         "options": [{"text": "stomp"}, {"text": "tiptoe"}, {"text": "march"}],
         "answer": 1,
         "hints": ["Should it be loud or quiet?", "Should it be fast or slow?"]
       },
       {
         "type": "choose",
-        "say": "You are mad because it is bedtime. You walk with loud, heavy steps. You...",
+        "say": "You are mad because it is bedtime. You walk with loud, heavy steps. Do you stomp, stroll or tiptoe?",
         "options": [{"text": "stomp"}, {"text": "stroll"}, {"text": "tiptoe"}],
         "answer": 0,
         "hints": ["Should it be loud or quiet?", "Should it be fast or slow?"]
       },
       {
         "type": "choose",
-        "say": "The mouse takes tiny little bites of cheese. The mouse...",
+        "say": "The mouse takes tiny little bites of cheese. Which word fits: gobbles, nibbles or munches?",
         "options": [{"text": "gobbles"}, {"text": "nibbles"}, {"text": "munches"}],
         "answer": 1,
         "hints": [
@@ -166,14 +166,14 @@
       },
       {
         "type": "choose",
-        "say": "You are in the library and want to tell a secret. You...",
+        "say": "You are in the library and want to tell a secret. Do you shout, whisper or sing?",
         "options": [{"text": "shout"}, {"text": "whisper"}, {"text": "sing"}],
         "answer": 1,
         "hints": ["Should it be loud or quiet?", "Should it be fast or slow?"]
       },
       {
         "type": "order",
-        "say": "Put these from slowest to fastest. The app will read each word.",
+        "say": "Put these from slowest to fastest. The words are walk, run and creep.",
         "items": [
           {"text": "creep"},
           {"picture": "walk", "text": "walk"},
@@ -183,15 +183,15 @@
       },
       {
         "type": "order",
-        "say": "Put these from slowest to fastest. The app will read each word.",
+        "say": "Put these from slowest to fastest. The words are jog, dash and stroll.",
         "items": [{"text": "stroll"}, {"text": "jog"}, {"text": "dash"}],
         "hints": ["Act each one out. Which is the slowest?", "Which is the fastest?"]
       },
       {
         "type": "order",
-        "say": "Put these from slowest to fastest. The app will read each word.",
+        "say": "Put these from quietest to loudest. The words are say, shout and whisper.",
         "items": [{"text": "whisper"}, {"text": "say"}, {"text": "shout"}],
-        "hints": ["Act each one out. Which is the slowest?", "Which is the fastest?"]
+        "hints": ["Say hello each way. Which is the quietest?", "Which is the loudest?"]
       },
       {
         "type": "say-aloud",

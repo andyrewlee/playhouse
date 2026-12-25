@@ -151,7 +151,7 @@
       },
       {
         "type": "choose",
-        "say": "Listen. Tap the opposite. The app will read each choice. What is the opposite of full?",
+        "say": "Listen. Tap the opposite. What is the opposite of full: empty, cup or big?",
         "options": [{"text": "empty"}, {"text": "cup"}, {"text": "big"}],
         "answer": 0,
         "hints": [
@@ -161,7 +161,7 @@
       },
       {
         "type": "choose",
-        "say": "What is the opposite of start?",
+        "say": "What is the opposite of start: go, stop or run?",
         "options": [{"text": "go"}, {"text": "stop"}, {"text": "run"}],
         "answer": 1,
         "hints": [
@@ -171,7 +171,7 @@
       },
       {
         "type": "choose",
-        "say": "What is the opposite of loud?",
+        "say": "What is the opposite of loud: drum, noisy or quiet?",
         "options": [{"text": "drum"}, {"text": "noisy"}, {"text": "quiet"}],
         "answer": 2,
         "hints": [
@@ -181,7 +181,7 @@
       },
       {
         "type": "choose",
-        "say": "What is the opposite of give?",
+        "say": "What is the opposite of give: take, gift or share?",
         "options": [{"text": "take"}, {"text": "gift"}, {"text": "share"}],
         "answer": 0,
         "hints": [

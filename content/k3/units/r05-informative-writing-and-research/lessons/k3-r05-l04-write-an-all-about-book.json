@@ -176,28 +176,32 @@
       },
       {
         "type": "choose",
-        "say": "Which picture matches the words on the page? Birds make nests.",
+        "look": {"text": "Birds make nests."},
+        "say": "Listen to the words on the page. Birds make nests. Which picture matches?",
         "options": [{"picture": "nest"}, {"picture": "cake"}, {"picture": "bus"}],
         "answer": 0,
         "hints": ["Listen to the words again. What do they say?", "Which picture shows that?"]
       },
       {
         "type": "choose",
-        "say": "Birds eat worms.",
+        "look": {"text": "Birds eat worms."},
+        "say": "The next page says: Birds eat worms. Which picture matches?",
         "options": [{"picture": "shoe"}, {"picture": "worm"}, {"picture": "car"}],
         "answer": 1,
         "hints": ["Listen to the words again. What do they say?", "Which picture shows that?"]
       },
       {
         "type": "choose",
-        "say": "Birds have feathers.",
+        "look": {"text": "Birds have feathers."},
+        "say": "The next page says: Birds have feathers. Which picture matches?",
         "options": [{"picture": "rock"}, {"picture": "ball"}, {"picture": "feather"}],
         "answer": 2,
         "hints": ["Listen to the words again. What do they say?", "Which picture shows that?"]
       },
       {
         "type": "choose",
-        "say": "Baby birds hatch from eggs.",
+        "look": {"text": "Baby birds hatch from eggs."},
+        "say": "The next page says: Baby birds hatch from eggs. Which picture matches?",
         "options": [{"picture": "egg"}, {"picture": "apple"}, {"picture": "hat"}],
         "answer": 0,
         "hints": ["Listen to the words again. What do they say?", "Which picture shows that?"]

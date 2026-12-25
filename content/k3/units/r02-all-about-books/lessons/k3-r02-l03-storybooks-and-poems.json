@@ -111,7 +111,7 @@
     "screens": [
       {
         "type": "choose",
-        "say": "Listen. Is it from a poem or a story? Pitter, patter, on the roof. Pitter, patter, plop! Poem or story?",
+        "say": "Listen. Is it from a poem or a story? Pitter, patter, on the roof, pitter, patter, plop! Rain is falling on the town, and it will not stop. Poem or story?",
         "options": [{"picture": "music", "text": "poem"}, {"picture": "book", "text": "story"}],
         "answer": 0,
         "hints": [

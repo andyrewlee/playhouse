@@ -188,8 +188,8 @@
       },
       {
         "type": "sort",
-        "say": "Which plants do bees visit? Sort the pictures.",
-        "bins": [{"text": "Bees visit it"}, {"text": "Bees do not visit it"}],
+        "say": "Bees help some things grow. Which ones? Sort the pictures.",
+        "bins": [{"text": "Bees help it grow"}, {"text": "Bees do not help it"}],
         "items": [
           {"picture": "flower", "bin": 0},
           {"picture": "apple", "bin": 0},
@@ -198,7 +198,7 @@
           {"picture": "pizza", "bin": 1},
           {"picture": "guitar", "bin": 1}
         ],
-        "hints": ["Does it grow from a flower?", "Would a bee find nectar there?"]
+        "hints": ["Does it grow from a flower?", "Did our bee book say that bees help it?"]
       },
       {
         "type": "sort",

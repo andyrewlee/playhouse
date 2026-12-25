@@ -142,7 +142,7 @@
       },
       {
         "type": "choose",
-        "say": "Listen to the question. Tap the picture that shows an action word. Which one is something you do?",
+        "say": "Listen to the question. Tap the picture that shows an action word. Which one is something you do: cup, run or tree?",
         "options": [
           {"picture": "cup", "text": "cup"},
           {"picture": "run", "text": "run"},
@@ -153,7 +153,7 @@
       },
       {
         "type": "choose",
-        "say": "Which one is something you do?",
+        "say": "Which one is something you do: clap, hat or car?",
         "options": [
           {"picture": "clap", "text": "clap"},
           {"picture": "hat", "text": "hat"},
@@ -167,7 +167,7 @@
       },
       {
         "type": "choose",
-        "say": "Which one is a naming word?",
+        "say": "Which one is a naming word: dance, kick or apple?",
         "options": [
           {"picture": "dance", "text": "dance"},
           {"picture": "kick", "text": "kick"},
@@ -181,7 +181,7 @@
       },
       {
         "type": "choose",
-        "say": "Which one is a naming word?",
+        "say": "Which one is a naming word: teacher, read or climb?",
         "options": [
           {"picture": "teacher", "text": "teacher"},
           {"picture": "read", "text": "read"},

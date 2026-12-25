@@ -129,21 +129,21 @@
           {"picture": "egg", "text": "It lays eggs in the nest."}
         ],
         "hints": [
-          "What has to happen before there is a baby?",
-          "Which picture shows the very start?"
+          "What does the bird need before it can make a nest?",
+          "Where do the eggs go? Can they come before that?"
         ]
       },
       {
         "type": "order",
         "say": "Put the pictures in order. What happens first?",
         "items": [
-          {"picture": "ear", "text": "We ask a question."},
+          {"picture": "question", "text": "We ask a question."},
           {"picture": "book", "text": "We read a book to find out."},
           {"picture": "pencil", "text": "We write what we found."}
         ],
         "hints": [
-          "What has to happen before there is a baby?",
-          "Which picture shows the very start?"
+          "What do you do first when you want to know something?",
+          "Can you write it down before you find out?"
         ]
       },
       {

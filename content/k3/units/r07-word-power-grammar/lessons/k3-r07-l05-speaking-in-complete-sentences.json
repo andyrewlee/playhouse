@@ -96,21 +96,21 @@
     "screens": [
       {
         "type": "choose",
-        "say": "Which is a whole sentence? It tells who and what they do. Which one is a whole sentence?",
+        "say": "A whole sentence tells who and what they do. Which one is a whole sentence? The cat. The cat naps. Or: naps on.",
         "options": [{"text": "The cat."}, {"text": "The cat naps."}, {"text": "naps on"}],
         "answer": 1,
         "hints": ["Does it tell who?", "Does it tell what they do?"]
       },
       {
         "type": "choose",
-        "say": "Which one is a whole sentence?",
+        "say": "Which one is a whole sentence? My dad cooks. My dad. Or: cooks the.",
         "options": [{"text": "My dad cooks."}, {"text": "My dad."}, {"text": "cooks the"}],
         "answer": 0,
         "hints": ["Does it tell who?", "Does it tell what they do?"]
       },
       {
         "type": "choose",
-        "say": "Which one is a whole sentence?",
+        "say": "Which one is a whole sentence? In the pond. The big frog. Or: The frog hops in the pond.",
         "options": [
           {"text": "in the pond"},
           {"text": "the big frog"},
