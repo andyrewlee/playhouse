@@ -94,6 +94,8 @@ import { QuickLooks } from "../shared/QuickLooks"
 import { SlowNotes } from "../shared/SlowNotes"
 import { StepBackList } from "../shared/StepBack"
 import { sx } from "../sx"
+import { onTheirOwn } from "../../parent/everyone"
+import { EveryoneToday } from "./EveryoneToday"
 
 export const TodayPageMessage = UiSchema.TaggedEnum({
 	ClickedAge: { age: Schema.Finite },
@@ -385,9 +387,11 @@ export const TodayPageNoDeps = Html.component({
 						]).attr("role", "note"),
 					)
 				: null,
+			EveryoneToday(h, { key: "everyone", props: { today } }),
 			DayList(
 				h,
 				day,
+				level,
 				name,
 				reviewGame(attempts, level, today, { lessons: plan, seeds }) !== null
 					? "ready"
@@ -411,11 +415,11 @@ export const TodayPageNoDeps = Html.component({
 							today,
 						),
 						progress: h.reads.progress,
+						noTimers: settings.timers === false,
 						onMark: (look, status) => TodayPageMessage.MarkedLook({ look: look.id, status }),
 						onSkip: (looks) => TodayPageMessage.ClickedSkipLooks({ looks: looks.map((l) => l.id) }),
 					})
 				: null,
-						noTimers: settings.timers === false,
 			Tonight(h, day, name),
 
 			sx(h.section, undefined, ps.card, styles.alsoCard)
@@ -662,6 +666,7 @@ function line(b: Block, name: string): { title: string; about: string; path?: st
 function DayList(
 	h: H,
 	day: SchoolDay,
+	level: LevelId,
 	name: string,
 	review: ReviewNow,
 	playedIds: ReadonlySet<string>,
@@ -720,7 +725,9 @@ function DayList(
 										: sx(h.h3, undefined, styles.blockTitle, b.done && styles.blockDone).children(
 												title,
 											),
-									sx(h.span, undefined, ps.small, ps.muted).children(`${about} · ${minutes} min`),
+									sx(h.span, undefined, ps.small, ps.muted).children(
+										`${about} · ${minutes} min${onTheirOwn(level, b) ? " · on their own" : ""}`,
+									),
 								),
 								open ? NowPart(h, b, name, review, playedIds) : null,
 							),

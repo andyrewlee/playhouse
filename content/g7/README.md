@@ -33,6 +33,8 @@ Today, in the app, makes this list for you:
 
 On most days that is four to five hours, with the hour of moving counted in. It doesn't have to be in one go. If there's only time for a little, do math, reading and the read-aloud.
 
+Teaching more than one child? [How to fit two or three into one day](#/help?at=help-more), and who needs you when.
+
 Run the math units in order. Beside them, mix reading, writing and language, a lesson from one and then a lesson from another, so that writing and grammar run all year and aren't left for spring. Take science and history by turns, one unit of each. Math, English, and science and history don't depend on each other, so a week can lean more one way when your child needs it. If you follow the plan in the app, it does this mixing for you.
 
 ## What your child does alone, and what you check

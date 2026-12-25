@@ -33,6 +33,8 @@ Today, in the app, makes this list for you:
 
 On most days that is about four hours, with the hour of moving counted in. It doesn't have to be in one go. If there's only time for a little, do math, reading and the read-aloud.
 
+Teaching more than one child? [How to fit two or three into one day](#/help?at=help-more), and who needs you when.
+
 Run the math units in order. In English, follow the order in Today: it takes turns between the reading, writing and grammar units, so several are open at once and one unit can last for months. The weeks named in a unit's own guide are for doing that unit by itself. Math and English don't depend on each other, so a week can lean more one way when your child needs it.
 
 ## What your child does alone, and what you check

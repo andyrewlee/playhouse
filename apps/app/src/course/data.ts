@@ -13,6 +13,7 @@ import {
 	type CourseLesson,
 	type CourseLevel,
 	type CourseUnit,
+	type FamilyEdits,
 	type LevelId,
 } from "@playhouse/curriculum"
 import raw from "@playhouse/content/app/outline.json"
@@ -78,6 +79,10 @@ export function buildIndex(source: Course | null | undefined): CourseIndex {
 
 /** The course with the family's own changes laid over it (course/family.ts). */
 export const COURSE = buildIndex(applyFamilyToOutline(raw as unknown as Course, FAMILY))
+
+/** The course as another kid of the family has it: with their changes, and none of those laid over it here. */
+export const courseWith = (edits: FamilyEdits | null): CourseIndex =>
+	buildIndex(applyFamilyToOutline(raw as unknown as Course, edits))
 
 /** The levels this build has, in order: K1 to K3 always, and each grade level that has lessons. */
 export function courseLevelIds(index: CourseIndex = COURSE): LevelId[] {

@@ -46,6 +46,8 @@ Many lessons count snacks, buttons or beans. Your child sits down to eat. Cut gr
 
 Today, in the app, makes this list for you. It also counts the play and the hour outside, so the total it shows is longer.
 
+Teaching more than one child? [How to fit two or three into one day](#/help?at=help-more), and who needs you when.
+
 - **Read-aloud (about 20 min, every day):** any good picture book or nonfiction book, talked about together.
 - **Phonics and word reading (15 min, 4 days a week):** one lesson takes two days, a teach day and a practice day.
 - **Math (15 min, 4 days a week):** one lesson takes two days, a teach day and a practice day.
