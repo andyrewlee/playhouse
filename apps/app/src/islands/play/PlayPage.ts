@@ -772,7 +772,7 @@ interface FaceFit {
 	readonly unit?: string
 	readonly on?: Holder
 	/** The size its words have, when it has to be that of others beside it. */
-	readonly size?: number
+	readonly size?: number | undefined
 }
 /** Pictures that need more room above the game than a word or one thing does. */
 const tall = (show: Visual) =>
