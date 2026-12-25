@@ -34,7 +34,29 @@ class Loading(unittest.TestCase):
         self.assertEqual(lessons["k3-c01-l01"]["strand"], "computing")
 
 
+class Faults(unittest.TestCase):
+    def test_what_would_be_left_off_the_page_is_a_fault(self):
+        for item, said in (
+            ({"type": "count-write", "picture": "apple", "count": 3, "color": "red"}, "does not print the field 'color'"),
+            ({"type": "circle-picture", "prompt": "Circle it.", "pictures": ["apple", "no-such-thing"]}, "no picture for"),
+            ({"type": "shapes", "prompt": "Color it.", "shapes": [{"shape": "octagon"}]}, "no drawing for the shape"),
+            ({"type": "fill-frame", "prompt": "Color 7.", "number": 7, "frame": "five"}, "does not fit"),
+            ({"type": "free-text", "text": "How many are in the picture? ____"}, "nothing is drawn"),
+            ({"type": "maze", "prompt": "Find the way."}, "is not one the renderer draws"),
+        ):
+            faults = render.item_faults(item)
+            self.assertTrue(any(said in f for f in faults), f"{item}: {faults}")
+        self.assertEqual(render.item_faults({"type": "count-write", "picture": "apple", "count": 3}), [])
+
+
 class EveryWorksheet(unittest.TestCase):
+    def test_every_spec_prints_all_it_says(self):
+        faults = [f"{lid} item {i}: {fault}"
+                  for lid, lesson in render.load_lessons(os.path.join(K3, "units")).items()
+                  for ws in lesson["printable"].get("worksheets", [])
+                  for i, it in enumerate(ws.get("items", []), 1) for fault in render.item_faults(it)]
+        self.assertEqual(faults, [])
+
     def test_picture_keys_and_printable_ids_exist(self):
         with open(os.path.join(K3, "printables", "catalog.json"), encoding="utf-8") as f:
             catalog = {p["id"] for p in json.load(f)["printables"]}
@@ -52,6 +74,7 @@ class EveryWorksheet(unittest.TestCase):
     def test_fresh_render_matches_the_committed_pdfs(self):
         lessons = render.load_lessons(os.path.join(K3, "units"))
         stale, missing = [], []
+        render.WARNINGS.clear()
         with tempfile.TemporaryDirectory() as out:
             for lid, lesson in lessons.items():
                 if not lesson["printable"].get("worksheets"):
@@ -65,6 +88,7 @@ class EveryWorksheet(unittest.TestCase):
                 with open(path, "rb") as a, open(committed, "rb") as b:
                     if a.read() != b.read():
                         stale.append(lid)
+        self.assertEqual(render.WARNINGS, [])
         self.assertEqual(missing, [], "run python3 -I tools/render.py")
         self.assertEqual(stale, [], "run python3 -I tools/render.py")
 

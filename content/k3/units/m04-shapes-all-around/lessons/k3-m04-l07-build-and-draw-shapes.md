@@ -78,7 +78,7 @@ On day 2, play Roll and Build (below), then do the Build It, Draw It page. The a
 
 ### Worksheet: Build It, Draw It
 
-**How to run it:** Read your child each direction. For the first row, they trace the gray shapes with their finger, then with a crayon. For the drawing boxes, remind them of the dots: corners first, then straight lines, then close it up.
+**How to run it:** Read your child each direction. For the first row, they trace the shapes with their finger, then with a crayon. For the drawing boxes, remind them of the dots: corners first, then straight lines, then close it up.
 
 **What is on the page (with answers):**
 

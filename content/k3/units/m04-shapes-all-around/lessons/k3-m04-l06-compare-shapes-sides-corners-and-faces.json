@@ -98,7 +98,7 @@
           },
           {
             "type": "shapes",
-            "prompt": "These two are both triangles. Color them the same color.",
+            "prompt": "Two of these shapes are triangles. Color them the same color.",
             "shapes": [
               {"shape": "triangle", "rotation": 0, "size": "large"},
               {"shape": "square", "rotation": 0, "size": "medium"},

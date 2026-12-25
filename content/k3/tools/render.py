@@ -60,7 +60,11 @@ STRAND_OF = {"m": "math", "f": "foundations", "r": "reading-writing", "c": "comp
 STRAND_NAME = {"m": "Math", "f": "Foundations", "r": "Reading and writing", "c": "Computing"}
 
 
+WARNINGS = []   # what test_render.py reads: a worksheet that warns does not pass
+
+
 def warn(msg):
+    WARNINGS.append(msg)
     print(f"warning: {msg}", file=sys.stderr)
 
 
@@ -1238,6 +1242,72 @@ def item_pictures(it):
 
 
 
+# ------------------------------------------------------------------------------- what a spec may say
+# The fields each item type draws. Anything else in a spec would be left off the page, so it is a warning.
+ITEM_FIELDS = {
+    "trace-write": "glyphs", "count-circle": "picture count choices", "count-write": "picture count",
+    "circle-picture": "pictures", "match-lines": "left right", "fill-frame": "number frame",
+    "equation-blanks": "expression picture", "draw-box": "lines", "word-boxes": "picture boxes",
+    "cut-sort": "categories cards", "number-line": "from to", "read-sentence": "sentence stars",
+    "shapes": "shapes", "compare-numbers": "left right", "missing-number": "sequence",
+    "free-text": "text choices lines",
+}
+OPTIONAL = {"picture": ("equation-blanks",), "lines": ("draw-box", "free-text"), "choices": ("free-text",),
+            "stars": ("read-sentence",)}
+FRAME_SIZE = {"five": 5, "ten": 10, "double-ten": 20}
+SHAPE_NAMES = {"circle", "square", "rectangle", "triangle", "hexagon", "rhombus", "trapezoid", "cube", "sphere",
+               "cylinder", "cone", "rectangular-prism"}
+POINTS_AT = re.compile(r"\b(this|these|the) (shapes?|pictures?|graph|chart|ten frame|number line)\b", re.I)
+
+
+def item_faults(it):
+    """What a child would miss on the page if this item were printed as it is."""
+    t = it.get("type")
+    if t not in ITEM_FIELDS:
+        return [f"item type {t!r} is not one the renderer draws"]
+    fields = ITEM_FIELDS[t].split()
+    out = [f"{t} does not print the field {k!r}" for k in it if k not in fields and k not in ("type", "prompt")]
+    out += [f"{t} needs {k!r}" for k in fields if it.get(k) in (None, "", []) and t not in OPTIONAL.get(k, ())]
+    out += [f"there is no picture for {k!r}, so its name would print instead" for k in item_pictures(it) if k not in PICTURES]
+    for shp in lst(it.get("shapes")):
+        shp = shp if isinstance(shp, dict) else {"shape": shp}
+        if shp.get("shape") not in SHAPE_NAMES:
+            out.append(f"there is no drawing for the shape {shp.get('shape')!r}")
+        if shp.get("size", "medium") not in SIZE_SCALE:
+            out.append(f"shape size {shp.get('size')!r} is not small, medium or large")
+    if t == "fill-frame":
+        size = FRAME_SIZE.get(it.get("frame"))
+        if not size:
+            out.append(f"there is no frame called {it.get('frame')!r}")
+        elif not isinstance(it.get("number"), int) or not 0 <= it["number"] <= size:
+            out.append(f"{it.get('number')!r} does not fit a frame of {size}")
+    if t in ("count-circle", "count-write") and not (isinstance(it.get("count"), int) and 0 <= it["count"] <= 30):
+        out.append(f"count {it.get('count')!r} is not a number of pictures from 0 to 30")
+    if t == "count-circle" and it.get("count") not in lst(it.get("choices")):
+        out.append(f"the count {it.get('count')!r} is not one of the choices")
+    if t == "word-boxes" and it.get("boxes") not in range(1, 7):
+        out.append(f"{it.get('boxes')!r} sound boxes: 1 to 6 print")
+    if t == "draw-box" and it.get("lines", 0) not in range(4):
+        out.append(f"{it.get('lines')!r} writing lines: 0 to 3 print")
+    if t == "missing-number" and None not in lst(it.get("sequence")):
+        out.append("no number is missing")
+    if t == "equation-blanks" and "__" not in s(it.get("expression")):
+        out.append("the equation has no blank")
+    # a prompt that points at a drawing, on an item that only prints words or an empty box
+    words = f"{s(it.get('prompt'))} {s(it.get('text'))}"
+    points = POINTS_AT.search(words) if t in ("free-text", "draw-box", "read-sentence", "trace-write") else None
+    if points and not re.search(r"\b(draw|make|publish)", words, re.I):
+        out.append(f"it says {points.group(0)!r} but nothing is drawn")
+    return out
+
+
+def check_spec(L):
+    for ws in lst((L.get("printable") or {}).get("worksheets")):
+        for i, it in enumerate(lst(ws.get("items")), 1):
+            for fault in item_faults(it):
+                warn(f"{L.get('id')}: worksheet item {i}: {fault}")
+
+
 def _footer_parts(ws, items, numbers, W):
     """Lines of the grown-up's note and of the picture key for one page."""
     note = s(ws.get("instructions_parent"))
@@ -1397,6 +1467,7 @@ def render_worksheet_pdf(L, path):
     wss = [w for w in lst((L.get("printable") or {}).get("worksheets")) if isinstance(w, dict)]
     if not wss:
         return False
+    check_spec(L)
 
     def build(tmp):
         c = rl_canvas.Canvas(tmp, pagesize=letter, invariant=1)

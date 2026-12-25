@@ -84,7 +84,7 @@ On day 2, play Shape Twins (below), then do the Same and Different page. In the 
 1. Count the corners. Write the number under each shape. (shapes: triangle, square, hexagon, circle)
 2. Count the sides. Write the number under each shape. (shapes: rectangle, triangle, hexagon)
 3. Circle the shape with more corners. (shapes: triangle, rectangle)
-4. These two are both triangles. Color them the same color. (shapes: triangle, square, triangle)
+4. Two of these shapes are triangles. Color them the same color. (shapes: triangle, square, triangle)
 5. Draw a shape with 4 corners. Then draw a shape with no corners.
 
 ## If your child needs more support
